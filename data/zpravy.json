@@ -154,23 +154,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "f2a62f3de5876a2c": {
-   "title": "Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports - Digg",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XRC1xdGpTRFNVbG9jcXNOaGhTOS1MTG1vdE9qLWh3NlhQQ29IRlc5WDVfUlVmcGk0T0UweFgxbkV5Q1d6MlN5b2JKTC1sWTE0V1E?oc=5",
-   "summary": "Fed, Bank of Canada expected to kick off year-end rate hikes, Bloomberg reports Digg",
-   "published": 1796534580,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796538058,
-   "id": "f2a62f3de5876a2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4e528f78a1277849": {
    "title": "The Week Ahead: Fed Decision Followed by November CPI, Broadcom Earnings, Micron Buyback and SpaceX Lockup in Focus - TradingKey",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWVNLaTg3M1dleUprbDdNVU9QRDFHSW5MVnJnR2ZPYmF6cUFWMlBZcXlaOHZXdnZJMW5OX2k4ZFluTjNJME5zU2hzUHNRVElRR2VnZ2tpQXIxakFYMFUydVNUaWhzSzdTbm50ZmdxWk0zYVdOZFZCSUNiWFRSZUR2LUI5TkQ3cHF3NndmYWlxV2Jjd3JwSjhaWWN6YlllZ3FsaWJLMXhEajNwN0NUSmtyQUxnNkNiQzNjbmYydXJCekJGZGhUQkxINVhCdi1rMERkaEZNN1B4V0FsNGRWMy1Ld1BOUmtqLUk?oc=5",
@@ -187,23 +170,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8f2a127a8829621c": {
-   "title": "GDollar Price, GDLR Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0FoQWtBaFgyZTdLd3NyMVBoNjl5S2E5eFhXcWV0R2ptYTFQYmViNkpyY0VaZjVGSHV3LXF4cUpwcEIzcHVqb19TWUVBQ09NZWl3Z3I2ZDhrUTNPa3Z4dC1mNkNVTUhJRXlGTlNOd3NJUWlReTU5M0FKZG1tNU92QlNJOVhhQnBLLW9wNmpHRnVSRG5aWWl0V0dhSHI?oc=5",
-   "summary": "GDollar Price, GDLR Price, Live Charts, and Marketcap Coinbase",
-   "published": 1796534787,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796538668,
-   "id": "8f2a127a8829621c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "488e7a0f0406717a": {
    "title": "XRP price forecast: Sideways action expected with resistance seen at $0.7611 - Traders Union",
@@ -355,25 +321,6 @@
     "loss",
     "losses"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb9af342816dffa2": {
-   "title": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWDRDR0JhRzNkUzhEd1BaQ1NZbjVYR0p3QXduSVJYTmZFTVczWU1tMndSaTN3aGlrX05YZ05FRnNwV2UzSHJYeUYtNTMxVnVxWFE3bkJSVVNWTFVPTzVxX1dMYlV3V2JYU0d6Y0M4VFVZSTItbC00cVZRN2M1RkFGXzdNdnFXME9FNjh6eGROOVRwM2RNdUZ4OFlQM3ZxODFaRlpwcTdHQmZMNlBOa0tjVHBSbjRCZzlvUkg3b1ZuVjdBU29UVm1mUWYybFFubS1uSFZqS3lWcUxhVEVqeVJycVA0QnM?oc=5",
-   "summary": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. The Globe and Mail",
-   "published": 1796534602,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796539860,
-   "id": "eb9af342816dffa2",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -3987,27 +3934,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "e93e55a33d28cf23": {
-   "title": "Ethereum Glamsterdam Upgrade Pushed to Q3 as Gas Limit Target Set - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS19vZFJ0dHNNdE44dDY4M3d4Y0diTUtoeFdOQ0JmWlowaGlNNGpVN2JzLW1WdHF1OV9Od2dKMTNZWi1NZ0VDZFVyTG0xTE96X1R5QldzSjBsQlFNbmNvdkRnRndXLTgwUlU4VnNUdnk3YXpJUHRqdEJSMXVic2VVRHZwOFBiQUk?oc=5",
-   "summary": "Ethereum Glamsterdam Upgrade Pushed to Q3 as Gas Limit Target Set CoinMarketCap",
-   "published": 1796534727,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796560271,
-   "id": "e93e55a33d28cf23",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "24aa775e6c404463": {
@@ -23417,7 +23343,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "dc43dc67812bc76a": {
    "title": "Litecoin Climbs 10.05% In Bullish Trade By Investing.com - Investing.com Canada",
@@ -27114,7 +27040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "9ba1dfd386e65bbe": {
    "title": "CertiK: 11 of 53 Blockchain Projects Have Deployed Post-Quantum Signatures on Mainnet - TradingView",
@@ -27223,7 +27149,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a0f6bc2d7e096d17": {
    "title": "Markets pricing in FED rate hike this week - NHKニュース",
@@ -35478,7 +35404,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "2b12ed32a18f29b1": {
    "title": "Dogecoin price Today at 6:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -35782,7 +35708,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a593759c4d2df117": {
    "title": "Dogecoin Revisits Historic Chart Pattern as Analyst Highlights Monthly Close - Kriptofoni",
@@ -40870,7 +40796,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2e244daa6ca8669e": {
    "title": "Altcoin Projects Backed by Binance Labs: Updated YZi Labs Portfolio List - Kriptofoni",
@@ -43615,7 +43541,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -44925,7 +44851,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "177ae50baf1c6db1": {
    "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - San Luis Obispo Tribune",
@@ -47210,7 +47136,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ad786ef892a21f43": {
    "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments - The Block",
@@ -47867,7 +47793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d3dbed94112f5e2a": {
    "title": "Binance’s Abu Dhabi regulator “quite glad” with exchange’s response after $6.3B hack - Cryptopolitan",
@@ -48769,7 +48695,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3898afc94879511e": {
    "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
@@ -49766,7 +49692,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e15a849bcdb725e1": {
    "title": "Bloomberg Analyst Mike McGlone Expects an Additional $10 Billion in Losses for DOGE and SHIB - Bitcoin Sistemi",
@@ -53081,7 +53007,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "83f1f839df52cc48": {
    "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
@@ -54718,7 +54644,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
@@ -54881,7 +54807,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dc28b1681b96b860": {
    "title": "Santiment Places Five Major Crypto Assets in Historical MVRV Zone - www.tokenpost.com",
@@ -54981,7 +54907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -55231,7 +55157,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "59ddf889969c768e": {
    "title": "Nvidia CEO Jensen Huang moves $26 billion in stock into 6 companies - qz.com",
@@ -55454,7 +55380,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -55581,7 +55507,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -55780,7 +55706,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "0e3d0b15df40fa59": {
    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
@@ -55933,7 +55859,192 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 4
+  },
+  "0ee29b6452266ac2": {
+   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVBZRFRrVkdhVFRZZGtEQzl6Yk1Ga190Z0VYd3FKV18zNGhSaXVYTkxsS0tBaHhId2wzNzYxWlBsZnNqdUJGR0NodzRjVWJ6ZTdUZjZYZnN6cURNdXM4Z0FlcGh2N21Pa2h6aVc0OHhRWUYwaUxkeHE4a2ZqZDkxUUdnb3J3UE93bHBZQVNrWGMteWxqMDd5U1NFRW5GbXk1U1RtczIyYUNPTjhwX21Iei1Hc2Etc0U3YXVzdnl2bHA?oc=5",
+   "summary": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans CoinDesk",
+   "published": 1796707271,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796707872,
+   "id": "0ee29b6452266ac2",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "07b76f2ae785d937": {
+   "title": "Bargain or burst bubble? Koreans pile into bitcoin's quantum selloff - The Korea Herald",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xdXlRU3RWMjh0U0l5U1pFeUNMYkwwWURkMXN0aVlzRkFmVGpOQnhsQVh4QU9nc0dVZklTejZEb0ZtN1VnQ1lOREY0NWtnR0xCeEhJLXNEUQ?oc=5",
+   "summary": "Bargain or burst bubble? Koreans pile into bitcoin's quantum selloff The Korea Herald",
+   "published": 1796707563,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796707872,
+   "id": "07b76f2ae785d937",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bbc6f6737cce22d": {
+   "title": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlY0SXQwSVJCazhicUdJTTIyVlZtdFBocHVZVEhZT2t6SnJXaGZ1ejlmTTRUZFBrZ3JvQ29sakd0RXp2NGNsYVhjUldmNTEzenZMcnZRdk1TSGVtUUZyUk1lUkMySm5JclFNUDBVTHNjalo3MjAxejYtQnlqbDVLbU10YW43VVZmQlRBdVJsSnB6RFFmV2gtN1NZT2Q0Unc?oc=5",
+   "summary": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World Bitcoin News",
+   "published": 1796702400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796707872,
+   "id": "7bbc6f6737cce22d",
+   "score": -0.918,
+   "words": [
+    "sell-off",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df8ec24f45fd399b": {
+   "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UNUczdWljSHRqa1dWTFVlcGFIUmtwYUdfNlQ1VC1XWl9IVlhoSnBOTU9WenhHaC1UQjZDUGJDNldjdjlMd3BjN0tidEJleENpRUVjSWg5VHNUbi1xRWR2Vm9Dcy1XaWJWbmJqbG9mdk5SUQ?oc=5",
+   "summary": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits BeInCrypto",
+   "published": 1796704681,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796707872,
+   "id": "df8ec24f45fd399b",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 2
+  },
+  "4d6270a7af6a856c": {
+   "title": "ZKsync to Double Up on Proofs by Year-End as Ethereum Flags BN254 as Insecure - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1laWw5Z1ZXM3FEbktvWENadjJGTTRIUW1JbmttS0x6R2NrdkwwaHhUVWR6RTBFbjRZWGJSclV0Z3ZmWHFGZkFXaTd0TFBwXzhaeEtHMjYzeEJGNXpqWmRfV0tUR2tQQmtGdjFuTENROWZFNmxVZFE?oc=5",
+   "summary": "ZKsync to Double Up on Proofs by Year-End as Ethereum Flags BN254 as Insecure BigGo Finance",
+   "published": 1796685900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796707872,
+   "id": "4d6270a7af6a856c",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbb9ea0e4b4a7418": {
+   "title": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPekVyQ1FuQjNiMlU5N2hSRTNWSUV0N0lWZmtLVGZTc1Y4ZVBWUVM1X3FSUDJYcTdpeHJ4TGFwQlJ1WGg3ejJpVGEtTDRZckpEUDBnYnhRZ0kxLXhfZWdIYURkeDgxWFlEeEhZNFdLUzktb01DUDBuaEF6RTdrLWFmcTU3XzdiVnhKeDB1bVRyempFRDBxMW5udWltZWw3azBkYTRhaGZoZ1JINURrd3NUck5qc0V2c2RBY0NBM0pLT21zdXR4RWIyQmF6MTBHS3ZzXy1OVjdZTjFyaGpQUm9ZX2x3dW9mTGFOcXctUUQwY0hqMEt6LWc?oc=5",
+   "summary": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans www.tmgm.com",
+   "published": 1796702407,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796707872,
+   "id": "dbb9ea0e4b4a7418",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e3498c6c139ac5cf": {
+   "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObUhVYnRjUmhpbVJMRE5uRWNHZkNfRDZndWtkUUVUMm9GTUxGSXlPcUNuOHdiT28wZWJvOWl3ZUJuR2R4SktDa2gzWUU4T3RrN0pWRmQ3VVJwNi03LUxpT1NUQ24wZTlsdi1seDVMV1o0eGZZeWRwS3hWMkMzWG94emNRa0xfMlBjQnBSZ25GTWlYVEU?oc=5",
+   "summary": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout Yahoo Finance",
+   "published": 1796665459,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796707872,
+   "id": "e3498c6c139ac5cf",
+   "score": -0.96,
+   "words": [
+    "plunges",
+    "slides"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fd3223307dfa47ec": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Laredo Morning Times",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzY2VEpjSl80VHR4NFVtSkM0X2pYdkg4QUJ6dmhnNUFxWWFaUndrVVJZRFdQekdSa0owdGQ3V3llblB2eVgyR3JNckxxbHFXVW9nU3lsQkxsOTlkU29ra210TWpnWk5MNDZtSVlrRVpTVHgtS25MT0xKay0ydkNpbXRDNDFlQ3dQdS1iSVdqX1g3YjhSS0JFVE5lLTI1T1NFblZELWpVQmg1WnFRc1hZ?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Laredo Morning Times",
+   "published": 1796707159,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796707872,
+   "id": "fd3223307dfa47ec",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
+  },
+  "b42840265f59699f": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Ottumwa Courier",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUGhpUmUzZlkwWkpzWVRhdy1MTEUxSEhVYldHd3hmMHk3Mk02RHJrMTVVWUFPemQ3TVBuOG1NQTB4S0pURVpjcDRfS3dvbklMamdmb00yV0lxSTdwWHlhR0xrNXQ2T1BnOUEzRnIwc0hkZXoyaFgwUUJiU0RnbEtDT3U2aUl1TzlabGpUM2V5b3QzcHRld2JadU1DMzFnWk52NjBKUEVrRnQ2ekgzMmt5bjR1Vm5NV3NtZGxBS1Y5amtXWHZoTXpyNk5kQzk3cGxRM0tvVEdDclJHR1E4VUN6X2ZzT3JQRkQ5T3laaDdlYlI3ZmVYVHkxa1pmZEFmR1RDb2NDTWhPX2FuQ084Mmc?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Ottumwa Courier",
+   "published": 1796706066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796707872,
+   "id": "b42840265f59699f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
   }
  }
 }
