@@ -1,48 +1,5 @@
 {
  "articles": {
-  "e8adfb549660ec7a": {
-   "title": "SOL climbs around 9.5% after sharp recovery from recent market stress - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEFJNHZiOWFnZTdTNjkyc2hDbjV5RlFOZzJnTHB2T0NGbDdlV0JnYmczUjJRcVd0a0YzQ2dNZWZlSjFwSm9kUFlsM1hNSXpwQng3Z3V1ZjdNX0diNDZna3hxUDB0RTdfN0ZhTHQxOGtZQUZxN2trOEdTc0NBT190OENMX3hJLXVoNUJnQ0RVbmVWQVBaR2gybE1wSTgzVVQ4OGp3?oc=5",
-   "summary": "SOL climbs around 9.5% after sharp recovery from recent market stress Traders Union",
-   "published": 1796591732,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796592062,
-   "id": "e8adfb549660ec7a",
-   "score": 0.874,
-   "words": [
-    "climbs",
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3fcc146b8851c41": {
-   "title": "Cardano treasury: four proposals fall short of 67 percent - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaEo0YUxvZkZYMFhERktHVHZ2TTJmX3gwTWhZcTBqNDc4RDN3TWNEbmswbTlvdWhvMldldkZXQnRNZWZMWEpuU2RfVFpMRExUREFhakVBMGw2bUxka0F1MEFWQWhDYUUzQm9Qd0oydHB5MlNiNkZsVHd1TDBEbXF3aWV4S2xKRDA?oc=5",
-   "summary": "Cardano treasury: four proposals fall short of 67 percent CryptoTicker.io",
-   "published": 1796591771,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796592062,
-   "id": "c3fcc146b8851c41",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e6a618bffd6758ad": {
    "title": "Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
    "link": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit",
@@ -82,23 +39,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "99a9383ea8bbe578": {
-   "title": "Trump Blames Fed for 'Too High' Interest Rates, Demands Major Cuts - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQV3B6NHZuQ2w4eldITDhmWW90QzYxeFJONlVPbWZfTnZPYi1vSU82Zi1LU0pqUFdNYkxqMkhPNzhORWprNVBZakRxRnhEQWdMM2ZpaTRfcHlveFBaamtGSUJxNnJaNXc5YS05dl9n0gFmQVVfeXFMUE1DdGdlT1BsdUFKRzhzX0h0UERzeXFkZ1pCZ2ZXNlUzcFVvOC1LUTRobTYxVE1LbTZsTmRpZHYxYTJZVnNQd194cVZNeWpUMFJEdVNSM3pFYU8yeGxROC1jWldtVU1B?oc=5",
-   "summary": "Trump Blames Fed for 'Too High' Interest Rates, Demands Major Cuts SBS 뉴스",
-   "published": 1796591820,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796592671,
-   "id": "99a9383ea8bbe578",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -177,23 +117,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "bb5355f7c1f7fedf": {
-   "title": "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEFIazlCMHo2eWZTVzNpRUFncTBfR3Q1V0preDZselc1SngyWmxIRzFXTTBXRmQtYzdpc3NONmYtUy1NRE95YWdUSzJGSkpIUjMtaThsMjVkUVBGeXZEN2tXMTBma3JYYmVoeExwMU1YYm9uZ3NrZEljUnRiZERhYTJkemJnSG5VYWliZDRiWXBnYzRrdnc?oc=5",
-   "summary": "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines MLQ.ai",
-   "published": 1796592000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796593253,
-   "id": "bb5355f7c1f7fedf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "28f2fbdbd77dec41": {
    "title": "Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a \"Demand Shortage\" - BigGo Finance",
@@ -285,25 +208,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c709191a4018a528": {
-   "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjJZM1I2ZVJwV0hJLXcxMzRlRFZvblpVdFZNNFgzYkVZMjN6QUJWejIxS2RYUEFsSEl6QnhuYzc0SnlYMDRFYld0SWtucmRTTXJ1SlRGVXRFekdWX2ktcFJqZzhST1Z4dFFhOGtFbURMSGNlLW5mRDFWNlY2NmJad2tPWkt5R1R4ZXBkQTJLbGdrSzRzNkdRSndsVC1hZW45c2llZW04NGZoVnpDT2c?oc=5",
-   "summary": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks TIKR.com",
-   "published": 1796591475,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796594903,
-   "id": "c709191a4018a528",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1700,23 +1604,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "22d7162ac1ac75db": {
-   "title": "Jim Cramer says investors are overthinking Nvidia and Mag 7 stocks - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZjgyRzlGWUNUcTN2Ty1id3VPVlpQdVljOEFQbkFzMEdVR0JqSlhEX2pMY1l3WFliT1FyeU1DM2FmdHJFYmJrRXlvZ2hVWV9WRm1ETm5YaDlHSEZKR2YyWmZkR1JLVXoxamQzY1pRcDhDYW5ubnBWNFJMcU90YndvVHR1ZUxjUlhHbDdkdXJpTzI1aGo1NVc4?oc=5",
-   "summary": "Jim Cramer says investors are overthinking Nvidia and Mag 7 stocks TheStreet",
-   "published": 1796591820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796602258,
-   "id": "22d7162ac1ac75db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "eaa74fd05572329b": {
    "title": "Canada’s top bank names 3 chip stocks for the next ‘bottleneck’ - TheStreet",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTFhCNE8xZm13ZnVxbEFOdzJxVG82eXZBWlpGZ0JkRGJFdlphamcwUUJiREN1bGZfcTBVdnB4bzVPaFhrOGJ5dHBxZnMzVlAwWDNQN3hSYlc1bkI3c2hkSDNWOGRaVDUtUFBGSC1mN3M4czdoQXVJTHFVRzFnbnFadVRoSFZBV0ZUYVVWMXEwM3dFeGc?oc=5",
@@ -2860,23 +2747,6 @@
    "kind": "trhy",
    "first_seen": 1796606456,
    "id": "27b46f2bd32922e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c653cb74e6305734": {
-   "title": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPanlxcVNqSlh6Q1VMbUFRS0o0aEozTHhyTlZGbTRwcms4VTVtU3RYb3VpQXozNXpiTEh4UEFRaGkySi1XdVVWYi1FRm9GendLODZCeDJGVHpQMjZtZ3ZPQ0lZanhzNGp6VFk2S2JhcTZFYnF2ZFpuV3RRMXM1QWxpdVJtdEN2a2o5OGFtRXFFYXYwUkhrTDV4ejV1cnhXTlBObkc4MFpDejM4cXpBdmFiNVVLVFdGU1ZyZ1d5NGFZTURhdUZKeW1jTlItSVBVZmFmTkx3TFh4eW1EZw?oc=5",
-   "summary": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year TIKR.com",
-   "published": 1796591475,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796606456,
-   "id": "c653cb74e6305734",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5019,23 +4889,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6082202fc5ee03b": {
-   "title": "US Asks Three AI Giants to Pause Encryption Research - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYXRtSlhXV2hjWXJvSS1CXzdoMVpjNlBTV1NlNllCbklSZW41bUZVa1dzTzI0b2d4RlVFek1BNndGTmF0MTc2ODFqR2JlWko2OXYyb3F5U0NRM1JNZGQwNkc0Y0c3a2xEOGl5Smxla1o2cnZhLXB6MWZpODh2aWxZWjdNeDZwVFd3SlhFZG1fVG5mRVc4ZkE?oc=5",
-   "summary": "US Asks Three AI Giants to Pause Encryption Research Koin Bülteni",
-   "published": 1796591603,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796615902,
-   "id": "a6082202fc5ee03b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -43092,7 +42945,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6ec189593e9023c9": {
    "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit - Yahoo Finance",
@@ -44336,7 +44189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "73cc669f3391be32": {
    "title": "£10k invested in Nvidia stock a month ago is currently worth… - Yahoo Finance UK",
@@ -46330,7 +46183,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "41291ae1296e32d5": {
    "title": "Nvidia Stock Has a New Problem. Its Delayed Filing Could Raise Bigger Questions - TradingView",
@@ -55521,7 +55374,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "774f81c0e8ec0883": {
    "title": "New \"Fed News Agency\": Thursday's rate hike is \"a sure thing\", but the question is how many more times rates will be ra… - 深潮TechFlow",
@@ -62187,6 +62040,181 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "06ccc642d47ebf93": {
+   "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
+   "link": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
+   "summary": "Bitcoin Magazine Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy U.S. prosecutors said Tuesday that ringleader Kristijan Krstic agreed to pay at least $62 million in restitution to victims and to forfeit overseas properties and cryptocurrency, including more than 17 bitcoin and 2.2 million USDT. This post Architect of $62 Million Crypto and Bi",
+   "published": 1796764500,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "06ccc642d47ebf93",
+   "score": -0.995,
+   "words": [
+    "fraud"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e072fa297e2ec2ad": {
+   "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
+   "link": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
+   "summary": "▶ Bitcoin Magazine Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K Bitwise's Head of Europe Bradley Duke calls quantum computing \"the final boss for Bitcoin. This post Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796761806,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "e072fa297e2ec2ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3782efaac2c509c8": {
+   "title": "US Adds Megaspeed-Linked CEO to Nvidia Chip Case",
+   "link": "https://thedefiant.io/frontier/regulation/us-adds-megaspeed-linked-ceo-to-nvidia-chip-case",
+   "summary": "Supermicro says it blocked Megaspeed in February 2025 and was never a target of the investigation. Prosecutors allege orders continued through intermediaries.",
+   "published": 1796764728,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "3782efaac2c509c8",
+   "score": -0.245,
+   "words": [
+    "investigation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d215b6a8ffd045e3": {
+   "title": "Strive becomes the second-largest bitcoin holder - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ2p3NHlEVTNoa2VTNGxySjFuRjZ0cWdoX19KbDZFU3VUUkM2dkhyTlE1TUNuaFBnRW91NWxRTEZ5WW4yeHlCQzc3ZnR4TlFzM1dtZlVTemFZRjFXTFdUQlVpR0tuOHNjRnlrVnZVRl9ZUldwNXVOc20ydlNxTWdsZ09OalNoNXU5LWdkZQ?oc=5",
+   "summary": "Strive becomes the second-largest bitcoin holder Yahoo Finance",
+   "published": 1796763600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "d215b6a8ffd045e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4546715fec6a94e": {
+   "title": "Does the drop in Bitcoin mean it’s time to buy gold? - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWlM2YmZEb3VXX3JUS0FfVmRIZHlscVZlVEFnX3NZeS1jbUZjbmRuNmVnRUNaaXliWE5KSVhGeG1mVERSdXhDcDJXNTVPdnE0SG1ZendYTDNURVZRTGQtNGZJa3FwczNsX21jdGZMekFqTExtUFdwV3F1TS1KVzF0b01jVjdPZDJ5Rnczd2d2eDA?oc=5",
+   "summary": "Does the drop in Bitcoin mean it’s time to buy gold? New York Post",
+   "published": 1796758020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "f4546715fec6a94e",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e695caa255af6367": {
+   "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought The Dip At $41K - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZExkOXVzSmlEZjJ5RFZzVlVGT0FjNDF5NFFLeXV4SjFKTGw4cDFmWUljYkp1ZU9XbXFLLU5KOTBTUEs2NXhoTlBUb0dmMGNVaVhkVnZ3MmYzM09GRmFYNUt6NFBOeXFaV19VR2lzdEg4cnZEelNkZkJqX3A4Rlp3d2lKN1R5SHhOcW9RdHdUWVF6VVo4aFQ4SFNJbDBJZncxcVdvczFNTFNGUzVOcnRNWHdBQmZod3VjWDZkTDhBY1Y?oc=5",
+   "summary": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought The Dip At $41K Bitcoin Magazine",
+   "published": 1796761806,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "e695caa255af6367",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "968ddde9cec7e425": {
+   "title": "$1,200 in Dogecoin Today or $100 a Month Spread Over a Year: Which Could End Higher? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkthamkyM0F0SFRPR2tYMVhMWEtIVFY4ZXczSEEzM3doOWtvSE9Ua3dXMFdkY0JBZzlJMGY3bzZIVHk4WC1ubjJSYU5wOUppbHlmSzJPQ19PMUthMS1zLVVSS3BnLTVTU3BEVm1NX256QWxicW4yQUh6MGNFZ29xanJ2MEt1NEM5VmRndENrNk1qdFhzQ2ZKbGFyeXVSVGFYMVRkaE0xVVJXeDEwRXYtNlE0ODZCa2NobWxLUXNKcDRwQVUxUDZkN3RMR3dsd2RsaGxHMg?oc=5",
+   "summary": "$1,200 in Dogecoin Today or $100 a Month Spread Over a Year: Which Could End Higher? 24/7 Wall St.",
+   "published": 1796764260,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "968ddde9cec7e425",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b95104f147ceb1f": {
+   "title": "Cardano Weekly Transaction Fee Revenue Reaches $10,622, Chainspect Data Shows - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbHhTcE84aWJHdndjU3FtaXpUT20yZmlndzhXRVV6YTFJU1NscUVWZTJkQThPVWVZNmQ5aW5DY25FSE9MUWJ6dXJDNW90dGltSjNDbzdCS3NtZw?oc=5",
+   "summary": "Cardano Weekly Transaction Fee Revenue Reaches $10,622, Chainspect Data Shows Cryptonews.net",
+   "published": 1796764177,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796764864,
+   "id": "3b95104f147ceb1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8729b9d038368064": {
+   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemczeldCWEVVUkNiV2JveVdKSjFaR1BjZHhObml6Y2hCTGN0MElacldNai1TbnpNS3hHZ2FGVnhEVDNFMWw2TzN0cnVpZEVHTzlvSmwxdWJXc2lsVlJ2dGYxaXJ3ckNFMk9ISmRLTG9qQzkzZ2dUX1dZSEdhTjgtMk9MRGtjSWFTeU9rR1FGNThaVG9vNk0xbE1YdVZZUlpB?oc=5",
+   "summary": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) Yahoo Finance",
+   "published": 1796723161,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796764864,
+   "id": "8729b9d038368064",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
