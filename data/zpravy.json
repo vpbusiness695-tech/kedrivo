@@ -1,41 +1,5 @@
 {
  "articles": {
-  "4c39b0af726328e7": {
-   "title": "Outlook for Bitcoin and oil prices after major market swings - Ticker News",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWU1Tc0pyZkYxcU9jaHZYLThHM2M3SVdXdGdYVldraWIyd1h3TGlKdUVYTmd1RHFfMjJjNnY1c29pdFdVUDZhdk10V0NzY1JSMDd4VmNqeDcxdlYxZkRFbEFwMVItVVhkaW9VemtpVGVVZ1lSckt2a1RiaXlmR2txSk9mLUR2LWZVdWVZ?oc=5",
-   "summary": "Outlook for Bitcoin and oil prices after major market swings Ticker News",
-   "published": 1796598751,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796599259,
-   "id": "4c39b0af726328e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b056ba3a9a06b6db": {
-   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
-   "published": 1796599098,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796599879,
-   "id": "b056ba3a9a06b6db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a208f612f497219": {
    "title": "US Ether ETF Net Outflows Hit $957 Million in 14 Sessions",
    "link": "https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions",
@@ -55,26 +19,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "467e40ca7a38b447": {
-   "title": "Dogecoin news: DOGE back at 106 satoshi against Bitcoin - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3pKVFJvZjg4WXdlRlhhMjRzYTBma0ZrWTFlWmRLakNGT1ViMGY5ME40Z0IxSzdsVTVkRlVLVWg3RlpFWjhVeUFncVVqa2NlTlBSV1I5ajhRRW5oYTJveWhXQXpzd2dIeGt2V3VPUi1Zc0U5WFA0bFZIWWNVRm5DRU1R?oc=5",
-   "summary": "Dogecoin news: DOGE back at 106 satoshi against Bitcoin CryptoTicker.io",
-   "published": 1796599165,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796599879,
-   "id": "467e40ca7a38b447",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "732998711ad834b6": {
@@ -3136,25 +3080,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e72be0dcb4d68ed5": {
-   "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03bF9ZMzA2UXR1VjdXbnk3SlpSYXZhZnVuTVd1djJMbHVHVEFkcGRsNnh6Z0xiSDJTNW5SenVHczk4NlNvOGZTaEs4V2plYS1pS1lxXw?oc=5",
-   "summary": "Solana Price Today | Live SOL Price, Chart & Market Data Binance",
-   "published": 1796599173,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796614859,
-   "id": "e72be0dcb4d68ed5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "f4966a4b48095137": {
    "title": "US government wants oversight of AI cryptography work, Altman says - Crypto Briefing",
@@ -36653,7 +36578,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -36780,7 +36705,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -38146,7 +38071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9ff42575f19deb67": {
    "title": "Chainlink begins post-quantum upgrades, plans AI risk fixes by 2027 - Crypto Briefing",
@@ -39632,7 +39557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "308a3499ee5a6297": {
    "title": "Treasury yields little changed ahead of Fed’s December meeting - CNBC",
@@ -42875,7 +42800,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "bc53933f8e0d6aed": {
    "title": "Encryption fears: Is bitcoin facing an existential threat? - Yahoo Finance UK",
@@ -43010,7 +42935,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43508,7 +43433,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "996bb5bab96a9288": {
    "title": "FIGHT Price Forecast After a 20.19% Daily Gain: What Comes Next? - CoinGabbar",
@@ -45372,7 +45297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8ca138bcd7d17088": {
    "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -50428,7 +50353,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "edc32c4d3be42ef9": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - WFMZ.com",
@@ -50904,7 +50829,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "574363ff33164938": {
    "title": "Top Cardano Predictions as ADA Plunges 27% in a Month - CryptoPotato",
@@ -51269,7 +51194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "199ee9398a361515": {
    "title": "USDi Price (USDi/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52497,7 +52422,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "984e49607e878ce2": {
    "title": "Dogecoin price on Dec 8, 2026 at 8am EST Prediction Market - Robinhood",
@@ -55072,7 +54997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dbda7ff52d57b123": {
    "title": "Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo",
@@ -55530,7 +55455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6d09fc44a6e4943b": {
    "title": "ICE Is Adding USDC as Futures Margin. Where Does That Leave Ripple’s RLUSD? - 24/7 Wall St.",
@@ -56340,7 +56265,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -59744,7 +59669,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -61949,7 +61874,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f5958f1f3aaee2db": {
    "title": "SEC proposes crypto custody rules for broker-dealers - Crypto.news",
@@ -62258,7 +62183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -62458,7 +62383,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "24dd055461df6059": {
    "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
@@ -62950,7 +62875,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9756293a8c716dd0": {
    "title": "Why Meme Coins Can Rise So Fast - FinancialContent",
@@ -63094,6 +63019,99 @@
    "kind": "makro",
    "first_seen": 1796771450,
    "id": "8b7d9b1fd3804bfd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51b643362dc2160b": {
+   "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+   "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+   "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
+   "published": 1796771700,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796772060,
+   "id": "51b643362dc2160b",
+   "score": -0.291,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f819e0ba7de0130a": {
+   "title": "Crypto rout rattles investors as Hong Kong positions itself as digital asset hub - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSkxlazBvMU90Ym1MSjQzVGhpZ3BPMkdiUGRqYmJ0eENyb3dSX2V5NFJzeW9LbFFmRkJQTmdObTAxOVFFblR3bUxSWFE0YU1mZ3BfQ0w4VUlFVzVZcHo2VFYweFJISHloZmNhUnl1ZXBVUG41Wk5HQ05WY2RpcDd3UWE4TnRGcVdDVjgycVZkR2luOWNEbm1kUVg0aEtfVWpLTkd6RnQ5M3lPSUVvZ3N3MmRUV2c1TTBfOHhNOHI5UlExUE1INkRGYlVEdnVoQ0hFNV85dzZTX3hTbkI1bFpLamlScThEVlpkYlFmSlhCOU5odUswTUpkX1BEaw?oc=5",
+   "summary": "Crypto rout rattles investors as Hong Kong positions itself as digital asset hub South China Morning Post",
+   "published": 1796770815,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796772060,
+   "id": "f819e0ba7de0130a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2890333bb5b3bf7f": {
+   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQY2I3dk14eUZBQTkwZE9YQ3ZPWDlFZ213RndUdjZMYTRVMzBwQWV6U3FfSWpIalltdTBwRmlqWWx0ZkloX1FIaWRqWmhYYVF1cHVHOUVyX3ByWVNGRnpkS2dmbWh2dTBuUl84akV1UzFoR2hDU0ZkZFBQbE5uamVrRUdlTlZtS1hQdHNiVUR4dkZvQnlPRXNLQ3pIdFpmUkFfRTVrVFNVeVlfZDlTTy0ydWFUWFFaZGZqSG1GYm45LVlSNnlwRDQzbllrUDYtOXo2QXJVVXFPbWxsLXdCRHkyYWZCOERxUFl0TG9XdEN5OHJMcGhQSklnWFZfekJQc0RUQU9WMk1jVGtKUDZSWE52UUtKZW14bHR1MXVoNGF1TUxNekVWVmNaR1pPWDR4VTg?oc=5",
+   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
+   "published": 1796768485,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796772060,
+   "id": "2890333bb5b3bf7f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5642d102f731097f": {
+   "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HV3FFQlV3OFFicHYyRG1JVDkzMkRwc1h2Zm45dE1iTkktVVdlZmYzOHpxMzc3NFJVVjBSV21wZFNvb2N1UE1GWnRHY0pzdVdjOFlGNUJ4Q0s?oc=5",
+   "summary": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage Cryptonews.net",
+   "published": 1796771981,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796772060,
+   "id": "5642d102f731097f",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d8a2019dc04b5cd6": {
+   "title": "Hawks Circle as Fed Rate Decision Lands Wednesday: 10 Stocks to Watch - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEJFTUFZUldMS0ZHWHhkMkYxRmxweXQ4UlhvVUlaN2ZKdkVNLVpfTER3LTBIS01qQkF2eVc4aHg0YUN4eVR1d2ZMUHU3Qlp6MG5zTDZ6SWkwYkVNcVg1YUIzU3hWMDNqVDllQXg4dTl1LUJZa3U0WlpPSGQzdmRsMXJFVzh4ZmVtd1ZVdTdlZjRxOGJsOEFsTEFnQzE0c0xPUGV6VDhNY3dnQUtudnRER2xGWlBVV09NMEh4T1Q5bUowY0U?oc=5",
+   "summary": "Hawks Circle as Fed Rate Decision Lands Wednesday: 10 Stocks to Watch Benzinga",
+   "published": 1796771276,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796772060,
+   "id": "d8a2019dc04b5cd6",
    "score": 0.0,
    "words": [],
    "coins": [],

@@ -28,16 +28,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "AVAX-short": {
-   "coin": "AVAX",
-   "direction": "short",
-   "since": 1796512260,
-   "until": 1796519460,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
@@ -90,16 +80,6 @@
      39
     ]
    ],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
-  "BNB-short": {
-   "coin": "BNB",
-   "direction": "short",
-   "since": 1796512260,
-   "until": 1796519460,
-   "status": false,
-   "trades": [],
    "confirm_ts": null,
    "confirm_price": null
   },
