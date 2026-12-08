@@ -41,23 +41,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "888cce8a8c9d05a7": {
-   "title": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3pJR0oyZDFvTVhKb1ZOUm1ZU01nMjB4bTRWTkdJa3F6VU82VDVTamstY0steTJWc3lpbFEtNEhXNEFkSmI4V0tlaGFOOUtKLU5hYV9uZ1VGSVVMTmNBUjR4M3FGaTVrSHZQU1NHcm1fT2tFaE16WXhXS20xakxkVFhsSUxjM2MzVlQwOGl0Z1MtWWpwbFIwT3NWSDVXSmZENHFhZkJvNHQ5Y3R6d1pWa2ZFb0RyUXlUNDJGWUdzNUo1dE9ueDFLQ1BoalVScDFadGpv?oc=5",
-   "summary": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing. The Motley Fool",
-   "published": 1796555702,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796556623,
-   "id": "888cce8a8c9d05a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "c76f82cf29ba145d": {
    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
@@ -79,27 +62,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d2bc7ad3bd8b37c1": {
-   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Times Leader",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2dkdlBVakVRYTFsRThzSWpoS1VSYktJeGE2TkNRM1BURUZSenlkMmE5M3VKQlNwSk1VMThpbjBLVnU5azlmUVR5UGZGcTl1TXRLTDR5VENLZlRHNWRzREhjYllWWkRaNllPakstOWl4RTdJUTRiQkkxdlhxTzRhd1hRemdnN0hSS1FUWUw2cGxLczBuM0gyQURQZ0tGVTZSZG5wYVpZd1RnS2lUNVFVSFJFMFV0V2h2RVoxbkpMNVU?oc=5",
-   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply Times Leader",
-   "published": 1796555460,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796557258,
-   "id": "d2bc7ad3bd8b37c1",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "666f36c0ba840969": {
    "title": "Bitcoin could crash another 55% to $20K by Q3 2027, CoinEx founder warns - Crypto News",
@@ -358,25 +320,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "831d33a9d53d972a": {
-   "title": "UTXO Management Just Locked Bitcoin In A Post-Quantum Vault - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWW44a0kyRXVCQXdjeDAtQXE3SVFxTXh1Z0RuV2lrNFozTFdfTW1jcjlrWW1QSElOVFZzWkdSUTFvSUljVkc0YVRxUXBxd3Y0cWVPd2pVUC1iRVlTRGxCWG14Q0RVQjU0R20wdHg4TlpWMV9TdnRSWVBZT1JnQ1h6RWJNbF9VSndqZ2U2ckM2WnpLWElHR191c3Nn?oc=5",
-   "summary": "UTXO Management Just Locked Bitcoin In A Post-Quantum Vault Bitcoin Magazine",
-   "published": 1796555917,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796559055,
-   "id": "831d33a9d53d972a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "53b369943d4d9c05": {
    "title": "‘No Immediate Threat’: Bitcoin Recovers to $45,000 - www.trendingtopics.eu",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53RG8zRWdvVlljeG5yRU5EODlzMGVxSFdLRjdRQzR2ejhacjBGTkFIV25MYVVNX0lZSF9uTjFMQUpaOFhrc2s3bVV1LV8yYWRCdFVweFJUVVNUaHlqTGJrd0RtaGd3NVZZYUdYT2QwNXlBSW1SekJ1cHdXbnlFZw?oc=5",
@@ -620,25 +563,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 43
-  },
-  "5a94c399bed37f79": {
-   "title": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility? - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXNFZlhWb3BWRjNpd0d4cXVMVzVyOTFiaTFNdzlFbEh3emZKYmxvdi1uX01TcVFVdXdVeWtwcnRnSmxDdExyWjVmOXlXNjVlQ1E5aXduM0Vicm9Nbm5yTENrM05SbkRYeTZuNl9NX3J6Z3BaUFhjTjUxUmZQeFZqYmE0MTdYLVJER1plNkd4LUpmVXhGNVE?oc=5",
-   "summary": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility? CryptoPotato",
-   "published": 1796555700,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796559656,
-   "id": "5a94c399bed37f79",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b6b02af2ffb19f2d": {
    "title": "XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance",
@@ -3547,23 +3471,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0a4321b0e49bf697": {
-   "title": "Investors Spotlight Economic Data as Rupiah Weakens - Tempo.co English",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVNzZU53TER4RlBHNWlQX1RHTE9oU2IxVUozR09QZW9zYUVoT09lQlJGRU5WaDExVnhiRHZXMXhjQldITjhNNTNUUWZQanpmQnNIcTlhd2paNzVwdUxBc0gzcmtRZW1mT1Y4NHZmbW16dG1LaHZZRjAwTHNHLTE4dFJJR040WHIzUlZZbg?oc=5",
-   "summary": "Investors Spotlight Economic Data as Rupiah Weakens Tempo.co English",
-   "published": 1796555589,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796569853,
-   "id": "0a4321b0e49bf697",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "043549a482c6e670": {
    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
    "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
@@ -3957,27 +3864,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "ca2b4609ea2eb1b3": {
-   "title": "XRP price prediction: 94 million XRP sit in open contracts on OKX, 18 percent more than before the crash - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1hMU3JoLW1jMl9yOUFRWC03OVlGYzVCYWh2cDgxdGdOa0JxQzhNMzNsWlllc3BIMjNtOTRJTDAwa2dmVzJCcDljNmNza2VNSDE0VGdIVmpoZndvQ0s4RU5lcWo5QnZHZWNYZS04UHRHZEtlS3JoMWlvMm9yZXdfenZTOA?oc=5",
-   "summary": "XRP price prediction: 94 million XRP sit in open contracts on OKX, 18 percent more than before the crash CryptoTicker.io",
-   "published": 1796555732,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796571653,
-   "id": "ca2b4609ea2eb1b3",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "507d829ba96f7fdb": {
@@ -6386,25 +6272,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "30f3b88bb1812909": {
-   "title": "Ethereum to PHP (ETH/PHP) Today | 1 ETH to PHP Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SQTZhcF81ODNGVXJjUVFETTNTOGEtcEt3TFpJb0xQWFRTbjA5OGRUWWkzQ3ZNN1huRjZuNlNxNWN4OEtSdl9FelB0MXFGNkpIMlBaV3lSUUQwU2FX?oc=5",
-   "summary": "Ethereum to PHP (ETH/PHP) Today | 1 ETH to PHP Live Rate & Calculator Binance",
-   "published": 1796555482,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796577657,
-   "id": "30f3b88bb1812909",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
-  },
   "cacd27f9d4bced83": {
    "title": "Selling ETH Over The \"Quantum Crash\", But Few Have Seen This Idea (NYSEARCA:ETH) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU1hM000R1BDalQta3lrT0lxWXZ2WFhRcERfdHV4clB5emFDNDVZdnpSaXpFV0dUUzF4M1hhSEpSZ3pRYU5hQXl2UFpjcy1ub3h0clk0bGNqUEhDQmRUeG5sc2hBajVNQjlGcW5iTTlzX3ZHdmNqUktleFk1TFYwUVZ2VGxJUFdkWlpXRnlOdFFLWHZsSVJOMjFzWlR2b19oclZrSHd0ZGx5OUhQdTZ6NlJhZDF2YUdVQ3pEcWdDWjE3NjM2VUQ0?oc=5",
@@ -6647,25 +6514,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "356f701b0ad6348d": {
-   "title": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZFZUNkg1MS1BUEVhTmloMV9DTXhuRUdqSEtaaU42bnlFTVJaUTBBd0RsV3p0c3cydVc3LVBoTHJNQ0MtWnB0cktCb3ctLXJLSl9oNVFuaGp4aHVBRTNTN2lVenRPU3Y5TnBhRzg4NkFwR0l2X2FxN1VoOA?oc=5",
-   "summary": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k Bitcoin Magazine",
-   "published": 1796556019,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796578268,
-   "id": "356f701b0ad6348d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -41808,7 +41656,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e039d143b8efc481": {
    "title": "Binance, Coinbase move 383,000 BTC from quantum-exposed addresses in security shift - Crypto Briefing",
@@ -42173,7 +42021,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "44f303f6ce9e1512": {
    "title": "ZK Teams Scramble After Ethereum Foundation Declares BN254 Insecure - Yahoo Tech",
@@ -42997,7 +42845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "66fb7548dc03606e": {
    "title": "DeFi Development extends Solana buying streak to 13 weeks as shares fall 40% in a month - PrimeXBT",
@@ -44159,7 +44007,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3898afc94879511e": {
    "title": "Coinbase Plans to Move European Cash Accounts to Luxembourg - Koin Bülteni",
@@ -48471,7 +48319,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "83f1f839df52cc48": {
    "title": "Bitcoin and Altcoins: Market Overview (December 7, 2026) - Koin Bülteni",
@@ -49416,7 +49264,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0901890dfc51506d": {
    "title": "Chainlink Launches 24/7 Tokenized Stock Pricing, With Aave as Launch Partner - CoinMarketCap",
@@ -50108,7 +49956,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
@@ -55711,7 +55559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f665c18f9951ea39": {
    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
@@ -56693,7 +56541,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fb34d3bec1ee48f7": {
    "title": "Buy Ethereum in Russian Federation | How to Buy ETH with Credit & Debit Card - Changelly",
@@ -57218,7 +57066,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "aeae4dc6e4b3974e": {
    "title": "DAC8 Explained: 5 Things EU Crypto Users Should Know About the New Tax Reporting Rules - TechBullion",
@@ -57897,6 +57745,142 @@
    "coins": [],
    "macro": false,
    "big": false
+  },
+  "caf2042e60ddf4e1": {
+   "title": "Bitcoin Developers Reveal New Plan to Protect BTC From Quantum Attacks",
+   "link": "https://bitcoinist.com/bitcoin-quantum-upgrade/",
+   "summary": "Bitcoin developers have outlined a new security upgrade designed to protect BTC from emerging cryptographic threats. The plan introduces a backup spending option, but the fate of older Bitcoin holdings remains unresolved.",
+   "published": 1796728665,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796728863,
+   "id": "caf2042e60ddf4e1",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7282c9c66c5c4c64": {
+   "title": "Bitcoin’s quantum upgrade takes shape as banks lag on migration - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeXlUb3FhZ1ZGeTBsWXNxNmVJdG5kVmNaVzFUZktuSXBqcXpHdDBpdW9ublBEZWZLSWYtZHcwTG9Vay1odzdKWkFCUTk4U0hadDh3UG9ORXZnNzdoSFp6U21wMzZOSDVWWG5KYnNKTEg5TTJydUp6Tzhqay1qTFZyOUl0c1hRQXZnc2JpcUhjNWNkWVJhcHNHZm1zQlp4c3d3WDRYY2hCaEx6cDlQamhEeWQ4cUwxZnJ6X0xEeVNrSXVFWmVyUTRHVGRjQ0pLMDA?oc=5",
+   "summary": "Bitcoin’s quantum upgrade takes shape as banks lag on migration CoinDesk",
+   "published": 1796728507,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796728863,
+   "id": "7282c9c66c5c4c64",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "904eca1b00b1d5aa": {
+   "title": "Bram Cohen Design Shrinks Post-Quantum Bitcoin Signatures by 41% - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLczd2d1U2Y0xRODVGckV3YUY4cjlmdWdDUEFXZUdWR1VzNHBVYThaY3dSZHNNYW5uLWpjNml1Y0M0ckxaRlR5RWx1LXIxUV9tbmdQSmctUmtBMm1DWV9hZ293?oc=5",
+   "summary": "Bram Cohen Design Shrinks Post-Quantum Bitcoin Signatures by 41% Bitbo",
+   "published": 1796727600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796728863,
+   "id": "904eca1b00b1d5aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67c384667446f288": {
+   "title": "Ethereum Price Forecast: BitMine adds to holdings despite quantum computing-driven sell-off - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZnR6V2lYa1dmN2VELWhHTFhzLXRocFpacTd1LUNHanZqRDlyZ0RZTTkwUTIyNDFlZ2htcnRzcHBYWFVIOUtWNlZ5R1JfVEdvdWRWQWVhZEFMQmdHNXVlNjRxdGFrd1pEbWJ6eF80VnBydUVNV2pzZUszVUpUczRJY1JPelRCLUkwaC1WODJmakNzd3ZwZjJCdXU0U3VlOXFFYWtCQm5WaVBqVEN4V2hYQ05vRVFUaTFDVm9Kekhxd2c1U1NrakJVV1pMa3ZGWnJTZGVRaUNTdGVkblBtZ0VMVQ?oc=5",
+   "summary": "Ethereum Price Forecast: BitMine adds to holdings despite quantum computing-driven sell-off www.tmgm.com",
+   "published": 1796672954,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796728863,
+   "id": "67c384667446f288",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "833cfb0482292f65": {
+   "title": "Is Binance Regulated, and by Whom? Jurisdiction Guide - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGk4OFRZZG51eFoyNWt4bmVTdEs4ZUJ0cGpIeXJjY3dvQlJ4cE1RTkFuSmFKM1RQQ0tPajN2bVJhYk05WXpzSlNoODg5cnN0OHBieUZMeEZOOXZGbmtKTHE3YWQ0UE5kdlN2Vi0ycHpHS25DdlJMVlFXN3M2WDJ3WXJ5MjZyYzJVMUt0QUxlWkZjN20yVGVqWWlmYy1KZ0J1QzM4RnBjaVdLbDNGR3ppVnVNYmhXRjFXY3dWWnNMVGc2ODQ?oc=5",
+   "summary": "Is Binance Regulated, and by Whom? Jurisdiction Guide Business Upturn",
+   "published": 1796710583,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796728863,
+   "id": "833cfb0482292f65",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7656503c25306e30": {
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+   "summary": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang CNBC",
+   "published": 1796727601,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796728863,
+   "id": "7656503c25306e30",
+   "score": -0.291,
+   "words": [
+    "losses",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3c92e5245305b62": {
+   "title": "FTSE 100 flat as banks, miners offset consumer staples ahead of Fed decision - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
+   "summary": "FTSE 100 flat as banks, miners offset consumer staples ahead of Fed decision Reuters",
+   "published": 1796727807,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796728863,
+   "id": "b3c92e5245305b62",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
