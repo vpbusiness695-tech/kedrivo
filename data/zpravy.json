@@ -22963,7 +22963,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4fc272f0e81155ca": {
    "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
@@ -27079,7 +27079,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "17b9ac26c7f6a256": {
    "title": "CIA Director Ratcliffe says Jensen Huang should have disclosed Megaspeed relationship - Crypto Briefing",
@@ -42085,7 +42085,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b0d13dce809a09a1": {
    "title": "Current price of Bitcoin for December 7, 2026 - Fortune",
@@ -42795,7 +42795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a073662584ed23a": {
    "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan - Yahoo Finance",
@@ -43096,7 +43096,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cfadc635e1274a07": {
    "title": "Ripple Partner Joins Morgan Stanley and Nasdaq in Blockchain Project Seturion - TradingView",
@@ -46638,7 +46638,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dde7701a087f4d58": {
    "title": "3 Bank Stocks to Watch if Fed Rates Stay Higher for Longer - Yahoo Finance",
@@ -49552,7 +49552,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "44e37b497e0057a3": {
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
@@ -50046,7 +50046,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "d407daaa776a3eb2": {
    "title": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions - BigGo Finance",
@@ -55986,6 +55986,225 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "71129d98b1810693": {
+   "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
+   "link": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
+   "summary": "▶ Bitcoin Magazine Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot Former Fed insider Danielle DiMartino Booth says the most important headline for Fed policymakers right now is that \"it looks like the credit markets are freezing. This post Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot first appeared on Bitcoin Magazine and is written by ",
+   "published": 1796686208,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "71129d98b1810693",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07467486891c8b4f": {
+   "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
+   "link": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/",
+   "summary": "Buyer-initiated volume stayed below its usual share on Binance’s XRP/USDT pair, while buyers led on Gate in FMchart’s later reading. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796688627,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "07467486891c8b4f",
+   "score": 0.462,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b302aa1ab8face1": {
+   "title": "Bitcoin Price Taps $48K After 9 Red Weeks Tie the 2022 Record - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjNlamd5NElQRHBMdTRZeFZiWE5FZW1vOGVlSmMwSzZHMnJHekJ0ZVVVcFpYWEdIa2JxOFkwX05PZ0tFdUNGYk9rQ0U2NHVJX21iWGtwWGs3MDFOdkQ0Sl9VMFY5Sm5vdEtlLWtJNFNEY2d0Rkdkd3J1T0dqNGhjWjVkRi0zSWdmNVNWczdndGF1Q2NsNDRGdVlWaDhOekExSE53?oc=5",
+   "summary": "Bitcoin Price Taps $48K After 9 Red Weeks Tie the 2022 Record Bitcoin News",
+   "published": 1796681224,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "7b302aa1ab8face1",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bee4c2ceb23beb0": {
+   "title": "Strategy Buys 500 More Bitcoin as Paper Losses Hit $24.4 Billion - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVRMN0Z1SVBPVm4xYlJzejRoWHVWUjU2R3UtRVpiQTctYUNPd0thNU02aGotLXoyV2dTZjQwWm5RaVZCSXZnLU5QUGI5dld5ZXZWZ2NxNkFuUkRFOGpab21IbzY5M2l4VC11eVp6T0tEYUY5QklpTWhCYldnUGRaQ2NhX3lBdUI5Y1hZbUxmSkVIYnNicWQ5TDlHZHpDdUxSbU5N?oc=5",
+   "summary": "Strategy Buys 500 More Bitcoin as Paper Losses Hit $24.4 Billion Bitcoin News",
+   "published": 1796682600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "4bee4c2ceb23beb0",
+   "score": 0.0,
+   "words": [
+    "buys",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a370f6cfe0c42017": {
+   "title": "Ethereum Developers Propose Quantum-Resistant Signatures, Detail Validator Cryptography Shift - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tREhSbENyQVJxVWZsSEd6YXVGS2ZUNTVORTMxNzV3aEloa2NjVV9yYmVCOFBTZTItSWpCcU13Z1BCdlMwRnRwMmNBTF9DV0J2V0JIdQ?oc=5",
+   "summary": "Ethereum Developers Propose Quantum-Resistant Signatures, Detail Validator Cryptography Shift bloomingbit",
+   "published": 1796689031,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "a370f6cfe0c42017",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "822fbe2cf08e3005": {
+   "title": "DeFi Development extends Solana buying streak to 13 weeks - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGtCenYwOWVkeEM1SGlpcWlnYldHT19qQ0ltZFZIdW04Z2N3bTVTa1dLYVJ0azkyZnJVdzJnWlZxTmQ5RWFxZ0NjSDhrcVJrUm1wZkJ4U045WlpSNDVnS0RBRzlXWkNwSFg4SFduVWVuWE5ob29idEx1eTViUGxmRFNIbHc4aVIyOXdEMEgwWWc?oc=5",
+   "summary": "DeFi Development extends Solana buying streak to 13 weeks grafa.com",
+   "published": 1796688425,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "822fbe2cf08e3005",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0a8748a4786dce19": {
+   "title": "Can Solana clear $62.29 as its daily trend stays bearish? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNUtDNUFiVk9GWW9TcHZMT25INTY1OXY5c3VGOWlod3pGcVg0RXB4dUZLczFBNTNqUm1XeVZuZF8tb0YzS25pazZVblJwN0g2SExGTWFVSzFHVjQ?oc=5",
+   "summary": "Can Solana clear $62.29 as its daily trend stays bearish? Cryptonews.net",
+   "published": 1796688939,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "0a8748a4786dce19",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "caa664a5de28080a": {
+   "title": "Dogecoin Price Prediction: Meme Coin Stalls as ETF Inflows Hit Zero - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3lHSlpKeDU3azB5UWJ6UlRoLUVxNjdSLVdIa2c2dlVXYzdrUTRQRW9URkJ0QklLcWl6c25jSDlRTVRGTkV4V09nOWdPWU9UZzRJbVpTZEpxNmxLa01IcktuSTZSaXlBT2JrWl9VWU9JMjNlUmJ3aE1xbGk0MGM4QUhFYVNSSTlaU2xmMzFEQUd3R19MTGtKTWZrOHk2QQ?oc=5",
+   "summary": "Dogecoin Price Prediction: Meme Coin Stalls as ETF Inflows Hit Zero openPR.com",
+   "published": 1796688520,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796689256,
+   "id": "caa664a5de28080a",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5ea65fe1d994747c": {
+   "title": "NCUA final GENIUS Act stablecoin rule enters OIRA review - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaU5HOW5sVzJEOC0yYVpRMV9rTGdPMlFnd3hMSU5fWDRnV25rVjd6U1U2MDR4aTdOQ0swOHRUcVpBeGU2cUVXU1hfRXFNaGdCZlZOLW9lS1BSWlBZanctMUtjM1ZWdjlnMVZ3RWtvVTJuUGI0WVdXSm9lS2Rkb0ZjNjR1ZXpDQQ?oc=5",
+   "summary": "NCUA final GENIUS Act stablecoin rule enters OIRA review Cryptonews",
+   "published": 1796681962,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796689256,
+   "id": "5ea65fe1d994747c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0da20eb2c87aa377": {
+   "title": "Kalshi asks Supreme Court to delay Sports Prediction Markets case pending new CFTC Rules - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NdHhGbWlFZGRqM1E1ZmFsaFE5T1NjY1R0R1E1cmJPUTNROU45bnBSQV9GaFBjdVRpT0hXdDRUVW1GNGRxWW9HemozYk4tVFktdDVIMFRxTVdSVUNoaEhjMHFFRUMwTEEyMWwtYnR1ZWV0ajVLWGdaUmZnRmdTUQ?oc=5",
+   "summary": "Kalshi asks Supreme Court to delay Sports Prediction Markets case pending new CFTC Rules Cryptopolitan",
+   "published": 1796688597,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796689256,
+   "id": "0da20eb2c87aa377",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "694b1b33b5348d6c": {
+   "title": "Watch Crossmark's Bob Doll Expects Fed Rate Hike, Year-End Market Rally - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2hlNE5BeVQ4aUE3dFJWaUZaaWUtTVJYQmotZ1htQTRtaE9VV3RUUUc2enRpRHpqNG44VG55TUtwNGc1a2g0NlgycHVYeXBhSkhjVHU1aTFSanB4YlhNZ19BZ2tIbU44aUxweV93Vk5TNkRIN1F2MFNwOTNMSklLYng1M2o0aVlDSkhMZUljUkJRSmI3OHpIZnRkRWw3ZHhBVGZsRXNuZE1XNjhy?oc=5",
+   "summary": "Watch Crossmark's Bob Doll Expects Fed Rate Hike, Year-End Market Rally Bloomberg.com",
+   "published": 1796659316,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796689256,
+   "id": "694b1b33b5348d6c",
+   "score": -0.149,
+   "words": [
+    "rally",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
