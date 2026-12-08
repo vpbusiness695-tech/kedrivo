@@ -1,127 +1,5 @@
 {
  "articles": {
-  "32f6712663854844": {
-   "title": "Bitcoin Drops Below $41K on Encryption Fears - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1dkZTZuMDF6bkRNWlUtNTcweTdtZEtjRHNJdFVQUV81R1RwMVdkYkNwYXRGQzFQeXNRYi1qZERtczVLMlFiYkxNRTRiWm9XWmxwV3NTeXgxZXNaQ1FqMmtJOV9hWE93dDc0THU0Sk1ULVBSVGo4aWl0TEJGZEFtbXZMU1J5UWU0eGlXVDVVdHg?oc=5",
-   "summary": "Bitcoin Drops Below $41K on Encryption Fears Briefs Finance",
-   "published": 1796527320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796527862,
-   "id": "32f6712663854844",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9d7c76245071bb3c": {
-   "title": "Solana handled 42% of on-chain tokenized equity... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSm0ydGU0QWVPcTRKYjBOTG1fNGZuN3RaNkdPYTZKZWxfeHB0WXZtWkl5WlBzU1hDN0EwOHdHbUZHYUpLVWVNa0JUaGdjc3lLUEY1dlFkdFgwWnMtSjJMUkZxc1VHSllLMHZCRHdjMzQyRDZwcVk4bVBLVTZLYUZ1SC1EbWJ2eTJ3Ry1rX2dmYVVuVGc?oc=5",
-   "summary": "Solana handled 42% of on-chain tokenized equity... Pluang",
-   "published": 1796527475,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796527862,
-   "id": "9d7c76245071bb3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7030f822801d55b5": {
-   "title": "Ripple Accelerates Quantum-Safe Plan for XRP - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZHFnLUtiTGdzaWszY19odkY1cjRvVnBRZmEybTVZUHduN0F3b1pBYjVHZFpmcXZ6M2JoQnlqZTRaY2pXemJNZmsyVjh2ZEU3aEdKbWJpUkN3NkhLSmNDMTlGMmRacFpWOVdERG5tNy1CVi00YUY3Z3hHTWxFN3VGemVCME5PWDhtRjBzZG9iTjVVZw?oc=5",
-   "summary": "Ripple Accelerates Quantum-Safe Plan for XRP Briefs Finance",
-   "published": 1796527620,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796527862,
-   "id": "7030f822801d55b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f99c33c683b152ee": {
-   "title": "Ripple accelerates quantum-safe upgrade plan to 2027 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HUDYyc0x5V01ZYUtWWC1hY2VyMWR4ejloVGtFektHTEVFY3JwSkpWUUhCRW41Tk5QSmd3V2IxVFVvbXBDakVGbTR1QUdvRzFMTmR6NmY0ZXhCdEpCYU1yOUQ1ZVo0SDhKT0cwM01rU1I?oc=5",
-   "summary": "Ripple accelerates quantum-safe upgrade plan to 2027 Crypto Briefing",
-   "published": 1796527273,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796527862,
-   "id": "f99c33c683b152ee",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7c930eff40723e5": {
-   "title": "Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout - Korea JoongAng Daily",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0FXUi1pSmMxLVVUMDB3Mk1zbG12bzhWQXRxZV9QYjNVbTBwR3k4M3lRdU1md3FtLXhoN19yeU5VLUdidm13MzNRc2M1MjVzNFhfYjZTdHJzM0o4T3hrTTcxX2FES3E0Ny1UckhrSW5BUnA0cU9oUExHUHlhbzZoMjNEWXdmSEVsSE8xQXV6cWVDd0dteldDTXhod1pWUFNZWnQ0amh2Rm4yY29sbFU5YVBacXRPR0wtdk0wUGREUTcwT3lv?oc=5",
-   "summary": "Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout Korea JoongAng Daily",
-   "published": 1796527789,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "c7c930eff40723e5",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "27893f5e2aa50319": {
-   "title": "NSA Warning Sends Bitcoin Tumbling - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWmxTSWZyMnc2V2x2QTBoa3pvc3pacXFLX21NRTVQTFkzeEtNc0dBYkU5dDQwR3l2eWZsc1B3RnQyTktHWGx6a3dwSkd1NFFSY1BuNWdXTnE3UEZsYmZUYnE2LVFOdXp3OTBGVFNWaFBoM1ZaZ09hTmJBdVB1a3AyMUlPRk9CQlVjdmNiYm9oR3E5dw?oc=5",
-   "summary": "NSA Warning Sends Bitcoin Tumbling Briefs Finance",
-   "published": 1796527740,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "27893f5e2aa50319",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4ebacbac14ea5822": {
    "title": "Bitcoin Drops Below $50,000 Amid Panic - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVBfX05vb0lsaHN5UkdJRGZSMThvLW9Va3JNYlhTN19laUxWUE9BalVIUFFUaWRVNFNUVFJaa1FYbmw2OTNDeVVydkw5WjJCS1VKQThnOHhUalFNOE9WUGI1RmZ5RXk0STVrUkxBQ0dvX0dUT1ZycC1id0JSYmhHbUhtQkxKMUZoUFRXd0RuQ2lkQQ?oc=5",
@@ -143,44 +21,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "93c063cb5b616766": {
-   "title": "Trump Media's $200M Bitcoin Loan at Risk - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHZUS21XZ2tXXzRjQ3QxQVFMUGg3c2JzZG5DcTV1UmpxR052Ym8zMHdwWk15UnpPenZ2dGREWU9zVW53SHJHSWZtUGVaaXdnaUczQUlhUVowTXFNQUhCUFYxWXRLaDV2azg4ZVdCUUUyQmdFRnF0M1NON1M1bnNFenM4NWZUUkRrQklaT0p6emx5UQ?oc=5",
-   "summary": "Trump Media's $200M Bitcoin Loan at Risk Briefs Finance",
-   "published": 1796527440,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "93c063cb5b616766",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "f66359fc2d27fe9b": {
-   "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWIzZ3paVEVybVp1UVNndFZKa1YzYjVTWWhiTGZMSVZaVVN3SHZqeGRPdEg1a1NTOXRIM1VDOEhYZS1ZZlhXRlBRVHRZd0liV3k0QnNJOU96eDRWa1RvbjBZR3RCUVRyeTlTMVluVFlPT0M1UFJaNzc3dFNvVFNHQXZZNlZBNjdfVXkyc01Lc1JQRU5vdlpMeE1KMWF4Mno0eUVBUjFMNTJMY2pLbWhz?oc=5",
-   "summary": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? The Motley Fool",
-   "published": 1796527560,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796528457,
-   "id": "f66359fc2d27fe9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "7bf083fae9a503c1": {
    "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing",
@@ -219,25 +59,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f44c5c0c7fe91e42": {
-   "title": "Ethereum leads the blockchain push toward quantum-safe cryptography - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNVpmZlA1OE5zU0YyMG50dnZ1emY4bmc2ejM5LXM1TU11Mndja3dwOFo4UUdBdHNISDNkb0FudGlpQlNPRVU0Zk9kcHBUZENEUy1QNzRhSTQ0NEpHOTB6b29lV2c2akUxRHRpek5xb25ZelFnMGZtVTRTSnlpalhHbkN3M09KM0JTNmp0QmdnSEo3REUxbGZYc3lLTGpnWmFXWUplOWJJbWRGV2gwSmRFNWpXTHh4bVl6UDFqcXJVXzBFTE5ZT0xZSkRLekw?oc=5",
-   "summary": "Ethereum leads the blockchain push toward quantum-safe cryptography TradingView",
-   "published": 1796527860,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796529058,
-   "id": "f44c5c0c7fe91e42",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "77c7473381a94eba": {
    "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
@@ -598,25 +419,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d7b10039f84523e8": {
-   "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0tSSU9yNm5DNkcxTkFHMW51bFR5eWhKY0RVc1AyZ0lySjMzeFJBbTZWbm5vallJbVVocm0tdy0yclRKZzdOLUQyQzRUaGpjMjEwNHNVT0dBQ1lHTzVpWkJWTGMwRjJfamRpVzAxUVM4X0lpVHN3V3JTeTdWdUJPWklXMDZYNVEwdEJ4VEZLRzZNTjhLNUZ1VFkwUXRuRll6MHp4R0tqSUJKb1BGZDlkSEtyYUdVV3QtdEp2M1Z3?oc=5",
-   "summary": "Is Solana the Crypto to Beat in 2027? The Globe and Mail",
-   "published": 1796527664,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796530852,
-   "id": "d7b10039f84523e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "d9ecf52de06d3346": {
    "title": "Could Ethereum Be Among the Best Bets to Survive the Quantum Threat? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRC1EUWktMmtOZWYtUEZpcVA1ektvSDVRYlhST1ZmSEJ1UGFmYjNUVGFBb1RHc0hrQzBrVGsxU01BeGZoUEZRVEpPNGxWUU1OQ3pFR0RHbGVDclQ2R05CV0h4M2VlR21LOVY2bFgwT1BNZWlHWFFlc3hITVFIY25PSzgtWDFSVlIxVFhFUHM3SFE0Zy1RUUhNOTRna1B1R01UWHduLTVILUd1QUM5SkdkTXI1SEstNV82QVhzdHNKUDlJTVhkTmEtQ2lPUEdkVkZjbklxZ3NjNzNKUHE3Z04tcGxJbDd0NGM?oc=5",
@@ -794,25 +596,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "46691eb933d24558": {
-   "title": "Is Solana the Crypto to Beat in 2027? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50VlBjNTNpUHRfMlkzRHRaY28tT1FFcmVRa3RjUllDYnFHMTdaZDc5cHZHZ0NrbGRBektzUXY5OXNjZkQ4OUZoeklIWWwyRGlrdFhuMThoRS0wMFBoRURRWW9qS2RzZw?oc=5",
-   "summary": "Is Solana the Crypto to Beat in 2027? Nasdaq",
-   "published": 1796527620,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796531480,
-   "id": "46691eb933d24558",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "10013211ed4f9cda": {
    "title": "Is Solana the Crypto to Beat in 2027? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmZSbWE3aEcwenFMc1Y5Mk8zblZOc09PSVdaTi0zY1VubU9WbExrZzJKYkRONy1VMHBzcy1CQTBTb0k3UF9aV3FCMllVXzEteVRTNU1OQWFfVWQxVHVzNVJwNURuUmE3M0VnS05XdEJfZFdhYThDSWhjUmtEcEpSUzl3bElmaEVBcG1NNWZldEFORTdpbUhXZlpzZlBYYy0xZkxvZ0U2ZjVSN2hRSEgtLXAxbTJmZw?oc=5",
@@ -945,27 +728,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "171add40cab440cd": {
-   "title": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDhhVnhPX0RfZEZpQmdsaWNad2VZTDZHblJVbGFzRk83NFJvUG5UUGRYY1dmeTlicjVoWFVKNkgtSkZ0MXg5cTY1REY0QWRIVl9aQkdUM0xsZi1ENjFLZzd2TjZwZEs2bVVlUGlRbWFuT09vd1FpdURzdGdsRDVGTFpxLS1vbklOQzYwWEc0WHhreWJBbHhBQg?oc=5",
-   "summary": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January Yahoo Finance",
-   "published": 1796527800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796532067,
-   "id": "171add40cab440cd",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1361,25 +1123,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b54d2d7c07ecb463": {
-   "title": "Is Solana the Crypto to Beat in 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVV9WVzhTbXJYU2doX3h2RXZCMmJmaV9RLTFfamRJaVN5VjZsSGlWdC11ZzlOcmJHalVwalJUbVF2cTB5UHB1U2lBaW05Y2Z5WkJLMkd2eTNwcEJjOG1paTBuYm9VajB3UXYwSlVuZ3NDQzMtZ2FHZXIzZ2NkbWRJbmJhSUJKdld4eGxSUU05SEFQUQ?oc=5",
-   "summary": "Is Solana the Crypto to Beat in 2027? Yahoo Finance",
-   "published": 1796527620,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796535067,
-   "id": "b54d2d7c07ecb463",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ed9d4beeec9b86f0": {
    "title": "What the Fed’s December interest rate decision could mean for investors in 2027 - Al-Bawaba",
@@ -3150,23 +2893,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "65c80beb69f8837d": {
-   "title": "Binance CMO Eowyn Chen: payments, not trading, is Binance's biggest use case - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa29rTWVpZVJKVTktNHZmVGo5ZVd0QjhzbHBXU25sbkhCaXNmVlNpbDBMUUVjNTNpOXl2VGxzZ01NZ2VOLWlON2VHS1hveGlTUnhtV3dCUXZabzZXbXhjVmgyQnRxd01JQ044eEFid0dpc0JKRXRPeXFITUwxTlQ3aTVDZEZJUGczTkd0dHNucGxaU2R5RnhZbU1BckRIREFfa2NUSHA4aw?oc=5",
-   "summary": "Binance CMO Eowyn Chen: payments, not trading, is Binance's biggest use case CoinDesk",
-   "published": 1796527277,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796547013,
-   "id": "65c80beb69f8837d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -7537,25 +7263,6 @@
    "kind": "krypto",
    "first_seen": 1796564456,
    "id": "fcad14d3c5ad649d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "197dec8224df2371": {
-   "title": "Zilliqa Sets Dec. 18 Hard Fork Ahead of Ethereum Migration - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4YXo5WkVnY2sxODloeEszZXpzMFFZM2x2ZEUyMzB5aXRsZFlvVG94TTUyRXJVRkx1dWFqcDlFc2EzelVwS05RMW1kT3VqYlVnSk1ONjJBOVZMck0?oc=5",
-   "summary": "Zilliqa Sets Dec. 18 Hard Fork Ahead of Ethereum Migration TOKENPOST",
-   "published": 1796527440,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796564456,
-   "id": "197dec8224df2371",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -22084,25 +21791,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "263f23857c6ecadf": {
-   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanfSAYICQVVfeXFMTW5jQ0tQU3ByY29FLWNvenFSNFNqZUc4ZWNHZkN0TVI5Q3BYaTBpMzdtZkZYTWVJSEtjNmljMzZGU1UtSUpKeDFtVU1GZXl5bzQ0Uy1qT1NlYm5md0lkM3ZCd0Ytam43a3BqLXZYOTBENW5XenBteW1wc2k5UmVhZ0pZc21kdzdNWlpSb0ZMMFp3c3BNU3Rva3B0RzVfRnFWanNGdHg1ajBsdlRjLVNIRkxIVXl6VmJsUkhSeTBSOWdRSmdEeVdIQjlNcXJYVFhEOTZzSnBMX3U4elNaQkR3NVkxNENOZ1I2cjdSRXVKUXlrMUtTalFGVDVtX3NGU3BKQ2p3?oc=5",
-   "summary": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats The Indian Express",
-   "published": 1796527526,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796610054,
-   "id": "263f23857c6ecadf",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3b28dada2b468535": {
    "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeHFiVmI1aEd0TDNPXzZDTW1MWnBEWTdzN05rZk1QOTloUEpwWEwyWXJ4UDFiV0wySDZVaTl0VUNLeDJqZEFybmowVnZnMFYxUTJ1NDczUS1iSy04cjJFazlRelFWOTUxUWJJeHp6MU5ma2dacTJlaF9wLTdxNjdSRk9NT3NET0ZncXZqdTFaaE85YzF0ekswcFU1OGhUM2lWY1RZazJyU1NxSnhQckR1ejVVUGVKVkFVaW05Z0Q2OGU5UWRhMmhUMkJXTk14UkNXSks5YUF2NEc2QmdCMlFyNjl2MTFaaFp5aWc?oc=5",
@@ -23904,7 +23592,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "e9da5ad03cf786e1": {
    "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
@@ -24102,7 +23790,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "37a813f2034ceedc": {
    "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
@@ -24723,7 +24411,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6685f2707ac4f2a8": {
    "title": "Binance Announces Major Developments: Multimillion-Dollar Investment, Wallet Migration, and New Trading Decisions - Kriptofoni",
@@ -56759,6 +56447,46 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "b15b128aff547969": {
+   "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+   "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
+   "published": 1796700163,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796700673,
+   "id": "b15b128aff547969",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa336ee76e7c14bf": {
+   "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
+   "summary": "",
+   "published": 1796699722,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796700673,
+   "id": "fa336ee76e7c14bf",
+   "score": 0.462,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
