@@ -22,25 +22,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "9a26b51752c88c30": {
-   "title": "Claude AI Predicts How Much Dogecoin Could Realistically Be Worth by 2035 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGJ6RlprMWs2WV9HN2VVSDJRb0tKRUxjMVB4U1JqSzNvWjNoSV9selJ1azR3aEo4THlXME1JYkpDTnlKdUV6MXplc0hBbDlLc0hud1FQZnRaeEV4WWotUXQ3eWR2VEVBQURDejhSM1dOY2E4b1ZRQnVIcE1ac3h3eG5MNHk1ZWFCUXR6SEVCYl92SFFKbEE2d3JGZ0lzUWxKWVpySG8yYm5KS0hzNGlPaVJ2clJaUThEOGpacVBsSy0wVnB0eXhtNlpCWXU?oc=5",
-   "summary": "Claude AI Predicts How Much Dogecoin Could Realistically Be Worth by 2035 24/7 Wall St.",
-   "published": 1796595780,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796596861,
-   "id": "9a26b51752c88c30",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ec3cd722f848bff2": {
    "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks - Beinsure",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
@@ -111,25 +92,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e97dd85f9853547": {
-   "title": "Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tdTIyazBsQ0FNWDlIQW1UODlMT295N0VlUnBkUVFCLXZwQTdGNFJFSnpVQUZ6T1RDdEV1R3ZONWgxZnE3ZzRHeng5TTA1WmpZTFBIZnBBUi1OOWRFazNWNWhoa3E3SWZGTkpFNUNIV2U2dktfZlE?oc=5",
-   "summary": "Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap BigGo Finance",
-   "published": 1796595900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796598088,
-   "id": "0e97dd85f9853547",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -2972,23 +2934,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c487727c73dd184b": {
-   "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pd2V0RnJLM3E0QzVFd0VXMHhkTGFOaWpXblQxZHlJQmZDTHM0OWh2Z2VXUDJYaXduTjE3LWdjZ1RBME0yNjFQRG5USzZCcnZl?oc=5",
-   "summary": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796596179,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796611852,
-   "id": "c487727c73dd184b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "4c1e05dde1786e75": {
    "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMS3pXOEVIQ212ay1BNHYzem9BSnhZZ1JxS201T2xMSW5fUHFtTUFieE5RZkZjT2h3WlRLaXMxeVM0bVF6MEdQTmE5TmVzaGxhQkxnc1Q1bXZQcGdZT0RaMFlPUFA3b0lFeGNpWnUyYi1ibUxLQ0V3?oc=5",
@@ -4135,23 +4080,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "83adf9ff893bea92": {
-   "title": "NSA has quietly held back several unreleased AI models, Axios reports - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxR2lweUl1MzVXYUdMTy1EYTJ0WW0zblkwVThUNnlFQzVsQU9wRFdlczlYcFBMZTZ1eVRQZ0dMVE51d1hINTBBOVFTNDN2ZHhUTEVrZHd6Z1pEekhKWlhXblVvbmFneFAtNXZZdnZ0Yw?oc=5",
-   "summary": "NSA has quietly held back several unreleased AI models, Axios reports Crypto Briefing",
-   "published": 1796596034,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796616665,
-   "id": "83adf9ff893bea92",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -35398,7 +35326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c18f31fe19cdc8ec": {
    "title": "Tornado Cash after the BN254 warning: is your Ethereum at risk? - CryptoTicker.io",
@@ -51978,7 +51906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "339eb1c0efb9dde7": {
    "title": "Avalanche Powerful ML-DSA PoC Covers 3 Levels, 20-Byte - TronWeekly",
@@ -52285,7 +52213,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d00e64a798f5b104": {
    "title": "Bernie Moreno wants AI chips sold like fighter jets - Crypto Briefing",
@@ -52763,7 +52691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9cdaa38db7f2de95": {
    "title": "$20,000 to Build on Cardano: The DevEx Hackathon - Howl.Link",
@@ -62569,7 +62497,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "20e738482d49b03f": {
    "title": "Circle defeats medtech company's bid to recover $1 million in USDC lost to a typo - The Block",
@@ -62774,7 +62702,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c952fc62808d1c81": {
    "title": "TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
@@ -62833,7 +62761,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2500c01c1828ec30": {
    "title": "Bitcoin Brief Surge Above $48K, Volatility Looms - Briefs Finance",
@@ -62967,6 +62895,224 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00f8676d656d838c": {
+   "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa3Y5eFFXaEd5WHFKYUZpUUlZZW5heDd4WXJaUkhINVpqVlk2VDRPQmZjc2ZTTGw1ZjZGOFNaUHZCTldvOFktdUI1MDhlVWJXdnRDTUNacGNWeE1IaWk5YkVtVkNjVmFXWTJ6amV0UFk0dGFjdGlrbFJJQ3c5UF9IT1RUZG94d1JxeDZ4Yms1MEVPMG5R?oc=5",
+   "summary": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash? Yahoo Finance",
+   "published": 1796767621,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "00f8676d656d838c",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "f0dcf9c9e2f40567": {
+   "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho - The Block",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVNHNU5tNkFNNWNqX3BXVjZCTkdfOThqVkc2eWx3bnBselVvZDRtdFkzUU1xZS1qUW95SHNhTHA3MnZMaVBPaFFfZkFUb0t1RGRaUk0zZW9EQTlaWktOR0o3UUlXdHdrNzBVWk5pQ0RILW5lR1gtWHBhNUM1WHlSMUk1M0NNRVlFM2dYNnlfdUJVd1N1T2k5SnBBX05qcFFvdDkxWUJuNnlIYUhiWXc?oc=5",
+   "summary": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho The Block",
+   "published": 1796768160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "f0dcf9c9e2f40567",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2dc55308454f0657": {
+   "title": "GameStop Reports No Bitcoin at End of Third Quarter - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFI3b0dTZVRCYXAwbGxkOFdjLXByTlJHZW52c3VrVVpDbzhpZFNROU51MjN6d1B2UXlmbl95RFBHRlZYakhScUtEQTFOSGE0aC1LWVBBV3VVSE5YUk5ZMFRITVNrUFVESmVqdFZ4am1RNlBhT2FvcWVfUWpjamthQXRpZ1lKVkdSMlhObmEwaUE?oc=5",
+   "summary": "GameStop Reports No Bitcoin at End of Third Quarter The Defiant",
+   "published": 1796768642,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "2dc55308454f0657",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "13e8e6c607ffbd71": {
+   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+   "summary": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel Blockworks",
+   "published": 1796716812,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "13e8e6c607ffbd71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8618d07eb3e7376": {
+   "title": "Truflation Launches 24/7 Prediction Markets for Ethereum and Solana Staking Yields - FF News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0k0ek4yMlJpdUhCbm51TVNWVjYyZGlxaF9NTlBaMHpSZElGQmREM0p4dVJZZzVnZ0lkdkljZXlZbkF1WDNrckpHbzVhWDFqMzlEeFBzUkVEMXRTQjNWQ3hoUFFYMVJpQmYzY3ZIRTFUaVJ3Z1gwOE1WbEM4cUdfY1NUYWlOMzc1MEM2R1Q5eDNIb1lHMEltSjAyeGFjT1k?oc=5",
+   "summary": "Truflation Launches 24/7 Prediction Markets for Ethereum and Solana Staking Yields FF News",
+   "published": 1796768843,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "b8618d07eb3e7376",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95725188797679ec": {
+   "title": "Top Altcoins Price Outlook: Could Ripple, Cardano, and Solana face deeper losses as sellers retain the upper hand? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRTJTTlJJZzNNRHB1VTBEdkR0ZHR0VUhZYW5acWp1cWZoa05VYU5VMkhxOW5ybDZqR2dFV2p4eTh2WHZmVFBGTHA4TEUxM0tRczZPWm84aGVrRkJIQWRfNURIR3NjSVJ2NmlGZGZuRENQems1WXdUZE1WeWVLMkhIaE1nQjdnLVJoZERvelRSY2M2TldwTDYzTDVBRjVuM0xqYk9TbHVySkxvUXMzaDJjZ2RSbFlvSmh1R0M3QVZzXzVPWU94cEp4N296Ni1ZOXV6RFFBWlZoczY3eEVaZ0RoU3UyQzJqYWdCV3pXSmZoSnJuWWVVR096MXl1SFRGZw?oc=5",
+   "summary": "Top Altcoins Price Outlook: Could Ripple, Cardano, and Solana face deeper losses as sellers retain the upper hand? www.tmgm.com",
+   "published": 1796703255,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "95725188797679ec",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b76579baf2c7cab4": {
+   "title": "Ripple Price Prediction: Can XRP stage a bullish turnaround as quantum-resistance efforts advance? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON1JzOG0zcnUwd3c5cHhGc3lHZjkzakZ3V0RockFWVVN5YUFhSEJOdDhCNjZKcTBFckpBLURVUTdDMlcxcHJkeWxoV3pxbVVZQVNsTElpcUw3bXZDUlE5UG1hdWNSZWJBWEhwb1R6cFZxU0ZSQWRZcWVTWURLT3RKZ0xYNFVrWmJsaFd0aUlhcXlwWlRDdEtKa3dWWlFLZUF1NHpxS3I3YkV4Z2tCYTBqb19vTm9GRENqQmJPTW5pcERuR3pidDhQWlZrTzkweU5NcE02dXJueXVFUEtfaHQ3OXQ3aFM4Zw?oc=5",
+   "summary": "Ripple Price Prediction: Can XRP stage a bullish turnaround as quantum-resistance efforts advance? www.tmgm.com",
+   "published": 1796731582,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "b76579baf2c7cab4",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2820a61a1fb548d4": {
+   "title": "Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnhtVEZpaVNncWxqWlZsb3QtaG5NTGhTVzRzdC1GYkx3VU4xM3hDUWtLRDVUcG5nbERpSDhNSlBvZXZUVl81WGtZVmJrN3dZLUtMTlJETi1WTTZKQW5zSEVjZk9IY2oxaF93NnVqRkZ1S3ZwTzI2WDkyWWhxa285dU9lZU1FcUV5dWJmZQ?oc=5",
+   "summary": "Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796743080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "2820a61a1fb548d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24dd055461df6059": {
+   "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHlZTzRFdk1XN2Y0eFE2aUxQZU54UnlINERpb0R2Vjc5bE1MaHYxbVlCd1Z6TFA4dXBEOFdiWU82c2lRWjU2YTRLaXJCQWN3RjlkTG9mVVQ4amJtZGZFNldVVlRNaEpSNVE1X2NjaWRScjM1SmhCV25UVnBKMlFyRmVBd0Z2VWt3RHZnTEFwLVRwekQxOXQyWnh6d1dOVHp1TkthSDA5a2lNS0tUNkRHUjhpNGJUcTRJdGo0YWE3T1hZdlg2Z0xGempLMHBIOGFMblV6UHpSdHJnazg2aFJjcmk3MV96NGdHNWVB?oc=5",
+   "summary": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson www.tmgm.com",
+   "published": 1796744469,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "24dd055461df6059",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "83c48855616424d7": {
+   "title": "US gas prices tomorrow | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOXy1JRzdJNXhibVA3Zk5FSEM3NXFyT2ZhcW9hd3dwOVZJZ2duU3BxNHdFZ2oxRlM5UzFVX2FISWNjcTNjUVNYYkI4ZS1qN09SVF9wNUVLdHJuS1dZRkFiRUhuVWFUbmFuYXl1THZDaFZMMGRxMjJnbGtNOHhla3dreC1KVndFNjd4ejVYTWdFSXZRaDdPa1Q0WGlmbWxUNmFSc01RUFZZdms?oc=5",
+   "summary": "US gas prices tomorrow | Prediction Markets Coinbase",
+   "published": 1796754032,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "83c48855616424d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f0953d287d74ba0": {
+   "title": "What’s Behind a Token? New Platform Lists More Than 9,700 Products - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXlJRll6T3lpVll0Q3Q1N0RYWHZjcnJkUzBMWld5ZzkyTm5qVkMycF90U2o5WFQycVEyT2V1aFdoZmJvcnFKbVBIMXdPaVl6N2VJSUFMcVJTUzlFbkc0eHA5cGhtaGJ5V3pySkRsZ1BYU0tGNnYzWWluUW12WVVpeEV1UEhNMXhTNkJ3UlE5a0dja3VHT01Ud0VDRXQyc1pIUlZlag?oc=5",
+   "summary": "What’s Behind a Token? New Platform Lists More Than 9,700 Products Koin Bülteni",
+   "published": 1796737582,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796769071,
+   "id": "1f0953d287d74ba0",
+   "score": 0.422,
+   "words": [
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
