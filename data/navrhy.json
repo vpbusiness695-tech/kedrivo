@@ -1,5 +1,5 @@
 {
- "next_id": 144,
+ "next_id": 145,
  "items": {
   "1": {
    "coin": "SOL",
@@ -15847,6 +15847,117 @@
    "closed_ts": 1796658061,
    "tracked": true,
    "trade_id": 135
+  },
+  "144": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 76,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 19.2,
+    "RSI": 6.3,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 19",
+   "entry": 46594,
+   "sl": 47213.18645770437,
+   "tp1": 45665.22031344345,
+   "tp2": 45355.627084591266,
+   "tp": 45355.627084591266,
+   "sl_dist": 619.1864577043657,
+   "qty": 0.02818348259712838,
+   "notional": 1313.1811881305998,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BTC −0,16 (144 zpráv za 24 h)",
+    "trend: cena 46 594 $ pod 50h průměrem 47 423 $ (−1,75 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 412,79 $ (0,89 %)",
+    "riziko trhu: 🟡 Střední (43/100)"
+   ],
+   "reason_short": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
+   "news": [
+    {
+     "title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVA3N1ZMLU4xQ3JCUUpBdm8zNUtOckNhQllVTUtVMW0ycVlGY0FPVkVQT29tRnZnRDFaNk1md3FLS0hJNmhObGItNW5CbjFPd0NkZWJqVHVZOGE2TnVqdmFVSTYtVEVXaW0zYVR6OUtTRHBZdTJUeDRqUjkwR3RJT3pHSzV3Q0lUenV6Mi1fWkNVMFlZSjlIWkt4czdaOXR6VXJna0sxZnhjUQ?oc=5",
+     "source": "Google News: solana",
+     "score": -0.978,
+     "count": 1
+    },
+    {
+     "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+     "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+     "source": "Decrypt",
+     "score": -0.892,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 213 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 423 $.",
+   "ts": 1796744461,
+   "valid_until": 1796751661,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 47422.81,
+   "rsi": 34.639335932968905,
+   "signal_type": "zpravy",
+   "atr": 412.79097180291046,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 16,
+    "winrate": 43.8,
+    "winrate_low": 25.8,
+    "kelly": null,
+    "why": "zatím neověřeno – 16/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1313.18
+   },
+   "id": "144",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    2205
+   ],
+   "checked_ts": 1796744461,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>46 594 $</b>\nStop-loss: <b>47 213 $</b> (1,5 × ATR)\nCíl 1: <b>45 665 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>45 356 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 16/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02818 BTC ≈ 1 313,18 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVA3N1ZMLU4xQ3JCUUpBdm8zNUtOckNhQllVTUtVMW0ycVlGY0FPVkVQT29tRnZnRDFaNk1md3FLS0hJNmhObGItNW5CbjFPd0NkZWJqVHVZOGE2TnVqdmFVSTYtVEVXaW0zYVR6OUtTRHBZdTJUeDRqUjkwR3RJT3pHSzV3Q0lUenV6Mi1fWkNVMFlZSjlIWkt4czdaOXR6VXJna0sxZnhjUQ?oc=5\">Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing</a> (Google News: solana, −0,98)\n📰 <a href=\"https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero\">Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero</a> (Decrypt, −0,89, 2× zdroje)\n• sentiment BTC −0,16 (144 zpráv za 24 h)\n• trend: cena 46 594 $ pod 50h průměrem 47 423 $ (−1,75 %)\n• RSI 14: 35\n• ATR 14 h: 412,79 $ (0,89 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 213 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 423 $.\n⏳ Platí do 18:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 9×, úspěšnost 44 %, průměr +0,18R\n🥈 Druhý nejlepší: DOGE short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

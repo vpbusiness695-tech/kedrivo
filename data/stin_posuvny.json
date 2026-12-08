@@ -1,6 +1,64 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 70,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 46594,
+   "sl": 47213.18645770437,
+   "sl_initial": 47213.18645770437,
+   "tp1": 45665.22031344345,
+   "tp2": 45355.627084591266,
+   "tp": 45355.627084591266,
+   "qty": 0.030401919770913687,
+   "qty_open": 0.030401919770913687,
+   "risk_usd": 20.82,
+   "notional": 1416.55,
+   "entry_ts": 1796744461,
+   "checked": 1796744461,
+   "reason": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.99,
+   "last_price": 46594,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
+   "fees": 0.708274,
+   "slippage": 0.283309,
+   "funding": 0.0,
+   "funding_ts": 1796744461,
+   "trailing": true,
+   "atr": 412.79097180291046,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.82,
+   "orig": "papir:37"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -4967,14 +5025,14 @@
   ],
   [
    1796740863,
-   2461.3
+   2460.31
   ]
  ],
- "next_id": 70,
+ "next_id": 71,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796743883,
-  2461.3
+  1796744461,
+  2460.31
  ]
 }

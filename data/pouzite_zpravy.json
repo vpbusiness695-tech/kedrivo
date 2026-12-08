@@ -215,6 +215,14 @@
    "direction": "long",
    "ts": 1796655696,
    "trade_id": 36
+  },
+  {
+   "key": "bitcoin realized cap posts sharpest 30 day drop since the ftx crash",
+   "title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796744461,
+   "trade_id": 37
   }
  ],
  "moje": []

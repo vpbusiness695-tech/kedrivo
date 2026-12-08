@@ -16,15 +16,15 @@
    "risk_usd": 21.14,
    "notional": 1015.94,
    "entry_ts": 1796646679,
-   "checked": 1796743883,
+   "checked": 1796744461,
    "reason": "„Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK“; sentiment LTC +0,65 (8 zpráv za 24 h); trend: cena 34,96 $ nad 50h průměrem 34,40 $; RSI 14: 52",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.8,
-   "unrealized": 16.58,
-   "last_price": 35.17,
+   "unrealized": 16.15,
+   "last_price": 35.14,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.52,
    "notional": 593.7,
    "entry_ts": 1796655696,
-   "checked": 1796743883,
+   "checked": 1796744461,
    "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.27,
-   "unrealized": 8.91,
-   "last_price": 0.7874,
+   "unrealized": 7.73,
+   "last_price": 0.7843,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -114,6 +114,62 @@
    },
    "base_risk_usd": 21.04,
    "tp1_ts": 1796657940
+  },
+  {
+   "id": 37,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 46594,
+   "sl": 47213.18645770437,
+   "sl_initial": 47213.18645770437,
+   "tp1": 45665.22031344345,
+   "tp2": 45355.627084591266,
+   "tp": 45355.627084591266,
+   "qty": 0.030401919770913687,
+   "qty_open": 0.030401919770913687,
+   "risk_usd": 20.82,
+   "notional": 1416.55,
+   "entry_ts": 1796744461,
+   "checked": 1796744461,
+   "reason": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.99,
+   "last_price": 46594,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing",
+   "fees": 0.708274,
+   "slippage": 0.283309,
+   "funding": 0.0,
+   "funding_ts": 1796744461,
+   "trailing": false,
+   "atr": 412.79097180291046,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.82
   }
  ],
  "closed": [
@@ -2865,14 +2921,14 @@
   ],
   [
    1796740863,
-   2107.57
+   2104.97
   ]
  ],
- "next_id": 37,
+ "next_id": 38,
  "streak_reset": 1796657940,
  "pause_until": 1796744340,
  "equity_last": [
-  1796743883,
-  2107.57
+  1796744461,
+  2104.97
  ]
 }
