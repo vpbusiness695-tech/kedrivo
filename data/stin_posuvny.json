@@ -16,15 +16,15 @@
    "risk_usd": 20.82,
    "notional": 1416.55,
    "entry_ts": 1796744461,
-   "checked": 1796746259,
+   "checked": 1796746856,
    "reason": "„Bitcoin realized cap posts sharpest 30-day drop since the FTX crash - Crypto Briefing“; sentiment BTC −0,16 (144 zpráv za 24 h); trend: cena 46 594 $ pod 50h průměrem 47 423 $; RSI 14: 35",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.92,
-   "last_price": 46366.3,
+   "unrealized": 5.08,
+   "last_price": 46393.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.41,
    "notional": 692.68,
    "entry_ts": 1796745059,
-   "checked": 1796746259,
+   "checked": 1796746856,
    "reason": "„Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.ne“; sentiment SOL −0,19 (26 zpráv za 24 h); trend: cena 58,95 $ pod 50h průměrem 59,75 $; RSI 14: 31",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.79,
-   "last_price": 58.76,
+   "unrealized": -0.21,
+   "last_price": 58.93,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -5086,14 +5086,14 @@
   ],
   [
    1796745059,
-   2469.01
+   2466.17
   ]
  ],
  "next_id": 72,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796746259,
-  2469.01
+  1796746856,
+  2466.17
  ]
 }
