@@ -1,43 +1,5 @@
 {
  "articles": {
-  "7621cdc51b6524f1": {
-   "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUc0Q2NGOUFKcW9GNEVOU2JFY1cyTGRudHNrc0VMT3dVRURCMnByRzBpc3pXV2ZkOHA1cVM3U0tZU0NDU0xqcHJrX3g3UUcyTTZ5bzdua3loVzNJeE1oNnJpcXhhcTRNVG1uZUF1eGs3Q0dFS1UxWUVZQTIyeXAwRDB4MzBxVHM?oc=5",
-   "summary": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock CNBC",
-   "published": 1796589392,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796589657,
-   "id": "7621cdc51b6524f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "13fdfd969ffbd19a": {
-   "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
-   "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
-   "summary": "Espresso’s SegWit spend went through ordinary relay, and its 17-second laptop benchmark came from a separate test of the legacy design. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796589607,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796590254,
-   "id": "13fdfd969ffbd19a",
-   "score": -0.273,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9d4d6f17ac6c1304": {
    "title": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veTB6cFRoU0FhRmVTNm1xQ0thNzlQbDB6eDlobElxRy1uZElBUTlBTWo4YnBraHhqRXhMeHNPZDZ0QXI4c3JPLWVzNF90MGRIa1dranRIZkFGMlk?oc=5",
@@ -77,46 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1db9b623f68af1b5": {
-   "title": "How Much of Solana’s Staking Rewards Do SOL ETF Investors Actually Keep? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0RHam9IdnAwYTdDeWZYTERDWjIzZ1NnLXdISml3X3pKWkNuYWU2T0NUdUZsMUE5dl9OUk5rS0NkbGdRMTVJVUFLX0dfMUlqWmx3RktRekp6MUNvbW8wblVuendxMzJWWmNSZFNDUXctUGRHNTNHXzBpajU4WEcwM2ZtYVR4RDVmZzlLQndBa3paT2VJbFBkR0ZUNUVOdXFjblNYcTlqNTBYS3JPaEZYdjRkQTRnVUthQnhOdWhSQUQ3ZFJrWmZBXw?oc=5",
-   "summary": "How Much of Solana’s Staking Rewards Do SOL ETF Investors Actually Keep? 24/7 Wall St.",
-   "published": 1796589540,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796590254,
-   "id": "1db9b623f68af1b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "792f3b4e26996e41": {
-   "title": "Solana price forecast as network prepares for quantum security upgrade - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEZha0JrOXVuMnFUVGNadElEZWV2RUZHMlNQMlVsNEw3Q2pUYjNMRElHYnJnVlgzUmN3Smk5UGc3RWxnS2JSVFFCaFZXWUYxRUhwQUVRcXkybERoZUR4eURCal9MNm11d1ExWHMyNUlrT2hsVFZVTWxqdVpiRXhUZ1JQOUMyVWFzbDdDcGRjLUs5N3dvZlFHMjZwQzdPeE16YlE?oc=5",
-   "summary": "Solana price forecast as network prepares for quantum security upgrade CoinGape",
-   "published": 1796589571,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796590880,
-   "id": "792f3b4e26996e41",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "aaf1641ac6c84572": {
    "title": "Sunrise Brings Canton Coin (CC) to Solana Using LayerZero Technology - Cryptonews.net",
@@ -474,27 +396,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "5bef0122f7f5d311": {
-   "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYy13WHlrS1dkaDA3N1JnSXU0YXB3T1FzWlFyeXo2Q3plN1EwUDhHdnNTVmdUZEtfaDBubDhXRFlOZXFuaWkyTzRuRVQxaWVMZ2IzdlZsU3RPanZTVnc3VmZUZVgtQ2k5R054YXljNjZLTFpmMG5pVXhGQUNQdnlCbV9CYTV3dlQ2T2Jsc1EtSjk5ZEVVRzd5b181TnlPT2wwSXUxdnFDTGtNMUJl?oc=5",
-   "summary": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade CryptoSlate",
-   "published": 1796589607,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796592671,
-   "id": "5bef0122f7f5d311",
-   "score": -0.397,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "2d34efb5bbdb2271": {
    "title": "This Rare XRP Decade-Long Bullish Pattern Could Spark 2,244% Rocket Rally Toward $21.86, Analyst Asserts - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmcwbnBQaVZrLUV2NGdqZ3VBSnF4VGVqR3Mzc25FZ0FfV2tHbDRlak9mOEhYaTlGTnU2NHJkOVhvQThkSzZNZnRkWXRoR1hmQ1czSENpeFBSRDhMZGJIUDhfS29sMUdGQ0JhZVUtcC10ZlF1RF82Njk5dTQ2Qm1Nc0VRXzRDR0JsWFZGT05DY1k0LWV0amdVb1lEb1RWbEtLRGJublRwSFp3TTNjX3VXUTBfcGVreDAzbkFXbDhiWlJmajlxREtUYXl6cUNMTURpM0dRaQ?oc=5",
@@ -725,23 +626,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd4502a20dd2baeb": {
-   "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVUQtUjlGaGJKXzJMZ25vMERNdEwtSVA3SW1iY2dseXZrOC1IUFR1dk42SlBIUVhYcUNPbWNiV1dVcDAyaVFtN2FqUnRnSW0zNGlRX2RrOGFId0xSZDZyVm15Z1NLZVlMQXU4NFY3T1duX1pFenpwbEtWYy1wd1FtNXd3VFRtNnpSRzNfenJaZjI1cHBVUHNmbnUzNldTd2JKNHFPdVF0TFBlWWhnUGNydGMydkJGVUt4dGZvR1VCdkNZTnpLeWZBcjhXSVNXZ0JVSS11TVE4bWF1UHNLVFlVeVctcFJIUWVIT0MxUnZ2UHV0ZFExTTJoUW96NEtUaXRjb3BJ?oc=5",
-   "summary": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. The Globe and Mail",
-   "published": 1796589299,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796593855,
-   "id": "cd4502a20dd2baeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1968,25 +1852,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "ded4fa15e5dbfea3": {
-   "title": "Trump presses Fed for a big rate cut - India Tribune - Chicago",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHh0VHdDSDlscDJkamFLMzBBRks0blJTZnVxREJrVGtTX2ItYWI4SExkWENpY0k2eGFUTUNHY1lUSWRRZ01GNDB1a2M2R1BQMEtoakdzQ0dfNXlXR0Zxd1k4ZU5kQXNnaWxJdGtra2JjcXg4TkxGaER1Ym9HbFkxSEZfR1UyRzN4b2c?oc=5",
-   "summary": "Trump presses Fed for a big rate cut India Tribune - Chicago",
-   "published": 1796589297,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796601057,
-   "id": "ded4fa15e5dbfea3",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "cbc80ae278bdce5e": {
@@ -5034,25 +4899,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "73fecb66be27ab24": {
-   "title": "Ripple USD price today, RLUSD to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pNXhHR1M2YkNiMGNDc2d1WWNWY3VHVGw1aFBaTUxrNHhSb3BjRlVSdURjR0czZVpMb25QVkxMcml0NWZTZ0hJcS1vVXBmWnVqRlBLXzFZSmRvM3dT?oc=5",
-   "summary": "Ripple USD price today, RLUSD to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796589601,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796613658,
-   "id": "73fecb66be27ab24",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -32447,7 +32293,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a9770909e4421dc9": {
    "title": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back - Yahoo Finance",
@@ -32903,7 +32749,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "dfec1aa840ad0ceb": {
    "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower - Yahoo Finance",
@@ -32959,7 +32805,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9b2e8c4d03fc3cc8": {
    "title": "BitMine's Ethereum Treasury Hits 6.1 Million ETH, Nearly 5% of Supply - BigGo Finance",
@@ -33034,7 +32880,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "28b2c588e4619003": {
    "title": "Wedbush Remains Bullish on Nvidia Stock as Vera Rubin Heads to Orbit With SpaceX - Barchart.com",
@@ -33430,7 +33276,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bdcd0c9ad9ced63c": {
    "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% - Los Angeles Times",
@@ -33796,7 +33642,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "923370ade4a92cb6": {
    "title": "Will the Fed Raise Interest Rates This Week? - Investopedia",
@@ -49173,7 +49019,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b0b1dec33c57f755": {
    "title": "The Federal Reserve could be the stock market's next big problem - Yahoo Finance",
@@ -58212,7 +58058,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5cf60d83f003aa3f": {
    "title": "Could BitMine’s Stock Buybacks Slow Its Ethereum Accumulation? - 24/7 Wall St.",
@@ -61040,7 +60886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b2397ca32f26ac2a": {
    "title": "Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin - Futurism",
@@ -61078,7 +60924,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "fe6ce77679e94adc": {
    "title": "Solana Price Prediction: Losing This Key Support Could Push SOL to $25 - Yahoo Finance",
@@ -61654,7 +61500,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "45c84d202dfbae6d": {
    "title": "Copper climbs above $12,000 ahead of Fed rate decision - Investing.com",
@@ -61669,6 +61515,229 @@
    "words": [
     "climbs"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a7848c940389b39": {
+   "title": "Judge Rejects US Bid to Halt Utah’s Kalshi Enforcement",
+   "link": "https://thedefiant.io/news/regulation/judge-rejects-us-bid-to-halt-utah-s-kalshi-enforcement",
+   "summary": "Utah’s civil case can proceed, but criminal charges were already dismissed after Kalshi stopped users in the state from opening new positions.",
+   "published": 1796761821,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796762462,
+   "id": "0a7848c940389b39",
+   "score": -0.848,
+   "words": [
+    "charges",
+    "dismissed",
+    "halt",
+    "rejects"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "382d137f2909d5de": {
+   "title": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUZRQW02OEVYU3pTcXZDeUR6NUpuOXlEMWRrbUpyNUVjUHdtMG8xZV8yNHNNZWFodzBXcVQ3QnpzSWRhdjV4aGhJMVNNN2ttYzFocnZiSWxkQS1NbDBYa0lKdDdjU3J4U084U3puUWxOQmstZGFWcHFNUC15amZ3WFA5Q3dlOW1EY2xMQm95WDNmWWJfcVBMUU82N2tyZDlsd3NFRGVpRDd3TW4wZVFERlB2TmlEbkVtTGVsUkU2WDQ5bjd0cVBHVVNUVV96dHU5VzJsQkdBVE9VSjA?oc=5",
+   "summary": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses Yahoo Finance",
+   "published": 1796753972,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796762462,
+   "id": "382d137f2909d5de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "971393d1b0b73535": {
+   "title": "Avalanche Targets Quantum Threat With New Cryptographic Prototype - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZjR6LVlNeWJqQU0zTlpSSWk5VkY3LWptc2dWZTYzSlBMM0VVYmpFbWFSdFNaYXdVOXp1V0JkczVfaGdDOV9Ba0Q0RG4xVko1dWl3X2dmNVhQay16cjBXeVZhVU5naXlpUWY1QWlVeldVeFhRcGVjYUkza2lkXzBSSnFkTWJYSUc4VW9zSlNHNlF2TzM0VmxVc2pwblM1aVpOOVhFUQ?oc=5",
+   "summary": "Avalanche Targets Quantum Threat With New Cryptographic Prototype Bitcoin News",
+   "published": 1796758200,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796762462,
+   "id": "971393d1b0b73535",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e543416332375db9": {
+   "title": "ChatGPT predicts when Solana will surpass XRP's market cap - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZZllUTVVjQ01LQ3RwV0M3RnZ2UnV3Z2drMVlnVmIwRkZwU3ZlMHFlYS1jakljNWhuY2x3QW1ZLVZqX3VDNldBWnpPbDJiLXJsTUROVlR5UmZPRk0?oc=5",
+   "summary": "ChatGPT predicts when Solana will surpass XRP's market cap Cryptonews.net",
+   "published": 1796762053,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796762462,
+   "id": "e543416332375db9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "502d78068d9982f8": {
+   "title": "4 Altcoins Worth Watching After the Crypto Market Crash - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMC1fYzBFWFFOYXNIZnhvZG1MYjVKaEI3NDBLMWhyZzhmUG1wd2k5REd6aGpURjhmVGpiTE5yQlVkNjR6NjNJbDRkaUhPb3daOGVlQUo4eGlJMmo2bVF1UHNKYXVPQjRNYkVVUVNxUE9YSmx0eFRFOVliQ09CcndDQ25jT2U5Ym1xTEJibmRnZW9Ic1V3RzVLTWZUVk9NMEtZQVMtTHlYRnFOMElFSkc5S2o5bUM?oc=5",
+   "summary": "4 Altcoins Worth Watching After the Crypto Market Crash 24/7 Wall St.",
+   "published": 1796761980,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796762462,
+   "id": "502d78068d9982f8",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "352ee703627ddbec": {
+   "title": "Downtown Las Vegas casino Circa introduces crypto deposits for slots and table games - IAG – Inside Asian Gaming",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFZjSG4tQVBuTXdzUWZNRldVR0dVZlFJNU5nMWRycWZjTlcyWGVTbHliWUZJaVp5ZUVtb0RoWWVxVENMeGhwdjhlNTJMOWxwNktqeGxYdTZJV3ZLWEJIWTI3UEFjS3c5WHVtcE5nckV2bXdVd0tTb1hZdFQxUno5NGpNdTFQbVhUSnBNT21fei1CZ0NqbDNva013Y2w4WDdjcjA2NnMtSGNTbHh6eFo2cWg0YWo?oc=5",
+   "summary": "Downtown Las Vegas casino Circa introduces crypto deposits for slots and table games IAG – Inside Asian Gaming",
+   "published": 1796761483,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796762462,
+   "id": "352ee703627ddbec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6986b09ebe99871": {
+   "title": "DOL finalizes 401(k) rule easing path to private market investments - InvestmentNews",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkV1OWFiVEhXc19hM3hUSHNqOW1hbzdVV0RKdW94QUk3UEo3bU1ibEJKbUhJeVYzdVU5Y2RMLXk5X2pLWXQyS016d1RkUWZ4ZVQ4Q2MydUcyeTcyaDBFWFZ3dXZPLWswc05fb3BCSFpyY2Q0YTROc3JtdXg4ZUpmWHVadm82R1ZOMnl2N3lwbFJRZHRqaUFWbVEzeDEwamJldjZsOFpENlJQZ3B5UXM5RHoySkl2ZkpLS1lDTE1PVk4?oc=5",
+   "summary": "DOL finalizes 401(k) rule easing path to private market investments InvestmentNews",
+   "published": 1796754479,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796762462,
+   "id": "e6986b09ebe99871",
+   "score": 0.537,
+   "words": [
+    "easing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c7e2a8108afe917e": {
+   "title": "How the new 401(k) rule could bring crypto to more plans - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92UVlpLVZ4R0xnLVA3UXByMEx4UVh3ZHVzMUUzVGQ2YWJaTnYzUUdpVFpwam5yTEtobWFQVXNKaklEd0RtOWhGMXFHeDF6T2lvVVZ4aVo1WQ?oc=5",
+   "summary": "How the new 401(k) rule could bring crypto to more plans Crypto News",
+   "published": 1796746218,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796762462,
+   "id": "c7e2a8108afe917e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4511d642fd11eb2": {
+   "title": "Nvidia's stock reacted at each turn of the Jensen Huang scandal - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWtsN0pmankwM0ZkSnpRWFJvdFBzU1VXelJzQzdoUjRFX2pZQ29GeDdBYU5uWHEwdEFxcVhtbzdLZmVPeFhrb2dDal9HcUlnUFNVTDNiVHptNjU1eFJVVUZsdmZ2UWp3M0RiWGxHUnp4RlBhcEpRVU9QcHRKakVpa2wxRzlvelBVV1p3?oc=5",
+   "summary": "Nvidia's stock reacted at each turn of the Jensen Huang scandal qz.com",
+   "published": 1796761873,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796762462,
+   "id": "f4511d642fd11eb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca27f76b03cdaba5": {
+   "title": "Nvidia Is Now 2026’s Worst Chip Stock While Micron Races Ahead. Nvidia’s Earnings Don’t Explain Its Fall - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV252TFgyd3g2Slh3V09RMXJLTHRiOWlRRFNNR2N0eGhsY3VnM1phVjZqMURVLXRhMjVMM1Q2djFfMEdNOXVBSWR5NkFoSzN4Z2RpWWlzRjBZSmNDSml6ZlVUVVVjcDg4cjN5VmtPLU9BTHNjeTJTRmhyTmZzeGhVcXEzZ0wzN2R6MlpUOXA3dko1YklXQkJZT0dPaEpjcGxlU0xBX0NOaDJVd1RvaFNSSnpmbHhHUFpxQXhUQ0tkUXh0VHFfZEZVU2JuWmJwMmtnc1lxZVd3?oc=5",
+   "summary": "Nvidia Is Now 2026’s Worst Chip Stock While Micron Races Ahead. Nvidia’s Earnings Don’t Explain Its Fall TIKR.com",
+   "published": 1796757525,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796762462,
+   "id": "ca27f76b03cdaba5",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "915ab90e82af49f9": {
+   "title": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM1FLVXc4RUtabjU5RGJZeWpSSVB6ZU9RR0xJclZ6UmhHNXFUdy11NTNHZUttMndpNDlycnRnb3g3SWVPRDBfQVhrdlE5bFg0VkRBaG9VY1gxbXNKUFY5YWxsRnZhRkE4QllsYUhWclBOUUNJVUtqeVVJVjZxRU45RFY0dTVVcDRsV1E?oc=5",
+   "summary": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation Fortune",
+   "published": 1796761140,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796762462,
+   "id": "915ab90e82af49f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0bb3439a91576c8c": {
+   "title": "FDIC's Travis Hill: We're very focused on interest rate risk - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeW5MMnBiVmcwbXBYUzNxVDEyZFFYV2ZyMWpZVU5wMjV2MkV1T2JibkptWUlXM3FZYWtIV3JHVlU1LXBpRmtDN3hhNVRwNTJ1WmV0Yk9mcGpaeGJ4azVtNXYyUTJIVnJRQ0RYQ3NFcEpkWW9SZ2JRcXJXQmJoMk5vMG02M0hfcjhWTGlPbXRJVmVISlZ2Y3BWVzhBcy1wQjZ0dEE?oc=5",
+   "summary": "FDIC's Travis Hill: We're very focused on interest rate risk CNBC",
+   "published": 1796762126,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796762462,
+   "id": "0bb3439a91576c8c",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
