@@ -1,47 +1,5 @@
 {
  "articles": {
-  "2aea81164c0c9d61": {
-   "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
-   "link": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
-   "summary": "Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized.",
-   "published": 1796525270,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796526084,
-   "id": "2aea81164c0c9d61",
-   "score": -0.336,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd143d57271875c1": {
-   "title": "Scaramucci Says Bitcoin Can Overcome Quantum Threat With Security Upgrade - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXdTcXRoYl82M193c3pURmZidV84N3MtMFZGVWRxTFNBbXJ1OUhmaS1McFpDc3pZTDgyS0lQZUtKd2VFVVplMjc5UFNtYTNZS2JtV2VZZDBTQ1FVWi1fdzRJUGgybTZ4QXIxc1NRbVlPVnEtNi1wRG1TcE1MWktsSUIyYURKQUhjOTNkYUxpWjJkR1ZVOUhfQWZKRkJKTFZuemk4?oc=5",
-   "summary": "Scaramucci Says Bitcoin Can Overcome Quantum Threat With Security Upgrade Benzinga",
-   "published": 1796525458,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796526084,
-   "id": "bd143d57271875c1",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "87bdb8c920c0a4fa": {
    "title": "Iran Central Bank Restricts Bank Withdrawals at 8 Crypto Exchanges as Rial Plunges - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uZXBTdDZwOHQ0SnhaMzdaeGo0eXpONnJiZXAxUm5TeWFDM3prbDNtN0lLUS1rMzM4VW1Cd2hGVldhU1lzUUdrR3VQMXBBTUhpRlVnbg?oc=5",
@@ -55,23 +13,6 @@
    "words": [
     "plunges"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a96e692ad88c1bd": {
-   "title": "China weighs export curbs on YMTC's NAND bonding tech, putting Samsung and SK hynix deals at risk - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYOXQyR29PNEFMSVRRRzI0bmljcVhSQXpIWV9UazVQTmZFaWU3STI4RUV1a081aUhhY2Vfc2s3WFdkaTl1M0Vub3lIaGxHS0FPbjBjSl8ySHo0TE45bEhrS2s2NkRmYmxDMVdXbUlGSDRJaXBsUmNVdUt0dw?oc=5",
-   "summary": "China weighs export curbs on YMTC's NAND bonding tech, putting Samsung and SK hynix deals at risk Crypto Briefing",
-   "published": 1796525315,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796526084,
-   "id": "2a96e692ad88c1bd",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -1818,25 +1759,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 60
-  },
-  "b92bf8c7fc0fd0f6": {
-   "title": "Why events matter for developer tooling | Diego Mac of TxPipe explains: | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80NHZYNzFDenRkN0kweVNNTVExMkx6ZnhLdl9pQXJ3cEpjMjM3TDE2MmZ6MkJ3RGFDeGZN?oc=5",
-   "summary": "Why events matter for developer tooling | Diego Mac of TxPipe explains: | Cardano Feed Howl.Link",
-   "published": 1796525136,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796536889,
-   "id": "b92bf8c7fc0fd0f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1621caa6000c864a": {
    "title": "XRP price at Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -9426,25 +9348,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "846d202f49489b64": {
-   "title": "XRP Ledger Expands Beyond Payments as Lending Protocol Is Postponed - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wUmhJZHQwZzQtYlYtMlVobGt5Y2V3QmRpNUdMSElyWDdPQkpGeWZmc0RMcThfcUVYanllOHRTcERxLUpnMEJVV3ZsaHdveHc2WGxrc3l4dUItYjg?oc=5",
-   "summary": "XRP Ledger Expands Beyond Payments as Lending Protocol Is Postponed www.tokenpost.com",
-   "published": 1796525280,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796569853,
-   "id": "846d202f49489b64",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -41710,7 +41613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cfadc635e1274a07": {
    "title": "Ripple Partner Joins Morgan Stanley and Nasdaq in Blockchain Project Seturion - TradingView",
@@ -50822,7 +50725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "52eb6c086dca4894": {
    "title": "1 RECT to XRP - ReflectionAI to Ripple Live Exchange Rate - Bleap",
@@ -54721,7 +54624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a8748a4786dce19": {
    "title": "Can Solana clear $62.29 as its daily trend stays bearish? - Cryptonews.net",
@@ -56751,6 +56654,139 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "b2607db85268938c": {
+   "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
+   "link": "https://cryptoslate.com/who-actually-panicked-when-bitcoins-cryptography-came-under-threat/",
+   "summary": "The chart’s author credited Grok for the placements, and the two men’s public statements trace a dispute over Bitcoin’s cryptography. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796697638,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796698260,
+   "id": "b2607db85268938c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42fa0983d3f706d1": {
+   "title": "Michael Saylor Says Even a Billion Computers Would Need 10 Trillion Years to Crack One Bitcoin Key - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2tFZHk1MjhIeDZlS3FiemkxTzZoQ1MxbmlQVU8zaGpoOHNhdUpObFE4a2tDMDZSNHhCVURKbHBwVWVLSllSeFhhWEFLUkxrYThKMUpQQUNqaVJfV051VDVieThXaXRTOUozTXZJMGxCSW5WckhVS0xfNVdxakU2cXgwRTRZdnJCazFEa2Q4enQ2ZjByR2o1dEhtVVhXQQ?oc=5",
+   "summary": "Michael Saylor Says Even a Billion Computers Would Need 10 Trillion Years to Crack One Bitcoin Key Yahoo Finance",
+   "published": 1796672288,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796698260,
+   "id": "42fa0983d3f706d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6115681a6c53dadc": {
+   "title": "DeFi Development extends Solana buying streak to 13 weeks - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFo2ZUJBTm90VWk1WkYwcXU2dlExdDl5N09tR0VnYWpSQ0UxRG1Qb0htWWJTX3JocXI4OEZqR1VlWEdCcW9wT1dDclpnSXBoSXlOaEthaTNOVmsxVllMTi1WU0NQUWhDNlhXbTdsUEJLcTRNSDllN3RTZ3FqUzhWa0xnbVhmbDYtX1QzLXQ1Wi1hX2U1?oc=5",
+   "summary": "DeFi Development extends Solana buying streak to 13 weeks grafa.com",
+   "published": 1796688425,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796698260,
+   "id": "6115681a6c53dadc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6eee07f2b43613a6": {
+   "title": "What Would XRP Be Worth Today at Its Previous Peak Market Cap? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNG5GdzFjYXdlbUt2VnFocjdqMkNISkE0Ml9iNGp3dVpvVEZ0TndsQzk5VWJrSUozdTc5a0VnTkZ4U0tQaHhPWnNSS1dPc1NINHRCdW1qZXI1LU5zWC10UE41SnBOYmtiSFNkNVlURjMwY3dsd0tWUF9DNk5OeUMwSzYxa083R0ZVa2VuamVtTHdDRE9kVjU0NlZB?oc=5",
+   "summary": "What Would XRP Be Worth Today at Its Previous Peak Market Cap? Yahoo Finance",
+   "published": 1796675008,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796698260,
+   "id": "6eee07f2b43613a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cd5723d35549211d": {
+   "title": "India's RBI Pushes Crypto Ban as Tax Filings Show Wide Compliance Gaps - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjNOQVJYX1BUN1lLR1YyWmFMM1cyU2Jramt2MXNnaEpGVWQtV05xQ0lJTEYxN2RHTHdTWVYtOHpJY0J5SFF1azZvSUxWMXZhS2pmbHFOVTktaXhCRjVWSk1BbVc4NU9YS2hNcWxSODctSFBKR08zOW84VzBoY1BWRGFIUFJCNWdDdUhUR2FnYmxmTVk?oc=5",
+   "summary": "India's RBI Pushes Crypto Ban as Tax Filings Show Wide Compliance Gaps CoinMarketCap",
+   "published": 1796660529,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796698260,
+   "id": "cd5723d35549211d",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bb357d2677171359": {
+   "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUHRvb2xCeEpzeGFBVy1aVmZIa1hmT1ZWbVZaSVlnd3dhX1VGQ0FJVjkydTBLbXhmUmlzcERudVZuLVozemJoS0dnbnZBblN2TzczbmpUdnVaZ0ZkT0hGYU9sRGoxZF91RWpGNThHQnpjQTN0d3k4?oc=5",
+   "summary": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test Cryptonews",
+   "published": 1796681909,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796698260,
+   "id": "bb357d2677171359",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea8515a28d06949b": {
+   "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWNDQ3g1OUpMd3NaQXJyRUE5V0E4X3VOZWN5LWNGOUVYdUJBU1BPZHNLVU1MZjRmeEN3ZExIRUthZVNGQ1Z6Qk5YYm56TGYxRnlxclJFRU9sRVJMaGU2WTFFdFlRenVyUGxKLTVCMk9rN1h3MVlKczRkSTJMNkx4WGUzX1VPYlZCdUNoNURfRDBMTmwtc2tTWF9majAzb2lkbUUzUUs2dUtoN0txaFY3WjNyc3pRLXJYY1VqTg?oc=5",
+   "summary": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay Semafor",
+   "published": 1796696520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796698260,
+   "id": "ea8515a28d06949b",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
