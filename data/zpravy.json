@@ -32385,7 +32385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1420c27d21e7e667": {
    "title": "1 SAI to SOL - Sharpe AI to Solana Live Exchange Rate - Bleap",
@@ -55537,7 +55537,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0e3d0b15df40fa59": {
    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
@@ -55690,7 +55690,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0ee29b6452266ac2": {
    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
@@ -55875,7 +55875,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d512d3d6f508889d": {
    "title": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ - Bitcoinist.com",
@@ -55938,7 +55938,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cf46e83d725c2f9f": {
    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test - CoinDesk",
@@ -56111,7 +56111,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c156d963369a98fe": {
    "title": "Morning Bid: The Fed after 'peak Trump' - Reuters",
@@ -56129,6 +56129,124 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "2998caeaf7fd102a": {
+   "title": "Tornado Cash Users Pull 34,900 ETH After Ethereum Foundation Warning - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQkJTTHY2dzVxdVhCenY2N2tUU09SYjl2LXAwVGRfWTZXRW9IczVCWkR3THdPdUhGX1FfUmNOMm5DanJvb2VISXZwQ2lwUGF3eVhsS3N0cXB3TVlPNGFscU0yRy11dGtjN3VSSjRla1NqVVp4NG9WWTZiT0RCWDRpcnlrUldBd2hsOHFiaVNmYkxZZEk5S2gtc1lVVk95SEhRSnZrbThHRE1CMmZqdTRTX0xn?oc=5",
+   "summary": "Tornado Cash Users Pull 34,900 ETH After Ethereum Foundation Warning The Defiant",
+   "published": 1796703780,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796709469,
+   "id": "2998caeaf7fd102a",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a40f5c0556e112c": {
+   "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQkV4RnVKMnlPTkE1Q3ZpOTU1enZrNTdJLV9XVW9LYlVjZGdWaVFfdWxpRm9OWFVDZndIekdxekJUaHZ2b0Q2YUpXcVl6UkRjMG5rX1l0c0pVODVXQV9nNm1mZzVZa1ZZRVV2UmNTSTlCaFRXczZNZTdZNWx5dndPbWNDdEthNFl4Tm5LZTBJLW5JQTAxb0JGalpKQ01sWFY4WGxvMDdqVGZhQWxGZ1hyV3BKZklPVkw1TTZYRFNFX2paUjFjTWx1SkpESVZoSzlkN1U3NUxqWjg4RlBWdWJ5RGR3TWJqVzFpeEE?oc=5",
+   "summary": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low www.tmgm.com",
+   "published": 1796709437,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796709469,
+   "id": "9a40f5c0556e112c",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "814537719757c3f4": {
+   "title": "Bitcoin Developers Propose Two-Path Security Design: If One Is Disabled, the Other Can Be Used - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0pPMWFSdHJsM2FRUmd2OTdEZHRSUWR4T01xSk9IQzBZME5BTV9iSGtnWWpWRlczbXA2ZlF5WHR2cTNvbkNMNFpxay1Qd01TVERUMkdMWjlaWUNKbTVEajFIbm1KTnF0a0JPM182UTdEWnNPSk1kMDd6QlNiWTZGZVBDMGhqclFvcHZodThUVkV0NENUUG1JdVU3ekhONU5jREM5TnQ5UXU5dl9jSEtKNWRIcDhEOFVJRE1LblhuMjlsMFAtaW11TXpWYw?oc=5",
+   "summary": "Bitcoin Developers Propose Two-Path Security Design: If One Is Disabled, the Other Can Be Used Koin Bülteni",
+   "published": 1796694597,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796709469,
+   "id": "814537719757c3f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc23f58397d5eb7a": {
+   "title": "Bitcoin Miner Sells $175 Million in BTC, Prepares to Exit Mining - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTAxQlZGb2pfMUFOQ0pma25nR3M3NThEQTE1T1dKOTBsWDhyWjlwTXN0ellsRFQ3QUFYVG1uanVlZlVzdkp4dXgtNUlHOWh2eGFsWmtzTWdRdURPcGpaV2pReXN2WDdQN3Q4VTU0a1Z1V25jYU8zS1J5MzJDa3lBUl9VUU1wRUZHTWVWWDNRaUp1emx4OWlWX3lTMVYzQzlGdWJN?oc=5",
+   "summary": "Bitcoin Miner Sells $175 Million in BTC, Prepares to Exit Mining Koin Bülteni",
+   "published": 1796696043,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796709469,
+   "id": "dc23f58397d5eb7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4744cf2792238511": {
+   "title": "Fed Rate Hike Expected as Global Markets Move Past 'Peak Trump' - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MRlhqNjFpQTAyUVFURUNlNy01TVlHUC1PMk5rdzFQWm1ZaklSbENBNjBiRklTYVRwNE9UZjM5YlhvazlnUGU1LVlWUm1aSzgyT3RmZjFQWl9iU0ExcktKZENvVGJlRXNrU29qLWFZTjE0WFFzSHc?oc=5",
+   "summary": "Fed Rate Hike Expected as Global Markets Move Past 'Peak Trump' Global Banking & Finance Review",
+   "published": 1796708778,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796709469,
+   "id": "4744cf2792238511",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "28140671abecfd22": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Goshen News",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOFVpTDgxdlhQeElHQXVkbExEU0VPd0xwcXdUZXAyS3N5LUlfWXpVTTZBRlZqbnFkZVo4cnZuVkNVNXQxalBwdTlRZEVVLTFuUC1mVm92WG5CZWJtVXhiOEFwV3l6WlRhQjI4NnBfckl2b0d5aElBZ1dnQVlOeHM5TDlKb3hienZMc3VadjJ6ZDBvVlZVeXQ1VHh6aTJzOWNwX21USkpyWnRfLVZPalR2eTlwbUZZVkxOcFVGS2RBb3pnTzZuaVhTalBXQlhNMEhUUC12blNtNEVqeExwQjlzR3FpUWZhalBlN0ZrdWE4NjExaFF2Y0p0c0VzZXlvallXblNfT1hNOXY?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Goshen News",
+   "published": 1796706066,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796709469,
+   "id": "28140671abecfd22",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
   }
  }
 }
