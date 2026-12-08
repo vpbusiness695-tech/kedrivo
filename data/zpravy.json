@@ -1,78 +1,5 @@
 {
  "articles": {
-  "ed28a213c15c2b3c": {
-   "title": "Traders Pile Into Manifold’s $55K Bitcoin Market at 25% Odds - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aOU05ZlJHOFVCa2JURXd5Nk9XYXVCZTI3eWh2T2lfVjF1eTdmdWJ6TXRGMjJsdERxY3JGUWgtd1Bad0RpYTFyamd6ZEJiRUlFWnFFZEM1UEFxUTFjWFFPT0w3aGlUazltSi1Mb1pyVGpmdkZhNkJzaldsZw?oc=5",
-   "summary": "Traders Pile Into Manifold’s $55K Bitcoin Market at 25% Odds shattered.io",
-   "published": 1796523789,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796524282,
-   "id": "ed28a213c15c2b3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab9fd7a15ac28d8c": {
-   "title": "Fed rate decision, U.S. inflation data and Ethe... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGRsOHBkd25Ib2d2bUNhaWw2SFFWSHVrcW8yY21ULWpaaWJoVUpJTm9FbXVvWDMtUzM4eE9iNkZWRzBMRURIcWdoWldobGxtOGJLVVl5Q1BpSVVpZHp0ZHg5R1RlQk00M2dPSThRSVBFWjRmZXJyTkItU2VNT2tUaTM0ZTVFTkRIeXpMTw?oc=5",
-   "summary": "Fed rate decision, U.S. inflation data and Ethe... Pluang",
-   "published": 1796524110,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796524282,
-   "id": "ab9fd7a15ac28d8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ddb11df31b4558ae": {
-   "title": "Gold prices rebounded strongly, optimism returned, but investors were divided ahead of the Fed's interest rate decision. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGh4Ni1kc1ZDMk9GVVBVdnFYbzBNbGZTNWRsT3haNGdLdXE0dnFjbEl4VHJ4VHVxczZJTUJZWkFCVUEwUk1tckpGSlRaS2pqc0VPcGRRSFJQR3E2SHZpTnlkWlRNY2RDNHRub3ptZXB1NURCUFNqa1RhQm9FWnVVdm1vN0lFdE1sZ0JTMVNXalZVNUNHaFNidVBRY2FseVRnN1NTTDNFS3RIZHJIQ01IV25NQlhzenExOXVzVkhCN1ZRZndG?oc=5",
-   "summary": "Gold prices rebounded strongly, optimism returned, but investors were divided ahead of the Fed's interest rate decision. Vietnam.vn",
-   "published": 1796523854,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796524282,
-   "id": "ddb11df31b4558ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f9d36b621a75ac6": {
-   "title": "Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market",
-   "link": "https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/",
-   "summary": "Morpho’s 86% threshold shows how little room borrowers at higher loan-to-value ratios have when the price of their collateral falls. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796524231,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796524856,
-   "id": "9f9d36b621a75ac6",
-   "score": -0.124,
-   "words": [
-    "falls",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d5d0c6e57215108": {
    "title": "Solana rose 2.61% in an hour to $58.91, while s... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXdVQm9sZkxGSUpTOXB4dkVJVlFLV2lLWXNEXzZwVFNBMjFBZS1qa3hDbjNjcVJUd2VNMkxlSi12NmtCTDdMVHhSUUQ2MzB2M3VRTnBtRndXbG1jdmFLQ2VmYTBiSnZKdXhPck9KX2RuMFZnQ3ZPaTJIU0hidVVsX0o2V2dsOVdLcmQwSGxvXzR4RWxj?oc=5",
@@ -637,25 +564,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "eb730a7f604ff340": {
-   "title": "Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTG5QcV9qQjM0enJyNnI4YkkwYWJhMGVGbmFjbzhHUnNldG5Kb3ZCeXlpeC1TWVY3VHNIUFQtSkt5VlJpT0I5ZUtyaW1hQm4wOEd4bXd0MkczRW5nVFRUMjZ4VkVJcjUxSFVFdlZqcHFHUWloTjR6NHlsa19UOFlQSkxCbHJFZndrMDZuRnJYQ05IbThLR3RF?oc=5",
-   "summary": "Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions Yahoo Finance",
-   "published": 1796524200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796529058,
-   "id": "eb730a7f604ff340",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7256883ede60bd04": {
    "title": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan - Briefs Finance",
@@ -26193,7 +26101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "64dc6d890d85d69c": {
    "title": "Litecoin Climbs 10% In Rally - Investing.com",
@@ -30258,7 +30166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "30e408d39663dc8f": {
    "title": "Avalanche Gains 6.78% to $5.78 While Trading Below Key Averages - www.tokenpost.com",
@@ -30640,7 +30548,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "181ff850fcf48556": {
    "title": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders - CoinGabbar",
@@ -45651,7 +45559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "10c0a6c594e7486e": {
    "title": "Nvidia shares plunge 6% after disclosing 'material weaknesses' in wake of Jensen Huang affairs - New York Post",
@@ -46413,7 +46321,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b034c1044c83a678": {
    "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
@@ -48296,7 +48204,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9214efdc9f376495": {
    "title": "Dogecoin Transaction Fees Explained: What Determines the Cost of Sending DOGE? - Analytics Insight",
@@ -56660,6 +56568,154 @@
    "crypto": false,
    "big": true,
    "cluster_size": 6
+  },
+  "2402f5ae67005c74": {
+   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzaGJNTXd3U3Y0ZjNRNFlGUXY0NWhiWWh4elJrRU9HdXVrV0ZFOGhLVHlyYkdCb2ZPaXN5QjNWMjlQNWRiSmlwNnBWaElRYVpzSk5OemlEMWNZcnkxVGtCR1JjUTBMV0Z4N2x0Vll5OWY5VnRE0gF6QVVfeXFMT1loVE83UlJZQWZHODBab3lNckJjZHNtNlZYV1hYdnpoRTFoVUh1YTVhakdPRDJGZHpyZmtPMUNNTW9RTEhMelVieGxLeFVyZlRDQWowX25IaHQ5M282TDVhN3cybEVPRGNmVS1RODVVdXZvRmJPajJYdkE?oc=5",
+   "summary": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow CNBC",
+   "published": 1796696040,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796697065,
+   "id": "2402f5ae67005c74",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac6668a820a4bea7": {
+   "title": "Cardano Price Forecast: Relief rally takes hold after six-year low - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPby1UTG5WUWhqaFpmT25FR2QtUkxvY3NMRDZIN0R4UWVMSDlwNUpJUXRacE9jQnY5bW9pbjF3SjBIeWJYUzVJUHQ2aUFoTUpUUkFZR2dSQkNNNjAyellRdFNYaHIwTTVkM3Q4TmJTT01IYmpFbWVnSFVOV0VCcWlRcmZ3cDVtSWRSUVFPOTNyWEZxQ204clBNS09qRlhZMjVmNFhId05zYXByM1ZQQ1BkcUNTQUNhbnJFNm5xVkhqbGpqOEpfaUUyV1czQ2hWT1NNSmtGRg?oc=5",
+   "summary": "Cardano Price Forecast: Relief rally takes hold after six-year low www.tmgm.com",
+   "published": 1796623940,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796697065,
+   "id": "ac6668a820a4bea7",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ff98e5c532ec3c9a": {
+   "title": "New U.S. Initiative for Digital Shares: Shareholder Votes to Be Verified on Blockchain - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkhCU1hfZE9SY1pmSkZudF9DVDdrTWI2VlYyOGR3Rlp3N2h2LWpsbHVieklCYUliT29GTWxXa2FXamwyTWYwdm5jQlQ5eXFpM3pfNGZwZkx4RjZNXzFZeVE3MVRVQTVpalpNUkJ3ZkQ5R1NXRUxHQkxwYjVqYWZ6a2k2WkJYcUpFVnNXelhsREIwbDVUM2VrRjlwT3hrQXNZQVNlU2t3WnV0bUN1alphUFo4ZmNnSHExZWo1UlZQSzU?oc=5",
+   "summary": "New U.S. Initiative for Digital Shares: Shareholder Votes to Be Verified on Blockchain Koin Bülteni",
+   "published": 1796653245,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697065,
+   "id": "ff98e5c532ec3c9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0a3cc1f6190c2af": {
+   "title": "Binance Under Review After $6.3B Attack: Wallet Controls Under Scrutiny - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWg1eS1LVENwMkRuazZDbklrSUVNNXlIcGtPd1dUV2Nyd05fT2VOX05WelZWVmdIcGxZOWNhb0RnR1c4a3Q1Rk5CRHl1Q1pqSG16SDlrQ0lNQjB6VFBkZEczZkI0TTNGY2t2YkdTWk9fV1cyQVJjUG5OQUd4a2Fhc2ZaeDBLeFNqUW42SnE0YzN6OHdrUV91d0tudWdQeXZaR2RLV2ZhTnB0N3JE?oc=5",
+   "summary": "Binance Under Review After $6.3B Attack: Wallet Controls Under Scrutiny Koin Bülteni",
+   "published": 1796658002,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697065,
+   "id": "a0a3cc1f6190c2af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f12a716c6f0c53ad": {
+   "title": "Nasdaq Leads, Japanese Financial Giant Joins: Blockchain Push for Securities Settlement in Europe - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTZWQkgxNGYyV2Jwd1I2b1VEemFXTDFWX0EzQ0FJRDNjWVVYRjhaZ0s4N0JMQXI1bHhyZHZPQjRxZkt6TEJMYTU4dktPRm0zTFFyT0ljNTczb2dpTkRhempWa2Q0NUFvUDR3NnRpQ2FLcWRuTnJzUEZpVXU5ck43RUdOQnhDMElmNUsyXzJhS3kyUGdRQXJfSjJhbEtJdVRnN2FDOVp6Q0hUMUtjWTE5a1ZhZUpydVRTU2J2VHBCYlFUMjE5THcyT21yVnYwUnM?oc=5",
+   "summary": "Nasdaq Leads, Japanese Financial Giant Joins: Blockchain Push for Securities Settlement in Europe Koin Bülteni",
+   "published": 1796641143,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697065,
+   "id": "f12a716c6f0c53ad",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e8778163180c2ccd": {
+   "title": "Bitcoin Rebounds After Steepest Week Since 2022: Tops $47,000 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdTZHQW91cFowR3l5eHpEck1Sd29xMS1VNkZuZjBkdmpiZmt2SHk0cnoxS01kX2k5RjJZdDF1SGpvejNDQ2F4OXVUWHJTTVc5NnJ6aGh0SHdLSnpKZE9WRzlRSzFkZ3JYTVhITEkzXzFkY1VLX0tRQlZ6eHFMc0ZSZ25PNk43LXYycWZjVW9FSG8zMHBhblZIa1dBRnU4UQ?oc=5",
+   "summary": "Bitcoin Rebounds After Steepest Week Since 2022: Tops $47,000 Koin Bülteni",
+   "published": 1796622248,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697065,
+   "id": "e8778163180c2ccd",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b94877bdf940fc8c": {
+   "title": "Banking Giant With 28 Million Customers Joins Crypto Register, Eyes New Products - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaUIyX01WVnk2TTlqLUc3Ukpmb09WNldROGxhQUpMVmJ1NHA5ZjdNeENwaVJwd21jaXlsUzhaOXV6eDE0NDBpVlRhSGFEWDZwdE1lZWxwUXJ1c0xrWW9WUE83d1FZal8zd3QxcTZjNmNCSTVyVW10cVk2T0EwajU3aTlycUFLLU9kdDREc0xsZ3cwc3VLUmVEM1JYV0ViclkwbUVJYjR6SEFlcmtBaHlEd0thelZZT0FjbEE?oc=5",
+   "summary": "Banking Giant With 28 Million Customers Joins Crypto Register, Eyes New Products Koin Bülteni",
+   "published": 1796621348,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796697065,
+   "id": "b94877bdf940fc8c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5225d93fe7447584": {
+   "title": "Gold Holds Near $3,790 as Fed Rate Call Looms, CPI Data Due Thursday - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBES25Mc0pVS2FJaVhxZHVNTjJBVm9sLTZpUEFfQmtlUlhxa0JYa2dSUG5KbHhackV3UFdtUlJQVTBCYWdUQ1RGUnVxNjJwVHZna2ZicFlEM3ZzSjdVdkZIT09DckN3TktVbDRHM0RtamVMZkxPenc?oc=5",
+   "summary": "Gold Holds Near $3,790 as Fed Rate Call Looms, CPI Data Due Thursday BigGo Finance",
+   "published": 1796696700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796697065,
+   "id": "5225d93fe7447584",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
