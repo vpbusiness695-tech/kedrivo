@@ -19,61 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a685b81afc1a9e57": {
-   "title": "Ethereum (ETH) Staking Exit Queue Tops 666,000 ETH and Passes Entry Queue - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaWjNpVWcxZXk3ci1uY2V3aVBLaGVEeGg4QzVyc2NRLWtQMW9nZVJuenNTOTR2Wm5wckdRUUkxWUFialk3dVM4ZC1GSm5kWGd5Q1YyVWhhUWlzdw?oc=5",
-   "summary": "Ethereum (ETH) Staking Exit Queue Tops 666,000 ETH and Passes Entry Queue Cryptonews.net",
-   "published": 1796612068,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796612487,
-   "id": "a685b81afc1a9e57",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e271eb42000edb6a": {
-   "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTFXa3JWbWY0cG53cjMzRThucm9PUnl0ZEpnMndncktqMnd1czVsWFpabDlXZTJXVVRsSUwwZ3ZVU2kwcGd2NEZBdnM0a1o4N3UxVS1vZTVGMHF2a1RaOUtaZlMtaWxXN0VvaGZMVlFjOWdHdnJESjRNaEpCREliYm94bWJKaGJVUVlHN0Rvazd6eUdmem00YWpVcHlOdVRBX3BsZGd0bEtsYUNHcjlxQnBCTHZmSlNfSzhzaXhlNHg3U05CTHZhbF9lbw?oc=5",
-   "summary": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing Fortune",
-   "published": 1796611980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796612487,
-   "id": "e271eb42000edb6a",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9decf85d06c76b38": {
-   "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHFVWno1dUVHUnk5aTdiUDR4eHRwWDZ2dUhfZTFRTVVDZEg5czd0RzEzVVJnZ0Uxa0NKUkVaUFNZYkZCUUJ5Y1Y3VmwtZ091cFdDNXQyYV9PXzZqM1FUSFpPYXZUQXh3cXkxaWFmT0I4UTBOM1AydjZGUURWQUN1cHRHNnY?oc=5",
-   "summary": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Benzinga",
-   "published": 1796612032,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796612487,
-   "id": "9decf85d06c76b38",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "ac3f581cb66902e8": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Recover As Investors Grapple ‘Extreme Fear’: Analyst Says a BTC Retest o - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY2F3T3NSbERXWERMYnRsS00xbzhxVmU0R3B0b2FmdzBFcGJOX2Fuc1poZ0ZJdDJWQ3Q3VjlPQVBQZXZ0UFNLZjM0WFR3VlZrRzBoQVE2aEFlRWpDeWZ2NjFYQXl6Unh5a3otb0sxOTI0V3BtSFdHN2F1d2tVbFJNa1RUYXZCbUtIbXJCU0hPUm5CYmp6QnpXcGg1U1N0bzl6Vm9wc19lNnBZVDNJelBmemxyMlBhVlhZMUozZVR6VnhaSG9meUljamR0QWFzOE45?oc=5",
@@ -97,48 +42,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b6ccd57c69da56f5": {
-   "title": "Bitcoin Jumps 6% to Reclaim $46,000 as Quantum Fears Fade and Dip Buyers Return - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4UG85MlRuV3E1MktZQnZJcUl0MTctOUZ6RzJFZGFTTVhYSzc2eVNsLW1BRy0yZFVPeVJVVjlFaHJBMncyc1dRZGZua3IyLWdobnk5R1QyWl9GTnpmamJnTjNVVzR3MW1ocGkxUXNaYmhYWnpjbmc?oc=5",
-   "summary": "Bitcoin Jumps 6% to Reclaim $46,000 as Quantum Fears Fade and Dip Buyers Return BigGo Finance",
-   "published": 1796612100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796613053,
-   "id": "b6ccd57c69da56f5",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b21c67d6aea73980": {
-   "title": "Ethereum's Validator Signing Curve Loses 'Comfortably Safe' Status as Buterin Redirects Roadmap to Hash-Based Crypto - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00VF9OeTRzWjQ3SGxxT09SamM5eUhTbnMwZmdCZk1LaTBhY1ZGN2drSjU1REdXRDVFWVZOUXVUYV9CX0lGcXY0cWdNWm5idTdZN2RuZlE3eFVuTmtxaVo0RWlrZURvdy11NlVRVHpTTXdJaWlyWFE?oc=5",
-   "summary": "Ethereum's Validator Signing Curve Loses 'Comfortably Safe' Status as Buterin Redirects Roadmap to Hash-Based Crypto BigGo Finance",
-   "published": 1796612100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796613053,
-   "id": "b21c67d6aea73980",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cf3a2818dda96af6": {
    "title": "57 Blog Posts To Learn About Evm | HackerNoon - Howl.Link",
@@ -859,25 +762,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "291b2ecdfb8c22b3": {
-   "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV0s3NXFNeTcxUElpbE53dFBieHBRRlRZSFdPWDlCSHBQd1lNMWNMNHJadDU0aXlHaVpORWNYeDdPS1dSVUpwZXhhdHZfR3NVc0QxRHBWSHNuUUo4cmltVGp6bzRzaXZybnBpMjgzWDhQam11T3FYZUJRbWFRT0ZWSUZLX1RGX0VEWTZRdkp0ekUwd3hVTTYwdXhqSTREVTBBOU01bzVTVTdPUTNudklKWjhlWVpoUDhXTXZnSVhlWF9oWG0zYl82dmtyR1lTVEdTYjJDZlhYb1J4VV9TTmJRaG5yMThJRWtZQlkzTkxMTDlob2VrX3lpQzE0eFl5UElDNHVTMG9USjJkVFhnYjhTNFln?oc=5",
-   "summary": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips TradingView",
-   "published": 1796611980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796617260,
-   "id": "291b2ecdfb8c22b3",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "f02d09a35156f4ca": {
    "title": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY3pYNUllNUlFMVVMbDN4U2JUcW1jWmNOWGpoYXNBUUVoNWJvS0N2Z0Q1SUhIQXE4blQyQVhSalNON3Bhd3lfVVVJaEFkaFljMTVPWUxfRnllTTEyM21hUTFmN2dyV3k3a2RyamNtd2c3NFhOVkg0XzhYUmRHUGRkOW5UZ0hMcDc3MlpNQUtmcmRGenJfZGN2bUd1cFNScnl5bkc1NWxsTS1yMDFWS3RtWmxteGp2WkdsLVBmQlFNMXg5bWw4UmdveFdQYzBkNW8tVUZ0OVM0bk9FNkR4WFE?oc=5",
@@ -1378,25 +1262,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "08c8a41739996e42": {
-   "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY29rcjZURjdFMU5lNUFxX2pTcmdDZ21OOGhOdTk4VlFBeVpwOUJmc2VKVFItcTRfMU5HMVRKV1lYNVRSSTQ2T0RPQWQ2SmZKN3dtdlloQmppZnJSTk1wVnphN0FzQklsb1E4R2NpaEhLTEpGZ3JCRVNBSldmWjMwYzQ2Z2MwMGFFNTZhN2Y4RlFwamZm?oc=5",
-   "summary": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips Yahoo Finance",
-   "published": 1796611980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796619069,
-   "id": "08c8a41739996e42",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "2966b27184681572": {
    "title": "Taiwan Stocks Fall After Nvidia Says Re-Evaluating Shipments - marketscreener.com",
@@ -3970,25 +3835,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b68ae7a88ecb7fcb": {
-   "title": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing and the Fed’s last meeting of the year - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSXFBM19HYnN5WVVBbFNSNEpZUVd3R0I1allwT1lBU0VUZEhFYmNyUEdrU1I0VV9iVUx6M2dOeXo4dTNiNzV5dTJtRUE5UkFpUVM2VGQyWUxHZGY4S2N1Mnc5NDg2NWhVVnRQbTJQRlVITFpXZDlmMXAzMjNuQWVSbA?oc=5",
-   "summary": "Nvidia stock falls as 23-hour U.S. trading kicks off ahead of a classified Jensen Huang hearing and the Fed’s last meeting of the year Yahoo Finance UK",
-   "published": 1796611980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796627459,
-   "id": "b68ae7a88ecb7fcb",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "87e7f85a137141c8": {
    "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ - Yahoo Finance",
@@ -17163,25 +17009,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "b3e4fea4ca116a6b": {
-   "title": "DOGECOIN ($DOGE): Is a Big Comeback Around the Corner? - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5faU1zX3hlZkY5SnZzcXFDVjdZWlNNaVIxVU13VWFtb2tYMlUwdGh6Y2U3Y0tfSXVWNFNnc2E4UU0xTFBLVnRpLVE2R0hUcXVwZUd4STM4b1ZZcWh0SzVtbVV1eE4?oc=5",
-   "summary": "DOGECOIN ($DOGE): Is a Big Comeback Around the Corner? Binance",
-   "published": 1796611900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796655061,
-   "id": "b3e4fea4ca116a6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6b5ce4cf87a16608": {
    "title": "Bloomberg strategist Mike McGlone says SHIB and DOGE may need to fall to zero before Bitcoin finds a bottom. - Pluang",
@@ -41287,7 +41114,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5541f9b8c48bad14": {
    "title": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator - Binance",
@@ -47612,7 +47439,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "45686753d9dc9fe4": {
    "title": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update - www.tmgm.com",
@@ -48315,7 +48142,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "41afa3fd9cd578f1": {
    "title": "The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transaction Disclosure Requirements - KuCoin",
@@ -50672,7 +50499,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e2de13d4ca43a4d9": {
    "title": "US Finalizes Rule Expanding 401(k) Access to Alternative Investments, Including Crypto Funds - bloomingbit",
@@ -56053,7 +55880,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "7ae5bc2d74f34cf8": {
    "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58584,7 +58411,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -59259,7 +59086,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "20478c0d1f95d5c0": {
    "title": "Eli Lilly Tokenized bStocks Price (LLYB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -60997,7 +60824,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "741a4a733e15aa83": {
    "title": "Best Offshore Sportsbooks 2026: Top Offshore Betting Sites for US Players - Sports Gambling Podcast",
@@ -61141,7 +60968,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c3be1e2a73611353": {
    "title": "AI Models Map XRP ADA and XLM Price Scenarios - SuaraGarut.ID",
@@ -61477,7 +61304,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
@@ -61494,7 +61321,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61511,7 +61338,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "2f0ac33e49f7505f": {
    "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
@@ -62179,7 +62006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a40bf67137a458f": {
    "title": "Ethereum plans quantum security upgrade for 2027 — Channel NewsAsia - UA.NEWS",
@@ -62681,6 +62508,160 @@
     "warning"
    ],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc7e0343bf5142ca": {
+   "title": "Watch Galaxy Digital Joins BlackRock, Others To Defend Bitcoin - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkU3WUs3XzRZOGNYVWdrY1VRVzVuTDFfWU1xd09mMmotUVI1VUctUG9XQ1FWVzlLMWlDc3dfSVprZnFJMTdMS3gtckR6cVBybXlGZnNaSV9oNXhlZllNRVpaMDQ5aDNTb0U4SDNmTl9fX3VhRHhuZ0Z5YW4wY2RuQ21mOFk2NGdfOXRvdGNlaG53X050V1FIaEc5bEVrOHlRV2N4UU5RUXdFRnI0SndJ?oc=5",
+   "summary": "Watch Galaxy Digital Joins BlackRock, Others To Defend Bitcoin Bloomberg.com",
+   "published": 1796759581,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796785135,
+   "id": "dc7e0343bf5142ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0df29dd89340b28": {
+   "title": "Quantum Risk Sends Dormant Bitcoin Moving - and Some Big Cleanups Are Underway - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXRCUjNwdl9UWnFiUlhBVklhOE4yTnRCNTB6bC1wYmdEdlJwdlVBQUVxbnRXNlRVTFU4emZzeVIyX3FHeE5fcHlCaU5KTXkxdXotSTM3VWZET2g2Y3VzbnhhaDBja25GbnJyTE1kZmN4cWJPdlY5NVczOXNRUHBWTXlVcWlLY3lHenNodERYeU5hUQ?oc=5",
+   "summary": "Quantum Risk Sends Dormant Bitcoin Moving - and Some Big Cleanups Are Underway Briefs Finance",
+   "published": 1796784300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796785135,
+   "id": "f0df29dd89340b28",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e56125fd20abc35": {
+   "title": "AI Risks to Bitcoin Cryptography vs Quantum - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmozTVB4NzZhNTNQdGk3N3N6ZzFsZUZvSmw0UlhRaFFsdGJJVC13Z252U2xHcHNpdjEyaloxTjNZRVNVeUJjS1dSV3FSdm5hTEtzYmJXNjhvSmtqR09jZ0lGNm1iYlNkN0wwSDdCYnJySks2eUNLaWplZHJFYkRaUUZUbUg2Q3FuZ0h3V0I2WkxvQQ?oc=5",
+   "summary": "AI Risks to Bitcoin Cryptography vs Quantum Briefs Finance",
+   "published": 1796784600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796785135,
+   "id": "5e56125fd20abc35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e79737f0ceda5bf": {
+   "title": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTnlrak9FZ1lxZV9DajFYYzBSN3hhNkVWOEJrTEMzQUduR21ZTGF1SEh3U3NYQnUyeXo3VkQ5RHR1SlFlTlhsYi1ldjlVclo3cHMwMjAzcWFwRDlSRkJzb1pZdF9GbEIxM1BGb0JzSzd0YldGX3o0am9HYTdDMDUxakFCZWNCakNkaDBrTEJ3?oc=5",
+   "summary": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving Yahoo Tech",
+   "published": 1796781900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796785135,
+   "id": "1e79737f0ceda5bf",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c83844b3c2bb8c1e": {
+   "title": "Robinhood launches crypto perpetual futures for its US customers - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RSUxnc1RxMFkzdEpuWUI4M3dpaVFzbkgzLWhlV3BDMEtIT1g1azJnbjlBbWVXNG02UFJBaU1TT1lwdFZjSVZBQzFjUG9GNHpJQkoxLVE0VQ?oc=5",
+   "summary": "Robinhood launches crypto perpetual futures for its US customers Cryptonews.net",
+   "published": 1796784853,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796785135,
+   "id": "c83844b3c2bb8c1e",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d4fabbae5e551e63": {
+   "title": "MetaSwap Price Today | Live MSC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TTFJVdGlEeVVzeHQ2bHphV0pOcE1BUDdXVF9seDNCbHFOUDBxSkdyN2ZFUnc1dzNQbkRFZTR6ZS1RN1RlYXZoUVZkdS1tSHdYOHptR25rbw?oc=5",
+   "summary": "MetaSwap Price Today | Live MSC Price, Chart & Market Data Binance",
+   "published": 1796736300,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796785135,
+   "id": "d4fabbae5e551e63",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "2f517ea10bfd0965": {
+   "title": "Crypto Networks Add Post-Quantum Security Tests and Upgrade Plans - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PMVpVWmw5LWhNZVZzWXVDVXdVVzBZeHU1YWE3c2lFU29KbVZOSFg4MUVsejVac3RKYk5LVElPZVctODczS0VTWTVMRVVUYWpyQzVBc1ZpVWpVTm8?oc=5",
+   "summary": "Crypto Networks Add Post-Quantum Security Tests and Upgrade Plans www.tokenpost.com",
+   "published": 1796783400,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796785135,
+   "id": "2f517ea10bfd0965",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5e5e0bbf128f075": {
+   "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2dqNkZHTUxxV2tBc2RnUkVBNVRMaDllaTZiLXdnRWlwNlEtMlRJdTFQb3AzVF9mUDlKMHJldTNtaWQ0dFpqd2ZWV0piU3lrYVlId3I1VkM3a3l5U2tVOEFLUU52Y2EzNlJacmwyWHhHQVg3Wlh4VTZEaVg4a01seHUwYWw1OXF3MVVyNkUtUVRWM21sV1JCUU1xVklUdHRNRjlzYVZ5M1I3OVlvdU1KaVZUb2Q4Y3pvREE?oc=5",
+   "summary": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments Bitcoin News",
+   "published": 1796772600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796785135,
+   "id": "f5e5e0bbf128f075",
+   "score": 0.537,
+   "words": [
+    "easing"
+   ],
+   "coins": [
+    "BTC"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
