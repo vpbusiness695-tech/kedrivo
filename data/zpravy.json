@@ -1,26 +1,5 @@
 {
  "articles": {
-  "79628b124f9bf54b": {
-   "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts",
-   "link": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts",
-   "summary": "Existing smart accounts offer a manual workaround. Ethlabs and the Ethereum Foundation are developing accounts that would use hash-based signatures without waiting for a network upgrade.",
-   "published": 1796603561,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796604060,
-   "id": "79628b124f9bf54b",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e0f7a2fbc599ef39": {
    "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
    "link": "https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run",
@@ -78,42 +57,6 @@
    "words": [
     "rises"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "657c1abeaca420e1": {
-   "title": "Nasdaq Futures Rise as Investors Await Fed Rate Decision - cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9taUhNZEtqSUJOd3dyWjJySV9ndk51Z0FRaFppNnVGX2NCd283SHFfWk1wNXctTEplUTR0cFh0Vzd5bzJYVXJIUHM5YVpiS2FBclFnampyQzdkUDVKblBSQzhCaGpfZw?oc=5",
-   "summary": "Nasdaq Futures Rise as Investors Await Fed Rate Decision cwibc.co.id",
-   "published": 1796603940,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796604658,
-   "id": "657c1abeaca420e1",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dcfc354a28aef119": {
-   "title": "Gold steadies as traders assess Fed’s appetite for rate hikes - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWHZGekxHYXVpZXZDMkNrdUs4OWhDZGRFXzlRWTMxalNiUXFCbWt2MXhHaDlJUDJsU3VXVGhCbWpFY2NycEhpZXZhTW0zUzhVTTNYWXNlWnJZYUxuV3RTb0Y2OVVBa09QZjYxS1l5TG1wTF9XZWZvR05ka09xU2V4dGRnT19yUjhKU3RqVjkzU2FSdVU5ZHZVQTdoYW0tbFlEeWJMeW5vM3F3WUtGLS1uZWxIQW5XMTZURE1NdXVFSzk?oc=5",
-   "summary": "Gold steadies as traders assess Fed’s appetite for rate hikes The Business Times",
-   "published": 1796603760,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796604658,
-   "id": "dcfc354a28aef119",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -236,27 +179,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "442f04ab45abc5a8": {
-   "title": "Bitcoin Slumps Nearly 30% in Four Days on AI, Quantum Fears - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kdjV3cTlTVFN6RTFtR1YwRGVtMGRCYVcweEFHUnhVeXk3U3JhTWNXS0ZLSF96SThHVG9lcXVvQVJTNEN2cHFydDBfV3pkQkZlUzJ0Z1QzTFBucXpOZWduTG1mWmZDdGpyUTQtcFhQMWY5akpW?oc=5",
-   "summary": "Bitcoin Slumps Nearly 30% in Four Days on AI, Quantum Fears Businesskorea",
-   "published": 1796603450,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796605856,
-   "id": "442f04ab45abc5a8",
-   "score": -0.782,
-   "words": [
-    "slumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "394cb57eb2afcb70": {
    "title": "Dogecoin price on Dec 6, 2026 at 9pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVdoNG1wX1Mzc0stZmxYUV9RWXpNc1hvUklqbTUtZUlteDk3RE50Wm5qYmNrTUJjdHEwY2R6QVdwWU8yZjRsY2pSWGRFclBPOEt2QnBHbktPTEFycGY5TER4NXlJdHFCOXZBRHFmTzh3RWxFRzFxUmVmTTRPT1lGc3V5aERWZ3owLUg1UHZ0T3c3WmVKT0tHbWhqTW5keXc1U2lPdFB5cF9KS2NJWkNLZDNJOA?oc=5",
@@ -275,42 +197,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "3596256b19dc1ca5": {
-   "title": "Taiwan AI server makers pause shipments to 5 markets, but deny Nvidia ordered it - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXRkZHlkSkV3bnRXYVBxd0pqTUdHUExlV2U3U2lUc25acVR1RWxqZ3FVWUE1c1VERm4zSzRaSTNSZktfb0t5bUhRMEFvTXdnX25RR29PallkbGItZVAxUW5vbU04YW5OS3BtSFFPZElqaS1NYTdKdG5ZWWk1TWdUcDNUM3dOMWY2aXlpYXA1TjZob3hyN1JISlRfRkNaTWVqT2xXcjdRckZkbGlyQjdVeVN5MA?oc=5",
-   "summary": "Taiwan AI server makers pause shipments to 5 markets, but deny Nvidia ordered it investingLive",
-   "published": 1796603667,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796605856,
-   "id": "3596256b19dc1ca5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea5b667d66acd958": {
-   "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9HSUlVNGozXzFDWEZINlN1MHVxYkw4cHdCcUJpaWVYOUFXaEpyQWtkT3RQeHNMMVRGUXNGdEM5dDBHZjVFd1k5Z1ZnakYwOFAzZGU3elJJODNfb0F0UGdGQ3dOdUk3eFlMSlIyVmZldUI1VmhkWVNMYUFHYk5lckVqRG85b0c2a1A1QtIBkgFBVV95cUxPNnZHRzBoRWpKbEdhaTJlMjh6U1JNUkpxY19YMEFLNGRidmUzVzFuUkxzRy02M01OMEFfNE1EbnpzNEVjYXAzQVdEV1pMakVfLUVDV0dhbEZ5Q1AzZ1JoR1NxZ0dlNERTQXhQbm5pX1Q4YU9pRmMzUGhjVGMxeVllT3RPeFJmXzV3MWFmNUlhSGkzUQ?oc=5",
-   "summary": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut The Hill",
-   "published": 1796603580,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796605856,
-   "id": "ea5b667d66acd958",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "7c91167f7a2481bd": {
    "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com",
@@ -459,43 +345,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09fc6e01c88e037c": {
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXdnbnlTQ3hnc1cyV2FQTTdibVR0V0V0REt4aFRIMlI4V0huYTRDOFFXXzBfcURpS2pBTjlQX1RRRnAxS005T3Y2Mk95MGpWeFZOUTNzX3NvZ0pOMmpId1pmUWtKOE12UlA4cnBFWUNqbURNTC1YanlaY016U1BOOERvOVhmMnlZa1NOWExuVGhDM0dfWEE?oc=5",
-   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Yahoo Finance",
-   "published": 1796603400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796606456,
-   "id": "09fc6e01c88e037c",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4fc272f0e81155ca": {
-   "title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbkc4NldqclQzZm5DMFdzUmZyMzhZSU5WcDJMUmx4TWR4cmVIaXlqUzdEaWhBbGtYY01qVlBlLTA1NkF3WnEyY3pRNWljdnhjVURIZmk2VGpaQXRIUUx5NW5nNDlwcU1URVl2VVhVZktOUDdXdng4U0daRFNxVlBRY1BNTF84T3dGY3h5cEU1QmhnbDBla1c1a2hmZXc?oc=5",
-   "summary": "US Dollar Outlook: The Fed may need to shake the tree FOREX.com",
-   "published": 1796603796,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796606456,
-   "id": "4fc272f0e81155ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -857,25 +706,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e57fec2707658c7d": {
-   "title": "A -14.25% Weekly Return Contrasts With DOGE's +9.45% Day in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ubEZkVy1yb3duU1lmaExOZkllcGdzR2JEa0dHSUxOVlB6U3JPM18yOHVpejZfREFSWG54dnkyOG1qV0RfSXBjbHcyX0tpZF9VX1BwTFQtRWxoVWdDckxFU2ZKRkE2VER5VnB6cWotV0M?oc=5",
-   "summary": "A -14.25% Weekly Return Contrasts With DOGE's +9.45% Day in CMC Data CoinMarketCap",
-   "published": 1796603580,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796608896,
-   "id": "e57fec2707658c7d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "9cf2d504dd0f18d4": {
    "title": "Gold falls to near $3,750 as traders reassess Fed rate outlook - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzlWdmZSc1NfT0N0dDcxTnpOSnpyM0Ztb2lHRTQ0TTdPT2lRY0JxR3dEbWVxRERNcktkWk15NjU1LVZidG1lV0VKaHozM1o0U0dVSXVvYWdLdXZ6VHJmM3ZSZktJbVZZNVRJNGduUi1nZ29vU0xENDM4NXBBN0RLYUg1aWZ0Rl9nUElzdjRJdm1JdFJlMUZiWnFUcnBMRUlFZllZLU1SZw?oc=5",
@@ -1218,25 +1048,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "140a50eefae43b85": {
-   "title": "Vitalik Buterin pushes faster Ethereum shift to post-quantum validator signatures, timeline still unclear - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0ZSX0tSakJEWXRidGxFRjM4SU5peXU1ampmQ2syeG82MGZhMVExcjhXQ3hlLXo2MndtQXVvVk9PNFpVWmJSMWlQV2s4MFl3X0JqMkI5VjVMTzVwUWVPRm13WVhNRUk1ZHJ2eGR4dlM0Q3dYd21hY3FrelNEZTNrOW54cGNSVEQzNl9WczcxYWlhcm9rZDN5LXJZeTB4czJDZUJMUnF2QjZUU1NuSkVNeUZVLUVDX0NfcU1lNEJhLXR0WmNua2dMaWFtNlRGXzljZjRGS2ZpX0pHZVlKUGJLSExuUnI?oc=5",
-   "summary": "Vitalik Buterin pushes faster Ethereum shift to post-quantum validator signatures, timeline still unclear 디지털투데이",
-   "published": 1796603629,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796610663,
-   "id": "140a50eefae43b85",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -1786,23 +1597,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "05d5f0bc3d0e11de": {
-   "title": "How will Fed rate hikes impact markets? - UBS",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWxOTXBhS2JuUlVwX2hOa3l2eXVkbGx5SVVnc1JGUWZCVzB0bW1yR21aMU1ISGRiOGhjNmx4V21sVVBFaUg2ZnY1RVgyNWtIN2U4TkZ0eTJ4TklFMTlVSnllN0c5ck5XNUd1QXduRl9adDJ5YXh5SkZDNzVNc2RYeHJxdUVBTXNVRzNpejBB?oc=5",
-   "summary": "How will Fed rate hikes impact markets? UBS",
-   "published": 1796603707,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796613053,
-   "id": "05d5f0bc3d0e11de",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "de0da2f27760d2db": {
    "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC",
@@ -3356,27 +3150,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "fdba22f40e29ebad": {
-   "title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXZwd0VYSGwzQUNWOUNBLWZhTURVN2h1RmdQb241WExlMm12X3RKQTNsbjJsbmJicl9KNzZEZkVEOGpyZlpVY0NnVi0tRjRrODd0bF90X0YtOS1zb21TRGxjcnIwOTZ5V2ZnRUJxNkNXQ3RZUjZhQ2hRMVd3bVJiRWcyb0owbXlLQkt3cmhfTldHVkt4VUZRalIzY0VmUWhpUlE?oc=5",
-   "summary": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds Bitcoin News",
-   "published": 1796603400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796619689,
-   "id": "fdba22f40e29ebad",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "22b9ade48ee116aa": {
    "title": "Preserving Working Capital as Interest Rates Rise - Insurance Journal",
@@ -13613,27 +13386,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "a25b5217e20e4554": {
-   "title": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WRXA2ZXlnTEF2NENYLVZyMmxaYlc3SlgtT2xsQWJfZWtfQ09NNEtoWlhJcHVnaFRjNWswdmtxQ3pTOGZIQ1dleXRQaDhjRjNIdXhWZzZTR2xjdw?oc=5",
-   "summary": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve Cryptonews.net",
-   "published": 1796603386,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796644892,
-   "id": "a25b5217e20e4554",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b53c129018e2faf6": {
    "title": "Investors are buying Bitcoin at the bottom. - Vietnam.vn",
@@ -32338,7 +32090,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "56e2d196de9bd184": {
    "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KCRA",
@@ -32626,7 +32378,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "989a321ce9251caa": {
    "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KOCO",
@@ -40721,7 +40473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7a57b53e594c3e4f": {
    "title": "Crypto Today: Networks accelerate post-quantum transition as Bitcoin, Ethereum and XRP stabilise - www.tmgm.com",
@@ -40742,7 +40494,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1fcae74006e7e654": {
    "title": "USDC Treasury 在 Solana 链上新增铸造 2.5 亿枚 USDC - CryptoRank",
@@ -61716,7 +61468,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "954a912690d16afe": {
    "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
@@ -61826,7 +61578,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bade378ae7733450": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - San Bernardino Sun",
@@ -62881,6 +62633,244 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b0e29ea8e3eeb037": {
+   "title": "Bitcoin jumps above $47k as encryption fears cools",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
+   "summary": "",
+   "published": 1796680981,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796776857,
+   "id": "b0e29ea8e3eeb037"
+  },
+  "ea5b39241efde7cd": {
+   "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2pRTnh6bXBFVG9pWlFxVFBOZ0JrUWNzRjVVTUYxUXU3QkF1ckM0MlpOTUxnSThnMGs0NXlnUUNXRWotanpjWTAybWJRdmxDVnlpc0pQOFh0TXU1Mjg5dXU1aDEtaTlfamx0dV92dE1EcVI3TjVmSjZXSVRTZGZPMkpQUTBhbGE2YXBFOVRnV1R3RWtkdWVjdV81VEZfdEtuaV9xVFJFaDBDdlh0a3hn?oc=5",
+   "summary": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin Yahoo Finance",
+   "published": 1796774820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796776857,
+   "id": "ea5b39241efde7cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "684ead6af66944aa": {
+   "title": "IBIT Stock Price Prediction: $120M Exits Amid ETF Rebound - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZEdHTGVHOHFGbXhuRnBrUU13WkxtTEE2cWxyS3JkQjE1NzQybUdCZ0xwdnRIOGR3d2VRa0o1N0FNeVRkU3A0MTZRXzRzT3F5aFgyOTl4Q1RXU0JUYjY0MEpXSmxYSDFzbk43OXdrR1BadHJlUlc0V01LRmR0bVlhSjA3UGU0YUZmNUJaMUNrWHBvTWJscVRCa2lVdUU5anNmWFRvZktn?oc=5",
+   "summary": "IBIT Stock Price Prediction: $120M Exits Amid ETF Rebound Bitcoin Foundation",
+   "published": 1796762196,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796776857,
+   "id": "684ead6af66944aa",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3bb9e1bc9801ff1a": {
+   "title": "XRP vs SWIFT: Can Blockchain Replace Traditional Correspondent Banking? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0dHR2htbmlVdEtuSWd6ZUV5a1ZidzVWOEJMUUVnVmNSWGdrQkdfeDlndS1nS3FZbTNpclcxa3h6RVVEWlh5ZWs4M05GTTl1U3ctenByaHB6aFJ6bmd6Q0NkTHVtcTljMVNOdXYwV1hFc0dpdFNxanVTb2M4RGVmLUd1Nlc4OVNKdTVkU3ZtZUhnMWRTQzRweEdMeVMyUnY1VHJzWk5jV2lPMW8?oc=5",
+   "summary": "XRP vs SWIFT: Can Blockchain Replace Traditional Correspondent Banking? CryptoRank",
+   "published": 1796773311,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796776857,
+   "id": "3bb9e1bc9801ff1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d605248c717b281": {
+   "title": "Crypto Today: Bitcoin, Ethereum and XRP Find Stability as Networks Accelerate Post-Quantum Transition - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSnItb2hFYkdFVlpRaG1rdnhsMTN6UUFWeW4zcFk1em45V3l0NWhMOF9KMkdyb28tdVJjOFZjRllwcHRvQ0ktZGRVUmpLaVloeTg5WXJ1TUJ3MjZVT1A2cThXalpacmRxVzhVVG5mR0FVMXI4MGRpajRZSTZXNDhBUmp5YUtOR09TamprVkc3c1dudG1OdnM4S2V3RThfcEpEenNaQ2w4RWFjeThlMVpKSGxiUWQwX0xJXzB6MERuTFotbUNoaGlSQzMxWkZ5TXVycUdCNWtmNjlhSGduSlQ4aC1WNkEteC1ZYU5xUlF0bnJ1NlU?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum and XRP Find Stability as Networks Accelerate Post-Quantum Transition www.tmgm.com",
+   "published": 1796727108,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796776857,
+   "id": "2d605248c717b281",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d3b5288bc7a8e89a": {
+   "title": "Dogecoin has no official spokesperson or controller; quantum-resistance shift to be driven by open development - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZW1UaHRyc0JtUUJNdXVBa29SQVBhUi1pQzJjS2ZGVE9BQ2NSUWRhSFJuc3lrSURQQWp4YTR2NjFNYU1fM3hZbzZzS3dCcTdieUhEYThEb3JZalgwYnNvYVI3SUpvU1JPSzcyaU5LeDN3d1hJVTlreTR3bHVLdHh3NnJoWVVyRkZrM0h2ZmVYbEZwb0I4eHBSWXIwVS11TnhCRWtnYS1HdWRsOUkwMExBOWtLbVlNZ0o2dzVDRW9VeThIWERSQ3JGUThlcERPQ2dVVklSclhacENjQ3ZXTEczZFoxLWp0T2FpR244?oc=5",
+   "summary": "Dogecoin has no official spokesperson or controller; quantum-resistance shift to be driven by open development 디지털투데이",
+   "published": 1796775117,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796776857,
+   "id": "d3b5288bc7a8e89a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2a92052c292e234": {
+   "title": "DogeCoin Coin Price Prediction: What Zero ETF Inflows Mean Over the Next 14 Days - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSG5GZkx1Y3A5ck4wOE1Zel9ycEJaNUowSnFrcHphOVNka01GaUNtT2JCTG5lRWJNMUszX3o5dGpXXzR0YU1UazdKbWdSUjlobXZsV3JiWDMyNGpmR0JUVHBHcmZ0QTVzY3lnQmQwT3ZaZjFQT1FfTExLcjBjZW1OS1dkVU9wUThmQzNYVDk2N3oybC1TX0J5SmY2cC1pbUU?oc=5",
+   "summary": "DogeCoin Coin Price Prediction: What Zero ETF Inflows Mean Over the Next 14 Days openPR.com",
+   "published": 1796775395,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796776857,
+   "id": "e2a92052c292e234",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f30d5d9751642ac6": {
+   "title": "SEC closed inquiry into Trump-linked crypto venture - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUNBZTU0dEdPWGVOblJXY2VMbm0tTjNQRXNXLU1VNktXZnZQS2ZWdzNyMmpSWFlxZVZEa3U5UmNfYjdaUEpwbjZLTG1aai12cUFqLVhsX3otT2ZOTWtiX2ZyNC1Pd182WGl1cWFnSUM0WXdsVlRUb1RnbFlld2w5MF9kVWZUZEF3?oc=5",
+   "summary": "SEC closed inquiry into Trump-linked crypto venture grafa.com",
+   "published": 1796776328,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796776857,
+   "id": "f30d5d9751642ac6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "156d1d96a4ce4f08": {
+   "title": "A second romantic scandal is blowing up Nvidia's stock filings - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkswbF9FY09IckhhMmZocDdMcWJNTkpXU05zeXFQZmh3RmIyZDFpU1pWbWZVRGhFT1pFVk1xN1c3aWNBZDJ5NUlKS2lLdzdhUXFtTVdjdkpUWWwzQU85ZHgwbnJsY0d0bGtXVllDZkZJNFFRcUQxZnJYYnItVXJKcEtZXzVaMkhVOUFUaEdSNGZQNkNtaTNMa1F0YkRuZw?oc=5",
+   "summary": "A second romantic scandal is blowing up Nvidia's stock filings Yahoo Finance",
+   "published": 1796776080,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796776857,
+   "id": "156d1d96a4ce4f08",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3549926225f6cc5": {
+   "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
+   "summary": "The Federal Reserve is poised to hike interest rates for the second time this year NBC News",
+   "published": 1796774400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796776857,
+   "id": "d3549926225f6cc5",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b90ed9f975490c06": {
+   "title": "Hawks Circle as Fed Rate Decision Lands Wednesday: 10 Stocks to Watch - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ2FQQ2FDZ1piYXA4MWVTdTVUX2YtZ1FSZWhlLUFVa2IxX3NTU1ZaTVA3cC1Jc2djTDNDSGR4SlE4OGQzV1o0T0g2T1RHNDQ3eWNMRWYtYngxc1FSNUdabVpqdWx4YTdXOUtvZE1rMmhudVBTdk9FN0dNeVRNWW9WRDhocVV4TGQxYlNOVmNSUVBRajdBQVFUMUFoTDZlb0RyTUptZUFySGpfSVc0eFZKcU5mNlB4ZnNGdkFsR2lIeGtQdG9FUFE?oc=5",
+   "summary": "Hawks Circle as Fed Rate Decision Lands Wednesday: 10 Stocks to Watch TradingView",
+   "published": 1796771276,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796776857,
+   "id": "b90ed9f975490c06",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "99f129971262b4d6": {
+   "title": "Euro flatlines above 1.0850 as traders await Fed rate decision - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlYzUVNsRUxFaEw3V0NOOUhDQVh3VHkxS0JmTFdISDBwNjBDNmluT0xqMU9tbENWQ21YcWlxelpMbHAzaEwyX0hYZXpYUUxoQTM4WVlBUXlHdlpQNkJINXNyTXQzb0U0ZS05em5OVDduMEJiNW52X0tDMkNCd3dWSmJHWU5UZ1pWNHVsdVdWWUxqQ21LRWRDN1VySkpUcm52SDh5Ql9TOA?oc=5",
+   "summary": "Euro flatlines above 1.0850 as traders await Fed rate decision FXStreet",
+   "published": 1796776271,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796776857,
+   "id": "99f129971262b4d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f81d972fa79bcbb7": {
+   "title": "Gold loses momentum to near $3,750 ahead of Fed rate decision - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVjVFakFGOVpYMXpPN2VZUDN2QlM2aURpVWRoSGV3QmEzR2R1TlBxWU53bXRDWVdaR3p5M2ZkSG5yZ3lEZW4zTk8yNjR5NFczN1VOVktEQk9ER0kzUWYxUTBWSVdoV0VtdzFyaWJYTTdCbXM2eDhoQ0lpV2JFVWp3RmNRVQ?oc=5",
+   "summary": "Gold loses momentum to near $3,750 ahead of Fed rate decision Mitrade",
+   "published": 1796773070,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796776857,
+   "id": "f81d972fa79bcbb7",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
