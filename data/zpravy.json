@@ -1,101 +1,5 @@
 {
  "articles": {
-  "437ea31ee53d9442": {
-   "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design",
-   "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
-   "summary": "The design pairs a hash-based fallback with an optional elliptic-curve spending path. The January target is for drafts, not activation.",
-   "published": 1796685679,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796686275,
-   "id": "437ea31ee53d9442",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "44caade96c01580f": {
-   "title": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1NZa2p1VUJYbGo3Q1BEMm5paUNvd0tULWhJNkhqQUhua2Ribk0tTUhhYkM4VDc2eUVZQXFRUEtZbzRDOS1iOXNvcGUtQ3plZm9scUlTeW5rbEIzWWE4MGdJdWE3LW9teTRkSFo5RGpBdWVZX3RkZ0xVODBSVEtydVZLWWhLdE5YcTFVU0lLTzlldGxobjI0UFNXdTlleHhXWEk5UlpmWklzSmNXbXNVWmJyQklsOHRLV0RxVnBPbTNaV0NPYk90Ng?oc=5",
-   "summary": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030? 24/7 Wall St.",
-   "published": 1796686020,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796686275,
-   "id": "44caade96c01580f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c785bd201e240532": {
-   "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWV3eDJwSUR4V3l1LWVLaUNMOHZfb0ZQN2JLVi1GblBWaVAzamttNnJaT2RZYjZjbV9EYWJ1TVYwMHR3dF9UenVyaERCRS13VnBqcDRmZVV6dnd1ejRGZzhlU2x0YzBpQmZhUC1VZTFQeks5ejBCVk1rSThmeURRT0pkMWZ5ZG1hcG13OEM4eDJqRGZpQWpyc0dTSWFzQzNJcG5ZczhSRWdzX2ZkWGxRTzhpbmpKbE5G?oc=5",
-   "summary": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each CoinDesk",
-   "published": 1796685952,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796686275,
-   "id": "c785bd201e240532",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3622009327951fe3": {
-   "title": "US Senate Confirms 4 New SEC, CFTC Commissioners, Opening Deeper Digital-Asset Regulatory Debate - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01SC1ycldPRHdVVWxqaFN1TVFNNUgySFFvMnNSR1pObktFUUtrWmN4WkppZHNmUzNEMjVzcTBTWkpxY1VJcFpDd2pHcHowN1FWNW54Ng?oc=5",
-   "summary": "US Senate Confirms 4 New SEC, CFTC Commissioners, Opening Deeper Digital-Asset Regulatory Debate bloomingbit",
-   "published": 1796686255,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796686697,
-   "id": "3622009327951fe3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "233f77946112f9e6": {
-   "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTdaUXBaTXRWMEpudUxkdW4tVWxtZ2dubnRTbEUwbkg4b2tOdU1ZVVFDRzN6c2ItZ28tTUxtYlktdnJtd3pFS1dkUEd5WDVzcnBIZzRaZ0ZZcmFrWmgtX3JMazRERmNWcGJQN0ZENUhTMENvZ2FQdzJaT2Y5NTZrT2p5Z1VJTjFYSndvX3UzTDRhT1E?oc=5",
-   "summary": "Bitcoin Developers Unveil Post-Quantum Upgrade Design The Defiant",
-   "published": 1796685886,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796687456,
-   "id": "233f77946112f9e6",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "08d1e4e28dfe7e77": {
    "title": "AI Found an Elliptic-Curve Weakness, NYT Reports",
    "link": "https://thedefiant.io/frontier/ai/ai-found-an-elliptic-curve-weakness-nyt-reports",
@@ -184,25 +88,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60bfa4915b0943be": {
-   "title": "BlackRock, Coinbase, Fidelity and Strategy Back Bitcoin Developers’ Post-Quantum Signature Plan - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcUowZWROZFFHS0Z1cVhuTXJPbWg2MHlINnpoMlU2QkdST0o0OGFnQ1dTcWRJQ0VHNXNEbWlXdk5jWGpLQkVfVlVnY203czZWOWlrXzcxamQ5X2gycFEzNy1IYzZxQjNDeTVkWnlGVmZVUEg3ZUZ5Xy1OVTliS3MwZWJyaWVnLUN3ZW5ScS1iSXRHMDh3cHFHMUpuXy14TDBZMy0xanBlVElKMW1wYWtQR0ktR2JGbmR0SkFCakhSZU02RFFyclJib3JnTGd1eXYycnV1Y1JCLUVTQjB1cUhrUjRJLU5qVGhud2c?oc=5",
-   "summary": "BlackRock, Coinbase, Fidelity and Strategy Back Bitcoin Developers’ Post-Quantum Signature Plan NewsCord",
-   "published": 1796685857,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "60bfa4915b0943be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -299,25 +184,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "71129d98b1810693": {
-   "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
-   "link": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
-   "summary": "▶ Bitcoin Magazine Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot Former Fed insider Danielle DiMartino Booth says the most important headline for Fed policymakers right now is that \"it looks like the credit markets are freezing. This post Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot first appeared on Bitcoin Magazine and is written by ",
-   "published": 1796686208,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "71129d98b1810693",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "07467486891c8b4f": {
@@ -719,25 +585,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "c50f9db14ad12fc8": {
-   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
-   "summary": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path Bloomberg.com",
-   "published": 1796686212,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796691690,
-   "id": "c50f9db14ad12fc8",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4734a897c45a7faa": {
    "title": "Vitalik Buterin Warns Ethereum Validator Cryptography No Longer Offers Adequate Safety Margin - Crowdfund Insider",
@@ -3029,27 +2876,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "4d6270a7af6a856c": {
-   "title": "ZKsync to Double Up on Proofs by Year-End as Ethereum Flags BN254 as Insecure - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1laWw5Z1ZXM3FEbktvWENadjJGTTRIUW1JbmttS0x6R2NrdkwwaHhUVWR6RTBFbjRZWGJSclV0Z3ZmWHFGZkFXaTd0TFBwXzhaeEtHMjYzeEJGNXpqWmRfV0tUR2tQQmtGdjFuTENROWZFNmxVZFE?oc=5",
-   "summary": "ZKsync to Double Up on Proofs by Year-End as Ethereum Flags BN254 as Insecure BigGo Finance",
-   "published": 1796685900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796707872,
-   "id": "4d6270a7af6a856c",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "dbb9ea0e4b4a7418": {
@@ -26228,25 +26054,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f63bd4c3d76062e6": {
-   "title": "Ripple Is in 'Pole Position' on $900M Revenue Run Rate, President Long Says - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42NFVsbDZjbnVtdzhQazg1U3Q1TkNLelBNOUZfSHpkUjJiYXZJMWZKUXI0MXhTLU95MnUyaEVyYWNFZ1p1OTJCbVNrc0VNdi1tNTJzRFBxQzBWSnBy?oc=5",
-   "summary": "Ripple Is in 'Pole Position' on $900M Revenue Run Rate, President Long Says Cryptonews.net",
-   "published": 1796686200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796767290,
-   "id": "f63bd4c3d76062e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2612268f3e113669": {
    "title": "Citi cuts Nvidia stock price target over governance crisis - Yahoo Finance Australia",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQVRKODhveXV2b3FOMUZXRXg5aEZkZ3BCemYwUzlmQmhTckdvVlNIbU9HQ0hNTTN5c1kxaktmeVR2Xzg1WUhhOTBxb0xjQWJxNFpSX3l1ZVhsVVJld2ZHZVN5WTR0NkRPWmpPSmhYNUZZXzVxdEZqSEdRMm4zZmNtTFJRdw?oc=5",
@@ -26682,28 +26489,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "cfc6e1ded9e56004": {
-   "title": "Solana perp markets see $306M in weekly liquidations as lending outflows climb - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QMEt6NUdQcnR3ZTRaN25nai01b1ZOR1J3MjFhX0ZzYldUV01SVF9EVkpSLUVZU200Snd4TkRxSnRrTW1QRG84eGU3S1FaYXlzTW10ZzROSDY?oc=5",
-   "summary": "Solana perp markets see $306M in weekly liquidations as lending outflows climb Cryptonews.net",
-   "published": 1796685873,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796768458,
-   "id": "cfc6e1ded9e56004",
-   "score": -0.96,
-   "words": [
-    "liquidations",
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "58186894431f7076": {
@@ -31708,7 +31493,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "40bbebe5ebf2c7b5": {
    "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day - Yahoo Finance",
@@ -56879,7 +56664,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "09c3d8e08d2466d9": {
    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
@@ -59267,7 +59052,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9cba9625529bf31d": {
    "title": "Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC",
@@ -60070,7 +59855,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6d031c5131740d56": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Los Angeles Daily News",
@@ -60260,7 +60045,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e57d18f1f41dc962": {
    "title": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone - Investopedia",
@@ -60977,7 +60762,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "a85ebd670c1bb977": {
    "title": "Two More Republican Lawmakers Made Nvidia Stock Trades as Crisis Consumed the Company - NOTUS",
@@ -61384,7 +61169,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "739fc7f818099631": {
    "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - TradingView",
@@ -61566,6 +61351,247 @@
    "words": [
     "lower",
     "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9be0d95d9e2d6a51": {
+   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
+   "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+   "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
+   "published": 1796858640,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796859066,
+   "id": "9be0d95d9e2d6a51",
+   "score": -0.482,
+   "words": [
+    "down",
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "103d989af1455e51": {
+   "title": "Texas has lost half of its $10 million Bitcoin investment - The Iola Register",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXVxdXBLbmttME1aVXhVYlVJWWplVDdKU1BNMzRZNnEwOU1zUEllSm9lYWE0WVdKc1kzdm84el9nb3A0RzlxQndyWlZOTWNBcG5DYXVGMU9PZ3NqbThYY1dRWmxuNl9IWkZJN1F2RHNpcUo1Zk8wSUJzanU5YkozZTZkemlrbUpTeXZIanlRRHFENXMtMVRDWlZldm5FSE9PWUhDamRFZw?oc=5",
+   "summary": "Texas has lost half of its $10 million Bitcoin investment The Iola Register",
+   "published": 1796858731,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796859066,
+   "id": "103d989af1455e51",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c6ced44dbeb0151": {
+   "title": "What Could $100 a Month Each in XRP, Dogecoin and Cardano Be Worth by 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVHNJWU5kWXVMeF8tVUlObExmb092cTN0MDNDWlpERzd6aWotejJHcFdIVXFoQVcxb3hUTmJzUW9LbWM1Q1BqMkcxeU5uQS1KSEJoU1BGTTM4by02TS1oSWV3cHBlNjFOQ1lqSGRSbk4wTEVMaE9XUkxqZWNKSjRtRVdTWDVlOGlwTXk1Qkp0VWp2NXVST3VxMENrZHlnQ0NfOGdKZWF2T19iRW1QTWE2V0JJdEVrQmZKY3gxdGZOamVYOUtWZW1haEpKSQ?oc=5",
+   "summary": "What Could $100 a Month Each in XRP, Dogecoin and Cardano Be Worth by 2030? 24/7 Wall St.",
+   "published": 1796858820,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796859066,
+   "id": "5c6ced44dbeb0151",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "DOGE",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e56d5427c19412e": {
+   "title": "Convert 5 LTC (Litecoin) to KWD (Kuwaiti Dinar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zLWhzelpvZUhLMTRSalZMSDVmOHZaTjJaSnR5WnBKeHJJb3BjSUYtZUY0TE1GV291RlRHZEZBc2JUY3RrMUVKWS1WMXlEUUNBdGNoMW14RUlhZw?oc=5",
+   "summary": "Convert 5 LTC (Litecoin) to KWD (Kuwaiti Dinar) Bybit",
+   "published": 1796774400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796859066,
+   "id": "8e56d5427c19412e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b75786f43fe4302": {
+   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
+   "summary": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal BBC",
+   "published": 1796856904,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796859066,
+   "id": "4b75786f43fe4302",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be9ede12acb3c7d1": {
+   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVR5SWdteHhSdW9ETWFPbTgxTWMtRDR2SEZMUWYzb1BTMDJ3ZjJQX0s3bFJTNTI0MGZCUjVNOVpETVJwOXNUeFlNY2RjXzVUbEdGVnJNUW10cG40RnF2QnQydFR6bFktbmJpQTJQam81NjBCaU84bUo2LVVGVThrNmZxU0dzSTAzLVJaOXBJVmpZMEdBb1ZLYUNmbDZpdw?oc=5",
+   "summary": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? Yahoo Finance",
+   "published": 1796857252,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796859066,
+   "id": "be9ede12acb3c7d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e1fb8c31a92182a8": {
+   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5",
+   "summary": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing Yahoo Finance",
+   "published": 1796857072,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796859066,
+   "id": "e1fb8c31a92182a8",
+   "score": 0.422,
+   "words": [
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de5273f4ff65753b": {
+   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTFdPbk9ldnhtSDd2V2I4TEJvTmpKZ18wdHYxaEhNVndhaUdLQ1E0YkNPMEduNk1oeW1MWkNnVVQ5ZHduTXc5bm1UMTI2SFU3TzM4OUZURzlLRUFfR1R0Wmw5cnh2eE9oRU44bnlFTmhMY3A2VHNVV0hqQXo0dmpDRFN0YS1NY3g3RDNLSmVzZVFtajMwZ25Jbnh3enJ0V0hDb2tTdDhkTlVZdkRZZkhzSURKQm5XVFltNTR6WHl0ejJDbTQyZW9NYjRIMzhGLTlRaEY1SFhERlhQOWxDdWRXeGxJd2o0R0l6cVRQV1g3Mk9XTXBhSTM0UHRGdHdOWGNLVXR5dmdKTElrLU5MM2F1cm5HVmNPTUQtdWVhTmVQcDVVZw?oc=5",
+   "summary": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? The Globe and Mail",
+   "published": 1796858029,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796859066,
+   "id": "de5273f4ff65753b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8ca8a3ccc4e316d2": {
+   "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEVnUnItNjc0Zkk3QVNmLWRsbS0tNmxacUd1R2IyM09YZzlGN0gxMXMwdU9BcGZDNXh2M2R3Nzg0YWhKQUlzVzRVTnV5VnQzdnpsNWtXQzNudG1lX3JSZjZ0Q0drbHhWLUxSNjlUdFRWRV90MGRobkllWkZHclpiNGNBR3Roc0FIY040cE55ZzRtaEx1TUlDX1lTOGNrekRuVEtGZGVMY2hBdThKUGxubGlGYS1JQTJUQTZfUUhzQWJteHZ1NENyaTNKSTNtY2pQN05GNW1rZkotUGltVzZCdkRBYlo?oc=5",
+   "summary": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 The Globe and Mail",
+   "published": 1796849964,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796859066,
+   "id": "8ca8a3ccc4e316d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bb33ae9d58544f5f": {
+   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTmVYaHlGaUh0T3UtY0xONXI1VXNxZHg1SVdQd1hSbFZJem4xekRzTGRNUG9HWnBpcTliUy13TTZuNFVvYm5BakZIY1dUSncwQkFqcWJ1N0dTcnRMZXFJZkNtLVF0R3RPOVVicm9jZmI0M084dmFTamdiQ0lzdjcyNGoxLW5SenVmQTBjbUhvNkVtcmJVZWxPMEphdkdTd0p2aWV2Q2RkSUtLV1B2N3ljT1k3MEZzQ0Z4MXFxby1DS2ROQS1jLXJuT3c4N0hiQ0tacS03Q3kyQlpEZnZweWx0ZGZ6YnBTb3ptejlXQU0tVGFGa0lxT3hJOXhn?oc=5",
+   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
+   "published": 1796857909,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796859066,
+   "id": "bb33ae9d58544f5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0bc6f403109cdc75": {
+   "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGZLZDJzbjZOSWJJQ3dVWlZucExISDc0Z3RJTjZtenlRdy1HaWtWV0dVSG50X3YxWHlrNG1yaUlIby1EYkhBZGQwTmJtSVVWWlpabUhZaVd1YVd0NkRuU1RhYzJ0T1VqWGtvdklqUTdreGlkdU5URFdUSjRzM1NLUGlPYlY1RWlpbVJDWklJMXhCV1lURGpIQ3czNFhVc1c0d01IOGJR0gGrAUFVX3lxTE0zZVNRU2VHdy02YUR5QWdESWpOS3U5S2xPR2RDUHA3b0JXZWNMbU9TdG94UXlpUU9mQ0NjcHZWcjRFY2VXS0dZZEFQZTFiM0R3OC1Rb1FFT21yaDJyOEhiWW1ULWRfVTB5SWFoYnFiM0FpREVvT0hudFFLTm1HVmxTQ3pPT1NhcTFxWmtlMkxrN3Fjc0lXSENDSHBFdmw5ejNTR2lFcTl6MlduVQ?oc=5",
+   "summary": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why CNBC",
+   "published": 1796858242,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796859066,
+   "id": "0bc6f403109cdc75",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37a934c31542133b": {
+   "title": "Fed raises interest rates for a second time this year, despite Trump pressure - News From The States",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMU5wZ1N5M1FKdk9UUWFJX1pwLXdyR05ocEtHM3E5SHQtRzZNLVpRdHdQNW55UF81R1BpWVVUQWhUNjNkRkNRYlcyM29TVWJvOU9pVDFlVjB2MVA4M1RXc0JqRVZFTk54aEtKb1F3RUJXWWtQVTU4c3MtMHlxRW1DaHBkRVZ1bERYNHJQVzBHYWNkNlhaWHZveXhOU0x2TkVyQkFPZDlIUWJiNlk?oc=5",
+   "summary": "Fed raises interest rates for a second time this year, despite Trump pressure News From The States",
+   "published": 1796848680,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796859066,
+   "id": "37a934c31542133b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fdf700858d62b174": {
+   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+   "summary": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 BBC",
+   "published": 1796850157,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796859066,
+   "id": "fdf700858d62b174",
+   "score": 0.751,
+   "words": [
+    "reserve",
+    "rises"
    ],
    "coins": [],
    "macro": true,
