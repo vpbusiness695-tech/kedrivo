@@ -1,81 +1,5 @@
 {
  "articles": {
-  "e792cdef2b3cf35d": {
-   "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-   "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-   "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
-   "published": 1796673300,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796673680,
-   "id": "e792cdef2b3cf35d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3abc210bb1c0c49b": {
-   "title": "Bitcoin volatility surpasses FTX collapse turmoil - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUlsTjJVRVhHVnlPcEtzNmROT2NFbmNrQUE0NFMxbTc5ejgxeDVoZG50MXZ1ak5faS01Qlh4dEJ0ZklTZU1JOGFLYVIySzNsaVZENVoxTmpIVDRFTDd3LXFxQWFzRWo2eHVqdW9uSlVYXzI4X0FLcDVLbDlVNXBPdlRNdnFpRnc1VWtfTnJENNIBlAFBVV95cUxQMWFFT09hTEVVRDJ3YUtEbnZXc2hxMF9kSWhELTlad2dUSndnTXNOQWFkZ29QTDhad3hlb3BLYlhVbEJ2YkhRU05JZVRfN3I3WTYwVm1jdlg2TWZOZ09yU3cwNGV6NEtGdGFxQ0szQ1FIeVBkRlBLY1hEbkNfOVFyZlh1c0dhZVprVkpKd20xaldDeFVV?oc=5",
-   "summary": "Bitcoin volatility surpasses FTX collapse turmoil CNBC",
-   "published": 1796673206,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796673680,
-   "id": "3abc210bb1c0c49b",
-   "score": -0.929,
-   "words": [
-    "collapse"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "5a8c5a6e585fba4e": {
-   "title": "AI Grinch Threatens Santa Rally as Fed Rate Decision and Nvidia Jitters Loom - FF News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHgySXB6TlVoRnp1MFFMVm5uZHRtRU43LWpoMlpMODlkd3FQMEJfU2RFYzgyOUQ0TDdTTU9FWmw5M1FobzB2aG5hOXVoS0x4aXNZX1BoYnZ0NkpRVG1DN0V3S0FuZ1hLemd2LV9yRkVXcURZSmFYWFREMWM4U3VpU3ZHRVUyU2dnNldGcVF6anRfeWxkWEk1YnlQbnY2eFctN2JqS0hJVQ?oc=5",
-   "summary": "AI Grinch Threatens Santa Rally as Fed Rate Decision and Nvidia Jitters Loom FF News",
-   "published": 1796673288,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796673680,
-   "id": "5a8c5a6e585fba4e",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2328f5bfc3d8481e": {
-   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-   "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
-   "published": 1796673378,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796674260,
-   "id": "2328f5bfc3d8481e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0bff3108524e643": {
    "title": "Tornado Cash Sees $44 Million Net Outflow After Warning",
    "link": "https://thedefiant.io/news/security/tornado-cash-sees-44-million-net-outflow-after-warning",
@@ -116,76 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 20
-  },
-  "6c77657cdd724270": {
-   "title": "Charles Hoskinson Promised a New Era for Cardano. What Could It Mean for ADA? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY3ZxWkVtclNuTm5CTS1tR3cxSGNfQ3VETTBDTUJpcktHbW1POE5qaTlfVG1abVNHeFJfSFdNSXRsbHZBVXhBbkZNUkdGWUdDWkZJa3VUSU8wV2hUTXRaeHlCS282TzFUVjJDR2V0cDA1azdkaEdDaHN5enRhOUtoZ3JDN010aUw3OWlwX1RFOVk2RktKSGtjQ2RucG9WdFFRdUtnV21yOTB3YlpXM0pwX1B1SERpZXRiMGk0WHFIdjNJaHFuS2hBcFpHc3B0M1E?oc=5",
-   "summary": "Charles Hoskinson Promised a New Era for Cardano. What Could It Mean for ADA? 24/7 Wall St.",
-   "published": 1796673660,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796674260,
-   "id": "6c77657cdd724270",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c826bf5388afa51": {
-   "title": "Crypto’s Top Assets Sink DEEP Into Historical Opportunity Zones! - Santiment",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMi1TLWNRZXZ5YjRXbTByZ0NGeUVJN3pxcENCWkFzRmZzbHdGc0VRN2pydkJacklHVGV6NTlWR3Z1dVhnemxiVi1TNnRqVVhCTEpOOHJvOTU3Zlh3LUNSX3NQakpSSHpLb2RzZVVSSjFSYkFTLXhtNzZIS3I1WEkwdjYtd2NKOXVnSmRQM0g3VmhCNGRBTDVmV1o3QlI3QlFiSUdiOVZCMkVqc2hwTUE?oc=5",
-   "summary": "Crypto’s Top Assets Sink DEEP Into Historical Opportunity Zones! Santiment",
-   "published": 1796673442,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796674260,
-   "id": "1c826bf5388afa51",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3791667eee97091a": {
-   "title": "ICE asks CFTC to clear USDC margin for crypto futures, eyes December 21 start - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1VieVA3bk9rRlJ4cDBFMmxMSTlnend3U0swbktGTXhuRjl0RnVPV3o1S0l4THdRYVduVVFXWURXVTJPaTRtM0NCcm54RlkwWTJtbFROTTRBMjNuT2dpSUIxaWEtTkVnWjA0dG5KcnhvVXhLeTJfaGhZTHk4My1rVg?oc=5",
-   "summary": "ICE asks CFTC to clear USDC margin for crypto futures, eyes December 21 start Cryptopolitan",
-   "published": 1796673333,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796674260,
-   "id": "3791667eee97091a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21431172d6839992": {
-   "title": "When Is the Best Time to Buy CDs if the Fed Is Expected to Raise Rates? | Banking Advice | U.S. News - U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2ZvMzFVRkN5bWFsZHdEM0JhLVpSSE5fZUJiWC01WV9tZmFuaU9XbldhNjJELXpWbnp2RnE2S042YmVHTlBGMlpaYnF3QUVWUG42QW1ocXR5a3dZb1hDN0V3NkNsZjNtRy1yNUNua3RwbTFRMlZFQnE0aWp2bFZWXzhEazNJVnlVVmhzalpsdDdZbzlEcmxiZlp0SFh6UXRyWTF4c01tWlBxbWtwTGFB?oc=5",
-   "summary": "When Is the Best Time to Buy CDs if the Fed Is Expected to Raise Rates? | Banking Advice | U.S. News U.S. News & World Report",
-   "published": 1796673660,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796674260,
-   "id": "21431172d6839992",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4d6c76c43af8daf4": {
    "title": "Ethereum Foundation Warns Against Relying on BN254",
@@ -722,26 +576,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "85e1e5e58633f9f6": {
-   "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
-   "summary": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears WSJ",
-   "published": 1796673552,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796677276,
-   "id": "85e1e5e58633f9f6",
-   "score": -0.954,
-   "words": [
-    "crash",
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "908249437f86878f": {
@@ -1307,25 +1141,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "29bc2037e3ae517b": {
-   "title": "Dollar eases before likely Fed rate hike this week - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTGtzNVVqSHlTMk9oaEhoOUtzay1KVXNHdHZmRjhNSXNNMkFxU2tLdmNwUWFnTGk4UEdZQjlIcTVxRzdpZlFlWWp2RTZtdUJ2bmlEZmlrSlRQcE52ZURxejFhVUJISnA0ODlHMHFvSEhVek0yMWhCUU56RUltSGh0U000VS1xNVFEX0ZLTnlEM1R0QTRsaERSQlBLeEpFeV9yV184TFJvWXRFNHp1VEE1VGdfM0dITC1yV25XNg?oc=5",
-   "summary": "Dollar eases before likely Fed rate hike this week TradingView",
-   "published": 1796673461,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796679071,
-   "id": "29bc2037e3ae517b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "a8f88e5d259aede4": {
@@ -4683,23 +4498,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb3981edb5399173": {
-   "title": "Korea's digital asset law is being reviewed by Parliament - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEdFVRMG9fdExETWRZRkszNG9SR0RxTS1lSTVFR01pTGdHelJKWm9kZEx3dGxVVWpuNllWdWVqTWNPdzNmQ0R1OWtIbDg1ekVRUU5ZWWxoVHBzTnlHYU9YZXpnQ2NLazZNM1Uwa2lWdUs3RzRPS29n?oc=5",
-   "summary": "Korea's digital asset law is being reviewed by Parliament Bit2Me News",
-   "published": 1796673600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796697663,
-   "id": "cb3981edb5399173",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -11626,23 +11424,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "5dbe90cb84e1760a": {
-   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
-   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796673480,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796726456,
-   "id": "5dbe90cb84e1760a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "72195a3a33d5b514": {
    "title": "Saturn STRN Binance Alpha Debut: What Users Should Verify - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWd3a3ZSY3F5eHJ0U29wLWEzeHI0a0dKR1d0eU53YVJwaEo0cm9WUVl1UU1uTmFmSVBYUE1QSFRoQ0JyYk1xQzhKdkZqc1EwcVEwVkwzenVvLXRRNlBnUWdDa2w0UlE0MVA3dnRoOU9qQnRBQzJLNEVCTV9WTUswdzdxcEptZjQ?oc=5",
@@ -18389,25 +18170,6 @@
    "kind": "krypto",
    "first_seen": 1796741466,
    "id": "9ed26ae31c4053f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d88a812ca03da9a4": {
-   "title": "Solana’s $52 capitulation and post-quantum roadmap: What’s next for SOL’s price? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclhLUl9aMVRVby1DZG5RYWlQcG55c1NwWGJMM1BrT0tqLUlTVENSNThiOTRLLTB0ZGF1YnZaZC00TGFWYnJ1VzJXSzhodEZKa1NKQVhtOXRYVGJzWXRiQUhqbTNxOXVuWDJtZ0hDb1BUa2JBLWdGei1tbWppU3k4WnQzWXh0M3k3VXlzQ0ZDQnN4UXFiVkd0SzlwcVZVdw?oc=5",
-   "summary": "Solana’s $52 capitulation and post-quantum roadmap: What’s next for SOL’s price? AMBCrypto",
-   "published": 1796673644,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796741466,
-   "id": "d88a812ca03da9a4",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -43702,7 +43464,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a515fa0f485ac0cf": {
    "title": "GameStop Sold All its Bitcoin Before the Drop, at $85,000 Apiece - Cointribune",
@@ -47742,7 +47504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "66c13038ccc92c21": {
    "title": "Ethereum (ETH) Flashes Major Rebound Signal: Where is ETH Headed Next? - CryptoPotato",
@@ -56466,7 +56228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7ac17d5a63359ca0": {
    "title": "Bitcoin vs. gold: When encryption risk becomes investment risk - Kitco",
@@ -58273,7 +58035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ee21a3598cc17328": {
    "title": "Ethereum Developers Launch Quantum-Resistant Devnet With 65,536 Validators - PrimeXBT",
@@ -59343,7 +59105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "199aff17878fa63b": {
    "title": "Warsh Says ‘Super Intelligence’ Is Shaping the US Economy",
@@ -59474,6 +59236,162 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "f73af27956de1071": {
+   "title": "Anza Says Solana’s Third Rent Cut Is Live on Mainnet",
+   "link": "https://thedefiant.io/news/blockchains/anza-says-solana-s-third-rent-cut-is-live-on-mainnet",
+   "summary": "At the rate Anza reported, the refundable deposit to open a token account is nearly half what it was. Two more cuts are planned.",
+   "published": 1796846453,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796846484,
+   "id": "f73af27956de1071",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5027fc19b61e4b2": {
+   "title": "Texas lost half of its $10 million Bitcoin investment - KVUE",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON1l4U09YWEFRVTdJSktDSTRBQ1IwYUkwRHIwTjlvLU1jUWNORFNoV21NZUt4MVg3LXBiLWlaUzcxTGhCbWxjcXhicjRCSlFSQXRId3czbV9GcE9aOUlJX19BazhpVzRhSkxOa0xnM05RXzJ2WUM3d1ZaSmNLbEo0UTZzN2xIY1I1VHNyWnRod1MxVkVQNENJMS1NMTdZeUtFTnYxU3ZkM2JHYXNjcTBDdWxmUEVadUZySFNVZTRtNENwVF9VUVpwZzFRUzZQWFlsM2tzOFYxazhjd09FOVdPbXg2UUk?oc=5",
+   "summary": "Texas lost half of its $10 million Bitcoin investment KVUE",
+   "published": 1796841788,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796846484,
+   "id": "a5027fc19b61e4b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a994d3440237a5b2": {
+   "title": "Bitcoin Bear Benjamin Cowen Turns Buyer: 'Hard to Be Overly Bearish' - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTUzcXlvcm1TaXdFMHJCQzRhNWRiazNldVhYZ0x6T196elh1REVybGdoUHppRU12RDBVM1M1VnZXSzAxcUF1aDB1b3hqTWFDNVJ0ZGQtb2YzZDNUNWtHUGZZME5KV2EzOGhZX0Q0SWtJSlVZTEpKQlY4VWRnTzVyUW11VXBHZ2QzSVNwNDVoQVlwWl94Uk5PMGgxUlh0VVp6NDROWGxEYmJUT2diUzBhd19KMF9aVnBzVVFXVTJjV202Vjl0cGc?oc=5",
+   "summary": "Bitcoin Bear Benjamin Cowen Turns Buyer: 'Hard to Be Overly Bearish' Benzinga",
+   "published": 1796845506,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796846484,
+   "id": "a994d3440237a5b2",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5165fca0c04607d5": {
+   "title": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRGRtRTRTU2VFZWQtc1ZSNEtOdU5DQ19zdncybDNBQlRPSkM0M3I1QmVNZWpPU285dl9rZVRFNzEwNmc0MmVESkJueHlxc1dpb3hHSVRFSVNFeWZhWXcxT19LekxZcXpCdE5XY3RmdWFrYnd1VkFhd2NpOE5USHBYeFNUcEtpN0NEOEFlRFlpV3JXYUd5RFpVaE1QeFVLNFJXTTFWSDdLYUZQMGtZQXo3YlREbVZlN1FLRm5aZVZpUGxqTkFrRWJzb3ZVTjRfUzlYTUZvOUtrSm9zZw?oc=5",
+   "summary": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan? 24/7 Wall St.",
+   "published": 1796845740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796846484,
+   "id": "5165fca0c04607d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7051e13408095eec": {
+   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFFSbS1oM0xKdE9pWkphcWxsVWloa0hzRENOS05EeXNEVkFKWks1VDZEZl9FUUhzOEFSTENfWUxrVHl4TlMzcldoYlNqTWE4X2NKYmloRUNKZUx1Qm5lR1kyRDVicVJicjVoQkVoUG1SMWY2MWxKWTQta0lBQWNrekF5WlFqcFJj?oc=5",
+   "summary": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad Decrypt",
+   "published": 1796845563,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796846484,
+   "id": "7051e13408095eec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "eafacd5e6ba536a0": {
+   "title": "Bitcoin Falls to About $40,876, Down 68% From Its October 2025 Record - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0VVSkZwVVotdG11eHpobmlfTjJjUWVvVHFkUlpMaVVFQ2RBRjYwQ2dKVnZWb1RoTElDTlBDTzUtMno0WWY2N0M1NnZ5ZDJKNUFDSmc2MEwySzhJOFdYOXp3bDBPejI2b3BRRmlQb240NVVjaWU3NTZUNHE4ZXUxX0d0ZkY2eTA?oc=5",
+   "summary": "Bitcoin Falls to About $40,876, Down 68% From Its October 2025 Record Wisevoter",
+   "published": 1796810820,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796846484,
+   "id": "eafacd5e6ba536a0",
+   "score": -0.358,
+   "words": [
+    "down",
+    "falls",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28a7c302e4782b5f": {
+   "title": "Revolut X launches regulated crypto futures in Europe with 10x leverage - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEN4eVR4dkphM2gzak5oZmUwZWZnOWEtWHpvVWZtVkU4T3dJdGF2ekZQV2VZeVVBazZNMnJKVGxzTXFsbG9tME5ma3BMc0JPMXJZbWJDOVFDSzU4dGFKeldUM3E0eFZ0WVE0ZkZDczh1NGh6S0NnQzJOQnp1WmVYU0Rtbk1EZFhHM2RjdEgta3NMUHdGNUdR?oc=5",
+   "summary": "Revolut X launches regulated crypto futures in Europe with 10x leverage Crypto News",
+   "published": 1796824312,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796846484,
+   "id": "28a7c302e4782b5f",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09717c0611d0b144": {
+   "title": "Crypto Derivatives Volume Grows in Binance Report, Nov 2026 - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwMHJrM05FUjNjYTNLWnhCSlliYWQtTHVncmx2RzJqQ0p2RFV6UmJfVjVZNU0ybWNiaURTcGd2ZDBGXzdESm9GY3Jad1Bod3RRdkdRV29KTEVNOW1IaWhoRUh6UnhvODhnb3FiNW40MTBjZw?oc=5",
+   "summary": "Crypto Derivatives Volume Grows in Binance Report, Nov 2026 The Cryptonomist",
+   "published": 1796819715,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796846484,
+   "id": "09717c0611d0b144",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

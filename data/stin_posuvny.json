@@ -1,6 +1,121 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 77,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1493.17,
+   "sl": 1470.5416502058995,
+   "sl_initial": 1470.5416502058995,
+   "tp1": 1527.1125246911508,
+   "tp2": 1538.426699588201,
+   "tp": 1538.426699588201,
+   "qty": 0.8256625906311562,
+   "qty_open": 0.8256625906311562,
+   "risk_usd": 20.4,
+   "notional": 1232.85,
+   "entry_ts": 1796846484,
+   "checked": 1796846484,
+   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,08 (75 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 453 $; RSI 14: 56",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.86,
+   "last_price": 1493.17,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+   "fees": 0.616427,
+   "slippage": 0.246571,
+   "funding": 0.0,
+   "funding_ts": 1796846484,
+   "trailing": true,
+   "atr": 15.08556652940034,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.4 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 20.4,
+   "orig": "papir:41"
+  },
+  {
+   "id": 78,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 49916,
+   "sl": 49224.84390783723,
+   "sl_initial": 49224.84390783723,
+   "tp1": 50952.73413824415,
+   "tp2": 51298.312184325536,
+   "tp": 51298.312184325536,
+   "qty": 0.013408832039713173,
+   "qty_open": 0.013408832039713173,
+   "risk_usd": 10.2,
+   "notional": 669.32,
+   "entry_ts": 1796846484,
+   "checked": 1796846484,
+   "reason": "„Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift“; sentiment BTC +0,06 (162 zpráv za 24 h); trend: cena 49 916 $ nad 50h průměrem 48 503 $; RSI 14: 55",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.47,
+   "last_price": 49916,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
+   "fees": 0.334658,
+   "slippage": 0.133863,
+   "funding": 0.0,
+   "funding_ts": 1796846484,
+   "trailing": true,
+   "atr": 460.77072810851166,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.2,
+   "orig": "papir:42"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -5500,14 +5615,14 @@
   ],
   [
    1796843449,
-   2339.71
+   2338.38
   ]
  ],
- "next_id": 77,
+ "next_id": 79,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796845865,
-  2339.71
+  1796846484,
+  2338.38
  ]
 }
