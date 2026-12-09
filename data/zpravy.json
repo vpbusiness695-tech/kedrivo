@@ -1,28 +1,5 @@
 {
  "articles": {
-  "ef15e6f95f50d26a": {
-   "title": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2VWTExhRHNURjZQdUpSRDBkNWFQd0N5Uks3azdLSDhLSjdjcGdwbG1pZG5MNnUyN3hKS1U4amVmTi11b1phZmJYaXBqLTJvVWdWNkw2TmRUZW56dmp2dHhpTEdHdFBhSFJlVWpidFJMcnhWRkU1NVZ4OWh0WW9ZZUpoVWlHc1FjeWpYaXJSSlEybzk1ekc3Uk9uMlhLVERQNUxLUGozeHNjdkl5R2E2ddIBtgFBVV95cUxNMUFueDVCdml6c2ZGYkh3VHp5STMtcUIwU083WEhvUGFJY05UaUZLX19IU1R1ZGo3ZVNKUnc2WVJjWHJZT1VSaldEdHF6TC1VcFN0dTNtUEUxOUVONzJ3ZWQzd2FRMXpkekZXM3RibVN4cE10enBrdU1qaVRYUDUxVzZ0VGg2ZGlPWDl0c3JINWJNQlJhU0FMaFlacnhGXzFBQm9wMjNTLWhlM0dPWmduVF80NS1Idw?oc=5",
-   "summary": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed U.Today",
-   "published": 1796607055,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796607655,
-   "id": "ef15e6f95f50d26a",
-   "score": 0.782,
-   "words": [
-    "record",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1be1c1ef6fbe1fcc": {
    "title": "Memecoins surged on Sunday after a sell-off, bu... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHZqc0JmVkRSNUFiY0FaRzViU3FIZXdtSlFCMzNyTXZWVktOM2ZHbmw4c2tldnNnakstZXFocGNIRExmWVgwYTFlYWNpTmxxNnpvSlhkbzIwSjhZN1lucjQzR0Q0QktfTGpuRXBTejBGclVYNWlnVThxZWh4MUg0cVhyUjlPQTlRZlpVSHln?oc=5",
@@ -35,25 +12,6 @@
    "score": -0.809,
    "words": [
     "sell-off"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a8457cfb0998e9d": {
-   "title": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMktZZkNQaGFlQTJRNXFfWEJEVFJGWGNCR3BMMkdLcU5JYW0xOElwY29EMlRvZzdiY3JielRIQ1NON1FGSU5UUkViVWliMXYxc2s3YnppSnRWZ3ZHU2Q5dExmTWVSdlBfMUhTNE05cDdLLWM1anJZN1h3b1pScHQ3bUw0c0xhbVpMTThEVE40Y0tfNUhoVTFnbW1ITlNSUVl0aUhEOG55RlAwNlRBbmxaQQ?oc=5",
-   "summary": "What is Goldman Sachs' rating on Nvidia stock? Still Buy with a $220 target, but with a warning Nacionale",
-   "published": 1796606760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796607655,
-   "id": "0a8457cfb0998e9d",
-   "score": -0.422,
-   "words": [
-    "warning"
    ],
    "coins": [],
    "macro": false,
@@ -94,26 +52,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "c38db64df0405bee": {
-   "title": "Will mortgage rates go down in 2027? Most forecasts say they stay near 7%, keeping the housing market frozen - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemFZazF1amNHVzhSeTRLc3hRSkgwbU1qTmRhM2FwSVdJdnNDRXRYY1JCOTFlMm16SXg0TXhONVlxdmVua2gtS3dfUFNkcFFXSldRNGxNR2gtXzhDeXdmaF9qZDVkVHlTVU1UeWxGa2lFbXhYWXV6enZremRMckpLUUVNUXRaalEtMTR1ejRiUlc0VlpWcjYzOTRiMktUOWN2WDRjMGtZUVBKc0U5MWxIUHJWc2dudw?oc=5",
-   "summary": "Will mortgage rates go down in 2027? Most forecasts say they stay near 7%, keeping the housing market frozen Nacionale",
-   "published": 1796606868,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796607655,
-   "id": "c38db64df0405bee",
-   "score": -0.855,
-   "words": [
-    "down",
-    "frozen"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "17612cb8946a88bb": {
    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Reuters",
@@ -171,25 +109,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "65bdc11cefd8f36a": {
-   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
-   "summary": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments Bloomberg",
-   "published": 1796607060,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796608259,
-   "id": "65bdc11cefd8f36a",
-   "score": -0.809,
-   "words": [
-    "tumble"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "408455396f1b6bc0": {
    "title": "Gold climbs as traders assess Fed’s appetite for rate hikes - The Edge Malaysia",
@@ -363,26 +282,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4d5fd4ee7a19242e": {
-   "title": "Nasdaq Index: AI Selloff Threatens Rebound Ahead of Fed Decision - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHFPUFRaWlJGS212bkdMM3pHLUZzM1lsSmVfM2NYZU45ajJyaURualgwQkx6VmFYTEdURzhlN2VpWUlVNEpvdVRoVDZfNTZiYkFEekVFWUJfQ3RYeS1tTVFsTVJCVkctMy02SXFZaTVDYkZOSWxFWEQ5MWcwVnJ3RXVJRzBzVjYtOUlGODQ2ZmtoY3kyY09waXVZMnNaYlpaSWNkaW8zSlVBV0lwS1NQZFdQRjA?oc=5",
-   "summary": "Nasdaq Index: AI Selloff Threatens Rebound Ahead of Fed Decision FXEmpire",
-   "published": 1796606894,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796609466,
-   "id": "4d5fd4ee7a19242e",
-   "score": -0.358,
-   "words": [
-    "rebound",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d740800fb698d85e": {
    "title": "Trump Calls on Federal Reserve to Cut Rates Sharply; Hang Seng Tech Index's 20 New Constituents Take Effect Today - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JaWJBejRBc3Nhb2hYNG9pWlJmVlVHYWJGbU4wanNvc1JFeXZqRU50MU5uOGxvUkV6dHVEb1dxdGx6blo4dGhpMGttcXNKUnQzUmIyQU8xUnM1eDc5Wm83cC1aTl9EMGRnVWt2TDZteGZ4cXQ1R3c?oc=5",
@@ -515,25 +414,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "e6c6d2a12393c817": {
-   "title": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVNocmM3N1lONk9odUp1Nl9FZ09XVXFyMnh6VG94UDhoUUxVVTNJNTZnZnRLSEQtQlV6TGprbHdPQnhGNEU0bWdIcll3VmpZR1hXT0ZHQkZObTFIX1VJaGxkN3R5T0FiSEFoRnQ1VFdEaTRZbXJkLWRXWE00aS1ZeGhubkxBWDluSGNzVU4xMTRFSTMxdkQwdi1pa3BRWXM?oc=5",
-   "summary": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? Yahoo Finance",
-   "published": 1796607000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796610663,
-   "id": "e6c6d2a12393c817",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "7c476ed0d69cea13": {
@@ -1178,25 +1058,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3a702d0bc5a285fd": {
-   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5",
-   "summary": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments Yahoo Finance",
-   "published": 1796607060,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796613658,
-   "id": "3a702d0bc5a285fd",
-   "score": -0.809,
-   "words": [
-    "tumble"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "c6d237d836da9db8": {
    "title": "Bitcoin Rises But Remains Below $50,000 -- Market Talk - Moomoo",
@@ -2839,26 +2700,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
-  },
-  "6201e0afc3c04dab": {
-   "title": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1lUc05VQ0tESnc2UDFIYkw3UWpKdUJxbGpkU2xWWXhUaWluY2hfdmtTcjN5cFVweUc1TUV1dDVoZ3NtVHd4X2h2aTlGSFV0LWhTbllkT3NTOFJfS3ZLOXJmaVBpdjR5QjdLSmVTRzRZUlRXbm0wbFhYNndoS0Jqc2N6bXVnTkVw?oc=5",
-   "summary": "Donald Trump urges Federal Reserve to deliver ‘giant’ rate cut JournalArta",
-   "published": 1796606460,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796620259,
-   "id": "6201e0afc3c04dab",
-   "score": 0.947,
-   "words": [
-    "rate cut",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "5ff274d881d3d6be": {
    "title": "Gold climbs towards $3,820 as investors reassess Fed rate outlook - Businessamlive",
@@ -61399,7 +61240,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f0483e83e4e5a00a": {
    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -61578,7 +61419,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "503a85954158182c": {
    "title": "Solana Could Beat Post-Quantum Security Deadlines, Anza CEO Says - TradingView",
@@ -62961,6 +62802,59 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "13af4ceec099fdcc": {
+   "title": "Kamino Cofounder Reports $13.3M Commodity Vault Queue",
+   "link": "https://thedefiant.io/news/defi/kamino-cofounder-reports-13-3m-commodity-vault-queue",
+   "summary": "Kamino’s cofounder said the oldest open request was nearly 18 days old and an expected $1 million interest payment would go to the front of the line.",
+   "published": 1796779746,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796779873,
+   "id": "13af4ceec099fdcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a83e5a768d827b5e": {
+   "title": "Cardano price on 8 Dec at 6:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0SWNVeV9uYlA3X05nb2JTWnZwREp6TGMxMkE3RFI2WDk1cGVFR0MzNERhZnVjWVFHTHViZEdteTQ1cnl6eVAwQzNnc0F4M2lydm5DNWd1OWdRbWZ1eVhablp6X2pGRkdpenFzbFNBWnRUdjQ?oc=5",
+   "summary": "Cardano price on 8 Dec at 6:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1796770800,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796779873,
+   "id": "a83e5a768d827b5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23f4048c446cff7e": {
+   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmN6MUlqdXczYVdyQm01N0pPcFd4WVBXTkJBcnJ0WTl4aVRKZzlfNW9WOGhhNlc2aVdqcEs3XzkzZXk2Y1ZOcThveTR4dnROQUJHZDlTNjlRS28yWllpSkE2SlpNdHFVME53U0NtckNPTVFTYnZPQ0M5dHRRV0xSTW5OdUFiR0NvRE5VS0VyUUQ2MGlsbDhXdGxnQldvSXZYbW1vQTFaelJCdjd5bmJ6MFdodElZbzRsUVBMMnlhOEp3UUlzZUVYWHVpWFRiaUhjMlNfRWh6OA?oc=5",
+   "summary": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision Bloomberg.com",
+   "published": 1796772405,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796779873,
+   "id": "23f4048c446cff7e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
