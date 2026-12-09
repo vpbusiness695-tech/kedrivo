@@ -1,128 +1,5 @@
 {
  "articles": {
-  "74043abac890206d": {
-   "title": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWFMSFZFcS0wb29ZY0RKdUpHdXBZXzg0LUdYOXBJdW9fUkRyX1g5V2xPdk1tV3RvaFJMeS1sNUJsbk1PQUpudk1yakJJQU5sYVdOcWpZV18xTFBiS1MzTDE5SmxMRjRnMjQ4T2ZDTmliZG9VN3dXemdjR1pzZlNJOUNQdmtNckdmLXlScFpob05IeU02dUEwb2x4ZG1qeFppVUZ1b2hFSWI?oc=5",
-   "summary": "Bitcoin Rallies as AI Companies Seek to Ease Encryption Fears Moomoo",
-   "published": 1796627817,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796628054,
-   "id": "74043abac890206d",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ce949e9083d289b4": {
-   "title": "Bitcoin developers target January 2027 for quantum-safe signature proposals - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXpYY2h4RW12YjlrbXZ5blNDMTV3b3pUTlNoWTRmYnNhYUYwOEJBZk5sUGc1bUFHOTZWVUFMNmxuNE9pczJfOFhkakl5TkdzSzZ6WENpUHBpVUxSZFZVZDFCdnBHRXVZcG5Vc3ltX1ljQ1RJd3pGVlpsdmFJejFpdlBjdnpXWThveG1ZWVJwaGx2N05OMnhadVY0ZGE?oc=5",
-   "summary": "Bitcoin developers target January 2027 for quantum-safe signature proposals Crypto News",
-   "published": 1796627700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796628054,
-   "id": "ce949e9083d289b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a0b8a0c5bde5dfa7": {
-   "title": "Remixpoint adds 127.5 Bitcoin to treasury in ¥1B purchase - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UM29NZnlHeENaWFlIV1g1OG14T21xRW1QNlEzZ0lIdFJOWTg1WHJRYU1OMFhYaHRZRmQ3dUdLVUl3cldNMktPcF80STBpclRldGVCbjBfWlRIZlY4cDVTVy1US2dGSUltWmZyVEhIV2tnUQ?oc=5",
-   "summary": "Remixpoint adds 127.5 Bitcoin to treasury in ¥1B purchase Crypto Briefing",
-   "published": 1796627603,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796628054,
-   "id": "a0b8a0c5bde5dfa7",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ebf7fe4d2047a4e6": {
-   "title": "Dogecoin Rebounds 10.04% as Futures Open Interest Falls 11.32% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93djdaTEdsOE1oaVhwbllUNWt4aThrSFZzUjlvbEhSLVB1UE5jSk12UHlLZHZhcU56LXRFVGFPZV9jNWd5SnRKWnVVVEMyMjdvQkVpdk9oU0RSUQ?oc=5",
-   "summary": "Dogecoin Rebounds 10.04% as Futures Open Interest Falls 11.32% www.tokenpost.com",
-   "published": 1796627740,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796628670,
-   "id": "ebf7fe4d2047a4e6",
-   "score": 0.149,
-   "words": [
-    "falls",
-    "rebounds"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fbc6985e34b43493": {
-   "title": "Cardano’s ADA Rises 6.96% While Trading Below Key Moving Averages - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUcE01TjctVUE1dGRiWFU4MDhsc29OMGJsajlOX3NuSHZSZ0xLT3hwWUlQVlE2TWJXa3I4anJOclVyYy1uVG9uSHdDXzB2aS1GMkR1MmZrSGp3Zw?oc=5",
-   "summary": "Cardano’s ADA Rises 6.96% While Trading Below Key Moving Averages www.tokenpost.com",
-   "published": 1796627708,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796628670,
-   "id": "fbc6985e34b43493",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4e4f47cfa80cac25": {
-   "title": "Chainlink (LINK) Price Prediction: Bulls defend $7.43 support as LINK trades below key moving averages - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnhkLVhqc2J0RENqWm5wdjlLVGpweExlUkotVmFHbF9ZRG5IZWUxbGFPUmJwRnNyN3oyZlp3VlFta2xjT2J2dDRtcTM5Vzg1cTFuYXZnVm84eGIyMlpFM0NidHktRm1ydVZldUJYQ1A1am15Ylh4TERQSjRXNHpteUdPbHlTcF8xQm05eTl4bDRTTFR3N3k0?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: Bulls defend $7.43 support as LINK trades below key moving averages blockchain.news",
-   "published": 1796627700,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796628670,
-   "id": "4e4f47cfa80cac25",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5c9f1012fe77acd4": {
    "title": "Google, OpenAI and Anthropic Reportedly Pause Encryption Work for NSA - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0bFlLTWNyX2h6ZkJ4czc0MjZmcDZmZVgwUmpJVlI2UXNYZ1A3cFJpdjZDTFZweTBBOFRRQnRocjRGd2diRXM0X2FibnM2elF4UTlzVUJqUTFVMTNXMlZBSkxrNzNXOWRwYzZKTXF6UmFCRVYx?oc=5",
@@ -930,28 +807,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9247d7c5388578d4": {
-   "title": "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering - MarketForces Africa",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbjN5VWlYQXpoTHhpOENCTGlNN3htYTVFVXNudTRWZzJXZWxENTQ2TlEyaU1PQXh3VDlrTzdNbkVGbWFvbXVsY0dBYVMzZUIySzE1OXVWcmZBNEExU21ydEhKYWxnR1hXWjVaSmJUXzNId1pqTXMyR05fYzg0dGh3a0NTLW1iXzlvOWR4Rm9ObTI1dw?oc=5",
-   "summary": "Bitcoin Jumps 10% On Crypto Market Relief Rally, Short Covering MarketForces Africa",
-   "published": 1796627532,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796632853,
-   "id": "9247d7c5388578d4",
-   "score": 0.947,
-   "words": [
-    "jumps",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "54d00cc102b5281e": {
    "title": "Why Are Bitcoin’s Oldest Whales Moving Their Coins? - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFRNRnNJV2o4ZThLNTllYzVLV0Rsb1BZUE9XMEpZSlMxVVl6NGwybE50MkdqZXcxem1pdXdCUE9vY1BRNEhMQ21lbXJONVAwNkxhM0ZfLUc2TDJWQXIzOFNKcm5YSUpNTjcxSGtBTDBUbE1ESzYzYUZocW13QzFvRQ?oc=5",
@@ -1413,23 +1268,6 @@
    "kind": "krypto",
    "first_seen": 1796634663,
    "id": "4e968e66412d43d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b52ea5a60a6b06e9": {
-   "title": "Buy Monero in Australia | How to Buy XMR with Credit & Debit Card in Australia - Changelly",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYWWRrSlRxN3JOY2lodG11Qm9tRlNKc2tpTlNOWnl0NFZvTHkxUER5bDZkdjJoVXBZc3k1X1FTWkpuZ0NaeWFn?oc=5",
-   "summary": "Buy Monero in Australia | How to Buy XMR with Credit & Debit Card in Australia Changelly",
-   "published": 1796627539,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796634663,
-   "id": "b52ea5a60a6b06e9",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -9359,26 +9197,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c02c19d14f178cd9": {
-   "title": "Sui Price Prediction: $0.60 holds near the lower Bollinger Band as Binance derivatives lean long but spot trend stays weak - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkswcWN2d2drRWhnYm1zMWQwajcwWlpOUVNJNkFkQXVZamx0dkc5d0YxSVJLUTBmTlUtdEZIbXl4RXk1NDVjTDY3dWFtdERyNzZ4b0w2YnFaVUxTR3hxZU5VTnF1WGVUdlVoX3BvNnRCQXduNDE0UU9PTi1mV2ppTWozUkpwaGxVVHkzNnZxbUtkNW1mN18tYw?oc=5",
-   "summary": "Sui Price Prediction: $0.60 holds near the lower Bollinger Band as Binance derivatives lean long but spot trend stays weak Blockchain News",
-   "published": 1796627820,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796650277,
-   "id": "c02c19d14f178cd9",
-   "score": -0.588,
-   "words": [
-    "lower",
-    "weak"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -29990,7 +29808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a6a90c11cb3c7b74": {
    "title": "Litecoin (LTC) Price Prediction: $35.67 tests $34.66 support as LiteFinance flags $49.96 for 2026 - Blockchain News",
@@ -46453,7 +46271,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "479a5d04a6992bee": {
    "title": "The right — and wrong — reasons to buy value stocks in 2027",
@@ -56799,7 +56617,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "faf8258c0bb7fbd0": {
    "title": "Price of PONSY Today - Binance",
@@ -59573,7 +59391,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c97ddb078147b1e": {
    "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation - CoinDesk",
@@ -61187,6 +61005,303 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "605fa223540e22cf": {
+   "title": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5",
+   "summary": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges CoinDesk",
+   "published": 1796800191,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "605fa223540e22cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9d29561283c7228": {
+   "title": "Down 62 Percent From Its Peak, Bitcoin Has Bigger Problems Than the A.I. Shock - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWGtkc2RMVXZTcm90am1KMmF2dU01clQzMk5zam8xT3N3c2JxTkR5Yk05em12S3FIM04zbC1Mam9CUHA4ZXlPYXV0dUtnczkySVdxVDFoT2dBYjJkUU5yZkpiajdSTUhFRjNyODlpRTE?oc=5",
+   "summary": "Down 62 Percent From Its Peak, Bitcoin Has Bigger Problems Than the A.I. Shock www.trendingtopics.eu",
+   "published": 1796799697,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "f9d29561283c7228",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a06418e074cb82f7": {
+   "title": "Is Bitcoin forming a market bottom after the quantum computing crash? - Crypto.news",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmJtc1dTcmlkdm5fNVRQZ29nZW8yZ0RnaFJTOUhMQmtJcjI0Y2dZT0hxdG1ZWjllVjdMaXR2bzkxZ1E4UXJrMWQzVkViNG5ORDVEclJERHpZMFRmbW1nU3J1bWtKUnF6U0tBNlJBb29fdlVzWHZId3FNR0pVbmdtdHhsT2dfSTBnZUZIblhkV2tpQXc?oc=5",
+   "summary": "Is Bitcoin forming a market bottom after the quantum computing crash? Crypto.news",
+   "published": 1796800620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "a06418e074cb82f7",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "518a55e922aed907": {
+   "title": "Bitcoin Futures Open Interest Above Pre-Crash Level in BTC - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSDhERHpoanp4UjRUbDFKT2oxeDBZSUFJWTBJOXk5V1N5XzZhaGtpa2pSd2YwYmdXTmdiOWdsT2VkTWF5U2VfQjhVVVhyTHdwcXd4ak5SQmhuVkdEcU1qRDRibXFSMzRIbHZrMGZHdHppLXF0MVd0VmNpVC1zZ183cVh3SXdwQ1I4UVh6QndiQU1CMkdIbWg1ZA?oc=5",
+   "summary": "Bitcoin Futures Open Interest Above Pre-Crash Level in BTC The Defiant",
+   "published": 1796780042,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "518a55e922aed907",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "df30cc8549a979aa": {
+   "title": "Ethereum Post-Quantum Testnet Holds Finality for Nearly 19 Hours After Early Setup Snag - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vQW9EQXpydFF0cTE0cGRuNFNnUDIxRUtHWkdWemswUHU5N0FMUFJvNUlNZHZoWDVQRWNaNWFqcnJmamRELXdGX0dDOWZqc1Z3SVhuMkIxb2Rkc2FmMXZ2S1VvMTVLdU1VWXFRWWNDRmxCRkNVbkE?oc=5",
+   "summary": "Ethereum Post-Quantum Testnet Holds Finality for Nearly 19 Hours After Early Setup Snag BigGo Finance",
+   "published": 1796799900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "df30cc8549a979aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29362e90a04d529b": {
+   "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemlBYlVMMFZFcDkyRHV0aDdGVlNqRXpReGNaS1FpcjgzMnR2NlhyUk1iV0VuME9yWWhqdm1VVnFDMGdmVjVyR2I3TENxdExFUk0tSGhlVHJmS25hcmdVQTNTMUc2aGdoR1JoeWJIU0FFNDJxQmtJcW1HWXlITjdkRXg3aXJmSGs1Z0VvMjFFR1dxUWlaWEswdXRyV2pzYlZL?oc=5",
+   "summary": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash CryptoRank",
+   "published": 1796795496,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "29362e90a04d529b",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8a76952673cb39f8": {
+   "title": "Solana Makes $1B a Year but Nobody Knows — Kyle Samani - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXlyNUM3OURUSncyRjZjaG1xLTBWSG5DR1Z1WFprdHdodDkycXU3Z2dTelNJRkRaSTJfbGZqdDRaTnN3aDVSeUpIaDZfdDRzZWFxOEwyUlZfd1lINnRMWWppaWlNOXlMRURGQ202SWxjSEZpbDRuMFQ2RU95aEVCeWdmaVJwMFAyZEE?oc=5",
+   "summary": "Solana Makes $1B a Year but Nobody Knows — Kyle Samani CoinMarketCap",
+   "published": 1796800267,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "8a76952673cb39f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0ed519b61d898ad": {
+   "title": "BNB Price Prediction: Oversold at $446.78, but Binance spot and futures still lean defensively - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOczh4dTNEYjlvclhMSU5zNVpKdmYwWFFOb2tUSEdjeEVkekdDVkt4TnZDOWZ5WGRsU2RxdlN2dkdpQVZUZVNHZmU3SFBjTmtCR0NtVXlzYmJPbDV0akJ4ZVRCbkNfeVdkNjhyNDI5QkZXUFFZS3pzZXM2d0ZkeFJxTW9KcHdhTlRieTFzNzJWajlYX0V0RHlPZA?oc=5",
+   "summary": "BNB Price Prediction: Oversold at $446.78, but Binance spot and futures still lean defensively blockchain.news",
+   "published": 1796799960,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "a0ed519b61d898ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a60fb91541694f5": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning leans long, but spot selling still dominates - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWJFNHAteWFQOHZvQjc2NzZhMTd5NF9PZGkxRElaZUJXUElzNnh6UVJHejRCNW9sR29qWDhBV1VzUFdxSHk1MjM5V1JQN09IY1pULTZIZ1NCc242NDdrazBsNjRiQ3JuYlVQQzFETEYwZmRucjIwQ3ZHVXFtWHh4cVJabWdwbHdfdG41LVg5LUNCYU15bVdVa1JYbi1Rakk?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning leans long, but spot selling still dominates blockchain.news",
+   "published": 1796800020,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "0a60fb91541694f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f59545de592a95d": {
+   "title": "Dogecoin price: DOGE futures cut leverage before the Fed - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrLUNEdUM0OW1yTVJKdW9saHlSV3h3YjV0SDkzRjhheEFCTnlKNVl0TEZ4LXRYSmdjQ1BydXNxb1h6cmwxNVAwOFB6Vl9jTFE2WVlVOHdrS0dwa3FiSmJGaHI5b09OUnN5UEFZcUFCR01ZUHp0UGxhdDB1S3VZQQ?oc=5",
+   "summary": "Dogecoin price: DOGE futures cut leverage before the Fed CryptoTicker.io",
+   "published": 1796800480,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "9f59545de592a95d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b090ad5caf168701": {
+   "title": "Tone Vays: Cardano criticized as unsuccessful by original BitShares and ETH member - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzAyc08yc0dxMGtMcDNmRktpblFESWVaaXBKaUtFbXVVdVctVXVvUHlVQWxrbkw0bTJENVQwSXk3eTUyZ1c3M2VkYWhYSHQ1WEFzWU1Zbm12SmI0UjdNZHExMGVDTThWbFoyOS0zdFhaNWVTWDU1Vk11YTFramRSd3FCRlVBM1JnSXlvQkFn?oc=5",
+   "summary": "Tone Vays: Cardano criticized as unsuccessful by original BitShares and ETH member Traders Union",
+   "published": 1796799629,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "b090ad5caf168701",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c093920168587ff9": {
+   "title": "I'm BULLISH: Cardano's Midnight Crypto Could SOAR To $5 | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4yOUljSE03VS1KMnUzSHdHZHlkYjdGNV9FWWFCLWhSX0lQQ20wdlFKSlNWRTVqVWM0Y2JZ?oc=5",
+   "summary": "I'm BULLISH: Cardano's Midnight Crypto Could SOAR To $5 | Cardano Feed Howl.Link",
+   "published": 1796727627,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "c093920168587ff9",
+   "score": 0.97,
+   "words": [
+    "bullish",
+    "soar"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad8a58f974377b6c": {
+   "title": "Cardano (ADA) Price Prediction: $0.13 holds as selling pressure meets a weak trend and Binance shorts stay in the mix - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSDJXak9BWl9Gc1VobEhIeDRiaG5XMFhKY3V6YzdwUkdDM1JxZkUtWmhqZHJyUTQ3bV9jWE96ZzBINEl6WkZsdjhkcHJoYVRTQS1TNU92Mmw0QmNTaDhMYW9lYndGZ19LRmxSWE5NbVVuNHZIUkh2Z095YkxRVDJiRnVSd0lSNVlJaXVHUEpwY1NxQkJ6RURvQ2dB?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: $0.13 holds as selling pressure meets a weak trend and Binance shorts stay in the mix blockchain.news",
+   "published": 1796800140,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "ad8a58f974377b6c",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0a139e6dc732a67": {
+   "title": "TRON (TRX) Price Prediction: TRX holds $0.27 as a Nile testnet upgrade and mixed derivatives leave the tape balanced - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObF9TYm93NHV2emNCYW52M2p5ZWp0MmJ6TWxBZFAyOVNoNGszME9fODVqTTcyZHRXOF9PYjlJWGthWUNVOHFPNFdUcHhqTUNEcV9wMzR2XzhReVVXMU9qUkpyd2twNVh5anFIQ0FfRVhNc0hEZnR6aWktNElHcWJULWFQdXZHUTBFUXc?oc=5",
+   "summary": "TRON (TRX) Price Prediction: TRX holds $0.27 as a Nile testnet upgrade and mixed derivatives leave the tape balanced blockchain.news",
+   "published": 1796800200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796800859,
+   "id": "f0a139e6dc732a67",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "475b60318d32ffac": {
+   "title": "Nvidia's stock becomes a 'political target' as gains from Huang's return fade - Oninvest",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPckRaa2stMWFSQnFISDRjd1VfRWhrOVluSnFXQTBfc2hScjhTZXRDVnNvTG1sWFBMVENHcUVFYUpuYWtWMUtxSmxLRDNUNW4xVXZlMXFWTDRzU2xaOW1RSkJqZjNMN0EzQVFyME1WWEtQRWVHRVhUc3hkckoyWWFLUEZsQ21UYkJhZXdYWl85ekwxVnhYSVRaTXNYTWRUcWJRc2lrRzBEd19jYmM?oc=5",
+   "summary": "Nvidia's stock becomes a 'political target' as gains from Huang's return fade Oninvest",
+   "published": 1796780088,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796800859,
+   "id": "475b60318d32ffac",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
