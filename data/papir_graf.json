@@ -16,15 +16,15 @@
    "risk_usd": 23.56,
    "notional": 1942.19,
    "entry_ts": 1796839862,
-   "checked": 1796839862,
+   "checked": 1796840460,
    "reason": "„BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly“; sentiment BNB −0,04 (4 zpráv za 24 h); trend: cena 460,64 $ nad 50h průměrem 450,12 $; RSI 14: 61",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.36,
-   "last_price": 460.64,
+   "unrealized": -2.92,
+   "last_price": 460.27,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -3291,14 +3291,14 @@
   ],
   [
    1796839295,
-   2354.79
+   2353.23
   ]
  ],
  "next_id": 44,
  "streak_reset": 1796753040,
  "pause_until": 1796839440,
  "equity_last": [
-  1796839862,
-  2354.79
+  1796840460,
+  2353.23
  ]
 }
