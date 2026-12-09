@@ -1,24 +1,5 @@
 {
  "articles": {
-  "638c07a48df8f597": {
-   "title": "BlackRock & Coinbase Pledge For Bitcoin’s Post-Quantum Signatures - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzN3Z2VUVEhUNFNNcGRpZzVTUVJjM3h2OUVoNnQ3Q3N1OUVraDNGSXBIWGRXYkktT2JNclQwSEduaEZYdy1NOHZsZTNsREx1RUI0X1k3MHdSemtuTXRJT1VxYm5xMUM2dFhVcGxfb3BYQ0ZzY0g0VGE2dWtZb2VCWXNCb3RtVG4zMDNmUUdB?oc=5",
-   "summary": "BlackRock & Coinbase Pledge For Bitcoin’s Post-Quantum Signatures DailyCoin",
-   "published": 1796672760,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796673056,
-   "id": "638c07a48df8f597",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e792cdef2b3cf35d": {
    "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
    "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
@@ -33,25 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "12d11492191b8c5a": {
-   "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlBZT1M0ajl4OFlNSmw2b1V2Vmo4c3hYVl8yRVN3SVJnSUlJQlJOZ0REMlpsYTZ1QlR4MUxTTWM2Y2ZSSERBN2JyT1dEVUVUSjExSkFSaDdxVEg1STlmdzBhY182WWE0d3JLMWlybi03VDZfd2wxQm5aLThVbWFMQmM2UXljWS1zQVpoV0V0TGZBWkF1NUZz0gGcAUFVX3lxTFA2MkhualdBcWo1dVdjSG5HNFU5Z2lvdldaQVppVmpBZ0hIVk5OeVBmcnd1RUladFI3cUpHYzNhRlotb2xkUWtkN0VQZmEtS1ZsdnNxZGdZZUlMM09ubDAxSmdXcTBzSkU3N0F4M1Z0dWw2WXRLdl9iM2lhQzZwVTV1RHB2bGlLWktWcHY3N2RTZGFVcXdpTUlhWVhScw?oc=5",
-   "summary": "Bitcoin is bottoming. Here's how Mike Khouw is playing it CNBC",
-   "published": 1796672695,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796673680,
-   "id": "12d11492191b8c5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -205,23 +167,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3fa3ac2931ee0f18": {
-   "title": "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMnpBZURxQW1QQ2d0MXZDUUtkY3lWRWhYbHlxenU1M2cya1ZFbU0yVk1QWUxTbDE1OUtiRkFIQ0QwWm8wNmRYWEVoU1E2THlnc0FzcjZvc2RQOW5GR2I0VDZFQ2FEZHlPd2ZXTVNmMkRzOGg5dXVGcEIxeEVmeDlrZjR5dXpFRmRudG9tOTY1dG5GYTVUQUthUTUzWllIQzVweFRzU1Q4LVhJbkU?oc=5",
-   "summary": "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027 The Motley Fool",
-   "published": 1796672822,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796674260,
-   "id": "3fa3ac2931ee0f18",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -12540,27 +12485,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67c384667446f288": {
-   "title": "Ethereum Price Forecast: BitMine adds to holdings despite quantum computing-driven sell-off - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZnR6V2lYa1dmN2VELWhHTFhzLXRocFpacTd1LUNHanZqRDlyZ0RZTTkwUTIyNDFlZ2htcnRzcHBYWFVIOUtWNlZ5R1JfVEdvdWRWQWVhZEFMQmdHNXVlNjRxdGFrd1pEbWJ6eF80VnBydUVNV2pzZUszVUpUczRJY1JPelRCLUkwaC1WODJmakNzd3ZwZjJCdXU0U3VlOXFFYWtCQm5WaVBqVEN4V2hYQ05vRVFUaTFDVm9Kekhxd2c1U1NrakJVV1pMa3ZGWnJTZGVRaUNTdGVkblBtZ0VMVQ?oc=5",
-   "summary": "Ethereum Price Forecast: BitMine adds to holdings despite quantum computing-driven sell-off www.tmgm.com",
-   "published": 1796672954,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796728863,
-   "id": "67c384667446f288",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -26093,30 +26017,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2bc8db8cc016c579": {
-   "title": "Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX1M3ZnBtUFN0UmZYVFIwUFU3bWQ1Z1R3OFJBREZjQmptaHVtOGpwazFROVNJUUpQX2Vqc3VVY1RLbmg4R0tDejF2TlAyLXVsRGVBMmlncERGcVFXMElXdUdPQXNZT1ZxcjBjOEtRbXdFN1drNEJlZDB1eDBLYy1hNmdUdUNBQXVlcFA5TDBaVnB6UE03dG1COVZiQ2hBOW5MdERaNXhOdENtczZpRHFWMEdzLTQxN2o0MU84Y25oY19hckI4WGV0X1Z6YVVQUXZOdFd2X0NjbldnZlJQa0RJdkI0N25QZFU?oc=5",
-   "summary": "Dogecoin And Shiba Inu Must Crash to Zero Before Bitcoin Finds Bottom, Bloomberg Strategist Drops Bombshell Warning CryptoRank",
-   "published": 1796672766,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796757658,
-   "id": "2bc8db8cc016c579",
-   "score": -0.991,
-   "words": [
-    "crash",
-    "drops",
-    "warning"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "81a32aa6f6f98e3c": {
    "title": "Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says - NewsBreak: Local News & Alerts",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT2JLRUc0eFpQUjF1blNfaGQxbnYzZXVZMnpjVHA1TTZYMjdaZnZOVXc4VEZQNmYyVEdBQWVFOXF5Q29wQVFxOXRpRGVEdFdVX2wzOXYzLVBQbmFmV0czZjNCYm53M2k2UlltUXFLV1lxNEJ5eDFqVktvYTFXdkN1b0F0T0Z1dWhFdEcwUkdDd1Fnb2dEd1k3N3JZa3FPWUIyM0UxTk5NWHRvanZHUEJXUmIzZGRNclZSS0hqNUVNMHpVRkxPM0RjWnZ0NzJXdWVma0gw?oc=5",
@@ -29485,7 +29385,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fda9b83ae1468a53": {
    "title": "Mortgage Rates Hold Steady Ahead of Fed Day - Mortgage News Daily",
@@ -49052,7 +48952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a7a080a001d04522": {
    "title": "Anthropic (antcoin.fun) Price (ANT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53783,7 +53683,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "296795d446900801": {
    "title": "Ethereum: The post-quantum test holds after 18 hours of operation - Cointribune",
@@ -55094,7 +54994,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3fedccc9fbade25c": {
    "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist - Yahoo Finance",
@@ -56850,7 +56750,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6d7eca48ff7ec756": {
    "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown - Yahoo Finance",
@@ -58546,7 +58446,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f99c45d029a4b59e": {
    "title": "What Latest Fed Rate Hike Means for Your Mortgage, Credit Cards and Savings - Newsweek",
@@ -58959,7 +58859,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "adaed92961797279": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Oskaloosa Herald",
@@ -59330,7 +59230,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4c1e447600002ca5": {
    "title": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 - Investopedia",
@@ -59406,6 +59306,174 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a49091690d287f73": {
+   "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+   "summary": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
+   "published": 1796845269,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "a49091690d287f73",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e972182917d44a2a": {
+   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+   "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+   "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+   "published": 1796845563,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "e972182917d44a2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "199aff17878fa63b": {
+   "title": "Warsh Says ‘Super Intelligence’ Is Shaping the US Economy",
+   "link": "https://thedefiant.io/frontier/ai/warsh-says-super-intelligence-is-shaping-the-us-economy",
+   "summary": "The Fed chair discussed advanced AI in his assessment of economic growth. The central bank raised its benchmark rate by a quarter point, citing elevated inflation.",
+   "published": 1796845726,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "199aff17878fa63b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afe58a2f057d3c81": {
+   "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNlRrZE5TakNOOW5mWVJrUnlIdGxqYmNNMG05MjZ6OWlYSzgtRmpSQ3liSzFYVUJJU3I1ODZ6RFdOVThvVGoxZXBfZThocEk0UXpaN0dRTWN0ejFJUW9uWE1JZU5ybkhyajREeWJDLTRtcVV4aVQ2dUhwV2xYTy0tc0FTMzN5WFBETGRiVFVoUXR1ZW56Rl9aLUxHMHVEeVpqcnAxWWpqdm5samZ4OXRIRm9RMkdDa2N2ZTRfdHp3aHdtVXFiVndyYWRKaw?oc=5",
+   "summary": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance The Block",
+   "published": 1796845260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "afe58a2f057d3c81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7fa970f813a21fc9": {
+   "title": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWE9XUmtXdmZSVnV5VzN5Wm9QZy1MeGd5cm1VRUpHVDlIN0p4VjVkOF9kWVNPbmxYb0F6NnZaWXNyWkVSQmxOWDlDeUI1T2hZNnhPSURDTWVzUGhURzV1MFBicFJ1Z3ZBekVQRVF0c1NsSTh6N3AtX0E0SEhJdnp5V1o3dlNXamxGZDdjMGRiTzU0cFhRNUM0VXZ2VDFwcWxZbFdPSjlUeWNmT0ZzWTZUZGw0MDFQcFla?oc=5",
+   "summary": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? FOREX.com",
+   "published": 1796840309,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "7fa970f813a21fc9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "bd983e3ed25827bf": {
+   "title": "Ethereum Targets Quantum-Resistant Account Support Next Year; Bitcoin Has No Timeline Yet - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JYzZObXk0Nm5mZWEydm15dkJjMEdNUTI2LVFfR0NqTEM0bW5FMWptRnl4V3JDOVdNMno2WWRSNElhMnVCdEI2YzZCX1MwdTVLOTdIdw?oc=5",
+   "summary": "Ethereum Targets Quantum-Resistant Account Support Next Year; Bitcoin Has No Timeline Yet bloomingbit",
+   "published": 1796845462,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "bd983e3ed25827bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61f471f4ca7ed4c6": {
+   "title": "Can XRP Be Frozen? Ripple’s Former CTO Explains Who Controls the XRP Ledger - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVVMOEI4a0Y0SDJoWWpNcmdKZXVidDZ0SVNrWV8teGYyTlp4cGZuSnRmSWhkeXpNS0pSLXZndlNVcGdTX2tjeW5DUUxnR1JVS3lPMWJpeERmMnZ3cFhpQnhlZHNkbHBSUGgzRTRHczVDSHRzb2haRTR5dXZsdWhqYU5wc1Bud3ZWVllvNUgyRmtnRUNDYWFIZnhLYWxHUHlUQnA1dlJPQU9na1N5cWRQYXBR?oc=5",
+   "summary": "Can XRP Be Frozen? Ripple’s Former CTO Explains Who Controls the XRP Ledger CryptoRank",
+   "published": 1796838644,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "61f471f4ca7ed4c6",
+   "score": -0.782,
+   "words": [
+    "frozen"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6d18aa894dfdce47": {
+   "title": "Binance Confirms Funds Are Safe Following Trade Visibility Bug - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVRTUWR1V2pXbXVURDNSZW5ybWRCRGwxbjJLOVg1Q2YwRkJEU3p6RS1uMXJjYklMOE9RdzlmM2g1MEQ1aWFWQTlOR0dPZVJZcjgzN3BIWDZ4dkt3WFk1cDRfeUhfT0F5enk4eEpOUHltYzJIT3FSTHN0S1VBakt3djBtMmFPakJFX3l5azg3ZzREZU16?oc=5",
+   "summary": "Binance Confirms Funds Are Safe Following Trade Visibility Bug Crypto Economy",
+   "published": 1796845461,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796845865,
+   "id": "6d18aa894dfdce47",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e5568120dfa48db": {
+   "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - WXII",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45RGNwWlVSc1JLWk14UTZPaWNnemcwNzA1MHU4MDNFQ1pPWFB1Y3Vta2xDOTQ0cVdxOE5jdjUtMVE3a2ZBaWJTV3ZYQjJNYjdWSTdOdDFUMjVIX2h0SFNzNjk4Z3gtclY1QzQzU3hsZ3JZcm9RS0k0ODRB?oc=5",
+   "summary": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill WXII",
+   "published": 1796843700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845865,
+   "id": "9e5568120dfa48db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
