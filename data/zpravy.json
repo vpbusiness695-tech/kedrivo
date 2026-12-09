@@ -1,83 +1,5 @@
 {
  "articles": {
-  "394cb57eb2afcb70": {
-   "title": "Dogecoin price on Dec 6, 2026 at 9pm EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVdoNG1wX1Mzc0stZmxYUV9RWXpNc1hvUklqbTUtZUlteDk3RE50Wm5qYmNrTUJjdHEwY2R6QVdwWU8yZjRsY2pSWGRFclBPOEt2QnBHbktPTEFycGY5TER4NXlJdHFCOXZBRHFmTzh3RWxFRzFxUmVmTTRPT1lGc3V5aERWZ3owLUg1UHZ0T3c3WmVKT0tHbWhqTW5keXc1U2lPdFB5cF9KS2NJWkNLZDNJOA?oc=5",
-   "summary": "Dogecoin price on Dec 6, 2026 at 9pm EST Prediction Market Robinhood",
-   "published": 1796605463,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796605856,
-   "id": "394cb57eb2afcb70",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 27
-  },
-  "42cb905731a3a5b6": {
-   "title": "Dollar Strength Holds as Federal Reserve Interest Rate Decision Nears - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGZud2wzanNFelg2SFlVZEZJbTdCSUtRaHRHenQ0N3VuZ1lUNnNrbzVIQ0ZMWnZ3ZWNnMjN1aC1nQTA1V0JwRFV0MGlfbklOSWQzZVI1Nnphc1JhWnVQNzdIYjZYZlBpRkNaS2dzRUVjWFF4T01nU2M5U2JXV09PVkJ3?oc=5",
-   "summary": "Dollar Strength Holds as Federal Reserve Interest Rate Decision Nears Global Banking & Finance Review",
-   "published": 1796605615,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796605856,
-   "id": "42cb905731a3a5b6",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a78643cd2cec8bc": {
-   "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVI4S0dCTFJoQms4emYyZ3B4S1FaVUl0d2ExSnpkaHVvZ0ZJNC14VXRCNU5OQUl2YXdrSXZiakpKRjc5NENydzhRdVlXLUFJaGw3TTFOV3VsNEVwU2JWYnV2cEVPS3NSRVp5dHpmbU1SOURBRC11b3NGSG80RGgzN2dsX2QxdzZtMGFoRW84YkVCVzFF?oc=5",
-   "summary": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off? Yahoo Finance",
-   "published": 1796605320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796606456,
-   "id": "6a78643cd2cec8bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85dfd49c02c92096": {
-   "title": "Will XRP stabilize if Federal Reserve signals a shift or quantum security advances? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFJZa1dNV0hwVlRQZVl0aEFQdmhiUjQ2N094cVUyZWRkLVowRDczV2x5ZmlkUzJiZzFDVENaNnRTNEMtZjhRSGctS0tUYjVtUVNJbmN4Q0dhSFdXRG5QcHBGc1JzVkxlN1lMcTBES2VSNmJUZVRZc1VRVFVrem5hWGVLQmFLdGxMRHZaMHB5OHVyTk45N3lhaGplUQ?oc=5",
-   "summary": "Will XRP stabilize if Federal Reserve signals a shift or quantum security advances? Traders Union",
-   "published": 1796605707,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796606456,
-   "id": "85dfd49c02c92096",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "35a717a4fb51117b": {
    "title": "Memecoins rebound after the crash: is this the turn? - CryptoTicker.io",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREltT1liRzN0b0kxUlNtV205V0xZc3UtVmRzSXZKeGtjUWFjcm5FU2JKNVBoSEZ3YTFERkZDQVlKX3YzaWdQb3pJZ2o5Wk03UFduVDZsZlZUbXd2cnRyTnJINVVSa1gzWjVjbnZYTWEyb05POE1xc0ZWVU1VV1ZraExxTW93QUlSWUxOaA?oc=5",
@@ -152,23 +74,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "987018d7b7062ef9": {
-   "title": "U.S. Jobs Report Dims 50-Basis-Point Fed Hike Odds: Analysts Eye 2027 Rate Hikes - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12UlNmUVNSclBHckVvQjZkVzdYd1hXUE1odWxPWXAzZVJMX3F3WUllNk9aTlJUZFN0dko4dnFOSFhkTS1FbWg0bmlITkpCVzVpWlE?oc=5",
-   "summary": "U.S. Jobs Report Dims 50-Basis-Point Fed Hike Odds: Analysts Eye 2027 Rate Hikes 매일경제",
-   "published": 1796605608,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796607072,
-   "id": "987018d7b7062ef9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4cff55cea626a547": {
    "title": "British Pound holds steady below 1.3000 vs softer USD - FXStreet",
@@ -264,23 +169,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "d3bd790c57a5b7e2": {
-   "title": "Dollar stands tall as traders turn to the Fed - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1BKQk55T3NJaDFzcnV4eHVLQk4tUXlBelRhREt1SkJkenp5SlVMMUppWWlJTWFUaHNvR1VESHZXQlQ4WjBOaWsyRVRhVTNwR1FCT1VaaUZnV202LTRiTWlnNkt2WFN0T2RWV29FNzZ0cEdDUnoyMGlERWhPVUljNTdFZjRoQWR1bGI0UnN5dGpoQXZwU09ORjhPdU5HZHBQWXc?oc=5",
-   "summary": "Dollar stands tall as traders turn to the Fed Yahoo Finance",
-   "published": 1796605500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796607655,
-   "id": "d3bd790c57a5b7e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8804eb051683b055": {
    "title": "WEEKAHEAD-Rupee, bonds to take cues from Fed rate call, portfolio flows - marketscreener.com",
@@ -33593,7 +33481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "c0c321daf3400114": {
    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas - Yahoo Finance",
@@ -34184,7 +34072,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "0f818980e11d4acc": {
    "title": "Bank of America explores XRPL settlements & THESE tests quantum defense - Cryptonews.net",
@@ -34746,7 +34634,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a3d9ef258527f16a": {
    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings - CoinDesk",
@@ -34903,7 +34791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "41901c802938cac1": {
    "title": "XRP, ADA and SOL Stay Under Pressure as Key Resistance Caps Gains - www.tokenpost.com",
@@ -36591,7 +36479,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "456dc6cb7188682c": {
    "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz",
@@ -37368,7 +37256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "6de3652aab704eae": {
    "title": "Lauren Belive, Ripple - Investment Reports",
@@ -37522,7 +37410,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "5c41f4b760eb88c0": {
    "title": "XRP Ledger Completes Quantum-Resistant Signature Trial With Four Key Swaps, No Network Downtime - BigGo Finance",
@@ -37579,7 +37467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "0b27fa349abc04ca": {
    "title": "Avalanche (AVAX) Price Today | Quotes & News - Moomoo",
@@ -37715,7 +37603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "344d3a153ce9ee28": {
    "title": "Dogecoin Futures Open Interest Rises 5.73% as Momentum Stays Weak - www.tokenpost.com",
@@ -40976,7 +40864,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42496,7 +42384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "8409f560d110f79c": {
    "title": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development - TradingView",
@@ -45586,7 +45474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "f1d7f0f91e45f4a2": {
    "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -49039,7 +48927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "79a860d58ae96bec": {
    "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027 - CoinDesk",
@@ -49235,7 +49123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "199ee9398a361515": {
    "title": "USDi Price (USDi/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49307,7 +49195,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "28e4b332fd36c66a": {
    "title": "Labor Department Finalizes 401(k) Rule Clearing Path For Bitcoin, Crypto And Private Assets - Bitcoin Magazine",
@@ -49400,7 +49288,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a73adcc3fd775795": {
    "title": "TokenLogic Proposes Higher Rates on Volatile Aave Loans",
@@ -50182,7 +50070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "a63bce0e42075590": {
    "title": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today - Benzinga",
@@ -50235,7 +50123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "230b1d1a8219bc46": {
    "title": "Kimi and Claude Fail AISI’s Toughest Cyber Test",
@@ -50482,7 +50370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "f64f8a53eee72d5d": {
    "title": "Bitcoin Bottom May Depend on Dogecoin and Shiba Inu Hitting Zero: McGlone - Analytics Insight",
@@ -50802,7 +50690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "312ffe79e47a4b37": {
    "title": "‘The Market Is Pretty Extreme Today,’ Says Michael Burry. His Model Values NVIDIA Near $52 After a 29% One-Month Plunge. Here’s What It Means for a 65-Year-Old With $100,000 in NVIDIA - Yahoo Finance",
@@ -54144,7 +54032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f463edda67380483": {
    "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - The Motley Fool",
@@ -54792,7 +54680,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "05d8206147d56fa1": {
    "title": "SEC Proposal Could Apply 100% Capital Charge to Some Crypto Assets - www.tokenpost.com",
@@ -57105,7 +56993,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "44122de218d2d642": {
    "title": "Ripple & SWIFT: What Treasury Certification Does - DailyCoin",
@@ -59932,7 +59820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "f7a6f5c6b1f61343": {
    "title": "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
@@ -60224,7 +60112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -61419,7 +61307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 12
   },
   "3c8ff5ea222395ea": {
    "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
@@ -62856,6 +62744,127 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "30712e24ba8f01ab": {
+   "title": "Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HbnhxR3RBZW1qU3VVVUxSeEVXWTNJMWtEbjZibzlKekttazVYek5pbHZzR3laaUhSZnhtQU1TbkdrMWYwUWNVTERleUM4RlJISFVXYlFkSnExcklzY1NOZkplMjVnLTNjYzFaOFNiWkNsZUU?oc=5",
+   "summary": "Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell BeInCrypto",
+   "published": 1796777382,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796778655,
+   "id": "30712e24ba8f01ab",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee45491bad431b94": {
+   "title": "Bitcoin’s Record Bear Market Reaches 425 Days as AI Security Fears Rattle Confidence - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLclViMmlGVnBmYXQzbzd4ZF9NdTJES2pFc002WmNhVjlYc2FoN1pMS3B0bTJ0c1Z2OHpQQTMxd0psenk5cUc0aElFX2tKZ0RtX3BkVG1mQTJaSnpkUGtfLVVqTVY0amEySDgzd0Vza0JrZzN2?oc=5",
+   "summary": "Bitcoin’s Record Bear Market Reaches 425 Days as AI Security Fears Rattle Confidence Businesskorea",
+   "published": 1796777092,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796778655,
+   "id": "ee45491bad431b94",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67a1fba98e7458de": {
+   "title": "Qivalis begins issuing euro stablecoin on Ethereum - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVlyNW5wc2lKcVQ1bldodGhwZ0Q4RmdTbS1UaFRkaUw4VjI3V3dvQV9ESXdhVFl3aVo1dTM2cFRjamNHYzA0MHozMEpaU1QtVllvTHRjdmpFZmIzazg5QkxfcnY1emZHNnd6cm1sQWVSNGRsNUd3NmUxR3F5b3FraGZnWWNRU0k?oc=5",
+   "summary": "Qivalis begins issuing euro stablecoin on Ethereum grafa.com",
+   "published": 1796778428,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796778655,
+   "id": "67a1fba98e7458de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c8a31fad0c7595f": {
+   "title": "Bitcoin Rebounds After Anthropic Restricts Code-Breaking Research, Recovering to approximately $49,000 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VNnV3S21mb2NzN3NjVWd6Zmw2UG5DV1JZSDdFdGpic1QzanJDMzBjSHVoa2lRY1dVb0c1ZUE5Q0pwdXR3YkdfNVU3MUZRM1BqRW1IZXViRHIybF9JLWg1TjFIdHcxSlV6TklublFjZy1ZenhnS3c?oc=5",
+   "summary": "Bitcoin Rebounds After Anthropic Restricts Code-Breaking Research, Recovering to approximately $49,000 BigGo Finance",
+   "published": 1796777760,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796778655,
+   "id": "2c8a31fad0c7595f",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e18d831175a84ff7": {
+   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmp1U2g4bmxPdHlRR1NBempORFFBRGFSczUzWGtNUndmbmxxbWt5NXdMTUVuemFzejFFY2E5UW1iZ3gyaUhDVkptZnVpeVp1OEpDNS00VFdpMWtEYW9iMnNQUUVOdEhqV2hRMmZRYzhXTmpYZEQySVNRY2NKZkxLN1pZZ2ZkdXk3dHJpVlM1YXRjUEh6TGQ2dVk5NHdfZFBHR0M1UUkxZzBXT3FOb1VCUG50QUpVelZ2WDFz?oc=5",
+   "summary": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus Investing.com",
+   "published": 1796777397,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796778655,
+   "id": "e18d831175a84ff7",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "83f38ee1b7e68eac": {
+   "title": "Tech Stocks Rebound as Nvidia Falters Amid Fed Rate Hike Concerns - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWQtbzF5bFM0VHk4SE9MenBnZk96dDZ1bmVtbEl5SlJHRW16cENMbmV6dGtBY21zUnVVUWRkcVNISmFsVHFVNWx3UVFFMFM1VmM3WjVIUWdaRmpnTzRWSGxvMzQxdjFVMTJuRG1xbkxUaldIOGhWWXMzS2paZGRoVldZWS1EZUJZQjBSNy1RTDE?oc=5",
+   "summary": "Tech Stocks Rebound as Nvidia Falters Amid Fed Rate Hike Concerns Global Banking & Finance Review",
+   "published": 1796768488,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796778655,
+   "id": "83f38ee1b7e68eac",
+   "score": -0.422,
+   "words": [
+    "rate hike",
+    "rebound"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
