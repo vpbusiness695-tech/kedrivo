@@ -1,39 +1,5 @@
 {
  "articles": {
-  "0533c0b7d7aaa5c5": {
-   "title": "Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdEFwY3FuTEczSnU0eDUtOHlBTHBRRTBrTGJrMzJDcDAzblBqNm44cnBUVWZYcXhoMzN3TTNtaERHdTF4TG9xN3FsN0hUMkFBc3M3RnNRS0tyZ0c1ekU1TkY0aThyUUJkTk9OZUZKaEZ1N1MybE9YU2tHQkJVT0ZLZ2hqcTA2WVNmV2NTTXlqNFpTWkZsYmZnMVFFS3hKbU9oOVN3SDJDSlFZTkVPNGJ2N3hYWmVnckRGT1BDX3NMYl9Ibk1DbnpkeXU0dVJrQjJMMS1qWWwtNk9vWTNocXJkMldRUElxU3lJbmMxVlNDeUFzbDNFczdxalFvQ1NESkNMVWdPM3lvMF9oNEszTk9DVtIBlgJBVV95cUxNSEpzNF9OWEhlREdNOE9nejI5Sm1GcFg4VkVpX0RBNU85Tk5CN1pLV2VmTFBvcjhuQ0ZaOW9MVU9hRS1hZ3hwMTVRdnJHSEdEanhQVTBTZWxEbm5QTUFsUXhUWElEaHJqWTdKZlhjOGZPYkdFVHNvaGcwWE5TTkFkUmJjSEdPUnJad2ZyUHpDXzBhcVFKbTV3S3NCWGpYWm1JTl9JTE9vQTcyaXNaWTF3dmdVUXhMTnRhalV5MVQ0LWxqU2tPcV9ReDZHY0xYMngyeFV2elhKaXowUXdKY21tZ2ZaVkRPZlkxVElBYkpHb1RKYUxtc1N1bVlkaDNjRDM4dFVON1F3YVlsM2JYcl90SE1uQ00tZw?oc=5",
-   "summary": "Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus The Times of India",
-   "published": 1796617560,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796617878,
-   "id": "0533c0b7d7aaa5c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7da2af7bd1757731": {
-   "title": "Stader Price, SD Price, Live Charts, and Marketcap - Coinbase Brazil - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zakFoUVcwZGlNeWJST2RXZW1KV0tYRm13MFQ4azl3eUlldWl6ak5UaERObHhSRHhmY2phb19PUmhUV1lsTTZ3MW5WNW1TclI0YTVNWFlrSUtQUlBWcE5lckdFemxFdw?oc=5",
-   "summary": "Stader Price, SD Price, Live Charts, and Marketcap - Coinbase Brazil Coinbase",
-   "published": 1796617522,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796618461,
-   "id": "7da2af7bd1757731",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "42d6d9a4adbfb027": {
    "title": "Gold falls as firm dollar shifts focus to Fed meeting - CNBC",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTVVLaFBHbWRjWkhMUnJRbHo0QkZhNllNU1JpZm5jdGplaGdTaFFjWVBjVTJUTGJ5X3REdG9LQ2szbXp1OUlHN1ZQMktfTURDSXFpMUNsUHQ0eDBRVmJQb0prR3kzS0hTTTM0a0d5b0hFTUEzdm80R3g3UHpxb2lTS05lNW5jX3BLd1NTX0l1cTVzcjht0gGaAUFVX3lxTE5fcTNhVGUxbDZCbzZkVUFCRktEQkpmbl9IVC11Rm9RSkN2a0V0WTVvTm9mQ0VTb2xCaGFIbEVGV2lrTldfbHBmU2loMDJWRVVhZ2JBeG5FZ1lEY3RRd0FLRVdTUldfc2hiUkZqVERoR2N0UzJxX2U4R3A2QXQ4alVPR19MQWE3ZURvbzlQUTFNR28zLXlXOXBnX0E?oc=5",
@@ -100,25 +66,6 @@
    "kind": "krypto",
    "first_seen": 1796619069,
    "id": "ef7c9ca740b4fdd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ded8df1178674062": {
-   "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSnUzdXJmQjNvTkV0VjBSRFIzbm1jX3lZMGp1R0ZpQ3dQZ2RmMmFpQ0cxcGVSZXVsWFExbGdVZzJPN1g1RG8tSEgyT0lFb0xsaXY1bUllQkZMelRodW9NVG5IRVlpSHc3NU45ZllGMGZGaEZmaUoyUzlZMkpvekg2U3otRnVvZGFtLTQ1eHBxUXlwekw3dFpZdnVCZkgtYW1aWnRMTWx3WWhEMXlkNTFQZXQyZGFNSHhIbi00ZVdEOWdWMV94VGJ6Ukx6NllmakVHM1JSZ0wwTkVKYU53Z2padHZNQTVSblhNZDYwdExuNEgtdzQyRVdvLWVYNzVJYXA3cF9PQWhJZw?oc=5",
-   "summary": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption The Lufkin Daily News",
-   "published": 1796617491,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "ded8df1178674062",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -221,25 +168,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "128350bc7c18433a": {
-   "title": "Espresso Completes First Normal Relay of Quantum-Resistant Bitcoin Transaction Without a Fork - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IVGZRd2U0UF9DQmdLQkZhY3cwZTRUbUZPS3dRc3VZdVQxUi1FTXRlVGJUYWZ4bkNLNVN0QWtyVG9IU2M0dS1KRkl2QTZlVnVKNW1wZllvZ3haelJ1anVteWxFUXEzM3VIcEFXUmFWbjRDYnJjaGc?oc=5",
-   "summary": "Espresso Completes First Normal Relay of Quantum-Resistant Bitcoin Transaction Without a Fork BigGo Finance",
-   "published": 1796617500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796619689,
-   "id": "128350bc7c18433a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -45863,7 +45791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "31f8b61a3287a1b1": {
    "title": "Bitmine's Tom Lee Says Ethereum Is as Scarce as Bitcoin. Here's Why He's Wrong. - The Globe and Mail",
@@ -62591,6 +62519,164 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
+  },
+  "b3754df11c6f7446": {
+   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnVHV1FTaXY2MW1UaVJzVlFWZGkzOHItTlotd1FmRFV0Y1h4UGtSNWd4SHZsamVWcmlaLUp0MFZvalBGRXV1NERTd0J5MlFRejFpRF9pdWczTlo1U0FSakk5T0VBSmhvZ1lEMUpfcmQ4M0xOQ3N3bjZXSFlRYjVxQjJhTTFrZXFnYjJnTkFDOU9BNlBr?oc=5",
+   "summary": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout Yahoo Finance",
+   "published": 1796787000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796790444,
+   "id": "b3754df11c6f7446",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "523170e992071fee": {
+   "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUcteUNPN2g2TEw2V1hYeWotX1ZDdmJSOV9GMHpmam0zak4yZ3VkMHRfdWdiU3JOYi01dHJnWkpMZ0ZMQXpSZXdsQkFncFZPZDNza0QzZEIybi0taDFDaVFEdVRzUTU0RGdvZjBFMmRnVXM3SVY4aU9WbnpoV2MtU29rc0xwT0c0eVhleEtLUmJKM2RXeUdYM0pzT2IyelAwQjJkbmQ2ZXN0b1ZUN3RPNndEWG1ZSkNvcVNyVi0tSUlIS2t6MUxfM3BvYnlkcFJPRVBNaW9meF8?oc=5",
+   "summary": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet CoinDesk",
+   "published": 1796789640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796790444,
+   "id": "523170e992071fee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eea7af816ee0b9ad": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb1dQOTB0eXdvRnhSQ3lUbHFHc2M1OEkwZ2ZBdEx1Z1Jyb2w2WFNpVmppd1BOdGVHZzcxT0hEcGFiRnlSbElzOE1LcEQ2ZXVZX1Bsdm44dU9ZUzljUnpXQWhvZXlJTkFrUjVFcmUxc016ZDB4VVY3WHpFWnZIb0hLaWhldUpvbG5CcWk4VEEyWUhtbEpSaXJUdDBtdHlFOGlYN1FkUE04dU44dldKNHNobXBIeDBkaXlLZUxuQkhVWUdBS3cyNGE4X2pCZXl2Ykh0MF9CSFVNcjFQd0ptenJGMjhZbVhONHZoT2Q5ZW5yOGJFU2NVZDY1aUVLa1c5Qm1ianZuckFJajRBQlVGVlpIR1IzS0Qtdw?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms www.tmgm.com",
+   "published": 1796790364,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796790444,
+   "id": "eea7af816ee0b9ad",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f01a637a83875c3": {
+   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGdfY2R3cjFOMC1ocXVWTWdSZnkwVE9XUVQtLVlZaWNDdVJNVGQ2WjJKNHJmUDBpQ2FJZUVEbjAwUk1IaG44MlFPTkpzbmotY05LYUtEQ0xndGFaLWZuYjUzRDQySm5WajNwMFI3ZEJNa1FmdGVIVzFocGloYlBTM2xpU01hX3ZPdVF4aDlCWGpvSE5nZ0ZhdnhGWXU3bnFfZmdVNg?oc=5",
+   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. The Motley Fool",
+   "published": 1796790000,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796790444,
+   "id": "5f01a637a83875c3",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70a59a33eb9bf321": {
+   "title": "Crypto exchange Binance freezes assets after $6.3 billion security breach - DD News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEMwQkJBWWtONVVDaWN6cndJVEg3NW5BNU02d1BsV29FLWkzZC1mNUdFSVJ3cmZRSS1sMzh1anFaUnVaYU9lQVhxRE84VjRlUjJ1Rk1tSUxuUm9WNmliVURNWk1CR1FmVjNSaHhSSDZ0VDYyWlpwWUxRZzg5dTJCZkZWQ2VSVTUtWm81RUpBLXYxTjBBczYxVDRwcGRNU3c?oc=5",
+   "summary": "Crypto exchange Binance freezes assets after $6.3 billion security breach DD News",
+   "published": 1796755542,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796790444,
+   "id": "70a59a33eb9bf321",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ea46e4d8ce7a537": {
+   "title": "Bank of England, FCA Lock In Mid-2028 Goal for Tokenised Securities - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1IyWFZxX1RKM3RSa2JiWTVRbGZXbmRaS3ZQcWd2TFZlVVVtQkNVMFR6VHlHR0dhTWJ3c3J5MFluZ2ttSTItbzE3ZW1rNkhEU3YxM3NxcFBIVkhSbXNPLVVxUFh4TDgxa1NOT3pvNGZ1XzRDVjJRS2I2NkViTDdnRmVIUkprTmpfM3kxUE9oTDc0ZUU?oc=5",
+   "summary": "Bank of England, FCA Lock In Mid-2028 Goal for Tokenised Securities DailyCoin",
+   "published": 1796745600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796790444,
+   "id": "7ea46e4d8ce7a537",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ba12eddfafcf54b": {
+   "title": "CFTC Files to Dismiss CME's Crypto Perpetual Futures Lawsuit - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2xINGhwRFd1aFh0UXNSbmh5R3JqcGpQTUVJRl8wRWNQUjhFRnJoZFp0XzFTUTAzQ3RqcGtGWGotYTNlWnZTU2JhUVVVX1AwYzdWUzJwQVppWlF6a0pmTzcyWW1CdWtJRDVnZFdfaWtDZS1acm16NjY1LUR2Wl9Zb1Yyd0FZbW90dmJuRHZXMTdfbTFqVXc?oc=5",
+   "summary": "CFTC Files to Dismiss CME's Crypto Perpetual Futures Lawsuit CoinMarketCap",
+   "published": 1796780781,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796790444,
+   "id": "5ba12eddfafcf54b",
+   "score": -0.809,
+   "words": [
+    "lawsuit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b608df13530e972a": {
+   "title": "Trump's letter to the Fed board demands rate cuts on the eve of a likely Warsh hike - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdG0zWUdHYXFFaDNaTDh5V1ZoMXY4bHEyckt2dUQzUlRscHdmNy1zdS04aWVqT2ItSVoxWElIOWg5bzdBRm9DTzNiWXVFT1F2c3A5MGFLTFRNTTNUWElhVERJMU10dzFMS0lJQWgybEZYNzlTT1lTQjhicjZJNzlsWVhObHo5cV94MENiMnZtcVJ1SWNqQ0s5V29QeGplRXJHNHMzcmRSdU1DODlKMHZB?oc=5",
+   "summary": "Trump's letter to the Fed board demands rate cuts on the eve of a likely Warsh hike Startup Fortune",
+   "published": 1796788450,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796790444,
+   "id": "b608df13530e972a",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
