@@ -1,5 +1,5 @@
 {
- "next_id": 150,
+ "next_id": 151,
  "items": {
   "1": {
    "coin": "SOL",
@@ -16529,6 +16529,117 @@
    "closed_ts": 1796752892,
    "tracked": true,
    "trade_id": 139
+  },
+  "150": {
+   "coin": "AVAX",
+   "direction": "long",
+   "quality": 93,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 33.3,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 33, shoda zpráv a trendu 30",
+   "entry": 5.84,
+   "sl": 5.769839111093503,
+   "tp1": 5.945241333359746,
+   "tp2": 5.980321777812995,
+   "tp": 5.980321777812995,
+   "sl_dist": 0.07016088890649763,
+   "qty": 246.54551343898558,
+   "notional": 1439.8257984836757,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment AVAX +0,40 (9 zpráv za 24 h)",
+    "trend: cena 5,840 $ nad 50h průměrem 5,714 $ (+2,20 %)",
+    "RSI 14: 61",
+    "ATR 14 h: 0,0468 $ (0,80 %)",
+    "riziko trhu: 🟡 Střední (38/100)"
+   ],
+   "reason_short": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,40 (9 zpráv za 24 h); trend: cena 5,840 $ nad 50h průměrem 5,714 $; RSI 14: 61",
+   "news": [
+    {
+     "title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LSGhzT19JRmQ0Q2pYSWVXQWg4Q25RWHFJSWJqN1VrUlc5VzJKbHBXN1RhMUV2dkVXc21Bdmc2c3VabC1JVzlYc05nN2JTY2VVbTNGd2ZNSGNfbm9mLTJzZ3E1YWJXUGpVODlTTzFkS1ZtY2wwSUJB?oc=5",
+     "source": "Google News: solana",
+     "score": 0.874,
+     "count": 2
+    },
+    {
+     "title": "THORChain Node Operators Approve v3.22 Upgrade to Reopen Swaps on Ethereum, Avalanche and Base - Wisevoter",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzlLLXpNbVkybWMtZlZsS0Y1Nmp4T2pRYVphVmNLcFJ6ZkFjcDZmd0tPeGpaQ1AxakF2ajVKLW5sMDNodVFPV290Nzkta1ZCcmFzTTFib0tPbUdZRUhsNnhOUV9ZNXRFT0tCTHkxdWtJR2lUQTNxYkJma2pVMUlYVEluQQ?oc=5",
+     "source": "Google News: avalanche",
+     "score": 0.874,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 5,770 $ nebo se hodinová svíčka uzavře pod 50h průměrem 5,714 $.",
+   "ts": 1796839862,
+   "valid_until": 1796847062,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 5.7144296,
+   "rsi": 60.78988545136132,
+   "signal_type": "zpravy",
+   "atr": 0.04677392593766509,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 10,
+    "winrate": 60.0,
+    "winrate_low": 35.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 10/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1439.83
+   },
+   "id": "150",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    2479
+   ],
+   "checked_ts": 1796839862,
+   "text": "🎯 <b>Nový návrh: AVAX LONG 📈</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 33, shoda zpráv a trendu 30\n\nVstup: <b>5,840 $</b>\nStop-loss: <b>5,770 $</b> (1,5 × ATR)\nCíl 1: <b>5,945 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,980 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 10/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 246,54551 AVAX ≈ 1 439,83 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9LSGhzT19JRmQ0Q2pYSWVXQWg4Q25RWHFJSWJqN1VrUlc5VzJKbHBXN1RhMUV2dkVXc21Bdmc2c3VabC1JVzlYc05nN2JTY2VVbTNGd2ZNSGNfbm9mLTJzZ3E1YWJXUGpVODlTTzFkS1ZtY2wwSUJB?oc=5\">THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing</a> (Google News: solana, +0,87, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzlLLXpNbVkybWMtZlZsS0Y1Nmp4T2pRYVphVmNLcFJ6ZkFjcDZmd0tPeGpaQ1AxakF2ajVKLW5sMDNodVFPV290Nzkta1ZCcmFzTTFib0tPbUdZRUhsNnhOUV9ZNXRFT0tCTHkxdWtJR2lUQTNxYkJma2pVMUlYVEluQQ?oc=5\">THORChain Node Operators Approve v3.22 Upgrade to Reopen Swaps on Ethereum, Avalanche and Base - Wisevoter</a> (Google News: avalanche, +0,87)\n• sentiment AVAX +0,40 (9 zpráv za 24 h)\n• trend: cena 5,840 $ nad 50h průměrem 5,714 $ (+2,20 %)\n• RSI 14: 61\n• ATR 14 h: 0,0468 $ (0,80 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 5,770 $ nebo se hodinová svíčka uzavře pod 50h průměrem 5,714 $.\n⏳ Platí do 21:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 9×, úspěšnost 67 %, průměr +0,35R\n🥈 Druhý nejlepší: BNB long se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
