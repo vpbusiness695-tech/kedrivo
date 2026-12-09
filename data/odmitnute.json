@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1439.83,
    "entry_ts": 1796839862,
-   "checked": 1796842262,
+   "checked": 1796842883,
    "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,40 (9 zpráv za 24 h); trend: cena 5,840 $ nad 50h průměrem 5,714 $; RSI 14: 61",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": "150",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.45,
-   "last_price": 5.822,
+   "unrealized": -12.84,
+   "last_price": 5.792,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 635.45,
    "entry_ts": 1796840460,
-   "checked": 1796842262,
+   "checked": 1796842883,
    "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,06 (74 zpráv za 24 h); trend: cena 1 510 $ nad 50h průměrem 1 448 $; RSI 14: 68",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "151",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.33,
-   "last_price": 1506.0,
+   "unrealized": -2.92,
+   "last_price": 1504.6,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -9838,14 +9838,14 @@
   ],
   [
    1796839295,
-   2034.27
+   2026.29
   ]
  ],
  "next_id": 144,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796842262,
-  2034.27
+  1796842883,
+  2026.29
  ]
 }

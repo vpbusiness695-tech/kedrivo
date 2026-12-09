@@ -1,61 +1,5 @@
 {
  "articles": {
-  "6b6efc1c2b48e18d": {
-   "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
-   "link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
-   "summary": "Bitcoin rebounded toward $48,000 on Monday after falling below $41,000 over the weekend, but the recovery has yet to show convincing evidence that buyers are returning. The weekend crash marked Bitcoin's lowest level since January 2024, as concerns about advances in artificial intelligence and quantum computing intensified fears over Bitcoin’s cryptographic security. While the subsequent… Read the",
-   "published": 1796669703,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796670057,
-   "id": "6b6efc1c2b48e18d",
-   "score": -0.896,
-   "words": [
-    "crash",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "72c5eaecd1226106": {
-   "title": "Baseten Adds Goodfire Safety Monitors to Kimi K3.1 Pro",
-   "link": "https://thedefiant.io/frontier/ai/baseten-adds-goodfire-safety-monitors-to-kimi-k3-1-pro",
-   "summary": "Goodfire reported zero universal jailbreaks in a fixed FAR.AI test that counted flags as blocks, though some successful attempts went unflagged.",
-   "published": 1796670045,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796670057,
-   "id": "72c5eaecd1226106",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "683fd51a76f81647": {
-   "title": "Bond investors brace for Fed hike, but some wonder if it’s warranted - Virginia Business",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSi1wUjZab3NOYk81MDA1LU1lR0pSeHVSLVp4U2NlVm5zNHdkb1BwTzFTNk5oV1NWNFVrVlFPS0dRamZRSUh4bGM3dDB5cjdKd1JOSmJ0Yno5VHk1c3NTMnVhVEZOZm9vRDJCREtFRVZyQkJfNTBBcnpTSnNPTDNfaVh2TU9UV2JXemc?oc=5",
-   "summary": "Bond investors brace for Fed hike, but some wonder if it’s warranted Virginia Business",
-   "published": 1796669757,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796670057,
-   "id": "683fd51a76f81647",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "713238fcf2772cdb": {
    "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
    "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
@@ -135,25 +79,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 21
-  },
-  "58dc5895b0067556": {
-   "title": "Pepe Is Beating Dogecoin by a Wide Margin This Year. Can That Hold? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdmpoRE9HdjhHS3N1WmxGRlp0QnNUYkx5SlpLanB5d3laSEpqeXFtcFlQNnQ3YWtzLS1QSGM1TmZVYS1xVzNkVlNSUEV2QWdsMUUyTk1rNHpZaHI4ZXRtSWhyc3VlOGpFd3E2Zk84QVg5Umpia0tlNllraDJfR1J6eXNzWWduMmR4bS04d19GNWRLSkxCX0ZvSk5GdFE1VXBfVjFmNWpLLW1sOWFqS2J6SklKZFdibnNpLUQtdm5sSHotdw?oc=5",
-   "summary": "Pepe Is Beating Dogecoin by a Wide Margin This Year. Can That Hold? 24/7 Wall St.",
-   "published": 1796669940,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796670662,
-   "id": "58dc5895b0067556",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f7b2ca8b56b30967": {
    "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
@@ -364,28 +289,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6dd7008ba1dcb078": {
-   "title": "Ethereum Price Forecast: BitMine buys despite quantum computing-driven sell-off - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZzM2c0FMVjUzcUoyNVNzS2NzN3JtVXNESjAzMlc0Mi1HOWR6YVhwekoxNkNVX3JjVGFEUXBYVWhDWU9XMWFLMTFQakgyZS1rV2N0dEp1QkZwYXk1dThJVnVuVG5yWDcydV9UeklpQnVibEp5a1JrZHR4ODUzeXkzVmRwSHN0RFlNMVlwWGdvYTdDdlRIZi10RnQ1SldWVzVRUUFCTUxaVFpXOGI1ZVg1cy1wRUtRc1FVY3lTUm5tcDVmZHE3Qjk4bTQ2S2pYbnhUOTBZSQ?oc=5",
-   "summary": "Ethereum Price Forecast: BitMine buys despite quantum computing-driven sell-off FXStreet",
-   "published": 1796670000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796672092,
-   "id": "6dd7008ba1dcb078",
-   "score": -0.537,
-   "words": [
-    "buys",
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "44f303f6ce9e1512": {
    "title": "ZK Teams Scramble After Ethereum Foundation Declares BN254 Insecure - Yahoo Tech",
@@ -1068,23 +971,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3c352e38f4bfd091": {
-   "title": "Was Blockfrost's Free Tier Sustainable? #Shorts - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12aXdJMGVWVzJIenN0Z3VKeXEtT0UxU3ljRkhuZmZpeWdZZHRPSGZfYzMxZTA3cUgyblc0?oc=5",
-   "summary": "Was Blockfrost's Free Tier Sustainable? #Shorts Howl.Link",
-   "published": 1796670016,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796674260,
-   "id": "3c352e38f4bfd091",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1c826bf5388afa51": {
    "title": "Crypto’s Top Assets Sink DEEP Into Historical Opportunity Zones! - Santiment",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMi1TLWNRZXZ5YjRXbTByZ0NGeUVJN3pxcENCWkFzRmZzbHdGc0VRN2pydkJacklHVGV6NTlWR3Z1dVhnemxiVi1TNnRqVVhCTEpOOHJvOTU3Zlh3LUNSX3NQakpSSHpLb2RzZVVSSjFSYkFTLXhtNzZIS3I1WEkwdjYtd2NKOXVnSmRQM0g3VmhCNGRBTDVmV1o3QlI3QlFiSUdiOVZCMkVqc2hwTUE?oc=5",
@@ -1480,23 +1366,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e69cd3e958d97a34": {
-   "title": "Plume CEO says tokenization’s real problem is distribution, not issuance - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jRzRaS1dMM2djT01jZ3llRzhkem1Falh2Rm02TXUzMzFWblhEU0tDcnczQVhENm1PYUJpTkwtaDd0R3FWY1ZCT3QwOXhuZW5qdjNERTJHUWEzSVdCNVBNbFpjVmx5QjRmUEdYMFAtcU1mTW1HcGtMaDhHbw?oc=5",
-   "summary": "Plume CEO says tokenization’s real problem is distribution, not issuance Crypto Briefing",
-   "published": 1796669532,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796676058,
-   "id": "e69cd3e958d97a34",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "13848c8936b25213": {
    "title": "Memecoin Alert: PEPE Token Price Jumps Beyond 20% Amid Easing Post-Quantum Security Concerns - DailyCoin",
@@ -1918,23 +1787,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "3c3d3fb9a0f06bde": {
-   "title": "What Is Going on With Nvidia Stock? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcjM1WWlzdmVZbkZSMnc5TDluLVdXeGpCLWpUMlRvbTF3V2VLVEFkTDZaRTlLZkVMeGZHTEFJU09OV3h5cnhxcFJQdVNZQkxYcFhzTWpxTHY5YnlmeVdESlIzMHEtU3p6VngtYWNVbW41UkhBUWE5RmN3UEtuVkxWYTIyRzA3Nk90enktdGF5TnR3WWlyNVd1ZHhkOGp0OElfVWUxVHgya251MWpqRVp4ckNBVDBROW9zOHlF?oc=5",
-   "summary": "What Is Going on With Nvidia Stock? The Globe and Mail",
-   "published": 1796669584,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796677276,
-   "id": "3c3d3fb9a0f06bde",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "908249437f86878f": {
@@ -3422,23 +3274,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a93d720e20b81b4c": {
-   "title": "Crypto’s 2027 M&A outlook: buyers look to fill gaps in payments, custody and trading - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQXllVFVLMW00VF9vektwUU5HUW84VHVrR0V5bzBQWXh1cUxTM2I3QmZEYkkycngxQUVJb1h6WjhwNlR2TThQRVUweUtvVjJvVTlVMk5sd3BRWmlTS3ZrSnRUdnJUZEhWVlMzN0lJZlBXVldRSmpJR19fNGtyV0cyUF90VUhVT2dFSnVBMEd0TnR3ajd1NGRnZTZXdklCdC1MRG55MVk1SEdTNVZzdFFIMVdTN2tkUFpWbDAzellSbw?oc=5",
-   "summary": "Crypto’s 2027 M&A outlook: buyers look to fill gaps in payments, custody and trading CoinDesk",
-   "published": 1796669696,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796683856,
-   "id": "a93d720e20b81b4c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b363f70750c70920": {
    "title": "Ripple Price Prediction: Can XRP Reclaim $1 as Whale Inflows Hit Yearly Lows? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OS2ptY1M4eWgzOWFCbWZta2tRQVV0VEJnTi1qczRISFV2U05oSzBtVXZ1eDdNZlBNZkFZWHBHblNoZFBGT012ZHJKcVczNnI3UlhFOWZjM0N5TWs?oc=5",
@@ -4492,29 +4327,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e04170b8a5cdea13": {
-   "title": "DOGE Rises to $0.05 as Dip Buyers Return After Bitcoin's Drop Below $42,000 - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdDdjdUdLYUV6c0JRR0FvVmJ3Q2laUzdEVFkzZ18xVTk4cjRNMUUybGgzWlQwYmJNMDRyOUZyWU1xbnRWTHMtN0NQYm9qclhUTVNVZ3ZkbU1EUTZkdV8weVRtbFpzZVlfbmJfMVZkNEQyWHl2ZmpBellUbkV6ZmVpS2g0Tkx6Q3R5ejBnMTNfbXk1UGNoUzY3Skl6U3lYTmRXak5zQUVZVGNLdw?oc=5",
-   "summary": "DOGE Rises to $0.05 as Dip Buyers Return After Bitcoin's Drop Below $42,000 CryptoDaily",
-   "published": 1796670000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "e04170b8a5cdea13",
-   "score": -0.075,
-   "words": [
-    "drop",
-    "rises"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "340015f842259c7e": {
    "title": "Litecoin (LTC) Gets Litecoin Core 24 Test Build With MWEB Built In - Cryptonews.net",
@@ -6786,23 +6598,6 @@
    "kind": "regulace",
    "first_seen": 1796703662,
    "id": "35b7c6a07aa4a8dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "742f965147641724": {
-   "title": "CryptoUK asks the FCA not to regulate DeFi developers - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1A4UXkxR01yTDM1R1RnZmQ5Vk1SMTJDRkdFU250eXNhV2lEenFyVFdoaHpOclRFUGtDUU9LdTMzVkt1eFJRVVpWSWNvOTJ2cUhHVXlJclRBTDNaSDZDblZoXzlDRHV1d2FVS2o2cVpiTTJRaHd6OEpwb2ctT3RpTk5CYw?oc=5",
-   "summary": "CryptoUK asks the FCA not to regulate DeFi developers Bit2Me News",
-   "published": 1796670023,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796703662,
-   "id": "742f965147641724",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -13504,28 +13299,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "73bce21797c3fd22": {
-   "title": "DeFi Development extends Solana accumulation streak as share slump deepens - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDU2RFBVanlSanJsVTBNeWdKX0ljRFFZM19kb2VsNjV2MFRLeU95U2ViaTc4RWtlRkpjWWlwMmVIM3k1bHRXdm1HX3l5QzhPVENxZnFhTW4xRklaRElBZlVGQTZnYnFjQWpNU21DRFN6ZmRSV0F2NUs3MDczbzJGX1N0UldGU2h2cUVVNmhtM0FpdThCOWFrZGJYN0hqcWoxY1JIYUstNVY2czdf?oc=5",
-   "summary": "DeFi Development extends Solana accumulation streak as share slump deepens Traders Union",
-   "published": 1796669746,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796728257,
-   "id": "73bce21797c3fd22",
-   "score": -0.422,
-   "words": [
-    "accumulation",
-    "slump"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "4cda7f629b5be8fc": {
@@ -25221,25 +24994,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "655a6996f33120a7": {
-   "title": "Ripple’s Bank Strategy Comes Into Focus as NYSE Spotlights Blockchain - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMTZiN3lhcU5ST1p3c0dHQUlpeDRrd180UmxteVpMYnpkVFZnTWlOYS1GZ2dQRXpBVEtIOXM4dHoyTE1IVmZudm8ta29hV1pVUnBBeHNUbnoyYlZuWF85ZmtHUkRjUG1BZjVab2pRZ01mSFM5MjgxX01kZFR6bGtLdVVLcVI4WlZfMTE4TlhfY2ExSF9zQkJXbHN2RmZEMWtLSEhfQkJsNWJvYjQ?oc=5",
-   "summary": "Ripple’s Bank Strategy Comes Into Focus as NYSE Spotlights Blockchain The Crypto Times",
-   "published": 1796669654,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796753464,
-   "id": "655a6996f33120a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba1e59297a25f4c8": {
    "title": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1ctZlpGWXhXMlEyVE5kVnEtZ0VLYVEyN01ReUhDUkVvcE5xX056UWJDZTZBQ2ctR2h3OUNFQ0wtRXlLNVUyV3QzSWQ3MVdZdTRPT1ZneGlkLURaNGxZbnVidHprQmkwYWlrQXI4QUwtMUlJN2tpdDVOUHFVOUw3MkNfU2ZKcXAxRWc1WTRNZEs?oc=5",
@@ -28089,7 +27843,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d89c473d6b8ff1f5": {
    "title": "ADA did 60x in 90 days in 2017. I'm HOLDING for the next! | Cardano Feed - Howl.Link",
@@ -29803,7 +29557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8f4b1ba054d7cc63": {
    "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
@@ -34742,7 +34496,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ee813e0e1f93b142": {
    "title": "Anthropic Tokenized bStocks to PKR (ANTB/PKR) Today | 1 ANTB to PKR Live Rate & Calculator - Binance",
@@ -36555,7 +36309,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "695f6cc559cbb616": {
    "title": "Tempo Forms 28-Member Group for Post-Quantum Crypto Transition - www.tokenpost.com",
@@ -43894,7 +43648,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "26c6a91793617f0a": {
    "title": "U.S. Stocks Fall as Flight From Tech Continues - WSJ",
@@ -58882,6 +58636,201 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "283327e5b7a3f178": {
+   "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+   "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+   "published": 1796842241,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796842883,
+   "id": "283327e5b7a3f178",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4c0602f441e8b1c": {
+   "title": "A 960-person study exposes the limits of AI’s productivity promise",
+   "link": "https://cryptoslate.com/a-960-person-study-exposes-the-limits-of-ais-productivity-promise/",
+   "summary": "Social scientists offered free access and training reported starting more projects over six months, while the effect on submitted or posted papers remained uncertain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796842241,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796842883,
+   "id": "b4c0602f441e8b1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c6de6390fe24973": {
+   "title": "Magic Exits Frontier AI Race to Focus on Alignment",
+   "link": "https://thedefiant.io/frontier/ai/magic-exits-frontier-ai-race-to-focus-on-alignment",
+   "summary": "The lab is offering GPU infrastructure services to help fund safety research. Co-founder Eric Steinberger says the pivot came despite a venture offer at a $10 billion headline valuation.",
+   "published": 1796842584,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796842883,
+   "id": "8c6de6390fe24973",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d236629684d16d9": {
+   "title": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "summary": "Federal Reserve issues FOMC statement",
+   "published": 1796842800,
+   "source": "Federal Reserve",
+   "kind": "makro",
+   "first_seen": 1796842883,
+   "id": "7d236629684d16d9",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "df5e436ca74d4a86": {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "published": 1796842800,
+   "source": "Federal Reserve",
+   "kind": "makro",
+   "first_seen": 1796842883,
+   "id": "df5e436ca74d4a86",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b82e1fe8305e6cdc": {
+   "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5reEw5bndyQWRFMmJjQUZXd0tFeDgyM0ZPaFpYOWpzZFBKc2tkYTNJMkQwTVJZeFIyUFZyX0tNNm5yT1FPRm9TdGMwWm9XVHNwOWpaU19Hbk1XVWpqeXE5aDQ2Nm5Gd3lKS1liQWxtOA?oc=5",
+   "summary": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796805360,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796842883,
+   "id": "b82e1fe8305e6cdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "845e77ce927222cd": {
+   "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNS1sSDJ5dzFUdTJnZ1FCSDlYZTBxeFRBZ0RZNnoxZ20tRUU0NC05ZGtSSVdqQ2RCSkR4bTlSekhVQ2NXLXktbExzLXpBWlFkbXhDV0RaaGJ0VmlJWjVxYWtIQkwzV2JabWlha0hYR3JqLWkwWnJ6RXlnRmgybEV2MHVLRFBHQWV1SU83MzYxc1JJdDdfYzk5bUFTZHRIRmVzaUk3R3ladUVFM0NYRlRhVkZMSlo?oc=5",
+   "summary": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen 24/7 Wall St.",
+   "published": 1796842380,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796842883,
+   "id": "845e77ce927222cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16aba878512f96e3": {
+   "title": "Stuttgart vs Lille: Team Corners - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TekpZbzBCOS1LM3dLNy1rdC1MSEFFOEJHWHQwbEZuYU9Bcm1zOFhPcVVJTVVxdk5WR1pBMlZRNHBncEFKemp6THVfQ0pWTjZNa0xTVlVSYXpnWVRBMmlBeVV0RExMdmZHenRUU2lwQ1NWTmZiRUJnYUh3?oc=5",
+   "summary": "Stuttgart vs Lille: Team Corners Coinbase",
+   "published": 1796761626,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796842883,
+   "id": "16aba878512f96e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1169889a4362888a": {
+   "title": "401(k) Fiduciaries Get a Six-Factor Shield for Picking Crypto and Private-Market Funds - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlNJbVF4Mlc1ZzlQclIwUjlKWEZjNkNIa1JjOXllZ25hdlhJRjF4UE9BZ09tc3NmWUlEWEw0NEZQNldoZjRkNm9zM3Q0SHA1dFRZTG8zSVpXV0lQVlFQdUMwZVdmWU5sazNsYnQwem96UXFwcHktTHBHUFB0RkYxYUQ3ZEMyNUNNbVZGa2NOQ1pJRldETzNWLTZGak1wdVhEUlItTVhIS2Qzdk82Z0NIb3dUWQ?oc=5",
+   "summary": "401(k) Fiduciaries Get a Six-Factor Shield for Picking Crypto and Private-Market Funds unchainedcrypto.com",
+   "published": 1796813100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796842883,
+   "id": "1169889a4362888a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "435ae0e633ec91a9": {
+   "title": "Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQUdDci1XWk1NMzZfOUFJaVB4YUg0UDVxRFB4V0N3ZkpHNFFQb0w0VWVvMkNWR19uQ0V1YWR6VHQyajF6R0xwUTE0TUwxNnVRelVJZnY3dlJzMG1INlNDRUY3RnM1QTMxNU5oeDhnQk12c2RzTU9YM3lqNnNKOTFvMl9WczhPd3VVVnUzQWVQTEhtMGEwTFBPUVNiandKUlJxRmJmMk9PLXViRW9yaGJBOGRsWVd4dGVSQThnWnozOWJVdWpUcm9nYlc5MTllZw?oc=5",
+   "summary": "Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations TradingView",
+   "published": 1796839485,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796842883,
+   "id": "435ae0e633ec91a9",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c7c4bdd4ec3b0e2a": {
+   "title": "Nvidia’s 10Q and Huang Baggage Are ‘Distractions’ But Here’s Why The Stock Will Still Double - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPejc0T09uMmxnR2hWWTU3dmVFUGVoU3pjSGUzRHVGc3F1TG9sRng3U3ZZT01NdTBIcGpPTUxnVmN1REVuclFoNTdzMUtVOVN6bVRGYTFYZThJRFJtUTRLZEFjeWxsZDB1OV9OUUMwQmcydll4dW1fOExPYnpzNmlpSXdkVjlUenNKT0tZSTZlem5kUEl2WC1pQ2hCNA?oc=5",
+   "summary": "Nvidia’s 10Q and Huang Baggage Are ‘Distractions’ But Here’s Why The Stock Will Still Double Barron's",
+   "published": 1796809680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796842883,
+   "id": "c7c4bdd4ec3b0e2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
