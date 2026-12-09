@@ -1,24 +1,5 @@
 {
  "articles": {
-  "9d1508a734011ba4": {
-   "title": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vT0xMRlV3Mzd3NDN2NVpqaUVycXRSUkdFZ0swc09rb0UwdjZhdzNvS2N3SnJTMVJ4SzFaTTVMRzVGREROMjZLOF9TUDJhNUFKVzJnakR6Tmk?oc=5",
-   "summary": "Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million Cryptonews.net",
-   "published": 1796615315,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796615460,
-   "id": "9d1508a734011ba4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b7d085502e406037": {
    "title": "Wallets linked to Kyle Samani move $53.1 million in SOL to trading desks - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVoVVhPVnN6ZlRad3dBVWt4UjE3dE03ZEgzZkI5UEJ2VWQ3V3puNFNWbmIyakxLcnRwaTMybDZCVTdrc0JKMmw4N09SWjhrV0YzV2QwUjRqS0ZGUUJpM09DTDVTX3FhZWtOVXUzd0ZzV0F0OFFmM0RyMk5ROWJObQ?oc=5",
@@ -232,23 +213,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57ac8c8aa3da2f78": {
-   "title": "BSXSTOCK CVD - CoinGlass",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rNHBCT1M1QWNCbVN1WVFWN1MtM1d5SWlXd1pzZ2s2UVVwNGtXWFFBVUdXNEozR3NuM0NuVlI1dXVJTWY0V2dPTTRrenk3M3c?oc=5",
-   "summary": "BSXSTOCK CVD CoinGlass",
-   "published": 1796615153,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796617260,
-   "id": "57ac8c8aa3da2f78",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -694,25 +658,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "10fa1eee15887f29": {
-   "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security - LCX Exchange",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalY1ZWl4eEgwdDNWV3U2UTk3TFVUaTcwU0FETW00SEthV21yREFxWTNBcmY3MnJIeWhrbTFCcFZNNk9aTUpGZkUwN3plUGxENG5fVHo4ZVhQSEFVcjlvS2IxY01BTW1Vb3FrckUyZTlHZjNmUVQ1eW5DbWZzdHRVNWl6Mmo3RG9WRkZMZUNtVHJIUQ?oc=5",
-   "summary": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security LCX Exchange",
-   "published": 1796614959,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796619689,
-   "id": "10fa1eee15887f29",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6697c3540bd7c3be": {
    "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Coinpedia",
@@ -5893,25 +5838,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6a47baea5e1a0cb": {
-   "title": "Lottura launches lottery across six blockchains - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRkoxUTRRUkRvYTl6ZDV1alZWX2JRd243T2lnUE96aGlkODU4WURIRUVvRFRDX2Q2SzRLOHR0NVJ4UVB5WnlSNHg2NGlySUNSZFYyajRDdU41TzQ4N1JRcGhlbjljOXNJaU9BajFLT1N2Q3FRM0gyTlpuT0NoYTd6QkV3ckpTWWc?oc=5",
-   "summary": "Lottura launches lottery across six blockchains grafa.com",
-   "published": 1796614876,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796635878,
-   "id": "e6a47baea5e1a0cb",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -62688,6 +62614,146 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5dd86608b039a22": {
+   "title": "Trump Aide Pressed Fed Governors for Rate Cuts: CNBC",
+   "link": "https://thedefiant.io/converge/markets/trump-aide-pressed-fed-governors-for-rate-cuts-cnbc",
+   "summary": "The weekend email took Trump’s push for lower rates directly to Fed voters. By Tuesday evening, Kalshi’s market strongly favored a quarter-point hike.",
+   "published": 1796787943,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796788262,
+   "id": "d5dd86608b039a22",
+   "score": 0.62,
+   "words": [
+    "lower",
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f8d385dbca35c59": {
+   "title": "Bitcoin Whale Alert: $200 Million Moves Out of FalconX and Binance",
+   "link": "https://bitcoinist.com/bitcoin-whale-falconx-binance-200-million/",
+   "summary": "Two Bitcoin wallets received over $200 million in BTC, while repeated Binance withdrawals point to possible accumulation during the market downturn.",
+   "published": 1796787348,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796788262,
+   "id": "9f8d385dbca35c59",
+   "score": 0.197,
+   "words": [
+    "accumulation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19111d6a572708fa": {
+   "title": "Bitcoin Clings to $47,000 as Whales Shed 220,000 BTC and ETF Outflows Top $1.8 Billion - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tdWJ5Zm9vYjBBT0dvS0s1eU9lUGs0THJXc284MWNodmN2MnBFdHhwMG92Tkk4X0pia3ZMTDlfMzR0QVNrS0RGNXpDeGpXZXJwaUdIQmVkTXhYb3MyYi1GZ1hzcEJ4N2thT1A5VGhrLXR6eVZRblE?oc=5",
+   "summary": "Bitcoin Clings to $47,000 as Whales Shed 220,000 BTC and ETF Outflows Top $1.8 Billion BigGo Finance",
+   "published": 1796787300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796788262,
+   "id": "19111d6a572708fa",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6d9446b3798c2516": {
+   "title": "Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTI4VlNkMXJVVl9iaFgxYmZGci0wTi1SUkNCaFdkaHJ0VFRZVU1ueGd1bDNIWEUzTk1DSG5CTFZ5bDBuSVVyNURCdFFiTHNrU1gxaHV6TFVpMEZZZEM0SS1TSFdCWEdEM2hReTd3SXlWY2tXVWRoVURQSGtwX2dSekJkM180SHIwOW9aNmdSY05lWFh2elFHek5QeHdrMzhnRm9VMXVFMGN5YVhEam9CcWlSdw?oc=5",
+   "summary": "Ether Price Forecast: ETF Outflows and Quantum Concerns www.ig.com",
+   "published": 1796788184,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796788262,
+   "id": "6d9446b3798c2516",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8c5fd1f0b057c64a": {
+   "title": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdkhxRUhoWnhBek0tcnRHd1M5ek11VUJOVW43MXR1cmNfSWY3UzZob1lrZEhGM0NHOVZjSUFqSXY2ZXpNUE1pZ1FDeDVoYzZOT0MzN1hfcHNjZjhkVFR4emNsZENULU5GZDBNNDVqbHMteEFIb2sxemFoVm5vQ19SaTBmZw?oc=5",
+   "summary": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans Mitrade",
+   "published": 1796704453,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796788262,
+   "id": "8c5fd1f0b057c64a",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8c0bfa6e17bb31e9": {
+   "title": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RU9QV25helh1NXhxOHhYc0N1dk01aHRwNk1TcEdCQ3d0ZVlRMUNBNm1henJfU2dMeXlyWUgtT0U5amNWOERaWEFkTV8tMlg2WjA4QW5Xa0c0QjRrb0ZJTG0tQmhzSjBZd1ZaR1R3?oc=5",
+   "summary": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait TradingView",
+   "published": 1796746850,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796788262,
+   "id": "8c0bfa6e17bb31e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7dbfba3e3dc0397": {
+   "title": "Cathie Wood Dumps $4.8M of Nvidia Stock, Loads Up on Tesla and Rocket Lab - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WSjlneWk2NWQzcVFuRy0xZndvU3BfRWZfQU4tQzhZR1lkWWNyMjljdDN1aGYtNmwxNjVTOVZNZ29XRFgxRjQwMUR5SjdlZFJUb21NS2Q3N0pxOVMwVVpBTDNIWkNJOWtyZ3Nwa0hoeEg0WnJvUVE?oc=5",
+   "summary": "Cathie Wood Dumps $4.8M of Nvidia Stock, Loads Up on Tesla and Rocket Lab BigGo Finance",
+   "published": 1796786700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796788262,
+   "id": "f7dbfba3e3dc0397",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
