@@ -1,24 +1,5 @@
 {
  "articles": {
-  "88c147f1b59105d1": {
-   "title": "Trump Media Shares Set Closing Low After Margin Call Report",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-shares-set-closing-low-after-margin-call-report",
-   "summary": "The Truth Social owner’s stock fell much more than bitcoin. It borrowed $450 million against the cryptocurrency last week to help pay off convertible debt.",
-   "published": 1796683367,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796683856,
-   "id": "88c147f1b59105d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8740ba66b5762d5a": {
    "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
    "link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
@@ -62,26 +43,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a169fbd2b52e0cb9": {
-   "title": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM3ZtOVh6MUxDb2xKN3VTZk5EdGFwN3hRZUxMNk10NExyMlF5VnFsanlRc19XVlkyWmlmZVB2YlRHd3lkZnhDcS03N3hJV2xhZ2sycURVUjlYblZwbDBxX3BjSkkwZjNySGI2dnFHcmVpQmJGbndaYlF3WVdnMGpxWlNhYzh1R1R3YmZJejdSWU5Vd3NUWGt5V1dTbEV5TEtpLVMzMW9IdmdPRUptYkxkejdEdktQX1hCWEhEMndpTGpRdDh3ZmJuYTB5cTN2OFlIazJlZUw1WXJBLU43SzhlQmpPMVU3eDJjQkE1d185WEt6VEZMWGZ1UXZmQzlRZw?oc=5",
-   "summary": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? 24/7 Wall St.",
-   "published": 1796683860,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796684490,
-   "id": "a169fbd2b52e0cb9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3f4902ee57233a3f": {
    "title": "US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
@@ -161,26 +122,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "c9b4e6a39d608f56": {
-   "title": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2hXZzN4a3kyN3RVYWhBdGswUzVvTXBaTWo1QnVSUDhkUS1aUGRReEZVdWtTX0JCVjF4Nzg2WXVCUGdEVjhaeFhlS1MyMFlfc1dwX0hPYXRWd2FVWDdaU3FBR0Y0US04RnVRc05ZUjBxeTAydEV3TTFRMUhacUVGSDhvTVhKM2dzbE9MY3RpbGVvWFg1Ylp3UEVBanlReDhKbGRWTE43dTlOeVdqSFZTUG9YUlI4NDgwQkZOb3B6OEVQcThEN2NPcjM5MUczRTQ?oc=5",
-   "summary": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? 24/7 Wall St.",
-   "published": 1796683860,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796685059,
-   "id": "c9b4e6a39d608f56",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ae336470f457a9e4": {
    "title": "Eight Large US Banks Back Maxine Waters for House Financial Services Chair, Potentially Tightening Stablecoin Rules - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SN2hrYmVpTjNFbTZiQkxhREU3UUljQUt1Rm1TOTBCS2JnRDA4WmF1cXJQYlU4aEF2RXdTTU9teWlBaDVwVzV6SE1MNDVWc2lTS3k5dg?oc=5",
@@ -190,23 +131,6 @@
    "kind": "regulace",
    "first_seen": 1796685059,
    "id": "ae336470f457a9e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e342bd808ee09fd": {
-   "title": "Hyperliquid aims for US expansion before 2029 amid regulatory challenges - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CWjkta0Fpczh6SDJrSUxqYlh0THdtMkdrUHdRblNqOFNZZUp6Z1F3Ty1CdE9SYmZRZ21PV25JdmpCbGxSMUk2OWhLcG1VU2Q5OG9IbHVudDFTZUFMYzRlOGdqY1h5V29yZk0yeHNPVU5fdw?oc=5",
-   "summary": "Hyperliquid aims for US expansion before 2029 amid regulatory challenges Crypto Briefing",
-   "published": 1796683520,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796685059,
-   "id": "6e342bd808ee09fd",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -419,23 +343,6 @@
    "kind": "regulace",
    "first_seen": 1796686697,
    "id": "3622009327951fe3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a019342d8c76e70d": {
-   "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlhjYnhOZmVsd0hKRTNVeWY3dHdfN0xSZnRCWnYyd3lPNmdFSFhqdFdVZlpXb0pzYk5GcmlSMkU0a1prVHYxR3hjT3BzSm5xZUpSTGkwZEhsY1JOOXFpdUJOSTFMaXluUU1ZdnJKY2hXcVlzemlWQ2FfNFVJMU9lVHZjd2pfQmtLU1Z5WFRrR2JlTERDWFRJ?oc=5",
-   "summary": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside Yahoo Finance",
-   "published": 1796683531,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796686697,
-   "id": "a019342d8c76e70d",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -10840,40 +10747,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "8ca138bcd7d17088": {
-   "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRRWhfeVZFb0lpU1VBS3VTSEt5bkE1VkFwZmFpUnZUNGNaUXJHYTBpbC05ZjBBX3JGUS1kVmR1dWU2Y3lRMzlRay14OVVJd3BMYkZJajNVRTQ0SlJvbWpoV1hBWHU?oc=5",
-   "summary": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796683260,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "8ca138bcd7d17088",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "ae7853204226bdfb": {
-   "title": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XRms5YnV0azNmVFN6UmlKUTV2WXI4X1lLQ0ZOOHBWUWNHek9BUkFpVWg5OS1uYkFzUFc5aGRxQk1jWGZIeVBGdHZRRUp1VGo1Wl9v?oc=5",
-   "summary": "Cash Cat Price (CASHCAT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796683620,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "ae7853204226bdfb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "5124931269abe7af": {
    "title": "Dogecoin price: Core pull request proposes revised time-adjustment warning - ad-hoc-news.de",
@@ -29768,7 +29641,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "44d9d204ae2024c4": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - WHNT.com",
@@ -61035,7 +60908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2bd47f3ca67d43d9": {
    "title": "Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal - www.tmgm.com",
@@ -61054,7 +60927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "89bc3ab3b7b7c2ea": {
    "title": "$1,243 May Have Marked ETH Bottom After Buy Signal: Ethereum Price Forecast - www.tmgm.com",
@@ -61073,7 +60946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8b46041f2ff4a8f4": {
    "title": "XRP ETF Price Forecast — AMEX:XRP ($9.07) $10.05 Upside Target on $31.69M Outflows and Fed Hike - TradingNEWS",
@@ -61345,6 +61218,317 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "f9aa8862fec11a42": {
+   "title": "Why checking an AI agent’s trade is easier than judging its hotel pick",
+   "link": "https://cryptoslate.com/ai-agents-trading-verification/",
+   "summary": "A trade confirmation tells you what an AI agent paid. A hotel confirmation tells you that you have a reservation. You still have to walk through the door to find out whether the room was worth booking. On Oct. 27, Robinhood reported that about 200,000 customers had opened Agentic Trading Accounts, generating more than $1.6… Read the full story on CryptoSlate Understand the crypto stories that matt",
+   "published": 1796856337,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796856672,
+   "id": "f9aa8862fec11a42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e95d7bf7608fb0aa": {
+   "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
+   "link": "https://cryptoslate.com/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api/",
+   "summary": "Demeter documents replacements for everyday calls, while a Cardano Foundation gateway needs older stake and pool records. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796856048,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796856672,
+   "id": "e95d7bf7608fb0aa",
+   "score": -0.149,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bb88b55f54c00320": {
+   "title": "Rivian Plans to Bring Claude to Its In-Car Assistant",
+   "link": "https://thedefiant.io/frontier/ai/rivian-plans-to-bring-claude-to-its-in-car-assistant",
+   "summary": "A demo showed the AI summarizing Slack messages and building a grocery order by voice. Rivian hasn’t announced a launch date.",
+   "published": 1796856519,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796856672,
+   "id": "bb88b55f54c00320",
+   "score": 0.124,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aab7cc06eeb8d55a": {
+   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+   "published": 1796856420,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796856672,
+   "id": "aab7cc06eeb8d55a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69534fb9a59080cc": {
+   "title": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWpHSG5temNPMUFTU29DTDduMVRLcndkWXg3N2ZPQkN0a2R0Qml4VnhNNGh4S3NCZmRZZWNjVlNTSDZBV2dYZUc3QU5vR1Z4WjlpZFRTcEJfRk8weGcwa2lNT1RKbXZ0M0V3NlQ5Wm9takRpbHVaRm15WGVZWjhXbDNzWndkdTR3bzdwaVRiU0VhOHU4?oc=5",
+   "summary": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging? Yahoo Finance",
+   "published": 1796855465,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796856672,
+   "id": "69534fb9a59080cc",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ff4f9edf9a364565": {
+   "title": "Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3I5anRWVWhaOTlzYWpKM2p2VFRjOXVCYU5GNkItUDJpckJIUlZIZnhvdHpaWXhBcDRKVEdFVGRYOWp3bEZ4UGg3ODRPbFRtbjI5a2dZMS1lcjhDRUJfWkRLdHpvbC1xVDkzeGJtVVBPSUtqcUkyZGRxUU40VWpFSHZ0REtlUElXNWZwTm5hZWl4eTJETDkxcUhUUHZJTGtOYzhiTllrSklzbTBERGpNbFJGN08xZEJmZlBiMHZXOGsyZzdrWmQxUk16YlJPbk5fSy1uWFFENVZsUQ?oc=5",
+   "summary": "Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal FXStreet",
+   "published": 1796855252,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796856672,
+   "id": "ff4f9edf9a364565",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "82f40ea6964af1a4": {
+   "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1NwdUpHcE5UNllEbVJEdVVNVDlDNndqVzI1dXdqd0ZXd3puemhPRFNiS1NOVU00T0tRUGtEcXhxXzlnQnZzNXRUTGRnSlFwSGExd2lxN3ZYSXhXOUxIWlZkVGpIM3Z1MVhmNExDdzY3ZFNzdi1uNHp6R3lUZ0ZmY0w3RDNibXpWcVNtSzg3LVl0VXh2OEtCT3RDVUFoOTFwWV9JakRNb0c4WW0t?oc=5",
+   "summary": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API CryptoSlate",
+   "published": 1796856048,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796856672,
+   "id": "82f40ea6964af1a4",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0ad7fc241f5fa8d4": {
+   "title": "Nvidia says federal agencies are probing Megaspeed matters, pledges to report any export violations - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kQ0FlN2g5NS1hcWplcGJkdktRSlhucmV5UFJ6bWRYRzJjcmVmWFNjYjdLamo3Z3AyU3pnNWZoRVlQRUlHZEFYTEFIYTJrUHhHcnJYQUU2Wk5mbWw3aTdzMGlSNm1VSmpzdy1MY21rc2dHazJUMkdr?oc=5",
+   "summary": "Nvidia says federal agencies are probing Megaspeed matters, pledges to report any export violations Crypto Briefing",
+   "published": 1796853464,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796856672,
+   "id": "0ad7fc241f5fa8d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "babfff1173e7e922": {
+   "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblQ4MWl5MGpQOHRfLUNSeFR3ODNLZ0hZVnhyeWt0WmxhV0RmYUl3MWdXQnpzREFIVVhxSU9YbFJVY194YzlwR2Zrd2F1b185NC1xWjF3TENXX1d1YmlfcHhvT1RPblNsVEoyQ3NyVDFrd29nYUFvMEhuQ1F5RkktYlUxTmhrWVFDU0xtNm40VzhlOTRwSXFKX3oyMV8xcXJyRUJubXkxSTd2eUtmZHk0OVVmNlJLUXM?oc=5",
+   "summary": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch Investor's Business Daily",
+   "published": 1796852400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796856672,
+   "id": "babfff1173e7e922",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa21da25db98522e": {
+   "title": "Nvidia files delayed quarterly financial statement with SEC - CNN",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5",
+   "summary": "Nvidia files delayed quarterly financial statement with SEC CNN",
+   "published": 1796854359,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796856672,
+   "id": "aa21da25db98522e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cab202616abe374e": {
+   "title": "Nvidia 10Q: Not restating Q3 earnings - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbU5oYkw1dTJRVTdFaWFpZzMtakE4Q2p5OVo0YmRGUlJmeWd6ZzVfbTBYQUVxdkx2bEpDcE5LSEo0cWNTaXlrUXZ3aFZ2Qm5jQWZaOHBBZGNBUGlzenRhQlc2ajdab19nZjVZTVlfNVFTWmo1MDBEX0p3aEdwZDFsNUNaUVJldw?oc=5",
+   "summary": "Nvidia 10Q: Not restating Q3 earnings CNBC",
+   "published": 1796855683,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796856672,
+   "id": "cab202616abe374e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd90c1c767e9f49f": {
+   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRUF6d25melBCZ2N3V21ZamhNMkw2d0pjdGxKcWlMZXFUNWo1Qk5MTHhIZUJ0d0I3ZUtXZlV4NkpBQ2RXWU1WcFFWTGhocUJIMWtZMFpTRjhOb1pma0Q4M29EaGpOaXhLbFJpd0JqRWp3WFIxUTB4Rlc2YlA4Z3dVTkg4dWJjTy1uM1YyUXhyYU41TWQ4RDlBZmtRZlRXZUY0Q3luQlpxV2FtT043ZnZfQkFoU0lsMlpCYTRFSzE2X0dWQ3lmOFBVVnZxa0xPSHVRYVdOUEF4SWpyclFuemZYc244RFBBTTZPX3hSdV91bWUwR0ZVaVE?oc=5",
+   "summary": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? The Motley Fool",
+   "published": 1796856052,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796856672,
+   "id": "bd90c1c767e9f49f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a85ebd670c1bb977": {
+   "title": "Two More Republican Lawmakers Made Nvidia Stock Trades as Crisis Consumed the Company - NOTUS",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSlp2Sml6SXJxb2EtM00tSlJ2Yk5XVWI1c1JIbnpjamY0STZmUEo2UW8xemozYjdBUEJZUjBueW01MGZzODF6eFZqelNaOE5DZUIzd3dwUXJxRHJoV2VfYWc4WU9taC1zTFJNUGt6bUhZS1QwcUtnWGljSFhSVU5CekV2OEVUdw?oc=5",
+   "summary": "Two More Republican Lawmakers Made Nvidia Stock Trades as Crisis Consumed the Company NOTUS",
+   "published": 1796856329,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796856672,
+   "id": "a85ebd670c1bb977",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ae89d3d56077062": {
+   "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5",
+   "summary": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan The Washington Post",
+   "published": 1796854521,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796856672,
+   "id": "7ae89d3d56077062",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a2594a84cdc840e": {
+   "title": "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
+   "summary": "Fed Hikes Rates Again and Signals More Increases Are Likely WSJ",
+   "published": 1796852520,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796856672,
+   "id": "9a2594a84cdc840e",
+   "score": -0.834,
+   "words": [
+    "hikes rates"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d60e46b4abfffb8": {
+   "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027 - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5",
+   "summary": "Fed Raises Rates, Projects Two Additional Hikes in 2027 Bloomberg",
+   "published": 1796848269,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796856672,
+   "id": "9d60e46b4abfffb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39e69741e6527a36": {
+   "title": "Critics Warn Fed’s Interest Rate Hike Will Harm Working Families - Common Dreams",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40cDVfQ18xRVJRdmxtbU43QU5LaHV5NEs5bzRZS3FmVmRiOE1xTHJ2aVBEWnhNNDZramZ3QlhsMFNwX053dzV1bHFPUjQ2cEllekZZVTM2UHNCYUl3ZTlvc2tZLUhhTHRRd1h3X1dJVWpNV1E?oc=5",
+   "summary": "Critics Warn Fed’s Interest Rate Hike Will Harm Working Families Common Dreams",
+   "published": 1796855354,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796856672,
+   "id": "39e69741e6527a36",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
