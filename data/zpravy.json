@@ -1,68 +1,5 @@
 {
  "articles": {
-  "8740ba66b5762d5a": {
-   "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
-   "link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
-   "summary": "The Dec. 3–5 on-chain tally measures the shortfall on coins that moved during the sell-off following a US cryptography warning. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796684427,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796684490,
-   "id": "8740ba66b5762d5a",
-   "score": -0.925,
-   "words": [
-    "crash",
-    "sell-off",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "25358d7f3ba59ca8": {
-   "title": "DeFi Development Extends SOL Accumulation - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjNDN1BwdlRtTUdXMWR0N3lzOUVGdXNKVmJ6bHZfb3B2OVg1TFJESEhhRVpCTlUwQlMzYnBfbHZQR0doZWcyQWdzcmhVS3Z3XzhDRzhIMWEwWHlFeGFabVNOa1BFVzdJSmZhbkZQQWtvazVnenY1QlNIbWFUNzREZmg4cEVEUFNmTGtmLWZzYmg1QQ?oc=5",
-   "summary": "DeFi Development Extends SOL Accumulation Briefs Finance",
-   "published": 1796684040,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796684490,
-   "id": "25358d7f3ba59ca8",
-   "score": 0.537,
-   "words": [
-    "accumulation"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f4902ee57233a3f": {
-   "title": "US jobs report fuels speculation on January 2027 Fed rate cut - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG96T251NTZiSTVYTHI2WTZTX29Gelo5Z2t4VFg5cWUtckhIaWNvOWVWOU9TcEtwVnQtWUxBeXItTEdhQzRVa0Jvd2prZDFCS21peEEydHNtX04zNW00WU5rWVg0QU01VjdWdkYyZzhOcDc3S0hkOFlkOEpNMmVKNnlEVnpIM1pRdjgwZVB4cXJhZ2c?oc=5",
-   "summary": "US jobs report fuels speculation on January 2027 Fed rate cut Crypto Briefing",
-   "published": 1796684023,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796684490,
-   "id": "3f4902ee57233a3f",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "fb4f67c977120d85": {
    "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
    "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
@@ -120,42 +57,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "ae336470f457a9e4": {
-   "title": "Eight Large US Banks Back Maxine Waters for House Financial Services Chair, Potentially Tightening Stablecoin Rules - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SN2hrYmVpTjNFbTZiQkxhREU3UUljQUt1Rm1TOTBCS2JnRDA4WmF1cXJQYlU4aEF2RXdTTU9teWlBaDVwVzV6SE1MNDVWc2lTS3k5dg?oc=5",
-   "summary": "Eight Large US Banks Back Maxine Waters for House Financial Services Chair, Potentially Tightening Stablecoin Rules bloomingbit",
-   "published": 1796684486,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796685059,
-   "id": "ae336470f457a9e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "497c9dcce025c4ab": {
-   "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0s1SXp2RkVmblpYbkRRT08xeFdFMUQwX0g0aVFVMTZZVmpBMkdpdDNiQ1p0bWlOanFmNHlBTEQ3VmNxVzl3Z0F0N2xRdWxCdnYwMldhbjRaN05qVl9nYnpEV3VmRE53Z2xwVUNZa1c3eFVBWF9MYWxtamJ6b2lDdzV1WFFOZDdBN043TUhlajNPdU9FZ3BYcUpucXl1dWNYTGo2UVdON01pVUJqMU12cnNzNUk?oc=5",
-   "summary": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses Nasdaq",
-   "published": 1796683980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796685059,
-   "id": "497c9dcce025c4ab",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "d880bf12470b676c": {
@@ -1711,25 +1612,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "22f5b90f6f33475e": {
-   "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZW1WcWxwN2RlUVNWTXVBMElrZFJiYWxoWmNhWGEzTGI2WUp3alhLclR6TTZwMkJvNUE1S3N5dHRBc0NzZUx0SUNjbGE5SXU5VzRQQUEtOW9fd0sySGxyXzZHX2ZWZU1xQ2lFMW5fVjN0WmdpYWhhMFZYRlhmcGozWWV6YzFLUGdxSm9wLThSbHJsRHM?oc=5",
-   "summary": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses Yahoo Finance",
-   "published": 1796684008,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796695862,
-   "id": "22f5b90f6f33475e",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "d06f65b05f0766bc": {
    "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - The Globe and Mail",
@@ -9747,26 +9629,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dc675b5d765d7e2f": {
-   "title": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpcHRDYnR4Q05JMlhSRHUtMThrN3k2TTR2ak0xOVN5elFWckNfV2I2Y0NaaFE1dklJMEtNRGhsN05LR1BCZDVxVGp0YTdNUS13TWItZUVnNA?oc=5",
-   "summary": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders Cryptonews.net",
-   "published": 1796684022,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796730059,
-   "id": "dc675b5d765d7e2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -22193,25 +22055,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "079885a0777569e0": {
-   "title": "Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HOThfcTBqcjRWRW81aWhxUDU2dFRPX0ROSlFfVXZjUmtyaTJ3eThEYWpyZEMxQ3Q1UHpJdTNUdmU0ci10NjV6LTVyajJUUzExU1RtRWx5TzNFQ2s?oc=5",
-   "summary": "Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 Cryptonews.net",
-   "published": 1796684067,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796757056,
-   "id": "079885a0777569e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "512c1a81280fe66c": {
    "title": "BNB Price Prediction as BNB Chain Activates Jenner Hard Fork - The Market Periodical",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzFROFpKMkZ2MFhMbFAydnRlcTdWSXUyODhvN1V0WWNXMnpUSWhEX21TRWpTZ1RwOEp4alBmaE5tV3VXRWpsZHhvS1FKbGktazdGLUllcllvU3BNZzlPRDJXUFVERWJITUNlbjNuTFlFLXBMbzNVZF9mMjF6RlBfTFhub1pTaXUxV3B5TmJaT0dJS1owZnNaNHBNUUtOYnZqSkdJb0RZQQ?oc=5",
@@ -27463,23 +27306,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c487727c73dd184b": {
-   "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pd2V0RnJLM3E0QzVFd0VXMHhkTGFOaWpXblQxZHlJQmZDTHM0OWh2Z2VXUDJYaXduTjE3LWdjZ1RBME0yNjFQRG5USzZCcnZl?oc=5",
-   "summary": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796684460,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796769657,
-   "id": "c487727c73dd184b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "5bcc23e63ee8fe56": {
    "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock - Investor's Business Daily",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40X0o2ZExoajRoZUc4SEdZWk9WNzJOLWl2YjlFa3RLME9QN3BpcnItV3MtTkhlRFhhX2ctclQzbUstdDh3TFRIckVwY1ZDSDV3ZERqQW56bWhGSU94cGYxWVJIMk9GZGUxaldlN1hn?oc=5",
@@ -28623,7 +28449,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ac454d570d922b6d": {
    "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Nasdaq",
@@ -28933,7 +28759,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7d3e2bc874511b97": {
    "title": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - Yahoo Finance",
@@ -30461,7 +30287,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "68c373a157bca618": {
    "title": "US SEC May Issue Initial Guidance on Digital-Asset Lending Strategies by Year-End - bloomingbit",
@@ -32751,7 +32577,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c00440b66eeeb176": {
    "title": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers - bloomingbit",
@@ -33730,7 +33556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -36195,7 +36021,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -37814,7 +37640,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -38771,7 +38597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -42574,7 +42400,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "bc1b67da72770ab8": {
    "title": "Futures traders’ picks: Dogecoin coin-margined long share falls 2.06 points, Solana rises - www.tokenpost.com",
@@ -43337,7 +43163,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -45993,7 +45819,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "778e8dce9f326fc5": {
    "title": "Natalie Harp emailed Fed board demanding interest rate cut on behalf of Trump: report - Yahoo News New Zealand",
@@ -46806,7 +46632,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "61ef36339aa2d9d6": {
    "title": "Convert 100 ARS (ARS) to AVAX (Avalanche) - Bybit",
@@ -49258,7 +49084,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "23f07e6274fdd237": {
    "title": "Asia’s Top Economies Move To Align Crypto Rules - DailyCoin",
@@ -49334,7 +49160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8d6c94b0fadc98b7": {
    "title": "Litecoin price Today at 11:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -49353,7 +49179,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "34a49e4cb0b9474c": {
    "title": "DOL Finalizes 401(k) Crypto Rule Opening $10.8 Trillion Market Without Published Effective Date - OneBullEx",
@@ -51139,7 +50965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "151dedcba77281cf": {
    "title": "Retelj vs Riu | Prediction Markets - Coinbase",
@@ -53960,7 +53786,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -54260,7 +54086,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54277,7 +54103,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "68149bed4f457009": {
    "title": "Google Says Hashing Bitcoin Addresses Offers Limited Protection Against Quantum Attacks - Wisevoter",
@@ -55532,7 +55358,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "565dbccfa72974cd": {
    "title": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia - Coin Edition",
@@ -61026,7 +60852,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "fdc0abcab02b313f": {
    "title": "Avalanche (AVAX) Gets JD.com Unit JINGDONG Technology as Builder - Cryptonews.net",
@@ -61520,6 +61346,126 @@
    "kind": "makro",
    "first_seen": 1796856672,
    "id": "39e69741e6527a36",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bb742c2dbb3fec40": {
+   "title": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmFqbzllTE9fWlRjWlJGUFFuS1ZlcTEyOWVPZ3lYVGptNVUtRnZPTGFnUC1qYWF3MDBJeVMxaFU3OGprdmluNVJkUkE4R0wyNVlGaDRsTk0tc3FyUjVTVHZ1eWktY3NyNGNVenBuVDJRNHlQR3hlQnJfRktqeDdQeVlPYjdmWGhKdUMwZk1WTjJfWDh0eTE4SEQ1alR3OEVfRklwVWR3WTJUc1hpTWxXTQ?oc=5",
+   "summary": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target Bitcoin News",
+   "published": 1796854390,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796857294,
+   "id": "bb742c2dbb3fec40",
+   "score": -0.291,
+   "words": [
+    "upgrade",
+    "war"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ccaa6ec18284458": {
+   "title": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmJSNlE2NGhjZEpXN2c4Y3FzcHlodW1zdzh5RjF0TTZaYXJ1Ungxb0xuY3FFT3NxMk1kMF9qeTJoWlFJQ0ZwN2RyY2RWeVFuWHl0OWNscDNnWk5PNGNrZXVSYlRZd3FIQ2dCS1RxTHZuVEU2d2tWQk16YkkyT0s2M1MxSGZZX1hUdEdFSy1jZ085LXlidmQyTjQ5QzV4M1lJc084WHlPZzR3a3pHemd1eVIxbHVBY2dCY0dfbVB0dw?oc=5",
+   "summary": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? 24/7 Wall St.",
+   "published": 1796856540,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796857294,
+   "id": "0ccaa6ec18284458",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ca138bcd7d17088": {
+   "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRRWhfeVZFb0lpU1VBS3VTSEt5bkE1VkFwZmFpUnZUNGNaUXJHYTBpbC05ZjBBX3JGUS1kVmR1dWU2Y3lRMzlRay14OVVJd3BMYkZJajNVRTQ0SlJvbWpoV1hBWHU?oc=5",
+   "summary": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796789700,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796857294,
+   "id": "8ca138bcd7d17088",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2e807dbbf652ed44": {
+   "title": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sN2ROY2cwMm1uS2pTWldQd2NBU2VnWWN1bG94SE55bU52U0k3czBobmlZaGFnN3JTZkhPQlhNRzJBOS00UFRORDh6ektJSWI5SzFCeEp6VWlZNnM?oc=5",
+   "summary": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains Cryptonews.net",
+   "published": 1796773173,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796857294,
+   "id": "2e807dbbf652ed44",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7459ad85c84b2269": {
+   "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
+   "summary": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report Kitco",
+   "published": 1796854317,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796857294,
+   "id": "7459ad85c84b2269",
+   "score": 0.635,
+   "words": [
+    "jumps",
+    "rate hike",
+    "surges"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "da1f98c4aa28dfb4": {
+   "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT19EcGNNbHV3ZE5odGNEeGpvcW5DQ3BrbWxqR214Y2lRUm5VM0VkS01Ddk1teXl1cnJJSGpQWjRRUHRuZHQ4ZXhrUjRmTHpnN0dGalVNWk1lbFFwN0pVdUctX2YtZk5BSzlYQ3VleXZ0Z1pqYVhxZ3FQLS1GNmF4YU5jVG1WdHdvajlaWTdiQ0g5TW5hZXpXYXRGUVhsbXBaVlRyQUk0RFdBdw?oc=5",
+   "summary": "The Fed's rate hike puts AI's debt-fueled boom under pressure Yahoo Finance",
+   "published": 1796853945,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796857294,
+   "id": "da1f98c4aa28dfb4",
    "score": -0.834,
    "words": [
     "rate hike"
