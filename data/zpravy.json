@@ -1,139 +1,5 @@
 {
  "articles": {
-  "b020e550d495d0bc": {
-   "title": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
-   "link": "https://bitcoinist.com/tornado-cash-ethereum-security-warning/",
-   "summary": "Nearly $27 million left tracked Ethereum privacy protocols on a net basis after a security warning. Tornado Cash faces a problem Railgun may be able to fix.",
-   "published": 1796622318,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796622657,
-   "id": "b020e550d495d0bc",
-   "score": -0.782,
-   "words": [
-    "outflows",
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "e799071cb3bba28d": {
-   "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LWmw2VlJSdzM5eUVERlk4UGYxa3g4T1pUWjRtX2l4N1MyY3ZjY0RNcHdkYzBtQVIwdEtIaXo0cEtzNHh4a2R0Si1XbWU0bmo4QXpXZUpTZmd6UQ?oc=5",
-   "summary": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts Cryptonews.net",
-   "published": 1796622513,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796622657,
-   "id": "e799071cb3bba28d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6ce94823e61024e6": {
-   "title": "Ethereum to conduct 65,536-validator test for quantum-resistant security - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMS1hTmNxaVpCazh1eTRUVTdGV3UyamR4R0lUSVF4VkdtUml1VHl4Y01jZl9lUGJBYTc2WlYyY1ZMWXFiZzAxOUFaX2s3YnVGWGlEeFA4RzRhcE9NVVAyNURRX050ekszUkNydFhOSmVYX0hVMUhmcTdjcmpNMC10aENtLWFEUFJPQU94aU9Cb2wxekVuYkp2LXdybVlGQXV4?oc=5",
-   "summary": "Ethereum to conduct 65,536-validator test for quantum-resistant security Crypto Briefing",
-   "published": 1796622151,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796622657,
-   "id": "6ce94823e61024e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4e26d4549df1441": {
-   "title": "Solana wallets linked to Kyle Samani move $53.1M in SOL as price rebounds - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV242bFpGSGRvWEdxcm5wZWZvVm11bUUtaDI4NGI5dFZRNkRQd2xhbWRVb0tjcF9aeHhmbTk5ckVIRXpROTlUOElab2xyaERIX21scUpwNlkxc2RWWVVsLTdGdVlBUUpkbHFDOTRyN2t4ZTRLaFY4M0pHTng0TUZDaE9yV0E2RGxKQ1d4OEhzQmJycGw2dTdLMQ?oc=5",
-   "summary": "Solana wallets linked to Kyle Samani move $53.1M in SOL as price rebounds Crypto News",
-   "published": 1796622420,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796622657,
-   "id": "d4e26d4549df1441",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7b760b983275134": {
-   "title": "Inside the XRP Ledger: How it works, what sets it apart from other blockchains, and more - www.qgazette.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkYzOXIxUVR6YmFSRkxiaXBnRERQR25XOXlvOTA2TjVweTBvYXRyUnpacGpWVnZkX3ZmLW1ObWYtOXlYekczVlVvTDAtdmZuaURvaE94UERIaDVVb1I3RS1Vc2E0TkVqNEtXUzE3Z21vVjhPTmVoMDNiY3ZrX3RieG0xU3NpZnp6Y1pWVl9nNlJCbkVISVNld1dGbkxZQlJPalpPVzR2UUV6ZUw2eFpXTGtIZTlxNUFqRGMzd1huNA?oc=5",
-   "summary": "Inside the XRP Ledger: How it works, what sets it apart from other blockchains, and more www.qgazette.com",
-   "published": 1796622111,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796622657,
-   "id": "b7b760b983275134",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fcd39c391735af17": {
-   "title": "South Korea’s PPP Calls 20% Crypto Exchange Ownership Cap Unconstitutional, Says It Would Hurt Innovation - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnc21SVFMzTkRtbEJPaExMU0tTV2U2WEN1enh3bzR6SmVEeDhVY3hJaDJpTXlNaGxFYVFVUDVhaFlQa01jX1d5ZDVZVmZaTEdwN2RDYQ?oc=5",
-   "summary": "South Korea’s PPP Calls 20% Crypto Exchange Ownership Cap Unconstitutional, Says It Would Hurt Innovation bloomingbit",
-   "published": 1796622503,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796622657,
-   "id": "fcd39c391735af17",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "afedba1cc9ebb86f": {
-   "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - WNWN-FM",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcktsajREVHBGWEViS0dTOHJ3ZkxaT3poRjVFeWM0RFFaSmtQb29fUzZHTE11X2c5UE1weWNiZFl4VkpOTFJLZ2ZudUxEcUhITUNGa2xuc1lVNk54QTJrSFJZRWRTdGNsODZKbHN4b2NaS1Z1MnJmWTRBQ0w4Z3NvUHZ1S2VGa0dNQ3hPczZYWXBDRGR5MkNHU2RNSQ?oc=5",
-   "summary": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day WNWN-FM",
-   "published": 1796622315,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796622657,
-   "id": "afedba1cc9ebb86f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "92365bb0e8c6fd97": {
    "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MVm1mWFBxYzc3X3ZaNEhRR3JNTWV6VTM1eV9kN09EdVpvX3RseUViSWZEYmJRbU1OUkhJR213WWVyTTFpbDh2aGtYQy1YMWdzV2xyNXUzWWxrdw?oc=5",
@@ -145,27 +11,6 @@
    "id": "92365bb0e8c6fd97",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7e0d4f3be746918b": {
-   "title": "Wallets Linked to Coinbase User Scams Reportedly Purchase $23.5 Million in Ethereum - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTTEdST0prY0ItMm5meG9lOUh2amh3NUI4MDB5UTlGX2NEMm9STDV6djQ1dVRVQ2JDTUpfOVZ2UUpoaGwtNko5SjFHZUFKZkYzd2FPNW5Xa1ZpTkk4OG9WN3dMNENqdVJNMXZ6b3psbnZyVzRPcTg5WE9B?oc=5",
-   "summary": "Wallets Linked to Coinbase User Scams Reportedly Purchase $23.5 Million in Ethereum Kriptofoni",
-   "published": 1796622540,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796623283,
-   "id": "7e0d4f3be746918b",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
    "coins": [
     "ETH"
    ],
@@ -488,27 +333,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "2f7c7652bfd99c6c": {
-   "title": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWdVdTRYcE92VXBMOGxuMzNjMHlXQjJxdF8wT2Z3c1VvR2h6d0hBSHFDdzlkdmpHSzREeExWd0pVam9Uc1huVzYycVVOb3ZKb05WNW5GUHh0aUdqRkhsUTRiNGMwUE9MNlJsVmRxWS1PMlJTdjBBRnBuUXdoTGl2TDZwb2V6bzM1ZERUdnhGby1JcXZLM1h4RlgwUTBjMk1O?oc=5",
-   "summary": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win Yahoo Finance",
-   "published": 1796622540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796625073,
-   "id": "2f7c7652bfd99c6c",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "76f6d102db176fa4": {
    "title": "Bitcoin near three-year low as Standard Chartered halves end-2027 target to US$100,000 - Nation Thailand",
@@ -5762,23 +5586,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "98662338d1bbfa39": {
-   "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Fort Worth Star-Telegram",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOER6RmUtWGh0cTFVbE9XY3dfeVQ0UzlTcW1WSjhESmlzTmpTZ0hxdVF5QTR0SHF5SV92d0lnVkxKckhBd1NUbnQwRGFiWDZqYk1mRkxJWmRjVXc4eUpET3ota1FiVy1QZEV2d0s5SlhqVmxmeWY1alBZd3k4SGxFM2k3ZGU?oc=5",
-   "summary": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day Fort Worth Star-Telegram",
-   "published": 1796622606,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796640665,
-   "id": "98662338d1bbfa39",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "7334e39bd30d8e85": {
    "title": "Can Nvidia Stabilize Its Stock Before Lutnick’s Hearing? - NAI500",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1ZJZDdWRHZmSGJ3YlY5Q0R6NXBQZG5VcU5sUlhfSmtwVXA5R0NwWGd6eVBPbVJzTW1wemQ0U1NtRnhzcGlTeHFSRXdLOU1GVUwzekg3bUJORUNMWnRUX2RFWTRrcTJYejFxcU1yamxpT05vUTBLc1ktQkcyaGdPdy1BMWs4c1d0VXVYdG5tRXI?oc=5",
@@ -6524,23 +6331,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "bb17c6d374a0fb91": {
-   "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Charlotte Observer",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFN3UmwwUXJmV2JHdVhWZE1qVzFscjNrRGZLZ04wRDNqYjBqSnptSDFad2hWejVVQ0NyRldqQWN2RkZFSUtTQ0pFaURQNDhXRDRDVGZnaFdvTDVGMWxEd2tFQnNEeUNtUVlsVWd2Nm5rZlBLNHJaRXFDSktIVmlBYWRDbW85SzJ0MHc?oc=5",
-   "summary": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day Charlotte Observer",
-   "published": 1796622606,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796641855,
-   "id": "bb17c6d374a0fb91",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "ea928ae54dbf1a76": {
    "title": "Nvidia Bid-Ask Spread Is Four Times Wider in Overnight Session - Bloomberg.com",
@@ -28204,27 +27994,6 @@
     "settlement"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e8778163180c2ccd": {
-   "title": "Bitcoin Rebounds After Steepest Week Since 2022: Tops $47,000 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdTZHQW91cFowR3l5eHpEck1Sd29xMS1VNkZuZjBkdmpiZmt2SHk0cnoxS01kX2k5RjJZdDF1SGpvejNDQ2F4OXVUWHJTTVc5NnJ6aGh0SHdLSnpKZE9WRzlRSzFkZ3JYTVhITEkzXzFkY1VLX0tRQlZ6eHFMc0ZSZ25PNk43LXYycWZjVW9FSG8zMHBhblZIa1dBRnU4UQ?oc=5",
-   "summary": "Bitcoin Rebounds After Steepest Week Since 2022: Tops $47,000 Koin Bülteni",
-   "published": 1796622248,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796697065,
-   "id": "e8778163180c2ccd",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -52781,7 +52550,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -55295,7 +55064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -55970,7 +55739,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "20478c0d1f95d5c0": {
    "title": "Eli Lilly Tokenized bStocks Price (LLYB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55987,7 +55756,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9756293a8c716dd0": {
    "title": "Why Meme Coins Can Rise So Fast - FinancialContent",
@@ -61750,7 +61519,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a85707c8db3c766e": {
    "title": "Early Bitcoin Miner Moves 15,400 BTC After Nearly 17 Years Dormant - Briefs Finance",
@@ -62342,6 +62111,120 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "ece0530499a3b030": {
+   "title": "Sui Activates Quantum-Resistant Transaction Signing",
+   "link": "https://thedefiant.io/news/blockchains/sui-activates-quantum-resistant-transaction-signing",
+   "summary": "Protocol 145 accepts the new signatures on their own or in Sui’s current multisignature format. Existing accounts aren’t switched over automatically.",
+   "published": 1796795401,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796795459,
+   "id": "ece0530499a3b030",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c2e65a42047846d": {
+   "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjlBaUZKMmdxZGJvUm1YdWFOaXh3S3RzU2RGaTlsdGljOWZHZnUwOW9LcW9JclVDS1E2T0pNRGUtUVlJdXpOdTVzNXRESW9wNmM1bWFXT0hrcUNDeFA2OVQ3eUg0YzRVMjFhT3BmRS03VDc2S2x6WVBiRVlJSzZlQkNtV2d3TTJjbUppMkRqdTE5ZDRVdjljU2lxd0tzRUVy?oc=5",
+   "summary": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash Yahoo Finance",
+   "published": 1796793120,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796795459,
+   "id": "6c2e65a42047846d",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "41c67d0015aaf887": {
+   "title": "REALITY CHECK | GameStop Exits Entire Bitcoin Treasury, Sells Holdings at Nearly 20% Loss - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOQTN6UmM5U3JhVHpzQUtrNEZIeUZJem5DdVY2NHdkR0kzOVd1ay0yUm5uY2JnVV9FMkQwenNTM3ZMUlJRSUZzaTlzYW9xMzB4RERFOFBoZDRaWVA5WE5Dblk4YUN4ZkRSWUxQblkyUVpxX09jelM4?oc=5",
+   "summary": "REALITY CHECK | GameStop Exits Entire Bitcoin Treasury, Sells Holdings at Nearly 20% Loss BitKE",
+   "published": 1796792459,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796795459,
+   "id": "41c67d0015aaf887",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5919fb884438835a": {
+   "title": "Jio Platforms Ltd. (Derivatives) Price (JIO/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IWWVBTTYyamk5VFpwQ1dKNnhUVDhnbEhjODE0ZmFGS2ZFaHFDYUxZUDlkNlNOQjhiMGtUS2I4eFRlYzRSeVNPRE1lbDJqV3lPQkRlVUZyZ0pSaTRreG1YSlNHSWdBQWJCVUxWSGdxTQ?oc=5",
+   "summary": "Jio Platforms Ltd. (Derivatives) Price (JIO/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796743020,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796795459,
+   "id": "5919fb884438835a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "6903eb215abc46c1": {
+   "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeS11NDdZR0RvcjhSSEFQYlRwWHN5NTJMVUZlUE9rTGdRSDhiWm5KVU9md1FSeG0zOUZnbzlieWozRGtxWnFNRUM5V2lnbS1adWZINGJzQngyVC1vLTRnSi0zN1M0ajhpMzNmNzRMc2tiNGc1dG82a3dxMF9sWmhnc3hEZw?oc=5",
+   "summary": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low Mitrade",
+   "published": 1796714578,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796795459,
+   "id": "6903eb215abc46c1",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2d4a8ad5051e452f": {
+   "title": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU250REYtdldqdTlSemFZMWpoSjhHRkg2Q1BldGJIMUxzSDdDTjFnYzBrU3djZnJmR0FYR0JjZnhMMjMwTENLalZ5blROSXlRN2xXN2ZWbjhuWktEcHhPYWNCdDZmQUZ6UDhidlVTdFJNREF5YU55OGM2bmFvSGFkZGtreEQtOThXVlE?oc=5",
+   "summary": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market CoinGabbar",
+   "published": 1796794200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796795459,
+   "id": "2d4a8ad5051e452f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
