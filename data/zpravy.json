@@ -1,24 +1,5 @@
 {
  "articles": {
-  "24109c7c2f8ba148": {
-   "title": "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFRSMElzZEtuTnBPSTZ0UkQ1SVYzWXdUV3phZHhhRnBTUG5zMGt4QXVoZ21mUHZDNUNFYnJudnEyb2hfd3hIc0thdHNteTBxbDlSeG5pcE8xQ1FGS0YxaUVSSjExbWdka1hYN1VFMDFhbk52cXFDWFhrODJPemdEMGlHeENGcXdFWHp0TWVwWThKSW9uU0wwbllqck91bnBGYjQ1MTVn?oc=5",
-   "summary": "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes PYMNTS.com",
-   "published": 1796603079,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796603477,
-   "id": "24109c7c2f8ba148",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "79628b124f9bf54b": {
    "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts",
    "link": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts",
@@ -63,28 +44,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b0e29ea8e3eeb037": {
-   "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
-   "summary": "",
-   "published": 1796603195,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796604658,
-   "id": "b0e29ea8e3eeb037",
-   "score": -0.635,
-   "words": [
-    "crash",
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
   "29740e97a8e9e600": {
    "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFQ5YmlObkRnQWh3WmxlLVE4SzdYbGI4WnpmZ21zWWIyLTZIdG5rbkhuVnhTQkdVM2p5UWhrYV9vX0J2SUlYZXpiWHRjT0s2eUVVLUhBU1FvSHE4VFJQZksyNE9HdFZsQzFLYjlpR2xNN2hrOWd1OUxiTGk3cUY5NlhuNkM1Z3NxUVZYTlAzU2MxUjd5?oc=5",
@@ -105,23 +64,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0dde2d96f4753c79": {
-   "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
-   "summary": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes Bloomberg",
-   "published": 1796603220,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796604658,
-   "id": "0dde2d96f4753c79",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "3eba240737ee5c8a": {
    "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com Canada",
@@ -309,25 +251,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec36f055f62e902b": {
-   "title": "Ethereum Foundation urges Tornado Cash users to withdraw funds, says conventional computers can break it - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOVdxUUptYThoV1JINUlCRXNuSHJJZDFsMmxGamxnYlBiS1psM1VQWk9yQllQWDUzYkpnaEV5LWNPdWtoenZQYXVEUVN1c3RuWVRLcEs0TzFYLTYzWXZHSjNGMVEtUlJMd2NiNi1SaW01cGpFXzVVMWZ3NkNVSlVpa2Y0WHNNMkFlYlBDQWFuaWVabHMzdGRNTjQwTUx2VEVIUldZRVJEc0I1Y1lnTlZzLTU1ZDZXZGRkN1B0LWtWZVhaUkNqaS1BX3dhRi1pTjZERVV6b3R6UnQ0TlJpNnFjdnNWQQ?oc=5",
-   "summary": "Ethereum Foundation urges Tornado Cash users to withdraw funds, says conventional computers can break it 디지털투데이",
-   "published": 1796603122,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796605856,
-   "id": "ec36f055f62e902b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -3303,29 +3226,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ed1f597101918bbf": {
-   "title": "Bitcoin Rebounds 8% After Slump Below $42,000 — NSA Quantum-Security Warning Triggers a Crisis of 'Technical Trust' - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzVUtlci1WYk93WlIzbmlwMFpZYVNxOE5YOV80ZXRCMGlndWxFWDl0UVJYLXpLTmtVSzRqeWJ2c0luUDI1VDBncDBvVWZoLVJSS3dKa2dPNlNqUDQxRnBQbTU4aW9hUGZhZHI5UU9xQTEtTU1YMUE?oc=5",
-   "summary": "Bitcoin Rebounds 8% After Slump Below $42,000 — NSA Quantum-Security Warning Triggers a Crisis of 'Technical Trust' BigGo Finance",
-   "published": 1796603100,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "ed1f597101918bbf",
-   "score": -0.635,
-   "words": [
-    "rebounds",
-    "slump",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "08c8a41739996e42": {
    "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares Rise, Nvidia Stock Slips - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY29rcjZURjdFMU5lNUFxX2pTcmdDZ21OOGhOdTk4VlFBeVpwOUJmc2VKVFItcTRfMU5HMVRKV1lYNVRSSTQ2T0RPQWQ2SmZKN3dtdlloQmppZnJSTk1wVnphN0FzQklsb1E4R2NpaEhLTEpGZ3JCRVNBSldmWjMwYzQ2Z2MwMGFFNTZhN2Y4RlFwamZm?oc=5",
@@ -3770,23 +3670,6 @@
    "kind": "krypto",
    "first_seen": 1796620644,
    "id": "eda5ec68d8fde8ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17b9ac26c7f6a256": {
-   "title": "CIA Director Ratcliffe says Jensen Huang should have disclosed Megaspeed relationship - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zc2kycnJnRnFoYl95X1Y0dVIyekJ1ZVFWXzdIdnhTZWhzUEwtUXNfOFhNU2NGWmNNckVQaDg5S0wzaS1OUVduU1ByY1NHYWx5X2RCOHNyNklFVWZPS1g4dmNCeHVodU1DalRxSWY0aXRwbk1qVGhaRA?oc=5",
-   "summary": "CIA Director Ratcliffe says Jensen Huang should have disclosed Megaspeed relationship Crypto Briefing",
-   "published": 1796603024,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796620644,
-   "id": "17b9ac26c7f6a256",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -41800,7 +41683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ecec605d9bd8a6ab": {
    "title": "Bron Wallet Review 2026: MPC Security, Cross-Chain Swaps and Tokenised US Stocks - DailyCoin",
@@ -43951,7 +43834,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1ee4c4205e9e05b0": {
    "title": "XRP Price Falls as Whale Inflows to Binance Drop 97% Year Over Year - Coinpedia",
@@ -44173,7 +44056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3dc487f3b261c5bb": {
    "title": "Senate Clears Path for Four SEC and CFTC Nominees as Crypto Rules Await New Votes - Disruption Banking",
@@ -46279,7 +46162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c822a5fdb22991a0": {
    "title": "XRP Below $1: Can Quantum Security Provide the Narrative for a Rally? - Benzinga",
@@ -51120,7 +51003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "d3b7c82130e6b60f": {
    "title": "A Meme Coin Price (MEME/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52912,7 +52795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e4644adf99238acf": {
    "title": "Ripple, Ondo, Mastercard and JPMorgan Settle Tokenized Treasury Payment Across Borders in Under Five Seconds - BigGo Finance",
@@ -54227,7 +54110,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1271cf01a2d23c1e": {
    "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
@@ -54706,7 +54589,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "f45c12c339a34205": {
    "title": "Net Loss of $420,100: GMX Discloses Abnormal Arbitrage Event on Solana - WEEX",
@@ -56539,7 +56422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e2066bb4d1a53ecb": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -57404,7 +57287,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "f603cf86113e8cd2": {
    "title": "Did Whales Really Buy 250,000 Bitcoin in Two Days? - 24/7 Wall St.",
@@ -58837,7 +58720,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "eb3b769f495f3f92": {
    "title": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000 - Yahoo Finance",
@@ -59715,7 +59598,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "31f84ed825903f4f": {
    "title": "Can XRP Become Freezable? Schwartz Weighs In - Cryptonews.net",
@@ -62445,7 +62328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "44a4de185b684511": {
    "title": "CZ Calls for Clear Global Post-Quantum Standards - Cointribune",
@@ -62820,6 +62703,177 @@
    "kind": "makro",
    "first_seen": 1796775655,
    "id": "7ec239c66cd3c499",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0dbe5ce0f9bcc9d9": {
+   "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
+   "link": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports",
+   "summary": "The Washington Post cited one current and two former US officials who said the sharing was meant to help American AI companies stay ahead of China.",
+   "published": 1796775788,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796776149,
+   "id": "0dbe5ce0f9bcc9d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27e4a5832674427a": {
+   "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnlzT29PNFVqaVEyZmZpczVUbUM2OFFPdDJ1WUJUeUxNelJWSWZtdDVzZHY3TTNuM2VJUGFSdGFSXzExZE1taU9TWE4yRENnN3BpMG5CTTRqRXVfbHdCS0gxc0R5STZxaHBWbGg0amwwLUhLNmZHUkZycVJrUXZDMHotQ0Z0VlBkRFBIbGVLS0J1VjRWYmZTc1JGcXY1dlQxRnpUNkNBdTRaSFd5d2ctSGxyMENSQnY1cWRwZ1dsOA?oc=5",
+   "summary": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack WSJ",
+   "published": 1796769094,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796776149,
+   "id": "27e4a5832674427a",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d36fbd089c289109": {
+   "title": "Peter Schiff Says Bitcoin Is Still Overpriced at $47K - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTDBnZUtBMGM2Z2IzeG9Rb0NXMl9neWE1Vm8tSnREYXMxUDhpUHAyQUpmZFZvTnBKcFpoeU1aVzhiemdJX2lyMTRGZVpwT3RqbDdvY0J2bVY?oc=5",
+   "summary": "Peter Schiff Says Bitcoin Is Still Overpriced at $47K Cryptonews.net",
+   "published": 1796775889,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796776149,
+   "id": "d36fbd089c289109",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1206df7e86ed4da8": {
+   "title": "ETH Price Forecast: EF declares 'war mode' until Ethereum is post-quantum AI secure - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0dZZHI2QjB1MU4tdnZ5ZU8yY2d0WUhyd3JYdHhiMEJFMjRQZlUwRjF1ZEhXQlBuaktpVTAtdkY5bU51QnRESEpBbG9ReEtrWVZkSnRUOThRLWFBZkRjNHUxZ3p3R1NQemFiMVJnWmtIYlFweGRvMmhJSE1VcmN2X1RIQVBJbE1MWHBRemVGUDFPd2Q2VElSVlUzcGpKUG96OElBQ3U4ckZMT2luSTNDREx4akVlVU9TNFNYN0hlZW9adm53cG4tZ1Nzb2cxS05KZndURERfaw?oc=5",
+   "summary": "ETH Price Forecast: EF declares 'war mode' until Ethereum is post-quantum AI secure FXStreet",
+   "published": 1796775807,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796776149,
+   "id": "1206df7e86ed4da8",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f0eb899699a0334": {
+   "title": "ETH price range on Dec 8, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ243U3ZqMElhckxPamZwYXZMR3FSV3BOLUVHSWRjT0d4QUxjUVRZT19yRm4zcm4yS180RW5NZjlLX1BMeE01NHF1elhpSVV4azZjS1pyQlFncFRLU3N4aDlqNzR2V3E1STQtSFhSc2RFV2xQRnhpd09YdFNwR0t3TVAwUEs4WHd1TXY5STI0ZlVCbWE2SDIzX2N4RmZYZ1VwbzJoNDd6LWdoajdXQUNucWY5R1Y?oc=5",
+   "summary": "ETH price range on Dec 8, 2026 at 4pm EST Crypto Prediction Market Robinhood",
+   "published": 1796760135,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796776149,
+   "id": "8f0eb899699a0334",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "15627fe90380ab1f": {
+   "title": "What Would Stellar Be Worth at Dogecoin’s Market Cap? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEozTlJ2SmdxRmFXcnZSYWwzNUpPbThWSmRIb0E1NU5GOWdoa2JsTmdRMVh4dWR6QTNKbTloZ3lvZ1dRRFEtT01WZWUzcWp4SkltU0lQTzZha2xtckRiUVBSOFkyZXhfZE04NGZ2LVNreHNiTFdLV2RVdTZ3T25oTXQ1N0ZxdUVmOXJCRnFDbUptR2lTQXdsVVBJWWt5Q21tVzNiNmpsNGwydHVEN3k4?oc=5",
+   "summary": "What Would Stellar Be Worth at Dogecoin’s Market Cap? 24/7 Wall St.",
+   "published": 1796775540,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796776149,
+   "id": "15627fe90380ab1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "891b61d9ce5c30f2": {
+   "title": "These 4 Altcoins Will Be Delisted From Binance: One Is Down 23% - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEtNa3U0T01KeWFSUVBXV2JFbzBzcGhyUnl1TGljVzdvWThpTWphNDdpaFhKT3VzcmEydUFXY2xoOWVYUWpDQkU2aFYyeFRkX1NCeVFHajBQTy1UQ08tN1NqWGxzZFpQVVRjUlQtSEg2SVNaV05sTmNTM0JEN0lKZnZBLXJva3hCUjhBdFZNbkdmM2c2SDlBZmRrYVVYNnRNaFE?oc=5",
+   "summary": "These 4 Altcoins Will Be Delisted From Binance: One Is Down 23% Koin Bülteni",
+   "published": 1796699239,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796776149,
+   "id": "891b61d9ce5c30f2",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0626dc30516bce7c": {
+   "title": "Former Trump Treasury officials clash over expected Fed rate hike - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HYUFDQ01HTkRDancyNWlBdFFkWk9HMFBaTzZydmdXanRKNWkyY0tjQ1AzYVVFSkdlSnFCVnpidWEtLWxOTXJlSVBUN0xKMGVMME12TmtGYmtDT0E?oc=5",
+   "summary": "Former Trump Treasury officials clash over expected Fed rate hike Fox Business",
+   "published": 1796775727,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796776149,
+   "id": "0626dc30516bce7c",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a07542344122fabb": {
+   "title": "CME : Euro FX futures hold near 1.0870 ahead of Fed rate decision. - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeUhkUHNkZzI3eXV6dmxhcWg3Z0hUVTFkb1I0TDU1d3FVclhKWnRjRkl4Xy1vbkd1ZVVwWDczSmNXTUc4ZzZpc1VpR0sxTTVWNW40cXlhWWpjdDZ4bEdIdEY3LUZRSmVHc3ZJN2M0aVJLUlNDR19XMUJvM2xuR0Vlb29MYU11OVliU21penBsQWswTk56RHdQdEI0cjBUbXlPWWVGZ25oSUgzYjlBY1BNUzRfRU1BRTg?oc=5",
+   "summary": "CME : Euro FX futures hold near 1.0870 ahead of Fed rate decision. www.marketscreener.com",
+   "published": 1796767446,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796776149,
+   "id": "a07542344122fabb",
    "score": 0.0,
    "words": [],
    "coins": [],
