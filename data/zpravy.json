@@ -1,22 +1,5 @@
 {
  "articles": {
-  "0b0264581e62ac8d": {
-   "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-   "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
-   "published": 1796681131,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796682060,
-   "id": "0b0264581e62ac8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "168d827fe5bf7208": {
    "title": "Why is bitcoin plunging? Experts explain - ABC News - Breaking News, Latest News and Videos",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTU5Ym1sSXNmNm5xM1Z4VnZqRXhKcm9Ga3I1WC1OQ2hDM3pSSG1ZRDJSbnNGZmpZaVdkVURWaWhSUUVLU1JjRG44RGNMYXcxelNjcDVUcDJEUGRmbkgzcnc5RWtFWi0tR0U5SlJsWUV5MkxoczhkenFfYzNnLVhWX1RDUWFUYVHSAYwBQVVfeXFMUEdxMVlwT2RnR21uUDJhUmJXUkd0MU5UTGNTcFV2N3F0MzlMblhWV2F1TFBzbmFqS2l5UmVvWExQdXZYNEF4Z3hzaEtBdUo2OUd3MjRlR1BYVE05d0FQMm11dzNFdG5zdmU2Z3F4V01fbDRQaTVRcTJPQ1FoZy05SGpzWnY1NUJ1dGs3NnI?oc=5",
@@ -57,60 +40,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "0aa7d49778b222b6": {
-   "title": "Stellar Is Expanding Its DeFi Liquidity. Does That Create Demand for XLM? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOGUxX0Nqb2ViN0ljVUM1cEdraUtCMko4YWQ3X09jWDQtdHBwdGk0cDhxZDBDWmx1N3VuTXAweEc1c3lINVNRUnNjOGc3V3hEQ2tTd0xqdmEtcnFYTVh0Qlhjc1N6WXVkSEJraEdKZ2FCd2VvajJVSGU4MlI3ZFlMSUZ0QW1BcGtYdkdzd3lXQWNuSDVMdC1va1pyRk1nY2o1dE42YmNZTXM0OWkyTnQycl9lcjlCN1VmMVpWcWtJUk1FM1hBUUlBQ1NB?oc=5",
-   "summary": "Stellar Is Expanding Its DeFi Liquidity. Does That Create Demand for XLM? 24/7 Wall St.",
-   "published": 1796681460,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796682060,
-   "id": "0aa7d49778b222b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "04bd9acdabdca196": {
-   "title": "U.S. Fed interest rate decision looms, global markets brace - Ticker News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5",
-   "summary": "U.S. Fed interest rate decision looms, global markets brace Ticker News",
-   "published": 1796681297,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796682060,
-   "id": "04bd9acdabdca196",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3cb5e75c4eaa783": {
-   "title": "US Credit Card Debt Surges by $9 Billion as Fed Rate Hike Looms - FF News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTlnYXFGS2xjQ1I0eXl2Mm9CVlVkdEp4cTZRQVF0aEFDcTJCZWpYTGd2bzNMZDBQX0xhWXNUUUdKem5hQUlzc0Z5M3hXellyb1JwWmpXdW92ZkoyclNMdHh6dk1VM1FPUEpObTV3N1o5eDNBeHh2QnJsalJWaDdFcVh2eENLLUVZazFseDhRa21Bbl84eVJMUmxmcndCTWZDQzdvdHJacmEyLThKVlRnZkYxZw?oc=5",
-   "summary": "US Credit Card Debt Surges by $9 Billion as Fed Rate Hike Looms FF News",
-   "published": 1796681383,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796682060,
-   "id": "b3cb5e75c4eaa783",
-   "score": -0.0,
-   "words": [
-    "rate hike",
-    "surges"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "619ed3ca759800be": {
    "title": "Bitcoin treasury firms split on strategy amid market downturn",
    "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -123,27 +52,6 @@
    "score": 0.197,
    "words": [
     "accumulation"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "86a9056ac60f2cf5": {
-   "title": "Bitcoin Security Consortium backs post-quantum upgrade plan",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-security-consortium-backs-postquantum-upgrade-plan-93CH-5072007",
-   "summary": "",
-   "published": 1796681439,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796682675,
-   "id": "86a9056ac60f2cf5",
-   "score": 0.38,
-   "words": [
-    "upgrade"
    ],
    "coins": [
     "BTC"
@@ -193,25 +101,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "4a1588bfc7796c09": {
-   "title": "Ripple President Long Says Firm Eyes $900M Revenue Run Rate as Banks Embrace Blockchain - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nSlU5WUlROGNFaXUzeWNJTzNLM1l2NWp4Z1hmMTM1VEVKVEc0RHI2OThMdnRTcVd3bE1TWTV3T0ljUnR4d0gyQ1VHNWJFRGswbkVzYk9sdlQ1a0RwMjB0bXVfX2FDTWFqbGhPbUYwbUlMTS1CdEE?oc=5",
-   "summary": "Ripple President Long Says Firm Eyes $900M Revenue Run Rate as Banks Embrace Blockchain BigGo Finance",
-   "published": 1796681100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796682675,
-   "id": "4a1588bfc7796c09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "05c6dadd2a682a4c": {
    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
@@ -349,46 +238,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "32f0b6486f0232c6": {
-   "title": "Bloomberg Strategist Sees Another $10 Billion Drain From DOGE and SHIB Before Bitcoin Bottoms - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YZGszVXhwaVZDOEFXRW00YXBvTmFaNmhNcWM4MWpvVnVoamFEdGhLbXdyZVVuMzBDTHVweno3WDZMTXdVMXRPUWdxRkxHVEVJMmJZa2wzWEVuVURpZmkzaGVMbEZHU3FzZHJhRFhXQ05rOVJfU1E?oc=5",
-   "summary": "Bloomberg Strategist Sees Another $10 Billion Drain From DOGE and SHIB Before Bitcoin Bottoms BigGo Finance",
-   "published": 1796681100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796683856,
-   "id": "32f0b6486f0232c6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1dc5a0037c75258": {
-   "title": "Wall Street stocks fall as Nvidia, Tesla plunge - The Business Journal",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkVXSjZ4UWQ3b3lrR2JybkVkcHNGN00tVGk3R0dEaVJxZnFseDFfdmt3dVdLMzIxcW10VTg4cXBxWjFIYnVudzdFelh4Nk5jNVZnRmZWbk8wWHptSUNsSDJCN1RSQXJmWllXMzdoZ2oxdnk3bnpqcGFFbVdZM3hTag?oc=5",
-   "summary": "Wall Street stocks fall as Nvidia, Tesla plunge The Business Journal",
-   "published": 1796681250,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796683856,
-   "id": "a1dc5a0037c75258",
-   "score": -0.947,
-   "words": [
-    "fall",
-    "plunge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ef93ada5850a49a0": {
    "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance",
@@ -931,23 +780,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1c28fa92f4880cd4": {
-   "title": "Financial Services Forum Backs Maxine Waters’ Bid to Reclaim House Committee Chair - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYm1ocnhlOVE0T3ExTlVlazhKbTlfT3FEd2RQVkxEV1VPa0M1QlJPX2VfeTRzSlFNOWJNdy03SEFjOVpjMEM1UHQxN0hsZEEzUWxkT1RkRVNUYVZiOG5sUFpWVXhPekJ6TlJ3X3hvTVl1TjgzWVROYkNNU2dsWmVSNjR2eHZ3S0xIZ0d4MWd2QllmRmpzUWlyZmR0UFdEb21mcHAxZERnODQ0ZzYwSDl1U3hoZG9YRl9tT0FhVXhMWXYxV01KN1pkeXp4b3VhWFVuOGkxMmdIOEtlb25S?oc=5",
-   "summary": "Financial Services Forum Backs Maxine Waters’ Bid to Reclaim House Committee Chair TradingView",
-   "published": 1796681402,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796686697,
-   "id": "1c28fa92f4880cd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "a019342d8c76e70d": {
    "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlhjYnhOZmVsd0hKRTNVeWY3dHdfN0xSZnRCWnYyd3lPNmdFSFhqdFdVZlpXb0pzYk5GcmlSMkU0a1prVHYxR3hjT3BzSm5xZUpSTGkwZEhsY1JOOXFpdUJOSTFMaXluUU1ZdnJKY2hXcVlzemlWQ2FfNFVJMU9lVHZjd2pfQmtLU1Z5WFRrR2JlTERDWFRJ?oc=5",
@@ -1282,27 +1114,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7b302aa1ab8face1": {
-   "title": "Bitcoin Price Taps $48K After 9 Red Weeks Tie the 2022 Record - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjNlamd5NElQRHBMdTRZeFZiWE5FZW1vOGVlSmMwSzZHMnJHekJ0ZVVVcFpYWEdIa2JxOFkwX05PZ0tFdUNGYk9rQ0U2NHVJX21iWGtwWGs3MDFOdkQ0Sl9VMFY5Sm5vdEtlLWtJNFNEY2d0Rkdkd3J1T0dqNGhjWjVkRi0zSWdmNVNWczdndGF1Q2NsNDRGdVlWaDhOekExSE53?oc=5",
-   "summary": "Bitcoin Price Taps $48K After 9 Red Weeks Tie the 2022 Record Bitcoin News",
-   "published": 1796681224,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "7b302aa1ab8face1",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -20366,23 +20177,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a55a1a5f76727d8c": {
-   "title": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ad0ZLbS1YZkx6SUh4N2NBWVJPTms4em5JYXY1N3llakdNS0tDOTlKUUhyODlRcGRma2Y1dXp4Um1icXBHN1VvUUVJS2l1NjEzbzJHT21GVVpIUHdGMVJYSlVjVWtmZGlz?oc=5",
-   "summary": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796680980,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796751655,
-   "id": "a55a1a5f76727d8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiWkF0RnYtZTUyd3BIVU9LRExrdWM3QWNZUFBkYnJhM2YwVkYwZUNPRUlJWTFTMl9lZndLamxGNGlpR2FLQnNXSHhQUVY3V2ZQUlFQcHpYVWIxaXQxN244?oc=5",
@@ -30240,16 +30034,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b0e29ea8e3eeb037": {
-   "title": "Bitcoin jumps above $47k as encryption fears cools",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rises-to-465k-after-encryption-fears-spark-crypto-crash-5069812",
-   "summary": "",
-   "published": 1796680981,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796776857,
-   "id": "b0e29ea8e3eeb037"
-  },
   "ea5b39241efde7cd": {
    "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2pRTnh6bXBFVG9pWlFxVFBOZ0JrUWNzRjVVTUYxUXU3QkF1ckM0MlpOTUxnSThnMGs0NXlnUUNXRWotanpjWTAybWJRdmxDVnlpc0pQOFh0TXU1Mjg5dXU1aDEtaTlfamx0dV92dE1EcVI3TjVmSjZXSVRTZGZPMkpQUTBhbGE2YXBFOVRnV1R3RWtkdWVjdV81VEZfdEtuaV9xVFJFaDBDdlh0a3hn?oc=5",
@@ -33783,7 +33567,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e7503b051f3520fa": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - KSNT 27 News",
@@ -36444,7 +36228,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dc83c9a14df3332e": {
    "title": "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike - WSJ",
@@ -49895,7 +49679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e775513b17de4957": {
    "title": "JINGDONG Technology Builds Enterprise Applications on Avalanche for Supply Chain Data Sharing - Wisevoter",
@@ -54448,7 +54232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dd4dd67addbd2646": {
    "title": "XRP vs. Quant: Who Will Power the Next Generation of US Banking Payments? - CryptoRank",
@@ -56265,7 +56049,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6d91d339cc4ac6d8": {
    "title": "Fed raises interest rates by quarter percentage point, projects at least two more hikes next year - Yahoo Finance",
@@ -57652,7 +57436,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "18fada8993e19e90": {
    "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
@@ -58052,7 +57836,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "cfb3e46c99738600": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - KTVO",
@@ -58071,7 +57855,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "2bd79ce90c77b7e3": {
    "title": "ChatGPT Can Cut Off Chats That Raise Violence Concerns",
@@ -58658,7 +58442,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "dcb9f358a452bf87": {
    "title": "Fed Raises Rates to 4%-4.25%: What It Means for Mortgages - The Mortgage Reports",
@@ -59017,7 +58801,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "03aaa87ebddebc70": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Daily Local",
@@ -59535,7 +59319,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "33ad8edbb5ec7b7f": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Reading Eagle",
@@ -60748,6 +60532,377 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "4ac7d656498524ef": {
+   "title": "Asterium Prepares to List Tokens Backed by Uzbek Equities on Its Proprietary Mirasmanda Blockchain",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/asterium-list-tokens-backed-uzbek-equities-mirasmanda-blockchain",
+   "summary": "The upcoming listing of four investment tokens will expand the range of assets on Asterium’s proprietary blockchain, which also provides the infrastructure for a stablecoin pilot under Uzbekistan’s special legal regime.",
+   "published": 1796854181,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796854270,
+   "id": "4ac7d656498524ef",
+   "score": 0.197,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bce77fcd4b90c4c4": {
+   "title": "Nvidia Files Delayed 10-Q, Discloses Government Probes",
+   "link": "https://thedefiant.io/frontier/technology/nvidia-files-delayed-10-q-discloses-government-probes",
+   "summary": "The chipmaker said the control weaknesses it identified caused no errors in its financial statements, but warned that its review of Taiwan shipments could lead to material penalties.",
+   "published": 1796853892,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796854270,
+   "id": "bce77fcd4b90c4c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18aeecef80484d63": {
+   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
+   "published": 1796854200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796854270,
+   "id": "18aeecef80484d63",
+   "score": 0.149,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec43dc5011dfc756": {
+   "title": "Google's new quantum research looks very bad for bitcoin. Here's why. - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVll3amlfNC1MOUlOSFFuT1VQbVdoX056Uk05OG5pYzJDVjJQZUJPTloxUGJITFBUaUtwdWszZ00yaFMtNGMtTUZCdU01MnB3TExLX2lVNEs3R2pMZ211M09HdkVYNVZtR0lxYWNzY2pYVHNWbDBKanpOb2Fhd19pWEtkdW1iamw0NV9jQ2FkYi02bVVLWUZSbUx2VTJzMGNwSllRLVhUYjdid2V2M3p1QVF5X1ByQQ?oc=5",
+   "summary": "Google's new quantum research looks very bad for bitcoin. Here's why. Yahoo! Finance Canada",
+   "published": 1796853279,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796854270,
+   "id": "ec43dc5011dfc756",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "039a5b20f8253b3a": {
+   "title": "Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3JTV2tFaGVGT1Q4NkF4cGJaQlB4NHhob00yNEl1aWNJMlZJT1FxSEk2T2RvbmlSeTN5M0VFQ3BXNzJMQXNxSDY3OXROZDZMcGpQNkYzX2lJS3BJMnBvRlkzMHhncTNZZ0Q5ZUNhSjNHdzlScWpGSlMtTVJQUm1MR0lteTRGQV9Gc3ZGY2k4U1FLVE5xYXk5dnNzbC1YdXh3bGJZM0ktTWNWZ1F5Z1Nudml4VDhNeHRTNFNlR1J1N00?oc=5",
+   "summary": "Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears Forbes",
+   "published": 1796853375,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796854270,
+   "id": "039a5b20f8253b3a",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d1ca66027c3c8b4": {
+   "title": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3NaQlY3em9zLWN4NEx2eUVXLVVMVXhUM3lXVHYyWVpPbnVqNXhnX1FJaUJ0TFEzWWNjb21Bbi00ek15MDlVUlNuZTBGVHZfMFlnOTdhX29mOUozUnB1d25aNXN1NjU3TUJXdzNUOU55OGQ3MGJzV1pmS1p0a0N4MWRjc0FFbS0xVGFZZ2doWmQ2LXh5UFEzMmJTRVc?oc=5",
+   "summary": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months Yahoo Finance",
+   "published": 1796841423,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796854270,
+   "id": "3d1ca66027c3c8b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3df2806a8a067e02": {
+   "title": "XRP Ledger (XRP) Holds 60% of Ondo's $308 Million OUSG Treasury Fund - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xVmM3Q2pHcGJndFZaR3E3UnpVN0NQS28yMFZTWnd4aTZJdU5MYmhZelVPdlF3UzZEVEpIcVBTVjF2WlBOZWZpOVBwVWxQNE03eHE0M05FSGZkZw?oc=5",
+   "summary": "XRP Ledger (XRP) Holds 60% of Ondo's $308 Million OUSG Treasury Fund Cryptonews.net",
+   "published": 1796853739,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796854270,
+   "id": "3df2806a8a067e02",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31bf27138285070e": {
+   "title": "Cardano Foundation defends $5M events plan as DRep support stalls below 10% - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaERKNUxCcnA2cWNlblFNNnNfN3REQ3lISUQ4LTVrWTFGX2E2U3pEUGZ5RW9UVFh0RkRxZmtXY0t3MlZLWW1velhnSFV0bnFnX0RCbnA4bVVvTXlQMk9pV2ZUWTczTXQ0MmtJbDZxVlY5d1luNXdzQU5uRWtwUXE4SEhCSzJ0UjBE?oc=5",
+   "summary": "Cardano Foundation defends $5M events plan as DRep support stalls below 10% CryptoRank",
+   "published": 1796846639,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796854270,
+   "id": "31bf27138285070e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "eaf38b4825305bf8": {
+   "title": "Circle’s USDC and EURC Break Into UK Tokenized Securities Markets With Regulatory Nod - CryptoNinjas",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTVDX3E1T0FnZlZwMzFDdXRtZ20tY3dYRENXajdfR3Jld0NrYXNFc0Q2SGRpRUdwRjJWVHh6NWxJNGtpQzJnSS0wNlBibk1wX1EwZXV2czQzSVY0NUFJLUdJS1lBWXhPd1lLZE5uVnJfdFJFLTdiVFpsamp1dXgyNjhMY0Jlc3dNaHdIN19nUkl1ZkhibVVMRUg5RjhiOWVwdmpQanNUMEtROU5MSlAyRnV1eTBOUnhKZ29j0gHAAUFVX3lxTE1JQ1NjMlNfb0cyMm43TG8yVDZjQkJ2MmFZVWhaQzFlRFJQeW5GMS10anZDSFJZeTYtY2wwM19BMEx0XzhtQTI1WE5jT3BvcGZyUjFpRWc1UktTeFd3WURDZGx6bEhWMzMyUkMtME1RVjY2RVc1OVhnMTZoRC14T2ROaEthZGxxYUtBUHE4Snp6d21KNHZJendmZ011SzZBdUFxay10MlZJZzVBRWhoT3QzTEF1Z2Y0dTdGYzR5RE9jdg?oc=5",
+   "summary": "Circle’s USDC and EURC Break Into UK Tokenized Securities Markets With Regulatory Nod CryptoNinjas",
+   "published": 1796833515,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796854270,
+   "id": "eaf38b4825305bf8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e02154b23850a5b0": {
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1 - TechCrunch",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnFyelQtVVFpMk5NaVZJWXBqc0lDWFBJYm9mZ1pEeFN0a1RkeTc0N1NjWko5OFVCT3FDOHVVeVdRLUVTdDhSTjlBOEg1czROR2huRF9iZkJDOTQ0elhoY3FMZkhZU2NhM3Z4U0M3cC11b0Y1Z1hXWWhjWGhUTV96QmlmSDhtUQ?oc=5",
+   "summary": "Nvidia has reduced CEO Jensen Huang’s salary to $1 TechCrunch",
+   "published": 1796852936,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854270,
+   "id": "e02154b23850a5b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9d6dd4deb13769d3": {
+   "title": "Nvidia has finally published its quarterly report that was delayed - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5",
+   "summary": "Nvidia has finally published its quarterly report that was delayed Business Insider",
+   "published": 1796853360,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854270,
+   "id": "9d6dd4deb13769d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2702bae8c4431e9": {
+   "title": "Nvidia files delayed 10-Q; CEO Jensen Huang’s base salary reduced to $1 - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBYei1qUzgxNV8yck9PTWxEUHdfZnpGWWQ4TF9ZLXJfV3RHeEp6X3hYWGlxSk5jQ3M1cmZ3Vk9DU2xZbUF0R1BnR0xZT09GbWlRbm92YjBMMnRSY3F2UmFNT0tPU2xyREZmY1pfOEtJb0x1UmhXaGhpMUN3eXlMMHZwVlQ3S3BqU3VFQXZkVXRCQURVblEtUTVsRHp5bjVRc29udnNNTm44Qlp4WVRTczJ2NWpHUk92RWFqVU9JbjJVUQ?oc=5",
+   "summary": "Nvidia files delayed 10-Q; CEO Jensen Huang’s base salary reduced to $1 Investing.com",
+   "published": 1796853375,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854270,
+   "id": "d2702bae8c4431e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "afb58ffad7fbc57f": {
+   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDhIZ2pPM0FBMWhtTml4aTVLQTg4M1JZOTBTRDlRV3VWRndlR0lyS0RkeF90OFBYdWVQdzlVMWdkcDlIWV9ma0NYWDd5Q081VEkwUmpCWHp0QjAxc3lIcXltenEzOGUzSEdKQWJEcHlzbTkzNkNFNEpxSG12aE92QWxlM0RESGVSYURpN0VSbU9ZMlh4Zzh6WXgtLTRwdjVhZUNGX3pkZDN6RHNRN3VoR1lJMzcwUkJjOTNTc0lYdkRlZ1NmQjJodjZGODZzdk1wTzcweVRjWWJqc0h4VHRNX091MFFJeU5UM3Z0dXQ2V01QMXlJcm50ZTRxWm1Hdw?oc=5",
+   "summary": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1 Yahoo Finance",
+   "published": 1796853905,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854270,
+   "id": "afb58ffad7fbc57f",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3fd988efdefe4b48": {
+   "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike - AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
+   "summary": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike AFP.com",
+   "published": 1796853375,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854270,
+   "id": "3fd988efdefe4b48",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e6e4c682ae3b5bb0": {
+   "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
+   "summary": "Here's how the Federal Reserve's latest rate hike could affect you PBS",
+   "published": 1796853213,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854270,
+   "id": "e6e4c682ae3b5bb0",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ee3ab63de9c808c5": {
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzJoeGkwRGhfU3BfTkd5TF9HOEVJemgzcldmRVRQTHZ3TzNYdzM0QW45SzRydTFvbEtUcXZsZTFOVm1LUDZMLVVESloxdWRDR3h3ZU1PMGdpZlF0S0NNd1ZudTZNMmNXRzNYQ2lobjVjc0hMWGoybHU4c0pLdm1xNnIyTzg0bVlhWXlkMTJoRm1VZ9IBlwFBVV95cUxPMGE3c2RqNVBRTzBTMmRQM29HUTZPYkFwY0U3Y2FjdGxFTU05RTZlOVJ2czhrMWpoXzZWeFFTNEVBVkg4WW9oTW0ta3lGRnJ4enQzSUtMdXJEWkNkV0RYdUZKU1g5Y1FxVGVpU0gxQ2VCZDFwVE1ESTAtMDh5NlpKOXlSNlgyeE9rSHZPMGR5VVZiWkg1Qmhz?oc=5",
+   "summary": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference CNBC",
+   "published": 1796852562,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854270,
+   "id": "ee3ab63de9c808c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c6076097492817f": {
+   "title": "How the Fed’s interest rate hike affects you - Vox",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUN6VjFqMDNxd0xoQUliR0ZYOUhGRGhaU2N3ZXpfM2s2ekIyYWhGM3MxUHk1a3FZZktrOGJrOXl5bTlvaGtLcWNrRFVjVmtfUzJ1dm5NSTlnaXpfSmFvZnpQYkpaVkVjTDJZT2xkVmpETlFzNDVsRHptTlo5R1BIVTlqcmdRd21i?oc=5",
+   "summary": "How the Fed’s interest rate hike affects you Vox",
+   "published": 1796853600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854270,
+   "id": "3c6076097492817f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "98262eecdcd34799": {
+   "title": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5",
+   "summary": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike Forbes",
+   "published": 1796852821,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854270,
+   "id": "98262eecdcd34799",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d664e6503a7b6305": {
+   "title": "What consumers can expect from the Fed rate hike - The Boston Globe",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaG5RNU9mUmNDMnNzeGRlbmZWdDVaM3pHYU9wTHo0WUlwcHJHTE9NQVZJUk1TNEFveXAyMmtqcDg4N3dpa0pROWh5Szl3aWUwOXIybWZhclg2SWduVVZ5YTVJRnUwSml1S0l3dmI3eHNPX2dsN2hXMjRGZTF5Rko4TnhHeWNQUmd1?oc=5",
+   "summary": "What consumers can expect from the Fed rate hike The Boston Globe",
+   "published": 1796853605,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854270,
+   "id": "d664e6503a7b6305",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f011b6026a96bf50": {
+   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Audacy",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEZuekI1b3AtdzBfck9kdXliSjFHV1AtQzZxUm45NWQ0YzFFcXFQUlpSRjJzSmR1Y2lXU3dUWkF1azhFdEhuSU1NbVR2STVuVFRfR2NMc1FPRWp0dUQwTGNqMTJOXzdkLWhURW0ta0J4dTFnTjBWbDI1TVJ5VFNDWWpEVHNCY0VIOU4xTkdjNlFHTTFKcmJHemlLMzNyWVhFUEVWRmVVTGlHTEVwY0VBemNjUnM2NkRhS1d5S3k4bw?oc=5",
+   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Audacy",
+   "published": 1796843880,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854270,
+   "id": "f011b6026a96bf50",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 8
   }
  }
 }
