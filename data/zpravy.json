@@ -1,79 +1,5 @@
 {
  "articles": {
-  "01cdf1319d06a4b7": {
-   "title": "Nvidia, OpenAI and Microsoft Form AI Agent Standards Group",
-   "link": "https://thedefiant.io/frontier/ai/nvidia-openai-and-microsoft-form-ai-agent-standards-group",
-   "summary": "Notion is also part of the effort, which aims to let agents from different providers reuse the same instructions, plugins and documents.",
-   "published": 1796669276,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796669457,
-   "id": "01cdf1319d06a4b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e822e3b4bbc7d4b2": {
-   "title": "Veltri Introduces Global Crypto Cards With Monthly Yield, Cashback and $1M Spending Limits",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/veltri-crypto-cards-monthly-yield-cashback-1m-spending-limits",
-   "summary": "Veltri combines crypto-enabled payment cards, monthly yield on eligible balances, cashback rewards and spending limits of up to $1 million in one global financial platform.",
-   "published": 1796669177,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796669457,
-   "id": "e822e3b4bbc7d4b2",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c208f9ba739216df": {
-   "title": "XRP could bridge national digital currencies, b... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakUzRkQ0WmY5U1ZZZ2xtelBQaWp6SkhoM1pNOXozc1pzcTlxeEIzems5S3hlZVZNYnZrM1ljMGtCa3pJWjRfUUVtaERJXzRqb2hJazk2elRXZ0N3Tl9FZmhTWnFnQk9LdzBUNWFJSWhuMU1teVRXMVZlM0pVV3VPTDM1dXhNdUVaQVUtUjI0eFhfNFhRN3Fpck1JM2tVSmk4T2labHZCV1c?oc=5",
-   "summary": "XRP could bridge national digital currencies, b... Pluang",
-   "published": 1796669172,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796669457,
-   "id": "c208f9ba739216df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2edda1408d1d7859": {
-   "title": "Trump calls for ‘giant’ rate cut before Fed decision—data has economists worried - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXlkMGFoUnZucnNwNFZXdkZEbmlzV0xoWnFldUdMUzZUbm5sRUZUQzdWdUY4b2FoQklwTU02clh6M0ZfR2ZDNXFfTGdudWpScFpIRnhINTVQdzJRcnhTQnhyV2xRZnZ3UnFMSGh0SkhSMTc0X1JtWlpQSTZUMXNVQTVJZXl5azJieWJnVjhnd0EtSnBCaWowWmJWemw1SjVURUJFSE5GMy11UFJx?oc=5",
-   "summary": "Trump calls for ‘giant’ rate cut before Fed decision—data has economists worried Newsweek",
-   "published": 1796669220,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796669457,
-   "id": "2edda1408d1d7859",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "6b6efc1c2b48e18d": {
    "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
    "link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
@@ -112,25 +38,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "090a98c4ab19f4a8": {
-   "title": "DeFi Development Corp. extends Solana buying streak to 13 weeks as DFDV shares slide - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QUkZpallMeFhmd3JMZy04WEoyY0JZUjQ5NUVnX3NoTmdHOFNISDBFc1VmbldyU2dTdnNub1RBRVlyN0d4WDZ3SF93aEU2aXA4Um5kbWEtd19QQTN0dXZ1WmJiYkxTalRRaUZhN045UEpoRXBwbFpMWlY5UQ?oc=5",
-   "summary": "DeFi Development Corp. extends Solana buying streak to 13 weeks as DFDV shares slide Crypto Briefing",
-   "published": 1796669444,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796670057,
-   "id": "090a98c4ab19f4a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "683fd51a76f81647": {
    "title": "Bond investors brace for Fed hike, but some wonder if it’s warranted - Virginia Business",
@@ -5222,25 +5129,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6729c0d95479aeca": {
-   "title": "Gold Ticks Lower As Investors Focus On Fed's Upcoming Interest Rate Decision - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOelNyOGE5N0RrakpuQ3JuNjZPeG1tUXM0VThDRENtbEZuTFFWRFNXVS1fbzhfR1duRFdoZ2tfOVgxYktfNHJ5bUk1OE90U3Z6X2xiR3pYT1pvZmF3Ykd6SnRrOTR5X0tJeVAwakJPTmdKWmFfRzdLMU5YWUxNODE1QmJULWZmb0xFaFYwNWZkWXoyYzB4N2J2SmRIRTJwQi1yVENz?oc=5",
-   "summary": "Gold Ticks Lower As Investors Focus On Fed's Upcoming Interest Rate Decision Nasdaq",
-   "published": 1796669100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796691690,
-   "id": "6729c0d95479aeca",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4734a897c45a7faa": {
    "title": "Vitalik Buterin Warns Ethereum Validator Cryptography No Longer Offers Adequate Safety Margin - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMHFQX0pqZ0pmek9vdURhMlJjb094SlBOa1A0QlotMjl3QThCcEZkRURLSnZHbk55dUU3WnZzWW1KbmdKZmFTNGFmSEMyWE5oZkNEcC1NR3A5NTVQMHpRYUVlUDhRMEM1OHRhdXlxM05qYUxMdDR0VVc0NUJLNkFQWFhsUWRfT1RDZHhEZGNGNUdjUzNBczNBOHR2aExjWkU0UU9sams2Nk1XUU9zMGZ4dXVTVnRFdkVvS0hvaTUwSXZSR25DWnZiUDlDNVlDSTV4QkhvY21UdHhHUQ?oc=5",
@@ -5958,25 +5846,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4ef44d0a5d21cf79": {
-   "title": "Bitcoin Quantum-Safe Trial Costs $1: Transaction Conducted on Mainnet - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmpjMXBoZkp0cXZ6c2ExcEEtamFPYkw0ckhYSXVrNENSUHY0c2hQLXUzTXVaWGd3eEVXY2dZMV9pXzlKMFlSOE9Dc2RyOEsxSnk1clhsYWRPMkMyR0tqazN0SnFUTnQ0aTh5cXVzU3EtSm5rbzdSSmgtMkxTX1pLQmVDYUtsaFd6a1V0TVZ6WFg1Z0RDQjJiSW9LT29tUkd4ZWlvZDJPWGd5Zw?oc=5",
-   "summary": "Bitcoin Quantum-Safe Trial Costs $1: Transaction Conducted on Mainnet Koin Bülteni",
-   "published": 1796668920,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796695862,
-   "id": "4ef44d0a5d21cf79",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -27859,7 +27728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b986d3491dba2173": {
    "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
@@ -35243,7 +35112,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36358,7 +36227,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8e63023f09ef327d": {
    "title": "Indian shares set for positive start ahead of Fed rate decision - Reuters",
@@ -37604,7 +37473,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "b96eb841b8a8ca54": {
    "title": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate - CoinMarketCap",
@@ -38888,7 +38757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -42972,7 +42841,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -43929,7 +43798,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -44461,7 +44330,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "0ca34c5728aea8ad": {
    "title": "South Korea’s Nominal GDP Surges 29.7% as Chips Boom",
@@ -48495,7 +48364,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -49992,7 +49861,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a0b696dac30c3443": {
    "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report - Yahoo Finance",
@@ -50550,7 +50419,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "384e012001cfe629": {
    "title": "Naira Plunges to N1,358 Per Dollar at Official FX Market - Business Post Nigeria",
@@ -51964,7 +51833,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "61ef36339aa2d9d6": {
    "title": "Convert 100 ARS (ARS) to AVAX (Avalanche) - Bybit",
@@ -52234,7 +52103,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2fa14b4da1d40290": {
    "title": "Five Servers Breached at Major Solana Validator Host Latitude.sh - DailyCoin",
@@ -52863,7 +52732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "a5aaae320f3bd37e": {
    "title": "Midnight will help Cardano rather than hurt it, David Gokhshtein says - Traders Union",
@@ -53526,7 +53395,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "fa09eb3768e2ec3f": {
    "title": "Crypto Is At EXTREME FEAR... And The U.S. Just Opened $11 TRILLION In 401(k)s To It | Cardano Feed - Howl.Link",
@@ -56691,7 +56560,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5045fd4861e36efd": {
    "title": "Arthur Hayes Buys $1.1 Million in Ethena and Hyperliquid Tokens in December - Wisevoter",
@@ -57324,7 +57193,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9a89cc590f42a198": {
    "title": "Stripe Expands Stablecoin-to-Bank Payouts to 51 Currencies",
@@ -58261,7 +58130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b93e775a03a2d01a": {
    "title": "AI Spending per Employee Fell in November, Ramp Says",
@@ -58570,7 +58439,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "48e7a425d27df0c5": {
    "title": "Robinhood Opens 10x Crypto Perpetual Futures to US Traders, With Liquidation 5% From Entry - BigGo Finance",
@@ -58725,6 +58594,287 @@
    "kind": "trhy",
    "first_seen": 1796841662,
    "id": "229084cfa5611afc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d748e3866f0733e3": {
+   "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+   "summary": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
+   "published": 1796841829,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "d748e3866f0733e3",
+   "score": 0.207,
+   "words": [
+    "charges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "561d2e1efe9b1b7a": {
+   "title": "Exa Raises $500 Million to Take AI Search Beyond the Web",
+   "link": "https://thedefiant.io/frontier/ai/exa-raises-500-million-to-take-ai-search-beyond-the-web",
+   "summary": "Menlo Ventures led the round at a $7 billion valuation. Exa says it has begun indexing satellite, subsea and proprietary financial data.",
+   "published": 1796842139,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "561d2e1efe9b1b7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b355162104be70f": {
+   "title": "Rivian Puts Its Own Driving Chip in Cars and Servers",
+   "link": "https://thedefiant.io/frontier/ai/rivian-puts-its-own-driving-chip-in-cars-and-servers",
+   "summary": "Matching processors let Rivian test driving software in simulation on the same chip it uses in test vehicles. A wider customer rollout is planned for 2027.",
+   "published": 1796841754,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "5b355162104be70f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f1154c6c00e3321": {
+   "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
+   "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+   "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t caught up to.",
+   "published": 1796841960,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796842262,
+   "id": "2f1154c6c00e3321",
+   "score": -0.537,
+   "words": [
+    "selloff",
+    "up",
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "056a5eb1a452e20b": {
+   "title": "GameStop Liquidates Bitcoin Play as CFOs Rethink Crypto Treasuries - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWF9MN0FaMk0tbWI0MUF0eEY4cFlEQ2dNNmhtR1VKS3NHZm11R19ndjVIWjFzOWUzZjd2Sm55YXhFeldibXhldU5nTXlMajFEbTk5V3lVZ1NIaTh3dGY3QzBUUzFoMExocFhaN0xHRDJHQjhMZFZ6RzMxNlUzNk5DVmVyQndadzRZUkE0aFJxOHZmczRzU1FGUDRIT3ZIcVo5UjhXX0MwRmxGTllNX3NF?oc=5",
+   "summary": "GameStop Liquidates Bitcoin Play as CFOs Rethink Crypto Treasuries PYMNTS.com",
+   "published": 1796842067,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "056a5eb1a452e20b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9574676bf75844b": {
+   "title": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRTZjbUctTTF5b3VFdWlPWW5VUjVfbzhrZXd4VkxIMUpwbjlFQXdLbkJ1cTJwM1oxMmJfN1M2MXN0TU1XNnF0VktzZEpmanVMbk5HbUdUcExhbm5EalR5T1RSSTV5TnJWT2tpRWFlQ2U2UGd6S1VyQ2NmR251cGZwcE92T0g3ZW5oX2JRdmVXX3A1YmhVV2o3SllrZlJUNGxJNHZyaGJtcmNDelFKdjVYX2pfLURSTEpzRGxQS0FjcEFsWGZ5QXRwdF9CQTEzUncwdnfSAdcBQVVfeXFMTnoxUW1WSng5c3ZFWmdBbjdBRTdObXpBMk9lR0hZNXRIRW96TnBSb1FqTF80TXJKaHdhdmpoVFZnSlotUlhyZVJ1dW91RmZoeDFuZHN6VVo3SDlZcGlycUQ1ejB6b3B3bFhyWVh0VnN1U0NabnM5R1hfZW1iSkc2b2I2dWJfWlFNdGYyemtrZTZXdzFQbWV3VWNVYnVRYWE3Z3V0VV9kWlF6WUZBRERJNXFEZXhjSXdzdG40TEQwMFJGcHFiZEwzaHlCNkp1RmFPMkNzR21GVXM?oc=5",
+   "summary": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! Coinpedia",
+   "published": 1796836117,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "f9574676bf75844b",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d3ae235941a3ccfa": {
+   "title": "Ethereum Foundation and Bitmine back DeFi policy research - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhV1VqODNqbnFycXk0ck5fMG5XV2F0T2lkMk93OUZyNUNjQ3J3UldNTXA2cTNXOFUwT2ppaVEtNXBlb0lSZ2hDWk1QMlhQeExleVoyWHlmdHhQbVZnaUY3TjhlUU9hdW5qNmNkcTFwN04?oc=5",
+   "summary": "Ethereum Foundation and Bitmine back DeFi policy research Crypto News",
+   "published": 1796841440,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "d3ae235941a3ccfa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2057b8e3cd24bd12": {
+   "title": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX0xtMmJfMEdXR0ZMT0Y3S0Z2aFE4alMxNWZPaHZ5dHhHVkw1R25hLVhLSk9ZUVNxVUJ6Uk93b3Y3U2x5NWFBa1FlNTJYV3BEZENQWXFXTHRPUUNzMDgzXzhoLUN4ZThVY19PVnMyLXI2VjBvZFMtTWhPV0VJVEg2YVkxSFZHYmNZYk85TDJPQy1zUGRQZ2ZLdnpMMmpRVks0Ukx4dGNKZ0pUNmFhajU1elI2S3p1Y1NhM0VLa2ozcXNYX2ZfeGxtbXFmaHY5Uk1vSGc?oc=5",
+   "summary": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! CryptoRank",
+   "published": 1796841729,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "2057b8e3cd24bd12",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a06975882631102e": {
+   "title": "Solana Forms 62-Member Coalition to Counter Quantum Threats - Gadget Review",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnNjYmJCUjVtOUxhbTFCeXB0Skd3cFJvTVJjZF8tNENlQk9iTDQtdmpwOHBRVjZhakNLb21lNTE1V1BKaUpLQjNEb2luZ0pzTDc0a19fSS14WXAyN3ozUWwxZGVtQWJOdWl4SEVaaUF2c0RWSDk3UkdCTnNRdU1FUjNEcVFtVVVyQ1JOVndqT2xnZw?oc=5",
+   "summary": "Solana Forms 62-Member Coalition to Counter Quantum Threats Gadget Review",
+   "published": 1796841240,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "a06975882631102e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0877c236cfdecd83": {
+   "title": "ZetaChain Targets Midnight ET for Solana Migration - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTzdORThnbzNodTVoTTA4bzRGWWwyZDhtRmlVQW9zOWtIOEw5TnJ4SmRjU1lCTkJlR1pLVDhwaE9vMlVVc1Q1UFlaMXZjc3JFcGhQRE5CYU1NaTB0b2NDRE40RzhBLWJ0N0RqTVY3RFhuQXp6SUU4Nklkckx0MWFIRFBqdmFuWXhkLS1VRHl5Ymw0X3c?oc=5",
+   "summary": "ZetaChain Targets Midnight ET for Solana Migration The Defiant",
+   "published": 1796841794,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "0877c236cfdecd83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b0a3e65b88136c03": {
+   "title": "Binance signs non-binding MoU with 3ERA to explore real-world asset tokenization - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GR2I4RklOYno0a2Naa2V6dXZtS1ZzVE41Q0JBajBvZVRXVzhTUU9UVl8xaDhFVzdoSER4UzZ3Y3JWWXJqMEMwb2EzUlc1XzZkWDU2bTItUFE5b1dUOHhSLWNPaDJVazJ5VWNKUVhpSUNXOHdwOU1ubkJRNC1INUk?oc=5",
+   "summary": "Binance signs non-binding MoU with 3ERA to explore real-world asset tokenization Crypto Briefing",
+   "published": 1796837076,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796842262,
+   "id": "b0a3e65b88136c03",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9889a82c406077af": {
+   "title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1hUWFNPeGlnNGxaaHhfMGEtTkV4VE9lS3kwd2N5VXBxekdzSXBaN25pUHV3ZTBtMFV1U2JsUVhZYVRDU0VPTFNfby10RXNTeXpWQm1ZNjBnczhkNUFObFMwcm5uMUFLaVRNVmJGZkxOdVpTdy1qZmNSV05ucnVSaEpaNXJHTmQ3M09JS3BjTUJRcFIyUVRvV0xGYmlIRlJKdzQ1SkNtN3g0SGw1V2NQTnluOGJwd1BLUVBUVmZQdkJaXy1rZDBqUFhnMnFvTnJF?oc=5",
+   "summary": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms The Block",
+   "published": 1796838360,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796842262,
+   "id": "9889a82c406077af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4387c5804f0d235e": {
+   "title": "SEC staff gives Fiat Chain Foundation no-action relief for 'use it or lose it' token - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUmdCczFPWFhSX3ZTVzkyQ2hlYVZnMXo1dk5lOW9aR2lMdzVINUozTm16V1Zxel9QM3VZaXJnZi1qZW9HOEJxMzNLUUVNNzEyOTRxczl0UTBseFIwY3k0a2M0dUZvUnUybFdLUzlyLXJyblc1ZnoxeFAwUXBpZ2pkMGZ1YUl1RmVpeDZRNUlBMDZ1eUZOZ29LbHQ4N0JBbElKeFpiY3RNbmJQb3djYjhlbEU0MnI4eDNiVDJVc1ltSV9jWG1mU1VIVlJiU1I3dDVIU0pPYTl5bw?oc=5",
+   "summary": "SEC staff gives Fiat Chain Foundation no-action relief for 'use it or lose it' token The Block",
+   "published": 1796841780,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796842262,
+   "id": "4387c5804f0d235e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7c8fa8a1910a0310": {
+   "title": "Bologna vs Palermo: Regulation Time BTTS - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZVU5wOVdDYmhVNFVLU2I4VzRfaTY2Sk1zM1BHelJUXzVLdFhjblNMcVhEMjhHcFZIeXVtZXVUa1lnWmJJQy16S0ZCOTdBVkNfWWlrdGk3VDR3YXJZcUNiN19MTGwyTTBFY1c3UkQ3SDNkT1pGYjhvVmNBNzlSV0E?oc=5",
+   "summary": "Bologna vs Palermo: Regulation Time BTTS Coinbase",
+   "published": 1796804079,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796842262,
+   "id": "7c8fa8a1910a0310",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "051f8fff4aff5985": {
+   "title": "NVIDIA (NVDA) Lands 6G Digital Twin Deal As Bargain Or Risk Debate Deepens - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUcycHEwdWtlTWF2cEVWLVUyMDZxbHZDS19ZV1M1MWlYQ0lDLXZoWVdnRmdReC1GMENwbWY5YUhEc1g3RlRmbU5EQXBZYkg3aUdRLXYwQTE0NERZckNnQm92Q0c0VklyS2w3Tk02UHZ2M1FaSEVsTHM1X04tZEplWDBrdnJ4TmxjVWZHcllsWWtlLUpyTEUwdA?oc=5",
+   "summary": "NVIDIA (NVDA) Lands 6G Digital Twin Deal As Bargain Or Risk Debate Deepens Yahoo Finance",
+   "published": 1796839913,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796842262,
+   "id": "051f8fff4aff5985",
    "score": 0.0,
    "words": [],
    "coins": [],
