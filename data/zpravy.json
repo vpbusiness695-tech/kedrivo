@@ -1,97 +1,5 @@
 {
  "articles": {
-  "35a717a4fb51117b": {
-   "title": "Memecoins rebound after the crash: is this the turn? - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREltT1liRzN0b0kxUlNtV205V0xZc3UtVmRzSXZKeGtjUWFjcm5FU2JKNVBoSEZ3YTFERkZDQVlKX3YzaWdQb3pJZ2o5Wk03UFduVDZsZlZUbXd2cnRyTnJINVVSa1gzWjVjbnZYTWEyb05POE1xc0ZWVU1VV1ZraExxTW93QUlSWUxOaA?oc=5",
-   "summary": "Memecoins rebound after the crash: is this the turn? CryptoTicker.io",
-   "published": 1796605977,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796606456,
-   "id": "35a717a4fb51117b",
-   "score": -0.716,
-   "words": [
-    "crash",
-    "rebound"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "0ea78f5dfd598f31": {
-   "title": "Asia shares edge down, with wary eye on Nvidia - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-   "summary": "Asia shares edge down, with wary eye on Nvidia Reuters",
-   "published": 1796606162,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796606456,
-   "id": "0ea78f5dfd598f31",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "27b46f2bd32922e7": {
-   "title": "‘He Was Like a Prophet’: Jensen Huang’s Biographer Says Disagreeing With Nvidia CEO Was Like ‘Lighting a - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXc0Yk5GOHVtNFRHSEhtNnAxcWZZeGFyV1dJVi1kWTBLeDlKZ285bEIyaEw5cTZMZ2drY3hCU0FIcFpDNk5PbEQtSG9vMUZlX3JLN1R3Zi1CTjFhcXo4LW9FWWtyeThkMXVyRXI1RjllQ1E1YmFVeFJRbmNtbVVKa19Maw?oc=5",
-   "summary": "‘He Was Like a Prophet’: Jensen Huang’s Biographer Says Disagreeing With Nvidia CEO Was Like ‘Lighting a Benzinga",
-   "published": 1796605953,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796606456,
-   "id": "27b46f2bd32922e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8130f5fb3a28537": {
-   "title": "Asia shares edge down, with wary eye on Nvidia - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJHeFFpTS1kaU1INjUwZnpiTEtnLXJFNW9oZ21mSXQ2cEtoa2RleXVDNm56TDVHc0hsVi1qSkFJRmY4S3N2TkRuQUNrSGx2Yi1pemdvZ19QcGp4Z0dNLWQydzhPMFBoVlNFcTQ5b2NrZDlSZmh1N2RaRjd3Qlo1OUg2NUt0R05iN0x0REF0RV9KaVAyZXc?oc=5",
-   "summary": "Asia shares edge down, with wary eye on Nvidia Yahoo Finance",
-   "published": 1796605920,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796607072,
-   "id": "b8130f5fb3a28537",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "4cff55cea626a547": {
-   "title": "British Pound holds steady below 1.3000 vs softer USD - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXRfeHdVZzkxeVo3RFg3eF9RQ0xTUEJDTEs4UU12dnFtUUphMlRUR1FrZkVwQ0VHZ3JVaEc1UzVJMGptSUhEQW01QkFIRTVTN01sMFJNanZpYkZCY2dXOFN6Y2ZTZ2EwdlZyOFpRcTZBSkJVZ2pFd2tPNXJJNDA2LU9mV29HMHMyYWdHSW9zSkQtRU9vaEQ4dmVFTmNQWXItVHl1V0FuNkRaSkUyLS03aGoybWVKdzUtd0JENTMxVVdJY1l1Z05DTA?oc=5",
-   "summary": "British Pound holds steady below 1.3000 vs softer USD FXStreet",
-   "published": 1796606186,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796607072,
-   "id": "4cff55cea626a547",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef15e6f95f50d26a": {
    "title": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed - U.Today",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2VWTExhRHNURjZQdUpSRDBkNWFQd0N5Uks3azdLSDhLSjdjcGdwbG1pZG5MNnUyN3hKS1U4amVmTi11b1phZmJYaXBqLTJvVWdWNkw2TmRUZW56dmp2dHhpTEdHdFBhSFJlVWpidFJMcnhWRkU1NVZ4OWh0WW9ZZUpoVWlHc1FjeWpYaXJSSlEybzk1ekc3Uk9uMlhLVERQNUxLUGozeHNjdkl5R2E2ddIBtgFBVV95cUxNMUFueDVCdml6c2ZGYkh3VHp5STMtcUIwU083WEhvUGFJY05UaUZLX19IU1R1ZGo3ZVNKUnc2WVJjWHJZT1VSaldEdHF6TC1VcFN0dTNtUEUxOUVONzJ3ZWQzd2FRMXpkekZXM3RibVN4cE10enBrdU1qaVRYUDUxVzZ0VGg2ZGlPWDl0c3JINWJNQlJhU0FMaFlacnhGXzFBQm9wMjNTLWhlM0dPWmduVF80NS1Idw?oc=5",
@@ -436,25 +344,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d034af533127c124": {
-   "title": "Asia shares edge down, with wary eye on Nvidia - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkZkc3dGMkhIdDZFS1pxaDE3RVREZUVxaEVHQkJ4bElrOE50Nk1uQlYxZWdNVGJGbHdmd25pdTdzTkxlOWtfT0FuYnhFZEdTQXpKd2pveGVEaWU2NXBLVmV2WFV0eEFfSXljeFA0cUV5SWJxUDhfWC00RWlFVGlUSQ?oc=5",
-   "summary": "Asia shares edge down, with wary eye on Nvidia Yahoo! Finance Canada",
-   "published": 1796605920,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796609466,
-   "id": "d034af533127c124",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "b0256ce226d29b89": {
    "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFU4UUNyci1fSm9peFFEakNUMWNkRlZ0ZHpra0R6MzBpeEU2Yng1end6ek8yQVlhNmwxR3VhV1ctaHd6Z3N6NUdCRkJiOVJ3NDBJY0hCWVEzVGlGM3o3QjltSWxyaGpVSlItMEdDc2hjNUVIM3pmRE1la2tReFZ6UTlzTkRJM0RPWVo5YXpuUzJUZ1V5dXM1SUQ4NnZmOTJwTDBfLWFWdw?oc=5",
@@ -706,25 +595,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e3e843514c6d1812": {
-   "title": "Asia shares edge down, with wary eye on Nvidia - Euronext Markets: Real-time Stock Market Data | live",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYWJkdVdWUWIxbF85T1dvb2VpTUpKRnhGa0pDRG9zeHhHaXRhQndTRDhsM3Jsc0E2RS15MjFNcDJDTmZwNkRRNWlOMGJCbmMzMlI3NUltcUJGalNTaUVBVmZqejl0Q29WMkhlYzdreVJ2dEFORTRRSWFOT1Z6NWJ5RTN6NHY2RlJm?oc=5",
-   "summary": "Asia shares edge down, with wary eye on Nvidia Euronext Markets: Real-time Stock Market Data | live",
-   "published": 1796605940,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796610663,
-   "id": "e3e843514c6d1812",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4590,25 +4460,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2800f9d1fb9a0e77": {
-   "title": "Buy Ethereum in Trinidad and Tobago | How to Buy ETH with Credit & Debit Card - Changelly",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95SGluUW13VVVQVkw1RUdzNlhWRlZLdDdxT3FqZ08xV2VmUjBHYzdoX0wyNDhYNFkwX09fVUlyUk1CeWhLeG5N?oc=5",
-   "summary": "Buy Ethereum in Trinidad and Tobago | How to Buy ETH with Credit & Debit Card Changelly",
-   "published": 1796606363,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796625663,
-   "id": "2800f9d1fb9a0e77",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "731e47140bb342b2": {
    "title": "UK regulators unveil 18-point tokenization roadmap for financial markets - Crypto News",
@@ -11670,23 +11521,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "30770aeb0df8a92f": {
-   "title": "Buy Trust Wallet Token in Uganda | How to Buy TWT with Credit & Debit Card - Changelly",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jejBINjZNbEpTcDJZWVBGR29kVE9iYWVkdnB5dTFiaFAwaDdJa3dUbE82Zk9HMTVZSGFzZUtXb1ZQVUVfOU5N?oc=5",
-   "summary": "Buy Trust Wallet Token in Uganda | How to Buy TWT with Credit & Debit Card Changelly",
-   "published": 1796606087,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796643079,
-   "id": "30770aeb0df8a92f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7587085d9dbf4dac": {
    "title": "Bank of England’s Breeden calls for large-scale tokenization - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fWnUxb29ybjZHdFNhMVUtX3dtbFBNcmtJY0JScFFBR0tlWkxzZ3hNYXh5MVloM1pBVHB2b2tIVGkzcm9FN2VuRVkteW1uOFlvVkJGSzRLQVBrNV92cUNLS0xpRHdfYlc1RFVibkFIT05hWTlVckJicTFB?oc=5",
@@ -12979,25 +12813,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "64640f420e50641f": {
-   "title": "Coinbase vs BNB Chain | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJa0lHSjlhSGdTYWs1cWd3WC0yYTdmNkJhdWlpRkZDTjdvdnkxZndlVGJxeEpQZE9IajFnTjJfNWRFS0w4cWhQMFBkVGtjNmxCOXgwZ1c3cU5BLWQ2RmNFMUNzLW0?oc=5",
-   "summary": "Coinbase vs BNB Chain | Blockworks Intel Blockworks",
-   "published": 1796606357,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796644892,
-   "id": "64640f420e50641f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -32763,7 +32578,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "acfc94089b5481a7": {
    "title": "Trump demands ‘giant' Fed rate cut, days before an expected hike - NBC Los Angeles",
@@ -40864,7 +40679,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -47102,7 +46917,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "f9ff91f5d46e94ef": {
    "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
@@ -49123,7 +48938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "199ee9398a361515": {
    "title": "USDi Price (USDi/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58238,7 +58053,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "97eb795b96fae636": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Colorado Hometown Weekly",
@@ -59359,7 +59174,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "54990dc8577ea049": {
    "title": "Dow Ends 3-Day Slide Ahead of Fed Rate Decision - marketscreener.com",
@@ -60112,7 +59927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -62023,7 +61838,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7ec239c66cd3c499": {
    "title": "CPI Aerostructures, Inc. Enters Into Interest Rate Swap Transaction - Nasdaq",
@@ -62578,7 +62393,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "44d9d204ae2024c4": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - WHNT.com",
@@ -62845,7 +62660,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "83f38ee1b7e68eac": {
    "title": "Tech Stocks Rebound as Nvidia Falters Amid Fed Rate Hike Concerns - Global Banking & Finance Review",
@@ -62866,6 +62681,286 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "c3604ec6831fbf58": {
+   "title": "Bitcoin Plunges 60%: Is the Quantum Threat a Trap or a Buying Opportunity Before 2027? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU5YZkVYUXV4Mm54SzRFV2prNjVubzBRb3drT3AzaklLeUdsTEtKempBT3lIUFMzem0ybjY5SnBCQVVHRVRqekJjSEhSTElDTUFnUDFmSGFZQ2Y1TmxmcFU4dmN2cF9ESjZaYTgzQVVZVWVEdmhlSURyWHRLTS1VSTFCWF9JU1Q2ZU1zSS1YY192MUtPeUxLdzJn?oc=5",
+   "summary": "Bitcoin Plunges 60%: Is the Quantum Threat a Trap or a Buying Opportunity Before 2027? Moomoo",
+   "published": 1796778231,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "c3604ec6831fbf58",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47cd5cb0b22618c8": {
+   "title": "United States dollar - Ethereum (USD - ETH) price chart - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zR3ItNE1xMXB6Y0pocG5tUVdtcjF0a0Z0a0k1UkhYeXd5M1NKdDBiUzJZSmprZlJ2ZG12LU9xZmgtUWJQUmNsejVIczFnQjNYdmJLU3B6TWxiR2xJN0I5ckxWUy0?oc=5",
+   "summary": "United States dollar - Ethereum (USD - ETH) price chart Business Insider",
+   "published": 1796773630,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "47cd5cb0b22618c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b1621cb6cda29b3d": {
+   "title": "Ethereum Foundation Warns of Critical BN254 Cryptography Weakness, Requests Tornado Cash Users to Withdraw Funds - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWUllY19aWE11dzJzVFE0TjZJNmhuOHhlR1JOWHNGanY2SnRyTFFuNUxsbE91UUd6Sm81UWRYWDVlTEMwOWZESktta21tbE5mcXAxcmw4V1FOMTdib1lQbmt0ZkRwVzZtRS02WnBNdVR6Vk94NlRGUkVCX1ZMMzhzX051b3BYeGlOQ0I2YzF1emk0TEhmMzd0VFhOODF4SGpOckdZY3VhLXc4bHdoRURoWHN2Nng1ZkRyc1F6TEs3TUlCY1FNaENzdHJScnN5Nkl2b0d6MkVnM01CWDdFVWxMeWhYaVJQREhJYUFtMjdRMGc0Zw?oc=5",
+   "summary": "Ethereum Foundation Warns of Critical BN254 Cryptography Weakness, Requests Tornado Cash Users to Withdraw Funds Crowdfund Insider",
+   "published": 1796778814,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "b1621cb6cda29b3d",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a665ae36a9c4b79f": {
+   "title": "Ethereum Foundation Makes Quantum, AI Threat Response Top Priority, Targets Hegotá Upgrade in First Quarter of 2027 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIbFJ4eWUxSUxFU3VLSGFtQ0ZBVXB4d0NuQ0Q4ZFVJMFBuS3JoYzREYkdsb3pVN1FLS194TWJkbkMtWHVPNm9VcnhyXzkzUThZQktPNA?oc=5",
+   "summary": "Ethereum Foundation Makes Quantum, AI Threat Response Top Priority, Targets Hegotá Upgrade in First Quarter of 2027 bloomingbit",
+   "published": 1796778959,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "a665ae36a9c4b79f",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3069863aa154822": {
+   "title": "Funding rates for Bitcoin and Ethereum - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13N21vdnVtMFRaYkZ1TjhRZk91YlloN3RXWXM2RDZlak5qNi1oTUUybmw5cUtmZHUxS081RUp3clRvRGFnQ0lWaUJ0OXNSSEJtOGlocE1vMUdXMVpf?oc=5",
+   "summary": "Funding rates for Bitcoin and Ethereum CryptoTicker.io",
+   "published": 1796754737,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "d3069863aa154822",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "157118179fa92db1": {
+   "title": "Ethereum’s ‘War Mode’ Targets Post-Quantum Security as AI Risks Grow - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWhFTm95N21hVFZZN0c1QjJMdUJIWnMyQ1NKQlJ4X2VVRVFzeHlZM2JZb1dvTVBpUlFlV3hDdnhGTkdCN3NCUThSQm5FMXhQSEFLQng5QzV2cFdwNWVMQXhoV2FDb2xpSWZINjlwdnBMcHpPTEV0dFBKenl6eW1kMEJCUUQ4YnZISHNMS1NUU0lwTjljbHMxTjBUck8yUUJJbEpBbGJpMA?oc=5",
+   "summary": "Ethereum’s ‘War Mode’ Targets Post-Quantum Security as AI Risks Grow The Crypto Times",
+   "published": 1796751324,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "157118179fa92db1",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb57c41ac912244b": {
+   "title": "Binance Cat (binance-cat.com) Price (BNBCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qWVRPRXkwR3ViYUZvSlBneGxTdFlhd0ZrU3ZobGoxWEpGY2trTkM0b2ZsSmtlZkJjZTVmdmFucTRCMkhuTXJaNlZiYXdiZGtRdGp4b3BhWQ?oc=5",
+   "summary": "Binance Cat (binance-cat.com) Price (BNBCAT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796728680,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "cb57c41ac912244b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "0be8b2ece23f995e": {
+   "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UMVFHZUhxMXhoRW5nZW84VEZEVjY2LVBPdlNSbzlINE15cHdrRnM1NDlvdnIzaTBqV1ZlbWlxNzRzVjY5WWpmRW9CUElNeTlTQnI4?oc=5",
+   "summary": "Quant Price Today | Live QNT Price, Chart & Market Data Binance",
+   "published": 1796769034,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "0be8b2ece23f995e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c200d98c236f67ca": {
+   "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLUtHNkV0VWtyS3dwb2VYN0hVdEs2cXZOWlRJQmk2aDZCRmNXRmxWd1NybXg0UU1SMWJrT2hmc1hPU2lEbGhsVlV4QzhJRmswa0U4?oc=5",
+   "summary": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796739060,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796779257,
+   "id": "c200d98c236f67ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "2f0ac33e49f7505f": {
+   "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5",
+   "summary": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take Yahoo Finance",
+   "published": 1796776200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796779257,
+   "id": "2f0ac33e49f7505f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aaa0017459f5a4bc": {
+   "title": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQWVPUE5Bd0ExNjE0UXJzWkpkM2g0T1plN2lJVTMtYXdXZ1lvOUI4NlhGWjdpLUI3VWdEY2JfMkMwcDNUTkM1bGloR1N6dm5DczZOVE9iVW92T3N3cl9SbmM5NWt4V2h5MVd0a1cwaHh2WmtwaU1kNEY1YWg4QS1hR0RGSDduTm9ZSnhOUFdJRFRmRjlia0hxTW5yVjZUZWJ6M1RFczctT3BMZEF3akxxVmM3SkQyUlE1Mmdva3pQNFpXaHhiNDR1eTE5VzlfSWFKcDUwY2w4emprbDdiQXplTENzaGd3Y09ma3c?oc=5",
+   "summary": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right? TIKR.com",
+   "published": 1796770087,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796779257,
+   "id": "aaa0017459f5a4bc",
+   "score": 0.352,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "15818a26b5efb080": {
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xLTExUmRTbHVfc28yanpybFFzUnFlLXQteHlzbDVsSVBvZGZpRV9JdzhfbW84a0hPQXdWTkNjTTZrS3VMR1hOM3o5dWU0T0owR2ZRUTVNTlJMNUFCUGM4YW9lMi1sM0ZGdXRCQlRnWW9KcHhKaHfSAXtBVV95cUxPSi12SGxtYTdDVldjR2xUcy1LUzFJVDEydE5DUUNVd2VBR2o2bC1Gc0JWd1Jwb2Ntang0ZFFBWkk2UHIydkM0M25hY2o2U0xuc0xqSE4tc0FTencyVDBpMGdXTExDeW8tNDkxdHNyMC1jMDVxY0xfeTJ4NzA?oc=5",
+   "summary": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict CNBC",
+   "published": 1796778240,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796779257,
+   "id": "15818a26b5efb080",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f34abe262292b469": {
+   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5",
+   "summary": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus Yahoo Finance",
+   "published": 1796778480,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796779257,
+   "id": "f34abe262292b469",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "beeff6ea832a32d9": {
+   "title": "Fed prepares to raise rates as debate intensifies over how high they need to go - KHGI",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdVlVMTFRN2RDWWR0M3RzWFFvLTdzUHpSYURtbDhERXk2WE01elc4RXZmeGpheEM3V1FjazQwdkZIRGJqNmJRUWpqRWpaZ0hxMnBCUUQ0NWpLcUpzTTBJUHktUVdJWm1TajdlRE5iRkZZWjYybEtqcDVMZHhIb0pzZnp3SThILXl0UlVpN3dyZVN1c2dwMVpXSzlXaURmY1d4U0lZZFNDSzdMV1QtTjJma3R5c2FTVU5NeVBrVklRN3pReV8wdUc1WWRQWkpHSkh4aklVeVZ5aGQ4VWlCczg3OGZEOTNfZnVmUXUyeVNGZ2VEbWs?oc=5",
+   "summary": "Fed prepares to raise rates as debate intensifies over how high they need to go KHGI",
+   "published": 1796763913,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796779257,
+   "id": "beeff6ea832a32d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "40322b6c4e0e8e5a": {
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "summary": "",
+   "published": 1796778386,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796779257,
+   "id": "40322b6c4e0e8e5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
