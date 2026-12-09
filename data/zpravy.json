@@ -56,28 +56,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e018d8c6b407647a": {
-   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkE?oc=5",
-   "summary": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead CNBC",
-   "published": 1796610600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796611852,
-   "id": "e018d8c6b407647a",
-   "score": -0.358,
-   "words": [
-    "panic",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "52c13a976f2b0232": {
    "title": "Solana rose 2.05% in an hour to $61.85, extendi... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXNqY0JrYUtVeUVDUGl6blJIZEhLajZFOE5jU1hpZzJqTEdDdzRURFJJUWRuLUdIbW9hNENCeHhlYW1jWVpOdmVEb1dXYUMwVG9VOFhKVG5kR0Z2UWZhZnpfMXUxWFhPSWVwUnFJLUNiWm1oc1ZtMjhuNGxmZ2JKNTJMR3c5YXhKX2MtN2l0R2pzVXkwLXBz?oc=5",
@@ -295,25 +273,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8de51815c792e42e": {
-   "title": "Coinbase's Armstrong Says AI Encryption Risk Hits Banks Harder Than Bitcoin - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kSWU0YWdNbGd1WUJxVl9ZRGlXRmRjM21kQzBYNC1SNGg0ckVMdDF4ZVZ0V1BPcjFJc0h1SzR2RkFGYjRFYlJpS2dDbWg2aUxfcS10SWJ2STd1eVp3OHcyMzRQZzVLQVlLSEQzZ2M0Y0c5N0FzYmc?oc=5",
-   "summary": "Coinbase's Armstrong Says AI Encryption Risk Hits Banks Harder Than Bitcoin BigGo Finance",
-   "published": 1796610458,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796613053,
-   "id": "8de51815c792e42e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b21c67d6aea73980": {
    "title": "Ethereum's Validator Signing Curve Loses 'Comfortably Safe' Status as Buterin Redirects Roadmap to Hash-Based Crypto - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00VF9OeTRzWjQ3SGxxT09SamM5eUhTbnMwZmdCZk1LaTBhY1ZGN2drSjU1REdXRDVFWVZOUXVUYV9CX0lGcXY0cWdNWm5idTdZN2RuZlE3eFVuTmtxaVo0RWlrZURvdy11NlVRVHpTTXdJaWlyWFE?oc=5",
@@ -389,28 +348,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "de0da2f27760d2db": {
-   "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
-   "summary": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead CNBC",
-   "published": 1796610600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796613658,
-   "id": "de0da2f27760d2db",
-   "score": -0.358,
-   "words": [
-    "panic",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "aa00dd1c3e509e33": {
    "title": "BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing",
@@ -596,25 +533,6 @@
    "id": "13f8adb1cc2c9a9c",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "302ef398f89cd16b": {
-   "title": "Yen Slides Toward 164 Per Dollar as Fed-BOJ Rate Divergence Widens - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpaGRfdHdhbDU1LV9scFp3ajZ2ZkxtQmliOFFiZEpfTFFLY25RT2dPTWFNWFF2ZUN4b2dXZ2dvTWxjcTFldWtLdTg5Z0tYS2p1WHJCVmdfeUpxanhnUnlVUDFjZEVpSzVkcTZHRjB6am1tWU1B?oc=5",
-   "summary": "Yen Slides Toward 164 Per Dollar as Fed-BOJ Rate Divergence Widens Businesskorea",
-   "published": 1796610353,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796614271,
-   "id": "302ef398f89cd16b",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -843,29 +761,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "7fd9fc41439cbfba": {
-   "title": "Dogecoin Jumps 8.8% to $0.049 as Bitcoin-Led Crypto Rebound Lifts Meme Coins - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yY1BIZnAzY0RYR1NNaFo2ZWJZQ1Y4T0pFT29ha1NtX0VUbDRUNE5weTI2cU9TQW9tU1RqMnRwcEVFODI0d1lMZ0t4RjhJU0ttbkhGTG5ySTVWVnc2S0dKa2hCQVljNnZjNXB6SVpnZFhLZjZlcEE?oc=5",
-   "summary": "Dogecoin Jumps 8.8% to $0.049 as Bitcoin-Led Crypto Rebound Lifts Meme Coins BigGo Finance",
-   "published": 1796610300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796615902,
-   "id": "7fd9fc41439cbfba",
-   "score": 0.905,
-   "words": [
-    "jumps",
-    "rebound"
-   ],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b7d085502e406037": {
    "title": "Wallets linked to Kyle Samani move $53.1 million in SOL to trading desks - Crypto Briefing",
@@ -5759,23 +5654,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9ba1dfd386e65bbe": {
-   "title": "CertiK: 11 of 53 Blockchain Projects Have Deployed Post-Quantum Signatures on Mainnet - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSDRwYUFtOFJCZW9jNlpTQVNKWkFMeWVJNzhBMTZDZENvZ0NXY3dwdENiemtrT2U2ZFRPTXhHT3dobjFUQXRPMDctY2NId3FIcEFyblp4dnRMM2tYY0lOX3JwX0szODdzMTIxTVozN3hZaFV4X1Ffc3BJckhIQjFWbzRnaGFVSVpFTXJvWEw1SE9iMEZEdjYwNnhzOFFRU3E2dTFZX2VxMmxPbFB4RjBBNzZuUzdMV1pNS19vSUIxdDRCY29rcUZIb0h5LVlDYm1QWDgtMS03dENDTk5CcENjbA?oc=5",
-   "summary": "CertiK: 11 of 53 Blockchain Projects Have Deployed Post-Quantum Signatures on Mainnet TradingView",
-   "published": 1796610540,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796631061,
-   "id": "9ba1dfd386e65bbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "882d901fc7cd920c": {
    "title": "Circle CEO says GENIUS Act and open blockchains could make global finance safer - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00bXY2YjRRdUpNeW5feU4tZEQ1OGpTYVl5VDdDXzBJeGpHSzZhaDJ5MFg2Z2x0Z0FuYXFpdExaUEJ3SWpCandHNlVkMDRWeTlDak9yRUFDT2VBcFpzZ0xYbHRWTjBlNUwzV1VkRWFoejhMOWdLS05fV1UzSS1iZw?oc=5",
@@ -9455,23 +9333,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c4aec293c030d7ba": {
-   "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0VGhvRU9vRmJyWU9OV213NkV2RGFjWDBtZ0RsNEpEUTdsTVhnNGlsNW9DZmY0eEFnWlQ5LXRpb3RGNGFvTkNHNEtnc3g1M2tVVENPdw?oc=5",
-   "summary": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796610192,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796641292,
-   "id": "c4aec293c030d7ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "aa2b9f0876a5afd5": {
    "title": "ZK Proofs Lose Trust: Why Ethereum’s Warning Hits Privacy Apps and Rollups - DailyCoin",
@@ -32593,7 +32454,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d953fb2294661959": {
    "title": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028? - Yahoo Finance",
@@ -39255,7 +39116,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "871d5919832fdfd3": {
    "title": "Overchain Receives FCA Registration as a Cryptoasset Business - TradingView",
@@ -51748,7 +51609,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1a151b25e96f6d63": {
    "title": "What's Going On With Nvidia Stock Tuesday - TradingView",
@@ -53265,7 +53126,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3a5596c2e9318456": {
    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike - CNBC",
@@ -62792,6 +62653,158 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ddfa08250e2b0385": {
+   "title": "GameStop dumps bitcoin about 20% below cost, but the viral \"$300M loss\" claim is wrong - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTXJmYnlaSXd4ZzZLLTkwV3E0VlJJSW4tbW12RENuVDBwQ3dKRkJ1RGpOQ011c204Z0RmZzJsY0hGb180SDBueGlSUmpWZjF2elU4b1k2RnNyU1ExMnpJaG84Mld5WVJhYWZpcDR6eVVzZHBIZTVPejQzT3hpTnhybEl3UXZZeGVFM0VUMThqUE1RVUJXX2hwbHBncUpnbGRVdEJIUVR1bDk3NXFCZXZPLWVrUjR0bVF1bUJrT1J1emQ?oc=5",
+   "summary": "GameStop dumps bitcoin about 20% below cost, but the viral \"$300M loss\" claim is wrong investingLive",
+   "published": 1796779295,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796783471,
+   "id": "ddfa08250e2b0385",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e585125d92780c76": {
+   "title": "Michael Burry Calls Bitcoin Rat Poison Amid Quantum Attack Threats - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNzNpQXIxSVJPSDlJbEtiakx6dzBlTFZ3NERSbnRMN2cxSEt4eEwwR3VlMFQ4c0JOYVQwZ2o3NWxvT2VDTmVwS1Rrc1RNVVpSV2ZfNV94bnIteWxhc0MwWmZTdUYzN29xRElLX09HQnYxV201SHV4QzNVbXZuWWFBUmNKZlhKNWlCRUNVX0hXWDZiR3pWWTg3aVYtVGfSAaIBQVVfeXFMT0FHWHVkXzNUTzFENWZ3Zzh0UjJfRUtMN01hV2FCUjEyZkVqWlh2UHA5aExBXy1oWUMwdjFBMlNtQldEcWY2RzJMeWl0elFDTlZuTG9sSWlYcmgyMTcyWHZWV09lNjM0UHBrdjlOcjZIcEZhSGo3VjF4c0I5dHphdThUYVQ0VV90a082aXZPWTFaNEdEallJLXRaQkZvRjdQSEZB?oc=5",
+   "summary": "Michael Burry Calls Bitcoin Rat Poison Amid Quantum Attack Threats Coinpedia",
+   "published": 1796774054,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796783471,
+   "id": "e585125d92780c76",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d18863f3687b6ec": {
+   "title": "An unidentified whale withdrew 141,900 LINK, va... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV0tJYmZYaTd1cklfeWJlVEtjWjd2ZXo1eTR5dkJfcndYZFUxcHNWX2VxSTNORnR2Z3BBcmZzeTFuZjVpUG5OemJ1MkljRGs4bXA2VGp1a1JvYmlObUlqN29JYmdiMWFGMTlzMEN2aW1oSDBaZFpMZjNNV0RNZjFmRldaMHVzZFJSbU1DUw?oc=5",
+   "summary": "An unidentified whale withdrew 141,900 LINK, va... Pluang",
+   "published": 1796783131,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796783471,
+   "id": "0d18863f3687b6ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6473e0e7a37f6982": {
+   "title": "A whale withdrew 141,929 LINK worth about $1.03 million from Coinbase on Dec. 9. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFEyYmhSeUMtWkhCZUhYaVM1VnF3b2lra25UTDllZjRBTGs3a1VuVlZROWlqcExLNWc1cUswTXlsNjlOU1BEZm9MLXNVWnE0eTU4ckxueXZuejAtZGJZTlZpSEtLUUd4LW9CZHpPV0l1WEk0WXhja0hXMVloRF9DbTRNSXkwOWZO?oc=5",
+   "summary": "A whale withdrew 141,929 LINK worth about $1.03 million from Coinbase on Dec. 9. Pluang",
+   "published": 1796783132,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796783471,
+   "id": "6473e0e7a37f6982",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "085fcebea83d9b8c": {
+   "title": "Crypto Sell-Off Differs From Six Previous Crashes: Open Interest Rises 10% - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWd3TXJBeDNaNmsyRHRaT2dBdFQ5Q1V2UFNaVWl0YlhaTUNBaUNyVFVJQzIxcDZaM0VpQ2ViNmZVdGdHVkVKaVY5Mnh1QW5zOTUzaWZyQVBuUldtemNxT1ZYX04tcEZKNFBXT3poY09qMWhOeDlra2E5eWRvcFZJRmNMdjQ0Q3VmaGVXdGlCMGRvb0NKVk5WQmhNSUdFYjYxOUVnWWwzNlRIdmNCQnNWaQ?oc=5",
+   "summary": "Crypto Sell-Off Differs From Six Previous Crashes: Open Interest Rises 10% Koin Bülteni",
+   "published": 1796754198,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796783471,
+   "id": "085fcebea83d9b8c",
+   "score": -0.978,
+   "words": [
+    "crashes",
+    "rises",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf6af91164a31cba": {
+   "title": "SEC Proposes New Crypto Custody Rules: Stocks and Crypto Could Be Held at the Same Brokerage - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV0xrMThHNWhOeXNZN2dZN3JCclFUZXRWbVJycDVBVmxoSHh0TlJyWTNRTm9Gbml4YjlCczJtandaWXRxWHUxd0NXWnJPa08zRHBCN0tGOENNa1gyNWtXV184RmV4UmswNVoweFNjalNVbGZaMkR3YTFGejctZmpubVRPUXItUlVIU01XSkxrR3haOGtVaGxJVzh0Q05GR3BMRzJGaXZRYk0zNFFmUmp2TmFGeTZYa1dwVUc0Wm13WHZWdHBWdkppbmV3?oc=5",
+   "summary": "SEC Proposes New Crypto Custody Rules: Stocks and Crypto Could Be Held at the Same Brokerage Koin Bülteni",
+   "published": 1796746260,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796783471,
+   "id": "bf6af91164a31cba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6f75844a8055e66": {
+   "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWxRUE5VYmNaY1hqdkprOWhrenNQa1N3dEo3aXlUU0w0RUVXRnp0aVFKLWRIeThSOGZ0Z0JPNGdNc0VrTkFmN0xjNFVGSExKR2h3MEZaT1FWYzhlci1zWlBlMU8tRDJxQ0NfdUdlTTVvQmdxRkplQk5IdkNWTzRwQkNQRWFqQ2h5c1U5RXBsNW5ZYmtDSi1sQVpSWGM5VHFyLUZGLVdmZUdSZDRELXdrTjFTWXA1dnFlUW9ESWk2QQ?oc=5",
+   "summary": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. Nasdaq",
+   "published": 1796751660,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796783471,
+   "id": "c6f75844a8055e66",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "57c70efdd03fd597": {
+   "title": "Asian Stocks Fall as Markets Await Fed Rate Decision - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2hLaVEwQU84LUVad1J6VW12cWtaX2lzQWd0MmdQZER1S3FLNnZTV01TT2FWT2dDejcwWWI0OU5KVGhzWEx2M0RGLXQ3UlFmNDY3Vk9UYnpoTjhaR3VKWDM2c2JweUFaXzFITERDaTBhT3pQQzNiN3liLVA5VGR5UVpzMDRJc1c4VmxzZGpkV0VYcHp2WEhiYVNoTE8?oc=5",
+   "summary": "Asian Stocks Fall as Markets Await Fed Rate Decision WSJ",
+   "published": 1796782080,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796783471,
+   "id": "57c70efdd03fd597",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
