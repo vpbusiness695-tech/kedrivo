@@ -19,25 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "86a759dd66c2a06a": {
-   "title": "Lottura launches lottery across six blockchains - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVdMREwxLTkzaTQ2ZTdocDRhM3A2MFRiQWhUdDNNZGJDM0NxVTM1UWxCM2VHZjhwLUZNb25NQXdSREdhamJzZlhqRFdpX0hzeFRuRktIODBMLWJWdnhXQm1GSWRzenBBempIY3FyY3l3YkthUVRPcTFjUm9LTndScExubw?oc=5",
-   "summary": "Lottura launches lottery across six blockchains grafa.com",
-   "published": 1796614838,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796615460,
-   "id": "86a759dd66c2a06a",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "b7d085502e406037": {
    "title": "Wallets linked to Kyle Samani move $53.1 million in SOL to trading desks - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVoVVhPVnN6ZlRad3dBVWt4UjE3dE03ZEgzZkI5UEJ2VWQ3V3puNFNWbmIyakxLcnRwaTMybDZCVTdrc0JKMmw4N09SWjhrV0YzV2QwUjRqS0ZGUUJpM09DTDVTX3FhZWtOVXUzd0ZzV0F0OFFmM0RyMk5ROWJObQ?oc=5",
@@ -267,25 +248,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f02d09a35156f4ca": {
-   "title": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY3pYNUllNUlFMVVMbDN4U2JUcW1jWmNOWGpoYXNBUUVoNWJvS0N2Z0Q1SUhIQXE4blQyQVhSalNON3Bhd3lfVVVJaEFkaFljMTVPWUxfRnllTTEyM21hUTFmN2dyV3k3a2RyamNtd2c3NFhOVkg0XzhYUmRHUGRkOW5UZ0hMcDc3MlpNQUtmcmRGenJfZGN2bUd1cFNScnl5bkc1NWxsTS1yMDFWS3RtWmxteGp2WkdsLVBmQlFNMXg5bWw4UmdveFdQYzBkNW8tVUZ0OVM0bk9FNkR4WFE?oc=5",
-   "summary": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week www.tmgm.com",
-   "published": 1796614285,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796617260,
-   "id": "f02d09a35156f4ca",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -32800,7 +32762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f70ba1453cc348fd": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Toronto Star",
@@ -61951,7 +61913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "97294fe4ec661438": {
    "title": "Bitcoin Cash Price (BCH - USD) price chart - Business Insider",
@@ -62402,7 +62364,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e604bf818c33b982": {
    "title": "Public Firms Split Over Bitcoin Sales - Briefs Finance",
@@ -62578,6 +62540,156 @@
    "macro": true,
    "crypto": true,
    "big": true,
+   "cluster_size": 2
+  },
+  "d908510383d2f119": {
+   "title": "Bitcoin’s cryptography gets a new stress test without a quantum computer",
+   "link": "https://cryptoslate.com/bitcoins-cryptography-gets-a-new-stress-test-without-a-quantum-computer/",
+   "summary": "Yu Yu’s team says it solved the smaller challenge in about three and a half days using an academic CPU cluster. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796787624,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796787663,
+   "id": "d908510383d2f119",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a2b936f844a6974": {
+   "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
+   "summary": "",
+   "published": 1796786077,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796787663,
+   "id": "3a2b936f844a6974",
+   "score": -0.664,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "a95f6442dde7fc12": {
+   "title": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04R1hIdjJGSy1aUm0xUURzSnZJNWJZSVh5TkgyYXIybFNsOERMRC1uYldjZmU2WURZbXdFSVJ1LTlrYXNZSmV1NFlzcTV2UDNCS3BEMWhtalhSZldQR1NBY19vNk1xQ0Npc0loUjhRTTNNOHYzYU8zUQ?oc=5",
+   "summary": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail BeInCrypto",
+   "published": 1796756031,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796787663,
+   "id": "a95f6442dde7fc12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "efcc3ed0ed9f1d8d": {
+   "title": "Multicoin Capital leads $5 million investment in Proto - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVZkQW5seHRFanJyTm1QRnRvYy03bkJQRjBiT1VBd3JOakd0UVRUX1V3dFRQTFluMGVuRHpOOG9HcEVjQnptRC1hQjhOMnlHTy1SU202a1JEVkNKMk1QQmdEYlVqWVlSZGcyZG8xOUVKRzdfUU5BU3VWV2x3bGZIWlI3dUhQVFByY2dZ?oc=5",
+   "summary": "Multicoin Capital leads $5 million investment in Proto grafa.com",
+   "published": 1796785049,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796787663,
+   "id": "efcc3ed0ed9f1d8d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51bd6cbc8e3e6247": {
+   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers - The Block",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmdSVkxEam5oWTJmVXJBOU9VNXVkX0tyc19fTHRDT2hrLU9pSGFwc3plSmphQmNwLS1sdXJJQWFDUHU2Mk9UWDNDMkVzYy05MWZUbEN2b1ZZamV0WmtodWFJN2tNMDlIWkxocVdLSmlnRDA0bzVIRE00OWdRMWZLQUlRNHQ1QmtOTG5HMUh2MnJOZXpUeldocXd2VVlRM3FW?oc=5",
+   "summary": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers The Block",
+   "published": 1796786940,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796787663,
+   "id": "51bd6cbc8e3e6247",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fe25b920684da887": {
+   "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rSWNnbC1YOWI5S0JFdC1MRmhYMkFvWDRnaUN2QU9OSWF3dlBhX3hmX0VpdmhXYjJDYS0tZlZiU2FGRW8zZWRsUVEyOXZkOEt0aTNWRzRR?oc=5",
+   "summary": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments Cryptonews.net",
+   "published": 1796787291,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796787663,
+   "id": "fe25b920684da887",
+   "score": 0.537,
+   "words": [
+    "easing"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "40bbebe5ebf2c7b5": {
+   "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWThTc3Zrd2ZKV1ZaWFRaODlMM3VoS3lzRk1oX2d2SmpzaDRxTl93M3FZNElvUGxpblRZR0xlSUpTR3ptdE9aanEtOWl1a2M2Wm10LVAyajZuQlFLMkZXcEZGSU1KT2tIajdHZWkyYU4tUVdaWFhCMHpZaENKMC0wZ3RqcjdhSDdfNTlaXzctMU5pQk1NWWc?oc=5",
+   "summary": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day Yahoo Finance",
+   "published": 1796777640,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796787663,
+   "id": "40bbebe5ebf2c7b5",
+   "score": 0.686,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4e7b7dbd3c0d3faa": {
+   "title": "Fed Rate Debate: Strategists Urge Pause, BofA Sees 5.2% - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFJlOHhjaUNhNjItVEljMjUwZkwzOTRqang5RmoxY3RiZDdFN0kydng2TFE0aGhWajFYTFRqLUwybm5XMFVoX25CcUtZSlI2VGRXaDF5UGpQdXluUDdmaUVTczU2YUREdEhUUEI5SUpzQURaM0sycG92UTF3cndRdVF5V3hzMnhXangzd3JIV01qUQ?oc=5",
+   "summary": "Fed Rate Debate: Strategists Urge Pause, BofA Sees 5.2% Briefs Finance",
+   "published": 1796787300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796787663,
+   "id": "4e7b7dbd3c0d3faa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
