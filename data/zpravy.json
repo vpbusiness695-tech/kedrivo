@@ -1,45 +1,5 @@
 {
  "articles": {
-  "4e84a3fac44db509": {
-   "title": "Bitcoin rebounds from lowest since 2024 as encryption fears ease before FOMC decision: Crypto Markets Today - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc0NuYjY2Y0NIakNwaFNSUk96dG1BaVRVeHhVanJ1M2EzZHBSWjhjTXNuYzRMSlRlang1Y21OY2J6WE1yckd2eGEzbGhSZEVNS0xZemRKSEpUSV9vSjdBRTNYVnEwSU5KOEdYcVlfYW1SbktUVllWXzBIZ0ZIWno5eENrZDg1bVl4NzRlQlhKeG1YbU1VTlB0UzBUVkx6R3NvSmQ0VDhJV2N1Z3dUeWUtdnNlb2hNYk9sS0NRdWdfaGIwRzRl?oc=5",
-   "summary": "Bitcoin rebounds from lowest since 2024 as encryption fears ease before FOMC decision: Crypto Markets Today CoinDesk",
-   "published": 1796643810,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796644257,
-   "id": "4e84a3fac44db509",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4800e2b69d7c2db8": {
-   "title": "Hyperliquid books record $32.8 million in weekly revenue - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VSXdUMk5tajV2cnY1QTg4ekYzMUtIZWFFRmFHNXhlWHdlSVhXVUwtZ3pmZkdhV3NjSHA3WjM2aERfc1c5dVRPcGREZFJGWHlzVWY4Y0VVb2VKZ1ZzQ001S09Cd1h6ZlRCaDc2UnFR?oc=5",
-   "summary": "Hyperliquid books record $32.8 million in weekly revenue Crypto Briefing",
-   "published": 1796643998,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796644257,
-   "id": "4800e2b69d7c2db8",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38020a63a64689b9": {
    "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
    "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
@@ -57,106 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c4871c7d6406d2c5": {
-   "title": "Bitcoin's Encryption Concerns Deepen as AI Threatens Cryptocurrency Appeal -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRG5fOXZhUkZtSi0wQkJRTkplNjBxMEpLUERtaHkyTEdmdTlqVlkzZ29KTXc3ZTNfQ2RpdUVYY2tJQ3JwdEpremRXQnNTQlMyalZXYVpoaFk5UE5TbTJhODFBN25ZQUV2aHdyNWJEenFxUUUzWlFzWmw1cUZCQzh5NGwxOHhpNi1KQVRDTm1pRl8ydVA0dUZ5RFVjcWxnQkJ3YWpvVDFzc1dBV1Y5cUR3SndEMTQ4TE1SZHc?oc=5",
-   "summary": "Bitcoin's Encryption Concerns Deepen as AI Threatens Cryptocurrency Appeal -- Market Talk Moomoo",
-   "published": 1796644243,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796644892,
-   "id": "c4871c7d6406d2c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fb2651dc3a07d05a": {
-   "title": "Bitcoin Rebounds Above $47K; Crypto and Quantum Stocks Rally Premarket - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmt6djlkbGNBRF9CSmN3WnladVB1Y0JiS3hXTFRhTWtHWm4yaWF0OG1IZHFVeHJtS1ZqV0ZrQ2tNS0ZkRDluNFZCNHM3QU9LbGs1MXB5SlZtMm5LMmF6TW9rWmV2UVZWWWNpRWNENzl5ZFNOWUMwTS0tMDExNXhScnNNWWZUMzlXblhmeG9hWHlRNTFBc2hpOEhoQmhaTVFSQU5fNDlpUi1iOTRNSDc3X2F2OA?oc=5",
-   "summary": "Bitcoin Rebounds Above $47K; Crypto and Quantum Stocks Rally Premarket Moomoo",
-   "published": 1796644243,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796644892,
-   "id": "fb2651dc3a07d05a",
-   "score": 0.947,
-   "words": [
-    "rally",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6821aade5916c353": {
-   "title": "Gate CEO reveals 5 ways to protect Bitcoin from AI and quantum attacks - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YbnFGSmZCZUFtbWhmNnZJaUNjRzZIMVR2Rnh5WHJmRXhUTHJabWhZdS1wX09ITVJSSzFDN3N5NGJwSWJubUNfWDVWeERobXV5Z01VS2VKcXBlZ2F2WlJfR0lqdlF1ME0wWnM0UzJCWGdNR3RLMm1takpMX1Mxd2s?oc=5",
-   "summary": "Gate CEO reveals 5 ways to protect Bitcoin from AI and quantum attacks Crypto News",
-   "published": 1796644231,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796644892,
-   "id": "6821aade5916c353",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "22971f03a4c089d0": {
-   "title": "The panic has subsided: What does the market expect from Bitcoin after it rebounded from a nearly 3-year low? - Oninvest",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTZhMWpNMWNDd0xHWUdfSVMwWTR4a3gwOUlSdjJjT0dlZG1ab1JPS2wwUnN4azk0WU42clJqZ1BYWEI4RDZRVFJVZHdlRTYzREtFcGM0V1hodXZYcVNqYURfcnFNbGFKTVhmd0NvQ0lGZV9xNGY4NzlKWUN3ckhtby1Fb0szRGhoTjhTNmVXR2hCYUNyMmxhbmFscy04THZsMFh3T09aMmhFRXBXS245VnVaTi1Odmswb2tQYXVfZ2NaNWFjbDJINnY3dTdTOE81SmMtZVd3?oc=5",
-   "summary": "The panic has subsided: What does the market expect from Bitcoin after it rebounded from a nearly 3-year low? Oninvest",
-   "published": 1796643728,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796644892,
-   "id": "22971f03a4c089d0",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b66c4b7abcf2226e": {
-   "title": "Galaxy Research: Binance's $15B Move Cuts Quantum-Exposed BTC - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FMktqckliNW15VnRWRlhNenVvdmV3MktPNXo1TExFY3RnWE9vUy1jaU8wVE1Wa1JDbzJwbkxUU05OeGU5NnNRbFdpMzMteFdSUzY5OW1qTGpKTTl0MXJ5UGg3T0dxMGJ3bURJ?oc=5",
-   "summary": "Galaxy Research: Binance's $15B Move Cuts Quantum-Exposed BTC Bitbo",
-   "published": 1796643900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796644892,
-   "id": "b66c4b7abcf2226e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d3ac7d0488064907": {
    "title": "Ethereum Foundation Warning Spurs $38.6 Million in Net Outflows From Privacy Protocols - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IMzJjcHJFdWdZS1hjNUdzSFgyRGJaSW1zUUtsWks2SXJMZXVWcXdPQWNvZVNua1I3Q0FTOEtsRDJVZ2ZyQzlsT3lWZ1FJNDhwY2N0Ug?oc=5",
@@ -170,27 +30,6 @@
    "words": [
     "outflows",
     "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "79e354e84718e775": {
-   "title": "Crypto Weakness May Warn of Broader Risk-Asset, Commodity Declines; Tether Could Overtake Ethereum - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HUm5LMXhoOFMyYnU5aXBxcUtBblJNNG1Cdmk4WWFza2FxM1NoMjJhT25oNV9qQUtZVHlkTGduQi1yb0tFQzh5bHZVLTdzazJzdUZTZw?oc=5",
-   "summary": "Crypto Weakness May Warn of Broader Risk-Asset, Commodity Declines; Tether Could Overtake Ethereum bloomingbit",
-   "published": 1796644173,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796644892,
-   "id": "79e354e84718e775",
-   "score": -0.482,
-   "words": [
-    "declines"
    ],
    "coins": [
     "ETH"
@@ -294,25 +133,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3c03f0bedceb52b8": {
-   "title": "Ethereum Foundation Tells Tornado Cash Users to Exit, Says BN254 Is Unsafe - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2lScjhaamstaVZ6N2J5LVNlcUQ3Vmpkd2hhcmpiU1gzak8wQUlnU0hwWFhtbGhGbkY4ZGV4YWk3WHpoTnpYYTIzZ01NTHZ2eTlzN2NjWjZEWTQ1UkFlbHFqR3lkczNXdk9hQWFUcFBqcDhFS2xYNFVUa1hXZ2VCZHB4NVd6MEJfZEJGTVJGNHRiMHBGNnI3SmFya29vMWRl?oc=5",
-   "summary": "Ethereum Foundation Tells Tornado Cash Users to Exit, Says BN254 Is Unsafe Yahoo Tech",
-   "published": 1796643914,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796645473,
-   "id": "3c03f0bedceb52b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "adbe97554213205e": {
    "title": "Jupiter regains Solana aggregator dominance with 74% weekly volume share - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01WF90ZDI3d2JSREMyWEFsT3BmZnkxNG9EWVgtWWFhZDJPUWdmOXB3LVJ3VFhTbmNhVU5KLVFXSXFGNjNxMkJIbmxUcGRhM0ZlLTZFTllVQ19LajV4VWtiVUYyS0FGRE5HanZoT2lPVVBXbWZsclhHR2V6ZjlxQTg?oc=5",
@@ -350,27 +170,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 19
-  },
-  "ab8ba1f9c9c8ba54": {
-   "title": "XRP News Today: 7.83% Rally Grabs Attention as Quantum Tests Advance - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXZVMWJ1M2dBRXhSOS0yU0FCX0szbjNIWGV6RUpNbXZkdVdhWk42TWotR0dLZDJxZnVBaXlOWjRNNWlEUWRraF9vcUZYM2J6eTJ3SG5WMFpBS2lYQ3dnQWw4dHJtYWRPUENyRTNDX09qcnFRVXNJd3VUcmNSQmxrN1JwRG9rUUIzNmswUTRB?oc=5",
-   "summary": "XRP News Today: 7.83% Rally Grabs Attention as Quantum Tests Advance CoinGabbar",
-   "published": 1796643900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796645473,
-   "id": "ab8ba1f9c9c8ba54",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "32a36b00c6d75917": {
    "title": "Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market - Barron's",
@@ -548,28 +347,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "53ef4d4ea243a036": {
-   "title": "Solana regains ground as oversold conditions fuel rebound. What's needed for a lasting recovery? - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOFRQaEVBLTE4N3dad1VsTUhZanFiMVFaZXkwLW5VblNKYXJOU3NDT0dXblBQdEYzMHdNUW5kZGtQV2xuVGNGSmFTeHRQeVMzWEpXM01uaEE0RDVDV2gtS0VUazA4azhYZmdnRnVVTWNJYnhzUS11OHRfTjA5c2U4UmNYZFRCM1BLUnJETVJ3enRqNlRvd1hjZFpoTksyZU5qQkVscF9NNnV1UzZfMEF5S0k1TnRHZ2hkN3NNVEtuMV9pTUg4TGVQOEZ6ZnJQQ3BCZ1E?oc=5",
-   "summary": "Solana regains ground as oversold conditions fuel rebound. What's needed for a lasting recovery? investingLive",
-   "published": 1796644073,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796646061,
-   "id": "53ef4d4ea243a036",
-   "score": 0.874,
-   "words": [
-    "rebound",
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -1024,28 +801,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "e662455521138560": {
-   "title": "Bitcoin rebounds as Binance CEO challenges a growing investor fear - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUlJoUFpZUXhvLVhaRnhqT0lKSnpmZjNXck5iazBaLVZwbGc4Qk1rQnBMYVlKX2pTNFpBNGFCeTAxeGFmSU9VQl80cnhmWU5lS1NaWUo5M1o0V21NMHFJTmRrNDMwNlN4X1E0bnhqQkxiUEVLRlI5c0tZRGtJdENYeEpiZmJBbVVodV9JT2lhOUk5NVZwZ19YcnVQLVUwSFg0YWNZbzhuYV9kaEpFdmZKbTJTZ1BlUndfb0dmN1dEaUptX0tt?oc=5",
-   "summary": "Bitcoin rebounds as Binance CEO challenges a growing investor fear TradingView",
-   "published": 1796643756,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796647257,
-   "id": "e662455521138560",
-   "score": 0.149,
-   "words": [
-    "fear",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "07aa73ebe5abeb12": {
@@ -8160,25 +7915,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "3aaaeae13ba3a8f0": {
-   "title": "Ethereum Foundation Tells Tornado Cash Users to Exit, Says BN254 Is Unsafe - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbzliV1FIbDNaR3VwUlZCNVZsLWFBN1g4M2Nia3lwVnQzYzV5WVV0NmlQQTVPRTd1MnAtdG9uS2FJYjhHbGlENGh6VDl6aE5ITUtDTmJaMUxfa3U1MzlZX0pHOGlXMDRBRG9nVG91M0xiZzV3ZEVfTjFMSjlKQzVJRVdpXzlVa0VCbG93ZGt0N3cxT0dDQUNZMkJZaVBmdTZwTUprdg?oc=5",
-   "summary": "Ethereum Foundation Tells Tornado Cash Users to Exit, Says BN254 Is Unsafe unchainedcrypto.com",
-   "published": 1796643900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796664058,
-   "id": "3aaaeae13ba3a8f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9ec66736939567c0": {
    "title": "Vitalik Buterin Says Ethereum’s Consensus Curve May Now Be ‘Within Nation-State Reach’ - unchainedcrypto.com",
@@ -49504,7 +49240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "92ef11ba75334a16": {
    "title": "Ethena to Offer USDT Loans Backed by Bitcoin and Gold as Tether Plans Investment - Koin Bülteni",
@@ -58265,7 +58001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b351f06f680e2ec6": {
    "title": "Ethereum flashes first weekly buy signal since June 2025 as ETF outflows persist - PrimeXBT",
@@ -58673,6 +58409,299 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "c5dcd14bb833cfec": {
+   "title": "GameStop exits $500 million Bitcoin bet with nearly $150 million in losses",
+   "link": "https://cryptoslate.com/gamestop-exits-500-million-bitcoin-bet-with-nearly-150-million-in-losses/",
+   "summary": "The retailer closed its position by Oct. 31, selling most of its Bitcoin for cash and delivering hundreds of coins to settle covered calls. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796816435,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "c5dcd14bb833cfec",
+   "score": -0.336,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96d11dde4317118c": {
+   "title": "MIT to Host a Google Quantum Computer Under Paid Deal",
+   "link": "https://thedefiant.io/frontier/technology/mit-to-host-a-google-quantum-computer-under-paid-deal",
+   "summary": "Google plans to start installation in 2027. MIT expects the machine to be ready when its new shared research lab opens in 2028.",
+   "published": 1796816983,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "96d11dde4317118c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bea5d33072cfeebc": {
+   "title": "Bitcoin Group Sees No Immediate Threat in Quantum Study",
+   "link": "https://thedefiant.io/news/security/bitcoin-group-sees-no-immediate-threat-in-quantum-study",
+   "summary": "Google Quantum AI researchers modeled how a fleet of hypothetical machines could recover a Bitcoin private key in about 21 seconds.",
+   "published": 1796816717,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "bea5d33072cfeebc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "060edd653ec4516e": {
+   "title": "GameStop Bitcoin Holdings Fall to Zero in Q3 - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQTlfSTVzeFlTc0RXS2FkNXNoQ2p4cTctaVBJcUJzYlM5LWpvbUhPbjlPZjZkR1VOVDhuZHU0TW1EM0taWUJFeE1oN2l4dmh6VW51MXpmcDNkZTduenpoMmx2bklWc1U4NkkzWExxSG0xZEhJS2xlUHFHYzBkQnowVFZuNlVCSU5NWVhqd1puS3FyMExCVkZIZVRRaWtxZHJ5dmdBMGZpTWFGYVphbk5EY3hES2x4cm9ZQ0xCblozSjhqQnFwNGZNV0lR?oc=5",
+   "summary": "GameStop Bitcoin Holdings Fall to Zero in Q3 Bitcoin Foundation",
+   "published": 1796816811,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "060edd653ec4516e",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ff3b64eff82e245": {
+   "title": "GameStop sells entire Bitcoin treasury at a steep discount - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV3IwMThPcUNTN0gtcU50ckZPZU5ZeGQ3cW1JckVCdG43c1dfVVB2ZlJzMWdpUlNNRVFqWm1DSXNCWk9uSkdtUmhyNUkyWERqOHRhMUh5R2s2X0p5bVdVWGhRREpxR2FoNFBJcG1sVUNzRXpFa3pjZzF1R0JaZ0FwR0hSR3Q4VFpPTV9Kc0NQVWI0LVRoTmRhOGliUFhKWUVQYXJpTDNVcFBrR0xKNUxWdnV0S3kyN21LODI5U0hB?oc=5",
+   "summary": "GameStop sells entire Bitcoin treasury at a steep discount TradingView",
+   "published": 1796816141,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "4ff3b64eff82e245",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1943313bbbd4805": {
+   "title": "Betting markets see little chance of bitcoin recovery this month - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTG9PdE1SUDNLdzNnWDNnQU1oX0cyWkR3SU91MFU2TFNrNlY1R1B0dm5vdFVOZ0tPQzlpTVNyVW1nTnFLZ2MwNS1ZWTVKWmphRno0WjJlb1BmMlBCWXQ5TTkteksxd2xSbGNDTjVJZ3p2MVhqdlRQSWJXdk5lUWNNZmM4SDJWTE94VFhibkxlcFpheHFlVHhod2h3eU5hRWozbWRucHMtdUFDM1duZEh1SGdxbDhWUm9WWVFDa1RfTk8zTTI3d25rMmQxSXEyY3B0?oc=5",
+   "summary": "Betting markets see little chance of bitcoin recovery this month Proactive financial news",
+   "published": 1796816160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "a1943313bbbd4805",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "121e0d6580d6a791": {
+   "title": "GameStop Dumps Bitcoin Investments at a 20% Loss Amid Growing Cybersecurity Concerns - IGN Nordic",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdm8wWllGaEpnenAtZHdpNzhqZnRnWDhZN2ViRWV6QnhMNW0tT0ZMSFR6MGowUEdFQ19uczB5Slo0Wk14b3RodFZRNG5HTkhpTUtUcVBPaXFtYlBVcFlhQi0wRmVFVXBVNE5UN1pjQnRnXzlNcWdpelRCZzlVdU9RRWxzdExWX0F2NlZTYVhzaXUyQ1hDT0dnRUt1elA3NVpnVkg4N2N4dkphSnNXYjRZMS1uN0Z3OV95REdNTEkwdw?oc=5",
+   "summary": "GameStop Dumps Bitcoin Investments at a 20% Loss Amid Growing Cybersecurity Concerns IGN Nordic",
+   "published": 1796816625,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "121e0d6580d6a791",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bd54e19b7315e4e": {
+   "title": "Ethereum Hegotá Upgrade Targets Q1 2027 for Quantum Security - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWpFenBObFpPWTdWa1JZX0VFU1lXOTQxZzI1N2pRYUZIZGp5NXRYN2ZJeU9LUUE3VWZMZ3BUcTBIYmtuZ2NrZVRQUm1WNmlPZnkyNUplVjA5STlDQXU5T0JYSXg3SjV1akxYZWJoQ0VNZ2pVbl9kOGlyVUNoVTBVZ3M1RDZTNmJUQXlRRDFUZUJSRF8xUjgyNGNBREwtalE1blNIQ243aW4?oc=5",
+   "summary": "Ethereum Hegotá Upgrade Targets Q1 2027 for Quantum Security Bitcoin Foundation",
+   "published": 1796816809,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "5bd54e19b7315e4e",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9bcfd408a011bd24": {
+   "title": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EcjhVNFVSRXVLU0pRdWozaFF0OFd1TjI0V3ZwODZnbEFhenJFa0NmZFhEcUpHbXN0Q0RiV2tYdTdYT2JfX3lkd0FKeEE3MlBnY3VoZ0dmTnJxXzh6enZLVmZ1QnJEQWFmQU5XX2dOU0NjZ3hiMFBF?oc=5",
+   "summary": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows Crypto Briefing",
+   "published": 1796815939,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "9bcfd408a011bd24",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e754c43b990d584f": {
+   "title": "GameStop Closes Bitcoin Position: $328.7 Million from 3,858 BTC - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlVwYXNfR3FITjVLTmZOeEVvVkdwY3lqajFnREVQSUN1cmwyUXlfQjUydWtlZDRuNlBuOTl6Sk94TFFhZUpMRmRQVG9iRzJYd1hIVjZFaUtJNGR5bzdmVlJETHd0Ui1zQmI0MFEtR0ZHLVNKMHRsZFpYeXJwMmRqN0w1RkVKczl2eUxFWTFvLUx4dEJ2dnVuWlNvZjE2cHQ5?oc=5",
+   "summary": "GameStop Closes Bitcoin Position: $328.7 Million from 3,858 BTC Koin Bülteni",
+   "published": 1796771141,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "e754c43b990d584f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c42fa03c0d3e5a5": {
+   "title": "Arthur Hayes Buys This Altcoin Again as Whale Exits With a $6.3 Million Loss - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlFMekZQZjVsVEF3VldPdGR2eVlKRmtoeXB2TkVOcENQeFFVOWYyRHExLTR1SFgxZzN2a2hDa1dnRjI0aUl1ajFVcnRyOVR6T2c3am5iQ3dnbGF4V05GSHpEYy1KLVJGWGhVYVhIWW1YUG16LTN4dVp6cGpQelV6LU5lSU9keVd1Y0JXdmZtM0ZQY1FUYjRPclNaXzBTOGoyNDJfZVlzTWtTYzJQaU1fVlVkZi0?oc=5",
+   "summary": "Arthur Hayes Buys This Altcoin Again as Whale Exits With a $6.3 Million Loss Koin Bülteni",
+   "published": 1796788310,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796817063,
+   "id": "2c42fa03c0d3e5a5",
+   "score": 0.075,
+   "words": [
+    "buys",
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c92b0fdddca811d": {
+   "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjVzVDbndqQzYycFFxXzZyVXlMbE9PMm5VYUlXU0JIWmN0Y3N2ZjJ1Y2ZIaFI1Nmo2RkYyejBFZVhUeWt5QXRoXzF0cHUxS1lPNWhvVXlZTlZYcjJIRDF5eXNXRzdCRmNrWS1fanppdHBUemZUWGZNcTlKUQ?oc=5",
+   "summary": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone Barron's",
+   "published": 1796816520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796817063,
+   "id": "3c92b0fdddca811d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8d9214afbc2b001": {
+   "title": "Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEloLWU4OXBYZ0Q2YW9YMVpMWWw3bVBFZ3dQaGt3bjdOWUJGR2w1UEpNRjdRclpocXlhZjVfWlJCbDg4bVNOd3NsX2RsejFmWFQteFFnU2l0U1dzVENsNFg3aGVIUWJfQ0tlNTZzNWd4UXBPYkNiWk9oYlJVcGo2dmFjY2JxZFo3Z1dZbmN2eVVsM3FFSmY4LWhJbjRPV1RGTndlWEotaDV3b25WdnVpVGdWWjdhYTM4Rk5OTFJWcXktUTA?oc=5",
+   "summary": "Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case TradingView",
+   "published": 1796815770,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796817063,
+   "id": "a8d9214afbc2b001",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "599d5efbac4f5afd": {
+   "title": "Fed poised to unveil rate hike, updated policymaker projections - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXRvTTNJd0ZzeUpiVWt3V0J1VFlleW5FUTJfSVNhSWtBekFOamxfQi1xSFhWVG5hY1J1eFNoeDhwMk1FWXRWWVVtbzl4VEtKNDYzUTdKcEx5V3k4MENHLVBsLTRTNnNHcDFWNVNPMGJ2WFp5aVFjam54S3k2UnVMU3RSaEN6VzFMZnFOaFBhMlBCR1QtdjVv?oc=5",
+   "summary": "Fed poised to unveil rate hike, updated policymaker projections Yahoo Finance",
+   "published": 1796814344,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796817063,
+   "id": "599d5efbac4f5afd",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2f33b46956b58009": {
+   "title": "Stocks diverge, dollar edges up before Fed rate call - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0ZPaFhJa2R2RTJZU2l2dkw5VVg5VzNNYVJ3S2E2Yk1lWm5SUC1DR0I2bC02M0dPUHdqRmwxT2VUUVBySXM1Z3MtZUtKZnJoaW5KZnpCbDFEcWc0NEstRFZSam42UzFTLXNVdlE2b1ZzNG9qM21xd0hRLXZQLUxhQ1RQanBKT1E?oc=5",
+   "summary": "Stocks diverge, dollar edges up before Fed rate call Yahoo Finance UK",
+   "published": 1796815857,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796817063,
+   "id": "2f33b46956b58009",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
