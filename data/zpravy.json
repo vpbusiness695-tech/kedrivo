@@ -1,59 +1,5 @@
 {
  "articles": {
-  "76b2ef3a8cd1d98b": {
-   "title": "BNB Chain Surpasses Ethereum in Tokenized Treasuries with $4.39 Billion - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlhkd3FGdFpMNmtSaUZVMUJIYy1IZnE5cDM1TDdqT0JMaUxNN0hIX2l1bEhDcmd5dHFCSTBhakQ0VXV4cllwbS1nd2JnRkpBLVB1UmZaS2FtM2gydXlNWjdJcl9vVkZIdW1rZ0hCNHh6ckFwamxpeFFzOFFpVmJ0d2RRYUM2bFE0M1NpR242V2RSSXdPblBKQ3FQU29RQzJfV1hhSDlobw?oc=5",
-   "summary": "BNB Chain Surpasses Ethereum in Tokenized Treasuries with $4.39 Billion KuCoin",
-   "published": 1796625507,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796625663,
-   "id": "76b2ef3a8cd1d98b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "731e47140bb342b2": {
-   "title": "UK regulators unveil 18-point tokenization roadmap for financial markets - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGVUZUkwdlI2NXcyUkxCeHVxd1ZsZWQ3cjVLSV9obkY0TDdHREEzdmd2VUFhZHhYdkcyS29ZdnlCMXd4U2tIdmdHOFZBdUFxTHB2akJvVllBb1hRM1Bnd09jdnY2Z1FJVU5HRV8xcF9vVWl5MUNpQl9WZ01DUGw3cDdiMG1LSVpwN0FSQTN4ejd5Y3RjM2c4TA?oc=5",
-   "summary": "UK regulators unveil 18-point tokenization roadmap for financial markets Crypto News",
-   "published": 1796625240,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796625663,
-   "id": "731e47140bb342b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4c5bfb85e80ea752": {
-   "title": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPem1YYzc5STUxbGs0c2JoR2RWMmVHMnRwdHVlUTFnUWdBR1QxODVpeXZWNXMyb2luMUlBMTVOc2ZrQWhkNjJib1RaVnBWa2Z6a2sycVJvZUlRWS1jT2lBV2dRMmxiYUpYWThheW1lbkVpSzVKTmJKRDVWNHpPNmhfN0VXZWFySlp0UkFJNWVzWWwxNnN1RE5DTzdrNldVSm9FSUFIVFZ4QkVmMXdlb3hGUFNNeHFlejk2Tnc?oc=5",
-   "summary": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus FXStreet",
-   "published": 1796625414,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796625663,
-   "id": "4c5bfb85e80ea752",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "282dd2d2c7bf6a52": {
    "title": "Bitcoin rebounds 9% to $47,900 as quantum computing fears ease - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcEY3NjM4RWk3eWlMNVdzZzcxWlktU2xSdWZUc1NsNGFHbUNTcHdJbm9HTU05V2d1YXhvWmNSOW5sWjgzUTN3NzhYLU9QM1c1ajVYWGplY3lmdDJpWWRRNDBNcFlkbzZhT2Z1VTBzRVlEVlBzbm9lR203QUNqbDIxei1pV2dzdWVyNVJVNnVJMzNiSnBQTlZBc2NYSjBGTnNxZTln?oc=5",
@@ -74,46 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f7dcbe3853e7efa0": {
-   "title": "Tether passed Ethereum in market value after ether's 19% crash - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdkNkb3RQMUJiS2dKd1ZVSmhWQ0RfcU1Bd2U5RFhDM19IbEtNS0d6Y05xQm9SZ2dRYzhLYTRFYXE4RVVLSXptMHBXSFlJWXR5Qy05LWR1Z19FdDZxVU9qVmZMeEowVjJLVE5ZcXNRbUxMajBZVTE0R1BaM0N6V0JDNEJGYWJ6MlNOQXZWaGVtV3Fwdw?oc=5",
-   "summary": "Tether passed Ethereum in market value after ether's 19% crash Startup Fortune",
-   "published": 1796625442,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796626264,
-   "id": "f7dcbe3853e7efa0",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "c00b04de5cdf8304": {
-   "title": "XRP Ledger achieves quantum security milestone without halting its test network - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4MDZVMlpwUGk2UDNFZ1BWTGpyekd4VXIzaUQ0eGxCa1c1YVprWUE5VE5Rc1h4TUI2U2sxMlNoOTdEV3NJSEtrd19RcXJEdkp6eS1YY0FMMEFJOEMtQW8wUTk2ZlNIVjRyYlVJRUtzZnE5dlhsNm5Z?oc=5",
-   "summary": "XRP Ledger achieves quantum security milestone without halting its test network Crypto News",
-   "published": 1796625600,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796626264,
-   "id": "c00b04de5cdf8304",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2d4ca93981552828": {
    "title": "Spot gold trades around $3,750 ahead of Fed policy decision - Anadolu Ajansı",
@@ -816,23 +722,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ef41ba4e0de9848f": {
-   "title": "Aztec open sources Oxide to add a TEE safety net for onchain privacy - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpTlM0WFVVSGtSdHozNDVZY1k3Z1JzS2ktVS16cV9uZ1BWSjY2ejJ3bVVRUDIyRFZUbWw3S0MtZ2R1MUEwOEF1TGxkOFB4X3dHVDhDNlZyVjBNYUpVbGt1eFZPZm1LUlZHY0VBS1FZc1FCZG9YQUp6Xw?oc=5",
-   "summary": "Aztec open sources Oxide to add a TEE safety net for onchain privacy Crypto Briefing",
-   "published": 1796625608,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796628670,
-   "id": "ef41ba4e0de9848f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ebf7fe4d2047a4e6": {
    "title": "Dogecoin Rebounds 10.04% as Futures Open Interest Falls 11.32% - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93djdaTEdsOE1oaVhwbllUNWt4aThrSFZzUjlvbEhSLVB1UE5jSk12UHlLZHZhcU56LXRFVGFPZV9jNWd5SnRKWnVVVEMyMjdvQkVpdk9oU0RSUQ?oc=5",
@@ -894,23 +783,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "908d47c6448dcbd9": {
-   "title": "What Market Cycles Can Tell You About Crypto Prices - Technology Org",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZjVxVjh4OFRNQ2hLUG9xejdwRE8zaVZIVkUwMFVlNExWdHZhbkJSZ2FaODNkMV9LZ3BVTTNnODJjM2U1UkpRQWViSHR1Z01pYjg2S1FYYjJSbmJLUl9SejRCLUVES3F3V2QwR21TbGVPbDkxNVdQOGhTcXQ5TDZyQlZQNVlNLTJNcUNuaF9ScUhjLVRL?oc=5",
-   "summary": "What Market Cycles Can Tell You About Crypto Prices Technology Org",
-   "published": 1796625282,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796628670,
-   "id": "908d47c6448dcbd9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5c9f1012fe77acd4": {
    "title": "Google, OpenAI and Anthropic Reportedly Pause Encryption Work for NSA - Altcoin Buzz",
@@ -2131,25 +2003,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "088654c654e0ecfc": {
-   "title": "Kalshi Prices Fed Rate Cut Before 2028 at More Than 70% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QNU81MTFKU21DeTZWVEcyQlFIazJ3Zm53eV9CMjRGTlB4elBkUktwenlNNkFOdU9aZURyVUhXUVNoOEJxZGxqbEltNmxJTHFNWW1JdzRfRkR0Zw?oc=5",
-   "summary": "Kalshi Prices Fed Rate Cut Before 2028 at More Than 70% www.tokenpost.com",
-   "published": 1796625399,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796633462,
-   "id": "088654c654e0ecfc",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "c25515362fecdc82": {
@@ -32138,7 +31991,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "27a2e42702be7c6e": {
    "title": "Coinbase Tokenized Stock (Reality) Price Today | Live rCOIN Price, Chart & Market Data - Binance",
@@ -54340,7 +54193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54961,7 +54814,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5642d102f731097f": {
    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage - Cryptonews.net",
@@ -59394,7 +59247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5d8427f3a5a73c1c": {
    "title": "Binance Transfers $6.36 Billion from Hot Wallet - Coinfomania",
@@ -60362,7 +60215,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bc1655d0ea7e0e0b": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - Yahoo Finance",
@@ -61402,7 +61255,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "168464c4b08cc952": {
    "title": "How to Use the CMC Portfolio - CoinMarketCap",
@@ -61517,7 +61370,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6e25d959c9e9159c": {
    "title": "Cardano price: Foundation backs UNDP accelerator track - ad-hoc-news.de",
@@ -61707,7 +61560,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0cdad447c63b10b8": {
    "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
@@ -61798,6 +61651,122 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6bed9c3e74a7e66": {
+   "title": "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wSldxOE91TWx5NlhvdzJmWW5DUzFEdGFuRmdmYkktUE1idXRtVl9XNlcydU1oZ0VzSXZKSTJKUXhXcTAtTVR5WTF1djhzY3pkaU5USVdEQmNWdE8tOTREVXZlV0pmNHpScUF1QkZVaGlMZXhyVGc?oc=5",
+   "summary": "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection finance.biggo.com",
+   "published": 1796797500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796798467,
+   "id": "e6bed9c3e74a7e66",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c2ab5eafdfb217e6": {
+   "title": "ETH price range on Dec 9, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejg3WXpac3hENlNleF9GbmlmRU9ER0RLVG5JeElyMWJ0NVBPME1UX3JlU3cxSF9ZTERuM1F6MHN4Rm9uejJUY3FDbWI0YlRZbUMwSmt6U3NWVjN4dWhQeW5VU0hjaFpET01ENTRsaEphT1JzSTVMTnNBb0VxUFEwUWxHcGxtT0hOTGlOQzF4dF9Ec1l1VWUxZlpiWTZlX3hJRG5aSmpSbE12cU1sWUxsMGRKQnFjQQ?oc=5",
+   "summary": "ETH price range on Dec 9, 2026 at 12am EST Crypto Prediction Market Robinhood",
+   "published": 1796789044,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796798467,
+   "id": "c2ab5eafdfb217e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "939ed621cc66720b": {
+   "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE9OMldGbzlXSlFDNTVTSVNPbWJSNjBZOFJMZFAzcjE1TEZ3MHJxQ1kyS19lZUhNUEFwdG9mMGUzSXBEa3pxSTd6VEZLeWFIQXVpNnZpVUQtUzRIX1JLNGI1blpUaWoxaUZJbUFldkNCVHRFcmkwR19TNTctT2NVRHdSX2Q1R0ZFUy1GM1U0OHZMcmNzREFycDJDN3ZUQTVKZFlTeWphOHBFUHRlbDFWRXhjQ1Y5dm1lYzc5NW8yTDVBbmpMQVE?oc=5",
+   "summary": "Solana Price Forecast: SOL struggles as ETF outflows return www.tmgm.com",
+   "published": 1796797350,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796798467,
+   "id": "939ed621cc66720b",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "13eb40afd9fd4062": {
+   "title": "FOMC Meeting Begins as Markets Expect a 25 BPS Fed Rate Hike - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMm9fMlJSOWR2YnFMSkhIZ3AwMGNVTGdoYmxrdEs4bE9qSlMtbzNGb285V2RXSVg3TDhQWVZaQWw4X19SZmVSYUF6RWNXdU1pZk5vRHZhcU5mcVdjcWdDSnhOMkpNUlBZeGRxR295TWI3YzVQV0EyU2x6eEdRNUc1SGVTNlpTMkY3TERr?oc=5",
+   "summary": "FOMC Meeting Begins as Markets Expect a 25 BPS Fed Rate Hike CoinGabbar",
+   "published": 1796725980,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796798467,
+   "id": "13eb40afd9fd4062",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d036d7a660081493": {
+   "title": "Avalanche (AVAX) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPWmdlX0ZYZ0ZYTzQtS19iLVltdGZPTWZoOEhBdi1RbVZUS0piUU1HMEFLUHAtQjBtQ0hpXzJZWVdQRlF2bGRCOGZ2WlF4S0UzcWNjUjBYU2VKLUVqOTBRN0lOZjhqdGN4d0FwU2NuYWZYazZwN1MwNlVqZFBBREJ1NHNTQl9XaGt3ODVCd0VJdGNNQm13dkNVclBDMlhYQWJ0TE05SlpIVzYwQW5WTTY0bFBJdzdyTUtWcFB5N0tsejRkTEJRTGsxUWNQdGpBOW02Z3BpSnRKdkVqekllYUJvRWRBU0NNbGZUYV92VGtfWDFzUU9EcnZ4Und5aDZDdDVGV2RGVnV0cnA4Z2hMWEFTdEJZN2Z1T0hrNmNDYVFVRFAzNEJUOC1QYUtyaUVuTVU?oc=5",
+   "summary": "Avalanche (AVAX) Price Today | Quotes & News Moomoo",
+   "published": 1796739759,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796798467,
+   "id": "d036d7a660081493",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "501929c4aa700c87": {
+   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlc4WWNLV0UzWXVaeW5BYzNyTFFVQVg5X0Q1UTNEbnZvRk1QZ0xTMXhGSG8wZVRqdHctN2NFb0ZDTXpSaXhRbU5DZk1RTTZSd2FuNGRQTDAyWjBWUmdUTV9ma0sxWm5XbUtUbXlEV0xJaGFjUW8tTXBGZ084bmZmV0lyLW01NjNCeDY4cXV1YUNJLUYwWTl0ZkZibG1WNmEyTlhtcUhYdkwzSUdhcVJPWXBn?oc=5",
+   "summary": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. The Motley Fool",
+   "published": 1796797802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796798467,
+   "id": "501929c4aa700c87",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
