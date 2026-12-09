@@ -1,68 +1,5 @@
 {
  "articles": {
-  "e0f7a2fbc599ef39": {
-   "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run",
-   "link": "https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run",
-   "summary": "A Sunday rebound above $47,000 wasn't enough to reverse a 22.6% weekly drop on Coinbase.",
-   "published": 1796604199,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796604658,
-   "id": "e0f7a2fbc599ef39",
-   "score": -0.245,
-   "words": [
-    "drop",
-    "loss",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "29740e97a8e9e600": {
-   "title": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFQ5YmlObkRnQWh3WmxlLVE4SzdYbGI4WnpmZ21zWWIyLTZIdG5rbkhuVnhTQkdVM2p5UWhrYV9vX0J2SUlYZXpiWHRjT0s2eUVVLUhBU1FvSHE4VFJQZksyNE9HdFZsQzFLYjlpR2xNN2hrOWd1OUxiTGk3cUY5NlhuNkM1Z3NxUVZYTlAzU2MxUjd5?oc=5",
-   "summary": "Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run The Defiant",
-   "published": 1796604227,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796604658,
-   "id": "29740e97a8e9e600",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3eba240737ee5c8a": {
-   "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWE1UaUpGR1pHM0ZuRVM0MlBGNGN6dWFDeEhlaGY2TmFLUmdsSGZRQ3A1RjFaX2VYMERJWlZfeUFSRGJWcWR3QnJMSjFpV0pxUXN3TnRjbWdxbklDRkZnWDBjVUJDdms1RVdBenJZRXlnUE42TkN4ODY0TDVXbWVyeXVPRE15bWRUdzREbHZ2UWNxXzlSd2hrcGhBR1FwcDM4aWFiVjl4TEszWkl5aThMVE1LdF9USldOcGRveE8yWUYxX2NNeTFUUkF0ZGVaVm8?oc=5",
-   "summary": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting Investing.com Canada",
-   "published": 1796604571,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796604658,
-   "id": "3eba240737ee5c8a",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "513ecd4ac7df2e2d": {
    "title": "Kairos Traces 9.7% of Reactivated BTC to Exchanges",
    "link": "https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges",
@@ -102,47 +39,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5cc1e8ce4c6b2e4b": {
-   "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONGhjRldHVHhuVUdHcUN2VHV5clkyajRjanl3Mm05dnpKbGU0REFvQVIzMmZpWVZUOTdHSWVNdmFwM05DMmF2WE12VWVyM2w1V3YxWUFJQjlJa3N2MnJVWXpqTWxLWldDREh6LTJOMkRLSEtBaW1QUGlMc2VVZHJjN096aWdHU3NPbEltVkdQd3dITzFkbEpuMERGT2xYWmVEWFZncmV5UExqRVc5XzFYZGZhS1FRQ3hKajJQNGQzYw?oc=5",
-   "summary": "Bitcoin rises to $46.5k after encryption fears spark crypto crash Investing.com",
-   "published": 1796604300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796605281,
-   "id": "5cc1e8ce4c6b2e4b",
-   "score": -0.809,
-   "words": [
-    "crash",
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "c31aeb2cb1241d78": {
-   "title": "Over 43,000 dormant Bitcoin reactivated since December 3, but few reach exchanges - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wa1RIdHBzeFNnWTZEVXFVYkptajFPT0daWXVEbkVMSDc2OUhzdUd5M3dZb0JMNXFLclRvYzRmV2RwLUFOLU96SDV0Z3cyTUdRNWNDekp4N1NaSW1HMjR3UV9zbnV2NmpsUnkyMnpTaVhLc1hQZmdxSjBaNA?oc=5",
-   "summary": "Over 43,000 dormant Bitcoin reactivated since December 3, but few reach exchanges Crypto Briefing",
-   "published": 1796604493,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796605281,
-   "id": "c31aeb2cb1241d78",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4f319ff81246f48d": {
    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -159,25 +55,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b412b9510f22cf58": {
-   "title": "Over 43,000 dormant Bitcoin reactivated since December 3, but few reach exchanges - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR05uSms1SUc5NHp1d2xYdnowZW05YTg3SVpKLWZmS1lUOVhmQVVtVjRLUVhmVGZNbW1nRUhZS1YzLS1MellXU1R3TTNhRUxFMzhUTFlyRjhqd3RicUl3VVo1UlBGTzlfdmthVEVzYTRxcTM4d2Exd1lNeHQwd19XXzZmYm9nNVVnU2ZUOUcydm5Pd1JZSlMtX1B1TjY5dlVXSXdENFhGSzFKTHRaeU54ZkZ2SVVudzJYQ3dwUmdPNXJEdTEzYzRxdTVGTTRSQ3ZRQlZRN1RQNndPaWxZS3c?oc=5",
-   "summary": "Over 43,000 dormant Bitcoin reactivated since December 3, but few reach exchanges TradingView",
-   "published": 1796604480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796605856,
-   "id": "b412b9510f22cf58",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "394cb57eb2afcb70": {
    "title": "Dogecoin price on Dec 6, 2026 at 9pm EST Prediction Market - Robinhood",
@@ -197,25 +74,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "7c91167f7a2481bd": {
-   "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNDFTOUJKWGUyVWNKTVozc0JQb0ZUUHVmMHEzdG14R2lVNEdGNFJvcXhaNHBNYnpkSHNQT3BPSHJLSFU5ME1HQ09aQjNkNmw0OWYwS0RmNTFTanE0ZWtJdVJfV3F6Zk4xWU9yTjc0ejRRd0xvelpKdF81dWNRbno1eW1oMklBR0IwQ3F2cWVxMzZZOEhtRE13UUtYWTgyLXZPUkJKUGhaRHl6WkJBd3ItamwxOVB0ZVFDcU11N1pYb1phUlVrUFZIb2JLS25kTWxk?oc=5",
-   "summary": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting Investing.com",
-   "published": 1796604415,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796605856,
-   "id": "7c91167f7a2481bd",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "42cb905731a3a5b6": {
    "title": "Dollar Strength Holds as Federal Reserve Interest Rate Decision Nears - Global Banking & Finance Review",
@@ -10890,23 +10748,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ee813e0e1f93b142": {
-   "title": "Anthropic Tokenized bStocks to PKR (ANTB/PKR) Today | 1 ANTB to PKR Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjR0VaVmhOUGF1S1VOQVVTeml5WXd3THFXM2hSUmt1TU9EczNCYUxPLWNBLWJaU0hEQzBXYUdjdkFIQVhwSktuTlJrZU1qNm05dk42VTdBZHJ2ZkN2SllsNTI2TUhoYmo4ckczZEd5R0Z1Zw?oc=5",
-   "summary": "Anthropic Tokenized bStocks to PKR (ANTB/PKR) Today | 1 ANTB to PKR Live Rate & Calculator Binance",
-   "published": 1796604440,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796641292,
-   "id": "ee813e0e1f93b142",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c4aec293c030d7ba": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46412,7 +46253,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "657d675aea44054a": {
    "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
@@ -51354,7 +51195,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5ddcfefb5a3f3660": {
    "title": "Fed will deliver 25bps hike, economic weakness could make December the end of the cycle - Natixis - Kitco",
@@ -56229,7 +56070,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1d7aaf9abdf2745f": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Chico Enterprise-Record",
@@ -62041,7 +61882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0226f5b72c007cd3": {
    "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3 - Investing.com",
@@ -62871,6 +62712,154 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "00fe6e4bf2cfeb41": {
+   "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2ktZDc4TU9mTFNWcFRsREUxM09YQVFxcTJNQkFsVE5GN0NIVWFWX09hc3lYRlpieHNvbi04WmRtcjRYVFhlZXpyV29Ya0ZMeEg4MWlTLS01RmxDOUUwX3hqeGF0RTRiTXdPeHFDcVdHOTIzZjBOYi01MHpVTDJPUTZWVDJQdzhweTJ1LVc2NElzcjBMdUdOanhwWHptMmVUMGllcE55UkNKaWVYNDUyU19pOXdRbG1pZUphN2liQQ?oc=5",
+   "summary": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. Nasdaq",
+   "published": 1796774940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796777453,
+   "id": "00fe6e4bf2cfeb41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bfd82e080bac9190": {
+   "title": "Today’s Key Economic and Crypto Events: Fed Chair Kevin Warsh Press Conference, FOMC Rate Decision - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRenNSQUdocnZBSGJ5ZXNDM0gzRGJCM1JoX1ljYUpqRkNEdlFzWFZKZl94dkVGUjlJWUpNT0FiT1RKS3phakMwQlhsdnhOVWdIbjBBTg?oc=5",
+   "summary": "Today’s Key Economic and Crypto Events: Fed Chair Kevin Warsh Press Conference, FOMC Rate Decision bloomingbit",
+   "published": 1796774861,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796777453,
+   "id": "bfd82e080bac9190",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a25b5217e20e4554": {
+   "title": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WRXA2ZXlnTEF2NENYLVZyMmxaYlc3SlgtT2xsQWJfZWtfQ09NNEtoWlhJcHVnaFRjNWswdmtxQ3pTOGZIQ1dleXRQaDhjRjNIdXhWZzZTR2xjdw?oc=5",
+   "summary": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve Cryptonews.net",
+   "published": 1796753712,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796777453,
+   "id": "a25b5217e20e4554",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72323b277a288968": {
+   "title": "Robinhood Launches U.S. Crypto Perpetual Futures With 10x Leverage - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XaDFnSWI5bEhwYzVlOFVHYXJJb04zZV9JNHpXVkFaaUJtWmJxSmZ3aS1jUi1DOHRfTWlrM2VqQmxxbll1bHh3TVVaTmlTSHkzQWg2bFdZZ20?oc=5",
+   "summary": "Robinhood Launches U.S. Crypto Perpetual Futures With 10x Leverage www.tokenpost.com",
+   "published": 1796775840,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796777453,
+   "id": "72323b277a288968",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "741a4a733e15aa83": {
+   "title": "Best Offshore Sportsbooks 2026: Top Offshore Betting Sites for US Players - Sports Gambling Podcast",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTAxZ2djeTJHeENRTkZlY3hBVnA3WWtVX1FyR2ZFVUVnVHJhUWVvV0VKc1NRWlpNTm1nQl9sNjlZcTQzR1FxTnZDWGtqOHJDZmVpbXlrMHFlN25GWnN6MWZXTlphbm82N2pKMDNNR0tmWkFzaUZxb05fZDBSUHdBbVRBWGxrZWlUaE9V?oc=5",
+   "summary": "Best Offshore Sportsbooks 2026: Top Offshore Betting Sites for US Players Sports Gambling Podcast",
+   "published": 1796772165,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796777453,
+   "id": "741a4a733e15aa83",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cb7058143197144": {
+   "title": "Coinbase, Robinhood and Uniswap Bring $1.1B to DeFi: Who Bears the Credit Risk? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUI4T0JvWVl5VTZqQVJkTElVTVVCRG80NGlRUVVrTTdpN1VPS19ZdGlZdFpqbkFsUWxKaEV5YkNQODZqZ3lELXBjYXpPbkIwSDByNFU0Nm01U2NWbmlDMUdQb2ZYVF80aGVOWlRaLVlJQ25sNzVjWHlqa0VCcENROHVIamxzMklBdmh3YjVsbkxXQk5YNENicGwxTjNqRlEzWU0yX210OGdVdmZHNmM3QklMWGQ?oc=5",
+   "summary": "Coinbase, Robinhood and Uniswap Bring $1.1B to DeFi: Who Bears the Credit Risk? Koin Bülteni",
+   "published": 1796755363,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796777453,
+   "id": "5cb7058143197144",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9154fbc699b1628a": {
+   "title": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDM3dHh0cE9jTVQ3dmhRdm9RbjdRbWN0SXBVcnlSWUx4UHRNNGZVVkZ3OG12TUQzdXpNRjR1RVJrM2ljYlg3amk2T3A2Q0IzaURRTXRjd3FyUWlNa0JoMl9aVWhGQlBxVG92MzBadEVfdmhhaVhPYWdzdEpvaEJVR0FVU3JFd2dIZUQzTVdkOWR4RVppSGNsUzJNcnd6V0NYYVRDYjVZZTRRdGdMSTRHNVU2OA?oc=5",
+   "summary": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right? TIKR.com",
+   "published": 1796771515,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796777453,
+   "id": "9154fbc699b1628a",
+   "score": 0.352,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44d9d204ae2024c4": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - WHNT.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcjNpXzZnbzVjTjhaRlgwSVhrd0luOUI3VE9RTEhhcDQySGhhUTBWamoyeHNkanA3MzNMUGJwOTVITi1VSnEyeDV1YmZSZzJTVzBuZ2VuWjByVHhmMmlsYmhKX25UTXI0aUJwSVdZN242eWM1cDRvb1ZDLXozRTdPTlFHa3NTdC12ZDNNelcxQkk4aGF6OFVGVGVoc2dhNUJsSjlqdEx2TDFvSDBNdFNZd3lGM2t6b3NVdTlueUZXbDNwWWI3OGfSAcsBQVVfeXFMTU5VQ1FMYUYxNzJfeVMtcHQ3NjdScVlCeU05Zjc3bzE4RV80X3pvMFhaQW1pYW02OWljMm1tOURYbTlqVXN6UkdpeVJFUmZXcU5hVnJtd3BteTNkWXByR3BRejhxb1EzektiZFBpcS14bDVnU0JhbERCM25XeXFhVVJpWVF4TUItQWNEMWtadFFLWlZ5NFgxaWY1TTI0MFVOWm13MkpPS2FVTDBFU3l1MHFkNDQ1MGs1blFzWnlNMk9vWlhObVNFeW1hU3c?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent WHNT.com",
+   "published": 1796751877,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796777453,
+   "id": "44d9d204ae2024c4",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
   }
  }
 }
