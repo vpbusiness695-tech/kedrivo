@@ -1,58 +1,5 @@
 {
  "articles": {
-  "c81f1c688c979c0a": {
-   "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-   "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-   "summary": "A researcher found Hisense's smart TVs quietly send a \"fingerprint\" of whatever's on screen—including your PS5 games and streaming—to an ad firm, and the usual privacy toggle doesn't turn it off.",
-   "published": 1796679364,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796679439,
-   "id": "c81f1c688c979c0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c47a2b789e8d388c": {
-   "title": "XRP ETF Price Forecast — XRP ($8.74) $10.21 Upside Target on $0.915 Reclaim - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNk4xdi1sTHhWTmM1YzQ5dU9DcmF4M3NvRF9KM1IzOUdQaDBMeWFXUG1nTjhaSTNsUVZNRHRlV1VmNXpXdjJHV0dxVEMzTTRMUHhTaUY4ZktXcG5lNmxNV09CRXpnWjJYMlktSk4yUk9NdW9PWWgwdWJoRnBmeWVSSExsVXp6b01hcHhnX3FocVo4anhqSUdmZTVwX2tTeVM2WTdtdG5weTVlMHlMQW5RUlJSSktpR25ONkJXZXhvMGtxODQ?oc=5",
-   "summary": "XRP ETF Price Forecast — XRP ($8.74) $10.21 Upside Target on $0.915 Reclaim TradingNEWS",
-   "published": 1796679244,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796679439,
-   "id": "c47a2b789e8d388c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "9f7d9dddf4983fa2": {
-   "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike - HousingWire",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96MXZMRkJBMDBCY2Q3dmlIWXlQWk1lX1hlckVNXzBpMnA2cEdodzhMcWNTUDZxSnVrV1Q0M0RtanJwMUprY19nTlRUWjhjRXMtMG1YcGJKV1I0a01XRW9HZ0V6VE13bHFLNENKdnFGWQ?oc=5",
-   "summary": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike HousingWire",
-   "published": 1796679120,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796679439,
-   "id": "9f7d9dddf4983fa2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f92fb64c2ac6e144": {
    "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
    "link": "https://cryptoslate.com/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying/",
@@ -1170,25 +1117,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "bb6f79c88005f4f1": {
-   "title": "Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNDlFWkhwNmZKcVZJNFk5Q3F0T0ZEdm5TWm9JVFlMTF9tTkVIRll3Ym9UVDNkUS1PeERJN09KUXBMNV9zZC1JN01pZTNUNDhIblFrOW1IRnk1c01GMHRxVWVyRFczbDJpWEMzTWVyV3JoUDA2S2lDRDdGTXF4RWh5MzVXVzhabGY3ZXMzRjJEdVA1SlAtTVAxY3g3bmZ1ekE?oc=5",
-   "summary": "Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push Yahoo Finance",
-   "published": 1796679360,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796686275,
-   "id": "bb6f79c88005f4f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "44caade96c01580f": {
    "title": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1NZa2p1VUJYbGo3Q1BEMm5paUNvd0tULWhJNkhqQUhua2Ribk0tTUhhYkM4VDc2eUVZQXFRUEtZbzRDOS1iOXNvcGUtQ3plZm9scUlTeW5rbEIzWWE4MGdJdWE3LW9teTRkSFo5RGpBdWVZX3RkZ0xVODBSVEtydVZLWWhLdE5YcTFVU0lLTzlldGxobjI0UFNXdTlleHhXWEk5UlpmWklzSmNXbXNVWmJyQklsOHRLV0RxVnBPbTNaV0NPYk90Ng?oc=5",
@@ -1326,26 +1254,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a39a4eb659db0d57": {
-   "title": "Nasdaq closes 1.5% lower as Nvidia and Tesla lead selloff ahead of Fed rate decision - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnhKR1BGTHpVRlA5X2xMaUMwMTFxYjdyejVuS1REZUxOT2Q5V1p6b1JzTkN2NDlxTVBZeXlKb0hiYWlGOERhUlcwdW1KbWZmVE5qR3BPSDhLQl9ZMWJUMGdJY1pxTHo5UzlCdThpTm9rclFMU0REUnFISy1YV3JhdFZQdy1QbkNnLXVtZm1xaU5TQXZ1cUpvWllfVzZ2UnlhM1F2cEJycG9WbzZkYkYydjNCd09FWkZuNE9FeU9MbDdvakRWZWt4M2pHbHM2Si00RGIxQl92WQ?oc=5",
-   "summary": "Nasdaq closes 1.5% lower as Nvidia and Tesla lead selloff ahead of Fed rate decision TradingView",
-   "published": 1796679200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796686697,
-   "id": "a39a4eb659db0d57",
-   "score": -0.874,
-   "words": [
-    "lower",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -22801,23 +22709,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "a414907fe9f4ffc6": {
-   "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BVjBSOHFkX2ZHX0ZFTFNtdW4zZmhsT3lDYWVoQkwtcm41NjU3RUV2VnM3cEhaNEt4ZVBLejdvUHpMRUFFeU1ENHNfME52VjhzQVdzMFcxdw?oc=5",
-   "summary": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796679480,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796755855,
-   "id": "a414907fe9f4ffc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "81cd179f3ab998b3": {
    "title": "Jerry The Turtle By Matt Furie Price Today | Live JYAI Price, Chart & Market Data - Binance",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4NGhBRGZxLXpSZ0dUZEtuZG9sZXJmSk9HVzJxMWlXV0JDRFFlVmVOT1ZkNGNJSVB0T1dWOWhEX3RwRHkyb19uN3Y1V2RsalZ3U1NNYlBTUGNZSHBTUjAtODB2M1VjY3F4QlJZMy1OQ2ozTmZz?oc=5",
@@ -26446,23 +26337,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "39fe3a31a88c91b6": {
-   "title": "Infinity Dao (infinitydao.ai) Price (IDL/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96Q0xIci15bnFUdkY0dFE5QUg3RlQtODBvWEZHd2RxUXFlZXhheVdpRV9LRFg5N0hveFdKSVpqSUc3MEYxZUNMeFJHdnUzTkFLY1k1T1Q0QlYtMzF2YTc3Ng?oc=5",
-   "summary": "Infinity Dao (infinitydao.ai) Price (IDL/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796679480,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796763686,
-   "id": "39fe3a31a88c91b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "720937a30a6f3e73": {
    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds - The Block",
@@ -34230,7 +34104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c00440b66eeeb176": {
    "title": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers - bloomingbit",
@@ -36772,7 +36646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "69de7836dc035dda": {
    "title": "Solana Price Forecast: Is a relief rally possible as SOL ETF outflows reach one-month high? - FXStreet",
@@ -44381,7 +44255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5e02539e034ea5fa": {
    "title": "XRP Is on the Verge of Making History for All the Wrong Reasons - CryptoRank",
@@ -44835,7 +44709,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "94300dc798315d5b": {
    "title": "Flop Testnet Update: Network Fees Drop Over 90% - CoinGabbar",
@@ -55739,7 +55613,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 8
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55756,7 +55630,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "68149bed4f457009": {
    "title": "Google Says Hashing Bitcoin Addresses Offers Limited Protection Against Quantum Attacks - Wisevoter",
@@ -56744,7 +56618,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f9c7301f04d6bd92": {
    "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - khbs",
@@ -56797,7 +56671,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "091b7ab030e81605": {
    "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K - Yahoo Finance",
@@ -57675,7 +57549,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "35fb675110022752": {
    "title": "The Fed raises rates. What consumers can expect to pay after new hike - Detroit Free Press",
@@ -57783,7 +57657,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 8
   },
   "3b8c7a84bdb6ba12": {
    "title": "Fed reaction: Are more rate hikes ahead? - Mortgage Professional America",
@@ -58875,7 +58749,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "744bdb3581d694ac": {
    "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
@@ -59080,7 +58954,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 1
   },
   "e53c5c3167fdac33": {
    "title": "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
@@ -59551,7 +59425,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "f28b91bc491fe96a": {
    "title": "Google Quantum Paper Eases Bitcoin Threat Fears - PYMNTS.com",
@@ -59756,7 +59630,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e5fd0d0bf1abeee6": {
    "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
@@ -60031,7 +59905,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d90cd27a6e2b4459": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Bozeman Daily Chronicle",
@@ -60069,7 +59943,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "46f812cc1514f7e3": {
    "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
@@ -60466,7 +60340,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5e63f49eeb474d24": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Sun Sentinel",
@@ -60485,7 +60359,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "ebd71ca012b268b6": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Colorado Hometown Weekly",
@@ -60504,7 +60378,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c8e83928279b3c68": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Republican Herald",
@@ -60523,7 +60397,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ced224c2e7bc4f14": {
    "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump - KATU",
@@ -60543,6 +60417,253 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "3b7614be2e4996cf": {
+   "title": "Cypherpunk moves to shore up share price with reverse stock split",
+   "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.",
+   "published": 1796851174,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796852312,
+   "id": "3b7614be2e4996cf",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "146f5f31fb5f9ed4": {
+   "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+   "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
+   "published": 1796852162,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796852312,
+   "id": "146f5f31fb5f9ed4",
+   "score": 0.782,
+   "words": [
+    "bullish",
+    "gains",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69854fee32a97114": {
+   "title": "ICE wants crypto traders to use USDC for margin calls when banks are closed",
+   "link": "https://cryptoslate.com/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed/",
+   "summary": "Futures brokers could credit USDC after hours, while the firms that clear dollar-settled trades would still have to pay variation margin in dollars. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796851801,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796852312,
+   "id": "69854fee32a97114",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b2859ccae4b3e61": {
+   "title": "Ethereum Foundation Publishes Post-Quantum Signing Spec",
+   "link": "https://thedefiant.io/news/infrastructure/ethereum-foundation-publishes-post-quantum-signing-spec",
+   "summary": "The leanSPHINCS proposal gives wallet and client developers a design to test ahead of Hegotá. Its signatures are about 27% smaller than those in the version still referenced by draft EIP-8141.",
+   "published": 1796852265,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796852312,
+   "id": "3b2859ccae4b3e61",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6386dae7a642c5fe": {
+   "title": "Bitcoin could reach new highs after quantum security upgrades, Bitwise CIO says - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iTXNqSDBqNmpLdkFYRGZMbE4yNFFndUVaMktkNDdmVHdINF8tTFl3LV9aaTFPV0dFeFhzR2dXZ05NUmR6V0RCQlUxTW1qUkcxbEJxbGtoOEp0S09HdTNVN1YwVTJSVllMWWpWZWRiQlU0dVpOX1E?oc=5",
+   "summary": "Bitcoin could reach new highs after quantum security upgrades, Bitwise CIO says Crypto Briefing",
+   "published": 1796852043,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796852312,
+   "id": "6386dae7a642c5fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb85f227e31c63d3": {
+   "title": "Cryptocurrencies Price Prediction: Bitcoin, XRP & Cryptos – American Wrap December 9 - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMHRKcTR5Zlc2ODdtSmRNVVVCMXB4WU1hZENOOXpVT0tEejVaTVNEdHdfQWgwdE1BNlhYRlQxZjA5bTJpTnVyM0JIeUw3WVR2Yk5GdHBWbnc2all6MWlxQUtlRExMb1FtaFJ5Ym14RWhZSnRhTmZVcU9IUTJQXzM3Zm9mNDljZUd0TTB0OWxmb0lnY2Q0MFRacE8wbXBTSThUMU1Oc0Z3emF2OXQ5UWZ1Ni12T0VMY3I3QkFmUmJBV3ZmQjV6YzRDQzgzUVUxRGN4SkltLQ?oc=5",
+   "summary": "Cryptocurrencies Price Prediction: Bitcoin, XRP & Cryptos – American Wrap December 9 FXStreet",
+   "published": 1796851376,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796852312,
+   "id": "eb85f227e31c63d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "87049bb31f6cea65": {
+   "title": "KuCoin Faces Potential EU-Wide Transaction Ban Despite Regulatory Push - Crypto News Australia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGZzTDVCdzZrWGFLT1RSRndCZjZEeF9wcURmT0VqeFU0cUZNMHFteFN4VjB5Y1BwdWJWWHlJNnUyb2hTbXduV1NnMzdMYmV5Uk51RkVfVU1JSjRJT0I5OTlwa1NJQ01VZVZrMWUzYkhRa2w4VElXeE0yY1RYWUxqcmpYWmF1XzNyNnRKc3I2a1J6WkRSR2tmUDdvSFJpV0pNenpzVFJhWm9aODJqU3c?oc=5",
+   "summary": "KuCoin Faces Potential EU-Wide Transaction Ban Despite Regulatory Push Crypto News Australia",
+   "published": 1796812898,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796852312,
+   "id": "87049bb31f6cea65",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9fd894dae1efc860": {
+   "title": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+   "summary": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows Investor's Business Daily",
+   "published": 1796851800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796852312,
+   "id": "9fd894dae1efc860",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17a65232df9c29e3": {
+   "title": "Fed hikes rates as existing-home sales fall to lowest pace since 2010 - Inman Real Estate News",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kT0J3UHJseHRWRmw0cUZtQXlsNGdLVTg0YzBQQ3FMcTUyY1RhTjdrSE4xOWRhenoyV0ZjNXZObGgwR3lUZ2h5MVpLdlFzM3d2MW9Ua2VfRFVGR2ZOc3lWbjhwSTA1TjlnbHVhMmVJWQ?oc=5",
+   "summary": "Fed hikes rates as existing-home sales fall to lowest pace since 2010 Inman Real Estate News",
+   "published": 1796851979,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796852312,
+   "id": "17a65232df9c29e3",
+   "score": -0.929,
+   "words": [
+    "fall",
+    "hikes rates"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c32f780de6fe4501": {
+   "title": "Fed raises interest rates by quarter percentage point, projects at least 2 more hikes next year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcDhocmpkS3l2dEh3M0tBVzBXMkNmVVNua2VkdTdyR3kwVTYtaEtuSEQzVWhVNTdsZmVJREFodVhZRUFTaC1jVXN1a2NoRTNfR2swVFRyd3NrZlUzWFFseUNpakJsOXBoSXU2TWdQcDdWTXA5OFQ0dVlFaGxPTkRXaUpLQ1ktUG9GQVBIcnAyYkxwMEJxcmxKMWZwenBVWUtNQ0lYRElTcEp0eklHSG9CcGFUZnl5NUpFZkhpbUc0ZGpCNzdZemRaTHFaZzdHNGxVTFhyTS1SU0lpXzBSODBqN0FzOVFhRjN3cFdfVFJzdw?oc=5",
+   "summary": "Fed raises interest rates by quarter percentage point, projects at least 2 more hikes next year Yahoo Finance",
+   "published": 1796847540,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796852312,
+   "id": "c32f780de6fe4501",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8b4a3a29f4cbd3f6": {
+   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Monterey Herald",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05VkpKZG1WXzJxbDU2NzlGQ0Vpb0hiV1kyel9KVlBXbWFXV2JxX3l5LWlzM0lxUTdneFByemxzZGZkOFZ0YzFGa0Ixek1sbFV5X0tobmlFMlh2Y3pFU1JjS0FoZGpYUXQ3ZDFUR0Q3RlU1Xy1nb0M1eQ?oc=5",
+   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Monterey Herald",
+   "published": 1796846300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796852312,
+   "id": "8b4a3a29f4cbd3f6",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 8
+  },
+  "b26a7853632550cd": {
+   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - www.yourvalley.net",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmJUZ3c5X1MtdFZJNU5XMjhZMGY3WTQxZ1lmNmhwUkNkVjFIc2ZtODg1aTZYMGw2aTJraUkyWHJJOGRhZl9yNWhkOEdCdmllLV9VWEFJTGYwU1Vfd0d3YW1qUmpDU1gwWkZ4bWVJMTZkc2JlOGJQYkw1N1BxdnJncTZ4UTZfTm5DYjlWcFlBQVJqaXNIYWUyYmgydWlPY3l2cW5yRmNXdEh1dUVqU25kRkNJZ0ZCdFl2Q0MtYmZ3?oc=5",
+   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it www.yourvalley.net",
+   "published": 1796843904,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796852312,
+   "id": "b26a7853632550cd",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 8
+  },
+  "9204cabc8be9ed87": {
+   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - The Morning Call",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95aGU0TjB6VXo1VUktQVdFbzlCTU41MDVBVG1FaUZhbzdsVnVkaTR5dXNxVkVMM1dKLUlocVRlLVlKa0hPQ2RqYzNvX2FjM2ZFX0FmOHdoV3BjYnEzSE1abmVjR1ZPclZ5Z0o3NA?oc=5",
+   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it The Morning Call",
+   "published": 1796846384,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796852312,
+   "id": "9204cabc8be9ed87",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
   }
  }
 }
