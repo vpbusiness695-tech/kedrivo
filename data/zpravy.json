@@ -1,69 +1,5 @@
 {
  "articles": {
-  "27e4a5832674427a": {
-   "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnlzT29PNFVqaVEyZmZpczVUbUM2OFFPdDJ1WUJUeUxNelJWSWZtdDVzZHY3TTNuM2VJUGFSdGFSXzExZE1taU9TWE4yRENnN3BpMG5CTTRqRXVfbHdCS0gxc0R5STZxaHBWbGg0amwwLUhLNmZHUkZycVJrUXZDMHotQ0Z0VlBkRFBIbGVLS0J1VjRWYmZTc1JGcXY1dlQxRnpUNkNBdTRaSFd5d2ctSGxyMENSQnY1cWRwZ1dsOA?oc=5",
-   "summary": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack WSJ",
-   "published": 1796601600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "27e4a5832674427a",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dffc6f448b86ede1": {
-   "title": "Bitcoin Climbs 8.5% to $46,249 as Bargain Buyers Step In After Quantum-Fear Selloff - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQ2VSSW5Ec0RJRHdWdWFLZmlvSjZyUTRSNkNmX0xudGNUemZJU0tWNjBMUG52YUxqc1FhRjBTTjFmbldRcE0wVFRRVW1qWGNfUkFvZ2pnbFhMZGJMeHZrZW1Sd3NQSERVWHoyT2lBRjQ2OGMyZWc?oc=5",
-   "summary": "Bitcoin Climbs 8.5% to $46,249 as Bargain Buyers Step In After Quantum-Fear Selloff BigGo Finance",
-   "published": 1796601300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "dffc6f448b86ede1",
-   "score": -0.358,
-   "words": [
-    "climbs",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "abbd1a1af6aba251": {
-   "title": "H100 Group AB reports loss in actively managed bitcoin following market dislocation - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFdhazIxbFR4WmN0MGNlRTlWdzlqVGFhTEpUU3gtc2lmRmtUdVl0RTlXREk1SWE1dkdXQWU2WXVVVGYyQWN4N3hyM2dlaW1zMUpMMzNPZ2pKQ3dsUmZoUUlKX2tJQ2lCV0l2M0dYcWYzb2o2aUVaaVJfQUd0SHpJdS1tQktSdWlqYXUzRG9IQmxiUi14Z01mS2g3UFJ4ckxvR1JnWDVPbmFnbXc1SEhGeHowMmgxd3NlRGVRdlF6NlJFLUV4M054aHY2b3ZQUHJ2X1NmYWxGcXhIR01TUlljM3Zycw?oc=5",
-   "summary": "H100 Group AB reports loss in actively managed bitcoin following market dislocation TradingView",
-   "published": 1796601180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "abbd1a1af6aba251",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7b2d0e4f76762cf7": {
    "title": "XRP price at Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUp2VDM0bkZyM3JMZlVLR3Z1X0RHdVd3VGdHR0JES1MxNHUtNTVNX08zeGtMVXlRVEp5eHlzbmRjRzZZUWZWekx3aXdWbE03M2JMYUN0OE1XZzB1TnhLTkw4am5WRTNVcy04ZUh1VjRQNzVELVlKbHRJRlNKMWctX2xkTlBQbTJxdkpGeGI0WF83N2I0blhQalV0aEdOUDhmUk1KU29uREI2VnRw?oc=5",
@@ -82,46 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
-  },
-  "e597f74e26a89bce": {
-   "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2htUVREd0VIY2NqcDc4YUtydGVkMF9lanBQQk9iV01Fa0NtY1Z2MTFCeDgzc2YxdFBnQTlSczBleGxodnFLQnZVajJiUWJGUlA5RVdSaEJPbUpwbFp2czRTSHlMNTkyTFBjQ1ZkMDdpNHdwNlk4YjNZQ2V6SDJINWpRMVBZWjNvSlB0NnNyS2p1Z3RCSnEtM3pn?oc=5",
-   "summary": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. Moomoo",
-   "published": 1796601615,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602258,
-   "id": "e597f74e26a89bce",
-   "score": 0.422,
-   "words": [
-    "rate cuts",
-    "rate hike",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "cab3e0d7439029e7": {
-   "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - The Star",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPem0xSVR6US1kTGlPdFJjc1dKaGhYMjFDaENISVN2Mk5QV1hhUEZUSzFBMl9JTVh3ZVZncWJqYkgzajVuQ1d5c0tDZTJfZGw3TUEwOXZSd0lMOVY3Z1NIbklScTQydDhqcUhxMDJvQm5oVTBWclJnRk1oUjNCUWFYeUFCVjFJdTdaT0F2UDB4dVdmWnJORTBoR3gwNUZmZ1p3ZmJhTnRqVUdBOEJfcHMwbzRSRXphNGRkVnlYeHZ4UmxEUQ?oc=5",
-   "summary": "Fed interest rate outlook set to test US stocks’ fragile rebound The Star",
-   "published": 1796601452,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602258,
-   "id": "cab3e0d7439029e7",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "fa3e99730b1026b2": {
    "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com India",
@@ -158,25 +54,6 @@
    ],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aff4bcfbf6ec413c": {
-   "title": "9 Coins Under Upbit Investment Warning, 13 on Caution Alert - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13SS0tV0hDU2E0alpUY0thUDZldExpNzZPRWlENU1SZllfVFdoTC1nRnFxOGNYODdyY3ZISWFJVGlyLXBacjBUeG1qX1ZDWWh5SkJmQ0NUaGZqQQ?oc=5",
-   "summary": "9 Coins Under Upbit Investment Warning, 13 on Caution Alert www.tokenpost.com",
-   "published": 1796601600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796602857,
-   "id": "aff4bcfbf6ec413c",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -355,26 +232,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "f6837c6f21a49a44": {
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNiT21lbjNhdnRtQ0dleXNCaWhrUG5LbHJSc1dyaXRvOHFDdFBSRkQ3NVl1V2JWZjRtdU5NaFhGV3hBa25FdXN6WUFsSTBoTjRXa0JaWkJwN05YNHdTTUkxd1hPSGxveUxhcFc4dWRGYjUtOUR2ZHFDbDZ6UTlZUzBlc1Vwdi1DUGRWM0VoZ1VqblptN0NVSGRQVGhMQjBiSUtSektfQ2wwQ3B6ZFFweGlBeGlvVkR3WkVNcjc2eTdmUQ?oc=5",
-   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com",
-   "published": 1796601659,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796603477,
-   "id": "f6837c6f21a49a44",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
   "79628b124f9bf54b": {
    "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts",
    "link": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts",
@@ -460,25 +317,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
-  },
-  "07fa6f0ee9501049": {
-   "title": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUJnWV9NNGx2em1IYzc0UjVBaUFwd2NYM2hOaDJsUXAyRklqX0phYmNHbWw5Zm5lR1BwdFVlVUFVOVBXdVAzV0tWSl9EMEd2cHlIM010QWR3STZDbU9PYUtjdlZWRndxaXNhcVExYXUzOWRScU5OT2dvQUMtRUx3N0p2TTgwRVZFREhmZnZYWk54NlBydmxIM3BjUE1EaGwxUFNnMEpjNzJ0RDJR?oc=5",
-   "summary": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike Bloomberg",
-   "published": 1796601600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796604658,
-   "id": "07fa6f0ee9501049",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 2
   },
   "0dde2d96f4753c79": {
@@ -1006,26 +844,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
-  },
-  "45339a1ff66f6d5e": {
-   "title": "Dogecoin fell 15% from Dec. 2 to Sunday evening, less than Bitcoin’s 21.7%, and rebounded 18% from its Dec. 5 low. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2VHcGw4WG1FMi1ER29yVGU1VFN5T21kOFFNRGVDbmtBM3ZaQ3BxWW4xRTdOZGtVcTBXTkdVQ1VzMm1DVFVWbHpHWVlfZmFmdkZMbXVQendDVFBDOWUtaWNnZVMwYm5iYmVGMWp5NW9fX28tZG1lOVQyWmpRNjJsSlRzd3o?oc=5",
-   "summary": "Dogecoin fell 15% from Dec. 2 to Sunday evening, less than Bitcoin’s 21.7%, and rebounded 18% from its Dec. 5 low. Pluang",
-   "published": 1796601175,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796607072,
-   "id": "45339a1ff66f6d5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4184106bde6ebbf1": {
    "title": "UK watchdogs to set out rules for tokenised markets by 2028 - Reuters",
@@ -2880,25 +2698,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
-  },
-  "bb09b73fca76f10b": {
-   "title": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHo3bTZXUnBTa0pRb0xZOEdBVXltTEVITXl0MU9FX29ObS1tQ0otSno1SVJNeUkwamtWcGsyalJJaEI4QjFNVU1hcExRTmZPM05WTWtndE1FTXJyWjJEMjJ1NTh3UG9uUGZlR3Fpc2Y4aU1ZSE5vLXd1U1hkTEEwU0JoWXNMb0N0OVJCdUN3Qk85LTRaXzhTb0w3S3M5d21YYk0xUTV2WW1MaTlwYjJUMml2MUNGVUk4OWN3MS1MX0ozdmRzR0dZ?oc=5",
-   "summary": "Watch Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike Bloomberg",
-   "published": 1796601600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796615460,
-   "id": "bb09b73fca76f10b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 2
   },
   "c8a81d400fe8e9e2": {
@@ -11261,44 +11060,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "abf09398ce2f5254": {
-   "title": "Convert 10 USD (United States Dollar) to SOL (Solana) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xVHE5YjFkOHdUa3U4NTVvaTR4Y01UcER5aTJyMTJkbmgzTmZweE1LUlJwcEFCRUFpcC1ZcVFDemVGNXNYTXVaZlljSGR2UGwtSHpXS2VJc3pDSEE?oc=5",
-   "summary": "Convert 10 USD (United States Dollar) to SOL (Solana) Bybit",
-   "published": 1796601600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796640054,
-   "id": "abf09398ce2f5254",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "749280b141566281": {
-   "title": "Convert 0.01 SOL (Solana) to IDR (Indonesian Rupiah) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRm5WWmhwZFRHaVZ5clFBc3kwZHE3TzdFdHduNEJHTTdVSmI0MFIycXNuV2F0V3FwcGlYX3VtM1BmTk04WWFkOE15Q3NaN0c2QU16YUlCTmlnV2FWZEE?oc=5",
-   "summary": "Convert 0.01 SOL (Solana) to IDR (Indonesian Rupiah) Bybit",
-   "published": 1796601600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796640054,
-   "id": "749280b141566281",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9a8ac3592d376f0e": {
    "title": "Aztec Price Prediction After a 70.29% Daily Gain and BN254 News - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYmpadkhlbDRLRnJUbko1RkF2b0tMMWN3Mm91MXplcU1ESEsyRDBIZnNmNjBWNGNXM0w2Mno2Wmd6ZkFQbV9DeFVYRWRYNnNQQ0VQWUFYeE9TdHpEdUVnT2hvYnJPelQzcEpTOVJfdnVIdUJsdTRtZ2RIaWhEVElaQ19ybHJacTFzblE?oc=5",
@@ -11556,25 +11317,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bb4c4ef3b0fb4883": {
-   "title": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lOGxyQWVzdWJXNHFDZXctbGNYMjdIcUxnM3NvU1NjNi1xY0JVRHZwbzd3Y1pNTFZqMTd1VHczUjRLYUp4ZGRrTmVobTItZENLV2thZ2poSzVmdGZzY1E?oc=5",
-   "summary": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) Bybit",
-   "published": 1796601600,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796640665,
-   "id": "bb4c4ef3b0fb4883",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "17192b11eba72127": {
    "title": "Atoshi Security Incident: New Token Plan Has ATOS Holders Watching - CoinGabbar",
@@ -15016,25 +14758,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "36336c4ad5e36208": {
-   "title": "Convert 0.001 LTC (Litecoin) to IDR (Indonesian Rupiah) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uZnZYaDdETGRvc1c5U29XeTJJOVgxZGxRemJDMHkyOWJrT0NaWVV6cThMcFhPWkplSDVoQVVHR1BmcmhMUVdfYlVhNHVFZG5pdGxmbnV5dHNVQWV0bHJV?oc=5",
-   "summary": "Convert 0.001 LTC (Litecoin) to IDR (Indonesian Rupiah) Bybit",
-   "published": 1796601600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796645473,
-   "id": "36336c4ad5e36208",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a802332146926000": {
    "title": "What Is a Crypto Casino? Meaning, Uses and Risks - CoinDCX",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EZF9xNjM0dzJYS0xIV2ROVmpPUXhPNk1yMWlLak80RTd0Z3lqb2xPWFMwVGJNeHE3X3FjZ0dnbWlMSXBLWVgzMlRsY2RzYTRHMVZLckhBRXlUWG94dDZ2QXY2cldaUXY1cHRlY1NyWm8?oc=5",
@@ -16662,25 +16385,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0a9ec9020d0a0fb7": {
-   "title": "Convert 100 USD (United States Dollar) to LTC (Litecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MNklrWlNtVjBuSzlybHBUYnRsQ1o5amN5X2dneHpUZjU3Q3N1a2xfaE14dTQ5NGd0T3pPNkgzVkVWTkZ5TDl6cHFHaHdaWFYxakJfaGFJSWRHN1Bj?oc=5",
-   "summary": "Convert 100 USD (United States Dollar) to LTC (Litecoin) Bybit",
-   "published": 1796601600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796647861,
-   "id": "0a9ec9020d0a0fb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "99dc2583502ea51f": {
    "title": "Coinbase secures Luxembourg EMI license extension to consolidate European crypto, payment services - Crypto News",
@@ -20261,25 +19965,6 @@
    ],
    "coins": [
     "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cf21647fe73e5599": {
-   "title": "Convert 500 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95RV8tanpZajdLNTZwQkR0QzRhR2VqOHFpaXA1bHJZV3B6bWtqNE9ndXk0NzQxbmI1LWlIcmV5akllZ3gtd003Z3ZOaG9QLXlHc01DdVhrNFhMTkV1NHc?oc=5",
-   "summary": "Convert 500 INR (Indian Rupee) to DOGE (Dogecoin) Bybit",
-   "published": 1796601600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796655061,
-   "id": "cf21647fe73e5599",
-   "score": 0.0,
-   "words": [],
-   "coins": [
     "DOGE"
    ],
    "macro": false,
@@ -24356,25 +24041,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "b034c1044c83a678": {
-   "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuOXkzUHJzOGZoa0NmN3REZlZEalF3Sm9EcmFlX0FqYXVRSkdHd3dLYVRwTy00dHRXRVdKOVhSVHQyRlR3OWtXOU9peWdleWg1ZU1DSFZwQzU1RUU?oc=5",
-   "summary": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) Bybit",
-   "published": 1796601600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796664058,
-   "id": "b034c1044c83a678",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c9e264e7a797ffeb": {
    "title": "Avalanche unveils post-quantum signature verification proof-of-concept - Crypto Briefing",
@@ -28989,25 +28655,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3d183c0d82ed1b2f": {
-   "title": "Convert 0.01 ADA (Cardano) to NOK (Norwegian Kroner) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MdWxRZkJ3aFhRVE91MUtYb05fZ214T3VOcU53OHo5NjVEbWxwWGFwNnFsbnhDRXlNVHR1dXJabXlKNnlIZ1g0U2tDYTJhX2NrN1ZTejc3MzgyOEJLRGc?oc=5",
-   "summary": "Convert 0.01 ADA (Cardano) to NOK (Norwegian Kroner) Bybit",
-   "published": 1796601600,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796676058,
-   "id": "3d183c0d82ed1b2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc01c8b5cd9290f6": {
    "title": "If This Is True Cardano and Night Win Big! - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UV3hyb2RPMTlrUXI2WEZ0Rm51TFBGRXJ1NUpmTTJ2YWhFdVJjeFRPNHd5R2dUc09veG1r?oc=5",
@@ -31392,25 +31039,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f14d7fdde9c970e7": {
-   "title": "Convert 1 ILS (Israeli New Shekel) to BNB (Binance Coin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVDJsckxpV1hyVlZoc29XUUZ4YUpnTENhWjNuYnFIbF9ueWR5QjBKYXlTdmE4UVBGak1famphOV93LU40c281YlRFUDBxLWVIalBuTXg1VXh4Zw?oc=5",
-   "summary": "Convert 1 ILS (Israeli New Shekel) to BNB (Binance Coin) Bybit",
-   "published": 1796601600,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796683856,
-   "id": "f14d7fdde9c970e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b0e188919fe9e73c": {
    "title": "Former Hedge Fund Manager Shares 12 ‘Bags of Crap’ Investments Including Dogecoin, Trump Media Stock: ‘Do - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNc1BBNnI3cFMyZnJrbWF1QXZnaGd1UG5tMXJERkpZYTZjT0k3VVNLVXljWFJacU1uekh6dC1hY2NBZ1BIbHVMa1NlU2Z3ek1xWVJjQWhlRDgwdExNbzZQd1gwMWxuRVp0T3RvZWZfMWVkU1N5OExPVmJTRENkaHRiZ0MtVzJValYzVmxYZXpNZ00xWkRuVFptUjdUNDQ4OEpSalhhV2RTMXRUc1ZqQy1vZGpKbXl4czhUaXJBaFMxZEZ2V3E1ZTJobTZLNUtydUF3N0tydTFELUZJSWtxMlotajc5Z1pVdTNTaGtuY0RGdl9TaHVfNDJ6RXlFeXE4MVNFT29hT1FsNk1oaWlaZ3JpY2luMlJRUQ?oc=5",
@@ -31979,25 +31607,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "d9fd8384e039a98b": {
-   "title": "Convert 0.01 AVAX (Avalanche) to HUF (Hungarian Forint) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUTdYMXZKeDREY2dxVzQ4aXRUc01wb2U1VzhVT3BzYXVOdUV3d3ZMQTc0bktYUlBjTUlBaEs1RTdGVjc5V1piT3B1c3lybjN1WHlzUW5WRVptMGVyNndF?oc=5",
-   "summary": "Convert 0.01 AVAX (Avalanche) to HUF (Hungarian Forint) Bybit",
-   "published": 1796601600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796685658,
-   "id": "d9fd8384e039a98b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "87ab99e7200aac79": {
    "title": "Ava Labs Engineers Publish Post-Quantum Signature Verification Proof of Concept - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeG9jZkowRjRlb081ZllibTVzakpZdjZ2SHpZTTZPS0VNMTNMVmd2Vmx0SGpzZnp5WjBpU293cDdYVW40cFlDTnc0eWNvQW43bUI4Mm94S0hfUkk?oc=5",
@@ -32112,25 +31721,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "441387477cc2c15a": {
-   "title": "Convert 0.001 LTC (Litecoin) to CZK (Czech Koruna) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Pdl9VNGI4cE5qdEZpOVJRamEwSG1RWnFNdVdnSVVNZVlpMkV6YkpJUmRNNDJleE9RM3N2LUVxVnh4LTBrVVhUR2pteFpLMjlHbzh3UE5DbGFPek1rSFNF?oc=5",
-   "summary": "Convert 0.001 LTC (Litecoin) to CZK (Czech Koruna) Bybit",
-   "published": 1796601600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796686275,
-   "id": "441387477cc2c15a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c785bd201e240532": {
    "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each - CoinDesk",
@@ -32331,44 +31921,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "89d0c47977f9769a": {
-   "title": "Convert 100 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MN1F5MnRpMWRlZHFoMDJfTW4wZnl0ZVcyRnNackc1cWtSanJCYWkwNlU1OTNOTVdUcUNta3lGSzlrSC1EWDVCZGQ4MG9ZZDNTVnZwT0E1U0ZNMDVBcEE?oc=5",
-   "summary": "Convert 100 USD (United States Dollar) to AVAX (Avalanche) Bybit",
-   "published": 1796601600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796687456,
-   "id": "89d0c47977f9769a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "abaa760d18b74fa3": {
-   "title": "Convert 10 AVAX (Avalanche) to CZK (Czech Koruna) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfcEo3bUNNbG10aXdZdDZFTG11TW5ZU2FOZnhVZkhHbS1odjJmLU0ya0wtX3pZVDQ2QVZnaUlESFljWlJ6bGczbjc5bi1EYWRWOXpfS1pxS01SeTZI?oc=5",
-   "summary": "Convert 10 AVAX (Avalanche) to CZK (Czech Koruna) Bybit",
-   "published": 1796601600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796687456,
-   "id": "abaa760d18b74fa3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f53af32e93f6ff92": {
    "title": "Fed rate debate shifts as weak job growth meets low unemployment - Finance & Commerce",
@@ -53887,7 +53439,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "e2de13d4ca43a4d9": {
    "title": "US Finalizes Rule Expanding 401(k) Access to Alternative Investments, Including Crypto Funds - bloomingbit",
@@ -63271,7 +62823,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f0483e83e4e5a00a": {
    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -63289,6 +62841,168 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "6e21c60b6749c37a": {
+   "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcWhsak55SzZVUUo1WGZhQ2wyc0NqQk4xNk55WG4wdmV1SUl3cHh1Y2FOYWpGbWc1R0NSTDJYeWY1QnE2YjdBR2dtSVZyZ0Vud3NtRFNpNTV5VVRpQWp2bjRicHdCX2ZNUXlGN3I4NHNIOF82RWNoZldobldlMkp5WG5aWVRTczR1Tl9nWk1EcWtLT3hmUUdWWXllNUlJS185b3U0SDVtYlRPcEVxYlBZdHBzUkQ5Q2NFbFczMkNSZXlIWUttRGUwWjQ2ZzFWeWhVMjJZX1lIT3BsWXRyRnEtSnE1TmRTYUpnU3pEMW1R?oc=5",
+   "summary": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. The Motley Fool",
+   "published": 1796773742,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796774490,
+   "id": "6e21c60b6749c37a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0226f5b72c007cd3": {
+   "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3 - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZS11NnVBYmFjNEtXbDNuSWU2NlJiQmNyeUw4X2NkM0xMOC01dTFMUUg3Ql9oMGNMc2JWSTVDeUp4dUJXb1hUdUtlTnloT0dOMTBSMkdSOWZTano3YTJCMFI1U3k1OE5kdkhiZlU4WXpXNDFHOG9pdVBGR2lLVjhwOTdSRlloSTM2Y2gtbHhzbEYyN0s3VEhKN0pRQkZpOEZXZ1ZockZ3Rk56czltTWoxV1o0SQ?oc=5",
+   "summary": "GameStop exits Bitcoin position with $328.7 mln sale in Q3 Investing.com",
+   "published": 1796773050,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796774490,
+   "id": "0226f5b72c007cd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85175355c441054b": {
+   "title": "What Would Dogecoin Be Worth at XRP’s Market Cap? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEpDejVyeVZGc3NBbW81cXpBRFhaaHVFSktuUVdqdGtSaHJwOWRzRGd6NVIzR1U2enJESUc1UkVrQTRWUHVYcXAwSXJJczhiT0F0Qnc2eUFoU2ViY2g2Ykp2d3phX0JMYjFILUhvR2dVNVZ0bVpWQWF2SjJGR091dVZHMmRuN3lfejlUOF94Ri1JLWN3Ny03VUpQd0JrczdjZGNLR285akRadw?oc=5",
+   "summary": "What Would Dogecoin Be Worth at XRP’s Market Cap? 24/7 Wall St.",
+   "published": 1796774220,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796774490,
+   "id": "85175355c441054b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44a4de185b684511": {
+   "title": "CZ Calls for Clear Global Post-Quantum Standards - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzBHM05QdHh2NGpOY0Q2NXQxR2wyZmpoeWR2VXlDZWl4ZVBWVXhBZkhrQ0ZQbUhVNnhaVGwyRmsxZEVWUHJic0dWeDdTUTZjeTZieDJpbExuRWxfSHBKNkZQeXdBbmxIVmRTTkptOEM4dVBSbno2Mk9UNXBSUTJ1ZVFPbEw1WnM?oc=5",
+   "summary": "CZ Calls for Clear Global Post-Quantum Standards Cointribune",
+   "published": 1796718900,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796774490,
+   "id": "44a4de185b684511",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9a43a109f66fa9c": {
+   "title": "Solstice Bugungi narx | Jonli SLX Narx, grafik va bozor ma’lumotlari - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xRFZwM3pxdEhXNlFtaDFFVUwyQWhEblV3bU1qY1BlTkNpR1dYdEZqTUZmY21TOWJzQXdLOHJVRGFERVRQSkZPTThuZFh0WEhWM1EyYUVIUQ?oc=5",
+   "summary": "Solstice Bugungi narx | Jonli SLX Narx, grafik va bozor ma’lumotlari Binance",
+   "published": 1796732880,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796774490,
+   "id": "c9a43a109f66fa9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1651e7a207bee58": {
+   "title": "Binance to Delist Four Altcoins as Key Deadlines for Investors Are Revealed - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbVREVDBvVzNIdFYyVnEwd0tHVDE5SVZKZWxCMDNUTFVISm9BWDh0S0lIU1dtSkpMMjFLVEZsbURUVjZUbWl0VUtKNmlsR2VORUd0SWswcm4yQUZXY3Z1MmVhRnMtODZNV1lHOGhrX2d2WmNf?oc=5",
+   "summary": "Binance to Delist Four Altcoins as Key Deadlines for Investors Are Revealed Kriptofoni",
+   "published": 1796704560,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796774490,
+   "id": "d1651e7a207bee58",
+   "score": -0.874,
+   "words": [
+    "delist"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba6263d56098f8dc": {
+   "title": "Binance To Support Fusionist ACE Contract Migration After Security Incident - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YktoT0JxaGxyOTR0SloyWGQ5SDBMRFJ2dlY4a1F5UW9iX0hQTE1zdVl5eFp1ckhnVm5wSXlrMmpzelJxcjBTX3dMMFhLTE1ULW9nTEZ2VWVMVTg?oc=5",
+   "summary": "Binance To Support Fusionist ACE Contract Migration After Security Incident www.tokenpost.com",
+   "published": 1796713527,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796774490,
+   "id": "ba6263d56098f8dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1f23bc246783fa0": {
+   "title": "US Labor Department opens 401(k) plans to crypto - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVURGekwtV3dGb3l5cjFJbkpScl9MX2RyTTZ4QnJNZlYtOHJyVmc5WmlQZGVRa0VMdG1SejRZaWN4Wk5pS2l2SzktQy1SdU5QY3NjcEJJbENlZXBQSUNlR0R3d1ZjMkJ1ZjNUUjlPbkJQMkxPdHc4N1hJdGFUMGRSTERVRQ?oc=5",
+   "summary": "US Labor Department opens 401(k) plans to crypto grafa.com",
+   "published": 1796774049,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796774490,
+   "id": "d1f23bc246783fa0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad46cf64cfaffce6": {
+   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE9wS19OTDQwQV8yUWJVXzlqdzBHdF85QjE0MGJQZDlJeFd2MVFKS0gtR25IeFJLVU14TlBYNFhKTHEwTFU1X09LMnozN2RQTlhDUFhTTGpXalZNZm5iamVmOWl1MjdoQzk5V3dkaG9FLWhac0lTZkdzSHNMUHRwX3l4N0RycTk3UmQ1V1NST3BLdk5mN2JiVkRaX1M5WlktRXRnVzBaSnJ3eFZQc1FGajZtdHk?oc=5",
+   "summary": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision Bloomberg.com",
+   "published": 1796772405,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796774490,
+   "id": "ad46cf64cfaffce6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
