@@ -75,16 +75,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "ETH-long": {
-   "coin": "ETH",
-   "direction": "long",
-   "since": 1796575859,
-   "until": 1796583059,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
@@ -164,6 +154,14 @@
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "ETH-long": {
+   "coin": "ETH",
+   "direction": "long",
+   "since": 1796835690,
+   "until": 1796842890,
+   "status": null,
+   "trades": []
   }
  }
 }
