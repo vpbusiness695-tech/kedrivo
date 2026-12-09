@@ -1,64 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 36,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.781625,
-   "sl": 0.781625,
-   "sl_initial": 0.7688656061745792,
-   "tp1": 0.8007640907381313,
-   "tp2": 0.8071437876508417,
-   "tp": 0.8071437876508417,
-   "qty": 759.5702114314382,
-   "qty_open": 379.7851057157191,
-   "risk_usd": 10.52,
-   "notional": 593.7,
-   "entry_ts": 1796655696,
-   "checked": 1796786461,
-   "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
-   "quality": 66,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 7.27,
-   "unrealized": 7.73,
-   "last_price": 0.7843,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
-   "fees": 0.448909,
-   "slippage": 0.179564,
-   "funding": -0.075254,
-   "funding_ts": 1796774400,
-   "trailing": false,
-   "atr": 0.008506262550280553,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -2.2 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": true,
-     "why": "potvrzeno"
-    }
-   },
-   "base_risk_usd": 21.04,
-   "tp1_ts": 1796657940
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -2332,6 +2274,69 @@
    "gross_pnl": 14.8,
    "pnl": 13.19,
    "r": 0.62
+  },
+  {
+   "id": 36,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.781625,
+   "sl": 0.781625,
+   "sl_initial": 0.7688656061745792,
+   "tp1": 0.8007640907381313,
+   "tp2": 0.8071437876508417,
+   "tp": 0.8071437876508417,
+   "qty": 759.5702114314382,
+   "qty_open": 0.0,
+   "risk_usd": 10.52,
+   "notional": 593.7,
+   "entry_ts": 1796655696,
+   "checked": 1796786461,
+   "reason": "„XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation“; sentiment XRP +0,26 (33 zpráv za 24 h); trend: cena 0,7816 $ nad 50h průměrem 0,7814 $; RSI 14: 44",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 7.27,
+   "unrealized": 0.0,
+   "last_price": 0.7843,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
+   "fees": 0.597334,
+   "slippage": 0.238934,
+   "funding": -0.075254,
+   "funding_ts": 1796774400,
+   "trailing": false,
+   "atr": 0.008506262550280553,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.2 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": true,
+     "why": "potvrzeno"
+    }
+   },
+   "base_risk_usd": 21.04,
+   "tp1_ts": 1796657940,
+   "exit": 0.781625,
+   "exit_ts": 1796786820,
+   "exit_reason": "break-even",
+   "gross_pnl": 7.27,
+   "pnl": 6.51,
+   "r": 0.62
   }
  ],
  "equity": [
@@ -3101,14 +3106,14 @@
   ],
   [
    1796784663,
-   2061.45
+   2060.23
   ]
  ],
  "next_id": 40,
  "streak_reset": 1796753340,
  "pause_until": 1796839740,
  "equity_last": [
-  1796786461,
-  2061.45
+  1796787074,
+  2060.23
  ]
 }
