@@ -1,66 +1,5 @@
 {
  "articles": {
-  "168d827fe5bf7208": {
-   "title": "Why is bitcoin plunging? Experts explain - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTU5Ym1sSXNmNm5xM1Z4VnZqRXhKcm9Ga3I1WC1OQ2hDM3pSSG1ZRDJSbnNGZmpZaVdkVURWaWhSUUVLU1JjRG44RGNMYXcxelNjcDVUcDJEUGRmbkgzcnc5RWtFWi0tR0U5SlJsWUV5MkxoczhkenFfYzNnLVhWX1RDUWFUYVHSAYwBQVVfeXFMUEdxMVlwT2RnR21uUDJhUmJXUkd0MU5UTGNTcFV2N3F0MzlMblhWV2F1TFBzbmFqS2l5UmVvWExQdXZYNEF4Z3hzaEtBdUo2OUd3MjRlR1BYVE05d0FQMm11dzNFdG5zdmU2Z3F4V01fbDRQaTVRcTJPQ1FoZy05SGpzWnY1NUJ1dGs3NnI?oc=5",
-   "summary": "Why is bitcoin plunging? Experts explain ABC News - Breaking News, Latest News and Videos",
-   "published": 1796681790,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796682060,
-   "id": "168d827fe5bf7208",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d432f0178363ed24": {
-   "title": "Solana faces $306M in weekly liquidations amid market downturn - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaFVlNEtnZjNCM18zQlJyN3dhX29EcDdaRFRMNUtOREFpSUlKemlidTlhZ18ySUFmZGJoNXNuRW9xdDhicjFMNGJtaThCTklXWG42V1JBMzVEWS1WWmw5bWprN09nRl9qSE4xNW4wWWJNNkZ3eVRfWWZUMjhzZXQ2SDdJMnk5TF9HaXA5RDFPR2MtYTQ?oc=5",
-   "summary": "Solana faces $306M in weekly liquidations amid market downturn Crypto Briefing",
-   "published": 1796681830,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796682060,
-   "id": "d432f0178363ed24",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "619ed3ca759800be": {
-   "title": "Bitcoin treasury firms split on strategy amid market downturn",
-   "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
-   "published": 1796681901,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796682675,
-   "id": "619ed3ca759800be",
-   "score": 0.197,
-   "words": [
-    "accumulation"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e9a2140b682226ac": {
    "title": "Buterin Casts Doubt on Safety of Ethereum's Cryptography - Gizmodo",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
@@ -79,28 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "80aba40dd4b87e31": {
-   "title": "Solana perp markets see $306M in weekly liquidations as lending outflows climb - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fc3ZUZ0FTV1JfeXp6RFhFeTdwdTJXc0pnUm4tT21oWjlLS0ZCN0QyYndqd0s2blBXRU5IZko0NTQ3LTNiTEFVTXBGOUZVVnJsU3F4UVFPOUZ2XzFZR0hFd2pOS2FzZ0VtTm1TSDN0clR1VVIwbGY2eWlHTHBWODA?oc=5",
-   "summary": "Solana perp markets see $306M in weekly liquidations as lending outflows climb Crypto Briefing",
-   "published": 1796682029,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796682675,
-   "id": "80aba40dd4b87e31",
-   "score": -0.96,
-   "words": [
-    "liquidations",
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "05c6dadd2a682a4c": {
    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
@@ -257,25 +174,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "4b1b6d69867f66c3": {
-   "title": "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGRxSnZJTkp0S0M4RjV4N2dZSVo0N3RPTnRleDg1NkJYMHlMMXU0R0JucDVCWklfSHhhVXIyQkhwbjhJRDFQRjA5dTZnSkdGbjZJUlNUMS1PWWRoTElCS3E4TkdycDdTcG1lbmVpT3N1ZE8zYVZZTWRJREJ2SHBGT0IxY0lCaWlfM2ZZdUtaZDUxU2w1X2VIV2xGemU2ajM4Z1B3OXh3?oc=5",
-   "summary": "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week Morningstar",
-   "published": 1796681948,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796683856,
-   "id": "4b1b6d69867f66c3",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "8740ba66b5762d5a": {
@@ -474,23 +372,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "20f296788f7000ad": {
-   "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5",
-   "summary": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. Yahoo Finance",
-   "published": 1796682002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796685059,
-   "id": "20f296788f7000ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "497c9dcce025c4ab": {
    "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0s1SXp2RkVmblpYbkRRT08xeFdFMUQwX0g0aVFVMTZZVmpBMkdpdDNiQ1p0bWlOanFmNHlBTEQ3VmNxVzl3Z0F0N2xRdWxCdnYwMldhbjRaN05qVl9nYnpEV3VmRE53Z2xwVUNZa1c3eFVBWF9MYWxtamJ6b2lDdzV1WFFOZDdBN043TUhlajNPdU9FZ3BYcUpucXl1dWNYTGo2UVdON01pVUJqMU12cnNzNUk?oc=5",
@@ -587,28 +468,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c79fa72188121df4": {
-   "title": "Solana perp markets see $306M in weekly liquidations as lending outflows climb - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWHhYZ0kzenV6QkRfTWE4Q2kxMC0yX0swdkR3UzJYdUhiTjVXRXpnNk5WTmJZQUJIejJYTXJGZnhSa2dUdExpV0hzdERoMzVGaXVnY1RTOXYzRmJzQmhBVE5SUzE1UldGbkZieWNNR1RpZDBrU0xJTlktY3JteWp1ZUQ1X1pEZ3dIRGtuZXZ4YU5maDQwY3FUb3JfUU9oMjA3Rmh6bWJhSFktYTlXOGFfcUI2bjhqZk84TlZNa3M0MjBpb1VsdlVSQktnUllOYWY4N1RscDdONzZBZw?oc=5",
-   "summary": "Solana perp markets see $306M in weekly liquidations as lending outflows climb TradingView",
-   "published": 1796682029,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796685658,
-   "id": "c79fa72188121df4",
-   "score": -0.96,
-   "words": [
-    "liquidations",
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "20026726ccc747cd": {
    "title": "Squads launches Altitude framework for quantum-resistant signing on Solana - Crypto Briefing",
@@ -721,23 +580,6 @@
    "kind": "regulace",
    "first_seen": 1796686275,
    "id": "c785bd201e240532",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "521a7f1b3e0516e9": {
-   "title": "Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate - Futurism",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWFnMUg5LTlVUDN3SFBsMHd4VFZQVXRuUjRQUEhvdzkwdzlVdC1TQXpZWERZNkhteFBHRmw3cUFucHFOcWU2cDRJTTNLMFphdGJzdUVRVlNwTnVCc3ZlU29lUzg5enkzVXQzV3hxSWI2Vm0tZzIydFNsR1VjUHNkNzh4OU9QZjhMVHplWUQzaXl6SS1uUzhN?oc=5",
-   "summary": "Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate Futurism",
-   "published": 1796681740,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796686275,
-   "id": "521a7f1b3e0516e9",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1220,23 +1062,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "5ea65fe1d994747c": {
-   "title": "NCUA final GENIUS Act stablecoin rule enters OIRA review - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaU5HOW5sVzJEOC0yYVpRMV9rTGdPMlFnd3hMSU5fWDRnV25rVjd6U1U2MDR4aTdOQ0swOHRUcVpBeGU2cUVXU1hfRXFNaGdCZlZOLW9lS1BSWlBZanctMUtjM1ZWdjlnMVZ3RWtvVTJuUGI0WVdXSm9lS2Rkb0ZjNjR1ZXpDQQ?oc=5",
-   "summary": "NCUA final GENIUS Act stablecoin rule enters OIRA review Cryptonews",
-   "published": 1796681962,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796689256,
-   "id": "5ea65fe1d994747c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "0da20eb2c87aa377": {
@@ -2439,25 +2264,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bb357d2677171359": {
-   "title": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OUHRvb2xCeEpzeGFBVy1aVmZIa1hmT1ZWbVZaSVlnd3dhX1VGQ0FJVjkydTBLbXhmUmlzcERudVZuLVozemJoS0dnbnZBblN2TzczbmpUdnVaZ0ZkT0hGYU9sRGoxZF91RWpGNThHQnpjQTN0d3k4?oc=5",
-   "summary": "Espresso says mystery $2 Bitcoin transaction was its quantum-safe test Cryptonews",
-   "published": 1796681909,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796698260,
-   "id": "bb357d2677171359",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ea8515a28d06949b": {
    "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
@@ -28031,7 +27837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "13e8e6c607ffbd71": {
    "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
@@ -37116,7 +36922,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ca63f18fed37b5eb": {
    "title": "Robinhood opens crypto perps to US traders through Bitstamp venue - Cryptopolitan",
@@ -55084,7 +54890,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fa13d408eb48126c": {
    "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock - TradingView",
@@ -56722,7 +56528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7051e13408095eec": {
    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad - Decrypt",
@@ -56944,7 +56750,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "35fb675110022752": {
    "title": "The Fed raises rates. What consumers can expect to pay after new hike - Detroit Free Press",
@@ -57052,7 +56858,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3b8c7a84bdb6ba12": {
    "title": "Fed reaction: Are more rate hikes ahead? - Mortgage Professional America",
@@ -58349,7 +58155,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "e53c5c3167fdac33": {
    "title": "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
@@ -58592,7 +58398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "72d5123e8e5f4700": {
    "title": "Ethereum Price Today: Live ETH Price in Dollars, Pounds and Euros - Around Prague",
@@ -59773,7 +59579,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c8e83928279b3c68": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Republican Herald",
@@ -59887,7 +59693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6386dae7a642c5fe": {
    "title": "Bitcoin could reach new highs after quantum security upgrades, Bitwise CIO says - Crypto Briefing",
@@ -60058,7 +59864,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "817269cca375dd37": {
    "title": "Nvidia Files Delayed 10-Q, Warns of Possible Export Fines",
@@ -60175,7 +59981,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4a974b13b7597726": {
    "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
@@ -60399,7 +60205,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3d58a3c1d3a89048": {
    "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
@@ -60903,6 +60709,403 @@
    "crypto": false,
    "big": true,
    "cluster_size": 8
+  },
+  "e31a5a346c030f69": {
+   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+   "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
+   "published": 1796854842,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "e31a5a346c030f69",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1bea37fd5d7e669": {
+   "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+   "summary": "▶ Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. This post Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796853313,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "d1bea37fd5d7e669",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ecbea2067345d8f6": {
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "published": 1796854500,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796854862,
+   "id": "ecbea2067345d8f6",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "679646ab63c67e2f": {
+   "title": "The bitcoin risk Wall Street can't control - Axios",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDNyeXZ4MWxGMFpWVjRSQjBic0VDLUViSmpIUkwwTEkyZnRNclNKQXFDUm1iVmhPTGlMREE2NWt1Wld2bV91enozUHkwM2JrNkk3S1BYdnlaSkxpeVE2cm1xU0VqdWtxNmJXQ00tSVNkT3FobWhoQU9IQzM2d1pRTEllRlUzTk03R1U0?oc=5",
+   "summary": "The bitcoin risk Wall Street can't control Axios",
+   "published": 1796853124,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "679646ab63c67e2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50f7dde5b018eef9": {
+   "title": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUtBS0F0U2JyOWxsd1A3a0JFU1hvRE56eFI3aVZFVWdjQXhKX3ZmQ0tSYV9hQ2tFMjlmaE1rV0F5WTVjYWNOX0FOWFNvbnhfbFBmU0VVdE5KWjhJVDlvay15dmwwczM5Q0NNX1JOcEluWkpxRHNobEtHbmNTSy1OeExBMkV1ZFRDZm9wQ3ZtNA?oc=5",
+   "summary": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan? Yahoo Finance",
+   "published": 1796845747,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "50f7dde5b018eef9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6a27f7247386bdc2": {
+   "title": "Introducing the Ethereum Kernel - ethereum.org",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTmJFSmFSTS1aV3FzRXJ3ZDFmUldCcExQWENmVlhSSlNHaE9IMUNFazNHWGFVWUhrQzVvT1hJdmhZcEtTZmI4T2tGSE5nQS1DQUdYT20zQWI1NTlCb2VzWnczQmgxZw?oc=5",
+   "summary": "Introducing the Ethereum Kernel ethereum.org",
+   "published": 1796853752,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "6a27f7247386bdc2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2137cd9bb68ff454": {
+   "title": "Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DeWNtZFVIVXN5eVI2T18tYzBzYnBObFJLNXYzaUFyZ1JDMUJ1Ml9BRXVGajNOa01wSGVZbExIMzNYbEZ5ejRqQ3N6VmRDV0JHTjYzWmg1dTRzdTVoYW9UcmRUcGRfZ0ExMFJiZEdmZ3BwY0Rqc3lkN2pYMjBmeDQ?oc=5",
+   "summary": "Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure Crypto Briefing",
+   "published": 1796853866,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "2137cd9bb68ff454",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a22aa22f221e04d": {
+   "title": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM - Macau Business",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMWcwNmVnbmU0VzhhckhoeFNyN2M3WTk0SXFqalp3ZG43RFZIam9IMmdEM0pKcmc3SUk4Tkg4OTdRNUZYRUR4dnpVUlZmWGg0YmFKWnFqN3U5U2dya0Zia2tJdlJIZ1ExX0M4UkY3WXJtWmFwYXI2cTN4czRVdjZjYjdicWlkOWlYeWhMX3lCYTAtYkg2TjhZaTAwY0t0Y3ltNlNkTjFiZVltZFlUb0dhZ1AxaE9GVXJ0MUoyMERHdWZkY2pFTl9USnNpMUtVb0tTekU5bw?oc=5",
+   "summary": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM Macau Business",
+   "published": 1796854509,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "1a22aa22f221e04d",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b98a1e4525d8daf6": {
+   "title": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkNPTTJ4Nk1EeUhYT0RmWVVPZnFPQV9pWDRFNFFIVFRtdk55RXpmN3F0MjNHd0NrenpPRGp1WTZkNEJNT09qTmh2OThrRjNTS3ZxWFdoWGJCSHZvcG1PWmZ5YzJ1Nk9ZOVhYOEVKZ21tZUt3QmNPbzJrWGQzWGZaemdScw?oc=5",
+   "summary": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec Crypto Briefing",
+   "published": 1796853401,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "b98a1e4525d8daf6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "acc9426655fa9337": {
+   "title": "XRP Ledger lending launch stalls after a bug that could double-charge borrowers - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTkpGX1JCSGhsY3p4ZXBGLXZSYzUxUFI1eFR4RTBjX1kyMnZYUVdFdGkyQ0tSeWNBRENWZFp3ZS1UYXdQSWZoWmY5dkdxZXQtNDM2Q185MUxiVS13OHc4Z2I2WmFuNFpxN19YZFQ0YW5iZHBKTUZtOFdpdUlhWjJnbnpFTGtrYmlTOTJaazgwYnNzV0ZQSzhZWmxBODRwWWhNUG4zSEFheEV5Y1k?oc=5",
+   "summary": "XRP Ledger lending launch stalls after a bug that could double-charge borrowers Startup Fortune",
+   "published": 1796854339,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "acc9426655fa9337",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc94f4c9616edc3f": {
+   "title": "Has Shiba Inu Ever Outperformed Dogecoin During a Crypto Bull Market? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWUswTF9INlVhSEZsZGNjNFRLcnNONk5NNWhuZHc2Y0syX1g5eU1TMHpMaDUyeUhwbWVIU2lNWTlSclJVcGh4OHE1X1hlbkFkLWhGUFhpMGFZU1U2ZXR0dzdoZThHUlFkVzQ5cTY0LUdiZHJMQmFnWWdSUVR4MEQ2RFJIT0J1Tk03VmxLZlQ3QmItUVl4R3lkMmFsLW1aTjRZU0loSFBodGc0RXh4Uld5QTRKdHc5UG1lTGFic1ItQXplWEF4eEE?oc=5",
+   "summary": "Has Shiba Inu Ever Outperformed Dogecoin During a Crypto Bull Market? 24/7 Wall St.",
+   "published": 1796854380,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "bc94f4c9616edc3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25820e790ef60afd": {
+   "title": "Avalanche’s Aave V4 market saw loans rise 640% and deposits climb 427% over five weeks. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDJheGQ5ZlVQT1dwVmNUYXc3NEVILWZlbHRGN2lsU0xxRnVaRTdWclBfeF9zbjFWZHVabEhxQ1ZDWHE5RzVIM1NIQTM5aDBKeVhEWDBUWDQ1UXRhUkxlNG5tVlV4VEhaV3hPVDVpdFhXS1JwYXZPcU5iY3hqcGxYRUw2NDl5Y196bHk0QTh5a1h4Ym5DYXJEVA?oc=5",
+   "summary": "Avalanche’s Aave V4 market saw loans rise 640% and deposits climb 427% over five weeks. Pluang",
+   "published": 1796835436,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "25820e790ef60afd",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d6626d7005c4ea7": {
+   "title": "Bitcoin Fear Surpasses FTX Crash Levels as Price Stands 2.5 Times Higher - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNjhrT1prWHFfRkhZQl80c2R1NXdrck9sQ0hlUmh4VjhYcnk4UnlBYktaWWhLclZka05laHBTTE9LMHVMOWZlNDJVMTdrZ3VDZEFPM0ptQmVmY0RhalhsT055LU9qdGdJQTlaaTF3czBLTDdMN283Slp3NG13Si13MzUxYWRRSUo2d2hPREtiTW5ES1gtN09sVlJRNTJFQzJsQklua2hnWjczSnhxc2xCaQ?oc=5",
+   "summary": "Bitcoin Fear Surpasses FTX Crash Levels as Price Stands 2.5 Times Higher Koin Bülteni",
+   "published": 1796836735,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796854862,
+   "id": "2d6626d7005c4ea7",
+   "score": -0.966,
+   "words": [
+    "crash",
+    "fear",
+    "higher"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1526dd96bd8f5eb9": {
+   "title": "Nvidia Files Its Delayed Quarterly Financial Report - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
+   "summary": "Nvidia Files Its Delayed Quarterly Financial Report WSJ",
+   "published": 1796853660,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854862,
+   "id": "1526dd96bd8f5eb9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4d435ff40a94e22": {
+   "title": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ05sYW9mVGxGeTFzd2ZUS1lnVzM0UUxRc1FYRHdFODYyUVBUMU1aRG9VeEJwTUdBMTNRdW43aHltQlBTMExhSG5JVWlFVzlQLW0yR0RoRVhkb1QtTWZyNWp6NFV4R1pjZlhNTzQtMm9oMWFxWmtNclJlVnJ4cXlzQnZnX2RJcHFRRjBNVzJLZlpHdlVCdUZtRXlIa1RjN0EwUzcyRA?oc=5",
+   "summary": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions The Defiant",
+   "published": 1796854567,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854862,
+   "id": "a4d435ff40a94e22",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3c901b83d82a7321": {
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdmxwZ1N3VktrcllGOUtFdkt4bVpLNk5LeE5pTm45dExRaTJjNlpTVHlpVnN3em5CQW1WNkh2a2RqYk9CaExnMmFVLWVXa0VSN1JuTTJEdWxYOWVhUkVjV3Vja2t6cE80V3Nmb3pGWnFIUTVjM2w4THpETGxDMTJCa0VEM2JWdEdWWllTNm94aXVRVXBnS2dVb0NhT2N2UDlXaDRRSU5PMTd6N2NsdG9FRnhuSFZHMDZWVHU0aXBBdDNUZHF0?oc=5",
+   "summary": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q MarketWatch",
+   "published": 1796854500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854862,
+   "id": "3c901b83d82a7321",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2b2b9f2e0ce3f137": {
+   "title": "Nvidia’s Growth Ceiling - Carson Group",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RTkpVcjd3TXNvUzM5RDVIZFFMNngwRU9QM3hjZndFc1UzZVpFU083WDJwckF3b0pKbHhNaWdfTk9GZE9FNmQ5NmJGVVBEV1kwLUdkMzU3aGE0M08xYXViNDFTU0twLTZpclRoYWtTMFlUa3c?oc=5",
+   "summary": "Nvidia’s Growth Ceiling Carson Group",
+   "published": 1796849978,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796854862,
+   "id": "2b2b9f2e0ce3f137",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf549f0909359b2c": {
+   "title": "Here is how the latest rate hike will impact your money - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
+   "summary": "Here is how the latest rate hike will impact your money Reuters",
+   "published": 1796854303,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854862,
+   "id": "cf549f0909359b2c",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "274d7091f7ff79c2": {
+   "title": "The Fed raised interest rates again. What it means for your finances - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXlmd0dZdTBpZ0R2T0wtaGU1X2ZmNzhfeHBNOXE3c0tfOFNkUTE2LV9kMVhIOWtDRTFQZmMzeG94ZGt1VjhDYU4zRnhEcS1HRUEwSkRocGRvQngwR2hYMU0wa29PaXdUSHVpeTlQb3o2UW1NT1gxLU1ydHNnd2VTcjZsa0ZzM0tHYnVibUtZbElpdkt1cHlFZDhNX1ZDLUdmRnBWcHhqeDhQaExPWmtpSDVod1V4ZVZsM0hkNFVCdkFSQmNKNUlGLVdSUmlHQkJq?oc=5",
+   "summary": "The Fed raised interest rates again. What it means for your finances USA Today",
+   "published": 1796851680,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854862,
+   "id": "274d7091f7ff79c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c1fe0efae6cb1ac": {
+   "title": "Fed Raises Interest Rates for Second Time This Year—Defying Trump’s Demand for a Cut - Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRmlObzdTVkx3MDRrblU4VnF6MkNxTU9zenQ5R0p1REh0Z2dqdHB2RklLaGYtSHdlTVkwaHJZZmcwTWJNQzh2a2I2U3RXVFMyaHZSdTVrMmwwMFREWnJEZ3RhOTZVVW5oNmJnOGpJNW8xaDJnWjFmUnF0c0o3MFF0QnB3blBoVl9UWGVxcHVka0tkR2RpOFFVMTQzTXlwbEZfRnhzeWdnbWNkRUlR?oc=5",
+   "summary": "Fed Raises Interest Rates for Second Time This Year—Defying Trump’s Demand for a Cut Realtor.com",
+   "published": 1796842872,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854862,
+   "id": "2c1fe0efae6cb1ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d031c5131740d56": {
+   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Los Angeles Daily News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KT1NnQzg2THR1OXpzSlJ0cEl4RHc5cDBfdzhOUU5YQUc1YXdXMmdaLVZ4SXlERXc2WnVIaFNqSC1uMlFwbVRnck5Bc1NZQk00TUtkZlRzNU1zQVdIQ19zYjNvZ19BdGduOF9UMHhrN1d1UQ?oc=5",
+   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Los Angeles Daily News",
+   "published": 1796846003,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796854862,
+   "id": "6d031c5131740d56",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 7
   }
  }
 }
