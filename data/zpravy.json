@@ -17,27 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0d7f56d3fdc5c700": {
-   "title": "What Could $3,000 Each in XRP, Chainlink, and Avalanche Be Worth by 2028? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORDA3eXVwNWstM1VrTHc2ai1TYUhHbVA0d2o0T3ZFUDZUdW1XaHphaDNhX294V2huOGM3dUVVZUR0OHJKTGlmNVR1NVlzSjd2QjVLbVVFUnF3eEtsU0dxRzU4bnV5SGsxX0MyOWdnZVJGQVdtYlNYUXVkMW1IVmtaaWZfbEd6LWdFUm9hUkIxUVRGekpFa25ibnVsLWRoV1hwRXhMY3U3NFJlT3V2bGVGcXoySlF2N1ZiZjVncWFQb0RQN2lua1E?oc=5",
-   "summary": "What Could $3,000 Each in XRP, Chainlink, and Avalanche Be Worth by 2028? 24/7 Wall St.",
-   "published": 1796687340,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796688090,
-   "id": "0d7f56d3fdc5c700",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "AVAX",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d5c4040dbc116fe3": {
    "title": "NVIDIA stock slide worsens even as Vice President Vance supports Huang - NBC News",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQekVJQmxpQlRnZ0FpOUFybE1zQ1pvWUMxWU40YWxubTJwVjE4NDN0b3hEclQ5YmxEWXhTWWswVFJ6Q1RuV2FPeUJqdUtETGlzTU5wY0h5VVR1SjFMVmphemZNLUIzQ28xSzBXdlBWOXBNNTRtN3ZuMlVlQW1kR19pOGpqZXhVR3pmNGFwam9JV1FkQjd2N1JHTGdVOXhxUjFJSnRVSlNDbDdYQThBRGhMWEVPQW5UNk9sRC1EdzBaX3B6VE9O?oc=5",
@@ -1338,25 +1317,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6b3dd0b8764acd17": {
-   "title": "NYSE Parent ICE Opens Door to USDC as Crypto Futures Collateral - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkNVSTlxUTVrVjVMSGJISGRDTVd5bE5IbFh2VHlmM0J6UFhJc01JZnl3Mm9fSllTZ3NvTnZJM0VoZTVKQU5pTmNITHBIdEpGenFqQTh4UFdjZTV4blE3WVZuZkRPNjQ3OW56VEYydXZzYy1FVlhlVjlhd2dpeWRWQlV4Xzl6TnlsWkVuUEpoUnpuXzFJVmc?oc=5",
-   "summary": "NYSE Parent ICE Opens Door to USDC as Crypto Futures Collateral Bitcoin News",
-   "published": 1796687100,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796698894,
-   "id": "6b3dd0b8764acd17",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7e4f70d8379c7190": {
    "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLUhjR21JcWJVYmR1SW9hQy1EaTdDelROVWxGcTh1WnBzUDJNdmJyc2pEY2Y2eTJiMDQxUDQ3WUZ3TTBDMEdZdXlYbncxeGphV2liQ1lhd1pud2VMNm1qVzhrdXlpZjMtbWF3MHhKYUtDejRhN3RLSVR1YlhfR1RpcE55WmNMR2hndlZRbG1NbWE4Z3RsREtzaFBORl9wLXBLbTc1TzcxQ0NFcy1QYk5JWmh5Mmd0QWlIWnlxTkdoUVNVQXEwRUVsaWo3WWJha2QwcGo5MzNYcGFia09P?oc=5",
@@ -1479,23 +1439,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 14
-  },
-  "68bbedc7ff2eb868": {
-   "title": "Four New Members for Two Agencies Shaping U.S. Crypto Rules: CFTC’s One-Member Era Ends - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3FicjBSX19CSHRWa3hDVVhLSm9QWnZwYXBKazh3bG1mUGhzZFlWODNIZ3B4eDdnNzN5aFRZMWxaakd3NC1kU1Bveng0dFJrSDg0eFZSUllOTFZaLUJMc3hENWpsZld1YzBqdjR3VDFQT0V4R1lsMFhKeDdiMGNWSGhfa2ljc2V5a09LNlVWM3hLelZMLTgtQWJlVDlzVV9keXF4cmw1SXRPSjNYNFFNNVNkU3RrZXVURmhyTDlYUFo?oc=5",
-   "summary": "Four New Members for Two Agencies Shaping U.S. Crypto Rules: CFTC’s One-Member Era Ends Koin Bülteni",
-   "published": 1796687382,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796700053,
-   "id": "68bbedc7ff2eb868",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d5b088daa0dd91c7": {
    "title": "All 93 Economists in Reuters Poll See a Fed Rate Hike Wednesday—But the Bigger Question Is What Comes Next - Latin Times",
@@ -28746,7 +28689,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bfd82e080bac9190": {
    "title": "Today’s Key Economic and Crypto Events: Fed Chair Kevin Warsh Press Conference, FOMC Rate Decision - bloomingbit",
@@ -30701,7 +30644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c550a54882939722": {
    "title": "Bitcoin Devs Propose Quantum-Resistant Crypto Upgrade - Briefs Finance",
@@ -45670,7 +45613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "acf1a38d2326d5d4": {
    "title": "XRP News: Ripple Restores China and Hong Kong, Removes Japan - Coinpaper",
@@ -55776,7 +55719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5ffcc0f406b54260": {
    "title": "Convert 0.01 LTC (Litecoin) to USD (United States Dollar) - Bybit",
@@ -57513,7 +57456,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0459d4ff0ac44e09": {
    "title": "OpenAI Estimates the Footprint of ChatGPT and Codex Queries",
@@ -59937,7 +59880,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e57d18f1f41dc962": {
    "title": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone - Investopedia",
@@ -60654,7 +60597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a85ebd670c1bb977": {
    "title": "Two More Republican Lawmakers Made Nvidia Stock Trades as Crisis Consumed the Company - NOTUS",
@@ -61061,7 +61004,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "739fc7f818099631": {
    "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - TradingView",
@@ -61365,7 +61308,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e1fb8c31a92182a8": {
    "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
@@ -61401,7 +61344,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8ca8a3ccc4e316d2": {
    "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - The Globe and Mail",
@@ -61435,7 +61378,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0bc6f403109cdc75": {
    "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why - CNBC",
@@ -61545,6 +61488,157 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c48a5e6cbe0f5bd": {
+   "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
+   "link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
+   "summary": "Bitcoin Magazine Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and praised the cryptography upgrade design that Bitcoin developers posted in less than a week. This post Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ first appeared on Bitcoin Magazine and is written b",
+   "published": 1796859900,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796860254,
+   "id": "7c48a5e6cbe0f5bd",
+   "score": 0.462,
+   "words": [
+    "up",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "429c48d7bfac97b4": {
+   "title": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks - CUToday",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTno4dWtOdUlkWG1lRERTWFZJUW5ndXQzRG4tbndxX296dmlHXzlGT0tpVzVqTnRuaUlpS0ZJQnZOYXBGX19BcDRST2FfSG9xZlZ6cGloQ0p6N0sxdTFfbFA3bk05ZkM4S0w3MUpOUjVNeEZfQUl6Qm1nQWp3dkhRNm85c3RtOTllTWZiSVdIY0ZhTFZvTmFZM0tqTkxlN2dJMkdHZjJBRVEwWkxmdFpqam5lTlQ?oc=5",
+   "summary": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks CUToday",
+   "published": 1796860015,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796860254,
+   "id": "429c48d7bfac97b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f31e179bc594f9c": {
+   "title": "Solana Foundation forms post-quantum security working group - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTJsWmtqNlAzYjZBY255RkFpWUhjUEtYZ3RJdHRGWS1qMk01a2RqbmFDV2dXTUllOC1Na2gxZGZsRkk1U0twRlNmWm5HRTVNTkk0aFlSaWNORDg3UzZEWllDdjhUU2Y1dDg2NGNBM1ZqQUpZR0pzTkh3akltV0xrRUNqUXl5THp1ekEweHVBd3N0Tms?oc=5",
+   "summary": "Solana Foundation forms post-quantum security working group grafa.com",
+   "published": 1796859512,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796860254,
+   "id": "8f31e179bc594f9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54d2865a29bbb08f": {
+   "title": "Why Is the Crypto Market Up Today? Bitcoin Hits $51K - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanBEaW5aSW5EUmRPVm9Da0JZZFYtS0h4SFhPODM2QjRXWUJTN1I5ZE14XzRZXzA0NFRXZnQzTkxLb2ZWaDhha2dQb0ZoQXJLVkFPS282ZEFUb3JHRWtiNDlzNG9EbHNsek1xOHFDcXhCMlZCSE9vNEtLOVBxWUN6b3BuMnR3V1FfcWNkZW9xOWZoRVVmeUpBOEZKcl9YR0pTMFlJbDJiX3BuMDl3a213?oc=5",
+   "summary": "Why Is the Crypto Market Up Today? Bitcoin Hits $51K TradingView",
+   "published": 1796839642,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796860254,
+   "id": "54d2865a29bbb08f",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67fa3cc46bd4a329": {
+   "title": "Intersect Security Notice | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55Sk81aTNPWkU3bGNkUGR6QUpOd1dIeUlsV3VZSHE0VFZVUW1TQXFFclg0NkNraU1admh3?oc=5",
+   "summary": "Intersect Security Notice | Cardano Feed Howl.Link",
+   "published": 1796854391,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796860254,
+   "id": "67fa3cc46bd4a329",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a25939e75215019": {
+   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZ3JWeHM0WUJFYlU2S2l6UWVBWm04X3pyTHVIYmd5bFJyc19jbDk2c0otMGxoRy1ZbWFtazVUSWpFMzg0VHpibzMzZmxTNU5PcXZ2SGFNWmhCSzVwdktoWVlSdkt0VmRFNzZ4WVB1X2t4LVBEMmRxaFR2ekpFWEh2ZU94cWhaSkhYSjM0aGdQS0g0a3dIZ2Z1RXVQbFZTc3BrR2xCX1BuRWFQNnNEMDFUWTdIX29MNjZwaUp6Yi1ranVTSGg0cHd2WEVxWlBERzZhT1QyR0FOUGJEU2UyaUI4SlZCZ0VnSGFnT3JteHVEbXpralY4TTJTYTRFYmdPcWVtMElpcGZ2Ui1Cb05ibUh2YktEVFNGZUVuWjFrRTY2N25xTmtPTlo4NUFGNA?oc=5",
+   "summary": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? The Globe and Mail",
+   "published": 1796857366,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796860254,
+   "id": "3a25939e75215019",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c06cb99a9c864f48": {
+   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPS2tHem5tc3NhSl80c2lvUGdNYnp2QXM2a3BQVFpEejZuenljcXNRbkNBc0JoaXFtVlM4dm9HSWEtN2UtMzd5eTR0dm42UVdvc3p0VllkWm5rUkdlRTlyMnd1eU1uSjh0aXZqV0NsRnFjdHBWSjVPY19xVDJWc2ZEaHVFNnYyZTNZSXRCdVRhN2RJZERlUzdVN2ZlRDlOVW5uSjhaUXhOQTNDMjljTGJ2ekRncEU4V2RsOVUzNktXdlBMRkJMZmE2SmxVUUtKc3ZyT1MteGEtQS1WbFRiMk9kWjJscldqOElTcTRfaDRmR0JsYVVialhaZG5RUENyUUJlWDlF?oc=5",
+   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
+   "published": 1796856654,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796860254,
+   "id": "c06cb99a9c864f48",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5f05d5fd4f8d6c41": {
+   "title": "The Fed is raising interest rates again. How does that impact demand for bank loans? - Marketplace.org",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGVLLVBSZkpJT0FZNHY4aFhPWkpHMi1USVBDd0ZLV1JkMThic0xnSGlRRXBROC1TNkZSMFg3ZzZDOV9jWW9xTVg1OU5aM3M1ZTk0U044bFBjTTRVc3YyZXE2LU5keURfcDhkRW9pR0pQaHliOHFrWXlUUG5xWlJ6WnNBZjlGZDUwMEFfbS1Nc3h6cjQ2M1NnTjFRdmF1Zw?oc=5",
+   "summary": "The Fed is raising interest rates again. How does that impact demand for bank loans? Marketplace.org",
+   "published": 1796859026,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796860254,
+   "id": "5f05d5fd4f8d6c41",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
