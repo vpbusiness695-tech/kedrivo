@@ -1,64 +1,5 @@
 {
  "articles": {
-  "4c92a6b5360068bb": {
-   "title": "Global investors await key Federal Reserve decision - Ticker News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZME9yRGNtTVNfbU1oUFI5dG4xT2lzaHNyNUxIS2w1M2s1b2oyekVmXzVfRm9yUEVtOG85R1poZF9fcDM0dXl3SkRWbXBtcGY0Ml9HU2dyNTdBRWh0clBGU29PVzJmYjlDMTFheGJ3NzNKUVAwdHl3?oc=5",
-   "summary": "Global investors await key Federal Reserve decision Ticker News",
-   "published": 1796602394,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602857,
-   "id": "4c92a6b5360068bb",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0aec3bd81948dada": {
-   "title": "US President Donald Trump demands Fed make ‘giant’ rate cut ahead of expected hike - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkxIQzdfa2JST3JTeWN5YUhNNnM4OXJTM0x5czg0SDhjNUxtZnJwVU1sbWMyOVF4cmFkVjhtcnprQmhxODg2LVZjenVWekY4VFJrZHY3cUtOY2lFT1cwbGdnMDZlNTBBNFpzR3BCcUFfbHJsa1EtdGZHam1ONE5BZWpaV0xReU9DbENVUUItazNHYXBLbXgxZ19LZjhYOFoxbWd6Z0lucFE2VWN3ck9MeDN4TTBZekhYZ3hWS0NvbG0?oc=5",
-   "summary": "US President Donald Trump demands Fed make ‘giant’ rate cut ahead of expected hike FXStreet",
-   "published": 1796602445,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602857,
-   "id": "0aec3bd81948dada",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "d9ca764177c4d08b": {
-   "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVXBrV3ZsbFNacWFnWXZ0MWdLcGhMRDQwRjNTX0xyVkxfbWF1c0l2RzF2MzNiSXlTRF9sVzFMay1mZEhPbll0ajhyUjBKTW1nRXRpX1JDOEdXYVowbGx6YjRLTUNEME5Rd0puNEx5SHhuWFZEOVlDZS1VWTRTam1rVW5pZmVSdlF1SmI2ZTNjSzl1YmNFWDZJZw?oc=5",
-   "summary": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. 富途牛牛",
-   "published": 1796602384,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602857,
-   "id": "d9ca764177c4d08b",
-   "score": 0.422,
-   "words": [
-    "rate cuts",
-    "rate hike",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "24109c7c2f8ba148": {
    "title": "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes - PYMNTS.com",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFRSMElzZEtuTnBPSTZ0UkQ1SVYzWXdUV3phZHhhRnBTUG5zMGt4QXVoZ21mUHZDNUNFYnJudnEyb2hfd3hIc0thdHNteTBxbDlSeG5pcE8xQ1FGS0YxaUVSSjExbWdka1hYN1VFMDFhbk52cXFDWFhrODJPemdEMGlHeENGcXdFWHp0TWVwWThKSW9uU0wwbllqck91bnBGYjQ1MTVn?oc=5",
@@ -77,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7809c24b38c8f22b": {
-   "title": "Ethereum Foundation flags BN254 cryptography security risk - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU2l3MjlQS0wyaDRyQW5EanR2dmUyaUg3N0J2MXg4Uk5NdVo1WjN3Z0FzdUg5V0Q3RXplbDc4Q25YdmY2YTRveTc1b0NESUdTeENFeEx5WHVvU294R1RTTjZ5TjlkdEpwQTVISUZxak9tRXRaeEVnTkVwNHExbTVZR3lBMUo0RmlUWWhVZGFkeWNiLUNjY3l1ekpiZ29Ic0F3R3VabG8yemVxMFhyMHpiRlpCSjlCblNBa2F1ZzdmWUdzaUY5bF83ZHp4Smd3SW1CaUEzTjEwZjBMdw?oc=5",
-   "summary": "Ethereum Foundation flags BN254 cryptography security risk grafa.com",
-   "published": 1796602817,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796603477,
-   "id": "7809c24b38c8f22b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "79628b124f9bf54b": {
    "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts",
@@ -746,23 +668,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "3084c961ce9cd01b": {
-   "title": "WASTED Price, WASTED Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBsMlIzdjVXUTJQT0c4WVRtdjZ0cXFuZ2lRd1BpQnJfVDhGSXN6VGdQYmJnU19kLW9tNjRuMnplalY2QlFRV1BZZnk1TGFUSGFORUNEWnh5aWhGNi1IZlZSVHVFR2xEQU5IbHJjenBXUVpKUTlETlhCcXFNU0YzNWNBWUZBWHNJREZ6cWI5V043R1NpZk5OYy12WQ?oc=5",
-   "summary": "WASTED Price, WASTED Price, Live Charts, and Marketcap Coinbase",
-   "published": 1796602371,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796607655,
-   "id": "3084c961ce9cd01b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ef15e6f95f50d26a": {
    "title": "Top Weekly Crypto News: Bitcoin Suffers Record $4 Billion Capitulation, Ripple Accelerates Quantum-Safety Plans, XRPL Lending Upgrade Delayed - U.Today",
@@ -2356,26 +2261,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "991878ec953da55b": {
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus By Investing.com - Investing.com South Africa",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzVVWlNXUk0wZjVodWhza0Q1ZWc4SGlXMWp2dm82V2M5U19qNWR5Yml3WkVDX0VCWHFXMXdYaHM2UXBEb19WZG5aY1B1QVlvcFdfN09vUTZpS2RFc1JDSUQyMDZtbndoRnMxQWdvY05rLVhvNmFZUmR2Y25CZlNBc0xxRzFxM3NyOGs2VFJ0ZVRldEVGVXFFQmVuckRoTGs5MTNZN251bDY2MjU3TjVzMEZLaDc1Y1dXVEEtZ0l2RDY?oc=5",
-   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus By Investing.com Investing.com South Africa",
-   "published": 1796602537,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796614859,
-   "id": "991878ec953da55b",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "8dac2bdafa8068f5": {
    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Macon Telegraph",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FR0g0WVhicjg4cEc1UUpZVE1Pd09kUmFMY0hBZUFzQzc1Z0thTlljV3JpVUwwbl9sVWc4Qm9neTRiQzNFVVhYMFVMcEo3U3JBWktnWm0ySmJncjdCMFlKbGdvR1RpZFZz?oc=5",
@@ -3036,23 +2921,6 @@
     "BTC",
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e4ad8e7542d79ef8": {
-   "title": "US stocks move to 23-hour trading as Wall Street tests round-the-clock markets - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qNHpxM0N4blg0TDJ2YTF1SUE1bzM3bGh6ajRqeTFFaVpfUEdndndJQlp6Y0RlRUY3MkctTnN0SXZtYVQtMVBwM2x5T3BPNTVPTXptcW5BbThGRWRtXzhZMDh0c2oyWE1yRkJJ?oc=5",
-   "summary": "US stocks move to 23-hour trading as Wall Street tests round-the-clock markets Crypto Briefing",
-   "published": 1796602476,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796617878,
-   "id": "e4ad8e7542d79ef8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3795,23 +3663,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5344d6d89b784b8c": {
-   "title": "Three things to watch in the week ahead: RBA & Fed rate decisions, AI stocks - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaEVMMjl6UUV2UWJZYURWbWVVejdHMkN3MHctaVBmNTQ4Q1JkZ2RjbFhnN053WmppcW1kMWhtUnd3WTlCeFhfdDVaTWRCN0RsT2JwaGVjeXdDemc3UUVrVmZpM2Y1Zk5mTEtqNVdmN2xYZ05KLXA5VEJrRXpIdm9jSUdLd0tyalZ3U196d2s1dXNIYjlkWFR4R3BXYnRDZFhJR2RidzVhSGFLTGU0Qk0wUEpacHdvc21HZDF0RFpUa1F0WFJYZXpxWGFPczdaVXlCTDBoQkNkUkVEUGM?oc=5",
-   "summary": "Three things to watch in the week ahead: RBA & Fed rate decisions, AI stocks Proactive financial news",
-   "published": 1796602320,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796620259,
-   "id": "5344d6d89b784b8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -5013,25 +4864,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "78825921755d5ae7": {
-   "title": "Ethereum Revises Roadmap to Move Quickly to Hash-Based Security - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmEyUkpjdlEzNjF6b3NEVHVNd2VjUEphdFVBckE3ZXY5d1EwdHdXclNISjFEaE5MT0c2R0hQNTVKVWJ3RE1PT25yZk5vUWpqVVlLQ2xTTFVYQUxwOHhlOU1wZ3dyT0VuVjJYVEZMNkVkeUhVWU1hUllkVEc5X1plRV9FQjVwZFdoQXVJVGtiZVJQenJrSVhMOXk1M01GV25mLXpSUmxicmtQcndNcFhaUHNlc2V3OVd6WFVkM05aUEItclVY?oc=5",
-   "summary": "Ethereum Revises Roadmap to Move Quickly to Hash-Based Security TradingView",
-   "published": 1796602680,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "78825921755d5ae7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "77791789f9c60acf": {
    "title": "3 Top Price Predictions: Bitcoin, Ethereum, Ripple – Relief rally lifts BTC, ETH and XRP following severe sell-off - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVTI2bF9Bb01XSzJGdHNEeXhLNFlpWFVtc1N2NFR2XzhvVWQ0MlBsMHpDTWFOS0syanZnSy12b2kzY1VlTzc3Y0ViSDMzcEg0RVBrZnlqZUIwZVQ0TGpScndyd19OTk1jTWJ6eWZzNHRTTXBLYjJUWDNWWWhTWkZza3NFYXlDSTBiUmt3bHpTNDFocUhLT1FBYlBWRXhpSnMtT2xnb2dfTzlEMEFCbkU1UGFXd21KYm52VHdEUS1ZRVZsbHFIb0g1MnJkemJvUHJhOW1TaE1NQ3dvdUc1cldRTk1TN0kyTWkzb3YwdkJwRWNJdHh1N3lsWUZZbnJNdzg?oc=5",
@@ -5055,25 +4887,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ef1e55b221fc1689": {
-   "title": "Ethereum Foundation flags BN254 cryptography security risk - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0doWUI5R0RvY1JuZmlzZnRXWDZJV3pvWmpRYzduSGEyWW1PdHZ0ODUzZENELVUzUnE4ZmdYWm13T21oLVVlcEpRalNrODZKUkI3LURJSHZXZTFxdjRrOG1GVk1Dc3ZQdmRReGtaaG5NcGc5Mm5mN1BFQ0xMWmExMUVLSDFMdGlJOXU4UjM3N1N2dw?oc=5",
-   "summary": "Ethereum Foundation flags BN254 cryptography security risk grafa.com",
-   "published": 1796602805,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "ef1e55b221fc1689",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "a5de781aab9fdc84": {
    "title": "ETH price range on Dec 7, 2026 at 1am EST Prediction Market - Robinhood",
@@ -12526,25 +12339,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "223bc6a575f731dd": {
-   "title": "Ethereum Foundation flags BN254 cryptography security risk - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcHh6WWcyM1VGTzBiM29RZGlqME1JNFMyVExlQWwxeU5Ta1hES0RoaG43VXhKMnJ0a0c2ME04OG9UZHNWbDBkT1V1bEtndy1sUTJ3am14TUVEanZ0MkdmR3RHN0owaGowY3U5R0ZCUUVZSjc3dDNPczJrVlgzZGFHbVNRYm9ZUkxYZU5WODA5c2psbUFtMnc?oc=5",
-   "summary": "Ethereum Foundation flags BN254 cryptography security risk grafa.com",
-   "published": 1796602805,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796643079,
-   "id": "223bc6a575f731dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c97ad614f294b7b3": {
    "title": "1 LOULOU to SOL - LOULOU to Solana Live Exchange Rate - Bleap",
@@ -32475,7 +32269,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f1a06b6c03e04f93": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
@@ -32494,7 +32288,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "78d83ba890bc598e": {
    "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero - Decrypt",
@@ -32661,7 +32455,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "56e2d196de9bd184": {
    "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KCRA",
@@ -32949,7 +32743,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "989a321ce9251caa": {
    "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KOCO",
@@ -33383,7 +33177,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "734ad0a22b50bf66": {
    "title": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps O - Benzinga",
@@ -37030,7 +36824,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "dc8138cb56e9109a": {
    "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - WBAL-TV",
@@ -62880,6 +62674,152 @@
    "kind": "makro",
    "first_seen": 1796775064,
    "id": "ff160990c91ccc0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e164746d131a8430": {
+   "title": "Bitcoin: The Whales Have Arrived",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
+   "summary": "▶ Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796771718,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796775655,
+   "id": "e164746d131a8430",
+   "score": -0.501,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "feed55e5a5297020": {
+   "title": "Bitcoin: The Whales Have Arrived - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TemNLVzhVVFl0a0N2RkpzQko0ZFAySWd4QVRId1lXWS1FUjBTYzY3cnRsdUZQdHY5dHU0Rm9sMEFGVTRVSU9BUzI2MTlGYVRRWTBNeWVvVFJYMkFidmx3UUtOY3NaMEtNbFI0YnBYMDQ1N2dI?oc=5",
+   "summary": "Bitcoin: The Whales Have Arrived Bitcoin Magazine",
+   "published": 1796775376,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796775655,
+   "id": "feed55e5a5297020",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7aac0281285a2808": {
+   "title": "MASSIVE: Ethereum launched a new quantum-resistant testnet today, which is now successfully finalizing blocks with over 65,000 validators. Crypto is winning against the quantum FUD! 🚀 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmhIVE5iVXMzWmIxeTI3U0JwN1pCWlA3bmhZdnROU0hDMnlIZDNwWnNJOXRFWmpsQVUxb2pkYmYtZ2ZRU3BXSW9lV2k4SzZ6Wm9rOHN5TzZjSmdUT19CN0JTUXhiNjB2YUpncVBUdFRuRXlDR29OZmRtUXBRYTVIR2sxQ0dwNXIxZ0JtaTEtSl9nYVJqWm81cE51SFFQVl9xU3FfWlpoQmQ2WU1jeWoyX0xVcXVwWGREZWpMbDUyMk8?oc=5",
+   "summary": "MASSIVE: Ethereum launched a new quantum-resistant testnet today, which is now successfully finalizing blocks with over 65,000 validators. Crypto is winning against the quantum FUD! 🚀 Moomoo",
+   "published": 1796716800,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796775655,
+   "id": "7aac0281285a2808",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d35adb9716ac1210": {
+   "title": "DOL Finalizes 401(k) Rule: Six Tests Before a Crypto Fund Reaches the Menu - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRMFZvdXoyb3VxN0xxOE1EOVNoTG9kVnRfUUlGT2wtcHJCY0wtOHpRZGxnQkxTX0twTjc1NUY5OFNQazZGNTh5SE10bXFWMmZTWDYtNnBpcXo?oc=5",
+   "summary": "DOL Finalizes 401(k) Rule: Six Tests Before a Crypto Fund Reaches the Menu Cryptonews.net",
+   "published": 1796768880,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796775655,
+   "id": "d35adb9716ac1210",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "019fc5dfe9c0fe67": {
+   "title": "U.S. SEC unveils rule proposal to let Wall Street broker-dealers custody bitcoin - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeC1acnJNVWFHTC1xR1YzZzRSa3RPRFpIVmd5RGkwZVJNNzNjTEdkNE9NeC16M2JXSHVrdUlFQlNpZmpsT0U2dGVGZWNCa0I2RWNIRmJGRlU5RHVmYkNndUdGOEEtd0xnd2JvTnB5VnVJSC1lWVozOWRlazBxbnpfNE45U0lXSmpIRGQ5MjA0WXB0R00yMU1KZmN6ZHF1akFFMXlDMlg3aDBHQTViYmlha011OFRMY09ZaWpHSWdMZWFPa2xOc3Fqdg?oc=5",
+   "summary": "U.S. SEC unveils rule proposal to let Wall Street broker-dealers custody bitcoin 디지털투데이",
+   "published": 1796773379,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796775655,
+   "id": "019fc5dfe9c0fe67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6140b0134d8e7c10": {
+   "title": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50ZF95WDFuZlVIUmVXLWIyb05UUm5rb2k2cmxmNUVjUDRzRmVudl91aWR0d0xBSmp3dm12V2hGUV80QVpEVG9jZXN5LU9qeU5FclJJZ2JmMVQtVF9vTjg0LTBDR3oxNTVDYnYwYzdkYjIzU0Iw?oc=5",
+   "summary": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests BeInCrypto",
+   "published": 1796748254,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796775655,
+   "id": "6140b0134d8e7c10",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c6b1c4bc5d5ca92": {
+   "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUndVam15YXRTQ3h6M0puTzMzLTRyS0NLOVhibm8wX1JIT254ak55TUNSbWZMb0dqRzhrMGIxR0c4UkdiVFRJaVNtenNaa3ZsM3FkWFBfekktMlhsWUJyQmxnb254a3ZTeXJ5YWRKQVhLcU1Xa2hTZjYyMjNYWm5Ld1NsbS1QQ3lfbmstWGpFYXBBV0J5REFONF9ZeE80VG13VUkwMnpfRFYyTWRhQU53TW8tRQ?oc=5",
+   "summary": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take The Motley Fool",
+   "published": 1796775000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796775655,
+   "id": "1c6b1c4bc5d5ca92",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ec239c66cd3c499": {
+   "title": "CPI Aerostructures, Inc. Enters Into Interest Rate Swap Transaction - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnp6ZEFxXzBSQ2dNNWJoQ05vWTdhVk5oSzBCMnc5RVdrOFVGYXZwckJ4OWVUcmxVRERrSW0zNmJrOUZqOXVoelJwXzFqRGNrWlctYkhYbFlfWFpyWjYwUmdIRk9HWHZWdHBCcXNZTVJ4YXlHaWRzNDVqazJsakFRN2hPblhQT2lvVzZybE5WVGRsanZ1b0Z3?oc=5",
+   "summary": "CPI Aerostructures, Inc. Enters Into Interest Rate Swap Transaction Nasdaq",
+   "published": 1796774340,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796775655,
+   "id": "7ec239c66cd3c499",
    "score": 0.0,
    "words": [],
    "coins": [],
