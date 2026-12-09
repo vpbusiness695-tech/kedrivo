@@ -215,6 +215,22 @@
    "direction": "long",
    "ts": 1796846484,
    "trade_id": 42
+  },
+  {
+   "key": "why is bitcoin going up 632m in etf inflows help",
+   "title": "Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation",
+   "coin": "BTC",
+   "direction": "long",
+   "ts": 1796848276,
+   "trade_id": 43
+  },
+  {
+   "key": "chainlink falls 16 as liquidation risk builds near 7",
+   "title": "Chainlink falls 16% as liquidation risk builds near $7 - Crypto News",
+   "coin": "LINK",
+   "direction": "short",
+   "ts": 1796848276,
+   "trade_id": 44
   }
  ],
  "moje": []

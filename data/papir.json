@@ -16,15 +16,15 @@
    "risk_usd": 20.4,
    "notional": 1232.85,
    "entry_ts": 1796846484,
-   "checked": 1796847657,
+   "checked": 1796848276,
    "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,08 (75 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 453 $; RSI 14: 56",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -15.67,
-   "last_price": 1475.24,
+   "unrealized": -5.4,
+   "last_price": 1487.68,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -58,29 +58,29 @@
    "base_risk_usd": 20.4
   },
   {
-   "id": 42,
+   "id": 43,
    "coin": "BTC",
    "direction": "long",
-   "entry": 49916,
-   "sl": 49224.84390783723,
-   "sl_initial": 49224.84390783723,
-   "tp1": 50952.73413824415,
-   "tp2": 51298.312184325536,
-   "tp": 51298.312184325536,
-   "qty": 0.013408832039713173,
-   "qty_open": 0.013408832039713173,
-   "risk_usd": 10.2,
-   "notional": 669.32,
-   "entry_ts": 1796846484,
-   "checked": 1796847657,
-   "reason": "„Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift“; sentiment BTC +0,06 (162 zpráv za 24 h); trend: cena 49 916 $ nad 50h průměrem 48 503 $; RSI 14: 55",
-   "quality": 73,
+   "entry": 49679,
+   "sl": 48956.034929719885,
+   "sl_initial": 48956.034929719885,
+   "tp1": 50763.44760542017,
+   "tp2": 51124.93014056023,
+   "tp": 51124.93014056023,
+   "qty": 0.01281190287025176,
+   "qty_open": 0.01281190287025176,
+   "risk_usd": 10.15,
+   "notional": 636.48,
+   "entry_ts": 1796848276,
+   "checked": 1796848276,
+   "reason": "„Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation“; sentiment BTC +0,06 (166 zpráv za 24 h); trend: cena 49 679 $ nad 50h průměrem 48 547 $; RSI 14: 52",
+   "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.34,
-   "last_price": 49329.0,
+   "unrealized": -0.45,
+   "last_price": 49679,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -90,13 +90,13 @@
    "quality_factor": 1.0,
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
-   "news_title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
-   "fees": 0.334658,
-   "slippage": 0.133863,
+   "news_title": "Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation",
+   "fees": 0.318241,
+   "slippage": 0.127297,
    "funding": 0.0,
-   "funding_ts": 1796846484,
+   "funding_ts": 1796848276,
    "trailing": false,
-   "atr": 460.77072810851166,
+   "atr": 481.97671352007654,
    "shadow_rules": {
     "A2": {
      "ok": false,
@@ -111,7 +111,63 @@
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 10.2
+   "base_risk_usd": 10.15
+  },
+  {
+   "id": 44,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.33,
+   "sl": 7.448752375378175,
+   "sl_initial": 7.448752375378175,
+   "tp1": 7.151871436932738,
+   "tp2": 7.092495249243651,
+   "tp": 7.092495249243651,
+   "qty": 78.60066879359253,
+   "qty_open": 78.60066879359253,
+   "risk_usd": 10.15,
+   "notional": 576.14,
+   "entry_ts": 1796848276,
+   "checked": 1796848276,
+   "reason": "„Chainlink falls 16% as liquidation risk builds near $7 - Crypto News“; sentiment LINK −0,25 (5 zpráv za 24 h); trend: cena 7,330 $ pod 50h průměrem 7,334 $; RSI 14: 43",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.4,
+   "last_price": 7.33,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink falls 16% as liquidation risk builds near $7 - Crypto News",
+   "fees": 0.288071,
+   "slippage": 0.115229,
+   "funding": 0.0,
+   "funding_ts": 1796848276,
+   "trailing": false,
+   "atr": 0.0791682502521164,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.3
   }
  ],
  "closed": [
@@ -2512,6 +2568,68 @@
    "gross_pnl": -18.46,
    "pnl": -20.6,
    "r": -1.0
+  },
+  {
+   "id": 42,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 49916,
+   "sl": 49224.84390783723,
+   "sl_initial": 49224.84390783723,
+   "tp1": 50952.73413824415,
+   "tp2": 51298.312184325536,
+   "tp": 51298.312184325536,
+   "qty": 0.013408832039713173,
+   "qty_open": 0.0,
+   "risk_usd": 10.2,
+   "notional": 669.32,
+   "entry_ts": 1796846484,
+   "checked": 1796847657,
+   "reason": "„Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift“; sentiment BTC +0,06 (162 zpráv za 24 h); trend: cena 49 916 $ nad 50h průměrem 48 503 $; RSI 14: 55",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 49329.0,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
+   "fees": 0.664682,
+   "slippage": 0.265873,
+   "funding": 0.0,
+   "funding_ts": 1796846484,
+   "trailing": false,
+   "atr": 460.77072810851166,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.2,
+   "exit": 49224.84390783723,
+   "exit_ts": 1796847720,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.27,
+   "pnl": -10.2,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -3345,14 +3463,14 @@
   ],
   [
    1796847060,
-   2015.62
+   2023.18
   ]
  ],
- "next_id": 43,
+ "next_id": 45,
  "streak_reset": 1796753340,
  "pause_until": 1796839740,
  "equity_last": [
-  1796847657,
-  2015.62
+  1796848276,
+  2023.18
  ]
 }

@@ -1,65 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 144,
-   "coin": "AVAX",
-   "direction": "long",
-   "entry": 5.76,
-   "sl": 5.681040356357118,
-   "sl_initial": 5.681040356357118,
-   "tp1": 5.878439465464322,
-   "tp2": 5.9179192872857636,
-   "tp": 5.9179192872857636,
-   "qty": 221.93700514361294,
-   "qty_open": 221.93700514361294,
-   "risk_usd": 19.3,
-   "notional": 1278.36,
-   "entry_ts": 1796846484,
-   "checked": 1796846484,
-   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,35 (10 zpráv za 24 h); trend: cena 5,750 $ nad 50h průměrem 5,723 $; RSI 14: 46",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": "152",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.89,
-   "last_price": 5.76,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
-   "fees": 0.639179,
-   "slippage": 0.255671,
-   "funding": 0.0,
-   "funding_ts": 1796846484,
-   "trailing": false,
-   "atr": 0.052639762428587845,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -1.4 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "cena je pod 50h průměrem, skóre kvality 54 < 60"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -9091,6 +9032,70 @@
    "gross_pnl": -8.77,
    "pnl": -9.65,
    "r": -1.0
+  },
+  {
+   "id": 144,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 5.76,
+   "sl": 5.681040356357118,
+   "sl_initial": 5.681040356357118,
+   "tp1": 5.878439465464322,
+   "tp2": 5.9179192872857636,
+   "tp": 5.9179192872857636,
+   "qty": 221.93700514361294,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1278.36,
+   "entry_ts": 1796846484,
+   "checked": 1796846484,
+   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,35 (10 zpráv za 24 h); trend: cena 5,750 $ nad 50h průměrem 5,723 $; RSI 14: 46",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "152",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 5.76,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+   "fees": 1.269596,
+   "slippage": 0.507838,
+   "funding": 0.0,
+   "funding_ts": 1796846484,
+   "trailing": false,
+   "atr": 0.052639762428587845,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.4 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 54 < 60",
+   "exit": 5.681040356357118,
+   "exit_ts": 1796847660,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.52,
+   "pnl": -19.3,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9916,14 +9921,14 @@
   ],
   [
    1796847060,
-   2013.1
+   1993.8
   ]
  ],
  "next_id": 145,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796847657,
-  2013.1
+  1796848276,
+  1993.8
  ]
 }
