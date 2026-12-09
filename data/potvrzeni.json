@@ -3,8 +3,8 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1796774490,
-   "until": 1796781690,
+   "since": 1796785862,
+   "until": 1796793062,
    "status": null,
    "trades": []
   },
@@ -13,14 +13,16 @@
    "direction": "short",
    "since": 1796779873,
    "until": 1796787073,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796785200,
+   "confirm_price": 34.49
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796774490,
-   "until": 1796781690,
+   "since": 1796785862,
+   "until": 1796793062,
    "status": null,
    "trades": []
   },
@@ -39,8 +41,10 @@
    "direction": "short",
    "since": 1796776149,
    "until": 1796783349,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
