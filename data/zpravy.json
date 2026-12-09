@@ -1,81 +1,5 @@
 {
  "articles": {
-  "17612cb8946a88bb": {
-   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
-   "summary": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption Reuters",
-   "published": 1796607737,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796608259,
-   "id": "17612cb8946a88bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "2d0e1ab4197f7db0": {
-   "title": "NSA Reportedly Weighs Leash on AI Codebreakers as Bitcoin Races to Go Quantum-Proof, Crypto Traders Place - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTEpWOTJsdG1pSnVPYUhBMWJaNTN6U3RjTk1OOHJRVmphOXFDTXItb0RTSGxmU3NVRGFSck4xU0VkRVc4MnJERTVaRFRNR3NtUXVXT21rVFoyMnJpdUNaUWdvQ1NNeDBkU01JeXFabFFRMkN6S3luS0tqRHYtVVUzeUZBZjJQZnlEQTZnRG1wVWh5MjJ2VWJkTEh5SHUzZ1lZUVMzRklkTE5ocDdZc1hXVzFuR0V6bEowQWswSW5WRi1PdkVndk8zMA?oc=5",
-   "summary": "NSA Reportedly Weighs Leash on AI Codebreakers as Bitcoin Races to Go Quantum-Proof, Crypto Traders Place Benzinga",
-   "published": 1796607881,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796608259,
-   "id": "2d0e1ab4197f7db0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f33274cc9859b55": {
-   "title": "Bitcoin holders realized about $4 billion in lo... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemFXazdrWnR0aDFCUVRMdDFRR2l5ZWxBX25reVdqdXp6ZzBLdWgybXdjcnppMXpFUWcwdXpJa2ZEd1NXS0t5M3lWQ1BFdzNKV3R5X0lVV1RQdlBFeWtiSDBZNTRXSUc3Vk5ZNmZreWswNlJaaHBVQWRyMkRROEllTmFoV21ZMld1dk5hZnVQOFU5dw?oc=5",
-   "summary": "Bitcoin holders realized about $4 billion in lo... Pluang",
-   "published": 1796608036,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796608259,
-   "id": "3f33274cc9859b55",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "408455396f1b6bc0": {
-   "title": "Gold climbs as traders assess Fed’s appetite for rate hikes - The Edge Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ySDFBS1VzQk1BbVp1WXo0ZDl3Y0JHLVFRbDhfVlBDZkdUMFhHQ0JIVWRFR3FRSDU3bmxpZm9fOXZIUmNRUUJ6SHR0eHpCLWFH?oc=5",
-   "summary": "Gold climbs as traders assess Fed’s appetite for rate hikes The Edge Malaysia",
-   "published": 1796607913,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796608259,
-   "id": "408455396f1b6bc0",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2cee834b427323f1": {
    "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review",
    "link": "https://thedefiant.io/frontier/markets/taiwan-stocks-fall-5-early-after-nvidia-discloses-shipment-review",
@@ -519,25 +443,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4c1e05dde1786e75": {
-   "title": "SkyCity agrees A$21m fine in Adelaide casino settlement - insidebitcoins.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMS3pXOEVIQ212ay1BNHYzem9BSnhZZ1JxS201T2xMSW5fUHFtTUFieE5RZkZjT2h3WlRLaXMxeVM0bVF6MEdQTmE5TmVzaGxhQkxnc1Q1bXZQcGdZT0RaMFlPUFA3b0lFeGNpWnUyYi1ibUxLQ0V3?oc=5",
-   "summary": "SkyCity agrees A$21m fine in Adelaide casino settlement insidebitcoins.com",
-   "published": 1796608200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796611852,
-   "id": "4c1e05dde1786e75",
-   "score": 0.537,
-   "words": [
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2ed846feccd04e56": {
    "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkZBUk1sT3RnU2s5UTlQS01BNDZoYTRYaWR2TUFhOUFPM0VuaW9hTHVrU0daVUQ1OEM2T0FHdnBCMEFQYWRTcHA0LW5UYVc0MzhnTWpCRjREWmlpVDhaZWlZSTE2M2w1TDF4YjN2bjFPZmNrN2lqNGlyZDByS1FEY25tOHZYN2RNYzQwaF9FY0hnWnlRdzNPVjVyc3ltMWlO?oc=5",
@@ -733,25 +638,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3352c2031c927052": {
-   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQkxSN3o2RXowcmNNR1VrNXNkM1hHeGNxakc3VUF5ZFVkMHRsV3pLWWN2bVJLRkRveFBqQTZ3cjBaeTByUGNqZ2VvVEw1ZldRTVktQ3FXaTZsYVlxZkUyVURURThZMFhOdVlwRF9lRDBxYXNQV1hUckhaQV8yYkhtU2lDdGxzUzdzVEtDZVBxVDhFVnhVTERKeXJSY1p2SXJMTW90U2MtNTZfY0dadXVoblFKUTBaTy1HbS1sdk9iaDZ4NktTRHlZbVllejczdEVydGwwSkdSc2xOaVRCNmhuUTdfWFNqVC1IRmtDRlc1a2gtaXgtWGMyOFZFdWluN3JoUzA1cw?oc=5",
-   "summary": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption The Lufkin Daily News",
-   "published": 1796607723,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796613053,
-   "id": "3352c2031c927052",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "b6ccd57c69da56f5": {
    "title": "Bitcoin Jumps 6% to Reclaim $46,000 as Quantum Fears Fade and Dip Buyers Return - BigGo Finance",
@@ -9013,25 +8899,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "01655834721886dd": {
-   "title": "Trump demands giant Fed rate cuts as Warsh faces another hike - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYURMeTZSQVZXWU9jRHAtamYyTmJlSm1BYmsyeWVQN1JPUG16Y2treTgwc0lqX0lRTThJLUJpZnA1VlFtekVINlh5UG9BZWszN3NQU2s1blJLTy1ka1RfSWdLQU5JTlZ3X2tsLVBXRnZQTWFiVDJJU0s5TW1RN1hYdjJWemNuclE?oc=5",
-   "summary": "Trump demands giant Fed rate cuts as Warsh faces another hike TheStreet",
-   "published": 1796608200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796638858,
-   "id": "01655834721886dd",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4564ce1e646414b3": {
    "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5",
@@ -16071,23 +15938,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "68677d9ac8006041": {
-   "title": "iShares Russell 2000 Index Fund Tokenized bStocks Price Today | Live IWMB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORUJLNTNLQTZPRDlVUjdhYkxGQzl1bnpYSGNUU3NubWc5RUZENVdLSkZYZ29uTlg2cWU0OU1BM04yd25CYzJSVU5VazJhQk9YbHBvNUsyM3ZNM2gwZlFObm5oYkxfd2FZVlpHUy1kQ1Y0NHEzUk1uVjBORlU1Z2xHRzZydWkwZUJuYVZVRzhn?oc=5",
-   "summary": "iShares Russell 2000 Index Fund Tokenized bStocks Price Today | Live IWMB Price, Chart & Market Data Binance",
-   "published": 1796608080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796650858,
-   "id": "68677d9ac8006041",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "18a04716c095b5f3": {
    "title": "The United Kingdom Launches a Crypto Offensive on Tokenization - Cointribune",
@@ -42930,7 +42780,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3dc487f3b261c5bb": {
    "title": "Senate Clears Path for Four SEC and CFTC Nominees as Crypto Rules Await New Votes - Disruption Banking",
@@ -60214,7 +60064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fcb98b2b84f3b2cd": {
    "title": "Bitcoin price crash could reduce Bitcoin’s hashrate by 25%. Here’s why - Blockspace Media",
@@ -62779,7 +62629,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "af440a2439e03b0d": {
    "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - StreetInsider",
@@ -62800,7 +62650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "733031c437f528c3": {
    "title": "Tornado Cash Loses $44M After Ethereum Warning over BN254 Curve - Briefs Finance",
@@ -62840,6 +62690,123 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb9829a70db19e83": {
+   "title": "Bitcoin was bearish coming into this year, still bullish long term: VanEck CEO - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETm1vUnl4Slc1TTFsRE9BdnZadjlVbWxNcnU0bjFEbWxDallYMTNIX0QwMW9GVlpGY2JQYWF0aEtlM1laNERha0ZTZVloUmo3RnZYLTBQZFI4bWs?oc=5",
+   "summary": "Bitcoin was bearish coming into this year, still bullish long term: VanEck CEO Fox Business",
+   "published": 1796775463,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796781057,
+   "id": "fb9829a70db19e83",
+   "score": 0.0,
+   "words": [
+    "bearish",
+    "bullish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d3be332635a079f": {
+   "title": "GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdkJoS3RyWjZrR2xaVWlsNmVLY2V0c0lWWmZEZVRCM1NUdEdGeVVtMUZ1WXlQM1BuOTJrSkdJUmFic2RRV3JVUGdjcHRSYXlLaWdnREhRNWFYb1hVSjU3VHMtWDNEVUxoQ2REWHkyVTBmUlhINld1b0F5OThDd05KTkpyUzNseDl3Wmd1ai1ITS0yWVNob1lKVA?oc=5",
+   "summary": "GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 Benzinga",
+   "published": 1796780783,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796781057,
+   "id": "6d3be332635a079f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ee46627c0944e07": {
+   "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - WKZO",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQndUZTE2eVdzVVREZ2JtTmZoMGFXR2ZjYUN5ZFp0b2o2cjR5aDJPT3d2ZWJac0gwX2xuTXpHZlVKZVpOdklnSkV4NHhTWG14UUhVUEtNbmVCTVNQYUViSHV2ZGFUX3VfOEZOODRPNEVaRTVwbVltb3VjODIyZlRENzAzekhLckRfVUFUSVJ1dnhfNFdvYjQwYjIxNXQ?oc=5",
+   "summary": "Ethereum Foundation targets early 2027 for quantum security upgrade WKZO",
+   "published": 1796780810,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796781057,
+   "id": "5ee46627c0944e07",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "becdf567a81d471b": {
+   "title": "Ethereum: Mainnet plans add opt-in post-quantum signatures - Q1 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3hsbk5CZWx4d19IZ3pfTEM3REwyVkNBR3lib2huV0Zoek8yNHlwMklyX0NQTHFEbUMtZXhCUDd5aXJRZGEzTkxROEdkVmUyQWZKV284S2VoMzJXWEdST21sUEVZcXBhX2J6Z1FDOGgzX1ZhaHYwaHFrMkF3UXpmVUFBbWJsTXM0SzR2NV83SzR0MWkwVG4xSGh4ZHpBRU1IY2xUWGNvYk0xblJlVXVqV2U4MVJwdjVJcmdyMU0yU0M5RzNvbG1aYw?oc=5",
+   "summary": "Ethereum: Mainnet plans add opt-in post-quantum signatures - Q1 2027 TradingView",
+   "published": 1796774400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796781057,
+   "id": "becdf567a81d471b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a376096dac6b91c": {
+   "title": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2NqenRBSXd6VUZ5NV9SOExCa2FabW1GeHFCbEctTENydDdVWHRQYmhVTFFkTGNBLW9TekRkNDJMXzBLRWtlQTNuWDZNSExiQWJUZzB6VEhvc3J5N3FtYkRacmhTSTV5Z1lEaWlGdWZ2Zk1iYW1Pc3dLRC1aYzF2S1pueklNaE5uZ3pXczlZeVhOblNqdVBZV3JIbkU2ZExVRy1DZmdyaDJXRER3U3lfRFVKOExrcFU?oc=5",
+   "summary": "Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal Nasdaq",
+   "published": 1796771880,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796781057,
+   "id": "1a376096dac6b91c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "68c373a157bca618": {
+   "title": "US SEC May Issue Initial Guidance on Digital-Asset Lending Strategies by Year-End - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fSUdEcEphQk9wVERzT3llR3RtVGNrRzF4ek5UdHRubTl3ZEVWQnFmRy1DaFRiT1BvX0ZWU0w2RFo5TWRodXpoRVdGbGFBQ3lMbzFFbw?oc=5",
+   "summary": "US SEC May Issue Initial Guidance on Digital-Asset Lending Strategies by Year-End bloomingbit",
+   "published": 1796780494,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796781057,
+   "id": "68c373a157bca618",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
