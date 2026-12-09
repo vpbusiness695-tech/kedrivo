@@ -1,45 +1,5 @@
 {
  "articles": {
-  "e9a2140b682226ac": {
-   "title": "Buterin Casts Doubt on Safety of Ethereum's Cryptography - Gizmodo",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
-   "summary": "Buterin Casts Doubt on Safety of Ethereum's Cryptography Gizmodo",
-   "published": 1796682526,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796682675,
-   "id": "e9a2140b682226ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "05c6dadd2a682a4c": {
-   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-   "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-   "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
-   "published": 1796682663,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796683185,
-   "id": "05c6dadd2a682a4c",
-   "score": -0.762,
-   "words": [
-    "fraud"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "32f67a27e78a08c7": {
    "title": "Cosmos Labs Urges Chains to Restrict Contract Uploads",
    "link": "https://thedefiant.io/news/security/cosmos-labs-urges-chains-to-restrict-contract-uploads",
@@ -76,27 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "be3254f17f6e5a89": {
-   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlY4R3oxLTZhb3poeXpVZUVVbVBNSVNDNy02d2JOcFI1MmRMRTBtWFVsTXpkazZCUkpxMmE3SllEYnJ1RWhhSnJOVENHTzNmQWxkM2t5XzhkNktuT0trLXBXUThOOVUyWGl1TTIxUnpSdFNJQUwzOTg2VHpmeFNGdnN3SjBpUEVxQ2RLZW9R?oc=5",
-   "summary": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens Decrypt",
-   "published": 1796682663,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796683856,
-   "id": "be3254f17f6e5a89",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b363f70750c70920": {
    "title": "Ripple Price Prediction: Can XRP Reclaim $1 as Whale Inflows Hit Yearly Lows? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OS2ptY1M4eWgzOWFCbWZta2tRQVV0VEJnTi1qczRISFV2U05oSzBtVXZ1eDdNZlBNZkFZWHBHblNoZFBGT012ZHJKcVczNnI3UlhFOWZjM0N5TWs?oc=5",
@@ -110,25 +49,6 @@
    "words": [
     "inflows"
    ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85745b9cd91fddfd": {
-   "title": "Fidelity Filed for a HYPE Fund. How Might Its Demand Compare With XRP’s? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazZVS2JMV0xZY3g4LXV1Tl9iOS1xU0hubl9JZUhiUFJWUlJUaVA5RTBjUkcwQXFZQjFTaDMzakgzdHh3Z3VaMUV6ZkZQVlhrZFFHbk5LMDJxSVFxbWJNb0RvTnlsa2JHTkRXeFpSV2VURy01Wi1vRktGM0hHdmhjaGdtM0FCaTdnMzRFVkdQdG1TZ0xQYTE4MElHNmNPZ0NMT0tVYS1IWmR5WEFNaTI4RndqcWpJZV9EWmdVZ3NQZnItX1l4YW4w?oc=5",
-   "summary": "Fidelity Filed for a HYPE Fund. How Might Its Demand Compare With XRP’s? 24/7 Wall St.",
-   "published": 1796682660,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796683856,
-   "id": "85745b9cd91fddfd",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "XRP"
    ],
@@ -410,25 +330,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "c7389528d4bee1cd": {
-   "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
-   "link": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
-   "summary": "▶ Bitcoin Magazine Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate About 1. This post Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796682635,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796685658,
-   "id": "c7389528d4bee1cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d880bf12470b676c": {
    "title": "The Race to Save Bitcoin From AI: Evening Briefing Americas - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTW83c3ltODZ0SHBSVDc5YzREYWo3YmRoU1ctWFUyVWt5WmRjQXA5TXpxVnhJbjJ2MENaVnFSbk9kdGFBVFU5ZzZiOFJVMEhSLWh0MkU1Q0dsanRHcDRVeVkwM2J6UFYxdTJJTVhTWEp0bWxFUHlqd21wNGFKNWJGdDc3ZVg0SlVEU2tIRVJubDJmUWF0djlHV1FNQ05uRkZ6a1ZLc2o2bXY1NHY5dUZ0Z2xn?oc=5",
@@ -659,25 +560,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "7f0e3694da1332f2": {
-   "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdWF2bjVxZE1GbEZZUl9EMjZLVHpwWWpMS3hYdFFhMzR2NDNqcVZCUVg3VXJkUVZFQm1fX2EyS0VDQ3o2SW1oN2RhNWMtR3gxczBqUEs3Z2p2M2NIdHdTc0tRcVh3LWhPT3JrUWVlS0ZNeVI1UzBkUU1oeHRJYi1kY1czSVQwbms?oc=5",
-   "summary": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate Bitcoin Magazine",
-   "published": 1796682635,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796687456,
-   "id": "7f0e3694da1332f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f53af32e93f6ff92": {
    "title": "Fed rate debate shifts as weak job growth meets low unemployment - Finance & Commerce",
@@ -956,28 +838,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4bee4c2ceb23beb0": {
-   "title": "Strategy Buys 500 More Bitcoin as Paper Losses Hit $24.4 Billion - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVRMN0Z1SVBPVm4xYlJzejRoWHVWUjU2R3UtRVpiQTctYUNPd0thNU02aGotLXoyV2dTZjQwWm5RaVZCSXZnLU5QUGI5dld5ZXZWZ2NxNkFuUkRFOGpab21IbzY5M2l4VC11eVp6T0tEYUY5QklpTWhCYldnUGRaQ2NhX3lBdUI5Y1hZbUxmSkVIYnNicWQ5TDlHZHpDdUxSbU5N?oc=5",
-   "summary": "Strategy Buys 500 More Bitcoin as Paper Losses Hit $24.4 Billion Bitcoin News",
-   "published": 1796682600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "4bee4c2ceb23beb0",
-   "score": 0.0,
-   "words": [
-    "buys",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -1325,25 +1185,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "e136e8187f69a062": {
-   "title": "Charles: \"I'm Gonna Make Cardano Quantum-Immune.\" - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5YMDlLeGZpNUg0VUJEb2dYdXFQN2ZHWE8zT0JRdmFvVGZXd2VMaXlleWowZDA0VDhNek8w?oc=5",
-   "summary": "Charles: \"I'm Gonna Make Cardano Quantum-Immune.\" Howl.Link",
-   "published": 1796682193,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796691690,
-   "id": "e136e8187f69a062",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "de89e1e1a366ae91": {
    "title": "December 15th for Midnight - Howl.Link",
@@ -1866,26 +1707,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "01b3b4fe0aa7a6bc": {
-   "title": "Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3gtOFhpY25QTGpMcEdNOXFWdndjMzhtNHpBZ092NVZCZjlhMU1DNVVFbU5neWVKVFhPQ25CS3d4NXJwVzZleW82Rks2WFFRUVM3aEcwUmphekIxOXM5UHNwNzJtQm92OGZMcjFwTi1ldWhXVFdWVXJUY01IajJtdUp5M3NBTkNmRFFyZkVZcDQ5ZGJvNUJUc2t4STRKTy02T0tPUG5MOXhJWmJqWGszSndWWHNhX28?oc=5",
-   "summary": "Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers Bitcoin News",
-   "published": 1796682600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796694650,
-   "id": "01b3b4fe0aa7a6bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "aeb71889c8434abc": {
    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning - TradingView",
@@ -3417,27 +3238,6 @@
    "id": "6955c1526b34c446",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3709e8cd128c6ea3": {
-   "title": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUWFWb3A3cHpkcm1Ba1BhdHZKU3NNZWpXckFhZGUxMEk3Umo2VkpqNmpFSUt3THBWVnhYcGMwR2hkbF8wVFh3ZFJtaHU5Q0lwQWg0VGNTai1ZbHJYSDlGTW16TmZsTzZmdm4yb1JHcWRDLTNnSVE?oc=5",
-   "summary": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support BeInCrypto",
-   "published": 1796682562,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796706662,
-   "id": "3709e8cd128c6ea3",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
    "coins": [
     "BTC"
    ],
@@ -8689,23 +8489,6 @@
    "kind": "regulace",
    "first_seen": 1796725868,
    "id": "871d5919832fdfd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4d9b69d680a2f7c3": {
-   "title": "Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen? - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTmVBNUxOMTE1RU1aX25nSFR5ZGtZUlAtYlFFM3hPdXNjMU5lTlJBVmVSUTlFVHdJdDY2SlRiaUFyLXZndURNUHQxOWljNW9pS1p3dXhrMkROQzRCSkdvR1RZczk5ZnZrOVJsWkNGeEJoQXV5b2xtb1hpQVJVM3M5N0E4OWdBdGlqU1E?oc=5",
-   "summary": "Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen? Cryptonews",
-   "published": 1796682111,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796725868,
-   "id": "4d9b69d680a2f7c3",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -36749,7 +36532,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -43128,7 +42911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "bc1b67da72770ab8": {
    "title": "Futures traders’ picks: Dogecoin coin-margined long share falls 2.06 points, Solana rises - www.tokenpost.com",
@@ -43891,7 +43674,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 8
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -47455,7 +47238,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a526ea38ec6b3327": {
    "title": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline - Investing.com",
@@ -48416,7 +48199,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0cc4c6f1e1e3e8ae": {
    "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call - Yahoo Finance",
@@ -48846,7 +48629,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b8dec1c17ddbfd7c": {
    "title": "The Ethereum Foundation declares post-quantum \"war mode\" - Observatorio Blockchain",
@@ -49559,7 +49342,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ee357949e5ff9c92": {
    "title": "Stock Market Today: Major Index Futures Tick Lower as Investors Await Fed’s Decision on Interest Rates; Nvidia Shares Rebound - Yahoo Finance",
@@ -54514,7 +54297,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -56086,7 +55869,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "565dbccfa72974cd": {
    "title": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia - Coin Edition",
@@ -57972,7 +57755,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c8f43949e3ad4e42": {
    "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
@@ -58028,7 +57811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3cada782d3355e4b": {
    "title": "How Long Did Dogecoin Take to Recover From Its Previous Bear Markets? - 24/7 Wall St.",
@@ -60980,7 +60763,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a4d435ff40a94e22": {
    "title": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions - The Defiant",
@@ -61106,6 +60889,247 @@
    "crypto": false,
    "big": true,
    "cluster_size": 7
+  },
+  "2bb11a0eabdd35c1": {
+   "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+   "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
+   "published": 1796855017,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796855469,
+   "id": "2bb11a0eabdd35c1",
+   "score": -0.65,
+   "words": [
+    "hawkish",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6053aa44f8c772eb": {
+   "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+   "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+   "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
+   "published": 1796855220,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "6053aa44f8c772eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "865956e8caf0c092": {
+   "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+   "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+   "summary": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
+   "published": 1796855220,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "865956e8caf0c092",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c459cf245c2867d4": {
+   "title": "Ethereum Foundation přechází do „válečného režimu“ a podporuje kvantový upgrade v 1. čtvrtletí 2027 - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2lFVVBIaE5xMlVONldVdk5NNTFsMEtJYWQxNHNFc2s5VFJUejdseHk5YUtDbUV1NWRmLXRJY08wSFFGTUdCSS0xaTFrZXVPNVcyaEhrNmU2Y25mMVVoalhwNlZxX2xxMXFXbUsybmZEZ3pPemxLczBJa0hFZWUweTlnS1gxSHBYaTM2bVZvWmI2RWZhN2FhbjRHSGZRX2VLNjZnSW94cw?oc=5",
+   "summary": "Ethereum Foundation přechází do „válečného režimu“ a podporuje kvantový upgrade v 1. čtvrtletí 2027 CoinMarketCap",
+   "published": 1796836984,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796855469,
+   "id": "c459cf245c2867d4",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53f869277bcf24b0": {
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0RIeU54VS1Zdm5IWGdaUUcyaHc5Tlhud01vMzJRbGFBeHZzbzhWTkhaZ2ZzbENSZktydGk5QzczYmw5V2ZXWTc1NlJtSnhiQ0h5b0Z1WVBwV3U0Z0ZPNmhEamU4dHVfQ0RzNkk3ZjBsWkM4ZTJ0amNheDlzSlBJOEx2T0VuSm9ZaTB4U3NTUUF3TFdK?oc=5",
+   "summary": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade Yahoo Tech",
+   "published": 1796849164,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796855469,
+   "id": "53f869277bcf24b0",
+   "score": -0.291,
+   "words": [
+    "upgrade",
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5f3f5481c2309cdf": {
+   "title": "Analyst Haipo Yang Projects Bitcoin Could Fall to $20,000-$30,000 Before Late 2027 Cycle Bottom - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFVqcXFhNVZYaF9EcmhRYUpMTXo0UFhUNm90OUFVcDNvR05ydzhwbUktOXUtTHg5SEtSMDQxLTVsT2pIT0JzNllyMDVRZUpxVjdHc3VvT2tqRmp6ZDBnOVhxU3YycGI1Vkp4dHR1YWVmTGdMR01nTkVGWEpVeHVwbmwzZGhldlk?oc=5",
+   "summary": "Analyst Haipo Yang Projects Bitcoin Could Fall to $20,000-$30,000 Before Late 2027 Cycle Bottom Wisevoter",
+   "published": 1796790240,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796855469,
+   "id": "5f3f5481c2309cdf",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d057dfd2ddb8434b": {
+   "title": "Nvidia just filed its delayed quarterly financial report - Axios",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56cC1aVjhzRnZJd3hFczVzLTJkVmt4dEN5TDEtQ3Fuam4zNHVJc1dGSTQzY2xvYW9EM01TdllPdEY3b1BKSm40UVRseE4wR3QwX0pXdzIzak9Lc1Rjb3A5NVVObzA2ejA5UGE1XzNyX0UxOWJYMnc?oc=5",
+   "summary": "Nvidia just filed its delayed quarterly financial report Axios",
+   "published": 1796854725,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "d057dfd2ddb8434b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cc7b066733332a45": {
+   "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0d3OHY5SGZlTExCNXNpZWxmbXlqcGkwR3BHWmhCMzZRc0dBTUVDZC1pX3NiaUhZSzFYMDBiSXdFRFdGdmNDMDFXUUMxSUZzd1FjQzN4V1hKSEhuMWVON0lqcGVnbHZLLXk4aDdVSFh0cUVKaTBOd0hQZmdJblhaZy1kNmxrMzl3MkktZkNvZkl6U19FT0JfT0RyY2Y2eFF1cGNfamhfZVA4Zi10SC1SOQ?oc=5",
+   "summary": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes NBC News",
+   "published": 1796854403,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "cc7b066733332a45",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "581ef4e4fcd5a2fa": {
+   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1RFQXBMcUFlNFJONE5jbTcyMFdRTGItVXVQX0VCRHRBSW8tUzlpLXJtdGVabFhZYW9GMGFpcGwwa1dqZW1zNWp4cFp5OTVLNDFqTXJiQzVtNlZwYWxiT0s1WVIxTDFFSUNNQkFHQkwwZUU1YWpRV3hmOUl5Q0FyZWIyMDNPdVRGNTJYY3hfUzZ5bWJnNHhMeUd0Tng5T1ZkbGRqQ0ZNbzAwc2JCVWpDdlRIOUdLdm1FZnFyU0VCVVFiQV9CdWxaeXpwRlZTQQ?oc=5",
+   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Motley Fool",
+   "published": 1796854981,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "581ef4e4fcd5a2fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e57d18f1f41dc962": {
+   "title": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone - Investopedia",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGNNR2kza2FlTHREaUNHdGQ2cFdQaktEaTJfVDd4dDlrVUVhUVFIeDhkOEdYb3RrT1ZLN21MOUQxRm9YVFlEaFh0b2MzYUY2aDZzaWhWRzMwYUdDeU1kRWxaSldrdUZudUdVY0RnSWFkdnY5OWpDTWI2Q2lKN3B6ajNkSjhTcENRcEdQbG1PMXlHVzJNS3lOampIOWJJd2E5S0VzT0llZzNsc2QzM0RyMDVELS1aQ3lqemlOeWhMYzFBdw?oc=5",
+   "summary": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone Investopedia",
+   "published": 1796854142,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "e57d18f1f41dc962",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "823deee4a9468786": {
+   "title": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028 - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
+   "summary": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028 Bloomberg",
+   "published": 1796853167,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "823deee4a9468786",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff466a12e9665a8f": {
+   "title": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVFdpY05jYmFlX2dXaU1CajNzcDYxR0dZOHUtT205NnY2dDMzNnVIS0RzaG9jMXZ6WVNVZlJNZG1ycTJBWGxPRlBjbDF0ak1STWQ1ckJycjJ4XzlUbUNfSjNwTm0zbUpMcmg0M1F0R3JPeG4xamdHR1VOZUd2SjZfNE9YdkxHRTFneUxTWUJfOG0weUdhVC1qN09nbVIyZV9zLXJsdWxaUkk3NVBKc0lTVHJWdGszaU95UXBYYWZvMzBUR1JGWndDS0NNNE9qNDh3N3RZelpMVlZhT2ZZLWVNTFVXUkJmUFBIWjVCNG9LTmdQeXJJejBfejBGa0FlRHVWM1RKSENwVy1nYXdMdWc?oc=5",
+   "summary": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts The Globe and Mail",
+   "published": 1796828939,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "ff466a12e9665a8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "8ffdd91e5023edbf": {
+   "title": "Nvidia Files Latest 10-Q Quarterly Report; Shares Rise After Hours - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlJxMndhRmhKQUpBTWR6el9ZZGRiNkduZllCSUNpZk5LdGlUQmozSWJucGk1VnJGNnJOaFlkQmdJVHhvRVlkelhnTVEyMkV1M1UyYmFvaXNnNmFOMXluRjcwUjdReVNWUXdrOTdGVmRCbFFMS3FaWjMxdXpxU2NuSDlFcnV5NkxaaHVjU3IzRUxQSV94NFpnbXlYNFhXckl2NDhZUm5pcF9UTzViYlo5STNXRmhxbUwtbmc?oc=5",
+   "summary": "Nvidia Files Latest 10-Q Quarterly Report; Shares Rise After Hours marketscreener.com",
+   "published": 1796853482,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796855469,
+   "id": "8ffdd91e5023edbf",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
