@@ -1,43 +1,5 @@
 {
  "articles": {
-  "4d4ca8c4cfa6ea66": {
-   "title": "Espresso Runs Quantum-Safe Bitcoin Spend - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa1dOQ1k1N2hCc041SG53RjlMb3NRU181Z0xkRHNnbXAxSGR2RmhvVGVGaXJvNDNPZGQ0bTdXOTFQakUyeDh1cHkwZ0J0UWdWeG1ybEQ1elRWWW9vaHRRNzBTTnBEaWFMbUNVWjJHTTlWbmZGLVdYYTRJUXV6OEROTlBxSVhqU0Y1OGw0OXZYY0otQQ?oc=5",
-   "summary": "Espresso Runs Quantum-Safe Bitcoin Spend Briefs Finance",
-   "published": 1796618700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "4d4ca8c4cfa6ea66",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab08bb516b83e383": {
-   "title": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETEpVRFZiWHFlZ3M5TXdrT2Q1d2FCN3hXYWYyQ0xXRFhYUk1sendWTkV2WlRCcFJ1R1NYbzZmVnl0LTJnWmN3LVpfa0UxQ3lvb2NUdG44ZlBqQQ?oc=5",
-   "summary": "Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe Cryptonews.net",
-   "published": 1796618653,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "ab08bb516b83e383",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8170cd4086ca9b50": {
    "title": "Bitcoin Is Testing Even Its Most Ardent Backers - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjNsaHdSZm9jRzBrUHh6M0tDYW1HazFEajAtOGlYSHVENDkzcTkxZl92RDQ0NFo1UEFudllReUs3eU13QTJjMmR5N3FUbVNYNDYxWkFrd1o2QUZXa2dVcHpQdUo2WHRsd19sQnJVdDVzV1BISHN2LVhPM0loYXBCNnRVODRqdFdaeHNGT0VjN2djcGdQb21abXVjM0txNGd2UlZhMkUyWQ?oc=5",
@@ -116,25 +78,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "800c73666bd1c310": {
-   "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMeDJhRXZZckJwSnVleFF4cldVdzc0TkVSWUloRmxnQmdvWVJVQmI2RmNzNERCUUlTR0g1UUwxOVE1TWFGd0txYlJlaE1TQWJOX3FGNXV3?oc=5",
-   "summary": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal Cryptonews.net",
-   "published": 1796618653,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796620259,
-   "id": "800c73666bd1c310",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f23eda1d88041272": {
    "title": "Fidelity files for NEAR staking fund - grafa.com",
@@ -1176,30 +1119,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "77791789f9c60acf": {
-   "title": "3 Top Price Predictions: Bitcoin, Ethereum, Ripple – Relief rally lifts BTC, ETH and XRP following severe sell-off - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVTI2bF9Bb01XSzJGdHNEeXhLNFlpWFVtc1N2NFR2XzhvVWQ0MlBsMHpDTWFOS0syanZnSy12b2kzY1VlTzc3Y0ViSDMzcEg0RVBrZnlqZUIwZVQ0TGpScndyd19OTk1jTWJ6eWZzNHRTTXBLYjJUWDNWWWhTWkZza3NFYXlDSTBiUmt3bHpTNDFocUhLT1FBYlBWRXhpSnMtT2xnb2dfTzlEMEFCbkU1UGFXd21KYm52VHdEUS1ZRVZsbHFIb0g1MnJkemJvUHJhOW1TaE1NQ3dvdUc1cldRTk1TN0kyTWkzb3YwdkJwRWNJdHh1N3lsWUZZbnJNdzg?oc=5",
-   "summary": "3 Top Price Predictions: Bitcoin, Ethereum, Ripple – Relief rally lifts BTC, ETH and XRP following severe sell-off www.tmgm.com",
-   "published": 1796618870,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "77791789f9c60acf",
-   "score": -0.075,
-   "words": [
-    "rally",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a5de781aab9fdc84": {
    "title": "ETH price range on Dec 7, 2026 at 1am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd3NkMDF4RGtfT09JaUZLSDVfVTZfVlJ3bm92NzVUaFVnWDlEbEw5UEI0RjNFalZBVmM3NHFQTFBrS0lGSTRtdk9TaWVRdnF1VXNORUdIcFd2ekRfYmNoNHFHUDRac3hWVVM2Ry0xWDE0czZhTGhMN2xCUWtGbnIxT19LMWJobjI3UnBLMlNMVTZGWTdTSHlINkE4em1aVEE4TDJqb3lSXzFpejBkbW1xUnR3Nmc?oc=5",
@@ -1731,30 +1650,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "c24a9ea316015802": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYmhwZXNEc3J5QnRQYXBkNE9OeUhRZmJZSURPOHhiNHR4Qm04N2NsTWZmaFlHSmhUY3hLQXRtSDItVzZQNTdhWFFwYlUwWS1lRFBmMDZoOEN2X2UxTVQxNzJ5QkdtWW9zZlRnc1M1S3JuWllOZWZrVHJuanRUWVRyRVJOMA?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off Mitrade",
-   "published": 1796618703,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796626264,
-   "id": "c24a9ea316015802",
-   "score": -0.075,
-   "words": [
-    "rally",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "61d057f6b4668ea7": {
    "title": "SOL Moves +5.06% Against Its Weekly Direction in the Latest Snapshot - CoinMarketCap",
@@ -19845,23 +19740,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fe4060489346b80e": {
-   "title": "Planet Labs Tokenized Stock (Ondo) Price (PLon/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IRW1SQWNYMEJRbC1WWk5jWUhCbm5ETTlqcXMxNGxlZVRNX0llSFFNNVJRejNfcE04RmFhMXRfQzVpVjVQUlkzN3NUNWV4Z21QOWlxcUx6WU5JdFN6ZUVMellUYl9HX1Y3ZXBtbTFIV3dXdW8?oc=5",
-   "summary": "Planet Labs Tokenized Stock (Ondo) Price (PLon/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796618760,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796665257,
-   "id": "fe4060489346b80e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e9d4a217f3333869": {
    "title": "Cardano Climbs 17% Off Crash Low to $0.13 as Futures Buyers Lean Long - BigGo Finance",
@@ -61353,7 +61231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "42da4acf6236b460": {
    "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
@@ -61370,7 +61248,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e604bf818c33b982": {
    "title": "Public Firms Split Over Bitcoin Sales - Briefs Finance",
@@ -61639,7 +61517,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fe25b920684da887": {
    "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments - Cryptonews.net",
@@ -61896,7 +61774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6bac0853231055cf": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk steeper losses as sellers stay in control - www.tmgm.com",
@@ -62349,7 +62227,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "523170e992071fee": {
    "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet - CoinDesk",
@@ -62412,7 +62290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "70a59a33eb9bf321": {
    "title": "Crypto exchange Binance freezes assets after $6.3 billion security breach - DD News",
@@ -62643,6 +62521,158 @@
    "words": [
     "up"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c2708393839de45": {
+   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByTFpJNjNuRjJWRDQ1SS1VRDZDdXJkREpHbEVJRnlmMlpWUWdSWTVRQ1I0N29oRWZpRUwxQ3F0ZTBfNHNueE40U242OWFGZ1h3cWE4eG1PR3c5QXRsSnZ1MWU3SUdkUzJiYklZ?oc=5",
+   "summary": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout BeInCrypto",
+   "published": 1796783400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796791860,
+   "id": "4c2708393839de45",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "71ced03e1cba8694": {
+   "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZENERHNWY1dwenpaZFlTV3dieDhjMDFtbWtORmlEcEdEZ0RydTR6NUxuUi1uX2diR2NtM1ZPUUhIcVpzN3RqbFZsQklTOENfcGNKYlVZQ245ZklycUVYU285UzRDQjVQSnpCQ0NDTHJvOXdEQ3E4U1FEYXpmNjN1VkhyWlcya1NEcTVfeFpzdUpqUHBuUTFwUk4yZ1ZKLWFW0gGmAUFVX3lxTE1aanZtZWozTlJfSTdCZUVMU285bThMTE9oTWdMSEp5djJQSnJPZDc2TWVyQWNDR3FySWZNMElFVU42QXhNdlBoZEl2aVBUVWRsRENOVlRQa014LVkwZmZybl9SQWdvSkZXMDJjUGJTZnB2QlRHMFoxSlZTaWkyY29aSm1yaXUyZTJFOUhnYWFadDRhQkE0TTlqRjJCSmdBeVQ5QjdIWkE?oc=5",
+   "summary": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More Coinpedia",
+   "published": 1796787742,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796791860,
+   "id": "71ced03e1cba8694",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76b544ba35936aa7": {
+   "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUS1FM3EzMXg2SnZyLU16RmRTWEhVMktwQWxWenhXT0pzYk92dlUtazZXaWhFUzNaTVcyTndVNG1vXzF2YWUwazVuTUtOV3BVa2thdTQwTGFQMWM3REhCTXdtNVRwTmMzVG4yZ0Ezd2xBQ3BXdXQyRllTOW5SLUFMMkRUNEhvaTZfWEM0UGVkc0FkQy03bkRJaWo0eU9JeTJhMUZHLS03cDlXWGpqblpqN3B5Y3hUVDJvWGU5aTJfWFRkenl5dEpWSjBnUkpBb0FZbU5B?oc=5",
+   "summary": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims TradingView",
+   "published": 1796786400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796791860,
+   "id": "76b544ba35936aa7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4b13e61a397fc87c": {
+   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd3dFNkNULWh1SkJFZmFoME9DdzZaVGRseVdLOVFPZXlEdHBONlBISVA3Y3VRblRrRmpxSkp2Z0RPbHhDbE9oSm9XM1gzR2k2ZndlMlRtTFRqZHkzR292emFaUjZCVlVaUUx0MWxoWlpXZklFSDNFR1lUZmFZbmt2RHU5WFU5aVJLbHRPdHR6SW9CcVFDeVVtR3ptSUlPV0I0eEZKXy1CbXJBODRyMVctMVpZVTJHcHhuZS1hOGo1Zm1zdzlHeVlpV2FCcFFlODVhUUFuSTdQRjlidjVYTXlV?oc=5",
+   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. The Globe and Mail",
+   "published": 1796791324,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796791860,
+   "id": "4b13e61a397fc87c",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ddfd495acba4365e": {
+   "title": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09) - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWl9uVVJQMUlmejF2c1NrMGpXWmU4Q2xRYkRkUjJOQ0VWQy1rLWtqYzNsU3hmUlpLR1VJQkw2NVFfaElBcmJZeW10R01PR3RsVmFfTi01LVcyZVJaVkw5VHZrcE1WYkpra3A2amllUTRPRzZRcXNvNW10c2pJSmJ6YjlEWWRHWTA?oc=5",
+   "summary": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09) Binance",
+   "published": 1796789741,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796791860,
+   "id": "ddfd495acba4365e",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbfb1a572f0cc9d0": {
+   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IZUNVNFN1a2RiMmQzVENKWkF5dFF0SFlSMHZiUjJ6THlYSGRTVDFMNW9FRHdkaDRTWHJRSzNoVl9FcktxN2dZVzYwYnVGVC02a0VEU3FR?oc=5",
+   "summary": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers Cryptonews.net",
+   "published": 1796791783,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796791860,
+   "id": "dbfb1a572f0cc9d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "987a7ecf1a292ab9": {
+   "title": "Indian shares inch higher ahead of Fed rate decision - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXFGRWZXVF9XX1hnbU5tSnh0bE10SG11Tko5VWZ1WE55RGhGbzdRUFBxOVZQc1VrZ1hGV1J0RWpuTTg5c3FLcHQyRjhWRmlWbU9GYm1NUkdpYnZ6VDhIMWlrMUN1Zi1pV0RVZzFQcnlNaDc0cnI1cklMNkR3RWZyRFZVaTRnYnA5dXpiVjlxRW9NV2RycUdtT0kwVldrY1hHZ1pBTUJiNjQ?oc=5",
+   "summary": "Indian shares inch higher ahead of Fed rate decision marketscreener.com",
+   "published": 1796788634,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796791860,
+   "id": "987a7ecf1a292ab9",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f27e8447533409c": {
+   "title": "British Pound steadies above 1.3000, Fed rate decision in focus - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFFqYko2WVBQZDEyU3hoX1lGRGMxRTlQaEhfZDV4emFxTlFJRWJVRFl3YjJKLVZFYVVVWmR2bXFvcUU0dHRZZ1lBTjc4WFZ2eFVPRl9MeTNnbFFYNTFBX0tMckt5Zlk5NVJQcEFtc1NLTDUxWXJVX0l6ekQtNmFEOHFkNlJRZmRUOTNSQUdXZTE5WVNPcEJXVWl0T05xbHVlVXdISjBXbw?oc=5",
+   "summary": "British Pound steadies above 1.3000, Fed rate decision in focus FXStreet",
+   "published": 1796790917,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796791860,
+   "id": "6f27e8447533409c",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
