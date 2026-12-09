@@ -1,58 +1,5 @@
 {
  "articles": {
-  "1be1c1ef6fbe1fcc": {
-   "title": "Memecoins surged on Sunday after a sell-off, bu... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHZqc0JmVkRSNUFiY0FaRzViU3FIZXdtSlFCMzNyTXZWVktOM2ZHbmw4c2tldnNnakstZXFocGNIRExmWVgwYTFlYWNpTmxxNnpvSlhkbzIwSjhZN1lucjQzR0Q0QktfTGpuRXBTejBGclVYNWlnVThxZWh4MUg0cVhyUjlPQTlRZlpVSHln?oc=5",
-   "summary": "Memecoins surged on Sunday after a sell-off, bu... Pluang",
-   "published": 1796607317,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796607655,
-   "id": "1be1c1ef6fbe1fcc",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b4debf5b67e7a5fb": {
-   "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlFUamh0RWFkcjU2RU8xSTlsaXF6Nl9MSF9UQmhNLTFIVkM4Z21oUnoyRGh3a3VXc0RlYkZ4NDlITC1EVUpWeW1GR1NyRU9YWDBVbFpLZE0wblNfUUZxYWtIdTFvM1FEQk0zS2ZZRndsZVRuSV9hdU9kRWJvYnlfYnE1Z2RVY2FuaG5XYmZXVWRZakNzbi1ETDMxbWVPQk9Z?oc=5",
-   "summary": "Rupee, bonds to take cues from Fed rate call, portfolio flows Reuters",
-   "published": 1796607463,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796607655,
-   "id": "b4debf5b67e7a5fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8804eb051683b055": {
-   "title": "WEEKAHEAD-Rupee, bonds to take cues from Fed rate call, portfolio flows - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnhCQjh3UnRDdjdRcXJ2YWNIUEtCeWQxQXFla2JnSEd6RElqTTZLSmowT1pCRmJ5NmJUckJYRkFBSEVmUmdtRnE1ZElfcG5aMWZ6eWdwam5haWVwVFVQYVhrMjJLQWxkNkJEdjY0WGlDSDlGRDdLMlladDk3c1RzUW4xUkR0NXVHT2tjd08yd1dzMlh5LW1pUFJtblc4WWZCOWFjS21LaV9PV2VzXzEwUGdjTHRCTXk1dlE0OURmMA?oc=5",
-   "summary": "WEEKAHEAD-Rupee, bonds to take cues from Fed rate call, portfolio flows marketscreener.com",
-   "published": 1796607148,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796607655,
-   "id": "8804eb051683b055",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "17612cb8946a88bb": {
    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
@@ -282,25 +229,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d740800fb698d85e": {
-   "title": "Trump Calls on Federal Reserve to Cut Rates Sharply; Hang Seng Tech Index's 20 New Constituents Take Effect Today - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JaWJBejRBc3Nhb2hYNG9pWlJmVlVHYWJGbU4wanNvc1JFeXZqRU50MU5uOGxvUkV6dHVEb1dxdGx6blo4dGhpMGttcXNKUnQzUmIyQU8xUnM1eDc5Wm83cC1aTl9EMGRnVWt2TDZteGZ4cXQ1R3c?oc=5",
-   "summary": "Trump Calls on Federal Reserve to Cut Rates Sharply; Hang Seng Tech Index's 20 New Constituents Take Effect Today BigGo Finance",
-   "published": 1796607300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796609466,
-   "id": "d740800fb698d85e",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b5227264762d10d8": {
    "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
    "link": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
@@ -414,28 +342,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "7c476ed0d69cea13": {
-   "title": "On the Chain: Bitcoin rebounds above US$46,000 as AI encryption fears ease after brutal sell-off - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm9aaGJFeXgxamhMaTF6c2JJdUVzaGYyNWNZMi1TN0hRMW5EVUNkNzdxenR6ODlocnYzTk45NE1aTEkwOXRvY3ctTVF6LURaOXRYMGZrTmthbjBVZDI1Tnk3N1JCa1ZaM0h2c0JWU2xZQ1RYZUQ3MEgzX0lqZEtUbWlPcS1BVFE?oc=5",
-   "summary": "On the Chain: Bitcoin rebounds above US$46,000 as AI encryption fears ease after brutal sell-off Yahoo Finance Australia",
-   "published": 1796607240,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796610663,
-   "id": "7c476ed0d69cea13",
-   "score": -0.358,
-   "words": [
-    "rebounds",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "ef47272c63c37f82": {
@@ -1826,25 +1732,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "86dc66972649a70b": {
-   "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUJhWGxLWW9xSkNCZmY2WDlaMktYQ0ZnUER4dXplb3ROeE1lcHBtV1NMSEk2cXBxem5iX2s5aU83OWdIdVRIcWcySTRvM0pTNXpidXMtWWMwVkRNNFhjcW5sc2xnRVIzX2F6Y3djc2d5NzVpWG5uS1ljMXFIemVrb2NsTlFqZTNTZFNRQVhpUmc1Z0N4T2pR?oc=5",
-   "summary": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week Yahoo Finance",
-   "published": 1796607180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796617260,
-   "id": "86dc66972649a70b",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "f02d09a35156f4ca": {
    "title": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week - www.tmgm.com",
@@ -40520,7 +40407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42882,7 +42769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8ca138bcd7d17088": {
    "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43501,7 +43388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1adc17c722509653": {
    "title": "Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - The Motley Fool",
@@ -46348,7 +46235,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9ca6537e81dbdf8d": {
    "title": "Solana accounts for 80% of November’s crypto payment volume - Crypto Briefing",
@@ -46758,7 +46645,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f9ff91f5d46e94ef": {
    "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
@@ -51856,7 +51743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e2de13d4ca43a4d9": {
    "title": "US Finalizes Rule Expanding 401(k) Access to Alternative Investments, Including Crypto Funds - bloomingbit",
@@ -53850,7 +53737,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56310,7 +56197,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f844d28b786e7ba5": {
    "title": "Bitcoin's AI Problems Means 'Median Altcoin Is Going to 0,' Bitwise Exec Says - Benzinga",
@@ -57254,7 +57141,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -59768,7 +59655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -59968,7 +59855,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "24dd055461df6059": {
    "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
@@ -62325,7 +62212,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c3be1e2a73611353": {
    "title": "AI Models Map XRP ADA and XLM Price Scenarios - SuaraGarut.ID",
@@ -62678,7 +62565,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -62855,6 +62742,106 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "9828de93e91c9269": {
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+   "published": 1796779651,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796780461,
+   "id": "9828de93e91c9269",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4fafc5df9b54bee": {
+   "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcUc0UzFpV0xnLWRVazFYNXB1aFZXMDhyN1RlOW9pcVJ0M1E0LVVSNURpSXE4WWhQNWNzaFNLUTVfYmlxNXRBcnhyT0pySHRjV0ZHakZFSDJWMEFJZHJ2Vl8tZUt3VXh3RjNDRldhdkh4Wm5zWXhSN1J2RnZUYTM2bnNNSGJQUHBnaXFUcnJMR3N1VlJ3NUV3MnhTZXlIRkt2RzlnZ3dwbXBtcjZQSkhwY0xGem4tcnctT09zU0Zuc3FYYVl0ZS1lWTNobnNzODljWEIw?oc=5",
+   "summary": "Ethereum Foundation targets early 2027 for quantum security upgrade TradingView",
+   "published": 1796779920,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796780461,
+   "id": "e4fafc5df9b54bee",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "af440a2439e03b0d": {
+   "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTlJ2R1E1emdoTjZkNFdHcXNqbTJvZFVua1pWVnNHQW1Wd0VrYlpFdGlza0pZVlJLWEFLamdiVjQtOWotd1JiTFg1MDJEOWFxTGl0dUJlTi1HZFVwZ2k1Vkw0dUJuY1lLaU9Id2Ric3RxVFVhOXVXT3M0VXlsb0pnUmFJdlAtTUt0WklISVVQaWpMa1ZMWkFYdkJKZ2ptaEhiak95VklaVDBjY0VYVFNoNFZMTElOYmkwQks4?oc=5",
+   "summary": "Ethereum Foundation targets early 2027 for quantum security upgrade StreetInsider",
+   "published": 1796780204,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796780461,
+   "id": "af440a2439e03b0d",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "733031c437f528c3": {
+   "title": "Tornado Cash Loses $44M After Ethereum Warning over BN254 Curve - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSTNfNXFobGNneldGY0hwTjNoa1c2cm5DbVJCYlJtSmlvMEhobGNZcDlRVUNFMDhBakNoN3BJSmh4ZWxsYlM1T25XSVlIRWFhZU9Zb3JIS1dqQ2ktM3dJVG5nOHJMNkJZMUJ2R09oc2ZZWEt0UThMSkJtMXpxLUFfYkhsaHFkZExKOXcwM3dLaXVBdw?oc=5",
+   "summary": "Tornado Cash Loses $44M After Ethereum Warning over BN254 Curve Briefs Finance",
+   "published": 1796780100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796780461,
+   "id": "733031c437f528c3",
+   "score": -0.782,
+   "words": [
+    "loses",
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff22af4fae0c6f41": {
+   "title": "Solana had the highest annualized funding rate among five major crypto perpetual-futures markets at 9.5% on Dec. 8. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVNJY216UGlvLTlHdUFtbk1RdWFMYkNNejhOc3hBbHZfY2JScDFTSEFsSkwtaUtnUFBxUF9XelItYTUwS3NkaElESnlzLWpPa21wdjJlVllBV1V0YlVtXzJ5SHdjeUtnZGlEQ25wZFhfZ0x5cVFuQ2VxS08wNlBpSU9wMmlJdF9MMndIQkZoc0lQVHM?oc=5",
+   "summary": "Solana had the highest annualized funding rate among five major crypto perpetual-futures markets at 9.5% on Dec. 8. Pluang",
+   "published": 1796773541,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796780461,
+   "id": "ff22af4fae0c6f41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
