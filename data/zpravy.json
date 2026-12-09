@@ -1,43 +1,5 @@
 {
  "articles": {
-  "bbfed00635639ddd": {
-   "title": "Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSjNNTkhOUDQxZlFnSzQtaUxrdFpwdEhhdktuYUdPN281eWozemM0S0JGM0lfMF8tQkpEa0o5U3RYZ3h0ZFJzYThtbEFHOFlhdHFsWXRCam1JZTNadW9CZE94YlcwTE95MVFodGpCOG9OTS14Ykx5alNEaVBKWDBjVkIxOGE1YnlsWC11S3dJU2lpOFpfcHBkdlgwdzUyQjBva3RJc2lVOTBUckxZcTVBV0dpRG9yLWVYN2NjeWU3S2tJUmVLa3VwU0ZCODVzRk5lTFVGRlAtOC0?oc=5",
-   "summary": "Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies www.tmgm.com",
-   "published": 1796623575,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796623853,
-   "id": "bbfed00635639ddd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "0fe9468425f91f91": {
-   "title": "Cardano price: Intersect details CAP-12 v7 and 2027 review process - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjYyT09PWUlZZ0g3ay1KdlU1SkhNVUs3SS1UZUdiR3Z0SEZTcTBhcWNZcDU0SnliUzYyQ042MDZsWVgtLWJFRXBIbUQteDdzVy1ia2Vwa2NVZm1jZU4tWXMtZVVzV3k4YnJhbUlyZW9JRXdmZkZCN0J4a2hsZ25vZV9hWU5GTnMxVXdZZU83bWJjNldtVHFCbkFiZmFwTkxJSVE0NTFTX1l0UDZDcXhiSnlBZWZ1SEEzb0tNRms3eWdHN29CX3c?oc=5",
-   "summary": "Cardano price: Intersect details CAP-12 v7 and 2027 review process AD HOC NEWS",
-   "published": 1796623516,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796623853,
-   "id": "0fe9468425f91f91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4e34a6b4c2034986": {
    "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
    "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
@@ -51,28 +13,6 @@
    "words": [
     "outflow",
     "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fbf09878ab35633a": {
-   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record - The Block",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDhrZlppSUpweUFKREZoUTdRVGNpeTR4MUJ3dVdLOHdGWFh1aFg0ZWpQVWphVU9DZFRUQWM3V3hWcUJlODVESjdSRHQxc1VuOC1ZMEJpWEN6RkttZ3owc1E2cXRNWWNPVkk1YkhaVmY5MS04dzZTdU5abC1Sdk9kbmc2NE1Wc3ZOMHcwWHREeVFaTEhqMHdmMmpZVDRpdS1aSWlJbg?oc=5",
-   "summary": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record The Block",
-   "published": 1796623860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "fbf09878ab35633a",
-   "score": -0.291,
-   "words": [
-    "outflow",
     "record"
    ],
    "coins": [
@@ -104,47 +44,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3cc0867eba6d64e2": {
-   "title": "Dogecoin climbs while upward price movement attracts bullish traders - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNclhWWEFWYTJyc1ZnZEJWV3VCejhvLTNJMloyRUlQbldOeWdlRzBYczRESEF5V3ZJOVB6d2VLYW91NGxyMk1fRmJRUWV3YnV5aDNxejQ4N0MyT3RFMkVTV0Y5cVpKR05iQXZ3d3pFTExsR2djRy1mai1ucE82aTIyMlJ4Vkl0aUwyUi1UbUVlQmFrOVZQdGQ5OWpTLTlORXI5SEdqNkFuTGE?oc=5",
-   "summary": "Dogecoin climbs while upward price movement attracts bullish traders Traders Union",
-   "published": 1796623648,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "3cc0867eba6d64e2",
-   "score": 0.929,
-   "words": [
-    "bullish",
-    "climbs"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fdadb06c4a33a16d": {
-   "title": "Apertum Blockchain Defies Market Pressure as $APTM Surges Over 10% Amid Global Crypto Market Volatility - Finance Magnates",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSkxqRVJ1czJmaVZLOWlyU0Q0V3FvLXdXQkp6UHNQUS1vbXpMRkdiUUR1bmU2MkNqVldJbVE2X2lfSFc1WHFmUHpBU056WnJNNXV6R0dUaGtsRjhjWUJacFhfWTd4ZDQ2bWlJVjRZVlB4QUgtTkQwSGJKMmh0b3lURF8yS2ZuZ25ONkhpZjRKbnJFWWp1WW1uZTljeGgtemhJUUEtLVR3MFZrcGF5aXJVUHE5Ti1NbWZpYWZHdE9xT2V2dzl6dTdQbkNyYjlJeXplOUY1bngtaWd6Uk5aRGRIdS1BdDk5SVFB?oc=5",
-   "summary": "Apertum Blockchain Defies Market Pressure as $APTM Surges Over 10% Amid Global Crypto Market Volatility Finance Magnates",
-   "published": 1796623425,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "fdadb06c4a33a16d",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e493e1596acff4a7": {
    "title": "Lloyds Bank joins FCA crypto register ahead of UK’s 2027 digital asset regulatory overhaul - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9McmhFV1NHd3Q1YTM5UEt0WHprV1c5cW9MZERIOXVaOE0yQVVWMHlKbzVuZ0VfWnFZRWtQclAzb2N6NTcxOGpxMklNcDRUV3hrUHRSbDlFM2tSNElNMExkUUt0dDdBbXN6eXM1YlgxcmloWlgx?oc=5",
@@ -161,25 +60,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "76f6d102db176fa4": {
-   "title": "Bitcoin near three-year low as Standard Chartered halves end-2027 target to US$100,000 - Nation Thailand",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV3dPczlOTUxzRDlPRk9rWWdXN2N4NzZLUzVtTEJPUDlaNHhkdTNGdHFkUXJZZHdCeTMzWC1ZNkQ0Q3NXOXFZY2FkYWlTMkxmOTZpckVPX3plYnlHMWZjZ1EwZmZBOGkyMWQ0dVpFZklsUDA3ZHc?oc=5",
-   "summary": "Bitcoin near three-year low as Standard Chartered halves end-2027 target to US$100,000 Nation Thailand",
-   "published": 1796623440,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796625073,
-   "id": "76f6d102db176fa4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2b9edfafc062420e": {
    "title": "Colombia Drops 19% Deposit VAT Plan for a Tax on GGR - Howl.Link",
@@ -722,27 +602,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "70adebb73d387402": {
-   "title": "Cryptocurrencies Price Prediction: Solana, Cardano & Bitcoin – Asian Wrap 07 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcXB2bFZ6NmNhSnZkaGFpTVVfLVlWWXpPTkpNZnljeVU1aFlWNFlpYUhDbkxHT0hVcW9UVS1zbV9INWxxU0lOLWZacVJydlpxUFVEOWw3RmpvdXJKczExbmhDYmE1RjZTZ3p4VENlX0NnTGxpajVYdlZXWU9kb0tUWERhNmU4WFNjOGt4bTNraWxKSFBOZVhjZ2J2d291NkYwcjd4RzJBXzNwWW9qRndKV1ZhRGxNNjhEeDUwTjV0d1FyZ1dyREcwUk82eG5ubkxiSDJIbFhB?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Solana, Cardano & Bitcoin – Asian Wrap 07 December FXStreet",
-   "published": 1796623503,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796627459,
-   "id": "70adebb73d387402",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "696d5c8366a77833": {
    "title": "Saylor Quantum Transition: Is Bitcoin Safe Today? 3 Stages Ahead - CoinGabbar",
@@ -1584,23 +1443,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "77ca6ff1651baf7b": {
-   "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - KVUE",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcm5HTUNsOEktcGtoUEpwb015cFZFOEF4MFJEUTRwRlQ1eGVBX2JSMzFNZng3ZW9Kb0k2dTFLOERiSXVfTHFab2tPTXZTSngtYWk4NGJwT1JYSlpXNVl1dlRKR282OUJSVjZTcHpac0dpTjdodEZtRFdiRmVlVEhodGUxblNQUWNzQnpLZnQ3LXRsZkpuN0NKN3otY3pZXzg5Zm1Ga0JtYzNadmZTeHd5NDlCSjZ2Z3BOR1QyN1R5dzkyMnE3REpJSUxnTmhiMjNpX0V6bGt4Qkh2V1VUTTVtd1UxLWNFMkZfcVNXZklvRFJEZGhIUHQ1LVc2anhVSkk?oc=5",
-   "summary": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates KVUE",
-   "published": 1796623330,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796629258,
-   "id": "77ca6ff1651baf7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "19469e4c5e132be4": {
    "title": "Japanese Yen weakens ahead of Fed rate decision, intervention risks in focus - www.tmgm.com",
@@ -37019,7 +36861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "8409f560d110f79c": {
    "title": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development - TradingView",
@@ -40109,7 +39951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "f1d7f0f91e45f4a2": {
    "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -44969,7 +44811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "d3b7c82130e6b60f": {
    "title": "A Meme Coin Price (MEME/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45005,7 +44847,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "f64f8a53eee72d5d": {
    "title": "Bitcoin Bottom May Depend on Dogecoin and Shiba Inu Hitting Zero: McGlone - Analytics Insight",
@@ -46761,7 +46603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "e4644adf99238acf": {
    "title": "Ripple, Ondo, Mastercard and JPMorgan Settle Tokenized Treasury Payment Across Borders in Under Five Seconds - BigGo Finance",
@@ -48076,7 +47918,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "1271cf01a2d23c1e": {
    "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
@@ -48555,7 +48397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "f45c12c339a34205": {
    "title": "Net Loss of $420,100: GMX Discloses Abnormal Arbitrage Event on Solana - WEEX",
@@ -50388,7 +50230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "e2066bb4d1a53ecb": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -51253,7 +51095,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "f603cf86113e8cd2": {
    "title": "Did Whales Really Buy 250,000 Bitcoin in Two Days? - 24/7 Wall St.",
@@ -52686,7 +52528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "eb3b769f495f3f92": {
    "title": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000 - Yahoo Finance",
@@ -53564,7 +53406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "31f84ed825903f4f": {
    "title": "Can XRP Become Freezable? Schwartz Weighs In - Cryptonews.net",
@@ -55942,7 +55784,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "3c8ff5ea222395ea": {
    "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
@@ -56772,7 +56614,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "15627fe90380ab1f": {
    "title": "What Would Stellar Be Worth at Dogecoin’s Market Cap? - 24/7 Wall St.",
@@ -58342,7 +58184,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5a40bf67137a458f": {
    "title": "Ethereum plans quantum security upgrade for 2027 — Channel NewsAsia - UA.NEWS",
@@ -58925,7 +58767,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c83844b3c2bb8c1e": {
    "title": "Robinhood launches crypto perpetual futures for its US customers - Cryptonews.net",
@@ -59394,7 +59236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "7bfbdf8ce4ad26ab": {
    "title": "Bitget UEX Daily Report | Federal Reserve to Announce Interest Rate Decision Tonight; Synopsys Shares Rise About 7% After Earnings Report; SEC Plans to Update Crypto Asset Broker Rules (December 9, 2026) - WEEX",
@@ -60077,7 +59919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 2
   },
   "5d8427f3a5a73c1c": {
    "title": "Binance Transfers $6.36 Billion from Hot Wallet - Coinfomania",
@@ -60113,7 +59955,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 16
   },
   "817a0b45719deead": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk steeper losses as sellers stay in control - Mitrade",
@@ -61026,7 +60868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "74575e477a56236c": {
    "title": "XRP price at Dec 9, 2026 at 1am EST Prediction Market - Robinhood",
@@ -61045,7 +60887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 17
+   "cluster_size": 2
   },
   "bc1655d0ea7e0e0b": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - Yahoo Finance",
@@ -61929,7 +61771,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d39e6294c7c58366": {
    "title": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) - Seeking Alpha",
@@ -61947,6 +61789,218 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f3cd621436c6349": {
+   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWluckxlUkdNb3FOWHk4YTVEdklkU0NFaDBwak9IR3NNNjl1T01XVHRGd0ZiU3Z3Q0JkaTdPdjVubG5PZF9tWHU5SlhBajJ2RFlIOGhrdHVIM1kwX0F0MlZ5a2dVRTNNaTJBaXNyYUZMVTRWcGtYcnI3QllJWW5hWGNNOC1TRFlxTTBTS3N1YUs2ak0yQjlaOEVPQWtPU3la?oc=5",
+   "summary": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention Yahoo Finance",
+   "published": 1796793000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "3f3cd621436c6349",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b30be40e425bcb91": {
+   "title": "On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcXZGMmNJbTZuT0VvbjBPVkNrZnJORjlKd0taamtLazY2TGFjSDlNZ0lvcVBjdG51bTlzZ25YcTFZblJIdXNUemJyU3JpdUpMbXlKYUw1bGQ0bFFZb3NhUWZKbjludzhaUENudk5kYVVZWktxdHg3LVhabGdyU0x1aVllQU1TWFNXVTFDVGUxTWgtUnRuOVRWWTFmRTZoTUNnTzZCWXFBc1NMYWNmcVZTeEFFMnZ5ZUtNdEo3cktaaUhPZU1VQi0zN3lkc25zTFRLOWk5ZGFpY0dSaVJtUGJUVE83aE5XcFBRbnh0ZFd6ckd2Tmxz?oc=5",
+   "summary": "On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms Proactive financial news",
+   "published": 1796788260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "b30be40e425bcb91",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "92b8db769cce6596": {
+   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TdkJ1STRFcDJGcnRxUjY5cHVkaTJFVzZtZzJ1aG12dWJ0ZVZGeE8zSkJxOGZzYkxOT2s1aGUtNnpJb2ZtY1B3MVNUeVROOWFKMW5YQzNsd1Q2LUhYSXZid0ZYc19rYlFzdXc?oc=5",
+   "summary": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention BeInCrypto",
+   "published": 1796793000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "92b8db769cce6596",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "520d025009c50c0f": {
+   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU1NURHFhT3hhREkyRkZIM291YnZCb1I4d09yc0psaHdMaHdWWDhpU3F2eF9aYkpvWnJ3YU16ckthR1NyWkJldG43V3l3V09xTFM5eEZNbmg4cHMtb1BjdUNVRmhDbHk1eHR3Ylh6NkZwUWMzUVNHb2pXbG9DS0dJUTc5RzlKak4yUXFVSjBDb09NdEZoeVAtRFRXbDhSbHBwbFhqRmhRRFFUVHZ1eGQ1enplanJZenJEQUtOZEFjYkNuSDNpYnN6bGdWckg?oc=5",
+   "summary": "Ethereum’s post-quantum testnet hums along for 18 hours and counting TradingView",
+   "published": 1796795040,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "520d025009c50c0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7f22f3a90ef2ce15": {
+   "title": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObndKRFNVNWNYd1F0dkZjTlZlODByMnJWbnJab0JqTDZ5SEFxZlNEckktdEJuWkJmMnRlLWpyRmhRaUxOSzM5Y19xX3pGRmNGbmdmcE1UcG93OU5USjd6TE5zTzNlTUZMb3h6Y2xQRE1oSDhMWk52QjdSSUkyaEw4NHFMaWlSWDliQkE?oc=5",
+   "summary": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving Mitrade",
+   "published": 1796790716,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "7f22f3a90ef2ce15",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1876ea8067496413": {
+   "title": "ETH price range on Dec 8, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1loZFRlaTV5Q3NLUXpzQjFVQkE4amRDTUF4NnQ5SkphV0UzSEdQckJpMDlDbFRZenc3THpvdnlvNVR1R1Z1UnQxcG9oVVBEaUZDMktyOGg1QkFzTHNMeTV3YWlKZHhFSVVaWVpvdDVWb0c2MHlnZ1lCdmllbkJpVHB0cGR4T2FoOGVYUHQ2RGM5YTlRbXZXdUFqcndIdElyTHJqUmEtZ3Bfc0hCUXdfS0kxcWdEZw?oc=5",
+   "summary": "ETH price range on Dec 8, 2026 at 10pm EST Crypto Prediction Market Robinhood",
+   "published": 1796781820,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "1876ea8067496413",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 16
+  },
+  "a4ee19d7224dc0b5": {
+   "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWF1bVJsQzF5WF9aSy02ajRoalh1Yk1mZnE2c04zSjhVUTZaMVBFZlk0emhnTy1FSEFZcDJvZU5rWnM2cWlwbjRuY19KVDJ1bEdhMVRuRWprWlNkMUlpZ1VUd0w3dklnWm9PQjZRMEV3T09lQ3dGVWVhR0M2WEhtQ3hVOHZ5UHZiSEdCQlJ3dDlTSFFweERQd0hPOHhRU2tCUm5lWGx3MHAtQWg0RXlEZmNSeTd0X3ZKcC03M1BLVTNFRm8?oc=5",
+   "summary": "Solana Price Forecast: SOL struggles as ETF outflows return www.tmgm.com",
+   "published": 1796796512,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "a4ee19d7224dc0b5",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "168464c4b08cc952": {
+   "title": "How to Use the CMC Portfolio - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTRhODVISzFjYUYzeFNTMXl4MUU2Y2wtZmJ1MmY3cTA5Q3QxSXU2WmM2VDJYd1JKcktSTWVMV1g2am50anJySWFLcHFsa0EwSkNzcEhTazQ0MndFaGM2OW1QU1hWUk93amNvU1JPeTdadnJtZlZJNlF2WWhsTG1xVFMwVHJOeVk?oc=5",
+   "summary": "How to Use the CMC Portfolio CoinMarketCap",
+   "published": 1796736388,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "168464c4b08cc952",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9de1d672bb39b2b": {
+   "title": "Cardano Foundation Funds UNDP Blockchain Accelerator for 2027 - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZeGxnUGZOenB3aDJvYkNzYWhPQ2FvN0FZT1BUa3NkTmEtOHlSZjlMVWowaEUwUFhLTVV3?oc=5",
+   "summary": "Cardano Foundation Funds UNDP Blockchain Accelerator for 2027 Howl.Link",
+   "published": 1796795921,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "c9de1d672bb39b2b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e95f0f76b057fbe": {
+   "title": "Santiment: Average Loss for Bitcoin Investors Exceeds 31%, Recovery Likely to Increase - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tRFpvTHBWcmtENTNRcXlwVzZkbUtJcURRd1Z4YndTcTNtX2ZkT2VRQlNISGR3WGt5TlBsV18xb0RxUDhfQWR4algyMldGc3BCTEoyb3Nob1RKeXM?oc=5",
+   "summary": "Santiment: Average Loss for Bitcoin Investors Exceeds 31%, Recovery Likely to Increase Cryptonews.net",
+   "published": 1796710757,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796796664,
+   "id": "1e95f0f76b057fbe",
+   "score": 0.149,
+   "words": [
+    "loss",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "073d41d9c57ffef5": {
+   "title": "Circle’s USDC and EURC Get UK Green Light for Securities Trials - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBONWI2WmxWT3cwLTRHY0pCekpNZlJtRWNJLWRfemk1N1JIR002dUpQTGp4b2NxOUttazFab00wRWM2cklocWRoUmpZTzN3UE1YR2JleVk3azA5VnpOTlRBTXNLbG1WTGVtY01CNEN3UmRVTkd2OERPeTBKbUU?oc=5",
+   "summary": "Circle’s USDC and EURC Get UK Green Light for Securities Trials CryptoRank",
+   "published": 1796793939,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796796664,
+   "id": "073d41d9c57ffef5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

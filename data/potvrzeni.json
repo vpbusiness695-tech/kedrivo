@@ -3,12 +3,10 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1796785862,
-   "until": 1796793062,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796796664,
+   "until": 1796803864,
+   "status": null,
+   "trades": []
   },
   "LTC-short": {
    "coin": "LTC",
@@ -31,12 +29,10 @@
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1796746856,
-   "until": 1796754056,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796796664,
+   "until": 1796803864,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
