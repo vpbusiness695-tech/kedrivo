@@ -1,24 +1,5 @@
 {
  "articles": {
-  "e338c6572ef77150": {
-   "title": "Ripple says financial institutions are explorin... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFRHQ0pRTnFUbTlEVG16X09YQldDYWhEUGxGMmxXeTNGM19NRXV2U21rUDNheGFoa0lnRmdjN0JIVUtuLWRmQ3JnYWZLZFdhb2hIajJjdV9nQzBiQkYtYmdib2NaTm9lMXNyR0FyQzRDaURJN2NkcmgtbVAzR1FENVhySUlxQ2pfNXpacg?oc=5",
-   "summary": "Ripple says financial institutions are explorin... Pluang",
-   "published": 1796680508,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796680889,
-   "id": "e338c6572ef77150",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0b0264581e62ac8d": {
    "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
    "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -90,59 +71,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4f22e1c87bf6823": {
-   "title": "Nvidia investor sues board for damage caused by rehiring Huang - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVRuVWlUNUt6VmNISVZOSjh6MGd5WE5UbXpqS1BNaGM3U1lNSkxXS2NTelBaMlpMSjhTdXhkVVFVUnIzeEJ4a0FEMmx6TE9ua2tjSzNoTENNOVpzUjZmRFRGQkRrVmF3cWJXNHdIYmZfVGFhS1h5YTNrdnZtNEs5Sjg4TmM0SDIxMlUwWmcyY3d5Y2NDUDZ6ZXFtTTBjZW9ycWxpeG9hSjdjQdIBrwFBVV95cUxNUU1QRzRjUXRJUThOY0RsMVhlTHZrN2RpeTFBcDVGY3ZicGpyOEVlV1ZFSkJ6c043MnhabUNEY09wclZhRVB0cENOZmdDRWFzSS1GNzNRWjk0djVTWWJTcTV5REVmbEkxZ1hEY1AwbGxXd0pIZTBBTWhSU053UGoxcDFlQ3pRVUFBVW1xQWdfVmVfUnFYNGppamZMYlhlMktTeUtsUjI4VVJrUFFLZXpj?oc=5",
-   "summary": "Nvidia investor sues board for damage caused by rehiring Huang Al Jazeera",
-   "published": 1796680603,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796682060,
-   "id": "d4f22e1c87bf6823",
-   "score": -0.809,
-   "words": [
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "de8f709222070de7": {
-   "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5",
-   "summary": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. The Motley Fool",
-   "published": 1796680802,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796682060,
-   "id": "de8f709222070de7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "923370ade4a92cb6": {
-   "title": "Will the Fed Raise Interest Rates This Week? - Investopedia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5",
-   "summary": "Will the Fed Raise Interest Rates This Week? Investopedia",
-   "published": 1796680823,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796682060,
-   "id": "923370ade4a92cb6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -896,25 +824,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "efe76673258668d1": {
-   "title": "Bitcoin leaves Wall Street's $2 trillion party early - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLVAyOHlTV1V6dVlzQi1uX2hfeUxPTTg2WnV2RWFyZWxETVhMTmdESlU1RlBSdVZLWlAySks4WGZ6WjhhM3pReGZ4TnFYbnBWcm9xenBCQmVJVk1OX3BVSWFVR3k2OHkxc19vM0hJNzBtanhEOURvN28tbVZKdTBsRXBGZl9DQVROWENsMW1mZHJaQ0gtN19Bb2Fn?oc=5",
-   "summary": "Bitcoin leaves Wall Street's $2 trillion party early Yahoo Finance",
-   "published": 1796680800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796686275,
-   "id": "efe76673258668d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "44caade96c01580f": {
    "title": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1NZa2p1VUJYbGo3Q1BEMm5paUNvd0tULWhJNkhqQUhua2Ribk0tTUhhYkM4VDc2eUVZQXFRUEtZbzRDOS1iOXNvcGUtQ3plZm9scUlTeW5rbEIzWWE4MGdJdWE3LW9teTRkSFo5RGpBdWVZX3RkZ0xVODBSVEtydVZLWWhLdE5YcTFVU0lLTzlldGxobjI0UFNXdTlleHhXWEk5UlpmWklzSmNXbXNVWmJyQklsOHRLV0RxVnBPbTNaV0NPYk90Ng?oc=5",
@@ -1205,25 +1114,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "58d783a815c0da3a": {
-   "title": "Bitcoin leaves Wall Street's $2 trillion party early - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWGVsQy1ZbnA3bVRLdzJ1ZlBWSkpnMXdCNEdtLWh2ZTk0Szh4UFU5czNmRHBtdUZIMzFLeUJUX0E0cldISDhOcXJrUTZNY3ZrQXNpTFlfNXhBbmhJc3pVTFUycldJc0oxUzhIdFAyMHJvQjVLREd1TTJyT1FOLUJIWUI0TTU?oc=5",
-   "summary": "Bitcoin leaves Wall Street's $2 trillion party early Yahoo Finance Singapore",
-   "published": 1796680800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "58d783a815c0da3a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "60bfa4915b0943be": {
    "title": "BlackRock, Coinbase, Fidelity and Strategy Back Bitcoin Developers’ Post-Quantum Signature Plan - NewsCord",
@@ -2795,23 +2685,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "06307421063a2ec4": {
-   "title": "Bank of America explores XRPL settlements & THESE tests quantum defense - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGhnZjh6djVrVE5KV01yZmVXY3pMdlh0ajhvODFRRXdvSU5tV2NPT1dFQmJVeEhfZ1FUTGtPeWZmZjk0SW91Qm9yMWVaY1daWl9xU1pyY011ajBnUjd6RWc1TTVmaWlNV29NY0ZPQ1pnMVVtZDdTSlJ4aUx4Q3MzQUVHM3hKREl0NC1CNEtFcjkxNHM5Y3E0?oc=5",
-   "summary": "Bank of America explores XRPL settlements & THESE tests quantum defense AMBCrypto",
-   "published": 1796680834,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796698894,
-   "id": "06307421063a2ec4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6b3dd0b8764acd17": {
    "title": "NYSE Parent ICE Opens Door to USDC as Crypto Futures Collateral - Bitcoin News",
@@ -8705,25 +8578,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3511a1fd3eb1b250": {
-   "title": "Intersect 2026, A Year In Review – Intersect | Building Together to Drive Cardano Forward - Intersect MBO",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DT014TEN6d0gtYmh1aV9SSy04M2ZndFBTQjcwZXhYYkNMVFhWVmduOXVSMHZZYXVUS2g4X09DczFwVkM2bnpfZS03MThWUXJXc3RfeWFGLTJ1RXJFc2dJaTBzMndVOGg0?oc=5",
-   "summary": "Intersect 2026, A Year In Review – Intersect | Building Together to Drive Cardano Forward Intersect MBO",
-   "published": 1796680438,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796724661,
-   "id": "3511a1fd3eb1b250",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -57251,7 +57105,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "17e264b4dbd87a26": {
    "title": "Nvidia stock falls 45% from October peak as Huang scandal exposes governance gaps - PrimeXBT",
@@ -58451,7 +58305,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "09c3d8e08d2466d9": {
    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
@@ -60723,6 +60577,176 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "c96fe0063b90e4f8": {
+   "title": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report",
+   "link": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
+   "summary": "The Federal Reserve raised its target range by a quarter point to 4%-4.25% on Wednesday in a unanimous 12-0 vote, and Bitcoin held near $50,000 through the announcement as markets had already priced in the move. November's inflation report arrives at 8:30 a.m. ET on Thursday and gives traders their first read on whether the… Read the full story on CryptoSlate Understand the crypto stories that mat",
+   "published": 1796853624,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796853687,
+   "id": "c96fe0063b90e4f8",
+   "score": 0.149,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46b13eef6761ec04": {
+   "title": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions",
+   "link": "https://thedefiant.io/frontier/ai/nvidia-cuts-jensen-huang-s-base-salary-to-1-after-benefit-deductions",
+   "summary": "The reinstated CEO won’t participate in any cash incentive plan through fiscal 2028. He’ll receive no new stock awards in the annual pay review expected in March 2027.",
+   "published": 1796853467,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796853687,
+   "id": "46b13eef6761ec04",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d58a3c1d3a89048": {
+   "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+   "published": 1796853300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796853687,
+   "id": "3d58a3c1d3a89048",
+   "score": -0.604,
+   "words": [
+    "falls",
+    "weak"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd73d7fca7ca3b0f": {
+   "title": "Bitcoin Treasury Companies Selling: Metaplanet, GameStop, Strategy - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2tSYTV4c2h1TDdvbGI1dHFCZEh5MWwwRzNtZ2U5R2lPaEdBd25iZmxyRjdjOFhUY2Zwa0Y0czVMSFRwRUJDLVVnN0JEdE9sT2RDLTI3Zk1nRnRZNGZJclZVb1hkU3d1cGpxRmd5UmVncDY1Y292TXZ5Tm9uekVmU3BrZ2V1YWFacEhWWElVcngyM1hiRU1nbldCSGVGRE9xVDdFV05YRXprZ0E5T2JXVk9fOXF6T0YtUmc?oc=5",
+   "summary": "Bitcoin Treasury Companies Selling: Metaplanet, GameStop, Strategy Forbes",
+   "published": 1796851895,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796853687,
+   "id": "bd73d7fca7ca3b0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa2891715021e737": {
+   "title": "XRP Is Up 12% Against Bitcoin in a Month. Can It Keep Up By End of December? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGZ6ZG4wa1lMZjdiYjRlRkZYVHVWT1lMdWtHYjdERjI4eTlscEdQRFNrSkExdzBqQ0FjeXNPNFRzRjFnNWxfUUs2VHZrSHh4cjQ4TDVHZzNlazhObkZQeGVmVDd5VTJMWXkwdVo4Y2Riel9WdWhfTWdTUnBRX1VNbXFmUzc5aHBpNHdNeGRvaS1xc1EyTnkxd0ZXb2ZrUjhrbW1jdUVuTERzU0ZJVk94a0Nja3F6dW1GcTJvMzAteUt5SjdxYW5JYjVmcTI?oc=5",
+   "summary": "XRP Is Up 12% Against Bitcoin in a Month. Can It Keep Up By End of December? 24/7 Wall St.",
+   "published": 1796853420,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796853687,
+   "id": "aa2891715021e737",
+   "score": 0.422,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9fc2aeed0fb19d20": {
+   "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1rZVNGRGpJMGNlc0ZRbTRqR04zcnJXQmxEcF9vTDI2cnV1OHhUdHVOY01xa1JjSG1rQnlXUGFiTnF6MVVkRm5kQ0RwWU5ibm41VUdhVXVncVI0V1BhQ2ZmM2JsLS1ud3F4Nm4zVmVtc0RacnN4TFJsWS1LcjVZT3ZFcXRPWFI1?oc=5",
+   "summary": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 Nasdaq",
+   "published": 1796849400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796853687,
+   "id": "9fc2aeed0fb19d20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9cba9625529bf31d": {
+   "title": "Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
+   "summary": "Nvidia files delayed 10-Q report after missing last week’s deadline CNBC",
+   "published": 1796852579,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796853687,
+   "id": "9cba9625529bf31d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37ab9e00c44da46c": {
+   "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRHYtVC14aXdObVg0TWlTQjVUUjQ3VWZCd1Q4Um1mTmlsOHJXb0loNEEwN2Rqb3hwVldFdjBxNzh2X3VlLVVzQTQyN3kzdU8tdDFMSEt5MnZ3T1FBeWN0YTVScVh3UkE2cC1OQjBHSl9ud0NsS29xemJnUWFGdGhWVXp5UjVabWVHRTVNZEE4Yk8yNDZHTzNGVEFEaktCZ9IBowFBVV95cUxQbGNaM2VUSDhkWGp1cVNSY19XNGhhQXhqcjg4U1JKekRKbHBrTC11M0g0eWZUekRLZ004OEtKM0NVeTJCYjliaDB4eVI2cHFKcEllTkVTLWdUbGl6Q1dtYXYyUjdKTmZZUHJoQUhwM2tWLW9YY0x0T3ZUd01nUHhiaFliMXlGT2NPVVJaZDR2cXZPNE15UmpKaW9Va2p6LTVvZU8w?oc=5",
+   "summary": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout ABC News - Breaking News, Latest News and Videos",
+   "published": 1796851471,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796853687,
+   "id": "37ab9e00c44da46c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c4ccdfabe8e52638": {
+   "title": "Nvidia Beats Deadline to File 10-Q to the SEC. The Stock Rises. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWnQ0VnNuRWRQd3pGZEpXQTVfYzljTzhrQXItbjU2TEEwNGdxQXFUeElBdW9tTVVwSDZUdUJKNDE4MzhNd19lcmJidUNVTnFmZGpOOU16bENPak1XSXpjWHN3c3Y4WV9pblow?oc=5",
+   "summary": "Nvidia Beats Deadline to File 10-Q to the SEC. The Stock Rises. Barron's",
+   "published": 1796853120,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796853687,
+   "id": "c4ccdfabe8e52638",
+   "score": 0.809,
+   "words": [
+    "beats",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }

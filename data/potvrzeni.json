@@ -118,7 +118,7 @@
    "direction": "long",
    "since": 1796843449,
    "until": 1796850649,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
@@ -128,7 +128,9 @@
      "papir",
      43
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
