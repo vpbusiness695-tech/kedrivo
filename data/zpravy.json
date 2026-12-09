@@ -1,87 +1,5 @@
 {
  "articles": {
-  "d274739880ebf6a8": {
-   "title": "Cardano News Today: ADA Pump on Chain Activity and Post-Quantum Plan - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3ZGUEFSdWFCSnVPS2V4UVQ3eWdKYnozS2Rsem1wMjF1cmtibnloaV9YYlJPZjBfWmVQREcyWnUxYTg0ZnZtY0R0dzZ5OV9IWjlHcWZ2MVR2NlJuVWtETmJ0X093cVBWSUpOUU1nbDhJMno0bmUyUENKTjFwdHZyejBqbGdrbEFhTUJXVTFYVm05Yms?oc=5",
-   "summary": "Cardano News Today: ADA Pump on Chain Activity and Post-Quantum Plan CoinGabbar",
-   "published": 1796621100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796621471,
-   "id": "d274739880ebf6a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1cdd9b153054814": {
-   "title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVWNyNzdBaFpjVENiSjYwVENoU2c5a204ZkN6ZUdBQ2RZYVdZY0ZDMlZQQXpMemZGeDRha0dxallZV2trQkEzMnNIdEhrWHIwRVJHSjNzaHEydUNVeUR1eDhmZFBzOFhMaHU4ZGhpS3BwV3gzR25EWWMtTDFYZjFzTmFudWxvNzh3OUxiSlY0Rmk?oc=5",
-   "summary": "Litecoin Climbs 10.05% In Rally By Investing.com Investing.com India",
-   "published": 1796621436,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796621471,
-   "id": "a1cdd9b153054814",
-   "score": 0.947,
-   "words": [
-    "climbs",
-    "rally"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "bdb1710314bfe62e": {
-   "title": "Trump Demands ‘Giant’ Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes — ‘Housing - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPM2txT2RLbnpuVjM0NVZVUlBVcDI1cHFBQklNUVhYOTNHXzI5SkRVd0FHRmFXOW05RjFGdUlwck9uMURnU1lIeExoMVEtaUsyeDVYRHM5YzhpQ3psTXdHMXl1bFhneE1kRllpdVpPOHlINUx0LWhaMTZmYk5QM0R2OXNEYW9RVjdfOVFJejhiMmZTTzcwTXNoVkp0UFJIZkF5VFBLZmVKaEM0RnR2XzU1cVNreXVhYlNaaC1IZGUtaURqNGtBUTVJeGtSaXNaV041dWtHVzFNQkR3MXZpVV8yak9neFdOUmIzQ0ZvUDViOHppLWQwY2VnZEZDc29waTlESWdPMVFGS0xybHNDNFVOREprSUVSNnFmS0c4WEJiZw?oc=5",
-   "summary": "Trump Demands ‘Giant’ Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes — ‘Housing Benzinga",
-   "published": 1796621013,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796621471,
-   "id": "bdb1710314bfe62e",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f5411f48575a62a4": {
-   "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVluMnIxakk2YnBPejQwZGhpTlJxMzNPTVVnTnRwQ2Jzdzd2dVp4cGlmZFNTYkVnaVNXTmhHT1FMLXc3UVYtTkpkRUNNc1lyTXhpMTYxbG94dXltQnF3ZTJFZHItM3lIbmkzcXdybENsM1JiUFhVM3pOMTZYdFhFMHpEbXpxRjV4ZE5GbXBGRUU5SzIzSXJjcFFZLUxGNnRQbFJvRmxHT01UbkVPTFZicFhFNE53QQ?oc=5",
-   "summary": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse CoinDesk",
-   "published": 1796621236,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796622062,
-   "id": "f5411f48575a62a4",
-   "score": -0.716,
-   "words": [
-    "collapse",
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "0678e6c92fb67565": {
    "title": "Ethereum accelerates shift to quantum-resistant security, Vitalik Buterin says - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamx1R0N2VmtadWJVbm5lSkhaVUlCMERkT01heXhmdm1adHRRd2NPRGNmYWNhZWw5eUpuUWdnUFdYT2FVRzZMR01ENThrUXk1VlJ2ZXdDWnhJaUktRjROVWk4eHJMUEEyaHlIN0IzN0d4eFFRMVdsV1gzNmhsV0cwdEZNd1BrU2UtbWxF?oc=5",
@@ -100,27 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8dd3f5793b5affd4": {
-   "title": "Ethereum Foundation Warns BN254 Insecure, Urges Tornado Cash Users to Withdraw Funds: 14 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQkIyLTN5dmpBTVd2Um5mbmFvREV0aWUzdzRveWdmWVN3QU1MRkpudDdZNkF6OXktQWVpYy1lemdwdjBDSGhXWnN4U014X2VXWFVwekZTbWtiaGtpNzVoUXRvXzZiTlNDcjlhekxrRmhuVWd1NlJtenRFYkxkVG1wdHNWRFA1MU93M2tDZi1hTFFXM2VoSHhHemFVelB0Nm5Td1dEaGVhTzZzRmpzb0E5c3FsQzFXLWNZOWFuT195SE1GSklsejFkeVAtRG9yd2YwTTFIY2NkOXZFWjY3RFB0SzUyMG9mVVZrTFE?oc=5",
-   "summary": "Ethereum Foundation Warns BN254 Insecure, Urges Tornado Cash Users to Withdraw Funds: 14 outlets compared NewsCord",
-   "published": 1796620984,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796622062,
-   "id": "8dd3f5793b5affd4",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9e6363a922ebeea1": {
    "title": "Cardano Price Forecast: Stages relief rally after hitting six-year low - www.tmgm.com",
@@ -208,28 +105,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "b1c8afd0a85fcdaf": {
-   "title": "Litecoin Climbs 10% In Rally",
-   "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-rally-5069955",
-   "summary": "",
-   "published": 1796621346,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796622657,
-   "id": "b1c8afd0a85fcdaf",
-   "score": 0.834,
-   "words": [
-    "climbs",
-    "rally"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "54da2ef4745a4f23": {
    "title": "Bitcoin’s Rebound Remains Fragile as Traders Assess AI Risks - Bloomberg",
@@ -615,28 +490,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "93eb967109ddda3c": {
-   "title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaDA1dlBWZjB3NUJrS0gtM2c5bk1TaXJ0OUNxMVk5RVk0X0s2TXB4Zy02dVowRE55MUxrcVQ1RGJSNG54UElLVHN4V0VzeXNYSU84WlVtV0hHaFM0RXJ1ajZCWUlIUkticDNLTEp6a21ESzBUWDgxRFRtYmN6aHgyZnRrVUt3d1ppSUMzamxQaFM?oc=5",
-   "summary": "Litecoin Climbs 10.05% In Rally By Investing.com Investing.com UK",
-   "published": 1796621340,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796623853,
-   "id": "93eb967109ddda3c",
-   "score": 0.947,
-   "words": [
-    "climbs",
-    "rally"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "a73da4f7b79ff97d": {
    "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUF9SejJQRFUtZUtNMmk0dnQ2bzhEb18wdzJXd0ZTeWJULVdwTDhBMXA4X1JJOFlkOUtCaEFwamhrWGkyREJ0WGlzSWwyN0F2czFzUTBvU2t6SjAyNDFoMmZwdTdaVHVMcGxTTDdqWXU5N1FEQ2dTTXN5bEM5aUpNcTlWbnZZOXJwOHhF?oc=5",
@@ -738,25 +591,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d1a5ead058569c8f": {
-   "title": "ETCHY Market Capitalization on Solana Tops $1.12 Million - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2hwV3p1VFUxOU5McVZpOUU0cVo3dzEyTDl1bUp0SU1LVUlVTXpSbFdxdDZKR3dtRmRDTm5oeUdacEtzRU5BVU5HcWl6TnpkdXo0ZFo1M3VuTm96MXZWX0NZZHBPalRRUUlOZ1psNGxQcndFNFF0ZThxVWdoUmV2T2hPZHYyNVlvN3R0TEVPYmtPYmZCcVNtaTgya0huM2pMZWRYOWRheTFRTVFjeTUtUDZvTVZfOEZXRVE?oc=5",
-   "summary": "ETCHY Market Capitalization on Solana Tops $1.12 Million TradingView",
-   "published": 1796620980,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "d1a5ead058569c8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -1029,25 +863,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "603ca4ab4688fa7c": {
-   "title": "XRP Testnet Confirms Post-Quantum Payment After All Six Validators Switch Keys - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VLXBORDRGb3Y3a1FaMWE2RTh6d3lZRUJPNkhQZ2RvVHZtYWNyWUYySGtScmtWQTloZjVF?oc=5",
-   "summary": "XRP Testnet Confirms Post-Quantum Payment After All Six Validators Switch Keys Howl.Link",
-   "published": 1796621249,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796625663,
-   "id": "603ca4ab4688fa7c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8332113d1038f42a": {
    "title": "BlockDAG News: Global Launch Timer Raises New BDAG Questions - CoinGabbar",
@@ -1552,23 +1367,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8f79ef2a7b91df7": {
-   "title": "Vitalik Buterin Says Rumors Point to Weakened Elliptic Curves - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHg5UVpTanVjR3lsN1locWpvQ2hkSWVBdXY3YVRYbjgwRnBLUjgzMVFCWDY0bjU3WFRfaWFXdWR5eGl6OVRuMmZhbGFLcndzMkNvNlQ5Y3Z5NWRxYkJTaVNDbnlMbV9Mc29RNXJ5UW5lQnBZVThLc3I0YVlwQjY1WnNHTmZ4NElXTERr?oc=5",
-   "summary": "Vitalik Buterin Says Rumors Point to Weakened Elliptic Curves CoinMarketCap",
-   "published": 1796621039,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796627459,
-   "id": "c8f79ef2a7b91df7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -9180,27 +8978,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "988acdf25740053a": {
-   "title": "🙆‍♂️ Solana (SOL): How High Could It Go in 2027? Can SOL Reach a New All-Time High? - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZWhPVGptamhrZ3ZqUFhCVWY2NC00SzljSDJqZmhsYjlXWXhHTTdOYkR6ODVPX0pReV9INVpGU3VVX042UXpGTEZKbW9mOHZIVzlKTXJYNlBNVHQtUkx0ZTdJRVE?oc=5",
-   "summary": "🙆‍♂️ Solana (SOL): How High Could It Go in 2027? Can SOL Reach a New All-Time High? Binance",
-   "published": 1796621145,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796645473,
-   "id": "988acdf25740053a",
-   "score": 0.905,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "68ddbb21f2d21519": {
    "title": "1 HOOKED to SOL - Hooked to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByU1pXTWUzUk0xazAtbGFnY3pvY3NTZ2IyRlZqUS12Ty1zLW8wMHZyMmFkNE41bUpTMURjdmpCV1dsYWgyZFFpZDl0eUJxMlFUTUJjOThEbGFsbUd1WWc?oc=5",
@@ -14534,23 +14311,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aeb73364fea97357": {
-   "title": "Pearl (pearlresearch.ai) Price (PEARL/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pdzg2alFUc05SQmpEdnpheDN3b1JVS0ZyM3d6U1gyc1dvZGlVSkN5OGhKcHJYQU5Uamp1eHpoQkExZ1p5cnctcE1SRjlrd2RCNkFxWTZKZ3pVUQ?oc=5",
-   "summary": "Pearl (pearlresearch.ai) Price (PEARL/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796621460,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796655061,
-   "id": "aeb73364fea97357",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "6b5ce4cf87a16608": {
    "title": "Bloomberg strategist Mike McGlone says SHIB and DOGE may need to fall to zero before Bitcoin finds a bottom. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXM4NnFVM2dpeV9KMFdneG1hUnlEampJM0lyY3E2c21hZGNoU3RpcUV1Y2U2aFpnV0xMeDJ2OEpYRWdJc2lYT3JvZWVBbU1HRzF0b0VVRE1vUjNETjhPUk1pTE83eVB3NF9TQW93Q3g4bXBtNXdZZUVCVHVCdHFXbUh1bjdkVFIwZHNwbmxvQTkwcmdFeE9HTk1rakZWQWhLUURrdw?oc=5",
@@ -17846,23 +17606,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9038b2797a25a2f7": {
-   "title": "NetNet Price (NET/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BN3g2aXpEekM1SFF1ZXJhYS15T1I3S00ydENHakQzZ2JXWmk1VWg1LXRTN21laVVsZjZVZUVjbkxNV0oxRm5EUnJvMEV6Z2Y5?oc=5",
-   "summary": "NetNet Price (NET/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796621160,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796662269,
-   "id": "9038b2797a25a2f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "10c0a6c594e7486e": {
    "title": "Nvidia shares plunge 6% after disclosing 'material weaknesses' in wake of Jensen Huang affairs - New York Post",
@@ -28766,23 +28509,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b94877bdf940fc8c": {
-   "title": "Banking Giant With 28 Million Customers Joins Crypto Register, Eyes New Products - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaUIyX01WVnk2TTlqLUc3Ukpmb09WNldROGxhQUpMVmJ1NHA5ZjdNeENwaVJwd21jaXlsUzhaOXV6eDE0NDBpVlRhSGFEWDZwdE1lZWxwUXJ1c0xrWW9WUE83d1FZal8zd3QxcTZjNmNCSTVyVW10cVk2T0EwajU3aTlycUFLLU9kdDREc0xsZ3cwc3VLUmVEM1JYV0ViclkwbUVJYjR6SEFlcmtBaHlEd0thelZZT0FjbEE?oc=5",
-   "summary": "Banking Giant With 28 Million Customers Joins Crypto Register, Eyes New Products Koin Bülteni",
-   "published": 1796621348,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796697065,
-   "id": "b94877bdf940fc8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5225d93fe7447584": {
    "title": "Gold Holds Near $3,790 as Fed Rate Call Looms, CPI Data Due Thursday - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBES25Mc0pVS2FJaVhxZHVNTjJBVm9sLTZpUEFfQmtlUlhxa0JYa2dSUG5KbHhackV3UFdtUlJQVTBCYWdUQ1RGUnVxNjJwVHZna2ZicFlEM3ZzSjdVdkZIT09DckN3TktVbDRHM0RtamVMZkxPenc?oc=5",
@@ -31010,7 +30736,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "14f538bd38b2bfda": {
    "title": "Ten Bitcoin Developers Unveil Post-Quantum Cryptography Upgrade With P-521, SHRINCS: how 12 outlets framed it - NewsCord",
@@ -33222,7 +32948,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "308a3499ee5a6297": {
    "title": "Treasury yields little changed ahead of Fed’s December meeting - CNBC",
@@ -56745,7 +56471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5642d102f731097f": {
    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage - Cryptonews.net",
@@ -62492,6 +62218,159 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a94db0f568f6ac4b": {
+   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+   "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
+   "published": 1796793900,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "a94db0f568f6ac4b",
+   "score": -0.291,
+   "words": [
+    "bans",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "397e34bd4acce635": {
+   "title": "Florida Man Pleaded Guilty in Nvidia Chip Export Case",
+   "link": "https://thedefiant.io/frontier/regulation/florida-man-pleaded-guilty-in-nvidia-chip-export-case",
+   "summary": "Hon Ning Ho entered his plea in June and was sentenced in September. Prosecutors said a Tampa real estate front was used to buy restricted chips bound for China.",
+   "published": 1796794080,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "397e34bd4acce635",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7693c7d5d2917df5": {
+   "title": "Amber Group Weighs Bids Below Prior Valuation: Report",
+   "link": "https://thedefiant.io/news/cefi/amber-group-weighs-bids-below-prior-valuation-report",
+   "summary": "The crypto market maker said three weeks ago that it was shifting resources toward AI and adjusting the scale of its trading operations.",
+   "published": 1796794016,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "7693c7d5d2917df5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "676274eb98e63c9b": {
+   "title": "Bitcoin Rebounds After NSA AI Cryptography Scare - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkdnY0t4RTcxeVhIRWFPR0dRbVlsaTFsMVhIVExxTTlLU2Y0cFFzQkdRczV1WGhOTnFfWk00SXNuNkdILUhQQ3djNlA3M1JyVVRRakdYTFE5di1NYWxVYmtpM3ZpamNsNGo4dHVlajdEbHF0cXpEcTVGZzlWZ3RLTW1fVG9BUkJTczV6Y01zRTNUdw?oc=5",
+   "summary": "Bitcoin Rebounds After NSA AI Cryptography Scare Briefs Finance",
+   "published": 1796789400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "676274eb98e63c9b",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8da45631b1610d23": {
+   "title": "Ethereum (ETHUSD) Remains Under the Dominance of the Main Bearish Trend – Analysis –09-12-2026 - Economies.com",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb2E4UE1uc3A1dkRNMXVZOFBnNEVhMGp6ckVucGUzemdiSXVyTWJsMk1pN3lkbk5nbm9GZVlpSFNkWm5aZTRzZUlYdEp6SDZLejl5TmZMVFFxdkdUZXNfSjlqdTdqclZ1d2FpdXE3UGptUmNRT3c3YVJ1RlNQTmFJS3R5V081NXRtc25pbElzSTI3MU90cDc3dzJHU3NBT1gwNklBZVlYUGhHZTlPODFZSWcyWFBadkEwUDJ0N1JmWTlreDh6VGx5clRJLWRPZFBpbHBKWHFtaXpOWU0wdTBTQ1lPUHhUamVULUVIMjNDRy0?oc=5",
+   "summary": "Ethereum (ETHUSD) Remains Under the Dominance of the Main Bearish Trend – Analysis –09-12-2026 Economies.com",
+   "published": 1796790268,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "8da45631b1610d23",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c8972b0a3307526": {
+   "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDE5TkR0QmpoMjhPdUFnNXJNWFpSRXFrTTM4RlV6UkMzUGlJclpOczR3cWZna0JjMDk5enJubXkxZTcyUENpbTNHWHY4ZTZEaVhxdHVnWmU0SFc2U2tmQWlJNXVQdEw4al9iOWZGSmNVaWdlUXBNazlWNENpZk1pQ3hONHNNMTh5UkQtZjRQbDA?oc=5",
+   "summary": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash CryptoPotato",
+   "published": 1796793300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "9c8972b0a3307526",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c97ddb078147b1e": {
+   "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlZnWkhKRzlaRElISVFXU1Z4VVBPSTh3WE9LeXVwcURua0pyLWFHNkdxcFZzNWNWZ2s1LWYzazdPZlVIRzJta21CZFFwd1RtVzY0Z2VtdXphZDgtdGRIbmJSYTA5ekJNZG1YVlByV1RNOUdTUnhoMTRYRXFJTFNJWlh6UTdwbW90VUxpSEFBOVVOUXBQVU1VZG90WkFubER2enBiWEJlYUptNzM5ZGJYT0syS1NEOGlFYlJMbVB1YWxXZlNTRXJjVw?oc=5",
+   "summary": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation CoinDesk",
+   "published": 1796793370,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "9c97ddb078147b1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "762c4231f594e841": {
+   "title": "Tennessee vs Detroit: 1st Half Winner - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vZ0Q0a0pNcS0xZWRpX256cUtVTFh0WlhibEpZY1l4elkwNlltaVFJQ3RnRVJKd3Y3Tkp0OG1kWjh2VUtzNDFlVHVfelhZYU51ejd6MDRQNktjTHFZbF9zYlJYYmtJSTBYb0RqZnJXRnFDQQ?oc=5",
+   "summary": "Tennessee vs Detroit: 1st Half Winner Coinbase",
+   "published": 1796789437,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796794275,
+   "id": "762c4231f594e841",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
