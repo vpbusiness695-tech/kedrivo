@@ -1,120 +1,5 @@
 {
  "articles": {
-  "7b2d0e4f76762cf7": {
-   "title": "XRP price at Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUp2VDM0bkZyM3JMZlVLR3Z1X0RHdVd3VGdHR0JES1MxNHUtNTVNX08zeGtMVXlRVEp5eHlzbmRjRzZZUWZWekx3aXdWbE03M2JMYUN0OE1XZzB1TnhLTkw4am5WRTNVcy04ZUh1VjRQNzVELVlKbHRJRlNKMWctX2xkTlBQbTJxdkpGeGI0WF83N2I0blhQalV0aEdOUDhmUk1KU29uREI2VnRw?oc=5",
-   "summary": "XRP price at Dec 6, 2026 at 8pm EST Crypto Prediction Market Robinhood",
-   "published": 1796601970,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796602258,
-   "id": "7b2d0e4f76762cf7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 29
-  },
-  "fa3e99730b1026b2": {
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGQ2eDdVVVVBOXhLcjJOOU02SkN1R1RTVDVkZFZIRFI4TXFKa1pzVW5wcEpxQWNzb2dySXYtWGpaTFNfMG9LX0lHa3dSX0VJb0VpWXNuQ2F6LVJPYVBRQ0d6Vi1BdENjaVM0TlJRU20xem8yX2FNZnZDblJycXI5Q1JzcklCb3BxTUpDVEZsb2FRUnlNYWtuM1lCMlRrWEVWWWtVYWtGUFlxTXlZSTV5dGxKMmh1dnl0Um54NkowMkc?oc=5",
-   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com India",
-   "published": 1796601908,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602258,
-   "id": "fa3e99730b1026b2",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 6
-  },
-  "d295baf7ce241f51": {
-   "title": "Fed interest rate outlook set to test US stocks’ fragile rebound - KLSE Screener",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTlOZU9XQktjeHFGbHp2aURRdHd3WThNTkY3SzlFWGpmaTBVQXcwc1NJUGJqbGl5bDlPN01IYWlSa3FtYmh3blAzckRaQ1M5V3Y5ckhwdGw1VTR4WGN6Z2Q3Snk0bWh1dFdIb3V1RzA1a3VlcUdCVmZ2UVZHb1hZVnpWNUczUEVrN0I3VkhhUG5TbW5aQ2lKOW90VUlUWGdNQ3FsYXU2cDdIcHVJaHYyNUdrcw?oc=5",
-   "summary": "Fed interest rate outlook set to test US stocks’ fragile rebound KLSE Screener",
-   "published": 1796602112,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602258,
-   "id": "d295baf7ce241f51",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3939274ceabd9423": {
-   "title": "Crypto Liquidations Reach $278 Million as Shorts Take 66% of Losses - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NdVd3eHBiYzZWSmJOQVJVTnNMOV9FWVA0U25pZy1oQ1ctR2hDSWFOWHAya3UwT2VfQ2kyUzNFSmZrSVNTcmItZHNjQ0ZVMTg2dGNuRWNRMFhNZw?oc=5",
-   "summary": "Crypto Liquidations Reach $278 Million as Shorts Take 66% of Losses www.tokenpost.com",
-   "published": 1796601900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796602857,
-   "id": "3939274ceabd9423",
-   "score": -0.918,
-   "words": [
-    "liquidations",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "711e57b7eca618b4": {
-   "title": "UK watchdogs to set out rules for tokenised markets by 2028 - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHVrSW84akJtbUxQZmJ1Y1hjdWszQXRwQXhOeVBMZlFqNlhnX3ZJWDNOTE1nZXdOYVYwbUlhRmhsY2NNY0ROTzNLUzV0STZsOEMzZFpqcEhVZlVkcmI1M2JxLTZBYWdwYm4xSWJoaWd4WmhhcUNiTkx1S25JdnFLc0oyeWdsdzZKYlJVUzRWR1puNlVTUGJVam91N2ZlOFBGM3MxYVFYZG0tWGw2U001NtIBtgFBVV95cUxNcllVdW1fQWpQRFRwZEtIYkF6N0FuNFBDSFlkTFQzVW9SOWlTYzl0T1N4T2hlaGRjRHFQUFB6amFhckJlN216ODVFYkZGVGdVUlIzZHNCR2t3QXhjT3hQRnk5ZmRKblZTdVJDOXdDSWRvSkEtRmpmQ2tuc1dFLUVDcHRFZ3NXM3JzbFhNbjBsVWFVV3NINU8zQ1RQak15S3YtRnlQZjN0d2ZQM1FVeFdBWjNDdFdjdw?oc=5",
-   "summary": "UK watchdogs to set out rules for tokenised markets by 2028 Livemint",
-   "published": 1796601764,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796602857,
-   "id": "711e57b7eca618b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e104ea6beded7a33": {
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmN1Z0QtNlhkdEVQMlNxV2RzMFVuRUdpaGZrQkhQY2o0SmhtUUlmbDVvVGg2Ri0wOHFYMENEaGJpLWpjX09PdjVncENVNm9lTEhQX3gtYmtmQzJQYjBhWUNiVU5jVTZDTVlkNWp0SzlzZ1RKSFpDNzlhbUVOY0MtY0hIdHNHVWFEY1J4OXh2Q21STnBkTXo3c2l0dHpvT2VVYUVpYTFTeDExaW5wdzZQc3Y2QkZJd09Ud0VuczF6UW0?oc=5",
-   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com Nigeria",
-   "published": 1796601880,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796602857,
-   "id": "e104ea6beded7a33",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 6
-  },
   "4c92a6b5360068bb": {
    "title": "Global investors await key Federal Reserve decision - Ticker News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZME9yRGNtTVNfbU1oUFI5dG4xT2lzaHNyNUxIS2w1M2s1b2oyekVmXzVfRm9yUEVtOG85R1poZF9fcDM0dXl3SkRWbXBtcGY0Ml9HU2dyNTdBRWh0clBGU29PVzJmYjlDMTFheGJ3NzNKUVAwdHl3?oc=5",
@@ -152,26 +37,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "0dc120dc7cfc731b": {
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com UK",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1lRMll0YklQS0ZBd3R4MUF0MzI4TVNoRXR0a3ZReHNacm1QRmFXUG9SSUlvNHFjTUNwQ0VFcUc1RllQQUR1VktLZUFfZ0t2Q2NxTDRXZkZnQlNTbXJZM2U1Tkx0enEzY01NWVh6X0l1V01XVEVMaXotQXBhbUx4emVVVmZwMk1ja1NFN0RoTS1Lam5NdllvVnl5N01TNGRpWEk2bWE2RFc5TXYtLVQxVHlXTzZhZUJHMXlwN0hpVlo?oc=5",
-   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com UK",
-   "published": 1796601720,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796602857,
-   "id": "0dc120dc7cfc731b",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 6
   },
   "d9ca764177c4d08b": {
    "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen. - 富途牛牛",
@@ -335,25 +200,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "5350dc5a0b71dd54": {
-   "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
-   "summary": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? Coinpaper",
-   "published": 1796601701,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796604658,
-   "id": "5350dc5a0b71dd54",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "3eba240737ee5c8a": {
    "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting - Investing.com Canada",
@@ -826,42 +672,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d3aca8858b0714d3": {
-   "title": "ETH price range on Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb05TNTRqQ19DUjVHaTRTNlIybFN3UDFGZ0x5Sm42R3JQQWRULXE0ejRCRUtlaWNaMjJybHhxQ0ZwaEtCVmVsY2JtMXp6VnVpa080NExUeTlWQ1hZVHNzM25HUEZyVWw1ZlBwUFUxMUswREJYRFpjdk9aNHRvempZM19NZGdKeVBBRDlpTGVHTHk2eTlQamNiWWRjRjNRYk92TWh6WlZleU92Y1lGNVVPS1VJTVQ?oc=5",
-   "summary": "ETH price range on Dec 6, 2026 at 8pm EST Crypto Prediction Market Robinhood",
-   "published": 1796601854,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796607072,
-   "id": "d3aca8858b0714d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 29
-  },
-  "4184106bde6ebbf1": {
-   "title": "UK watchdogs to set out rules for tokenised markets by 2028 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm9OZ1o3WW5SR2FyU3pMUC1FV1MyUXlWcDhEOW1zbnN0OGpMODFmdXVxd1JBNy1nUGNQd2pEc1liUDhEQndWZW93ZF9nUDVmR0xUUUlQQ2FwbV9LU2NWeGNtSEstUm44RDJIbkc4U1l0TnNyRmJKdGdZSnotV2w3aGJ1NjlfQllhQm1YZ25MUldnRDhhMnVuampsalJUT282ZkN3VVRHVnI?oc=5",
-   "summary": "UK watchdogs to set out rules for tokenised markets by 2028 Reuters",
-   "published": 1796601853,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796607072,
-   "id": "4184106bde6ebbf1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "b8130f5fb3a28537": {
    "title": "Asia shares edge down, with wary eye on Nvidia - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJHeFFpTS1kaU1INjUwZnpiTEtnLXJFNW9oZ21mSXQ2cEtoa2RleXVDNm56TDVHc0hsVi1qSkFJRmY4S3N2TkRuQUNrSGx2Yi1pemdvZ19QcGp4Z0dNLWQydzhPMFBoVlNFcTQ5b2NrZDlSZmh1N2RaRjd3Qlo1OUg2NUt0R05iN0x0REF0RV9KaVAyZXc?oc=5",
@@ -1180,26 +990,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "1f6b1ff7d39059b5": {
-   "title": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate - LiveNOW from FOX",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGcyZ3hrWENHNTRZQktQUUtaZG40Nzc0V0l3YjN5dzN5RmphamNLdUR3SzFIeDNCZ01QVnAtN2kzZzhReFhnV3lZMTNQVnBvZzA3UDVnT0dsUHRVWW02dG5yYmFUUGRKcU9QTXFpdnZPMExzQ0tfZWg2TkpIVEw0ME5MaWs0YjU0cjFJV29vUWJFaWNNblp3NXFOV3ZEVHphVHpTb1lZQXFKTWZB?oc=5",
-   "summary": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate LiveNOW from FOX",
-   "published": 1796602139,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796608259,
-   "id": "1f6b1ff7d39059b5",
-   "score": -0.422,
-   "words": [
-    "down",
-    "lower"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "408455396f1b6bc0": {
    "title": "Gold climbs as traders assess Fed’s appetite for rate hikes - The Edge Malaysia",
@@ -3469,26 +3259,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "d9a767ed4a2d091c": {
-   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus - Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUS1GVVV4SlY1Y0hSYlF0a3hLdjN4eVBVZGowSWd6c1hQOWVZZGFfOXltR0paMmdRUzdWS2NzNDhwd053bnIxblk0dTRGVVlXVjNfeDRabXlXR0huRkw2dm52VjZEUjBTeEhJSVc0V2FGNld3azVRbUtzQUk3WVlGbGwwcVdBY3hlSXFaaWZJUnpNQzU3ZXNoU01KUTl5Q3c3bEhaZDRZYXRPeXFkVjNSQ2J3dnd2b3FQNzlWbHNYcGg?oc=5",
-   "summary": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus Investing.com Australia",
-   "published": 1796601943,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796618461,
-   "id": "d9a767ed4a2d091c",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 6
-  },
   "ef7c9ca740b4fdd3": {
    "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUZIVGxEbkEzem9rMUpMX3NmSEtwTWZFQTA4YWF1SjZtT0V3TUtTU2lnYVNqRDgwMW9xVEpwc1k2YUJ6ZU9sLWlCcDRQbkNWX0k3TmozSkhkeWUzbmRsbHpmc2w2VVg0aTJrVTNUMW4xX21LYndPd1VVX2FOSUprTVpjMDZzY0JkcTJyUTVpQjhYbFpNc25GeXZnOU42VmFMZTc3emVFWlpNTnlfWTlrZHpPSkFFbWlnOTRQZzFrNm9IeHM5?oc=5",
@@ -4513,23 +4283,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7a7044ff438d641e": {
-   "title": "UK Watchdogs to Regulate Tokenised Markets by 2028 | Finance News - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWG1pajc3U0V4dndXRlhCSng1NjYyX3lMVGloNG1sLUZ3Z09Vb21tb0dzNnNVdWNRQ01HR0cwNUxwQTY2bVVTQ2xzT1h6dWlWdjBySEJEUmJmQ0VmN0xNcHhaZTNsZnF4LWgtSEhhbldPN0pYc1JsYnl2UkFhc0ZDcUFqTzNWMUdlWkJsTzZSYVZFTnZ3?oc=5",
-   "summary": "UK Watchdogs to Regulate Tokenised Markets by 2028 | Finance News Global Banking & Finance Review",
-   "published": 1796602107,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796622062,
-   "id": "7a7044ff438d641e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7389c52ec6ce986f": {
    "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - Greenwich Time",
@@ -33024,7 +32777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "b862167e7a281692": {
    "title": "BNB to USD (BNB/USD) Today | 1 BNB to USD Live Rate & Calculator - Binance",
@@ -34720,7 +34473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "c0c321daf3400114": {
    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas - Yahoo Finance",
@@ -34804,7 +34557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "7185c8c84ee2fd99": {
    "title": "ETH price range on Dec 7, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -35110,7 +34863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "e57917889c5468b4": {
    "title": "ETH Could Hit $15K This Year Says Fundstrat Research - CoinMarketCap",
@@ -35311,7 +35064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "0f818980e11d4acc": {
    "title": "Bank of America explores XRPL settlements & THESE tests quantum defense - Cryptonews.net",
@@ -36030,7 +35783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "41901c802938cac1": {
    "title": "XRP, ADA and SOL Stay Under Pressure as Key Resistance Caps Gains - www.tokenpost.com",
@@ -37718,7 +37471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "456dc6cb7188682c": {
    "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz",
@@ -38495,7 +38248,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "6de3652aab704eae": {
    "title": "Lauren Belive, Ripple - Investment Reports",
@@ -38649,7 +38402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "5c41f4b760eb88c0": {
    "title": "XRP Ledger Completes Quantum-Resistant Signature Trial With Four Key Swaps, No Network Downtime - BigGo Finance",
@@ -38706,7 +38459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "0b27fa349abc04ca": {
    "title": "Avalanche (AVAX) Price Today | Quotes & News - Moomoo",
@@ -38842,7 +38595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "344d3a153ce9ee28": {
    "title": "Dogecoin Futures Open Interest Rises 5.73% as Momentum Stays Weak - www.tokenpost.com",
@@ -43623,7 +43376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "8409f560d110f79c": {
    "title": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development - TradingView",
@@ -46713,7 +46466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "f1d7f0f91e45f4a2": {
    "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -51609,7 +51362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "f64f8a53eee72d5d": {
    "title": "Bitcoin Bottom May Depend on Dogecoin and Shiba Inu Hitting Zero: McGlone - Analytics Insight",
@@ -54404,7 +54157,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5da2a9077bff1a6e": {
    "title": "S&P 500 Forecast: AI Stock Selling Caps Rebound Ahead of Fed Decision - FXEmpire",
@@ -57028,7 +56781,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2dad2987179a594b": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Mainline Media News",
@@ -62377,7 +62130,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2772cb8ee88b47c6": {
    "title": "Gold loses momentum to near $3,750 ahead of Fed rate decision - FXStreet",
@@ -62546,7 +62299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 15
   },
   "3c8ff5ea222395ea": {
    "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
@@ -62789,7 +62542,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ac454d570d922b6d": {
    "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - Nasdaq",
@@ -63003,6 +62756,137 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "503a85954158182c": {
+   "title": "Solana Could Beat Post-Quantum Security Deadlines, Anza CEO Says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQak1lREFDVVhkaG0tSnRMb09pVFd0NlptNy1QeEJvRTIwdHl4ejB0Qk8wUzJuZ1FRZXlSODU5MWNWSDRZckdZTjN0NmdUR2lNeFd5LWVLcFNUZXNzZ0IzbFV6TXh6M0ZVeWJJUFZVbmZIZ3AzR0dSNC10UGplbmlRa1U4M1RFOHI0dUNCSU91RDBkdmpxTVdfd2trdnRZbERjV3NDSzhWdHlHSTRLMUtsR0xVQ2NzOURMOXVsSU1weFl4QnN6?oc=5",
+   "summary": "Solana Could Beat Post-Quantum Security Deadlines, Anza CEO Says TradingView",
+   "published": 1796759038,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796775064,
+   "id": "503a85954158182c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfb2210e4125a04e": {
+   "title": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019 - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VV3VwSWx2c0R2WDRQU2lzUVNJUmZNYVEtVmtpVVJiWU16NkkzaWY3VTM5Nll3ZU0zakVDS3lzNloyMGtRVW4xSGhIRU9RTTAyeFc1RUkzc3daRVF4MlNFNDR3WEV5SVFreUdZMElhYklpQQ?oc=5",
+   "summary": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019 BeInCrypto",
+   "published": 1796756031,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796775064,
+   "id": "cfb2210e4125a04e",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "92ee5ffdc83aadfd": {
+   "title": "Is Cardano ever going to have a breakout moment? - finchannel",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOENnQ1NRZFU5NEg4SkZSd2E0NmJtS1FzYUdoM24xUXl6alg3TzM2Tk1kb3hnNVlEYmNHOHA2MVVLWUpyQXJqYjhHNmFOM0YyOWJQS1hWWVd3LVVNS1dtRVJveEt5ZkQ3ektIeTlMMmJWbThLU04xamhXYzZWM3lGdjRDMG1RZVFYbWJlNUFseWhrQUtQbGhzWQ?oc=5",
+   "summary": "Is Cardano ever going to have a breakout moment? finchannel",
+   "published": 1796774695,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796775064,
+   "id": "92ee5ffdc83aadfd",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65b9e4f3b6627f9b": {
+   "title": "Dash (DASH) Quantum Upgrade to Finish by March 15, 2027, Team Says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYVRhcVJNRmFTWjF4NTNhUDhtdU1oNHRWWjdkM1ZrUi1RdTVmeTRKN2pXLWVxVExva0hFbk9nSWtGdHhLTnBkcjZSUGo4bXI5aWNvcUxHSHpFQQ?oc=5",
+   "summary": "Dash (DASH) Quantum Upgrade to Finish by March 15, 2027, Team Says Cryptonews.net",
+   "published": 1796763253,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796775064,
+   "id": "65b9e4f3b6627f9b",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c542040fa8ab779": {
+   "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HSnVLZm45TWdyem9jWF9xOXBCMGdKSkFLd04tVnNMNkNEdVJ2SWNKeVZRVmU5b25TZm5aWUg3WE9IazVVa2NMa2xHR0RfbnJFZDJkdm9mX3BxbXpEOHB4cWM2ZHVuS2lzckRCR1d5YkE4UDl1X3lhemFHWFA?oc=5",
+   "summary": "1 Metric That Makes Nvidia a Screaming Buy for 2027 Nasdaq",
+   "published": 1796772000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796775064,
+   "id": "4c542040fa8ab779",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7d3e2bc874511b97": {
+   "title": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVV8wM3JRR0hJWktMa0VwYnFBYnRZb3dxRUtvb0RXRmh0amVNenhweTB4NHgyRTBtVEl3bm9jT0pldFc5eGRPakhKSVh5UldkOFlJdVdKZy1tb2poM295cGI4S3FmVkhld3RHdDZPOEo2ZEoyX1kxSGt1bGF0blFSR3c0SDhJTVNUeGtTamtYdnFBUEtJTnRSTWhB?oc=5",
+   "summary": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? Yahoo Finance",
+   "published": 1796754002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796775064,
+   "id": "7d3e2bc874511b97",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ff160990c91ccc0d": {
+   "title": "Fed expected to raise interest rates amid persistent inflation, cooling labor market - The Center Square",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObURTVGhDNHg0bUFieURXNlJLS1d3elNOWGNBcll1SFkyMlFrOGRPSFUzd1VjZmFhc29iSlVCcTNNeGJzemp6OFdmdUxWSDVQbksxX01URFV1WVVvaTdPN3hGZFMtVDVScWNyRjBVZHFzSmNYWVVNWks3YXZCTmpqemtBcVlUWkRmNC03T3o4ZzhjMFg10gGaAUFVX3lxTE45ZFZvYTdzYi1hSlBFR2plY0NyVFpEaVdrcmxELXdHMFlrcXR6QmcwbzZSS2RGYWhyclQ5VkxkVGJrdjdGdUR6Nmhsby05SXA3eXlnRlgzR0h1cDJpcjMwRGtXNHdyWjJNRmVwRDBYakc4d09KZ1NVWkRjY0k4S2ZCLTVkaE1VSXVZV09nb0F3cnVlZFVVelZ0RkE?oc=5",
+   "summary": "Fed expected to raise interest rates amid persistent inflation, cooling labor market The Center Square",
+   "published": 1796757840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796775064,
+   "id": "ff160990c91ccc0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
