@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 547.96,
    "entry_ts": 1796848276,
-   "checked": 1796848276,
+   "checked": 1796849471,
    "reason": "„Chainlink falls 16% as liquidation risk builds near $7 - Crypto News“; sentiment LINK −0,25 (5 zpráv za 24 h); trend: cena 7,330 $ pod 50h průměrem 7,334 $; RSI 14: 43",
    "quality": 65,
    "trend_ok": true,
    "suggestion_id": "155",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.38,
-   "last_price": 7.33,
+   "unrealized": -5.92,
+   "last_price": 7.404,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -9980,14 +9980,14 @@
   ],
   [
    1796847060,
-   1993.8
+   1987.88
   ]
  ],
  "next_id": 146,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796848857,
-  1993.8
+  1796849471,
+  1987.88
  ]
 }

@@ -1,81 +1,5 @@
 {
  "articles": {
-  "3b0dd53541f37a8c": {
-   "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-   "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-   "summary": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
-   "published": 1796676062,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796676650,
-   "id": "3b0dd53541f37a8c",
-   "score": -0.782,
-   "words": [
-    "slump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0d65744bd56de8a0": {
-   "title": "Was Bitcoin's Crash Driven More by Leverage Than Direct Selling? What BTC's Futures and Spot Trading Data Reveal - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNY3p6S2JIVTRjaXZWbzFhUGs4WFB6emZBWUdIbGZSX25XakRoWlRDQnlRY1ltTW8wWWExeUJhUmFpWjU0ZEdKZUtCZGc2d0hUa0tkMmxTUjloMXNYbnlzcUNuaW55UHNOR3FFb0Z3LTBqS0JGZzlPeXJLWjBwWHd3cV9vTmxFd0VzbmxhSHJQbVRBR1MxbS12LXZ4UDMtWVE0eFhZRDcxSDN1ZURxWWVRbWViRDJka1BDODlqZVRFaGlBUHFKem5XWUdodF82eUFXaWVEd2tUdGJvYVE3aV9Wa0x3VHhTZnJJS0NkRVMwQWdSWTNNMlNXeVA0VDk?oc=5",
-   "summary": "Was Bitcoin's Crash Driven More by Leverage Than Direct Selling? What BTC's Futures and Spot Trading Data Reveal 24/7 Wall St.",
-   "published": 1796676420,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796676650,
-   "id": "0d65744bd56de8a0",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f23035619de4b6c2": {
-   "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeEJ5OHdERGJCeEVuYkRvM3hvUlB4dXlBQTNhZGlXY3c0NmxpTU8yNHRpWmlnUWkxMzZnVXJZdWdxNnU0cnFOUUhoM0tZOXM2aUNBMFB5VW1oN1otR3BrRm94Tk45MTJKdzFBMlJYUENCNUZxLWJMb3I3QnBaMldaa3dVOW8wU2lLbkxsd0UweVp4dmR2WmdsX2JLeGw5QXRnNHFhQ0xRVGtxR1B2Z2NKdTlLMA?oc=5",
-   "summary": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act The Block",
-   "published": 1796676060,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796676650,
-   "id": "f23035619de4b6c2",
-   "score": -0.782,
-   "words": [
-    "slump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d7c13df5fc528f91": {
-   "title": "Prediction: This Is How Nvidia Stock Will Do in 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHRINldVcjRpN2pyZDZtSEkzTDgyVkdnVVRCWGRvZm1Ub0xLSm9sRE40b1N1NWRWVGNsVXZnTm9WenliLXpoQ3hnQ2prRk5oWEFzWmJzVXNvQ1hPcXVJV0VvcExVQ01rNzlXMlNUWEpjR00tbFNDQTlpajJQYTVCOWtlV2wtZ0xKQU5qT1Mwc1g1WkJscWlRZ3V3?oc=5",
-   "summary": "Prediction: This Is How Nvidia Stock Will Do in 2027 The Motley Fool",
-   "published": 1796676061,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796676650,
-   "id": "d7c13df5fc528f91",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "bf3690aaa301105a": {
    "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey’s prediction market challenge",
    "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
@@ -95,40 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "71815d1bb0a7b3bd": {
-   "title": "eCash to GBP (XEC/GBP) Today | 1 XEC to GBP Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50QzVGRmpDMm5BdXZ0MmY1MEZ0UnFBdVhqN3pQT1ZTRENrVUtxdXpjVlVVWF91RDRyN0ltLWh3UHoyZ1hBa3VrYWhKZlFPM19ENjA0TW90TGI?oc=5",
-   "summary": "eCash to GBP (XEC/GBP) Today | 1 XEC to GBP Live Rate & Calculator Binance",
-   "published": 1796676575,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796677276,
-   "id": "71815d1bb0a7b3bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
-  "424e7ca9cb88ea94": {
-   "title": "Crypto Licence Poland: Budget, Team and Timeline - Global Advisory Experts",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnFSakhtYm4zaTV3Y1dCeGxLVTlLdjlvRFBfNHlDQm9MTWwzaDRzYmxvcXJxQWpFZVRIbnN6THRwbUxxcEVrMWQ0MkZQWlhRNHBjMlp4TlB5b0VSNE05OEJWNl9OSXg5a2xPUmM2Wk5tcEZkWHRacUZoWXpnbmZzVWdfYmJ5aHZsRS1CT2pR?oc=5",
-   "summary": "Crypto Licence Poland: Budget, Team and Timeline Global Advisory Experts",
-   "published": 1796676336,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796677276,
-   "id": "424e7ca9cb88ea94",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "25eea6eb47afe726": {
    "title": "TD Cowen says crypto slump unlikely to pressure Congress on Clarity Act - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Wl8wUGlNNnpPTnhxMkhqYTZqclJyRWt4UnRxRlVhOXJUVkZHVVI3bGVqR0VWS2FRei1leXFYVUdCZmFld0ZkcFNCTTh3VEx4bW1NcXZONTRRT0hkYTcwRnp4MFdkbHpPMmVGR1R3?oc=5",
@@ -145,62 +35,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "908249437f86878f": {
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
-   "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder CNBC",
-   "published": 1796676139,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796677276,
-   "id": "908249437f86878f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52613c14ec39d910": {
-   "title": "Kalshi Traders See Near-Certain December 9 Fed Rate Hike - DeFi Rate",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51Qm5YdVJ1WU5Wb3RRbF9hTkk0N05vS2UzUUxpOGhKYUdmdXFmamhxR1JoTnBOY2tCSTNXZXZHSkV6bDRTdUhTOWZad2V0Z2lDN1VGeTJxSC02b213ZEtETTVwSkd5cTBUcDFsZ3pKWkdpQQ?oc=5",
-   "summary": "Kalshi Traders See Near-Certain December 9 Fed Rate Hike DeFi Rate",
-   "published": 1796676233,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796677276,
-   "id": "52613c14ec39d910",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "9cc763e6f2242ede": {
-   "title": "EOS Climbs 16% In Bullish Trade",
-   "link": "https://www.investing.com/news/cryptocurrency-news/eos-climbs-16-in-bullish-trade-5071725",
-   "summary": "",
-   "published": 1796676361,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796677871,
-   "id": "9cc763e6f2242ede",
-   "score": 0.8,
-   "words": [
-    "bullish",
-    "climbs"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -224,27 +58,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5bcd2070c5293c08": {
-   "title": "Can Michael Saylor's Strategy Survive an Extended Bitcoin Crash? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjk0dV9PZkdJLUx5aUkzRUlIQzg1Qzg2U0plUjJHMWNqTWVaUHNHWGpKdjh0NGI4bXNQUmgtTjhpYW1YS3dKWTR4dFREQ2JYcHlrWXBEX05rME11Q1NEc2ZJOFhLZ2VaX2tmRnRPNkdEaUlDRDZQMUVadFQtNkFybW9RWWI5VXJpLUVIenpoT25KbHZkdVVXYm9tejFfMk8waHZrQ29MS1RqMVpJQktiaVFjZld1NEhLSkxUY0lUT1d0QQ?oc=5",
-   "summary": "Can Michael Saylor's Strategy Survive an Extended Bitcoin Crash? Benzinga",
-   "published": 1796676306,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796677871,
-   "id": "5bcd2070c5293c08",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "138173501da46c6e": {
    "title": "OpenZeppelin and Bitmine Launch Open-Source Tokenization Stack for Institutional Ethereum Deposits - FF News",
@@ -5752,23 +5565,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c44e05e42b9d95d3": {
-   "title": "Catecoin (cate.meme) Price (CATE/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hMzZPZTVKS0sxenl1WTUzdl80azktV0ppQUtRa1I0bEVaNnJCeGRlWVBmc0FRVHBlUGZ1SmU3RkRORG0xQ2FCdHI3eG5tVXZFSW5LSmVsUW91WGpOZEFPdw?oc=5",
-   "summary": "Catecoin (cate.meme) Price (CATE/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796676540,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796709062,
-   "id": "c44e05e42b9d95d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "320dc21e6e3b35c6": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Springfield News-Sun",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZkhRdVZoYm9MRkRxaC1UcHB6X3FyX1ZwVWE5cWYyOXA3NWUxMEstbXdfalQ0dHhQR3JqbG51a2xCOS1ZQTNfdENHazZ5RnhrSmxHbkotZGx1Y2ZhdHNVb2czVWFNMVRrX1BzaHFfMXYzWDNvWFNGY1ZpTHdrUjh2YzdNajAwRlJ1WkZBVUh4T0VPXzZ3dUFILU8yWmMwNjktc1hFVnBrcnBaNWg4WTh0Q1UtSVZfOGhoVG5WUVNsUjBvSVBMNjhFYzUzVW1VZmNMYXZqaUNGeHRlcjlxTXdRNkkxLVZsd1JjN0w0STM2bUpIWVZNT0JYM1BJY1FWLWZBTHJaNTJmT0w2Tjg?oc=5",
@@ -6709,25 +6505,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7baa3377c56dfb54": {
-   "title": "Grayscale Ethereum Staking ETF (ETHE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVW92S0ZQTjJyVlc3OThnZGV6YUhrX2FmVExGUlkweXZiTDVuNlR5U09rVWlsb3VkSGxjUmkwSDlOamotc2MzMTQ1QlVKS1RDUWc?oc=5",
-   "summary": "Grayscale Ethereum Staking ETF (ETHE) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "published": 1796676591,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796712659,
-   "id": "7baa3377c56dfb54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "273d4538daa42914": {
    "title": "ETH price range on Dec 8, 2026 at 1am EST Prediction Market - Robinhood",
@@ -12668,23 +12445,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "5541f9b8c48bad14": {
-   "title": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Jdk9rQmZxUU9CcHRBakpHa25vMHVPYjZ0ZUdjQlZpZXlPSGJqdkl0SVdadXpyQUF6YnUwQUJyWHpkcTlvYkpGeE1pMDhmZDBWWnpIYU1CYXo3M1laSVFJUzB3?oc=5",
-   "summary": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator Binance",
-   "published": 1796676575,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796731868,
-   "id": "5541f9b8c48bad14",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "98702403f057026d": {
    "title": "Nvidia, AMD, Bloom, SpaceX, GameStop, and More Stocks That Explain Today’s Market - Barron's",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcnlVdFo2NVU0OFdLUFc1ZHlGM0hmQXlhNDBJVzlxTDVMSHl2alNsVkY1X3FaUGNXQ0k5YmVIVUNxRGJVbHJwS0NMaXpJUjdYX2JyTmZoY0hvVGFxaVFSWHJKT054TGpEX3VodWVGYl9TNlplVFBGMXpGX281WnphZ1Rodk9SOWZDXzE5NkFFVEFFUGJ3QzV6SE5OaHlJWFZ2ZUFNVV93b3F0QV9RUjJjTERIZENTbFdf?oc=5",
@@ -15904,27 +15664,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5f05b38b6fb09392": {
-   "title": "Notable Activity in Bitcoin, Ethereum, and Solana: 7-Year-Old Wallets Become Active! - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zdDdGYmNVeDBSbFBoQjUzaGRKRzducjFnQ3NXUkxoZHdMQ0s3UDJ0aUV4SWRQUU1mTzFoek5qRWlTQ3JrbERYTURjRTl4QmZGcEtiQlhXYw?oc=5",
-   "summary": "Notable Activity in Bitcoin, Ethereum, and Solana: 7-Year-Old Wallets Become Active! Cryptonews.net",
-   "published": 1796676639,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796737860,
-   "id": "5f05b38b6fb09392",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -21529,23 +21268,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0f281ef26c650081": {
-   "title": "Decentraland to PKR (MANA/PKR) Today | 1 MANA to PKR Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HOWlFRndILXhnMTNDT0VDS3Ntb2RidUR6WWFXM1VGVmFTa0Z6Q0c0Q05rUW5iaW05bnZIVEJsbl85NVJZbDQzSHJkZGVtQW5tTzIwVHpDMkdGZ0U5R2w4eTNn?oc=5",
-   "summary": "Decentraland to PKR (MANA/PKR) Today | 1 MANA to PKR Live Rate & Calculator Binance",
-   "published": 1796676575,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796750459,
-   "id": "0f281ef26c650081",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "4039c4b70a4ed397": {
    "title": "Memecore (M) vs. Other Meme Coins: How Does It Compare? - OneBullEx",
@@ -32647,7 +32369,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -35008,7 +34730,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "b96eb841b8a8ca54": {
    "title": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate - CoinMarketCap",
@@ -35313,7 +35035,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "c00440b66eeeb176": {
    "title": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers - bloomingbit",
@@ -36292,7 +36014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -38757,7 +38479,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -40376,7 +40098,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -41333,7 +41055,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -45136,7 +44858,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "bc1b67da72770ab8": {
    "title": "Futures traders’ picks: Dogecoin coin-margined long share falls 2.06 points, Solana rises - www.tokenpost.com",
@@ -45751,7 +45473,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a88c8297d270884e": {
    "title": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown - NBC News",
@@ -47954,7 +47676,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "384e012001cfe629": {
    "title": "Naira Plunges to N1,358 Per Dollar at Official FX Market - Business Post Nigeria",
@@ -49368,7 +49090,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "61ef36339aa2d9d6": {
    "title": "Convert 100 ARS (ARS) to AVAX (Avalanche) - Bybit",
@@ -50930,7 +50652,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "fa09eb3768e2ec3f": {
    "title": "Crypto Is At EXTREME FEAR... And The U.S. Just Opened $11 TRILLION In 401(k)s To It | Cardano Feed - Howl.Link",
@@ -55646,7 +55368,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c1c1744de5d2e62": {
    "title": "ZetaChain Targets Midnight ET for Solana Migration",
@@ -56522,7 +56244,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -56822,7 +56544,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 4
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56839,7 +56561,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "68149bed4f457009": {
    "title": "Google Says Hashing Bitcoin Addresses Offers Limited Protection Against Quantum Attacks - Wisevoter",
@@ -57467,7 +57189,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ba602d17163e9612": {
    "title": "Trump emailed Fed officials urging rate cuts ahead of Wednesday's expected hike - NBC4 Washington",
@@ -57827,7 +57549,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "f9c7301f04d6bd92": {
    "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - khbs",
@@ -57863,7 +57585,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "6d91d339cc4ac6d8": {
    "title": "Fed raises interest rates by quarter percentage point, projects at least two more hikes next year - Yahoo Finance",
@@ -58758,7 +58480,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "35fb675110022752": {
    "title": "The Fed raises rates. What consumers can expect to pay after new hike - Detroit Free Press",
@@ -58866,7 +58588,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "3b8c7a84bdb6ba12": {
    "title": "Fed reaction: Are more rate hikes ahead? - Mortgage Professional America",
@@ -59104,7 +58826,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "907a87982d8eaf25": {
    "title": "United States dollar - Litecoin (USD - LTC) price chart - Business Insider",
@@ -59250,7 +58972,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "18fada8993e19e90": {
    "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
@@ -59650,7 +59372,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "cfb3e46c99738600": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - KTVO",
@@ -59669,7 +59391,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "2bd79ce90c77b7e3": {
    "title": "ChatGPT Can Cut Off Chats That Raise Violence Concerns",
@@ -59958,7 +59680,322 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 4
+  },
+  "744bdb3581d694ac": {
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
+   "published": 1796849164,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796849471,
+   "id": "744bdb3581d694ac",
+   "score": 0.0,
+   "words": [
+    "upgrade",
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c8f43949e3ad4e42": {
+   "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
+   "link": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+   "summary": "Midjourney says its new image models handle longer prompts and paragraph-length text. The redesigned site is rolling out gradually.",
+   "published": 1796849104,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796849471,
+   "id": "c8f43949e3ad4e42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a52232c642118d9e": {
+   "title": "COVID cases are rising — with a new variant that’s ‘primed to infect more people’",
+   "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+   "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
+   "published": 1796849100,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796849471,
+   "id": "a52232c642118d9e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3d1ab6ac36598b1": {
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ05HN0tzQmQ2Wm1lR3pxSzB0ZFd1R0IyVWw3ZEpaeUkteENTNXQzZHA4aFhhampyVG1DaTN3Q056TEpseWI4cWZhZ19XWXk0dkh5b1JhM3Z5aDdDakR3SENNQWluRXpBTFJhWWJRMUR3cEZidDNKcGhzYWVnZ25pVzk4NFQ1RDFQcnc?oc=5",
+   "summary": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade Decrypt",
+   "published": 1796849164,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796849471,
+   "id": "e3d1ab6ac36598b1",
+   "score": -0.291,
+   "words": [
+    "upgrade",
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3cada782d3355e4b": {
+   "title": "How Long Did Dogecoin Take to Recover From Its Previous Bear Markets? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMGhJalVjRDdZaFBEeVBteFdoNnplbXJGckN5eERTNjlqQnlCekdPeVEwQU10NlNudDdWd1dNRFo5RDd1SzB4Q3VWZFNCRXhYRm05Q0hNanF5aEN6c1F1WTZtdkYxeWtOWks5TXBMSFFxVTY4WXNtSGp6R19uY1h5TkxsdVMzeHZGaWc2ODRJRV9QMENmOHhzNGYxSk5URDI4dkN6eVluMkhCRW1TOFhnZnpvRHpFbmE1OXdWUFN6d1ZiM0x1cGc?oc=5",
+   "summary": "How Long Did Dogecoin Take to Recover From Its Previous Bear Markets? 24/7 Wall St.",
+   "published": 1796848980,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796849471,
+   "id": "3cada782d3355e4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e24eaea3f3c5f8bc": {
+   "title": "Cboe and Ondo Finance Agree to Explore Joint Tokenized Market Initiatives - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1pNYWZVZnBSWnJ5dnRZbUhScHNnNWVPYjhWX0trZ2FwNzRNemV2amxELWY2SXBHRlY2NTJ1cDVmT0JicmFzRjFTMXRPUldQTTYzVVZ1Wktkd0VUclcyNnVXY21peFFGVmNhVXZwbU0xTUJtUThtQlB6NEZGM0ViZDhZMmg1OG5MOFA1UmxR?oc=5",
+   "summary": "Cboe and Ondo Finance Agree to Explore Joint Tokenized Market Initiatives Wisevoter",
+   "published": 1796807280,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796849471,
+   "id": "e24eaea3f3c5f8bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b62e00af4ced51a": {
+   "title": "Lido Finance Migrates 4.2 Million ETH to 0x02 Validators in Curated Module - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFRGY0Y3dmsyWjZJVURwQVlRdWdKYllUQ0NRNjVEdEwxUGJ6eWRVSzNIcGJDaW9lVUhoYl96aXVLWWV3dkEzR0Y3VUtUV2g1VkZ6Uzhwb2hJbEZ4X2tXSExLcDdlZ3Q3Y0dwY24ydzFNX0xsdnEyOXNER0dnS052eHIxdE9lRm9YRnFrR0NDekhWOUQ1ODBj?oc=5",
+   "summary": "Lido Finance Migrates 4.2 Million ETH to 0x02 Validators in Curated Module Wisevoter",
+   "published": 1796812200,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796849471,
+   "id": "1b62e00af4ced51a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3c8e791c54d96e3": {
+   "title": "Andorra vs Mallorca - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG1QSl9TOVF2Vk1oRHotLWxMVGtJNXNRMlNBV09yNEdfcEh2MkxPNGNwSWJCR0Fwdm1VNFJCRGhDZEt1MkQ3dWQ3SV9XWm4wTlJ6RmV0dVRFd2g5UzRHNWNwSjRVM25mOHFJYWk0YklFMU1vSzJ6VFJQbFJmV0RhN3BFYWF6UUthaTEwLTFVaWI3YWxLZ3hMTnRXalc1VDJOWXRNVGlTS3RiYWNzZnA4bGJ0eEd0STFSRkQ4T0t6SQ?oc=5",
+   "summary": "Andorra vs Mallorca Coinbase",
+   "published": 1796849194,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796849471,
+   "id": "e3c8e791c54d96e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a97091de4d07816": {
+   "title": "French Bill Seeks 5-Year Prison Terms for Privacy Coin and Mixer Users - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjBIazM1T2NLZ3N0a2tTYURFbkhJUDVlS3VlcWNjcUF2dkhUYU1kZWRfOE94blBqanhLN09ETzQ3RTNZZ2FKbEFjQ0RIaFRJRjA2VUUtbWFaSm9FMEFSaVIwZWdRYW5VRUtSbnFfU2R2MzBDdE9UelpaVDJ6VjBoMk5CajV1SzEyYWRuUHEwYzZjZnBPYlgwakEwb3N4UlJHdkJhdV96SmhsT2cyWFE?oc=5",
+   "summary": "French Bill Seeks 5-Year Prison Terms for Privacy Coin and Mixer Users Bitcoin News",
+   "published": 1796849391,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796849471,
+   "id": "3a97091de4d07816",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "376e8720547dfbb4": {
+   "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbWxrZl9lV1dVcXlxNEdtRTNGYnlSSFlCT3Y5cU1LVmZCT2cxVVlEOGVrOS16M3lCaF9POEJUQW9XSVpfZlVsNFBvUE1ScElPZl9hbVowVU1pY2JlU0hhQjMtcGRnT0dfQ1hPSWd2UTJjbm0ycW8tSGQ1ZmI5N3ZGdmVlOA?oc=5",
+   "summary": "Fed votes to raise interest rates for second time this year in bid to curb inflation The Guardian",
+   "published": 1796842980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "376e8720547dfbb4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45f951a7f193627c": {
+   "title": "Fed rate hike will impact credit card users, but you can get proactive about it - WLWT",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTdiYlUtNmZmUXhRUFFpQ29qS0s1dDFRUmY2SkVva2J0ejh1bUZ1MHkwcldRTVFyZS0wX2hab1hMUnZFMjhCRWZUNmtHUHJnUWpMT0cwTmhWR3ozaGFzTFFMZFd4TkZIVmFPakRrVS1aZzlKakY0N3hiRmhfb3EzVXJhemE?oc=5",
+   "summary": "Fed rate hike will impact credit card users, but you can get proactive about it WLWT",
+   "published": 1796846844,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "45f951a7f193627c",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
+  },
+  "e53c5c3167fdac33": {
+   "title": "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOVM4VzhJLVZXemR3cUZnSHVNVGtEUno3Vk51MzNFek5USS0wakZlRFpXTHpPZ2dDTENocDlRZFZjVkpkNVBqZEZqcllBYi1xY0k3YzR6b2c3dWRWQmxzQVV5Zm55OGpKZi1QcGlDdlQ5Tk5oU2c?oc=5",
+   "summary": "Stocks Slip on Unanimous Fed Rate Hike Nasdaq",
+   "published": 1796846340,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "e53c5c3167fdac33",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d70d0f13ddf7e9e6": {
+   "title": "Fed unanimously raises rates; Treasury yields pull back - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
+   "summary": "Fed unanimously raises rates; Treasury yields pull back Yahoo Finance",
+   "published": 1796847955,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "d70d0f13ddf7e9e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2107cfc254215da9": {
+   "title": "What the latest interest rate hike from the Fed means for your wallet - CNN",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
+   "summary": "What the latest interest rate hike from the Fed means for your wallet CNN",
+   "published": 1796849099,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "2107cfc254215da9",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d654297575de9ad5": {
+   "title": "What Smart People Are Saying After the Fed's Rate Hike - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDVRbWg5SDN2a2I4ZXVvUVc0eWN0ZWNUZy1Hcng2YzRRV295cFV0UndMcmw2NmVuNmpobVpDNHhiSzdRUWhKUU03V3JrbDRKU21xOXJJa0VHRWFJTWFLVUV6c1dwUVduMHlfSmY5M1B4a1NMT2RMX3VPbmhDT3RLVklrMHJ1a0pLeE1QSS1MN0w4cVZTa1E?oc=5",
+   "summary": "What Smart People Are Saying After the Fed's Rate Hike Business Insider",
+   "published": 1796849160,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "d654297575de9ad5",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bac950b3f4d8a539": {
+   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Audacy",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGphMG02aFJBYzNZbWhBYUc3T2FfV19oN0pNMVpqeWdrbE0zNElZS1gxZkNGQmJ1Z25ZZ0IxVWdRQTNnN2Nid0F1TjN6ZFUtYjBBNVNrNmVaZEZzdnFSajl3cTZiZWtGX0hHeGFBZ0wwc1pYcm1xWXl1ak5LV3ZZVHVvRnpkbWk0LXFHNlo3SThfSGxMckNTSXktQkV4aFI1YzhJV3hJTVkzc2JrWWVlRE5iYkhQOXp3SkhDOVN2UUp2OXM?oc=5",
+   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Audacy",
+   "published": 1796843880,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "bac950b3f4d8a539",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
+  },
+  "dcb9f358a452bf87": {
+   "title": "Fed Raises Rates to 4%-4.25%: What It Means for Mortgages - The Mortgage Reports",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVE9VR1M5Q0hZN3lNVHVMMGZTdEtYYUsxLWVkalUxdnVFVFR0dWx2NzVSX25yTEhESlF0bktqN2ZMYTFHVzM4MnUyYTgzUHYzSVBkcDlDRVVQN3Q1VUk2UUFva3hiWHNaUmFwZlBIMzFXTlJrQXhJY29tcjQtMVc3amZ1SHZKT2Zob2xGZQ?oc=5",
+   "summary": "Fed Raises Rates to 4%-4.25%: What It Means for Mortgages The Mortgage Reports",
+   "published": 1796848896,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796849471,
+   "id": "dcb9f358a452bf87",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
