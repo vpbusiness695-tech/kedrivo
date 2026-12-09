@@ -1,59 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 43,
-   "coin": "BNB",
-   "direction": "long",
-   "entry": 460.64,
-   "sl": 455.69322290279666,
-   "sl_initial": 455.69322290279666,
-   "tp1": 468.06016564580494,
-   "tp2": 470.53355419440663,
-   "tp": 470.53355419440663,
-   "qty": 4.216287238786408,
-   "qty_open": 4.216287238786408,
-   "risk_usd": 23.56,
-   "notional": 1942.19,
-   "entry_ts": 1796839862,
-   "checked": 1796842883,
-   "reason": "„BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly“; sentiment BNB −0,04 (4 zpráv za 24 h); trend: cena 460,64 $ nad 50h průměrem 450,12 $; RSI 14: 61",
-   "quality": 92,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -15.61,
-   "last_price": 457.26,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly",
-   "fees": 0.971095,
-   "slippage": 0.388438,
-   "funding": 0.0,
-   "funding_ts": 1796839862,
-   "trailing": false,
-   "atr": 3.297851398135547,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.2 ATR"
-    }
-   },
-   "base_risk_usd": 23.56
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -2490,6 +2437,64 @@
    "gross_pnl": -10.67,
    "pnl": -11.96,
    "r": -1.0
+  },
+  {
+   "id": 43,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 460.64,
+   "sl": 455.69322290279666,
+   "sl_initial": 455.69322290279666,
+   "tp1": 468.06016564580494,
+   "tp2": 470.53355419440663,
+   "tp": 470.53355419440663,
+   "qty": 4.216287238786408,
+   "qty_open": 0.0,
+   "risk_usd": 23.56,
+   "notional": 1942.19,
+   "entry_ts": 1796839862,
+   "checked": 1796842883,
+   "reason": "„BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly“; sentiment BNB −0,04 (4 zpráv za 24 h); trend: cena 460,64 $ nad 50h průměrem 450,12 $; RSI 14: 61",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 457.26,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly",
+   "fees": 1.931762,
+   "slippage": 0.772705,
+   "funding": 0.0,
+   "funding_ts": 1796839862,
+   "trailing": false,
+   "atr": 3.297851398135547,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.2 ATR"
+    }
+   },
+   "base_risk_usd": 23.56,
+   "exit": 455.69322290279666,
+   "exit_ts": 1796843100,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -20.86,
+   "pnl": -23.56,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -3292,6 +3297,10 @@
   [
    1796839295,
    2340.54
+  ],
+  [
+   1796843449,
+   2332.59
   ]
  ],
  "next_id": 44,

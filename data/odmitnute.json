@@ -1,123 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 142,
-   "coin": "AVAX",
-   "direction": "long",
-   "entry": 5.84,
-   "sl": 5.769839111093503,
-   "sl_initial": 5.769839111093503,
-   "tp1": 5.945241333359746,
-   "tp2": 5.980321777812995,
-   "tp": 5.980321777812995,
-   "qty": 246.54551343898558,
-   "qty_open": 246.54551343898558,
-   "risk_usd": 19.3,
-   "notional": 1439.83,
-   "entry_ts": 1796839862,
-   "checked": 1796842883,
-   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,40 (9 zpráv za 24 h); trend: cena 5,840 $ nad 50h průměrem 5,714 $; RSI 14: 61",
-   "quality": 93,
-   "trend_ok": true,
-   "suggestion_id": "150",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -12.84,
-   "last_price": 5.792,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
-   "fees": 0.719913,
-   "slippage": 0.287965,
-   "funding": 0.0,
-   "funding_ts": 1796839862,
-   "trailing": false,
-   "atr": 0.04677392593766509,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "makro událost ±30 min: Fed – rozhodnutí o sazbách (FOMC)"
-  },
-  {
-   "id": 143,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1510.49,
-   "sl": 1489.6498448779928,
-   "sl_initial": 1489.6498448779928,
-   "tp1": 1541.7502326830108,
-   "tp2": 1552.1703102440144,
-   "tp": 1552.1703102440144,
-   "qty": 0.4206906521193802,
-   "qty_open": 0.4206906521193802,
-   "risk_usd": 9.65,
-   "notional": 635.45,
-   "entry_ts": 1796840460,
-   "checked": 1796842883,
-   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,06 (74 zpráv za 24 h); trend: cena 1 510 $ nad 50h průměrem 1 448 $; RSI 14: 68",
-   "quality": 67,
-   "trend_ok": true,
-   "suggestion_id": "151",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -2.92,
-   "last_price": 1504.6,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
-   "fees": 0.317725,
-   "slippage": 0.12709,
-   "funding": 0.0,
-   "funding_ts": 1796840460,
-   "trailing": false,
-   "atr": 13.893436748004797,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "makro událost ±30 min: Fed – rozhodnutí o sazbách (FOMC)"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -9021,6 +8904,134 @@
    "gross_pnl": -8.66,
    "pnl": -9.67,
    "r": -1.0
+  },
+  {
+   "id": 142,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 5.84,
+   "sl": 5.769839111093503,
+   "sl_initial": 5.769839111093503,
+   "tp1": 5.945241333359746,
+   "tp2": 5.980321777812995,
+   "tp": 5.980321777812995,
+   "qty": 246.54551343898558,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1439.83,
+   "entry_ts": 1796839862,
+   "checked": 1796842883,
+   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,40 (9 zpráv za 24 h); trend: cena 5,840 $ nad 50h průměrem 5,714 $; RSI 14: 61",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": "150",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 5.792,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+   "fees": 1.431177,
+   "slippage": 0.572471,
+   "funding": 0.0,
+   "funding_ts": 1796839862,
+   "trailing": false,
+   "atr": 0.04677392593766509,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "makro událost ±30 min: Fed – rozhodnutí o sazbách (FOMC)",
+   "exit": 5.769839111093503,
+   "exit_ts": 1796843160,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.3,
+   "pnl": -19.3,
+   "r": -1.0
+  },
+  {
+   "id": 143,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1510.49,
+   "sl": 1489.6498448779928,
+   "sl_initial": 1489.6498448779928,
+   "tp1": 1541.7502326830108,
+   "tp2": 1552.1703102440144,
+   "tp": 1552.1703102440144,
+   "qty": 0.4206906521193802,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 635.45,
+   "entry_ts": 1796840460,
+   "checked": 1796842883,
+   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,06 (74 zpráv za 24 h); trend: cena 1 510 $ nad 50h průměrem 1 448 $; RSI 14: 68",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": "151",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1504.6,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+   "fees": 0.631066,
+   "slippage": 0.252426,
+   "funding": 0.0,
+   "funding_ts": 1796840460,
+   "trailing": false,
+   "atr": 13.893436748004797,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "makro událost ±30 min: Fed – rozhodnutí o sazbách (FOMC)",
+   "exit": 1489.6498448779928,
+   "exit_ts": 1796843160,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.77,
+   "pnl": -9.65,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9839,6 +9850,10 @@
   [
    1796839295,
    2026.29
+  ],
+  [
+   1796843449,
+   2013.1
   ]
  ],
  "next_id": 144,
