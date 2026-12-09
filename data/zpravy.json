@@ -1,68 +1,5 @@
 {
  "articles": {
-  "d5336c891cd2c978": {
-   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-   "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
-   "published": 1796632822,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796633462,
-   "id": "d5336c891cd2c978",
-   "score": -0.834,
-   "words": [
-    "outflows",
-    "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "37816407325149ed": {
-   "title": "Bitcoin Price Forecast: BTC stages relief rally after massive sell-off - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONE1keUJBbXJLckpVTEtZeGpnS0hJa1VQM2RTVVFVUmRjMVFWTFZ3NHk5XzRqeFdXX0I1aDdnSEVWcDNvbF92YTR6UDhQR3hzR0hsUl8wSG1lTzF1WnE4c3FobzBuQUV4Zk1hdzRzeDZWYk1ZV2JZVkV6U0FGcUVZQ21aVE5zd2VxbzloS0lKbTI0aTI0ZkFENThINGFJYVBtdncxLVl1OEdKYXpRNUppVFZVYWNXQkdOaE03dVl0S1JObGhfdHFpeA?oc=5",
-   "summary": "Bitcoin Price Forecast: BTC stages relief rally after massive sell-off FXStreet",
-   "published": 1796632513,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796633462,
-   "id": "37816407325149ed",
-   "score": -0.075,
-   "words": [
-    "rally",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "181ff850fcf48556": {
-   "title": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEbloyeC15RTczRVlTYzZsUDl5MmtKeWRYeXFXY0c1ZVpmb3BaOXk2amJnRmFMYzNEX3c2bWFBZ2RpNVZqcFBENlNSdmw5MlU1VktRUHBDUzQ3R2pqZVY3TUUyRzM0ZndJWUpRUUg1dnhCQQ?oc=5",
-   "summary": "Electroneum Paper Wallet Migration Warning for Legacy ETN Holders CoinGabbar",
-   "published": 1796632440,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796633462,
-   "id": "181ff850fcf48556",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cf3052d17f2966e7": {
    "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
    "link": "https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/",
@@ -322,23 +259,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4e968e66412d43d7": {
-   "title": "Zenora Network Unlock Teased for 18:00 UTC After Round 1 Payout - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLU1WazJLa2QycnM2Y0o0cERQbi1LX1dOUmxEVWZHTTREbkM4RGNCc09qWDZEeFJCWV9jXzNIUUZwUGl3WTNLaFd6c21tQk95SW8tdUhvVlg4WXh5TDRnbkV1eE1Vd3J1ZEZDd0Vqa2RYQUdPVndpM1VYYVZSU3lhQmpBNWlDN1BzVXE4cQ?oc=5",
-   "summary": "Zenora Network Unlock Teased for 18:00 UTC After Round 1 Payout CoinGabbar",
-   "published": 1796632620,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796634663,
-   "id": "4e968e66412d43d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4302,27 +4222,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "f025dfc95cfe0778": {
-   "title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0NoZXlmbU9WeDNPVUIyM3doRlJIM1F4VDdXQUtGWE1XM2JQOFc4cnRjYjJ0SEx6YmY2TXhKV1plbjZHRW1raFFLMlZ3UW1JVk41S3FDeXRRX1B0QnFzM29mOV9VVERlVUl5aXAwa3FFcEh3ZXYtRkFuTUlhZWVFRGRaX2VJT1Q2VXZJd1lzcVM5WU1rZTg0ZmJTSnp1LVlZUy1hSjFRSFBKM2s?oc=5",
-   "summary": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? Invezz",
-   "published": 1796632562,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796644257,
-   "id": "f025dfc95cfe0778",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "f9fe3042047e4171": {
    "title": "1 REACT to SOL - Wrapped REACT to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fWVNibTY4dFRRajVWWk4yYkpqYW1UUC0zaGJuSzNCZ1pTQUdSZTJvZTR6cENNZTNCR1JQaXpyQjZRWE1IM1Y4OGxuUlNLSkRGRThIV18wRlBWeVBS?oc=5",
@@ -6444,27 +6343,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2a3a3afb01aa3467": {
-   "title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUdRYWFhd0pRMzNPa29kdXczM21MaFRJb3hyTU1DcExXYVY0VXp3N1A4SFJzOFpmNTNIWmp0SFJmekJLbGdBVU5ZU1BzTkFmenFfVDQ1RTVVUW1qOE1HZ2FJNWxkU1hfaUZmN2FuUFoxOHFHQUhaUkdESFRJN2YwdWFZU013SmVmTHFodXhtdUJEWGNhdWVGekFuYXQzbTE1dVRMLVBjTURUcmg5X1NsQ0ZzaEV6Y3RobFhqVDhmRURUZFB0SGdJ?oc=5",
-   "summary": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? TradingView",
-   "published": 1796632374,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796647257,
-   "id": "2a3a3afb01aa3467",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "aaa1d073067b4bdd": {
    "title": "1 XSWAP to SOL - XSwap to Solana Live Exchange Rate - Bleap",
@@ -24364,23 +24242,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "26c384a644f39f93": {
-   "title": "Bithumb to List This Altcoin in South Korea - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1F1M2p5V0lYLUZxYXVGdW1RNnBmVzAtZmozMHhQaGxCcWR2OXlTeTJTQ2hTNjZZaXZ3aWl6QnhhbjJoei1JMEJjWGdWaWw4aEpSZkJkMm8xMG5wbXBheHI2NkhNVkhNMHlUOUcyNmFzZTlFcVJBS2tRZWVNV3Y5d0xORk5VOF9paUE?oc=5",
-   "summary": "Bithumb to List This Altcoin in South Korea Koin Bülteni",
-   "published": 1796632351,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796697663,
-   "id": "26c384a644f39f93",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cb3981edb5399173": {
    "title": "Korea's digital asset law is being reviewed by Parliament - Bit2Me News",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEdFVRMG9fdExETWRZRkszNG9SR0RxTS1lSTVFR01pTGdHelJKWm9kZEx3dGxVVWpuNllWdWVqTWNPdzNmQ0R1OWtIbDg1ekVRUU5ZWWxoVHBzTnlHYU9YZXpnQ2NLazZNM1Uwa2lWdUs3RzRPS29n?oc=5",
@@ -32157,7 +32018,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "abbc28a732ae10ca": {
    "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
@@ -37231,7 +37092,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "d74b23a581acd2ff": {
    "title": "Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Nasdaq",
@@ -43491,7 +43352,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "056d5abe93a8cf1b": {
    "title": "Lockhart: Fed Will Settle for 25bps Hike, “Couple of Rate Hikes” May Be Needed for 2027 - Kathleen Hays Presents: Central Bank Central",
@@ -61084,7 +60945,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "be6a0a2ac40dfca6": {
    "title": "Binance Updates Reserve Data, Showing Decline in BTC While - Cryptonews.net",
@@ -61144,7 +61005,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f4ecca0c9df69f83": {
    "title": "Trump demands world's lowest interest rates for US ahead of Fed decision - A News",
@@ -61161,6 +61022,262 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "00d24b4822346e47": {
+   "title": "Polymarket’s $1 Billion Funding Round Hits a Political Roadblock",
+   "link": "https://bitcoinist.com/polymarket-billion-funding-round-political-pressure/",
+   "summary": "Polymarket’s planned $1 billion funding round reportedly faces investor concerns over political pressure and growing competition from Kalshi.",
+   "published": 1796805112,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "00d24b4822346e47",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95a666550b2dedf0": {
+   "title": "BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVDFIU0U4cmliNUxyYlhvTnR4R1ZCWm80YmNPLXF5bk1tbzVJQVJFSk1aS0t6Tm5ETVV0OURIWUw2UzNWQmd1dzQyLUVwRm5RcjVIcy1laGluLWhXb0lWOGlzUDljcTV1dE5zU01hd3NYdzZCY2h5Mjhvc2ZyNUJBSWFoSDlHQlNHdVRTaW84QXJTSm9Ec2NYWjJfX2F3WEphR1ZabTRseVBJQ0E?oc=5",
+   "summary": "BTC Price Prediction: Crash Exposes Bitcoin Seller Divide Bitcoin Foundation",
+   "published": 1796805399,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "95a666550b2dedf0",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "12d46913d85599ad": {
+   "title": "Bitcoin Investors Face Historic Net Unrealized Losses - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX25fYnBNcktRRTRoNkdnQUFXVi1LRlF5YWVkSVFXcDFmRXd0eTFDdjZkdjZkMVVRTkZNQmlpMUlTQjlDNUtiSGhOYXp2aWJGdjRmNkZEakM4V3JOeTVwT3pNRURQNTZCSDlBYVQ0S0RQcEFsUVYzVk5obnRyeE1QdG5POEd2ZFR0c2pfUDRn?oc=5",
+   "summary": "Bitcoin Investors Face Historic Net Unrealized Losses Cointribune",
+   "published": 1796804400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "12d46913d85599ad",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c81b4fc53fdf28d9": {
+   "title": "GameStop Has Fully Liquidated Its Bitcoin Reserve - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnd0bnJJR0JYaVpfT3VyVnpUWUV0WC1jbXUxaWJqeWY5cVZnLTdwOWY1VFpCQ1VHVEJfT1Q3QlcxX3Fra2RoM1BtRlZCZFp4dm5TSzdRS3ktMUpTYzhyNUQzZnQ3X0wydFNLRDlWLWNVWm5NUXR0bUJGTnIxUjFVMA?oc=5",
+   "summary": "GameStop Has Fully Liquidated Its Bitcoin Reserve Incrypted",
+   "published": 1796804083,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "c81b4fc53fdf28d9",
+   "score": -0.537,
+   "words": [
+    "liquidated",
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc20f8d0752d877b": {
+   "title": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOXzhaV29Hai1pYlo5dW5YQmtRNjAtXzFuWjVjRk9Ja3V6YVFNSzFHNlpQaWI3alR2c05fZlRtMzVEamliY3V3T2JQUS1GWlloaFJCOUNqRFh1TC1vbVpabzRUektaVXRMVXZWNjFXcWktakE4bDBvb3J6LS0yeF9VYTNxcUNUMHdSbWxrcVVpSmRvYU91TW9VQjFLU3ZrOV9zak9KRXBtOHZMc1FVRE0zU0lKRnY4NWpNd3JOMmQxazlKY3RwVkxpSTNJZk9CWGJIelVtZGQyUVdjLW9ZN3QzSmZ4NDhqNm9t?oc=5",
+   "summary": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision www.tmgm.com",
+   "published": 1796805413,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "cc20f8d0752d877b",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "22af0f20014bed02": {
+   "title": "Ethereum Foundation Makes Quantum and AI Defense Its No. 1 Priority: Are ETH Wallets at Risk? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTmJRbzcySmREWlE0UmQ0YWxOWTk0OXphZlFaX2VIUGw0U0dUYllvLWY0TVliYWdpanFjQ3NSMks1TVVMRUpMMHpLN3BfMjNoZkRac3hQRE90bVU4aXBjcHhKY2pNa0NEaWVKUUdPN1NHaEk4VExzYjA4VnVDZDMyRW5OeTFyWkQyYk4tcmVmUkF0R2dkbUlsczFNN2N6TW9xTlpORE11cEV5R3VyVG9Jd2lURW02UlJ1b3hfYjF0MWVuemxkQWxFc3lEQWVycEgwbk85SXpKV0RLN2VLeDFVSk1B?oc=5",
+   "summary": "Ethereum Foundation Makes Quantum and AI Defense Its No. 1 Priority: Are ETH Wallets at Risk? TradingView",
+   "published": 1796804661,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "22af0f20014bed02",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d30b2aa68fdcf281": {
+   "title": "Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDBLa1k3MlJuWXNvU0plYWo1eUdaaVhpQ0FWU3BQV25KbHA5UlFxaDRpUmJablREdWZRaWtrRGpXbGpwNW5FSWEtUlJWWEVZU19MbnNjYVZIemd2ZHd6d2dRWm9ST042UnAxR0pWVzJYMi0tZS1GYlhzSlpwc0pSb3ZkUzEwek5LdmRSX1JNNkJUNzdfWjhkY0NVVkpueUttZEQtQWd2MjY?oc=5",
+   "summary": "Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? Invezz",
+   "published": 1796804541,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "d30b2aa68fdcf281",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b96360fb23ef6496": {
+   "title": "Ripple-backed XRP Ledger lending fix targets pre-launch interest charging flaw - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEozeHQ1UDc3RUxtNFBoUmppdkNJaE5SMGJ0N0lFRXRTY0tCNjFDLVJyOFl1MmV0a244Q3FfSWVRbnVnaDdUdFJFT2J0aE01TWpvOVFTRk5YMmQ3emp6ZnhoeEpucUZKbmtBTURUbk5RVU9EbFJvRzhKQTZqM2pPZUYyQkcycW5RSi1MaWZqSTZBWGxHRk9qTkR3Yw?oc=5",
+   "summary": "Ripple-backed XRP Ledger lending fix targets pre-launch interest charging flaw Traders Union",
+   "published": 1796804992,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "b96360fb23ef6496",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af88a4ac036b4fa7": {
+   "title": "Canton ML-DSA Activation Brings Quantum-Safe Signing on December 19 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFQ3M1hPRDdBcVlkVHRWOXR0QzkxbGJNbTdkbmVaX3pweDlNZEhqUFdfOXl4TGdDRkVUaWFtY0JJeFJxOTRnUUc0UmE4TzdDNFpMR0NfN2Y4Q01uaFE3elJCNGFMRFFjUC1lbG5VOXhjcDRWNERRRFZjM1YwRkhkSS1HOXhVQQ?oc=5",
+   "summary": "Canton ML-DSA Activation Brings Quantum-Safe Signing on December 19 CoinGabbar",
+   "published": 1796805300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "af88a4ac036b4fa7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12c6d96198c85185": {
+   "title": "Avalanche says its C-Chain now holds over $1.5 billion across more than 850 tokenized assets. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjJOU0REZ1hfZkF3SlJlMHZTZm5HNllYVmJGTUdnLTRoZXk3UTI3VWIzNXprZ2kzNEtia0lsaTUwUmpESVlUTjJVOTNKeDVKQ0VWYUFrWVZLT09CVTVkN0h2X1duNW5GQklOSmk3V0t0aDFWY3JnSE9kNmNpS21vamd1U2lkQks4UnFUbks5Yw?oc=5",
+   "summary": "Avalanche says its C-Chain now holds over $1.5 billion across more than 850 tokenized assets. Pluang",
+   "published": 1796748196,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "12c6d96198c85185",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0c42496c3cc2e34": {
+   "title": "LTC Momentum Stays Bearish as 68% of Top Binance Traders Bet Long on Litecoin - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMHpTYlEtLURWVzliSW1qdmdsYVBaZFBtMkJlSno0bVEycm1XSWExWXh3VWZYTnJIUVUzTXhXQVhGc2lPTjZKVUNoZlJLbUVvRWxsN3V6bkpNMUR3NEtsOVdDcHJfVHRKU0I4dDdRVWkyNVFPNHFJUUtjNEJQZk00N3haWXY1Wk82NEVVNnJ4ZUtfWjBFUEdXMDFDRENTOV9XVG5SdjlpZXowR3RVc21F?oc=5",
+   "summary": "LTC Momentum Stays Bearish as 68% of Top Binance Traders Bet Long on Litecoin CryptoDaily",
+   "published": 1796794200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796805654,
+   "id": "b0c42496c3cc2e34",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f34e21a841e5d545": {
+   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSklGcDVsTVVIb0FuVm5YTWU4Um9SdkhXdF9FVUo0aWdPdy1QRGJXNFY1RG5yaWpwdm5BWnJPd1hBLXhPOTRfWnZBeERZeDU3ZFJGMFhUMUdDb3pEX2hMV3JiMjRPaEM4bGxFZlJJUVJtdjFuUGQ2eXAtYlFISUo3NWUtLVdTdG1vYlE4Tld1ZVVkR1dPRWpFdDdjM19NQmV6VVhZLXhzVnZrUEF6SWdiNVZR0gG3AUFVX3lxTE5JMHRWcWZOUWRYaEVoTmZWRzYyU1dRNEoxVld1YXpUQm9CUnNkOFpjQm4xUGN2Q2t4Rzh3WE01MENvRGxaQndxT3hFQkx0RkYxMXdmOFVOanN3U281TllNNEk2eFQ1M2hZT01wSF9zWVBhX1ctWWFrTHh6NjRQMndROGtMQlpqR29OODlNdldWUGVJTnJLMnVxVGpwWTNUVTVvNFVVQXAzR0FKbzBtOXhYenJSWGNENA?oc=5",
+   "summary": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike Coinpedia",
+   "published": 1796797614,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796805654,
+   "id": "f34e21a841e5d545",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "15013b7e9ac93661": {
+   "title": "Fed Poised for Rate Hike Despite Trump Demands for Giant Cuts - South Florida Reporter",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXVrbkdSZ3ZUaTVHWEE5VnlpMTg0T1N2TU54STFydnYyNHNNNXlKSHJiWkpkNTNLUDVPaFJ5TEMtU1FIU1ZmU3IxQ0xVTTdnNldEdTJqUmZxZ29fUnczNUd1cENEel8zTkdTMnFJYTBlZmFDb0NBNGQxeGt4UzRUTU9pM3NyOThNczkyZzFtdTBVTzczM3IwckRPSQ?oc=5",
+   "summary": "Fed Poised for Rate Hike Despite Trump Demands for Giant Cuts South Florida Reporter",
+   "published": 1796796975,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796805654,
+   "id": "15013b7e9ac93661",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
