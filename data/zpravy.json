@@ -1,100 +1,5 @@
 {
  "articles": {
-  "5469f57e3b01ef89": {
-   "title": "CBS Details Nvidia’s Confidential Mellanox Pledge to China",
-   "link": "https://thedefiant.io/frontier/ai/cbs-details-nvidia-s-confidential-mellanox-pledge-to-china",
-   "summary": "Beijing publicly required continued supplies of Nvidia GPU accelerators and Mellanox networking gear but withheld two of the seven conditions it attached to the 2020 deal.",
-   "published": 1796665012,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796665257,
-   "id": "5469f57e3b01ef89",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f5efadba4ae0ff4c": {
-   "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
-   "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
-   "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
-   "published": 1796664840,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796665257,
-   "id": "f5efadba4ae0ff4c",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9df6cc93d6a70bd8": {
-   "title": "Is Ethereum Quantum Resistant? Ethereum’s Foundation Warns of a Security Risk - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNVpheE1DUDlFaDZFQ3dmVHo1VzJMMHU1VXdUMWw5eGNxUlRDS29GcUF1dFRYNmktMVdpQmlnV1pyckdBa1dtMEVoYXctS0U2clpEZDQ3U1AyaFRRWnN2eGtKOFhxMDUzblBtZnkxN3dZbVNOcVN1WWxzQTlfOG5JU1IzZkxlU0tZVjFsdXc0d2ZMLW5uZVpUdmtCeUIyYm1DRVI1emlqbERnUEtQRUprZ0NScDRIeWpSQWhIRDJ1T1VyZ2xPZE43NTRiQWJmSlk?oc=5",
-   "summary": "Is Ethereum Quantum Resistant? Ethereum’s Foundation Warns of a Security Risk 24/7 Wall St.",
-   "published": 1796664780,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796665257,
-   "id": "9df6cc93d6a70bd8",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce088669d9790bd2": {
-   "title": "Chainlink’s reserve added 452,134 LINK in Novem... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVA3bS04T19EZEJOZjFaLUYxRFNPUWZzTnFXdUtuVFRJb2wtSDhJWjhTN1Y0VFJmSVFrZU13a0gzblVmajA5X1c0V2ZFYWdSU0RmaWFsSnFOV3V6Unp1djJMb3JkVk5adUY4Q3BsY0k1b2FERHJFeUNBWXFXUzZxRGUwVWQ5Qmk2SkhwVGRLWTQtUUVaMzBMN2Zn?oc=5",
-   "summary": "Chainlink’s reserve added 452,134 LINK in Novem... Pluang",
-   "published": 1796664841,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796665257,
-   "id": "ce088669d9790bd2",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b45feb55f3423f79": {
-   "title": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGQ4V1E5bTZvTDZLNlprVnp1Sjc1dUVfdVdGTjA3VjBpSlhoRUZVelFWTHdBRHg3WDNidXVYMUo3NGRRR2NxTW1aWjk5NnNpdEZDNERza21kSl9kZ3lJWl9zcm4wckVKVHc3cmNBcEFFQkY4OWRzZVFub2ZlblB4YWdrZ1dwVktfOVVLM1c3ZTRKYzBoSHJ2SDN6UEZwTmNZc1ZpMlFSWWNhZE9nVHZYN1Azbw?oc=5",
-   "summary": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030? 24/7 Wall St.",
-   "published": 1796664780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796665257,
-   "id": "b45feb55f3423f79",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "da6a1415ee08a95b": {
    "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
    "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
@@ -174,25 +79,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "82d9397a18b5130e": {
-   "title": "Cardano price: GITEX Dubai 2026 listed in Cardano community calendar - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1JMaDRJZms5RXlfZm4zVkR2YTcxLVhhTE5GSVhLR3BlWnNyc1Z2MFp6enE1RkdmbzQ3MU5ic2pTSUdIVjh2ZC1DZEc2VEgzOVJlQTMyc085NVNrdDJQc1NVekdlTEN2b1QtMC1nTmJUWFBpd1BiTHN1ZXN5NFZlb0M2Rm9LTU9QUXl4MEJ4ZXVUV3M1dnd1NHBHT1RQMXpQYVBLcDlWR0VQSFlwVmRMM2dacFoyYTljUHpFMWd2UGMtSGZVNTdjOQ?oc=5",
-   "summary": "Cardano price: GITEX Dubai 2026 listed in Cardano community calendar AD HOC NEWS",
-   "published": 1796664899,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796665861,
-   "id": "82d9397a18b5130e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0d045ecb596cca0": {
    "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
    "link": "https://bitcoinist.com/coinbase-wrapped-xrp-165-million/",
@@ -233,27 +119,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7d8f12ac6242534a": {
-   "title": "BNB price: Binance publishes December reserve proof - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2VFMmR0UWZoanJEVFdrTXdVLXNNaUViOERWSF81SGc5bHNLaW9YMFA4TEdvenhPcUh4eEE0Wmo3TGZRMVh5eVZRWm5jY3NCTF9vV2VBZFJrdXRvVVUydE85ZUcxek1GdWRROHVhSHU1dElaWW5LUFZ2ZDFVZU1aeFZTcy04NDB4Q3lOTTZCbU13YWZUTGdSSWNSSHloTkh3WGhHSDdnT2ljWHA0bGYxT0FB?oc=5",
-   "summary": "BNB price: Binance publishes December reserve proof AD HOC NEWS",
-   "published": 1796665127,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796666251,
-   "id": "7d8f12ac6242534a",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "26110d26314d1eb8": {
    "title": "Bloomberg's Mike McGlone says Dogecoin and Shiba Inu may need to hit zero before Bitcoin bottoms - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxRkhxd1NtaW1ibEIxcGNNV042T2FFXzliSW9STktMYUpZNU1ieGlrRUFScnlMWFpQOHdPTHlJaHdGQ0ZmbmJMb2lnQzRSaklCWXJRUnRrTVVXVlJPUlhkX251bi1zM2U2U3JOajh3cWxUVlk5TXJWSHZaaw?oc=5",
@@ -273,23 +138,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5ecb988e404c5062": {
-   "title": "Fox Business correspondent mocks Trump when Nvidia nose-dives at opening stock bell - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVdxRTZ4MjRZbm9YX3lzSXotMWZiYldBbmJ6R1hKd1I3TktDVlZxMWNzNEdMQWV6a0p1c3ljb2dVT3hLWk5ySFdYd3E4WVFZNGdfZnRvd01pemZEUXBfWHBLejc1NERZRnNRLWwtM2dyRmwyODYzMjZqa2hxTjlkb254UjVNVnU3VG1vU0Q0aktXWnZzNzdCcG5aYlF2VmdBekJXQzMtcTNHakM1b1EyUTBEQ0ZPdnRUYk4yRg?oc=5",
-   "summary": "Fox Business correspondent mocks Trump when Nvidia nose-dives at opening stock bell The Independent",
-   "published": 1796665080,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796666251,
-   "id": "5ecb988e404c5062",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "dfee031c8b38dc24": {
    "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
@@ -813,25 +661,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8368ab933d599618": {
-   "title": "Trump demands ‘giant’ Fed rate cut days before expected hike - Mezha.net",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQmZzdVl4T0VMelN0T0FoaFZZM1A2U3BERjN0dlRyNERXQlRzS0h1OFhUaFZkbktwTFZ2cHI4MkpYYlIwbEJSWlpxZlBmbTRkcW5CeTl6MTlpMFRPU25aNkRRc0FwMXhFYVluNnVQS2p5aWtCSXU3RE1hZHlZaUV3UWU0Slh1UQ?oc=5",
-   "summary": "Trump demands ‘giant’ Fed rate cut days before expected hike Mezha.net",
-   "published": 1796664690,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796668273,
-   "id": "8368ab933d599618",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "44e37b497e0057a3": {
    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
    "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1042,25 +871,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ff22761e3542b8d": {
-   "title": "Citi Just Sent a Brutal Warning to Nvidia Stock Investors - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObWc2S3Z0QTdKdHlWUjdtcEM4UlJxTkQxMU5raDlzUHlXUzJnVHZoc1J1bWgzc3pFZFd1NmwzdlBsbnlRYTF1VDhpZm41UFA3ZFM2dEE3Y2dqVWlZckJBOGlHb0JDNGoxMWd2NXhmRzZ1QjJ6WjFfUUM1RHRHTzZXcTJjUW9Bd0pmajRVN0NYQmd5T014aVVZa2VlMUUxcm9ZWkZGRXhnSThwNnpIdFdZYnF1dmd5SWQ0?oc=5",
-   "summary": "Citi Just Sent a Brutal Warning to Nvidia Stock Investors TradingView",
-   "published": 1796664791,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796668865,
-   "id": "7ff22761e3542b8d",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1978,23 +1788,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0d6bee4849c79938": {
-   "title": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVNHbHZsR1A2NmtndUYzYnl6NndXcERreUZmMDJOQy1QTGhMTG01eUJUa21wSVVwTG5ZR1lOOGtxa3B4bFBiRnFlbDNoVjRIMGZnYjllQUhsRWdtdldId2NDeWREaklyTlc3U1BmeHQ5MHlCbEEyMER1SnhEbjRPVnl0VjF0WGtIVENrMGJrdw?oc=5",
-   "summary": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030? Yahoo Finance",
-   "published": 1796664796,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796672092,
-   "id": "0d6bee4849c79938",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "fb964e836f91a155": {
    "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return - Yahoo Finance",
@@ -33132,7 +32925,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a387a674cf19e9ad": {
    "title": "Ethereum Smart Contract Language Solidity Releases Version 0.9.0 - TradingView",
@@ -54308,7 +54101,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "87fef88d5f0b7dcb": {
    "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - Sun Sentinel",
@@ -57532,7 +57325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "485ccd37204b6a00": {
    "title": "From 49% in Germany to 59% in Poland: Paybis Data Shows How Card Use in Crypto Purchases Varies by Country - TradingView",
@@ -58810,6 +58603,218 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "b65b4d951fe1564c": {
+   "title": "Robinhood is coming for crypto’s $61 trillion offshore trading market",
+   "link": "https://cryptoslate.com/robinhood-is-coming-for-cryptos-61-trillion-offshore-trading-market/",
+   "summary": "A fast Bitcoin move can trigger liquidation while a trader is still moving cash into Perpetuals or adding it to the position. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796837425,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796838054,
+   "id": "b65b4d951fe1564c",
+   "score": -0.291,
+   "words": [
+    "liquidation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b76a29eda33411ec": {
+   "title": "Bitcoin ETFs Draw $632 Million in Two-Day Rebound",
+   "link": "https://thedefiant.io/news/markets/bitcoin-etfs-draw-632-million-in-two-day-rebound",
+   "summary": "Fidelity led both sessions, but the rebound recovered only about 8% of the $7.78 billion that left US spot funds in the prior six weeks.",
+   "published": 1796838006,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796838054,
+   "id": "b76a29eda33411ec",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c184cd975c0c7bb8": {
+   "title": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS1l4WG44YlROYjhETHpyaU9EMGVSY0t4RXc2U2Q4Y0pTemVKclhHOE5rZTcxazJITE9zT1dUZUhJajRVUG80cnc4MldpSmJLR29LTmk0UkJyN1BNY2VuVHlDY09WbWZhY0dKWFJSczkzeVNJaEo5djd4N0JLWmtla3RzSVhsemhicXFvSlpkcm9Zeks5YVFKZmdoWFp6Zkpf?oc=5",
+   "summary": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko Yahoo Finance",
+   "published": 1796831640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796838054,
+   "id": "c184cd975c0c7bb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c751234b0ede10a6": {
+   "title": "Hut 8 Stock Jumps as Bitcoin Climbs Above $50,000 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmRCNXdhc3lxTnFudkRBVWZ6QXVWbWV6OXdVOFktSDFia3I2T09MWmJUVHd2T0M5NXVOa3JXQUJnTWNpR295WVJNNHdkWFhCdGFWbHNMSkttbzlfRnpDSXJDUWZxQ191NWs3c19GMS1GNm4yTkVuWEdjV0FNSEhRdGpyNm1DWi1wcll4Qjh4azItNzJwUDRZU0ZhNkdweVBzb0I3X2RBQXVTalYw?oc=5",
+   "summary": "Hut 8 Stock Jumps as Bitcoin Climbs Above $50,000 Benzinga",
+   "published": 1796837038,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796838054,
+   "id": "c751234b0ede10a6",
+   "score": 0.905,
+   "words": [
+    "climbs",
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c6077f3e0329328": {
+   "title": "Shiba Inu Eyes Quantum-Safe Future as Ethereum Ramps Up Security Push - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHpJb0VoY1RwMFB4YU5ZQm5BQ0FuQmN6bHRVQzFZZk16bTZRak8zbmczc1BObjRNY1h0c3lHN2MtSHI5aVBaQWtyZFhRY2hJVDVvUHh5SzIzQmtrYUhnSzNBakdaYWpmNFhqZkZ5Zmo4Z1E0RkkyNF9LMWM1WmZCdFc4S0p0N2p6eElEaEVSRFNjRHNoZzRfUUZlLV81ZlBQM2lGc0xGcElDeHVDSkIycUhUWklkM0FRdjE4RnlVVHpac0V5Z1E?oc=5",
+   "summary": "Shiba Inu Eyes Quantum-Safe Future as Ethereum Ramps Up Security Push TradingView",
+   "published": 1796829578,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796838054,
+   "id": "0c6077f3e0329328",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "752437ec9d5381bb": {
+   "title": "Want To Make HUGE Money in 2027? Watch To The End! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UZ19xZVRvTnA2QTI3a1ZjZEJRbzBXX1pQN056UFR4TlJNV2tNSXg4X0lhWGNfdVlLU3Q0?oc=5",
+   "summary": "Want To Make HUGE Money in 2027? Watch To The End! | Cardano Feed Howl.Link",
+   "published": 1796834923,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796838054,
+   "id": "752437ec9d5381bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82761995323ba55a": {
+   "title": "Cardano price: Mithril team completes signer and DMQ setup work - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbXVvVlJZX19mRl96ZFhxZ2ZXWm1tOG9pcllHalZnMlhaS08zOFJwdkp3ajNMLU5xc2ZhTG9qN1p3TDNzNnk0LWtUZGdSVGM3cWxtRUNydWE5Nk9FdGdLRThuSzQ5aWF0TEhDOVVhZEpJanZLQTNqMm8xS0xRQUtrcW1pdjFwdW5NZTNMM1VkcENZQTNsOFFuUVNITGMyRE16dF8wSHhjWWp4ajZqc0VkS1ExNHNnYnJBajVwRG1NQ1ZWUQ?oc=5",
+   "summary": "Cardano price: Mithril team completes signer and DMQ setup work ad-hoc-news.de",
+   "published": 1796837555,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796838054,
+   "id": "82761995323ba55a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f04f825253232b99": {
+   "title": "SEC proposal and Labor Department rule could help Wall Street brokerages offer crypto - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qMElmYkV3WGZYMUtjc3l2NmVJYWR0UjM1ay1ZSGFOdF8wOENVY3BOUmNON2tnaXVQZi1jbTFUSGI5QTg5MXc2alVDbVlhZmFISlhYbjE0Y3NnRFMyQXZvWHMxNFczN3kzY2VGMnRQMFJtZFA5Wnl5aFF3TQ?oc=5",
+   "summary": "SEC proposal and Labor Department rule could help Wall Street brokerages offer crypto Crypto Briefing",
+   "published": 1796837541,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796838054,
+   "id": "f04f825253232b99",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a64cb2ddc4fb8bd2": {
+   "title": "Over 90 million savers could see crypto and private equity in 401(k)s - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdjdzdVF2dmhvc3o0ZnFULTRzZl95X2JucDVnVVl6TnNRTGZJVVlKQ3Q3SlZLd3RicUNPMjcxRDhIYVB6ZmhYUU9yTmdmR19iSHpqeVVtRGR2R05uTlgzbzRRYzVsenc2QUFYWDJBdkdiaEdheXlYR210OG5VNlpKYw?oc=5",
+   "summary": "Over 90 million savers could see crypto and private equity in 401(k)s Cryptopolitan",
+   "published": 1796837125,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796838054,
+   "id": "a64cb2ddc4fb8bd2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f6c5e9a31943c17": {
+   "title": "US Fed expected to raise rates despite extraordinary Trump pressure - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFZoV0ZUY2VwNU9RV0UyOV9hZW1HOVNtZ3hmTkFPZjhFZklOelN0MXIwc0ZraDB6WUdfMDJ6Z1NDeGZvdXY3eTRDT21OQmFDWjZiS2VHZFFSNzN5Q2V5T3JiZFRPc1MyWUZIMkdPNTMwUzFtRl8zaER3MUlkTFdSa21LcG1abE9TSVpoX3o3eE5sRGRtU3Q4?oc=5",
+   "summary": "US Fed expected to raise rates despite extraordinary Trump pressure Yahoo Finance",
+   "published": 1796827267,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796838054,
+   "id": "0f6c5e9a31943c17",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0583b06fa065faa0": {
+   "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work” - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjd4ZEN4X0F6dkdlNkJBajFtT1FROVVDTXhoN3Fma0ZCbV9sSFlFaVA0dTZwWG5obFVkOUxzVE5VdDVXWTRrLTVwOTVKZzQ4b0pPNV9GSmJkWnF3QkJUVElac0R0R2g5bVlIRTdMNWpSOFVxM3FNRVBhNzd5MTZuRTc4aVF0SHVrM3BEdWtCWldBUWc?oc=5",
+   "summary": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work” Yahoo Finance",
+   "published": 1796836023,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796838054,
+   "id": "0583b06fa065faa0",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
