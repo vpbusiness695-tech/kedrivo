@@ -1,102 +1,5 @@
 {
  "articles": {
-  "92365bb0e8c6fd97": {
-   "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MVm1mWFBxYzc3X3ZaNEhRR3JNTWV6VTM1eV9kN09EdVpvX3RseUViSWZEYmJRbU1OUkhJR213WWVyTTFpbDh2aGtYQy1YMWdzV2xyNXUzWWxrdw?oc=5",
-   "summary": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security Cryptonews.net",
-   "published": 1796622874,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796623283,
-   "id": "92365bb0e8c6fd97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aae313cfc13b73af": {
-   "title": "Wallets Linked to Kyle Samani Send 811,719 Solana (SOL) to FalconX and Wintermute, Lookonchain Says - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zeXlPWVdkVjc0czNsNjVQUUlzRkF0M09xSmlBS2dxZWlsMUQ3RGRkRmRvZHlmMmxFdFRSOTJRZUJVY3o2Q1N4ZUpBU3VsUVlBYldwa2w0TEg?oc=5",
-   "summary": "Wallets Linked to Kyle Samani Send 811,719 Solana (SOL) to FalconX and Wintermute, Lookonchain Says Cryptonews.net",
-   "published": 1796622873,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796623283,
-   "id": "aae313cfc13b73af",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a69e9b5566dbca91": {
-   "title": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bXItbnBQandmQXlwczVKSC13WHVrdlNXWUJBdGROQ3YycWpDZjlWZXl1SGpkY1VJQ1hsdXNtWlFSVnZzUy01ZGNjSWIwMDVuOExqaE9HRC1Edw?oc=5",
-   "summary": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens Cryptonews.net",
-   "published": 1796622815,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796623283,
-   "id": "a69e9b5566dbca91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54ea04c4728c8bef": {
-   "title": "BN254 explained: What Ethereum’s warning means for crypto",
-   "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
-   "published": 1796623211,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796623853,
-   "id": "54ea04c4728c8bef",
-   "score": -0.291,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4024ebafae202d2e": {
-   "title": "Crypto chart of the day: Bitcoin bounces but the damage is far from undone - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzBNREVYQTZNdGpaY2NZWGJ4X1NiR2I1SEI2dXZLZ2I2QVJXU1dZaGZRV044X194RDVjZm5mdWZTWlBlemdrMERlNS0tbkh1dGQtY1d5dk9NUzdsUnZ4U1ZBXzJldEZGVERxdEYzS2lEcXlVNHJ5ZFItcEhkU0o1LUM3Z3FZMVk1eGs1NG1USkpzdWM0anBmcERzYkU3VkxvemVYc08yaFdvQ01nNUtQa3JraU9Ydw?oc=5",
-   "summary": "Crypto chart of the day: Bitcoin bounces but the damage is far from undone investingLive",
-   "published": 1796622868,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796623853,
-   "id": "4024ebafae202d2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bbfed00635639ddd": {
    "title": "Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSjNNTkhOUDQxZlFnSzQtaUxrdFpwdEhhdktuYUdPN281eWozemM0S0JGM0lfMF8tQkpEa0o5U3RYZ3h0ZFJzYThtbEFHOFlhdHFsWXRCam1JZTNadW9CZE94YlcwTE95MVFodGpCOG9OTS14Ykx5alNEaVBKWDBjVkIxOGE1YnlsWC11S3dJU2lpOFpfcHBkdlgwdzUyQjBva3RJc2lVOTBUckxZcTVBV0dpRG9yLWVYN2NjeWU3S2tJUmVLa3VwU0ZCODVzRk5lTFVGRlAtOC0?oc=5",
@@ -134,26 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a73da4f7b79ff97d": {
-   "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUF9SejJQRFUtZUtNMmk0dnQ2bzhEb18wdzJXd0ZTeWJULVdwTDhBMXA4X1JJOFlkOUtCaEFwamhrWGkyREJ0WGlzSWwyN0F2czFzUTBvU2t6SjAyNDFoMmZwdTdaVHVMcGxTTDdqWXU5N1FEQ2dTTXN5bEM5aUpNcTlWbnZZOXJwOHhF?oc=5",
-   "summary": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm Benzinga",
-   "published": 1796622905,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796623853,
-   "id": "a73da4f7b79ff97d",
-   "score": -0.482,
-   "words": [
-    "probe",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "4e34a6b4c2034986": {
    "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
@@ -194,27 +77,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aee2aa07efbb2079": {
-   "title": "BN254 explained: What Ethereum’s warning means for crypto - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT1VxMGphaVg4ZHNzaWZCTUNqX0FwRTMxUkxPSEFXdkNPWmZxNm83ektoVklYTjZGUDgwZ1g2RmdadzJZWG56T0d1X0hXQmxJZzQtRUlEZjhPNHBTOGZfN2YyWWFydC04d0VQZzBsVmtHQVpiMlVBd01iaHJzb0lTSlZDMFhoN2M5T0ZNY2g4enFDMDBTcmgybGdGUW1GRWwxZnhlR2ZxMXZkQnNLOHFQRkQyZWJkQ2RXR09TdA?oc=5",
-   "summary": "BN254 explained: What Ethereum’s warning means for crypto TradingView",
-   "published": 1796623200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "aee2aa07efbb2079",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -264,23 +126,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "437101404d50d594": {
-   "title": "Monero Price Forecast: Post-Quantum News, 17.28% Daily Gain Today - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHhLR3p4WTFkZkZiRTBsS2M2QTJOVXo3MUZpZGNZSWVPWWZMUUJldGo5YmFBWGNUNWFpZXlPS245S29LcHNJel9EMmJValE1UG80TXp3MVZiVXBaLV9UZVV6bGNmSG9abjQ3V3NyaHgtN2lwYjFSamI1MzRsNlBtQWgyVkw4Zkk?oc=5",
-   "summary": "Monero Price Forecast: Post-Quantum News, 17.28% Daily Gain Today CoinGabbar",
-   "published": 1796623200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796624457,
-   "id": "437101404d50d594",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fdadb06c4a33a16d": {
    "title": "Apertum Blockchain Defies Market Pressure as $APTM Surges Over 10% Amid Global Crypto Market Volatility - Finance Magnates",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSkxqRVJ1czJmaVZLOWlyU0Q0V3FvLXdXQkp6UHNQUS1vbXpMRkdiUUR1bmU2MkNqVldJbVE2X2lfSFc1WHFmUHpBU056WnJNNXV6R0dUaGtsRjhjWUJacFhfWTd4ZDQ2bWlJVjRZVlB4QUgtTkQwSGJKMmh0b3lURF8yS2ZuZ25ONkhpZjRKbnJFWWp1WW1uZTljeGgtemhJUUEtLVR3MFZrcGF5aXJVUHE5Ti1NbWZpYWZHdE9xT2V2dzl6dTdQbkNyYjlJeXplOUY1bngtaWd6Uk5aRGRIdS1BdDk5SVFB?oc=5",
@@ -314,23 +159,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8df814db4b40d4d4": {
-   "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMl9GbXVCT3ozTTdzbHdpNnhZdkFab0tGeXFGOGg2X05aR05pZjhrT2tSSlgtTXhPanRLVFp3RVB5OGItczJBbVd1V3gyakd4bFROb2J3TzVTYjJ2ZFVtNDZzWVZ3UmFJUlF1YkxsTVZQSnhRM3FhSlJ2d1JsN0R1NHd6NmxxRFFXLTF3NDJ4OEZ2WkZNR0tyQ2t2ZDk5ckdCLTNDQjlnOGlnTlZPTUowRmRRZWExcEdSQW9JaU42WXU?oc=5",
-   "summary": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens Investing.com",
-   "published": 1796623167,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796624457,
-   "id": "8df814db4b40d4d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -430,25 +258,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ce227b9e45f13551": {
-   "title": "Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTl9QNXEzc0VWLXRfRU9JM0huOEJ1d21TVmU0eXBYZ2pZSTlDdklEd2JzUVdXdXVmTW8zaUViY0VwV3NuRDlPNW9Rei1xZmpiUTRFT1Npb2JCRXhnUzdOUDFXYy03ZHdGTHlzN3Z4WENPczE2YUFwNGY3RlQ0dGtrbVJaUXpONlVJMUpMOHNydXVwYkdaUFRTLUx4TnYtazNPUVZld19fSXN4WjN1OVBrT2tUN3JYTmFoV0xDNlZsYU05T00yMG5LSnYtTms?oc=5",
-   "summary": "Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies FXStreet",
-   "published": 1796623175,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796625663,
-   "id": "ce227b9e45f13551",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "8332113d1038f42a": {
    "title": "BlockDAG News: Global Launch Timer Raises New BDAG Questions - CoinGabbar",
@@ -756,29 +565,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "17f53c645fad7388": {
-   "title": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uWUNYUndEeS1lWE1Rd19CZnEtU2l6ZG5tMlZkZm1IZmRTRFdOVDFHalVZSktaTFNfQzV3NmxHaDZMY3BkcHphMUdtT0xHcHQxV0kyU3RQVUpSWk1UU3FJcWtQMk11ZzJDR0V6NzBqX1R6eUotNUE?oc=5",
-   "summary": "Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows BeInCrypto",
-   "published": 1796623200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796626890,
-   "id": "17f53c645fad7388",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5846dfac0a034495": {
    "title": "Solana technical analysis: Upward momentum dominates despite neutral oscillators - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQlFPeENFbXF5Z2d6cW1yWEtyMWdkMkdsSjVHTDJxcWV5WkgyT2xGYmpHN1lnOWs3RlBsVmJKNktya0pfS2JDUXlZandRMDlxSnk4NmZoaVV3RXpmZGNFazhmdC1ZXzV4ZGJCQmg0UlJYRU5wNThJVzRnZ1dTMVk1VHZ0ejh0dzYyMmk0YnVKVzc5YTRsLTFVdlFNRXlMZw?oc=5",
@@ -1032,26 +818,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "87e7f85a137141c8": {
-   "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlRheEJUN2xUYVVyNEpBTG5Jdjc3d3RKdjRQVnVROFJkRU1iU2FMTW5hWlY3WnlsWVlkNElKRGZfNmtEWmZKV2pHSnRrVEw1enptM0hZRjN1a1VxcXBaWnRsUzNtV1NLN0tSQlpINmg4UEJ6NGNOWmx0TUhfdkhfNkxGVjkwMTVzdGFOeTZnNEJCNExya3lsY0VwZWhWUQ?oc=5",
-   "summary": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ Yahoo Finance",
-   "published": 1796622900,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796627459,
-   "id": "87e7f85a137141c8",
-   "score": -0.482,
-   "words": [
-    "probe",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "eaa5508dcea61d53": {
    "title": "MU Stock $727: Fed, Broadcom, Nvidia 10-Q All on Wednesday - FinanceFeeds",
@@ -1679,26 +1445,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "dfd8ad5054aaa90f": {
-   "title": "Nvidia Drops 7.8% as AI Stocks Wipe Out the Week's Gains - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWthR19sdnZXTU9vZEhzNkdoRW9YSDU2ekVqSFFvUm5YX1RnQV9PMU1kUjlMMzNXc2Rsak84OC1zZGhZYk8xZmZQMVBDUktQVVJEU0IzbTd4RGcwR0dlLXdNS2JneU5IcjA4MW9CS0ljVVlUNkF6c0J4a0xtMUpkMG5LZ2tRb1hZMWg0dXQ2MjFITlh6Q1BhNzExYS0?oc=5",
-   "summary": "Nvidia Drops 7.8% as AI Stocks Wipe Out the Week's Gains Moomoo",
-   "published": 1796623005,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796628670,
-   "id": "dfd8ad5054aaa90f",
-   "score": -0.0,
-   "words": [
-    "drops",
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "2734828ab762d497": {
@@ -2332,28 +2078,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "06c24e380cb4dfd4": {
-   "title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEdkMk5WLUhpR1lRclNYV3JCbk9zQjBBVHVLRGxvdnlhamNEbTBvX2o5Q0tlUWlHYllFZFpDZFU2NDZ5bjFucThJUEMwaklfLTNKN1lmMldxOEhMdzlxdzNpX3dVR2RYcTdld0kzQ2w3LWNDTnFGSHFlMERHc3gzeFZTZlpCNUZSdDZHMDBfZTk?oc=5",
-   "summary": "Litecoin Climbs 10.05% In Rally By Investing.com Investing.com Australia",
-   "published": 1796623092,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796631061,
-   "id": "06c24e380cb4dfd4",
-   "score": 0.947,
-   "words": [
-    "climbs",
-    "rally"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "882d901fc7cd920c": {
    "title": "Circle CEO says GENIUS Act and open blockchains could make global finance safer - Crypto News",
@@ -3074,28 +2798,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ff5476b75daad835": {
-   "title": "Why is Bitcoin price up today as BTC eyes $50K after a crash? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxYjFfT1ZqYUh1czQxS2ttN0FSdWZBc3dpeUxzM3ljQmh5TmNPMGVScl9ZcUpjbHRHUXhrWmdCZ0dNb2xXeGo5clNITmpBdHQ0QWhRRFJTSjg2NmZpVUVndlRvR092dUlIYVJVTDlDa0FJTjNmbm1XTw?oc=5",
-   "summary": "Why is Bitcoin price up today as BTC eyes $50K after a crash? Crypto News",
-   "published": 1796622840,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796634085,
-   "id": "ff5476b75daad835",
-   "score": -0.891,
-   "words": [
-    "crash",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "a8d9d39aa74dfddd": {
    "title": "Bitcoin Recovers to $48,000 as Short Squeeze Fuels 18% Rebound - BigGo Finance",
@@ -5785,25 +5487,6 @@
    "kind": "krypto",
    "first_seen": 1796641292,
    "id": "4425b502eb638b8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c85bf598acdbb308": {
-   "title": "Vitalik Flags Security Risks for Ethereum’s Cryptography - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzlwSkVJdi1EZDZCLXJWeURQQVdwaXhHV0NwN0NySEloUms2RDFwbjlGZWctQ2lOZXNFMm80V2JTUEhkamR4MmVsQUhIYkpSZ2d0MUsxSkY0SkJtV252dU1zRWpySjFRRTRfWFU4TXVrNnBWLTd3Q0dTc05HYkY0RUVfWi1SWmVUbGdwaE8tMUN0eThtbWVsRzBR?oc=5",
-   "summary": "Vitalik Flags Security Risks for Ethereum’s Cryptography The Crypto Times",
-   "published": 1796622829,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796641292,
-   "id": "c85bf598acdbb308",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -31166,7 +30849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ccb4696cdf6a879b": {
    "title": "Ozak AI Listing 2026: Will $OZ Launch Before December 31? - CoinGabbar",
@@ -31351,7 +31034,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1d63718f74248c91": {
    "title": "Adam Back eyes 2028 for Bitcoin’s quantum-resistant signature upgrade - Crypto News",
@@ -32710,7 +32393,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "27592ca4b9ea1128": {
    "title": "Trump Media Bitcoin Loan Is $450M, Not $2B, at 74% LTV - shattered.io",
@@ -37767,7 +37450,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5541f9b8c48bad14": {
    "title": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator - Binance",
@@ -44092,7 +43775,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "45686753d9dc9fe4": {
    "title": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update - www.tmgm.com",
@@ -44795,7 +44478,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "41afa3fd9cd578f1": {
    "title": "The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transaction Disclosure Requirements - KuCoin",
@@ -45303,7 +44986,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "984e49607e878ce2": {
    "title": "Dogecoin price on Dec 8, 2026 at 8am EST Prediction Market - Robinhood",
@@ -51676,7 +51359,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a6b567282b9e6ac4": {
    "title": "Is Nvidia a Buy Before 2026 Ends? 2 Things to Watch in December. - The Motley Fool",
@@ -52533,7 +52216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7ae5bc2d74f34cf8": {
    "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52550,7 +52233,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -55064,7 +54747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -55739,7 +55422,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "20478c0d1f95d5c0": {
    "title": "Eli Lilly Tokenized bStocks Price (LLYB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55756,7 +55439,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9756293a8c716dd0": {
    "title": "Why Meme Coins Can Rise So Fast - FinancialContent",
@@ -57957,7 +57640,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
@@ -57974,7 +57657,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57991,7 +57674,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2f0ac33e49f7505f": {
    "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
@@ -59278,7 +58961,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "2f517ea10bfd0965": {
    "title": "Crypto Networks Add Post-Quantum Security Tests and Upgrade Plans - www.tokenpost.com",
@@ -59692,7 +59375,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b50278616061155a": {
    "title": "Dogecoin price on Dec 8, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -60335,7 +60018,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b96eb841b8a8ca54": {
    "title": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate - CoinMarketCap",
@@ -61400,7 +61083,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "0116aa499c1b328e": {
    "title": "Binance Coin Trades Below $522 as Futures Volume Falls 27.52% - www.tokenpost.com",
@@ -61619,7 +61302,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -62187,7 +61870,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6903eb215abc46c1": {
    "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - Mitrade",
@@ -62208,7 +61891,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "2d4a8ad5051e452f": {
    "title": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market - CoinGabbar",
@@ -62221,6 +61904,46 @@
    "id": "2d4a8ad5051e452f",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5acc94bf7ea83840": {
+   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
+   "published": 1796795047,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796796089,
+   "id": "5acc94bf7ea83840",
+   "score": 0.052,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d39e6294c7c58366": {
+   "title": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlRNbUJfcll1VnY0UlVZTlZocG9yM0l6c2ljR1JTVkF1MnVsamJ1d2h0ckdPX0JKN3hDb25vVEJmcExsSF9nSmhURkVmdUg3a2o4cmpreWRmT3VKek02ckVpYXdEZVcwWUxMZWR2dnBjN2oyX1J6OEVnWmJ3SGltYVdRUHlCd1VuY3hJTlcyMjJQYmljU2R2aW9ld1M2Rmt3VnpMT1dYUUQwUU1IUzhXYjhqZEdlc1g4M1I2V2NONmxsTzBhWDExQnJUZEhBTFdGZG92WlhmV3JVVkduZHR5M2U5Y0p5YWF2U3lxWHhCTllkcHhuQlg1RVZjNWIxN2hCNHFIeHhKWm5wOTB2bHAwelBn?oc=5",
+   "summary": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) Seeking Alpha",
+   "published": 1796795394,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796796089,
+   "id": "d39e6294c7c58366",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
