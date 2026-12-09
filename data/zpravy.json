@@ -1,116 +1,5 @@
 {
  "articles": {
-  "b7d085502e406037": {
-   "title": "Wallets linked to Kyle Samani move $53.1 million in SOL to trading desks - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnVoVVhPVnN6ZlRad3dBVWt4UjE3dE03ZEgzZkI5UEJ2VWQ3V3puNFNWbmIyakxLcnRwaTMybDZCVTdrc0JKMmw4N09SWjhrV0YzV2QwUjRqS0ZGUUJpM09DTDVTX3FhZWtOVXUzd0ZzV0F0OFFmM0RyMk5ROWJObQ?oc=5",
-   "summary": "Wallets linked to Kyle Samani move $53.1 million in SOL to trading desks Crypto Briefing",
-   "published": 1796615663,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796615902,
-   "id": "b7d085502e406037",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c571bc0bcab3c187": {
-   "title": "Gold, Silver Prices Fall Ahead of Fed’s Last Rate Action for 2026 - SPDR Gold Shares (ARCA:GLD) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajNmbzJOOHFNbVlqbzBKUlNRZUdCakRTRm1yQUs3dmxnUmM3NlpIY0dTNzJ3U3o2eXFaV2dDVmpwcEsybmZBLUpidnZLQlJQVnBVaERiQUtkMGRHdnMtTmE3bDhPVHc5QXd5S3p2UWlhUWZXem1FMndDUDZrYlg5ank2OVlhbnpCT3Rzc1Rua3FaUmpwS19YWnVjT1JWc0Q4Sk5ncUhqeTFuTlBWeXdrelFoZw?oc=5",
-   "summary": "Gold, Silver Prices Fall Ahead of Fed’s Last Rate Action for 2026 - SPDR Gold Shares (ARCA:GLD) Benzinga",
-   "published": 1796615470,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796615902,
-   "id": "c571bc0bcab3c187",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8643fa608eeb6fa8": {
-   "title": "$2 Billion in Dormant Bitcoin Awakens as 43,079 BTC Moves After Years of Inactivity - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BeExzTm1Sdlk2elg4dElUaF9HUmVHUWhKQUJGdXBfOVg5VFRWNWtheDl6eHVpMUd0MkpBQ2F6QTU0V0o4d09BNjVrUERMLXVsbVlWb3VTVEE?oc=5",
-   "summary": "$2 Billion in Dormant Bitcoin Awakens as 43,079 BTC Moves After Years of Inactivity Cryptonews.net",
-   "published": 1796615982,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796616665,
-   "id": "8643fa608eeb6fa8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d0dcd2ba76ed657": {
-   "title": "U.S. Treasury Delays MEXC Fund Transfer Ban to Jan. 9 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91ZGVTSFFUVENSZmVVMmdYZl9pOS1yaFpNbzFudkd2T1dsVWNYRk5qX0JZSkFDa3o0T2x6QnpxdUxMTXJva2Z1TmRHYUwzdkJNQlRNU19uTEZSTmM?oc=5",
-   "summary": "U.S. Treasury Delays MEXC Fund Transfer Ban to Jan. 9 www.tokenpost.com",
-   "published": 1796616000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796616665,
-   "id": "2d0dcd2ba76ed657",
-   "score": -0.96,
-   "words": [
-    "ban",
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "5c97a5542b5689bc": {
-   "title": "Nvidia CEO Repeatedly Says \"I Do Not Recall\" to Congress - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblNidElBN3I5WWh5Mjl5SmJ1N2k5a2FieWlJeGNJT01lQUdrOG84ZDdEZ19QV2dOZFQ1bVBLZmE1cE81LURXc1JvZk1GTk5sNHJXSVMydUdMMGwzaXJVWjgwVmxfUjlPbEgtbjQwXzZvYVFRbEpaV1FzM3JjdTF4RENQYUtNcHlzcThWZDY3TDZLdw?oc=5",
-   "summary": "Nvidia CEO Repeatedly Says \"I Do Not Recall\" to Congress Briefs Finance",
-   "published": 1796616000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796616665,
-   "id": "5c97a5542b5689bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bec9e7f16965d0d1": {
-   "title": "Asia stocks subdued as AI concerns, Fed rate outlook weigh - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDExTU5RTVhHYnZjc0xFZVc4eE14bWxBd3J6VHFiRHgxaHd6eVppSXZYbk5UX1dGX25FSGJ0VzBaVFFVNEZPdnJCdjFuYjN4VEVweGNhRE1GekZvOUNrYUFGVXdVVWExSXF6V1ZiWUk1QmtlVnJhVURCWFVJcEJmWnhfc2pPVHp3VTJYRzNmTm9sbHEzcUxaZkZNQ1M?oc=5",
-   "summary": "Asia stocks subdued as AI concerns, Fed rate outlook weigh Yahoo Finance",
-   "published": 1796615700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796616665,
-   "id": "bec9e7f16965d0d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e9da5ad03cf786e1": {
    "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
    "link": "https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins",
@@ -282,25 +171,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d2321ae4445c8815": {
-   "title": "REALITY CHECK | Ethereum FoundationUrges Tornado Cash Users to Withdraw Funds - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3OHhoeVBCbFZsMkgwbHdTTUJsOXE1d0tRbmZnR1NzNWJYaGhTZTBuV00zcUFjbVozaDE3N1A0djFlVmNqMk9RYVNPWWZnb2ZnUTlSdlhYSnJlSi16QkxVY1RPYXNLWUNhTTF6TEF2VHNpT3lySEg4RDd2Y2Qwdw?oc=5",
-   "summary": "REALITY CHECK | Ethereum FoundationUrges Tornado Cash Users to Withdraw Funds BitKE",
-   "published": 1796616043,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796617878,
-   "id": "d2321ae4445c8815",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "61f7a784ca77c9e2": {
    "title": "Ripple News: XRP Goes Post-Quantum On Test Network While Bitcoin Debates - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMk44ZTBCYnRnUE9zR3VwTEZFSm44V0htWndFRVdYc1gyeUk5SDZFVmV5X3hLajEyLWFXNmwwaUlicGNJOXhvaXNWcG1HaThud09fQnpsZV9hNjZ2d0tINktxc1Z3MTA3TXlsM1I2c1ZxSkowbWhZT0FKUHZDdzZ6RmtVeGZ1R18teTZOREhnWGtaZ3ZhcW8xOUFFN2pmajZyQ3pDbnRzRVowc2lsUi1YWNIBtgFBVV95cUxQd0VvRmdfemtBNmJPRWtBZUhSY1ZMbnd3V3N3N1pVM0N3TUNnSVQwWDV1MGpUZm5vSGduS0xyZ2RrbTNZZzFtQW1DR0FvSG5MRGF3RmFsc0U5b2d1b3VyRkp0WDZWcjZnaHNzb0YyZEVBMy1EYXlFT05XbHBaTTlZdlQ1aWFuNnRPMzExWDF5dlpZam5ic2VMcWVYaE5WWGx1QnVkTlB6WHUtZHB6Vm5HN3ptektUUQ?oc=5",
@@ -373,25 +243,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "542eb54a0e3b8f46": {
-   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVi1OcThlNmwyNEU1Z0dobUFnUUs1TGNYV1hKa0wtTFEyRUkwSkVVSnZkS2Z3RnVNWUlpREk2ZXUyUEVVSlF6SkFoWV9DZVlYWnNEaGRNRXozWERsdWI2UlNLM1BUNG1KUTkxMHFwSGFMd3d2RFRyTVhyMFJlMmF4TGxnNHQwNklrTl9QLUtYbExlZG8?oc=5",
-   "summary": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus Yahoo Finance",
-   "published": 1796615520,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796618461,
-   "id": "542eb54a0e3b8f46",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "42d6d9a4adbfb027": {
    "title": "Gold falls as firm dollar shifts focus to Fed meeting - CNBC",
@@ -518,25 +369,6 @@
    "kind": "krypto",
    "first_seen": 1796619069,
    "id": "4d4ca8c4cfa6ea66",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2ea35629af7b9e2a": {
-   "title": "Bitcoin's Quantum-Resistant Shift Has \"Cleared the Hard Part,\" Blockstream CEO Says; Draft Eyed for January - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5idmRLOWZyVjY2YWFHdC00cDFKc3lGNlQ1a0x1bGJueGVFWFdnNkgyUVY0WWpaR0NuVWxDWnE2dm5CaUFMalZ3T0RKenZrT3Y5aWJIMHlUYTFGVjRMMFk0WndKWEczd05hbUxRaE9ZZkRSWkJBNVE?oc=5",
-   "summary": "Bitcoin's Quantum-Resistant Shift Has \"Cleared the Hard Part,\" Blockstream CEO Says; Draft Eyed for January BigGo Finance",
-   "published": 1796615700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "2ea35629af7b9e2a",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -2618,23 +2450,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "bddde40da5a3ae80": {
-   "title": "Rupee, bonds to take cues from Fed rate call, portfolio flows - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRG9kMGtVakQwRDNpd0twemVqU2M0TVhLak81MExfclZ1OXRzeDJTZTZ3eGxPamhrNzI0S3dKcXNRbF80QVhWdlJtTlJDWWctMjU3cXduODV1b3IxOWFYR2dpVWJTRG5lMlF5Z0RXc3ZFaHliNkQ1aVNaQXpZLTVCQzVfQ0hibk9pcDFPNi1CV1p5NmRXM2ptT0pETHVOWl9OclRnMVR5VWNONnhmV2NqY2F0VklETXFsV2VYStIBwgFBVV95cUxNMGNTT2k0VkRSa1F5eEk5NTgtdmtxZFhLTjNISFV4ZDN2aHQ2RnNCMDVoQV93OVVoTHY0TnhUOGt3M3d5YUdUZjlXbmpTYUF1QW1UQi1kWmlQWlRGcW1helBJNmFHZnJ4Qm1MLUtOT0JPXzlyVllTbkMxUDhWUlJlQ2pnckpIaFFxOXdsRm9rZnRvMjBOVkYycHJFUE5RLU8yank0eUpIbG9tY1ZwcnNYNHhMZWhvTlVzS0cydGNRNWVtZw?oc=5",
-   "summary": "Rupee, bonds to take cues from Fed rate call, portfolio flows bfsi.economictimes.indiatimes.com",
-   "published": 1796615775,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796626264,
-   "id": "bddde40da5a3ae80",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5ab3d47496c9deb4": {
    "title": "Microsoft Open-Sources Freehand, a One-Tool AI Agent",
    "link": "https://thedefiant.io/frontier/ai/microsoft-open-sources-freehand-a-one-tool-ai-agent",
@@ -4105,26 +3920,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "daadf8441320028d": {
-   "title": "US Treasury Delays Fund Transfer Ban on Crypto Exchange MEXC - BitPinas",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaWEdNLUJfXzF2c0QzWjFNNnRoRi1PRDdkTmZlanhTV3NONDBCaXl1Nk9GeXZ3SVJUQk8wVm1lYW5QMlFzbDd2Yzl3cGdkM1VVLXFla0hSZ0VqdkJGYUNGZ2gyZEFBZzZYbWFEeA?oc=5",
-   "summary": "US Treasury Delays Fund Transfer Ban on Crypto Exchange MEXC BitPinas",
-   "published": 1796615715,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796629852,
-   "id": "daadf8441320028d",
-   "score": -0.96,
-   "words": [
-    "ban",
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "073a08382a7efd79": {
    "title": "Anthropic stock falls as CEO Amodei pushes for laws that could slow its own growth - Invezz",
@@ -7193,25 +6988,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0387eb0a2cc1e809": {
-   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, INOQ, USO In Focus - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQS3BmeEZjRkI4QzBVc3JnQS1yeUh5Y3RLQzcyM1lUSGczelkycU9aYWtqV2hTbURNY2NxZmlpbmlMOWVjUXBPYVpKSjlyTzl1SXVybnpJUF9GeTYwZUxxXzhoQlVzLVdDSjdzMEp1eEdoX0Vib0JuZmdKODJrVF81ZkY5Z2ZuVkozek1OWUpTWDRoQXNZUkVhZkVTT3pSS2hFMkNsRUN2bkplaEg4aTlZSF93SlY5MzZnY1BIWmJHVWU2dnd5OTBVRlRiRlpVRXowbVd5ajUxblNoLWprejU2c3hkT0RCTENaNXUzcnZ3b3IxamNzazd1c3RTZ0dNS1NuMjdUem5WUzJLc2N0aW9OVi03dW55X2pJSnlvRno0RlFIa2hfX0hOYlM1V0tVdw?oc=5",
-   "summary": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, INOQ, USO In Focus TradingView",
-   "published": 1796615547,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796638858,
-   "id": "0387eb0a2cc1e809",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "9ca26172f88a64cf": {
    "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
@@ -17792,23 +17568,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d76b79c15e767c26": {
-   "title": "iZZOO CRYPTOO(@Square-Creator-bea47d35a97cf)'s insights - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5TmRnekR3dlJHM2REa3NqUnVWT0R3UVoydkdZbHlYWWVnVjhyOWNDdWMyc3pVbDBYMmFDQW85clJVT2pFZU5OaXNBX3dJREt3OUhyWHc5LXQyd0cxVE5KU1lkOVpoaWI4?oc=5",
-   "summary": "iZZOO CRYPTOO(@Square-Creator-bea47d35a97cf)'s insights Binance",
-   "published": 1796615757,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796658633,
-   "id": "d76b79c15e767c26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f84f85a9a56c225f": {
    "title": "Outcome names Chainlink its official verifier f... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmh1TUd2aGRiaHBoVFJTd1lLWDdXNXJNRVFUTnVyaGtzcmlpYlctbEdFdk96OGtzYXc0QVBQNTdWeHJDTDFJbWozTkNTdG82SzFBQjZqZ1pxR3Fhd0JDNlZ5eFpaUzFHWm5KV3FwMXh0X1VRQndDNmJKaDV4Ny1KQTUteERjYUZpcmoyR1NDYnFPYmE5dk0yYzdONDh6M2p6WFZ3azJXZi0?oc=5",
@@ -22122,23 +21881,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d5c6570790355dcc": {
-   "title": "Anonymous Cat Price Today | Live ZCAT Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lQW1pVHZaMXdhSFF4T24tME5WZWRvM212dGI2V1lyOGhHN0RfUm85YWRLRW1yZkFnT2dvamZLeGgybFhwYjRLRmpIbkp6WHZyRHM5TkNzajJiaHNaMWc?oc=5",
-   "summary": "Anonymous Cat Price Today | Live ZCAT Price, Chart & Market Data Binance",
-   "published": 1796615940,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "d5c6570790355dcc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "9214efdc9f376495": {
    "title": "Dogecoin Transaction Fees Explained: What Determines the Cost of Sending DOGE? - Analytics Insight",
@@ -31736,7 +31478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f157980928e36c40": {
    "title": "XRP and XLM recovery: Ripple and Stellar outlook as firms fast-track post-quantum security plans - www.tmgm.com",
@@ -31757,7 +31499,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "59ddf889969c768e": {
    "title": "Nvidia CEO Jensen Huang moves $26 billion in stock into 6 companies - qz.com",
@@ -47316,7 +47058,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "41afa3fd9cd578f1": {
    "title": "The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transaction Disclosure Requirements - KuCoin",
@@ -57276,7 +57018,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f5958f1f3aaee2db": {
    "title": "SEC proposes crypto custody rules for broker-dealers - Crypto.news",
@@ -57585,7 +57327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -60495,7 +60237,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -60512,7 +60254,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2f0ac33e49f7505f": {
    "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
@@ -62273,7 +62015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "42da4acf6236b460": {
    "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
@@ -62720,7 +62462,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8c0bfa6e17bb31e9": {
    "title": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait - TradingView",
@@ -62757,6 +62499,106 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "0dabefb1d8d1a83d": {
+   "title": "Ethereum BN254 Warning Spurs ZK Migrations - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0Y1MTM2QzM0UmlGaWpDSHNTejFiZDB4a2FBc1A2VWhXN3VIeU5TX1psdG9Ocnl5dXppTk45MGJjOG8taWp6cmxhalF5STJzQUNPM2RnYjA4eDNhY3gySC15QlVTTk1HcnB0Z1dTWEdqbkVrU3Z2c2FWNzNhSDhTeTYxcU1fbGY2WjJ0M2V0bkp4QQ?oc=5",
+   "summary": "Ethereum BN254 Warning Spurs ZK Migrations Briefs Finance",
+   "published": 1796788500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796788886,
+   "id": "0dabefb1d8d1a83d",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a141cf6ecfce168c": {
+   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVDB2X0ZxeWNLa0cxLTJSQ2RnM0ZHdHBUajQ3Sk80SkdUNjEtU1NXTnlxbVFQUFc3Sm1pdS1iQmFTeFFVaDZac0p6SWc1TkdZcWU4S2Jvd1F5UmN2MUVIRktydjQ1U29abjVYVnVSbTdnVDlWak9iQU9MMkFZR3daRE9IMGhza19OUGgxZlcyZjBnVUFYMEY2MkJWb0Jib0NBZXpIaTd0THkyWG9TQlJpTWV6NklNQTA5WmNmV1NXR3ZudE0wcG9mTkcxaGNLcmdBOHByWG9fRTItbFM4M1o3Wkd5WEFDc1phc1V1RVZ0WnpvS1RmYXhNRw?oc=5",
+   "summary": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit TradingView",
+   "published": 1796787939,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796788886,
+   "id": "a141cf6ecfce168c",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bf232b8f7b11fad": {
+   "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVXFVQllrUXI3T1J4a3Q0QmwyaU56S0FxNGNtSm1TbGNTNkpFckR0MnZ0bWlXWmNVMVZXSFpaa1hmc0pUV09vdzZ1clZta01iaUZlQWRRVlc1NGg0VzdVY19MWEp1X25tSmJFNzFmbkNMTllPQzdTcG9Lb1lKZkJBZ0o3SGE0b3hhN1pFZmFHTGdRbk5lNENOM3BiSlNjMTBSZE1HM2dwT1RnODgzLXJlaV8tVGZXMjZWcUh4eVBibGJaZXZ6ZzlPVmNTMWY4Q3dXcmI1UV8tTW5BYWtGSGc?oc=5",
+   "summary": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts TradingView",
+   "published": 1796786441,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796788886,
+   "id": "7bf232b8f7b11fad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6bac0853231055cf": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk steeper losses as sellers stay in control - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMHRXOXd2M0hhSVY4eEJ5cnNEZEwzTkRSZHlEWGFnOXgtR2tFc01hRmhMNFNKcHFZVWpCT2l3NzB5clVQbnFmel9Bckg5V21tUnY2eXAzSW9mdHVidFRjTkpXcDY4M2NlRHZZWlV0MUVuNXkwaEJCNWg2VGNQS244cE10alpPYnhWSHdUal9JUFA4clZqSGJQS3JGQkwxbEFqT3NCRUN2UHM0ZGU4NmtRR0h6MnR4X1I2VlpIMjJfR0hGMm5YTjl4SUJfSEllZEhkLWVFV2JPMXhXYkZucDlqRTkwNDg3MF82anNWdE5LTDZkblZZRHl2bTh3?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk steeper losses as sellers stay in control www.tmgm.com",
+   "published": 1796702649,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796788886,
+   "id": "6bac0853231055cf",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1afb14a06b85c86e": {
+   "title": "Beldex Price Today | Live BDX Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IbXo1eFhUNlc4UndrZUpmckt2SGRxMmdFWVRsNERGRW5UMDBYWURJRnFWSGxmZDFFWFlMSEc2UkE4UTdyT29oVkV1WXMta05ZT05RdQ?oc=5",
+   "summary": "Beldex Price Today | Live BDX Price, Chart & Market Data Binance",
+   "published": 1796770680,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796788886,
+   "id": "1afb14a06b85c86e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
