@@ -156,6 +156,14 @@
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "LINK-short": {
+   "coin": "LINK",
+   "direction": "short",
+   "since": 1796801473,
+   "until": 1796808673,
+   "status": null,
+   "trades": []
   }
  }
 }
