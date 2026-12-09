@@ -1,105 +1,5 @@
 {
  "articles": {
-  "486ff6b4adfdbaf5": {
-   "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-   "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-   "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses.",
-   "published": 1796648983,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796649066,
-   "id": "486ff6b4adfdbaf5",
-   "score": -0.173,
-   "words": [
-    "buys",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "45ee4757c65a85a3": {
-   "title": "Strategy sells MSTR shares, buys bitcoin, and repurchases STRC stock",
-   "link": "https://www.investing.com/news/cryptocurrency-news/strategy-sells-mstr-shares-buys-bitcoin-and-repurchases-strc-stock-432SI-5070857",
-   "summary": "",
-   "published": 1796648587,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796649066,
-   "id": "45ee4757c65a85a3",
-   "score": 0.336,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "ca6288f7467829a6": {
-   "title": "Strive Inc: Purchased 90 Bitcoin During Perio - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTmFVZUVNbnpUdTRHcGNUYU5OaGtseXVlOWhBZ0lnVnU0V1JyOE9ZSFNnZ2tDU2ZLcnJWSlFYSV91QnFqSnEwMGRiRzVJMGxQaGdYSTNXZzZiN1V3RHRoSVZiREFZSlJEcm1aNEJZbUM3dXk5QzBNSnRDbFlqdnZxRGY2b2JJRmNxd2FWbXlIS2RWZi1NQmw0RGgzaUMzWmMwcU93VA?oc=5",
-   "summary": "Strive Inc: Purchased 90 Bitcoin During Perio Moomoo",
-   "published": 1796648990,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796649066,
-   "id": "ca6288f7467829a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd7c487412b198dc": {
-   "title": "Dogecoin price on Dec 7, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnFWc00tOHVfVEJpTnNOa0xRTXdiQjZIT0xiQTl1dUNtdEt1WGl4VzVMbE9hbmo3bml4aFVIdXV2aUJTZnBYVnRrLWpPY2lIdEd6aWF5ejZ2YXpQTlVDZHR0UmE1TXF5SXQ3VE9tYjRIbDZGWHR2Wm9PMERoUVVRQVFGLTlIZTdFaG1MMll2UEs3SzM3VWtxZ0pIOWd1ZjhZOTkxeklERWhQNXZnSG9sUHdGWQ?oc=5",
-   "summary": "Dogecoin price on Dec 7, 2026 at 9am EST Crypto Prediction Market Robinhood",
-   "published": 1796648829,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796649066,
-   "id": "bd7c487412b198dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 18
-  },
-  "a79ca36e798e82da": {
-   "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-   "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
-   "published": 1796648926,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "a79ca36e798e82da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "00aeb885c9d9552d": {
    "title": "UK Plans Stablecoin Settlement in Securities Sandbox",
    "link": "https://thedefiant.io/converge/regulation/uk-plans-stablecoin-settlement-in-securities-sandbox",
@@ -176,27 +76,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8727e62624ff926e": {
-   "title": "Strive Buys 758 More Bitcoin, Raising Holdings to 44,210 BTC - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZel9Vd2RTQVZpeldOb2Vld2tWRm9XUDYwSHEwTERMQnpyRm5BZVpVcWhWZDIzRjEyaVJ6WDJOTXlsb3hOU0tRQUV1QmJzUUFJOVRDXw?oc=5",
-   "summary": "Strive Buys 758 More Bitcoin, Raising Holdings to 44,210 BTC bloomingbit",
-   "published": 1796649016,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "8727e62624ff926e",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "56a79197f69e4ce1": {
    "title": "Mike McGlone Warns Bitcoin Could Test $28,000 as Stock Market Risks Mount - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ILU90YzlIMWtQVDJhT2pRWDR3N2Y2dHhxQVdFMS10RUw0cW1KQXp6d0t2U1JScEJncUo3MVlVQl82U1VvTlNKbVowOE4zVnRKTUt5QU8tdC1LMnd3VG1hV2MtYTM1eTJIMFRzaldnTUc4dkstUmVpSHFHdDU?oc=5",
@@ -209,27 +88,6 @@
    "score": -0.482,
    "words": [
     "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "15b0d1c24f06d4a2": {
-   "title": "Strategy Bitcoin Holdings Face Stress Test as Quantum Fears Rise - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUVZsSGlGUk0zLWdWWFNFZWpCZDU4dXNsSFU0aGtjempsbmY3cDl6d19xT3lrc0F2cmJ4bjhSMkdVeTN0NUtfdjR5Vl9PNEdsQWt1UEl2c2lLTlVjQXBLRHluSC16YWdhOVpXWmY4NjJaM2VLVUc4Q2hBU0V5eGVGUlJsNA?oc=5",
-   "summary": "Strategy Bitcoin Holdings Face Stress Test as Quantum Fears Rise CoinGabbar",
-   "published": 1796648760,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "15b0d1c24f06d4a2",
-   "score": 0.422,
-   "words": [
-    "rise"
    ],
    "coins": [
     "BTC"
@@ -252,23 +110,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52ddcd5e3c427f39": {
-   "title": "Should you open a CD account before the next Fed meeting? - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lSnNXSldpbXpla3NnZDAxM3d4Uy0xVjN6TUthMnMzOU1kS0hFNnU2NnF5c3ZEdkRfeExycHRNdzdzdFRiMjJHa3FkeDFrM0F5alY5UVh1cVhKT2RubmZDbUFzSjFNOGN6VmtrZExvQVU1WWRzUE1jWGIwbG4?oc=5",
-   "summary": "Should you open a CD account before the next Fed meeting? CBS News",
-   "published": 1796648949,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796649654,
-   "id": "52ddcd5e3c427f39",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -329,27 +170,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "45bc55e3d19b119d": {
-   "title": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHFGS01fUTZ1aDVoLWJKalF4eTlxTl93THNsVTctTnhGUm5NazdKTVRLX2I0WXIxTVJDNlBRTGxZLW1OaHVtSVlSN1EyZUlmUWNWaktsSkIwTk5oWHBCclBZeHNVM2xza3Vob1VYc1lGdFo1eDJMQUE1bC1CSUM5MWxleXl1UkhJN01yQmowelBaSkw0RVVmdDF1NXhPN0RKMDMwNEpTYw?oc=5",
-   "summary": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 Yahoo Finance",
-   "published": 1796648753,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796650277,
-   "id": "45bc55e3d19b119d",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "04add60a6bca4979": {
    "title": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming? - CryptoPotato",
@@ -690,25 +510,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "08b157ce77aa52ad": {
-   "title": "Tech Company BTQ Technologies Sets Q1 2027 For Bitcoin Quantum Mainnet - Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zeG1qbXRLREJ5UWpfOHhPQVFVMUFnQ0RNc3l1bndDQXVELUpqWHI1dGlWTkR6YWVzRDN1d0QwQnFUd0pFWHZ2UU9lbURxWW5DOTFQTVJ3TFFKRWo2R0tSUzRzaTFadzA1bHJsdUJIcWNpR2hWdW9RMU1B?oc=5",
-   "summary": "Tech Company BTQ Technologies Sets Q1 2027 For Bitcoin Quantum Mainnet Quantum Zeitgeist",
-   "published": 1796648562,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796651457,
-   "id": "08b157ce77aa52ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "1cf68b478575c588": {
@@ -1429,25 +1230,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "79d91cdca89dc5d3": {
-   "title": "Backpack's Armani Ferrante: 90% of Our Treasury Died on FTX. Now the CFTC Approved Our Exchange. - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01ZjlKX2tMYnZ1cTZtVG5tSEdwaEh2WDYwTUQ0STgtT0RfUk9fbTd1UUJWWDZNa1VUaGxQai1Ma3cyMkFfUWxvTHFtM0dhMjVqdllQN1U5M05ja0U?oc=5",
-   "summary": "Backpack's Armani Ferrante: 90% of Our Treasury Died on FTX. Now the CFTC Approved Our Exchange. BigGo Finance",
-   "published": 1796648880,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796653262,
-   "id": "79d91cdca89dc5d3",
-   "score": 0.716,
-   "words": [
-    "approved"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a2de12636a56ee28": {
    "title": "Solana Perpetual Futures Volume Surges 171% to $7.81 Billion - Kriptofoni",
@@ -9518,23 +9300,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fb0f210d0d6a96c1": {
-   "title": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWNtX1VlalR0STFlM3VJblVDY1ltSFY0bmVkMHdhSW1Jc0c0VTl6VEhlSnVGYzhEanQyNWJBanBuT1pjZFo5b25hR1YzS3N3cGV4SGVXMlNJNWFJNEJHUmp6MndSbGp2TTR4U1A5NXYyRUdRbmtWNXpsNFp0SFR5MnJqT0hLVGpYWllaU19jVVNpOEV6VDBRYjYzRy05cHh5bUc2cEcwRW9rNTg?oc=5",
-   "summary": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets WSJ",
-   "published": 1796648880,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796673056,
-   "id": "fb0f210d0d6a96c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d848b27678d4b905": {
    "title": "Kalshi trader won $927,000 predicting Jensen Huang's return to Nvidia. Now he's betting Huang stays. - CBS News",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xQzNTa2xWRWw5bXZYSG5wVkpUSy1kVDJOek5jRU5xZWc2eDlQRFNxYXJYLTY4RFBxUmdha0NSNzg4YmMwQzRhMk91cjVaMnBvdHVrMzVIV0lPWHk4anpqLVVBS21SdEFNQk5CbDJJdFl6c1lnU285eUxzc3pzZw?oc=5",
@@ -10573,27 +10338,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "316cfe2a85b4aeb1": {
-   "title": "Crypto Market Cap Reaches $1.72 Trillion as Bitcoin Rises 0.77% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94cnoxRFRjZmRWTG4wYXNSZEpsQnNyY3hRS3FBaUVXUWdHYnVIbnhqNDR3QnZicFlER2gwd0RkSlFJVGhoUlBaX0lRSEZSOHhLUzg2bkxNbmNsQQ?oc=5",
-   "summary": "Crypto Market Cap Reaches $1.72 Trillion as Bitcoin Rises 0.77% www.tokenpost.com",
-   "published": 1796648747,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796676650,
-   "id": "316cfe2a85b4aeb1",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -29470,7 +29214,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "04e2757d73ce1d82": {
    "title": "Ethereum launches three post-quantum devnets with 65,536 validators - Crypto Briefing",
@@ -29733,7 +29477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9ed26ae31c4053f5": {
    "title": "Solana (SOL) Price Prediction: $59.83 price stalls below key averages as Standard Chartered trims its 2026 target to $250 - Blockchain News",
@@ -46641,7 +46385,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8cad10f99c59fcc7": {
    "title": "Watch Garretty Sees Fed Cautious on 2027 Interest Rate Outlook - Bloomberg.com",
@@ -47533,7 +47277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "5d8427f3a5a73c1c": {
    "title": "Binance Transfers $6.36 Billion from Hot Wallet - Coinfomania",
@@ -48501,7 +48245,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "bc1655d0ea7e0e0b": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - Yahoo Finance",
@@ -49846,7 +49590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "0cdad447c63b10b8": {
    "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
@@ -49979,7 +49723,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "939ed621cc66720b": {
    "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
@@ -50362,7 +50106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "8e9caa53cbb01e80": {
    "title": "Gno.land Price (GNOT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51337,7 +51081,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "065471d3d6603fef": {
    "title": "Bitcoin Quantum Plan Adds Two Ways to Keep Current Curve",
@@ -52595,7 +52339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "665c6eec8672caf4": {
    "title": "Robinhood Rolls Out 24/7 Perpetual Futures Trading for XRP, Bitcoin, Ethereum, Cardano and Four Other Crypto Assets With Up to 10x Leverage - Howl.Link",
@@ -52861,7 +52605,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "bcc6be2416a32a74": {
    "title": "Arthur Hayes Buys Zcash After Crash: Can ZEC Outrun Bitcoin Rebound? - CoinGabbar",
@@ -53285,7 +53029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "75c7b6329461c7e9": {
    "title": "Solana-based Proto raises $5M to bring leveraged trading to prediction markets - Crypto News",
@@ -54062,7 +53806,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "980d02d197fa2f26": {
    "title": "UE Crypto platform launches free Bitcoin and Dogecoin mining, making it easy to earn passive income - Crypto News",
@@ -55435,7 +55179,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d65cb700efa6bf46": {
    "title": "NEW Price Today, Historical Data & Market Cap - Bleap",
@@ -55452,7 +55196,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "68677d9ac8006041": {
    "title": "iShares Russell 2000 Index Fund Tokenized bStocks Price Today | Live IWMB Price, Chart & Market Data - Binance",
@@ -56589,7 +56333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 12
   },
   "77c7f259a6bc3a46": {
    "title": "XRP XRP (XRP-KRW) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -56824,7 +56568,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d10390eaa662cdeb": {
    "title": "1 SOL to USFF - Solana to USFF🔥 Live Exchange Rate - Bleap",
@@ -57447,7 +57191,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f10f4ab17c39cdce": {
    "title": "First Thing Today | Farm bill fate uncertain; Fed rate decision looms - Pro Farmer",
@@ -58437,6 +58181,340 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f548537b7a3f56e": {
+   "title": "AI anxiety and housing costs push young US adults toward speculation",
+   "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.",
+   "published": 1796821188,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "2f548537b7a3f56e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9c21fef896b4213": {
+   "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+   "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
+   "summary": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows.",
+   "published": 1796821378,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "d9c21fef896b4213",
+   "score": 0.291,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ee4e815ab6aaa0f": {
+   "title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet",
+   "link": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+   "summary": "Bitcoin Magazine Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet Google Quantum AI researchers estimated that up to 13 linked quantum computers could recover a pending bitcoin transaction's key in 21 seconds - no such computers exist. This post Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computer",
+   "published": 1796821619,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "5ee4e815ab6aaa0f",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd797fd94bbed760": {
+   "title": "Washington needs to restrict imports of Chinese tech products — to help American companies succeed",
+   "link": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
+   "summary": "FCC chairman to discuss agency’s new national security mandate today.",
+   "published": 1796821200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796821862,
+   "id": "dd797fd94bbed760",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "327524c5f34c67dc": {
+   "title": "Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTktJV3ZuNTU3Um1UcGpnd0hFUndSVjA0NGNzLUc5dDF1c0pqcUpjcFZ1S3Q3VElOMkY3UlVpS2laQjBXZnJUNk9sd0pCMlNBRW1sVG1vc0xOcm5PVHlUUGRqMTM1OXdIWlFZSE5kLWdUY0VPVURVU2R4YVdpcHFlYmUyN2J0NlNiMDJLWHU3OU96Z3Vuc1BuZWUxNURWQQ?oc=5",
+   "summary": "Robert Kiyosaki, Once A Big Bitcoin Bull, Says Dollar Is ‘Fake Money’ Again — But Cash Is ‘King’ For Now Yahoo Finance",
+   "published": 1796809137,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "327524c5f34c67dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54fa884f22460d0e": {
+   "title": "Arthur Hayes Favors Zcash Over Bitcoin, Plans to 'Fire the Bazooka' on Fed Signal - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUkwelpzWG5rdnNHYkgzZ19GZ0wxZjQwazBNWFFIeVJ1ZnhzREJlYUJzRlpfM24zdUxtZTZ3ZDRraEJzYjl4QW5NaGhYbUNwSkRKMHJFMTgzd1NMQ0dLaXNBSU9VVlVLbXMwa0FWTUtaRF81M2w1c0txa2p6NW8xWVc5UURMSVlsQmhnVGRVMVRRalViaEp5YnJ4bU9sV3VoY09LZ3VjNV9lTkdFeWVOZkZqRmx3Q28xWGxobTQ4TWlPSU14VmtZazZaVmxIUW5IZDNzZ2NKVQ?oc=5",
+   "summary": "Arthur Hayes Favors Zcash Over Bitcoin, Plans to 'Fire the Bazooka' on Fed Signal Benzinga",
+   "published": 1796820906,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "54fa884f22460d0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "838fd4201fdcf8d2": {
+   "title": "1 L2P to ETH - Layer 2 Protocol to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sUXNDcDVFM3JQb3BfUGcxUHhVX2lZOXIyLUdjN3BpTWRLUFdSU25SWjFuUERoSEtYdHBwYnJTelBhWTNOZDcwdUlENnd3ZUc3MklKeHh1TTNoNFFEZzVnSFlNYjAyX29aa3Rj?oc=5",
+   "summary": "1 L2P to ETH - Layer 2 Protocol to Ethereum Live Exchange Rate Bleap",
+   "published": 1796817534,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "838fd4201fdcf8d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ac8fd0faa49ab66e": {
+   "title": "XRP price at Dec 9, 2026 at 9am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjRRekFpLTFQTk5MZDZMU21wZ2dWZ3MzWVpSSEtHSWRSdDE4RUw5WWpRdm0tMFgzclpsVjBFbXpmZ1prLTdKVkJMb005WThYZUowei1ydDUzbFFZQWFfblNuY0hGNDhOSm1ZS2lPVkJGUE5xVGhlNngyZmFhYWFZb0N2bzJtTmpRc3VybERqODJGZzRBeWpTcmVrMkozVGI0S3lQWFAxMm1ZQ0Z0?oc=5",
+   "summary": "XRP price at Dec 9, 2026 at 9am EST Prediction Market Robinhood",
+   "published": 1796821406,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "ac8fd0faa49ab66e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "06dc51aa8952c022": {
+   "title": "Dogecoin price on Dec 9, 2026 at 9am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWGlfenhtb2VxQk1xZ1ZXVUR1ZlEtMGZmbXVLeGFHTlVuY0xHaVlTYl80NFJheXA3T0JtaDhSc0VmamZNaFJoZHJvTVR0T0Zhc1F6d0NfQ3E2ZEtUemNOMEZ4NkhKM3RSajRaZDFpdnVEdzU3eEFYbzhQUFplQUpQZGpXSEtUdjctTkY2dGpwQTlsOUZIU1BoSmcxeGs1ZnhyMG9JMXowNkhJdjdvX0NYWXY2aw?oc=5",
+   "summary": "Dogecoin price on Dec 9, 2026 at 9am EST Prediction Market Robinhood",
+   "published": 1796821406,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "06dc51aa8952c022",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "c0fe0d288e1f539b": {
+   "title": "Midnight Crypto: Could Hidden Trades Lift NIGHT? - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80eXRCLTdzZ2NqNHEtT0pEdml5R2gxanhNU1dPMkRlOHdRVUdxTWhEYUQtNTBTbUhCdTFN?oc=5",
+   "summary": "Midnight Crypto: Could Hidden Trades Lift NIGHT? Howl.Link",
+   "published": 1796813109,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796821862,
+   "id": "c0fe0d288e1f539b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f6837a86f62b0cc": {
+   "title": "Options traders see historic earnings move for this Nvidia-linked giant - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmZ4anBsV2ZJemF4QmNydHNPZ0FyNWQwTHFXa0EybUI3bXBGcGtwMVpKOFBmVHFRREd4ajZMbmhUU29YYmp2VHJwVTJaQTlXVDdCWGJ2N1pDc1NyWUpUSE1oSjlkZ3ZDd0Z1b3UxbVVxbURMaGxlR0JHZW5FaFpQdEtadzhYeTY2NWtnN2tCLURLWW10YUhFWWJkUWxVd3VjSjVVYXBYc3FmU2050gGyAUFVX3lxTE9MV1lZMVpVUzRJRDZNdjExQnFmRUZ6VUtDUWZvUlBieGNMNkNvdVZTWXpCZS15ZnJ5R0FOaHV1c1RuVDRyNjRrTzZPcHo2Nnd1VlZlRTIzU1UtamtGc0g5SXdNcS1tU2VrZFZGWUdUbmVIaHdGNk5hWHV0YmZsUDRaaTNRaUU1NzM1Y2dJcmYwbUltZ0szQ2lldi1LVkhBTW9sMUxJQjhWUXBhSjRtV1pGa2c?oc=5",
+   "summary": "Options traders see historic earnings move for this Nvidia-linked giant CNBC",
+   "published": 1796818889,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796821862,
+   "id": "1f6837a86f62b0cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "620429c1eaccc2bf": {
+   "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORG5tZW1QZUttWDNyc2k0NWNrQUZwNmxLTlltNmlBbmNyeWlmU21vN2JOTjFSNkpUUDc0MmlYcTI4STR3Nkx2b3BUblRzWW9Dc2NpRGlHRzZxVmJjeGNneHgwbUlucm80dTdvWFE1WncyU25kbV83RWxYUTVkR0tmWEdDMlNIS0V1Vk5OMzdGWWhSWEJobkxNb2xBQXAtSXpRbjZtMVQzRmY1UlFyUHlpRkJUMnZkblNPNkN5azNzckdkZnoyellyalp6S0ZjYWtJUUNv?oc=5",
+   "summary": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report Yahoo Finance Singapore",
+   "published": 1796821248,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796821862,
+   "id": "620429c1eaccc2bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "243eb0b81a803150": {
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUZBdUZyY1ItU1JHYUJPMnVxQVU3aGFKbVN2bk9RU2xQTGw5OXFuVUdFbS1NNlYtN1RlNm43eDBSTHhGVlJMckZ3MFhMdVJHZFhGS0gwRU9GbDUxRFA5VF9WQnZYMDIxQjFMZjg5UUxCeGRKYS1JX2phM1JfSU9wcXIwMGJYZ21EYUlLSDBKazZpWFhUa3ZuXzVFN0RDWGUyaEgtck9lWmZDRUtvYzRTSXRtZWJkMVNzbUVfUGdB?oc=5",
+   "summary": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts CNBC",
+   "published": 1796820584,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796821862,
+   "id": "243eb0b81a803150",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6d688ddd0ac3a25d": {
+   "title": "TSX futures point lower ahead of Bank of Canada, Fed rate decisions - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUp6eUtBRVoxNWU5UVNpY3RoNXMwY3dhWGxYQzhXb2ZTUS1pRm5YamgtSFU2VUtfb2QyZWdjTGZXLUpzM3Zid2pGSzFVWXRhTVFXVnJuYWsycGU0MGtyS3p6WEJIZjhqbXZ3bUlSZlJIS01wd2RDeEhaWVgtWnJRQjBoX2wxV05WMFRvYVA2UEpaQmFUR19qSEZ3?oc=5",
+   "summary": "TSX futures point lower ahead of Bank of Canada, Fed rate decisions Yahoo Finance",
+   "published": 1796820377,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796821862,
+   "id": "6d688ddd0ac3a25d",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfb22142406b5cf4": {
+   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - huntingdondailynews.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOamthSDgxWnhuT3VfTkdhc2xtZFllMVBjanlJbjNNUDl5RDFvUHNrdVFuQWxGVnVYMWFHaEhpazJIVUFRMlJVNXQzdU1PZHgwaDQwRkhad1Z2cTJ3UU1yM3NOdFJaekRBNWhCbV8wZVRLRlhvYWlHT0tQMk5JWWplN2hsR3RGLW5jQ2VlcldEVk5UcS14dVhRMjEtdDBWWkZ6ZS1qcUVGcUJrb2ZqaDJ0YmZVWjhPbzJPWEpOb3FnQUNSdHhGOVpiMkZaMldTb3VDeXpraG5XUWRqYVNjUWdweG9mRERzWG9LRVh6anZiWXk4aG1sTy1Qc1REcmpMVzBMakp6Rlh2S0IyZEE?oc=5",
+   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent huntingdondailynews.com",
+   "published": 1796821200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796821862,
+   "id": "cfb22142406b5cf4",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b8618740683b5c89": {
+   "title": "Sterling Extends Gains as Investors Await Fed Rate Decision - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWUFIYTU3X0c0NzYwT2thclNNem5FaXV3X0ctMmRTZDZpWEJFU1JaNEo1c3dEaktMN04tYzg5dnNrdkJIdWRZanNPQlZsMDFtUDRuTWR0RS1JNHp3M0h0Z2tWY1JRMnA2NVgyR1M5Q3Rxa3k3UjRxSnhVQ1Rwc2hEOXpEQjhyXzZ4SVZ5OVItR19QX1hkc2hXOElsVmVOZFh6WWc?oc=5",
+   "summary": "Sterling Extends Gains as Investors Await Fed Rate Decision Global Banking & Finance Review",
+   "published": 1796821610,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796821862,
+   "id": "b8618740683b5c89",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "574746d683019ead": {
+   "title": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb3pYczlEV25OVFpqV0Z2QWx1MFdOby15R21zbmozeUpRMUJ2ZFZKSDdEVi1oLWswUVV3TlluU3EzUll5by1EZVgzSm1kZVVyMDJjOW83UmtWTl9aZXMyenMtS0dKWnpZWHgzREVmNkswN0Nnd3NRdWt4QnRBWjlTR0d2Zk9sanFpdU1oQVFBVGl3WWxwdV9SdEdWVEpqQ1d5ZWdrMnpkRFJod0IzSlRJNXE2V256WGlKbEdZUU1R?oc=5",
+   "summary": "Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027 TradingView",
+   "published": 1796820815,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796821862,
+   "id": "574746d683019ead",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5371c6361b57c661": {
+   "title": "Trump Pressed Fed to Lower Rates in Email to Board - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFljSmFqTk9VU2xzdno2LXZJMlZReWpJd2FwRUtDOFh1eFk2SmZ6bnhqcWRiOFJxS1p5SVRpVnNzVzVhemFlX0IzNGhmX1JiOVR2cU85MGZycTdyRTRmQ01BZmVFVHUtaVctR1BidWY0enlxNDc5cmo1elZRQW9XWlN5N19SenNnSlA0S1pIRHhTZDA?oc=5",
+   "summary": "Trump Pressed Fed to Lower Rates in Email to Board WSJ",
+   "published": 1796816460,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796821862,
+   "id": "5371c6361b57c661",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
