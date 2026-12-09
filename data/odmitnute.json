@@ -1,65 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 139,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.794259,
-   "sl": 0.7845496479922178,
-   "sl_initial": 0.7845496479922178,
-   "tp1": 0.8088230280116733,
-   "tp2": 0.8136777040155644,
-   "tp": 0.8136777040155644,
-   "qty": 892.3883565803008,
-   "qty_open": 892.3883565803008,
-   "risk_usd": 9.65,
-   "notional": 708.79,
-   "entry_ts": 1796751655,
-   "checked": 1796784055,
-   "reason": "„Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView“; sentiment XRP +0,19 (33 zpráv za 24 h); trend: cena 0,7927 $ nad 50h průměrem 0,7914 $; RSI 14: 51",
-   "quality": 64,
-   "trend_ok": true,
-   "suggestion_id": "149",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -7.54,
-   "last_price": 0.7864,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView",
-   "fees": 0.354394,
-   "slippage": 0.141757,
-   "funding": 0.028717,
-   "funding_ts": 1796774400,
-   "trailing": false,
-   "atr": 0.006472901338521448,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "zprávy nepodporují long (sentiment +0,14), skóre kvality 43 < 60"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -8899,6 +8840,70 @@
    "gross_pnl": -17.15,
    "pnl": -19.3,
    "r": -1.0
+  },
+  {
+   "id": 139,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.794259,
+   "sl": 0.7845496479922178,
+   "sl_initial": 0.7845496479922178,
+   "tp1": 0.8088230280116733,
+   "tp2": 0.8136777040155644,
+   "tp": 0.8136777040155644,
+   "qty": 892.3883565803008,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 708.79,
+   "entry_ts": 1796751655,
+   "checked": 1796784055,
+   "reason": "„Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView“; sentiment XRP +0,19 (33 zpráv za 24 h); trend: cena 0,7927 $ nad 50h průměrem 0,7914 $; RSI 14: 51",
+   "quality": 64,
+   "trend_ok": true,
+   "suggestion_id": "149",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7864,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Key facts: XRP ETF Inflows $2.83M; $0.80 Risk; Quantum Priority 2027 - TradingView",
+   "fees": 0.704455,
+   "slippage": 0.281782,
+   "funding": 0.028717,
+   "funding_ts": 1796774400,
+   "trailing": false,
+   "atr": 0.006472901338521448,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují long (sentiment +0,14), skóre kvality 43 < 60",
+   "exit": 0.7845496479922178,
+   "exit_ts": 1796784300,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.66,
+   "pnl": -9.67,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9657,6 +9662,10 @@
   [
    1796781057,
    2044.18
+  ],
+  [
+   1796784663,
+   2042.05
   ]
  ],
  "next_id": 142,

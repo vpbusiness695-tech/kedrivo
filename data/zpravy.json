@@ -1,24 +1,5 @@
 {
  "articles": {
-  "52c13a976f2b0232": {
-   "title": "Solana rose 2.05% in an hour to $61.85, extendi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXNqY0JrYUtVeUVDUGl6blJIZEhLajZFOE5jU1hpZzJqTEdDdzRURFJJUWRuLUdIbW9hNENCeHhlYW1jWVpOdmVEb1dXYUMwVG9VOFhKVG5kR0Z2UWZhZnpfMXUxWFhPSWVwUnFJLUNiWm1oc1ZtMjhuNGxmZ2JKNTJMR3c5YXhKX2MtN2l0R2pzVXkwLXBz?oc=5",
-   "summary": "Solana rose 2.05% in an hour to $61.85, extendi... Pluang",
-   "published": 1796611414,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796611852,
-   "id": "52c13a976f2b0232",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "43ea444a7a7a3f52": {
    "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1pPdzdXbHhlaWhiYzgzanA2Z1NkdEd4ek05eXVYb3RDcDVCMnJqNHRzM19BaExFZmFLS3ZBQkxKQXhETmVwOFF2N3NKb3hRV2RKOWFiZnJCSUI5UmlTZDFiMDdqQ2w4QVNNX2tieEFVTHU5QmlDaUN5RkgzczZOQ2l6ZWJaNmM3VXRsMkdERGI1dkVLNHQ4SndyeWJCaTQ5RmRic0dRVQ?oc=5",
@@ -51,25 +32,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "acddd9f2808c6ae1": {
-   "title": "Forward Industries Chairman Kyle Samani Estimated to Have Sold $53.1 Million of Solana in 10 Days - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIQXNMNDFiVWxnXzRQLWt4S0swSEpyLXl5UnJPZE1jQUVYN0hCS0dqcGExbEV5cnN4S1lzU2liTDZyVzdOVlNaQ3VSb095bUlob0ZXLQ?oc=5",
-   "summary": "Forward Industries Chairman Kyle Samani Estimated to Have Sold $53.1 Million of Solana in 10 Days bloomingbit",
-   "published": 1796611730,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796612487,
-   "id": "acddd9f2808c6ae1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -194,25 +156,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "a3d49ced1cc3f0e3": {
-   "title": "Ripple Moves Its XRP Quantum Deadline to 2027, and the Push Came From AI Rather Than Quantum Computers - Memeburn",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03NHVtenR3ZzVrUUo3Zzc3U2pVNk9URGNEckxSM3o1X1lZSGpOQ3I0UFY3MTR0RE16LUdUNlVINVRfQUZVRG9CZ0QzVnYxd2d6UjRPc0s0UHhsX0xWU0I1Zko5UDhkSEdjUFZCSGM4QkYyQS1TYWc?oc=5",
-   "summary": "Ripple Moves Its XRP Quantum Deadline to 2027, and the Push Came From AI Rather Than Quantum Computers Memeburn",
-   "published": 1796611656,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796613053,
-   "id": "a3d49ced1cc3f0e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "784c54ef767dcc91": {
    "title": "Dogecoin price on Dec 6, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -692,25 +635,6 @@
    "kind": "krypto",
    "first_seen": 1796616665,
    "id": "8643fa608eeb6fa8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2fde173cb5e99184": {
-   "title": "BTC price on Dec 5, 2026 at 10pm EST? | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBocjFiNG5MMkFBUDVFZ1F0aExuVEY0LVd4NVY0bjRadUNfY3F0cDhoMmoxUzJnRUR6S19IOUVGUXlmdnNXZFlGYmxsOHZLMmdyTlJlbk55LU9KTWNyNW1ZRHJ4c1I2eUtVNFB3?oc=5",
-   "summary": "BTC price on Dec 5, 2026 at 10pm EST? | Prediction Markets Coinbase",
-   "published": 1796611749,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796616665,
-   "id": "2fde173cb5e99184",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -58860,7 +58784,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "24dd055461df6059": {
    "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
@@ -61587,7 +61511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2f0ac33e49f7505f": {
    "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
@@ -62701,6 +62625,64 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ecce479cf5b60d5": {
+   "title": "GameStop Sells Entire Bitcoin Holdings, Exiting With $330 Million Before Crash - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lMkZWWm15aVJzLTBNN0w1a2s1S1B6ZFBIb1pqcmNtTFgwelRacWxmSG5LR0lkeXdMb1hjNktOd2dQYWJSNUgzYXJSMjJHdE5MamdFRWx6OVhERl9IeC1OQ1RxdXlqbzM2UHloTC03OU80VWpEQmc?oc=5",
+   "summary": "GameStop Sells Entire Bitcoin Holdings, Exiting With $330 Million Before Crash finance.biggo.com",
+   "published": 1796783700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796784663,
+   "id": "1ecce479cf5b60d5",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c95567082472e39d": {
+   "title": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNDZfeVlqM3NZOGpjSndpZ3dXQTFVdmVncGdqSFlnN3hJN3ZNelhaQ2hmR1pFUUVOakg5MVpzNkJzM2tNQzFIQWE1VEJXREVvdnNSeEVGaVh4d3Q4V1ZyYTVXSngxMG1GU3c4SzBOdHFteHVWcEJYZUZWbV9oTGlQVVhrdEtBOVJKcmEwVGtn?oc=5",
+   "summary": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796755641,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796784663,
+   "id": "c95567082472e39d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "456eab319f9a07f9": {
+   "title": "Upbit Issues Trading Warning for This Altcoin, Suspends Deposits - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2g5QkdwTjBnalZNRUlpWHByeW5HdU9mVkVsNEZ2QnN4VmsxMVJzRC1OcWZyMG5zeVBSWEJVd1dMVTB2NmRIYjZ0RUVybDhQcV9GdV9IYWdkRUtELUVzbVBfUG9uRkJIbDlDc2c4S3pYVjBORGhBZ2xZX0dWZWY1cnJrbHV1OWtVRTNWSEpNbTFsTlJyOFFQdEFGNEwtMHlMeDA0Tg?oc=5",
+   "summary": "Upbit Issues Trading Warning for This Altcoin, Suspends Deposits Koin Bülteni",
+   "published": 1796715640,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796784663,
+   "id": "456eab319f9a07f9",
+   "score": -0.918,
+   "words": [
+    "suspends",
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
