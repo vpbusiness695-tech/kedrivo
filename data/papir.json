@@ -16,15 +16,15 @@
    "risk_usd": 20.4,
    "notional": 1232.85,
    "entry_ts": 1796846484,
-   "checked": 1796847060,
+   "checked": 1796847657,
    "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,08 (75 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 453 $; RSI 14: 56",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.93,
-   "last_price": 1490.67,
+   "unrealized": -15.67,
+   "last_price": 1475.24,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.2,
    "notional": 669.32,
    "entry_ts": 1796846484,
-   "checked": 1796847060,
+   "checked": 1796847657,
    "reason": "„Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift“; sentiment BTC +0,06 (162 zpráv za 24 h); trend: cena 49 916 $ nad 50h průměrem 48 503 $; RSI 14: 55",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.46,
-   "last_price": 49916.4,
+   "unrealized": -8.34,
+   "last_price": 49329.0,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -3345,14 +3345,14 @@
   ],
   [
    1796847060,
-   2036.24
+   2015.62
   ]
  ],
  "next_id": 43,
  "streak_reset": 1796753340,
  "pause_until": 1796839740,
  "equity_last": [
-  1796846484,
-  2038.3
+  1796847657,
+  2015.62
  ]
 }
