@@ -38,23 +38,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "4c5b8b7bd1d65241": {
-   "title": "Is NVDA stock a buy? - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16Rl9GNktjRWxYQWVUV2JNaHVHZFRrX2ljU0FUVGJ3OXNqck91V1BVSzNxTlB2ZWRGaGhWMWdUdExhaC12MTFPdWo4Z3JjOGoxOWJEYy1uaUpJU19STlRmODJHYw?oc=5",
-   "summary": "Is NVDA stock a buy? investingLive",
-   "published": 1796686284,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796688090,
-   "id": "4c5b8b7bd1d65241",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d5c4040dbc116fe3": {
    "title": "NVIDIA stock slide worsens even as Vice President Vance supports Huang - NBC News",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQekVJQmxpQlRnZ0FpOUFybE1zQ1pvWUMxWU40YWxubTJwVjE4NDN0b3hEclQ5YmxEWXhTWWswVFJ6Q1RuV2FPeUJqdUtETGlzTU5wY0h5VVR1SjFMVmphemZNLUIzQ28xSzBXdlBWOXBNNTRtN3ZuMlVlQW1kR19pOGpqZXhVR3pmNGFwam9JV1FkQjd2N1JHTGdVOXhxUjFJSnRVSlNDbDdYQThBRGhMWEVPQW5UNk9sRC1EdzBaX3B6VE9O?oc=5",
@@ -742,44 +725,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "ce14d9a2fc479ea3": {
-   "title": "Why Bitcoin’s Price Is Crashing and What It Means for Crypto - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWlBU1VKLUdnMG5pNHNZMHFtQ3UtVmNhTThNWXg3WE5Hcnp1QVg5Q09WMUtaY2ZfdWVCWk43Z01WcTgxRTBSaWFPRV9hQ1gyeUd0TFJ0cjJkaTV4VThmOFZCcHVrcWhjNWFNZ2NHemctYzRJemQ3Q1RIRHBqbEItQzJ2S3hyUHFNZHVVb0hlZDVQbG1CNC1UcGNTQmhTcXZGMTBldk13?oc=5",
-   "summary": "Why Bitcoin’s Price Is Crashing and What It Means for Crypto Bitcoin News",
-   "published": 1796686751,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796692859,
-   "id": "ce14d9a2fc479ea3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d26ef6609751c8ee": {
-   "title": "Forward Industries-linked wallets transfer 811,719 SOL worth $53 million to FalconX, Wintermute - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RbVUtSjROcm9xd0R2dmlFX3NST1dyc0pac1B2cVhJcG9zY2dFazhvZVZ3a2gwQ2dHZ0R5WGsyUzJEMUtEZldpdEZaTVYxV1NmaWxWazRncU1ZQQ?oc=5",
-   "summary": "Forward Industries-linked wallets transfer 811,719 SOL worth $53 million to FalconX, Wintermute Cryptonews.net",
-   "published": 1796686443,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796692859,
-   "id": "d26ef6609751c8ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b06dbed1d192fc71": {
    "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - The Motley Fool",
@@ -8436,23 +8381,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a9716f99ff6bfacb": {
-   "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PNHVXVDkybjFibWVSU1J0X3B5S3FNS3JGZFdROHJGLXhacDE2bkItSWtFT0RFN3U1WkRrM293N0tacTB0MkM4V2dUZ0pzUmtYTVZVbA?oc=5",
-   "summary": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796686800,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796728257,
-   "id": "a9716f99ff6bfacb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "996bb5bab96a9288": {
    "title": "FIGHT Price Forecast After a 20.19% Daily Gain: What Comes Next? - CoinGabbar",
@@ -20825,23 +20753,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "81cd179f3ab998b3": {
-   "title": "Jerry The Turtle By Matt Furie Price Today | Live JYAI Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4NGhBRGZxLXpSZ0dUZEtuZG9sZXJmSk9HVzJxMWlXV0JDRFFlVmVOT1ZkNGNJSVB0T1dWOWhEX3RwRHkyb19uN3Y1V2RsalZ3U1NNYlBTUGNZSHBTUjAtODB2M1VjY3F4QlJZMy1OQ2ozTmZz?oc=5",
-   "summary": "Jerry The Turtle By Matt Furie Price Today | Live JYAI Price, Chart & Market Data Binance",
-   "published": 1796686440,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796755855,
-   "id": "81cd179f3ab998b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "55a0cca68c23d8ee": {
    "title": "Polkadot (DOT) Price Prediction: Oversold at $0.53, but Binance flow data still leans defensive - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUk2MzFmdmRWTlNCZjJjdkx6SW4tUklFdC1CQk1oZjBfdEhJRUs2X1M5Ym04M01XanEzUWJqX1hyZzRhVEdpRFF2YzVMN3ppUzg4bFUtbHJNY1l5SFgyU3BnelQtQmZoNDNfWWQxNWFjQVdGVXh4dWlwQjctb3NiNVlNWDI1SFBOd3dHUUdkWVhTX29EVUE?oc=5",
@@ -25688,25 +25599,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8598d546deb0143e": {
-   "title": "Binance Moved $15 Billion in BTC in Quantum Safety Steps. - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHNGSVBSMDF1ZG1ObkZjOU8zdjZ2RlYwQ3podjZQVzVobTh5dkVpa1M5dWhsek5VRHVrYmNfQXBFXzZZeE1RT05ULXdCeWQ5bExlVzhUUHVmYk1mS1RMWEF4a3l6UFhmN2o5Q3FPNWVxT3JuUTBDbFRMYjNSUE1kZnktY1pzNG5nUG1uN25IQ1Z3a2M5dWl6X3R4ejQwd3p4?oc=5",
-   "summary": "Binance Moved $15 Billion in BTC in Quantum Safety Steps. The Market Periodical",
-   "published": 1796686705,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796766665,
-   "id": "8598d546deb0143e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38467d52a3dd8f4d": {
    "title": "Bitcoin Exchange Binance Delisting 4 Altcoin Trading Pairs on December 22 - Bitcoin Sistemi",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdm5EZldHSWVMbW5WZUZJVHAwcXNOOTBKZ3FINUc3eXJ0RzQ3SWFyaURnM3dLSXpBUmJmYjJnZXJIZnJOX1UwNTEyaHJDeno5eGY4UWVJbW9MNEEtMU5oMEJIZnk3ZzFtcW1DNXVWX1pkWWNQSHVwTHdlQnMzVGYybGJWRWFQVndna1RleWkzdjdhdnRKYk80QlNYRU8yclBJREh3emZzOA?oc=5",
@@ -28763,7 +28655,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d3549926225f6cc5": {
    "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
@@ -30506,7 +30398,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "622892b7ae000119": {
    "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO - Nasdaq",
@@ -33053,7 +32945,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -35518,7 +35410,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -37137,7 +37029,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -38094,7 +37986,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -41897,7 +41789,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bc1b67da72770ab8": {
    "title": "Futures traders’ picks: Dogecoin coin-margined long share falls 2.06 points, Solana rises - www.tokenpost.com",
@@ -61596,6 +61488,63 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "896b04714cf85e4d": {
+   "title": "Chainlink Puts S&P Stablecoin Peg Scores on the Canton Network - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFRFaUdTSXlNb3l3VnhqM1VFZEJWY01mUF9Da0dDblVDU2FKbEtrcHFvdWpKUUVOemtnOEhNTTZYUkMzWHBVcURpNVZYbEdKLUk1aE9wd0d6VkhiXzJHOFBVdXZsb2wwRF9NUUxOQldHcDRYQ2pHQkNqbWhydDNubGpSbFVSalNYVjdkU1dCNnVDLXFJY0dSZlNB?oc=5",
+   "summary": "Chainlink Puts S&P Stablecoin Peg Scores on the Canton Network CoinMarketCap",
+   "published": 1796847300,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796859668,
+   "id": "896b04714cf85e4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11b2fdf7ec248e35": {
+   "title": "Chainlink’s LINK fell about 16% from Dec. 2 to Dec. 9, while planned quantum-resistant upgrades are slated for 2027. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObktLVVZnd0RQeTN3OG95VC1DQXN1RlpfOHRaZUNUWkw0eldsSUhjZ18zakZqN1RtZ0FQVlQyRzJ3RU9ZUXQya2E3Vm9VNUZhVFhuM3h5SzR2N0Q5NDdSdEJNV3l4Mm81eEFtWjBLSFR2NWNWN1g0ZHNQQ3d0YkwzbzN1UHVpM3p4ZlVMVWJBaFROdDlVemc?oc=5",
+   "summary": "Chainlink’s LINK fell about 16% from Dec. 2 to Dec. 9, while planned quantum-resistant upgrades are slated for 2027. Pluang",
+   "published": 1796855501,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796859668,
+   "id": "11b2fdf7ec248e35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "632939a117d8300c": {
+   "title": "Chainlink Powers S&P Stablecoin Risk Scores on Canton - CoinLaw",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGTFlhNGhla0l4SU5aTURsdWszTHFtRHlTeHhXeXdiaTZ6cGNOMVhzRDZ4d2JSMWZQSmZldXFZaV8xeVFraDhDNms4UG0xYmtqY3lkNVptZjRBaV9OZFB0SGRXREZjeWM5SWRUWU1LWQ?oc=5",
+   "summary": "Chainlink Powers S&P Stablecoin Risk Scores on Canton CoinLaw",
+   "published": 1796836553,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796859668,
+   "id": "632939a117d8300c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
