@@ -1,87 +1,5 @@
 {
  "articles": {
-  "65a5b331ffecd972": {
-   "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
-   "link": "https://bitcoinmagazine.com/news/h100-loses-92-8-bitcoin-in-deribit",
-   "summary": "Bitcoin Magazine H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool H100 Group lost a preliminary 92.8 BTC and $845,000 when Deribit force-closed positions in its newly launched active trading pool during Friday's crash, and its board has moved to wind the strategy down six days after announcing it. This post H100 Loses 92.8 Bitcoin in Deribit Liquidations Day",
-   "published": 1796656500,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796656862,
-   "id": "65a5b331ffecd972",
-   "score": -0.993,
-   "words": [
-    "crash",
-    "down",
-    "liquidations",
-    "loses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "71e595fa50e01336": {
-   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-   "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-   "published": 1796656740,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796656862,
-   "id": "71e595fa50e01336",
-   "score": -0.075,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4d8d145260048317": {
-   "title": "H100 Loses 92.8 Bitcoin In Deribit Liquidations Days After Launching Active Trading Pool - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yVmJMWWNaLWN4X2RUYU5xMHdYbURHcHg1RTNSZVpPRkphQWNsQ3ZJUUI4bzhZRnhYbUZjVkpraWR2UlhQaUNoMXAwNWxEZVNOWkpWVU5mdW9hNldvYlY5SE1laldIRENRT3c5YUtuTVNiNTR1U2c?oc=5",
-   "summary": "H100 Loses 92.8 Bitcoin In Deribit Liquidations Days After Launching Active Trading Pool Bitcoin Magazine",
-   "published": 1796656500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796656862,
-   "id": "4d8d145260048317",
-   "score": -0.929,
-   "words": [
-    "liquidations",
-    "loses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "641a1eb55f393924": {
-   "title": "US Intelligence Bill Could Boost Kalshi’s Defense in Sports Prediction Market Lawsuits - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmtQWW1OWVVPUG9uM2JFNmdISFJSekZmOWxuZ2RkMWlNakdKck9NUS01WVFicWlacDZlZXp1LUxHa2VXSkxKd3hVYmNGbVcyOGdwMVhwNmZtY0VBZFYtckZGNjFDbnVtOWF2d200WUhGai1BcGp5d3ZjOWt3dU5NYXZMZzFkWkc5UU5TTnpxWQ?oc=5",
-   "summary": "US Intelligence Bill Could Boost Kalshi’s Defense in Sports Prediction Market Lawsuits CCN.com",
-   "published": 1796656787,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796656862,
-   "id": "641a1eb55f393924",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "32af1558a508c8d7": {
    "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
    "link": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
@@ -174,23 +92,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "fb8818b06fc6c8de": {
-   "title": "UK Tokenization Roadmap Sets Mid-2028 Target for Permanent Framework - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUZNTTVOU2ZzVDc3Y1piZE1jSERna2JtaTM4WHQ3QVJuclgwZm5yUmhIdEtfNjFBdUV2OXZmSDcySmZrSHN3dXFmUkhIV1ozQUNfb0NuNko1MWVFdDdMWHRUdVd4cmdZbDg2eVRWNjNIRzJwTGRCeEdZR0pRc25iY1pUZmNHTGF4Q0RzM1ZBWlg0UDJJbWZpMWZFRGMwSkVucE1tc0FJdnIzeDA?oc=5",
-   "summary": "UK Tokenization Roadmap Sets Mid-2028 Target for Permanent Framework The Crypto Times",
-   "published": 1796656794,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796657480,
-   "id": "fb8818b06fc6c8de",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b6333afc324d3e77": {
    "title": "Strategy buys 500 BTC, funds $292.7M STRC buyback with MSTR share sales - Cryptopolitan",
@@ -519,25 +420,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0b21312c8cf7da5c": {
-   "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0JlNFlfRVJWUWlmUVRLZU5QT0NURHoyV09ZUmRGVXJjcE01Wk1CejhuYW9uU01wdHY2ZC1SOUYxT0c5a2JWNEVCRFlVUXdXQUJhZnNfWTlkUFFYdFlOdHlXWXJhY1F1VlRpdDktYkJUbWFNcFh4aWZFTFNOd2ZxNUhCR3lDNlI0R2w3OXVEa0RVU1o1MkdKNg?oc=5",
-   "summary": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? Yahoo Finance",
-   "published": 1796656742,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796658633,
-   "id": "0b21312c8cf7da5c",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "ad7551cf2e094ed3": {
    "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors - MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQem1WMmxfYlZIbktTTEhyNkg2YmdGbnc2ZjByaTAzYnlCSThYM1pPM3JRZ2U1QnExNFVrc0tEaGcwRlNUU1NlZUlNQnNSdUNSdGgycnQ2LWxjWVl4UWVhSWMwbXBYYmFzVjh0ZkxLUDVuNmtMT1JYMkg5Uks5SnR1d0l2THJVMm9XZkd1ZW4yVFhXeFQ0b2ZjQUxfT2J4ekZCbDJYbGVCR29CMEJqMUNQa2NVMA?oc=5",
@@ -631,23 +513,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
-  },
-  "dbbf4227be2b791d": {
-   "title": "5% CDs Are Back. Could 6% Be Next in 2027? - Investopedia",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2pRZmVGdUlmMmJSb0RzdEFQT1FLNWJ3OEI1elhDR3g2aURFalo5YmswOHF3TXBGQndUbDZ3MVhPc2FSUU83bEVhdWw3RlMtc0dJS0R6MUxSODJKdnJrTkF2WVU0ck9UQk1kbXVVRkszME1YQjdON0VlVFRVLW9UZXNB?oc=5",
-   "summary": "5% CDs Are Back. Could 6% Be Next in 2027? Investopedia",
-   "published": 1796656748,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796658633,
-   "id": "dbbf4227be2b791d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4a0f800a00784c0e": {
    "title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
@@ -784,25 +649,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7ddec1ce10f1f052": {
-   "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rYzlXZnRKUFNGVDRMXzhXSTZtQXBYeGUzRENZOEtvTDFwT0p4dExXaklOWnQ2eFFuS1ZRa2FqOWZDWVFfSW9pdTJFeEtuRVE1MW5KWnVGWjZ5S3lqQWNhZ3Y1VV9ERUhKVTJZRmxDcERqRXoxenFCNzZzdWVMUQ?oc=5",
-   "summary": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? Nasdaq",
-   "published": 1796656740,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796659285,
-   "id": "7ddec1ce10f1f052",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "90a4d35eae968946": {
    "title": "Why Nvidia Stock Dropped on Monday - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGhZT2hsZFpGcDk0VXd2QVpwVG9sbXVSUkxzRXBudXRabnFQZ2F0MUEzdWJaX0lfLWtNZ0c5TGhkdFhKNkRNQkl5M01BRFdid0NVQ05CbUtadGdkRkJ3bFJFZnNybHNtZnM2aVZiT3g0dnJSY191X2dHUTQwal9wdQ?oc=5",
@@ -840,25 +686,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "2499fb700b32bca1": {
-   "title": "Musk: “Plenty of Time for Bitcoin.” His Fix Is Bigger Keys. Strategy Needs All the Help It Can Get - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYW9xU1BNVHdLU2t2VFNTcDNhSlVDd28zQVJueHBJVmhqX0k4dEdBZ3QtQ2hiQWRYcGQ4MnJ4aGRGbTBSTE1nU19EaXpCbGlpM2lSQTZNdVIyV1p5aUxMUmVrbzBBemJrbVQybGVrTUNyTDFVd0oyY214bnlPZWJPR2ZqbUprTXdBOG83aldlb0pfbkl1eFI3aw?oc=5",
-   "summary": "Musk: “Plenty of Time for Bitcoin.” His Fix Is Bigger Keys. Strategy Needs All the Help It Can Get Yahoo Finance",
-   "published": 1796656626,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796659863,
-   "id": "2499fb700b32bca1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "efca6fca8fa387d3": {
    "title": "Bitcoin still has as many extreme price movements as a decade ago. Here's what it means - CoinDesk",
@@ -1171,25 +998,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "6fdabe746d7204f8": {
-   "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQakVsVDBnUWprWUhkdU96dDZWSmwwWTREbi1vMW1XZlNlVW9EVWNTd3FjV1J5eWFBR2FmX3NKZ3lxbTZ0aDAzNWd3TFNsbTBNMkRjR0tyWXE4RjhMbE1ydUJtQmptbVhEYzBNMkNpWm9GTzVjTlNfeTQyYkxzSXdoeXhBT2xTaWRabWFxZjV6SnhJNVNOSGF2N1hYTS15QWxIbThTUjhMTWphYTd0VThvZWZ4V1NqQkluQVY4Tl9OazB5eDJCT2JubjR6QVY4cTRIX1E?oc=5",
-   "summary": "Nvidia Stock Falls Below $140: Is Now the Time to Buy? The Globe and Mail",
-   "published": 1796656800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796660466,
-   "id": "6fdabe746d7204f8",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "a299be782e2f62d1": {
    "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
@@ -3624,25 +3432,6 @@
    "words": [
     "fall"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54493c78b2f86f6c": {
-   "title": "Bitcoin Above $55k Before 2026 Ends? Manifold Traders Price It at 23% - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12UE0ySmtwUXVPdlVKaGNWQUR0dnhyektLLTVpQ0JzRWxlVk9rWlZ3R0tiWXk4NGM4OFRPdTVUbEJ0UWRxVHd1S1FncEp0Y0Y3cWlmN3IyWDZGMjU3dGxKNklENFdHWWhSejVTbHIxZW1UYzA?oc=5",
-   "summary": "Bitcoin Above $55k Before 2026 Ends? Manifold Traders Price It at 23% shattered.io",
-   "published": 1796656774,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796667657,
-   "id": "54493c78b2f86f6c",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -17499,23 +17288,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "9b960e71eed0a006": {
-   "title": "Jimothy The Raccoon Price (JIMOTHY/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xR0JYc2QxYk5aU3otbGU2V1BJMDRYQU5JVktEYjBJZHdQZWxZbEhMV2FSVGRSU0NOdld5RF9TM1p2OGxtdjEtR2dLc3RCbUZlaHdLSnVQQ0FQWDRreklaQmNn?oc=5",
-   "summary": "Jimothy The Raccoon Price (JIMOTHY/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796656740,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796724088,
-   "id": "9b960e71eed0a006",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "a8018811bd56170c": {
    "title": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap - Binance",
@@ -35553,7 +35325,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -40977,7 +40749,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42147,7 +41919,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "456eab319f9a07f9": {
    "title": "Upbit Issues Trading Warning for This Altcoin, Suspends Deposits - Koin Bülteni",
@@ -43338,7 +43110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b96eb841b8a8ca54": {
    "title": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate - CoinMarketCap",
@@ -44622,7 +44394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -47087,7 +46859,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -48706,7 +48478,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -48890,7 +48662,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "1567c5b0ebda2d50": {
    "title": "BNB Price Bearish Daily Trend Tests Uneven Rebound - The Cryptonomist",
@@ -53466,7 +53238,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bc1b67da72770ab8": {
    "title": "Futures traders’ picks: Dogecoin coin-margined long share falls 2.06 points, Solana rises - www.tokenpost.com",
@@ -54229,7 +54001,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -54715,7 +54487,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1439648f01d09c3a": {
    "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again - CNBC",
@@ -55334,7 +55106,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "61c04ae0e0b18c85": {
    "title": "Stocks diverge, dollar edges up before Fed rate call - Yahoo Finance",
@@ -55372,7 +55144,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "355aca1f3c48c943": {
    "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
@@ -55726,7 +55498,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a0b696dac30c3443": {
    "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report - Yahoo Finance",
@@ -55779,7 +55551,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9a4bb6a22e9a158e": {
    "title": "Trump directly emailed Federal Reserve governors ahead of rate decision - The Hill",
@@ -56142,7 +55914,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a6aae8df7c0778cd": {
    "title": "Galaxy Digital Stock Gains as Bitcoin Bounces Back Above $49,000 - Benzinga",
@@ -56284,7 +56056,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "384e012001cfe629": {
    "title": "Naira Plunges to N1,358 Per Dollar at Official FX Market - Business Post Nigeria",
@@ -56809,7 +56581,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "0968a17b87349b9e": {
    "title": "Former Hedge Fund Manager Shares 12 ‘Bags of Crap’ Investments Including Dogecoin, Trump Media Stock: ‘Do Not Buy Any of These’ - Yahoo Finance",
@@ -57061,7 +56833,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d7f5e719c029d864": {
    "title": "Solana Foundation Launches Quantum Response Working Group With Circle, Coinbase - bloomingbit",
@@ -57101,7 +56873,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "10e479a208829bf0": {
    "title": "Convert 10 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
@@ -57698,7 +57470,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "61ef36339aa2d9d6": {
    "title": "Convert 100 ARS (ARS) to AVAX (Avalanche) - Bybit",
@@ -57736,7 +57508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "748402808099992e": {
    "title": "Is Litecoin Down Alone or With the Whole Market? - Phemex",
@@ -57793,7 +57565,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a526ea38ec6b3327": {
    "title": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline - Investing.com",
@@ -57968,7 +57740,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "2fa14b4da1d40290": {
    "title": "Five Servers Breached at Major Solana Validator Host Latitude.sh - DailyCoin",
@@ -58362,6 +58134,418 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "01e2f3cc2eb64e67": {
+   "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
+   "summary": "▶ Bitcoin Magazine Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown Finney Foundation Executive Director Conner Brown says Bitcoin is closer to a quantum fix than people think. This post Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796828434,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "01e2f3cc2eb64e67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b872e3d766080dbf": {
+   "title": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
+   "link": "https://cryptoslate.com/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings/",
+   "summary": "A December retelling revisited the 100 ETH refund, and Ethereum records show only the later repayment to Euler’s deployer went through. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796829057,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "b872e3d766080dbf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74931c7b589b9090": {
+   "title": "Bitcoin Flashes ‘Rare Bottom Signal’ Seen Near 3 Past Lows, Glassnode Says - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY1lzNE5SeW4zVndKV3NmcVlnSlRCV1Nvb3lDMjZxTTlKU3lpM0VhclhBMkJrcS0yWndlNk1QZUVaVmhReEFGVmtoNU4wS21UQ2Y2MzlYZnhGaFZXV3dIWG1lZ2JxTkxoSEQ4QnRaUkY5eEhzc25kd3BFSHVia3VRS1JQaUMyOUM3eUVPRy1TN2VzVlp4ZnQyaWpXclRZVFQ0czJxSWxGN0lVS0xLZFNSYU41ZWlnWG8xY004Yk01bngzMHFHWjZEcmNSUFZDUQ?oc=5",
+   "summary": "Bitcoin Flashes ‘Rare Bottom Signal’ Seen Near 3 Past Lows, Glassnode Says Benzinga",
+   "published": 1796828641,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "74931c7b589b9090",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e047ec02ea0cda1a": {
+   "title": "Bitcoin Will Be “Quantum Ready” In Months Says Finney Foundation’s Conner Brown - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGZOWkxSSF9yaFB0emloUmRyd2lKRHBDN2Y3SXVMekh0QWlZSzdCdUlBR1ZOaEdldHFnREhZcXBBaVh6WGhxRFZRMXYzWjEwUDdZNVFLTC00VFRMcGtjblJDNjg2QTdCb096Njl1UmZIckRvT1l1TVhIR0dNWE5GUkszN0NUbFZnQ1pTVlU4TjgzMFZwZG9CWWtzdENKTUdEdFpPNF9tVm5xX3l3cDFfYg?oc=5",
+   "summary": "Bitcoin Will Be “Quantum Ready” In Months Says Finney Foundation’s Conner Brown Bitcoin Magazine",
+   "published": 1796828434,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "e047ec02ea0cda1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4daf03d4920f4fcd": {
+   "title": "Why Is Ethereum Down Today? ETH Slips Below $1,500, Off 15.5% in a Week as ETF Outflows Continue - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc081MXBnek9LTF9zWkEtSVBIT2hCQ1FkVTlTMTVmOWVmWE5uNWFidi0tX254NC1LYm1fWUdud0JTTmhqcmxpalJTcmMwWTdUaFA1MGFiek1YUGFqajAxQk5GenZiQTlpZktLMmRfVFVMUDJPeHdHVmFaM1FQUHhyOEpFeXJXOThXR1JwS2V0ZUd3ajc1TW9FZHNMbVd3YVBlLXMwdGtnLU9uTUk5RVE?oc=5",
+   "summary": "Why Is Ethereum Down Today? ETH Slips Below $1,500, Off 15.5% in a Week as ETF Outflows Continue Around Prague",
+   "published": 1796827947,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "4daf03d4920f4fcd",
+   "score": -0.809,
+   "words": [
+    "down",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a5c4730e9bc65d52": {
+   "title": "Ethereum Foundation Mobilizes Against Quantum Threat - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFFmdWc5bWJrWTdkV1RYNGs2bUpjOUJjTXFTdzB1a2pPc2JlSFBtMHN5V2w4N0tKU3JHTjlMTzRQWVpCWHVRaVo3NXlmNF96bWoxTVd4VEt4RXhVdnI1Sllwd2VxUlA3UzZ6UkJqZnd6dEZYNWQzZmdmVlpjb0pFcmVR?oc=5",
+   "summary": "Ethereum Foundation Mobilizes Against Quantum Threat ForkLog",
+   "published": 1796817000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "a5c4730e9bc65d52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "755f7183917a526a": {
+   "title": "EURqi or Bizum: what the euro on Ethereum from 7 Spanish banks is for - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGZYY1VtOFNhMVpmZ3VhMHEwa0I1MjdXd0dYSEF4RlA4UkszM3ktb2xCODFBbWduTkVXc2U4dmxKTy1mN0RNcUNWUTl0c1ctN0EyWFl3ZjBMbzdZNGZ0OVZLdnVmcUpJcDdFeDlCSk8yTFI4RE9uMVVFNVV5UzRobWZBRnhlTXo5NTVxZDQtME5scDUzMUJ3bl94Yw?oc=5",
+   "summary": "EURqi or Bizum: what the euro on Ethereum from 7 Spanish banks is for Observatorio Blockchain",
+   "published": 1796812208,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "755f7183917a526a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78de26bdf113de83": {
+   "title": "Solana Foundation forms 60-member post-quantum working group with 2027 targets - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFEza2ltMmM2WkdpN2hMaDUyNmtPU0xuTkd3enZxRGg1Wll3cjQ0Ni1nMEdabVJOaVVqd3RFT2tsVVcteGtWMkpWODdSR3o4a2VFOElEb3FoV0EzTlhtZUQ3Vm03VmR3S09QY19mNGRjaEwwQ3M3MmZ5T3NlOEJQRnh4ek5MSzQ1cVFzdmZYa1RqYVhCY3B6Wmc0TGg2N3AyVldaZHhUOEg?oc=5",
+   "summary": "Solana Foundation forms 60-member post-quantum working group with 2027 targets PrimeXBT",
+   "published": 1796828543,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "78de26bdf113de83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9af932da322da38b": {
+   "title": "Solana launches post-quantum working group, sets 2027 mainnet deadlines - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95REJaakZMWWJsenNERWJWVFFSb0xTeHh0dTQxMzVsR3FCX09lbXB2c004cEhNYTJNZ09IZ08zMFhEaE1WT3I0YXhpMDFfVW5wYlJvSC1uWnVsQ3VsWmlNYktuNUJYM29fQWtxOTExajlxc2hRYVE?oc=5",
+   "summary": "Solana launches post-quantum working group, sets 2027 mainnet deadlines Crypto Briefing",
+   "published": 1796828516,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "9af932da322da38b",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e871ea50daf09e89": {
+   "title": "Solana gains over 6% after short-term rebound attempt meets technical resistance - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3E0R2NHZ1NuT1dDWHlWZDFRRzRNU0dpM2QwOTZnSUFsSURJMU0zZ1JtZHpqUU10NUxUQ1EzcjJlQjFPc3d0S1c4RjFTc3NWSy1BVVIxNWZrNy1FUnZMT0xBYzc4cXBnYXF6OF8xd3Zjb2hOLVpRMjJWZ004dkNXZGFQQUN2Q1FwOTZYZ1FkUmZja3NnaDZSek5FakY0QQ?oc=5",
+   "summary": "Solana gains over 6% after short-term rebound attempt meets technical resistance Traders Union",
+   "published": 1796828807,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "e871ea50daf09e89",
+   "score": 0.874,
+   "words": [
+    "gains",
+    "rebound"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e46602ea75bb8a80": {
+   "title": "Why is Binance Coin price up 5.2% today? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcnNqMlNBLTN5NHctcXZZRWVWdzRtRTVLeFkwcXMwV1Zjdmdld1JzUHJXcURDckhxaHZQR1g5V2FvajBvZ19WeVZFZnU4TWJNOG9oZ0RXWVFFZXFwVjU0RFJkTV9kT3NpTUdBRzlscXl3VlpGSnpMYUVfRWdlb0VwUVVxWHNLc0VpYzJQejJMRzVpdFZtZnZsSDB2c0VYQWZhck1N?oc=5",
+   "summary": "Why is Binance Coin price up 5.2% today? Traders Union",
+   "published": 1796829156,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "e46602ea75bb8a80",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85db11223a2b324b": {
+   "title": "Doppler Finance Price (XDP/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VSGd0dk1TcHduakhTSzgtdXNLczhpRWg3d3NURXR5QmRHUlI3NTRBc05VNWE3MGZNMTRkRldGTTdDZVluMk1nTjI2cXgzRDZzQlN0NGdLTVFwX2Fl?oc=5",
+   "summary": "Doppler Finance Price (XDP/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796761080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "85db11223a2b324b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a5aaae320f3bd37e": {
+   "title": "Midnight will help Cardano rather than hurt it, David Gokhshtein says - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekF5SlZXMnBXVnhBSGFIWUhzRFIwN2JIZGlaaVpTeHg2OERLUmhYd19jV2VxdG1aeGJWcmt1Tk9HUk1NblI4NnJLM0xIMm5EMFZtdFkxVHk1TVp3TWlUaTdPanZjZm1sc1FaUW9RUE9ZYS11LW9Xc1NKNHhwT3hLUjFWZXlpYWxHREk1Yw?oc=5",
+   "summary": "Midnight will help Cardano rather than hurt it, David Gokhshtein says Traders Union",
+   "published": 1796828179,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "a5aaae320f3bd37e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "413fc8d797225dc5": {
+   "title": "Arbitrum One Leads Chains With $7.4 Million Rise in Tokenized-Fund DeFi TVL - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHNWbTVlUUxhWnlOVFBUMmNEUVNfY1l5aXJ4SVlUX1dmS0RiUFluR05Hd2FBM3pzRDkyd0phdEQxZWMzcS05bWY4Y1JnUDVyTlBmM1lQbG9jWVBFazNkb1VvdHZqY2dZamh0MmFNOURlVmlmNUo5Ymg2MnByTnprcg?oc=5",
+   "summary": "Arbitrum One Leads Chains With $7.4 Million Rise in Tokenized-Fund DeFi TVL Wisevoter",
+   "published": 1796791440,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "413fc8d797225dc5",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32f8b6a5db9a8a10": {
+   "title": "Arkham Launches Screener to Score Crypto Wallets for Sanctions, Hack and Scam Exposure - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORTdwNDQxRVRSUnE3ZEpwRjNwcUczaWpSUGh0WUhuV0JqQVpQNWQ0a21UUkFQc1Y5bTV1M0ktRWtsY0lfTEtBMkwyQy1pY29jZmgxeUxDcWFqcE5kY2RidjdjRGJ6WkFHN1otYW50RGhGeGRpUngxNFFCODRpaTZ5QnlKNVBOa05MS3c?oc=5",
+   "summary": "Arkham Launches Screener to Score Crypto Wallets for Sanctions, Hack and Scam Exposure Wisevoter",
+   "published": 1796812800,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "32f8b6a5db9a8a10",
+   "score": -0.998,
+   "words": [
+    "hack",
+    "launches",
+    "sanctions",
+    "scam"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1e38d945e2ad1377": {
+   "title": "Chainlink Brings S&P Global Stablecoin Stability Assessments to Canton Network - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOckRXZGI2bDdkLU4wQW0yOC02d1lUUXlVZXlXZ1VQeWczTFV5NlZBUER0M2dsV0htYVlXa1p6TVdmZ3plOUdGVFlQZkdkM2tGc1R4RFIzRTNOczJFQ285OXoxbWZHVGdFMnUxNVdKRTJ5aTRlVjM5QVlxSmNoOUZtSXR4UUNrOUVkdUJoTVFoeGJoSXc?oc=5",
+   "summary": "Chainlink Brings S&P Global Stablecoin Stability Assessments to Canton Network Wisevoter",
+   "published": 1796829300,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "1e38d945e2ad1377",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "098ce8c039f4e974": {
+   "title": "zerohash Goes Live With BNY as a Digital Asset Sub-Custodian - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTlhrRHVack5kN2szbDRFamZTOFR5UTdGUFBLeEstbkpwclpGTFhYNDdSLUhUU3BLXzF4SWFCaGwwdmFpakJPSlhZeVRyaHBGWnptRG93YVFydzB4dFFBeXNrV2c5ZXZRdnRnYVUxY3NsS2JoRTNIUEJyWW9nZXN3M0NOSHFrQQ?oc=5",
+   "summary": "zerohash Goes Live With BNY as a Digital Asset Sub-Custodian Wisevoter",
+   "published": 1796818260,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "098ce8c039f4e974",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cdc353edcec772d2": {
+   "title": "Bitcoin Slides Below $41,000 as Analyst Urges Investors to Stop Timing the Bottom - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa05Mc0p3Vy1yOFRnNF9BbC1IZGpZdWtlSzNHX01iVmgxU1NRbkxzRzZGOEtJNDlEWk53bGlxN0U0R0RqWDcxQlloVVhmTVliUGVUcDRuaGZUTnJFZF9hQkJCS1V6eXl5NjhqR0dOTTEyV2lqSnZGMlZhblFXdVoxb3ZHUHNWLXpSMDBndmY4RjB0QVowbkNnakVLSQ?oc=5",
+   "summary": "Bitcoin Slides Below $41,000 as Analyst Urges Investors to Stop Timing the Bottom Wisevoter",
+   "published": 1796786040,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "cdc353edcec772d2",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "884c313810b647a2": {
+   "title": "Solana Slides to $59.55 as Spot ETFs Record Largest Outflow Since November - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS2hNbDZodGdpSzgyejFMNVVDNmJ6eklQd2ktel81R0dQcTA2Vktlcnc5dnRTdlMwdEU3czZHdi1nSEJibEpiMDZfTGZiUmlDQndOUzFwWXYyQXpUTG1MZFZLQzFmN2xKRDhuTDlHUk5iQnZUdktzWUMyWlg0RFhoLUp3?oc=5",
+   "summary": "Solana Slides to $59.55 as Spot ETFs Record Largest Outflow Since November Wisevoter",
+   "published": 1796796900,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796829654,
+   "id": "884c313810b647a2",
+   "score": -0.716,
+   "words": [
+    "outflow",
+    "record",
+    "slides"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b59f033605b1139b": {
+   "title": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamFpZFY3UGRuMVJXYjNobEJTc09SQWlJUWxRTUxOTjVTZ3NlaWJ6LWN2UFFMS0h3ZzdDeW9RS29YR1AtVTdxb2hHajBUc0Z5QmZ1Y2lyOHNocFRWcG52Nno1a0ZWVGxYMTZRNmZMbWJidXZ2cEluMUpHdEpfVnp0bk1jODllTFVWY2M1YXMxTGRuYUw2Yktn?oc=5",
+   "summary": "Here’s How Much Nvidia Stock Will Be Worth by the End of 2027, According to Wall Street Analysts Yahoo Finance",
+   "published": 1796828701,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796829654,
+   "id": "b59f033605b1139b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0cc4c6f1e1e3e8ae": {
+   "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYm5DNmNjQUpmVGRZbEFVMmxRck5GaGIyMWdxV0x4dmlKWDlOMVZRXzN1TGtKZjNKa1oycnRYREpMLWhfMlNBUkxkcGc0eDVmT1A5VHEwMkJSUTg0R29qTXhHZWQ4TVk2Nmx0TWZpSXZ0VEp4cnA5aVVOSFVaLUVrU0xlMkpoQQ?oc=5",
+   "summary": "Sterling eyes fourth straight day of gains ahead of Fed rate call Yahoo Finance",
+   "published": 1796821243,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796829654,
+   "id": "0cc4c6f1e1e3e8ae",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
