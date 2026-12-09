@@ -1,41 +1,5 @@
 {
  "articles": {
-  "9ca26172f88a64cf": {
-   "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
-   "link": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
-   "summary": "Lloyds has launched a blockchain wallet for corporate clients to use tokenized deposits and trade tokenized money market funds.",
-   "published": 1796638919,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796639478,
-   "id": "9ca26172f88a64cf",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d751d7b0a72b3d9b": {
-   "title": "Jim Cramer Pushes Back on Calling Nvidia “the Fannie Mae of this period,” a Label He Credits to WSJ - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMWVmeXZxTkR0c0tBek1jLVVXOFNVelZ5MHVodldpcnNxa2FOeXVXS1BTM3VfNC0xOUZpdjVrbG1ya2J2WXAzTnBqVzBibktjQ1Y1VGNnbno4eEdqOTBVUTRMeV92SlZJY3ozMlFZT3ZtUHFSMXRuX0RBVWQxeGlLQ0wxOTA4MExTUmhaVk5JaTJKOEVrbVJGV0NYbDNmVWxFemJQLWlRZklYdWd3ek82WDAwMXZ5Xzc3d2JXeTNnNA?oc=5",
-   "summary": "Jim Cramer Pushes Back on Calling Nvidia “the Fannie Mae of this period,” a Label He Credits to WSJ TIKR.com",
-   "published": 1796639226,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796639478,
-   "id": "d751d7b0a72b3d9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "36735d049a16a57d": {
    "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
    "link": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
@@ -129,28 +93,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7718f9b0874229fb": {
-   "title": "Ethereum rebounds 20% to near $1,500 after ETF outflows - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UWVpfRFFoTFlBOGZvOGEtOVFOYW5tR1JBRmpuaFpBalpxNi1idW9hT1huVEhoRUtUdUJQdmlPUXUzLUtDNDdUVXFFLXFOZW9YOWpqdzk0b0VwYkZqcHMtSlpySm8xc0ZIR0pDdE0wUlJ6R2ZJ?oc=5",
-   "summary": "Ethereum rebounds 20% to near $1,500 after ETF outflows Crypto Briefing",
-   "published": 1796639437,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796640054,
-   "id": "7718f9b0874229fb",
-   "score": -0.149,
-   "words": [
-    "outflows",
-    "rebounds"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c5989f7ad0f6c945": {
    "title": "Japan's SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion - The Block",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmdCejZsSkpHbmhxRmR5eU5Wc1pYd2xSWml4T25OTnNjQlpEUVNGV2RMMVVxaHE2WTJKdTJ2S1FGaGx3Uy1DaW1yZ0RhRzAxVm9KTDJyMlFIRVctd2o2ZTh5OVpVb0h4TGdwRG9RZ1FuUE5TNFhKREp3aHdsdVdoRg?oc=5",
@@ -208,25 +150,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cec459b85c5b3d68": {
-   "title": "Margin Call Bitcoin Loan Impact on Trump Media Finance - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92S2ZIX3pYZTBVMVAxYm1ReGU3b1B5UzgwQjExN0J5U2ZxcVZPSEc2al9IaEpGaVVMQlVFbFNaV0FvU2VEVWRrWHg0UnNvTGs0dVBGRzhQenVUa2lVeXVvVW8xcm8zMGtpLTMzbjg0a0I?oc=5",
-   "summary": "Margin Call Bitcoin Loan Impact on Trump Media Finance The Cryptonomist",
-   "published": 1796639408,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796640054,
-   "id": "cec459b85c5b3d68",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dd69301429381f78": {
    "title": "Nvidia Has Until Dec. 9 to Show Its Reporting Can Be Trusted. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTjY1VVMyRWFLR1ZDdHg2NFE2QmlqZVM0ZERWekhONHdHRmRRTU5xOEtGTzI4RU5MamhLbkZaVXNreXRsVURYMW9ESUlJQmQwMWNkMndJdWd5aFh6cUNWOUFYaGQzUHcwbDVHbFVVNWZuYWlDZHJnNERRdVRFakVuVTA0LVRBYmdwZ1FUMVp4ZlZ2RG1QWm1WZHk3am9YN1lOTzN0Ng?oc=5",
@@ -260,42 +183,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f4cd724ca6aaa610": {
-   "title": "Bitcoin ETFs Shed $1.8 Billion in a Week as IBIT Drives 85% of Redemptions - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jc1BFaXlDbTMzZ3JCNUhhQktPTE9Mckh4ZGJlTm1TcTVPOVVrSXlkN3hkT2c2VXVSY2hfSlFtRFNJSTV5ZWJibXd0Q1ltNFRFbGhhUTJVcXgwNzJKYW0zMXlUZWZaandld19VM28tblhPT2NRakE?oc=5",
-   "summary": "Bitcoin ETFs Shed $1.8 Billion in a Week as IBIT Drives 85% of Redemptions BigGo Finance",
-   "published": 1796639100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796640665,
-   "id": "f4cd724ca6aaa610",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17192b11eba72127": {
-   "title": "Atoshi Security Incident: New Token Plan Has ATOS Holders Watching - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzFFbk1aWmVQYm5xc0VaNE1DU0ZUY0JqLTZUaWNSQU55YXpXaFdta3hfTGh3VnhOQXhrTDRmako5NW8tXzlkSEFFOXQya2NlMHRTQ1dyekZ1NU5uNFFSYnBGWTVZZlNEU1hSbTFvSlJtR1lPTmtCcFdHODVOdDJvYVNuMnlyTE8zSGpxTTRXY0hSQUxG?oc=5",
-   "summary": "Atoshi Security Incident: New Token Plan Has ATOS Holders Watching CoinGabbar",
-   "published": 1796639400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796640665,
-   "id": "17192b11eba72127",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -448,44 +335,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "6e6d36d191564050": {
-   "title": "Ethereum Foundation Warned of a Security Threat to ZK Protocols - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVTFVeDdKeHdBcUJDQ1JacWF0OWFKX003cjVWZUgzaGpMa1J6ZExEZ3EzUF9Ca1ZLVU1VZnFTSE1HbTkxZW0wdlpLbXdqakp1OExVeEFSbzl5djFRUWdxRC0wN3dlNkkyWnYyS0MteExOOExxbUtqM0JmdlExRDE4ZUFIaEMzNjJIYlVqSUl2Qk40RGc?oc=5",
-   "summary": "Ethereum Foundation Warned of a Security Threat to ZK Protocols Incrypted",
-   "published": 1796639208,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796641292,
-   "id": "6e6d36d191564050",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a96283398c4f7b1": {
-   "title": "Ethereum Cryptography Weakness Exposes Tornado Cash Risks - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TcE9sdWZTYWZ2Q0Iwb0NTR0pjbjJUVzhlcDdfSzAwUnF5OU15dUdoUnp2aFQ1aWZTT0M0bjlXVVViRVV5LTR5aHNWcl9GR2VUZjVfVTZzS1E3am1LaVlPTjVwMzB4Z2JxRkw5V2tZaTlHalhHSjhvWg?oc=5",
-   "summary": "Ethereum Cryptography Weakness Exposes Tornado Cash Risks The Cryptonomist",
-   "published": 1796639320,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796641292,
-   "id": "2a96283398c4f7b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f39e2117913d7013": {
    "title": "Solana DEXs log $2.04 billion in foreign token trading volume - Crypto Briefing",
@@ -822,25 +671,6 @@
    "id": "7fd2cf452d74d67b",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "74b96561ee53884f": {
-   "title": "Stock Market Today: OpenAI's Stalling Growth and Nvidia's (NVDA) Filing Delay Pull the Plug on AI Stocks - ChartMill",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0N2ZDlaXzhxbU9qejlkdUVNUkZWQ2d4TFlDMTdkN0dOUV9RSUR5V1R5R2I3X1NwckxIeHJmUkRyVGFCV2drUHdLeV9BcERuNVdzejBVbW9vRzZfVzlCVWpKNENFVHVMTnpGbkJtS1k4TnJoSkVGQ3k3TjZnZHE2OGdnSTBtem5pUXdhWkc2STc4UVo4dGI1TE03Y0FsQUZzcTVKOGNvN0NaejNVb3RQeTJMNUVTa21vb293UVpUSWhXSkx4RGxFdw?oc=5",
-   "summary": "Stock Market Today: OpenAI's Stalling Growth and Nvidia's (NVDA) Filing Delay Pull the Plug on AI Stocks ChartMill",
-   "published": 1796638902,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796641855,
-   "id": "74b96561ee53884f",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1652,25 +1482,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8033694d8a18245a": {
-   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
-   "summary": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls WSJ",
-   "published": 1796639356,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796643650,
-   "id": "8033694d8a18245a",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4100,23 +3911,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e883c32447564093": {
-   "title": "What’s Next for Nvidia and the Markets? - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxOWF3X002WC1aeDVLMUJMVkNKN096WmpMcHNrS1RQSVk0cHBOUVVCUjhGM2NhNUlYLUhUUUVFeW5HV3lkeVVmc2NuNllQcFl4V3JmSy13dmVmcXpFLWtLOTNaanA5VG50ampqdGdYenQzZlRaeUhjUmxB?oc=5",
-   "summary": "What’s Next for Nvidia and the Markets? Morningstar",
-   "published": 1796639379,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796647257,
-   "id": "e883c32447564093",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "0879156b50e31f72": {
    "title": "These were the Nvidia dip buyers - Axios",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSjU2WW9nRV8wbTJIcVNBUndYQjdiTG9vLUdsZlNPVE13aWtXM3ZKOURMS3VHRlY4UjlaUlVRX0V5NVZVZ0F0a0xGU2pvZHBYRHlIbU9qNmR0QV93em40b0xfalZSaW1rNjVuNmxFNG9kUzg?oc=5",
@@ -4853,26 +4647,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "33ff7e30835f0550": {
-   "title": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPanZrUkJGazYtZ1ZyNkRmRVMtdmZNN2dVUDJib3hZOGVzT3h6cjhjTUIzanhvUHZkMHlyOGdTQ3JEN3N0TjhZUWxiT19CWlNNWURIMG1FZEY3Q1d1X1JnTVc0ZmJwcld4M3ZNNjNXZFBJM1FXY3V2UUlxU3h5anF1ZGdUc3diTWRHYW5MenVGUy1acHgySFA4NUx5VGZmaFBmUXc0YWwybWdQWDZEQ3kxc3FZUHhnbW5jd2xwcXl0bnlJcTd5ZW5LVDZMTUEyNXJtVUxLcmhlUTE?oc=5",
-   "summary": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders TradingView",
-   "published": 1796639456,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796649066,
-   "id": "33ff7e30835f0550",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4a2055d4c096012b": {
    "title": "PEPE Coin Price Jumps 15% as Meme Token Defies Crypto Market Crash: Can the Rally Last? - Coinpedia",
@@ -8680,23 +8454,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "beded0679293e5ce": {
-   "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5",
-   "summary": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed WSJ",
-   "published": 1796639400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796656862,
-   "id": "beded0679293e5ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "32af1558a508c8d7": {
@@ -21240,23 +20997,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a9c587225961f6c3": {
-   "title": "UK Sets Blockchain Timeline for Stocks and Bonds, Starting With Government Bond - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ05pMTBoVjFSVGtIVkVIa0pTYUx1Y3U4MnlIZURXcDBObXBtbkhQdGFtdUJyd2pSWXc0NGNiaEZFNXFZOEhvajFZUUpJMHBfZlZ2d29HN0VRRVhtTkY4UnI4QTRSbmhUTW9fZlFVeHFxUXpzR09KN3ZNNlhTcGlVYmNqTFpXU2tjdUEzR3Y5NnVId3RKbE9kNzQ0WkE5M0w0cGk5UkFHdnZ1QlplNjZVbm52TkpCc0tL?oc=5",
-   "summary": "UK Sets Blockchain Timeline for Stocks and Bonds, Starting With Government Bond Koin Bülteni",
-   "published": 1796639343,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796695862,
-   "id": "a9c587225961f6c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e9187588d21d37b4": {
    "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVpkbURSLTh1dTlLMVVRc3RtN0VDUnBsZXpFUW40Um1WMWkxQUNRUFNxTTVBWXVwM3pIZG94NEQ5M3NnRkV5ZHVKaUUwblNuR2NabHJvZnNfczhRc2JNeGMxWTJYNUEtU2FJclNmZ1JHdzZsWU4tLWV0amR4OEdiLXJldlNZemlIckNTRTB6dWlIRVJOUC1RQXFWcFRTMUZV?oc=5",
@@ -28876,7 +28616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7a72db15c1e4e3bf": {
    "title": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now. - Nasdaq",
@@ -34405,7 +34145,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d74b23a581acd2ff": {
    "title": "Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Nasdaq",
@@ -38240,7 +37980,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "41afa3fd9cd578f1": {
    "title": "The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transaction Disclosure Requirements - KuCoin",
@@ -40665,7 +40405,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "056d5abe93a8cf1b": {
    "title": "Lockhart: Fed Will Settle for 25bps Hike, “Couple of Rate Hikes” May Be Needed for 2027 - Kathleen Hays Presents: Central Bank Central",
@@ -45860,7 +45600,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0c3b3c60d318e97e": {
    "title": "Former Ripple Executive Proposes XRP Bridge for Up to 180 CBDCs - www.tokenpost.com",
@@ -45995,7 +45735,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -48509,7 +48249,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -51419,7 +51159,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51436,7 +51176,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2f0ac33e49f7505f": {
    "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
@@ -53780,7 +53520,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "b96eb841b8a8ca54": {
    "title": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate - CoinMarketCap",
@@ -55064,7 +54804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -55632,7 +55372,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6903eb215abc46c1": {
    "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - Mitrade",
@@ -57340,7 +57080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "faabd5f81d95280a": {
    "title": "Chainlink (LINK) Price Prediction: Oversold at $7.23, but bearish trend still caps any bounce - Blockchain News",
@@ -57529,7 +57269,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -59148,7 +58888,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -59332,7 +59072,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "1567c5b0ebda2d50": {
    "title": "BNB Price Bearish Daily Trend Tests Uneven Rebound - The Cryptonomist",
@@ -60105,7 +59845,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -60581,6 +60321,63 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "c3ef4d8ccd66d5da": {
+   "title": "Best Crypto Faucets in 2027: Top 5 Platforms to Earn Free Crypto - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVWt2emNNT1RpRl83VVctWnpsMzE3MGNDY1BuQURtYlFzZ2t0aVM1b18yWEJMQ2ZNU0VhXzVTTnI0dHBKVHFBU21TX284aEo0c3ZyTEVyRXRodEdKYlZyYXNJYnFfTHQ3eXdBLVp6b28?oc=5",
+   "summary": "Best Crypto Faucets in 2027: Top 5 Platforms to Earn Free Crypto Bitcoin Foundation",
+   "published": 1796811710,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796812273,
+   "id": "c3ef4d8ccd66d5da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fc069712459f736": {
+   "title": "BNY Mellon Plans XRP Ledger Use as XRP ETFs Post Largest Outflows Since March - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlMwSGI4TWpHdVROcFhGbjhRdEQtOHhjZjJUcGlDQ05fWVhEMHBxaXV5bzBXcjUzWXg3MTcyQnhkd3BKU3lkVmM1R0ZRbEhFeFowNGFMc0JUX1RMdmwzbWI4U2tyODc4a1V5c2wxLWo2anRDc3U3OGFfSUlMOUxlWV9Uc2VhdmRoempHbnFkWi05WmpETk9pMXRBdlFfT2hzNV85YVljMA?oc=5",
+   "summary": "BNY Mellon Plans XRP Ledger Use as XRP ETFs Post Largest Outflows Since March PrimeXBT",
+   "published": 1796810531,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796812273,
+   "id": "7fc069712459f736",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90159afb74d7d3c9": {
+   "title": "Applied Optoelectronics Tokenized bStocks Price (AAOIB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QMy1FQ2lBRTJkTm9XeWdIQ3JHUEFTWjlNblhhMlBRU3dnTExtS3NyU1lHMXdjZlZnenFIQkJyeDV5OTY1bGF6MDV0Mm0zR0JsQXBLX2xYTWcxRTVualA3MERGa2JLemJRM3NweFNsaTgyeFlsbnRMajdlcV9UZUE?oc=5",
+   "summary": "Applied Optoelectronics Tokenized bStocks Price (AAOIB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796761920,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796812273,
+   "id": "90159afb74d7d3c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
