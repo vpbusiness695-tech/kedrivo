@@ -1,83 +1,5 @@
 {
  "articles": {
-  "fb4f67c977120d85": {
-   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-   "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-   "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-   "published": 1796684760,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796685059,
-   "id": "fb4f67c977120d85",
-   "score": 0.245,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e4cff16fbc7df9fc": {
-   "title": "XRP price at Dec 7, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMEpSM1VydE50d3ZOdmZvSkFOSVdSV0pFLWU1OGRucVhwQ1I1cVZ5TUtKWVB4ODdYY0N3ZkZaU2tiZFdGVkR1YS1GWkRJN1kyZjNhR0JOdEZLODNBSk9pTmU3bWsxenVyVTg2UjRIc283dERQMUUyNHhNc0JXdlhtTlV3eS1EanpYRGVUbFBNc1ZacVhNMjVJY2NRUmx5N0pES0xYWWxkc2d1cTh4?oc=5",
-   "summary": "XRP price at Dec 7, 2026 at 7pm EST Crypto Prediction Market Robinhood",
-   "published": 1796684704,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796685059,
-   "id": "e4cff16fbc7df9fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 16
-  },
-  "018e61da48fd34ec": {
-   "title": "Is XRP’s Crash Close to Over? What Past Drawdowns Tell Us - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNFhQbWUwUEVjRVZ5bDhORDd2Y0hCQ0JtOFZOZTFlNGxMWXQ0MmZfWXhZZG9jdDhSTWFUWDM2SUxIY212LTNZU25oM0MzN2Y2dHhfdVBRQXBQdHY5TUpZaVR5Nl9EM1A5a2g1MlRlNl9ocXBWaW9YU3Q4SkxLdm83RDBVNnpVUV82SzlYSHZIenMtTnhfZ2lFSHJHU1ZKb1dpT1pITWlnQnF3d2dkazgzWk1Qcy1YVDd4VXctaTdLXzhMTkU3RlozY05pOC1oenlwc0taeEJNLUc0T2puRGxpSk4wVQ?oc=5",
-   "summary": "Is XRP’s Crash Close to Over? What Past Drawdowns Tell Us 24/7 Wall St.",
-   "published": 1796684820,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796685059,
-   "id": "018e61da48fd34ec",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "d880bf12470b676c": {
-   "title": "The Race to Save Bitcoin From AI: Evening Briefing Americas - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTW83c3ltODZ0SHBSVDc5YzREYWo3YmRoU1ctWFUyVWt5WmRjQXA5TXpxVnhJbjJ2MENaVnFSbk9kdGFBVFU5ZzZiOFJVMEhSLWh0MkU1Q0dsanRHcDRVeVkwM2J6UFYxdTJJTVhTWEp0bWxFUHlqd21wNGFKNWJGdDc3ZVg0SlVEU2tIRVJubDJmUWF0djlHV1FNQ05uRkZ6a1ZLc2o2bXY1NHY5dUZ0Z2xn?oc=5",
-   "summary": "The Race to Save Bitcoin From AI: Evening Briefing Americas Bloomberg.com",
-   "published": 1796685036,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796685658,
-   "id": "d880bf12470b676c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "926305d45e00c331": {
    "title": "Ethereum’s rebound faces $1,488.79 resistance as downtrend holds - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42bmNZQzV2TjNRZXRPUTI0WXo0VElNY05IRFlvZDlNYUpYN1RQYURaZ29uaHA1dTA2NjBhcWRyRktlQXYxTzFCa3l1LVc5RVQ4ZUJxVkVhalJNdw?oc=5",
@@ -119,27 +41,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e7856019359822d4": {
-   "title": "Is XRP’s Crash Close to Over? What Past Drawdowns Tell Us - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmxBZWhpUHZfc0FNY0VHenRUQ09MWjlkclFlNndBUDJPdDJoSG1jbVpNZ3B5MVZQc0Q0Rzdaa2R3aVhqbHJ1VDZKMW9tODZ3c3FNZUx0WUNmWFBONmpBN3ZPMGVGal9adHp0d0Q1WFVFTERlN2xrSjRUemhNVVJhazRXWUlMUnczRHZrc3BWZ0JIOVRabGdtaC1tbXlUSEFfUFAzYW81YjFaVWxVa2NMcEZfSjY?oc=5",
-   "summary": "Is XRP’s Crash Close to Over? What Past Drawdowns Tell Us 24/7 Wall St.",
-   "published": 1796684820,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796685658,
-   "id": "e7856019359822d4",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "437ea31ee53d9442": {
    "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design",
@@ -1538,25 +1439,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2cb5e4c311a2f215": {
-   "title": "Hyperliquid Seeks US Market Entry Before January 2029 Through Local Partnership - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56M1dHS0pHSmNFbnJHbGV2UURMNkRZZEVHdTBJWkg1NjNKUUx2bkQxRWNDUEdidEZ2bEZTUEp3RE9zLUVvMWxCU0lZS3RVWFVMZ01GQw?oc=5",
-   "summary": "Hyperliquid Seeks US Market Entry Before January 2029 Through Local Partnership bloomingbit",
-   "published": 1796684939,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796695106,
-   "id": "2cb5e4c311a2f215",
-   "score": 0.537,
-   "words": [
-    "partnership"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -5003,27 +4885,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "042ae957a79c709a": {
-   "title": "Solana perp markets log $306 million in weekly liquidations as lenders pull capital - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVy1BVGxrSjhWcXpuQUJmcjJCY3RLZ2MzWUVrV0VCTnVKQmRZdFRseE5teEZVS1loMDM0R2RqeGlTOVVPdzNFYU5QQThWQkZrYUdKNVNKVEFKTWVKdkJhT21TYkZlSmkxeHRVUDJDMTFITzhtMEpneTZGZE9BQ3Z1NUhDVVpiVDFtazNqeEh2WG5uMnlzcDhrank5NkgtUmk5NlgzakVFYXVqOVE?oc=5",
-   "summary": "Solana perp markets log $306 million in weekly liquidations as lenders pull capital PrimeXBT",
-   "published": 1796684520,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796715072,
-   "id": "042ae957a79c709a",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "ba6adb458185665f": {
@@ -46491,7 +46352,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ce7be274e89a3c8d": {
    "title": "Bitcoin ETFs erase total gains since inception amid crypto turbulence - Yahoo Finance",
@@ -58633,7 +58494,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "07c7497391d0b4db": {
    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps - Decrypt",
@@ -59346,7 +59207,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e8bdd6457a557cc1": {
    "title": "The Fed Just Raised Rates: What Does That Mean for Mortgage Rates? - National Association of REALTORS®",
@@ -60548,7 +60409,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e57d18f1f41dc962": {
    "title": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone - Investopedia",
@@ -61396,7 +61257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8ca138bcd7d17088": {
    "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61474,6 +61335,278 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "e85808472a91fcc6": {
+   "title": "Polymarket Lists Perps on Perplexity, Cognition and Anduril",
+   "link": "https://thedefiant.io/news/defi/polymarket-lists-perps-on-perplexity-cognition-and-anduril",
+   "summary": "The cash-settled contracts offer up to 3x leverage without conveying shares. Polymarket bars traders in the US and Canada from placing orders.",
+   "published": 1796857388,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "e85808472a91fcc6",
+   "score": 0.358,
+   "words": [
+    "lists",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d67d6248e17a199": {
+   "title": "Bitcoin is down 45% since Ray Dalio's quantum warning - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTVOd2dXT1Vyb09TUHN0blNnV2swa0Z3b1ZWSHZNTVhKRjcwckMzT0pHLWFwMnREQ0xYczY3dERoWDNLajhqX2xtNG9VMlF3cTZmdFZkaW9KdVBBeXExdFBVVFBRaFhNbHNyR1NkbnJlVkJwQWRnS2xOdmJaWnFFOTJQS00zT21wU2xuUjJKRmVTUXZx?oc=5",
+   "summary": "Bitcoin is down 45% since Ray Dalio's quantum warning Yahoo Finance",
+   "published": 1796855400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "6d67d6248e17a199",
+   "score": -0.588,
+   "words": [
+    "down",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a19fad33672611f": {
+   "title": "Michael Burry says bitcoin's price is 'laughable' even after its quantum leap downward - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm9pNWEzRG5HQUFEMV9mWGx0M3JsX0hiOExUZzNQRWUwLUVwbC16UDZRV3lYUnpFWEhzZUhwVWpDLTk3MVhyQXBwanF4OXdXZVNfTU5vMzRqUlNsN2ZOUkVVUlVHMnE2VkQ2c0gydzNzcC1aRTc4U19BMW5QbWdhZ0ZXV052RVhmZWc?oc=5",
+   "summary": "Michael Burry says bitcoin's price is 'laughable' even after its quantum leap downward Yahoo Finance UK",
+   "published": 1796827642,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "4a19fad33672611f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1bc30a499d05b8ff": {
+   "title": "Bitcoin’s Quantum Scare Offers ‘Incredible Opportunity,’ Franklin Templeton Exec Says - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdndpbDZueGh5Zk1jM011aTVkMzVJWWplai03SXQ3UUFOQUxIV3F3bTJ5U3YyRDVZLXdOSUVMWEttOElTUmVPZzNPWTlVNnRjQnpnTUFYT0x0TDBPNm1Oa29EMF8weUQ1UmlSN2ppU3B3Z0ZuM0pGT3pnbVlRWU84MndGN3NSbWM0ZTJSem81ZVVIbUZCR3M0bTZUN1RjOFFtZWp3UHE1WmNiY3FuMnRTSTJTM1hIdDNhSW4yYnpDQjhVNmxPT0I2Unlldm85azk4dzEtOXVMMXdHSFU?oc=5",
+   "summary": "Bitcoin’s Quantum Scare Offers ‘Incredible Opportunity,’ Franklin Templeton Exec Says Benzinga",
+   "published": 1796855226,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "1bc30a499d05b8ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14c9e80b1df7da09": {
+   "title": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWNKa1JxeWVxVE12UUxrZFI0WWxmSzBpNjFUQzQ5cE1vVzZzUXA3MUwtT00xM3pDTVB3SUJodDRPdnNLY1QxWDlianFESG9XZXVxWFNmSzBtR1hNc2RIWGs3WGlZd1dkODJkUUlORHkwV3hJYnlWZ2ppZGhYR29Hdmw1VDZoVFRrdGY0YzdWdkF3V0FLWGU3UU8wUTJNYzJaRGVuT2tsdnZVUXdwZGxjdmNmMGdPME14TXJXM2VRNm1lSEtDTmZSSmhjRGdSZw?oc=5",
+   "summary": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? 24/7 Wall St.",
+   "published": 1796857620,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "14c9e80b1df7da09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5e94001125e0653": {
+   "title": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeW5Cdkh2dWxLcmdtWmxkUHlJaTNBSDBETC1JN1VWZFM2OE12cWlVempnWHBZbWp4VzY3TFh6cGVZX0dvNVpfd1hVUHhXMC1nOVZBT3RwR3JBeXU5LVY5YnlqTXRRbTdTa2F0Tm5wMkZKbXRJSkZaRGNjQjI0bUFMLW9CY2pWb3FBUnpPLVJ3VzlINVZVUWc?oc=5",
+   "summary": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? Yahoo Finance",
+   "published": 1796856584,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "b5e94001125e0653",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c81fbf12d4bb14be": {
+   "title": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa0xjSnZ5NGJuRjl2WWhLem1kcHJja1NrWlB0a3AxQmNFY1RIMkVLMjl3TXYtenQxUUJzYkdZSXV4dFZDWDhyZEdfYVZ1WFU4VE0xOTlVRGd2cVoyVUNFLXUzUDJPS0JMMXZRMFgweHVzVmg5eUJVRjZXcUxHZUYyMXFpSmxqdlQ1V2Q5bXJEdkRDclBUY0N3VTFVbExjcllCbjNUNWs2Q2VjRFByR3llRkZrYm9sX2xVTnc?oc=5",
+   "summary": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding CryptoRank",
+   "published": 1796851358,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "c81fbf12d4bb14be",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c631a23b4e483fc9": {
+   "title": "Thailand's iGaming Payments: TrueMoney, PromptPay & Webhooks - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWdQZmZhWDd5WlhSbUVWVTdHQVg0MU11TzYzQnNQaU9rNkl1TTRNMjFDT2F2T0hEbDBBYU9mRm9CWkhuOFNZdUFqQ1B1MS1CczJySlhHZ1B1OVJSTWx2dllIdW5HNlNsS1JqcEJLNWZhcF9Od2RfM2NKbkl5Qy1fay0xaUY2Zl9SdFRyN3dEQlprZ1U?oc=5",
+   "summary": "Thailand's iGaming Payments: TrueMoney, PromptPay & Webhooks CoinGabbar",
+   "published": 1796797320,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "c631a23b4e483fc9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a06ef0d73d26ec25": {
+   "title": "Avalanche Enterprise Adoption Eyes Strong $8.64 Recovery - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ycmZtQll0ckFWblFuRm9VeURIdFVfdXRKREIzblhFWUhQT3Vna1M3VnlEYnB6REVwdnFZcmNYcF9TZnBzM080cnZVdUNjN2s5eEhfMDBjODd4QkRfTkNRYWtFWjJCek50OVpoRTJtTQ?oc=5",
+   "summary": "Avalanche Enterprise Adoption Eyes Strong $8.64 Recovery TronWeekly",
+   "published": 1796857200,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796857854,
+   "id": "a06ef0d73d26ec25",
+   "score": 0.938,
+   "words": [
+    "adoption",
+    "recovery",
+    "strong"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "348483f272214e9d": {
+   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNlVfU05hQldYQWtuZ2VwVFNNampfSHBsVkt0SkY4dUZlb2RUSXl6NGpjTW5Ub1ppbHpZU2lMLW9kWnJEd0ZGbXB0QUItME9lVDljM0l5VFktQTNSQTZ6cjZBMEhSdkJGc1BmZC15ODJEZXRSSzgwWDg3TEoxZVA3X29IZjA4OFBXbUZmT0hpYUtqeGxVcnowNUpLY0tuSm5JSzBkVkljN1pXaDBsZGdwUGZMZEpDdlFKNDBHbVFKVlFqRVgtMG9HaVhLNGF5UEY0cU5ralZ5NXFoNm83SXNvNmtaSWZ4TVZSbU5vQWNPeUdiZnJmUk9FaVdSOC1jYWNsR1RBVQ?oc=5",
+   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
+   "published": 1796856188,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796857854,
+   "id": "348483f272214e9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "739fc7f818099631": {
+   "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUTRSQ2UyN3RDUU5iTjQ1aXpnb0l1YkQwQi0tMFNMNGZmSHc3NEUtd2dIdzNCczhsY0Y3a2NmYmRsYnM3VmNJQ1l0UDc0TjRLeTdoWXRRb3o3YnpZZDAzUDNtTHdWcW5UbkFReWZUQ3YzNWhqdHRadkZYS0F0WUxZSnF3ZW5uTFZzNDlFeWJSNWd0UnJkOEprNktBQ1BMRzhUMUNPMmMzZnZNTGNzU2hONV9ZMEs4SjJmUi0xSldkRnlpcmxxNEJfaktHZjkwQjBPZEN3N29jQQ?oc=5",
+   "summary": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ TradingView",
+   "published": 1796852728,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796857854,
+   "id": "739fc7f818099631",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3180f693d1a1d7ff": {
+   "title": "Democrats snub GOP stock trading ban because they want to make sure another Trump doesn't happen - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnhkNHNHYzdwLUNaNERicHJlOWstYVBUS1FZZkx6Y3FtOXh6LXNyZXMyaERSMzB6YUhqUGJGQzFqQVZERnpldDl4NU9qeDlHRzZRSWt6TENELXRsVk5qLVBHbzNCNGZkdnZPeDlnNE9SYjZ2bXdHVTBneWhuN2tHZ3liZWdiVExOSmJHaHZscGFRR3dWUnZYZ0JrZEVVN2U1Zy1MQ0JHa2hSRDZCcEFlcWtuVzNYekU?oc=5",
+   "summary": "Democrats snub GOP stock trading ban because they want to make sure another Trump doesn't happen Fortune",
+   "published": 1796854860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796857854,
+   "id": "3180f693d1a1d7ff",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c30b7ffe07bc63f3": {
+   "title": "PODCAST: Fed rate hike, Saudi strike and SCOTUS deportations case (Updated) - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTJMSHNGek9YVU5Mc21xUUFPTzRuYXVZVEZmbWt4amhIbVNzd1cwQVFHMGlHRm8xa2d5WnA1Q0xreHQ4Z1ZrdzFGTzZXRDFvaHdyaWc3Y2dfOGs3bjVvZ3JQWGR1MnduOHdlX0dVV0dXdVlnOWpGZmNiUk5vYmdXMTV1NVZ0Qy1Pd1hHR0hfVlBjZ0d3UU80Z2dGbXRueU9hVnpwcFp1X1dwMTRVQTBkUTJpOA?oc=5",
+   "summary": "PODCAST: Fed rate hike, Saudi strike and SCOTUS deportations case (Updated) Reuters",
+   "published": 1796854758,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796857854,
+   "id": "c30b7ffe07bc63f3",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fe29a3ccd35c6d64": {
+   "title": "What higher fed rates mean for your wallet - NPR",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTAwMHROT2lJdmNnLUhXQndEUWlzTjVaSGgweklRQklEZV9McWVGZWVHRldscGlUUEdSWG9zMDZnWUlKakJZdjk2SVdnVDYzZ2lneU9GdTdWd24xRTdqa21Fa3RkbDlHWnlQMGUtWm9JRVk3RmNPYTRMUkx3XzFqSW5JdFIwcU1nTmtYQzEtdDM?oc=5",
+   "summary": "What higher fed rates mean for your wallet NPR",
+   "published": 1796852368,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796857854,
+   "id": "fe29a3ccd35c6d64",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
