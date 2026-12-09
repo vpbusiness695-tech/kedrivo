@@ -1,67 +1,5 @@
 {
  "articles": {
-  "dfee031c8b38dc24": {
-   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-   "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-   "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-   "published": 1796666280,
-   "source": "SEC",
-   "kind": "regulace",
-   "first_seen": 1796667057,
-   "id": "dfee031c8b38dc24",
-   "score": -0.74,
-   "words": [
-    "charged",
-    "charges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "25a2c5d51d9d57f0": {
-   "title": "Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONENVRHNMeHBsNUJVNnhXSG05MEItdTJPMVZ3ekcxTW4tOE1SVEhuRXBqVDBfN1gxa00xZmdiYmFLLVotSjZoUW42ZnhSTmlzV1lRS2F1TGduejg3OVI2WXdWUWdoWGh2STF1YnUweV9lTGV1RWo4NXp2bDlqdkk3NnhhaWRIUEhRZTltdUlQTVc?oc=5",
-   "summary": "Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity Fortune",
-   "published": 1796666100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796667057,
-   "id": "25a2c5d51d9d57f0",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a3696a60b7676ac5": {
-   "title": "Galaxy: Bitcoin Panic 'Overdone,' Bear Market Is 'Mild' and 'Shallow' - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUF8yQk4wMVJKVEhpYTdPdnhrWkVnSDZwMTZaOTJueG01OEFlZUFoSUx6dmhIbVFtcUR3bUlmSVZlSEtxaUhsOHNQMzkySmhlNHBtUWh0QVAxLWJyQ3VreGYtejJFRGtDUWtjQWFKWnVtQ0FQS0c3aGw5TFhneGg4elFEZVZZYURiTWVpbmdOVWZjcHk3a0JLaEMwTTZ4S0FnMDlNUFRBNWpWRHJfa1NOQ0MxT2xPN3ZkREd5Y1M3RW8?oc=5",
-   "summary": "Galaxy: Bitcoin Panic 'Overdone,' Bear Market Is 'Mild' and 'Shallow' Benzinga",
-   "published": 1796666268,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796667057,
-   "id": "a3696a60b7676ac5",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f5adb839eaf8e375": {
    "title": "CZ says he has bought Bitcoin almost daily for a month, spot only - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iazA3ZTZPM3JveC12RkNXZXNURnVqb2Flbms1c1k3VnZuczBDemVadWJXczVQbkNrY1QwZWhBd1FTRE4ySVFOVDFBbTRKOWMzM211ZF9qal9PVFFHdWxWVFdXZlFJOHF0VVV6aG1mSHRZQ28?oc=5",
@@ -78,42 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c823a217ae7b3d2": {
-   "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOGd6Y0ViSWlzcnZaekdCTDdIMnM3RGw2ODI5NDduZjZrYWZWOGdWWkp2M2VycDZmTmxmZlVrVWg5QW43V3Nxa05udU9OMms1c2xWX3BzTUNkbEdBSlpFc0VpZWNCM05ZTk53ZjBMS2dBTWFhR1JYYlh4OTZ2ZEs2aXd2RktZaEVKWFRydkNUNDAzQzExcUctTWs5cXBEcEVxeTJXRmk2MzJoNlhoNnBvenlRTjRkbVlUOTljeEota1M3UjNsZFQ2aWg0YllqVVZRNU9FM3F2ZGtIR0tLekxobzBvNU5zcEphbEJTZTE4M0F3dw?oc=5",
-   "summary": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms Yahoo Finance",
-   "published": 1796666207,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796667057,
-   "id": "9c823a217ae7b3d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ae464a7db4ac4b23": {
-   "title": "Trump Says the Housing Market Is ‘Dead’ Because of the Fed as He Calls for Rate Cuts - Realtor.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmt4Nl8wcENoSnhjX3dNT3BjUW5ZQWg4RkY0c3VqdXBhX3BxcGVfdUhhMlI4OVZTWjBETlF2MEp0MC1rbmRGRVZ0VEYyR19TR05qeGVSc2NZaF9mUndzeC1EQ1BwclNwTkxMR1hBd04xN0V1a080T0xyNnYtMEQyVXoyS3BudXM3MFdZVUdRNENPQVRZWE1USlFyYw?oc=5",
-   "summary": "Trump Says the Housing Market Is ‘Dead’ Because of the Fed as He Calls for Rate Cuts Realtor.com",
-   "published": 1796666269,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796667057,
-   "id": "ae464a7db4ac4b23",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -150,27 +52,6 @@
    "words": [
     "crash",
     "crashes"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e8e9a6069ab44ddd": {
-   "title": "Strategy Bitcoin Purchase Pushes Total Holdings to 853,000 BTC - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2dZQ1lQdTFjYnNCQzVnUEducWxucmR2Z2dPZzhmdXNYeEtKUFVVV0ZjRWstSWg0SHVYUHJfeU1JVDYtY3FUUTJFOWJMdTZrZ3FxWXhOU1F6R0FxWm5KdmpSOTJMc203aUhEd3NaMnFjaHpwdmctRG9LZXBzNm0yLXpFT2tmcEY4NHpXTTNMdUc?oc=5",
-   "summary": "Strategy Bitcoin Purchase Pushes Total Holdings to 853,000 BTC CoinGabbar",
-   "published": 1796666220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796667657,
-   "id": "e8e9a6069ab44ddd",
-   "score": 0.422,
-   "words": [
-    "purchase"
    ],
    "coins": [
     "BTC"
@@ -397,25 +278,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e1ec6235161fdf4": {
-   "title": "ADA Bounces Off Its Lowest Level Since 2020 as Whales Shed $24.5M in Cardano - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1hXNkNiNW56Z2FteXlIdEg4ZVl2SEFKMFpDNjJpSHFHOFRKMVFOLVVTRDZBNC1MX2dzVzJJNGNTMWp1dUZlMWRnUEV4eW1HRXdIM0tzOUZ6UF9kTGRqWTkyT1ZtZS02VmVCZEJWU0NVQVVOS2oyOUdlZHI5eWF6T3V6bGtjdHlnV3hZM1VjT1p4QUxRVHJESExpNEhnQ0hqQnAzMXpDdWZIcHd2TkE?oc=5",
-   "summary": "ADA Bounces Off Its Lowest Level Since 2020 as Whales Shed $24.5M in Cardano CryptoDaily",
-   "published": 1796666368,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "6e1ec6235161fdf4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -881,29 +743,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "75afe7e0803ed617": {
-   "title": "Chainlink Reserve Buys 452,134 LINK in November, Yet 32% Paper Loss Deepens as Unlocks Swamp Demand - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZm5nRmN0UkQ5TTJKdzNuLTl4Y2s5NlJEV0RnTThKaHozUVE1RS1MMDgxUXNyc3lvWmFxVkhSMTV3Wkpac3BkWDlLWWl5ams1SVFWZjd6QVJnRlBMbzZ0dWpNbXk4R3hpalZBT2NOOW5uMVVjUlE?oc=5",
-   "summary": "Chainlink Reserve Buys 452,134 LINK in November, Yet 32% Paper Loss Deepens as Unlocks Swamp Demand BigGo Finance",
-   "published": 1796666100,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796670057,
-   "id": "75afe7e0803ed617",
-   "score": 0.482,
-   "words": [
-    "buys",
-    "loss",
-    "reserve"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "683fd51a76f81647": {
    "title": "Bond investors brace for Fed hike, but some wonder if it’s warranted - Virginia Business",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSi1wUjZab3NOYk81MDA1LU1lR0pSeHVSLVp4U2NlVm5zNHdkb1BwTzFTNk5oV1NWNFVrVlFPS0dRamZRSUh4bGM3dDB5cjdKd1JOSmJ0Yno5VHk1c3NTMnVhVEZOZm9vRDJCREtFRVZyQkJfNTBBcnpTSnNPTDNfaVh2TU9UV2JXemc?oc=5",
@@ -915,25 +754,6 @@
    "id": "683fd51a76f81647",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb4f85b4f94384fd": {
-   "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
-   "summary": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. FOREX.com",
-   "published": 1796666388,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796670057,
-   "id": "eb4f85b4f94384fd",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -4541,25 +4361,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7cd8b0c028a5823d": {
-   "title": "1 CLAUDIA to BNB - Claudia to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BbzIwT0hWMXV0UnZickY3VnF0QkFYd3FJM3lxdk4zcDZkVWtVMDVQbm5JS1lNNTdDSEJWVVY5ck0tYl9idk40VG1WbENsRFRyc0NZSFp5U1ozeUtyRGxF?oc=5",
-   "summary": "1 CLAUDIA to BNB - Claudia to Binance Coin Live Exchange Rate Bleap",
-   "published": 1796666051,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796683856,
-   "id": "7cd8b0c028a5823d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b0e188919fe9e73c": {
    "title": "Former Hedge Fund Manager Shares 12 ‘Bags of Crap’ Investments Including Dogecoin, Trump Media Stock: ‘Do - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNc1BBNnI3cFMyZnJrbWF1QXZnaGd1UG5tMXJERkpZYTZjT0k3VVNLVXljWFJacU1uekh6dC1hY2NBZ1BIbHVMa1NlU2Z3ek1xWVJjQWhlRDgwdExNbzZQd1gwMWxuRVp0T3RvZWZfMWVkU1N5OExPVmJTRENkaHRiZ0MtVzJValYzVmxYZXpNZ00xWkRuVFptUjdUNDQ4OEpSalhhV2RTMXRUc1ZqQy1vZGpKbXl4czhUaXJBaFMxZEZ2V3E1ZTJobTZLNUtydUF3N0tydTFELUZJSWtxMlotajc5Z1pVdTNTaGtuY0RGdl9TaHVfNDJ6RXlFeXE4MVNFT29hT1FsNk1oaWlaZ3JpY2luMlJRUQ?oc=5",
@@ -7042,25 +6843,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "0c7f69a46aa648f8": {
-   "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWWZzR2RJYmJEWWtCdVBjU194S2lpZU5GV09oWU1JbW4xTTlKSE1QNmU4c3dBMjRtLXR4aGRSNE5RQk11a2ZwdnhROXBQczVTczF3Qmh6X3Y3VjN2LVdaVThfV3V4ZGRqUUstM0k1akRRXzF6Y21QbGY2ZkJDNGlHMVhOdHk3UTFBQnNEemhHWF9raEFPeFc0MGtHZHBTemZlTkZ0dGJMd29QSEc3V1pjcENraDFwVmpWLVA0d19aWGtuVkFHbmROX2pKVXptb3IyOVdnaFRvOXNadFdOdm1FcjlFbGVQTk1heERHbkRQbG42c2llLVRSTUFnbzFNdUhjMWdCX2pYQ0ttWHBHeDhUQw?oc=5",
-   "summary": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography The Motley Fool",
-   "published": 1796666145,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796696455,
-   "id": "0c7f69a46aa648f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "741d5c3860c43bbd": {
    "title": "👍 Price, 👍 Price, Live Charts, and Marketcap - Coinbase",
@@ -29129,7 +28911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2dad2987179a594b": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Mainline Media News",
@@ -35217,7 +34999,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ff160990c91ccc0d": {
    "title": "Fed expected to raise interest rates amid persistent inflation, cooling labor market - The Center Square",
@@ -58678,6 +58460,140 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83e4cfa0565afae3": {
+   "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+   "summary": "Binance said no user funds were affected and that it fixed the vulnerability immediately.",
+   "published": 1796838781,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796839295,
+   "id": "83e4cfa0565afae3",
+   "score": -0.314,
+   "words": [
+    "vulnerability"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "196b4d9beca7781c": {
+   "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
+   "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+   "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive.",
+   "published": 1796839140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796839295,
+   "id": "196b4d9beca7781c",
+   "score": -0.149,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c86f14cc8469855": {
+   "title": "Bitcoin Realized Price Splits Underwater Sellers and Long-Term Buyers - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGZxRS1qV2lmUVpqeGRRbEtmdzFHQmlJWUFQOHVseXdNU1g1MU9PTGpuMjBXV25GcFhMSEx2eDQ0R1dRODBFZXZGX2NkckRzdXgtd05xWkZQRGE4V0MzYU8yTWp6TTRKa3NyZzRGcUpYcU5wZnpQTjdxQ3hMcnJoUFh2TUhYRk1jMURiZ3lJVTN6aGUtN1ZRWEJCdEtvU2tDS2Q0T0RGd21NOFZC?oc=5",
+   "summary": "Bitcoin Realized Price Splits Underwater Sellers and Long-Term Buyers StoneX",
+   "published": 1796838852,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796839295,
+   "id": "6c86f14cc8469855",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a178b0df069254c6": {
+   "title": "Bitcoin Goes Over $51,000 Ahead of Fed Decision -- 2nd Update - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHA2VVl0RG1RSGpVWjNpQ1B2OHBWcDYtaGpKR0lPaU5JWC1tVDJCUzBqNkJOSk8tZzhKX01xdDVWUnlqOTdJa2MzZVdFLW1ucnRhNE1PODdSY09SRl9JQXlQVUxjdkJKZ3pWWnJ2cXU3ekwyVnFfQWdFY3BZTF9ib2tBRHFWLWFmbUpuYkRFai1BeXVucjN3Q014WGViX1hrY0E?oc=5",
+   "summary": "Bitcoin Goes Over $51,000 Ahead of Fed Decision -- 2nd Update Moomoo",
+   "published": 1796838738,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796839295,
+   "id": "a178b0df069254c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b49fdf7ded3e0eff": {
+   "title": "Bitcoin rebounds ahead of Federal Reserve rate decision: Will it finish the year above $50,000? - Kalshi News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd3JwWUJJTWl2VUoxX29taGVhSWIwREJSU2gwcGJicW5JbmkxMlNLdHlfZXJCczFJRnhpVjV5QUloQ0liTHhkSENoUWNmMXE0bGhSV3p2S3k2X2VJWkRQSmlLZXY5T3kyOWpYaC1jZFBXUnJxNjltM0VIaVExVG91MnZyeUNsUG5sNm5JbDFoMkZIeFk0REcwemctYU5MSnJkWnZsNWZEb2dwVE90eVM2RXVQYVI4ajVTRlE?oc=5",
+   "summary": "Bitcoin rebounds ahead of Federal Reserve rate decision: Will it finish the year above $50,000? Kalshi News",
+   "published": 1796838915,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796839295,
+   "id": "b49fdf7ded3e0eff",
+   "score": 0.834,
+   "words": [
+    "rebounds",
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04973c418e54537a": {
+   "title": "BNB Chain posts largest tokenized ETF market cap gain at $339.7 million, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5YmVLbHY1bUR5eFlzN0JNZzJwUUsxLWVsTHRPXzZ1WGp2dWpxUEpONlNsc3Y1VnVfTEpERzFRd1EwWEctTF9QN2xHUm5UcmtDTG5LZmlVczE4Q2N4TldjcHMwWDdYVHB0Q00ySm1KTkM0Zw?oc=5",
+   "summary": "BNB Chain posts largest tokenized ETF market cap gain at $339.7 million, Token Terminal data shows Crypto Briefing",
+   "published": 1796838575,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796839295,
+   "id": "04973c418e54537a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ddeadcffbaebf9e6": {
+   "title": "Fast Payout Casinos – 5 Top Online Slots Sites With Instant Withdrawals - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORld1RzNaOUpxS3c2MjZfYUxscjdkYVNQM2xjNXNuT1N0UFMzQmFRbkliU3ZDLVVybm5vdC1JdmVIOWViTlVST0Y2WmFEY3dvWDVaMHJBSDU1NnRLRkk5alota1h5NUVWZUJWdHBkVmRNcDNxdExJTkdMaHBNRWFjSWF0TkVIenFuRWtGd3o4bUFOY1Z4eDlIY09wYkIza2ViNS1DeXhSaURSZDFjMkE?oc=5",
+   "summary": "Fast Payout Casinos – 5 Top Online Slots Sites With Instant Withdrawals Houston Press",
+   "published": 1796838890,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796839295,
+   "id": "ddeadcffbaebf9e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
