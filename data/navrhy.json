@@ -16763,16 +16763,16 @@
   "152": {
    "coin": "AVAX",
    "direction": "long",
-   "quality": 76,
+   "quality": 74,
    "components": {
-    "shoda zpráv a trendu": 19.8,
+    "shoda zpráv a trendu": 16.9,
     "síla sentimentu": 30.7,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 31, shoda zpráv a trendu 20",
+   "why": "síla sentimentu 31, shoda zpráv a trendu 17",
    "entry": 5.76,
    "sl": 5.681040356357118,
    "tp1": 5.878439465464322,
@@ -16788,12 +16788,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment AVAX +0,35 (10 zpráv za 24 h)",
-    "trend: cena 5,760 $ nad 50h průměrem 5,721 $ (+0,67 %)",
-    "RSI 14: 48",
-    "ATR 14 h: 0,0526 $ (0,91 %)",
-    "riziko trhu: 🟡 Střední (45/100)"
+    "trend: cena 5,750 $ nad 50h průměrem 5,723 $ (+0,47 %)",
+    "RSI 14: 46",
+    "ATR 14 h: 0,0521 $ (0,91 %)",
+    "riziko trhu: 🟡 Střední (40/100)"
    ],
-   "reason_short": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,35 (10 zpráv za 24 h); trend: cena 5,760 $ nad 50h průměrem 5,721 $; RSI 14: 48",
+   "reason_short": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,35 (10 zpráv za 24 h); trend: cena 5,750 $ nad 50h průměrem 5,723 $; RSI 14: 46",
    "news": [
     {
      "title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
@@ -16812,7 +16812,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 5,681 $ nebo se hodinová svíčka uzavře pod 50h průměrem 5,721 $.",
    "ts": 1796846484,
-   "valid_until": 1796853684,
+   "valid_until": 1796854260,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.721462,
@@ -16860,25 +16860,25 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1278.36
+    "notional_after": 1288.52
    },
    "id": "152",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796846484
+   "checked_ts": 1796847060
   },
   "153": {
    "coin": "ETH",
    "direction": "long",
-   "quality": 75,
+   "quality": 74,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 14.7,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
-    "volatilita": 9.9
+    "volatilita": 9.8
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 15",
    "entry": 1493.17,
@@ -16896,12 +16896,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ETH +0,08 (75 zpráv za 24 h)",
-    "trend: cena 1 493 $ nad 50h průměrem 1 453 $ (+2,80 %)",
-    "RSI 14: 56",
-    "ATR 14 h: 15,09 $ (1,01 %)",
-    "riziko trhu: 🟡 Střední (45/100)"
+    "trend: cena 1 496 $ nad 50h průměrem 1 453 $ (+3,01 %)",
+    "RSI 14: 58",
+    "ATR 14 h: 15,31 $ (1,02 %)",
+    "riziko trhu: 🟡 Střední (40/100)"
    ],
-   "reason_short": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,08 (75 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 453 $; RSI 14: 56",
+   "reason_short": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,08 (75 zpráv za 24 h); trend: cena 1 496 $ nad 50h průměrem 1 453 $; RSI 14: 58",
    "news": [
     {
      "title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
@@ -16920,7 +16920,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 471 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 453 $.",
    "ts": 1796846484,
-   "valid_until": 1796853684,
+   "valid_until": 1796854260,
    "paper": true,
    "trend_ok": true,
    "sma50": 1452.52,
@@ -16968,13 +16968,13 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1166.68
+    "notional_after": 1153.49
    },
    "id": "153",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796846484
+   "checked_ts": 1796847060
   },
   "154": {
    "coin": "BTC",
@@ -16989,27 +16989,27 @@
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 13",
-   "entry": 49916,
-   "sl": 49224.84390783723,
-   "tp1": 50952.73413824415,
-   "tp2": 51298.312184325536,
-   "tp": 51298.312184325536,
-   "sl_dist": 691.1560921627674,
-   "qty": 0.025378188359116486,
-   "notional": 1266.7776501336584,
+   "entry": 50216,
+   "sl": 49492.70105069438,
+   "tp1": 51300.948423958434,
+   "tp2": 51662.597898611246,
+   "tp": 51662.597898611246,
+   "sl_dist": 723.2989493056245,
+   "qty": 0.02433693192558553,
+   "notional": 1222.103373575203,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC +0,06 (162 zpráv za 24 h)",
-    "trend: cena 49 916 $ nad 50h průměrem 48 503 $ (+2,91 %)",
-    "RSI 14: 55",
-    "ATR 14 h: 460,77 $ (0,92 %)",
-    "riziko trhu: 🟡 Střední (45/100)"
+    "sentiment BTC +0,06 (161 zpráv za 24 h)",
+    "trend: cena 50 216 $ nad 50h průměrem 48 509 $ (+3,52 %)",
+    "RSI 14: 58",
+    "ATR 14 h: 482,20 $ (0,96 %)",
+    "riziko trhu: 🟡 Střední (40/100)"
    ],
-   "reason_short": "„Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift“; sentiment BTC +0,06 (162 zpráv za 24 h); trend: cena 49 916 $ nad 50h průměrem 48 503 $; RSI 14: 55",
+   "reason_short": "„Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift“; sentiment BTC +0,06 (161 zpráv za 24 h); trend: cena 50 216 $ nad 50h průměrem 48 509 $; RSI 14: 58",
    "news": [
     {
      "title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
@@ -17026,15 +17026,15 @@
      "count": 2
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 49 225 $ nebo se hodinová svíčka uzavře pod 50h průměrem 48 503 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 49 493 $ nebo se hodinová svíčka uzavře pod 50h průměrem 48 509 $.",
    "ts": 1796846484,
-   "valid_until": 1796853684,
+   "valid_until": 1796854260,
    "paper": true,
    "trend_ok": true,
-   "sma50": 48503.29,
-   "rsi": 54.98074021924675,
+   "sma50": 48509.29,
+   "rsi": 58.24530459508902,
    "signal_type": "zpravy",
-   "atr": 460.77072810851166,
+   "atr": 482.19929953708305,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -17076,7 +17076,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1266.78
+    "notional_after": 1222.1
    },
    "id": "154",
    "status": "novy",
@@ -17084,8 +17084,9 @@
    "messages": [
     2504
    ],
-   "checked_ts": 1796846484,
-   "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>73</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 13\n\nVstup: <b>49 916 $</b>\nStop-loss: <b>49 225 $</b> (1,5 × ATR)\nCíl 1: <b>50 953 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>51 298 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 19/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02538 BTC ≈ 1 266,78 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkRnelZFLV8teC1jREpESEF3bVItU3l1SXlhQmZfcDFRWk1aYkx1aU5Rek93VXUzUkwyakRmanltc2pTRF9oSUlpV29pby1PZ1c4dVF1R2x1SzRHWWtINFpteEREcXo1bTFTc0RMMGJubllSZGVEUVp3eXUzY2ZtOGdENGk3dWNqdDY0WE1mTmVtUk1SR0UyOV9pSHE0OTdjT2VaVVJYcTRoOXk5d2c?oc=5\">Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Aroun</a> (Google News: bitcoin, +0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlEwSldBV3REVzUta0J6N21sQUpxS0VFUEVZd0JPZ0FybzhObGlQNUdpaENRdGk3Y2FhdW9JT25fUWdJSXBVeWJ6LWVJaWhuNV9qZVVCVnlFYjV2OTFoY1ktWF9nMV9PS3lnM0JSdTVjTGEtQ0g5NlMwOHB3cGdmcnduVEVOSk42S3dnZE9zVU44bWpiOGM0d2ZUMmw2SGw0YjFLMUVZYw?oc=5\">Bitcoin retakes $50K, ether rebounds, propelling crypto stocks higher (BTC-USD:Cryptocurrency) - Seeking Alpha</a> (Google News: bitcoin, +0,75, 2× zdroje)\n• sentiment BTC +0,06 (162 zpráv za 24 h)\n• trend: cena 49 916 $ nad 50h průměrem 48 503 $ (+2,91 %)\n• RSI 14: 55\n• ATR 14 h: 460,77 $ (0,92 %)\n• riziko trhu: 🟡 Střední (45/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 49 225 $ nebo se hodinová svíčka uzavře pod 50h průměrem 48 503 $.\n⏳ Platí do 23:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 10×, úspěšnost 60 %, průměr +0,22R\n🥈 Druhý nejlepší: AVAX long se skóre 76\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1796847060,
+   "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>73</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 13\n\nVstup: <b>49 916 $</b>\nStop-loss: <b>49 225 $</b> (1,5 × ATR)\nCíl 1: <b>50 953 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>51 298 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 19/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02538 BTC ≈ 1 266,78 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkRnelZFLV8teC1jREpESEF3bVItU3l1SXlhQmZfcDFRWk1aYkx1aU5Rek93VXUzUkwyakRmanltc2pTRF9oSUlpV29pby1PZ1c4dVF1R2x1SzRHWWtINFpteEREcXo1bTFTc0RMMGJubllSZGVEUVp3eXUzY2ZtOGdENGk3dWNqdDY0WE1mTmVtUk1SR0UyOV9pSHE0OTdjT2VaVVJYcTRoOXk5d2c?oc=5\">Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Aroun</a> (Google News: bitcoin, +0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlEwSldBV3REVzUta0J6N21sQUpxS0VFUEVZd0JPZ0FybzhObGlQNUdpaENRdGk3Y2FhdW9JT25fUWdJSXBVeWJ6LWVJaWhuNV9qZVVCVnlFYjV2OTFoY1ktWF9nMV9PS3lnM0JSdTVjTGEtQ0g5NlMwOHB3cGdmcnduVEVOSk42S3dnZE9zVU44bWpiOGM0d2ZUMmw2SGw0YjFLMUVZYw?oc=5\">Bitcoin retakes $50K, ether rebounds, propelling crypto stocks higher (BTC-USD:Cryptocurrency) - Seeking Alpha</a> (Google News: bitcoin, +0,75, 2× zdroje)\n• sentiment BTC +0,06 (162 zpráv za 24 h)\n• trend: cena 49 916 $ nad 50h průměrem 48 503 $ (+2,91 %)\n• RSI 14: 55\n• ATR 14 h: 460,77 $ (0,92 %)\n• riziko trhu: 🟡 Střední (45/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 49 225 $ nebo se hodinová svíčka uzavře pod 50h průměrem 48 503 $.\n⏳ Platí do 23:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 10×, úspěšnost 60 %, průměr +0,22R\n🥈 Druhý nejlepší: AVAX long se skóre 76\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1796847060
   }
  }
 }

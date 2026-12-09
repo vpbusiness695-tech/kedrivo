@@ -166,17 +166,10 @@
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1796835690,
-   "until": 1796842890,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     41
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796847060,
+   "until": 1796854260,
+   "status": null,
+   "trades": []
   }
  }
 }
