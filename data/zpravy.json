@@ -1,22 +1,5 @@
 {
  "articles": {
-  "4ae0474465e3aeee": {
-   "title": "Aztec Labs Publishes Code for Its Oxide Privacy Bridge",
-   "link": "https://thedefiant.io/news/security/aztec-labs-publishes-code-for-its-oxide-privacy-bridge",
-   "summary": "Already live on zk.money, Oxide requires a second check before funds can leave the bridge. It does not replace Aztec’s reliance on BN254 proofs.",
-   "published": 1796631137,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796631664,
-   "id": "4ae0474465e3aeee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5e14e764aa25ab0f": {
    "title": "Smarter Web Sells 805 Bitcoin to Repay Coinbase Loan",
    "link": "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan",
@@ -55,29 +38,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "9220246d529be937": {
-   "title": "BTC, ETH and XRP Rebound After Steep Crypto Slide - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY0NHZUQ0T2xZa2IxVlFEVW9raHR5ckVYRVVxZnpyWE1uRkJtVXUwVnFnTmVlZXdRbFhyNFZnV0xQTXNwSEk3LUR0cTU1bE03X2xCYzBOd016M0lyT05pcVZDT2hSXy1ZdlZVU0VMaThpVW93SjBmUmluUXg3M0NJV2V1UEk4QzFsMFFCYkRMTjYtNWs?oc=5",
-   "summary": "BTC, ETH and XRP Rebound After Steep Crypto Slide TradingPedia",
-   "published": 1796631615,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796632272,
-   "id": "9220246d529be937",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cf98ecd4f3a32933": {
    "title": "Status Of The SFDR 2.0 Negotiations - Legal 500",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI0ZjRZbTd3VkdfbDZET2VfQmVoTnc3dmRDSWtWSV9OYWlhaVBTQlk5bkxiWS1oTzIzZ1lFb05lWUIyZlNwWWp3M3NGWUhpSVFtTnV2WUh3c1Zmc0xHVkhDTHJPSHJYOUJNb2JrbVdkMFF3bmlKTnhwV20xZmg1Rk5tSWJYSjgyMUwtMTItbXM4eHI2anQzVWw4aGlsQXhHZHREbWlOTEZvYUk?oc=5",
@@ -92,46 +52,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "77f80a7005a9904d": {
-   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock - New Castle News",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMEhIUlJkMTBVOTFmOEkwTk1zMUkwcHRuSDh2ajY1UWpOd0gwek1CLWVvTGFjOHpFTWZXcXZVT1R1T2g5dFRJeHNRb3pKbXZOc1AzY3FVeEo1SXJwRzRaR1Yzd01YeWpPZWlfcklidGx1dm9SbzdpVXp5alVrMGNfRmJ5Y2JEbjhvbUJRMjVLYV93V2NjMzREUDU3cXNLbUdUb3NhalVWeXJuUzNNZlJWcExpMmZKOC1hZVpEU1IwbFpuQXR6SU1semItMUdyVjEzRWlXYkZITWxJX3lqdktEZU9zWDB5ZlJ4RDlpLWZNRENLbXIxb2RTOTZB?oc=5",
-   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock New Castle News",
-   "published": 1796631253,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796632272,
-   "id": "77f80a7005a9904d",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54d00cc102b5281e": {
-   "title": "Why Are Bitcoin’s Oldest Whales Moving Their Coins? - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFRNRnNJV2o4ZThLNTllYzVLV0Rsb1BZUE9XMEpZSlMxVVl6NGwybE50MkdqZXcxem1pdXdCUE9vY1BRNEhMQ21lbXJONVAwNkxhM0ZfLUc2TDJWQXIzOFNKcm5YSUpNTjcxSGtBTDBUbE1ESzYzYUZocW13QzFvRQ?oc=5",
-   "summary": "Why Are Bitcoin’s Oldest Whales Moving Their Coins? CryptoPotato",
-   "published": 1796631180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796632853,
-   "id": "54d00cc102b5281e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -631,27 +551,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "4f834cc5e5077db6": {
-   "title": "Bebop Settlement Contract Exploit: $5.3M Hit, $5.24M Frozen in Attack - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEZUUkdUME5Sci1qenAwdzFjN2FYanFKSkRrSkVxandWbEh4SzhHdHNaZzNQMlFzVG5pS2lNYldpaFF2WEN5cHlWd3NKb0NYOWstNUt4bmZNV093YlY3Qmt3bEpRLVNMTGZvdkdOMF9Db1FoM1FmaS1TYUNPVkdxbE9IYTFQZm84Z1FQeGJXSQ?oc=5",
-   "summary": "Bebop Settlement Contract Exploit: $5.3M Hit, $5.24M Frozen in Attack CoinGabbar",
-   "published": 1796631300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796635258,
-   "id": "4f834cc5e5077db6",
-   "score": -0.981,
-   "words": [
-    "exploit",
-    "frozen",
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "8ed4bd20ed0fa1e8": {
@@ -1989,26 +1888,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "36de3eba884a2fd4": {
-   "title": "Fed Rate Decision: Will Gold, Silver Decline Further As Markets Expect 0.25% Rate Hike - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWUp1Q2J5SkVwRVYzVV9xcDdDTUcwb1N3aHl2NTVOOTJJbUpnRFBmTTlGNmlTTlR3a0pFN0xVQktLNlByeURnR05wXzA2RFhjX2VLU1RNdFVKTWdLYUtIOWd6dU81VmZoeGpsV21tSE9tSGk1eGM0LUM2QkowNngxbWtqZWZxeTZKY2F1Wm52VVZZSnk5a3pFSXdjRHFlakRoZDZyTzdjdGU1cW1kTnNlQUlrMHptWDFJUkhlSWNyd1RHMzZIWEVZczFGMHhfYy1KMlHSAdoBQVVfeXFMUG9jeEZ3THB6cVZOZE40eHJuYlY2YWVoekFnTXdqYlBQVFh2cG8teWRkb094bWlLMXVPSFR1eUVpNTIyM1VpWnJ2ZWx2SFdHYVVYNEM4bXU3dVlkTWtXWlNCcFVvV0lGNkNyQW13MV9Edy1WSWNoMkNCdW5mdjh1NkVTQ0ExakMyOUFITC1ETlRlWTE0c2NzZ0Q2c1N5TkIzeVVBWXZOa3dBa1BrSkRjQ2dVZVYtMWRsX3ozMm1YTndLNGJlMmVndkxycDNQTE1pSUZiWGlDN1NaSlE?oc=5",
-   "summary": "Fed Rate Decision: Will Gold, Silver Decline Further As Markets Expect 0.25% Rate Hike NDTV Profit",
-   "published": 1796631634,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796638858,
-   "id": "36de3eba884a2fd4",
-   "score": -0.938,
-   "words": [
-    "decline",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "ad60f6ba47986043": {
    "title": "The Fed Is Likely To Forge Ahead With Interest Rate Hikes - RealClearMarkets",
@@ -5629,23 +5508,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "a802332146926000": {
-   "title": "What Is a Crypto Casino? Meaning, Uses and Risks - CoinDCX",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EZF9xNjM0dzJYS0xIV2ROVmpPUXhPNk1yMWlLak80RTd0Z3lqb2xPWFMwVGJNeHE3X3FjZ0dnbWlMSXBLWVgzMlRsY2RzYTRHMVZLckhBRXlUWG94dDZ2QXY2cldaUXY1cHRlY1NyWm8?oc=5",
-   "summary": "What Is a Crypto Casino? Meaning, Uses and Risks CoinDCX",
-   "published": 1796631109,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796645473,
-   "id": "a802332146926000",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "32a36b00c6d75917": {
    "title": "Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market - Barron's",
