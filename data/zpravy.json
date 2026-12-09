@@ -1,163 +1,5 @@
 {
  "articles": {
-  "180be8237369b7ac": {
-   "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-   "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
-   "summary": "DeFi Development added about 4,918 SOL, lifting holdings to 2.63 million SOL in its 13th straight week of buying, as DFDV shares fall 60% YTD.",
-   "published": 1796668803,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "180be8237369b7ac",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "1085a57f95d9b5a1": {
-   "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
-   "link": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
-   "summary": "Bitcoin Magazine Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying Binance moved about 340,525 BTC, close to $15 billion, into eight new hashed SegWit addresses that hide their public keys, helping cut Galaxy Research's count of quantum-exposed bitcoin below 7 million coins, while founder Changpeng Zhao said he bought bitcoin near-daily through the crash with",
-   "published": 1796668652,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "1085a57f95d9b5a1",
-   "score": -0.501,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cf5d4e6152113e86": {
-   "title": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlYwR2tnaUlmeWdNeDdKWm1jMzMzQld1ekdaZE9xSWpUOHlyRXcxcjNYZGU0TnF4YVpMaVF4TGNkX3N4cV8wNnREUXEwV1NSX2VHbm9FeHFOU0dMVzFWSTdRT2NaaktBeHRSNzE5U01KYm1RZ0xtVHkxVGVvMVJ2b3p3NXl2T2JOZ2Vj?oc=5",
-   "summary": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears AdvisorHub",
-   "published": 1796668322,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "cf5d4e6152113e86",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9f855072648ad03": {
-   "title": "Ethereum Price Prediction: Could the Fed Send ETH Below $1,000? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHJ6ZVY0eW1fREY1Nld1SU9YcjhPdjhxQjNSVnRDaWZ2aUVIWDdFelFMMUNVcC13cjM5bUVnMnRmWnJrU3llUGdibTVUN1VzOU5WSmRpOFRXejdKUTBuOGU5NnVGSDJZWmJqNUpLVmphZVB4bllLS1AzM19lb0R5R3N1U1lFdEI2VHBfelJ6NGJWQQ?oc=5",
-   "summary": "Ethereum Price Prediction: Could the Fed Send ETH Below $1,000? Coinpaper",
-   "published": 1796668635,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "f9f855072648ad03",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "af9ada6f1a45fa62": {
-   "title": "How Low Could XRP and Solana Go if Bitcoin Falls Below $40,000? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTI3SHN5QkZ4VTZGTVhuMjBVNmJTNnp3WmtVcVhtZXo4LVpqQUhNMXF1ak5oS0RnQnJfU21ZMVltYkw5SVJDSU4wa184aldCVWFxU1ZwNjNMZ3FkWG16NkhpSDczeEZLNUlBUGVzbS1JY1JyellSSW5qQldCcDNYV01vajVKai1NcnZfMjJyN243NjNzZzJuWnJlVUU1dUEwNlN4cmFtUlhlU3pzM05JT3RpUnUxOUt6ZnBN?oc=5",
-   "summary": "How Low Could XRP and Solana Go if Bitcoin Falls Below $40,000? 24/7 Wall St.",
-   "published": 1796668620,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "af9ada6f1a45fa62",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3590be655763aeb": {
-   "title": "Ondo Perps opens Season 1 airdrop claims with pre-IPO OpenAI exposure - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQTVhZFJZUFBVZ2pGSUV6Mkd6U1hEaWFKNmM2OERIMk5NQWtaTzRUM1Q1SDk1eG9VLVVsdzZuNEU4Zk1UNllldWtwNWR5V3pjTkRFc1RKVEprTURNMXF6SUlYNFhhWkcwQ29zVUxOaVA4RHQ1NGtYUGEwNA?oc=5",
-   "summary": "Ondo Perps opens Season 1 airdrop claims with pre-IPO OpenAI exposure Crypto Briefing",
-   "published": 1796668488,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "b3590be655763aeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "555591fa0f8f0ee6": {
-   "title": "XRP vs CBDCs: Can Ripple's XRP Coexist With Central Bank Money? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQW11bWJJWklTOXpNYlhLQTBCMFFJLWxBdzZ0dEZiakhwVEFaMFZia25EZnNkWVc0TFp5aWt2ZUlxVHZwRHVjazVZeVBuaDA2c3NMdXgwSHRBU242OWpDaG9zVTRZVFlKSG5Fdk5yMktsS2pYVUg1TnVxRkhkbmg3Qi1OblA4UmYyNGh5eFc0UXQ4aE1Y?oc=5",
-   "summary": "XRP vs CBDCs: Can Ripple's XRP Coexist With Central Bank Money? Coinpaper",
-   "published": 1796668299,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "555591fa0f8f0ee6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "58051bd45192fc47": {
-   "title": "Ava Labs engineers published a working proof-of-concept for native post-quantum signature verification on Avalanche. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVN1RUFzV21JRE1GVkFaY3huNnZnWFlUd2lhOFlHSzBnaWFOTnU2eDJYemg3U1VmVVAxU2NSc1pjNmhjLUxEakFwX2szal84aUpYYUo3SUtHX3piTExpa1VxWW5HT25od3BSRU9Yc1o4OVdOYXd2OUZoaVVqYm1pOEhqSXdyU19zdDVMSEhsY2U5a29mOUw0ZXBYMHJ4My1zVy1SWA?oc=5",
-   "summary": "Ava Labs engineers published a working proof-of-concept for native post-quantum signature verification on Avalanche. Pluang",
-   "published": 1796668567,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "58051bd45192fc47",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "01cdf1319d06a4b7": {
    "title": "Nvidia, OpenAI and Microsoft Form AI Agent Standards Group",
    "link": "https://thedefiant.io/frontier/ai/nvidia-openai-and-microsoft-form-ai-agent-standards-group",
@@ -194,27 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7b6f220a84db9af8": {
-   "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall - The Block",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObkJ6ckVlZmdNa1hLcjhWdVhFdVoyb0hnOEtOY0JvSG0yalNDY04wTlQwc3BkVDFHaVBLUUE1WmZZTmxIV2FEWnBpYWlYS0c5dUxxMUtWMDE3VjhxWFpqd19WX1NpU1BYX0pVQUdkTGR3RmVHNXlNOW9SRXhyWF9GZ1NndnFtZHdqRmdDNjQ2bDBhSkIxWllFZE5aVzdtMFBsZ0U0Vzd4RUVPVWdneFhQRTNGSWp1SlBfbVRMNmlPclpPeF9qTlE?oc=5",
-   "summary": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall The Block",
-   "published": 1796668800,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796669457,
-   "id": "7b6f220a84db9af8",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "c208f9ba739216df": {
    "title": "XRP could bridge national digital currencies, b... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakUzRkQ0WmY5U1ZZZ2xtelBQaWp6SkhoM1pNOXozc1pzcTlxeEIzems5S3hlZVZNYnZrM1ljMGtCa3pJWjRfUUVtaERJXzRqb2hJazk2elRXZ0N3Tl9FZmhTWnFnQk9LdzBUNWFJSWhuMU1teVRXMVZlM0pVV3VPTDM1dXhNdUVaQVUtUjI0eFhfNFhRN3Fpck1JM2tVSmk4T2labHZCV1c?oc=5",
@@ -231,61 +52,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e9ace54fa10a3862": {
-   "title": "Should investors expect Nvidia stock to suffer further? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWElkV3d6S0RVRm1PMDZYRmRzUEs3RE5BMkhzcnBINl9kTEFHb09hdE1JcEQ3V3VYOFYyTXNfd2xQSzI0MXZJM3JTeFcweHFyU0VFRVB6U2RCNTB0dmdGUmhWckdNdkpQUG1jbFRNMkxQRUliUUd0RThqNjZQVjJQZXhqRU1CT3Mtc1d4eWNnSHNtU2lwOFFMVXRWUXZCV3BSRGZR?oc=5",
-   "summary": "Should investors expect Nvidia stock to suffer further? Yahoo Finance",
-   "published": 1796668548,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796669457,
-   "id": "e9ace54fa10a3862",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5fecc8ca6a222d28": {
-   "title": "Trump demands ‘giant’ Fed rate cut days before expected hike, claiming no inflation and ‘dead’ housing market - Florida’s Voice",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXZ6X29IZVBpbGtHUWVBa3FRb09UMTJrZGd2MndNUTNFamh0MUZ4T05Xay1KMmlZdkZIaGhVOGkwSzFwODd3aEV6aE05WTBvYmJZbjBQcGwwLThIS3ZheHBJUHJnVmpDSl9SRWJDNHBxSzJrSWxjeXB3Y2JIb2dDMHpnMlJRWEd2RURtY2tCdjc5aEozMkJzQXdQWFlDRXpydFR3b3lRZ3l5LW1tMFJjU21zdDE5RlI1NVBuTjhKbG92MmZJeU5JMw?oc=5",
-   "summary": "Trump demands ‘giant’ Fed rate cut days before expected hike, claiming no inflation and ‘dead’ housing market Florida’s Voice",
-   "published": 1796668860,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796669457,
-   "id": "5fecc8ca6a222d28",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "d407daaa776a3eb2": {
-   "title": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDODlDcFhNSWItYVYya3JTNmh1MnV5NnRmbm9LOURtM1lYMkRxU0RRNzk3eUVhZkw3QUJGeFBpNFViTTdqQ2ZyWGRlendIeE1vbVNibHdLVDBiWDBVOFNNQTh6ZWprZkwtekxKZHFzYU95VFNQY3c?oc=5",
-   "summary": "Fed Rate Hikes: Bond Market Grows Wary of \"Overshooting\" as AI Rally Stalls and Tightens Financial Conditions BigGo Finance",
-   "published": 1796668500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796669457,
-   "id": "d407daaa776a3eb2",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -422,25 +188,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e713394dddaef621": {
-   "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12Vm56X1NidWxrVVI0dnR6R3pvWDk1Yk90cWV0SEpIMUxLWmJuNnJwQjNxSkhnUnR2THhJQ2k0U2NGUk11QXA5SHhDNkZVeW00RmpfTVVaMlhjQTIyZzBvV0toRUlkbmYxbENGVnZoWlh0dXpYbW45VUVoSlk?oc=5",
-   "summary": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying Bitcoin Magazine",
-   "published": 1796668803,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796670662,
-   "id": "e713394dddaef621",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b1a4fc77fb84822e": {
    "title": "Ethereum Price Forecast: BitMine buys despite quantum computing-driven sell-off - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd0tWdEE4bjlYU0RzSkpDdG9XeHFtRUMtY3BjREpMYTJSUmdmSkx2eVFJUk00VlRtR3ExSllKdmJCYVJwQ1dsY2Q2MUV6dkJNdjZsTUlMNk5mb0JBbUJ6d0F5dHlRWGFHUnBlMFdnTHVVbW43eGt3eTMwZmxIUm4zSW9GcXZQaENQYmxoT0gxWVRubGc1d01vT0xOUGJlRnpkMmRtWFJwa3piQTNHVlNhbk9uMWR6dllORUw2QUk3aHNuQzVMSU1VZTZlTzJtVl9nbGNieUV2UGdvMGFI?oc=5",
@@ -462,25 +209,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "e039d143b8efc481": {
-   "title": "Binance, Coinbase move 383,000 BTC from quantum-exposed addresses in security shift - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcERPV29EQWlTdHkycExTTFdPTFR6SWhNUXUwbmxYdlNVYjhaWGtfVWYycFBvTlMzT0pPUF9XTlk1VXVOcEIybUZETEd1WUYwQ3M0QTZxQjB1cWxZaUl4TmFoQnJxNGRWdGxRS0hvdjdHcXUxaUZVUjhqZ0hLa0V3UFVhQ2ZsZ2JvWjlXV2NkUzBLY1U1WHA4WV9WVk9ROEkyTTB5clJB?oc=5",
-   "summary": "Binance, Coinbase move 383,000 BTC from quantum-exposed addresses in security shift Crypto Briefing",
-   "published": 1796668433,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796670662,
-   "id": "e039d143b8efc481",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fa3b8b51e0ee80ed": {
    "title": "Dogecoin price on Dec 7, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -765,28 +493,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0cb36b90619e726": {
-   "title": "XRP ETFs Alone Post Inflows as Bitcoin and Other Crypto Funds Bleed Billions - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU0daQXhObldhVTU0ZmZfakg3OXdnVENHdVpCeXJSMkdKeDRsMXB0Zlg4OGRPM2pQTGgwNkN5d3VOQUZEd2JCUmhGcDdYWGJIV2JNU1U4aU8wVGR6WVFOSVREbEZvWEQzN0NRSVl2YTZvRlN4WklESm01RjhCRThOa0tYZ2p6SjV1cGxOR2ZpNzNscEVhbGNDNXFHa3lVUDFRaURn?oc=5",
-   "summary": "XRP ETFs Alone Post Inflows as Bitcoin and Other Crypto Funds Bleed Billions Bitcoin News",
-   "published": 1796668504,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796672092,
-   "id": "f0cb36b90619e726",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -27617,7 +27323,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e4076974ce85ea31": {
    "title": "Fed rate decision: what mortgage pros need to watch Wednesday - www.mpamag.com",
@@ -52241,7 +51947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "88dbb69e9ae314fe": {
    "title": "4Stock Price (4Stock/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -57874,7 +57580,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "196b4d9beca7781c": {
    "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
@@ -57972,7 +57678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ddeadcffbaebf9e6": {
    "title": "Fast Payout Casinos – 5 Top Online Slots Sites With Instant Withdrawals - Houston Press",
@@ -58726,7 +58432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "11e08b20cbcd5e6f": {
    "title": "Gold Gains Ahead Of Fed Rate Decision — Strategist Says It’s Making Him ‘A Little Nervous’ - Yahoo Finance",
@@ -58760,6 +58466,269 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14ab24486e271058": {
+   "title": "AWS Adds Checkout to AgentCore Shopping Assistants",
+   "link": "https://thedefiant.io/frontier/ai/aws-adds-checkout-to-agentcore-shopping-assistants",
+   "summary": "Developers can connect Stripe, PayPal and Amazon Pay through one API. At launch, only Stripe supports charging a saved payment method later under a buyer-approved cap.",
+   "published": 1796841652,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "14ab24486e271058",
+   "score": 0.124,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44cff419c2b808d1": {
+   "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+   "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+   "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+   "published": 1796841000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796841662,
+   "id": "44cff419c2b808d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc3830901acd1228": {
+   "title": "'Godfather of Crypto' Michael Terpin Predicted This Bitcoin Crash. Here's Where He Sees BTC Going Next. - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPamxFNWx3UmNqckNxV0RYeUhmNHNfQUFSZi1tbmFNa1ZrV3dORmR4VGFpcVMxWW14b2V3MGg2Yk1iYnlNa2Q3VmxRdF9ObWxMNmlIT3lQdmQ0ZS1LNTBYM2xNZmlWSVRnRUhqRFdyLTFIeDdwa3JFMURvNmtRN0VRd004SjVXSTBJSEdNMk1fUzlTZnB4WkgzWFo2WVF5TnJYdlFIMHRhNzNGLU11YUNtWU9KLWVPWklfVUo2aHkwWTU0S3FWMEwyRF96Y21vU3gtMWYxcDN4c3dGNFRiZWlqUENBZnl2M3BSOFRFZUZ3?oc=5",
+   "summary": "'Godfather of Crypto' Michael Terpin Predicted This Bitcoin Crash. Here's Where He Sees BTC Going Next. 24/7 Wall St.",
+   "published": 1796840520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "cc3830901acd1228",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bc54dbe69bb457b9": {
+   "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX296cWw5ODNmMXlZVVdRWkNpcUtIRWlULVQybDZvLUZXbGFFUmtlemZpYlU5M1ZjZXlZckcxUW9la2ZTRzdUQjdPbzREUDdpZkQ2emRvV2JGckxBSVVsd1Z6NlBRT3BnLWZJZ21PMGotUm1ZVzVydjN3RURzeFJyQlBSLVVSZDM2aDJQcGEwU1NmRTBfVjB1NUFISl91RElMdklFLWxmRGxPLUR0NXNoTFhPaEFLcDFYRWEwd19UWGlrN2s?oc=5",
+   "summary": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect CoinDesk",
+   "published": 1796841333,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "bc54dbe69bb457b9",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e8b7c9a4cd7d1a5": {
+   "title": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRnFSRWI3UEVLdnhMOUl0aVhzZElYelE2cmt3bEhlUklNYzR1U181aTlBZWVKdHRJRG5rOEZldFFSZVRLQjFtNk9ZdlJyVkdBQ2NXQjNXZlJ6Y2ZvdWl3SXVPd2JRdG5IeFBaWG5VYUQwZkpBSFNJNTdNT01WcXJBV1BiMFBYNUxVWTZ1c3kxSFl0STRCWi1KeXBGQnZEUVZhay0tb0EyRGc4aFBhbWtoM3NkMlQ0NGFGa1BORlhtQ25YWDlBVHRVQndpMmU1VTN3T1c3dGlNbWdnRDFocHpCWWRPWFJVSWt5d244MEJrc2s?oc=5",
+   "summary": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! TradingView",
+   "published": 1796836164,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "9e8b7c9a4cd7d1a5",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48e7a425d27df0c5": {
+   "title": "Robinhood Opens 10x Crypto Perpetual Futures to US Traders, With Liquidation 5% From Entry - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbVIzaF9tNGloMm84d2VmZ3FSaGE4RlEzem9NSDJHbUkxUGxXS0ZYeHNrQi1TckhFM2N0c1lrZ0Q4TmQ0blBBTGdnWnVtMHJOdHJXOEwzZUp5Zy04bm1uZTU3eGJtVDFjT2pPMDVKREJLZkluSnc?oc=5",
+   "summary": "Robinhood Opens 10x Crypto Perpetual Futures to US Traders, With Liquidation 5% From Entry BigGo Finance",
+   "published": 1796816100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "48e7a425d27df0c5",
+   "score": -0.716,
+   "words": [
+    "liquidation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ec3bae2f4537aee1": {
+   "title": "$1,000 in the TRUMP Meme Coin at Its Peak Is Worth About $10 Today - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW5KdnFRUDJyWjU1ejRTWUlOY19YMFVtdW8yOG5vLWc2ZTFQVGthT25VWDZzckJJYmtlUnFyQ29kTDQ4bU95aVVIQXQ5U25vMWgtSDU3OFpJTm8tdDZ1OWJ0c2JmQ1ZvVnBDcW1QUFJDdGhZX2NWSWxvRk12ZDRaVjk1d3FDekl4S0E2N1RvLTRwWUU5S18tRC1rdDcxUWxzZ1BXdlota20tRkQ5WjFoZTF6R3pJTHdOdmtoX2kxTQ?oc=5",
+   "summary": "$1,000 in the TRUMP Meme Coin at Its Peak Is Worth About $10 Today 24/7 Wall St.",
+   "published": 1796840340,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "ec3bae2f4537aee1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b0d9096d31b47cc": {
+   "title": "Binance bStocks leads tokenized stock growth with $957.5 million gain, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXc2FWSDF6c29xN2NsNE9BSHpqZk8yeFNOeEh1bkh3MVFKbjczTFE1Mm1tVzdVUGIteGpzcTIxZHl0WVJOenlSZmJ5REpyWEdEYW9STGhpOElRbi1ucW1uQmFQUkFpWXhjWGdtel9iR2xjX1Zwc3pkU3NMREo?oc=5",
+   "summary": "Binance bStocks leads tokenized stock growth with $957.5 million gain, Token Terminal data shows Crypto Briefing",
+   "published": 1796840740,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "0b0d9096d31b47cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "00cb4bef5ff0d93f": {
+   "title": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMDhPalZvdzNQbjF4RGZCOHQzY2szdElMU25fX0IySnVyM3lab00xSnFXS0hjM1k5aVh1WWlwMTMzaFQyeXN3Z1ZXTTNvS3lsQ1FuTnZLQXBVVVlIRnQ1NWdNUm80V3EtYjFHcUwxWTBuQ0ZHcHZ4VzF2UGxtZDBncng4UHpReS1fX2Y2WlRZRW8yUkI3RzItY0poaE9OYWZuMmdGcHMyMXBpbExReDJTejIzSEp6N0ZwM0QySVZKbFZGVUtfRzhWeEJHWDQ?oc=5",
+   "summary": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months 24/7 Wall St.",
+   "published": 1796841420,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "00cb4bef5ff0d93f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd4dd67addbd2646": {
+   "title": "XRP vs. Quant: Who Will Power the Next Generation of US Banking Payments? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUTRfSW4wTENfNUtCQWdUN00wZ2V1aDRVLWd0bUViVkpXeVJGdFVmZFVVbVNVN19LbjhDWWNnTi1uUmpBV0JzbExSVnpzSEhQUjhLMkdWOFhLSFZHQTVRbFl3TjRZc3ZINUFBa3AwQUVhUkhZdVdfaVdlektzbjNRT2p0ak1xeUxLMmJTQ2RDeUlaSUZMLU83c2p0WXhpd1Ixak1nbC1BWXN6QkVv?oc=5",
+   "summary": "XRP vs. Quant: Who Will Power the Next Generation of US Banking Payments? CryptoRank",
+   "published": 1796838644,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "dd4dd67addbd2646",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d75aa13f8072201a": {
+   "title": "Binance Fixes Security Flaw That Exposed Users’ Trades and Positions - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcnBXTGwxOWNvcE9tbFd1eEFoNXV0Y19tNTlVcVhCdVNYaE96NEFCWnY3aGZfMVItOUFVYjMyVzZseVpyQkV4ZUhWY3pKRXcxTnhVdzZWQ2RtNERhU1ZLcW9ld291VEVZM1d4ejBwSkVmR004dFpDUVlyVmFBRTlWU2t5SDlIWDJVNlBMUnBlclExekF5OWFLcU1UUHBsbnVqWHZVbjZkeHljdjZob1E?oc=5",
+   "summary": "Binance Fixes Security Flaw That Exposed Users’ Trades and Positions Coin Edition",
+   "published": 1796840555,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796841662,
+   "id": "d75aa13f8072201a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1aada294f9d40686": {
+   "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUlaSnBqZlN5N2l2bzBVSFN1Zm5kSmFGSDJDUnpZYmFGWEdYV2FiUDlWZWpEZV9USG5SS0hCNmQ4R1JoRWEteElPNXRQMGNFcUF1emh4SF9EZnRWTHZxTTVIdm5RVnFXSUljTTZpRy14V2RoR1pJSkV6LTRMM2paa3lUTnVZb1VtLWtkLXZLSnVHTDJGclp5YjRIaEJuMGlndUQyUXRhZHhQbXoyZE9wTXppR0xMZE9tejZ1cA?oc=5",
+   "summary": "Using Privacy Coins Could Carry a 5 Year Prison Term in France TradingView",
+   "published": 1796840280,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796841662,
+   "id": "1aada294f9d40686",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d16645bc2c60b495": {
+   "title": "Revolut launches leveraged crypto futures on Revolut X for EEA traders - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FeXBnMjlPOXRHSG9wQklRQmpYVlB3aUplSlFFYmR5T083dGYwcnR6Z3VGODIzTUxQWHZEYmRKNTVILXVaNnFaOUE5N3lLZWxySC1GbzNwZmpzZF9ZajMzekl1a0pMUk5oOW5CV2Z4Y0RvQ2lEU2x4b0ZLTVk?oc=5",
+   "summary": "Revolut launches leveraged crypto futures on Revolut X for EEA traders Cryptopolitan",
+   "published": 1796829003,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796841662,
+   "id": "d16645bc2c60b495",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "229084cfa5611afc": {
+   "title": "As Nvidia Leans into AI Agents, Here Is How You Should Play Embattled NVDA Stock - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDVteEE5TGk0YWVNazAyUXMybk1iM2Rkc2JOeFlqMGozWE5DUGxKYVAxdVFSbDNpaXRFZFlHTU9TdlJ6TTZDMzZkaUpES1Y1OWctVjhBWUpzQWgxVEVnS1ZfbVdKdmZ2ZHAxa1Z3aHBGQ1FRY3Zoa0R2VjdrVVZ2ZHdyeGlnUnJ0d21UUExhYk02Ymh3YzdXS1RsN0tBUEJJajkwY00wc0VKd0ZKcDFQN0M0emliWnZLa0ZQdGFrOFM?oc=5",
+   "summary": "As Nvidia Leans into AI Agents, Here Is How You Should Play Embattled NVDA Stock Barchart.com",
+   "published": 1796840670,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796841662,
+   "id": "229084cfa5611afc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
