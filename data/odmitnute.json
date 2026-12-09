@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 145,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.33,
+   "sl": 7.448752375378175,
+   "sl_initial": 7.448752375378175,
+   "tp1": 7.151871436932738,
+   "tp2": 7.092495249243651,
+   "tp": 7.092495249243651,
+   "qty": 74.75551306127959,
+   "qty_open": 74.75551306127959,
+   "risk_usd": 9.65,
+   "notional": 547.96,
+   "entry_ts": 1796848276,
+   "checked": 1796848276,
+   "reason": "„Chainlink falls 16% as liquidation risk builds near $7 - Crypto News“; sentiment LINK −0,25 (5 zpráv za 24 h); trend: cena 7,330 $ pod 50h průměrem 7,334 $; RSI 14: 43",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": "155",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.38,
+   "last_price": 7.33,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink falls 16% as liquidation risk builds near $7 - Crypto News",
+   "fees": 0.273979,
+   "slippage": 0.109592,
+   "funding": 0.0,
+   "funding_ts": 1796848276,
+   "trailing": false,
+   "atr": 0.0791682502521164,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je nad 50h průměrem"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -9924,11 +9983,11 @@
    1993.8
   ]
  ],
- "next_id": 145,
+ "next_id": 146,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796848276,
+  1796848857,
   1993.8
  ]
 }
