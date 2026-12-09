@@ -1,200 +1,5 @@
 {
  "articles": {
-  "f7b2ca8b56b30967": {
-   "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-   "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-   "summary": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.",
-   "published": 1796671983,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796672092,
-   "id": "f7b2ca8b56b30967",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8d2f759798896a10": {
-   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-   "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
-   "published": 1796672023,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796672092,
-   "id": "8d2f759798896a10",
-   "score": -0.91,
-   "words": [
-    "breach",
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3e98afbfe4932e9c": {
-   "title": "Aave V3 Rolls Out Borrowing Speed Limits on Arbitrum",
-   "link": "https://thedefiant.io/news/defi/aave-v3-rolls-out-borrowing-speed-limits-on-arbitrum",
-   "summary": "Six assets now have timed borrowing buffers designed to give Aave’s emergency guardian more time to respond to a sudden liquidity drain.",
-   "published": 1796672010,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796672092,
-   "id": "3e98afbfe4932e9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1a261d75795b0ae4": {
-   "title": "Dogecoin held near $0.05 as Bitcoin rebounded, ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOEtlZXFUTDhQbkVjREZnVTMwOGZ0aWhacjc5RldBVTFMVFZGcGMyX0xzcVE2MTV6TENQME1UZjhsWjB3emlabV9ZT2c3QmthS3kwMlBRRzVRdzZqSHZCaW5yTTFkQ05KYUhSUVJJNk42SXNTeVY4WHlGeXl6akFjdUdfNXplVGVQSGhwWWx6UXhxYWxaT1E5YkE2TVk?oc=5",
-   "summary": "Dogecoin held near $0.05 as Bitcoin rebounded, ... Pluang",
-   "published": 1796672060,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796672092,
-   "id": "1a261d75795b0ae4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fd212825df10812a": {
-   "title": "Aave Launches Gated GHO Stability Module on Avalanche",
-   "link": "https://thedefiant.io/news/defi/aave-launches-gated-gho-stability-module-on-avalanche",
-   "summary": "Approved wallets can swap GHO for Aave V4 deposit receipts without withdrawing USAT. The module launched with a 25 million GHO draw limit.",
-   "published": 1796672307,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796672461,
-   "id": "fd212825df10812a",
-   "score": 0.501,
-   "words": [
-    "approved",
-    "launches"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ba7e381f8cc2d01": {
-   "title": "Bitcoin Treasury Firm Sells 28% of Its BTC to Escape Coinbase Debt",
-   "link": "https://bitcoinist.com/bitcoin-treasury-smarter-web-coinbase-debt/",
-   "summary": "Smarter Web sold 805 BTC to fund full repayment of its Coinbase loan. The decision reverses its recent debt-funded Bitcoin buying strategy and shifts the focus to preferred shares.",
-   "published": 1796671917,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796672461,
-   "id": "5ba7e381f8cc2d01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "905172acefcfddbc": {
-   "title": "Bitcoin’s biggest strength is now its biggest risk - Curzio Research",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkx4ME9pVmNtajlnUUs4MF8yckhkSUh6OTl6SERpdlhiVkZEU1F3OWFQMVVzRzJaV3JlbE5uVldfdDJMdkMwaUhfRkJUTUJxRlJnakNOU2trVG5JdHhEbUJJV01ZRzREVE94NlV3MUFGYWkxUmNsUGlxclRBNUNLdkhHVG1iQTFROGc?oc=5",
-   "summary": "Bitcoin’s biggest strength is now its biggest risk Curzio Research",
-   "published": 1796672094,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796672461,
-   "id": "905172acefcfddbc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6dc42042dab1ce5": {
-   "title": "Bitcoin's latest drawdown provides an opportunity for options traders - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVBXajd3X0xPYXhIS19LZ1NjOTFhWGQ2YW54RXBCQ2owYnI3QkxZTUlhaU92WHRNdDJQLVhiVnUtUVhBa24xaEtOSWl0blFNWkhqdkpYNFozV0s5MXdnc3YyQnBBWDNoS0ZfbXFaX1BYVHdYa2dudC1kQ1ZicERieGVkTkZWYWNwS1BpT2V2UnZNaFhoR3Zva3V2ZDJSQzFfd3FtUmEzcWxPSEN6ZzdzYg?oc=5",
-   "summary": "Bitcoin's latest drawdown provides an opportunity for options traders CNBC",
-   "published": 1796672444,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796673056,
-   "id": "e6dc42042dab1ce5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ad786ef892a21f43": {
-   "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments - The Block",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2FkOHEzdGJNSmpkREkxSDgyQjhSS2t5d1UtdmN3RkF3SzVMRVMyS3lWZ3NQYXVvRmZCR3lEbS03YW14Y2RxakdpTXZwNWZTRWhYaHlrTEVUaWNMYkNVVVZUckZSS29JMHZkWEVQZ25QRWREUk52QklhQXVsb1d5U3p0ZmYtWERDTWhzNGlLUFBzMHVobDFiODVKU0J1NDJrZXZXUWlGN2RGRXBQaDlQa1BR?oc=5",
-   "summary": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments The Block",
-   "published": 1796671980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796673056,
-   "id": "ad786ef892a21f43",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4118adb560760b6e": {
-   "title": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3VNTVE5WHpzSTBNXzhrZ0N3VVBzY3ZhT1lremJldEJOclVwOFh2S0pwMlNVWjI5OWJYSnEyNXM1czhzMDhjWGlSMGdxZWV3WUh0QW81aWhlQnJvR2d6b2tFV3NKVG5MaHNSVW1uTXh5VjhqRUpBM2VjcXZFcnhxUzlzcy1lZnZXRWpvVzlnMjUxdDd3MmhYY0loeE9aRXpzc1VmTVktRHAtMzhnLXFoWHJCZ2tIeVZjeGt4b0lB?oc=5",
-   "summary": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? 24/7 Wall St.",
-   "published": 1796672340,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796673056,
-   "id": "4118adb560760b6e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "638c07a48df8f597": {
    "title": "BlackRock & Coinbase Pledge For Bitcoin’s Post-Quantum Signatures - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzN3Z2VUVEhUNFNNcGRpZzVTUVJjM3h2OUVoNnQ3Q3N1OUVraDNGSXBIWGRXYkktT2JNclQwSEduaEZYdy1NOHZsZTNsREx1RUI0X1k3MHdSemtuTXRJT1VxYm5xMUM2dFhVcGxfb3BYQ0ZzY0g0VGE2dWtZb2VCWXNCb3RtVG4zMDNmUUdB?oc=5",
@@ -330,25 +135,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "4cf5c26c2e5e3123": {
-   "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFprWDFvVWs5Q05pZE1NRVBlaER0dGZNM2VZY05vOVVIeklFcGJXYVVBWGc3QzVVbE42S0FMakQ1MVdUcUdpUUVfMVZyZmlQSy13SW5jZVlLbXVmMFRyTFA3b0tPUHFBNUVvbEZGRXRjOGlJbC1vcVBfNm9Wakk3REtOYnlFRUVOdTltTGhnY29EZ29wc1ptSW41N2FNYnoyRGhaaTJ5bHBsQ2VxNkRSQk5oVTcyMFowWmlyNlFMb0NTRDU1?oc=5",
-   "summary": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking TradingView",
-   "published": 1796672155,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796674260,
-   "id": "4cf5c26c2e5e3123",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "53f966d99e90e3b5": {
    "title": "Dogecoin price on Dec 7, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -844,25 +630,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "cf02764462ebe4ef": {
-   "title": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2N2LVJlRmNHaUUwS1F5UEJ2R0p1YlR5Z0hsbHRiQVQwQzNxNXFXWW1zMkZsME1WSzJTSHRKbk1XbFFZLUdISkp0OVdVRUhJalJ0dmQ2bkJobktRa29yRlNXSjdTaEFZR210cGs3SUdob2FGNTh4Y0hYU2RtMHNmbUlBMmw0UXhjQ3FKQ0lfNnZkWHlNVkpDM25YdEYtdG5OcFVr?oc=5",
-   "summary": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP? Yahoo Finance",
-   "published": 1796672358,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796676650,
-   "id": "cf02764462ebe4ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f23035619de4b6c2": {
    "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act - The Block",
@@ -4015,27 +3782,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "78d83ba890bc598e": {
-   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWlVodWlhemI5eTQ1MmhKaEh1T0JLY3N4Rkg4d1VLU3ZMQl9FeXBLUkxCTmRncURTSnEzSHlGSlJCM3hOdnZLOHIyMmYwVzB4MlZXUlJwNGd6VTVwNDM0d09sa0JvdzNhYWJrYW1ISF9sb1lSX0FVTW01LTU1VS1xSWVKYWliWFVhWDhkdFREekk?oc=5",
-   "summary": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero Decrypt",
-   "published": 1796672023,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796691690,
-   "id": "78d83ba890bc598e",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "334d94a8cbea5197": {
    "title": "Bitcoin to PKR (BTC/PKR) Today | 1 BTC to PKR Live Rate & Calculator - Binance",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tRDkwM2lMeUZneVN6QzU4bk9IX0FnbGdnX29raVZnRXpKSG9VQWVSSDlMdlhsR1IzUTFMNmlJajhyb3pZSEJRS2t5LU9SVWlqcUcwRldoS3hmLUk?oc=5",
@@ -5042,25 +4788,6 @@
    "kind": "krypto",
    "first_seen": 1796698260,
    "id": "b2607db85268938c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "42fa0983d3f706d1": {
-   "title": "Michael Saylor Says Even a Billion Computers Would Need 10 Trillion Years to Crack One Bitcoin Key - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2tFZHk1MjhIeDZlS3FiemkxTzZoQ1MxbmlQVU8zaGpoOHNhdUpObFE4a2tDMDZSNHhCVURKbHBwVWVLSllSeFhhWEFLUkxrYThKMUpQQUNqaVJfV051VDVieThXaXRTOUozTXZJMGxCSW5WckhVS0xfNVdxakU2cXgwRTRZdnJCazFEa2Q4enQ2ZjByR2o1dEhtVVhXQQ?oc=5",
-   "summary": "Michael Saylor Says Even a Billion Computers Would Need 10 Trillion Years to Crack One Bitcoin Key Yahoo Finance",
-   "published": 1796672288,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796698260,
-   "id": "42fa0983d3f706d1",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -37680,7 +37407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -41764,7 +41491,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -42721,7 +42448,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -47287,7 +47014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -50756,7 +50483,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "61ef36339aa2d9d6": {
    "title": "Convert 100 ARS (ARS) to AVAX (Avalanche) - Bybit",
@@ -58210,7 +57937,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58819,7 +58546,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f99c45d029a4b59e": {
    "title": "What Latest Fed Rate Hike Means for Your Mortgage, Credit Cards and Savings - Newsweek",
@@ -58983,7 +58710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fcb9e5e3118c9fcf": {
    "title": "Tether Says USDT Reserve Cushion Is Above $6 Billion",
@@ -59232,7 +58959,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "adaed92961797279": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Oskaloosa Herald",
@@ -59288,6 +59015,397 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "dd342eed403280c5": {
+   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+   "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+   "summary": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
+   "published": 1796844483,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "dd342eed403280c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5c81ceadf6d5f480": {
+   "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+   "link": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
+   "summary": "Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and the bitcoin price fell back under $50,000 minutes after the decision. This post Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 first appeared on Bitcoin Magazine and is writte",
+   "published": 1796844961,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "5c81ceadf6d5f480",
+   "score": 0.149,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40a76f6b307d31e4": {
+   "title": "Donald Trump’s Bitcoin Problem - Mother Jones",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtGSk5tSktlNHcwLVRLSFpUOGI3Qk1iM0VqdmRWVmFIQzNhWlJyRGRqQkM3X1ltRGRYdzluSFkxREc4eXprbVpMNWpLS2FmeFppTkxJbnJtdWhaRFBrMHdKRTNoZmdYems5YzQtcTBqWUYwMDFWajQ1NjM0WHh0ZQ?oc=5",
+   "summary": "Donald Trump’s Bitcoin Problem Mother Jones",
+   "published": 1796844787,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "40a76f6b307d31e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c85436c5a46b71e3": {
+   "title": "Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRmtmdl9Ia055YXgyZFE3LVUwaHVGWXJxUTBhako0Zlp2ZWxiQ0RCblczb183VGg1akd4NlQ3RmRXSzk2ZHJpUXBsVFc1ZW9yQ2xpWDBDd3p0NlExdWE1Y0VyZ3gzMlk5OHRkREhSR0pmTm9qY1RzazlYSUE5dHl1SGFxQzZUam5JWjItRzJZY3ZLdXZiRzU2Q1BwTVA2Rnc?oc=5",
+   "summary": "Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed Bitcoin Foundation",
+   "published": 1796845028,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "c85436c5a46b71e3",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08b8cbd18d6adbf9": {
+   "title": "GameStop dumps all of its Bitcoin at 20% loss as crypto slumps on fears of AI-powered hacks - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV01GNjlURmhhczQxM0E4am8xNjlWTFdjS1F2TDhqTmR5ZU1xcWpoVDc3a01qNWQ1RXNHX0RsYjBSMHJfc2h4Nlo1MFlibGFXNDdmRlNIWlNWdEZwZkhFNGZsLUpLcW42T0poMEplWEdTNTZJRmt6Z3ZBVW9oRkc3RmlicFR6T19SQXN2ZFBfVkdvbkNEY3VqS0JSSEQyQUpZMnpCUE1OcXREYlFFMEhRNkdXS1hGRFoxbHpIbTc4cFE?oc=5",
+   "summary": "GameStop dumps all of its Bitcoin at 20% loss as crypto slumps on fears of AI-powered hacks New York Post",
+   "published": 1796844480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "08b8cbd18d6adbf9",
+   "score": -0.905,
+   "words": [
+    "loss",
+    "slumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cc8dc51a060dd34": {
+   "title": "Outage reports hit Cloudflare as bitcoin fans troll the company - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVpxblFWZDJSUTFNWm1BaHhMYldjOUN3aElIT2FEcDdUMHRuQTg4WWREbXFpdzZEUC1KNms1Y0g5dEhyc0syZlFKbnhieDFkZDVCbUROV1BNZzVoam0wZnlwcmJ4MEJmZkNrTnhJUWMzNjlyNndTVDBTOFlheXhIVVBES0JnWVVsUm9EbQ?oc=5",
+   "summary": "Outage reports hit Cloudflare as bitcoin fans troll the company Yahoo Finance",
+   "published": 1796844600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "6cc8dc51a060dd34",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5cae6c389613c19": {
+   "title": "When Will XRP Ledger Lending Go Live After the Latest Bug Fix? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajVheFU1bEdZX2g1VjhfSmdUb3MwZWJodVg0VkJMRmxxcGN4ejF5bzUxUkFhUHBkZDVRcXk5MHBORFIzT1h4LTFBcVZuYzN4LUp3blNJQjQ0eWVSOWlELUNtOFBkUVBXWldETUl6TGFOMGc0cDRKQll6cUgtUVRFSnZ0WnRjR1dBWWtMTmhJcTEyY2VwV2c3THZyWWFjM0VYX1RMVW53VHcwVzFxNUtoYVVyd3pJU2EwRG5IZQ?oc=5",
+   "summary": "When Will XRP Ledger Lending Go Live After the Latest Bug Fix? 24/7 Wall St.",
+   "published": 1796844660,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "f5cae6c389613c19",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07044b93190feccc": {
+   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSVVyWEVyTGhGWlhQcUI4Q0xoUGd5ZTRacXZfSHU3UURobTA2dmJIMEdyWlFYTzVkUm9OS0oxMmE3Zmh5YmN5R1B2NmhWb09KLUYzYkFJS0QwSlNfeE41NGY5SHZYbG9RZnpCVWttX2dJMmUtYkp6TjRjcHZ5NVRwR1R1b0UwblJRbHByY0FXZ0tWTldkTWY2dnV2YzUwQkZ3T2VDaUQ5Wk1xdmZnMURPRG53VlRSNEFhOEJQZkw4dXpZTmtPVlUyUlJMNA?oc=5",
+   "summary": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter The Block",
+   "published": 1796844420,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "07044b93190feccc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "112d46d28abb3aba": {
+   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjBSZ291eTY4RWR3ODd6ODJtWk00V3VTWjY5MXBOTFN2VTdPR2tzUVNUSzROcjRkLVlfWGFhTWU2c3N2T0xrRjNLR3ZNZ0dqckwyQ2p5SXRqZ1BNcllndUlpYVZpRGxtVjlyTmdxREJqNW9zS3U0NEdnMldIQTZFUFhXMHg2MHhhWTlfbnB6a0hWM3lLMWlyU0twaGZ5R0R2ajdOUjNB?oc=5",
+   "summary": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps Decrypt",
+   "published": 1796844483,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "112d46d28abb3aba",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4d80229d5482c862": {
+   "title": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbXhWbHh2ak5kQ2l4T0lwUmtKSVVyWUk5WHozenlfSG9rdXBMa20wQ05oMmVkdE9xZ0tQSEJyM0wydjU0VTd6TTUwQUozeF9Dc3dF?oc=5",
+   "summary": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796779860,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "4d80229d5482c862",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "565dbccfa72974cd": {
+   "title": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2FvdjRpME9ZYW84cUxNTm9PN1RzaVFBOUpnUnpaZFBlYlhKcW5XNy1oQ1hiRkJVRjJ2X2J0b2FiY2VmUncxUkM5QU9vWmRuZmJpN0t5b2QzQkNRSW16RVRwazU4UGxfWFlBemlraFp0NjVKZEtKUnF5Q1VXaUhNeEJ4SllweFpiVXhQUTRjWF9sQ2pZLVdteUFTUENSYTBtczBoY2dtRk1iVHJ2bWVHNkZiT2JYX3BLWEE?oc=5",
+   "summary": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia Coin Edition",
+   "published": 1796844337,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "565dbccfa72974cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa22e35f27057321": {
+   "title": "Saturn Plans December 9 Launch of STRN Token, Unlocking 15.5% of Supply - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUozUURqWGd6amtjaEJpX3ZyVF83b2lDS2cxTUJWTkMyUGFIelVFMFNZTDRnSjZxSXlQa0hheWpTdmdIcTJHd180alBlVUE0MjE2NXFlVDZZTkhTeTVqejNGNFoyOW1Bb3VnWVRMTlBNR1c5RDVtRWtvYkFWYkZ3T2J2MA?oc=5",
+   "summary": "Saturn Plans December 9 Launch of STRN Token, Unlocking 15.5% of Supply Wisevoter",
+   "published": 1796790360,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "aa22e35f27057321",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48f709eaee413cab": {
+   "title": "Aster Burns 43.9 Million ASTER Tokens Through Stage 6 Buyback Program - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1c4NGs5bkVxWnlTOGxaNC1tSWNaSEd1QUZJUmdqU2tNaTRTMGp3dDJIZEt6ZnAzalJIdXFsOGxPN0prYXYwcXdyNFdhTVFyOU1RMFNGV1dwZWl6Z01VbmNZV1dmMEFqRjE1Q09lMDNhZ0xlcHc1M1NlNElhbG96VQ?oc=5",
+   "summary": "Aster Burns 43.9 Million ASTER Tokens Through Stage 6 Buyback Program Wisevoter",
+   "published": 1796789580,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796845260,
+   "id": "48f709eaee413cab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c78ff3cc639dc5f0": {
+   "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027 - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDB1a05NUzllaTl3SlE4VkVaMnRrc3paSXhjUGd1MHp3NUk3V3RNSjJldGJSOFZ0bGZsdWRhVUt0d29NVFpvc2FTdkt1SXhuZnFKVm8wNzhoMC1BQ0pfOWlrN0szS3Y2aTMtN2h6RHpvaXRWT3IxVk1FVUlhMWM2eDB6OWRubmVFVnN3eUhxTE5nVHdSVnhyX3RFMkVTVWtWZ1IzbXpxTm1QRGc4VzVfekJHb1JkZjlaNmxOdkhUX1Z5MzloMFZoUGE0TQ?oc=5",
+   "summary": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027 TIKR.com",
+   "published": 1796844832,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796845260,
+   "id": "c78ff3cc639dc5f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c1b11c75473436e": {
+   "title": "Fed lifts key interest rate by a quarter point, signals more hikes to come - WJCL",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ycnZqeUlnSmdYaDdqbFdvSS1FUEtNQnNOMXhXTTZITDNRRTIyTmhaMERKS0lyc2NQS3NzUF9FbkozUEVHR0hjREVOSFdyMDZDbGpTeXV0VE1uM1BuS3IzaDNKVDYyNjZTSTV1ZUkxZmtORzdFZ2x6am1odXc?oc=5",
+   "summary": "Fed lifts key interest rate by a quarter point, signals more hikes to come WJCL",
+   "published": 1796843280,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845260,
+   "id": "5c1b11c75473436e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca89810813f42bff": {
+   "title": "VIEW Fed unanimously raises rates by a quarter-point - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+   "summary": "VIEW Fed unanimously raises rates by a quarter-point Reuters",
+   "published": 1796844581,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845260,
+   "id": "ca89810813f42bff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db629fcba49ebef8": {
+   "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - KOAT",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CMkpDazhra3FVb0JlVXVOWV9TTEQyQ0w4TTQ5cFRrVUJMUGc3NWc2aUYwT2NGdmZhd1F3QV9lNjRHUE9DanY0N1RjQTBQZEFTc3lSTlpLLUZBREE1LWxvY2NkSkNmSW1fb1ZtMXZhLUxMUm40a0lz?oc=5",
+   "summary": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill KOAT",
+   "published": 1796843700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845260,
+   "id": "db629fcba49ebef8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4c1e447600002ca5": {
+   "title": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 - Investopedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXBKU1JIeXpzOHk5LVE5bTF3Y2xfR0NXdzgxamNCQVdxM2pPVjhfamgyX1BGTnY2eGVSMEVUQ1dGWFJzM0tYMDBISzFHZEp2bmV3R0FFdlIxTFNTVTJkWGI1RllZM3ZsNklpczdHMnhEUnpwTUIxUXlxUFpxYl84V2JuSWJWaVVHTGUwOEUxQnpqZ25UMzExTWZn?oc=5",
+   "summary": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 Investopedia",
+   "published": 1796843087,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845260,
+   "id": "4c1e447600002ca5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b593d70a56e3dbce": {
+   "title": "Federal Reserve raises key interest rate amid inflation concerns - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5",
+   "summary": "Federal Reserve raises key interest rate amid inflation concerns Fox Business",
+   "published": 1796843340,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845260,
+   "id": "b593d70a56e3dbce",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a29708be25f3df1": {
+   "title": "European markets close higher ahead of Fed rate decision - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ0tqVWE2Y1JEMzlyc2dMWlhPa05nQVJKZExZT2lzS28zRVZlWW11NHcwZnA2ZnhGVnFWeW9lOEJ4VUdhMGhTTW1wZDVHV0h4aVRacUFDVGdGdHYyS2dya1F6VjlhbjNKNWhpWTBBeER5MGdMZHpUT0hVQzNuTHpWYmFMejMzWHhTV3oxV2M2U050YUZfdkRiQ3p4NEhCMlk1bG9fUjNpVHVMOVE?oc=5",
+   "summary": "European markets close higher ahead of Fed rate decision Yahoo Finance",
+   "published": 1796843016,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845260,
+   "id": "9a29708be25f3df1",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb4987e15cdbf883": {
+   "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher. - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTjVReVREWWthZHZUaTlJQnMtMEZFM1VXMXRwSVJza0NZWmJITGxEdDAyWEZDX1l4RXNxTENYeXc0SGFwUEsyeG4tWE96c1h0bjdnVW9iNUNETTg3RHBLS1YwZXJXcnhEOXJsSlZCMm5hN1cxWWh4T0o1SjcwY1hBXzhmOVlTbGtzSW9rNGVTcWtPU0k4ZEpJZ2dOcmhOZnhFS2ZLTXNvazhGenhWM0lPekEzNGFFanpPSVZkeG1B?oc=5",
+   "summary": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher. The New York Times",
+   "published": 1796842619,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796845260,
+   "id": "cb4987e15cdbf883",
+   "score": -0.0,
+   "words": [
+    "higher",
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
