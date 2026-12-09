@@ -1,41 +1,5 @@
 {
  "articles": {
-  "1982258db2fb98ab": {
-   "title": "Two Starknet Teams Register New Code After Rejections",
-   "link": "https://thedefiant.io/news/blockchains/two-starknet-teams-register-new-code-after-rejections",
-   "summary": "Onchain records show that Stork and QubitFun cleared a key step toward deploying on mainnet. It’s still unclear whether other developers need permission to do the same.",
-   "published": 1796636754,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796637061,
-   "id": "1982258db2fb98ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e32451ec8d1bfa4d": {
-   "title": "End of the crypto era? The blow that crushed bitcoin - and boosted cybersecurity stocks - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QS1Z1NFZHVHVCcXZvNWhEWkNNUWVsVFBVd1d5clZNR2g2RG5sZ19TUnJPVnVYN25jVGFvSWRuODhLZVVXdHk1aDFQNVN0TnJjbEhQYWZWQjNKZ0pEX25uQTVTa01pWTE2ZGNYSVY0NjNVUTh6NFk0Yg?oc=5",
-   "summary": "End of the crypto era? The blow that crushed bitcoin - and boosted cybersecurity stocks The Jerusalem Post",
-   "published": 1796636700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796637061,
-   "id": "e32451ec8d1bfa4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6662ff2bfaf6c8b3": {
    "title": "Bitcoin is creating 25 fewer BTC every day but that could change on December 12",
    "link": "https://cryptoslate.com/bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12/",
@@ -288,23 +252,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3d50ba623a39e507": {
-   "title": "CLARITY Act Draft Includes 180-Day Lookback for Ending Token Reporting - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNTd1MnpmLTNCRWNqQWd1RWp6a25yTVYtTkxZeUVCMC0tNXBsNTdoZDN2UmtkeGN5WWJqcmpLZHRQamJVOEJrUE9GRnBwUEF2dnVuQUZIZmNLcW8?oc=5",
-   "summary": "CLARITY Act Draft Includes 180-Day Lookback for Ending Token Reporting www.tokenpost.com",
-   "published": 1796636662,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796638259,
-   "id": "3d50ba623a39e507",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "026b5c31bc22e9b9": {
    "title": "Bebop freezes 99% of stolen crypto, but recovery remains uncertain - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ES2puMUp1UF80X0p2UWNYWHhfeWQzckZUVXMzX0NReDNFUm1kSWdneGVVc3pSUUFrZUxBQUJDYWZEWHR3VndnNUtUdnNVbl90d1ljemZydzctdDgyeHN0RGhHUWp1TVhJSG9GOUJKc3Q1QQ?oc=5",
@@ -394,25 +341,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "23ec4662df90d3de": {
-   "title": "Early Bitcoin miner moves $714M after nearly 17 years and could hold over $1B in BTC - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fYzlxY1otZUVDN1p4S19yOXlkTkNMajhiemREbFdpaE9CM0lBNTRwUjQ1NHpUOHdRMHFjNVVQYWYxWTZiMW5nZ2dHdUFTZy1FNkswOUlQSmhfek9fdUYwS2VZM0ZmNEVIVjhkd25ZaS1MeXFvWks4STNn?oc=5",
-   "summary": "Early Bitcoin miner moves $714M after nearly 17 years and could hold over $1B in BTC Crypto News",
-   "published": 1796636700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796638858,
-   "id": "23ec4662df90d3de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5627,26 +5555,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "36b9a2baac8e07d3": {
-   "title": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWGN0OUxWVmlYLVM0VGNlQlVmMDRTWjdjckYtUll5S2NCZTh4RjhMV2UyOGYtelhaTmJXVzNQeVA1bk4zYUdHSjYwSFN2T3NjY0d4VDZUWjR5WXYzcEYxMGZFOHYwX0hTZEY2b0tBT0M2SXI5NEZ6QWhEdjVQVnlDNi1LUzUzc3JqeEVQcVpiZW1BaDdZWF81aUJrRVJETWlDVHdxRWlRaGpSZE9wUnNJM196R3VEZDVvcVJvTFNPSm4zQ0JUWkhDaUFFZW9xNU5VRUJJUWdOS1MxNGdYX1hHWHVQa0dvSjFsQXFXSTJSVQ?oc=5",
-   "summary": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027. The Globe and Mail",
-   "published": 1796636758,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796647861,
-   "id": "36b9a2baac8e07d3",
-   "score": 0.588,
-   "words": [
-    "reserve",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "91f5dbadb8059923": {
    "title": "Bitcoin looks like it's falling off a cliff but it's had worse drawdowns before - Opening Bell Daily",
@@ -29293,7 +29201,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b9a365ee6dc422b8": {
    "title": "Bitcoin ETFs Pull In $213.88M as Traders Trim Ethereum and XRP Exposure - BigGo Finance",
@@ -40873,7 +40781,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "25e477f201ecc736": {
    "title": "Bitcoin’s Struggles Raise a Key Question for Investors - Bloomberg",
@@ -52381,7 +52289,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ef217d89b77c67d3": {
    "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision - FXStreet",
@@ -53286,7 +53194,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7838abed90d73ebd": {
    "title": "Gold subdued as US Fed rate decision looms - TradingView",
@@ -53303,7 +53211,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1aab9574234b9d3b": {
    "title": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
@@ -58165,7 +58073,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "605fa223540e22cf": {
    "title": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges - CoinDesk",
@@ -61037,6 +60945,171 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "134fc4ed2ee12c1c": {
+   "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+   "summary": "The famed investor says post-quantum fears may not be so great for cybersecurity stocks either.",
+   "published": 1796809380,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796809651,
+   "id": "134fc4ed2ee12c1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a11c61ce64493fa7": {
+   "title": "Bitcoin Slips Below Average Holder Cost Basis for First Time Since 2023 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04bUR0LU9odjhRSm5fSzg2a1h3cWdlX2NheXZhSE1SSGR2X1J4UjE1YzVaTVRkMlRDS05KR0ZJa1g0eWI5X0JWZFhjWUk1eWxvSmVWbXVsMjNGajZlWG53bC1tdVVPZkhaN1dqT0Z5czZmRUxieXc?oc=5",
+   "summary": "Bitcoin Slips Below Average Holder Cost Basis for First Time Since 2023 BigGo Finance",
+   "published": 1796808900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796809651,
+   "id": "a11c61ce64493fa7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8f7a035b4d05dff3": {
+   "title": "Bitmine Ethereum Treasury Nears 5% of ETH Supply as Crash Cuts Billions Off Value - FinanceX Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMF9xcW1MZTFNQXNCWXhHZEhBa0VKRnFjNVNJN3lSZVNqY3BVSEJ4RkUwalBiTnJtejQ5YjRNUmFqVHRrQmp6dms2NEVuVzZFWHhmREFUOVoyWkRCS005WkFzVk9TbTFBU0xiY3NIMjFmYlp6YThlNUx5ZFhrVFgydm5LdXNjUDlHcm84NmpDN1BmSFVldExtcC0yTjhXcjhxVG5MYjljY1RDMlRxTi1oSmlsY1VrQ2xzNFE?oc=5",
+   "summary": "Bitmine Ethereum Treasury Nears 5% of ETH Supply as Crash Cuts Billions Off Value FinanceX Magazine",
+   "published": 1796804372,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796809651,
+   "id": "8f7a035b4d05dff3",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "25d52b6f11a91474": {
+   "title": "Solana price today: is a $50 crash looming as ETF investors rush for the exit? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX2JBcThCVE56V1NsdlVjbGk4UmVIWHVsMlQ3UUo4dTFBMEtPaUREcEYwQTdtd1VPZUVrdHVLYjRXVEE5RnVMU280LTBna2NkY211N0QzOGNDS0plNXhQM2xBZHhBNHpkMmR0anU0SUxwamNBeTQwb0dzVjhQbF9RcmdycHFDUkEzQnZBdjJOdnNjdHlORVJ6TFYzX3VtYWx0Z3MtZzRvM0dzSVpvWF9SY2tpS09iTS14dDZNRQ?oc=5",
+   "summary": "Solana price today: is a $50 crash looming as ETF investors rush for the exit? Invezz",
+   "published": 1796809353,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796809651,
+   "id": "25d52b6f11a91474",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5378ac88c0c5c08a": {
+   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN1lvZWFXWm9xNFdndkxCUlNDZmM3QXdiS2VEcUpnRFZhNUw2VmI4allMQmtEdzRQcHBadFBMUlRiNXhGVXI5SUhTdzV0ajJJNzBuQ1VRYy1CTkVPME1qR0ZDQ1h0SmVuV21yblRqQ0xSSnhXQkpCVzVqbkZKa0Z1Z29MdXBDMm85WWlJWUNBWF9OV1MtcE1TVko1YmwtTG83dWdUTzBEYXhtODFRdmppaW9zczFQU3kxQkxVTFBVa1FTSG1tZy1LYlhWZ1BlOXZoZ0lGR2g2R3BOeU0xdzFFQzUxQ1JtNEdaQ3VVT2UwTjQ5NlRFRzdmcU1lSUdSTHdIZ2c?oc=5",
+   "summary": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) The Globe and Mail",
+   "published": 1796726594,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796809651,
+   "id": "5378ac88c0c5c08a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8473797040334b74": {
+   "title": "How the Fed raising rates might affect the economy - NPR",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDNYVzBoNUNUOURnMDVITElYNjVMRGczRzFlRHdhTjhYWmxtbWRKVnRYLW1ub0UzM1JwZm94TVVtcGhvUlFwMXZpeTdXQ3ljRUpVb0hZUFMzb0k2WUxiYlFVNFVFNUFVYkFwc0V6RkMyWW9BZHJCN2MyUlViOGdtU0JiM2ZscGVKYTVRNVF2aU10a2FtNzMzSW1haw?oc=5",
+   "summary": "How the Fed raising rates might affect the economy NPR",
+   "published": 1796809260,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796809651,
+   "id": "8473797040334b74",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0614c97a72b07616": {
+   "title": "Gold Subdued as US Fed Rate Decision Looms - Fana News -",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeHpabGdmYjhscjYwTGljQkE5WHc2bU9DQ3JKbWtIOF91YnpmTGl6MTVlVmI5UVZhNkJQcG50a2MxUkM2S2xlX0FWY18tQ3E5eXJFQlFodzNnV1BobHplbUcyYUhLYTVlSWpNSUlaV2ZLNDZDUWJCWjFUUXFVbzQ5NUV5X29GR0k?oc=5",
+   "summary": "Gold Subdued as US Fed Rate Decision Looms Fana News -",
+   "published": 1796809009,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796809651,
+   "id": "0614c97a72b07616",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "3bf384e9d51e8365": {
+   "title": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3ludHNtdzVlZmFaY296U05NSzQzNFNOVUJCMHFmMmlveFNRUUdSYjd4LW1MOVNKTHowbVNJalRsV0NtMW9iV1Y4OTlDM1VuTjZwZlFybkpuRWM4M0k4WGxCbDhCdDJwbVE5cG5YZ0JTNTg0QjAyTWp0UzJMekZaNzFqN3pHSFZtZDYtU3g0cjVUdTE4Vjh0bm15VU0wTXM?oc=5",
+   "summary": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street Yahoo Finance",
+   "published": 1796808362,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796809651,
+   "id": "3bf384e9d51e8365",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "931781c053cbaa92": {
+   "title": "Trump Blames The Fed For A “Dead” Housing Market And Demands A “Giant” Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnhwNjB3VTdiUUJ4cVlELUwxN193dExoc01DVEhRdW9SSnQxSG5PUDFSdUptSG5pbzVJcXd2QnpBelgtTFh1YWRkdk9PbEpvdFNJNm9KZXJWRjZtbHpqcndKNjZaS09aVXRHbHFlVTV5WXE5ZDdGdkhzSFYya0hjazFTcDhsVjVZZGV1QzdDbV9QcFNpMDZRSFVB?oc=5",
+   "summary": "Trump Blames The Fed For A “Dead” Housing Market And Demands A “Giant” Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates Yahoo Finance",
+   "published": 1796807199,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796809651,
+   "id": "931781c053cbaa92",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
