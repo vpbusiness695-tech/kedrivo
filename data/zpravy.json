@@ -1,103 +1,5 @@
 {
  "articles": {
-  "69449a0944693b34": {
-   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-   "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-   "published": 1796663855,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796664058,
-   "id": "69449a0944693b34",
-   "score": -0.891,
-   "words": [
-    "collapse",
-    "slides",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "b8ad44c181ae3ee1": {
-   "title": "Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZGlkYTBEMWxrY1ktdGpPLXJIUnFKZ2ZBOEtIWTZHRkpMTi1IdnNiWmd0bVhtVjBobl9PM28wTVVQV2JWQU91bUNpYllsRjgyM0w0UktoeDFHdVU3UDdEaDdydWR5aTJRRm5GVm5EVmFMalFiUllQNHpLV0hlSmtUalUtVUFVN0xwN25tM0pQcWQ?oc=5",
-   "summary": "Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP CCN.com",
-   "published": 1796663665,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796664058,
-   "id": "b8ad44c181ae3ee1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "dbe8631788b73885": {
-   "title": "Nvidia's Stock Drops as 10-Q Delay Raises Fresh Questions for Investors - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdTNBajB3c2tBT1kxeTBRbXo2ak1scGpBaHVxTFVCRGlXTUI1c3VuamNWX2VIelJrdzQ5czdaT0h6V2JvMjBvbDBCUUI1TkJGVEN1eElCSEFBRjlDUTdGVnZCU2lPWXo0U1RELVAwcWRFLWRDYnhrM3VlSkxhUEZPYlZkajZlX0wzR1VPcDJxb2xROFJ6OGc?oc=5",
-   "summary": "Nvidia's Stock Drops as 10-Q Delay Raises Fresh Questions for Investors Moomoo",
-   "published": 1796664024,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796664058,
-   "id": "dbe8631788b73885",
-   "score": -0.782,
-   "words": [
-    "delay",
-    "drops"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "45c70eb335b4341b": {
-   "title": "Fed Expected to Raise Rates Dec. 9: What a Hike Would Mean for Your HELOC and ARM - The Mortgage Reports",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CenBEQUdGeHd0SFB3UE9oQ1dNa0prX0E0WnVLaVF3TDNna0VhQ0NFcHBYT1RqRDZrRUhTdVpoYkNlM2dRSW5SUDI4YVM5TXJ2UEtjSW53QmhxNEdrNDNaMTY5NTRFNEFZUFFOaXBFVV83YWRsMXVpbw?oc=5",
-   "summary": "Fed Expected to Raise Rates Dec. 9: What a Hike Would Mean for Your HELOC and ARM The Mortgage Reports",
-   "published": 1796663968,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796664058,
-   "id": "45c70eb335b4341b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "012684119de34bd0": {
-   "title": "Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure",
-   "link": "https://cryptoslate.com/bitcoin-rebounded-nearly-13-during-nasdaqs-49-hour-weekend-closure/",
-   "summary": "Australia’s Monday-night rate decision gives traders a chance to see how closely BlackRock’s IBIT can track Bitcoin during the new session. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796664045,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796664674,
-   "id": "012684119de34bd0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d4291b33d56c838": {
    "title": "GitHub’s Copilot Fusion Tops Coding-Agent Benchmark",
    "link": "https://thedefiant.io/frontier/ai/github-s-copilot-fusion-tops-coding-agent-benchmark",
@@ -133,45 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "564aada9247b0025": {
-   "title": "Retail traders dumped the most stock since 2017 last month, but piled into 2 tech darlings - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXkwak5qTENTNVFYR3VLSmE2NWlNTGhfZnc5R3JLdUMzZU1KZWVYN2hmTEpBTkI2TTZ0bEhnaHlWT0lnYTktWmtqcUdGczc1QVZBX3NQZG5pQXNraHFTc29UZTZmZnNFWDRJdXlUZFhweWc3ZkpYQmh6RVBEYmlsRU80ak82MlRyZEdJN3dpZ0lZWHBlYWpQUjE0SQ?oc=5",
-   "summary": "Retail traders dumped the most stock since 2017 last month, but piled into 2 tech darlings Business Insider",
-   "published": 1796664060,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796664674,
-   "id": "564aada9247b0025",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1caec6d0e8896aae": {
-   "title": "Bitcoin rebounds 1.87% to $47,298 as 95% Fed rate hike odds trigger cross-asset divergence - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUZFOTVub2x5WDFtY0NkZXhPUTRNN3VoSEFkeEliQXNGMVktcHpSTTQ5VkllZ1VDZGtJRnpJTXJvYVlJM3NyWEtmMnFYZlpESUxaX3RiYmNvaDljRkhRZE41bDFOYzFLNjd4cWxEcnJldTQzMW9hQU55a2YwLXE3QVo1d0QzS2o3MnRZOVFnYmR6SmItRy00UjVJQTk0dlhZSmR4bkNtNmhXczdGYXFidHh1aFpTZ2hhTWRlY2x5S0NrcG1EWnd5a01UbUo3QQ?oc=5",
-   "summary": "Bitcoin rebounds 1.87% to $47,298 as 95% Fed rate hike odds trigger cross-asset divergence FXStreet",
-   "published": 1796663776,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796664674,
-   "id": "1caec6d0e8896aae",
-   "score": -0.422,
-   "words": [
-    "rate hike",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "5469f57e3b01ef89": {
    "title": "CBS Details Nvidia’s Confidential Mellanox Pledge to China",
@@ -249,46 +112,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1aa0153ddceebc60": {
-   "title": "Claude AI Predicts What 2,000 XRP Could Be Worth by 2030 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHBPTEVMTkNFeDZMeGJGZHBfaFRmWHJWQmkzRS05WG9YMGtVa2ZjajZ2czZkX1AybE10c052VUpTQ0lKZHdka0xTaHVCNmlJaUs0VWR3U1ZkbW1NT0E2ekpoT09XbWE0bTlyYVhkamtiT3J6YWtXdmZQTFJjRlBHZHpWUUdaX3hOS1pVWVFFSGhaS0pCUzRWWE1vcDBFT0s2ZzBCSmFFa0tfcm5IckRoR3llSnA?oc=5",
-   "summary": "Claude AI Predicts What 2,000 XRP Could Be Worth by 2030 24/7 Wall St.",
-   "published": 1796663820,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796665257,
-   "id": "1aa0153ddceebc60",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "07ca2ca10e487358": {
-   "title": "Chainlink Reserve: 6.93M LINK vs. token unlocks - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWUXJra2tBSDBsbXZtVGZmN3NvMFloek4ycE12S0lzRGgtMW5jZG1oV1RWWXBHNTJHZDlVOVZVV2xWQldRQlFmV3N4SU9PaFVaN2lCTHJvS1l0d3FMMTZmcW84ZEpMT1lJemNJREJHMDU0X2h6azFR?oc=5",
-   "summary": "Chainlink Reserve: 6.93M LINK vs. token unlocks CryptoTicker.io",
-   "published": 1796663743,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796665257,
-   "id": "07ca2ca10e487358",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ce088669d9790bd2": {
    "title": "Chainlink’s reserve added 452,134 LINK in Novem... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVA3bS04T19EZEJOZjFaLUYxRFNPUWZzTnFXdUtuVFRJb2wtSDhJWjhTN1Y0VFJmSVFrZU13a0gzblVmajA5X1c0V2ZFYWdSU0RmaWFsSnFOV3V6Unp1djJMb3JkVk5adUY4Q3BsY0k1b2FERHJFeUNBWXFXUzZxRGUwVWQ5Qmk2SkhwVGRLWTQtUUVaMzBMN2Zn?oc=5",
@@ -324,23 +147,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3701a3731553ff7": {
-   "title": "Nvidia hires Russell Reynolds to find its first chief compliance officer - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONEctUXZ4QnJEWVNjVUl5ZGo3bVhJZ05EZnNtb2lpb2RiU0xYZVJ3NU9YM2gyZDZ4RzFYVkpEUFZOdU5aaXFvLVluNTRrU1g4NnBpUHFrc3RyaWRuUnZPeEpUYVpGblpKWnd2S3ZBNmlhNTlLNjNqMVZiT1hlXzBPeDFB?oc=5",
-   "summary": "Nvidia hires Russell Reynolds to find its first chief compliance officer Crypto Briefing",
-   "published": 1796663771,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796665257,
-   "id": "b3701a3731553ff7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -551,44 +357,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "694e4c7c31479fc3": {
-   "title": "Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmFhMFNyVUlmNlFFUndqTXhobHFoSVNSa0kyU1ZKNDN2R3ZnLV92R0RMbjcxRkZIVGtFdEZocHYzSlZGNGdVTFdQVzRNWkNTSHMxbFlLeUlwMXVEXzY5VWVud2dhWU56VUNLellfZDdWTS1MRC1BZmFGTXZxQWF2OWN0ZUVONFVFVHU3ZURwQkZtRjRkM0E?oc=5",
-   "summary": "Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP Yahoo Finance",
-   "published": 1796663536,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796666251,
-   "id": "694e4c7c31479fc3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "95ea2ce63160ef04": {
-   "title": "Claude AI Predicts What 2,000 XRP Could Be Worth by 2030 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObjZJRkZLa3kxS3hDMmVsVWdURENYQVJiemd1MFQwWThXdlIybUZTQUROQU1LMGVjWTNkLWc3VjdVbE1Ba0lMa3plWEY4YkdIU2xpNDFodGpabHhDSUM3dkctVW82R0R4VHR3VE1YYnNGOHdUSlJCeFFUVDd0czdCRHpLVlJUYVR2Y0tWVkhleDNFOE0?oc=5",
-   "summary": "Claude AI Predicts What 2,000 XRP Could Be Worth by 2030 Yahoo Finance",
-   "published": 1796663831,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796666251,
-   "id": "95ea2ce63160ef04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7d8f12ac6242534a": {
    "title": "BNB price: Binance publishes December reserve proof - AD HOC NEWS",
@@ -969,23 +737,6 @@
    "kind": "trhy",
    "first_seen": 1796667657,
    "id": "0fe5b272e87f1323",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aac539811533c8b9": {
-   "title": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzdwUmgwa2s3OEdXbVJiZE9wVGFieElsdDVUejhMWGVvamZBQ05KMEt0dlFLWkJyRjJydkpkQ20yV2pxZF9tWmZIelJLRXNlMWVYU0lfR1FqOENxdGpPLTZrOGl5UFBENmdSUzZuRVJLQzd6blBZa2FDZzQtMFZpemlHeS1JTnRnRUg5SEpkN3g1QQ?oc=5",
-   "summary": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock Yahoo Finance",
-   "published": 1796663815,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796667657,
-   "id": "aac539811533c8b9",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -2828,23 +2579,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8b02ddf548689604": {
-   "title": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2FmN2gzMWRMZVIxVkxPdlQzbjZCZndrN2NIU2thZmRDdVdhd25Gb0JzNGxqWTNxRmZrTlBwNVFNWXNtdk10TnhrVGZrdkl5X0xuZk5pLXdRbEVWMloybVZDZTF4aEdWVWYtd1lRQTc5Yl9JWHRUaEQzWG96cXdsWFFwbkVPT19YOFVMVTdqTlRWZGJlYllvOGVn?oc=5",
-   "summary": "Nvidia Just Missed Its 10-Q Deadline. Here's What I'm Doing With the Stock Nasdaq",
-   "published": 1796663760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796673680,
-   "id": "8b02ddf548689604",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7df9a4eb785cc894": {
    "title": "A Delayed 10-Q Filing Is Pushing NVDA Stock to a Death Cross on the Chart. How to Play Nvidia Here - Barchart.com",
@@ -8011,23 +7745,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a60612c3d803457b": {
-   "title": "NYSE Owner ICE to Accept USDC as Futures Collateral - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQlV6SmtmWF9kLUxDbU1WNEZMTDYyN3ZHTXk4MmwySnJaNUlDenFYeXlld1hnbVkyb2J4SHBqdFh6b1RvRDJucFVhYS1YRnB5MGpZWWdvNElJNVI2QVRwcmhPS3lqNGdsd1BIcjNHUVhod0d0WDlNbHo0T19JWlItX3hPX2JDMTBfeTBiTWFmcXJWaTMz?oc=5",
-   "summary": "NYSE Owner ICE to Accept USDC as Futures Collateral Koin Bülteni",
-   "published": 1796664054,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796695862,
-   "id": "a60612c3d803457b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -14093,23 +13810,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "63bbef5058e94b80": {
-   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aM0tSTFRqcVdMZHk0Qmk5M3o0RUVqbFlZYUhBQkRoakhRNVo2SFNHZnB5TTRKUm9tdGlGclBaVGNqblVWSjh4OGlhYkEwUU1RRWtUc0lGWG4?oc=5",
-   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796663520,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796723327,
-   "id": "63bbef5058e94b80",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "f665c18f9951ea39": {
    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
@@ -26381,7 +26081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ae4ea39c097d5c99": {
    "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
@@ -29488,7 +29188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "079885a0777569e0": {
    "title": "Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 - Cryptonews.net",
@@ -48150,7 +47850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b351f06f680e2ec6": {
    "title": "Ethereum flashes first weekly buy signal since June 2025 as ETF outflows persist - PrimeXBT",
@@ -48718,7 +48418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9bcfd408a011bd24": {
    "title": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows - Crypto Briefing",
@@ -48850,7 +48550,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3f54089729ce25ee": {
    "title": "$Bitcoin (BTC.CC)$ - Moomoo",
@@ -50174,7 +49874,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f32325a936c022ac": {
    "title": "Fed rate hikes could crush stocks: Barclays warns inflation fight may get much uglier - Yahoo Finance Singapore",
@@ -51890,7 +51590,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6b42a3360c5f0737": {
    "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call - 1470 & 100.3 WMBD",
@@ -54075,7 +53775,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d5223886fe872ca6": {
    "title": "'Big Short' Michael Burry says bitcoin's price is still 'laughable' after quantum leap downward - Business Insider",
@@ -54845,7 +54545,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e5c1f79bd42df430": {
    "title": "US Fed expected to raise rates despite extraordinary Trump pressure - AFP.com",
@@ -57535,7 +57235,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "296795d446900801": {
    "title": "Ethereum: The post-quantum test holds after 18 hours of operation - Cointribune",
@@ -58318,7 +58018,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2ade6d8394cc1a3d": {
    "title": "MARA Holdings Stock Jumps as Bitcoin, Ethereum Rally - Benzinga",
@@ -58695,6 +58395,400 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "07f5c329da016d75": {
+   "title": "Venice AI Plans to Halve Annual VVV Token Issuance",
+   "link": "https://thedefiant.io/news/tokens/venice-ai-plans-to-halve-annual-vvv-token-issuance",
+   "summary": "The three-step cut will reduce the flow of new tokens available for staking rewards. November’s burns across three main channels fell short of even the planned lower issuance pace.",
+   "published": 1796836727,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "07f5c329da016d75",
+   "score": -0.075,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3a7fd7378ecd2db": {
+   "title": "Ideogram Opens 4.6 Dev Weights With Commercial Limits",
+   "link": "https://thedefiant.io/frontier/ai/ideogram-opens-4-6-dev-weights-with-commercial-limits",
+   "summary": "The 9.3-billion-parameter image editor can run on developers’ own hardware. Its standard license lets eligible small businesses ship paid apps but not sell access to the model itself.",
+   "published": 1796836472,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "c3a7fd7378ecd2db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37acae5292ef59fd": {
+   "title": "GameStop retreats on bitcoin portfolio, video games sales drop - Retail Dive",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR25SeWtDM3hhc1ZJOEQ3NGhaYTZQVTI5MDRrb1JNLTBKT0pLVlV3VER6WW1wbHhQZHQ3QlJCMlI0aEVrenpFX2FoRmVWT2Zxb0hKT0pkeXNVN1E1cWVuMFNaSllGT0tQRU4xanBvWUtfME1UWm1rT2tibHl4d1ZtRFdtTVUtSEhzZkczVGFqR2lDQQ?oc=5",
+   "summary": "GameStop retreats on bitcoin portfolio, video games sales drop Retail Dive",
+   "published": 1796836677,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "37acae5292ef59fd",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "863fa3325fdcfee4": {
+   "title": "Bitcoin Reclaims $50,000 Ahead of Fed Decision - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXFoTl9yQmE2Rmw2amFZaWxUNXhiZUJhYU53cFk0a1FlX1lQR1htMjRkRWE2UW8xcE1OSkhuMnp5T0wzdUJaZDlacU1lYU5DT3FnWVUzeWtPOGtScU1NelFPaDhMMlZINjNXZUg0bkU1SkJpaFhGM3IzSzBpcmg2MVBDWmpic3R5NFRqY1VxckdJWjJIZGtMeEZB?oc=5",
+   "summary": "Bitcoin Reclaims $50,000 Ahead of Fed Decision Yahoo Finance",
+   "published": 1796834100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "863fa3325fdcfee4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee20bb7bf37f0cdf": {
+   "title": "92-year-old burger chain gives away free fries to Bitcoin users - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wTU5rUnpUejQyaV8xWEFueWR3SWNwXzc0b3J6N0FjSzhTVXRvVTBvMHJyS3cwVTBQdGxTM3FjZjJQQnBjanFheXl5OWx4X1oyTFFkN0tqSGRLUENTT3VCZGJwb0x4WmtHWXVYV1paS0xTc1k3dFMzaC1zQmdkSWs?oc=5",
+   "summary": "92-year-old burger chain gives away free fries to Bitcoin users Yahoo Finance Singapore",
+   "published": 1796826600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "ee20bb7bf37f0cdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db95d90bb118e263": {
+   "title": "Ryan Cohen’s Bitcoin Bet Is Over: GameStop Sold Every Coin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQjMzeHJIU3RUamw2S1gwWDZlUU93YUVZVG1zRjVhQnVsRHVpVllreHFKeDJpb1FUM0hkMHlTRTFvclpqbFNFSUpoa0U2WnB2VHZZN2dhS2x2MldIWkZoTHVCdWloY0VnM0RHSEU4RHRRZG13NjllUmlUT2xLN20xbDZTbk54Nmt2WEFfQkpzekQyNVpkRmNz?oc=5",
+   "summary": "Ryan Cohen’s Bitcoin Bet Is Over: GameStop Sold Every Coin Yahoo Finance",
+   "published": 1796834598,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "db95d90bb118e263",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f69c1c78dc456e24": {
+   "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin - The Block",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0FFbWVtRnVNYnNMQVFQWnBHbXA4dGJkX04xbTNUVHpud2hFcmtlRDliRmRlZDE2WWgtYl9yMzJ2WVFCS0FicHRrUS1wSHZIN1MwbmtKZ0FSb2VEaDNUbS1jMFowSTJZZDRCSjJhY1NxWDZ5dzNNVWFseWtKQmw0dUxzZGF2a3VkUklPSXo4bzdwOU9jaW82Y215T0lkejhKSmpDbg?oc=5",
+   "summary": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin The Block",
+   "published": 1796835600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "f69c1c78dc456e24",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7923dbc979bf5b52": {
+   "title": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmltY3ZuLWpSSlRHY1J3czAwcmdramE5R3k3MmtZREpieXRPY0hNT3AyOFFTdGhYLW1EV2I1WHRieXBTT1hmNENGTDNZcks4YUVFd0VxR3h2amxQTVVjWk1JOG81TUN4cjZydDczTHVWWHhyTEI0ZTN5RXdyM0lmdE5HblJBd0J3UzlRWE9NcDJQeWtfR3RWNWFZMGxleWszT19kU29SLUxlZHRNV1NjRmp1TG4?oc=5",
+   "summary": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? FOREX.com",
+   "published": 1796833805,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "7923dbc979bf5b52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3fedccc9fbade25c": {
+   "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRXNRTW9QN1JwdFdWcFR5N1Mzd1dPaG45SVhEb1huZ0s2ZzVYSWZOdEp4ZGIyWHFIOEhyMnBLdF9TXzkwTXhoay1YUHFLekowS0xyYW1OZG1kNUIzVlpZZkhpMWY0WFltM2xOZm80S2Jqb1NDemV2NGdSVk5RLXJXcnZzT1dZVkxkTElXck5YZDV2cG1nSlMxQXdMZTVDajB3TGhMaGtjSnRIRC1sVmMzcnNWLTZla01FQXhwSi03OWpEVWsyRmxCdDU0RzVDZzFvX1BZR2J4eFpVYWJlZGdPaHc0Z0gtSi1CWlFqSFpmQ3Ixc3M2SGRnZ2Y0SnQ1VnR5MjB2SWRvN18?oc=5",
+   "summary": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist Yahoo Finance",
+   "published": 1796835544,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "3fedccc9fbade25c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a1ac1d707cc3ca4": {
+   "title": "A $49.97 Bitcoin ticket miner is a small tech gift for Mitchell shoppers - Mitchell Now",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2xlZFZIbnZrZVd3YldSUW9pVXlMYU5fN2xhNTQwOGZEQWFpcTl3S25oSGwtQ0lVeGZtSkZ1VGRYejNzRDV0bm9oZVhYcUlvZXBEQzFYUlByeF93dFl6N0RGSXVHMjY4TFJzUGdZV0FqTjJPRFp0SzF6NGxMUXZaell0VFY2bEZ1Ny02ZUc5eUNYb0FDN2RWaG90Vm00LThiaWN2TVhjSVNCNi03?oc=5",
+   "summary": "A $49.97 Bitcoin ticket miner is a small tech gift for Mitchell shoppers Mitchell Now",
+   "published": 1796836211,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "6a1ac1d707cc3ca4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "836a9f64fcfc40cb": {
+   "title": "Bitcoin returns to $50,000 as GameStop reveals it sold all its coins - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2tjYjVRdkctRlJwdTlER0NPQS1mWnVzajBTRjN3VGc2dWZNMlNnV1RYTUpRUXI3UUJrM0dlQzBYM0VpSnNJSVo3ZW5LaV9acFRDczdGYmpFU1ItY0JUUXpSc2NoU1MzTWE2UXpsWE1DTjRoQl85YzRvUnpZUlFsQzdoR1V5THMxRXR6eE1sOTZaaHY3YnMyNQ?oc=5",
+   "summary": "Bitcoin returns to $50,000 as GameStop reveals it sold all its coins PrimeXBT",
+   "published": 1796832129,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "836a9f64fcfc40cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0612e35cc913ae0": {
+   "title": "Ethereum could develop its own gas derivatives market as institutional demand grows, ETHGas founder says - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rTVU4ZVVBWVZfLUFzbEdkZFZRZzhPZkVKWUxzZUIwLXZkRzhvc1BCMkFxSzU3X0FiRGRudGpPNy1idXBPamMzbFBpTWtjTWhZLUo5OWxlT2toeEh6ZGdfSzMyU0RUajRiN3RR?oc=5",
+   "summary": "Ethereum could develop its own gas derivatives market as institutional demand grows, ETHGas founder says Crypto Briefing",
+   "published": 1796835862,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "f0612e35cc913ae0",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a042de5128f5a7af": {
+   "title": "Aptos says it processed $8.8 billion in USDT transfers over 30 days - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mUEpIR21ub3RBSjY5MGVCODZieFhKV2daWlJhMUFlUW95TXNDU0I4R0FNdXV5bDl0MXo5a3FTREtjSWs1RWNSZkE4UGRGT0xBMDRRVFpDMTBRcm40bDBQWHZUbWZBb1N0SVFfTVZ4RFV0REs1V3dv?oc=5",
+   "summary": "Aptos says it processed $8.8 billion in USDT transfers over 30 days Crypto Briefing",
+   "published": 1796836717,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "a042de5128f5a7af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ef169eeb57ba5fd": {
+   "title": "GMX Returns 408,541 USDC to Solana Pools After $420K Loss - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bjZMTG54S0p5MjJHOFh6OFYxZ3dMT3NzaUtZTmRHWUtmdjBvVGRPQ3ZpV3VwRk9YM1JxUHlzb3p4Wk9fcXJWTXpqdjZ3dC1XN0ZsNA?oc=5",
+   "summary": "GMX Returns 408,541 USDC to Solana Pools After $420K Loss Cryptonews.net",
+   "published": 1796790480,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "3ef169eeb57ba5fd",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5045fd4861e36efd": {
+   "title": "Arthur Hayes Buys $1.1 Million in Ethena and Hyperliquid Tokens in December - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0TFI0WG0yLUpodGp0d1J1VVRSYV9lWFo3N0tsTG5XUldjeVhId2hkX3U1WXRiTmRVY245YzVtMkRxTlpZWWo0ZzhDTXZBR29wVGpTeWNPLXZ3c0pfUUhNVVBFVXRGNmlLVl9PemxHVGxCTF9FU1VhTmowNEs?oc=5",
+   "summary": "Arthur Hayes Buys $1.1 Million in Ethena and Hyperliquid Tokens in December Wisevoter",
+   "published": 1796787240,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796836862,
+   "id": "5045fd4861e36efd",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e50a96274e419514": {
+   "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HVzRVWkgtYlVrYzFnTzJEa19XQmRKNkJ2UWlSOFRXV2ExdVJaaXRFdklxWXJZZEF3NGpVaHNOajNsMko2ZUNyQmZBWjhUT2l1V2syaE9Oc3A?oc=5",
+   "summary": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides Cryptonews.net",
+   "published": 1796779740,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796836862,
+   "id": "e50a96274e419514",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "819d5c1db8e43fde": {
+   "title": "French crypto regulation could bring 5 years in prison for privacy-coin use - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1la0pXQXh1YTNMX0NwdjFJY0owa1JlUFR4azFjN0dsLXBWTmtEVDVHM2YxWWp4YzRlQ3R2bDN5QjVMRG93Q2FpSzFKZEtmM2hLSHMyaUFHVVZsb1pfY2pacmhYVnJEMDIzXzJPb2xFREg?oc=5",
+   "summary": "French crypto regulation could bring 5 years in prison for privacy-coin use The Cryptonomist",
+   "published": 1796822856,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796836862,
+   "id": "819d5c1db8e43fde",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "684064da5e5d234d": {
+   "title": "US House to consider bill with new China tech curbs amid Nvidia scandal - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3lIbEhiMWdoTk51VDZsMVJ4YXp2TVozeFNMOU9UUmkxMmg3TmdJOWhiRm9GTG1fWENsY2k0TW5LcGV6dGF4VEtPYXpXXzFMYzRvcXYwS1VVaGdraExLWEY1eXRJZ19WY2VhWFR1dHFZaUczaHRxX0RzT3pITXVETHBwUE5ablVfV0gyX0ZoZTMxRldHbmF0R1duVzFUSkE1RHF6TlFVdWJSbFE?oc=5",
+   "summary": "US House to consider bill with new China tech curbs amid Nvidia scandal Euronext Markets: Real-time Stock Market Data | live",
+   "published": 1796832286,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796836862,
+   "id": "684064da5e5d234d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "498aa44f4b7eeda9": {
+   "title": "Jensen Huang Moves $26B in Nvidia Shares to GRATs - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRXNfUUg0emNFdE00NnE0Sng3Zkh3Z2ZIM2lRakJ3d2NLTkI5SU10TEt4RmFFOWw2QzFVZTh4cFRFX0F6YVNUNU1wcFIzLWtla2hnMXhNZDJTLVVFcjF5Wl9kR19KWFBoVDRJTHNFblhYWEs1MWVEdklqcE15N3JUYzRuclk2anZCOVM4amNkNExVZw?oc=5",
+   "summary": "Jensen Huang Moves $26B in Nvidia Shares to GRATs Briefs Finance",
+   "published": 1796835840,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796836862,
+   "id": "498aa44f4b7eeda9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b596708c57167550": {
+   "title": "Stocks diverge, dollar dips before Fed rate call - AFP.com",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16YmZybngwN0FoUVh4eVpjRDdYdldEeVVXMDFXUFUtWGlGY1pZcTVpQWNsbGplVjdJUS15QTBsY2VNN0Q3NUZPMkcxbjJEUVpOSm9RUDNrVTJEMXp5M1dBeHF6dmc3WXBTdmljdW1jMWg?oc=5",
+   "summary": "Stocks diverge, dollar dips before Fed rate call AFP.com",
+   "published": 1796836668,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796836862,
+   "id": "b596708c57167550",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "d3d3dc222a96ae41": {
+   "title": "Fed Could Trigger Gold Price Rally Even If Interest Rates Rise, Analysts Say - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGFWSEFwd3hRdHZtaEFhVjVHQWVnTkkyZnB0U2kyMm5FZHQ4Yk1kenVxai1SVmxOQXlObDJOME5lMHVTYmszeldJZC1mMnJ2LTI5a0dmY0gzRkxhYW5XdnVMcG9JMk9oMkVjRHJvcUpJNXM0Yml1ekE1YWdtTUp0UWlxZEtJTlNBZG0yTUJHN05MaTI4MUNrMTd4SXdIbnJRTnlpOUtDTnN3QQ?oc=5",
+   "summary": "Fed Could Trigger Gold Price Rally Even If Interest Rates Rise, Analysts Say Forbes",
+   "published": 1796830802,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796836862,
+   "id": "d3d3dc222a96ae41",
+   "score": 0.905,
+   "words": [
+    "rally",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
