@@ -1,103 +1,5 @@
 {
  "articles": {
-  "2cee834b427323f1": {
-   "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review",
-   "link": "https://thedefiant.io/frontier/markets/taiwan-stocks-fall-5-early-after-nvidia-discloses-shipment-review",
-   "summary": "TSMC and Foxconn fell more than 4% in early trading. The US export compliance review was one of several matters Nvidia cited in its late-filing notice.",
-   "published": 1796608318,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796608896,
-   "id": "2cee834b427323f1",
-   "score": -0.291,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9cf2d504dd0f18d4": {
-   "title": "Gold falls to near $3,750 as traders reassess Fed rate outlook - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzlWdmZSc1NfT0N0dDcxTnpOSnpyM0Ztb2lHRTQ0TTdPT2lRY0JxR3dEbWVxRERNcktkWk15NjU1LVZidG1lV0VKaHozM1o0U0dVSXVvYWdLdXZ6VHJmM3ZSZktJbVZZNVRJNGduUi1nZ29vU0xENDM4NXBBN0RLYUg1aWZ0Rl9nUElzdjRJdm1JdFJlMUZiWnFUcnBMRUlFZllZLU1SZw?oc=5",
-   "summary": "Gold falls to near $3,750 as traders reassess Fed rate outlook FXStreet",
-   "published": 1796608656,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796608896,
-   "id": "9cf2d504dd0f18d4",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2af383ad38d55fa3": {
-   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption By Reuters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLVRubWM0WnE0R05Na0JSRVhUQm9HQi1WRzA5ekRTZmlnRl9TazFFMXFWekdKaDVQdGxKRDVzU0JnYUY1SkJtMjJiTWxPRk9MYzUzaW4zV0ZzWDNSWWxKSjJiN25tSzJMVXBhLTd1cHdNVHlvNC1vdVZtOVhJNHphbmVjY3ZHRmRMbXEyYXNOSnVaYWliMTRlVXRfS3BGNldPLU91RmVQU2NhbVhHdW5HRE1mMllWb1VuLTFVdVZUZjJIY3BfZktWQzFXVQ?oc=5",
-   "summary": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption By Reuters Investing.com",
-   "published": 1796608424,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796609466,
-   "id": "2af383ad38d55fa3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "035aa80f8ae67ccf": {
-   "title": "Ripple accelerates quantum-safe plans for XRP Ledger - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSml6Vzl3SVFRV2Y4TG1oZ19aRElyUENOdHRwS3NZb2JBa01LNlJTSExVcHZUY0l5MDV6RTdqMDhfaXJBM0tXTDI0dThtaGU1SV9KdlNzSUdSRl9kMlluS1o4MXFrZ1h4bVRIbHZoYjUxeG9QTnY3MTJWQ2ZZdlE4SktXQjhkMDA4Q0E?oc=5",
-   "summary": "Ripple accelerates quantum-safe plans for XRP Ledger grafa.com",
-   "published": 1796608611,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796609466,
-   "id": "035aa80f8ae67ccf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8333014f441d28ed": {
-   "title": "XRPL institutional use expands but XRP price rebound uncertain - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOejZwem90UW5GRTRYdExXcUF6UEZfa0E2RkZ5djZhbWVxM2xJZnA2WmtYQmNVUXkyVmZsT0VlOGFmMi1nbXdRY0poTHBONWJick9FOTJobFE5ZWpfSUZCUFJxaVRnc2ZfdVUybjB5blhxX3F3a2M4SE9veHNnYk9xNEdQZnNSMU4yeXFzWnBRaUNZSW5QUGJOajNkMFppNWZ3VTh2NGNWTTFLWmxk?oc=5",
-   "summary": "XRPL institutional use expands but XRP price rebound uncertain 디지털투데이",
-   "published": 1796608409,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796609466,
-   "id": "8333014f441d28ed",
-   "score": 0.809,
-   "words": [
-    "institutional",
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fb15b2e2ebb238e9": {
    "title": "Dogecoin price on Dec 6, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0RvczQ0Yi1Tc3Y1RWJySVRaY1lBM05ua1dUYmNLYmNIWDZ3UGRJV1RhTG9HdlprcHBOTGlrWmRNRUo2ZExhUWZid0xGTU9ncWlmOXg1ZnZpUDJDenRULWsyeDVpSFhYdi1qTldjeFFnNkVBNVRzTGNkM1F0VHNUWEdwRGRYajV2OEN1UnlyZDNycURkcThEU2I3dnM5Sk9WNmpZWFRUdUYza0ZJNUpPQl9XdUc?oc=5",
@@ -116,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "db7198df2bc4c55e": {
-   "title": "John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining To Do' - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOENOMkp2Rmg0U2ZlOXpMRzVWT0Vjc3V6YWtyZEFVQ1RFU3ktOHNwci05SjZaN05tNEprWUZUTk5pcnpzT196VWQya2RmemJSVnBCNW5rdm4waVpINWJzbFBXdjdvMmpKcVlleFhPVTYwdTBJb01oTjRYdFh0M2t1N0h5YTROdURmUmFUaEN4SlA?oc=5",
-   "summary": "John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining To Do' Benzinga",
-   "published": 1796608840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796609466,
-   "id": "db7198df2bc4c55e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b0256ce226d29b89": {
    "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review - The Defiant",
@@ -193,25 +78,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8eba622f9bacaee5": {
-   "title": "XRP Ledger Completes Two Post-Quantum Key Rotations on Testnet - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xLXdIN1pDaXF3T2Y4Si02REZJTTVXUDM4N2JIYkp3VmNnRE9ET2Z3WnJJeXN2ZHRYQnd3OG5RVFY1ZGc3dkl6eUcyekh0LWlPeTZLN0RhTG9MMG8?oc=5",
-   "summary": "XRP Ledger Completes Two Post-Quantum Key Rotations on Testnet www.tokenpost.com",
-   "published": 1796608320,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796610054,
-   "id": "8eba622f9bacaee5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5dc59d325ba28a7b": {
    "title": "Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards! - Binance",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVHFhMk55UElCMmd2UGZEV0drMF9RcEltNk8zYV9YczJJMUFJY0V1RktjTVBVTXQwam9XU3hHNE9QX1ZVUUFkcG80SHFyN2FXLTR6b29TekU3Vnpid2tFMzhDWTNhOGlTR2tGN1FjZGVTY1Nvank3emp4LWR3eENNMTFLM3FfS3c?oc=5",
@@ -230,23 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3b28dada2b468535": {
-   "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeHFiVmI1aEd0TDNPXzZDTW1MWnBEWTdzN05rZk1QOTloUEpwWEwyWXJ4UDFiV0wySDZVaTl0VUNLeDJqZEFybmowVnZnMFYxUTJ1NDczUS1iSy04cjJFazlRelFWOTUxUWJJeHp6MU5ma2dacTJlaF9wLTdxNjdSRk9NT3NET0ZncXZqdTFaaE85YzF0ekswcFU1OGhUM2lWY1RZazJyU1NxSnhQckR1ejVVUGVKVkFVaW05Z0Q2OGU5UWRhMmhUMkJXTk14UkNXSks5YUF2NEc2QmdCMlFyNjl2MTFaaFp5aWc?oc=5",
-   "summary": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week TradingView",
-   "published": 1796608860,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796610054,
-   "id": "3b28dada2b468535",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8defe2ce995e8a54": {
    "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
@@ -281,25 +130,6 @@
    "words": [
     "jumps"
    ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0899bac8111afe6c": {
-   "title": "Solana Avatars Price: Live AVATARS/USD Rate, Market Cap & AVATARS Price Chart - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OX3VJUzVTWkZTT1o4a1VsTXY5UUJpeHVTV1lIaW4xWjNtSkp1WlhtbkpVcU5sdmlvZWhZR2hTRk1DS0VQM2dWYjhGUnRoU2tVaFh2Q3dEZw?oc=5",
-   "summary": "Solana Avatars Price: Live AVATARS/USD Rate, Market Cap & AVATARS Price Chart CoinCodex",
-   "published": 1796608719,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796610663,
-   "id": "0899bac8111afe6c",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "SOL"
    ],
@@ -3389,25 +3219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "afd868c79f4af26b": {
-   "title": "Ripple accelerates quantum-safe plans for XRP Ledger - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd2pab1FtRmt1em5FdTRjbmlueHRRYmhoM2RfR2hiQ0VNMV9Va0JOeUY2Zy1BbHEzVXY3Z1lTaDRmWV93cUpkai0tckxSRnA2UDk0ZDdlMkYxRGh1ODlHRGU1TWFZRWJVYXNoNnJwaGpVVnRvMFIweFdyckQ4M1d4OWZFUVFwMEZfQjZ2OWln?oc=5",
-   "summary": "Ripple accelerates quantum-safe plans for XRP Ledger grafa.com",
-   "published": 1796608611,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796623853,
-   "id": "afd868c79f4af26b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0fe9468425f91f91": {
    "title": "Cardano price: Intersect details CAP-12 v7 and 2027 review process - AD HOC NEWS",
@@ -15383,23 +15194,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fb811fa179709164": {
-   "title": "EXTOCIUM Price Today | Live XTO Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BdHI5TjVETFdaNnBXdVFWdXJFXzZOQ1JtVTBLQlF1aU9vTlVjSlBlRVFacUZMbHZZanpBTU9ERHpmU2FSczd2eGFXWFZUNkswR3pvZFVCSQ?oc=5",
-   "summary": "EXTOCIUM Price Today | Live XTO Price, Chart & Market Data Binance",
-   "published": 1796608440,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "fb811fa179709164",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "b508bdb8f50e3333": {
    "title": "Binance Coin Falls 3.68% in Four Hours, Trading at $450 - www.tokenpost.com",
@@ -61511,7 +61305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8f0eb899699a0334": {
    "title": "ETH price range on Dec 8, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -61770,7 +61564,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d3549926225f6cc5": {
    "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
@@ -62099,7 +61893,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "ef217d89b77c67d3": {
    "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision - FXStreet",
@@ -62629,7 +62423,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "af440a2439e03b0d": {
    "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - StreetInsider",
@@ -62650,7 +62444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "733031c437f528c3": {
    "title": "Tornado Cash Loses $44M After Ethereum Warning over BN254 Curve - Briefs Finance",
@@ -62753,7 +62547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "becdf567a81d471b": {
    "title": "Ethereum: Mainnet plans add opt-in post-quantum signatures - Q1 2027 - TradingView",
@@ -62809,6 +62603,219 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "34be1ed49f232905": {
+   "title": "Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test",
+   "link": "https://thedefiant.io/frontier/ai/nvidia-s-rubin-delivers-up-to-5x-the-tokens-per-dollar-in-kimi-test",
+   "summary": "SemiAnalysis found the edge narrowed to about 2x at a higher per-user token-rate target. The coding test uses modeled ownership costs for large cloud operators.",
+   "published": 1796781542,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796781690,
+   "id": "34be1ed49f232905",
+   "score": 0.221,
+   "words": [
+    "higher",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17612cb8946a88bb": {
+   "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+   "summary": "Bitcoin steadies above near-3-year low, but worries over AI risks persist Reuters",
+   "published": 1796748350,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796781690,
+   "id": "17612cb8946a88bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "906c0f9c4cd06b0f": {
+   "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5McVZxYnZtN292V2ducWdxbl9sQmEtbUtYaDZsY1dIb3NWNUd1THpGUEtTeGFzaW9PRTVGVktjYU1CLWtIT1Vsc2YwVkJHaXh5dnN1UHFBaXVOYVBHbGoxQlJpeU5pUmE3VVU5MW96M3c?oc=5",
+   "summary": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns BeInCrypto",
+   "published": 1796773902,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796781690,
+   "id": "906c0f9c4cd06b0f",
+   "score": -0.975,
+   "words": [
+    "crash",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "750c49687e6d300b": {
+   "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5",
+   "summary": "Ethereum Foundation targets early 2027 for quantum security upgrade Reuters",
+   "published": 1796780135,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796781690,
+   "id": "750c49687e6d300b",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "93a5662d5f8bf72b": {
+   "title": "ETH Price Forecast: EF declares 'war mode' pending post-quantum AI security for Ethereum - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSmdqYnF1WmhPSHctMHBibWtKWFFrZHF1RllwM3pzMVpBYjdqLVphcng3TkUyS2NuZ1F1VlZGTEw5NjQ5U3JfT2ZsOFEyMkJXYVNWN0YwYlpWS2s1dTQybDJCOWd4TXhzaXhGRGlpQWY2b3JGN2VPN1ZkUktiaXptQnBIdWIyV0tRZFBQd3NKSzVIamhLOXE5WkZqNE85UDlQdDZqZnpybmdlX3psa2hobng3Y0U2eUxaTXEyYzFNbk1idDZkVVlaQVNsbFNGc3dtT2NoYjNPVHA3clBrUGdjeg?oc=5",
+   "summary": "ETH Price Forecast: EF declares 'war mode' pending post-quantum AI security for Ethereum www.tmgm.com",
+   "published": 1796777397,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796781690,
+   "id": "93a5662d5f8bf72b",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2b48ce208ea8a524": {
+   "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - CNA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkxMWWRYN25RU25sSkNkdTM5amViQWRad2dla2t6bmRrald5QUJ3UlhBT0FiSUhiV0tZYzBNWERVVVNlSzM5MF84ekNkQ2lvaGtwb3BVN0N2NmZmY2QyN1pSUURHS0Rmb25sNzhWN2Jtb2pXcllNcGZfanVtcHk5OEVvbUlkcVhYYTg0X3VZWXo4X3NqMnpJakVCMkt0TnFkQTF1ekVZVVdlam9PdGNYZENR?oc=5",
+   "summary": "Ethereum Foundation targets early 2027 for quantum security upgrade CNA",
+   "published": 1796780106,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796781690,
+   "id": "2b48ce208ea8a524",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b439511788515895": {
+   "title": "US Labor Department Finalizes Rule Allowing Bitcoin (BTC) in 401(k) Plans - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUhuZGFMZ2l4bmhhZHprcGxjZGFacG1hc0l1RWRzOVc2Nk96Q1VUM2F5aHEzTkRoM0JrdnlmRk9HV04xSmxSUzJVTENDbWQxNUNWSlpEZFNMMkRKQ2VValBtTkVNbDA5WC1fZ05IUEQtdUJFb1BnMjZLR0JQdjhLajJWOHRLSURaMjFIRHM5RUZPaFBrb2tVWmptY3hiZDdrVmVZU0xFMHFsREJFVmVrYkhpWEZ6aGdQX1MyN0oxdGJPQU9tR0pv?oc=5",
+   "summary": "US Labor Department Finalizes Rule Allowing Bitcoin (BTC) in 401(k) Plans TradingView",
+   "published": 1796767585,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796781690,
+   "id": "b439511788515895",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18c9929b55114d6b": {
+   "title": "A second romantic scandal is blowing up Nvidia’s stock filings - SFGATE",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtQ3NlWHI0c0daMmJLaTZYUDlFUnhjN3IwWEx5TVd6V3plQnBWcWJDMFVvdmFpX3VKdkFrY3o2TXVTd05SeWhxd3VESHp3RDZCSzc1enRneVVZNFI5Si1WQTJaYVJFakRURzhLUFlCSU5VNDQ?oc=5",
+   "summary": "A second romantic scandal is blowing up Nvidia’s stock filings SFGATE",
+   "published": 1796772682,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796781690,
+   "id": "18c9929b55114d6b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ba936ca0cc4bfc5a": {
+   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdmxoSi16X28xVFBSREQzOXpPZzR1MExncFhMQzNSVmlFYlNyd0VQZ2p1NThkYWh2OXZXUkRrT29WclhiS3hVMXduc1dCZWhIQ2ZJNmVQZkVIa1BPTjZILTA5Rk55WlZpaDF0Z2RKSVk2ZGIxQTVoSVNhUVQ0LVgzMkV0LXIxcUowYWkyUG9JVWhtZ1B3bXpnM05kWXdKRzl5eVNjc0p0U0JKZw?oc=5",
+   "summary": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter MarketWatch",
+   "published": 1796768160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796781690,
+   "id": "ba936ca0cc4bfc5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3705e6d6379c90e8": {
+   "title": "Gold subdued as US Fed rate decision looms - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+   "summary": "Gold subdued as US Fed rate decision looms Reuters",
+   "published": 1796780842,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796781690,
+   "id": "3705e6d6379c90e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7838abed90d73ebd": {
+   "title": "Gold subdued as US Fed rate decision looms - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVpaSWROVUFKdVhoQUkyOEZFbi1hSHhIaFd3dmFTZlB2YlpNYWhDc000ME1adExhdm9WbXluRElHajZyU1Z3VHo3YUlPOXNmV2JjTnpLX0pzMUVRd09xZ0dQNXczMlhGOFRaMHJ6a1VsMjZIRHBEWjgxSzBaTENhU2Z1QXV1WGx2WEJnOG9zRTNXSlFvOWtfbFNZNmRjOXdUa1JLMVRhYzRqVGZmb2NVQWhB?oc=5",
+   "summary": "Gold subdued as US Fed rate decision looms TradingView",
+   "published": 1796780700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796781690,
+   "id": "7838abed90d73ebd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
