@@ -1,47 +1,5 @@
 {
  "articles": {
-  "926305d45e00c331": {
-   "title": "Ethereum’s rebound faces $1,488.79 resistance as downtrend holds - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42bmNZQzV2TjNRZXRPUTI0WXo0VElNY05IRFlvZDlNYUpYN1RQYURaZ29uaHA1dTA2NjBhcWRyRktlQXYxTzFCa3l1LVc5RVQ4ZUJxVkVhalJNdw?oc=5",
-   "summary": "Ethereum’s rebound faces $1,488.79 resistance as downtrend holds Cryptonews.net",
-   "published": 1796685222,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796685658,
-   "id": "926305d45e00c331",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20026726ccc747cd": {
-   "title": "Squads launches Altitude framework for quantum-resistant signing on Solana - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDUtTVhmMFpKTndNTnhoSUszUk1mdVhBRDlzM0pGSFRoMFhRN295eGt6ZkhJRDhXQUVfbENaejRnU01xRlBjQ1lWelRkR0JjWFFqWVNfOGpQS2ZfX0g0dm5HSm5zZ2o1MHA4RWJTZW5mZ19qeFdlTl9LUm9NOUJLNTVB?oc=5",
-   "summary": "Squads launches Altitude framework for quantum-resistant signing on Solana Crypto Briefing",
-   "published": 1796685184,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796685658,
-   "id": "20026726ccc747cd",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "437ea31ee53d9442": {
    "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design",
    "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
@@ -83,25 +41,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ab6dfeeb73c2d3f2": {
-   "title": "Kalshi's perps roundup: Tesla, Anthropic, Micron fall - Kalshi News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94dGlTSGstMnVjSDJCYm1ia1U4cWFhZzNOMXVWV0ttNWkxZzdkRkhadmRnTGtZQkdPT0tiX1VpOE11WWNFcEZvNzAzNG9kUzdXNVlrV2JKXy1wbGIwa3ZzLWJEWXE1dWQtdXdSNmRGTmEzMi1HLXc?oc=5",
-   "summary": "Kalshi's perps roundup: Tesla, Anthropic, Micron fall Kalshi News",
-   "published": 1796685588,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796686275,
-   "id": "ab6dfeeb73c2d3f2",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c785bd201e240532": {
    "title": "U.S. Senate confirms new SEC, CFTC commissioners, including one Democrat each - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWV3eDJwSUR4V3l1LWVLaUNMOHZfb0ZQN2JLVi1GblBWaVAzamttNnJaT2RZYjZjbV9EYWJ1TVYwMHR3dF9UenVyaERCRS13VnBqcDRmZVV6dnd1ejRGZzhlU2x0YzBpQmZhUC1VZTFQeks5ejBCVk1rSThmeURRT0pkMWZ5ZG1hcG13OEM4eDJqRGZpQWpyc0dTSWFzQzNJcG5ZczhSRWdzX2ZkWGxRTzhpbmpKbE5G?oc=5",
@@ -118,23 +57,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0093b20844ccb620": {
-   "title": "Gold retreats below $3,800 as traders await Fed rate decision - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3owRVNkZXJZTjZkMFF1R25qd0l4aHc5Y0Q5UFNSZWJuM0RsNTlNUzZKQUNLUnFBTWxWcnZxVHNZcG1aVXlzRjZOQUxVUGZVSF9PLVRlVXRRZXZnM3ZmVGxjaXFRVDhPcV8yQV81UVN3VVVwSWJ6TDFNQnhLVUJMbTJVM2RXdjlaSHFyelRMX1lmMG1vVG9FdTdEeFlhME9nbDY4OGpR?oc=5",
-   "summary": "Gold retreats below $3,800 as traders await Fed rate decision FXStreet",
-   "published": 1796685575,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796686275,
-   "id": "0093b20844ccb620",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "3622009327951fe3": {
    "title": "US Senate Confirms 4 New SEC, CFTC Commissioners, Opening Deeper Digital-Asset Regulatory Debate - bloomingbit",
@@ -590,26 +512,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "276e87bdbb43ed98": {
-   "title": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NQnRpNmp4eFhCN01nb0N4c2ZKRWpOZ3RPQUhlNjZiTGpadFZGLVZRMW5pTnNWQURvWDRYVkdHNUNoZ0FfR0o5QXZrYzlQWmRwdjE1T0ZaV1NmQXc?oc=5",
-   "summary": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says Cryptonews.net",
-   "published": 1796685321,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796690472,
-   "id": "276e87bdbb43ed98",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "154af75ef1b4af74": {
    "title": "Chainlink’s Post-Quantum Security: Keeping DeFi Safe in the Age of AI and Quantum Threats - Chainlink",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zYWlXNklKT2FKLS16b0RGNUVqT0xhMGc2ekt4dXdJa3ZaM0I0NUQwbUYzVVBOODMyY3ZMY0NpOW5veVVXMUN2T2RGeDI3UG41RTlYOTJ2T2o?oc=5",
@@ -760,23 +662,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "de89e1e1a366ae91": {
-   "title": "December 15th for Midnight - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kTFFjSlEwemNwNEI3X1NaMFd3Q3JPWmdzRk9rX2xucVN3dHlfNUFqX2dIUzBWNHpJODRj?oc=5",
-   "summary": "December 15th for Midnight Howl.Link",
-   "published": 1796685239,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796691690,
-   "id": "de89e1e1a366ae91",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a921b1c88edac6bd": {
    "title": "Ava Labs Executive Says Fees Are Too Narrow a Measure of Avalanche Value - Cryptonews.net",
@@ -14571,23 +14456,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f54d0a38c7f30ccb": {
-   "title": "Joint Trades Comment on SEC’s Crypto Asset Custody Rules - Bank Policy Institute",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xT1ZOb0xTRXZSLXVxVjhJNDd1UVUwbFNJNXVtcGw2QmRyQWFLRVRQWVllQjBsc3BGNlZCdkZma3FYMkk3V3NqM1VsYWRNbG9ocUVrMi1wYjRobUJSNzd4OEQzZEtQclFCc05XWGZjMlpuX0d6R0RwUTlvTWI?oc=5",
-   "summary": "Joint Trades Comment on SEC’s Crypto Asset Custody Rules Bank Policy Institute",
-   "published": 1796685180,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796740863,
-   "id": "f54d0a38c7f30ccb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "374d178f1c6a9f2a": {
    "title": "AI Encryption Regulation: Microsoft's Call for Safety Laws - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tZnpKVzNjeU1HU0ZDWFRhbjhnbURPUVY2SFhicVo5aW9CMXhZcjFXTlQtdWRGSGNOQTMxbko0Y1NLM1JUeWw2MGVfN3ljY1RVZHMtXzFNWEJvbnp3dnQ4eFFTa1BiUi16M0pfV05GNTM?oc=5",
@@ -23056,23 +22924,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b2a1e56dcd31ce17": {
-   "title": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WMzNCR2lGMTdVOXNCNzRQYlM5Y2xZZjRfc0FNSnQza1ZMLURDcjdIdkJvMXp6UF9BS25WMkh3X29YSFhXRWdkcnJweUd4Ymw5ZkQxMVV3V284NUNJMTNrLWlfSkQ5MmJEQTVoUDNRakx1Slk4UlJTcHBjbFp1WjA?oc=5",
-   "summary": "South Korea Bull 3X ETF Tokenized bStocks Price (KORUB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796685240,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796760086,
-   "id": "b2a1e56dcd31ce17",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "a2b3256dcd99a679": {
    "title": "What to know before buying Dogecoin in 2026 - Dataconomy",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGIxOTBtdmpad2Y5d0YxWDhKOWlKZ0VPWkFUblRGUTlHR0FRWXpLVkhHS3JTV1VXdk9wTUlheTdxaDBPLTRxT3JJSFpXNkVSa2tBdlREV1lhWFNxQTNPek83M1FXU1d4LTNQbzNXZDg1b3lrTHVRVUkwdllTMm83Z3EtX1M?oc=5",
@@ -28694,7 +28545,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7aac0281285a2808": {
    "title": "MASSIVE: Ethereum launched a new quantum-resistant testnet today, which is now successfully finalizing blocks with over 65,000 validators. Crypto is winning against the quantum FUD! 🚀 - Moomoo",
@@ -29199,7 +29050,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "00fe6e4bf2cfeb41": {
    "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. - Nasdaq",
@@ -31194,7 +31045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0ca8c250182749d9": {
    "title": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019 - CryptoRank",
@@ -56065,7 +55916,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c290e89947ac3056": {
    "title": "Fed Raises Rates Despite Trump's Demands, Sending Bitcoin and Gold Lower - Yahoo Finance",
@@ -60853,7 +60704,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f3665b3a6ffe4091": {
    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt - CNBC",
@@ -61602,6 +61453,119 @@
    "score": 0.221,
    "words": [
     "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "649c1e8f379ee132": {
+   "title": "Broadridge pilots stock tokenization for employee shareholders",
+   "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+   "published": 1796857825,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796858466,
+   "id": "649c1e8f379ee132",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b1871755ec5a34c": {
+   "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2FELUpOcFhmdnJCNnZQRG5fQjlhYm5qLWMzZ3BCNjBpMXg4aTZBUGZSbzJMbUlSUUtzbVN4RzR5dzVqWU84STVobG8tVWU4THVJaFhMVmQ0MGFMeldFNk5yLWwyb0hVMnBJSHZSWGlXdlN1YlFVeVdSTjU3ZDk3VzU0amNVNTdiNTJCTWdrOUlKRWxSelE?oc=5",
+   "summary": "Bitcoin Slips Below $50,000 After Fed Raises Rates by a Quarter Point Yahoo Finance",
+   "published": 1796855220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796858466,
+   "id": "7b1871755ec5a34c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7e8a3bde57ac0970": {
+   "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaTY1MHExQS04clNHUVdHUG8xSFRGR0VQY3RzQlZSQ2IzaGREVWxJV29fYk5QeTdQNWJPbVdUOXdpV2lUT0hyb2RBUUdLSndNMGpvTkJwSUxDYVV6YlBTZm56ZkF5emswRGhTOGZza3hiT2o4T1FJbllqYTlUY3RBUnBLV2ZKVVJON25yYzR5WkZ6SFlpeHd0Nml1T1RubFdSOUkxZnhYczFxalRBalcyZVNrdzJfRy1sbW95ei1ZNHctSU1IaThheS03Q1ltQXFEdUNJNEJybFY2M0h2NnJpbmpldDRtWkVJcDRUaVBKMXFOM1FnelBPNUl0SGVUM3dPY19yRkxpZVZsWEY5VHJUN24zNDA1UQ?oc=5",
+   "summary": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost The Motley Fool",
+   "published": 1796855586,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796858466,
+   "id": "7e8a3bde57ac0970",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0f1dddce914a399": {
+   "title": "Why Bitcoin Is Gaining Again - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jdTRFZ0FYQVJfTnQ3eVhFMUpQU2FtSHVPZ2RsQ0dVSTJXeXRKeFVVRFBVRjNBX3ZicGlzUU5IUG5tUTBHZktfbmRsUjdORnlFQlhSaElOaVpNRVE3QVFHTnFJeHVCNWlkSVJKenh5V0NvMmtrZVlIaVZjUQ?oc=5",
+   "summary": "Why Bitcoin Is Gaining Again The Motley Fool",
+   "published": 1796857682,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796858466,
+   "id": "b0f1dddce914a399",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4537046c721e5f8f": {
+   "title": "Fed Meeting Live Updates: Officials Raise Interest Rates - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFloUVRoc1RaMWxLQnJWQmQ2RXRLWWV2MHpkMDFUMGlSS19KaEV1dDdHd2tMb0ZGeU1TMWR4enZPcnd3cHp2R2tSYUl6U1k3NHNwYTI2RC1oUm9OZkpjdE52OElhY3NVUWRoYjA5S2paejdJLW5iM2ZhZE5EUFpPbHVtZ2NJVGFq?oc=5",
+   "summary": "Fed Meeting Live Updates: Officials Raise Interest Rates The New York Times",
+   "published": 1796854928,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796858466,
+   "id": "4537046c721e5f8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2a408b34dd4b0ae1": {
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+   "published": 1796857152,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796858466,
+   "id": "2a408b34dd4b0ae1",
+   "score": 0.075,
+   "words": [
+    "lower",
+    "reserve"
    ],
    "coins": [],
    "macro": true,
