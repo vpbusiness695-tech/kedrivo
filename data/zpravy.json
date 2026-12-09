@@ -1,138 +1,5 @@
 {
  "articles": {
-  "00aeb885c9d9552d": {
-   "title": "UK Plans Stablecoin Settlement in Securities Sandbox",
-   "link": "https://thedefiant.io/converge/regulation/uk-plans-stablecoin-settlement-in-securities-sandbox",
-   "summary": "The Treasury plans to give firms until 2032 to test and scale tokenized securities and is targeting the first quarter of 2027 for its digital gilt pilot.",
-   "published": 1796649110,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "00aeb885c9d9552d",
-   "score": 0.38,
-   "words": [
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d29372c7ba7f3ba8": {
-   "title": "Strategy Sells Common Stock to Fund $293M STRC Buyback",
-   "link": "https://thedefiant.io/news/cefi/strategy-sells-common-stock-to-fund-293m-strc-buyback",
-   "summary": "The company also used proceeds from the share sales to buy 500 bitcoin, lifting its holdings to 853,000 BTC.",
-   "published": 1796649091,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "d29372c7ba7f3ba8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b24668056470e7e9": {
-   "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
-   "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-   "summary": "The drug, which is called retatrutide, could produce $15 billion in sales in five years, according to one analyst.",
-   "published": 1796649180,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796649654,
-   "id": "b24668056470e7e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e320dd3a0074e6a": {
-   "title": "Bitcoin Rebounds to $47,000 After Weekend Rout: Is the Bottom in? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWVQZmlGX0ZELWVoUVFGWm9WUDFtb2tZNHFTcXRfbXVqV3FlVmlTTDgtMFZ0Z0YxcjJDZURZSzE5QWdYWTNBNTJrVUNFZG85QVU2T3ZiTzBXOHBKVDMzaUV0WmFGdGFfWTlRRXZxTjFLTF9uNGljdWJ1MzlRVDVGMjZFRGhabEc4V2YxcDVINkRKYWNETnBxNGticDNPQ3FtVlA2XzNEMkpZZGZ0ZkFaZnl1NkpTLTdOeWNnbnFvaVg?oc=5",
-   "summary": "Bitcoin Rebounds to $47,000 After Weekend Rout: Is the Bottom in? Benzinga",
-   "published": 1796649307,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "0e320dd3a0074e6a",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "56a79197f69e4ce1": {
-   "title": "Mike McGlone Warns Bitcoin Could Test $28,000 as Stock Market Risks Mount - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ILU90YzlIMWtQVDJhT2pRWDR3N2Y2dHhxQVdFMS10RUw0cW1KQXp6d0t2U1JScEJncUo3MVlVQl82U1VvTlNKbVowOE4zVnRKTUt5QU8tdC1LMnd3VG1hV2MtYTM1eTJIMFRzaldnTUc4dkstUmVpSHFHdDU?oc=5",
-   "summary": "Mike McGlone Warns Bitcoin Could Test $28,000 as Stock Market Risks Mount CCN.com",
-   "published": 1796649584,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796649654,
-   "id": "56a79197f69e4ce1",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "89a624a85023aee2": {
-   "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD \"Such a Buy Here\" - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUZDYnFnMGg3dmtERXlXb2o2NUFiOU9yVVRRWXYxSDNuTGIzbDVrc1Y1V01Hbkt4X1I0aDk5NW5ZQWEtdWhMZk1YTDVaMTc2d1dWSlNpNDNZaW5CZDNWcnJxSFd2eFZRdGpHempDWkxERWZoTm50Nk02UUtucVg0OU13ZGRlX3oxMENaSkFZeVJJNXhFcHVuVVRzZmlBWkpxeEZCNElwcEVtQ2s?oc=5",
-   "summary": "Jim Cramer Says Sell Nvidia Stock and Calls AMD \"Such a Buy Here\" 24/7 Wall St.",
-   "published": 1796649180,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796649654,
-   "id": "89a624a85023aee2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb22e5619de9b438": {
-   "title": "US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRmZZYlhES0lqd0FXUE53bnZFMm14QjB5d2dZVEc4MnRQeFJUeHVOdXdwdlQxN1c5Z1M0QkdCWmtyelUzdjBVMGE3U3dLQzJKUXZneXBTYWo0SFNLckFMNXRmTjdlbnJfdXpoRnRLVTFJem15MHJ2NDZUQW1GMHI2N3N6Y0h4dEhhT3F0OXJDZ1FvLU5sUkRSNlRrZ0s0SjhfZXlFc0MtNWVRUjhKYXpEOE5BdWZLZV9wbFNkNzNNOEdLV0dicVBld2tUMUIwTEtwMF9sd013MXhRZw?oc=5",
-   "summary": "US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week marketscreener.com",
-   "published": 1796649225,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796649654,
-   "id": "cb22e5619de9b438",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "db4ae9c069c93144": {
    "title": "Bitcoin rebounds 19% from its weekend low, then slips back below $48,000",
    "link": "https://cryptoslate.com/bitcoin-rebounds-19-from-its-weekend-low-then-slips-back-below-48000/",
@@ -170,27 +37,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "04add60a6bca4979": {
-   "title": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming? - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3gzeHNIbFZGbDE4MUJFejdHUExfNVJCcHhVb2R0WmxIWlJCWWZHclhGQUw2TlJxU3dZa0tJZF9XaS1WWjVlemt1Tkxld1pPZ0k5VF94ZFpBVWVSc3NkUjVUNmdwWE9Lck9sTFZCczM4WTROTkFtOHAwTXotUzNaOGxsWlVOQkVVejFCRUJhUVhLNHBhalVORER1MG9NX1dQ?oc=5",
-   "summary": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming? CryptoPotato",
-   "published": 1796649540,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796650277,
-   "id": "04add60a6bca4979",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "3eb1abd8c51fc23f": {
    "title": "XRP ETF Inflows Hit $2.8M as Bitcoin Funds Lose $1.8B - Bitcoin Foundation",
@@ -357,25 +203,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "18a04716c095b5f3": {
-   "title": "The United Kingdom Launches a Crypto Offensive on Tokenization - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjZzelF4d1I2UzhZZUpOem1ReUpBVmJMdkF4ai12N2RKeEQwTGYteWZ1UENhakVxby01ZUtWZV8zcXhtLTFEazlIQjdSMGg1NUhubGZDR1VTY1VpQWJHLUtkUk5sZEJncGR3NlRELU1qdS0za2hUVVlRZWRHampSTXI4SnZxejNCbkl1Mm05SGtabGtSOE90bkhB?oc=5",
-   "summary": "The United Kingdom Launches a Crypto Offensive on Tokenization Cointribune",
-   "published": 1796649172,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796650858,
-   "id": "18a04716c095b5f3",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "de9b60139f2fde07": {
    "title": "Lloyds Joins FCA Crypto Register as It Launches Private Wallet - Altcoin Buzz",
@@ -2258,23 +2085,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "d4de19bfc0a55ef0": {
-   "title": "*PROOF* Cryptos Ahead Of The Banking System!! Anthropic's New Statement! Trump Interest Rates! FCA?? - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aMlR6Mnlma2JKdWVfWEwwWnhYX0VsU1d6NHpvcHFOOTVJaHV4QVpwcXFYYU5XUE1kWWtF?oc=5",
-   "summary": "*PROOF* Cryptos Ahead Of The Banking System!! Anthropic's New Statement! Trump Interest Rates! FCA?? Howl.Link",
-   "published": 1796649310,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796655696,
-   "id": "d4de19bfc0a55ef0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "b60b85a73b90614c": {
@@ -4269,27 +4079,6 @@
    "id": "1f3a3b324e9a9a05",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cdcf1f8cf8b610a2": {
-   "title": "Binance's Richard Teng dismissed quantum fears as bitcoin bounced - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3QnpRVVZFUEY4MzVUdjdERnBpemQzb0dsWmhCdWo1ejZiZHNQdFo1REdJQndJREVYX0poSi1jSDNHaVF5YUpWRGFlOXBTdld2QWNjTkxUZVB2eTFHSVFpcW0zanJFb1BESm9IMDM3TTk?oc=5",
-   "summary": "Binance's Richard Teng dismissed quantum fears as bitcoin bounced Quartz",
-   "published": 1796649522,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796660466,
-   "id": "cdcf1f8cf8b610a2",
-   "score": 0.782,
-   "words": [
-    "dismissed"
-   ],
    "coins": [
     "BTC"
    ],
@@ -14598,27 +14387,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "defc086be3c68839": {
-   "title": "Strategy Buys 500 More Bitcoin in a Downturn: Most Stock Sale Proceeds Didn’t Go to BTC - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2VJRkhzMmlhMWFidjR2cVJEQkxEdEQ4MlhxTGcxYmk2OFh2QmU0LTJTc1JncDR1eFZkR2RpR0hmckh6Um9pMTdMRjc2eGlhUmJJcHVmNlAyMXR2WGVYVzZIbk0xejJFaWRMRjlFUnRTTXRBU0FsRE1jSGMzZWxtY0NsX3g2djhPNWEzb005TTVJam5saFpSLXBubFpwTTFLLTYwSVNKbmdCZDVadlpWbnp0TVpXVXA4VGRJZmR1elpTUQ?oc=5",
-   "summary": "Strategy Buys 500 More Bitcoin in a Downturn: Most Stock Sale Proceeds Didn’t Go to BTC Koin Bülteni",
-   "published": 1796649332,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796694650,
-   "id": "defc086be3c68839",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "be704660e7ec22b3": {
    "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekwzZGgzNEJSQkZNS21CNkdiZG5hS1BXWHVuWG1UWUIwWlgxeXpzdUVrb2dFTXVYTEZWRkhLaUszTlV4eUQtQjRYV0hHN1V5a1BXbnVIX2Nub2pJRTFiTC02NG00aGY1eXNLQ1ZUMVM3WGxTbk1FaFFaTXhac0kxYTc2Q1lFejEtV1BrSVNpM0JMNUcxaVNoVGQtekdHdw?oc=5",
@@ -14799,27 +14567,6 @@
    "id": "e31fed0cdb8f8243",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c18f31fe19cdc8ec": {
-   "title": "Tornado Cash after the BN254 warning: is your Ethereum at risk? - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaUU9iVXp2TVZkQm50Um5zMi1kYld5UnFFbTVvVTFtOUx3dTAwaUROXzZxbldLdTZ1WHdYM1FDSzRVZFBNNnFGaWNFem1WRDVjeWxMMnozTEZDbzd0aVFtc0I1clFtZWZub2p4OGN0dHpIbXRqM1lYWQ?oc=5",
-   "summary": "Tornado Cash after the BN254 warning: is your Ethereum at risk? CryptoTicker.io",
-   "published": 1796649475,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796695862,
-   "id": "c18f31fe19cdc8ec",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
    "coins": [
     "ETH"
    ],
@@ -56587,7 +56334,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9e187da1308d6020": {
    "title": "Megaport confirms five Latitude.sh servers breached, crypto wallets drained - Cryptopolitan",
@@ -56646,7 +56393,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "91ec3ea1bfd71435": {
    "title": "1 XRP to NOAF - Ripple to NOAF Live Exchange Rate - Bleap",
@@ -56665,7 +56412,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "135fe863fde695e0": {
    "title": "Ripple’s 126.8 million XRP contribution was rec... - Pluang",
@@ -58518,6 +58265,118 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "5ad3525b51051a13": {
+   "title": "US gasoline is down 69 cents in five weeks. What could that mean for Bitcoin?",
+   "link": "https://cryptoslate.com/us-gasoline-is-down-69-cents-in-five-weeks-what-could-that-mean-for-bitcoin/",
+   "summary": "The EIA cut its 2027 gasoline forecast to $3.52 a gallon, while the two-year Treasury yield rose from Dec. 7 to Dec. 8. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796821800,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796822462,
+   "id": "5ad3525b51051a13",
+   "score": -0.149,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebfacf2235b1e422": {
+   "title": "The Full Landscape of Solana's Trading Ecosystem: From Meme Coins to Tokenized Stocks, What Projects and Opportunities… - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQU9mYnRfOXhGZ2ZGdXhaRjVWUFFEQmZheGVGY09ScDAyaWFBQTJvZDZmNVc4aHNocV8zTVI0SVV6Z1EyLTFMVGxhTmFDdGJkOXY2aDYwWFBZRGZ6dHA2cGs2TW9sT0VwMF9ISEY0OUptWnA4MVhENUliSll4cGx0MGdQUQ?oc=5",
+   "summary": "The Full Landscape of Solana's Trading Ecosystem: From Meme Coins to Tokenized Stocks, What Projects and Opportunities… 深潮TechFlow",
+   "published": 1796822282,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796822462,
+   "id": "ebfacf2235b1e422",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0156c7c883d0ca7": {
+   "title": "1 WASHINGTON to XRP - washington to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KOXRMbDBFdDdUcXZveDZhUlhCMFNXekxZRW5TY3VQQk1IVEZXMzNSejhWajQ4T1JrZ0Y4NWE3UHdSN3E2eEhIUUI1MUlDQUhtRC1vTzRXR3I1ZUZyWkpyQmk0VQ?oc=5",
+   "summary": "1 WASHINGTON to XRP - washington to Ripple Live Exchange Rate Bleap",
+   "published": 1796817533,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796822462,
+   "id": "d0156c7c883d0ca7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4df719e6268a531a": {
+   "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call - Merced Sun-Star",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzhIUzFkcy1VTkRXbV9Eakd5bUUzVWRGd2g4TzRVNGlkODVjY2gwdHhBUjEtMWRIb2dfb0lTRDY0Z0ZiOEpwYVFPdXVGTDZ2dmpXeHJrQzR6d0RnYW5RLXZWVjU3MFRMaVkta2JSWTRtZUVkMnh6MHloSDU3YUV6MVNsVm8?oc=5",
+   "summary": "Sterling eyes fourth straight day of gains ahead of Fed rate call Merced Sun-Star",
+   "published": 1796821867,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796822462,
+   "id": "4df719e6268a531a",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1439648f01d09c3a": {
+   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84VUYxZjVuNmFCcE1zdXZCOUI2bE1GUmpqbWROY3dzOHRyMWhhVXJrcHI0ZHZaVktqYldDMVd0Q2VKTVkxUnJQMFF1d0xpWklxR0F4aEJkVXdLZGlmU0o5V0k1X2ZIYm9RdXg5NWJKU092bTJtWE1B0gF8QVVfeXFMT0lBTnFQUUZJdHdQSENCYTJpT3JfcWFiOXh5MWVvQXMtYUVfa01mSWFkWTRJblBWeU5NbS1HX2xzYmhBZ2d4aGZuc09MUUNYOTRmTkVtVXZZVkhOaDdKY0k3eHVsOHF2SmNpTm1RVVNobHJPM2FTSktHS1VkUA?oc=5",
+   "summary": "Liesman: Fed's Warsh is set to defy Trump on rates…again CNBC",
+   "published": 1796821501,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796822462,
+   "id": "1439648f01d09c3a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cc9e63466ad0e17b": {
+   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+   "published": 1796821501,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796822462,
+   "id": "cc9e63466ad0e17b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
