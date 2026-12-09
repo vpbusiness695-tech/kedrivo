@@ -16,15 +16,15 @@
    "risk_usd": 20.6,
    "notional": 1536.86,
    "entry_ts": 1796839862,
-   "checked": 1796840460,
+   "checked": 1796841078,
    "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment AVAX +0,40 (9 zpráv za 24 h); trend: cena 5,840 $ nad 50h průměrem 5,714 $; RSI 14: 61",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.13,
-   "last_price": 5.836,
+   "unrealized": 2.35,
+   "last_price": 5.853,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -3219,14 +3219,14 @@
   ],
   [
    1796839295,
-   2058.1
+   2062.58
   ]
  ],
  "next_id": 41,
  "streak_reset": 1796753340,
  "pause_until": 1796839740,
  "equity_last": [
-  1796840460,
-  2058.1
+  1796841078,
+  2062.58
  ]
 }

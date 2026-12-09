@@ -1,143 +1,5 @@
 {
  "articles": {
-  "72aaca347706bb46": {
-   "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
-   "link": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/",
-   "summary": "Under standard classical methods, Bitcoin’s curve takes an estimated trillion trillion times as much work as the site’s 96-bit test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796667959,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "72aaca347706bb46",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c75f0d6f9c8e860": {
-   "title": "Kalshi Asks Supreme Court to Defer Sports Markets Fight",
-   "link": "https://thedefiant.io/converge/regulation/kalshi-asks-supreme-court-to-defer-sports-markets-fight",
-   "summary": "The exchange wants the justices to deny New Jersey’s petition and send two Nevada cases back so a lower court can weigh new federal rules and a proposal.",
-   "published": 1796668258,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "9c75f0d6f9c8e860",
-   "score": -0.075,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a264d98995b9cf90": {
-   "title": "BTC news: Quantum-safe bitcoin payments now cost about $1, down from as much as $200 - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUxGSzBYS2VURGY4TGdWZkZ0emtFcVE4N25ZdUFhb0pPMW1WOHpTbnRzcXJ2aDNES3I1YnhPTFlFbWpzTlFDa3lIbkVGb1picV9QdW1zREs3UUJmenZfZlBQZzNXWFpacE1vb3NqcFNtd2sxU0ZDVUhscVh5Rzl6OEwtcnBiYXRNQ3UtU1ZIN280cEREVVJmYVh4elcyYmhsMUhENS1PUlhoWVY0S3lyTFI1UFVKMEpxZUE?oc=5",
-   "summary": "BTC news: Quantum-safe bitcoin payments now cost about $1, down from as much as $200 CoinDesk",
-   "published": 1796667791,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "a264d98995b9cf90",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "51e246bc33d336e1": {
-   "title": "Tornado Cash loses 28,900 ETH after Ethereum Foundation warning - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZYjVoRmEtUExMZ0t3SlVIRmhKNjFiOGpsUS1fR0w2VXRVWUlROV9Eem1rcXdhZDRBV0E4M0Rid0ZMbHlSamxSZW5rTjdRVFhrSXdSdmxGM1EwbTlNdVB4akJEbWxLUkxrS1RDS1ZYeEtCMG8?oc=5",
-   "summary": "Tornado Cash loses 28,900 ETH after Ethereum Foundation warning Crypto Briefing",
-   "published": 1796667897,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "51e246bc33d336e1",
-   "score": -0.782,
-   "words": [
-    "loses",
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b0a81034a8ec79ac": {
-   "title": "Just 10 Accounts Control 65% of XRP Ledger Order-Book Trading Volume - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlNYeU05ZjJ3MVBodVFDVERqcEFid3c0RWtGWnB6TGQycS13R3QzbHpWRkhvY3MzNDhDa0hrVmEtU3RkQzFmNjlZMkFfZ0RLbWE4WHZvdmNYM3NmRm5mby11N0lOdTY2U1FjRWVkTUY3dGJwMGVBelpEQkxLMW10VUdxektRSHg3YWJ1RUw2NlhScHFIV3dWZlk3OA?oc=5",
-   "summary": "Just 10 Accounts Control 65% of XRP Ledger Order-Book Trading Volume Coinpaper",
-   "published": 1796668035,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "b0a81034a8ec79ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a35631d5fc8e5bc1": {
-   "title": "BNY plans to use the XRP Ledger for digital tra... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd21XUE1qUHB0SFB1cTFKVFZrOC1sakJXdkotV0k5SXliSTJmdmtadVRETzdURFVpRkhHYkwwX2JrWTdYSWRSaXBZRW9Vd2VxVVVuQ2gyS2laRkFVWl9TX3Z2ZDlqXzlCb3V4SVllNUNRRmtUWXdQZnFqbkhKTXJLSG1DVThTT25pd0xZazd2dDRUN05kaHhteg?oc=5",
-   "summary": "BNY plans to use the XRP Ledger for digital tra... Pluang",
-   "published": 1796668209,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796668273,
-   "id": "a35631d5fc8e5bc1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44e37b497e0057a3": {
-   "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-   "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
-   "published": 1796668177,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796668865,
-   "id": "44e37b497e0057a3",
-   "score": -0.336,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "180be8237369b7ac": {
    "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
    "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
@@ -179,23 +41,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3ca2589ed7a2dc6d": {
-   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-   "published": 1796668200,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796668865,
-   "id": "3ca2589ed7a2dc6d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "cf5d4e6152113e86": {
    "title": "Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub",
@@ -344,25 +189,6 @@
     "up"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d540517e6cc2620b": {
-   "title": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5",
-   "summary": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense Bloomberg",
-   "published": 1796668185,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796669457,
-   "id": "d540517e6cc2620b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -596,27 +422,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ef73570d824e49f9": {
-   "title": "BitFuFu Boosts Bitcoin Holdings 24% After Pausing Sales on Lower Prices - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblhJdk9pTC03Um9Xa1FQWE5Pb0Qwd2tVTzlzeTBYMDBXRG5UMjlHR0c1TnlzdnpubXR3b2xJTU1ZcVc1cVRnaC1DdzVsZ1V2dWJuRWhoNThJaDRqZVhTRE9hRWFpTUttRTVYemxFSG12V2FRdWNtSnNLZmZtRVh4VmVhM0dfYVJna2xBZ2Jqc1pyNzlZQjlIRmd1c3hLRXlq?oc=5",
-   "summary": "BitFuFu Boosts Bitcoin Holdings 24% After Pausing Sales on Lower Prices Yahoo Finance",
-   "published": 1796668200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796670662,
-   "id": "ef73570d824e49f9",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e713394dddaef621": {
    "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12Vm56X1NidWxrVVI0dnR6R3pvWDk1Yk90cWV0SEpIMUxLWmJuNnJwQjNxSkhnUnR2THhJQ2k0U2NGUk11QXA5SHhDNkZVeW00RmpfTVVaMlhjQTIyZzBvV0toRUlkbmYxbENGVnZoWlh0dXpYbW45VUVoSlk?oc=5",
@@ -705,25 +510,6 @@
    "kind": "krypto",
    "first_seen": 1796670662,
    "id": "58dc5895b0067556",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6103af982a2942e": {
-   "title": "Dogecoin Transaction Fees Explained: What Determines the Cost of Sending DOGE? - Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSE9TVjJyQy1nV1Q5V05UTk1FVlBUa2ptaW9lRW0wVUtPUDR3TGRGZE1DVldZNEQydmhUMEFEcGI0eWlOTEFtT0RJZ250VGMxS3hCXzJXZlQzeFp2ZS1rZF92amFaYjBvX282ZTNJS2ZILWNLQUVVLXdsNmJrMUlEMGhHak8tOFRpd2FWWnAtT1drZXY4dkE5R0d1elNtYTQxOGluV3Q3UXkzT0c4anpNWUR3UmdZa0R6Tnd4NUU1c0ZxQlpTNlJJ0gHHAUFVX3lxTE9IT1NWMnJDLWdXVDlXTlROTUVWUFRram1pb2VFbTBVS09QNHdMZEZkTUNWV1k0RDJ2aFQwQURwYjR5aU5MQW1PRElnbnRUYzFLeEJfMldmVDN4WnZlLWtkX3ZqYVpiMG9fbzZlM0lLZkgtY0tBRVUtd2w2YmsxSUQwaEdqTy04VGl3YVZacC1PV2tldjh2QTlHR3V6U21hNDE4aW5XdDdReTNPRzhqek1ZRHdSZ1lrRHpOd3g1RTVzRnFCWlM2Ukk?oc=5",
-   "summary": "Dogecoin Transaction Fees Explained: What Determines the Cost of Sending DOGE? Analytics Insight",
-   "published": 1796667988,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796670662,
-   "id": "e6103af982a2942e",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1290,27 +1076,6 @@
    "kind": "krypto",
    "first_seen": 1796673056,
    "id": "278c26424007a474",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "582719f4428606b5": {
-   "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSGg5OUlBaEdIUDUtUkdSd0g3bXIyOWJTVU1jQnJUalQtVlVXaG9NaWtMMmZXeWZNRG9qaFlhWHBTbU5ScHJTYTcwcXIycUFMZnU5R1FDR01pMnF5NmoxRU1pTkM4X2pwamlEY0RUWG04OTQ4ZGJ5TnQyaGQzV2ZFY0ViRWhYZnpiU0RnckJwLXdpQkJodkVCQg?oc=5",
-   "summary": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits Yahoo Finance",
-   "published": 1796668000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796673056,
-   "id": "582719f4428606b5",
    "score": -0.929,
    "words": [
     "crash"
@@ -2115,25 +1880,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "903a88fbdea0e973": {
-   "title": "Avalanche Advances Quantum Security With Working Post-Quantum Signature Prototype - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQjJtTmVGOTlzenFOVHJPbC1LYnVrYnhMVU84dFBBTzZFanhUbHpZbWxEczYybHQ5T2JfbTVOSllHeUlOYVBQMlNXRE4xNV9rYkhCdHdZM2FfbGpvenhJMkkxVFk0QVVpX0x0XzMxbXl5SzljMFhmakV3QjVndW9EY3JNTFJrY0Rn?oc=5",
-   "summary": "Avalanche Advances Quantum Security With Working Post-Quantum Signature Prototype Kriptofoni",
-   "published": 1796668115,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796676058,
-   "id": "903a88fbdea0e973",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -8640,27 +8386,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "7a5ad1e04d18d074": {
-   "title": "Polymarket Launches 15-Minute Gold and Silver Markets Priced by Chainlink - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa2otMnpkR3NSMUxMSFNsbXZmOEE4NzB0aVk3a3c3N1ZtdTduN19VMzBPRVRZTWFoNTVIQUF3NFFjU3lUdzF0UThzeUY3S2JGMEI0c2JCT3VQS3FXbXM5V2JpNGpHZjVCV2pkSVV6Z1dyX1VLbnhkcXZNT1lVU19oYXUyX3p6dW9HankzWTBqVFZuS3hVQThZ?oc=5",
-   "summary": "Polymarket Launches 15-Minute Gold and Silver Markets Priced by Chainlink CoinMarketCap",
-   "published": 1796668198,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796709062,
-   "id": "7a5ad1e04d18d074",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "320dc21e6e3b35c6": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Springfield News-Sun",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZkhRdVZoYm9MRkRxaC1UcHB6X3FyX1ZwVWE5cWYyOXA3NWUxMEstbXdfalQ0dHhQR3JqbG51a2xCOS1ZQTNfdENHazZ5RnhrSmxHbkotZGx1Y2ZhdHNVb2czVWFNMVRrX1BzaHFfMXYzWDNvWFNGY1ZpTHdrUjh2YzdNajAwRlJ1WkZBVUh4T0VPXzZ3dUFILU8yWmMwNjktc1hFVnBrcnBaNWg4WTh0Q1UtSVZfOGhoVG5WUVNsUjBvSVBMNjhFYzUzVW1VZmNMYXZqaUNGeHRlcjlxTXdRNkkxLVZsd1JjN0w0STM2bUpIWVZNT0JYM1BJY1FWLWZBTHJaNTJmT0w2Tjg?oc=5",
@@ -9308,25 +9033,6 @@
     "rebounds",
     "selloff"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c04cf5a8d44dd11": {
-   "title": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY3JFVVIxY095UTNYSmQ1amNFcXh6MHI1VjJETjVYM1JyeFo5czB1X2lPeXZ3TllWUEROS0NtZDNsaGZhTkx1b19PNkFLVTUzR1RRQlF1WVRJTWRCRlZ2YmlHNjA3UTI2QXgyQWF5Yw?oc=5",
-   "summary": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? BeInCrypto",
-   "published": 1796668000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796711469,
-   "id": "8c04cf5a8d44dd11",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -26841,7 +26547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f463edda67380483": {
    "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - The Motley Fool",
@@ -35150,7 +34856,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f30d5d9751642ac6": {
    "title": "SEC closed inquiry into Trump-linked crypto venture - grafa.com",
@@ -35831,7 +35537,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37001,7 +36707,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "456eab319f9a07f9": {
    "title": "Upbit Issues Trading Warning for This Altcoin, Suspends Deposits - Koin Bülteni",
@@ -38192,7 +37898,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "b96eb841b8a8ca54": {
    "title": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate - CoinMarketCap",
@@ -39476,7 +39182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -41379,7 +41085,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "df30cc8549a979aa": {
    "title": "Ethereum Post-Quantum Testnet Holds Finality for Nearly 19 Hours After Early Setup Snag - BigGo Finance",
@@ -41941,7 +41647,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -43560,7 +43266,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -44517,7 +44223,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -45049,7 +44755,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0ca34c5728aea8ad": {
    "title": "South Korea’s Nominal GDP Surges 29.7% as Chips Boom",
@@ -46187,7 +45893,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4f527dc99e1a622b": {
    "title": "Rich Thailand Green NovaX Project Price (RTGX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48320,7 +48026,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "bc1b67da72770ab8": {
    "title": "Futures traders’ picks: Dogecoin coin-margined long share falls 2.06 points, Solana rises - www.tokenpost.com",
@@ -49083,7 +48789,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -51138,7 +50844,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "384e012001cfe629": {
    "title": "Naira Plunges to N1,358 Per Dollar at Official FX Market - Business Post Nigeria",
@@ -52182,7 +51888,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "8e40bf53c3544ab5": {
    "title": "Solana Foundation forms post-quantum working group for 2027 network security rollout - Traders Union",
@@ -52552,7 +52258,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "61ef36339aa2d9d6": {
    "title": "Convert 100 ARS (ARS) to AVAX (Avalanche) - Bybit",
@@ -53451,7 +53157,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "a5aaae320f3bd37e": {
    "title": "Midnight will help Cardano rather than hurt it, David Gokhshtein says - Traders Union",
@@ -54114,7 +53820,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "fa09eb3768e2ec3f": {
    "title": "Crypto Is At EXTREME FEAR... And The U.S. Just Opened $11 TRILLION In 401(k)s To It | Cardano Feed - Howl.Link",
@@ -55852,7 +55558,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "296795d446900801": {
    "title": "Ethereum: The post-quantum test holds after 18 hours of operation - Cointribune",
@@ -57163,7 +56869,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3fedccc9fbade25c": {
    "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist - Yahoo Finance",
@@ -57929,7 +57635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cfa58a3bc3366903": {
    "title": "Extended’s XTEN Issuer Sets $6.25M Buyback and Burn Budget",
@@ -58791,6 +58497,272 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "e8ec9fa5a8c218ea": {
+   "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+   "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
+   "published": 1796840490,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "e8ec9fa5a8c218ea",
+   "score": -0.462,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b466b5f0b8f26c03": {
+   "title": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
+   "link": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
+   "summary": "Bitcoin Magazine French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use A bill filed Tuesday by communist deputy Nicolas Sansu and 25 others would punish transactions using privacy coins or mixers with up to five years in prison. This post French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use first appeared on Bitcoin Magazine and is written by Micah Zimm",
+   "published": 1796841045,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "b466b5f0b8f26c03",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c1c1744de5d2e62": {
+   "title": "ZetaChain Targets Midnight ET for Solana Migration",
+   "link": "https://thedefiant.io/news/blockchains/zetachain-targets-midnight-et-for-solana-migration",
+   "summary": "The Layer 1 will stop at block 20,755,000. Eligible holders who keep their ZETA in their own wallets on ZetaChain will claim through ZetaHub. Participating exchanges handle conversions.",
+   "published": 1796841062,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "9c1c1744de5d2e62",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b93e775a03a2d01a": {
+   "title": "AI Spending per Employee Fell in November, Ramp Says",
+   "link": "https://thedefiant.io/frontier/ai/ai-spending-per-employee-fell-in-november-ramp-says",
+   "summary": "The median firm paying for AI spent $16.10 per worker, even as the share of Ramp’s US business customers paying for AI rose to 57.8%.",
+   "published": 1796840982,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "b93e775a03a2d01a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f381d77cc09c1dc3": {
+   "title": "Stripe Expands Stablecoin Payouts Nearly Sixfold to 51 Currencies",
+   "link": "https://bitcoinist.com/stripe-stablecoin-payouts-51-currencies/",
+   "summary": "The reported expansion would add 42 currencies and make it easier for businesses to pay from stablecoin balances. The new coverage still needs official confirmation.",
+   "published": 1796840479,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "f381d77cc09c1dc3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ee8ca90d7503ec3b": {
+   "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+   "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+   "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
+   "published": 1796840460,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796841078,
+   "id": "ee8ca90d7503ec3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36a57c6598f44336": {
+   "title": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmkybnVLZlctRWFaQWw2UGtPMzZQM0pvRVRzNk5iamk5eW5NTEFKR0k1QlNENEVlaDJnMmRHX1ZHMWhpVFMyLUlCMGNjVWdYbnBpVzRkX3FrbE1pOUY4TGg2SUNnNDlMc2pXRFItVE1Db2pXUUozRHNLRnJZYzhIenFEYjEtdFd1VzJNTGk1NEFiS1FKbTNRU2xvbTY0dUhsLXR3UjJkNngzNVNsTDJHUnduTDlsX2Q30gHEAUFVX3lxTFBsTzVnT05wd2dyRmlERG8zcHFUVFBOVkxFOUZ4N0pjb0x2X2JIUlVlVmR4R21rcGZwWGxpYUp2Mm9nTURXa3pxYmcyeG80TFlvSmliWnd1c3gxVE1oQUxqQXhXMlhVcVdGcG04YURFNTFSMndXVjk0U3hyR3lDazdsTnRyQlRKbzI0X2laUDQ5NkR2QlJrUHlZWk12bm85blMzUV8zUV9tSE9FVUNWY3RYb09pREZYN19xTVZ3OENZUXJXSlI?oc=5",
+   "summary": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? FOREX.com",
+   "published": 1796834390,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "36a57c6598f44336",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6d7eca48ff7ec756": {
+   "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmoyTmh5UVpfN2htMDNBaXNXdmluS3ZPNkVpc1hoX01LSkU5aEF2ekVRQU9xaHIxR0V1RHM1bDFHa0xjSThyMDBubjhxOVYyaElVUV9tNU5vZ182d3gtdV9ySUhtdFlVWVVST1R3YllBNEVZQWpZTlo0aGZiWVJpRG81NXM4V3l5VS1xSzJaTS0tVUNDcU1vc3VIMEotQQ?oc=5",
+   "summary": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown Yahoo Finance",
+   "published": 1796839087,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "6d7eca48ff7ec756",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a9fca95f8342430": {
+   "title": "Solana Post-Quantum Working Group Unites Mastercard, Stripe, Coinbase and 59 Others Behind a March 2027 Upgrade Deadline - https://genfinity.io/",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFUyY2N0RzRiUEpoc1Z6My1fR1B0Qkk2Nm1QbzhQcDgtTGVfM2ZidGtjXzFLNFNjek9KeGtIWGdaWVdPdDJWTVd1UmxfRVFrNFREUktJcXFsQlZKZzhKSmpJMTR2UGFVOWIyVGRXUkVvLVFkMEhDbGFjYU9sY0wza2Q3LVplUWY5a2dVZGw1bkFVUQ?oc=5",
+   "summary": "Solana Post-Quantum Working Group Unites Mastercard, Stripe, Coinbase and 59 Others Behind a March 2027 Upgrade Deadline https://genfinity.io/",
+   "published": 1796840357,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "7a9fca95f8342430",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d334a041a231f72c": {
+   "title": "BOXABL (NASDAQ: BXBL) Announces Launch of Tokenized Shares on Solana Blockchain - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGtjZF9XRVNMbHg2bEdUZlFGMHhTNVFwMGl3UmhkNnZqQlBObWFxcDFCOUoxYUh4eHMwdkFCellJODNxZzdQeDJjN0h6TGZmVW9wc2lWS1VGYnFJeUk1VTZzR21kRy1lX3dOOXUyTlRKNWcxUk91Nko2Ni1FMDBFcWptRVNHYTlKWDZZam80X3NsVFM2OU95eFN5SHVaUDlVcFZFejRLbnBpMGFSV2R0Q1VR?oc=5",
+   "summary": "BOXABL (NASDAQ: BXBL) Announces Launch of Tokenized Shares on Solana Blockchain Benzinga",
+   "published": 1796838247,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "d334a041a231f72c",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b91cf8d56df3abe": {
+   "title": "DogeCoin 14 Days Price Prediction Guide: Zero ETF Inflows & Post-Musk Era - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDczZEN2QnJOVEFZaFBLaDFIRTF0NndJTkFQVTFSUDRSMjNXN1NzbW5LNXNkaDctS042RFJJaWl0OGlfbXFzUDB6YVdRbjZDVENsdzJxdGljdEItM19NMUVwelpuOTR6d3NpOVJhQ1JYbmNTY085MU5BVlF3ZWFfUktNeDdPdnI3bDhOeGJ0eVNUWmxaZjFB?oc=5",
+   "summary": "DogeCoin 14 Days Price Prediction Guide: Zero ETF Inflows & Post-Musk Era openPR.com",
+   "published": 1796839767,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796841078,
+   "id": "8b91cf8d56df3abe",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "49a701b405eac306": {
+   "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVWhqV0xqZUZJRHZLbFM3T2UyeFkwVGl6OXJ3R24wVlFNNC1FaFlPNWNRZ2ZJQVF2UXRSV21MLVI3U2MxTHJnZ3hwaC0yVmpOcUhmY3pYakZ3c1pEei0td1dZalBjREFjT3U5Yk10ODJIU3dlVVRpczFLUEpSVTQyVEg2Zw?oc=5",
+   "summary": "Using Privacy Coins Could Carry a 5 Year Prison Term in France CryptoRank",
+   "published": 1796840887,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796841078,
+   "id": "49a701b405eac306",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11e08b20cbcd5e6f": {
+   "title": "Gold Gains Ahead Of Fed Rate Decision — Strategist Says It’s Making Him ‘A Little Nervous’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTJUVThJZndjaFdBNS11b0xxZlVFNW43ZlFkZWZVTWUyWFhoMkNOWEl4NnB5Ulh5dWVPRzRQWXBQeHl2WkJ5d0lEcmNSc3hmbnlua1ZWbVlqUzEzaHh3ZFd4Y3FBNXI3YkNMeUZwN1JTMTNINWF0WnRlNDc1SjlVZUJzc1BUTkxGNTJNc05jdGZRbVVha0hHQXExdw?oc=5",
+   "summary": "Gold Gains Ahead Of Fed Rate Decision — Strategist Says It’s Making Him ‘A Little Nervous’ Yahoo Finance",
+   "published": 1796837511,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796841078,
+   "id": "11e08b20cbcd5e6f",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ffd8cac529707027": {
+   "title": "How Trump Is Again Trying to Sway Fed Rate Decisions - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDlaN0FaR3BmMHhuYlF1MjZqTE1TZUs1amtVMlpFLUl2Y1lUNW5ScFhVbERNZUVIenQ3ZC1JMU1KaU9NMlRYWjduN2tDSW5GcDNRR1hZRzI5bndvZU9IdUJkTHhFRWhOLWpselRmdzVWdEZDZmdWcEFJdEVTdnNKVHZIV19sbExNX1dxWF9UNXVTd2VEM3JrNzM3QjhJemFwWFpTMUR4SEdISW1odHc?oc=5",
+   "summary": "How Trump Is Again Trying to Sway Fed Rate Decisions Bloomberg.com",
+   "published": 1796840189,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796841078,
+   "id": "ffd8cac529707027",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
