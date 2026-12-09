@@ -1,115 +1,5 @@
 {
  "articles": {
-  "5e14e764aa25ab0f": {
-   "title": "Smarter Web Sells 805 Bitcoin to Repay Coinbase Loan",
-   "link": "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan",
-   "summary": "The London-listed company reported 2,100 BTC and more than £8 million in cash after the sale. It plans to rely on its listed shares instead of bitcoin-backed debt.",
-   "published": 1796631851,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796632272,
-   "id": "5e14e764aa25ab0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "e23f50ab14fc2ebf": {
-   "title": "Smarter Web Sells 805 Bitcoin to Repay Coinbase Loan - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSF96NE84bXdCUjRheld1ZGNMVkRIYmZldWdtSF9fel9uR2M0NzkzcEgzM2o5WjcxajE1ajM2bDFqRV93MEUtWWNqYmFwUkotTW1uamtFOVJ5ekpQeU1TeGZMc2g0Z3FJN19zVkMtYk9Yc3pLRW1CU0tUR2tEQUJMX0dWaHBQdmI4U2dkekpjLTUzZw?oc=5",
-   "summary": "Smarter Web Sells 805 Bitcoin to Repay Coinbase Loan The Defiant",
-   "published": 1796632126,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796632272,
-   "id": "e23f50ab14fc2ebf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "cf98ecd4f3a32933": {
-   "title": "Status Of The SFDR 2.0 Negotiations - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEI0ZjRZbTd3VkdfbDZET2VfQmVoTnc3dmRDSWtWSV9OYWlhaVBTQlk5bkxiWS1oTzIzZ1lFb05lWUIyZlNwWWp3M3NGWUhpSVFtTnV2WUh3c1Zmc0xHVkhDTHJPSHJYOUJNb2JrbVdkMFF3bmlKTnhwV20xZmg1Rk5tSWJYSjgyMUwtMTItbXM4eHI2anQzVWw4aGlsQXhHZHREbWlOTEZvYUk?oc=5",
-   "summary": "Status Of The SFDR 2.0 Negotiations Legal 500",
-   "published": 1796631711,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796632272,
-   "id": "cf98ecd4f3a32933",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d0194d72e16a49b": {
-   "title": "Over 273,500 Bitcoin Arrives in Binance’s New Cold Wallets - Bitcoin Sistemi",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamM3SFkwdjlEM3FodzREekQ2YVpseFl5ZFZZRE96SEFHY21sVTlTWWVrWXY3Y0hGWVoyYU9PRFlWTU0yc3AwYnNpQ1JrQ2FCVk1veXMzMndvLVdIbF80VWRmcFQ4S2JUQ2d0SFExdTRtWTQyRmJzVWJYMHAwTjdlQjE4Z3VsMEQwUmFyRzh3bTVOWmM?oc=5",
-   "summary": "Over 273,500 Bitcoin Arrives in Binance’s New Cold Wallets Bitcoin Sistemi",
-   "published": 1796632147,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796632853,
-   "id": "9d0194d72e16a49b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "054df5c2594377b8": {
-   "title": "Robert Kiyosaki Crypto Exit: AI Warning Explained - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zZWxmckxVZWtEbEZiOVhBenhFY1JKNDVoTEJ5RlRlYWNyWUdoQlhfVmRFUThyRXUtQXFLeFM2UDJOV2lmdW5yM1IxQjZkd2RNWGFuU3liR2R1VTlMU2swWnU5TWt1SEtZUUZzMEFESnBkeWwyUnk0?oc=5",
-   "summary": "Robert Kiyosaki Crypto Exit: AI Warning Explained CoinGabbar",
-   "published": 1796631720,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796632853,
-   "id": "054df5c2594377b8",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1e0dad347f94f4cb": {
-   "title": "Hoskinson Raises Unresolved Question Over Protecting Satoshi-Era Coins - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6MTE1Q1JuRkNIRk1aYVVoUWpYNDhJQXlPQmdHdFhRQVFoT0RlckVsSklDenB2YVFHVnhPamF3SS1aTUxjUE1JRjQ5SUQ3UUxheTJfalRJRThBajA?oc=5",
-   "summary": "Hoskinson Raises Unresolved Question Over Protecting Satoshi-Era Coins www.tokenpost.com",
-   "published": 1796632128,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796632853,
-   "id": "1e0dad347f94f4cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d5336c891cd2c978": {
    "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1459,23 +1349,6 @@
    "coins": [
     "BNB"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d2b841e1d1eb3c7a": {
-   "title": "Crypto Regulations in South Korea 2026 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdjVfZjAwSmhVVWJKMGM4SmxYN2NMSU00ZlpJTU96NG5QUEJwTDdrcDVONHRVMU5MWkNNRUFfbmo0cDIyb2RZSmsxSUVuR1lKRV9RaDVCRUtJQUVOQmE5MW5hM05FS2VtOE1WbkdST2ptcGxRNjdKLUlFOTZ6SFlaYzRZMG1jZW93UnJTRGE1QkxGblnSAZgBQVVfeXFMTzhJY1EwYlQ2YWhsaXI4VGNRQTJHa3dfSjNfY3NsTGh6d0xteFFPNGlfQmFPam02djNCWFNVbXJHdjg2QnZoaXFwVkFWS0ZGMmhBU2ZjVFp6VFoyT202SUh5YmYwT2JvMkJaSjVJRERFSjVLWmlMRjg3OGpGYU1zeHlSS0l6X0JNb1ZVeFo1UmFvcGlhNGtvMmE?oc=5",
-   "summary": "Crypto Regulations in South Korea 2026 Coinpedia",
-   "published": 1796632081,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796638259,
-   "id": "d2b841e1d1eb3c7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -11980,25 +11853,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "14aad07b1bd406d6": {
-   "title": "USOV: The Community Token Bringing an American Oil Story to Solana - TechBullion",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2ZtNFk3dFFYdnBpSUMxSkF0VER6ZFhKN2w4ckYtZ2xsMjRQZndZdTJGaDJYRzcxMHlST1Q0ekc1U3V5WVlfZ25CNk5lcTNLQnVjUUhPd1hmbmY2NjU2RkMzZGxnZ2RYRFI4SXNXWnhWX0FQckxHb0JKMm5EdmgxUnUwRjRQRVVKdFYyVXEtMnFUYnRG?oc=5",
-   "summary": "USOV: The Community Token Bringing an American Oil Story to Solana TechBullion",
-   "published": 1796632186,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796658633,
-   "id": "14aad07b1bd406d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd75a143df833e5c": {
    "title": "Evernorth and the Evolution of DATs - The Block",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRlJyT0cyUERIVTFwaWNMVFJrX0NsOXFIUUIzWnZpVEFRSlFJSk0yUlZmRkRvMGM1Z1lPQzlMSmFsQ3BCTW9GQ0cwNmVvdVJXRHo1ZHlkZjBxVXpVQVI1WVNjRkFZYUpQZk13ZzVJU2FiTkFmVWgwdER4cHp4cGRFVVNudmk?oc=5",
@@ -16965,26 +16819,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "d484636e5d72ee7b": {
-   "title": "UBF Fund: The Community Token Bringing Bitcoin’s Scarcity Idea to Solana - TechBullion",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGxNbThldkdfbXVnVTVLTml4OEE5amF4UkpPSWlYMnRKRHJXRXdWZ2xkdWJHV25SLWc4RXNJUG14RjU2N0pvTUxzX0RSRDByYnU2ZkNLZUFKZWIyTUZxcDJqUGl4VDYwNVZFMThtY1FsWFRsTDRCX2ZFRVNtWXJQMGtMOHJmZUx2eFZIZjVYSVdWMTBrWTFDSXZKdw?oc=5",
-   "summary": "UBF Fund: The Community Token Bringing Bitcoin’s Scarcity Idea to Solana TechBullion",
-   "published": 1796631893,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796670057,
-   "id": "d484636e5d72ee7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "134c7565426749eb": {
    "title": "What Ripple’s US Trust Bank Charter Means for XRP Users in Pakistan - TechBullion",
@@ -34204,7 +34038,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5541f9b8c48bad14": {
    "title": "Decentraland to CHF (MANA/CHF) Today | 1 MANA to CHF Live Rate & Calculator - Binance",
@@ -37796,7 +37630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6debc56eed42d21b": {
    "title": "Encryption fears: Is bitcoin facing an existential threat? - Bangkok Post",
@@ -40529,7 +40363,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "45686753d9dc9fe4": {
    "title": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update - www.tmgm.com",
@@ -43589,7 +43423,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e2de13d4ca43a4d9": {
    "title": "US Finalizes Rule Expanding 401(k) Access to Alternative Investments, Including Crypto Funds - bloomingbit",
@@ -45088,7 +44922,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e63675ab3349f341": {
    "title": "European Markets Close Weak Ahead Of Fed Rate Decision - Nasdaq",
@@ -48382,7 +48216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "44122de218d2d642": {
    "title": "Ripple & SWIFT: What Treasury Certification Does - DailyCoin",
@@ -48987,7 +48821,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "90eefe009cecf4f4": {
    "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
@@ -51501,7 +51335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
@@ -51701,7 +51535,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "24dd055461df6059": {
    "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
@@ -52176,7 +52010,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "20478c0d1f95d5c0": {
    "title": "Eli Lilly Tokenized bStocks Price (LLYB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52193,7 +52027,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9756293a8c716dd0": {
    "title": "Why Meme Coins Can Rise So Fast - FinancialContent",
@@ -54058,7 +53892,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "c3be1e2a73611353": {
    "title": "AI Models Map XRP ADA and XLM Price Scenarios - SuaraGarut.ID",
@@ -54394,7 +54228,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
@@ -55492,7 +55326,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "faf8258c0bb7fbd0": {
    "title": "Price of PONSY Today - Binance",
@@ -55581,7 +55415,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "456eab319f9a07f9": {
    "title": "Upbit Issues Trading Warning for This Altcoin, Suspends Deposits - Koin Bülteni",
@@ -55715,7 +55549,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2f517ea10bfd0965": {
    "title": "Crypto Networks Add Post-Quantum Security Tests and Upgrade Plans - www.tokenpost.com",
@@ -56129,7 +55963,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b50278616061155a": {
    "title": "Dogecoin price on Dec 8, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -58056,7 +57890,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "c999f1088a1fa52c": {
    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit? - Yahoo Finance",
@@ -58624,7 +58458,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "6903eb215abc46c1": {
    "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - Mitrade",
@@ -59013,7 +58847,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b86233cadc5204f": {
    "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Yahoo Finance",
@@ -59677,7 +59511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "c79dbb82386041b4": {
    "title": "Dogecoin price on Dec 8, 2026 at 10pm EST Prediction Market - Robinhood",
@@ -60332,7 +60166,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "faabd5f81d95280a": {
    "title": "Chainlink (LINK) Price Prediction: Oversold at $7.23, but bearish trend still caps any bounce - Blockchain News",
@@ -60521,7 +60355,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -61113,6 +60947,221 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ad93f122e954a357": {
+   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
+   "published": 1796804400,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "ad93f122e954a357",
+   "score": -0.291,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e55918a5c6f23f20": {
+   "title": "BN254 Attack Estimate Adds to Tornado Cash Warning",
+   "link": "https://thedefiant.io/news/security/bn254-attack-estimate-adds-to-tornado-cash-warning",
+   "summary": "Raullen Chai’s team solved a challenge on a smaller curve. Its estimates for the cryptography that Tornado Cash uses to verify withdrawals remain unproven.",
+   "published": 1796804796,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "e55918a5c6f23f20",
+   "score": -0.291,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d22deca7d834f2e": {
+   "title": "United Bitcoin Fund Price, UBF Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZE5BUlJqYzBUTjJKOXgzNjBlSlA2a2ZzSzA2azZzRDY0VUhKYTRsVGN6VlRickJST21OS0E1MFNFbEFwTTFZRDUwSVFtLXJIdVhOTVFENDE0bWUxblFCd3Z2LTg3UkdWSm5GRzBjSnhXcGgzOG5TdzRBTGdnbzltaFFrNnIyaFAyUHNaZ0hScllYN0gtc2FJVDZabTI4YTNUcVpJc1pqWjBlNTg?oc=5",
+   "summary": "United Bitcoin Fund Price, UBF Price, Live Charts, and Marketcap Coinbase",
+   "published": 1796801052,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "4d22deca7d834f2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d354dc02b46239d7": {
+   "title": "Ethereum Foundation puts quantum and AI defense first, targets March 2027 for wallet protection - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2w3T0JPOGtNZy1RTFBhTHpqdUk5YnVvRHNyLWhvVzZiSkNYYXBrYmptN0VvR1g2NlFCN2FPTmhNOUI3RUFVQ0E1cVQyVlJ5SGdkTTdCT3RVMjQyOVpaUXZ3cDNNam1aUUJweHlpX0Z4aTRXLWdQRmtnNGJaZjFBLXY1NE9UWVE1WWVEQkQyVzlhXzdjWHRlSkdZVC1GMmVQM09kMlM4cGhRMjQ?oc=5",
+   "summary": "Ethereum Foundation puts quantum and AI defense first, targets March 2027 for wallet protection PrimeXBT",
+   "published": 1796803314,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "d354dc02b46239d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9dda9d2eb74dedca": {
+   "title": "Ethereum Treasury Firms Need Liquid Staking To Outperform Staked ETH ETFs, Says Lido - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbUxUNTVkS25GYjJkWnNiYWQ3SU9XV3FhYUVKc1ZDWlVVUS1xZ1RwWTJ6SnZPaW5abUZzdkJsSTZmMzIzS1QtUTZmVERWY0xDbkhZRVkxQzI4N29aV3NGUFdQdTdHdmtBRWZ3NXdFQ25OODBHNXQ2dzFwckljcnZWcUx5b05xMnhMc2RqalF3TDdMbEJscThFbmIxbDRPR3RCM0VramcwaWZTZ0w0LTA2Tm5rVkF3T3EzbktzSlp4eG1UR0E?oc=5",
+   "summary": "Ethereum Treasury Firms Need Liquid Staking To Outperform Staked ETH ETFs, Says Lido CoinMarketCap",
+   "published": 1796785241,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "9dda9d2eb74dedca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcfd758fdc2b2f5e": {
+   "title": "Ethereum Seen as Key Asset as AI Agents Demand Tokens, Says Macro Investor - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTAwMk9qa2ZST0ZoYWtwdlpVRnpfd2xTRzZIazQ0NENRUGtETmFaNTktdFRKYk9pekpPdjlCUEIzQzZOUk5pcVZiYUdpYU1fcDlySnBVMDVyenlZa1dJUDdMYWRxZ3hzUHdxbUZERjlLQzY0bHVDMTN2eWUydTJQZ09aWEVPamFXRkVwLQ?oc=5",
+   "summary": "Ethereum Seen as Key Asset as AI Agents Demand Tokens, Says Macro Investor CoinMarketCap",
+   "published": 1796779203,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "fcfd758fdc2b2f5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a947f41a4bc487db": {
+   "title": "Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFZxMlB0RVc2bFNSQldRYTFwRUx5MWFIem5LSVlOaXZOVlVEaElSdldjRDFRQ055WmRtTW56R1FCZFdHUVNlTFJ6dFZGUnQ0NmlVY08yNTdBUW5IOFpjRDI2d0w0ejdSMlZQZFZEQmxmV18wNERiakNhUW0xdDQ1R053NTJNakRTQmJTenJMYTcyRnZaMzdBdUVFVEVVNDVmblBxWGxkcGRrUHlw?oc=5",
+   "summary": "Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? Invezz",
+   "published": 1796804980,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "a947f41a4bc487db",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be6a0a2ac40dfca6": {
+   "title": "Binance Updates Reserve Data, Showing Decline in BTC While - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHNnFwM0hvYmFUZnpiXzZzcGtOWURsaFlJUEFwZ2ZuVHBUNFFBbm1nS0pqMWJWUFpzNG9Uck4xM01SWTR1S1o4NFFDa1l0R3VIa3RCbDVLVQ?oc=5",
+   "summary": "Binance Updates Reserve Data, Showing Decline in BTC While Cryptonews.net",
+   "published": 1796769889,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796805068,
+   "id": "be6a0a2ac40dfca6",
+   "score": -0.075,
+   "words": [
+    "decline",
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "600facafa8af0cec": {
+   "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXJCcVlIQW1tS0J5ZktzeVRBMG9vTktiNjNlSDEyVS1kMUpnWU1mNkIxNUNmWDB0NmJUdHBMLXd3bS1VSVdtMnR4YldzSGlwSWF5R0x3TkFHM0x3QUFvelI2UG01ME1ocVE0MFpvNndFd3BHVWdNRHpEeVZBWDRyblJSUTBkQlQzVjUyc08yTHBFcjA?oc=5",
+   "summary": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns Yahoo Finance",
+   "published": 1796790300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796805068,
+   "id": "600facafa8af0cec",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d1bb3b75f916ab87": {
+   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTB0VnFmTlFkWGhFaE5mVkc2MlNXUTRKMVZXdWF6VEJvQlJzZDhaY0JuMVBjdkNreEc4d1hNNTBDb0RsWkJ3cU94RUJMdEZGMTF3ZjhVTmpzd1NvNU5ZTTRJNnhUNTNoWU9NcEhfc1lQYV9XLVlha0x4ejY0UDJ3UThrTEJaakdvTjg5TXZXVlBlSU5ySzJ1cVRqcFkzVFU1bzRVVUFwM0dBSm8wbTl4WHpyUlhjRDTSAbcBQVVfeXFMTkkwdFZxZk5RZFhoRWhOZlZHNjJTV1E0SjFWV3VhelRCb0JSc2Q4WmNCbjFQY3ZDa3hHOHdYTTUwQ29EbFpCd3FPeEVCTHRGRjExd2Y4VU5qc3dTbzVOWU00STZ4VDUzaFlPTXBIX3NZUGFfVy1ZYWtMeHo2NFAyd1E4a0xCWmpHb044OU12V1ZQZUlOcksydXFUanBZM1RVNW80VVVBcDNHQUpvMG05eFh6clJYY0Q0?oc=5",
+   "summary": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike Coinpedia",
+   "published": 1796798618,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796805068,
+   "id": "d1bb3b75f916ab87",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4ecca0c9df69f83": {
+   "title": "Trump demands world's lowest interest rates for US ahead of Fed decision - A News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczhwUVFVQzRhdGYtaDJPcXJjZm5aWDVXSVFjNEdNY2tEbExTcF9tSE9tNjE4ZzVQOGFaX284UTFOYnhoVkVOb2Q1YnYzRnRjZkkyWm5EUlVHZVhzUk5Wekd5OFk4WkRaN05mUjZqVWZsSWxwVU5zSWQyUVAtTlFHY1g3MFBrZFN3V3dYclNZbG1FM25MRnlUSklTbUR4bEt6TTRwbzZyZFFSYmVQZ0FjdHZGZw?oc=5",
+   "summary": "Trump demands world's lowest interest rates for US ahead of Fed decision A News",
+   "published": 1796804324,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796805068,
+   "id": "f4ecca0c9df69f83",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
