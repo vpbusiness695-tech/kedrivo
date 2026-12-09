@@ -1,102 +1,5 @@
 {
  "articles": {
-  "42d6d9a4adbfb027": {
-   "title": "Gold falls as firm dollar shifts focus to Fed meeting - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTVVLaFBHbWRjWkhMUnJRbHo0QkZhNllNU1JpZm5jdGplaGdTaFFjWVBjVTJUTGJ5X3REdG9LQ2szbXp1OUlHN1ZQMktfTURDSXFpMUNsUHQ0eDBRVmJQb0prR3kzS0hTTTM0a0d5b0hFTUEzdm80R3g3UHpxb2lTS05lNW5jX3BLd1NTX0l1cTVzcjht0gGaAUFVX3lxTE5fcTNhVGUxbDZCbzZkVUFCRktEQkpmbl9IVC11Rm9RSkN2a0V0WTVvTm9mQ0VTb2xCaGFIbEVGV2lrTldfbHBmU2loMDJWRVVhZ2JBeG5FZ1lEY3RRd0FLRVdTUldfc2hiUkZqVERoR2N0UzJxX2U4R3A2QXQ4alVPR19MQWE3ZURvbzlQUTFNR28zLXlXOXBnX0E?oc=5",
-   "summary": "Gold falls as firm dollar shifts focus to Fed meeting CNBC",
-   "published": 1796617980,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796618461,
-   "id": "42d6d9a4adbfb027",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "69e5bdcdec31b688": {
-   "title": "Is the US Federal Reserve behind the curve? - The National",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZC1oUFNXTWNnMThuZm1oNXZFTEppdV93TlRfVVVSSkVqX0pHbEJsWjNiVnV4R2RNNW5DenpoQ3JTT1c0RDFuUkNERGZTZVJWRjlQQ2VRMmhSRjlzM3pNYnZhaHh6cEZFelJ1Zy1uREVXSmZOcW0wZFVwdDUxX3NXUldteUgxRHcyNW9XOEMzdVJ0blNRa1ZhM2p6clNjek9JcGpmSWdn?oc=5",
-   "summary": "Is the US Federal Reserve behind the curve? The National",
-   "published": 1796617909,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796618461,
-   "id": "69e5bdcdec31b688",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1c07dd553352535": {
-   "title": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YOWFLeXl0Q2RsWFBabnQ2OWF3Y1owaGw5bEZrOXFMQUd6Vm9FZE9uS3JrQTVjNU5iRXlhQWJNUFItVlg3VjlsVVp1MGt4M3hrV1dfRDNkRG8?oc=5",
-   "summary": "Trump Demands ‘Giant’ Rate Cut as CME Fedwatch Signals 100% Hike Odds Cryptonews.net",
-   "published": 1796618171,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796618461,
-   "id": "a1c07dd553352535",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "ef7c9ca740b4fdd3": {
-   "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUZIVGxEbkEzem9rMUpMX3NmSEtwTWZFQTA4YWF1SjZtT0V3TUtTU2lnYVNqRDgwMW9xVEpwc1k2YUJ6ZU9sLWlCcDRQbkNWX0k3TmozSkhkeWUzbmRsbHpmc2w2VVg0aTJrVTNUMW4xX21LYndPd1VVX2FOSUprTVpjMDZzY0JkcTJyUTVpQjhYbFpNc25GeXZnOU42VmFMZTc3emVFWlpNTnlfWTlrZHpPSkFFbWlnOTRQZzFrNm9IeHM5?oc=5",
-   "summary": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings CoinDesk",
-   "published": 1796618340,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "ef7c9ca740b4fdd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "97ea0ed6853f6d51": {
-   "title": "Binance puts $10 million behind crypto's post-quantum fix as bitcoin slides - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjRSblQwUzZEeGVPQkswUGpnTG9QbThfbUZEYmpzQjZKdHNQNEs0dXZwZFN6dTd5S0Z1dm82b0R3Ymt1MVM4UEJ4Rm9MRWRCTHdfT01Tb3pxaHJNTUROWHBpb29OLVNRRzJqRWtfbGlCczNnLTdtWWluV1F2azZZa0RmYzZrTnBTczJ6SFJYZkZueGFSMmgtRDI3YVliZGZTZHpB?oc=5",
-   "summary": "Binance puts $10 million behind crypto's post-quantum fix as bitcoin slides Startup Fortune",
-   "published": 1796618362,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "97ea0ed6853f6d51",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4d4ca8c4cfa6ea66": {
    "title": "Espresso Runs Quantum-Safe Bitcoin Spend - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa1dOQ1k1N2hCc041SG53RjlMb3NRU181Z0xkRHNnbXAxSGR2RmhvVGVGaXJvNDNPZGQ0bTdXOTFQakUyeDh1cHkwZ0J0UWdWeG1ybEQ1elRWWW9vaHRRNzBTTnBEaWFMbUNVWjJHTTlWbmZGLVdYYTRJUXV6OEROTlBxSVhqU0Y1OGw0OXZYY0otQQ?oc=5",
@@ -129,61 +32,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6685f2707ac4f2a8": {
-   "title": "Binance Announces Major Developments: Multimillion-Dollar Investment, Wallet Migration, and New Trading Decisions - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yUkFSMVl3RnU3dGtmczFYeTBHbDhtUVFhX0plQWJsZ0FGcTZucHVTRzVoQUNoeThkak5aLWVrZlZKSXZIRFhpV1EzTEFtMHFaYXN6bmN2UmpiS0VnY1lBY1lNZnBSQmlsbHFRZUJjbGZnQ3N3TFA2WVFfWllnYlU?oc=5",
-   "summary": "Binance Announces Major Developments: Multimillion-Dollar Investment, Wallet Migration, and New Trading Decisions Kriptofoni",
-   "published": 1796618100,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796619069,
-   "id": "6685f2707ac4f2a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2966b27184681572": {
-   "title": "Taiwan Stocks Fall After Nvidia Says Re-Evaluating Shipments - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS3hIdWI1WGxFT2VzZ2x5dDYyRlJsZUZ2UjIwM3M5dEk2TF8xdnBFRGREeXpxNmtyYm81VUd2SDBHZEdvbEpoRmlEakU2RWdzMVJzRDFfcldJa25McTBSQlQ0NjRBcUJLdTJKMkl3NW5lbkJMcXFlazEtWHhoT3RiWkltNE15NHlNZ1NmZ0g2cnFiRDZkXzVTZWZuY0xmWm1acUdSVlBXZS03RmVWUUpLTVNuWQ?oc=5",
-   "summary": "Taiwan Stocks Fall After Nvidia Says Re-Evaluating Shipments marketscreener.com",
-   "published": 1796618183,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796619069,
-   "id": "2966b27184681572",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "238a4a04d01a1ac1": {
-   "title": "Hut 8 Shifts 3,268 Bitcoin to FalconX in 24 Hours, On-Chain Data Shows - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jcVc0XzAyRG9rbTdfVjk1M3RXUzVya0w2VE9FZjVtWm5rUDVONVJjbWREczFsMHN2OEtjeGJwaUZLU2ZGMEFHNVVhM3Zkdmd1YzFEZ1VCeUJWNFFLTnVwNjJ1VzhlRG5ScnRXNUh2NDRveDhST3c?oc=5",
-   "summary": "Hut 8 Shifts 3,268 Bitcoin to FalconX in 24 Hours, On-Chain Data Shows BigGo Finance",
-   "published": 1796618100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796619689,
-   "id": "238a4a04d01a1ac1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -223,25 +71,6 @@
     "rebounds",
     "recovery"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "01f94f3c51ea955f": {
-   "title": "Bitcoin developers prioritize post-quantum security amid AI cryptography advances - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQano1a0dMT2gxazYtUUFMWkl5TTl2Y2wxRmRPOGpPSkY4dHppRDBkWVNFdXcwOG9jUDI1Y25hdjlhSjRUaXRWTGFfYW1qNGw5YTByaWtfcklqUmh0Sm4yWFdSNmZxU0JGaTluTHg2RlJ4dEhzT2RVMkpSTkk1WjZzbFZ6UkZvdTMtcXZ4aDJ6Mno4WGJxRHN4eUZCRUlfTXI0cEE?oc=5",
-   "summary": "Bitcoin developers prioritize post-quantum security amid AI cryptography advances Crypto Briefing",
-   "published": 1796617853,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796620259,
-   "id": "01f94f3c51ea955f",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -8701,25 +8530,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "b723dcd6e42f114c": {
-   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQaS13ekxkM2NTNmZoVEZPYS13WTE3dHZjREJ0N3lNbm03TVBJQUtaUXlaWDdwMTMwMkhTTWtwUjY5U3ZYdUY4Z3FYRjFiRWs1dnJwSS1TYkdWbFhzTXlKTkJQa2lDYklSRG9FRDJQbm4yV1NKTWNDYlRNNnZDSk1tcEI4aHhxdG14R0Q4a0V6U2J3SmpPLTU5c1hCNVBDbmpSNjBrS2pMYU5pdDN5a1ZFT21Sb0pZQTB3cDliMlZ3VURiRUgwQ051b1VNMGMwU0x1REhLZzctc1pyeDIzNUtsN3dKVjZ2elRNb19CQlZzS3ptZjVTby1FV0NCdnJVelZlNmtfSFp3ZHlHNVg4Qk5faXd5QVdWQUh5cWctQWtkQ1E4MUU2RG5RdkFnLXk?oc=5",
-   "summary": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus TradingView",
-   "published": 1796618134,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796643079,
-   "id": "b723dcd6e42f114c",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8c642e1f23560a81": {
    "title": "Bitcoin's nine-week slide gets a quantum plot twist (BTC-USD:Cryptocurrency) - Seeking Alpha",
@@ -36302,7 +36112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4ad0f34b9fe2801a": {
    "title": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now. - The Motley Fool",
@@ -61407,7 +61217,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "490bcf5ded6197da": {
    "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny - CoinDesk",
@@ -62581,7 +62391,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5f01a637a83875c3": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Motley Fool",
@@ -62671,6 +62481,167 @@
    "score": 0.834,
    "words": [
     "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d55e336d0f78917b": {
+   "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0hhM1F5UlhTbWNKVXdJTnhObHZOam1xRC1ITFR1SzlxWC1SUnJNLXZxTkNPZlF6dUZzTkV1djFqZHVWNVNpOFA4ZUlEUEhfX3IwTHB2NExfMVFZbTBTLXpEekJZREFySXFBaE11bFN2aEJVV2pQazhSZENUOXBXQjB2bkJiZVJaNlpjWXpJNGk5WXpIaXpfejY5QlNMZmZWTGJsRnJ5NA?oc=5",
+   "summary": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 Yahoo Finance",
+   "published": 1796788980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796791262,
+   "id": "d55e336d0f78917b",
+   "score": 0.678,
+   "words": [
+    "accumulation",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "738fda1466b2547b": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Tick Up While Institutional Crypto Demand Fades: Analyst Says You Will Not ‘Catch’ the BTC Bottom - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWkwxYW5OallyeVo0U2RZUng2TFdNcDZySGo2VmZidUdTbXVRTGIyX2JNZVo5TUoyS2lubk11YnF6dGYyRUpjS0g0bVMwT0tkNzNEN2UzbFRvbzNVWDBXZ0hjalExQmZSSHlYZTl6V3hOZjZKRHZybTBmLWstX0tkLVVsZ0F0M1piTXZRaFMzWmNBM3VyNGpkZVpVZTRDVmFhSlZoc1pKOE5Dd3dabWlzU0dWM09EaG5xVS1yeWdaYklRMlY1WW5CSFdlZC1GLTU1VVhOVGlfeDhPRWlTTV9pQmZlUlN1YmtvNDhpUV9Qd3JOTjNyZG85RWU1eHdHNkJIczY1VGpJQ3FmQUJqV2JFTQ?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Tick Up While Institutional Crypto Demand Fades: Analyst Says You Will Not ‘Catch’ the BTC Bottom TradingView",
+   "published": 1796786173,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796791262,
+   "id": "738fda1466b2547b",
+   "score": 0.537,
+   "words": [
+    "institutional",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fccf058e800cefe1": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbkJrQnE5SFhuWGJFN2xfT01Cd0FyRmtNM00xUlNBZEpQLUZ4MjVLMUZlRllTQ3hvajgyRFV3bm05OEFwaVVmbzJqZDlsc0lFWUpMbk1OSG5wYy1Ud3JfSnFPU2NsSjNSdWVlZFl6dF9Od2d6UGtQMzRiSlpIdGJZamJadXNVTkFjdU1ObnBYOF82Y25iMmU3T2szcUd5VExqY3Qxa216aVdwSnFyS3BNUUVyWThENnZEUk5Rak10dlZvYnhycE9SWDFKVUJBNTFGcExBVHY2WkZETVJWSnJYeTdSUC1hb2dYXzNadXdDZ21aZ0JjX0lIWEd6SWhzZHVMd1lmcWQtb0c0Zw?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms FXStreet",
+   "published": 1796790131,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796791262,
+   "id": "fccf058e800cefe1",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bcc08d2a1b8e60ff": {
+   "title": "STABLECOINS | European Bank Consortium Begins Ethereum-Based Euro Stablecoin Rollout - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Yc2g2dDZvdDloRktleFpTRDBic3NGT3RabkM2VVpHVG9JSHhPNFI0cXBZbTV4MEJib1QtNG1HQWF0b0F1Vzk5ZEpXM2ctZ2NWMHlqWE5iUmdhTnJ4eFRTWWxjbFdUOWIwTEE?oc=5",
+   "summary": "STABLECOINS | European Bank Consortium Begins Ethereum-Based Euro Stablecoin Rollout BitKE",
+   "published": 1796785245,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796791262,
+   "id": "bcc08d2a1b8e60ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84c92bec8ee914d7": {
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
+   "summary": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ Yahoo Finance",
+   "published": 1796788320,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796791262,
+   "id": "84c92bec8ee914d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2e7f9bcdbc42eb6": {
+   "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2VDVE1fNXBvYVRhRndMcFJacjlaSjNjZGhXd2hoQmRkemNKNGhDdWJEaDAyNkVtekJzVHVJY2EzRTNRV2h4dl9JZmlyUUkzSVk2U09YbkpOanIyTnVIeTRYTFRJdHBPMEhRSWhqVkhJVlZqeG9YVlQyNWI0b2dudC1xWmk1Z0o5YTFOa0lfbk0tckFvT1g1SmFJaWdoUVIxU1UxS002MW00UdIBrwFBVV95cUxQbUtYelhGT29LRTlQQUJ3ZEw2Z2xvVW1BbldxOUFUalRZWDJJZnNBdDJ6QVlBVjFoSzIwSFFOQlp5eVZhQ0FWUUc3Zks2WE4xWm5FRnJvME95dVlNS1huVUZUVDRYOFp3dEVfU2ttc1l6SGl2REs4dnZ1MmNIb1hrcHJyV3E1bnpHTGJtZ0VvWmlJeTU0Vi1veFVKVlFlYnlyd3VWYXo1MV9ZT1dQeFdr?oc=5",
+   "summary": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why CNBC",
+   "published": 1796773872,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796791262,
+   "id": "e2e7f9bcdbc42eb6",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5993f2a6e03a6912": {
+   "title": "Trump wants lowest U.S. interest rates as Fed is expected to hike - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TNkcwOGJ5d1RjSFpyNUJ4NksyZnA0cnZlLXlhb0Q2d3hpbmdxS21Jb2M4cGJrUHhSUHdoSlpoemY3UV94M0JxQnpWX085Tlk2dUd5d0ZrcUtfU3FXT1d3dTJTeGI4VGxlZE0tZ0k2YkhhMm81?oc=5",
+   "summary": "Trump wants lowest U.S. interest rates as Fed is expected to hike Quartz",
+   "published": 1796785009,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796791262,
+   "id": "5993f2a6e03a6912",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "536219d2bab01bab": {
+   "title": "Gold ticks up with Fed rate decision on tap - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTFPcnEtNnZ4eVhpNnVyMUt6UUZJdEQwaGJwc1BDeWRlX1pzS3N0TmZGQzNWVHJqZGRYVUhSQXZPeWk4czdFSVRnLUpqcjZZajhqUGloS19SeFVqdFFGSy1vQkV5eTBLQ0o5Rko0YXoyVEtQSWUtSnp0bUtjdVVNcHVWX2ZsaXN1TjljWUM2TTVXWGhoYnRNb0V0VkR4Uy1aWUZ0bTNwaUp2T0NpZVphOE96bw?oc=5",
+   "summary": "Gold ticks up with Fed rate decision on tap TradingView",
+   "published": 1796790060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796791262,
+   "id": "536219d2bab01bab",
+   "score": 0.221,
+   "words": [
+    "up"
    ],
    "coins": [],
    "macro": true,
