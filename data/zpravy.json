@@ -1,84 +1,5 @@
 {
  "articles": {
-  "b5227264762d10d8": {
-   "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
-   "link": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
-   "summary": "The Ethereum Foundation already backs a 2027 quantum-resistance goal, but neither that goal nor Buterin’s remarks set a date for a network upgrade.",
-   "published": 1796609879,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796610054,
-   "id": "b5227264762d10d8",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a0bfdd955ee22a44": {
-   "title": "Binance moves $15B in Bitcoin to new SegWit addresses - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oVnNMNGxwSWhKdFMySGEtZ2hxaGpPZ2lidEs0YWo1WExrdzdiTk1TZzdWNWMxYlJQMEhHT1cyS1RibkwtY08wYl91VzdQTHVvakpwRi1UY3k0bmc0UkVTTV92VTdfZmxXSVBQM0dSUkl3am84MXllOGl3?oc=5",
-   "summary": "Binance moves $15B in Bitcoin to new SegWit addresses Crypto Briefing",
-   "published": 1796609793,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796610054,
-   "id": "a0bfdd955ee22a44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5dc59d325ba28a7b": {
-   "title": "Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards! - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVHFhMk55UElCMmd2UGZEV0drMF9RcEltNk8zYV9YczJJMUFJY0V1RktjTVBVTXQwam9XU3hHNE9QX1ZVUUFkcG80SHFyN2FXLTR6b29TekU3Vnpid2tFMzhDWTNhOGlTR2tGN1FjZGVTY1Nvank3emp4LWR3eENNMTFLM3FfS3c?oc=5",
-   "summary": "Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards! Binance",
-   "published": 1796609649,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796610054,
-   "id": "5dc59d325ba28a7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8defe2ce995e8a54": {
-   "title": "Trump urges Federal Reserve to approve 'giant' interest-rate cut - upi",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWNZRURRVWo4QVJuV2lPMVhyelJSVG1zVUQxRkRXX1FNUUFSZEFLUXk5OHZSeGZYLTJScFVHaEZBTUk4cGx5MGdrZXp1WExQdG05OExMODdrMkllYjY0WVU5WUcxWXdjZU1Qd3g4T0dzVG1WZDZwUDFLUE5tRUFsUDBUSHFwVXBSclBTdFUyems4OHd1QS0zcmx6VXlmS2hpTTBvbHdKQ1Y2Z9IBrwFBVV95cUxPZndUM0dUNTV5dFpoNW83N1RhOVBQWTlJdzdWVXN3a3FOT1I1eHgzYXJLS2RaMElIRzUzYk1YS0c5U1RYbjRsRmlEaDlraUE5dktQMkV6RGZ4LVp0ODdRWnlzczRlcFQ5RmhRekFpVTlQbHJwamNfYy1aVVBydTh0V1hzT1VucTZ5djFCc0wxaWhuWk1LcXJhUEVjRm1lZWE2akItSGlZa0gwUHRPdmZJ?oc=5",
-   "summary": "Trump urges Federal Reserve to approve 'giant' interest-rate cut upi",
-   "published": 1796609726,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796610054,
-   "id": "8defe2ce995e8a54",
-   "score": 0.834,
-   "words": [
-    "approve",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ed768adac0f3c44c": {
    "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
    "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
@@ -98,25 +19,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0ce66bb2912ab683": {
-   "title": "Binance moves $15B in Bitcoin to new SegWit addresses - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0MxVFBPa1Zwb3NIV29ENWp2b0FBNUtjRmZqaWpGTUNyQXlmaWhMdWF0cEE2ejhKZkFieEppQ3NtU2lYQ1BEUXduQzUta1ZXb1dLZ0dtSkVCTFJiLXdCc3g5OVBYaGNQdTBnckQzN29CZjljRnppY001Z1MxV3o3ZFVURUlwMVZhQ2xaMlY5UFNkQmJneXdEbTJwTUt1MzQ0NVppVnVQY0xlYzc4SmZFSlJFV2FJSnJr?oc=5",
-   "summary": "Binance moves $15B in Bitcoin to new SegWit addresses TradingView",
-   "published": 1796609700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796611262,
-   "id": "0ce66bb2912ab683",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d88f816ba17f0d6e": {
    "title": "Ethereum Foundation Calls BN254 Curve Insecure - Blockhead",
@@ -3447,23 +3349,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d7970d2986155465": {
-   "title": "Gold slips towards $3,750 as traders reappraise Fed rate prospects - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkw2ZXhzOHoxWUJQcEhpNTZwUUNXYy1zalVpTDY4dkhJTjhJMDR6MktudTZlZDNITjhpRnZwZlVyUVZOR2ZFclcxaUhPeUNGbjB4SVdVSlM3dzVqT0xna0dLNnV6a2ktODFtQmlQbVM3czZpem9ISUZTaFVza242N2ZvLWtpMWVSU0ZMRjdvS21zc255WHZHRU1CXzdYMW84a0VwTE02VC10Z3RTdEVlei0zLVV5QjlYYWdMR1pXandCSDUyT2JEck1B?oc=5",
-   "summary": "Gold slips towards $3,750 as traders reappraise Fed rate prospects www.tmgm.com",
-   "published": 1796609958,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796624457,
-   "id": "d7970d2986155465",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cb9ca59a5adc079b": {
    "title": "Dormant Bitcoin Is Waking Up, but Only 9.7% Has Reached Exchanges - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeTRPQzJkNmVXQlhvWGJWOVJpb09LR3VtM1NLTzQ0M2FkTWlEZE16U25SdW5aNng2MkhUMkpCaUNUcVlQTk01eGNxblRmSVNwVXZJQV8wT2JnUVBzX000bDdZT3AtWFYtaEEtRFc0TlZsd2czTGtSYVZIYzM1bTVkS1g5VW5kdnk1aUZHNUFlbjB5ejQ3ZFJvRWtB?oc=5",
@@ -4839,25 +4724,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5736f8a6da48923c": {
-   "title": "Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards! - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXJUbUNxN2REbjZiNmxSYUVjQl9wa0xFd0xGaHpPMXhzWUwwWk0yUWFqZmo5ZjdxZ3psekF3N1pfVEFoZklCRUpvMGd1WUpseVE5RUE3R1FuYW5TMkdtcVV0T0NvOEYzaWVWS2pBM1NHTlkyckNmU1M1SWdRYjA3UG9ibjR5dTJjZjBzOFhaVGs?oc=5",
-   "summary": "Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards! Binance",
-   "published": 1796609649,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796628054,
-   "id": "5736f8a6da48923c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -13779,25 +13645,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "7869959eb15591c0": {
-   "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwbFVwR3FWenlCN1lSNHhYS2VhSzlNOUF1NTNTNXE3Y0RwckRrZE1RY2JmdGVDWFVJem81SXA3Yk9ZejRtQWlyN01Wa2xWOWUxaF9CMkFB?oc=5",
-   "summary": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796609593,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796647257,
-   "id": "7869959eb15591c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c2645bb264d73b6d": {
    "title": "Cypherpunk Technologies Tokenized bStocks Price (CYPHB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -35848,7 +35695,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0c12ffc70f2fd032": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 price floor holds as futures positioning builds, but momentum stays weak - blockchain.news",
@@ -52732,7 +52579,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e63675ab3349f341": {
    "title": "European Markets Close Weak Ahead Of Fed Rate Decision - Nasdaq",
@@ -62851,6 +62698,102 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "60f0ab6e1fff94f2": {
+   "title": "Bitcoin Gains Ahead of Fed Decision -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHY4cjVrT1BEd2t6bW9WaERlZGQ1ZGJfeW5jTzdRWTNrOGJYVGhXZWdwS09iZ0h0TXBFLTlYSnc4WDNkYWMzekNZZnFjeE83VHd1dVJIWXl0Tnlaek1uaUpUVllYSklCWjBxdzJzczQyUWlNZ0xmSTZ1SkJYN2pCTzZxYmJGeTdtYjhJYW5MdDE3X09sblE?oc=5",
+   "summary": "Bitcoin Gains Ahead of Fed Decision -- Market Talk Moomoo",
+   "published": 1796782143,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796782865,
+   "id": "60f0ab6e1fff94f2",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d26119197c3af4a0": {
+   "title": "DeFi Leads Crypto Sector Gains as SocialFi Falls 3.81% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mMjFrak5ZMGxNcWMydGRlTDh6TS1QM1NuQzNFb1k2UWpsakVtOXUzMXVxY1BScEozTTNPMjM5enhjQlg0d2lWOGJHazJUb01aejJpUEpsdVpxdw?oc=5",
+   "summary": "DeFi Leads Crypto Sector Gains as SocialFi Falls 3.81% www.tokenpost.com",
+   "published": 1796781840,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796782865,
+   "id": "d26119197c3af4a0",
+   "score": -0.0,
+   "words": [
+    "falls",
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd0781dc3b43b996": {
+   "title": "Whale Withdraws 141,929 Chainlink Tokens From Coinbase - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JVUpmOXJKNHVUekszejhFTmJhb2d5ckpMYVVpQXZoaWZrTG93OW9vSHBwQlMyWVZrQzREbGZQOFRDa1Q5X04tUW5KZGZZMmJMeERhdkxMNDFCZw?oc=5",
+   "summary": "Whale Withdraws 141,929 Chainlink Tokens From Coinbase www.tokenpost.com",
+   "published": 1796782200,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796782865,
+   "id": "cd0781dc3b43b996",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2583614cde1c8714": {
+   "title": "U.S. Opens Door to Crypto in Retirement Funds: New Rule for 401(k) Plans - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjRjSnpVZS1lUGJISUQ1Y0JNeTJnNXFoelBQN0RheHZOaVlOM05CbmpfV2JTZEdIOUVBU2wyemxmd2k5R1hZcUJzNElfZWc4UkhWRWVmMmlqcVJ6ODFqdVZoVi1xR2tLVUhRZmJVSV9hRXp1QkpVanl1cndhTDJVM0ZOMEhaZEtlWVRCVG5MOFkwSFZ4aWNtOGpSenZGaXE5MkMzMk5xYy1XbGM?oc=5",
+   "summary": "U.S. Opens Door to Crypto in Retirement Funds: New Rule for 401(k) Plans Koin Bülteni",
+   "published": 1796751312,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796782865,
+   "id": "2583614cde1c8714",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a15557066ceff41": {
+   "title": "Four Companies Sold BTC to Repay Debt After Bitcoin Fell; One Creditor Received 56% of Principal - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRHdiVHpJcHVWckxELWg1a19SMXBXZkRzT1d0VUw5UVFCUWlPR1p5eWJWdExpSTA0aFdfMm1QRWVmTXk5NTk1SVF0RHZpak01cmJkd0Y5clNjV2hVdmxYdmx6Wmo4b2VUR2kwOFJ5b2VNWExmUGVRVTRmMlB0ZG9Xekc5NmhoZHdNT2o3Mm51OFZpT2xsdU5MWEJBbjdpX3hwd2NzNVNPaVp2eW5Uc0pNSklhSXF5TFJnVHcxTzdEaGdWQXhfM1dQN1hlTTBNZw?oc=5",
+   "summary": "Four Companies Sold BTC to Repay Debt After Bitcoin Fell; One Creditor Received 56% of Principal Koin Bülteni",
+   "published": 1796708600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796782865,
+   "id": "6a15557066ceff41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
