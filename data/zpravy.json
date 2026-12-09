@@ -1,26 +1,5 @@
 {
  "articles": {
-  "cf3052d17f2966e7": {
-   "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
-   "link": "https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/",
-   "summary": "Debifi requires three signatures to release collateral on fiat and stablecoin loans, including when the borrower never signs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796633457,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796634085,
-   "id": "cf3052d17f2966e7",
-   "score": -0.8,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "4acf390b8d55077c": {
    "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds - CNBC",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXV2UHRVTmI4V0ZYdWpCcW1VVW56S29qSE8xUllYd1drdERWLVhoQTlaQnFpQXZJUHBpM0dqbXFxSE83dFVLbGNyb2F2WHl6N0tGUzVrcTBxdGV4ZTNBdEhmN283UHFndWc5MS1FYl9YclY5Rlg0VzZlWGZsNjI5ZnRna9IBiAFBVV95cUxQM3pDR1RDdHR2Z3NzWHRPN01QYlRKQVRKeUdkQUx2VVZRXzVUR3AwcWJOVUVuLTZBNGZQQjFVQ2cweWgwMmRLclZZa0JzMGlFZ0hOeHlwWDE4SFVpSjdnUzBWMVRCM3RDcnI0a2FHM0tMdzVPNldEWGNSdnJYWFNlcWF0Um5ZTHlK?oc=5",
@@ -41,28 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a8d9d39aa74dfddd": {
-   "title": "Bitcoin Recovers to $48,000 as Short Squeeze Fuels 18% Rebound - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTVktQl9ieU5nN0I3SFBZVjhLOWRDakhXWHhpaFlmWmhINUVWTTdXeGdaalVCQ2ZncllmelN3a2w1aTRGUXdiZGRPaVRHR1Y2NmNxdC01SW51TWU3R3QtcVlfSzUxVEx1eDJWU1p4dUNTNk1udGc?oc=5",
-   "summary": "Bitcoin Recovers to $48,000 as Short Squeeze Fuels 18% Rebound BigGo Finance",
-   "published": 1796633100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796634085,
-   "id": "a8d9d39aa74dfddd",
-   "score": 0.905,
-   "words": [
-    "rebound",
-    "recovers"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "340732ebaac6a89b": {
    "title": "Bitcoin ETF assets plunge 21% to $56B amid quantum fears - Crypto Briefing",
@@ -240,27 +197,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f5836056697e1ba1": {
-   "title": "XRP Price Prediction Dec 7, 2026 as Rebound Meets Fading Volume - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXotT2tqcnUzcGVRQnVwUmRWSmxQbTBhVDdfRHBWVkVSU2FaV3A1VURhaENOa0lOaTlPa1ctN2d2aHBSVkxSLW1PM3pHYzJ0Y2x0YTVJZ0NDZXR6YTg4VXF6aXJCWXFNd3dVY2Rxa1czemtsTnJFdk15NTVmWmZNWUluQkVwUUU?oc=5",
-   "summary": "XRP Price Prediction Dec 7, 2026 as Rebound Meets Fading Volume CoinGabbar",
-   "published": 1796632920,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796634663,
-   "id": "f5836056697e1ba1",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4c9fef73d0bef854": {
    "title": "DOJ probes Alice Huang under foreign-agent laws as Nvidia pressure mounts - Cryptopolitan",
@@ -2545,28 +2481,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4154c7e1d30beba8": {
-   "title": "Sberbank Launches Bitcoin, Ethereum and USDT Wallet in Russia - CoinTrust",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdElyZE9weGNJR2FvTjYzZGFsRHZ6b2lLNGc0ZUdRbV9RZmlaWmFEVy1rY2Q4Q2lGY05uUVpYT2tlc0g1YjVPdUVza2tGNTRIZmlEWTQ2bExDRHYwYl9PSV9zeHBaOXNETGJaQVkzaGZ1OGtXME1WTVM2Yk9yenlmR2l6OThXTG9hTnBvSFMtckFTd2F4UjFVeFlSd3hXaGfSAaQBQVVfeXFMTk1rUERjcVRiTGcyN0Q4RkhWLXg2OEQzMUR4eFBDZjdsd3RoZDd0MUl3QmVlTG9hRjdzWndZTnNDYlBGRlZDa29rWWYtMExhWEtVT0l3Zi1EWUVUcEdoYmRwSEJqZzZhWnNQeXNqSUdkcVByc005REN1Z2ttUWFJZndFTkRmVG83WG9nRnlRaUJ1Y0xjSGllX3NGVDNJVU00YWpxb2M?oc=5",
-   "summary": "Sberbank Launches Bitcoin, Ethereum and USDT Wallet in Russia CoinTrust",
-   "published": 1796632893,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796641292,
-   "id": "4154c7e1d30beba8",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -7879,25 +7793,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "c125a351b2aa7694": {
-   "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2VRSkV2SU9ST0dVeHRPalhDX05zVFFHWFVJUVk5bENzekZ0VmhwaVE5bjVNOXJGRHpEQ3ZlYkpDMTlrclI3WGdZWFNVLS1Ga00zaDBZWks2ZVFXZmVNeHREQUkzREw3OEhlTVBjbjI5WjdENjFtSjVZcUY1R1ZzbElDRTIxNXE5S3ZGdDB3VDdEMWFBY3JQY205amlGTFR1bTRmQnU0aWFZU0HSAbABQVVfeXFMT25qbHFjUUxNbEZoRDZtanlweVByVnBQN1l1dVMzaHJHN3M2cmpIVzlBcFZvSHE1X3FxTkR0RklOa28zenM1UHNaUGFRNnduN3I0d1BxUEJwRDFfZlpyc0RBQTl4d0FPbHNLXzR1UjFDR0NTUmVLaVdrRkdqM1lmTGNZV1AxVTlWZXJvblpfUHJQdHNuRU9KeDZORElyNmZJa0FFSzZiM1dqU1Z2b1BsOEM?oc=5",
-   "summary": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal Coinpedia",
-   "published": 1796633089,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796650277,
-   "id": "c125a351b2aa7694",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "fe2fb882b25840d3": {
@@ -49267,7 +49162,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "189a02a8ce72022f": {
    "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap - Bloomberg.com",
@@ -51658,7 +51553,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dd05efdc67642ab2": {
    "title": "Crypto exchanges squeezed by regulation and crypto winter - 디지털투데이",
@@ -61143,7 +61038,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d30b2aa68fdcf281": {
    "title": "Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? - Invezz",
@@ -61278,6 +61173,154 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "f6ab601cb585b412": {
+   "title": "Strategy Expects Bitcoin Quantum-Security Upgrade Consensus Within Weeks - Strategy (NASDAQ:MSTR) - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEhzdHlWNmxuaTlFamNyV2dCNWxZSDJfSFAxRXA1Y25vVVNlM0xZT0dFeFJLcHhIeDF1TTBHUnhkTC1mVFhVekpHV3FOX0pkdlJkVEhsaDE3LWNuVml5ek41ZG9pbUVGek10ZFVIVEVCOEVBY1l6aEYwOFplRlZ3aFBaaVZvYlBNSmsxZ2lZcVd1REJlMjAyOF83aXdIWEtvVFlJTkZn?oc=5",
+   "summary": "Strategy Expects Bitcoin Quantum-Security Upgrade Consensus Within Weeks - Strategy (NASDAQ:MSTR) Benzinga",
+   "published": 1796805738,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796806259,
+   "id": "f6ab601cb585b412",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6488d06252de073": {
+   "title": "Ethereum Foundation Makes Quantum and AI Defense Its No. 1 Priority: Are ETH Wallets at Risk? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0w3VzB3VmFvWWh2eDFOc3JFU2YxMG8zdkdkaTNBRi1XOFFIMlJEZzZST3lVZW14Y1pXX3BrMDREVGJCcnRic1dpWjBvMGFmbFBoNXdxc2FyY2lZemtqS2ZLM1RBMG5Dd3BJSXpnajZRU1g2QUJMZ0tIS2tmak50SHNaUQ?oc=5",
+   "summary": "Ethereum Foundation Makes Quantum and AI Defense Its No. 1 Priority: Are ETH Wallets at Risk? CryptoRank",
+   "published": 1796805972,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796806259,
+   "id": "d6488d06252de073",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ccfe353d3aa09589": {
+   "title": "Qivalis Launches EURqi Stablecoin on Ethereum Backed by 37 European Banks - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wS0VRb2JiUHFNUEZKZzZ3cmFqMEJnb0VJZ1JqMEJkaXFpczQ1TmRtbmJuMFFfcUVrTTJidEdaYXlScEo2bWhKUF90YXRYUEFURTdIUWRGZjJuQ0U?oc=5",
+   "summary": "Qivalis Launches EURqi Stablecoin on Ethereum Backed by 37 European Banks FF News",
+   "published": 1796805699,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796806259,
+   "id": "ccfe353d3aa09589",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e6704ea0a2c2158": {
+   "title": "Solana prediction market Proto raises $5M seed led by Multicoin for leveraged metrics trading: The Block - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xZmE3MWM2cnRUblhkXzRobVYtOUh2LVE0UkVLeGJ5OXV4cnc5UndrYUQtSGtvSmo2ellPZjk0TmV5UWdjTVlMNFU2dk9SX21qMWFINmtxMFluay1OQjVDc2JsT0tVTlZNc3JiXzlFWQ?oc=5",
+   "summary": "Solana prediction market Proto raises $5M seed led by Multicoin for leveraged metrics trading: The Block CryptoRank",
+   "published": 1796802563,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796806259,
+   "id": "3e6704ea0a2c2158",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfea95468193519b": {
+   "title": "CBRS Stock: Will Nvidia Collab Help Cerebras Challenge the Chip Hierarchy? - CMC Markets",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM1BMVGpJVXJSRy1hc1lCa2s3NDZzSGM0ZmIwbklweU1vMFRKOGs3VUtMWVhmVnVTUERBdldvN0dRNU5wM0ZieDhqMV9uZ0hiMVRXdGoxOGJWYkFyUzVhTVM1VkJCMlhvWTFQX2Q4VnVZcUNvRnFIeHBEMXlOTlA1ZE41Z0paVlU3NUkwaUlrTGlRaml4ZUNOZ1MzWGFMNW5rSno3V2RmOWRyOFRpWGJZ?oc=5",
+   "summary": "CBRS Stock: Will Nvidia Collab Help Cerebras Challenge the Chip Hierarchy? CMC Markets",
+   "published": 1796805795,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796806259,
+   "id": "dfea95468193519b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09eabe69ca0e7020": {
+   "title": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTA?oc=5",
+   "summary": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision PBS",
+   "published": 1796762852,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796806259,
+   "id": "09eabe69ca0e7020",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a461c3e02d77d4b6": {
+   "title": "Gold Trades Steady as Investors Await Fed Rate Decision - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeE5ZYzBPSmNsWnV3eWxaYmJDTGZLc2xTalBOdmJFVGp3WjhDZWRrNThKN2JZb1BzSC1mai1BZTBmblNQSm0ta0FQZDdUbVhqYW9BVGFTOC1JSlJqdVNVZ0tMWmJzby1ZRW1LRTlGRkdNNDdTMEhQaldSMkJQZXdmSWdNMGRxaThEM3UwcjZ3R3dYTGJORXprRmZDbF8?oc=5",
+   "summary": "Gold Trades Steady as Investors Await Fed Rate Decision ASHARQ AL-AWSAT English",
+   "published": 1796805540,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796806259,
+   "id": "a461c3e02d77d4b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "133b75360d618c76": {
+   "title": "FX Daily Snapshot - MUFG Research",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sX3JtMHgzNlIzS3dPOHh2enpraHVPMkticTFSSTY5UUZMTW42bktpdmJ1WHM1VWxIcnhHM2d2YlR2a3BPY19XTGcyVHdaT2JfUmgwX1hSRF9sZEJITkt6aFd0SXZEbWhMVEUxLUU0VUloV0ZjOEE?oc=5",
+   "summary": "FX Daily Snapshot MUFG Research",
+   "published": 1796805965,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796806259,
+   "id": "133b75360d618c76",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
