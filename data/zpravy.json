@@ -1,64 +1,5 @@
 {
  "articles": {
-  "4acf390b8d55077c": {
-   "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXV2UHRVTmI4V0ZYdWpCcW1VVW56S29qSE8xUllYd1drdERWLVhoQTlaQnFpQXZJUHBpM0dqbXFxSE83dFVLbGNyb2F2WHl6N0tGUzVrcTBxdGV4ZTNBdEhmN283UHFndWc5MS1FYl9YclY5Rlg0VzZlWGZsNjI5ZnRna9IBiAFBVV95cUxQM3pDR1RDdHR2Z3NzWHRPN01QYlRKQVRKeUdkQUx2VVZRXzVUR3AwcWJOVUVuLTZBNGZQQjFVQ2cweWgwMmRLclZZa0JzMGlFZ0hOeHlwWDE4SFVpSjdnUzBWMVRCM3RDcnI0a2FHM0tMdzVPNldEWGNSdnJYWFNlcWF0Um5ZTHlK?oc=5",
-   "summary": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds CNBC",
-   "published": 1796633676,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796634085,
-   "id": "4acf390b8d55077c",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "340732ebaac6a89b": {
-   "title": "Bitcoin ETF assets plunge 21% to $56B amid quantum fears - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43U0l1N1U2NFFpWVo5ZWtISXJHdmx0LV9wQjdHSW94SlQzMzJKZW9MSko2N0dfNW8wbWJOYV9VRGV1TEFQUThGZDh0aVhLenlYY0cyeGlzQk16ZFE4WkJyTU9RMl95ZFNEZkE3UzM1c1JKMzlwRGc?oc=5",
-   "summary": "Bitcoin ETF assets plunge 21% to $56B amid quantum fears Crypto Briefing",
-   "published": 1796633522,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796634085,
-   "id": "340732ebaac6a89b",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "d70c4335098129cd": {
-   "title": "VanEck Research Chief Urges Crypto, AI Industries to Unite Against Potential US Curbs on Encryption Research - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ORVVrcE42a2g4cWthUnlLQmVQRFNNNi1sZ19MdGxHVHZxSGRyZEpsQXJaWEtXVWEyZjdNSFlaNXZKZC1sZng5VWNUWElYUWVyemxQcg?oc=5",
-   "summary": "VanEck Research Chief Urges Crypto, AI Industries to Unite Against Potential US Curbs on Encryption Research bloomingbit",
-   "published": 1796633858,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796634085,
-   "id": "d70c4335098129cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6440d89981eb911c": {
    "title": "Upbit Opens Korean Won Trading for Starknet’s STRK",
    "link": "https://thedefiant.io/news/cefi/upbit-opens-korean-won-trading-for-starknet-s-strk",
@@ -90,46 +31,6 @@
     "rebounds",
     "up"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c637f5df78691dd4": {
-   "title": "Bitcoin Plunges to $41,000 on AI-Discovered Encryption Flaw, a 3-Year Low - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1OGJlZGpRWDVRbC1tZ1NfalQ0MlBLNW41eUdpLS1vMElFN3JuMEFPMWZoTUVqQjV3eXNNaE5Md2t1S2dtNTE4NzZQQmMycDBoVXVublNxZl92M1ZtM19xejBBZEJMUHBIdTdGSVVEVEVqYjBhelE?oc=5",
-   "summary": "Bitcoin Plunges to $41,000 on AI-Discovered Encryption Flaw, a 3-Year Low BigGo Finance",
-   "published": 1796633760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796634663,
-   "id": "c637f5df78691dd4",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62a8a98d9e1fedd2": {
-   "title": "Bitcoin prepares for ‘end-of-the-world’ trade as AI comes knocking - AFR",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEZZVERoTkhfNENmQlZFR2h0SXUxUl9FU291aVdsNUk2OUh0cDFsWmVfb04zZ05JUHF0Z2ZrX2hzYkxTSVJHeDlOeVdYRHo0RVFfb1pjNDQ4dTZSUHkyVzhIY1hzb3N1cDhxajZmTDVWd3haSkVVZzdwOGctOVFGS19CNmh1UFk0UG84a1dBVGpmSV9HaGZQd29tUldobm0xVVVxZXlJT1Y1a0VsVzJSWHcyN0VndkVnUGZEaTFtbnU?oc=5",
-   "summary": "Bitcoin prepares for ‘end-of-the-world’ trade as AI comes knocking AFR",
-   "published": 1796634000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796634663,
-   "id": "62a8a98d9e1fedd2",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -235,27 +136,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "38b7fcbcafd84417": {
-   "title": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnNIemJhYWM5dGQtRW44cUN3Mm5TaWRlclB2Umk2YzZqXzNYbEpfbFJid0JmTUNTeVhNcFZNUlpJMkhPWEFxNDYtOGtFQVk2YzBGS2dGOEx0ZnN6R0FsRFd6T0NtTnNaLUdQWGNFMF9nZ0o2bWZGYnA1Mkc1a0d3ZnNSWWN0ME5S?oc=5",
-   "summary": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt Yahoo Finance UK",
-   "published": 1796634000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796635258,
-   "id": "38b7fcbcafd84417",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "59324034247fa334": {
    "title": "DDC Enterprise posts $69.6 million Q3 profit on Bitcoin gains - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTQtdGFlTGVPMjQ4SkpCY2tnVHhTNDJzRmJwWEUxZm9MTDhkYmd3OGo2NXpHQkkteTZ3QWRROVFjOW1QZ3VyNmpvR3FPRXBjZUtVS0Z4aDZjNFlWTzlqX3BIRjFLamZLc3gyRE9Kb2dBZEVXQlZSVnlhUTR2RXRnVDNNdEZ0WElfOGFvcjVsaEduTW44VUMzUGZzbmw2amtnSXhCR1NmLVRRQXVoMEwzV0lCZm1rMmFWR0FVR19RQ3NFN2s?oc=5",
@@ -296,23 +176,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ed4bd20ed0fa1e8": {
-   "title": "INK Network Phase 2: 33.33% Payout Ahead, but Is 10X Realistic? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3UxNFE2aXVvU0JxaHg1VDM4X3hQSXItdjJvcFZrTzlJaG5RVVo0UWQ0Y0t4UWJqSl9tYlVJdWZEeHpxMFd0QVU5M1JXT1Bkc1NDbmlzZ2VYLU1Qd1IzeG9tcjlsTmUxZEExY2JGTExzZjh2QWtMRlMwWVRLSldaTDhkR1JPYmYyNExnaQ?oc=5",
-   "summary": "INK Network Phase 2: 33.33% Payout Ahead, but Is 10X Realistic? CoinGabbar",
-   "published": 1796634000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796635258,
-   "id": "8ed4bd20ed0fa1e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -412,23 +275,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c25e5857b7cdbb86": {
-   "title": "NVIDIA CORP (NASDAQ:NVDA) Looks Like a Decent Value Stock Backed by Quality and Growth - ChartMill",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX281N1Y3WGYzaXkxLTRESXRLSHNWeGkzbGk1VUsxLUZRazNHRzNTd0k0MjZFWXdHeVZvaF9iSnRLaUlLd21pM05HMjFIREE1T3RfdXE3YzR4OEJOclh6TkpQRlVyUkRIa0wtSnk1WE1mSC1oWU90MnJ3amFHeHA0bWt5WXc0a3ZMbWx5cVhiaElmeDdzMFdubGJ5RDVJZVJabEo1ZXl6SlRFVkhNVzdMNTJoQk9LQUlNTDlZRXRXZWVXendBMngzZ3pxNk9SaDhF?oc=5",
-   "summary": "NVIDIA CORP (NASDAQ:NVDA) Looks Like a Decent Value Stock Backed by Quality and Growth ChartMill",
-   "published": 1796634065,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796635878,
-   "id": "c25e5857b7cdbb86",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -733,25 +579,6 @@
    ],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b9378e4f34faedc": {
-   "title": "Avalanche Price Prediction: Can AVAX Reach $6.73? Droplinked's Trade Finance Push Is a Test - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd19tTlR5bmxNenhscFBIWjQ2T1UzNVhNR2FGel9yZzltUmg5c0tET1ZnR2lER0lucVY0MlJndVBBa1A2MXNqdlJfeHlCLXBxMkVGaXNCS3IxQkVNQ244UnM1dlpPNVBWZlhMTXEtVjhwZWJIUHhneDRUeV9tQm5tQ2tKcWZ2RF9NRnV5UXRFQ25IdDNzU2hmYXRpVUlFal9HT01PYVVkdE9HZmJUVG9FSWlOc1UtcTM1TUtMQk1R?oc=5",
-   "summary": "Avalanche Price Prediction: Can AVAX Reach $6.73? Droplinked's Trade Finance Push Is a Test CryptoDaily",
-   "published": 1796634000,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796637061,
-   "id": "8b9378e4f34faedc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -1088,27 +915,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "352962ce4d042973": {
-   "title": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOWFYUzY1U2FhaGdidlpLWEtYQm9TSnctVGktRFY0bHFVcjN2Zm9MTzlzOURWZ1poQVRycUNzX1k0ZHNBOFlSa1ZYTFVPOThHX2NTcUZya1NVV2R3OEhmVEpXb0tXODRjaVRzem9kYlJCQ0h6RENsYWpfdWVEd1RmajhqUWYyT1lxVktlUm5UZ1ZmSE5xN3JxRkxNdVlZLUx0b0Y5d1ZVc1hiWVRSbC1wYVQ5OS1xeUtMOXg5T1lnalNDX1dCSFJEOVR1SQ?oc=5",
-   "summary": "Smarter Web shares fall as Bitcoin sale clears Coinbase debt Proactive financial news",
-   "published": 1796634000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796638259,
-   "id": "352962ce4d042973",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d21c64bf27a4f4a3": {
    "title": "Dormant Bitcoin Wallets Move 43,079 BTC After 7 Years, but Where Is It Going? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDNMSEZEbnZHN2ZmMUYzOXlxeUZTMjRjRm1GM1F4czR6Rl9PMDVmR2IyUFBTVHRMMEk0d1k4bHJQLVJZczdrNXJMTUFWVHRyUFVDM0tNZUp5cWR4TXotX3pDeUljTTc1a2haamp5RktXLTNLaFctblRjdWF1cGpYVGpTU2ktRy1xZXZvdmdqYVRqQ0ZHNTlTNFZCakNxTTRGSmpIWNIBqgFBVV95cUxQaEFvdWN3UjlQVEFEWXd5di15OEVHUnJTbnhPdDhTUG5aTV9QUXMtUVoweDRhZ2RvMzA2X05FcGJqMkpUZUd2NUZCQlRaZVEzSlQ3MEN2UGEtOHpXNkFUVEJMdzRrNzY1U0lSSE1LeXdXT2tEaEJNdlBUbWxnMjVWVHd2YV81T0ZPMkcyU3RfQmNfLXN0RkVuc3N6VFUtNXUweUFId19DLXQ5Zw?oc=5",
@@ -1277,23 +1083,6 @@
    "words": [
     "falls"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9e5d0a90f9293485": {
-   "title": "European stocks slip as Nvidia disclosure raises investor concerns (EUR:USD:) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNV95MzZkV0V0ZkItRHNGaHRfU1FFVDJOYlBRVlNqNUVpUGZqT1kxeUl4SWVPZDRzcEozNW5aZGg1QXY3NFFJUTNveF9ZN2JaUFdaYVczcjVsaU1VZnBQWmRZSGJDbVFfQ0ZOeWVRTzR4QXNEaTh3bS1Id2RZdFYtSVpVWTFsWUlhemJMYTBqaUY0T1lSNFpTd2h1ZmtuUGcyV1UtYVl2NA?oc=5",
-   "summary": "European stocks slip as Nvidia disclosure raises investor concerns (EUR:USD:) Seeking Alpha",
-   "published": 1796633670,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796638259,
-   "id": "9e5d0a90f9293485",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1653,27 +1442,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a0c1e85afba0f7ff": {
-   "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXV2UHRVTmI4V0ZYdWpCcW1VVW56S29qSE8xUllYd1drdERWLVhoQTlaQnFpQXZJUHBpM0dqbXFxSE83dFVLbGNyb2F2WHl6N0tGUzVrcTBxdGV4ZTNBdEhmN283UHFndWc5MS1FYl9YclY5Rlg0VzZlWGZsNjI5ZnRnaw?oc=5",
-   "summary": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds CNBC",
-   "published": 1796633676,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796639478,
-   "id": "a0c1e85afba0f7ff",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ad93acbfea6ac739": {
    "title": "Bitcoin: The mysterious message from Saylor reignites speculation about Strategy - Cointribune",
@@ -11443,23 +11211,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c59d27914fc265b1": {
-   "title": "Gram (prev. Toncoin) Price Today | Live GRAM Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96ZVRUdEVLUEV0RFNVYXJ6T2lXSV9NMGVrYW5INEg1My1KdHRwRUF3ZDRNZEo0VXBDVWRjc0paM3dwWW95QnlOWHduMkRQS3ptRVE?oc=5",
-   "summary": "Gram (prev. Toncoin) Price Today | Live GRAM Price, Chart & Market Data Binance",
-   "published": 1796633856,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796658061,
-   "id": "c59d27914fc265b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "2e244daa6ca8669e": {
    "title": "Altcoin Projects Backed by Binance Labs: Updated YZi Labs Portfolio List - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvVXdoczRXZFZWcS13NXdWT1dleW1RbWlkN3Z2dnNRYVQ0dlFaNmdLV1U4bmlvSzF3c0dCdEpaM1dJYVBQMjhqbkdOYThCR2JUTWFrQ3JGN3JxTE1iM1B4SHlnZXh6NkE4NEJXRk9TOEJ4VGg5Q3hsWmgtUQ?oc=5",
@@ -12066,23 +11817,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7f3c3798ed22635": {
-   "title": "Stablecoin Payments And The UK Crypto Perimeter: What Has Changed? - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQkM3bXBWQzZFeS1NcXplWHBqYnRUMk1qeElnXzJrNGIwZDRyVkJiUk5tYmZMTlpRNFM0bDRUV2hncTFVVEtzSmFpa053ZzZIWHhWNDhrbUZhVmY3NWxCbENQY2g3R1B2MTNPV1k4OWhNdnpqNmxrR1A3R1hmU3lkRzFJZy1qZTRac191SzRKM3F4U1RnUm9OWGpnV2VRRHNyT2hCUWlUZUhXTEF1cm9SY3ZFbU0xVUxIaUxlNGJoN3o3cXVMUHBiZWNUeGtvY0lDWGtn?oc=5",
-   "summary": "Stablecoin Payments And The UK Crypto Perimeter: What Has Changed? Legal 500",
-   "published": 1796634091,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796659285,
-   "id": "e7f3c3798ed22635",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -51514,7 +51248,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "960a515bb30c52ef": {
    "title": "Ethereum vs Solana: Which Has Historically Performed Better in December? - 24/7 Wall St.",
@@ -61320,6 +61054,70 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2886c039be006519": {
+   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
+   "published": 1796806599,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796806902,
+   "id": "2886c039be006519",
+   "score": -0.537,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20e1b6051124845b": {
+   "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+   "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
+   "published": 1796806865,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796806902,
+   "id": "20e1b6051124845b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a9530938684153e": {
+   "title": "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
+   "link": "https://cryptoslate.com/wall-street-is-buying-bitcoins-historic-crash-but-the-fed-could-ruin-the-rebound/",
+   "summary": "Systematic accounts sold crypto as institutional brokers and banks bought on Talos, while one session of Bitcoin ETF inflows offered a separate sign of demand. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796806247,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796806902,
+   "id": "0a9530938684153e",
+   "score": -0.173,
+   "words": [
+    "crash",
+    "inflows",
+    "institutional",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
