@@ -149,12 +149,10 @@
   "LINK-short": {
    "coin": "LINK",
    "direction": "short",
-   "since": 1796801473,
-   "until": 1796808673,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796844676,
+   "until": 1796851876,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
