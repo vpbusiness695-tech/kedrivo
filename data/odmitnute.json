@@ -2,62 +2,120 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 145,
-   "coin": "LINK",
-   "direction": "short",
-   "entry": 7.33,
-   "sl": 7.448752375378175,
-   "sl_initial": 7.448752375378175,
-   "tp1": 7.151871436932738,
-   "tp2": 7.092495249243651,
-   "tp": 7.092495249243651,
-   "qty": 74.75551306127959,
-   "qty_open": 74.75551306127959,
-   "risk_usd": 9.65,
-   "notional": 547.96,
-   "entry_ts": 1796848276,
-   "checked": 1796849471,
-   "reason": "„Chainlink falls 16% as liquidation risk builds near $7 - Crypto News“; sentiment LINK −0,25 (5 zpráv za 24 h); trend: cena 7,330 $ pod 50h průměrem 7,334 $; RSI 14: 43",
-   "quality": 65,
+   "id": 146,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1493.03,
+   "sl": 1469.9045379216263,
+   "sl_initial": 1469.9045379216263,
+   "tp1": 1527.7181931175603,
+   "tp2": 1539.2809241567472,
+   "tp": 1539.2809241567472,
+   "qty": 0.7659472429845745,
+   "qty_open": 0.7659472429845745,
+   "risk_usd": 19.3,
+   "notional": 1143.58,
+   "entry_ts": 1796846484,
+   "checked": 1796846484,
+   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,02 (77 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 454 $; RSI 14: 55",
+   "quality": 71,
    "trend_ok": true,
-   "suggestion_id": "155",
+   "suggestion_id": "153",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.92,
-   "last_price": 7.404,
-   "sign": -1,
+   "unrealized": -0.8,
+   "last_price": 1493.03,
+   "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
    "config_version": "v6.0",
    "costs": true,
    "max_hold_h": 24,
-   "quality_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink falls 16% as liquidation risk builds near $7 - Crypto News",
-   "fees": 0.273979,
-   "slippage": 0.109592,
+   "news_source": "Google News: solana",
+   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+   "fees": 0.571791,
+   "slippage": 0.228716,
    "funding": 0.0,
-   "funding_ts": 1796848276,
+   "funding_ts": 1796846484,
    "trailing": false,
-   "atr": 0.0791682502521164,
+   "atr": 15.416974718915752,
    "shadow_rules": {
     "A2": {
-     "ok": true,
+     "ok": false,
      "why": "denní závěr pod 20denním průměrem"
     },
     "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.0 ATR"
+     "ok": false,
+     "why": "BTC za 4 h -1.4 ATR – nelongovat altcoin"
     },
     "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 19.3,
    "source": "neplatny",
-   "reject_reason": "cena je nad 50h průměrem"
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  },
+  {
+   "id": 147,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 49635,
+   "sl": 48911.70105069438,
+   "sl_initial": 48911.70105069438,
+   "tp1": 50719.948423958434,
+   "tp2": 51081.597898611246,
+   "tp": 51081.597898611246,
+   "qty": 0.02436191756128352,
+   "qty_open": 0.02436191756128352,
+   "risk_usd": 19.3,
+   "notional": 1209.2,
+   "entry_ts": 1796846484,
+   "checked": 1796846484,
+   "reason": "„Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation“; sentiment BTC +0,07 (164 zpráv za 24 h); trend: cena 49 873 $ nad 50h průměrem 48 551 $; RSI 14: 54",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "154",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.85,
+   "last_price": 49635,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
+   "fees": 0.604602,
+   "slippage": 0.241841,
+   "funding": 0.0,
+   "funding_ts": 1796846484,
+   "trailing": false,
+   "atr": 482.19929953708305,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
   }
  ],
  "closed": [
@@ -9155,6 +9213,70 @@
    "gross_pnl": -17.52,
    "pnl": -19.3,
    "r": -1.0
+  },
+  {
+   "id": 145,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.33,
+   "sl": 7.448752375378175,
+   "sl_initial": 7.448752375378175,
+   "tp1": 7.151871436932738,
+   "tp2": 7.092495249243651,
+   "tp": 7.092495249243651,
+   "qty": 74.75551306127959,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 547.96,
+   "entry_ts": 1796848276,
+   "checked": 1796849471,
+   "reason": "„Chainlink falls 16% as liquidation risk builds near $7 - Crypto News“; sentiment LINK −0,25 (5 zpráv za 24 h); trend: cena 7,330 $ pod 50h průměrem 7,334 $; RSI 14: 43",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": "155",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 7.404,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink falls 16% as liquidation risk builds near $7 - Crypto News",
+   "fees": 0.552397,
+   "slippage": 0.220959,
+   "funding": 0.0,
+   "funding_ts": 1796848276,
+   "trailing": false,
+   "atr": 0.0791682502521164,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je nad 50h průměrem",
+   "exit": 7.448752375378175,
+   "exit_ts": 1796850060,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.88,
+   "pnl": -9.65,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9980,14 +10102,14 @@
   ],
   [
    1796847060,
-   1987.88
+   1984.15
   ]
  ],
- "next_id": 146,
+ "next_id": 148,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796849471,
-  1987.88
+  1796850094,
+  1984.15
  ]
 }

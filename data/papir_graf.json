@@ -16,15 +16,15 @@
    "risk_usd": 11.66,
    "notional": 675.18,
    "entry_ts": 1796847060,
-   "checked": 1796849471,
+   "checked": 1796850094,
    "reason": "„Ripple sees corporate treasury and stablecoins as next wave of institutional adoption - 디지“; sentiment XRP −0,04 (24 zpráv za 24 h); trend: cena 0,8080 $ nad 50h průměrem 0,7983 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.52,
-   "last_price": 0.8104,
+   "unrealized": 6.71,
+   "last_price": 0.8166,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 11.66
+  },
+  {
+   "id": 46,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 456.07,
+   "sl": 450.57113970343977,
+   "sl_initial": 450.57113970343977,
+   "tp1": 464.31829044484033,
+   "tp2": 467.06772059312044,
+   "tp": 467.06772059312044,
+   "qty": 1.8824949669726818,
+   "qty_open": 1.8824949669726818,
+   "risk_usd": 11.55,
+   "notional": 858.55,
+   "entry_ts": 1796850094,
+   "checked": 1796850094,
+   "reason": "„BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly“; sentiment BNB −0,04 (4 zpráv za 24 h); trend: cena 456,07 $ nad 50h průměrem 451,18 $; RSI 14: 51",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.6,
+   "last_price": 456.07,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly",
+   "fees": 0.429275,
+   "slippage": 0.17171,
+   "funding": 0.0,
+   "funding_ts": 1796850094,
+   "trailing": false,
+   "atr": 3.66590686437349,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.2 ATR – nelongovat altcoin"
+    }
+   },
+   "base_risk_usd": 11.55
   }
  ],
  "closed": [
@@ -3415,14 +3467,14 @@
   ],
   [
    1796847060,
-   2310.78
+   2315.37
   ]
  ],
- "next_id": 46,
+ "next_id": 47,
  "streak_reset": 1796753040,
  "pause_until": 1796839440,
  "equity_last": [
-  1796849471,
-  2310.78
+  1796850094,
+  2315.37
  ]
 }
