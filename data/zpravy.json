@@ -1,45 +1,5 @@
 {
  "articles": {
-  "a370f6cfe0c42017": {
-   "title": "Ethereum Developers Propose Quantum-Resistant Signatures, Detail Validator Cryptography Shift - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tREhSbENyQVJxVWZsSEd6YXVGS2ZUNTVORTMxNzV3aEloa2NjVV9yYmVCOFBTZTItSWpCcU13Z1BCdlMwRnRwMmNBTF9DV0J2V0JIdQ?oc=5",
-   "summary": "Ethereum Developers Propose Quantum-Resistant Signatures, Detail Validator Cryptography Shift bloomingbit",
-   "published": 1796689031,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "a370f6cfe0c42017",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a8748a4786dce19": {
-   "title": "Can Solana clear $62.29 as its daily trend stays bearish? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNUtDNUFiVk9GWW9TcHZMT25INTY1OXY5c3VGOWlod3pGcVg0RXB4dUZLczFBNTNqUm1XeVZuZF8tb0YzS25pazZVblJwN0g2SExGTWFVSzFHVjQ?oc=5",
-   "summary": "Can Solana clear $62.29 as its daily trend stays bearish? Cryptonews.net",
-   "published": 1796688939,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "0a8748a4786dce19",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "69c7f1604f0797a6": {
    "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
    "link": "https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs",
@@ -76,25 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "addac915d42fb942": {
-   "title": "Chainlink moves to add post-quantum cryptography to DeFi infrastructure - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VamJZREx5dGp1NnNuZGRGbnBkbVpXU2hkNlQtT1FqN1h3b0FFay1zUHU5VVJKeDFVZ3p2b0lHV25XZXNYMmRvOTZFX0RTeVM3WkhxV3N2R1dnTDI0RlplMmRHVHZNX2lrS2p5SGFEQVh0MXVES2xR?oc=5",
-   "summary": "Chainlink moves to add post-quantum cryptography to DeFi infrastructure Crypto Briefing",
-   "published": 1796688959,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796689867,
-   "id": "addac915d42fb942",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38ba0c7556442a56": {
    "title": "Vitalik Buterin Details Why BN254 Is No Longer Safe - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXJhMGpzNjczdXllcDFOT21VUEJoM2ZzUU5oaVZZanZmTmlpQmRsd0EyUnkxdXFnZ3FjZ256VnpfT0NoeHNBWWFwMVRhWnN1VXhjXzlCeDZxN09UWGIyVmtQX0xoTk95NHpPQnA4MzFNX2c2aDZ3cUZwVlBhZzRJZ1ZDMmZ0MXRHbnlteEVnaGZNM2s?oc=5",
@@ -111,61 +52,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "154af75ef1b4af74": {
-   "title": "Chainlink’s Post-Quantum Security: Keeping DeFi Safe in the Age of AI and Quantum Threats - Chainlink",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zYWlXNklKT2FKLS16b0RGNUVqT0xhMGc2ekt4dXdJa3ZaM0I0NUQwbUYzVVBOODMyY3ZMY0NpOW5veVVXMUN2T2RGeDI3UG41RTlYOTJ2T2o?oc=5",
-   "summary": "Chainlink’s Post-Quantum Security: Keeping DeFi Safe in the Age of AI and Quantum Threats Chainlink",
-   "published": 1796688674,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796690472,
-   "id": "154af75ef1b4af74",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b82d387323479e2e": {
-   "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVmJ1Slk1bFNqb294dnpzNGNaU2ZOR0ltWm0yU09LSVdNMmgxam1XSXc4cXlRR19IUi1zUE1sWmlnZm9tZm1zLW1EOXJiYWhkOEhpR1oxbXIyNFBnVURURFNtd29aYVNTRE00RXNTQUJUc1RkV05vWFhBYV95bEtnVkdxdkpfUGxEOG1uWnVVUVUtblNPb0J3VUgzbm96YkRfZkpSTXAwVzJTOHNmRjQ4cURCZTdYalViNHFrZkl3emdrR1kyNjNjVHRhRFFCWENGVkE?oc=5",
-   "summary": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell? The Motley Fool",
-   "published": 1796688780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796690472,
-   "id": "b82d387323479e2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6ad770be4d055851": {
-   "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3FSeWVva0pxX0tUeGN4blhKeUJmWTZnMmxqTWsybi1ybjl3YVVTU3NyM2xqZF82TnRqRTBlUE15S1MwdUduZjNmUEhTcmVVSURoaTVCQXFKV3REUmUzajlHMTduY1gtTlV0NU1Ta2EwWXZuZjZQd3dFQzBKc0RJTE11ZXFZbHNLVFJvMGkwQy1YUVJCQmFZYWZibW5QOUQ0N3BqWHhxd3RXQUJwS2FJWkxNUXU3eWF4Uk1lVEEwWVpNM29XV016Q0NNZTZVbVh2Y3NlTA?oc=5",
-   "summary": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. The Motley Fool",
-   "published": 1796689080,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796690472,
-   "id": "6ad770be4d055851",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "5d862b76c0ec6b82": {
    "title": "Euro holds gains above 1.0850 ahead of likely Fed rate hike - FXStreet",
@@ -739,23 +625,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "be71a8b4219e6e2d": {
-   "title": "49 Year Old Gamer - The Future of GTA6 - Is It Really That Bad?! - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vemx5VmdlOVBmWG5QcUktSTB2M0k3Y1NoamZ0OHl0QlRuUW1BN3EwWWFKMTFISjd4MnNR?oc=5",
-   "summary": "49 Year Old Gamer - The Future of GTA6 - Is It Really That Bad?! Howl.Link",
-   "published": 1796689165,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796695106,
-   "id": "be71a8b4219e6e2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a097e5379affb52e": {
    "title": "Wall Street and Crypto Exchanges May Chase the Same Companies: Payments Infrastructure in Focus for 2027 - Koin Bülteni",
@@ -22681,25 +22550,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "93b75cd1c8f14fef": {
-   "title": "BNB Chain BNB - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80aGx4Qi1YYXpaLU1rMDh1OFRlN1FZQXN5YjI4UUhiNE5ZZTFDb3VHdFNBZlFFYXVqNExxeWIzbzl0MmFhRTBxeVdYbWpuV2VkZ0dhRTl0MkdkUlZKM3hVbw?oc=5",
-   "summary": "BNB Chain BNB Blockworks",
-   "published": 1796689154,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796761779,
-   "id": "93b75cd1c8f14fef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5e64794adcd7c667": {
    "title": "Lil’ Shrub Price Today | Live SHRUB Price, Chart & Market Data - Binance",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jR3lNMkJSSkxoWU9aUzRtVFZtV0NBSWRtblFBbDFxR3JveVoxdkdQbWkwb1FfeURZRTVyVnNUME1SeXZxY0Iyd285Q2E0Ni16T01wNEY0ZXg?oc=5",
@@ -31190,7 +31040,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c00440b66eeeb176": {
    "title": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers - bloomingbit",
@@ -34634,7 +34484,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -34807,7 +34657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ca63f18fed37b5eb": {
    "title": "Robinhood opens crypto perps to US traders through Bitstamp venue - Cryptopolitan",
@@ -36253,7 +36103,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -37210,7 +37060,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
@@ -41013,7 +40863,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bc1b67da72770ab8": {
    "title": "Futures traders’ picks: Dogecoin coin-margined long share falls 2.06 points, Solana rises - www.tokenpost.com",
@@ -41776,7 +41626,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -51696,7 +51546,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "49a701b405eac306": {
    "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France - CryptoRank",
@@ -52399,7 +52249,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -52716,7 +52566,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "68149bed4f457009": {
    "title": "Google Says Hashing Bitcoin Addresses Offers Limited Protection Against Quantum Attacks - Wisevoter",
@@ -52775,7 +52625,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fa13d408eb48126c": {
    "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock - TradingView",
@@ -53971,7 +53821,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "565dbccfa72974cd": {
    "title": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia - Coin Edition",
@@ -56283,7 +56133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "72d5123e8e5f4700": {
    "title": "Ethereum Price Today: Live ETH Price in Dollars, Pounds and Euros - Around Prague",
@@ -58536,7 +58386,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "98262eecdcd34799": {
    "title": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike - Forbes",
@@ -58745,7 +58595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b98a1e4525d8daf6": {
    "title": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec - Crypto Briefing",
@@ -59465,7 +59315,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "fdc0abcab02b313f": {
    "title": "Avalanche (AVAX) Gets JD.com Unit JINGDONG Technology as Builder - Cryptonews.net",
@@ -60026,7 +59876,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2e807dbbf652ed44": {
    "title": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains - Cryptonews.net",
@@ -60494,7 +60344,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "103d989af1455e51": {
    "title": "Texas has lost half of its $10 million Bitcoin investment - The Iola Register",
@@ -61001,7 +60851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ea0cd2f42da07f37": {
    "title": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 - 24/7 Wall St.",
@@ -61076,7 +60926,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "26b692bc1985a55e": {
    "title": "Nvidia Outlines New Risks to Its Business in Filing - The New York Times",
@@ -61352,6 +61202,237 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "23bd511db5412da0": {
+   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+   "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+   "summary": "▶ Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1796860123,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "23bd511db5412da0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b78459806a6e4e5a": {
+   "title": "Why Bitcoin Is Gaining Again - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGQ3Nkp2aDBhdmxLbXJ1NFhRSldyWHB3d2RZdUd2eVk1SUs1MkF1SHk1MzhHNzZBUWhnT0tzWHdySEpkMnM0N3NOdkctZGhSRGMxODFveW52WmE3QmNjQThBVmVfRFVKYmItVDEzeWdWY0gyYmdtQ1o3cVZtRWQ0eFBTal9rWmtPc2VjTkVFNjJOYUx4?oc=5",
+   "summary": "Why Bitcoin Is Gaining Again Yahoo Finance",
+   "published": 1796858882,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "b78459806a6e4e5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4dcef55a5a45ac9b": {
+   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmczaGVjQ2F3dEpOOGdRejkyZHc5NHhOMWRaZXZKVnQtaGE1dk1NY2VITmVZbkhfOUp5aGpfcTZWWWVXTDhrVGZ2UG1JOGZYOG1pSmdmQ05LanhldVBMZExhS1c0MERrWGdBZWJkbkZNX3V0SWZtLS13TlZBVE9XXzBFVE1EbGZwRjhyMXU0TEg?oc=5",
+   "summary": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Bitcoin Magazine",
+   "published": 1796860123,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "4dcef55a5a45ac9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ba53c1cbb1263bb6": {
+   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’ - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0RxSVd1VkswSDIxN1JLZ002cGo5Qk9tZEl2T05FMGp1SUNuS1VPdlpVZ095Y3JZQjRwMXpJTW8xR0tXcUJ5ZGFlQ0g4dWJxbG43WEY3amlTLWFUdkRhVXFOTTBCTk5fQkREajJTRGhjTTRybWZyRjQ3Z2pOQ2RaNHFubDNRQmpPMlBmUTJ0d2FwVFpMWnctMlE4RmZHTDRYdk1pU096YnZVdDdzMTZ3ck9aS1ZlN2l4SzdIM0dmOWtadG1lZ2JXODlhREdvX0VoLVB1Z2pDUEg5UldxV1p3Z1pSLTk?oc=5",
+   "summary": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’ MarketWatch",
+   "published": 1796858640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "ba53c1cbb1263bb6",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2c8fc983483dccfd": {
+   "title": "Ethereum Institutional Establishes Key Presence in Abu Dhabi With Its First Global Office, Incorporating in ADGM - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcnJIYUNWOEJnLW1pa2FINXMwdFlfMjY4SWxfbXBfb2g2U2VmM2NTSVdyOC1XUVlad2Y5QmVzelVld0R0Z1gzYVlObGdxTzV1WUc2MDBBOGh4Q3lTb0Fid205M3dWby1KM0haMEg4a3Z1cHpjYW1ENmlIZDM0RDBRRVlRdjJTOWlhVU9UWDY1Q3NJbDJEdENqRlFZTVluVnhHREN2TmdaNl84eWlxTEVPYWpqZw?oc=5",
+   "summary": "Ethereum Institutional Establishes Key Presence in Abu Dhabi With Its First Global Office, Incorporating in ADGM Moomoo",
+   "published": 1796849580,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "2c8fc983483dccfd",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "bebbb5acac17bb10": {
+   "title": "Ethereum Foundation Makes Quantum Attack Defense Top Priority, Targets Mainnet Upgrade for Q1 2027 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DQ3ZucXlZTUEwQnpfNllMWFp4dUs1Qlp2UU53VVBBUmlyejhidWRvajRROGE3UXBWR3JBM2ZDVmd4OTRpbmpOUGhLOXUtektuZWFIVnVUa2V4cnR3THc4MHdoMDRNdEtQdGhwRGhVd29jWEJFY1E?oc=5",
+   "summary": "Ethereum Foundation Makes Quantum Attack Defense Top Priority, Targets Mainnet Upgrade for Q1 2027 BigGo Finance",
+   "published": 1796840100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "bebbb5acac17bb10",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8d9773e6a40b783": {
+   "title": "Anonymous Cat Price (ZCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnWjQ3dFRyTlNQMC1EX19hbWFPdTVDcUVpR3lsNjVCaUxpRjZCczZMM0JZbzEyTWlBbXVzSjRpUG5TRUk2S2tuWjlGdGlnNF9DaGZJM0pCX09Mdw?oc=5",
+   "summary": "Anonymous Cat Price (ZCAT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796847000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "d8d9773e6a40b783",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8575740f6b1203f3": {
+   "title": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUjVCcjI3SnpFY3ZoZHFWWjc0OUx6SmVlaUZjb0N4eWhYRWZnMkNoazE4bTh3djdMMHF1NzNQWVp2Y2F6Zko5TE9NZlgySTN2dVpOc09iMlM0emRwYjl3Y1M1TnBmSnFERW5iZXNuTGYtLXVjdTRqRHlkczVSckQydXdPaWlLNnV3d1h4TzVfUk1LZi0zbjVkSGVjMzVnMFRRQVE?oc=5",
+   "summary": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? Koin Bülteni",
+   "published": 1796813380,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "8575740f6b1203f3",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7b46ce455c564e0": {
+   "title": "South Korean Giant Announces New Listing: Bithumb to Open Trading for This Altcoin! - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXNaY0wyX2k5Mk42YXd0dDNCNFFCYTY0a2c2Rk9SWXpMVDFtY3ZLT1VmSnQxc1FfWmFGN00zaVVzekxVMlJtWjIxM0NVbWp5NUJOaXhVdG1FOHFYTV96NjU3WWR3NVVnZ0d2ejNBWDZJa1c3ODNZREVrRnYyTnp5MEpNSDNGYW1BeFFMUHluaFczbGNYN24weHdpOEF2OWx5VXZvMkIxenI2eDJ1MnktTlNKY29TUzhFOTV5S2YyMA?oc=5",
+   "summary": "South Korean Giant Announces New Listing: Bithumb to Open Trading for This Altcoin! Koin Bülteni",
+   "published": 1796798785,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796862057,
+   "id": "f7b46ce455c564e0",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d69e9f9feb2b093": {
+   "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker - NPR",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5",
+   "summary": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker NPR",
+   "published": 1796860059,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796862057,
+   "id": "3d69e9f9feb2b093",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c03179c4dd93b06": {
+   "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamJQMmUxRllpVHR5VDNGbE5FdTFEUVZNaGlNUE54TUkyeHA4NkRsaXd6RXVSQkNHTE5xajk5a2tWTGRYVE9tOFd4c2NyWWxLUEZTeFUwamxvSUZubkd2QThkZTN3amtMUlZLRnZ5eFB4NFZTUXVvb04yemRfaDR0ZTVDTzdTZlItWlhCMlNIaWFsVjljYkhCaXVaR1kzdTlMYWp2THlhbW8wV2pl0gGyAUFVX3lxTE9PNkRqRzd6Z0JKYUhEZl82MWk3MEJnVEsyV001M0VHVHB6Wi11cjYwVnRWczJKNVh2TXdIaUsxR2IyUFpnM1dRQ0RUUE9xNWdKalN0UElZN09UYVZhMGtjakhObnlHdjNEd3l5WW9ZS0NYUU15T0hiRl81ZlhlNlkzeVhEYmZhWm5yXzcyX2RhZ2RJSFNvTS1OMTFsa0RVakt6dnNLemI3WjZ5djVoT3NXS0E?oc=5",
+   "summary": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts Fox Business",
+   "published": 1796854772,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796862057,
+   "id": "5c03179c4dd93b06",
+   "score": -0.0,
+   "words": [
+    "rate cuts",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a157d695c2b2fe3": {
+   "title": "Opinion | The Working Man’s Interest Rate Hike - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWFTUWNROXVTYUExbjdtZjlFa2lKczdqOFBUUWlsSHg4bVpXSDBsMTJ0YTRHcTZkeUpZeGhPb2poOVFPaDVNNUtTZFJuS2NFT3g1U3NSWjdVVTd2Xy1XSjIxTFhQWnczTDlQTjhwenM4TUxROUJaamg4RGdJVHpzLU96MkhJQQ?oc=5",
+   "summary": "Opinion | The Working Man’s Interest Rate Hike WSJ",
+   "published": 1796856540,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796862057,
+   "id": "9a157d695c2b2fe3",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
