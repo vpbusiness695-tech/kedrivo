@@ -1,86 +1,5 @@
 {
  "articles": {
-  "f3e9d553f30956d6": {
-   "title": "Bitcoin, Ethereum and Solana accelerate quantum-security upgrades as crypto threat concerns rise - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1ZXZnJhUE9yMGd2MTB3MlczMThfRFhURWxtWkNDa2JMbWM4TzlJZ05lSmlubmdhakdidnZYVTBYZDdxNmJYQWRVeVlTaTdlVV83M3FjS1JaM0NEYXFfaTlkdUlTTlMtems4MTBZVk01R25MemZTcGJUbDZSSFp4Qk5KaDlyQWVoeW04ZVhmdFFmWEJBOVpLTGZBbFVmZ3djRlRRSzQ1NlVOQllKRl9ha3RFRQ?oc=5",
-   "summary": "Bitcoin, Ethereum and Solana accelerate quantum-security upgrades as crypto threat concerns rise Traders Union",
-   "published": 1796761249,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796761779,
-   "id": "f3e9d553f30956d6",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44122de218d2d642": {
-   "title": "Ripple & SWIFT: What Treasury Certification Does - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKRDZkckVlT2FONHlpT0h6U2EyZUlJY3dVaHdwTjN1aWtqbVRkc2tSV0NfNGpYOXN4UldINmRVVG9MMmgxTU0tMzc2d2JfTFRlNEU4M2YxUlpZaVR5SHhJVUJwakRha3dwbHVsaFhFV3FfX21tb2RF?oc=5",
-   "summary": "Ripple & SWIFT: What Treasury Certification Does DailyCoin",
-   "published": 1796761320,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796761779,
-   "id": "44122de218d2d642",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "35accc994bdb7254": {
-   "title": "SEC plan would let broker-dealers custody crypto alongside securities - InvestmentNews",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTTRkR1NjYUluMmxmaVNSdzVROUdWSWF1NWR5VmF2UXhGZFg4WDV2VHdhcmFEeUo5S3FPWVo5UHJOME1DN19QdFhpTXFiazN0MFRrVnhxSGZGNFd6VnZXcjZEUTYxQWJoQTNpaWQ4RWpCdGdfbG1XRHFSY1NWRUc1N1ZjdW1pX2FKVVNVRHh3VnVXdm9qUVRNTVJ3bzlhbDVUR0N2YlZGd2Vtb0ZrMHpXdkxnRVJHbkI5TDRFZw?oc=5",
-   "summary": "SEC plan would let broker-dealers custody crypto alongside securities InvestmentNews",
-   "published": 1796761242,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796761779,
-   "id": "35accc994bdb7254",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a7848c940389b39": {
-   "title": "Judge Rejects US Bid to Halt Utah’s Kalshi Enforcement",
-   "link": "https://thedefiant.io/news/regulation/judge-rejects-us-bid-to-halt-utah-s-kalshi-enforcement",
-   "summary": "Utah’s civil case can proceed, but criminal charges were already dismissed after Kalshi stopped users in the state from opening new positions.",
-   "published": 1796761821,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796762462,
-   "id": "0a7848c940389b39",
-   "score": -0.848,
-   "words": [
-    "charges",
-    "dismissed",
-    "halt",
-    "rejects"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e543416332375db9": {
    "title": "ChatGPT predicts when Solana will surpass XRP's market cap - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZZllUTVVjQ01LQ3RwV0M3RnZ2UnV3Z2drMVlnVmIwRkZwU3ZlMHFlYS1jakljNWhuY2x3QW1ZLVZqX3VDNldBWnpPbDJiLXJsTUROVlR5UmZPRk0?oc=5",
@@ -118,40 +37,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "352ee703627ddbec": {
-   "title": "Downtown Las Vegas casino Circa introduces crypto deposits for slots and table games - IAG – Inside Asian Gaming",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFZjSG4tQVBuTXdzUWZNRldVR0dVZlFJNU5nMWRycWZjTlcyWGVTbHliWUZJaVp5ZUVtb0RoWWVxVENMeGhwdjhlNTJMOWxwNktqeGxYdTZJV3ZLWEJIWTI3UEFjS3c5WHVtcE5nckV2bXdVd0tTb1hZdFQxUno5NGpNdTFQbVhUSnBNT21fei1CZ0NqbDNva013Y2w4WDdjcjA2NnMtSGNTbHh6eFo2cWg0YWo?oc=5",
-   "summary": "Downtown Las Vegas casino Circa introduces crypto deposits for slots and table games IAG – Inside Asian Gaming",
-   "published": 1796761483,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796762462,
-   "id": "352ee703627ddbec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f4511d642fd11eb2": {
-   "title": "Nvidia's stock reacted at each turn of the Jensen Huang scandal - qz.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWtsN0pmankwM0ZkSnpRWFJvdFBzU1VXelJzQzdoUjRFX2pZQ29GeDdBYU5uWHEwdEFxcVhtbzdLZmVPeFhrb2dDal9HcUlnUFNVTDNiVHptNjU1eFJVVUZsdmZ2UWp3M0RiWGxHUnp4RlBhcEpRVU9QcHRKakVpa2wxRzlvelBVV1p3?oc=5",
-   "summary": "Nvidia's stock reacted at each turn of the Jensen Huang scandal qz.com",
-   "published": 1796761873,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796762462,
-   "id": "f4511d642fd11eb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "0bb3439a91576c8c": {
@@ -287,27 +172,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "0c3b3c60d318e97e": {
-   "title": "Former Ripple Executive Proposes XRP Bridge for Up to 180 CBDCs - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0dl8yaGs5cnh6Zl8wTUJnOFhwZGFndmk0V2FYbUNBc085ZDhlcl9wRThVNGU1eXUxanNQOFlJcDhsWEstMU5Cd3RPWjc4cE9QYWNYSVVR?oc=5",
-   "summary": "Former Ripple Executive Proposes XRP Bridge for Up to 180 CBDCs www.tokenpost.com",
-   "published": 1796761295,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "0c3b3c60d318e97e",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "94e75ccb6d006a28": {
@@ -634,25 +498,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e072fa297e2ec2ad": {
-   "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
-   "link": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
-   "summary": "▶ Bitcoin Magazine Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K Bitwise's Head of Europe Bradley Duke calls quantum computing \"the final boss for Bitcoin. This post Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796761806,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796764864,
-   "id": "e072fa297e2ec2ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3782efaac2c509c8": {
    "title": "US Adds Megaspeed-Linked CEO to Nvidia Chip Case",
    "link": "https://thedefiant.io/frontier/regulation/us-adds-megaspeed-linked-ceo-to-nvidia-chip-case",
@@ -690,25 +535,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e695caa255af6367": {
-   "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought The Dip At $41K - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZExkOXVzSmlEZjJ5RFZzVlVGT0FjNDF5NFFLeXV4SjFKTGw4cDFmWUljYkp1ZU9XbXFLLU5KOTBTUEs2NXhoTlBUb0dmMGNVaVhkVnZ3MmYzM09GRmFYNUt6NFBOeXFaV19VR2lzdEg4cnZEelNkZkJqX3A4Rlp3d2lKN1R5SHhOcW9RdHdUWVF6VVo4aFQ4SFNJbDBJZncxcVdvczFNTFNGUzVOcnRNWHdBQmZod3VjWDZkTDhBY1Y?oc=5",
-   "summary": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought The Dip At $41K Bitcoin Magazine",
-   "published": 1796761806,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796764864,
-   "id": "e695caa255af6367",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "968ddde9cec7e425": {
    "title": "$1,200 in Dogecoin Today or $100 a Month Spread Over a Year: Which Could End Higher? - 24/7 Wall St.",
@@ -12082,25 +11908,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "771f0eaf772ce114": {
-   "title": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAway1zUGxvUk40RHJaTFdoU3NhMjQxSE50ankxaHlSZkdoM2ZLdnRRVUdCQjJXMUowQlhBWnB1X3FWd1A2TmV5S3drRmFRR2ZRdmlVTlpOdE5jdw?oc=5",
-   "summary": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development Cryptonews.net",
-   "published": 1796761453,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796811659,
-   "id": "771f0eaf772ce114",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -26548,23 +26355,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "16aba878512f96e3": {
-   "title": "Stuttgart vs Lille: Team Corners - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TekpZbzBCOS1LM3dLNy1rdC1MSEFFOEJHWHQwbEZuYU9Bcm1zOFhPcVVJTVVxdk5WR1pBMlZRNHBncEFKemp6THVfQ0pWTjZNa0xTVlVSYXpnWVRBMmlBeVV0RExMdmZHenRUU2lwQ1NWTmZiRUJnYUh3?oc=5",
-   "summary": "Stuttgart vs Lille: Team Corners Coinbase",
-   "published": 1796761626,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796842883,
-   "id": "16aba878512f96e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1169889a4362888a": {
    "title": "401(k) Fiduciaries Get a Six-Factor Shield for Picking Crypto and Private-Market Funds - unchainedcrypto.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlNJbVF4Mlc1ZzlQclIwUjlKWEZjNkNIa1JjOXllZ25hdlhJRjF4UE9BZ09tc3NmWUlEWEw0NEZQNldoZjRkNm9zM3Q0SHA1dFRZTG8zSVpXV0lQVlFQdUMwZVdmWU5sazNsYnQwem96UXFwcHktTHBHUFB0RkYxYUQ3ZEMyNUNNbVZGa2NOQ1pJRldETzNWLTZGak1wdVhEUlItTVhIS2Qzdk82Z0NIb3dUWQ?oc=5",
@@ -29185,23 +28975,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ff8ac789674378a2": {
-   "title": "SEC Official Says Agency Should Make Crypto Rules As Durable As Possible - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uaEk2eVBOUnpES0RRaE93VmllZnBjVHZHam1fdDdQTjQ1ei05QVFYM0JkVGxTd3lIZnlVdkNpdFktNlhHRWdORjE3U0hUbnhkcFlMbjY0NFlWc1U?oc=5",
-   "summary": "SEC Official Says Agency Should Make Crypto Rules As Durable As Possible www.tokenpost.com",
-   "published": 1796761287,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796847657,
-   "id": "ff8ac789674378a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ca8a346167d84816": {
    "title": "Polymarket’s $1B Fundraise Hits Regulatory Hurdles as Kalshi Gains Ground - CoinCodex",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXZRX1hRUlJBQ2JZR1QzQjYwM1ZOZDBfSGotb3Zxd25TZDdkdjdULWJMdjBoQm5kRzBpdl9qVUc0Z2swcjFERzNpNlJLaVEtd0hzSy0zZUc2OGNjSE5iOHZXVlhsaFlydTB3ZElwZFNyWkdQYXJGR2lENzBiZGhPa1VIYXB5SS1JU29WWHFzV3VPci13ZHVFbUR4OFphY0pkX2gwbFNJbTBGY1RT?oc=5",
@@ -30584,7 +30357,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bb879da1461370d0": {
    "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - WMTW",
@@ -31480,7 +31253,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5a2ce594761712d2": {
    "title": "Fed lifts key interest rate by a quarter point, signals more hikes to come - KMBC",
@@ -32070,7 +31843,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "22813e33f0dc3656": {
    "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - Benzinga",
@@ -32296,7 +32069,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9cba9625529bf31d": {
    "title": "Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC",
@@ -34770,7 +34543,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bb33ae9d58544f5f": {
    "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
@@ -38308,7 +38081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "83a803b49c58295f": {
    "title": "Litecoin (LTC) Core Testing Opens With $1,000 in LTC for 10 Testers - Cryptonews.net",
@@ -41796,7 +41569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0b0a216cedc2949f": {
    "title": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears - CoinGabbar",
@@ -42578,7 +42351,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1d3701fe6e1b81d1": {
    "title": "New rules to be established for companies operating in Azerbaijan's crypto assets market - Report.az",
@@ -47257,7 +47030,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6df5f4a610c29479": {
    "title": "What's Going On With NVIDIA Stock Thursday? - Benzinga",
@@ -48955,7 +48728,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4b87aaba0d284f31": {
    "title": "Crypto Regulation Explained: A Beginner's Guide - The Block",
@@ -50413,7 +50186,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4cd423cd499852f2": {
    "title": "Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask - Yahoo Finance",
@@ -51048,7 +50821,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "492e1e3d15a1fcb0": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -51283,7 +51056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "0e268a4f096bca75": {
    "title": "CARDANO ADA - Important Event Today! FED's 2027 Playbook?! Leois Advances! | Cardano Feed - Howl.Link",
@@ -52093,7 +51866,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "22d47ea3e2c5ccd0": {
    "title": "1 SOL to BSTONK - Solana to BaseStonk Live Exchange Rate - Bleap",
@@ -53386,7 +53159,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b478bc356a29b493": {
    "title": "Is Ripple CTO David Schwartz Satoshi Nakamoto? Hoskinson Explains Why - CryptoRank",
@@ -53706,7 +53479,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "6116f1d0d9f5a25b": {
    "title": "This Won't End Well! FED Just Projected Way More Rate Hikes... TRUMP FURIOUS! Google: BTC Is Secure! - Howl.Link",
@@ -54036,7 +53809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "698d2dee0b03a029": {
    "title": "Dogecoin Longs Absorb 14,895% Liquidation Imbalance as Crypto Reverses After Fed Hike - PrimeXBT",
@@ -54530,7 +54303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "26223259a36238c1": {
    "title": "Dogecoin Long Liquidations Reach $662,830 as Market Reverses - www.tokenpost.com",
@@ -55314,7 +55087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a737f0a8d983a699": {
    "title": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) - Bybit",
@@ -57035,7 +56808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "30ff4ffa5310bf78": {
    "title": "Dogecoin price: Vexo Wallet releases new DOGE security controls - ad-hoc-news.de",
@@ -58357,7 +58130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "be463deecd4e9aa2": {
    "title": "Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets - TradingView",
@@ -58698,7 +58471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1ff3007aac8f0db5": {
    "title": "Here’s what the latest Fed rate hike means for mortgage brokers - Mortgage Professional America",
@@ -58894,7 +58667,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bc88ae90b80a3b3b": {
    "title": "Ethereum developers strip non-critical upgrades from Hegotá to speed quantum-safe consensus, Buterin says - Crypto Briefing",
@@ -59100,7 +58873,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "73b1444ffdeb40cd": {
    "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid - PBS",
@@ -60435,7 +60208,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7223f30a80aa3534": {
    "title": "Litecoin Holds Near $35.70 as LitVM Testnet Tops 22 Million Wallets and Charts Still Point Lower - BigGo Finance",
@@ -60808,6 +60581,288 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "910d8cde4888fdba": {
+   "title": "PowerCompute, Formerly LM Funding America, Inc., Mines 9.6 Bitcoin in November 2026 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc3I1VEkwTnVjMFdEdmRkbC1GZ09LQkVPSlVwT2N3RE90Q1M3Vk5MLXRheXlIZ0dfRzNYMWp0MHRLaExGOWREa3QzdEVQcWZfeC1IOF9NMWhrdFJtZVA1eEI0SVV5amRYSTJDUjBCV2Q2d1NGZC02eWFnT3FuNU1xRzZMQXNhNnVxYlp5ZGxTZTBxblZEc0Y0NFBCenFCZFRma2ZISFFuRTI2M00?oc=5",
+   "summary": "PowerCompute, Formerly LM Funding America, Inc., Mines 9.6 Bitcoin in November 2026 Nasdaq",
+   "published": 1796914080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "910d8cde4888fdba",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f87481e2f8944a4c": {
+   "title": "Ethereum Will 'Never Generate Enough’ Fees to Justify $200B Valuation: Delphi Digital - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGZYTm9QbXdDcmUzWE9WbWJlRDVVbTRxNjJHQUJGaDVNVUVPaHB5cU1ZSHAzQnhpNWJ5YlQ0NHlpbGpvVTZNWm45RGFCUk1FMEw5MzhyZDdwX3h6Q0VTdnQ3aVBVWW1Uc09aWnpHYndnM3ZUWWczVzZSWnJlMDVhX2VLdGRiTUU5STJkMmJvTElrODk2RWNTeVhGc3pvcUVGaUh3aUw3QWZaM0stc0t3aGhGaGpaNFJlVEJ0eGdmQW9OTTZKQlZhdXZaSER2QjlFLWFhZVczOA?oc=5",
+   "summary": "Ethereum Will 'Never Generate Enough’ Fees to Justify $200B Valuation: Delphi Digital TradingView",
+   "published": 1796929191,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "f87481e2f8944a4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a646f64a3d268f12": {
+   "title": "Dormant Ethereum address holding 50,399 ETH wakes up after 10.9 years - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vV0QtVnJiS0paSTkydEYxRVB0SnVjdkRSaGp5Y0lGRmNoVmVMR2pHLUNScE1yY1l6SE9mdFVPX0oyaGtGQVJkNndyOEFON1pkdl8ydE1CZ1VsZUo4dWdyUGJtc25ncnl6dDVXNF9MLVF1RTlpcGNoUmpoU0s?oc=5",
+   "summary": "Dormant Ethereum address holding 50,399 ETH wakes up after 10.9 years Crypto Briefing",
+   "published": 1796933880,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "a646f64a3d268f12",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb1ff47a48eb0882": {
+   "title": "ZetaChain Launches ZetaLabs, a Private AI App for Markets, as ZETA Goes Live on Solana - GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMlp2WGpQR3ExYmVjYTJXdmYzbEpPLXEtRllnZ2Rmd0FWYnpmYzlXNzRtZk1md1pTcl9TaFExUjI2VzFVMWpXZmh6dkdWMVB0VUFNbUs1aEdiUUFiTW5UMk5fU0xldExmOXhSTVlHbFpfaXBSNVNlaUZVUFY1N2Ffa1BUREQ3Ni1SYklsYkZOWlpDWDQ3RUZXbXdtckFMTXNTbjZYY3NKcHdDd3lSRkV3dGZ0Q0RCWGtzd0p6NUVkVTlhN0UtYXpLb2I1V3pucmtNc0VuaWM1eGc3azF0S2lEZWdBNGY4Y0xYb2xrVg?oc=5",
+   "summary": "ZetaChain Launches ZetaLabs, a Private AI App for Markets, as ZETA Goes Live on Solana GlobeNewswire",
+   "published": 1796933871,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "bb1ff47a48eb0882",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2be1e6266d8f2a6b": {
+   "title": "10 OHM to BNB - Olympus to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tT0dYeEI2Q3RWUWc3bjFJdHlBazlDX2RaY3ktQy1VWEE2SDdyaUx6ejdqVWdydWcxbDY3Q1VWZk03ZHo1MTJtUUlQck9oR3hidjN0cFZGODRfQXhlbTlfdnBZSHlfZTQ?oc=5",
+   "summary": "10 OHM to BNB - Olympus to Binance Coin Live Exchange Rate Bleap",
+   "published": 1796910034,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "2be1e6266d8f2a6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "cf21647fe73e5599": {
+   "title": "Convert 500 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95RV8tanpZajdLNTZwQkR0QzRhR2VqOHFpaXA1bHJZV3B6bWtqNE9ndXk0NzQxbmI1LWlIcmV5akllZ3gtd003Z3ZOaG9QLXlHc01DdVhrNFhMTkV1NHc?oc=5",
+   "summary": "Convert 500 INR (Indian Rupee) to DOGE (Dogecoin) Bybit",
+   "published": 1796860800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "cf21647fe73e5599",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d5919d5e4195f3df": {
+   "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPQjRobG9McDVYY0V6enRwNlgxWjVJTzV6NjBfSVl6d3FGaGdjOUxrM1VTaWROVXl6QmluekQwbkVwajdLT1B2MnBOTlFZRkNUYnFoWUJRQjlpdkZXUlJSdEFXeUg5QnBuSmRLbkkyOTlpSzZpTVNUWmRqSkkxUkpDNmVyZl9EXzF2WExWdlRBSFk2c0hZUEVZYWtJMjg1VTE4azFmUHRIbWhZUlRxU0dkb2FqeHB5V1FnUlVUVjNUc2E4ZmJqcTd3UU9YQWFWc1dNMEpvN2FxZXNEN2hBNmZTd0pacXQwdTN1MWRianREQURURDZua0VRdDhuNmtZa2dqSVpWcTZBTzJ4bzJKN2tQVG9BNDhnN21kaWJPck0tdFk?oc=5",
+   "summary": "ChainLink (LINK) Price Today | Quotes & News Moomoo",
+   "published": 1796926802,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "d5919d5e4195f3df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "99bc1175f03f47c3": {
+   "title": "DDSC has adopted Chainlink tools to publish sta... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHNVQlMzSF80cGwxRGJqbmRrS0Q1ZjB0aFRfWHJDLVVsSUd3bDQ5RHdWdzNXQ1AzeUszWmRCTFg0d011ZWZDSHplR1ljRkNtbkF5a09PYkxpSUU2dHFwcHdocXYwajNLYXh6UTNOUVZuVGd4c1BuM0tKNWoycVEybUs4TzJrblItQmNQQlhydXFoVWxCYlFyX2hmQQ?oc=5",
+   "summary": "DDSC has adopted Chainlink tools to publish sta... Pluang",
+   "published": 1796934037,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "99bc1175f03f47c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5236682175cef69f": {
+   "title": "Team Liquid vs. Natus Vincere - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVHRjdTM0TDVrR1BBdzdXd1lSazhIc3RmSkttOVdHdkVfT01UR1diVkhHLVZxdFNKZ1VWY0RPMC1NREwwRHlsaXFJQms4SlpOY2RGQzdoaEFfVjlFam9tUG83RE02eWNpNUhTc0RVUEhWVWRvZjNhTWZBUVNaaklSTng2SThHcHcybXhtQ2Rzb0FfMU45S3Vid18ySnd4UU9fVGg3MzBpWS1kdFdidXpkdHN3T0VkR0l5NjBiWmFyU2J3eXZLRHZvWlRGYUs3WTNW?oc=5",
+   "summary": "Team Liquid vs. Natus Vincere Coinbase",
+   "published": 1796910960,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "5236682175cef69f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8f4b1ba054d7cc63": {
+   "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rcUZ2eUFtNWctWk1sUHFxNFR6SmtyV3Y3QnAzYzZLal93NzA1a2g5T0dGTlFmTWctZlNzcFhfSTNRUHk5ZXhIM3REa3BBTnlSanpabmlUTXgxZnNmSE13?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) Bybit",
+   "published": 1796860800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796934677,
+   "id": "8f4b1ba054d7cc63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1019e57a55809558": {
+   "title": "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PWWpPaFA4UHRTOWVJS2k3Q0NOX2JBdVk4NnZxcllLQ0dDdmNGbkswS1V3cEZfLVBKQVZWTXZfT1NqOE9VQW9wdnduaXhTa2l3UGxCTU5rVjZKeXItV0ZyNlk5LWhqNFlQdTBFQTdqRQ?oc=5",
+   "summary": "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal BeInCrypto",
+   "published": 1796896800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796934677,
+   "id": "1019e57a55809558",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d34afb1ffb2cbd14": {
+   "title": "Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning” - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYm1KalpUeTRCaHBSMVdOcC1xQ01RU25JaWFhWDdNdnIyYmtMNGZSZ3VhZFVHMG5NbURFd0s0cmhjbWVDVnBaSDE4TXJKQ1lGZ19HZmJzQmwtSFl4MkI3Mzh4Nm52OGJmSExkbmFGWXVFamtOWTNNTzJ6Nm9PM0VrNkdIVU15bGpyaGdZbzZiUHRFeHA4UUNocTlWS09rTi01SjF1QkduS3J5Yl9NeGNHcU4tODVMdEJCaUhCS2wxWTNIR2ZER2s5VG1jQjY4bFMybldNU043OWEwSkx3SGRKYS1zSWpRR2tSeUp2dGZFeGVJdHUzTk9EMElqTzdSNkVha3hETlVONA?oc=5",
+   "summary": "Nebius Sinks 7% as Nvidia Flags Neocloud Financing Delays: Cramer Says “The Winnowing Out Is Beginning” TIKR.com",
+   "published": 1796925764,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796934677,
+   "id": "d34afb1ffb2cbd14",
+   "score": -0.874,
+   "words": [
+    "delays",
+    "sinks"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e25ab15d34f8cd3d": {
+   "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNCZzJicXZRRlpvSW5OZEF5WE1laXZMVTZFWHJIQlo3VWtHWDdqSUIzdFlyX3RpZW0tc2ltaEY4R19ISVRCdnVuazdvYVBUWVJ6c19rQ2g0TllIWThWc2VYQzYtWF9URnNWTmtlajZBamUxR28zeXJucTJoYXRTRllEcHVfajdPQ3YwTTFYWnZKb2lWdVdvUmZ1N25aWDdidFZZemJZRFhLU1Jydi1CcjJldHBzZlNtTnlCRU9jYlJBLWJ4UDc5TnRndlBJWG9FOFVDTEIzdTQ5MW8?oc=5",
+   "summary": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) The Motley Fool",
+   "published": 1796933821,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796934677,
+   "id": "e25ab15d34f8cd3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d919ff115e761d9": {
+   "title": "Jim Cramer Says Nvidia Stock Will Decide Jensen Huang's Fate - Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNck5jSUxmNWc4VGh5c04xX2huLVNISFoxMHM1X0xfeTNPZnVmOXl4YndUNEd2ckpIdmY3MTdhcVFrWWJGVWQ2MmF1Q2VFSktUUU04NlBKLUlOcnpKdXJON25yV0dnT0hpMFJEOVVRbHRSQ1pLQ2M5cW1Nc0RzZkNXMDA4M3dDRGhpZUE?oc=5",
+   "summary": "Jim Cramer Says Nvidia Stock Will Decide Jensen Huang's Fate Gizmodo",
+   "published": 1796928938,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796934677,
+   "id": "1d919ff115e761d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41d4173e76f564d2": {
+   "title": "The Winners And Losers Of December’s Fed Rate Hike - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLV80Nl9iWHB2V29IXzdKbDdvWHhIT1hkc2RlZEVRcGpDSUJRRGhOMDdfR0hpdzZnRmdIYXRDWFdEelA3SXk4ZDJhNkdJRDhteUcwYm1LRkZhMDBQMGV3SDNfb1hfaDNzdDhNc0I5c18zT1BpZmpfaEc2andIcThTalRaNV9nenlkcmNMbVIxYkdsUkJpXzVPTVV4QnRqYVdqTkZ1NnJ3T24?oc=5",
+   "summary": "The Winners And Losers Of December’s Fed Rate Hike Forbes",
+   "published": 1796933681,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796934677,
+   "id": "41d4173e76f564d2",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
