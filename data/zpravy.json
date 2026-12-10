@@ -1,100 +1,5 @@
 {
  "articles": {
-  "1cce8c62a672ae1c": {
-   "title": "Nvidia’s Teter and Huang Differ on Export Control Roles",
-   "link": "https://thedefiant.io/frontier/ai/nvidia-s-teter-and-huang-differ-on-export-control-roles",
-   "summary": "Tim Teter told House investigators he was unaware of Nvidia conducting post-shipment checks on H200 chips sent to China. He also described what prompted the Megaspeed sales block.",
-   "published": 1796773772,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796773862,
-   "id": "1cce8c62a672ae1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7020d7d45db0f8bb": {
-   "title": "Anza CEO Says Solana’s Quantum-Resistant Upgrade Could Be Completed Before End-2027 - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BNkF1cXotbEtWQzRyZ0tmYnd6LXZPdWk4OVVBejBRS0tQaHVwakliT1FtT3NmTFNtZVBOS1BRcVNheWlMRXlQdVVTS2YzZUUtTmpZRw?oc=5",
-   "summary": "Anza CEO Says Solana’s Quantum-Resistant Upgrade Could Be Completed Before End-2027 bloomingbit",
-   "published": 1796773364,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796773862,
-   "id": "7020d7d45db0f8bb",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "98573d7c3c15046f": {
-   "title": "McGlone says Dogecoin and Shiba Inu may fall fu... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3BuaEN3VDRqYXR3UG9lb3pHQ2dBR3RoZHZVMW5QTktrLWRsZW14bDdEb21XV2ktQWhYUG4zSXZneWc0d3J3QzM0d3AwYjZNc3hsWV9RVDZ4eC1LRjg1ZXNDcDJsQkZIWGRYc3RGLVp0WVNsQWNCZ3F5YkhmazFOZW1pSEJQaklPSThUQVQ5azFxZ1lQYWl1ZkFR?oc=5",
-   "summary": "McGlone says Dogecoin and Shiba Inu may fall fu... Pluang",
-   "published": 1796773542,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796773862,
-   "id": "98573d7c3c15046f",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0483e83e4e5a00a": {
-   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-   "published": 1796773267,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796773862,
-   "id": "f0483e83e4e5a00a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e21c60b6749c37a": {
-   "title": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcWhsak55SzZVUUo1WGZhQ2wyc0NqQk4xNk55WG4wdmV1SUl3cHh1Y2FOYWpGbWc1R0NSTDJYeWY1QnE2YjdBR2dtSVZyZ0Vud3NtRFNpNTV5VVRpQWp2bjRicHdCX2ZNUXlGN3I4NHNIOF82RWNoZldobldlMkp5WG5aWVRTczR1Tl9nWk1EcWtLT3hmUUdWWXllNUlJS185b3U0SDVtYlRPcEVxYlBZdHBzUkQ5Q2NFbFczMkNSZXlIWUttRGUwWjQ2ZzFWeWhVMjJZX1lIT3BsWXRyRnEtSnE1TmRTYUpnU3pEMW1R?oc=5",
-   "summary": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. The Motley Fool",
-   "published": 1796773742,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796774490,
-   "id": "6e21c60b6749c37a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "85175355c441054b": {
    "title": "What Would Dogecoin Be Worth at XRP’s Market Cap? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEpDejVyeVZGc3NBbW81cXpBRFhaaHVFSktuUVdqdGtSaHJwOWRzRGd6NVIzR1U2enJESUc1UkVrQTRWUHVYcXAwSXJJczhiT0F0Qnc2eUFoU2ViY2g2Ykp2d3phX0JMYjFILUhvR2dVNVZ0bVpWQWF2SjJGR091dVZHMmRuN3lfejlUOF94Ri1JLWN3Ny03VUpQd0JrczdjZGNLR285akRadw?oc=5",
@@ -162,25 +67,6 @@
    "kind": "krypto",
    "first_seen": 1796775655,
    "id": "feed55e5a5297020",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "019fc5dfe9c0fe67": {
-   "title": "U.S. SEC unveils rule proposal to let Wall Street broker-dealers custody bitcoin - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeC1acnJNVWFHTC1xR1YzZzRSa3RPRFpIVmd5RGkwZVJNNzNjTEdkNE9NeC16M2JXSHVrdUlFQlNpZmpsT0U2dGVGZWNCa0I2RWNIRmJGRlU5RHVmYkNndUdGOEEtd0xnd2JvTnB5VnVJSC1lWVozOWRlazBxbnpfNE45U0lXSmpIRGQ5MjA0WXB0R00yMU1KZmN6ZHF1akFFMXlDMlg3aDBHQTViYmlha011OFRMY09ZaWpHSWdMZWFPa2xOc3Fqdg?oc=5",
-   "summary": "U.S. SEC unveils rule proposal to let Wall Street broker-dealers custody bitcoin 디지털투데이",
-   "published": 1796773379,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796775655,
-   "id": "019fc5dfe9c0fe67",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -333,25 +219,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3bb9e1bc9801ff1a": {
-   "title": "XRP vs SWIFT: Can Blockchain Replace Traditional Correspondent Banking? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0dHR2htbmlVdEtuSWd6ZUV5a1ZidzVWOEJMUUVnVmNSWGdrQkdfeDlndS1nS3FZbTNpclcxa3h6RVVEWlh5ZWs4M05GTTl1U3ctenByaHB6aFJ6bmd6Q0NkTHVtcTljMVNOdXYwV1hFc0dpdFNxanVTb2M4RGVmLUd1Nlc4OVNKdTVkU3ZtZUhnMWRTQzRweEdMeVMyUnY1VHJzWk5jV2lPMW8?oc=5",
-   "summary": "XRP vs SWIFT: Can Blockchain Replace Traditional Correspondent Banking? CryptoRank",
-   "published": 1796773311,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796776857,
-   "id": "3bb9e1bc9801ff1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -758,25 +625,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "47cd5cb0b22618c8": {
-   "title": "United States dollar - Ethereum (USD - ETH) price chart - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zR3ItNE1xMXB6Y0pocG5tUVdtcjF0a0Z0a0k1UkhYeXd5M1NKdDBiUzJZSmprZlJ2ZG12LU9xZmgtUWJQUmNsejVIczFnQjNYdmJLU3B6TWxiR2xJN0I5ckxWUy0?oc=5",
-   "summary": "United States dollar - Ethereum (USD - ETH) price chart Business Insider",
-   "published": 1796773630,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796779257,
-   "id": "47cd5cb0b22618c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b1621cb6cda29b3d": {
    "title": "Ethereum Foundation Warns of Critical BN254 Cryptography Weakness, Requests Tornado Cash Users to Withdraw Funds - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWUllY19aWE11dzJzVFE0TjZJNmhuOHhlR1JOWHNGanY2SnRyTFFuNUxsbE91UUd6Sm81UWRYWDVlTEMwOWZESktta21tbE5mcXAxcmw4V1FOMTdib1lQbmt0ZkRwVzZtRS02WnBNdVR6Vk94NlRGUkVCX1ZMMzhzX051b3BYeGlOQ0I2YzF1emk0TEhmMzd0VFhOODF4SGpOckdZY3VhLXc4bHdoRURoWHN2Nng1ZkRyc1F6TEs3TUlCY1FNaENzdHJScnN5Nkl2b0d6MkVnM01CWDdFVWxMeWhYaVJQREhJYUFtMjdRMGc0Zw?oc=5",
@@ -981,25 +829,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ff22af4fae0c6f41": {
-   "title": "Solana had the highest annualized funding rate among five major crypto perpetual-futures markets at 9.5% on Dec. 8. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVNJY216UGlvLTlHdUFtbk1RdWFMYkNNejhOc3hBbHZfY2JScDFTSEFsSkwtaUtnUFBxUF9XelItYTUwS3NkaElESnlzLWpPa21wdjJlVllBV1V0YlVtXzJ5SHdjeUtnZGlEQ25wZFhfZ0x5cVFuQ2VxS08wNlBpSU9wMmlJdF9MMndIQkZoc0lQVHM?oc=5",
-   "summary": "Solana had the highest annualized funding rate among five major crypto perpetual-futures markets at 9.5% on Dec. 8. Pluang",
-   "published": 1796773541,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796780461,
-   "id": "ff22af4fae0c6f41",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -1516,23 +1345,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "faf8258c0bb7fbd0": {
-   "title": "Price of PONSY Today - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MUVlQbzkzX3dyMkZQYWNwWWh2Q0tleEFLcGdNTlJDbDBfdGgxRWZHbkNVYVFIaTZJcWxvcTQ5bGIxUVpac0FZdHZkTzJGZzV6SkV3?oc=5",
-   "summary": "Price of PONSY Today Binance",
-   "published": 1796773680,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796784055,
-   "id": "faf8258c0bb7fbd0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8e63023f09ef327d": {
    "title": "Indian shares set for positive start ahead of Fed rate decision - Reuters",
@@ -16765,25 +16577,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "4ad636c4907a44e3": {
-   "title": "XRP at $100: Would Global Banks Really Need Such a High Token Price? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmN2NVpHSnhUdTZIemtCX2VVX21YMUl6YlhybWtZRHFxcDFNbUhKcGtkNzI1UVFxel9jZEJQM1F1WF9iU1dKWDNfellLNUlNNGU5SlpaMmZtblVQdk1uZTlOZGdxZ002TDFrOFhiODZnSC1jaFpyemllbUdBaHluRXpXbldHdnFKalpqSDc4bnBINkFtV1JHZ0tvRFRBZTNVSkNsVjl3?oc=5",
-   "summary": "XRP at $100: Would Global Banks Really Need Such a High Token Price? CryptoRank",
-   "published": 1796773311,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796830279,
-   "id": "4ad636c4907a44e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bfb94bd2390af123": {
    "title": "Cardano Price Prediction: ADA at $0.13, the $0.12 Yearly Low Is the Line to Watch - CryptoDaily",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2p3ZTJabW9iN1pDR2NLTE52bVpzQXlCNG1KWnlOYVFkc3NrYm56ZDdjRmVJcl9XMVRoenhrUjByM2gtNkhiQVhNamhkcThQVkJJTi1sT1JJbkRvTzJreE8yT3M4SUszdDlYQVRRTzdYVmkwbFY3SGVuMjZKM1pScHFITWxmdWtwdmc2VTRCek4wVlF6QzVUaHpoUVpwY3VOU0t2d2p6WkdURXp3LTN2RQ?oc=5",
@@ -18349,23 +18142,6 @@
    "kind": "regulace",
    "first_seen": 1796833260,
    "id": "99e5af25d3c1d8a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f2c4441709ecef64": {
-   "title": "2026 Year in Review: Mark Gorriceta on the ‘Mainstreaming’ of Blockchain and Building a Future-Ready Firm - BitPinas",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQQ2Z3MnJMMldyRkxLRDNPU2UxTU1IZHZsVzljNjFTeThVREJ4RG44SFRrQjhVUVN4X1ZKcU5VLXZWN2otWkU4cUxoVElLX0lfU3ZvZEFSbmdpUWY2U0FQaHVUaHpOQ0Y5cGE3dFNfWkNoUQ?oc=5",
-   "summary": "2026 Year in Review: Mark Gorriceta on the ‘Mainstreaming’ of Blockchain and Building a Future-Ready Firm BitPinas",
-   "published": 1796773800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796833260,
-   "id": "f2c4441709ecef64",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -32630,7 +32406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9974afd80813cd4a": {
    "title": "Bitcoin Rebounds as Security Risks and Global Regulation Intensify - cwibc.co.id",
@@ -43198,7 +42974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5016535a33d35a1a": {
    "title": "XRP Posts Worst Fourth Quarter on Record, Down 46% Since October - BigGo Finance",
@@ -45608,7 +45384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "28f0c67677da5bfd": {
    "title": "My Midnight Crypto View: $0.044 is The START, Not The top! | Cardano Feed - Howl.Link",
@@ -51351,7 +51127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a0ac693426f1c9fa": {
    "title": "Trump China Trade Truce Meets New Chip Fight, Markets on Edge - CoinGabbar",
@@ -56202,7 +55978,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e8d3cf156a9cd2af": {
    "title": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack",
@@ -56242,7 +56018,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c31abc041370695f": {
    "title": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million - The Defiant",
@@ -58261,7 +58037,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "19d16537112fd0d6": {
    "title": "Dollar Stablecoins Win EU Survey, but MiCA Rules Still Squeeze USDC - BeInCrypto",
@@ -60872,6 +60648,196 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "a9580e3a09c41bc5": {
+   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX29YemNXZEhpcjFPNFhPSlExN3dXNFhfNi1ydGNvRVNmd2xmVlBsaklKWFBrX25HTzZuS3VrWjBEVGxYTEZZMktJSXRYZ1kwTUEzWnJ0Q2M2bTcwLUI3SmFfdERINk5OOE1EcGVhNGhFVjl4dWgycVV0Mnd5UGFJZw?oc=5",
+   "summary": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January Decrypt",
+   "published": 1796931963,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796946658,
+   "id": "a9580e3a09c41bc5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0405c241c81b7f58": {
+   "title": "Ethereum Foundation maps critical work needing long-term funding - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGNWSGZzQk9CZHNlZnJqNTlhMjMzaTBuV0x3S1A2XzlZQkhSNjRHTjhKMGgzSzktYVcwMmRCa1lvQmF6bUlna3NySjVvaTk2Nk0zUzJlM1dNbVZZRDk1VXNYcGxqektFRnlkUU4tVFZ6Nll4NHl6TWxfZE56eEt6aXRRcW94LW1Zb1R4V2hWY1lkWUlRQXRpSkt3?oc=5",
+   "summary": "Ethereum Foundation maps critical work needing long-term funding grafa.com",
+   "published": 1796945849,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796946658,
+   "id": "0405c241c81b7f58",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f6d7f2205c09e08": {
+   "title": "Ripple Price Forecast: XRP under pressure as leverage ratio declines - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXJFU2kwdE5BNGtZMDlxdUpOVk1qLUJnREdFQmRWTERaaDR1cGFuSFh5VkxlcGVULVhiVkN6dFVab0thMWYxM2EzUnlUaGVwT0Ytc2NxV2p5dVVMWmdPd25OMUVQMW5yWTR1eC1iNmY5MHVCY2lXS01aaXFBVGFKYnZLZjh3OUlMWkFRNG9QOXhvWjVZLXpYNk5ncERqQU8wOWlHZTR4TXJ0ZlpzX0VYMGwtVFV3aDRucVY0clhpdlZYc0t4d05n?oc=5",
+   "summary": "Ripple Price Forecast: XRP under pressure as leverage ratio declines www.tmgm.com",
+   "published": 1796907352,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796946658,
+   "id": "4f6d7f2205c09e08",
+   "score": -0.482,
+   "words": [
+    "declines"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1ef4d3accca8dec9": {
+   "title": "Dogecoin Price Forecast: Subdued whale activity leaves DOGE exposed to downside risk - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOWowNS12QnZscnZyVW9ybFBHZk5oTzgwbU5Rb0V5bnhxN2hGdFRfMkJZZ1ZGdDFjZ1VQeERkZW9TS0hnZjdmc0lkN19PYXYxaFFQbFJQRlJoWjFPRFZhNllPdl81em5zSm0yMWFIZXFwOEw5S081UzVmeWxmeWx6MFlYUzZSMHpnVXlsbGRxZ0NfRFp5VlBub3NzbWpzazhpRVBwaURKTG9Xc2s3NzlQWEdxT2pla1V3QTduNktiYzdBMUY2NUFCSTE0T296eGhsU3VHX0RiUTg4anAzNU1v?oc=5",
+   "summary": "Dogecoin Price Forecast: Subdued whale activity leaves DOGE exposed to downside risk www.tmgm.com",
+   "published": 1796888296,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796946658,
+   "id": "1ef4d3accca8dec9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8bb454fbf56db992": {
+   "title": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZTc2NXcyWTlSOWVDNVNaeGxTenJWZ3RzY1VkV21hVFdVX3I5VzZtWkRGTkJGTUFZZFpULU95cE5oMlNqQV9pcEdFUDQ1cjBXR3AzX1F6T3RTQVU?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) Bybit",
+   "published": 1796860800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796946658,
+   "id": "8bb454fbf56db992",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e24d863c520ad7f2": {
+   "title": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenBoZ2VJek1sOE5odnRvanVBYm1mM2Y5WTQydGw2THI3LWdEWXF1clJKTU9GbS1ad3RJVWhUdTdfSFUtS21DbzRBOEhibTE5bnBLOTJZd3RWdVdGOTVoVXpTdURSQlVfY0J2TjlUOTN4SE5JeTRIUWJyNFpwVVVZUy1NQzZsRmk0cExkUnp0aTF6c1pkazdQM1c5eURNZS1ieFo3QmZGLWhYSGxTLVNES2dXVTc0WW5ZTGxZNmZLdk1BazYydUVJd25RcHc?oc=5",
+   "summary": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market? 24/7 Wall St.",
+   "published": 1796946060,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796946658,
+   "id": "e24d863c520ad7f2",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4978b6bf684f00fb": {
+   "title": "SEC and CFTC Accelerate Crypto Rulemaking as Senate Fails to Expand Spot-Market Authority: who 6 outlets blamed - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX2xuTnBDaWk5QmtrcV9rTnV3Q01WS2dBRmQyeWhUSXR0UmpjQ0o4WTZTbnZhNGJ1NEJlWXM3Zmh6NjNRUjBWMWZ4WXVZSFZ4Vk1ma0xqZmxQYXVDXzEtcmtaTGRUaDBielpzZUNuZHhYMF90THZsd1JNZ2RaYThwN0pfWkQzbXJ2anNWUkNKOXFBbmRaOTZ2Qk9oRy1feFpvczctbngwQlBVem43UmlFMTdQMjM1Um45WnBUYlEzZzN3ZTJyWnhSM1YyejFoazlzeGV3ekEtVlJCS1d5QWNuU0FkclREZlVr?oc=5",
+   "summary": "SEC and CFTC Accelerate Crypto Rulemaking as Senate Fails to Expand Spot-Market Authority: who 6 outlets blamed NewsCord",
+   "published": 1796945059,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796946658,
+   "id": "4978b6bf684f00fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c90d12e77ef709a4": {
+   "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbW9qTG9ZMUh3bWYxUDlMQU1RbExFNFNCZmk5SW5reFpnNDhhdzE2cjkxcXJvTjFUbk9jQ21Nb3Uzb2N1aTlOb1BmTFBKeU5YQVVRMElxVU5oUGYyRWlJNXpMYlJJV21EYUZMbGdWWngwVmcxS2otaTNycFBBa0ZwTW1oNXhEb1BiQzlUV1FBRW1PQzE2dm93VVdSRHNRWkllZHJaNFZULVBrYlByeGNLb0lsNUtpc0M4ZERMUDJrSGFaUGpOcW5ZaWpFaw?oc=5",
+   "summary": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat CoinDesk",
+   "published": 1796945381,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796946658,
+   "id": "c90d12e77ef709a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9eb7b5d3d6e6e5c5": {
+   "title": "U.S. financial stability council backs broader AI use, warns regulation could curb growth - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFFnOVpiY2x6emVlclBtaDRPTWdLQmZmZGwzQUYxZFRFTHZWNktndm5qLWIwTHVKaUItazVobjFzc0dfdUNiVXlLdG8xSTdqbHYwckU3SVpTa1k4c0ZNd2hXZE1NZVlNb2J5V1BQU1FHem1ERGlwOXhWbVJNSzNNalYzbWtWRk13ZkJscEVpM0lQN2Jad0w3WWU1WGZ3SmlqSmt0ZHFOUDFQVW0y?oc=5",
+   "summary": "U.S. financial stability council backs broader AI use, warns regulation could curb growth Traders Union",
+   "published": 1796945978,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796946658,
+   "id": "9eb7b5d3d6e6e5c5",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2835791b1ed126e": {
+   "title": "Watch BlackRock’s Rieder on Fed Rate Hike, Inflation, AI Capex - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQajVCcFR6WWdhX0dsQVZFaW4xRUFncC1fd1g1V1djalZUc3JoTER2eGhld1J0aU0xSVlva3BEYV9kdkwzaXJHVTFFVTRFV2hTZUpzMjRFLUJyaERPcE5ZM3plaWtoRjYyMWdERnA2bHVxNEluWTFnRG5RUFV3RWhCYjRya3pEUHF2ZWJnM1h2OFFiZUtTblhYanVqVWNpcXVuNVFhNVEycWNHVVFqWHc?oc=5",
+   "summary": "Watch BlackRock’s Rieder on Fed Rate Hike, Inflation, AI Capex Bloomberg",
+   "published": 1796914220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796946658,
+   "id": "a2835791b1ed126e",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
