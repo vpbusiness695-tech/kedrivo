@@ -1,94 +1,5 @@
 {
  "articles": {
-  "de662d14b8646b5f": {
-   "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
-   "link": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic",
-   "summary": "Bitcoin Magazine TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer According to TD Cowen, bitcoin’s quantum risk highlights the growing need for adaptable cryptographic infrastructure, creating investment opportunities in platforms that enable secure upgrades and asset migration. This post TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitc",
-   "published": 1796738100,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796738488,
-   "id": "de662d14b8646b5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a1e7b15468d0af24": {
-   "title": "Simple Tech to Acquire Hype for Eight Figures as It Builds Gaming, Digital Media and Onchain Payments Group",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/simple-tech-acquire-hype-gaming-digital-media-onchain-payments",
-   "summary": "Simple Technology Holdings has agreed to acquire blockchain marketing, talent and AI tooling group Hype in an eight-figure deal, part of its plan to deploy $200 million buying gaming, digital media and onchain payments businesses.",
-   "published": 1796738400,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796738488,
-   "id": "a1e7b15468d0af24",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "499e22482245745c": {
-   "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
-   "link": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
-   "summary": "As businesses look to enhance their security standards and brace for more powerful quantum computers, “the first call enterprises will make is to IBM,” according to one analyst.",
-   "published": 1796738100,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796738488,
-   "id": "499e22482245745c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca1120304840e374": {
-   "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ04taUdoMkozSzNHV3czMlJIVml3MjQyd1hUTlpmSTR0T3l1QmxjckVTY211V1RHUzI0WHdJQWZZSTBTNnNLaHRIWVk1T0NlUzZMekp4R0QxbHhtUWRqUi1FdHV1S0lxQWNEbjNlTThEQ21oTmw0dl9PLWF6ak84Yg?oc=5",
-   "summary": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer Bitcoin Magazine",
-   "published": 1796738100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796738488,
-   "id": "ca1120304840e374",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "75ee1370b5295c51": {
-   "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-   "summary": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
-   "published": 1796738462,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796739038,
-   "id": "75ee1370b5295c51",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bc8cd81bc5b6c03d": {
    "title": "Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
    "link": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
@@ -128,25 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9ca6537e81dbdf8d": {
-   "title": "Solana accounts for 80% of November’s crypto payment volume - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXZldDB4MDRZeDdzNXVOTmhkQWRWOTRVWGdiTDRGcF9IbV9DODAtaVZ1enRYMF9lVTlqQVZDZ0hIRlhWOUFwOVlfbVRUU3lyS1Rlb2tRTWV1NlU1WGNxR3IycHBYcGEyWlQtNWx2cmpHZ0pCRnB5ZUNGRWdiUjFtY0tn?oc=5",
-   "summary": "Solana accounts for 80% of November’s crypto payment volume Crypto Briefing",
-   "published": 1796738370,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796739038,
-   "id": "9ca6537e81dbdf8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "db4abf28d005dedf": {
    "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Nasdaq",
@@ -1535,25 +1427,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "92ada4f941486049": {
-   "title": "XRP to $1 in December? 27% Odds Emerge on Prediction Markets - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT00zUHNYZEZVNWEwNkVRVER6MGEtZklIRU5PZHJCQVhDY2R2Z253RzdTUGlrdUU5QWZEaGY4SkYxcWNIcWZLOUFYdWQ4UXIzazUxZ2RIQmFGcDlUTW9mZ1YtQjltczVuZWY4cHM2MVd4cjYxSUhGeVctTndjeDdybUFUQi1QMm5IX0hLNDgyd1pzLVotMlBqa3kzczdiaEZzWGloUlZmay1YZkdfM0lQc01GSXBWUQ?oc=5",
-   "summary": "XRP to $1 in December? 27% Odds Emerge on Prediction Markets TradingView",
-   "published": 1796738418,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "92ada4f941486049",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "45686753d9dc9fe4": {
    "title": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1Q3bUFwWWhTZ1BwekFuZlo5MUdfeGFfYkZOaVZNQjdRaEFsbklRazI0alEtOG5CLXkyV1FZY2NLdGNfYkxpQTFoajJHc3E4X3pPU2VPbTJHd3FyeFFRN1hIaDlpSUJ0MmJONzF6WkNqTVN6VEQydGNjZGcyLVVvOEUyNjNlR3E4Q1VJcmltOWh0bkxSWVpBRUV4bjNSTzllRWNGcUtRejRycVAzNlZ6RWoxUnUxQ2RMaUg3c1FMb0UtTlRKNVZ4ZC1vTmhjTW9GWDh6WFdUYTliZFJyQ3VXLXhXUGJIOU0?oc=5",
@@ -1992,23 +1865,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "f1956a8c6b59f737": {
-   "title": "NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UcWhUVWNyMEdqQ29yQmJmckJfQjJjd1RzSXh1b0FELTVRci1wMTN0aGxaVFU4d2h4ZjY0cFFKYTNEbGk2U29BSmtWaGZUa2FCNmlDRFRhSmhfNjBEWllDUk9wSlA3SHNoT0Q0RGl2cTlFeFcwQmJpaUN3?oc=5",
-   "summary": "NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? Yahoo Finance Singapore",
-   "published": 1796738040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796745689,
-   "id": "f1956a8c6b59f737",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "921d43645f619998": {
    "title": "Bitcoin Exchange Reserves Return to 2024 Highs as Fed Rate Decision Looms - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mUmF3clhEYkQ4NXlvOXQ5MEJJZXdmLUoxYVg5NHFJMFVid01iaFNHUFoyMnhMdmxfN3BidFcxQ2o0QTFCR1A3UnBKdDRsMGxYYld0aGdwRG4zZHdOWUFRZmU3eDl6a0d0U25KRGtXSXNsZUN2UkE?oc=5",
@@ -2240,42 +2096,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9cdaa38db7f2de95": {
-   "title": "$20,000 to Build on Cardano: The DevEx Hackathon - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxZmJHY2Y1NEZZTExOS3FBTE5FUWQ0REI2MmlSUnBRQmpxM2IzWFRMLTJZdXZ4TW5ZWFhR?oc=5",
-   "summary": "$20,000 to Build on Cardano: The DevEx Hackathon Howl.Link",
-   "published": 1796738439,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796746259,
-   "id": "9cdaa38db7f2de95",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "75e5448f512f7873": {
-   "title": "It's So Obvious What's About To Happen To Crypto.... This Is A Once In A Lifetime Shift! - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CMmktVzZJUUQxQjAxcmJWWEVmZkc1aFBGaEhMVlg2VzBOMXFTNmtfbnJILWE5d1ZLcVEw?oc=5",
-   "summary": "It's So Obvious What's About To Happen To Crypto.... This Is A Once In A Lifetime Shift! Howl.Link",
-   "published": 1796738414,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796746259,
-   "id": "75e5448f512f7873",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -7434,25 +7254,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a2b3256dcd99a679": {
-   "title": "What to know before buying Dogecoin in 2026 - Dataconomy",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeGIxOTBtdmpad2Y5d0YxWDhKOWlKZ0VPWkFUblRGUTlHR0FRWXpLVkhHS3JTV1VXdk9wTUlheTdxaDBPLTRxT3JJSFpXNkVSa2tBdlREV1lhWFNxQTNPek83M1FXU1d4LTNQbzNXZDg1b3lrTHVRVUkwdllTMm83Z3EtX1M?oc=5",
-   "summary": "What to know before buying Dogecoin in 2026 Dataconomy",
-   "published": 1796737954,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796760086,
-   "id": "a2b3256dcd99a679",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "00d82eced1b0bedf": {
    "title": "Crypto market sinks as whales buy the dip – Is a trend reversal near? - AMBCrypto",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1JQVjZqOVRrVVdSTTZVUWV1U0tZSFhSWFY3VjdPbkVUUkR3YUJBR2QtXzUtLUltVkpjYnF5d2k2X0E0bXJoemRYSlI1dXNlNWVKeXAtTzhEVU5jV0d2ZHBEa1ZNN0ZTTTJQVXI3eW92c2piZGkwOTNlN0ViVEVDU01nVk1iZWhEMFE3VTBiRDdBWEU?oc=5",
@@ -10283,23 +10084,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "86b228bef9addf9f": {
-   "title": "[COMMUNITY] FLAP Price Today | Live FLAP Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03R2p3WHNoV2htd0Vua0FqQzJqTFRnOEl3eTBrNEdhc0hPV1pldDlJS3d6b2lsMjZGWDJTNnFWVXJBQXBCUE85SlpBMVpiTjM1WUgtTHZEbVBSd2pGa2FJ?oc=5",
-   "summary": "[COMMUNITY] FLAP Price Today | Live FLAP Price, Chart & Market Data Binance",
-   "published": 1796738340,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796767859,
-   "id": "86b228bef9addf9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "f5958f1f3aaee2db": {
    "title": "SEC proposes crypto custody rules for broker-dealers - Crypto.news",
@@ -18628,23 +18412,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "54a72bad5266d010": {
-   "title": "Intel Tokenized bStocks Price (INTCB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uN2pKSFBqdTFobVZlTnQ2Z1BIeThzQU5PXzMzc0ppeEM2TFdVanpURVNkUGV0Z1RlTW1RX1BJLXFFX2daZmpKajgwTGlKbmQ0LVI0T1NJcnhmYkg2NFByblN6TDRfc2s?oc=5",
-   "summary": "Intel Tokenized bStocks Price (INTCB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796737994,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796801473,
-   "id": "54a72bad5266d010",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "faabd5f81d95280a": {
    "title": "Chainlink (LINK) Price Prediction: Oversold at $7.23, but bearish trend still caps any bounce - Blockchain News",
@@ -52037,7 +51804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1c0f64cd2dbaa0de": {
    "title": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
@@ -56536,7 +56303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "eef93c6c4363e4d7": {
    "title": "1 CUPSEY to BNB - The Cupsey Files to Binance Coin Live Exchange Rate - Bleap",
@@ -57265,7 +57032,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d90747e90d5049d3": {
    "title": "Nvidia, Stock Market, Inflation, Fed Hikes | December 10 Barron's Daily - Barron's",
@@ -57577,7 +57344,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4a7819afdbdf9d06": {
    "title": "PhoenixTrade open interest climbs $21 million to record $125 million - Crypto Briefing",
@@ -58531,7 +58298,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "38bd372db1fd24ce": {
    "title": "Forward Industries borrows $141.4M against 2.89 million SOL from Galaxy and FalconX - Crypto Briefing",
@@ -59084,6 +58851,232 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "2edfcc3bf170b9d0": {
+   "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+   "link": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+   "summary": "Clear Street will use an Avalanche-based settlement ledger to instantly settle trades between sellers and buyers on the ATS.",
+   "published": 1796911200,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796911290,
+   "id": "2edfcc3bf170b9d0",
+   "score": 0.197,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57001c140c38c8b2": {
+   "title": "Clear Street to Clear Trades for NYSE's Tokenized Stock Venue",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/clear-street-to-clear-trades-for-nyse-tokenized-stock-venue",
+   "summary": "The capital markets firm says it will settle tokenized equities against stablecoins on an Avalanche-based ledger for an NYSE-affiliated alternative trading system, pending regulatory approval.",
+   "published": 1796911200,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796911290,
+   "id": "57001c140c38c8b2",
+   "score": 0.245,
+   "words": [
+    "approval"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a834e99145d79fb9": {
+   "title": "India’s Clearing House Picks Canton for Onchain Settlement",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/india-s-clearing-house-picks-canton-for-onchain-settlement",
+   "summary": "CCIL plans to add the blockchain alongside its existing systems for fixed income, derivatives, foreign exchange and money markets. It has not given a launch date.",
+   "published": 1796910853,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796911290,
+   "id": "a834e99145d79fb9",
+   "score": 0.303,
+   "words": [
+    "launch",
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6af80b5299828685": {
+   "title": "ETH price range on Dec 10, 2026 at 8am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVlqcDFBTjl6ek1jeGt2QVFwbmhlZTdIVUUtTnc4Q3VGSmJIa251aVhrMVNUUlBEU2VZV0F1cHVQOXFqQWxpSW1LTUdaZEdDeXFTUVBLV20zaElybGN1c25MNndEOFRDa2tCZHZQN05acEcyaUo4UDdzVjU0ckpWaTZmak9tSzVTTnJ1TWVGck5YaVhMMEFDcFFoMlg1TUwxaHNRbzBPQXJIaWJZS2RwYVp1Y0w4QQ?oc=5",
+   "summary": "ETH price range on Dec 10, 2026 at 8am EST Prediction Market Robinhood",
+   "published": 1796905093,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796911290,
+   "id": "6af80b5299828685",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64345e4f407be61e": {
+   "title": "Misconceptions About the Public Blockchain Post-Quantum Race: Why You Can't Just Focus on Timelines? And What Makes Eth… - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2VFZTMVBwOVZMRDNhYWtHUVVwd1VHMDA5VlIzdGpyX1ladWdCMXQ2bVJ2OXVwWDh3bVFaY2ZvLVpNR2RYYnd2Wm9oQUExMjRJS2p3dENpTjhhNXJBcmQzTzdfTGVZQlRwS1ljckF3?oc=5",
+   "summary": "Misconceptions About the Public Blockchain Post-Quantum Race: Why You Can't Just Focus on Timelines? And What Makes Eth… 深潮TechFlow",
+   "published": 1796906331,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796911290,
+   "id": "64345e4f407be61e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7883defb4b33b0b3": {
+   "title": "1 NORTH to SOL - north to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jeEh0eXBibEcxUjRyUWhGMFVSRm80YTA5ckZZWDlRR0JQMmtpbnJUajBxLTRJUGduVW9kMnJpWGpFQlRVc3dmRmV1MUN2MlJxeWN4MEt1RmFROWNM?oc=5",
+   "summary": "1 NORTH to SOL - north to Solana Live Exchange Rate Bleap",
+   "published": 1796905654,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796911290,
+   "id": "7883defb4b33b0b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d463d531a8891740": {
+   "title": "XRP vs. Bitcoin: XRP Ledger Advances Quantum Security Testing - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb05FNURnU2FsZ0x2Z2lzVWtySEJpNV9FOTNadlViVk13bDJ1Wkw5b2NQN3VXSlpzSVlDYjlqSnB1bFpvM3g1OFVrWlVqdjc1b2ZNUDdvYkxJcFNXWDI0eXdXN05jRjBmalFneVFBYVQ5eUVwUXdwTS1TUGZ0X2NxZC00N2VJVnVxUjlpczhNanY?oc=5",
+   "summary": "XRP vs. Bitcoin: XRP Ledger Advances Quantum Security Testing Coinpaper",
+   "published": 1796911040,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796911290,
+   "id": "d463d531a8891740",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e4739c0798b5a82": {
+   "title": "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5",
+   "summary": "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) Seeking Alpha",
+   "published": 1796909417,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796911290,
+   "id": "2e4739c0798b5a82",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "284ced136d7ce3d5": {
+   "title": "What's Going On With NVIDIA Stock Thursday? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUy1Ra1VXcjc3Q1ZHTlB4QlFZQ0FnMWZ3M2VXei1nSDZUczBrclh1X25KOWhNM3lQbEFUOW9aSEtYWWxaMWcwRnF0OEU3ZEJEYlUyd082clQ1X2M5d25KQ0tHVzk3ZzVOVmZKemVZODQwQ2lHX0d3d1lrQ05iU3VtUDRCYTk5ZXV1SHd6MnZiaEZhNUJuejJOclFEX3paX091U3lZ?oc=5",
+   "summary": "What's Going On With NVIDIA Stock Thursday? TradingView",
+   "published": 1796906457,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796911290,
+   "id": "284ced136d7ce3d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0dc1c6142fe7b97f": {
+   "title": "Nvidia CEO Jensen Huang’s Salary Is Now $1 a Year While Interim CEO Got $20M for 11 Days - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUNsLTBwOFJHdEVYMGtudlpVWmJXSzd5MHVVTklVRUVZTnNKQjQzRk14VjhBbG9xazd1eHdGZXVaaWZJQUNEZWt2ZDU3NmlNQnNCOEZTVGV1V01MdF8wcFZzbnhGbHBlUTk2VFZpT3N4UFNDQ2tlWFQ4VjdURXcwUktjT3ZQX0hTTE1OQndiSzhZR0hpemNtQ1Z1WQ?oc=5",
+   "summary": "Nvidia CEO Jensen Huang’s Salary Is Now $1 a Year While Interim CEO Got $20M for 11 Days Yahoo Finance",
+   "published": 1796905728,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796911290,
+   "id": "0dc1c6142fe7b97f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5af682f6efa7e3ab": {
+   "title": "Nvidia sticks with its numbers, for now - Axios",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RYXVreVJzcS1IUXhJc2dZenpFOTJzWWdwdlZWZUNZb0lqTGZ6TGg1eWdYWGRFTzUyRENpUXMtZU00Wm5aWF9ZU2dYRXBjWEQyb3ZzVk1zeHdWM0pYSDBIRUVjSlUxSmYz?oc=5",
+   "summary": "Nvidia sticks with its numbers, for now Axios",
+   "published": 1796905242,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796911290,
+   "id": "5af682f6efa7e3ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c2f8d0321d491a1": {
+   "title": "Fed rate hike will impact retailer tech advancements, store footprint plans - Retail Customer Experience",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR3VRcVFDNkpYNEFfaFJMLUZKXzZ3V2RjbC1LbFRWQkttMi1EUHRzZWV4RGNBR1BtTGZFWTR5bGwzbWQ5a1psN212VWpRcjhDV3hDV1g5bXloWTlMOWowd3BRSzhTb01MRGlFckZ2d3lzNFQ1UExxeUdyWFZSblVWd1Q0YWVUQzNFQmE1TVVuX2pPdlhsVHlWc2pSZllKX2tnQ0pSMUxneWoxRjBWN3VYcUdodlFnNDJBbVRFSUJ3?oc=5",
+   "summary": "Fed rate hike will impact retailer tech advancements, store footprint plans Retail Customer Experience",
+   "published": 1796907592,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796911290,
+   "id": "5c2f8d0321d491a1",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
