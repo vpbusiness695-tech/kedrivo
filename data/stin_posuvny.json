@@ -1,60 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 80,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.80801,
-   "sl": 0.7951747389953331,
-   "sl_initial": 0.7951747389953331,
-   "tp1": 0.8272628915070004,
-   "tp2": 0.833680522009334,
-   "tp": 0.833680522009334,
-   "qty": 835.6050931052455,
-   "qty_open": 835.6050931052455,
-   "risk_usd": 11.66,
-   "notional": 675.18,
-   "entry_ts": 1796847060,
-   "checked": 1796914892,
-   "reason": "„Ripple sees corporate treasury and stablecoins as next wave of institutional adoption - 디지“; sentiment XRP −0,04 (24 zpráv za 24 h); trend: cena 0,8080 $ nad 50h průměrem 0,7983 $; RSI 14: 51",
-   "quality": 75,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -7.37,
-   "last_price": 0.7998,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Ripple sees corporate treasury and stablecoins as next wave of institutional adoption - 디지털투데이",
-   "fees": 0.337589,
-   "slippage": 0.135035,
-   "funding": 0.033103,
-   "funding_ts": 1796889600,
-   "trailing": true,
-   "atr": 0.008556840669777969,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.7 ATR"
-    }
-   },
-   "base_risk_usd": 11.66,
-   "orig": "papir_graf:45"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -5186,6 +5132,65 @@
    "gross_pnl": -9.26,
    "pnl": -10.13,
    "r": -1.0
+  },
+  {
+   "id": 80,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.80801,
+   "sl": 0.7951747389953331,
+   "sl_initial": 0.7951747389953331,
+   "tp1": 0.8272628915070004,
+   "tp2": 0.833680522009334,
+   "tp": 0.833680522009334,
+   "qty": 835.6050931052455,
+   "qty_open": 0.0,
+   "risk_usd": 11.66,
+   "notional": 675.18,
+   "entry_ts": 1796847060,
+   "checked": 1796914892,
+   "reason": "„Ripple sees corporate treasury and stablecoins as next wave of institutional adoption - 디지“; sentiment XRP −0,04 (24 zpráv za 24 h); trend: cena 0,8080 $ nad 50h průměrem 0,7983 $; RSI 14: 51",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7998,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple sees corporate treasury and stablecoins as next wave of institutional adoption - 디지털투데이",
+   "fees": 0.669815,
+   "slippage": 0.267925,
+   "funding": 0.033103,
+   "funding_ts": 1796889600,
+   "trailing": true,
+   "atr": 0.008556840669777969,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.7 ATR"
+    }
+   },
+   "base_risk_usd": 11.66,
+   "orig": "papir_graf:45",
+   "exit": 0.7951747389953331,
+   "exit_ts": 1796915280,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -10.73,
+   "pnl": -11.7,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -6055,14 +6060,14 @@
   ],
   [
    1796914892,
-   2235.16
+   2230.83
   ]
  ],
  "next_id": 85,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796914265,
-  2241.18
+  1796915458,
+  2230.83
  ]
 }
