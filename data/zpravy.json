@@ -1,121 +1,5 @@
 {
  "articles": {
-  "ccc5dcc692059e81": {
-   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
-   "published": 1796744608,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796745059,
-   "id": "ccc5dcc692059e81",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "83fcc339bf089b9e": {
-   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
-   "link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
-   "summary": "Bitcoin Magazine SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks The SEC has proposed rules that would allow brokerages to custody stocks, tokenized securities, and bitcoin under unified customer protections. This post SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
-   "published": 1796744870,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796745059,
-   "id": "83fcc339bf089b9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d1f47b0f7a3a867a": {
-   "title": "SEC Proposes Crypto Custody Rules for Broker-Dealers",
-   "link": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
-   "summary": "The plan would add safeguards for customer crypto that isn’t a security and spell out how brokers account for digital assets in their capital and records.",
-   "published": 1796744973,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796745059,
-   "id": "d1f47b0f7a3a867a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "a73adcc3fd775795": {
-   "title": "TokenLogic Proposes Higher Rates on Volatile Aave Loans",
-   "link": "https://thedefiant.io/news/defi/tokenlogic-proposes-higher-rates-on-volatile-aave-loans",
-   "summary": "Active bitcoin reserves would get a separate rate curve, while 36 reserves closed to new borrowing would get higher base rates to push borrowers to repay or move.",
-   "published": 1796744877,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796745059,
-   "id": "a73adcc3fd775795",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b37cca542545d7cc": {
-   "title": "Ethereum is back near $1,400, what would revive the rebound? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42N3hCYThyalBKSGdrTzhKd3FtYjZiaEJqZTRmQXRhVGpFczBaYTFqSHVrdU5pSmxEeE5TWGZHQlRNSWI2VTU1bS1reFFsV0lnLTZrbGhRQ3NhSTM0ZGd1X2NuQVNveXJDakxr?oc=5",
-   "summary": "Ethereum is back near $1,400, what would revive the rebound? Crypto News",
-   "published": 1796744539,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796745059,
-   "id": "b37cca542545d7cc",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "43870ac35eb825d6": {
-   "title": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEVnZFdLd2pJVlRyY19NMFVPa2t0eUF2MXVORWpleGgxRUVnVi1iU2sySHhyLWZ2TC1RUWxqQXZBZ1BKQmJ1RF9hcGUwc28weUZZMDJvSE5LWTlWQWNwdHFoVjBnelhHeTdtYlFyR3pVZWkyRlpmV3RhWkRXRkJsR2RHTThSTmEzbFdrTzROUGRvRDRHU2hLXzVBYXdudEZwNWdoUFRHZFlibHFhYURsQ19RNTh0ZHZrTC0tZmNOY0tjWG5nSUMtcXAyRXRmdUNNTGRMOHNwNmhreGZzSjNxQmlKVGMxSFBCTzZV?oc=5",
-   "summary": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update www.tmgm.com",
-   "published": 1796744469,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796745059,
-   "id": "43870ac35eb825d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "fd96ebe6c3bb1fca": {
    "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
    "link": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
@@ -147,29 +31,6 @@
     "war"
    ],
    "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60b1259b95bbec04": {
-   "title": "Bitcoin rises 2% to $47,500, Ethereum slips below $1,500 as crypto recovery remains uneven - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOck1LV3Y4UXBQdHVobTEzVGV5bFBPd0h1aExxcHVZRDZJUmhKWnRnbHYxc2xfbFlaVllOUkNOaUhpOWpMa2hJYW04UEdQOFp2b3BTVS11UTliVEpOYWZ0el9PazlTMFBfaTZjLXJydThzRDExS0YtQU9iT240Sl9pOHprMkd2eWFCdDNWMkNrX0NLMkJoWUlrcEdSdWQ4OFVCdG0wRHZkMGhPemJwdVh4Y3hXMTRNQl9LWk1Vb0pWYl9FSzBsSnBiQmEzUlJobElWZnMxVTF1aVhhVl9iZnhFenFZanRKMG1HODAyZi1OLXhCTFd0LVh1aC16X1dxRGZmem9lddIBigJBVV95cUxOb05xaW9tTkVmRE1lYkkweVFEdnB0dVFfV2N5RWRUWkV6cDNVQkt2Sk9La3RBLUhvd3MtYWRzU1JQdVhINUVoaTB1dXpmVHlkLVRuRDFBT3VJRTI1UFFOeDkxWG1CTlZxRzY1V1pBRERqMEdXc01PVGZNblRwUzQ1SEpRYk9VX3FCaThKV0hLczk0di1qVzdGWlZsaGxwUmNzTGRCdjh0YURPOS1VZ2VUZnQxN2NIUlpxcVRPQVJXUkliLUJ1R0cwaEgwQ1VfWVR3TS1lblRyLVFiM2FtbG5LNWJ2b3FuQzdMS3EyemVidjVQQVVKQzV1RG1BdW5RckxpdzdnYkZNajh6UQ?oc=5",
-   "summary": "Bitcoin rises 2% to $47,500, Ethereum slips below $1,500 as crypto recovery remains uneven The Economic Times",
-   "published": 1796744585,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796745689,
-   "id": "60b1259b95bbec04",
-   "score": 0.809,
-   "words": [
-    "recovery",
-    "rises"
-   ],
-   "coins": [
-    "BTC",
     "ETH"
    ],
    "macro": false,
@@ -278,27 +139,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "92cf814c48df1a49": {
-   "title": "Dogecoin Price Bearish Under $0.04840 Cap on December 8 - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVVvcUtLMm9fX1hlbExfNTF5cElaR0VCejdFYV9WbE5wSER0WEhGWDBsVzllam9iWENaOUZLaG9LM1ZhczNCQUFCQ0VFZUtDc25LT0ZmeVRHdVdDbUpscTdhZVBib3pDeEZQbDdNYWc2Q18yV05XQWZBc2owalkxLVRndXZuYVZrYTNXRG5NYnJOam1zb1I1N3Nrdw?oc=5",
-   "summary": "Dogecoin Price Bearish Under $0.04840 Cap on December 8 The Cryptonomist",
-   "published": 1796744954,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796746259,
-   "id": "92cf814c48df1a49",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cf5de439bf261c37": {
    "title": "SEC Penalizes Former Dogecoin Treasury Firm Over Disclosure Failures - The Crypto Times",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFc0Tk05dVhQU0ZEUGg5TXdwa2tGbEZmUDF5dE0zUkN3VWdrTjBuOTJ2bzlIcUt3REtxQ0o0Rzk2YlFnMEtfYkh4ZWxOWlNCMW5iT2FidXRKMWM0M3UxcmQyWFRNWVNsd09ncGZRck1VRFdjSFhxUy1zcjZDU1dhak1UNW1rM2EwanhNZThnb2VKd2JTdnpScE9YcFItRWtyY1VKS0FraHM4U2s?oc=5",
@@ -358,42 +198,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "21c75c8634d4e39c": {
-   "title": "Cardano Trades Sideways at $0.13 Amid Quantum Readiness Update - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNWtydW1STWdIM0RlUmk1TEZoYU1RSEQwMHBXNVpOVFltdDdnaVdzaVBWVEZqNngwU2lUNlFHc3o4VEFPYk9PbDVJNENjcC1kYU1vY2lBOXVHUG5GX0dxQ2RZMFZaZHJKeUJJZVRGRnlZSEluTGZ2MWgyWTF0UEw3T2taY0pVdw?oc=5",
-   "summary": "Cardano Trades Sideways at $0.13 Amid Quantum Readiness Update Wisevoter",
-   "published": 1796744940,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796746259,
-   "id": "21c75c8634d4e39c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d63a8b376077e050": {
-   "title": "SEC Proposes Rule Change to Allow Broker-Dealers to Custody Non-Security Crypto - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZSmM3OWpodXJLWkFpbC1CYlJnVWtjbnNBb252aVZwdTR1QUVxUXhFQTlyV2tiQW41RUtpamNFYVFsT2FPTzFkMTVfdm5acDlVRlU1RA?oc=5",
-   "summary": "SEC Proposes Rule Change to Allow Broker-Dealers to Custody Non-Security Crypto bloomingbit",
-   "published": 1796745039,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796746259,
-   "id": "d63a8b376077e050",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3dea4b9628057344": {
    "title": "SEC Proposes New Rules for Broker-Dealer Crypto Asset Custody - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dzhNYjNhVG1GRXZTSWNna0lmOFQ1RG9NVVZiakIwS2tsMjVsYXJNWE1PeVFsOU5kdU9fdHhKbDlTVlVwLXphcUNYSmVpQmZHb2RvTmxrTlR0aTJPMm55OEU5VlQ2ejZQRmZPMkxGd1c1enc?oc=5",
@@ -410,25 +214,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8afd3f3778ca2004": {
-   "title": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNzlIM05hbFl0dXZiWkNCbWlFQ2pkM0w4bThwVUNzS0lYSHhzclJsV2dGLS1QWlJDdjYxTk93LWhWeDFfS3lBLXhrMUVNS2hsLW15SHBzcEE1eE96SWh5N2hwU3ROREJjVnZGN2MxVkJQYmVJcHNmOEFGUEc2RVZuSDYyUVRDcXhnUmFqOGt2bmd0WWE1WWhFeWt6Sy0?oc=5",
-   "summary": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals Yahoo Finance",
-   "published": 1796744829,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796746259,
-   "id": "8afd3f3778ca2004",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4e08ed6109cf492b": {
    "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
@@ -1028,27 +813,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7718347170fb2600": {
-   "title": "Ethereum Foundation Declares 'War Mode,' Makes Post-Quantum and Post-AI Security Top Priority - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMi15UlFzOUZ1LWVQNFNVeThxdGR5QUIySU9TTnpSOTByaWVtM1RBVDY5VFpHZkQyTVdWbWJmVGJpSFJuYi1nSDRjQ2N4Rzk2d1RRVmQ1dkhjS2VzMnRMeFB1cnBCMTZuZWEzTVlqaTBGWm9GbXBxdTVNeU5RRlk4US1TeFl1TG50cnFGb2dNNTNyc1p0aUxGQ0VmR3dhdU45NVdxdmlIdW90dS1jZnhvMFBtdm1UR1hKNzJkYzA2Q0YxQ0o4V0d6Y0lUUWI0bTRmT2ZtY2JiWGFMM3lYQ3NLSjFQNE15QU5E?oc=5",
-   "summary": "Ethereum Foundation Declares 'War Mode,' Makes Post-Quantum and Post-AI Security Top Priority TradingView",
-   "published": 1796745036,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796748659,
-   "id": "7718347170fb2600",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "33951d41e44cc2d2": {
    "title": "How GMX plans to repay Solana pools after a $420K loss - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VMlNublRGeVdLUmJ0SUVUSXdZUlVuWjJVMHEzYjMtLTVfd3FHUHRsMlBQZHVoQjQyRzBRejFiY0l3SnQyTjVGQU1OLW5PdTFwX2xaZVFrZWdSM3dvajJQUQ?oc=5",
@@ -1333,25 +1097,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "64a12a0eed5f1648": {
-   "title": "Graham Stephan Bought Bitcoin After a $200 Billion Crypto Wipeout, Says AI Fears Are Overblown - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjcwcWVBNmpxeW5zcHE0c1JDcjNjVEQxZ19QdjFTOUdyVVQyNGplYlFDZDl5eXJrMEx2NXIwQ1BSSE5WSnZRVmpnMXVyd05hbHVza0hMdl9TRWFfLUozZXhwUW5Fckd3b2ZETWdGV20yYm5uLUNHRXNlZ0JzdDljdnIwUzZYa2w0TE9sWFhTcU4tNzZ1REtucm1ld192Ylk?oc=5",
-   "summary": "Graham Stephan Bought Bitcoin After a $200 Billion Crypto Wipeout, Says AI Fears Are Overblown Yahoo Finance",
-   "published": 1796744706,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796749849,
-   "id": "64a12a0eed5f1648",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1852,25 +1597,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bf7e3e95b0aa2145": {
-   "title": "Bitcoin to CHF (BTC/CHF) Today | 1 BTC to CHF Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GaVVlNzR0RHhXS3JsNDM0NzN0dWhuX2lVM3FqdklCR1Q2Vldpa2hBWlVEUmxhazJyQktYZkVvTFdrT0UxQV9QbmlWR0xZSldDNjBlVmFMRmxlejg?oc=5",
-   "summary": "Bitcoin to CHF (BTC/CHF) Today | 1 BTC to CHF Live Rate & Calculator Binance",
-   "published": 1796745008,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796751655,
-   "id": "bf7e3e95b0aa2145",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e2de13d4ca43a4d9": {
    "title": "US Finalizes Rule Expanding 401(k) Access to Alternative Investments, Including Crypto Funds - bloomingbit",
@@ -2723,25 +2449,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "2218a3be80c1a602": {
-   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TczlMcVFhSUFYYXpjY1YwWUNEX1pGeEZlNDl5STVibktSUWJvTk9SdVRHRERuUmU1dFZ3SlFfSmlYWkZuWW03a0hyZVlFcDVjSnhVZFRpQkVpTzVIRFNOVF9wdTFDanp5X000cFpmajBZYUZPeGVkaUhoc1VJLXc?oc=5",
-   "summary": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks Bitcoin Magazine",
-   "published": 1796744870,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796754067,
-   "id": "2218a3be80c1a602",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "214d70fe024f1872": {
    "title": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles - Yahoo Finance",
@@ -8154,25 +7861,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "24dd055461df6059": {
-   "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHlZTzRFdk1XN2Y0eFE2aUxQZU54UnlINERpb0R2Vjc5bE1MaHYxbVlCd1Z6TFA4dXBEOFdiWU82c2lRWjU2YTRLaXJCQWN3RjlkTG9mVVQ4amJtZGZFNldVVlRNaEpSNVE1X2NjaWRScjM1SmhCV25UVnBKMlFyRmVBd0Z2VWt3RHZnTEFwLVRwekQxOXQyWnh6d1dOVHp1TkthSDA5a2lNS0tUNkRHUjhpNGJUcTRJdGo0YWE3T1hZdlg2Z0xGempLMHBIOGFMblV6UHpSdHJnazg2aFJjcmk3MV96NGdHNWVB?oc=5",
-   "summary": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson www.tmgm.com",
-   "published": 1796744469,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796769071,
-   "id": "24dd055461df6059",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "83c48855616424d7": {
    "title": "US gas prices tomorrow | Prediction Markets - Coinbase",
@@ -28743,7 +28431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fc676657b818f377": {
    "title": "Cardano Foundation defends $5M events plan as DRep support stalls below 10% - Cryptopolitan",
@@ -37559,7 +37247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f178e3ca2ba07420": {
    "title": "Waters Wins Steering Vote for House Financial Services Chair",
@@ -38294,7 +37982,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "136ad1302b79d317": {
    "title": "NVIDIA Could Be the Deal of the Decade. Here’s Why - Yahoo Finance",
@@ -43386,7 +43074,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "76389fa3d63d87af": {
    "title": "How fed rate hike could impact your credit card debt - AZ Family",
@@ -43405,7 +43093,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "63d3d3989e321b7b": {
    "title": "Fed raises rates a quarter point. Trump says they are too high. - WEEK | 25 News Now",
@@ -56978,7 +56666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "70380bf86c6a9964": {
    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
@@ -58398,7 +58086,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0d89b395fd29f6e7": {
    "title": "‘Fear is easing’: Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
@@ -59367,7 +59055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "22d47ea3e2c5ccd0": {
    "title": "1 SOL to BSTONK - Solana to BaseStonk Live Exchange Rate - Bleap",
@@ -59552,7 +59240,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6c0537d28aeb7a59": {
    "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike - 24/7 Wall St.",
@@ -59805,6 +59493,212 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "54163d94f1f309bd": {
+   "title": "Bitcoin daily active addresses hit highest level since August 2025, Maartunn data shows - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcF8yMmtRbU82bUF2YmRSZmNIQk5rUjVNRzk1Q3djSWo5bnU0WlBRMktlR0daZ3ZfLTU0a0xtWTJQMkhmQlotN05GVVMwMmlyYUV1TldhcHVjNW5TaEswZFFuRUVCM19DUjdqQUoxSnYzUjFCMWFjdkZBRHB3RFdPVUZOWld0eURna1VPZHZ0MW9kSFJYaEJKanR2OTNEbnNKQ3cxTDNVRVkzQWZoZElPaUlhUzZwNnBhTUM1WmVHMTJTWk1XRFc4WmlqWFFZQ29JcXRwMGl6NU9CYlFPVXRMSHJOVWtMdw?oc=5",
+   "summary": "Bitcoin daily active addresses hit highest level since August 2025, Maartunn data shows TradingView",
+   "published": 1796916761,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796917859,
+   "id": "54163d94f1f309bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08a61c86257d3270": {
+   "title": "Bitcoin gets new path into the $10.8T US 401(k) market - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WX0RRU0RmZGZzQnJtc08yZW42OUlNMnQtdVZJcUl4SHFRQ0RjTktjY1FhQkg4NWlwT29EcnpVaV9xQnppcVYtX3c1d2RkUVF0Q1V2VzN6ajJXVzJuQUYzVzc1T0FYRTNVWDVlc1FwMmQ2S2FYNEE?oc=5",
+   "summary": "Bitcoin gets new path into the $10.8T US 401(k) market Crypto News",
+   "published": 1796917380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796917859,
+   "id": "08a61c86257d3270",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f7a4ba98a1ff5c0": {
+   "title": "1 ETH to SIN - Ethereum to Sinverse Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfaWtBNU9zdDV3cWtad2YzeTJwd2NMeGlST2pFZGVNd0RpUFpodXFoTmw2bDlWUFdLOHFXdGVJLXlvTGloejhKT2tNQkpsMkNHQTdSaTFFaGhHZw?oc=5",
+   "summary": "1 ETH to SIN - Ethereum to Sinverse Live Exchange Rate Bleap",
+   "published": 1796910915,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796917859,
+   "id": "9f7a4ba98a1ff5c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ada9dc53b024f94": {
+   "title": "Cboe Leveraged ETFs Bring 3x Bitcoin and Ether Bets to Traders - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTUp5YXdYZDBGV3p6VGpzRElyRXpESG1MN0Y0Zmo5S1o4UG4yREVsaVNjZG1UYTdjMm03dWIxYnhRei1kTzJuekc1VXZXV0xfQmRZbWdmeEZzdC10N1gtaGd6c0NDNkswYUQ3TjBJYXRkTC1BUzlCZDQ5X2Z4alFHWmFhOE1pNTNT?oc=5",
+   "summary": "Cboe Leveraged ETFs Bring 3x Bitcoin and Ether Bets to Traders CoinGabbar",
+   "published": 1796917260,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796917859,
+   "id": "8ada9dc53b024f94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41c075ff8f4f5fd5": {
+   "title": "Cardano Price Forecast: ADA consolidates as US CPI holds steady - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSW8xbWVRand1azhJOWVaZFJRR21PQTRfMmlpYU16YTI0VHNBX0ItTE80MlUwYzFvaUR2TzZtYkdaVFFrc1R4b0VNdjg1T1BiMFhDMlB3bGFUamxBa1EwajNkRmQ4d1RHTHI2cjlmQXRfaUpxNkJTajFObm92NFBzdTdUcURSYmdwVHI5a2ZBZzRsT01pNzRQZGxIT3ZVZWRvb2JsaGl6ZU5RbWxsZXpKMEtjbHFLbWdiZnQxZXM4Q1Uwd3QydFgw?oc=5",
+   "summary": "Cardano Price Forecast: ADA consolidates as US CPI holds steady www.tmgm.com",
+   "published": 1796917782,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796917859,
+   "id": "41c075ff8f4f5fd5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "233138d223c6c111": {
+   "title": "Lummis Says US Regulators Could Use Stalled CLARITY Act as Regulatory Blueprint - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQzJRV3JnVlVLemliSUJaNmhPTFFGX0xLLWU0YWJaREhma2FlZXhpcy1pQnpYUk9DVGdSU0dvZmh1YmhkRThYWWQ2TEhsWkVwdDVyQ25sUGF4cWMxWkZjMEE5NlAwbTZmWjZWdXE0RGl4MlU2bktJb1dSZExxLWlIRlRlMXg0TVBUbTZicmFJR2hOUzFsTXZsQXRqYU4za2xKWS04dEFBaExubUtoUTQ1eVRCNlc1UkVnckxjWUtxaTJKT0YtX2RXcGNmX2ljbjZWZXYxYVpGRHBfZw?oc=5",
+   "summary": "Lummis Says US Regulators Could Use Stalled CLARITY Act as Regulatory Blueprint TradingView",
+   "published": 1796849908,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796917859,
+   "id": "233138d223c6c111",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7a62840611d54693": {
+   "title": "SEC grants Quidax full licence as Nigeria’s first crypto exchange - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmJmTkhGOFV1NXpFbW90dURRSjBjLXdUdXpBOHEtX3AyWV94b05hSUF1c2dGWE4ycDZydy1ncDZZZHJJRFZyQjY4MzVMa0pzLWcxamxpWk9rNjdCN3NNMlRQV1ozbTBzYUJVTzNZUHRDeERCdVFscGJfTHBjZjFudUUtYmduZHNLbEtJb2NtWHF0em1Vc1d0X0NfSTRuQ0Z5aXc40gGoAUFVX3lxTE5WTXZUeVRpdEI3VHh3M3FaejZuZWxHMEJiYlZoR3RqcnhlX2tpSk8wZ09VVlNrYkdPd2ZhRzMxNk5FSEI1ZGVQSk1NT0xaay13QThSYk11NWN1a2ZicXRrNUp6M2NRdHFyUkZLeERfellZOFJRRGdzc29obXZObXliNGkweEJMd1RGU3A4T2RLZHQ0WU1rTUQ2QVQ0V19MWERKRnlhelJZLQ?oc=5",
+   "summary": "SEC grants Quidax full licence as Nigeria’s first crypto exchange Vanguard News",
+   "published": 1796909965,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796917859,
+   "id": "7a62840611d54693",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "119724f16efea418": {
+   "title": "Société Générale Bitcoin Custody Expands with 21shares ETPs - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00MmFVcFBNQnF3MTBpaWxtQ1pLMk5YZGZhMEVWYk9uSlNsamZyUUdqS0tmMmJEY2tQSUhGcnNFdUI5LWhyR01Ua3lYTXFobVY1V3diRmt5ZnpDQzhpU3FnX09KQVhqaHd6QzBRd1dDOExoV0p6VkwwN3Nkbw?oc=5",
+   "summary": "Société Générale Bitcoin Custody Expands with 21shares ETPs The Cryptonomist",
+   "published": 1796917201,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796917859,
+   "id": "119724f16efea418",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ecfc7726fa5ff5ea": {
+   "title": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
+   "summary": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan Bloomberg.com",
+   "published": 1796916815,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796917859,
+   "id": "ecfc7726fa5ff5ea",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c12c88925b81f7f": {
+   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - WDBJ7",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM1pkLXB4TEYySk9KUkNCUzlmOXRzcUEyWkktakRMcE1pcnFRcXF6dEVCcmlILWViR0gtZUdfVkJ0aWh4S3hnMC1Gb3UzNzhJYWIxNWlYLU5td3Y1MWtLb1pvZnBQTDVzdERLQlA1ank4cXVvZExQUEhMX3hmZmJqc2I2YmFoSTZhdUh0cDQxWFhBZ3hKSlptZnNubWpIczktZUdCX2JBNHhZLXlMTWI4QTRZTTViYjJM0gHMAUFVX3lxTFBTbXVPZFAtRFp0RGRRNXQtM28yTmY5dWJlY3EzdC1TS2g5U1UzQ29zR19ZLU9pTHZrS3d5YS1xNDJ5aWR2VmpEQjJ3OGRCMmFGNV96S1BfdV9ZZXRZaUs1RWVCdlBxTnVFeWtTWFl4V2RRM0hrdWpWVG8teHBqZ1Z3ZE9Pbzk2QmJ3STNOYU1nTVIwWFZJWEx3NDFLNUMtY0dfbVpiUTRyaWlIdkZQb1NITk1BbEFlel9hUndMSnhRLWtvbDI0SFdhZWYzaw?oc=5",
+   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do WDBJ7",
+   "published": 1796910060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796917859,
+   "id": "4c12c88925b81f7f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "7709df23a28dec80": {
+   "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZnFKaVpGS192b3RYVURMWTVyYktBMjRXSmhCeWJrdVBHUDM5djZKOUhXMzRCSHp5MzJuRjZFVlVJcHNNcXc4Z3VkWjUtczBabDNWQlNNUWRlNnJQUDZBamJFTGZPRkN1ZW1IUkduRFllSlRNb29RVVRmS0E1MVgySGozLS0wdGROMmNsdW9jd0dONUJP?oc=5",
+   "summary": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions CBS News",
+   "published": 1796912220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796917859,
+   "id": "7709df23a28dec80",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
