@@ -1,62 +1,5 @@
 {
  "articles": {
-  "3f87f49dd00e7f8c": {
-   "title": "Fluid Restores Smart Debt Swaps After Security Pause",
-   "link": "https://thedefiant.io/news/security/fluid-restores-smart-debt-swaps-after-security-pause",
-   "summary": "The fix went live on Ethereum about seven hours before Fluid’s announcement. Smart Debt borrowers can again earn swap fees to offset interest.",
-   "published": 1796705007,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796705459,
-   "id": "3f87f49dd00e7f8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f5ffd3e5f5a5a21": {
-   "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVZ6QXJLOE52bVBlM3VGemxmS2NLOXNsT0djZFFLTVh4cW1tRng4dkRtVHplYVpwWHZsTE5pRUxxUGNkSXYxN3d3clB5VTRoRVZsbjh0RHgzUHQzdURnRUxVZHdMamV1X3hOM1FZdEZscGl3RFh5VmhlR1NtTkxvbEl1STVMUHdxZ0V3Ui12ajNaQkRRc25CSXI2UUh5VGlJMWNtRUc5UFpBV0otcTdETnZxclNRMTNEeFJaZVFBcGl2UQ?oc=5",
-   "summary": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax TaxGuru",
-   "published": 1796705206,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796705459,
-   "id": "1f5ffd3e5f5a5a21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc8f065d534919db": {
-   "title": "Institutions Back Bitcoin Quantum-Protection Plan - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHRrbXc1bjBfSGUxNHQya21TNy0tN09BdzNpNy1oLU9uY1lOLTZOREpwclY0LTF5RlR6TVNLSE1ZWjZ6d3otTlcxNklmbWxCZFNraEFBTVNicTN1bFMtaVNlMVV4MFBsZ21xRDRvUXFRVDFKTzJwcVRpYlM4UWViNFgzcjl0Ml9hY1NrT1Y2aGU?oc=5",
-   "summary": "Institutions Back Bitcoin Quantum-Protection Plan Briefs Finance",
-   "published": 1796705280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796705878,
-   "id": "cc8f065d534919db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6955c1526b34c446": {
    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
    "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4950,23 +4893,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "aeae4dc6e4b3974e": {
-   "title": "DAC8 Explained: 5 Things EU Crypto Users Should Know About the New Tax Reporting Rules - TechBullion",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNODdUTmQwcXdPWmc3bmp4U0ZDYU5HRTJGVUthR3NnWnh5WXIzc0UwaTcwLTQzZWlublBTbjViaV9TaHREQzZNOUNOb0pDUFJlaU50ckF2N2hiSVRLakFscUh6UjdaVW1tSzQ1SGdjNGNaX1ZWVzJXdXJkX2NQTGNGYVZJR0VOWExTbFl3VTA1Rlg2MG9WVU12VzNRUTVhSkRDUVBoZW5iZWFZTTZJNE5F?oc=5",
-   "summary": "DAC8 Explained: 5 Things EU Crypto Users Should Know About the New Tax Reporting Rules TechBullion",
-   "published": 1796704887,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796727058,
-   "id": "aeae4dc6e4b3974e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "406737accd420b73": {
    "title": "EU States Weigh KuCoin Transaction Ban as Austria Blocks EU Unit - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DcjBwdHdaRjVqc04wdFZvVGQxbnU3RjVFamF2VF95M2xTaXpkcUg0S1p4eUFoZHk3dnlkTlphY3ZtM3hQRnVua3lSdzFHZ2FxaV8tQzRqc1NJRjg?oc=5",
@@ -8119,25 +8045,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "6e8ba1b43d37d46c": {
-   "title": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSDFhOGNPcVJEcnF6d2tFWGJHMG1LMDBBVWYzSG94dzV4MUxjOU52bnd2aV9rWEVybk1BTTA0aUNQbmlzS1VGU0kzelBpZllOSHlPZm4xWVdsZzZzQmVmTFZWaXZiTDlpNFRZSER1SWhic0p2V2kwQU1WZGp6NTZUNXg3YmJ6aU9iLVlPenRCWkF4WFFmM0dZUlZ3?oc=5",
-   "summary": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’ Yahoo Finance",
-   "published": 1796705460,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796734894,
-   "id": "6e8ba1b43d37d46c",
-   "score": -0.809,
-   "words": [
-    "sued"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "d6f34c59d2035cf3": {
@@ -34828,7 +34735,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "69c99b3c53ca0dd5": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP hold gains ahead of Fed rate decision - www.tmgm.com",
@@ -34851,7 +34758,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fc06b033a85c78a3": {
    "title": "Dogecoin weekly outlook: Can DOGE break above resistance at $0.05413 to spark a reversal? - Traders Union",
@@ -34942,7 +34849,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e34a8788fa21edba": {
    "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - ABC News - Breaking News, Latest News and Videos",
@@ -35080,7 +34987,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0640bc5362018616": {
    "title": "Will crypto market rise or fall ahead of Fed rate decision? - FXStreet",
@@ -61715,6 +61622,90 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "5726487fd1abb3fa": {
+   "title": "Mastercard, Stripe Aid Solana’s Post-Quantum Transition as Crypto Races to Address Threat - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTzNXXzFxSzdicVZuNmlCZDdQZE1WUVpudEk1ai1EWS1EazZVTFBTWWh6VHA1M1ZBNDMyZGhYWm9SY29NR0RnSzhQNWFmaGtUUENteEY4QmM2Y2s2cjBBSEF6WlhvY1hESlduN2ZNZXYxemFuMWZxbF91QjhWdldrbGQtaDhpNXJlNTJOaFppQkdvNzVBSTJvdEo1cWpjZlNNTDhfUGNTdFpMdG1acXdpcG9R?oc=5",
+   "summary": "Mastercard, Stripe Aid Solana’s Post-Quantum Transition as Crypto Races to Address Threat Bitcoin News",
+   "published": 1796866200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796878263,
+   "id": "5726487fd1abb3fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb010f2db62131f7": {
+   "title": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVUJoMXZIbnJjdlpXZ2d3VW5ENnF5RE90V3VnelNMU2tRd0tGWnBKTkJ5cFRaWHpaU3l2SE9HUkc2OEI4bmZSR0IxY21TcTFmMzJNWGhiMGlVWm4wdm1ES21zTTRkVHVtVDlYd2FtWmxqZlhuelpDZkU4Z0ZFbl9OWm9OeHpBNnpsZ2lWQUFPQkI5WHJmMGlDWXpndDdYSWFOUkwtYVhRNjJmZjktdDZGTnYwc0Z2UnB5Y29lQzBQSHRQRkVFeWgwX1I2ZUJnSHFDUDh1dXhrV2c4OE4yZENr?oc=5",
+   "summary": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades www.tmgm.com",
+   "published": 1796878047,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796878263,
+   "id": "cb010f2db62131f7",
+   "score": -0.149,
+   "words": [
+    "bearish",
+    "rebound"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35f74b4ee626636b": {
+   "title": "Crypto Today: Bitcoin, Ethereum and XRP stay higher as Fed rate decision approaches - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPenQyVFVDcnYyTk0tcGppcFRaSFNKdVJFd2w4UUJxaGlzSTVoOEJMVVVKNk5zOE04LXBTR3NSWENNckEtWmE1X2lJSlZXQXN5TzRlRF9NOWx1WU5YUEpMbVNfbS1RTE0tUWhKRmlyQ0cwTlFXVnlOVEF4X1RNYkNDUHdwX1hKRnlVZm5PR0pncGVXNU5QRWhkclZrOHAyX3JhYnJUa1JpTG9QeUhVNlJob2tUQWw2N3BTTFozQjdVRDdGSTZWWUVER1RTREZXaXpwZF9RaDYyRQ?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum and XRP stay higher as Fed rate decision approaches www.tmgm.com",
+   "published": 1796814949,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796878263,
+   "id": "35f74b4ee626636b",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "85da24672e8453e5": {
+   "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkNVVGU3UVNjX1owaTVnV2E2X2oyNFRpZkR1M0xRbEd3Qk9hSV9rRk9MLXZMbnpLRlMwTUFHZlNzTEM4QVJpUVFqbUlLT3JMM3dlaGtOSHZuR3VhVV9RQXItb0JmT0lpdDgtbnZCVmJnODU1NVFab2o2bG85TGJJRjlTajIxblQwdi0tOEZ1Z0kxNTREdy0tVjF3VnJjN0NKZUUzWk94STdoMXVHXzB3SDJn0gG3AUFVX3lxTE85U3JncWk4RDFRWGI4a2ZuM3BKdGYwM0xLTnBBUWI4TG52ZlRENnQxMkVRREtyZDFaVnpkcFRjQXJFYjFtb2NNME5xdUp4dktlRUlGbm4wbEVaeUoyVkxGQXBQdVlJNWlROGwzTlU0Vk1rb1ZXMzdfcy1xSGc0R2xJZ3BGWHcySjlRWkZzTG9ab291YkJWaHY1U3lEMUlqd1ZYX0E5X2ZodUlNOXpyZWQtZGx5THhFZw?oc=5",
+   "summary": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk Al Jazeera",
+   "published": 1796869523,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796878263,
+   "id": "85da24672e8453e5",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
