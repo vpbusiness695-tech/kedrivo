@@ -1,27 +1,5 @@
 {
  "articles": {
-  "332d4c3468b53823": {
-   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-   "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
-   "published": 1796766363,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796766665,
-   "id": "332d4c3468b53823",
-   "score": -0.149,
-   "words": [
-    "up",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "949772714cb3bd80": {
    "title": "S&P Gives First DeFi Vault Risk Grade to Steakhouse",
    "link": "https://thedefiant.io/converge/defi/s-p-gives-first-defi-vault-risk-grade-to-steakhouse",
@@ -76,70 +54,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "d5d41d11ac227bcb": {
-   "title": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcENYbW1jZHZPdUw1WFR3b1ZxV2ZlbDk0S09wSnFISi10VTlhY1pGZ2t1WUpJQ1djWlN2VUpSbmhYT01VbmNZcU9HZGtzS1Q0U3EyQXg0NVRuVjhHeUJsLWIyNFZqbXU1Q2hDSUZBZEFZRWVnRUFNbG1BeVNiRDJuVFpERjhUaUZlQldkbnk3RlhpbmJWNGpMczBZcURlOVo0RU9LS1ZWY3Y0S3RCNGtTWGdoeHhjYVR6?oc=5",
-   "summary": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027? Nasdaq",
-   "published": 1796766600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796767290,
-   "id": "d5d41d11ac227bcb",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "620ecf5617ba7781": {
-   "title": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSjd2STRtVzMzTnFfR05pbkxQSk1BcG1xSUd3WVpZdXlQOGJhSGNJcldSR3R2NHpCa2ItdTl1ZFNqeGVCaGg2c1UydC1ZeWxnUndOZTdfNHB0V2FpSUd1UjlOOW1LNWNYS3AxaDRvaXE2dHc3akJ6cUNMVk5NcjhCZ210OC1OWGxkSWdXMXdWMFBLRVRISjNKcXJiWmh2U0hrbTc1SQ?oc=5",
-   "summary": "Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027? Yahoo Finance",
-   "published": 1796766601,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796767290,
-   "id": "620ecf5617ba7781",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9ce4c508c333e117": {
-   "title": "Will Ethereum Ever Recover? Here's What Ethereum Did After Every 65% Drop From Its All-Time High - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVGIyMFBFTFBUZVVyeGlmT1dFVDZJcmM4Vjd6eTlRejZaVHdnTk1FOVJrX2lBU2lXdl83R2IxVGZranp1a1FzMjQyc2JoS2hkeHgyUGtodW1IMUczWDJvMEFSTUV2MHNxamxFYnpNbkZ4WjJJMkUyTHpScXU2VEYzU2pKMkZUY1hUVWFVM3NSdWNzNEZyc0hncFk0WVR5WEt0WW12cERWVy13ZVFwaHFMSTdPS2dKMmEzbHBlSGJaNFJoMjFhWkFFcTFEU051S2FTeU55dHE5eUlCOWU3RlJEVTZrMGwySGc?oc=5",
-   "summary": "Will Ethereum Ever Recover? Here's What Ethereum Did After Every 65% Drop From Its All-Time High 24/7 Wall St.",
-   "published": 1796766540,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796767290,
-   "id": "9ce4c508c333e117",
-   "score": 0.716,
-   "words": [
-    "all-time high",
-    "drop"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "e2e13c5385cb6b94": {
@@ -208,27 +122,6 @@
    "id": "e9c890d7f617fd3e",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "512bcc1cd91c1fc8": {
-   "title": "Watch Crypto Faces Off With AI, Bitcoin’s Dramatic Drop - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkZiRmphYXBYeDJKU041TGxQTmhoMjBtZG4wdDNFQ3RYb1VkRkEydkFyaXN3aFoyblFEaURnalBiMG5ybUE2TDVST3Z1V1hSaTJJMWFkaVdnTGI1RFNYS0dkNWFSSlUxd0NGNHJkM1pyU2ljbEFZM0lMQlFkT0RJRU9HSG4yR21U?oc=5",
-   "summary": "Watch Crypto Faces Off With AI, Bitcoin’s Dramatic Drop Bloomberg.com",
-   "published": 1796766654,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796767859,
-   "id": "512bcc1cd91c1fc8",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
    "coins": [
     "BTC"
    ],
@@ -3872,26 +3765,6 @@
    "score": -0.221,
    "words": [
     "lower"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a76c89177b5742bf": {
-   "title": "Wall Street rebounds as markets await Fed rate decision; Dow up 318 points - clb.org.hk",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdVF6cXdrLWpqWlpNY2w4OVk0eDVjb0pIOFdxX0VXSHpsVlZMRWRYYzlGTXFxZHl6dXFBWWhHOUdBZmMtNjNNWFMzTi1fNC1SeWxQUU90LTV0NUlGYUZfYjJHeEhpRVZiVnBleWd2NHJVd21lUzB5OExxdWVIZmZDSEhyRkZiMWR0THIybnplTjZmb0NwVFFzRVp3bkxvUQ?oc=5",
-   "summary": "Wall Street rebounds as markets await Fed rate decision; Dow up 318 points clb.org.hk",
-   "published": 1796766352,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796787074,
-   "id": "a76c89177b5742bf",
-   "score": 0.751,
-   "words": [
-    "rebounds",
-    "up"
    ],
    "coins": [],
    "macro": true,
@@ -30681,7 +30554,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "afb58ffad7fbc57f": {
    "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
@@ -50370,7 +50243,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "febba02e193d0f43": {
    "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - Cleveland 19 News",
@@ -54536,7 +54409,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8815b79fe1a28e51": {
    "title": "“77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades? - TIKR.com",
@@ -57614,7 +57487,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d24c38e8424bbe16": {
    "title": "Ethereum developers shelve non-critical upgrades to fast-track quantum-safe consensus - PrimeXBT",
@@ -60689,7 +60562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6777f57ec7a12421": {
    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
@@ -60745,6 +60618,288 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "41b6731133a0881e": {
+   "title": "Clavicular claims he has hard evidence on Satoshi Nakamoto and needs 2 weeks to reveal it",
+   "link": "https://cryptoslate.com/claviculars-two-week-satoshi-countdown-looks-a-lot-like-attentionmaxing/",
+   "summary": "The looksmaxxing streamer claims two familiar Satoshi candidates worked together before Bitcoin’s release. He says he has the evidence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796938816,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796939465,
+   "id": "41b6731133a0881e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bbb9c0684733740": {
+   "title": "Bitcoin Active Addresses Rocket to 17-month High - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWJOTlA3UGROM0VYQUdncVhURVBvQ2FBYS1wcVNablI5N2lLd2pRSnZlM0hkNmpUMHVZaW9FaUdpSmdYMHlRc05Ca1hPWnZwZTVmOVRjdTE3ZzFsVk4yckY2cS1FUlJHQkVpempnQjdaODZwTUU5VjhmbEE4VDFySnNRYk5jZHPSAYcBQVVfeXFMTjViTk5QN1BkTjNFWEFHZ3FYVEVQb0NhQWEtcHFTWm5SOTdpS3dqUUp2ZTNIZDZqVDB1WWlvRWlHaUpnWDB5UXNOQmtYT1p2cGU1ZjlUY3UxN2cxbFZOMnJGNnEtRVJSR0JFaXpqZ0I3Wjg2cE1FOVY4ZmxBOFQxckpzUWJOY2Rz?oc=5",
+   "summary": "Bitcoin Active Addresses Rocket to 17-month High Coinpedia",
+   "published": 1796938897,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796939465,
+   "id": "7bbb9c0684733740",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "510c80764ba4cd87": {
+   "title": "Solana and Ethereum each add nearly $900M in stablecoin market cap in a week, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90R01YYUZQdHQwanlCOWlLeVpJSWpjTFVCdTQ1QWw0ZHdEUFlkdy02VnRHcEhqc2xXa0w5UWtiZDJVMWFMdTVVZjNQVFNaUU9lLWY3MFozMDNFdzh3dF8yRElnNzVXMWVHTXF1MjcwTnBJRGJBS3JaUEpFNTA?oc=5",
+   "summary": "Solana and Ethereum each add nearly $900M in stablecoin market cap in a week, Token Terminal data shows Crypto Briefing",
+   "published": 1796937155,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796939465,
+   "id": "510c80764ba4cd87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d948d91df390134d": {
+   "title": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSUpwM05RYnV3cFk4eWVGbUhMbEZVVzNWbmROdVc5WVVZTDdkd1EzOVVtenE4WklMZjVnM1J2VmNVU0swWVI3U1c2SjFfc1EtWXB3cTFXQlhPSUtfQ3U5d2FpQWp2UklfOThpQXRUT2lVc1pHUEYxTEdXZjV5akktMWpLWUp3VEdkU0FkVmxjd3VYUk5PUjBIWWFJdmVQX1d3c1BycnRyRmZ0SnpMOVVGZVB0bHhBVGxuNnRiSE0zVG5FQTJRcEFRalhfQ3VmeWd2d1NiS0EyekJZSGZqT0d6Nm9CVllqRzlmNU00eUlrRmVKeDE2VFJyR2RmWkhtRFpjejI2bURIeTJFeTA?oc=5",
+   "summary": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027 24/7 Wall St.",
+   "published": 1796930580,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796939465,
+   "id": "d948d91df390134d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7d1849cd56aab257": {
+   "title": "Dogecoin and Shiba Inu Are Back Near 2021 Prices. Could They Rally Again? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdmxmNVRhaUs4RUU4WW9fZFlNMEJmQVlVcFNDRFQyX3ZmV0VSdUxWRm1HcEdhYi1JNzR5N3FsSFFDdUQ2eWhoMkZsczBMMHdtaEZGVG8xWEJRLWdMaVF2VXdIYXBxUEQxRWMwWlc0YVV4S3FnaFA4eWN6cGhCYTA0MjhlTDIzUk5tTHJxUVFIMjBHWXprZ2ppM2ZKckdDQkdBdFJ2Q3c5bjFmeUdSRUhBdnNGWUVpMmNCaTNsWHhzaWJGRWxabkFpMERR?oc=5",
+   "summary": "Dogecoin and Shiba Inu Are Back Near 2021 Prices. Could They Rally Again? 24/7 Wall St.",
+   "published": 1796938860,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796939465,
+   "id": "7d1849cd56aab257",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e5e6af4ceff7e29": {
+   "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejRBSTZZaGpGOVlPZDFnQWs2cWM0N013ZDh4cVpTaW9qUEUxZFE5X24waEwwazVQbXV2VEtzVE0xRFpONlVIel9JcG92RDZWQ0FmdFI5VERWRkJGenVpSEVyR2pHOFRUM3l6T3RUYWxpT1Q5OG13YVNDSkh3MVFQMkgxRHdDMVE3N0dJaWpST3RyMld5Z3c?oc=5",
+   "summary": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 The Defiant",
+   "published": 1796863282,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796939465,
+   "id": "6e5e6af4ceff7e29",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5ba73d9b3823decc": {
+   "title": "Milan vs Sunderland - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3NEhVZlVfZ0VaeGpJanlSS05wV1I1eFg4X1RhQXJaeGhRa25jelM1SWs2OXZ5Q0NPUkRDc1cxOTZRQzBnSFFOeFFhSFJZSFFqZE5QWGFnLUszVGFuSHRjRTRHc0dDa3NlTlI2UWhyd0VxSi1W?oc=5",
+   "summary": "Milan vs Sunderland Coinbase",
+   "published": 1796934746,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796939465,
+   "id": "5ba73d9b3823decc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33a855f738a4b7f2": {
+   "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1ZtTlFNcFJLNzZFeVQySHVWV1dfNklMeGEybVlQdVZ3ZDg1UjZLMm95Q1hrZl9PcWVEQmVWOGQ3djZpZ0ltR1ZkZ2M2TldfVm44TlJUVlFabFUwQ0ZiMlJhZVNoVlgyOWgzYWgwS2Y3amcyQWpzeEFidklveTYyNUdkNTBGOHBMcDM0MkJrUHhRQXJab1hlNkpwcF9BTk5G?oc=5",
+   "summary": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 Nasdaq",
+   "published": 1796925900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796939465,
+   "id": "33a855f738a4b7f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "511b53185cdf1a0e": {
+   "title": "Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeV85YVNOVWplcVo1VzlsZERMaGxYM0sxelFIelFKc2Q3YkxpTlJNLUQtbFM0bDFoZjlvUVFiYm1OdGkxdHUwS1RvRndHNnJzWEhHVG1yX2FzVUNvbXZfd0p3UW5KZWVEN1RNNHctbkxHeVlEMnctU293aDBjUXVuZzR4ZGZyX2dyMHlVUDZBQnhGNVAxNmtxX0V0NWdoQUhuUWx4UlY5WVVRVS1sLV9heW9fZFdxMFAwbjRLQw?oc=5",
+   "summary": "Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing CNBC",
+   "published": 1796937406,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796939465,
+   "id": "511b53185cdf1a0e",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4c66140e6fb89ee": {
+   "title": "Fed rate outlook points to higher farm borrowing costs in 2027 - Brownfield Ag News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOC1CZHExUDk2V2p2TzRVNEYzZlJWcHgzSEdMR2FQai1WZGtqZzBYSHZ6aFFIY0dGbkFOdC13bVB0cnRFc0dFYWhpek5Zd092eDNubGJtN3k3T0t2X19mS0lWUk1TaEJ6LVNwaFRmOW9qR3BnN3laYjBGX0ZwUnAydjZ3dW5TeTNLdmY4OWdGV0RlSnNfSXRjM1FlWEloZw?oc=5",
+   "summary": "Fed rate outlook points to higher farm borrowing costs in 2027 Brownfield Ag News",
+   "published": 1796939149,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796939465,
+   "id": "e4c66140e6fb89ee",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc1f983c16c6db6e": {
+   "title": "Fed's Warsh doesn't want to take on his board, Trump says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+   "summary": "Fed's Warsh doesn't want to take on his board, Trump says Reuters",
+   "published": 1796935141,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796939465,
+   "id": "fc1f983c16c6db6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "03e47a5ebfdbbd5f": {
+   "title": "Trump criticizes Fed after another interest rate hike - cbs19.tv",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ2N3MEtvTGx0d1k4UU5URXVfdGxhcTZudUtJYnZralBHTVZUUTcwdEdHWTJxdi1SVWR2Nm1kZldSeHFkSnlxT0pWU1hqc2N3cTlqTk1WdDhvMWFEWEh1cDBzYTIzdjM1Mm8zd2ljczk5QWtGR1hPeW9FQk9zRFo3QW1sZjJ3NDhzcnU5Zmx0bWR0a1ZCM3hhRWFHeER4ZDI0UURRMGZZdmFINTZLUFpNa2EyelY5T1hmc1I5RHBnbjZfX29mSHdQeUNQLTZ4NGhJSnZraW0wVlhveHA4cENtQlpnWHhTdm5PaU5NR2RmUFlFRnJ6bVk3Wk1aNkxQM3g4dXB4aENfSmFaWUxac3c?oc=5",
+   "summary": "Trump criticizes Fed after another interest rate hike cbs19.tv",
+   "published": 1796932770,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796939465,
+   "id": "03e47a5ebfdbbd5f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b6b49527cea9849c": {
+   "title": "Fed Rate-Hike Anxiety Overshadows Wall Street Bankers’ Win - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkZQVjAyUm1aSHJ1OWktRjQ3QnRwZ0VleTR5aC1wbVlfVnZxZGNMVFdaN0sxU3Ntam5Jd2FtSEZEdXhzbGZKTEJCTkhleW80dUoyclhackVpY2c1cWdPTEZqcjJmWjdKM3JDdEQxckFBaE1KZkhhMFozYXdNQ2hBYi1xbC1KRjFpV0d3R3NBcFlCa2FQakRrTXR0XzEzRVZOX01mUTNPdlhCWno3SVZjbA?oc=5",
+   "summary": "Fed Rate-Hike Anxiety Overshadows Wall Street Bankers’ Win Bloomberg",
+   "published": 1796938488,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796939465,
+   "id": "b6b49527cea9849c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5d089091eb0d613": {
+   "title": "Dollar Rallies on Fed Rate Hike Prospects - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ0ZUc00xRXlZZ2JYTjFlODNyNlViZG12THVQeEZtWEJwcUwyRldVNzBXM05YX0pNTTV2U2s3SUladDQ5LTgzbkFablJ6RS1WR0VDRkRMcnZPazRLMzFoR0xRWUVheENWTlYydmdSUlBjWHB5VW1FaUpxYmNmWVltazdEckFLelF0T0duVzRB?oc=5",
+   "summary": "Dollar Rallies on Fed Rate Hike Prospects Barchart.com",
+   "published": 1796934826,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796939465,
+   "id": "a5d089091eb0d613",
+   "score": -0.149,
+   "words": [
+    "rallies",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "990db6ad234fd0f4": {
+   "title": "Fed rate-hiking cycle 'one of my biggest worries' in 2027, expert says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1taE8yc2twSWZaVlJXb0libENpMnM1dGNTbzdDQjI1bEN2M3hUNjNsNjVlQkZaaWdzbTdNWlZhNm5vYzNqVlBTOHhNMk1rUGJDbVJ1Y0tYYTJIQUthbExUdlUtdWRSQQ?oc=5",
+   "summary": "Fed rate-hiking cycle 'one of my biggest worries' in 2027, expert says Reuters",
+   "published": 1796938444,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796939465,
+   "id": "990db6ad234fd0f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

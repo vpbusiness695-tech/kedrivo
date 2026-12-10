@@ -1,6 +1,123 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 148,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.789128,
+   "sl": 0.7970579983528985,
+   "sl_initial": 0.7970579983528985,
+   "tp1": 0.7772330024706523,
+   "tp2": 0.7732680032942031,
+   "tp": 0.7732680032942031,
+   "qty": 2135.0440849047877,
+   "qty_open": 2135.0440849047877,
+   "risk_usd": 19.3,
+   "notional": 1684.82,
+   "entry_ts": 1796936488,
+   "checked": 1796936488,
+   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com“; sentiment XRP −0,21 (35 zpráv za 24 h); trend: cena 0,7890 $ pod 50h průměrem 0,8049 $; RSI 14: 32",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "158",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.18,
+   "last_price": 0.789128,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
+   "fees": 0.842412,
+   "slippage": 0.336965,
+   "funding": 0.0,
+   "funding_ts": 1796936488,
+   "trailing": false,
+   "atr": 0.0052866655685989885,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.8 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 30 je přeprodané"
+  },
+  {
+   "id": 149,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04750291,
+   "sl": 0.048044084476185474,
+   "sl_initial": 0.048044084476185474,
+   "tp1": 0.046691148285721795,
+   "tp2": 0.04642056104762906,
+   "tp": 0.04642056104762906,
+   "qty": 15871.446411704985,
+   "qty_open": 15871.446411704985,
+   "risk_usd": 9.65,
+   "notional": 753.94,
+   "entry_ts": 1796936488,
+   "checked": 1796936488,
+   "reason": "„Dogecoin Long Liquidations Reach $662,830 as Market Reverses - www.tokenpost.com“; sentiment DOGE −0,03 (12 zpráv za 24 h); trend: cena 0,0476 $ pod 50h průměrem 0,0484 $; RSI 14: 34",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": "160",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.53,
+   "last_price": 0.04750291,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Long Liquidations Reach $662,830 as Market Reverses - www.tokenpost.com",
+   "fees": 0.37697,
+   "slippage": 0.150788,
+   "funding": 0.0,
+   "funding_ts": 1796936488,
+   "trailing": false,
+   "atr": 0.000360782984123648,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 30 je přeprodané"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -10208,11 +10325,11 @@
    1945.62
   ]
  ],
- "next_id": 148,
+ "next_id": 150,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796938864,
+  1796939465,
   1945.62
  ]
 }
