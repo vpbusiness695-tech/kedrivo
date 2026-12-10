@@ -1,24 +1,5 @@
 {
  "articles": {
-  "7cded448ccd29136": {
-   "title": "Big Institutions Back Bitcoin Post-quantum Plan, Pledging Money and Engineering Help - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWU3VlNoNUVTNEg1S3pib2NCVm9Nd29tZjkwNFNYMkZBRmZZWUpkZFNiWFVxRGo5TTVGMkhsMVduVXc4Vnc5QTRyOWk2RkJYdjF4cmQxR2FTUnNxeDFiSVowRFlBOHk1WkRaS2hGZ3BHUF9UdmxxSnFneHE5TFgwR0tmSkdvTTVwN0hSRDlkaWt4QQ?oc=5",
-   "summary": "Big Institutions Back Bitcoin Post-quantum Plan, Pledging Money and Engineering Help Briefs Finance",
-   "published": 1796699580,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796700053,
-   "id": "7cded448ccd29136",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b15b128aff547969": {
    "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
    "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -37,27 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "fa336ee76e7c14bf": {
-   "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
-   "summary": "",
-   "published": 1796699722,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796700673,
-   "id": "fa336ee76e7c14bf",
-   "score": 0.462,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "69eec55c5a5aa633": {
    "title": "VASPA seeks end to overlapping crypto regulations - The Guardian Nigeria News",
@@ -29126,7 +29086,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "3254e2832df8a90f": {
    "title": "GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 - Yahoo Finance Singapore",
@@ -50712,7 +50672,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54803,7 +54763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d41dffd2d8c454b5": {
    "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD - Yahoo Finance",
@@ -58039,7 +57999,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2e807dbbf652ed44": {
    "title": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains - Cryptonews.net",
@@ -59072,7 +59032,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "658aefffbf67aad8": {
    "title": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -61659,6 +61619,157 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3103d26b49827f26": {
+   "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+   "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
+   "published": 1796872640,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "3103d26b49827f26",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bc22eea1ef63b49": {
+   "title": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckdTOTFIamZGcTFXcWQ0SU04UHNFTjJYRXNJdFBMeFZEU1l1V3RuQkJETkgtUkxLTkpqQkVJWUpaeGtyLWhRX0Vzcmp1U0UySkdPZkQyUnZjNXhoR3NxUXZSdm1FOENBV2Y2YUt0VGJWS1UxbXJwTzJ4RENkWGU0TTlEb3I4bk1ibHFZWXpGMzU0aUdiWWRFZUFxTDEwVjhoQlFGZ3hB?oc=5",
+   "summary": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’ Yahoo Finance",
+   "published": 1796866200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "5bc22eea1ef63b49",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98f7409fd6b56353": {
+   "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aNUVzY2ZKTlA1VW9FZm41cTlQT0syeDV1NXZnV2RHc1J5VmFCQWlCRmJzMWYzTHctNG9oWXlHNnFFcUxNZ0pRVUVGd0t3OHNMcjJlSlhqd0tKYy03TnR6WElOV3FKRGpNWGJEamxxcFJLdnEx?oc=5",
+   "summary": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs BeInCrypto",
+   "published": 1796869680,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "98f7409fd6b56353",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5650f73019715321": {
+   "title": "Yuga Labs Refills ApeChain Bridge With 138 Million APE - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1dSUVZXS2JSQkkwd202b3RGTC1QLUo2Mm5DZnczX0ZjZlVLcWxXeW80Z04tclE4YzFKY2JsME5xVlJUQjhZeUpfLUtxMmRfZWp2TW5pTmc0WlVJRzhETFlDR0hMSlI2cmxfNk1YU3NMVHdtNFVpTWdXTkNqQ2JadkNkNEpGYVNuX3FhWkkxTXo?oc=5",
+   "summary": "Yuga Labs Refills ApeChain Bridge With 138 Million APE The Defiant",
+   "published": 1796854464,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "5650f73019715321",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5bbb622a5a6fedb7": {
+   "title": "Solana Sets 2027 Mainnet Targets for Post-Quantum Security - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVVLdk5EZ3hJRGlud0FLN0hkUDdDU1ZQZFFBcG5GSmk0aHR3VUxiOXR5aFZiM1lqU2l2b2twaU1lX3VlNkhMcFRyOE5YdGFHSEJZcjJLUW53alhjUmNxM3NjQWhaV2F5aUY5TnlSSVN5NEhLUDlNd05RdkRmWGx1QmhHZ0RnME41bVJMQ1d2cDhmR21malpDUHg1c2I?oc=5",
+   "summary": "Solana Sets 2027 Mainnet Targets for Post-Quantum Security CryptoRank",
+   "published": 1796867495,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "5bbb622a5a6fedb7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afafcae5ca100721": {
+   "title": "Latitude, a server provider for Solana validators, hacked - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX1BzRjZOZzdHckJpMmZXU1RmYS0ycjhQNGx2SDM1UG1GdjZmeFJiWXR1Q0w5RmNLRVRvTkIyWWg5UllEN2tadXMtc2dZWWNUUEVYUHYwdHduR2w4WHpmX0hPWWptTUdEbWtHYTdGcy1PSEp1ejNEV2JKNmhUeDRhbmNxWmhUa0kxTzJqeXVaZURiVHAxVjlNZHdUMkJ5enhYTlBkTlRn?oc=5",
+   "summary": "Latitude, a server provider for Solana validators, hacked Observatorio Blockchain",
+   "published": 1796842878,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "afafcae5ca100721",
+   "score": -0.954,
+   "words": [
+    "hacked"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2c91788b64992572": {
+   "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PSXl2dE9sUXR0Z0dDRG42Zk5HTEpBMXR0SFlCbktpTDdHWUJVS3FuWDFaVnVxakxfMXVVMHo0YWVabE5ndldDQkFwM0Q2ZTd5SklDMU52cw?oc=5",
+   "summary": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796797020,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "2c91788b64992572",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "fff47c397410bc91": {
+   "title": "Cardano Foundation Supports Seven Teams in UN Blockchain Accelerator - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQMml3Uml0dWpjS0R4elRXa1dsVThPZFlQZG00c2xJSzRrU3VwZkUta1RSdnFaVm5jbEd0R0prMGd2bi1MaWdjRmNMUm1WREZPOGI3aEFRdGo?oc=5",
+   "summary": "Cardano Foundation Supports Seven Teams in UN Blockchain Accelerator www.tokenpost.com",
+   "published": 1796872140,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796872869,
+   "id": "fff47c397410bc91",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
