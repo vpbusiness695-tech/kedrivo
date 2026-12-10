@@ -931,27 +931,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1a25a673c4a292ba": {
-   "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXZSZFNSNWxTd1M2M1k4NkZmRVJIZlJiWkgzdzljS3pGdVIxZW15eDRKY3ZVRmhkVlUzb0R0V2hOVGNRVDcwaVFBWHlHZHhsT2tfRXdIM3FIMkpLeGpvSG51Z0hNM0FLaGdUZnlhOWRxbkpTOWxKaFExd1ctdmFlUTV0V3VNTm9neWd6ZWtBS2JJZmxjLUtRMmRrQV91c2NfT2FlUHFsMkk2N0VfS0tmQk9XS1lOQm1vVXc?oc=5",
-   "summary": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play Invezz",
-   "published": 1796713078,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796718672,
-   "id": "1a25a673c4a292ba",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a34d9a504c19fad6": {
    "title": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision - TradingPedia",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3B3XzZCaVdfZEdtcDVEZXNNRzE5Q29mLVFwc1o4NW90Zl94M3RvLUlkUnBvcXkxcWljZXNidlFRWGRMSURDaFZoSTBMeVdyQ3V3VVFGS0ZiVVhtUUpoRmZMOXAwRkppSWlpQ1kxZDVVWmRlQlo4VVdjd1lRSVpoYzlWWWltc3hlYmlzTG5MbENKcUlJMmJuRg?oc=5",
@@ -3211,25 +3190,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bf280899f52e90de": {
-   "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tNzVFZ1RGak5uMWptZzdfRUliQTVYb0QxaEt0enVxMTJZM0g2SFZYcjBuU2lmNG14cWxuNHo5VTB0S1dGZS1GcGVwTWFNSnUwZEE4X2tn?oc=5",
-   "summary": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1796712722,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796727692,
-   "id": "bf280899f52e90de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "ecec605d9bd8a6ab": {
    "title": "Bron Wallet Review 2026: MPC Security, Cross-Chain Swaps and Tokenised US Stocks - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWhBbm9lRW9XRGdEU0NrT3JNbVRDem50NUN2NExSUWROby1nRGxRX3Z5VVg0ZjdPeUxtczhlVDNvNDVnVGlpZnRDbENrcUZnR3RQNTZEdnk3eUJPZnhrNDZadGdnNTVwbTcwSDJMYzlUc1pDRVNLVzA0MEFUWmdiT05PQ2RZdVEwS0pFcENQVkw?oc=5",
@@ -3513,23 +3473,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1ff1abbfcd5d0ea8": {
-   "title": "Hyperliquid added to Hong Kong's alert list - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tTEpXelI5ZUJBUlVuRTNRYU91RXpqV3ZWZTF4d3lrN1dmdlpmZVhNOExWeTJfS0F5UnNQRkJPTTd1UmZDbzVmekoxR0NhX285OW1VSEo2b05LalVzZ3lzMWd0aFVrLTliY3NlSDQtaGJNUW05UVNoaA?oc=5",
-   "summary": "Hyperliquid added to Hong Kong's alert list Bit2Me News",
-   "published": 1796713225,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796728257,
-   "id": "1ff1abbfcd5d0ea8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -31734,7 +31677,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4925b16f7eec5772": {
    "title": "Solana Issues Statement as Bitcoin Debates the Quantum Threat - Kriptofoni",
@@ -35942,7 +35885,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5e02539e034ea5fa": {
    "title": "XRP Is on the Verge of Making History for All the Wrong Reasons - CryptoRank",
@@ -42981,7 +42924,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "18cca88d1bb456cf": {
    "title": "Here’s what a likely Fed rate hike means for agricultural markets - Pro Farmer",
@@ -52218,7 +52161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "87049bb31f6cea65": {
    "title": "KuCoin Faces Potential EU-Wide Transaction Ban Despite Regulatory Push - Crypto News Australia",
@@ -59593,7 +59536,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0d81cee3fdd512fa": {
    "title": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades - FXStreet",
@@ -59719,7 +59662,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bfed8c1154ecf66e": {
    "title": "Blockfrost Shutdown Sets Separate Deadlines for Cardano API Migrations - www.tokenpost.com",
@@ -61206,6 +61149,179 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "2985d3a1b581102d": {
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "summary": "",
+   "published": 1796886000,
+   "source": "ECB",
+   "kind": "makro",
+   "first_seen": 1796886089,
+   "id": "2985d3a1b581102d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a86c86ad8c4f1a86": {
+   "title": "Why Is Bitcoin Rallying When the Fed Is About to Raise Rates? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00dG50RlpLOVRxV252UzBqdHYtc1pUNFNmWXEweEtlbTVtUzRuZ0VrSDFVODJpWUFNS2tyUTQ5ZXRfRjktT0U4LWZsNHZhUVQ5QlU4QU1ZM1hnS25IbWdCVGpiUlZ5eWJN?oc=5",
+   "summary": "Why Is Bitcoin Rallying When the Fed Is About to Raise Rates? BeInCrypto",
+   "published": 1796875200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796886089,
+   "id": "a86c86ad8c4f1a86",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7baf13746cbf1367": {
+   "title": "Buterin Urges Ethereum to Adopt SHA3-384 Hashing for a Century-Proof Network - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRVB0WmN2a0FaYVpMemlEY2dTWnZDalhsckNhZEFJSjdoQ0ZBMFJyTExYUUVZSHN1Wno5UFhYRXZLdEJRRFJlaXNTTTNScHFkN2ZjTWhRM3BYNG9ta0dZSFc4bDFTcXhzTnVHQjVZM1lqVFpSRHc?oc=5",
+   "summary": "Buterin Urges Ethereum to Adopt SHA3-384 Hashing for a Century-Proof Network BigGo Finance",
+   "published": 1796884500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796886089,
+   "id": "7baf13746cbf1367",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "668d24bd023eb46c": {
+   "title": "ADX, Grayscale launch Abu Dhabi’s first Bitcoin, Ethereum exchange-traded funds | Gulf Today - newspaper - Magzter",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUHFaRkEyNlo3ZGJFd0JBNFlFbE1JSlQzOXNiRm5LbjFzNVJtcUlrM1ZfUTg4ZHdVZEZqcU05c2h2dlN6NWFJMDJyYVR2NHR5eEtvQ2o2Wm53b2Y3WmwtX2FUbWlmeWxMZTBsLXZNdnRYZWtxb3BQTmNJa19lcFRCZXdxVFRMRzVtbV90c3o5OGZKMjYxV3NtSkkwWEpuSElfM3B4WDJqZmdnSUNtSmtKc2Zab1lBS25uelNkeVdRSnhOWHMzbUZR?oc=5",
+   "summary": "ADX, Grayscale launch Abu Dhabi’s first Bitcoin, Ethereum exchange-traded funds | Gulf Today - newspaper Magzter",
+   "published": 1796880517,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796886089,
+   "id": "668d24bd023eb46c",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8644ce18f894598a": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHlkbU0zZzI0VXJpUTZJOFZ3Y3RHQ2JpSWVnMWZjR1JjVk9pVGNNTHVsYUE0aTRMeUtWMDlQUGJkNDcwS0Zybm1QZDFTTy1Pc3d0VFluNmp1MHR1TDBwRVJOSzAwekdRa0JtYlNYU2ZEbE9mRC01UU1UdUlraWxpWTlvNA?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds Mitrade",
+   "published": 1796882312,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796886089,
+   "id": "8644ce18f894598a",
+   "score": 0.678,
+   "words": [
+    "rise",
+    "strong"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7ba442ada3d4fa24": {
+   "title": "Binance Announces New SAPIEN and USDS Trading Pairs With a One-Month Zero Maker Fee Promotion - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16cHpUbFhzekFfTS1pUEJjUWVPWDNGUFFxVlhIZVpjLW9nMVVfdTc1SUhNZmhhN3ZiSFh1cFR2d3VwalM1ZGZCWVNxbEhxMTdIMUlZOW96dF82MFJMUldzREwyX0w5c1VST2E0a283bw?oc=5",
+   "summary": "Binance Announces New SAPIEN and USDS Trading Pairs With a One-Month Zero Maker Fee Promotion Kriptofoni",
+   "published": 1796879700,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796886089,
+   "id": "7ba442ada3d4fa24",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fa66bffa50ba28c": {
+   "title": "Starknet Releases First Code for Ethereum-Independent Network; Testnet Next - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXFkcmg3RXIwSWIwb2J6akJVZC1jYkhlY0RQdkJKTVJON3NsQkdncmZGTWZzZzQxQVJiNy1iNmlJV2U3RzBNVnpzNGZUTnBUWnFxRWVBOHdEUzBudHppdE5TYXpKQnNoTEM3dkJXZndubnk0YTI0NmdjWVpuUFlFQkZBUWM3NlhSTnZRUW0tU3NvdjNkM0tBV0dQT3diNFZpcG53VEt5N2RQekZxaUdNRHE0NA?oc=5",
+   "summary": "Starknet Releases First Code for Ethereum-Independent Network; Testnet Next Koin Bülteni",
+   "published": 1796835835,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796886089,
+   "id": "2fa66bffa50ba28c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bef56d0bb8160970": {
+   "title": "South African rand under pressure on Fed rate outlook - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUgwYkh4V1lnMzhBVTZVRzFueEZhamhVa094ZnpPM0tXM05TZzg5dWVMN0RFWUlDRm1zRFNoNjlSdXdGOThJc2M4c3BnRjVRNlVlcVdFWldyb0lIRGRfZVlTcUtCSzl2ZGp1YldVcnhhSGE4bVNhRlVieHhSMVE4TVEzbXRpOHhQZFRVM1ZPbU9vOXpZYnVLamptWVhLVkxr?oc=5",
+   "summary": "South African rand under pressure on Fed rate outlook Reuters",
+   "published": 1796885031,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796886089,
+   "id": "bef56d0bb8160970",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bff7974a2d458eec": {
+   "title": "Spot gold slips below $3,800 after Fed rate hike, signals of more tightening - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHF5SDdYQ3hieFlkQkxHWHBMXzdSM0taSE1qei1tV3g4YjFpNU5Ra2FVX09XOE9OMW5HZkNrdjRIUUdRQy1fN1JCeDZtcDhyaHd3SUdXVFVvbElMSXRlU0xMeUNqSFBqMkNNanVjMjdQQmxPcENxRmVILTNJc1NaNUxrOVB5TWVseENaWE5BMVlmbkN5WkRyNWdaWDQ0cFQ5a2JtcHF4U3Z6anF6YWRkTA?oc=5",
+   "summary": "Spot gold slips below $3,800 after Fed rate hike, signals of more tightening Anadolu Ajansı",
+   "published": 1796885692,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796886089,
+   "id": "bff7974a2d458eec",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
