@@ -1,43 +1,5 @@
 {
  "articles": {
-  "51ef6a7aad0edc0c": {
-   "title": "OpenAI’s proof against a major four-dimensional math conjecture passes independent verification",
-   "link": "https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/",
-   "summary": "The Lean proof that Is It Solved rebuilt takes a separate route to showing that an exotic four-sphere exists. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796693423,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796694066,
-   "id": "51ef6a7aad0edc0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03ae77eeed07d4e2": {
-   "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdFBkMHlOazZqUzhyQjN3dlpHclRpZTZsUTZqMUlydTIwM3R4NGgtVmlGcDZUMmFyR2pqT19vbXZZSF9OWTJpSGkxSjNlMS1UWHlNX0FqV3hKeWs3MFpMRW9MdDhxeHpoV1dNWjN4MmFJY1NrTk9GOE5HSGI5T09XVWU5ellzQlJEd3NacHR0emZreHhoTXJiLWIxaWRzNUVsYkFLRHpESGQ2V01NMnV4SFhxQkhaeXN5QmYyRV9aUUtzS3R1QVE?oc=5",
-   "summary": "Bitcoin developers propose new security upgrade as cryptography fears rock markets CoinDesk",
-   "published": 1796693220,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796694066,
-   "id": "03ae77eeed07d4e2",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f89a71b8d0d87e3b": {
    "title": "British Pound weakens below 1.3000, Fed rate decision looms - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR05iUHdSemdzb2V4c3pFVXFrbEhxeFBHaG8ycmNSNXpraVB1Q2ZJTERETGR2SHpldFEtU1hmSGZNVDZpclJqQVBGTkpHUktTX0ttc0xNSTFLY0E1bF9MT1BmbGowdTJxWU1za0tLQnlDMkNnX2tQME5ienVfR2xsdVNZOGZnYnJJenJoaDktMlpCWWxrbGM3c3hQM1JQdVFiR1E?oc=5",
@@ -95,28 +57,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "5e7298c213c2946b": {
-   "title": "Tornado Cash Sees $44 Million in Net Outflows as Ethereum Security Warning Threatens Service - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vaHJmWUZhdTdkYkxscm1VdGljakh4Vnkwak9HTFU1U21LeUxkYmdLOWdpdUZHc3FFVUcxbFhpUFBHbl9ObDRHNXMzZHByM3IwaUUyQg?oc=5",
-   "summary": "Tornado Cash Sees $44 Million in Net Outflows as Ethereum Security Warning Threatens Service bloomingbit",
-   "published": 1796693423,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796694650,
-   "id": "5e7298c213c2946b",
-   "score": -0.874,
-   "words": [
-    "outflows",
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "734ad0a22b50bf66": {
@@ -33613,7 +33553,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
@@ -40755,7 +40695,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -51378,7 +51318,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -58444,7 +58384,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fdc0abcab02b313f": {
    "title": "Avalanche (AVAX) Gets JD.com Unit JINGDONG Technology as Builder - Cryptonews.net",
@@ -59005,7 +58945,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2e807dbbf652ed44": {
    "title": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains - Cryptonews.net",
@@ -59790,7 +59730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8f31e179bc594f9c": {
    "title": "Solana Foundation forms post-quantum security working group - grafa.com",
@@ -60055,7 +59995,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "26b692bc1985a55e": {
    "title": "Nvidia Outlines New Risks to Its Business in Filing - The New York Times",
@@ -60465,7 +60405,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8575740f6b1203f3": {
    "title": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? - Koin Bülteni",
@@ -61294,7 +61234,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "923ec21e27c88cb4": {
    "title": "US dollar jumps against yen after Fed delivers hawkish rate hike - Reuters",
@@ -61421,6 +61361,103 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "538be09480c335c7": {
+   "title": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXF0WFVXWFQ1U3FfM3ZSUTl1a0FrVzZBQXJwTy1TYVZPb1E1bVJPRVJtWlkyS0pzMVlKQUR3ZWI2dUQ4LVV5NHE2eEpueTRRa0x0ZWlSa2l0T0lCMnRGUU10dURsVkdpalQyS1VuRVA1ajZfSHhYYTlnTXRnakZjdENGaU9DUkZ1c0xhVjE0WWZNOW5aQXpvZlR0Zmt0eE1mS1E?oc=5",
+   "summary": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000 Yahoo Finance",
+   "published": 1796863020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796866274,
+   "id": "538be09480c335c7",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe136ab3c20bddac": {
+   "title": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks - CUToday",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTNyZy1qWk5OT2doSVlMNVAyOG81QUpRZlZLWDRPRWkxZUI1M2drWWdaSWFkOGpMTFJlUzdVTzc4SHhfX3dUQURjYVZVRi1fVXJrMVlyYXVKNUR6NUxoQnY0cUl2cnFCeXdwU3cxUVdaUEpibXVnLVZMV0JUMzlVMzU1MWI2VFd5NlI0U2ZONnhaOHJBLVZKWnlsUXNpd2pERDAyTmI3dTNPUnVUcUNmaVdJY0VCN1FCaDYw?oc=5",
+   "summary": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks CUToday",
+   "published": 1796862116,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796866274,
+   "id": "fe136ab3c20bddac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9974afd80813cd4a": {
+   "title": "Bitcoin Rebounds as Security Risks and Global Regulation Intensify - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rdTVtUkhYUV9Xa2lZNW5reWIteFpaNFZISTVIUDhnMjcycjlXSzh0cjBpS2lnNmgtU0FxanBzLTgtaGNxVmVoN0tScVVySngxbFI4ajJVMFlPQWhpTlNGaGVFaks5dlk?oc=5",
+   "summary": "Bitcoin Rebounds as Security Risks and Global Regulation Intensify cwibc.co.id",
+   "published": 1796843700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796866274,
+   "id": "9974afd80813cd4a",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b886150c62091a09": {
+   "title": "Nvidia stock jumps as Jensen Huang's pay slashed to $1 - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHBETW9pMEdUMGRzd1hjOE5fd1FLdVRicWNaU1pkT3M4LW16RVE3bTZydUYxUVVCcnZfTm9OamR4ZlZuNThTR3Z6eXd6d1VKWjhsRjFYQlBQemVaaXhCdk0tOHRET0JJLW5wLWVMaUhPTVo5UTN6SWNySjdEOHBsRDdOdDloT1Y3VGhDYVV5OTI2UUNjaE80Ujk3ZE82ZFNsVW04ZV9n?oc=5",
+   "summary": "Nvidia stock jumps as Jensen Huang's pay slashed to $1 USA Today",
+   "published": 1796864280,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796866274,
+   "id": "b886150c62091a09",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3fd574c2b2033717": {
+   "title": "Fed’s Interest Rate Decision: December 9, 2026 - Advisor Perspectives",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVcyamNvQl95bHNfN3FJQzhHZ2k3ZzNhcE93di1Id0xsQjY3RlBoc1NSU3dtS2tjTGlsZk5ubGRiNy16bk1EaF9kVWgyUWNOT0tYaHljM0NTb1lLdERvVUt0ck56RTNDcjNaeVRaTEthYTdkdVVtLUZWMTh6RklQeGFzUFhCUXdKdWQzdFRCalhaajdaWkM4dkkyRVFQczRaa3pfU3RfLXQ?oc=5",
+   "summary": "Fed’s Interest Rate Decision: December 9, 2026 Advisor Perspectives",
+   "published": 1796851772,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796866274,
+   "id": "3fd574c2b2033717",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
