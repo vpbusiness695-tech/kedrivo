@@ -1,41 +1,5 @@
 {
  "articles": {
-  "69c7f1604f0797a6": {
-   "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
-   "link": "https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs",
-   "summary": "Levent Alpöge says he and a colleague used Claude to tackle the abc conjecture and other problems. AlphaXiv says the linked files contain theorem statements, not full proofs.",
-   "published": 1796689603,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796689867,
-   "id": "69c7f1604f0797a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7c1bb91459f851a4": {
-   "title": "Rapper Lil Pump Keeps Bitcoin’s $200K Target Alive - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yWkF4OE1YZnE5MjZTM1V0SWZIbTJuQnZ5YVB0d3NENXd0WTVfTTdkSXZFWGtZNURGbG5PZjRIVVN0bUk1Q3diTzFKZnZuTmF4aVJJWVVuUEJMd1U0cXNmRVljVUduek9RNjZiQzJlZ21CTThFSGhsNjlwWQ?oc=5",
-   "summary": "Rapper Lil Pump Keeps Bitcoin’s $200K Target Alive DailyCoin",
-   "published": 1796689560,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796689867,
-   "id": "7c1bb91459f851a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38ba0c7556442a56": {
    "title": "Vitalik Buterin Details Why BN254 Is No Longer Safe - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXJhMGpzNjczdXllcDFOT21VUEJoM2ZzUU5oaVZZanZmTmlpQmRsd0EyUnkxdXFnZ3FjZ256VnpfT0NoeHNBWWFwMVRhWnN1VXhjXzlCeDZxN09UWGIyVmtQX0xoTk95NHpPQnA4MzFNX2c2aDZ3cUZwVlBhZzRJZ1ZDMmZ0MXRHbnlteEVnaGZNM2s?oc=5",
@@ -52,45 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5d862b76c0ec6b82": {
-   "title": "Euro holds gains above 1.0850 ahead of likely Fed rate hike - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlkyZjRpUkI4N0tZRUJxaE5PY09yZ2dmSHRuS1ZDNlhnN0xWWU1MTi1Ma1NoRmRMRTgzRXQzVkhOMlQ3Q0gyaXRpRHU5aF9kWFlIVUZzeFB4WnRSUXFZZW1IS2dEQXhTSDNfZUVmdnR0ckRpbUo5R3BHbDdxNzVfdUR3blQ5Q01SZVV0eFI4Sm1wclBEWlBHdWVMaTVSYU1lbmlZ?oc=5",
-   "summary": "Euro holds gains above 1.0850 ahead of likely Fed rate hike FXStreet",
-   "published": 1796689856,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796690472,
-   "id": "5d862b76c0ec6b82",
-   "score": -0.537,
-   "words": [
-    "gains",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "7ea3979084d06c44": {
-   "title": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQejJ3MGk2RUZDdDNKWUxldkhQU21TSEkyNFVHY2pIWFlFMVpGUEpLU3RIemVmNkQxeWE0LXlhSG5qWTdIRDE3NnF0TldlRzhsV196cm8xbUZKX0pzd0tRN096U09HelpCZnRER2NIX0F6OENxTGcwLU9xOGhyZzl2UnVQZlFaQmI5VC0xWmwzc2Jyd1pWM0J5TWVSRTBpQjAzZW5rVg?oc=5",
-   "summary": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout Yahoo Finance",
-   "published": 1796689320,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796691061,
-   "id": "7ea3979084d06c44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "76e95a114a5a2b90": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - Yahoo Finance",
@@ -2151,25 +2076,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e26f42e5e0ef11dd": {
-   "title": "XRP XRP (XRP-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QNlFtdUZhdTd4MXFGWjczWlJpVEpLZ05yQlVjcWRTT05EdFBLN2g5cGlLemFNX1lEVkRHMU1rb2o5WEFpcm9FRXNsd1UxazU3elpRU3FB?oc=5",
-   "summary": "XRP XRP (XRP-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1796689676,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796707259,
-   "id": "e26f42e5e0ef11dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "e6f6eef6d7ffc09a": {
    "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors - Yahoo Finance",
@@ -8507,27 +8413,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1a31700873143967": {
-   "title": "Bitcoin closes at $47,403.43, up 2.14%, but still 45.26% below 90-day high - CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12eS1OX0R3Z2hXWjB1ZmlLSnc5ME5zeGhOdU4wN09Ycm5qWjhIblBTNWlUWVFfZ0FyRExtSWZnT2NnYlk4aTc2T0RzRFNvY1ZOai04S3l3Tkx6RlhWYzB1bFRxd0tBUQ?oc=5",
-   "summary": "Bitcoin closes at $47,403.43, up 2.14%, but still 45.26% below 90-day high CEO Economy",
-   "published": 1796689800,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796730059,
-   "id": "1a31700873143967",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f0a3dafa3aa623ed": {
    "title": "Dogecoin Price Forecast: DOGE’s recovery from five-year low comes under threat from whale selling - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjdWSS1oU0U4SENZelVfQXRPWVgzdHZYcjdDM1U0RUY4c1ZQdnJ5OVhWU19RVW5pcFkwVGF4WUJZd3dEZF9XLWVQVnFlN251NUd6V0NuRmVKTklrVFF3OUlXWWc1ZnRzaWpsRE1sSTVrMC1TU3hES20wc2dHUS1VTF9YS1FFTndHYjRiZ3ZqN1JhNkdpLVpCT29yekNhNWdOcGhzdUh4WURrSzdGVjZKdVBvYWhBNUg5SzFMeGI3VFhFU09xX3NfcS1aSmpUZlBnZlpOYnkwNHF4UzBIb2RjYlVhSlRrOHFYWUE?oc=5",
@@ -10732,25 +10617,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "10f0ba62e9e499bb": {
-   "title": "Chainlink Labs collaborates with leading security and cryptography experts, Sergey Nazarov states - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM3Vnd3RvZi1RQmdQdDViUnFEeWZxbFFHci1YSENTVWtXUUJ3N2xLRXFHT3NwSkI1dnRiY3h3SXplbHNidG9pRGxNRHZnQndpa3NUb29lNS1oa0tQb0w3NG9aZ0dFSlpoc2ZRdV9nYUNfSGtVWGtKV2N2TzRIT1F1dEhJNmM0aEt2d0trWWJoOXdzRHhnUUhsQ01UQQ?oc=5",
-   "summary": "Chainlink Labs collaborates with leading security and cryptography experts, Sergey Nazarov states Traders Union",
-   "published": 1796689815,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796734894,
-   "id": "10f0ba62e9e499bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2baf92e961775fe8": {
    "title": "EU Proposes Transaction Ban on KuCoin in 22nd Russia Sanctions Package - The Crypto Times",
@@ -28870,7 +28736,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2b48ce208ea8a524": {
    "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - CNA",
@@ -28963,7 +28829,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7838abed90d73ebd": {
    "title": "Gold subdued as US Fed rate decision looms - TradingView",
@@ -28980,7 +28846,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1aab9574234b9d3b": {
    "title": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
@@ -29661,7 +29527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d4fabbae5e551e63": {
    "title": "MetaSwap Price Today | Live MSC Price, Chart & Market Data - Binance",
@@ -33842,7 +33708,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "605fa223540e22cf": {
    "title": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges - CoinDesk",
@@ -36368,7 +36234,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "87f475d7006e22d9": {
    "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building - Yahoo Finance",
@@ -36843,7 +36709,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3bf384e9d51e8365": {
    "title": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street - Yahoo Finance",
@@ -47547,7 +47413,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "23f07e6274fdd237": {
    "title": "Asia’s Top Economies Move To Align Crypto Rules - DailyCoin",
@@ -47623,7 +47489,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8d6c94b0fadc98b7": {
    "title": "Litecoin price Today at 11:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -47642,7 +47508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "34a49e4cb0b9474c": {
    "title": "DOL Finalizes 401(k) Crypto Rule Opening $10.8 Trillion Market Without Published Effective Date - OneBullEx",
@@ -49428,7 +49294,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "151dedcba77281cf": {
    "title": "Retelj vs Riu | Prediction Markets - Coinbase",
@@ -61433,6 +61299,68 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "25162fc4d61b49ed": {
+   "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUXJEQU9ObFgySUtDMnJEZWhON1A3YS1naFlzVEs1TE1LWi1SOGtVQjdKYkJTTzZzOHRrdzc0WDJYZ0RDeDV3c3o2UWNBMFBkWDd5VlZmQl9nbHpUYWFZbThGZEpDNG1QZEJsM0pDckx2bXFOam5tcFRMcmk2RmVSMURZcm9XdW1lT1FXWW5tWm91OE52bC1STVJ3cVpLQ3p5MUdkdGFMNGozZ3pXQXdlMlhrYW4tX1o4Q1pTTUh1enotQ1E?oc=5",
+   "summary": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? 24/7 Wall St.",
+   "published": 1796862360,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796862677,
+   "id": "25162fc4d61b49ed",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8d4dbbc06fde5d65": {
+   "title": "XRP Could Face Another Major Crash Because of Institutional Debt - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PMzBrZEt6TWtraHZMTTV2ck85SHZHXzBHSkZSTmstbnJTVEdVVUVxNzhVdjdqd2JGTU8zWVdkN3EtaTJmQjEzTHBQalBaelUyLVU4NFVLTTZfSFhISGF0eDZsXzhOcVR1bDY3dGtsbmY?oc=5",
+   "summary": "XRP Could Face Another Major Crash Because of Institutional Debt BeInCrypto",
+   "published": 1796845328,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796862677,
+   "id": "8d4dbbc06fde5d65",
+   "score": -0.855,
+   "words": [
+    "crash",
+    "institutional"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "874d8d5cb9bf7219": {
+   "title": "Dogecoin price on 9 Dec at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5keW9fSm9zaEdFdXRnSFhQMXhUQm50VU5QVU1BdlNCQ2tLNjJBN29kQzhkUkxfQzRyenVCQW5oMG1QcXA5bGt5WWVEZ2pIMkM2V00yaGg5Q0VaX2x0RFY3S0xkS1dlbXNqWnNfZHh6b2ZyUGNmcEE?oc=5",
+   "summary": "Dogecoin price on 9 Dec at 12:00 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1796859667,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796862677,
+   "id": "874d8d5cb9bf7219",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
