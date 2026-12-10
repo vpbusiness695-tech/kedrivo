@@ -1,63 +1,5 @@
 {
  "articles": {
-  "67d45c4d94f66e7d": {
-   "title": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSEhXOW5lNDQ5WWo1WV9KUzRRdVJ0eTBjZVhIUmdUaE0yLWxEMDQyd0FTNUl5MnBPeGJWdWZpUXdJWWJ2V3k4ZVNxdW5jM1JvQlFGUlNscFRlak5fclBGRTd2TDBwaTF1QkNnSUxNYzBPRW0yMXlSUEFTMVZILWxucFlyT29OZkpvTi1fNjctV09pT1dFWE94M3IxLUhiaVRtM3dBeFV4ZlVHZURfWDBxNEYyRTItQ2VHNW1NcmF0YzYxR0lQblhEdE10U05ZZw?oc=5",
-   "summary": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000 24/7 Wall St.",
-   "published": 1796763180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796763686,
-   "id": "67d45c4d94f66e7d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5ecee350c4d8924b": {
-   "title": "SEC Proposes 2% Haircut for GENIUS Act-Compliant Stablecoins in Broker-Dealer Custody Rule Overhaul - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5VnhFTzBMWE1mblRuTE1PNG50ZTBNZkpSWDZyb1FIelV0S2xRUXhRUEMzVHlKUl9FLU83U0N2TkM4OGs3YXVLTVRpTU9vbFh2UVVJOQ?oc=5",
-   "summary": "SEC Proposes 2% Haircut for GENIUS Act-Compliant Stablecoins in Broker-Dealer Custody Rule Overhaul bloomingbit",
-   "published": 1796763434,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796763686,
-   "id": "5ecee350c4d8924b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5846961d697c0dfb": {
-   "title": "One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why",
-   "link": "https://cryptoslate.com/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why/",
-   "summary": "Three deposits made up about 83% of Sky’s weekly net intake as Aave’s two largest Ethereum stablecoin reserves lost about $336 million in available cash. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796763642,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796764263,
-   "id": "5846961d697c0dfb",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "048fe0e6c7daa765": {
    "title": "Canton Sets Dec. 19 for Post-Quantum Signing Upgrade",
    "link": "https://thedefiant.io/converge/infrastructure/canton-sets-dec-19-for-post-quantum-signing-upgrade",
@@ -97,45 +39,6 @@
    "big": false,
    "cluster_size": 21
   },
-  "eb3b769f495f3f92": {
-   "title": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1VHLWhvUW5kd0VseEd1LXM2bVFBMHhXbHdxRHZqemtrZWhNUmRjUGVCWlFuUGhNTnhrZXB5NVVlT1l5WjFZTnFZa1JwUVYxYWhDeTRXeUVMTVFUdmpwNUpZdHk3LTh6SnB2WDhmQUd5VHZYZTZBT2NMMU5RQUJ5TDRWSU03NG8tOHUwMzUtQThkRDM5NWd6Nw?oc=5",
-   "summary": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000 Yahoo Finance",
-   "published": 1796763208,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796764263,
-   "id": "eb3b769f495f3f92",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d8f59806e51295db": {
-   "title": "Cardano (ADA) Founder Hoskinson Calls Microsoft the Enemy of Humanity - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQTjN4NUx4Mms5aUdBc2QwYWRsVWtvdlNLRzZSLVpmMlZILUhxeFBRQnBzTTBqRlIwU1dSaU5NWjhxOUJmR0RKME9xZ2xUY3d6X2RVakxR?oc=5",
-   "summary": "Cardano (ADA) Founder Hoskinson Calls Microsoft the Enemy of Humanity Cryptonews.net",
-   "published": 1796763253,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796764263,
-   "id": "d8f59806e51295db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "92d80ec436b38f9e": {
    "title": "US Finalizes Rule Allowing Bitcoin and Crypto in 401(k) Retirement Plans - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXRQT2t0NHl6cHhRM3hlVlg3UUpoTFZ1SkJOSjV6UThpemliWnU5WmQ3QW8zQ2dnUUU2ZzNWY01Ja1FXNUw4LXZBVmdRNWtVTGxhdGJWRDZWbTRXWU5YS1RWMDRIaUVmLXVneGxobkhQdVlDcW1PWTNWeXNNZlc5elF6OXA4NEVjdmhXRWNOSDl4TFZNRWF0aVJZbnFHQVBf?oc=5",
@@ -173,42 +76,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "79514340033a7680": {
-   "title": "Fed's rate path may be too hawkish given tech risks, says Allianz’ Mohamed El-Erian - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOEFGVjVSUTBlY20zOWI0b3hRbVNDNm5qeGplSWhsLTlIT2tkWmtsQThWU1p1QWpCY1NXODZQNmRORnhIRkUwaUoxLVJodFd2UnNCbGpnbnpZY2ZGeDZ0WG5iU0Y5dDU5Tjg2aG43Z0gtdDB2NjE3b0wyQTFTQWF0UmRtcDJIZFA1dmtwU0xwSldlZENRV2ZlYUsxTFVRSG9xUUc3ZHBWczZ1cnVJd3VwZHdTYS1aYWNCUHowY3QtcmNHZw?oc=5",
-   "summary": "Fed's rate path may be too hawkish given tech risks, says Allianz’ Mohamed El-Erian CNBC",
-   "published": 1796763139,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796764263,
-   "id": "79514340033a7680",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7393739b85aff23": {
-   "title": "Fed prepares to raise rates as debate intensifies over how high they need to go - wtwcfox",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUTlnd2loVTV3STVmR2ZkbEdwQnlqekRtRkZmRHR3b3FaYjhxWlRrVnhYSGJOZTUtZTJUTzloaDZ5UEJLUGhaeHQ5SUxvRDNFbDI0bzRTLXUxTk5kNkN1ZjJsY1dPclZHN1pvNlJkbENKSnUycDBEdU5PZzRzaFBNbDJJa1ZlRC1pclF6ek9wTWNMUERQMFJRTDBaTTdpTHNxaHZYV1lRQ2ZDZnNPelRxNGM5aU9mS19tb09WWHYtTHQ4ZmNPY0xEVk5rQUZTcENOTk5BaTlyRXBSWnREbXBTcUY2RG1KYWw0ZU15emxWOA?oc=5",
-   "summary": "Fed prepares to raise rates as debate intensifies over how high they need to go wtwcfox",
-   "published": 1796763683,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796764263,
-   "id": "e7393739b85aff23",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c334779db5306917": {
    "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600? - Coinpaper",
@@ -268,25 +135,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "d215b6a8ffd045e3": {
-   "title": "Strive becomes the second-largest bitcoin holder - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ2p3NHlEVTNoa2VTNGxySjFuRjZ0cWdoX19KbDZFU3VUUkM2dkhyTlE1TUNuaFBnRW91NWxRTEZ5WW4yeHlCQzc3ZnR4TlFzM1dtZlVTemFZRjFXTFdUQlVpR0tuOHNjRnlrVnZVRl9ZUldwNXVOc20ydlNxTWdsZ09OalNoNXU5LWdkZQ?oc=5",
-   "summary": "Strive becomes the second-largest bitcoin holder Yahoo Finance",
-   "published": 1796763600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796764864,
-   "id": "d215b6a8ffd045e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "968ddde9cec7e425": {
    "title": "$1,200 in Dogecoin Today or $100 a Month Spread Over a Year: Which Could End Higher? - 24/7 Wall St.",
@@ -1129,25 +977,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "af47df7b86074a8b": {
-   "title": "Ripple Treasury’s SWIFT certification covers ba... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2d2eUdoQ0N5X2dYSWVKLV84NFBjVm41YzZTSkE4dzJ1dXUxeUVyYi1KMW5xdTZBR1E5SFFkWkRKNk5rbXRiUFNMR09Gc3RZbjJDWFZwTVdCZnR0ZVlXR3BqdzY5MFo5NUpvSEM3cmJrcU9DN3RJVjVJdWtWS2duUVJreDBtT1pDYmlVRWFhTXBtS0d0?oc=5",
-   "summary": "Ripple Treasury’s SWIFT certification covers ba... Pluang",
-   "published": 1796763255,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796767859,
-   "id": "af47df7b86074a8b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1019b74c3cbcac65": {
    "title": "New York Stocks Rebound on Tech Gains Ahead of Fed Rate Decision - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUY5RmE4NVo0M0tUZFlWS2lUdWFXd0l4MzF5TFZsOEdOUkpqOTB4VXE2amtoVllGbGV0SXd0NmNMT01lX19LbW1KSUgzM3lCalBFMzlkS0M3SmplWGFsN3lncTd6aXppN1ladzdUTWFpSVh0TVI2S3pTZ1RveXYtQ0tpQ3FKY0I2dG1jcHZB?oc=5",
@@ -1776,25 +1605,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8eefa70110e9aab0": {
-   "title": "David Schwartz Explains How XRP Could Theoretically Become Freezable - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fcnlZN3BNWG44cXJrVktQT0JXMXRPVGhka1JuZ2owSUtSUkJVQmQ5cHhNa0U5YjVvX0h0bkVIMUN6ZjRJQW5LS05lVFF4ZEJ3dEpoMnA5UEtOUkNGbkxoWkF3ZVNnU1F5MXlqNHA2MkF5aE4zV2ZqanhheVBoU3c?oc=5",
-   "summary": "David Schwartz Explains How XRP Could Theoretically Become Freezable Kriptofoni",
-   "published": 1796763300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796771450,
-   "id": "8eefa70110e9aab0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9756293a8c716dd0": {
    "title": "Why Meme Coins Can Rise So Fast - FinancialContent",
@@ -2553,25 +2363,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "65b9e4f3b6627f9b": {
-   "title": "Dash (DASH) Quantum Upgrade to Finish by March 15, 2027, Team Says - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYVRhcVJNRmFTWjF4NTNhUDhtdU1oNHRWWjdkM1ZrUi1RdTVmeTRKN2pXLWVxVExva0hFbk9nSWtGdHhLTnBkcjZSUGo4bXI5aWNvcUxHSHpFQQ?oc=5",
-   "summary": "Dash (DASH) Quantum Upgrade to Finish by March 15, 2027, Team Says Cryptonews.net",
-   "published": 1796763253,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796775064,
-   "id": "65b9e4f3b6627f9b",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -20611,27 +20402,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "62c73b1483041879": {
-   "title": "Dogecoin’s $0.04840 pivot sets the test for a rebound - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PS3ZCTE8ybUd5UUtHY2QtNEhZSGdLY0JlclJybVh0VFlUOWp1NHpaX1JORG5XSm82d3pKU09QSEJyMzNqWXdWZnJjMkdjcEZmV01DR19INlBPWDg?oc=5",
-   "summary": "Dogecoin’s $0.04840 pivot sets the test for a rebound Cryptonews.net",
-   "published": 1796763271,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796831464,
-   "id": "62c73b1483041879",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "47053a4553249c5c": {
    "title": "Nvidia Rallies As Investors Brace For 10-Q Report - Investor's Business Daily",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5",
@@ -26643,25 +26413,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "7869959eb15591c0": {
-   "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwbFVwR3FWenlCN1lSNHhYS2VhSzlNOUF1NTNTNXE3Y0RwckRrZE1RY2JmdGVDWFVJem81SXA3Yk9ZejRtQWlyN01Wa2xWOWUxaF9CMkFB?oc=5",
-   "summary": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796763176,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796844058,
-   "id": "7869959eb15591c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d9fd8384e039a98b": {
    "title": "Convert 0.01 AVAX (Avalanche) to HUF (Hungarian Forint) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUTdYMXZKeDREY2dxVzQ4aXRUc01wb2U1VzhVT3BzYXVOdUV3d3ZMQTc0bktYUlBjTUlBaEs1RTdGVjc5V1piT3B1c3lybjN1WHlzUW5WRVptMGVyNndF?oc=5",
@@ -32135,7 +31886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "b98a1e4525d8daf6": {
    "title": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec - Crypto Briefing",
@@ -34391,7 +34142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "ea0cd2f42da07f37": {
    "title": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 - 24/7 Wall St.",
@@ -35074,7 +34825,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "c6db5078a5322506": {
    "title": "Look-Ahead 2027 - CoinDesk",
@@ -36872,7 +36623,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0ba91069694c6bc8": {
    "title": "Solana to Mandate sBPFv3 for New Program Deployments, Updates on Mainnet - bloomingbit",
@@ -41058,7 +40809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0b0a216cedc2949f": {
    "title": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears - CoinGabbar",
@@ -43700,7 +43451,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -46334,7 +46085,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -48217,7 +47968,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4b87aaba0d284f31": {
    "title": "Crypto Regulation Explained: A Beginner's Guide - The Block",
@@ -56859,7 +56610,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -60261,7 +60012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1019e57a55809558": {
    "title": "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal - BeInCrypto",
@@ -60896,6 +60647,118 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a349e083c0bdbf01": {
+   "title": "Ethereum considers consensus overhaul in race against quantum threats",
+   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
+   "published": 1796935955,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796936488,
+   "id": "a349e083c0bdbf01",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a18a1ca7846016dd": {
+   "title": "OpenAI Says Astra Rebuilt a Protein Map in Hours",
+   "link": "https://thedefiant.io/frontier/ai/openai-says-astra-rebuilt-a-protein-map-in-hours",
+   "summary": "In a 100-task benchmark developed with Ligo Biosciences, GPT-6.2 Astra came close to expert map resolution on three standard specimens. OpenAI says it mainly reached expert level on easier cases.",
+   "published": 1796936171,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796936488,
+   "id": "a18a1ca7846016dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2820a61a1fb548d4": {
+   "title": "Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnhtVEZpaVNncWxqWlZsb3QtaG5NTGhTVzRzdC1GYkx3VU4xM3hDUWtLRDVUcG5nbERpSDhNSlBvZXZUVl81WGtZVmJrN3dZLUtMTlJETi1WTTZKQW5zSEVjZk9IY2oxaF93NnVqRkZ1S3ZwTzI2WDkyWWhxa285dU9lZU1FcUV5dWJmZQ?oc=5",
+   "summary": "Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796886540,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796936488,
+   "id": "2820a61a1fb548d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ab9618e76223533e": {
+   "title": "Dogecoin Below 5 Cents, Down 58% in 2026: Is DOGE Finished? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWlBd25rSWxOQTJIM0t2MGhLTExpd0xJZ21nZy1pbzRCaTFUNW1fNEVSNnR1Q0xkS043QXJETHFGejlRUTljUmZiY3FDMkg4QU5ObV9HRjF6RnpKNENpRUU4UUNoTDdsT2lBSV9TUDBoTzZuaXkxVE94VzhGNHdMbm5YWGVpbnB6a0hkVHl6VHF5Vi1oVXpkVktpWnhHNERNYnlaTmJXUW9FWHAtRnJDQnBJN3h0clFq?oc=5",
+   "summary": "Dogecoin Below 5 Cents, Down 58% in 2026: Is DOGE Finished? Benzinga",
+   "published": 1796936105,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796936488,
+   "id": "ab9618e76223533e",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74e9d6f0f7ab318d": {
+   "title": "Convert 100 ADA (Cardano) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HNEJza3FhNkJtNE9MNnlza0tfSlZwVndaeW12Z2xPaWRwM1luOGNxUndlN1d4RllWM0I0Q0x1Mm1vWW0wSEtUeEh3N0NEZURWWXFTa3pxaDdRcnB3?oc=5",
+   "summary": "Convert 100 ADA (Cardano) to USD (United States Dollar) Bybit",
+   "published": 1796860800,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796936488,
+   "id": "74e9d6f0f7ab318d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "0a59fd679be26e5e": {
+   "title": "SEC, CFTC Accelerate Crypto Rulemaking as US Legislation Stalls - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVXZKR1k5em5SUXBQUGpYOXFIbXhVQmx2WWxtNURaZFBHUjdHZnIteFdUMXZmNExUdGl4QlppT0xJbzI0UGQ4VG1ydUtnNXVVQ2ptTA?oc=5",
+   "summary": "SEC, CFTC Accelerate Crypto Rulemaking as US Legislation Stalls bloomingbit",
+   "published": 1796935762,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796936488,
+   "id": "0a59fd679be26e5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

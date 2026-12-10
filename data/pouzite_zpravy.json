@@ -223,6 +223,22 @@
    "direction": "short",
    "ts": 1796848276,
    "trade_id": 44
+  },
+  {
+   "key": "peter schiff warns of bitcoin collapse as price rebounds above crash trigger",
+   "title": "Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796936488,
+   "trade_id": 45
+  },
+  {
+   "key": "bitcoin at 27 000 ethereum at 250 and xrp at 0 16 how bad could the crypto crash get",
+   "title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
+   "coin": "ETH",
+   "direction": "short",
+   "ts": 1796936488,
+   "trade_id": 46
   }
  ],
  "moje": []
