@@ -1,148 +1,5 @@
 {
  "articles": {
-  "4e08ed6109cf492b": {
-   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
-   "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-   "summary": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins.",
-   "published": 1796746680,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796746856,
-   "id": "4e08ed6109cf492b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "230b1d1a8219bc46": {
-   "title": "Kimi and Claude Fail AISI’s Toughest Cyber Test",
-   "link": "https://thedefiant.io/frontier/ai/kimi-and-claude-fail-aisi-s-toughest-cyber-test",
-   "summary": "Neither model solved Zero Energy in 12 attempts apiece. In a separate evaluation reported Dec. 1, two OpenAI Astra models solved it in every completed run.",
-   "published": 1796746447,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796746856,
-   "id": "230b1d1a8219bc46",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef40f3de7b0f3ec4": {
-   "title": "Open-Weight Kimi Rivals Mythos 5 on UK Cyber Tests",
-   "link": "https://thedefiant.io/frontier/ai/open-weight-kimi-rivals-mythos-5-on-uk-cyber-tests",
-   "summary": "The UK AI Security Institute found that Moonshot AI’s Kimi K3.1 Pro performed comparably to Anthropic’s June frontier model, but neither solved the institute’s hardest test.",
-   "published": 1796746333,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796746856,
-   "id": "ef40f3de7b0f3ec4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "637e085b15d6c17f": {
-   "title": "Kimi K3.1 Pro Rivals Claude Mythos 5 in UK Cyber Tests",
-   "link": "https://thedefiant.io/frontier/ai/kimi-k3-1-pro-rivals-claude-mythos-5-in-uk-cyber-tests",
-   "summary": "Neither model finished the hardest simulation. The UK institute says Kimi’s release fits its July estimate of a four-to-seven-month lag for leading open-weight models on cyber tasks.",
-   "published": 1796746291,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796746856,
-   "id": "637e085b15d6c17f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "04f59d979cfe942c": {
-   "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-   "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
-   "published": 1796746680,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796746856,
-   "id": "04f59d979cfe942c",
-   "score": 0.291,
-   "words": [
-    "higher",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d28c3cfaa7b4787d": {
-   "title": "SEC Chairman Paul Atkins lays out crypto priorities at Blockchain Association summit - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16VEZJTTlrblNwSGl3MUo0RXpJVktnTFpHVF8wQjN6TTh5RmhGaUMwWGV1ejZMei01cFMzQThkRnpmX3loQ3lsZEk4Q2FDdWFPUjZDRUhlaEdCOHVLVFVCQm44bnRVTGhmajRKcnQ5UFUtREZWcGRPdGJuMHBYQQ?oc=5",
-   "summary": "SEC Chairman Paul Atkins lays out crypto priorities at Blockchain Association summit Crypto Briefing",
-   "published": 1796746473,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796746856,
-   "id": "d28c3cfaa7b4787d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a77ad30b3719b948": {
-   "title": "DeepSeek AI Predicts a Wild Cardano ADA Rebound to $0.30: Can It Happen? - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCVFc4U0c4aTJ3NmxNWk1MRU5oSHMzM0tNbm5STzdhZzRFZ0VOVXlFYkNEaWVfd0xVVEVGaTJ0RHB1V3lWMGZ4MVFNNjlMdWlER3VqeE10RGNjTXJKTnpEMHNpUXBvTl9BTlZXT19uRHo0RURfM2hGMFozZmIyTDQ?oc=5",
-   "summary": "DeepSeek AI Predicts a Wild Cardano ADA Rebound to $0.30: Can It Happen? Cryptonews",
-   "published": 1796746555,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796746856,
-   "id": "a77ad30b3719b948",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54a8a6710432169a": {
-   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-   "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.",
-   "published": 1796746739,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796747474,
-   "id": "54a8a6710432169a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7bbeede9d507966e": {
    "title": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade",
    "link": "https://thedefiant.io/news/security/ethereum-foundation-pushes-for-q1-2027-hegot-upgrade",
@@ -223,44 +80,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "04da9dd40e6986de": {
-   "title": "Cryptocurrencies Price Prediction: Cardano, Ripple & Bitcoin – American Wrap 8 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR2NoYmVMNGtnMmoxQVoxSFBHMFFSYk9YMjU2YzZaOWNvQndneXNlbDhqYjJ5bWJhMXBqNzBWM0UzRzd6bWlSbTJDd29Vc3hOSTFIdEhlMWxDQlYzbXRhMS1Mc25tY2Jxa2lOT3hRbWNWSVdNOW16dm1RN1V5eVBITHRpMUF6NnZkdWQ0T2hvWUZjekJYVk81cFppYW1OU0tCQzVydW9iVE9wQlZXS1RMSHkzaF9POTJqN29OUTVtZUdzQUZXc1JodXB5Y2FnenYwbmQyaGFPWms?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Cardano, Ripple & Bitcoin – American Wrap 8 December FXStreet",
-   "published": 1796746464,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796747474,
-   "id": "04da9dd40e6986de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "25d8a498317c7af3": {
-   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut - The Block",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzY5MnIxUnhzTFpiYzZWcEp5bXJxUmJoc3Z2X19ud3Z5OWU2Z09IWDVITXlreE8zSFFOMWRpZ2psSHJIa0w4VjEzT3NLaUhuTXVCd0xfQWVDYkVLYWRDeFB3eVktc2ZZUEloRmxHNElDdjFUb0ZpSDBJUUxpbkpycm13am9GRktjRUF6UFUxNlg0dmgxZC12azF0anIyV29zRnkzbUFuU2pIOFRvN2U2SGtXVzVYcy11MmpyTGhxdTVoaV9V?oc=5",
-   "summary": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut The Block",
-   "published": 1796746680,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796747474,
-   "id": "25d8a498317c7af3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e7af1e3ff6ccf1f9": {
    "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
@@ -277,63 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "dcea9c8b5bc5fe6b": {
-   "title": "Ripple Price Prediction: XRP Flashes Bullish Divergence After Plunging Below $0.70 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa29SSUo3S01iYnF1RGZCZE4tSXVTaDNYeFppbUVmMGtPdV9nd2tfVTZnWjllWjBOWTJMSEdjSEdMcUw0OE9aNGhSbFFjcmtVVWpKaGZpVTRIRF8xZ1Nyc2x2QU9KSEtVRXoyZjJUdDVMVjdJWDZXNWUydjNaOEh0a0VOS21xVmQ0bk9GSXFkNXI5eEJmcmNzeVdjV0JuSXhMMTJBVmp1ZUNvR2prYTVYaVlFcEhBa2FMT3c?oc=5",
-   "summary": "Ripple Price Prediction: XRP Flashes Bullish Divergence After Plunging Below $0.70 CryptoRank",
-   "published": 1796746495,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796748058,
-   "id": "dcea9c8b5bc5fe6b",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "75fa4606c2795646": {
-   "title": "Avalanche C-Chain passes $1.5 billion in distributed tokenized value - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yc3JMLS1lb25WaVljWDUxM1ktZ0pNMnlsLWNJU0FaQ3NJQjRoWEdOVVNBTmJ0XzZjV0VQY25VSzRJelpCd2NXUGRRdjliRXpyU1RGNlJncHpPWnc5Wm13LW5fOUVjTWEtd2gtNDdGUEk2NURlQi04and3VDh4UQ?oc=5",
-   "summary": "Avalanche C-Chain passes $1.5 billion in distributed tokenized value Crypto Briefing",
-   "published": 1796746400,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796748058,
-   "id": "75fa4606c2795646",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8063f59cf9395823": {
-   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNkZsVEZNZjJFS3hTNlZMV0NVNm0wNWdjbXBTVzdZeTBRZHFLSUNwXzRzMmJNX08yaVRDWFVFUWN2dXNFeTFGTnhLU3NRRTlmS3g5YjcxNXQ1TjZWNEdDN0gzakpDckxaQm9fZFlOZnVQTG10d2JIN1BhR3F4c3J2QUkzakNEdm5nQzk1SkQ1VER2MmN2Ql9IejkwbXNFbE5mOWVWa3kzdEhfczZiZ0VQWUVVcXVmZ0pQM0l1SGxUbFk2d1ljRGJ2QWZLY3ZqRV9TMnctUnlCcVc?oc=5",
-   "summary": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof TradingView",
-   "published": 1796746739,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796748058,
-   "id": "8063f59cf9395823",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a09e71bd5f2e4300": {
    "title": "Wall Street Sees December Fed Rate Hike, Split Between One or Two More Moves in 2027 Dot Plot - bloomingbit",
@@ -389,27 +151,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "932f4712fbae68d7": {
-   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTdNei1WbF9NUzVjeEZEdTV2X3R2TnVuTjdacE9oQkpTU2p1a2VvYWtaTjJ4WWZROUxybFJPR3FSYTZ6SmF6RTJZZUp3SkpXejRVZEpfRmw3UHBCYk5Lc0M5cG5sa213OFRWYkdfdUVuTFk0V1hWejdqaUU3Mjc4cGVXM0dTdUhRUU8yaQ?oc=5",
-   "summary": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History Decrypt",
-   "published": 1796746639,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796748659,
-   "id": "932f4712fbae68d7",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "33951d41e44cc2d2": {
    "title": "How GMX plans to repay Solana pools after a $420K loss - Crypto News",
@@ -811,23 +552,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c61cebe26ff4a069": {
-   "title": "SEC proposes rules letting broker-dealers hold crypto for customers - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCcEQ1WDduOE5DNkJySTRaTERlOFRhV01WUllEam15VEpuZ1pSWFRZeHNhd0JsUGswTnloQW9KYnBMWHktTXZqN0NzdzZlSldteW9aMHpn?oc=5",
-   "summary": "SEC proposes rules letting broker-dealers hold crypto for customers Cryptonews.net",
-   "published": 1796746453,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796750459,
-   "id": "c61cebe26ff4a069",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2cec187a571a8653": {
    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
    "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
@@ -844,30 +568,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "ae4ea39c097d5c99": {
-   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
-   "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
-   "published": 1796746639,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796751069,
-   "id": "ae4ea39c097d5c99",
-   "score": -0.434,
-   "words": [
-    "loss",
-    "losses",
-    "record",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e69faab188364d84": {
    "title": "Why the risks for a government shutdown this week are rising in Washington",
@@ -11569,23 +11269,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "8c0bfa6e17bb31e9": {
-   "title": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RU9QV25helh1NXhxOHhYc0N1dk01aHRwNk1TcEdCQ3d0ZVlRMUNBNm1henJfU2dMeXlyWUgtT0U5amNWOERaWEFkTV8tMlg2WjA4QW5Xa0c0QjRrb0ZJTG0tQmhzSjBZd1ZaR1R3?oc=5",
-   "summary": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait TradingView",
-   "published": 1796746850,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796788262,
-   "id": "8c0bfa6e17bb31e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f7dbfba3e3dc0397": {
    "title": "Cathie Wood Dumps $4.8M of Nvidia Stock, Loads Up on Tesla and Rocket Lab - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WSjlneWk2NWQzcVFuRy0xZndvU3BfRWZfQU4tQzhZR1lkWWNyMjljdDN1aGYtNmwxNjVTOVZNZ29XRFgxRjQwMUR5SjdlZFJUb21NS2Q3N0pxOVMwVVpBTDNIWkNJOWtyZ3Nwa0hoeEg0WnJvUVE?oc=5",
@@ -11980,23 +11663,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4275345133d605f5": {
-   "title": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUlBQjQtcWRtYXVrYTVxYzNvd0pSa0V2cGhpandRdkF1YTlaU2tBZjVKTk1DbU85VE5qY3FzR0o1ZzM1bHpEYm5ROWc4MWhyLXRrM2syeUlVZ1llTWRTVTBuUjdOb0Rfekh3bFNxVWRBVGZPUjEzYlM1aTk2RXV4UDA4WHRPOGJ0dmU1QTVJeEhwaDF1bFVTenhyZ0xHM3Rab2dzcFFoUUhoZVB6X3UxMk93QXZBLVJQb2c?oc=5",
-   "summary": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait TradingView",
-   "published": 1796746850,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796790067,
-   "id": "4275345133d605f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "10abee0f95a98ab4": {
    "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027 - Nasdaq",
@@ -16935,23 +16601,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ed377f4c5054bd2e": {
-   "title": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNWVEV29oSXloVzBHMk9UZ1JYNTRLQ0cteG5xZlo1ZF9yYjl0elp3U2lVNnRnMkVEdnpYall4SUdoc2QxUjQwalR0SG5sek5DQk9TLXh5b3ZLdw?oc=5",
-   "summary": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796746380,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796808674,
-   "id": "ed377f4c5054bd2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "1567c5b0ebda2d50": {
    "title": "BNB Price Bearish Daily Trend Tests Uneven Rebound - The Cryptonomist",
@@ -34013,7 +33662,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "d52f63ebbd132a9f": {
    "title": "Why Gold Could Rally Even If Fed Hikes Interest Rates - Yahoo! Finance Canada",
@@ -35226,7 +34875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "7488a87469aafdd7": {
    "title": "Bitcoin's Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows - BeInCrypto",
@@ -47462,7 +47111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "75cea6ba55d1a17b": {
    "title": "XRP, Cardano and Solana Face Renewed Selling After Fed Rate Hike Lifts Pressure on Crypto - Wisevoter",
@@ -50086,7 +49735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "459b78d5ffcd9680": {
    "title": "Ethereum News Today: Kernel Map and Ethereum’s Long-Term Security Plan - CoinGabbar",
@@ -51481,7 +51130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5dbe90cb84e1760a": {
    "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53378,7 +53027,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "99fbfe39afd8611d": {
    "title": "Ripple Price Forecast: Lower leverage ratio leaves XRP under pressure - www.tmgm.com",
@@ -53707,7 +53356,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -54814,7 +54463,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a72b70698e32607a": {
    "title": "XRP at 80 Cents, Down 56% in 2026: Will 2027 Be Better? - Benzinga",
@@ -57267,7 +56916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "492e1e3d15a1fcb0": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -57502,7 +57151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "0e268a4f096bca75": {
    "title": "CARDANO ADA - Important Event Today! FED's 2027 Playbook?! Leois Advances! | Cardano Feed - Howl.Link",
@@ -59489,6 +59138,142 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "9057f9e607cca188": {
+   "title": "Osero Opens Foundry to Fund Credit With Sky’s USDS",
+   "link": "https://thedefiant.io/news/defi/osero-opens-foundry-to-fund-credit-with-sky-s-usds",
+   "summary": "Osero announced up to $2.5 billion in capacity, but Sky’s latest vote capped Osero’s allocator vault debt at 500 million USDS. Individual deals still need approval.",
+   "published": 1796919090,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796919665,
+   "id": "9057f9e607cca188",
+   "score": 0.314,
+   "words": [
+    "approval",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f25cb1725714763": {
+   "title": "Tesla Launches Cybercab Rides in Miami",
+   "link": "https://thedefiant.io/frontier/technology/tesla-launches-cybercab-rides-in-miami",
+   "summary": "Miami is Tesla’s third Cybercab city after Austin and Dallas. The two-seater joins the company’s existing Model Y ride service.",
+   "published": 1796919075,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796919665,
+   "id": "9f25cb1725714763",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b382809401349592": {
+   "title": "Bitcoin rises about 6.6% on Wednesday as gold tests its trend band - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3VxRDRJWnVDWllFbWZuV29ReEE5QmxNbWhfSVl1TThGUzZ6dS1BM1l5ZkVTVTlaZWRyUm5ZNm9nNUdTcG5haldUV0hiTXhRRlpRS0k0RVI1NG15UFRWZEVrLW9ta2ItZ2J5YTI1aU53UzRRU2psb0dNdXl6cGI4UE42cWdNWmxQLWNtUEVLSl9uN3poWDVUTmhkbzByMkp6?oc=5",
+   "summary": "Bitcoin rises about 6.6% on Wednesday as gold tests its trend band Kitco",
+   "published": 1796918295,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796919665,
+   "id": "b382809401349592",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9c6e6190dc27e5e": {
+   "title": "Bitcoin price slips below $48K as selling pressure returns - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc0ZkcklEUV9GUjg5SUFtdGg4aHctb0xhNHJJb1RadnVvckhKUVNOZzlaUGY1alhxX21iTEVIVlM4LUdGMDBvZXlrVTM1Q3ZBN1I1SmhKZWVwa0JaQUs1SDdnOFJ6RnhVNlpRTjlXNi1CV0VQM19VNllBbU9lRHBSaEJIX0I?oc=5",
+   "summary": "Bitcoin price slips below $48K as selling pressure returns Crypto News",
+   "published": 1796918820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796919665,
+   "id": "f9c6e6190dc27e5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "662c75a33d5a3b35": {
+   "title": "1 ANIME to XRP - Animecoin to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53ZVZUVmxWaFV2WHE0VVo0ZFI3aTZnMHhEampZZ0RkV2NhVXBLSTFuZDA2VzRMQWR6LW83eGpSYndnandEaGp2bEFhQ1NmNHF6WElnUFE4MDVzUXA5UGJYdURHNHNFa1B5ZlE?oc=5",
+   "summary": "1 ANIME to XRP - Animecoin to Ripple Live Exchange Rate Bleap",
+   "published": 1796905517,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796919665,
+   "id": "662c75a33d5a3b35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "cfa01c8e494fb647": {
+   "title": "1 BNB to TYRION - Binance Coin to TYRION Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93SHR5OF90cDdxQW5aWkQ5czZoeDBZTFFieFBoTXNQUzZTek1aMUw3RVRNMldOOTd5Q0ItOTdMaDE1YUxNZWRDVWlyRkUxOXNtcFZwNm8xcHktMXc2NmE2emJQLVFYUTVXY1NLUmh3aF94WkU?oc=5",
+   "summary": "1 BNB to TYRION - Binance Coin to TYRION Live Exchange Rate Bleap",
+   "published": 1796907384,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796919665,
+   "id": "cfa01c8e494fb647",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b478bc356a29b493": {
+   "title": "Is Ripple CTO David Schwartz Satoshi Nakamoto? Hoskinson Explains Why - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlpzLVB4MDY2a0phSTV2U21CLVJldmw2MFRBRkgwTFhIaEd1Z0d0RlUxM0xWNkdsWmJqT2d5aEllSDhQbTZPQUViaEZvZ0lrWGJkWkN4d241dmZhZ0otVHhFaDh2enJMUXlvOVZPVGx1anJUUG5TNlB2WVk4WnpBM2l0RG9PMjZINkhTc1RRNkE3RFBtVDFMYl8wZ0ZucTVqbjdFZ203V2RMQQ?oc=5",
+   "summary": "Is Ripple CTO David Schwartz Satoshi Nakamoto? Hoskinson Explains Why CryptoRank",
+   "published": 1796915521,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796919665,
+   "id": "b478bc356a29b493",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
