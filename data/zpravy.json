@@ -1,39 +1,5 @@
 {
  "articles": {
-  "08d1e4e28dfe7e77": {
-   "title": "AI Found an Elliptic-Curve Weakness, NYT Reports",
-   "link": "https://thedefiant.io/frontier/ai/ai-found-an-elliptic-curve-weakness-nyt-reports",
-   "summary": "Anthropic made the discovery in October and OpenAI largely replicated it in November, the Times reported. The labs say their findings pose no immediate threat to the public.",
-   "published": 1796687738,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796688090,
-   "id": "08d1e4e28dfe7e77",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d5c4040dbc116fe3": {
-   "title": "NVIDIA stock slide worsens even as Vice President Vance supports Huang - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQekVJQmxpQlRnZ0FpOUFybE1zQ1pvWUMxWU40YWxubTJwVjE4NDN0b3hEclQ5YmxEWXhTWWswVFJ6Q1RuV2FPeUJqdUtETGlzTU5wY0h5VVR1SjFMVmphemZNLUIzQ28xSzBXdlBWOXBNNTRtN3ZuMlVlQW1kR19pOGpqZXhVR3pmNGFwam9JV1FkQjd2N1JHTGdVOXhxUjFJSnRVSlNDbDdYQThBRGhMWEVPQW5UNk9sRC1EdzBaX3B6VE9O?oc=5",
-   "summary": "NVIDIA stock slide worsens even as Vice President Vance supports Huang NBC News",
-   "published": 1796687783,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796688090,
-   "id": "d5c4040dbc116fe3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c93b404009bf79f1": {
    "title": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
    "link": "https://thedefiant.io/news/blockchains/zcash-labs-expects-public-test-of-post-quantum-addresses",
@@ -127,25 +93,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "4a86888718e28c16": {
-   "title": "U.S. Fed Rate Hike Probability Hits 94% as Bond Investors Face Complicated Calculations - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMElrc2stS2Q4Nk1wWkQwbzVqUU9VSXN3eERoS0xFbE5hcDBHSExzVmVpMjZPSkEtZENDTVNzS0lxWFhxWTZtcjJpUURVcUs3aEhKdXktUXJ5ZEJqZENjU0YwWHhDNHI1TkpGMUl6NUhxOVZYUUdEb2llSEFHYVF5cVNFNWhzNFQyeG5FRVZB?oc=5",
-   "summary": "U.S. Fed Rate Hike Probability Hits 94% as Bond Investors Face Complicated Calculations 조선일보",
-   "published": 1796688051,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796688657,
-   "id": "4a86888718e28c16",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "07467486891c8b4f": {
@@ -472,44 +419,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "334d94a8cbea5197": {
-   "title": "Bitcoin to PKR (BTC/PKR) Today | 1 BTC to PKR Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tRDkwM2lMeUZneVN6QzU4bk9IX0FnbGdnX29raVZnRXpKSG9VQWVSSDlMdlhsR1IzUTFMNmlJajhyb3pZSEJRS2t5LU9SVWlqcUcwRldoS3hmLUk?oc=5",
-   "summary": "Bitcoin to PKR (BTC/PKR) Today | 1 BTC to PKR Live Rate & Calculator Binance",
-   "published": 1796687485,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796691690,
-   "id": "334d94a8cbea5197",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "a921b1c88edac6bd": {
-   "title": "Ava Labs Executive Says Fees Are Too Narrow a Measure of Avalanche Value - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kR2JmNWIwUFZvTUQ0RldER1lral9TcHcyRWtIS0hMNkpudUduWFphU1VLbThGVFVBUFNkd2l5S194aVdQdlY5VnJnSmdyN0dRaW9LVVFHVkxGdw?oc=5",
-   "summary": "Ava Labs Executive Says Fees Are Too Narrow a Measure of Avalanche Value Cryptonews.net",
-   "published": 1796687646,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796691690,
-   "id": "a921b1c88edac6bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "17adda06d4270b31": {
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOM3FHeGhrZHB6VGZhU1JQWGVHMG5mdFJCaGEwNm1Qc0d1Q3dXN3cwOFQzRDVzWkJTSXFOMUUxUTktb2FZTUJaaTFrY0VmRno3SHVQREhaVkVTWW5nR3pkNHozSk5VMDZWNEY0a3JRY3h2Y3RDUE0xR0NkbGV4U215SU1xYVM3RXhGVTRnTkg2ZnFTNlhVdGJmVEpISk51MllCbnViZnVGbXFjdWJxbWZFODNDVzE3dGdfQUQzRlBlcTFxTjRVRHRoX2Q0ZVBkUmRmdWZRYnhDT2JYUmJsUUFRcEpGOG9fS1l0WmNGbi1PNF9ObUEwbUFqNG9CMVhBNENQWmt2eUF5UjdFdw?oc=5",
@@ -606,44 +515,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 14
-  },
-  "b862167e7a281692": {
-   "title": "BNB to USD (BNB/USD) Today | 1 BNB to USD Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BaWdxSzBXd2xNS1JnckZ6MGRTQlJ2RmtkMnl6ak9yR3EtQkF0VFVuT0NvYUxzYlVXdmtTMUxVR1M3RVZzNHlqNU9VMnVCVEhnTmVsZ3R3?oc=5",
-   "summary": "BNB to USD (BNB/USD) Today | 1 BNB to USD Live Rate & Calculator Binance",
-   "published": 1796687485,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796692253,
-   "id": "b862167e7a281692",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "56648d6c94194e46": {
-   "title": "Bitcoin to CAD (BTC/CAD) Today | 1 BTC to CAD Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZam1nNXpSUDgzQWl4RHBtZjdWWmN0QVFjTlFtYkFqdU9rbk5uZ2hfZ1lFQU9DcTZ1UXFjcUIyWE1jcDF0MlBHWXVxbTJzMGpsS281N2hsVnZQdU0?oc=5",
-   "summary": "Bitcoin to CAD (BTC/CAD) Today | 1 BTC to CAD Live Rate & Calculator Binance",
-   "published": 1796687486,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796692253,
-   "id": "56648d6c94194e46",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "d16f532ff673ec05": {
    "title": "Chainlink Pushes Quantum-Resistant Cryptography, Says It Will Accelerate On-Chain Shift - bloomingbit",
@@ -917,26 +788,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "3de2cdfd07d2bc57": {
-   "title": "BlackRock puts HYPE ahead of Ethereum, TRON and SOL with $748M revenue - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUlwWmtReTZMbHJKS2RhUHV2M1FpTnVJaERyRG1tOFpJcFQxeGxybnM2ekQtbi1fOXlwZUlQTGpPSFl6YlpVT05lQ18wa0lfOU1PZ2p1aEhaNlhSZlBLbHo1SlBQcmNXc1NudDdyRDZFTkZjUmg2TDhYZll0QlpQZmVpUjBRanEwRF8xMXRNNHYxeTNvQmc?oc=5",
-   "summary": "BlackRock puts HYPE ahead of Ethereum, TRON and SOL with $748M revenue AMBCrypto",
-   "published": 1796688049,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796694650,
-   "id": "3de2cdfd07d2bc57",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "aeb71889c8434abc": {
@@ -3348,23 +3199,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46ce274de6ccf6f6": {
-   "title": "U.S. Senate Confirms 4 New SEC, CFTC Commissioners, Shifting Crypto Regulation to 'Two-Party Era' - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBUmJlVC1zRmpzQ0VQUkxaVjdKRnREUFMxcFVobWVPMnV3RHZWX29RcW9ibnpMRTVWTmNuSkR2ZHE3cmI1SjMyczN1RzIwWnE2cnpuRnY1cE1GdjVab0hNZTQ3Wlc4eGI5LURodlNpVl93THY3eVE?oc=5",
-   "summary": "U.S. Senate Confirms 4 New SEC, CFTC Commissioners, Shifting Crypto Regulation to 'Two-Party Era' BigGo Finance",
-   "published": 1796687700,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796710259,
-   "id": "46ce274de6ccf6f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -11077,23 +10911,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8602053925f63405": {
-   "title": "Kraken goes live in the UAE",
-   "link": "https://blog.kraken.com/news/kraken-goes-live-in-the-uae",
-   "summary": "Clients in the UAE can trade AED pairs and fund in dirhams, with OTC and Kraken Prime available to institutions.",
-   "published": 1796688000,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1796734894,
-   "id": "8602053925f63405",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5bc2111f709392ba": {
    "title": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
@@ -12066,25 +11883,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "ce5de466daa16325": {
-   "title": "Pakistan's FIA Launches Crypto Unit To Combat Money Laundering - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWYtVWJKTXFRdy1jNmVSQ09zWEhOSldaalMwWHQtb2Y2N3FlX3dNQk5xVWI5T0lJcU1SOEcwandXVk5Jd3BOakZEbFdmLU1JSjV2dzhRUXQ3aTMxMXA3N3lKLUhlY19iZUhjMEp5aFFSRkVYQlNzTldNX1lCS0FWeTIwR2ZyVWswV2pTTmhPLUVXMTA?oc=5",
-   "summary": "Pakistan's FIA Launches Crypto Unit To Combat Money Laundering CoinMarketCap",
-   "published": 1796687484,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796736058,
-   "id": "ce5de466daa16325",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8f9b8b5aeb0cf22": {
    "title": "Democratic Party’s Lee Kang-il Says Digital Asset Bill Needs Stronger Safeguards to Build Trust - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0bmJQM0NNVXJTVTROWEVlTHhLS3I4OXNkUWEzUVJfcFcxVzN1Y1QzRnVYSkgxT0FUUDdmTDkzUWJvZUVDeWxGTFIwM3I3RnM3UGE2Ng?oc=5",
@@ -12883,25 +12681,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b827d63d58bf490": {
-   "title": "Convert 1 KWD (Kuwaiti Dinar) to LINK (Chainlink) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50LUNPTEFtSm1BVV8zTEw0NXZBWkJvTFlWb2ZYdlJmSVdOb3ZLUTRCdmtmS3lWeXBSNFRVUGwzcmNHRTJzQ0FsX2M4SVlzT3czX0dhS01LOU44MnM?oc=5",
-   "summary": "Convert 1 KWD (Kuwaiti Dinar) to LINK (Chainlink) Bybit",
-   "published": 1796688000,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796737860,
-   "id": "5b827d63d58bf490",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -17697,25 +17476,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a737f0a8d983a699": {
-   "title": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RSUN1ZXItZWl6U0N5ZktOLWlrMThFSl9TakZiLVJmWGUxOEJuRjdCMW4tTDVpbWtXUzRzU2lIS1lSdnBZSDJDZ3VGTzkwci1zSi1TbGVFUi1DTkE?oc=5",
-   "summary": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) Bybit",
-   "published": 1796688000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796748659,
-   "id": "a737f0a8d983a699",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9c7c410ac81b6999": {
    "title": "SEC Proposes Broker-Dealer Rule Changes to Clarify Custody of Non-Security Crypto Assets - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWFMVDl6RWpMdFl1QVNJNkd2cFE3QmEyYTZ1ZFpYWmdYaHRiaGhmam9JeEhycjBxQy0zMFEwcVBpVlk1U2MxTHRrVXVlbzNNZTJMV3VGWlpzZXRVU29MQ0h2VTduWGxBR0NoUkNLZHFJb1pJRlFVQ3FNbVpSMTFDWkl2OUI3ZjB3ZmctVEVFVDZTelJkS3dITDUxMHZWWWtwLUxua0RhOVlRcGdic0RCVlBDc1Z3VHZvalRpNnZVa2drdWV3bVBVWjYwU1EwYnQwNU1QaEdORGY4RDQwZ1RKaHYxR3VZQQ?oc=5",
@@ -17985,25 +17745,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "94580f2488497fc7": {
-   "title": "Convert 0.001 LTC (Litecoin) to JPY (Japanese Yen) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DSUpIaGcwNUVsSzdiX3ZUWGVqLXFhRnA2bDV4bkFFMEUzX1paQ2tqU3BqN19BeWxGWWp6RG82SXNYNC0wV1ZKUnJSOURwWWNHemFfZWZrSVJKdTBDQUtj?oc=5",
-   "summary": "Convert 0.001 LTC (Litecoin) to JPY (Japanese Yen) Bybit",
-   "published": 1796688000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796749285,
-   "id": "94580f2488497fc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9294a812c47b2782": {
    "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
@@ -18738,25 +18479,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "20f9f4617cc0c82f": {
-   "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiWkF0RnYtZTUyd3BIVU9LRExrdWM3QWNZUFBkYnJhM2YwVkYwZUNPRUlJWTFTMl9lZndLamxGNGlpR2FLQnNXSHhQUVY3V2ZQUlFQcHpYVWIxaXQxN244?oc=5",
-   "summary": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) Bybit",
-   "published": 1796688000,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796751655,
-   "id": "20f9f4617cc0c82f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "bf7e3e95b0aa2145": {
    "title": "Bitcoin to CHF (BTC/CHF) Today | 1 BTC to CHF Live Rate & Calculator - Binance",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GaVVlNzR0RHhXS3JsNDM0NzN0dWhuX2lVM3FqdklCR1Q2Vldpa2hBWlVEUmxhazJyQktYZkVvTFdrT0UxQV9QbmlWR0xZSldDNjBlVmFMRmxlejg?oc=5",
@@ -18991,25 +18713,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "32cf067a69193f88": {
-   "title": "Convert 1000 PLN (Poland Złoty) to DOGE (Dogecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvT2Y1OUVqeng5Q0xpanNUSmQ1cl9CZkV6SEJ6VEtxS0tMOFo0M0NBdURsMkNmRHBSN1prUUt5OWtHalRWVWF5MnpHNS1BekhuSWloZl9GemFiRU5kb25R?oc=5",
-   "summary": "Convert 1000 PLN (Poland Złoty) to DOGE (Dogecoin) Bybit",
-   "published": 1796688000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796752261,
-   "id": "32cf067a69193f88",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "364997adf0a3a692": {
    "title": "Dogecoin price: Phase 1 post-quantum security shift goes live on mainnet - ad-hoc-news.de",
@@ -19741,23 +19444,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f441a4404ddd1e08": {
-   "title": "ANTS is available for trading!",
-   "link": "https://blog.kraken.com/product/asset-listings/ants-is-available-for-trading",
-   "summary": "We’re thrilled to announce that ANTS is available for trading on Kraken!",
-   "published": 1796688000,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1796754067,
-   "id": "f441a4404ddd1e08",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a8e2c8936fc64c9b": {
    "title": "Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale” - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWEdUOTFZdF9GeVpHX0t0N2RRS1JqdGdINzlyY0Y0TXdLQXppQnlWZmdCTmNJem1rQlVfWUE2bkFRTTFuRGtNR0VvXzFkZnl1U2Vlck5sNGFuS1NBR3JOdklWbzUwaDRCRW5Bc2g0dmpnNEh4dTc0MkRLdVNQUWlWaGxUWFRpWDNhSnhNbmdPMmVSMkZoajR0dkxqaEs?oc=5",
@@ -19962,25 +19648,6 @@
    "big": false,
    "cluster_size": 26
   },
-  "1271cf01a2d23c1e": {
-   "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PT3I4b2tmTm92S1Y0ZlpaaW9EbllWWTRrbEZXaUVkbnhIb1p4T1R6TjFtVmNKVmlvR1FVbS1LRllaTldSZ0dqSVRQLVVUTFcyQXl5aTc2alZnX00?oc=5",
-   "summary": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) Bybit",
-   "published": 1796688000,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796754067,
-   "id": "1271cf01a2d23c1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fb48d98384705f7f": {
    "title": "Live with Real Randy - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81Tnd3UnJLTHVQXzl3Q1l3TkJSTUtWb1YyZC12dlVrcTNISVBNSVgwYXRaWkttMzJ6OFVz?oc=5",
@@ -19995,25 +19662,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "de82bb970c0f631e": {
-   "title": "Convert 10000 SAR (Saudi Riyal) to ADA (Cardano) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JVG4yUktvZWdBdGtXUXRwX2lyNVc0UG5PcWFOd0wxMVRmcFl6UEhmeTg0dmozVDREdS1ZQU94RGk5SFZaUnNFei15Z1h0ZXBJc3BBWkVhWWVBTjBZc2Y0?oc=5",
-   "summary": "Convert 10000 SAR (Saudi Riyal) to ADA (Cardano) Bybit",
-   "published": 1796688000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796754067,
-   "id": "de82bb970c0f631e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -21935,25 +21583,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a4b8c9735c197752": {
-   "title": "Convert 10 ISK (Icelandic Króna) to AVAX (Avalanche) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KNDFoRGVqeEhjcDFkYjB6eGc1UDgxV2JkYkRrcGdvR195MnFTSnZvclZuMUUyLVdqQXREY2tnSVdvRWZOMFdJcEJOVklnRlJkelFlV3IwRlMtUDRW?oc=5",
-   "summary": "Convert 10 ISK (Icelandic Króna) to AVAX (Avalanche) Bybit",
-   "published": 1796688000,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796758268,
-   "id": "a4b8c9735c197752",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4ff64a8f7b692a72": {
    "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure - CNN",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5",
@@ -22637,25 +22266,6 @@
     "sinks"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f0ae6f63f7d86948": {
-   "title": "Convert 1 EUR (EUR) to LTC (Litecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWWEprQy15X1Z2elRKQzZUaVpTSUwyNDVzVEwtOEJHeHRKR1RWZ2QtX0txQzcxZ2QybWJxdHhYcVY4NEJVOUJRdkt1TlBta2J4YllKQ1FaUHJ5dw?oc=5",
-   "summary": "Convert 1 EUR (EUR) to LTC (Litecoin) Bybit",
-   "published": 1796688000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796760086,
-   "id": "f0ae6f63f7d86948",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -24061,25 +23671,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8f4b1ba054d7cc63": {
-   "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rcUZ2eUFtNWctWk1sUHFxNFR6SmtyV3Y3QnAzYzZLal93NzA1a2g5T0dGTlFmTWctZlNzcFhfSTNRUHk5ZXhIM3REa3BBTnlSanpabmlUTXgxZnNmSE13?oc=5",
-   "summary": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) Bybit",
-   "published": 1796688000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "8f4b1ba054d7cc63",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d4cb00b71aeca4df": {
    "title": "A First for Singapore: DBS Opens Physical Gold Trading Starting at 1 Gram - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2ZCMTlFeVpmRnpyd1k0QWxUX3dsVy04Ujg1Y0pELUxyMVZna1Ntd1ZNYmpCOXA1dWR0eWpQV2pzSjdpVlB3WWp2WHlubk96MXJaWFRHUjlxWURIb08yZzlhbExZbmN6UFhYM3dUbkxIUlVCRWhSaU9xcmwzXzhFUkVZSUxHRXBRcXJVWVU2b3lHQ2VyVWx2a3JPalFLck5mcHIyeTJIS0VOTWdnZ2FfTg?oc=5",
@@ -24458,25 +24049,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8f015b4f3ffa13e1": {
-   "title": "Convert 0.01 AVAX (Avalanche) to ISK (Icelandic Króna) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSzFYcURpU0hPY1N3WW1PU0FIN2IyeDd1ekd5WFdHSGRvQUFtZTZaYklzbE9DWGdUVmp1c1VqSEwtUDhKRVY2X2g3d0l3ZDFyOGd6aUpIMldmQTNfQjJF?oc=5",
-   "summary": "Convert 0.01 AVAX (Avalanche) to ISK (Icelandic Króna) Bybit",
-   "published": 1796688000,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796764263,
-   "id": "8f015b4f3ffa13e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "92d80ec436b38f9e": {
    "title": "US Finalizes Rule Allowing Bitcoin and Crypto in 401(k) Retirement Plans - Coinpaper",
@@ -25292,44 +24864,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2acce70f80e0cc45": {
-   "title": "Convert 10000 ARS (ARS) to DOGE (Dogecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LMlhVVXF1eFRTVDNjMnVyNTJNdl9OeVVndEZkaG9haHZ6WmpuVmU3T0p0YXl2d0F0cXl6cDZIOUdLcW5FdFNweXB4LVh2bXpoQmh1VlJlT3o4YndCX2Q1bw?oc=5",
-   "summary": "Convert 10000 ARS (ARS) to DOGE (Dogecoin) Bybit",
-   "published": 1796688000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796766067,
-   "id": "2acce70f80e0cc45",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20a9a8a21a53f9bc": {
-   "title": "Convert 0.001 ADA (Cardano) to DKK (Danish Krone) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SmVDZzV4OFdUeTFEeWVHbWVSS3dWbzlsY3VpbFNha3BfNmtuSkpWR1BfcVdXZ29fMGxIYU9XTFk0MmJ3bEdaVHBCLTRwd192Y2pwOUk1UXdOb2VYcHBJ?oc=5",
-   "summary": "Convert 0.001 ADA (Cardano) to DKK (Danish Krone) Bybit",
-   "published": 1796688000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796766067,
-   "id": "20a9a8a21a53f9bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -27540,25 +27074,6 @@
    "big": false,
    "cluster_size": 25
   },
-  "3c8ff5ea222395ea": {
-   "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3SWFjUVBZSFY0bXBjN21kRTM4VmtGMmM3ZU1vX0dSN2FQblFULUw4WXl0WGg2S3NKUFBqZWgwbjU3T3Nid3FNM0dFc1hEQ1haQ3RDZzVRYnl0UWRSSFE?oc=5",
-   "summary": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) Bybit",
-   "published": 1796688000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796773258,
-   "id": "3c8ff5ea222395ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "bf47b2f0fbf2a12f": {
    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -28387,7 +27902,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "891b61d9ce5c30f2": {
    "title": "These 4 Altcoins Will Be Delisted From Binance: One Is Down 23% - Koin Bülteni",
@@ -29907,7 +29422,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4f26fc712d6a64d7": {
    "title": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving - BeInCrypto",
@@ -31909,7 +31424,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c00440b66eeeb176": {
    "title": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers - bloomingbit",
@@ -34638,7 +34153,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dc83c9a14df3332e": {
    "title": "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike - WSJ",
@@ -35526,7 +35041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ca63f18fed37b5eb": {
    "title": "Robinhood opens crypto perps to US traders through Bitstamp venue - Cryptopolitan",
@@ -53118,7 +52633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -53418,7 +52933,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53435,7 +52950,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "68149bed4f457009": {
    "title": "Google Says Hashing Bitcoin Addresses Offers Limited Protection Against Quantum Attacks - Wisevoter",
@@ -53494,7 +53009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fa13d408eb48126c": {
    "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock - TradingView",
@@ -57002,7 +56517,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "72d5123e8e5f4700": {
    "title": "Ethereum Price Today: Live ETH Price in Dollars, Pounds and Euros - Around Prague",
@@ -59015,7 +58530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "039a5b20f8253b3a": {
    "title": "Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes",
@@ -59464,7 +58979,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b98a1e4525d8daf6": {
    "title": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec - Crypto Briefing",
@@ -60184,7 +59699,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fdc0abcab02b313f": {
    "title": "Avalanche (AVAX) Gets JD.com Unit JINGDONG Technology as Builder - Cryptonews.net",
@@ -61154,7 +60669,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4537046c721e5f8f": {
    "title": "Fed Meeting Live Updates: Officials Raise Interest Rates - The New York Times",
@@ -61634,6 +61149,229 @@
    "kind": "makro",
    "first_seen": 1796860254,
    "id": "5f05d5fd4f8d6c41",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57b690cc8d445f45": {
+   "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+   "link": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/",
+   "summary": "Cloudflare logged three minor service incidents, while a parody profile claimed insider knowledge and Downdetector flagged user reports. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796860241,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "57b690cc8d445f45",
+   "score": -0.635,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79ac58e57102572b": {
+   "title": "Why Bitcoin Is Gaining Again - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XRV91bWhqdDRtamhzcEl4WDFONGFzb3JiNzc3UmNPWFdWZXNva0MxNVFhV0ZtTGxfdDEtV2tVNjRxZk9WbzZNeXBCNC1yM2FPS1FUdE1uc2R3dWROYk55dTdtTDJIVkxq?oc=5",
+   "summary": "Why Bitcoin Is Gaining Again Nasdaq",
+   "published": 1796858880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "79ac58e57102572b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ac223e3b6cf99221": {
+   "title": "Google's new quantum research looks very bad for bitcoin. Here's why. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2ZnUlFheEFFWTVnVlIwaU8xNG5pWnBEVmdNMVFvTHVrTFphS0VUWWh4SnQxZ201M1R3a0Fvb0cyWmZSckVQMXRFaElKeHFvVERxVlVrMUNKdDZCeGY5MVU0NWF6ekFRbUxWOFZqb0w4YllrVUNiTFM2Y2t2dnhtQXdZSzhGN3pScUx2cUpFTDlaSHZ5V2toWjJMcHhxN1VLcDh3X2RWT0RkWV9jd0c3SmJB?oc=5",
+   "summary": "Google's new quantum research looks very bad for bitcoin. Here's why. Yahoo Finance",
+   "published": 1796853279,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "ac223e3b6cf99221",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7d5c58292e00f0f0": {
+   "title": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM - TMCnet",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uaTVSNjhlckxVUVVybE1ELTJtYmdaanAtSjRCVEU3WGlZREUtdDliS1VGMXFSd0k3cWN6elQxVTB3TXQyMmRZNWR4YnM0MUVFeTBZdXVOMEt5d0tLU1NUVQ?oc=5",
+   "summary": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM TMCnet",
+   "published": 1796855071,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "7d5c58292e00f0f0",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ea0cd2f42da07f37": {
+   "title": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXJoSG9GaHhiNHp1R25OWGlGcE1SQWY3OFNFN3R4LWdXQ2gyTUtSQ21SMm1RcDF3V1p6ZmV4aXhvNUgzOWhkdmJjY3lCbm1KVnY4dGh2b3YyRTR4Wi1XVFgzVFJOMXpfNGNISHRzWVpHV25ZclZWQVR6cmwySmw4cnlqSnRBZjFVTG5yejJBcmh2V2ZrRUpNa0htUXlINXQtOEdxUTFSbUJDeGZSMUZjTXhmSVFxN2tNVDVqYmtsOHhtazRoa3YxUlRQOG5mbmh0SVlJ?oc=5",
+   "summary": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 24/7 Wall St.",
+   "published": 1796860140,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "ea0cd2f42da07f37",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "082b8b759f919ab8": {
+   "title": "ZetaChain to Migrate ZETA to Solana, Launch AI Finance Service Zeta Labs - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mdTlkQzdBYVBNSnBGRDN1bzVCNEttZG5odm1QakNpV2VNbTh1OUtHVk9DQU9GbGl5N3d3MURZUnc5VnRma21aZnhPampSeUNYY3FjNQ?oc=5",
+   "summary": "ZetaChain to Migrate ZETA to Solana, Launch AI Finance Service Zeta Labs bloomingbit",
+   "published": 1796860195,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "082b8b759f919ab8",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2e62856b31258a2": {
+   "title": "Chump Coin Price Today | Live CHUMP Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Z0k1RmszNndYcWk1dDFFMGE3TG0yZFMtb0pyWnZGSTNveWVzREFFaU1IWW9RRlFRLVdaN2F2NXVZS3hRcXVWN0pTeGl5T2daeGpIY1lBdHhrQQ?oc=5",
+   "summary": "Chump Coin Price Today | Live CHUMP Price, Chart & Market Data Binance",
+   "published": 1796847240,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "a2e62856b31258a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "658aefffbf67aad8": {
+   "title": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfeThkZjdSdjd1S1A5MGtfMk9vS2dweWFDLVJQMVI3cjN6VGtiYkt3VEc3d2Z5SGY5Rl93blhfU05tbl9pS1JKUTA2MG1CcnF3Tnd5bkN3RjVyeUhsSEtkcVBEZExZU3pIRGt0YUk4anljUzFlbnc?oc=5",
+   "summary": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796794680,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796860891,
+   "id": "658aefffbf67aad8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "26b692bc1985a55e": {
+   "title": "Nvidia Outlines New Risks to Its Business in Filing - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ01GOW9xYUgxeGlYdnNPamt1ODZFMjR0cUE0c0lyeFNhby14aGE3YkZ6X2NoTzBueThNM2JjWVgyQUZDRzNqNWNiTmoxbzBSVUpEOGVMM1N4bUlDcUZjQk8wOXFvR2FqeXZSRTNERXZsVHFrZXFVY1pKZGItZUdnTExIT2VVUQ?oc=5",
+   "summary": "Nvidia Outlines New Risks to Its Business in Filing The New York Times",
+   "published": 1796856678,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796860891,
+   "id": "26b692bc1985a55e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57b8e738220832ab": {
+   "title": "Nvidia CEO Huang's salary cut to $1 a year - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
+   "summary": "Nvidia CEO Huang's salary cut to $1 a year Reuters",
+   "published": 1796858623,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796860891,
+   "id": "57b8e738220832ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba60feb4bc7ff875": {
+   "title": "Cathie Wood makes a surprising shift from Nvidia to AMD - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUNqLU5mOWpRRnhOV2VfRGtUYnN4OGJIRjNtbXNvVktEcndvZkkyMThESnJUZHVkZy0yZ1JNRlB3eTQ4MHJzRUxNUlBia0tWdExzbXJuZjB5bzR3bWJ0bG9FWk1nc05GN3ItUXBEUVc2amxOekJLZTFaR3dNWWNQalhfbGM4ZHdCRTAxclA1bzRVTXo1UEpSa3pQTjZwdmpuMHZXUXVHa0pFVlpWUkxrN1YyUDc2dw?oc=5",
+   "summary": "Cathie Wood makes a surprising shift from Nvidia to AMD TradingView",
+   "published": 1796848959,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796860891,
+   "id": "ba60feb4bc7ff875",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94a261fed3d275ed": {
+   "title": "Trump accuses Fed of ‘doing everything possible to kill’ the economy - Politico",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREduZkNJc29YNkUxU0RfcHhUblFrWHBVM0t0a3NWVkdCeHFlVzJYa2tpSWRjWkQzNFE1empBRUY2Q25MV1RtUFNlVlVyeDhMTllJTnV5UkZqSHJ4WWhsLVZwOFRLR0NCVGEzSzR1Y2dWUGV5S1JxdUZZNzB3aWxNNzlLYkFNNFdmb08tMTlGYW1xd1BLMjBFY05abTUzUHV5cXJ4NVo1Y1gxdjFpYTBNcFpYZmVHR3M?oc=5",
+   "summary": "Trump accuses Fed of ‘doing everything possible to kill’ the economy Politico",
+   "published": 1796854260,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796860891,
+   "id": "94a261fed3d275ed",
    "score": 0.0,
    "words": [],
    "coins": [],

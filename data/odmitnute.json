@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1143.58,
    "entry_ts": 1796846484,
-   "checked": 1796860254,
+   "checked": 1796860891,
    "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,02 (77 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 454 $; RSI 14: 55",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": "153",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 14.0,
-   "last_price": 1512.35,
+   "unrealized": 10.25,
+   "last_price": 1507.41,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
    "fees": 0.571791,
    "slippage": 0.228716,
-   "funding": 0.0,
-   "funding_ts": 1796846484,
+   "funding": -0.035111,
+   "funding_ts": 1796860800,
    "trailing": false,
    "atr": 15.416974718915752,
    "shadow_rules": {
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1209.2,
    "entry_ts": 1796846484,
-   "checked": 1796860254,
+   "checked": 1796860891,
    "reason": "„Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation“; sentiment BTC +0,07 (164 zpráv za 24 h); trend: cena 49 873 $ nad 50h průměrem 48 551 $; RSI 14: 54",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "154",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 21.18,
-   "last_price": 50539.1,
+   "unrealized": 16.05,
+   "last_price": 50327.2,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -95,8 +95,8 @@
    "news_title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
    "fees": 0.604602,
    "slippage": 0.241841,
-   "funding": 0.0,
-   "funding_ts": 1796846484,
+   "funding": -0.032358,
+   "funding_ts": 1796860800,
    "trailing": false,
    "atr": 482.19929953708305,
    "shadow_rules": {
@@ -10114,14 +10114,14 @@
   ],
   [
    1796859668,
-   2019.33
+   2010.45
   ]
  ],
  "next_id": 148,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796860254,
-  2019.33
+  1796860891,
+  2010.45
  ]
 }
