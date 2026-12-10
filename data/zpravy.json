@@ -1,48 +1,5 @@
 {
  "articles": {
-  "3eebf1d2f5d26749": {
-   "title": "Bitcoin Edges Lower as Investors Weigh Risks of Further Selling - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGtkU01uMEczWlhIV2I2M3g2ZW5RbUV6SFlZX1hQVTNFQV8xY2ROQ1I1V2dJb1Qxd1A5VXg0aFItRlpwVXZZTkQ1RFBWdHNQczU5X2RZeGh1YUZuNkl3UzdNRzJ5YXVUdEUwRFBwdVc2MnhDWUExT3hDS0tNYlhnWEM3Y1FJRlBIVzFDV0steFJhaEdHRWZMZzEyT2NnVjgtcC1nSDF5V2JOYWs?oc=5",
-   "summary": "Bitcoin Edges Lower as Investors Weigh Risks of Further Selling Moomoo",
-   "published": 1796718850,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796719255,
-   "id": "3eebf1d2f5d26749",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f30e89b9d67c28d4": {
-   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
-   "published": 1796718717,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796719859,
-   "id": "f30e89b9d67c28d4",
-   "score": -0.38,
-   "words": [
-    "inflows",
-    "slump"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "093203187c5784b0": {
    "title": "Yuga Wallet Holds 142 Million APE as ApeChain Stays Halted",
    "link": "https://thedefiant.io/news/hacks/yuga-wallet-holds-142-million-ape-as-apechain-stays-halted",
@@ -121,61 +78,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a3c2e09aaf20cbb5": {
-   "title": "Can XRP price recover as bullish momentum starts to build? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWR1Vkh1VWxzM0hrT3cxT2VoNjZTRWhXM1ZLR0ppTFdOUnlHR1hCYnFEbDhhdFFWY3JOd3JqamVpQjVYeEZyVHZJbG92V004UGZqQTNCMkVxaVZXZkVfekFMUjNnYzYtd2VNR3VrbjV2anNMWmI2Q2FRTE9LeTVrRUNuc2U?oc=5",
-   "summary": "Can XRP price recover as bullish momentum starts to build? Crypto News",
-   "published": 1796719122,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796720486,
-   "id": "a3c2e09aaf20cbb5",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d1c2431ab5ec9607": {
-   "title": "Gold steady ahead of Fed rate call, US inflation data - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-   "summary": "Gold steady ahead of Fed rate call, US inflation data Reuters",
-   "published": 1796719210,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796720486,
-   "id": "d1c2431ab5ec9607",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "ff9580fe26749801": {
-   "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGZJTmVad0xmd2tIeHFOVGs1cjRVTzd5RnJsZHU0TWNZUG43cG5hMW43R1NYNWROQ2pJUTliQWFoZ3JIOEZDRExNb2M0NFlObW5yWjhnUmozYVRrc3U2dmctTE5ydEhQd2s1LVZLcmlMNWtjUENCdUxabWxnR2lNZGo5YkRKZmhJVEUwMEoyV184Z2xNZWYtQklCQVV0SkU0b21xZkN1Y2ZtRVQ3bFNHUGpDcEoxaHVZWUJ5V295OA?oc=5",
-   "summary": "Gold steady ahead of Fed rate call, US inflation data TradingView",
-   "published": 1796719079,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796720486,
-   "id": "ff9580fe26749801",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "3b4b1aac3f84c3d8": {
    "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
@@ -451,23 +353,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "24b4483ad151adbf": {
-   "title": "Pepeto 700K Giveaway: When Will Winners Actually Get Tokens? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZnAtN3hVX0RmV05rTEktRXNvMnhRT1VQbXpmWVZuZ1k0am9MR0VXUllkanZHWEhlUlJQMldRZUIwclU2aFNmM2tVRDBzTUFSM1VVU0drRzhLa2lreUZhU3h5UXRpYUdSM2lZTkdZZEU3Rk5SZUlxTnpBRzBpelZqUEoxYw?oc=5",
-   "summary": "Pepeto 700K Giveaway: When Will Winners Actually Get Tokens? CoinGabbar",
-   "published": 1796719140,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796722273,
-   "id": "24b4483ad151adbf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "184679ae8fc7abb8": {
@@ -6329,23 +6214,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0a2956789adcb0b": {
-   "title": "Crypto Exchange Revenue: 7 Ways Exchanges Make Money - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yMHM5d1pIWDVUVU96LThmV1pGLW9MWTQ4TmpDcGZZc180QndQYkZnLTh0aGx6OXV3Nm9tUVJkcWlRZEhpOG4wUVd3TURjNmRnYVYxaHhFaUdydXdzRERtdnJYYw?oc=5",
-   "summary": "Crypto Exchange Revenue: 7 Ways Exchanges Make Money CoinGabbar",
-   "published": 1796718900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796738488,
-   "id": "f0a2956789adcb0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -20071,23 +19939,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "44a4de185b684511": {
-   "title": "CZ Calls for Clear Global Post-Quantum Standards - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzBHM05QdHh2NGpOY0Q2NXQxR2wyZmpoeWR2VXlDZWl4ZVBWVXhBZkhrQ0ZQbUhVNnhaVGwyRmsxZEVWUHJic0dWeDdTUTZjeTZieDJpbExuRWxfSHBKNkZQeXdBbmxIVmRTTkptOEM4dVBSbno2Mk9UNXBSUTJ1ZVFPbEw1WnM?oc=5",
-   "summary": "CZ Calls for Clear Global Post-Quantum Standards Cointribune",
-   "published": 1796718900,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796774490,
-   "id": "44a4de185b684511",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c9a43a109f66fa9c": {
    "title": "Solstice Bugungi narx | Jonli SLX Narx, grafik va bozor ma’lumotlari - Binance",
@@ -36509,7 +36360,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7bcae6d09a50eeed": {
    "title": "Convert 1 AVAX (Avalanche) to QAR (Qatari Rial) - Bybit",
@@ -45453,7 +45304,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "565d09c9aa461fcc": {
    "title": "Dan Ives: Nvidia Is “Two to Three Years Ahead of Any Other Chip.” The Stock Says Otherwise - TIKR.com",
@@ -55910,7 +55761,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "49aff28259d56c10": {
    "title": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount - SuaraGarut.ID",
@@ -59511,7 +59362,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "7dffcb6afe14a633": {
    "title": "TENET Network: $124B in Transfers, but What Actually Changes? - CoinGabbar",
@@ -59664,7 +59515,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "fbae10b52d85d83c": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 support is in play as Binance derivatives lean long but momentum stays weak - blockchain.news",
@@ -60841,6 +60692,116 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "60b32b6d18f7b721": {
+   "title": "Naira Tumbles to N1,393/$1 at NAFEM, N1,470/$1 at Parallel Market | - Business Post Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVZFZFdINUJ5RVM0cUxOOFlrYWFWNEhOLTRfRGxYVWlfUFVmZmNoNHVSUmhrd0VjRURLMkZiMVowbU82QkdqXzFvTzNPWkN0Q0prRXVaRDhsLVBvNkw4dEN3b1hGaV9STnFib2s2ZFcwMGpZbHJnTE5KX05ZcE4tZFA3UDJ0cGxDekMtWGdEWEltT1RlanZZSw?oc=5",
+   "summary": "Naira Tumbles to N1,393/$1 at NAFEM, N1,470/$1 at Parallel Market | Business Post Nigeria",
+   "published": 1796891921,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796892060,
+   "id": "60b32b6d18f7b721",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e548f2d7a8df0c9a": {
+   "title": "TikCoin Quantum-Safe Encryption Plan: What Is Confirmed So Far - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUg1a0k1dHhNT0JMakN2bzNqT29Ta0R6QmZSMlY3cEdfbDNwRm1yVDlRb1p1Mms3OUVsamMzb1g1cGZxSnpncEVWZkpURFJnZW1WY2lDeTkzbl9DVmY2MElYMTgzT0x5ajNfaF9jM3ZsOW15V29qV0xVaDRnc0pKOVRXSGFBQTlZajliSA?oc=5",
+   "summary": "TikCoin Quantum-Safe Encryption Plan: What Is Confirmed So Far CoinGabbar",
+   "published": 1796884320,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796892060,
+   "id": "e548f2d7a8df0c9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9004bd35a5d3a46": {
+   "title": "Litecoin rose 3.67% to $36.18, but remained bel... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2NacklMMmN3Y0VVTUpULXh5V0ZTdUd6WHZ1Y0JvdktKNEs0NkpXb2xjQTl3TDlNQWQtQVlLcW5JdV9GenRXYmUtMDBoeDZnd3lRRTBfbGFlNzBhazNGdzltV01fNGF5MGd2c3RPQ2pXeVhMOXR0YWpPX3NaSG5OM3VaV09qYVREbEpnV0dVT2U3NkJ1YjdJSll3eFVINjg?oc=5",
+   "summary": "Litecoin rose 3.67% to $36.18, but remained bel... Pluang",
+   "published": 1796892004,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796892060,
+   "id": "c9004bd35a5d3a46",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7157d81f83ff94d2": {
+   "title": "CBA to develop five key rules for regulating crypto-asset market - Report.az",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWc3eWhBVmZLS1Jka3NXUDMyWHo1akI5V09TQVFjdWN1WDB4YkY2ZGVIbHBySm95SklaWVRlOEZhNzRvNHpEeVVjQWFxSzh0RGViQjFqeGh6WXBJNWxray01bE1zUHdJVi10SGxORVZLU29QUGtSUUwwVnBrSUJkZjlMZ1htWDYwYTBIMWRwQ01xN0ZwUGQ1dg?oc=5",
+   "summary": "CBA to develop five key rules for regulating crypto-asset market Report.az",
+   "published": 1796891576,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796892060,
+   "id": "7157d81f83ff94d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91a8e636592b20a2": {
+   "title": "Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Awards—And Cuts His Salary To $1 - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVjI3S0lmQ2RBcVNyckRlMU1xSzJvRzA1QTgxeTdZTmdmY0xFb1dSdTZwY295aktydlI5YXNwNy1PQjBaemwwWnFaUXdJSWx5MVNmYjNlWHpUQk9RRm1FYmRkVklOZDZQM2hrODhoM2I5dXdyZTcydnp3M0ZSc2pTMzh1OURmaUxWVTEyOHNZTnlyNUNHSVk3SndoZ1ZWY2tsUkFWN2pLTnAtTDh6NmNpSmdQV3BUcnd0WHB3QlM4OVl0dGMtdmdWUGczd1RFTHpVOG83aXZ2anhzNjhIbkRfSjNCMzVWZw?oc=5",
+   "summary": "Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Awards—And Cuts His Salary To $1 Forbes",
+   "published": 1796890970,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796892060,
+   "id": "91a8e636592b20a2",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2086fcadfaa2ea1f": {
+   "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGJJYzZza09KcjdscnF3TDB6TVBZQjJhZ0dqeHVNMXNnWkN3VHdvU2VLckh5VTBqYWVtV0FxWi0zRXN6V25ISDAtanBzRlc4V3QwaDJma1JhRWJqc3NpNmtvS3FvQTRUYmdreDJtZHE5TERCNlRRdVByaURrUGMtZ1pXTTV5M3I2VEw1enh5NWRBc1Rsc3cyR04ySkdBdUdxZG12YjlTMHVmLU0?oc=5",
+   "summary": "Veteran Economist Drops Surprising Verdict on Nvidia Stock Yahoo Finance",
+   "published": 1796836700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796892060,
+   "id": "2086fcadfaa2ea1f",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
