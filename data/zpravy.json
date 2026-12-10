@@ -1,42 +1,5 @@
 {
  "articles": {
-  "b1610ec0056172de": {
-   "title": "Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdENUOE53RmVsWTNJek0tc25MazJwTGxBU0ZwQllLUGpYbHhoTmRvNVAtd2NUYm9UUzFKOWFMTC0wczNPd2tBdG5zbEcyR0FaS1QyNmxpMTJ4cmlOaTcxdVdiMEoydGtCbmlQczR1YTRKellqZ2NCb1lZLWVqa3BJRHo4cWlDck9LTkFESjJBZ2JxdmpGTWhHTS1YZVVPLW01OHdLeGhKN2NyLV94eE41MlpiUlg1dw?oc=5",
-   "summary": "Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum CryptoRank",
-   "published": 1796729767,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796730059,
-   "id": "b1610ec0056172de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "43975fe3c9b4da35": {
-   "title": "Kalshi Sports Markets Dispute and Federal Rules Clash - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRnBtVHR5TUNEVGR3MzNwekxfTjNjQWpHVDZrOXhHUDVrbkVjaTc2RUM2SnZhSTFKS2owQUJYNkxUMmljVDMyb0c3WWtHaEVQZVJYNEd4bmU2V1k3U1MySldoaGNDN1hDR0tPT1gzZ2VjRXlWM3pF?oc=5",
-   "summary": "Kalshi Sports Markets Dispute and Federal Rules Clash The Cryptonomist",
-   "published": 1796729515,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796730059,
-   "id": "43975fe3c9b4da35",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a6ae235ca1f9abe3": {
    "title": "My brother stole $550,000 from my mother when she was dying in her hospital bed. Don’t let this happen to you.",
    "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
@@ -93,98 +56,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2e1f808a89f780ba": {
-   "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5",
-   "summary": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision CoinDesk",
-   "published": 1796729820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796730665,
-   "id": "2e1f808a89f780ba",
-   "score": 0.291,
-   "words": [
-    "fear",
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f4793ebdcd5354fa": {
-   "title": "XRP Ledger's quantum-security push reaches third signature system in five days - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS09kSlI1dVVnUnFNSmp5dkFRLVVSQlliWDVteDFYVnZnUFg5bUJTVUxVQWZINUJDRWxYclR1UE9qMTVjZTV0SWFnd2FUc2VielFhb3lPOGVVV1pPdGUyRUFoRURQRTZTS1U0Tm5oel9NYk1OYXptZVJVUEk2WjJ2a0d3WHd6bzNyWXA2ZWRURHZPMWhDYmd1WnBpak0tVGdmZ0NzQzVUbGZZTlhwclJUejhFMzNJRFVlMnhn?oc=5",
-   "summary": "XRP Ledger's quantum-security push reaches third signature system in five days CoinDesk",
-   "published": 1796729983,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796730665,
-   "id": "f4793ebdcd5354fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fecfcb516aac107a": {
-   "title": "EM currencies tread water heading into US Fed rate decision - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdzV1aEhDU0hMUjYtdmt4UHFpMWxwczBpc3VhMk8zRE9QbE00YmczSEdLYVBzNlA3Ri1jY2VJU0xjc3A2OEJveFJQWVdDOHIySHBIZ0ctdmVacUFxOHU3MUMzNmVicFl4aERyOHozWE53RHpsUmpYWHhwVE9ESUZuNWFXakJhenNrbkV3U2xoN0RJclZzVk9RdFl5R2ZndWZ4UUlJMk16dzJ5dV9MN1g4bTFORGI0Z08xX0NzcGR3aXBrN3JUVTY1cA?oc=5",
-   "summary": "EM currencies tread water heading into US Fed rate decision TradingView",
-   "published": 1796729653,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796730665,
-   "id": "fecfcb516aac107a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "9739f1a91504a1d0": {
-   "title": "Can A Fed Hike Still Break Home Building? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmlWRUY3OWNRTEd3bk5SN1RPaEZUTEU5ZF9Kc0hwaHpSdlk1U3FnMVUyZ0JqY1BWWjN4UExkQ2ZadGxXWUVuVmNwZWtsNjctem1wdG9jZDJBSlFKcHRVUWdURnBTSVh1NnZ5VHRVZko1aXExNzlZdk9iV2xON1JWd1htS2VxSUpuMmprS2ViMk5vbjVtNmpTdmgwQm9oTDA5cUE?oc=5",
-   "summary": "Can A Fed Hike Still Break Home Building? Trefis",
-   "published": 1796729606,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796730665,
-   "id": "9739f1a91504a1d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b0b4d7649a76987": {
-   "title": "Fed Unlikely To Deliver Supersized Half-Point Hike As Latest Jobs Report 'Closes The Door,' Says Morningstar's Caldwell - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcWFra0thSTQwMWw5ZVk5bjBNM1BHRHBwclhybFBtVTVyVUJlamNZRVNIYkJObGIyd0FfZWFrTXVMQmpHVzlGQUpWTm5RSFhYQ2huci0zWHlIX2QzZnZOaFZUM29HN0NvMTMyRDBmNndLSG1jamlESkdvVS12MW9qcTlpUXhUdmpPaldhYzRjX1d0OXp0TEhkSTBsbUlXLUdtdDhpYXpLSFNqNmI0RHJxV2lBMFU1b05MR1hlbVhlSTZRMFRmLW91NzVmS1ZhLWNYRDBza09hTndBMHc0d0s5bFdUdmRFUEo0VkkxZEpiYWRkOE5EdERLUlBJci1KZ2FKNEJ4a3VkcEw?oc=5",
-   "summary": "Fed Unlikely To Deliver Supersized Half-Point Hike As Latest Jobs Report 'Closes The Door,' Says Morningstar's Caldwell TradingView",
-   "published": 1796729914,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796730665,
-   "id": "3b0b4d7649a76987",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -264,23 +135,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bab47bf15d446903": {
-   "title": "BlockDAG December 10 Countdown: The Fifth Timer Since November 12 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0pJcldHV3A4M3E5Z3JfQ2x6dkZsY0txMmVSOEU1V0t1Uy1FYjg5SUpEYVc0X2ZwZHNzRUwyOElEbkRiOEVOM0NCN1lNRVJvdHVVNHRVeXRvUnlCUjdCdE1FOXlRLXhKaXc2aW94Tjg2ZWdoQXRMcXVWU1BUYjRGcXMyZkg2VXlLZmJVUDNB?oc=5",
-   "summary": "BlockDAG December 10 Countdown: The Fifth Timer Since November 12 CoinGabbar",
-   "published": 1796729520,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796731285,
-   "id": "bab47bf15d446903",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1527,25 +1381,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "060fab03eba18da9": {
-   "title": "Dogecoin Phase 1 Post-Quantum Shift Goes Live - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSU5VQTNtR19jU2c0d2hLN2RtX1IyV1BpZU1HT1JvRjRxT1hac0c4aWJTMTZFQ09MMFFMV1dVOXRxc2FvNkNSdVpEUGp6ZFFTMjlZMUtBMDByMXZ2MTlXN25uVFVSckxTWU5Oc3daYThMS0o2c0p4R3BrQkh2VXRPYg?oc=5",
-   "summary": "Dogecoin Phase 1 Post-Quantum Shift Goes Live Wisevoter",
-   "published": 1796729760,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796734894,
-   "id": "060fab03eba18da9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2baf92e961775fe8": {
    "title": "EU Proposes Transaction Ban on KuCoin in 22nd Russia Sanctions Package - The Crypto Times",
@@ -2858,28 +2693,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "42aee6903263de17": {
-   "title": "Bitcoin Little Changed as ETF Inflows Return and Fear Lingers in Options Before Fed Decision - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3BILWVGLVVUWHg3eGdpdjE3NkV5Tl95dW5aLVNfMk9XNy1iVG5MaERfdnpFSEdHQ21uMGd4dEMxdGJoY3hBbmFETG16U0hsSmtQZUtiX1JHbDdpYnNteVl1Ymg4TmlwRTJRTURFMkppOTFzR2N5LW5vSlMwWG51a1pYdVQ2clE0aG1QUGpiX29mYkx2dzMwbjlRYXNlT1dXSThjUWY5MDg?oc=5",
-   "summary": "Bitcoin Little Changed as ETF Inflows Return and Fear Lingers in Options Before Fed Decision Moomoo",
-   "published": 1796729820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796737860,
-   "id": "42aee6903263de17",
-   "score": 0.291,
-   "words": [
-    "fear",
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "23d4c7f6c7902e0c": {
    "title": "Current price of Ethereum for Dec. 8, 2026 - Fortune",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtQUFmTUY1dkhiQ3Y3Q0ZWVExtckxETF9vLTVKVEYwaTNxdlAtX280N0lQdVRJZnNCUGo2YlhTR2dwZ0NUY2tLQlhWVXMxYUtQZlJpWmxDWHdSeGt4WFBwc09KM2VpVGRi?oc=5",
@@ -2939,23 +2752,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9ad0ca6ae45bd814": {
-   "title": "Pump Fun Pilly (PFP) - $0.00000452 - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0MlZqMDRPZlpFeG9aNGpHUWJsQW96ZlFKZjZwYWlnSy1IblJ3ZFhrcTZfSThQWm1LTUxYMmF3RHNkRVc3LUpmUHZYQ0k2UFQ5WWxiYWU1b1V2NVVWS1VLY2VZRThVV2RRUzh3?oc=5",
-   "summary": "Pump Fun Pilly (PFP) - $0.00000452 Bleap",
-   "published": 1796729700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796737860,
-   "id": "9ad0ca6ae45bd814",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c3bc9473e1bc5b82": {
    "title": "Quantum Threat Shakes Up the Cryptocurrency World: New Moves from Aptos, Chainlink, and 18 Altcoins! - Bitcoin Sistemi",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd1R1WjRadndLa2hpSFRSXy1vSEtkcnpITVZaSkJfVUhXRWhWdl9oQlBCVE5WMGFoakM2ZFBrN0Zsa2EyeWJCRnpfSnBpa2RTTGt1TEFRTnFqMGN3Tm94d2pmUkFLOEc2dWV2RkhaamFmc0V1NnNhMUl3a01ZUnZkS21LNE1jY1hJOHB3cXFtWENFSzdVYXJLWUdsNE95WU4xNFJxNzdfbUtGdVliNlRjdjJYQTRENkF5UkwxSXY5eFo4SEUzbWc?oc=5",
@@ -2997,23 +2793,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "7bd2d2638f5c1d12": {
-   "title": "Deutsche Bank wants Kevin Warsh to do something he’s refused - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWtQSWJLaER6T2tWbE5NN19vaWhHUTJJc0dJMHBDTkUtdkdwc1dkNWpEYW0yd21DV0NPb0phZDYzOGtWbHlFSEp1c0JtT3dhQXdwNXRvZ0ZkOWh6b2dpQTdJSmpUN3hIcjgzZjhEWXYteTRsVnBTaTg0TlFLOTVJOFFXMzVqLTRWZF9SdHAyeUh5R05IcTU0?oc=5",
-   "summary": "Deutsche Bank wants Kevin Warsh to do something he’s refused TheStreet",
-   "published": 1796729580,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796737860,
-   "id": "7bd2d2638f5c1d12",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "e55abfc4f714996a": {
@@ -3348,25 +3127,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3c91be418ccb43a7": {
-   "title": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tbkhHNEN1cm1jSjJ4SmctZ1pQSnBCOTBqNVRjeVpWUWhVQ0FmQTRQLVJzZ2p5MDc0QXlWN1YxZFJpSEdRTm9yOE9rd2JFejA?oc=5",
-   "summary": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History Benzinga",
-   "published": 1796729567,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796739038,
-   "id": "3c91be418ccb43a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -14192,25 +13952,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "25420c29d5226e69": {
-   "title": "BNB Chain Activates Jenner Hardfork With 3 Major Protocol Upgrades - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3NPR3c5TVFITUhlck5FaFFkX0lPUTZWYTlPRE1HZkxjOXNrTFdaR0hidVFFdFNUd19ST01Xc2wwcXhNeVN0aVRTSl9Odk45N05tWHlNMUl1NzJLOFpVUnltVVpuWUlvS25BS19SUTEyZ2RVdm1QWkdaMzJ1SjBsT2xwZExTWjhyeGM5U192SXUwZw?oc=5",
-   "summary": "BNB Chain Activates Jenner Hardfork With 3 Major Protocol Upgrades CoinGape",
-   "published": 1796729823,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796766665,
-   "id": "25420c29d5226e69",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1f72d91177a68c93": {
    "title": "SEC Moves to Unlock Crypto Custody - TradingView",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXpWcVc2Wi1fRURHM2wzTWx3YmlnVC02eEFWY1JRaU5KcWNDNm5jMXNOZ0hLTEtnY2tienRPT3Y3bXMxSHoxWXRHMWZEMGxORVhKTHhtYkRoT093S25QV3hlMGZvbUlOUEJoZERCS2JJWTZzRWdEa3JwV01XSDZDR3RfdEJxUTVDMC1HOGktV3FVbjdlQmd3?oc=5",
@@ -16245,27 +15986,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "0560842a8274dbe7": {
-   "title": "EU eyes KuCoin ban under new Russia sanctions as Austria halts operations - Crypto.news",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wazZ2WWh5MEZ1cWVpcmFIV204MlZUSjMwX2E5UGRXbFdKUFBKeFFFTk1HWHllaWxPOVBtaldjMUsxV0Q2d3huaXQzcEVXWXlFRlRhcWMzRlotV0Vuc2Q1TDQ5anNWYjQxOEpDdTFEdkxaZ3hpaXFV?oc=5",
-   "summary": "EU eyes KuCoin ban under new Russia sanctions as Austria halts operations Crypto.news",
-   "published": 1796730000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796773862,
-   "id": "0560842a8274dbe7",
-   "score": -0.996,
-   "words": [
-    "ban",
-    "halts",
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "2df31416132d49b2": {
@@ -26797,25 +26517,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1bbc2c74569c1f59": {
-   "title": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnJPV2pGaDlYNzdVS1N4THk2WG1wS3ZnNnBkaDdDRjVkaUNia2FTaVM0b0JrLW5XU1VHcEVkMXBtSncwMnFKRlhuWkE5Znlod1NUUjRId3JieC1yaFN5WjJORjMzN0RqMFNIaWdjcy1oekdDNXFVTFU1LXRFUDdmbzljQ1lfcjdxb2NZV2wxeXZiZU0?oc=5",
-   "summary": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development U.Today",
-   "published": 1796729505,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796812861,
-   "id": "1bbc2c74569c1f59",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6bbcd86320dd3a28": {
    "title": "Binance Attacker Continues Selling: $24.8 Million in Ethereum in 24 Hours - Koin Bülteni",
@@ -59948,7 +59649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d2c727a44d878f37": {
    "title": "Early Bitcoin miner moves 568.23 BTC after more than 15 years, coins appear to land at Fidelity - TradingView",
@@ -60159,6 +59860,203 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "e4a02753e6349f9b": {
+   "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+   "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
+   "published": 1796902456,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796902870,
+   "id": "e4a02753e6349f9b",
+   "score": -0.772,
+   "words": [
+    "hawkish",
+    "loses",
+    "losses",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62777e5a5ac59c41": {
+   "title": "Crypto giants are preparing for a quantum crisis, but who pays if billions are stolen?",
+   "link": "https://cryptoslate.com/coinbase-and-paypal-sign-crypto-quantum-security-pledge-that-leaves-investor-compensation-open/",
+   "summary": "Existing custody insurance and account terms show that who bears a loss can depend on where investors hold their crypto and how it goes missing. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796902213,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796902870,
+   "id": "62777e5a5ac59c41",
+   "score": -0.848,
+   "words": [
+    "loss",
+    "stolen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00da8c66030b0a8b": {
+   "title": "IBC Eureka Bridge Paused After Ethereum Security Warning - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFQzai11bHVGQ0prci1pal9mNkU5LWN5aXNCTmNQU0lsNGdnaUR4akNFSE1ta3Z5eENmQl9Lb0xSV01fTVNwTmVTMTMyQzk0UHNzWk9DN0VqdkxLemlvLUVwdXhOR09KaWhNMGVLN0xURXQ4YWVLbG9BbkxwZUl3dUs1VjhJZzFnb2VhQllRMFRjTldKZHIw?oc=5",
+   "summary": "IBC Eureka Bridge Paused After Ethereum Security Warning The Defiant",
+   "published": 1796902291,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796902870,
+   "id": "00da8c66030b0a8b",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c0efe25a85362146": {
+   "title": "Ethereum Foundation makes quantum and AI security every staffer’s top priority, favors Q1 2027 for Hegotá - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Q2pOTXRoWHYxdjQ5RjhyMnZuUkZkMHhKamxrbFJiOHowQmVxNGJrb2xuanlrdWFtQXpqX05uZjIybmJXRmo3ZEpOUjRYbEpjOUJoT1BlT1FiUQ?oc=5",
+   "summary": "Ethereum Foundation makes quantum and AI security every staffer’s top priority, favors Q1 2027 for Hegotá Cryptonews.net",
+   "published": 1796862861,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796902870,
+   "id": "c0efe25a85362146",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7c2dd6cf1321a4d": {
+   "title": "Bitcoin News Today: BTC Falls Despite ETF Inflows, Whale Buying - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVDNXTXpabkZCQUVINTRQSDQ3TTZxcVNwa0IyZ2N4bU52azNMNUVfZktzdDRVVm9pbDF2c0FtNXBTVVI1VmRBZkxHa0xhbEVOWm4zdkhQM1pYR1IwX2VmOVZ4WTNjWTJLcXUyeDBQVXFNdlVoTzNhT0pncERwcEFkbkpHS0p5N1lqNEE4b0FISFU2UQ?oc=5",
+   "summary": "Bitcoin News Today: BTC Falls Despite ETF Inflows, Whale Buying CoinGabbar",
+   "published": 1796901600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796902870,
+   "id": "e7c2dd6cf1321a4d",
+   "score": 0.291,
+   "words": [
+    "falls",
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ef5167d333814e7": {
+   "title": "XRP’s $333 Price Chart Gets Airtime: Here’s The Real Test - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeE8wSnZjbmFYME15NTg3aW1uSHJZQWZjMXhRYzk3YWU3cmdqb3BZR1A4c1BYOHpoSmRRS1JXMlZOOHhRLXE0U3hFUzYyOTI5by1GRHZYRzlzeHU4UVV3eGNubVkxUjI1Z2RmcHdjYXFjN1NGWGVxT08tS0NUUHVCcE13?oc=5",
+   "summary": "XRP’s $333 Price Chart Gets Airtime: Here’s The Real Test DailyCoin",
+   "published": 1796902380,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796902870,
+   "id": "3ef5167d333814e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03685eb8af853c47": {
+   "title": "Chainlink Explained: How LINK and Oracles Work - IG",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qWTRmcV9FdUEyWmp6VTR1VVgyU0lHUjVzblJ6ZVJJeXF1cUM2LWpab3pvRnprc09YdXhqLU1QSEZIaTVtRjNiZ3hORnpRRmVKX09kSU5NYw?oc=5",
+   "summary": "Chainlink Explained: How LINK and Oracles Work IG",
+   "published": 1796902556,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796902870,
+   "id": "03685eb8af853c47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35d09ea7b0df13fb": {
+   "title": "Nvidia CEO Jensen Huang forfeited $189 million in unvested stock awards when he resigned last month and then agreed to accept an annual base salary of $1 upon his return less than two weeks later, the company said | via ANC 24/7 Link to the full story in the comments section. - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNU9vRkltc2Jib20tUUpJREYyWktaNnhWOGV3NHBRcUw3eXVaRFZKVVlDbEQzNnJpWFh6Tk9WREVFdEdaVU5HaTg2YmV3UTU4WUZGVE9vV0lDcXlwOC1BX2NFdFpRbm5RN1dicU9ISnF2YWhjWkN5TWNlNzBXRDZnblE0OV9qVWN2SkU5U1ppX1dJY3hOMjZneWZCS0o5dUxhRGl4a0NIU2pEVEtRZlZ4c1NYNHE3UXY5YjB4TXgwMWNiWVo4T0JCc0ppa3lMeFRaRjNYT0ZobDA?oc=5",
+   "summary": "Nvidia CEO Jensen Huang forfeited $189 million in unvested stock awards when he resigned last month and then agreed to accept an annual base salary of $1 upon his return less than two weeks later, the company said | via ANC 24/7 Link to the full story in the comments section. Facebook",
+   "published": 1796902204,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796902870,
+   "id": "35d09ea7b0df13fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "529e1391db169d0f": {
+   "title": "Fed Hikes Interest Rates for a Second Time This Year, but We See a Cut in 2027 - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnBVVFpNV2ZWSTNNUmRXcjBXSFVMa3l1cnFJZ19iRDdzR1Z6TWMzei0waVFPcGc1cExMeG9teUxqWUpRWmN5MzEtdDcxN0tEdXRNUDdJZEx6S0JUSjA3Ql9UWXVhNThxZkllSUszZXhYdlRnX3pZZW93ZUlKSmFpUS1mYlZZeXh0LTZEbldMRGlIcFIyanZJMGJGZEJtSVJ5a0R2d205ejI4UjA?oc=5",
+   "summary": "Fed Hikes Interest Rates for a Second Time This Year, but We See a Cut in 2027 Morningstar",
+   "published": 1796894072,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796902870,
+   "id": "529e1391db169d0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41a4a8a813a022c6": {
+   "title": "Here's how the Fed's rate hike can impact your credit card debt and a new mortgage - THV11",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONUV5SWgxWHFlanBfdjloeF93LXo2NUhSamlROTRRcGZFWV9NNm51dk82SWZhMEE5ak5jdWk3MHkyQkVmX0FUQUF2b0hjSHdzUFRvb011TjNsc0c1WGpBZFl2ZXl1bE1sclhMSjlxM0NTUTcwOGgtOTAxaU5uM3NTUHk2WUMtbUcxdjYwX0hJTTZ5SktUVHJWWmJQZ3BIS2NScW9wVjB0WF9Ubkkwa2UwUk56bVJqVzdRUno4MUx0MUlPaHNNM1ZkeWcta09NSFNiRGRjOUpNWVV4TVp6ZFFHdS1VQW91QjZ1b0dXVQ?oc=5",
+   "summary": "Here's how the Fed's rate hike can impact your credit card debt and a new mortgage THV11",
+   "published": 1796899496,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796902870,
+   "id": "41a4a8a813a022c6",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
