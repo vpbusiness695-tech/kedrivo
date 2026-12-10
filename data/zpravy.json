@@ -1,24 +1,5 @@
 {
  "articles": {
-  "a43c84c3f5cc5351": {
-   "title": "New York Times Sues SpaceX’s AI Unit Over Grok Copyright Claims",
-   "link": "https://thedefiant.io/frontier/ai/new-york-times-sues-spacex-s-ai-unit-over-grok-copyright-claims",
-   "summary": "The publisher seeks damages and a court order to destroy AI models and training datasets that incorporate the Times works at issue.",
-   "published": 1796719904,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796720486,
-   "id": "a43c84c3f5cc5351",
-   "score": -0.635,
-   "words": [
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3b4b1aac3f84c3d8": {
    "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
    "link": "https://cryptoslate.com/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave/",
@@ -99,25 +80,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7a6c3295fa18f86d": {
-   "title": "Peter Schiff Calls Bitcoin 'Tokenized Nothing' At $47K — Says Investors Should Keep Selling - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRnd6NDk1VVFHQXIza1p3UVB4V1JYOWJ4djJmWXA2NjQzMVFhNFVtdE9WbTlPcGxqNDJwajRNUndRaEd1anRTT3NTTVBad29XU3pRbGxqNkJ5QUZCZW95Y3RSSmxqd2dIU1B5UnpxbndOTGlUVVZsNWNRY1F6UnloODQtZzdXMC1vS2pqY0pFX21HUHUyZUV1UWVyRnNxV084Rlg5SWdMZm14bjM3b2k5WmU3SmRCMjBLcE5oYUpkd2dKTG9mcXFBcnFOMGFWbF9yWEZ4RHRzMkpWcGZyVmk2Xw?oc=5",
-   "summary": "Peter Schiff Calls Bitcoin 'Tokenized Nothing' At $47K — Says Investors Should Keep Selling TradingView",
-   "published": 1796720280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796721058,
-   "id": "7a6c3295fa18f86d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "be86aa86b8bf24bc": {
    "title": "BitMine is about to own 5% of Ethereum: what happens when it stops buying? - Invezz",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0VTS05pVmdHX3RTQTZvTmpvTVAtbnEtOXJKSmFTTjNUYVNZZGRKeHVVZWhUU2lrblYxRy1vZWVHWlhfNlpOaDItay1weU9qZU5hbEtpNGthQmhpQWZVMWZJOXlEa3ZQQzZLN0diUDU4QnJWdE5PWUI4b3BBdnU5Mm05VDR2b0ZNQXVWSGpZSTdNdTBKQjBoaUJxVlJWcVpwSDVqVjI2M2lYNjA?oc=5",
@@ -136,49 +98,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "548fe88c4131fb25": {
-   "title": "Solana price prediction: Latitude.sh incident raises risk of a slide toward $52 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRGVISFF5eFBaZlZFc1Rjamdpb3BzTlNNWURwYnZJNjNMN2FlMEFDMG8tQl9LdTdzOVRVSjBYZG1YdnZ3d0Z6SFJXSjl5YXdRZS1yazhRSm10UG1fdHdOWFV2ZUJDZnJySmlpbzYwX3ZYZGRMNEpxc1lHRG1mNzlmWVduVXZYYTBGM3Voeld2M0U?oc=5",
-   "summary": "Solana price prediction: Latitude.sh incident raises risk of a slide toward $52 Traders Union",
-   "published": 1796720399,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796721058,
-   "id": "548fe88c4131fb25",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4300e8d7f23e5de1": {
-   "title": "Crypto ETF News Today: Bitcoin Gains $213M as XRP and Ether Funds Drop - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzZxcDdUUFQ3NVcwY2JhcGN4aUo0TlJvU2l0N0prZS0zMVl1UVNQem5nc2xGbzdTZ0J3c0cyazVTbjc1NzM3YXBielZDcUJsbE5zOFBOOXFqSC16VHhYTF95TjVTQ290MllvcTRnN0hqUDZHa0REdkVpQjJGbGlLTW9XSG1yY3g3QVpudWV4Yw?oc=5",
-   "summary": "Crypto ETF News Today: Bitcoin Gains $213M as XRP and Ether Funds Drop CoinGabbar",
-   "published": 1796720400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796721058,
-   "id": "4300e8d7f23e5de1",
-   "score": 0.0,
-   "words": [
-    "drop",
-    "gains"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "183c46b961195e6d": {
    "title": "Bitcoin Holds Near $47K as US Stocks Fall Before Fed Rate Decision - PrimeXBT",
@@ -275,26 +194,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e2b2d56649c92be2": {
-   "title": "State Department Hack: Global Payment System Still Down, What Is Next? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTdKZ09WV1packR4NlRhWDZYZFlnUDJsODN0eFBCU1JSUDFpZUgxWndDeHk3SXQweGRqaHFPWmJHVURRcEJHTEF2ZFd5WmxkdDFkcGgtaFFlRERKQ3c0cmxNZEpWdHNucGE1Z0NGNEpxSjhDV2Z1SE83X0VkdWdUZU4xbjJxSHdoTEtPXzZzNGRJQQ?oc=5",
-   "summary": "State Department Hack: Global Payment System Still Down, What Is Next? CoinGabbar",
-   "published": 1796720400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796722273,
-   "id": "e2b2d56649c92be2",
-   "score": -0.97,
-   "words": [
-    "down",
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "184679ae8fc7abb8": {
    "title": "Cardano Price Prediction: Can ADA Clear $0.1500 as Hoskinson Lays Out Cardano's Quantum Plan? - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGt2N3NWUnp2YlA3aGVDUVowM3FOd0xGR196cldlQnhNTElQdjRFS0ZodUhJVzBqb1RGRTlkeURldmp4S2Vub2dyWTlhenc3VGNMQ3Q4TEsxR05MbTlJSWlDYUFaa0hUTlNrQWlwOGtnUmtaUTlVOXRzekQzWW5ZelZIUmJ0X2taVnZwN0NjU2I1NjZVYUNKYVFwZ0RxRzhMV3htRExWbzRRMnpkVFI1Z2Njcjc?oc=5",
@@ -313,25 +212,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9443e2fa7f00f850": {
-   "title": "On-Chain Data Shows Mainstream Crypto Traders Lost More Than 30% on Average Over the Past Year; MVRV Falls Into Historical Opportunity Zone - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lQl9uS19rQ0NkNnQydE9nSW15R3lCT1htSHhDaDVWVUtnT25lZDlYNDQ2VXRIR1hFdGM5Vks4eHRDM1VRMEdlcXNmd2w4ZU53LS0xaUF4cVNTdVFRWnNVTXBDUzFMMEpBbkRHNmJPVnVveVNPdXc?oc=5",
-   "summary": "On-Chain Data Shows Mainstream Crypto Traders Lost More Than 30% on Average Over the Past Year; MVRV Falls Into Historical Opportunity Zone BigGo Finance",
-   "published": 1796720100,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796722273,
-   "id": "9443e2fa7f00f850",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "43bfbdd369e276a3": {
    "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - The Motley Fool",
@@ -445,25 +325,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "1b5386f70349f382": {
-   "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYlR4aG50UXBEYWc4QUJWclBnY0I2YXNRT0RHX2N1MG5raDZobEw2RWxiVWRDY3RscVhWQl9hU1lIMjBPNERON0VQYTNpZU94VXJkVnZXaUhndjZzakRuMjR6YmdXT1R5V0lMWDFabWhjcXZJNWxGNmI1bzI3MmhqcVFaZTBiekpCUzBidTJUOTdKT2xoazFjbFhteGJWVDN3SFhLX2ZKMjZOMEdKSnA4THRsRmhhRVd3M2Ewc2I2WDFFSzQyS0R6TjJfMU8wZjNoMFhwTEVwamVmNFVhczc5QWU4TkhlQ3I0RDhKTlBxQ1d5Nmh5VDdpdU9hcFV6UGJlVEs1cjdwN2lSWU9nTnNxNWpYRUY1a0tNV2NRal96TFNpNHN4SWgwV3ZoOHE?oc=5",
-   "summary": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus TradingView",
-   "published": 1796720097,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796722853,
-   "id": "1b5386f70349f382",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "f665c18f9951ea39": {
    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
@@ -1426,23 +1287,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3720faeef372f871": {
-   "title": "Gold traders seem noncommitted below $3,800 ahead of Wednesday's Fed rate decision - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc19HVDdJR3g5UG5qbWc0OXVYLTlSbGpMSFRENWZVWUFTNjV3Q01aNXBobGJ4bWROdzgwZkdDWFZzNXB3T0VKMkd1M1ZpOVdqYmEwLUtVYk1DMXI1eHJwNmlsdm9YOVktWjBmY3AwMlBqUldqdFpNUEVzbzB4MDZMVWttcm5Ib1dneGJWUnZlTFhBZkVjOTFHcVlwYUdVSkYwNFptVUtWQmdTakJ4RzNyWWpSbjFLQmxvSkNxVzVaYkkyVkk?oc=5",
-   "summary": "Gold traders seem noncommitted below $3,800 ahead of Wednesday's Fed rate decision FXStreet",
-   "published": 1796720180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796726456,
-   "id": "3720faeef372f871",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -25768,23 +25612,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3941d52674c4ac83": {
-   "title": "Which Crypto Casinos Have the Fastest Withdrawal Times Right Now? - Planeta Triatlón",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFRaSmlOamIwZEFHT0FBSlRKcWpKVk9DUTBHdnUtbTB2R19KbWh3NUpVZU9TajFZQnV0S0gzU3lsQU50Q194RTFhRkdYVFRTM0tyVXZfSXpGbWxsNWhzckZ0ZVJOdkZLcWZMMTJ5SmM0TmFybnJWQlNsVVdKSjM3SlBCV3oxc010UDlBU3E1ZXF1UnZpUm5WWA?oc=5",
-   "summary": "Which Crypto Casinos Have the Fastest Withdrawal Times Right Now? Planeta Triatlón",
-   "published": 1796719990,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796797870,
-   "id": "3941d52674c4ac83",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bbe24d00bb4eb60c": {
    "title": "Trump Aide Natalie Harp Emails Fed Governors With President’s Rate-Cut Demands Ahead of Wednesday’s Expec - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX25JYkpnaUhCSF9rdlo5V2thaG1qalJqRDFOQ1UxUUlzbURIR3hyMktOWHFfOGVha2FiUE9lcS1IcUx0MVpIYTRfSHhiSW9iLTF1WlBNQURibDIwWW83X3Z0YXNVbVVvSk1KS21rYjVpdUc5M3hLdVZLY3h6Sm9DWG9HbFlpS2lTOHMwMXdLNWtEWXlTOWNfZURQU3JQenlBSy1SMzBnVkR4c0pKOUZ3Q1NfQjJRbjdPUkZEYmZ3OEVoT0daLXFFdEJfejdsNEt2cjd0WFhLd3lVckN4a1EzTndjMEpCdlltUTBRYWU4RnNwNW1aTnozNVl5Q3BnWUtNanlGSF84akU?oc=5",
@@ -28815,7 +28642,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2face4277bc749c4": {
    "title": "BitMEX to Raise Fees on Balances Left After Shutdown",
@@ -60830,6 +60657,118 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "908be22d87537cdb": {
+   "title": "Remixpoint Buys 127.5 Bitcoin for $6.2M, Boosts Holdings 8.4% - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFFjNGg2R2J3cW9xT2lhTi1mdjg1TGpLSDhfTXg1dmZOUXNUMURmLWRkUmNzUjNmOWp3RFNtLWNOVDFKRnBlM3kxWjNpbnE2RndGOTE1Ti1UUTNHV3ZfNFAxdVVNSmtwdnlnX0FZRVRLVEJRamdOLUg2SHhVdmhnZmN0OEFncmRNWjBXRVdLQmF1dlNtcGlV?oc=5",
+   "summary": "Remixpoint Buys 127.5 Bitcoin for $6.2M, Boosts Holdings 8.4% Bitcoin News",
+   "published": 1796891667,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796893291,
+   "id": "908be22d87537cdb",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc4682e1ce60aeaf": {
+   "title": "Bitcoin Holds $50K as Fed Delivers Expected 25 bp Hike - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTBXdjdIU3FYcU8wSlBQZTNHNFZlVTZWWW9ZeS1saERXYnNlYnZuUFp5RUkxNHBjZU9CLVFnQ1ZOOERMUEgwN01ITThxLWlzajJMLWRweko3SGctZ1YwREhJZ0t5WWhCQ0hpNzM0cHdST2VkYVBBeF9ocnE2VkNoYzVzSU9DcW1uMTlFNERwcjFaVjJRQS1ySy1R?oc=5",
+   "summary": "Bitcoin Holds $50K as Fed Delivers Expected 25 bp Hike TradingPedia",
+   "published": 1796892646,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796893291,
+   "id": "dc4682e1ce60aeaf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "370188a6758e54e2": {
+   "title": "Vitalik Buterin Proposed Strengthening Ethereum’s Cryptographic Foundations by 2028 - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUs1XzJoSXhLSk4tREdINVpWU2JBMEFfSkdFUmxwLXJoT19IMG1CckdhVGFaaW5mZ0x5S1EzRWEzREdvYUJWc0tkdEZWd09fSzM1NFlVRkd1R19rTGk5cVRDNmlGUDc3OVNjN08tLTM0RkdOSGlYRHVVeVlId1Y3a1Uwc3B1dWF4RExqbmxWVzlQMW9qMUk3Q0k4NFBYenlmN3hoMDlzWFRZQ0pU?oc=5",
+   "summary": "Vitalik Buterin Proposed Strengthening Ethereum’s Cryptographic Foundations by 2028 Incrypted",
+   "published": 1796890409,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796893291,
+   "id": "370188a6758e54e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "59c5deacb68e4f94": {
+   "title": "ZETA Solana Migration: ZetaChain Retires L1 as ZetaLabs Goes Live - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbWxDaTJON0xxOEl1V3V0dy1FdzdXR0ttWERjTkVQM1Z1dWMyMC1YYjg5WHFQNW1PSmxrc3VJX2Utc3Z6MFU4MW5EZmxZd2JSZjdLQUdkLTlzMXFSQ3YzdzFMOURqbDRHaDlpM3Y2aGtUb3pxVUh1ZmRidkFKRVA4UDcwdk5ibTV4Q0h6UVFR?oc=5",
+   "summary": "ZETA Solana Migration: ZetaChain Retires L1 as ZetaLabs Goes Live CoinGabbar",
+   "published": 1796892600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796893291,
+   "id": "59c5deacb68e4f94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d3701fe6e1b81d1": {
+   "title": "New rules to be established for companies operating in Azerbaijan's crypto assets market - Report.az",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORUtuOUh3UnppeVVMV0o0aTBvS01qZnI1cjhBSHJlamVsdjhYUWg5ZHNSaUNDbkctb1hCLWMzSUZvOTVSWFl6c2xCMmF6bjcxcUZHaVdNd0NuMFhnZlIyQ3ZfVXE5TTJRRllWWGdudFAxa05KVlA0VHNzbWNoc1o5RkoyMTlHLVV6UlNFYWNwYkZiNTU1UW5mOW8wdEVpcVlab1BDVGZObWQ0dVdUUXVINW45aTB4eVdS?oc=5",
+   "summary": "New rules to be established for companies operating in Azerbaijan's crypto assets market Report.az",
+   "published": 1796892047,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796893291,
+   "id": "1d3701fe6e1b81d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73c28d19ee1aa4e8": {
+   "title": "Watch Key Takeaways From the Fed's Rate-Hike Decision - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOGYzWU56REJfa2RRMUxIN0hlUnIyczNxUG4teHR3Y1JNSzN6bnhNMUN6aTFkT0xwbFRuQi1DOFdDRUlUX3JURGcwUTNiOHRZZVJEWDFSdTEtdi1VaUFfSHh5TWpfbGh2dFZ0UGZoczFFWXZuYy1YVFNtVlhQa1l6Nzhvci0tMjd0QndBd3o3cnJZUUI0djBKOWxGNEVmV1lyRDdZWA?oc=5",
+   "summary": "Watch Key Takeaways From the Fed's Rate-Hike Decision Bloomberg.com",
+   "published": 1796860800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796893291,
+   "id": "73c28d19ee1aa4e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
