@@ -1,27 +1,5 @@
 {
  "articles": {
-  "5e7f37b0469a374c": {
-   "title": "Bitcoin Bounces Above $47K Amid Fear Index Crash - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tYTRzUk1DdUw3Wk1Wcklzc25ZUlpELU1HcTkxY3RVNWZpSmhHeEtiVHczWVBxRzVrSW9oVFg0NTNRUkxDdlg5eGl4UUhGSnZOdDRZZFA0WVJyNGxiRVkzUEJ0cTZrdmQ2czQzanRLbHV0MVpOLWhEV2N4al9lc2s?oc=5",
-   "summary": "Bitcoin Bounces Above $47K Amid Fear Index Crash Briefs Finance",
-   "published": 1796700720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796701859,
-   "id": "5e7f37b0469a374c",
-   "score": -0.978,
-   "words": [
-    "crash",
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "83830b2fa00f41b7": {
    "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
    "link": "https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/",
@@ -128,23 +106,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "dc28b1681b96b860": {
-   "title": "Santiment Places Five Major Crypto Assets in Historical MVRV Zone - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13OEo2TENiQTdGUHl3VmEwWUdVTkNubktndGowMElYTldESHVzaGwxRHJRLUstb1lScVBIV3Y5cFF1dWpPOUFCc28zZVViUEZHVTNIVEdaTnI2Zw?oc=5",
-   "summary": "Santiment Places Five Major Crypto Assets in Historical MVRV Zone www.tokenpost.com",
-   "published": 1796700900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796702492,
-   "id": "dc28b1681b96b860",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d36df5f02b8e8ae9": {
    "title": "Altcoin spot ETFs: XRP sees outflows as Zcash attracts $4.51 million - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tdXNaMWl2RDFDT29zWWN6bjl0dC1Obl9MMEV4Z3pxZWhkZ0ZOdHkwQlV6OHIweEY5eFBxaGRqNnE0V0hzdmttblhNWGNuclpCNzFlQkpKUlpNdw?oc=5",
@@ -246,40 +207,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "35b7c6a07aa4a8dd": {
-   "title": "Sen. Elissa Slotkin calls for moratorium on advanced AI projects - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtUG1XZFJRTnlBRkdEOWoyX1JLZy1rRW40VUtRbU10QVBLdmdPYTR4ZC1lYWJFaC02eENyMEpKSFVqM0dZZHhad0dUcVpoVWVCUGNOSTlqdEItTWhoWVo5MFhJVlB4a0hfTWc5SENybFNicWJ3V0E?oc=5",
-   "summary": "Sen. Elissa Slotkin calls for moratorium on advanced AI projects Crypto Briefing",
-   "published": 1796700672,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796703662,
-   "id": "35b7c6a07aa4a8dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7086be1af14509f": {
-   "title": "Nevada Gaming Board Urges Supreme Court To Review Crypto.com Case - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNVUU3YlR1NWt4Wi1GdGdjR0Z1eUNVS2tfTGJXLUpDd3J5Q3dndG1XRzRWdFlNQUdPZnFPTEdiWkd2elFmQWN5aFVYbWREelFhcWdpT3R0QUYyTXc?oc=5",
-   "summary": "Nevada Gaming Board Urges Supreme Court To Review Crypto.com Case www.tokenpost.com",
-   "published": 1796701140,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796703662,
-   "id": "e7086be1af14509f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7b47c1e48948ea2c": {
    "title": "Silver Price Forecast: XAG/USD climbs to almost $46.00 despite expectations of a Fed rate hike - www.tmgm.com",
@@ -54180,7 +54107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7baa3377c56dfb54": {
    "title": "Grayscale Ethereum Staking ETF (ETHE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -54199,7 +54126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "91f8ebf68720d5eb": {
    "title": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM - StreetInsider",
@@ -60690,7 +60617,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7ea48b200f9f3c6d": {
    "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - KCCI",
@@ -61601,7 +61528,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5bc22eea1ef63b49": {
    "title": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’ - Yahoo Finance",
@@ -61803,6 +61730,215 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "5252d293994d20f9": {
+   "title": "Bitcoin falls back below $50k as post-Fed rebound stalls",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-back-below-50k-as-postfed-rebound-stalls-5078075",
+   "summary": "",
+   "published": 1796872970,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796874057,
+   "id": "5252d293994d20f9",
+   "score": 0.1,
+   "words": [
+    "falls",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dc85187a10aeb49d": {
+   "title": "GameStop makes a stunning $328 million U-turn on Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcEZUODF2SnhlM0xTS0xHXzA3NG5sc0JrR2VvVE5LR3VmLXh3b25hVGg5VUFaTlpCVHFNWDVFcEY0MVBTQS1KQnF4OVVMYldCakFHWDQ4amxOc0xYV3ZjQkNMYjlKeGVvZ0hHX21UYkd4dnpJSEctNGtVbXlidm5LaFpZMGt2S2Z1emtTbldvSDdjSDNYMEhBdkdIS2o4UUVvcmc?oc=5",
+   "summary": "GameStop makes a stunning $328 million U-turn on Bitcoin Yahoo Finance",
+   "published": 1796848921,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796874057,
+   "id": "dc85187a10aeb49d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "026843dbf18e8cc9": {
+   "title": "Bitcoin falls back below $50k as post-Fed rebound stalls - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVk2Q3RZRHRuNUU0OXRMS3F2VGpubVkzbUdnbGY0RG9jdHNBSkN3X1hmY2h1aHpoWGJjT3NJRGpaREp6NXV1a01Zc2l3NjRVYmxsRldJcmRSY2hDS1g2aFJvS2R6V090ZVlHTGk0ZWxJRlktbWF2RHFleWtJOGVfMW5EcXRqazc5TnpvQlU5ZmZWSnJxUXEyLWhfS1lmdE5nc05mcWg2QjdYOFpLNTdaQ0dpMA?oc=5",
+   "summary": "Bitcoin falls back below $50k as post-Fed rebound stalls Investing.com",
+   "published": 1796873057,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796874057,
+   "id": "026843dbf18e8cc9",
+   "score": 0.149,
+   "words": [
+    "falls",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0484ecbb35eb577e": {
+   "title": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yTEhsN2dRYTFyRFpMWlZOWnp6bHVtT2U1cUdQZkxfWG9MeFZ3OVpNSU8tZXdZSGtiajV6V1hHSy1nc2psdjc1bXFFak10OFV5ODdSVGFR?oc=5",
+   "summary": "Ethereum ETH (ETH-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796826295,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796874057,
+   "id": "0484ecbb35eb577e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d1fac101b230ec05": {
+   "title": "Convert 0.1 BNB (Binance Coin) to MXN (Mexican Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GZ0htcXI2TnZsSXJXdnBlMDFNSzJhZ2pfWGZCT3hQSlk1VGJ1czM3TUVnM1Fxa3NMODFTWGtmaklRR0ZPR200OElmNVpEMmcxcUlONV9tLThLYVpC?oc=5",
+   "summary": "Convert 0.1 BNB (Binance Coin) to MXN (Mexican Peso) Bybit",
+   "published": 1796841240,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796874057,
+   "id": "d1fac101b230ec05",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "570693a7f72c2100": {
+   "title": "Cardano (ADA) Leios Testnet Tops 30x Mainnet Rate, Moves to Attack Drills - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yU2d5NVYyemxwZHMwNE5DOWYzUFBhZDVOR0FwcURJcUhQYmlhdjVwcUpzd2dCUUtfaUR5Z2pLWTRtTE90TWpLWUVlZXI3RTNjRjk4REw2b3c0UQ?oc=5",
+   "summary": "Cardano (ADA) Leios Testnet Tops 30x Mainnet Rate, Moves to Attack Drills Cryptonews.net",
+   "published": 1796873694,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796874057,
+   "id": "570693a7f72c2100",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40404149cab7ae70": {
+   "title": "Bitcoin Falls 3% After Fed Decision: Will Inflation Data Test $48,000? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHBBQXBHekRwRzdneHE2LTBEN3ZyUlYwMHVLTGh1ZUdkM1RlY0E5SURCUXlaRTB5TlFLWGdxSXhmZVZJbmRIVmRkazAtSjNCS0JBTWl1aDhQZ3l3Sk1PNzlMdWFPNGg0NGdwS3ZSUGlaeFlxZ251WWZMMlJGamVDazUtLXNVUktmU1M3bnhzUVpaQl9vV1JkRHhJNXZwQ2xMZ2Y3WG9CQQ?oc=5",
+   "summary": "Bitcoin Falls 3% After Fed Decision: Will Inflation Data Test $48,000? Koin Bülteni",
+   "published": 1796849119,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796874057,
+   "id": "40404149cab7ae70",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b708c4d809b3c977": {
+   "title": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets - The Block",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzdKcDV0XzdRdUxlcnhyODJFcktHU0ZBMkNFLU1QV3lJdDhyTTFjSGVxaVAzdnpwRm9PTXl3RHpHUW5nZjVybDRzWWsyMU5PVzBLcDlza3NWVDh4OHFOWHJQaXRCRHVDUi1xeU5ab05OSzFZdDVnekNmOGhDMXdQNlQ0Z3BnNnFfNVV3UU5nMVlvYWR0ZWF2Q3F6V3lNdlE?oc=5",
+   "summary": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets The Block",
+   "published": 1796872620,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796874057,
+   "id": "b708c4d809b3c977",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4e50a8311a9fdd97": {
+   "title": "SEC Trading and Markets Director Sets Five-Point Tokenization Plan - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HMGhEempRSFJKSUJpOGxYeDZMS050aldJVXpxaXRLZnJSc015b2NlUWo1OXhRQXNCTEdqeEVWbXVCaEJGakZpOEF4dWxYcXI2dExsR2gwdnhvRUk?oc=5",
+   "summary": "SEC Trading and Markets Director Sets Five-Point Tokenization Plan www.tokenpost.com",
+   "published": 1796872320,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796874057,
+   "id": "4e50a8311a9fdd97",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6719b96ac12c318": {
+   "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemliSHpLRENORnNWZFkwcV9OREk5VHpQV1VxR2VXSjRZd292MXVnTlZIVjNyc1NXaEZ3Z2kzN1lvVHBYSVZYMWxYM1lRSUY0RWNaMmNpaDNDbEY4UVdHYlhWSU1fbXBLZEpZbGhiMkYzSDEzc0cxWEZUUTdwWUZMNDVWTVpYTmpWcTVQSlY2V21zNEU5RTVEZFVPVDJaSUM4dGlnX3cxM0JnNGEtM3lqbFV5MTNHNnc?oc=5",
+   "summary": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 The Motley Fool",
+   "published": 1796872560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796874057,
+   "id": "b6719b96ac12c318",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "376cf327c4b08376": {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business - TechCrunch",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjJtN2dQalFYYkNNaEdwdURvcWxkcmVyaXM3eWZtTDNMalBrVk5ldXpaWG1pZTdKa3F2cl9wQVRqTjFjYTM2c3oweW9fcDBfZU52YkxYUWYzU1N6bEJWVm9kUnI1eWZPVlNZZDZIdlRyT1VUeVZvaWVhUWNzYlJEdnFncV9RQkhHaWVlODlLclJoUVNTcmxGMFh2OGZwZWRiTVJmX2xEX2pYRUttNnc?oc=5",
+   "summary": "Nvidia just issued a slew of new warnings about problems with its business TechCrunch",
+   "published": 1796863094,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796874057,
+   "id": "376cf327c4b08376",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
