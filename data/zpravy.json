@@ -1,81 +1,5 @@
 {
  "articles": {
-  "170d79ee29ad1376": {
-   "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-   "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-   "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
-   "published": 1796715505,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796715655,
-   "id": "170d79ee29ad1376",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fade3e6a6b04802d": {
-   "title": "Bitcoin Developers Publish Post-Quantum Upgrade Design - Blockhead",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1JVWlJvT1lNdkdrbWdTRXoxNUJobGhkbkdoUHUzU0E2bXYwdXVuNjN5YzVjTHB3NWxLTF9rc24tNDlBOGZab1ZkWk95RVNIZmt0dHRxeGszVXlDZzB6TU9VOEtDeW9HLWlYekNnWVpuMW5xdzVJTlpKQk5GazNJdzIyUkFXNlVXVXczcXA5dDRqZmZSWUE?oc=5",
-   "summary": "Bitcoin Developers Publish Post-Quantum Upgrade Design Blockhead",
-   "published": 1796715400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796715655,
-   "id": "fade3e6a6b04802d",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "76b6033d185e0e58": {
-   "title": "Anthony Scaramucci Bets Bitcoin Is a Store of Value for the ‘Next Generation’ as Quantum Threat Looms - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQkdYZTBkd3U2aUVERXJERzZoNy0zb0FMU0UySUNianBxc2tRU0FuVzdsMG5xRGh4WGk4MVNDZ3RyNHZKRWpONXloOFhjTUoxUDlPdXNXSG5NaWJmY0JoS0pta00tRjBZVFY1YmdSdG9UXzNucHV6SS1Iblp4N21MYnFEZ0l2QnRtVHQ0T1A2aFE2TEY2YWo5MWR0bW8zRjJHZHA1MXppNlNPbU1WVGZxMkNTejhzdVkzY250TXFsTmZFOHl2UDA3aXVCdEU0ZDNQVWRvM2N5UEg2emJRc2RjZVVPREM5NEZFYVlZWnJRV1pMbUE?oc=5",
-   "summary": "Anthony Scaramucci Bets Bitcoin Is a Store of Value for the ‘Next Generation’ as Quantum Threat Looms Benzinga",
-   "published": 1796715397,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796715655,
-   "id": "76b6033d185e0e58",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3fea8fc16dd981bb": {
-   "title": "What time is the Fed announcement on December 9? 2 p.m. ET, and a hike, not a cut, is expected - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjJMYUtNVGl4cFoxRHZDOUhGbVFyUUpvRjBoTjdUX2Z6alhCYnRQeGEwb29kUExnSFNrTnFOdmdWM3p5M09FcWtGT1hyUFdoRW41MUVKSk4wdzhuV1IyNWpBaEtOQVpKYjk1cWxzZHJDc1Z0VVJoeGhUczNtXzl3c0piLVM5ZTdfN0JXQ1g2U0o1bTRmYjMwSXY2RHZFd3puODlyVlFPN1Jzejkwajg5ZHB2ZkZLRzQ?oc=5",
-   "summary": "What time is the Fed announcement on December 9? 2 p.m. ET, and a hike, not a cut, is expected Nacionale",
-   "published": 1796715410,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796715655,
-   "id": "3fea8fc16dd981bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7209b4e3257df254": {
    "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,25 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "6a19ed6eeb266cd2": {
-   "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkY1V0tyMlpHZVRIbjhNY0hGSWxubXBRcTV3eEhSUU40TzdveldmdlplRlNMZkctdlYySjdpbUtIM1ZNUVpFZUhyT2VIaGZFbVZvbkFNMkdZNnFSUFJSeENRSGMtVGg3T1RpQy0wLUQ3UlFvY0lKZHluV05FTkU4cVVnT0VpeFo4Q1lNZnpEdUQ5S0pwN1o4UzVfazg2RUtDUEtEa2dHRkQxTmFkVUVRN2Z0TGtqUDNCQkRMQnJfNmpvbkE?oc=5",
-   "summary": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike FXStreet",
-   "published": 1796715603,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796716253,
-   "id": "6a19ed6eeb266cd2",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "55a13750536fd74e": {
    "title": "Aave reopens Ethereum borrowing with just 38,400 WETH standing between borrowers and sharply higher rates",
@@ -174,46 +79,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c650d92ec61476c9": {
-   "title": "Litecoin Holds Near $35.67 as Bearish Trend Keeps Pressure on LTC - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JVlRqc2xXUmhmZEhFU1d5WmFxTzNtLVpYRWhXWnJQbG5MMDBOcENkRXo4SDN1VWxjdlBJc19uZTMzQ2FXeW8yQ2NCVDc4Q3AzRkhqQnY1cG1OQQ?oc=5",
-   "summary": "Litecoin Holds Near $35.67 as Bearish Trend Keeps Pressure on LTC www.tokenpost.com",
-   "published": 1796715400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796716889,
-   "id": "c650d92ec61476c9",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f94520e54bbf0542": {
-   "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts - The Block",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHFIaHNOZ1FXQ3hraGpxMC1Fb3JrQ2pqdkh6ZzVlWGNRYi1aa3hsTTJwZGdrSVlOZ3JPV2VLTnJpNUdZV0c4MnJCYmtmNkNIZ2JrdGs3NEp4ZlVwaGtrdmlwdVphRUE0WlpXbnBCWjFoTjlzMFlpQmpLa1JBeXVTZ19HRXJYZ0toSTM4Wkk3Z2JGZ3BGUWlpNVBmb1lyWWZpdlNXUDUtQUFPSnBGbEhB?oc=5",
-   "summary": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts The Block",
-   "published": 1796715480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796717464,
-   "id": "f94520e54bbf0542",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c6b5c67b65006fef": {
    "title": "Aave reopens Ethereum WETH borrowing with about 38,400 WETH of room before rates steepen - PrimeXBT",
@@ -311,25 +176,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e7911d3ceb888a3b": {
-   "title": "Nvidia investor sues board for damage caused by rehiring Huang - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVNPaXF5b3pFVlU5dFQzR2JSTDV6dXZ6S0tMZm8xSUU1NEFHb25tQWU1ZklGUkFLTXNpeDFsVmFIcG4yRU9PT0F4ZkJ1M19hM3p3UXlTaER2TzJJSzFsZFFpVjBhTWdVNWluT3ZDcExoblQ4T01vNFFhQ1B6YmtqRzYzYW3SAYoBQVVfeXFMUEk4RlNNQm1ITU1YSlE4cURVbHFHVXdOQkt2cThrMXMzOFVmRlc1MVp2OXYxRWlqbll4LWpkeTRJRHNWUVdpRC1tR1lyenNDODlRRW1xR1NGRnR4MUI4UGdBa3Uwbm00dTRQd3B2MzVXWERLZlo3bjlWTHVKd1JUdWplVUlEZ3d0MlZB?oc=5",
-   "summary": "Nvidia investor sues board for damage caused by rehiring Huang CNBC",
-   "published": 1796715159,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796717464,
-   "id": "e7911d3ceb888a3b",
-   "score": -0.809,
-   "words": [
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "314181fa68f581c9": {
    "title": "Gold prices steady as US Fed begins final policy meeting of 2026 - Anadolu Ajansı",
@@ -2603,25 +2449,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4d238f8a14f30942": {
-   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
-   "summary": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 StoneX",
-   "published": 1796715365,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796728257,
-   "id": "4d238f8a14f30942",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3481cc94e1167513": {
    "title": "Bitcoin, Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWw0QVNzY3gwYnV4U2hQel9QU09nRlgzTk13SDFnRUNrTWc5UGwyOERpM1Z2aFZPRi1RZVR1SGdfd2VTcTBNWlRpeFlBMVVBNGFIdXFtRUZpQThFTmw3Zy05MUZJaWV2YXNCRExVc2ZiSmdZT0l1c3dEY3JETHc?oc=5",
@@ -4220,26 +4047,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "89395d9abf2e403f": {
-   "title": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YZ1k1LTgySzl1TndjMGJpZ2N2NmV1TktOQXJ1YXlRdkNnRWRpbno1aEZRTXZYR1FaT2JVS2dTaDhVMldGSEktemw5cVhWeWwyaVVwRWJB?oc=5",
-   "summary": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History Yahoo Finance Singapore",
-   "published": 1796715177,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "89395d9abf2e403f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1ee4c4205e9e05b0": {
    "title": "XRP Price Falls as Whale Inflows to Binance Drop 97% Year Over Year - Coinpedia",
@@ -23545,26 +23352,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "456eab319f9a07f9": {
-   "title": "Upbit Issues Trading Warning for This Altcoin, Suspends Deposits - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2g5QkdwTjBnalZNRUlpWHByeW5HdU9mVkVsNEZ2QnN4VmsxMVJzRC1OcWZyMG5zeVBSWEJVd1dMVTB2NmRIYjZ0RUVybDhQcV9GdV9IYWdkRUtELUVzbVBfUG9uRkJIbDlDc2c4S3pYVjBORGhBZ2xZX0dWZWY1cnJrbHV1OWtVRTNWSEpNbTFsTlJyOFFQdEFGNEwtMHlMeDA0Tg?oc=5",
-   "summary": "Upbit Issues Trading Warning for This Altcoin, Suspends Deposits Koin Bülteni",
-   "published": 1796715640,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796784663,
-   "id": "456eab319f9a07f9",
-   "score": -0.918,
-   "words": [
-    "suspends",
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dc7e0343bf5142ca": {
    "title": "Watch Galaxy Digital Joins BlackRock, Others To Defend Bitcoin - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkU3WUs3XzRZOGNYVWdrY1VRVzVuTDFfWU1xd09mMmotUVI1VUctUG9XQ1FWVzlLMWlDc3dfSVprZnFJMTdMS3gtckR6cVBybXlGZnNaSV9oNXhlZllNRVpaMDQ5aDNTb0U4SDNmTl9fX3VhRHhuZ0Z5YW4wY2RuQ21mOFk2NGdfOXRvdGNlaG53X050V1FIaEc5bEVrOHlRV2N4UU5RUXdFRnI0SndJ?oc=5",
@@ -29709,7 +29496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f07c7510d6b83f0a": {
    "title": "XRP price at Dec 9, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -35063,7 +34850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5e02539e034ea5fa": {
    "title": "XRP Is on the Verge of Making History for All the Wrong Reasons - CryptoRank",
@@ -42379,7 +42166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a62a66b0b240499e": {
    "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51339,7 +51126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "87049bb31f6cea65": {
    "title": "KuCoin Faces Potential EU-Wide Transaction Ban Despite Regulatory Push - Crypto News Australia",
@@ -61151,6 +60938,138 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "23ba5b9d51977df0": {
+   "title": "Bitcoin technical outlook after short-lived bounce above $50k - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUEpxZXRXSVRLTTd3WmZJS0FRNXcwekZGNkhXYWFYd0JLX3B4LVVDNTFud2UzSTVPa25GSkthS3ExT1VXcmN3ZDV1N2F3aDBuN2dVNl9fTEdlZE95MVhyejhzVzJDZlFYaUtyYXllT0ZUbkJxbXhqMWJpTGhpNVQ1clAyZW5PZzdmeTkzOENiWmZHNDhwT1VXSFJlR0EtblFUZ0pQeW5LU0FwWmMwdVJlaENNelFuZmN4cXdPbjJ3?oc=5",
+   "summary": "Bitcoin technical outlook after short-lived bounce above $50k Investing.com",
+   "published": 1796878729,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796888460,
+   "id": "23ba5b9d51977df0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "496c07aa261f3e3e": {
+   "title": "Cryptocurrencies Price Prediction: Dogecoin, Ripple & Stellar – Asian Wrap 10 December - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGNQRW9rRmFOakZzSGJLQ3J0bDJEeExjeEhoRlg0WnV3S0ZmdW9XNDZzMmEwTG1KbVA3Y2JRWkpvekV0NWZGMEUyZ2Qzb1Jldk9CYUJDY0dTZXBfWmc2SDlUOHNFVGtzeGc2TnFxWHAxX1BUTlJaQ3otMzNRNlZZMHBDcm1Xc203dmM4OFhVZjJqOWViRHpCdExZMXMxdkxBR1N1V0tKN0thOTMwdHUtd1htY09ySkY3aUZBb3pqTHpsVXliLUVYd1czTzJaX0lXbHRVazFadw?oc=5",
+   "summary": "Cryptocurrencies Price Prediction: Dogecoin, Ripple & Stellar – Asian Wrap 10 December FXStreet",
+   "published": 1796887953,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796888460,
+   "id": "496c07aa261f3e3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dcf43b0664331357": {
+   "title": "BNB Price Prediction: $452 holds above oversold signals as Binance Futures positioning stays net long - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnhTa3RraGZManp4S2RvUGxwMzlza3FZRlBkMWVsdTdyWC1aWFk0ZGZqUFhuRVVCY3hHcXk1TzMtVW80NUlOZ180Z3ZxVGF5b1pQV0p3NUpuTlBRWnhfNUhGb3VXVGxRaHpvN2hqRnVCNDFFWUFfNk1HenpCdF9GTEdhZFZmUDJvSENHOTlFdFNmb29ZXzVpZk53?oc=5",
+   "summary": "BNB Price Prediction: $452 holds above oversold signals as Binance Futures positioning stays net long blockchain.news",
+   "published": 1796886420,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796888460,
+   "id": "dcf43b0664331357",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2845774fd68f638f": {
+   "title": "Avalanche (AVAX) Price Prediction: Buyers lean in at $5.77, but AVAX still trades below key moving averages - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazh0RkhkWUZsTTU3YmdfYjJCSDJFQ1VIdXFLNmZRQjV5dnRfazlqdElFU0xXUkdaMFVmM0dsQTdndFVFa1BlRVF6X3c1ekxJWi1XMlQ0NzM0UEZ6NVkxNUpzZ3BCSG9DYkQ5SjlkTVJLdjJMV2RwMFdmMDJiTVh4bkNGMkFEcWY4WTlwZE5n?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: Buyers lean in at $5.77, but AVAX still trades below key moving averages blockchain.news",
+   "published": 1796887810,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796888460,
+   "id": "2845774fd68f638f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a30dbceca1e07fbb": {
+   "title": "Polkadot (DOT) Price Prediction: $0.55 tests resistance as Binance futures flip tactically positive - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTkpTS3g3dzVnakY2RHgwYnk3RllBbnYyUGpqbjJPSmY4R09lLU10dnRDSFRCQXhvdFNoVTZKLWt3VmlZY0ZseWtQaUVlb0VETWpEVk1VbjNOTnRLcy16R25oVmI5ZUFKcTl6alh4WEE2NGZHNGdrd1NSRTVURnVmM2p6UURnWGJOaGZGaW14NjZWRGVUVFNRaFNJaEJFOE0?oc=5",
+   "summary": "Polkadot (DOT) Price Prediction: $0.55 tests resistance as Binance futures flip tactically positive blockchain.news",
+   "published": 1796887800,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796888460,
+   "id": "a30dbceca1e07fbb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "072f7e69217b9880": {
+   "title": "LINK Moves +4.53% Against Its Weekly Direction in the Latest Snapshot - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jbks4eEoxQzZ3d1duWk9YMDNzcDY5UVk2ZGFsaFFpa3lCekw4cS1rT0EwT0cyREczaXQ3U19CeVVfaVhwcVZRbWs3czlSTU45ajROUXJ5blJlNWNJUVVxeXk3d0t4Zy1pNi1Xd2NYMmc?oc=5",
+   "summary": "LINK Moves +4.53% Against Its Weekly Direction in the Latest Snapshot CoinMarketCap",
+   "published": 1796886180,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796888460,
+   "id": "072f7e69217b9880",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d180a915b5487130": {
+   "title": "LTC: a +4.95% Day and a -10.07% Week Point Different Ways in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEQ0cxQkQ2NE5iYmdKSHVUMEJ1aWxJRmw0ZThyQjdBU0pXaG1QMDZGMEE2RlF5SENnRkM3TWpMb3BreXJWazNLMk9OVk44WVMtQTVUb0hzNEVuRFVhSFhjSlg4NXktRFBWdmlwT2hhOW4?oc=5",
+   "summary": "LTC: a +4.95% Day and a -10.07% Week Point Different Ways in CMC Data CoinMarketCap",
+   "published": 1796886180,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796888460,
+   "id": "d180a915b5487130",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

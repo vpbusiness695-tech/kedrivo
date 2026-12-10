@@ -16,15 +16,15 @@
    "risk_usd": 11.66,
    "notional": 675.18,
    "entry_ts": 1796847060,
-   "checked": 1796887892,
+   "checked": 1796888460,
    "reason": "„Ripple sees corporate treasury and stablecoins as next wave of institutional adoption - 디지“; sentiment XRP −0,04 (24 zpráv za 24 h); trend: cena 0,8080 $ nad 50h průměrem 0,7983 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.37,
-   "last_price": 0.8126,
+   "unrealized": 3.96,
+   "last_price": 0.8133,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -3571,14 +3571,14 @@
   ],
   [
    1796887265,
-   2289.61
+   2290.2
   ]
  ],
  "next_id": 48,
  "streak_reset": 1796866500,
  "pause_until": 1796952900,
  "equity_last": [
-  1796887892,
-  2289.61
+  1796888460,
+  2290.2
  ]
 }
