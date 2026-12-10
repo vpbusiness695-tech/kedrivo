@@ -1,123 +1,5 @@
 {
  "articles": {
-  "89549508b1090316": {
-   "title": "Polygon Moves Salvador Mainnet Fork Target to Dec. 14",
-   "link": "https://thedefiant.io/news/blockchains/polygon-moves-salvador-mainnet-fork-target-to-dec-14",
-   "summary": "Mainnet nodes running beta builds would split off at the old fork block. Salvador lets anyone trigger the return of native POL from five blocked addresses.",
-   "published": 1796709767,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796710259,
-   "id": "89549508b1090316",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4e617ebfebb57224": {
-   "title": "DBS Brings Tokenized Gold to Singapore Retail Investors",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/dbs-brings-tokenized-gold-to-singapore-retail-investors",
-   "summary": "The minimum purchase is one gram of gold held in a DBS vault. The bank is still working on letting customers redeem tokens for bullion.",
-   "published": 1796709711,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796710259,
-   "id": "4e617ebfebb57224",
-   "score": 0.149,
-   "words": [
-    "purchase"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "522f609f235a6566": {
-   "title": "Dogecoin price: Proposed quantum-resistant checks pass fresh regtest tests - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUktORkxCNEIwX0c4MzRpeTlhejd6TF9GZ1R4YVNsSTRNaWxXakRMT3kyTl9CQ0RaNjMyd05KLTMwRm9oTXB4ZWk1cXFuTEtVcWZBN1BMUjBqdHBTTi1mNnBRUWFfUkNfZmd1S2hheXAwa0RET0FSeXg2ZFRNaGpLMnpGRUo4TEhiOWVJZjNDVDJSWmJFMzFXUHpfaUpWYUd6dEpDS2l5b08xNDZ0aVgxSVFsRTlSMmlrWGNvM3MzU21SVUh5MXVTN290RGVybENj?oc=5",
-   "summary": "Dogecoin price: Proposed quantum-resistant checks pass fresh regtest tests ad-hoc-news.de",
-   "published": 1796709739,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796710259,
-   "id": "522f609f235a6566",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f83545857ad431c": {
-   "title": "Santiment: Average Loss for Bitcoin Investors Exceeds 31%, Recovery Likely to Increase - Bitcoin Sistemi",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelIyUzNDWTA0dDFncnB4cGlaNGxKcGJlcTlIY2UzNk9tOXAyUDVEX01JVE9IcjBsenBhS1NyRGFyYjc0NjF3VjJySkhmbXdWczVzREpfSHlPTmhUbUlyc2hHOTNRVUltcC10U2RBeUhNQlUyX0tOTkdvTl8tY1MzckkzYUdYS3pKRXZudi1LczZEZGxhSjZxS3RtNGVZa3o5dzc0bHIybk9TZGxEZEowbGFaRWE?oc=5",
-   "summary": "Santiment: Average Loss for Bitcoin Investors Exceeds 31%, Recovery Likely to Increase Bitcoin Sistemi",
-   "published": 1796709788,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796710259,
-   "id": "8f83545857ad431c",
-   "score": 0.149,
-   "words": [
-    "loss",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9718515b24ea7bdf": {
-   "title": "EOS Falls 16% In Selloff",
-   "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-16-in-selloff-5072556",
-   "summary": "",
-   "published": 1796709782,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796710863,
-   "id": "9718515b24ea7bdf",
-   "score": -0.818,
-   "words": [
-    "falls",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b781295f1054a3c": {
-   "title": "US Spot Ethereum ETFs See $33.6 Million Net Outflow, Marking 12th Straight Trading Day of Capital Flight - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSWk9JZWtzdFotLW4tQXZicVdBakxkaGxqMXlUMXZEMmlCVmVfbW9icHQ5bHZKaW5Tb3o4NXV0UjU2djFHTkx0SkRIU253UnRiQXRGM3otaDkwUVY1SlRqMlpkdlBsRGtRd0R4aXBVRDNCcFRPRGc?oc=5",
-   "summary": "US Spot Ethereum ETFs See $33.6 Million Net Outflow, Marking 12th Straight Trading Day of Capital Flight BigGo Finance",
-   "published": 1796709900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796710863,
-   "id": "1b781295f1054a3c",
-   "score": -0.635,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8d027778d18b7f39": {
    "title": "‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’ - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdENIeTRUR0RrMy1MU24zUjJ1bGttUUxxOXFra2J5cGlUMXJBdnN6NENDajJvWkNTbVMtRE9ma0p1dERhU0gwX3hIX2gzV3BodUdYS1dTbUItSV9KNVNKenI3V0htc19oejEtV3MwTGFUVEpMZ1pfOGdPRkFFNW00SV9PSmd6THVKVncwX2oxeW9kanBzMWR6em5XNEQ5LW40d3JaVHNrZHFpclE3TU1wMFFUaWhhYkI3blNXVDZkVlFLWmdGR3d5RkNxNnhTQ1FmdU0wT3JtdnpNYkpqSGM4?oc=5",
@@ -1503,27 +1385,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9444cf4687f93cde": {
-   "title": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmNVRE51aHJNRERXaEF4cnpDQVZZOGdsUkZVRG9pYUwzRWJGdl96Y3pQTC1aa1IzZHFra2t3NHhnQ20tOVBkSnNfX1VfazkyRk9LYmlMVzVIZ0RIM3RPMGFLd0JUNkJTZkhlTC0zTVk2MHFXcmgxcGE5UVphalgxSHU0UlZFWUxhbDlrX1dlZ3JxZFdIbm92VmV1UTJGRWhGRlE?oc=5",
-   "summary": "BlackRock (BLK) Joins Bitcoin Quantum Security Consortium With Institutional Backing Yahoo Finance",
-   "published": 1796710200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796718672,
-   "id": "9444cf4687f93cde",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -28509,7 +28370,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6e25d959c9e9159c": {
    "title": "Cardano price: Foundation backs UNDP accelerator track - ad-hoc-news.de",
@@ -28853,7 +28714,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "13eb40afd9fd4062": {
    "title": "FOMC Meeting Begins as Markets Expect a 25 BPS Fed Rate Hike - CoinGabbar",
@@ -29215,7 +29076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "8e9caa53cbb01e80": {
    "title": "Gno.land Price (GNOT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -29434,7 +29295,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "605fa223540e22cf": {
    "title": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges - CoinDesk",
@@ -29849,7 +29710,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ffa01bb27ec305bb": {
    "title": "Can XRP also be frozen? Conditions set out by former Ripple CTO - 디지털투데이",
@@ -31269,7 +31130,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "133b75360d618c76": {
    "title": "FX Daily Snapshot - MUFG Research",
@@ -31448,7 +31309,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "665c6eec8672caf4": {
    "title": "Robinhood Rolls Out 24/7 Perpetual Futures Trading for XRP, Bitcoin, Ethereum, Cardano and Four Other Crypto Assets With Up to 10x Leverage - Howl.Link",
@@ -32915,7 +32776,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "980d02d197fa2f26": {
    "title": "UE Crypto platform launches free Bitcoin and Dogecoin mining, making it easy to earn passive income - Crypto News",
@@ -35442,7 +35303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "77c7f259a6bc3a46": {
    "title": "XRP XRP (XRP-KRW) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -37444,7 +37305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "06dc51aa8952c022": {
    "title": "Dogecoin price on Dec 9, 2026 at 9am EST Prediction Market - Robinhood",
@@ -37463,7 +37324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "c0fe0d288e1f539b": {
    "title": "Midnight Crypto: Could Hidden Trades Lift NIGHT? - Howl.Link",
@@ -38679,7 +38540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "a4f4d2d86ecd5b1b": {
    "title": "1 BNB to AMEP - Binance Coin to The American Party Live Exchange Rate - Bleap",
@@ -39762,7 +39623,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
@@ -44595,7 +44456,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "5fd9cc336a4a9ad3": {
    "title": "Cardano’s Leios topped 30× in testing, can it hold up under attack? - Crypto News",
@@ -48659,7 +48520,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "7869959eb15591c0": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -52327,7 +52188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "fe6942ed5ab0755a": {
    "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint - TradingView",
@@ -61034,7 +60895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 12
   },
   "2a5d6d95108eaef9": {
    "title": "Ethereum Security Upgrade: Vitalik Eyes a 100-Year Hash Plan - CoinGabbar",
@@ -61270,6 +61131,231 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4283782e5202ec2": {
+   "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000 - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUmpwMmxXTzZjNGhwZFdBajlFanNYbzFLbVVDdDBfYklWVWRvLUZmcEtLMTlwdzg2LTdOYm5DbXAxdDZLbkx3aGlUTS1ucFRmMElMczNqZ2oyZFVvNHI5VEJpSksya3A5RjJ3Z3R2Mks3VEstWXphaS1XS0xXWXViZGVoVWpVMVA4OFEwSDd6T1dSR3kySFg3YkY1Yl83Ri1Wc3RKUlRaY2E4TUFqdE82dU5wY0RBM0RuTVF5QktvUUs?oc=5",
+   "summary": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000 CoinDesk",
+   "published": 1796882634,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "e4283782e5202ec2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3660908afd7dcb38": {
+   "title": "Ethereum Researcher Urges Crypto ‘Bunker Mode’ Over ECDSA Fears - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3ZPN0FQemNtQW5lQXpzbFFjbnVBQ1ZvLV8weHE0YVhaanFsenVNMUtlSFB0b3BETUpOd1hfSTJtQnFPRWdQZGYzdDFpcDJsbWdqUGNZUVV0b21SbW4wc0l5cGNGYklJWHFVa29Fc29xcGJNeVRuNXE3RkZ3YVVHRWNkdkd2aXJxT2c5RnJzeDRMQ3FRdC1VQkhNWUVTX294MEJ1V2pR?oc=5",
+   "summary": "Ethereum Researcher Urges Crypto ‘Bunker Mode’ Over ECDSA Fears CoinMarketCap",
+   "published": 1796871232,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "3660908afd7dcb38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8def8b561f2c3660": {
+   "title": "Program Deployments and Upgrades Will Require sBPFv3 as Solana Mainnet SIMD-0500 Awaits Activation - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNHZtX25ONzJmSl9jWVdnbUFhaGhDVEVsSlN4bzAxZTRRLVlIUmpsWmhpWkZIaEo4dm1kQ3hWQjhHZ09RcjNGUmFCanRMUUg5NTc3REQxOHhqQnMxbG5LVEFiVW1Cc0lobGZpTFM2NTFqTjAwNEd4Ql84Ni13WGdHSVY1Rl9nOHlmaUdGU2JINUJIXzJOU0ZwckZIREU0Umo5U3JJUFlDWmIxcGJtd1pRejlmaHg3aHhEbTAxMUREdmVoejFrVXJTU1YzV1VlM3p3aW5QeE5CRHdPOE9ySWxoVl9OQWhjR0lsMUNuZGdwajRqOXM?oc=5",
+   "summary": "Program Deployments and Upgrades Will Require sBPFv3 as Solana Mainnet SIMD-0500 Awaits Activation TradingView",
+   "published": 1796870460,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "8def8b561f2c3660",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e496207107de83d": {
+   "title": "Solana Mainnet's Third-Phase Account Rent Cut Takes Effect, Bringing Total Reduction to 63% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1RRdHcyUjFyd0tQOWxoMndtd0lnbjZOazhYbnV0SHdURnVLb0FKbWU3d1dIUzRUVkVaRnU3aGRGZlhreGNPVFJvbkh2Y3NvMDMtQmVqWEQzSkp2bHA4Y1AyQURPcGh2OHh2WGZNWXA1YUg4T0wyYlN0bzVJdndnZmlIRlFRM0VocW40MHpzRjhzb052OUhpQVU4WmFHX05TbzZKZnlBbUljanpfYUVrazA5QjNjU0VpclEwM096UFhfV3BhTXBoRXJBVXVfUk1VNDBqbmtQX2xZUDBGb0lJZ2s0OHJxREU?oc=5",
+   "summary": "Solana Mainnet's Third-Phase Account Rent Cut Takes Effect, Bringing Total Reduction to 63% TradingView",
+   "published": 1796861400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "9e496207107de83d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8830be72d30a76d": {
+   "title": "Solana Price Forecast Stays Neutral Until $62.83 or $58.63 Fails - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkV0UHpoZ2FhdXM2emJpc1VrXzlXdGZRSVFqM0g3cDVpTTlwTC04eDJFOFlQa0FEZFdIaEpRYTZCclV0ajNZeG9XQThzQ1dSWVNiZDFxUW13a2tSSTk5RXhlRGFiYlBFVWFMTkpScVRLNEpwNHNRTElMTW42RFpzWW9Pa09KWmZsOWh1eHdR?oc=5",
+   "summary": "Solana Price Forecast Stays Neutral Until $62.83 or $58.63 Fails CoinGabbar",
+   "published": 1796882100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "b8830be72d30a76d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03dc8a08ee28b128": {
+   "title": "OP Labs Layoffs Hit Half of Team as Optimism ZK Upgrade Pauses - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41NkFuZ2V4d2VrNnNpeklvZlhSaG1qTTVVdlJpdDhzSzVRQ2gzdHVXZGUyRl9NSVVTdm9HbXVlTzNwdlJFcldudTgxaDRlNExqMHQzLTJROEU?oc=5",
+   "summary": "OP Labs Layoffs Hit Half of Team as Optimism ZK Upgrade Pauses CoinGabbar",
+   "published": 1796882100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "03dc8a08ee28b128",
+   "score": -0.0,
+   "words": [
+    "layoffs",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da814a5aaf2881ee": {
+   "title": "Cardano News Today: ADA Price Jumps 2.3% on 3 Big Updates - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjhhTVZIMjBySVVHcXhZWWROSy0wWE02OWVCT2tJSXJRMDBKcGI4V0VUclJodHhMUV9LMVI1a1l2YU85VjB4ZkRKc29oWEdwZkJ2bmZEdTE3T1B1dTZVMWNVVG1hMjZVYkFEQUFxaW0yRnc4TDVscFVZWENKV1dSdGxhRmk0TlNReXJVeWtjemI?oc=5",
+   "summary": "Cardano News Today: ADA Price Jumps 2.3% on 3 Big Updates CoinGabbar",
+   "published": 1796881980,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "da814a5aaf2881ee",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b77c7b3a44284942": {
+   "title": "83 Crypto Organizations Unite for Post-Quantum Security: What's Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdnJHZEhydVFocTZFZWIzeTBPcHNISUN3LWVoOVlOM0pxUFAtMVRBaDdGdXNkQnZfMFJLdG02RGZvWVEtV0M2V2M0TjBPbHR0UTdfRGw3NEZQWlVlS2ZZTHdwSDZJeEpIOV9oV21adkhtRksxektmU0RPM1V5dUVQUGpvOFpENVBhNGc?oc=5",
+   "summary": "83 Crypto Organizations Unite for Post-Quantum Security: What's Next? CoinGabbar",
+   "published": 1796882700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "b77c7b3a44284942",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf140d24ab3d8766": {
+   "title": "Digital Assets Fork: Could the HOLD Act Protect Crypto ETP Investors? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0psbG5iVjNtRVZmNllfb0JldDl1UFdDU1ZWVXpJaVdzODhsc2MyeEY2YlVTeGVNMWRtTHZXdDZGZFpkU2wxVWNaVU5xOVNRS1RIdzdQbEpSb0FtZjl0b01NZllqam02ODRKWEVkSGQ2ZFIwbDYtUGM5ajQyRnpZVnl4R0JUck00aXc?oc=5",
+   "summary": "Digital Assets Fork: Could the HOLD Act Protect Crypto ETP Investors? CoinGabbar",
+   "published": 1796882400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "bf140d24ab3d8766",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd62a0d0034ff18a": {
+   "title": "Cardano price: Developer Experience Hackathon scheduled to begin with USD 20,000 in prizes - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWnRqbC0wZ21zRGtDVUdKcUFzQW9UZ1RiaVZGYWNmb0VDMVJYTXVtUTFZR1dudURSYmY3bDZZZG80ekFSdXlhLXRsUWdoLUZVZENFX1JqbndkLUtGbUpvSHNOalFvd3hYZG1fRkVEcngxc0E1X05qdDladDM3WDJOeld0STAyUzhTaWZQaHNpRGgzMVgwM2JLUkFiNXdycjhxLURWOUpyWmpWdTVBcVNkQVJsb3A3UTdrVnFEN1B5VXRDclg3ZUJ1SWFaekc2RTZxZDlQNl8wS1VCVU8tbm9EUzNUMGtydw?oc=5",
+   "summary": "Cardano price: Developer Experience Hackathon scheduled to begin with USD 20,000 in prizes ad-hoc-news.de",
+   "published": 1796882662,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "bd62a0d0034ff18a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "942a745f7bd0d02e": {
+   "title": "JINGDONG Technology is testing supply-chain app... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yRlIwQWFzUHNBMFAtUXY3c0plREpLMlRIOGdzNnZCbmpXeUFsV2JHMjNtNWhqUXIzSGUzeUZ4djc1eGpLd2pSYlpxQUVVN0xYb2ItSW1haDEyREFsellHUVo4aFlsbEdmNE92emdlQ0wxQmRRcDAzOFJsMDNCaVE?oc=5",
+   "summary": "JINGDONG Technology is testing supply-chain app... Pluang",
+   "published": 1796882482,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "942a745f7bd0d02e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8eb65a80d19f2c83": {
+   "title": "LitVM Testnet Reaches 22.49 Million Addresses on Litecoin (LTC) Layer - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lUUhLYWJhc1kzTTM5aDFPWGI1Q1cwYjNFc00wdDFxT19QejJJZXk3d2NHaG84cUNSNHdid0NubzRieGRGVjhmM2dvbURNMHgtWDM4Q0xyZ2RTZw?oc=5",
+   "summary": "LitVM Testnet Reaches 22.49 Million Addresses on Litecoin (LTC) Layer Cryptonews.net",
+   "published": 1796882355,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796883060,
+   "id": "8eb65a80d19f2c83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
