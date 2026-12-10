@@ -1,43 +1,5 @@
 {
  "articles": {
-  "61db0fbbac2602f6": {
-   "title": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa29kd3Rxb0dkSk5wWVVVWUxqck9ET2pscGVzTG1pTzR3a3NhWlRILVQ5QjRXSklENjJjWjJxNXpaSS0tUUJKZHRveVI3QUlsY2tqV3NRZnRfRHByT3BGUjFoeWhMNWFtUmxZaUF1dGQwZURTSXZZWUtJUW9Zb3VfaGo0cUtTdmhmeW54ZGR1X3FFR2RaOGFGSk03Unl1dWFFekJxWEVPOTFiU3pKLWx2YWVOVQ?oc=5",
-   "summary": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today The Motley Fool",
-   "published": 1796721301,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796722273,
-   "id": "61db0fbbac2602f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "184679ae8fc7abb8": {
-   "title": "Cardano Price Prediction: Can ADA Clear $0.1500 as Hoskinson Lays Out Cardano's Quantum Plan? - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGt2N3NWUnp2YlA3aGVDUVowM3FOd0xGR196cldlQnhNTElQdjRFS0ZodUhJVzBqb1RGRTlkeURldmp4S2Vub2dyWTlhenc3VGNMQ3Q4TEsxR05MbTlJSWlDYUFaa0hUTlNrQWlwOGtnUmtaUTlVOXRzekQzWW5ZelZIUmJ0X2taVnZwN0NjU2I1NjZVYUNKYVFwZ0RxRzhMV3htRExWbzRRMnpkVFI1Z2Njcjc?oc=5",
-   "summary": "Cardano Price Prediction: Can ADA Clear $0.1500 as Hoskinson Lays Out Cardano's Quantum Plan? Coin Edition",
-   "published": 1796721300,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796722273,
-   "id": "184679ae8fc7abb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "43bfbdd369e276a3": {
    "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWS14TXFMdVdwT2pqOFhFMm51ZmFPTmstaWJlZldOUHBnUkdpVThqSWJHTWtQTWkyYWFIMW0xQUNLVmQzOHVIOUZXVEM3d1hXR29LcjFGNldhMGtiVzVzWE0zaUFlck1aSGxteDNSUmJLcmtORnNEMjE5dUZQeGtxd3NtcXRFclEzSVZmbWdZc1Z5dFk?oc=5",
@@ -109,25 +71,6 @@
    "id": "a759c9f4b2efca14",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d01aaa214a1e7a59": {
-   "title": "MemeCore Price Forecast: Can M Keep Its Sharp Recovery Going? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb25VTG1zQm9yWm0xeHUyV1p6a2k1RmZvV1BXX2FWQjVHT1VMWUV3XzZNeFhTVEtjcnphNzBVLTlIRXlWeXVNd3IxRWxCbUxvYUpLT2lmY1hPMjFQMjRqUmN0R1ZwUnVnZFFBS2FybW1uZDgweFpwak5sU2tJa19Jdkx6dUtZMkU?oc=5",
-   "summary": "MemeCore Price Forecast: Can M Keep Its Sharp Recovery Going? CoinGabbar",
-   "published": 1796721240,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796722853,
-   "id": "d01aaa214a1e7a59",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -567,25 +510,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "1fcae74006e7e654": {
-   "title": "USDC Treasury 在 Solana 链上新增铸造 2.5 亿枚 USDC - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nZXpPaUNfQ00ySU14RWdnZDl6dWp6VGNXVnV4X2UyNUJ3dEQzUnFMbzBjWHZWajlEdGxnV05vTDZEaU5tLXRaZzRsYWRienJxWjVpWjlhS2l3QTdJNWxhVmhEYl9yakZDZG9zR0xCNFEtVF9rZW8xaTVfNXZxcGM?oc=5",
-   "summary": "USDC Treasury 在 Solana 链上新增铸造 2.5 亿枚 USDC CryptoRank",
-   "published": 1796721254,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796725258,
-   "id": "1fcae74006e7e654",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "826d3f82a445f5ec": {
    "title": "Solana Infrastructure Provider Latitude Reported a Security Incident - Incrypted",
@@ -15701,23 +15625,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "8e5e179c6242c01f": {
-   "title": "Gravestone Doji: A Rejection Signal That Needs a Location for PRIMEXBT:BNBUSD by PrimeXBT - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnBBRy1Xd0NMZWRicnpkM2phbUIzdmVXZkI5TS1nOHdnbjNURVJESHNTNlcwX3F4c0o5bGVLcm9CbzlPdkVlZzJaLXBicHdWaDlyaDZLLWFYZ1NaNVVWSm9yMTRYZ2hGNzVRVzBEYmhFelpTMWYyamZWQzdWWExuR0FFY0VjZFZPQklVajdEd01wdy1iSlc4XzB4OGNWOVdMbXVxLXF3TzZ2aXc?oc=5",
-   "summary": "Gravestone Doji: A Rejection Signal That Needs a Location for PRIMEXBT:BNBUSD by PrimeXBT TradingView",
-   "published": 1796721392,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "8e5e179c6242c01f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c48fbe2c62497b45": {
    "title": "Robinhood Launches ADA Perps! Charles Teases Cardano's \"Post-Quantum Ouroboros.\" | Cardano Feed - Howl.Link",
@@ -58922,7 +58829,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fbae10b52d85d83c": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 support is in play as Binance derivatives lean long but momentum stays weak - blockchain.news",
@@ -60117,7 +60024,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e548f2d7a8df0c9a": {
    "title": "TikCoin Quantum-Safe Encryption Plan: What Is Confirmed So Far - CoinGabbar",
@@ -60544,6 +60451,65 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "673032005bf8c13b": {
+   "title": "Spot Trading Tournament Season 16: Trade to Share Up to 400 BNB Token Vouchers - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMUdQaEJUTlFBUnhBaUg2dlIyaXBaSndEcGNNSUJmcTF5cTFqNGRJV2Nla2pfcFNFTV9oU0dpTXl5clBSdHdzMDFkNmg1N0Q4bFFBQ3l1akFVc1ZHX1l4UDNkaEtRYTAyYjJhWjAtSzVub3BMYkhYUS00dTY0Y2V0Ql81QUhPUGc?oc=5",
+   "summary": "Spot Trading Tournament Season 16: Trade to Share Up to 400 BNB Token Vouchers Binance",
+   "published": 1796894047,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796894468,
+   "id": "673032005bf8c13b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c58619cd9e8923ad": {
+   "title": "Zhongji Innolight Tokenized bStocks Price (ZHONGJIB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzTmhuemdZTFpaOTltcnJBVTY1bHNrNld2Vk5IdmttUVBBdVJicFMyMzhtWVhTXzNJS3dmRkV3YmtVcEl2VGNSNEkzcUFPWkVWVnlneWRjengyRVUzRXd2anRKdVJUbTNManp2Vjc2b0cxd081MnI5UWM4cw?oc=5",
+   "summary": "Zhongji Innolight Tokenized bStocks Price (ZHONGJIB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796822940,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796894468,
+   "id": "c58619cd9e8923ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9bb615f0282a10b6": {
+   "title": "DefiLlama’s Quantum Tracker Highlights an XRP Advantage Over Bitcoin and Ethereum - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMekJnbDZSUlNQLS1GSmFZS0lrTXdySi1GZW4tZERhbHdwSTFUTl9VeWhzekkweHgwZGhN?oc=5",
+   "summary": "DefiLlama’s Quantum Tracker Highlights an XRP Advantage Over Bitcoin and Ethereum Howl.Link",
+   "published": 1796819491,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796894468,
+   "id": "9bb615f0282a10b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
