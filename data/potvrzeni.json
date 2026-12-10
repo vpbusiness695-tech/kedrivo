@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1796913659,
    "until": 1796920859,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796918400,
+   "confirm_price": 1457.17
   },
   "LTC-short": {
    "coin": "LTC",
