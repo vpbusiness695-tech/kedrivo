@@ -1,45 +1,5 @@
 {
  "articles": {
-  "093203187c5784b0": {
-   "title": "Yuga Wallet Holds 142 Million APE as ApeChain Stays Halted",
-   "link": "https://thedefiant.io/news/hacks/yuga-wallet-holds-142-million-ape-as-apechain-stays-halted",
-   "summary": "The Ethereum wallet holds enough ApeCoin to cover the Dec. 2 bridge loss. Yuga’s CEO is targeting a Tuesday restart, but ApeChain’s NFT staking withdrawals remain blocked.",
-   "published": 1796719610,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796719859,
-   "id": "093203187c5784b0",
-   "score": -0.149,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7320ac1ec038df9": {
-   "title": "Latitude.sh cyberattack puts Solana infrastructure at risk - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGlVc0lfVl84U212cGxJNWN3NUswOUFhZkVDS3pIVW1rYWtsUHMySVN5aWoxRGs1ZDQ1bUE1dkhOWFEtOTNLUFZRb0swcjBxTnRzNjdZVk1DZW9iRHNkb2s5MzdQY1hQN1VteW1WRlVVMWltQm03VVhHTkJhcWUzSlFUUVJrZVVVQ3Q5RGpUSFc?oc=5",
-   "summary": "Latitude.sh cyberattack puts Solana infrastructure at risk Traders Union",
-   "published": 1796719285,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796719859,
-   "id": "e7320ac1ec038df9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a43c84c3f5cc5351": {
    "title": "New York Times Sues SpaceX’s AI Unit Over Grok Copyright Claims",
    "link": "https://thedefiant.io/frontier/ai/new-york-times-sues-spacex-s-ai-unit-over-grok-copyright-claims",
@@ -58,26 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1bbf7f9da94dd67c": {
-   "title": "XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzdkcXJzd01mWUJic3JDM3M1NnNJdXBsMHduRHBGckE2anpEV25HdFRDQi1DQXNTUlhHaHV3VmthdGVudGJZckZTSHZzbnhTTzJEb0Myc09wVHZQb1E5bVpvdU53ejdWQlc1UVpHWFdxcDF2dXNpS09xbzZXcUszSEpLcVBuTTZzeVVZYlBZWmxhZTB0SHRXdno1X0U?oc=5",
-   "summary": "XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table Bitcoin News",
-   "published": 1796719315,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796720486,
-   "id": "1bbf7f9da94dd67c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3b4b1aac3f84c3d8": {
    "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
@@ -28969,7 +28909,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "31793abd09712a0a": {
    "title": "Solana News Today: SOL at $60 as Banks and Payment Data Gain Attention - CoinGabbar",
@@ -49673,7 +49613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "20485ef9299ddded": {
    "title": "Ethereum Price Prediction: ETH Risks Drop to $1,000 on Upcoming Economic Data - Yahoo Finance",
@@ -53569,7 +53509,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "658aefffbf67aad8": {
    "title": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53996,7 +53936,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8575740f6b1203f3": {
    "title": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? - Koin Bülteni",
@@ -55761,7 +55701,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "49aff28259d56c10": {
    "title": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount - SuaraGarut.ID",
@@ -59515,7 +59455,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "fbae10b52d85d83c": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 support is in play as Binance derivatives lean long but momentum stays weak - blockchain.news",
@@ -60386,7 +60326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f80d5c1e47968ce0": {
    "title": "AVAX rose 1.26% to $5.77 in 24 hours, while its price remained below key moving averages. - Pluang",
@@ -60802,6 +60742,97 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "7f2571323ed47b01": {
+   "title": "Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZF91Yi1INHh3WVlhX21QcTFtRmhmNER3T1BES21wa2ttUFRHOUNhY2JBU0VBTi1VUWpyUEZYRlEzeVhUQXd4aWN0QlZPcVRDVlhOejcwX1dXU0RqeTNyb29JbXZ6R2pwSTZrcVpNUXEtUFRQaGw3dGprMFNsZlZHNFk1OUY1T1lucUhRS29FWkxpZ0pVWmtTTVdvTTZTRlVvdzhTSmp2cXptZHdjUWx2dVZpNmdHNzItOHNUcHpRR3Ftb00?oc=5",
+   "summary": "Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges TradingView",
+   "published": 1796889703,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796892663,
+   "id": "7f2571323ed47b01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7311cbb8b2e2cf64": {
+   "title": "Buterin Proposes SHA3-384 Hashing for Ethereum in 2027–2028 Overhaul - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQU5uWVVraVluSHZGOVlHUUhVR2N4OGxPV3k5YmprQUc2ZTE3eWRYQWN2U1FGRHVJdEVJSjZyNkhnSUdGOXA0SVV2ODItTjRucUxJaGJhdlZuRXduYmJCQjJXeXpPdlFpTWVxOVR5OWxnSnJfcXdEb1VOU2xILS1fa1pBdEEzMUkwZDJhT1FZUUhrNzVRV0VZQnplRQ?oc=5",
+   "summary": "Buterin Proposes SHA3-384 Hashing for Ethereum in 2027–2028 Overhaul PrimeXBT",
+   "published": 1796889705,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796892663,
+   "id": "7311cbb8b2e2cf64",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f61de956f4dde73f": {
+   "title": "Trump News Today: Slams Fed Over 25 BPS Hike, Demands Rate Cut - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHM2V3NuMjdxUHVQcUkydmVjcDNQR29lMW1lOHAzMGJKQ1BpTzV0cU94bUJaUGIyRXN3LVFLQnR3SUNBdkgzVk96RS03RlJ6SmxvNU02aE90Ri12anBXVVBGMk1MZDYwc1duempsU3BfLVVDNlItR0c1Q1dPam5rQXRn?oc=5",
+   "summary": "Trump News Today: Slams Fed Over 25 BPS Hike, Demands Rate Cut CoinGabbar",
+   "published": 1796891640,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796892663,
+   "id": "f61de956f4dde73f",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bb92a8ee751bcb6f": {
+   "title": "Pi Developer Console Brings AI Agents Into Pi App Building - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zM0RlajN1RGFvN0JUREJVNzdCWnN5bVVBR3R5VGdXZk1XNmJKSDRZcjByU2RzcXd2YUdPY2J3VXZOZHM1UFlKazNGLXJhcFl3TGlvRFpORjZsMHBkM3lacThOcnpnbHU5YWJfeQ?oc=5",
+   "summary": "Pi Developer Console Brings AI Agents Into Pi App Building CoinGabbar",
+   "published": 1796891760,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796892663,
+   "id": "bb92a8ee751bcb6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1e8d2436029758c": {
+   "title": "Predict.fun TGE Set: Binance Alpha Trading and Airdrop, What Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmllQlo2MFVJNHlialoyVV9kWFNKUHpYemZDaWluUFUwUlYzYUdoMERtamQ2MTNwUFZtb2kwN3ZwQnMyalU0OURZcUFrMlo0Xy1UTVJJVjNoczNWVnZLek8wYU9XaU1tQWtkQXUzOUtNeHZtSk01bF9QMmZic0RNUWlKM0tXY2FlSi04Tl9ybw?oc=5",
+   "summary": "Predict.fun TGE Set: Binance Alpha Trading and Airdrop, What Next? CoinGabbar",
+   "published": 1796891700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796892663,
+   "id": "d1e8d2436029758c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

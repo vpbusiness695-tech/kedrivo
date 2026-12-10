@@ -49,12 +49,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796865660,
-   "until": 1796872860,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796892663,
+   "until": 1796899863,
+   "status": null,
+   "trades": []
   },
   "DOGE-short": {
    "coin": "DOGE",
