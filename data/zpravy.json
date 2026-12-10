@@ -1,29 +1,5 @@
 {
  "articles": {
-  "734ad0a22b50bf66": {
-   "title": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps O - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWxteHJTM19Fam1Kb1FlWWJSTmR3RXNDc3oxX0NjaUhoUW5aWVRVbW1RTEkzSThmVXY2RkR5bFdRaEl0Z0oxTWEtM0s0TVdsUkVJUlIxNUJmM2hDNHVwQXdoUTFvbEZ0aWVBTlEySDJrXzVad0kwY0pXSEVRTjJ5Zi1PN2xaMmtaUlZyV2dPejdSS2FieHctNk0wUzdIblRQaUFTS0tnckJpcTg?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps O Benzinga",
-   "published": 1796694892,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796695106,
-   "id": "734ad0a22b50bf66",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e31fed0cdb8f8243": {
    "title": "Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTjVpT0xuc3BnMDhpUmZOa3pCSXBUWDBhbDNPN0Yzd0taZ2tiVmZsbXV4akwzNTlGMG9TUWpldVBPcC1kOC1RdWtZRXJOUktLV25MSmRfR0FwQQ?oc=5",
@@ -226,31 +202,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0f98714a65f670ca": {
-   "title": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a ‘Meaningful’ Relief Rally - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRERubTJBSndsUHNldzZtZTQ4bE5YRFp6TS1YOWdzOUF0V2FLdEVZQVVyQWpMSUd6R3NUX0V2TXpwQnVSRnUxZWlMMWhTdDlyWXcyMHQ1d1VWOXdWMFdYY2c5NDVBdXVjbW4wNnBXTVgybUtkb0VLajZMQ2hNRDhQaTlnV2N6YUdjU2hDY2hqQ0RFSDFDOEFMalQyazNJTVBGc0dadjNFU1hkbjFxZlppdnZCVWxTclBFcms0dGUtUGNHNHdlaFhnVUdKWnYwVmhJSHRCS25nRjNQRVRrMm8tYkFmaVBRRGlwZDVGVC1hVTlpZkRhd0hldmJwOXlDU0ZDay1NTUozU2hGdXNqWFVpa0pZMV9MTVpRREpDdzdSb20wdw?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps Out Path to a ‘Meaningful’ Relief Rally TradingView",
-   "published": 1796694840,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796700053,
-   "id": "0f98714a65f670ca",
-   "score": 0.929,
-   "words": [
-    "rally",
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -689,27 +640,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "d22bbbed1893bd67": {
-   "title": "Bitcoin Rebounds Sharply After Four-Day, 30% Rout as Musk's One-Word \"Yep\" Backs the Compute Narrative - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Zb3A5NlNCeXBSTzB3VnU1b180OFZfdEtFMkFydlZwRm02NnRQN0JMMktkX2pDN3ROaGF3am50QVFMWTZmZERiYnRUaGxyOVhpQ202eEpkM0loZm9tYnhWUExtcm1KVWdidWVvR0J6RmZIMUlBNFE?oc=5",
-   "summary": "Bitcoin Rebounds Sharply After Four-Day, 30% Rout as Musk's One-Word \"Yep\" Backs the Compute Narrative BigGo Finance",
-   "published": 1796694960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796704273,
-   "id": "d22bbbed1893bd67",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "bf12d89d75370a07": {
@@ -3636,25 +3566,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c794cf40840de83": {
-   "title": "Chainlink Moves to Counter AI, Quantum Decryption Threats With Full Quantum-Resistant Cryptography Rollout in 2027 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50RkU1S3NuOS10a2I0bmFDd2pxNFBEWlBvTXJYaUFXMFc2SlBfLU1EVW0xT0M0al9uMVZQcmdzMUlPYmJpY3dnVXBnOHVkN2RwRVBaNU1DUUlMSWcyWnFWa0xYNmJBd0xNVzhyZGdWLWRha0QtYVE?oc=5",
-   "summary": "Chainlink Moves to Counter AI, Quantum Decryption Threats With Full Quantum-Resistant Cryptography Rollout in 2027 BigGo Finance",
-   "published": 1796694900,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796716889,
-   "id": "8c794cf40840de83",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -6621,25 +6532,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a41118f0c653361": {
-   "title": "Solana perpetual markets saw $306 million in li... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0ptTDdidHRGdUtjODdJSE5IamhOMzdZZFlUalRsZmV0VHVqSHpFWTZOejlXTWlqT2FRdDlkQjRlU1N1SFZXZ09lekNkWnRJN21TT1RDWjVWak02OGtpZkJKS1lzM0hPUjJmejZpYmZ5bUczZVBlZW5JX1p3d3R6LVpFeTdnNGhRVzdaNWpodzhVUQ?oc=5",
-   "summary": "Solana perpetual markets saw $306 million in li... Pluang",
-   "published": 1796694825,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796727692,
-   "id": "3a41118f0c653361",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -61520,6 +61412,46 @@
    "crypto": false,
    "big": false,
    "cluster_size": 8
+  },
+  "5374e3cf919dc38a": {
+   "title": "XLM Would Trade at $0.21 if Stellar Matched Dogecoin's Market Cap - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUFmd05yYk5aUHVUNktlR1NWR3NYbVNyMHExN25lbzhLTFdNN0tHVzVfQS0wS1dxOW41V3NDblZMRGY0V1U1ZXpNT3A1c1NSd0E1TlB3TTcwRm1jUC1KSEpRNVNxQ1VMY0xGczdrZjZfczRmRWZzZV9kbGplelBjQjQ5c3B3LWNhVXFBWHk5eGFwdmFQYTRJSTY2dko5dw?oc=5",
+   "summary": "XLM Would Trade at $0.21 if Stellar Matched Dogecoin's Market Cap CryptoDaily",
+   "published": 1796844600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796868090,
+   "id": "5374e3cf919dc38a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75867bba55f498cd": {
+   "title": "Crypto and Options Fraud Kingpin Faces 20 Years in Prison Over $62 Million Scheme - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVotaWc1cF9wbExVRi1xcG13SndFRGFwcngzaEVXbnMzVFNsVFZEa2NJeWlpd2JwNEdmVDQ3SGh1NEZyVm1VQzBidVpCdklJNEdiMXFaV2JzcnV2TVRGNFZaV0txdkV0WTVhdGdmWlVCSnJCX2hBeXk5LUttOExodmhXQ1dVZmJqR2pXeEdJMFU0U3FKRk9YN2E4bnJIdHl0dDA1R3BkZHA3WndmbUFnMHU0NjNqZkNpeTBnT2V5alJ4Zw?oc=5",
+   "summary": "Crypto and Options Fraud Kingpin Faces 20 Years in Prison Over $62 Million Scheme Bitcoin News",
+   "published": 1796856900,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796868090,
+   "id": "75867bba55f498cd",
+   "score": -0.905,
+   "words": [
+    "fraud"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
