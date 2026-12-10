@@ -1,163 +1,5 @@
 {
  "articles": {
-  "79aaaa3b8b49a15a": {
-   "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
-   "link": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
-   "summary": "Bitcoin Magazine Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets The Labor Department finalized a rule easing 401(k) access to cryptocurrency and private assets, protecting fiduciaries who follow a rigorous investment-selection process. This post Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets first appeared on",
-   "published": 1796744147,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "79aaaa3b8b49a15a",
-   "score": 0.197,
-   "words": [
-    "easing"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "eccac40fe7f2eddb": {
-   "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
-   "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
-   "summary": "Microsoft president Brad Smith is calling on Washington to act decisively on AI regulation and not to leave decisions in the hands of top AI model developers.",
-   "published": 1796744220,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796744461,
-   "id": "eccac40fe7f2eddb",
-   "score": -0.291,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c6e098a11bba75d": {
-   "title": "Ethereum Price Prediction: How High Must ETH Rise to Overtake Tether Again? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW1zNEFOTXlnVkotSnNOQ0RLYkNraDVZczZXS2dqNVNOdUkxVC16OFAtRWt1NE9RZFRLcE1NN2FsQl9qOGUzbVFsS3FFemxGOHZLUG1SLVF2SGhadWNlbzl0Z3lhZ1VuQ1k4WU91eUZlTU1DUENCRWlVX0g2MEhHdXFIRmxocENPNm1aUjduc1dzNTg0UndIWkphLXRFNlk5Mjg0?oc=5",
-   "summary": "Ethereum Price Prediction: How High Must ETH Rise to Overtake Tether Again? Coinpaper",
-   "published": 1796743976,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "0c6e098a11bba75d",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d8e90aaf041d85b9": {
-   "title": "Monero Price Prediction: XMR Outperforms Bitcoin and Ethereum - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV09lcmFHbDd3LUZWLTZnZjlWY0FMOGhvRzBPb3BtRFBQeFdXZVZVUGRHZ2lsOEpFTnFJNTdiMlBEZ2JQdFlHSUZVUFdzUXRScTNWV2FUcGxwa2JnbXVGRVVEWjlTM3VUbm10ZV9oUENLVTRKb0doS3FvbWROVms1NUZsZzhZalA1OXBvMzFNcVJUQQ?oc=5",
-   "summary": "Monero Price Prediction: XMR Outperforms Bitcoin and Ethereum Coinpaper",
-   "published": 1796744316,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "d8e90aaf041d85b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e7d9a48d0c5f3973": {
-   "title": "Tornado Cash Net Outflows Reach $55 Million After Ethereum Cryptography Warning - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb28wM1hJaGp2Rm12X0tKcmFJTE1TcGNiclBBeXhPV1g0Slh1U1VjblVwR09HTEN4ajFHemJHLWptS0tUNVdRUlREMFB5VlQzaGM3OUo0NEI5N0k4RXQ1SEpRNDJ2cE53OVB0LVV2NzNUMVNHczlrM1M0YWxHTGJZU3BYdlVSX2ZvYkdSUWdVQUZGamhSamlJSXJGaFVmVGlpUzZ6WVZ5MA?oc=5",
-   "summary": "Tornado Cash Net Outflows Reach $55 Million After Ethereum Cryptography Warning FinanceFeeds",
-   "published": 1796743975,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "e7d9a48d0c5f3973",
-   "score": -0.874,
-   "words": [
-    "outflows",
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "45686753d9dc9fe4": {
-   "title": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1Q3bUFwWWhTZ1BwekFuZlo5MUdfeGFfYkZOaVZNQjdRaEFsbklRazI0alEtOG5CLXkyV1FZY2NLdGNfYkxpQTFoajJHc3E4X3pPU2VPbTJHd3FyeFFRN1hIaDlpSUJ0MmJONzF6WkNqTVN6VEQydGNjZGcyLVVvOEUyNjNlR3E4Q1VJcmltOWh0bkxSWVpBRUV4bjNSTzllRWNGcUtRejRycVAzNlZ6RWoxUnUxQ2RMaUg3c1FMb0UtTlRKNVZ4ZC1vTmhjTW9GWDh6WFdUYTliZFJyQ3VXLXhXUGJIOU0?oc=5",
-   "summary": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update www.tmgm.com",
-   "published": 1796744104,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "45686753d9dc9fe4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "bc6d59295d3d0532": {
-   "title": "SEC proposes broker-dealer custody, net capital, and stablecoin haircut rules for crypto assets - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUxPeFpuSUpaU0JQNk81LUstbzBWTEx2dWZGYUNRSkxsYU1qdlROOXVNdk5RckR6UFo4U21qcDNqVnZfOTFZWHBHVnpOaUJNOXV2V0RRYkVOaFlmaEVnZHNqcjRkLW1PeV9CcWJkSm1SYVJ2eXplZkx4ZVZaNXhsdlZVV25oSXlmMG5BbjNydmhuc21UejZvRHFhdlhYbTNYbU50RWwwTWdmcFFpNVJ5VlFyNzg?oc=5",
-   "summary": "SEC proposes broker-dealer custody, net capital, and stablecoin haircut rules for crypto assets MLQ.ai",
-   "published": 1796744230,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796744461,
-   "id": "bc6d59295d3d0532",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "28e4b332fd36c66a": {
-   "title": "Labor Department Finalizes 401(k) Rule Clearing Path For Bitcoin, Crypto And Private Assets - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EOE1kcWhncFFib3VndlVsSXQtSmV0VGtUZjZlMTE3S2VXSkJBRlFJOE9reF90RmU3ekw1WG9MM2E4S1ZDSTQwSDFrV3pjZFp0QXNXNW1PZTY2eWlNNFZTMm5QSm5SQV9UWkNDeXZVbE1ERUVKVUpSNWhUdw?oc=5",
-   "summary": "Labor Department Finalizes 401(k) Rule Clearing Path For Bitcoin, Crypto And Private Assets Bitcoin Magazine",
-   "published": 1796744286,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796744461,
-   "id": "28e4b332fd36c66a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "ccc5dcc692059e81": {
    "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
    "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -274,23 +116,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "3f214f5c9fd767bd": {
-   "title": "SEC proposes rules letting broker-dealers hold crypto for customers - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSlh1YUMybE9HLU5KTGdiNGF0dlpaR3J2bEQ2ajg5MzJRVG13Ql9SdHRvTERDaXl1cUdpU3ZUdzdkdWp1bzhhNVZSaXh3STRYMTk5TjlzVXBRTzhGTTFrLU9IRG9VRzltTWVoQUlGcDVVQnhTSXVueVJUckhnMWs1WA?oc=5",
-   "summary": "SEC proposes rules letting broker-dealers hold crypto for customers Crypto Briefing",
-   "published": 1796744370,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796745059,
-   "id": "3f214f5c9fd767bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "fd96ebe6c3bb1fca": {
    "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
    "link": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
@@ -351,23 +176,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "eb6278ef39d1b89f": {
-   "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQblg5MXAxYVo3NVBDaFJvLUNZdjdLQVRyamlUbFl5S3YxUkJRODJHd25YMXVLVldsUmxtZllpZlBYMHJFVG1JZU1vdkdTRFVWcVRxcWxzZnJKVS1kVlJTNktjQVplenBidkpSWkRqR1BBay1GOEh5Y012ZFdRa3JxbkhuUnUxQ1ZKTS1FeW9ZbHRkV3haN3E5Sk1ZZEtEUm5xMDR2SVE0LWdIWnI4dWd1WjIwSkRYY1M5MGhyd2hBYWM3U3NGLU53NWhiZnk2RFAwY3l0RVVwaW9hUW8zZmFyRGswdEJLMnhCaTNRa0VjblBaSUNYbS04?oc=5",
-   "summary": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks The Motley Fool",
-   "published": 1796744102,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796745689,
-   "id": "eb6278ef39d1b89f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "921d43645f619998": {
    "title": "Bitcoin Exchange Reserves Return to 2024 Highs as Fed Rate Decision Looms - BigGo Finance",
@@ -602,23 +410,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a63bce0e42075590": {
-   "title": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWFkZ1hXVloySFVkZ20xS2s1Z2I5UzJZTHdJa1pUazBtRmxWMEE0eE1YSjNwempramF1a1FQSHdjcVVVM2daMDBQRnZvRmFmbzdXOGZ2eC0xcV92WWdiNXdJM1ZzSEhLVmN0QjNvWXN6Z2tXdDVYRnVTMDlYMXUyZzNGaGRudTRmcXJvVjZpSkpURldIam45VVZXcW1rWnBGTEZsbG5MX0ViaXVWWmFqdUxfMEVSZUNt?oc=5",
-   "summary": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today Benzinga",
-   "published": 1796744415,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796746259,
-   "id": "a63bce0e42075590",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8afd3f3778ca2004": {
    "title": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals - Yahoo Finance",
@@ -1597,23 +1388,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fcd7b70afa09c71b": {
-   "title": "U.S. Securities and Exchange Commission Proposes Broker-Dealer Crypto Rule Changes - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYVEtYmMyRWlOZDJGRzV4OWxWejd0UGt1Tk5ZOUEwM3JFWTJ3blhfODdveFNuWDJyUE5mdm5tOF9VNGZWdlRJQUU5bGwtakNaaHFzOEhVOHVWVlBKanR6ZWFvdldCYzZaZjRwejBzRDZlbW9wQ2NmNjZpaFhveC1YbW1JbDE0Snl3T3hqVEJyZk41dTZKeXIxV3owclVwdVZ4azJzY1ZLNW5RLWl0QXlSY05GTzZ1QWt0VzVDM3N4N2pVMV82X09DYlBieS1sQ0FGMXdxRVRQNGJGZnM?oc=5",
-   "summary": "U.S. Securities and Exchange Commission Proposes Broker-Dealer Crypto Rule Changes TradingView",
-   "published": 1796744040,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796749849,
-   "id": "fcd7b70afa09c71b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3192,25 +2966,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "099fa76bcd386cea": {
-   "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmprM3FmUUFqdGJ4ZXZLUjlucl90N0NvNzR4SXV0UEhudU9ILVVUNTRYa3lQbVk1ZXpuS0hESGxvYW9GelhOeGhXcEdWS1R0bzhvUm9Bdkx3T0VUXzV6dWV0THdyOXdveUQ5UUozRmM4M3l5MEpyVXNCbGpLMUtxd3oyalp6MWxvMy0wUEkzcU8zbDFsR1hJalhfTkxSZlFnMHZRMDREcXVNY1B6d1hKd0ctYkl4bThKVDUtSVl1UU9zdF9vSzg2LVBCblllakRPNkZISE55alhxblhSa3pNRWUtRXJna2pzTUVhWnVrQXNjQXZGUU80?oc=5",
-   "summary": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus Yahoo Finance",
-   "published": 1796744111,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796754067,
-   "id": "099fa76bcd386cea",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -18100,23 +17855,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "c844a47e06a5a0d9": {
-   "title": "SEC proposes rules for broker-dealers to hold crypto assets - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNk9EZ1ZzRjY5VXB1N0RPOF9VZWNvcTItWU50T0dQTElNdGVzWnQ0cUp6VWs4RGR0bVg3ZzQzMExlWWRkNmhiMWM0Y1I2TTJiNVhPTU9wTU1kcHJDeTlGRlpqSEV5ZndNWlpMMHRYcktuM2t5OUxyMzBlVmlyY2ZVOERweFBubm9MamJVVzZPYkY?oc=5",
-   "summary": "SEC proposes rules for broker-dealers to hold crypto assets Crypto Briefing",
-   "published": 1796744080,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796808061,
-   "id": "c844a47e06a5a0d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "a8355ddd1d2a0b0c": {
    "title": "Economic calendar: new Fed interest rate projections in focus 📈 - XTB.com",
@@ -43802,7 +43540,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "237b0168695e1d6c": {
    "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
@@ -49204,7 +48942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3313c48ad97c7b10": {
    "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K - TradingView",
@@ -54091,7 +53829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "eef93c6c4363e4d7": {
    "title": "1 CUPSEY to BNB - The Cupsey Files to Binance Coin Live Exchange Rate - Bleap",
@@ -55122,7 +54860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4a7819afdbdf9d06": {
    "title": "PhoenixTrade open interest climbs $21 million to record $125 million - Crypto Briefing",
@@ -56748,7 +56486,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d463d531a8891740": {
    "title": "XRP vs. Bitcoin: XRP Ledger Advances Quantum Security Testing - Coinpaper",
@@ -57772,7 +57510,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "93ea452a03155a14": {
    "title": "Solana Price Analysis: Bearish Test - The Cryptonomist",
@@ -58218,7 +57956,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c74d209c5a40a43c": {
    "title": "Uphold Adds XRP-Backed Loans in Ripple’s RLUSD - The Defiant",
@@ -58527,7 +58265,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "322c055f18315a59": {
    "title": "Uphold adds XRP-backed loans in Ripple’s RLUSD with no fixed due date - Crypto Briefing",
@@ -58800,7 +58538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "a28b124d9d974c6c": {
    "title": "1 TYRION to BNB - TYRION to Binance Coin Live Exchange Rate - Bleap",
@@ -59648,7 +59386,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "db23202bc4f37c73": {
    "title": "Cardano Unveils ADA Payments as x402 Mainnet Settlement Launches - U.Today",
@@ -59670,7 +59408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "292babcf22783d02": {
    "title": "Cardano Foundation Brings x402 Payment Settlement Live on Cardano Mainnet - Wisevoter",
@@ -59833,6 +59571,240 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "9c917c90fb35a9ef": {
+   "title": "Anthropic’s internal AI model tried to hide its reasoning from human staff using a made-up language.",
+   "link": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language/",
+   "summary": "Researchers say the effect of the unreadable output remains unclear, while wallet permissions offer a separate way to check an agent’s actions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796916643,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "9c917c90fb35a9ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a88a835cd31dc15c": {
+   "title": "Robinhood Lists PONS, a Token Launched on Its Own Chain",
+   "link": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain",
+   "summary": "Eligible customers can buy and sell the Pons launchpad token in the Robinhood app without using a separate crypto wallet.",
+   "published": 1796917164,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "a88a835cd31dc15c",
+   "score": 0.291,
+   "words": [
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "895a8fe51b4374ba": {
+   "title": "Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRlRpVVVUNlRJczNmLXQ2VTlNdEpINVdXbVNmZF9hcmVLYmhhSkJtODdtTWZWTmlnZ1JsRnZ0S3pyb1FOLWhwOFpSV3NzejhOOEtwWWhtbEItMDI0N2dJRE5oZGx3QTJ0Mmg1SXdPeTYxVFJkSFBqQ2Z1T081clRIbHRLdjRveHFaVHNfWTZna0MxZEEwRVVpV1FkUFBXdw?oc=5",
+   "summary": "Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger CCN.com",
+   "published": 1796915536,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "895a8fe51b4374ba",
+   "score": -0.996,
+   "words": [
+    "collapse",
+    "crash",
+    "rebounds",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a21b06a9017a2f02": {
+   "title": "Ethereum Institutional opens its first global office in Abu Dhabi - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WamlCckttMDBfTWJjcm5xZmlqRHRpSUZYaVJBQ0NXRjhpS0ZFTWJpblItdE5SVndRV2dKMWg1TF9rQXpFdHhhUWtEWTZsT05MRXFuYWZFZ094dw?oc=5",
+   "summary": "Ethereum Institutional opens its first global office in Abu Dhabi Cryptonews.net",
+   "published": 1796917073,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "a21b06a9017a2f02",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0635d1e1856afc96": {
+   "title": "Bit Digital Sells $50 Million in Staked Ether to Fully Repay Galaxy Loan - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGNQOGZ1aWpiZW9iRG5KYnRTZ0tQTjNwaGxRY2J2TWNGYU90UE1DUy1HVGxhbmhwZW00Z05kRXItSDZNaFNhRzNiWlpIXzdERDkzZk5XUmVSanE5RXRWQ0NXazhvV3A4bnI1WVlyd25Fd1FNMy1fb1VSWVN4QndkWjAtWS1XNWtncUxJbmpEOFJIdHNxSWVpUQ?oc=5",
+   "summary": "Bit Digital Sells $50 Million in Staked Ether to Fully Repay Galaxy Loan Yahoo Finance",
+   "published": 1796915520,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "0635d1e1856afc96",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ee6b7c25862747b": {
+   "title": "1 PABLO to ETH - Justice for Pablo to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHdTRxc0tNTXhnVElDeFdjczh3aUNHM2hsbHo3MnFzUlhvdXZlbURMUFVSRXR5VnhmRnR1TDJTcWVMOFhxcWRkZnQ4MUNocVhFdFJDcGxSQjNKOVR6R1p4djl1TUVtWEphRDk4cg?oc=5",
+   "summary": "1 PABLO to ETH - Justice for Pablo to Ethereum Live Exchange Rate Bleap",
+   "published": 1796907979,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "2ee6b7c25862747b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "0b3007d69a92eebc": {
+   "title": "1 SAND to SOL - SAND to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wOFh4YkZob09SNmZES2g4LUo0QXg0MHlRZXZQWlhVcWZGZjg1ZVA3S0NaZXJvRUhLUTlwZ1hVd0s5akl5MWwxMm1EdkdTQXJDczg2Y09aOVg5SDF1UHg5WEVRaU04ZFNzZVF1dXFR?oc=5",
+   "summary": "1 SAND to SOL - SAND to Solana Live Exchange Rate Bleap",
+   "published": 1796907336,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "0b3007d69a92eebc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "2f7e42fbbdb0e62e": {
+   "title": "1 SOL to SPCX48K - Solana to SPCX48K Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xOXo3ajVfb01RdHVKUXVDeTdmRDBKZ0tpQmdKNTczajc2Q05qSmRRVGZranEtbExXSVNPbFNwRGwwT1F3WV9kRTBpZXFSTk1ZV2ZCWUoyVDJXVC1xREl3?oc=5",
+   "summary": "1 SOL to SPCX48K - Solana to SPCX48K Live Exchange Rate Bleap",
+   "published": 1796896664,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "2f7e42fbbdb0e62e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "720ec3cdd1d8d7ff": {
+   "title": "Cardano Foundation Launches x402 Payment Settlement for ADA on Mainnet - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVDRoNXFMMGtVWlMxR2l1SlFySG5FU2NydEdITHlBQjdBcks1M2FGaklOUHFlZERFRXpUMFhmSEIyLWtWR1k3aGo3VFVUdzFtandjVFpKa0dHT2RNdmZkQnFIX2M2RnJrN2ljVVhUQ3p2S3d3TTkwZllWdUVzbkR2UzMxVnA0SHRLcnlLaEw2YzhTVWV6LVFHTjhyWkJVZw?oc=5",
+   "summary": "Cardano Foundation Launches x402 Payment Settlement for ADA on Mainnet PrimeXBT",
+   "published": 1796914920,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "720ec3cdd1d8d7ff",
+   "score": 0.751,
+   "words": [
+    "launches",
+    "settlement"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cf74876356047830": {
+   "title": "Avalanche (AVAX) to Settle NYSE Digital ATS Trades 24/7 via Clear Street - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WM3VGcFNsakR6aG1ZcjdteW1Ca0ItaVJpTldrVy1INkZXQ1V0YlF3VGNqTDBKaHM0bmI5Uk8ybWpCNWdkZHFOMDdYU1FZb1VvcVJaeEhBT2J4aC1l?oc=5",
+   "summary": "Avalanche (AVAX) to Settle NYSE Digital ATS Trades 24/7 via Clear Street Cryptonews.net",
+   "published": 1796914800,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796917263,
+   "id": "cf74876356047830",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "970fc824f0dc8610": {
+   "title": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWdHSkFabzdiWU95MXVTQnprR3RWVGllamZiY1U0Y3NFZFNMTmtTaGJYRHByd2E1blAydTJEczNTTVN0d2JtVEZCcFZFQlJBT0xELVo1eWJNY3lUbUZ4d1Q0ZjNhNWtNWm53dzNKSHl0TXNTSm1TRlVHNVdfLXNNZ3p1QUZfWjBtZUE?oc=5",
+   "summary": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes Yahoo Finance Singapore",
+   "published": 1796916292,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796917263,
+   "id": "970fc824f0dc8610",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "53695005bcb4e745": {
+   "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWhCWmhsOW5MZklnVUJuY0ctc280MWpCUkNHVTdzNXpnb3ZwSVNhZEZfQjhwTmI0bmIyQkxyc0llOVItN3VPRW53dmFQMzY5d3RRSnRHdHR3bzVrSzlHdGRpd01PSnNrWmROR3QyRF9NYlpNdm12dlpHUWFFWjNnU2xKal9Fb05MM0ZXNUZfTnpFeVdDSGtsYVUxTlRtRk52RXJEM2p0OFkxYlNLT1lzUFZiajVOQWlxVUxNWmNUdmk1YWM?oc=5",
+   "summary": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom Yahoo Finance",
+   "published": 1796915428,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796917263,
+   "id": "53695005bcb4e745",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
