@@ -1,47 +1,5 @@
 {
  "articles": {
-  "7209b4e3257df254": {
-   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
-   "published": 1796715829,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796716253,
-   "id": "7209b4e3257df254",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "55a13750536fd74e": {
-   "title": "Aave reopens Ethereum borrowing with just 38,400 WETH standing between borrowers and sharply higher rates",
-   "link": "https://cryptoslate.com/aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrowers-and-sharply-higher-rates/",
-   "summary": "At the Dec. 7 snapshot, with other flows fixed, about 38,400 WETH in fresh loans would reach 92% utilization and leave 164,900 WETH for withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796716239,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796716889,
-   "id": "55a13750536fd74e",
-   "score": 0.149,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "904cc8c71450563c": {
    "title": "Naira Crashes Against Dollar, Trades N1,387/$1 at Official Market, N1,450/$1 at Black Market - Business Post Nigeria",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjFOeDkwSXd5Y0o3dERXenZMN080V285NTJsX3ZMbWIzVEV4Q2JWdU9zNjI3dklQWkF1dUh5bURvMlVqYjJBQlJaOTZJSW9YSjNjWFc4NmJiZ0V0ZHRZSXJOM1FaTjdtbmUya25NaXpXQUl6SlkwX0VpUDZWWUJCcThPenZYbGtfWnlQZUFVNWVIRkpJaGc1Y0doWlVwZ3VHTjNvVTdKX0xYWWl0MlBOSFU3V3A4TGNJRzYw?oc=5",
@@ -58,25 +16,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb1d102a2cd0a8eb": {
-   "title": "Chainlink Post-Quantum Security: DeFi Prepares for 2027 Crypto Threats - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82UGZ3S1VFNXVTTkoyREdENnYtaFIxV0VMSE1HTmxsUWZUeFFNS2VZZUNab0xha0p3Z2lRb0J4aUNRU2w3QVpkYXZtcmlEMGUxZGdOSHBVMnJrLXRSWDVyT0I3dk43T1lnN3Zlc3FR?oc=5",
-   "summary": "Chainlink Post-Quantum Security: DeFi Prepares for 2027 Crypto Threats CoinGabbar",
-   "published": 1796715900,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796716889,
-   "id": "eb1d102a2cd0a8eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -174,23 +113,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "314181fa68f581c9": {
-   "title": "Gold prices steady as US Fed begins final policy meeting of 2026 - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdnNGeFpOM3dyV0xXU2pVcmk4VFJXRG1FeU9BRzlPS0xFX0FKb08zNmNWT2ZBMzNVS2R2NkxIdzlMbW02TDJiTDFObnZ6TXpLbWZObkcxanFyQWsxM1cxRkdBaXNDYWtoRzNRYnJBZDJkMGdYSmdUQWM2Q1FEcVN6d0ZTQmpDTjdVTFNLb2FuODRCckFXTHZGV0RSR3J3UlFRRjRF?oc=5",
-   "summary": "Gold prices steady as US Fed begins final policy meeting of 2026 Anadolu Ajansı",
-   "published": 1796715869,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796717464,
-   "id": "314181fa68f581c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1488,25 +1410,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d71b9d259531b493": {
-   "title": "Bloomberg Intelligence’s Mike McGlone says fall... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUkhaemp2dGl5clRndFRoOWVFSGp5aFJxcWxZRjlkb3JFRUVYQzFabVVhMFhxXzRHU2tubDByS1YyMHpuVTRjMklpSE1BcDVTRmlTMW9XYkxpTVBhRFRwTFZLbFgya1E4T0VUS0NWUng2WkE1T2RtTFFvTHQ3d3duVE16dVE0QmVVTHRWVThGalpBOW5vU043ZWQ2dVQxaDZXdkwwalF0NmZyckJUNFBZ?oc=5",
-   "summary": "Bloomberg Intelligence’s Mike McGlone says fall... Pluang",
-   "published": 1796715730,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796724661,
-   "id": "d71b9d259531b493",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4047,29 +3950,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "1ee4c4205e9e05b0": {
-   "title": "XRP Price Falls as Whale Inflows to Binance Drop 97% Year Over Year - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcnBfWDlJVnJmZmFQZFF6RmVKdjlQTnJrR1hVQmdQdHpqRTVaSFV4Ml82T2cyeG9SX0NhM1dsQUZPWlg5Q2ZyMmg4WjgxenFmbV9ySTY2Z2Y5TE5qaEpMSXFfQlp4bS1oczZqN29Ob3UwSmdlNnExb1ZDdFBNY096cVJ0Zi01S3RVTEVfcGhtRTRKbmxiQTNNSTlXanY2bkFsc21QZm9pYmNvQdIB5gFBVV95cUxOS29JMUdYc3FrR0R0bXhVSnRlbUExMER6VTFVTWk2UjJsbFlQY01NUlVpNlNiSmxfZ0pGRlRCU080U1p3M285T3JVdEhWay1rUkdHRktxSTExWTRkWUJyellHMzdHTG9MRDFMSm80YnZRUFd5WlNIZXlRT2FmUkJOOVNwR3ZjcE1RS3AxUmVZU21Zb3dHQXhKY2FkSUR6T0NRZ1J5cTg5T0JScEZld3pTQWtwelJINmVnUmItWVBNWldpQUVzTXRTbVhuQUFwRjVKRHczdzg2NzRGb0dtZjVfUTNqdmhzZw?oc=5",
-   "summary": "XRP Price Falls as Whale Inflows to Binance Drop 97% Year Over Year Coinpedia",
-   "published": 1796715864,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "1ee4c4205e9e05b0",
-   "score": -0.291,
-   "words": [
-    "drop",
-    "falls",
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5124931269abe7af": {
    "title": "Dogecoin price: Core pull request proposes revised time-adjustment warning - ad-hoc-news.de",
@@ -17131,23 +17011,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "90eefe009cecf4f4": {
-   "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHQydThERmw1SWNnVERESFRZY0tQa0RxV1MxMjdGN29ZM2c5UFhUellaZW1tUUh2VEpyU3R4X3ItVUozZUl6YUpOQURVdDR0Ti1MN3Q4cE5QcFlzdC1GV1FOY1VMMkFjR2JGamRNa1VCODVKQWIwRW9WZFMxU3hiZ2pUVnl0NGpfb3ZlTnRVOC1lMElsdDFJ?oc=5",
-   "summary": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD Binance",
-   "published": 1796716140,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "90eefe009cecf4f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8e5e179c6242c01f": {
    "title": "Gravestone Doji: A Rejection Signal That Needs a Location for PRIMEXBT:BNBUSD by PrimeXBT - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnBBRy1Xd0NMZWRicnpkM2phbUIzdmVXZkI5TS1nOHdnbjNURVJESHNTNlcwX3F4c0o5bGVLcm9CbzlPdkVlZzJaLXBicHdWaDlyaDZLLWFYZ1NaNVVWSm9yMTRYZ2hGNzVRVzBEYmhFelpTMWYyamZWQzdWWExuR0FFY0VjZFZPQklVajdEd01wdy1iSlc4XzB4OGNWOVdMbXVxLXF3TzZ2aXc?oc=5",
@@ -29515,7 +29378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "665c6eec8672caf4": {
    "title": "Robinhood Rolls Out 24/7 Perpetual Futures Trading for XRP, Bitcoin, Ethereum, Cardano and Four Other Crypto Assets With Up to 10x Leverage - Howl.Link",
@@ -30982,7 +30845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "980d02d197fa2f26": {
    "title": "UE Crypto platform launches free Bitcoin and Dogecoin mining, making it easy to earn passive income - Crypto News",
@@ -33509,7 +33372,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "77c7f259a6bc3a46": {
    "title": "XRP XRP (XRP-KRW) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -35511,7 +35374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "06dc51aa8952c022": {
    "title": "Dogecoin price on Dec 9, 2026 at 9am EST Prediction Market - Robinhood",
@@ -35530,7 +35393,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "c0fe0d288e1f539b": {
    "title": "Midnight Crypto: Could Hidden Trades Lift NIGHT? - Howl.Link",
@@ -36746,7 +36609,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "a4f4d2d86ecd5b1b": {
    "title": "1 BNB to AMEP - Binance Coin to The American Party Live Exchange Rate - Bleap",
@@ -37829,7 +37692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
@@ -42662,7 +42525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "5fd9cc336a4a9ad3": {
    "title": "Cardano’s Leios topped 30× in testing, can it hold up under attack? - Crypto News",
@@ -46726,7 +46589,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "7869959eb15591c0": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -50394,7 +50257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "fe6942ed5ab0755a": {
    "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint - TradingView",
@@ -59101,7 +58964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "2a5d6d95108eaef9": {
    "title": "Ethereum Security Upgrade: Vitalik Eyes a 100-Year Hash Plan - CoinGabbar",
@@ -61070,6 +60933,162 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "3313c48ad97c7b10": {
+   "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNejN0ZXVRTldCUnZ4REM5SDZpOHdnMWhmV1l0OEFCU1Byd3Z6cmNUX2lhaFRHaXFfR1JsVkJnc3NrRHJwQXc2M2c5Q0tvaWdTMnhfczEzblBhRFVqeHJfbHp6a0J5bWowRUwwSGFONVhMbUJhZ3l6OGJkSTFCLVdxNTJaLUNxcnRJQXVZcm5yRUJXU2tIMEVsX3VfSTVTSTZKSEd4bHk5b0d3TmNiamhlTGhTY0hraVc5ekEwUjVWeWkyUG5IOVk2QmFUSTc?oc=5",
+   "summary": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K TradingView",
+   "published": 1796888400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "3313c48ad97c7b10",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "949aaadc2b3d5c45": {
+   "title": "CASE STUDY | Why a 2009-Era Bitcoin Miner Moved Over $1 Billion in BTC to SegWit Addresses - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CNWZubS1QMUZYb0NhdlVRR013OVhfcTc5cTR3RWlZN3RnU2ExNlBtNTlsUnRLSG43cDdHc3U5QkVrR2VBWkJ6Y1JaSGw4aWd4RTZCM2NQQWkyWGRVbV9qOWx5SkM1OXJ3NjlxUTF2dw?oc=5",
+   "summary": "CASE STUDY | Why a 2009-Era Bitcoin Miner Moved Over $1 Billion in BTC to SegWit Addresses BitKE",
+   "published": 1796882410,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "949aaadc2b3d5c45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a3ee589e843f88a": {
+   "title": "Fed Rate Hike and Bitcoin: What to Watch - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3FWM2pQRzNxeWJSM00tVnZiSmRXY2RDQ21heHNKcEpwbC1VeHU0ejZNN29xanUyWkhjeWxMT0R2NF9SSXNUVEkzaHBMa0Z2SnRubWRXYzJaRUFwZ3ZjWUJwaWtZcUlkRVRiekRTU3d3T3RMSnV6MnZiRjE0N2RvWWlR?oc=5",
+   "summary": "Fed Rate Hike and Bitcoin: What to Watch Phemex",
+   "published": 1796881818,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "7a3ee589e843f88a",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "85a51319c4b3a020": {
+   "title": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55ZGJBd3F4VmhzNmU0dm16Z2lidWlKbks0elBrYUQ1ekpzNFNNOV95V2FMbTc2ZHZXZEUybVVjRDNWa2hqZWc1bUE4OGVMZWlvWi1SUXJrRTQ0NFk?oc=5",
+   "summary": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76 Cryptonews.net",
+   "published": 1796884310,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "85a51319c4b3a020",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46a60e15ea41b388": {
+   "title": "Dogecoin price on Dec 9, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNDU1MTBWNTk5ODFnX21kclk1VTJrMWdBRVFzdllUOUJLOVBoNFNrT2pLd2s4Tmx4d2FVeUlUUk9od1N6SU84SExCTndBOVJNRWNVNGNOczlmWGVxa2h5QWlCemVuYmdwaklIRTlMNkxaM215Y0JJZjQyckVOTnBSLWNDUGRCN3JkVDlpcF9Gb0dpQkljTkhoXzVpVGFEMkM5VFBLcFVja2JMV1JtOUxsR3ZFTUs?oc=5",
+   "summary": "Dogecoin price on Dec 9, 2026 at 11pm EST Crypto Prediction Market Robinhood",
+   "published": 1796871862,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "46a60e15ea41b388",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "3c8ff5ea222395ea": {
+   "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3SWFjUVBZSFY0bXBjN21kRTM4VmtGMmM3ZU1vX0dSN2FQblFULUw4WXl0WGg2S3NKUFBqZWgwbjU3T3Nid3FNM0dFc1hEQ1haQ3RDZzVRYnl0UWRSSFE?oc=5",
+   "summary": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) Bybit",
+   "published": 1796870640,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "3c8ff5ea222395ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b0a216cedc2949f": {
+   "title": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xMVBXNnpmUWZXbXhhUi16c2o5VTVNdzU4czVRaU50YW12cXVKd1NwVUd3SkVHTm9IRUNDaXFwUk53WUZlQWlTMmdobWcxRFpKN2ljcXlIaHRpZV9rQVNzYTJhYw?oc=5",
+   "summary": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears CoinGabbar",
+   "published": 1796887800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "0b0a216cedc2949f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30a6c477cc41ca27": {
+   "title": "Litecoin (LTC) Price Prediction: $36.18 rebound faces $36.95 resistance with trend still below key averages - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTG1vWmFkY3c1cDBPZDlHUDh4eGU1U3F4WVRNbWcza3ZxYWJGT0FrM1NwUUp5OEhGbkVtSkhIWVJoNW1YR1VTN2pkaUdSQnN1dkZGa2NoeEV5eHdjQlRDbk1QR0RkOEk5UzFQa19tc1pQbnQ3c3ZqTHA3M0ctclBsYVRVMUJfNzB6RmEyNHpEbTdWTW9uNWFPSFpNcHY0MDg?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $36.18 rebound faces $36.95 resistance with trend still below key averages Blockchain News",
+   "published": 1796888040,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796889058,
+   "id": "30a6c477cc41ca27",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
