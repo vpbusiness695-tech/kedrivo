@@ -1,45 +1,5 @@
 {
  "articles": {
-  "56e2d196de9bd184": {
-   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KCRA",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWpyMjl6blh1bHoyOHFpa09vaHJaVVlMb2RwSmZmMGVsUkI1LXJRMlF0c216WHdvc0xoc3lDSjJQZDFaNDJQdDEyQ1FabHRITDI0THpQZkdGbHVNZFAzQ1BRVmNLZ3hENWFWSVU0XzFEbkNQZ0lUdVFZLXdxTjkyMk4xbEx2QXZWLUp1WFRNUTVRQWswZ0NxRTNsYlRxLUxrRlgzN184VVhfdk9SZThtMUxTOThDcXVQVU05MEtEcjlFYkc3aVN5eTZnc3l3QQ?oc=5",
-   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead KCRA",
-   "published": 1796691180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796691690,
-   "id": "56e2d196de9bd184",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "4734a897c45a7faa": {
-   "title": "Vitalik Buterin Warns Ethereum Validator Cryptography No Longer Offers Adequate Safety Margin - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMHFQX0pqZ0pmek9vdURhMlJjb094SlBOa1A0QlotMjl3QThCcEZkRURLSnZHbk55dUU3WnZzWW1KbmdKZmFTNGFmSEMyWE5oZkNEcC1NR3A5NTVQMHpRYUVlUDhRMEM1OHRhdXlxM05qYUxMdDR0VVc0NUJLNkFQWFhsUWRfT1RDZHhEZGNGNUdjUzNBczNBOHR2aExjWkU0UU9sams2Nk1XUU9zMGZ4dXVTVnRFdkVvS0hvaTUwSXZSR25DWnZiUDlDNVlDSTV4QkhvY21UdHhHUQ?oc=5",
-   "summary": "Vitalik Buterin Warns Ethereum Validator Cryptography No Longer Offers Adequate Safety Margin Crowdfund Insider",
-   "published": 1796691192,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796692253,
-   "id": "4734a897c45a7faa",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f5c536388bf5b917": {
    "title": "Bitget Wallet joins Solana's Frontier Traders as mobile partner - The Fintech Times",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWV9YblpOUkN3ODRVVmtucXhTZURiSjMyelRiZW9QSnQ0WnlWWWR1VHo0bXJVLXVQaXhTdExPb3JncFJMUjJ2akstdWNocEdGNVVKVlRTNmtFREtKSTI4ckNIeWV0NG1JYnUzb0VMN2ZNVnhjcnh0b3hub1VkWGdvSDFPVEJYc2RxT0RHNEM3VUoxUmlVQ05yTUFTRk9nNFY1UUZfbjN2NnF3eFkxd0E?oc=5",
@@ -96,83 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "73da9111bfc64563": {
-   "title": "Chainlink CRE Becomes Outcome’s Price Market Verification Layer - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FSkxvcmo2WTAxMUxiSVhYRDNFUnZOMFF3YTZtMUFqVnNhTktRNW41QUtlWi1zcnc4alR1RmthUnNQb3R1S2w1YXU3WXMxMnVLX3BJSS1nNjloeFRuRHZ0cnp0NkUwUlJSS3daaWZwZzdYQ1B0ZUdtOFFLTQ?oc=5",
-   "summary": "Chainlink CRE Becomes Outcome’s Price Market Verification Layer TronWeekly",
-   "published": 1796691600,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796692253,
-   "id": "73da9111bfc64563",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "70381af399f2e052": {
-   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-   "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
-   "published": 1796691461,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796692859,
-   "id": "70381af399f2e052",
-   "score": -0.537,
-   "words": [
-    "outflows",
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "b06dbed1d192fc71": {
-   "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdGpWWXdMaEpjUkVRd2J6em5BUmpxNEZqTVp1eXBjejRKQUdNbU54ZTQzXzdPX2lFYzAxRDl3b1V6SEEwMm1fSnZ6bWo1UkFZSUNIVXlaeGplUTQ4QlNfUVlGYXVLbGJ0TkEySXpYLVRDZS1IbnJQb2xBV2pWbzhLSWtvQ0lPQzF1TDE1b1I4TG5kTVpaOVAxLVFBVnd3V05yenVvZmFMUC1jMm1GMGJfRmVDOV9FWFpnYXNwWUtpR0VZaThWRnE2dzVyaWR3ZXRCQW5lMDV6b3dBNU1DMGpKaG9DTkktdDFxTnI5U1ZDLWwtX3AzMkZn?oc=5",
-   "summary": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst The Motley Fool",
-   "published": 1796691600,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796692859,
-   "id": "b06dbed1d192fc71",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "989a321ce9251caa": {
-   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - KOCO",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzZ2TlJNSmN6Y29iWkladFZXcmNGMVBCLWJzaDV2YmpZNUZqUlFLSzg1allqVzNCcnlybUo4Yjg5dURCOUk3ZjNETENrNUJQX3ZkZkVlMjlLamRLQ3huOW5mWElEanNBVGdHQk82RFZ0dmdram9OM2NibnBBUW0wSlNqaGM4OHJzdUtiT2h2UnNnY0pYN0U4M2UtaDJ1OUcyQUtaaEFtMzIyUXVGZWpRcjNQSG1jdGx6X2xlVlltN3M5bk5zeU43RUF3Wm5Rdw?oc=5",
-   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead KOCO",
-   "published": 1796691180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796692859,
-   "id": "989a321ce9251caa",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "e73081e1b3d44d32": {
    "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap - Bloomberg.com",
@@ -333,27 +216,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "aeb71889c8434abc": {
-   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3VhN1U2MWNraDFPMUdrRHZYeVRnWUlPR2h2WS1tcUF4YXp3VDY1YVlRT2lUcmRtRmVYZXJCTmp0OUppYzU4Sjd3Z0h0U3ZrcF9uNDJtS2FzZDVvNm5XMnZBMzJQTkIzS29fQXU2SUpGOFV2b3NwZ0ViZEtmRnZDVDhGd01mRnFjazFneWM1aGk1UmVkaXdNNm5JNzNZMFBsa3h5MzFJVXRNRVFTVzlWRWdJdjIyOW9CRnlCLW1zZ2N3ck0?oc=5",
-   "summary": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning TradingView",
-   "published": 1796691420,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796694650,
-   "id": "aeb71889c8434abc",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "5e7298c213c2946b": {
    "title": "Tornado Cash Sees $44 Million in Net Outflows as Ethereum Security Warning Threatens Service - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vaHJmWUZhdTdkYkxscm1VdGljakh4Vnkwak9HTFU1U21LeUxkYmdLOWdpdUZHc3FFVUcxbFhpUFBHbl9ObDRHNXMzZHByM3IwaUUyQg?oc=5",
@@ -421,23 +283,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "a097e5379affb52e": {
-   "title": "Wall Street and Crypto Exchanges May Chase the Same Companies: Payments Infrastructure in Focus for 2027 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaWNtbG1ESTd0cmtlNGdERUhMWnBoNmEyQzVYNHpYbkhhall6ZGVsOFNxbDBlZFVJSTJMU3JQc0Y5Z25WNWV6LTZkTVRIZlk2Zno3WXZ4SHNhRWJvdXk2QnQzbWRKZTduVW1LVzZaZWh1anhMT3NEeU54X19vVXVxWmpKaHN4U2MtWVZfMnJBWGpmeU1zNGI4Wmhjb1FRYlpLMmJLQVljb1Awa29KUTdzSFVER2N6ck9tUVg5eEtvVjd6QThhVEhmNjRjSW1BQ3R2X05UVWd5WGxpQQ?oc=5",
-   "summary": "Wall Street and Crypto Exchanges May Chase the Same Companies: Payments Infrastructure in Focus for 2027 Koin Bülteni",
-   "published": 1796691309,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796695106,
-   "id": "a097e5379affb52e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cf57fc304923bb05": {
    "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - Nasdaq",
@@ -636,26 +481,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7e4f70d8379c7190": {
-   "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLUhjR21JcWJVYmR1SW9hQy1EaTdDelROVWxGcTh1WnBzUDJNdmJyc2pEY2Y2eTJiMDQxUDQ3WUZ3TTBDMEdZdXlYbncxeGphV2liQ1lhd1pud2VMNm1qVzhrdXlpZjMtbWF3MHhKYUtDejRhN3RLSVR1YlhfR1RpcE55WmNMR2hndlZRbG1NbWE4Z3RsREtzaFBORl9wLXBLbTc1TzcxQ0NFcy1QYk5JWmh5Mmd0QWlIWnlxTkdoUVNVQXEwRUVsaWo3WWJha2QwcGo5MzNYcGFia09P?oc=5",
-   "summary": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers Investor's Business Daily",
-   "published": 1796691420,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796698894,
-   "id": "7e4f70d8379c7190",
-   "score": -0.874,
-   "words": [
-    "bearish",
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -979,25 +804,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "037992784b60a97e": {
-   "title": "ETH price range on Dec 7, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSVUweDJwaHBmeGYwLUM5X1Nxblk0OWx4dkgxOERTc2JpN005UWl3QUZvTjA3emphYjktZ3p6WXlwVjJWTzhwYUp1SWVtRjFjMDhSZ0E3WmlselJrbTdWbnVtSGZhc3R3WjB0TXNJbnFSLUg4VDI3RVdkcEVKMzMzVVdkN3pXVERyODlxZDUybl9Ga255NURNa2ZJbU9iUERaNWQ5UHZMVENXUF9EdTc0RmVOdkg?oc=5",
-   "summary": "ETH price range on Dec 7, 2026 at 8pm EST Crypto Prediction Market Robinhood",
-   "published": 1796691600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796702492,
-   "id": "037992784b60a97e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
-  },
   "7af28afa328fbbb6": {
    "title": "Top Altcoins Price Forecast: Will XRP, ADA, and SOL break lower? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNy1qUUpYLU5DUHBTbk1KaW9SUUtlUVBOMjNWMTZ6SXMzS0gzb3lzcWw4NnlkM1NSQTFIUnhJczc2NU9iTGRjMUZoT0V2b3RTNlJ1NWd0dmdQR1Z4eEF6Wno0M0NJVWVVeHVWY0Eybng2LUxiQ0FENHZuR1VLaTVIcy1qTTdmSnBHc2MwQ1BnVTRNSnEwUTljTXUxUmkzRnpRaXlHOHZhVnNTUWtMbGgtZmVTNnBUUWNGM01MUHFZNko0YlZKU3o2WTVxSWN5SWotZ2FqM3ljQ2poSGJESzVQRkR4cHNiUkdDSXUxWWtrSEQ1dw?oc=5",
@@ -1134,25 +940,6 @@
    "words": [
     "warns"
    ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00145f4d3cb003ed": {
-   "title": "Ethereum ETH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
-   "summary": "Ethereum ETH Blockworks",
-   "published": 1796691157,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796703662,
-   "id": "00145f4d3cb003ed",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "ETH"
    ],
@@ -1614,25 +1401,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "e80e17e17eef3532": {
-   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - WPBF",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2l3LU9Jb1p1dHBtd29oSWV4eHlsbVNORTBfSWk5ZVMzZEJ2c3VWQlJIVGYxWmE0UmZGdTVsd3hlUWtLYzhmb25GY1F1U3lpZXo1RkJKampVdnN4WXU3Yl9iMnJwTU80c2xhR3Flb1pINHFLNllPNWVCV1RhZ2lLOGtTU3FjblBxdVpkTThpMWkwbTA1dDc1Q0w0b1V0YXdSMjllNWV5S1ExR1dzMnptd21yWXZEWlp3Ulp4M2hFQzJYWHFOMDFxNVBUd3JCZw?oc=5",
-   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead WPBF",
-   "published": 1796691180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796705459,
-   "id": "e80e17e17eef3532",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "f60810152010656d": {
    "title": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Yahoo Finance Australia",
@@ -3790,25 +3558,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e1f81ef5eb758a03": {
-   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - WCVB",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbjVWR0g2cTJUTjhVcnExVHg2R1lnWjJwbVNqWEtBZ1RNSmswNFhoSk4yQUFRa3haZXZCNjRaeUVZWHFFLU5YNTFPSDNJaGlDQWhTWE9SZGg4dGJPeDBET0stZlVDbGduWmdmUTJBUGhZdXh4VnZNSmdoZ1hXSHA2UllEaTlJaThuRmNZRm9SbHpGRVNTUGRweGotS01kVFI5ZlhMbElzWF8xNGFKQWRBV0w3S3hfTUxQRnFxc2pERE9jakJwRk9jZHUtQUtRZw?oc=5",
-   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead WCVB",
-   "published": 1796691180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796715072,
-   "id": "e1f81ef5eb758a03",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "170d79ee29ad1376": {
    "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
@@ -8619,25 +8368,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6235853ed4b4cd2d": {
-   "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead - WYFF",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN1d1N2k3YnVfTjFsazZ2UGZUaVFLWmFSOXhRSjVTUUgxeVFuOE1LeWtUaEhGb0U4VlpEdTFDb2EySDJXRERURmVoVFROV0twc2Q4YkFNVkZCVS1pMVlyMlNtR3owWnNTOHJaZW40ZDh3NmEzR3FTZU1DZUlCMVlyQm9XQ1V3RmY2Y3pBeTE2aFZmeUFKUUhiOGU5LTNEMzNwSjBTWGZPdWxPM2FmMHB0OXJhR2pQZ1VqTmxiNGZ3cjNPb0dtaEN2NFFwNHI1d1E?oc=5",
-   "summary": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead WYFF",
-   "published": 1796691180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796730665,
-   "id": "6235853ed4b4cd2d",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "3b0b4d7649a76987": {
    "title": "Fed Unlikely To Deliver Supersized Half-Point Hike As Latest Jobs Report 'Closes The Door,' Says Morningstar's Caldwell - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcWFra0thSTQwMWw5ZVk5bjBNM1BHRHBwclhybFBtVTVyVUJlamNZRVNIYkJObGIyd0FfZWFrTXVMQmpHVzlGQUpWTm5RSFhYQ2huci0zWHlIX2QzZnZOaFZUM29HN0NvMTMyRDBmNndLSG1jamlESkdvVS12MW9qcTlpUXhUdmpPaldhYzRjX1d0OXp0TEhkSTBsbUlXLUdtdDhpYXpLSFNqNmI0RHJxV2lBMFU1b05MR1hlbVhlSTZRMFRmLW91NzVmS1ZhLWNYRDBza09hTndBMHc0d0s5bFdUdmRFUEo0VkkxZEpiYWRkOE5EdERLUlBJci1KZ2FKNEJ4a3VkcEw?oc=5",
@@ -9627,25 +9357,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ac3989ad26ae56bc": {
-   "title": "Solana perpetual markets logged $306 million in... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMkpzQnFocGJsdERuZzI0UlVtNlhsZGZVejl0ZGc2MXpsUktONF90d0xGcE5wcUZzSG5Ed29DSF9VZkJGYlNCdF8yb0hueE41M2hTbmQ3UUd6SWdKNUl2SUZtaV9RLVBPWExyNmRhcXhaQ3FSWFRoSUh6akpyWjVQd2VoTjZPSVk?oc=5",
-   "summary": "Solana perpetual markets logged $306 million in... Pluang",
-   "published": 1796691428,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796733072,
-   "id": "ac3989ad26ae56bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0bdf41809a2b07cd": {
    "title": "Hyperliquid Record Revenue Reaches $32.8M in Week to Dec 6 - CoinGabbar",
@@ -60712,7 +60423,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "010d227471708197": {
    "title": "Cardano's Leios Testnet Tops 30x Mainnet Throughput as Attack Drills Begin - BigGo Finance",
@@ -61557,6 +61268,141 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d986806a2c5eedf": {
+   "title": "CrowdStrike Warns of Key Theft in Global ASP.NET Attacks",
+   "link": "https://thedefiant.io/frontier/technology/crowdstrike-warns-of-key-theft-in-global-asp-net-attacks",
+   "summary": "Microsoft has patched the critical NemesIIS flaw, but CrowdStrike says administrators should also replace ASP.NET machine keys if they suspect a breach.",
+   "published": 1796864064,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796864480,
+   "id": "7d986806a2c5eedf",
+   "score": -0.664,
+   "words": [
+    "breach",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32052e7699412920": {
+   "title": "Bitcoin Drops on NSA Encryption Warning - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
+   "summary": "Bitcoin Drops on NSA Encryption Warning WSJ",
+   "published": 1796859286,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796864480,
+   "id": "32052e7699412920",
+   "score": -0.782,
+   "words": [
+    "drops",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e977684872f6fbd": {
+   "title": "Interest rate expectations are already priced in; can the Bitcoin rebound sustain? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdjB2NmFYNi1DamNlTDIxbGNBTkFpWm12dl93MlFXeGxwWVBKNG5oZE1FNV9CQVNjaFFMQy0tNTZBR2FISjdnOHRtOWtpVUhIV2loNl9HZXZMcXM4M1RFaHpUeTBycnRKcXpMOTNJdjZFUFlJMl90dXJTQmVOaHFzXzJ5U0pSdEhNRmtBZ0NMT3VLOUhVMHpsQ0lLdm9aaWl2THY1TnBFd2lsM3I2?oc=5",
+   "summary": "Interest rate expectations are already priced in; can the Bitcoin rebound sustain? Moomoo",
+   "published": 1796863887,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796864480,
+   "id": "6e977684872f6fbd",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0701799ce12a6390": {
+   "title": "What’s Keeping XRP Below $1? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQXFYdEE0bjNwQnZ1TDh0RzItajdtdnFyZGg5NkQwb1VOd0ZhOEpkZ1owMlRvWHZvNjBGZmllS2dPYUhzTkZUXzRxM3ZFV296LWVIUmhRYWc1eUVLZHpISTNnZVVfWk9GZE9iRFhqb3c5QWlXNlgtRFNRYTIzRkV5SGZtYVZGZDQxU2wzMFFGZWFPME5fWkNGWXNzLW02SGVCUWVtS2ZJT2ZhUjF3OTJrX2Jkd0xsVUQzbE9n?oc=5",
+   "summary": "What’s Keeping XRP Below $1? 24/7 Wall St.",
+   "published": 1796861100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796864480,
+   "id": "0701799ce12a6390",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6d358ec8eda73dc5": {
+   "title": "Polymarket’s $1B Funding Round Faces Delays Amid Regulatory Risks, FT Reports - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qY3BIbjUwWmZaeV9lMTliejJKa3prZ0NZcS1FdUtWcnpsMWJJc2h3NkdESFB6V2FWMFJKZGhaQ1RWQjFPQ2wwdjhPTVFaN25abkpqOUdMWnd0NjJmWnVZZGxBLTZPNVNfMnRKQXBFUWFad2NpVzNjUw?oc=5",
+   "summary": "Polymarket’s $1B Funding Round Faces Delays Amid Regulatory Risks, FT Reports Crypto Economy",
+   "published": 1796849130,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796864480,
+   "id": "6d358ec8eda73dc5",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4faa86cf3b29942": {
+   "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3N6bEZoUzY0LUNVeWxIa00xSTZTN1BWUzNtQUg4c1hFekJrcEhpYkdfNVQ5YWJxOHVFQzNmNzItNjZab3poUnltTzlCclU4RVZXTmQwMUt5cnFaX1lTU1hsV3VhUF9YVDZKNkRsdHFZYUZyWDVtT0FyWlNmek5KNzdwc3ZDNTJrQlE5Ynl4Sk5MTkp2UU9jX1ItS1k?oc=5",
+   "summary": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock Yahoo Finance",
+   "published": 1796861640,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796864480,
+   "id": "a4faa86cf3b29942",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "237b0168695e1d6c": {
+   "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5",
+   "summary": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut Reuters",
+   "published": 1796863680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796864480,
+   "id": "237b0168695e1d6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
