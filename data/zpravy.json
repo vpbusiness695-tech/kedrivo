@@ -1,60 +1,5 @@
 {
  "articles": {
-  "4051a7f61bbaa4f5": {
-   "title": "DBS launches tokenized physical gold from as little as 1 gram",
-   "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
-   "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
-   "published": 1796717756,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796718063,
-   "id": "4051a7f61bbaa4f5",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "84277baec3c09567": {
-   "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
-   "link": "https://bitcoinist.com/solana-treasury-forward-industries-falconx-transfer/",
-   "summary": "Forward Industries reportedly transferred $38.65 million in SOL to FalconX ahead of its December 17 earnings call. The company says it is not selling SOL involved in its treasury-management deposits.",
-   "published": 1796717543,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796718063,
-   "id": "84277baec3c09567",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "051a06d1f5b04214": {
-   "title": "BoE and FCA unveil 18-initiative tokenisation roadmap - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sSVo3a0x3eUxTeWtSWjFDNVB5RUVOem5fVDhKMndXYmQ2QmFKNzE2RmVxSkFrckVWdUJBOUcxb096SlVLWUtuWENIN3J0T29tQVFhbjFQWEViLVlpNEdzTmo1d1NMWnh6bFlTYWdQOA?oc=5",
-   "summary": "BoE and FCA unveil 18-initiative tokenisation roadmap Cryptonews",
-   "published": 1796717714,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796718063,
-   "id": "051a06d1f5b04214",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6e72c6e08c77400c": {
    "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VcGgxTE9TY3hIU1FSYmFzbzl2QW1fa3RGTXVHUENoMmlfWU9rSHUwLVhBMk12aXEydTljNDg4YW9nQ3hIRU1BM3NqYWU4THFDVlBnVFFuaExUS3J5akNIUW9XbVVsMDBnUy1mWE5laHhhT1hZaGEwX3JR?oc=5",
@@ -73,23 +18,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a34d9a504c19fad6": {
-   "title": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc3B3XzZCaVdfZEdtcDVEZXNNRzE5Q29mLVFwc1o4NW90Zl94M3RvLUlkUnBvcXkxcWljZXNidlFRWGRMSURDaFZoSTBMeVdyQ3V3VVFGS0ZiVVhtUUpoRmZMOXAwRkppSWlpQ1kxZDVVWmRlQlo4VVdjd1lRSVpoYzlWWWltc3hlYmlzTG5MbENKcUlJMmJuRg?oc=5",
-   "summary": "Gold Holds Below $3,800 Ahead of Key Fed Rate Decision TradingPedia",
-   "published": 1796717817,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796718672,
-   "id": "a34d9a504c19fad6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -517,28 +445,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94e0fb6508bbdf25": {
-   "title": "Binance Updates Reserve Data, Showing Decline in BTC While - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZlFYUllQX0htcFU4UkxDQnRzLXdhWFlBVGRHQ3lFQUhtV3lReTllOVV4RlJnZmRWVmZIVXRIaldGMVVLSmxWWlJzcU90Z0ZxaFl1XzlHZkF3ZWdBd0Z5ZkdnR2hPWjVHWUgwbVNfWUNsbHJQRUV6WHZuZkxKaTctd1ZWUGxnZWl1VUE?oc=5",
-   "summary": "Binance Updates Reserve Data, Showing Decline in BTC While Coinfomania",
-   "published": 1796717773,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796721058,
-   "id": "94e0fb6508bbdf25",
-   "score": -0.075,
-   "words": [
-    "decline",
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -2596,23 +2502,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d0ff9ce1fe46ee6": {
-   "title": "NSA weighs strictest cryptography limits since the 1990s as AI labs pause research - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96Ym9jSUhDSUtqdjZwT0c5VmhEd1E0UmVGVFppYzV5UFZLR2g0Q2h2ajdIbXgxdkx6ckdQLXVnaGlqVlYwM2ptQ0Z2NndYTmpRWGpCaDYxZWNsbzlqWHk2SGxSNWZTOGhfSU00YTYtOGh2My1yTTIwMzl3WU0?oc=5",
-   "summary": "NSA weighs strictest cryptography limits since the 1990s as AI labs pause research Cryptonews",
-   "published": 1796717695,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796729465,
-   "id": "5d0ff9ce1fe46ee6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -28401,7 +28290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "be6a0a2ac40dfca6": {
    "title": "Binance Updates Reserve Data, Showing Decline in BTC While - Cryptonews.net",
@@ -28620,7 +28509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b96360fb23ef6496": {
    "title": "Ripple-backed XRP Ledger lending fix targets pre-launch interest charging flaw - Traders Union",
@@ -60987,6 +60876,156 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "1c0f64cd2dbaa0de": {
+   "title": "Black Forest Labs Buys Mimic Robotics in Factory AI Push",
+   "link": "https://thedefiant.io/frontier/ai/black-forest-labs-buys-mimic-robotics-in-factory-ai-push",
+   "summary": "The FLUX developer plans to supply factories with complete robot systems and offer its control models to other robot makers.",
+   "published": 1796890389,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796890862,
+   "id": "1c0f64cd2dbaa0de",
+   "score": 0.336,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6fba356700475e53": {
+   "title": "Bitcoin Stuck Around $48,000 Despite 'Historic Undervaluation' as New Buying Interest Vanishes - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYc1RZYkhyUUtNWEw0ME5BRHMyNEJIWUdPaWxfMTNaZlMyNDVMRFlib0Z4SGlKODlzWGhzU0xvZ1ZDaUxmT0ROU0ZUYkFzVmNWdDV2SWNKdkd2LWYwNEt1NGNWWmhwZ1RuTjhmeHlLcy04VjNKR1E?oc=5",
+   "summary": "Bitcoin Stuck Around $48,000 Despite 'Historic Undervaluation' as New Buying Interest Vanishes BigGo Finance",
+   "published": 1796887560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796890862,
+   "id": "6fba356700475e53",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89a28f1e13fdca5b": {
+   "title": "Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDg4NGtHM3VBN1liNkdZS3JVT1pkN3FUZnM5ek5iMG9VZEMtTGRSejUya2dydk4tTnVUVVFPTGtoWkhtczVYYVdGbHUxeUNYaTBnTWJ5TEpiY1I5aHN2X3kwendwa1Q3N21Mb2hQSEhRS08ySW0tYWlOeFo5TE1TREF4UzFJQUszTmw4YjFzbks0NW5jVVhLdmtXUnZPQTJ0VUo0bV9QRkRXT2s3N2o3Q3BuZGM?oc=5",
+   "summary": "Ethereum price flashes its strongest bottom signal since the 2022 crypto crash Invezz",
+   "published": 1796890764,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796890862,
+   "id": "89a28f1e13fdca5b",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "250654159eebe8f4": {
+   "title": "ATO Wants Your Data, It's Going to Be Hacked!!! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lT2ctZFBrRldnTi0wbUdoTEdQQWc5NzFPeTdVSmpsZHVsM25vRnBqMDB1VUlGd0hJam04?oc=5",
+   "summary": "ATO Wants Your Data, It's Going to Be Hacked!!! | Cardano Feed Howl.Link",
+   "published": 1796886786,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796890862,
+   "id": "250654159eebe8f4",
+   "score": -0.954,
+   "words": [
+    "hacked"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "53a80c6f1b0d81ac": {
+   "title": "Avalanche Trades at $5.77 as Binance Taker Flow Favors Buyers - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbE1MWi01T2s4b3Q0ellpajV5bFlUUkZWcTI1NW1saUktNnI0QTQ5LVp1bjdEMWc4T2E0ek9UV3FVU2pTUFNiNE55STQwNGgtVExpLTVDY3diUQ?oc=5",
+   "summary": "Avalanche Trades at $5.77 as Binance Taker Flow Favors Buyers www.tokenpost.com",
+   "published": 1796889191,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796890862,
+   "id": "53a80c6f1b0d81ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf33be317380b500": {
+   "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21 - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FQkFKMGZfcFBzeEtOOW9iTUQ3WmxDZUZBRGkzVEh0TkNCLW1SZHJqd2NyZjdmSl9GdktRQVpDcWQ5cC1VZ3ZoVWhtQ3RTb0NNaElEdWR6ME9RM3dNNmhXQW1xMlFhOGpBckJj?oc=5",
+   "summary": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21 Cryptonews",
+   "published": 1796890028,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796890862,
+   "id": "bf33be317380b500",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95f1fd303903e8ea": {
+   "title": "SEC proposes broker-dealer crypto custody rule with 60-day comment window - 99Bitcoins",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWERkeXlzUW55VDRvZk1qMThxREVaVkMxcGVCLXUwRExRdk1TY1k1SHZJS2ZzcUdCcHNfd2hXX1FQS3NoR1cwU1F5Q3V1c1I1TTVEdjNCQW56TVlGQWtWbWJZUEoxcDZQNHRwTkU3TjFwVUh3T0E?oc=5",
+   "summary": "SEC proposes broker-dealer crypto custody rule with 60-day comment window 99Bitcoins",
+   "published": 1796890252,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796890862,
+   "id": "95f1fd303903e8ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f375e2d5b5eb3cb3": {
+   "title": "Azerbaijan prepares draft law \"On Crypto-Assets Market,\" defines services in this field - Apa.az",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXN3dHhaV0RkQkRfTEJVVUY1WUNLYkRybF9fb1lVVW5BeTNnNmx5MmNDWEtaTTNXdXo4aFdZMDNsRGI4LVB3SVJCeVNhRmlXczJHQll0YlVXdThDRXdLRS1WZFhzQ1Z3cDFQQmF3ZGlkUHhxWUF2Zm1TS0FBazFOM3Z2dlBYaUpGU3FacWNfVnRfdU5RbGRteWR5aUR2U1B4OTUxU1RzN3E4OUphMUxKZzFMNGVqdTdH?oc=5",
+   "summary": "Azerbaijan prepares draft law \"On Crypto-Assets Market,\" defines services in this field Apa.az",
+   "published": 1796886300,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796890862,
+   "id": "f375e2d5b5eb3cb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
