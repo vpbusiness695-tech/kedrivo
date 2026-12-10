@@ -1,62 +1,5 @@
 {
  "articles": {
-  "f48134c674df9dcc": {
-   "title": "Vitalik Buterin pushes for Ethereum privacy upgrade by June 2027 amid BN254 security concerns - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KZkpSUUVKU1dDZmZYUWVFNDQyT1hFTVdLVllaSE5zZFF5S1ZoMlB0WFNDUlo0bWdNeWZwNUlwcjJjcmF2S19ZSlg5MVlzbEtyUjdEcWs1VG1wZC0wTEpwZzh6QmZMbloyRWdmN2ZCTGtwc0FyOW5FMFVfVQ?oc=5",
-   "summary": "Vitalik Buterin pushes for Ethereum privacy upgrade by June 2027 amid BN254 security concerns Crypto News",
-   "published": 1796712300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796712659,
-   "id": "f48134c674df9dcc",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe804798e7b776f9": {
-   "title": "Binance co-CEO dismisses quantum risk fears, says bitcoin 'near the bottom' - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWFMOWFyQnFZVk5YcHg5cWhfNzFwUDV4YUFtcGJrSEQybGJmZU1qU3Q2TFJVcnpPRmpBWi1zMUg1WEpaMWVBV2RMRUEwbGU4bWFadEFSTVc3NDNnamM2LUNVRzJScTdSaHd0eUJtOFlyNHRjUGVqeG9OMUFKUGZDaVJIZHYwdTFCR3k3Z0Q3WTY2NHM0ZmhLbFk0SThlbVhwcHUyeDRpU3dxUy10UElkTXNNcFh0dw?oc=5",
-   "summary": "Binance co-CEO dismisses quantum risk fears, says bitcoin 'near the bottom' CNBC",
-   "published": 1796712252,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796713293,
-   "id": "fe804798e7b776f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34499da79ac18cc3": {
-   "title": "New Zealand Dollar strengthens above 0.5400 as traders brace for RBNZ, Fed rate decisions - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLThfeWhMNHBBeFRmMjFhb0dvYUJROHBuWktYV1FDaF9BZmUxbTZsMnpNS0NPTDRCeDdKaFJVc2luYVdROGJmMGQ3S01qU0lvcGJNX21mZVE2MUtNMzBEd3hELUpWZ3daa284WmlXeGJkRjRSZGEtbkVpUHFSM3JNaUJNdEJqaWRqaVlBLXNTWVpzbDR3Z3dRZXIwV3JUcmE3TjlhY2NZdEJ2bGRPMmw3UWdNRUNUNUo3cU1MZGVCdkNERnpEc0o4OTln?oc=5",
-   "summary": "New Zealand Dollar strengthens above 0.5400 as traders brace for RBNZ, Fed rate decisions FXStreet",
-   "published": 1796712508,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796713293,
-   "id": "34499da79ac18cc3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b7fb8acf58f6b2c1": {
    "title": "Bitmine Holds 6.1 Million ETH, Near 5% of Ethereum Supply - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjNCM0pRZ004VzRqUmViYkRmTExRVW02N082OWJMTmVLdGRSY1ZIS1VHeHRTQmJ1V2Ric0dESExZanE5YUNtZlBUZWx2SGpHRGRLVk1JOVlUQ3pPcExUSXRlc0NweElpV0hWSXM1WXpia0ZLMVJHbmpTQ3VpYVNLbU5rMDFhQkFQZFZXc1c3c3diN2c?oc=5",
@@ -2013,25 +1956,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4062baf000a92c20": {
-   "title": "XRP Rich List December 2026 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMnc5eVhfdXpaZjBPTWlCWkdUWnF3VW8wdk1uNlJFM1ZTRjhWU1UwTmlmM0kteUdSRVJWU0RLdDFxTWw0cFVGelFLUm9fZVlUZUcyUE5MOWJoUU52RmhzX2dnRDE5Ny1Ua1k4bkh0a1NxNW5yQWNDVlZ1b9IBe0FVX3lxTE1sMnc5eVhfdXpaZjBPTWlCWkdUWnF3VW8wdk1uNlJFM1ZTRjhWU1UwTmlmM0kteUdSRVJWU0RLdDFxTWw0cFVGelFLUm9fZVlUZUcyUE5MOWJoUU52RmhzX2dnRDE5Ny1Ua1k4bkh0a1NxNW5yQWNDVlZ1bw?oc=5",
-   "summary": "XRP Rich List December 2026 Coinpedia",
-   "published": 1796712179,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796723327,
-   "id": "4062baf000a92c20",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -29180,7 +29104,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "df3776d7c61342b1": {
    "title": "MARKETS LIVE: London faces cautious open ahead of Fed rate decision - Yahoo Finance UK",
@@ -29408,7 +29332,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "1f86bb0c67de8438": {
    "title": "U.S. stock futures slip as traders await Fed rate decision - PrimeXBT",
@@ -47452,7 +47376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 1
   },
   "fa13d408eb48126c": {
    "title": "Veteran Economist Drops Surprising Verdict on Nvidia Stock - TradingView",
@@ -50960,7 +50884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "72d5123e8e5f4700": {
    "title": "Ethereum Price Today: Live ETH Price in Dollars, Pounds and Euros - Around Prague",
@@ -53422,7 +53346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "b98a1e4525d8daf6": {
    "title": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec - Crypto Briefing",
@@ -55678,7 +55602,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "ea0cd2f42da07f37": {
    "title": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 - 24/7 Wall St.",
@@ -56125,7 +56049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "bebbb5acac17bb10": {
    "title": "Ethereum Foundation Makes Quantum Attack Defense Top Priority, Targets Mainnet Upgrade for Q1 2027 - BigGo Finance",
@@ -56361,7 +56285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "c6db5078a5322506": {
    "title": "Look-Ahead 2027 - CoinDesk",
@@ -61120,6 +61044,167 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f31773064f53a660": {
+   "title": "Microsoft Bitcoin Strategy - A Presentation by Michael Saylor - Strategy",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXJGTlFjM0hhN1dQUlFKUlkzaUt1aDNmNlBaQzBoc1BFUGJFeTJXMlo1MmNhaGc3TTAtSnBhVDFrSW9QODYxUWgwYUl6ZnFVOTB4RW9fYktmWlhDbTd6Ympvdzl6X3JWZzNuR09fdU5Pc01IWEcxWmdRcFBpeEVsOW1LMFdiUWtGMEIwYU12VDZkZENq?oc=5",
+   "summary": "Microsoft Bitcoin Strategy - A Presentation by Michael Saylor Strategy",
+   "published": 1796878947,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796885458,
+   "id": "f31773064f53a660",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11d234baf7d7374d": {
+   "title": "Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHhNMHI5ZVBXbGhPN1dISURHNHU5QWIwMFJra1RUeGZaUi04VHFvWlBUdmMxUUJ5RkdaQ2RXY3czcEZHUmh5eUxaSm5NTGpDMU5qZjlKQlJTR0VWZFViWW9QWVRUbFVUSUg5OGdJLWZOSkZoeVFRU0xEbzRnWE5QcDd3aDF3XzFmcG1YMm4zOXJ4cEY1dVd6T0s4NGpxTUpUVHAtSmdzZUxzQ19KSzZaUGhB?oc=5",
+   "summary": "Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes Bloomberg",
+   "published": 1796884740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796885458,
+   "id": "11d234baf7d7374d",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc0a1c004bf371cc": {
+   "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjVXV04tOG8xcWIyMUV6QjdxX2F3Mk03Ti1TVkxzMVdORTJXbEVvTGhXQTNHdVpySXpKT3BLRUxEQ3BwdFBuNVNrcWtqT2E5azhUMG1jUG9USnlfamI0MTFQUjRpOXo4dS16dDFUX2EzdFlWWnFDZUtyeXRiekJ6dDdBbw?oc=5",
+   "summary": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights Investing News Network",
+   "published": 1796868115,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796885458,
+   "id": "bc0a1c004bf371cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96f5236cc9ea851d": {
+   "title": "Ethereum Classic to Host Community Call on December 11 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDI0akE0OGRtMW9YeG1IQ3duN1ktakgyOHhsbGNKeThYS2NTdk1VMk1ta25OR0Z1WnB6TjVBeG5QelhEU2t4Y0RrYkN0NFhpUjRxckVWc3NjT0FzNkJPZ0lhVllFazJJM2NTM3dycFJpQ3JucTBxMEppejJTdXpNajU5OUtYajdaaVJua2JYcUlZYzRLNjRnbHJNT3hyOTZSMDRWamYxUlhScTFvT01ZbnRR?oc=5",
+   "summary": "Ethereum Classic to Host Community Call on December 11 TradingView",
+   "published": 1796883120,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796885458,
+   "id": "96f5236cc9ea851d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e1e658337b0cd34": {
+   "title": "Ripple's Schwartz Could Be Bitcoin Creator Satoshi, Hoskinson Argues - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYnF3ZE5QUmZKSFYwVXM4NE92eEtzVWRla0JnMGFmekFGdkQzdTJXRVJYVnBVQkl2NWdETHdISkxlazFSRk10cUl1ME41LUEybTVjR1czNGlrZWkxMUEtZElXZFJzemdEaFBtMWZBNzR0TFZ5al9lbFItYktxeXJjMENxcWNfVXlDZ2l2WHp0cFNsY1BtVDhiYTVOSHFNOWoxYWVydjNTNGE5ZG9Keld4dWRKSEZUakozcFZJNnJpb1dXZkE?oc=5",
+   "summary": "Ripple's Schwartz Could Be Bitcoin Creator Satoshi, Hoskinson Argues TradingView",
+   "published": 1796880780,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796885458,
+   "id": "7e1e658337b0cd34",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbb88ad9303fca01": {
+   "title": "Mastercard, Stripe Join Solana Group for Quantum Security Upgrade - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51LWJtdWxYSHVrd0gyUl94V1I2b0g2d2Nza243TXBqN3B2N0RBdGhIRU8wVkdYYmpfa204bE9Sa3lXR1U1c2I2SERKV3lYcVpseXNxWHBreHE1S2c?oc=5",
+   "summary": "Mastercard, Stripe Join Solana Group for Quantum Security Upgrade www.tokenpost.com",
+   "published": 1796884449,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796885458,
+   "id": "dbb88ad9303fca01",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c34d1df99d337e6d": {
+   "title": "Washington Only Wants to Regulate the Crypto It Can Freeze - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaV9WdEdmNlVxVENTeFVzMjJtbVpvWGNhYldVdWFOcjRUcXVzdlV2N2RnaFQtSVdqV2V3R2FUTVV3TThheGUxY3VVMV9NSzBlZzUwY3FLTlB5N05PNXpvc1p3NjRiX0p3RHJfQU83QzM5SVdXODEzMlZMZzM0VFFjdFJ1MWxjX3FoYm1mUGtVdTB6ZG1DMWdVaDFYZUNMLW5TdWlsc2Nfcy0?oc=5",
+   "summary": "Washington Only Wants to Regulate the Crypto It Can Freeze Bitcoin News",
+   "published": 1796873400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796885458,
+   "id": "c34d1df99d337e6d",
+   "score": -0.716,
+   "words": [
+    "freeze"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2298dcd95d7fd02c": {
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUp0X3hyaVZSd3hVb0hOQlZpTHQxNG5yb1cwM1JEbF9FanFIQ3NTdWxKelVtSk1nLWNqNG9NNHdWbmtpS1VJQm10Z2FXRkl4ekQzd0NpRGtuTjdlMzRWaEVBTFdJaG12S2VNNjRmbnRiNFdRWmItRTNRSmNJN2Uwc0ZzaEltXzJ3cnVVbGNvYTNJZw?oc=5",
+   "summary": "Stock Market: Will S&P 500 Open Up or Down Today? Yahoo Finance",
+   "published": 1796883420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796885458,
+   "id": "2298dcd95d7fd02c",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
