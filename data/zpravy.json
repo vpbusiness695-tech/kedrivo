@@ -1,84 +1,5 @@
 {
  "articles": {
-  "0e3d0b15df40fa59": {
-   "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
-   "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
-   "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
-   "published": 1796706783,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796707259,
-   "id": "0e3d0b15df40fa59",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa9f5062ab444ed1": {
-   "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-   "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
-   "published": 1796706697,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796707259,
-   "id": "aa9f5062ab444ed1",
-   "score": 0.572,
-   "words": [
-    "adoption",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1df533c2c83ba0cc": {
-   "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFJLNXl6U2dTUkRZazNDbW1aNkEwY182MEN1cGhMMWtuLWp0MUdrRnU0a2lBQ3NaenNuNjdnRHZqaEY1WklWVC0xeEtQekt6TG0xd1FmWVFETnBNZlk4ME1xbWNvbkp5SVV2WlpnakZFMmpRN3hURW10dWtYcTZlbXJLWGpLMzVYZG41ZjZlUUdMSGJXMUd1TEhxN095NGFpTWxJMjF2UjRjUQ?oc=5",
-   "summary": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts The Block",
-   "published": 1796706660,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796707259,
-   "id": "1df533c2c83ba0cc",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6cbf97a2ce94e3c8": {
-   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Alton Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaW5RaW11U3pyQlltZGFOV3JtRUNJcVNoTVk5ZlVXVnhUYW1BQnZUYW91cFhTbW9fdVFtTlV5dXh5YjgyNkprXzVMNzVzdUlfN2NmbVA4RU1EVFBxUmNINGlsdm9qcDk5T2dNcjVveWZ0Zkdvc3ZWV0w0NFNtRHAyQk05ODNFZ2Ruank0SlVYMk1JYXlXWDFybVYtUVZhRDc5NWk0TXVRY3Z6N2RCWFYzYk85UQ?oc=5",
-   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Alton Telegraph",
-   "published": 1796706980,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796707259,
-   "id": "6cbf97a2ce94e3c8",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
   "0ee29b6452266ac2": {
    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVBZRFRrVkdhVFRZZGtEQzl6Yk1Ga190Z0VYd3FKV18zNGhSaXVYTkxsS0tBaHhId2wzNzYxWlBsZnNqdUJGR0NodzRjVWJ6ZTdUZjZYZnN6cURNdXM4Z0FlcGh2N21Pa2h6aVc0OHhRWUYwaUxkeHE4a2ZqZDkxUUdnb3J3UE93bHBZQVNrWGMteWxqMDd5U1NFRW5GbXk1U1RtczIyYUNPTjhwX21Iei1Hc2Etc0U3YXVzdnl2bHA?oc=5",
@@ -120,25 +41,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fd3223307dfa47ec": {
-   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Laredo Morning Times",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzY2VEpjSl80VHR4NFVtSkM0X2pYdkg4QUJ6dmhnNUFxWWFaUndrVVJZRFdQekdSa0owdGQ3V3llblB2eVgyR3JNckxxbHFXVW9nU3lsQkxsOTlkU29ra210TWpnWk5MNDZtSVlrRVpTVHgtS25MT0xKay0ydkNpbXRDNDFlQ3dQdS1iSVdqX1g3YjhSS0JFVE5lLTI1T1NFblZELWpVQmg1WnFRc1hZ?oc=5",
-   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Laredo Morning Times",
-   "published": 1796707159,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796707872,
-   "id": "fd3223307dfa47ec",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
   },
   "cf46e83d725c2f9f": {
    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test - CoinDesk",
@@ -587,25 +489,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1902e0a0cd119c08": {
-   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - myMotherLode.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHNheUlFUE5xQWxWb2xoV0xyUWlISDVNVXQ1WUxoRjJ5amwxSzRiTHNtRkFoUG14b2V0TXZRNXV3SkhhZ1lLTHBZSWVFUmd1dmx3N3g5dmtYdkh0d2ozdndKcVlSdlA5a2cxQkJkM29uZWctV1V0d0tBdWFPaE5KVmVack9qeVU3OGEwY2xUNlRsLXdzanduYXYxMGktQzhQWGlUNUp1djRNSDhjR3ZRZ2s5SW1zRWNOLUFwZHNCa0VHLXprYi1XX3VkS1pZN3J1ZmhJQ9IB1AFBVV95cUxQZHNheUlFUE5xQWxWb2xoV0xyUWlISDVNVXQ1WUxoRjJ5amwxSzRiTHNtRkFoUG14b2V0TXZRNXV3SkhhZ1lLTHBZSWVFUmd1dmx3N3g5dmtYdkh0d2ozdndKcVlSdlA5a2cxQkJkM29uZWctV1V0d0tBdWFPaE5KVmVack9qeVU3OGEwY2xUNlRsLXdzanduYXYxMGktQzhQWGlUNUp1djRNSDhjR3ZRZ2s5SW1zRWNOLUFwZHNCa0VHLXprYi1XX3VkS1pZN3J1ZmhJQw?oc=5",
-   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent myMotherLode.com",
-   "published": 1796707002,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796710863,
-   "id": "1902e0a0cd119c08",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
   "8d027778d18b7f39": {
    "title": "‘The Real Opportunity’ Goes Far Beyond Bitcoin: Kevin O’Leary Forecasts a 2027 Crypto ‘Turning Point’ - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdENIeTRUR0RrMy1MU24zUjJ1bGttUUxxOXFra2J5cGlUMXJBdnN6NENDajJvWkNTbVMtRE9ma0p1dERhU0gwX3hIX2gzV3BodUdYS1dTbUItSV9KNVNKenI3V0htc19oejEtV3MwTGFUVEpMZ1pfOGdPRkFFNW00SV9PSmd6THVKVncwX2oxeW9kanBzMWR6em5XNEQ5LW40d3JaVHNrZHFpclE3TU1wMFFUaWhhYkI3blNXVDZkVlFLWmdGR3d5RkNxNnhTQ1FmdU0wT3JtdnpNYkpqSGM4?oc=5",
@@ -1004,25 +887,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cc2a3fa3c8e8fd77": {
-   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Times Union",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPem9UNWtOcHg3aGZnWG5RRW1qdWQwTEx3SlNYUGZQdGpsOG5oRl9Ya1NkbXp3VGRTWWxpajluY1RpTVFDT1YxNG9QYTkwbktxVjkySnMwME5PUFNjX0FvZ1JJVDNaQmZJRDctY3VuV1FzaFVmRG9MZEZtLU9JcDVFaG5qdGJQamZvQkZiU3hGZWF1WmV0aTN6b0I5akN5RnZiZk53ODlWOUtiM0ZHWno0Zg?oc=5",
-   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Times Union",
-   "published": 1796707176,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796713771,
-   "id": "cc2a3fa3c8e8fd77",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
   },
   "b7595b4aace51646": {
    "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
@@ -30312,7 +30176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8a76952673cb39f8": {
    "title": "Solana Makes $1B a Year but Nobody Knows — Kyle Samani - CoinMarketCap",
@@ -46595,7 +46459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b76a29eda33411ec": {
    "title": "Bitcoin ETFs Draw $632 Million in Two-Day Rebound",
@@ -51017,7 +50881,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c290e89947ac3056": {
    "title": "Fed Raises Rates Despite Trump's Demands, Sending Bitcoin and Gold Lower - Yahoo Finance",
@@ -56595,7 +56459,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7e8a3bde57ac0970": {
    "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost - The Motley Fool",
@@ -58043,7 +57907,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "66ecab9abcc8032e": {
    "title": "Trump Rages Over Fed Rate Hike - The Fiscal Times",
@@ -59511,7 +59375,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bc436dbc84a73044": {
    "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com",
@@ -60828,7 +60692,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "362818c1a536f39a": {
    "title": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 - PRESS Insider",
@@ -61394,6 +61258,101 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "88ee26e2e1084dd3": {
+   "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+   "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
+   "published": 1796880000,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796880055,
+   "id": "88ee26e2e1084dd3",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08ee897f80122495": {
+   "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX19TTmZCaExVWUsydmVPTXR4cmlaWDUzNXFqNkNDWUcxemhlRDRTUGJtNjRIdlZoemZkZ3dmY3IxTW5MeDJIYmF4UVJuWllac3dQZkVpRDJNY25IYndPSkI1RmhyQWtITDh5Nnc2eVdITERqNkFCZmgxVVdNdDloVWgxOGJ0ZEltSkQwMQ?oc=5",
+   "summary": "Bitcoin Slips Below $50,000 After Fed Raises Rates The Defiant",
+   "published": 1796858361,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796880055,
+   "id": "08ee897f80122495",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4ca9e97a20c9ace4": {
+   "title": "Robinhood is coming for crypto’s $61 trillion offshore trading market - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVV8yeU1FUS00LV8tY3dTa003aU13S09OM1Q5WnNsUzJMaDRFcno2d0ZnT2VpTHluQkFEcG82aWJWZjhUTDUwcVBZQVAzTVVEYnU5RXlsQk5rOE5ocjhiamp0dzd6VDFyT095NWJMeVFoNWpBYnFxSXkzX1p4emVkY0JMdmJPRlgwZm94UnBoUkRNNm12Z0Nz?oc=5",
+   "summary": "Robinhood is coming for crypto’s $61 trillion offshore trading market CryptoSlate",
+   "published": 1796837425,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796880055,
+   "id": "4ca9e97a20c9ace4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b49a5338e1d98342": {
+   "title": "Quidax becomes first fully approved digital asset exchange as Nigeria tightens crypto oversight - Business News Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX1VnNzJFX1E5VHk3ZV9qdWg4R2lFUVJ6aHdhWTc1TGduU3RtTFNyWEVPR0hWeEtlSWFoR2ZBTURYclNWdW5zV0FtbTYteU5oQ212TGhkTDg0XzJGZXREUHhxNlVURGMtd0F4bm1Da3FsVF9qenhLWTVFM0VnOTd4RFhubXBhaF9CSEdJZldWSDJjUDRQMUd3R19acWoxbThJb21GU1hCNk5XTVo5N0N2NjU0bnRjUVp4RmJTZVNkNVRlUFgyanJ6bjUzRWhBeUVlUmVuYw?oc=5",
+   "summary": "Quidax becomes first fully approved digital asset exchange as Nigeria tightens crypto oversight Business News Nigeria",
+   "published": 1796879406,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796880055,
+   "id": "b49a5338e1d98342",
+   "score": 0.716,
+   "words": [
+    "approved"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d436c872724be73": {
+   "title": "Fed rate hike will hit those with credit card debt hardest - The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcTZLQWhJdDZHWXhPNzlEVURCWnBKY2xnNkhJcV8tcEdqTXZyWVVpTjh0RFotNktJUEFoYV9RN010QTFqdVpyOWFxREtyRWdLU1Vzd2wzeDlvd1dhRFZuZnI1dGUtcXd4WVFPcS1SRGtmajhWdVNpMnR6MTBYUkVZTkwyNlBONTVhclhJdDNwZHRQRUI0akdSMmE2cVVCTDB3eUJtQ3BSaWZXYUY2amZwaXdiX1gyX1RUX1c0Qkwwd2pVVzRYSS1faE5HaHhSMlhzMzBOWWZMRjg?oc=5",
+   "summary": "Fed rate hike will hit those with credit card debt hardest The Washington Post",
+   "published": 1796873903,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796880055,
+   "id": "3d436c872724be73",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
   }
  }
 }
