@@ -16,15 +16,15 @@
    "risk_usd": 19.89,
    "notional": 1597.93,
    "entry_ts": 1796936488,
-   "checked": 1796945486,
+   "checked": 1796946063,
    "reason": "„Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com“; sentiment BTC −0,21 (131 zpráv za 24 h); trend: cena 47 278 $ pod 50h průměrem 48 583 $; RSI 14: 34",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.76,
-   "last_price": 47133.8,
+   "unrealized": 4.89,
+   "last_price": 47100.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -6212,6 +6212,10 @@
   [
    1796941894,
    2242.63
+  ],
+  [
+   1796946063,
+   2243.76
   ]
  ],
  "next_id": 87,

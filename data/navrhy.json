@@ -17335,11 +17335,11 @@
   "157": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 74,
+   "quality": 71,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 14.5,
-    "RSI": 9.7,
+    "RSI": 6.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -17360,12 +17360,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ETH −0,08 (52 zpráv za 24 h)",
-    "trend: cena 1 453 $ pod 50h průměrem 1 474 $ (−1,48 %)",
-    "RSI 14: 38",
+    "trend: cena 1 450 $ pod 50h průměrem 1 474 $ (−1,64 %)",
+    "RSI 14: 35",
     "ATR 14 h: 10,50 $ (0,72 %)",
-    "riziko trhu: 🟡 Střední (44/100)"
+    "riziko trhu: 🟡 Střední (42/100)"
    ],
-   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,08 (52 zpráv za 24 h); trend: cena 1 453 $ pod 50h průměrem 1 474 $; RSI 14: 38",
+   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,08 (52 zpráv za 24 h); trend: cena 1 450 $ pod 50h průměrem 1 474 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
@@ -17384,7 +17384,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 467 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 475 $.",
    "ts": 1796936488,
-   "valid_until": 1796952686,
+   "valid_until": 1796953263,
    "paper": true,
    "trend_ok": true,
    "sma50": 1475.4270000000001,
@@ -17432,7 +17432,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1575.15
+    "notional_after": 1572.81
    },
    "id": "157",
    "status": "novy",
@@ -17440,7 +17440,7 @@
    "messages": [
     2768
    ],
-   "checked_ts": 1796945486,
+   "checked_ts": 1796946063,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 15\n\nVstup: <b>1 462 $</b>\nStop-loss: <b>1 477 $</b> (1,5 × ATR)\nCíl 1: <b>1 438 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 430 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 1,08883 ETH ≈ 1 591,66 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjVzT1hnOFhSdlluTHZvdElYWkhNYU5ObGN3c1pZRnY5Y3NQSG1ySDdKSjVBaHo1ckZrVFMySlZEckpTZ25ldFdFcV9QX0ZYSnBTTkNIMWlOaUhtMFRwZ1MtZHlxdFg2cEJxX1VURWtodWhsWUE3LTZId3YwZDFzSEpSUEg3VVZRSUtqd3pmS1JUekpOQTRzYWppdDNHZ1pJOHgweU40b3ZwUU5ldGNVTVBn?oc=5\">Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper</a> (Google News: ethereum, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjVLUTU4ZzliUGFuaVE2TlJfSDVMcnJfZ1BicDhURm5td2VvV1RRVHU1ZUtSYTBLaXo5aTVoMUhZU3ZLVnF6Z3FKeGtTVTBobGdsZHgtVk1sMW54YVY5WTZ4LW5MZnlCS180YzFFSWF6MEV2WjR2bV9CWi1rdU5DQ0JWV3Z4dTlONldpaVdEbjZueEtvQkY1dFNEWG5nOXZyaUVUTXhRajhlNlZ6YkJEUUJKY19zbnZsdzZuY2Znb2JVd0xlRzRFYVM4MzBFdw?oc=5\">Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com</a> (Google News: XRP, −0,72, 3× zdroje)\n• sentiment ETH −0,09 (53 zpráv za 24 h)\n• trend: cena 1 462 $ pod 50h průměrem 1 478 $ (−1,10 %)\n• RSI 14: 43\n• ATR 14 h: 10,45 $ (0,71 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 477 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 478 $.\n⏳ Platí do 00:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 31×, úspěšnost 39 %, průměr −0,02R\n🥈 Druhý nejlepší: BTC short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796943058
   },
@@ -18016,16 +18016,16 @@
   "163": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 81,
+   "quality": 82,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 27.1,
-    "RSI": 4.2,
+    "síla sentimentu": 26.4,
+    "RSI": 5.3,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 27",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 26",
    "entry": 47045,
    "sl": 47566.277437091085,
    "tp1": 46263.08384436337,
@@ -18040,13 +18040,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,29 (129 zpráv za 24 h)",
-    "trend: cena 47 155 $ pod 50h průměrem 48 321 $ (−2,41 %)",
-    "RSI 14: 33",
-    "ATR 14 h: 355,38 $ (0,75 %)",
-    "riziko trhu: 🟡 Střední (44/100)"
+    "sentiment BTC −0,28 (130 zpráv za 24 h)",
+    "trend: cena 47 073 $ pod 50h průměrem 48 256 $ (−2,45 %)",
+    "RSI 14: 34",
+    "ATR 14 h: 363,69 $ (0,77 %)",
+    "riziko trhu: 🟡 Střední (42/100)"
    ],
-   "reason_short": "„Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin Ne“; sentiment BTC −0,29 (129 zpráv za 24 h); trend: cena 47 155 $ pod 50h průměrem 48 321 $; RSI 14: 33",
+   "reason_short": "„Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin Ne“; sentiment BTC −0,28 (130 zpráv za 24 h); trend: cena 47 073 $ pod 50h průměrem 48 256 $; RSI 14: 34",
    "news": [
     {
      "title": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin News",
@@ -18065,7 +18065,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 566 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 319 $.",
    "ts": 1796944262,
-   "valid_until": 1796952686,
+   "valid_until": 1796953263,
    "paper": true,
    "trend_ok": true,
    "sma50": 48318.704000000005,
@@ -18113,7 +18113,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1518.32
+    "notional_after": 1485.04
    },
    "id": "163",
    "status": "novy",
@@ -18121,7 +18121,7 @@
    "messages": [
     2793
    ],
-   "checked_ts": 1796945486,
+   "checked_ts": 1796946063,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 27\n\nVstup: <b>47 045 $</b>\nStop-loss: <b>47 566 $</b> (1,5 × ATR)\nCíl 1: <b>46 263 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 002 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,03285 BTC ≈ 1 545,58 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOZjkzaTNZM1JxdzVncjBYSjVBUzF3b3MzSFA1b3ZQOV8zNkpZNl8xNWU3Wl9jWnpLajI3RjdZSVBKVEx6aDA2cEJiWkc4bTNPX1JEdU9CNWl1OXhfYVNDTUJ5Y0dOM2FScnl4SVliTl94Skl4STlGMnBPZlpoNEQ1V25hcEVQTV9Zc3BpNVVnRlVXbWVNU3gtbUF3em5JVlVfMFpkXw?oc=5\">Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin News</a> (Google News: bitcoin, −0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdsbWRXR25kci11QUZpMWxIdzRiYWl4c1pNalJVY1JfWUE1TGxGWXUzaExHMWxyeF9GcW5ZWm9hdlZ1d0ViS3NQWjgtZlJRcnFUVVhqVGhGdjZ4c2ZOcVBhdlRaNFJxTkJpMTUtLVpPVEc1aWdCT2xzWFNnX3NWNUt3MDFDUm9wRGhPVm0wdmVablZaZDFQYWZ5ajhSRjlFN2tlaUJkY0lmSkN4VEZYSGI2aFZra0ZUdVM4cXBPS2s?oc=5\">Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block</a> (Google News: bitcoin, −0,91, 2× zdroje)\n• sentiment BTC −0,29 (129 zpráv za 24 h)\n• trend: cena 47 045 $ pod 50h průměrem 48 319 $ (−2,64 %)\n• RSI 14: 31\n• ATR 14 h: 347,52 $ (0,74 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 566 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 319 $.\n⏳ Platí do 02:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 10×, úspěšnost 40 %, průměr +0,06R\n🥈 Druhý nejlepší: XRP short se skóre 78 – RSI 25 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
