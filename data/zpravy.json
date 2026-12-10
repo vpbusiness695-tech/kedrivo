@@ -1,24 +1,5 @@
 {
  "articles": {
-  "53c1a0637f113ac2": {
-   "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal",
-   "link": "https://cryptoslate.com/bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal/",
-   "summary": "The cap matches the June issue’s base early redemption value, and retiring all 3.5 million shares could save $33.25 million a year. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796725846,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796725868,
-   "id": "53c1a0637f113ac2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ca03e48a6277380e": {
    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
    "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -55,25 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e041be5c657175e6": {
-   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWnVYUE1naUdVSXpDMDBuUUpDQkRHbEFVM1RUMEp4RXFCYll2WEFxLWNtX0ZMem5xRzFCelRtUmt0eE5RSF8xR1hyLXhaTHFvbVdyVmlLQlJudW1FM0NPT016Z0Z4cndLcVFkWlFRb1ZDaGpKNnVNZDV6MlFXbU9HWFU3SmxoRExtZm1tZkJHRXZudnZnZ3pmUUhSLVhNcHFMbzJvemFlbWJoYXNoV3BjaF9oaUJaN0dwNTdsMi1PdHZIU0pVeVpTck1qNkw0T19hMHc?oc=5",
-   "summary": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion The Block",
-   "published": 1796725860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796726456,
-   "id": "e041be5c657175e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f2c4abd615bf1899": {
    "title": "Bitcoin Selloff Overstates Near-Term Encryption Risks, Julius Baer Says -- Market Talk - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEhxeEh6dW51SFVaeElsa3EwVFZQNWFSMEhsWFUwN0w4LTRwZkpHbnRmZThLT2Y4TFFid19mYUozd2tqRHRHbEFGVnI0bUNrOGRTMi1ERHNzRkhUX1I1TkJlSTgyU3d2VzR5U3NqR2tEMlVLa3hBRklNNVFsZFctX08tOS1BR1dOMU91MXU5aGRQY3pGaGZEMGJkTEZUeEt6VzRNd2hSZ09vVTVpSXhRWEVmM1A?oc=5",
@@ -92,84 +54,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "05b3ee0b043c367a": {
-   "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVGMtSXVLQzdoVlJUS3JNQk5jV0ttVTlSX0RvZHIwaC1VdW5zWUZFcG9wZVpPdFptZTBzeXpxNVFKRjVzTGk4dHVaVUNaZ2pHTzk1VFFVVGh3UE9tQ0w5ZFNjM2JVbXh3X1hyN1Y4V3QxZUVhYkpUQXkwcW1ZbG9YN2RlWUlUM21EQmVaUXdsWGNjMmlNMWFBUmFUTjFCOVZ0OUNzc0JMUzZWcHFVV2VfeXlEQWlTYnBtQ0xWMU8zX1RiODU2VWVR?oc=5",
-   "summary": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal CryptoSlate",
-   "published": 1796725846,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796726456,
-   "id": "05b3ee0b043c367a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b87e5ab0ded8e501": {
-   "title": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYR0VDV3QtbXJpdzRneGRESUxCODlLUm1qMU9pOUZUd2RFR1ZVblQ4REVGRE9tWVliT0pvS0FyNnF3UlQyOEEwdTI4OEhZOVYyVS10dEpVYnZTM0E?oc=5",
-   "summary": "Solana is racing to go quantum-safe, but can its price escape a $32 crash? Cryptonews.net",
-   "published": 1796725477,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796726456,
-   "id": "b87e5ab0ded8e501",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "7db2c56f7637ef4c": {
-   "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUzJJaHctaXd4X1Z0ajB3eVNJQVQ2blBvNUJuU3Bna2UyUEUtUUpsSVBSNFMwX21LLVR3YTBHNWFGZUdDWnA4RGdYUVYxdTBjMkozd2F0MnJJZFN5SW1FTXFLR1dBNmhyVkhOVUlPX25NMDRLamxrT0s1dHZ4SnJReUp5bE9iWXlHd0Z5Q2hMZHdzZFpZbk5LdTlpV0dNdkNLQ0Y3SVhmMm1GSkp2dDRuTlVjOWYtdlE3OW83SVFGR2YwelZZeXhVazlxMjNqN2VJWDlHMTZETmVKbEFsRWZ1TW9LSEJObVhu?oc=5",
-   "summary": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave WEEX",
-   "published": 1796725619,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796726456,
-   "id": "7db2c56f7637ef4c",
-   "score": -0.716,
-   "words": [
-    "liquidation"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "72195a3a33d5b514": {
-   "title": "Saturn STRN Binance Alpha Debut: What Users Should Verify - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWd3a3ZSY3F5eHJ0U29wLWEzeHI0a0dKR1d0eU53YVJwaEo0cm9WUVl1UU1uTmFmSVBYUE1QSFRoQ0JyYk1xQzhKdkZqc1EwcVEwVkwzenVvLXRRNlBnUWdDa2w0UlE0MVA3dnRoOU9qQnRBQzJLNEVCTV9WTUswdzdxcEptZjQ?oc=5",
-   "summary": "Saturn STRN Binance Alpha Debut: What Users Should Verify CoinGabbar",
-   "published": 1796725500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796726456,
-   "id": "72195a3a33d5b514",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -212,23 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d91536799e12e460": {
-   "title": "Gold steady ahead of Fed rate call, US inflation data - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOTRJbTJDd0FQTmJWQm1IaUNWbHA5eUlsY0hNT2NkT3ZHYVZIVVRkdE9mWHF6cFZfRDE0cWZORXUzdk90VE1XZ2pJbldtUkI5X3lQMm5EeEV2d3R5QU1lb0Z1aVRBMDBoQUxKUFBzY0g0VGlIRGViVVpqNzVUSU9WWURYZC1JVDZQM3h3dG0zNE1iamRrX0wySUwwZWtfNHFjYmV0LUVBWUwxN3h2TlhENXVuT2xqRFlOdk9MVGFqOA?oc=5",
-   "summary": "Gold steady ahead of Fed rate call, US inflation data TradingView",
-   "published": 1796725683,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796727058,
-   "id": "d91536799e12e460",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "abbc28a732ae10ca": {
    "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
@@ -1222,23 +1089,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a80d396f78cb060c": {
-   "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmhXM0tQMVNfbXpuWW9JQnMzR3JISS01bEVNM19qaUJuQTZxSVRKcVU1c0JiQnZFTnNpNTBmSU5SOE1BLTVhdnNtR3hPT0o3NUJUVEtIM1lKYkJnZmtRQUFWdzZBRmdOV2Z1MmFaV2g2akRuMHVuY0U0Rk5TbnpBdV81YWF6ajFyQnZlckx6NGNVTUY0R0Y4LWJzYzNpMVpnLW9EN1pINEg2MlNMWEtHVHh2OXVhRkM4V05ENVVlcw?oc=5",
-   "summary": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. WSJ",
-   "published": 1796725800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796730665,
-   "id": "a80d396f78cb060c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "fecfcb516aac107a": {
    "title": "EM currencies tread water heading into US Fed rate decision - TradingView",
@@ -4406,23 +4256,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1ea76c6e38b9ecb1": {
-   "title": "Gold prices hold near three-week high ahead of Fed rate decision and US inflation data | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0hZNVVfcjFub1NwU243cGpaanh2eUI2TzIzYmY5dElaU2QzaURFTVd1MDhSeGdlSzBoX04tTWhWai1fYUNRazhsWi1zT05BZFVlMlFvN1VIdmFqQlczMnlVNk95WVNFc0lNYXpGM1NlaWlkTWFNdk14eEd5VTdSVUpDX2t5VkVxNUdsLVBtNVgtNWZYRzBlWlgwY05SbndELUoyMjRaVkM1cFdJczMwMEdhTXdWQTZaNTBHQTAza1YwaTJranJLTHF2OUtBSlFpZXozQUZaSUg0UGRLSkNObXlfcmNJcFFrTlJnWl930gHzAUFVX3lxTE9xRXp6QlBtSWEwMFczR3J0Y2FFdjdYeUVpQWhCQ0pad2g2cnd1QS1md1ExWXJSX1NZMkxBNlhpZ2JlZUVobEZVYXQ2M01hSmwtTlZTMlZlbFJyem5BTFpPdnRpVW9wazJYNmhZQk9ZeWZpLUNOTm5oaHU2YjN6M3hmZ3kybHlOSWVmcnMzeFJPLVhrMVFHZllEZ3c3WEZ3Wms4b1AzQ2RSSVFNOWRYUFN1R2pyY3Q1Q2tseE5mTXZpSEZuMzU3aXZ2RUo2SFVIcXFnT0JmZnJ0RzkxbVlUSWstOXJQT3lnaW9yc0VRbVV1eUVLRQ?oc=5",
-   "summary": "Gold prices hold near three-week high ahead of Fed rate decision and US inflation data | Hindustan Times Hindustan Times",
-   "published": 1796725264,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796737860,
-   "id": "1ea76c6e38b9ecb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4a8931b71260ec71": {
    "title": "Zcash poll sees near-unanimous support for quantum security measures",
    "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4618,25 +4451,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8fea67dd688ff278": {
-   "title": "ZetaChain (ZETA) Top Gainer Today: Solana Move and ZetaLabs on Dec 9 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU25iZFYwR2dELVZNalpGWktySlcxU1hmRTR1MU5aZzB6TENrZU9mVTM0VDh5M2oxU1EyVGRCMDVxb241VGROZUdyT080bFozUVBQSEotMFp0UlFLYzdCS1ZzWXJTVUFpYjhfU3JSM0tsQUZRMERBUl94NkN1Y01RMVlQa1VpV0RVNDl6emhRR2wyQQ?oc=5",
-   "summary": "ZetaChain (ZETA) Top Gainer Today: Solana Move and ZetaLabs on Dec 9 CoinGabbar",
-   "published": 1796725440,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796738488,
-   "id": "8fea67dd688ff278",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -5523,23 +5337,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "f4ad09a98827a041": {
-   "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXVOQzRFR1N4UDN2QmdLaTJfUEpTaW5iQ09PMlVaMnhWaGpwLWQzMml2TWREQjNsNE9LQ1VENmR4Mlh4ODJvZHBJYm9FMUNmSm92NW1md2tvSjhrQk5aN2VFb3hIckw1TXBOVDRSVTFoaUxBRGY4VzZpNS1zNzhhZldrOVFUd2RLczZB?oc=5",
-   "summary": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. WSJ",
-   "published": 1796725800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796740863,
-   "id": "f4ad09a98827a041",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "50b0d65020fed2a0": {
    "title": "Wednesday’s Fed Rate Hike Could Be Bigger Than Wall Street Expects. Here’s Why - Yahoo Finance",
@@ -29865,7 +29662,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b351f06f680e2ec6": {
    "title": "Ethereum flashes first weekly buy signal since June 2025 as ETF outflows persist - PrimeXBT",
@@ -30433,7 +30230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9bcfd408a011bd24": {
    "title": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows - Crypto Briefing",
@@ -46126,7 +45923,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "839a54132fa83052": {
    "title": "Leveraged Crypto Futures Europe: Revolut's New 10x Offering - The Cryptonomist",
@@ -60563,6 +60360,158 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "ff8a94e4620157b1": {
+   "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+   "link": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.",
+   "published": 1796898396,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796898682,
+   "id": "ff8a94e4620157b1",
+   "score": 0.075,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ae0d8426e5c6377": {
+   "title": "Japan’s SBI is building an XRP distribution network hiding in plain sight",
+   "link": "https://cryptoslate.com/japans-sbi-is-building-an-xrp-distribution-network-hiding-in-plain-sight/",
+   "summary": "SBI Global Asset Management’s awards ranged from 12 to 70 XRP per shareholder, giving two endpoints for estimating the distribution. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796898616,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796898682,
+   "id": "5ae0d8426e5c6377",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ce82607ece23ab5": {
+   "title": "Axios Reports Thousands of AI-Assisted Cyberattacks",
+   "link": "https://thedefiant.io/frontier/ai/axios-reports-thousands-of-ai-assisted-cyberattacks",
+   "summary": "CrowdStrike reported a 91-fold rise in the AI-assisted intrusions it observed from July to November 2026. The FBI urged organizations to automate key steps to contain attacks.",
+   "published": 1796898179,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796898682,
+   "id": "4ce82607ece23ab5",
+   "score": 0.149,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e3ae1e2b8e33d9c": {
+   "title": "Analyst reveals worst-case price targets for Bitcoin, Ethereum, XRP - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SWkNJTENITG00R0hQWmE2c1dmX3pyNnV2MFpTanFlMGJheXRVMVZBRVhtTU5tdnFDZU0zclFhZGF6ckFlMkd6czdzYU8wLWtoaXJfOE12eXJQQzJFWFB1SzRuYTJhWW5kbkxBNlFGaDFIQ2FZNDZ1OWRqYmo?oc=5",
+   "summary": "Analyst reveals worst-case price targets for Bitcoin, Ethereum, XRP Crypto News",
+   "published": 1796897812,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796898682,
+   "id": "7e3ae1e2b8e33d9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b9123d94bf574f2": {
+   "title": "HM Treasury outlines Project Athena digital assets plan - The Paypers",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTFaWUwtWnhhU3hpM2prVDcwbmJCYUNDdDE2UFRFR29UQzI3ZmJSemdDaGJyelFKQm1mNDhUcEFWTUNrU0RyUXZrS293TGVERDdRWEcwOFNqaUMtU0RWMU5Oc2VmWkJhcGxkS0cwV00walZ6V0h1a2JTVVphNGJ2MFl1SEVNaGw5TkgtcVB2dDlvUlJkV1dMeno3eUFrdFE2S0VsXzdPZ20ydw?oc=5",
+   "summary": "HM Treasury outlines Project Athena digital assets plan The Paypers",
+   "published": 1796895200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796898682,
+   "id": "0b9123d94bf574f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed73e71f15a06e56": {
+   "title": "Azerbaijan drafts new law to regulate cryptoasset market - Today.Az",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hTVNadUY0czZWZzFiTF9SMGswei1CdVYwZkk1NTRWNVZZSGRDUmhnTnRqQWlJaEt4UnBxS2FFdHR5akZraTB4bEhWYmtoX3pISlYzeUNRTlM?oc=5",
+   "summary": "Azerbaijan drafts new law to regulate cryptoasset market Today.Az",
+   "published": 1796889120,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796898682,
+   "id": "ed73e71f15a06e56",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "797f070250263f5a": {
+   "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVfTkYzMnlKTXJDYTFzZDV4dVFpcnVpNUJBelcwVDhtWlpYb0M5dFVXOXpwVFdkLWR0R013b1NPVHBjcTczaXp4b01KUmFLZ29zeXBFbk1kczNJYnNNM0dOVjM0S0JsT1BnVnUySmcxNEFCVDV2YU1STDFoZHZaNmdqX3BvYUc4ZEk5WHlQQjA1TnkwR1hBSg?oc=5",
+   "summary": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street Yahoo Finance",
+   "published": 1796896651,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796898682,
+   "id": "797f070250263f5a",
+   "score": -0.975,
+   "words": [
+    "fall",
+    "rate hike",
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "de83b19d238d174f": {
+   "title": "How the Fed's interest rate hike could affect consumer prices - NPR",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWJYN2kyZlZ3Rjl2TEZjT0Fmcmk2eVdnNzNjMG91ZmJVdjRidFIxNUhfLV9NTGQ0UzB6U3pDZVVjclluMUhHeEtmQWl1OE9JTHNCT0FNN2s2OXZMNXgyVVRWY1ZKOV9KdDNYZTVLYm5TeVRxbGl2UlBENGFLMVlYNHZRVmNEWUtuUE5EWE5mdXV2RkVlS0VPRmtfN2Rsckg2WkR0Y3JpRmU?oc=5",
+   "summary": "How the Fed's interest rate hike could affect consumer prices NPR",
+   "published": 1796895953,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796898682,
+   "id": "de83b19d238d174f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
