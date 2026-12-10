@@ -1,24 +1,5 @@
 {
  "articles": {
-  "954a912690d16afe": {
-   "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-   "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
-   "summary": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost first appeared on Bitcoin Magazine and is written",
-   "published": 1796772238,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796772516,
-   "id": "954a912690d16afe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eb9f3d2b331ec74a": {
    "title": "Fluid’s USDC Lite Vault Runs Short of Withdrawal Funds",
    "link": "https://thedefiant.io/news/defi/fluid-s-usdc-lite-vault-runs-short-of-withdrawal-funds",
@@ -35,46 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "66358c34302c9140": {
-   "title": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2daeXhhN3RUb2xNRHRoRTU0ZGFPVGprX3dFS1lGU1VmajJpUm5fc1FxQ0xacnNIRmN4NVI2blJqRVRITmI0YmNnb2EwUWFxVmM1UUJWQlpoZmhpUFFZTVBReXpObk5haG5LTXhjSGJhamF2WURuZUcxREs4V2tXS1AtUkF2Q2NybC0xYVNCMmlfMHlmc3R2eXl3bnp5OEV4MkZHZ0x5V193UExEUEROcDdNNVExM1B5RV9UazdwNTA?oc=5",
-   "summary": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? 24/7 Wall St.",
-   "published": 1796772540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796773258,
-   "id": "66358c34302c9140",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "19fba6f29fb4fb68": {
-   "title": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTGhxSXNOdnVXcS1GUE9FSzEtMWhQNS03ZnNjWmNMZFBVR2pySWZndEhTOXQxVHhaNndHbUxFblhuU3RwZ0Y2dTRuVnNhUWdBSm1nMkV6RENlWFdPbThmQW1jY3lUOTJTVHZwV0V6blM4QnM1X3pMU210SFlOS0Q2eS11ZEpHbFcwcEs1eXFod1EtQkdHMGIwY2JhTnJ2MHFWSWlIMVcyUXY0eGhrUTN6ZEJrWWFZTjIwQUpoNTNBdjVCekxXWWcwUUdBeWRrcXdZYXVzWTREVmpUUWZpTzdORTFtVGpibDlvTG16MUxyNA?oc=5",
-   "summary": "What Could $1,000 Each in Bitcoin, XRP and Stellar Be Worth by 2030? 24/7 Wall St.",
-   "published": 1796772540,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796773258,
-   "id": "19fba6f29fb4fb68",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "bf47b2f0fbf2a12f": {
    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
@@ -171,23 +112,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f04d59d426327455": {
-   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0lIVks2ZFpycXl2SVFsMXlPdGxwVFp0ZTFFZ2lqMm0yeVhuandWVG43eDl6dHVkbWFTOVRKOEFfaFI4aU40VXp3Y0lYWDNHMEg0Vkl2RUpKZFg1T3M0OFJMWE8yMTFKakp5NGNtY3NyTVFsZE0wR05YWm1yd0g5QXF5ZW1DNEpSUVQ2dEQyTDFjWFhiLVhFRW9mZFJFc0NCWmtVZURrY1FtVW1tOHRORldUWWhfX3gzQjVHSVNiRE9Xa0c2SHFmYmdVS2NkVjVFRldR?oc=5",
-   "summary": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision Bloomberg.com",
-   "published": 1796772405,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796773862,
-   "id": "f04d59d426327455",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "f0483e83e4e5a00a": {
    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
@@ -279,23 +203,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ad46cf64cfaffce6": {
-   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE9wS19OTDQwQV8yUWJVXzlqdzBHdF85QjE0MGJQZDlJeFd2MVFKS0gtR25IeFJLVU14TlBYNFhKTHEwTFU1X09LMnozN2RQTlhDUFhTTGpXalZNZm5iamVmOWl1MjdoQzk5V3dkaG9FLWhac0lTZkdzSHNMUHRwX3l4N0RycTk3UmQ1V1NST3BLdk5mN2JiVkRaX1M5WlktRXRnVzBaSnJ3eFZQc1FGajZtdHk?oc=5",
-   "summary": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision Bloomberg.com",
-   "published": 1796772405,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796774490,
-   "id": "ad46cf64cfaffce6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "92ee5ffdc83aadfd": {
    "title": "Is Cardano ever going to have a breakout moment? - finchannel",
@@ -709,23 +616,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "741a4a733e15aa83": {
-   "title": "Best Offshore Sportsbooks 2026: Top Offshore Betting Sites for US Players - Sports Gambling Podcast",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTAxZ2djeTJHeENRTkZlY3hBVnA3WWtVX1FyR2ZFVUVnVHJhUWVvV0VKc1NRWlpNTm1nQl9sNjlZcTQzR1FxTnZDWGtqOHJDZmVpbXlrMHFlN25GWnN6MWZXTlphbm82N2pKMDNNR0tmWkFzaUZxb05fZDBSUHdBbVRBWGxrZWlUaE9V?oc=5",
-   "summary": "Best Offshore Sportsbooks 2026: Top Offshore Betting Sites for US Players Sports Gambling Podcast",
-   "published": 1796772165,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796777453,
-   "id": "741a4a733e15aa83",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "aed64762f5b66254": {
    "title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
    "link": "https://cryptoslate.com/ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays/",
@@ -1107,23 +997,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "23f4048c446cff7e": {
-   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmN6MUlqdXczYVdyQm01N0pPcFd4WVBXTkJBcnJ0WTl4aVRKZzlfNW9WOGhhNlc2aVdqcEs3XzkzZXk2Y1ZOcThveTR4dnROQUJHZDlTNjlRS28yWllpSkE2SlpNdHFVME53U0NtckNPTVFTYnZPQ0M5dHRRV0xSTW5OdUFiR0NvRE5VS0VyUUQ2MGlsbDhXdGxnQldvSXZYbW1vQTFaelJCdjd5bmJ6MFdodElZbzRsUVBMMnlhOEp3UUlzZUVYWHVpWFRiaUhjMlNfRWh6OA?oc=5",
-   "summary": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision Bloomberg.com",
-   "published": 1796772405,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796779873,
-   "id": "23f4048c446cff7e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "9828de93e91c9269": {
    "title": "Anthropic restricts frontier AI models from code-breaking research",
    "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1426,25 +1299,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "18c9929b55114d6b": {
-   "title": "A second romantic scandal is blowing up Nvidia’s stock filings - SFGATE",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtQ3NlWHI0c0daMmJLaTZYUDlFUnhjN3IwWEx5TVd6V3plQnBWcWJDMFVvdmFpX3VKdkFrY3o2TXVTd05SeWhxd3VESHp3RDZCSzc1enRneVVZNFI5Si1WQTJaYVJFakRURzhLUFlCSU5VNDQ?oc=5",
-   "summary": "A second romantic scandal is blowing up Nvidia’s stock filings SFGATE",
-   "published": 1796772682,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796781690,
-   "id": "18c9929b55114d6b",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "3705e6d6379c90e8": {
    "title": "Gold subdued as US Fed rate decision looms - Reuters",
@@ -1922,27 +1776,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f5e5e0bbf128f075": {
-   "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2dqNkZHTUxxV2tBc2RnUkVBNVRMaDllaTZiLXdnRWlwNlEtMlRJdTFQb3AzVF9mUDlKMHJldTNtaWQ0dFpqd2ZWV0piU3lrYVlId3I1VkM3a3l5U2tVOEFLUU52Y2EzNlJacmwyWHhHQVg3Wlh4VTZEaVg4a01seHUwYWw1OXF3MVVyNkUtUVRWM21sV1JCUU1xVklUdHRNRjlzYVZ5M1I3OVlvdU1KaVZUb2Q4Y3pvREE?oc=5",
-   "summary": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments Bitcoin News",
-   "published": 1796772600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796785135,
-   "id": "f5e5e0bbf128f075",
-   "score": 0.537,
-   "words": [
-    "easing"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "97294fe4ec661438": {
    "title": "Bitcoin Cash Price (BCH - USD) price chart - Business Insider",
@@ -33433,7 +33266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "e95b0ffc5772bbd2": {
    "title": "Datavault Sues Biconomy Over $53M Bitcoin Freeze - Law360",
@@ -35341,7 +35174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "12b6a55dc76e5147": {
    "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days - Bitcoin Magazine",
@@ -59494,7 +59327,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "12affd62aef44830": {
    "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q - The Motley Fool",
@@ -60874,6 +60707,138 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "564026f2cee97248": {
+   "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+   "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
+   "published": 1796944608,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796945486,
+   "id": "564026f2cee97248",
+   "score": -0.291,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1133633c640d57bd": {
+   "title": "XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP",
+   "link": "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/",
+   "summary": "Apple and Nvidia tokens drew funded buy offers on the native exchange, while SODAX can fill orders with liquidity from other networks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796944848,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796945486,
+   "id": "1133633c640d57bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77fd4d1b5c49beca": {
+   "title": "IShares Bitcoin Trust ETF (IBIT) Stock Price and Data - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SbmJXS3c4QzNrNkJLWjlaZzM3VThxeTFOXzFqTzNpRmdzSjVNckNkeVVTc1pwY203YmV2bHR6b2E5Z1NjQWhTZTJxZkVEQUFRazJETzlYNXduaXQ3TDZGbmN4a2VBM2dO?oc=5",
+   "summary": "IShares Bitcoin Trust ETF (IBIT) Stock Price and Data Business Insider",
+   "published": 1796938897,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796945486,
+   "id": "77fd4d1b5c49beca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "330f2aadc1e59818": {
+   "title": "Sold Crypto at a Loss in 2026? What Changed for Bitcoin and XRP Holders Filing Their 2026 Taxes? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOazY3VjlrTlNON0xNWS1YTDBfTS0zd0M0UlhrZ2dDOW1hQTFUSmV6MEs0aThTWnlhQWNXNGFvMzFqeGxPM092NEJYaHU2RVR2T29nSDhULTB1eDM4SUZKN3dJdXhHNTVxTW8wNWo0eDFpckk0Z2VQUnpSdHdvWFAtTkkyX2VBalRFdXdSbHpjZDFPRmNubjZjOWVMeE9jWkdlcnlMYkRkYmk2RnlzaFFadmtkcFdGNlYzRDAyd0drbU1MRWJhSFcxUDlKeDZ0Y2JiUjRTM01MNWlrWmdzWmp3QTJrYzFaU1RE?oc=5",
+   "summary": "Sold Crypto at a Loss in 2026? What Changed for Bitcoin and XRP Holders Filing Their 2026 Taxes? 24/7 Wall St.",
+   "published": 1796944980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796945486,
+   "id": "330f2aadc1e59818",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb1f59ed7d92c876": {
+   "title": "Ionic Sells Last Bitcoin to Fund Data Centers - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMkdIUTdEM1VTODdIaFQ0OFp6TDhCbXdZcnRUT014Vm9rV3dhcTVCWm4yRU10aGNYdVV5bmNWUklzY2RfTGIwRTY5VEVlNDdNRURsU2pIXzM5YTdDRmlIbFNwTEtuOGRaSFBuUnhTOXprWlVGbWZ1eEJmWkhnV3JvQjVGa1JWVXB1OEJQOFhmamgzZw?oc=5",
+   "summary": "Ionic Sells Last Bitcoin to Fund Data Centers Briefs Finance",
+   "published": 1796944500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796945486,
+   "id": "cb1f59ed7d92c876",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "344783f10db0e13a": {
+   "title": "FDIC Finalizes GENIUS Act Rules for Bank-Issued Stablecoins - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOG5MTF9RMzN4RHBXdHhkbk9VczJyUkszLWJUellkLUVRdEJQLXh5cjJoOXRfaHR4c3gxY01KV2xCZXk4UXBSYU9lS3NZRUd0TWhzal9xWVFBTE9uOU83bUE0VHJrWG9wMEljOHRBS3V2cldheVhJc0dFbWZsdnhPUk5qOEhjWXpuc1lJUThzS2Y?oc=5",
+   "summary": "FDIC Finalizes GENIUS Act Rules for Bank-Issued Stablecoins Crypto Economy",
+   "published": 1796945336,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796945486,
+   "id": "344783f10db0e13a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d10bfff47acbde5": {
+   "title": "2 (Slightly) Concerning Numbers From Nvidia's Report - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXd6cDZQc19qUHQ4Wi1VYnJKcFFmVWFwZjlMWmNCX0x3QVpqV0ljbExFR3d6eDcwRzBJazJPZGJDb3ZSZHJCam95ZUY5Tm1nQnZoNnNqa3pobUFRZHNpN2poa0lDUDFLV2l0bnNVeTNxLWVFMjV5Qlc1aEhvVDZtelFB?oc=5",
+   "summary": "2 (Slightly) Concerning Numbers From Nvidia's Report Nasdaq",
+   "published": 1796940000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796945486,
+   "id": "8d10bfff47acbde5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
