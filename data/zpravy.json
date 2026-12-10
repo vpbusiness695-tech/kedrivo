@@ -40,26 +40,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ccb4696cdf6a879b": {
-   "title": "Ozak AI Listing 2026: Will $OZ Launch Before December 31? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03dnk1a1V3N0FsMDRvb0ZWM2N6cEY3enczVUNJZWNGUmNCelZDVVJNczZXM2N2OWNiVHdUN29SRUZGMk16dU5UZHZJMEZOMWtEV3ppTnZnWm1JTkdLQi1R?oc=5",
-   "summary": "Ozak AI Listing 2026: Will $OZ Launch Before December 31? CoinGabbar",
-   "published": 1796710500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796711469,
-   "id": "ccb4696cdf6a879b",
-   "score": 0.751,
-   "words": [
-    "launch",
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b546c6abdb098661": {
    "title": "Chainlink has begun post-quantum security upgra... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeV9ubENlUEtVRjNZSklSQVhFRDFhQlF4bG9ubjZxSXR1VmFNZU51Vm5xdEpObFF1RUZqeUxqLWFEbkpqcG96VUNjaTAzSk9veWtFMXdhTFR0OTBqYV9DRl9WZzZxVDVjNE5kNGxTYlZzdTdjc1Rhal9OSjlXYldKa1pFZHBkUHNzV0g2azRR?oc=5",
@@ -154,23 +134,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "beefed5fb8bdc9f7": {
-   "title": "Where Will Nvidia Stock Be in 5 Years? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeW5IbGNDNklpa192QndNT3UtNmlTTU9aei15UlJrUzhkczJhNFJBbFIzWkZlS0J2bnJXVDNjZ2lJV1o4WC11UFhnVm9HQnhYOHNRRXJHdXRMZXloZGlWS1hHSHF3bElpd04xOHoyUlgxdTNiU0pDb1RDM0lEX3MzUWJGeTBfbWxTZkFNQ2ZQSmtnZWdhbmc?oc=5",
-   "summary": "Where Will Nvidia Stock Be in 5 Years? Yahoo Finance",
-   "published": 1796710800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796712058,
-   "id": "beefed5fb8bdc9f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "f48134c674df9dcc": {
    "title": "Vitalik Buterin pushes for Ethereum privacy upgrade by June 2027 amid BN254 security concerns - Crypto News",
@@ -396,28 +359,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fe95bf8e1309b50a": {
-   "title": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWxQbG16YXhWV0VvTGVOeWZCUmNEMHVwelZ4RFBmOFhNTUdQTmh3REhBYmRqTDlQR1VkbkRUcWVlZXlGR0t1YURuc01rVzRfZG1ub0VjVkpIdDVMaEhtZ1ZkQTdqbU0zM2hlXzl3OE5oYU5mZjZSWnpFRXQ5SHBXc0E3ZEZWd1FrRFE0OXV1WDZfSW5HVzBzLUJJUkdualg4aVBtVEZzVUg3dkpCZm00VDkzTXFCUURQU1VoYWJhZlV0d9IBwgFBVV95cUxNVWxQbG16YXhWV0VvTGVOeWZCUmNEMHVwelZ4RFBmOFhNTUdQTmh3REhBYmRqTDlQR1VkbkRUcWVlZXlGR0t1YURuc01rVzRfZG1ub0VjVkpIdDVMaEhtZ1ZkQTdqbU0zM2hlXzl3OE5oYU5mZjZSWnpFRXQ5SHBXc0E3ZEZWd1FrRFE0OXV1WDZfSW5HVzBzLUJJUkdualg4aVBtVEZzVUg3dkpCZm00VDkzTXFCUURQU1VoYWJhZlV0dw?oc=5",
-   "summary": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming? Coinpedia",
-   "published": 1796710752,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796714468,
-   "id": "fe95bf8e1309b50a",
-   "score": -0.992,
-   "words": [
-    "crashes",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "11106c54068b2231": {
    "title": "Ethereum tests key technical support after a period of elevated volatility - www.equiti.com",
@@ -707,28 +648,6 @@
    "id": "170d79ee29ad1376",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "324f385942820eff": {
-   "title": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0VXNEVkX0xoMnlKbEd6TlBlZlRudkkwOHV4QmQzVG1aaUlwQS1vUVIxUlRaeEh5TC10MGRwMXhMYU54V085b3BVUnVaRHRmbklmcGFnZ1FmWkdXcFVIdWZnTU5ud0swLTJFeUdSSl9ORElQNHV5eW9jSEVzUDk5VDlOaXVYbWVOaGo0MXlsQlU5eGJzelNhUHU1V3d3QUdHR1BHcFUxZ3JDdThWXzZfLVh5OWFOell2ejhscNIBwgFBVV95cUxNVWxQbG16YXhWV0VvTGVOeWZCUmNEMHVwelZ4RFBmOFhNTUdQTmh3REhBYmRqTDlQR1VkbkRUcWVlZXlGR0t1YURuc01rVzRfZG1ub0VjVkpIdDVMaEhtZ1ZkQTdqbU0zM2hlXzl3OE5oYU5mZjZSWnpFRXQ5SHBXc0E3ZEZWd1FrRFE0OXV1WDZfSW5HVzBzLUJJUkdualg4aVBtVEZzVUg3dkpCZm00VDkzTXFCUURQU1VoYWJhZlV0dw?oc=5",
-   "summary": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming? Coinpedia",
-   "published": 1796710443,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796715655,
-   "id": "324f385942820eff",
-   "score": -0.992,
-   "words": [
-    "crashes",
-    "sell-off"
-   ],
    "coins": [
     "BTC"
    ],
@@ -2948,23 +2867,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "069eed3674b5c171": {
-   "title": "NZD/USD Outlook: Double Trouble as RBNZ and Fed Loom - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2ZDbS1PYVAzaHBUZWtTUjJYOFBKMjFkRXA2U3N2bkVFUDJDZEEweEs2ai1IcnJUMFNtQ1l5UVZsNS1aUUNiblFxNFdVYXp4OVlQU2VkbG9NV3hWYkFvRW5NaWl3VjRoeFg3Q2dUZEJ5UXhZMVI0T3ktbGFYemJ0cFRBUHRIcFp0ZThUU0gxZXR5UVF4ZkVtb0pnR0NSOEJ5U2FxSGdwaUU0SzI3clBZ?oc=5",
-   "summary": "NZD/USD Outlook: Double Trouble as RBNZ and Fed Loom StoneX",
-   "published": 1796710401,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796724661,
-   "id": "069eed3674b5c171",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "dd9c190106cf1ed1": {
    "title": "GBP/USD, DAX Forecast: Two trades to watch - StoneX",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclhET1NWWl9HWk8xOHpQbGszYUw4ZmVGanZYMVFjWFdRR3dPOXQ0UG10T0lHR0RxdHR6WkE2X1dWeGxtQlRhcUFzNVFfNE9MdlVzLS1mTVZkVW1kOUFPTGdBTDg3LUtGQmFlLVdEcXp2VUkxTmhlVWo3QWs5cVQxVDNLclZnVVA3TGRrOWZycUZyYkRBWVV3U0Zn?oc=5",
@@ -4237,23 +4139,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "833cfb0482292f65": {
-   "title": "Is Binance Regulated, and by Whom? Jurisdiction Guide - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGk4OFRZZG51eFoyNWt4bmVTdEs4ZUJ0cGpIeXJjY3dvQlJ4cE1RTkFuSmFKM1RQQ0tPajN2bVJhYk05WXpzSlNoODg5cnN0OHBieUZMeEZOOXZGbmtKTHE3YWQ0UE5kdlN2Vi0ycHpHS25DdlJMVlFXN3M2WDJ3WXJ5MjZyYzJVMUt0QUxlWkZjN20yVGVqWWlmYy1KZ0J1QzM4RnBjaVdLbDNGR3ppVnVNYmhXRjFXY3dWWnNMVGc2ODQ?oc=5",
-   "summary": "Is Binance Regulated, and by Whom? Jurisdiction Guide Business Upturn",
-   "published": 1796710583,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796728863,
-   "id": "833cfb0482292f65",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7656503c25306e30": {
    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
@@ -14680,25 +14565,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7cd334975d8544f4": {
-   "title": "Schwartz Says XRP Could Become Freezable Through Protocol Change - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qU0NMeEhiS181RUowQXdTUVVobkk4NXRFcWhkWnZZZldyMG5POEF3ZGIxU2U2NEp3OFhIY0dtbUdYY3N1OThhajVoT3cwd0s2eDJ5QTJUdUxleXc?oc=5",
-   "summary": "Schwartz Says XRP Could Become Freezable Through Protocol Change www.tokenpost.com",
-   "published": 1796710395,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796753464,
-   "id": "7cd334975d8544f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba1e59297a25f4c8": {
    "title": "Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1ctZlpGWXhXMlEyVE5kVnEtZ0VLYVEyN01ReUhDUkVvcE5xX056UWJDZTZBQ2ctR2h3OUNFQ0wtRXlLNVUyV3QzSWQ3MVdZdTRPT1ZneGlkLURaNGxZbnVidHprQmkwYWlrQXI4QUwtMUlJN2tpdDVOUHFVOUw3MkNfU2ZKcXAxRWc1WTRNZEs?oc=5",
@@ -18938,25 +18804,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2706b77f91c20d05": {
-   "title": "Bitcoin and Altcoins: Market Overview (December 8, 2026) - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmx3OVBIdXRicUhOSk9oajRSMXNlLUxELXBmeTBCTXRlVUc0MXU4MERSaTUxMlpQdFRKX0VWaVRIT21pTEVmN2haQURTNV84cWdIMkZFVUt4OF81NkpEN2daMkswcDBOWnIzb2tkTnlvNDRxZmJIeUtLeDhVSzkzMXpmT3A3bTlGVFBBdW0tNHUtc1hkT1E?oc=5",
-   "summary": "Bitcoin and Altcoins: Market Overview (December 8, 2026) Koin Bülteni",
-   "published": 1796710500,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "2706b77f91c20d05",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -28293,28 +28140,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e95f0f76b057fbe": {
-   "title": "Santiment: Average Loss for Bitcoin Investors Exceeds 31%, Recovery Likely to Increase - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tRFpvTHBWcmtENTNRcXlwVzZkbUtJcURRd1Z4YndTcTNtX2ZkT2VRQlNISGR3WGt5TlBsV18xb0RxUDhfQWR4algyMldGc3BCTEoyb3Nob1RKeXM?oc=5",
-   "summary": "Santiment: Average Loss for Bitcoin Investors Exceeds 31%, Recovery Likely to Increase Cryptonews.net",
-   "published": 1796710757,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "1e95f0f76b057fbe",
-   "score": 0.149,
-   "words": [
-    "loss",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "073d41d9c57ffef5": {
    "title": "Circle’s USDC and EURC Get UK Green Light for Securities Trials - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBONWI2WmxWT3cwLTRHY0pCekpNZlJtRWNJLWRfemk1N1JIR002dUpQTGp4b2NxOUttazFab00wRWM2cklocWRoUmpZTzN3UE1YR2JleVk3azA5VnpOTlRBTXNLbG1WTGVtY01CNEN3UmRVTkd2OERPeTBKbUU?oc=5",
@@ -28714,7 +28539,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "13eb40afd9fd4062": {
    "title": "FOMC Meeting Begins as Markets Expect a 25 BPS Fed Rate Hike - CoinGabbar",
@@ -29710,7 +29535,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ffa01bb27ec305bb": {
    "title": "Can XRP also be frozen? Conditions set out by former Ripple CTO - 디지털투데이",
@@ -48002,7 +47827,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56362,7 +56187,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "658aefffbf67aad8": {
    "title": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58554,7 +58379,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "49aff28259d56c10": {
    "title": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount - SuaraGarut.ID",
@@ -59601,7 +59426,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2a471105f4f3d5e2": {
    "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole - BeInCrypto",
@@ -61356,6 +61181,196 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b42b2bacd383e5bc": {
+   "title": "Ethereum Foundation to Launch Ethereum Kernel to Map Key Functions and Guide Funding Priorities - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOblZUSVdCdzIyd1IxcjNaT2ZrZkVpQ1Rxb2Y4ZXk5VWlxQjRSMUpqazd2bHlBV2duYVZwUUo0OFR1bDFwZXFKQ3pDSGFWWUZMbUNpa01YYWFaWTRtNjJyUEN2R0cyb3h5UGdnTkNMRE5iemVHU21IOF9wVTA1Y1pqUEFaU19PX0NoXzRYU1p5NGJMUWp1ZGMxa3dnMF9zODBGVk11aHhvQTd0TVl4RVNEdl9PZ0c1djB0RElXd085UWlSNXk5b0UzMG96c1VFdGdUaHhfQVphQzhzaWdnQlFtMzlMd1VXX29Xd0xmT0wzNA?oc=5",
+   "summary": "Ethereum Foundation to Launch Ethereum Kernel to Map Key Functions and Guide Funding Priorities TradingView",
+   "published": 1796863500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796883655,
+   "id": "b42b2bacd383e5bc",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "809f5de213311052": {
+   "title": "Vitalik Buterin: Ethereum’s Cryptographic Infrastructure Must Reach a Security Level That Can Last 100 Years - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZckRrSzRvX1BNUVltS2tfRFpBQjNjTlNfTV9zcWc0bVhvMjZiVlBEekc3MDd4Ul9lRzNyWlAtaC01U1AxUlc1d2hhSTBiT3pSSHYwNy0tWDZrUQ?oc=5",
+   "summary": "Vitalik Buterin: Ethereum’s Cryptographic Infrastructure Must Reach a Security Level That Can Last 100 Years Cryptonews.net",
+   "published": 1796883597,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796883655,
+   "id": "809f5de213311052",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b49d6077f5007402": {
+   "title": "Ethereum Foundation Releases leanSPHINCS Post-Quantum Signature Specification - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaGZNcDlTUXNfaU44dExtWHpiLXR2MkZobU94TG9pUTNWRDZzTXhTYzNwbDlkQlBNbXRrUTFudjR4aHBzeGwxNHk0NC1laThKV3lRLTFPbkhJQWtvVXJzbUtQN0JDa0c1YWNJbUt3RjBMcVM3NzFISWg1WnhOX2NZdFZiXzB2bXlsRFRVZTJPaFktZzM2ZU9zNU5tb3RrYkZIVy1pcXZiWnFJMTFLeVhpWG9QV2FqWWVzUDhwMkg4NWVxLWcxTWRLZzJxSWRIVTVlVnl0aW9Ucw?oc=5",
+   "summary": "Ethereum Foundation Releases leanSPHINCS Post-Quantum Signature Specification TradingView",
+   "published": 1796862720,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796883655,
+   "id": "b49d6077f5007402",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed19faf5c2993f8d": {
+   "title": "Vitalik: Ethereum May Upgrade Core Cryptography in 2027–2028, Potentially Adopting SHA3-384 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLVgxcmRIS01MRjFLejFwR3Z0T2NPaFE5Z3hlamNsZEY0R1pjRUVxMkx0bkU1UkpCd1ZTUUt0SFZ2dktWWmNqblpjMlI4YWt6UlMzVDgtWUNqY1ZvdG5hbXB2MGhUc1N0UzhjSExvNzdETnc1TkdMWG90NmhmakZUeGt2cF9QYk5nS29zMDRFMGdyZnh5OGlXZlkyUUVDVWRPdy1zck1xSzc3eERzMFpsMHAwZlFZcUllVm1VS2JkbnVaSlF3NTZ6U3FMV1JNQTFxWTZUQ0ZnbS1rSDI2VzNjVzZzekp1T2M?oc=5",
+   "summary": "Vitalik: Ethereum May Upgrade Core Cryptography in 2027–2028, Potentially Adopting SHA3-384 TradingView",
+   "published": 1796865360,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796883655,
+   "id": "ed19faf5c2993f8d",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5aa7aa60a065f52": {
+   "title": "Solana Switches Consensus Engine in About 1 Second; Anza CEO Says Protocol Versions Are Released Monthly - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd1d3d0lOUC1ZU1plV25IRW1yRmxCREEzcGwyczhrOWl1Q29UZVJhTnVkUTkwUDUzX1BlNkRCcmhvaE9qNjFua284SEJqTDFsYzUxVWN6bnJnWl9rMnF3eGJxcktZMmVYSGJRdzZRdnZwYUtiT2hNSzZueGgwS1docDA5NG9VOWYwcENsVGdNS2p3NTNyYXl5VXVvSHFsWnJ1YlktX0l4VUVDZ1N1ejdNVVFyQi1ZRFVfTzBrVTRGOUtHN2J0ZU9NRkY0LVZCS1B1andMRUJYUFhhbDRscnR0c1NhRGY0SkZ4SjlXR25POUdjaVBQZnc4TThR?oc=5",
+   "summary": "Solana Switches Consensus Engine in About 1 Second; Anza CEO Says Protocol Versions Are Released Monthly TradingView",
+   "published": 1796874600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796883655,
+   "id": "d5aa7aa60a065f52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "811c2f24392704b6": {
+   "title": "Ecuador Crypto Regulation: Budget, Banking and Tax - Global Advisory Experts",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzhmcUNGWl9SdEJiNEF6bVFlYllJWFdVQzRsYjl2bmdKZ2lJQVV4TmxHN25oS1pvY2dVNFhSaGE4SXNYZWZaRzU2c1EyRzdPNWJiU28zdTZieWZ4cUJEWWFvOVBkeWsxOGFRMk5CaHJNQ3RDeFlPS0tEVEZSb2x1X0NUME11NFh3S1BfSVMzZTdqN3Z2VlhYTl9GdEVBbHdBQVE?oc=5",
+   "summary": "Ecuador Crypto Regulation: Budget, Banking and Tax Global Advisory Experts",
+   "published": 1796882845,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796883655,
+   "id": "811c2f24392704b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b2707b3a8d4b86d": {
+   "title": "SEC Proposes Requiring Brokers to Custody Bitcoin Under UCC Article 8 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1kTVNHZnJhbVVrT0NmR1AwNjJMcjQ3V2tOemhMZWFTb2pNLW9PLW9sXzJTdUwxTWVPbGtWTlNrRWduWnplY1IxTnRCTzF6TDEzcGx1SW9obGU1ZzhMR0RiMkpKekhmWVctcjNJdWZ6NW5WSzdDTjlfWTJTNzVwSUdxei1wZ1htZk81eDh4a1RYNGVOT29MUlBFeS1acU9lMEVZRGpSNkJTcHV3ZVlEUkRPYnZQZS1SMjZ5TUxJM2I0ZE9aUDRZWTVGSW8?oc=5",
+   "summary": "SEC Proposes Requiring Brokers to Custody Bitcoin Under UCC Article 8 TradingView",
+   "published": 1796868060,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796883655,
+   "id": "5b2707b3a8d4b86d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0aec8fc1ada983e1": {
+   "title": "Lummis Introduces Bill to Limit Institutional Influence Over Bitcoin Fork Assets - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xdW1ROGhrajNyWW9YZUFFNVhnbXJDcnE4NFVCWVRGaGpmMkVLSWtXQ3FQaW1jRmpUelVWTFhHUmtPdGNvWDhHTndUWGk3WjR4Y28wOVk3TTZVd1k?oc=5",
+   "summary": "Lummis Introduces Bill to Limit Institutional Influence Over Bitcoin Fork Assets www.tokenpost.com",
+   "published": 1796882237,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796883655,
+   "id": "0aec8fc1ada983e1",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e76b4fbdcdd7bee": {
+   "title": "SEC Prioritizes Self-Custody Wallet Rules to Clarify Broker Lines - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yUUtKM0ZsRW5oYWtCNzFUaWRxb21WZ3NabjN0THh1dlJ2NkZydFh3LU5XX2ExaFNGTWltLXB5bVI5Z0UyYk9TWDRrVEtzWHIwdG5iaDQzYjRNQnc?oc=5",
+   "summary": "SEC Prioritizes Self-Custody Wallet Rules to Clarify Broker Lines www.tokenpost.com",
+   "published": 1796882501,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796883655,
+   "id": "1e76b4fbdcdd7bee",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ee0dd4a9baa8690": {
+   "title": "Investors brace for growth risks as Fed signals more rate hikes - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEVkVGg5TEtUNFlQVjRXd0YzcVJzM0NEdzNDVEhqNFNTVVBJaENMVnBodHVyeWEzUENLeWtiZ3pRekhzTnVLbUZNMC0yaHdFY3dGbm9PUnBHd1BMdzA3VXNDWXNVZ05lN2NpQkJnZGtiU2ZhbHBhZlMxSnRVMGpFbmVHRW1pYlVLd0hBRnhOdzl1ZDB6X1JGNUlBQXAyeWx6Nk1z?oc=5",
+   "summary": "Investors brace for growth risks as Fed signals more rate hikes Reuters",
+   "published": 1796882932,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796883655,
+   "id": "5ee0dd4a9baa8690",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
