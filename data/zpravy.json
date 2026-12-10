@@ -1,22 +1,5 @@
 {
  "articles": {
-  "43bfbdd369e276a3": {
-   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWS14TXFMdVdwT2pqOFhFMm51ZmFPTmstaWJlZldOUHBnUkdpVThqSWJHTWtQTWkyYWFIMW0xQUNLVmQzOHVIOUZXVEM3d1hXR29LcjFGNldhMGtiVzVzWE0zaUFlck1aSGxteDNSUmJLcmtORnNEMjE5dUZQeGtxd3NtcXRFclEzSVZmbWdZc1Z5dFk?oc=5",
-   "summary": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) The Motley Fool",
-   "published": 1796721961,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796722273,
-   "id": "43bfbdd369e276a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "94cb5051cf95cea8": {
    "title": "B HODL Buys 1.447 More Bitcoin, Raising Holdings to 169.934 BTC - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WLU1GNzNTYkI2UER5aS1IODM1R2Q4LUpqalFiOGpzdlA4ZjQxWXE3NGxZZkFCSmJyMlJMY2dWXzZqQlB6MHRDbmlVVTZ1Z1pUSHBkbQ?oc=5",
@@ -35,45 +18,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "208c378f55446d37": {
-   "title": "Why is ZetaChain price up today? ZETA surges 139% ahead of Solana migration - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DUkV0OGZrbEROSHp4LUxQdnAxaTVhMTZ2TjdzQUZ2R1lqaVhrRHpVTEMzNThyNDgxR0FxbWhkLWUwUDVMelV0V3hvYWJtbGZiRkE4LVhtX1AtT2tuampEaEhZMktJSjY4NlhiVlJTNjNwUjVtQWtxZg?oc=5",
-   "summary": "Why is ZetaChain price up today? ZETA surges 139% ahead of Solana migration Crypto News",
-   "published": 1796722200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796722853,
-   "id": "208c378f55446d37",
-   "score": 0.891,
-   "words": [
-    "surges",
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a759c9f4b2efca14": {
-   "title": "Pi Network Transaction Fees Show New Changes as Users Spot 0.02 Pi - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mYWVuZlFKVm1LQVVzVmhKUFJTMlQwOWhLNHBhd0R0MkNWNlVHa2dZbTIyRFF6Z3lfMmtjbExoWTEyX2RJUVJPU3FnYjRUWUQydDhycm5lWXRwdTBuTl9zOXJZZUp0bTFi?oc=5",
-   "summary": "Pi Network Transaction Fees Show New Changes as Users Spot 0.02 Pi CoinGabbar",
-   "published": 1796722080,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796722853,
-   "id": "a759c9f4b2efca14",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -28459,7 +28403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9662c10550491f70": {
    "title": "Ethereum Enters War Mode to Shield Against A.I. and Quantum Attacks by March - www.trendingtopics.eu",
@@ -42608,7 +42552,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "53a89eb1830c8b0b": {
    "title": "Surge Digital Outlines Netcoins Post-Quantum Readiness Plan and Backs Bitcoin Cryptography Upgrade - Wisevoter",
@@ -47075,7 +47019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "346637c00853274a": {
    "title": "XRP Whales Stay Calm As Binance Inflows Drop 97% Despite 50% Price Slide - CryptoRank",
@@ -54854,7 +54798,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a76ae535f9202abb": {
    "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - The Hill",
@@ -58640,7 +58584,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a6dc7d2cece05afe": {
    "title": "Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10 - Binance",
@@ -59118,7 +59062,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "09599c679822307a": {
    "title": "Dogecoin whales head for the exits: Will DOGE slide below $0.040? - FXStreet",
@@ -59700,7 +59644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "f80d5c1e47968ce0": {
    "title": "AVAX rose 1.26% to $5.77 in 24 hours, while its price remained below key moving averages. - Pluang",
@@ -60505,6 +60449,205 @@
     "BTC",
     "ETH",
     "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b99752af8bf355ce": {
+   "title": "GameStop Sells Entire Bitcoin Holdings for $150 Million, Takes a Loss - Tech Times",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTzNEMzZhcWRKeEN2TWJfSmZjNUJUeFpKaHZxc2FDUVBkNzJFWklnMDJNSXROb185NXRnYUtkZENIY3NfNU1HSGpFUzg2c2YxU0tBN2IxS183M19vM0g4RGxSZW03MVR0YmVRRXotZW9pRkYyVUEyaHZGYk1tRm90MHFBUERhOEthNllZUm9qRVBvbkpCS1hiMzI0b2FXa000cDE3XzNrUExDNGpTOEphbjFYeWZ3UXc?oc=5",
+   "summary": "GameStop Sells Entire Bitcoin Holdings for $150 Million, Takes a Loss Tech Times",
+   "published": 1796888420,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "b99752af8bf355ce",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d78d9c2fdacf0a67": {
+   "title": "Ethereum Hash Upgrade: Buterin’s 100-Year Stability Plan - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaE5fM1BUSjE1LUt2VDZHWS1FSHhsNlFoaXNFVGhMWGJqSXVQZ3ZPWF81M0hzMTlDMFlTNENuLTZfWHc3VDVMVXlQRGc0UWhkcmdfSkNLZkhVbDhNUmVqVjhRM3V1OXkxT2xNUXlERDhEd2tLSmRaSlp5U3hzMkh1MTQ3ajZabE5TeVBoUUpmM3YxRXlKRVZjZFRxUU9uMHBqOF96QnJPSGJXOUQzX0JFYVZBekg?oc=5",
+   "summary": "Ethereum Hash Upgrade: Buterin’s 100-Year Stability Plan Bitcoin Foundation",
+   "published": 1796894525,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "d78d9c2fdacf0a67",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46c7347ccf70985a": {
+   "title": "What Is leanSPHINCS? Ethereum Wallet Testing and Migration Explained - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13c2dmVTRiRzZFeC03MFd6NnY0NExRQk16UTF0TzlORHhyZ1RRNXd6bDFyOVgtUEpxSU9XMGEtS2c3UkxNd1hWREZzVWozYTBhQ0F0MVk1NmJZYTYzMi1vUEU0T0NxU2g5MmhhRW5wUUdkbGZ4aWVSMTk0c2o?oc=5",
+   "summary": "What Is leanSPHINCS? Ethereum Wallet Testing and Migration Explained Phemex",
+   "published": 1796887127,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "46c7347ccf70985a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9528994cfee79f14": {
+   "title": "Optimism Cuts About Half Its Staff as ZK Proof Rollout Stalls on Ethereum Curve Warning - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NUnp5bm5zMENWd25Kb01YRFJrcExiaEZKTXl2aExKS1BvR29XaTdNcFdxQ0dzRFk2ZTktUFhzckoxR3ktWkNoVjZ6dndpc2J1R0ZWT1Z2RnZsWVV3bGxYWHJtMVB4bjI1SnBYaHU2QXZ5NjdwSWc?oc=5",
+   "summary": "Optimism Cuts About Half Its Staff as ZK Proof Rollout Stalls on Ethereum Curve Warning BigGo Finance",
+   "published": 1796893500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "9528994cfee79f14",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "312cc28430ee6940": {
+   "title": "BNB needs a daily close above $455.37 to confirm breakout - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mMlEyRVhtQ05CMS1GR0F3WTFTM1pqVWJDdk9rZUVWOFNWRmgteVhfeFhrQ3RKOUpkUkFHcUNZSjE2cXNoVWdYZUhISmszdVRpRDVYVlhOOWE1TUE?oc=5",
+   "summary": "BNB needs a daily close above $455.37 to confirm breakout Cryptonews.net",
+   "published": 1796847971,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "312cc28430ee6940",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b94a61b51e859fbc": {
+   "title": "edgeX Price Today | Live EDGE Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sSXhVSWN0Tlc3SDdTRUhlblhxSFdyZTVVZGVGNk5PTmNNbHlCM0FvUmlCWlhxcHB6X01RQ2x0M1ZYOUxRN1VHd0s4M3liQjZMdktr?oc=5",
+   "summary": "edgeX Price Today | Live EDGE Price, Chart & Market Data Binance",
+   "published": 1796835060,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "b94a61b51e859fbc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "6ac1f7d4e79800a3": {
+   "title": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB) and Pepe (PEPE) - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OVVZVdnh2RmtNQ2dOb29yckRTdHJBRkVzYU9EZjUzekh2b0JCX3Y2aHNxWHFnMXlLY2t2V3dIR3BCSm1KUWNweVlPZ2s3VFZuU2ZydUVMNTNYR3c?oc=5",
+   "summary": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB) and Pepe (PEPE) Cryptonews.net",
+   "published": 1796854943,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "6ac1f7d4e79800a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d481778537727f3b": {
+   "title": "Remittix Token Unlock: What Must the Team Prove Before RTX Launch? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWFsU3I1d1F1aU1zVkp4aEtEOFczTFdBa3R3MzRnRDFueF9wTDM0RW9ReTFIdXQxZm05SFVVTEZTODZMSU83bGhMbl9CenF5b0U1Rjg4WWRvdXo1SmRlNnhIVlNaNUw1U3gxTzhFS0xOMjdpWTlLZGtuTmp1QzItb1J6RDB3QQ?oc=5",
+   "summary": "Remittix Token Unlock: What Must the Team Prove Before RTX Launch? CoinGabbar",
+   "published": 1796892600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "d481778537727f3b",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1f9f94235e47ff2": {
+   "title": "XRP News Today: Ondo's OUSG Shifts to XRPL as Xahau Builds Export Tech - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZGNNaE1IaThIeGEwYjVXUjd6Z25sd2pvX0ktcTRaYTBXSzhfejFYSjZRRTNoOHREZ0cycXozUk5RdS13MlFiWVVSQUdUTS03UjhONFdheEpMcEs2YU04RDdvZHBiZHZ1U2JyZG9tVk9wcUJpQ28wZktha0Y0TVNWLVhwU0xMRGg5dHZqZUhfNU5Edw?oc=5",
+   "summary": "XRP News Today: Ondo's OUSG Shifts to XRPL as Xahau Builds Export Tech CoinGabbar",
+   "published": 1796893200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "f1f9f94235e47ff2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4376a4e0c2c1a52": {
+   "title": "Bitcoin Wallet Dormant for More Than 15 Years Wakes Up With $28 Million Move - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmdUcjdUUXlaZVNlQ2pTRGZQZmVaOWtKRzd0aS1oZUZFcmRHWkFXRGdBM2lqeUVkTXVrcGdWN1RqdFVHemhtZXZXdXRfWGNmb2ZqYTJZZ1NyNGF6alpQRHF4ZE5acVBKYTJsRFdDRUN4RlpIbG9DemszRDJaYWo2WWZLdzhwY3FuRnAtMXdZRFNIVjJJUGd0QzI1RXZzbkpYZ1lBYk92c1ZrdDhxMmVSZ2xwUlU?oc=5",
+   "summary": "Bitcoin Wallet Dormant for More Than 15 Years Wakes Up With $28 Million Move Koin Bülteni",
+   "published": 1796881116,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796895078,
+   "id": "b4376a4e0c2c1a52",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
    ],
    "macro": false,
    "crypto": true,
