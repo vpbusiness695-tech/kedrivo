@@ -1,138 +1,5 @@
 {
  "articles": {
-  "8661e05ebb9b5e85": {
-   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-   "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
-   "published": 1796731866,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "8661e05ebb9b5e85",
-   "score": -0.96,
-   "words": [
-    "ban",
-    "halt",
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
-  "a2c1cc8d0ef161da": {
-   "title": "Five States Seek Delay in Anthropic’s Index Additions",
-   "link": "https://thedefiant.io/frontier/ai/five-states-seek-delay-in-anthropic-s-index-additions",
-   "summary": "Officials cited SpaceX’s post-IPO swings in letters to Nasdaq and FTSE Russell. Published notices put the Russell additions after the Dec. 11 close and the Nasdaq-100 addition before the Dec. 21 open.",
-   "published": 1796732288,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "a2c1cc8d0ef161da",
-   "score": -0.291,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "55aa4c11d51ac811": {
-   "title": "Bitcoin (BTC), dollar scrap their usual fourth-quarter playbooks: Crypto Daily - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDFnWjBGS2U5VzA3a2VYMWZYWXFCNXNnanRVamdHM1pQNnNWUGMyVS1kbzQ5OWdVVUhCaEFPSG1KUDJzNjFvVmRWSFE0OGM0N3Q5QjdqZG5EMUtfeVlyaWJhS3hNdUwzU05Rald2MzJiMkRIQmNiSTJ2QlpZMVZIRjdienp2YTBvT29rRnFWNDcwZm1sR25oMHlOVzJyNWVLcWRnY0g0bjM1T015cndBMzhtNmVENG9VdkNPcQ?oc=5",
-   "summary": "Bitcoin (BTC), dollar scrap their usual fourth-quarter playbooks: Crypto Daily CoinDesk",
-   "published": 1796732100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "55aa4c11d51ac811",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd17c1944c5bf3a5": {
-   "title": "Cboe Global Markets, iShares Bitcoin Trust And More On CNBC’s ‘Final Trades’ - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHpNMGZpaHZKdDUzRXlOQkdCdG9RYXhFcGpmV2FLeWtScUdqYlpRVFJ0MFE1dU1zeHp5OEhleHdMNXJjSkJ6NnlPa3JjYXgyNVBCQldQakpGaUxZLW1WOWlGaEdycEdRN01BSlhYcDNMSHpRR04tTjRxUVpycGVSUlBBcGdULWJOWXlrc1lzdUdFMkNQNldsNldXWVE3bVBjaENDM2hncmlOZkVWN293c2pNZk9yT1RYWnJpb2JSaHBkZw?oc=5",
-   "summary": "Cboe Global Markets, iShares Bitcoin Trust And More On CNBC’s ‘Final Trades’ Benzinga",
-   "published": 1796732016,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "cd17c1944c5bf3a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7faf7e76a3a7b1b1": {
-   "title": "XRP price prediction: Potential bullish turnaround as Ripple advances quantum resistance - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjFPeV95NHZlandabUQ2dWQyU2lVYVRfaDRMQk1fNng4M1lEZjJOWk9uT2pwcU1VSFlwMXpEWXZpTVVjbjZ5SGt6VnMzMTlnaFdUeHgxbTM1V3BfU3RBLTNlMHRBSDJjT3RYb19yRGdlbzF0SkFpSnFwS3ZvYTN0YkVxZ3djUzd0S25ZZ2thelJIelRXcUVSUHRnX3JfclpCZ1ZPSzIxZmpDa0d3akpBd2RvVHF3dHZCYmVKbms0TkF4RVRjU1REeDJTcTl6MVJQU2tWYmJfV282TWtQaVhxMzRBNA?oc=5",
-   "summary": "XRP price prediction: Potential bullish turnaround as Ripple advances quantum resistance www.tmgm.com",
-   "published": 1796732175,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "7faf7e76a3a7b1b1",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0827fd471b10b1fa": {
-   "title": "We Picked 8 Cryptocurrencies to Invest $1,000 in for December 2026 - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY01xLTFTNUlXUU9pZUk2X3lJUWNrd3hEdXg4NVdBa0p0THg1SzFQbXg0VDllamtYdmJBTTFaeUNPUGJ4YkJSWXNwdVAtNURSTEdYM2xJMVVtVHdJRVpTWnEwNUlyMktDQ2RvTkZQUDNsdDRPMExFajZuWUV3Zk4xT0RjbHRUZEVDc1VFT09PeV9YVnFqWjhhdg?oc=5",
-   "summary": "We Picked 8 Cryptocurrencies to Invest $1,000 in for December 2026 Coinpaper",
-   "published": 1796731970,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "0827fd471b10b1fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e1f431bad3102a55": {
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-   "published": 1796732361,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796732455,
-   "id": "e1f431bad3102a55",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6cb50e8706e58f93": {
    "title": "D-Wave Agrees to Buy Defense Contractor Davidson Technologies",
    "link": "https://thedefiant.io/frontier/technology/d-wave-agrees-to-buy-defense-contractor-davidson-technologies",
@@ -213,67 +80,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0bdf41809a2b07cd": {
-   "title": "Hyperliquid Record Revenue Reaches $32.8M in Week to Dec 6 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFZOX2NEeUFHeXBiOVZ2bVk0YzZvZC1iVnZjc3BXOVZfXzB6c29YVm5aU01UYmdfTjhPTUxxc1dsbml3RktEeTlGNHl4aDRDSWE4RGFkS192NUpfVlNORGlqUEFOa3lqXzdwbG9wUy1hdGgtcG0zQUwya0g4MEtTWTh3N2tuQ3dMblNN?oc=5",
-   "summary": "Hyperliquid Record Revenue Reaches $32.8M in Week to Dec 6 CoinGabbar",
-   "published": 1796732400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796733072,
-   "id": "0bdf41809a2b07cd",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0142d6d903d3d0f7": {
-   "title": "Cardano Quantum Resistance: Hoskinson Targets 2027 for Upgrade - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sNXYzeEFjWDNvaDY4M0RTQlFGNVp3MWQ1ek5GYWhoU0o2QlJRSXBhYjdHcDhzVUFkR2I0RW5KbnRpNjAwM1ZzRlB2RjQwR3h2Tml5ekNrVVhJVnNDOHZtcThmMmRMQjRJZ25OYzZpdWZrZDFoX19KV24tbw?oc=5",
-   "summary": "Cardano Quantum Resistance: Hoskinson Targets 2027 for Upgrade CoinGabbar",
-   "published": 1796732220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796733072,
-   "id": "0142d6d903d3d0f7",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "14563f28d1acba01": {
-   "title": "XRP’s $7–$8 Forecast Hinges On a Big Cycle Rebound - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RZWw5ZDUybnlIdjZmRjZOeERvaWc3VndJVkxiQXAtLXhMWmNZNWIwOF8wYUxNQ0JNWHZlcWRQaVZfOW5lWFNoaVZKR3dHUmRhV3drcV9RVnhZZFlkTl9SYUhIUzFCejFJQ0RSQURwUUxpSEoyR3hJbnNB?oc=5",
-   "summary": "XRP’s $7–$8 Forecast Hinges On a Big Cycle Rebound DailyCoin",
-   "published": 1796732400,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796733072,
-   "id": "14563f28d1acba01",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e4f9aa669f9c020a": {
    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
@@ -432,26 +238,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4509a7b60f02af63": {
-   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVJia2ZOTVlKUE5iYV9KN3Y5OUNOT2hzOEoybFRQOFNfNkVwR0F4cHF6QVJsdlNyVVE2UGpET28wVERVVndWdk13VGZKSWlvXzE5d1Y4TVpLZHJBRkdjbWZwdFA0TmpSNkltalpLVE5BUW1zVC1ZeVozRjV1RjNyOUJBNEdaVTkxZ2cxTXpXdlRBNDEtOUFUOFdZTFhlX2dLNjlCb2ktN0dzc2E1NVdPb2dWZW9mVndBMU1QaUlaa2R5WkNGcGdV?oc=5",
-   "summary": "EU weighs KuCoin transaction ban in new Russia sanctions package TradingView",
-   "published": 1796731866,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796733659,
-   "id": "4509a7b60f02af63",
-   "score": -0.97,
-   "words": [
-    "ban",
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "d5dd3075c3c64827": {
    "title": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer. - Yahoo Finance",
@@ -1795,25 +1581,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "60fcfbd88c154c07": {
-   "title": "Solana Leads On-Chain Trading Card Market for 40th Straight Week, Volume Reaches $53.8 Million - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNGxKNjdFOWZqRzRlRi0wWjZvUUxGQmdDUURaamREZm80eDFneGtzMjZYbkFmcnBiUWFhQV9waHl1eXBWQkdKNUdNVHI4enFtT2dfTmxvRzVPaWx2Vi0zaWp6QmhtVDBZNUFRcmJnNjJqWl9DckxrR3NhUkdVRlRfbkVuY3ZuTHhKallYSlp3VWhFc2pUS3BPOHJiOFU2RlRwVjJjUFU2YkplekFzNmpoMWp2dmNaWTg3N2N5eklSalozSFFMeTdybXdreW1RbkZQekZ3eFVGTjJJeEVGZ1RQYl9ucC1kQ0RBcm4w?oc=5",
-   "summary": "Solana Leads On-Chain Trading Card Market for 40th Straight Week, Volume Reaches $53.8 Million TradingView",
-   "published": 1796732365,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796737259,
-   "id": "60fcfbd88c154c07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9917d14a6ef6e548": {
    "title": "Latitude server outage hits Solana validators, users report stolen funds - CryptoRank",
@@ -11970,26 +11737,6 @@
    "id": "5ecee350c4d8924b",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce15a346d1d1d492": {
-   "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
-   "summary": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang ABC News - Breaking News, Latest News and Videos",
-   "published": 1796732247,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796763686,
-   "id": "ce15a346d1d1d492",
-   "score": -0.751,
-   "words": [
-    "lower",
-    "probe"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -28928,7 +28675,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3373884efc287933": {
    "title": "‘World’s Smartest Man’ Says XRP Will ‘Skyrocket’ After Several Missed Calls — Community Pushes Back - CCN.com",
@@ -34490,7 +34237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9b7d66eda3fca119": {
    "title": "The Economist Asks Whether Bitcoin Is Dead After a Cryptographic Breakthrough Warning - Wisevoter",
@@ -35857,7 +35604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "b17339afde0052f5": {
    "title": "Is XRP a Buy Right Now at a Price Below $1? - The Motley Fool",
@@ -45262,7 +45009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "87049bb31f6cea65": {
    "title": "KuCoin Faces Potential EU-Wide Transaction Ban Despite Regulatory Push - Crypto News Australia",
@@ -55112,7 +54859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dcf43b0664331357": {
    "title": "BNB Price Prediction: $452 holds above oversold signals as Binance Futures positioning stays net long - blockchain.news",
@@ -57655,7 +57402,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dd16ccf55ce3959c": {
    "title": "“Trading Turds”: Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It “Noxious Poison.” Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record? - Yahoo Finance",
@@ -58896,7 +58643,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bab71330322c4975": {
    "title": "Fed rate hike exposes Trump's dimming influence over US central bank - Yahoo Finance",
@@ -58915,7 +58662,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dffd6142f8820758": {
    "title": "Morgan Stanley, Barclays see more Fed rate hikes in 2027 after hawkish policy meeting - Sacramento Bee",
@@ -59425,7 +59172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "b8382dd0e2a813c7": {
    "title": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
@@ -59729,6 +59476,219 @@
    "macro": false,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "652fac2ddd2bfa69": {
+   "title": "US bill targets anonymous access to foreign AI hacking tools",
+   "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries.",
+   "published": 1796904400,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796905267,
+   "id": "652fac2ddd2bfa69",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8e357e5366e9aea": {
+   "title": "UK Sets Out Voluntary Safety Practices for Frontier AI",
+   "link": "https://thedefiant.io/frontier/ai/uk-sets-out-voluntary-safety-practices-for-frontier-ai",
+   "summary": "The AI Security Institute wants labs to measure how much research AI does and give their home governments a confidential update at least every two weeks.",
+   "published": 1796904967,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796905267,
+   "id": "b8e357e5366e9aea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd572114308818a2": {
+   "title": "Key facts: Ethereum ETF Outflows; BN-254 Risks; Quantum Key Warning - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSG40S2JtcFJPT1FkX1FwTTNrRjB1T01GQWpZbjdKT09BX29qamRxckNQZmJEM2NCdDBvMkFYQUVhX0hla2szXzQ5dDVjMkxOa0NkQW15SHUyUjd4NzEybDJXSl83Uy05Q29CNl96Z2MtTDVxRHVNak8yckcwUEpWQWJJNEwxeHlENFF5a1JaWWRLYjhyU1V0VWh2QzNOT2s0bWZSc0VSRzExcUtyYlJuTW1HTWxfNlVyNmpEWEdOUEQ5RnVZ?oc=5",
+   "summary": "Key facts: Ethereum ETF Outflows; BN-254 Risks; Quantum Key Warning TradingView",
+   "published": 1796904000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796905267,
+   "id": "fd572114308818a2",
+   "score": -0.874,
+   "words": [
+    "outflows",
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "705443ef80086917": {
+   "title": "BitGo Reports 36.3% of Ethereum Supply Now Locked in Staking - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OS0hEa1RLR3hER2h1MEpzVXU0NUpCZm1BYkVvWk9JYnI0WTNhNFVzTFFDaDhlMTdEVFFjWVhfRHJISnRkcTdLZzJyVnR6a28xb3ltUlNSRmp6QQ?oc=5",
+   "summary": "BitGo Reports 36.3% of Ethereum Supply Now Locked in Staking Cryptonews.net",
+   "published": 1796904911,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796905267,
+   "id": "705443ef80086917",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79f00e3e929b4f1c": {
+   "title": "Bitcoin and Ether spot ETFs log inflows while Solana funds see outflows - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1d5OTU0YlpaOHB4OFhYWnBmaGJjMXdvaUh4bmpxM2p1R2pRdnJyMlFBQlNoOHNUUG0wYjc3Y3QtMmhXOC1GZFJnMlNKMjdxTE96UHVhenoyaHVKUlF0SUlQQ3drUHlBUjlvNEsxOEVQV1Z1R2l0WUd3cHZGYklBV193REVEUVR4QU05QTJtMGJNVDQwOVBNZjJkTWNKSlkyS09kSTdZZ0JrbG1KMXNPbXRiWlRTaTBEX1VrUjgwemdpYXF0QlhRbUlaTzJYRlBsLXc?oc=5",
+   "summary": "Bitcoin and Ether spot ETFs log inflows while Solana funds see outflows TradingView",
+   "published": 1796904309,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796905267,
+   "id": "79f00e3e929b4f1c",
+   "score": 0.0,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "953aadaa0ae8215d": {
+   "title": "Cardano Price Tests $0.1303 amid Bearish Daily Structure - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hjS2xrQjZrVWpOejNOWjZiSVFhcFlKTzB3aUFTVXNNZDVKeXdhRm05SUVHaGg0bDByOFFLQ0d1Vl9LdzRocng2R1lNQ0wxbFRJdUptUjE4Z1dLcWNOVG1FclNIVGpuSUZRZzdrejB1Q2ZObW90bzhBUkYxdTBEZ2ZlTGNqb0RNS2xRRXlDbkk0bDJvZVJJSE5MSVhEN1E?oc=5",
+   "summary": "Cardano Price Tests $0.1303 amid Bearish Daily Structure The Cryptonomist",
+   "published": 1796904643,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796905267,
+   "id": "953aadaa0ae8215d",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca30a09c98cb5b14": {
+   "title": "MUFG Issues Record 34.1B Yen Property Token on Avalanche Rails - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wOVVPNWNKd3VPb2MzcGZpVWxCTFAyLTRNQ1pSTVVQMDhyeFhFckhrRXFYaUxIM0IzeUhhaGRnUm9CRXY2bGFzeFlqOUxiNC1OQUU5Q2xOME1NcllP?oc=5",
+   "summary": "MUFG Issues Record 34.1B Yen Property Token on Avalanche Rails Cryptonews.net",
+   "published": 1796904906,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796905267,
+   "id": "ca30a09c98cb5b14",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65db488631ee0e74": {
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3dkMnJsVFdxYXJ2eDExdm1WOUUyZ1BSeWdGWk0tXzZfc2RBSl92YUVaN3BPNjRwTmkzZGdKQXNxejYtYlppYUM3ZHcxejlqNnN3NWVpZUlEMUtzeGtHVi1sRGxVSFBZLVFZVXg4a01qR1E2TlJReUhfaE5TSGd2YVpR0gGHAUFVX3lxTE9wLVI4cXRVMDNmOW5TUUNBWkhvTGFXUDFyc1RPZG5hWUNzT1NtRDM2SjktRGQwT3RJYy15ZlVKa1hseTVYODk1M3pFZm81d2NEUlNvTHJKUy1ucmZ1OTNzYmkzcmhOY3lScURkYVRVejNzWjlzcWFEZVJPVXdVY2VpTVl6X1IyMA?oc=5",
+   "summary": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain CNBC",
+   "published": 1796904001,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796905267,
+   "id": "65db488631ee0e74",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad4d201217547fa8": {
+   "title": "Fed rate hike exposes Trump's dimming influence over US central bank - Fresno Bee",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LWU1Udm5YMmFWMzluMHYtdjdJeHlWUk8zY0RfNVpVVTgtby1KZmJqZy1FdFlrOXlzMl90SnRlZlJES2Rla0ZxbWk5cFhhcVRRQ0JjNllmSG91UHFGSzhnalpoLUJGVHliZUJLOWlSRDhaa1gtOHlsYmt3SVdzY2M?oc=5",
+   "summary": "Fed rate hike exposes Trump's dimming influence over US central bank Fresno Bee",
+   "published": 1796905085,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796905267,
+   "id": "ad4d201217547fa8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "5a7fc014b32a2c17": {
+   "title": "How the Fed’s interest rate hike could affect consumer prices - VPM",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTZvcTR4NG9GbzVEQTJ4V0ZoQ3hQVzEtaXhFdXp5c2FobS1qQk1ORW9OZXotMGJGcHlDYXZoRG15a3BzajdqeUhBc3pmbDRqTEZsRmJZcDh0WURKR1lLTUVob2g4RDdCZHczanQ3U1BmSk9vQTJhRW1YanE5Qzh0UDd5ZS1NMGExZWhLNFhfMVZtVEJ5NGc?oc=5",
+   "summary": "How the Fed’s interest rate hike could affect consumer prices VPM",
+   "published": 1796895953,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796905267,
+   "id": "5a7fc014b32a2c17",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "b3f94ea5d848a2f5": {
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "published": 1796904001,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796905267,
+   "id": "b3f94ea5d848a2f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
