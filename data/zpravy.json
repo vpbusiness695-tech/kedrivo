@@ -1,121 +1,5 @@
 {
  "articles": {
-  "c93b404009bf79f1": {
-   "title": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
-   "link": "https://thedefiant.io/news/blockchains/zcash-labs-expects-public-test-of-post-quantum-addresses",
-   "summary": "The test would let wallet developers try a new way to authorize public ZEC payments. Tyler Winklevoss predicts the new transparent addresses will go live on mainnet next week, but the upgrade draft sets no activation block.",
-   "published": 1796688134,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "c93b404009bf79f1",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c5d1e6c8fe0c6a8b": {
-   "title": "23,037 Solana (SOL) Sold by SOL Strategies for HoudiniSwap Note Payment - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQ0VsZEtKQVlyaXFXNXN3alNrQjNLeXkyQzhIc2s4eTZ2NWZRRUQ4MHZoZkpKcmZYakJqMThKNjFJamJGdFZxMGlsLUxnVV82Z0pocVRwLVdnQQ?oc=5",
-   "summary": "23,037 Solana (SOL) Sold by SOL Strategies for HoudiniSwap Note Payment Cryptonews.net",
-   "published": 1796688523,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "c5d1e6c8fe0c6a8b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce73544ba8589f5f": {
-   "title": "XRP price at Dec 7, 2026 at 8pm EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmNMcXA0UDJ3emY4TWFGaFl1NWdBci10UzNpdFphcWZqRWpfLXp3TzMyN2JfYWxfUTk3QzFnT1Jrb0dhZUYydVpGckNVejVVbXBsNzJESUVuQVdvelFWczR1TkE2REdwSWlUNjV1NzdYVHpHSmF0YVlicDV2ZFlFQUFJYnBRS0hGTWJkUXRCQllRX0xPNVlNSlpyVzk4d25Ud3R2aWVFbHlON0xS?oc=5",
-   "summary": "XRP price at Dec 7, 2026 at 8pm EST Prediction Market Robinhood",
-   "published": 1796688195,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "ce73544ba8589f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 16
-  },
-  "a1c377a1b4cebe78": {
-   "title": "Ripple President Monica Long Says Firm Will Exit 2026 at $900 Million in Annualized Product Revenue - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VcF9nci1VUzl2SGdVVVlLNFI5WWtvS3RaWGxBNjZRR29OUmRCOWFucDNWNFlOODhJYUNuamJLQ3BsV0syZmd3Vy15V3NDMm53empRNndLTWlEUQ?oc=5",
-   "summary": "Ripple President Monica Long Says Firm Will Exit 2026 at $900 Million in Annualized Product Revenue Cryptonews.net",
-   "published": 1796688577,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "a1c377a1b4cebe78",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "340015f842259c7e": {
-   "title": "Litecoin (LTC) Gets Litecoin Core 24 Test Build With MWEB Built In - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yM2RMd2lDX3VXMU9jTkRJdkRqVGlQdENLMVFyYUhkSnViYS1tX1JRU3h2bEVBcjZwV2tLRlJzNjV4eGRjUnBDaUJub0lEQ1BzNHdFUWx1amxOdw?oc=5",
-   "summary": "Litecoin (LTC) Gets Litecoin Core 24 Test Build With MWEB Built In Cryptonews.net",
-   "published": 1796688573,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796688657,
-   "id": "340015f842259c7e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "07467486891c8b4f": {
-   "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
-   "link": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/",
-   "summary": "Buyer-initiated volume stayed below its usual share on Binance’s XRP/USDT pair, while buyers led on Gate in FMchart’s later reading. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796688627,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "07467486891c8b4f",
-   "score": 0.462,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a370f6cfe0c42017": {
    "title": "Ethereum Developers Propose Quantum-Resistant Signatures, Detail Validator Cryptography Shift - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tREhSbENyQVJxVWZsSEd6YXVGS2ZUNTVORTMxNzV3aEloa2NjVV9yYmVCOFBTZTItSWpCcU13Z1BCdlMwRnRwMmNBTF9DV0J2V0JIdQ?oc=5",
@@ -135,25 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "822fbe2cf08e3005": {
-   "title": "DeFi Development extends Solana buying streak to 13 weeks - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGtCenYwOWVkeEM1SGlpcWlnYldHT19qQ0ltZFZIdW04Z2N3bTVTa1dLYVJ0azkyZnJVdzJnWlZxTmQ5RWFxZ0NjSDhrcVJrUm1wZkJ4U045WlpSNDVnS0RBRzlXWkNwSFg4SFduVWVuWE5ob29idEx1eTViUGxmRFNIbHc4aVIyOXdEMEgwWWc?oc=5",
-   "summary": "DeFi Development extends Solana buying streak to 13 weeks grafa.com",
-   "published": 1796688425,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "822fbe2cf08e3005",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0a8748a4786dce19": {
    "title": "Can Solana clear $62.29 as its daily trend stays bearish? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNUtDNUFiVk9GWW9TcHZMT25INTY1OXY5c3VGOWlod3pGcVg0RXB4dUZLczFBNTNqUm1XeVZuZF8tb0YzS25pazZVblJwN0g2SExGTWFVSzFHVjQ?oc=5",
@@ -170,46 +35,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "caa664a5de28080a": {
-   "title": "Dogecoin Price Prediction: Meme Coin Stalls as ETF Inflows Hit Zero - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3lHSlpKeDU3azB5UWJ6UlRoLUVxNjdSLVdIa2c2dlVXYzdrUTRQRW9URkJ0QklLcWl6c25jSDlRTVRGTkV4V09nOWdPWU9UZzRJbVpTZEpxNmxLa01IcktuSTZSaXlBT2JrWl9VWU9JMjNlUmJ3aE1xbGk0MGM4QUhFYVNSSTlaU2xmMzFEQUd3R19MTGtKTWZrOHk2QQ?oc=5",
-   "summary": "Dogecoin Price Prediction: Meme Coin Stalls as ETF Inflows Hit Zero openPR.com",
-   "published": 1796688520,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796689256,
-   "id": "caa664a5de28080a",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "0da20eb2c87aa377": {
-   "title": "Kalshi asks Supreme Court to delay Sports Prediction Markets case pending new CFTC Rules - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NdHhGbWlFZGRqM1E1ZmFsaFE5T1NjY1R0R1E1cmJPUTNROU45bnBSQV9GaFBjdVRpT0hXdDRUVW1GNGRxWW9HemozYk4tVFktdDVIMFRxTVdSVUNoaEhjMHFFRUMwTEEyMWwtYnR1ZWV0ajVLWGdaUmZnRmdTUQ?oc=5",
-   "summary": "Kalshi asks Supreme Court to delay Sports Prediction Markets case pending new CFTC Rules Cryptopolitan",
-   "published": 1796688597,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796689256,
-   "id": "0da20eb2c87aa377",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1110,25 +935,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6115681a6c53dadc": {
-   "title": "DeFi Development extends Solana buying streak to 13 weeks - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRFo2ZUJBTm90VWk1WkYwcXU2dlExdDl5N09tR0VnYWpSQ0UxRG1Qb0htWWJTX3JocXI4OEZqR1VlWEdCcW9wT1dDclpnSXBoSXlOaEthaTNOVmsxVllMTi1WU0NQUWhDNlhXbTdsUEJLcTRNSDllN3RTZ3FqUzhWa0xnbVhmbDYtX1QzLXQ1Wi1hX2U1?oc=5",
-   "summary": "DeFi Development extends Solana buying streak to 13 weeks grafa.com",
-   "published": 1796688425,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796698260,
-   "id": "6115681a6c53dadc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ea8515a28d06949b": {
    "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
@@ -9764,25 +9570,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "74c9ed016a352c3c": {
-   "title": "Squads introduced Altitude, letting Solana businesses add post-quantum signers without moving funds. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDhQVlQ3OFc1SHozLXpQZ3lmZG96dVh0VU9na3U2ZElCaFNRLTh4RG9lM1FqTndUZm5lNkU1ak92Sjh6aUlXTVRzVUFqQWktN1l6UWJxVHlFNXNZNnp3aHlRT2FsblJ4NTBWaFhxZE1fdlNWWVRyZGo5R05hOFBzT3d2NHRESExU?oc=5",
-   "summary": "Squads introduced Altitude, letting Solana businesses add post-quantum signers without moving funds. Pluang",
-   "published": 1796688458,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "74c9ed016a352c3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7faf7e76a3a7b1b1": {
    "title": "XRP price prediction: Potential bullish turnaround as Ripple advances quantum resistance - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjFPeV95NHZlandabUQ2dWQyU2lVYVRfaDRMQk1fNng4M1lEZjJOWk9uT2pwcU1VSFlwMXpEWXZpTVVjbjZ5SGt6VnMzMTlnaFdUeHgxbTM1V3BfU3RBLTNlMHRBSDJjT3RYb19yRGdlbzF0SkFpSnFwS3ZvYTN0YkVxZ3djUzd0S25ZZ2thelJIelRXcUVSUHRnX3JfclpCZ1ZPSzIxZmpDa0d3akpBd2RvVHF3dHZCYmVKbms0TkF4RVRjU1REeDJTcTl6MVJQU2tWYmJfV282TWtQaVhxMzRBNA?oc=5",
@@ -11052,27 +10839,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b475f4df91dc4faf": {
-   "title": "Squads launches Solana framework for adding pos... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcXJhOVFtMERJYVMyeGRVSElxd05MV3U1ZjJxOHhTaUFDQ3o0Sk9jYXl5Z2c0TEFwblh0SU5QdW14dXRFaGdIZXBjM29teVE3UEJZZUpQUFNmY2VjNlZtSU9NaVozdmVNblBZT0pXWXVvYUVhT2JReTRtb0pLblpsdUZUNjJmWkVnc25sYw?oc=5",
-   "summary": "Squads launches Solana framework for adding pos... Pluang",
-   "published": 1796688458,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796734894,
-   "id": "b475f4df91dc4faf",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -28792,7 +28558,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "aaa0017459f5a4bc": {
    "title": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right? - TIKR.com",
@@ -31178,7 +30944,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "5d8427f3a5a73c1c": {
    "title": "Binance Transfers $6.36 Billion from Hot Wallet - Coinfomania",
@@ -31214,7 +30980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "817a0b45719deead": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk steeper losses as sellers stay in control - Mitrade",
@@ -32146,7 +31912,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "bc1655d0ea7e0e0b": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - Yahoo Finance",
@@ -33165,7 +32931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "a4ee19d7224dc0b5": {
    "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
@@ -33491,7 +33257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "0cdad447c63b10b8": {
    "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
@@ -33624,7 +33390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "939ed621cc66720b": {
    "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
@@ -33869,7 +33635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "2298d82aca66c977": {
    "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - Nasdaq",
@@ -34007,7 +33773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "8e9caa53cbb01e80": {
    "title": "Gno.land Price (GNOT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -34043,7 +33809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "986f4402d5e18f16": {
    "title": "Zcash Post-Quantum Poll: Holders Back Three Security Changes - CoinGabbar",
@@ -36240,7 +36006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "665c6eec8672caf4": {
    "title": "Robinhood Rolls Out 24/7 Perpetual Futures Trading for XRP, Bitcoin, Ethereum, Cardano and Four Other Crypto Assets With Up to 10x Leverage - Howl.Link",
@@ -36506,7 +36272,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "bcc6be2416a32a74": {
    "title": "Arthur Hayes Buys Zcash After Crash: Can ZEC Outrun Bitcoin Rebound? - CoinGabbar",
@@ -36930,7 +36696,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "75c7b6329461c7e9": {
    "title": "Solana-based Proto raises $5M to bring leveraged trading to prediction markets - Crypto News",
@@ -37707,7 +37473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "980d02d197fa2f26": {
    "title": "UE Crypto platform launches free Bitcoin and Dogecoin mining, making it easy to earn passive income - Crypto News",
@@ -40234,7 +40000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "77c7f259a6bc3a46": {
    "title": "XRP XRP (XRP-KRW) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -42029,7 +41795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "94300dc798315d5b": {
    "title": "Flop Testnet Update: Network Fees Drop Over 90% - CoinGabbar",
@@ -42236,7 +42002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "06dc51aa8952c022": {
    "title": "Dogecoin price on Dec 9, 2026 at 9am EST Prediction Market - Robinhood",
@@ -42255,7 +42021,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "c0fe0d288e1f539b": {
    "title": "Midnight Crypto: Could Hidden Trades Lift NIGHT? - Howl.Link",
@@ -43471,7 +43237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "a4f4d2d86ecd5b1b": {
    "title": "1 BNB to AMEP - Binance Coin to The American Party Live Exchange Rate - Bleap",
@@ -44554,7 +44320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
@@ -49387,7 +49153,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "5fd9cc336a4a9ad3": {
    "title": "Cardano’s Leios topped 30× in testing, can it hold up under attack? - Crypto News",
@@ -57119,7 +56885,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "fe6942ed5ab0755a": {
    "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint - TradingView",
@@ -59395,7 +59161,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e57d18f1f41dc962": {
    "title": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone - Investopedia",
@@ -59465,7 +59231,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1840ab798adc50ac": {
    "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
@@ -60421,7 +60187,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b5e94001125e0653": {
    "title": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - Yahoo Finance",
@@ -60519,7 +60285,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "739fc7f818099631": {
    "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - TradingView",
@@ -60893,7 +60659,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0bc6f403109cdc75": {
    "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why - CNBC",
@@ -61138,7 +60904,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5f05d5fd4f8d6c41": {
    "title": "The Fed is raising interest rates again. How does that impact demand for bank loans? - Marketplace.org",
@@ -61379,6 +61145,213 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b7689eb163310f26": {
+   "title": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ2FySk1ELUpiWXRadlAzZ2p0YmdhWi11NE9CN242eWxNUkVYc2xBUHZpZXpPWi0yZlpEbW9NYWZ4N2FoWURuQ2p6T1VJNXAzYi1oLU9ldy1HM1MxUDNpUWZkazdiTmdWUzhsVTVnYzdtX0dYcGdqZjF4TGFOWW1uZUI0dlBTS0xrWEZCT1ZXemFvaVRVOGUwVE80SnRBZVo5R09tbDNEcXZCQlVFX3ExdHZFMDhLcTQxM0pwM0NONnYwZ0lzTDRlUU1JaVFFWW9XVTBSRU1ZZGpfNjBReGVKUGIyM2prbU5IT1lCQm85bVI?oc=5",
+   "summary": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? The Globe and Mail",
+   "published": 1796858518,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "b7689eb163310f26",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "80922dcb94955c65": {
+   "title": "What’s Keeping XRP Below $1? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTA4a1F6anJIZDBEeHI4dFhjN2dFcEJfWHRkTmFFV20wSzd4d1N0WE9pejhNdGhuOTlFVU92eXJQU0R0VEUxX0RNTGNnclNRTHRxV19fTVNnZXVVNEtxT0p6V182bDN4N1R5eXR2cDBNOWxSMVRpU1doT3ZudC1yT2ZSbTdtSkloMEc5TQ?oc=5",
+   "summary": "What’s Keeping XRP Below $1? 24/7 Wall St.",
+   "published": 1796861100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "80922dcb94955c65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "010d227471708197": {
+   "title": "Cardano's Leios Testnet Tops 30x Mainnet Throughput as Attack Drills Begin - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mWlhsdzZKTFdlLU9FampBX2psQ2hhMWhyaUZXbzZtZTdQQTNUdExMVmVubm5BMEpzdDJYTnktOFZVRnFsR2g2eVRnMklhUmhIcmY1R2h2bEFTc0dyMS03YVFXa2I5NjBXZ25uSmZPeFVoWVlyLUE?oc=5",
+   "summary": "Cardano's Leios Testnet Tops 30x Mainnet Throughput as Attack Drills Begin BigGo Finance",
+   "published": 1796859300,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "010d227471708197",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75352602aa033029": {
+   "title": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3BidF90UXNvdS1SRkg0REM1RGtLRjA5elBTay1jcGt4S1Brb0ZJbkZOM05pc04wdzFQZlo1NGdUYkp3STk5cGhkQUxJbkZXcHBuaHlYd1NpN2I2WmVIck9UOE9YZXROUlpzT0ZUclI5SWJXQ1p4ZU9CMlp3YzlKSGRWMGlxSXppSmxhd2JwamgtQ2ZIVV9JQXJDRmdLLVI4OU4zZjk4dXVzSTFUajR4UDc1UXhLaTZj?oc=5",
+   "summary": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock 24/7 Wall St.",
+   "published": 1796851320,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "75352602aa033029",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "768b3454faae41e4": {
+   "title": "Avalanche says its Aave V4 market led growth with 640% jump in loans - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSd2VBOEtTa2VDb0FQNnRkNVp1Qk03ci1xMmlBd0NTVi0yYTdENXJDRjhpbFhTRHp0ZTh5akZLNU1YWXotNXJ1Yk9HSlJ4Q1dKWk9BX1JVYzV6SWVCcXN2cFVLSmVXOFJXbXU4YUVsNF9BZW1t?oc=5",
+   "summary": "Avalanche says its Aave V4 market led growth with 640% jump in loans Crypto Briefing",
+   "published": 1796832947,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "768b3454faae41e4",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "835724e99f469ca8": {
+   "title": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT191OTJGMjJsd0t2cEQ3TlpYODFfN0VMSktYS24xV1M3VDhQMDdfYzUxVDAwRUVReTRCRWhjYWhSR1VnbmlodDRZSUpVZ05EYmNHeEN5clo3RVkxWmNLaTV6VWdxekp5b182TGRnVDk5Y2RGSzdGV2FKbVF4MzhwN01lREM?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond LiteFinance",
+   "published": 1796854892,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "835724e99f469ca8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5740ff5298c1c7e0": {
+   "title": "U.S. Stablecoin Licenses in Focus on Jan. 18: Exemption Path for Existing Issuers - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHp0dFcyWVcwUDl2VHdKUlVTN20zMXVzb0hwbldyY1ZON0w5dFZlajFHM2dHQjV5SkYwZldBZmtQMnZKa0owM3oxQS1TdWZsMTRWNjJXUTZ6UFJIdUtnTmF3T2phTXkxWlFMbUw5TVpPd1FVYUM3aTJ3dFFzOUp2LUd6cnhsbnI2N1NMRVpXZFl6ZDFfeGtOQjdxdHUwakNsaHA2ZDB2RFppVUlQWGJseXZMVG1KTDh0?oc=5",
+   "summary": "U.S. Stablecoin Licenses in Focus on Jan. 18: Exemption Path for Existing Issuers Koin Bülteni",
+   "published": 1796837635,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "5740ff5298c1c7e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f6d6541d88f8fab": {
+   "title": "Binance Inflows Hit a Two-Year High as Bitcoin Plunges: What Does the Analyst See? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObnZWeGFGWktNOUYzRWVBdjVuOTRfekRjWFlxc1lwcThOVmZaVFljODVGNlc5S01sT01FU1hEbDhjUmJJSS1sSHhqVGFiLVYtMkVFcFdXNW93dGNQbzBIQjhFUmQya0NSXzBHaEZpQ0NESGpTNGVLeTMxdkJlbmowZlpCTHI5Mk0yQm40TEIySHE1cDI2a2RjeE5Vdm9PWURnVUNhT0lpZEhzTnVnOEk2UlpZcU5mcm5kbGE4?oc=5",
+   "summary": "Binance Inflows Hit a Two-Year High as Bitcoin Plunges: What Does the Analyst See? Koin Bülteni",
+   "published": 1796800327,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796861459,
+   "id": "1f6d6541d88f8fab",
+   "score": -0.422,
+   "words": [
+    "inflows",
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7f7e33a6cf7443f": {
+   "title": "U.S. SEC seeks to allow broker-dealers to custody crypto, sets new customer asset protection rule - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVHVkel9zM1kxdDRxQ0RpaUJJSC1QaHM5ZGQ4c1Ewajg2ck12UzZGdEQ5MjRJNWpCekNpM3kxcWRHTzVVZEdad2NKNlNBWGdfMnE0N1ZKV3V1MVUwTWdZOWJONGg5d0hDN25OTzhtUmZ4bUdDTU9xSlBaUC0wQlZZOUdtb09ObmNjTmppMFNIeHZqaTE3NWFmUHBJQ0VRc2hVZWpVZWVrOGs1LTR6UWJYLUotY3RKV2d1aTNZX2F0ZDVtczV2SGdPZTdxYzZNeXBOc1FfWmRGTQ?oc=5",
+   "summary": "U.S. SEC seeks to allow broker-dealers to custody crypto, sets new customer asset protection rule 디지털투데이",
+   "published": 1796858508,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796861459,
+   "id": "e7f7e33a6cf7443f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a6c8b48751b62df": {
+   "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5",
+   "summary": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay Reuters",
+   "published": 1796857030,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796861459,
+   "id": "9a6c8b48751b62df",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6711bce3ae8ad878": {
+   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbmJycXMwdlpwcWdGV1ZKN1g2eDRJeXpENmNGQ2s5am9zc2VCUnlQMW5XUFB0eFZ2TUIwN21DVVVhMlY0NUxZb2FPbW1MeDVmQk14S0FESWxJcDZJVW1xR1BnM2lfTXZtc0dyTjc2NWZURmRYamQwTWt0Zm1OX1RGU3BoRk9jOVY2YVctcFdYTk1sVFNkWmhJYmhGYUh2aGp4UGhOWUwzSi1Oakkwazh4NjlxbkRJSlVCQjdBTHNydDlfbm55QWNsSVBDMERiajRUcHFsSGpnVTEzbDF4S1JCUWJrbU55a3pjOGNCYVFWRk5nWXJ3clpuTjNhcUktWUpz?oc=5",
+   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
+   "published": 1796857183,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796861459,
+   "id": "6711bce3ae8ad878",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
