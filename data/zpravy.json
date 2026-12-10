@@ -1,26 +1,5 @@
 {
  "articles": {
-  "6e72c6e08c77400c": {
-   "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VcGgxTE9TY3hIU1FSYmFzbzl2QW1fa3RGTXVHUENoMmlfWU9rSHUwLVhBMk12aXEydTljNDg4YW9nQ3hIRU1BM3NqYWU4THFDVlBnVFFuaExUS3J5akNIUW9XbVVsMDBnUy1mWE5laHhhT1hZaGEwX3JR?oc=5",
-   "summary": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low CryptoRank",
-   "published": 1796718331,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796718672,
-   "id": "6e72c6e08c77400c",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3eebf1d2f5d26749": {
    "title": "Bitcoin Edges Lower as Investors Weigh Risks of Further Selling - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGtkU01uMEczWlhIV2I2M3g2ZW5RbUV6SFlZX1hQVTNFQV8xY2ROQ1I1V2dJb1Qxd1A5VXg0aFItRlpwVXZZTkQ1RFBWdHNQczU5X2RZeGh1YUZuNkl3UzdNRzJ5YXVUdEUwRFBwdVc2MnhDWUExT3hDS0tNYlhnWEM3Y1FJRlBIVzFDV0steFJhaEdHRWZMZzEyT2NnVjgtcC1nSDF5V2JOYWs?oc=5",
@@ -40,84 +19,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "66c38fc4db09d348": {
-   "title": "Could Pepeto Launch at Christmas and Trigger a Surprise Price Rally? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3EyQWF2clVBdTFSVjBIZE9YSFNWZWlzaUgzRS1mNUtWQ0lEdElGU0RLcmxmRC1XNkdPZXhDSS12ZVZPREtTTGc3QzFJQm9weXVTOFRqRUg0MnFjdEdiM0NWdzVpSVo5MXVBM001N2RocXE3Wko0SnQyVDFMMENJRDEzNlpYdw?oc=5",
-   "summary": "Could Pepeto Launch at Christmas and Trigger a Surprise Price Rally? CoinGabbar",
-   "published": 1796718600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796719255,
-   "id": "66c38fc4db09d348",
-   "score": 0.891,
-   "words": [
-    "launch",
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dfd82c20fd964618": {
-   "title": "Institutional Intelligence Summit & Demo Day to Connect AI x Web3 and Real-World Asset Founders with Institutional Investors During Consensus Hong Kong 2027 Week - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdi1OSXJ0Ri1uODdvMUJwQ1YxakFqb2tjZDV2cUFONnZqZERBdkdWSVd0eEM5REltSk5Pd01zN3d3Tnd6bjFheDdiRVNJTVdtTTJ3Y0QzRG5NSzdWMGp5TXlBaW5FRmh5VWVFZG43S3pyUEdiVlBuTGFicW03bk9xWEJCZjZybEkxMVNwSjYtcmljcmhVWTRwNHFEaw?oc=5",
-   "summary": "Institutional Intelligence Summit & Demo Day to Connect AI x Web3 and Real-World Asset Founders with Institutional Investors During Consensus Hong Kong 2027 Week DailyCoin",
-   "published": 1796718638,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796719255,
-   "id": "dfd82c20fd964618",
-   "score": 0.635,
-   "words": [
-    "institutional"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "42ce617fb8a691ff": {
-   "title": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTA4b2NCY1g3QURPRHh2Uy1xamtteExZMV96TC1Db2pQdlF6a1BJTDdNREFmT1dmaEwxNGVHMzlNaExUZGZaYUtWcUExeDRSWmlOWkJGU2dpaFdlSWdmR3NqZlJzLVFYd3NaTUdsRHJ3cEhHMl8xQXFwN0l2SG5mOHN3?oc=5",
-   "summary": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions Crypto News",
-   "published": 1796718600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796719255,
-   "id": "42ce617fb8a691ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f36bb097ad227fbc": {
-   "title": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmpPX0o2enhwQVNDT29QZ2RhZWhZQnN3SFZyTTNfWThtMzctZklaWVBabFVrc1hIQ1hQZHNGMHA2RUVUWlNpT3hhOWpiU2tMVkVKV1NaeEtkTmkxSXgyT1ZaTVZEREVvOTJYbGF3YXNwSUpQb1Q5Rnp2WkV1N1hHeUNCTFhxME40d1ptOXdMbnhBTElqRWRtMkozT050NTdJNHlhV0l1cDQ?oc=5",
-   "summary": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike CryptoPotato",
-   "published": 1796718120,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796719255,
-   "id": "f36bb097ad227fbc",
-   "score": -0.981,
-   "words": [
-    "rate hike",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "f30e89b9d67c28d4": {
@@ -334,25 +235,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a33c6da9bc111b1b": {
-   "title": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXdqVUNfdHJMMnozNkpLYmRXRUhIenBabDBIRjd6VHhLVzBxeGxFbVBCZUFwMEt0QmRzaGFET210SG9wdm1vbXFKUWNXTWlSRVVRaFVrU1VTWEdFTWtWandmNkx4VVNTQ3lmN0dNMHZUbVZKM1ZWYjBzRElKTVdXY2tMbzdTcjhrM3FPN2NtZkl1U0xhV2JwOQ?oc=5",
-   "summary": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet Yahoo Finance",
-   "published": 1796718305,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796721058,
-   "id": "a33c6da9bc111b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4348c9e8ceb971a9": {
    "title": "United Bitcoin Fund: Solana Launch and Base Price - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdU1MdFpRcDJPMU4zRWRfVnlaUzloTDdENVAtei1WSk1fek9vcUFZV1c2WENYY1pfQzA1UHZjZlM2Mk9NUlM2OFMzOFRXaWw0NnhCdnR1T09mNXZVRU1YUF8tQmxKbk1ubEoxTFM1Ym05bEZOOXRod1lKTF82LVRpLVZfTDRmOHl5LWRTMnlsREhHN2owV1VPdy1QMFo0TDVGbkRVajRTX2VGOU1LaEdybURzWXZRMVk?oc=5",
@@ -374,25 +256,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8f5fff7f796ff473": {
-   "title": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52UTFoaGd4THJudzRjN3MwNF94SzZwSjdxSnlBNF9jQWR6OWxrQlpScTA2THIzVmlYY19oMDc3TlhFUzJDZlpNalE1ZmE5ZnN6XzlhNjM5NTdXUVdabXFMRnRmWlU3bHZlUHc?oc=5",
-   "summary": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet BeInCrypto",
-   "published": 1796718300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796721058,
-   "id": "8f5fff7f796ff473",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7a6c3295fa18f86d": {
    "title": "Peter Schiff Calls Bitcoin 'Tokenized Nothing' At $47K — Says Investors Should Keep Selling - TradingView",
@@ -511,25 +374,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c9427753890a64af": {
-   "title": "US CPI Preview: Will Inflation Tip the Scales on a Fed Rate Hike Next Month? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZXhCSUF0MjV2NzgxeHpLZ0pDRm51a1VhRWNJN3NGa1ZVdUNrenhxRDFYeFdQaHZqLVlUN3BUQ1VOVThVN19YQTE2VTBoZmRXQ3lVNmZfZHBRNTg1WXQ3YnhqdTRhNERMdHVLb2lodzFTcnd6bEZfSlpBY1V0Z0JXb2NWTG9OWGRrR2k2V25xUjBaR216WlZzZDd0LW0yM04zNm9BSUl5RS1WYWhoZjZTQ1hiZmxZam9kRkYw?oc=5",
-   "summary": "US CPI Preview: Will Inflation Tip the Scales on a Fed Rate Hike Next Month? Investing.com",
-   "published": 1796718267,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796721664,
-   "id": "c9427753890a64af",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "4fc9623593f1d858": {
@@ -680,27 +524,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "2ee25b087e43f070": {
-   "title": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSDhSbVFnc0NEdUJwRjM3Zm82QUtqTklFVWxNMG5uMXRHVjhDamYwcDN2el9GRjFSS2NUcUMxQWdadXIyTmNHZVdvNGpJa1VrcHktWHJqWUZrdWsxWjNZYVdlWXBIYnREUVh2Z3JselJNUFZYb0x5WlpkVFUtOXJXa1dvTmx0T2pXWm1OZkRzM19MVzU0ckxnY3FYaVpnWFRhVVZodmI3LXB6MWtVdklneWEyZmI5X3QydGdPUHpXSWwzejhfTkNtLUtuY19PRk1PaTRXMjJaRE14Zw?oc=5",
-   "summary": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing FXStreet",
-   "published": 1796718497,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796722273,
-   "id": "2ee25b087e43f070",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "94cb5051cf95cea8": {
    "title": "B HODL Buys 1.447 More Bitcoin, Raising Holdings to 169.934 BTC - bloomingbit",
@@ -1534,23 +1357,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "871d5919832fdfd3": {
-   "title": "Overchain Receives FCA Registration as a Cryptoasset Business - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWVhpemVXcjdBdGFURS1VN1d3dDh1QllOaEFEcTZBWUJhNW1DbFFnb2MwSmhtdWFBQ1ZVeDFKMXhRSnJZdzJMdkhFXzhpb0doMmpKRUpkd3ZDUE1ERHplZFY5NE5YU21oTk5TdVpYSlN2VVFwZ2EzcWpmeFhtMk5lRll1SXFpdjNPM1I0M1BKX1FaUHFuRUZ0S3BNX0pITmUxNHRyVGVIQnRzdmpKZ3kxVzZ5T3ozUXNkLVRiNmxTRUw?oc=5",
-   "summary": "Overchain Receives FCA Registration as a Cryptoasset Business TradingView",
-   "published": 1796718630,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796725868,
-   "id": "871d5919832fdfd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9a22664c4c01b14f": {
    "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVc4Ti1kMXA2dWVocHNsbEVIcUlqMXZoeW5objRRYmE1dnpNVkdxaFBlSzRfbWJFOVEtOEFZdWtTOGVWREF5U0lXTWZuck9QYWFrVzh5N1pEV0tJdlMzNk4zeEJoSFVWejR1ZVFUMUQxQzVxVkswc1RwaGxJYmhJUGY4dE9wdjdrdW5ObGZCNzhmLUVZZ256czEtc1hPamljR2xwS1FIZmg0Tm1BNVE?oc=5",
@@ -1847,27 +1653,6 @@
    "score": -0.422,
    "words": [
     "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b1a7641cd8b95c97": {
-   "title": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4za1dGeXVsWWQ1eHkwY2pOOFVFcHJ5elRsMUVncmNHdUlqYTVrRVBDYnJnYUlrVzNzQUI0RndWY0VoRUw1TUFKc3BGdUI3dkE4NVRDZmJFZDR3ZjkzSFpfWUdLMHpDWFZlTDFfc1dqOXVlWFdseDJZZw?oc=5",
-   "summary": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 BeInCrypto",
-   "published": 1796718305,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796727058,
-   "id": "b1a7641cd8b95c97",
-   "score": 0.482,
-   "words": [
-    "buys"
    ],
    "coins": [
     "BTC"
@@ -2715,25 +2500,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "2b19cbafe84fbe6f": {
-   "title": "Why Did Bitcoin Miner Ionic Digital Sell All Its BTC? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yblZTN0Foejl1R1hzUG5qeG1WOFFQaHdXRzhoalBBSGgtUW50cWN5SXFRNTlCNUZYR2xISy12SkRIcm5aVnJnWXhqNHBDb2t0dnREb3Zka2p0ckdjZU1Rcm1wYnRPR0pubkE?oc=5",
-   "summary": "Why Did Bitcoin Miner Ionic Digital Sell All Its BTC? BeInCrypto",
-   "published": 1796718305,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796730059,
-   "id": "2b19cbafe84fbe6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b1610ec0056172de": {
    "title": "Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum - CryptoRank",
@@ -16610,23 +16376,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7a2d0b35c62b5641": {
-   "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RbzFjVm5DbndjTlh1SDYzWWtLUExOSklpUVZPSnY0YjdTVU5peUxQazZOQVFfb0JIdjVTLTVmcFo0V0NPNnJGY3BGX0d3bWk5?oc=5",
-   "summary": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796718300,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "7a2d0b35c62b5641",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "7ae5bc2d74f34cf8": {
    "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tZEUxRGh0czc2T19GbDRCWEV0YV9sdVoxc094ZTdOc0lJSHV6eE1hOHExQXFwSTh4V0NFdzJmMWZ5Rmd5a1V0d0xFYnl2bHVRT0ZVOWF0Ry1rUVZsRDFjR2lfWFhSMGMtT21RQg?oc=5",
@@ -16739,23 +16488,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4cb00b71aeca4df": {
-   "title": "A First for Singapore: DBS Opens Physical Gold Trading Starting at 1 Gram - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2ZCMTlFeVpmRnpyd1k0QWxUX3dsVy04Ujg1Y0pELUxyMVZna1Ntd1ZNYmpCOXA1dWR0eWpQV2pzSjdpVlB3WWp2WHlubk96MXJaWFRHUjlxWURIb08yZzlhbExZbmN6UFhYM3dUbkxIUlVCRWhSaU9xcmwzXzhFUkVZSUxHRXBRcXJVWVU2b3lHQ2VyVWx2a3JPalFLck5mcHIyeTJIS0VOTWdnZ2FfTg?oc=5",
-   "summary": "A First for Singapore: DBS Opens Physical Gold Trading Starting at 1 Gram Koin Bülteni",
-   "published": 1796718340,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "d4cb00b71aeca4df",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -28663,7 +28395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ccfe353d3aa09589": {
    "title": "Qivalis Launches EURqi Stablecoin on Ethereum Backed by 37 European Banks - FF News",
@@ -50090,7 +49822,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "20485ef9299ddded": {
    "title": "Ethereum Price Prediction: ETH Risks Drop to $1,000 on Upcoming Economic Data - Yahoo Finance",
@@ -57919,7 +57651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0d81cee3fdd512fa": {
    "title": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades - FXStreet",
@@ -58045,7 +57777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bfed8c1154ecf66e": {
    "title": "Blockfrost Shutdown Sets Separate Deadlines for Cardano API Migrations - www.tokenpost.com",
@@ -59633,7 +59365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7ba442ada3d4fa24": {
    "title": "Binance Announces New SAPIEN and USDS Trading Pairs With a One-Month Zero Maker Fee Promotion - Kriptofoni",
@@ -61022,6 +60754,89 @@
    "score": 0.0,
    "words": [],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6bc1ed0fda859b0": {
+   "title": "Bitcoin Mined in May 2009 Moves After Over 17 Years Dormant - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0JfWGRZX0tNcDN4WVAtMS1Ea3VSekl4blFraEJtZHg5QWxXN3g3Z2JIM2Z3RGNoY3gyX2lOcTJWMVJpR3Rja3gxVmoxNWM1Vkt1WXJCaklReXMxQUJJRC1oTC1QWVpDS2hCY3JmdGtTTUhaZHFMOVBpUVgxeWtPQkxoeWMxb0xhVUFoWEpUd0JRdFhqV1NkN3JZSER4U2N1YUpKUUF3?oc=5",
+   "summary": "Bitcoin Mined in May 2009 Moves After Over 17 Years Dormant Bitcoin Foundation",
+   "published": 1796890930,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796891470,
+   "id": "e6bc1ed0fda859b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62091e0ee5608d90": {
+   "title": "Solana Price Outlook Ahead of Major Post-Quantum Security Upgrades in 2027 - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXJ5SHBxMGMyYTB4SENGcWRhVEtqWTJMTUlrWno5bjVPazRuOXpZZmM3OHhfOGtMeU9LY2NCdzZRRFlPSF8tUHZ6eDdNOWpXb01MOVktb1lxelRUbFFVVGlab2dMVVp5LTRHRVVBWlVNNXhqM0M1YTdfcmxVN05oY0NHNks4bHJSVmpqekdMbHJNSjk5YTdJdWFURVhQckYwclBjTjJ2OA?oc=5",
+   "summary": "Solana Price Outlook Ahead of Major Post-Quantum Security Upgrades in 2027 CoinGape",
+   "published": 1796890679,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796891470,
+   "id": "62091e0ee5608d90",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a2475e09a45ae7e": {
+   "title": "Top Altcoins Price Forecast: Strong headwinds hinder gains for Ripple, Cardano, and Solana - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdlV2OHFFR25WekJpNWFpUE9VRTMxdEZ6elYtNjl2aUl2WjR5WE82eGpjVTNsLW5XaV9ibk9uYjhaN2lDcmtMNGtNRnJNa3ZfZHg5dDNoVHNUeGVSU0l6b1BjRE1RS3hSeFFtUUFYWWkxbVRLdnhtR3VnQ1FsNFZRQkthc2Z4SzM1V2c4RUQ5U2JDdGd3TzZIMGgtSm5BbDFKR0lkTThVN29KaG9GZ0lzTURheE9vQUVwdzFDajQ5aEhsdURsa2VJeGxIbmRpbVBjRHh1WEUyb2k4NWdRV2JlTnV0SVZCQjVjallTSWpzaEZTR0k?oc=5",
+   "summary": "Top Altcoins Price Forecast: Strong headwinds hinder gains for Ripple, Cardano, and Solana www.tmgm.com",
+   "published": 1796879139,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796891470,
+   "id": "0a2475e09a45ae7e",
+   "score": 0.751,
+   "words": [
+    "gains",
+    "strong"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7bb9f7f552496c67": {
+   "title": "Litecoin Rebound Faces $36.95 Resistance Below Key Averages - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2U0dHUFFIYTZnTjVnZ3Z5cnhqQzVpLWpHSFZ2VDNEN09Jalp1WDZfMFNFS2hUZU5XN2ZYbWJra1cyVUZnYzZPMzJvOXhxa1VERE1fTHhLMEdVZw?oc=5",
+   "summary": "Litecoin Rebound Faces $36.95 Resistance Below Key Averages www.tokenpost.com",
+   "published": 1796890536,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796891470,
+   "id": "7bb9f7f552496c67",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "LTC"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
