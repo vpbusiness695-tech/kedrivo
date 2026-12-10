@@ -1,50 +1,5 @@
 {
  "articles": {
-  "86929b5cfd881e5a": {
-   "title": "Tom Lee Calls Crypto Dip Overreaction as Bitmine Buys the Ethereum Slump - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVJEaUtYd0dqaFRjVlh3ZXZXbS1IaF9hUnE0QjZaUmJvUEtYbHFHdERBdnBhbV9QUk5CUGs3RFozMWd0eU1kWHJtVFpGb1hoa2JGNV9SY0gxTndXaDVkZFZwOTl4MkJPaWstWlJWNUpOYWJuR1RnUkJ3aHBnekctbFI4dE1lbC1CWFlReWtFUS1yUQ?oc=5",
-   "summary": "Tom Lee Calls Crypto Dip Overreaction as Bitmine Buys the Ethereum Slump Briefs Finance",
-   "published": 1796702160,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796702492,
-   "id": "86929b5cfd881e5a",
-   "score": -0.482,
-   "words": [
-    "buys",
-    "slump"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7af28afa328fbbb6": {
-   "title": "Top Altcoins Price Forecast: Will XRP, ADA, and SOL break lower? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNy1qUUpYLU5DUHBTbk1KaW9SUUtlUVBOMjNWMTZ6SXMzS0gzb3lzcWw4NnlkM1NSQTFIUnhJczc2NU9iTGRjMUZoT0V2b3RTNlJ1NWd0dmdQR1Z4eEF6Wno0M0NJVWVVeHVWY0Eybng2LUxiQ0FENHZuR1VLaTVIcy1qTTdmSnBHc2MwQ1BnVTRNSnEwUTljTXUxUmkzRnpRaXlHOHZhVnNTUWtMbGgtZmVTNnBUUWNGM01MUHFZNko0YlZKU3o2WTVxSWN5SWotZ2FqM3ljQ2poSGJESzVQRkR4cHNiUkdDSXUxWWtrSEQ1dw?oc=5",
-   "summary": "Top Altcoins Price Forecast: Will XRP, ADA, and SOL break lower? FXStreet",
-   "published": 1796702376,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796702492,
-   "id": "7af28afa328fbbb6",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ae3087acbd7283a4": {
    "title": "OKX Founder Rejects Turning Satoshi’s Bitcoin Into Mining Rewards",
    "link": "https://bitcoinist.com/satoshi-bitcoin-mining-rewards-okx/",
@@ -144,27 +99,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "bf12d89d75370a07": {
-   "title": "Strategy Buys $24M of Bitcoin, Repurchases $292.7M of STRC and Sells MSTR to Fund Both - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV1lHWGoyeGN1YjJjMnhBYmlnWURHZDlLLTNBNk5NS0dOQ0ZsQ0IxV0l3b0RxOFk2ZDRSS3AzLXhvOWtjMUNROWVGcWFLRXROLV9sWG91ZFVGaGFuSXhtdUlrSkUtalc3bWVwQ09LYldNVW1MMlo1X3pjTTVPLXIxZlN5aV9Ec0hIR2lDZTgzOW4?oc=5",
-   "summary": "Strategy Buys $24M of Bitcoin, Repurchases $292.7M of STRC and Sells MSTR to Fund Both Briefs Finance",
-   "published": 1796702280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796704273,
-   "id": "bf12d89d75370a07",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f1eec8a3cdf649da": {
@@ -289,26 +223,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "89e4f180b9d56a54": {
-   "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2Zka3NFOHZ6cEM5dmliNVVQZDhUV3JmNXJUOTdyUi1mWFJMQ0ZOLTd5X05LM0JGRDgwczZSN2kxMDIybnFEYlZ5QXBLYUJrMVRyWGdqTlBLalpIaElWbHUySzRmV1RRUHl0STFTRnBic2Y4WHJtX2dZWElVU0Zvck84R1BhdlNEaTI2QzY5bEZWWS1OTDhfdnRmOXI1SUUwV0NR?oc=5",
-   "summary": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus Yahoo Finance",
-   "published": 1796702340,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796704859,
-   "id": "89e4f180b9d56a54",
-   "score": -0.422,
-   "words": [
-    "rate hike",
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "3f87f49dd00e7f8c": {
@@ -784,28 +698,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7bbc6f6737cce22d": {
-   "title": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWlY0SXQwSVJCazhicUdJTTIyVlZtdFBocHVZVEhZT2t6SnJXaGZ1ejlmTTRUZFBrZ3JvQ29sakd0RXp2NGNsYVhjUldmNTEzenZMcnZRdk1TSGVtUUZyUk1lUkMySm5JclFNUDBVTHNjalo3MjAxejYtQnlqbDVLbU10YW43VVZmQlRBdVJsSnB6RFFmV2gtN1NZT2Q0Unc?oc=5",
-   "summary": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World Bitcoin News",
-   "published": 1796702400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796707872,
-   "id": "7bbc6f6737cce22d",
-   "score": -0.918,
-   "words": [
-    "sell-off",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "df8ec24f45fd399b": {
    "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UNUczdWljSHRqa1dWTFVlcGFIUmtwYUdfNlQ1VC1XWl9IVlhoSnBOTU9WenhHaC1UQjZDUGJDNldjdjlMd3BjN0tidEJleENpRUVjSWg5VHNUbi1xRWR2Vm9Dcy1XaWJWbmJqbG9mdk5SUQ?oc=5",
@@ -826,27 +718,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "dbb9ea0e4b4a7418": {
-   "title": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPekVyQ1FuQjNiMlU5N2hSRTNWSUV0N0lWZmtLVGZTc1Y4ZVBWUVM1X3FSUDJYcTdpeHJ4TGFwQlJ1WGg3ejJpVGEtTDRZckpEUDBnYnhRZ0kxLXhfZWdIYURkeDgxWFlEeEhZNFdLUzktb01DUDBuaEF6RTdrLWFmcTU3XzdiVnhKeDB1bVRyempFRDBxMW5udWltZWw3azBkYTRhaGZoZ1JINURrd3NUck5qc0V2c2RBY0NBM0pLT21zdXR4RWIyQmF6MTBHS3ZzXy1OVjdZTjFyaGpQUm9ZX2x3dW9mTGFOcXctUUQwY0hqMEt6LWc?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans www.tmgm.com",
-   "published": 1796702407,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796707872,
-   "id": "dbb9ea0e4b4a7418",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "fd3223307dfa47ec": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Laredo Morning Times",
@@ -57011,7 +56882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dee2a349efb0150c": {
    "title": "GameStop Loses $150 Million After Selling Bitcoin It Bought When the Price Was Over $100,000 - Gizmodo",
@@ -59230,7 +59101,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8575740f6b1203f3": {
    "title": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? - Koin Bülteni",
@@ -60774,7 +60645,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "a76ae535f9202abb": {
    "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - The Hill",
@@ -60995,7 +60866,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "49aff28259d56c10": {
    "title": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount - SuaraGarut.ID",
@@ -62007,6 +61878,95 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "91de7032e632cd61": {
+   "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHhXSVBMd1JrNzJ1NXRWdVZnTVRDMk1sYXNxYXVYaDB2Q1JjLVd2V1NPbkh0Z1RjQ1UtY0lFV0RSbGFaQjZ1cXhNUGpSTkpxVmpvejhoamlDcW1mMHI4aERXOGZhYTVtLXBHTVJoaHRZbGhLUVZJdHpjbE1UOU1uejBxMA?oc=5",
+   "summary": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC Kriptofoni",
+   "published": 1796874780,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796875289,
+   "id": "91de7032e632cd61",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11756717bfb2f125": {
+   "title": "Adobe Tokenized bStocks Price Today | Live ADBEB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53Zi1wV19Iel8weW5ZMjQyYTFsdmgzalMxRWhTVDlHaFQwMkVzRmlGaFl5XzFrRWdRM3ZlczZqakhud3U2Q3Y4R0lWZVpaaFB1cHVtTG1yQ1pLQkpxTk5kc2FFclRzLTNaQTQ0?oc=5",
+   "summary": "Adobe Tokenized bStocks Price Today | Live ADBEB Price, Chart & Market Data Binance",
+   "published": 1796805786,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796875289,
+   "id": "11756717bfb2f125",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2a471105f4f3d5e2": {
+   "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQ0NWY3ZJNFNXcmFBNlJ5OFU4UnoteDVHY2V4ZVBFU2F4U1JYOERZUkg3QXlkdjdWQXBzR3RFOE85RzVNcTJud05KUkxJeGVsemtvMFlGNTN2Z1h2dHUzdXpYbXNiWEd1?oc=5",
+   "summary": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole BeInCrypto",
+   "published": 1796825057,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796875289,
+   "id": "2a471105f4f3d5e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "78f79a7ea5bf94e5": {
+   "title": "Basel continues to review bank capital requirements for crypto until 2027 - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BUHp6d0hxY2pLNTB6RFN0cS0tV05IVnRWb0s3TjQ1YTdNeXcxZWl0TFlyRlJmbllfRFdXYnp3R0pzSUV0cG1xakFCRE5yS3JuZFpIWlhya2ZfU0h1NW01VUVKaFZLT1U?oc=5",
+   "summary": "Basel continues to review bank capital requirements for crypto until 2027 Bit2Me News",
+   "published": 1796812800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796875289,
+   "id": "78f79a7ea5bf94e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b1918742b39e3bf1": {
+   "title": "Jensen Huang Will Work for $1, and Nvidia Stock Looks Cheap. I’ve Owned It for Years — Don’t Rush to Buy - Money Talks News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN21oanZHSlBVNEdBQy1JTFFLc0E2RExkSk5BUFpuMWRfYnhrTTVyVl9mcW1pbVhFdU1CUlZiZlhoRUM4R2xILURtWFRjTkdJNmNzaHBaaGFrenRITW5SSEZBMUtKc1MyQk1sXzZ3RWVLT0lJY0lfQVM5SUsta1pONDczWVZVd0QzTlJOaC1ULU1BNElTQkFJekxDUDBOZk9JQk52bWV4YjBDRDhXLXd6U2pxRDJTdkFQeXd4c2tVV1Y0bk1zOHc?oc=5",
+   "summary": "Jensen Huang Will Work for $1, and Nvidia Stock Looks Cheap. I’ve Owned It for Years — Don’t Rush to Buy Money Talks News",
+   "published": 1796864856,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796875289,
+   "id": "b1918742b39e3bf1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
