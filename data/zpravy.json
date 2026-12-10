@@ -1,63 +1,5 @@
 {
  "articles": {
-  "1d0c20639899da78": {
-   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
-   "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
-   "published": 1796759163,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796759455,
-   "id": "1d0c20639899da78",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8dd2f1492a763d32": {
-   "title": "Published UK Sandbox Go-Live Notices Don’t Name Circle’s USDC or EURC",
-   "link": "https://thedefiant.io/converge/regulation/published-uk-sandbox-go-live-notices-don-t-name-circle-s-usdc-or-eurc",
-   "summary": "The Treasury says firms will be able to use stablecoins for sandbox settlement from 2027. Depositories must seek permission for specific tokens.",
-   "published": 1796759158,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796759455,
-   "id": "8dd2f1492a763d32",
-   "score": 0.197,
-   "words": [
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d25c966ff7a6d03b": {
-   "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-   "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-   "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
-   "published": 1796758980,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796759455,
-   "id": "d25c966ff7a6d03b",
-   "score": -0.124,
-   "words": [
-    "tariffs",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f9c10f2821f799be": {
    "title": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
    "link": "https://cryptoslate.com/bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away/",
@@ -134,29 +76,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bfed8a60c0ce5ab8": {
-   "title": "Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity",
-   "link": "https://bitcoinist.com/bitcoin-etfs-214-million-inflows/",
-   "summary": "Bitcoin ETFs recorded $214 million in net inflows, led by Fidelity. Continued withdrawals from BlackRock and Ethereum funds raise doubts about the strength of the recovery.",
-   "published": 1796759225,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796760670,
-   "id": "bfed8a60c0ce5ab8",
-   "score": 0.462,
-   "words": [
-    "inflows",
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b2397ca32f26ac2a": {
    "title": "Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin - Futurism",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0cxUzZmSEljYmhwZEZNbkgybVQzVHZKbDZiRjZ3Q19xNFl1dE5RaWhfRkctdmpNcDFuSUtzcV90bmNlbjduZ3VGRGk1M0dPeTFCd044WjFISWR3QmgzMWMxX280My01RzNtVVFhdTlHVFpsVDA0SnhiVGlKM0hvRTlsX19nZ1kxLWtYSDZhcW1IdVNJMWpuSHhn?oc=5",
@@ -230,23 +149,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0faab8d53bb1e8ab": {
-   "title": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUFrU1pmd0Y4N3JSanpIN2ppS05BSXVwQWJVMlJwX2lLVEVEemZabXNwbUc4dFVhVzBXb1pMcTVnSUhoaEJQVjJwSWNkMGhGN1RsaVZpbTc0Ym9kS0huYlVndE1nRWt1aTJsNmk1aXBFZ2hkZi1xVjZScjFJalFDaE9kelJKR2luNjZTN0d5SmpZUVNBVmFLaWZlTEhQeHR1SGJmV1RmajNXWWtOLTBFMWlqVVFPVmRtTWJyZWtOWmxGUQ?oc=5",
-   "summary": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead The Motley Fool",
-   "published": 1796758982,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796760670,
-   "id": "0faab8d53bb1e8ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "f715d71f35964215": {
    "title": "Jordi Visser: Bitcoin & Crypto Are The Quantum High Ground - Bitcoin Magazine",
@@ -734,46 +636,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "12992732a96308a3": {
-   "title": "XRP Ledger CTO Tests Quantum-Resistant Payment via Xaman Wallet - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzJEMXhWS2JuZFlNRWsxb0ZfUHJBMzlpM01zVmpwOFpVSVUzUW1VYXUxd01pOGpOd2VWZnNadU1Fbm9jR2xvbG1KMVlleUdrb3MxSzltRDE5ZWw3aFNiQ2xiQm9rVUJEVHBXNGc4N2Q4Rkp2RU4yUW41Qmo4UUs5a0xkYkFfYk5oQ1VMY1JONHYxUTZwWjdjMVNTLWRYaVZFLW9ZdA?oc=5",
-   "summary": "XRP Ledger CTO Tests Quantum-Resistant Payment via Xaman Wallet The Crypto Times",
-   "published": 1796758997,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "12992732a96308a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c48fbe2c62497b45": {
-   "title": "Robinhood Launches ADA Perps! Charles Teases Cardano's \"Post-Quantum Ouroboros.\" | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qckttOE50NjVkYzVnUUdvVlNZQlhuWldsa0JNQkUtcGhhbHNsVmdxU2NrNnBieWtMUjlv?oc=5",
-   "summary": "Robinhood Launches ADA Perps! Charles Teases Cardano's \"Post-Quantum Ouroboros.\" | Cardano Feed Howl.Link",
-   "published": 1796758926,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "c48fbe2c62497b45",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -3541,25 +3403,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "503a85954158182c": {
-   "title": "Solana Could Beat Post-Quantum Security Deadlines, Anza CEO Says - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQak1lREFDVVhkaG0tSnRMb09pVFd0NlptNy1QeEJvRTIwdHl4ejB0Qk8wUzJuZ1FRZXlSODU5MWNWSDRZckdZTjN0NmdUR2lNeFd5LWVLcFNUZXNzZ0IzbFV6TXh6M0ZVeWJJUFZVbmZIZ3AzR0dSNC10UGplbmlRa1U4M1RFOHI0dUNCSU91RDBkdmpxTVdfd2trdnRZbERjV3NDSzhWdHlHSTRLMUtsR0xVQ2NzOURMOXVsSU1weFl4QnN6?oc=5",
-   "summary": "Solana Could Beat Post-Quantum Security Deadlines, Anza CEO Says TradingView",
-   "published": 1796759038,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796775064,
-   "id": "503a85954158182c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "92ee5ffdc83aadfd": {
    "title": "Is Cardano ever going to have a breakout moment? - finchannel",
@@ -33137,7 +32980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "eaf38b4825305bf8": {
    "title": "Circle’s USDC and EURC Break Into UK Tokenized Securities Markets With Regulatory Nod - CryptoNinjas",
@@ -43942,7 +43785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "83f9d61ff7130e15": {
    "title": "Cardano's Hoskinson Says Ripple Veteran David Schwartz 'Could Fit the Bill' as Satoshi - BigGo Finance",
@@ -45073,7 +44916,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -47873,7 +47716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6ec907cd99b5eab5": {
    "title": "Convert 0.001 ADA (Cardano) to INR (Indian Rupee) - Bybit",
@@ -51899,7 +51742,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a28b124d9d974c6c": {
    "title": "1 TYRION to BNB - TYRION to Binance Coin Live Exchange Rate - Bleap",
@@ -52381,7 +52224,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54284,7 +54127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "eba0ea08655bdc8b": {
    "title": "1 DOF to XRP - Digital Oil Fund to Ripple Live Exchange Rate - Bleap",
@@ -55089,7 +54932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "007a12db82ce2b7b": {
    "title": "Digital Euro vs. XRP: Do Central Banks Still Need Bridge Currencies? - Coinpaper",
@@ -57343,7 +57186,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b37790aed096f06c": {
    "title": "Cardano Foundation defends $5M events plan as DRep support stalls below 10% - Cryptonews.net",
@@ -57708,7 +57551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e28c7cac7ef03cc8": {
    "title": "Cardano price: Intersect reports member portal breach - ad-hoc-news.de",
@@ -58215,7 +58058,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7fb2da4cbed05c16": {
    "title": "Metaplex Price Today | Live MPLX Price, Chart & Market Data - Binance",
@@ -58275,7 +58118,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "15b5edd386a607b3": {
    "title": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future - TradingView",
@@ -60116,7 +59959,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "25922499a3b9fb5f": {
    "title": "Gemini Predicts Bitcoin, XRP, Solana, and Ethereum Prices if the Fed Hikes Twice in 2027 - 24/7 Wall St.",
@@ -60456,6 +60299,350 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 2
+  },
+  "bf5892238f6ee5dc": {
+   "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+   "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+   "summary": "It might be easier than you think to get your money back on impulse buys.",
+   "published": 1796931600,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796932259,
+   "id": "bf5892238f6ee5dc",
+   "score": -0.124,
+   "words": [
+    "buys",
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9da73a3b0be77c12": {
+   "title": "Bitcoin Slides Below $48K as US Inflation Weighs on Crypto - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOTVoeFZKMnJjN0NGakhOVGdEM0JqdGNkTmdjQkV4VjRUN2w0aXU4WEpwek5OT2dkTVktc3pyakFKV1FTMkwzMm5iV1NhVWJaVEVtZVhWSDBtM3otcjRFZlFWWGhpZW13SlR4aEZRRHNhTmEtemNOa0Y0TF9HYm8xYTktZ1Zib3B2ZXZXZWo1Z2JhN3oxRjc0?oc=5",
+   "summary": "Bitcoin Slides Below $48K as US Inflation Weighs on Crypto Yahoo Finance",
+   "published": 1796931480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "9da73a3b0be77c12",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97d3202f5970ab81": {
+   "title": "BOXABL Launches Tokenized BXBL on Solana for Eligible non-U.S. Investors - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXlVTVQ2UzdrQl9pMmFkdGRVQ0N1WVdOQTZjcEVwX09XTFBRNTN4NWI3cXpoYlVVYjhlT05rWTFPLU9EM05zcHd4b1JyX2FsUlJPMVpYLXhfaU9jNFVWWThkQkhiZnFCemJxbnE0TWhTclQtemRkU0VRU2JYTkhfd1JyektxaWhlNU5PQzNEOEg?oc=5",
+   "summary": "BOXABL Launches Tokenized BXBL on Solana for Eligible non-U.S. Investors Briefs Finance",
+   "published": 1796910300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "97d3202f5970ab81",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2db50d1fae6b4fc": {
+   "title": "1 JTGFLIX to SOL - JtgFlix to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iVXpYN25fZFNKdUhSblZfdDNHd1ZCektORVRnb1hDaXVRZzQ1c29RZGlPNWhwVm5CcnhWMVNiVE96Ul9fX2MyWFZlNDhkWVNPVlVsQjhBbVlQVU0wMmNF?oc=5",
+   "summary": "1 JTGFLIX to SOL - JtgFlix to Solana Live Exchange Rate Bleap",
+   "published": 1796908299,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "e2db50d1fae6b4fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "296c8fcdc506d542": {
+   "title": "Ripple (XRP) Price Predictions for this Week (December 10th) - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmdsMmlSNnlwcFJ0VDA5aGJ2eXhhMlp0RUpjUV9xMVBiS1RSaWV5d0owREx6RW1QaGQwOVg3UU5aaHpvcHVUaEk0Vk84d1F2bzhXTDY5bmMzNmpKSHYtdWIzdjdUa3owNUdnMEQwR0xmelozX3ZBcjhIUkF2eE1Va29XczFOTVZmVUsyMnZXQU9sNGZGSjdpVTNn?oc=5",
+   "summary": "Ripple (XRP) Price Predictions for this Week (December 10th) CryptoRank",
+   "published": 1796915521,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "296c8fcdc506d542",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "290895b9ad78747e": {
+   "title": "Ripple's RLUSD Is Now a $3 Billion Stablecoin - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZVRSTTNMMmN1OXNTRUxEUmJxSTlxeGZPamRuWGdDRk5aOGlNcVJhVmJZZkJEeXJFVHRHMFRwcGZxYmtQMmxSMHBPYkVnTUFNeUFTNWx3eGZ1bHpFN1lFRXZfMVBDWHZISVFWOGlEbHZzQmlRSG9JVW9FZnBVMklGWEwyc3hwTHhrUEkwdTdyMElsV3BJV1RHYnBCNXJOSEZlbTBJYQ?oc=5",
+   "summary": "Ripple's RLUSD Is Now a $3 Billion Stablecoin TradingView",
+   "published": 1796919965,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "290895b9ad78747e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2814661ae575bfcc": {
+   "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEZ2lXSXVCNE54VWYwYjRTRlh6R0lpOW9VaEZ6MEY2Wl9IdHczOVdnem9pRHpBQzJmeHFodC1vRFBFWkxZM2R6SmtKUUhYV0VBdFFpbGs2VzdBcTFrd01DSVJ0eWVHaDYxQjE4SDJ6c3VMdDA3OXlMVnp3?oc=5",
+   "summary": "83 Firms Unite to Protect Crypto From Quantum Computing Threats CryptoRank",
+   "published": 1796915395,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "2814661ae575bfcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef515c9351206e19": {
+   "title": "Is Ripple CTO Emeritus David Schwartz Satoshi? Hoskinson Reveals One Explosive Clue — Details - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNDJqV1lRZFRhc1lnYndrdE50VEZ4Vi1YN1BNMzZKZHRYaFNKUmNFdU5kVWQ5c1NlR0lHeXdFQWQ4ckZhbkRFS21nRmdtRG5CR1ZMRHRIeW9VUFNjTXBwNHZocGlxMkQ0cTdubzFYZVRIQmc3VVVoTDZxS1FTMVJFWGp4d3JIMVNVNEtReXpCbF83VEZabGVVN0I1cmFMbkFfSTM3UHFfZ1lGaUw2U0dQaWdRN3ZFbEk4MDJaWFNNTGs0RXU3UEpz?oc=5",
+   "summary": "Is Ripple CTO Emeritus David Schwartz Satoshi? Hoskinson Reveals One Explosive Clue — Details CryptoRank",
+   "published": 1796915395,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "ef515c9351206e19",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82b9eed6a26d0389": {
+   "title": "ADA was this low in 2020. 92 days later, $1 | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZZGpUTzNENmEyUXlVemdzdjlRUWZEajFWOWJQSmlIcjJYX0JrN1ZQZ202QTVZSnZuQ1Q0?oc=5",
+   "summary": "ADA was this low in 2020. 92 days later, $1 | Cardano Feed Howl.Link",
+   "published": 1796924726,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "82b9eed6a26d0389",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64504cb7ddc39193": {
+   "title": "Cardano Opens Its Network to Autonomous AI Agent Payments | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52dEkzNXdfS09sUlJKc1hGWDJLOWYxZkFnRDNBZm5vUTNrWDFqYjhTOWotYVY3aW9VVS1R?oc=5",
+   "summary": "Cardano Opens Its Network to Autonomous AI Agent Payments | Cardano Feed Howl.Link",
+   "published": 1796931669,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "64504cb7ddc39193",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e9e2b6f321748623": {
+   "title": "UAE’s DDSC stablecoin adopts Chainlink for reserve verification - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pSEFTbHlMNGtHdzdIUHVTTU5jOWRUTlJYOVZCaDc5SHZhQ3lWZTduQTVxakZucjRPbEpFWDRvR3lzamlTd3BqTHoxa1BQQXZvWnlsSnRKSXJrZzlMaFJ3QklZM195eDNWalVpZjdfRQ?oc=5",
+   "summary": "UAE’s DDSC stablecoin adopts Chainlink for reserve verification Crypto News",
+   "published": 1796932100,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "e9e2b6f321748623",
+   "score": 0.834,
+   "words": [
+    "adopts",
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "17279a3a5b2a2d2c": {
+   "title": "LitVM’s Litecoin testnet topped 22 million addr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWxoRnRfdV9WM1VVSjBwcUFWU1ZpWWNycHhZMHZqdHd5djhZdGlKS3YzTGdfQzJJTEVneG4yUkhORU84TWJMUDhVRXFEelUtcmZCem9mMGx0MGdtdGdUN252eERIQTR2QzlHZEJIYkFMWENWbmt0dWZNSnBueXdZODNfVVJDS2Fl?oc=5",
+   "summary": "LitVM’s Litecoin testnet topped 22 million addr... Pluang",
+   "published": 1796931863,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796932259,
+   "id": "17279a3a5b2a2d2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3995154cff41921": {
+   "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUDdiLWZDdW5DbW9heG5KYkhBckw1ZWF2c3RZVFBKRVU5cVBZSHgwUjBTcFN0Sy1BaGJkZFNmLVFHRlV2cEJrb1lqUE9XNFFJNjhOYnVaTWhTQ0VkMGEzd3NsT1o4NmM4OUxlazYtNW9ZME5OTjFuMXVtemgtQlhLVmF5UHhPM0ZXOWtNVVg4alVLVmlCYXMxOVc4S2lxX3paMVMwVmo0SWM1OHFqMlZaZ0xKUVk1SEdOYW9UVGh4VXFXOU5jSmc?oc=5",
+   "summary": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins CoinDesk",
+   "published": 1796919910,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796932259,
+   "id": "c3995154cff41921",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f0095451be83d7c": {
+   "title": "FDIC finalizes stablecoin rules ahead of January 2027 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sU1lKSjZ1WHBib19TQXRZdDZtSE1IdkxzNXIzR2VkQ3BDZUxZeFNDT2F1Sm9DQjAtenNBNFRiSTBLalBxYVRkQWQ4eTQya2p6TUZiLUVYVkdkQWxFakpuMmZ0bFdieFB0RFRxazc0Mmw?oc=5",
+   "summary": "FDIC finalizes stablecoin rules ahead of January 2027 Crypto News",
+   "published": 1796928823,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796932259,
+   "id": "4f0095451be83d7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe2cbbc64015d885": {
+   "title": "FCA Flags Two Fake Websites Posing as CPT Markets UK in Two Days - Finance Magnates",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlJSa2h1YWhhcHNvdEVPQnAzMXFJdVl2cDdoS2pEZXE1M0FzUjdSYTRxQlUzblBwSEFKcW01clZSRkgwc05vQUZRNzJZUGlKX3FQZXNycFhaNVNnSFRPaVhha1RzQ3BWYXRsT0lCcmh2aHFJbEZVSVBzaGh4Y3pCVW1qdmVLcEo0Q3M3dUY3SDZCT21reDZiODgxN25RVUZacnktek9SNVFQRjg1ZmEyYjRFbzk?oc=5",
+   "summary": "FCA Flags Two Fake Websites Posing as CPT Markets UK in Two Days Finance Magnates",
+   "published": 1796903874,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796932259,
+   "id": "fe2cbbc64015d885",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f92094c5abfc20f7": {
+   "title": "President Says He’s Disappointed With Fed Rate Hike - themortgagepoint.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaVdTU3FVT1JRWVpLR3p3OEVwNDdObFZUVG1TSTlJckhkQW1na0M5QW5PWkgtTDFUbjE3Z01BaG5TNHFlcEZScHBzbHY0dm15b2VZNDBYZ3pISXVtdGJBQzdzR2cyZ2EzaG8zaTB3NGJHLWVreVZ1Y05iemtIM0g3clVrS2Zja2dxZ0lJUm5hQ1V3VnRKUGc?oc=5",
+   "summary": "President Says He’s Disappointed With Fed Rate Hike themortgagepoint.com",
+   "published": 1796925222,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796932259,
+   "id": "f92094c5abfc20f7",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7527a6292a306ecb": {
+   "title": "More Fed Rate Hikes Still Seen in Play Despite November CPI Decline - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hfbTczNlJ5RmZVOHRiSnhUblB0dHE0Nm5qUkxpUEdzY3NwblRKQUd3c2lvbTMwNmhabHdOWG5YS0FsWU1EM0dqeDd4Ry1WVHdwY1RtRVhvenAzMW40X1Ewcy1uZk0ySHJ4a2hRZHVVdHZXWGROUUVjNWY5bTBiaUtsSGREczJHLVhDNHhZMlpBclptc1U1a1NtaGozNzRLM2c?oc=5",
+   "summary": "More Fed Rate Hikes Still Seen in Play Despite November CPI Decline Morningstar",
+   "published": 1796932000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796932259,
+   "id": "7527a6292a306ecb",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6af6786e7d9bd65": {
+   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse. - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWkRES3R6OE1KNDFiSGF3dlFMak90Ujl5TFNVN2lsRjRoWVhzQmF5T1JDVzNtbEhmZGJsRjVlZ0IxN2dFaVR4dHJSeGM5TFpwOHdvVU11eEJHTlNKbEU4OGNCZnpYNnZPbXdqaXlGUTZNUl9VRloxMzlQQ2JYRUYzWmtfTUp5V0phVFNHS2RlUzFLakFVU3lGXzFiUjR0cWNHZkZVWUJRb0RrUExDc01wNlJMV3hFaWN2MXZQMUtEVTc5czZiRldVMDI5cVRpLXpCMFdzOFVn?oc=5",
+   "summary": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse. MarketWatch",
+   "published": 1796930460,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796932259,
+   "id": "f6af6786e7d9bd65",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
   }
  }
