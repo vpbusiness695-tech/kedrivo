@@ -1,41 +1,5 @@
 {
  "articles": {
-  "741d5c3860c43bbd": {
-   "title": "👍 Price, 👍 Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSElpZVlidUtrVGd1YmE5UlF1NVFqRm5kN3Y0bHVXRmF0ak5KUVMtSnFJQmItcE1yWF9MOVJ3LVNVZTlUMXZQZEtwZGtIV3pjTkU3WjhSbTJCOUxNNWVaem9pMkdUdExFdE9QTWg5N1JDdHBJR2Rza1BHUC1FdWhfaVVaMzNscHRvWjEtbUlUaFNIVzQ?oc=5",
-   "summary": "👍 Price, 👍 Price, Live Charts, and Marketcap Coinbase",
-   "published": 1796696383,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796696455,
-   "id": "741d5c3860c43bbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "2402f5ae67005c74": {
-   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzaGJNTXd3U3Y0ZjNRNFlGUXY0NWhiWWh4elJrRU9HdXVrV0ZFOGhLVHlyYkdCb2ZPaXN5QjNWMjlQNWRiSmlwNnBWaElRYVpzSk5OemlEMWNZcnkxVGtCR1JjUTBMV0Z4N2x0Vll5OWY5VnRE0gF6QVVfeXFMT1loVE83UlJZQWZHODBab3lNckJjZHNtNlZYV1hYdnpoRTFoVUh1YTVhakdPRDJGZHpyZmtPMUNNTW9RTEhMelVieGxLeFVyZlRDQWowX25IaHQ5M282TDVhN3cybEVPRGNmVS1RODVVdXZvRmJPajJYdkE?oc=5",
-   "summary": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow CNBC",
-   "published": 1796696040,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796697065,
-   "id": "2402f5ae67005c74",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5225d93fe7447584": {
    "title": "Gold Holds Near $3,790 as Fed Rate Call Looms, CPI Data Due Thursday - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBES25Mc0pVS2FJaVhxZHVNTjJBVm9sLTZpUEFfQmtlUlhxa0JYa2dSUG5KbHhackV3UFdtUlJQVTBCYWdUQ1RGUnVxNjJwVHZna2ZicFlEM3ZzSjdVdkZIT09DckN3TktVbDRHM0RtamVMZkxPenc?oc=5",
@@ -1661,25 +1625,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "dc23f58397d5eb7a": {
-   "title": "Bitcoin Miner Sells $175 Million in BTC, Prepares to Exit Mining - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTAxQlZGb2pfMUFOQ0pma25nR3M3NThEQTE1T1dKOTBsWDhyWjlwTXN0ellsRFQ3QUFYVG1uanVlZlVzdkp4dXgtNUlHOWh2eGFsWmtzTWdRdURPcGpaV2pReXN2WDdQN3Q4VTU0a1Z1V25jYU8zS1J5MzJDa3lBUl9VUU1wRUZHTWVWWDNRaUp1emx4OWlWX3lTMVYzQzlGdWJN?oc=5",
-   "summary": "Bitcoin Miner Sells $175 Million in BTC, Prepares to Exit Mining Koin Bülteni",
-   "published": 1796696043,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796709469,
-   "id": "dc23f58397d5eb7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4744cf2792238511": {
    "title": "Fed Rate Hike Expected as Global Markets Move Past 'Peak Trump' - Global Banking & Finance Review",
@@ -59078,7 +59023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5c6ced44dbeb0151": {
    "title": "What Could $100 a Month Each in XRP, Dogecoin and Cardano Be Worth by 2030? - 24/7 Wall St.",
@@ -60051,7 +59996,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8575740f6b1203f3": {
    "title": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? - Koin Bülteni",
@@ -60749,7 +60694,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2a6b242e724cc33b": {
    "title": "Show this to someone next time they say $Bitcoin (BTC.CC)$ is over. - Moomoo",
@@ -61520,6 +61465,137 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "03fcef8ee2791eb4": {
+   "title": "Texas lost half of its $10 million Bitcoin investment - KABB",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQbDFtYkJsTGpJbHlITERfRmFXU05KWFZDQ21lLVNkYUgxVHBPWl8ta1kxOVBlQzNUdmxfcUtRTlA2eGE4SXU4dk5iUS1zamMySEZnNDU5V2huMUE3cl9Ua1JhUlNrbTFBLVhDd09GOGxUdFRURjB3ME10ZXBjbE5jZFg3VmJvNnlzLUZjWGFUbFpnMFNHOXBoNXdiSk5WNFk5a3FVRHZXSkNSWWRicW1LbmRkT0E5Yl94VlFJemk1OEtrd21TZW1CYmk2QV8teU9idXVCOURuaHRJRzlpd1JCVFlLeDF3X2lyZUwySWlmRWZNRDc0Ynl1d0lWYmxScG5hQnVMdXpYanNOb09lX3F5dU5XTkNNTVhlSmZETU13dFZ5V0JPVm5ZNzdMR0lrbHRSbGpTRTJQalRQcVBZdGZmcklyVzBuNVZLeWx2N0ZNQkdic2J3Z2pR?oc=5",
+   "summary": "Texas lost half of its $10 million Bitcoin investment KABB",
+   "published": 1796869121,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796869258,
+   "id": "03fcef8ee2791eb4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e95b0ffc5772bbd2": {
+   "title": "Datavault Sues Biconomy Over $53M Bitcoin Freeze - Law360",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW41aGdGcVI4LUl2cld6b0RXcVNuX2h2c3ViLWZfYTh5dXEtNVJjaWFSdmZycGhTZmhkUTRPMGxQWWtQYW1PY2szOGVnbXVXZU9zRDA3Mm1NNzdUNnFCa0NBR2NxT0hhX2gyVHJfa2U0OC1oLURUaDRCZlFIYk5lZXEzTDI2azZoMmJNZ3ZpOWjSAVZBVV95cUxPbU9rNkxVVTZmUmVVSXdNc3hFQnJyZGEwQkRfak1fZ0syOC0xZWZXVndVWG9UWnFKdEpEZ3lTOGZaemNSWkhnRFFUZEFKcUktRUtlenFudw?oc=5",
+   "summary": "Datavault Sues Biconomy Over $53M Bitcoin Freeze Law360",
+   "published": 1796867160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796869258,
+   "id": "e95b0ffc5772bbd2",
+   "score": -0.966,
+   "words": [
+    "freeze",
+    "sues"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ede9c1f2c928acec": {
+   "title": "Updates on Tick Size for Spot Trading Pairs (2026-12-17) - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb09HTE8yLWg4Wkh6V2w0YWJva2ZhZEFLYlVzNXRSenVia3MxamQtb21jNWp6WUNRZnpJY28tUTRWeDktOFBxckszeXpac2s5OEdXWHVhNmxNZGRyMTEwa1lqb2pkU3JQMDVOLU5DNVFiX1hHYmxjaWtleVpGcGlic0lYd3lxYmc?oc=5",
+   "summary": "Updates on Tick Size for Spot Trading Pairs (2026-12-17) Binance",
+   "published": 1796868735,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796869258,
+   "id": "ede9c1f2c928acec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f3b3d6c7d5cc6e4": {
+   "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZbnlWeTRqeE8tc2VsbUlzS29JRlVkYjJkZUw0cHFWUWptNFpFelpWQWhpR2hRb0FJWTdESjFfY1NnSmpwaFBLSC16WHRHQktEX2RleA?oc=5",
+   "summary": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796817240,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796869258,
+   "id": "4f3b3d6c7d5cc6e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a76ae535f9202abb": {
+   "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yaDVnUUVQRG9wQ283OEdxV2x5ZFQwaENFazBCTmJoMFVvdm5HWk84MkhKeGRQZGxTUGQ4WW00SGtnVmVnQjdQRzZIc2ZlZEtuX2RPOXp1RnZoZkRBYlZHcWF4emNTLXQyWmw5SmJqRS1fcnRu0gF6QVVfeXFMUGxhMnVJYWVHazZGNFNRSXJCc01Sa2d5Y1h0aExGVmF1LUxDeTA2WXB1S1kzMVFmNjNPMlVLZ1FacUlic0NvY3RIVEE3dkVreVp5OFV4S1h4REtMMnZ5OWh3U19NSXJzN0Z1QnEzeHUyRHRNZl9KdUxrR1E?oc=5",
+   "summary": "Nvidia board reduced Huang’s base salary to $1 after reinstatement The Hill",
+   "published": 1796868540,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796869258,
+   "id": "a76ae535f9202abb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e26869a950e351a1": {
+   "title": "Fed rate hike could add pressure to Triangle homebuyers - ABC11 News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1dQV2hQcjNUbTJpb0dGQjE1Tmk5YlpxUjc4blNlMDh5Q1ZkYUFNQjY1RGt2U2VMR0hXUUpIWE5YOEI2VVNZRlRzaTNaWHN2UVM4eVV5N3NMa1BQWjRYdzVLQTMtQTQ1bmQ0VlRCNE42QjNjeS1aZEFmTU5XdmNSeWZiTGdSTl9aT2NsajVGaWN5UDFrR3c?oc=5",
+   "summary": "Fed rate hike could add pressure to Triangle homebuyers ABC11 News",
+   "published": 1796868597,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796869258,
+   "id": "e26869a950e351a1",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2b2288c434c15528": {
+   "title": "Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEV3dUhPUGN1eHc3TjZIejhZcF9QTnJraHlQMFUyV1dMZzlRcGNKc1ZIcVBubTA2SmFDTXRpOEpoUE9lZWxfOFExclhPOV9kTm8xTW5vUWEwMFVVeDY4a2RCZTBTNDRYWTAtZkpTTVlMS19jZzZ5WnVtTG8yTmIxWUpiUXBBQ0hZaDcwTlhPaGVmNnl3amlLWFZR0gGfAUFVX3lxTE4tdkZOVjRsZ2ZhMjZIUnNZV1E1d3dnQUFYQUpJNnhuUzdkeUdJeTVINDNCMEVnRF8xNS1LTnRjcDFGejgwa1VNZ2Nyd2lnX25OcURid1NoQldtZG4zc0c2X2M2aVZNNnJGM2l4d0M3TjJXREFIbldJUlhoVmk0UXhKV2EyWk9KS1BpVW0zemUyclptWW5Bb3ZYQ1c1VnRTVQ?oc=5",
+   "summary": "Federal Reserve rate hike: Impact on mortgages, loans and credit cards ABC11 News",
+   "published": 1796868900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796869258,
+   "id": "2b2288c434c15528",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
