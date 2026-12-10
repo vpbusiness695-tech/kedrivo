@@ -1,66 +1,5 @@
 {
  "articles": {
-  "0ee29b6452266ac2": {
-   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVBZRFRrVkdhVFRZZGtEQzl6Yk1Ga190Z0VYd3FKV18zNGhSaXVYTkxsS0tBaHhId2wzNzYxWlBsZnNqdUJGR0NodzRjVWJ6ZTdUZjZYZnN6cURNdXM4Z0FlcGh2N21Pa2h6aVc0OHhRWUYwaUxkeHE4a2ZqZDkxUUdnb3J3UE93bHBZQVNrWGMteWxqMDd5U1NFRW5GbXk1U1RtczIyYUNPTjhwX21Iei1Hc2Etc0U3YXVzdnl2bHA?oc=5",
-   "summary": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans CoinDesk",
-   "published": 1796707271,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796707872,
-   "id": "0ee29b6452266ac2",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "07b76f2ae785d937": {
-   "title": "Bargain or burst bubble? Koreans pile into bitcoin's quantum selloff - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xdXlRU3RWMjh0U0l5U1pFeUNMYkwwWURkMXN0aVlzRkFmVGpOQnhsQVh4QU9nc0dVZklTejZEb0ZtN1VnQ1lOREY0NWtnR0xCeEhJLXNEUQ?oc=5",
-   "summary": "Bargain or burst bubble? Koreans pile into bitcoin's quantum selloff The Korea Herald",
-   "published": 1796707563,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796707872,
-   "id": "07b76f2ae785d937",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf46e83d725c2f9f": {
-   "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTQ2ZDlndWh2RExLem8zS3dGT3g3dkJ3TXhSRjBPc1pwT3JQMWtyX1IxUWlRRndZQ3RHS0UxeFJMRHJXNENrQ1FBbTlUcGM5RExYejZNaHU3eGNtLWhYanpGaXBmTXVSTW1od0tEX1dUMXN5eWJHMGtuX3hXdjMyblpCTHZhUDRLVFZKTVY2eTZTSXc3emRGQXJiZHdjV3g0cHdna0pXaDNTaGNuLWpjbE8ta2VvUjlrNDh2Qg?oc=5",
-   "summary": "Fed's December rate hike is priced in. Projections for 2027 are the real test CoinDesk",
-   "published": 1796707783,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796708465,
-   "id": "cf46e83d725c2f9f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ce509ab1fbf2ad52": {
    "title": "Bitcoin Crash Prompted Four Firms to Sell or Hand Over 1,100 BTC to Repay Loans - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT05pTHFmdUF5UTdzdmpUYUkxSDZuNW5mdFJ2dlhLTnpHaTc0Q1RQRmNSa0U5U0twMk1Zc29LcDRwTDdiN0s2WmFkNms4RnlkQ0FyeEFhUnVuQURnQXpfOVFBZEx5cV8yaFh0UXhsb3dkeUxPTVZyNGRSc1lhdHZjT3VfSnBOaW4zQ2ZITDQwUTV4a3lvNWFjRFRuRmxBVEU?oc=5",
@@ -80,27 +19,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "14f538bd38b2bfda": {
-   "title": "Ten Bitcoin Developers Unveil Post-Quantum Cryptography Upgrade With P-521, SHRINCS: how 12 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc3FLRnh0RzhhV0tnREE1d3BpcWJyT0dyS0RYNWlIUE81RXRaRVR1RFd0endObW5mMUJ1YTVKU1lHZHFjbmJBbVRFTFVxMHdfMGJVQmNiRHlHdFFRZklucUtLWlZvM0xJZXZWcnFXVzV4dVBvNjhNb0syWmxMb0dsam90U2daQnY4akY3VkxVMEpLN09ZY0NoWE1NSXEyS3lMVkJmVmxYLTAzN1o4UnZ2TEwtSUV2TkdsaW54MWxvZF9WU3FYSC13OTBRTUlqVUozSVpHTVZyVERYWWp2UXRCM18taXZPdGY1Rmc?oc=5",
-   "summary": "Ten Bitcoin Developers Unveil Post-Quantum Cryptography Upgrade With P-521, SHRINCS: how 12 outlets framed it NewsCord",
-   "published": 1796707369,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796709062,
-   "id": "14f538bd38b2bfda",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "c156d963369a98fe": {
@@ -450,25 +368,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fc064b0e247547f2": {
-   "title": "Avalanche (AVAX) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNWGFVQWRFbUtVR3QzYXZ2cGZtVmdtQmQ4V0VyOEtlbU1LbE9SRm5mdFBLOG9oYkxEdG9fVFdjWWoyNWp5MzFqSlNpc2k1LWFoaGxtQTZjbXZXXzdpbHlFUmpEYkcyYVhUdVNFc2R1VG9jM1lxWmhSdHhXV3loUHpES0l6OWVIM296NVNCX0tzLXIyMWgtQl9DRVR1MERpLVYxSkRFUkFkc2lhVUJtTGdOYXByT2FaSFBvOENtU0tZVVlxTXRIVW9pTXhtQURZdWg0emdvXzR2SzBHa2x1bXg4cENhb2VZcEU4MDhELW90RXh0RTJ6cHF6WHRHMG41N3dmc3ZXbUIwdHVONkE0WDF4ZDhyUG42VDRfeTdJWUh3?oc=5",
-   "summary": "Avalanche (AVAX) Price Today | Quotes & News Moomoo",
-   "published": 1796707617,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796710863,
-   "id": "fc064b0e247547f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "9ff42575f19deb67": {
    "title": "Chainlink begins post-quantum upgrades, plans AI risk fixes by 2027 - Crypto Briefing",
@@ -2927,26 +2826,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "6ec189593e9023c9": {
-   "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlNYQnh4QmcyU1pwcldmMDdLQVB4Yk84VVZocnBGeUVPMGZkTGJZZnZyU0V3dGFZcndhek5NVmJhRlpYMDRMdFR3YklMY0ZjRVBOVG5TMHAyRXRzOGNQZkVBZks1U1JEYmY1NTlOWXdFVjdjMzlTNlk0Rk9PU2tOMEl5QUVyOTdPalBuTk54anU3dw?oc=5",
-   "summary": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit Yahoo Finance",
-   "published": 1796707560,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796722273,
-   "id": "6ec189593e9023c9",
-   "score": -0.918,
-   "words": [
-    "delay",
-    "lawsuit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "2ee25b087e43f070": {
    "title": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing - FXStreet",
@@ -19660,26 +19539,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5a98bc414f5e1095": {
-   "title": "New Details in Cryptography Debate: Bitcoin and Ethereum Signatures in Focus - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR3dkMm5XbUs4QTdQSzRFNXh5eVdickNlNW5NZnNJSUViTGNpcnpxOC14Q0NxeTZNVEFSWWxpRmZ6ekJ4OTVfQVJ1Wk0xTXlmdV81cjdqZlN6d3BhQWhXbTNmdHV0eFZNb0ZwdjdtZmxtWDNfbXVMd2ZQVVJvSlExUE9hS2s1UHVodWxDMkc1MmQ1Q0lrbnUzRzZNdUxOVnlVXy1NczlQd2NiamxBV01neFRaSVA?oc=5",
-   "summary": "New Details in Cryptography Debate: Bitcoin and Ethereum Signatures in Focus Koin Bülteni",
-   "published": 1796707700,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796763058,
-   "id": "5a98bc414f5e1095",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -41069,7 +40928,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "fdb4352d47efe1da": {
    "title": "Polymarket says funding commitments exceed target amid delay report",
@@ -61353,6 +61212,61 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
+  },
+  "d20de3b5e7f9dbdb": {
+   "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tTjJidlJ3LVlkaEhMWVY1akVZVlM4NVFTNVJDN2Q1Z3A4UlVsSWktRWtXMndza092UU5BYmVuUE9POTk4VFowMjBqbWxraUR3RkhTSnp4NVRwc2U4U0NvSFVIUzctS2JT?oc=5",
+   "summary": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim BeInCrypto",
+   "published": 1796811713,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796880685,
+   "id": "d20de3b5e7f9dbdb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1724f1bb19ecd5f": {
+   "title": "Lummis Urges SEC, CFTC to Use Stalled CLARITY Act Blueprint - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOF84akdtZExqZ3pVRms2MV94MlkwMkJzWFFDOFVBZG55ckM2bWg1WFRHQ0NNMFJ6LVdWUEpPVEdTWmh6dFFOMHNMY1RpMUowZWxDREhTYUEySm8?oc=5",
+   "summary": "Lummis Urges SEC, CFTC to Use Stalled CLARITY Act Blueprint www.tokenpost.com",
+   "published": 1796879818,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796880685,
+   "id": "c1724f1bb19ecd5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92902d2debab7235": {
+   "title": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX2lBdnF4RU1BVUlIVUh6cFEtaTFYaDZOMzc5VlBGaTJmUVJ6enlRWUFrTk9fRTlPVnpQN0ZSTF9ab1MwenlIRVJLX1BoZkpIMmsxbUljZWJQa2dfdW94SktxZFNfazh2MGRfQXo2TGZSUUlNTXFrSHVxUGFvRWltZ3Z3bWk2MFVEX1U5ZnNsd0Fma0JmY2trbnlIZkNjS3BqcWpfeXdmZzk1Q3EwdXZyaWd3bENvampSbm5sSVF0MmI4Q1hMOGI5YTI0Yy1LQXJQS3FEbTVqbldhd2s?oc=5",
+   "summary": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead. The Motley Fool",
+   "published": 1796878801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796880685,
+   "id": "92902d2debab7235",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
