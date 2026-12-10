@@ -1,24 +1,5 @@
 {
  "articles": {
-  "5fff30a8856783b2": {
-   "title": "Forward Industries Says It Isn’t Selling Deposited SOL",
-   "link": "https://thedefiant.io/news/markets/forward-industries-says-it-isn-t-selling-deposited-sol",
-   "summary": "About 636,000 SOL moved between wallets Arkham labels as Forward custody and a FalconX deposit address. The transfer was equivalent to roughly 7.3% of Forward’s Nov. 9 holdings.",
-   "published": 1796698782,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796698894,
-   "id": "5fff30a8856783b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "570c72d8e48da3ae": {
    "title": "XRP price at Dec 7, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMC1CRUZZU0w3ZTEtc2MxY29kRl9PUG56WWVMTlpVTm1Yb1BiMnNBXy16VlVRaDZNWWJhdy1uWDNfQmRCbURxa2xLMXpVZjh0dFRxbDVpVGJPcml3Sk0zOEhnZGJ2VXJPVlNYcmp0cXAzbk1uTXN1TGdsUGlRd05vek5ZUFNFMjEybVdOM2hLZG5hNGVyQnViY1Vpbi1IbFc2WlVZT0F4TDdjU2F0ckE?oc=5",
@@ -109,25 +90,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d953fb2294661959": {
-   "title": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWV9hWjFuME51Tlpjc0ZueXRxVlFDT3cwV0diZVBnNWZlUmFHbjhxenJBOW5sUlNWdU42SExfUVBBRW1ZdDFDcEExUU5sZDFfeDhpNjNvZXBzLWJTNy16Y0piQmdrLXB0QXRYQ00tdi1ON0VaZ1JHaXBuUW9lOXpYWU1OWklnSTVjaWwyZC1sTlByRm83bWpqWQ?oc=5",
-   "summary": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028? Yahoo Finance",
-   "published": 1796698800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796701859,
-   "id": "d953fb2294661959",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -719,25 +681,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "f60810152010656d": {
-   "title": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2lJdUprT0t2N25PUW9wc3dNbWlEYk1LQTdzWjhkOV91SlBwcklTVHM2N0s0TURuWmdnanI2UU5fNjRXZllwR19ITTN4dTBQSG4wMlVFVnNHZk11Rk9CZWtLWnF3clEtX09PQzExQjdDMWNhc1Yzd3BMeGJDWkd6VU1qbw?oc=5",
-   "summary": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul Yahoo Finance Australia",
-   "published": 1796698560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796705878,
-   "id": "f60810152010656d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "cc8f065d534919db": {
    "title": "Institutions Back Bitcoin Quantum-Protection Plan - Briefs Finance",
@@ -1338,25 +1281,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5755e3f640c1a099": {
-   "title": "Bitcoin’s $9 Billion Capitulation Marks a Macro Margin Call - Blockhead",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDNHREpKbFgzM2tlejdyYmdHWm1maW9PSThydHpvbFpWWmRSemRzVmhSU3o4bDlBNW9xZHBwVmFpUkJqQ1luMmJudjhHVWE1VTA5ZzE3akR2TnJtVDNxU2xsOEpLMURlZHZ1R0tqbGVGbkpnU3lLb1Q5SWZLUzV2ZDdJMzNiM2lrSW8tcDdhMkFNZjlNTjd5azRR?oc=5",
-   "summary": "Bitcoin’s $9 Billion Capitulation Marks a Macro Margin Call Blockhead",
-   "published": 1796698600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796709062,
-   "id": "5755e3f640c1a099",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "320dc21e6e3b35c6": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Springfield News-Sun",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZkhRdVZoYm9MRkRxaC1UcHB6X3FyX1ZwVWE5cWYyOXA3NWUxMEstbXdfalQ0dHhQR3JqbG51a2xCOS1ZQTNfdENHazZ5RnhrSmxHbkotZGx1Y2ZhdHNVb2czVWFNMVRrX1BzaHFfMXYzWDNvWFNGY1ZpTHdrUjh2YzdNajAwRlJ1WkZBVUh4T0VPXzZ3dUFILU8yWmMwNjktc1hFVnBrcnBaNWg4WTh0Q1UtSVZfOGhoVG5WUVNsUjBvSVBMNjhFYzUzVW1VZmNMYXZqaUNGeHRlcjlxTXdRNkkxLVZsd1JjN0w0STM2bUpIWVZNT0JYM1BJY1FWLWZBTHJaNTJmT0w2Tjg?oc=5",
@@ -1899,25 +1823,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b90605a5478a714e": {
-   "title": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEFKMU5vZk45aTVRZjBHdkY2XzZDMGNSdDMzN1U4c0FObm9EdHFYOXVJWnNoN1NqLVVtUC1hcVZJWFZkWTVpb0R0WVVKSGNDWUJTSGFhY1JSNnBBZDlSTlM4SGotZDlOWXpaZGhfdWxYQUsxempGMUJBeEdGYTBZVkxBU1VCaFRvVUloTV9sZWNOZmNwVDlkenhRNW53SURkRTdyM3Vya2R4bk45REUxck5obTJzNnZTUHhQY2NoSElCbm1qdGFkZU9FTEtPYkFnUnBXVmg3VnBaVGtrNS1hWDd5a3lHelBmcXdZTUZSX25vdw?oc=5",
-   "summary": "On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul Proactive financial news",
-   "published": 1796698560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796711469,
-   "id": "b90605a5478a714e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8b6e1109f0efc0b0": {
    "title": "Five-Year Low: Dogecoin Price Forecast Highlights Whale Distribution Threat to DOGE’s Rebound - www.tmgm.com",
@@ -12821,23 +12726,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "c94dcedc921a9df8": {
-   "title": "Gold Retreats Below $3,800 As Traders Await Fed Rate Decision - InsuranceNewsNet",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY09mS04yODhISG9hemhsb05uMlFILUlaS1VpQlpEeTdScU9aYWtxc2REOEc0bDhacW5hWF9ickl2MWxFa0VXejQ4YXNKTm9jcFdTVF82QlFaNUlva1dJbDhPVzBWcDRFbHd0d1Zrbmh6bl9iWGZuX2o0MGFhNFEwVENqajkxUTktSFZEbnJCOEJPWERQOG1uTDJpMjFNUQ?oc=5",
-   "summary": "Gold Retreats Below $3,800 As Traders Await Fed Rate Decision InsuranceNewsNet",
-   "published": 1796698650,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796742660,
-   "id": "c94dcedc921a9df8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "edc32c4d3be42ef9": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - WFMZ.com",
@@ -34758,7 +34646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "87f475d7006e22d9": {
    "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building - Yahoo Finance",
@@ -36372,7 +36260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "561c719420fcb9bd": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP remain higher as Fed rate decision approaches - www.tmgm.com",
@@ -37400,7 +37288,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b351f06f680e2ec6": {
    "title": "Ethereum flashes first weekly buy signal since June 2025 as ETF outflows persist - PrimeXBT",
@@ -37968,7 +37856,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9bcfd408a011bd24": {
    "title": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows - Crypto Briefing",
@@ -40329,7 +40217,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6d688ddd0ac3a25d": {
    "title": "TSX futures point lower ahead of Bank of Canada, Fed rate decisions - Yahoo Finance",
@@ -54447,7 +54335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3a1e2b2bdcfa89de": {
    "title": "Microsoft’s stock is having its worst day since February. Here’s why.",
@@ -60957,7 +60845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4ebb9e7dcd337dd3": {
    "title": "Chainlink Price Prediction: LINK Sellers Eye $5.83 as Bears Return After S&P Deal on Canton - CryptoDaily",
@@ -61665,6 +61553,102 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "d0d74d27066fd39a": {
+   "title": "Tether’s Ethena deal faces a cash-out test for USDe holders",
+   "link": "https://cryptoslate.com/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders/",
+   "summary": "Tether’s planned investment could take USAT into more lending markets, where a separate test awaits holders looking to sell or redeem USDe. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796871056,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796871694,
+   "id": "d0d74d27066fd39a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5162053aacc6d5e9": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPM1dfUkg3REVqLXc4WWxJT241S0JWZFNsUDB4RFVZZlMyTkFmT3NBYzhlZjZEOFkyNk1ZR1lIekdzTzJsaklOWjhHZG1Cc2dnSV9Sd2RDRU52RVZRM2VjUkZNV05BVlBuYlMyWnVkUTFSTkFfU0RETXRxVDFFYkg5TGZGT3A4ZHhwRGF5ZzFyaVZZLUpuMWxoRi0yaHFJbWhhUkk5aTRMbTJHN1Fkeng5am5aU3BJMVVNZlRfYW5uZTFIQzJ5RHBXN244N3pydU9teUV1RVZKcG4zb2VVcU1hZWZDVzRsalh5V1duWjR2dVg4UFVzQWN5MnB2V3Qtejc5RXhpdVZmYy1RekplVFJXeVlsaGpWdw?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ TradingView",
+   "published": 1796867100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796871694,
+   "id": "5162053aacc6d5e9",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "658779cd22e9b770": {
+   "title": "OP Labs Engineer Says He Was Laid Off in Broad Cuts - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2NZcnExQlJHYUVyUDZET3NvMXpwU1JzcW5SYkNFNG45TGNNTGFGQzNVTUl5R01lclVVZDFMN0x4S2tEa2NITXdFYUlfcHowQTVDZGdDVW4tTmxpYWtYMWJ2dUh0aFkwTlhkNkFhd3NsOTl4RlZtby1qc3hfREUxSnByU0owVENfZ2huUjd3?oc=5",
+   "summary": "OP Labs Engineer Says He Was Laid Off in Broad Cuts The Defiant",
+   "published": 1796857160,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796871694,
+   "id": "658779cd22e9b770",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0ba91069694c6bc8": {
+   "title": "Solana to Mandate sBPFv3 for New Program Deployments, Updates on Mainnet - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rQkNkczk2NDBGVkI3ZDhybTlrN2JDSjJEQkVZdUU2NnJPWEdoM0hpN1pvTGhJZzc4VS1CMm04eG1ZWklkRWZsSzN3VFpqcEQ5WFM1OQ?oc=5",
+   "summary": "Solana to Mandate sBPFv3 for New Program Deployments, Updates on Mainnet bloomingbit",
+   "published": 1796870981,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796871694,
+   "id": "0ba91069694c6bc8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7c45f65cd956025": {
+   "title": "BNB Chain Unveils CAS20 Standard to Advance Stablecoins and Tokenized Assets - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NWNSRjQ4WHoyUU1KV0hGZTc4ZmFXYWh1VUg2WTNLRmYzT25OMUNTdFI4LU5lR1BCQV9YZ3JrLUlkZ3VTeUd4dXFUS2FOQnVVZU03bmpFS0Jkd08xX1NvY0tYZzJzRHhhU0Q0RA?oc=5",
+   "summary": "BNB Chain Unveils CAS20 Standard to Advance Stablecoins and Tokenized Assets Crypto Economy",
+   "published": 1796866282,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796871694,
+   "id": "d7c45f65cd956025",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
