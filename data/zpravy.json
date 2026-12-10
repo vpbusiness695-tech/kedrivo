@@ -1,44 +1,5 @@
 {
  "articles": {
-  "8244a1ef25585087": {
-   "title": "Silver Price Forecast: XAG/USD rises to near $46.00 despite Fed rate hike expectations - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGo3MnlwNkE2dXAwbzlKUnotQjYxaFBNazlNOXdtQVhYa0pBc1RDbGN4bU5yMUlLU1VydDluaWZZVGZISXhUTlQ0ZHNXZ3RlQ3Exb1JmWmxFbGpvdUFmTWU2Mi1yRGcwV3pWUEx2d3Bud0NzcWxMWms5LVRMVU5JenFpNG5DemlYZ3dLczdtMG5rOEp0SmlzRzFHbjE2OUtQMUpYbENlT1dINHNLREFXdGRUUzlLWDB1SVNXV0pSSzFMTWRV?oc=5",
-   "summary": "Silver Price Forecast: XAG/USD rises to near $46.00 despite Fed rate hike expectations FXStreet",
-   "published": 1796697266,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796697663,
-   "id": "8244a1ef25585087",
-   "score": -0.588,
-   "words": [
-    "rate hike",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "b2607db85268938c": {
-   "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
-   "link": "https://cryptoslate.com/who-actually-panicked-when-bitcoins-cryptography-came-under-threat/",
-   "summary": "The chart’s author credited Grok for the placements, and the two men’s public statements trace a dispute over Bitcoin’s cryptography. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796697638,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796698260,
-   "id": "b2607db85268938c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5fff30a8856783b2": {
    "title": "Forward Industries Says It Isn’t Selling Deposited SOL",
    "link": "https://thedefiant.io/news/markets/forward-industries-says-it-isn-t-selling-deposited-sol",
@@ -77,27 +38,6 @@
    "big": false,
    "cluster_size": 12
   },
-  "c0c321daf3400114": {
-   "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjkyeXFrWUFYY0RLei1ubkR2N2t5aGRRcUlvdW5zcy1HaW1kZm9mOHlORk0xUkExbnlJa1BhX2c5aVhMOHpua1B1VlpFem1nVDBVOXpsdUNuTG9aRE5uN3BmVzRRbGN4aGIzMzZIVnFKeFNacEx6S0lnTXNJcE5ydjdzdXZUNld3VXRZc0hnM1B2YVNqTnNmcUhmQQ?oc=5",
-   "summary": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas Yahoo Finance",
-   "published": 1796697180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796700053,
-   "id": "c0c321daf3400114",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7cded448ccd29136": {
    "title": "Big Institutions Back Bitcoin Post-quantum Plan, Pledging Money and Engineering Help - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYWU3VlNoNUVTNEg1S3pib2NCVm9Nd29tZjkwNFNYMkZBRmZZWUpkZFNiWFVxRGo5TTVGMkhsMVduVXc4Vnc5QTRyOWk2RkJYdjF4cmQxR2FTUnNxeDFiSVowRFlBOHk1WkRaS2hGZ3BHUF9UdmxxSnFneHE5TFgwR0tmSkdvTTVwN0hSRDlkaWt4QQ?oc=5",
@@ -116,25 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d5b088daa0dd91c7": {
-   "title": "All 93 Economists in Reuters Poll See a Fed Rate Hike Wednesday—But the Bigger Question Is What Comes Next - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xVXZUbFFyQnJFX05EeFdVaVBxR1JpM3F5RnBvSjlRc3U3T0FoZW1sdUpjcnJwZ1Voa2JrZlhnLWJXdGtPMXlHSUFZdm1nRjBPQXdhYk9ySlhMeS05TEZyZVo3SmhRWGZyZzd3SzZaOWV4UzhyU1FibmdFREI1dlk?oc=5",
-   "summary": "All 93 Economists in Reuters Poll See a Fed Rate Hike Wednesday—But the Bigger Question Is What Comes Next Latin Times",
-   "published": 1796697519,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796700053,
-   "id": "d5b088daa0dd91c7",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "b15b128aff547969": {
    "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
@@ -190,25 +111,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "23e8de1e25a1da17": {
-   "title": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
-   "summary": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports Reuters",
-   "published": 1796697471,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796701258,
-   "id": "23e8de1e25a1da17",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3496,28 +3398,6 @@
     "ETH"
    ],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b4a36ed1c9cee1d": {
-   "title": "Bitcoin Holds Above $46.7K as Fed Meeting Opens; MemeCore Jumps 27%, Lighter Slumps 9.6% - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14NkRTTXhuMUVDN1JUV0tzQTJGUHhvS2lJbGJIbWU5SXJWbTAxLTcxVGF6c29uUVNrcW5HTXlmT1J6c3R0S1JnZlE2NFMwa3BZUkFWSVB0S08xQmtYOHlqU2ZoZFFlaWh2bC1oRDQ0dngySDhWbkE?oc=5",
-   "summary": "Bitcoin Holds Above $46.7K as Fed Meeting Opens; MemeCore Jumps 27%, Lighter Slumps 9.6% BigGo Finance",
-   "published": 1796697360,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796717464,
-   "id": "4b4a36ed1c9cee1d",
-   "score": -0.291,
-   "words": [
-    "jumps",
-    "slumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -60241,7 +60121,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66ecab9abcc8032e": {
    "title": "Trump Rages Over Fed Rate Hike - The Fiscal Times",
@@ -61597,6 +61477,138 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "7b24157fe5ac6237": {
+   "title": "EU Reaches Deal on Digital Euro and Cash Safeguards",
+   "link": "https://thedefiant.io/converge/regulation/eu-reaches-deal-on-digital-euro-and-cash-safeguards",
+   "summary": "The provisional deal would make basic digital euro services free for consumers and cap certain payment fees. The European Central Bank would still decide whether to issue it.",
+   "published": 1796870441,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796870469,
+   "id": "7b24157fe5ac6237",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6be8614560f48737": {
+   "title": "Solana Mainnet to Require sBPFv3 for Program Deploys",
+   "link": "https://thedefiant.io/news/blockchains/solana-mainnet-to-require-sbpfv3-for-program-deploys",
+   "summary": "Teams using older bytecode will need to rebuild before they can ship an update or make a program immutable. Live programs will keep running.",
+   "published": 1796870042,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796870469,
+   "id": "6be8614560f48737",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4902044cf33dd108": {
+   "title": "Credo Technology Tokenized bStocks Price Today | Live CRDOB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UblRJZHlrYld1aDdPWkxlRGl3NHFxUGVwTDVsYk45V3dTVzR3WXhkYVNLRDdwQk9NYm11VXdWVFg5VE5EMFVGSjl2TmZ3aFZpV284VTFydE4zS1RSSnZlc3pZb3BuNW1fVGJwcU81ZG1TX2Fudy1qN1B3?oc=5",
+   "summary": "Credo Technology Tokenized bStocks Price Today | Live CRDOB Price, Chart & Market Data Binance",
+   "published": 1796824200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796870469,
+   "id": "4902044cf33dd108",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "49aff28259d56c10": {
+   "title": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount - SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1ZWZvMmkyWGRObEY3MjAxVko3LV94NXlMNmRuMl9RaTNZWWJRVFNGaFhYRWF3c3FjYlhxZWlmRzg4ckVTR1NLSjViY1V0X09INVFEOGczQmxNY0J3ckQyNEd6WjNpdVFyYWlBcThuaHk?oc=5",
+   "summary": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount SuaraGarut.ID",
+   "published": 1796843400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796870469,
+   "id": "49aff28259d56c10",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90984274608013fd": {
+   "title": "Indian shares may open marginally lower after Fed rate hike - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
+   "summary": "Indian shares may open marginally lower after Fed rate hike Reuters",
+   "published": 1796869426,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796870469,
+   "id": "90984274608013fd",
+   "score": -0.891,
+   "words": [
+    "lower",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5e16122bb77d8f79": {
+   "title": "Fed rate hike will hit those with credit card debt hardest - Chicago Tribune",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aeC03YmNta1VTUVdJU2pKMWt3bHZaSmd5S2NtWVJZME85dWFGWkhydmxVRnJFUXZjUUZWSWVJQzZWZDFVblo2bWs4VkpLcXZRVnI5V1R6ZHdGb1Y1TmRiV3BGX1JCd3RxTmtSak16NXNKeWdkOXV5a1RZdWtBZw?oc=5",
+   "summary": "Fed rate hike will hit those with credit card debt hardest Chicago Tribune",
+   "published": 1796853352,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796870469,
+   "id": "5e16122bb77d8f79",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "bc436dbc84a73044": {
+   "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
+   "summary": "Hong Kong Follows Federal Reserve and Raises Interest Rate Bloomberg.com",
+   "published": 1796869980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796870469,
+   "id": "bc436dbc84a73044",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
