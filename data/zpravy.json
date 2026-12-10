@@ -1,101 +1,5 @@
 {
  "articles": {
-  "048fe0e6c7daa765": {
-   "title": "Canton Sets Dec. 19 for Post-Quantum Signing Upgrade",
-   "link": "https://thedefiant.io/converge/infrastructure/canton-sets-dec-19-for-post-quantum-signing-upgrade",
-   "summary": "Validators must update their software before a planned Dec. 18 freeze, but switching signing keys is optional. Encryption upgrades are slated for 2027.",
-   "published": 1796764244,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796764263,
-   "id": "048fe0e6c7daa765",
-   "score": 0.1,
-   "words": [
-    "freeze",
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "15bc0ec6734cb358": {
-   "title": "XRP price at Dec 9, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZVNVYlBmSEYzU0Y1YVN2S0ZBNWx1bXpWbTRWZzhMQkZfLUhMSUZNbW9DV0JVSEJVd0lvU252QURmdmRqMGNOSWNSMkpiTkVrRWJ5WUJPTG5OazVITHA3Z1k5Z1UxZW9IQjR3cjJiSjdOU2p4MnZvQVFsa0NCV1c2RzR2YkkyTS1xV1BBaVdhRHpPTmNfeDBzSHVOR203dW1TMmxJb3lHX09OTjRP?oc=5",
-   "summary": "XRP price at Dec 9, 2026 at 5pm EST Crypto Prediction Market Robinhood",
-   "published": 1796764110,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796764263,
-   "id": "15bc0ec6734cb358",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 21
-  },
-  "92d80ec436b38f9e": {
-   "title": "US Finalizes Rule Allowing Bitcoin and Crypto in 401(k) Retirement Plans - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXRQT2t0NHl6cHhRM3hlVlg3UUpoTFZ1SkJOSjV6UThpemliWnU5WmQ3QW8zQ2dnUUU2ZzNWY01Ja1FXNUw4LXZBVmdRNWtVTGxhdGJWRDZWbTRXWU5YS1RWMDRIaUVmLXVneGxobkhQdVlDcW1PWTNWeXNNZlc5elF6OXA4NEVjdmhXRWNOSDl4TFZNRWF0aVJZbnFHQVBf?oc=5",
-   "summary": "US Finalizes Rule Allowing Bitcoin and Crypto in 401(k) Retirement Plans Coinpaper",
-   "published": 1796763938,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796764263,
-   "id": "92d80ec436b38f9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "189a02a8ce72022f": {
-   "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFo5UGN1eG1UbXFPb0IxSGpCMXJNLVBDdldyNGNCdTBIT3FIWEFmV2h1NGZmV0pQTXg2N3NiZTNsSTA0dGpVNE5BWEljWGFRZXpoRnk2dE5qaU8xRy1EeXVleDRWb09leC1ObF9KMFp4TFpKU1FqU2JBbFN1bllJM3NTNkJlc2NURVVQVU5VUzlRZUhKM05EcUlaZVVQa2tQbXdIdGlvbGF0X1hUeFRnUlJfLUNqcDQ?oc=5",
-   "summary": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap Bloomberg.com",
-   "published": 1796763842,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796764263,
-   "id": "189a02a8ce72022f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "c334779db5306917": {
-   "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDNRZEtPWGFKbGR3SFY4d3FaMkJNcmtJTGxTTzBfMm5VNWlIcjZWY21rb3d1SmVjQlRXZFUzYnlHWThhYWJ0cHJzRWV5aTRzdkEtMTRXMWJaVTItWG9EN0YxckQwdjhDV2F0UGtSYUR1OU5GYkEzNlVDQ01tZERHeDEyYl8yYTFCRDd4ejBZckhJay12MmM1ZVBfMFFweTZQ?oc=5",
-   "summary": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600? Coinpaper",
-   "published": 1796764120,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796764263,
-   "id": "c334779db5306917",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "06ccc642d47ebf93": {
    "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
    "link": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
@@ -151,25 +55,6 @@
    ],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b95104f147ceb1f": {
-   "title": "Cardano Weekly Transaction Fee Revenue Reaches $10,622, Chainspect Data Shows - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbHhTcE84aWJHdndjU3FtaXpUT20yZmlndzhXRVV6YTFJU1NscUVWZTJkQThPVWVZNmQ5aW5DY25FSE9MUWJ6dXJDNW90dGltSjNDbzdCS3NtZw?oc=5",
-   "summary": "Cardano Weekly Transaction Fee Revenue Reaches $10,622, Chainspect Data Shows Cryptonews.net",
-   "published": 1796764177,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796764864,
-   "id": "3b95104f147ceb1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -276,28 +161,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "02d775c53ad2fc26": {
-   "title": "Ethereum Foundation Enters 'War Mode,' Backs Q1 2027 Quantum Upgrade - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ05qcFN6eDFQUE1VREhadEVxRElpbm1pWkxzM0Vabzk0S2lRQU0wdjRDaHNBaEQ2QzdpWXhOMHRNTFA1TXVkdkVFeTQ4TEdFNXBtNENWT29UTFl1NUlGN3YwZHZGRTlmN1NiYkVmMTNVS3dJUWdCWjFmbndYZXRjUml1a2t1V3dJcU0tcTFCTTJ4SWJ4LXppYS1IS3ZpOW8?oc=5",
-   "summary": "Ethereum Foundation Enters 'War Mode,' Backs Q1 2027 Quantum Upgrade CoinMarketCap",
-   "published": 1796764057,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796765475,
-   "id": "02d775c53ad2fc26",
-   "score": -0.291,
-   "words": [
-    "upgrade",
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3e6a0808be0ad551": {
    "title": "Solana Price Forecast — SOL-USD ($59.79) $65 Upside Target on Quantum Roadmap and Flat ETF Flows - TradingNEWS",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlBWbDdnbWVvUGozMnVaN1d0SUN3WjFvYXFoN1gtM3FXZGplMzlTU2ZPV1E5dW9WRVF4b0oxVE1ZLVZuWWFJd3dmZFlyOGtSLTlfaHpLOTA4SE03S1FwZEdtdk8tUXNRUGZiXzNieHk4STR1Vm9rei1GZFA3R1hDUlktcFFwYVhDMVgwNDFDbDB3T1dLUzhMc0lUVEhKT18zSVl5SFFDS0o?oc=5",
@@ -384,23 +247,6 @@
    "kind": "makro",
    "first_seen": 1796765475,
    "id": "fda9b83ae1468a53",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d3a08576dea04b11": {
-   "title": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMU56WFB0UExVZjZSblNZcVlLQ3pLMjRrQ2p3bE5YREZXQ0lPQ0k2UkJYQjNENnE3OGk1WC16NWh3eTZDSHZQeTRfVVVVZ25WWldXUXdSQm5zTFQ0TFdtUW5ockRqSEt4Rml4cFhGaDZpbVREMXhVZHEtQ1VvRHZJYklDSzk?oc=5",
-   "summary": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision International Business Times",
-   "published": 1796763754,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796765475,
-   "id": "d3a08576dea04b11",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -649,23 +495,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d26dadf2e05af927": {
-   "title": "Fed prepares to raise rates as debate intensifies over how high they need to go - WGME",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeXY4czBTMkdRQUF6TUhZc25URUdIQUEzbC1NSnV4U2Q2Z0JRZFZ5TW9GVnpDcUlrR1NiSkFaNF9Tc1FqUUYwU3Bub0FBOUd1SWJFTzhNbU55WFNiV25fZ3IxWWtfVlc5QkZySkFqUlVjSzU1blpYNVNiNWVLd3dhVnVXMTBxN2JLQUxadjJnWXJSWHdPcXI1ZDU1THNvM3Y4eUpGRFE0TWJRc1NfUmhUTERuSndDblpyMXhUNDc3blNicnJUdUVDa2FKS2NfbVEwMS15M2w4NnlMSnZ5Nmc3SUhmOHBKOGdVUzg1Z2hXRQ?oc=5",
-   "summary": "Fed prepares to raise rates as debate intensifies over how high they need to go WGME",
-   "published": 1796764072,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796766665,
-   "id": "d26dadf2e05af927",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "54990dc8577ea049": {
    "title": "Dow Ends 3-Day Slide Ahead of Fed Rate Decision - marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1VyQVhVc0gxTlFqRmo2YVRYeTdRbDNNWmtDQ0FocDZUT2hXZG96X3Awa3lJT21SVVhvTHRuM2FFXzNXS3pvaEE1VjY3R3NZM2FsSWUxWlg5eVJzR2lUb0E2QkVtamdScExJX0diWTVpUi1HRUstc0t4R3RfcFF0alpseC1KbW9ka3BRQnE5OVpfOUswaVV0UDJfQVRFSzQ2Tmc?oc=5",
@@ -682,25 +511,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6a95a3e9426dd483": {
-   "title": "Copper climbs above $12,000 as traders await Fed rate decision - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTi1RR3dlWU43a3Fad2JPQ3lUMm5qUjNTQnBieGlvN1czcURLM2s3X2NzcndWR0dUcmUyUUNST3lIQTUza2xpaGJvQ045SGtVcVdaZzlTdUg2NGhkV2lDRDJnbzNWQldGQ2tndFAyZzJRY3E5ZEZoSjhTeWMzTEFiNEVBdTZLLWlPVW5WOWZKMlE?oc=5",
-   "summary": "Copper climbs above $12,000 as traders await Fed rate decision PrimeXBT",
-   "published": 1796763725,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796766665,
-   "id": "6a95a3e9426dd483",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "949772714cb3bd80": {
    "title": "S&P Gives First DeFi Vault Risk Grade to Steakhouse",
@@ -3306,23 +3116,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "beeff6ea832a32d9": {
-   "title": "Fed prepares to raise rates as debate intensifies over how high they need to go - KHGI",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdVlVMTFRN2RDWWR0M3RzWFFvLTdzUHpSYURtbDhERXk2WE01elc4RXZmeGpheEM3V1FjazQwdkZIRGJqNmJRUWpqRWpaZ0hxMnBCUUQ0NWpLcUpzTTBJUHktUVdJWm1TajdlRE5iRkZZWjYybEtqcDVMZHhIb0pzZnp3SThILXl0UlVpN3dyZVN1c2dwMVpXSzlXaURmY1d4U0lZZFNDSzdMV1QtTjJma3R5c2FTVU5NeVBrVklRN3pReV8wdUc1WWRQWkpHSkh4aklVeVZ5aGQ4VWlCczg3OGZEOTNfZnVmUXUyeVNGZ2VEbWs?oc=5",
-   "summary": "Fed prepares to raise rates as debate intensifies over how high they need to go KHGI",
-   "published": 1796763913,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796779257,
-   "id": "beeff6ea832a32d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "40322b6c4e0e8e5a": {
@@ -33369,7 +33162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c631a23b4e483fc9": {
    "title": "Thailand's iGaming Payments: TrueMoney, PromptPay & Webhooks - CoinGabbar",
@@ -39635,7 +39428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "96f5236cc9ea851d": {
    "title": "Ethereum Classic to Host Community Call on December 11 - TradingView",
@@ -41007,7 +40800,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f80d5c1e47968ce0": {
    "title": "AVAX rose 1.26% to $5.77 in 24 hours, while its price remained below key moving averages. - Pluang",
@@ -43675,7 +43468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44048,7 +43841,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f064b6ebe8039575": {
    "title": "Dogecoin price on Dec 9, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -46085,7 +45878,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -47216,7 +47009,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "87f0a52d8cb3e308": {
    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
@@ -59752,7 +59545,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6fa7ada3b970cbe3": {
    "title": "A Net Change Limit proposal for 2027 - Intersect MBO",
@@ -60759,6 +60552,216 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5abb84e64ebcac1": {
+   "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+   "link": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+   "summary": "Bitcoin Magazine Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Doomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed’s rate hike “theater to provoke the crisis that’s needed to print.” This post Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do first appeared on Bitcoin Magazine and is writte",
+   "published": 1796936591,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "b5abb84e64ebcac1",
+   "score": -0.38,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f53767ccf57d08ed": {
+   "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+   "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+   "summary": "Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
+   "published": 1796936400,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796937054,
+   "id": "f53767ccf57d08ed",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3426cd747550ea88": {
+   "title": "Bitcoin Flashed a Bottom Signal Seen Only 3 Times Before. Can It Be Trusted? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0s3ZlNzWUJ6aDluUTN4LVZNYzZVb1pCX3BRODJTR1pLR0QyS3JOWFd4N3Q2ak9VcmZqQTFRaXotQkVpZ25RU0RVLXdwdGhrb2c5UXB0T05PMVd1bjFVQVpxWkpfT2UxeGtLQmFaN1FTNG5vT1NXVjlvOGQtQUJBY2hoY2pyUFdhOC1RRlVfQTktTExiVEZsZk44cGtoZHU0VnJxTTFwZ2lKUTZlU0NaLXg5MW5Rdnkwc09uTFB1d1ViWlB6VHdWUXgybG5GQQ?oc=5",
+   "summary": "Bitcoin Flashed a Bottom Signal Seen Only 3 Times Before. Can It Be Trusted? 24/7 Wall St.",
+   "published": 1796935740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "3426cd747550ea88",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f06e377427b7eab": {
+   "title": "Doomberg Says Bitcoin Could Beat Banks To A Quantum Fix - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rVkt3ZWpKc3lFSG1SVXJyVGdJanVTZGpNUkkyeC1KY1hBc2NJMDY4M241aFY2V2kyMXotYnFuTG9tbWZpOVlOUG1jdTlYcnVxVGZTc1ZYYTJ0X0FCX3cyS29pTzdUNVdhLUVfWjdqOGZNZ1IwOWc?oc=5",
+   "summary": "Doomberg Says Bitcoin Could Beat Banks To A Quantum Fix Bitcoin Magazine",
+   "published": 1796936591,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "8f06e377427b7eab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c6297f84f28361c7": {
+   "title": "Vitalik Buterin: Ethereum Cuts Upgrade Scope to Speed Post-Quantum Switch - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTjRvaHFXeVNZNnJ6LXAtOEpET2pLdnEzcjdEalFva2gyVnBoZV9GUktlaWJVeHliaVAzNWJZNzJSM1NwWFF5bmpfV2lBNXJJS20wTGZnRzB5cHZOZzhSaTFwOXdrVGVqZ2dpdVU2NnNERF9aVmtBWkUybHdCcFBhYmx0WnV2YVlzcXc?oc=5",
+   "summary": "Vitalik Buterin: Ethereum Cuts Upgrade Scope to Speed Post-Quantum Switch CoinMarketCap",
+   "published": 1796928300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "c6297f84f28361c7",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ffb549174e6bfe9": {
+   "title": "XRP Once Lost More Than 95% of Its Value. Could Cardano Recover Like XRP Did? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRGJuQmsxQWVxOFZwaXh2N2dMWThGTC1kc3JRQlI2aFhUbk5SelQyNVFOMkd5MGVvWGxfNktYOG1aa1B5QmJHQ0ZBRVFyaTRaTDJWWVJEeExZVzZITTA3aUtIUzExVTJyOUtickxDcTh4cndaX1ktUkVBMS1NNjZLRjREVUxrZ1NMaVBTSk90Rm1XaFhUcW1IT2J0dTV3Z0N5b1luSjNIMTljeGM4R25wcHlZUEIzbzN5ZmNkT2lxWG5mYkg3MDdFUkd1ZXNzQQ?oc=5",
+   "summary": "XRP Once Lost More Than 95% of Its Value. Could Cardano Recover Like XRP Did? 24/7 Wall St.",
+   "published": 1796936820,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "4ffb549174e6bfe9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7869959eb15591c0": {
+   "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwbFVwR3FWenlCN1lSNHhYS2VhSzlNOUF1NTNTNXE3Y0RwckRrZE1RY2JmdGVDWFVJem81SXA3Yk9ZejRtQWlyN01Wa2xWOWUxaF9CMkFB?oc=5",
+   "summary": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796893213,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "7869959eb15591c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1874efdb055ccd62": {
+   "title": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pfRU9na1dzaWYta2dmR1NSd2wtNVkybS1VdEtiTEgwTmJsd0I1OEZDMVJ1cUFWM0hzZG5LNG1LWVJDTlBZcUpsNlBkVHlBMEhBcW01ckhmQjY2SnVEYnN3TkgzS1B5c203RmhhbWg5UWNOanFzckx0QUlLbVlqYUZiT0lFM2toNGpSenZSZTlXcUFvNWctdUlUNHVmX2lMYkVicDBIclFCLVBJT0pnRGFwWQ?oc=5",
+   "summary": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 LiteFinance",
+   "published": 1796893513,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "1874efdb055ccd62",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8730ff9bdd50b06": {
+   "title": "Chainlink Integrates with Polymarket to Support Prediction Markets - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVjc0elluZS1LLTZ2NFJzbG1rd3V2ODVvMXZ1NVNHQklOdHNPX0RjNUlhdzVBTmdwbDZ0S29lbXdUcTM4VHl6SXp4a0VaaW1sbE1DN1ZkNllyQ3p5cUxzd0ZOYU1WTUVfeF9NSGNRQ3Y0RTdsVzJNdGp0eWJfbkk3Q3VPZldpWXhfUmZrNGtMWmpBdWpVN0lTVnpB?oc=5",
+   "summary": "Chainlink Integrates with Polymarket to Support Prediction Markets Crypto Economy",
+   "published": 1796936037,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796937054,
+   "id": "b8730ff9bdd50b06",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2841971369df61ca": {
+   "title": "Sen. Cynthia Lummis Introduces HOLD Act Requiring Spot Crypto ETPs to Hold Forked Coins for 180 Days - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Jc1JyYnBLb0JyOHloTG9Ydjg4aWdKQWozWXJjWGxKMWlYd0FCa1dkXzM1VDdPdHh4dk1mTW1ZVGJmXzNLSDFCZy1taDB6UktQbnROdg?oc=5",
+   "summary": "Sen. Cynthia Lummis Introduces HOLD Act Requiring Spot Crypto ETPs to Hold Forked Coins for 180 Days bloomingbit",
+   "published": 1796936684,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796937054,
+   "id": "2841971369df61ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf68d2821f7878ef": {
+   "title": "The Fed Just Hiked Rates Again. Why Fear Hurts Small Businesses More Than Loans - Inc.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXB2VlZ2LVdlbzhMU3RDVS1mMGk1RDczNHVLQ2lPaUVrU0J4M1dSMTNVTHlEZFMtM2k4VG1NekFuWVZUZmR3bXltcmRRV2I1YTI1QURjR3BtZGRPRjM0Q1BqYkE2R0hMWF96LURKLWRvanIxaEZ6bExXbHM2eWV4VGNlV2tJYVlTQ3FkbDdvcXRKSXNlOXJUXzhaTXY2b1JWeHpN?oc=5",
+   "summary": "The Fed Just Hiked Rates Again. Why Fear Hurts Small Businesses More Than Loans Inc.com",
+   "published": 1796936655,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796937054,
+   "id": "bf68d2821f7878ef",
+   "score": -0.537,
+   "words": [
+    "fear"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
