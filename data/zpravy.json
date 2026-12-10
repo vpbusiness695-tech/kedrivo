@@ -1,109 +1,5 @@
 {
  "articles": {
-  "094e5d88ac2b52aa": {
-   "title": "Figure Markets $192M Bond Backed by Tokenized Auto Loans",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/figure-markets-192m-bond-backed-by-tokenized-auto-loans",
-   "summary": "Bloomberg called Figure’s planned sale a first for the asset-backed debt market. Hastra outlined how Agora’s next securitization would repay an onchain lending pool.",
-   "published": 1796765694,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796766067,
-   "id": "094e5d88ac2b52aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "404692f32937d612": {
-   "title": "Broadridge Pilots Tokenization of Its Own Common Stock",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/broadridge-pilots-tokenization-of-its-own-common-stock",
-   "summary": "Broadridge’s transfer agent keeps the official shareholder register. The company says shareholders keep their voting rights when their shares are tokenized.",
-   "published": 1796765619,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796766067,
-   "id": "404692f32937d612",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "743e9143a9c82cc3": {
-   "title": "BitoPro: Hot Wallet (0x2DDB...AaD177, Ethereum) - Arkham",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUVxRjFoQXN0R2sxNGppTGJlN2NSMVhYZkRFR3BXQUx1MnBoeS0zUDJoSU1FVVI3N200YTJqa2d5X1lpckFkQzB4V3dmaHZ1V2ZjVTJTaDFGYkFNS1NzNVFGVkpPeThQb1FxZk4tUW5MLWJ6QXMzc1Q0cDVpbVpTMFN3?oc=5",
-   "summary": "BitoPro: Hot Wallet (0x2DDB...AaD177, Ethereum) Arkham",
-   "published": 1796765662,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796766067,
-   "id": "743e9143a9c82cc3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e55a7dc4c6bb101f": {
-   "title": "Nvidia Stock: Hold Your Nose and Wait. - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5",
-   "summary": "Nvidia Stock: Hold Your Nose and Wait. Barron's",
-   "published": 1796765760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796766067,
-   "id": "e55a7dc4c6bb101f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ccf10e4923a7e034": {
-   "title": "Stocks Bounce But Watch These Levels With Fed, Nvidia News Ahead - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5",
-   "summary": "Stocks Bounce But Watch These Levels With Fed, Nvidia News Ahead Investor's Business Daily",
-   "published": 1796765520,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796766067,
-   "id": "ccf10e4923a7e034",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "afef53deee942d9f": {
-   "title": "Fed on course for holiday hike: 98% chance of December increase - Kalshi News",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tYW1OMVdlOE91NVRwRmNMVWZYbGt5a0FGSERxR2dRNjA3b2ViNTZxeXRBV3lYUnFENUo3bkZCQUZVT2lBU3R1WkZxMy1XWTNHRnV0THlLalhxOVA1emRiYm9aZw?oc=5",
-   "summary": "Fed on course for holiday hike: 98% chance of December increase Kalshi News",
-   "published": 1796765889,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796766067,
-   "id": "afef53deee942d9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "332d4c3468b53823": {
    "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
@@ -123,23 +19,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e650c07b9491cdf": {
-   "title": "0x31ce...D9360a (EVM) - Arkham",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNczlWT2NuLVdzeVJHalR2SkRyNW91Y1ZMb040a1hxSzNfM09pWGRDbU93Nk1FeHBaNVVzYjFQWm5Ld1lVNV9veFlJdHhCRGdVN0kxamxGTGxnQ0JiekpEemh1WU1iaWdsRUlKNlBGNWE5MzUyc21td09VRDRrVEtaeHJn?oc=5",
-   "summary": "0x31ce...D9360a (EVM) Arkham",
-   "published": 1796765663,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796766665,
-   "id": "0e650c07b9491cdf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -555,23 +434,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c5098541b1eec847": {
-   "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHBBZVY4RHdxbFFBcUw0Znl4dWM4ZW9hRGNBdHZ1TTNzNkc3X2luQVJJOE9aUW05aFBEaDBzQWNaLU5RR1pKVG14Yjd6MURkYnVCS3RSbk1mYWhFbUFXTW1YSC04TEFnQUVGRjEtckgyQmxTYVBHQTdwRUl6cEowNmFfTnRJVFdkNm43UjVIUE1BelVEM0ZudThYUGU1X2VEQnZ6R2Zn?oc=5",
-   "summary": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market FinanceFeeds",
-   "published": 1796765997,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796768458,
-   "id": "c5098541b1eec847",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3282722333a618d6": {
    "title": "US stocks rebound ahead of Federal Reserve rate decision - Anadolu Ajansı",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQnpqdVRtTUhYRnU4OFVuZWY1SnZPODQ3YjB6TGRQMy1fQjhWak9oOWRwVWVVaHJsMmh4Nm5ONE90aDROc2xTYnNwZnZHR0M1SUU5OWtIbFhZbkw1MWxCenJCVGpGV2JCd2UzZ2NwYmV1Y2pqOWs3Vnh3UFNpWkdndVMteFcyWWxyTkw2SnpoWXJEWFdxbUtRTFdPcVowdw?oc=5",
@@ -968,25 +830,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "95afabefb816a0a2": {
-   "title": "Ripple Price (XRP - USD) price chart - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iTWpvZ0VTbVh1Q1c4X3EwM2pMNVBsS0JiZVEtT2dBeFhVc1owaVAwNFp4eE1NRkFkNmdzYWtSRXZ5cWdSV3lyMHRTc1hWOFVmUjhXY0dJN1JncXp2QmhXTTFfRk4?oc=5",
-   "summary": "Ripple Price (XRP - USD) price chart Business Insider",
-   "published": 1796766018,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796771450,
-   "id": "95afabefb816a0a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9756293a8c716dd0": {
    "title": "Why Meme Coins Can Rise So Fast - FinancialContent",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQnB0OTkyVUtmaVVJTmRsNmV6U2FQb3RwRjZPWlBoWllRZENDazNkV1l1Z09aNFVDREdaY0dlWkhqdjNXR3RFb1RlQ1NaVVJDNDI2eHJXanoyR19NY01mNDBWSTJpQ3ZOY1lTZU9rNEN3X3ZJQlFGWjRyT1liU1NwSnZ5b212ZmZiZmlxVFZTV3V4c3ZKbTJGS1h2SDVFTzgtMkVpWU5KNA?oc=5",
@@ -1083,25 +926,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a21d6984b309d27f": {
-   "title": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 - LiteFinance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGg5Tm1tMGZtbUZZV3BmVmFfRDc5M3RUZWI0SncwUDBDSlR3R3VIVkJPYmFlZFZyWTVIU2lURGU3d3R1X3NqMjFoVV9aNHdpYkVzVjFKcUhsU0VZcnYxR29BcTExSG5rUTFFdzd0eVhRLTZEb0JuelRMNmJidnJHVXoxYW4?oc=5",
-   "summary": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 LiteFinance",
-   "published": 1796765853,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796771450,
-   "id": "a21d6984b309d27f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d0b6c17aa677c584": {
    "title": "SEC floats changes for broker-dealer rules related to crypto - American Banker",
@@ -27432,23 +27256,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1a522e6bacb5ca88": {
-   "title": "Cluster Protocol Price (CP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Y1k2dElPMFNzTy1vSlliTHhaZXVneDdjOU1VRGtkaXVjUTJpRkdGekpvZ0NBbHozaE10UElEdUhMSU45Y3pyZE9PRHdjUERESVRvR0p0eU1laWkwZ3c?oc=5",
-   "summary": "Cluster Protocol Price (CP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796765700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796847657,
-   "id": "1a522e6bacb5ca88",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
-  },
   "907a87982d8eaf25": {
    "title": "United States dollar - Litecoin (USD - LTC) price chart - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13cU5PdjIzMXVxZ1dyV1I1NDBOdFhvSEFaY2YwN3M5dUFHNVBCcTVUeFJoTFRPMFFSV2VOU19WZUlNNHdLQkF0ZjNUb2lYUjF2Zm9WWFR5NEdVT3pGcENBNWQ3eHM?oc=5",
@@ -31196,7 +31003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "acc9426655fa9337": {
    "title": "XRP Ledger lending launch stalls after a bug that could double-charge borrowers - Startup Fortune",
@@ -38194,7 +38001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "18b5483adc0185b5": {
    "title": "REALITY CHECK | Ethereum Foundation Declares ‘War Mode’ Against Quantum and AI Threats - BitKE",
@@ -56156,7 +55963,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "b3391b5b6c599362": {
    "title": "Bitcoin Falls Even With Net Inflows Into ETFs -- Market Talk - Moomoo",
@@ -58942,7 +58749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "b63766ffc0da0ad8": {
    "title": "Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next? - 24/7 Wall St.",
@@ -60620,7 +60427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b62c0f1c991d0b50": {
    "title": "Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens",
@@ -60843,6 +60650,101 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "ad96dad222cc80ed": {
+   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+   "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+   "published": 1796938156,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796938864,
+   "id": "ad96dad222cc80ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "87445527ddb7e85c": {
+   "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027",
+   "link": "https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027",
+   "summary": "The proposal would replace a 500 million ADA cap that is already more than 90% used. Individual withdrawals would still need separate approval.",
+   "published": 1796938759,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796938864,
+   "id": "87445527ddb7e85c",
+   "score": 0.245,
+   "words": [
+    "approval"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6777f57ec7a12421": {
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+   "published": 1796938740,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796938864,
+   "id": "6777f57ec7a12421",
+   "score": -0.291,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cfcec5c0caa9aae": {
+   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ192aEE3RmFmSkFkLXF6Wnp5bUdIbjhzYVZld3Z3WUVKME1aRV9yZG5mMDZPUWk1WDgxVV9aMEJfdjFYVUtoY0V0YmxfcC1FckxkdFNVSmE0OHdpaGhXd21WSkNHYXNMaW9rTDdYam9mVG5Cb2N4a2NyX1U1RzhLLVFHTjBNRXZfWXg0a2gtNUNFYkZSMUtKd3d5bllDQzVuRFE2bFZyU0h2dFRuNVkzZngwbmNaZy0yeVk1YUJDQkNJOU9SUkZrUHY3NGk?oc=5",
+   "summary": "Coinbase sets January deadline for Bitcoin quantum security upgrades TradingView",
+   "published": 1796938156,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796938864,
+   "id": "2cfcec5c0caa9aae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "06a692a8231768a1": {
+   "title": "US regulators push ahead with crypto rules before Democrats take control - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRTBEWmxxRmNDeWJfNHpkdUJqcklFMnhEMHRLQmZuanNSTldoYXptT0phYWpCZEdfY2ZVanozQ0d5QjB6WWVqWHA2ZE1nUGhSWDVaVXlLaEhmQ0pGNkdhRkZLc2hBbDBMSkNnTFNnOEhySzU5OHB3ZlNnamlPWkNBa1NkYy1nT1haQWFFbEE2WlBucHNfc2xXazVKQkRvd2pHajFPcEVjb3JySGp5MF9LUFlfVXJ3TlVMZy1JcFVxTzN5THRxYUVqTkw4T0FlTTRJR0E?oc=5",
+   "summary": "US regulators push ahead with crypto rules before Democrats take control TradingView",
+   "published": 1796937294,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796938864,
+   "id": "06a692a8231768a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
