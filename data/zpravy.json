@@ -1,24 +1,5 @@
 {
  "articles": {
-  "904cc8c71450563c": {
-   "title": "Naira Crashes Against Dollar, Trades N1,387/$1 at Official Market, N1,450/$1 at Black Market - Business Post Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjFOeDkwSXd5Y0o3dERXenZMN080V285NTJsX3ZMbWIzVEV4Q2JWdU9zNjI3dklQWkF1dUh5bURvMlVqYjJBQlJaOTZJSW9YSjNjWFc4NmJiZ0V0ZHRZSXJOM1FaTjdtbmUya25NaXpXQUl6SlkwX0VpUDZWWUJCcThPenZYbGtfWnlQZUFVNWVIRkpJaGc1Y0doWlVwZ3VHTjNvVTdKX0xYWWl0MlBOSFU3V3A4TGNJRzYw?oc=5",
-   "summary": "Naira Crashes Against Dollar, Trades N1,387/$1 at Official Market, N1,450/$1 at Black Market Business Post Nigeria",
-   "published": 1796716731,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796716889,
-   "id": "904cc8c71450563c",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c6b5c67b65006fef": {
    "title": "Aave reopens Ethereum WETH borrowing with about 38,400 WETH of room before rates steepen - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2FUa3NGdGI2YllCWGNCdTFGNC1GY0RtWHpZaHZXbmtPc3Z2dFdnWmdmZHdUcWV6RUplVHBwNFJQbjlOY0N3OWxuMjF0bEhyZ2tVR1M0R3ljVEFocGNPVXhKaVgyWXBSNGFRaGxIMmRpOFhGTWQ0Qmx5VnVkdlltSXZxbUNrQzVjQm15V0cxU0ZIbU9JMHA4cWltdXNNU05YRUZ4aXczWmQ2QQ?oc=5",
@@ -28,25 +9,6 @@
    "kind": "krypto",
    "first_seen": 1796717464,
    "id": "c6b5c67b65006fef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b5397436ccf500d": {
-   "title": "Ethereum News Today: Glamsterdam Date Locked, Quantum Twist, ETH Price - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdHpXVXItQVVBSG9fVWdOQ3VOcXM4c3IxbFhIU1djZUJxbzYxckx6Y2oxTUlZNUlieWQyYndKMXFIUVlKNzRKckdHMFAtd2hDOGNwSFFMd0F3TEtkLUlLVzNEZzNPMGhMdEY2REJMWU5rZlVmOEtMcFhuX0w0S2VvcVdfNzZuMEFTZE9kM2h3MXJQRDBOZnY1Xw?oc=5",
-   "summary": "Ethereum News Today: Glamsterdam Date Locked, Quantum Twist, ETH Price CoinGabbar",
-   "published": 1796716800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796717464,
-   "id": "3b5397436ccf500d",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -97,23 +59,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "8765ae26124aaf0f": {
-   "title": "Crypto.com leads global crypto exchange licensing rankings with 30 qualifications, ahead of Coinbase and Kraken - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WUmgzNlMwVEFMSjJ6QzcxdVRQY2t2Q3cxS0h6Q2ctSHE0dnRub1o4QjlFck1ydlpNY3BJVjJ0S0VkOUVnX3duOVBlQ2Znb0gyRHRxd2hhU2NFSE4zN0NkcFAzNDUtaE5JemRYUlZEcWFVR2Uwb2J1akZ3bGg?oc=5",
-   "summary": "Crypto.com leads global crypto exchange licensing rankings with 30 qualifications, ahead of Coinbase and Kraken Crypto News",
-   "published": 1796716800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796717464,
-   "id": "8765ae26124aaf0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "4051a7f61bbaa4f5": {
@@ -170,28 +115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44d71b6302e7be7a": {
-   "title": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMEFTQjBEXzlCVk1BbnFEUVU5anA3VVRpcGRDdlZUUS1MVDcwTTRYd25aYU1WWWRxaUF4VnFETGt0YTBWb2lpQ1pMd1dNME5zWFFZX3RySDNaNjR5LVJ5THhPcXJ4STBXQjJFdmFxbmxSenMtS3hwYlBxTGhyZTJCVTlhRFJXS0FZZV9LQkgyWUJqSjFDZkVBRU9ZaFFaUGlqOWZueUZFbzRJZFNTRU40d0VFaFk0VXVna3dJakRQQ3hNSEZtdGdJc1BIbzZ6amcxcGNWRndBRWxLMzh6RVl3NHNRNE9TWmo2OXJnQU4zVQ?oc=5",
-   "summary": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events TradingView",
-   "published": 1796716620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796718672,
-   "id": "44d71b6302e7be7a",
-   "score": -0.966,
-   "words": [
-    "liquidation",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "6e72c6e08c77400c": {
    "title": "XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low - CryptoRank",
@@ -502,25 +425,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "3751c0c66f4ab7e8": {
-   "title": "United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOU2hsRXB2Y0gxbkl0WHFlOW5mSmlhcU1wQld0cHE1Q1RLNTBXS0xSVWcwSGVJWGVsemFRakRqLU5CVlhrRlhEYXoyRDI1WkZWUEtzS1FOTjRmOXBjOWl6bXQwZHBOTl9LSUtXRWdsNFE4NTZfUEpjTDVVa0hwY0JjZWVqMFQ1TnI3MnBGMGZHMEJRVFZzeF9YWjliWlNaZkMxR0J2cVZjSFZsTnE2TUpVSTVocVdBVzlqQ01jdVc3MmpSZ3NrVXhvVk15MGk4TFVrVHRBeE1GSUdCYWlDdXdTemRWWjhkZw?oc=5",
-   "summary": "United States Dollar Index trades steadily near 104.50 as anticipated Fed rate hike approaches www.tmgm.com",
-   "published": 1796716266,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796720486,
-   "id": "3751c0c66f4ab7e8",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "3b4b1aac3f84c3d8": {
    "title": "Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave",
@@ -1816,25 +1720,6 @@
     "recovery"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fb34d3bec1ee48f7": {
-   "title": "Buy Ethereum in Russian Federation | How to Buy ETH with Credit & Debit Card - Changelly",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50RUlFQ2I3VGl3VlMwanRmV0FMelBCRjc4S2RPQmJPdE9DUUR2UnFXSEZuaDFRSGZESjd6eHI4R2ttc3lvaHFF?oc=5",
-   "summary": "Buy Ethereum in Russian Federation | How to Buy ETH with Credit & Debit Card Changelly",
-   "published": 1796716874,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796725868,
-   "id": "fb34d3bec1ee48f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -8360,28 +8245,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f79e8e26e69c19a9": {
-   "title": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmtiSUVrcV9qeUxRUFFvX1ZGcXlaVU5rVlQ1VVNTdHVPaDVCM0NBUXhvZTgyQklHQnZjUkVGbURJeVBzWURvWlpnUnNuQlNkcDdLODZrVDJPT0Y5RlNISjFtYURCRU1kSHFXX1VocXA0OGloTVJwWkFMdC11UFpBM3hiRHBCSVc1cGRyS01KWUtnQUtWMnZuQQ?oc=5",
-   "summary": "Bitcoin's $5B Long-Term Holder Sell-Off Coincides With One Of History's Biggest Liquidation Events Yahoo Finance",
-   "published": 1796716620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796742660,
-   "id": "f79e8e26e69c19a9",
-   "score": -0.966,
-   "words": [
-    "liquidation",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "15fcfda69e9afa8b": {
    "title": "Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch",
@@ -18269,25 +18132,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f2ae76048fe56019": {
-   "title": "Bitcoin’s Early Wallets Move: $879 Million Transfer - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVkZvREozZVVydnloXzJOZHE2RE9ETnFQQnRVZEVQLWljbjNSVlhTTjNLUklsS0s3Y29pR3NxZUhLYVZ5S2g3Y0VZZlFobERfMUt6UTduckJGUE1xUThOTU00ZFJwY2R0czRlRmdDZTY2YkN6aFNVb0tTenhOZlFEQVBQX3c3UTdTRUtfcVdiWDc?oc=5",
-   "summary": "Bitcoin’s Early Wallets Move: $879 Million Transfer Koin Bülteni",
-   "published": 1796716540,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796766067,
-   "id": "f2ae76048fe56019",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e55a7dc4c6bb101f": {
    "title": "Nvidia Stock: Hold Your Nose and Wait. - Barron's",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5",
@@ -19387,25 +19231,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "13e8e6c607ffbd71": {
-   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
-   "summary": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel Blockworks",
-   "published": 1796716812,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796769071,
-   "id": "13e8e6c607ffbd71",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -20999,25 +20824,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7aac0281285a2808": {
-   "title": "MASSIVE: Ethereum launched a new quantum-resistant testnet today, which is now successfully finalizing blocks with over 65,000 validators. Crypto is winning against the quantum FUD! 🚀 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmhIVE5iVXMzWmIxeTI3U0JwN1pCWlA3bmhZdnROU0hDMnlIZDNwWnNJOXRFWmpsQVUxb2pkYmYtZ2ZRU3BXSW9lV2k4SzZ6Wm9rOHN5TzZjSmdUT19CN0JTUXhiNjB2YUpncVBUdFRuRXlDR29OZmRtUXBRYTVIR2sxQ0dwNXIxZ0JtaTEtSl9nYVJqWm81cE51SFFQVl9xU3FfWlpoQmQ2WU1jeWoyX0xVcXVwWGREZWpMbDUyMk8?oc=5",
-   "summary": "MASSIVE: Ethereum launched a new quantum-resistant testnet today, which is now successfully finalizing blocks with over 65,000 validators. Crypto is winning against the quantum FUD! 🚀 Moomoo",
-   "published": 1796716800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796775655,
-   "id": "7aac0281285a2808",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -37222,7 +37028,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7bcae6d09a50eeed": {
    "title": "Convert 1 AVAX (Avalanche) to QAR (Qatari Rial) - Bybit",
@@ -44271,7 +44077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a178b0df069254c6": {
    "title": "Bitcoin Goes Over $51,000 Ahead of Fed Decision -- 2nd Update - Moomoo",
@@ -61084,6 +60890,88 @@
    ],
    "coins": [
     "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9b1626c41020974": {
+   "title": "1inch Says New Router Beats Old One on 81% of Swaps",
+   "link": "https://thedefiant.io/news/defi/1inch-says-new-router-beats-old-one-on-81-percent-of-swaps",
+   "summary": "The aggregator rolled out Pathfinder v3 after testing it against the previous engine on more than 500 million live swap requests, alongside a redesigned swap screen.",
+   "published": 1796889600,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796889690,
+   "id": "b9b1626c41020974",
+   "score": 0.38,
+   "words": [
+    "beats"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05799d84557e58b0": {
+   "title": "Bitcoin Price Recovery Under Threat: 17 Fed Officials Expect More Rate Hikes",
+   "link": "https://bitcoinist.com/bitcoin-price-50000-fed-rate-hikes/",
+   "summary": "Bitcoin’s recovery around $50,000 remains fragile after the Federal Reserve raised rates to 4%–4.25%, with 17 of 18 officials expecting higher rates in 2027.",
+   "published": 1796889208,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796889690,
+   "id": "05799d84557e58b0",
+   "score": 0.678,
+   "words": [
+    "higher",
+    "recovery",
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfa18bca5bb51a1f": {
+   "title": "Bitcoin Realized Price Splits Underwater Sellers and Long-Term Buyers - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXFmYldVMTc5V1BJbjZjTHJIRjhRajFyZmR5LXN2alZvcHpYUWd6aTl5dWNiVnlVUUhVZUtiMUZoUVNhSXdHVFpCQm1Odk55SDFvUzBSNFlmbEJDeFViTjYwdGExbzQ4MHNTdHV6ZHotbmhiQVpkV0gwMTkwVGV3bWRJXzBQdS1qN3pqb3FiU2wtODdDdVM0TERGWWljb1BXVnhMTHh5WDY?oc=5",
+   "summary": "Bitcoin Realized Price Splits Underwater Sellers and Long-Term Buyers StoneX",
+   "published": 1796847063,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796889690,
+   "id": "bfa18bca5bb51a1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de8b5e57be89b0a1": {
+   "title": "Solana Foundation Has Set Up a Post-Quantum Security Working Group - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcnM1N01vN0kzSHE0NmtVVDd1enRjeVI5S1I5cC0ySFlwNjVYMnYzSGxQUVVDRThPV2VkNFc4dVhEek1xTzFEcUIzN0x3cTJrczFzVmFuTm41M0drRkFnZjVrbkdWQmlYbEVKNnp6bmVIX3FKUFA5TEQ3SVdGNC1VYVZHRkVDcjRwN1l0NDlTbnVwaGdVeG9V?oc=5",
+   "summary": "Solana Foundation Has Set Up a Post-Quantum Security Working Group Incrypted",
+   "published": 1796888832,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796889690,
+   "id": "de8b5e57be89b0a1",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
    ],
    "macro": false,
    "crypto": true,
