@@ -667,25 +667,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d3fc25c9005542ec": {
-   "title": "Ethereum (ETHUSD) Faces Downside Pressure – Analysis –08-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSnAyZFB1akR1T2VLdmZnOWhPS3Jpdndqam1pNWdyLU9ma1ZfS1RXX2gzaUJiRlRIRDk3SUtNRmFXWEctbDZ2TndpQnVyd04yUktTWWNabl83S05IdnNGY0xSRWhWd1hYT3U3V0g4WEpudXh2Q09jNWFOcFVyTWxUSFJ6dkVfTTZzQ01MU2UzcDFva1ZOMGdnUnpzYjJtZWVjeEdMdVpyXzZyVFFtakx4OFYxTVdPMXFqTTMtRHBiWGx1VlBkQ0xPQw?oc=5",
-   "summary": "Ethereum (ETHUSD) Faces Downside Pressure – Analysis –08-12-2026 Economies.com",
-   "published": 1796698230,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796705459,
-   "id": "d3fc25c9005542ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOVZ6QXJLOE52bVBlM3VGemxmS2NLOXNsT0djZFFLTVh4cW1tRng4dkRtVHplYVpwWHZsTE5pRUxxUGNkSXYxN3d3clB5VTRoRVZsbjh0RHgzUHQzdURnRUxVZHdMamV1X3hOM1FZdEZscGl3RFh5VmhlR1NtTkxvbEl1STVMUHdxZ0V3Ui12ajNaQkRRc25CSXI2UUh5VGlJMWNtRUc5UFpBV0otcTdETnZxclNRMTNEeFJaZVFBcGl2UQ?oc=5",
@@ -1696,25 +1677,6 @@
     "loss",
     "recovery"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bbf52c1aec32d43e": {
-   "title": "OKX Founder Pushes Back on Bitcoin Proposal: Redistributing Old Coins Would Undermine Trust - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1ZlYWhiVWpUR0pYeG1GSm1QY3hxY2J1WklhWUFheVlna243Y2RoUlJKZC1FU2liekhSNUh1Qi14ek5WRlFDTXhuSS1pM0NFX3Rxb3NQdmJmZG1kRXBHa1lXQ1prNHdabmw1X2lCVXN1M1IzN1c1UHFXRTJOQ1pRVXUzTXh5WjlaX3F0akpLOWVJTWh3X0Y1bF82Q0l4QlFYTVktZXhoelRyS0MyUzJvNjdHWU5temc3RW9JVjh4M0UxOW5vNnJrQQ?oc=5",
-   "summary": "OKX Founder Pushes Back on Bitcoin Proposal: Redistributing Old Coins Would Undermine Trust Koin Bülteni",
-   "published": 1796698213,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796710259,
-   "id": "bbf52c1aec32d43e",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -51163,7 +51125,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b4973342774717e7": {
    "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - ABC7 Chicago",
@@ -59841,7 +59803,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9a157d695c2b2fe3": {
    "title": "Opinion | The Working Man’s Interest Rate Hike - WSJ",
@@ -61609,6 +61571,100 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "ffac00ee389af68e": {
+   "title": "Ethereum Foundation Drops Poseidon Hash Function in Post-Quantum Shift - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVENhTnZEUXc1V2llZ0NIYU82TGhNVnJhZ29QUkRlZ0dxSG5rMUhUTGU0VVFGd2xtTmxmdHh3WUVYZGRRakF0R0REQTJGUjJmaU1VdXc0THBmMFVNTFJhQTJsLUdfZzQtc0swXzdqeTZ3djRDdl9LQWpFNVpqUGdyWTBPTGN6dEVGblZTWEZFX0NVekE2NVBHVUNoNVVqcTlfZEx4QjBMYzZ5NFFTRnNtVXVB?oc=5",
+   "summary": "Ethereum Foundation Drops Poseidon Hash Function in Post-Quantum Shift CoinMarketCap",
+   "published": 1796862995,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796871053,
+   "id": "ffac00ee389af68e",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d511d5baac93dba": {
+   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnNia2J0cHh3R2pqWHJKOC1kU0F1VzZfcm9SbTFmazdVR0tLa0dRYXpmc3l5THlfQi1SbjVxLWxiV1REcGFNNm9hbGRTcGp0amFpZDlwY21yaWQwZzY4RHo3Zi00aXp5LVl5RFQ2Z0JaUlBkalBGdjVnTHJ3ZFpoWFdnRXFFaU5pLUlUUEp1dTJxY0VxT3NaRHZZbnJuZWRSYUs5YWNETFNtUkJUTEhMTWFJWHQ4dHdZQmFR?oc=5",
+   "summary": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil Morningstar",
+   "published": 1796869964,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796871053,
+   "id": "1d511d5baac93dba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b0c205e3396057f": {
+   "title": "Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut - SiliconANGLE",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnotZDIxNV9BbVp1a2xkeGVOTmNzWk5YMlRheDlHNVlJRWRISDJXc2RKQkhOSnFzZzV4ejdadjVoSjVLbXJOQ1hzM0hvUEdHNDI1V1pieDRsSm1oZWFTRTNmU1JkeW1QRGRDZy1qMXFKY3BETnRFLW8yaWdDOENpSGlNVGFsenh1TzlfaVBzb3ptWFd6Z0tuSmlIdnZSa0doZEdUUA?oc=5",
+   "summary": "Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut SiliconANGLE",
+   "published": 1796864280,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796871053,
+   "id": "3b0c205e3396057f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d9cdfede72fb9f1": {
+   "title": "Federal Reserve raises interest rates by quarter point to combat inflation - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjlQXzlKTExPVDBxNGlZb0RDbDRGV29RV0d0VmhjLXlEbjdSTE5T?oc=5",
+   "summary": "Federal Reserve raises interest rates by quarter point to combat inflation The Hill",
+   "published": 1796843040,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796871053,
+   "id": "1d9cdfede72fb9f1",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a1bfd5ac6ebd5a67": {
+   "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamJQMmUxRllpVHR5VDNGbE5FdTFEUVZNaGlNUE54TUkyeHA4NkRsaXd6RXVSQkNHTE5xajk5a2tWTGRYVE9tOFd4c2NyWWxLUEZTeFUwamxvSUZubkd2QThkZTN3amtMUlZLRnZ5eFB4NFZTUXVvb04yemRfaDR0ZTVDTzdTZlItWlhCMlNIaWFsVjljYkhCaXVaR1kzdTlMYWp2THlhbW8wV2pl?oc=5",
+   "summary": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts Fox Business",
+   "published": 1796856132,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796871053,
+   "id": "a1bfd5ac6ebd5a67",
+   "score": -0.0,
+   "words": [
+    "rate cuts",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
