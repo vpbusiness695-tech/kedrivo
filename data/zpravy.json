@@ -1,49 +1,5 @@
 {
  "articles": {
-  "f1eec8a3cdf649da": {
-   "title": "Top Altcoins Price Forecast: Seller dominance puts Ripple, Cardano, and Solana at risk of deeper losses - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbmdoRExwdlUzckRWTTNRVEFqSG1PRVpWaDNCMXNDdXhaNHlPYjlSNFNZNl9aX3UySHFEdmRGdXpUeTB3T2dwRXM3VHdMcXZfdEJBTW1Zd1ExTmk3RVJuZGltM1hnQ0ZXaHZ6RkhMaEFzMWgwUkFpdEpha0o5OUFuTFZ0aTNxUmV2OVVrbmxfd1JLbFRvLTJ5Si1rUE5VR1BZaGVFb2tualJ4SUg0Q1NrUHo2TktSY2lzLVhCZElxc3NJQnN4dUtfRU5RdWFYOEJ3OXdNRW1EOFNKNDE5Z2ktd1ZsV1gwUDhrNXMwNXpGMGgtMUxqSjJEMEM0OA?oc=5",
-   "summary": "Top Altcoins Price Forecast: Seller dominance puts Ripple, Cardano, and Solana at risk of deeper losses www.tmgm.com",
-   "published": 1796704102,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796704273,
-   "id": "f1eec8a3cdf649da",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f157980928e36c40": {
-   "title": "XRP and XLM recovery: Ripple and Stellar outlook as firms fast-track post-quantum security plans - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQl9TdjJvcXFMODVtM2FrNi16X0RILV9TckNPZTIzQ0x4aFM2bExwaHllbzVxelV4RVMtdXlWV2NYWnhudWlfX3MwZzZWcnh2b29QX0ZiU2w0eGZaN05zalJpN00tYVVjT1VYWkRRWDNxczNaWDRzZmhZWkhiUUpyeE12UzlHVHE5UVVrdkptblRJVTU3RzFrOG9FdkJLVno4Vi1saWRIbDRPck41NmROUFVYSHhudEZ0S1o2dFJjQlpIcXRxY2NEbUpiLWlZT1JVOEVDeEgtM1U4MUxVbmFvXzVYZEM1UFQtSXFudExhQkwwTUU?oc=5",
-   "summary": "XRP and XLM recovery: Ripple and Stellar outlook as firms fast-track post-quantum security plans www.tmgm.com",
-   "published": 1796704105,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796704273,
-   "id": "f157980928e36c40",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "bdd9d7a5b2bac964": {
    "title": "DeFi’s Total Value Locked Falls Below $60 Billion",
    "link": "https://thedefiant.io/news/defi/defi-s-total-value-locked-falls-below-60-billion",
@@ -726,27 +682,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2998caeaf7fd102a": {
-   "title": "Tornado Cash Users Pull 34,900 ETH After Ethereum Foundation Warning - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQkJTTHY2dzVxdVhCenY2N2tUU09SYjl2LXAwVGRfWTZXRW9IczVCWkR3THdPdUhGX1FfUmNOMm5DanJvb2VISXZwQ2lwUGF3eVhsS3N0cXB3TVlPNGFscU0yRy11dGtjN3VSSjRla1NqVVp4NG9WWTZiT0RCWDRpcnlrUldBd2hsOHFiaVNmYkxZZEk5S2gtc1lVVk95SEhRSnZrbThHRE1CMmZqdTRTX0xn?oc=5",
-   "summary": "Tornado Cash Users Pull 34,900 ETH After Ethereum Foundation Warning The Defiant",
-   "published": 1796703780,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796709469,
-   "id": "2998caeaf7fd102a",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9a40f5c0556e112c": {
    "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - www.tmgm.com",
@@ -4827,25 +4762,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "23de4bc6b04c61e8": {
-   "title": "Binance Breach Spurs Post-Quantum Push - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWtwMV9EYlpwZXZ4dFlmV2VINFJRV2JlTjF5WUJEV3BBQjhhTm53U01HcHFQbzlsSl9YMUg1RGhiX2d4R2NFbVdwYk5YQ25UTzRJR1VBeVFDMVowT1RZclFTRTI3WGw3SUdvUVk0cFoyVzc2NmwwZklMLS0wbS1Ob1V3SGRSVFBFOGp6N3Q0Z1h6Zw?oc=5",
-   "summary": "Binance Breach Spurs Post-Quantum Push Briefs Finance",
-   "published": 1796704080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796725868,
-   "id": "23de4bc6b04c61e8",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fb34d3bec1ee48f7": {
    "title": "Buy Ethereum in Russian Federation | How to Buy ETH with Credit & Debit Card - Changelly",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50RUlFQ2I3VGl3VlMwanRmV0FMelBCRjc4S2RPQmJPdE9DUUR2UnFXSEZuaDFRSGZESjd6eHI4R2ttc3lvaHFF?oc=5",
@@ -7590,25 +7506,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d376f9e9f0f5782": {
-   "title": "Samani-Linked Wallets Sent $53.1M in Solana to FalconX in 10 Days - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsTjdheEQzYVAyNGJZWVpFN2kyclFXUENSVk1JNFJYWU01NFFGc2xES3FGS3BBQjRXUGZqZEZXUEVEd2lSQVhrcHQtQTliSEtFSmtyTjBHbG1qU2JnRFQtWVdWUUtCZ0t3SzROTzlGSFBkTS1BMkE?oc=5",
-   "summary": "Samani-Linked Wallets Sent $53.1M in Solana to FalconX in 10 Days Altcoin Buzz",
-   "published": 1796703914,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796733072,
-   "id": "5d376f9e9f0f5782",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -29118,7 +29015,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "e84041f144d33456": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
@@ -55190,7 +55087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "503fcb6f49947c92": {
    "title": "Is 20,000 XRP Enough to Retire On by 2035? - Yahoo Finance",
@@ -61932,6 +61829,42 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "362818c1a536f39a": {
+   "title": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 - PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FempoNVYxcFJQY2MyTXNFd2RwaE1JckF4VUY3MUZrbVJmSXNKX1BrdU1wamltZFBBa0E3RHJ4Z2lnandUOFFZcEJ1eFZwMThiMkRvTTlGQmVTcENrRlBSeGJJVFNwVlRtU1FKYWZPVEpNU2pZU1BSZHpjbw?oc=5",
+   "summary": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 PRESS Insider",
+   "published": 1796876700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796877037,
+   "id": "362818c1a536f39a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ffb81f11a9fcf6fc": {
+   "title": "Lummis Proposes Limits on Spot Crypto ETP Hard-Fork Asset Sales - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xaVRLM3d4d05ZbzNxWlBMT0ZHTnhfNFJSU0p2U1N6YlhTdjZFcF9Xc0ItQklzSkdQTkZ6cjJxSTgxMnFrbHdPT1F3X19fcW5ZeVluWHVuaWVTNlE?oc=5",
+   "summary": "Lummis Proposes Limits on Spot Crypto ETP Hard-Fork Asset Sales www.tokenpost.com",
+   "published": 1796876100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796877037,
+   "id": "ffb81f11a9fcf6fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
