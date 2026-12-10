@@ -1,41 +1,5 @@
 {
  "articles": {
-  "b15b128aff547969": {
-   "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-   "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
-   "published": 1796700163,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796700673,
-   "id": "b15b128aff547969",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69eec55c5a5aa633": {
-   "title": "VASPA seeks end to overlapping crypto regulations - The Guardian Nigeria News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm9UZFFJcndjbTJueC1hNV82bGxNRGNhRC1OZVptV3VlOFdZOWY3aFF4V1J5R3lDUVN6T25ZdUtxM2N5Vkk0OUV1RkVoRC04MWw0TkJGRm1YUzdDVkNSek10aFNEMkdtLUhjOEtaRzVFRmVWanc4cmRmeXpQUVhUVGo5cUNZdGhnakVjenc3MkdKUQ?oc=5",
-   "summary": "VASPA seeks end to overlapping crypto regulations The Guardian Nigeria News",
-   "published": 1796700149,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796701258,
-   "id": "69eec55c5a5aa633",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5e7f37b0469a374c": {
    "title": "Bitcoin Bounces Above $47K Amid Fear Index Crash - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tYTRzUk1DdUw3Wk1Wcklzc25ZUlpELU1HcTkxY3RVNWZpSmhHeEtiVHczWVBxRzVrSW9oVFg0NTNRUkxDdlg5eGl4UUhGSnZOdDRZZFA0WVJyNGxiRVkzUEJ0cTZrdmQ2czQzanRLbHV0MVpOLWhEV2N4al9lc2s?oc=5",
@@ -29685,7 +29649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "987a7ecf1a292ab9": {
    "title": "Indian shares inch higher ahead of Fed rate decision - marketscreener.com",
@@ -61770,6 +61734,73 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa336ee76e7c14bf": {
+   "title": "Bitcoin muted at $46k with encryption upgrades, Fed in focus",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
+   "summary": "",
+   "published": 1796743755,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796873470,
+   "id": "fa336ee76e7c14bf"
+  },
+  "0365b385e8fd2304": {
+   "title": "Bitcoin Will Underperform Ethereum, Solana — Standard Chartered - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQk4xamFsekI5LVlWcklnTXJYMmxlOGY2NERVcEJORVVVVmRjbm9lZ0Q1VUxTa1FzV0I4cGlYSWZRRWVwTmhwU2lIMl9mRkZyN3BiR1NtTlhsMWZnOTZVNjFhSkRQT1pFX2NCNV9RbTV4ZGJDZXZHQ0h1WE8tNVJ0S0xkT2xSR2llZzV3NlpBaw?oc=5",
+   "summary": "Bitcoin Will Underperform Ethereum, Solana — Standard Chartered CoinMarketCap",
+   "published": 1796866969,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796873470,
+   "id": "0365b385e8fd2304",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa1e2ee871fd7d96": {
+   "title": "House Passes Bill Restricting Stock Trades by Congres - NVIDIA (NASDAQ:NVDA) - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFd2S1NFVDN5Z0JPUDhodHJNWnBSZXpjZXJLSlFrMFc3Yy1kS3ZldjJWbW85OUdTNG1NMXZoUjJ5UURmazNHcEFBQ2VhM1JIRUJwcU9TUVJRUW5NV25Sbk1keWZBYXBHemRMTTg3STVBd0t1RXU1UUpqeXhNUk4zV2dOOGJqaUJxX1hfcDRka3RqX1gwQmVqaTVEc3pIai1WVjRsNldWYXdCSEN5S3F2SXdweEtneDE3bnZvM1ZfSHJaekk?oc=5",
+   "summary": "House Passes Bill Restricting Stock Trades by Congres - NVIDIA (NASDAQ:NVDA) Benzinga",
+   "published": 1796871280,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796873470,
+   "id": "fa1e2ee871fd7d96",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "444c0c0c1317e897": {
+   "title": "US Fed lifts interest rate with more rises to come - World Socialist Web Site",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jbWNUemRuemVka1MtUVRGU0NCdXNwTjJoUW5OUk1Cd1VKbUZ5RUxUbFB5djVMR3NEbkFUVUhKdmlReEtHOVR6ZUk2cmlRQW42QVAzdkhPc0piWG1sVlN2SU0wRkR0UkRB?oc=5",
+   "summary": "US Fed lifts interest rate with more rises to come World Socialist Web Site",
+   "published": 1796873010,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796873470,
+   "id": "444c0c0c1317e897",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
