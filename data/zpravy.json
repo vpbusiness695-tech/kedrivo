@@ -1,43 +1,5 @@
 {
  "articles": {
-  "ce509ab1fbf2ad52": {
-   "title": "Bitcoin Crash Prompted Four Firms to Sell or Hand Over 1,100 BTC to Repay Loans - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT05pTHFmdUF5UTdzdmpUYUkxSDZuNW5mdFJ2dlhLTnpHaTc0Q1RQRmNSa0U5U0twMk1Zc29LcDRwTDdiN0s2WmFkNms4RnlkQ0FyeEFhUnVuQURnQXpfOVFBZEx5cV8yaFh0UXhsb3dkeUxPTVZyNGRSc1lhdHZjT3VfSnBOaW4zQ2ZITDQwUTV4a3lvNWFjRFRuRmxBVEU?oc=5",
-   "summary": "Bitcoin Crash Prompted Four Firms to Sell or Hand Over 1,100 BTC to Repay Loans Moomoo",
-   "published": 1796708198,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796709062,
-   "id": "ce509ab1fbf2ad52",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "c156d963369a98fe": {
-   "title": "Morning Bid: The Fed after 'peak Trump' - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEenpzUGFqdVp0aXExUFpyWU9hcXI3MmJMQ2Q5bWtSbXg2YVdFdjJEVjF3QjZleGkxWlM0aUo2al9feU5tNTRhSlVDQWJZX2RjcTYzRXB2RmZkQ3FKR21iNGEyU1NkNVZYb1owUUdlNUtmNmNIeXlxY3NUS0ZPWVE?oc=5",
-   "summary": "Morning Bid: The Fed after 'peak Trump' Reuters",
-   "published": 1796708354,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796709062,
-   "id": "c156d963369a98fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9a40f5c0556e112c": {
    "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQkV4RnVKMnlPTkE1Q3ZpOTU1enZrNTdJLV9XVW9LYlVjZGdWaVFfdWxpRm9OWFVDZndIekdxekJUaHZ2b0Q2YUpXcVl6UkRjMG5rX1l0c0pVODVXQV9nNm1mZzVZa1ZZRVV2UmNTSTlCaFRXczZNZTdZNWx5dndPbWNDdEthNFl4Tm5LZTBJLW5JQTAxb0JGalpKQ01sWFY4WGxvMDdqVGZhQWxGZ1hyV3BKZklPVkw1TTZYRFNFX2paUjFjTWx1SkpESVZoSzlkN1U3NUxqWjg4RlBWdWJ5RGR3TWJqVzFpeEE?oc=5",
@@ -306,27 +268,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "82da24a294ca7981": {
-   "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-   "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
-   "published": 1796708400,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796710863,
-   "id": "82da24a294ca7981",
-   "score": -0.635,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9718515b24ea7bdf": {
    "title": "EOS Falls 16% In Selloff",
@@ -4484,25 +4425,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4cda7f629b5be8fc": {
-   "title": "U.S. spot Solana ETFs saw no net flows on Dec. 7, extending a second flat session; five-day flows totaled $1.5 million. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3hUamd4LW9qS1hjaFFCenlCUkV0bmZacndBeHdVcENtM1EzRDU2Y2FFU2FFREtvcWt2VWVSQUE5N0pZWi1HeXFFYkFvcVEyUTY2NEQ3WWswS2hsLV9Sd2tBS01JdUJOQWpaMFJSbTdpUTF3QlFsSkJaenBqS2xHRg?oc=5",
-   "summary": "U.S. spot Solana ETFs saw no net flows on Dec. 7, extending a second flat session; five-day flows totaled $1.5 million. Pluang",
-   "published": 1796708108,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796728257,
-   "id": "4cda7f629b5be8fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "996bb5bab96a9288": {
    "title": "FIGHT Price Forecast After a 20.19% Daily Gain: What Comes Next? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNlVLS1l6V3AwVXkzYnN2WmRwSHV3OWlqdnhmd2xxNWV3UXBDakVRUk84RzBrUTlBckVFUDN5Nm43ZVg0ZzVEbjJxaHFqSzdUUGpnbG5jSjZKRm00SnhrRmRGbVEtVHY5R3R1enVGd2xjNlkxTmotNWt3Z2wxUGJhQnVYN3pLMzZCWk9n?oc=5",
@@ -6093,25 +6015,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9e86d53d23ee4dd4": {
-   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
-   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
-   "published": 1796707920,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796732455,
-   "id": "9e86d53d23ee4dd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "5124931269abe7af": {
    "title": "Dogecoin price: Core pull request proposes revised time-adjustment warning - ad-hoc-news.de",
@@ -29502,7 +29405,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "60983ffb1f8486a0": {
    "title": "ES: S&P 500 Futures Slip as Wall Street Braces for Fed Rate Decision. Priced In? - TradingView",
@@ -36849,7 +36752,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ee961a54b72a33b7": {
    "title": "Pendle Adds Exit Caps to Limit Damage From Exploits",
@@ -40928,7 +40831,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fdb4352d47efe1da": {
    "title": "Polymarket says funding commitments exceed target amid delay report",
@@ -41206,7 +41109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "748402808099992e": {
    "title": "Is Litecoin Down Alone or With the Whole Market? - Phemex",
@@ -42146,7 +42049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "098ce8c039f4e974": {
    "title": "zerohash Goes Live With BNY as a Digital Asset Sub-Custodian - Wisevoter",
@@ -48322,7 +48225,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -48639,7 +48542,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "68149bed4f457009": {
    "title": "Google Says Hashing Bitcoin Addresses Offers Limited Protection Against Quantum Attacks - Wisevoter",
@@ -59174,7 +59077,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "49aff28259d56c10": {
    "title": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount - SuaraGarut.ID",
@@ -59702,7 +59605,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fff47c397410bc91": {
    "title": "Cardano Foundation Supports Seven Teams in UN Blockchain Accelerator - www.tokenpost.com",
@@ -60221,7 +60124,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "2a471105f4f3d5e2": {
    "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole - BeInCrypto",
@@ -61267,6 +61170,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "8f2581ea6f456d82": {
+   "title": "Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVBaYnliWGxybnJORGVZMS1IYVRXQlNBeTFtbm40RHlheTI4UklmdzBFSXNkX3R3MHJqSW5vUVZZYTBaNE01NVRWTW5BdWVlSkdxcWI2cmNzLW9MUnFxeFRkd284dGlWNF9pUnZIa2lNU0FfMVJDS2lkMUo1a0F5TTl3a2xSekFsLXc?oc=5",
+   "summary": "Why is Ethereum price going up today and can ETH reclaim $1,600? Crypto News",
+   "published": 1796880540,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796881258,
+   "id": "8f2581ea6f456d82",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89a7ab9e9a810cc8": {
+   "title": "Ethereum ETH (ETH-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TaE0xc0V3dUJaMVprb2VoSHNTaHRNSFdMWkMzTWctV0xIdXZKeVdBcjN4S1dhSjdVb3p6Nl9vd2JRaXJza1ZyOVJVUHpKbTNJRnZ3UG5n?oc=5",
+   "summary": "Ethereum ETH (ETH-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1796843228,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796881258,
+   "id": "89a7ab9e9a810cc8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a55e7f03e3e4a9d": {
+   "title": "Stellar Says Its Developer Base Ranks Second Only to Ethereum; Rival Tally Shows a Different Number - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sNzhUSmdnNHJENDRmdmpuMWU1VUtPMWFfYVNvQi0zcUEzUzhmNUd0SHBmZ0M2RnhZQlVaTHZJSnZsWV9QNUZsb3N0SXQxOUtoS2s2WDNfVk9ScXp5Q3FyNTRvbFpQUWNxQXJwNEZxbTc5NlZJVFE?oc=5",
+   "summary": "Stellar Says Its Developer Base Ranks Second Only to Ethereum; Rival Tally Shows a Different Number BigGo Finance",
+   "published": 1796880300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796881258,
+   "id": "8a55e7f03e3e4a9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "227cbd6f13e6f2be": {
+   "title": "Ethereum (ETH) Should Move to SHA3-384 to Last 100 Years, Buterin Says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqLTBvR0wybDJ1YmlTaVc3Sl9WMmswQ1FGdF9YWWdZVEN6Z2E1SUhaaGdBQXJBWFA5cDFiWjFha0RCQ1dGS2tabVJTX25HQjVNZm5jbXVpZlBaUQ?oc=5",
+   "summary": "Ethereum (ETH) Should Move to SHA3-384 to Last 100 Years, Buterin Says Cryptonews.net",
+   "published": 1796880855,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796881258,
+   "id": "227cbd6f13e6f2be",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d278ab95b53b7002": {
+   "title": "Chainlink brings S&P Global Ratings’ stablecoin peg assessments to Canton Network via DataLink. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTlXVkpSaVJWcEh0M0NVMjlNaGgta2thcWNxdzc1R1Nacmd5aDBvVWpOcUM5WTdrTU9EODVZWlJhVlRpcklBUjhrR3NxT0t1Sm5zWWYxMThXdnA4and6OTYwRGNvdWJsODVoZHJWelVVNm5vaHRwVFRUZ0RncnJmVmNNQXZBSjJNRUo3dEZuTQ?oc=5",
+   "summary": "Chainlink brings S&P Global Ratings’ stablecoin peg assessments to Canton Network via DataLink. Pluang",
+   "published": 1796867830,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796881258,
+   "id": "d278ab95b53b7002",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
