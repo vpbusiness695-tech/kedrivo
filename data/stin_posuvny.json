@@ -16,15 +16,15 @@
    "risk_usd": 19.89,
    "notional": 1597.93,
    "entry_ts": 1796936488,
-   "checked": 1796944262,
+   "checked": 1796944865,
    "reason": "„Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com“; sentiment BTC −0,21 (131 zpráv za 24 h); trend: cena 47 278 $ pod 50h průměrem 48 583 $; RSI 14: 34",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.03,
-   "last_price": 47155.3,
+   "unrealized": 3.3,
+   "last_price": 47147.3,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,65 +57,6 @@
    },
    "base_risk_usd": 19.89,
    "orig": "papir:45"
-  },
-  {
-   "id": 86,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1462.19,
-   "sl": 1452.9686291428472,
-   "sl_initial": 1477.8186291428474,
-   "tp1": 1438.747056285729,
-   "tp2": 1430.9327417143054,
-   "tp": 1430.9327417143054,
-   "qty": 0.5622324369204436,
-   "qty_open": 0.2811162184602218,
-   "risk_usd": 9.94,
-   "notional": 822.09,
-   "entry_ts": 1796936488,
-   "checked": 1796944262,
-   "reason": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,11 (52 zpráv za 24 h); trend: cena 1 462 $ pod 50h průměrem 1 479 $; RSI 14: 44",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.59,
-   "unrealized": 8.78,
-   "last_price": 1451.35,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
-   "fees": 0.613273,
-   "slippage": 0.245309,
-   "funding": 0.0,
-   "funding_ts": 1796936488,
-   "trailing": true,
-   "atr": 10.419086095231522,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.8 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.94,
-   "orig": "papir:46",
-   "tp1_ts": 1796943660,
-   "trail_best": 1437.34
   }
  ],
  "closed": [
@@ -5308,6 +5249,71 @@
    "gross_pnl": -10.73,
    "pnl": -11.7,
    "r": -1.0
+  },
+  {
+   "id": 86,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1462.19,
+   "sl": 1452.9686291428472,
+   "sl_initial": 1477.8186291428474,
+   "tp1": 1438.747056285729,
+   "tp2": 1430.9327417143054,
+   "tp": 1430.9327417143054,
+   "qty": 0.5622324369204436,
+   "qty_open": 0.0,
+   "risk_usd": 9.94,
+   "notional": 822.09,
+   "entry_ts": 1796936488,
+   "checked": 1796944262,
+   "reason": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,11 (52 zpráv za 24 h); trend: cena 1 462 $ pod 50h průměrem 1 479 $; RSI 14: 44",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.59,
+   "unrealized": 0.0,
+   "last_price": 1451.35,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
+   "fees": 0.8175,
+   "slippage": 0.327,
+   "funding": 0.0,
+   "funding_ts": 1796936488,
+   "trailing": true,
+   "atr": 10.419086095231522,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.94,
+   "orig": "papir:46",
+   "tp1_ts": 1796943660,
+   "trail_best": 1437.34,
+   "exit": 1452.9686291428472,
+   "exit_ts": 1796944380,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 9.18,
+   "pnl": 8.04,
+   "r": 0.81
   }
  ],
  "equity": [
@@ -6205,14 +6211,14 @@
   ],
   [
    1796941894,
-   2242.64
+   2242.17
   ]
  ],
  "next_id": 87,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796944262,
-  2242.64
+  1796944865,
+  2242.17
  ]
 }
