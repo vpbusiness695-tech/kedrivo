@@ -1,117 +1,5 @@
 {
  "articles": {
-  "2cec187a571a8653": {
-   "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
-   "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
-   "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
-   "published": 1796750469,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796751069,
-   "id": "2cec187a571a8653",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e69faab188364d84": {
-   "title": "Why the risks for a government shutdown this week are rising in Washington",
-   "link": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
-   "summary": "The chances of a government shutdown beginning this weekend are on the rise, meaning Americans could face travel disruptions, shuttered national parks and delays in getting benefits.",
-   "published": 1796751000,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796751069,
-   "id": "e69faab188364d84",
-   "score": 0.0,
-   "words": [
-    "delays",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f2fb264d337f93a2": {
-   "title": "401(k) Crypto Rule: What It Means for a $100K Balance - Coindoo",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ldU1FMUVpOFRseGVrYm8zdzFubDZGNlEyb2U1eGV5NllBOFVXSkJRR0o2QllXd19lek11eGZrU2xwWkZ5SUpkdW1EZ1lFRjdwbkQ1SkFQXy0ya2l3MWFtSk94M1hxLUhpcHZJNkxQNjEwVmZIQ2JiUG9R?oc=5",
-   "summary": "401(k) Crypto Rule: What It Means for a $100K Balance Coindoo",
-   "published": 1796750679,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796751069,
-   "id": "f2fb264d337f93a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7cee2db0f7fd290e": {
-   "title": "Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVU1aTVuTHFFMmZQeFFIY2RXLTZXSTVUNnNsSlhsblctYXp1SUlhZ09BUnBvdGo2dnliMDlMdU03ZGdtTEQ2Y2dJTm5UX1dvVllvbldtWTA0WExuYnlOa1h0eW5KQndoRTkwU1lNQWFEQUMxOGJEQVNrVWpQU3JmME9rYmZBUm12VlRScmRYUjJqOVVn?oc=5",
-   "summary": "Bitcoin treasury companies sell holdings to repay debt and fund data centers Yahoo! Finance Canada",
-   "published": 1796751000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796751655,
-   "id": "7cee2db0f7fd290e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e26751f35c815117": {
-   "title": "Bitcoin to Crash to $10,000? Coinbase Executive Warns of 'No Bottom' - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTdtNmRNbHpBRzZIQVk4d1JoelM1WlFINVZLYk9tVG5aalF4cUZsZ2dRdE94a25nQmdjbnpzaDdBQVZIMWwyWTBrUENDSnlZS3pUS3FOOEFYN01walQweWFnaFRFYnhVODZuZnJWbFRiMkhFb1AwRmg2Qm9HZVFOSFdUcWdqeW9Ra3F0ODlxN0RnUWJnYVpVWEN0NEl2b1k3d3AyeWV3QU1lRjhiTDJ6ZFVWYWRTSzdleUFZTDRhLXo2S2s?oc=5",
-   "summary": "Bitcoin to Crash to $10,000? Coinbase Executive Warns of 'No Bottom' Benzinga",
-   "published": 1796750658,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796751655,
-   "id": "e26751f35c815117",
-   "score": -0.975,
-   "words": [
-    "crash",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "e2de13d4ca43a4d9": {
-   "title": "US Finalizes Rule Expanding 401(k) Access to Alternative Investments, Including Crypto Funds - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xR21iYTJHNl96Ql94dm5QNUtQWGw2MkVYUWpZekxhY3NVTGNGLVVZR245Y3V2VGwxOVBwSktlZW5SdFh5Q2VQeUJRMlVoMkRGbnJySg?oc=5",
-   "summary": "US Finalizes Rule Expanding 401(k) Access to Alternative Investments, Including Crypto Funds bloomingbit",
-   "published": 1796751062,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796751655,
-   "id": "e2de13d4ca43a4d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dfd3908262f5ffe8": {
    "title": "Fed rate hikes may extend to spring - Mortgage Professional America",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS2ZCMUg0UjRQb2VQOHhtRXNFLTQ1ZzlfSDVaQjBtSFF3U2tZcWRnd2Vld3pwLU4zSDJSaGFFVHFrZGFaWHR0RjB5d0RDS1lSSE1SRE91LTQ2X0ZHcXVaNjA2bGlEdUw5NTNOMl9zbTJIMjVKeDNsMkwtS0lzelpIM0RPYUFzd1d4cE1nMkZuUjhGZ1ptLWJzRUs1amZhOFlnVmdiMA?oc=5",
@@ -121,40 +9,6 @@
    "kind": "makro",
    "first_seen": 1796751655,
    "id": "dfd3908262f5ffe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "056d5abe93a8cf1b": {
-   "title": "Lockhart: Fed Will Settle for 25bps Hike, “Couple of Rate Hikes” May Be Needed for 2027 - Kathleen Hays Presents: Central Bank Central",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qU2c1VXdLSXc0NVp1S0ZvV3ZaX0g2QUlWR2lJY2w2SEtSTEg1a01waGpuelFmWlhhYmU0bTVFRUZKWGU4bmM3UDZkdXpfRmtQT3lkb09SeVd1b2h3elpGTFlyNGp6ZDFzbkc5R0cyemtrSTZ5VWdaTC1n?oc=5",
-   "summary": "Lockhart: Fed Will Settle for 25bps Hike, “Couple of Rate Hikes” May Be Needed for 2027 Kathleen Hays Presents: Central Bank Central",
-   "published": 1796750547,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796751655,
-   "id": "056d5abe93a8cf1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "053f242933d87df6": {
-   "title": "Why brokers should watch what the Fed says, not just what it does - Mortgage Professional America",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY19hYjVqdEktajVwcjRXZkZ4dkF2ZzVOUzUwQmVTTnI4X0JHcGZ2YTI0ZldIZUJ3ZVFRUlpMcVlHcFdmS1ZZaFp3OVljOXlaOTFjZzJIbHZqZzJPNHd5X2FoUXF6VnlLdkFhcjg4SU10dFB5ZXg3WHZVY1FtQVpXQkhqLVdYdGpxNzhKNURmSEVLRTlGS0h0bHBrOEIwSDdOM3NsWFNoVFBKLWNKSWFFWTc5ZURVaFdG?oc=5",
-   "summary": "Why brokers should watch what the Fed says, not just what it does Mortgage Professional America",
-   "published": 1796750872,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796751655,
-   "id": "053f242933d87df6",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -198,25 +52,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "7c71931bc75d4f35": {
-   "title": "Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3JnQTN6Z3ZKajZOS01zR0E2dEd5QnBjdEJJdG0tWUZfLTl3NWNWaDYtVWMzV0stWm9aV2Z5bDY4UkpRUHp0WFNhcDdRemdkdnpZaDVEV1JrQnktR3lTQ3JYT29jcGRhM2tPX29VRFZURWstaUVqRlFOMTkzd2pHaTJ5Vm5jNXR4WGE3OTItMHE?oc=5",
-   "summary": "Bitcoin treasury companies sell holdings to repay debt and fund data centers Yahoo Finance",
-   "published": 1796751000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796752261,
-   "id": "7c71931bc75d4f35",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a278cd767e220fdc": {
    "title": "Kyle Samani says Solana fee demand will drive SOL value - Crypto Briefing",
@@ -272,23 +107,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "01eed84503c92a0b": {
-   "title": "Fast Payout Casinos USA – 5 Top Online Casinos With Instant Payouts - Houston Press",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHgtME53TDl5ZXljTXZBcmh6TkxzOTNveWhyeHZ1WU9WU2hod2FqSjc3MkhHaUl3ZFVPTmhoWk9Na2VQLTJXR3U2cGlXS21OVFZPQUpHeG1QSmNkYk50V0VqVU5FVzkyQXZrWU9uU29DSWI2aUNfUVExWEJCTVB0Z2lkU3RaSkhNVzdhb1FYTlZFV3hkRUtzbFE0ay1YeWM1VlhYbnNKcmY?oc=5",
-   "summary": "Fast Payout Casinos USA – 5 Top Online Casinos With Instant Payouts Houston Press",
-   "published": 1796750983,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796752261,
-   "id": "01eed84503c92a0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -461,27 +279,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "e445edc0553a8a3b": {
-   "title": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVHNNMGhra1RIWk9lLU1NQ2ZQaDQ3bG9jaHJSZll6cERyV3BfbEt2TlRUaXdRRUVxRWJlZFlHVGFyMDlQd2I4dlc1RGVKM3lQQ2FOOEpLZnBrajAydklMQkxWWjY0V3ZDcXM2VVZiYkNfR0xtdHhWZnFJY3BXTnZ6QWZnMWxWbTRJa05BZTdrX3ItellLRHdTLW1SOE8zRm1ZZG12NGtvcWpCdDAwWE56THJFUTVsNU9HSnNJYXFobHo1OVp6Z3RpZQ?oc=5",
-   "summary": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles 24/7 Wall St.",
-   "published": 1796750520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796752892,
-   "id": "e445edc0553a8a3b",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9e2a20687cac1779": {
    "title": "Ethereum Launches Larger Post-Quantum Testnet as Vitalik Pushes for a June Upgrade - Yahoo Tech",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2lnVUc1cDIyYV8zdWVqQm00SVZEaUk3cUxEckRTSzBkX0doeThENTBhTXdnajZDbnpRbmlTUkdYLS1OQnUyMWg1RXVxVXpwMDdOQUtOV3FObHdkdEltTGlmSFhSQ1UybHMxWDZ1Wl81Z2dabkRzVXlCX3lHcnp5UW4yMmw1N3lLR2g1MQ?oc=5",
@@ -582,23 +379,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "56480403073e324b": {
-   "title": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPelVlSWptRTZodUNqOGd0U1RkYUNrVS1OcGx2WDI0V0ZGTkM0MVFqaEFKcTQtVkNjSUVHUG81TEdkR2FJQ05BUzJqb0lMLVczZEtVSnN0dDVrYWk1eGRZRkdtYkhGSkMyN2NQNi0wVmJDSm1NcVVJVG1Gem5Ha2dpMUpHOEg3MWhLYWFpV3lsNWpEMnRPTTlEa2U0OGI3Y05JUDJDRUVvTDN6bkI3SmtVR0RfY0FUMXVHcENjSnV2U2Nadzg2Mm5neFdXQ2pJT2s3MWVDdThVaUI1azFveldYSg?oc=5",
-   "summary": "Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. The Motley Fool",
-   "published": 1796750514,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796752892,
-   "id": "56480403073e324b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "7530bbfb64b17b81": {
    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
    "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
@@ -619,27 +399,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "dbda7ff52d57b123": {
-   "title": "Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MczFXTXg4c2Vua1lIbkFPeTlOUlpPOW02VWloRGNQMkc0TzdoYjUxYVFaSl9ZVDRYWG8zY1IzNlBacEtvV3VfT0hDaGFvTzczTS1QRDUzckZ0bjVva0YwdDZFZ3pSZnRr?oc=5",
-   "summary": "Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% Bitbo",
-   "published": 1796751000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796753464,
-   "id": "dbda7ff52d57b123",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d90be7e4f0ae4cfc": {
    "title": "CZ Says He Bought Bitcoin Daily Through the Crash. Here’s What the Investment Would Have Returned - Yahoo Finance",
@@ -818,27 +577,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "214d70fe024f1872": {
-   "title": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHh6SHlOcVlSdE5SeGt0RVhwX1BFbmsxd1k1REtpVUF0Q2JfN3M0Q1pxSFFCRXRUdGdlVDhkOWlyTnE5T2JxMVFMRGluLVRKM3kxcTRQbEJVcFN3WE5EQU9Yck4zRHFZYnplZTFwR1BXZ1VUSVNNN1BKMVBYQWRrN09VaXVGektZQWZTUzZYRl93bVIwUVZQdktkZGxPMlA0?oc=5",
-   "summary": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles Yahoo Finance",
-   "published": 1796750542,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796754067,
-   "id": "214d70fe024f1872",
-   "score": -0.809,
-   "words": [
-    "tumbles"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b95ad7b42b38edee": {
    "title": "Bitcoin odds: BTC's December rebound chances collapse to 6% as price hovers near $47,000 - Kalshi News",
@@ -12704,25 +12442,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "647626b174708574": {
-   "title": "Teneo Protocol Sale Opens Dec 15 on Kraken Launch at $0.004 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFE4MDdqa3dUTk04NV9Ucnd1OG0wVlRmejhSRDZuUm9rRjFncjBDTlVGQXRCeVg2bGw2TjhmLTdqYTFUUHRWWFpaSExuN3MxUEJDVy13SElCNU9ZRmRvU3ZqdEdyQmJidmZmUFNOU3VCYVUwZVV6a0JpdjNOSGF4M0Z1UVlVOW1mOWc?oc=5",
-   "summary": "Teneo Protocol Sale Opens Dec 15 on Kraken Launch at $0.004 CoinGabbar",
-   "published": 1796751000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796799058,
-   "id": "647626b174708574",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -34359,7 +34078,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cfaac725e5cece62": {
    "title": "A Fed rate hike changes what you pay on debt and earn on savings - qz.com",
@@ -53282,7 +53001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "38bd372db1fd24ce": {
    "title": "Forward Industries borrows $141.4M against 2.89 million SOL from Galaxy and FalconX - Crypto Briefing",
@@ -54313,7 +54032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7c6b40374e61eafb": {
    "title": "Dogecoin price Today at 9:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -56469,7 +56188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "21ccbba7da6d9953": {
    "title": "1 SOL to SEDA - Solana to SEDA Live Exchange Rate - Bleap",
@@ -56488,7 +56207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56835,7 +56554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "22d47ea3e2c5ccd0": {
    "title": "1 SOL to BSTONK - Solana to BaseStonk Live Exchange Rate - Bleap",
@@ -57177,7 +56896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2f7e42fbbdb0e62e": {
    "title": "1 SOL to SPCX48K - Solana to SPCX48K Live Exchange Rate - Bleap",
@@ -57863,7 +57582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e2066bb4d1a53ecb": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -58410,7 +58129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "01dc315b0d5b224f": {
    "title": "Uphold introduces XRP-backed loans paid in RLUS... - Pluang",
@@ -59118,7 +58837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cf444c36b7cd8289": {
    "title": "1 SOL to QOGE - Solana to Quantum Doge Live Exchange Rate - Bleap",
@@ -59138,7 +58857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "70bffa3e3699df87": {
    "title": "1 GTA6 COIN to ETH - $GTA6 Coin Solana to Ethereum Live Exchange Rate - Bleap",
@@ -59931,7 +59650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "65dc6ba40977dc99": {
    "title": "Federal Reserve rate hike could deepen cautious appetite for risk assets such as Solana - Traders Union",
@@ -60166,7 +59885,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "910a3f52114c4812": {
    "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
@@ -60187,7 +59906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d514ad510004f8ef": {
    "title": "AJ Scaramucci: Bitcoin & the Singularity Supercycle",
@@ -60438,6 +60157,375 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "33b3b923f034c1eb": {
+   "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+   "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+   "summary": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.",
+   "published": 1796923681,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "33b3b923f034c1eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13fa1b9d87a5347d": {
+   "title": "Google DeepMind Launches Two Gemini Speech-to-Text Models",
+   "link": "https://thedefiant.io/frontier/ai/google-deepmind-launches-two-gemini-speech-to-text-models",
+   "summary": "Both models are available through the Gemini API at lower paid rates than their predecessors. The recorded-audio model can time-stamp up to eight hours in one request, but speaker labels still require short clips.",
+   "published": 1796923616,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "13fa1b9d87a5347d",
+   "score": 0.245,
+   "words": [
+    "launches",
+    "lower",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2570be66748b1a97": {
+   "title": "Google Opens Verify AI Image API to Approved Projects",
+   "link": "https://thedefiant.io/frontier/ai/google-opens-verify-ai-image-api-to-approved-projects",
+   "summary": "The API pairs an AI-likelihood rating with a check for signed file history. The public SynthID Detector now reads Content Credentials on images, video and audio.",
+   "published": 1796923434,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "2570be66748b1a97",
+   "score": 0.537,
+   "words": [
+    "approved"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "925e8b37c2c5060c": {
+   "title": "Workers face explosions and fires as Oklahoma bitcoin mines bypass safety inspections - The Frontier",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQl8wMUljLV83WXNtRThXNWhlMldUUjNiVDlzckllWjZCNUFGbG9JXzZsQTFtejkxMUdUUXprd0lrYlNUaEFSdjZYRUt2Nm5oRGJuTFJqZ0VCQ25WcHRaNWdVUEdBblRBRzlvZVg5RVBpaHFoRVdlRjNaY3NyNkhfSEZURkRKUk5TdmtxcGlNeEs1R01Vd1ktcHkzbTR6TkkxaURxX2t3TlVrRnB5a3M4cmJCdnFPUFRTS19oX2lxZUg?oc=5",
+   "summary": "Workers face explosions and fires as Oklahoma bitcoin mines bypass safety inspections The Frontier",
+   "published": 1796917753,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "925e8b37c2c5060c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e4e7fccece02d9a": {
+   "title": "Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjVkUkNWNWMwMk9PSzRNSjRJZGVkanVNbmNCSHRxTk0wSVJKZ0t4azc3ckRrNlJPaGtZYnJHN0FReVBhT3JxdmRRVjhoWTJwbTRIZzgyUFZuQ3FabUUydUxkNlc5SUo5NU8zcVA1dWNuN1FmYzVWZXNMMlNGVTU3SlJRMmM3bGQxN2s0enE3YUNtZVE?oc=5",
+   "summary": "Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally Barron's",
+   "published": 1796923740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "1e4e7fccece02d9a",
+   "score": -0.075,
+   "words": [
+    "rally",
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c8e5a7ed8677c9f": {
+   "title": "Bitcoin Falls Below $48,000 Again: Interest Rates Are a Bigger Risk Than A.I. - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3pZMTIyMWIyVDVqZmN6QUttcjExajM1dElGaE02Y0JNejJZOHVvRFR1Q0NkS21FRDNZeEdUaVVIYjQ2WTc0bFVPeXdFc3VGRVZQWVJTOF9Fa3pEOGlTUEZzSnV2TFF5MjVtYXNOXzRnUVdtLVNCMEFWZGlhM2ItUHhPSG9BbXlGTnRIc3gtN1lXMFpROHlocE41V3ZzR09lUlVpM1FHSQ?oc=5",
+   "summary": "Bitcoin Falls Below $48,000 Again: Interest Rates Are a Bigger Risk Than A.I. www.trendingtopics.eu",
+   "published": 1796923474,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "1c8e5a7ed8677c9f",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98cf380218987f73": {
+   "title": "Southfield dentist charged with trying to buy child porn using Bitcoin on dark web - FOX 2 Detroit",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2lkcExIeVVxTm1KSXFuQjdKVk1BZ2VmSDlQTExyalFlWm5vTktXSG1BV0hKZHJMSTN2aU5WWmY4YVllMTREN09Hak96d0tzbXVFZHN6Mm44dmxVZXVRVHg1dDJwSzlKTmppOTRXYTF2dGZRZkFDeGFOcWFvbzl4M3h5a3NyNUlOR0lMV2xpdEYtbmJ0ZVN0VEcwZmlsVDdXM2ljTFBR0gGrAUFVX3lxTE9GaWpVUVp5OGlEUnY3U3BLdWNhUExPbm9xN2wzaTRzTjFrSjVSdUd3YmdESjlUNWV3SU9wcEtwTFpqQkxGQkpzaXdsbWJFSHRiaTZNanJfLXdGY3U5MEx5R2E2bGRaN3llTUhwX1M0aE02MVFLOGpocFV4SC0zb2lHaXdtYnhRUW0yb3FxanpOTG0xSkw5Mkt4cUkwaGs1T1JLckV5SFlLQmpyOA?oc=5",
+   "summary": "Southfield dentist charged with trying to buy child porn using Bitcoin on dark web FOX 2 Detroit",
+   "published": 1796920588,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "98cf380218987f73",
+   "score": -0.782,
+   "words": [
+    "charged"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0219d79f42737b9c": {
+   "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLV9iZkdockdIellVNHRUbHNIT09XU3VLbW5UUTZJQVhkSGxWTFVwaTZrTE5JZTljWHZvdXcwWTFHMDFnbFF3QWVhMkRuVFd3UW1kWVFfMC1VM0ljMHZmUGNWeUNjMHY4WjFCT1pKcEt5djEtWjVzWnNxTXJxOHQ2Yk1oOUFXNDNMWksyTGt5WXBqYkhIYXhXZWEyWXk3Nm93WFQzbE51NFZJbjRhMHVJdXMyMEJzUTB6ZTc0SS13OE5oVzdibklrZ3RwdnMzcGNZLV9YWk5LWDBxNVNGRHppZWNMTEk3TVl3SGR3RDJn?oc=5",
+   "summary": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March The Block",
+   "published": 1796922900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "0219d79f42737b9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26067b6da7953ac7": {
+   "title": "Ethereum Kernel Maps 7 Functions That Need Neutral Funding - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWM1T0h0ZTAxOURkSm1nZGc0ODUyWV9kUW5uQ1JaMTJMUGZNYTVndi1zemhhTnlWSDBiU0dOZWlXRkhxdW04SFJPV21vYnB1b2oyZ2hNRHhGbUZxZzRfRXVYM3pFX1B0cWhHbUhDUEhQR3VHV1pnM0pyNzZvWU1yQ01WcnlCY0FDdF9fbXV3VGhwZw?oc=5",
+   "summary": "Ethereum Kernel Maps 7 Functions That Need Neutral Funding CoinMarketCap",
+   "published": 1796922900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "26067b6da7953ac7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "befcd4cc30800cab": {
+   "title": "Tokenized Treasuries Now Pay More Yield Than Aave - The Block",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUpTM3dRY2k2TmRiQTRGX2lyNlE5aWh6eTFGRFg2QnVPbkcyQjA4TTcxc3l4OWZaRlp1dm00MUpuckpTcXZpLVhidVpfMi1XY3ZSR2RSU3pmRks3Q3dTdUEyQ3czeE1tajBwQnlJS3V0SllyX3dIRzkyQ3VBZTdSMEpZbER3dXBRTVh2WFphXzlnN0dURXNyYVc3UnpLRlRyVUlPLTBzbGhaWTlMQUNsM1k0cGN6Slh4cW91TXpn?oc=5",
+   "summary": "Tokenized Treasuries Now Pay More Yield Than Aave The Block",
+   "published": 1796922000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "befcd4cc30800cab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d8dd7ca726cbd4b6": {
+   "title": "1 SOL to SHRINCS - Solana to SHRINCS Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XVnVlYjFiZmlPVy1lZEt1UWlXYU82WVF2S2w0UERuVjVHUU5Ed1c1ZEhscngyeVk3S25Wa3RNVDlXbkhvX1lDV0ZFckFvYVRVaWlPbVAtekdjSF9yTjBuTGhFakoyVmkwNnc0UFhDOGhPSzZHbGZtVl9n?oc=5",
+   "summary": "1 SOL to SHRINCS - Solana to SHRINCS Live Exchange Rate Bleap",
+   "published": 1796908516,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "d8dd7ca726cbd4b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "c8efb39f690c2e13": {
+   "title": "Coinbase targets quantum resistance for all Bitcoin holdings by January 2027 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMWlJyQnYtMGhaTl9qejlteHJ6Rk1FbXljeHA3bGlaNk5OT2pON0JlMlRDUy1nSjVlNVo3SVRrX0N1emJCQ2djb3N6dnA3T2oxVHU4WmtEWnZtckg4XzhzV1FIUHY1MV9GUmE1QXl5NWQ?oc=5",
+   "summary": "Coinbase targets quantum resistance for all Bitcoin holdings by January 2027 Crypto Briefing",
+   "published": 1796917395,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "c8efb39f690c2e13",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4dd45741cc8a7164": {
+   "title": "1 SOL to QOGE - Solana to Quantum Doge Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Unp4dVJjTmdRRlphRlVUUlR2eGdVYU9IWkxndmJrMXQwbmo4dlRnUXZTTm83cEw2OGhtZ3RrQk9oNnhSUFdiZGhHTmdqblB0bl9RbnlYLXdPeTdOa3lsSEFtTFdPSW81VHFGVkVuN0tZNlJKMEE?oc=5",
+   "summary": "1 SOL to QOGE - Solana to Quantum Doge Live Exchange Rate Bleap",
+   "published": 1796905922,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "4dd45741cc8a7164",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "263c94fa81b7413c": {
+   "title": "Former Ripple CTO Denies Being Satoshi: “It Just Happens Not to Be True” - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8wcGR4eWRfUWNQaXpTT0NEZmtoQ2JGOGhKUDUyUzAxZmhrWlZGdkJzMHBnMUxXUFVGTXZr?oc=5",
+   "summary": "Former Ripple CTO Denies Being Satoshi: “It Just Happens Not to Be True” Howl.Link",
+   "published": 1796912214,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "263c94fa81b7413c",
+   "score": -0.537,
+   "words": [
+    "denies"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf8169bc7815a6ec": {
+   "title": "Binance signs non-binding MoU with 3ERA to explore real-world asset tokenization - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQ3JKLVMwM2w1TldTall0LWpHcFJUcnhjWEdXT2Nrc0tENVozX0h5amdSeEw4b01RWVptMDlGMktpSzcwTmlxUkhjeU5xZ3Q4bzNYWFlFRQ?oc=5",
+   "summary": "Binance signs non-binding MoU with 3ERA to explore real-world asset tokenization Cryptonews.net",
+   "published": 1796841575,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "bf8169bc7815a6ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54f4ad0adb512da4": {
+   "title": "Binance Restricts Staff Laptops and Software Downloads After Hack - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYm9BSGhBUDRfc2tKRzhvczM2Wm91QXhRV280MUFTY3NXMF9XRnNlQUxuWGxaaXhWejFvb0ptbERUbkwyanlyQVEycUttRlgtRG5Ob2x0OFlNYmpqQk8yRnVfU3owSWs4VElVNVp0SWNiMmlmYWsxbGc0T0tJemxDNjJHaFk1ekhJblEwSjhXWjNLMkxl?oc=5",
+   "summary": "Binance Restricts Staff Laptops and Software Downloads After Hack Coin Edition",
+   "published": 1796908514,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "54f4ad0adb512da4",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "73d710bced645ea1": {
+   "title": "Dogecoin fell 4.30% as $667,280 in 12-hour liqu... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNODBhOVVNdERqalRRWlJDQzJQUTJkeEtGenFFLVUzVFFpaVBQN2I1dWdKZTdkVVZfWk1FYkdld2ZxdXBadjMzV3kyVDJsUWNLczlLMXpEQ2FjZENSNGZoTGt6bjZZMEZmZkgyZlpXd2tmdWF0enlWY0U1R0JoUndLRDBNV1B1RVVFOXUyV1JWOU5nMWti?oc=5",
+   "summary": "Dogecoin fell 4.30% as $667,280 in 12-hour liqu... Pluang",
+   "published": 1796923553,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "73d710bced645ea1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1c18f9e41109b31": {
+   "title": "Chainlink launches prediction market infrastructure with AI powered market resolution - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtbHQybjVPblU3YnUxeXJUREl0ZXU4eHphdnZqZ3JxbTl0RzF4ZDB5Nlc3VEhaejhwLXhtTE1jOGNnUVhNS2FqUHdKUW8xYU5GSzB6Skg1UDdEVTVROHhuQ2ZRQWtBR1hVeHJn?oc=5",
+   "summary": "Chainlink launches prediction market infrastructure with AI powered market resolution Crypto Briefing",
+   "published": 1796922089,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "e1c18f9e41109b31",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e4fd4d63255cb7c": {
+   "title": "Chainlink launched infrastructure for predictio... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnBOOVAwV3JINHRQaUI4UENzQXlJSHg3MkxLMkE5LUhOdjl1eXhQUnU2VllmR3JmVnlMVk5aNE00emRaT1A3UjJUQ3kwX1hFdkJlVlZObExpWXVKQ2RULU5UeG8td0JwU3c3ZWhydHlYZW1EMlBrMXhNN0Q5Yy1IRF9lNGJJcDNOQlpvRmUwQ3dwRHlHb3VBZA?oc=5",
+   "summary": "Chainlink launched infrastructure for predictio... Pluang",
+   "published": 1796923554,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796923878,
+   "id": "6e4fd4d63255cb7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
