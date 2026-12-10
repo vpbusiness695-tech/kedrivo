@@ -1,62 +1,5 @@
 {
  "articles": {
-  "f9c10f2821f799be": {
-   "title": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
-   "link": "https://cryptoslate.com/bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away/",
-   "summary": "H100 reported forced closures in its active portfolio, and Deribit’s pre-Fed quotes show how many contracts were on offer at the best prices. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796760032,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796760086,
-   "id": "f9c10f2821f799be",
-   "score": -0.8,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "273537759da33fe8": {
-   "title": "SEC gives brokers path to custody crypto - Investment Executive",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUjV1eE9oNjlVblA0UlN2NElpV0JubEl3R0RFYnB6Zm1FblpRalZIdjc5anhxRm1qOWdwYy1KdzBkQXVrV3BsTXQ4cTg2LWhwM0RQMXplOGsxa3Y5NkY3dUJHeE04X2pGUmNNYVBLNlhIU255aVhmNHBxdk1FZVRyOGp3bmZmdDk0VkYwUUd5NGxTN2VKMXF3aw?oc=5",
-   "summary": "SEC gives brokers path to custody crypto Investment Executive",
-   "published": 1796759542,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796760086,
-   "id": "273537759da33fe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "785d037ac0ec0c6b": {
-   "title": "SEC Ended Preliminary Probe of Trump Family’s World Liberty Financial in February 2025, Report Shows - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFbXNCNGVXdkdwMlM4NmtWRmVLQnpTVDdoa2l4RldFQnJsNVVIdGM4eU01VmstUVUxVV8xTU9iLWdna3VoaXJ0RUZNbkpTSUVDalhjYg?oc=5",
-   "summary": "SEC Ended Preliminary Probe of Trump Family’s World Liberty Financial in February 2025, Report Shows bloomingbit",
-   "published": 1796759806,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796760086,
-   "id": "785d037ac0ec0c6b",
-   "score": -0.635,
-   "words": [
-    "probe"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "7a9305091ee43a83": {
    "title": "Unlock DAO Takeover Drained USDC From Eight Wallets",
    "link": "https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets",
@@ -95,23 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "baf246243e3b8e24": {
-   "title": "Helius moves API traffic off Cloudflare to its own Gatekeeper gateway - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13MnNQNVYtb2dMaXFLT3dYdlBkWGYzalNsS25vWXVBUDB2QUNSR29vVm5ZNWtXQUpJVzEyWVR2a2hnd3Bjb1A3a29nWElpLWJRaW9fdmpHb1BaWk82M19VZGtmdmVmanBqc2FaRTZGYkMzX2ZoUjZ4ag?oc=5",
-   "summary": "Helius moves API traffic off Cloudflare to its own Gatekeeper gateway Crypto Briefing",
-   "published": 1796759630,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796760670,
-   "id": "baf246243e3b8e24",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "91decfa9e048035f": {
    "title": "XRP price at Dec 8, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnF1SHVDVkxydk54aVFtWVJ0anFaa3hiSXdPS2dXYmctNkVMWHYtTkE5NmFtVzRhLTBvdjRVaU5ISkNZb3RfbmF0dW5BZ0x1eGxlNXh3Zmx0cjVleG5PY2xqZkpwZ0pQcHhFdWtQYnhfOE5HZ3prZHhJNWlmUnlKNnd3VTk4SVNZZUg0ejcwUTBnajJrWHdlZzhzT1dKbUR0aUdXVkEtWnBUdUFT?oc=5",
@@ -130,25 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 23
-  },
-  "f844d28b786e7ba5": {
-   "title": "Bitcoin's AI Problems Means 'Median Altcoin Is Going to 0,' Bitwise Exec Says - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWnNWYVdXWmg3VWw1V3RSaHJaMVFINHlUUzAtcGlFVk1nTlpaTVFjWk1GaTBhLUwtTFI1VTJEalpoVGhRbFdkX1p2UERFUVBCRzVwOFdZeE5MOFR2aVUwNzlRRU96WTQwa3BBZUhnSno1REkxTFZLcTZCUDU1UlNsNjVxTVJ2Y0EwOFRPTkMwcHo2dFBXLUFZNFlkeEtxUDRtN0pBcUR2dkt0aXpfWmhyYmVnb0ZWRngtWi10UUh2bm9sMFBpRl9QMlEwa0Y1RnJT?oc=5",
-   "summary": "Bitcoin's AI Problems Means 'Median Altcoin Is Going to 0,' Bitwise Exec Says Benzinga",
-   "published": 1796760008,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796760670,
-   "id": "f844d28b786e7ba5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f715d71f35964215": {
    "title": "Jordi Visser: Bitcoin & Crypto Are The Quantum High Ground - Bitcoin Magazine",
@@ -4057,25 +3964,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3bc16970489d4746": {
-   "title": "Aave V4’s Locked Value Rises 32% Since September - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX3I1TDBialFmNU1lbUYxN2NucXZWVDdGNjUzZWJJNFlERWpaOUF5UTZtS0lYem4xZjllM1FGMlNHcFVEVVRZeExPTXlueTh0Rl9tMlRhbjZobGc2Nk1YSV8wY2t5VGdNUkNXWWdMR1Q3ZThaTFpFTmNSYU9sMk5hN0xtLVJQUQ?oc=5",
-   "summary": "Aave V4’s Locked Value Rises 32% Since September The Defiant",
-   "published": 1796759609,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796778088,
-   "id": "3bc16970489d4746",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c3be1e2a73611353": {
    "title": "AI Models Map XRP ADA and XLM Price Scenarios - SuaraGarut.ID",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12bmpueHdwM0hRQWF6b29YQThTZWNXTTJIM3B0TXhDem50MHl0d2ZHbTN5UmR1WTVhbHAwcXNOdk1oTmx0ZkZycFN1ek5HTmlnSExHUWZsRVJNZG5nV1F5RjVQWkhOUnE4WldBeldvTQ?oc=5",
@@ -5304,25 +5192,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "dc7e0343bf5142ca": {
-   "title": "Watch Galaxy Digital Joins BlackRock, Others To Defend Bitcoin - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkU3WUs3XzRZOGNYVWdrY1VRVzVuTDFfWU1xd09mMmotUVI1VUctUG9XQ1FWVzlLMWlDc3dfSVprZnFJMTdMS3gtckR6cVBybXlGZnNaSV9oNXhlZllNRVpaMDQ5aDNTb0U4SDNmTl9fX3VhRHhuZ0Z5YW4wY2RuQ21mOFk2NGdfOXRvdGNlaG53X050V1FIaEc5bEVrOHlRV2N4UU5RUXdFRnI0SndJ?oc=5",
-   "summary": "Watch Galaxy Digital Joins BlackRock, Others To Defend Bitcoin Bloomberg.com",
-   "published": 1796759581,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796785135,
-   "id": "dc7e0343bf5142ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f0df29dd89340b28": {
@@ -29241,7 +29110,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "35fb675110022752": {
    "title": "The Fed raises rates. What consumers can expect to pay after new hike - Detroit Free Press",
@@ -29349,7 +29218,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "3b8c7a84bdb6ba12": {
    "title": "Fed reaction: Are more rate hikes ahead? - Mortgage Professional America",
@@ -30646,7 +30515,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "e53c5c3167fdac33": {
    "title": "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
@@ -36092,7 +35961,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "8575740f6b1203f3": {
    "title": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? - Koin Bülteni",
@@ -44916,7 +44785,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -45513,7 +45382,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f064b6ebe8039575": {
    "title": "Dogecoin price on Dec 9, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -47144,7 +47013,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f28b5df862007cf5": {
    "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years - The Block",
@@ -47550,7 +47419,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -48681,7 +48550,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "87f0a52d8cb3e308": {
    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
@@ -50540,7 +50409,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "91481d84aa8a0032": {
    "title": "TradFi Perps Top Ether’s at $1.1 Trillion in Volume",
@@ -52241,7 +52110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "99eb4bda5e43586c": {
    "title": "US CPI Data Holds at 3.7% as Inflation Remains Above Fed Target - CoinGabbar",
@@ -58075,7 +57944,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -59674,7 +59543,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1e36245d2b2cf500": {
    "title": "Stablecoin Rewards Face a New Test at the FDIC",
@@ -60644,6 +60513,139 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "3a04aafe1e137d7b": {
+   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+   "summary": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+   "published": 1796931963,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796932887,
+   "id": "3a04aafe1e137d7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e8d3cf156a9cd2af": {
+   "title": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack",
+   "link": "https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/",
+   "summary": "In the preprint’s Ethereum sample, 9.8% of eventually included transactions waited at least as long as key recovery would take on a hypothetical quantum fleet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796932225,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796932887,
+   "id": "e8d3cf156a9cd2af",
+   "score": 0.197,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ca75c03ae9d59d82": {
+   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaEc5MGZ2MVIzVEFmc3o4eGFiU2gtaFVqeE9xdzdxQklsU3JxZ0VlcDZ5X29md29vZzJVcEptZ2VJU0VuajE1SzZRSTEtTUZMZUZqV3ZZaU11N2xVVDIwOTVDbVBTLWxhUTNJMHZNUXViVGZ3NDlHZ3F1WjhnODh4TDZGRHNFN1ZJUUFvcUV1cFNCanMyclNOTEdmME1lUDFRMkRF?oc=5",
+   "summary": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January Yahoo Finance",
+   "published": 1796931963,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796932887,
+   "id": "ca75c03ae9d59d82",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c31abc041370695f": {
+   "title": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU5uNm5Rc2VmTWxEMG1jUy13VjRLSjRMUHIyMjUxN2pmTE5DcFNOYVMwUjF5dFlCbm5rallXTkVtbmtKWjY3QkliUFBZbE5Ba0Q1SVc0ZWRDOVUxaW1NcmRaRnVlUGhITHBDWVhNU3pLUno0WjJlMnhIQmtsTV9vNHRGUTB2OGl4dHIxMTh3?oc=5",
+   "summary": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million The Defiant",
+   "published": 1796932281,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796932887,
+   "id": "c31abc041370695f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0bf827eeabf4de3a": {
+   "title": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRmZQeUJhVE4teXg3MXk2TVJQM3laTVBPR0laV0dTQ1lJUFZiZGFhdllYRnFpZHhrYVpyYjltTGVZWnNzUExNMWtYRmMybFhaUGtSQXIyUmRIcHVhMTdqQ1haVGRJRExBWkM4NEtqX2lHSXFUd2NKWGZpdWxJazB5cnJjdi1BVlJ3S0h4dkVwTUhKNEMyMy05RTZWeDZiQlFHdENmNmxHRjhjZmtvSEE?oc=5",
+   "summary": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack CryptoSlate",
+   "published": 1796932225,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796932887,
+   "id": "0bf827eeabf4de3a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f211f26f5a92f7ef": {
+   "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORk5PS2dlRFVaeUJEbk5qaHVpcHdpV0hKVzVXYi1pdmlRVm1raXlsQ3kwWjhYdW5OWlZkV1lHTVBRbmtPQnZEc2NOOFVwS0JoUzVHM0tLMEZvX1NpVUsySjhON0RUT1NLcVBqMGd1VzJZdndEbFZ1LUZkdE0zVEk1V21XZk9mc1hjcEdkX05BaFdtQjhNX0JQS25uLU1BdVRsZEpnVll2LUlCX0V2S0dUWmVNRkc1MXhVTmc?oc=5",
+   "summary": "Crypto has more blockchains than it can pay for. 2027 might close more of them CoinDesk",
+   "published": 1796932557,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796932887,
+   "id": "f211f26f5a92f7ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "498ec981ff854696": {
+   "title": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkFabUlCQTg1ZFF2dUhFdEpVZHl4MGVuOTdDREdOcW93RWRBOXNnaDdCaHJsM1FQQkRBZGp6UlpaVVoxS3A5MlZUQTVsa09WekZxdEZiaDlHMnV2dEY4bVpmU3pTVHRVeGlzSVRwWFJGeHJMQl9ZbnZub0I5c1ZPS1ZBWUdlRXpIcnVIOXNGazNEWURmU3hDVTI2eExNTGRZNWRCUV9GXzVxWkl2YXdGWGhFM2taQ3NyZ05kWUhXaXEzZXl5Z3c?oc=5",
+   "summary": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks? 24/7 Wall St.",
+   "published": 1796932620,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796932887,
+   "id": "498ec981ff854696",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
