@@ -1,60 +1,5 @@
 {
  "articles": {
-  "635da17e85752d24": {
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "summary": "",
-   "published": 1796715000,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1796715072,
-   "id": "635da17e85752d24",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "01cd753c768ff9ce": {
-   "title": "Buterin Seeks Ethereum Privacy Overhaul by June 2027 as BN254 Fears Mount - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaNFc4ZWs4RFVsR2RSMWdzbDd1RHE2WFJULWx1ZkVoMXRuWTZJanFJdWhEZ0RCN0wxWWZjZG41X0F0TkxDRG5KYndoMnp4OEh4VlBlaGJEcFZvcEgxLTVZMG1SeFBKZkVXVC1Jck45allYZ3Q5ZkE?oc=5",
-   "summary": "Buterin Seeks Ethereum Privacy Overhaul by June 2027 as BN254 Fears Mount finance.biggo.com",
-   "published": 1796714700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796715072,
-   "id": "01cd753c768ff9ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39d32be9d218ead5": {
-   "title": "No Need to Wait for a Hard Fork: Ethereum Already Supports Quantum-Resistant Accounts – Detailed Three-Phase Security U… - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYdW8zWHpyV04xUXVxdFpiOHBMQl9xSlgzSm5uN01mQ3lhRjIzRk1YUnNOYXlSdENhUlFFZEpmb2ZhZkZmeS1MdFFDcVFkeThDTTNFMVVqNEMwTkNkdVRZbWRtUFBwRXM?oc=5",
-   "summary": "No Need to Wait for a Hard Fork: Ethereum Already Supports Quantum-Resistant Accounts – Detailed Three-Phase Security U… 深潮TechFlow",
-   "published": 1796715045,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796715072,
-   "id": "39d32be9d218ead5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "170d79ee29ad1376": {
    "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
    "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
@@ -114,44 +59,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "093a609c110b5fd4": {
-   "title": "Avalanche (AVAX) Price Prediction: $5.66 tests support as Binance positioning leans long but price stays below key averages - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3ZSZ2VTNTFHTFFVMFQwNnRjNTZWaXpCNTdnbzVGNzlpQXI5V3ZHZkdSbkx1QXYzY2ZjWi13NzZVLS1NQngwRGZKYkxKR2FLdE5HNkNYVVJXTnVOU3ZvcDIwTzhsdGhveU1KUUkxdHQ4ajFNdHp1eDRPLVZYVFpyOHZRVHByaVByYnZxOEtPR1VZVUlZdlpISDE2MTVqMWZfN3dOQVVSSTc0Zw?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $5.66 tests support as Binance positioning leans long but price stays below key averages Blockchain News",
-   "published": 1796714717,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796715655,
-   "id": "093a609c110b5fd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6a90c11cb3c7b74": {
-   "title": "Litecoin (LTC) Price Prediction: $35.67 tests $34.66 support as LiteFinance flags $49.96 for 2026 - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQazVRdVFEN0syTWc4OUsxRkZpSGlZem1DaEp1OXhSemxOc2VoRlpMbFdzM2FYdHdyRUZrN0drREY5b2JYandndWI0SjlZREQxSVFtYmg2TzUyN1hxVGVyQUdGcEpURUJsOExjamd5UWRHUXdKcEhBRlMtZEM3QVlsMGdhUWlIZ1Y3aVdfV0hvTm9YaHlNMlZnUWVfbXdTQQ?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: $35.67 tests $34.66 support as LiteFinance flags $49.96 for 2026 Blockchain News",
-   "published": 1796715000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796715655,
-   "id": "a6a90c11cb3c7b74",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3fea8fc16dd981bb": {
    "title": "What time is the Fed announcement on December 9? 2 p.m. ET, and a hike, not a cut, is expected - Nacionale",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjJMYUtNVGl4cFoxRHZDOUhGbVFyUUpvRjBoTjdUX2Z6alhCYnRQeGEwb29kUExnSFNrTnFOdmdWM3p5M09FcWtGT1hyUFdoRW41MUVKSk4wdzhuV1IyNWpBaEtOQVpKYjk1cWxzZHJDc1Z0VVJoeGhUczNtXzl3c0piLVM5ZTdfN0JXQ1g2U0o1bTRmYjMwSXY2RHZFd3puODlyVlFPN1Jzejkwajg5ZHB2ZkZLRzQ?oc=5",
@@ -189,25 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "a3f663a54baa406d": {
-   "title": "Bitcoin price outlook: Bulls are making a comeback, but the bears haven't gone away - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmgwaGk1bWFYSzhxa3I3blJ5RzVsTXpuVE1RUENZRFNsVW1wOTEzWkN5QjFvbGFPaDNGVEFNcjdGVjRKSXIySWhQdnBxMWlNUWRTYlpzUkVVVFBfVmd5bFZaZ25Jd2pxUk8zQlg5WHg2b0d4QkN6WjVqRi16RlNKRjI4SXhDc1JJaDlMU01FM3ZfeXVnalFoUElBNDNLaGtzQnNUQnQ4MUFBMmVaT2hIa2hNbVBid1hHSVRTRg?oc=5",
-   "summary": "Bitcoin price outlook: Bulls are making a comeback, but the bears haven't gone away investingLive",
-   "published": 1796714706,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796716253,
-   "id": "a3f663a54baa406d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6a19ed6eeb266cd2": {
    "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike - FXStreet",
@@ -492,27 +380,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3bd598b999060e05": {
-   "title": "LINK Team Bets on a 2027 Quantum Shield as Chainlink Falls 19% With the Market - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHB4am5SeF9raTJfbHV5aWw3bmtacVI1YzRFWXQzd1hDSkhVR1VOdXVEOGJQUHZuZVUzVmFDcTREQVZYR1l0eFhpOWprSWp3VlRIN0ZoMmRnNDA0eUk2Sk5PWmRodndlbUk1Mk14WXNGRUlqeVUxeVpCU0pFd1ViU2V4MDN0VmJhNVhvTTFsVF9uTEdIZFcwWkU3c2pUbDN6OXkwU1ZzandzT0ZjN09ZSw?oc=5",
-   "summary": "LINK Team Bets on a 2027 Quantum Shield as Chainlink Falls 19% With the Market CryptoDaily",
-   "published": 1796715000,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796718063,
-   "id": "3bd598b999060e05",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -1061,28 +928,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b6dbe02728e9d875": {
-   "title": "XRP Price Holds Near $0.79 as Whale Inflows to Binance Plunge 97%: Is Selling Pressure Fading? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUlZOOGxFdnNyNXY5dEMzbjgzdVNQV0tlMmZjQkpVYndna3dUTkxPbzRsY3ZsMzZQQ3V0Z3d1djJVWVpVVHNJWjZFNThHZHNyVXFGeGlyM1FCcGphVndDNDQxb3FhRU5nZFN2R2g0dlNyb0V6ZFp3RnRtSUk3bnQtM2FpamdjMlBNSnhwbkVrNzA4THllSlk2bUtiTTF5dDhZb3dYbWE5VFBxQV9hUmduelNJOVIyV0Y2bk1neGI0MEwtQk9EZU5F0gHMAUFVX3lxTE9WaGY5dzk3UEZDRHBqVEM3LXdOM19kalFUU3FkSFhTeEJhemxkYUt5Q05ZS0V6emQ0ZFVtMGJVMVV5SnlHRVZ2VjlmR3hINnppcVVERW9rVDRLS09CRnE4SHF1R2R2U3A4ZU5YOEh2VHRlTnFhMDN1LUFwWHotU3dnZzFFbjVDMDJac3dnNERQVmJZVjJUSU54ako4akZfcnZ3N1FBdEd3TG5kQW50UnpNaTh2bFdJRmZsUFdEV3AycjVQMExxVm1XaExxVg?oc=5",
-   "summary": "XRP Price Holds Near $0.79 as Whale Inflows to Binance Plunge 97%: Is Selling Pressure Fading? Coinpedia",
-   "published": 1796714512,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796721058,
-   "id": "b6dbe02728e9d875",
-   "score": -0.422,
-   "words": [
-    "inflows",
-    "plunge"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "94e0fb6508bbdf25": {
    "title": "Binance Updates Reserve Data, Showing Decline in BTC While - Coinfomania",
@@ -3234,23 +3079,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0cff9b1d26c8547": {
-   "title": "Ava Labs has built an EVM prototype for quantum... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0dfNHRncm1kVHBuUS1kNFdGMU1hOUF4dFY2NXdGS1lKQWlRbjZOOVg0ZUFac1pkOW5paUoyWlZDTW5kdm1DQkJGTVNCcnhVcGFOa3ctNlZmS1ZyREJvRjVPcG5ObjQwRW9tcVQzbmVVWUpDN0U0ZlktSlRBZ2ZTNjNLcTZQQ3Y2dzRuOFp5ZmpQbGR1?oc=5",
-   "summary": "Ava Labs has built an EVM prototype for quantum... Pluang",
-   "published": 1796714482,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796729465,
-   "id": "f0cff9b1d26c8547",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -14369,23 +14197,6 @@
    "kind": "krypto",
    "first_seen": 1796755855,
    "id": "416b8e176a462a2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "55a0cca68c23d8ee": {
-   "title": "Polkadot (DOT) Price Prediction: Oversold at $0.53, but Binance flow data still leans defensive - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUk2MzFmdmRWTlNCZjJjdkx6SW4tUklFdC1CQk1oZjBfdEhJRUs2X1M5Ym04M01XanEzUWJqX1hyZzRhVEdpRFF2YzVMN3ppUzg4bFUtbHJNY1l5SFgyU3BnelQtQmZoNDNfWWQxNWFjQVdGVXh4dWlwQjctb3NiNVlNWDI1SFBOd3dHUUdkWVhTX29EVUE?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: Oversold at $0.53, but Binance flow data still leans defensive Blockchain News",
-   "published": 1796714700,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796755855,
-   "id": "55a0cca68c23d8ee",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -26693,27 +26504,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "6903eb215abc46c1": {
-   "title": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeS11NDdZR0RvcjhSSEFQYlRwWHN5NTJMVUZlUE9rTGdRSDhiWm5KVU9md1FSeG0zOUZnbzlieWozRGtxWnFNRUM5V2lnbS1adWZINGJzQngyVC1vLTRnSi0zN1M0ajhpMzNmNzRMc2tiNGc1dG82a3dxMF9sWmhnc3hEZw?oc=5",
-   "summary": "Dogecoin Price Forecast: Whale distribution threatens DOGE’s rebound from five-year low Mitrade",
-   "published": 1796714578,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796795459,
-   "id": "6903eb215abc46c1",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2d4a8ad5051e452f": {
    "title": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU250REYtdldqdTlSemFZMWpoSjhHRkg2Q1BldGJIMUxzSDdDTjFnYzBrU3djZnJmR0FYR0JjZnhMMjMwTENLalZ5blROSXlRN2xXN2ZWbjhuWktEcHhPYWNCdDZmQUZ6UDhidlVTdFJNREF5YU55OGM2bmFvSGFkZGtreEQtOThXVlE?oc=5",
@@ -38807,7 +38597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8e40bf53c3544ab5": {
    "title": "Solana Foundation forms post-quantum working group for 2027 network security rollout - Traders Union",
@@ -46331,7 +46121,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
@@ -46631,7 +46421,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1c7f6140845f0a15": {
    "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54991,7 +54781,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "658aefffbf67aad8": {
    "title": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55418,7 +55208,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8575740f6b1203f3": {
    "title": "Bitcoin Panic Eases: What Signal to Watch on a Return to $40,000? - Koin Bülteni",
@@ -57183,7 +56973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "49aff28259d56c10": {
    "title": "Bitcoin Rebounds as Cybersecurity and Regulatory Risks Mount - SuaraGarut.ID",
@@ -58230,7 +58020,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "2a471105f4f3d5e2": {
    "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole - BeInCrypto",
@@ -58900,7 +58690,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "311f2f1ed9b62b18": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds - www.tmgm.com",
@@ -61148,6 +60938,214 @@
    "id": "5d7bb2c119166011",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e97ecd1b94da3e4f": {
+   "title": "AMINA Opens Tokenized Money Market Funds to Bank Clients",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/amina-opens-tokenized-money-market-funds-to-bank-clients",
+   "summary": "The FINMA-regulated Swiss bank says eligible clients can reach tokenized funds from BlackRock, Franklin Templeton, UBS and WisdomTree, and move some holdings to whitelisted self-hosted wallets.",
+   "published": 1796887800,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "e97ecd1b94da3e4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "851db03182a0690e": {
+   "title": "Ethereum Foundation launches Kernel to prioritize funding for critical network infrastructure - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wcW9fRW9PNU9iTm4xWEU4eGQxWXNjTXZOUzZPQzFPM0tvTjJCMGMyU09jZWhNMEdzajNTaXlaLWJtdk4tbjhsQjNGemtKN2FzMmh6a3NyTkstZnd4ZnI5dXpGQ0hPcDZ1azB6X3czcDZnTEtlNFRmX2xR?oc=5",
+   "summary": "Ethereum Foundation launches Kernel to prioritize funding for critical network infrastructure Crypto News",
+   "published": 1796887800,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "851db03182a0690e",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ca12c86d80f1a87": {
+   "title": "Solana (SOL) Flashes a Major Buy Signal: ‘Generational Opportunity’ For Investors? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTFEbm4tSHFSSlFRaV9HNjJiT2t3RWdIRVBadVFxaXVzcDRuWE1YaU9JZ3IyMzlfWl9Mc2VlZzZnOUgyeWJHUU52TzBzbGhTbGk5SGdUbXd1aXJBVGNvbTJlMnUwV1NRNVdxcWFXY3FXWjM0R0FzcUhfUXRnNlVPQ2dYelZKdmhQaXpJbFBJb0ozaTFuV25LRVJWZXlmZ0xfM0hiUQ?oc=5",
+   "summary": "Solana (SOL) Flashes a Major Buy Signal: ‘Generational Opportunity’ For Investors? CryptoPotato",
+   "published": 1796887740,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "1ca12c86d80f1a87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c44e05e42b9d95d3": {
+   "title": "Catecoin (cate.meme) Price (CATE/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hMzZPZTVKS0sxenl1WTUzdl80azktV0ppQUtRa1I0bEVaNnJCeGRlWVBmc0FRVHBlUGZ1SmU3RkRORG0xQ2FCdHI3eG5tVXZFSW5LSmVsUW91WGpOZEFPdw?oc=5",
+   "summary": "Catecoin (cate.meme) Price (CATE/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796846100,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "c44e05e42b9d95d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "09599c679822307a": {
+   "title": "Dogecoin whales head for the exits: Will DOGE slide below $0.040? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXhDRVJNYlVhZ1BZSHV1bFJPSDh2eTNsTVNrbWg5dHltODNMREdfVy1Oa1dab3RTbXllQUtlSUdKTVdsSmg5ZTlmYjVIcXZIc1JSY085V0xuSTFUdzdjcTY0b2JLeVhtY3hyQWdPU051REowZWpsUEhYaS04anFHMjZGZkNyX3BzX0NtTzk5ZFV1Y2hETHRtRVdPRFFlV3FWOGdYWEo4djF1TjRkZjNvMWpGWVAtbE9VV0FLenc1V2ZBWlZoRGpLdDViQjVJZHBKcjdN?oc=5",
+   "summary": "Dogecoin whales head for the exits: Will DOGE slide below $0.040? FXStreet",
+   "published": 1796886732,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "09599c679822307a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0fdae9277a13e901": {
+   "title": "US CPI Inflation Data: Could It Trigger a January Fed Rate Hike? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXJLYjFZYXhUY21nT01UZmZsa0lXMDEwODI5aFdoc00tU25wcUhVQzMxamxaM25Vb0pzMjJjbS1rSDhhcmtMd1EwWjg4TERyYVFib19PMEZXdW5xS3VRYkY5WWlVUEpqTTZRNnlveGUwT295Mk42MHBsLUtjUTN2anc3dXQ0RUpKN2tuMWItd2RNYXcx?oc=5",
+   "summary": "US CPI Inflation Data: Could It Trigger a January Fed Rate Hike? CoinGabbar",
+   "published": 1796886900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "0fdae9277a13e901",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8cbddf48a27c8f0d": {
+   "title": "Solana News Today: ZETA's Move and What Solana's New Upgrade Changes - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWE2RXFQekNUMno4ZzZ4RUMzQnA5TGRwRmcwNVJxOTFvSnpNTmZHeVdaYmhZZkhES1U2d1pFX1I5TXlUcjNrQWMwSzJOUXRBb0VqSnhIV1hhTTNKcUlMbjZIVzZYVWdQT2l5cjJQRjNpVFcyTlpYbEk4WEo3NkRHeDZBbTdrbXNrejVXdm5B?oc=5",
+   "summary": "Solana News Today: ZETA's Move and What Solana's New Upgrade Changes CoinGabbar",
+   "published": 1796886900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "8cbddf48a27c8f0d",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca30acbfd2f49435": {
+   "title": "Chainlink (LINK) Price Prediction: $7.48 price sits above pivot as volume stays thin and derivatives lean modestly bullish - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSk5YcEJYa0pJdExHQWFFMjlmVmwyWnFGQ0FFNng4UGxjdjVldmxfUU1nYU4yV3dBcmxDcVJCdWJXLWptNF9WS2VyM1JrN0w0X095dDA3MFFKMURVRkIyTENwM1J2Zk0xS3p1akF2SFZPeE9JdlNRUjluWGpQSW9KUjlfZENaVW00OHg3c0dTR21ZQ2FCSnhaRnA3VG0?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $7.48 price sits above pivot as volume stays thin and derivatives lean modestly bullish blockchain.news",
+   "published": 1796887140,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796887892,
+   "id": "ca30acbfd2f49435",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34eef59e499cf258": {
+   "title": "NVIDIA stock rating reiterated by Wells Fargo after 10-Q filing reveals export control review - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNERHWXRTRndGZU82WHdoM0o2QmVlWDQ4QlJnQzFka1E4c0F1dXZ1ZUgwYWpURkhHampFLXo3MUo0V3RPRVZ0S3gyUVYzbm1pand0c2VBVHVaTEktNWQ4V2piX3NKd09saWpsbDE4Z3RUWjZYSVRRTXhVcnd2SlV2N0lhS1UxSHR4TXY5VURnVkZIa1I5UGFMRnhIY0cyb2JBalVKMjZXaXNPdm15MVNFR2lQdXNTTU5LajdpS3duNENaVk1QaWFnSEdsMUhQX3N4ampITWpmbGh4aS1vYUlORjBiS0pDR3c?oc=5",
+   "summary": "NVIDIA stock rating reiterated by Wells Fargo after 10-Q filing reveals export control review Investing.com",
+   "published": 1796887228,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796887892,
+   "id": "34eef59e499cf258",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "630b07f5a0ac46e1": {
+   "title": "Fed Raises Rates as Officials Signal More Increases Ahead - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5",
+   "summary": "Fed Raises Rates as Officials Signal More Increases Ahead The New York Times",
+   "published": 1796863470,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796887892,
+   "id": "630b07f5a0ac46e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f402a7f001f9409": {
+   "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0RuSmVRTW9xUE9iSFhhRV84Wkh3ZEx3WFAwZmZJUlZmb3FaajhzLWVYVTJlaWRCbjNKVkNxQVR1VmRIZUpIUUVlRS16VGdwSlZCeWJad1JXbDdLQ2Jsa2p2SGF2a1dXLXNYdlMteGFYN3VFTjBJeUtic0x0b1NHTVhJWlUxVXJDeEFvWHRCRkpwR3NmRkIyMUpLTDQzbkl5bFBLQ0k3TUFvTThuc0E5bExjX0VFOWh2Mmc?oc=5",
+   "summary": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting PBS",
+   "published": 1796824629,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796887892,
+   "id": "5f402a7f001f9409",
+   "score": 0.221,
+   "words": [
+    "lower",
+    "reserve"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
