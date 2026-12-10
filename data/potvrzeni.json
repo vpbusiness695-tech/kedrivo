@@ -23,8 +23,10 @@
    "direction": "short",
    "since": 1796896258,
    "until": 1796903458,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -47,12 +49,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796892663,
-   "until": 1796899863,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796904094,
+   "until": 1796911294,
+   "status": null,
+   "trades": []
   },
   "DOGE-short": {
    "coin": "DOGE",
