@@ -1,24 +1,5 @@
 {
  "articles": {
-  "f665c18f9951ea39": {
-   "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
-   "link": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
-   "summary": "Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027, the team said.",
-   "published": 1796723332,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796724088,
-   "id": "f665c18f9951ea39",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "77e889e00695b735": {
    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
    "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -90,25 +71,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4ad0f34b9fe2801a": {
-   "title": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMmx4amxxRGZYUUF0dkxORkJaTXNoUkE0ejVpaTRFVDdXVVoxMDlfb1h4Q3g0d2czZTB5d2ltS0RsQXQxQlUzQzZKUDFQVnN3Vk5BV09ZZmpFeWJoa3F3aFZNU2JaQWZpbUx3X2VkeGgzbU5PNE52bWp2YUwxdWlaYWlKSXdDXzh5UTFiei11cE1pVl9QOUVCYU44UkNsdU9EQlp3aHNQejJNanJRM2ZsRHFxV191UFV3dklTTWlMQ0ZiWWd4eFRqNFBGU0RBcGUwMjdrSlQxQ1c4OFE4T3lnMjBweHRYeWtxTi1KVUFn?oc=5",
-   "summary": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now. The Motley Fool",
-   "published": 1796723401,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796724661,
-   "id": "4ad0f34b9fe2801a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "9341ba88ef2200dd": {
    "title": "ARK Invest Crypto Purchases Hit $37M Amid Selloff - Bitcoin Foundation",
@@ -250,23 +212,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bf1ad58e4f62128a": {
-   "title": "Hedera’s Chief Policy Officer to Moderate Key Discussion - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWhJMG05ZUFCVU10RWVCTkZZN0g2T2FCQ3YxNjE2TE03aXF2SlZEZ0lTQ3QxaDNyTHE2STFwVGFKY2V1c09WY3NFU2oyWVE1NU52dTFZZHBzYlNKUnItZmpQc2MwVDN1QlFpdHpjV0NrYWhzbFlWajRXV1QyMmFCanh6U2I3Nmc?oc=5",
-   "summary": "Hedera’s Chief Policy Officer to Moderate Key Discussion Coinfomania",
-   "published": 1796723001,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796724661,
-   "id": "bf1ad58e4f62128a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a77c1abfabb60c1b": {
    "title": "Why Nvidia Stock Is Finding Overnight Trading a New Catalyst - Barron's",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOODctWWFBbmJVMWdCOExETkktTld1Q2wzeWN1Q3BVbkdMRGxrTDRFckZrck41aUtpc3NvS1djWVRES0hkTHhPZDE3MURLclBSZ2xkSkRyc25GaUFVaVFwWWhNUUIzNUxtejhSQXFmUGN3QUxGdVFNWnRza1RxeU1URXc5RG5fS2h1?oc=5",
@@ -280,23 +225,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "22a1e7141d0a4297": {
-   "title": "Fed expected to raise rates while Trump insists on lowering them - EL PAÍS English",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcVdzVTdJdHZ5V2J1RUNrZHFsRzZIMmdSaDkweEF4N1RUWTBsdjQxVEY3bWxZS21VSkpTTGZsZ3BkTWxnRDFGNjhLclBncDZGQlRuRTR4dUE5Wjgxel9OOVVkZURyMHJHRnJpSTZ5MDhDTzNPeFQzNHJRUkZGUE4wMlpyVnRPR2U5UUcyNHBMQWlhNDNybG1IUzRWa29uVDJqdmQzWVJsc25tMC1qV25GOUg4b1dnUnpna2JvZ1MyTWxsanp3ZHdv0gHbAUFVX3lxTFB1dFZkRGVydUJQSGt4WnItMXg1a1pweGZHaWMtcGdIcDROV2pFN2w0ZzRjeVhDSDFpMGR4WHJESng1SkxfbFh6eUxhVFZVMFF2OEx3QmhmbTY3aFlmNFZIRGp5WUx5MFhsanVHNEV4UjRPQlp0ZTdiNlduZERhcTNEZjlLeWFMaGdnWmFwLVowS283TW1zZjd3M05TLTFQU1Z3czFqdFQxMnpINVN0NEoxZkJ5WTZRZ3pWUDJMc0pyQXlNaGhpTjF2Y3ZZLTRfejRQS2pvYlVxT1pNRQ?oc=5",
-   "summary": "Fed expected to raise rates while Trump insists on lowering them EL PAÍS English",
-   "published": 1796723172,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796724661,
-   "id": "22a1e7141d0a4297",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -582,23 +510,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9a22664c4c01b14f": {
-   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVc4Ti1kMXA2dWVocHNsbEVIcUlqMXZoeW5objRRYmE1dnpNVkdxaFBlSzRfbWJFOVEtOEFZdWtTOGVWREF5U0lXTWZuck9QYWFrVzh5N1pEV0tJdlMzNk4zeEJoSFVWejR1ZVFUMUQxQzVxVkswc1RwaGxJYmhJUGY4dE9wdjdrdW5ObGZCNzhmLUVZZ256czEtc1hPamljR2xwS1FIZmg0Tm1BNVE?oc=5",
-   "summary": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) Nasdaq",
-   "published": 1796723160,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796725868,
-   "id": "9a22664c4c01b14f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "73cc669f3391be32": {
    "title": "£10k invested in Nvidia stock a month ago is currently worth… - Yahoo Finance UK",
@@ -1095,25 +1006,6 @@
    "words": [
     "breach"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2beb2731632c44d1": {
-   "title": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZlJETjFQV3JvN0VKQ1lEcU9KdElQZ3VzS21ZbXRLX1VjczFJZDY3SGJxbmU4d3hfWHMzNV9LX0hOdkdackNoUWkyQS1NN3NiU2Y3X3pWaHFER2xQSGstakFVVEwxNzZSbmpxcE5yT2hWMTZLUTZGYXlQNnBlMzhhT1VMYm1sZmQ3Z2tVSkhkWFZ1YXdYOW1TOElKZW5hYXY3aVRhNTgzLXkzeDlhclg3Um1rUDhNXzN6MTV3QXFKSDVvbFVwNVR6MlNZZ2pHanJCNHhPQlFBbDl0MFQyOEstWHE4RnFWRzU4SGs1VVozUHFkR19Jb0dsclRXbFMxNXl4cHhRaQ?oc=5",
-   "summary": "Had You Invested $10,000 in Bitcoin 5 Years Ago, Here's the Surprising Amount You'd Have Today The Globe and Mail",
-   "published": 1796722984,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796728257,
-   "id": "2beb2731632c44d1",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -8179,23 +8071,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "879b34eb7364fdf5": {
-   "title": "Why is NVIDIA stock climbing today? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdm5yUTY0NWl0dnI4UzZ5WDY5VFpvQkxsNERkRElVVy1val9iblRreE5tU1lZYmEzYnhBQ3owUlhWaDdDUjBIa1pWZmo3TDhNMmVQTzRtb0RLX29FMU1yNnZvVkVqWEZPbEYzaFdDZTgzN1NvWmtJcHhQeXdxMXFYTTk0M0RYMkZtV2pvTk8yMkVHSjFqWURuQy1BSGU?oc=5",
-   "summary": "Why is NVIDIA stock climbing today? Investing.com",
-   "published": 1796723035,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796745059,
-   "id": "879b34eb7364fdf5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "fd96ebe6c3bb1fca": {
    "title": "Buy and hold stocks for 10 years in the age of AI? OpenAI’s Sam Altman says he’d think twice.",
@@ -16184,23 +16059,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8729b9d038368064": {
-   "title": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemczeldCWEVVUkNiV2JveVdKSjFaR1BjZHhObml6Y2hCTGN0MElacldNai1TbnpNS3hHZ2FGVnhEVDNFMWw2TzN0cnVpZEVHTzlvSmwxdWJXc2lsVlJ2dGYxaXJ3ckNFMk9ISmRLTG9qQzkzZ2dUX1dZSEdhTjgtMk9MRGtjSWFTeU9rR1FGNThaVG9vNk0xbE1YdVZZUlpB?oc=5",
-   "summary": "Prediction: This Will Be Nvidia's Stock Price by Year-End 2027 (Hint: It Implies a Big Move) Yahoo Finance",
-   "published": 1796723161,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796764864,
-   "id": "8729b9d038368064",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "16bbfb11b5daee6c": {
    "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
@@ -58374,7 +58232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8644ce18f894598a": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds - Mitrade",
@@ -60803,6 +60661,181 @@
    "macro": false,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "4d238f8a14f30942": {
+   "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+   "summary": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 StoneX",
+   "published": 1796891028,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796896258,
+   "id": "4d238f8a14f30942",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08d3f579d9c9f344": {
+   "title": "Bitcoin price drops below $48,000 as market pressures mount - UkrMedia News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTlNITE9DRnVhM09saGNRZ2RUR2NCSldQbVJKZ2xwRWk1dGVWZFJtUzNlaTFLSllIUHhTZ0lmYmVmSkFtbWtrUGdyaV85YlpfbFpsSGxqeG9LTmpzbHV5dnRldnRQNGFOZThmMUFHZE9Lc1pTa1g4Rk9YRQ?oc=5",
+   "summary": "Bitcoin price drops below $48,000 as market pressures mount UkrMedia News",
+   "published": 1796893828,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796896258,
+   "id": "08d3f579d9c9f344",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcb4b1ac901b77ef": {
+   "title": "Why Is Ethereum Dropping Right Now - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZG9FSWh2YzBNZXRVLXhFS01GSS1BSThLWnVUTEJoa2ZiQllOZ0ZTN25UQU9ENzlEWTI4b0NLSC1NaXByYVdZd2FERjZvMENYS0ZWczM4VE5DQmFET3hJR3hLRDIwYXlhdU45ZWltZ0VzakRwYWpnSHRCb3FCY1UxOHFfZHZCOXpuQXZQdVNVTnVWQ0RhcVpz?oc=5",
+   "summary": "Why Is Ethereum Dropping Right Now LiteFinance",
+   "published": 1796895868,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796896258,
+   "id": "bcb4b1ac901b77ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "389f0bf7d816b177": {
+   "title": "Ripple (XRP) Price Predictions for this Week (December 10th) - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0plSG8tNC1FNm5Hakh0NXhXYldFQkZXNzBzYkRBUE1aN0E3MllSTGQ1LUdGNjFIc0FTcUpucWhXbmJqb0tHVEU1MlRFbWVWSFlDM0NySVVnOFNFTktUdzA3Z0xqZENhaUN4ZkhweTY3UXZQUV9LenJzVnZpa1RLQlBXRWFTYUJHZnc?oc=5",
+   "summary": "Ripple (XRP) Price Predictions for this Week (December 10th) CryptoPotato",
+   "published": 1796895960,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796896258,
+   "id": "389f0bf7d816b177",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83f9d61ff7130e15": {
+   "title": "Cardano's Hoskinson Says Ripple Veteran David Schwartz 'Could Fit the Bill' as Satoshi - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xUVpaajZwblpFS3ZCNE1feTNVeEJDbjhNR3ZyOEdLQUVSc3NKYXVsbUxvM0o0bjFNV1BzZ092cThOcEJDU1RYT0x0VkRZdmZxNVlNQktMMmRISURsU3E3TEx3Vjl0aEdfZldxUEZOa0N6MXdJZWc?oc=5",
+   "summary": "Cardano's Hoskinson Says Ripple Veteran David Schwartz 'Could Fit the Bill' as Satoshi BigGo Finance",
+   "published": 1796894760,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796896258,
+   "id": "83f9d61ff7130e15",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea5f7caac680ba16": {
+   "title": "Dogecoin struggles below $0.05 as whale confidence weakens - CoinJournal",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdW5lblRRMjJUNGFtLWY4WVBVNXNnWHlWLTNiX0tJOGVqS0VnaE01OGJmZklVRGRyYTFDZjhqY2ZzZVdoYTV0d1RlWXFmblJqYnRWTktnWmlEWUdPQmlBUDU5REYzNWkyYkprY0tQc1BOWGc3Q25PM3F4VEZ6aE5fNVNRdnY5alpwMWFOYUc4bXg?oc=5",
+   "summary": "Dogecoin struggles below $0.05 as whale confidence weakens CoinJournal",
+   "published": 1796894845,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796896258,
+   "id": "ea5f7caac680ba16",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b82be825dd899023": {
+   "title": "Cardano Founder Charles Hoskinson Warns of Potential Crypto Ban Calls in 2027 - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xRnRMTDFNQ0ZPcXgxLWZoVWZQN0ZFZ1ViMS1hZzd2OWh5b0luTlFnVlNJUVFienplLUpBdlMtYTdtejVWTE9CZkVtbUF3eGQyWm96VXlnUE9ZVm1FQXdWNjhlSlpBZ2cwTWV1WHRDSFFZUHhVLXRXNjVoVEM?oc=5",
+   "summary": "Cardano Founder Charles Hoskinson Warns of Potential Crypto Ban Calls in 2027 Kriptofoni",
+   "published": 1796889180,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796896258,
+   "id": "b82be825dd899023",
+   "score": -0.966,
+   "words": [
+    "ban",
+    "warns"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fac8c1def59b50a7": {
+   "title": "Fed rate hike puts pressure on BOK to raise rates as early as January next year - Korea JoongAng Daily",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3hkdTZYUlFEVy1EQ0FKV29XR3dQV2Q0UzJmVkhrLWVvLXFZanRxSTB3UU1xbkZEdThSZ2ZHQTdsTy1yNUhrd1p3Qm9pZjdneGVuak0zdUh1dUY2d2tfbXBlU2NNX3lOVFdvdmZTVUhwVS10bks3U3NDcTY4eDRRc0pLLXR4UDlVbTZsa1N0QTV0SjdIaFpJU3RQd193dVpmQW1ES040cV9LQ0NnTC1mTHhXdWlyQTR3WUp5dkRselREWTZIYktTbGVkWUY?oc=5",
+   "summary": "Fed rate hike puts pressure on BOK to raise rates as early as January next year Korea JoongAng Daily",
+   "published": 1796889838,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796896258,
+   "id": "fac8c1def59b50a7",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b02b06ab1d678dc2": {
+   "title": "Fed increases rates a quarter point, predicts further increases in 2027 that would squeeze dealers - Automotive News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTW13M1ZJcmdDTWZ2RDhPQmZFY2wtb2lsZGxiaXg4SjZyMmxUWlpwNEFiR0FLU0djWFVxQ21Eb3I4RHVMMGlobVVUU19ubWpsalRSVkJWWnlnd2VPcDh5bXdnRDhNdy1zdE9iampFeTFnOXcxOWxJbXIyV1FPY0dIRkZZNUpCUnRvUll1TXRrNURyRlhfLTFZdFJXdTA3ZmZi?oc=5",
+   "summary": "Fed increases rates a quarter point, predicts further increases in 2027 that would squeeze dealers Automotive News",
+   "published": 1796850840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796896258,
+   "id": "b02b06ab1d678dc2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
