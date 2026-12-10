@@ -1,26 +1,5 @@
 {
  "articles": {
-  "94cb5051cf95cea8": {
-   "title": "B HODL Buys 1.447 More Bitcoin, Raising Holdings to 169.934 BTC - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WLU1GNzNTYkI2UER5aS1IODM1R2Q4LUpqalFiOGpzdlA4ZjQxWXE3NGxZZkFCSmJyMlJMY2dWXzZqQlB6MHRDbmlVVTZ1Z1pUSHBkbQ?oc=5",
-   "summary": "B HODL Buys 1.447 More Bitcoin, Raising Holdings to 169.934 BTC bloomingbit",
-   "published": 1796722491,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796722853,
-   "id": "94cb5051cf95cea8",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f665c18f9951ea39": {
    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
    "link": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
@@ -488,23 +467,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "04ca35c6651719e5": {
-   "title": "Digital Assets News – Crypto, Stablecoins & Tokenisation - FF News",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zRVRYQUlQWlRhZi1CQ0pWallTbHhXalp1eEpVYVJ0RnU5dDgwbVVrS1R0YWthaXM0N1hhc3RpTEstNFljZUZPSQ?oc=5",
-   "summary": "Digital Assets News – Crypto, Stablecoins & Tokenisation FF News",
-   "published": 1796722685,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796725258,
-   "id": "04ca35c6651719e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -4592,25 +4554,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 17
-  },
-  "f1d7f0f91e45f4a2": {
-   "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZHo5SkE0c2o3TFpTSHY5YVJ4QlhBcEdfaFVhRFZwZThjUjYxNVMwR2Q5Ujh4Q0xJamlkbTdOYk5mR28tZURrSUJQb2lZVVZYR2ZyY0VB?oc=5",
-   "summary": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796722737,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796736674,
-   "id": "f1d7f0f91e45f4a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c822a5fdb22991a0": {
    "title": "XRP Below $1: Can Quantum Security Provide the Narrative for a Rally? - Benzinga",
@@ -13909,25 +13852,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 7
-  },
-  "7ab18233f3b0db89": {
-   "title": "Markets Are Ready for a Rate Hike. The Fed May Still Surprise Them - tastylive",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWdmanBBOEtKcDdiVmY2SlEzTkR1UTc4SDhFSTBPRmpkQWZLLW1GaXdCVjRGWlNJZmRrdDh2bXRranFCWVJqWFhIVkRxX0NaNW5OOFBjVmpQZmEtMVNaQk9mZ3JFeEgtdlBnUkpzWjhBSGpubkhQX2NWcGpoVmdqam1LTWdDaHBKSlFuNGl4ajVGbnpyMENpWThKTXBuMzdkY0V6bVRabzc?oc=5",
-   "summary": "Markets Are Ready for a Rate Hike. The Fed May Still Surprise Them tastylive",
-   "published": 1796722345,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796758858,
-   "id": "7ab18233f3b0db89",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "e83e26d66875345d": {
    "title": "Gold price rises ahead of Fed rate decision - Mining.com.au",
@@ -55305,7 +55229,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "706d032e9f055984": {
    "title": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade - Cryptonews.net",
@@ -59775,7 +59699,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "250654159eebe8f4": {
    "title": "ATO Wants Your Data, It's Going to Be Hacked!!! | Cardano Feed - Howl.Link",
@@ -60281,7 +60205,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b2b43a4d020d646": {
    "title": "Hong Kong expands tax breaks to Bitcoin and Ethereum investments - Crypto News",
@@ -60652,6 +60576,233 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "e36fc2f5b93fdda8": {
+   "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+   "link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+   "summary": "The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.",
+   "published": 1796895433,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "e36fc2f5b93fdda8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "44f4ece4ae72fdbd": {
+   "title": "Could a 520-byte limit stop Bitcoin from checking a quantum-resistant signature?",
+   "link": "https://cryptoslate.com/could-a-520-byte-limit-stop-bitcoin-from-checking-a-quantum-resistant-signature/",
+   "summary": "A Dec. 9 reviewer asked whether Tapscript’s per-item limit would kick in before Bitcoin nodes could check the proposed 3,309-byte signature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796895529,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "44f4ece4ae72fdbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9a0037a5004e365": {
+   "title": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmZEZEwxNTF1dE45VkZNTDF4aHlkZ2kzUFpnRlVfWTZ5UGxFeXZvRzdTQU11WnAwVGZtamZFTk9ObVZDOElmcE5TRzZRVm9XdkVVRGo2cTNfUjhGT3piVHhFcERWb2VMWDVFRks2QzFqXy01alRmMDNkbDBXeUhndW5wekV4U2cwN0d2cEVDMEZsN2da?oc=5",
+   "summary": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn Yahoo Finance",
+   "published": 1796886720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "b9a0037a5004e365",
+   "score": 0.874,
+   "words": [
+    "record high"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "29b34f4e256236fa": {
+   "title": "Senator Lummis Introduces HOLD Act, Says Bitcoin Belongs to Its Users - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXlkU2lZaVZPSFJyYXo1NGZCQUdGd0hTbVBpWnB3X2hLQnNYbWY2aWh6RjdLRW9zTEtEVGFnZjU5ak5mWFp0VHY0TXZxUEhNbnBTeXh2Uk5GRjc0eWVRTElPMWItUGxLazlOV1dtenAzOEZuVWgwRG9QR0xnR3RmQnY4cmlMNU82MlpiaHBEbG1yNjV3MWI0VFFWVUrSAaIBQVVfeXFMTW9DVFl6cFZySlQ5TW0wWTBSWktFTHlacE5VcVRQVmw0OXlDV1kzUlpYcTJROVRhRk1yNlhtejk1TmxobDI5aW1YS0NUdGxSV3pmY1JpbjR4SnhaSG1ULUliWE9nYzVLSEhScjNuT3RWdDNkZ0JoTWRKR1c0V2VkTlRSSEhKMGdIbjh0VXlHWFgxN2g2NXFDSG9NRmowUlQxVi1n?oc=5",
+   "summary": "Senator Lummis Introduces HOLD Act, Says Bitcoin Belongs to Its Users Coinpedia",
+   "published": 1796894221,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "29b34f4e256236fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1ada59627ecae071": {
+   "title": "Upbit confirms large Bitcoin transfers as exchange upgrades cold wallet security - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oTDVPVHhHOE5vUkhmX2Vfc3dHOEhWNjIzVzJkeHdvaUgxa2tOa1ZCZ1NjWmxQZ0lhTnl3VXQ1YmpOaDFQRDZObWgxanczM2F5M2xsU19OU1c4dXVnRXUzZTJucENSMkpBSDlteHRTMWtlZ0dzclpVV0lVZHFzUQ?oc=5",
+   "summary": "Upbit confirms large Bitcoin transfers as exchange upgrades cold wallet security Crypto News",
+   "published": 1796894115,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "1ada59627ecae071",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ee1e9aa02337181": {
+   "title": "Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0N6aGNydDRBZFVlUWZDSGV1WWNud0tjUGZ2eXFDVDcxWG5faFJmQlBnSFFuMUpkenVRcEtiS1BuNW9UU0lWZ1lVNDRRaDlmWndRR1c0b0hucV85WjVlV25TM3JzZ0QwQWxZV3ZpMm16SWJGNDlsRWZpbkJDbmYteGlhY081ZC0wY254TXF1NDRLUDNVdkx1MmtjQnFrWEJqUTl1S0JaNmFkY2QtZ1dvWWpjbWFRM3pjal9XY3dVSmllTGZLOVpZdzQteHNPdVB2?oc=5",
+   "summary": "Ethereum price flashes its strongest bottom signal since the 2022 crypto crash TradingView",
+   "published": 1796890729,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "2ee1e9aa02337181",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "42859506a0730c6d": {
+   "title": "XRP, XLM Eye Recovery as Technical Headwinds Persist - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcFVmMEZBckc0RDdIX3Rpb1JGV2p5WC1wWFFXMGJUVThGZEt0ZWpLR1EtWU12TF9SUUx5bk5OckwxUVFLV3dxYjF0M2Nxb0I0OXVwOHRTbFdyTFQzQ0JTRE1DcWtUWDdnMEJrODB4VF9hTmZCMkUtRGhpLURLODRablJWaE1IdlJERTBoZmxiYnVzTzRZaEJJ?oc=5",
+   "summary": "XRP, XLM Eye Recovery as Technical Headwinds Persist TradingPedia",
+   "published": 1796894897,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "42859506a0730c6d",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2b8677813721291": {
+   "title": "Binance pushes back against quantum fears as CZ questions crypto market panic - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZSVFFNll5MmFZY3hGVGpGdkNEVVB2WkhUUGRoaW5BT0dKbS12cVR1RmNxU2hldkhpT2VoVHA2UHNtLThNRVJ6ZUl5TEpFanlhTzB6V2dWVEJNdUxDUVlBbEdKckc4dEVPcmlV?oc=5",
+   "summary": "Binance pushes back against quantum fears as CZ questions crypto market panic Crypto News",
+   "published": 1796895284,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796895662,
+   "id": "f2b8677813721291",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54aac6009791f526": {
+   "title": "Hong Kong passes crypto tax break bill for private funds and family offices - The Block",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkJKLWJBQ3R1MDdjbnlBNEs1ZHoyalp2ME1aZ2Z4VGFNSnlUeVZ5cTd6bDg3U3F5d2lqMmlZbTl1djZIaEhSc3dKVTBUOEVqaXBnd1pobTFGamlaT1N5UkhoMUluMDNaaThXVzRqemcyNHJQbURqMHVnaERuYS1jVGZwT3ZsNzZxTE8ydWZhbVdDUlk?oc=5",
+   "summary": "Hong Kong passes crypto tax break bill for private funds and family offices The Block",
+   "published": 1796895420,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796895662,
+   "id": "54aac6009791f526",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3e15e231d2110439": {
+   "title": "Lummis Suggests Using CLARITY Act Framework for Crypto Regulations - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHgwLWJmYkFueFU0OXZwd0h3cVJocjMybGc2VU9HVDEyejBfYnF0TDhGQXlDS2NjdEpNcGpia3R0Q1FjaEJnMDFpeklWNXdvaDB2TDI3blZ6V2dsME85ZzR2dG9NRkFQbUtjdjlUQ0VLS0Vrc2IzX2lfX3dyMGRubWFNaGI4eXI3NDlMVjRtT2twZk53?oc=5",
+   "summary": "Lummis Suggests Using CLARITY Act Framework for Crypto Regulations ForkLog",
+   "published": 1796888959,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796895662,
+   "id": "3e15e231d2110439",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d174bfa4f4b9e82": {
+   "title": "CLARITY Act could live on through SEC and CFTC rules, Lummis says - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03QWZWN0dSMS1NeXdreHlYdUdKaDZaLWJGRG1HdmRHcVFnR1ZNWHBoTVB5aW05RU5rbmQ1NTJ1MHJQVGppeVNQOHVkZlNCVVIydkRYa1V6TVdGYnJxbEpfSVFvVEpvdHhoeTBScXVkWXY4dTF5ZHAtTXFn?oc=5",
+   "summary": "CLARITY Act could live on through SEC and CFTC rules, Lummis says Crypto News",
+   "published": 1796884740,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796895662,
+   "id": "9d174bfa4f4b9e82",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b99f9551e756a5e": {
+   "title": "Binance IT Security Hack Prompts Primary Laptop Travel Ban - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OQ0pmb1hYYXBvbTgtTUU0dXVfaFh6WU15dk1GOU96NXZsRktmV3hoOTU5Zjk4R3A1QmVmOEN4ZFFqUWxvRkgwZVZBMUptYnBIOFFnYlNnTmJUamNNb2JVSm11MlFKODZ5MmU4bjBDM0o?oc=5",
+   "summary": "Binance IT Security Hack Prompts Primary Laptop Travel Ban The Cryptonomist",
+   "published": 1796894823,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796895662,
+   "id": "3b99f9551e756a5e",
+   "score": -0.998,
+   "words": [
+    "ban",
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
