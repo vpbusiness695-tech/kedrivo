@@ -1,22 +1,5 @@
 {
  "articles": {
-  "f89a71b8d0d87e3b": {
-   "title": "British Pound weakens below 1.3000, Fed rate decision looms - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR05iUHdSemdzb2V4c3pFVXFrbEhxeFBHaG8ycmNSNXpraVB1Q2ZJTERETGR2SHpldFEtU1hmSGZNVDZpclJqQVBGTkpHUktTX0ttc0xNSTFLY0E1bF9MT1BmbGowdTJxWU1za0tLQnlDMkNnX2tQME5ienVfR2xsdVNZOGZnYnJJenJoaDktMlpCWWxrbGM3c3hQM1JQdVFiR1E?oc=5",
-   "summary": "British Pound weakens below 1.3000, Fed rate decision looms FXStreet",
-   "published": 1796693506,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796694066,
-   "id": "f89a71b8d0d87e3b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a73ac5ee03ad7d4f": {
    "title": "Chainlink Targets 2027 for Post-Quantum Security Rollout",
    "link": "https://thedefiant.io/news/security/chainlink-targets-2027-for-post-quantum-security-rollout",
@@ -83,28 +66,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ea52224019485433": {
-   "title": "Tornado Cash loses $44 million after Ethereum warning - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPczdKQno1a1ZRS1ZYTVQydXVWc2o2M0t0UzVPWGNFZVVGS1pHRGlsRW5Mc0hVazRtRWpwTlRMUE82OFF0S0JVNGxFSnpHVUhraXY1WmhQMEE3Y2dSSEkxWmhnRkJrdndXMldFRnQyTWN5Nmp4d3EwZnVXaFhqVGx6bXNac3ZZSlFMNGc?oc=5",
-   "summary": "Tornado Cash loses $44 million after Ethereum warning grafa.com",
-   "published": 1796693974,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796695106,
-   "id": "ea52224019485433",
-   "score": -0.782,
-   "words": [
-    "loses",
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e31fed0cdb8f8243": {
    "title": "Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsTjVpT0xuc3BnMDhpUmZOa3pCSXBUWDBhbDNPN0Yzd0taZ2tiVmZsbXV4akwzNTlGMG9TUWpldVBPcC1kOC1RdWtZRXJOUktLV25MSmRfR0FwQQ?oc=5",
@@ -123,23 +84,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d06f65b05f0766bc": {
-   "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONmMtQ0VxZHI0LTlvQTRnT05jN0VWMDdnV2pVUU5uYkJGRHpoVEZXSmFHRmFvRm1UQlEzeTZDaXVMTTZKTTR2Znk2YUJQU3hEQnpHTW9OeXk0dVI1RVIyMmlKWnh6MnBRZVh6UlF4LW1DNm1kUHRvUndBeWFMNGpuRllaZDF5SmhfcVktZHpyZm5LaDJuS0hiMlE1b24tbmdrUHFtN1IyM18wX0VhOHNvSWtJanV3dWxtVmNWazZ6MThnU2xOMnU1SFdnMmk2WVRRNU44bkJJQjZHTHdUVGFobDV4WFlaVGd3akNBbm5IWG03dFZEamhtT1ZOd1ZORjQ1OWtuLTNVTUhscjl3dlhCQ3h4WFYzTmQwcGk1RFV4V05JOTNpZElrcVNn?oc=5",
-   "summary": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst The Globe and Mail",
-   "published": 1796693803,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796695862,
-   "id": "d06f65b05f0766bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "741d5c3860c43bbd": {
    "title": "👍 Price, 👍 Price, Live Charts, and Marketcap - Coinbase",
@@ -14289,23 +14233,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "05e8ced1591bb602": {
-   "title": "Scotland Football Association Fan Token Price (SFA/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42c1pGZzZkTnl5SWNFRmdOdkN6TE9rT0hPMm5Ed1ZUZ2k4R190WHNKWlp0MkRTei1weW1lVGpxWVROT3YyOXRhQWlFaUNNS09TcFl1ZlBBR3hqUFA5bFBiX3h5dXYwcG5LcE9SN3kxdEp3b2hSdV9IY0ZMRHA?oc=5",
-   "summary": "Scotland Football Association Fan Token Price (SFA/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796694060,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "05e8ced1591bb602",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "199ee9398a361515": {
    "title": "USDi Price (USDi/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idnYyYjlySnh5MXE5VXNMSk9DQWkxRWFEcUNFcG41Y3RucURPTmhfNVdfR0d1MFNEakxLNTVmbFRLSW1MaE1nX1lGQXEtcUVJdnc?oc=5",
@@ -27781,7 +27708,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "becdf567a81d471b": {
    "title": "Ethereum: Mainnet plans add opt-in post-quantum signatures - Q1 2027 - TradingView",
@@ -28507,7 +28434,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "6be92083ff74f23d": {
    "title": "Paal AI Price, PAAL Price, Live Charts, and Marketcap - Coinbase",
@@ -33915,7 +33842,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "52ce5b8f46ee9227": {
    "title": "GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss - Yahoo Finance",
@@ -38079,7 +38006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "b351f06f680e2ec6": {
    "title": "Ethereum flashes first weekly buy signal since June 2025 as ETF outflows persist - PrimeXBT",
@@ -38647,7 +38574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "9bcfd408a011bd24": {
    "title": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows - Crypto Briefing",
@@ -60522,7 +60449,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8d4dbbc06fde5d65": {
    "title": "XRP Could Face Another Major Crash Because of Institutional Debt - BeInCrypto",
@@ -61458,6 +61385,137 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3cb2c5f879f416bf": {
+   "title": "Bitcoin Price Prediction: BTC Could Push Toward $58K, But Downside Risks Remain High - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdW96cDZYc1pnekphQzN3Y1NwN3lfUDQxdTJBU0NYMGZlU1ZmM3BBTUpWYTBHQkpIOGJSWExONTRKSmhXYnU0ODdmd3JXTDRhMTJXVFdSbDl0M2FPd1VzR3EyQ2E5RXdzMUdCRnFVOERtM1ltM21MVVZBZm5VeVV4eUZfTzRid2pxWTNFWlNtLTRZbWVya2lXN28yN1lxanBQYkl6Z2NrOUZaeXpVX1ZiWkxmNEhJbFI3T1pDZ0xHd08xVWRhYk5JTS1LSTU?oc=5",
+   "summary": "Bitcoin Price Prediction: BTC Could Push Toward $58K, But Downside Risks Remain High FXEmpire",
+   "published": 1796860620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796866863,
+   "id": "3cb2c5f879f416bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "686004181eb30f39": {
+   "title": "Bitcoin Holds Below $51,000 Ahead of Fed Decision - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzhrNkdsUi1uamo0NVBydWg5V1F4dG1KdllwQklxRThvSmVicDZQb214UUdtRng1Z2ZYX0xsaTdBYUh1THZsN3hGU2pzQ2ZhV1dPNGZXYTBEMVZOVnJqMlpPUXhkbmR2QUJSOUdaSnZzZ093cENHUWh0bGwtOFB6TVFwMjVsQzVSMmxnN3BIbE96bHVrYXc?oc=5",
+   "summary": "Bitcoin Holds Below $51,000 Ahead of Fed Decision Moomoo",
+   "published": 1796860668,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796866863,
+   "id": "686004181eb30f39",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3a979e50e784f5e1": {
+   "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2VjQS00RjJWaDhqdHVBeTNvenlvOThrb0Z4cEFvVE0xVDJMR3ZWTDl2QVgwSjREYlRhTk1YbmtKYVdacWdDQ0ZuZGhqb05WUFMxa3lMbE9wODgzRDlXWUsyMWNOWm9ZbmVmRzF0emNzZjJ1ZWd5dVQyRGJWSWFGSnJpZWlwRjQ0cXVCRDJ2azdia0JWa2RPM0hiRHU2WG5LR0V0bG8yWmdXRE9MNnVOd3phLUJ3dlBHTVRRQVE4Z25IN3EtR24zd2ZHcV82R1NkZUhCWXBrcXlUVzMwYkVUc29oQ19lUktrNXhkYUlETjg1dw?oc=5",
+   "summary": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? 24/7 Wall St.",
+   "published": 1796862360,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796866863,
+   "id": "3a979e50e784f5e1",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "6aac1c524497efcb": {
+   "title": "Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10 - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRERvT2Z3aS1sN1lsVlQ4b2RyeHRUSG9OV19JTld1clV1N2xhX1U0WERTSGppU0lHYmtvbWZ3bDNWMWJNVVQxcG1NUDBLTzAzWmFSbHhETWhmMGxJUjY2MWJRVVBDN19ZMll2V20wc1N3RnRQYllqQm4zX050elVQU0NTSHJzS00?oc=5",
+   "summary": "Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10 Binance",
+   "published": 1796866131,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796866863,
+   "id": "6aac1c524497efcb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58e4c559684d962e": {
+   "title": "Winklevoss-backed Cypherpunk to reverse split shares 1-for-10 amid year of Nasdaq warnings - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BRnY5Qmh5bUNEdGljT1NSd3Y4X1lCWjEtVVFWMGpFTFVjVzB2QnBqZm83MmN6UVRobXNyNUN0VmUtbkVRbi1HbWJmajkxN1F4dTVKWXhGaEhBS0ZRNHFUcnRpaEY2MG1md3BvSnBha2o1TnpqVEJmUg?oc=5",
+   "summary": "Winklevoss-backed Cypherpunk to reverse split shares 1-for-10 amid year of Nasdaq warnings Cryptopolitan",
+   "published": 1796842807,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796866863,
+   "id": "58e4c559684d962e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "710e5bf9beb8a4f7": {
+   "title": "A look Trump's relationship with Nvidia and his personal financial gains - PBS",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2g2RE1hZ0hFWlA2NFZTT0Myc3Zpa3o2bjd0LWd5QWlCdmtWTmRhR2oydTdob2tPYTdEbFh5dkZfQXZVYU9zemdkcDdCUkNBUV80dko4QlRwbTNMbDlsUUYxdmg4N3F1RDU3SkR6VFBoajBna0pnQkJmVk8xUFNNVWNjWG52OUd0T2s0VzlKVVVOSWdiZDB5ZHI5cnlwbHVrRlVIQXFXUEI?oc=5",
+   "summary": "A look Trump's relationship with Nvidia and his personal financial gains PBS",
+   "published": 1796858738,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796866863,
+   "id": "710e5bf9beb8a4f7",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c48988c16d751635": {
+   "title": "Colette Kress earned the equivalent of $77,000 per hour for her 11 days as interim Nvidia CEO - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGdiMXVFZm5UWjM4bGlvRl9hb2pVVldMa3R0SDJwU3lCT3ZBV2M1WGZKWk00RVctWTB3XzVOWEM2WmktLUludXNnZ0Etckk4Vy12VFZiMmpBbEJUbUR1bl95RDd0c3VaWmY1OFRRSFIzUFZtMTlodzhpN1M3TGUweTFJNW5EcGZvZVVUa3QyMTJrMHlTYjBlcDZoN0V5MmhQWU5pZDl3aw?oc=5",
+   "summary": "Colette Kress earned the equivalent of $77,000 per hour for her 11 days as interim Nvidia CEO Business Insider",
+   "published": 1796861040,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796866863,
+   "id": "c48988c16d751635",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
