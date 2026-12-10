@@ -3,12 +3,10 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1796891470,
-   "until": 1796898670,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1796893200,
-   "confirm_price": 1454.71
+   "since": 1796902283,
+   "until": 1796909483,
+   "status": null,
+   "trades": []
   },
   "LTC-short": {
    "coin": "LTC",
