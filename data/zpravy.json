@@ -1,26 +1,5 @@
 {
  "articles": {
-  "b65770ab845fce32": {
-   "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVGJ5ejNUU0ZhWnFPOC1yTmdQeU85VXRnTjN2QkxIRTJZWl9IU0o0RVRobE5iOVdBeWtrdXZVT2VsQU54SHBjZW1ET2ZwSEltTnA4T1pycVdOMzg?oc=5",
-   "summary": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play Cryptonews.net",
-   "published": 1796769253,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796769657,
-   "id": "b65770ab845fce32",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fcee874697d92012": {
    "title": "BitMine is about to own 5% of Ethereum: what happens when it stops buying? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmemJ3V280WGRRSkc4NGRMQmFsTHRpZDlwcUlNeHNMSGttX24ycDBRblZlZjA5SnUybzdIQ29UZkhhdktjcXFWN09VYS1jRGJiRmFmQjMxQnhXQQ?oc=5",
@@ -235,23 +214,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0b6c17aa677c584": {
-   "title": "SEC floats changes for broker-dealer rules related to crypto - American Banker",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEdPd1NQR2FlOGJaQTlsOVkzTl9YZEdmZV9WWlZldUl1REhqR2h2WWFMVEIwcWNmbE9WU2M5NVdVRGRycFZXOS1Pa0o5MkJHUTB1RmdfRzNLd0NsdHdTQ0Vka0M1bUJfdjFCX19ZM1ZkcGRuRzVSWHcxLUNGYmZ2Ym1nLTZEVjhTZy1NU1RZQy1kU2d0cU1Ybk55SW8?oc=5",
-   "summary": "SEC floats changes for broker-dealer rules related to crypto American Banker",
-   "published": 1796769362,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796771450,
-   "id": "d0b6c17aa677c584",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -957,27 +919,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "27e4a5832674427a": {
-   "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnlzT29PNFVqaVEyZmZpczVUbUM2OFFPdDJ1WUJUeUxNelJWSWZtdDVzZHY3TTNuM2VJUGFSdGFSXzExZE1taU9TWE4yRENnN3BpMG5CTTRqRXVfbHdCS0gxc0R5STZxaHBWbGg0amwwLUhLNmZHUkZycVJrUXZDMHotQ0Z0VlBkRFBIbGVLS0J1VjRWYmZTc1JGcXY1dlQxRnpUNkNBdTRaSFd5d2ctSGxyMENSQnY1cWRwZ1dsOA?oc=5",
-   "summary": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack WSJ",
-   "published": 1796769094,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796776149,
-   "id": "27e4a5832674427a",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -18304,23 +18245,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7b3813d375da4c51": {
-   "title": "Grm Price (GRM/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HdlNrd1lQSnRna3J2NG5mamZNWDdqY3pYbzdBcWpaRWQxV3JLcE9mRFVwVmJLMEVCbU55dTRSYmFpeF82Z3RiRUJLRmE?oc=5",
-   "summary": "Grm Price (GRM/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796769480,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796830863,
-   "id": "7b3813d375da4c51",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
-  },
   "fa09eb3768e2ec3f": {
    "title": "Crypto Is At EXTREME FEAR... And The U.S. Just Opened $11 TRILLION In 401(k)s To It | Cardano Feed - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GMGtKMjNockZXeGNHcG1mV3dLLV9kTldYVlB3cGxCdkpJQ3lQQkM2V3lDLVRNZFRfTkFz?oc=5",
@@ -31906,7 +31830,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e1fb8c31a92182a8": {
    "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
@@ -31942,7 +31866,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8ca8a3ccc4e316d2": {
    "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - The Globe and Mail",
@@ -32204,7 +32128,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c06cb99a9c864f48": {
    "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
@@ -45084,7 +45008,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5fc3460cda6018f2": {
    "title": "Bitcoin long-term holders realized over $5.4B in losses last week, Whale Alert says - TradingView",
@@ -60813,6 +60737,102 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "de1a766abff49777": {
+   "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWVltZmo0bmRtU2ozOEVobW5wMG1qS000dTNGRXRvaTJqZ3pweDM3UG05SVhGb3RobmtMYWo0UVhRZGxvS3V6LUQ3VUFBVDMwRXgzM1hGckR5ajBaZWIzOWFGUTRRZXp4WnZtRVdVejNBOTM3eE9NRWdOZVdmVjZuMmNTa0drSXZlMjM4RW5zVVBtQ0Jqd2VoekRtZlYxaC1QU3E0RmoxMjl1UG1TZFNnMTZBTFhfOVdzeVUxN3pSRmh1bFlfV2lFdUp1VkxBcFdfTGVmNkpBZnY4RVhYd1RrMlFlLW9ERG1IUHFweUFpSUlGQUNndlVoRVQ4cndmVDhDcTd0aEM2Ny1hV3NITGxSWllR?oc=5",
+   "summary": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto The Motley Fool",
+   "published": 1796941718,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796942457,
+   "id": "de1a766abff49777",
+   "score": -0.874,
+   "words": [
+    "falls",
+    "sticky inflation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "756bf2d4a39c7ce8": {
+   "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNkd6aWtDakQ0eUVQa3BWLVlkdmVCNTRSbkpTSmZhajVBS1VtOGZ6WmoyN09wNmhYeklfSHB3dENyRkdnQy1aVjF6d3M1U25GV3RZN005dHh0cTFndUFkSWRuMlp2bjNHdllQUU85TkdiVVNFSkpwS09aWlJmZk1jaEJkMzBQaFdZTlY5TzhPTlRYU3o4bmlZM2xjS0VRaHNGaTlTV1BvSW5WUEU0ckdqU3d4czRiX2w1Ym0zZndGczJ2Ukdn?oc=5",
+   "summary": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? 24/7 Wall St.",
+   "published": 1796941980,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796942457,
+   "id": "756bf2d4a39c7ce8",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fb4d440b27961a7e": {
+   "title": "Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0hSeE1sVjF2WHFZYmtvenhEU1k0VGg0V0F6MmQwTGlrZFJtQ2RqbllxdFo3NHByRVhLNDBUVG5IM0gwbThaT2p4bzVfV1ljVW5YSXNhZGp6OWM1b2lMX3VpMGpJMGZ5WXlVQUhTOVlZdk13R0ZkS054eWVNelN6MFk4X19ONHpRWnYtWUllYjNLLV81aHdCNlo0bWw0M2pvU0M4VDhEakl6OUHSAasBQVVfeXFMTldIUnhNbFYxdlhxWWJrb3p4RFNZNFRoNFdBejJkMExpa2RSbUNkam5ZcXRaNzRwckVYSzQwVFRuSDNIMG04Wk9qeG81X1dZY1VuWElzYWRqejljNW9pTF91aTBqSTBmeVl5VUFIUzlZWXZNd0dGZEtOeHllTXpTejBZOF9fTjR6UVp2LVlJZWIzSy1fNWh3QjZaNG1sNDNqb1NDOFQ4RGpJejlB?oc=5",
+   "summary": "Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027 Coinpedia",
+   "published": 1796942419,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796942457,
+   "id": "fb4d440b27961a7e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5822f4889d722ab0": {
+   "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
+   "summary": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle Investor's Business Daily",
+   "published": 1796939520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796942457,
+   "id": "5822f4889d722ab0",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "80ae1bcc21dc2d8a": {
+   "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5",
+   "summary": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears WSJ",
+   "published": 1796938260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796942457,
+   "id": "80ae1bcc21dc2d8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

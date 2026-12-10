@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1684.82,
    "entry_ts": 1796936488,
-   "checked": 1796941894,
+   "checked": 1796942457,
    "reason": "„Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com“; sentiment XRP −0,21 (35 zpráv za 24 h); trend: cena 0,7890 $ pod 50h průměrem 0,8049 $; RSI 14: 32",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "158",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.19,
-   "last_price": 0.7896,
+   "unrealized": 6.78,
+   "last_price": 0.7854,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 753.94,
    "entry_ts": 1796936488,
-   "checked": 1796941894,
+   "checked": 1796942457,
    "reason": "„Dogecoin Long Liquidations Reach $662,830 as Market Reverses - www.tokenpost.com“; sentiment DOGE −0,03 (12 zpráv za 24 h); trend: cena 0,0476 $ pod 50h průměrem 0,0484 $; RSI 14: 34",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "160",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.97,
-   "last_price": 0.04772,
+   "unrealized": 0.15,
+   "last_price": 0.04746,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -116,6 +116,122 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "RSI 30 je přeprodané"
+  },
+  {
+   "id": 150,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.788453,
+   "sl": 0.796138268970856,
+   "sl_initial": 0.796138268970856,
+   "tp1": 0.7769250965437158,
+   "tp2": 0.7730824620582877,
+   "tp": 0.7730824620582877,
+   "qty": 2194.728252832929,
+   "qty_open": 2194.728252832929,
+   "risk_usd": 19.3,
+   "notional": 1730.44,
+   "entry_ts": 1796940087,
+   "checked": 1796940087,
+   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com“; sentiment XRP −0,22 (32 zpráv za 24 h); trend: cena 0,7885 $ pod 50h průměrem 0,8038 $; RSI 14: 32",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": "161",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.21,
+   "last_price": 0.788453,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com",
+   "fees": 0.86522,
+   "slippage": 0.346088,
+   "funding": 0.0,
+   "funding_ts": 1796940087,
+   "trailing": false,
+   "atr": 0.005123512647237415,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 29 je přeprodané"
+  },
+  {
+   "id": 151,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04759581,
+   "sl": 0.04811954513626681,
+   "sl_initial": 0.04811954513626681,
+   "tp1": 0.04681020729559979,
+   "tp2": 0.04654833972746638,
+   "tp": 0.04654833972746638,
+   "qty": 16336.827078401213,
+   "qty_open": 16336.827078401213,
+   "risk_usd": 9.65,
+   "notional": 777.56,
+   "entry_ts": 1796940087,
+   "checked": 1796940087,
+   "reason": "„Dogecoin Long Liquidations Reach $662,830 as Market Reverses - www.tokenpost.com“; sentiment DOGE +0,12 (13 zpráv za 24 h); trend: cena 0,0476 $ pod 50h průměrem 0,0484 $; RSI 14: 37",
+   "quality": 69,
+   "trend_ok": true,
+   "suggestion_id": "162",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.54,
+   "last_price": 0.04759581,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Long Liquidations Reach $662,830 as Market Reverses - www.tokenpost.com",
+   "fees": 0.388782,
+   "slippage": 0.155513,
+   "funding": 0.0,
+   "funding_ts": 1796940087,
+   "trailing": false,
+   "atr": 0.0003491567575112065,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment +0,12), skóre kvality 25 < 60"
   }
  ],
  "closed": [
@@ -10326,14 +10442,14 @@
   ],
   [
    1796941894,
-   1939.46
+   1952.55
   ]
  ],
- "next_id": 150,
+ "next_id": 152,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796941256,
-  1940.63
+  1796942457,
+  1952.55
  ]
 }
