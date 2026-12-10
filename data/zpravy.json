@@ -133,25 +133,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0b2801732dc714d7": {
-   "title": "Solana businesses get a path to quantum-resistant signing with Altitude - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFlrWnRoY0xTLW03QVVpOXd6NWF2UHNkcTdQekhUZ0MtT1MxSUJNMi1LakZXVzd6OEhodHdQZmo3TnhhbkRXM3lUSG5uTDJCeU5JTHpIM2FZLUpweU4wdHhsNVpxYkFyZTRCX05FZ29icEJjTWIxUHp5Q2R3dWpEWks3S1UtX3lwQmplbW1Ma3BRN3JESEU4?oc=5",
-   "summary": "Solana businesses get a path to quantum-resistant signing with Altitude Crypto News",
-   "published": 1796724023,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796724661,
-   "id": "0b2801732dc714d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ac42df95554cb399": {
    "title": "What Is Infinity Token? INF Price, Trading and Risks - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWl8yUHFZTWVaYUtzY1lfQ2ttRGRlejJKMUZJWlpsMVk4VE53WlpaNjlNWEIzYzhJeG16RmVueDA3THRQUzgwSThHX1Q1Y2xYVVJVWlp4QjdITk5FZEZFOWE5bi1qMkJ2b3lScHllNUpHWDVseGhQNjNrNnM0anBBQ3N6b3NKNnZkTkVLTjE5a2hTVGFYdGpPeW9tVnJCU3ZsdkJTaXNhZ3c?oc=5",
@@ -221,59 +202,6 @@
    "kind": "trhy",
    "first_seen": 1796724661,
    "id": "a77c1abfabb60c1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f1cef9009f5c97a": {
-   "title": "Dow Jones evening star flags downside risk ahead of Fed - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmJFbVM5YWl2NW1RSGZsaFhiLTMyOUNodFh1QzB4aHBGMjVjUXU3THg4QkhPc0cxQ2plb05md1hoanpSNWJqMUJNUEJrN0tpUHFOZDRvWVBSN09TNXZSSkRJLTBUamdUMmNEaXlZMFkxZTVhV1A1TzlUOF9KT1FDSjQ1ZFU2N2JoNEJJSkJhTUhHYlF2SHRDMzFTd1gxT1N0cHZ3Z0V3?oc=5",
-   "summary": "Dow Jones evening star flags downside risk ahead of Fed StoneX",
-   "published": 1796723765,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796724661,
-   "id": "6f1cef9009f5c97a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a9260fc1066e7527": {
-   "title": "Nasdaq Futures Rise as AI Trade Steadies - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3M2WkcyaVlCdFFWbi1TUDVyU2phbnlzR3FCSFpSaEhWUk9hNnpzaWZuQVk5Y1NrU1J4bzZaWnhTTU42RTNXUWpLZXBsV1NCUVRWYVdwVzhQdnEwYjRzVlpPdW1VZEhDWkpUMG02SVdPZVllVVpGbnFjOElPUEpqdGJJX0haS2J5Y1Y2ag?oc=5",
-   "summary": "Nasdaq Futures Rise as AI Trade Steadies WSJ",
-   "published": 1796723460,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796724661,
-   "id": "a9260fc1066e7527",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dd9c190106cf1ed1": {
-   "title": "GBP/USD, DAX Forecast: Two trades to watch - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclhET1NWWl9HWk8xOHpQbGszYUw4ZmVGanZYMVFjWFdRR3dPOXQ0UG10T0lHR0RxdHR6WkE2X1dWeGxtQlRhcUFzNVFfNE9MdlVzLS1mTVZkVW1kOUFPTGdBTDg3LUtGQmFlLVdEcXp2VUkxTmhlVWo3QWs5cVQxVDNLclZnVVA3TGRrOWZycUZyYkRBWVV3U0Zn?oc=5",
-   "summary": "GBP/USD, DAX Forecast: Two trades to watch StoneX",
-   "published": 1796723763,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796724661,
-   "id": "dd9c190106cf1ed1",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -398,40 +326,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "eefb05a46f00c673": {
-   "title": "Fed Expected To Hike Interest Rates Despite Trump’s Latest Call for a ‘Giant’ Cut - Realtor.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUVvUTdCc0VpVWxBeUktNG1VSktJNnNwMExWdjlHRTh6S25iSWNBdVdIdHdTUzI4RTdjeXJfVWwxUk9MZlZ3NzVKZldsc2pIajdIWFpRbG1iZlVRdFIwLVNDeUhZZDFPUEFzQ2hna1NEOS1RNkVrU2xCdFM5c0RxRm1sUmo4V2hxeGRHaTE1RERuVTNxS1UwV3pXOU9yUEhBTUE?oc=5",
-   "summary": "Fed Expected To Hike Interest Rates Despite Trump’s Latest Call for a ‘Giant’ Cut Realtor.com",
-   "published": 1796724000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796725258,
-   "id": "eefb05a46f00c673",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "566ab3009ff62548": {
-   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "published": 1796724001,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796725258,
-   "id": "566ab3009ff62548",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "53c1a0637f113ac2": {
    "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal",
    "link": "https://cryptoslate.com/bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the-deal/",
@@ -508,23 +402,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "73cc669f3391be32": {
-   "title": "£10k invested in Nvidia stock a month ago is currently worth… - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUE9ncWhLUDg5SmY4UVZRdFdnaHVWLURJRTN4ODJfVzV5dlpjblE4T1dRZ2JJUWw0N2pzUmNLN3NTTTdmN0I0QlZlYnJxVFgxSmMxVC16cUY1RWZSaVJHUkk2bVhKMy1GODVZcDEtR3piMFpfRW1vMHM2WG11VU5qM2F3NzB5S2c?oc=5",
-   "summary": "£10k invested in Nvidia stock a month ago is currently worth… Yahoo Finance UK",
-   "published": 1796724024,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796725868,
-   "id": "73cc669f3391be32",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1691,26 +1568,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ec0c7d8026f0a69": {
-   "title": "European Shares Advance as Oil Prices Decline Ahead of Federal Reserve Interest Rate Decision - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmVYRHh1QmhtbnFKSERpdS1NbC1oUmhvcFN1VlgyYjR0ODgxUGZaTjV5ckFQc2xfTktiLTVlVDBaNlBSbWZJYmJRQms1eFVIUmFQdjlkN3FSYWRRWEJsbjMxdjEtN2pMdmRYMjZ1UWc2b2RwLVRHVnk1X3ZEMFNNd2dCWGRGMmtMZmt3?oc=5",
-   "summary": "European Shares Advance as Oil Prices Decline Ahead of Federal Reserve Interest Rate Decision Yahoo Finance UK",
-   "published": 1796723897,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796730059,
-   "id": "7ec0c7d8026f0a69",
-   "score": -0.075,
-   "words": [
-    "decline",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -7032,23 +6889,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "655e23aed57a806b": {
-   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
-   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796723496,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796743264,
-   "id": "655e23aed57a806b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "b5d5da21095672b4": {
    "title": "UNDP Launches Third Blockchain Accelerator Cohort - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMnJDRDFJZ0pwd05uQ0s3YXZfVG1EcXYzY0lDTHF6Q1RYaE1lRWRLbGUybmtuelVuZ3VuTFY4OGFPSmJNUmt2bXZORUc2Y1Q1SHR4cGR3OEJIQ0tUb25KQXBjdzJPMF9NT3BfV2xic0NKcXRRc0lBQUVWd09SVnRDZDM3RUo0Z2l6R3JB?oc=5",
@@ -7711,23 +7551,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "199ee9398a361515": {
-   "title": "USDi Price (USDi/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idnYyYjlySnh5MXE5VXNMSk9DQWkxRWFEcUNFcG41Y3RucURPTmhfNVdfR0d1MFNEakxLNTVmbFRLSW1MaE1nX1lGQXEtcUVJdnc?oc=5",
-   "summary": "USDi Price (USDi/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796723880,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796744461,
-   "id": "199ee9398a361515",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "45686753d9dc9fe4": {
    "title": "Cardano Price Forecast: ADA tags $0.13 as co-founder Hoskinson shares post-quantum update - www.tmgm.com",
@@ -34412,7 +34235,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d73e666b77218f87": {
    "title": "Sterling eyes fourth straight day of gains ahead of Fed rate call - Reuters",
@@ -60470,7 +60293,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b9a0037a5004e365": {
    "title": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn - Yahoo Finance",
@@ -60837,6 +60660,84 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "f34934c31b2e21a0": {
+   "title": "EU Council and Parliament reach agreement on digital euro rules",
+   "link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending.",
+   "published": 1796896493,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796896895,
+   "id": "f34934c31b2e21a0",
+   "score": 0.245,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dc1c6bf290cff5d": {
+   "title": "Fed Dot Plot Signals Two More Hikes in 2027 - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcG5jd0xac0VKUWxXNXZtY2YyRkZzbnJYUUNYbFE5ckJodWI5aU5ZLXVzcUc2UzhKTHFnVFNNSzRMLWhyYTZ3Ul84X0lGOTE2MllXOXBWRzJMcXk4bDZDeVNrVnBBZXU4TjYySUJmc3JHNHhuU0duWDRTTDQ5ck9RaXRLZEthUDNzODRBOVM5MmhGSmx2MldxbElfcl9uaC0tek9mQU5CcFJFSDhnSXNHcGlqM2hKZkdT?oc=5",
+   "summary": "Fed Dot Plot Signals Two More Hikes in 2027 Bitcoin Foundation",
+   "published": 1796896344,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796896895,
+   "id": "7dc1c6bf290cff5d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97ec4b643ac3243d": {
+   "title": "\"Trading Turds\": Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It \"Noxious Poison.\" Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNb3ZoSWpzNnNmRzhucy1pQWZjOUpsYktTMTFSakFRQVN4LWE0UkltVUtuNzVvUVFHLUJTbkkxY0I5bFRSVW9QMmVzVlJSZmRBanZvbmw3NVZoakZuaENiRmJkVmRXa0t6X0hiVlE1MGZ1b1FETHJQNUN4T3o3TkZ4T0JRbjVISFR6dlpxU1JFa3FwVWN3b0RrR3FobGp2LVpXREVTaU9BQ18tYm5mWk9UMDI2bF9zaWFlbjlsTG5FMEt1UEFiTi1uMW0tdVcwYThfUnNwUjl1NGY4X3MzOF9MR0t5eTRwd0phYjR0M0xkRjQyNHZlMXpaQVBEem14RFVic0NkZkF1QnNXeVc3dndlZzU2UlJKc210NGxMWHo5MW5EUmZYZmVyX25iRVVfc0RqQVNDdG1qVngwZjduMUZyTjY5SQ?oc=5",
+   "summary": "\"Trading Turds\": Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It \"Noxious Poison.\" Will The Latest Fed Hike Prove Munger Right With BTC Already About 60% Below Its Record? 24/7 Wall St.",
+   "published": 1796896620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796896895,
+   "id": "97ec4b643ac3243d",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49a8745391924f7a": {
+   "title": "Could a 520-byte limit stop Bitcoin from checking a quantum-resistant signature? - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDV4M1VMYkd1bklpU203azlCNUQ0TE5oSURTMzVDZ01zaGlZX013dlpfMFV5dDd5SzZzWkFSVjhYNTJ4N01xbjRnMy1nVHhYamgyRmxhZDd4azZqLUdpd1hZcktfN1QyMkx1RU9DRXZQOE5BMnJfalhkN2lVYU5rRGJySGFudFE1S2NjeUg1X0NRc0YtcnZQYURzbjhLNlotS2xnSk9UZw?oc=5",
+   "summary": "Could a 520-byte limit stop Bitcoin from checking a quantum-resistant signature? CryptoSlate",
+   "published": 1796895529,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796896895,
+   "id": "49a8745391924f7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

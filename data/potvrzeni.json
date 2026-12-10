@@ -145,8 +145,10 @@
    "direction": "long",
    "since": 1796889058,
    "until": 1796896258,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-short": {
    "coin": "LINK",
@@ -178,8 +180,10 @@
    "direction": "long",
    "since": 1796886089,
    "until": 1796893289,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
