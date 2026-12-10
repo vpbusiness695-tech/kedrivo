@@ -1,61 +1,5 @@
 {
  "articles": {
-  "949772714cb3bd80": {
-   "title": "S&P Gives First DeFi Vault Risk Grade to Steakhouse",
-   "link": "https://thedefiant.io/converge/defi/s-p-gives-first-defi-vault-risk-grade-to-steakhouse",
-   "summary": "Steakhouse’s Prime USDC vault received a BBB(v), an assessment of depositors’ risk of loss, not a credit rating.",
-   "published": 1796767125,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796767290,
-   "id": "949772714cb3bd80",
-   "score": -0.149,
-   "words": [
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b4c2cbcefd84196": {
-   "title": "Wealthsimple Picks Tempo for Canadian-Dollar Stablecoin",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/wealthsimple-picks-tempo-for-canadian-dollar-stablecoin",
-   "summary": "Clients can buy Tetra Trust’s CADD directly with Canadian dollars and send it to a compatible external wallet.",
-   "published": 1796767107,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796767290,
-   "id": "1b4c2cbcefd84196",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ad1a9fae5c07898a": {
-   "title": "Robinhood Says Crypto Perpetuals Are Live in Its US App",
-   "link": "https://thedefiant.io/news/cefi/robinhood-says-crypto-perpetuals-are-live-in-its-us-app",
-   "summary": "The broker lists the same eight contracts it announced in September, but now shows up to 10x leverage on all eight in the lowest position-size tier.",
-   "published": 1796767089,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796767290,
-   "id": "ad1a9fae5c07898a",
-   "score": 0.221,
-   "words": [
-    "lists",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e2e13c5385cb6b94": {
    "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
    "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
@@ -93,42 +37,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "7dfc06f4e56f268b": {
-   "title": "Lululemon has gotten off to a tough start this holiday season",
-   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
-   "published": 1796767200,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796767859,
-   "id": "7dfc06f4e56f268b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e9c890d7f617fd3e": {
-   "title": "What to Do About Satoshi’s $50 Billion in Dormant Bitcoin - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQnVJLVF4aXI4eU9ZbUxkaWhyUW5yVk9DTndTdUEzaDVWcHlJZ2psdWlyR3lUSVZYLVFoWmF3XzBkWTFpV2luWXNfVjdZN19HUDI3M3diYzRiNEFSZlFVTC1KTGV5UjhHQmZnWlZnUnk3Nk55RXFLcVpKMklLWlVlYnV5QV9BLXdENHZRckUtV2haR2FBbkhCMTVKeVBKNVp3TFQxMXN3VlVhTHowc0QtUGN3?oc=5",
-   "summary": "What to Do About Satoshi’s $50 Billion in Dormant Bitcoin Bloomberg.com",
-   "published": 1796767201,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796767859,
-   "id": "e9c890d7f617fd3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "72675f7ac4922dd6": {
    "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash? - 24/7 Wall St.",
@@ -801,25 +709,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a125b2637c9869ad": {
-   "title": "CRYPTO IS SAVED BULL MARKET 2027 CONFIRMED! | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBRR0FaVFJZNzNQb3JRaUUybGhuLWYwUlZ3T3BRT1Y5LVVZeDk4bDYxNDNuUERpalMxS2hv?oc=5",
-   "summary": "CRYPTO IS SAVED BULL MARKET 2027 CONFIRMED! | Cardano Feed Howl.Link",
-   "published": 1796767230,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796771450,
-   "id": "a125b2637c9869ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0b6c17aa677c584": {
    "title": "SEC floats changes for broker-dealer rules related to crypto - American Banker",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEdPd1NQR2FlOGJaQTlsOVkzTl9YZEdmZV9WWlZldUl1REhqR2h2WWFMVEIwcWNmbE9WU2M5NVdVRGRycFZXOS1Pa0o5MkJHUTB1RmdfRzNLd0NsdHdTQ0Vka0M1bUJfdjFCX19ZM1ZkcGRuRzVSWHcxLUNGYmZ2Ym1nLTZEVjhTZy1NU1RZQy1kU2d0cU1Ybk55SW8?oc=5",
@@ -1265,40 +1154,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2df31416132d49b2": {
-   "title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTG0waHpuVE5YbVV5OXhPLU8wNXIxa3hRM01MWlZrTWVSN0xNbzFJbXc5NUtmVnBtOVlzdmNGRnpMVVlQNEdZMW5MQ1Zva2pkMThmZG1sdzFzWm1jRkJlRXpkWl83enR0aEJta3R3WWNuTEQzVm9qbXhwMVRXdndmcE9nOUVUd0lkWEFfbjRDUFJZQ0pnMFJyTmtiTWE?oc=5",
-   "summary": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares Yahoo Finance",
-   "published": 1796766760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796773862,
-   "id": "2df31416132d49b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7d1d35f29fb552f": {
-   "title": "Huang Moves $26 Billion Nvidia Stock Into Trusts Putting Estate Taxes at Risk - The Wealth Advisor",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUldlV3lyblZjYkxOUkE5VktaT19Xc1ExejJSc2EyZ1U3UkdXaURUQjJQaW00SDVjVXhYUHNuRC10M3dJeW5wcm5wOC1obDFuNjRlNmhzakYwODQ4WHp3RUZrUHF1amE1MERHN19uREJXNFBEeHF2THlmY1MzMnVCQmxGcTZqbmdjVGRDYXhSeU9MeDVqRGxzZmhQX0Z0UUIyb0JwWjc3ck9OTHhiZ2c?oc=5",
-   "summary": "Huang Moves $26 Billion Nvidia Stock Into Trusts Putting Estate Taxes at Risk The Wealth Advisor",
-   "published": 1796767235,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796773862,
-   "id": "b7d1d35f29fb552f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -28760,23 +28615,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "83dc5ddce0ba9ad2": {
-   "title": "Deportivo De La Coruna vs Bilbao: Total Goals - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JVDZXd0l5SzRqS0FocTExUDZBMFp1bUlPQ3BCRV9CdXozUS05VkhTQk9QTXBDRURuV3A0dko0bXZLTV9RWkJzc2xNeEFwV1VodGpCYjNvcFNlOVIzTlN5ZTBTcXpWb3FPVkNTd2RmYVRfSW8taFd4NmRR?oc=5",
-   "summary": "Deportivo De La Coruna vs Bilbao: Total Goals Coinbase",
-   "published": 1796766968,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796850654,
-   "id": "83dc5ddce0ba9ad2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "73bd5d654dd8102a": {
    "title": "Just how shady is Trump’s Nvidia stock? - The Verge",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVBobDBrcnpBUTJnMExLaE01R29udUpIMTh6a2kxd19sU2QyOTBRTldpcHRHcENPUGVuSEl2RUR5V29mNUVJeWlDaFdSSzFMb29uMHlCd1dndUhiNm94VU5CQXgyZWNDbHVDb1Vybng1bklITW5PdExZYnFKN0lNdzVsekNNcWxWa3hCeg?oc=5",
@@ -30994,7 +30832,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3c901b83d82a7321": {
    "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q - MarketWatch",
@@ -31239,7 +31077,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "cc7b066733332a45": {
    "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes - NBC News",
@@ -31438,7 +31276,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "642f42ae2e695feb": {
    "title": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging? - 24/7 Wall St.",
@@ -33446,7 +33284,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6711bce3ae8ad878": {
    "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
@@ -33694,7 +33532,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "25162fc4d61b49ed": {
    "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
@@ -33955,7 +33793,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "66ecab9abcc8032e": {
    "title": "Trump Rages Over Fed Rate Hike - The Fiscal Times",
@@ -36730,7 +36568,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "362818c1a536f39a": {
    "title": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 - PRESS Insider",
@@ -37390,7 +37228,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d20de3b5e7f9dbdb": {
    "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim - BeInCrypto",
@@ -37694,7 +37532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "2a5d6d95108eaef9": {
    "title": "Ethereum Security Upgrade: Vitalik Eyes a 100-Year Hash Plan - CoinGabbar",
@@ -38215,7 +38053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ed19faf5c2993f8d": {
    "title": "Vitalik: Ethereum May Upgrade Core Cryptography in 2027–2028, Potentially Adopting SHA3-384 - TradingView",
@@ -39761,7 +39599,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "3c8ff5ea222395ea": {
    "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
@@ -43038,7 +42876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "7c9bf6e9214a8479": {
    "title": "INK Phase 2 Distribution: 10+ Hour Wait, What Holders Must Know - CoinGabbar",
@@ -46619,7 +46457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "e47f48473728ff0a": {
    "title": "Dogecoin fell below $0.05 after the Fed raised rates, while its current downturn reached a record 2,038 days. - Pluang",
@@ -47158,7 +46996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "64345e4f407be61e": {
    "title": "Misconceptions About the Public Blockchain Post-Quantum Race: Why You Can't Just Focus on Timelines? And What Makes Eth… - 深潮TechFlow",
@@ -48647,7 +48485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "efd246a2cae56427": {
    "title": "1 NOAF to SOL - NOAF to Solana Live Exchange Rate - Bleap",
@@ -49070,7 +48908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "1cb5534110318263": {
    "title": "Virtune Expands Crypto ETP Custody Infrastructure with BitGo Partnership - FF News",
@@ -49838,7 +49676,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fcb2c1cae7c29826": {
    "title": "Solana price falls 30%: Can SOL hold above $50? - Crypto News",
@@ -54392,7 +54230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "69c28e371fb977c0": {
    "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 - The Motley Fool",
@@ -55000,7 +54838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "97043d60348a7465": {
    "title": "5 OHM to BNB - Olympus to Binance Coin Live Exchange Rate - Bleap",
@@ -56663,7 +56501,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "9af879d8ba657b1e": {
    "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
@@ -56954,7 +56792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "fecf98c9733f5a98": {
    "title": "1 BUFDOG to XRP - Buffer Dog to Ripple Live Exchange Rate - Bleap",
@@ -57028,7 +56866,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "698574252c3d833a": {
    "title": "Cardano Price Forecast: ADA consolidates as US CPI holds steady - Mitrade",
@@ -57750,7 +57588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "33ef93d0486abd44": {
    "title": "Nvidia stock wipes out all gains from Jensen Huang's return as CEO - Quartz",
@@ -58381,7 +58219,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "de0653ea151ed7a1": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - AMBCrypto",
@@ -59695,7 +59533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "74e9d6f0f7ab318d": {
    "title": "Convert 100 ADA (Cardano) to USD (United States Dollar) - Bybit",
@@ -60636,7 +60474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7bbb9c0684733740": {
    "title": "Bitcoin Active Addresses Rocket to 17-month High - Coinpedia",
@@ -60898,6 +60736,101 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37d5e04dbbf56c53": {
+   "title": "Clavicular claims he has hard evidence on Satoshi Nakamoto and needs 2 weeks to reveal it",
+   "link": "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/",
+   "summary": "The looksmaxxing streamer claims two familiar Satoshi candidates worked together before Bitcoin’s release. He says he has the evidence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796938816,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796940087,
+   "id": "37d5e04dbbf56c53",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2208a4ecfaa72bd9": {
+   "title": "Dogecoin Below 5 Cents, Down 58% in 2026: Is DOGE Finished? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkQ5VmVWbXBZcEVMbF84TF9KeTJpSzdsTk5QOVNocjNfajNLd2lpUUxHYjZUU04wZVNCQ0VlNHBkY2pIRjFzSTYyX2NqTVI0TWptem91eWp6ZGZ0eDl1RGp1NVNsMS1tbUgxMVNKQUFCZ2Q1dGNxQ1FLdFhyem02bnNvR0hKQ2NzUVg4dXUtSUVjMjdzZE9JSGN2RGNTNUNqSmVrdWZHVFJDTnd5MFNTT3lELTI?oc=5",
+   "summary": "Dogecoin Below 5 Cents, Down 58% in 2026: Is DOGE Finished? TradingView",
+   "published": 1796936105,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796940087,
+   "id": "2208a4ecfaa72bd9",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2ca710895db289bd": {
+   "title": "Dogecoin price on Dec 10, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRU9YSnJ2VmJfR01oUDNYUnRKWkVsSG5QQzQ1V3hRT25SZzNRemRkdXdLcXdPeV9ZaXB3dXNhQXRscGxPb21kRTNwa0VwMkl1Q0ZEZUlsQUM1Um1LU1Buc2R5bjcxaHN5T0RMWlBqYzZRdFd4bEQwbkh0OTI2akx0aUJHX0VHTDYxY1pVSHdSZEdKWmNycnZZMXNHdjMxREFOZXJzSy1ZSFZ1SG9aWHludE9XZjY?oc=5",
+   "summary": "Dogecoin price on Dec 10, 2026 at 3pm EST Crypto Prediction Market Robinhood",
+   "published": 1796929542,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796940087,
+   "id": "2ca710895db289bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 15
+  },
+  "a72e7c6b02338a91": {
+   "title": "Charles Hoskinson Comments on David Schwartz and Satoshi Nakamoto - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSDc4R2Ewb09BcUw1em9NSGpYaF9lOS1XLXIzYmtGYnRubVVjNkpfaHVpOG0tRkFUYk14Z0MxS1dKNXdZVmF4LXV6T3FjVlYyempPcHo0TW9oMl8yeE9aM2p2emVWWV96N1BfMjU3aGNaR2lMTFpILUpCaHNLQ2NLQUo1azAwVVU?oc=5",
+   "summary": "Charles Hoskinson Comments on David Schwartz and Satoshi Nakamoto Kriptofoni",
+   "published": 1796921700,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796940087,
+   "id": "a72e7c6b02338a91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5aa49b9d4a2b5092": {
+   "title": "NYSE Taps Clear Street for Tokenized Stocks on Avalanche - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNU1GOUNveWxrTVNrNHBnSW0yQTAwM254M1hkU2lFR2I5Yzh6Ujc5X0lvY2stbjQ4cDFEaEZ0VDFpTFotRjEwemRKZ1l2R0xyZnFkUnpKRUVxYmlpempVeGlJQk9ESDVnZHRBYWc2cU42cXp6ei03ZXNEUXlIOWpfYmJNWDlKV2g4UGNJRjhkMA?oc=5",
+   "summary": "NYSE Taps Clear Street for Tokenized Stocks on Avalanche CoinMarketCap",
+   "published": 1796930100,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796940087,
+   "id": "5aa49b9d4a2b5092",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

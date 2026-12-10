@@ -28,21 +28,25 @@
    "direction": "short",
    "since": 1796930467,
    "until": 1796937667,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      45
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
    "since": 1796931673,
    "until": 1796938873,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "XRP-short": {
    "coin": "XRP",
@@ -67,8 +71,10 @@
    "direction": "short",
    "since": 1796931673,
    "until": 1796938873,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "XRP-long": {
    "coin": "XRP",
