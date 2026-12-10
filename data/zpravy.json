@@ -1,97 +1,5 @@
 {
  "articles": {
-  "5f677eb9ca73ac2e": {
-   "title": "MetaMask Adds Paycheck Deposits in the US and Brazil",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/metamask-adds-paycheck-deposits-in-the-us-and-brazil",
-   "summary": "Employers can pay by ACH or wire in the US and by Pix in Brazil without using crypto themselves.",
-   "published": 1796743107,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796743264,
-   "id": "5f677eb9ca73ac2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7cc4d133c1abaad": {
-   "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-   "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
-   "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
-   "published": 1796743080,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796743264,
-   "id": "e7cc4d133c1abaad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5ca3491aaa1b379a": {
-   "title": "Validators Solutions urges password reset after Solana security incident - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1BpV29xSkdoWW5jZkJUTHZfdUE5MVREbHBhUW52bkZrVTl1QmZnOFFYTmJIYVZQMU5QYzBkNFRJeTc2SW9BSUliemNGMzNBUlRFbWZVa1N0emNOTGNmT3liTUpmRWpia19TX2FNZ243WHhOaGllYUdwN1FQNVZYd0xPM2ZieDFNTWJVNmR1XzhhajFTNWw5RzJESFVoWlA0U2c?oc=5",
-   "summary": "Validators Solutions urges password reset after Solana security incident Crypto Briefing",
-   "published": 1796743116,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796743264,
-   "id": "5ca3491aaa1b379a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c79612f1b59fa7b": {
-   "title": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXNMTU16cENCUGpBZDl1NXd5RHlLYzNnQi1kT0FmWVZlRTlrRGVXbnlyQ0UybFN0dUoxdVVNLWczVTN6RjE1WVJvYnNYTm5ndENXc25iNzdCX0RNbVFsbDI0RVFrZGlLTjdrNkt3Vlcxa21vSFRuQzU1SzBBVHQ2ZjJWTkxiZ0VsSTVqYk5zRHN2Q3FQZ2hGVExfdXJzT1hlc1ktOFlqZWlZWlhCQ053ZkZFV0QzYUdwazhJWUlqSzAzNkZYR0NxcW5GWEVjQy12WWRycHBPcjVxUQ?oc=5",
-   "summary": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead? CryptoRank",
-   "published": 1796742914,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796743264,
-   "id": "1c79612f1b59fa7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "14a1aa3b8dd8e6d7": {
-   "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDFvVGRkcUZPbjdrVEUzMFp4UzVhQXNYUEstQWstWS1WWlVtczVWeUNvM2N3TXJHZktpR01uRGo2TzZkaXdpTUsweFE3TXVBVXhyX1NBdnpJc3Vzai1KU1Nvc1hzX2xuMDhrb3lUdENmREtRYThCT016d2tzMjZBbC1vYzlnYWFabWszczZJdU1hYlV3elU4Y1hMTjdmVFVleWRRYXZKZnhaajFETnoxT0VLbw?oc=5",
-   "summary": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow FOREX.com",
-   "published": 1796742750,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796743264,
-   "id": "14a1aa3b8dd8e6d7",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "87078ed50941bf4f": {
    "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
    "link": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
@@ -110,28 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c44a2c8bc315601f": {
-   "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
-   "link": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
-   "summary": "A client notice gives Dec. 16 as the start of the wallet upgrade and Jan. 19 for the default move from addresses that have already sent a withdrawal. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796743245,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796743883,
-   "id": "c44a2c8bc315601f",
-   "score": -0.173,
-   "words": [
-    "default",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7a81d6dbe495f343": {
    "title": "Visa’s AI Shopping Test Finds Errors Before Checkout",
@@ -188,27 +74,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "91eab34593c700a1": {
-   "title": "Crypto SWOT: Higher Treasury yields could keep Bitcoin under pressure - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVZvRTJ4dTV6SzFTS0J5MVVVZ2JERlNaMDNqNjZCaE5WLURmM29CbG1UT2lvVy0tWlpra3pEVzMxeWFheTRnRGlGMW1OOHh2SFYyYXJ2eEhTNnV6cm5hVUtxcUV0N3VXZWhFaVNKZnJycEVOTExVSV9Pc3dwY2lGUzRrSlpQU0dta2NQcWp6SVRZa3hkNkZyVlRCQzRNVmZWbUtRUjZWY0FSNm9fMmc?oc=5",
-   "summary": "Crypto SWOT: Higher Treasury yields could keep Bitcoin under pressure Kitco",
-   "published": 1796742820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796743883,
-   "id": "91eab34593c700a1",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1246a7bb72d79205": {
    "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUlR1emdYRzBEQVNUeWZHNGRMV2pZbFlKZWk0NmZLUjh2MG1Zeko2a3JXZmV0NEYtbmtRLWtaUExDOENQdUd1V0tRd1c3dVVuQWNpSXZpOGM3N0tfa2I1TFJrOXFXbTVOWjNzQV82QmJTb3RmNE0zUXFrbjF4cnM5RA?oc=5",
@@ -242,25 +107,6 @@
     "record",
     "up"
    ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "02306b833a8f75e1": {
-   "title": "Latitude.sh security incident hits hosts of about 15% of Solana stake - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcXhmSU4zcUpkQU1fbWx4WVZfakpnOWR4WG1XNUMwbnVYLVRESkp0SUFzUG8wVkM1M1NpVko2MGtRbjJFX2E2Q0tKN1U1SVd4TEFmTVJoNkxCWVUzMDRjTUxMU0E3a1FtQkNHRXB2aWVCQVFDWlFVUm0yVTBCMldaaA?oc=5",
-   "summary": "Latitude.sh security incident hits hosts of about 15% of Solana stake Crypto Briefing",
-   "published": 1796743074,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796743883,
-   "id": "02306b833a8f75e1",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "SOL"
    ],
@@ -655,25 +501,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7aec0f764f13563b": {
-   "title": "What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0FaNWZ6LXlqcVpCQkxxSXpiZEFEc2Rub3hsdnk5REJsX2d0TUNQRkNXbVpkZnhkSFVuVnAzcEFRakFDM3gzME04S3pWazB2VHhUcHF4cS1FQ1JvUV9TQU1QaTg4eVBUUHVMZWJLV2xVbUktanVWTmcxaFMzai1Ga1FSUXNncVNxU3VFeWVlSEc4S1RIWkdTWF9Lbk8tSXlV?oc=5",
-   "summary": "What Does Strategy (MSTR) Joining A Bitcoin Security Consortium Change? Yahoo Finance",
-   "published": 1796742722,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796745059,
-   "id": "7aec0f764f13563b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1e259dfbe8456acc": {
    "title": "Deutsche Bank Asks: Is the Bitcoin Fairy Tale Over? - The Dark Side Of The Boom",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU3Zpdkh0T3R5U2MtTTBKYzdiSmswaWJoNFZYMUpsU1h6bzdCazJtX3k5VTVoM2tMcUFnRFFNcGFBV0oxejBCWnl5eU9sMUFmcnlreDhqNmlGSXBRUUZwMUt0U3M2UHIyTFJtUXU0YU9VMS16ZHUySHhjWnhkdURLb0R5cw?oc=5",
@@ -767,25 +594,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "05a419693c9b4b7e": {
-   "title": "MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXE0dW91SWpCcE5wckRwb1JMR2pXTTZlRXQ1RTRvNVRHTnpVZklSM0JfRVNiNmF1ZGY0WVVvekNhclBKNkRDZVRsTmxpT3JtVUF2ZzNVSGNsMDYxQ282TUhZUUpRakF0dVNWWjlueDF0UEQ5TmpwaVpSb2V4UFdmb0pZR3IyaFN5VHFTbnVHOFVqSGo5Q1B3?oc=5",
-   "summary": "MARA Holdings (MARA) Sold Off With Bitcoin, Is The Stock Still Undervalued? Yahoo Finance",
-   "published": 1796742728,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796745689,
-   "id": "05a419693c9b4b7e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bfba3fa660dd9085": {
    "title": "PQAI #2: Cryptographic War Mode - ethereum.org",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCYVVsbWpDT0cwc21IX1J4VjlZXzNVNXlLTG9seU5IYktMbTJZNUVObXlaTGpLeGdWd0p2MlhrbWJQSHdpalZQeFlNS1c4S29vU0xkbEZB?oc=5",
@@ -799,25 +607,6 @@
    "words": [
     "war"
    ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "797c735e84ce7c4e": {
-   "title": "CYBER HORNET S&P 500 and Ethereum 75/25 Strategy ETF (EEE) ETF Price and Holdings - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXBiREg4YjNNbDVWYkQ4bUJRXy1GX25zNUtUR3VlaEM1emZhelVSZUlhb2RleC02NHhCVzJoNFlnSDhuVlh5UVRjYjlhSDZLRGZXa3NFVzhfMEd5SjNFM0xaSURsbktqR0NnLVZwaXdlYkNITm5idVZ6LWxTNExfajJ1SVdxWDBiYVE0Zkt4R3ZWcVpONzZhRlBkLTVqRHlLaFR3bmZlLV95QjEy?oc=5",
-   "summary": "CYBER HORNET S&P 500 and Ethereum 75/25 Strategy ETF (EEE) ETF Price and Holdings Business Insider",
-   "published": 1796742661,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796745689,
-   "id": "797c735e84ce7c4e",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "ETH"
    ],
@@ -884,23 +673,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "97917e07975fc78e": {
-   "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUHJIN3hLcHkyNjF2RzB0WlBMa3JjUldlUS10cmdYaUl4aUh3akthX3BBb1NzeVFQY1lFeHp6ZzZRd2JhV2dVN2dPRmNOTXdsVllUWUdLX01hVFBSWEZONG5zY0dXdUUzRjR2WGtPT3NvYk1xTVBDZkxEMXoyTl9Sam9uLWxzUmNlZFotcGhNdE1wVXFnX3BwV3E3SGdjMmI1a1NiSHg2aEVSTnU3ZnRKcGFRVTZJN0JZNWJtMm40WlVsMnRTZGVmVDV0dm5ndkh0eUVPS1JEUGs3LUlwZGNrbzJn?oc=5",
-   "summary": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried MarketWatch",
-   "published": 1796743080,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796745689,
-   "id": "97917e07975fc78e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "a4a29205880a6938": {
    "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
@@ -1806,25 +1578,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0d189bda8d689236": {
-   "title": "Polymarket Prices 16% Odds Bitcoin Dips to $35,000 by December 31 After Cryptography Scare - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVjh1cVNsQ241eGxsRHVpM3IwN2IxZFhsOC1tbEt5WUZudEJ1QWYzbEZJWTUxNWJjdGtfWVUwbTY2aG44TnhucXdhY0xkQTVFS0w2eXdjUjNCZEN1V1F2LTZxdnhfU1JSMk9QV0ZZbjU2bDBaekgzWXlvTTZzWE1SQWEtbXJrNW9SYjRQZA?oc=5",
-   "summary": "Polymarket Prices 16% Odds Bitcoin Dips to $35,000 by December 31 After Cryptography Scare shattered.io",
-   "published": 1796743124,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796748659,
-   "id": "0d189bda8d689236",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7718347170fb2600": {
    "title": "Ethereum Foundation Declares 'War Mode,' Makes Post-Quantum and Post-AI Security Top Priority - TradingView",
@@ -8905,23 +8658,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a6dcd4487a76130c": {
-   "title": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veVNJWkFXZlYtNzVkbmEwN1FGbHhfeTNaWjdSaFJDeHhGLVRid2JjZ1VFZFQ1UFVvN2NUWURHWndyLXdtNkFFU3IxX3UxTzNLT2pQNlFn?oc=5",
-   "summary": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796743200,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796768458,
-   "id": "a6dcd4487a76130c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "c5098541b1eec847": {
    "title": "401(k) Crypto Rule Final: Safe Harbor for $10.8T Market - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHBBZVY4RHdxbFFBcUw0Znl4dWM4ZW9hRGNBdHZ1TTNzNkc3X2luQVJJOE9aUW05aFBEaDBzQWNaLU5RR1pKVG14Yjd6MURkYnVCS3RSbk1mYWhFbUFXTW1YSC04TEFnQUVGRjEtckgyQmxTYVBHQTdwRUl6cEowNmFfTnRJVFdkNm43UjVIUE1BelVEM0ZudThYUGU1X2VEQnZ6R2Zn?oc=5",
@@ -9041,23 +8777,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2820a61a1fb548d4": {
-   "title": "Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnhtVEZpaVNncWxqWlZsb3QtaG5NTGhTVzRzdC1GYkx3VU4xM3hDUWtLRDVUcG5nbERpSDhNSlBvZXZUVl81WGtZVmJrN3dZLUtMTlJETi1WTTZKQW5zSEVjZk9IY2oxaF93NnVqRkZ1S3ZwTzI2WDkyWWhxa285dU9lZU1FcUV5dWJmZQ?oc=5",
-   "summary": "Direxion Semiconductor Bull 3X tokenized ETF (xStock) Price (SOXLx/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796743080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796769071,
-   "id": "2820a61a1fb548d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "24dd055461df6059": {
    "title": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
@@ -15391,23 +15110,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5919fb884438835a": {
-   "title": "Jio Platforms Ltd. (Derivatives) Price (JIO/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IWWVBTTYyamk5VFpwQ1dKNnhUVDhnbEhjODE0ZmFGS2ZFaHFDYUxZUDlkNlNOQjhiMGtUS2I4eFRlYzRSeVNPRE1lbDJqV3lPQkRlVUZyZ0pSaTRreG1YSlNHSWdBQWJCVUxWSGdxTQ?oc=5",
-   "summary": "Jio Platforms Ltd. (Derivatives) Price (JIO/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796743020,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796795459,
-   "id": "5919fb884438835a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "2d4a8ad5051e452f": {
    "title": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market - CoinGabbar",
@@ -31925,7 +31627,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f2dcd0ca2877ea93": {
    "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls - CoinDesk",
@@ -37976,7 +37678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "395243c69e374470": {
    "title": "Solana’s $60.36 rebound challenges a bearish daily trend - Cryptonews.net",
@@ -49516,7 +49218,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c660d95bc813082f": {
    "title": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted - BeInCrypto",
@@ -59562,7 +59264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a777bc4c82b80f5c": {
    "title": "Chainlink price on 9 Dec at 12:00 pm ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -60077,6 +59779,82 @@
    "crypto": false,
    "big": true,
    "cluster_size": 6
+  },
+  "fcb2c1cae7c29826": {
+   "title": "Solana price falls 30%: Can SOL hold above $50? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ETHM4WTVpYWtmUGtpcmZQbFdQVmU4azR1cVFvY0xtN0hSX201dmlsYzhoaU5LemlUOFBEZ1R6LWxzbHFGVktQdVVVeG9Pdk9TOEt0dEFkakd6a3MyX09hbHhkbzVTcDdnaGI3NQ?oc=5",
+   "summary": "Solana price falls 30%: Can SOL hold above $50? Crypto News",
+   "published": 1796915695,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796916056,
+   "id": "fcb2c1cae7c29826",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eabc66655a080106": {
+   "title": "Securitize’s CEO praised Avalanche as AVAX fell 34% in 30 days, with $5 watched as the next key support. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTm1SMy1xcUtXRUtIdjVGVl8wWGNuMWM1OVFwZDVVZERuMnlaSG4xaG9IYzlvMy1YVnpXN1l2bkZZTnJwYU1BUHRmc0tlRlJsNHgwUlJJVGRzeWdQVDlUdExrT1RHdVdKZDg1N0hMek9EVnVaSzFHaHpfMDRrRDUtOFFoTVo4TUI0SFdB?oc=5",
+   "summary": "Securitize’s CEO praised Avalanche as AVAX fell 34% in 30 days, with $5 watched as the next key support. Pluang",
+   "published": 1796915848,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796916056,
+   "id": "eabc66655a080106",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99fe6a749341fa4f": {
+   "title": "Washington's Stock Trading Ban Has a Catch: Can Traders Front-Run the President? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCR2hhQTVhTDhVXzJGa21XaEU0V05CNk92bDhhd2thWWxKMWpNeXFUV01NajdDajdxSmNZSnA5Rmo1a1BiTWxyTjdxNGFKYm0yZzZycTdCUGNEeEg3cmhURDE2ZXY?oc=5",
+   "summary": "Washington's Stock Trading Ban Has a Catch: Can Traders Front-Run the President? BeInCrypto",
+   "published": 1796896800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796916056,
+   "id": "99fe6a749341fa4f",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a695d54c638d7cb3": {
+   "title": "Kenny Polcari on Nvidia, 2027 and stock picks - Opening Bell Daily",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN2NsYjdYbk84SWVjRGJLMUhNWTdGdnMtbU54WDdtRU1pLUlZSGljeWZjTnFnZXFLWUVWMHhvUkJLMDZ0RExlNFhMWUdRdi1RQmVjaVJyQkxieHZDaDgyRXVhYjByOEh2dFI5bDNWMjAzSHU2ZWt5NUhmalUzRHIwRjZyM25DMGNleDN6RDQ5cVZabE1CbE5Gb05FYzFXR0ZjUU1nQ0c3TzRuQ00wS1V6RVdKcHU3NnZNSlNr?oc=5",
+   "summary": "Kenny Polcari on Nvidia, 2027 and stock picks Opening Bell Daily",
+   "published": 1796914948,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796916056,
+   "id": "a695d54c638d7cb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
