@@ -1,68 +1,5 @@
 {
  "articles": {
-  "bdd9d7a5b2bac964": {
-   "title": "DeFi’s Total Value Locked Falls Below $60 Billion",
-   "link": "https://thedefiant.io/news/defi/defi-s-total-value-locked-falls-below-60-billion",
-   "summary": "DefiLlama’s daily data show a nearly 65% drop from the October 2025 high. That’s a decline in dollar value, not a measure of withdrawals.",
-   "published": 1796704614,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796704859,
-   "id": "bdd9d7a5b2bac964",
-   "score": -0.65,
-   "words": [
-    "decline",
-    "drop",
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b5b0221dc12f4fb": {
-   "title": "Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQY3VSSnFQN29FZjdzVnQ5c1NWbThZYTMxUkJfNGtpX0cwWkpoTm9kSFFGdHRoV2czMTIwUWVOeExDZTVxV3VwMWMxV0VTdDdGTDJ6ZWVHVk1uTjA?oc=5",
-   "summary": "Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC Cryptonews.net",
-   "published": 1796704474,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796704859,
-   "id": "8b5b0221dc12f4fb",
-   "score": 0.678,
-   "words": [
-    "gains",
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "86f81ea73b31051e": {
-   "title": "Could an AI Take Satoshi’s Bitcoin? Starknet Founder Says Yes, but There’s a Catch - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3ZJSVdKYnd1dDN0WTJiVkJLcTkwbTFramNybTc3aXBNcEx2ZjZMNUZtV1F1ME9SZjhKTmxNR3lZSFc4WGlKRjlKOEFQSjhwZ2REMGNjOEhRVWluemFRdTlZRDlYMWdnMk93dDJucGJWZk4zWEVhZjNRV3BJNzBkb2JpWE5pSExxSkhHUkVVLU1VQ05Hbjg5WEpxR2xiZ0NDT190U29WVUdJb2Z6dDlXbEJENWNnZnc?oc=5",
-   "summary": "Could an AI Take Satoshi’s Bitcoin? Starknet Founder Says Yes, but There’s a Catch CryptoRank",
-   "published": 1796704305,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796704859,
-   "id": "86f81ea73b31051e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3f87f49dd00e7f8c": {
    "title": "Fluid Restores Smart Debt Swaps After Security Pause",
    "link": "https://thedefiant.io/news/security/fluid-restores-smart-debt-swaps-after-security-pause",
@@ -81,34 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2b323bd8052ce843": {
-   "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
-   "link": "https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/",
-   "summary": "Bitcoin, Ethereum, XRP and Dogecoin are in historically depressed MVRV zones. Deep paper losses may favor a relief rally, but weak demand could limit the recovery.",
-   "published": 1796704825,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796705459,
-   "id": "2b323bd8052ce843",
-   "score": 0.075,
-   "words": [
-    "down",
-    "losses",
-    "rally",
-    "recovery",
-    "weak"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1f5ffd3e5f5a5a21": {
    "title": "Chainlink (LINK): Oracles, Staking, Risks and Indian Crypto Tax - TaxGuru",
@@ -225,28 +134,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6ba41ccce00dc55b": {
-   "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12Q0N6S2FYZmxqMVZESVB3RUdBc1M3UVYyNHRQVTVNYWQzMFJxamNpMlAwUmhCemlneXR6RmF4Rkx4ZDkxUjlqZ01tNkdOb29nWTJwejc4Ym5tUXdrT19qaFRCUW41bVJvN1MyaHhtNA?oc=5",
-   "summary": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains BeInCrypto",
-   "published": 1796704681,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796706662,
-   "id": "6ba41ccce00dc55b",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f154b0c8d506862f": {
    "title": "XRP price at Dec 8, 2026 at 1am EST Prediction Market - Robinhood",
@@ -386,44 +273,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "94adc77437ab48d7": {
-   "title": "Bitcoin's Slide Below $41,000 Isn't the Real Trouble, Schiff Says: A Drop Under $10,000 Would Be the True Crisis - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxZHdXeUx0dUV2Y3FjckJSRjRoX1dPcW9VWGJ3Y0p4V2RWbU9LT0ljbDZ1YmZERVdVdGdaX0dpMHdvVWF3bEE3czBMVVA5UW5QYVViZnFUR0EwZ3ZLUUtqUU9DUjItcjhxM0lHMWhoX0l2R1VkSnc?oc=5",
-   "summary": "Bitcoin's Slide Below $41,000 Isn't the Real Trouble, Schiff Says: A Drop Under $10,000 Would Be the True Crisis BigGo Finance",
-   "published": 1796704500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796707259,
-   "id": "94adc77437ab48d7",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6f6eef6d7ffc09a": {
-   "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1ZwU2trazFJU1lpSnJHcnJGTWZFYThnZXVKNGRjZUtvNGV1MHRJeWZYMTZlbU5RSnlMaVVhVWl5dXowVDdDUnlvT1RHWWpLemxnLWtieTNHQUg0eHlhVzd4dkdJNFMxRGVodEpCN3BuNjVmZlNmelJ4QlNsY1ZyREU4dG8wY2l1MW4yVVBfMTdNdU1S?oc=5",
-   "summary": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors Yahoo Finance",
-   "published": 1796704500,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796707259,
-   "id": "e6f6eef6d7ffc09a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "6cbf97a2ce94e3c8": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Alton Telegraph",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaW5RaW11U3pyQlltZGFOV3JtRUNJcVNoTVk5ZlVXVnhUYW1BQnZUYW91cFhTbW9fdVFtTlV5dXh5YjgyNkprXzVMNzVzdUlfN2NmbVA4RU1EVFBxUmNINGlsdm9qcDk5T2dNcjVveWZ0Zkdvc3ZWV0w0NFNtRHAyQk05ODNFZ2Ruank0SlVYMk1JYXlXWDFybVYtUVZhRDc5NWk0TXVRY3Z6N2RCWFYzYk85UQ?oc=5",
@@ -485,27 +334,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "df8ec24f45fd399b": {
-   "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UNUczdWljSHRqa1dWTFVlcGFIUmtwYUdfNlQ1VC1XWl9IVlhoSnBOTU9WenhHaC1UQjZDUGJDNldjdjlMd3BjN0tidEJleENpRUVjSWg5VHNUbi1xRWR2Vm9Dcy1XaWJWbmJqbG9mdk5SUQ?oc=5",
-   "summary": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits BeInCrypto",
-   "published": 1796704681,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796707872,
-   "id": "df8ec24f45fd399b",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "fd3223307dfa47ec": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Laredo Morning Times",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzY2VEpjSl80VHR4NFVtSkM0X2pYdkg4QUJ6dmhnNUFxWWFaUndrVVJZRFdQekdSa0owdGQ3V3llblB2eVgyR3JNckxxbHFXVW9nU3lsQkxsOTlkU29ra210TWpnWk5MNDZtSVlrRVpTVHgtS25MT0xKay0ydkNpbXRDNDFlQ3dQdS1iSVdqX1g3YjhSS0JFVE5lLTI1T1NFblZELWpVQmg1WnFRc1hZ?oc=5",
@@ -543,29 +371,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 10
-  },
-  "d512d3d6f508889d": {
-   "title": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ - Bitcoinist.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Gek5vZTlmRThrbWszdXF0clM5M3k0Vmk0QmVqTFppMWtaRFV6VHIxNzhjNm14RExtWGtoRWdDSFVfTzFYeDFETUlqX2hCeFFtMlNXMlZiakd5Vkp0RVVhUVRka0c3TFhvamtJbWJvelhlUFFmbTNvY3ZEOXTSAYIBQVVfeXFMTkNyZ21wM3diXzhnRjR1UzQ0SmJCa0wtU1RILVkyNnBMZGRoakhDRndBQXNGSl9tdVdVMzFQU3R6Uzh6UHpPSWQ2QlBLLVlZV0FiOWMzTU1sZEYza0MzWWZYWUhQbnFwZEhjSm1tV0xoRFlLOUdILUFLZ0lMcHMxcjlLUQ?oc=5",
-   "summary": "Crypto Market Recovery: Bitcoin and XRP Traders Down 30%+ Bitcoinist.com",
-   "published": 1796704825,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796708465,
-   "id": "d512d3d6f508889d",
-   "score": 0.358,
-   "words": [
-    "down",
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f70ba1453cc348fd": {
    "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Toronto Star",
@@ -4351,23 +4156,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c8a01db0bb0ae769": {
-   "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQUJKblZNbjY1MG9iaUpFS0R3SDNNUW1YTng4QkZYN3RFcThxUHlVcmlwbTBQLUNxNk43NTVOQ0U1YVg5WlloOTBwWGVtNkdwRHJsNGNiUnIyMEtYMFp0Q0Z3WTd2Z3VicjlvZDcwTk05Wk0xcWU5R1ZTMmxLWnpmYnJnZjZxTVlrM3c?oc=5",
-   "summary": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors Nasdaq",
-   "published": 1796704500,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796724661,
-   "id": "c8a01db0bb0ae769",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "22a1e7141d0a4297": {
    "title": "Fed expected to raise rates while Trump insists on lowering them - EL PAÍS English",
@@ -24449,25 +24237,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d1651e7a207bee58": {
-   "title": "Binance to Delist Four Altcoins as Key Deadlines for Investors Are Revealed - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbVREVDBvVzNIdFYyVnEwd0tHVDE5SVZKZWxCMDNUTFVISm9BWDh0S0lIU1dtSkpMMjFLVEZsbURUVjZUbWl0VUtKNmlsR2VORUd0SWswcm4yQUZXY3Z1MmVhRnMtODZNV1lHOGhrX2d2WmNf?oc=5",
-   "summary": "Binance to Delist Four Altcoins as Key Deadlines for Investors Are Revealed Kriptofoni",
-   "published": 1796704560,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796774490,
-   "id": "d1651e7a207bee58",
-   "score": -0.874,
-   "words": [
-    "delist"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba6263d56098f8dc": {
    "title": "Binance To Support Fusionist ACE Contract Migration After Security Incident - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YktoT0JxaGxyOTR0SloyWGQ5SDBMRFJ2dlY4a1F5UW9iX0hQTE1zdVl5eFp1ckhnVm5wSXlrMmpzelJxcjBTX3dMMFhLTE1ULW9nTEZ2VWVMVTg?oc=5",
@@ -27953,27 +27722,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "8c5fd1f0b057c64a": {
-   "title": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdkhxRUhoWnhBek0tcnRHd1M5ek11VUJOVW43MXR1cmNfSWY3UzZob1lrZEhGM0NHOVZjSUFqSXY2ZXpNUE1pZ1FDeDVoYzZOT0MzN1hfcHNjZjhkVFR4emNsZENULU5GZDBNNDVqbHMteEFIb2sxemFoVm5vQ19SaTBmZw?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans Mitrade",
-   "published": 1796704453,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796788262,
-   "id": "8c5fd1f0b057c64a",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8c0bfa6e17bb31e9": {
    "title": "Trump's 401(k) Crypto Rule Is Final, but Savers Must Wait - TradingView",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82RU9QV25helh1NXhxOHhYc0N1dk01aHRwNk1TcEdCQ3d0ZVlRMUNBNm1henJfU2dMeXlyWUgtT0U5amNWOERaWEFkTV8tMlg2WjA4QW5Xa0c0QjRrb0ZJTG0tQmhzSjBZd1ZaR1R3?oc=5",
@@ -28181,29 +27929,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 20
-  },
-  "817a0b45719deead": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk steeper losses as sellers stay in control - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb2RpSG40MFhsV09qY1BpaW1GSGVrVVh6U1pnV3h5SWFBNnVaSGNlc1JldnV2dzlMZ3dkUzlCVWRjQXVOMmI5VEllbXgwNXZ5aF8yal9xbWNxUnJVai1OZVFtYWVpTm41WkpkYUg5VFdOVzdJX2V3bElJRV8zbWVidDduTQ?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk steeper losses as sellers stay in control Mitrade",
-   "published": 1796704454,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796789463,
-   "id": "817a0b45719deead",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "957715e2cc6152b6": {
    "title": "Montana gas price tomorrow - Coinbase",
@@ -28876,7 +28601,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "ddfd495acba4365e": {
    "title": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09) - Binance",
@@ -29036,7 +28761,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "99941d7ef1fe6624": {
    "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity - Yahoo Finance",
@@ -61686,7 +61411,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "39b7f9b2e651d1de": {
    "title": "Three Fed rate hikes in 2027 is 'a bit excessive', says former Dallas Fed President - CNBC",
@@ -61865,6 +61590,131 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "e8041f8b67f6c29f": {
+   "title": "Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals",
+   "link": "https://cryptoslate.com/fluids-29-6-million-usdc-vault-had-just-one-cent-available-for-instant-withdrawals/",
+   "summary": "Its biggest Ethereum positions carry stablecoin debt. Unwinding them can fund withdrawals once net proceeds come back in USDC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796877057,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796877659,
+   "id": "e8041f8b67f6c29f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a74a952fb64ad65": {
+   "title": "Ethereum to Overhaul Cryptographic Foundation in 2027; Vitalik Buterin Signals SHA3-384 Shift Toward a \"100-Year-Unchanging\" Design - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JMmF6WUVycFZsTnJ0NVdPeFhHXzFuQk5pbFZQSk02NjJjRzA0aXBMRVhGcUFHdjNtTkY2S1NJQXR0dXUxcnZoVUtLZWI1cVFBT3ota1RkZE8yVS1JcVBPSkI3UlJoTEUwdDN2MlpwenFjRUU5Q1E?oc=5",
+   "summary": "Ethereum to Overhaul Cryptographic Foundation in 2027; Vitalik Buterin Signals SHA3-384 Shift Toward a \"100-Year-Unchanging\" Design BigGo Finance",
+   "published": 1796875500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796877659,
+   "id": "2a74a952fb64ad65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc4bcba1b6a3929d": {
+   "title": "XRP holders targeted by 'quantum threat' scams; do not enter secret wallet details - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzRYYnhvRG9NaXpYdk5BN2Y2YUJ0TEtlWG9LUndMbjhNOXlUTmpfbGNxNTV4VHZKYzBaZ2MwT0RlSEpDTDh5TTFYZkhBOE1BajZQNlU4RjFTcGRTcmlyV2stRFp0My10UTZmWE1BU2tUZG5qaV9FME5maGk0ejlYMThpSnVzVjV1bkFmWVVOVjNYa2hSWFJYYmxuLXo3bnl1NW0xYkVuZzFRQ2NQek5fOEdaeFBjc3k3UG5sZFAzdXp0WjA?oc=5",
+   "summary": "XRP holders targeted by 'quantum threat' scams; do not enter secret wallet details 디지털투데이",
+   "published": 1796862343,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796877659,
+   "id": "fc4bcba1b6a3929d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b121b146d9aa336": {
+   "title": "SEC to Rework Rules for Self-Custody Crypto Wallets, Set Brokerage Standards - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pT0RYc010OFNGYjdjWFNxQnl0ajBJdWFHV2VIeGY5WklmZnQwSjV3MXFMMndGUlg0anFUTlZZZDlqU1BpNDZKR1FmSS1aSHFSeEZiag?oc=5",
+   "summary": "SEC to Rework Rules for Self-Custody Crypto Wallets, Set Brokerage Standards bloomingbit",
+   "published": 1796877305,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796877659,
+   "id": "1b121b146d9aa336",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd689bc09e037363": {
+   "title": "U.S. crypto ETF issuers face proposed fork disclosure rules under Lummis bill - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDk2WjFSaG4yWVlpQjBIMWJobzFiYXBuQThZZHJuMS1pMThmdHRINi03Q3E3VEdVQzdyYXhsQ2FKc2J1S3FPREY3LWhqSXF5cl85c2M3Ym5VNTdfcWIxTDkzeVRDak5oNjc4WDNTa0RnZUx4VkJxa25Ebjd5c19DMFZDcG0zTEY1NTZrS0FCQlctaDJ4ZV9oYUswajQ?oc=5",
+   "summary": "U.S. crypto ETF issuers face proposed fork disclosure rules under Lummis bill Traders Union",
+   "published": 1796855323,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796877659,
+   "id": "fd689bc09e037363",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c55bcd331b747fe4": {
+   "title": "Asia markets choppy after Fed hikes, Nvidia files 10-Q - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+   "summary": "Asia markets choppy after Fed hikes, Nvidia files 10-Q Reuters",
+   "published": 1796874776,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796877659,
+   "id": "c55bcd331b747fe4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e17ee8ca1d1f512": {
+   "title": "Asian stocks lifted by Fed rate optimism after latest hike - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzhzb2JzX0RSdlhWVFEzLXFOTHNleWdreWFrT3htTHhCajlzS3I2TVZLcnZxQV82UFdCb0NkUXJ1djVaNG9FRVZCOERVcHZoLWFLTXFLdlE3cmNuYl9vWnpfMV9HQ0NJYV96ZjB6ei1sOU5leFV5QktmaThkWmVFeGQtMHRubUJNbnJqQjZNOFNZcjJVU20xTw?oc=5",
+   "summary": "Asian stocks lifted by Fed rate optimism after latest hike Yahoo Finance",
+   "published": 1796869980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796877659,
+   "id": "5e17ee8ca1d1f512",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
