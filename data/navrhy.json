@@ -17219,24 +17219,24 @@
   "156": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 84,
+   "quality": 79,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 26.6,
-    "RSI": 7.3,
+    "RSI": 2.4,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 27",
-   "entry": 47278,
-   "sl": 47799.87289299516,
-   "tp1": 46495.19066050726,
-   "tp2": 46234.25421400968,
-   "tp": 46234.25421400968,
-   "sl_dist": 521.8728929951594,
-   "qty": 0.03280183735177552,
-   "notional": 1550.805266317243,
+   "entry": 47046,
+   "sl": 47591.91416302117,
+   "tp1": 46227.12875546825,
+   "tp2": 45954.171673957666,
+   "tp": 45954.171673957666,
+   "sl_dist": 545.9141630211682,
+   "qty": 0.031530119309276496,
+   "notional": 1483.365993024222,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -17244,12 +17244,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment BTC −0,28 (131 zpráv za 24 h)",
-    "trend: cena 47 293 $ pod 50h průměrem 48 378 $ (−2,24 %)",
-    "RSI 14: 36",
-    "ATR 14 h: 346,30 $ (0,73 %)",
-    "riziko trhu: 🟡 Střední (40/100)"
+    "trend: cena 47 046 $ pod 50h průměrem 48 373 $ (−2,74 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 363,94 $ (0,77 %)",
+    "riziko trhu: 🟡 Střední (41/100)"
    ],
-   "reason_short": "„Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin Ne“; sentiment BTC −0,28 (131 zpráv za 24 h); trend: cena 47 293 $ pod 50h průměrem 48 378 $; RSI 14: 36",
+   "reason_short": "„Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin Ne“; sentiment BTC −0,28 (131 zpráv za 24 h); trend: cena 47 046 $ pod 50h průměrem 48 373 $; RSI 14: 31",
    "news": [
     {
      "title": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin News",
@@ -17266,15 +17266,15 @@
      "count": 2
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 800 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 583 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 592 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 373 $.",
    "ts": 1796936488,
-   "valid_until": 1796949657,
+   "valid_until": 1796950258,
    "paper": true,
    "trend_ok": true,
-   "sma50": 48583.424000000006,
-   "rsi": 33.69930382809912,
+   "sma50": 48372.572,
+   "rsi": 31.05750264595909,
    "signal_type": "zpravy",
-   "atr": 347.915261996773,
+   "atr": 363.9427753474455,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -17282,12 +17282,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "80+",
-    "n": 11,
-    "winrate": 54.5,
-    "winrate_low": 31.5,
+    "bucket": "70–79",
+    "n": 22,
+    "winrate": 31.8,
+    "winrate_low": 18.3,
     "kelly": null,
-    "why": "zatím neověřeno – 11/50 obchodů",
+    "why": "zatím neověřeno – 22/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -17316,7 +17316,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1557.66
+    "notional_after": 1483.37
    },
    "id": "156",
    "status": "novy",
@@ -17324,30 +17324,31 @@
    "messages": [
     2762
    ],
-   "checked_ts": 1796942457,
-   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>47 278 $</b>\nStop-loss: <b>47 800 $</b> (1,5 × ATR)\nCíl 1: <b>46 495 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 234 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,03280 BTC ≈ 1 550,81 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQRlRpVVVUNlRJczNmLXQ2VTlNdEpINVdXbVNmZF9hcmVLYmhhSkJtODdtTWZWTmlnZ1JsRnZ0S3pyb1FOLWhwOFpSV3NzejhOOEtwWWhtbEItMDI0N2dJRE5oZGx3QTJ0Mmg1SXdPeTYxVFJkSFBqQ2Z1T081clRIbHRLdjRveHFaVHNfWTZna0MxZEEwRVVpV1FkUFBXdw?oc=5\">Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com</a> (Google News: bitcoin, −1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdsbWRXR25kci11QUZpMWxIdzRiYWl4c1pNalJVY1JfWUE1TGxGWXUzaExHMWxyeF9GcW5ZWm9hdlZ1d0ViS3NQWjgtZlJRcnFUVVhqVGhGdjZ4c2ZOcVBhdlRaNFJxTkJpMTUtLVpPVEc1aWdCT2xzWFNnX3NWNUt3MDFDUm9wRGhPVm0wdmVablZaZDFQYWZ5ajhSRjlFN2tlaUJkY0lmSkN4VEZYSGI2aFZra0ZUdVM4cXBPS2s?oc=5\">Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block</a> (Google News: bitcoin, −0,91, 2× zdroje)\n• sentiment BTC −0,21 (131 zpráv za 24 h)\n• trend: cena 47 278 $ pod 50h průměrem 48 583 $ (−2,69 %)\n• RSI 14: 34\n• ATR 14 h: 347,92 $ (0,74 %)\n• riziko trhu: 🟡 Střední (41/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 800 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 583 $.\n⏳ Platí do 00:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 10×, úspěšnost 40 %, průměr +0,06R\n🥈 Druhý nejlepší: LTC long se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1796943058,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>47 278 $</b>\nStop-loss: <b>47 800 $</b> (1,5 × ATR)\nCíl 1: <b>46 495 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 234 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,03280 BTC ≈ 1 550,81 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQRlRpVVVUNlRJczNmLXQ2VTlNdEpINVdXbVNmZF9hcmVLYmhhSkJtODdtTWZWTmlnZ1JsRnZ0S3pyb1FOLWhwOFpSV3NzejhOOEtwWWhtbEItMDI0N2dJRE5oZGx3QTJ0Mmg1SXdPeTYxVFJkSFBqQ2Z1T081clRIbHRLdjRveHFaVHNfWTZna0MxZEEwRVVpV1FkUFBXdw?oc=5\">Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com</a> (Google News: bitcoin, −1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdsbWRXR25kci11QUZpMWxIdzRiYWl4c1pNalJVY1JfWUE1TGxGWXUzaExHMWxyeF9GcW5ZWm9hdlZ1d0ViS3NQWjgtZlJRcnFUVVhqVGhGdjZ4c2ZOcVBhdlRaNFJxTkJpMTUtLVpPVEc1aWdCT2xzWFNnX3NWNUt3MDFDUm9wRGhPVm0wdmVablZaZDFQYWZ5ajhSRjlFN2tlaUJkY0lmSkN4VEZYSGI2aFZra0ZUdVM4cXBPS2s?oc=5\">Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block</a> (Google News: bitcoin, −0,91, 2× zdroje)\n• sentiment BTC −0,21 (131 zpráv za 24 h)\n• trend: cena 47 278 $ pod 50h průměrem 48 583 $ (−2,69 %)\n• RSI 14: 34\n• ATR 14 h: 347,92 $ (0,74 %)\n• riziko trhu: 🟡 Střední (41/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 800 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 583 $.\n⏳ Platí do 00:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 10×, úspěšnost 40 %, průměr +0,06R\n🥈 Druhý nejlepší: LTC long se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1796943058
   },
   "157": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 74,
+   "quality": 71,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 14.4,
-    "RSI": 10.0,
+    "RSI": 7.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 14",
-   "entry": 1462.19,
-   "sl": 1477.8186291428474,
-   "tp1": 1438.747056285729,
-   "tp2": 1430.9327417143054,
-   "tp": 1430.9327417143054,
-   "sl_dist": 15.628629142847284,
-   "qty": 1.0913042418765027,
-   "notional": 1595.6941494294035,
+   "entry": 1450.38,
+   "sl": 1466.727068815721,
+   "tp1": 1425.8593967764189,
+   "tp2": 1417.6858623685584,
+   "tp": 1417.6858623685584,
+   "sl_dist": 16.34706881572078,
+   "qty": 1.0496195586798176,
+   "notional": 1522.3472155180339,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -17355,12 +17356,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ETH −0,07 (53 zpráv za 24 h)",
-    "trend: cena 1 458 $ pod 50h průměrem 1 476 $ (−1,27 %)",
-    "RSI 14: 40",
-    "ATR 14 h: 10,26 $ (0,70 %)",
-    "riziko trhu: 🟡 Střední (40/100)"
+    "trend: cena 1 450 $ pod 50h průměrem 1 475 $ (−1,70 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 10,90 $ (0,75 %)",
+    "riziko trhu: 🟡 Střední (41/100)"
    ],
-   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,07 (53 zpráv za 24 h); trend: cena 1 458 $ pod 50h průměrem 1 476 $; RSI 14: 40",
+   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,07 (53 zpráv za 24 h); trend: cena 1 450 $ pod 50h průměrem 1 475 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
@@ -17377,15 +17378,15 @@
      "count": 3
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 478 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 479 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 467 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 475 $.",
    "ts": 1796936488,
-   "valid_until": 1796949657,
+   "valid_until": 1796950258,
    "paper": true,
    "trend_ok": true,
-   "sma50": 1478.5082,
-   "rsi": 43.571262504196675,
+   "sma50": 1475.4270000000001,
+   "rsi": 35.29613872118307,
    "signal_type": "zpravy",
-   "atr": 10.419086095231522,
+   "atr": 10.898045877147187,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -17427,7 +17428,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1612.66
+    "notional_after": 1522.35
    },
    "id": "157",
    "status": "novy",
@@ -17435,8 +17436,9 @@
    "messages": [
     2768
    ],
-   "checked_ts": 1796942457,
-   "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 15\n\nVstup: <b>1 462 $</b>\nStop-loss: <b>1 477 $</b> (1,5 × ATR)\nCíl 1: <b>1 438 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 430 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 1,08883 ETH ≈ 1 591,66 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjVzT1hnOFhSdlluTHZvdElYWkhNYU5ObGN3c1pZRnY5Y3NQSG1ySDdKSjVBaHo1ckZrVFMySlZEckpTZ25ldFdFcV9QX0ZYSnBTTkNIMWlOaUhtMFRwZ1MtZHlxdFg2cEJxX1VURWtodWhsWUE3LTZId3YwZDFzSEpSUEg3VVZRSUtqd3pmS1JUekpOQTRzYWppdDNHZ1pJOHgweU40b3ZwUU5ldGNVTVBn?oc=5\">Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper</a> (Google News: ethereum, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjVLUTU4ZzliUGFuaVE2TlJfSDVMcnJfZ1BicDhURm5td2VvV1RRVHU1ZUtSYTBLaXo5aTVoMUhZU3ZLVnF6Z3FKeGtTVTBobGdsZHgtVk1sMW54YVY5WTZ4LW5MZnlCS180YzFFSWF6MEV2WjR2bV9CWi1rdU5DQ0JWV3Z4dTlONldpaVdEbjZueEtvQkY1dFNEWG5nOXZyaUVUTXhRajhlNlZ6YkJEUUJKY19zbnZsdzZuY2Znb2JVd0xlRzRFYVM4MzBFdw?oc=5\">Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com</a> (Google News: XRP, −0,72, 3× zdroje)\n• sentiment ETH −0,09 (53 zpráv za 24 h)\n• trend: cena 1 462 $ pod 50h průměrem 1 478 $ (−1,10 %)\n• RSI 14: 43\n• ATR 14 h: 10,45 $ (0,71 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 477 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 478 $.\n⏳ Platí do 00:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 31×, úspěšnost 39 %, průměr −0,02R\n🥈 Druhý nejlepší: BTC short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1796943058,
+   "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 15\n\nVstup: <b>1 462 $</b>\nStop-loss: <b>1 477 $</b> (1,5 × ATR)\nCíl 1: <b>1 438 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 430 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 1,08883 ETH ≈ 1 591,66 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjVzT1hnOFhSdlluTHZvdElYWkhNYU5ObGN3c1pZRnY5Y3NQSG1ySDdKSjVBaHo1ckZrVFMySlZEckpTZ25ldFdFcV9QX0ZYSnBTTkNIMWlOaUhtMFRwZ1MtZHlxdFg2cEJxX1VURWtodWhsWUE3LTZId3YwZDFzSEpSUEg3VVZRSUtqd3pmS1JUekpOQTRzYWppdDNHZ1pJOHgweU40b3ZwUU5ldGNVTVBn?oc=5\">Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper</a> (Google News: ethereum, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjVLUTU4ZzliUGFuaVE2TlJfSDVMcnJfZ1BicDhURm5td2VvV1RRVHU1ZUtSYTBLaXo5aTVoMUhZU3ZLVnF6Z3FKeGtTVTBobGdsZHgtVk1sMW54YVY5WTZ4LW5MZnlCS180YzFFSWF6MEV2WjR2bV9CWi1rdU5DQ0JWV3Z4dTlONldpaVdEbjZueEtvQkY1dFNEWG5nOXZyaUVUTXhRajhlNlZ6YkJEUUJKY19zbnZsdzZuY2Znb2JVd0xlRzRFYVM4MzBFdw?oc=5\">Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com</a> (Google News: XRP, −0,72, 3× zdroje)\n• sentiment ETH −0,09 (53 zpráv za 24 h)\n• trend: cena 1 462 $ pod 50h průměrem 1 478 $ (−1,10 %)\n• RSI 14: 43\n• ATR 14 h: 10,45 $ (0,71 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 477 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 478 $.\n⏳ Platí do 00:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 31×, úspěšnost 39 %, průměr −0,02R\n🥈 Druhý nejlepší: BTC short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1796943058
   },
   "158": {
    "coin": "XRP",
@@ -17656,13 +17658,17 @@
     "notional_after": 754.42
    },
    "id": "159",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     2772
    ],
    "checked_ts": 1796942457,
-   "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>67</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 12\n\nVstup: <b>58,80 $</b>\nStop-loss: <b>59,48 $</b> (1,5 × ATR)\nCíl 1: <b>57,78 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>57,44 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 11/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 12,62655 SOL ≈ 742,44 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVhIS3d3dEFnRkVidHVGQXlDWkk3MHV1OEpuVk92LVJQallCVy1nRzV1Sk81Z3dSVEVNZTVPQjFCTTEyTmJtR2NKVTdIWWxVVUo2bUJwcHl1R0pGeFdkZ3JQSElTSjBQbFVjenk3c3BNRld1ZEdvN2JYd3Q1SmNNRUZGcUxLeVcyRVM1elExUDVnazJOeEptMml0bU5FUzhnbzZNRG9NTnk5SnYxSzlsWjRvVGYwVnRQRW8wSzlWSkxDbEE3THZ0OUdRaTNWQzA?oc=5\">Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - FXEmpire</a> (Google News: solana, −0,99)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQWVhLTEZURW5rbk0xLXhiYmJZMG5ObmcyWWlobHE4RFpnRTZnTFFFUEtNTU92V2ptcXprTWFDTU1MUFN1RHV4TlpqSTdZNU5YbUZxZlNDeXgtYlRVS1c1eTJtYmE5bmkzYlRIMnNiQ05MSG03blFuV3NEU2l0bDBGWDF2TlN4THdVX0VPa2xGem1UV25zVFlUMm56UXJwWnBSNUt2akxRNA?oc=5\">Solana falls 30% in a month as ETF outflows, quantum fears and a Fed hike weigh - PrimeXBT</a> (Google News: solana, −0,91)\n• sentiment SOL −0,04 (34 zpráv za 24 h)\n• trend: cena 58,80 $ pod 50h průměrem 60,42 $ (−2,69 %)\n• RSI 14: 34\n• ATR 14 h: 0,4543 $ (0,77 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59,48 $ nebo se hodinová svíčka uzavře nad 50h průměrem 60,42 $.\n⏳ Platí do 00:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 31×, úspěšnost 39 %, průměr −0,02R\n🥈 Druhý nejlepší: BTC short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>67</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 12\n\nVstup: <b>58,80 $</b>\nStop-loss: <b>59,48 $</b> (1,5 × ATR)\nCíl 1: <b>57,78 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>57,44 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 11/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 12,62655 SOL ≈ 742,44 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVhIS3d3dEFnRkVidHVGQXlDWkk3MHV1OEpuVk92LVJQallCVy1nRzV1Sk81Z3dSVEVNZTVPQjFCTTEyTmJtR2NKVTdIWWxVVUo2bUJwcHl1R0pGeFdkZ3JQSElTSjBQbFVjenk3c3BNRld1ZEdvN2JYd3Q1SmNNRUZGcUxLeVcyRVM1elExUDVnazJOeEptMml0bU5FUzhnbzZNRG9NTnk5SnYxSzlsWjRvVGYwVnRQRW8wSzlWSkxDbEE3THZ0OUdRaTNWQzA?oc=5\">Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - FXEmpire</a> (Google News: solana, −0,99)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQWVhLTEZURW5rbk0xLXhiYmJZMG5ObmcyWWlobHE4RFpnRTZnTFFFUEtNTU92V2ptcXprTWFDTU1MUFN1RHV4TlpqSTdZNU5YbUZxZlNDeXgtYlRVS1c1eTJtYmE5bmkzYlRIMnNiQ05MSG03blFuV3NEU2l0bDBGWDF2TlN4THdVX0VPa2xGem1UV25zVFlUMm56UXJwWnBSNUt2akxRNA?oc=5\">Solana falls 30% in a month as ETF outflows, quantum fears and a Fed hike weigh - PrimeXBT</a> (Google News: solana, −0,91)\n• sentiment SOL −0,04 (34 zpráv za 24 h)\n• trend: cena 58,80 $ pod 50h průměrem 60,42 $ (−2,69 %)\n• RSI 14: 34\n• ATR 14 h: 0,4543 $ (0,77 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 59,48 $ nebo se hodinová svíčka uzavře nad 50h průměrem 60,42 $.\n⏳ Platí do 00:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 31×, úspěšnost 39 %, průměr −0,02R\n🥈 Druhý nejlepší: BTC short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "RSI 28 je přeprodané",
+   "closed_ts": 1796943058,
+   "tracked": true,
+   "trade_id": 152
   },
   "160": {
    "coin": "DOGE",

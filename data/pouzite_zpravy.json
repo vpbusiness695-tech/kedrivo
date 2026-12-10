@@ -1,30 +1,6 @@
 {
  "papir": [
   {
-   "key": "strive asst stock sinks 20 as crypto stocks crash on quantum fears",
-   "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
-   "coin": "BTC",
-   "direction": "short",
-   "ts": 1796337662,
-   "trade_id": 17
-  },
-  {
-   "key": "bitcoin crash ethereum xrp mstr stock slump after big tech ai warning",
-   "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning - Barron's",
-   "coin": "XRP",
-   "direction": "short",
-   "ts": 1796337662,
-   "trade_id": 18
-  },
-  {
-   "key": "chainlink is down 83 from its record high could link still reach 100 by 2030",
-   "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030? - Benzinga",
-   "coin": "LINK",
-   "direction": "long",
-   "ts": 1796337662,
-   "trade_id": 19
-  },
-  {
    "key": "top 3 price prediction bitcoin ethereum ripple btc hits lowest since august 2024 eth sinks to april 2025 levels xrp drops to november 2024",
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025 levels, XRP drops to November 2024 - www.tmgm.com",
    "coin": "XRP",
