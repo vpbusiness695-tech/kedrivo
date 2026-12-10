@@ -5,13 +5,15 @@
    "direction": "short",
    "since": 1796935857,
    "until": 1796943057,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      46
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
