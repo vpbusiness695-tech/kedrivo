@@ -1,123 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 146,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1493.03,
-   "sl": 1469.9045379216263,
-   "sl_initial": 1469.9045379216263,
-   "tp1": 1527.7181931175603,
-   "tp2": 1539.2809241567472,
-   "tp": 1539.2809241567472,
-   "qty": 0.7659472429845745,
-   "qty_open": 0.7659472429845745,
-   "risk_usd": 19.3,
-   "notional": 1143.58,
-   "entry_ts": 1796846484,
-   "checked": 1796866863,
-   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,02 (77 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 454 $; RSI 14: 55",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": "153",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.85,
-   "last_price": 1482.47,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
-   "fees": 0.571791,
-   "slippage": 0.228716,
-   "funding": -0.035111,
-   "funding_ts": 1796860800,
-   "trailing": false,
-   "atr": 15.416974718915752,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -1.4 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  },
-  {
-   "id": 147,
-   "coin": "BTC",
-   "direction": "long",
-   "entry": 49635,
-   "sl": 48911.70105069438,
-   "sl_initial": 48911.70105069438,
-   "tp1": 50719.948423958434,
-   "tp2": 51081.597898611246,
-   "tp": 51081.597898611246,
-   "qty": 0.02436191756128352,
-   "qty_open": 0.02436191756128352,
-   "risk_usd": 19.3,
-   "notional": 1209.2,
-   "entry_ts": 1796846484,
-   "checked": 1796866863,
-   "reason": "„Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation“; sentiment BTC +0,07 (164 zpráv za 24 h); trend: cena 49 873 $ nad 50h průměrem 48 551 $; RSI 14: 54",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": "154",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -10.1,
-   "last_price": 49254.0,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
-   "fees": 0.604602,
-   "slippage": 0.241841,
-   "funding": -0.032358,
-   "funding_ts": 1796860800,
-   "trailing": false,
-   "atr": 482.19929953708305,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -9277,6 +9160,134 @@
    "gross_pnl": -8.88,
    "pnl": -9.65,
    "r": -1.0
+  },
+  {
+   "id": 146,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1493.03,
+   "sl": 1469.9045379216263,
+   "sl_initial": 1469.9045379216263,
+   "tp1": 1527.7181931175603,
+   "tp2": 1539.2809241567472,
+   "tp": 1539.2809241567472,
+   "qty": 0.7659472429845745,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1143.58,
+   "entry_ts": 1796846484,
+   "checked": 1796866863,
+   "reason": "„THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Bri“; sentiment ETH +0,02 (77 zpráv za 24 h); trend: cena 1 493 $ nad 50h průměrem 1 454 $; RSI 14: 55",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": "153",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1482.47,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
+   "fees": 1.134726,
+   "slippage": 0.45389,
+   "funding": -0.035111,
+   "funding_ts": 1796860800,
+   "trailing": false,
+   "atr": 15.416974718915752,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.4 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 1469.9045379216263,
+   "exit_ts": 1796867340,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.71,
+   "pnl": -19.26,
+   "r": -1.0
+  },
+  {
+   "id": 147,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 49635,
+   "sl": 48911.70105069438,
+   "sl_initial": 48911.70105069438,
+   "tp1": 50719.948423958434,
+   "tp2": 51081.597898611246,
+   "tp": 51081.597898611246,
+   "qty": 0.02436191756128352,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1209.2,
+   "entry_ts": 1796846484,
+   "checked": 1796866863,
+   "reason": "„Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation“; sentiment BTC +0,07 (164 zpráv za 24 h); trend: cena 49 873 $ nad 50h průměrem 48 551 $; RSI 14: 54",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "154",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 49254.0,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
+   "fees": 1.200393,
+   "slippage": 0.480158,
+   "funding": -0.032358,
+   "funding_ts": 1796860800,
+   "trailing": false,
+   "atr": 482.19929953708305,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 48911.70105069438,
+   "exit_ts": 1796867280,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.62,
+   "pnl": -19.27,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -10119,6 +10130,10 @@
   [
    1796863862,
    1965.2
+  ],
+  [
+   1796867462,
+   1945.62
   ]
  ],
  "next_id": 148,

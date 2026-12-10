@@ -1,47 +1,5 @@
 {
  "articles": {
-  "a73ac5ee03ad7d4f": {
-   "title": "Chainlink Targets 2027 for Post-Quantum Security Rollout",
-   "link": "https://thedefiant.io/news/security/chainlink-targets-2027-for-post-quantum-security-rollout",
-   "summary": "The oracle network plans to pair existing cryptography with quantum-resistant algorithms. It has started implementation but has not announced a production launch.",
-   "published": 1796694302,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796694650,
-   "id": "a73ac5ee03ad7d4f",
-   "score": 0.124,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1234e292683a3237": {
-   "title": "Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamRBWGQ2ZFU3Q0JwbTJWTDBlRkZKclhmQnRpUFpaaVF2elZDTWZhRHdxVGJ6Yno3QWM1QmlCRF9wY3FhZ0hIcFV0cm12NlZKX21wWW5EcTJzR0VWck84MXdNUUdaNzRVVTdSU3RLMmFwV3dRUzAzWktnX1Z5TklQQ3NOZ29jbUo2RHhDZldNQ3dPcF94TE1QVmNQR1IyZ2Z0SFdiQUNma3V1RmFGdVpJeUFVV2ozVmM?oc=5",
-   "summary": "Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom PYMNTS.com",
-   "published": 1796694158,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796694650,
-   "id": "1234e292683a3237",
-   "score": -0.929,
-   "words": [
-    "collapse"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "734ad0a22b50bf66": {
    "title": "Bitcoin, Ethereum, XRP Gain, but Dogecoin Slips as Crypto Recovery Remains Fragile: Analytics Firm Maps O - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWxteHJTM19Fam1Kb1FlWWJSTmR3RXNDc3oxX0NjaUhoUW5aWVRVbW1RTEkzSThmVXY2RkR5bFdRaEl0Z0oxTWEtM0s0TVdsUkVJUlIxNUJmM2hDNHVwQXdoUTFvbEZ0aWVBTlEySDJrXzVad0kwY0pXSEVRTjJ5Zi1PN2xaMmtaUlZyV2dPejdSS2FieHctNk0wUzdIblRQaUFTS0tnckJpcTg?oc=5",
@@ -1793,25 +1751,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "814537719757c3f4": {
-   "title": "Bitcoin Developers Propose Two-Path Security Design: If One Is Disabled, the Other Can Be Used - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0pPMWFSdHJsM2FRUmd2OTdEZHRSUWR4T01xSk9IQzBZME5BTV9iSGtnWWpWRlczbXA2ZlF5WHR2cTNvbkNMNFpxay1Qd01TVERUMkdMWjlaWUNKbTVEajFIbm1KTnF0a0JPM182UTdEWnNPSk1kMDd6QlNiWTZGZVBDMGhqclFvcHZodThUVkV0NENUUG1JdVU3ekhONU5jREM5TnQ5UXU5dl9jSEtKNWRIcDhEOFVJRE1LblhuMjlsMFAtaW11TXpWYw?oc=5",
-   "summary": "Bitcoin Developers Propose Two-Path Security Design: If One Is Disabled, the Other Can Be Used Koin Bülteni",
-   "published": 1796694597,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796709469,
-   "id": "814537719757c3f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dc23f58397d5eb7a": {
    "title": "Bitcoin Miner Sells $175 Million in BTC, Prepares to Exit Mining - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTAxQlZGb2pfMUFOQ0pma25nR3M3NThEQTE1T1dKOTBsWDhyWjlwTXN0ellsRFQ3QUFYVG1uanVlZlVzdkp4dXgtNUlHOWh2eGFsWmtzTWdRdURPcGpaV2pReXN2WDdQN3Q4VTU0a1Z1V25jYU8zS1J5MzJDa3lBUl9VUU1wRUZHTWVWWDNRaUp1emx4OWlWX3lTMVYzQzlGdWJN?oc=5",
@@ -3490,25 +3429,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 12
-  },
-  "5c41f4b760eb88c0": {
-   "title": "XRP Ledger Completes Quantum-Resistant Signature Trial With Four Key Swaps, No Network Downtime - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wcnRBV2dyR05MaDREdklBZWtUdElfcEtOWjIyQkF1Z2hWU1Rrb0RxckVBX1BhcWZoUlk5dGVyMDZYTWVvel9DZUVEcHdTWFVhdlpEMDB6OER6QWNBRnZFSEdRMHRKWkdycExQUnUxSEp1X3B5WEE?oc=5",
-   "summary": "XRP Ledger Completes Quantum-Resistant Signature Trial With Four Key Swaps, No Network Downtime BigGo Finance",
-   "published": 1796694300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796716253,
-   "id": "5c41f4b760eb88c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cb21d3d9848d57e4": {
    "title": "Binance Coin Holds Near $451 as Jenner Hardfork Approaches - www.tokenpost.com",
@@ -8837,23 +8757,6 @@
    "kind": "makro",
    "first_seen": 1796732455,
    "id": "e0cda5afd9d4a4ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d453b4b5df018041": {
-   "title": "The 19 People in the Room When the Fed Sets Interest Rates - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zQTh2T0ZUUndUVjdhNGpfVm55LW9ZajNTYXM4bWpiTjVSSXlKckJEekdyOWtjM1d0NG5XWEJBTUZWWnE2aTNqNWpCaUt6blVOMDVvbnNuMmNTSDRiMFczRTRITG9qV2NGS3pON1VwX3VhQmVjLTVZZzJVSDZKdzQ?oc=5",
-   "summary": "The 19 People in the Room When the Fed Sets Interest Rates WSJ",
-   "published": 1796694217,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796732455,
-   "id": "d453b4b5df018041",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -30442,7 +30345,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4c2708393839de45": {
    "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout - BeInCrypto",
@@ -32838,7 +32741,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "605fa223540e22cf": {
    "title": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges - CoinDesk",
@@ -34071,7 +33974,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ad93f122e954a357": {
    "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
@@ -35481,7 +35384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9662c10550491f70": {
    "title": "Ethereum Enters War Mode to Shield Against A.I. and Quantum Attacks by March - www.trendingtopics.eu",
@@ -35839,7 +35742,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "3bf384e9d51e8365": {
    "title": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street - Yahoo Finance",
@@ -38341,7 +38244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "35cbcb370233264d": {
    "title": "XRP Is on the Verge of Making History for All the Wrong Reasons - CryptoPotato",
@@ -52154,7 +52057,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f99c45d029a4b59e": {
    "title": "What Latest Fed Rate Hike Means for Your Mortgage, Credit Cards and Savings - Newsweek",
@@ -52567,7 +52470,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "adaed92961797279": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Oskaloosa Herald",
@@ -52938,7 +52841,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4c1e447600002ca5": {
    "title": "Fed Delivers Widely Expected Interest-Rate Increase at Last Meeting of 2026 - Investopedia",
@@ -53181,7 +53084,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f73af27956de1071": {
    "title": "Anza Says Solana’s Third Rent Cut Is Live on Mainnet",
@@ -55319,7 +55222,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f330468573021f94": {
    "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - The Northern Virginia Daily",
@@ -55799,7 +55702,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "30ea23f5c0c2cbff": {
    "title": "U.S. Treasury Yields Choppy After Fed Rate Hike - Moomoo",
@@ -58502,7 +58405,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f9aa8862fec11a42": {
    "title": "Why checking an AI agent’s trade is easier than judging its hotel pick",
@@ -61519,6 +61422,104 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "22e04f89977eff43": {
+   "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2VlNlBOV1RURXdQdFVjcVRCenc0Z3FiU2ZxTUFtUnkxUk1fcDVNRXU1dlh4ckh0djc4UjBtY0ZJVjRSMXlIWEc4Qm9JeTRnbzE2eUhxWVNvczVtakVmRjFqVzFIcUx4MzdfVy1WSFA3Q1BjVlpVZTdqMmtneU40MDlOVjhuZGRsUk9ISTZwREV3QQ?oc=5",
+   "summary": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed Yahoo Finance",
+   "published": 1796865960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796867462,
+   "id": "22e04f89977eff43",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1eeb9e5c391341ca": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUtJaV8zckVEMm1mNnBxdFB1c2VrSDNqWlBPbEc2SzU5UTZIeTVrVENYdkluc2czdTdldzUxSFNKU3QzbXYzRlpnVWhublVUZEFWd0plaXhpQ1R4NTlOQWlCMmFYbVVEMWxKaDZjaVBEUFJ0WkRMQ2F1dUlzb2pJRVExbmwyaHlKa20yNm5Yd0hFQUxMemdUQXRNdl9rZ0VZRWItajlfWjE5czdhZDdFbTVWRQ?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry Benzinga",
+   "published": 1796867100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796867462,
+   "id": "1eeb9e5c391341ca",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ebb9e7dcd337dd3": {
+   "title": "Chainlink Price Prediction: LINK Sellers Eye $5.83 as Bears Return After S&P Deal on Canton - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVS02Wl9ldTNsTE45NExjaDkzTHlHNXJ5bHMwQnQtdXlGX29QQWFmZGJyLUhCOHlrNjd3bXp3WkNOT1NIa0U1SmhOSVBuQzFlZENTM3VfQTdTSlpja3VfaXhfNFpWNXAxNEY4Qm1EZ0RpNDFtZzl0TjhOeUFVTExFSEhsVUNOY2RBRGx4emkyS0tEU2pfem1kaHhvZ2hSMnF0REFwSHdGa3hqY3A1QUxaTzFQSEZmT0FEcVN1NQ?oc=5",
+   "summary": "Chainlink Price Prediction: LINK Sellers Eye $5.83 as Bears Return After S&P Deal on Canton CryptoDaily",
+   "published": 1796837400,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796867462,
+   "id": "4ebb9e7dcd337dd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11fe6aa95da6ff3b": {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVmV2YkRHUi1xSDV1VWF1amRTX1dha1pUZFRqNUFZZlVvU0t6ZFBwa2VVOW9ST0habklnQXk2M3M1SVRFVzdFVzJjVlZBZnlpZmpnUkdWUkxNQ3BxWU1EQkxacmNYQXNZdFROcXh5VEt3SXU4aW5EQjhqU3NGcHpvc2taMmg3OUpIYnNKeUtBOGZ3MmQ4czhIWg?oc=5",
+   "summary": "Nvidia just issued a slew of new warnings about problems with its business Yahoo Finance",
+   "published": 1796863080,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796867462,
+   "id": "11fe6aa95da6ff3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ea48b200f9f3c6d": {
+   "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - KCCI",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wbmR2UE40dzRQNVRwc05aZjV5dmc0ZU9VU1JMN2Vhc0g0MG9kYjlfMlNIS3hGM3ZHdkc1LUwtRE5WMTFfODlYY2dhRWZEdm04a2Z4T2FLNFVCTlpYVDFZMVJlZmd1T2ZuM2lhWWlXVTRkZzVvSFFZ?oc=5",
+   "summary": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill KCCI",
+   "published": 1796852340,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796867462,
+   "id": "7ea48b200f9f3c6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 8
   }
  }
 }
