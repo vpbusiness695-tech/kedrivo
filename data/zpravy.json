@@ -1,62 +1,5 @@
 {
  "articles": {
-  "bc8cd81bc5b6c03d": {
-   "title": "Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
-   "link": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
-   "summary": "Bitcoin Magazine Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner Bitkey, the bitcoin hardware wallet built by Block (XYZ), said Sunday that an attacker gained access to customer order data tied to 8,708 email addresses through AfterShip, a third-party shipping and tracking provider. The company said its app, hardware, wallets and private keys were not aff",
-   "published": 1796738905,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796739038,
-   "id": "bc8cd81bc5b6c03d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7708bd5a095e9b10": {
-   "title": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rSVlyVnhVejNNa2hnM2xzdFFnUi1LM3hQWnA2bnp1T3hnSzRLWHFaazNIWHhBZ1hhSGo0TzdaVndiWllORzFrcnVSbmt5MkEyZUZVbFVNd1NJSUszSXV5MUJxb0VKR2RCSXEzOGhCSzdrbnNiMTU2Rw?oc=5",
-   "summary": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal CCN.com",
-   "published": 1796738536,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796739038,
-   "id": "7708bd5a095e9b10",
-   "score": -0.635,
-   "words": [
-    "risk-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "db4abf28d005dedf": {
-   "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ3cySVNCQVJWaF9ZdXF3S3h5Zm9ibGNES1plYXhmZjNwbjVfUjQzVGtnSDVDS3pHTTNYNTNIUm0zZ0NQcUlpMG5sMURid0QwZ05CSUpBVHZXSktXM1dMUE1KSnJhSjVBSkNZak5WY2JvSWRhVXJmS0Y1bVRFTmZkZlJ3bk52cE15Mmp3N25CQ280VG9vYWtxWnJNT05iUWFialpoSURUcmpZNy1nMkZ2bURTYmtaMzFl?oc=5",
-   "summary": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. Nasdaq",
-   "published": 1796738520,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796739038,
-   "id": "db4abf28d005dedf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "72fafd9d335b077f": {
    "title": "EU Names Amazon and Microsoft Its First Cloud Gatekeepers",
    "link": "https://thedefiant.io/frontier/regulation/eu-names-amazon-and-microsoft-its-first-cloud-gatekeepers",
@@ -71,25 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bb879bf23196503a": {
-   "title": "Bitcoin Is Now In The Longest Bear Market In Its History - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXUxdGxYemhuZUtydEgzQms4QmgtRHlKczY1S0xhMTh3d1dBUFlfMTNDUFJEM09SV3BwbFBvbnBfVVREN3Y1VHBfRWtUd0tQQ0QwMTZsenVpRzZVQ2NkdlEwd1h4NERMUkFDdWg4TmV4YVpQSm5RVWNzcFlHakdOYm5mMEYzdUFCWTBOZmtFaGVBY0kzcW5vQUxtSWs?oc=5",
-   "summary": "Bitcoin Is Now In The Longest Bear Market In Its History Yahoo Finance",
-   "published": 1796738700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796739655,
-   "id": "bb879bf23196503a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -112,23 +36,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f9ff91f5d46e94ef": {
-   "title": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5",
-   "summary": "Jensen Huang's Return Sent Nvidia Soaring. Here Are 3 Artificial Intelligence (AI) Stocks That Didn't Bounce and Could Be Next. Yahoo Finance",
-   "published": 1796738521,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796739655,
-   "id": "f9ff91f5d46e94ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "3769e5d26176b1e8": {
    "title": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
@@ -919,25 +826,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "5304487b13d3ca23": {
-   "title": "FOMC December 2026 trading playbook: Fed rate hike and 2027 dot plot in focus - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbm9TbGk4NldYTnNxZU1Td25rNFFNQVpmeWJmTVhUVEdzbFYtcmdyVldsMDQ3QWxfN1BlRTEzLWhKLTQ3cW5CcTh6NS14UWppb3ZVRGlBamk0SWRGY1VIU253Z1lVU2pIbk02bWd2YTRRenQ0WTg0MFdmV0JIQ2ptbXktRTg5eHZZOW5iV21nb1F6VXVFTGfSAZsBQVVfeXFMUERRRm5VVExFbmNiT2h4RzhJdVBmRkx4UC01TnBRbDRldUJiak9DUk1PMFJkc3NaVzZjM0NUU3o5YlF2bHBBbmE0SGwwSERnUlM3OG5yZEhwMWVTZlJZZFB0QXNaX2JQU1lhd0FQeTBjblE5ZjhEUjlzQUlfQkxmdS1WR09ZQzhSeG5uRXZpUU5iQ3lTZGZlazZ3Vlk?oc=5",
-   "summary": "FOMC December 2026 trading playbook: Fed rate hike and 2027 dot plot in focus Forex Factory",
-   "published": 1796738820,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796743264,
-   "id": "5304487b13d3ca23",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "87078ed50941bf4f": {
    "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
    "link": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
@@ -1009,23 +897,6 @@
    "words": [
     "partnership"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb73433af6acc707": {
-   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-   "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-   "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
-   "published": 1796738793,
-   "source": "SEC",
-   "kind": "regulace",
-   "first_seen": 1796743883,
-   "id": "eb73433af6acc707",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -1982,23 +1853,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2051bb8f73f2bc0a": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796738520,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796746259,
-   "id": "2051bb8f73f2bc0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
   },
   "41afa3fd9cd578f1": {
    "title": "The U.S. SEC Sues Former Dogecoin Treasury Firm Bit Origin and Its Former CEO for Violations of Related-Party Transaction Disclosure Requirements - KuCoin",
@@ -6833,27 +6687,6 @@
    "id": "b6bb647891ff4eae",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "306076b85c7ef05c": {
-   "title": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU050NXBCT2d4ajc4X2xaVTBpNDhoZE5NVWZGbXlXV1JSYklpVW8xTUVOUmFyS3pLZGduaWduU2dSNUhsS3NZQUdDMFp6dnF3OXI2MS0tRXdKSlRNNjdEd3pQYXgyWXVPTkZpajh1T2o4UXVEdlZxbjVUVzZ0Y1A1VF9HbUlSQnhqYWJpSTZTWlFWVko2OXZRRURfUDY1ekZHMGRvdA?oc=5",
-   "summary": "Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal Yahoo Finance",
-   "published": 1796738536,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796758858,
-   "id": "306076b85c7ef05c",
-   "score": -0.635,
-   "words": [
-    "risk-off"
-   ],
    "coins": [
     "ETH"
    ],
@@ -31553,7 +31386,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "23f07e6274fdd237": {
    "title": "Asia’s Top Economies Move To Align Crypto Rules - DailyCoin",
@@ -31629,7 +31462,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8d6c94b0fadc98b7": {
    "title": "Litecoin price Today at 11:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -31648,7 +31481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "34a49e4cb0b9474c": {
    "title": "DOL Finalizes 401(k) Crypto Rule Opening $10.8 Trillion Market Without Published Effective Date - OneBullEx",
@@ -33434,7 +33267,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "151dedcba77281cf": {
    "title": "Retelj vs Riu | Prediction Markets - Coinbase",
@@ -38157,7 +37990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6d18aa894dfdce47": {
    "title": "Binance Confirms Funds Are Safe Following Trade Visibility Bug - Crypto Economy",
@@ -43123,7 +42956,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dee2a349efb0150c": {
    "title": "GameStop Loses $150 Million After Selling Bitcoin It Bought When the Price Was Over $100,000 - Gizmodo",
@@ -43924,7 +43757,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "da1f98c4aa28dfb4": {
    "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure - Yahoo Finance",
@@ -45500,7 +45333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2c469a2ac39d6f9e": {
    "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - The Motley Fool",
@@ -54410,7 +54243,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55655,7 +55488,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "5d34b1deb17022f4": {
    "title": "COMMENTARY: AI is forcing the Fed to break things - Reuters",
@@ -56208,7 +56041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5c77c2e9c924d61d": {
    "title": "CoinShares CEO Jean-Marie Mognetti on Bitcoin's resilience to cyber threats - CNBC",
@@ -56339,7 +56172,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e1f431bad3102a55": {
    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -56657,7 +56490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5a23e052f2f2949b": {
    "title": "MEZO Price, MEZO Price, Live Charts, and Marketcap - Coinbase France - Coinbase",
@@ -57845,7 +57678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5c59085fc85cf49c": {
    "title": "Bitget to Delist ACE, Plans Refunds for Users After Bridge Hack",
@@ -58298,7 +58131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "38bd372db1fd24ce": {
    "title": "Forward Industries borrows $141.4M against 2.89 million SOL from Galaxy and FalconX - Crypto Briefing",
@@ -58694,7 +58527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b490a3c4783c8869": {
    "title": "Convert 10 USD (United States Dollar) to LTC (Litecoin) - Bybit",
@@ -58932,7 +58765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 7
   },
   "64345e4f407be61e": {
    "title": "Misconceptions About the Public Blockchain Post-Quantum Race: Why You Can't Just Focus on Timelines? And What Makes Eth… - 深潮TechFlow",
@@ -59077,6 +58910,391 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "83f5f0517a49cdda": {
+   "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+   "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+   "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
+   "published": 1796911340,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "83f5f0517a49cdda",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4204850e6550428": {
+   "title": "Bitcoin’s path back to $50,000 faces a $22 billion obstacle",
+   "link": "https://cryptoslate.com/bitcoins-path-back-to-50000-faces-a-22-billion-obstacle/",
+   "summary": "The 30-year reopening will test demand for long bonds after the U.S. benchmark yield fell seven basis points on Fed day. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796911224,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "f4204850e6550428",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18db5a9edb5c1ea0": {
+   "title": "SG Forge Adds Crypto Trading for Institutional Clients",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/sg-forge-adds-crypto-trading-for-institutional-clients",
+   "summary": "The Société Générale unit lets clients trade bitcoin, ether, SOL and two CoinVertible stablecoins through the bank’s SG Markets platform.",
+   "published": 1796911519,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "18db5a9edb5c1ea0",
+   "score": 0.245,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8b0b822065582d1": {
+   "title": "1inch Says New Routing Engine Beat Its Predecessor On 81% Of Swaps",
+   "link": "https://thedefiant.io/news/defi/1inch-says-new-routing-engine-beat-predecessor-on-81-percent-of-swaps",
+   "summary": "Pathfinder v3 has routed every classic swap on 1inch since Nov. 30. The aggregator put out the numbers on Thursday alongside a rebuilt swap screen.",
+   "published": 1796911356,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "b8b0b822065582d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95d7ee36bb74f76f": {
+   "title": "Current price of Bitcoin for December 10, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nZlZzaDdjMEdxQU1OQjNyaDM3a3ItM1RQVF9zTnotRjhhQklEWXB1MXRQZmFpRWR3NDY5dm5aTnB4UzZZeEtuSmxfeDVlbjdyOVVPUFhPNExDblNhaWRwa0VpTzNscUk?oc=5",
+   "summary": "Current price of Bitcoin for December 10, 2026 Fortune",
+   "published": 1796908500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "95d7ee36bb74f76f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "02b9c2f7f87fe756": {
+   "title": "Bitcoin & Cybersecurity ETFs in the AI Era - ETF Database",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rTGtmLTFGeU1vZlZIeVp1Rjg3R1JlYi1vZ1pEcGFjLVVfekdXYWZsRk1ldTlKUjFta18zY0J5cWxXUDJ0dmZpcmVydW1iVEZmVUtJYUZmRFkxZXpENmVKZXlpdlBzbnpNa2Excks4YzIyLWloYWU2aTBXTQ?oc=5",
+   "summary": "Bitcoin & Cybersecurity ETFs in the AI Era ETF Database",
+   "published": 1796911340,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "02b9c2f7f87fe756",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "74a8767d8b5c879c": {
+   "title": "Bitcoin data center planned off County Road 124 - SouthTexasNews.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNczVGOHdjS1UyTmtBS0pHWjdMbmM4MVlmSExHOTdZV0phSFVfV2tpTlRCd0R2Wnk2TFhfSnNXUGw1dk1uc3AzcjJjbXo3SHZjeklQRVpTcFhtTTk1YUJVcllVUEpWLThVblRCbFhUQ05McWhpNURSZmJfWjhMZERuMVNFV3UwcEUwQ09DRU1XVHVIS0lmRWo5MUdzTTNBNlhzdWFiNXdUVGJSX3NxQTcwNEU4dl9VVE1KNTJHc2FFWVFXYXluQk5HX2JyMVBXdTBOemxDdVRPc2FoM3dzZ184?oc=5",
+   "summary": "Bitcoin data center planned off County Road 124 SouthTexasNews.com",
+   "published": 1796911200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "74a8767d8b5c879c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b018cbf4c32facb5": {
+   "title": "Can you spend Bitcoin you bought on margin? The CFTC is asking - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkNsekdyUE5fcWZvd3M5Z0p5dkRQYWZTXzNjTGppUDZKS2VvZFlCRW5UOFRiNDEtN3VzOUxTckt6cTVIRjdkSHJnZEpkUmN6RXlhSW1sZjdRSTVrRWJSN1NpNXV6Wkc1RUJMVngyQU1pQnZ5ZHpSeTgtN19NZDdEYjJzWHoxWl9lWXMyM29aTQ?oc=5",
+   "summary": "Can you spend Bitcoin you bought on margin? The CFTC is asking CryptoSlate",
+   "published": 1796909455,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "b018cbf4c32facb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b655d26c51a20328": {
+   "title": "Bitcoin developers propose Tripwire rule to disable P-521 after a catastrophic break - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSUY5MHZIQmh3azNsSDRwYnRZVnkwZDRnZUw2RjZnZXhPZWkycThMLURaRE4wOWpfQnNVVEpjMGY0dVNoQ3V6dmMzREtOZ1o2X0lYNzA2bHdPZ1g0ZU1TZWtwT2NLejR5SnFUQW5feTNOakVmelFLWVlvUzlKNFhlTmlGZ0pCX2YtM0xsN1pOWDEwdF83dmplWFhHXy1SUGxEZnphRkhaeFBhb3diQ0tLNjZ3ckR3QzYwQV8tN0M1ZG9WaEcwX01PU0NpRkt4dXB2WUNFLW9SUkQyLU45M1FNSDFaOA?oc=5",
+   "summary": "Bitcoin developers propose Tripwire rule to disable P-521 after a catastrophic break TradingView",
+   "published": 1796910421,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "b655d26c51a20328",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87627220372156e0": {
+   "title": "Current price of Ethereum for Dec. 10, 2026 - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VRUVieWRER3VOdDM3bmYyN3lmX0ZaOG9sb1NhNnhFMGdxSmV3ZVhBNnVndUk1ZmtRYm9UUUdtYjB0b1B6Q2xnVHpJcFpRc3VKNHpjbjg2MG84RndmUUFtUzBTbzh1ZURh?oc=5",
+   "summary": "Current price of Ethereum for Dec. 10, 2026 Fortune",
+   "published": 1796908500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "87627220372156e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "82ee3894c98b6d82": {
+   "title": "Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVVdHRE9NM0FMNlZMWFRyYVZqTXMtOGppSWtJeDltMVlaTGk3d0FtVzJOckwxU2NEbjlYNmJSelBaa1ZtR2pZdC1GTHNhQ28teDZzWWhfd1pQM2c5TElvYTBWb0kzOEM5ZElfaTRTT1hjblNsQzNHalMwSTBTZHJtaDd2R3hVbnR5T2pqcGNsWU9rMjdHRUh6a2JhMndtOHc?oc=5",
+   "summary": "Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge AMBCrypto",
+   "published": 1796875247,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "82ee3894c98b6d82",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4dd0002c06cfe38": {
+   "title": "Ripple Restores China Payments as Under Fire Commentator Shares Viral $333 XRP Chart - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ001MjMxdUJXX296bnB2Y3NNdGZZSnAzZjNONVYxTmt6aTVfS21ub1EtQVlMSGlFWlh1TzNiYUJkYXlxaDJoVG1qMTh4UmZYRHQ2U3ZxdEtjWlNoc0tFaGxNcDlWUEJuekVabzQxVFQ5cWxuSHRvYUZjRlNMX092SjYwei1DMl9LOV9tS29B?oc=5",
+   "summary": "Ripple Restores China Payments as Under Fire Commentator Shares Viral $333 XRP Chart CCN.com",
+   "published": 1796911636,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "b4dd0002c06cfe38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fc7ba2d6569aa7c": {
+   "title": "1 QOGE to XRP - Quantum Doge to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QRGFhWTVyRW4xZGh0bjhmaW10YTNOTlZVTTN6Tzk5VWlvY1Y2OHllRnFpR01aM0tjZGlKZzdMdG1VdEJjdHR6TjJxUTFzdzIzdkw2V1dzcFVZbFZvV09xa1JUMEROdw?oc=5",
+   "summary": "1 QOGE to XRP - Quantum Doge to Ripple Live Exchange Rate Bleap",
+   "published": 1796905656,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "2fc7ba2d6569aa7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7c6b40374e61eafb": {
+   "title": "Dogecoin price Today at 9:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObkNnd3ZjMEU0VDV0bWVPbHlIdzNud2lGQmJMSTdfWE5nb0pHNklZQk9oMUhJMjZCVnZUWThlMFhpc0pDd0VHcWpFb3g3SFpwS1AzSE1BZ1BGcVp0Sk1GdUdDbmpZVE51OEVLVF9LN25qX2s4ZFE?oc=5",
+   "summary": "Dogecoin price Today at 9:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1796910877,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "7c6b40374e61eafb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "28f0c67677da5bfd": {
+   "title": "My Midnight Crypto View: $0.044 is The START, Not The top! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFSHNmeDBfNWtocnB5S2pKeWtYWktZZjE4dEZnd2RnVXlyMFRaMjQ2ejNDN3dTYWw4ZWE4?oc=5",
+   "summary": "My Midnight Crypto View: $0.044 is The START, Not The top! | Cardano Feed Howl.Link",
+   "published": 1796900433,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "28f0c67677da5bfd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e5d14f05c5100205": {
+   "title": "Chainlink price today, LINK to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43RFdobTM1M1ZQdkM5VWItem1mX2F1d0QySFlUMVFxTHcwbFdqUUVZYWlWV0luRUxyZzhlbFVjVWduaVQ4Wmw2YjUyeHY2YS1jY0hGRlNZR0Y0dGs?oc=5",
+   "summary": "Chainlink price today, LINK to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1796876754,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "e5d14f05c5100205",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "43502da3ec37a1c8": {
+   "title": "Introducing Chainlink for Prediction Markets: Quickly Launch Fast & Accurate Markets for a Fraction of the Cost - Chainlink",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tWHVaN1J3a05hZl84a0U0cTFkQVN3bll4cFB1ekhPSHNiSFFVeFF2R2M0eUk0QmFIOE04dXFya3pPRHhxeG92Uzhxa0t5aFJOSkJrYk1kbDZnaHExbl9hT1FxWnZNVldvS2htdkYzQWk2bDhvLTUw?oc=5",
+   "summary": "Introducing Chainlink for Prediction Markets: Quickly Launch Fast & Accurate Markets for a Fraction of the Cost Chainlink",
+   "published": 1796911137,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "43502da3ec37a1c8",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a45336d0bbd547e4": {
+   "title": "Bybit EU Cuts USDT Services December 14 Before Delisting - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tV1dGNWtrcHB1anNBZFFRUkxXazM2RHB0STc1aGVMekdIM18yc0loaVJJT2d6bjZEYXhqN3N1anlrMi0yTFQ5ZjFqZFhqLW16Qi1IdWVMWm96azE5X0l4NlBOcVRQSW00R05qenRhWW1LUQ?oc=5",
+   "summary": "Bybit EU Cuts USDT Services December 14 Before Delisting DailyCoin",
+   "published": 1796911200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796911855,
+   "id": "a45336d0bbd547e4",
+   "score": -0.874,
+   "words": [
+    "delisting"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "badf38c8228cef04": {
+   "title": "Blockchain.com Wins Full Crypto License in Nigeria - Tech Labari",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WdEhURzZEYVZCc1J2a3c1RUNmdXhqMFZtRWJIR0dpV29iQTd1TmJvX3FTeENlN0FzSGdNX2xyTHp3WW1ydlkwd0MwR0FmYkVrUjJxbDMwVXVKc3o3Y0FYM2kyZXNmbUpLTHdWeW9mZU1qOS14eWMwN0puUDVBUjQ?oc=5",
+   "summary": "Blockchain.com Wins Full Crypto License in Nigeria Tech Labari",
+   "published": 1796911751,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796911855,
+   "id": "badf38c8228cef04",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1a8e0a3b82c45fe": {
+   "title": "SEC grants Quidax full licence as Nigeria’s first crypto exchange - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmJmTkhGOFV1NXpFbW90dURRSjBjLXdUdXpBOHEtX3AyWV94b05hSUF1c2dGWE4ycDZydy1ncDZZZHJJRFZyQjY4MzVMa0pzLWcxamxpWk9rNjdCN3NNMlRQV1ozbTBzYUJVTzNZUHRDeERCdVFscGJfTHBjZjFudUUtYmduZHNLbEtJb2NtWHF0em1Vc1d0X0NfSTRuQ0Z5aXc4?oc=5",
+   "summary": "SEC grants Quidax full licence as Nigeria’s first crypto exchange Vanguard News",
+   "published": 1796909965,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796911855,
+   "id": "c1a8e0a3b82c45fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
