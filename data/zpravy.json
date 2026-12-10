@@ -1,24 +1,5 @@
 {
  "articles": {
-  "6b9cd82f9081cf3d": {
-   "title": "Bitcoin Traders Remain on Edge After Rout - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkJBaHJoZzlaTW5aSFRTMkpQaThNTDFSWEstMl9yYlQ5SUpkRktxSldmRnBwYlczUVVRU1pmdnFFc05SVGdPc3k0dDlHb29YakxJaWxxbnYtNF9LcWVFaHpvSmR2SnU4S0RCeG9TdlNvcmxfX0R0c3A4Vkc0Q25KRjNnd3lLZWwzNFFhOFFyUENseDdJSU1UUlc2UQ?oc=5",
-   "summary": "Bitcoin Traders Remain on Edge After Rout Bloomberg.com",
-   "published": 1796711580,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796712058,
-   "id": "6b9cd82f9081cf3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f48134c674df9dcc": {
    "title": "Vitalik Buterin pushes for Ethereum privacy upgrade by June 2027 amid BN254 security concerns - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KZkpSUUVKU1dDZmZYUWVFNDQyT1hFTVdLVllaSE5zZFF5S1ZoMlB0WFNDUlo0bWdNeWZwNUlwcjJjcmF2S19ZSlg5MVlzbEtyUjdEcWs1VG1wZC0wTEpwZzh6QmZMbloyRWdmN2ZCTGtwc0FyOW5FMFVfVQ?oc=5",
@@ -40,46 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "456dc6cb7188682c": {
-   "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUlBTEhFYUpfUXozSi1rUkVTVGxUZ2JBN21hdmprTU5ZRmdBd1o4dE9sNnVNMGpGWE9jUFRlV3BlRm5GRHJMcGR5N2xRdUJFZ293OG5pT3FxNkpOQVdsRkhHaW0tZkVxcFIwamIzWHpvMHZRWU1IaTZiZGFwbV8yVHEzSVNXUWplcGJVUi1zVGZPMWxEWExKdlRJZGI4WFdwQkFTQzVB?oc=5",
-   "summary": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play Invezz",
-   "published": 1796712055,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796712659,
-   "id": "456dc6cb7188682c",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d31c774f17b27b4f": {
-   "title": "Bitcoin ECC Weakness: What NYT Says AI Found and BTC Price Now - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX1N1eHpqUllTRWZHZ2xRWFlBNDZUSEYtVnAzdGlQakR3YjBJX0I0bVVkSzNwbXhMWjd1ejhEVkxhUThQS1drMVFPQlFWaE5YOWtGNlhEWmlNNzhkN2VLazVWYmdUTmNJWHEwQ09GU25jVlVOR2xkaEswdmNnRkJWOXUyY2VuSTlCZTJTdk84M29Tdw?oc=5",
-   "summary": "Bitcoin ECC Weakness: What NYT Says AI Found and BTC Price Now CoinGabbar",
-   "published": 1796712000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796712659,
-   "id": "d31c774f17b27b4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fe804798e7b776f9": {
    "title": "Binance co-CEO dismisses quantum risk fears, says bitcoin 'near the bottom' - CNBC",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWFMOWFyQnFZVk5YcHg5cWhfNzFwUDV4YUFtcGJrSEQybGJmZU1qU3Q2TFJVcnpPRmpBWi1zMUg1WEpaMWVBV2RMRUEwbGU4bWFadEFSTVc3NDNnamM2LUNVRzJScTdSaHd0eUJtOFlyNHRjUGVqeG9OMUFKUGZDaVJIZHYwdTFCR3k3Z0Q3WTY2NHM0ZmhLbFk0SThlbVhwcHUyeDRpU3dxUy10UElkTXNNcFh0dw?oc=5",
@@ -89,25 +30,6 @@
    "kind": "krypto",
    "first_seen": 1796713293,
    "id": "fe804798e7b776f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5221f1730b97d85e": {
-   "title": "Korean investors are trading the Kospi and bitcoin for 4% bank deposits - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM00xNHJvNGhybzVLYmlCbXhmaUZLUFg1VmcxODhTMDRicmZKNGFVWTRxM1hUR1FZUmtOSC0wNG1zN2otbmh2TFoxUGdFNEU4N0puM09PY2I3RmhkekZlUVhRQWFlY3ZFWDdvUm45UHhMcGdmaG1xNEdoa25OcHRhLWM4cnRKQ3k0czM0VHhuSUhyZkJFS0o0UGpNR0laUW8?oc=5",
-   "summary": "Korean investors are trading the Kospi and bitcoin for 4% bank deposits Startup Fortune",
-   "published": 1796711766,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796713293,
-   "id": "5221f1730b97d85e",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -714,25 +636,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6cdec53852dd68b": {
-   "title": "Santiment Finds Active Traders Down 25% To 41.2% Across Five Major Crypto Assets - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTNsVWE0SjVkUnJBMVZ2U0s0ZlBvd1hjMEZCUlNTMHZBRmxVdmpkd3hSLTd3QTd6d1pLUW5MMlVlNmhLYWhNdFAwOGUwVV93Q1ZCUTlrb25oRjBlQ3dtUko4NV81NmpVZmM1ZW1oa2o2OWZuMHdXQjF5ektUTHd3WkthSk91LW1OWnplVC16OUdIczVjVFNqRWRoVlI5c01wUEUzMkFSQU9wUk01SEFkMzZNUTAtQS1tdGc?oc=5",
-   "summary": "Santiment Finds Active Traders Down 25% To 41.2% Across Five Major Crypto Assets OneBullEx",
-   "published": 1796711589,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796716889,
-   "id": "c6cdec53852dd68b",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -39779,7 +39682,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fdb4352d47efe1da": {
    "title": "Polymarket says funding commitments exceed target amid delay report",
@@ -61095,6 +60998,130 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "24896a9d94dae7b1": {
+   "title": "Cardano’s Intersect Discloses Member Portal Breach",
+   "link": "https://thedefiant.io/news/security/cardano-s-intersect-discloses-member-portal-breach",
+   "summary": "Intersect says the attacker copied records that included some members’ identity documents and used a calendar invitation to send phishing messages.",
+   "published": 1796884603,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796884860,
+   "id": "24896a9d94dae7b1",
+   "score": -0.716,
+   "words": [
+    "breach"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8b07e983bf95eea2": {
+   "title": "Solana Foundation Says Quantum Computers Are Still Years Away - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVHVjb04tbW1tWWVaQThRWXlaYWF0enp6VUc1YUZDcWVQRUJYeVlLNEVFN3prdEhyWTlWSzZZZHlENVJuTEtpTVh2VmF6ejE4ZnlDSW5YaXZiX3ZjNDVyUTJUSmdaU0NpTGg5eTRUcDc2OW9KaFRITlMybkFBVXBseA?oc=5",
+   "summary": "Solana Foundation Says Quantum Computers Are Still Years Away CoinMarketCap",
+   "published": 1796875896,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796884860,
+   "id": "8b07e983bf95eea2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e12ce1f6c022088b": {
+   "title": "What Wall Street’s Tokenized-Stock Push Means for Networks Like XRP Ledger - Rock Hill Herald",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3MEZ4OFljd1hKSS1fNkJKVFBWazItek55SEJwRlBud2dZb0wwS3A4UDlRMTlBZll0eGtJTU5JVWwzeWVtRXhDWXNIbWpmMGFkaU5NZlhJN05NS2RzbXdvdHIydWhmZW9jT19OU0J6a0UwYXFpRmZPbldR0gF6QVVfeXFMUGpNdGhRUjR4cG1fY2IwSmRjMVFvSnVUZVFhTDAyeVlpUmRYQ3RHWWQ5S3B2eUwtal9yTWRzcXhpOE1Hc3pBMy1hRWpTV0VlWDdXWE9RbTRrWlg3RHJiSDJkLWdSZDNzTWlFcldzalFOSjd4aHcyRzQ5X2c?oc=5",
+   "summary": "What Wall Street’s Tokenized-Stock Push Means for Networks Like XRP Ledger Rock Hill Herald",
+   "published": 1796832264,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796884860,
+   "id": "e12ce1f6c022088b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "757e0982aa7f2999": {
+   "title": "Vexo Wallet Releases Bitcoin, Litecoin and Dogecoin Security Updates and Six Open-Source Libraries - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVlhlY1p4V0prWldIbWZEX1R6SjhBbzQyT0FhODR1QkowNnQxZkRBY2hkTW9GbTYzVzNGc2lWVndybWlZaGM3eTJ4WF9xdmdzT3J2dEtqR2hRaWRJcU9TVDRqMk9yNjhSTnRqRi1iVkRlN0FGUjBTSFFIMHJDR29xWGNkcEMxbVZuT0tRZkhnQzR6cFFycGh0TzVUdw?oc=5",
+   "summary": "Vexo Wallet Releases Bitcoin, Litecoin and Dogecoin Security Updates and Six Open-Source Libraries openPR.com",
+   "published": 1796883605,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796884860,
+   "id": "757e0982aa7f2999",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd22467b7dbc9196": {
+   "title": "Cardano’s Intersect Discloses Member Portal Breach - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjRwVTl2eUxYMVVJaEk1TkIwSGx5a0NVQURXcVQ0VC1JU2wzU2hscUJPd1l3a3ZiN09FeU5sOVI5YU5KRDVfMFFpNGFSSjR4bERTTFFJbnZsTFdlS1NURXc0MHRfRnNlV09HSFlmdmxMWEJfYmI0QTc1WFFsVS1jdUZmYmpRUW9wMzBJSmZSYw?oc=5",
+   "summary": "Cardano’s Intersect Discloses Member Portal Breach The Defiant",
+   "published": 1796884812,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796884860,
+   "id": "dd22467b7dbc9196",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dce91a0e487c3f4f": {
+   "title": "Bitcoin ETFs See $418 Million in Inflows: Strongest Day After Record Outflows - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSU9zRl80aVA3QXdUeGIyR0JHcE5NUk02cVBSSFVIZjlHbHVLOXl4VHlicGM1Yy04aE53RHJPVDVWWWthUEs4QXEwVFZFV3NnWjA3OHgyS3FqLWxPbDZEWDJMWTNkNTlFQk1WckFFSW1QMVNBN0VSU01nZWpjUGRLeE1wXzUzQXU0WkhHNjdzNVVpdV90YmdKZWJ3M3VwcmFFUi14dFl5YndLekJ2YkRqb0lCeUk?oc=5",
+   "summary": "Bitcoin ETFs See $418 Million in Inflows: Strongest Day After Record Outflows Koin Bülteni",
+   "published": 1796808528,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796884860,
+   "id": "dce91a0e487c3f4f",
+   "score": 0.422,
+   "words": [
+    "inflows",
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
