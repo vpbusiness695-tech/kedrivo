@@ -21,12 +21,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1796896258,
-   "until": 1796903458,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1796907720,
+   "until": 1796914920,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
@@ -43,8 +41,10 @@
    "direction": "short",
    "since": 1796899867,
    "until": 1796907067,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
