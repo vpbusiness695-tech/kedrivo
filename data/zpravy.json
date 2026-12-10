@@ -1,46 +1,5 @@
 {
  "articles": {
-  "2dc55308454f0657": {
-   "title": "GameStop Reports No Bitcoin at End of Third Quarter - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFI3b0dTZVRCYXAwbGxkOFdjLXByTlJHZW52c3VrVVpDbzhpZFNROU51MjN6d1B2UXlmbl95RFBHRlZYakhScUtEQTFOSGE0aC1LWVBBV3VVSE5YUk5ZMFRITVNrUFVESmVqdFZ4am1RNlBhT2FvcWVfUWpjamthQXRpZ1lKVkdSMlhObmEwaUE?oc=5",
-   "summary": "GameStop Reports No Bitcoin at End of Third Quarter The Defiant",
-   "published": 1796768642,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796769071,
-   "id": "2dc55308454f0657",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8618d07eb3e7376": {
-   "title": "Truflation Launches 24/7 Prediction Markets for Ethereum and Solana Staking Yields - FF News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0k0ek4yMlJpdUhCbm51TVNWVjYyZGlxaF9NTlBaMHpSZElGQmREM0p4dVJZZzVnZ0lkdkljZXlZbkF1WDNrckpHbzVhWDFqMzlEeFBzUkVEMXRTQjNWQ3hoUFFYMVJpQmYzY3ZIRTFUaVJ3Z1gwOE1WbEM4cUdfY1NUYWlOMzc1MEM2R1Q5eDNIb1lHMEltSjAyeGFjT1k?oc=5",
-   "summary": "Truflation Launches 24/7 Prediction Markets for Ethereum and Solana Staking Yields FF News",
-   "published": 1796768843,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796769071,
-   "id": "b8618d07eb3e7376",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b65770ab845fce32": {
    "title": "XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVGJ5ejNUU0ZhWnFPOC1yTmdQeU85VXRnTjN2QkxIRTJZWl9IU0o0RVRobE5iOVdBeWtrdXZVT2VsQU54SHBjZW1ET2ZwSEltTnA4T1pycVdOMzg?oc=5",
@@ -56,44 +15,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba42f656e275246e": {
-   "title": "The Unpersuasive Arguments Against a Fed Rate Hike - National Review",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2VYODAxUm81VEFIMnRmQ2JNam1uVTkwME9JV2Jqcm5fRTBWQmxISGowM01JRUNsT3BGMHdLTVJjUXNwT1AtbTdSb2M0MzlwTDZmMGw4eGZQZ3pfcnRWdEdjQjJJc1d1SGNaVHRuU3RlaTBwemdhdGNYT1hvNUR5d2xOd0RXbGtMbG9qN3lkblMxQQ?oc=5",
-   "summary": "The Unpersuasive Arguments Against a Fed Rate Hike National Review",
-   "published": 1796768885,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796769657,
-   "id": "ba42f656e275246e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "dafdabaa862ee11a": {
-   "title": "Bitcoin Traders Monitor Several Factors To Determine Short-Term Direction - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZTJjR2V6THpLRS1LMVhBT1BxZnJ0djJGeFVGZVBKcjNrMFo4dV9CamhjMm4zUmhsV09mWDA5OUFiQnpqdVktSG1kM0h6QVN4MkZiUUo0YndZVmltZVdTQ3VOWHhDaWxVQ1IyOG1wNXluamZ2WHNPREhmZzFRN3RrWmVfdHN0WHJIb2ZKS01XdW1MUThXc2xxVDEzbDlvY1ZQUlp3Rm5pNVRDeTBPZUY0aFZOWHhvTkVZY0ZHRXdBbS1FRDEzc0xhdA?oc=5",
-   "summary": "Bitcoin Traders Monitor Several Factors To Determine Short-Term Direction Forbes",
-   "published": 1796768639,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796770253,
-   "id": "dafdabaa862ee11a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -153,23 +74,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dd05efdc67642ab2": {
-   "title": "Crypto exchanges squeezed by regulation and crypto winter - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRi1Ub2p5eDBuUWtzaG5jWWdlN0ticWtKVGRJaEZraXZDN3l6ajdBb3p3SDN4aWFINlJwVGJDQm02SnJRUmZoRGszYTB3dTNIUTFGV0pTZFJEVDZWS21mMmdJSEljM3NKZ2hwTXc1cmJQcFUyZ3V6N2QwYVVtZXJTWFdHdHp6NDQ0VVNyTXFxQUVPdndxZ044UWhILV9zX1lSMDBOTmpB?oc=5",
-   "summary": "Crypto exchanges squeezed by regulation and crypto winter 디지털투데이",
-   "published": 1796769000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796770253,
-   "id": "dd05efdc67642ab2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -336,25 +240,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "02270b43b3ba978a": {
-   "title": "Cancer and Cults | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MVlJPbExvOGFIa1BKUzNOMVlpSFdDNHMyc1F5NnNOdl9BejFHQ0o3VmR5eEdXMU1hYlEw?oc=5",
-   "summary": "Cancer and Cults | Cardano Feed Howl.Link",
-   "published": 1796768545,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796771450,
-   "id": "02270b43b3ba978a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0b6c17aa677c584": {
    "title": "SEC floats changes for broker-dealer rules related to crypto - American Banker",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEdPd1NQR2FlOGJaQTlsOVkzTl9YZEdmZV9WWlZldUl1REhqR2h2WWFMVEIwcWNmbE9WU2M5NVdVRGRycFZXOS1Pa0o5MkJHUTB1RmdfRzNLd0NsdHdTQ0Vka0M1bUJfdjFCX19ZM1ZkcGRuRzVSWHcxLUNGYmZ2Ym1nLTZEVjhTZy1NU1RZQy1kU2d0cU1Ybk55SW8?oc=5",
@@ -420,25 +305,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2890333bb5b3bf7f": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQY2I3dk14eUZBQTkwZE9YQ3ZPWDlFZ213RndUdjZMYTRVMzBwQWV6U3FfSWpIalltdTBwRmlqWWx0ZkloX1FIaWRqWmhYYVF1cHVHOUVyX3ByWVNGRnpkS2dmbWh2dTBuUl84akV1UzFoR2hDU0ZkZFBQbE5uamVrRUdlTlZtS1hQdHNiVUR4dkZvQnlPRXNLQ3pIdFpmUkFfRTVrVFNVeVlfZDlTTy0ydWFUWFFaZGZqSG1GYm45LVlSNnlwRDQzbllrUDYtOXo2QXJVVXFPbWxsLXdCRHkyYWZCOERxUFl0TG9XdEN5OHJMcGhQSklnWFZfekJQc0RUQU9WMk1jVGtKUDZSWE52UUtKZW14bHR1MXVoNGF1TUxNekVWVmNaR1pPWDR4VTg?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1796768485,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796772060,
-   "id": "2890333bb5b3bf7f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1019,23 +885,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d35adb9716ac1210": {
-   "title": "DOL Finalizes 401(k) Rule: Six Tests Before a Crypto Fund Reaches the Menu - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRMFZvdXoyb3VxN0xxOE1EOVNoTG9kVnRfUUlGT2wtcHJCY0wtOHpRZGxnQkxTX0twTjc1NUY5OFNQazZGNTh5SE10bXFWMmZTWDYtNnBpcXo?oc=5",
-   "summary": "DOL Finalizes 401(k) Rule: Six Tests Before a Crypto Fund Reaches the Menu Cryptonews.net",
-   "published": 1796768880,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796775655,
-   "id": "d35adb9716ac1210",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1699,26 +1548,6 @@
    "big": true,
    "cluster_size": 3
   },
-  "83f38ee1b7e68eac": {
-   "title": "Tech Stocks Rebound as Nvidia Falters Amid Fed Rate Hike Concerns - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWQtbzF5bFM0VHk4SE9MenBnZk96dDZ1bmVtbEl5SlJHRW16cENMbmV6dGtBY21zUnVVUWRkcVNISmFsVHFVNWx3UVFFMFM1VmM3WjVIUWdaRmpnTzRWSGxvMzQxdjFVMTJuRG1xbkxUaldIOGhWWXMzS2paZGRoVldZWS1EZUJZQjBSNy1RTDE?oc=5",
-   "summary": "Tech Stocks Rebound as Nvidia Falters Amid Fed Rate Hike Concerns Global Banking & Finance Review",
-   "published": 1796768488,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796778655,
-   "id": "83f38ee1b7e68eac",
-   "score": -0.422,
-   "words": [
-    "rate hike",
-    "rebound"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "c3604ec6831fbf58": {
    "title": "Bitcoin Plunges 60%: Is the Quantum Threat a Trap or a Buying Opportunity Before 2027? - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYU5YZkVYUXV4Mm54SzRFV2prNjVubzBRb3drT3AzaklLeUdsTEtKempBT3lIUFMzem0ybjY5SnBCQVVHRVRqekJjSEhSTElDTUFnUDFmSGFZQ2Y1TmxmcFU4dmN2cF9ESjZaYTgzQVVZVWVEdmhlSURyWHRLTS1VSTFCWF9JU1Q2ZU1zSS1YY192MUtPeUxLdzJn?oc=5",
@@ -1800,23 +1629,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0be8b2ece23f995e": {
-   "title": "Quant Price Today | Live QNT Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UMVFHZUhxMXhoRW5nZW84VEZEVjY2LVBPdlNSbzlINE15cHdrRnM1NDlvdnIzaTBqV1ZlbWlxNzRzVjY5WWpmRW9CUElNeTlTQnI4?oc=5",
-   "summary": "Quant Price Today | Live QNT Price, Chart & Market Data Binance",
-   "published": 1796769034,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796779257,
-   "id": "0be8b2ece23f995e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
   },
   "2f0ac33e49f7505f": {
    "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
@@ -30871,7 +30683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "89bc3ab3b7b7c2ea": {
    "title": "$1,243 May Have Marked ETH Bottom After Buy Signal: Ethereum Price Forecast - www.tmgm.com",
@@ -31790,7 +31602,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "739fc7f818099631": {
    "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - TradingView",
@@ -32164,7 +31976,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0bc6f403109cdc75": {
    "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why - CNBC",
@@ -32409,7 +32221,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5f05d5fd4f8d6c41": {
    "title": "The Fed is raising interest rates again. How does that impact demand for bank loans? - Marketplace.org",
@@ -32856,7 +32668,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "23bd511db5412da0": {
    "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
@@ -33189,7 +33001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c6db5078a5322506": {
    "title": "Look-Ahead 2027 - CoinDesk",
@@ -33295,7 +33107,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c4d0f51bbba9d5bf": {
    "title": "Nvidia dodged one crisis and exposed a potentially bigger one to its global business - Business Insider",
@@ -36992,7 +36804,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "21cbf182363e4bc2": {
    "title": "Ethereum (ETHUSD) Faces Signals That Could Threaten Its Recent Gains – Analysis –10-12-2026 - Economies.com",
@@ -60275,7 +60087,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "990db6ad234fd0f4": {
    "title": "Fed rate-hiking cycle 'one of my biggest worries' in 2027, expert says - Reuters",
@@ -60918,6 +60730,84 @@
    "id": "6f035297ca38f4b1",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0d145d25b125eaa5": {
+   "title": "Solana Scores Another MoneyGram Win - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZTVlNb3RidE15R1RPMkVPWjlXQzlvSzMwbVk3QmVyNFZTWGROZTA2OHUxelRsekpicmJPUXdsb1Rqb0syQXhoVlAtNGRTcHptTlA1Xzh0WQ?oc=5",
+   "summary": "Solana Scores Another MoneyGram Win Cryptonews.net",
+   "published": 1796941456,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796941894,
+   "id": "0d145d25b125eaa5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc923184119df15f": {
+   "title": "Weiss Ratings identifies eight repeat-performing crypto tokens, spotlights Solana, BNB and Tron - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3d3bXNCWGV5SGNQZVVUSnE1QWE3U0lHQWxjaEpCUUkzNV9IMlR4azlOQ0czMmZDVmtacE9vLVZETEk4YmF3MTlLWkhhOHNPeWdYXzcyaFhvMngzRHJmVi10UGtGbmNyMWFxN1FpdE9YYTI0N3hPQlRDcWszUkxvdXdhY21HU1BoR2kyaFdUYWhkLThTeDcwSklzc2ROZmgzUmNyMWppZDcyM2c?oc=5",
+   "summary": "Weiss Ratings identifies eight repeat-performing crypto tokens, spotlights Solana, BNB and Tron Traders Union",
+   "published": 1796941175,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796941894,
+   "id": "fc923184119df15f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c21014ed547bd71": {
+   "title": "Avalanche Advances Post-Quantum Security As AVAX Price Eyes Reversal - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjJhWG1SSFZnbUsySU1acXdFZnkyaC1MR2NJWFVNTFhDOUdoWk1ac3pmdENNRl9WNnZ3djNCZmlvN1lOdERWTDB5OHVzSGJHUFJ3OXdEUHZQYjRmZ2dZWWZJNXpscTRKMk1CMnR5eGoyT3doZ3RuMUlmdEhFel93VzBMdWJOQWpCbG1TTmJXWGpzN0haYXZtdlBpVEY?oc=5",
+   "summary": "Avalanche Advances Post-Quantum Security As AVAX Price Eyes Reversal TronWeekly",
+   "published": 1796941800,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796941894,
+   "id": "1c21014ed547bd71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1de971cc20a2ff9": {
+   "title": "Dollar Rallies on Fed Rate Hike Prospects - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52c2ZmamdCM0xMdFM1eDBUSzRDNTZkNnpONi1Oa3pIUEdvQlluc2NwNGxsNlVPTHlnYUdaaWlyXzg2YnZBMW1vY0VZNXROckNKZHNVXzNwSF8wNEVhRzFQUFhUSjlrNWE4dnRVX05FMnNDcFd0VmpCSzNn?oc=5",
+   "summary": "Dollar Rallies on Fed Rate Hike Prospects Nasdaq",
+   "published": 1796940600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796941894,
+   "id": "f1de971cc20a2ff9",
+   "score": -0.149,
+   "words": [
+    "rallies",
+    "rate hike"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
