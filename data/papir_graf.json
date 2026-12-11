@@ -16,15 +16,15 @@
    "risk_usd": 22.75,
    "notional": 1823.66,
    "entry_ts": 1796953264,
-   "checked": 1796973652,
+   "checked": 1796974273,
    "reason": "„Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - Ya“; sentiment SOL −0,08 (34 zpráv za 24 h); trend: cena 58,45 $ pod 50h průměrem 59,77 $; RSI 14: 40",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 15.13,
-   "unrealized": 25.08,
-   "last_price": 57.69,
+   "unrealized": 29.76,
+   "last_price": 57.39,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 22.75,
    "notional": 1982.22,
    "entry_ts": 1796954495,
-   "checked": 1796973652,
+   "checked": 1796974273,
    "reason": "„Cardano’s Intersect Discloses Member Portal Breach - The Defiant“; sentiment ADA −0,06 (21 zpráv za 24 h); trend: cena 0,1252 $ pod 50h průměrem 0,1282 $; RSI 14: 34",
    "quality": 90,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.98,
-   "last_price": 0.1249,
+   "unrealized": 7.73,
+   "last_price": 0.1246,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -3887,14 +3887,14 @@
   ],
   [
    1796973652,
-   2313.32
+   2322.75
   ]
  ],
  "next_id": 52,
  "streak_reset": 1796866500,
  "pause_until": 1796952900,
  "equity_last": [
-  1796973060,
-  2315.69
+  1796974273,
+  2322.75
  ]
 }

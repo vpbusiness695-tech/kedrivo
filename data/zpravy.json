@@ -1,83 +1,5 @@
 {
  "articles": {
-  "fa232ba2339ce7e8": {
-   "title": "Kairos Finds No Exchange Flows in 19,300 BTC Miner Sweep",
-   "link": "https://thedefiant.io/news/markets/kairos-finds-no-exchange-flows-in-19-300-btc-miner-sweep",
-   "summary": "The research firm said the early mining rewards had not moved again after reaching new addresses. The Defiant checked two of those transfers.",
-   "published": 1796801380,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796801473,
-   "id": "fa232ba2339ce7e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6150a73b4132e56": {
-   "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1V3cjV2M2hwdDdlU2xKLXEtNGNMMDBFSE91T0FmMnRTSFFfUS02UlZwU0ZMdW5yTTJNT3VoQVVhSWJHN2dZb05hQWx4Vk81Q2tWZTF2cXBMQ1p5N05Sb1ZsdnZWV2NRLThHUUFnUHFacGpIbnJpeXpwZGhJOVhQd3hNUUZxRkhlQjlwWFczNm50SEtfaUJieWQ2OHZsQ0NEMU04XzdUMW1TLWV4aXBwVDNqSVRsaTJIVHJSZ2F6cGVFeFFk?oc=5",
-   "summary": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks CoinDesk",
-   "published": 1796800920,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796801473,
-   "id": "d6150a73b4132e56",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca9c9fb1acfdf813": {
-   "title": "Solana Price Forecast: ETF outflows resume, leaving SOL under pressure - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPczd0eFVtQTVYWUpRTFE4UE5RWkVnYlZvaWRwRGdlRktITnJTNVRRZUJZME9teGxrVFhYb0k3NEZyQUMzYmpESFh1UThvSW5scDF5NUJJQklOMlUycWVEZ1JSaUd0ZWllM3RRekZuOWFRaTBVa28zaEtXTWVaZHA0dVhHOURFbXJiVW5uSmtTM0FyMW5RSk1SN3hkbU84SVE5VnFNSklldFZCenRRaG1JbzdzR3ZxNmExRjFzcWhvcmluZ0RmVnc?oc=5",
-   "summary": "Solana Price Forecast: ETF outflows resume, leaving SOL under pressure www.tmgm.com",
-   "published": 1796800963,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796801473,
-   "id": "ca9c9fb1acfdf813",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "955a3965346c5a2f": {
-   "title": "US Fed expected to raise rates in battle against sustained inflation - AFP.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTk4tMFNPNzJYemVCb1RJbFlpeEc0WmhyTUgySUFnZHliNVcwQWw2Z2NPYUtmQ0tWbFNEOFQtMUVmZ0pTTXpLY3lyWmpzdzgxRjlsSGZCeE52MVRlN0p6R3NuNzFlc3NzR1dqbjMwYmoybkRFbkd2Ym5IOTRjbEpHMDJkb0hJVzFFaHM0ZDBB?oc=5",
-   "summary": "US Fed expected to raise rates in battle against sustained inflation AFP.com",
-   "published": 1796801115,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796801473,
-   "id": "955a3965346c5a2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fd18366f7c323bd6": {
    "title": "GameStop exits Bitcoin treasury after $328.7M sell-off - Crypto.news",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VR1BVSVducGNvbFNieDBqNm00U3l2Y09pd2RTLXdBZHlVeVZNWERiT0VPZld0U0JjZVhtOS1wS1hSUTg5VkxMRlViUVZ2bTJQNnhja24tWldYV2tfSVZ4alhTR2xCc2pLQnVXdzA0TTl2ZEpUbkJsZQ?oc=5",
@@ -139,27 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7492da162e334f0b": {
-   "title": "Litecoin (LTC) Price Prediction: $35.03 holds near $34.18 support as bearish trend meets muted volume - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1hHYV9xX1pHMUJLQVVkTXVyUU5pblg1TmFRRFhIaGtUbTVGNURiaFQ5Ti1MYVh4Vlh3dExFa2YyOVFqU25kY20xQ1hRMEJmNW9iUkpVRkd6clVPdXZTU3p0ekYzQnpVbG40MjRuTXFZNWlyTjFMZHJBZ082YWF6c2xVVWh4aWxlbVVTcXdfWHVtVkpz?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: $35.03 holds near $34.18 support as bearish trend meets muted volume blockchain.news",
-   "published": 1796801400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796802056,
-   "id": "7492da162e334f0b",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "065471d3d6603fef": {
    "title": "Bitcoin Quantum Plan Adds Two Ways to Keep Current Curve",
    "link": "https://thedefiant.io/news/security/bitcoin-quantum-plan-adds-two-ways-to-keep-current-curve",
@@ -178,25 +79,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d2f373d67623da90": {
-   "title": "The Smarter Web Company said its belief in bitcoin had \"never been stronger\". So why has it just sold a quarter of its coins? - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnVNVTN5NXBFbVdqM1RUZHU1bUhnVENfeW01VmV5QlloZzR1X3RHdmVKSkxyX0lBME13bmxuNTI5TS1ROVVlMzJjM252TmdDUE05dkM3SDR0eWtwUGdvWUFVQ2ZEMGFpMkgyazBDd2dvZERpT3RjOWJKelg2M1RWZ3p6VjhBS2NzVEpzdw?oc=5",
-   "summary": "The Smarter Web Company said its belief in bitcoin had \"never been stronger\". So why has it just sold a quarter of its coins? Yahoo Finance UK",
-   "published": 1796801400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796802656,
-   "id": "d2f373d67623da90",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d33e2991a9210243": {
    "title": "Naira Falls to N1,389/$1 at Official Market - Business Post Nigeria",
@@ -389,23 +271,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0ed332181918f733": {
-   "title": "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmRYbkdwcXlCTm5naWlKZktyaUd2UlUwM21PZ3Vrdm45dzBlNm1GLUJaTDV5ZlREQVk2S3I0SWpWbkYwMjFYQlVsX1JldlFDbWNVWFBDZTNoVjFhcTlsUE5TTVJKaHU2bDVveGw5TGExcFdTUk5wWmllT1pXcVFHWF9CUk56bll3X3JlaFd2TFd2WTBzY2hKUzJVclY?oc=5",
-   "summary": "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears Yahoo Finance",
-   "published": 1796801160,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796803859,
-   "id": "0ed332181918f733",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ad93f122e954a357": {
    "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -446,25 +311,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4d22deca7d834f2e": {
-   "title": "United Bitcoin Fund Price, UBF Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZE5BUlJqYzBUTjJKOXgzNjBlSlA2a2ZzSzA2azZzRDY0VUhKYTRsVGN6VlRickJST21OS0E1MFNFbEFwTTFZRDUwSVFtLXJIdVhOTVFENDE0bWUxblFCd3Z2LTg3UkdWSm5GRzBjSnhXcGgzOG5TdzRBTGdnbzltaFFrNnIyaFAyUHNaZ0hScllYN0gtc2FJVDZabTI4YTNUcVpJc1pqWjBlNTg?oc=5",
-   "summary": "United Bitcoin Fund Price, UBF Price, Live Charts, and Marketcap Coinbase",
-   "published": 1796801052,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796805068,
-   "id": "4d22deca7d834f2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "d354dc02b46239d7": {
    "title": "Ethereum Foundation puts quantum and AI defense first, targets March 2027 for wallet protection - PrimeXBT",
@@ -2005,27 +1851,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "10d4fd6e2dc0d599": {
-   "title": "Avalanche (AVAX) Price Prediction: Price holds above support as momentum stays weak - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmdITS1Tam9iUjg4dG1IdDVxVjhjSnFjdGdhOENmS2JiaFA5WjlSdW1yTUdCb3FKZUM1eUxvcEpwUFVYRFN0cGxEUDVNS1NmMTZneXBsdk1ZTWhDWHBmUXJMY2JpUmZBSk11eUpPZ0lyQ2hhZUQ1YkFlTWMwdVNLRFRrSVZsMFU1aHFrS1hpb0pYVkZXdFAwRU9uZE1VYUNoYUxfYzhR?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: Price holds above support as momentum stays weak blockchain.news",
-   "published": 1796801176,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "10d4fd6e2dc0d599",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a38de8900d32254c": {
    "title": "Chainlink Price Bearish Trend Weighs on Recovery - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM09kSkpYMmVybGJhUTE2UElfUFdTRHJOdnBxUG9fc1RQclQ0dVd4Tmc4NmYydlM0WkR2NW1qZlpLSDRKYVdsVHZESWVNUEFRdGVXSWtob3RBVjUxckpULXN6cjdVWjhVTFJ5emJfTy1jWEEzT1Z0eUNtQWxockFYTWxkSHUzMTh6ZVBNU0xTTmNhdmhSc3l5eHVR?oc=5",
@@ -3244,23 +3069,6 @@
    "kind": "krypto",
    "first_seen": 1796814659,
    "id": "838a09614b48dcc2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5de900214e2a96ce": {
-   "title": "Polkadot (DOT) Price Prediction: Oversold at $0.52, but Binance flows still lean against a clean reversal - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWHpKVnlFNWFPWW1UelZHai05VWpEdkx2aVVRUy1JRWdUakRKU3pwbHJBWE42NmgyYmVubjk0NUJiZkl5Umo3eXZDWnM0enFDUTE1MVcwS3BNaDFmOElPUlowbFlDSmRHUU0tUnFYZ2RXVHRSOU9Ea09GRWtYLWZ3YUZBSG5jWldPY2hrak1RN2tCVUZ4bDIw?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: Oversold at $0.52, but Binance flows still lean against a clean reversal Blockchain News",
-   "published": 1796801160,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796814659,
-   "id": "5de900214e2a96ce",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -9991,27 +9799,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "6e4e4600b7064368": {
-   "title": "Starknet Price Climbs 26% as It Floats Quantum-Resistant Split From Ethereum - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWmtLZE5DRDE5MVJIaXE5U3BpcGFhaU0yaVlUTTZ1ZjlkY05FNTZLZFlucXEtbWc0eHpDUmM0VmpUSjQ3T3FqbU5KbkxEMWotMVU5TlJ2Z0NmaWxhZEVrWmFCcTZieGJLajBxOFpjMFVaOU1xdHZ0c0QtTmtKZW5pUnlyWFpxQXF1bjRB?oc=5",
-   "summary": "Starknet Price Climbs 26% as It Floats Quantum-Resistant Split From Ethereum CoinMarketCap",
-   "published": 1796801084,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796830279,
-   "id": "6e4e4600b7064368",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "254705d564a996be": {
    "title": "Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? - TradingView",
@@ -42425,7 +42212,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5b0fdf747fe63f8c": {
    "title": "1 TWO to BNB - TwoStrangers to Binance Coin Live Exchange Rate - Bleap",
@@ -42843,7 +42630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c58a65b3467a2c1f": {
    "title": "1 KOTAKO to XRP - Kotako to Ripple Live Exchange Rate - Bleap",
@@ -53340,7 +53127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8bb454fbf56db992": {
    "title": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) - Bybit",
@@ -59050,7 +58837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "687a557a24f26990": {
    "title": "Dogecoin Price Forecast: DOGE vulnerable to downside amid muted whale activity - Mitrade",
@@ -59200,6 +58987,166 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "67b6f61f50580aa3": {
+   "title": "Ethereum Developers Cut Hegotá Scope for Quantum Defense",
+   "link": "https://thedefiant.io/news/infrastructure/ethereum-developers-cut-hegot-scope-for-quantum-defense",
+   "summary": "Core developers dropped the anti-censorship feature FOCIL from Hegotá on Dec. 10 and kept two designs for quantum-resistant validator votes open for a later upgrade.",
+   "published": 1796974026,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796974273,
+   "id": "67b6f61f50580aa3",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8bac2d17d11ff035": {
+   "title": "How Many Qubits Would It Take to Break Bitcoin? - Binance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1BkUWl6dDZXRFVKMTRtMzd4VGl2eXB3Vm9PSURQOVlKenZ4Njk1cFBMcGxfRmk4Mmo2b1E1cnFCdS1wRE1IV1FUN1g0T3V3TVAtYUlqMFVwbkNRM3VPSVdGTkR6SHBTV3U3d05WRWs4b1pKeHo0a1Z0ZXJlTjJrOWYybDNud0Y2NEZCSHcxdWlzZE1j?oc=5",
+   "summary": "How Many Qubits Would It Take to Break Bitcoin? Binance",
+   "published": 1796973306,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796974273,
+   "id": "8bac2d17d11ff035",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7266a9fa99e8256": {
+   "title": "Solana technical analysis: Bearish momentum persists with $46.17 support in focus - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ1d2OVNoV25NeFNvR0xVU25KTVhTME9pemoxSldNNGxWTXhDMDdYa2V3Y3lVd2lRMGZxM254ak84OWg1RmEzOHR3bGcxb2V1U0NDQWFMelBrdWZ1a2ZjQnBINElvSEgxaVZMaVdiMk5POEdrbkowZkdMQUJBQmFDZVJmdHQ0Q3BRR3RnR3Y0RDBrRFloSnpqQ2RPekhEeloxNTQ0?oc=5",
+   "summary": "Solana technical analysis: Bearish momentum persists with $46.17 support in focus Traders Union",
+   "published": 1796970271,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796974273,
+   "id": "d7266a9fa99e8256",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "538b53620d5127fe": {
+   "title": "XRP Ledger Adds 47 Tokenized Stocks, Including Nvidia and Apple - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWQ2ZlZBY0hsdXhDSjNlTS1YR1phUXJqdFU1ODBYVjRjVDJvRmMyVks0cF9lanBJSlJBaWZlSVpRWTJaLW52Yk1XMHlRMEFXVjh0ZnRrMUdTbmhscWtDV0ZrcnFkaDM4dmRleC1qQnNKTnJ4MlRUcGJ2YjJVaGRfMWRwNmpjczU5T0JwTVFUdzZIR3plVlFNc1RXTnJ0OTJTbW1TZGEtNzZNUdIBqgFBVV95cUxQOWQ2ZlZBY0hsdXhDSjNlTS1YR1phUXJqdFU1ODBYVjRjVDJvRmMyVks0cF9lanBJSlJBaWZlSVpRWTJaLW52Yk1XMHlRMEFXVjh0ZnRrMUdTbmhscWtDV0ZrcnFkaDM4dmRleC1qQnNKTnJ4MlRUcGJ2YjJVaGRfMWRwNmpjczU5T0JwTVFUdzZIR3plVlFNc1RXTnJ0OTJTbW1TZGEtNzZNUQ?oc=5",
+   "summary": "XRP Ledger Adds 47 Tokenized Stocks, Including Nvidia and Apple Coinpedia",
+   "published": 1796973965,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796974273,
+   "id": "538b53620d5127fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ea4b9b28c49d314": {
+   "title": "SBI Holdings Faces $111 Million Paper Loss on Evernorth XRP Investment - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEhtT1lWS3k2aVE0YjJ5dlVvcTIxc3l3bTZUWEx5Znh0Zmw1djNEZnhYcGRMWVJ2ZVkwaEl2VXlhS2NNSHZzbTh3SUtkNDF2SjhGUS1OTkZxdXJ2OW14UnpnazBQYkdPbEtRVVhOOFA0QURiMnlZX0RlTUQ5eEwwaW5TbkE5aFNDTHJPWE1PNEdDOFhHeVhQS3lpVjlXVHo0dlVUSDlrR3I0UlYweGFaenl1UdIBswFBVV95cUxONEhtT1lWS3k2aVE0YjJ5dlVvcTIxc3l3bTZUWEx5Znh0Zmw1djNEZnhYcGRMWVJ2ZVkwaEl2VXlhS2NNSHZzbTh3SUtkNDF2SjhGUS1OTkZxdXJ2OW14UnpnazBQYkdPbEtRVVhOOFA0QURiMnlZX0RlTUQ5eEwwaW5TbkE5aFNDTHJPWE1PNEdDOFhHeVhQS3lpVjlXVHo0dlVUSDlrR3I0UlYweGFaenl1UQ?oc=5",
+   "summary": "SBI Holdings Faces $111 Million Paper Loss on Evernorth XRP Investment Coinpedia",
+   "published": 1796973965,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796974273,
+   "id": "6ea4b9b28c49d314",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e7e45af546c29df": {
+   "title": "1 NORTH to XRP - north to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xVWUyR3ZQQWctOU1ZelB3QXFHQ2ZoajZzUW01dUc4UFpqM1RnVHVtMTVqdzZ4MmRfeTZBWlppYXlFU1BoR19fQ09tSXZTVUNIUDhrYlhXSlF6RGJx?oc=5",
+   "summary": "1 NORTH to XRP - north to Ripple Live Exchange Rate Bleap",
+   "published": 1796906439,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796974273,
+   "id": "0e7e45af546c29df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "17ee78de3a5a9506": {
+   "title": "Dogecoin Slips 3.6% as Crypto Sentiment Hits 'Extreme Fear' and Derivatives Unwind - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVVhJVlBWSG1fMHhuSklSWXhZSkpOU0xsaWxVZVFXZElyeEJ0V1RNb2Y4ZHRjSlR6ZTBNVEJ1eWt4cFkzUUxBNVZqbzFBMFhEaVNDem1TOE5SM2ZacmZoZjBWczlON3EyV3RpejZucDZRVlZZTGc?oc=5",
+   "summary": "Dogecoin Slips 3.6% as Crypto Sentiment Hits 'Extreme Fear' and Derivatives Unwind BigGo Finance",
+   "published": 1796972760,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796974273,
+   "id": "17ee78de3a5a9506",
+   "score": -0.537,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2747bf13a5c8d828": {
+   "title": "Higher rate expectations boost US dollar - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
+   "summary": "Higher rate expectations boost US dollar Reuters",
+   "published": 1796936331,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796974273,
+   "id": "2747bf13a5c8d828",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
