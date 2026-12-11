@@ -1,25 +1,5 @@
 {
  "articles": {
-  "34be1ed49f232905": {
-   "title": "Nvidia’s Rubin Delivers Up to 5x the Tokens per Dollar in Kimi Test",
-   "link": "https://thedefiant.io/frontier/ai/nvidia-s-rubin-delivers-up-to-5x-the-tokens-per-dollar-in-kimi-test",
-   "summary": "SemiAnalysis found the edge narrowed to about 2x at a higher per-user token-rate target. The coding test uses modeled ownership costs for large cloud operators.",
-   "published": 1796781542,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796781690,
-   "id": "34be1ed49f232905",
-   "score": 0.221,
-   "words": [
-    "higher",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1aab9574234b9d3b": {
    "title": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
    "link": "https://cryptoslate.com/uk-opens-the-door-to-stablecoins-in-tokenized-bond-markets-as-banks-secure-an-early-advantage/",
@@ -369,27 +349,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "0ca8c250182749d9": {
-   "title": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUFZRXJRWnpYNU4wdGNqcGR0RmduLU5iLThPYWdCeUhrVnVpUHMzcWIyX0tqYmROekxoaF82Mkl3RmZFNmZCSGd1MW5BRUpJYXZvVklLZm9adTJ3bnp5N2d5blhfV1FyRTdEck5lX0VGYWNmdURuS043VHZlWGUxcWJfcjg?oc=5",
-   "summary": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019 CryptoRank",
-   "published": 1796781532,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796785862,
-   "id": "0ca8c250182749d9",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "695f6cc559cbb616": {
@@ -915,25 +874,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "b96eb841b8a8ca54": {
-   "title": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa2NGbFB1MjJCS29iZlJwVGI0Qk5feFdfeV9XUXRQMjNJN1haRk1aNU1uUHYxOEV5R0l3Z1RXemtwb2xSQXltWndPWmQ0eURWWWZySDlzRUdzWDJ2R3N1a1dTVFMtS0kzOTh2NnJ1dHMydFFpNGp6Z1ZHc3gzNjI2S0lVa0tOajRQSEN0dXNyU3d6SjA?oc=5",
-   "summary": "Phylax Circuit Breakers Reignite Ethereum Censorship Debate CoinMarketCap",
-   "published": 1796781096,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796789463,
-   "id": "b96eb841b8a8ca54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ab9b3712ecd7fc7f": {
    "title": "XRP price at Dec 9, 2026 at 12am EST Prediction Market - Robinhood",
@@ -1734,25 +1674,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "70e5a4f37f2aa069": {
-   "title": "Fed’s Final Rate Decision Of 2026: 25 Bps Rate Hike ‘Almost Certain’, Say Retail Traders In A Poll - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTBob2xaLUJzZFNKamZ0Z3lzWV9QT2JDTlNpVXVucTRBb2dTX2FDbzc1T1Z1VDdGZ1NIdm5Zc2g2T0I1UG9ySkYxTU5RTEtSOE4zNTJCWWF4b2FrTERXYmYyQ0IxdVVTeUdsR2RPaXFPb0lRcGlPcWtSWDdyVDR6YXVIUFhqSWdBd2hDdTd3LVZIN3YycHV6SA?oc=5",
-   "summary": "Fed’s Final Rate Decision Of 2026: 25 Bps Rate Hike ‘Almost Certain’, Say Retail Traders In A Poll Yahoo Finance",
-   "published": 1796781480,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796793061,
-   "id": "70e5a4f37f2aa069",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "33b9d0d51e9ef9f6": {
@@ -43627,7 +43548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "32890ca2a136d75a": {
    "title": "Lummis Bill Targets Bitcoin ETF Fork Policies With BlackRock in Focus - Crypto Economy",
@@ -45111,7 +45032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a777bc4c82b80f5c": {
    "title": "Chainlink price on 9 Dec at 12:00 pm ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -60280,6 +60201,129 @@
    "crypto": true,
    "big": false,
    "cluster_size": 9
+  },
+  "7a00a8bad647a93f": {
+   "title": "Chainflip could need $3.6 billion in swaps to raise enough fees to cover its $12.6 million hack",
+   "link": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/",
+   "summary": "SwapKit routes new trades through outside providers while Chainflip’s own protocol remains paused. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796953854,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796954495,
+   "id": "7a00a8bad647a93f",
+   "score": -0.848,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1d0f0481f7d962ba": {
+   "title": "Ripple’s RLUSD stablecoin reached a $3 billion ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYlV3ZVJTUWMxQ3NqNjQ0ZG1YWHMzS2dLa05RUVZOVUx3NHVnS0FiV0pLaXFraEczV0FCNEFsRmRpNURXUk42RE9nZWE3cWhqaE1WLS10UmNaZHRtTDZFODdBY1ZqZ3FMdndBVWhKWlAwRm1YNTRnWG55d3VveS1VUDhmdw?oc=5",
+   "summary": "Ripple’s RLUSD stablecoin reached a $3 billion ... Pluang",
+   "published": 1796954307,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796954495,
+   "id": "1d0f0481f7d962ba",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a534e629b6d1c7e5": {
+   "title": "Dogecoin turns lower after U.S. rate hike; long liquidations surge - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWRsSy05OFMxVWpYRUJqamdiaXRQZ3UySWtGcndZX3QtN3pzcjBPRWRDUTZaNHhsb244amhTeE8xRnBPdmplWFkzM0M2RGUtQXBBVzVwbmFBcWVIREtnUzVzYmV5OGVxcmhmV0lIZ2E3S3ZSVE5wRXk5eUJ1YlNCOC14a2pHVGJzOVdTQXlSaS1NbDVVYWF5aERja1BYU1VyMW1oZmt1WDNrS0F1ckE?oc=5",
+   "summary": "Dogecoin turns lower after U.S. rate hike; long liquidations surge 디지털투데이",
+   "published": 1796952469,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796954495,
+   "id": "a534e629b6d1c7e5",
+   "score": -0.855,
+   "words": [
+    "liquidations",
+    "lower",
+    "rate hike",
+    "surge"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "392bf66dacc54add": {
+   "title": "Dogecoin Open Interest Falls as Technical Analysis Signals Deeper Correction - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTlNpNHp1enFyZDhxVm5RRnpHcEVpWk1CUmdoZWFnQjNhUWFjeHRxRmxhd18tUGN6TkZ1UXJZS2R3a0Z2bERHNXowbVJwRTVxbEc1cXgzQkxadw?oc=5",
+   "summary": "Dogecoin Open Interest Falls as Technical Analysis Signals Deeper Correction www.tokenpost.com",
+   "published": 1796953440,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796954495,
+   "id": "392bf66dacc54add",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b265c4df32f7666f": {
+   "title": "Cardano starts x402 mainnet settlement, expands AI agent payments - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM0ZDajRoeDJPSld5SmN3T3JHVm45akhER1U5QzVtQm9NV05vZFZ1d2dSZERQNXJnMi1jRW5ac0oxaHlkYkxQOC0zeFJOaElhSl9sRXhtMzhFWmh6ODIxZlRBNVpKX0VsaThqczM2ZDBJOTRCSzZENGp4SU5WWTlhSHU5bUE3bmJ6b2h6ektjTWtkaHdzWThpd1hVb1hlR2hVVUZMTzB1bUlnUHNiMnRv?oc=5",
+   "summary": "Cardano starts x402 mainnet settlement, expands AI agent payments 디지털투데이",
+   "published": 1796952555,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796954495,
+   "id": "b265c4df32f7666f",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1357caf1b7a36d54": {
+   "title": "Bitget Accounts for About 97% of Cardano's Net Spot Buying Imbalance - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aaWozZDRFVTNrVUgtYlVhbGVfTlJPaW9YRng5c3hwYkhXMGRCTG0zX3ltNXY2M0t6enNBQ1RJdncyTllWc1pXYjZQelc0a2NrYTUxUUJsd2FOVlVYazZYa0ljcC1YZzFCMFJxQ01WREJjSkpHYnppSzRibkx5dw?oc=5",
+   "summary": "Bitget Accounts for About 97% of Cardano's Net Spot Buying Imbalance Wisevoter",
+   "published": 1796953680,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796954495,
+   "id": "1357caf1b7a36d54",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
