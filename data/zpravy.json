@@ -1,26 +1,5 @@
 {
  "articles": {
-  "1ecce479cf5b60d5": {
-   "title": "GameStop Sells Entire Bitcoin Holdings, Exiting With $330 Million Before Crash - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lMkZWWm15aVJzLTBNN0w1a2s1S1B6ZFBIb1pqcmNtTFgwelRacWxmSG5LR0lkeXdMb1hjNktOd2dQYWJSNUgzYXJSMjJHdE5MamdFRWx6OVhERl9IeC1OQ1RxdXlqbzM2UHloTC03OU80VWpEQmc?oc=5",
-   "summary": "GameStop Sells Entire Bitcoin Holdings, Exiting With $330 Million Before Crash finance.biggo.com",
-   "published": 1796783700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796784663,
-   "id": "1ecce479cf5b60d5",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f0df29dd89340b28": {
    "title": "Quantum Risk Sends Dormant Bitcoin Moving - and Some Big Cleanups Are Underway - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXRCUjNwdl9UWnFiUlhBVklhOE4yTnRCNTB6bC1wYmdEdlJwdlVBQUVxbnRXNlRVTFU4emZzeVIyX3FHeE5fcHlCaU5KTXkxdXotSTM3VWZET2g2Y3VzbnhhaDBja25GbnJyTE1kZmN4cWJPdlY5NVczOXNRUHBWTXlVcWlLY3lHenNodERYeU5hUQ?oc=5",
@@ -10097,23 +10076,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "843fac16a47e36b6": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796783945,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796821265,
-   "id": "843fac16a47e36b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
@@ -31049,7 +31011,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "b5177961f5e94a1c": {
    "title": "A majority of Americans say it was inappropriate for President Trump to push for Jensen Huang’s Nvidia reinstatement, according to a Post-Ipsos poll. Half say Huang’s return was an example of “companies feeling pressure to do what Trump wants.” https://wapo.st/4frSZol - Facebook",
@@ -31912,7 +31874,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "39b7f9b2e651d1de": {
    "title": "Three Fed rate hikes in 2027 is 'a bit excessive', says former Dallas Fed President - CNBC",
@@ -32982,7 +32944,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "36e0a77144987d92": {
    "title": "Binance Sets Dec. 17 Tick-Size Changes for 38 Spot Pairs - www.tokenpost.com",
@@ -40224,7 +40186,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3241560de9489855": {
    "title": "France seeks tighter oversight of crypto-assets - Digital Watch Observatory",
@@ -41454,7 +41416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0aac13674010ce4b": {
    "title": "Purchases by New Customers Rose 26% on Paybis During Cyber Week, as Cyber Monday Crypto Buying Ran 17% Above Normal - EIN News",
@@ -43952,7 +43914,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "696b5d6a9445fc64": {
    "title": "ETH price range on Dec 10, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -60295,6 +60257,147 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "368d4f2ce71d0b07": {
+   "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VcTd0SXhPRjVvX1VlN016WWFZeDFZanJzTlhHcXpmNU4wV1RrYzBUa0ZkNHJ2d1hnWWkzT01FNk1laW8zVzlLd0pHWl9ob1FJY25nYjI2cmx1elVjcXpMUnMzLUNJTVJo?oc=5",
+   "summary": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes BeInCrypto",
+   "published": 1796950980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796956876,
+   "id": "368d4f2ce71d0b07",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7397b3d18b35a839": {
+   "title": "Institutions shed Bitcoin and Ethereum amid market slump and quantum fears - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFE2RHNZVi1hYXZHTnZKUXRTNElEQ0d1N1B4S1gwRFcxWkp2eXpsbmNVcEpsWVhXLVdzYVZGTEVLZ1p2aEpkZ0ZvQkxodVdoSFpMLXhyYlo0UFU2TF9kb2NFY2hQelZwMFUwT1l4SVFZbmJxOTBQR3VWaEVuaEhPeVluejBEcEc3QTNWalBydDVBOERqLWQ3MjJvTENIZXpmYUxuNTVjNlktMXpPUGcwMnZPUllETnBDMmRxakN2STcxdlktZFBISlJyMUx4S2c2QlpQYzJoQQ?oc=5",
+   "summary": "Institutions shed Bitcoin and Ethereum amid market slump and quantum fears www.tmgm.com",
+   "published": 1796956553,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796956876,
+   "id": "7397b3d18b35a839",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b58490f8e8081c3f": {
+   "title": "Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtzRlk2bE1aQkg5QWpOSVl2QjFHZFlpYmdtYlpPOEVDcHQ2ZXRYbXB4Q1dBMVlsNkVWeWNwbmFaQ085eGJYdW5Bb2o0Qkl0UWxzckxNLVBkYXkwQlh2T2ZjV05wamp6YndxdnM3RDJZQW0xbEJVNmtkTmVnanpjX192NmpRQnFEaWs3T3ZyQ19IMHc3ZFJDUnZOR3R1YUh3dERMa1dWQWExMFpBZkE4S0F6amx0QQ?oc=5",
+   "summary": "Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface Bitcoin News",
+   "published": 1796945400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796956876,
+   "id": "b58490f8e8081c3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "463d752c69c13291": {
+   "title": "Analysis finds SHAKE256-384 may beat SHA3-384 for Ethereum’s 100-year state tree - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BUkI5YWFMTTdpLWpnUDUwWFZlcjBTLU96bzNnRjFqcTBaQzFjb1ZVQmNBeVlFX1dVcGFjUEc1amdYNTR5SWJGYjhXNkc2M05QbXdxRHVPT1l3eFBjM05DSlJ2cEtYRF82UGwxRW4wVEo1UEhBZ0s1a1hB?oc=5",
+   "summary": "Analysis finds SHAKE256-384 may beat SHA3-384 for Ethereum’s 100-year state tree Crypto Briefing",
+   "published": 1796954588,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796956876,
+   "id": "463d752c69c13291",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b2adb24ea8be8ca": {
+   "title": "Bitcoin and Ethereum face institutional selling amid market slump and quantum fears - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS1gycmdBekdsd0RtSnNNQ2UtQkZrU1NnbUVFRXVBUURRQVItVlBnamxzLWZlU1piRjVZek1PcGUxbDZqcnRpMkJ2eTBtQnNlZ0p1UW5LdkdVR2c2SUlrVm9OMklzVlZyVnYxeml6SFdTd0NvVm45TTE1Ukc1TUlPNTZYR28wTFJzNnl5bEtXT0N0Q2pXQjVNazRja0N6aC02X3llVmp3ZG1CaDdWeGJCWmN3MkY4aGFfenFWMU5hTVpSejBHbkdPaU5Tc3dMNmJtVzJLNXhlQjQ?oc=5",
+   "summary": "Bitcoin and Ethereum face institutional selling amid market slump and quantum fears www.tmgm.com",
+   "published": 1796956438,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796956876,
+   "id": "3b2adb24ea8be8ca",
+   "score": -0.588,
+   "words": [
+    "institutional",
+    "slump"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d7e90ddc1afa25c7": {
+   "title": "APE FIGHT CLUB #11 | Friday Night Fights | Suited Ape Society | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE95THl3clNUQXFXNjMzLS1RRy04YU0yQnpGRWQ5cS1MV2p1VTN5bjFwd3k1TlRUMHhsbEhv?oc=5",
+   "summary": "APE FIGHT CLUB #11 | Friday Night Fights | Suited Ape Society | Cardano Feed Howl.Link",
+   "published": 1796953153,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796956876,
+   "id": "d7e90ddc1afa25c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d015e61197870241": {
+   "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - YourCentralValley.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnhJYXExbDZ3clREbzFHNE0wUjVPLVlURnNyaTdqdWVhS25sQ2tnWE5qdkFZNWcwZmt6aXFQV0x4WmJiTGFGLVlzTXZoSFU5VXlNQ1NPMG1iVnFkclM2dFp4UDFVQmlIZjhNZGQ0RnQ1QjBqYmxfb3BHR3IwWl9tdjgxQ0tnQ0xBaWxGMUlWZEtQRVR2V2tFcEVGcUpzUWVhc3RnTzhmUjlFZG9IYTlwVXJKbDXSAboBQVVfeXFMTkEtVWtfN3k4SGN6anJ1bE5haUZyNmJHdTVSb1BTM2RhTEtOV2MwZWNJU3VYZkpyaHFsWjh5aTZWbGV2MW1WS3FORXhpbHZPV3ljcWxmT0NPaVNyVmlURm1KRVBpdklYT2xsVG56bnVPbEw2bkptaHpURUVibUhjZ21FaURuN2VCUnQwOWg3ekZyNHVxb2ZXZlJEQ012MUUwVFNjSFZjVE1PdUVjcjBtdDNab2ZMc2tkbE1n?oc=5",
+   "summary": "Nvidia board reduced Huang’s base salary to $1 after reinstatement YourCentralValley.com",
+   "published": 1796938653,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796956876,
+   "id": "d015e61197870241",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
