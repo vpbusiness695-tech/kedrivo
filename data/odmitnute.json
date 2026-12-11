@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3305.9,
    "entry_ts": 1796950883,
-   "checked": 1796984465,
+   "checked": 1796985080,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7813 $ pod 50h průměrem 0,7994 $; RSI 14: 32",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": "166",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.83,
-   "last_price": 0.7822,
+   "unrealized": -0.44,
+   "last_price": 0.7814,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1673.55,
    "entry_ts": 1796955669,
-   "checked": 1796984465,
+   "checked": 1796985080,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment XRP −0,36 (33 zpráv za 24 h); trend: cena 0,7807 $ pod 50h průměrem 0,7989 $; RSI 14: 32",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": "167",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.86,
-   "last_price": 0.7822,
+   "unrealized": -4.14,
+   "last_price": 0.7814,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -11081,14 +11081,14 @@
   ],
   [
    1796984465,
-   1949.88
+   1954.99
   ]
  ],
  "next_id": 161,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796983865,
-  1952.52
+  1796985080,
+  1954.99
  ]
 }
