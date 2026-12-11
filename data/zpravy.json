@@ -1,94 +1,5 @@
 {
  "articles": {
-  "f9aa8862fec11a42": {
-   "title": "Why checking an AI agent’s trade is easier than judging its hotel pick",
-   "link": "https://cryptoslate.com/ai-agents-trading-verification/",
-   "summary": "A trade confirmation tells you what an AI agent paid. A hotel confirmation tells you that you have a reservation. You still have to walk through the door to find out whether the room was worth booking. On Oct. 27, Robinhood reported that about 200,000 customers had opened Agentic Trading Accounts, generating more than $1.6… Read the full story on CryptoSlate Understand the crypto stories that matt",
-   "published": 1796856337,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796856672,
-   "id": "f9aa8862fec11a42",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bb88b55f54c00320": {
-   "title": "Rivian Plans to Bring Claude to Its In-Car Assistant",
-   "link": "https://thedefiant.io/frontier/ai/rivian-plans-to-bring-claude-to-its-in-car-assistant",
-   "summary": "A demo showed the AI summarizing Slack messages and building a grocery order by voice. Rivian hasn’t announced a launch date.",
-   "published": 1796856519,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796856672,
-   "id": "bb88b55f54c00320",
-   "score": 0.124,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aab7cc06eeb8d55a": {
-   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
-   "published": 1796856420,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796856672,
-   "id": "aab7cc06eeb8d55a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a85ebd670c1bb977": {
-   "title": "Two More Republican Lawmakers Made Nvidia Stock Trades as Crisis Consumed the Company - NOTUS",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSlp2Sml6SXJxb2EtM00tSlJ2Yk5XVWI1c1JIbnpjamY0STZmUEo2UW8xemozYjdBUEJZUjBueW01MGZzODF6eFZqelNaOE5DZUIzd3dwUXJxRHJoV2VfYWc4WU9taC1zTFJNUGt6bUhZS1QwcUtnWGljSFhSVU5CekV2OEVUdw?oc=5",
-   "summary": "Two More Republican Lawmakers Made Nvidia Stock Trades as Crisis Consumed the Company NOTUS",
-   "published": 1796856329,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796856672,
-   "id": "a85ebd670c1bb977",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0ccaa6ec18284458": {
-   "title": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmJSNlE2NGhjZEpXN2c4Y3FzcHlodW1zdzh5RjF0TTZaYXJ1Ungxb0xuY3FFT3NxMk1kMF9qeTJoWlFJQ0ZwN2RyY2RWeVFuWHl0OWNscDNnWk5PNGNrZXVSYlRZd3FIQ2dCS1RxTHZuVEU2d2tWQk16YkkyT0s2M1MxSGZZX1hUdEdFSy1jZ085LXlidmQyTjQ5QzV4M1lJc084WHlPZzR3a3pHemd1eVIxbHVBY2dCY0dfbVB0dw?oc=5",
-   "summary": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? 24/7 Wall St.",
-   "published": 1796856540,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796857294,
-   "id": "0ccaa6ec18284458",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e85808472a91fcc6": {
    "title": "Polymarket Lists Perps on Perplexity, Cognition and Anduril",
    "link": "https://thedefiant.io/news/defi/polymarket-lists-perps-on-perplexity-cognition-and-anduril",
@@ -129,25 +40,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b5e94001125e0653": {
-   "title": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeW5Cdkh2dWxLcmdtWmxkUHlJaTNBSDBETC1JN1VWZFM2OE12cWlVempnWHBZbWp4VzY3TFh6cGVZX0dvNVpfd1hVUHhXMC1nOVZBT3RwR3JBeXU5LVY5YnlqTXRRbTdTa2F0Tm5wMkZKbXRJSkZaRGNjQjI0bUFMLW9CY2pWb3FBUnpPLVJ3VzlINVZVUWc?oc=5",
-   "summary": "Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? Yahoo Finance",
-   "published": 1796856584,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796857854,
-   "id": "b5e94001125e0653",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a06ef0d73d26ec25": {
    "title": "Avalanche Enterprise Adoption Eyes Strong $8.64 Recovery - TronWeekly",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ycmZtQll0ckFWblFuRm9VeURIdFVfdXRKREIzblhFWUhQT3Vna1M3VnlEYnB6REVwdnFZcmNYcF9TZnBzM080cnZVdUNjN2s5eEhfMDBjODd4QkRfTkNRYWtFWjJCek50OVpoRTJtTQ?oc=5",
@@ -170,23 +62,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "348483f272214e9d": {
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNlVfU05hQldYQWtuZ2VwVFNNampfSHBsVkt0SkY4dUZlb2RUSXl6NGpjTW5Ub1ppbHpZU2lMLW9kWnJEd0ZGbXB0QUItME9lVDljM0l5VFktQTNSQTZ6cjZBMEhSdkJGc1BmZC15ODJEZXRSSzgwWDg3TEoxZVA3X29IZjA4OFBXbUZmT0hpYUtqeGxVcnowNUpLY0tuSm5JSzBkVkljN1pXaDBsZGdwUGZMZEpDdlFKNDBHbVFKVlFqRVgtMG9HaVhLNGF5UEY0cU5ralZ5NXFoNm83SXNvNmtaSWZ4TVZSbU5vQWNPeUdiZnJmUk9FaVdSOC1jYWNsR1RBVQ?oc=5",
-   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
-   "published": 1796856188,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796857854,
-   "id": "348483f272214e9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "649c1e8f379ee132": {
    "title": "Broadridge pilots stock tokenization for employee shareholders",
@@ -842,25 +717,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9a157d695c2b2fe3": {
-   "title": "Opinion | The Working Man’s Interest Rate Hike - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWFTUWNROXVTYUExbjdtZjlFa2lKczdqOFBUUWlsSHg4bVpXSDBsMTJ0YTRHcTZkeUpZeGhPb2poOVFPaDVNNUtTZFJuS2NFT3g1U3NSWjdVVTd2Xy1XSjIxTFhQWnczTDlQTjhwenM4TUxROUJaamg4RGdJVHpzLU96MkhJQQ?oc=5",
-   "summary": "Opinion | The Working Man’s Interest Rate Hike WSJ",
-   "published": 1796856540,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796862057,
-   "id": "9a157d695c2b2fe3",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "25162fc4d61b49ed": {
    "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUXJEQU9ObFgySUtDMnJEZWhON1A3YS1naFlzVEs1TE1LWi1SOGtVQjdKYkJTTzZzOHRrdzc0WDJYZ0RDeDV3c3o2UWNBMFBkWDd5VlZmQl9nbHpUYWFZbThGZEpDNG1QZEJsM0pDckx2bXFOam5tcFRMcmk2RmVSMURZcm9XdW1lT1FXWW5tWm91OE52bC1STVJ3cVpLQ3p5MUdkdGFMNGozZ3pXQXdlMlhrYW4tX1o4Q1pTTUh1enotQ1E?oc=5",
@@ -940,40 +796,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c6db5078a5322506": {
-   "title": "Look-Ahead 2027 - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlVlM5VmJvRGRwTzJBeU5yWlNjdzRWZDRkM3lXTDZoX05XcG5DcWdTTEVwT0t5X3duSHJ6d1dKY3BFS3c1WFVoQzRWdUhBS01sUzBqRWw1ZXZydw?oc=5",
-   "summary": "Look-Ahead 2027 CoinDesk",
-   "published": 1796856428,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796863258,
-   "id": "c6db5078a5322506",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "13d5d13eddd96038": {
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDF6eW5HaVlQc0FFUDNtbFRsS1FPTlg3WGRVMW5jclQ4VG9KRVo3SXRka1l5NzdEV29UVldPQkRCX0ptRExWRnNnUzQ4UHpNaU1GM0JjLVRpT2Z2bGp4R3k3cDYyazF6d2gyWTl2R19TRVpPQjJram9yS3JzdzJGZGFTZXRtTlYtQjY3dEpkX01rSTkwZUJmakhoWkw1UF9CRHc?oc=5",
-   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. Yahoo Finance",
-   "published": 1796856181,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796863258,
-   "id": "13d5d13eddd96038",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "c4d0f51bbba9d5bf": {
    "title": "Nvidia dodged one crisis and exposed a potentially bigger one to its global business - Business Insider",
@@ -2143,26 +1965,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1bfd5ac6ebd5a67": {
-   "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamJQMmUxRllpVHR5VDNGbE5FdTFEUVZNaGlNUE54TUkyeHA4NkRsaXd6RXVSQkNHTE5xajk5a2tWTGRYVE9tOFd4c2NyWWxLUEZTeFUwamxvSUZubkd2QThkZTN3amtMUlZLRnZ5eFB4NFZTUXVvb04yemRfaDR0ZTVDTzdTZlItWlhCMlNIaWFsVjljYkhCaXVaR1kzdTlMYWp2THlhbW8wV2pl?oc=5",
-   "summary": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts Fox Business",
-   "published": 1796856132,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796871053,
-   "id": "a1bfd5ac6ebd5a67",
-   "score": -0.0,
-   "words": [
-    "rate cuts",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -15345,25 +15147,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "aaed23b2770fdefc": {
-   "title": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VTkdNZ19pUTVnTnJlZTVDXzFHdERONTI0OHN6Wm1IcmxmRjhLYXhwdTB1ZllRdVhkWlE0SmkxdHVzZGp3WkFFY1lOWExjbE1UY2twMml3?oc=5",
-   "summary": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1796856362,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796916678,
-   "id": "aaed23b2770fdefc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "f9d3c6e2fa091ca4": {
    "title": "1 YOUTUBE to SOL - YouTube to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85RnIxLTFDUVJNeHJyY1EtOExEanVReTNKV3RRVmVXcHkzdDJ6NmlwZGtTdXZhZlVNNHpjekdPUUVQcEFYcTVRTXhrTWI3Q3hDWmE1NS1WSG42UllYS0tRbHNUTWdMd1ZwTFRDXzZMNWVKUk85?oc=5",
@@ -17367,23 +17150,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e3d4b1a555e8f6cc": {
-   "title": "Kosaka vs Tse | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95dE80VElJck5wWl93UERsY0N6OFJvRUN1S2ExWjEwd2RseC1fbmhudnMzUWFRVkdGR0NSQTQzbWgxRTd0SWdxdVJDRUdJaXBqU2pMc2M5YTh5V01PNHJUUDA3OGt1SndoTE1YOUotUWpsZXd5MEFv?oc=5",
-   "summary": "Kosaka vs Tse | Prediction Markets Coinbase",
-   "published": 1796856600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796920865,
-   "id": "e3d4b1a555e8f6cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8ec50611f010c7fa": {
    "title": "Own Nvidia? Your Bigger Risk Isn’t The Fine - Trefis",
@@ -27169,7 +26935,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "c0b8ef7a6b28a82c": {
    "title": "Dogecoin and Shiba Inu Are Back Near 2021 Prices. Could They Rally Again? - The Globe and Mail",
@@ -27843,7 +27609,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "6268085c0894b866": {
    "title": "1 ANIME to XRP - Animecoin to Ripple Live Exchange Rate - Bleap",
@@ -31337,7 +31103,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "c7f945d9a4e6c126": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade - FXStreet",
@@ -56233,6 +55999,115 @@
    "kind": "makro",
    "first_seen": 1797028864,
    "id": "547d1f792522b3d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48f92433b949d7b8": {
+   "title": "Trump Sets Cybersecurity Deadlines for Civilian Agencies",
+   "link": "https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies",
+   "summary": "The Dec. 11 directive calls for voluntary work with AI firms and could tie some federal infrastructure funding to minimum, risk-based cybersecurity practices.",
+   "published": 1797028984,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797029405,
+   "id": "48f92433b949d7b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd00e0006096368d": {
+   "title": "Has Bitcoin Finally Bottomed? Three Market Signals to Watch - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLU9Jd2hHdzd2OXV0aDVGYUh4NklVYkU4VTRHRWxsaXhZLXgyaXVpWURLMktFMnFyVnlGZjViTFJKVnpNXzBKRVB3dEUxM2VMeGgyd01NQ19vVUZuT0RZTk1PYU15bm9VWnkyWnFuaUhNN2t0eEp6cG02OG44Sk5WQW4tR0l2QmxDdFlBb1pfaXlJQzlId0FMb3NWeklPZnZaQ2VMZg?oc=5",
+   "summary": "Has Bitcoin Finally Bottomed? Three Market Signals to Watch Yahoo Finance",
+   "published": 1797023880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797029405,
+   "id": "fd00e0006096368d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b54362ebf7c0f5c": {
+   "title": "Zcash Is Up 46% This Year While Bitcoin Is Down 46%. Can It Hold On? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkllb00tdnh3RS1mTVMwcDdYeHBJSkFuZF9KbUVqQVN0YTJRYWd6YmtSNk9UT1VqSWFKa0d0RjBranRrT1JLQ3Zidzl4eXpUQnZmbmlrTVRrZkRzcTRwMjlVZlFaTjd4TXZsbzNRRmJfTEE2Wm5HNlJPdm5qQV9NakxHR1hBV2lZZUZxcEF4SldCSGxGLXEwaWllYW1TcHRrSEc4bC1zZ0JxeUEzU3FZeDZxOEdUVlFyMENsRVdSUTA?oc=5",
+   "summary": "Zcash Is Up 46% This Year While Bitcoin Is Down 46%. Can It Hold On? 24/7 Wall St.",
+   "published": 1797028620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797029405,
+   "id": "8b54362ebf7c0f5c",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73bcd54c773a8a2f": {
+   "title": "Upbit to End Trading Support for This Altcoin: Date Announced! - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2xOSm01Q2FZaWRZQVFzVExabDhPNURrSjRvWnBIckh4a21pNXVGLTA4c0tCWWwwa3U2SkE4c1VsTXZqMW9yMUJvYTRCYUhSelluYS1GVGhFaV9wVXFDdnJVVDJZY0E4VW9raDgtb0JIT1RZcXFvVXo0NmZ2NlRZYzZ2UzZlQzRnTElNaFNQaW13OWpONUhGMEY1V0Rzc3ZjLV84?oc=5",
+   "summary": "Upbit to End Trading Support for This Altcoin: Date Announced! Koin Bülteni",
+   "published": 1796974161,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797029405,
+   "id": "73bcd54c773a8a2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc056145e950f1cc": {
+   "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn?oc=5",
+   "summary": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens CNBC",
+   "published": 1797028096,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797029405,
+   "id": "dc056145e950f1cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc10d3565f8a0d5c": {
+   "title": "News | Fed officials warn inflation could worsen, prompting more rate hikes - CoStar",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXJKZ0FKdjBRWnlyWU9fTmx4Wml5TWZzVHRfRzVIRHZobUE2UlR1bE9VZFJRQTFsZEpQNFlNbXJJZlEzaklRTDl5NWZwZVZoNWF2NmgtQ2VNblZnM2kteHIxS0k4eWk2NDhUMzBuQ1U5dXlZOHlsQzJuTXFJNWItcTBndDZkRGRRdlF5b0tPM2R1dVJLSmlOY3VSMUVEVTZWTlppU0JscGZ2bUJKa3c?oc=5",
+   "summary": "News | Fed officials warn inflation could worsen, prompting more rate hikes CoStar",
+   "published": 1797029227,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797029405,
+   "id": "fc10d3565f8a0d5c",
    "score": 0.0,
    "words": [],
    "coins": [],
