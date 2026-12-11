@@ -19,46 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "74575e477a56236c": {
-   "title": "XRP price at Dec 9, 2026 at 1am EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR1VSZjh0RUFIQzRwb0JidGJaVVE0MTUySVZlVzdyS3M5dDJnaUNJMm56VVZDeHVuclhUVjZ0Vml1ZkVDSl94Q2tnaW5kaV91YjZJZkhUTnJDdWNQdFRaVWlrY3lzNlBmUkI2MWV0aUlkSVdXYXloLU5hOVVUQ3hLUVZObTRTbjdOQmtUQm52dTIzM0d1Nk1CS1NFcW9XWGxsQjFvOWxVeURmQTJB?oc=5",
-   "summary": "XRP price at Dec 9, 2026 at 1am EST Prediction Market Robinhood",
-   "published": 1796792895,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796793061,
-   "id": "74575e477a56236c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
-  },
-  "0116aa499c1b328e": {
-   "title": "Binance Coin Trades Below $522 as Futures Volume Falls 27.52% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MXJlc25SUnliOTNIY01hWDFWbTdMZDZRSVpXYVAxN0M2NEdabzBfblpIUG13d01YOHNvOXJhVFYzVzBUWVdIN3hSSDNwMUpiUjhTdFF4OC1Ddw?oc=5",
-   "summary": "Binance Coin Trades Below $522 as Futures Volume Falls 27.52% www.tokenpost.com",
-   "published": 1796792673,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796793061,
-   "id": "0116aa499c1b328e",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "92696a5fca4dbb60": {
    "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Q0F0MUl3T1Jvd1ZoQTFYenE0TG9wNFhUV0doRlVKQmN3QUdTVlNlQ1V2Z2xRbm9VaFFNcnlfanNaR29zYUhzd0FNWmMyRlYxZ1VWME5WbkhxT2VhbDNPcmpOeGhDaGdoemc?oc=5",
@@ -31959,7 +31919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "7ba442ada3d4fa24": {
    "title": "Binance Announces New SAPIEN and USDS Trading Pairs With a One-Month Zero Maker Fee Promotion - Kriptofoni",
@@ -38721,7 +38681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4a7819afdbdf9d06": {
    "title": "PhoenixTrade open interest climbs $21 million to record $125 million - Crypto Briefing",
@@ -39770,7 +39730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "e47f48473728ff0a": {
    "title": "Dogecoin fell below $0.05 after the Fed raised rates, while its current downturn reached a record 2,038 days. - Pluang",
@@ -40309,7 +40269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "64345e4f407be61e": {
    "title": "Misconceptions About the Public Blockchain Post-Quantum Race: Why You Can't Just Focus on Timelines? And What Makes Eth… - 深潮TechFlow",
@@ -40347,7 +40307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "d463d531a8891740": {
    "title": "XRP vs. Bitcoin: XRP Ledger Advances Quantum Security Testing - Coinpaper",
@@ -41798,7 +41758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "efd246a2cae56427": {
    "title": "1 NOAF to SOL - NOAF to Solana Live Exchange Rate - Bleap",
@@ -41817,7 +41777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c74d209c5a40a43c": {
    "title": "Uphold Adds XRP-Backed Loans in Ripple’s RLUSD - The Defiant",
@@ -42881,7 +42841,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c200d98c236f67ca": {
    "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43247,7 +43207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "db23202bc4f37c73": {
    "title": "Cardano Unveils ADA Payments as x402 Mainnet Settlement Launches - U.Today",
@@ -43589,7 +43549,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "720ec3cdd1d8d7ff": {
    "title": "Cardano Foundation Launches x402 Payment Settlement for ADA on Mainnet - PrimeXBT",
@@ -44784,7 +44744,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "eba0ea08655bdc8b": {
    "title": "1 DOF to XRP - Digital Oil Fund to Ripple Live Exchange Rate - Bleap",
@@ -47543,7 +47503,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "69c28e371fb977c0": {
    "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027 - The Motley Fool",
@@ -48151,7 +48111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "97043d60348a7465": {
    "title": "5 OHM to BNB - Olympus to Binance Coin Live Exchange Rate - Bleap",
@@ -49814,7 +49774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "9af879d8ba657b1e": {
    "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
@@ -50105,7 +50065,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "fecf98c9733f5a98": {
    "title": "1 BUFDOG to XRP - Buffer Dog to Ripple Live Exchange Rate - Bleap",
@@ -50179,7 +50139,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "698574252c3d833a": {
    "title": "Cardano Price Forecast: ADA consolidates as US CPI holds steady - Mitrade",
@@ -50901,7 +50861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "33ef93d0486abd44": {
    "title": "Nvidia stock wipes out all gains from Jensen Huang's return as CEO - Quartz",
@@ -51532,7 +51492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "de0653ea151ed7a1": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - AMBCrypto",
@@ -54109,7 +54069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "a72e7c6b02338a91": {
    "title": "Charles Hoskinson Comments on David Schwartz and Satoshi Nakamoto - Kriptofoni",
@@ -54281,7 +54241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "4d909c1ef3c8ae9c": {
    "title": "2 (Slightly) Concerning Numbers From Nvidia's Report - The Motley Fool",
@@ -55601,7 +55561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "3a4f6a1357156dff": {
    "title": "Cardano 14 Days Price Prediction Guide After 30x Leios Testnet and Breach - openPR.com",
@@ -55677,7 +55637,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "564026f2cee97248": {
    "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
@@ -57196,7 +57156,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 14
   },
   "8c6176a24c2306af": {
    "title": "Cardano Mainnet Adds Cardano (ADA) Payments Through x402 - www.tokenpost.com",
@@ -57940,7 +57900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "3b08ca18d56e955f": {
    "title": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks? - Yahoo Finance",
@@ -59739,6 +59699,118 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "cefcffb606206640": {
+   "title": "After $1B Awakening, Bitcoin’s Forgotten Treasures Move Another $72M - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04bF9fTDFCY2kyUFZXek1odEs0Mjkwd1Z4cGFZVjgwakpFZlJnYUlpdkpUNDB6WmFLMGl0SmIwNGpsUms3U1lBTHd0X3JaZkhfOEMxcXZJaUs?oc=5",
+   "summary": "After $1B Awakening, Bitcoin’s Forgotten Treasures Move Another $72M Cryptonews.net",
+   "published": 1796965156,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796965782,
+   "id": "cefcffb606206640",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6edd95022841cc73": {
+   "title": "Solana's Post-Quantum Upgrade: How the Network Plans to Protect Crypto Assets by 2027 - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52dXJZVlJGajB4TWwzQmNHS3BVejROdk5reW1MQ1lPaWNKdF85Z1VkdjJUSHpXSWRzTTR3MkRRcFNsXzdUVVhTd2kwczNqTlhSV3JvcmZkTjFKWFRGQVB3UFoteUVPOURuZ2E3Tw?oc=5",
+   "summary": "Solana's Post-Quantum Upgrade: How the Network Plans to Protect Crypto Assets by 2027 KuCoin",
+   "published": 1796965656,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796965782,
+   "id": "6edd95022841cc73",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2e990ea7e425696": {
+   "title": "1 SOL to BSTONK - Solana to BaseStonk Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EMzJ6WGQ5S3JocVRDLVppVnRpZW9WLU1oUG83TXU5NGl1YndJT01oQjJnUDlacFlFYUM3Y0ZaTm9jSnZwb1ZWR0EyS2hHb3Jod1hYSUZSTDVGUmx2NzJjTl9jUElVbjltV3c?oc=5",
+   "summary": "1 SOL to BSTONK - Solana to BaseStonk Live Exchange Rate Bleap",
+   "published": 1796906168,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796965782,
+   "id": "d2e990ea7e425696",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "cd7eb5eaae56bbe8": {
+   "title": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRnBvNUoteERvNVFOMzhVdU1USEw1TkQ0cTlTbm5PX3hPS2cwQXA0bWpJM2pvVUdfaF9ibVJBSjR6QkszYlhtSjU1YXNzdExURG1oOTBaLU9jMlp2c0l4ZkZYZWRHdjNWSExXdE9aN0JGeV9RT1ZZdHJXWXgwRHhyUENSS3lCa2RxbmZndE5ZYUNfeFd6S0ROSGxpLXFhd0JldjhVYmFOa2NOY1IwdG43dmt3Q005OUQtX3NfeGpzNlZfRVhDdmIzcmhQaDd1T1ZPenVkUXhR?oc=5",
+   "summary": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? TradingKey",
+   "published": 1796950430,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796965782,
+   "id": "cd7eb5eaae56bbe8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c0a084a7ed0c49f": {
+   "title": "Crypto in 401(k)s Gets New Ground Rules From US Labor Departmen - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BelpaUU05RjdraUJ3QXJfVUtHTE1HV19TTURiR0FSaHIteEdHNnBEQVhFSjNsSkRXdWFrYWNwTllfanZsUjlFbkhXNkRYdld0UmNwa3pmck11eXFtVkJPQ1dhTGIwMzV6VVlyOEozU1Z4dzg2VWgwY3JR?oc=5",
+   "summary": "Crypto in 401(k)s Gets New Ground Rules From US Labor Departmen KuCoin",
+   "published": 1796965017,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796965782,
+   "id": "1c0a084a7ed0c49f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a4a325b6d396394": {
+   "title": "Why the Fed changed interest rates and what it means for your wallet - NBC10 Philadelphia",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbnBaUGtlQS1oUjZ0S09sMGdMR29hNFJxZ2RnQ19rVkVCRlI2Z0V0WWh1OTlRbl8xM2hXaklOTVowTlBpMGlDWWMzRU1YT3gzTkF2X0w3b3N3TktmV3RJTldPQ0lONkRqOXcyUFNfWVg1Vms2dFk0WjRhWlFjMkV5dnBiVk8yVXFTOU5pckwtSGJJekd1WTB3SW5Tb3RheEVjdUVNLVgwQ1NtRU1VU1BYejlTOTNQT3NRR3d2OGRsSFBxZEpnQ1JsZzZHRdIB0wFBVV95cUxPTzJQX0FvdWdoUlZBS2dBZ00yQThLalFvNHJMeUlxcDlLdVlhZ2hRWkszVXNuandiUG1LWmlncnBmYXNsdkdsX2RCTm1wcVVsdHlWbWwxQlZPOHJxcEJjcnVzQ2IxY1p3R2JLdlQ3NWVMM0tDNFh6b2ZzYjZUZGt6R2dOclpycHlKQ3RhWVlfczZUVTNjckl4N3NvdURCM2Z1aTVmenZJSEcteVJ5RC1pdkVzbU0zcV9feHRSZ3dFc0VCN3J3UUN3ejFHcllEOHV0XzRr?oc=5",
+   "summary": "Why the Fed changed interest rates and what it means for your wallet NBC10 Philadelphia",
+   "published": 1796943070,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796965782,
+   "id": "9a4a325b6d396394",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
