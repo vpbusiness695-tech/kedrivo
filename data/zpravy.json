@@ -1,191 +1,5 @@
 {
  "articles": {
-  "d748e3866f0733e3": {
-   "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
-   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-   "summary": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
-   "published": 1796841829,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796842262,
-   "id": "d748e3866f0733e3",
-   "score": 0.207,
-   "words": [
-    "charges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "561d2e1efe9b1b7a": {
-   "title": "Exa Raises $500 Million to Take AI Search Beyond the Web",
-   "link": "https://thedefiant.io/frontier/ai/exa-raises-500-million-to-take-ai-search-beyond-the-web",
-   "summary": "Menlo Ventures led the round at a $7 billion valuation. Exa says it has begun indexing satellite, subsea and proprietary financial data.",
-   "published": 1796842139,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796842262,
-   "id": "561d2e1efe9b1b7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b355162104be70f": {
-   "title": "Rivian Puts Its Own Driving Chip in Cars and Servers",
-   "link": "https://thedefiant.io/frontier/ai/rivian-puts-its-own-driving-chip-in-cars-and-servers",
-   "summary": "Matching processors let Rivian test driving software in simulation on the same chip it uses in test vehicles. A wider customer rollout is planned for 2027.",
-   "published": 1796841754,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796842262,
-   "id": "5b355162104be70f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2f1154c6c00e3321": {
-   "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
-   "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-   "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t caught up to.",
-   "published": 1796841960,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796842262,
-   "id": "2f1154c6c00e3321",
-   "score": -0.537,
-   "words": [
-    "selloff",
-    "up",
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "056a5eb1a452e20b": {
-   "title": "GameStop Liquidates Bitcoin Play as CFOs Rethink Crypto Treasuries - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWF9MN0FaMk0tbWI0MUF0eEY4cFlEQ2dNNmhtR1VKS3NHZm11R19ndjVIWjFzOWUzZjd2Sm55YXhFeldibXhldU5nTXlMajFEbTk5V3lVZ1NIaTh3dGY3QzBUUzFoMExocFhaN0xHRDJHQjhMZFZ6RzMxNlUzNk5DVmVyQndadzRZUkE0aFJxOHZmczRzU1FGUDRIT3ZIcVo5UjhXX0MwRmxGTllNX3NF?oc=5",
-   "summary": "GameStop Liquidates Bitcoin Play as CFOs Rethink Crypto Treasuries PYMNTS.com",
-   "published": 1796842067,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796842262,
-   "id": "056a5eb1a452e20b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2057b8e3cd24bd12": {
-   "title": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX0xtMmJfMEdXR0ZMT0Y3S0Z2aFE4alMxNWZPaHZ5dHhHVkw1R25hLVhLSk9ZUVNxVUJ6Uk93b3Y3U2x5NWFBa1FlNTJYV3BEZENQWXFXTHRPUUNzMDgzXzhoLUN4ZThVY19PVnMyLXI2VjBvZFMtTWhPV0VJVEg2YVkxSFZHYmNZYk85TDJPQy1zUGRQZ2ZLdnpMMmpRVks0Ukx4dGNKZ0pUNmFhajU1elI2S3p1Y1NhM0VLa2ozcXNYX2ZfeGxtbXFmaHY5Uk1vSGc?oc=5",
-   "summary": "Bitcoin, Ethereum & XRP Prices Rise Ahead of the FED Rate Decision Today – Here’s What You Need to Watch! CryptoRank",
-   "published": 1796841729,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796842262,
-   "id": "2057b8e3cd24bd12",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0877c236cfdecd83": {
-   "title": "ZetaChain Targets Midnight ET for Solana Migration - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTzdORThnbzNodTVoTTA4bzRGWWwyZDhtRmlVQW9zOWtIOEw5TnJ4SmRjU1lCTkJlR1pLVDhwaE9vMlVVc1Q1UFlaMXZjc3JFcGhQRE5CYU1NaTB0b2NDRE40RzhBLWJ0N0RqTVY3RFhuQXp6SUU4Nklkckx0MWFIRFBqdmFuWXhkLS1VRHl5Ymw0X3c?oc=5",
-   "summary": "ZetaChain Targets Midnight ET for Solana Migration The Defiant",
-   "published": 1796841794,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796842262,
-   "id": "0877c236cfdecd83",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4387c5804f0d235e": {
-   "title": "SEC staff gives Fiat Chain Foundation no-action relief for 'use it or lose it' token - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUmdCczFPWFhSX3ZTVzkyQ2hlYVZnMXo1dk5lOW9aR2lMdzVINUozTm16V1Zxel9QM3VZaXJnZi1qZW9HOEJxMzNLUUVNNzEyOTRxczl0UTBseFIwY3k0a2M0dUZvUnUybFdLUzlyLXJyblc1ZnoxeFAwUXBpZ2pkMGZ1YUl1RmVpeDZRNUlBMDZ1eUZOZ29LbHQ4N0JBbElKeFpiY3RNbmJQb3djYjhlbEU0MnI4eDNiVDJVc1ltSV9jWG1mU1VIVlJiU1I3dDVIU0pPYTl5bw?oc=5",
-   "summary": "SEC staff gives Fiat Chain Foundation no-action relief for 'use it or lose it' token The Block",
-   "published": 1796841780,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796842262,
-   "id": "4387c5804f0d235e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "283327e5b7a3f178": {
-   "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-   "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
-   "published": 1796842241,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796842883,
-   "id": "283327e5b7a3f178",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b4c0602f441e8b1c": {
-   "title": "A 960-person study exposes the limits of AI’s productivity promise",
-   "link": "https://cryptoslate.com/a-960-person-study-exposes-the-limits-of-ais-productivity-promise/",
-   "summary": "Social scientists offered free access and training reported starting more projects over six months, while the effect on submitted or posted papers remained uncertain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796842241,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796842883,
-   "id": "b4c0602f441e8b1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8c6de6390fe24973": {
    "title": "Magic Exits Frontier AI Race to Focus on Alignment",
    "link": "https://thedefiant.io/frontier/ai/magic-exits-frontier-ai-race-to-focus-on-alignment",
@@ -318,46 +132,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3a7d98da3484fac0": {
-   "title": "Ethereum’s New Quantum-Proof Devnet Goes Live With 65K Validators - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWHhiZWdFc1R1WWZ4NmxYMTJRbVJzQTV6eE5ZWThXaWQyQWRkbzZDMVF0ZndCaUMydExsMkN6MEVzY0R6UDY1YVk5RGxwNGJMVGx5YzdCamFNOHZGTzVieUpiNDVDNVpKRkdDNkVWUWVNOEMwZTJyRmpJWnJ2d25nS3ljeFpMdE9tWGlNZVdvd2pBeVMx?oc=5",
-   "summary": "Ethereum’s New Quantum-Proof Devnet Goes Live With 65K Validators CryptoPotato",
-   "published": 1796841900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796843449,
-   "id": "3a7d98da3484fac0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "572032bc3f55a6cf": {
-   "title": "ZetaChain moves ZETA token to Solana and launches ZetaLabs AI platform - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PY21RYTUxSmJkb1Z6alA3aTFEZ2Nic3lITUpyQkd2RGNHTUJWVG9xdHYwT0pUdmtEVnNINjdldUxkNmktRjlFUm42XzNLSEVYN1VxX2lRWmw1N19qYW9nWXg5bTZlS1VjazlRblpKbEhIWG53RDR1a3FyTnRwQ2M?oc=5",
-   "summary": "ZetaChain moves ZETA token to Solana and launches ZetaLabs AI platform Crypto Briefing",
-   "published": 1796841888,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796843449,
-   "id": "572032bc3f55a6cf",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fee6a80a3a4f7b4e": {
    "title": "Solana Forms Post-Quantum Working Group With Mastercard, Coinbase - bloomingbit",
@@ -1564,25 +1338,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a5027fc19b61e4b2": {
-   "title": "Texas lost half of its $10 million Bitcoin investment - KVUE",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON1l4U09YWEFRVTdJSktDSTRBQ1IwYUkwRHIwTjlvLU1jUWNORFNoV21NZUt4MVg3LXBiLWlaUzcxTGhCbWxjcXhicjRCSlFSQXRId3czbV9GcE9aOUlJX19BazhpVzRhSkxOa0xnM05RXzJ2WUM3d1ZaSmNLbEo0UTZzN2xIY1I1VHNyWnRod1MxVkVQNENJMS1NMTdZeUtFTnYxU3ZkM2JHYXNjcTBDdWxmUEVadUZySFNVZTRtNENwVF9VUVpwZzFRUzZQWFlsM2tzOFYxazhjd09FOVdPbXg2UUk?oc=5",
-   "summary": "Texas lost half of its $10 million Bitcoin investment KVUE",
-   "published": 1796841788,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796846484,
-   "id": "a5027fc19b61e4b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "a994d3440237a5b2": {
    "title": "Bitcoin Bear Benjamin Cowen Turns Buyer: 'Hard to Be Overly Bearish' - Benzinga",
@@ -30566,7 +30321,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bf5892238f6ee5dc": {
    "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
@@ -33194,7 +32949,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e547443c03afccd1": {
    "title": "A Clean KYC Check May Not Protect Brokers From UK Crypto Sanctions Risk - Finance Magnates",
@@ -43578,7 +43333,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f7a6f5c6b1f61343": {
    "title": "Stock Futures Jump as AI Trade Set for Rebound - WSJ",
@@ -58848,7 +58603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aa6af4b7a60157c1": {
    "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
@@ -58867,7 +58622,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f1008bb35082d4bd": {
    "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
@@ -59084,6 +58839,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "63a43305d8d65e46": {
+   "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeF9TSnpNcEJmd3FPZFV0NWlVTVJUbVZVVHVXem5TQ0JnUHZ3Y0RrbGJBRjk3eVk2MUwtTW0td0JKdW1ZMWNydGxLODZ6bGx3eU1jTkJ1VEpKLU93S0NPZG9mc1RHTjV5c0VXNWtKNTdYcVBHajVXQko1aVhLNXgyTWxOSGt5dWMtVWZZcnJ3NE9YdDFuaDVTYlFKTl8tRjY3LUFCVzd1eVBGaE85MkN6X1llYTlNSlRJNEZSenRzanBzR1J4M21mWWVqQ1BBeGYybFhoTVhKdVRKUQ?oc=5",
+   "summary": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says The Block",
+   "published": 1797014340,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797015068,
+   "id": "63a43305d8d65e46",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "298bf7ded1b147c2": {
+   "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Pc1A5aVJRUXItYkNFNWZDVVNEbTdHaGpUU05oM1VaWF80dnlHZmRGWjRpcjNZOVowZU5UUW1CdTVuQlg2MXdBSWxmSm9xenRXdnN2WjRaNmdZMUc1MkRfZWMtdE1rNjlwNm9aN1gwUEI?oc=5",
+   "summary": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act Bitcoin Magazine",
+   "published": 1797014462,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797015068,
+   "id": "298bf7ded1b147c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6736f9f3ed6b1252": {
+   "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOEkyTFRQdThraEFka2p5dThrMlEyRHJDRk9LR1lnSEdNSVc1cDZvSkxEc3hKZUdqMkJxUGNrOGZVRlIzQzdzaUpPVmVzTmxtYkh6VnlQN0RGdjZzNWhYVWpMaUh4OGhIY1EyTkRBNVpBODdRdWo0TlFVbTdRMzNXUzF5cHpvWi1oXzZ4MzdFVEc3SHNrb1lKZm5EMHhZclNhUkY1aGNR?oc=5",
+   "summary": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause 24/7 Wall St.",
+   "published": 1797001680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797015068,
+   "id": "6736f9f3ed6b1252",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58ad8150d042284e": {
+   "title": "Fed adopts tougher stance on rate hikes as inflation spreads - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2Ric3lNc2Z2ZWNyUU5NWWlnOHFtcE5QM1dwMUJUcTFuTGhKQm1tMjFrbnFYdTJNTmk2VWR6UmI3dGw0Ykw5S2N0TlM1T21VeXN2YXMyTjZ3ai14aG1HQi1mYkliSVFOdUhMVWpDcWtJZXhYTmJWVkM1R25Zd1Fjd0h6YUVpM2RNN1ZoVHJLNlI5UQ?oc=5",
+   "summary": "Fed adopts tougher stance on rate hikes as inflation spreads Crypto Briefing",
+   "published": 1797012320,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797015068,
+   "id": "58ad8150d042284e",
+   "score": 0.635,
+   "words": [
+    "adopts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7b29589a8f781c2": {
+   "title": "Barkin Warns on Inflation Pressure, Defends Fed Rate Hike Despite Stock Slump - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43d2g2ZThtaGVDZU9xUkZPYl9ZT1NEbE5RTDAzX1RKbEdLSkJkX1hlWDM5UFo2UWExQlpkUFlxdXpuakZtZlZqMm9xQ3ZyaHgteU1JcQ?oc=5",
+   "summary": "Barkin Warns on Inflation Pressure, Defends Fed Rate Hike Despite Stock Slump bloomingbit",
+   "published": 1797009920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797015068,
+   "id": "b7b29589a8f781c2",
+   "score": -0.992,
+   "words": [
+    "rate hike",
+    "slump",
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
