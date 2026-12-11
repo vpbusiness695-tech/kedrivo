@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1647.73,
    "entry_ts": 1796998867,
-   "checked": 1797002465,
+   "checked": 1797003078,
    "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,30 (37 zpráv za 24 h); trend: cena 0,7683 $ pod 50h průměrem 0,7862 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": "175",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.03,
-   "last_price": 0.764,
+   "unrealized": 9.11,
+   "last_price": 0.7635,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1513.72,
    "entry_ts": 1796993459,
-   "checked": 1797002465,
+   "checked": 1797003078,
    "reason": "„Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate H“; sentiment ETH −0,05 (45 zpráv za 24 h); trend: cena 1 441 $ pod 50h průměrem 1 456 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "173",
    "tp1_hit": true,
    "partial_pnl": 12.88,
-   "unrealized": 21.29,
-   "last_price": 1425.45,
+   "unrealized": 18.8,
+   "last_price": 1430.19,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -117,6 +117,64 @@
    "source": "neplatny",
    "reject_reason": "RSI 30 je přeprodané",
    "tp1_ts": 1797000240
+  },
+  {
+   "id": 168,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.123191,
+   "sl": 0.12464540453654453,
+   "sl_initial": 0.12464540453654453,
+   "tp1": 0.1210093931951832,
+   "tp2": 0.12028219092691092,
+   "tp": 0.12028219092691092,
+   "qty": 5928.379609857946,
+   "qty_open": 5928.379609857946,
+   "risk_usd": 9.65,
+   "notional": 730.32,
+   "entry_ts": 1797002465,
+   "checked": 1797002465,
+   "reason": "„Cardano News Today: ADA Price Drops on CPI Data and Intersect Breach - CoinGabbar“; sentiment ADA −0,25 (13 zpráv za 24 h); trend: cena 0,1232 $ pod 50h průměrem 0,1257 $; RSI 14: 32",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": "177",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.51,
+   "last_price": 0.123191,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Cardano News Today: ADA Price Drops on CPI Data and Intersect Breach - CoinGabbar",
+   "fees": 0.365162,
+   "slippage": 0.146065,
+   "funding": 0.0,
+   "funding_ts": 1797002465,
+   "trailing": false,
+   "atr": 0.0009696030243630246,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment −0,22), skóre kvality 46 < 60"
   }
  ],
  "closed": [
@@ -11548,14 +11606,14 @@
   ],
   [
    1796999479,
-   1984.49
+   1983.08
   ]
  ],
- "next_id": 168,
+ "next_id": 169,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797002465,
-  1984.49
+  1797003078,
+  1983.08
  ]
 }

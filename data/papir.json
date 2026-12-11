@@ -16,15 +16,15 @@
    "risk_usd": 20.67,
    "notional": 1578.25,
    "entry_ts": 1797002465,
-   "checked": 1797002465,
+   "checked": 1797003078,
    "reason": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,35 (139 zpráv za 24 h); trend: cena 45 955 $ pod 50h průměrem 47 005 $; RSI 14: 31",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.1,
-   "last_price": 45955,
+   "unrealized": -10.64,
+   "last_price": 46232.6,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,6 +56,62 @@
     }
    },
    "base_risk_usd": 20.67
+  },
+  {
+   "id": 53,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04629051,
+   "sl": 0.046840067767083764,
+   "sl_initial": 0.046840067767083764,
+   "tp1": 0.045466173349374354,
+   "tp2": 0.045191394465832466,
+   "tp": 0.045191394465832466,
+   "qty": 16814.500090223486,
+   "qty_open": 16814.500090223486,
+   "risk_usd": 10.34,
+   "notional": 778.35,
+   "entry_ts": 1797003078,
+   "checked": 1797003078,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment DOGE −0,32 (12 zpráv za 24 h); trend: cena 0,0463 $ pod 50h průměrem 0,0473 $; RSI 14: 33",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.54,
+   "last_price": 0.04629051,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - TradingView",
+   "fees": 0.389176,
+   "slippage": 0.15567,
+   "funding": 0.0,
+   "funding_ts": 1797003078,
+   "trailing": false,
+   "atr": 0.0003663718447225106,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.34
   }
  ],
  "closed": [
@@ -4133,14 +4189,14 @@
   ],
   [
    1796999479,
-   2066.24
+   2056.16
   ]
  ],
- "next_id": 53,
+ "next_id": 54,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1797002465,
-  2066.24
+  1797003078,
+  2056.16
  ]
 }

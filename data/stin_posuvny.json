@@ -16,15 +16,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1797002465,
+   "checked": 1797003078,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.55,
-   "unrealized": 17.22,
-   "last_price": 0.764,
+   "unrealized": 17.5,
+   "last_price": 0.7635,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -61,65 +61,6 @@
    "trail_best": 0.7604
   },
   {
-   "id": 90,
-   "coin": "DOGE",
-   "direction": "short",
-   "entry": 0.04735201,
-   "sl": 0.04647052677703731,
-   "sl_initial": 0.04787253677703731,
-   "tp1": 0.04657121983444404,
-   "tp2": 0.04631095644592539,
-   "tp": 0.04631095644592539,
-   "qty": 16981.560606176903,
-   "qty_open": 8490.780303088452,
-   "risk_usd": 9.97,
-   "notional": 804.11,
-   "entry_ts": 1796953869,
-   "checked": 1797002465,
-   "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.63,
-   "unrealized": 14.34,
-   "last_price": 0.04635,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com",
-   "fees": 0.599769,
-   "slippage": 0.239907,
-   "funding": -0.038558,
-   "funding_ts": 1796976000,
-   "trailing": true,
-   "atr": 0.000347017851358205,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.9 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.97,
-   "orig": "papir:48",
-   "tp1_ts": 1796998020,
-   "trail_best": 0.04595
-  },
-  {
    "id": 98,
    "coin": "BTC",
    "direction": "short",
@@ -134,15 +75,15 @@
    "risk_usd": 20.67,
    "notional": 1578.25,
    "entry_ts": 1797002465,
-   "checked": 1797002465,
+   "checked": 1797003078,
    "reason": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,35 (139 zpráv za 24 h); trend: cena 45 955 $ pod 50h průměrem 47 005 $; RSI 14: 31",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.1,
-   "last_price": 45955,
+   "unrealized": -10.64,
+   "last_price": 46232.6,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -175,6 +116,63 @@
    },
    "base_risk_usd": 20.67,
    "orig": "papir:52"
+  },
+  {
+   "id": 99,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04629051,
+   "sl": 0.046840067767083764,
+   "sl_initial": 0.046840067767083764,
+   "tp1": 0.045466173349374354,
+   "tp2": 0.045191394465832466,
+   "tp": 0.045191394465832466,
+   "qty": 16814.500090223486,
+   "qty_open": 16814.500090223486,
+   "risk_usd": 10.34,
+   "notional": 778.35,
+   "entry_ts": 1797003078,
+   "checked": 1797003078,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment DOGE −0,32 (12 zpráv za 24 h); trend: cena 0,0463 $ pod 50h průměrem 0,0473 $; RSI 14: 33",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.54,
+   "last_price": 0.04629051,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - TradingView",
+   "fees": 0.389176,
+   "slippage": 0.15567,
+   "funding": 0.0,
+   "funding_ts": 1797003078,
+   "trailing": true,
+   "atr": 0.0003663718447225106,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.34,
+   "orig": "papir:53"
   }
  ],
  "closed": [
@@ -6048,6 +6046,71 @@
    "gross_pnl": 11.22,
    "pnl": 9.97,
    "r": 0.97
+  },
+  {
+   "id": 90,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04735201,
+   "sl": 0.04647052677703731,
+   "sl_initial": 0.04787253677703731,
+   "tp1": 0.04657121983444404,
+   "tp2": 0.04631095644592539,
+   "tp": 0.04631095644592539,
+   "qty": 16981.560606176903,
+   "qty_open": 0.0,
+   "risk_usd": 9.97,
+   "notional": 804.11,
+   "entry_ts": 1796953869,
+   "checked": 1797002465,
+   "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.63,
+   "unrealized": 0.0,
+   "last_price": 0.04635,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com",
+   "fees": 0.797055,
+   "slippage": 0.318821,
+   "funding": -0.038558,
+   "funding_ts": 1796976000,
+   "trailing": true,
+   "atr": 0.000347017851358205,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.97,
+   "orig": "papir:48",
+   "tp1_ts": 1796998020,
+   "trail_best": 0.04595,
+   "exit": 0.04647052677703731,
+   "exit_ts": 1797002700,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 14.11,
+   "pnl": 13.03,
+   "r": 1.31
   }
  ],
  "equity": [
@@ -7005,14 +7068,14 @@
   ],
   [
    1796999479,
-   2278.87
+   2267.76
   ]
  ],
- "next_id": 99,
+ "next_id": 100,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797002465,
-  2278.87
+  1797003078,
+  2267.76
  ]
 }
