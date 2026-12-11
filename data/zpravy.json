@@ -1,64 +1,5 @@
 {
  "articles": {
-  "f2991e37981af600": {
-   "title": "Ethereum Foundation Targets Q1 2027 for Hegotá Quantum Security Upgrade - Technology Org",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVpNMzhubGhYOXY0dW1fbUNlWTlwUEtHQk1jbDc1bnZQNnhwNW1QWHVUWWI2cWxlU1QyYUcyeTVWa01NcTZVb0JaMjRHYmloajlNXzVvZ2xSUmt4dDhoWnlidzhDcjVvSHdSVW0yblBUOHhmUkNQVnVjcDUzWFIwcTN6UHY5M1VpZHdCdjM2NmJ5cnZjb0lDeVMtLTluWENpUmZEblFR?oc=5",
-   "summary": "Ethereum Foundation Targets Q1 2027 for Hegotá Quantum Security Upgrade Technology Org",
-   "published": 1796815440,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796815815,
-   "id": "f2991e37981af600",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2bd1dde7598ff4b2": {
-   "title": "Ripple joined Blue Access, a coalition targetin... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TOW9SS0NRMmdiNXFaWVhxcHdYSmFrWHNtRnR5V3hUZk9XRkMyOVJGVTJyZUQ3Z085LTk5Z0d3ZUtNUUVvV0xuYWZtRVBsc2lKdEx1VjJTOEtmUEh4dlBKWmV3R0RoblRJSE1PWkg0MkNMNzIySGpCeDl3?oc=5",
-   "summary": "Ripple joined Blue Access, a coalition targetin... Pluang",
-   "published": 1796815681,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796815815,
-   "id": "2bd1dde7598ff4b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2ff59e308a625224": {
-   "title": "What Fed’s looming rate hike means for your mortgage - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVB2SEFGMmhqUVRSY2QyTS1LYmlHRERaZkFsT3V0VkhPSXk5WW9SaFdpUkdKdklmVjAtb2kyRG5HRk5lYkg2djJYTXVWN05aand3QkxvMzZmNHItR2xjZ1hweWZTRVVUS1FubWh0cVQtYzB3QXExZ0FvMUt2Q1ozNUxMb1hubElyWE9VVXZSekl3MWpC?oc=5",
-   "summary": "What Fed’s looming rate hike means for your mortgage Newsweek",
-   "published": 1796815560,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796815815,
-   "id": "2ff59e308a625224",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
   "726c1d0d508338c3": {
    "title": "Debasement Hedges See Worst Volatility-Adjusted Year Since Bitcoin’s Launch, Analyst Says - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3lDTW82eEk0NHI2SWk1YXJPZU14dmJwTDVxSlFMWkFqV1F3Y0kwazVxYnBtRWxtWS1yY0lTUGxsbHUwRzFvdmJXX1NnLTRJTEZOTDJNd21IQ2N1dDRVTXVBSTBVSFBJN2hYWVhBV2Zza0pCOEZaMm01dUp4Sk9rcThPV01Jb1k?oc=5",
@@ -79,44 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a4f3984764e3f496": {
-   "title": "Ethereum Foundation makes quantum and AI security every staffer's top priority, favors Q1 2027 for Hegotá - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VQkw3WHZtZC1JV2xaNXU3ZGo0MGZiUG8tNGlHSkxFSUxVUXRDajRHQlZUZHNmckxCU1czaDZiZHI4SUswVzdMVmRWQ09EQTN4bEFuTGxYYTFRX2t4cThyN3YzZ1QyLWN4YXZINWp6TXp3OUw2ZHg3OUxNY09jS28?oc=5",
-   "summary": "Ethereum Foundation makes quantum and AI security every staffer's top priority, favors Q1 2027 for Hegotá Crypto Briefing",
-   "published": 1796815404,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796816456,
-   "id": "a4f3984764e3f496",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "35cbcb370233264d": {
-   "title": "XRP Is on the Verge of Making History for All the Wrong Reasons - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEpNR3NYeE9nVE9jUTB6STBIajVnVGFVR1F0bnJ0N01TZVZNSjhiLU9pdndhUmhVcDZDa1BOY19CTGt6SE5wYXNfV1NDWkU1X0lwUUtJcmYzZm54U0tkNlM2SGpTZ05CUWNmcFFDMHVYYjNsYWNvQkNyeVgyVDJFd3A5VEZZZ2hQWUVWeE1ZZm13cE0?oc=5",
-   "summary": "XRP Is on the Verge of Making History for All the Wrong Reasons CryptoPotato",
-   "published": 1796815860,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796816456,
-   "id": "35cbcb370233264d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6675c608b95b2739": {
    "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today’s Market - Barron's",
@@ -334,42 +237,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a8d9214afbc2b001": {
-   "title": "Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEloLWU4OXBYZ0Q2YW9YMVpMWWw3bVBFZ3dQaGt3bjdOWUJGR2w1UEpNRjdRclpocXlhZjVfWlJCbDg4bVNOd3NsX2RsejFmWFQteFFnU2l0U1dzVENsNFg3aGVIUWJfQ0tlNTZzNWd4UXBPYkNiWk9oYlJVcGo2dmFjY2JxZFo3Z1dZbmN2eVVsM3FFSmY4LWhJbjRPV1RGTndlWEotaDV3b25WdnVpVGdWWjdhYTM4Rk5OTFJWcXktUTA?oc=5",
-   "summary": "Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case TradingView",
-   "published": 1796815770,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796817063,
-   "id": "a8d9214afbc2b001",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2f33b46956b58009": {
-   "title": "Stocks diverge, dollar edges up before Fed rate call - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0ZPaFhJa2R2RTJZU2l2dkw5VVg5VzNNYVJ3S2E2Yk1lWm5SUC1DR0I2bC02M0dPUHdqRmwxT2VUUVBySXM1Z3MtZUtKZnJoaW5KZnpCbDFEcWc0NEstRFZSam42UzFTLXNVdlE2b1ZzNG9qM21xd0hRLXZQLUxhQ1RQanBKT1E?oc=5",
-   "summary": "Stocks diverge, dollar edges up before Fed rate call Yahoo Finance UK",
-   "published": 1796815857,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796817063,
-   "id": "2f33b46956b58009",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "3f54089729ce25ee": {
    "title": "$Bitcoin (BTC.CC)$ - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQWp5a043OVRtT2lkNVh5QmYxUnBxYzlqbFQ5RXBlNFMxRldOclp1RFZseWE4MnF3RTd3ZUxOcm9wUzFXRWxVTXI4Sk1hTGthb28xbkl6Rm5NcmUwQlptNl9ad1hnUHdIbTVMTjM0X1cyZ1RzNkQ0?oc=5",
@@ -468,28 +335,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "010c04ae3592e77b": {
-   "title": "Ethereum Foundation Enters “War Mode” to Accelerate Hegotá Post-Quantum Upgrade in Q1 2027: 8 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXhFM1lGTVpQbS1vclh0eUpVNTNmR3RrMjJ2bkVTb1RSaFBmLWZxUy1vTFQ2N2Y3VE5UUENJVF9NMjBtY0dtaXJGZFd5aTZOSDk5MVgxWGVmcU1vVkV6dUZVMU15RklQZHc4R0Yta3YwLXg4ZWF0S2N0a0ZuZDlKVjdoaFp4aGNLd29kRlVOazFURjRHeVRmR0hJWGtwd0dSQWVoOVRraWh0VVJvV0pmZ0NORUxTVm5sQVpCaWVZSlhLdlQ3N0FrZldjd2pBcGp0ZnB6RHNSUjZhWWp0dlFYbDFyQmhBWFdG?oc=5",
-   "summary": "Ethereum Foundation Enters “War Mode” to Accelerate Hegotá Post-Quantum Upgrade in Q1 2027: 8 outlets compared NewsCord",
-   "published": 1796815864,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796817687,
-   "id": "010c04ae3592e77b",
-   "score": -0.291,
-   "words": [
-    "upgrade",
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "269f202697b9963c": {
    "title": "Bitcoin Praxis Could Enable Advanced Bitcoin Smart Contracts - CoinGabbar",
@@ -643,25 +488,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "9e187da1308d6020": {
-   "title": "Megaport confirms five Latitude.sh servers breached, crypto wallets drained - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OOTVBVkwyVVZnVjV6WW1LTERORHV2d3IyMEZ6WklscWxoSXdiRUpRVGxLQUw3ajg2c3IxRlpIeUhZU0UwQ0c3NEtTWkJhZGN6RnBQeEstUFZXMzdELWQ3TXl3bmtiV2VyT0d6NGlaSHhrYjZmYXYzTE0yVTAzQQ?oc=5",
-   "summary": "Megaport confirms five Latitude.sh servers breached, crypto wallets drained Cryptopolitan",
-   "published": 1796815443,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796818260,
-   "id": "9e187da1308d6020",
-   "score": -0.929,
-   "words": [
-    "drained"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6aa49231c2878aeb": {
    "title": "Ripple Price Forecast: XRP holds $0.80 despite capital outflows - www.tmgm.com",
@@ -1275,26 +1101,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "e06472862b2399d9": {
-   "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUkJaaUpCc1JUclJqRThBVHVIQnJfZ2w3WS1ZRDFhTUd3LUE5RnBVWVVCZ2drU2N2U3AtUUI1TmxZbzNLWHRlM21MUkFJQXFIZVBlRzVDdFZ2VGxTVTE0ZFFRaXFKaFduZVMxU19IZ2doWFZDVEVOR1FJbjF0Wk5HQ1R0eTlHUUJNeElSWFBHWGctQ0I0RVZrOWtPRnM5RmQ2czRzWEhia3B1U2dHc2doMUJtaE84ODV3b2JQa3hqbWJuNTgtMXBZbnlJaG5Mc3lFaUNCXzJBNDdHNnd3d2hwTjloZTA4eG5lMHdYbk9JcjRyN1czeGdxcmYxRQ?oc=5",
-   "summary": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? The Motley Fool",
-   "published": 1796815802,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796819472,
-   "id": "e06472862b2399d9",
-   "score": 0.678,
-   "words": [
-    "gains",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "7808e5318355b0cf": {
    "title": "Stocks diverge, dollar edges up before Fed rate call - AFP.com",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IRkZDYlVRb1hqczNGV0lndzhpWGRoaVhWRTNmX2ZHSXY0R1A5YWU3d2h5UWJCQVIzbFRpRENPR0g2c0kxSjhZQ29QZnkzM21XM1NSVUxIUEdTOFJTZi1zM0F6T0IydkNMQWJoaHhGVmZEQQ?oc=5",
@@ -1345,27 +1151,6 @@
    "score": -0.716,
    "words": [
     "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e46fb7cb9f7a48a2": {
-   "title": "GameStop Sells Off Its Half-Billion Investment In Bitcoin For A Massive 20 Percent Loss - Kotaku",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRHE2LUZ4NnU5MW5oLXNVcjdDTUs1aTJMSVhQWHBrY1pIbEV5RXExcTJBTGhBUi00cEJHanhCOHhWT3hUMTc4VEhPS0V0azFUbmJSZGpKVi1TX3NSUUNHLVIwOVJqZTdkNnZFOEhaS2tBNXRCNGxGSG1heHYyYmxSVzRFOUh6ZzFUdWE0NjF4WVRzeTBFZlNfZkpqMXVzUQ?oc=5",
-   "summary": "GameStop Sells Off Its Half-Billion Investment In Bitcoin For A Massive 20 Percent Loss Kotaku",
-   "published": 1796815846,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796820059,
-   "id": "e46fb7cb9f7a48a2",
-   "score": -0.422,
-   "words": [
-    "loss"
    ],
    "coins": [
     "BTC"
@@ -2609,25 +2394,6 @@
    "score": 0.537,
    "words": [
     "gains"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "61c04ae0e0b18c85": {
-   "title": "Stocks diverge, dollar edges up before Fed rate call - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXFIRXIwZ28yNEVpQTNnSTQzdGtSdHlJdmRIaGRlenlqRjZCLU9BZ0lpVTZxZkxMZVdhaTBFRzZtSTVCZ3czbWtsNTdsUFJpTTFBeE13X3VwNVJ6Z0pmd01KQS1fOHZpMUItYktUWWQ2XzhXSURVWFJMSmFrMC1uU21wWm5fYWNLbVFUZXhicWpDbm5kN0tETDAwcFg?oc=5",
-   "summary": "Stocks diverge, dollar edges up before Fed rate call Yahoo Finance",
-   "published": 1796815857,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796823661,
-   "id": "61c04ae0e0b18c85",
-   "score": 0.221,
-   "words": [
-    "up"
    ],
    "coins": [],
    "macro": true,
@@ -28471,7 +28237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c0efe25a85362146": {
    "title": "Ethereum Foundation makes quantum and AI security every staffer’s top priority, favors Q1 2027 for Hegotá - Cryptonews.net",
@@ -29359,7 +29125,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5a7fc014b32a2c17": {
    "title": "How the Fed’s interest rate hike could affect consumer prices - VPM",
@@ -30300,7 +30066,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7fdb3f9792019566": {
    "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
@@ -31022,7 +30788,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c7565dfdef13b644": {
    "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
@@ -32935,7 +32701,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8b42bcf9f4ea9155": {
    "title": "Under Attack by Trump, the Fed Doubles Down on Rate Hikes - DTN Progressive Farmer",
@@ -33456,7 +33222,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f17d59468cdfc356": {
    "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
@@ -39451,7 +39217,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "e8c555f1c4e38115": {
    "title": "Gov. Wes Moore (D-MD) Says Fed Interest Rate \"Makes Sense\" Amid Economic \"Red Flags\" - C-SPAN",
@@ -42966,7 +42732,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "82b9eed6a26d0389": {
    "title": "ADA was this low in 2020. 92 days later, $1 | Cardano Feed - Howl.Link",
@@ -57348,7 +57114,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "38390cbf580b950f": {
    "title": "Quidax Secures Full SEC Approval in Nigeria to Scale Regulated Digital Asset Infrastructure - FF News",
@@ -57895,7 +57661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fd75912340ffdb72": {
    "title": "Bitcoin is close to setting a record 10th straight weekly loss - CoinDesk",
@@ -58235,7 +58001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "152dbb96d0b0a756": {
    "title": "XRP to $0.16, Ethereum to $250? Famed Analyst Maps ‘Worst Case’ as ‘Extreme Fear’ Persists - CCN.com",
@@ -58367,6 +58133,215 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef5cc9c00c29d496": {
+   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+   "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
+   "published": 1796987280,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "ef5cc9c00c29d496",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcc86b8cc7a74302": {
+   "title": "ERCOT Survey: Data Center Project Peaks Total 184 GW in 2032",
+   "link": "https://thedefiant.io/frontier/infrastructure/ercot-survey-data-center-project-peaks-total-184-gw-in-2032",
+   "summary": "The sum of developers’ individual projected peaks includes on-site power. A separate audit determined which large projects qualified to continue in Batch Zero.",
+   "published": 1796988294,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "fcc86b8cc7a74302",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1104d111ce57d728": {
+   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+   "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+   "published": 1796988240,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1796988682,
+   "id": "1104d111ce57d728",
+   "score": -0.149,
+   "words": [
+    "hawkish",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4472a5d801bad6dd": {
+   "title": "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeEZTM3VEX2htZ1dXaDg0d3llRUIwZ0lZN3hRZmtzZGVRRlktTGJOc3lDcXp1UXpnSnNUUXlSSU4wcHV1UEVlSmdzdzZoN240b3NHSG8yei1odmlTd1VWSW9XeDRqMW45Y2Q4emFqWXpBZndHLWhoN25BRzFTNDA5bHFNeVI1VFdOcGpEMk5RVFpCa2NibFBUdEwydU1DdVNPZ2NiRVJnWE5IOXU5REs3QXBGTWlhRHJBUjZtOVpGY1VqLXBESEhR?oc=5",
+   "summary": "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next? investingLive",
+   "published": 1796981694,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "4472a5d801bad6dd",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5ae619bdd4708aa": {
+   "title": "Ethereum staking exit queue tops 1.5 million ETH - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IVDBvUm05R0VMM1o0VUx0d2ZmdkxEa3hXVk55MGVMLVdxN1V2dXMwVnRCdmhYUVFYODF6S09kamtNaU5XbUtaNWtENzFyRVNoN0x3Y211ZFJwYkdQZ0ZEdE9qN3o3OGFRZ2REVkJ6SzJ0WHI5clVvdw?oc=5",
+   "summary": "Ethereum staking exit queue tops 1.5 million ETH Crypto Briefing",
+   "published": 1796987616,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "a5ae619bdd4708aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "34db3fb87ac55b73": {
+   "title": "Dormant Ethereum Wallets From 2015-2016 Move $133 Million in ETH, but Most Coins Stay Off Exchanges - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IYkNJd3lXM3ZSd1RuNlNxTzVwMHg0alp6SXg2S1hrUzBQSFdQX3pKZDRFdTh3TkNhUUVRWmdqRlZPaDlZZEtxbU5WQ2pGd0R1VUItN2xXWVFSMmdjUDRvNDAwLWNhQXYtS2EtanlwZFlIOFZXNVE?oc=5",
+   "summary": "Dormant Ethereum Wallets From 2015-2016 Move $133 Million in ETH, but Most Coins Stay Off Exchanges BigGo Finance",
+   "published": 1796987100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "34db3fb87ac55b73",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8fb2b8035eee2848": {
+   "title": "ZetaChain Launches ZetaLabs, a Private AI Crypto Research App, as ZETA Migrates to Solana - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3ZpVWhuQnVqVzRqYkR2TktEektwLWpnSl9FLUd0eWxDa05YVVFSc2ROS0c3YUVVTnpBaDZfTHZmTERkMWpyMTRWaHBNRkVvNkcxbHM3TkFpejFUaURiRm9NWThOMS12VUh5ZXZybzNjUUFYcnB5MWhjZEtsdkdaUGkxbkwwZw?oc=5",
+   "summary": "ZetaChain Launches ZetaLabs, a Private AI Crypto Research App, as ZETA Migrates to Solana KuCoin",
+   "published": 1796982720,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "8fb2b8035eee2848",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5929f678f764e9da": {
+   "title": "Why Dogecoin’s Supporters Have Kept Its Community Active - Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzNnYWNaM0RQYmU1SEt2a29KMkYxNzV6aHhYN2lQd1VVVUtMajVRTHI2WUNLRjVUV1NDMUh0ajdKNEE3bm4zcm1Yc2EycDRLVVlpOW5fNmcwUG9GS0VyWUJfYmhldzh0aDBtNEdWOTBwc3B2bkxQWW1ZWm0tZUs2WTZfV0dLclhUa0ROeFNEY2JzektkVG5ONHdwRERoNFBENFd0OUpuekFDbFlGTEc2aEJyQ003M25vVEZGVm5R0gHLAUFVX3lxTFB3N1B0N0dLSWRpcndtcU9ZcjY5ZmpTVXFXT0tLaTkwUEZsMm9hSWtmUktIa2J5NGpoUWpTdW1GRko5ZUJZX19Nd1EwSnVOVzVtZVlRRG0xbkxZUXFLa0E5Tk4wWnVYNFlSbUw5ZFRiOGdkdlRQZm00dmlvNGdOUnNBMEVUMnFxbmh2aHhpY3Qwd2s2UktBc05hMnZhWGV0M19EOUdvU3VYMFFrbk1JYzg4Vk44V3pRMUhlOEFxMmlPODZ2c19TVVMxaUNv?oc=5",
+   "summary": "Why Dogecoin’s Supporters Have Kept Its Community Active Analytics Insight",
+   "published": 1796971324,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "5929f678f764e9da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b535cb4b15f1bec": {
+   "title": "OTC Ecosystem Contaminated? Bitrace Flags Binance Stolen-Fund Routes - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0FpaERFbkI3eHJlOF9yT0EydEppRUxLRzl5dURwVGFqSkF1ZXdCTVdkSW9RZ3NGMXlJWm1hQWF4Smw1WE5SQ1M1TkhnWUhKQlVxTUVHQ2tpWnQybEQyeDlWb3dIakhkV01qZzdsemIwUW9QWGpsajZzUUVWQWd5N1RXdWI1dVhPRHpzQTdB?oc=5",
+   "summary": "OTC Ecosystem Contaminated? Bitrace Flags Binance Stolen-Fund Routes CoinGabbar",
+   "published": 1796987700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796988682,
+   "id": "1b535cb4b15f1bec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75b4e8c756fcb9ff": {
+   "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVJLREk3a0VPVlJPMWE2R29CckNfTjFEejVuaXE2U1A3NGRwcEVheW10NHhoNkV4c015N25IaUpHc1piUVJNZHRUNEk0LVRRZ1FIdUNDUjkyNzdOTmJLRUZZVVUwN25wSTVzdE5XdktfUlhPSGhfc24td0tPY0VMRzRR?oc=5",
+   "summary": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets Reuters",
+   "published": 1796987691,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796988682,
+   "id": "75b4e8c756fcb9ff",
+   "score": -0.97,
+   "words": [
+    "outflows",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8afa88e38e00a51b": {
+   "title": "The Fed could nuke stocks in 2027. Here's the warning investors can't ignore - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbmtsVlo1VE4yVUgxNmpUWHBDelJrajViOW1UaGJ5d1pDbnRSNUpQYVFZX0g3bHJ3NEMtNE4zWUdZeHRZcEpXRzZBdmVENWR2TjRlS1R1YWhjQlBpTkdJQjBCOTJlbDNKYjZ4eXphRjBCdERwb1VxN3BibVdDdHN1cXhiTVJxNzBuSTJoSHhzYTUzS004V0thSWh4X21GMzdkWEdUd0dldHZZbUJPX1VuMVl4cGg3b2pKY0EyWWt4UjBxeW9JSGhqcmJ3?oc=5",
+   "summary": "The Fed could nuke stocks in 2027. Here's the warning investors can't ignore Yahoo Finance",
+   "published": 1796987174,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796988682,
+   "id": "8afa88e38e00a51b",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
