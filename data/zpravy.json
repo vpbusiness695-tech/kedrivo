@@ -1,63 +1,5 @@
 {
  "articles": {
-  "2face4277bc749c4": {
-   "title": "BitMEX to Raise Fees on Balances Left After Shutdown",
-   "link": "https://thedefiant.io/news/cefi/bitmex-to-raise-fees-on-balances-left-after-shutdown",
-   "summary": "Customers can still log in and withdraw, but a seven-day security hold starts only after a test transfer clears.",
-   "published": 1796808299,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796808674,
-   "id": "2face4277bc749c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f93a7d2626774eef": {
-   "title": "Trump Media’s Bitcoin Bet Goes Bad: Margin Call Exposes a Balance-Sheet Trap - www.blockhead.co",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3RiV0pXdFFELVhMWGVra0VfaHJKZ1otLUdLU1gyUE82MEstUExHTS0tV1FVbE9oVjBRWS14enlFZkRISDRQaWRyaXg4dkY5NjZ6UFJBbklic1UxWGJBTzZRRC1LUmdUeFFyVk9UNmttOXV2N0E2UXBQSVZ2TE4yY19KUUR0dGRURjYyYUV1UmpEeTRESTljeWR3cUliV1NMcHpqY1Vzb2hyYmdodUZkaA?oc=5",
-   "summary": "Trump Media’s Bitcoin Bet Goes Bad: Margin Call Exposes a Balance-Sheet Trap www.blockhead.co",
-   "published": 1796808482,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796808674,
-   "id": "f93a7d2626774eef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1567c5b0ebda2d50": {
-   "title": "BNB Price Bearish Daily Trend Tests Uneven Rebound - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXBRLXlsb1ptWE05Ukp0NGlvemhSTmljekpuZUhCVlpra29wNjlOdk9jOVlSMW5Wa01OLUtuekp0c25SS250bjc1NHFveTVwT05SMFBiUHpDYmJ0LXJwclhQR3dxamUzM25sdTNvN2g5OXFHcmhfYlM1TlRMUWpyNFBVME5pTlRnNmNIVm5fWDhNRmx0Vy1HRkR3MFo?oc=5",
-   "summary": "BNB Price Bearish Daily Trend Tests Uneven Rebound The Cryptonomist",
-   "published": 1796808080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796808674,
-   "id": "1567c5b0ebda2d50",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebound"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b1a2cd4927ba8e9": {
    "title": "Bitcoin Miner Sweep Moves $930M to New Wallets With No Exchange Flows - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHRKYWxua3hITm13NEI3ZWdKNGFaZ3N5dzJlcHRxUHd2SGJPczByX1N1QURXMWd0TmZLWURLem13ZXlkV3ZjU1p1T0F3QUdTMDhjLVRlLUZvcGk0MTVkU2FTTlpNMVNSV0RaOWlqVER6U29Id0NOSXNITzBmTWRuZkkxX1JINlhGeTJyaDdwbHBUdFlucUVubnJhR2pKNGkwYjliNWxEd241MDFZek0teEl3?oc=5",
@@ -99,27 +41,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9662c10550491f70": {
-   "title": "Ethereum Enters War Mode to Shield Against A.I. and Quantum Attacks by March - www.trendingtopics.eu",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcE9uQkFQWlJpZXlhMVhCZHlIZlc0bTF2a0xwa1NtTjB3OWFqUU1KNXc3N3hUdVk1NUJFWGRFYi0yemZCZ1ZGQ2RSMEhrc1FrbHRxTkpkZTRnQlpYaW83Q0ZZeG5WdnhpMmtYZTJRVFktdFJYTzVwc0JPWkR2ckNwd2J0eFlvbHRYU1lkZ1Q2bmstd2I0MnMzeTZUN0F2SkppNllsZWNzVS1jUQ?oc=5",
-   "summary": "Ethereum Enters War Mode to Shield Against A.I. and Quantum Attacks by March www.trendingtopics.eu",
-   "published": 1796808304,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796809254,
-   "id": "9662c10550491f70",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "75c7b6329461c7e9": {
    "title": "Solana-based Proto raises $5M to bring leveraged trading to prediction markets - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbmQtYkV6eFdPT2VOY0dMUXJQLVpLNFpsUGVnSGgyR3lYeGVlMURfWkV2eHNYcEVQbkpURDVkdkZUZGV3QTRfUExld2NwSE95YWpvWnFyU185a2JrYXppeTZpVHJraVlXU1BLZGJ0QTA4a3FuSTMwTEdUbW14SFpwdw?oc=5",
@@ -139,46 +60,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9c0e9d04eb82c82c": {
-   "title": "XRP Price Prediction as BNY Mellon Expands Ripple Partnership to Money Market Funds - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlV3aU1zaXYzWUxNZmVUSzdGV1VHOWxBU004VzVNb2RHZGlsWXAxMUFCU3FZMWlYdEIwUjdsa29BdWI0WTV4TGstcU1hRlZXR2w1YnA3OXM4TExxNnJKbWtNbUl4Y0s2V3hoV3RTZHRzYkpiS2oxZUYzdS11ZzdNb2NkOWpsMjFCQm5aRGFPckhqanYyenAtWUtJUVQ0Q09KQ1FIdVMwVElHSS1Cb0FtTGt1NA?oc=5",
-   "summary": "XRP Price Prediction as BNY Mellon Expands Ripple Partnership to Money Market Funds CoinGape",
-   "published": 1796808490,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796809254,
-   "id": "9c0e9d04eb82c82c",
-   "score": 0.537,
-   "words": [
-    "partnership"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f01d81f6199ae591": {
-   "title": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB) and Pepe (PEPE) - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbnBidVl2LWRhYmdJMkMtZEItZDZ0dUFFLUJESUtxZ29lY204N2pwSlV4bnExMHQ1c1ZCN0NZd3NPbjdkRUpQbG1FeTdZN2N0Y1dHbUY3NHNQM00yQk5BaWUxaUh6SmpHTVZkemxFM29UVkVBU1BvVi15MUtGV3o4Qmkyd3dpMGFPcXNvb01UVEdBMl93V3dVaHBVeXVWQkxfd0NB?oc=5",
-   "summary": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB) and Pepe (PEPE) Coin Edition",
-   "published": 1796808600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796809254,
-   "id": "f01d81f6199ae591",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9b37db76c466cb16": {
    "title": "‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike - Time Magazine",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTJnLXA5T1NpTGF3X3lFTnJqT0RFdnVkQl9nMm9kUFI3MFM1UDNpcUZybzVvaVpOM05oWF9sQk9SVjdBWE55U3lmaUh1MFJpd0dlZThGdnpUR25JSkJtNFlsNGxxMzdJR0ZPTkp5RWpUWmdfRXkxRTQzYmRhclVBME51RTJBeHpPcjhTaFFhRTZjTmhz?oc=5",
@@ -191,26 +72,6 @@
    "score": 0.874,
    "words": [
     "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f663a37a9f182494": {
-   "title": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike -- Update - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTjk2R3lXM1RFdGpFeGo3RFhCTXJKa3JJX2daWFJ3NC1OaHRrSngyankyTjloZms5cng1MFQ1dUEtVlFGVEhDT1hpMi11UWJ4aERFWUVPYkpxTklUY0h4Si16Y2tqTFk1VEo2YVEzeEV0SE03dXdyR0MyWlllVDU0VVFaMGh2UGZXQmQzdkxrdTVtOU5sd1RwWlZCelpxYjF3bVRNeHFiZ0ltZEtzU2lzTFJQeVA3NEk?oc=5",
-   "summary": "U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike -- Update marketscreener.com",
-   "published": 1796808459,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796809254,
-   "id": "f663a37a9f182494",
-   "score": -0.929,
-   "words": [
-    "fall",
-    "rate hike"
    ],
    "coins": [],
    "macro": true,
@@ -301,23 +162,6 @@
    "kind": "makro",
    "first_seen": 1796809651,
    "id": "0614c97a72b07616",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3bf384e9d51e8365": {
-   "title": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3ludHNtdzVlZmFaY296U05NSzQzNFNOVUJCMHFmMmlveFNRUUdSYjd4LW1MOVNKTHowbVNJalRsV0NtMW9iV1Y4OTlDM1VuTjZwZlFybkpuRWM4M0k4WGxCbDhCdDJwbVE5cG5YZ0JTNTg0QjAyTWp0UzJMekZaNzFqN3pHSFZtZDYtU3g0cjVUdTE4Vjh0bm15VU0wTXM?oc=5",
-   "summary": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street Yahoo Finance",
-   "published": 1796808362,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796809651,
-   "id": "3bf384e9d51e8365",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -527,23 +371,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "5970480963a74583": {
-   "title": "Trump Sends Message To Fed Ahead Of Interest Rate Decision - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkx6S2IzbVN4eUZVLXl4N2w4MXROdEItOEZ5OUtZcm5UMnlfQWFoM05yeUdxclUxUlA4YXZBcWp3TDVYdFdEdWItdFFMaHduUHRmcEZ2RE5id013U3ZGbUpta0hlUkJiY1FsVzRqYkFmazRPSUh0Sy02bFREcFJ2QXc2eEUtN0owaEZSM0twTHlQblktcVB3?oc=5",
-   "summary": "Trump Sends Message To Fed Ahead Of Interest Rate Decision Newsweek",
-   "published": 1796808240,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796810491,
-   "id": "5970480963a74583",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "69cc84c4b88ba43f": {
    "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus - WSJ",
@@ -1190,23 +1017,6 @@
    ],
    "coins": [],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1124741f318708b6": {
-   "title": "Circa extends crypto-funded wagers to the casino floor - Gaming Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2YzTFdfcW5SMnk5bjhzakY4cVkzbVBtM2RwWVZSNDByUGszV1BOVU1yVko0OVFXTGF3bE9KbzQxUXVGSkFyTUJldHBLTkRUcXVFQi1FNFdkelJ4SzBPWUx4Q1hoSUs4eF9udWl4cnVnZTdscV9FOFFEU18xc3VwVk9IbndiXzJOelFVZEk3YjBHZnV2R09SZWJub0VYZXFtRllycnJaOE5ybEt6d1hoUU1wVWo1aVhkR0lOdENfSTE?oc=5",
-   "summary": "Circa extends crypto-funded wagers to the casino floor Gaming Intelligence",
-   "published": 1796808116,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796813461,
-   "id": "1124741f318708b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -2256,27 +2066,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "12614218f87a6c94": {
-   "title": "Ethereum Foundation eyes Q1 2027 for quantum security upgrade - Tech in Asia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmthTDJkMnBJWW55Z29qMWpCaHcxcFJBdlZDeHZtMXFTXzJLWUlhNk5POFJMaWlyOHVNY3pQdjVvRlBQMUpHN1ZqY0dpVlhIamlHNlJKazgyR0VfbmhueTJNbUV6MUtHNTJndVhhRy1ULWJWU0wxMXlhWmc0UlZvV09NR0NuWGlmN0tNTHEyUnluOTB5YlJkV0JtMFBhZXQwc0gw?oc=5",
-   "summary": "Ethereum Foundation eyes Q1 2027 for quantum security upgrade Tech in Asia",
-   "published": 1796808420,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796816456,
-   "id": "12614218f87a6c94",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "35cbcb370233264d": {
    "title": "XRP Is on the Verge of Making History for All the Wrong Reasons - CryptoPotato",
@@ -3967,25 +3756,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "357a9d8a67167e9e": {
-   "title": "Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jZzd5UXN1ZkpyOFBvdkYxOFgydkNGOVFVTHd1dnlzcUNEMFllTDE2ZHEwN3BUNWpKNlN0ajhwLWY4Vk9ObGVEX1hUNFJXMGtZNE5qTXZENElLYUlJTzNyVDJkMEFCMkIz?oc=5",
-   "summary": "Bitcoin ETFs Win Back $632M, but the Tax Calendar May Explain the Comeback BeInCrypto",
-   "published": 1796808416,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796820663,
-   "id": "357a9d8a67167e9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "536a0a5e6afa9acc": {
    "title": "Key facts: ApeChain Restarts; 138M APE Secured, Ethereum Resumes - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXhmX1J3S1ZJeTNNOVBRVnRNemNEcHcwTVpDU2J3eTBnbWxGYjYyUTQycVVTV1BobTdWZWp4ZFM4Y1VFOGFaV3A1T2lpSU0zTzNFVWxPRmQzaU85UTdxbWkycmQtbGszOHVLcU1yenNseV8yd3paeVJ6VENTNkJibWdHVEMteTRCSTRSZW9nMTBSbFJQQWFqdWY4bU9TcGY1UXpsRF9Xb3p5MGdLeDRFd0pXT3EyRzh4WjFlZVhUcUY?oc=5",
@@ -4144,27 +3914,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "17f6ccf02095aa8f": {
-   "title": "GameStop Quietly Sold Its Bitcoin Before the Crash, Filing Reveals - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGlIaTktVThaUlFFQ0FFcHhIeXhRREx4MzlzcWdkQlVVQUhFRWs2RjVBRHJ6MTNaR2NfWGdQZEgwdGpaZkN0Q3VxTWsyQUpDWjhtQWE3UF9Yc2ZsM3RobndIRlMyTklEUFZNT0Z1Nmh3aXZySEVqNFhlUzRoOVoxSWN0UkFNRDN5bG8tNllNdktTd1ZCV2hyM0Q5T0RsYjk4eXc?oc=5",
-   "summary": "GameStop Quietly Sold Its Bitcoin Before the Crash, Filing Reveals Yahoo Finance",
-   "published": 1796808416,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796821265,
-   "id": "17f6ccf02095aa8f",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "41c54167caac5fb0": {
    "title": "XBCI: Bitcoin Income Fell To BTCI's Level, With A Third Less Capital Left - Seeking Alpha",
@@ -8541,23 +8290,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dac0187c4ce5c520": {
-   "title": "Vanta Secures Investment From YZi Labs' EASY Residency Season 5 Incubation Program - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMk51akYyU0ZOdWhOZG1FdlpfcUdDRjRKNHBYajlJMG1nZE43TDBoZ29TbENHc1hlWVhTWGNjUWVOMWFtQTQyem1tMkpudmFZQWlUaXh2QjU5dVpfcHJPNU9CZmJXbk4zd05CcTkwZFQwbjBjODk5d1VOY2pVcUxtbQ?oc=5",
-   "summary": "Vanta Secures Investment From YZi Labs' EASY Residency Season 5 Incubation Program Wisevoter",
-   "published": 1796808420,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796830863,
-   "id": "dac0187c4ce5c520",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ccb02053925c6778": {
    "title": "Bybit Adds Voice Input to Bybit AI, With Image Uploads and AI Analysis Coming - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kT0kzMnhpektuR0xaeWRleTlnb1VNR2VNTk1BTDh5WllLZ001NkhtR3NBU2xMTE5mYm1rRFV0ekNVQWxwMmxQZG5ocFRGbnFaU0JZWWVTMVpSMVlrRnZzZkxJVVNZbnpWQ3Nab1pmcWRYZw?oc=5",
@@ -9272,25 +9004,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7bed67d533af0878": {
-   "title": "Avalanche Price Prediction: Can AVAX Reach $7 as Tokenized Assets Top $1.5B? - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYk1mOGJ3dF9Cb1VTdklDUHpzdlROVnQteFk0dkh2Z0Y1MVJ4RGpza1pqUUkzczAzallJSDc4QkNHcE9heXJ0VFM3RzQ1S1ZnU0Y2M1MyZHNyNEFXYkYya1M1ek5kb0JELWhKa2t4dmdEdkgyTTB0VUt4c2cyU003ZnE5ODZjT2hBZTB1SEhNSmhmM0pFRzAwdjdudG96ODZ6SUVZQ1A0WVNlZw?oc=5",
-   "summary": "Avalanche Price Prediction: Can AVAX Reach $7 as Tokenized Assets Top $1.5B? CryptoDaily",
-   "published": 1796808600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796832655,
-   "id": "7bed67d533af0878",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -26782,29 +26495,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "dce91a0e487c3f4f": {
-   "title": "Bitcoin ETFs See $418 Million in Inflows: Strongest Day After Record Outflows - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSU9zRl80aVA3QXdUeGIyR0JHcE5NUk02cVBSSFVIZjlHbHVLOXl4VHlicGM1Yy04aE53RHJPVDVWWWthUEs4QXEwVFZFV3NnWjA3OHgyS3FqLWxPbDZEWDJMWTNkNTlFQk1WckFFSW1QMVNBN0VSU01nZWpjUGRLeE1wXzUzQXU0WkhHNjdzNVVpdV90YmdKZWJ3M3VwcmFFUi14dFl5YndLekJ2YkRqb0lCeUk?oc=5",
-   "summary": "Bitcoin ETFs See $418 Million in Inflows: Strongest Day After Record Outflows Koin Bülteni",
-   "published": 1796808528,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796884860,
-   "id": "dce91a0e487c3f4f",
-   "score": 0.422,
-   "words": [
-    "inflows",
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f31773064f53a660": {
    "title": "Microsoft Bitcoin Strategy - A Presentation by Michael Saylor - Strategy",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXJGTlFjM0hhN1dQUlFKUlkzaUt1aDNmNlBaQzBoc1BFUGJFeTJXMlo1MmNhaGc3TTAtSnBhVDFrSW9QODYxUWgwYUl6ZnFVOTB4RW9fYktmWlhDbTd6Ympvdzl6X3JWZzNuR09fdU5Pc01IWEcxWmdRcFBpeEVsOW1LMFdiUWtGMEIwYU12VDZkZENq?oc=5",
@@ -30715,7 +30405,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dd667fec4b139231": {
    "title": "Tectonic Wind Down: Borrowers Face Jan 10 Repayment Deadline - CoinGabbar",
@@ -55016,7 +54706,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "a04a69e638d45f9c": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - Cryptonews.net",
@@ -59382,6 +59072,139 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "8be202146b7fc4d2": {
+   "title": "Standard Chartered custody for Ripple’s RLUSD: what custody and collateral mirroring mean for traders - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVG5BYzZRZElaZG9vY054eFIwTTJvTlFRM0tZVm5lSnlmNGdfLWIxdk1ReTc5LXd1bVdIWElPTkNxSEJkVkdLMmRoWU4xOFNybXJsa3pmSHB2TFBhZ29xM0I1WTZ1cmZEWGNJTk5HeW9GUEtWOVFPRmkySVRfanBwV1NUMEp6M3dibHcwZ3hqdHQyVjd1TWtYbVE5Rm51NmtCU19JazJBNWp0ZzdiM2lHRFpmZmZGWmk4MGlOa3JLdEhuUGJtUnpwQlFiQmtJUnJaLUxV?oc=5",
+   "summary": "Standard Chartered custody for Ripple’s RLUSD: what custody and collateral mirroring mean for traders investingLive",
+   "published": 1796940600,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796981476,
+   "id": "8be202146b7fc4d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50940ee63c9c110f": {
+   "title": "Cyber Network is Shutting Down, Demand Process Begins on BNB Chain for the Network - Bitcoin Sistemi",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVVDVjRHaW5adG0tMFlnbTEyTERFSE1taDlmWnFrWXVxTmE4TU1pQ3VVcWRBQVFqamVud1pYbmRVMEE2d1BjUDZCMlg0TzF4QU1mMjFGd2J1Y2tXSVNaTVBiRnR0ME9FeHZLcUJoVjdOZ1JrWHFneGxlZlNPTU5yU3Z0REpkNVYwOG1aTHNKSkhqX2NtX1ktSEJvMUZqcDRMQUlxVVlfREkzZFdkVzBzOXFR?oc=5",
+   "summary": "Cyber Network is Shutting Down, Demand Process Begins on BNB Chain for the Network Bitcoin Sistemi",
+   "published": 1796980628,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796981476,
+   "id": "50940ee63c9c110f",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7b8862030e40b5c": {
+   "title": "PONS Price Prediction: Down 23.94% Despite Robinhood Crypto Debut - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmhFWjFjLUhPU1lSaFd2U3FuMXgySHFoalZtYWZvRnZIUFlBR2djalhFRTd1a1hENThkMGkxQXNtYmQ3N3c3NDFPRnhUSHMyVm1GQnVteUtYaWRyVFFHU2NpT2J6OExKU1NCMDJ5eEdGRUQxcHhpUDNVelhJd0x3UUhjWUQ2WlhMTGhUbXFn?oc=5",
+   "summary": "PONS Price Prediction: Down 23.94% Despite Robinhood Crypto Debut CoinGabbar",
+   "published": 1796980320,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796981476,
+   "id": "d7b8862030e40b5c",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa65b3912b206e91": {
+   "title": "Hong Kong Passes Law Extending Fund Tax Breaks to Crypto - www.blockhead.co",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXJVS01CbFpPSER5QkpKQkZDclpheGZJUnFwOXpWeDViTlZPRTNPbFZXbUhodFBsQXpVdnlTUk5wRzFUbWRJWWhBbl9NYThRYjl5S2QyQlVILXdmWmRSUmFsck85WUVESlI5X2NZc29uNDVEOWpIQkpwVWlTb19PR2gtVlVSSUZBS3ZMdXpCVHI2THUzVHUxVw?oc=5",
+   "summary": "Hong Kong Passes Law Extending Fund Tax Breaks to Crypto www.blockhead.co",
+   "published": 1796980834,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796981476,
+   "id": "aa65b3912b206e91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6bbe9e53a9366cec": {
+   "title": "REGULATION | The Nairobi Securities Exchange Seeks Capital Markets Approval to Establish a Crypto Exchange, Tokenisation Platform - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUm5feW81bE5ZZldJcDFKUmNIRWd1TFBFZmJmZEd0VWVGQ0RTVTNQeV9xRTRYczQ1RjRFNnc3UklMV3lZNDgxSE8xZlFhUldsLWhQcTEtUFZ5MlM4REdWNWFPcmV0U3AyRFB3Nk1SdWNiQVdfQXJwbVNBR3ZFNlFpREZkYXR4djZJYWRWQ2J0WV82S0ZyclE?oc=5",
+   "summary": "REGULATION | The Nairobi Securities Exchange Seeks Capital Markets Approval to Establish a Crypto Exchange, Tokenisation Platform BitKE",
+   "published": 1796976052,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796981476,
+   "id": "6bbe9e53a9366cec",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad35acbcd20c960c": {
+   "title": "Wall Street tumbles after Fed rate hike - The Arkansas Democrat-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOXZsZkI4cGw0U3pIVFdybE1aWXJETEFvWHNyV1gtS0g0NHR2STdGYVA5V2pVaXlwVzI1UThkZUp3Z0Q4U3B0UGdDS0NWdzBHNnNvZkNPbFU2LW9YMHlWemRFcE5FMU1aQ1lIeTlCZ0lveExsR2h4MVNwMjBCb0czUzdSUEZWZmJZYVc2Uk5Sc0I0Zw?oc=5",
+   "summary": "Wall Street tumbles after Fed rate hike The Arkansas Democrat-Gazette",
+   "published": 1796980620,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796981476,
+   "id": "ad35acbcd20c960c",
+   "score": -0.981,
+   "words": [
+    "rate hike",
+    "tumbles"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a5d4fff3436c838d": {
+   "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist - Kansas City Star",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHdJa1BaYzdqU2dVRGs1VGU3LTA5RE9IQ3EwMDhFaFU1aTB6VFpFaDdlM0JrMnZyZjJmdlItaU5vTFA3dTdXSm5OdkRmN3VzVXhsLVVEUlJKSTJ1NmRFMF9peWJsT3haRllnbmVsMzF0RTk1eE9KM0pCeEFxTm5FYw?oc=5",
+   "summary": "UBS sees further Fed tightening in 2027 as inflation pressures persist Kansas City Star",
+   "published": 1796977500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796981476,
+   "id": "a5d4fff3436c838d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
