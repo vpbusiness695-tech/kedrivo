@@ -1,193 +1,5 @@
 {
  "articles": {
-  "744bdb3581d694ac": {
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-   "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
-   "published": 1796849164,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796849471,
-   "id": "744bdb3581d694ac",
-   "score": 0.0,
-   "words": [
-    "upgrade",
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "c8f43949e3ad4e42": {
-   "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
-   "link": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
-   "summary": "Midjourney says its new image models handle longer prompts and paragraph-length text. The redesigned site is rolling out gradually.",
-   "published": 1796849104,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796849471,
-   "id": "c8f43949e3ad4e42",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a52232c642118d9e": {
-   "title": "COVID cases are rising — with a new variant that’s ‘primed to infect more people’",
-   "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-   "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
-   "published": 1796849100,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796849471,
-   "id": "a52232c642118d9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e3d1ab6ac36598b1": {
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ05HN0tzQmQ2Wm1lR3pxSzB0ZFd1R0IyVWw3ZEpaeUkteENTNXQzZHA4aFhhampyVG1DaTN3Q056TEpseWI4cWZhZ19XWXk0dkh5b1JhM3Z5aDdDakR3SENNQWluRXpBTFJhWWJRMUR3cEZidDNKcGhzYWVnZ25pVzk4NFQ1RDFQcnc?oc=5",
-   "summary": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade Decrypt",
-   "published": 1796849164,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796849471,
-   "id": "e3d1ab6ac36598b1",
-   "score": -0.291,
-   "words": [
-    "upgrade",
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3cada782d3355e4b": {
-   "title": "How Long Did Dogecoin Take to Recover From Its Previous Bear Markets? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMGhJalVjRDdZaFBEeVBteFdoNnplbXJGckN5eERTNjlqQnlCekdPeVEwQU10NlNudDdWd1dNRFo5RDd1SzB4Q3VWZFNCRXhYRm05Q0hNanF5aEN6c1F1WTZtdkYxeWtOWks5TXBMSFFxVTY4WXNtSGp6R19uY1h5TkxsdVMzeHZGaWc2ODRJRV9QMENmOHhzNGYxSk5URDI4dkN6eVluMkhCRW1TOFhnZnpvRHpFbmE1OXdWUFN6d1ZiM0x1cGc?oc=5",
-   "summary": "How Long Did Dogecoin Take to Recover From Its Previous Bear Markets? 24/7 Wall St.",
-   "published": 1796848980,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796849471,
-   "id": "3cada782d3355e4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e3c8e791c54d96e3": {
-   "title": "Andorra vs Mallorca - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG1QSl9TOVF2Vk1oRHotLWxMVGtJNXNRMlNBV09yNEdfcEh2MkxPNGNwSWJCR0Fwdm1VNFJCRGhDZEt1MkQ3dWQ3SV9XWm4wTlJ6RmV0dVRFd2g5UzRHNWNwSjRVM25mOHFJYWk0YklFMU1vSzJ6VFJQbFJmV0RhN3BFYWF6UUthaTEwLTFVaWI3YWxLZ3hMTnRXalc1VDJOWXRNVGlTS3RiYWNzZnA4bGJ0eEd0STFSRkQ4T0t6SQ?oc=5",
-   "summary": "Andorra vs Mallorca Coinbase",
-   "published": 1796849194,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796849471,
-   "id": "e3c8e791c54d96e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a97091de4d07816": {
-   "title": "French Bill Seeks 5-Year Prison Terms for Privacy Coin and Mixer Users - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjBIazM1T2NLZ3N0a2tTYURFbkhJUDVlS3VlcWNjcUF2dkhUYU1kZWRfOE94blBqanhLN09ETzQ3RTNZZ2FKbEFjQ0RIaFRJRjA2VUUtbWFaSm9FMEFSaVIwZWdRYW5VRUtSbnFfU2R2MzBDdE9UelpaVDJ6VjBoMk5CajV1SzEyYWRuUHEwYzZjZnBPYlgwakEwb3N4UlJHdkJhdV96SmhsT2cyWFE?oc=5",
-   "summary": "French Bill Seeks 5-Year Prison Terms for Privacy Coin and Mixer Users Bitcoin News",
-   "published": 1796849391,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796849471,
-   "id": "3a97091de4d07816",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2107cfc254215da9": {
-   "title": "What the latest interest rate hike from the Fed means for your wallet - CNN",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0VlMy1DS0M5alg0c0Y3T1lfUVAzendGdU1ZVjMtdVBHRnpPajU3Sm5UZVdaVEt0b2NVMTA1S2xaTFMxNEZtV25qX2xiaEZaWUdveElMNFBfcEs5bmlMbmY2V2tCbzRCSUtTSTRNS3pUeWtBY2ZhOWNoSDVucGh0QTg0Zw?oc=5",
-   "summary": "What the latest interest rate hike from the Fed means for your wallet CNN",
-   "published": 1796849099,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796849471,
-   "id": "2107cfc254215da9",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "d654297575de9ad5": {
-   "title": "What Smart People Are Saying After the Fed's Rate Hike - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDVRbWg5SDN2a2I4ZXVvUVc0eWN0ZWNUZy1Hcng2YzRRV295cFV0UndMcmw2NmVuNmpobVpDNHhiSzdRUWhKUU03V3JrbDRKU21xOXJJa0VHRWFJTWFLVUV6c1dwUVduMHlfSmY5M1B4a1NMT2RMX3VPbmhDT3RLVklrMHJ1a0pLeE1QSS1MN0w4cVZTa1E?oc=5",
-   "summary": "What Smart People Are Saying After the Fed's Rate Hike Business Insider",
-   "published": 1796849160,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796849471,
-   "id": "d654297575de9ad5",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "dcb9f358a452bf87": {
-   "title": "Fed Raises Rates to 4%-4.25%: What It Means for Mortgages - The Mortgage Reports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVE9VR1M5Q0hZN3lNVHVMMGZTdEtYYUsxLWVkalUxdnVFVFR0dWx2NzVSX25yTEhESlF0bktqN2ZMYTFHVzM4MnUyYTgzUHYzSVBkcDlDRVVQN3Q1VUk2UUFva3hiWHNaUmFwZlBIMzFXTlJrQXhJY29tcjQtMVc3amZ1SHZKT2Zob2xGZQ?oc=5",
-   "summary": "Fed Raises Rates to 4%-4.25%: What It Means for Mortgages The Mortgage Reports",
-   "published": 1796848896,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796849471,
-   "id": "dcb9f358a452bf87",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "600af5f6d9ca6d9b": {
    "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
    "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -282,25 +94,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "72d5123e8e5f4700": {
-   "title": "Ethereum Price Today: Live ETH Price in Dollars, Pounds and Euros - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SaXZDRGdCRU4xU3ZEc2U2V2FFNDhwdWd0ZC13T3JidmVyM2o4aFJPRnNIQzRHYlZyT2NWempQZ2R6RTdTeFItdW0zTWtWaFRxVFMzaHFPN2VPQlN5Vm5vSGY2VGEwUQ?oc=5",
-   "summary": "Ethereum Price Today: Live ETH Price in Dollars, Pounds and Euros Around Prague",
-   "published": 1796848990,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796850094,
-   "id": "72d5123e8e5f4700",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9fed2f8adb33bdb1": {
    "title": "Ethereum Foundation targets early 2027 for post-quantum Hegotá upgrade - Crypto Briefing",
@@ -739,23 +532,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bf32826e48a8d896": {
-   "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYmFpVGp4YXh3VVNRaEFuUHBJc28tYUpLRHBrUEx3N2JyLXNzaU5adlBxcXNfSnNHellOaFZ0bnp6OGpsRmk2d01SeUsyOG9nX0UzZ3JPZnlHS0d4QW5vWC1wU2xKQW15M016eE95d29rbWhSYkhYTE91RU1MRjM0MjRINTRVNEQ0ZElLN3NoWUtDaFAtQkZObFF1d3U0anI0YXdCSmpPZGhvU19sY0t5SGZzX1NCM2J5RHRrbWpkalJtWXM1MDdQeVBqREhfQUU2akprOVdyMG5lUFBmeF9keDRWWWg4QQ?oc=5",
-   "summary": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? The Globe and Mail",
-   "published": 1796849434,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796851874,
-   "id": "bf32826e48a8d896",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "2c7ec32945e36972": {
    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead - CNBC",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTB1NU9ST1FiNndwM3dibWtIRUU4X1lUNWFkSWpUaF8yRElwbmdHV0txTnZZbHgtSzFkTnhrNEZHdW5WT0RFTWpNSVVkcDFrTXQtckFFclNKdHBtOUZ2Z3pvYkdHTTAwZkg4S1ZlVXVtZUM4ZXhRaG42UkR0emFENXFGNUlDYzTSAYwBQVVfeXFMTWl6MFpNTjA2Z2psQ0dfVFVyU3VfU2QxWDhpM010Wm9iMC04SXNCN2lXY3dUZS1tVkY3MkJHZjRqaTdtVGhSUHgtM0tSMVdGYU8tdG13SUFqekFGTXdKQmZHaVB2UzQ1bzdZN2wxelNUQTRYanJVVjYtbDRnSWktLWlQWWdLVHN4LVYyQjg?oc=5",
@@ -768,25 +544,6 @@
    "score": -0.482,
    "words": [
     "warns"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ced224c2e7bc4f14": {
-   "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump - KATU",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQcS1CcWdtXzNjbVktY3RXb3lVTkI5UUFDeDlNRzlCWnc5Rm02YllXakY1aW9WVmZLaEZUZmJIVHM2RDNBNGJ1ZlNyZ2VsUU5XU2JQdHMtTVhVZ01OVndjNnhGRk41R1dkbVVWVXpjWHFLMlRBbFhSSkdzbHlDUm5EVURhcXdmRHNZVmRCN1V3eV8yUzhhOGF3WVZ0Z2RSVmxKZzRHRXhXM1NhaENoNVNnVTJJNEVRdUM0RGd1VUdWSHB4RWxqNVR2eGFfQWpaLUIzOGpnTnRwUm5la1UySFdSQVdJMnAyc1pvV1Z0bzJDNzZGT1FhOTA4bGFYTmxid0lZdVRDem81Q1psUXd3YUdjVWVRaUtXdG55cU8yRDJWOWJvTEVBcl96VWtqVVEyUlNDTFVIWVh0Q0U2NXpKbVN2Zk5EcTFPZw?oc=5",
-   "summary": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump KATU",
-   "published": 1796849325,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851874,
-   "id": "ced224c2e7bc4f14",
-   "score": -0.221,
-   "words": [
-    "lower"
    ],
    "coins": [],
    "macro": true,
@@ -1042,23 +799,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "458f28953864f6bf": {
-   "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEdNdENQNkZxaUhaMWxmVVdsMF9ydjZuSm5EZDlPTlhQTHlZT1ZtZlh1Q0Jqa0xJdW5HSmhCOVo1TmJkUXBTa1ZCd1Rvbm1oUUZ3SjRMNDFxUmZzbmNod3RkMGk3THR0ZlRmbjBROTU5TnphM0txdmJFYnRhdnpGbmdfYnFEWWVmLXFCSnFwYWJFb1E0Smc?oc=5",
-   "summary": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? Yahoo Finance",
-   "published": 1796849401,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796853073,
-   "id": "458f28953864f6bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "22813e33f0dc3656": {
    "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSXRmQlFRbWpCRmtDQjA4OG5fSmdTN0FnWmhyZmRKal9rcVNOQlkyaGJVb0xpbm5OQ25BRHhCYjhtM3JMVTdtNWs5LXZLRTFNSVZZaHpCWXJEU0RZX1FWNUlFY1c0ZDdZUk5Qb2o2N3ByUVE2LVBRTlpfZEdQZWJ1SXR3TTE2MVRMNS1DLXhmdjQxcTN5VWozTnhId0xKcTVEYzRvcUtnRkM0eVVtOFpma21UWjB1NmxELVdKSXpJdVB2a0dyMlZzTHRTMGdEUWM?oc=5",
@@ -1193,23 +933,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9fc2aeed0fb19d20": {
-   "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1rZVNGRGpJMGNlc0ZRbTRqR04zcnJXQmxEcF9vTDI2cnV1OHhUdHVOY01xa1JjSG1rQnlXUGFiTnF6MVVkRm5kQ0RwWU5ibm41VUdhVXVncVI0V1BhQ2ZmM2JsLS1ud3F4Nm4zVmVtc0RacnN4TFJsWS1LcjVZT3ZFcXRPWFI1?oc=5",
-   "summary": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 Nasdaq",
-   "published": 1796849400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796853687,
-   "id": "9fc2aeed0fb19d20",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9cba9625529bf31d": {
    "title": "Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC",
@@ -1915,28 +1638,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "53f869277bcf24b0": {
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0RIeU54VS1Zdm5IWGdaUUcyaHc5Tlhud01vMzJRbGFBeHZzbzhWTkhaZ2ZzbENSZktydGk5QzczYmw5V2ZXWTc1NlJtSnhiQ0h5b0Z1WVBwV3U0Z0ZPNmhEamU4dHVfQ0RzNkk3ZjBsWkM4ZTJ0amNheDlzSlBJOEx2T0VuSm9ZaTB4U3NTUUF3TFdK?oc=5",
-   "summary": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade Yahoo Tech",
-   "published": 1796849164,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796855469,
-   "id": "53f869277bcf24b0",
-   "score": -0.291,
-   "words": [
-    "upgrade",
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "d057dfd2ddb8434b": {
    "title": "Nvidia just filed its delayed quarterly financial report - Axios",
@@ -3614,23 +3315,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ba60feb4bc7ff875": {
-   "title": "Cathie Wood makes a surprising shift from Nvidia to AMD - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUNqLU5mOWpRRnhOV2VfRGtUYnN4OGJIRjNtbXNvVktEcndvZkkyMThESnJUZHVkZy0yZ1JNRlB3eTQ4MHJzRUxNUlBia0tWdExzbXJuZjB5bzR3bWJ0bG9FWk1nc05GN3ItUXBEUVc2amxOekJLZTFaR3dNWWNQalhfbGM4ZHdCRTAxclA1bzRVTXo1UEpSa3pQTjZwdmpuMHZXUXVHa0pFVlpWUkxrN1YyUDc2dw?oc=5",
-   "summary": "Cathie Wood makes a surprising shift from Nvidia to AMD TradingView",
-   "published": 1796848959,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796860891,
-   "id": "ba60feb4bc7ff875",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "94a261fed3d275ed": {
    "title": "Trump accuses Fed of ‘doing everything possible to kill’ the economy - Politico",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREduZkNJc29YNkUxU0RfcHhUblFrWHBVM0t0a3NWVkdCeHFlVzJYa2tpSWRjWkQzNFE1empBRUY2Q25MV1RtUFNlVlVyeDhMTllJTnV5UkZqSHJ4WWhsLVZwOFRLR0NCVGEzSzR1Y2dWUGV5S1JxdUZZNzB3aWxNNzlLYkFNNFdmb08tMTlGYW1xd1BLMjBFY05abTUzUHV5cXJ4NVo1Y1gxdjFpYTBNcFpYZmVHR3M?oc=5",
@@ -4364,25 +4048,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6d358ec8eda73dc5": {
-   "title": "Polymarket’s $1B Funding Round Faces Delays Amid Regulatory Risks, FT Reports - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qY3BIbjUwWmZaeV9lMTliejJKa3prZ0NZcS1FdUtWcnpsMWJJc2h3NkdESFB6V2FWMFJKZGhaQ1RWQjFPQ2wwdjhPTVFaN25abkpqOUdMWnd0NjJmWnVZZGxBLTZPNVNfMnRKQXBFUWFad2NpVzNjUw?oc=5",
-   "summary": "Polymarket’s $1B Funding Round Faces Delays Amid Regulatory Risks, FT Reports Crypto Economy",
-   "published": 1796849130,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796864480,
-   "id": "6d358ec8eda73dc5",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a4faa86cf3b29942": {
    "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock - Yahoo Finance",
@@ -5760,25 +5425,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "dc85187a10aeb49d": {
-   "title": "GameStop makes a stunning $328 million U-turn on Bitcoin - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcEZUODF2SnhlM0xTS0xHXzA3NG5sc0JrR2VvVE5LR3VmLXh3b25hVGg5VUFaTlpCVHFNWDVFcEY0MVBTQS1KQnF4OVVMYldCakFHWDQ4amxOc0xYV3ZjQkNMYjlKeGVvZ0hHX21UYkd4dnpJSEctNGtVbXlidm5LaFpZMGt2S2Z1emtTbldvSDdjSDNYMEhBdkdIS2o4UUVvcmc?oc=5",
-   "summary": "GameStop makes a stunning $328 million U-turn on Bitcoin Yahoo Finance",
-   "published": 1796848921,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796874057,
-   "id": "dc85187a10aeb49d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "026843dbf18e8cc9": {
    "title": "Bitcoin falls back below $50k as post-Fed rebound stalls - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVk2Q3RZRHRuNUU0OXRMS3F2VGpubVkzbUdnbGY0RG9jdHNBSkN3X1hmY2h1aHpoWGJjT3NJRGpaREp6NXV1a01Zc2l3NjRVYmxsRldJcmRSY2hDS1g2aFJvS2R6V090ZVlHTGk0ZWxJRlktbWF2RHFleWtJOGVfMW5EcXRqazc5TnpvQlU5ZmZWSnJxUXEyLWhfS1lmdE5nc05mcWg2QjdYOFpLNTdaQ0dpMA?oc=5",
@@ -5816,27 +5462,6 @@
     "ADA"
    ],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "40404149cab7ae70": {
-   "title": "Bitcoin Falls 3% After Fed Decision: Will Inflation Data Test $48,000? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHBBQXBHekRwRzdneHE2LTBEN3ZyUlYwMHVLTGh1ZUdkM1RlY0E5SURCUXlaRTB5TlFLWGdxSXhmZVZJbmRIVmRkazAtSjNCS0JBTWl1aDhQZ3l3Sk1PNzlMdWFPNGg0NGdwS3ZSUGlaeFlxZ251WWZMMlJGamVDazUtLXNVUktmU1M3bnhzUVpaQl9vV1JkRHhJNXZwQ2xMZ2Y3WG9CQQ?oc=5",
-   "summary": "Bitcoin Falls 3% After Fed Decision: Will Inflation Data Test $48,000? Koin Bülteni",
-   "published": 1796849119,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796874057,
-   "id": "40404149cab7ae70",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -30135,7 +29760,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "6a1a49b60fb5a20a": {
    "title": "Nvidia stock price continues to drop, wiping out gains from Huang's return - CBS News",
@@ -33822,7 +33447,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "1a616026963a1c8a": {
    "title": "Institutions shed Bitcoin and Ethereum amid market slump and quantum fears - FXStreet",
@@ -35482,7 +35107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "65e2a9362a28efd6": {
    "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading - Cryptonews.net",
@@ -36434,7 +36059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a4f2af06b6b9943b": {
    "title": "Ethereum L2 Fhenix Temporarily Takes Platform Offline After Malicious Ciphertext Incident - TradingView",
@@ -37674,7 +37299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "68ac63f90e4d2a7b": {
    "title": "LINK Says Its AI Tool Cuts Prediction Market Payouts From Hours to Minutes - CryptoDaily",
@@ -38961,7 +38586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c2d3c2d41d5e6749": {
    "title": "How Risky Is Nvidia Stock Right Now? - The Motley Fool",
@@ -41985,7 +41610,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c197bd6cbc3ccea6": {
    "title": "XRP’s Price Hinges On The FED & a Stronger Yen - DailyCoin",
@@ -43765,7 +43390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e38d6d556364bd4f": {
    "title": "Nvidia's role as AI cash daddy is in doubt - Axios",
@@ -46052,7 +45677,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2cee28da4f2baa54": {
    "title": "Crypto market December 11, 2026: Bitcoin after the Fed hike - CryptoTicker.io",
@@ -47340,7 +46965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "3ca2589ed7a2dc6d": {
    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -47680,7 +47305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8865879429031512": {
    "title": "Is Saylor's Bitcoin Machine Breaking? MSTR Dives 8% in Market Rout - Bitcoin News",
@@ -49518,7 +49143,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "d52834fe5207ed45": {
    "title": "GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been? - Yahoo Finance",
@@ -51818,7 +51443,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a5abd63fe612f676": {
    "title": "What's behind Litecoin's latest 5.4% price surge? - Traders Union",
@@ -52706,7 +52331,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b567988bbf0da2ec": {
    "title": "Chainlink's Nazarov Says Quantum Panic Has It Backwards: Banks, Not Blockchains, Will Break First - BigGo Finance",
@@ -54158,7 +53783,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "31fe06af1fc178d8": {
    "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
@@ -54507,7 +54132,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "893eaef4f674cdcc": {
    "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
@@ -55500,7 +55125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "ac261d2c523e4594": {
    "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers - The New York Times",
@@ -55950,7 +55575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "75a4f2d28e10c353": {
    "title": "BlackRock Sees a $319 Trillion Opportunity Coming to Crypto - BeInCrypto",
@@ -55990,7 +55615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "093b8735e652a732": {
    "title": "5 reasons investors are freaking out about AI and fleeing stocks - CBS News",
@@ -56433,7 +56058,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "3a12b0053cc89b10": {
    "title": "SA Asks: Is Nvidia's stock a buy right now? - TradingView",
@@ -56740,7 +56365,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4a7c766f816679d3": {
    "title": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now - Yahoo Finance",
@@ -57098,7 +56723,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a0c913b6d55aed02": {
    "title": "Waller Says Tokenization Still Depends on Trust and Governance - www.tokenpost.com",
@@ -57171,6 +56796,290 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "946d1f1c4f0b03dd": {
+   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+   "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+   "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
+   "published": 1797021780,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797022287,
+   "id": "946d1f1c4f0b03dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02574a9c6842a539": {
+   "title": "Ethereum’s rebound faces key resistance as daily downtrend holds - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DZ2twZGJMUlBpcFVKT0JHMzRBV2lXVklFdnBSMVBnLTRYcUtwbkc3OU04aDhPWlVRLWVnWWo2YXIwV3BheGZZbGg3a3d6Vzg1TC1hdVlSRVI0dw?oc=5",
+   "summary": "Ethereum’s rebound faces key resistance as daily downtrend holds Cryptonews.net",
+   "published": 1797021857,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797022287,
+   "id": "02574a9c6842a539",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9bd499e5d4e0163": {
+   "title": "Solana’s rebound faces a $58.96 resistance test as trend stays bearish - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aU293ZjdONlBWcHBNOEZPem5XRFBrbzJzS3BSZDdfWGdhUmU5emRMeWQ1dzh3TEdxaTFMb1c2eDJBX01zcXNXTlNVVXZaTlJZNGh0NkZJUXhxVXM?oc=5",
+   "summary": "Solana’s rebound faces a $58.96 resistance test as trend stays bearish Cryptonews.net",
+   "published": 1797021903,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797022287,
+   "id": "d9bd499e5d4e0163",
+   "score": -0.149,
+   "words": [
+    "bearish",
+    "rebound"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "891b9bfa57b94ef7": {
+   "title": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLW5JdFExc3N4dTVQMEkxZTVTeWNFS09YelhaWFFudm90WXRjb2dBSUt3Mnp4S3pqMzJWeUdnVk9fbC1Nbk0zaVQ0U3BlZmc0MDE1alktZFNUZ2RQTjE3NTJZckNUQzhSRHZQdXBJd0dPSXpaN1lvdWJTbC1JRGd3c2hhbVExSEsyQUM5NnNHcUVYcjZvWnBCSlpqSFdEc2EtN3RGWmlSZDF1RTBBSkNiN085TjJMVzRqaEg3UVgwT2V5RHdKaEU1aUZVMFFROExWUl9HVTdndlF2Q3c?oc=5",
+   "summary": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? The Globe and Mail",
+   "published": 1797018759,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797022287,
+   "id": "891b9bfa57b94ef7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "541b4f3928faefc6": {
+   "title": "Cardano (ADA) Validators at 2,060, 6th on Chainspect Nakamoto Ranking - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zVXJZUVdOZ2VlSDlXcTVDeHRUUXM5VXlZdHpIdzFhNl9EXzZBVUR2aTFWYVhqS3A0dzRxM00tbGpjSFdKcTlCYy1ZUEVlME5WeFlUNUR0THRsZw?oc=5",
+   "summary": "Cardano (ADA) Validators at 2,060, 6th on Chainspect Nakamoto Ranking Cryptonews.net",
+   "published": 1797021945,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797022287,
+   "id": "541b4f3928faefc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "35283edb2b7aa62b": {
+   "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQVXlVSXJ6RnlwR0lUd3FRMXNHdE9tenFsSXVHbzlNdENlODNNN0ZsLXptbUV6WnBsUEplUXpGRWYyYzV0bjRvQ0locUlXMFBTczJzWi1qcE1KZG4zVXNtbloxX1BTUUZCUFJQdU50bDNsMlh6YjdZYTYzTk1CX1FOdDM5NGFKRkhsZHlJY1VIODJoRG1aQTBqOWU0V1pzbzFBSTROeU11Y1N0amdDZUhMM1FRT0VwZ2gzQ3hEa0VBcjdpZ09laXMxRVBmY0Z2Wk5lQ1VjSTZwT3FwTHIwWjNzcjhRaHl5MDJmN3p4WmxkVUJMeWpSVGJsOXN6Mnd6MXpEeGVTaU5SUzRkMExtb092aWd6YlQ5b0Q3ZGhuVHczeWNpTDEtbGpGMVhPSHpHU1BJSVNRRlVGeGctQm42WmhkSWNCNm5uLVppelpKZllZYlVfdDBJWXNvZHNhUQ?oc=5",
+   "summary": "ChainLink (LINK) Price Today | Quotes & News Moomoo",
+   "published": 1797015385,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797022287,
+   "id": "35283edb2b7aa62b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "270b8c4536a72e6a": {
+   "title": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUlNFQkJULXdSNHI3QlFqbzNXTk9QMmNENE9hcGh4dnZSa0ZyV2xqNGJuQ1ZhVmxSbTI1SlVIYkZkVlQ0SUE4bWVaQzJWSEZxblVQS3g0d3dZeTB4ajNpZm84dFFpRE9BZjdxS1p1ejZpVEd6cGFRb09Xa0dKaFVDekRoSlQxdTJhV1ZHX2dOMm9XZDExYTJpN0g4MVpEelIyUWFyZTNJZHJkSk0?oc=5",
+   "summary": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip PrimeXBT",
+   "published": 1797019328,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797022287,
+   "id": "270b8c4536a72e6a",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8600a4558d347a97": {
+   "title": "Crypto Brief - Lowenstein Crypto Newsletter - December 10, 2026 - JD Supra",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjaEFOVEJkQlJMRFBFZHNBYzhCWE52dnZTRHpZektsOTJuX1puU3o1UmlsY3VBNUMtYWxoTnZwS2xXcWlMZ1ItSmtqcHNRX1N2aHJHSjZDeXh4V0tycERqWld2ZTZ6ZkxDWlRlV2h1VXhweDY4NVdZTFd3VDlDUQ?oc=5",
+   "summary": "Crypto Brief - Lowenstein Crypto Newsletter - December 10, 2026 JD Supra",
+   "published": 1797022138,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797022287,
+   "id": "8600a4558d347a97",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a8f8263db71e20b": {
+   "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNXhvVUlibi1qamVmSXVPUTlkMXQ1LTY1SFFIenBTalFlNEFlS0x1WkVvV1BlOEY2VjFsVm5RRWRVZmh3MkNnLXNDQlVUdHR0ZkxHSzZhTjNOUEdQMGhEMEdMVk8tT1JZRnlfdE5USUtuTFJ0RHZueFFoT2psZ1FjbVhYakc5N2tuLXhjRmFRZkg5dHhyOXlQVDBtR2VVRXBRWmtzODBkS0pQckdibGQ3ZmEyNi1Dek0?oc=5",
+   "summary": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. Nasdaq",
+   "published": 1797021420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797022287,
+   "id": "4a8f8263db71e20b",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "251da3b36c54c65c": {
+   "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhZSnBrYWFhc3FfZkt6WWJXa1pheUV5NVZpVGZOSnRIS2M0MGpDTlUxMUg4MFVnU3h6OGkySW8xbDI3VE5OdWxjWGRXcF9iRkNQVUdXTGNIbWtsU2JxSVBmaGlrZHplLUtiQnVIS1NDbTNINjhnTHdkZTNlRHhPRnhwZTdLNkRLZG11bmNUR0U4OWZQNXBj?oc=5",
+   "summary": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case Yahoo Finance",
+   "published": 1797020400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797022287,
+   "id": "251da3b36c54c65c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "370569e2a0150c9c": {
+   "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQlJzclVuQ21NRHFXYmdpZUhOOEY0ZWRzcXV6X2FnR1ZwV3A0aEV1bHNnOUNXZnJUQUxfUU5LM3luNXdVZmFKSEI2R01odXgtajVUdXpHRUtjMGtCV3I4cWMxcy1xZ0lrTVp5cXNWVTJfNVhFOWVWWEhrV3RzT0FzTWxPd1JaQmQwTlR1RV9JTXhUdDhLUldBNXplcDVlOTVjaHdHRV9mWVl1QkJYdE5oZ0NYajEtVUhaZEhpVlZZX0cxLVR5YXAtc0pJUkVvWlhCMXpUUkJTZUhfMUdqNDVwWm1pTk1vZTY3amNjc1BTMVpGbWJiZGFkREdPWEE5YWlucmNmUE14SQ?oc=5",
+   "summary": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside TIKR.com",
+   "published": 1797019390,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797022287,
+   "id": "370569e2a0150c9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63074afc06a7540e": {
+   "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZDJ0eUd4T0FkZTl1OGxBaUR2Z2x2NVMtcGZKNWk4YkdpYl91emNvbzBwWlphaXJyeHZVR0FYSzlDUG9PR1gwMmJXRk5FRjJfTEJ1Rk52UjItUk13UkY3WjNLMkVSWjd3WjJNal90ekxGVjlJaFZob2xEZC15aF9tOU5KNUktM3FyYzk3VXZyRktIX3JOS1JqWE9DX1NEdGdsU2tMRWdLUFlEU2JXY3NmMEFWMnBvVjJnUG5tVmNYZFh2b0NaOGxhbGhxOFdYblVGX1ZhckpDUXVEUzNq?oc=5",
+   "summary": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case The Globe and Mail",
+   "published": 1797020422,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797022287,
+   "id": "63074afc06a7540e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ab2be349d18d6f17": {
+   "title": "Fed supports rate increase to end year - Springfield Business Journal",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uYV9RcThTdW83UlBzd1B4NG9yX3RrekIzVE5sU2xYbnRkUk80X0o5VGtrRExjcWl4d2NIRjJhWVBEVlFMN095Sjd0QVV6blVoUEtzNlNTVWF0X1pJaGFtWGFocXRfNndjVjhzY0FrZXlPUmdqdFBJ?oc=5",
+   "summary": "Fed supports rate increase to end year Springfield Business Journal",
+   "published": 1797021746,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797022287,
+   "id": "ab2be349d18d6f17",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ef3f037871bef5e": {
+   "title": "XRP falls 3.1% as Fed rate hike and tech sell-off weigh on crypto - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjdPdGx5ZlI2TkdoT29kTFVNeWN6SFRLamRUaW43NnZLcU9tUFYwXzZuUVVJY2lSUG5GTUFKNlJMQ1RxVFhlMGcycWtXejRCam5Zd1EtM0l3NEIxRk52dTFyYkJ3N2RTdDA0UnFPVTF4aGhBeUxlNVVwaWV6cm5xYm1oQ29OenZNNU9DYjNaa3VvQ25lN1E?oc=5",
+   "summary": "XRP falls 3.1% as Fed rate hike and tech sell-off weigh on crypto PrimeXBT",
+   "published": 1797019330,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797022287,
+   "id": "6ef3f037871bef5e",
+   "score": -0.994,
+   "words": [
+    "falls",
+    "rate hike",
+    "sell-off"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f82c3ef198b7f5a7": {
+   "title": "Fed policymakers express concerns about inflation path - Durham Herald Sun",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWMtaGt4ak4xZU5iUkt6YXRqVFBSTmFWQWpwTlZfSDlVcXlEa0xTQ2sxYXRMXzAxMWRmYjVRTU5iMXFfNG1fZUFkODhlbXBGR2Q5RDZkZ1htTk9WVHc3WXlSd1dmR1ZjeE9XcVp3?oc=5",
+   "summary": "Fed policymakers express concerns about inflation path Durham Herald Sun",
+   "published": 1797012240,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797022287,
+   "id": "f82c3ef198b7f5a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
