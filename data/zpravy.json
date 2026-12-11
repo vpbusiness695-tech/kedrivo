@@ -1,81 +1,5 @@
 {
  "articles": {
-  "0d18863f3687b6ec": {
-   "title": "An unidentified whale withdrew 141,900 LINK, va... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV0tJYmZYaTd1cklfeWJlVEtjWjd2ZXo1eTR5dkJfcndYZFUxcHNWX2VxSTNORnR2Z3BBcmZzeTFuZjVpUG5OemJ1MkljRGs4bXA2VGp1a1JvYmlObUlqN29JYmdiMWFGMTlzMEN2aW1oSDBaZFpMZjNNV0RNZjFmRldaMHVzZFJSbU1DUw?oc=5",
-   "summary": "An unidentified whale withdrew 141,900 LINK, va... Pluang",
-   "published": 1796783131,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796783471,
-   "id": "0d18863f3687b6ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6473e0e7a37f6982": {
-   "title": "A whale withdrew 141,929 LINK worth about $1.03 million from Coinbase on Dec. 9. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFEyYmhSeUMtWkhCZUhYaVM1VnF3b2lra25UTDllZjRBTGs3a1VuVlZROWlqcExLNWc1cUswTXlsNjlOU1BEZm9MLXNVWnE0eTU4ckxueXZuejAtZGJZTlZpSEtLUUd4LW9CZHpPV0l1WEk0WXhja0hXMVloRF9DbTRNSXkwOWZO?oc=5",
-   "summary": "A whale withdrew 141,929 LINK worth about $1.03 million from Coinbase on Dec. 9. Pluang",
-   "published": 1796783132,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796783471,
-   "id": "6473e0e7a37f6982",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a1a2e1f53a3d04b": {
-   "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUm5zMjJYYmhNUW5EdExidEx0M2VxbkRXTGhDT2tUclJXb0pnQnJidTZGdFlURlNwNEVDblgxYkZZd2lQWkhFdnhqV2lHRk0zQXgyamZDN0hIZEpkQ1lhZS1XbFlqTFNGR09ZSTBRdXZubWxNQ2dLem11aENma3JSeUx1a2FlVk9LNFB3TjdTdC1VSTh3anhIckl3WFZveVI5cHo1VGZBcEVZeW1oWXQtWkM5RVFIaExyOUllSmFVSW1wZUtQc0liVGdZYmVnR0VzTE5Cd1BCc1E4ODNuNGfSAdgBQVVfeXFMTThwUUhUbXd2N28tTlpBR1A5NzR6MHN4VUtoUWgzU1p1Vkt6ZkRDLUFrR3E0VVphN1Azdl9tUlVJcWdONmV4THBBb011dk5uaGFDSWNrbjY5NWNsRF9OTmhQT3hZT0xqRkIzMEtrNHVXUEdTeHQtRmFVR2dXd25ldVRMUVBKT1ZjV0lIUy0wb3hKVlJuMW96aVJRWG5VUEJyYVRVNmthTDA0TUc0UjV2Zkl4OWhfYV9yREdhbW02RURGVnN5eXlIWnBrbGlSRjByY1lPQ2V0QkxJ?oc=5",
-   "summary": "Ethereum Foundation targets early 2027 for quantum security upgrade The Economic Times",
-   "published": 1796783343,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796784055,
-   "id": "7a1a2e1f53a3d04b",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "8e63023f09ef327d": {
-   "title": "Indian shares set for positive start ahead of Fed rate decision - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
-   "summary": "Indian shares set for positive start ahead of Fed rate decision Reuters",
-   "published": 1796783058,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796784055,
-   "id": "8e63023f09ef327d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "1ecce479cf5b60d5": {
    "title": "GameStop Sells Entire Bitcoin Holdings, Exiting With $330 Million Before Crash - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lMkZWWm15aVJzLTBNN0w1a2s1S1B6ZFBIb1pqcmNtTFgwelRacWxmSG5LR0lkeXdMb1hjNktOd2dQYWJSNUgzYXJSMjJHdE5MamdFRWx6OVhERl9IeC1OQ1RxdXlqbzM2UHloTC03OU80VWpEQmc?oc=5",
@@ -149,44 +73,6 @@
     "launches"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2f517ea10bfd0965": {
-   "title": "Crypto Networks Add Post-Quantum Security Tests and Upgrade Plans - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PMVpVWmw5LWhNZVZzWXVDVXdVVzBZeHU1YWE3c2lFU29KbVZOSFg4MUVsejVac3RKYk5LVElPZVctODczS0VTWTVMRVVUYWpyQzVBc1ZpVWpVTm8?oc=5",
-   "summary": "Crypto Networks Add Post-Quantum Security Tests and Upgrade Plans www.tokenpost.com",
-   "published": 1796783400,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796785135,
-   "id": "2f517ea10bfd0965",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a559df93062aa530": {
-   "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGVTMjEtQmk1ZVpJeFE5QTQzNXBBNy0zQWg1NEVEa0dzcjdGcnFxN20xQzZpQ0E5Rm5scFdHU3N5ekZKc1prWWVOOVU3WmlBSjg4N19uS3JvS0poTlpFd2NqM2FHZ1NZcmQyd1JRczlYOVA5ZnFlTmppUUFxcHU1SjhvTlloVHYyVlZzWXpndDFXMDcyTE5XcGItamw?oc=5",
-   "summary": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan Yahoo Finance",
-   "published": 1796783400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796785862,
-   "id": "a559df93062aa530",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -288,26 +174,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7bfbdf8ce4ad26ab": {
-   "title": "Bitget UEX Daily Report | Federal Reserve to Announce Interest Rate Decision Tonight; Synopsys Shares Rise About 7% After Earnings Report; SEC Plans to Update Crypto Asset Broker Rules (December 9, 2026) - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQakhJNmtsT1JjSlBRVFBmWUlsS3JINW5TX3FTQ0k2TjdhR2hoMWEwOXRTc3dlS2Q0SHNQalFIazBybkR1eXA1SGJsR2tvWWR3VUplenZSeTltUV9QZ0VTb25vNWxhc1BSZzJmTmZIWi1Gamk4S2tfZTB1QnVGc2lUNDB4SXYxT2diY1F6bTducWU5WEtEejZ2b1dmNmotX3FtQVhncTRKQXF3ZlBfbGtoazcwcGVzcm10SGRxZEZWMDlFZHNMbnl6d0ZONXBUbGs0NU90YnZLdGxCMzhVSnYxeF9lZjg0S1BiWE5uZm9HWnRKbDN5bkZjQW5lNUpQWURrQkhiMDJ6WHFEa3VrNzd2bUU3a2I1WWVhYlJoWVdqUnRRNDdVRUdPUTVjLUVraHIzcFZsc0xmelZ0eGowclQzSTdMZ04wY0NUSzRSZlNfUnhpME1YLUNRaVF1bWxSVDdDY09kUlpNTTlXQWtqaFE?oc=5",
-   "summary": "Bitget UEX Daily Report | Federal Reserve to Announce Interest Rate Decision Tonight; Synopsys Shares Rise About 7% After Earnings Report; SEC Plans to Update Crypto Asset Broker Rules (December 9, 2026) WEEX",
-   "published": 1796783171,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796786461,
-   "id": "7bfbdf8ce4ad26ab",
-   "score": 0.716,
-   "words": [
-    "reserve",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "a50abe88e520b189": {
    "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
@@ -1166,27 +1032,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "4c2708393839de45": {
-   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByTFpJNjNuRjJWRDQ1SS1VRDZDdXJkREpHbEVJRnlmMlpWUWdSWTVRQ1I0N29oRWZpRUwxQ3F0ZTBfNHNueE40U242OWFGZ1h3cWE4eG1PR3c5QXRsSnZ1MWU3SUdkUzJiYklZ?oc=5",
-   "summary": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout BeInCrypto",
-   "published": 1796783400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796791860,
-   "id": "4c2708393839de45",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "71ced03e1cba8694": {
    "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
@@ -30020,23 +29865,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "55735e6a6c5a6e67": {
-   "title": "South Korean Tax Tribunal Rules Overseas Crypto Foundation Owes Tax - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uUHlGaHhMeHFKS2R1R19KNkVBX250NUNEaWIwcU9DRFlUT0dBci1HcGdXRVBlNVdtSzNUNEpQdE9MdldHdlkyRUVETzZJdllibjNNdlA3aGgwNGc?oc=5",
-   "summary": "South Korean Tax Tribunal Rules Overseas Crypto Foundation Owes Tax TOKENPOST",
-   "published": 1796783460,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796865660,
-   "id": "55735e6a6c5a6e67",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e87f6ff48735ceec": {
    "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck9uU2h4ZWVxRkRURm5kekFES0ZkbHRQcTFGbWVma1hVMGtsRF9SUUhxT3J4SDlGRm9IUnNUM2QxRDl0d3B2VWk2UVE2SGVIeXc1NEpuSFhMLWpNek4zcTF5TWNaTnRRMUFTWWJodEMzajdVVGNrODM2Vk9LRmFLRw?oc=5",
@@ -38404,7 +38232,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d0b6c695be239451": {
    "title": "Trendy na CoinGecko: Bitcoin (BTC), Pudgy Penguins (PENGU), Lighter (LIT), Algorand (ALGO), Monero (XMR), Ethereum (ETH), Starknet (STRK)",
@@ -40071,7 +39899,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d9b55c260268b029": {
    "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -43108,7 +42936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "43502da3ec37a1c8": {
    "title": "Introducing Chainlink for Prediction Markets: Quickly Launch Fast & Accurate Markets for a Fraction of the Cost - Chainlink",
@@ -43893,7 +43721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "4cd423cd499852f2": {
    "title": "Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask - Yahoo Finance",
@@ -52178,7 +52006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "1ff3007aac8f0db5": {
    "title": "Here’s what the latest Fed rate hike means for mortgage brokers - Mortgage Professional America",
@@ -53915,7 +53743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "7223f30a80aa3534": {
    "title": "Litecoin Holds Near $35.70 as LitVM Testnet Tops 22 Million Wallets and Charts Still Point Lower - BigGo Finance",
@@ -54137,7 +53965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9ff9b10e35148b83": {
    "title": "Bitcoin Fell 10% During Two Trump-Era Shutdowns: Is Another Sell-Off Coming? - Benzinga",
@@ -54424,7 +54252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "99bc1175f03f47c3": {
    "title": "DDSC has adopted Chainlink tools to publish sta... - Pluang",
@@ -56971,7 +56799,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6a1a49b60fb5a20a": {
    "title": "Nvidia stock price continues to drop, wiping out gains from Huang's return - CBS News",
@@ -57818,7 +57646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "0af9977629f016dd": {
    "title": "Convert 1000 USD (United States Dollar) to LINK (Chainlink) - Bybit",
@@ -58236,7 +58064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "2c9b565b3cfe8cca": {
    "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Globe and Mail",
@@ -60386,6 +60214,82 @@
    "words": [],
    "coins": [
     "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f6795d9d8b49b985": {
+   "title": "South Korea’s KOSPI Falls as Much as 4.6% as Chip Stocks Slide",
+   "link": "https://thedefiant.io/frontier/markets/south-korea-s-kospi-falls-as-much-as-4-6-as-chip-stocks-slide",
+   "summary": "Samsung Electronics and SK Hynix fell more than the benchmark in morning trading after Nvidia and the Nasdaq sank on Wall Street.",
+   "published": 1796956084,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796956272,
+   "id": "f6795d9d8b49b985",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6503c6ba6d5acb5c": {
+   "title": "Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkZ6Wko0RWh6ZllHdTU3UnllUjY1Sms5aFdXeElTcnl2OVJJTndiYXJ4VEpQSXJZX1JOUU8wQ2YxSHZRdUZyRU9oal9kQ2MwYkRGdWRjRFZYWVNiVTBxbHlielVYWng3ZVoyTHAyaXBHX1J2VnBHYWxYcU03X003ZWctazdWNnQyQTI4cUVsSTVmZGVnR3ZYZDIzYw?oc=5",
+   "summary": "Bitcoin Is Headed for Its First Back-to-Back Losing Years. What Comes Next? Yahoo Finance",
+   "published": 1796933638,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796956272,
+   "id": "6503c6ba6d5acb5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "353690b6fc7cbb11": {
+   "title": "Ripple's RLUSD tops 3 billion dollars in market cap, targets role as XRP Ledger's main dollar by 2027 - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHkzaWt5clQ0QXl5TGhqcl9PSTJValYyajBvcUxkeE00SThZVk9aMmdiNUE4UDlxaXFHMlpCWGV3Z1h1WDNDWEpFOUx0My0tLUoyR2duVzZWZjdxRTZ5TzNhd1dTVlRrVW5GTlNhS1o5czlJMVZhc0g1NmxQeUdZT01EYmo3NXJ4b1pkdnlETU1LSVZCLVQxVkt3Zm9LanBqYmJqanFWSm85RlhVblg5Nkc3eUVScHRy?oc=5",
+   "summary": "Ripple's RLUSD tops 3 billion dollars in market cap, targets role as XRP Ledger's main dollar by 2027 디지털투데이",
+   "published": 1796954769,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796956272,
+   "id": "353690b6fc7cbb11",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e806659dcccdd1f7": {
+   "title": "Chainlink Price Today: Live LINK Price in USD and EUR - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wTmtacC1KUXVrQkJVNVk2amtLYlpuWm1JZ2hmRDFseTAtN3FZRzJkMWFGYkc3d1N0eWYyM2k1NFl3QnRZMFJuc244b0FTNVd1THRJTzV3?oc=5",
+   "summary": "Chainlink Price Today: Live LINK Price in USD and EUR CryptoTicker.io",
+   "published": 1796951246,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796956272,
+   "id": "e806659dcccdd1f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
    ],
    "macro": false,
    "crypto": true,
