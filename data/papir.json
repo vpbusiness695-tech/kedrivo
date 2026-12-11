@@ -16,15 +16,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1796983281,
+   "checked": 1796983865,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.36,
-   "last_price": 0.7828,
+   "unrealized": 0.79,
+   "last_price": 0.7833,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 9.97,
    "notional": 804.11,
    "entry_ts": 1796953869,
-   "checked": 1796983281,
+   "checked": 1796983865,
    "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.17,
-   "last_price": 0.04739,
+   "unrealized": -3.38,
+   "last_price": 0.04752,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -3918,14 +3918,14 @@
   ],
   [
    1796980865,
-   2034.75
+   2031.97
   ]
  ],
  "next_id": 50,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796983281,
-  2034.75
+  1796983865,
+  2031.97
  ]
 }
