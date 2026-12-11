@@ -1,105 +1,5 @@
 {
  "articles": {
-  "2886c039be006519": {
-   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
-   "published": 1796806599,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796806902,
-   "id": "2886c039be006519",
-   "score": -0.537,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "20e1b6051124845b": {
-   "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
-   "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
-   "published": 1796806865,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796806902,
-   "id": "20e1b6051124845b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "75a3c514eae2f087": {
-   "title": "Bitcoin Treasury Firms Are Turning Into Sellers - www.blockhead.co",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWdEeFk2S0p4RnNoZVJwbWY2M1BXV0dabm0tak1UMjNBNUp4ZlQyQ3FyalUtSll6QXh0OGlod2lHZ1pPWDZ5WkMxM3ZlZ01IWWl2UGdCVnEwRUtsTkRQX1VoenNfRTM5U2Y2SWJWXzZXS19uZWVDaG1fQ21ORFd4THNNU3VRWmhfZGY5MA?oc=5",
-   "summary": "Bitcoin Treasury Firms Are Turning Into Sellers www.blockhead.co",
-   "published": 1796806687,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796807459,
-   "id": "75a3c514eae2f087",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d8ae67f94c87aea": {
-   "title": "Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdTlLSGNoMGF1ZDdDc0hKcjBhVTZIM294RXdFSEpvTWVROTJ5SHJtTkFldjM5ei1COHJKRnZiNDMyOXRVdjVJS1pYS3h0NmNQSUNqZ1dia2duQmJtRG1JaVNWXzkzM1R2Q3M0NlVSNFl6TEVoWlJmM3V6b3ZnaERCeG56MmV2N0J1Q0lyLW1XQUNKNFZfSng0V3NSWmVXUXVQWlE?oc=5",
-   "summary": "Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks The Block",
-   "published": 1796806860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796807459,
-   "id": "3d8ae67f94c87aea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "75f40b80e66c0d37": {
-   "title": "Ethereum Post-Quantum Testnet Launches With 65K Validators - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeFQxY3dFZW1peldYckxvTnlqMUxYLURNSFNWQTBFMkl0aHpfM1YtdF9nbFhLOUU2S2t2X0JESzk5WVRGdmFTUVlBc2RUbnJ5SHpfN0tYNWRpLTRCdVdpMUNhSDZhdEpqZmVCZmlFUC1KZGctcGZnWXpRdVNzRDhNUkNrcG5FSkx5Tks1NkxDUzBtbDN2bjYyNXE3UHYtRUIxT2tZRVhZem81RlM3bmJMTXZJbzdpTW1QSk1MODI0VldfZFl6TkZDREpn?oc=5",
-   "summary": "Ethereum Post-Quantum Testnet Launches With 65K Validators Bitcoin Foundation",
-   "published": 1796806309,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796807459,
-   "id": "75f40b80e66c0d37",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f07c7510d6b83f0a": {
    "title": "XRP price at Dec 9, 2026 at 5am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaG5IZVN2bzhOV04wYUVoN1c2V3dHRUhBUVZNMDUzSHhtdEY0cEdUVlMyY0dXd2I0b2I3VjkwQURvVzlUT3hGTVdSb0RyQ05wTXFJNU9felgzb09IaThvR3lBdGFEa25RSGlhVTl0TTQyeXdfRDNpVUFRdVhpVWxZclJCNjgxSDJ6SElVNlAtRS1nbzlMUkQwLW12WFllVUpDaC1UU3FMNndVMklq?oc=5",
@@ -118,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 11
-  },
-  "e4f9128766809333": {
-   "title": "What a Fed rate hike could mean for your savings and credit card balance - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWxsTW1tZ19wU0dacmctcUVETDRxZXQzU3Q0aHpKOFNpLXRidk9oWmxoOWZUamhGbEltU01LSmxVdDVuS0VUMUpSc3ZTLWNWTW1kNkZmZHZHampEMEpnejZqTW1wMkdZcV9hZm43aF8zampoTlZGV2UzakNmVkZHRjNKSmZvLUZyaDhzRlNzTU5zMGs2WDcxbmV1MlJMUHkyRU9DZEV5MUdWQmQweGZWVg?oc=5",
-   "summary": "What a Fed rate hike could mean for your savings and credit card balance Invezz",
-   "published": 1796806301,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796807459,
-   "id": "e4f9128766809333",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "f023491f3ba0d717": {
    "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
@@ -480,27 +361,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f5eba605e5257ce2": {
-   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY1lGakR4a1dMc0tRMjlnOEFPcjRIVWNxSDlJOTZObk5VOVViRkotSWdYWFB5TUUzSjBWNm1MdmlrUXBqM0dvdkVyME5BbUU4UjZUR2htLTBnOHBmM0c0dUV0RVBGYTJWcTNtMklWWERST091Qm5QRTlmOUJxTnFLeVJLMTZpR1IyczVfUExXcWxKU3BsZl9XTkM3SjVPR2I3QTUzQ2ZrNFFVWUNxVU5GTGI5V0xmcnhJNkRRam42dGhYRC16NjRDRGF0Y0c?oc=5",
-   "summary": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security TradingView",
-   "published": 1796806599,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796809254,
-   "id": "f5eba605e5257ce2",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "75c7b6329461c7e9": {
    "title": "Solana-based Proto raises $5M to bring leveraged trading to prediction markets - Crypto News",
@@ -31329,7 +31189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -31553,7 +31413,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -33963,7 +33823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -44488,7 +44348,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -47364,7 +47224,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d961d081fc051500": {
    "title": "Nvidia is a critical stock in our growth portfolio, says Strategy Asset's Tom Hulick - CNBC",
@@ -50322,7 +50182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ad0c214f25237b05": {
    "title": "Buterin Pushes to Strip Ethereum's Next Big Upgrade Down to Its Security Core - BigGo Finance",
@@ -53117,7 +52977,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3af1f37f2b4abd3b": {
    "title": "Michael Saylor: A FINAL Warning to Everybody Holding Bitcoin - Howl.Link",
@@ -53267,7 +53127,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9a9cac8c35b4f536": {
    "title": "Strike To Supercharge Liquidity! Frederik: \"I Remain Positive About The Future Of Cardano And $ADA.\" - Howl.Link",
@@ -55413,7 +55273,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "560d8e9eb35948d9": {
    "title": "Nvidia: The Dark Days Are Over (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
@@ -56177,7 +56037,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "75913701bd0adaf8": {
    "title": "Trump Fed Is Killing the Market Post: Dow Falls 1,587 Points - CoinGabbar",
@@ -57039,7 +56899,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2106639349a8a8c0": {
    "title": "SEC Issues Cease and Desist Order Against Vantage Over Unregistered Securities - BitPinas",
@@ -59277,6 +59137,206 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "4d7209883776037c": {
+   "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+   "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+   "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm.",
+   "published": 1796979673,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "4d7209883776037c",
+   "score": -0.782,
+   "words": [
+    "loss",
+    "plunges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4468de1be6810a84": {
+   "title": "Bitcoin Sinks Below $47K as Kospi Crashes on AI Funding Fears - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nSGljRGtDX2ZLMG9icll5LXNJMXRWbW9YbzhqeHJWU1ZzNXEzcUw4M3J3TU5nUXEwVGlvM3kwcXl1bWJmUFBhODhaQnZMS0ZsZzNrRjVRbl9ud3V0NFBSSG1mMA?oc=5",
+   "summary": "Bitcoin Sinks Below $47K as Kospi Crashes on AI Funding Fears Bitbo",
+   "published": 1796978100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "4468de1be6810a84",
+   "score": -0.988,
+   "words": [
+    "crashes",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00cbcf37a7e1e788": {
+   "title": "Nestlé Hackers Demand $80M in Bitcoin by Christmas — Four Times Ransom Coinbase Refused - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1hjVGJKNVRrVTdpcTZuRXJ3NVRBQm90TnpsQ3dmT3VRTnh2RlFRdXYxMXNleDJMa0RMV1lBb29ZenJJQktLV1pNQWFMdFpNSFhWTmlwQ0RhaXF0c0E5TkRWOW1XNjJIMG1zX2s4bG1WcUYxMk1pbGdXdDg2OXF4SFZ2dFo5X0RD?oc=5",
+   "summary": "Nestlé Hackers Demand $80M in Bitcoin by Christmas — Four Times Ransom Coinbase Refused CCN.com",
+   "published": 1796977063,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "00cbcf37a7e1e788",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69328539f6c80514": {
+   "title": "Hong Kong Opens 2 Chip Lines as Ethereum Enters War Mode - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmN0U3B6cTFrdHItYjRBMlJqTXE5RTdyaWdsdG4wMFJqMDMyX3ZFcXpZdGtsdUFVQ0VXWERpZlFxNm5ISjlKS1ZydExNYWJrdm1hUlNnQWF1SGVPbENmNFZDVk9CeWNPQzdHaVR5R2RmTmlkRFU1SVpJZTR6eERSME9NNEVCQVFVZlh4NU1kRmxIZ0pVckE?oc=5",
+   "summary": "Hong Kong Opens 2 Chip Lines as Ethereum Enters War Mode shattered.io",
+   "published": 1796979033,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "69328539f6c80514",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68537a749f786c0f": {
+   "title": "Vitalik Buterin Says Ethereum Developers Are Accelerating Quantum-Resistant Consensus Upgrades - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEVvMkVzOEV2S1BoTjR4SHI2WnpOU1pXWVJUblkzVUxFbzdvcjdqb2VKWXVtQzFYNjJkOU5tcVNRamVZMDh3VVhhUHkweXFrbXJjOGt4TC02dmtneEtFWHNvWF9iYjZFc3JyamdRQk5ObkwyNENDVktrQzJidl9yTWF6Mm9qRVk4WkpMMHhTM0xvVVpfV2RHRWVycEpnaFAxcng2V3lKaHpGRDJkamszTDNxM19hbklVcUUyRQ?oc=5",
+   "summary": "Vitalik Buterin Says Ethereum Developers Are Accelerating Quantum-Resistant Consensus Upgrades FinanceFeeds",
+   "published": 1796979105,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "68537a749f786c0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7353d40d9236ea95": {
+   "title": "NBR Fund: The National Bitcoin Reserve Idea, Turned Into a Solana Token - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUg3NHppQ3RWQUs3c3BQWllBeEJRSEZWWVZYVUpuNVRlLTA1ZWFzMVRvSnRoNE9qU2ZaWkUxc3Y3ZUpYamxMRF90VXJ6TThiTzF0N01tVFA0NEpCV2F0MjdjSk5GOUN2Z2NQM2hQOTdIc0R6anFyelhIbkIxdDU4S1lfVGttTHpzcnZxem9VY3I0bWhCUG1icGdn?oc=5",
+   "summary": "NBR Fund: The National Bitcoin Reserve Idea, Turned Into a Solana Token TechBullion",
+   "published": 1796979001,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "7353d40d9236ea95",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb5c906cb3c622a2": {
+   "title": "Ledger Taproot Flaw May Expose 1,211 BTC Across 52,000 Addresses - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtUzFmZGhtRm43a1Y4Q1A4aHA3b0RySHFMMmcyMEQtWHhEVWU3WktwbG42VEVCa2Y0emRxWGE0YzkzTmlsU2h0ekdEN3ZzeGRrcmdDMW1rQVg5SHc4N1Y5OXJPVTdvZWFBTUxESW5vUDkwNE9OU3c?oc=5",
+   "summary": "Ledger Taproot Flaw May Expose 1,211 BTC Across 52,000 Addresses DailyCoin",
+   "published": 1796979000,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "eb5c906cb3c622a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1beb6a0145831be0": {
+   "title": "Buy Ethereum in Kenya | How to Buy ETH with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SWUZEc3p0YS1GcWRzcTg5RGNyVHdYbUFSd2liOERsTkU0U2hlSUxmNFJvbVhEX0Y2ak9FNWVGVldkTmNQMHFr?oc=5",
+   "summary": "Buy Ethereum in Kenya | How to Buy ETH with Credit & Debit Card Changelly",
+   "published": 1796969191,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796979692,
+   "id": "1beb6a0145831be0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30d2c4670835a97a": {
+   "title": "How Will U.S. Rules for Crypto and Prediction Markets Shape 2027 Despite a Legislative Gap? - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYVdqQ0h0OEg0NUdmZWVzamxhRFpqXzlLa3FSNTRZNDNISmFKN1hsb1Y1WElHTlBXejFYeGd5ZkVkbmR6WnIzZU1xTFpkc3ROODdMb1RQZ2V3dGYwWWRGNDhvMFEyTnJET0FJSUxRODdvV0ZfamFyX2Y4ZXZ2SjhhSURKMmoyRzhQYmFUckU1bEhTNy1kVWhoSloxU2JCdnlNQkJiNjhyRFoydm03Vkp3WjBjYUJfa2M?oc=5",
+   "summary": "How Will U.S. Rules for Crypto and Prediction Markets Shape 2027 Despite a Legislative Gap? KuCoin",
+   "published": 1796973060,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796979692,
+   "id": "30d2c4670835a97a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "77c9f3cfefaa455e": {
+   "title": "Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQm1EOC1xdUZGMmp6TXAyVWRTVnJtdTdSM0hUZDF4YWNWeHNTWDEwMEVVS1ZrQXhsRTZqMGlSZkFmOUdNdkRCZVB3N0F2VUlGTGx2S0ZqOGk2N0lYRGpwanAwSFM3Um1DMGxyS2xhbzhLWEtKX0Y1QmtYX0VxVnZyOWZ4NUcxLXh2VWpzUmJtS0hqNnI1SV9maHdrdG9TUzd0bDB4SC1RMllURVFFaVU1cllvQ1BKNFJib3NUdWZFa3BqVHNhTXlBbjd3?oc=5",
+   "summary": "Dow Jones futures fall as Fed rate outlook, AI sustainability fears trigger tech selloff FXStreet",
+   "published": 1796973752,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796979692,
+   "id": "77c9f3cfefaa455e",
+   "score": -0.918,
+   "words": [
+    "fall",
+    "selloff"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
