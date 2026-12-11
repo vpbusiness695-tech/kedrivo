@@ -1,122 +1,5 @@
 {
  "articles": {
-  "96d11dde4317118c": {
-   "title": "MIT to Host a Google Quantum Computer Under Paid Deal",
-   "link": "https://thedefiant.io/frontier/technology/mit-to-host-a-google-quantum-computer-under-paid-deal",
-   "summary": "Google plans to start installation in 2027. MIT expects the machine to be ready when its new shared research lab opens in 2028.",
-   "published": 1796816983,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796817063,
-   "id": "96d11dde4317118c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bea5d33072cfeebc": {
-   "title": "Bitcoin Group Sees No Immediate Threat in Quantum Study",
-   "link": "https://thedefiant.io/news/security/bitcoin-group-sees-no-immediate-threat-in-quantum-study",
-   "summary": "Google Quantum AI researchers modeled how a fleet of hypothetical machines could recover a Bitcoin private key in about 21 seconds.",
-   "published": 1796816717,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796817063,
-   "id": "bea5d33072cfeebc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "060edd653ec4516e": {
-   "title": "GameStop Bitcoin Holdings Fall to Zero in Q3 - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQTlfSTVzeFlTc0RXS2FkNXNoQ2p4cTctaVBJcUJzYlM5LWpvbUhPbjlPZjZkR1VOVDhuZHU0TW1EM0taWUJFeE1oN2l4dmh6VW51MXpmcDNkZTduenpoMmx2bklWc1U4NkkzWExxSG0xZEhJS2xlUHFHYzBkQnowVFZuNlVCSU5NWVhqd1puS3FyMExCVkZIZVRRaWtxZHJ5dmdBMGZpTWFGYVphbk5EY3hES2x4cm9ZQ0xCblozSjhqQnFwNGZNV0lR?oc=5",
-   "summary": "GameStop Bitcoin Holdings Fall to Zero in Q3 Bitcoin Foundation",
-   "published": 1796816811,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796817063,
-   "id": "060edd653ec4516e",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "121e0d6580d6a791": {
-   "title": "GameStop Dumps Bitcoin Investments at a 20% Loss Amid Growing Cybersecurity Concerns - IGN Nordic",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdm8wWllGaEpnenAtZHdpNzhqZnRnWDhZN2ViRWV6QnhMNW0tT0ZMSFR6MGowUEdFQ19uczB5Slo0Wk14b3RodFZRNG5HTkhpTUtUcVBPaXFtYlBVcFlhQi0wRmVFVXBVNE5UN1pjQnRnXzlNcWdpelRCZzlVdU9RRWxzdExWX0F2NlZTYVhzaXUyQ1hDT0dnRUt1elA3NVpnVkg4N2N4dkphSnNXYjRZMS1uN0Z3OV95REdNTEkwdw?oc=5",
-   "summary": "GameStop Dumps Bitcoin Investments at a 20% Loss Amid Growing Cybersecurity Concerns IGN Nordic",
-   "published": 1796816625,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796817063,
-   "id": "121e0d6580d6a791",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5bd54e19b7315e4e": {
-   "title": "Ethereum Hegotá Upgrade Targets Q1 2027 for Quantum Security - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWpFenBObFpPWTdWa1JZX0VFU1lXOTQxZzI1N2pRYUZIZGp5NXRYN2ZJeU9LUUE3VWZMZ3BUcTBIYmtuZ2NrZVRQUm1WNmlPZnkyNUplVjA5STlDQXU5T0JYSXg3SjV1akxYZWJoQ0VNZ2pVbl9kOGlyVUNoVTBVZ3M1RDZTNmJUQXlRRDFUZUJSRF8xUjgyNGNBREwtalE1blNIQ243aW4?oc=5",
-   "summary": "Ethereum Hegotá Upgrade Targets Q1 2027 for Quantum Security Bitcoin Foundation",
-   "published": 1796816809,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796817063,
-   "id": "5bd54e19b7315e4e",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3c92b0fdddca811d": {
-   "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjVzVDbndqQzYycFFxXzZyVXlMbE9PMm5VYUlXU0JIWmN0Y3N2ZjJ1Y2ZIaFI1Nmo2RkYyejBFZVhUeWt5QXRoXzF0cHUxS1lPNWhvVXlZTlZYcjJIRDF5eXNXRzdCRmNrWS1fanppdHBUemZUWGZNcTlKUQ?oc=5",
-   "summary": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone Barron's",
-   "published": 1796816520,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796817063,
-   "id": "3c92b0fdddca811d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3f54089729ce25ee": {
    "title": "$Bitcoin (BTC.CC)$ - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQWp5a043OVRtT2lkNVh5QmYxUnBxYzlqbFQ5RXBlNFMxRldOclp1RFZseWE4MnF3RTd3ZUxOcm9wUzFXRWxVTXI4Sk1hTGthb28xbkl6Rm5NcmUwQlptNl9ad1hnUHdIbTVMTjM0X1cyZ1RzNkQ0?oc=5",
@@ -155,25 +38,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "459af9c32ff45a13": {
-   "title": "Bitcoin users have reportedly sent 5,000 quantum-secure transactions - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ1JIYmpBTFcxV1E1VEJ6ZVpWanp1LXVjbUUtbDNUamo0VlBoLUZUQVk1czVJVnZkVDEyS2VwbEp1cEZrN1B6WHkxd3dYcmNlZXdwS0JvckVCb1lweTVHTVk4MEFBal9hSU0tY0RUc084MkhxNlkxb01rWF93SVl0ZWtzd1Ftcmo5ZktrVDNTa2JnTUZNanNxOENTRFd0NzJPdUNoVzZHTkxWdVR5SEJCVGlvRXBHUTU2c2pxYWVIOXg4WHVYaXBWMGtJNjdIUQ?oc=5",
-   "summary": "Bitcoin users have reportedly sent 5,000 quantum-secure transactions TradingView",
-   "published": 1796816943,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796817687,
-   "id": "459af9c32ff45a13",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "269f202697b9963c": {
    "title": "Bitcoin Praxis Could Enable Advanced Bitcoin Smart Contracts - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWp5RVdMdDVGajM2LWxzODBkWW1zWVp1OVpKMFdwbW1pNy1vbDY4eGh3WlJvM3p1ZXo5R1FXMFVxdm9FTWgzUzMtVW4wdkppcVF1c3QxS1hWbkxtYms2Z2l0X2tJcVU5TlhLODVhOXltTkgzelVNSE9mal8yMGhTaUM4aGVqcl9BLVNNQllaSQ?oc=5",
@@ -187,25 +51,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0078ac9ff661d68d": {
-   "title": "Ripple’s XRP Contribution Shows Zero on Evernorth’s Books - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVEFwX0YxcGFiWVpoWldVUEJyMmF2WW9Sb1pKZVl6VTRnbklGQldNNWJidFhiVzh5Tk01LUY0UDNoc3JpXzFfRmg4d2pOME8wU0ZoTlh2d21sUmktVWptVEo5VjBQLTBmUWZMallXY1JUOXE1NFVKcGtvSU5WNENuZWFuY0k?oc=5",
-   "summary": "Ripple’s XRP Contribution Shows Zero on Evernorth’s Books DailyCoin",
-   "published": 1796816700,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796817687,
-   "id": "0078ac9ff661d68d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -229,23 +74,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "bbd1110a00eba6b6": {
-   "title": "Return of the ‘black box’? Fed’s next dot plot could be its last - WTVB",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajdzdVpMWkMyWWZkel93Q0Q0OW5CVXh0STJlY3hIM1Nud3dBY2tuVElDVk1wQ2ktM2V1dDBrY0p4bzA1OXVwUHhkUkRSWG5HbWxTWTBza1pUbWxpcllsaHNhbVNZdHZ4TFJRM1EzLWE1RnlmdXNBV3dFdFlxX2o1c3B6R2EzcGs2dzQ3LUgzWGl4TXZibEE?oc=5",
-   "summary": "Return of the ‘black box’? Fed’s next dot plot could be its last WTVB",
-   "published": 1796816561,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796817687,
-   "id": "bbd1110a00eba6b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "7500787b5f7b0b13": {
@@ -473,43 +301,6 @@
    "id": "e257e3ec1cc0e28f",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fbf4090913cce332": {
-   "title": "Remittix Tokenomics: Does the 5,000% Bonus Exceed Its Allocation? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU42SHZjdXJ6RWRUY1UxbGxRNjRQa205UU54eGlZT2FUdmtWX3ZwZ1R6Ny1iblNXdzdqaTU0S2FkZFVfam9qc3h5dXFBQmFlU3hDMmh6SW1ERTd3WS14S1JJTXJvMjU4OEZJdHJVa1piR2kwRVFkVnNqbFdtdFM1WDl0eWk?oc=5",
-   "summary": "Remittix Tokenomics: Does the 5,000% Bonus Exceed Its Allocation? CoinGabbar",
-   "published": 1796817000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796818260,
-   "id": "fbf4090913cce332",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eeef60f37f10acb4": {
-   "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmo5WUpNWDJHTXJhVGhhMl9vSnRVd0pDZjFUOFdjLWVJcERuMnEtdlFPWFR4dlAwSW9CWGlueTBVUlA5LW45V2w1LVFJQmFhLU0wSlJmVFE5WG9IcXBxTWJHeXVMeWhDdlFyV2xwYlFCN1lQWjhSa3pmRUZZdlROOEtSb09iZ1FIMXIzeWI3dnpYSzkzWjYzdE9uajM?oc=5",
-   "summary": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime? Yahoo Finance",
-   "published": 1796817002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796818260,
-   "id": "eeef60f37f10acb4",
-   "score": 0.678,
-   "words": [
-    "gains",
-    "up"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -4732,25 +4523,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "a5c4730e9bc65d52": {
-   "title": "Ethereum Foundation Mobilizes Against Quantum Threat - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFFmdWc5bWJrWTdkV1RYNGs2bUpjOUJjTXFTdzB1a2pPc2JlSFBtMHN5V2w4N0tKU3JHTjlMTzRQWVpCWHVRaVo3NXlmNF96bWoxTVd4VEt4RXhVdnI1Sllwd2VxUlA3UzZ6UkJqZnd6dEZYNWQzZmdmVlpjb0pFcmVR?oc=5",
-   "summary": "Ethereum Foundation Mobilizes Against Quantum Threat ForkLog",
-   "published": 1796817000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796829654,
-   "id": "a5c4730e9bc65d52",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "78de26bdf113de83": {
@@ -28346,7 +28118,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c9a30c071d13fecd": {
    "title": "Ethereum’s daily MACD histogram turns positive, but bearish trend still holds - Cryptonews.net",
@@ -28886,7 +28658,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5a7fc014b32a2c17": {
    "title": "How the Fed’s interest rate hike could affect consumer prices - VPM",
@@ -30549,7 +30321,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c7565dfdef13b644": {
    "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
@@ -32462,7 +32234,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8b42bcf9f4ea9155": {
    "title": "Under Attack by Trump, the Fed Doubles Down on Rate Hikes - DTN Progressive Farmer",
@@ -32983,7 +32755,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f17d59468cdfc356": {
    "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
@@ -40114,7 +39886,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -50437,7 +50209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f29087f144482af2": {
    "title": "Clear Street Selected to Clear NYSE-Affiliated Tokenized Stock Trades on Avalanche - CoinIdol",
@@ -50587,7 +50359,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6abf4a93ff6fcf86": {
    "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Cryptonews.net",
@@ -55316,7 +55088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "89c8fe00c330e484": {
    "title": "Blockchain.com Secures Full Nigerian SEC Registration - TradingView",
@@ -56839,7 +56611,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -58308,6 +58080,214 @@
    "macro": false,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "cd93bd8aa8fa6290": {
+   "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+   "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+   "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
+   "published": 1796989559,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "cd93bd8aa8fa6290",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ee80fa26eed3e306": {
+   "title": "THORChain Proposal Would Let Nodes Screen Wallets",
+   "link": "https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets",
+   "summary": "The opt-in filter would leave consensus rules intact. Nodes that skip reports could lose rewards if other validators reach agreement without them.",
+   "published": 1796989560,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "ee80fa26eed3e306",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5437e1ce14d6cc34": {
+   "title": "Bank of England Aims to Accept Digital Gilt as Collateral",
+   "link": "https://thedefiant.io/converge/regulation/bank-of-england-aims-to-accept-digital-gilt-as-collateral",
+   "summary": "The Treasury is targeting the first quarter of 2027 for DIGIT’s debut. Eligibility at issuance depends on the timing and whether the necessary operational arrangements are in place.",
+   "published": 1796989452,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "5437e1ce14d6cc34",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8541cb91d4b8f335": {
+   "title": "LCH Tests Tokenized Bond Collateral After Hours",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/lch-tests-tokenized-bond-collateral-after-hours",
+   "summary": "The clearing house tested securities transfers on Euroclear’s and J.P. Morgan’s networks. A separate pilot used central bank money for payments.",
+   "published": 1796989344,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "8541cb91d4b8f335",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2876703eeefb5fd": {
+   "title": "Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeFdjbjFUNkwyd0JER09heXRXcFFLSzlrTDJuR1VvZFNiLVNseWxFSXVkYnRjY2RwMGhPamhDRW1JbHBxY1hkbW1LTTB4dk1XUkg0b193U0U4V1p2VzZYZWE0dFh2OEhMcW55dnRzZmd6ZU1GUDlOcUJFOGdnNEh5VmRjVVRPa1hDR091YmJXamN0cThVLU1Z?oc=5",
+   "summary": "Nestlé Says It Was Breached Amid $80 Million Bitcoin Demand Yahoo Finance",
+   "published": 1796983207,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "d2876703eeefb5fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f554587df3982455": {
+   "title": "Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN2hyY1M0ZTJ6S3FLVjdlYVFwV3VxdTFUajNpUG9PSmRvUmRDLW83anZNQklSMzJnaFpPb1JseV9mT2pwSlQ3aEgyMm9EWl9YLWJ5ekp1eDRUR2JaNE00R2t0UWVZdVpfc2ZzTkFncDBldUVMbHZiQUVuMGlVckFNWDJXMDFhSmFTbi1WYjJjRDM2VnlBNGJISE84cjdyMFVfOGdQQk1rVjFyTlRfbWJXbDFrVmdFdDIxUUl3?oc=5",
+   "summary": "Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling TradingView",
+   "published": 1796987471,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "f554587df3982455",
+   "score": -0.782,
+   "words": [
+    "drops",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b65c841231f7fc04": {
+   "title": "Bitcoin: Old wallets awaken, an activity record shakes the blockchain - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVmIzVV9aZ2dzdl9UcEtSeXd5TmZWQjZ5WHNmRkIwdXE0OUJDUkRsa2NpQ3o5blMwcHZyNjZQNnFrQndrSk13NXcxVTZiUzExQ0Z4QmFhc3Y0WWZma1REWk5uUm1CVUticzFfME5ZYlh1dC1Da3RMaHlaSkg1X3hZN0R6SFpZeU84UVFxYTBBRkpqd3RnalhOcFBR?oc=5",
+   "summary": "Bitcoin: Old wallets awaken, an activity record shakes the blockchain Cointribune",
+   "published": 1796983500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "b65c841231f7fc04",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d51e3399f262b6f": {
+   "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2hFMDhBa0c0Tldzb2RSUGgtWGRsbUVlb3luYUxiSHpQaE8wajVVaU84S3RFS0QtSjBhSlhJSGEtdDJZQWJRV016bnRDMC1hTDJScnFUS2t4YXZ1NlI5TEhRcy1SSmFnVEZGUE9rVGI5Z2RHVWZtOW52aG10Mzd0bzlpbGxyd1NWTEM5UnM5bDdmWEVSN0NOSEtSaWtnemdfY1RmS1dZaDlKdEI0RkxhZllHU2ZobjFjYk9wNUJPTkhnMUVqMmhGSGYxRFBiN1oxOEZ1MTBubnE4em80NE01RA?oc=5",
+   "summary": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years The Block",
+   "published": 1796989500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "7d51e3399f262b6f",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ac2340f2d2f1f358": {
+   "title": "Etherscan labels Ethereum addresses that have never sent transactions as likely quantum-safe - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWXVpZ2swcEJzbmRDVWFtZzlfblJHYUpwYzBBbVRKcG93WGNibzNvOFd4UWFCZy1fOGlmNE1hbEpjVW1QMVQwLUE2WmxpcDR5SVhsa3h0ekthbjk4ckJfUFhJTGhra0cxSXJ5MDF6ejY?oc=5",
+   "summary": "Etherscan labels Ethereum addresses that have never sent transactions as likely quantum-safe Crypto Briefing",
+   "published": 1796988835,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "ac2340f2d2f1f358",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d6554b39264dc71": {
+   "title": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EbUhROHRjMS1HLUd3WHRSRzJUQU9jVHlBNGJWYlh5VlZINVBMMVhiOEFvSTZucmQ4THRrTExId2pSM1EzSWQxdjFpRU41RDJlUEVBV1ptTU85cjNtTHFzMnhyc2pzUTFjRDJuTTJ3YkRoNVA4Y19RNVAtTXpYdw?oc=5",
+   "summary": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796944260,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "3d6554b39264dc71",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e79201e3b6a1ac6c": {
+   "title": "US Bank Capital Rules: Who Gets the Biggest Capital Relief? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWFNwdGxuMjgxRzhRVGI5TWpoZGI1YTEzMUpaM19xSm52TTN2QmNMMmI2Zk53OXdsSmdES0hMMnkteWt0MUZfMjRmRVRlMFQ0aUdqVDVPdHpPSmJ3Sy1ac01HWHhELTBxY2xvUzhQX1lFVDhMcWZZN1J5bXNYb0drRWJBbGc?oc=5",
+   "summary": "US Bank Capital Rules: Who Gets the Biggest Capital Relief? CoinGabbar",
+   "published": 1796972700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796989863,
+   "id": "e79201e3b6a1ac6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
