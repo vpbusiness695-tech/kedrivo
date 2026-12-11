@@ -1,46 +1,5 @@
 {
  "articles": {
-  "d5dd86608b039a22": {
-   "title": "Trump Aide Pressed Fed Governors for Rate Cuts: CNBC",
-   "link": "https://thedefiant.io/converge/markets/trump-aide-pressed-fed-governors-for-rate-cuts-cnbc",
-   "summary": "The weekend email took Trump’s push for lower rates directly to Fed voters. By Tuesday evening, Kalshi’s market strongly favored a quarter-point hike.",
-   "published": 1796787943,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796788262,
-   "id": "d5dd86608b039a22",
-   "score": 0.62,
-   "words": [
-    "lower",
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6d9446b3798c2516": {
-   "title": "Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTI4VlNkMXJVVl9iaFgxYmZGci0wTi1SUkNCaFdkaHJ0VFRZVU1ueGd1bDNIWEUzTk1DSG5CTFZ5bDBuSVVyNURCdFFiTHNrU1gxaHV6TFVpMEZZZEM0SS1TSFdCWEdEM2hReTd3SXlWY2tXVWRoVURQSGtwX2dSekJkM180SHIwOW9aNmdSY05lWFh2elFHek5QeHdrMzhnRm9VMXVFMGN5YVhEam9CcWlSdw?oc=5",
-   "summary": "Ether Price Forecast: ETF Outflows and Quantum Concerns www.ig.com",
-   "published": 1796788184,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796788262,
-   "id": "6d9446b3798c2516",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "0dabefb1d8d1a83d": {
    "title": "Ethereum BN254 Warning Spurs ZK Migrations - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0Y1MTM2QzM0UmlGaWpDSHNTejFiZDB4a2FBc1A2VWhXN3VIeU5TX1psdG9Ocnl5dXppTk45MGJjOG8taWp6cmxhalF5STJzQUNPM2RnYjA4eDNhY3gySC15QlVTTk1HcnB0Z1dTWEdqbkVrU3Z2c2FWNzNhSDhTeTYxcU1fbGY2WjJ0M2V0bkp4QQ?oc=5",
@@ -61,28 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a141cf6ecfce168c": {
-   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVDB2X0ZxeWNLa0cxLTJSQ2RnM0ZHdHBUajQ3Sk80SkdUNjEtU1NXTnlxbVFQUFc3Sm1pdS1iQmFTeFFVaDZac0p6SWc1TkdZcWU4S2Jvd1F5UmN2MUVIRktydjQ1U29abjVYVnVSbTdnVDlWak9iQU9MMkFZR3daRE9IMGhza19OUGgxZlcyZjBnVUFYMEY2MkJWb0Jib0NBZXpIaTd0THkyWG9TQlJpTWV6NklNQTA5WmNmV1NXR3ZudE0wcG9mTkcxaGNLcmdBOHByWG9fRTItbFM4M1o3Wkd5WEFDc1phc1V1RVZ0WnpvS1RmYXhNRw?oc=5",
-   "summary": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit TradingView",
-   "published": 1796787939,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796788886,
-   "id": "a141cf6ecfce168c",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ab9b3712ecd7fc7f": {
    "title": "XRP price at Dec 9, 2026 at 12am EST Prediction Market - Robinhood",
@@ -158,27 +95,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8812036a695adce4": {
-   "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONF9aamFwT0ZobmJuOXNDTHkwV3k3LXJuTWd4TlVrVXFicmFSYnpFeXdzWmtQYlFHajFiMUlrMjhBcUpKVXRmY3hBV21fMG9YeTlucThrcFhSaTZVVF9ibXBQU3hUYW5MMzA0R2RyT0tOOVExVG1xX01Bc1NFU2I0UVRRQTQxcW9Sb3dXaG5LUDdDSnp3UWJZTmRn?oc=5",
-   "summary": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins Yahoo Finance",
-   "published": 1796787840,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796790067,
-   "id": "8812036a695adce4",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "e9c6c66b546b1764": {
    "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
@@ -198,45 +114,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6ba91d949e4d51c1": {
-   "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmRfdktRY2VFZnhrYkxWR2YwSFRCNUtoRnpQNEhtd1VSOFRwT1hZMkpUa0dDZnhDUUpTaW1hOWxZTDZPaWdXU1IxZUVxV0J5Nkw4VDVRQzFjNmdGUE5NWWkySXNXZ3NjaC1RenNkSmJmTGxzWndyQUh5ekowcVdMTVBLZ04tWHNKMjFKc3QtRFJ5T1V5TjNSaE5nOFo3OVJ4T1RvY2d1Ul80QQ?oc=5",
-   "summary": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit Yahoo Finance",
-   "published": 1796787900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796790067,
-   "id": "6ba91d949e4d51c1",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "238a913809e7f0f3": {
-   "title": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aTGxrUm5hR0RHMWxwcWJzMFJhLVJ5OU00aHZIdDU1bjFZbmc4YjFQVTBzRGxVdmJhOUNDMzV3TnV0WW84ZnVGblZ5OV9kZ0RfcjZmUkhTYw?oc=5",
-   "summary": "Teller price today, DEBIT to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796787735,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796790067,
-   "id": "238a913809e7f0f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "c00440b66eeeb176": {
    "title": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ndFRQSEl2d2ZlWEJjSFpxejEyMTZUYXd0MEt2RGRkUlhoY19Gd3VrN2J6Tmk2emFyR05HcldsUmZWTE5PMEZpVWFwRGU3Q2tDT0ZEMw?oc=5",
@@ -246,23 +123,6 @@
    "kind": "regulace",
    "first_seen": 1796790067,
    "id": "c00440b66eeeb176",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "10abee0f95a98ab4": {
-   "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd05ZaGxXQWcybjdoeWdydDEzeUVDOU5lZ2R4WVhLM2M1ZVFJVHc0YXQwVWc3bzRrTjFlZEtOYXJhUU5SNFdKdmxvckFqNW9HajR6YlNPWUQxZmprWEFlT19LaUY3OEZ0VElvT3g5Xzd3V0tVZ0Myd3BqanNKdTVhbEltRkxROWZtT3I2Y2FR?oc=5",
-   "summary": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027 Nasdaq",
-   "published": 1796787660,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796790067,
-   "id": "10abee0f95a98ab4",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -433,27 +293,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "71ced03e1cba8694": {
-   "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZENERHNWY1dwenpaZFlTV3dieDhjMDFtbWtORmlEcEdEZ0RydTR6NUxuUi1uX2diR2NtM1ZPUUhIcVpzN3RqbFZsQklTOENfcGNKYlVZQ245ZklycUVYU285UzRDQjVQSnpCQ0NDTHJvOXdEQ3E4U1FEYXpmNjN1VkhyWlcya1NEcTVfeFpzdUpqUHBuUTFwUk4yZ1ZKLWFW0gGmAUFVX3lxTE1aanZtZWozTlJfSTdCZUVMU285bThMTE9oTWdMSEp5djJQSnJPZDc2TWVyQWNDR3FySWZNMElFVU42QXhNdlBoZEl2aVBUVWRsRENOVlRQa014LVkwZmZybl9SQWdvSkZXMDJjUGJTZnB2QlRHMFoxSlZTaWkyY29aSm1yaXUyZTJFOUhnYWFadDRhQkE0TTlqRjJCSmdBeVQ5QjdIWkE?oc=5",
-   "summary": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More Coinpedia",
-   "published": 1796787742,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796791860,
-   "id": "71ced03e1cba8694",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "4b13e61a397fc87c": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
@@ -651,25 +490,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "34866ac312c0b151": {
-   "title": "On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObWtENXpvdXJvRHhHUFpTVEpwWTc0cjlvVzZpVzdiR0ZvdV8tNE9EZnJuNG9ZYjR1WlJnWWROUUxCeTRCU1Y0WjBOZ0l4c0hFcHhpTEd6SHdBVU9VVVZiWXE2aTJkakVGRDIycDRscW1WZlF6N3VFOXNIcXZ1OG5qR3Rqdw?oc=5",
-   "summary": "On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms Yahoo Finance Australia",
-   "published": 1796788260,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796793061,
-   "id": "34866ac312c0b151",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "74575e477a56236c": {
    "title": "XRP price at Dec 9, 2026 at 1am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR1VSZjh0RUFIQzRwb0JidGJaVVE0MTUySVZlVzdyS3M5dDJnaUNJMm56VVZDeHVuclhUVjZ0Vml1ZkVDSl94Q2tnaW5kaV91YjZJZkhUTnJDdWNQdFRaVWlrY3lzNlBmUkI2MWV0aUlkSVdXYXloLU5hOVVUQ3hLUVZObTRTbjdOQmtUQm52dTIzM0d1Nk1CS1NFcW9XWGxsQjFvOWxVeURmQTJB?oc=5",
@@ -863,23 +683,6 @@
    "words": [
     "up"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "68d528cb74564396": {
-   "title": "U.S. Interest Rate Hikes Are Accelerating The Divergence Between Old And New Productive Forces - Analysis - Eurasia Review",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcllWMWtqaFNYdVhtVi1kdXZHQV9fODdFQW1JTVcwX3ZsTTlyakJZUVVCdEp2ZUtfMXBKQ09oX2ZMdjVFM0JqTl9KdGEzMXlSOWRoWF9XSjd3YURWRHdTVmtJRUZiSGVETFBKNVVaaEdvbjZab0VndGRHVERZdk0wOGVYdXBLdEdGOEtkLURkMWhlYmNNX1JWeG91LU9TbV9KNy0tTzBFaXhid3ZwbEUxWmZnRWdnX3M3NFFQNDlwWkc1ZHFESTdobHNteEFxb2NFVTJlblJzLThvdw?oc=5",
-   "summary": "U.S. Interest Rate Hikes Are Accelerating The Divergence Between Old And New Productive Forces - Analysis Eurasia Review",
-   "published": 1796787988,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796793663,
-   "id": "68d528cb74564396",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -1393,25 +1196,6 @@
    "kind": "krypto",
    "first_seen": 1796796664,
    "id": "3f3cd621436c6349",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b30be40e425bcb91": {
-   "title": "On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcXZGMmNJbTZuT0VvbjBPVkNrZnJORjlKd0taamtLazY2TGFjSDlNZ0lvcVBjdG51bTlzZ25YcTFZblJIdXNUemJyU3JpdUpMbXlKYUw1bGQ0bFFZb3NhUWZKbjludzhaUENudk5kYVVZWktxdHg3LVhabGdyU0x1aVllQU1TWFNXVTFDVGUxTWgtUnRuOVRWWTFmRTZoTUNnTzZCWXFBc1NMYWNmcVZTeEFFMnZ5ZUtNdEo3cktaaUhPZU1VQi0zN3lkc25zTFRLOWk5ZGFpY0dSaVJtUGJUVE83aE5XcFBRbnh0ZFd6ckd2Tmxz?oc=5",
-   "summary": "On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms Proactive financial news",
-   "published": 1796788260,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "b30be40e425bcb91",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -29779,23 +29563,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "80977ff26cdbdd84": {
-   "title": "Trump Media & Technology Group Tokenized bStocks Price (DJTB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXpKb21rWUZLTVoweUxxZUMwSXhObHVQcUxjQmlnanphZERFZnh1TS1RZ1RnSm9ObzRIZXhFU3F0TG1rTG5xLWFnTm1mSF9IOExXTzJXeFZYd1JXdGE3cTZiVFBLU1JmaHVpMnh5SmRicUpaMEtIX21JYVp3UHdwekJIeW1fdw?oc=5",
-   "summary": "Trump Media & Technology Group Tokenized bStocks Price (DJTB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796788080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796869879,
-   "id": "80977ff26cdbdd84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "9f8b632f41d0aea2": {
    "title": "Fed Rate Hike: Unanimous 12-0 Vote Pushes US Rates to 4.25% in 2026 - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPckw5SWFoUUczUDJBSmpMUVJEUkJURjVoMjNKaU1ndzlRaWtzUGtTSGF0dlhiVnJQWV9PVGRIYWNBS015Z2ZPYVZFRjNPcjUxRy11SWtBN0xiUFpnSkVFc3hSQlFrOGQxZ3lwQ1pXZlJjTWtqSmlleUxWY242aElIZTBlaGg?oc=5",
@@ -44599,7 +44366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "22d47ea3e2c5ccd0": {
    "title": "1 SOL to BSTONK - Solana to BaseStonk Live Exchange Rate - Bleap",
@@ -46523,7 +46290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5b0fdf747fe63f8c": {
    "title": "1 TWO to BNB - TwoStrangers to Binance Coin Live Exchange Rate - Bleap",
@@ -46882,7 +46649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cf444c36b7cd8289": {
    "title": "1 SOL to QOGE - Solana to Quantum Doge Live Exchange Rate - Bleap",
@@ -48415,7 +48182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c8efb39f690c2e13": {
    "title": "Coinbase targets quantum resistance for all Bitcoin holdings by January 2027 - Crypto Briefing",
@@ -52408,7 +52175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "296c8fcdc506d542": {
    "title": "Ripple (XRP) Price Predictions for this Week (December 10th) - CryptoRank",
@@ -60464,6 +60231,82 @@
    "macro": false,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "8e48e170ee00a39c": {
+   "title": "1 SOL to SHRINCS - Solana to SHRINCS Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QMXpxbGowZmZaUWRMTEp5ZUIxa0lpVE5xSW9vZ2VRQzNOVnl6MUs1LVhJcE93c2pHWFRuTVI1THVhYXNQT1NrdlFITW9QS1ZDSHVrblp6ZmFxLVQ4VHFPMWlrSWlILTN5WG5rNUpWeUs1Q1NqNEE?oc=5",
+   "summary": "1 SOL to SHRINCS - Solana to SHRINCS Live Exchange Rate Bleap",
+   "published": 1796908516,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796961061,
+   "id": "8e48e170ee00a39c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "26ff3cca5096bc7e": {
+   "title": "ADA Posts a -4.47% Move With Turnover at 0.83x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6NGRNY3ZGanAtS3gtR1d2b3o0XzJRaWtIY1Y1TFhDZUMtb3VmZjk1MXdvTUNtRVpYSHZzNndPenZKbVNBTG84S015UG5mTko5eU1qZ0VMbTlqQzIzRkxoY0VmRmhZelFxQkh1OTZRdlM?oc=5",
+   "summary": "ADA Posts a -4.47% Move With Turnover at 0.83x Median in CMC Data CoinMarketCap",
+   "published": 1796959980,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796961061,
+   "id": "26ff3cca5096bc7e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a043026662754d71": {
+   "title": "Avalanche (AVAX) Stablecoins Top $1 Billion After 8% Weekly Gain - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9la1diQk13dUV3SnNTT3g2N2ZSekQ2T3B0OGszWXVuRGp4SWRDOHRLZEF4OHF5d3R2MVFkdGlFeE5HWFZidmNPcFg0UUlidTluQXA0WEhfRU5sTTA?oc=5",
+   "summary": "Avalanche (AVAX) Stablecoins Top $1 Billion After 8% Weekly Gain Cryptonews.net",
+   "published": 1796961020,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796961061,
+   "id": "a043026662754d71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c0effaa078d8b6f": {
+   "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTIyZkFzemVUYndPeG9TMndTNWdueUVCeFZ0cUZSRzVHMmNKN3ZzWDE5eDFaSHN6dmdlZmJibkdQQTBHZWxvNUNHN3BxOHBZdHN6WWxQX3dhdHhXek9UakFqSFgzMXAycTRScm1RMDJqcTdxSktYaFozalFHUFJONFBRbTdLYThucmZFQS13QURPVHNuQzZZSHhESE1zek5zbjlSbHdxX3E0NXJSVXRoSVdKQk1kQ2hpeElpN1FuR1V0UQ?oc=5",
+   "summary": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight TradingView",
+   "published": 1796958360,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796961061,
+   "id": "2c0effaa078d8b6f",
+   "score": 0.635,
+   "words": [
+    "victory"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
