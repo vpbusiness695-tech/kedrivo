@@ -23,8 +23,10 @@
    "direction": "short",
    "since": 1796975459,
    "until": 1796982659,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1796976000,
+   "confirm_price": 46301.6
   },
   "SOL-short": {
    "coin": "SOL",
@@ -49,8 +51,10 @@
    "direction": "short",
    "since": 1796967082,
    "until": 1796974282,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-short": {
    "coin": "DOGE",

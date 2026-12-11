@@ -16,15 +16,15 @@
    "risk_usd": 22.75,
    "notional": 1982.22,
    "entry_ts": 1796954495,
-   "checked": 1796975459,
+   "checked": 1796976083,
    "reason": "„Cardano’s Intersect Discloses Member Portal Breach - The Defiant“; sentiment ADA −0,06 (21 zpráv za 24 h); trend: cena 0,1252 $ pod 50h průměrem 0,1282 $; RSI 14: 34",
    "quality": 90,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 23.57,
-   "last_price": 0.1236,
+   "unrealized": 21.76,
+   "last_price": 0.1237,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Cardano’s Intersect Discloses Member Portal Breach - The Defiant",
    "fees": 0.991108,
    "slippage": 0.396443,
-   "funding": 0.0,
-   "funding_ts": 1796954495,
+   "funding": 0.22885,
+   "funding_ts": 1796976000,
    "trailing": false,
    "atr": 0.0008401551781428875,
    "shadow_rules": {
@@ -3893,14 +3893,14 @@
   ],
   [
    1796973652,
-   2341.61
+   2339.8
   ]
  ],
  "next_id": 52,
  "streak_reset": 1796866500,
  "pause_until": 1796952900,
  "equity_last": [
-  1796975459,
-  2341.61
+  1796976083,
+  2339.8
  ]
 }

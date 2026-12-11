@@ -16,15 +16,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1796975459,
+   "checked": 1796976083,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 12.44,
-   "last_price": 0.7729,
+   "unrealized": 9.91,
+   "last_price": 0.7752,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.",
    "fees": 0.44133,
    "slippage": 0.176532,
-   "funding": 0.0,
-   "funding_ts": 1796950883,
+   "funding": -0.05322,
+   "funding_ts": 1796976000,
    "trailing": false,
    "atr": 0.005172494296029071,
    "shadow_rules": {
@@ -72,15 +72,15 @@
    "risk_usd": 9.97,
    "notional": 804.11,
    "entry_ts": 1796953869,
-   "checked": 1796975459,
+   "checked": 1796976083,
    "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 11.36,
-   "last_price": 0.04665,
+   "unrealized": 10.04,
+   "last_price": 0.04673,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "news_title": "Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com",
    "fees": 0.402056,
    "slippage": 0.160822,
-   "funding": 0.0,
-   "funding_ts": 1796953869,
+   "funding": -0.038558,
+   "funding_ts": 1796976000,
    "trailing": false,
    "atr": 0.000347017851358205,
    "shadow_rules": {
@@ -3910,14 +3910,14 @@
   ],
   [
    1796973652,
-   2058.36
+   2054.51
   ]
  ],
  "next_id": 50,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796975459,
-  2058.36
+  1796976083,
+  2054.51
  ]
 }

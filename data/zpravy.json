@@ -1,24 +1,5 @@
 {
  "articles": {
-  "d33e2991a9210243": {
-   "title": "Naira Falls to N1,389/$1 at Official Market - Business Post Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92NkE5c0phaVMxYXBxR29Tb2ZvRHQ3cENlaHNKRHNIb091S1lxZkxPRlBndTl5VUl3aV9yeDBhMGxBSzFZZ0NFLURNakFvY2hRUnd5WUNwQXNtSXZ6a3BOc1FqN3Y4WVJZaExLdTU3eTVsLVFlcHgtcmpmM2JfSkk?oc=5",
-   "summary": "Naira Falls to N1,389/$1 at Official Market Business Post Nigeria",
-   "published": 1796802884,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796803287,
-   "id": "d33e2991a9210243",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "63bdadd6890db9c6": {
    "title": "Bitcoin Holds Below $50,000 Ahead of Fed Decision - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNUUyYi12bExua0RScnFnbldEUVdOQnh5X09NNVU0TF9aQ0xfeERYYVpacEM1c1dZb0UzeG1VY0NWVFZUaGJqZjV1cjZYb3J3NFBHaVF5R08wMFlFWGEzVVZFek5nd3dIb01uQWlWQkhVTXlSTklWRjJ6UUVjN01GeHpJQnF2Yk5HV3dsUzV6QUp1XzFQeEE?oc=5",
@@ -37,28 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "52ce5b8f46ee9227": {
-   "title": "GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNGUySjMxSXRRZWxXVVNNNlpYdTRfVXdPaUdpOUQ5blMtcmlvTVNmNDBkRnA3dlZRM3NJU0t2LW1zNTl3OThDRGQxMk5OQnF0Nm5xTnFlX0cwbXJDQktYOWY3cHcxRmtlOUs4Y1l4bTc5Y0IycC1uZU1JWjlzV2RJVDI5bXB5OXZpVmdablV0Mk5JRm4zOENSMUg2a2FzeUo0LTZSQWlR?oc=5",
-   "summary": "GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss Yahoo Finance",
-   "published": 1796802900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796803859,
-   "id": "52ce5b8f46ee9227",
-   "score": -0.0,
-   "words": [
-    "loss",
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7b8cae195cd25c5f": {
    "title": "Ethereum Foundation Enters 'Wartime Mode' Against Quantum, AI Threats - bloomingbit",
@@ -88,44 +47,6 @@
    "kind": "krypto",
    "first_seen": 1796803859,
    "id": "291f89b5747a60c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09d9984d19928b52": {
-   "title": "Dogecoin Enters Fed Day With a Third of Its Leverage Gone and Sentiment at 5 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yVnh5VThFS2Rva19NVkJHQmxESGRmNzV3TmFxcWZCVFZMOXAtLTNzaGNuVUkwcmFPNWVSdWtXZmVmcE93amd1bTh2c1lzNkdocm1jMGpQSVdEOV91RFE0RHNXUWNkYVJIN2JTMEsyRmV4ZXpRSFE?oc=5",
-   "summary": "Dogecoin Enters Fed Day With a Third of Its Leverage Gone and Sentiment at 5 BigGo Finance",
-   "published": 1796803020,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796803859,
-   "id": "09d9984d19928b52",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b239286768e6056": {
-   "title": "XRP News Today: SBI's Shareholder Distribution and Schwab ETF Filing - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lLVIwZ0ZLdlRuSTNMVThUcnlnYWJXbXNXUEl2eVF5QWM3R3hmN2tQSHFjbTM4MFlsR09LdE9CUkU1N0FzQjJjWU9TSXlUd0F1eER4em5Zb2NvM3ZEMXlqV3dGLU5vaWcydUVPaEFtTVk4b2p5bEdTdHYyV0hjZw?oc=5",
-   "summary": "XRP News Today: SBI's Shareholder Distribution and Schwab ETF Filing CoinGabbar",
-   "published": 1796803200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796803859,
-   "id": "0b239286768e6056",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -23883,23 +23804,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5a829fbf7ce5bb66": {
-   "title": "The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeWN4N2NDcXh0d2NYRUNPLVB6UE4zMTdGSW05NG15bnh2RlY5ODFuRzNfd2VqUndzTmRKQ2RqRGRZMUxSNzZoa2xtb0FzeGU2Q3dobWRpWE0tOGc1UmQtQjZfZ3U5WVhWNjUzbDZhRFQxOENiX0VZbTl4X0lLMGx0Q3hzaDduNWVQREdYZ0VzZHg?oc=5",
-   "summary": "The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards Binance",
-   "published": 1796803249,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796863258,
-   "id": "5a829fbf7ce5bb66",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a68da6fd57e9c217": {
    "title": "Master BNB(@TheTradRoom)'s insights - Binance",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QUS1XQ1E5VFU1WnNfeG4zd3JQWDNxV2JLMmlyZ3hMUXUxcTFTTmRIZ2ZJZ2dHOGRWbEhzZzV0cmVGMHc0Y3R0Vll6X3VNbnlPMFNsN1ozbW5keW0tSzVEcDdjN1B1VWNH?oc=5",
@@ -39574,7 +39478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5b41efa4a93af5e1": {
    "title": "Optimism Laid Off About Half Its Staff, Engineer Says, as Zero-Knowledge Upgrade Waits - Yahoo Finance",
@@ -40757,7 +40661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "121098ec08bd1c1d": {
    "title": "Ethereum developers begin work on pq-orbit, a proposed fast path to post-quantum consensus - Crypto Briefing",
@@ -57289,7 +57193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0d2168fcddb0c3ed": {
    "title": "After $1B Awakening, Bitcoin’s Forgotten Treasures Move Another $72M - Bitcoin News",
@@ -59134,6 +59038,82 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "313e0aff26451ba0": {
+   "title": "Wrapped Bitcoin | Mindshare Charts | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wRlpoQm1XbXdYaGF5QWxZZUVTY2todnNhMVdBV01naXFKT2JjQ1h5Tkh4RUhob3BGbjJTTDVwbnduS0RIRnNSR2Q0VWxqQmVCWUFGcGU4Z0pvWEliNGM4bkM0VEtJeG45dkQ4RXVJcHVwS2k4czRn?oc=5",
+   "summary": "Wrapped Bitcoin | Mindshare Charts | Blockworks Intel Blockworks",
+   "published": 1796963676,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796976083,
+   "id": "313e0aff26451ba0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "13b595c8dfe49e92": {
+   "title": "Ethereum Retreats Further as Macro Risks Advance -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0Vfb1dTcTZYcmJod1VzbUFSX1FSYUZuLVI0VEE5SERZaURSRjZzMlh0SzVNa21nZGFfU0JaOVQySzJKTGNCZWlTdjhDSDh4eFQ2TUFXYm13UHB1aUlrcFpCRGVvXzZYSENudzRySnRqd04zYjBBdWd3UDY2LTlFMmZjdFZsUTNVMzBDZkJUVDVvcHhDRjlUakNYSG9OdnJlZDBva2ZVWQ?oc=5",
+   "summary": "Ethereum Retreats Further as Macro Risks Advance -- Market Talk Moomoo",
+   "published": 1796972679,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796976083,
+   "id": "13b595c8dfe49e92",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91181cb37efc137d": {
+   "title": "Crypto Market Outlook 2026: Whales Dump 220K BTC as Fed Hike Bites - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLTk5VjhtV01SQ25ocWFOSWY2Rmo1eWVjXzZvWElEQnl4SXQ4M3FySnJlc3cwUkNjaXU1anlSaXZ5R0p2SWYxQlotV1VpdmpiM0RyZTgtOHNhYlZGZVhWQzhsM0NzWldxa3RtTDhycG9xRnA5Ni13U0ZueGhJZzhQcGZKVQ?oc=5",
+   "summary": "Crypto Market Outlook 2026: Whales Dump 220K BTC as Fed Hike Bites CoinGabbar",
+   "published": 1796975100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796976083,
+   "id": "91181cb37efc137d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c969a6c32db3bb27": {
+   "title": "Cardano Price Prediction: Can a 30x Leios Test Rescue ADA From Its Falling Channel? - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYl95SV9pMXhiOUcyZXpIUVh0bDlKR0JacDliU2NXNndqWTBIX0Fka1NxS3VCbHVZZ3FiUVNiYTREMGN5TDhRMXpGbm5Jdm1VdnhQYzU3Vmc4RjVVNTAwejdpV1p2NlZ4X1hBaEs4TWJuSHhQUWh2SGZPck1OLVlKd2lvYW83LTBTUDVwM3c5VkRLTDc0dHVPWGR0OEdkeF8wRGxxSFB6VW14QQ?oc=5",
+   "summary": "Cardano Price Prediction: Can a 30x Leios Test Rescue ADA From Its Falling Channel? Coin Edition",
+   "published": 1796975100,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796976083,
+   "id": "c969a6c32db3bb27",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
