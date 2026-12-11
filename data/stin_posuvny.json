@@ -16,15 +16,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1796986263,
+   "checked": 1796986888,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.71,
-   "last_price": 0.7816,
+   "unrealized": 4.62,
+   "last_price": 0.7799,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.97,
    "notional": 804.11,
    "entry_ts": 1796953869,
-   "checked": 1796986263,
+   "checked": 1796986888,
    "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.74,
-   "last_price": 0.0476,
+   "unrealized": -3.21,
+   "last_price": 0.04751,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -114,59 +114,6 @@
    },
    "base_risk_usd": 9.97,
    "orig": "papir:48"
-  },
-  {
-   "id": 95,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1446.11,
-   "sl": 1463.5688485042099,
-   "sl_initial": 1463.5688485042099,
-   "tp1": 1419.9217272436847,
-   "tp2": 1411.1923029915797,
-   "tp": 1411.1923029915797,
-   "qty": 0.591530190495351,
-   "qty_open": 0.591530190495351,
-   "risk_usd": 11.53,
-   "notional": 855.42,
-   "entry_ts": 1796978459,
-   "checked": 1796986263,
-   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment ETH +0,04 (54 zpráv za 24 h); trend: cena 1 446 $ pod 50h průměrem 1 460 $; RSI 14: 45",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -9.8,
-   "last_price": 1461.67,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - TradingView",
-   "fees": 0.427709,
-   "slippage": 0.171084,
-   "funding": 0.0,
-   "funding_ts": 1796978459,
-   "trailing": true,
-   "atr": 11.639232336140056,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.6 ATR"
-    }
-   },
-   "base_risk_usd": 11.53,
-   "orig": "papir_graf:53"
   }
  ],
  "closed": [
@@ -5853,6 +5800,65 @@
    "gross_pnl": -19.96,
    "pnl": -22.98,
    "r": -1.01
+  },
+  {
+   "id": 95,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1446.11,
+   "sl": 1463.5688485042099,
+   "sl_initial": 1463.5688485042099,
+   "tp1": 1419.9217272436847,
+   "tp2": 1411.1923029915797,
+   "tp": 1411.1923029915797,
+   "qty": 0.591530190495351,
+   "qty_open": 0.0,
+   "risk_usd": 11.53,
+   "notional": 855.42,
+   "entry_ts": 1796978459,
+   "checked": 1796986263,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment ETH +0,04 (54 zpráv za 24 h); trend: cena 1 446 $ pod 50h průměrem 1 460 $; RSI 14: 45",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1461.67,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - TradingView",
+   "fees": 0.860582,
+   "slippage": 0.344233,
+   "funding": 0.0,
+   "funding_ts": 1796978459,
+   "trailing": true,
+   "atr": 11.639232336140056,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.6 ATR"
+    }
+   },
+   "base_risk_usd": 11.53,
+   "orig": "papir_graf:53",
+   "exit": 1463.5688485042099,
+   "exit_ts": 1796986380,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -10.33,
+   "pnl": -11.53,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -6794,14 +6800,14 @@
   ],
   [
    1796984465,
-   2248.32
+   2250.03
   ]
  ],
  "next_id": 96,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796986263,
-  2248.32
+  1796986888,
+  2250.03
  ]
 }
