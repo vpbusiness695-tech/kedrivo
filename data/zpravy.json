@@ -1,81 +1,5 @@
 {
  "articles": {
-  "e85808472a91fcc6": {
-   "title": "Polymarket Lists Perps on Perplexity, Cognition and Anduril",
-   "link": "https://thedefiant.io/news/defi/polymarket-lists-perps-on-perplexity-cognition-and-anduril",
-   "summary": "The cash-settled contracts offer up to 3x leverage without conveying shares. Polymarket bars traders in the US and Canada from placing orders.",
-   "published": 1796857388,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796857854,
-   "id": "e85808472a91fcc6",
-   "score": 0.358,
-   "words": [
-    "lists",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "14c9e80b1df7da09": {
-   "title": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWNKa1JxeWVxVE12UUxrZFI0WWxmSzBpNjFUQzQ5cE1vVzZzUXA3MUwtT00xM3pDTVB3SUJodDRPdnNLY1QxWDlianFESG9XZXVxWFNmSzBtR1hNc2RIWGs3WGlZd1dkODJkUUlORHkwV3hJYnlWZ2ppZGhYR29Hdmw1VDZoVFRrdGY0YzdWdkF3V0FLWGU3UU8wUTJNYzJaRGVuT2tsdnZVUXdwZGxjdmNmMGdPME14TXJXM2VRNm1lSEtDTmZSSmhjRGdSZw?oc=5",
-   "summary": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? 24/7 Wall St.",
-   "published": 1796857620,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796857854,
-   "id": "14c9e80b1df7da09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "649c1e8f379ee132": {
-   "title": "Broadridge pilots stock tokenization for employee shareholders",
-   "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
-   "published": 1796857825,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796858466,
-   "id": "649c1e8f379ee132",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b0f1dddce914a399": {
-   "title": "Why Bitcoin Is Gaining Again - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jdTRFZ0FYQVJfTnQ3eVhFMUpQU2FtSHVPZ2RsQ0dVSTJXeXRKeFVVRFBVRjNBX3ZicGlzUU5IUG5tUTBHZktfbmRsUjdORnlFQlhSaElOaVpNRVE3QVFHTnFJeHVCNWlkSVJKenh5V0NvMmtrZVlIaVZjUQ?oc=5",
-   "summary": "Why Bitcoin Is Gaining Again The Motley Fool",
-   "published": 1796857682,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796858466,
-   "id": "b0f1dddce914a399",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9be0d95d9e2d6a51": {
    "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
    "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
@@ -246,23 +170,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3a25939e75215019": {
-   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZ3JWeHM0WUJFYlU2S2l6UWVBWm04X3pyTHVIYmd5bFJyc19jbDk2c0otMGxoRy1ZbWFtazVUSWpFMzg0VHpibzMzZmxTNU5PcXZ2SGFNWmhCSzVwdktoWVlSdkt0VmRFNzZ4WVB1X2t4LVBEMmRxaFR2ekpFWEh2ZU94cWhaSkhYSjM0aGdQS0g0a3dIZ2Z1RXVQbFZTc3BrR2xCX1BuRWFQNnNEMDFUWTdIX29MNjZwaUp6Yi1ranVTSGg0cHd2WEVxWlBERzZhT1QyR0FOUGJEU2UyaUI4SlZCZ0VnSGFnT3JteHVEbXpralY4TTJTYTRFYmdPcWVtMElpcGZ2Ui1Cb05ibUh2YktEVFNGZUVuWjFrRTY2N25xTmtPTlo4NUFGNA?oc=5",
-   "summary": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? The Globe and Mail",
-   "published": 1796857366,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796860254,
-   "id": "3a25939e75215019",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 3
   },
@@ -1397,23 +1304,6 @@
    "kind": "makro",
    "first_seen": 1796868651,
    "id": "c50a10c56f08c539",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b99838d4ff57072": {
-   "title": "The Fed Signaled That More Interest Rate Hikes Are Coming. Here’s What You Need to Know - Investopedia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemU4bWtuS2YwV3laX2xmUjBWX21pNFpESmszSDFoa09FLWZ4b2RoZnplcHVKR1FCMktoeTlZYnA5UXJsdkF6S1JDLWJ4VllDTmx3MkVHMHhuX0VoZzJYdjc1SFZLUzNpcFNDOV9fREV3YmVGcmpzdVF6azFFOHljSkdDdGxpSElLd2o3aUdqMDBzWjE0MlFGTHhUNUZoaUtuU2t1VEVyaElpVmJhbTRSUnNn?oc=5",
-   "summary": "The Fed Signaled That More Interest Rate Hikes Are Coming. Here’s What You Need to Know Investopedia",
-   "published": 1796857767,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796868651,
-   "id": "4b99838d4ff57072",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -8185,23 +8075,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "ac81ba294ee73b56": {
-   "title": "Jito Price Today | Live JTO Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NUllVdWRIdlVjLUxWMGNva0NFYnlGUW1Bb2pWVVh2eXNBc09nYlJCU2NWQ1BVQ0x0QUNCd1pmakp6V3ZyQThaa3daZjRVNFlVd1E?oc=5",
-   "summary": "Jito Price Today | Live JTO Price, Chart & Market Data Binance",
-   "published": 1796857675,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796901662,
-   "id": "ac81ba294ee73b56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "f064b6ebe8039575": {
    "title": "Dogecoin price on Dec 9, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -36882,7 +36755,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5952d3492c9f9e54": {
    "title": "Orbiter Finance Price Today | Live OBT Price, Chart & Market Data - Binance",
@@ -36899,7 +36772,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -41245,7 +41118,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "252f68e19035ef69": {
    "title": "ServiceNow Tokenized Stock (Robinhood) Price Today | Live NOW Price, Chart & Market Data - Binance",
@@ -46276,7 +46149,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b82e1fe8305e6cdc": {
    "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46293,7 +46166,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bf7944d05a70ab56": {
    "title": "Gemini Predicts Dogecoin, TRUMP, PEPE and Shiba Inu Prices if the Bear Market Lasts Through 2027 - 24/7 Wall St.",
@@ -46642,7 +46515,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -46683,7 +46556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -48601,7 +48474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -48963,7 +48836,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "77eab7c57c4c8d6a": {
    "title": "Litecoin Climbs 10.24% In Rally By Investing.com - Investing.com UK",
@@ -50570,7 +50443,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -51130,7 +51003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -52277,7 +52150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -53876,7 +53749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -53984,7 +53857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5b08b7f7c66c299d": {
    "title": "Ethereum’s Trump-era bull case: policy wins, corporate treasuries and a president profiting - Thousand Oaks Acorn",
@@ -54996,7 +54869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 10
   },
   "679df64261cf482d": {
    "title": "What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.",
@@ -55015,7 +54888,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "06dc342b1d072fd5": {
    "title": "Here’s how bad the Nvidia scandal could get - Vox",
@@ -56015,6 +55888,103 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "9bb0da1c26144dfc": {
+   "title": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVRscUUxZ2s0amx5dHVPZWtDdy01X1h5MlhvMFVsVE5sVWdNcE1vTjZxQTV5dnByRWQyLWJMSEVwLWdIX0VON3h2TjhLeXRENzFhZy0zYlRtUkhMd3ZJMGdrUHJuU3VfVHN2YnRpYjJSYllQU21mbFlYV1Q4SVVPSUMxamFtcUpnSnc2QW9BeUFIZw?oc=5",
+   "summary": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong Yahoo Finance",
+   "published": 1797028920,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797030661,
+   "id": "9bb0da1c26144dfc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89e594c56be3800f": {
+   "title": "XRP price at Dec 11, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEtMaEJfZkJKSkwyUjJYbDllZkpIUk1zY3pZUlc2X2tpTjRJd0VKQ2NteXk2Sk1fb21HUTdZNFNYM2dpZjVUd0lnWjVmOHktODlUMk0xWFNqSW8yUmlJa3FURUV4aXRNQUtqRmNCNjUtNHU1aGwtZWRob2R6Z3p3V09PenNVTm5tVHVfc1pWeDFFWUpVQzljcXBCTUpuNzVXRjlsSkpBcm0wbTUwSXc?oc=5",
+   "summary": "XRP price at Dec 11, 2026 at 7pm EST Crypto Prediction Market Robinhood",
+   "published": 1797030180,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797030661,
+   "id": "89e594c56be3800f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "f0b0f7d4e40c707a": {
+   "title": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUROMU9iMHFYQlBnbGhUbnFxazBYTUY3NWxrcXhuaWNISGFsNzg0SjNrYko0OGkwYVZ3eWR6dXIxYnlWSS1BUzhBSnlKeHJfV05KZXJ6c3pzUk9XeGN5ZFVBc2VyNW1Yek1jVkdid2hlakpFdk5jRW91Vm1lRVpvM0ttelpzREtGWEszRldGQ2t1T1NEY1hUQmxLNjc5NGNVaVE?oc=5",
+   "summary": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide GuruFocus",
+   "published": 1797023110,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797030661,
+   "id": "f0b0f7d4e40c707a",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe87975f06725074": {
+   "title": "Dogecoin price on Dec 11, 2026 at 6pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWJDSVdYd0s4VlRCSUQyaVAxc05zc1ZTR0dOeG42dEhlSi1hRjE5SWo2UlYwa2pRamJYcDRoT2FpMEdvQ0RRbFNkN2FDWThpRGJPWHoyWTV3c2NzZUpxOFQ0NHI2SnFjTkRyUUx1dWE2cTk0Y2ZuTlpjc1RjTTRJZnhGYVA5SzBoQkJJdDcycnhwcWVzZFNfeUx6VzRWcWlvbmdJQVpaSnVYTkV4dXdZd2ozVmM?oc=5",
+   "summary": "Dogecoin price on Dec 11, 2026 at 6pm EST Prediction Market Robinhood",
+   "published": 1797026573,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797030661,
+   "id": "fe87975f06725074",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "8c1cbd549e89b789": {
+   "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS0k4VE1sbzJ0VmFfa252OFdRekVsODZ1b3hnV0pab2RZWGliWFhuaXJneG8yM2lBY1dlWV8zNGtKVkItWkI1dFVNZUxVd1BjaEwtU2JQSXlVMHMzV01SWGhoWV8wcjJ2Q2U4NDM5d05QQjlEa3ZRUmNPWGNSQ191SkpQZVp5b1Zia3ZnYWVsMzRvLTQxSGZrNExWZzJ6TWtfTjc2cURMUlp1WHhlbHdNQ3VXVFRhQTNhU2RieEwwOWVZV1h2dXpNNHdkYU53aFNnaVBDZWxaS2I4ZzBxcWhDV20tc0FXcWhsU1NaYg?oc=5",
+   "summary": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January Benzinga",
+   "published": 1797023406,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797030661,
+   "id": "8c1cbd549e89b789",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
