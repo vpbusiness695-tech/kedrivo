@@ -1,100 +1,5 @@
 {
  "articles": {
-  "ed6f95bf8486ef25": {
-   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
-   "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
-   "summary": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
-   "published": 1796844430,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796844676,
-   "id": "ed6f95bf8486ef25",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fcb9e5e3118c9fcf": {
-   "title": "Tether Says USDT Reserve Cushion Is Above $6 Billion",
-   "link": "https://thedefiant.io/news/tokens/tether-says-usdt-reserve-cushion-is-above-6-billion",
-   "summary": "The stablecoin issuer says USDT remains fully backed. Its September attestation showed $191.45 billion in reserve assets.",
-   "published": 1796844438,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796844676,
-   "id": "fcb9e5e3118c9fcf",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1a9384436508eacb": {
-   "title": "Ethereum’s New Quantum-Proof Devnet Goes Live With 65K Validators - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLVFwdVk5TVpVSGhUS0NyNmJ1OERiSzlYQXRiazd4R3h0b2o1V3pPMFJSUlNCbVBwcUJwU1RuLXBRa3VRWm5FTjRmQjBVbXlma1oyNW5pdDVVT1BaTmF6S05DSThoZHhmTnkxX2U0Uk9vN0VPbzdCS1R6MXZUUTRRVkZFMnpyNlpiTVVRUndiWjdVMGlVWF9YNzhiVDlsbGJpaDk3TQ?oc=5",
-   "summary": "Ethereum’s New Quantum-Proof Devnet Goes Live With 65K Validators CryptoRank",
-   "published": 1796844378,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796844676,
-   "id": "1a9384436508eacb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf639796b5daef81": {
-   "title": "Bitcoin supply held at a loss reaches highest level since August 2015 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52YS1mUV9QbkZENGpQQmRMS0RNeEp6bVdQb2RUWUlBaDVsclJxdndOV2pMcVdUOWZGenVsdDhEUkZ6LXk5cHo5M3A4end6OUFKeVRqS18zUE04WWVTYkRVUEs2Qmp2bUhzdVhfVGVMQXM?oc=5",
-   "summary": "Bitcoin supply held at a loss reaches highest level since August 2015 Crypto Briefing",
-   "published": 1796844080,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796844676,
-   "id": "cf639796b5daef81",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9c7301f04d6bd92": {
-   "title": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill - khbs",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KOVJGZlpJY2ZwaklQYWhHTVl0ak1rVE1hS2p3MkVtbl9NUlFqSEEwQVJGOGtDbGVwbEs2VE9PdExrbWFTdXlWbkRUUkZHcU53Y0s3bHFOSTZTazV6Mk1NQVRVZGI0S0hqQWlQeVA2U0NhcExfZzhyVF9R?oc=5",
-   "summary": "The Fed just hiked interest rates. Here’s how much that will add to your credit card bill khbs",
-   "published": 1796844104,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796844676,
-   "id": "f9c7301f04d6bd92",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "dd342eed403280c5": {
    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
    "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
@@ -235,25 +140,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "07044b93190feccc": {
-   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSVVyWEVyTGhGWlhQcUI4Q0xoUGd5ZTRacXZfSHU3UURobTA2dmJIMEdyWlFYTzVkUm9OS0oxMmE3Zmh5YmN5R1B2NmhWb09KLUYzYkFJS0QwSlNfeE41NGY5SHZYbG9RZnpCVWttX2dJMmUtYkp6TjRjcHZ5NVRwR1R1b0UwblJRbHByY0FXZ0tWTldkTWY2dnV2YzUwQkZ3T2VDaUQ5Wk1xdmZnMURPRG53VlRSNEFhOEJQZkw4dXpZTmtPVlUyUlJMNA?oc=5",
-   "summary": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter The Block",
-   "published": 1796844420,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796845260,
-   "id": "07044b93190feccc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "112d46d28abb3aba": {
    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps - Decrypt",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjBSZ291eTY4RWR3ODd6ODJtWk00V3VTWjY5MXBOTFN2VTdPR2tzUVNUSzROcjRkLVlfWGFhTWU2c3N2T0xrRjNLR3ZNZ0dqckwyQ2p5SXRqZ1BNcllndUlpYVZpRGxtVjlyTmdxREJqNW9zS3U0NEdnMldIQTZFUFhXMHg2MHhhWTlfbnB6a0hWM3lLMWlyU0twaGZ5R0R2ajdOUjNB?oc=5",
@@ -272,23 +158,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "565dbccfa72974cd": {
-   "title": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd2FvdjRpME9ZYW84cUxNTm9PN1RzaVFBOUpnUnpaZFBlYlhKcW5XNy1oQ1hiRkJVRjJ2X2J0b2FiY2VmUncxUkM5QU9vWmRuZmJpN0t5b2QzQkNRSW16RVRwazU4UGxfWFlBemlraFp0NjVKZEtKUnF5Q1VXaUhNeEJ4SllweFpiVXhQUTRjWF9sQ2pZLVdteUFTUENSYTBtczBoY2dtRk1iVHJ2bWVHNkZiT2JYX3BLWEE?oc=5",
-   "summary": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia Coin Edition",
-   "published": 1796844337,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796845260,
-   "id": "565dbccfa72974cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c78ff3cc639dc5f0": {
    "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027 - TIKR.com",
@@ -672,23 +541,6 @@
    "words": [
     "rally"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ada0b28d5a5141c": {
-   "title": "The Fed Signaled Two More Rate Hikes Next Year After the Latest Increase. Stocks Are Falling. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmVIdjN2V3FKOHdJNUtlcTI0blc0S2tDYzA2dFE0a3RMZFNlbThMWndkWEs4dlBtdGNMQ1ZKM05GV3Joamd5SkszUkdIMHFZRmN6Ymw5a2ZNRF8tNG9qYVVsVDNVVVNTMF9obzExd0Q3b2JBdGMwMkFTNFZ6ZS02Ung4cXNaZURpWFduZkZ3bWd5SE41LVE?oc=5",
-   "summary": "The Fed Signaled Two More Rate Hikes Next Year After the Latest Increase. Stocks Are Falling. Yahoo Finance",
-   "published": 1796844420,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796847060,
-   "id": "7ada0b28d5a5141c",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -1806,25 +1658,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2ab9add457adda39": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Seattle Post-Intelligencer",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc0tfM1E3Z1FXRkVvVzRGSW9tT0ZiZGRmNWhpOVk4LUVCY0U3UWQ4eGZsTC1Cd0o4bDY5MU1LR043WHVrOVZBeUptaWVmdnV6Y2s3OHVWcE1UUWFXTllBMVZhQ0FjbXNqWDZXQ21vNmh4SDJMMTN1bVhHcm1GVnhMYlMyVGpSSWZIaFpIczlBZkZWUQ?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Seattle Post-Intelligencer",
-   "published": 1796844112,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796850654,
-   "id": "2ab9add457adda39",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 6
   },
   "e5fd0d0bf1abeee6": {
    "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
@@ -24998,23 +24831,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "af643fb59dd0b629": {
-   "title": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTjFwUEhFVy0tN1BRd051YnNxY2xRS1BtYXVjZkt0Wm51REtMaTZqRGZydlh1WWsyMUdWR1JPZU9mNGt5WldDY1c3ZEx2Q3hNYjNWRg?oc=5",
-   "summary": "The Interfold Price (FOLD/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796844180,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796924463,
-   "id": "af643fb59dd0b629",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "f125721dfe64c2cd": {
    "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports - The Block",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUjZXUEh6TUFpZnFFT0Q5dnRkX0xhYWR0Zlo0TllUUFFQM2NhYUdlX3o1Mks3STY1UklZcW1yVFlyVW5lT1k5Z3RPUUVoTllOanJwMk5RRGd5ckFZVUM5anJuYk90UEt3dnVWUmI1dGMyUTQwUnB1NkRFMDNNWTBxTm9MWlZ4VTdHUlE0NHd4NGtSdDY5dkhPZGY0Y1U5UUtxN1oyc0swMkFfNVZJZjFnUm94UHB6NTFaNzdScUNIYzhFSXJzcXlKZFZES25sTFE5YUpyc2JrZGRPdmR0VmlnaA?oc=5",
@@ -28128,27 +27944,6 @@
    "coins": [
     "XRP",
     "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "95a9440343bba45f": {
-   "title": "Cardano Eyes Global Breakthrough as UN Partnerships Expand and Quantum-Resistant Upgrade Targets 2027 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONEsyMmNtTV9BSzdKLThCLVgyOHFsYWN3SFR3Y2ZCR2RCZ1UxYlVaNjhEb3hvVVhOSEp0U3lMdEhrTWtLVDZHay1ENWEyUGFVZ0t1OWVFUjBiVUV6aHVPLU5Ka29hOVk4M3ZUMy1JS202TFY3R2ZnN0lWQWhraTM3M0lIcmJwbUxCeXlaWGw1QmxMMmJsRy1ZeW9RMEJTSllCNkVndWcxR2Z2TGVSQ2xkX1Boa0FiMk1RbEV1NkJLTUhweE1OWWd2OXYwdkhmRTRoYWwzNHlB?oc=5",
-   "summary": "Cardano Eyes Global Breakthrough as UN Partnerships Expand and Quantum-Resistant Upgrade Targets 2027 CryptoRank",
-   "published": 1796844351,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796930467,
-   "id": "95a9440343bba45f",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -47845,7 +47640,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66daa37ada01f90c": {
    "title": "Bitget Wallet, Frontier partnership brings Solana rewards to 100M+ users - Crypto Briefing",
@@ -54453,7 +54248,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4d1d84f3472f6bd9": {
    "title": "Fed rate hike raises concerns about 2027 freight demand and logistics costs - Logistics Management",
@@ -55751,7 +55546,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c4bd527ac061ace9": {
    "title": "Nvidia Stock Is Down for 2026. Is It a Buy Heading Into 2027? - The Globe and Mail",
@@ -56595,7 +56390,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "51ba264b2915e158": {
    "title": "Nvidia Hasn’t Been This Cheap in Over a Decade. Is It the Most Obvious Buy Heading Into 2027? - Nasdaq",
@@ -56867,7 +56662,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "36336c4ad5e36208": {
    "title": "Convert 0.001 LTC (Litecoin) to IDR (Indonesian Rupiah) - Bybit",
@@ -56922,7 +56717,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "85fbf6f65ad1a4de": {
    "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
@@ -57741,6 +57536,196 @@
    "kind": "makro",
    "first_seen": 1797016864,
    "id": "f342dda5fc5df36c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa33f60374d3b483": {
+   "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDc5S085WEx3ZkpGMDFuT2plLWNMZDFsVFVFb29GLThOdVdBc3RxQmYzQlhTUzNfa3RBdWl3SVo5THMyaXdTWVpCQmxSSnYySVlPOTJocU1JaVo1NmYwU0tfb1Vwc2xxRUhuS0JaUndNbU5MUW1TRk43NFgwZXdhVHNwbHhlTVVxX2EwckZ4YkR5bUV4dzhWSzM1WkFwWVdka0hoWXRTX3dyMkpJ?oc=5",
+   "summary": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist WSJ",
+   "published": 1797011721,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797017240,
+   "id": "aa33f60374d3b483",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68b12a5252496921": {
+   "title": "Ethereum Worth $133 Million Moved from Dormant Addresses - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHdEcEJXWmFRZHRrUDkwV3o3ZXJ0am5IUnZPUlJUT0VYaFdKLWxWcnBGenlNbUstc3BJaVROd1h0dVo4X1B2Y24yUWZoUko3VkliRkgzZDZjQ1ptSlByaHFIV3pJUTlRNFlFUlVBbEhNQi1XSWJDS2dhbHRfVmp0TDJyNGZDQQ?oc=5",
+   "summary": "Ethereum Worth $133 Million Moved from Dormant Addresses ForkLog",
+   "published": 1796999400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797017240,
+   "id": "68b12a5252496921",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de5de1cd5c2fc3f2": {
+   "title": "Ethereum’s Glamsterdam Upgrade Targets January 26 as Developers Reject Delay - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GZkVlV2xRVXE4UGU1c1dvNWlqNUhYdlU1SGJ3S0M1c0d5U29QTzRLMEh1MWlwRXJfOWFxMDdkcHlHaGphX0ctUWZmUWhSYmpoMEMwZldhMXFPZw?oc=5",
+   "summary": "Ethereum’s Glamsterdam Upgrade Targets January 26 as Developers Reject Delay Cryptonews.net",
+   "published": 1797016787,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797017240,
+   "id": "de5de1cd5c2fc3f2",
+   "score": 0.149,
+   "words": [
+    "delay",
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a036a29586c0b1bc": {
+   "title": "BlackRock sees major opportunity in tokenization but warns blockchain adoption alone will not drive token value - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbFQxVE1CSnlleFhGTk95T3VLYjJtaHotVDEzcWluY2NXckJOZXAzTGd3cnM2c09fTFR4R2pVRDNCcjZGcnpaSkJvZElnUWVobktzVGFib1pPWTBVTEljNFFzcUtYd1NrN2NRWEtXU2w4dE5PNnQ4cWFwd085aTRDXzNn?oc=5",
+   "summary": "BlackRock sees major opportunity in tokenization but warns blockchain adoption alone will not drive token value Crypto Briefing",
+   "published": 1796998454,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797017240,
+   "id": "a036a29586c0b1bc",
+   "score": 0.221,
+   "words": [
+    "adoption",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec3aa876ed93882e": {
+   "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQjVaYUx4T0NPcnpNYzZGVkt2VDNNSkc1UlNTOTBtdk9kcXNZQ1ZBX3doLU1RQnlPZGhRWXc3T3hoMTRMVjBxb3UtWWtCTGVsWlEwVFZZVllzQVVydWF3dWpDWWVJTVJ4aVFDY2x4SmhFckR6TjIzZkhpX09kS3RtLXZDNWRWTUNPR2NUT3NtWnU?oc=5",
+   "summary": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures Binance",
+   "published": 1796982779,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797017240,
+   "id": "ec3aa876ed93882e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93275e209dd2f7fb": {
+   "title": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Ua0EyRUhkTjI5Qi1rcGFub0w3TnJrWlZNUlZQeDdZUmk2X2lHbkNHelNXaGYwb1I0Zm44?oc=5",
+   "summary": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X | Cardano Feed Howl.Link",
+   "published": 1797017103,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797017240,
+   "id": "93275e209dd2f7fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0e4930f0f29c0cd6": {
+   "title": "ADA's chain hasn't stopped once since August 2020 | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKZVJGT0F1SEtFMmtoQVdLbTlSM3dzc1puVEtxczdjX1BrcEt2ZHUxMGh2cnNlWWhYUi13?oc=5",
+   "summary": "ADA's chain hasn't stopped once since August 2020 | Cardano Feed Howl.Link",
+   "published": 1797011127,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797017240,
+   "id": "0e4930f0f29c0cd6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca6a4848a57225a7": {
+   "title": "Nvidia’s stock bounce fades under congressional scrutiny, legal risks - AP News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQmlYX28zMzhBd2NpdjYwa3hQRDBtWmxkNmswOWpUUTIzeW9ib19ESDhIdFQ5eXB1R09BbXJ0dy1kR0xoeGNCVkZxRmdHTmh1TXVQZ3IydXpJZHk1M2dmSUNPV1RCQURpdkZHY1ZMdUFTb045alpmM2FEU0lZYUIxQ3VZanJEZw?oc=5",
+   "summary": "Nvidia’s stock bounce fades under congressional scrutiny, legal risks AP News",
+   "published": 1797008220,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797017240,
+   "id": "ca6a4848a57225a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "52af8eff09b8a140": {
+   "title": "New CNN reporting: Senator pushes for stock trading ban weeks after buying Nvidia stock - CNN",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXy0wMFJDN3dTOFN5eU1XMGszZnZkSEdDMDJIVXlPbGxLVGpMOTJCLWh3Z3ppTzN5aGZDdy1FVnBiZ0tTTm1WV09TcXJmSm5OSzFHMTgxcjd1cU9hZUIyUW5NT19RY1hzREYxV2dfbTdONjNuRzZWeGtLRXlLdkctRDgzRV96cVphX095emJhdndlOVpfLV9HRk1xYUNvQnpQLWJ0N0lBU3M3Uzg?oc=5",
+   "summary": "New CNN reporting: Senator pushes for stock trading ban weeks after buying Nvidia stock CNN",
+   "published": 1797016589,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797017240,
+   "id": "52af8eff09b8a140",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d985ec7da521c7cd": {
+   "title": "Fed Raises Rates a Quarter Percent: How It Affects Your Debt and Savings - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEI2eWVqTGFsMzBubjI1ejFiNzNHbE5BS19QNXA0X1FyRG1oR1V2b0dYTVYtZnpMb3FiOWJ3OG53eElSenEzS21ueVBrYXI3ZlVkOWRwRHVNeU1oeWRUZGw3MEtCZnNFNkxyUGhYUXVKb0NxbDhfTk1Yc0NfYWR4ZzBfX0Vpc0RfNHl0RFhOYTVBYUdsQXJCM05EdDZEZw?oc=5",
+   "summary": "Fed Raises Rates a Quarter Percent: How It Affects Your Debt and Savings Yahoo Finance",
+   "published": 1797008449,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797017240,
+   "id": "d985ec7da521c7cd",
    "score": 0.0,
    "words": [],
    "coins": [],
