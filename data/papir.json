@@ -1,6 +1,63 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 52,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 45955,
+   "sl": 46492.25022804895,
+   "sl_initial": 46492.25022804895,
+   "tp1": 45149.12465792657,
+   "tp2": 44880.4995439021,
+   "tp": 44880.4995439021,
+   "qty": 0.034343289515833715,
+   "qty_open": 0.034343289515833715,
+   "risk_usd": 20.67,
+   "notional": 1578.25,
+   "entry_ts": 1797002465,
+   "checked": 1797002465,
+   "reason": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,35 (139 zpráv za 24 h); trend: cena 45 955 $ pod 50h průměrem 47 005 $; RSI 14: 31",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.1,
+   "last_price": 45955,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance",
+   "fees": 0.789123,
+   "slippage": 0.315649,
+   "funding": 0.0,
+   "funding_ts": 1797002465,
+   "trailing": false,
+   "atr": 358.1668186993003,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.67
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -4076,14 +4133,14 @@
   ],
   [
    1796999479,
-   2067.34
+   2066.24
   ]
  ],
- "next_id": 52,
+ "next_id": 53,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1797001867,
-  2067.34
+  1797002465,
+  2066.24
  ]
 }

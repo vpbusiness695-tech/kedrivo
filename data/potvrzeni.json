@@ -30,6 +30,10 @@
     [
      "papir",
      51
+    ],
+    [
+     "papir",
+     52
     ]
    ],
    "confirm_ts": 1797001200,
@@ -58,12 +62,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1796989261,
-   "until": 1796996461,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797002465,
+   "until": 1797009665,
+   "status": null,
+   "trades": []
   },
   "DOGE-short": {
    "coin": "DOGE",
