@@ -1,95 +1,5 @@
 {
  "articles": {
-  "12c67fff2210fa65": {
-   "title": "Firefly Says Service Is Back, Promises 1.2x Repayments",
-   "link": "https://thedefiant.io/news/hacks/firefly-says-service-is-back-promises-1-2x-repayments",
-   "summary": "The plan covers qualifying losses in Firefly’s Token Account only. The app told users to check their new addresses before sending funds.",
-   "published": 1796794288,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796794852,
-   "id": "12c67fff2210fa65",
-   "score": -0.173,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e5b1816467d763ee": {
-   "title": "Ankr Liquid Staking Shutdown Sets February 10: Withdrawal Deadline - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXVUS3pjSXJtQ1lHOXRBZUZXX0RlTlVzblZ0WENXUC1ubTJUb2QwUUE1Q05QcXNvWldhMkNBUzRyNUJPeTR1bFRMbmJqbklCdVZDWm5kaVVxWENqdFVHZjI5Wkd2ektQNkNLTDJkRGFXQUIyUHVVLUVKaFk2WEM2bTZqVm8?oc=5",
-   "summary": "Ankr Liquid Staking Shutdown Sets February 10: Withdrawal Deadline CoinGabbar",
-   "published": 1796794500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796794852,
-   "id": "e5b1816467d763ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a2560416493edfbe": {
-   "title": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5",
-   "summary": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say Forbes",
-   "published": 1796794423,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796794852,
-   "id": "a2560416493edfbe",
-   "score": 0.929,
-   "words": [
-    "rate cuts",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b2b32b8b6a06a1b8": {
-   "title": "How US Inflation and Fed Rate Expectations Could Affect Major Currencies - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWJXc3F3OUFnTDE2MHhKbXdhSVN1MXk0YVRaZFJKcXNoMWwxUDBINV9xc3hwUEp3enc5RUxGX2F4d0tMbmpadzdEdFpYc0FoTjc3a0tIUkpsTmpIVndUYlRDZEhpeUx6b2dDRUZzTkNiSXNLbGtIcXMtem5hUzZNV2hON3hJM3JCWWZ4dkJaazJLT0dKQkdQQTAxSXpLWS1NQl95OEkxWi0xVEI2d0FmWG1UaFFtYWJZ?oc=5",
-   "summary": "How US Inflation and Fed Rate Expectations Could Affect Major Currencies Investing.com",
-   "published": 1796794328,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796794852,
-   "id": "b2b32b8b6a06a1b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "085e48a1e90517df": {
-   "title": "Japanese Yen weakens as Fed rate decision looms - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTDdkSzZRUVBGRkNmLUVoaWc2ZkRkVWdQZWVoWThlbTQ1bzNadG82cXhSUy0yOUphUThjLWZ0ZlMxaVgyTGxGRXYzMDd3OTBwSHpUWWpKZmxCQnQ2d3ViMmw4U2piellhak1uSHZ1WTJoRmJibGRoN01OMHRhbW1DeGZYaHRSN2lheTkyY2lLSk85TjRD?oc=5",
-   "summary": "Japanese Yen weakens as Fed rate decision looms FXStreet",
-   "published": 1796794468,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796794852,
-   "id": "085e48a1e90517df",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "ece0530499a3b030": {
    "title": "Sui Activates Quantum-Resistant Transaction Signing",
    "link": "https://thedefiant.io/news/blockchains/sui-activates-quantum-resistant-transaction-signing",
@@ -259,27 +169,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1e8a53e2b62ccc2e": {
-   "title": "Litecoin Slides Below $34.66 as About 68% of Binance Futures Top Accounts Stay Long - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tSUlYb213eWcyNi01amZpTFVoLVVnVjVhTWlMbF9iZUNQUGo3bU0zNjVFZ1JucGhyWW00MF9UZkVlVlZYUHVZU00xY3lpR1RVR1UzMlBJUFl5Zw?oc=5",
-   "summary": "Litecoin Slides Below $34.66 as About 68% of Binance Futures Top Accounts Stay Long www.tokenpost.com",
-   "published": 1796794807,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796797268,
-   "id": "1e8a53e2b62ccc2e",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -4563,26 +4452,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "ebb2f6a13b0681f3": {
-   "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "summary": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates AP News",
-   "published": 1796794500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796813461,
-   "id": "ebb2f6a13b0681f3",
-   "score": 0.221,
-   "words": [
-    "lower",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "46bb1efb4e97652b": {
    "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision - AP News",
@@ -25809,23 +25678,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "658aefffbf67aad8": {
-   "title": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfeThkZjdSdjd1S1A5MGtfMk9vS2dweWFDLVJQMVI3cjN6VGtiYkt3VEc3d2Z5SGY5Rl93blhfU05tbl9pS1JKUTA2MG1CcnF3Tnd5bkN3RjVyeUhsSEtkcVBEZExZU3pIRGt0YUk4anljUzFlbnc?oc=5",
-   "summary": "RoboStrategy Inc Tokenized bStocks Price (BOTB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796794680,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796860891,
-   "id": "658aefffbf67aad8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "26b692bc1985a55e": {
    "title": "Nvidia Outlines New Risks to Its Business in Filing - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ01GOW9xYUgxeGlYdnNPamt1ODZFMjR0cUE0c0lyeFNhby14aGE3YkZ6X2NoTzBueThNM2JjWVgyQUZDRzNqNWNiTmoxbzBSVUpEOGVMM1N4bUlDcUZjQk8wOXFvR2FqeXZSRTNERXZsVHFrZXFVY1pKZGItZUdnTExIT2VVUQ?oc=5",
@@ -41691,7 +41543,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "0d89b395fd29f6e7": {
    "title": "‘Fear is easing’: Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
@@ -42845,7 +42697,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6c0537d28aeb7a59": {
    "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike - 24/7 Wall St.",
@@ -43285,7 +43137,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "7709df23a28dec80": {
    "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions - CBS News",
@@ -47423,7 +47275,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "56a55089d008e403": {
    "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike - MarketWatch",
@@ -48315,7 +48167,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4059c37aa6603305": {
    "title": "Bitcoin holders see first paper losses in nearly 4 years - Yahoo Finance",
@@ -54572,7 +54424,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b059e8eadfe444d9": {
    "title": "Fintech stocks slide as prospects of more Fed rate hikes and crypto losses weigh on the sector - CNBC",
@@ -55092,7 +54944,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "378b5f93bab2b675": {
    "title": "Why the Fed changed interest rates and what it means for your wallet - NBC Los Angeles",
@@ -59501,6 +59353,120 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
+  },
+  "dfeb208d6dc0df99": {
+   "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+   "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
+   "published": 1796967300,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796967666,
+   "id": "dfeb208d6dc0df99",
+   "score": -0.782,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "aa47aa5543f326b9": {
+   "title": "Zcash’s emergency vote exposes a divide over who controls its network during a crisis",
+   "link": "https://cryptoslate.com/zcashs-emergency-vote-exposes-a-divide-over-who-controls-its-network-during-a-crisis/",
+   "summary": "A December poll backed a conditional Ironwood pause, and June’s Orchard emergency shows how a network restriction takes effect. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796967048,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796967666,
+   "id": "aa47aa5543f326b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b7107c20b45295c": {
+   "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hOQ0dNdFZoV0dEdVdvOWlyYzhBRXpFcEgzUlEzdGx4Y1RvOXUxVEFsZXFxWHZfZHhPVXlWamR6bnFqYjZXZDA1ZkxJT3VsWklzdk5uS0QyenlQN01EN3RMUzV4NzgzS3BKUmFQbXFzRlVRS3hubXg1T0tsbXVkeTZRcklxdENqLWJSVTBTbVB3cDhGdGF5eXJuaW9sVklMTmtXc3JMdUw3Qm84WjdvTkU1TFJIVmNoeFE?oc=5",
+   "summary": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth CoinDesk",
+   "published": 1796967100,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796967666,
+   "id": "8b7107c20b45295c",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "245edb055fcdebde": {
+   "title": "Chainlink Prediction Markets: The $11B Polymarket Push - Bitcoinist.com",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VdWZQUG9WMGhpOGVNN1hCQWhTTW5yV1VzeEthek9ZOVZ5NkRXTVBMd3pLMnoyaHhDdzRSVVpYbllLUzlfWWp0VGk0SG1NaHNweFRCTVJvYzgwQmFqVlN2V3pqOXRULWhOQzhfYTVXRVPSAXZBVV95cUxQX0xkYjhiWldNU04wYmE3UnVVUnJLUERMQ1A0c0FDelc4SXpDTllmcEVoVmtnTDYza2VibXJfQ01hUVE3dzBaNW5XV2drUExpeDZjdkxsbk96RGowVEsyV3c1ZE1WT2VnYUN1LXZOSEhld0FzVjhB?oc=5",
+   "summary": "Chainlink Prediction Markets: The $11B Polymarket Push Bitcoinist.com",
+   "published": 1796921527,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796967666,
+   "id": "245edb055fcdebde",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a99191135dc6ff68": {
+   "title": "Eisenkot takes power in Israel with crypto reforms and tokenization unfinished - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0sxcGtiZDhhMGNLWWg2VWUzWjNqSVVhaUlQTUI3b0VEaG1OaEwyQ2FXUzhuMTNmall0dEQ5Y0Z1M1k2OFRZT1RZSkdpWVEwNkxQWnlzdHlmNGl4bWVfMm1jcVM5RWFZOFR3R1NZcmhyNWlveDNsZU5uNjZlWWdGZTRQYVFsYzhadGlPZXdFUzhjTGNMYVV3Q1JtcGZwckk4MWdBTUtKZmJIN2d1UWc?oc=5",
+   "summary": "Eisenkot takes power in Israel with crypto reforms and tokenization unfinished Cryptopolitan",
+   "published": 1796966967,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796967666,
+   "id": "a99191135dc6ff68",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44b05cc6782439d8": {
+   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - WTVA",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkZMd3dhN3VhSFZaUWxMZDJUaFNYTy1nQmZaSUYxSTJIYXlPZ1ZQWG5HRE9vSUlTWDVTMnRoM2pVWUxIMDNhRi1EREtJVUxXMFViTEJPMlVMdFoyeGxVU2c1dGMzaGQyU09VTGdBMzFQUEY3ay1wNkJiLUs0T1JqaERDMG1Sa2hVWGVUWWJhNmZPWjYxUWtOQXltT1pxWnBPV1dXMlNubDhrZzRfSk5EQVBFaTltRVnSAcsBQVVfeXFMT3luS2pDVm5KWGVtRXJDOTUtZ2RuSUxTM1lkOHVSN0FIZHFBZkl4cllGcEFYdy1fZm5RR2VDR09fVWR6TjV6d2xGRjlnZGxZZklaX3VhZTQ3Q0hUNThvV0QydV9Ba044TF90TGtuV0liSkk3ZjFBVUFvS3huQmhOdmswTDNxbTVVTk9yUVdtN3o3ZDQwalJVMkZRMkdqUW1lY2kydGprdlprWEE2WmVnS0F0MEZpUDRNN1RJZ0hNZjdXVF9GWC1HMnNSZmc?oc=5",
+   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do WTVA",
+   "published": 1796910060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796967666,
+   "id": "44b05cc6782439d8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 8
   }
  }
 }
