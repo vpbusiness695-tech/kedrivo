@@ -21,25 +21,6 @@
    "big": true,
    "cluster_size": 4
   },
-  "c9de1d672bb39b2b": {
-   "title": "Cardano Foundation Funds UNDP Blockchain Accelerator for 2027 - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZeGxnUGZOenB3aDJvYkNzYWhPQ2FvN0FZT1BUa3NkTmEtOHlSZjlMVWowaEUwUFhLTVV3?oc=5",
-   "summary": "Cardano Foundation Funds UNDP Blockchain Accelerator for 2027 Howl.Link",
-   "published": 1796795921,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "c9de1d672bb39b2b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "00fc7e16c14a71b4": {
    "title": "ApeScan Shows Zero APE in ApeChain Attacker’s Wallet",
    "link": "https://thedefiant.io/news/hacks/apescan-shows-zero-ape-in-apechain-attacker-s-wallet",
@@ -79,25 +60,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 3
-  },
-  "6e25d959c9e9159c": {
-   "title": "Cardano price: Foundation backs UNDP accelerator track - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFRLeVctcW51NlNmMllwSnY2VHp5NEFDc0dHSmVTNmRJMWxyblYtc2hzSUpEdnhYalNzY0pzX001V2g0YVJmU3VxY3lGTjdJOGtxQkI5RzhNUTRsT1RuOE4wMU42SlM4R3NBNTdHTG5sOTBFX01abUtSd0l3ODB6Mk1HeDlWTkprTkRYcFN4YTU4anFGNVRzYTlmby1YLXBZT2RuWVh0dkdxNTRWcHRvYmVjUVhyUQ?oc=5",
-   "summary": "Cardano price: Foundation backs UNDP accelerator track ad-hoc-news.de",
-   "published": 1796796076,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796797268,
-   "id": "6e25d959c9e9159c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2eee403f696f717d": {
    "title": "Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters",
@@ -191,25 +153,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 15
-  },
-  "c9bcb122e44f41c1": {
-   "title": "XRP Ledger tests three quantum-resistant signatures in five days - Crypto.news",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3RGR3JpWEw1ekRsaVBnaDBBUXBGR3JFYllKTkZ4a0taRkxUa1hpMmNheUxIa1Nualh3S0lSM0NrVnkxbWJYR2l0ZHJaZXByZmh1NFNnOFpoUkw0a250Z2p3ZTBpak82dUU2ZTlSdmY3ZkJNRFlCUjduVXBoSy1KWjZFSEdWUC1tY2poazlB?oc=5",
-   "summary": "XRP Ledger tests three quantum-resistant signatures in five days Crypto.news",
-   "published": 1796795880,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796797870,
-   "id": "c9bcb122e44f41c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bbe24d00bb4eb60c": {
    "title": "Trump Aide Natalie Harp Emails Fed Governors With President’s Rate-Cut Demands Ahead of Wednesday’s Expec - Benzinga",
@@ -453,27 +396,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "e3221994a4be733f": {
-   "title": "El Salvador Buys 1 Bitcoin for $42,888 on December 5, Its Lowest Publicly Recorded Price - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZmpxRFRWOFJyN2k4eVNhOHdLRnc4T3g4UGRkd2t2blVmNWpNdEJXbm56YzdIWGN0M3NqZVBQSjJ5R0pWZ3V6RkpkWG50RGxhdVZzMjl0aFJ2UjVpVDAwYVVqZGJUZXd2MUVyZWJPZWtLQ0VHQmYxUHRsRWxGeUtYeDZnSmhYai1ESzFsR3d6VnpPQ1p0b1NMQ2xEdG9SUGt3Vkt2U3hPSHVLWk9YdzVOTW41WGgzUXZJSS1ZcjA4MjNiRE5FWmZod0NwNDF6Zk1uTVVZVGsxYUNKbnI3M1dLSFlJcw?oc=5",
-   "summary": "El Salvador Buys 1 Bitcoin for $42,888 on December 5, Its Lowest Publicly Recorded Price TradingView",
-   "published": 1796795760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796800261,
-   "id": "e3221994a4be733f",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "4782df54c7463f18": {
@@ -775,27 +697,6 @@
    "id": "df30cc8549a979aa",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "29362e90a04d529b": {
-   "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemlBYlVMMFZFcDkyRHV0aDdGVlNqRXpReGNaS1FpcjgzMnR2NlhyUk1iV0VuME9yWWhqdm1VVnFDMGdmVjVyR2I3TENxdExFUk0tSGhlVHJmS25hcmdVQTNTMUc2aGdoR1JoeWJIU0FFNDJxQmtJcW1HWXlITjdkRXg3aXJmSGs1Z0VvMjFFR1dxUWlaWEswdXRyV2pzYlZL?oc=5",
-   "summary": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash CryptoRank",
-   "published": 1796795496,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796800859,
-   "id": "29362e90a04d529b",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
    "coins": [
     "ETH"
    ],
@@ -13088,25 +12989,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ae65eb40c3a90df4": {
-   "title": "Polymarket fundraising faces delays amid investor concerns over rivalry and regulation - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORTRsZndpOFZETjlXeHp4WFB6cmpfVHg3Vm1jRXlhMjlRa21acnVycGQ2ZDlBTTVraEoyeHNmSUttbkJqaF9qYXotODhpbkZ4d25xS1ZXVlZGUU9sbWpMcTZ4RDFyQ1NSQXZpdXBGUzB0MVpxMjFYRjhRcDNoLXFjNE9NWnVfNWIzOVBXNDNYbXdxSUJTQXRWNy02X05qYUd0ZnloaFpuX0FrTC1OSGlMeHZB?oc=5",
-   "summary": "Polymarket fundraising faces delays amid investor concerns over rivalry and regulation Traders Union",
-   "published": 1796795794,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796833260,
-   "id": "ae65eb40c3a90df4",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -34910,7 +34792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37344,7 +37226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0961732f2a97cd4e": {
    "title": "Binance Hacker Sells Another 12,626 ETH, Moves to Launder Bitcoin - TradingView",
@@ -43836,7 +43718,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d4ff1b0127f0978b": {
    "title": "Certora launches Lusterna, an AI-based verification tool for Solana programs - Crypto Briefing",
@@ -53679,7 +53561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ad0c214f25237b05": {
    "title": "Buterin Pushes to Strip Ethereum's Next Big Upgrade Down to Its Security Core - BigGo Finance",
@@ -58770,7 +58652,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "560d8e9eb35948d9": {
    "title": "Nvidia: The Dark Days Are Over (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
@@ -59427,6 +59309,143 @@
    "kind": "krypto",
    "first_seen": 1796968264,
    "id": "d9121f6cdec9c8fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "672ba649299492a5": {
+   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+   "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
+   "published": 1796968820,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1796968893,
+   "id": "672ba649299492a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e36950f42569258c": {
+   "title": "BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWC1DWGhaNjB6ZDRTZ0ZNMVpWRWYyZ3VYVjVsTTJhRmZYYmNTcFpMUmxhNlc2LWRTTUIyTEVKZFExcno2bDlKTnR2RTM0Mmc4bTdMc1U2QnNnREx1VGpVZ3E2TGZUOGd4OEt5TGlVbWRHZVNBTi1vblpGY1ZZdlVTNnhnVXBuZDVKMEp0RDVxeU5hNXF6R29HSGFCTUZ2TzJKbWdzcWN5eTVaMmVLZzIwbl81MDMtOVE?oc=5",
+   "summary": "BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks CoinDesk",
+   "published": 1796968237,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796968893,
+   "id": "e36950f42569258c",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a36ca5f70a794f2": {
+   "title": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXRMeS1KWmxnTU9wQlBCODdQWThfT2hVVzlmOUFzak5pcjhBWXkzTUduWWp4amdyd0FMYjV5LUtMNUE1WGdkVmJiMC1OSjJWQ3dzMC1GZjFzQVNkOHRTTUJFazhCbDVmeF8yTTR2UjNjd3EtVjVCS0QteWpMQVYwTU4xZGhmdEtYQ0paQWlaNWtzeFFMclZMSXExZkc4NVRDM3NoODR4MWlpaTZsWHZ6cVkwSldwSFlCem9URw?oc=5",
+   "summary": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana Nasdaq",
+   "published": 1796920800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796968893,
+   "id": "3a36ca5f70a794f2",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "29fbfa4a15afcf7d": {
+   "title": "Solana targets quantum-proof security by 2027 with Mastercard, Stripe, Coinbase on board - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1IyNEpCdFBFbndVR09Qd3dSSzlmdklMN1JMY3FpZDRtTVdtRUhVQUYtdXlKRjBkRWlweEpGZFAyS0NDcHFaRHdzbm1KMG1KTWFqbmthZ0xKQndVTDQ2RW04N2VSUFcwc2k4djNLcU1SR24zT0JwUlVXTXl1R0tCTWFoQVY5NW5xUFFxcUpCaTYzTHo1SFB2RzBudm9TbjZnMUVXWmlkeDF0RnhGbXZfckljRnN2UWpI?oc=5",
+   "summary": "Solana targets quantum-proof security by 2027 with Mastercard, Stripe, Coinbase on board TheStreet",
+   "published": 1796916600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796968893,
+   "id": "29fbfa4a15afcf7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba5ce6fc54d22a67": {
+   "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M0haeHNSSVVpWmhTOFlSNFFWeGpLZ2F3WXZzd0RucmdiLWpKUnFCWkd2U2FhUE12eEZINlh6Q05vZUxDck5qQnJkbWUzeXpWbENJTURR?oc=5",
+   "summary": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796914972,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796968893,
+   "id": "ba5ce6fc54d22a67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "75913701bd0adaf8": {
+   "title": "Trump Fed Is Killing the Market Post: Dow Falls 1,587 Points - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOTYwSm5QUXN3V3c5aWJGVWZnbi1CUnp3SjBrU1hkdU84QmxlWTNMbHBUUnlvTGJLZ2U0dS1LMjZPZm9YX2k3WU9nMHlvLVB2TVpwZ0lmSU9CWnRhYXd4MmZaQ0JXV2k3UGEteGIxUmlJOERjbVp1eUtRWHVWN2ctVTJn?oc=5",
+   "summary": "Trump Fed Is Killing the Market Post: Dow Falls 1,587 Points CoinGabbar",
+   "published": 1796967240,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796968893,
+   "id": "75913701bd0adaf8",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36e348d660a40623": {
+   "title": "EMURGO, Yoroi Plan Cardano DRep Exit Affecting 591.2 Million ADA - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xZVBOX0VUM3plMUlOcHF2VFhxVDFrVlV2REJWZ2tEVGVRMVNYa2lDVTVNbjVRSXhudlJObi1GdU5mLUdFR1YzbnZTUzgxUHFkR1ViTGdUcFJ1bFU?oc=5",
+   "summary": "EMURGO, Yoroi Plan Cardano DRep Exit Affecting 591.2 Million ADA www.tokenpost.com",
+   "published": 1796967227,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796968893,
+   "id": "36e348d660a40623",
    "score": 0.0,
    "words": [],
    "coins": [
