@@ -1,58 +1,5 @@
 {
  "articles": {
-  "0459d4ff0ac44e09": {
-   "title": "OpenAI Estimates the Footprint of ChatGPT and Codex Queries",
-   "link": "https://thedefiant.io/frontier/ai/openai-estimates-the-footprint-of-chatgpt-and-codex-queries",
-   "summary": "The median request used 0.33 watt-hours in the company’s study, but longer jobs pushed the average to 2.9 watt-hours.",
-   "published": 1796851120,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796851265,
-   "id": "0459d4ff0ac44e09",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "525ea33ed8f9e8e1": {
-   "title": "BoursoBank Plans Direct Crypto Trading in 2027: Report",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-plans-direct-crypto-trading-in-2027-report",
-   "summary": "Bitpanda would run the service under the French online bank’s brand and receive a share of trading fees, journalist Grégory Raymond reported.",
-   "published": 1796851081,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796851265,
-   "id": "525ea33ed8f9e8e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8f016a76ba9f3cb": {
-   "title": "Yuga Labs Refills ApeChain Bridge With 138 Million APE",
-   "link": "https://thedefiant.io/news/hacks/yuga-labs-refills-apechain-bridge-with-138-million-ape",
-   "summary": "LayerZero recorded APE transfers in both directions between Ethereum and ApeChain. Yuga also reported normal delivery through Relay.",
-   "published": 1796850757,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796851265,
-   "id": "c8f016a76ba9f3cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "46f812cc1514f7e3": {
    "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
    "link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
@@ -151,25 +98,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "a6d802e9823f2b76": {
-   "title": "Is 20,000 XRP Enough to Retire On by 2035? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNWNOcTk2cmozZ2JOVENNcXBGRmFxWi15VjQ3dlNQTlVvNDNlNmNHMTRMbk0xRDhJZGU2UTlCdmdCRFlsMWFDejFWTzZLV3Zod1pfaXFoZnp5bUVCN3YyWUN3Tll1Uno0V0d2d3R2aEMycXlUS0VxSDRFWWNOZzFKeFJHcHYyeXd4TVY1QTRwelh4aFp5VW1OZkN2bWNOcDJT?oc=5",
-   "summary": "Is 20,000 XRP Enough to Retire On by 2035? 24/7 Wall St.",
-   "published": 1796851140,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796851874,
-   "id": "a6d802e9823f2b76",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "85ebcb37abdfa8ff": {
    "title": "XRP Collateral Invoice Financing Reaches Canton Network as Zeconomy Pays Out in Dollars Without an XRP Sale - genfinity.io",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalNFZEZoLTNGX2Z4RG5IcXJlRzY0QjlMVHhvNzFWM1lJMjhJay0wLTFhM3dJUExKbm5fRU5uUEpWSEQ4VW10NFBJTlpmT2hSSFJtV3VOVURRN2NkZ0VXZ1FzRlI4aFZoN3NCNjlhWTlrVmtpX2xwNzlsdGlKUi1QUDlYVWdtcDVabU40OUhfYVRyZ3c?oc=5",
@@ -186,25 +114,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b7614be2e4996cf": {
-   "title": "Cypherpunk moves to shore up share price with reverse stock split",
-   "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.",
-   "published": 1796851174,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796852312,
-   "id": "3b7614be2e4996cf",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -417,25 +326,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "503fcb6f49947c92": {
-   "title": "Is 20,000 XRP Enough to Retire On by 2035? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMFYxQlNNaF9nelZnNUFneWxGbG9IZ1YwZzRQV19PZVZKck9lZVVoUzRxUWkzVm1NeGs1NW54LUJiUmVzTTlVQnRuNkFTeXJJbkhNa2t5T2dIbVRNU1A3UlNCZEduT1Nkc25UalU2T2VVRXEtVHFsMXJWaGhzMWc5MXA2OWxzWVlkeGY2TFlTWjZKU0k?oc=5",
-   "summary": "Is 20,000 XRP Enough to Retire On by 2035? Yahoo Finance",
-   "published": 1796851177,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796853073,
-   "id": "503fcb6f49947c92",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "22813e33f0dc3656": {
    "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - Benzinga",
@@ -9695,23 +9585,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "b02b06ab1d678dc2": {
-   "title": "Fed increases rates a quarter point, predicts further increases in 2027 that would squeeze dealers - Automotive News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTW13M1ZJcmdDTWZ2RDhPQmZFY2wtb2lsZGxiaXg4SjZyMmxUWlpwNEFiR0FLU0djWFVxQ21Eb3I4RHVMMGlobVVUU19ubWpsalRSVkJWWnlnd2VPcDh5bXdnRDhNdy1zdE9iampFeTFnOXcxOWxJbXIyV1FPY0dIRkZZNUpCUnRvUll1TXRrNURyRlhfLTFZdFJXdTA3ZmZi?oc=5",
-   "summary": "Fed increases rates a quarter point, predicts further increases in 2027 that would squeeze dealers Automotive News",
-   "published": 1796850840,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796896258,
-   "id": "b02b06ab1d678dc2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f34934c31b2e21a0": {
    "title": "EU Council and Parliament reach agreement on digital euro rules",
    "link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -14304,23 +14177,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "53346fe7a44e53d3": {
-   "title": "AXT Tokenized bStocks Price (AXTIB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5d1pGRTFaQnJCNk5zcDdtN0Q2OUZKdlhRZk9ab0RmZnJTLTkyUFBvcFMwWFFSaU93aGplUmg0bVh0MHdiR2JpdVl0NjU4Tzk3cU9mRGxCWlZ2bHNfeDVQWGFlblA?oc=5",
-   "summary": "AXT Tokenized bStocks Price (AXTIB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796850953,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796909476,
-   "id": "53346fe7a44e53d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "87f0a52d8cb3e308": {
    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
@@ -16062,23 +15918,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "cdaa8bde66d00594": {
-   "title": "Fed Hikes Interest Rates for a Second Time This Year, but We See a Cut in 2027 - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjQ2TWctTjBLTXhRejhqR2NJRl90Nktmcm1OanFfTmNzRXVXZFc2WXVScVN6YXZsTHNPci1Mc25rNHdpTEZCc1RRV2twQm5mRUU4TEY4WWVSRm12NWZMNEtEVFV1TEdVRU16c3dUVUpaLUU3NGpjcWo3NldqZ2R0TkI3SnhkeGd2Wl83MFJZa1I3Q2tiUzlZd19tMnBzWUE?oc=5",
-   "summary": "Fed Hikes Interest Rates for a Second Time This Year, but We See a Cut in 2027 Morningstar",
-   "published": 1796851198,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796912477,
-   "id": "cdaa8bde66d00594",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8f0b4a30612e980c": {
    "title": "Inflation Holds Firm at 3.7% in November, Vindicating Fed's Rate Hike - Benzinga",
@@ -48196,7 +48035,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "60c0a99957afa8ba": {
    "title": "GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been? - 24/7 Wall St.",
@@ -48539,7 +48378,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6cd1a97ed0011e90": {
    "title": "US stocks slump day after Fed rate hike; AI bonds and high-yield credit market flash warnings in tandem - finance.biggo.com",
@@ -55379,7 +55218,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "153ebf512b476411": {
    "title": "Is Bitcoin Dead for Real This Time? - 24/7 Wall St.",
@@ -55580,7 +55419,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b843cb426f0c3d5a": {
    "title": "The Fed Raises Rates. What Consumers Can Expect To Pay After New Hike - InkFreeNews.com",
@@ -56586,7 +56425,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "57f81884bbcc6d89": {
    "title": "AI Agent Exploited Power BI Report Server Flaw, Zscaler Says",
@@ -57127,6 +56966,259 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "944a33cbef51c121": {
+   "title": "Render Says Budget Passed With 23% Issuance Cut",
+   "link": "https://thedefiant.io/news/tokens/render-says-budget-passed-with-23-issuance-cut",
+   "summary": "The smaller budget is set to begin Dec. 20. Separately, the plan raises node-operator rewards funding by 20% on each of Render’s graphics and AI computing subnets starting with the first reward period after final approval. The funding covers availability and job rewards.",
+   "published": 1797023593,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "944a33cbef51c121",
+   "score": 0.245,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7932f92e1980eb58": {
+   "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkR1cWI4SVRBajdYTGd0aFVJR0owcHlWR2IyYUc0NnFfOHZwWEM2UjhxZTBTYlFNOWE5aVJ1Y2NOTnhHOTZrOUFQLXJZWlN4NWFPX1lmbnRvOHlXLXFMbmZ3M1EwbkxOaC1ncE4zckRwY3dHNnNlV2RENnJadnJDdGhaY2o4bkpVczhxQnhtY2tFUkpLclBuWU1uVDNjMHg5eUh1YzdUQTU1T19oaUhiME90QlRZM25QOUtIcHJKV1FPeGJBTDZNb1BOYw?oc=5",
+   "summary": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January Benzinga",
+   "published": 1797023406,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "7932f92e1980eb58",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b08b7f7c66c299d": {
+   "title": "Ethereum’s Trump-era bull case: policy wins, corporate treasuries and a president profiting - Thousand Oaks Acorn",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdnRpWFVaRlUycm01cms2bm94bUIzZmdLMDUxNTh6cFpWR2l3M29VT3E5MHVKUXNyay1yN3lmNGlhYWNsTThya3Qwc1cxMXEzZG90X3JGdnhtTEM0UFBwSFkzdVVwZ2E1RFYwTWlKbkpKY0RrRFlZU25jQk1hczVXWEVMTlc0YUpoOGo2VktyRGx0RlkzQktUNE9FR0R0WkJ6TkZJVUN6YkpEZ3JZc09TakRGRVFpenZNQXNaVWNOVQ?oc=5",
+   "summary": "Ethereum’s Trump-era bull case: policy wins, corporate treasuries and a president profiting Thousand Oaks Acorn",
+   "published": 1797021380,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "5b08b7f7c66c299d",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ecdbdb5e867c06c": {
+   "title": "GenLayer Commits 1M GEN to Ethereum (ETH) Post-Quantum Research - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FaFphVmx1LV9rMzQwcW8xS0taSnQwb1lqeDI1VHpOWWRqM3NTM2VsNUo2dEY2YXNTR2NaMkhkQzgyR1pmMjFBamdVMWVtc05uRjdxWlBXVFRaUQ?oc=5",
+   "summary": "GenLayer Commits 1M GEN to Ethereum (ETH) Post-Quantum Research Cryptonews.net",
+   "published": 1797023989,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "7ecdbdb5e867c06c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5beb62642aa39eea": {
+   "title": "Zebec Network (ZBCN) Adds USDG on Solana for 300 Enterprise Clients - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vZXN2VUlwT2tiUVRHR2xxWTBINmxFRGRBMVdqWVdmclBPN2RTLUt0N2Z5cTBmalEtbTFEWnAyQnN3cTFXeml0ME40U3k2QmhlRTRoUlZlUW9Cdw?oc=5",
+   "summary": "Zebec Network (ZBCN) Adds USDG on Solana for 300 Enterprise Clients Cryptonews.net",
+   "published": 1797024011,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "5beb62642aa39eea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9f55b593a85adf0": {
+   "title": "Solana and Ethereum each add nearly $900M in stablecoin market cap in a week, Token Terminal data shows - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iTm9temEtRElSbzg4aGU2YWRBQzMwU0swY0hQSkdpZDMwZFZwNUxOUVAtVlpYQzdtbFdTWDc2MGsyVjJ1ajRUaEJpNXdTWWZiQWJzR2NPMFVlVE44?oc=5",
+   "summary": "Solana and Ethereum each add nearly $900M in stablecoin market cap in a week, Token Terminal data shows Cryptonews.net",
+   "published": 1796943782,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "d9f55b593a85adf0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0322c409b460047c": {
+   "title": "Why the Cryptocurrency XRP Is Down Today - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2plYzBzV0JyYUI2aVkyV1dDQ1RKVzgxS19tVThONjdCWm1VZXJzYjVpdnNpR3AwRUtiUjFyQmw3NjhhSHlCQTYyUFN4ODBja2ZlQXFxWjhqaVQ3VzRYZUxRMEgtQmhxQk9Wd2hrOEZpaThEcmhtZ05YZEU2ZktJTUoyTQ?oc=5",
+   "summary": "Why the Cryptocurrency XRP Is Down Today AOL.com",
+   "published": 1797018601,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "0322c409b460047c",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f1ef74442c00d0c": {
+   "title": "Cardano Activates x402 Payment Settlement on Mainnet to Accept ADA Payments - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWZjItQW5ld25hODNTcmtlQ2FxX05MN2RBQm1aM1FTcFBFLW0yaWRHekZtMXI1LWM4cUpUdHRDTGpBU2xjTzZaZWh3dlc1LWlvbVY5OGxVYWZOUQ?oc=5",
+   "summary": "Cardano Activates x402 Payment Settlement on Mainnet to Accept ADA Payments Cryptonews.net",
+   "published": 1797023988,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "5f1ef74442c00d0c",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "861d40068c8242ad": {
+   "title": "Chainlink (LINK) ETF Outflows Hit $513K, No Inflow Day Since Nov 23 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wR2hraW4zVDg1a2NyMldoeS00MnRQMnp4eVQ1M2F0a05ZWWxRWThZR0l0aEN5OFRudWhKZy1DWFMzYjRPNHVTcWJYRU80Z1BQR2ZURVlBLUhEUQ?oc=5",
+   "summary": "Chainlink (LINK) ETF Outflows Hit $513K, No Inflow Day Since Nov 23 Cryptonews.net",
+   "published": 1796996100,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797024067,
+   "id": "861d40068c8242ad",
+   "score": -0.891,
+   "words": [
+    "inflow",
+    "outflows"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0d5ad2abe674a2b6": {
+   "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdsVEY5d2x3LUx1R21PX3RkQVFiZHA1bDdHQ0FtaE9NZ3M2a1JnZTVfLUNOZk90b2g5Z0RhZ2FZakhtT3F3YWw2ODhaRzc3NHE4ZFByampOV2lxaWNmdEFEcjNTSEYySjJpWHhycWFUTTRTb3FrVF9SSXhTTWFhM1d5VWhkcE9UQ1RKeVJjTzgtQW56Tl9nakVLSmZiZnN0Vlo3dVVsLUpmaU9IR2lkM0ZB?oc=5",
+   "summary": "90 million Americans could gain a new route to Bitcoin through their retirement savings CryptoSlate",
+   "published": 1797022851,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797024067,
+   "id": "0d5ad2abe674a2b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b7cdc6640fbe97bf": {
+   "title": "France Fines 2025 Paris Blockchain Week Organizer €375,000 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDcycDk2a0VJcjhlTGRhVlVtdVZ1dVR3NUlaZXZFUERyb1BSbTZYNk1jQzNyQWxwa0VtSWYxQUt3bUJZQ0p2RF9IZVFBR0Y4LVBFV2RvdUtUUkJMSm5salNQWEkwWVpzQnlOZ1dsQi1weV81Mk5RcTdwQzI2bDZTTEFrMVI2YnlIcEhNZ0x4NEZpbFdFVnJMTjA5RQ?oc=5",
+   "summary": "France Fines 2025 Paris Blockchain Week Organizer €375,000 The Defiant",
+   "published": 1796948654,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797024067,
+   "id": "b7cdc6640fbe97bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e6d1ca6631202c37": {
+   "title": "Fed's Waller says he read rate-demand email from Trump, 'deleted it' - The Detroit News",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNFRLcl9td01DdmhiY0cyb284Z0RZVnljLUREM05QQTVlTEpweUdKTktPRThFQkRfdGJPelo4NmJUc3p5MVVKMmZxdnhKQk5xbE5NREhFUFVWWkFfU0VVdms5c0J6WlgwQVNtUEVyQWM3bUZXQ0thVUZjdTJjQWlCeUUzNG41bmh3YWdISGc5aVVYa0xhTVRwQnQ2bmpkZVpZTFprOVZ6NkVWUnJfQjFSMjFOSDNjOFIteFdQcllZWHF6RTdWVFlaeFV0aHlPSkE?oc=5",
+   "summary": "Fed's Waller says he read rate-demand email from Trump, 'deleted it' The Detroit News",
+   "published": 1797021240,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797024067,
+   "id": "e6d1ca6631202c37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "878579c5353fadec": {
+   "title": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdzZvZE10ZFFYVkZYVm9WTFBDT1lDVmh2UUFZaDV2VDR6c2tTVVJ5dnc1VFdfVXJPSFNNeTFkYzQ3NGlzWGd1cHRLS1NCQ19JZHc4NjRjenp1OHptRnQ4T3JmLW1WcF96RG53TF8yMFBiZmwtR2sxYjFqOEF4SXUzam5yRDVtdXZLSG9mNDUtUEZORHBNNkJXUVg1dG9BcWYxZzlMUEFZLV9reVhyeVM1QWJDVTBnRm1vS21BZ2pmbWVVVnBwdGo1VzlyWC12YW5ncUlITFlNWjJqdTU0ZUJVTnhISDV2aFZZOTY4?oc=5",
+   "summary": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk TradingView",
+   "published": 1797001056,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797024067,
+   "id": "878579c5353fadec",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
