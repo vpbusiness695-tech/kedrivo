@@ -16,15 +16,15 @@
    "risk_usd": 9.97,
    "notional": 804.11,
    "entry_ts": 1796953869,
-   "checked": 1796998263,
+   "checked": 1796998867,
    "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.63,
-   "unrealized": 11.36,
-   "last_price": 0.0467,
+   "unrealized": 10.09,
+   "last_price": 0.04685,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.24,
    "notional": 900.72,
    "entry_ts": 1796997692,
-   "checked": 1796998263,
+   "checked": 1796998867,
    "reason": "„Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT“; sentiment BTC −0,38 (133 zpráv za 24 h); trend: cena 46 579 $ pod 50h průměrem 47 127 $; RSI 14: 42",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.82,
-   "last_price": 46452.1,
+   "unrealized": -2.13,
+   "last_price": 46656.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -4060,14 +4060,14 @@
   ],
   [
    1796995878,
-   2051.67
+   2046.45
   ]
  ],
  "next_id": 52,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796998263,
-  2051.67
+  1796998867,
+  2046.45
  ]
 }
