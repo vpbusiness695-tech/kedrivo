@@ -1,43 +1,5 @@
 {
  "articles": {
-  "2a7e260c3ba4a77c": {
-   "title": "Marvell CEO Defends Lumentum Deal as Shares Lag Chip ETF",
-   "link": "https://thedefiant.io/frontier/markets/marvell-ceo-defends-lumentum-deal-as-shares-lag-chip-etf",
-   "summary": "Marvell fell 25.3% from the last close before the November announcement through Dec. 8, versus 16.7% for a semiconductor ETF. The decline also cut the value of its all-stock offer.",
-   "published": 1796777914,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796778088,
-   "id": "2a7e260c3ba4a77c",
-   "score": -0.173,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef217d89b77c67d3": {
-   "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdUpsa01XbDFWYjlRdWhjb0E5UDRGWUFQQkhYcXl3SUNwMW0wbzJjUzJqZ1RGenpqR3RMWTBsOWVEZFllUm9LSTZJamw5Vzk0QnNfYWltbk9nVklsSlhuWEJmUjZ0N01nV1gtZ2k3MXpPME44V0hOVC16U1Z4MVlhSFpfV3B6VG1wVEdybUZrWmRsRTc5N3FmZThveXctVFNYcTNCVHRTV2dCMVZEYzNZSzZMeVdxWXR3?oc=5",
-   "summary": "British Pound faces downside as US Dollar gains ahead of Fed rate decision FXStreet",
-   "published": 1796777721,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796778088,
-   "id": "ef217d89b77c67d3",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "67a1fba98e7458de": {
    "title": "Qivalis begins issuing euro stablecoin on Ethereum - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVlyNW5wc2lKcVQ1bldodGhwZ0Q4RmdTbS1UaFRkaUw4VjI3V3dvQV9ESXdhVFl3aVo1dTM2cFRjamNHYzA0MHozMEpaU1QtVllvTHRjdmpFZmIzazg5QkxfcnY1emZHNnd6cm1sQWVSNGRsNUd3NmUxR3F5b3FraGZnWWNRU0k?oc=5",
@@ -51,27 +13,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c8a31fad0c7595f": {
-   "title": "Bitcoin Rebounds After Anthropic Restricts Code-Breaking Research, Recovering to approximately $49,000 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VNnV3S21mb2NzN3NjVWd6Zmw2UG5DV1JZSDdFdGpic1QzanJDMzBjSHVoa2lRY1dVb0c1ZUE5Q0pwdXR3YkdfNVU3MUZRM1BqRW1IZXViRHIybF9JLWg1TjFIdHcxSlV6TklublFjZy1ZenhnS3c?oc=5",
-   "summary": "Bitcoin Rebounds After Anthropic Restricts Code-Breaking Research, Recovering to approximately $49,000 BigGo Finance",
-   "published": 1796777760,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796778655,
-   "id": "2c8a31fad0c7595f",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -910,23 +851,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bb2120c0d21550d5": {
-   "title": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZS1jVzhCR0xxMUxzakxGVW5wVmcyNERiM3paY014OXpTWWRqM1lISjRaZFNxaHYyZmZVc1NlaDJ2cU52VUFzVnY0NnRncWJlRDRFaGxWQjdTVkFSLW1vaG1pRGpWblpvNE9iZ1JRLXVsNFJobGxhVC1kdXNKN1FJSi1tbF93aUVsQUl3NHlfUm5maF9NRkxuWDRxUXo?oc=5",
-   "summary": "Stablecoin Demand Can Weaken Local Currencies, Bank of Korea Study Finds CoinMarketCap",
-   "published": 1796777508,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796785862,
-   "id": "bb2120c0d21550d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "455b11c8616d4c2f": {
    "title": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts - CNBC",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
@@ -1253,25 +1177,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "40bbebe5ebf2c7b5": {
-   "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWThTc3Zrd2ZKV1ZaWFRaODlMM3VoS3lzRk1oX2d2SmpzaDRxTl93M3FZNElvUGxpblRZR0xlSUpTR3ptdE9aanEtOWl1a2M2Wm10LVAyajZuQlFLMkZXcEZGSU1KT2tIajdHZWkyYU4tUVdaWFhCMHpZaENKMC0wZ3RqcjdhSDdfNTlaXzctMU5pQk1NWWc?oc=5",
-   "summary": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day Yahoo Finance",
-   "published": 1796777640,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796787663,
-   "id": "40bbebe5ebf2c7b5",
-   "score": 0.686,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "4e7b7dbd3c0d3faa": {
@@ -31032,7 +30937,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "923ec21e27c88cb4": {
    "title": "US dollar jumps against yen after Fed delivers hawkish rate hike - Reuters",
@@ -52229,7 +52134,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "15b5edd386a607b3": {
    "title": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future - TradingView",
@@ -54625,7 +54530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "17279a3a5b2a2d2c": {
    "title": "LitVM’s Litecoin testnet topped 22 million addr... - Pluang",
@@ -60334,6 +60239,137 @@
    "kind": "makro",
    "first_seen": 1796950263,
    "id": "dd18c764fd6b4a94",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6650fdcf9e3b121e": {
+   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+   "published": 1796950547,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796950883,
+   "id": "6650fdcf9e3b121e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8a6a076d1a3b682": {
+   "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
+   "link": "https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain",
+   "summary": "The lab still rates catastrophic risk from misalignment as low and has pushed its next major training run back to January at the earliest.",
+   "published": 1796950610,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796950883,
+   "id": "d8a6a076d1a3b682",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a1a4ad81b99f5f2": {
+   "title": "ZetaChain Solana migration claim - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PeDV0YUNZZGFJa2lud2o2dTZuOEJvV2lSNlZ5cWRpaTFkc2VQcXhTOEt2TDVEem9FZFFNeGZ6ZXRpWHJQNWVnMDNnY0xqcXFvU3VhWUdxb2E2Z0U1OHVJVG1wZ3JCZXlrZDNkbE9ReVRJUQ?oc=5",
+   "summary": "ZetaChain Solana migration claim Startup Fortune",
+   "published": 1796941150,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796950883,
+   "id": "1a1a4ad81b99f5f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2677e2140e54a885": {
+   "title": "UAE Stablecoin DDSC Adopts Chainlink for Reserve Verification - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVXZMbnhVZHExQk1MUW9MOW5LUmU5aUtrQXNGUW95X19nWWhCMFRIMERkU1RYdkVrbi1YekV0aU9oUHF3WXZ2bnNSOFVPYUxOck1FMkdmYk5odk93VHNYclhsNnlPTlJVdTI5M1pGaTJKTmd6S0gwbGpZZ29sS0NCYU1rZ3VycTNjbjdvS1FGZEt6aXc?oc=5",
+   "summary": "UAE Stablecoin DDSC Adopts Chainlink for Reserve Verification Crypto Economy",
+   "published": 1796950639,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796950883,
+   "id": "2677e2140e54a885",
+   "score": 0.834,
+   "words": [
+    "adopts",
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e32f38afff736f6a": {
+   "title": "The Potential of Litecoin and Other Lower-Friction Payment Rails - Slashdot",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcV84bHE3QkRRWjZGQ2Q5WUdwNXlIUkVROW5TM1cyYklmVVVBNWNqMjhMNWZZdVdoUnZ2U3dYdUc5TWE0SXlyZWQ5aWJmdlNjYUVZOGUySzFDVjctaTlPRzFzd1BORVN0Zm5vQUhhLU5fb3hlRmNhTU0xOUVPRnk0aXk4eTNGaWtCTlZQWVVTQldydG1BcW5MWGN3?oc=5",
+   "summary": "The Potential of Litecoin and Other Lower-Friction Payment Rails Slashdot",
+   "published": 1796871234,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1796950883,
+   "id": "e32f38afff736f6a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "647a8dad19f5597b": {
+   "title": "Nvidia’s stock gives back its Huang bump entirely - TechCrunch",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEdEd3FjMHotMHFuZGpYS3lPOEVwZERiY2tfQlRRRTlueHdSX2xoVjBxXzhLdGo0T25lV2JyYVpjU0NibGlOUlBHaVpZb2h3clg4WFBSVEVPOGlyQlBIZ3ZCOTU1NTUyZmszRVdRN3lJcGpUT0pYUHJWMzRtNlNQMUpPN0tGa25SVFRB?oc=5",
+   "summary": "Nvidia’s stock gives back its Huang bump entirely TechCrunch",
+   "published": 1796950542,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796950883,
+   "id": "647a8dad19f5597b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9221424d9e8b54c": {
+   "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+   "summary": "Fed holds interest rates steady as inflation hits 3-year high ABC News - Breaking News, Latest News and Videos",
+   "published": 1796910344,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796950883,
+   "id": "b9221424d9e8b54c",
    "score": 0.0,
    "words": [],
    "coins": [],

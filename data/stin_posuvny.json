@@ -16,15 +16,15 @@
    "risk_usd": 19.89,
    "notional": 1597.93,
    "entry_ts": 1796936488,
-   "checked": 1796950263,
+   "checked": 1796950883,
    "reason": "„Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com“; sentiment BTC −0,21 (131 zpráv za 24 h); trend: cena 47 278 $ pod 50h průměrem 48 583 $; RSI 14: 34",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.76,
-   "last_price": 47298.2,
+   "unrealized": -3.68,
+   "last_price": 47355.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,6 +57,63 @@
    },
    "base_risk_usd": 19.89,
    "orig": "papir:45"
+  },
+  {
+   "id": 87,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.784507,
+   "sl": 0.7922657414440436,
+   "sl_initial": 0.7922657414440436,
+   "tp1": 0.7728688878339346,
+   "tp2": 0.7689895171119128,
+   "tp": 0.7689895171119128,
+   "qty": 1125.1136635902274,
+   "qty_open": 1125.1136635902274,
+   "risk_usd": 9.97,
+   "notional": 882.66,
+   "entry_ts": 1796950883,
+   "checked": 1796950883,
+   "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.62,
+   "last_price": 0.784507,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.",
+   "fees": 0.44133,
+   "slippage": 0.176532,
+   "funding": 0.0,
+   "funding_ts": 1796950883,
+   "trailing": true,
+   "atr": 0.005172494296029071,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.97,
+   "orig": "papir:47"
   }
  ],
  "closed": [
@@ -6219,14 +6276,14 @@
   ],
   [
    1796949669,
-   2237.11
+   2234.57
   ]
  ],
- "next_id": 87,
+ "next_id": 88,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796950263,
-  2237.11
+  1796950883,
+  2234.57
  ]
 }
