@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1797004270,
    "until": 1797011470,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797004800,
+   "confirm_price": 1439.71
   },
   "LTC-short": {
    "coin": "LTC",
@@ -67,21 +69,25 @@
    "direction": "short",
    "since": 1797002465,
    "until": 1797009665,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797004800,
+   "confirm_price": 0.1246
   },
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
    "since": 1797003078,
    "until": 1797010278,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      53
     ]
-   ]
+   ],
+   "confirm_ts": 1797004800,
+   "confirm_price": 0.04673
   },
   "XRP-long": {
    "coin": "XRP",
@@ -98,13 +104,15 @@
    "direction": "long",
    "since": 1796995241,
    "until": 1797002441,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      50
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
