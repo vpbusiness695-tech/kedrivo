@@ -1,43 +1,5 @@
 {
  "articles": {
-  "bc11c3c4f33a0a7e": {
-   "title": "Could Bitcoin Face Another Wave of Selling Before Year-End Due to Tax-Loss Harvesting? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOUVKajNScjh5YnpTNGhPZ0xCdkNpTjV1dDRuSVNMSW5qQ2hveHE1UEpLakpydkNCeGpsSjZucDZBMFd5eXY1bGZneFNWYm1UYjNpU1gxY2xSdVNTbi1LOTFoZ0hSSUtLSW9jOVRaV3RBN3ZGYndKLXpuUEZHTVBvYXZaZ3NDYnlBYlgyemQ0Qzh6VDFQeE4zQjExRElFUlhHZmZNbHFCSk9GRFB0TDhwNWRsN080V0wyUlczT2NpOGptZ1d2Umo3dGdHQ0ZGZF9GZmZVa0FJSkc1Zm5v?oc=5",
-   "summary": "Could Bitcoin Face Another Wave of Selling Before Year-End Due to Tax-Loss Harvesting? 24/7 Wall St.",
-   "published": 1796850180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796850654,
-   "id": "bc11c3c4f33a0a7e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5a2ce23df93576ad": {
-   "title": "Anza Activates Solana’s Third Rent Cut on Mainnet, Nearly Halving Token-Account Deposit - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTBqWFBLYnluZUVBcVlFQzBUZFBJQlo3UXNmVm95WHl5alpzZXMtUGw1anBMS19Qd212TGN0LUE1YjU1amx4MFFmMWNEeXpsR1NDRzJqaEM2bUZ1RFA0THFQdWVjNWYyM0lBbkZvcS1Eb0RObzE1TEFtTXBvdDFmNE1XcExKekwtQU1HUy00MzllSjJRckhFZFAzSlU5MTRleXBNSGY5T01xcWc?oc=5",
-   "summary": "Anza Activates Solana’s Third Rent Cut on Mainnet, Nearly Halving Token-Account Deposit PrimeXBT",
-   "published": 1796850121,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796850654,
-   "id": "5a2ce23df93576ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0459d4ff0ac44e09": {
    "title": "OpenAI Estimates the Footprint of ChatGPT and Codex Queries",
    "link": "https://thedefiant.io/frontier/ai/openai-estimates-the-footprint-of-chatgpt-and-codex-queries",
@@ -90,25 +52,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "30ea23f5c0c2cbff": {
-   "title": "U.S. Treasury Yields Choppy After Fed Rate Hike - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2ZiOXk1akh0VmV6SU1rSkdpWDNCTUNON2pRZUdUeU92d0dsTXZqQ2hNSzBOeU0yNmxEOGZqRWdjQ0tJVWFBUGhaU21Wa0JQUGxMM0M1T0pvT3lTMGdibUZLdWNtTlZMZ2pDd0MyN0VvYXJKVmJuSVJnRVJuQzdWa09VeXpvTE9qQXNWTEk0QkhUMnc?oc=5",
-   "summary": "U.S. Treasury Yields Choppy After Fed Rate Hike Moomoo",
-   "published": 1796850353,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851265,
-   "id": "30ea23f5c0c2cbff",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "46f812cc1514f7e3": {
    "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
@@ -220,28 +163,6 @@
    "score": 0.0,
    "words": [],
    "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "79db7a6693a6fa1e": {
-   "title": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSWpGUHlKVktpOXV6bnJtUTV4SUlMTDRSLTB4SHZOc3lfbXZHYkhLbkZ2cGxZUldHRjRRbFhqb2xyRU53Z01sV28wV3MyNDhibGJaSGtRQWZEV21iOU8zVi1KZHdLUG9nWGE3TWJrVWdkODRJeWluXy1HQ0FqNVBwY3dQck56QVJhT1ZkTU9oTFhNc1FENWtTRmNHblJNeF9LQmgzMGlfYW5adw?oc=5",
-   "summary": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding CryptoPotato",
-   "published": 1796850300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796851874,
-   "id": "79db7a6693a6fa1e",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC",
     "XRP"
    ],
    "macro": false,
@@ -2668,26 +2589,6 @@
    "id": "0bc6f403109cdc75",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fdf700858d62b174": {
-   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
-   "summary": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 BBC",
-   "published": 1796850157,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796859066,
-   "id": "fdf700858d62b174",
-   "score": 0.751,
-   "words": [
-    "reserve",
-    "rises"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -17129,25 +17030,6 @@
    "big": false,
    "cluster_size": 12
   },
-  "492e1e3d15a1fcb0": {
-   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
-   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
-   "published": 1796850360,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796914265,
-   "id": "492e1e3d15a1fcb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "6357f5c39d7f306f": {
    "title": "Dogecoin price on Dec 9, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTdzZ0dXX3dhZkZNbEtGM1NNbDB5VHVsZ2E1VlFYOEpqQTN1ZmpvVEJ2VFVnY19LWG5xRUtwbEpsTUNCbGpFei1vT1IyTlJXN1NIRGctUm1RR20zeFRqWlo1bkVMWkVIZFIwd0l0SV9fREhXYXFqbXVuWC0zcHZHSHlTVDZzcjZIZnhkOU1QajdfSTNpamtlODBXNTlPQnZxeWw2cENlNXVOTG1LM1V0MFNDdw?oc=5",
@@ -27467,26 +27349,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b253e911d55484cd": {
-   "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PU3pBdGY0NWJMSWFUTFRDUGx3RklNQlNENWdlQjBiNG9meUo5andqSHFER0lkNlhEaFVwOXpLYWZseVJ1YVZsU2Q4RzBWT1RoeUhTM19YaFljM2ZHcm5yMHYxTlc?oc=5",
-   "summary": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights Investing News Network",
-   "published": 1796850300,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796935857,
-   "id": "b253e911d55484cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -38694,7 +38556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "89c8fe00c330e484": {
    "title": "Blockchain.com Secures Full Nigerian SEC Registration - TradingView",
@@ -40200,7 +40062,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5952d3492c9f9e54": {
    "title": "Orbiter Finance Price Today | Live OBT Price, Chart & Market Data - Binance",
@@ -40217,7 +40079,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -49594,7 +49456,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b82e1fe8305e6cdc": {
    "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49611,7 +49473,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bf7944d05a70ab56": {
    "title": "Gemini Predicts Dogecoin, TRUMP, PEPE and Shiba Inu Prices if the Bear Market Lasts Through 2027 - 24/7 Wall St.",
@@ -49960,7 +49822,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -50001,7 +49863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -51919,7 +51781,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -53888,7 +53750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -54448,7 +54310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -55477,7 +55339,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4f4a4d9699cdd7e5": {
    "title": "Ledger finds seven more apps affected by private key vulnerability",
@@ -55595,7 +55457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -57040,6 +56902,231 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "bef0225a05a4c890": {
+   "title": "Maryland Declares Cyber Emergency as Benefits Portal Stays Down",
+   "link": "https://thedefiant.io/frontier/technology/maryland-declares-cyber-emergency-as-benefits-portal-stays-down",
+   "summary": "Gov. Wes Moore called in the National Guard to help respond. Maryland still cannot accept new unemployment claims or weekly certifications.",
+   "published": 1797023115,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "bef0225a05a4c890",
+   "score": -0.149,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cef088b5234fd47f": {
+   "title": "More selling in bitcoin and crypto stocks - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjJyNVNiRHM0R3Jta2pMeHlyNUJEa1BoaVIyUTFjWnRQdlMxTHhUQlBPZmI0UGliRmNXZlRjQ2ROWnF0YnU1RmtnZUdmQWxDMlk2dUxLNk5iUlM2aGMxRWNsdVdBX0FYVVZ6QkJrOTUxaGhsUUJyR041YlhfX3JzaUtMMXhXWG5QcG4ycA?oc=5",
+   "summary": "More selling in bitcoin and crypto stocks CNBC",
+   "published": 1797022166,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "cef088b5234fd47f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9680b7860434b65": {
+   "title": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFJrenNESEVYNW9leWNITlpWNC1PdjVGa0hJMmpqcmNFNWZUOVJNSHl2cXFCb1RxcDBucG5Mb3AyNlhIbmlNRDRHU2xPQVYxRExVWFFfLWlSLXFJekd3eVQ4a1FNTTg3YWJXaWxHV3dvTnlrTldFMEo3cFB5ZTdWWWNOOXdxTHptYS0tRDVsQ3pxY3hWWlozYg?oc=5",
+   "summary": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets Yahoo Finance",
+   "published": 1797022320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "e9680b7860434b65",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90440382b0b26f30": {
+   "title": "Many typefaces don’t have a custom symbol for Bitcoin (₿) so... - Kottke.org",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Lb1N4SzdEaS1vZGtLRzdQb1c1eFlDbFRHaFVmbzZGMXR5b2JSQkpVVHFIeEJFZnRSY1lWdG5GMGlaTENHWjRRM0xhMnZJbEtXZkcwb2VjTmtHdHJyUTVmOU02ZUJjSGw0blE?oc=5",
+   "summary": "Many typefaces don’t have a custom symbol for Bitcoin (₿) so... Kottke.org",
+   "published": 1797009300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "90440382b0b26f30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "389772d5637dc349": {
+   "title": "Why Bitwise Is Publishing Its ETF Addresses - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVZyNzJ1OHRjV195LTdyXzFfMXgzMjk4bXl6cmRwaTJoeFo2TlNtY2UxOFFDQjloM2J2VWVNSExINVFnXy1VNWctdEVPdlllQld1a2FkcUFFWmtCd0Z1RzNEdHFzcklab1BEbHlWaGhOMUdHYmZhSndYbGpHX3RzYlJRQWRRc1Jia0tGY2VB?oc=5",
+   "summary": "Why Bitwise Is Publishing Its ETF Addresses CoinDesk",
+   "published": 1797019568,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "389772d5637dc349",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6d32b967b854c70": {
+   "title": "Do Banks Actually Need to Hold Ripple (XRP), Stellar (XLM), or Chainlink (LINK) to Use Their Technology? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVTdJTkNkenJKZTk2VWtvU2ZrblJ3NllJY3ZqeW5QTVJ3Q1NzYlBZRlAtWHJTRTg1bEJaTzVMQno1R2E3Nl9VbGFfakhUS0RRUVBDU2dsR3lmOF9xNFIxNXQzRjNRRE9fUW9mOVRiVVl5dU1yWWlSTnpDMTBOV1l1SnR5TDJMZURWSUd5c2xiWngwbi1DdHk4VXBKSVhQeDVhRVJ1ZGVkakFqenJ3VndESXFqQkJKa2Y4WGszQ01KU3pwNmxELUQtREI4b0ZDMENLMkpldF92cjlTMXhyWFFYSEpITlRpZHBHMkE?oc=5",
+   "summary": "Do Banks Actually Need to Hold Ripple (XRP), Stellar (XLM), or Chainlink (LINK) to Use Their Technology? 24/7 Wall St.",
+   "published": 1797022620,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "c6d32b967b854c70",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81f31caacd523724": {
+   "title": "Ex-Ripple Executive Says XRP Was Built to Fix Bitcoin's Flaws, Not to Replace Banks - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDb0wxSW5INGw0cm1INkRqSjRBMlVnLVFnc1BOQjFzV2txYm1KcTNXVzc2SGJtYnA2ZHJLYkE2NC1pdWhyaVpGM29FS18zei04WjZxTkRqSm16c3dRckdIYjJuMUxLT3FSdWRoOHZjS2hkRXdmOVE?oc=5",
+   "summary": "Ex-Ripple Executive Says XRP Was Built to Fix Bitcoin's Flaws, Not to Replace Banks BigGo Finance",
+   "published": 1797023100,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "81f31caacd523724",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98245edad56cca38": {
+   "title": "XRP price at Dec 12, 2026 at 5pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRnRickxhWlgyV2FwVmRoeTJ4cXRpajBxSFRva3RmOVc1U3NNTmNzNmRReVNLVzBEWXpNZFVraUVES1JkemRmTlBERE51S0NTU3kwNkVwSm5oT053X0F0QzU4engwT1RILVdHZkF4SWZLTXFkdWE4Y3JwVTNNME5TdHlGTjRWUldCUjBidkpPeG9HMEhLdFhSRjhUTXhXa2hFWG5BdXhJRFRrdkdDVVE?oc=5",
+   "summary": "XRP price at Dec 12, 2026 at 5pm EST Prediction Market Robinhood",
+   "published": 1797023081,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "98245edad56cca38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "e72be0dcb4d68ed5": {
+   "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03bF9ZMzA2UXR1VjdXbnk3SlpSYXZhZnVuTVd1djJMbHVHVEFkcGRsNnh6Z0xiSDJTNW5SenVHczk4NlNvOGZTaEs4V2plYS1pS1lxXw?oc=5",
+   "summary": "Solana Price Today | Live SOL Price, Chart & Market Data Binance",
+   "published": 1796943133,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797023467,
+   "id": "e72be0dcb4d68ed5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "27d4a066ac6ab539": {
+   "title": "Stablecoins Regulatory Framework: Bybit's Abu Dhabi Vision - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZjRNQW5WS0JIODBUTG5aLXRxbklKLXBtR1hDWk5pUVB3M3pDcVlIb2Z4OVp3NzFLVV8wd210MUJiaU5LMkJpd3lEUjRJelJoUFB4V2N1SURDamcxZW9BWk1xanR1RTlFNW1kWXZzbFFjYUsxdzNKWkR4cw?oc=5",
+   "summary": "Stablecoins Regulatory Framework: Bybit's Abu Dhabi Vision The Cryptonomist",
+   "published": 1796989474,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797023467,
+   "id": "27d4a066ac6ab539",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "309b72dddece9283": {
+   "title": "Fed’s Waller says Trump email didn’t change rate outlook - American Banker",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONnFZWXJodlhuazBPN1dheDhocDFQdEM1ZUtpNzhvV0M0ekJiY1pDRk9mbzRxSWs5TlFmUk16SHpTM2J1Y25ZZ0hoSlFKNExVV3VqRmpNemxweWZzNGktTnE2WHgtekRLWHpSZ0FHa09CRjI1WlJGeXFqZzkyQl9CNEh2bHo0SkF0eDNtOHRsUnVBUEFHd2t3?oc=5",
+   "summary": "Fed’s Waller says Trump email didn’t change rate outlook American Banker",
+   "published": 1797022761,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797023467,
+   "id": "309b72dddece9283",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f96c9d0d23e86ba": {
+   "title": "Fed's Cook says financial system resilient amid volatility - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+   "summary": "Fed's Cook says financial system resilient amid volatility Reuters",
+   "published": 1797016670,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797023467,
+   "id": "0f96c9d0d23e86ba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
