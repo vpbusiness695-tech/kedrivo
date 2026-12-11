@@ -1,157 +1,5 @@
 {
  "articles": {
-  "e31a5a346c030f69": {
-   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
-   "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
-   "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
-   "published": 1796854842,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796854862,
-   "id": "e31a5a346c030f69",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ecbea2067345d8f6": {
-   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-   "published": 1796854500,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796854862,
-   "id": "ecbea2067345d8f6",
-   "score": -0.336,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1a22aa22f221e04d": {
-   "title": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM - Macau Business",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMWcwNmVnbmU0VzhhckhoeFNyN2M3WTk0SXFqalp3ZG43RFZIam9IMmdEM0pKcmc3SUk4Tkg4OTdRNUZYRUR4dnpVUlZmWGg0YmFKWnFqN3U5U2dya0Zia2tJdlJIZ1ExX0M4UkY3WXJtWmFwYXI2cTN4czRVdjZjYjdicWlkOWlYeWhMX3lCYTAtYkg2TjhZaTAwY0t0Y3ltNlNkTjFiZVltZFlUb0dhZ1AxaE9GVXJ0MUoyMERHdWZkY2pFTl9USnNpMUtVb0tTekU5bw?oc=5",
-   "summary": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM Macau Business",
-   "published": 1796854509,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796854862,
-   "id": "1a22aa22f221e04d",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "acc9426655fa9337": {
-   "title": "XRP Ledger lending launch stalls after a bug that could double-charge borrowers - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTkpGX1JCSGhsY3p4ZXBGLXZSYzUxUFI1eFR4RTBjX1kyMnZYUVdFdGkyQ0tSeWNBRENWZFp3ZS1UYXdQSWZoWmY5dkdxZXQtNDM2Q185MUxiVS13OHc4Z2I2WmFuNFpxN19YZFQ0YW5iZHBKTUZtOFdpdUlhWjJnbnpFTGtrYmlTOTJaazgwYnNzV0ZQSzhZWmxBODRwWWhNUG4zSEFheEV5Y1k?oc=5",
-   "summary": "XRP Ledger lending launch stalls after a bug that could double-charge borrowers Startup Fortune",
-   "published": 1796854339,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796854862,
-   "id": "acc9426655fa9337",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc94f4c9616edc3f": {
-   "title": "Has Shiba Inu Ever Outperformed Dogecoin During a Crypto Bull Market? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWUswTF9INlVhSEZsZGNjNFRLcnNONk5NNWhuZHc2Y0syX1g5eU1TMHpMaDUyeUhwbWVIU2lNWTlSclJVcGh4OHE1X1hlbkFkLWhGUFhpMGFZU1U2ZXR0dzdoZThHUlFkVzQ5cTY0LUdiZHJMQmFnWWdSUVR4MEQ2RFJIT0J1Tk03VmxLZlQ3QmItUVl4R3lkMmFsLW1aTjRZU0loSFBodGc0RXh4Uld5QTRKdHc5UG1lTGFic1ItQXplWEF4eEE?oc=5",
-   "summary": "Has Shiba Inu Ever Outperformed Dogecoin During a Crypto Bull Market? 24/7 Wall St.",
-   "published": 1796854380,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796854862,
-   "id": "bc94f4c9616edc3f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a4d435ff40a94e22": {
-   "title": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ05sYW9mVGxGeTFzd2ZUS1lnVzM0UUxRc1FYRHdFODYyUVBUMU1aRG9VeEJwTUdBMTNRdW43aHltQlBTMExhSG5JVWlFVzlQLW0yR0RoRVhkb1QtTWZyNWp6NFV4R1pjZlhNTzQtMm9oMWFxWmtNclJlVnJ4cXlzQnZnX2RJcHFRRjBNVzJLZlpHdlVCdUZtRXlIa1RjN0EwUzcyRA?oc=5",
-   "summary": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions The Defiant",
-   "published": 1796854567,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796854862,
-   "id": "a4d435ff40a94e22",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3c901b83d82a7321": {
-   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdmxwZ1N3VktrcllGOUtFdkt4bVpLNk5LeE5pTm45dExRaTJjNlpTVHlpVnN3em5CQW1WNkh2a2RqYk9CaExnMmFVLWVXa0VSN1JuTTJEdWxYOWVhUkVjV3Vja2t6cE80V3Nmb3pGWnFIUTVjM2w4THpETGxDMTJCa0VEM2JWdEdWWllTNm94aXVRVXBnS2dVb0NhT2N2UDlXaDRRSU5PMTd6N2NsdG9FRnhuSFZHMDZWVHU0aXBBdDNUZHF0?oc=5",
-   "summary": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q MarketWatch",
-   "published": 1796854500,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796854862,
-   "id": "3c901b83d82a7321",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cf549f0909359b2c": {
-   "title": "Here is how the latest rate hike will impact your money - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
-   "summary": "Here is how the latest rate hike will impact your money Reuters",
-   "published": 1796854303,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796854862,
-   "id": "cf549f0909359b2c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "2bb11a0eabdd35c1": {
    "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
    "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -208,40 +56,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d057dfd2ddb8434b": {
-   "title": "Nvidia just filed its delayed quarterly financial report - Axios",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56cC1aVjhzRnZJd3hFczVzLTJkVmt4dEN5TDEtQ3Fuam4zNHVJc1dGSTQzY2xvYW9EM01TdllPdEY3b1BKSm40UVRseE4wR3QwX0pXdzIzak9Lc1Rjb3A5NVVObzA2ejA5UGE1XzNyX0UxOWJYMnc?oc=5",
-   "summary": "Nvidia just filed its delayed quarterly financial report Axios",
-   "published": 1796854725,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796855469,
-   "id": "d057dfd2ddb8434b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc7b066733332a45": {
-   "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0d3OHY5SGZlTExCNXNpZWxmbXlqcGkwR3BHWmhCMzZRc0dBTUVDZC1pX3NiaUhZSzFYMDBiSXdFRFdGdmNDMDFXUUMxSUZzd1FjQzN4V1hKSEhuMWVON0lqcGVnbHZLLXk4aDdVSFh0cUVKaTBOd0hQZmdJblhaZy1kNmxrMzl3MkktZkNvZkl6U19FT0JfT0RyY2Y2eFF1cGNfamhfZVA4Zi10SC1SOQ?oc=5",
-   "summary": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes NBC News",
-   "published": 1796854403,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796855469,
-   "id": "cc7b066733332a45",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "581ef4e4fcd5a2fa": {
    "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1RFQXBMcUFlNFJONE5jbTcyMFdRTGItVXVQX0VCRHRBSW8tUzlpLXJtdGVabFhZYW9GMGFpcGwwa1dqZW1zNWp4cFp5OTVLNDFqTXJiQzVtNlZwYWxiT0s1WVIxTDFFSUNNQkFHQkwwZUU1YWpRV3hmOUl5Q0FyZWIyMDNPdVRGNTJYY3hfUzZ5bWJnNHhMeUd0Tng5T1ZkbGRqQ0ZNbzAwc2JCVWpDdlRIOUdLdm1FZnFyU0VCVVFiQV9CdWxaeXpwRlZTQQ?oc=5",
@@ -273,25 +87,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e63a08d81101ec89": {
-   "title": "Bitcoin Fires Back At Cloudflare CEO With “Reported” Widespread Outages - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0Frb3pDaDdiZ09TVnJrNVBCQ2htNVNDTzdBVkIwQ3dTMUdNVmFEQ2lTY3VVUmpJUkl1WlBOdE13djczSEx1YV9lSFNnZTRpNnNCWUp0V01WTFRad3hrSHU5cWR2VzJoQlVnUkFKUWRucUZaMzhBTEd4TVVJUnNydVlmUldWU0luSVRKd1d4ZDZoekJlRzN3Wk1TcmRFZjEwbWgtZHBDQQ?oc=5",
-   "summary": "Bitcoin Fires Back At Cloudflare CEO With “Reported” Widespread Outages Bitcoin Magazine",
-   "published": 1796854558,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796856060,
-   "id": "e63a08d81101ec89",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -431,23 +226,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a42c7210e9f4a5a1": {
-   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnFlR1dabWI3dWREWm5FUWRfUk92S2ZkeVhTZW1sbE85OWF2Q1lvc2xLMW0yeGhmcHVUR2h1SFJISkhSMGxtU29yUnpwTS1lNmQ1UExBUE56dzI5WjQ0X1g2WnJSX1RmQ2ZRb3dVX012TlVpQS0zcmRFU1JiMFhvbnJXeno1NUZRbVAtQkl6N3JKOF93cEc2cmJJb0VYS0tqaUFGV04zMXVDVUt6dzdiYm5zRW9yV3NadjE2LVFEYnNqR29peWoxcQ?oc=5",
-   "summary": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats The Block",
-   "published": 1796854800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796856060,
-   "id": "a42c7210e9f4a5a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3b9c0d5e6d1cc2bd": {
    "title": "Prediction Markets Offer Brokers New Growth, but Regulation and Retention Complicate the Economics - FinanceFeeds",
@@ -618,23 +396,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "aa21da25db98522e": {
-   "title": "Nvidia files delayed quarterly financial statement with SEC - CNN",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5",
-   "summary": "Nvidia files delayed quarterly financial statement with SEC CNN",
-   "published": 1796854359,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796856672,
-   "id": "aa21da25db98522e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cab202616abe374e": {
    "title": "Nvidia 10Q: Not restating Q3 earnings - CNBC",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbU5oYkw1dTJRVTdFaWFpZzMtakE4Q2p5OVo0YmRGUlJmeWd6ZzVfbTBYQUVxdkx2bEpDcE5LSEo0cWNTaXlrUXZ3aFZ2Qm5jQWZaOHBBZGNBUGlzenRhQlc2ajdab19nZjVZTVlfNVFTWmo1MDBEX0p3aEdwZDFsNUNaUVJldw?oc=5",
@@ -686,23 +447,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7ae89d3d56077062": {
-   "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5",
-   "summary": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan The Washington Post",
-   "published": 1796854521,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796856672,
-   "id": "7ae89d3d56077062",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "39e69741e6527a36": {
    "title": "Critics Warn Fed’s Interest Rate Hike Will Harm Working Families - Common Dreams",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40cDVfQ18xRVJRdmxtbU43QU5LaHV5NEs5bzRZS3FmVmRiOE1xTHJ2aVBEWnhNNDZramZ3QlhsMFNwX053dzV1bHFPUjQ2cEllekZZVTM2UHNCYUl3ZTlvc2tZLUhhTHRRd1h3X1dJVWpNV1E?oc=5",
@@ -720,29 +464,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "bb742c2dbb3fec40": {
-   "title": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmFqbzllTE9fWlRjWlJGUFFuS1ZlcTEyOWVPZ3lYVGptNVUtRnZPTGFnUC1qYWF3MDBJeVMxaFU3OGprdmluNVJkUkE4R0wyNVlGaDRsTk0tc3FyUjVTVHZ1eWktY3NyNGNVenBuVDJRNHlQR3hlQnJfRktqeDdQeVlPYjdmWGhKdUMwZk1WTjJfWDh0eTE4SEQ1alR3OEVfRklwVWR3WTJUc1hpTWxXTQ?oc=5",
-   "summary": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target Bitcoin News",
-   "published": 1796854390,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796857294,
-   "id": "bb742c2dbb3fec40",
-   "score": -0.291,
-   "words": [
-    "upgrade",
-    "war"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "0ccaa6ec18284458": {
@@ -763,27 +484,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7459ad85c84b2269": {
-   "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
-   "summary": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report Kitco",
-   "published": 1796854317,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796857294,
-   "id": "7459ad85c84b2269",
-   "score": 0.635,
-   "words": [
-    "jumps",
-    "rate hike",
-    "surges"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "e85808472a91fcc6": {
    "title": "Polymarket Lists Perps on Perplexity, Cognition and Anduril",
@@ -940,25 +640,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "c30b7ffe07bc63f3": {
-   "title": "PODCAST: Fed rate hike, Saudi strike and SCOTUS deportations case (Updated) - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTJMSHNGek9YVU5Mc21xUUFPTzRuYXVZVEZmbWt4amhIbVNzd1cwQVFHMGlHRm8xa2d5WnA1Q0xreHQ4Z1ZrdzFGTzZXRDFvaHdyaWc3Y2dfOGs3bjVvZ3JQWGR1MnduOHdlX0dVV0dXdVlnOWpGZmNiUk5vYmdXMTV1NVZ0Qy1Pd1hHR0hfVlBjZ0d3UU80Z2dGbXRueU9hVnpwcFp1X1dwMTRVQTBkUTJpOA?oc=5",
-   "summary": "PODCAST: Fed rate hike, Saudi strike and SCOTUS deportations case (Updated) Reuters",
-   "published": 1796854758,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796857854,
-   "id": "c30b7ffe07bc63f3",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": true,
    "cluster_size": 1
@@ -1323,25 +1004,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "67fa3cc46bd4a329": {
-   "title": "Intersect Security Notice | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55Sk81aTNPWkU3bGNkUGR6QUpOd1dIeUlsV3VZSHE0VFZVUW1TQXFFclg0NkNraU1admh3?oc=5",
-   "summary": "Intersect Security Notice | Cardano Feed Howl.Link",
-   "published": 1796854391,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796860254,
-   "id": "67fa3cc46bd4a329",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3a25939e75215019": {
    "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZ3JWeHM0WUJFYlU2S2l6UWVBWm04X3pyTHVIYmd5bFJyc19jbDk2c0otMGxoRy1ZbWFtazVUSWpFMzg0VHpibzMzZmxTNU5PcXZ2SGFNWmhCSzVwdktoWVlSdkt0VmRFNzZ4WVB1X2t4LVBEMmRxaFR2ekpFWEh2ZU94cWhaSkhYSjM0aGdQS0g0a3dIZ2Z1RXVQbFZTc3BrR2xCX1BuRWFQNnNEMDFUWTdIX29MNjZwaUp6Yi1ranVTSGg0cHd2WEVxWlBERzZhT1QyR0FOUGJEU2UyaUI4SlZCZ0VnSGFnT3JteHVEbXpralY4TTJTYTRFYmdPcWVtMElpcGZ2Ui1Cb05ibUh2YktEVFNGZUVuWjFrRTY2N25xTmtPTlo4NUFGNA?oc=5",
@@ -1525,23 +1187,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94a261fed3d275ed": {
-   "title": "Trump accuses Fed of ‘doing everything possible to kill’ the economy - Politico",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREduZkNJc29YNkUxU0RfcHhUblFrWHBVM0t0a3NWVkdCeHFlVzJYa2tpSWRjWkQzNFE1empBRUY2Q25MV1RtUFNlVlVyeDhMTllJTnV5UkZqSHJ4WWhsLVZwOFRLR0NCVGEzSzR1Y2dWUGV5S1JxdUZZNzB3aWxNNzlLYkFNNFdmb08tMTlGYW1xd1BLMjBFY05abTUzUHV5cXJ4NVo1Y1gxdjFpYTBNcFpYZmVHR3M?oc=5",
-   "summary": "Trump accuses Fed of ‘doing everything possible to kill’ the economy Politico",
-   "published": 1796854260,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796860891,
-   "id": "94a261fed3d275ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -1768,26 +1413,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "5c03179c4dd93b06": {
-   "title": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamJQMmUxRllpVHR5VDNGbE5FdTFEUVZNaGlNUE54TUkyeHA4NkRsaXd6RXVSQkNHTE5xajk5a2tWTGRYVE9tOFd4c2NyWWxLUEZTeFUwamxvSUZubkd2QThkZTN3amtMUlZLRnZ5eFB4NFZTUXVvb04yemRfaDR0ZTVDTzdTZlItWlhCMlNIaWFsVjljYkhCaXVaR1kzdTlMYWp2THlhbW8wV2pl0gGyAUFVX3lxTE9PNkRqRzd6Z0JKYUhEZl82MWk3MEJnVEsyV001M0VHVHB6Wi11cjYwVnRWczJKNVh2TXdIaUsxR2IyUFpnM1dRQ0RUUE9xNWdKalN0UElZN09UYVZhMGtjakhObnlHdjNEd3l5WW9ZS0NYUU15T0hiRl81ZlhlNlkzeVhEYmZhWm5yXzcyX2RhZ2RJSFNvTS1OMTFsa0RVakt6dnNLemI3WjZ5djVoT3NXS0E?oc=5",
-   "summary": "Trump accuses Fed of trying to ‘kill’ economy after rate hike, demands rate cuts Fox Business",
-   "published": 1796854772,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796862057,
-   "id": "5c03179c4dd93b06",
-   "score": -0.0,
-   "words": [
-    "rate cuts",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9a157d695c2b2fe3": {
    "title": "Opinion | The Working Man’s Interest Rate Hike - WSJ",
@@ -3374,23 +2999,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5650f73019715321": {
-   "title": "Yuga Labs Refills ApeChain Bridge With 138 Million APE - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1dSUVZXS2JSQkkwd202b3RGTC1QLUo2Mm5DZnczX0ZjZlVLcWxXeW80Z04tclE4YzFKY2JsME5xVlJUQjhZeUpfLUtxMmRfZWp2TW5pTmc0WlVJRzhETFlDR0hMSlI2cmxfNk1YU3NMVHdtNFVpTWdXTkNqQ2JadkNkNEpGYVNuX3FhWkkxTXo?oc=5",
-   "summary": "Yuga Labs Refills ApeChain Bridge With 138 Million APE The Defiant",
-   "published": 1796854464,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796872869,
-   "id": "5650f73019715321",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5bbb622a5a6fedb7": {
    "title": "Solana Sets 2027 Mainnet Targets for Post-Quantum Security - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVVLdk5EZ3hJRGlud0FLN0hkUDdDU1ZQZFFBcG5GSmk0aHR3VUxiOXR5aFZiM1lqU2l2b2twaU1lX3VlNkhMcFRyOE5YdGFHSEJZcjJLUW53alhjUmNxM3NjQWhaV2F5aUY5TnlSSVN5NEhLUDlNd05RdkRmWGx1QmhHZ0RnME41bVJMQ1d2cDhmR21malpDUHg1c2I?oc=5",
@@ -3713,25 +3321,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "83a803b49c58295f": {
-   "title": "Litecoin (LTC) Core Testing Opens With $1,000 in LTC for 10 Testers - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tREVTQWRGSTluSHozSnVRNGM1VFQ5MngzN01BRzU3bHhLZjIyMzg2eUhSMS1VN2hJUnlqSEhLWk1SSXpxa1pZVGJLSWw5d09VMjV5OHBfOTZnQQ?oc=5",
-   "summary": "Litecoin (LTC) Core Testing Opens With $1,000 in LTC for 10 Testers Cryptonews.net",
-   "published": 1796854320,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796874659,
-   "id": "83a803b49c58295f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b9487af5a974502c": {
    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
@@ -42090,7 +41679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "64c64014f61a6cc6": {
    "title": "Live News: Oil Slides 4% as Bitcoin Trades Around $48,000 - Moomoo",
@@ -43044,7 +42633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8f783c942be878e4": {
    "title": "A Bitcoin Recovery? 'Massive Quantitative Easing' Needed First, Expert Says - Benzinga",
@@ -43447,7 +43036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "015564b600aaa5e8": {
    "title": "Bitcoin exchanges see net outflow of about 28,000 BTC since December 5 low, Glassnode says - Crypto Briefing",
@@ -45903,7 +45492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0313adfedb7521bb": {
    "title": "Reports of bitcoin's death have always been greatly exaggerated - CoinDesk",
@@ -50428,7 +50017,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b58fec395674cddd": {
    "title": "Bitcoin has often been declared dead. This time is it for real? - Yahoo Finance",
@@ -54646,7 +54235,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "946d1f1c4f0b03dd": {
    "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
@@ -55380,7 +54969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "81f31caacd523724": {
    "title": "Ex-Ripple Executive Says XRP Was Built to Fix Bitcoin's Flaws, Not to Replace Banks - BigGo Finance",
@@ -56047,7 +55636,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d25b3499c5fe6bc1": {
    "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
@@ -56799,6 +56388,196 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "5e608deca89bf066": {
+   "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
+   "link": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
+   "summary": "▶ Bitcoin Magazine Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mistake. This post Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1797023978,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797027657,
+   "id": "5e608deca89bf066",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5659af720e3978a6": {
+   "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
+   "link": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/",
+   "summary": "The proposed NYSE venue would swap stablecoins for shares immediately, while Nasdaq’s Latitude would net trades during the day and leave the official record for its equity tokens with issuers or their transfer agents. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797027012,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797027657,
+   "id": "5659af720e3978a6",
+   "score": 0.149,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cfb477285a93ee3": {
+   "title": "Bitcoin, Silver Outlook: Have They Finally Reached a Bottom? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEd0M1VYS2pXU3NUdm81LW04MUEyRlptU0F3d1I0N2ttZmZiTS1DVzFwNS1ldWhLUlR3SG9TdUVIeDY5ZFhUcGJxQVRsdlh3dUoySUdnbmczMGdEM1pGT1NNQW4zYURHSHcyXzdaenk3SXItNzlWOGlyMkJWUkg3TFhBUW5PdmxDSE1XTVk0SGlrRUFtSG9Xa3cySXRJODM0Q3VjVlVLVQ?oc=5",
+   "summary": "Bitcoin, Silver Outlook: Have They Finally Reached a Bottom? FOREX.com",
+   "published": 1797011240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797027657,
+   "id": "7cfb477285a93ee3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "8c8ce6f678258c1c": {
+   "title": "Why Do People Think XRP Will Reach $10,000? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2pkM1pFVVBJLWE1ZjNLTEhRcE1ScUY4dXpPLXdxZmx0ek1EQm5ud2hRRkV0VDAtYjhxYzlrMDZTOWVpTVpqRVoxX3pMSDNUdUU4ZWpUT0dGcGp6QnRfN0Y4SkU3eUFuMUdUN0xjd1RYLUJZUzM3ZE9aRXV0TjdTdTBGR21NVWxtUmhqYmgtV0VYcEptMmM0cEhXNjl4d081?oc=5",
+   "summary": "Why Do People Think XRP Will Reach $10,000? 24/7 Wall St.",
+   "published": 1797027060,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797027657,
+   "id": "8c8ce6f678258c1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a85d43d48f0f006": {
+   "title": "Do Banks Actually Need to Hold Ripple (XRP), Stellar (XLM), or Chainlink (LINK) to Use Their Technology? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPR3Q5UWdyN2Z5TjlVLVpTcndPdUFuWFBmeWpQcGluaGZZR1JJSExiT2dtTHNLMnUzRUQ2aVlxT2p2WlZQMHA4Z3hsTGd0S1pYZ19OcVplUXdpMXQ2MmFnMFZtZ2t0ekZzN2VybDEyby1QX1piYjVtMTVlR0picDFwR1k3UElCS0t1ZnFIYzBBeE5qclVfWDhQYTdUNVhZMFdrQlpUS0p1M2JaeGZGU2tzbjJNZ3ZFOUhjQVJKSGo4bTZ0cDJvd2FfdjgyWGlHZmR1b1lEVFhmbFBINFo0OVhJeHVwNUdZR1pQMEgzSDB1U1NSWkRNb1Z0d0s0c3NDUHZWdFR3RjJZSFBDZzA?oc=5",
+   "summary": "Do Banks Actually Need to Hold Ripple (XRP), Stellar (XLM), or Chainlink (LINK) to Use Their Technology? The Globe and Mail",
+   "published": 1797023584,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797027657,
+   "id": "0a85d43d48f0f006",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4444ce87933f83b1": {
+   "title": "How Much XLM Would Banks Need to Move Billions of Dollars Through Stellar? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXNwTldfRDNzZEVPT1Aya3JjRm42ZmJ6Wk1iQ2RPSWxVWjdCbFdMbEo2LVQ2VlJxYlQ2Q2xaanFndWhta2hsNi00ZF9tZndhblZVb2EzSF9FaHJFZFl4YlJVbWpCWVpSZVEyaWJSbWxmUUNJVE1lYXdGaHlUWTVoQU9ORHp1SXk5bWJrekw1X3VRc0VvRENCaGVvMlo0Yzl0UkM5ZUJ5V0IxU0xfYmpyVnF3dnU1Skt0RE04RzJ0V3pWc21ILVpleHhFRDM?oc=5",
+   "summary": "How Much XLM Would Banks Need to Move Billions of Dollars Through Stellar? 24/7 Wall St.",
+   "published": 1797005820,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797027657,
+   "id": "4444ce87933f83b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85e06cc48aeba490": {
+   "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTFZRHNSWEVhZlh1MUxkN3g0bGFBVG5EZHB3eHNYSFRUd1R5N1k1SnpfdDZIaDV0RlAzMno4Wi1qNTh5ZTRiemp2RW80M1dlRUZoNldTNS1VVTNuZHRvb2g1eTA5aWo2Vmk4bmt6RkJqN09DNjBkdW5CZDB4NnQ3c0tYakpOV2RMYk15d2dsX2IxYkhrMGoyTFpLZi14VVZlbEhhU1NjOA?oc=5",
+   "summary": "Fed Signals a Longer Inflation Fight With Another Rate Hike WSJ",
+   "published": 1797024133,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797027657,
+   "id": "85e06cc48aeba490",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "57cc556c232312c3": {
+   "title": "A Fed governor says he read Trump's email pushing rate cuts — and deleted it - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Td25Pc19yQWxlU01NWF9hcVlEVzRwSGYzZnBMdDlNVm5JSTkwaWZCc1FhZkRSc3pQWE5yRkZIOHE2RmJkUU1rQWRPSnE1Rlk2eXc4Skp2Sm4wQkhNR0U0Y2VtaXlQakFDa0pKdzQ2UQ?oc=5",
+   "summary": "A Fed governor says he read Trump's email pushing rate cuts — and deleted it Quartz",
+   "published": 1797022272,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797027657,
+   "id": "57cc556c232312c3",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a733522b2d20ec33": {
+   "title": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEZReXh0Q19jZ3FuZVFQRE9UVEJTODJxYjdKeHBvd3lGb2lLamkzWjljakRDSHNwMnY5NG51LXhHRlpxa1c4OWtwTDEtdmd1Q0psa01yTjRTZDdEMXdrWThVdC1zZ0wxakF6ZlpUTHdXajA3M0QycHo1ZEl2RXF3cm9OZWFQcGFlaURvY1VDR2RHeDcxLWhoZm5LV0VrR3JiN2Nsd0JyVWdPblpqUkg2UjBRNjhmN3U2TThYTEZUdldGa1R1?oc=5",
+   "summary": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal Reuters",
+   "published": 1797020863,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797027657,
+   "id": "a733522b2d20ec33",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2b951b93e99546d6": {
+   "title": "'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - RochesterFirst",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFHc0V2T1FnMXN6eEhlOFBXM0JoR244UTdEeWRKVS1XN19UX1NQQ2NpZV9SZkR0TmVFTlUwMGpyaVNNZnZMSjAxQVhIZVdOdW5tcjQ3YVlER2w3ZWc4aFdDc2pMUGNnRjdFV2tEMUJMd2xQUTVOakYxeW1yc1RiWHpUS09GZnZzZTExcHhkYUUxM29LOVlVOUktaWZqMnh4QkNNb2YxSjdPRTBiZHY1WW9XWWE2cV9rZjlBRXVKQ3FvRi1Ic2JhODVXNFNUYTJSVzliMWZ3?oc=5",
+   "summary": "'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet RochesterFirst",
+   "published": 1797023365,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797027657,
+   "id": "2b951b93e99546d6",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
