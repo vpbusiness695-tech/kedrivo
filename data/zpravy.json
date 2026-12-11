@@ -1,98 +1,5 @@
 {
  "articles": {
-  "4ac7d656498524ef": {
-   "title": "Asterium Prepares to List Tokens Backed by Uzbek Equities on Its Proprietary Mirasmanda Blockchain",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/asterium-list-tokens-backed-uzbek-equities-mirasmanda-blockchain",
-   "summary": "The upcoming listing of four investment tokens will expand the range of assets on Asterium’s proprietary blockchain, which also provides the infrastructure for a stablecoin pilot under Uzbekistan’s special legal regime.",
-   "published": 1796854181,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796854270,
-   "id": "4ac7d656498524ef",
-   "score": 0.197,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bce77fcd4b90c4c4": {
-   "title": "Nvidia Files Delayed 10-Q, Discloses Government Probes",
-   "link": "https://thedefiant.io/frontier/technology/nvidia-files-delayed-10-q-discloses-government-probes",
-   "summary": "The chipmaker said the control weaknesses it identified caused no errors in its financial statements, but warned that its review of Taiwan shipments could lead to material penalties.",
-   "published": 1796853892,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796854270,
-   "id": "bce77fcd4b90c4c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "18aeecef80484d63": {
-   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
-   "published": 1796854200,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796854270,
-   "id": "18aeecef80484d63",
-   "score": 0.149,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3df2806a8a067e02": {
-   "title": "XRP Ledger (XRP) Holds 60% of Ondo's $308 Million OUSG Treasury Fund - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xVmM3Q2pHcGJndFZaR3E3UnpVN0NQS28yMFZTWnd4aTZJdU5MYmhZelVPdlF3UzZEVEpIcVBTVjF2WlBOZWZpOVBwVWxQNE03eHE0M05FSGZkZw?oc=5",
-   "summary": "XRP Ledger (XRP) Holds 60% of Ondo's $308 Million OUSG Treasury Fund Cryptonews.net",
-   "published": 1796853739,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796854270,
-   "id": "3df2806a8a067e02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "afb58ffad7fbc57f": {
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDhIZ2pPM0FBMWhtTml4aTVLQTg4M1JZOTBTRDlRV3VWRndlR0lyS0RkeF90OFBYdWVQdzlVMWdkcDlIWV9ma0NYWDd5Q081VEkwUmpCWHp0QjAxc3lIcXltenEzOGUzSEdKQWJEcHlzbTkzNkNFNEpxSG12aE92QWxlM0RESGVSYURpN0VSbU9ZMlh4Zzh6WXgtLTRwdjVhZUNGX3pkZDN6RHNRN3VoR1lJMzcwUkJjOTNTc0lYdkRlZ1NmQjJodjZGODZzdk1wTzcweVRjWWJqc0h4VHRNX091MFFJeU5UM3Z0dXQ2V01QMXlJcm50ZTRxWm1Hdw?oc=5",
-   "summary": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1 Yahoo Finance",
-   "published": 1796853905,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796854270,
-   "id": "afb58ffad7fbc57f",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "e31a5a346c030f69": {
    "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
    "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
@@ -126,44 +33,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6a27f7247386bdc2": {
-   "title": "Introducing the Ethereum Kernel - ethereum.org",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTmJFSmFSTS1aV3FzRXJ3ZDFmUldCcExQWENmVlhSSlNHaE9IMUNFazNHWGFVWUhrQzVvT1hJdmhZcEtTZmI4T2tGSE5nQS1DQUdYT20zQWI1NTlCb2VzWnczQmgxZw?oc=5",
-   "summary": "Introducing the Ethereum Kernel ethereum.org",
-   "published": 1796853752,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796854862,
-   "id": "6a27f7247386bdc2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2137cd9bb68ff454": {
-   "title": "Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DeWNtZFVIVXN5eVI2T18tYzBzYnBObFJLNXYzaUFyZ1JDMUJ1Ml9BRXVGajNOa01wSGVZbExIMzNYbEZ5ejRqQ3N6VmRDV0JHTjYzWmg1dTRzdTVoYW9UcmRUcGRfZ0ExMFJiZEdmZ3BwY0Rqc3lkN2pYMjBmeDQ?oc=5",
-   "summary": "Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure Crypto Briefing",
-   "published": 1796853866,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796854862,
-   "id": "2137cd9bb68ff454",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 2
   },
@@ -390,23 +259,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "e57d18f1f41dc962": {
-   "title": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone - Investopedia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdGNNR2kza2FlTHREaUNHdGQ2cFdQaktEaTJfVDd4dDlrVUVhUVFIeDhkOEdYb3RrT1ZLN21MOUQxRm9YVFlEaFh0b2MzYUY2aDZzaWhWRzMwYUdDeU1kRWxaSldrdUZudUdVY0RnSWFkdnY5OWpDTWI2Q2lKN3B6ajNkSjhTcENRcEdQbG1PMXlHVzJNS3lOampIOWJJd2E5S0VzT0llZzNsc2QzM0RyMDVELS1aQ3lqemlOeWhMYzFBdw?oc=5",
-   "summary": "Nvidia’s Third-Quarter SEC Filing Is Here—But the Pressure Isn’t Gone Investopedia",
-   "published": 1796854142,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796855469,
-   "id": "e57d18f1f41dc962",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1840ab798adc50ac": {
    "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
    "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
@@ -613,25 +465,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "177e62a28ddd0525": {
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
-   "summary": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 Yahoo Finance",
-   "published": 1796853905,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796856060,
-   "id": "177e62a28ddd0525",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "0fd7dd0b84834299": {
    "title": "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump - The New York Times",
@@ -945,25 +778,6 @@
     "jumps",
     "rate hike",
     "surges"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "da1f98c4aa28dfb4": {
-   "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT19EcGNNbHV3ZE5odGNEeGpvcW5DQ3BrbWxqR214Y2lRUm5VM0VkS01Ddk1teXl1cnJJSGpQWjRRUHRuZHQ4ZXhrUjRmTHpnN0dGalVNWk1lbFFwN0pVdUctX2YtZk5BSzlYQ3VleXZ0Z1pqYVhxZ3FQLS1GNmF4YU5jVG1WdHdvajlaWTdiQ0g5TW5hZXpXYXRGUVhsbXBaVlRyQUk0RFdBdw?oc=5",
-   "summary": "The Fed's rate hike puts AI's debt-fueled boom under pressure Yahoo Finance",
-   "published": 1796853945,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796857294,
-   "id": "da1f98c4aa28dfb4",
-   "score": -0.834,
-   "words": [
-    "rate hike"
    ],
    "coins": [],
    "macro": true,
@@ -7760,23 +7574,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2b6c99060a464f6": {
-   "title": "US Fed raises interest rates despite extraordinary Trump pressure - AFP.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWgwU09sZFV6cGU3MUhMd1I1aGllVy15NkVyTmpkZnFDQjNSSTY4ZkNPekNob2UtaU53c3pHVTByc1FpdnRyeFRLRzhUT2ZGSVJCQzQ1UkJUTTNDMDRnMms5Rm4tZjRkbVZOY0dvbXl2MGJQT2hCVUdrdEdOTFRpc09kNHRDcUFLajROX1E4TXBzdw?oc=5",
-   "summary": "US Fed raises interest rates despite extraordinary Trump pressure AFP.com",
-   "published": 1796853784,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796893863,
-   "id": "e2b6c99060a464f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -30384,7 +30181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "8c6176a24c2306af": {
    "title": "Cardano Mainnet Adds Cardano (ADA) Payments Through x402 - www.tokenpost.com",
@@ -34655,7 +34452,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "cd67273fcb9f7cb8": {
    "title": "Cryptocurrencies Price Prediction: Riple, Bitcoin & PI – Asian Wrap 11 December - FXStreet",
@@ -35708,7 +35505,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "b9dd47e0c44bdb40": {
    "title": "XRP price at Dec 11, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -35727,7 +35524,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "043b23acc0eb0650": {
    "title": "1 TITCOIN to XRP - titcoin to Ripple Live Exchange Rate - Bleap",
@@ -37006,7 +36803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "382f36e0d275c155": {
    "title": "EFG Bank completes pilot trades of tokenised products on Solana blockchain - Crypto Briefing",
@@ -37063,7 +36860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "bf8ad3a44105aaa1": {
    "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value - The Block",
@@ -37676,7 +37473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "94ba4cb65155ba83": {
    "title": "Kiyosaki Fiat Collapse Warning for 2027 Lands a Day After Fed Hike - CoinGabbar",
@@ -38551,7 +38348,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "7e92c318a271a978": {
    "title": "Canary Capital's Amber Reedy Pitches XRP as a SWIFT Bypass, Claiming Settlements in Seconds - BigGo Finance",
@@ -39156,7 +38953,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "5b9403115884748e": {
    "title": "What if the future of crypto isn’t just about making money? Ethereum’s Vitalik Buterin weighs in - The Straits Times",
@@ -39309,7 +39106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "50349fa6c5a7fc1c": {
    "title": "XRP Holders Can Now Borrow Ripple's RLUSD Without Selling as XRPL Leads RWA Market With $3.2 Billion - Cryptonews.net",
@@ -40541,7 +40338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8386579c6fc4d87f": {
    "title": "Convert 5 OMR (Omani Rial) to BNB (Binance Coin) - Bybit",
@@ -40787,7 +40584,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "c2309a69b1e62404": {
    "title": "Ripple CEO Warns Human Error Is the Weakest Link After $3.5 Billion Binance Breach - BigGo Finance",
@@ -42658,7 +42455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "7eb51dabd739640d": {
    "title": "[Analysis] XRP Whale Transfers to Binance Drop 40.46%, Raising Hopes of Easing Selling Pressure - bloomingbit",
@@ -42798,7 +42595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "23a63f15a4542922": {
    "title": "Goldman Sachs Withdraws Bitcoin ETF Filing Before Fund Launch - Koin Bülteni",
@@ -43444,7 +43241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6e9226bd541c5bde": {
    "title": "BNB Price (BNB - USD) price chart - Business Insider",
@@ -44588,7 +44385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "1a5649357081af41": {
    "title": "Analyst Sees XRP Gaining Ground as Markets Move Toward 24/7 Trading - BigGo Finance",
@@ -48330,7 +48127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 16
+   "cluster_size": 14
   },
   "b5dd9e33336cd9c1": {
    "title": "Pump Fun App Referral Code \"get25\" – Explore Token Price Trends and… - Steady",
@@ -49976,7 +49773,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "eb4f85b4f94384fd": {
    "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - FOREX.com",
@@ -55243,7 +55040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dbbcd00b84e62ca3": {
    "title": "Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call - BeInCrypto",
@@ -55361,7 +55158,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1e693a58e73c9013": {
    "title": "Ficovich vs Andrade Da Silva - Coinbase",
@@ -56015,7 +55812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "97f5cd1b388d7d99": {
    "title": "Can You Lose Money in a 3x Bitcoin or Ethereum ETF Even if Crypto Recovers? - 24/7 Wall St.",
@@ -56113,7 +55910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4743d0796e0231c9": {
    "title": "Crypto News: Binance Launches Quantum Security Hub Ahead of 2027 - The Market Periodical",
@@ -56833,6 +56630,173 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c456cbf7111064b3": {
+   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+   "published": 1797026400,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797027060,
+   "id": "c456cbf7111064b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c015956c9e755039": {
+   "title": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTRtOTdPa2NVb28tZ2lEZ3B2NHpvclFRWGUzT2NrTFBlODV5Vk1FR2NPMFd6eHdlWVQzbS1DamRRRG1jNlFzb0E0SWpYQm02eTlUUmZTa3VEakR6NFVUY0VPRjhmbmEwbUVhQmdxTGVCc1hPRWRtc1lfN3RodXFxM3NLQl9uTkptOWktaEtzRDB4VXJMbVNva3VjUHNWMVpVUlhWNlpUN1c5SzlPRGhjN0lJcnM5OWhNOHA0?oc=5",
+   "summary": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. Nasdaq",
+   "published": 1797023160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797027060,
+   "id": "c015956c9e755039",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "05f4ce40fc54e08c": {
+   "title": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS2tYdnNhTGQyckhTMlEzYzVzbWFOaEVYMHpLZnhNX2t1aEg3VndZUGxMYTViekh0NlZBS0xtdVBHUmljbDVidDZwVDg5M2RvVi1XVUNUS0ZpUWptbGh0SGtHZ1hjSzQ2QkZSc2JMaFVrRXhrbmNsVlkzZTgzcmdhRlBGdHhReUlT?oc=5",
+   "summary": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko Yahoo Finance",
+   "published": 1797023880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797027060,
+   "id": "05f4ce40fc54e08c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "915396618f64c261": {
+   "title": "GameStop Sells Bitcoin At Loss Amid Dilution Concerns - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVW5ROUlRejViTVl5LVowbXRvclU3c0xpV19aTS1IMEdiNUN3RTJudk1xLU5WZ0VUemVQdVV4QWk2YmR0RWJRODJrdDhPeEljX0c5MFgzX2M5SDlMUXc1ckszZU4zajk3U0I3TldSZEdsOVZVem1POFhvTlVFeC1QMkZqSFVSd1AxVkE?oc=5",
+   "summary": "GameStop Sells Bitcoin At Loss Amid Dilution Concerns Nasdaq",
+   "published": 1797025260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797027060,
+   "id": "915396618f64c261",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5514d86b939ef475": {
+   "title": "Bitcoin's bear market is brutal, but one major technical pattern is still intact. - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDA3aEZzenp2M1d1aUJPUW5qck4waHNQSnNSdWktMHkxV2lCN1JYZzVGTEZBaVFUWnBvcnJnMWIwSTZURUhDU084Mm5hR1JRV0NSMnJzQjJJZUpnNUIwMmNqNmVySkhQWDNBQ3k1M1BLRDhqQndVdGVIRHFPeUltdHFXaWFwQXYzVUhNTldMRjFtZlo4cHRLNUdXX0FjSnpfd0s2QXhhLWlKRFY0bEVISExWY1Z2Q01HMGRlUm9R?oc=5",
+   "summary": "Bitcoin's bear market is brutal, but one major technical pattern is still intact. investingLive",
+   "published": 1797022140,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797027060,
+   "id": "5514d86b939ef475",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20f9f4617cc0c82f": {
+   "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiWkF0RnYtZTUyd3BIVU9LRExrdWM3QWNZUFBkYnJhM2YwVkYwZUNPRUlJWTFTMl9lZndLamxGNGlpR2FLQnNXSHhQUVY3V2ZQUlFQcHpYVWIxaXQxN244?oc=5",
+   "summary": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) Bybit",
+   "published": 1796947200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797027060,
+   "id": "20f9f4617cc0c82f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "0f949695749475b9": {
+   "title": "Crypto.com - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByN1VDV1BxazNvSktfS3FsUW55OVdWdDBDelVDZUFtUGl3UlR6cHJodE41Ni1oaDVwWkR3WTVPODgtNUxiWjlYUVEySmZlY09pX3U0TGwwT0pKNVJNQUw3UUUwMS00UXc?oc=5",
+   "summary": "Crypto.com Blockworks",
+   "published": 1796949370,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797027060,
+   "id": "0f949695749475b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2843ff3d8e45e59": {
+   "title": "Zcash Takes Concrete Step Against Quantum Threats: What’s Next for ZEC Holders? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaHl4QWFPZFhWb2Q5TkVVREhBT2hBWnFHeDF2ZnQtMGkwOU05cXUwd2ZocnR4ZmZSWTdUT3J2UXVHS0VJOWV3NW1fd1hFZmNKNWNSSDVGR0dybmw1dm9yak1qRG5uOWhCWDhqeTdDcFlxUWdfbDVQUndDZHNmSnVJaFoyQ1hKbHNVbzlVb05sT2EtQU4tNkpyRFh1SnE5dzRWcnZWYzZkT2tOc2FCT1RFa1BPX1A0QQ?oc=5",
+   "summary": "Zcash Takes Concrete Step Against Quantum Threats: What’s Next for ZEC Holders? Koin Bülteni",
+   "published": 1796973553,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797027060,
+   "id": "e2843ff3d8e45e59",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b4ff699defecbe7": {
+   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3V3dXQ4T3BWazRzbWhseFNvWTRuSGJmR1V4NmNLMjJCdjZaaUcyU2dra3ljT1BjcXNqNU9lM3RDdzhmeWJzTUFObkY5blZLa1FVWTFjZkdCUEhpUG9pQ2d3aXdudkhZbFZXSHo0WlU4U1hINjBDR25JWlpITXd5SnlXdDZ2Tko5U2wzNW5fRjBlcXpSTURwa3p2NGJaVGZSV0E1NQ?oc=5",
+   "summary": "Could Nvidia Stock Fall Below $100 Before the End of 2026? The Motley Fool",
+   "published": 1797026402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797027060,
+   "id": "4b4ff699defecbe7",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
