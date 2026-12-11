@@ -16,7 +16,7 @@
    "risk_usd": 10.34,
    "notional": 778.35,
    "entry_ts": 1797003078,
-   "checked": 1797003667,
+   "checked": 1797004270,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment DOGE −0,32 (12 zpráv za 24 h); trend: cena 0,0463 $ pod 50h průměrem 0,0473 $; RSI 14: 33",
    "quality": 73,
    "trend_ok": true,
@@ -72,15 +72,15 @@
    "risk_usd": 10.23,
    "notional": 876.66,
    "entry_ts": 1797003667,
-   "checked": 1797003667,
+   "checked": 1797004270,
    "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,28 (35 zpráv za 24 h); trend: cena 0,7647 $ pod 50h průměrem 0,7847 $; RSI 14: 31",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.61,
-   "last_price": 0.764714,
+   "unrealized": -5.07,
+   "last_price": 0.7686,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -4255,14 +4255,14 @@
   ],
   [
    1797003667,
-   2040.48
+   2036.02
   ]
  ],
  "next_id": 55,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1797003078,
-  2056.16
+  1797004270,
+  2036.02
  ]
 }
