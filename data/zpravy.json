@@ -1,42 +1,5 @@
 {
  "articles": {
-  "2298d82aca66c977": {
-   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTExNHdoMEJfVmpBWW1jWDdoNGZBZWc0MDRyVDVTVk9LWENRQV9OamxaTjlEdlNoMjl2QWVobGt4MXdCcXFhS0NJb1BiZVNMeW1zQmhGcFNKay1heXdaRXNFdkp3ekw5OThzZVdQRDFjSTZjNnNkcEF3VzBadjB2M0NRVFB1OFRDZ3d3ZWQ4VGpjMEpqUlR0TGZ3NA?oc=5",
-   "summary": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. Nasdaq",
-   "published": 1796799000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796799694,
-   "id": "2298d82aca66c977",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "4782df54c7463f18": {
-   "title": "Cryptocurrencies Price Prediction: Solana, Ethena & Bitcoin – Asian Wrap 09 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNVVRMHQtTU9NRnNFajFJMVNWQkFkYWlHRjByZ1FRUldyMklad0V2bWVPV3pOOXEtbTFJRWdPaEtwSGNRTENrRVFyb0NhR3B6ZEZyRUlEbV9TSjRXa1hPM19oRDZXdWo1Y0d4S1J2MkFMT1RXUUdHM0tOdjAyVm1SbndPYzdXTGhDbktqX2JtejJRY3lGTHE4QTNPTUNNQ0p4c0pLQ3RFMTk0bjBjZE9adHdVcUx1VHhoSktJWHdLWWNsWi1xZks0UUx4dS03TjEyajZUNw?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Solana, Ethena & Bitcoin – Asian Wrap 09 December FXStreet",
-   "published": 1796799580,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796800261,
-   "id": "4782df54c7463f18",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e88b0cca60ba8654": {
    "title": "XRP price at Dec 9, 2026 at 3am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTElzUDB6YXM2b0hRU3g4TWtlWHl1SVBDSW5lMVhaSlBqTGxnVlE1ZUNPLWJrWmZYNjEtVkFib3Q3SjZvYTNzMG9PemxwZ1VLTnFaZTlrdVVMSFBaRXB3N3B0Z1FzYndBV09WUDBYSGVTVWowWGZSSnctWDV3YXlzd3FpcFpvNE5fSHJKMC14Nk1yUXdsMjhiWTBoYWxBMTR1eVprcUh5a1gyWG5o?oc=5",
@@ -56,45 +19,6 @@
    "big": false,
    "cluster_size": 12
   },
-  "986f4402d5e18f16": {
-   "title": "Zcash Post-Quantum Poll: Holders Back Three Security Changes - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEtVZEVfU1ktcEh0UjdTZ3lUR0M3MkxGT2J6ZDBHM2ptN2tmemFCZjFDZnZtd1JhRzB3RnlRWV9scGswZnRWUTdzcnh3WUhoNVAtaEZGcmtTeEVRck03N3hNbmNwNEV6RUNwazVhRlhnQ3l1VlVWSWtidmlXRGwtU2E2c3pNUUxUQXFz?oc=5",
-   "summary": "Zcash Post-Quantum Poll: Holders Back Three Security Changes CoinGabbar",
-   "published": 1796799600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796800261,
-   "id": "986f4402d5e18f16",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c65d1968f54546de": {
-   "title": "Peter Schiff Bitcoin Warning: BTC Decline Could Boost Gold, Silver - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkFweFd0NHVDV1VHdkpHVUVlMENSM2x4YU9DeEJsZDVNVXlGai1uOG5CWFppSjBXSGRueDdIOUhxRDRKRjkya2JmWEZzb1JpQU1La1J2eFlUMjFwMXRCdlZDRmZPZkRmUFZzU0oyejhPWVRkVm1sdDZBMlpJYU9EWThUMmlmMkFLdFZ0cXNUelE?oc=5",
-   "summary": "Peter Schiff Bitcoin Warning: BTC Decline Could Boost Gold, Silver CoinGabbar",
-   "published": 1796799300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796800261,
-   "id": "c65d1968f54546de",
-   "score": -0.751,
-   "words": [
-    "decline",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6a0fa8b50ec5519a": {
    "title": "Euro FX futures hold near 1.0870 ahead of Fed rate decision. - CME Group",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclR3TFdnYm1ldHVhR0hzOTZfU1JrVkladGItT2dmYTg1enpETGt1ZHpqYzU5bG9sSGR2cS1MSy1nd2ZSMkhEUkR5ZUphMkE5eTJfMHByUVBLRXczVGtQWmFyTUZ5TU92Ni13eDZEN0d3eDhva21rT19HTWFYTUZVVHJhN3BSV3JOYXB0c29oWHZXalFwRW1sV1Itcjhwcm5iRnZxOFZBOTA2THM3d0diZA?oc=5",
@@ -111,42 +35,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "dc83c9a14df3332e": {
-   "title": "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
-   "summary": "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike WSJ",
-   "published": 1796799240,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796800261,
-   "id": "dc83c9a14df3332e",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "81951a1417768141": {
-   "title": "US Fed expected to raise rates in battle against sustained inflation - France 24",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHNnSFl6TnlMQk5SbUIzaklyTGpXbXJ1bHJmR1NWdS0za1pydkxqRGowREpWVXF3MGxFXzRNWm5venBwejIxYXNvaktfdk9VeHNjSzNoRGMzcE9RWHY5aXMzYUF1MkV5WlJYNHR0ajJJZC1Ba050ay1XcWh5TEtieTJLbWRBazc2V29RTkotMGxfbV9QWkRscl9YbVFveFg1RFREVU40cDF0UXA4UGxOdHhwaXNXQQ?oc=5",
-   "summary": "US Fed expected to raise rates in battle against sustained inflation France 24",
-   "published": 1796798960,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796800261,
-   "id": "81951a1417768141",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "605fa223540e22cf": {
    "title": "2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges - CoinDesk",
@@ -300,26 +188,6 @@
     "DOGE"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b090ad5caf168701": {
-   "title": "Tone Vays: Cardano criticized as unsuccessful by original BitShares and ETH member - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzAyc08yc0dxMGtMcDNmRktpblFESWVaaXBKaUtFbXVVdVctVXVvUHlVQWxrbkw0bTJENVQwSXk3eTUyZ1c3M2VkYWhYSHQ1WEFzWU1Zbm12SmI0UjdNZHExMGVDTThWbFoyOS0zdFhaNWVTWDU1Vk11YTFramRSd3FCRlVBM1JnSXlvQkFn?oc=5",
-   "summary": "Tone Vays: Cardano criticized as unsuccessful by original BitShares and ETH member Traders Union",
-   "published": 1796799629,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796800859,
-   "id": "b090ad5caf168701",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "ADA"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -503,23 +371,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "df3776d7c61342b1": {
-   "title": "MARKETS LIVE: London faces cautious open ahead of Fed rate decision - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE5LMXVISy0zeWw0TUgzSV9NVWhPSnNwaHF1YnJFeVI1TW1jN1dfRkxSRkdPcjhjUmhnenA4WHVXS1NKa09FcERSZHdRekpHMlZLWWtndUNTTy1INXR6eWFjWUJDYXc4V0gxeDE2X19abWZuQlk1UEFyc3lZRExFa1lfMi1XMkVnUmhF?oc=5",
-   "summary": "MARKETS LIVE: London faces cautious open ahead of Fed rate decision Yahoo Finance UK",
-   "published": 1796799660,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796801473,
-   "id": "df3776d7c61342b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "fd18366f7c323bd6": {
    "title": "GameStop exits Bitcoin treasury after $328.7M sell-off - Crypto.news",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VR1BVSVducGNvbFNieDBqNm00U3l2Y09pd2RTLXdBZHlVeVZNWERiT0VPZld0U0JjZVhtOS1wS1hSUTg5VkxMRlViUVZ2bTJQNnhja24tWldYV2tfSVZ4alhTR2xCc2pLQnVXdzA0TTl2ZEpUbkJsZQ?oc=5",
@@ -581,27 +432,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "03b16fd0186f0017": {
-   "title": "Grayscale's DOGE ETF Holds Just $7M as Nearly Every Dogecoin Buyer Since 2021 Sits at a Loss - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDd1czNzdXo4a0I1YlNBM2Q1ZDVZQTVzTEl6VS12Q2NrT2hWbmJvZWRzVHRkMm5jUFRGWHF5eGxSc1pqUlRZWXVxZHZjbzhiVFQ5WUhOUmRNT2lGbFFmMGw4bDMzOUt3UE92OUJyTEhLTnQ5dUN5YUk1VWE3T3VNWGxmeFFGNHYzN0FfM2J6bDBtN1dCcnEzcFRJa2R6bC1LWndzRzRiSWNfcUlobldKSlIxSmM1aUFBZnRnOHdidm5WQQ?oc=5",
-   "summary": "Grayscale's DOGE ETF Holds Just $7M as Nearly Every Dogecoin Buyer Since 2021 Sits at a Loss CryptoDaily",
-   "published": 1796799600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796802056,
-   "id": "03b16fd0186f0017",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "7492da162e334f0b": {
    "title": "Litecoin (LTC) Price Prediction: $35.03 holds near $34.18 support as bearish trend meets muted volume - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1hHYV9xX1pHMUJLQVVkTXVyUU5pblg1TmFRRFhIaGtUbTVGNURiaFQ5Ti1MYVh4Vlh3dExFa2YyOVFqU25kY20xQ1hRMEJmNW9iUkpVRkd6clVPdXZTU3p0ekYzQnpVbG40MjRuTXFZNWlyTjFMZHJBZ082YWF6c2xVVWh4aWxlbVVTcXdfWHVtVkpz?oc=5",
@@ -620,23 +450,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fdd6a4efaca80ac7": {
-   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdVQtb1ExY2VmYVhqdGRxcTJVdFl1bnFJdWZlRG5zU1daaXZsUlhvNzhmMnZJQ2E3WXBQZTV4UGRPem02dDZTTDduYUY3aWszQkFIc2hpTFlxWlRCcC1iMV9oaXVxLUtJbVR1RklmRWJnZFRMNEY4ZHpzeFVVSjlfaUotRHhKX2s2amdZSzBsdHR5aEptM2RRMVlYV3JoRWkyakN5aTN4bkRXeEZGRFRZbU50R0RaaWVRTXl3SEpHaEV0SHJfV2JLaFhHX1JsZTk2UDlycm9kRjBNalAwTUxoX0d3?oc=5",
-   "summary": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. The Globe and Mail",
-   "published": 1796799574,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796802056,
-   "id": "fdd6a4efaca80ac7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -695,44 +508,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "37bdce83075cb6df": {
-   "title": "Ethereum Institutional Registers in Abu Dhabi and Establishes Its First Global Office - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTk1OYzkwdG1VbEV5eGdSWEdWNTlwMm00cnZYQVBoY0ZRakdPUEVzMVFQOEd2TG9kcXgwWVo3M2dWdmNDemhQVTd2bUlLYVEtRm5ReDZySFZ4SjZabmhJN3RhTjREU21BbmFqN0ttcHhEU2hsalZsT1ZIaEtuSlQyY19wTjc0Yk1vLVFKcUJ5UFlYT1FzRnRxbFhGSEw2TVFMR01qUzdXbm1mejlqZk5Qb214RVBza3NGaGtrMWN1MnN6RWRJcUJfZldoOFAtQW5falI2TUlPWlpMYzBsQXBCdFJn?oc=5",
-   "summary": "Ethereum Institutional Registers in Abu Dhabi and Establishes Its First Global Office TradingView",
-   "published": 1796798880,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796802656,
-   "id": "37bdce83075cb6df",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
-  "45067f409cc1b767": {
-   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYWoyNm56OF9FcTVjS3E0a3poVENld0ZSZG9XVVMyckp2a0hPVFFwUDY4ajFlMmtoZzkwaWJJNDZBYTFIT3ZtMU1sem1tdzZJVDIxaDJZdDR0TmRyckRRT01UNDJNaGJjUVRBNnB4b0QycnZBYVpuNVZEdjJHTFhfMk14S0FNQ3k1MklJcEhHTzdIaGZtSy02UHdEWGFZTFRwSldJdnVNSWRheThTaEN1TnBqZWNaMld0VFZSbDFEc0FtOHRsWlRGdGo4VXF2NWhzVVNPSFZXV3ZqWDJvdEhEd09EeU5LaGF0WjBV?oc=5",
-   "summary": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. The Globe and Mail",
-   "published": 1796799039,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796802656,
-   "id": "45067f409cc1b767",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "443f11dd03b550e2": {
    "title": "Gold hangs near weekly low, around $3,750 as traders await Fed decision for rate cues - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2VibUNWdDdFeTFsQ25INDh2UmlJc1ptN3BPQTYxT1J6Y3FFZEdDUnFleERmd3ZqYzhiRDBqUVZ6WEswdXR2bUdoZnduSGQ1REt3NmM3eFo3MFl4MGNRd3MxSExBWXNtRkxQTlo1RXlvZmVxaFo1Y1VwQlIwWW52dVFmRm1Rb1UxeVFDZjRrdW51QTktM0lVODZiZlBCaHNBZV9ZYlV6eUs2d2dCNTE0aDRRVTBtN0o3WWR0Z19YUUlXQ0E?oc=5",
@@ -747,25 +522,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4cdca01f9d4ce596": {
-   "title": "XRP ETF Selling Pressure Mounts as Three Major Funds Reduce Holdings - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aT0FfaEFjd3pjZzU0N2dZRnFVMVpBSVJubnY4Tm5FWEdLVXpGNVM4RlZkVTBja2lYeGU4RmlHeGNwNUt1V3pWRUp3d0dhWGlhT082VnZOal85RV9fUGNkZWc2aGFvb3F3NEF6MzVZdjQ4b0pJS2RPNXljMFE?oc=5",
-   "summary": "XRP ETF Selling Pressure Mounts as Three Major Funds Reduce Holdings Kriptofoni",
-   "published": 1796799660,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796803287,
-   "id": "4cdca01f9d4ce596",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -995,23 +751,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "06989c092ca97787": {
-   "title": "MARKETS LIVE: London faces cautious open ahead of Fed rate decision - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdnRtUDZtWXAtbUVEOUdiOFpJWEZfWmxmT2YxbjNGZkZzcEs5dng4bWJvT3hmWFFUQWFhWmFuSVBIa0VQcmJndS1LeHY1TWdaLVlxTGFnaVpWTWs2UFJidGhkX3FFY281bHFWXzc5dXlJLXJPQ25JYmY4YmEzM1RlUkN3ZHhjV1pGOVdB?oc=5",
-   "summary": "MARKETS LIVE: London faces cautious open ahead of Fed rate decision Yahoo Finance Australia",
-   "published": 1796799660,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796803859,
-   "id": "06989c092ca97787",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ad93f122e954a357": {
    "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
@@ -2021,23 +1760,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "87f475d7006e22d9": {
-   "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcW5DcHlPekF0NjZJNkI1X0FYNktZdGtQVXppei1CNDBzLXV4eEcwODF3YXZxRXRNT21GdlkzUjZxRmc5aGliTW1mXzNNcVc2NHhZM2dxQ1hUUTZaVVliQmQwU0Z6QzFtNVpEclFnMl9qd1ZTdkcxbXFJdGJlS1ZvZ2ZqY3V3cFN0OEpRMV85QllUWmNnelNad2JLcm9nanpNTHh4ZmpHVQ?oc=5",
-   "summary": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building Yahoo Finance",
-   "published": 1796799000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796808674,
-   "id": "87f475d7006e22d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -12437,23 +12159,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "de5133807ab82699": {
-   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3FiV01wZGxrQmRORVZabl9sOTdWTUNHRTRkaGs1UHV6QTY5bDBfTHd5Nk5YR0pQRUIxTDJuUGFIV0g2dW9xUUtfQnRleEkyZ1VPeUdVWFNyZGdicVA1TjNsb3NXRlB0T2hNM1FnOHhXQ2ZkT0lvLUNULVgxWEV0T1VBRk55djRwS0lVWTZPUnF3YlpBX0dzNFpONA?oc=5",
-   "summary": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. Yahoo Finance",
-   "published": 1796799000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796833875,
-   "id": "de5133807ab82699",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "d3fd7358c1486430": {
    "title": "Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTJkWmhVMlBJZGttVUo5YlYzOVUyZUtqOGZEQ3ZRUTBVRW5vUDc4MlZ4S3B1c3dXbkphZGFPcWk0cVVIWWgzcjk2cXFoNDJ3Y0t0VEhoWloyR0hLbERGOWJDa1BTQ0JQZE1zaE5kX1Jrd0VYSnV6YWpxbmVfVDRaS29EbFJPNDhGeDd5bVR4M1pvMVl2QVow?oc=5",
@@ -12662,25 +12367,6 @@
    "kind": "krypto",
    "first_seen": 1796834458,
    "id": "296795d446900801",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b25fb3ef9599408c": {
-   "title": "Ethereum Post-Quantum Devnets: What Are Hegotá and pq-devnet-1 Testing? - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kVGdKbU91YTZ0eVJpbnJpMHBMU3YwQ1NQQl96T1dqeGhnS25XbUlMc0U4czhhb0Jvc09RMkxtZThfR0dKc2ktLURTU1Y5QXd1VXY5N0dsUjNUYk9reDZHN0U1Q3pxYll1X1dTYmZmNjI?oc=5",
-   "summary": "Ethereum Post-Quantum Devnets: What Are Hegotá and pq-devnet-1 Testing? Phemex",
-   "published": 1796799673,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796834458,
-   "id": "b25fb3ef9599408c",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -30451,7 +30137,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2ca9c09af5cd7307": {
    "title": "TRON (TRX) Price Prediction: $0.27 holds as futures positioning leans slightly long and spot remains compressed - blockchain.news",
@@ -33847,7 +33533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -35092,7 +34778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5d34b1deb17022f4": {
    "title": "COMMENTARY: AI is forcing the Fed to break things - Reuters",
@@ -36084,7 +35770,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5a23e052f2f2949b": {
    "title": "MEZO Price, MEZO Price, Live Charts, and Marketcap - Coinbase France - Coinbase",
@@ -42325,7 +42011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8c427877c55299cb": {
    "title": "Dogecoin Rocked by 14,895% Liquidation Surge Amid Market Reversal - Cryptonews.net",
@@ -51070,7 +50756,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1874efdb055ccd62": {
    "title": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 - LiteFinance",
@@ -52616,7 +52302,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ad0c214f25237b05": {
    "title": "Buterin Pushes to Strip Ethereum's Next Big Upgrade Down to Its Security Core - BigGo Finance",
@@ -56302,7 +55988,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0b702d6d14ec1583": {
    "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
@@ -57707,7 +57393,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "560d8e9eb35948d9": {
    "title": "Nvidia: The Dark Days Are Over (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
@@ -57960,7 +57646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "a04a69e638d45f9c": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - Cryptonews.net",
@@ -58471,7 +58157,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "75913701bd0adaf8": {
    "title": "Trump Fed Is Killing the Market Post: Dow Falls 1,587 Points - CoinGabbar",
@@ -58658,7 +58344,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e14c91b40d243dc2": {
    "title": "Bitcoin Explained, From Zero to Hero - LaGrange Daily News",
@@ -59292,6 +58978,101 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "d4a06d63b64e2a61": {
+   "title": "Bitcoin Price Drops Below $47,000 in Global AI Stock Sell Off",
+   "link": "https://bitcoinist.com/bitcoin-price-ai-stock-selloff/",
+   "summary": "Bitcoin traded below $47,000 on Friday as concerns over AI financing and rising interest rates hit global markets. Japan’s Nikkei closed down 3.76%.",
+   "published": 1796971480,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796972494,
+   "id": "d4a06d63b64e2a61",
+   "score": -0.442,
+   "words": [
+    "down",
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "311f7a29fa66798c": {
+   "title": "Ethereum ETH (ETH-BTC) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qWHN0QTFTcTV1TEV4UDJVVkpzeXd2Z1R0VTFhMzlNMTFxR211T0paMHlOczNaeDlMRTFYYm9SRENSa0V6b2YwSzlqOXpIem5ZQXIzS21n?oc=5",
+   "summary": "Ethereum ETH (ETH-BTC) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1796894637,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796972494,
+   "id": "311f7a29fa66798c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2106639349a8a8c0": {
+   "title": "SEC Issues Cease and Desist Order Against Vantage Over Unregistered Securities - BitPinas",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4REVGeldQWURQb0JyTDQwVFJGUm9wQ2JlaVhsM1BNVTlCVXlJdlc3bVFoODlGdWRJeVhXclQ3SWVZeFF5U3B3alFaOGFvbWQ3RGdkeGpZeEs4cXEx?oc=5",
+   "summary": "SEC Issues Cease and Desist Order Against Vantage Over Unregistered Securities BitPinas",
+   "published": 1796971800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796972494,
+   "id": "2106639349a8a8c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6988e085e3149aa": {
+   "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - FOX 2",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1NMWm5PajA2M1JyM0VxdHBRTGp3OUFHaGpVTm9mMk5ULVFHeHFvdHg3cnFKcFA1RVpYUWY0UmhsdFpWZC0ydUxId2h2dlBWRGx4TGZnVWxUN3hzQlB3ZkJTX21uVV9la1VHMHc0M0xlWk5BSWNETmdnV3UyVVM5YlZzSUVlMTJCRjBEMlZlVlZ1ZE9IOEhObHJZQ2ozRkli0gGmAUFVX3lxTE5uM05KMERxejhhazdDMENOb0tBcFJIeG1VaXRxSFdsS3owZks5d3laTmNEaFpTbmVvMVhPd2J2bmpiUmt2dTlpWXhVejI0dnU5Z0xPbXJmUjAzUi1ycVpyUmJTS1RVZ0IybkE3bFZmV3ozWW5fYnEybmxVa2xYZ3BnT0dpSEU1d0dQaW1Cclp0dUVsM1ZFWGMyZEZ5WUhpLUVaZlloV2c?oc=5",
+   "summary": "Nvidia board reduced Huang’s base salary to $1 after reinstatement FOX 2",
+   "published": 1796955237,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796972494,
+   "id": "a6988e085e3149aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dc750f6a28c0b954": {
+   "title": "Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXBUOFF0N2NROHRrcEVxS1lOOU15NTVhSnBDOHJ5aE5FRkJwUUpsOVp2VWVxMl9iaVhWUmk3QXUxOTdhSXRQU0c3X2dzUjNHSnptdUtnOVQ0c09PVUFPVS01bXZmaVQ4SEMzYWlkcDdjek80T3hIN1ZLeXVqS0pmUlN3MVZXWml0dUxwaW1JRUlsbTAzTmVERGdFR0RkT1pNNVh5X2g1Zkhta1R4N2RZaHZXTm1aYzlM?oc=5",
+   "summary": "Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist Yahoo Finance",
+   "published": 1796940089,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796972494,
+   "id": "dc750f6a28c0b954",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
