@@ -1,26 +1,5 @@
 {
  "articles": {
-  "a4ee19d7224dc0b5": {
-   "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWF1bVJsQzF5WF9aSy02ajRoalh1Yk1mZnE2c04zSjhVUTZaMVBFZlk0emhnTy1FSEFZcDJvZU5rWnM2cWlwbjRuY19KVDJ1bEdhMVRuRWprWlNkMUlpZ1VUd0w3dklnWm9PQjZRMEV3T09lQ3dGVWVhR0M2WEhtQ3hVOHZ5UHZiSEdCQlJ3dDlTSFFweERQd0hPOHhRU2tCUm5lWGx3MHAtQWg0RXlEZmNSeTd0X3ZKcC03M1BLVTNFRm8?oc=5",
-   "summary": "Solana Price Forecast: SOL struggles as ETF outflows return www.tmgm.com",
-   "published": 1796796512,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "a4ee19d7224dc0b5",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
-  },
   "00fc7e16c14a71b4": {
    "title": "ApeScan Shows Zero APE in ApeChain Attacker’s Wallet",
    "link": "https://thedefiant.io/news/hacks/apescan-shows-zero-ape-in-apechain-attacker-s-wallet",
@@ -60,99 +39,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 3
-  },
-  "2eee403f696f717d": {
-   "title": "Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5",
-   "summary": "Wall Street sees the Fed walking a tightrope on rates after hikes Reuters",
-   "published": 1796796561,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796797268,
-   "id": "2eee403f696f717d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb1c1519ebbc389e": {
-   "title": "Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcWFxV1NqeW9jX0QyY3p3SDFmM2ktSHZod2FDSVNqTG9rZ1cwV2dZTm9qakZYTW9LZXVIY3d6UmwxSFhZS3FyLU1URUNLRkRsUTh5UGdXTzFMT1FxLWZwVlh0SkM3SDcyc004ZXlubHE2dzRWbEY2ODdjcTVZdDhrQdIBhgFBVV95cUxORUNHd095QnhtN21lQ0xGMGRmZnY3OWk2WVI2R3lObEVKY01KTEJFQTJyTzgxd3N4ZXNqQnFCTjFJclgtUEdLYlM5eWx6cWx2cnVQQTFNcUZIQWNWSmtKQzgzLTRCSjBPaXdlTnFUZVBZckc3WnNUUDhDZkEzb0xrLTRuR2VMdw?oc=5",
-   "summary": "Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike CNBC",
-   "published": 1796796402,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796797268,
-   "id": "cb1c1519ebbc389e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f8deaa1be926cce": {
-   "title": "Trump doesn't just want lower interest rates. He wants the lowest in the world. - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUF9qZHloNVRjaEdCQjhsNTlwMlVKb3UyOUUyQV9vZTFURFNFbThoZDBnX2h1WGhDNHNBWGJSMFJUcUZlYkFKOFh3RHhkMkxXOGtLX2ZUYmRYSnBDZENjU3Y4VHNtemwwOTBCaVdjVzZFSjVEd2F1MmVLckF1QzUzcWtQSlNfMmEyMEJfcGZYZXJrUzdsSWc?oc=5",
-   "summary": "Trump doesn't just want lower interest rates. He wants the lowest in the world. Business Insider",
-   "published": 1796796300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796797268,
-   "id": "1f8deaa1be926cce",
-   "score": 0.156,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00939a6fdcd703d1": {
-   "title": "‘Most People Who Invested in Bitcoin Are Losing Money,’ Says Peter Schiff, but the Gold Bug Isn’t Doing a ‘Victory Lap’ - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2VOdnF4UlpUOHh2VlZBb0ViRzVaLUQ1OHFONmYtT1lYM3hGdmw5Z1JpVjJzZUpHRy1YSmxZZU42ZmZBWTNlZUFuSV9vY0lBcFJxdUx6djNzdWpCbnU0UTVQYTJvZktmUE83NHBjY2lwWFNUZFl3aDRpcTlpZXZVc2tKVlQyS2lNUnVYY0oxOHJ1OEZBYk5EakdvUU95V25B?oc=5",
-   "summary": "‘Most People Who Invested in Bitcoin Are Losing Money,’ Says Peter Schiff, but the Gold Bug Isn’t Doing a ‘Victory Lap’ Benzinga",
-   "published": 1796796594,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796797870,
-   "id": "00939a6fdcd703d1",
-   "score": 0.635,
-   "words": [
-    "victory"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9751b5e6a47c47ec": {
-   "title": "XRP price at Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNm5WVHBKR3ZiT2l5dm1EekI5SDRVMC1HN1pfdHFyU19oLU1JWWZ3Vmd3R2J4RWw2QTRNa0tmNFY2QmhleGtpQ1dSLXh3c1JLRVdOVl9UNTRhMXF3ZUZodS1idjZZX2xQSDc5Y3JpMTV0NmVXRWQyTlJOSnNhazJzQjl3d1pQSzdoczM0YlE5aXJUT3Z3bGNYRUpzWG5Bemt1c3hLbjA1VWtYM0dB?oc=5",
-   "summary": "XRP price at Dec 9, 2026 at 2am EST Prediction Market Robinhood",
-   "published": 1796796266,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796797870,
-   "id": "9751b5e6a47c47ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
   },
   "bbe24d00bb4eb60c": {
    "title": "Trump Aide Natalie Harp Emails Fed Governors With President’s Rate-Cut Demands Ahead of Wednesday’s Expec - Benzinga",
@@ -376,28 +262,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4f6874c1a103ecc0": {
-   "title": "Bitcoin price eyes $50K as ETF inflows surge ahead of Fed decision - Crypto.news",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05LXVjNHdYYjFSWWt1UWxfLUk4RDg5eW1ZMFp3UWhtUXJYQmtlV2paNXJ5ZEZsbHV3TnpsN3h6U1ZPQXNpdWZsTURiUUhKaWtXSkZ3RHdvbzN6U3VDMExVM05HM3NDQ1JZQTFKaFJybWZtX1U0WVpV?oc=5",
-   "summary": "Bitcoin price eyes $50K as ETF inflows surge ahead of Fed decision Crypto.news",
-   "published": 1796796300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796800261,
-   "id": "4f6874c1a103ecc0",
-   "score": 0.97,
-   "words": [
-    "inflows",
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "4782df54c7463f18": {
    "title": "Cryptocurrencies Price Prediction: Solana, Ethena & Bitcoin – Asian Wrap 09 December - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNVVRMHQtTU9NRnNFajFJMVNWQkFkYWlHRjByZ1FRUldyMklad0V2bWVPV3pOOXEtbTFJRWdPaEtwSGNRTENrRVFyb0NhR3B6ZEZyRUlEbV9TSjRXa1hPM19oRDZXdWo1Y0d4S1J2MkFMT1RXUUdHM0tOdjAyVm1SbndPYzdXTGhDbktqX2JtejJRY3lGTHE4QTNPTUNNQ0p4c0pLQ3RFMTk0bjBjZE9adHdVcUx1VHhoSktJWHdLWWNsWi1xZks0UUx4dS03TjEyajZUNw?oc=5",
@@ -417,28 +281,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "69de7836dc035dda": {
-   "title": "Solana Price Forecast: Is a relief rally possible as SOL ETF outflows reach one-month high? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0ItOXZ3aEZodE1uMUJfYnNfY3dfUmdRUUFncmNqR085R0RtNDVJZ0ZISlpJMnU5bDZSclJiLUlxdVppRndQYW1LWUdmZDVZaHhCZDhoV296bUFUbFVDLWwza1FCUVc0aEVRUTc2c2VySV8tV3BXRndpYmtQZjdwT1pLZEpkTTFLRW52azdsZXRpT3pkWGg2ejZNcTFzNDY4cXVrYTVQRGZiRW9Qcnc2a3pCRC04MHJlYmc?oc=5",
-   "summary": "Solana Price Forecast: Is a relief rally possible as SOL ETF outflows reach one-month high? FXStreet",
-   "published": 1796796334,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796800261,
-   "id": "69de7836dc035dda",
-   "score": 0.149,
-   "words": [
-    "outflows",
-    "rally"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e88b0cca60ba8654": {
    "title": "XRP price at Dec 9, 2026 at 3am EST Prediction Market - Robinhood",
@@ -493,23 +335,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4af82b01b1b4dbaf": {
-   "title": "Stripe, Coinbase and Uniswap lead 28-member quantum security push - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmdoWU1ybWlMX0RpcldfOXJvY29zQkFlM1RpSHBVMWttV0lXeDJGTXJkMmxVWGtZZVVDVkZ2NkdWMnJVNmpUWkFhV0FKQ1F3QS1EblBUYjNqRUZ6bjR0MlNKX3psc1hDczZucElqX1VXSGJrYVhabXA1NnVtM2xBRTJlY0JMUnF0Skt2dlVDS2VPb0xZWFRCOVhuVzEyRFY4QzEyRw?oc=5",
-   "summary": "Stripe, Coinbase and Uniswap lead 28-member quantum security push CryptoRank",
-   "published": 1796796434,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796800261,
-   "id": "4af82b01b1b4dbaf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -587,26 +412,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "389b4e8bcae10ff6": {
-   "title": "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXhFUkdVckF3dnFjcXkyQTlxOEpUejNOS2JrOGJKQ29XSEZjc1dnTnNLRFYyV3Y2UTdEbTRiSjRpMzVmZ05GT0ZxTTVydzJnWmE1Q0s0SklZa3drWE85ZGo0My1XSzVFOGcxakVjZ1lhV2NRSzRxZGFBYVVVOGRvWmVXTFNPR2JHYjFKVGU5OFZPM3pnODdFZl9ENA?oc=5",
-   "summary": "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation Yahoo Finance",
-   "published": 1796796180,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796800261,
-   "id": "389b4e8bcae10ff6",
-   "score": -0.938,
-   "words": [
-    "rate hike",
-    "warns"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "5a4b1f4515121e6b": {
    "title": "Gold subdued with Fed rate decision on tap - TradingView",
@@ -1527,25 +1332,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "98e389756abcb8ba": {
-   "title": "Gold ticks up with Fed rate decision on tap - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi16NjV1MTg2dUd2ZFBTZGJoS3ZUV3RGRnlQSnc4dmJ6eUx5NnZ1SUFCelVmZGpWSHBDbDZRRFZHdE1XTDdJVmZ5S2Z3aXFQMkVTaXczZTJoRFI4N1NtNnVZczI5cENNc1B6UmJiNktxSEJZMDl2cEstNlFqaWhtdtIBgAFBVV95cUxNdi16NjV1MTg2dUd2ZFBTZGJoS3ZUV3RGRnlQSnc4dmJ6eUx5NnZ1SUFCelVmZGpWSHBDbDZRRFZHdE1XTDdJVmZ5S2Z3aXFQMkVTaXczZTJoRFI4N1NtNnVZczI5cENNc1B6UmJiNktxSEJZMDl2cEstNlFqaWhtdg?oc=5",
-   "summary": "Gold ticks up with Fed rate decision on tap CNBC",
-   "published": 1796796422,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796803859,
-   "id": "98e389756abcb8ba",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "ad93f122e954a357": {
    "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
    "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2421,25 +2207,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dff3f4ef2a2a1fac": {
-   "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2toWWFLVjlNb2tqVzlhbmVQVEZjTDVRdkNSbTVWQk0yX0ZIX1I5WHhIcks4NmxFcVQ0TFd1dkNtcnhNX092VXAtb0lGbThTQ2xHRTBCSnNTbFNUb2JVUlRSSFhlX2RDaTktU2YtbXNfbjZCMWdFWm1DckMtdDRuSDlOLWdveDBMS2NLN0JoM2h2cjBaaHJiOXJLY1kyQW0tYjlVa1pZQzh0VEhhaU9pZGJ0MA?oc=5",
-   "summary": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market Robinhood",
-   "published": 1796796267,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796808061,
-   "id": "dff3f4ef2a2a1fac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
-  },
   "bcc6be2416a32a74": {
    "title": "Arthur Hayes Buys Zcash After Crash: Can ZEC Outrun Bitcoin Rebound? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WMnZfc1NIQVlzc0x2NXFQZEJMWG54R2w3UmJUUW1BdUZGbUJCbHlQa1c1SXpDWERFT0l0ZlktRW82ZGpNVGRLY1RUMHhOUFNuMHUzYzBzUHBtVmQzUDRKaXdhQy1hS194QmlWYUJwMnZCdVhHRnpmVVJn?oc=5",
@@ -2810,25 +2577,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e5202605cd6898dd": {
-   "title": "ETH price range on Dec 9, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd01fRnM4N3Q0cFkzb1dvQmp4OW42OE1nbDRCeXFaa3JYeGMzUElNQ3NRVTU5X0JKVUY0MXVlbVpHNXNEZWRwYXFUVWZkOFcwcmlGbzZFZnR6SGl1VE0xVTRlckdIdTk1ZmFWZEVJRV84b2dvTFJuZmpmMUEzbzc0dFQ3QlR5cmNLOFNsMnM5Q0NfTDJ2NEN2WUpPWW0zQk9oMTN0REd6SWtwUFRSQ2Q5NnNKVDE?oc=5",
-   "summary": "ETH price range on Dec 9, 2026 at 2am EST Crypto Prediction Market Robinhood",
-   "published": 1796796267,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796809254,
-   "id": "e5202605cd6898dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
   },
   "75c7b6329461c7e9": {
    "title": "Solana-based Proto raises $5M to bring leveraged trading to prediction markets - Crypto News",
@@ -6162,25 +5910,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "2fd16632a7fbf9d4": {
-   "title": "Crime watchdog to consider if fraud focus sufficient in its country assessments - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUG56dHBEdWxiSGMxc3RtVnJPNHZrZjFxMVRRR1JjRWEtOEhNdzcwZ3l6RXZyTkxxaUc2TEZOcEF2bHdiNk9fV3VYVTF0cUtRX1B3empGcFJQdFFJNkhJVGdaZm9zSnNnUFloT3JGUmNtRExWeEE2VTNxbXgyVDVmbUhYTGJBeVRkeHp4SmhDdXg2TmFUZEZOdWJMX1JyUlhEWDgxYTI2d1lzbGYyT3JKa3NQaldEZ0xDU0ZVT21qSUFQMWRPWjB3a1FmN1U?oc=5",
-   "summary": "Crime watchdog to consider if fraud focus sufficient in its country assessments marketscreener.com",
-   "published": 1796796171,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796818260,
-   "id": "2fd16632a7fbf9d4",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e257e3ec1cc0e28f": {
    "title": "TRUST Price Prediction: 67% Gain Meets $0.08692 - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPamxJZzBjbnp1UzV3Q1k0VjJrUVpGckJKSFZ6WUphVXZ3MXdSNVJwSlVEYUxYVGhJVW5UbnFPWVdrakFzeEpZZGlIc1l3ejFKRzhxQ29xRXFMeXlhTGJzbmVpRF9wRFdYOGJJcWxlUEJtRDlCLTBCY0dNWG5vWHFoUGVZMldMb0dKZTY0?oc=5",
@@ -7161,23 +6890,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b7657d5c6aa2f5f0": {
-   "title": "Gold trades steady as investors await Fed rate decision - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GdVhLbDNKZ1J5dkdaMGF2bWRCR1BpV19xeGhNMlhKaW4tS3VVYWpRSWFJVEFvdXNaOHMxZTJKTEVKeEdGSDZaSUJYYnltSUJYU2FkTEFIZ0FQZ19OOXpGY0FZTTEtRExYb1k1TU80SnkxRW9IeW9oZDBYUdIBgAFBVV95cUxNdi16NjV1MTg2dUd2ZFBTZGJoS3ZUV3RGRnlQSnc4dmJ6eUx5NnZ1SUFCelVmZGpWSHBDbDZRRFZHdE1XTDdJVmZ5S2Z3aXFQMkVTaXczZTJoRFI4N1NtNnVZczI5cENNc1B6UmJiNktxSEJZMDl2cEstNlFqaWhtdg?oc=5",
-   "summary": "Gold trades steady as investors await Fed rate decision CNBC",
-   "published": 1796796422,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796820663,
-   "id": "b7657d5c6aa2f5f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "853c880ec14d85e7": {
    "title": "Gold consolidates as markets assess inflation and Fed rate outlook - FXStreet",
@@ -31026,7 +30738,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "094d46fcf25bb746": {
    "title": "Vitalik Buterin Wants a Final Ethereum Hash Upgrade in 2027-2028 - Yahoo Tech",
@@ -58752,7 +58464,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6edd95022841cc73": {
    "title": "Solana's Post-Quantum Upgrade: How the Network Plans to Protect Crypto Assets by 2027 - KuCoin",
@@ -59455,6 +59167,155 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "2ae76b8549ba0372": {
+   "title": "Wrapped Bitcoin | Sentiment Charts | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCM0ZMRzJaS1p5NXVBUVZCLW5nb1VacEtyNTljeVBCVWR6NEVwY2dHQVAtNDVQQTItT09qYlAybDRGeFVXTllyVlVqRm8tbEtkejBibDg5WkV5d1RxRjAyOFR0X1NvcVNzakZFLV9pUlAxcHlXVWpj?oc=5",
+   "summary": "Wrapped Bitcoin | Sentiment Charts | Blockworks Intel Blockworks",
+   "published": 1796952485,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796969463,
+   "id": "2ae76b8549ba0372",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d2168fcddb0c3ed": {
+   "title": "After $1B Awakening, Bitcoin’s Forgotten Treasures Move Another $72M - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWlhZ1plaTdkbU9EUU9aeGpyQ0dVbjVOTVNxQVZOT2VGeXFaOGJ4TTY5bXJ2QjB5WWNid29sdXNwYmtsVi1HaGRncXdpc2JubC1jSlVob0c3MnlXbm1lTUpqM1JLX0hZV1lUcDh3Yl9OU2V5Q3RpbEM5TXZtdF9qRWhHaGIwMmZENF9fQ2xuLVBOUFRwLVdxSEFMZDI1Y0Iy?oc=5",
+   "summary": "After $1B Awakening, Bitcoin’s Forgotten Treasures Move Another $72M Bitcoin News",
+   "published": 1796964900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796969463,
+   "id": "0d2168fcddb0c3ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "14be10d6a443627f": {
+   "title": "XRP Price Forecast: ETF exodus hits hardest since March as XRP recovery runs out of steam - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRW5pX1l2UUVUeVBPdzJndjhJRkNPNTEteTduYnlrdGlpd0kyeWlhRXE4U2FsdEgxck9tcWw5enp1cllPNnpVekVCWi1xZUNWNEd0T1JRTzBlVkp4REFzTHhOT3pWdTBucTQ0VUlTYS1JUkxyR0R2Y2RVOXZBdUIwbnBEbkYyVURmNnRaMWlXLXRpWElmVFdKS1IzaDZ5Q2RVbk00S1A4T3lZcDZIaDNhTjdLSkNJbDBoLVZQUU5wdUREaTVzSkUwSy1pMFpqSjFHV01oSUF3QllMUFEwSmp2UmxxbzR3anliNnlTaHV3?oc=5",
+   "summary": "XRP Price Forecast: ETF exodus hits hardest since March as XRP recovery runs out of steam www.tmgm.com",
+   "published": 1796969323,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796969463,
+   "id": "14be10d6a443627f",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8ad569847fdd7f95": {
+   "title": "Crypto Rules 2027: SEC and CFTC Plans Move Ahead as CLARITY Act Stalls - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQblNfQlY2a3lfWmxFTk9nQVlfWTNmSGg3YmJjWVBCUGUyVTBINm5YRFYwaVZRTHlmdmxDakRST211aFdJcWpLemRuc0NFOWVDUjA1T3VmNFVnR19sOTNZZ0dVZjF5ZjlySU8zdzVCelV6SXZNY3VVRG9hRVlyTTZSWFo3WXlCSlg0S3o3VTJvMVQ?oc=5",
+   "summary": "Crypto Rules 2027: SEC and CFTC Plans Move Ahead as CLARITY Act Stalls CoinGabbar",
+   "published": 1796968800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796969463,
+   "id": "8ad569847fdd7f95",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2681d68cd02dd44f": {
+   "title": "Will Remittix Launch in December 2026 or Face Another Delay? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2lZbXJVWVVmY0IzaTV2cFJUeUJfLXR3d0MwNFhzS29rR1dxYmx5TWZlc19wTkZpVG9lRWFCanJCS2xtTHlpQ3RyMXplYXZ3eVZsZUw2ZGl3UjJhcTZNMXFwNG43eEtwQWpmY01FOUVuTWpBZlBZc1Y2Z2lTcTBtM3VGMWhwYVk?oc=5",
+   "summary": "Will Remittix Launch in December 2026 or Face Another Delay? CoinGabbar",
+   "published": 1796968800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796969463,
+   "id": "2681d68cd02dd44f",
+   "score": -0.075,
+   "words": [
+    "delay",
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54737f7911759244": {
+   "title": "Cardano Considers Raising 2027 Treasury Spending Cap to 520 Million ADA - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaG80Uk5EWFRWendoWVpHQXdTeVNoc2c3V0RCTHFDUFlKRy1YZDA5cU1oN3hpZVpMRmdnZUx0ZVdJanJPMGVqbklFQ0hjcjBsLTV2eThoak9yUXhQSmE4QjA1bUtuSmlaT2pvdHVfdlhvdG92YUJWVjdzaXBDUzY4X1g2QlJHbm5oaUNPZ2g3NDBWSDl3eDJlZ2NJXzhXSE1iWDNwTks5TUdvZ0o3UjN5QnZRTWJoNl9DWS1aWEJpMkY1enhya0pVdklEMWlMTWs?oc=5",
+   "summary": "Cardano Considers Raising 2027 Treasury Spending Cap to 520 Million ADA TradingView",
+   "published": 1796939192,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796969463,
+   "id": "54737f7911759244",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd7e5a89cbe5b33d": {
+   "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDhhTGhOcS1oWG9DMHVsWmwwNm5jSHR3eWo5eThNUnBBRExnNE1kd2pEUDJ2ZmRwako2R21Kd0JqR21BNVNiNEQ5MmlDOXJiUHVXclBKclJYYTE3c0ZOQ3NjM1NSdXFwejlkbU5ucEt2bktJXzhfUVlENEUtVWhWd3lrNDZtOHlmZEtZSHp2Z0J5dXhvaktVQm91VjNoaUlUMkpGeUl6LTFBMks1ZjV5VFYwN2hUeEg4cWtmVFE1WWZDNGZuTmxYc0JFcw?oc=5",
+   "summary": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? The Motley Fool",
+   "published": 1796969222,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796969463,
+   "id": "fd7e5a89cbe5b33d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f0bd5e647a9b3cc": {
+   "title": "Spot gold slips to $3,650 on Fed rate expectations - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaTBibE83d1NSSmdDOFU2cXk0TkY4Sk1mbXNqUC1BanhRT1lKdkVvLVVBcFJ6MFJjZm52SXR2djRPVDRSbHF6cGlObWlKdVZPUndJY2o3VFhEYVRqSXpDQzhCdnl2a2NueEE4R0hQWTJjb2ZPeFFQMVVLQUlsVXVPWXhvWjNmZnpWSFdJbEU2c1NVcDJz?oc=5",
+   "summary": "Spot gold slips to $3,650 on Fed rate expectations Anadolu Ajansı",
+   "published": 1796969254,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796969463,
+   "id": "0f0bd5e647a9b3cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
