@@ -16,15 +16,15 @@
    "risk_usd": 40.0,
    "notional": 288.16,
    "entry_ts": 1796601699,
-   "checked": 1797005464,
+   "checked": 1797006073,
    "reason": "sentiment; sentiment DOGE +0,00 (0 zpráv za 24 h); trend: cena 0,0491 $ pod 50h průměrem 0,0662 $; RSI 14: 33",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 13.17,
-   "last_price": 0.04675,
+   "unrealized": 12.76,
+   "last_price": 0.04682,
    "sign": -1,
    "kind": "papir_denni",
    "signal_type": "graf",
@@ -60,7 +60,7 @@
    "risk_usd": 20.0,
    "notional": 151.41,
    "entry_ts": 1796601699,
-   "checked": 1797005464,
+   "checked": 1797006073,
    "reason": "sentiment; sentiment ADA +0,00 (0 zpráv za 24 h); trend: cena 0,1290 $ pod 50h průměrem 0,1722 $; RSI 14: 31",
    "quality": 77,
    "trend_ok": true,
@@ -104,15 +104,15 @@
    "risk_usd": 10.0,
    "notional": 73.0,
    "entry_ts": 1796601699,
-   "checked": 1797005464,
+   "checked": 1797006073,
    "reason": "sentiment; sentiment SOL +0,00 (0 zpráv za 24 h); trend: cena 61,19 $ pod 50h průměrem 83,44 $; RSI 14: 31",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.78,
-   "last_price": 57.09,
+   "unrealized": 4.58,
+   "last_price": 57.25,
    "sign": -1,
    "kind": "papir_denni",
    "signal_type": "graf",
@@ -638,14 +638,14 @@
   ],
   [
    1797003667,
-   2023.13
+   2022.52
   ]
  ],
  "next_id": 4,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797005464,
-  2023.13
+  1797006073,
+  2022.52
  ]
 }
