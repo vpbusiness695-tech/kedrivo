@@ -1,24 +1,5 @@
 {
  "articles": {
-  "eff209bdf7d0da24": {
-   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
-   "published": 1796833670,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796833875,
-   "id": "eff209bdf7d0da24",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0fb024d6852a72d3": {
    "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
    "link": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
@@ -33,27 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "789fed06ddeae9ca": {
-   "title": "Bitcoin rebounds as Washington shapes its next move - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcmhpMW1YR2JkUWprWmFIZ2VNX2dFQU9uZHBQZGpDT0VoRFpOZWRRU0dMZDdDcWRBN2dhcWY5czNLNm1mSFVPVGFnNGNWaVN1b1QyRlRwR2ItSmFtalVpdjZXcHJNUFdkc2Z2VGlzYmo1OXY0cTJmOHA4WU1MaDRxVGVkZTNVQjExYVBZWEF3akZaNlhXRjgxbzlMbmhobzQ?oc=5",
-   "summary": "Bitcoin rebounds as Washington shapes its next move Yahoo Finance",
-   "published": 1796833694,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796834458,
-   "id": "789fed06ddeae9ca",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -109,44 +69,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "28bc4135605e0223": {
-   "title": "JD Technology Partners with Avalanche for Blockchain Supply Chain Applications - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDRW8tV25CR2lTaVVrdGpNMFp1ZzRBSVlLbDJYbkluYk1fd05teWdJcXZ2eGJkd0VHSEFGemZMLS03ajNHNmhMTWFXRTNZNWdrd2Q0REwzTlk3MXNiVWUyVHFseU81ZGRCV0duMDJjeW1Oc0k?oc=5",
-   "summary": "JD Technology Partners with Avalanche for Blockchain Supply Chain Applications Blockchain News",
-   "published": 1796833380,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796834458,
-   "id": "28bc4135605e0223",
-   "score": 0.422,
-   "words": [
-    "partners"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dc1e96144e273e7d": {
-   "title": "Asian economies agree to form a working group o... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BaGNFbjVFWlFLekhqdmQ3WW1DVEhxVUxjVFpia2pQT0dxeUZzYTctYmZEc184cFlBQUwtWFNKbG1vYkNnV1pVLU54T3BUM0RJUFp4a05xQks0clI0cWNmaEx1Rk1uLXI1M3ZRTTJYMkZnamdvYllmSTdn?oc=5",
-   "summary": "Asian economies agree to form a working group o... Pluang",
-   "published": 1796833510,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796834458,
-   "id": "dc1e96144e273e7d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -616,23 +538,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "86ee8501b49d732d": {
-   "title": "Argus Cut Its NVIDIA Target to $175. It Still Sees 31% Upside - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0RaajI4cS1xdE5GSDAtV3BTMWNZLVZKam56bUFTcGJOSmlMTU9oNlpXanFnaml2LTE0VzhROVM0eWY2TUpuT1RFSk13T0M1NS1sNjRyVkZQNjdTTlFiREswVWJxTFM1bWRleWlnUHNLZGxOby03bUVvNzNWZ1BWekxFM1lVVGxwQVducGZXZ0p3dG1JYmEyTnVId3B4a0MySlFCUW5kazVzYzJaMklEWHpMQmpEV0FCTnQ5VEN0RzdfaU0?oc=5",
-   "summary": "Argus Cut Its NVIDIA Target to $175. It Still Sees 31% Upside TIKR.com",
-   "published": 1796833877,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796836263,
-   "id": "86ee8501b49d732d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3253f928c026c8d9": {
    "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - WRAL",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV3NzSXdhYU1FY2ZRNm9yR1ZxelFRRDJCSGRXWFR4LUgzMkxRZkVMR3NNa0tqRnYtLVN3MWhhWUhXNE9ETklnbV9uc29WODZ6MWlRbzN1Sm53TVowMEVsenNBNlRmdElwOFVrUnhJV24wQ1liUjRFRGZkUnByZWgtTHBPY3FzSnhPaHN3ZU9fNXNGSXNjbXRYTU5ieTJkWkVyMXF0aDlQTzgwV0pxbGljRnh0UlVUS3BWVHZ5TTRZdkV4UzEyVEJv?oc=5",
@@ -766,25 +671,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7923dbc979bf5b52": {
-   "title": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmltY3ZuLWpSSlRHY1J3czAwcmdramE5R3k3MmtZREpieXRPY0hNT3AyOFFTdGhYLW1EV2I1WHRieXBTT1hmNENGTDNZcks4YUVFd0VxR3h2amxQTVVjWk1JOG81TUN4cjZydDczTHVWWHhyTEI0ZTN5RXdyM0lmdE5HblJBd0J3UzlRWE9NcDJQeWtfR3RWNWFZMGxleWszT19kU29SLUxlZHRNV1NjRmp1TG4?oc=5",
-   "summary": "Bitcoin Forecast: What’s Next for BTC After the Fed Decision? FOREX.com",
-   "published": 1796833805,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796836862,
-   "id": "7923dbc979bf5b52",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "3fedccc9fbade25c": {
    "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist - Yahoo Finance",
@@ -4771,25 +4657,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8f76553be69f7e82": {
-   "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - Orlando Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWG1tTWJ3c3RGeU00MlVvbnlHWWNQdWZUSUdxNzU3SGhDVmpja3lMOTBka1lrNm51N3lJeUxsWXRxRmdTbERDTXJab2hGN0xLNjZxLVIxSzdMdlBvNzg4TTBGZFo5Z3BNeFpldjluc0RGT2xxNmhlekRvNjAzY2ZEcGMyUUtTY2p4WXV6ODlpUkVxZw?oc=5",
-   "summary": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates Orlando Sentinel",
-   "published": 1796833668,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796847060,
-   "id": "8f76553be69f7e82",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6142d440bff9d10d": {
    "title": "Bitcoin miners need a $55,700 BTC price just to recover to November’s record-low revenue",
    "link": "https://cryptoslate.com/bitcoin-miners-need-a-55700-btc-price-just-to-recover-to-novembers-record-low-revenue/",
@@ -7896,23 +7763,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eaf38b4825305bf8": {
-   "title": "Circle’s USDC and EURC Break Into UK Tokenized Securities Markets With Regulatory Nod - CryptoNinjas",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTVDX3E1T0FnZlZwMzFDdXRtZ20tY3dYRENXajdfR3Jld0NrYXNFc0Q2SGRpRUdwRjJWVHh6NWxJNGtpQzJnSS0wNlBibk1wX1EwZXV2czQzSVY0NUFJLUdJS1lBWXhPd1lLZE5uVnJfdFJFLTdiVFpsamp1dXgyNjhMY0Jlc3dNaHdIN19nUkl1ZkhibVVMRUg5RjhiOWVwdmpQanNUMEtROU5MSlAyRnV1eTBOUnhKZ29j0gHAAUFVX3lxTE1JQ1NjMlNfb0cyMm43TG8yVDZjQkJ2MmFZVWhaQzFlRFJQeW5GMS10anZDSFJZeTYtY2wwM19BMEx0XzhtQTI1WE5jT3BvcGZyUjFpRWc1UktTeFd3WURDZGx6bEhWMzMyUkMtME1RVjY2RVc1OVhnMTZoRC14T2ROaEthZGxxYUtBUHE4Snp6d21KNHZJendmZ011SzZBdUFxay10MlZJZzVBRWhoT3QzTEF1Z2Y0dTdGYzR5RE9jdg?oc=5",
-   "summary": "Circle’s USDC and EURC Break Into UK Tokenized Securities Markets With Regulatory Nod CryptoNinjas",
-   "published": 1796833515,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796854270,
-   "id": "eaf38b4825305bf8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -33159,7 +33009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "1ff3007aac8f0db5": {
    "title": "Here’s what the latest Fed rate hike means for mortgage brokers - Mortgage Professional America",
@@ -35405,7 +35255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "99bc1175f03f47c3": {
    "title": "DDSC has adopted Chainlink tools to publish sta... - Pluang",
@@ -37952,7 +37802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "6a1a49b60fb5a20a": {
    "title": "Nvidia stock price continues to drop, wiping out gains from Huang's return - CBS News",
@@ -38799,7 +38649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "0af9977629f016dd": {
    "title": "Convert 1000 USD (United States Dollar) to LINK (Chainlink) - Bybit",
@@ -40352,7 +40202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "102263ad27d16bae": {
    "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading - TradingView",
@@ -44251,7 +44101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "a4f2af06b6b9943b": {
    "title": "Ethereum L2 Fhenix Temporarily Takes Platform Offline After Malicious Ciphertext Incident - TradingView",
@@ -45491,7 +45341,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "68ac63f90e4d2a7b": {
    "title": "LINK Says Its AI Tool Cuts Prediction Market Payouts From Hours to Minutes - CryptoDaily",
@@ -46778,7 +46628,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "c2d3c2d41d5e6749": {
    "title": "How Risky Is Nvidia Stock Right Now? - The Motley Fool",
@@ -49256,7 +49106,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "63b47b6f8c811083": {
    "title": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says - Howl.Link",
@@ -49802,7 +49652,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "c197bd6cbc3ccea6": {
    "title": "XRP’s Price Hinges On The FED & a Stronger Yen - DailyCoin",
@@ -51582,7 +51432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "e38d6d556364bd4f": {
    "title": "Nvidia's role as AI cash daddy is in doubt - Axios",
@@ -55167,7 +55017,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "3ca2589ed7a2dc6d": {
    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -56505,7 +56355,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "35ddfb0aa0461c94": {
    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
@@ -58670,7 +58520,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b8f2c61259783b00": {
    "title": "Lighter Drops BN254 From Its Ethereum Proof System",
@@ -58883,6 +58733,195 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "32269ce2037c7ab3": {
+   "title": "AWS Runs Claude’s Agent Loop in Amazon Bedrock Preview",
+   "link": "https://thedefiant.io/frontier/ai/aws-runs-claude-s-agent-loop-in-amazon-bedrock-preview",
+   "summary": "Customers control where Claude’s shell and file tools run, but Bedrock keeps session data in an AWS-managed account.",
+   "published": 1797006606,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797006686,
+   "id": "32269ce2037c7ab3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "945176581ec88896": {
+   "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+   "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+   "published": 1797005880,
+   "source": "SEC",
+   "kind": "regulace",
+   "first_seen": 1797006686,
+   "id": "945176581ec88896",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df66f55a9910d37a": {
+   "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11UmxfZXFQVmoxdERwMnhkNTNhc09SQ2otWnN2Y3ZRcWZ0dGxyOEVNdFlULUdocGVUc3dIcThlTE5vMVJIT1JDU21lYWY0N1I0Y0FnaE1mZWFKTVVQQ2I5U1RiM2tXSnRFc0pnUU1LVDlkallG?oc=5",
+   "summary": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff Bitcoin Magazine",
+   "published": 1797006004,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797006686,
+   "id": "df66f55a9910d37a",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a21dd4d1955f7549": {
+   "title": "Do You Need a Whole Bitcoin to Start Investing? - Racine County Eye",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jbVR0VG40bkFTa2UxbkV2WjZ4WmFnMVREbGEzVmR1SlczNUpZSkFQbFpLc0Q4S1pBMHYzeWlxMmVUaDJTVW1pbVl5V0RvYWpYYmZqeldIUXY4azdZWUhoYnhOM0dob0w0dlV4S1lDbVJjZFAyRWFibWdFdw?oc=5",
+   "summary": "Do You Need a Whole Bitcoin to Start Investing? Racine County Eye",
+   "published": 1797006504,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797006686,
+   "id": "a21dd4d1955f7549",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58ab54d0700f4d7e": {
+   "title": "GameStop Sells All Bitcoin Holdings - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDR6QnVQZi1aN1hhcEp2bmIyb3pVLTZuUjRZdnRXVVl0aWV0bEhVbUFERXNRM2haM0xXWFB2Z2dLR1VDaUlmUFNNcGsycVZoM0JMTkZlRHhqY2c1RVk5SHVSQnFYY3l1T3JYVmVwamc0ZFBfQVFhYmJlMDhOUnVlazc2WUZhTzJIbnpXSXhjU3Y?oc=5",
+   "summary": "GameStop Sells All Bitcoin Holdings Briefs Finance",
+   "published": 1797005700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797006686,
+   "id": "58ab54d0700f4d7e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f9836bee67afcc60": {
+   "title": "Important Ripple News and XRP Price Update: December 11 - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGluRjFWRmxuRFgwWWl2SDE1NVRYUXU2b1p5M2ZPN2ttVk1ObjRmVVQyNTlGdFhkMmRlY0dzd196YlFVZVBLemdvRGEwRXhhZUFfSnlEV3dVbjFzaEotSlJhV3UtdFFJYjZZS2dYNDlzdUFjYUV1TjJEMmhmQW5GbHZFREFvVkk?oc=5",
+   "summary": "Important Ripple News and XRP Price Update: December 11 CryptoPotato",
+   "published": 1797005700,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797006686,
+   "id": "f9836bee67afcc60",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e623dd43ebb45f8": {
+   "title": "NYSE Taps Clear Street As Sole Clearing Broker For Avalanche Tokenized Stock Platform - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2RTVDRPWXI3Z3VnQ3RyVWk3TFNBdmpXTF9EWWxEWDJaMW9rY3lfMFpHVkNPaDNEekVQR3pxc0VRT0w3Qzl5TmdNeURvYkQ0U01XUUpIWktkLVZzdU0wMzdpQ21FMzEzSmlaWDJKYnFtdVM1SmR4QXI0bkF0SlhScG1HSlVfWFBWZDZHS1JMbExlcmI1bm9LeTJHdkphWlB1ZzhIU0pNaC1SbUZvOVZadU1vdjluYjY5RmtkS3FjbWNrd2s?oc=5",
+   "summary": "NYSE Taps Clear Street As Sole Clearing Broker For Avalanche Tokenized Stock Platform OneBullEx",
+   "published": 1796971298,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797006686,
+   "id": "5e623dd43ebb45f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9338590720ceddf5": {
+   "title": "SEC and CFTC advance crypto rules for 2027 after Congress stalls on market structure - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HV1RiWGZpaXBWbVVDWnB1clFMVGZxZGtNc1VVdWdMUEI2YzkxalRONmlyRUw3YlVLWklPMmd3SlFpck1EZjZFcUI4UEpiUjJ5RlAyR3Q2bmhIN0dQYVFUM2hDNHJndEdKVUtXTVBYaw?oc=5",
+   "summary": "SEC and CFTC advance crypto rules for 2027 after Congress stalls on market structure Crypto Briefing",
+   "published": 1797006223,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797006686,
+   "id": "9338590720ceddf5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbcf71442d12b3a0": {
+   "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUM2WFdfYjAyMDJ2eGczZTl6bmpRLV8tZXBoUW9FczNGMHZOQ1ItNDFibDZWY0VLVjNtWFh1WU5mODI0VEdkZzdpSGdIaDMzMU56UFpoSmRlMEVBbHFyTl9TRFhrNVFZanNCQV96ejNaSVVuMFlMdFVzdnJscDRnUldGMEFxMTIyaThBUzMzaldzclRVWHozeTY1alF1Y2x5LWlSeDZaTUN3WTRndjRNUHFqTXhidmYwWVE?oc=5",
+   "summary": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets Kitco",
+   "published": 1796999924,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797006686,
+   "id": "bbcf71442d12b3a0",
+   "score": 0.075,
+   "words": [
+    "loss",
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f988e2cb5f43337b": {
+   "title": "Bill Ackman warns Fed rate hike could trigger US recession - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGViM2tRNWlpVTY1NG9XODNIckp0UXVMQVRJaVJVNklzU2JuZ00wWDlCVHpwaDQ3cUY1RUVHRkFEUXlkWFp3MGpFemZBRERVMkZPX1pvSWFNQlFUeGhjcXNOWUdVSHpCOUgzWFBiV3Eta3Voek5KWHdMU0x4Sjl0NHBsbE5lYVVvR1NpZXJlcw?oc=5",
+   "summary": "Bill Ackman warns Fed rate hike could trigger US recession Crypto Briefing",
+   "published": 1797006052,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797006686,
+   "id": "f988e2cb5f43337b",
+   "score": -0.993,
+   "words": [
+    "rate hike",
+    "recession",
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
