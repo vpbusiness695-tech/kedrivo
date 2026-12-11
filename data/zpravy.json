@@ -1,42 +1,5 @@
 {
  "articles": {
-  "85175355c441054b": {
-   "title": "What Would Dogecoin Be Worth at XRP’s Market Cap? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEpDejVyeVZGc3NBbW81cXpBRFhaaHVFSktuUVdqdGtSaHJwOWRzRGd6NVIzR1U2enJESUc1UkVrQTRWUHVYcXAwSXJJczhiT0F0Qnc2eUFoU2ViY2g2Ykp2d3phX0JMYjFILUhvR2dVNVZ0bVpWQWF2SjJGR091dVZHMmRuN3lfejlUOF94Ri1JLWN3Ny03VUpQd0JrczdjZGNLR285akRadw?oc=5",
-   "summary": "What Would Dogecoin Be Worth at XRP’s Market Cap? 24/7 Wall St.",
-   "published": 1796774220,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796774490,
-   "id": "85175355c441054b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d1f23bc246783fa0": {
-   "title": "US Labor Department opens 401(k) plans to crypto - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVURGekwtV3dGb3l5cjFJbkpScl9MX2RyTTZ4QnJNZlYtOHJyVmc5WmlQZGVRa0VMdG1SejRZaWN4Wk5pS2l2SzktQy1SdU5QY3NjcEJJbENlZXBQSUNlR0R3d1ZjMkJ1ZjNUUjlPbkJQMkxPdHc4N1hJdGFUMGRSTERVRQ?oc=5",
-   "summary": "US Labor Department opens 401(k) plans to crypto grafa.com",
-   "published": 1796774049,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796774490,
-   "id": "d1f23bc246783fa0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "92ee5ffdc83aadfd": {
    "title": "Is Cardano ever going to have a breakout moment? - finchannel",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOENnQ1NRZFU5NEg4SkZSd2E0NmJtS1FzYUdoM24xUXl6alg3TzM2Tk1kb3hnNVlEYmNHOHA2MVVLWUpyQXJqYjhHNmFOM0YyOWJQS1hWWVd3LVVNS1dtRVJveEt5ZkQ3ektIeTlMMmJWbThLU04xamhXYzZWM3lGdjRDMG1RZVFYbWJlNUFseWhrQUtQbGhzWQ?oc=5",
@@ -93,23 +56,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "7ec239c66cd3c499": {
-   "title": "CPI Aerostructures, Inc. Enters Into Interest Rate Swap Transaction - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnp6ZEFxXzBSQ2dNNWJoQ05vWTdhVk5oSzBCMnc5RVdrOFVGYXZwckJ4OWVUcmxVRERrSW0zNmJrOUZqOXVoelJwXzFqRGNrWlctYkhYbFlfWFpyWjYwUmdIRk9HWHZWdHBCcXNZTVJ4YXlHaWRzNDVqazJsakFRN2hPblhQT2lvVzZybE5WVGRsanZ1b0Z3?oc=5",
-   "summary": "CPI Aerostructures, Inc. Enters Into Interest Rate Swap Transaction Nasdaq",
-   "published": 1796774340,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796775655,
-   "id": "7ec239c66cd3c499",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0dbe5ce0f9bcc9d9": {
    "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
@@ -294,25 +240,6 @@
    "score": 0.221,
    "words": [
     "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d3549926225f6cc5": {
-   "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
-   "summary": "The Federal Reserve is poised to hike interest rates for the second time this year NBC News",
-   "published": 1796774400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796776857,
-   "id": "d3549926225f6cc5",
-   "score": 0.422,
-   "words": [
-    "reserve"
    ],
    "coins": [],
    "macro": false,
@@ -897,25 +824,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "becdf567a81d471b": {
-   "title": "Ethereum: Mainnet plans add opt-in post-quantum signatures - Q1 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3hsbk5CZWx4d19IZ3pfTEM3REwyVkNBR3lib2huV0Zoek8yNHlwMklyX0NQTHFEbUMtZXhCUDd5aXJRZGEzTkxROEdkVmUyQWZKV284S2VoMzJXWEdST21sUEVZcXBhX2J6Z1FDOGgzX1ZhaHYwaHFrMkF3UXpmVUFBbWJsTXM0SzR2NV83SzR0MWkwVG4xSGh4ZHpBRU1IY2xUWGNvYk0xblJlVXVqV2U4MVJwdjVJcmdyMU0yU0M5RzNvbG1aYw?oc=5",
-   "summary": "Ethereum: Mainnet plans add opt-in post-quantum signatures - Q1 2027 TradingView",
-   "published": 1796774400,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796781057,
-   "id": "becdf567a81d471b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "68c373a157bca618": {
    "title": "US SEC May Issue Initial Guidance on Digital-Asset Lending Strategies by Year-End - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fSUdEcEphQk9wVERzT3llR3RtVGNrRzF4ek5UdHRubTl3ZEVWQnFmRy1DaFRiT1BvX0ZWU0w2RFo5TWRodXpoRVdGbGFBQ3lMbzFFbw?oc=5",
@@ -952,28 +860,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "906c0f9c4cd06b0f": {
-   "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5McVZxYnZtN292V2ducWdxbl9sQmEtbUtYaDZsY1dIb3NWNUd1THpGUEtTeGFzaW9PRTVGVktjYU1CLWtIT1Vsc2YwVkJHaXh5dnN1UHFBaXVOYVBHbGoxQlJpeU5pUmE3VVU5MW96M3c?oc=5",
-   "summary": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns BeInCrypto",
-   "published": 1796773902,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796781690,
-   "id": "906c0f9c4cd06b0f",
-   "score": -0.975,
-   "words": [
-    "crash",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "750c49687e6d300b": {
    "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - Reuters",
@@ -1241,25 +1127,6 @@
    "words": [
     "loss"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e585125d92780c76": {
-   "title": "Michael Burry Calls Bitcoin Rat Poison Amid Quantum Attack Threats - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNzNpQXIxSVJPSDlJbEtiakx6dzBlTFZ3NERSbnRMN2cxSEt4eEwwR3VlMFQ4c0JOYVQwZ2o3NWxvT2VDTmVwS1Rrc1RNVVpSV2ZfNV94bnIteWxhc0MwWmZTdUYzN29xRElLX09HQnYxV201SHV4QzNVbXZuWWFBUmNKZlhKNWlCRUNVX0hXWDZiR3pWWTg3aVYtVGfSAaIBQVVfeXFMT0FHWHVkXzNUTzFENWZ3Zzh0UjJfRUtMN01hV2FCUjEyZkVqWlh2UHA5aExBXy1oWUMwdjFBMlNtQldEcWY2RzJMeWl0elFDTlZuTG9sSWlYcmgyMTcyWHZWV09lNjM0UHBrdjlOcjZIcEZhSGo3VjF4c0I5dHphdThUYVQ0VV90a082aXZPWTFaNEdEallJLXRaQkZvRjdQSEZB?oc=5",
-   "summary": "Michael Burry Calls Bitcoin Rat Poison Amid Quantum Attack Threats Coinpedia",
-   "published": 1796774054,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796783471,
-   "id": "e585125d92780c76",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -1665,25 +1532,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "eefa05dab24196bc": {
-   "title": "Ionic Digital Sells All 2,991 Bitcoin for $175M to Fund AI Data Centers - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVW1TdXpUWC1UajE3X3d6LUJ4cG9xb3dJLWY2T0tiNkVaVDlvUWxmRUhRQXhGTl9tRDducnNTYi1NeXpnYXFVYVBXbndCdGpES0hEdnFyOXZyNHN6X3NzaEFlcGNrWXBqbG5heEJnem5rNXpINEtseE1ZMy1qVUxJZ0RiV1c4SzFhYWhiRWtoZUtsbjZQMjVTcmEzRlc?oc=5",
-   "summary": "Ionic Digital Sells All 2,991 Bitcoin for $175M to Fund AI Data Centers Bitcoin News",
-   "published": 1796774135,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796786461,
-   "id": "eefa05dab24196bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "86d988b5e188d83e": {
    "title": "Bitrue Calls Bitcoin Price Bottom at $40.8K, Sees $55K by March 2027 - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSFEtYkNFSUdDLWU1dy0xS0k5dGh5QkN1YVU0emx4ZmlZaTlrM21nemd4ZWtIY0NmLUpMN1BYbXZtVk1laGl3OVNQRURYc2oweTdOWXV3cG5IVldndDhuR1BfOG0tc0tIS0czQjF1YUtDblE4TWFmdzhkT2VZNFJ0Y1k4OWRkaU9HVjN1aHozT1Q2U2JKeW9VZno3QlJUQTEyNFpwc0N3?oc=5",
@@ -1863,23 +1711,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea77ad289b54418a": {
-   "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0l5eExyR3lMZ0NYLXp0eUhydFF4RE9LY1YzRWVfLVA0bEJuRDFWU0x6Q1FvZ2VzX0U1a2lETk9HY3hueUhwZzhoS1dEWHRpVy1RNHBkYmF3VVEwcVlzMzlhS0JfeGdWdmV3SUN4YmNfckRVaUdpa2tGcjFfWUxEdFR5b1NDTGRNOERVNFBqRXN5N1B0el9lWDRaWjd6X3pDU0RsOTh3?oc=5",
-   "summary": "The AI Drag on the Stock Market Is Even Worse Than It Looks WSJ",
-   "published": 1796774400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796787074,
-   "id": "ea77ad289b54418a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2494,23 +2325,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "757c7cebd200068c": {
-   "title": "Euro FX futures hold near 1.0870 ahead of Fed rate decision. - CME Group",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0NIREpmRjNQMFlmcXJmbVFqSjZYX0JpZW5BN09rbmhTNXBWS0ZLRDJqcGFSUlROVkdWTUlkaktXQzExMEEtbWtoUVl1bHVISHhZRHVkUFktY2wtWlhvNDRZOE1jczMteWlxaEJxUmw0bUZzczl0bFl6b011UVhZQzNRNTFvN2V6ZWFlZjQza244M1VfS042RjhXVThWbmtSV3NpdS1LZ1RhWDlOVW5nRE9RUkJObGNucVBQa3BmN0I0WmpoN2lHcmFMNA?oc=5",
-   "summary": "Euro FX futures hold near 1.0870 ahead of Fed rate decision. CME Group",
-   "published": 1796774088,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796790067,
-   "id": "757c7cebd200068c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "b3754df11c6f7446": {
    "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnVHV1FTaXY2MW1UaVJzVlFWZGkzOHItTlotd1FmRFV0Y1h4UGtSNWd4SHZsamVWcmlaLUp0MFZvalBGRXV1NERTd0J5MlFRejFpRF9pdWczTlo1U0FSakk5T0VBSmhvZ1lEMUpfcmQ4M0xOQ3N3bjZXSFlRYjVxQjJhTTFrZXFnYjJnTkFDOU9BNlBr?oc=5",
@@ -2733,25 +2547,6 @@
    "id": "84c92bec8ee914d7",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2e7f9bcdbc42eb6": {
-   "title": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2VDVE1fNXBvYVRhRndMcFJacjlaSjNjZGhXd2hoQmRkemNKNGhDdWJEaDAyNkVtekJzVHVJY2EzRTNRV2h4dl9JZmlyUUkzSVk2U09YbkpOanIyTnVIeTRYTFRJdHBPMEhRSWhqVkhJVlZqeG9YVlQyNWI0b2dudC1xWmk1Z0o5YTFOa0lfbk0tckFvT1g1SmFJaWdoUVIxU1UxS002MW00UdIBrwFBVV95cUxQbUtYelhGT29LRTlQQUJ3ZEw2Z2xvVW1BbldxOUFUalRZWDJJZnNBdDJ6QVlBVjFoSzIwSFFOQlp5eVZhQ0FWUUc3Zks2WE4xWm5FRnJvME95dVlNS1huVUZUVDRYOFp3dEVfU2ttc1l6SGl2REs4dnZ1MmNIb1hrcHJyV3E1bnpHTGJtZ0VvWmlJeTU0Vi1veFVKVlFlYnlyd3VWYXo1MV9ZT1dQeFdr?oc=5",
-   "summary": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why CNBC",
-   "published": 1796773872,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796791262,
-   "id": "e2e7f9bcdbc42eb6",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -9244,25 +9039,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "abea9a5ab439f42b": {
-   "title": "Convert 1 BNB (Binance Coin) to QAR (Qatari Rial) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPVzQ2Yy01UWZFLTRSbVVVZnFwSkxkSDV5ZlNPYUppUHpROF84RmNnRVRCM3ZCOS1uaDRWc0NPU3FheW5PVkU0alU2MnNIblJvbE40Wm1GZ3VfQQ?oc=5",
-   "summary": "Convert 1 BNB (Binance Coin) to QAR (Qatari Rial) Bybit",
-   "published": 1796774400,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796814659,
-   "id": "abea9a5ab439f42b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "838a09614b48dcc2": {
    "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVM5WTFqRmVVRVpaQXljWmR1MVFlbVhuQXRYNDN4WjNxeFNzTERtTlhkbjVhQmV0WFlmTGl4RDZyODgybE5zaTdiVzZiX3pDcGhlalhRTG9UYk1KbEx0eWQydklPTmtsVy1QMzNGZVJLTFh5dENDN2gzN0FaYno4aVdONUc1ZTJpcV8yMWRkYjkwM20wZnJDU3dB?oc=5",
@@ -11510,25 +11286,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "e49fdcbca331e86b": {
-   "title": "Convert 1 IDR (Indonesian Rupiah) to LTC (Litecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53dERNMmlFa3ZEQlV0UDNDeWV1dkZJQ0xlSTJJS0N0MXpOcGZHQzZ5RHU0MHNCNG5CQXFLZHpDTzNLdUVLbWpDT255YXZZckcyNlM3RmJJaXoxQQ?oc=5",
-   "summary": "Convert 1 IDR (Indonesian Rupiah) to LTC (Litecoin) Bybit",
-   "published": 1796774400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796819472,
-   "id": "e49fdcbca331e86b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b8bdb660f382510c": {
    "title": "Creighton vs Kansas St. | Prediction Markets - Coinbase",
@@ -13908,25 +13665,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "62a4875db05a8e8f": {
-   "title": "Convert 1 USD (United States Dollar) to DOGE (Dogecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nWGdkX3FhTkpyVkVHbU03VXVobU93MUxoNW1CbzdvOWtYUC0yc292RnBNM3Ztd0VrTDF1emxaWVk2VV9IMHVRS3hsZm5YN1QyYjlDSHROZC1yMTQ?oc=5",
-   "summary": "Convert 1 USD (United States Dollar) to DOGE (Dogecoin) Bybit",
-   "published": 1796774400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796824885,
-   "id": "62a4875db05a8e8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "d6e614a823a46dea": {
    "title": "Labor Department finalizes 401(k) alternative-asset safe harbor - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQnF1ZTlkbkpCdGJHVTJTclFINUhfdUwyWXhTMVBKVElOSlNzNWw3TGp2aU03ZlVnREp0N0xkZk5EVE13N0RmeWFMaURPN21CNDQ3UklrZ3F0SllXd1NGNWFBSFZjSTNnNWRqbWxB?oc=5",
@@ -14194,25 +13932,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "7bcae6d09a50eeed": {
-   "title": "Convert 1 AVAX (Avalanche) to QAR (Qatari Rial) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdUlieFdkWlBUSkVmRHlLS3BUWTd6X1laYUlnSGdUSlBUZk1LV2RiaG9ES21CLUVkR0c3Q1I3SGtXVkdfbFZieGY4bXVDVXJ6VEtKR3pBMklXT28?oc=5",
-   "summary": "Convert 1 AVAX (Avalanche) to QAR (Qatari Rial) Bybit",
-   "published": 1796774400,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796825460,
-   "id": "7bcae6d09a50eeed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "9746fda13c4437a4": {
    "title": "Avalanche Expands Institutional Adoption As AVAX Price Faces Key Technical Test - TronWeekly",
@@ -14779,23 +14498,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d8e32d850506e48d": {
-   "title": "STRN is available for trading!",
-   "link": "https://blog.kraken.com/product/asset-listings/strn-is-available-for-trading",
-   "summary": "We’re thrilled to announce that STRN is available for trading on Kraken!",
-   "published": 1796774400,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1796826677,
-   "id": "d8e32d850506e48d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5932de4b6892c3ac": {
    "title": "Bitcoin Price Flirts With $50,000 Ahead Of Fed Decision - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3N0T09TS0lwQVlMY1ZNelh6dDJMV2tYNXJBeWRzdnB0TnBkTVJmN2cyQm4yb2FWMXNDQXkzdjhLc001WXRtOFlDbVJoQ1plazJlaHA1OWI4WEhjbFVYLXdOeFhhdjNjeElhaW5OSEF2cy1oU0E?oc=5",
@@ -14954,25 +14656,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "10e479a208829bf0": {
-   "title": "Convert 10 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WTzIwWkR1bzE4TGdDc1QxWTVsVXZGMnh4Wm96VUlCVk5Md2FHSjk1TFJITXYtc29TQnJOcDY5RVpwblU2dklvRDVMZFN1dGVUbGtTVlF5dDZvZ0FZ?oc=5",
-   "summary": "Convert 10 DOGE (Dogecoin) to USD (United States Dollar) Bybit",
-   "published": 1796774400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796826677,
-   "id": "10e479a208829bf0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "8c010597ad9bc18a": {
    "title": "What to Watch at the Federal Reserve’s December Meeting - The New York Times",
@@ -15535,25 +15218,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "61ef36339aa2d9d6": {
-   "title": "Convert 100 ARS (ARS) to AVAX (Avalanche) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXY2Y4ZHE1VmNLcmdVYlZDcjlQNjNfWTJ6bGVUbEhYTGNSTWx0WjNPQXZUR2NuRHN1Rzd6ZEl0SFdBeUJhdUVub09Lcm5aMGxTakpiRjBtX3VqM1BGS1E?oc=5",
-   "summary": "Convert 100 ARS (ARS) to AVAX (Avalanche) Bybit",
-   "published": 1796774400,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796827861,
-   "id": "61ef36339aa2d9d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e5bcbd884922be11": {
    "title": "Chainlink and S&P Global Ratings bring stablecoin stability assessments to Canton Network - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fOGxmWlE2YUF2T1lTQ0R2b1pERm5aN2hOb25YX1d2RzJfbnp6M0t4d1VuS3dOTUhwdTBjRTZsSUl1RlZRNGJMa1Bsd21YUmxFQzZZRW9ERWJUeDZkUzFWVU1HWjFLVHJ1d2R3S2RndnZjZTNWMnZpTDBn?oc=5",
@@ -15953,25 +15617,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bb4c4ef3b0fb4883": {
-   "title": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lOGxyQWVzdWJXNHFDZXctbGNYMjdIcUxnM3NvU1NjNi1xY0JVRHZwbzd3Y1pNTFZqMTd1VHczUjRLYUp4ZGRrTmVobTItZENLV2thZ2poSzVmdGZzY1E?oc=5",
-   "summary": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) Bybit",
-   "published": 1796774400,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796829067,
-   "id": "bb4c4ef3b0fb4883",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "99c920a790e1e50f": {
    "title": "Bitcoin Quantum-Resistant Signatures Advance as Fed Decision Nears - CoinGabbar",
@@ -16586,25 +16231,6 @@
    "kind": "krypto",
    "first_seen": 1796830279,
    "id": "bfb94bd2390af123",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b9fcf26bd1da681": {
-   "title": "Convert 100 NOK (Norwegian Kroner) to ADA (Cardano) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85X2VpRVFMTWM1bzFIZlB6NFNsSXNkMm5VbUlwWmVpaHFfSlpnM3MxYnhaaGZCSVM3SGhfQWlfZUtVLV9ZVDBQRWpZUTh4SF9MeUpVQXlVVXRJcU9Y?oc=5",
-   "summary": "Convert 100 NOK (Norwegian Kroner) to ADA (Cardano) Bybit",
-   "published": 1796774400,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796830279,
-   "id": "8b9fcf26bd1da681",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -18114,25 +17740,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "26944753d9196ffe": {
-   "title": "Convert 5 LTC (Litecoin) to ISK (Icelandic Króna) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ic1FjNDN5RG15clBwZ0FzcVhoUG9Ud3FnY1kxck42eVZCY0k1ZElrM3lyYUJUb2trRFJtcWFvUFBISzFCN21hYUpSUndHcUlCOFM3cVJPM0tKZw?oc=5",
-   "summary": "Convert 5 LTC (Litecoin) to ISK (Icelandic Króna) Bybit",
-   "published": 1796774400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796833260,
-   "id": "26944753d9196ffe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "99e5af25d3c1d8a5": {
    "title": "SEC Crypto Custody Rules Hand Broker-Dealers a Clear Path - FinanceX Magazine",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWloNUE5M1RBUVJCRXlNb2Q1NnN5M3JPMW5WeE5VeHU2eXVMY3JPaDZHcDJCS290OEZLdnc1OEJEaEFhY3NiX2wtaXdFUElNcmVRYTM5UnZWb3hteUlxUmJ4Zm9yYmFEOGdKVEthSl9XUHQ1ekhpQnlSa3FUMDdDSUdGLU0zVkNxbGFKQjFQU2o3WVdwU1VLNlVoNA?oc=5",
@@ -19050,23 +18657,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9f3ead2c1f03c205": {
-   "title": "US Labor Department opens 401(k) plans to crypto - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmNGQUROY3lYSDVGb1RhVUZvMDNfeUVfUFM4aVJjeFd1TFBQcTlWS0M5MnN2N0VXTWtYMGg2SnVwekczMTdMZzM5emxJRjV6elhmdEtzM3hBMG5kT055ejZIdXJyeFM1N0lpZE1lU2wwZ3ZiU2FSMUk2VW0tSmxObmxLRDl6cUE?oc=5",
-   "summary": "US Labor Department opens 401(k) plans to crypto grafa.com",
-   "published": 1796774049,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796835059,
-   "id": "9f3ead2c1f03c205",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c3de42e94de963c0": {
    "title": "Dan Ives: Nvidia Is “Two to Three Years Ahead of Any Other Chip.” The Stock Says Otherwise - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY3V0N2doSXVIelhkRzVqclU5WUROdnFRMWpGQk4xR1c2RFZUbVluYTJWcThlRk5odklyaUxkV3pENTZnVzVJS3VBSjA4VnFXbHU5UU8taUttU1lKVm1Qd0dlME55Vm5jOU9zeHhBQlk4ajIyQVJXM1BhT19oazFYc1RQTlJvVHhKeFpMMm5fTE8xYXVFSjFpZEstbE5LVmdyN2pLUXR6emN2UzFzNTkycmpnSUhCUTFhaXpmZkpwbHRVYWJyVEM4VFVNUy13bVF3SFEyb1Q4Wi1KYnZodWdIdXFyQnB3MlN1?oc=5",
@@ -19608,25 +19198,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5830ef51787bcbc0": {
-   "title": "Convert 0.01 AVAX (Avalanche) to NZD (New Zealand Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfTVJKQjhqNWFpdlp6NlJMYzk2M3RvdU9CMkVGUzdIWl8yREUwSDB6bnhKQlVaU1o4c215UFBOajRGQ2REdVozVjFpeXdsWUxxR3MwblZKQTRBMU8zYTF3?oc=5",
-   "summary": "Convert 0.01 AVAX (Avalanche) to NZD (New Zealand Dollar) Bybit",
-   "published": 1796774400,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796836263,
-   "id": "5830ef51787bcbc0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "d81a12118c8a8d3a": {
    "title": "Early Bitcoin Miner Consolidates 19,300 BTC Mined in 2009 and 2010 - Wisevoter",
@@ -23271,44 +22842,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "d9fd8384e039a98b": {
-   "title": "Convert 0.01 AVAX (Avalanche) to HUF (Hungarian Forint) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YUTdYMXZKeDREY2dxVzQ4aXRUc01wb2U1VzhVT3BzYXVOdUV3d3ZMQTc0bktYUlBjTUlBaEs1RTdGVjc5V1piT3B1c3lybjN1WHlzUW5WRVptMGVyNndF?oc=5",
-   "summary": "Convert 0.01 AVAX (Avalanche) to HUF (Hungarian Forint) Bybit",
-   "published": 1796774400,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796844058,
-   "id": "d9fd8384e039a98b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "0a9ec9020d0a0fb7": {
-   "title": "Convert 100 USD (United States Dollar) to LTC (Litecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MNklrWlNtVjBuSzlybHBUYnRsQ1o5amN5X2dneHpUZjU3Q3N1a2xfaE14dTQ5NGd0T3pPNkgzVkVWTkZ5TDl6cHFHaHdaWFYxakJfaGFJSWRHN1Bj?oc=5",
-   "summary": "Convert 100 USD (United States Dollar) to LTC (Litecoin) Bybit",
-   "published": 1796774400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796844058,
-   "id": "0a9ec9020d0a0fb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "8f9b6b3d2394eb88": {
    "title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObjhxdzM4RkFoUXVPOWRNdFBvSmwzQ0lacHlHVXhCTWE5SFE4bEZ0bEVlV1l4cHd0Nk05QUV5cEpVb296am5TYS1GbWNLRktLNTlrOXgwX254aVh0cTdKVFFUVTVyTUdqaXZDYVFPOEdnQ3pyUTZaWW5HWm1xb2VSM19jemdXbUJyeDhtSTRIalktMGV4YktKRk9xcFZfbVJ3bGhjeG0zUDFaazRNMHBmc1MtaWNmbVR0MWR3?oc=5",
@@ -25017,25 +24550,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5ffcc0f406b54260": {
-   "title": "Convert 0.01 LTC (Litecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wRGZVT1FmVmlPVUQwSm1fTklSWnpHc3JYM2lOQUlGNkpiaFIxMkdBRXBYR1VWTXZTd0J3STE3QW5HMm9hamNLaGlteGxqaUdRY1gtMk0xOUw3TVc2ZXc?oc=5",
-   "summary": "Convert 0.01 LTC (Litecoin) to USD (United States Dollar) Bybit",
-   "published": 1796774400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796847657,
-   "id": "5ffcc0f406b54260",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "5819f4d33b5d2344": {
    "title": "Polymarket’s $1 Billion Funding Round on Hold as Kalshi Pulls Ahead - Koin Bülteni",
@@ -27851,25 +27365,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0e1ec166ef34f3aa": {
-   "title": "Convert 1 AVAX (Avalanche) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5na1Y2ZmI4QWV3ZG9NaTVxMWVyX0lPLWQxem5VYm0tTTg1V21iTEFURmZEbEJuWkdGOXJKd3YteTJYalE3WVB5VUxMeDU4WV9JeEVjOExIa21pdlk?oc=5",
-   "summary": "Convert 1 AVAX (Avalanche) to USD (United States Dollar) Bybit",
-   "published": 1796774400,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796853073,
-   "id": "0e1ec166ef34f3aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "458f28953864f6bf": {
    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEdNdENQNkZxaUhaMWxmVVdsMF9ydjZuSm5EZDlPTlhQTHlZT1ZtZlh1Q0Jqa0xJdW5HSmhCOVo1TmJkUXBTa1ZCd1Rvbm1oUUZ3SjRMNDFxUmZzbmNod3RkMGk3THR0ZlRmbjBROTU5TnphM0txdmJFYnRhdnpGbmdfYnFEWWVmLXFCSnFwYWJFb1E0Smc?oc=5",
@@ -30452,25 +29947,6 @@
     "XRP",
     "DOGE",
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8e56d5427c19412e": {
-   "title": "Convert 5 LTC (Litecoin) to KWD (Kuwaiti Dinar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zLWhzelpvZUhLMTRSalZMSDVmOHZaTjJaSnR5WnBKeHJJb3BjSUYtZUY0TE1GV291RlRHZEZBc2JUY3RrMUVKWS1WMXlEUUNBdGNoMW14RUlhZw?oc=5",
-   "summary": "Convert 5 LTC (Litecoin) to KWD (Kuwaiti Dinar) Bybit",
-   "published": 1796774400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796859066,
-   "id": "8e56d5427c19412e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -45935,7 +45411,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "678140389f079ed4": {
    "title": "Has Bitcoin Bottomed? Research Identifies 3 Signals to Watch - Benzinga",
@@ -60839,6 +60315,54 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "852e9e97b015264c": {
+   "title": "Coinbase Sets Jan. 19 Target for Quantum-Resistant Bitcoin Upgrade - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LbmpqZzNBallUb1pBc3g5MmxEN2hPSzAwOTJFQjRNUm1xOUdURWVoUW52dnZkdnJjazRwMWVrdTVJYVV5Yk5KZDM5OFdmMXFxdDVhZml0M2RUZ3M?oc=5",
+   "summary": "Coinbase Sets Jan. 19 Target for Quantum-Resistant Bitcoin Upgrade www.tokenpost.com",
+   "published": 1796946448,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796947297,
+   "id": "852e9e97b015264c",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dd47c9512781ec71": {
+   "title": "Etherfuse launched its Stablebonds sovereign-de... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVHd4VnBwcU9vSlFKVFhMS2JHVmVCTlZTTGgwWUZzTTVYLThfbkdwRHhKVExjUzB1a2xVNGpZUWtpYkwtMHhCQVhaWlhZNGR1UzZwdmxDa1RIczFtM3ludlNmTVlyNnl6UWpSZFV4eFVOTGVzODFuaFhFQ2ViaXdJeEdn?oc=5",
+   "summary": "Etherfuse launched its Stablebonds sovereign-de... Pluang",
+   "published": 1796920902,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796947297,
+   "id": "dd47c9512781ec71",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0483e83e4e5a00a": {
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "published": 1796782787,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796947297,
+   "id": "f0483e83e4e5a00a"
   }
  }
 }
