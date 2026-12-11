@@ -62,57 +62,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "de5273f4ff65753b": {
-   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTFdPbk9ldnhtSDd2V2I4TEJvTmpKZ18wdHYxaEhNVndhaUdLQ1E0YkNPMEduNk1oeW1MWkNnVVQ5ZHduTXc5bm1UMTI2SFU3TzM4OUZURzlLRUFfR1R0Wmw5cnh2eE9oRU44bnlFTmhMY3A2VHNVV0hqQXo0dmpDRFN0YS1NY3g3RDNLSmVzZVFtajMwZ25Jbnh3enJ0V0hDb2tTdDhkTlVZdkRZZkhzSURKQm5XVFltNTR6WHl0ejJDbTQyZW9NYjRIMzhGLTlRaEY1SFhERlhQOWxDdWRXeGxJd2o0R0l6cVRQV1g3Mk9XTXBhSTM0UHRGdHdOWGNLVXR5dmdKTElrLU5MM2F1cm5HVmNPTUQtdWVhTmVQcDVVZw?oc=5",
-   "summary": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? The Globe and Mail",
-   "published": 1796858029,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796859066,
-   "id": "de5273f4ff65753b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bb33ae9d58544f5f": {
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTmVYaHlGaUh0T3UtY0xONXI1VXNxZHg1SVdQd1hSbFZJem4xekRzTGRNUG9HWnBpcTliUy13TTZuNFVvYm5BakZIY1dUSncwQkFqcWJ1N0dTcnRMZXFJZkNtLVF0R3RPOVVicm9jZmI0M084dmFTamdiQ0lzdjcyNGoxLW5SenVmQTBjbUhvNkVtcmJVZWxPMEphdkdTd0p2aWV2Q2RkSUtLV1B2N3ljT1k3MEZzQ0Z4MXFxby1DS2ROQS1jLXJuT3c4N0hiQ0tacS03Q3kyQlpEZnZweWx0ZGZ6YnBTb3ptejlXQU0tVGFGa0lxT3hJOXhn?oc=5",
-   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
-   "published": 1796857909,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796859066,
-   "id": "bb33ae9d58544f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0bc6f403109cdc75": {
-   "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGZLZDJzbjZOSWJJQ3dVWlZucExISDc0Z3RJTjZtenlRdy1HaWtWV0dVSG50X3YxWHlrNG1yaUlIby1EYkhBZGQwTmJtSVVWWlpabUhZaVd1YVd0NkRuU1RhYzJ0T1VqWGtvdklqUTdreGlkdU5URFdUSjRzM1NLUGlPYlY1RWlpbVJDWklJMXhCV1lURGpIQ3czNFhVc1c0d01IOGJR0gGrAUFVX3lxTE0zZVNRU2VHdy02YUR5QWdESWpOS3U5S2xPR2RDUHA3b0JXZWNMbU9TdG94UXlpUU9mQ0NjcHZWcjRFY2VXS0dZZEFQZTFiM0R3OC1Rb1FFT21yaDJyOEhiWW1ULWRfVTB5SWFoYnFiM0FpREVvT0hudFFLTm1HVmxTQ3pPT1NhcTFxWmtlMkxrN3Fjc0lXSENDSHBFdmw5ejNTR2lFcTl6MlduVQ?oc=5",
-   "summary": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why CNBC",
-   "published": 1796858242,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796859066,
-   "id": "0bc6f403109cdc75",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7c48a5e6cbe0f5bd": {
    "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
    "link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
@@ -569,25 +518,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8f507f359768a860": {
-   "title": "Fed rate hike will hit those with credit card debt hardest - NBC10 Philadelphia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzJSYndPeENSd2dXLURfT3ZvQzYwZGJOOEZpbUVCbjhnc0pDallEVC1oLVB2Y0twZTNrMmxQVmQ0N1djX09vUURBWkNXYVF6bXdzZVZQel9TMkNmeTRhY2phZmVCODBWTEZaaHZ3N1pzMXNvRVpwemJnRE1jdThHdGNwZUxUUThiZ1RfNEkxM2tJSll6UVduMDdLZUd6SVdUdG9QZ0RfWUlBbjhwUzBhN3I1eEc5Y01JMXYwblFydzd4MENXemfSAc4BQVVfeXFMUFFEQjNacWI2YTI4MnRONlpCSm5DTmxuQXpwUWxESTRRdjJxN1RianBkWkpMem96cFU4OHB0NGlXWjREREV0RHlOdFlIVG96QVJMRVNKd0dxTVdUVW9ybUNVSUdLMTRxdE9SeS1nMEdKZXk0ZF9EY1MyQm1SU05kTjEtVUVlc2pyU2dFVVFfN3dpb3FkZWJlZjg0X0wyRFpsT3VqdWEwRG1BTWV5cVZvNjRjM0dKTHNLX1Q1LUVNV1ZXVmRvamJvSUFiR0oyckE?oc=5",
-   "summary": "Fed rate hike will hit those with credit card debt hardest NBC10 Philadelphia",
-   "published": 1796858440,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796863258,
-   "id": "8f507f359768a860",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
   },
   "66ecab9abcc8032e": {
    "title": "Trump Rages Over Fed Rate Hike - The Fiscal Times",
@@ -3041,25 +2971,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "08ee897f80122495": {
-   "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX19TTmZCaExVWUsydmVPTXR4cmlaWDUzNXFqNkNDWUcxemhlRDRTUGJtNjRIdlZoemZkZ3dmY3IxTW5MeDJIYmF4UVJuWllac3dQZkVpRDJNY25IYndPSkI1RmhyQWtITDh5Nnc2eVdITERqNkFCZmgxVVdNdDloVWgxOGJ0ZEltSkQwMQ?oc=5",
-   "summary": "Bitcoin Slips Below $50,000 After Fed Raises Rates The Defiant",
-   "published": 1796858361,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796880055,
-   "id": "08ee897f80122495",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b49a5338e1d98342": {
    "title": "Quidax becomes first fully approved digital asset exchange as Nigeria tightens crypto oversight - Business News Nigeria",
@@ -55765,7 +55676,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e2bc418a6cb8fa46": {
    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto - Yahoo Finance",
@@ -55985,6 +55896,64 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "379364a6caa37086": {
+   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+   "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+   "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+   "published": 1797031200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797031265,
+   "id": "379364a6caa37086",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ac8fbf88aedff52": {
+   "title": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDlRaUFGLVNubWxDbzR1SV8xZGpXQTRJWDU3TEcxWC1uNnNNSmhHc2I0WTB6eFp2cVhXNWo3N20tLUczbm45NjJxeGxJbHJ5MkVQVDFhd19LbVZBN0hqcVVYLXBNdmFmX0NHTlJIbEZBV1ZXOEpOYTAzS0xGZUFZUHU1Zm5rX19QYXRFNko3Tjk5RjFWVk9GcG1Pazh2VEpLVUVueFRCOF9HU29Qc0hvdTRMN2VOMnpsVDdfXzZBZVZUUFE?oc=5",
+   "summary": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” TIKR.com",
+   "published": 1797030225,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797031265,
+   "id": "6ac8fbf88aedff52",
+   "score": -0.947,
+   "words": [
+    "hawkish",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4bf0090288b8ff7e": {
+   "title": "Why Don't Central Banks Simply Buy XRP for International Payments? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHMkxNQTlZS0l2X241YlVGMUdCaFVaLUZsZFNIQVlkeXVFYlB3WlR3YVgtSzBfNEg2NGt1R0tUajRVbmc3OFdlNXBPSWZhdHRjeEFQbnVXTlpqZw?oc=5",
+   "summary": "Why Don't Central Banks Simply Buy XRP for International Payments? Cryptonews.net",
+   "published": 1797021946,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797031265,
+   "id": "4bf0090288b8ff7e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
