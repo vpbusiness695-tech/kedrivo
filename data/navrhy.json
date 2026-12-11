@@ -18927,14 +18927,18 @@
     "notional_after": 1512.65
    },
    "id": "170",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     2843
    ],
    "checked_ts": 1797000062,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>84</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 30\n\nVstup: <b>46 749 $</b>\nStop-loss: <b>47 277 $</b> (1,5 × ATR)\nCíl 1: <b>45 957 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>45 693 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 11/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,03250 BTC ≈ 1 519,25 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTBKSUZkeUNZUGg1bnh4U0dTWE1GaFF2d19LSmp5cW9iRHNGWE83NWFFTGVIeGtKN1kzaEN5VVZTVUtCUFM2Z0x3dzlyTVF2TEh1cnJtcDBQNGFPMlZrXy1wc2RrbllkUTB1Z0s4bVBFaWJrcnZrc29lb2JBY2VNQmNyU2JGQ2RWUmNaQWt1VFdvc3R2S0FoOUlaNjhqZmJuQ0NLN0lJc1VZRmZHMmVRTlRzeks4UE1Fb3J0eTBTWXpQRmZ6ekpGQTB0NnBKZGtBVENNQS1Dajg2NGEtVFlpd1dScXV1dWgzaFRGRXRuZTRPZ3l6cUVBZWRBQTBjamc?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 -</a> (Google News: bitcoin, −0,98, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdsbWRXR25kci11QUZpMWxIdzRiYWl4c1pNalJVY1JfWUE1TGxGWXUzaExHMWxyeF9GcW5ZWm9hdlZ1d0ViS3NQWjgtZlJRcnFUVVhqVGhGdjZ4c2ZOcVBhdlRaNFJxTkJpMTUtLVpPVEc1aWdCT2xzWFNnX3NWNUt3MDFDUm9wRGhPVm0wdmVablZaZDFQYWZ5ajhSRjlFN2tlaUJkY0lmSkN4VEZYSGI2aFZra0ZUdVM4cXBPS2s?oc=5\">Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block</a> (Google News: bitcoin, −0,91, 2× zdroje)\n• sentiment BTC −0,33 (130 zpráv za 24 h)\n• trend: cena 46 749 $ pod 50h průměrem 47 810 $ (−2,22 %)\n• RSI 14: 33\n• ATR 14 h: 352,07 $ (0,75 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 277 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 810 $.\n⏳ Platí do 06:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 10×, úspěšnost 40 %, průměr +0,06R\n🥈 Druhý nejlepší: DOGE short se skóre 89\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797000062
+   "updated_ts": 1797000062,
+   "invalid_reason": "RSI 30 je přeprodané",
+   "closed_ts": 1797000656,
+   "tracked": true,
+   "trade_id": 166
   },
   "171": {
    "coin": "ADA",
