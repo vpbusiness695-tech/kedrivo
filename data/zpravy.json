@@ -1,62 +1,5 @@
 {
  "articles": {
-  "d908510383d2f119": {
-   "title": "Bitcoin’s cryptography gets a new stress test without a quantum computer",
-   "link": "https://cryptoslate.com/bitcoins-cryptography-gets-a-new-stress-test-without-a-quantum-computer/",
-   "summary": "Yu Yu’s team says it solved the smaller challenge in about three and a half days using an academic CPU cluster. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796787624,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796787663,
-   "id": "d908510383d2f119",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe25b920684da887": {
-   "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rSWNnbC1YOWI5S0JFdC1MRmhYMkFvWDRnaUN2QU9OSWF3dlBhX3hmX0VpdmhXYjJDYS0tZlZiU2FGRW8zZWRsUVEyOXZkOEt0aTNWRzRR?oc=5",
-   "summary": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments Cryptonews.net",
-   "published": 1796787291,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796787663,
-   "id": "fe25b920684da887",
-   "score": 0.537,
-   "words": [
-    "easing"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4e7b7dbd3c0d3faa": {
-   "title": "Fed Rate Debate: Strategists Urge Pause, BofA Sees 5.2% - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFJlOHhjaUNhNjItVEljMjUwZkwzOTRqang5RmoxY3RiZDdFN0kydng2TFE0aGhWajFYTFRqLUwybm5XMFVoX25CcUtZSlI2VGRXaDF5UGpQdXluUDdmaUVTczU2YUREdEhUUEI5SUpzQURaM0sycG92UTF3cndRdVF5V3hzMnhXangzd3JIV01qUQ?oc=5",
-   "summary": "Fed Rate Debate: Strategists Urge Pause, BofA Sees 5.2% Briefs Finance",
-   "published": 1796787300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796787663,
-   "id": "4e7b7dbd3c0d3faa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d5dd86608b039a22": {
    "title": "Trump Aide Pressed Fed Governors for Rate Cuts: CNBC",
    "link": "https://thedefiant.io/converge/markets/trump-aide-pressed-fed-governors-for-rate-cuts-cnbc",
@@ -75,48 +18,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "9f8d385dbca35c59": {
-   "title": "Bitcoin Whale Alert: $200 Million Moves Out of FalconX and Binance",
-   "link": "https://bitcoinist.com/bitcoin-whale-falconx-binance-200-million/",
-   "summary": "Two Bitcoin wallets received over $200 million in BTC, while repeated Binance withdrawals point to possible accumulation during the market downturn.",
-   "published": 1796787348,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796788262,
-   "id": "9f8d385dbca35c59",
-   "score": 0.197,
-   "words": [
-    "accumulation"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "19111d6a572708fa": {
-   "title": "Bitcoin Clings to $47,000 as Whales Shed 220,000 BTC and ETF Outflows Top $1.8 Billion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tdWJ5Zm9vYjBBT0dvS0s1eU9lUGs0THJXc284MWNodmN2MnBFdHhwMG92Tkk4X0pia3ZMTDlfMzR0QVNrS0RGNXpDeGpXZXJwaUdIQmVkTXhYb3MyYi1GZ1hzcEJ4N2thT1A5VGhrLXR6eVZRblE?oc=5",
-   "summary": "Bitcoin Clings to $47,000 as Whales Shed 220,000 BTC and ETF Outflows Top $1.8 Billion BigGo Finance",
-   "published": 1796787300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796788262,
-   "id": "19111d6a572708fa",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "6d9446b3798c2516": {
@@ -8571,23 +8472,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "8dc9fc80aa211180": {
-   "title": "As Crypto Bill Waits in Senate, CFTC Moves to Protect Developers - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2c2c0M5M3phUk5SZnpqUjFpeTJOZDlmWmFEYzdPV3JCTjBOa2lvY1I4bHV3N01TVUNZcHhBQVdVSExHMkpEQjJRZUlWUHExQWsyeWwxWE9VZ3l4SmlaSXZ1dm5nd1dfV3JvdDhZVUFRYkJZZllybUpKb2YzYWZINV9jYnZ3a0FCRmZaWWVNZHc2aUhGTXJHU080VVlaRzNwdzgxdg?oc=5",
-   "summary": "As Crypto Bill Waits in Senate, CFTC Moves to Protect Developers Koin Bülteni",
-   "published": 1796787410,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796818865,
-   "id": "8dc9fc80aa211180",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3d6e73addcf2ed08": {
    "title": "Reg Wrap: SEC proposes crypto broker-dealer rules - TheBanker.com",
@@ -17052,25 +16936,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5045fd4861e36efd": {
-   "title": "Arthur Hayes Buys $1.1 Million in Ethena and Hyperliquid Tokens in December - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0TFI0WG0yLUpodGp0d1J1VVRSYV9lWFo3N0tsTG5XUldjeVhId2hkX3U1WXRiTmRVY245YzVtMkRxTlpZWWo0ZzhDTXZBR29wVGpTeWNPLXZ3c0pfUUhNVVBFVXRGNmlLVl9PemxHVGxCTF9FU1VhTmowNEs?oc=5",
-   "summary": "Arthur Hayes Buys $1.1 Million in Ethena and Hyperliquid Tokens in December Wisevoter",
-   "published": 1796787240,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796836862,
-   "id": "5045fd4861e36efd",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -34635,7 +34500,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f80d5c1e47968ce0": {
    "title": "AVAX rose 1.26% to $5.77 in 24 hours, while its price remained below key moving averages. - Pluang",
@@ -37079,7 +36944,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -39713,7 +39578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -41776,7 +41641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a834e99145d79fb9": {
    "title": "India’s Clearing House Picks Canton for Onchain Settlement",
@@ -44495,7 +44360,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fcb2c1cae7c29826": {
    "title": "Solana price falls 30%: Can SOL hold above $50? - Crypto News",
@@ -50238,7 +50103,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 7
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -54297,7 +54162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a18a1ca7846016dd": {
    "title": "OpenAI Says Astra Rebuilt a Protein Map in Hours",
@@ -54800,7 +54665,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2bce7da119ffb48a": {
    "title": "1 BUFDOG to SOL - Buffer Dog to Solana Live Exchange Rate - Bleap",
@@ -55935,7 +55800,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dccfe9ad4029b7c2": {
    "title": "Here’s what the Fed’s rate hike means for St. Joseph County homebuyers - WNDU",
@@ -58738,7 +58603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d23182174cdb5632": {
    "title": "DDSC integrates Chainlink reserve verification and data feeds on ADI Chain. - Pluang",
@@ -59017,7 +58882,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9a9cac8c35b4f536": {
    "title": "Strike To Supercharge Liquidity! Frederik: \"I Remain Positive About The Future Of Cardano And $ADA.\" - Howl.Link",
@@ -59541,7 +59406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f6795d9d8b49b985": {
    "title": "South Korea’s KOSPI Falls as Much as 4.6% as Chip Stocks Slide",
@@ -59916,7 +59781,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1afbad7373decfd8": {
    "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
@@ -60262,7 +60127,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a24dbbfa3a42b108": {
    "title": "Circle Internet Group Tokenized bStocks Price (CRCLB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -60464,6 +60329,141 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "90ac08349fb548a4": {
+   "title": "Ethereum considers consensus overhaul in race against quantum threats - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56UDgtcDBHaHpRWlFkLVNFOHlnSWVlSWhmcFVWeVFSbXpBNXJXTHpNY0NINDhHSlNoX2ZvcUNCSzJYZ0JtRWUzTE5RVERmLW1QTXNKc0d5N1Bfdw?oc=5",
+   "summary": "Ethereum considers consensus overhaul in race against quantum threats Cryptonews.net",
+   "published": 1796960083,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796960460,
+   "id": "90ac08349fb548a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3a449e391005250f": {
+   "title": "Ethereum's New Post-Quantum Proposal: At What Cost Must the Consensus Upgrade Be Completed by Q1 2027? - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTJVYzF4VEpDcUVhaldPRFVOSWFUU2trTTNaNDBkbXhRM3laMUhOOXhSWFpfSjBrWXFMTThIWmtiR1pJTldKOGVQWVZ0UWdPc0otM201QjE2MXZ3WUU1em5DU01EclNFd3FoM1ZldzZBYXNVOHprYi1sY1hsbElSQ251Umc?oc=5",
+   "summary": "Ethereum's New Post-Quantum Proposal: At What Cost Must the Consensus Upgrade Be Completed by Q1 2027? 深潮TechFlow",
+   "published": 1796960152,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796960460,
+   "id": "3a449e391005250f",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf02e9eedeaef820": {
+   "title": "Ethereum Trims Hegotá Upgrade to Speed Shift to Quantum-Resistant Cryptography - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hS3N6c2YzOEVTNUJNc0J2QlZ0SGNnbXI3ZHR5aV9FM1AxQk01eHpRTHVRQlZBQVh5dWVOYjA0RzF1cmJuazlqTXdwODl0clN4RjliZw?oc=5",
+   "summary": "Ethereum Trims Hegotá Upgrade to Speed Shift to Quantum-Resistant Cryptography bloomingbit",
+   "published": 1796959961,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796960460,
+   "id": "bf02e9eedeaef820",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3dc04caec6350250": {
+   "title": "Bitwise flags AI advances as crypto security pressure builds - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ2VsZnF6Vmtwb19ERnBoRXNMYTZ4akZsQjV5a0pxbzE3c29ZTGNKVmNDbF9GZmNleWtEVkVDeExGa2JwY1p5elFHSWQtNWNsSTJVTW5lQm1Fa1Z2bzN6SFZjQUROV0tuVnVXelNZWmExUFU3Z0JseUt4NWNVY0pqYjMzQmxwU1RMMTgzaHA1NjdhcGNHN3J1MTBvVEhxMVZMVVZzYXJYQXVRRlVRSU9vRHBjci13QmJiR2xiSmxpYWtGWklKV3RYTHVHblI3UE5iaUJxeTl2Q1VEcWxG?oc=5",
+   "summary": "Bitwise flags AI advances as crypto security pressure builds grafa.com",
+   "published": 1796958025,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796960460,
+   "id": "3dc04caec6350250",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c75d643719c4f5d1": {
+   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSUNGLWlKSHgtd1BtcHdNcl92ZnhGRUlFLUc5b2c0dll5V015Z0NFUUxpVURfa2FHTHpueUZpbnY4NTVtRjNCZXMzRy1Ja08y?oc=5",
+   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
+   "published": 1796928741,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796960460,
+   "id": "c75d643719c4f5d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "f29087f144482af2": {
+   "title": "Clear Street Selected to Clear NYSE-Affiliated Tokenized Stock Trades on Avalanche - CoinIdol",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKTDBWRXJZcHNvN2hpRnFtVUdZQXNBTWVMeW10Q1NBQUxWWXViNHZ6MUN4T2VPZERkZEkzM3pURFRmSmRjTjNWSFYyRVNyVXptWnFERWl5dHRQRGZ2NWFv0gFkQVVfeXFMUG1oY2s2SkdycWJWeEVLZEtqOW9HaVFhWVN0dWxxbjJSaXNBWm5kRFFTT3NfVTVsTXh2ZnlyaEQwZXFMbDZZanFjQWM0Zjg3dUFQdmlQSkZfNXFfcElMLVdZRExMcg?oc=5",
+   "summary": "Clear Street Selected to Clear NYSE-Affiliated Tokenized Stock Trades on Avalanche CoinIdol",
+   "published": 1796948880,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1796960460,
+   "id": "f29087f144482af2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6aa134a86fcb6f2d": {
+   "title": "US SEC, CFTC Launch Full-Scale 2027 Rulemaking Amid Crypto Legislative Vacuum - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wR3Q3TkhOYnlSaF9pX0k0Y1dJQ0M0Y2hueXJzbEpkbDcwanFlX2wxdE5CZXgyY192SmFLN0liQmQtdWQ2M3FCMW9TU1VaZ3VNNDJmZFBBNE1IUUt4b09zb0ltMzF0ZTB1ODhBYk1SYnpJQ0pFc1E?oc=5",
+   "summary": "US SEC, CFTC Launch Full-Scale 2027 Rulemaking Amid Crypto Legislative Vacuum BigGo Finance",
+   "published": 1796938500,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796960460,
+   "id": "6aa134a86fcb6f2d",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
