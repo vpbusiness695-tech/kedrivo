@@ -1,108 +1,5 @@
 {
  "articles": {
-  "7c48a5e6cbe0f5bd": {
-   "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
-   "link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
-   "summary": "Bitcoin Magazine Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and praised the cryptography upgrade design that Bitcoin developers posted in less than a week. This post Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ first appeared on Bitcoin Magazine and is written b",
-   "published": 1796859900,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796860254,
-   "id": "7c48a5e6cbe0f5bd",
-   "score": 0.462,
-   "words": [
-    "up",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "429c48d7bfac97b4": {
-   "title": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks - CUToday",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTno4dWtOdUlkWG1lRERTWFZJUW5ndXQzRG4tbndxX296dmlHXzlGT0tpVzVqTnRuaUlpS0ZJQnZOYXBGX19BcDRST2FfSG9xZlZ6cGloQ0p6N0sxdTFfbFA3bk05ZkM4S0w3MUpOUjVNeEZfQUl6Qm1nQWp3dkhRNm85c3RtOTllTWZiSVdIY0ZhTFZvTmFZM0tqTkxlN2dJMkdHZjJBRVEwWkxmdFpqam5lTlQ?oc=5",
-   "summary": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks CUToday",
-   "published": 1796860015,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796860254,
-   "id": "429c48d7bfac97b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "57b690cc8d445f45": {
-   "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
-   "link": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/",
-   "summary": "Cloudflare logged three minor service incidents, while a parody profile claimed insider knowledge and Downdetector flagged user reports. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796860241,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796860891,
-   "id": "57b690cc8d445f45",
-   "score": -0.635,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea0cd2f42da07f37": {
-   "title": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXJoSG9GaHhiNHp1R25OWGlGcE1SQWY3OFNFN3R4LWdXQ2gyTUtSQ21SMm1RcDF3V1p6ZmV4aXhvNUgzOWhkdmJjY3lCbm1KVnY4dGh2b3YyRTR4Wi1XVFgzVFJOMXpfNGNISHRzWVpHV25ZclZWQVR6cmwySmw4cnlqSnRBZjFVTG5yejJBcmh2V2ZrRUpNa0htUXlINXQtOEdxUTFSbUJDeGZSMUZjTXhmSVFxN2tNVDVqYmtsOHhtazRoa3YxUlRQOG5mbmh0SVlJ?oc=5",
-   "summary": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 24/7 Wall St.",
-   "published": 1796860140,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796860891,
-   "id": "ea0cd2f42da07f37",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "082b8b759f919ab8": {
-   "title": "ZetaChain to Migrate ZETA to Solana, Launch AI Finance Service Zeta Labs - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mdTlkQzdBYVBNSnBGRDN1bzVCNEttZG5odm1QakNpV2VNbTh1OUtHVk9DQU9GbGl5N3d3MURZUnc5VnRma21aZnhPampSeUNYY3FjNQ?oc=5",
-   "summary": "ZetaChain to Migrate ZETA to Solana, Launch AI Finance Service Zeta Labs bloomingbit",
-   "published": 1796860195,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796860891,
-   "id": "082b8b759f919ab8",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "80922dcb94955c65": {
    "title": "What’s Keeping XRP Below $1? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTA4a1F6anJIZDBEeHI4dFhjN2dFcEJfWHRkTmFFV20wSzd4d1N0WE9pejhNdGhuOTlFVU92eXJQU0R0VEUxX0RNTGNnclNRTHRxV19fTVNnZXVVNEtxT0p6V182bDN4N1R5eXR2cDBNOWxSMVRpU1doT3ZudC1yT2ZSbTdtSkloMEc5TQ?oc=5",
@@ -121,61 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "23bd511db5412da0": {
-   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
-   "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
-   "summary": "▶ Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796860123,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796862057,
-   "id": "23bd511db5412da0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4dcef55a5a45ac9b": {
-   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmczaGVjQ2F3dEpOOGdRejkyZHc5NHhOMWRaZXZKVnQtaGE1dk1NY2VITmVZbkhfOUp5aGpfcTZWWWVXTDhrVGZ2UG1JOGZYOG1pSmdmQ05LanhldVBMZExhS1c0MERrWGdBZWJkbkZNX3V0SWZtLS13TlZBVE9XXzBFVE1EbGZwRjhyMXU0TEg?oc=5",
-   "summary": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Bitcoin Magazine",
-   "published": 1796860123,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796862057,
-   "id": "4dcef55a5a45ac9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3d69e9f9feb2b093": {
-   "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker - NPR",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5",
-   "summary": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker NPR",
-   "published": 1796860059,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796862057,
-   "id": "3d69e9f9feb2b093",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "25162fc4d61b49ed": {
    "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
@@ -197,25 +39,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "874d8d5cb9bf7219": {
-   "title": "Dogecoin price on 9 Dec at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5keW9fSm9zaEdFdXRnSFhQMXhUQm50VU5QVU1BdlNCQ2tLNjJBN29kQzhkUkxfQzRyenVCQW5oMG1QcXA5bGt5WWVEZ2pIMkM2V00yaGg5Q0VaX2x0RFY3S0xkS1dlbXNqWnNfZHh6b2ZyUGNmcEE?oc=5",
-   "summary": "Dogecoin price on 9 Dec at 12:00 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1796859667,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796862677,
-   "id": "874d8d5cb9bf7219",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2c469a2ac39d6f9e": {
    "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - The Motley Fool",
@@ -13662,25 +13485,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a777bc4c82b80f5c": {
-   "title": "Chainlink price on 9 Dec at 12:00 pm ET Prediction & Odds - Chainlink - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iekZDQVc2R3dsalo4UjVVN3B5QmpPLV9nYmRpeDZxREJFTnBSU3BGUFQ0aG5qUE5PTnc1TGRhdFZHY196R0gxWEJyZkhYYWJKelMzc3B6ZGh6ZkF0U0owZ28zMmEzSXRLMUp6QUxkRldPd3hyc0Qw?oc=5",
-   "summary": "Chainlink price on 9 Dec at 12:00 pm ET Prediction & Odds - Chainlink OG Prediction Markets",
-   "published": 1796859667,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796914892,
-   "id": "a777bc4c82b80f5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "881013bf9cea4368": {
    "title": "Jensen Huang Takes Just $1 Salary, But Nvidia CFO Colette Kress Gets $20 Million Stock Award for 11-Day I - Benzinga",
@@ -32596,7 +32400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "13ed4f17df95381d": {
    "title": "Galaxy: Ledger Bitcoin app flaw could expose 1,211 BTC - PrimeXBT",
@@ -32655,7 +32459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4b30ffc26d9e7132": {
    "title": "Ex-Ripple Executive Marcus Treacher Says XRP's Payments Role Gives It an Edge Over Bitcoin - finance.biggo.com",
@@ -37756,7 +37560,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5bbfe4c040f448af": {
    "title": "Ozak AI Enterprise: Where Are the Promised Q4 Pilot Results? - CoinGabbar",
@@ -40157,7 +39961,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "238a913809e7f0f3": {
    "title": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
@@ -43481,7 +43285,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6f0b6e09673f225f": {
    "title": "Zcash NU8 Upgrade Hits Testnet as Zodl Readies PQ Wallet Option - CoinGabbar",
@@ -54731,7 +54535,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5e608deca89bf066": {
    "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
@@ -55107,7 +54911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "43adf3266e41cacb": {
    "title": "Did mortgage rates go up or down after the Fed rate hike? - Deseret News",
@@ -55219,7 +55023,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "547d1f792522b3d1": {
    "title": "Fed’s Waller Makes the Case for Smaller, Steadier Rate Hikes - Barron's",
@@ -55912,6 +55716,139 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f3c5b36ee112672": {
+   "title": "Crypto Today: Could Bitcoin, Ethereum, and Ripple face further weakness? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmNMSURPOW5tYTdKVXJwU1B2MzAyTW1uQmRGNXJYUE5UZ0k3WVp6dTNHSjdZTFQyNHlvcDNaN2pGRW81d3RYMkVpLWF3VHYzZHpuR0FGUkx2enJ5cVBWOVlYMC00d1Z5R0s5aXp1cENWNTB0bkQzbVplaGxmdDJwM1NSN2FJVU8yUHlQM0JFbS1sTmZBRVpYUWEtVi1hdWtrekJ4ZkFvalFMWHkwYUNwcjR6bmVjWXRDcEE2a1AxZ21MNV83ZGRVc3lodl9tOUtxa21v?oc=5",
+   "summary": "Crypto Today: Could Bitcoin, Ethereum, and Ripple face further weakness? www.tmgm.com",
+   "published": 1796973420,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797033054,
+   "id": "0f3c5b36ee112672",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ee4e638b924e1811": {
+   "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2ZDUVA2bUFjZS1TZGJtUHF3SURPSVd3NEluZG9pek5QSDZ3bjVyVkJSV0prZGV6dHZ2MXdJeDlGR1ByX2R6NkFOMlQ4cU14MHdtLUtQZHhpTWVsRlEtNWNjYVhoaEFKR0Y0bHB2b3NSSEtkVVhJZl85UEhCSTB6NzRJc3RVajZXNWRYTjUwMVdzcFN0ZFNXYlh4bEl5Z2dHaTNVRS0wTHVqLWthcndn?oc=5",
+   "summary": "After AI ate the seed funding, crypto venture faces 2027 reckoning CoinDesk",
+   "published": 1797032281,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797033054,
+   "id": "ee4e638b924e1811",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a49305cde1f2778d": {
+   "title": "Litecoin Rally Coincides With $1.19 Million in Short Liquidations - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oSGU5T0N5bFB5cDBtWU1YczVxajRFMGd6elpKMTFqR1lCUjRZSXpQdnVNLVJWSW1qRm1FZk51aktxd3VuR0lXcTlSWktRdGVnS2tzY3JHdnhQQQ?oc=5",
+   "summary": "Litecoin Rally Coincides With $1.19 Million in Short Liquidations www.tokenpost.com",
+   "published": 1797031618,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797033054,
+   "id": "a49305cde1f2778d",
+   "score": 0.0,
+   "words": [
+    "liquidations",
+    "rally"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c83324369914cc5d": {
+   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40aXlNTVRzR1VwMWdoTlZvdEJGcHpuckpMUU1sbTkyaDdtM2xWeXNKRmhOSnpLQ3pmZFd4TTAyeTlLeVk3Z2NrTExzTW5SYWdWN2pNSzctUWVwV2FKM3hHam03WU5XOEFpRHpoaU5Nb1dBc0lZczJ1V2xuVUtvNjg?oc=5",
+   "summary": "Could Nvidia Stock Fall Below $100 Before the End of 2026? Nasdaq",
+   "published": 1797027600,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797033054,
+   "id": "c83324369914cc5d",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "cebc55ad32670ebc": {
+   "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeE5iX3pKN3A0b2dOdXRqeVhvYWVjUnFVUFBaUGdQQWJINFVZRGR6dUJaM2JMVnNOa01oVXc3TEFGalBsQzFjWmh2UmUxTmVDQWlieWdXaUlmbHI4eFppVV9sQjN3SW1Xb1ZYcnRselVpRmZnbFh1c2daM0NPTWcwc2tQdnczMTNKRDRNUHJManNKZHppTEdjbDAzcF96QU56Q1pNUGxvUGhNemNKSEZSdFFR?oc=5",
+   "summary": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. The Motley Fool",
+   "published": 1797028202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797033054,
+   "id": "cebc55ad32670ebc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "995a39a463b567a0": {
+   "title": "How Gold and Silver Moved Around the 2026 Fed Rate Hikes - GoldSilver",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0RsLVUxVXVPS0xKaW8yOE5TSVhrbVNXejlxMGJiT0k2M2RpRDlWVWVoaWFDVGJQZVNrOWM5VE5NTENON0VkckI1OGFDdWVkekcxWXhyRUVDTDFyUURNZndKRkdSbXpzZzcyODVUbmFtLU1uN3hycHc5THlsRVdRTnh0TQ?oc=5",
+   "summary": "How Gold and Silver Moved Around the 2026 Fed Rate Hikes GoldSilver",
+   "published": 1797013665,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797033054,
+   "id": "995a39a463b567a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b364c769406371db": {
+   "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEJuVnNoUXpWLTFSSWNSX3g3WFgtN0VnR3NYeTNnUHFQelp0NzZfMzFzNjNwRjdZbGZ2bG50MzJuazdtalEtOE9GVDVEWFBwZDVJeDAyci1YVTBETmZnUXQ5c3JHbXdhYlJRX3E3aHNheFl3UzNIR1hyeW1aNERFYVk4S2o3YUVndzg5RkxScTVIVU5MWE5VQjFtMUpiMmdNamxGLUVrdWtnMUtYZHY3VTFYWdIBuAFBVV95cUxOdTVjTUF1b3NMci1kZzlxay1yekxlZG9BVGdoY1VuUkVnUjhwekRPM1l4RXRiY1VmUnBSbXdXVkh6YTRmbzhoVVBEa2xtR2ZlNFVyWmEzNnluV0p2Y0VLeWM0QWNHNFkzNkZPbUYyeFlMWTZJS2xOUW9NbzFENWhnV1dWZlk5dWxkQ0tFSG5fVjBVSmdLX3VWSkZ3bHhYaE9CLU9UMU12T05GOVdYbXVfb1NISW5hendT?oc=5",
+   "summary": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting ABC News - Breaking News, Latest News and Videos",
+   "published": 1796952281,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797033054,
+   "id": "b364c769406371db",
+   "score": 0.221,
+   "words": [
+    "lower",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
