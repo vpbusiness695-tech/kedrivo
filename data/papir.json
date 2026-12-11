@@ -16,15 +16,15 @@
    "risk_usd": 19.89,
    "notional": 1597.93,
    "entry_ts": 1796936488,
-   "checked": 1796949669,
+   "checked": 1796950263,
    "reason": "„Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com“; sentiment BTC −0,21 (131 zpráv za 24 h); trend: cena 47 278 $ pod 50h průměrem 48 583 $; RSI 14: 34",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.28,
-   "last_price": 47119.5,
+   "unrealized": -1.76,
+   "last_price": 47298.2,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,63 +56,6 @@
     }
    },
    "base_risk_usd": 19.89
-  },
-  {
-   "id": 46,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1462.19,
-   "sl": 1462.19,
-   "sl_initial": 1477.8186291428474,
-   "tp1": 1438.747056285729,
-   "tp2": 1430.9327417143054,
-   "tp": 1430.9327417143054,
-   "qty": 0.5622324369204436,
-   "qty_open": 0.2811162184602218,
-   "risk_usd": 9.94,
-   "notional": 822.09,
-   "entry_ts": 1796936488,
-   "checked": 1796949669,
-   "reason": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,11 (52 zpráv za 24 h); trend: cena 1 462 $ pod 50h průměrem 1 479 $; RSI 14: 44",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.59,
-   "unrealized": 7.49,
-   "last_price": 1456.0,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
-   "fees": 0.613273,
-   "slippage": 0.245309,
-   "funding": -0.020505,
-   "funding_ts": 1796947200,
-   "trailing": false,
-   "atr": 10.419086095231522,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.8 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 9.94,
-   "tp1_ts": 1796943660
   }
  ],
  "closed": [
@@ -2761,6 +2704,69 @@
    "gross_pnl": -9.26,
    "pnl": -10.13,
    "r": -1.0
+  },
+  {
+   "id": 46,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1462.19,
+   "sl": 1462.19,
+   "sl_initial": 1477.8186291428474,
+   "tp1": 1438.747056285729,
+   "tp2": 1430.9327417143054,
+   "tp": 1430.9327417143054,
+   "qty": 0.5622324369204436,
+   "qty_open": 0.0,
+   "risk_usd": 9.94,
+   "notional": 822.09,
+   "entry_ts": 1796936488,
+   "checked": 1796949669,
+   "reason": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,11 (52 zpráv za 24 h); trend: cena 1 462 $ pod 50h průměrem 1 479 $; RSI 14: 44",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.59,
+   "unrealized": 0.0,
+   "last_price": 1456.0,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
+   "fees": 0.818796,
+   "slippage": 0.327518,
+   "funding": -0.020505,
+   "funding_ts": 1796947200,
+   "trailing": false,
+   "atr": 10.419086095231522,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.8 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 9.94,
+   "tp1_ts": 1796943660,
+   "exit": 1462.19,
+   "exit_ts": 1796950260,
+   "exit_reason": "break-even",
+   "gross_pnl": 6.59,
+   "pnl": 5.46,
+   "r": 0.55
   }
  ],
  "equity": [
@@ -3698,14 +3704,14 @@
   ],
   [
    1796949669,
-   2000.57
+   1992.5
   ]
  ],
  "next_id": 47,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796949087,
-  2012.77
+  1796950263,
+  1992.5
  ]
 }

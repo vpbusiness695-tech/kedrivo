@@ -1,22 +1,5 @@
 {
  "articles": {
-  "aed64762f5b66254": {
-   "title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
-   "link": "https://cryptoslate.com/ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays/",
-   "summary": "Tidal plans to start removals Dec. 9 and says 96% of tracks it had tagged received no streams in the three months before its announcement. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796777415,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796778088,
-   "id": "aed64762f5b66254",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a7e260c3ba4a77c": {
    "title": "Marvell CEO Defends Lumentum Deal as Shares Lag Chip ETF",
    "link": "https://thedefiant.io/frontier/markets/marvell-ceo-defends-lumentum-deal-as-shares-lag-chip-etf",
@@ -36,26 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c3be1e2a73611353": {
-   "title": "AI Models Map XRP ADA and XLM Price Scenarios - SuaraGarut.ID",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12bmpueHdwM0hRQWF6b29YQThTZWNXTTJIM3B0TXhDem50MHl0d2ZHbTN5UmR1WTVhbHAwcXNOdk1oTmx0ZkZycFN1ek5HTmlnSExHUWZsRVJNZG5nV1F5RjVQWkhOUnE4WldBeldvTQ?oc=5",
-   "summary": "AI Models Map XRP ADA and XLM Price Scenarios SuaraGarut.ID",
-   "published": 1796777342,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796778088,
-   "id": "c3be1e2a73611353",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef217d89b77c67d3": {
    "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdUpsa01XbDFWYjlRdWhjb0E5UDRGWUFQQkhYcXl3SUNwMW0wbzJjUzJqZ1RGenpqR3RMWTBsOWVEZFllUm9LSTZJamw5Vzk0QnNfYWltbk9nVklsSlhuWEJmUjZ0N01nV1gtZ2k3MXpPME44V0hOVC16U1Z4MVlhSFpfV3B6VG1wVEdybUZrWmRsRTc5N3FmZThveXctVFNYcTNCVHRTV2dCMVZEYzNZSzZMeVdxWXR3?oc=5",
@@ -72,48 +35,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30712e24ba8f01ab": {
-   "title": "Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HbnhxR3RBZW1qU3VVVUxSeEVXWTNJMWtEbjZibzlKekttazVYek5pbHZzR3laaUhSZnhtQU1TbkdrMWYwUWNVTERleUM4RlJISFVXYlFkSnExcklzY1NOZkplMjVnLTNjYzFaOFNiWkNsZUU?oc=5",
-   "summary": "Robert Kiyosaki Reveals His Crypto Return Condition As Bitcoin Coils Up for Another Sell BeInCrypto",
-   "published": 1796777382,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796778655,
-   "id": "30712e24ba8f01ab",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ee45491bad431b94": {
-   "title": "Bitcoin’s Record Bear Market Reaches 425 Days as AI Security Fears Rattle Confidence - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLclViMmlGVnBmYXQzbzd4ZF9NdTJES2pFc002WmNhVjlYc2FoN1pMS3B0bTJ0c1Z2OHpQQTMxd0psenk5cUc0aElFX2tKZ0RtX3BkVG1mQTJaSnpkUGtfLVVqTVY0amEySDgzd0Vza0JrZzN2?oc=5",
-   "summary": "Bitcoin’s Record Bear Market Reaches 425 Days as AI Security Fears Rattle Confidence Businesskorea",
-   "published": 1796777092,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796778655,
-   "id": "ee45491bad431b94",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -156,25 +77,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e18d831175a84ff7": {
-   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmp1U2g4bmxPdHlRR1NBempORFFBRGFSczUzWGtNUndmbmxxbWt5NXdMTUVuemFzejFFY2E5UW1iZ3gyaUhDVkptZnVpeVp1OEpDNS00VFdpMWtEYW9iMnNQUUVOdEhqV2hRMmZRYzhXTmpYZEQySVNRY2NKZkxLN1pZZ2ZkdXk3dHJpVlM1YXRjUEh6TGQ2dVk5NHdfZFBHR0M1UUkxZzBXT3FOb1VCUG50QUpVelZ2WDFz?oc=5",
-   "summary": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus Investing.com",
-   "published": 1796777397,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796778655,
-   "id": "e18d831175a84ff7",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "c3604ec6831fbf58": {
    "title": "Bitcoin Plunges 60%: Is the Quantum Threat a Trap or a Buying Opportunity Before 2027? - Moomoo",
@@ -488,27 +390,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "93a5662d5f8bf72b": {
-   "title": "ETH Price Forecast: EF declares 'war mode' pending post-quantum AI security for Ethereum - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSmdqYnF1WmhPSHctMHBibWtKWFFrZHF1RllwM3pzMVpBYjdqLVphcng3TkUyS2NuZ1F1VlZGTEw5NjQ5U3JfT2ZsOFEyMkJXYVNWN0YwYlpWS2s1dTQybDJCOWd4TXhzaXhGRGlpQWY2b3JGN2VPN1ZkUktiaXptQnBIdWIyV0tRZFBQd3NKSzVIamhLOXE5WkZqNE85UDlQdDZqZnpybmdlX3psa2hobng3Y0U2eUxaTXEyYzFNbk1idDZkVVlaQVNsbFNGc3dtT2NoYjNPVHA3clBrUGdjeg?oc=5",
-   "summary": "ETH Price Forecast: EF declares 'war mode' pending post-quantum AI security for Ethereum www.tmgm.com",
-   "published": 1796777397,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796781690,
-   "id": "93a5662d5f8bf72b",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b48ce208ea8a524": {
    "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - CNA",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkxMWWRYN25RU25sSkNkdTM5amViQWRad2dla2t6bmRrald5QUJ3UlhBT0FiSUhiV0tZYzBNWERVVVNlSzM5MF84ekNkQ2lvaGtwb3BVN0N2NmZmY2QyN1pSUURHS0Rmb25sNzhWN2Jtb2pXcllNcGZfanVtcHk5OEVvbUlkcVhYYTg0X3VZWXo4X3NqMnpJakVCMkt0TnFkQTF1ekVZVVdlam9PdGNYZENR?oc=5",
@@ -598,28 +479,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "44a9e0d68dd4c723": {
-   "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjgxMm5nUlNhNEVqTGRnMHdvUDJpR0hGX0psYjNiVHQ3RUwtcnFRZ2dBbmYwSHB4YXBTVFdzUkZRWVltOXlyRXZJU0Y5ZEoxZ25MS2lmeDFmalZYemJKUUM2VzcxNjJ5NDNCb0hJTUxOWHVRUUxFZTVLQ2dLbXhvUDVjb3labDRWVTE2RDRuLWRuVWxUeEhkYms4QQ?oc=5",
-   "summary": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns Yahoo Finance",
-   "published": 1796777340,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796782262,
-   "id": "44a9e0d68dd4c723",
-   "score": -0.975,
-   "words": [
-    "crash",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "5a40bf67137a458f": {
@@ -1255,27 +1114,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1aaccacd3d924f20": {
-   "title": "Ethereum Locks EIP-8141 Into 2027 Hegotá Upgrade - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLUt0d3MzNlM5RGs5UEw0Qzd5OEpFalNsb3R3dXpuX0Fhc3ZZWHVoZGxxZHpQYVM0Z3BiMDBpaVhFYm51RzJVb0V2TFlMZlpzYkJHVy1SaTBiRTRWVDAzR1FfcTNvQ0ozTU9KejBtWHhSb0t2QndSNTJRRnliRy1QN3hOVVJOVGp4QXhBRHUzWlA5S3Fo?oc=5",
-   "summary": "Ethereum Locks EIP-8141 Into 2027 Hegotá Upgrade CoinMarketCap",
-   "published": 1796777199,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796787074,
-   "id": "1aaccacd3d924f20",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -13145,23 +12983,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "15b5381c4c0e2f2d": {
-   "title": "Polygon (MATIC) MATIC - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EU2ZDZ09hWEdDdTJvRmxQcG5WeU8yODdVdERqeU1EbE5oYi0wVVVYdENPektXWnpFTkNqWldWdG9xNlgwekVheGVLUV85cFl4bkVTc1JxdEgzejVudm1uQjM3Q1kyQVFKZHFzUg?oc=5",
-   "summary": "Polygon (MATIC) MATIC Blockworks",
-   "published": 1796777080,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796824885,
-   "id": "15b5381c4c0e2f2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d6e614a823a46dea": {
    "title": "Labor Department finalizes 401(k) alternative-asset safe harbor - Cryptonews",
@@ -46456,7 +46277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "ead65911ba6c4fe3": {
    "title": "French Bank Societe Generale Inks Bitcoin Custody Deal With 21shares - Bitcoin News",
@@ -57346,7 +57167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6777f57ec7a12421": {
    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
@@ -60429,6 +60250,97 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "bb0f520fa1c69435": {
+   "title": "AI revisits nine-year-old Oxford research and uncovers a new clue about cancer drug chemistry",
+   "link": "https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/",
+   "summary": "Oxford’s team used archived measurements to revise the structure assigned to a Taxol-related molecule, then tested the agent’s leads in a separate experiment. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796949606,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796950263,
+   "id": "bb0f520fa1c69435",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "607aff482a1d99f7": {
+   "title": "Cardano groups proposed a 520 million ADA treas... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcHloUnhaTkU4Rl8wQnQ0REVXSnY4TmEzVFhkbmpVcW5JRS16dzBFMHNIZl9ySG8xNElkOHdjRVJVeWVtRTFtQXVsMzBSUTZVTU1VSDFGZ1hWYmRRbTZKSFgzNldRNXBOcHZfaF9UX0pUSlBNQUdhX251OVdrUVBuWHFXNDhNaG8?oc=5",
+   "summary": "Cardano groups proposed a 520 million ADA treas... Pluang",
+   "published": 1796949348,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796950263,
+   "id": "607aff482a1d99f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c364926f8f0384d2": {
+   "title": "Hoskinson Challenges Back’s XRP Criticism in Satoshi Debate - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtS1IxeWNRWXNlYTBPcGlROUY3MWhNM1ZiVXZjSmphUTI5SVdKVU1QT0JQWkN0ekxWa1U2TXIzNzJSVUp2Xy1iUXM0bjlJQ0pkRHlXWTBR?oc=5",
+   "summary": "Hoskinson Challenges Back’s XRP Criticism in Satoshi Debate www.tokenpost.com",
+   "published": 1796948820,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796950263,
+   "id": "c364926f8f0384d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a35e8e786a3bdba4": {
+   "title": "Nvidia stock falls nearly 6% as Huang sits for House Intelligence Committee testimony - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSU13aWZrUUpVSjJwWkdQNUhybm9kVHRjdU93N3pqVWRzN3htb0ZMU00wcGY3T01jdm1vVEs2eFNEcEhIcFJTSk4yZUxFWmVDb0JaM2UzRzE2Mk4td2ZVNWItUTU1T1ZaNmRKY0VlOHNXS0RHQy1WLVN3LXRRNnY0bTh6VHNYWVM4X0pBbjhoanllcVFnekE4TGFRM1hraXNMWjdTbFNacW9UOG8?oc=5",
+   "summary": "Nvidia stock falls nearly 6% as Huang sits for House Intelligence Committee testimony CBS News",
+   "published": 1796943960,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796950263,
+   "id": "a35e8e786a3bdba4",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd18c764fd6b4a94": {
+   "title": "Japan Stocks Skid as Fed Rate Outlook Dents High-Growth AI Trade - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmRVcWdSSWlma0lOOGFmUXdCREdhTEExdWdkRjBDYWZJeUhod1FXTkZtRlJjWDJpdm5DNDdydEprbmpqZHZ6U21WVnd5dW5pRXhVMVU2NjY1QTlqNlhRRVhDTHg2M3lJTExOblNncXp3LVNTRGk2LW1hLUY0ckNQTjlnUmpaZFprQWRUem5SU3NwQlpoTkRyNFFESXRESkFPV3d5amdINjROaWxEVnh4YXBZRUg3QQ?oc=5",
+   "summary": "Japan Stocks Skid as Fed Rate Outlook Dents High-Growth AI Trade Bloomberg",
+   "published": 1796948160,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796950263,
+   "id": "dd18c764fd6b4a94",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
