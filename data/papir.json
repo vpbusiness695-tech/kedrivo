@@ -16,15 +16,15 @@
    "risk_usd": 19.89,
    "notional": 1597.93,
    "entry_ts": 1796936488,
-   "checked": 1796950883,
+   "checked": 1796951457,
    "reason": "„Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com“; sentiment BTC −0,21 (131 zpráv za 24 h); trend: cena 47 278 $ pod 50h průměrem 48 583 $; RSI 14: 34",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.68,
-   "last_price": 47355.1,
+   "unrealized": -2.53,
+   "last_price": 47321.0,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1796950883,
+   "checked": 1796951457,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.62,
-   "last_price": 0.784507,
+   "unrealized": -1.62,
+   "last_price": 0.7854,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -3760,14 +3760,14 @@
   ],
   [
    1796949669,
-   1989.96
+   1990.11
   ]
  ],
  "next_id": 48,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796950883,
-  1989.96
+  1796951457,
+  1990.11
  ]
 }
