@@ -1,58 +1,5 @@
 {
  "articles": {
-  "2bd79ce90c77b7e3": {
-   "title": "ChatGPT Can Cut Off Chats That Raise Violence Concerns",
-   "link": "https://thedefiant.io/frontier/ai/chatgpt-can-cut-off-chats-that-raise-violence-concerns",
-   "summary": "OpenAI is gradually rolling out safeguards developed with Moonshot, including in-chat warnings and 24-hour account pauses.",
-   "published": 1796848392,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796848857,
-   "id": "2bd79ce90c77b7e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc0981e905b85af9": {
-   "title": "Micron’s stock is bouncing back from a bruising selloff",
-   "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-   "summary": "The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
-   "published": 1796848380,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796848857,
-   "id": "fc0981e905b85af9",
-   "score": -0.635,
-   "words": [
-    "selloff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "acbcdc931302ac9b": {
-   "title": "French lawmakers introduce bill threatening five-year prison terms for privacy coin and crypto-mixer users - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMTUwN001eks1MUNZTDVFcENuLTdDcTFjcFFOY2Nhcnl2YVQ5OEFJa0V5cUpVZjYwMTJQWVViWXlkTTNQbmdkTTFfX2RBbmNvcHJDT0xlOVNTaGcxTkpGSklJemdIZl93Z2FPdnNNYXpTNlByTlFOek1tdUh3czV4YzZlQTlXTWx4bVdFWjMwQVBQWXJfNTljOTRIR04wanlxNjAyNFppUTB4Tk9NcFIyd1FnM0tkMlJxLUNkM0RYd2EwZHRuLUE?oc=5",
-   "summary": "French lawmakers introduce bill threatening five-year prison terms for privacy coin and crypto-mixer users MLQ.ai",
-   "published": 1796848642,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796848857,
-   "id": "acbcdc931302ac9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "744bdb3581d694ac": {
    "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
@@ -469,25 +416,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3a1b0773af3b6b84": {
-   "title": "Binance Research says 35.4% of Bitcoin supply has exposed public keys - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4telZRRUdZc2NYWmZWdlhVa0N2LVM3eWtjR21FOUJJcTY4NmF3ZjhTclM3TU83MjhXUEFWd2VmTlV1S1hHdWZXT3NSdjY4T05qcWdyUWJBaW4yOXpBYXJ1Yy1CTVFsYU43MFpnanVtT2NWYkwtUFNDR1JMdzA?oc=5",
-   "summary": "Binance Research says 35.4% of Bitcoin supply has exposed public keys Crypto Briefing",
-   "published": 1796848313,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796850654,
-   "id": "3a1b0773af3b6b84",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d9cb717d8546d18f": {
    "title": "Bitcoin, ETH, DOGE Under Threat? Research Paper Points Out Quantum Attack Vectors - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVk1EWndZV2VyemY1N2hPMHVZZ3B1T0pjb2dROGVUNFRQeWdqVGlDelIwNFZyemZWVVpjOENreS1zamN5YUl0d1h4RVhkTGZJblNqazhldURpTnc2SlJqdkxpVTRMQV95MWFURUxHcEw3b1VfQkFvc2JmdFpGRU1JVjBucDhzUm9aLUhVRVY3M195c0RiOGlQSS1ycUFfNzVldHdEVkl3ZlR2bjkzVTVUV2tiWnFLZk5LYUd3Qy05NlE4ckdtelc4bVdueHpWZnoweHJTVkRzWQ?oc=5",
@@ -525,27 +453,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e5fd0d0bf1abeee6": {
-   "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
-   "link": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
-   "summary": "▶ Bitcoin Magazine Jack Mallers: “Prove You Broke Cryptography or Shut Up” Bitcoin lost nearly a third of its value on quantum fears, and Strike CEO Jack Mallers says it's largely overblown. This post Jack Mallers: “Prove You Broke Cryptography or Shut Up” first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1796848563,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796851265,
-   "id": "e5fd0d0bf1abeee6",
-   "score": 0.291,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0459d4ff0ac44e09": {
    "title": "OpenAI Estimates the Footprint of ChatGPT and Codex Queries",
@@ -3375,23 +3282,6 @@
    "kind": "makro",
    "first_seen": 1796859066,
    "id": "0bc6f403109cdc75",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "37a934c31542133b": {
-   "title": "Fed raises interest rates for a second time this year, despite Trump pressure - News From The States",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMU5wZ1N5M1FKdk9UUWFJX1pwLXdyR05ocEtHM3E5SHQtRzZNLVpRdHdQNW55UF81R1BpWVVUQWhUNjNkRkNRYlcyM29TVWJvOU9pVDFlVjB2MVA4M1RXc0JqRVZFTk54aEtKb1F3RUJXWWtQVTU4c3MtMHlxRW1DaHBkRVZ1bERYNHJQVzBHYWNkNlhaWHZveXhOU0x2TkVyQkFPZDlIUWJiNlk?oc=5",
-   "summary": "Fed raises interest rates for a second time this year, despite Trump pressure News From The States",
-   "published": 1796848680,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796859066,
-   "id": "37a934c31542133b",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -30377,7 +30267,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "de1a766abff49777": {
    "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool",
@@ -41059,7 +40949,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5952d3492c9f9e54": {
    "title": "Orbiter Finance Price Today | Live OBT Price, Chart & Market Data - Binance",
@@ -41076,7 +40966,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -41512,7 +41402,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5b36bc0949929de5": {
    "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - The Globe and Mail",
@@ -50453,7 +50343,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b82e1fe8305e6cdc": {
    "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -50470,7 +50360,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bf7944d05a70ab56": {
    "title": "Gemini Predicts Dogecoin, TRUMP, PEPE and Shiba Inu Prices if the Bear Market Lasts Through 2027 - 24/7 Wall St.",
@@ -56060,7 +55950,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "75a4f2d28e10c353": {
    "title": "BlackRock Sees a $319 Trillion Opportunity Coming to Crypto - BeInCrypto",
@@ -56395,7 +56285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "db547ec7f6b765e1": {
    "title": "Solana Forms 60-Member Post-Quantum Working Group - Briefs Finance",
@@ -57025,6 +56915,253 @@
    "kind": "makro",
    "first_seen": 1797021082,
    "id": "5cca60d2fa5361e4",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6033133a9e1a619": {
+   "title": "New York Wins $1.37 Billion Judgment Against NovaTech",
+   "link": "https://thedefiant.io/news/regulation/new-york-wins-1-37-billion-judgment-against-novatech",
+   "summary": "NovaTech’s founders and three companies owe New York disgorgement and prejudgment interest. The order does not set aside money for investors or open a claims process.",
+   "published": 1797021559,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "a6033133a9e1a619",
+   "score": 0.462,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "760602602981513a": {
+   "title": "How Uber Tested Weekend Fund Settlement on Canton Network",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/how-uber-tested-weekend-fund-settlement-on-canton-network",
+   "summary": "HSBC’s tokenized deposits served as payment in the pilot. The bank said Uber earned yield from Franklin Templeton’s money market fund while it held the shares.",
+   "published": 1797021540,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "760602602981513a",
+   "score": 0.38,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef68170842972a00": {
+   "title": "Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half",
+   "link": "https://thedefiant.io/news/markets/ethereum-s-share-of-tracked-dollar-stablecoins-falls-below-half",
+   "summary": "Ethereum’s dollar-pegged stablecoin supply shrank by $30.2 billion from Jan. 1 to Dec. 10, more than the tracked market’s $21.5 billion decline.",
+   "published": 1797021518,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "ef68170842972a00",
+   "score": -0.519,
+   "words": [
+    "decline",
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9804971a09938c67": {
+   "title": "Aptos Activates Quantum-Resistant Signatures on Testnet",
+   "link": "https://thedefiant.io/news/blockchains/aptos-activates-quantum-resistant-signatures-on-testnet",
+   "summary": "If governance approves the mainnet upgrade, Aptos users could switch signing keys in one transaction without moving funds or changing addresses.",
+   "published": 1797021382,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "9804971a09938c67",
+   "score": 0.462,
+   "words": [
+    "approves",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a4889d44120b4d4": {
+   "title": "Ethena Pay Opens Earn+ Vault to Eligible US Users",
+   "link": "https://thedefiant.io/news/defi/ethena-pay-opens-earn-vault-to-eligible-us-users",
+   "summary": "The opt-in vault borrows to buy more USDe. Ethena Pay provides the app interface but does not guarantee the return or protect users against losses.",
+   "published": 1797021152,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "6a4889d44120b4d4",
+   "score": -0.173,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b50aee56c6c189f7": {
+   "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+   "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+   "summary": "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.",
+   "published": 1797021060,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797021668,
+   "id": "b50aee56c6c189f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d354f83eb4bfd84c": {
+   "title": "Is Bitcoin Dead for Real This Time? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQmFubGN5REpvbUVHMk83TExxRHcyY2RCV1A5WVBnLTdtQ3p1RV92YVdLdDlqLUU5OGRwVFAwWFlQcGJHOWxzaFYybXdaVzVMMlRia0FEd3RPZnItd1VXaTh1YnoxdXoxR3ZBbXpzQ0RXOC1SU2lEd3hWRW1rQk5nR1NQSUVFclhnYVhRa1F3NVdyMVZiVTk4eU9sMHY4MW1SQjV3VmtiNzNFVm05NHdIeHNnZG1EYXVuMjlZ?oc=5",
+   "summary": "Is Bitcoin Dead for Real This Time? The Globe and Mail",
+   "published": 1797020678,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "d354f83eb4bfd84c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "525c92d17c056545": {
+   "title": "Ethereum, Solana or Avalanche: Which Could Benefit Most From Asset Tokenization in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUURPazNrOUhWNGdOQzhoQ1E2Z1hzY2ltbmltaFhUbExhZWNjS1MzemF1QVJxNG1pZXJ1RVkzdjU4dl9kaGNMczlLelJtT3R6aGZGRmRZSmE5eFo4bThZSzFDRmJmS29tX1ZQX3llN3hHX3VaZUZKUzZVYzZEWjVfMFJWQlhCd3lWemd5RzhVRUxhelJNQTk2VEFnVjlOUEZiM01FNTc0M2NXcUg3SjQ3YkoxS0d5azBMdGJ3aFM0dVNYZ1JpZmsySnZzTjNMc3R5LVFaOWhyb2JlYTBU?oc=5",
+   "summary": "Ethereum, Solana or Avalanche: Which Could Benefit Most From Asset Tokenization in 2027? 24/7 Wall St.",
+   "published": 1797021060,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "525c92d17c056545",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ca590f84d4002b7": {
+   "title": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMUNlNWVYSl9NNVpSTXNwaDVuaXRvYkpyR3VIX3YtMjBtSUFYUHNwcG1sZVhraHdCX3lZNlVFbjNYcjBPZUZBSXk2UlN0MGsxR1hhV0dWSnF1YkN1UXVfSm9YWjNuSnQ5ZTdMVmIwX2tuTS05ZzVtVXRCMnB5Z1k0MGJJaXV6aDFMdkxlSkpQZEQ5c3FRX2Rza3JhYUhaVWJROVpWSWpub2ZjcFh4MTV1cGhmQTFpRFZjZjBsX2JJdUdYRVBYTERYby1HNVdiZGt3RlBIQXE3OHNxSlI2?oc=5",
+   "summary": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? The Globe and Mail",
+   "published": 1797020141,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797021668,
+   "id": "2ca590f84d4002b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a0c913b6d55aed02": {
+   "title": "Waller Says Tokenization Still Depends on Trust and Governance - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ORy14WVYwTlJzNmZkQk1yWkVwVURSbTkwZklFVEhqd1lMRDVWbUk1eElRSjc0U2RlVGVma0otVTRfQng0SDk4Wk01RFp2elVINDVZSDh2QXVKLU0?oc=5",
+   "summary": "Waller Says Tokenization Still Depends on Trust and Governance www.tokenpost.com",
+   "published": 1797020088,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797021668,
+   "id": "a0c913b6d55aed02",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57c70efdd03fd597": {
+   "title": "Asian Stocks Fall as Markets Await Fed Rate Decision - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2hLaVEwQU84LUVad1J6VW12cWtaX2lzQWd0MmdQZER1S3FLNnZTV01TT2FWT2dDejcwWWI0OU5KVGhzWEx2M0RGLXQ3UlFmNDY3Vk9UYnpoTjhaR3VKWDM2c2JweUFaXzFITERDaTBhT3pQQzNiN3liLVA5VGR5UVpzMDRJc1c4VmxzZGpkV0VYcHp2WEhiYVNoTE8?oc=5",
+   "summary": "Asian Stocks Fall as Markets Await Fed Rate Decision WSJ",
+   "published": 1797016511,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797021668,
+   "id": "57c70efdd03fd597",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f2f0f4a31452c44": {
+   "title": "Fed Chair Kevin Warsh admits that he faced a ‘massive revolt’ over a sacred cow: Lunch - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3B1ZmE2Zmt1UnJvQkxwX1l1Y0NFQmJzWFpka2UxZ3ZHRWkxQlg4dl9FRDRTTEt0RExtb2xENnlhaTRadlpxOFV3b1ZBV2V3UXN0Ml9XM1FuNmJiOG81eVFJaWR3TVpHZVFPcUpjdHlwMTBIcjdhVjVseTh3eFN4QjhvWktvNlRLVjNkdG5Md0kzMHNPbGNrbG9VajVnRW1WOHNYa2J4RndqeTlhWWYyaTNaYnpYUQ?oc=5",
+   "summary": "Fed Chair Kevin Warsh admits that he faced a ‘massive revolt’ over a sacred cow: Lunch Fortune",
+   "published": 1797009360,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797021668,
+   "id": "7f2f0f4a31452c44",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a27701e40b7d8c5": {
+   "title": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFR2Nl9IS01VX196TjF0YmNqbVlPa2Z6T1ZzX1FWS2pKUzBrZE9IN0I5SUlCbV9VRGdjVlNsR1B0ZzVOWWkzX1FNQk02RTV1MElHSlkwak1PemhDR1lFSy11Wlpxdk96dHdCVHg4T1JCSWJLX215Z0VXUDdhcDV4U0ZxWTRXQWIxY180VVZYbENiZUNXTzQtUEtCSEJYaGM3?oc=5",
+   "summary": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal Yahoo Finance",
+   "published": 1797020758,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797021668,
+   "id": "6a27701e40b7d8c5",
    "score": -0.716,
    "words": [
     "hawkish"
