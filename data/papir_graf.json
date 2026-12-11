@@ -2,59 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 48,
-   "coin": "SOL",
-   "direction": "short",
-   "entry": 58.45,
-   "sl": 58.45,
-   "sl_initial": 59.096728820237786,
-   "tp1": 57.47990676964333,
-   "tp2": 57.15654235952444,
-   "tp": 57.15654235952444,
-   "qty": 31.20032955740363,
-   "qty_open": 15.600164778701815,
-   "risk_usd": 22.75,
-   "notional": 1823.66,
-   "entry_ts": 1796953264,
-   "checked": 1796974855,
-   "reason": "„Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - Ya“; sentiment SOL −0,08 (34 zpráv za 24 h); trend: cena 58,45 $ pod 50h průměrem 59,77 $; RSI 14: 40",
-   "quality": 92,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 15.13,
-   "unrealized": 32.73,
-   "last_price": 57.2,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - Yahoo Finance",
-   "fees": 1.360178,
-   "slippage": 0.544071,
-   "funding": 0.0,
-   "funding_ts": 1796953264,
-   "trailing": false,
-   "atr": 0.4311525468251892,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.5 ATR"
-    }
-   },
-   "base_risk_usd": 22.75,
-   "tp1_ts": 1796958087
-  },
-  {
    "id": 50,
    "coin": "ADA",
    "direction": "short",
@@ -69,15 +16,15 @@
    "risk_usd": 22.75,
    "notional": 1982.22,
    "entry_ts": 1796954495,
-   "checked": 1796974855,
+   "checked": 1796975459,
    "reason": "„Cardano’s Intersect Discloses Member Portal Breach - The Defiant“; sentiment ADA −0,06 (21 zpráv za 24 h); trend: cena 0,1252 $ pod 50h průměrem 0,1282 $; RSI 14: 34",
    "quality": 90,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.32,
-   "last_price": 0.1245,
+   "unrealized": 23.57,
+   "last_price": 0.1236,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -2950,6 +2897,65 @@
    "gross_pnl": 35.65,
    "pnl": 33.46,
    "r": 1.49
+  },
+  {
+   "id": 48,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 58.45,
+   "sl": 58.45,
+   "sl_initial": 59.096728820237786,
+   "tp1": 57.47990676964333,
+   "tp2": 57.15654235952444,
+   "tp": 57.15654235952444,
+   "qty": 31.20032955740363,
+   "qty_open": 0.0,
+   "risk_usd": 22.75,
+   "notional": 1823.66,
+   "entry_ts": 1796953264,
+   "checked": 1796974855,
+   "reason": "„Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - Ya“; sentiment SOL −0,08 (34 zpráv za 24 h); trend: cena 58,45 $ pod 50h průměrem 59,77 $; RSI 14: 40",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 15.13,
+   "unrealized": 0.0,
+   "last_price": 57.2,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - Yahoo Finance",
+   "fees": 1.806004,
+   "slippage": 0.722401,
+   "funding": 0.0,
+   "funding_ts": 1796953264,
+   "trailing": false,
+   "atr": 0.4311525468251892,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    }
+   },
+   "base_risk_usd": 22.75,
+   "tp1_ts": 1796958087,
+   "exit": 57.15654235952444,
+   "exit_ts": 1796974980,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 35.31,
+   "pnl": 32.78,
+   "r": 1.44
   }
  ],
  "equity": [
@@ -3887,14 +3893,14 @@
   ],
   [
    1796973652,
-   2327.31
+   2341.61
   ]
  ],
  "next_id": 52,
  "streak_reset": 1796866500,
  "pause_until": 1796952900,
  "equity_last": [
-  1796974855,
-  2327.31
+  1796975459,
+  2341.61
  ]
 }

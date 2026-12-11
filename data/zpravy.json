@@ -1,24 +1,5 @@
 {
  "articles": {
-  "065471d3d6603fef": {
-   "title": "Bitcoin Quantum Plan Adds Two Ways to Keep Current Curve",
-   "link": "https://thedefiant.io/news/security/bitcoin-quantum-plan-adds-two-ways-to-keep-current-curve",
-   "summary": "Both new options use P-521. Wallets would still need to build in a hash-based fallback.",
-   "published": 1796802225,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796802656,
-   "id": "065471d3d6603fef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d33e2991a9210243": {
    "title": "Naira Falls to N1,389/$1 at Official Market - Business Post Nigeria",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92NkE5c0phaVMxYXBxR29Tb2ZvRHQ3cENlaHNKRHNIb091S1lxZkxPRlBndTl5VUl3aV9yeDBhMGxBSzFZZ0NFLURNakFvY2hRUnd5WUNwQXNtSXZ6a3BOc1FqN3Y4WVJZaExLdTU3eTVsLVFlcHgtcmpmM2JfSkk?oc=5",
@@ -37,23 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "5a6cf0eae8dcab01": {
-   "title": "Forex Today: Markets brace for volatility on final Fed rate decision of 2026 - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0N1MzdrV3g2czQtaktJZjRibDNMTXRHWlh4bEFzNkR0MllkSFdhVTB1THRfTEJtWjdScVJLUmxJNklFbUVORVhmQ3JELUd4TVpzVjZxNy1YWm9BWmtuTGlwUUxzZ2tydFlBT2lfUDRrYXZ6Z24yMVd4a1R2MDRLZmdBRENnNDVDNE03cWs4dTNMMGxhSWxodWZLa2VKN3ZuY3lvc09ubkF6TWlubmlBcC0wZXBvT2tUa0E?oc=5",
-   "summary": "Forex Today: Markets brace for volatility on final Fed rate decision of 2026 FXStreet",
-   "published": 1796802340,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796803287,
-   "id": "5a6cf0eae8dcab01",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "63bdadd6890db9c6": {
    "title": "Bitcoin Holds Below $50,000 Ahead of Fed Decision - Moomoo",
@@ -115,25 +79,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6ab694b34d350121": {
-   "title": "Solana points to Blockchain adaptability amid Crypto security concerns - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQklMM1JYQ0FfWllWLU9RaXhteFBsbk1rWFg3ZEpXb2lfbDlVRFdINFBRYW05Wl94bFV2WDloaUV2QURNQmtzOUliRjZ5ZXlJNFFrd1JpdGFXeFpnV2VZc2w5OFVxeDZOZS1pN3ItRERQeURuSVU4YXpyM2FFTjRIVTdjMU1FQjVBSTdzTW5MN1RROExTX0VhY2dyQmVTVG1zUlo0WlhYUXJBY2RvRzFtWDh2VQ?oc=5",
-   "summary": "Solana points to Blockchain adaptability amid Crypto security concerns CNBC",
-   "published": 1796802320,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796803859,
-   "id": "6ab694b34d350121",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "291f89b5747a60c3": {
    "title": "Ripple news: Here are the lending flaws XRP Ledger developers found and fixed - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYWprZTg5ejNmRUc1UGw0VmpCamczU1FiVmtxeS1oaGwwVUJISGRsSzdTY1NSd2x5bkxUSG1Xc1doRFlRMkRLRE5aTlVwVWhMcWhvVFJWRDdFMk1EZkZYaEk1MTM5dFZYNWRhR3BwQ3NacEpWZzBEeVkwcEpuTmxpT25yWjNweU9OenlLTEJpWnpVcWFrUVdERVVEZ0ZzRzRuaVdoM21vY0lZeXNtODZNaFJWZnVGdWtybkZRaWZyVExmWXNEd0JZ?oc=5",
@@ -147,25 +92,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f8b9546a30c12bb": {
-   "title": "Market Reacts as Binance Hacker Dumps $24.8M in Ethereum - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkQzeW9mWnpYY2ZndlBRQ29GeGJtaUpwS3Q2TmpHRXZsRVgta3N6RW5jX0VkU1lueVlkYmM1bjhITGZyX3pHdHVtZ3pfazZkNHRncEVBX0RlZVllT3dNVDJfZnBidGpTamFwSkg0MjQzQWFZTjI2Q1JMaUFKeWRITEEwSFM0NGc?oc=5",
-   "summary": "Market Reacts as Binance Hacker Dumps $24.8M in Ethereum Coinfomania",
-   "published": 1796802506,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796803859,
-   "id": "1f8b9546a30c12bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -541,25 +467,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3e6704ea0a2c2158": {
-   "title": "Solana prediction market Proto raises $5M seed led by Multicoin for leveraged metrics trading: The Block - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xZmE3MWM2cnRUblhkXzRobVYtOUh2LVE0UkVLeGJ5OXV4cnc5UndrYUQtSGtvSmo2ellPZjk0TmV5UWdjTVlMNFU2dk9SX21qMWFINmtxMFluay1OQjVDc2JsT0tVTlZNc3JiXzlFWQ?oc=5",
-   "summary": "Solana prediction market Proto raises $5M seed led by Multicoin for leveraged metrics trading: The Block CryptoRank",
-   "published": 1796802563,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796806259,
-   "id": "3e6704ea0a2c2158",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -6915,25 +6822,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2c0b1315d1c42187": {
-   "title": "Bitcoin Quantum Plan Adds Two Ways to Keep Current Curve - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSjhFWGl1R2ZLRndoNzBLUFFRTlpfZjZkM25ZeEpCY0pQSFBJZmtwcmZDWjZwYXlMcHpqcUJhV0hNd2JJSUVQbC03czZ3MkxMQzd1TDFBU1d0QVJsM1M0X3FENy1YTkxHSkxSM0RySjhWelpwNWZrWXY0Y18walVWVVpmN0pHUjhPT1ZpeU9TUmg2NDB6UGxR?oc=5",
-   "summary": "Bitcoin Quantum Plan Adds Two Ways to Keep Current Curve The Defiant",
-   "published": 1796802241,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796824264,
-   "id": "2c0b1315d1c42187",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "76ee5aea1bc624f0": {
    "title": "Bitcoin Quantum Attack Could Require 13 Networked Quantum Computers - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNEZtMl9ZY1Qtbi13YVotcWhDeEhCdDhITVA4V0lvbF9uSUk5VU1ncDZSdmFBX1Y4YlhxMC1tRGdhLXl5WXRGWHFtUGRiQThMTHZiV1ZJQWFHQXZrT2lyU20wY2RZTFk3cGdBdEFtbUM0V0dvQzB2Q09OUVVUVktXaW54MXpHM1c3Q21aUHJDOTBRMUN3XzdTNU4wQQ?oc=5",
@@ -11716,23 +11604,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e4ee85febd4d4d8": {
-   "title": "Arete Capital Deep Dive Report: Hyperliquid's Five Major Revenue Engines, U.S. Regulatory Compliance Opportunities, and… - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXVGWFlkR25seWJObDR0bUVqZ3dCbW5BVmEya3Z5bk96ZHlidlVadC1lRlI0V2Q5QVJXMnQ3cHMtWGJkcjdOemxiZk01cGgyMUJLMnFJaWhyTVhmZkNXWEhwX05nNEs0ZlRqTDA4NHBrdEdReThBSTNXTlNKZmFvSFl1ZkNMTDJQVXNqb1N1QVNjUzlxLWVqTQ?oc=5",
-   "summary": "Arete Capital Deep Dive Report: Hyperliquid's Five Major Revenue Engines, U.S. Regulatory Compliance Opportunities, and… 深潮TechFlow",
-   "published": 1796802532,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796834458,
-   "id": "6e4ee85febd4d4d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -33318,7 +33189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bff6a9c567901cf8": {
    "title": "Is Ripple CTO David Schwartz Satoshi Nakamoto? Hoskinson Explains Why - Coinpedia",
@@ -52276,7 +52147,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4d0c322ed2396058": {
    "title": "Ethereum Staking Interest CLIMBING As Crypto Markets Test 3-Year Lows! - Santiment",
@@ -59165,6 +59036,104 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "9f976431f0d93273": {
+   "title": "Bitcoin’s proposed quantum-resistant signatures come with a trade-off between size and wallet complexity",
+   "link": "https://cryptoslate.com/bitcoins-proposed-quantum-resistant-signatures-come-with-a-trade-off-between-size-and-wallet-complexity/",
+   "summary": "The open SHRINCS proposal offers smaller signatures to wallets that can keep a reliable record each time they sign. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1796974850,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1796975459,
+   "id": "9f976431f0d93273",
+   "score": 0.149,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "299ee20da98317e2": {
+   "title": "Bitcoin’s proposed quantum-resistant signatures come with a trade-off between size and wallet complexity - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGY5dXpIalRZRHZ0c01PUDVqNk5hLXRETDFiRmJJcDVqTC1XMXAtUHJaX1J3WjJETkVXUkpDZnhTcll2bWljajZEdFB5OXUxZGtQd2tpWUxNQzBMaG1VbUFlS3JCWTN1Vm84QXBaSlliVmNDNHNIRWZTVWV6aXRkNTZxVGdoMEQ0ejBZMzVaMkctMVhjN05ZdWdtM3dRZlNSQmhDVElXZjN6LURicFpWTXpoVnFrdldMT1l6VmVleUcxUVN0MGRR?oc=5",
+   "summary": "Bitcoin’s proposed quantum-resistant signatures come with a trade-off between size and wallet complexity CryptoSlate",
+   "published": 1796974800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796975459,
+   "id": "299ee20da98317e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "131af818de014ffd": {
+   "title": "Cardano to Close 2027 Net Change Limit Vote on January 9 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUVWNEZCRVdsSk1CUmplMU1ZLWd4NTVDQlp2WnBZcU9TTjFuZm5hV3F5OWt2enFKam5uYzlHMllBQXNESXJMTHVkSEZlTXBOZUZ5X2FpbGVoU1NMMzY1b2NBckdMOS1lWTdnRWJZSGc1MGd0NXplQ2JsVjE0X0FpTDBPMHdiaTBrMDVyLTVkdVJkUWpjN2tSc2xFaWRCNU5sczNaRUdKZG5PLW1wUnhGc3IzNEI?oc=5",
+   "summary": "Cardano to Close 2027 Net Change Limit Vote on January 9 TradingView",
+   "published": 1796974860,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796975459,
+   "id": "131af818de014ffd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e58f05f11777a97a": {
+   "title": "Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONV8tXy0yZEc1RDdzZFJiSURHcEVKQ2VGWTRFVzdSWHZ0TERtX1IwN2g2NXpNZktvbS1TdEdZTTZwbjNwTWswUUtfQWVMMXRweXlkOU1Hck90Tk5tZ25NUUtKSkpjNFE5SUgxYUxGU0twZUdvYzdKRGtTZmZMMVBtOHowSjVSaXFTOWdRTHFkQXFhY1FEeUZUbVJmdzlmaUhwQlRsd2R2a1JaS201?oc=5",
+   "summary": "Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap Investor's Business Daily",
+   "published": 1796970913,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796975459,
+   "id": "e58f05f11777a97a",
+   "score": -0.929,
+   "words": [
+    "drops",
+    "slumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e39531bde527611": {
+   "title": "Stocks tank after Fed hikes rates again - WAVY.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSllxMTEwemtPREFOamhYeVZFMFhja2pta01jUVplblkxVFp0V1BwRlNfcGhkbjVkcUxuZmZOUHh0RTZ4VnBzZmtjbDZiMUIwOXZmcXFiSFludEs4bHdjQk9vWVZNTDFkWDNfQVhJRUVEcnRJTWFMd2FkWnExMWVicg?oc=5",
+   "summary": "Stocks tank after Fed hikes rates again WAVY.com",
+   "published": 1796960569,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796975459,
+   "id": "2e39531bde527611",
+   "score": -0.834,
+   "words": [
+    "hikes rates"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
