@@ -1,64 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 51,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 46579,
-   "sl": 46579,
-   "sl_initial": 47043.17874864111,
-   "tp1": 45882.73187703833,
-   "tp2": 45650.642502717776,
-   "tp": 45650.642502717776,
-   "qty": 0.01933750043620913,
-   "qty_open": 0.009668750218104564,
-   "risk_usd": 10.24,
-   "notional": 900.72,
-   "entry_ts": 1796997692,
-   "checked": 1797001298,
-   "reason": "„Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT“; sentiment BTC −0,38 (133 zpráv za 24 h); trend: cena 46 579 $ pod 50h průměrem 47 127 $; RSI 14: 42",
-   "quality": 92,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.73,
-   "unrealized": 13.36,
-   "last_price": 45796.4,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT",
-   "fees": 0.672175,
-   "slippage": 0.26887,
-   "funding": 0.0,
-   "funding_ts": 1796997692,
-   "trailing": false,
-   "atr": 309.45249909407534,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "potvrzeno"
-    }
-   },
-   "base_risk_usd": 10.24,
-   "tp1_ts": 1797000420
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -3082,6 +3024,69 @@
    "gross_pnl": 15.47,
    "pnl": 14.39,
    "r": 1.44
+  },
+  {
+   "id": 51,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 46579,
+   "sl": 46579,
+   "sl_initial": 47043.17874864111,
+   "tp1": 45882.73187703833,
+   "tp2": 45650.642502717776,
+   "tp": 45650.642502717776,
+   "qty": 0.01933750043620913,
+   "qty_open": 0.0,
+   "risk_usd": 10.24,
+   "notional": 900.72,
+   "entry_ts": 1796997692,
+   "checked": 1797001298,
+   "reason": "„Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT“; sentiment BTC −0,38 (133 zpráv za 24 h); trend: cena 46 579 $ pod 50h průměrem 47 127 $; RSI 14: 42",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.73,
+   "unrealized": 0.0,
+   "last_price": 45796.4,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT",
+   "fees": 0.892867,
+   "slippage": 0.357147,
+   "funding": 0.0,
+   "funding_ts": 1796997692,
+   "trailing": false,
+   "atr": 309.45249909407534,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "potvrzeno"
+    }
+   },
+   "base_risk_usd": 10.24,
+   "tp1_ts": 1797000420,
+   "exit": 45650.642502717776,
+   "exit_ts": 1797001620,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.71,
+   "pnl": 14.46,
+   "r": 1.41
   }
  ],
  "equity": [
@@ -4071,14 +4076,14 @@
   ],
   [
    1796999479,
-   2066.24
+   2067.34
   ]
  ],
  "next_id": 52,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1797001298,
-  2066.24
+  1797001867,
+  2067.34
  ]
 }

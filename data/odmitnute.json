@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1647.73,
    "entry_ts": 1796998867,
-   "checked": 1797001298,
+   "checked": 1797001867,
    "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,30 (37 zpráv za 24 h); trend: cena 0,7683 $ pod 50h průměrem 0,7862 $; RSI 14: 31",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": "175",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 11.89,
-   "last_price": 0.7622,
+   "unrealized": 7.61,
+   "last_price": 0.7642,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -64,25 +64,25 @@
    "coin": "ETH",
    "direction": "short",
    "entry": 1444.51,
-   "sl": 1460.8952014727263,
+   "sl": 1444.51,
    "sl_initial": 1460.8952014727263,
    "tp1": 1419.9321977909105,
    "tp2": 1411.7395970545474,
    "tp": 1411.7395970545474,
    "qty": 1.04791332860048,
-   "qty_open": 1.04791332860048,
+   "qty_open": 0.52395666430024,
    "risk_usd": 19.3,
    "notional": 1513.72,
    "entry_ts": 1796993459,
-   "checked": 1796993459,
+   "checked": 1797001867,
    "reason": "„Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate H“; sentiment ETH −0,05 (45 zpráv za 24 h); trend: cena 1 441 $ pod 50h průměrem 1 456 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "173",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -1.06,
-   "last_price": 1444.51,
+   "tp1_hit": true,
+   "partial_pnl": 12.88,
+   "unrealized": 24.14,
+   "last_price": 1420.01,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: ethereum",
    "news_title": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike - FinanceFeeds",
-   "fees": 0.756861,
-   "slippage": 0.302744,
+   "fees": 1.128852,
+   "slippage": 0.451541,
    "funding": 0.0,
    "funding_ts": 1796993459,
    "trailing": false,
@@ -115,7 +115,8 @@
    },
    "base_risk_usd": 19.3,
    "source": "neplatny",
-   "reject_reason": "RSI 30 je přeprodané"
+   "reject_reason": "RSI 30 je přeprodané",
+   "tp1_ts": 1797000240
   }
  ],
  "closed": [
@@ -11547,14 +11548,14 @@
   ],
   [
    1796999479,
-   1967.06
+   1986.92
   ]
  ],
  "next_id": 168,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797001298,
-  1967.06
+  1797001867,
+  1986.92
  ]
 }
