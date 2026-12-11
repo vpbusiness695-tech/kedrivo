@@ -6,7 +6,7 @@
    "coin": "XRP",
    "direction": "short",
    "entry": 0.784507,
-   "sl": 0.7738587414440437,
+   "sl": 0.7701587414440436,
    "sl_initial": 0.7922657414440436,
    "tp1": 0.7728688878339346,
    "tp2": 0.7689895171119128,
@@ -16,15 +16,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1796999479,
+   "checked": 1797000062,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.55,
-   "unrealized": 14.63,
-   "last_price": 0.7686,
+   "unrealized": 17.39,
+   "last_price": 0.7637,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,14 +58,14 @@
    "base_risk_usd": 9.97,
    "orig": "papir:47",
    "tp1_ts": 1796996100,
-   "trail_best": 0.7661
+   "trail_best": 0.7624
   },
   {
    "id": 90,
    "coin": "DOGE",
    "direction": "short",
    "entry": 0.04735201,
-   "sl": 0.04708052677703731,
+   "sl": 0.04674052677703731,
    "sl_initial": 0.04787253677703731,
    "tp1": 0.04657121983444404,
    "tp2": 0.04631095644592539,
@@ -75,15 +75,15 @@
    "risk_usd": 9.97,
    "notional": 804.11,
    "entry_ts": 1796953869,
-   "checked": 1796999479,
+   "checked": 1797000062,
    "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.63,
-   "unrealized": 11.62,
-   "last_price": 0.04667,
+   "unrealized": 15.02,
+   "last_price": 0.04627,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -117,7 +117,7 @@
    "base_risk_usd": 9.97,
    "orig": "papir:48",
    "tp1_ts": 1796998020,
-   "trail_best": 0.04656
+   "trail_best": 0.04622
   },
   {
    "id": 97,
@@ -134,15 +134,15 @@
    "risk_usd": 10.24,
    "notional": 900.72,
    "entry_ts": 1796997692,
-   "checked": 1796999479,
+   "checked": 1797000062,
    "reason": "„Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT“; sentiment BTC −0,38 (133 zpráv za 24 h); trend: cena 46 579 $ pod 50h průměrem 47 127 $; RSI 14: 42",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.88,
-   "last_price": 46500.9,
+   "unrealized": 9.79,
+   "last_price": 46040.0,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -6940,14 +6940,14 @@
   ],
   [
    1796999479,
-   2265.57
+   2280.64
   ]
  ],
  "next_id": 98,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796998867,
-  2259.57
+  1797000062,
+  2280.64
  ]
 }

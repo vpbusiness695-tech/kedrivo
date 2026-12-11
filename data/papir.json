@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 48,
-   "coin": "DOGE",
-   "direction": "short",
-   "entry": 0.04735201,
-   "sl": 0.04735201,
-   "sl_initial": 0.04787253677703731,
-   "tp1": 0.04657121983444404,
-   "tp2": 0.04631095644592539,
-   "tp": 0.04631095644592539,
-   "qty": 16981.560606176903,
-   "qty_open": 8490.780303088452,
-   "risk_usd": 9.97,
-   "notional": 804.11,
-   "entry_ts": 1796953869,
-   "checked": 1796999479,
-   "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.63,
-   "unrealized": 11.62,
-   "last_price": 0.04667,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com",
-   "fees": 0.599769,
-   "slippage": 0.239907,
-   "funding": -0.038558,
-   "funding_ts": 1796976000,
-   "trailing": false,
-   "atr": 0.000347017851358205,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.9 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 9.97,
-   "tp1_ts": 1796998020
-  },
-  {
    "id": 51,
    "coin": "BTC",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 10.24,
    "notional": 900.72,
    "entry_ts": 1796997692,
-   "checked": 1796999479,
+   "checked": 1797000062,
    "reason": "„Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT“; sentiment BTC −0,38 (133 zpráv za 24 h); trend: cena 46 579 $ pod 50h průměrem 47 127 $; RSI 14: 42",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.88,
-   "last_price": 46500.9,
+   "unrealized": 9.79,
+   "last_price": 46040.0,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -3075,6 +3018,69 @@
    "gross_pnl": -8.96,
    "pnl": -10.18,
    "r": -1.0
+  },
+  {
+   "id": 48,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04735201,
+   "sl": 0.04735201,
+   "sl_initial": 0.04787253677703731,
+   "tp1": 0.04657121983444404,
+   "tp2": 0.04631095644592539,
+   "tp": 0.04631095644592539,
+   "qty": 16981.560606176903,
+   "qty_open": 0.0,
+   "risk_usd": 9.97,
+   "notional": 804.11,
+   "entry_ts": 1796953869,
+   "checked": 1796999479,
+   "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.63,
+   "unrealized": 0.0,
+   "last_price": 0.04667,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com",
+   "fees": 0.796377,
+   "slippage": 0.31855,
+   "funding": -0.038558,
+   "funding_ts": 1796976000,
+   "trailing": false,
+   "atr": 0.000347017851358205,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 9.97,
+   "tp1_ts": 1796998020,
+   "exit": 0.04631095644592539,
+   "exit_ts": 1796999820,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.47,
+   "pnl": 14.39,
+   "r": 1.44
   }
  ],
  "equity": [
@@ -4064,14 +4070,14 @@
   ],
   [
    1796999479,
-   2050.99
+   2062.67
   ]
  ],
  "next_id": 52,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796998867,
-  2046.45
+  1797000062,
+  2062.67
  ]
 }

@@ -18827,37 +18827,37 @@
   "170": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 90,
+   "quality": 84,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 29.5,
-    "RSI": 10.0,
+    "RSI": 4.5,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 30",
-   "entry": 46628,
-   "sl": 47117.357320069685,
-   "tp1": 45893.96401989547,
-   "tp2": 45649.28535986063,
-   "tp": 45649.28535986063,
-   "sl_dist": 489.3573200696844,
-   "qty": 0.03477878903300297,
-   "notional": 1621.6653750308626,
+   "entry": 46100,
+   "sl": 46623.3326631736,
+   "tp1": 45315.00100523961,
+   "tp2": 45053.33467365281,
+   "tp": 45053.33467365281,
+   "sl_dist": 523.3326631735949,
+   "qty": 0.03281234350325025,
+   "notional": 1512.6490354998364,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,33 (138 zpráv za 24 h)",
-    "trend: cena 46 525 $ pod 50h průměrem 47 096 $ (−1,21 %)",
-    "RSI 14: 41",
-    "ATR 14 h: 326,24 $ (0,70 %)",
-    "riziko trhu: 🟡 Střední (37/100)"
+    "sentiment BTC −0,33 (139 zpráv za 24 h)",
+    "trend: cena 46 100 $ pod 50h průměrem 47 049 $ (−2,02 %)",
+    "RSI 14: 33",
+    "ATR 14 h: 348,89 $ (0,76 %)",
+    "riziko trhu: 🟡 Střední (41/100)"
    ],
-   "reason_short": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,33 (138 zpráv za 24 h); trend: cena 46 525 $ pod 50h průměrem 47 096 $; RSI 14: 41",
+   "reason_short": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,33 (139 zpráv za 24 h); trend: cena 46 100 $ pod 50h průměrem 47 049 $; RSI 14: 33",
    "news": [
     {
      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance",
@@ -18874,15 +18874,15 @@
      "count": 3
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 117 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 098 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 623 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 049 $.",
    "ts": 1796959879,
-   "valid_until": 1797006679,
+   "valid_until": 1797007262,
    "paper": true,
    "trend_ok": true,
-   "sma50": 47097.975999999995,
-   "rsi": 43.36813264796464,
+   "sma50": 47048.892,
+   "rsi": 33.00890202400751,
    "signal_type": "zpravy",
-   "atr": 326.2382133797896,
+   "atr": 348.88844211572996,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -18924,7 +18924,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1618.5
+    "notional_after": 1512.65
    },
    "id": "170",
    "status": "novy",
@@ -18932,9 +18932,9 @@
    "messages": [
     2843
    ],
-   "checked_ts": 1796999479,
+   "checked_ts": 1797000062,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>84</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 30\n\nVstup: <b>46 749 $</b>\nStop-loss: <b>47 277 $</b> (1,5 × ATR)\nCíl 1: <b>45 957 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>45 693 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 11/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,03250 BTC ≈ 1 519,25 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTBKSUZkeUNZUGg1bnh4U0dTWE1GaFF2d19LSmp5cW9iRHNGWE83NWFFTGVIeGtKN1kzaEN5VVZTVUtCUFM2Z0x3dzlyTVF2TEh1cnJtcDBQNGFPMlZrXy1wc2RrbllkUTB1Z0s4bVBFaWJrcnZrc29lb2JBY2VNQmNyU2JGQ2RWUmNaQWt1VFdvc3R2S0FoOUlaNjhqZmJuQ0NLN0lJc1VZRmZHMmVRTlRzeks4UE1Fb3J0eTBTWXpQRmZ6ekpGQTB0NnBKZGtBVENNQS1Dajg2NGEtVFlpd1dScXV1dWgzaFRGRXRuZTRPZ3l6cUVBZWRBQTBjamc?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 -</a> (Google News: bitcoin, −0,98, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdsbWRXR25kci11QUZpMWxIdzRiYWl4c1pNalJVY1JfWUE1TGxGWXUzaExHMWxyeF9GcW5ZWm9hdlZ1d0ViS3NQWjgtZlJRcnFUVVhqVGhGdjZ4c2ZOcVBhdlRaNFJxTkJpMTUtLVpPVEc1aWdCT2xzWFNnX3NWNUt3MDFDUm9wRGhPVm0wdmVablZaZDFQYWZ5ajhSRjlFN2tlaUJkY0lmSkN4VEZYSGI2aFZra0ZUdVM4cXBPS2s?oc=5\">Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block</a> (Google News: bitcoin, −0,91, 2× zdroje)\n• sentiment BTC −0,33 (130 zpráv za 24 h)\n• trend: cena 46 749 $ pod 50h průměrem 47 810 $ (−2,22 %)\n• RSI 14: 33\n• ATR 14 h: 352,07 $ (0,75 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 277 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 810 $.\n⏳ Platí do 06:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 10×, úspěšnost 40 %, průměr +0,06R\n🥈 Druhý nejlepší: DOGE short se skóre 89\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796998867
+   "updated_ts": 1797000062
   },
   "171": {
    "coin": "ADA",
@@ -19155,14 +19155,18 @@
     "notional_after": 1473.2
    },
    "id": "172",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     2923
    ],
    "checked_ts": 1796999479,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 19, síla sentimentu 15\n\nVstup: <b>0,0473 $</b>\nStop-loss: <b>0,0478 $</b> (1,5 × ATR)\nCíl 1: <b>0,0465 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0463 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 11/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 16 176,72727 DOGE ≈ 765,45 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTBKSUZkeUNZUGg1bnh4U0dTWE1GaFF2d19LSmp5cW9iRHNGWE83NWFFTGVIeGtKN1kzaEN5VVZTVUtCUFM2Z0x3dzlyTVF2TEh1cnJtcDBQNGFPMlZrXy1wc2RrbllkUTB1Z0s4bVBFaWJrcnZrc29lb2JBY2VNQmNyU2JGQ2RWUmNaQWt1VFdvc3R2S0FoOUlaNjhqZmJuQ0NLN0lJc1VZRmZHMmVRTlRzeks4UE1Fb3J0eTBTWXpQRmZ6ekpGQTB0NnBKZGtBVENNQS1Dajg2NGEtVFlpd1dScXV1dWgzaFRGRXRuZTRPZ3l6cUVBZWRBQTBjamc?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 -</a> (Google News: bitcoin, −0,98, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWRsSy05OFMxVWpYRUJqamdiaXRQZ3UySWtGcndZX3QtN3pzcjBPRWRDUTZaNHhsb244amhTeE8xRnBPdmplWFkzM0M2RGUtQXBBVzVwbmFBcWVIREtnUzVzYmV5OGVxcmhmV0lIZ2E3S3ZSVE5wRXk5eUJ1YlNCOC14a2pHVGJzOVdTQXlSaS1NbDVVYWF5aERja1BYU1VyMW1oZmt1WDNrS0F1ckE?oc=5\">Dogecoin turns lower after U.S. rate hike; long liquidations surge - 디지털투데이</a> (Google News: dogecoin, −0,85)\n• sentiment DOGE −0,25 (16 zpráv za 24 h)\n• trend: cena 0,0473 $ pod 50h průměrem 0,0476 $ (−0,52 %)\n• RSI 14: 51\n• ATR 14 h: 0,0004 $ (0,75 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0478 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0476 $.\n⏳ Platí do 14:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 33×, úspěšnost 42 %, průměr +0,04R\n🥈 Druhý nejlepší: SOL short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796999479
+   "updated_ts": 1796999479,
+   "invalid_reason": "RSI 29 je přeprodané",
+   "closed_ts": 1797000062,
+   "tracked": true,
+   "trade_id": 164
   },
   "173": {
    "coin": "ETH",
@@ -19494,14 +19498,18 @@
     "notional_after": 1647.73
    },
    "id": "175",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     2957
    ],
    "checked_ts": 1796999479,
    "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 25\n\nVstup: <b>0,7713 $</b>\nStop-loss: <b>0,7793 $</b> (1,5 × ATR)\nCíl 1: <b>0,7595 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7555 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 2 143,67660 XRP ≈ 1 653,49 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTZBSGZaZm1EWXZSOGhsd2MwRktFSXk2OUNDVlhfQlNHYkR4bDVwMXJjTHFWd3FNbEFtYVVITlF1bVNBQUJwbXcwbkJaaXRua1pEUEpudnFhdTBLTndyRVU3NzFyb3VrS1d4Vy1VT054YVB4bEtFQkhoblY2SEFmOUxuTG1iYVJCTEtVcnJqZGE?oc=5\">Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value - The Block</a> (Google News: XRP, −0,83, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTBKSUZkeUNZUGg1bnh4U0dTWE1GaFF2d19LSmp5cW9iRHNGWE83NWFFTGVIeGtKN1kzaEN5VVZTVUtCUFM2Z0x3dzlyTVF2TEh1cnJtcDBQNGFPMlZrXy1wc2RrbllkUTB1Z0s4bVBFaWJrcnZrc29lb2JBY2VNQmNyU2JGQ2RWUmNaQWt1VFdvc3R2S0FoOUlaNjhqZmJuQ0NLN0lJc1VZRmZHMmVRTlRzeks4UE1Fb3J0eTBTWXpQRmZ6ekpGQTB0NnBKZGtBVENNQS1Dajg2NGEtVFlpd1dScXV1dWgzaFRGRXRuZTRPZ3l6cUVBZWRBQTBjamc?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 -</a> (Google News: bitcoin, −0,98, 3× zdroje)\n• sentiment XRP −0,26 (36 zpráv za 24 h)\n• trend: cena 0,7713 $ pod 50h průměrem 0,7863 $ (−1,90 %)\n• RSI 14: 34\n• ATR 14 h: 0,0053 $ (0,68 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,7793 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7863 $.\n⏳ Platí do 17:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 34×, úspěšnost 44 %, průměr +0,08R\n🥈 Druhý nejlepší: SOL short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796999479
+   "updated_ts": 1796999479,
+   "invalid_reason": "RSI 27 je přeprodané",
+   "closed_ts": 1797000062,
+   "tracked": true,
+   "trade_id": 165
   }
  }
 }
