@@ -1,67 +1,5 @@
 {
  "articles": {
-  "9be0d95d9e2d6a51": {
-   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-   "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-   "summary": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
-   "published": 1796858640,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796859066,
-   "id": "9be0d95d9e2d6a51",
-   "score": -0.482,
-   "words": [
-    "down",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "103d989af1455e51": {
-   "title": "Texas has lost half of its $10 million Bitcoin investment - The Iola Register",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXVxdXBLbmttME1aVXhVYlVJWWplVDdKU1BNMzRZNnEwOU1zUEllSm9lYWE0WVdKc1kzdm84el9nb3A0RzlxQndyWlZOTWNBcG5DYXVGMU9PZ3NqbThYY1dRWmxuNl9IWkZJN1F2RHNpcUo1Zk8wSUJzanU5YkozZTZkemlrbUpTeXZIanlRRHFENXMtMVRDWlZldm5FSE9PWUhDamRFZw?oc=5",
-   "summary": "Texas has lost half of its $10 million Bitcoin investment The Iola Register",
-   "published": 1796858731,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796859066,
-   "id": "103d989af1455e51",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "5c6ced44dbeb0151": {
-   "title": "What Could $100 a Month Each in XRP, Dogecoin and Cardano Be Worth by 2030? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVHNJWU5kWXVMeF8tVUlObExmb092cTN0MDNDWlpERzd6aWotejJHcFdIVXFoQVcxb3hUTmJzUW9LbWM1Q1BqMkcxeU5uQS1KSEJoU1BGTTM4by02TS1oSWV3cHBlNjFOQ1lqSGRSbk4wTEVMaE9XUkxqZWNKSjRtRVdTWDVlOGlwTXk1Qkp0VWp2NXVST3VxMENrZHlnQ0NfOGdKZWF2T19iRW1QTWE2V0JJdEVrQmZKY3gxdGZOamVYOUtWZW1haEpKSQ?oc=5",
-   "summary": "What Could $100 a Month Each in XRP, Dogecoin and Cardano Be Worth by 2030? 24/7 Wall St.",
-   "published": 1796858820,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796859066,
-   "id": "5c6ced44dbeb0151",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "DOGE",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7c48a5e6cbe0f5bd": {
    "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
    "link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
@@ -122,23 +60,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "5f05d5fd4f8d6c41": {
-   "title": "The Fed is raising interest rates again. How does that impact demand for bank loans? - Marketplace.org",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGVLLVBSZkpJT0FZNHY4aFhPWkpHMi1USVBDd0ZLV1JkMThic0xnSGlRRXBROC1TNkZSMFg3ZzZDOV9jWW9xTVg1OU5aM3M1ZTk0U044bFBjTTRVc3YyZXE2LU5keURfcDhkRW9pR0pQaHliOHFrWXlUUG5xWlJ6WnNBZjlGZDUwMEFfbS1Nc3h6cjQ2M1NnTjFRdmF1Zw?oc=5",
-   "summary": "The Fed is raising interest rates again. How does that impact demand for bank loans? Marketplace.org",
-   "published": 1796859026,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796860254,
-   "id": "5f05d5fd4f8d6c41",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "57b690cc8d445f45": {
    "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
    "link": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/",
@@ -159,25 +80,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "79ac58e57102572b": {
-   "title": "Why Bitcoin Is Gaining Again - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XRV91bWhqdDRtamhzcEl4WDFONGFzb3JiNzc3UmNPWFdWZXNva0MxNVFhV0ZtTGxfdDEtV2tVNjRxZk9WbzZNeXBCNC1yM2FPS1FUdE1uc2R3dWROYk55dTdtTDJIVkxq?oc=5",
-   "summary": "Why Bitcoin Is Gaining Again Nasdaq",
-   "published": 1796858880,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796860891,
-   "id": "79ac58e57102572b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ea0cd2f42da07f37": {
    "title": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000 - 24/7 Wall St.",
@@ -214,43 +116,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57b8e738220832ab": {
-   "title": "Nvidia CEO Huang's salary cut to $1 a year - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
-   "summary": "Nvidia CEO Huang's salary cut to $1 a year Reuters",
-   "published": 1796858623,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796860891,
-   "id": "57b8e738220832ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7689eb163310f26": {
-   "title": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ2FySk1ELUpiWXRadlAzZ2p0YmdhWi11NE9CN242eWxNUkVYc2xBUHZpZXpPWi0yZlpEbW9NYWZ4N2FoWURuQ2p6T1VJNXAzYi1oLU9ldy1HM1MxUDNpUWZkazdiTmdWUzhsVTVnYzdtX0dYcGdqZjF4TGFOWW1uZUI0dlBTS0xrWEZCT1ZXemFvaVRVOGUwVE80SnRBZVo5R09tbDNEcXZCQlVFX3ExdHZFMDhLcTQxM0pwM0NONnYwZ0lzTDRlUU1JaVFFWW9XVTBSRU1ZZGpfNjBReGVKUGIyM2prbU5IT1lCQm85bVI?oc=5",
-   "summary": "Ethereum Is Rushing to Become Quantum-Resistant. Is It Now Ahead of Bitcoin? The Globe and Mail",
-   "published": 1796858518,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796861459,
-   "id": "b7689eb163310f26",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -295,23 +160,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e7f7e33a6cf7443f": {
-   "title": "U.S. SEC seeks to allow broker-dealers to custody crypto, sets new customer asset protection rule - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVHVkel9zM1kxdDRxQ0RpaUJJSC1QaHM5ZGQ4c1Ewajg2ck12UzZGdEQ5MjRJNWpCekNpM3kxcWRHTzVVZEdad2NKNlNBWGdfMnE0N1ZKV3V1MVUwTWdZOWJONGg5d0hDN25OTzhtUmZ4bUdDTU9xSlBaUC0wQlZZOUdtb09ObmNjTmppMFNIeHZqaTE3NWFmUHBJQ0VRc2hVZWpVZWVrOGs1LTR6UWJYLUotY3RKV2d1aTNZX2F0ZDVtczV2SGdPZTdxYzZNeXBOc1FfWmRGTQ?oc=5",
-   "summary": "U.S. SEC seeks to allow broker-dealers to custody crypto, sets new customer asset protection rule 디지털투데이",
-   "published": 1796858508,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796861459,
-   "id": "e7f7e33a6cf7443f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "23bd511db5412da0": {
    "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
    "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
@@ -321,25 +169,6 @@
    "kind": "krypto",
    "first_seen": 1796862057,
    "id": "23bd511db5412da0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b78459806a6e4e5a": {
-   "title": "Why Bitcoin Is Gaining Again - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGQ3Nkp2aDBhdmxLbXJ1NFhRSldyWHB3d2RZdUd2eVk1SUs1MkF1SHk1MzhHNzZBUWhnT0tzWHdySEpkMnM0N3NOdkctZGhSRGMxODFveW52WmE3QmNjQThBVmVfRFVKYmItVDEzeWdWY0gyYmdtQ1o3cVZtRWQ0eFBTal9rWmtPc2VjTkVFNjJOYUx4?oc=5",
-   "summary": "Why Bitcoin Is Gaining Again Yahoo Finance",
-   "published": 1796858882,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796862057,
-   "id": "b78459806a6e4e5a",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -366,25 +195,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ba53c1cbb1263bb6": {
-   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’ - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0RxSVd1VkswSDIxN1JLZ002cGo5Qk9tZEl2T05FMGp1SUNuS1VPdlpVZ095Y3JZQjRwMXpJTW8xR0tXcUJ5ZGFlQ0g4dWJxbG43WEY3amlTLWFUdkRhVXFOTTBCTk5fQkREajJTRGhjTTRybWZyRjQ3Z2pOQ2RaNHFubDNRQmpPMlBmUTJ0d2FwVFpMWnctMlE4RmZHTDRYdk1pU096YnZVdDdzMTZ3ck9aS1ZlN2l4SzdIM0dmOWtadG1lZ2JXODlhREdvX0VoLVB1Z2pDUEg5UldxV1p3Z1pSLTk?oc=5",
-   "summary": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’ MarketWatch",
-   "published": 1796858640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796862057,
-   "id": "ba53c1cbb1263bb6",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -463,27 +273,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "c890cd6e225e5d84": {
-   "title": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM - TMCnet",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1BWSUpKRjBtUGRrWm51ZS1xRkhuVkRKT3VDdGhhSVRYczhFRE1uUUpYSm5mLWtMVjlrUTl3SGdBVlBpaDJtN2lVbUs2RWJRVmsyY0txNUVQemQ4TC1TQ080Y01abTFZRHpXUjk0ejVERzJmSVFXMVJmZ05hYkFSSTh4YkV0Y1l3NThxVjhzdFdMMTJ3ZGpBbjY3YlhDWm9yX1doY05qMDdtS25rX1BzSHNKYUFSOTdWSHFr?oc=5",
-   "summary": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM TMCnet",
-   "published": 1796858703,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796863258,
-   "id": "c890cd6e225e5d84",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c4d0f51bbba9d5bf": {
    "title": "Nvidia dodged one crisis and exposed a potentially bigger one to its global business - Business Insider",
@@ -803,25 +592,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "43d5164ca6b4274c": {
-   "title": "Texas lost half of its $10 million Bitcoin investment - KABB",
-   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTEctMlpIQTdMUXhVX2s1N05yeDJseXdBTmFiVUlVdnpwMWhUaU9TdjFTSm5RVzJrUmJfTXFiRy1ETUh4dmVyV3Vyemt2TzF6bVhmaERMNzI4em5tUURnS0tKOG1vcW1LRU0xRGtaNjhrT3gtUGoyTjlydlcxTjF2bnBrYTJjenRmNHRjRWZkR1BxdDlRZWdjZjVjM3NnVnE2Zy1VU0xoV0s1VVBvX0wxRnlrNW9aQktRR1U4VnYyUUVGbkpZNHgxYzJsXzcxY3p0X2tXME5aX3JmMVBvY2hxVVI1dHZCUE9rbmx4YU5lZ2NpUkp1QkJQSGFjOW9MTUV0MTIyMWhVRWZsaXE4VUtnQ3BrMTJHSFd2eGhvbDhpeEJ2bHRYR0F5ZGQ1V0NFM1FLLWVyMlZmc0lVbXZ6NFQwVFU5cGNHZVJGZVowN0c4X0UtUQ?oc=5",
-   "summary": "Texas lost half of its $10 million Bitcoin investment KABB",
-   "published": 1796858775,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796865053,
-   "id": "43d5164ca6b4274c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "2a6b242e724cc33b": {
    "title": "Show this to someone next time they say $Bitcoin (BTC.CC)$ is over. - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQaExER2trMzF1bW41REhEUjB0SmJOR0hFQnhuSmxQeENWNGF6RFpyQlppSWhQYlJrNl9scXd5TG8xNjk0YlcyQXh0aXRpLXpETEgyM3h6RHVjY0ZNakMtbXRjQ0Y3TFd3RS1vZDl0S2tiMGk0dm0za0xSUFdWWUlseFZOUE1Na3ZTakxMcmNBa2R5YjhTMnZZM2diZnl0WUtDaEV1SEZjYUs2MDdSWWNVMWlWZ2xJQmhoMnZyOEJaem1JNlZ3dS1NTFJleW4tMGpwRjI1aUdGeG04VEpySWZ5ZVZIeXktSnpBRUhIYml6TEpJNllDLWN4Njk4WmNVcFFEYnhvcDNYaEMxT0VseG1yaXIta0hEUkJQODAtamZGRTBMN3Q4QUJqM2o0X2M5TGozcmF1QWtham9zcmFfb3hIRWlucDlwU01hejNfeVJ5UUFrTTZsSTZCNHBoTzBPWGRhM0QyZ3NTN1pwZ01kd3lVV2lQSEYzcnFtc3lVeVBPTmtQMXpfOEhkaUhRTQ?oc=5",
@@ -1087,25 +857,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "710e5bf9beb8a4f7": {
-   "title": "A look Trump's relationship with Nvidia and his personal financial gains - PBS",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2g2RE1hZ0hFWlA2NFZTT0Myc3Zpa3o2bjd0LWd5QWlCdmtWTmRhR2oydTdob2tPYTdEbFh5dkZfQXZVYU9zemdkcDdCUkNBUV80dko4QlRwbTNMbDlsUUYxdmg4N3F1RDU3SkR6VFBoajBna0pnQkJmVk8xUFNNVWNjWG52OUd0T2s0VzlKVVVOSWdiZDB5ZHI5cnlwbHVrRlVIQXFXUEI?oc=5",
-   "summary": "A look Trump's relationship with Nvidia and his personal financial gains PBS",
-   "published": 1796858738,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796866863,
-   "id": "710e5bf9beb8a4f7",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c48988c16d751635": {
    "title": "Colette Kress earned the equivalent of $77,000 per hour for her 11 days as interim Nvidia CEO - Business Insider",
@@ -38579,7 +38330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8386579c6fc4d87f": {
    "title": "Convert 5 OMR (Omani Rial) to BNB (Binance Coin) - Bybit",
@@ -40836,7 +40587,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "23a63f15a4542922": {
    "title": "Goldman Sachs Withdraws Bitcoin ETF Filing Before Fund Launch - Koin Bülteni",
@@ -41482,7 +41233,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6e9226bd541c5bde": {
    "title": "BNB Price (BNB - USD) price chart - Business Insider",
@@ -53399,7 +53150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1e693a58e73c9013": {
    "title": "Ficovich vs Andrade Da Silva - Coinbase",
@@ -54151,7 +53902,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4743d0796e0231c9": {
    "title": "Crypto News: Binance Launches Quantum Security Hub Ahead of 2027 - The Market Periodical",
@@ -54987,7 +54738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0f949695749475b9": {
    "title": "Crypto.com - Blockworks",
@@ -55953,6 +55704,120 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "dbd7d4cb8e801d8f": {
+   "title": "Could AI change the future of Bitcoin? Recent breakthroughs in AI are raising concerns whether AI will threaten encryption systems. While federal officials say there's no immediate threat, the concerns are adding to the uncertainty surrounding Bitcoin's recent s - LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHVrR3ZQeHNDc1VpZC1ROTJ5YTdObWFIOHFsUGFaS2tVWU15czJfbktxaV9HMmdXVU4wVWdOcHJTdE13WTdrUlg0MUtTQjFGVzRqVFFxZWFhSEx6VzBjZjY1ejZoczI2REVuZUhuRnpNUFltaUJIbDNtM3poaEUtRWVaMkZtZjMxWVFRNkRBMHBlQmVGSHJPX3RxTkV4R1RUYWZTdVpvWHpZaWt1bExBUUxadjF3WWwyOHByaTVIeUx6Mnc?oc=5",
+   "summary": "Could AI change the future of Bitcoin? Recent breakthroughs in AI are raising concerns whether AI will threaten encryption systems. While federal officials say there's no immediate threat, the concerns are adding to the uncertainty surrounding Bitcoin's recent s LinkedIn",
+   "published": 1797031228,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797031873,
+   "id": "dbd7d4cb8e801d8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af5e7224a96878f3": {
+   "title": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsQnEtWVR0ZGJEX3M1RjhXekNTVzdzOEJBdEZQd0thVUJ4UFA4VkJoekxYLWpNTldQY1E?oc=5",
+   "summary": "Crypto Prices, Charts and Cryptocurrency Market Cap | CoinCodex CoinCodex",
+   "published": 1797017404,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797031873,
+   "id": "af5e7224a96878f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "233df7b8c01ffe91": {
+   "title": "Convert 1 USD (United States Dollar) to ADA (Cardano) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAySzZjNWxHcGxGZjRneTBkb3hRaUdPR0NBekZoT09naldtSmxENm9BX1ItZ0hPWGtDN1JVR245VVByTXhyMi0yX1NWVU5JbTI3MTBMcHk0eEdQQQ?oc=5",
+   "summary": "Convert 1 USD (United States Dollar) to ADA (Cardano) Bybit",
+   "published": 1796947200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797031873,
+   "id": "233df7b8c01ffe91",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "51f497217056f8d4": {
+   "title": "Litecoin Bulls Take Control: LTC Rally Triggers $1.19M in Short Liquidations - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Q5anFwaU9zd3JNMGNGMHBSalFmdi1QeW1CMGZoZkhVeENIa1BqbE50M0ZMd2NsS1VXbzhTUl8yUkI0Um42MnRHaUxqbl9NX3I5UUg0ck5lNk9hT2Q4UEw3bG1CTEFKUWJGNF9mTWtHdFVzdndlazJKUVg1eVF1b2JuOFFfOFpYbjZfSllPVmJ3cUdjTndUVXViVWhqTDN6bzVObA?oc=5",
+   "summary": "Litecoin Bulls Take Control: LTC Rally Triggers $1.19M in Short Liquidations Crypto Economy",
+   "published": 1797031575,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797031873,
+   "id": "51f497217056f8d4",
+   "score": 0.0,
+   "words": [
+    "liquidations",
+    "rally"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f44e72723479234": {
+   "title": "Israel Faces Uncertainty Over Crypto Rules Under New Leadership - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSnlQTVBvSEdBN0V3S1BkR1FrUmQydVZwb1cwOGMtY3NyMGVORTFvUm5oQk9oTGtxQVBzcHFGSkE3YkM3V0JfMDlFRTJ2VlRoM09rMXhNdmc5ZmlhNURxcm9DX0xJTkljTkpsS0VwWTdpdWg1NVhsSTNsdUtKckFjLW5JU2tsRUYxaDBhRUJlZ184RUluQ3c?oc=5",
+   "summary": "Israel Faces Uncertainty Over Crypto Rules Under New Leadership Crypto Economy",
+   "published": 1797015545,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797031873,
+   "id": "2f44e72723479234",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a83d640726ecff45": {
+   "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaWhPTWxzMlFtRXNqX3JHUDFkR1BacGpia3VoWnlhblRrSWh5blFZYkVTc1dsdkFqOHNQTmNfcmFvNlRBdmhLM2JzRUZ1aTRVMDZfNDJCemd4NFVYT0NfQllpWEJFeTd5LWZDWk1lU2pscjBmV3ZuaVNFc3VmemtuMnQxQmFpODVZUmVpVFBBWUJZV1F0czRnTzlIVXYtV0hKblJCYTlwQ0cxbVE0bmo2cUdjQ1BIUUN4cXFXNm52bjZyWTUweG16M1VpY21tUHFPQzNJbmZYRm5Rby1IUDVXN25ERTBPM2pGNUN3dlZ2UFR2QQ?oc=5",
+   "summary": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages TradingView",
+   "published": 1797030595,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797031873,
+   "id": "a83d640726ecff45",
+   "score": -0.978,
+   "words": [
+    "rate hike",
+    "slump"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
