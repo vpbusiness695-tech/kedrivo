@@ -16,15 +16,15 @@
    "risk_usd": 19.89,
    "notional": 1597.93,
    "entry_ts": 1796936488,
-   "checked": 1796958087,
+   "checked": 1796958657,
    "reason": "„Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com“; sentiment BTC −0,21 (131 zpráv za 24 h); trend: cena 47 278 $ pod 50h průměrem 48 583 $; RSI 14: 34",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 13.23,
-   "unrealized": 25.0,
-   "last_price": 46485.0,
+   "unrealized": 22.6,
+   "last_price": 46627.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1796958087,
+   "checked": 1796958657,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.08,
-   "last_price": 0.775,
+   "unrealized": 7.83,
+   "last_price": 0.777,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -129,15 +129,15 @@
    "risk_usd": 9.97,
    "notional": 804.11,
    "entry_ts": 1796953869,
-   "checked": 1796958087,
+   "checked": 1796958657,
    "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 7.11,
-   "last_price": 0.0469,
+   "unrealized": 4.4,
+   "last_price": 0.04706,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -169,6 +169,62 @@
     }
    },
    "base_risk_usd": 9.97
+  },
+  {
+   "id": 49,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 36.25,
+   "sl": 35.77362532524812,
+   "sl_initial": 35.77362532524812,
+   "tp1": 36.96456201212782,
+   "tp2": 37.20274934950376,
+   "tp": 37.20274934950376,
+   "qty": 37.856743862776554,
+   "qty_open": 37.856743862776554,
+   "risk_usd": 19.94,
+   "notional": 1372.31,
+   "entry_ts": 1796958657,
+   "checked": 1796958657,
+   "reason": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,40 (5 zpráv za 24 h); trend: cena 36,25 $ nad 50h průměrem 35,82 $; RSI 14: 56",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.96,
+   "last_price": 36.25,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo",
+   "fees": 0.686153,
+   "slippage": 0.274461,
+   "funding": 0.0,
+   "funding_ts": 1796958657,
+   "trailing": false,
+   "atr": 0.31758311650125454,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.94
   }
  ],
  "closed": [
@@ -3825,14 +3881,14 @@
   ],
   [
    1796958087,
-   2036.45
+   2028.13
   ]
  ],
- "next_id": 49,
+ "next_id": 50,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796957466,
-  2018.91
+  1796958657,
+  2028.13
  ]
 }
