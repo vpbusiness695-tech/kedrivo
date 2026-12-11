@@ -16,15 +16,15 @@
    "risk_usd": 19.89,
    "notional": 1597.93,
    "entry_ts": 1796936488,
-   "checked": 1796947861,
+   "checked": 1796948454,
    "reason": "„Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com“; sentiment BTC −0,21 (131 zpráv za 24 h); trend: cena 47 278 $ pod 50h průměrem 48 583 $; RSI 14: 34",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 13.85,
-   "last_price": 46836.4,
+   "unrealized": 11.82,
+   "last_price": 46896.4,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 9.94,
    "notional": 822.09,
    "entry_ts": 1796936488,
-   "checked": 1796947861,
+   "checked": 1796948454,
    "reason": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,11 (52 zpráv za 24 h); trend: cena 1 462 $ pod 50h průměrem 1 479 $; RSI 14: 44",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.59,
-   "unrealized": 10.04,
-   "last_price": 1446.95,
+   "unrealized": 9.22,
+   "last_price": 1449.86,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -3694,14 +3694,14 @@
   ],
   [
    1796946063,
-   2012.69
+   2009.84
   ]
  ],
  "next_id": 47,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1796947861,
-  2012.69
+  1796948454,
+  2009.84
  ]
 }

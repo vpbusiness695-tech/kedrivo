@@ -17335,11 +17335,11 @@
   "157": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 70,
+   "quality": 71,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 14.5,
-    "RSI": 5.2,
+    "RSI": 6.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -17360,12 +17360,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ETH −0,08 (52 zpráv za 24 h)",
-    "trend: cena 1 448 $ pod 50h průměrem 1 473 $ (−1,72 %)",
-    "RSI 14: 34",
-    "ATR 14 h: 10,07 $ (0,70 %)",
+    "trend: cena 1 449 $ pod 50h průměrem 1 472 $ (−1,52 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 10,12 $ (0,70 %)",
     "riziko trhu: 🟡 Střední (39/100)"
    ],
-   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,08 (52 zpráv za 24 h); trend: cena 1 448 $ pod 50h průměrem 1 473 $; RSI 14: 34",
+   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment ETH −0,08 (52 zpráv za 24 h); trend: cena 1 449 $ pod 50h průměrem 1 472 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
@@ -17384,7 +17384,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 467 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 475 $.",
    "ts": 1796936488,
-   "valid_until": 1796955061,
+   "valid_until": 1796955654,
    "paper": true,
    "trend_ok": true,
    "sma50": 1475.4270000000001,
@@ -17432,7 +17432,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1630.67
+    "notional_after": 1624.34
    },
    "id": "157",
    "status": "novy",
@@ -17440,7 +17440,7 @@
    "messages": [
     2768
    ],
-   "checked_ts": 1796947861,
+   "checked_ts": 1796948454,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 15\n\nVstup: <b>1 462 $</b>\nStop-loss: <b>1 477 $</b> (1,5 × ATR)\nCíl 1: <b>1 438 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 430 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 1,08883 ETH ≈ 1 591,66 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjVzT1hnOFhSdlluTHZvdElYWkhNYU5ObGN3c1pZRnY5Y3NQSG1ySDdKSjVBaHo1ckZrVFMySlZEckpTZ25ldFdFcV9QX0ZYSnBTTkNIMWlOaUhtMFRwZ1MtZHlxdFg2cEJxX1VURWtodWhsWUE3LTZId3YwZDFzSEpSUEg3VVZRSUtqd3pmS1JUekpOQTRzYWppdDNHZ1pJOHgweU40b3ZwUU5ldGNVTVBn?oc=5\">Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper</a> (Google News: ethereum, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjVLUTU4ZzliUGFuaVE2TlJfSDVMcnJfZ1BicDhURm5td2VvV1RRVHU1ZUtSYTBLaXo5aTVoMUhZU3ZLVnF6Z3FKeGtTVTBobGdsZHgtVk1sMW54YVY5WTZ4LW5MZnlCS180YzFFSWF6MEV2WjR2bV9CWi1rdU5DQ0JWV3Z4dTlONldpaVdEbjZueEtvQkY1dFNEWG5nOXZyaUVUTXhRajhlNlZ6YkJEUUJKY19zbnZsdzZuY2Znb2JVd0xlRzRFYVM4MzBFdw?oc=5\">Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com</a> (Google News: XRP, −0,72, 3× zdroje)\n• sentiment ETH −0,09 (53 zpráv za 24 h)\n• trend: cena 1 462 $ pod 50h průměrem 1 478 $ (−1,10 %)\n• RSI 14: 43\n• ATR 14 h: 10,45 $ (0,71 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 477 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 478 $.\n⏳ Platí do 00:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 31×, úspěšnost 39 %, průměr −0,02R\n🥈 Druhý nejlepší: BTC short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1796943058
   },
@@ -18131,11 +18131,11 @@
   "164": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 77,
+   "quality": 78,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 26.2,
-    "RSI": 1.2,
+    "RSI": 1.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -18156,12 +18156,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment BTC −0,28 (128 zpráv za 24 h)",
-    "trend: cena 46 854 $ pod 50h průměrem 48 185 $ (−2,76 %)",
-    "RSI 14: 30",
+    "trend: cena 46 894 $ pod 50h průměrem 48 186 $ (−2,68 %)",
+    "RSI 14: 31",
     "ATR 14 h: 347,36 $ (0,74 %)",
     "riziko trhu: 🟡 Střední (39/100)"
    ],
-   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment BTC −0,28 (128 zpráv za 24 h); trend: cena 46 854 $ pod 50h průměrem 48 185 $; RSI 14: 30",
+   "reason_short": "„Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get?“; sentiment BTC −0,28 (128 zpráv za 24 h); trend: cena 46 894 $ pod 50h průměrem 48 186 $; RSI 14: 31",
    "news": [
     {
      "title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
@@ -18180,7 +18180,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 375 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 185 $.",
    "ts": 1796947861,
-   "valid_until": 1796955061,
+   "valid_until": 1796955654,
    "paper": true,
    "trend_ok": true,
    "sma50": 48185.316,
@@ -18228,13 +18228,13 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1540.65
+    "notional_after": 1541.82
    },
    "id": "164",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1796947861
+   "checked_ts": 1796948454
   }
  }
 }

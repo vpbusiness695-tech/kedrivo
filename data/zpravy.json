@@ -1,24 +1,5 @@
 {
  "articles": {
-  "feed55e5a5297020": {
-   "title": "Bitcoin: The Whales Have Arrived - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TemNLVzhVVFl0a0N2RkpzQko0ZFAySWd4QVRId1lXWS1FUjBTYzY3cnRsdUZQdHY5dHU0Rm9sMEFGVTRVSU9BUzI2MTlGYVRRWTBNeWVvVFJYMkFidmx3UUtOY3NaMEtNbFI0YnBYMDQ1N2dI?oc=5",
-   "summary": "Bitcoin: The Whales Have Arrived Bitcoin Magazine",
-   "published": 1796775376,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796775655,
-   "id": "feed55e5a5297020",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0dbe5ce0f9bcc9d9": {
    "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
    "link": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports",
@@ -76,25 +57,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "15627fe90380ab1f": {
-   "title": "What Would Stellar Be Worth at Dogecoin’s Market Cap? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEozTlJ2SmdxRmFXcnZSYWwzNUpPbThWSmRIb0E1NU5GOWdoa2JsTmdRMVh4dWR6QTNKbTloZ3lvZ1dRRFEtT01WZWUzcWp4SkltU0lQTzZha2xtckRiUVBSOFkyZXhfZE04NGZ2LVNreHNiTFdLV2RVdTZ3T25oTXQ1N0ZxdUVmOXJCRnFDbUptR2lTQXdsVVBJWWt5Q21tVzNiNmpsNGwydHVEN3k4?oc=5",
-   "summary": "What Would Stellar Be Worth at Dogecoin’s Market Cap? 24/7 Wall St.",
-   "published": 1796775540,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796776149,
-   "id": "15627fe90380ab1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0626dc30516bce7c": {
    "title": "Former Trump Treasury officials clash over expected Fed rate hike - Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HYUFDQ01HTkRDancyNWlBdFFkWk9HMFBaTzZydmdXanRKNWkyY0tjQ1AzYVVFSkdlSnFCVnpidWEtLWxOTXJlSVBUN0xKMGVMME12TmtGYmtDT0E?oc=5",
@@ -113,46 +75,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "d3b5288bc7a8e89a": {
-   "title": "Dogecoin has no official spokesperson or controller; quantum-resistance shift to be driven by open development - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZW1UaHRyc0JtUUJNdXVBa29SQVBhUi1pQzJjS2ZGVE9BQ2NSUWRhSFJuc3lrSURQQWp4YTR2NjFNYU1fM3hZbzZzS3dCcTdieUhEYThEb3JZalgwYnNvYVI3SUpvU1JPSzcyaU5LeDN3d1hJVTlreTR3bHVLdHh3NnJoWVVyRkZrM0h2ZmVYbEZwb0I4eHBSWXIwVS11TnhCRWtnYS1HdWRsOUkwMExBOWtLbVlNZ0o2dzVDRW9VeThIWERSQ3JGUThlcERPQ2dVVklSclhacENjQ3ZXTEczZFoxLWp0T2FpR244?oc=5",
-   "summary": "Dogecoin has no official spokesperson or controller; quantum-resistance shift to be driven by open development 디지털투데이",
-   "published": 1796775117,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796776857,
-   "id": "d3b5288bc7a8e89a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2a92052c292e234": {
-   "title": "DogeCoin Coin Price Prediction: What Zero ETF Inflows Mean Over the Next 14 Days - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSG5GZkx1Y3A5ck4wOE1Zel9ycEJaNUowSnFrcHphOVNka01GaUNtT2JCTG5lRWJNMUszX3o5dGpXXzR0YU1UazdKbWdSUjlobXZsV3JiWDMyNGpmR0JUVHBHcmZ0QTVzY3lnQmQwT3ZaZjFQT1FfTExLcjBjZW1OS1dkVU9wUThmQzNYVDk2N3oybC1TX0J5SmY2cC1pbUU?oc=5",
-   "summary": "DogeCoin Coin Price Prediction: What Zero ETF Inflows Mean Over the Next 14 Days openPR.com",
-   "published": 1796775395,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796776857,
-   "id": "e2a92052c292e234",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "f30d5d9751642ac6": {
    "title": "SEC closed inquiry into Trump-linked crypto venture - grafa.com",
@@ -663,28 +585,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fb9829a70db19e83": {
-   "title": "Bitcoin was bearish coming into this year, still bullish long term: VanEck CEO - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETm1vUnl4Slc1TTFsRE9BdnZadjlVbWxNcnU0bjFEbWxDallYMTNIX0QwMW9GVlpGY2JQYWF0aEtlM1laNERha0ZTZVloUmo3RnZYLTBQZFI4bWs?oc=5",
-   "summary": "Bitcoin was bearish coming into this year, still bullish long term: VanEck CEO Fox Business",
-   "published": 1796775463,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796781057,
-   "id": "fb9829a70db19e83",
-   "score": 0.0,
-   "words": [
-    "bearish",
-    "bullish"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -2908,25 +2808,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "c75d643719c4f5d1": {
-   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSUNGLWlKSHgtd1BtcHdNcl92ZnhGRUlFLUc5b2c0dll5V015Z0NFUUxpVURfa2FHTHpueUZpbnY4NTVtRjNCZXMzRy1Ja08y?oc=5",
-   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
-   "published": 1796775242,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796793663,
-   "id": "c75d643719c4f5d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -11172,23 +11053,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "862c7fde533eaac9": {
-   "title": "S&P 500 First: Wall Street Firm Moves Its Own Shares to Blockchain - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTl2MjUxTzVLV3hRZ2hkYjNHeTBiUk8yakt5Nk9oYThmUU14dlZrNTVMdk82SG9BZS10RmtaUlQ4bXRDZElCNUI3MWVKNlc1NV85MzFJdFJYSF9oMGFXSzFmTlJfaU1RRmRmSWl0LXRjUGFzRVBSVFJ0QTFWSkJaYXdKNHExNGZvUXFWel8xSUZfN1NNMmZFSkh3Tk9pLW5WczhnOUdB?oc=5",
-   "summary": "S&P 500 First: Wall Street Firm Moves Its Own Shares to Blockchain Koin Bülteni",
-   "published": 1796775624,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796819472,
-   "id": "862c7fde533eaac9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9fc092c9c5c618d4": {
    "title": "NVIDIA Stock Is Falling Wednesday: What's Going On? - TradingView",
@@ -32241,7 +32105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e95b0ffc5772bbd2": {
    "title": "Datavault Sues Biconomy Over $53M Bitcoin Freeze - Law360",
@@ -34149,7 +34013,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "12b6a55dc76e5147": {
    "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days - Bitcoin Magazine",
@@ -47653,7 +47517,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "53695005bcb4e745": {
    "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom - Yahoo Finance",
@@ -58703,7 +58567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fc923184119df15f": {
    "title": "Weiss Ratings identifies eight repeat-performing crypto tokens, spotlights Solana, BNB and Tron - Traders Union",
@@ -58822,7 +58686,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5822f4889d722ab0": {
    "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle - Investor's Business Daily",
@@ -60345,6 +60209,248 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 2
+  },
+  "444c26c38a530467": {
+   "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+   "published": 1796947907,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "444c26c38a530467",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ae8e05a96dd017d": {
+   "title": "Texas lost half of its $10 million Bitcoin investment - KVUE",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVW1EU3JqS09kMXMwbEtVMTByMU5QVDBzM0YyXzNaNTdDUU5kbkpQNTdsZ3RjZjhZeWdIWkQxaHhBWHJrM3ZudzFNN1JWcURuc0oxLU9wRW1scmFidzlncW0yUzRVenBLS0pOT2l0NmJja2N6MXpJcFl6WlJKbk5LVFgwR25YNXN2bkJEZk9BT0o4YUZGR2p3N01lV2xpRXplWUdfc0FzcDJhVlFYTTcyRTZXenYyc2oxd05BekdFZGgxN20wZm5Uak50dTV3cW1tZHVn?oc=5",
+   "summary": "Texas lost half of its $10 million Bitcoin investment KVUE",
+   "published": 1796948200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "2ae8e05a96dd017d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9f12a48375e20af7": {
+   "title": "Quantum computers could crack bitcoin in just 21 seconds, Google says - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDVPc3NTVUlWamRKZHhQbUtRYUt1TmtCZzNrUkRIdlo3Q3dCdUZ0TFBUUmt2N21wN1FFczBhLWpCQmVacDBZLTV0dklMSHE2b0JFekNiVHo3UFVUbjREajktX3c2NDZ6aHZ6NGtoeTFXQW9HTWI4VWN4OTBtU1BmM2RIaFdwdE0wRnd3U1A0N0Q?oc=5",
+   "summary": "Quantum computers could crack bitcoin in just 21 seconds, Google says The Independent",
+   "published": 1796923980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "9f12a48375e20af7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75b08a6a08e80a24": {
+   "title": "Solana (SOL) falls 5.13% over 21-hour window to 11 December 2026 - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTROTFhXaWNnS1E1VUZocVNCQUdVbTdGZmdVS0VhaDREUFZFanNHd29uVzZYdjY5WTg5eW90U0V1Y0VOTG1vc1UyTXpmc2hsX29yZTZCWGJlWG1JY2o1V3V5Vk9BaDljOF9yeWdTeFpIOW91WUFkcTNMaTIzQVpIZGhFWGRQcUZh?oc=5",
+   "summary": "Solana (SOL) falls 5.13% over 21-hour window to 11 December 2026 Global Banking & Finance Review",
+   "published": 1796947881,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "75b08a6a08e80a24",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9a57e30854348d4": {
+   "title": "Solana Scores Another MoneyGram Win - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWVZ2VWxtSklZNFlLYUIyZF80WWhNNEE0UV9sZjZPNEpCQzhlNWloVzIwRUllYXBRZXBYOG9SQW1aRDNJZC1OOUhfamxpWWtuWW9CUUw0Q01lSEtjSFNUUnVuWlYtdW0xc2d1M0ZFeGxjdHBDMm1qWV82c2ctbV9PcnNDN1UzQUNEMmVBWG1MUlJLT2lQSC03Ng?oc=5",
+   "summary": "Solana Scores Another MoneyGram Win TradingView",
+   "published": 1796938294,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "f9a57e30854348d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fad5c7f7c3ca80f4": {
+   "title": "Binance Academy Bitcoin Page: Complete Quiz to Earn BTC Rewards This December 2026! - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWjRQQk9vMFZtN1NJaDVUYV9qVFVvY3REU3puNDVOV1NZTzJQWFpINkdzV3I4MWpsaWIyTGxfZHpNQ3ZZZHBhblBhWGxiR2RFN2dkbFpFQ0V3YXRRSGVqbWc4eVZLU2JSd09aS3Y0ZHF4c2R6dTZXMkRkd3lqTjl2VU9TZ0xiWXc?oc=5",
+   "summary": "Binance Academy Bitcoin Page: Complete Quiz to Earn BTC Rewards This December 2026! Binance",
+   "published": 1796948354,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "fad5c7f7c3ca80f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6fc9a4ea6759679": {
+   "title": "Coinbase accelerates crypto wallet quantum security upgrades - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0laYmYxY3dMNV9sNGZ5d2cwNVQxZ1RhRUhXUTRNb0NkNmVjTDNTZm0yMWJ4NkF5T0thbDN0dE94ZnU4T25TUlh3blFka04zZHlfaHU2SzB3WHkwNktJODN1bm5ZWWlZVk1HVDFQejliekFaQmxZZENQakVsb1FzRzFxSTROb2VMQ1FwVGVNbmlVM2dG?oc=5",
+   "summary": "Coinbase accelerates crypto wallet quantum security upgrades grafa.com",
+   "published": 1796948217,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "c6fc9a4ea6759679",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e88e356bfe57562": {
+   "title": "Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwMkFxRDNJY0ItQzdkRWdVWG5BTmVhcW0tWTJ5QXhjV2xYNGR6SWhqU25QSUJJWjVCRUpTWWpCTEJVNW1QbW9pd1ZZUlJjY1ZZRGJORGNNTlZoUQ?oc=5",
+   "summary": "Dogecoin Extends Record Bear Market After Fed Rate Hike www.tokenpost.com",
+   "published": 1796946744,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "9e88e356bfe57562",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "record"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "94fc5d6912ac2e0e": {
+   "title": "Cardano Proposal Sets 520M ADA Treasury Limit for 2027 - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTZqbFd6Vmg3MWEzdkFBZV9UN2J6alVJZkQ3VnhQV1VKOWoyMTJLWjJMVlhwYWhiaWEyOXlvN280R1oxVkdnblk1MWp5Z1UwaC1RcGhiLXRZVFFYMm1yUHdGMVhJTU85LXAyMTJkamZHbUNheGRfMl9yWWRKTG5nNm9WdFAxV3pHY3c?oc=5",
+   "summary": "Cardano Proposal Sets 520M ADA Treasury Limit for 2027 Crypto Economy",
+   "published": 1796947258,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796948454,
+   "id": "94fc5d6912ac2e0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "222a7eabb7c62663": {
+   "title": "U.S. regulators accelerate crypto rule overhaul, starting with stablecoins and 401(k) plans - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOGhpRTZlUld5clp2bTVrajVKczUxREpHTnZDTjNHdERtWTRjd1NVVXlBV0IyX2lMblB5NW9uUGViOERYY3pZZ3NoNXZ4eUY3WExkeGtIc0hsV3RYVHZDZUVzNHZvc0pYMjdYZjAwczd5VnVPX0g2Wlc2ZWYzYjA5NHd0T09rRlktYTRzaWx1MEJWeFBwR0QwVzRRNTMwOVJmMlhTQk9zV1Z3bTBRZWU3UFRDSnhqMTJMSXd5Uml3a29qNzVtUjVyVHJwdXY?oc=5",
+   "summary": "U.S. regulators accelerate crypto rule overhaul, starting with stablecoins and 401(k) plans 디지털투데이",
+   "published": 1796946177,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796948454,
+   "id": "222a7eabb7c62663",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b040f49cdcf0c65": {
+   "title": "SEC, CFTC, Banking Agencies Push 2027 Crypto Rulebooks After Congress Passes No 2026 Law - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObDZhbnQxRHQyT0FIYTRIaF9UVGlkdUdncW1Gdm1XeUtaZjJHWUFoeHBtcUhRbHF0QlVLcWhhTmpWWllTbDhmWUpRTFRSLXo4bnFmMEprWllKcFRiSUhPcHNWeXZQRGlhRHhnZUNPOF9VZElnRkxxR0VNc3F5TnExT1htWkx3ZWM0ellOMnJQMDRDSVFsT005dm9OSHhwb1BEUVhzVEpZRk5YWkhxYkNlb2RMXzMyNmUtenpqdTREYml1aTI0?oc=5",
+   "summary": "SEC, CFTC, Banking Agencies Push 2027 Crypto Rulebooks After Congress Passes No 2026 Law OneBullEx",
+   "published": 1796934886,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796948454,
+   "id": "3b040f49cdcf0c65",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17262be6f800d862": {
+   "title": "Colette Kress gets $20 million for 11 days as Nvidia CEO. Tim Teter gets $15 million more to stay - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNko4UVk1aE9SM1lDUVBCXzMwSGZoQndSNEdKdExqaEtLSTB6SHVEUHl3V0IyX09mTElLMnVDZndoN0x6Tld4M2dybWxxdjhPYlB2dGZaWGxDRk5KR0lQWlBVZGVDdXc3MngxZXhJbWh2TE1yNVE4OUJseTI4bVNVYUZzejdSTU54Rm5hZWdVYjctbjZBWnpGTHdPTkJoaUlTVTFQUjhn?oc=5",
+   "summary": "Colette Kress gets $20 million for 11 days as Nvidia CEO. Tim Teter gets $15 million more to stay Fortune",
+   "published": 1796941620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796948454,
+   "id": "17262be6f800d862",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8be85d57a53b8a93": {
+   "title": "Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcEE0OFByWW9NRFpWTkJ2S2lGMzJvaTlaN0R5MUhvdkFuUG9mQVllRWFlYnVobzRVZEpVSEFkTEJBV3JCUXI3aGdYR2cxaDE1RjJIZWVEeVNQU3EtT3lYVjRuZ1RyUDkyM3VqRENXamNSMmlLSlpIOFRtbDBqUS1IaDNHSmlKWXoxd3VUYWpJMXhzbHBHRGN3LVdRZEk5V2g4a1YtVm9rcnU3YXZuU3hnWC0zOGdVNmY3emFMS2hsWi1qVnVzM1dYeHB5UEw1Rk1T?oc=5",
+   "summary": "Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027 TradingView",
+   "published": 1796942066,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796948454,
+   "id": "8be85d57a53b8a93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
   }
  }
