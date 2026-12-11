@@ -1,26 +1,5 @@
 {
  "articles": {
-  "edf2e02b353a8989": {
-   "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
-   "link": "https://bitcoinist.com/gamestop-bitcoin-sale/",
-   "summary": "GameStop has exited its entire Bitcoin position after selling 3,858 BTC for $328.7 million, nearly 20% below its original average purchase price.",
-   "published": 1796792038,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796792495,
-   "id": "edf2e02b353a8989",
-   "score": 0.149,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1bff7f911dacca08": {
    "title": "Tokenized bonds could trade around the clock in Britain while their payments still have to wait",
    "link": "https://cryptoslate.com/tokenized-bonds-could-trade-around-the-clock-in-britain-while-their-payments-still-have-to-wait/",
@@ -439,27 +418,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "41c67d0015aaf887": {
-   "title": "REALITY CHECK | GameStop Exits Entire Bitcoin Treasury, Sells Holdings at Nearly 20% Loss - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOQTN6UmM5U3JhVHpzQUtrNEZIeUZJem5DdVY2NHdkR0kzOVd1ay0yUm5uY2JnVV9FMkQwenNTM3ZMUlJRSUZzaTlzYW9xMzB4RERFOFBoZDRaWVA5WE5Dblk4YUN4ZkRSWUxQblkyUVpxX09jelM4?oc=5",
-   "summary": "REALITY CHECK | GameStop Exits Entire Bitcoin Treasury, Sells Holdings at Nearly 20% Loss BitKE",
-   "published": 1796792459,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796795459,
-   "id": "41c67d0015aaf887",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "2d4a8ad5051e452f": {
@@ -1865,23 +1823,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "c44bc9a6db4d2b28": {
-   "title": "Costco Tokenized bStocks Price (COSTB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PODlTdHZoOVNIVzltaHJkUGFVZ29Welg1d0I2WGRSTXJDVjgtSWZlOTdCdWVoUkZMb1Fsa1ZnVERvM1ZrbG9hT0FUOTd3Z2htaW9qZFJ3dU1hMGZRVWhhOXZPbThJQ1FDbE9URQ?oc=5",
-   "summary": "Costco Tokenized bStocks Price (COSTB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796792080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796802056,
-   "id": "c44bc9a6db4d2b28",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "a3baade08646a0bb": {
    "title": "Dogecoin futures open interest on OKX fell 36% in a week as DOGE traded at $0.0481 ahead of the Fed decision. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVFEYjM4MkNwN2dEUWFNblZjdTZEOGZJU1UtUnRpX3JvcnZ3N25QR19NV2Z2dWRrNm51Z3M2a3JCOC1KUDJLbFZaSUNHZXpib0F0SV9iRlZpYlpKOTdVTlRNWXJjcmZlbEdobm45d3MxZzhIcUlxQjV3LUtad3RkQmswakd2STdxZTRiUg?oc=5",
@@ -2279,27 +2220,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3477ba6c9ff1b72d": {
-   "title": "BNB Price Eyes $460 Recovery: 3 Signals To Watch - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOGRPQ09kaDF0Y1M2X3NBR1ZrbG9iSWlNR1ZFMWo1UHNIOWFISzBRelUwZHlwTFBLckRMbEZGeDBfamh2TTFjbDBsMlRUT0RIMU5BbTVkQ0pYNGdURG53U2M4ZXVycm12VkV1RGFDVElhNGxn?oc=5",
-   "summary": "BNB Price Eyes $460 Recovery: 3 Signals To Watch TronWeekly",
-   "published": 1796792400,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796803859,
-   "id": "3477ba6c9ff1b72d",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -7104,27 +7024,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a077df736d01067e": {
-   "title": "50 Bitcoin Moved After 17 Years, Stirring Up a $21 Million Satoshi Bet - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHdpQTZJVnBnMDhhMjdkU0U3RHJvckFmdEwtdnlBUnJXb29wS1ZoSTlsSk03WHRjYlllX2VZelFRbGZUbVgtNzBQNHZra0o3OU1lMWR1Nkh5RW5MMlNHVVVvMm9UbkRPczlMV3J6elpkYURVUTREQ0dETUltck82R3NfN3ROdENUWUh3THdfOXpDdWN4MU10ZTBzS1FIWXgzQUtzMmg2LWRBeXc?oc=5",
-   "summary": "50 Bitcoin Moved After 17 Years, Stirring Up a $21 Million Satoshi Bet Koin Bülteni",
-   "published": 1796791871,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796818260,
-   "id": "a077df736d01067e",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -35674,7 +35573,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -38308,7 +38207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -48833,7 +48732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -57612,7 +57511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "9a9cac8c35b4f536": {
    "title": "Strike To Supercharge Liquidity! Frederik: \"I Remain Positive About The Future Of Cardano And $ADA.\" - Howl.Link",
@@ -58857,7 +58756,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "a24dbbfa3a42b108": {
    "title": "Circle Internet Group Tokenized bStocks Price (CRCLB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -59156,7 +59055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "f29087f144482af2": {
    "title": "Clear Street Selected to Clear NYSE-Affiliated Tokenized Stock Trades on Avalanche - CoinIdol",
@@ -59796,6 +59695,49 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "d9384cd10b671bc0": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOa19KM1VWQ3hCVGE1RGs3TTUxVXBzLUlQcDB1TExJckZseWtEV3J6NXJRNFdHa2F1cUJCQk5WRTI1dWJ2dl9LbHp6SmFJS2dXNG83ejBaMk5sc0RwSVdPWl84WXF1Zi1MQzR3a1lfTkdvRkNtbk55bXNONEdsZXRidUVyQ1Z3Vm1McVBtcG5DRTlZLXRSNmxlZXNMbGxyVjZvTFBaNnBYYW5zMER0bFJ2cm1tbGhmVVFPQlJDLW1lZlRCdkNGZ1BMclJnMTVSdFQxbk80VXdWSHhHSEpnbWRMLUNUZGQxWXBydGk1UlUzNA?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds www.tmgm.com",
+   "published": 1796879138,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796965284,
+   "id": "d9384cd10b671bc0",
+   "score": 0.678,
+   "words": [
+    "rise",
+    "strong"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7107e262c4ce4a5c": {
+   "title": "Jim Cramer Says Aggression Will Crush Investors After Fed Rate Hike - Invesco QQQ Trust, Series 1 (NASDAQ - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTGhqWFBkUTZqMFY5MGpaZENQTC1iTDJ2dWdPdHZUMFJ5R2RyUzVtSlhTUmJ2YzhraUlYSEN3azNzeE94WnhpOUh1SlBPZUpHTktBVlNWV3Z1Umh2WFJhQkM3cXpOV0RJbHc3VGdqcjJzNHpmZU5WVUdKQW1FWmVCMEQ4R09mcUxWYTFQQklKMlQyZ3c2VTg1SUh1MmJzNHNPbFE0bXFmTDVKaXBFT1ExMTNxS1BNLTdHb1UtZXF3SVg?oc=5",
+   "summary": "Jim Cramer Says Aggression Will Crush Investors After Fed Rate Hike - Invesco QQQ Trust, Series 1 (NASDAQ Benzinga",
+   "published": 1796963613,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796965284,
+   "id": "7107e262c4ce4a5c",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
