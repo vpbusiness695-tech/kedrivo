@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 52,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 45955,
-   "sl": 46492.25022804895,
-   "sl_initial": 46492.25022804895,
-   "tp1": 45149.12465792657,
-   "tp2": 44880.4995439021,
-   "tp": 44880.4995439021,
-   "qty": 0.034343289515833715,
-   "qty_open": 0.034343289515833715,
-   "risk_usd": 20.67,
-   "notional": 1578.25,
-   "entry_ts": 1797002465,
-   "checked": 1797003078,
-   "reason": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,35 (139 zpráv za 24 h); trend: cena 45 955 $ pod 50h průměrem 47 005 $; RSI 14: 31",
-   "quality": 82,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -10.64,
-   "last_price": 46232.6,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance",
-   "fees": 0.789123,
-   "slippage": 0.315649,
-   "funding": 0.0,
-   "funding_ts": 1797002465,
-   "trailing": false,
-   "atr": 358.1668186993003,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 20.67
-  },
-  {
    "id": 53,
    "coin": "DOGE",
    "direction": "short",
@@ -72,15 +16,15 @@
    "risk_usd": 10.34,
    "notional": 778.35,
    "entry_ts": 1797003078,
-   "checked": 1797003078,
+   "checked": 1797003667,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment DOGE −0,32 (12 zpráv za 24 h); trend: cena 0,0463 $ pod 50h průměrem 0,0473 $; RSI 14: 33",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.54,
-   "last_price": 0.04629051,
+   "unrealized": -5.58,
+   "last_price": 0.04659,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -112,6 +56,62 @@
     }
    },
    "base_risk_usd": 10.34
+  },
+  {
+   "id": 54,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.764714,
+   "sl": 0.7725645074807425,
+   "sl_initial": 0.7725645074807425,
+   "tp1": 0.7529382387788862,
+   "tp2": 0.749012985038515,
+   "tp": 0.749012985038515,
+   "qty": 1146.3880097039091,
+   "qty_open": 1146.3880097039091,
+   "risk_usd": 10.23,
+   "notional": 876.66,
+   "entry_ts": 1797003667,
+   "checked": 1797003667,
+   "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,28 (35 zpráv za 24 h); trend: cena 0,7647 $ pod 50h průměrem 0,7847 $; RSI 14: 31",
+   "quality": 78,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.61,
+   "last_price": 0.764714,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato",
+   "fees": 0.438329,
+   "slippage": 0.175332,
+   "funding": 0.0,
+   "funding_ts": 1797003667,
+   "trailing": false,
+   "atr": 0.005233671653828335,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 10.23
   }
  ],
  "closed": [
@@ -3200,6 +3200,68 @@
    "gross_pnl": 15.71,
    "pnl": 14.46,
    "r": 1.41
+  },
+  {
+   "id": 52,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 45955,
+   "sl": 46492.25022804895,
+   "sl_initial": 46492.25022804895,
+   "tp1": 45149.12465792657,
+   "tp2": 44880.4995439021,
+   "tp": 44880.4995439021,
+   "qty": 0.034343289515833715,
+   "qty_open": 0.0,
+   "risk_usd": 20.67,
+   "notional": 1578.25,
+   "entry_ts": 1797002465,
+   "checked": 1797003078,
+   "reason": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,35 (139 zpráv za 24 h); trend: cena 45 955 $ pod 50h průměrem 47 005 $; RSI 14: 31",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 46232.6,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance",
+   "fees": 1.587471,
+   "slippage": 0.634988,
+   "funding": 0.0,
+   "funding_ts": 1797002465,
+   "trailing": false,
+   "atr": 358.1668186993003,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.67,
+   "exit": 46492.25022804895,
+   "exit_ts": 1797003360,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.45,
+   "pnl": -20.67,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -4190,9 +4252,13 @@
   [
    1796999479,
    2056.16
+  ],
+  [
+   1797003667,
+   2040.48
   ]
  ],
- "next_id": 54,
+ "next_id": 55,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [

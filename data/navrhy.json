@@ -1,5 +1,5 @@
 {
- "next_id": 179,
+ "next_id": 180,
  "items": {
   "1": {
    "coin": "SOL",
@@ -19522,37 +19522,37 @@
   "176": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 87,
+   "quality": 88,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 29.5,
-    "RSI": 7.9,
+    "síla sentimentu": 28.4,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 30",
-   "entry": 46192,
-   "sl": 46754.643085191805,
-   "tp1": 45348.03537221229,
-   "tp2": 45066.71382961638,
-   "tp": 45066.71382961638,
-   "sl_dist": 562.6430851918076,
-   "qty": 0.03074928093367428,
-   "notional": 1420.3707848882823,
+   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
+   "entry": 46392,
+   "sl": 46961.461084326686,
+   "tp1": 45537.80837350997,
+   "tp2": 45253.07783134663,
+   "tp": 45253.07783134663,
+   "sl_dist": 569.4610843266869,
+   "qty": 0.030405232104732713,
+   "notional": 1410.55952780276,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,33 (140 zpráv za 24 h)",
-    "trend: cena 46 192 $ pod 50h průměrem 47 010 $ (−1,74 %)",
-    "RSI 14: 36",
-    "ATR 14 h: 375,10 $ (0,81 %)",
-    "riziko trhu: 🟡 Střední (42/100)"
+    "sentiment BTC −0,32 (141 zpráv za 24 h)",
+    "trend: cena 46 392 $ pod 50h průměrem 46 964 $ (−1,22 %)",
+    "RSI 14: 45",
+    "ATR 14 h: 379,64 $ (0,82 %)",
+    "riziko trhu: 🟡 Střední (47/100)"
    ],
-   "reason_short": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,33 (140 zpráv za 24 h); trend: cena 46 192 $ pod 50h průměrem 47 010 $; RSI 14: 36",
+   "reason_short": "„Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance“; sentiment BTC −0,32 (141 zpráv za 24 h); trend: cena 46 392 $ pod 50h průměrem 46 964 $; RSI 14: 45",
    "news": [
     {
      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance",
@@ -19569,15 +19569,15 @@
      "count": 3
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 755 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 010 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 961 $ nebo se hodinová svíčka uzavře nad 50h průměrem 46 964 $.",
    "ts": 1797002465,
-   "valid_until": 1797010278,
+   "valid_until": 1797010867,
    "paper": true,
    "trend_ok": true,
-   "sma50": 47009.558,
-   "rsi": 36.05127509091091,
+   "sma50": 46963.528,
+   "rsi": 44.62187282862489,
    "signal_type": "zpravy",
-   "atr": 375.0953901278717,
+   "atr": 379.64072288445794,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -19586,11 +19586,11 @@
     "factor": 1.0,
     "phase": "A",
     "bucket": "80+",
-    "n": 14,
-    "winrate": 64.3,
-    "winrate_low": 42.5,
+    "n": 15,
+    "winrate": 60.0,
+    "winrate_low": 39.3,
     "kelly": null,
-    "why": "zatím neověřeno – 14/50 obchodů",
+    "why": "zatím neověřeno – 15/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -19619,7 +19619,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1420.37
+    "notional_after": 1410.56
    },
    "id": "176",
    "status": "novy",
@@ -19627,9 +19627,9 @@
    "messages": [
     2970
    ],
-   "checked_ts": 1797003078,
+   "checked_ts": 1797003667,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 30, shoda zpráv a trendu 30\n\nVstup: <b>45 955 $</b>\nStop-loss: <b>46 492 $</b> (1,5 × ATR)\nCíl 1: <b>45 149 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>44 880 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 14/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,03206 BTC ≈ 1 473,51 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNWDJRdDlCdjNoSlRnR0JkOVZWb3RtcklOVldOUFhLTGx0NVVPcTFEek9jcGJ0VlBXZ0lkUWNpQUVGWHNvWUxmYzFsS21wMHY5d2ZrNWpKdDd3VnBqRndnVmx3TnNTekVzLUpwMVZOdXpiaDBXa3A3RUFVQXVVbmN4Q1NnNkgzWlJrR05NVDlUdmxMZmthN2plTjJUbw?oc=5\">Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads - Yahoo Finance</a> (Google News: bitcoin, −0,98, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTBKSUZkeUNZUGg1bnh4U0dTWE1GaFF2d19LSmp5cW9iRHNGWE83NWFFTGVIeGtKN1kzaEN5VVZTVUtCUFM2Z0x3dzlyTVF2TEh1cnJtcDBQNGFPMlZrXy1wc2RrbllkUTB1Z0s4bVBFaWJrcnZrc29lb2JBY2VNQmNyU2JGQ2RWUmNaQWt1VFdvc3R2S0FoOUlaNjhqZmJuQ0NLN0lJc1VZRmZHMmVRTlRzeks4UE1Fb3J0eTBTWXpQRmZ6ekpGQTB0NnBKZGtBVENNQS1Dajg2NGEtVFlpd1dScXV1dWgzaFRGRXRuZTRPZ3l6cUVBZWRBQTBjamc?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 -</a> (Google News: bitcoin, −0,98, 3× zdroje)\n• sentiment BTC −0,35 (139 zpráv za 24 h)\n• trend: cena 45 955 $ pod 50h průměrem 47 005 $ (−2,23 %)\n• RSI 14: 31\n• ATR 14 h: 358,17 $ (0,78 %)\n• riziko trhu: 🟡 Střední (47/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 46 492 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 005 $.\n⏳ Platí do 18:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 12×, úspěšnost 50 %, průměr +0,29R\n🥈 Druhý nejlepší: ETH short se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797003078
+   "updated_ts": 1797003667
   },
   "177": {
    "coin": "ADA",
@@ -19746,11 +19746,11 @@
   "178": {
    "coin": "DOGE",
    "direction": "short",
-   "quality": 73,
+   "quality": 77,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 18.4,
-    "RSI": 4.9,
+    "RSI": 8.2,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -19771,12 +19771,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment DOGE −0,32 (12 zpráv za 24 h)",
-    "trend: cena 0,0463 $ pod 50h průměrem 0,0473 $ (−2,23 %)",
-    "RSI 14: 33",
-    "ATR 14 h: 0,0004 $ (0,79 %)",
-    "riziko trhu: 🟡 Střední (42/100)"
+    "trend: cena 0,0464 $ pod 50h průměrem 0,0473 $ (−1,98 %)",
+    "RSI 14: 36",
+    "ATR 14 h: 0,0004 $ (0,81 %)",
+    "riziko trhu: 🟡 Střední (47/100)"
    ],
-   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment DOGE −0,32 (12 zpráv za 24 h); trend: cena 0,0463 $ pod 50h průměrem 0,0473 $; RSI 14: 33",
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ “; sentiment DOGE −0,32 (12 zpráv za 24 h); trend: cena 0,0464 $ pod 50h průměrem 0,0473 $; RSI 14: 36",
    "news": [
     {
      "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - TradingView",
@@ -19795,7 +19795,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0468 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0473 $.",
    "ts": 1797003078,
-   "valid_until": 1797010278,
+   "valid_until": 1797010867,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.0473443522,
@@ -19843,7 +19843,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1453.4
+    "notional_after": 1427.0
    },
    "id": "178",
    "status": "novy",
@@ -19851,8 +19851,116 @@
    "messages": [
     2974
    ],
-   "checked_ts": 1797003078,
+   "checked_ts": 1797003667,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>73</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>0,0463 $</b>\nStop-loss: <b>0,0468 $</b> (1,5 × ATR)\nCíl 1: <b>0,0455 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0452 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 25/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 31 397,35830 DOGE ≈ 1 453,40 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTBKSUZkeUNZUGg1bnh4U0dTWE1GaFF2d19LSmp5cW9iRHNGWE83NWFFTGVIeGtKN1kzaEN5VVZTVUtCUFM2Z0x3dzlyTVF2TEh1cnJtcDBQNGFPMlZrXy1wc2RrbllkUTB1Z0s4bVBFaWJrcnZrc29lb2JBY2VNQmNyU2JGQ2RWUmNaQWt1VFdvc3R2S0FoOUlaNjhqZmJuQ0NLN0lJc1VZRmZHMmVRTlRzeks4UE1Fb3J0eTBTWXpQRmZ6ekpGQTB0NnBKZGtBVENNQS1Dajg2NGEtVFlpd1dScXV1dWgzaFRGRXRuZTRPZ3l6cUVBZWRBQTBjamc?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 -</a> (Google News: bitcoin, −0,98, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWRsSy05OFMxVWpYRUJqamdiaXRQZ3UySWtGcndZX3QtN3pzcjBPRWRDUTZaNHhsb244amhTeE8xRnBPdmplWFkzM0M2RGUtQXBBVzVwbmFBcWVIREtnUzVzYmV5OGVxcmhmV0lIZ2E3S3ZSVE5wRXk5eUJ1YlNCOC14a2pHVGJzOVdTQXlSaS1NbDVVYWF5aERja1BYU1VyMW1oZmt1WDNrS0F1ckE?oc=5\">Dogecoin turns lower after U.S. rate hike; long liquidations surge - 디지털투데이</a> (Google News: dogecoin, −0,85)\n• sentiment DOGE −0,32 (12 zpráv za 24 h)\n• trend: cena 0,0463 $ pod 50h průměrem 0,0473 $ (−2,23 %)\n• RSI 14: 33\n• ATR 14 h: 0,0004 $ (0,79 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0468 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0473 $.\n⏳ Platí do 18:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 36×, úspěšnost 47 %, průměr +0,15R\n🥈 Druhý nejlepší: ETH short se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "179": {
+   "coin": "XRP",
+   "direction": "short",
+   "quality": 78,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 26.4,
+    "RSI": 1.8,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 26",
+   "entry": 0.764714,
+   "sl": 0.7725645074807425,
+   "tp1": 0.7529382387788862,
+   "tp2": 0.749012985038515,
+   "tp": 0.749012985038515,
+   "sl_dist": 0.007850507480742503,
+   "qty": 2162.2448337347987,
+   "notional": 1653.4988957846729,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment XRP −0,28 (35 zpráv za 24 h)",
+    "trend: cena 0,7647 $ pod 50h průměrem 0,7847 $ (−2,55 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 0,0052 $ (0,68 %)",
+    "riziko trhu: 🟡 Střední (47/100)"
+   ],
+   "reason_short": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,28 (35 zpráv za 24 h); trend: cena 0,7647 $ pod 50h průměrem 0,7847 $; RSI 14: 31",
+   "news": [
+    {
+     "title": "Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3hqVkJ6ekpNVlBMTDJ6NHFJZkJ5V29sMHgzaVY4UTBNc3pkQWV4TUZZRTBPZGg1bDF5SXM0bHdPMXkyRnhNZlFWSThwTEIyLXBSWUVock9ucFMzcjFvdDFUbmM4WUx5RERyVHlDaUxCSl9uMzQ3UmlhOHVZUHlIN0piNnViUVhhX1BnSFN5LVJtZFBPOFNGRDlR?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.929,
+     "count": 1
+    },
+    {
+     "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTTBKSUZkeUNZUGg1bnh4U0dTWE1GaFF2d19LSmp5cW9iRHNGWE83NWFFTGVIeGtKN1kzaEN5VVZTVUtCUFM2Z0x3dzlyTVF2TEh1cnJtcDBQNGFPMlZrXy1wc2RrbllkUTB1Z0s4bVBFaWJrcnZrc29lb2JBY2VNQmNyU2JGQ2RWUmNaQWt1VFdvc3R2S0FoOUlaNjhqZmJuQ0NLN0lJc1VZRmZHMmVRTlRzeks4UE1Fb3J0eTBTWXpQRmZ6ekpGQTB0NnBKZGtBVENNQS1Dajg2NGEtVFlpd1dScXV1dWgzaFRGRXRuZTRPZ3l6cUVBZWRBQTBjamc?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.978,
+     "count": 3
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,7726 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7847 $.",
+   "ts": 1797003667,
+   "valid_until": 1797010867,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.7847358400000001,
+   "rsi": 30.534470297203185,
+   "signal_type": "zpravy",
+   "atr": 0.005233671653828335,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 25,
+    "winrate": 40.0,
+    "winrate_low": 25.6,
+    "kelly": null,
+    "why": "zatím neověřeno – 25/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1653.5
+   },
+   "id": "179",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797003667
   }
  }
 }
