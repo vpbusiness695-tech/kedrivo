@@ -1,6 +1,111 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 48,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 58.45,
+   "sl": 59.096728820237786,
+   "sl_initial": 59.096728820237786,
+   "tp1": 57.47990676964333,
+   "tp2": 57.15654235952444,
+   "tp": 57.15654235952444,
+   "qty": 31.20032955740363,
+   "qty_open": 31.20032955740363,
+   "risk_usd": 22.75,
+   "notional": 1823.66,
+   "entry_ts": 1796953264,
+   "checked": 1796953264,
+   "reason": "„Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - Ya“; sentiment SOL −0,08 (34 zpráv za 24 h); trend: cena 58,45 $ pod 50h průměrem 59,77 $; RSI 14: 40",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.28,
+   "last_price": 58.45,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off - Yahoo Finance",
+   "fees": 0.91183,
+   "slippage": 0.364732,
+   "funding": 0.0,
+   "funding_ts": 1796953264,
+   "trailing": false,
+   "atr": 0.4311525468251892,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    }
+   },
+   "base_risk_usd": 22.75
+  },
+  {
+   "id": 49,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 36.47,
+   "sl": 35.97446384629749,
+   "sl_initial": 35.97446384629749,
+   "tp1": 37.21330423055376,
+   "tp2": 37.46107230740501,
+   "tp": 37.46107230740501,
+   "qty": 41.639383663081354,
+   "qty_open": 41.639383663081354,
+   "risk_usd": 22.75,
+   "notional": 1518.59,
+   "entry_ts": 1796953264,
+   "checked": 1796953264,
+   "reason": "„Litecoin Rebound Faces $36.95 Resistance Below Key Averages - www.tokenpost.com“; sentiment LTC +0,09 (4 zpráv za 24 h); trend: cena 36,47 $ nad 50h průměrem 35,79 $; RSI 14: 63",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.06,
+   "last_price": 36.47,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Rebound Faces $36.95 Resistance Below Key Averages - www.tokenpost.com",
+   "fees": 0.759294,
+   "slippage": 0.303718,
+   "funding": 0.0,
+   "funding_ts": 1796953264,
+   "trailing": false,
+   "atr": 0.33035743580167143,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    }
+   },
+   "base_risk_usd": 22.75
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -3640,14 +3745,14 @@
   ],
   [
    1796949669,
-   2274.54
+   2272.2
   ]
  ],
- "next_id": 48,
+ "next_id": 50,
  "streak_reset": 1796866500,
  "pause_until": 1796952900,
  "equity_last": [
-  1796952676,
-  2274.54
+  1796953264,
+  2272.2
  ]
 }
