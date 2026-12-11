@@ -1,58 +1,5 @@
 {
  "articles": {
-  "ab9b3712ecd7fc7f": {
-   "title": "XRP price at Dec 9, 2026 at 12am EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFVQVGZnSC1lLXFhZmctTVJCakwzSWpHc1IyTU5rdzFNSVNTT3I4b3dRcy11bDFDQUxWamtuQWlrV0ZSWW9oQkNxTk5YRmRmQmVHZlM2N1VmRzlsemI2bGZqR21aMXV2eFhYUUE0azhFS3JRYVhUNTNlOTZnOU1FNDdScmljeno5ZnlQd1I4NHNUcm96UXgweHpsNlVYZUJGTGFXajBIcmY2ODFTYUE?oc=5",
-   "summary": "XRP price at Dec 9, 2026 at 12am EST Prediction Market Robinhood",
-   "published": 1796789043,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796789463,
-   "id": "ab9b3712ecd7fc7f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 17
-  },
-  "957715e2cc6152b6": {
-   "title": "Montana gas price tomorrow - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IMW5TTHpVNXAtMENjRGdjbnl6LTVaTWs2YlFFSjFTMDVyR0lkbkNrQ0t1NjEzVGhFYjdlNm5TMFVnSG1kNk9CVkRxUnFHY0tCNm9SUW5xaFBnT0h5Ti1kbm5tdFJoemcxTEZpb1NwTFI?oc=5",
-   "summary": "Montana gas price tomorrow Coinbase",
-   "published": 1796789437,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796789463,
-   "id": "957715e2cc6152b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "97d75e7cc0b9efd6": {
-   "title": "South Korea’s Prime Minister’s Office Says New or Tougher Rules Under Digital Asset Basic Act Need Impact Review - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGVkg3Nk9IaC0tUXJPVzdFZllPNDRQZkZYNldNa05qZk1Hb3oydGVCdFhGLUhyZF9lWS1WbUJxYTBtWFhOOG55S1hSTXA1TF83NmNZbw?oc=5",
-   "summary": "South Korea’s Prime Minister’s Office Says New or Tougher Rules Under Digital Asset Basic Act Need Impact Review bloomingbit",
-   "published": 1796789119,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796789463,
-   "id": "97d75e7cc0b9efd6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a9c2a09041aa9457": {
    "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
    "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
@@ -172,28 +119,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "d55e336d0f78917b": {
-   "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0hhM1F5UlhTbWNKVXdJTnhObHZOam1xRC1ITFR1SzlxWC1SUnJNLXZxTkNPZlF6dUZzTkV1djFqZHVWNVNpOFA4ZUlEUEhfX3IwTHB2NExfMVFZbTBTLXpEekJZREFySXFBaE11bFN2aEJVV2pQazhSZENUOXBXQjB2bkJiZVJaNlpjWXpJNGk5WXpIaXpfejY5QlNMZmZWTGJsRnJ5NA?oc=5",
-   "summary": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 Yahoo Finance",
-   "published": 1796788980,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796791262,
-   "id": "d55e336d0f78917b",
-   "score": 0.678,
-   "words": [
-    "accumulation",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fccf058e800cefe1": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - FXStreet",
@@ -558,23 +483,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "ae52969cd4d74f30": {
-   "title": "New York vs Charlotte: 3rd Quarter Winner - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IY21pQ2doRmwyQkZzeXdHSEdtMGZadWNGb2Z6M2pfN2VuUlVFaUJReFdILXJTc3pBUFFLVE96bTBGWElhREdJWUFJUzY5YWIwbnRzWDU2MFRpMHJqcms1cFpJLWthM3RBWENqT3hiSHZ0Zw?oc=5",
-   "summary": "New York vs Charlotte: 3rd Quarter Winner Coinbase",
-   "published": 1796789437,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796793663,
-   "id": "ae52969cd4d74f30",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "30ddb8da1f31bfd1": {
    "title": "Trump aide emailed Fed’s board urging lower rates - CNN",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
@@ -669,27 +577,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "676274eb98e63c9b": {
-   "title": "Bitcoin Rebounds After NSA AI Cryptography Scare - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkdnY0t4RTcxeVhIRWFPR0dRbVlsaTFsMVhIVExxTTlLU2Y0cFFzQkdRczV1WGhOTnFfWk00SXNuNkdILUhQQ3djNlA3M1JyVVRRakdYTFE5di1NYWxVYmtpM3ZpamNsNGo4dHVlajdEbHF0cXpEcTVGZzlWZ3RLTW1fVG9BUkJTczV6Y01zRTNUdw?oc=5",
-   "summary": "Bitcoin Rebounds After NSA AI Cryptography Scare Briefs Finance",
-   "published": 1796789400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "676274eb98e63c9b",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8da45631b1610d23": {
    "title": "Ethereum (ETHUSD) Remains Under the Dominance of the Main Bearish Trend – Analysis –09-12-2026 - Economies.com",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb2E4UE1uc3A1dkRNMXVZOFBnNEVhMGp6ckVucGUzemdiSXVyTWJsMk1pN3lkbk5nbm9GZVlpSFNkWm5aZTRzZUlYdEp6SDZLejl5TmZMVFFxdkdUZXNfSjlqdTdqclZ1d2FpdXE3UGptUmNRT3c3YVJ1RlNQTmFJS3R5V081NXRtc25pbElzSTI3MU90cDc3dzJHU3NBT1gwNklBZVlYUGhHZTlPODFZSWcyWFBadkEwUDJ0N1JmWTlreDh6VGx5clRJLWRPZFBpbHBKWHFtaXpOWU0wdTBTQ1lPUHhUamVULUVIMjNDRy0?oc=5",
@@ -746,23 +633,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "762c4231f594e841": {
-   "title": "Tennessee vs Detroit: 1st Half Winner - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vZ0Q0a0pNcS0xZWRpX256cUtVTFh0WlhibEpZY1l4elkwNlltaVFJQ3RnRVJKd3Y3Tkp0OG1kWjh2VUtzNDFlVHVfelhZYU51ejd6MDRQNktjTHFZbF9zYlJYYmtJSTBYb0RqZnJXRnFDQQ?oc=5",
-   "summary": "Tennessee vs Detroit: 1st Half Winner Coinbase",
-   "published": 1796789437,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "762c4231f594e841",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1326,44 +1196,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7051ec6584049c8b": {
-   "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTllvQWdndjJyaXRXOWk5SEE3UEFyazNJT3A3Z3hZcEhPWmZqX2g5ZUtLai1TVXdMSlk3ellRVTgxRGdMWHJUUXluQ0NUaXBZZ1JWVjlHOFZhZmJ6TExRaUQ0YUI2S254dVBWbDJTdFUtVjViTzNrd3gyS0xiMlZZbEJWRmJHMzNzUy14cnJacUhnUFlqMlpTeGx4ZVMxM0RIdXJtTE9DaVNnSF8xcHNTOEhDNkRqOTdjOWRRWXd2U0xFYjdE?oc=5",
-   "summary": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns Investing.com",
-   "published": 1796789420,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796797268,
-   "id": "7051ec6584049c8b",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6b86233cadc5204f": {
-   "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
-   "summary": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh Yahoo Finance",
-   "published": 1796789040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796797268,
-   "id": "6b86233cadc5204f",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "2eee403f696f717d": {
    "title": "Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5",
@@ -1553,25 +1385,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c2ab5eafdfb217e6": {
-   "title": "ETH price range on Dec 9, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejg3WXpac3hENlNleF9GbmlmRU9ER0RLVG5JeElyMWJ0NVBPME1UX3JlU3cxSF9ZTERuM1F6MHN4Rm9uejJUY3FDbWI0YlRZbUMwSmt6U3NWVjN4dWhQeW5VU0hjaFpET01ENTRsaEphT1JzSTVMTnNBb0VxUFEwUWxHcGxtT0hOTGlOQzF4dF9Ec1l1VWUxZlpiWTZlX3hJRG5aSmpSbE12cU1sWUxsMGRKQnFjQQ?oc=5",
-   "summary": "ETH price range on Dec 9, 2026 at 12am EST Crypto Prediction Market Robinhood",
-   "published": 1796789044,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796798467,
-   "id": "c2ab5eafdfb217e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 17
   },
   "939ed621cc66720b": {
    "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
@@ -2652,25 +2465,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7b3f24aa6ee630fd": {
-   "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
-   "summary": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh Reuters",
-   "published": 1796789189,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796802056,
-   "id": "7b3f24aa6ee630fd",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "fdd6a4efaca80ac7": {
    "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - The Globe and Mail",
@@ -8430,23 +8224,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "b8bdb660f382510c": {
-   "title": "Creighton vs Kansas St. | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSa2tLeUtsU1pXeHp0c1ZfX21wbkdEaTRldkxTeTNZWU5zd3VsOTFsVmNNTFBRTU5LanNYeUJHbWZiN3BpNnhGZmFoMnpRQ1JPS2I3Q25BeHRFd2l2dV8xQ3NkWGRDMzdNNTU5VW1hRW43LXZYajRlV25B?oc=5",
-   "summary": "Creighton vs Kansas St. | Prediction Markets Coinbase",
-   "published": 1796789436,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796819472,
-   "id": "b8bdb660f382510c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9fc092c9c5c618d4": {
    "title": "NVIDIA Stock Is Falling Wednesday: What's Going On? - TradingView",
@@ -55860,7 +55637,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5822f4889d722ab0": {
    "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle - Investor's Business Daily",
@@ -56032,7 +55809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "15c2b67614029c96": {
    "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - Yahoo Finance",
@@ -57615,7 +57392,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d043071844ae6956": {
    "title": "Chainlink's Sergey Nazarov says post-quantum security could spare blockchains a card-replacement headache - Crypto Briefing",
@@ -60282,6 +60059,76 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5310afaa17d0c47": {
+   "title": "$Ripple (XRP.CC)$ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yN3FtNlR6dm9UVDIwM3liakJFcFJVZk5YNXJpMjUtMmk4bXBTbjljSHJlc2xUc0RBS2NpeGUzX1pHajFIZlV5SzRKcWpCRy1sV1VfT0tUaGZWcXRpQXVQd0MtOGtYd3FGeGYyQmI4Nm5mNE1KNFE?oc=5",
+   "summary": "$Ripple (XRP.CC)$ Moomoo",
+   "published": 1796877899,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796962260,
+   "id": "d5310afaa17d0c47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "15f47a05a641196d": {
+   "title": "2026 Year in Review: Reyna May Genove on a \"Rollercoaster Year\" of PH Crypto Regulation and AI-Driven Services - BitPinas",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LOXFwYTBjQktNMGU2SVM4RHdjaTdtVEc4TnRRZnVNTThieDRyV3J3TTRobndFWHA4dzlDdmVaV0xsd1IzSzEybEtZeDNiSmxVYlRmT2J0dkFQSTVNTmVIUmlEMkNpMkJ0R0NPVFlFWUd6aE9N?oc=5",
+   "summary": "2026 Year in Review: Reyna May Genove on a \"Rollercoaster Year\" of PH Crypto Regulation and AI-Driven Services BitPinas",
+   "published": 1796961758,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796962260,
+   "id": "15f47a05a641196d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83c8de5281d16b05": {
+   "title": "Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0wwOEY2YzdiRGFUTkdGMUp0S3A1NzVyQ1o4Sy1LU2tISFVPaWp2WllkY2RkLXFaNGMxMlRKTEhXblFaZVVZbmI3bEhuTGlrSzNxWXl0NXVQZV9vWXk5Uk0yMDZGMzgwRGpLcWRFOUxEenFnT2xHV0JmUmhmUXZwZ0JkUkJQQUVVYXhqdGE4V3ltVlJDQ0ljZDlYYUw2QVY4UFJIampR0gGrAUFVX3lxTE5XSFJ4TWxWMXZYcVlia296eERTWTRUaDRXQXoyZDBMaWtkUm1DZGpuWXF0Wjc0cHJFWEs0MFRUbkgzSDBtOFpPanhvNV9XWWNVblhJc2Fkano5YzVvaUxfdWkwakkwZnlZeVVBSFM5WVl2TXdHRmRLTnh5ZU16U3owWThfX040elFadi1ZSWViM0stXzVod0I2WjRtbDQzam9TQzhUOERqSXo5QQ?oc=5",
+   "summary": "Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027 Coinpedia",
+   "published": 1796952904,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796962260,
+   "id": "83c8de5281d16b05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e9737963acaa7b43": {
+   "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
+   "summary": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony WSJ",
+   "published": 1796958214,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796962260,
+   "id": "e9737963acaa7b43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
