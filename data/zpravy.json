@@ -1,41 +1,5 @@
 {
  "articles": {
-  "f73af27956de1071": {
-   "title": "Anza Says Solana’s Third Rent Cut Is Live on Mainnet",
-   "link": "https://thedefiant.io/news/blockchains/anza-says-solana-s-third-rent-cut-is-live-on-mainnet",
-   "summary": "At the rate Anza reported, the refundable deposit to open a token account is nearly half what it was. Two more cuts are planned.",
-   "published": 1796846453,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796846484,
-   "id": "f73af27956de1071",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1360d48fb87001b": {
-   "title": "Compound Committee Proposes Taking Over Execution Of DAO Decisions",
-   "link": "https://thedefiant.io/news/defi/compound-tmc-proposes-taking-over-execution-of-dao-decisions",
-   "summary": "The Treasury Management Committee would hold the admin role on Compound's Timelock with no fixed end date. Proposals passed through the Governor could not be executed during the term.",
-   "published": 1796846425,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796847060,
-   "id": "c1360d48fb87001b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3babf7d1a0a60da4": {
    "title": "Solana’s third rent cut live on mainnet, halves token-account deposit - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3UxWjBVQkhwV0hyNmtTYzAxV0JaT0VDZVZOZTZpR2wyVkRqOV9mLUxHcHhPVlNSWlFRVmtUdEU1cXdVN1JrOEk0cDJITFZveWRUV21MYzh3aGZPczRNd3dFQ1pGUWR1RzkxVTV2QkM2Ym9WZkg0RTdwT1JnTGl1SUUyckExMW1aZVJrd201YkhYM0JTWkgtZV9oUQ?oc=5",
@@ -311,25 +275,6 @@
     "ETH"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "63f4fd759876895b": {
-   "title": "Filing shows GameStop sold all of its bitcoin as of Oct. 31 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWhNRC1manFaUUhsU0lidy1pZGN5WTRvSGlyUHAtOFBuVnROOWR5cXZ4QTl3M05YbWJZQ2xKU2dWVnNESVZiNXZHMDlVZXpDMEVBa1dEUDN3em01emJHQU5mQkJoei0weldqOHVVUWJzenA3YXNENHhPd0pFVW9FOUV2NFhma3lY?oc=5",
-   "summary": "Filing shows GameStop sold all of its bitcoin as of Oct. 31 Yahoo Finance",
-   "published": 1796846400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796848276,
-   "id": "63f4fd759876895b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 2
@@ -740,25 +685,6 @@
    "big": true,
    "cluster_size": 3
   },
-  "e53c5c3167fdac33": {
-   "title": "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOVM4VzhJLVZXemR3cUZnSHVNVGtEUno3Vk51MzNFek5USS0wakZlRFpXTHpPZ2dDTENocDlRZFZjVkpkNVBqZEZqcllBYi1xY0k3YzR6b2c3dWRWQmxzQVV5Zm55OGpKZi1QcGlDdlQ5Tk5oU2c?oc=5",
-   "summary": "Stocks Slip on Unanimous Fed Rate Hike Nasdaq",
-   "published": 1796846340,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796849471,
-   "id": "e53c5c3167fdac33",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "d70d0f13ddf7e9e6": {
    "title": "Fed unanimously raises rates; Treasury yields pull back - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
@@ -985,23 +911,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "94d52c1f61255506": {
-   "title": "Best Payout Online Casinos USA: Top 5 Casinos for Fast Payouts and Withdrawals - Houston Press",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0VfZi13OS1YaDdhWkdMTzRud1NDak1KRWhNaFpyLUpHOU0yMXp4V1pUdzI2QnctZXZvTXB0NFNySWFvcTIyOFFHZ0FOU1FDOGJFQUVtb2hBYWxPRmFVRXM5RXdGdjZsdFQwUG9rdml5ZHVPM3htTUxHeFNPUDVlQWVhRWRValhWckJPYlg2NkxIdXdzaUdLMjBKRlhfUUhNRlVPN29xWW5GT1hsZEhyUDdMVzBoN01a?oc=5",
-   "summary": "Best Payout Online Casinos USA: Top 5 Casinos for Fast Payouts and Withdrawals Houston Press",
-   "published": 1796845924,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796850094,
-   "id": "94d52c1f61255506",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d363e94ff01e14c5": {
    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSW1YU2ZnMVBqbGR3eUh6YWswejFZR3k3TE5FbnVnXzhHd3hOZXkwQkdnVnJvZTluTHJ1R2o4Q2pFSXQ1emdzemZnLWRvWnE1OXFVNldtckJuS2R6eF9FdWdTWkxVTWZhWkk4aEdxQm1NR1hJY2dTaUlweG8wM1VaWXEyN2FJd2VMelVOdjduSmg2WXMyU2NpaDlic1AwSk1vSzk2LVRJQXJ2c1R2TVBwZ0ZGeWpBeVhrT0RzZjU5Q0ZMbnRDam93dmgxT0VjR1N2RGxkNnktSUpVOTQ0Z1FJajdCdXY3NVg5bV80?oc=5",
@@ -1018,25 +927,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "03aaa87ebddebc70": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Daily Local",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2WTkxVzItclJoXzBMdGdaVmFnRFNrSmxCVFBNbnV1dEpzaWlWZG9EbFJLWklCXzdaVkU4blNUUEU4eXFVdFZvSkRla2UtLWhKT1JNdDJFZGIyNXcySHFudWhLTDU5RGVVdk0yS25GLWJaazg?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Daily Local",
-   "published": 1796846321,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796850094,
-   "id": "03aaa87ebddebc70",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
   },
   "f28b91bc491fe96a": {
    "title": "Google Quantum Paper Eases Bitcoin Threat Fears - PYMNTS.com",
@@ -1317,44 +1207,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "edf94a9762fb2253": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81QTJxZUdnWEhVR09Mc09OSHlwUkZYa1lQNWpvc3ZfT0hNTVpzUW9jWmk0SnhOVi1QNTM0eXBqamNZcUVaX2oxTlRYQ20tUlpXLWk3TndIQVQyRE1ZOVpxYXpWcDRsOHdOX3ZhVThSOUFNU0JXRWc?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Boston Herald",
-   "published": 1796846368,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851265,
-   "id": "edf94a9762fb2253",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
-  "33ad8edbb5ec7b7f": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Reading Eagle",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FZlJzZnM1M0k3R3d1YUdGR3NlbTRITVVlZWdtUzdqTThqN3ZxdVFEdTJldU8tVEEzWGxjNm9tVURKR25nX1BEZjFEOUJpLW9oMlNPSW1TUjg1eDRXcy1RY2V0NS1fMGhxZnhaZm5pT25zZk91dnc?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Reading Eagle",
-   "published": 1796846003,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851265,
-   "id": "33ad8edbb5ec7b7f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
   "46f812cc1514f7e3": {
    "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
    "link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
@@ -1604,82 +1456,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dce7ba1cf24f8cbf": {
-   "title": "Fed rate hike could be a ‘tipping point’ for Americans struggling with credit card debt - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFhlc09XWm9BRE5wSDV0a2Z4ZTQ2eTN5R216QVI1b2ppYml1aVRGYUxTVkdOMHp6akJnNUYyenNFdUVXbVlQbWMyVldRT2d2bUtqd3c2dFlHY1EyZmRpeVFNRi1IRmozcmxmbkdzMnFFTFJXdTZKNFpsbkt2ekhRX251ZVY1eXNtcUxJQ3pFVlB3NVRESW5EMGRn?oc=5",
-   "summary": "Fed rate hike could be a ‘tipping point’ for Americans struggling with credit card debt The Independent",
-   "published": 1796846280,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851874,
-   "id": "dce7ba1cf24f8cbf",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "5e63f49eeb474d24": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52S0NsZnBlemVaZlRKUGE5V2pyREYyRktqd3Y0RG90NUkyR1M3ak9IbTlmcjB3U05SR3ROdXBHRkF2S2ljeUkxaDBuaUVmNnFxS3NwbEozZ0FuSG54ZjZPYnhQR0RDYm50ZERtSHAzVEs1bkJGSFE?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Sun Sentinel",
-   "published": 1796846320,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851874,
-   "id": "5e63f49eeb474d24",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
-  "ebd71ca012b268b6": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Colorado Hometown Weekly",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSHE0bkFPUkdqcUtfZy1YbzZTVWJKVU1DUHk4UXBpZk5KRkduVEtUeFdaSlBkZDhCQW9vOEtXX3phOGlyRktXZTQ3TXVTcGs3Y1BWQkNRQ2JNX3UyODZGdjdOZW9JOVZ2dEhkR3VUdVY2WmlvLTB6R0UzWm12UjFLX0JtUQ?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Colorado Hometown Weekly",
-   "published": 1796846383,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851874,
-   "id": "ebd71ca012b268b6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
-  },
-  "c8e83928279b3c68": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Republican Herald",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zOG0wQ0hMTjhxUVBnci1sS3dvWmdadF9UWnlENnJvMXhLWE9pOEkxRnpTSU51NVJMUW1uQXI0VUtRVmQ2NTZOZWpvekkxblpuVjE0STh6M3RVMkd2OW5EamNMRGNYTFE5a3g3RzhReFA5ZENwRldJeWpUSQ?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Republican Herald",
-   "published": 1796846367,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796851874,
-   "id": "c8e83928279b3c68",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
   "ced224c2e7bc4f14": {
    "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump - KATU",
    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQcS1CcWdtXzNjbVktY3RXb3lVTkI5UUFDeDlNRzlCWnc5Rm02YllXakY1aW9WVmZLaEZUZmJIVHM2RDNBNGJ1ZlNyZ2VsUU5XU2JQdHMtTVhVZ01OVndjNnhGRk41R1dkbVVWVXpjWHFLMlRBbFhSSkdzbHlDUm5EVURhcXdmRHNZVmRCN1V3eV8yUzhhOGF3WVZ0Z2RSVmxKZzRHRXhXM1NhaENoNVNnVTJJNEVRdUM0RGd1VUdWSHB4RWxqNVR2eGFfQWpaLUIzOGpnTnRwUm5la1UySFdSQVdJMnAyc1pvV1Z0bzJDNzZGT1FhOTA4bGFYTmxid0lZdVRDem81Q1psUXd3YUdjVWVRaUtXdG55cU8yRDJWOWJvTEVBcl96VWtqVVEyUlNDTFVIWVh0Q0U2NXpKbVN2Zk5EcTFPZw?oc=5",
@@ -1869,44 +1645,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8b4a3a29f4cbd3f6": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Monterey Herald",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05VkpKZG1WXzJxbDU2NzlGQ0Vpb0hiV1kyel9KVlBXbWFXV2JxX3l5LWlzM0lxUTdneFByemxzZGZkOFZ0YzFGa0Ixek1sbFV5X0tobmlFMlh2Y3pFU1JjS0FoZGpYUXQ3ZDFUR0Q3RlU1Xy1nb0M1eQ?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Monterey Herald",
-   "published": 1796846300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796852312,
-   "id": "8b4a3a29f4cbd3f6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
-  "9204cabc8be9ed87": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - The Morning Call",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95aGU0TjB6VXo1VUktQVdFbzlCTU41MDVBVG1FaUZhbzdsVnVkaTR5dXNxVkVMM1dKLUlocVRlLVlKa0hPQ2RqYzNvX2FjM2ZFX0FmOHdoV3BjYnEzSE1abmVjR1ZPclZ5Z0o3NA?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it The Morning Call",
-   "published": 1796846384,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796852312,
-   "id": "9204cabc8be9ed87",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
   },
   "817269cca375dd37": {
    "title": "Nvidia Files Delayed 10-Q, Warns of Possible Export Fines",
@@ -2857,25 +2595,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6d031c5131740d56": {
-   "title": "A Fed rate hike will impact credit card users, but you can get proactive about it - Los Angeles Daily News",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KT1NnQzg2THR1OXpzSlJ0cEl4RHc5cDBfdzhOUU5YQUc1YXdXMmdaLVZ4SXlERXc2WnVIaFNqSC1uMlFwbVRnck5Bc1NZQk00TUtkZlRzNU1zQVdIQ19zYjNvZ19BdGduOF9UMHhrN1d1UQ?oc=5",
-   "summary": "A Fed rate hike will impact credit card users, but you can get proactive about it Los Angeles Daily News",
-   "published": 1796846003,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796854862,
-   "id": "6d031c5131740d56",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
   },
   "2bb11a0eabdd35c1": {
    "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
@@ -5146,23 +4865,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "47395d902aef8502": {
-   "title": "Crypto summary for December 9: Mixed market, Starknet -15% - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCYmxYaU82Qjl3SHV2c3dKOWhhUDVDVmxPOHhNN0NCUmQ4clB6TlMtTTI1WTE5NVNBY2psMVZFRmFudGNPRTJZTlNoS2t6V1N0dmhjRWZaMEU4NWtwN0dyd3FwdEo?oc=5",
-   "summary": "Crypto summary for December 9: Mixed market, Starknet -15% Bit2Me News",
-   "published": 1796846418,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796863258,
-   "id": "47395d902aef8502",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -9806,23 +9508,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c44e05e42b9d95d3": {
-   "title": "Catecoin (cate.meme) Price (CATE/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hMzZPZTVKS0sxenl1WTUzdl80azktV0ppQUtRa1I0bEVaNnJCeGRlWVBmc0FRVHBlUGZ1SmU3RkRORG0xQ2FCdHI3eG5tVXZFSW5LSmVsUW91WGpOZEFPdw?oc=5",
-   "summary": "Catecoin (cate.meme) Price (CATE/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796846100,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "c44e05e42b9d95d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "09599c679822307a": {
    "title": "Dogecoin whales head for the exits: Will DOGE slide below $0.040? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXhDRVJNYlVhZ1BZSHV1bFJPSDh2eTNsTVNrbWg5dHltODNMREdfVy1Oa1dab3RTbXllQUtlSUdKTVdsSmg5ZTlmYjVIcXZIc1JSY085V0xuSTFUdzdjcTY0b2JLeVhtY3hyQWdPU051REowZWpsUEhYaS04anFHMjZGZkNyX3BzX0NtTzk5ZFV1Y2hETHRtRVdPRFFlV3FWOGdYWEo4djF1TjRkZjNvMWpGWVAtbE9VV0FLenc1V2ZBWlZoRGpLdDViQjVJZHBKcjdN?oc=5",
@@ -12220,27 +11905,6 @@
     "ETH"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d75c062cc67279a3": {
-   "title": "Bitcoin Falls Below Average Cost: What Past Bear Markets Show - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEJIenZ5OXFWUzBaTDZtenNNTFVsYVY0WmhIUjBKTmtRdVVYSkdjSGc3aFBmMFRMODBabEdtSnZxZWpkQndCUHF4bEJ4ZDB4WW1DYk5PbkkwcEVKODF2NVlnYkhReU1SZDcta0YzQjF4alJpOGllejR2bVdmbGtic205ZzdSdlN1aTItNUM4cUF1N2ZIdDBLVDV6X3NBVmFw?oc=5",
-   "summary": "Bitcoin Falls Below Average Cost: What Past Bear Markets Show Koin Bülteni",
-   "published": 1796846285,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796898063,
-   "id": "d75c062cc67279a3",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -40429,7 +40093,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "30d2c4670835a97a": {
    "title": "How Will U.S. Rules for Crypto and Prediction Markets Shape 2027 Despite a Legislative Gap? - KuCoin",
@@ -45416,7 +45080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "502853c7ccf03097": {
    "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027 - Nasdaq",
@@ -57279,6 +56943,191 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "5cf889f0df7466a4": {
+   "title": "US Expands Export Controls on Quantum Computing Gear",
+   "link": "https://thedefiant.io/frontier/regulation/us-expands-export-controls-on-quantum-computing-gear",
+   "summary": "An interim final rule set to take effect Dec. 15 adds worldwide licensing for certain helium cooling systems, precision optics and chip design tools.",
+   "published": 1797019192,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "5cf889f0df7466a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "791725ee2e8c88dd": {
+   "title": "ERCOT Finds 18 Projects Ineligible for Texas Grid’s Batch Zero",
+   "link": "https://thedefiant.io/frontier/infrastructure/ercot-finds-18-projects-ineligible-for-texas-grid-s-batch-zero",
+   "summary": "ERCOT’s Dec. 10 audit listed 344 qualifying projects. Of the qualifying load, 107.3 GW fell into a category that requires study before ERCOT allocates transmission capacity.",
+   "published": 1797018958,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "791725ee2e8c88dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "196d2976495b4b9d": {
+   "title": "Astroport Patches 166 Terra Pools After Oracle Attack",
+   "link": "https://thedefiant.io/news/hacks/astroport-patches-166-terra-pools-after-oracle-attack",
+   "summary": "Astroport reset prices in two pools after liquidity providers lost about $6,850, by its estimate. LUNA buybacks have funded the DAO, but Terra records show no LUNA payouts from its account as of Dec. 11.",
+   "published": 1797018934,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "196d2976495b4b9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2499ed273a2c3205": {
+   "title": "France Narrows Its Quantum Computing Race to Three",
+   "link": "https://thedefiant.io/frontier/technology/france-narrows-its-quantum-computing-race-to-three",
+   "summary": "Alice & Bob, Quandela and Quobly will each receive €36 million in the second phase of PROQCIMA, up from €12 million in the first.",
+   "published": 1797018882,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "2499ed273a2c3205",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c17afbb1f2e16b5": {
+   "title": "XRP Price Prediction: Macroeconomic Woes Could Push Down XRP Back to $0.65 - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQVBVLXFGc1RubC02X0ZUcWxFOUhJNUFDNHRVWXBxVWJlVTl3aDJRMG16SUMyWG44dlpXZFJOVTFMMjQ2WTU3N2IzTDh0UVNsZGhzaWZVcFdRY0g1OG1HM0RiM3VxYU9DV2swZTMtOVRsVmhRengzYjRXWE9RajdHWF9IeHF1bUVJVVMxOEJZcHRwVkxqTzUySFlYREFfdTN1RFZDYXljckNZVDZvS185dE1CRTREYUhGQ2NSRGxtbjU?oc=5",
+   "summary": "XRP Price Prediction: Macroeconomic Woes Could Push Down XRP Back to $0.65 FXEmpire",
+   "published": 1797019042,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "1c17afbb1f2e16b5",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "abac3b9044f5e365": {
+   "title": "Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9aMGJjOHduejA5Wi05MTQwc0djMUk2Z3IzSTNjTjNTWWt3VHpVR2hxV01jWHNOZzVKVWZXSWE1MXVNdGlhanphLQ?oc=5",
+   "summary": "Sell Polkadot (DOT): How to Cash Out Polkadot Bitcoin.com",
+   "published": 1796974200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "abac3b9044f5e365",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de6dca89a4b7286e": {
+   "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zZE9lVVpMaTRTRFZyTGNJQWZLbFF6R2YtTkVvZjNKSXltV2pqdGRnenpzSkVfYUtQWlo1LXFlSmlYN0tHT0lZOEJR?oc=5",
+   "summary": "Sell AVAX (Avalanche): Cash Out to a Bank or Card Bitcoin.com",
+   "published": 1796974200,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "de6dca89a4b7286e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be53a142a45186c8": {
+   "title": "Buy Ethereum in Nigeria | How to Buy ETH with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5OEdoZEFyR0NBdVVudmVubDlHZDMtSW9QcWpmTzRZeVJmeHZINkxqUVdvellhSEM2OHVLTFd5UlVvR3AwYi1z?oc=5",
+   "summary": "Buy Ethereum in Nigeria | How to Buy ETH with Credit & Debit Card Changelly",
+   "published": 1797005399,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797019288,
+   "id": "be53a142a45186c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "82f6cd8326d79901": {
+   "title": "SEC grants Blockchain full approval to operate digital assets exchange in Nigeria - Nairametrics",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObHB0Qnd5R244N2xWOWJkLTROWnhlVVBPUjRfY21Wek9mbmVOLWJiS0pfX2licDR3Qlo4UjRFbjdfa1FLc01KenFLM0sxM0htVTZKZzVNUDdmWC1WMFZyUTB3dTdCbG5odkpBUWN3clRFd2J4QVhKNWhrMmZUb0RKTzZLUmUySnBnZ0kxYzRtV1gtejh0YzZpeVBfWUlFeEhsVFdtb2RrWGpBU3ZOREY5dHFBU1loMEl6MFE?oc=5",
+   "summary": "SEC grants Blockchain full approval to operate digital assets exchange in Nigeria Nairametrics",
+   "published": 1797000531,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797019288,
+   "id": "82f6cd8326d79901",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0579b02504bd4304": {
+   "title": "Fed's Cook says financial system resilient amid volatility - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnVEcVVaMG1WM1p5QUJobEpGcmxsTHlrZHVWNzJNVmVkTUVDZ2NBUTA0dzFiY2RzdUdUVzZVWWI1ckV6VDN6Z1ZCUzZOVzVyVF9XdmhRdkltdU56QWw4ZWd2c3AyMWJ4cUo4V0hZTlVoeEUzdmRZTEdObjdjZlRYOTNOeFY4dVZkODQ4eGxRZUJHYW1oQmNXMzdjZ2Y?oc=5",
+   "summary": "Fed's Cook says financial system resilient amid volatility Yahoo Finance",
+   "published": 1797016652,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797019288,
+   "id": "0579b02504bd4304",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
