@@ -1,26 +1,5 @@
 {
  "articles": {
-  "0dabefb1d8d1a83d": {
-   "title": "Ethereum BN254 Warning Spurs ZK Migrations - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0Y1MTM2QzM0UmlGaWpDSHNTejFiZDB4a2FBc1A2VWhXN3VIeU5TX1psdG9Ocnl5dXppTk45MGJjOG8taWp6cmxhalF5STJzQUNPM2RnYjA4eDNhY3gySC15QlVTTk1HcnB0Z1dTWEdqbkVrU3Z2c2FWNzNhSDhTeTYxcU1fbGY2WjJ0M2V0bkp4QQ?oc=5",
-   "summary": "Ethereum BN254 Warning Spurs ZK Migrations Briefs Finance",
-   "published": 1796788500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796788886,
-   "id": "0dabefb1d8d1a83d",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ab9b3712ecd7fc7f": {
    "title": "XRP price at Dec 9, 2026 at 12am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFVQVGZnSC1lLXFhZmctTVJCakwzSWpHc1IyTU5rdzFNSVNTT3I4b3dRcy11bDFDQUxWamtuQWlrV0ZSWW9oQkNxTk5YRmRmQmVHZlM2N1VmRzlsemI2bGZqR21aMXV2eFhYUUE0azhFS3JRYVhUNTNlOTZnOU1FNDdScmljeno5ZnlQd1I4NHNUcm96UXgweHpsNlVYZUJGTGFXajBIcmY2ODFTYUE?oc=5",
@@ -194,25 +173,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "b608df13530e972a": {
-   "title": "Trump's letter to the Fed board demands rate cuts on the eve of a likely Warsh hike - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdG0zWUdHYXFFaDNaTDh5V1ZoMXY4bHEyckt2dUQzUlRscHdmNy1zdS04aWVqT2ItSVoxWElIOWg5bzdBRm9DTzNiWXVFT1F2c3A5MGFLTFRNTTNUWElhVERJMU10dzFMS0lJQWgybEZYNzlTT1lTQjhicjZJNzlsWVhObHo5cV94MENiMnZtcVJ1SWNqQ0s5V29QeGplRXJHNHMzcmRSdU1DODlKMHZB?oc=5",
-   "summary": "Trump's letter to the Fed board demands rate cuts on the eve of a likely Warsh hike Startup Fortune",
-   "published": 1796788450,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796790444,
-   "id": "b608df13530e972a",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d55e336d0f78917b": {
    "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0hhM1F5UlhTbWNKVXdJTnhObHZOam1xRC1ITFR1SzlxWC1SUnJNLXZxTkNPZlF6dUZzTkV1djFqZHVWNVNpOFA4ZUlEUEhfX3IwTHB2NExfMVFZbTBTLXpEekJZREFySXFBaE11bFN2aEJVV2pQazhSZENUOXBXQjB2bkJiZVJaNlpjWXpJNGk5WXpIaXpfejY5QlNMZmZWTGJsRnJ5NA?oc=5",
@@ -257,23 +217,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "84c92bec8ee914d7": {
-   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
-   "summary": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ Yahoo Finance",
-   "published": 1796788320,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796791262,
-   "id": "84c92bec8ee914d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "536219d2bab01bab": {
    "title": "Gold ticks up with Fed rate decision on tap - TradingView",
@@ -348,25 +291,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "987a7ecf1a292ab9": {
-   "title": "Indian shares inch higher ahead of Fed rate decision - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXFGRWZXVF9XX1hnbU5tSnh0bE10SG11Tko5VWZ1WE55RGhGbzdRUFBxOVZQc1VrZ1hGV1J0RWpuTTg5c3FLcHQyRjhWRmlWbU9GYm1NUkdpYnZ6VDhIMWlrMUN1Zi1pV0RVZzFQcnlNaDc0cnI1cklMNkR3RWZyRFZVaTRnYnA5dXpiVjlxRW9NV2RycUdtT0kwVldrY1hHZ1pBTUJiNjQ?oc=5",
-   "summary": "Indian shares inch higher ahead of Fed rate decision marketscreener.com",
-   "published": 1796788634,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796791860,
-   "id": "987a7ecf1a292ab9",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -7309,26 +7233,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c42fa03c0d3e5a5": {
-   "title": "Arthur Hayes Buys This Altcoin Again as Whale Exits With a $6.3 Million Loss - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlFMekZQZjVsVEF3VldPdGR2eVlKRmtoeXB2TkVOcENQeFFVOWYyRHExLTR1SFgxZzN2a2hDa1dnRjI0aUl1ajFVcnRyOVR6T2c3am5iQ3dnbGF4V05GSHpEYy1KLVJGWGhVYVhIWW1YUG16LTN4dVp6cGpQelV6LU5lSU9keVd1Y0JXdmZtM0ZQY1FUYjRPclNaXzBTOGoyNDJfZVlzTWtTYzJQaU1fVlVkZi0?oc=5",
-   "summary": "Arthur Hayes Buys This Altcoin Again as Whale Exits With a $6.3 Million Loss Koin Bülteni",
-   "published": 1796788310,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796817063,
-   "id": "2c42fa03c0d3e5a5",
-   "score": 0.075,
-   "words": [
-    "buys",
-    "loss"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -40419,7 +40323,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0aac13674010ce4b": {
    "title": "Purchases by New Customers Rose 26% on Paybis During Cyber Week, as Cyber Monday Crypto Buying Ran 17% Above Normal - EIN News",
@@ -42917,7 +42821,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "696b5d6a9445fc64": {
    "title": "ETH price range on Dec 10, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -59911,7 +59815,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "399774ffcdac0e0d": {
    "title": "Cardano Treasury Proposal Would Raise 2027 ADA Withdrawal Pace 44% - www.tokenpost.com",
@@ -60303,6 +60207,78 @@
    "words": [
     "victory"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3fea0259c0083ee": {
+   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+   "published": 1796961083,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796961697,
+   "id": "c3fea0259c0083ee",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "843fac16a47e36b6": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796946545,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796961697,
+   "id": "843fac16a47e36b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6abf4a93ff6fcf86": {
+   "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85SVk3UmRxbUNYRWVmdFFNVXRudlpEalB2dWh1Q24wX21Tb0VoUkl4SGE2T09ib0ZfUFg5TjYtSGdkbTk5RVFDNURxakRiSEo1VnVtcUx2SQ?oc=5",
+   "summary": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC Cryptonews.net",
+   "published": 1796881455,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796961697,
+   "id": "6abf4a93ff6fcf86",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5d1be38786a1cfd": {
+   "title": "US Regulators Accelerate Crypto Rulemaking Ahead Of Democrat Shift - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWV9pY21aTC1SRi1iZG93NmlBcm5MbjJETUpXVldhLVUwUTlSSkw4cTFyVUh4UjZUWDZIUnkzQXpWNXFPaEc3aThaT3RTS0Jtd3hpd1JVNzFwX01UQTVqX3NzWnZhWmpqY2lXOVVYQ2lYc182ZGNublNYamdySS1ZMXRHcExKSHBCOWo2VXhFTFFWRnJ3NVY5NTZzbWI?oc=5",
+   "summary": "US Regulators Accelerate Crypto Rulemaking Ahead Of Democrat Shift Mena FN",
+   "published": 1796915510,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796961697,
+   "id": "a5d1be38786a1cfd",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
