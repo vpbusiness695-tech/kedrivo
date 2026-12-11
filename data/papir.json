@@ -16,15 +16,15 @@
    "risk_usd": 10.24,
    "notional": 900.72,
    "entry_ts": 1796997692,
-   "checked": 1797000656,
+   "checked": 1797001298,
    "reason": "„Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT“; sentiment BTC −0,38 (133 zpráv za 24 h); trend: cena 46 579 $ pod 50h průměrem 47 127 $; RSI 14: 42",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.73,
-   "unrealized": 11.77,
-   "last_price": 45960.0,
+   "unrealized": 13.36,
+   "last_price": 45796.4,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -51,8 +51,8 @@
      "why": "na BTC se nevztahuje"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": true,
+     "why": "potvrzeno"
     }
    },
    "base_risk_usd": 10.24,
@@ -4071,14 +4071,14 @@
   ],
   [
    1796999479,
-   2064.65
+   2066.24
   ]
  ],
  "next_id": 52,
  "streak_reset": 1796850060,
  "pause_until": 1796936460,
  "equity_last": [
-  1797000656,
-  2064.65
+  1797001298,
+  2066.24
  ]
 }
