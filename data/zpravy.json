@@ -1,24 +1,5 @@
 {
  "articles": {
-  "c83844b3c2bb8c1e": {
-   "title": "Robinhood launches crypto perpetual futures for its US customers - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RSUxnc1RxMFkzdEpuWUI4M3dpaVFzbkgzLWhlV3BDMEtIT1g1azJnbjlBbWVXNG02UFJBaU1TT1lwdFZjSVZBQzFjUG9GNHpJQkoxLVE0VQ?oc=5",
-   "summary": "Robinhood launches crypto perpetual futures for its US customers Cryptonews.net",
-   "published": 1796784853,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796785135,
-   "id": "c83844b3c2bb8c1e",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c550a54882939722": {
    "title": "Bitcoin Devs Propose Quantum-Resistant Crypto Upgrade - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlNtLXN5eEdQcjY0LW93U2NhNTZ0VlU5UmtudjdqQjU5OG1qcXloMFZwS0RqUmtORXpaeU01MTJMVGJhYllCcUY4X2gyY05uYnZONW9QSnFFdTNhVGhHcW5sbFhsbk4yVVNPZWxBMTFDZGZqZVU0alFBRnF1MkczRndTaXRvWU0zUmJVR05nbG4xUQ?oc=5",
@@ -37,57 +18,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "695f6cc559cbb616": {
-   "title": "Tempo Forms 28-Member Group for Post-Quantum Crypto Transition - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZYk82QmNOVHh5NkpoUTlzV3lMbTdneWJKTS1RNXFOY2xtMmVwSW9HNFlCSGtabGJzMnd5Zk94b1FIdTZXQVV2cTJqMkhWaEh0eHNHb2JwNHRtVXM?oc=5",
-   "summary": "Tempo Forms 28-Member Group for Post-Quantum Crypto Transition www.tokenpost.com",
-   "published": 1796784900,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796785862,
-   "id": "695f6cc559cbb616",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "455b11c8616d4c2f": {
-   "title": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
-   "summary": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts CNBC",
-   "published": 1796784900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796785862,
-   "id": "455b11c8616d4c2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8cad10f99c59fcc7": {
-   "title": "Watch Garretty Sees Fed Cautious on 2027 Interest Rate Outlook - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW82RnE3U1R2SVlVYVVKX1hTV2lZQnB0cTFLOEp0Z1hta2xfbnA1NG9aNnFTdHNtZER0MG5YVXJVU1BuTGJyTGJUek1aZVFtcjdrX3lLYnlJeEhERm1nSy1feTJjdXFIWnpRQkx3b24wcTd1SFJNQWVBdGJCUEUtQWp1SHY3cFJKR1lBYl9MTmFsb2ZaUjFDQ3RLenJVcDZ4Q2tYcmpKd0pXU2FKenNjOA?oc=5",
-   "summary": "Watch Garretty Sees Fed Cautious on 2027 Interest Rate Outlook Bloomberg.com",
-   "published": 1796785024,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796785862,
-   "id": "8cad10f99c59fcc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -273,23 +203,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 3
-  },
-  "efcc3ed0ed9f1d8d": {
-   "title": "Multicoin Capital leads $5 million investment in Proto - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVZkQW5seHRFanJyTm1QRnRvYy03bkJQRjBiT1VBd3JOakd0UVRUX1V3dFRQTFluMGVuRHpOOG9HcEVjQnptRC1hQjhOMnlHTy1SU202a1JEVkNKMk1QQmdEYlVqWVlSZGcyZG8xOUVKRzdfUU5BU3VWV2x3bGZIWlI3dUhQVFByY2dZ?oc=5",
-   "summary": "Multicoin Capital leads $5 million investment in Proto grafa.com",
-   "published": 1796785049,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796787663,
-   "id": "efcc3ed0ed9f1d8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "51bd6cbc8e3e6247": {
    "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers - The Block",
@@ -902,25 +815,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "bcc08d2a1b8e60ff": {
-   "title": "STABLECOINS | European Bank Consortium Begins Ethereum-Based Euro Stablecoin Rollout - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Yc2g2dDZvdDloRktleFpTRDBic3NGT3RabkM2VVpHVG9JSHhPNFI0cXBZbTV4MEJib1QtNG1HQWF0b0F1Vzk5ZEpXM2ctZ2NWMHlqWE5iUmdhTnJ4eFRTWWxjbFdUOWIwTEE?oc=5",
-   "summary": "STABLECOINS | European Bank Consortium Begins Ethereum-Based Euro Stablecoin Rollout BitKE",
-   "published": 1796785245,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796791262,
-   "id": "bcc08d2a1b8e60ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "84c92bec8ee914d7": {
    "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
@@ -930,23 +824,6 @@
    "kind": "makro",
    "first_seen": 1796791262,
    "id": "84c92bec8ee914d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5993f2a6e03a6912": {
-   "title": "Trump wants lowest U.S. interest rates as Fed is expected to hike - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TNkcwOGJ5d1RjSFpyNUJ4NksyZnA0cnZlLXlhb0Q2d3hpbmdxS21Jb2M4cGJrUHhSUHdoSlpoemY3UV94M0JxQnpWX085Tlk2dUd5d0ZrcUtfU3FXT1d3dTJTeGI4VGxlZE0tZ0k2YkhhMm81?oc=5",
-   "summary": "Trump wants lowest U.S. interest rates as Fed is expected to hike Quartz",
-   "published": 1796785009,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796791262,
-   "id": "5993f2a6e03a6912",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -2843,23 +2720,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f09d6f57cfdf5965": {
-   "title": "Finalized 401(k) Rule Opens Near-$11 Trillion Retirement Market to Crypto Funds - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSnhDWnpORVNjRUhuX1QyQWZZbzNvRmRza1RfMEUwbS1YbGdTRDUtQkFIbWtzVTJMWGN1SGpWc2VGYWMtRnV0YV9TQ0IxRjZjcGx3anFKYk5kdEFqaXBlYTlJZFVoT1o2NjA5SzJBSmhPZzUxbE1zZmdDTG16cGJ3TXF6WmJiaEdUSFlnMjRVYzBsaTZ6TmxQODlicGdlU1E5QlZONXN5REMyX1U3UTBFMm9IcUNfd2RJY1Zac2ltWlFqb2RORTk4cVlTelR3U2ZtSld3NWd3Zw?oc=5",
-   "summary": "Finalized 401(k) Rule Opens Near-$11 Trillion Retirement Market to Crypto Funds TradingView",
-   "published": 1796785200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796800261,
-   "id": "f09d6f57cfdf5965",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6a0fa8b50ec5519a": {
    "title": "Euro FX futures hold near 1.0870 ahead of Fed rate decision. - CME Group",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclR3TFdnYm1ldHVhR0hzOTZfU1JrVkladGItT2dmYTg1enpETGt1ZHpqYzU5bG9sSGR2cS1MSy1nd2ZSMkhEUkR5ZUphMkE5eTJfMHByUVBLRXczVGtQWmFyTUZ5TU92Ni13eDZEN0d3eDhva21rT19HTWFYTUZVVHJhN3BSV3JOYXB0c29oWHZXalFwRW1sV1Itcjhwcm5iRnZxOFZBOTA2THM3d0diZA?oc=5",
@@ -3448,25 +3308,6 @@
    "kind": "krypto",
    "first_seen": 1796802056,
    "id": "584f8af8f4c429b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9e227c1f480b2f60": {
-   "title": "Ethereum Foundation Goes All-In on Post-Quantum Security, Targets Hegotá Mainnet in Q1 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQN3dHWUJVc3k1T0pqOVJfVmZ6MGZiSl9OQk1zVG5Jb2tVU3BvQktkeU5SVHYxbm9tREczSUN0a2pBdmNZSzZlbXVQR2dXQ1VqZnJMcG5pZEplMktRMEctLWh1MXpyR2k3UVBuQzlEWVBkUHJHUnJmd0sxLUhlTUJOLXBvMl81c1N5MF81WUZLZ2taSXNSLW80ejdPRmJjYTVRZ3d3X3IxN1hUTnlKQVpSTEVGcXV4cWdiazRSRzU5d3dDSUxlakwwNjZ2RWF1M2RsTERhT05hVnJ4dnhLTXA2XzdqU0lsS2M?oc=5",
-   "summary": "Ethereum Foundation Goes All-In on Post-Quantum Security, Targets Hegotá Mainnet in Q1 2027 TradingView",
-   "published": 1796785020,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796802056,
-   "id": "9e227c1f480b2f60",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -4139,25 +3980,6 @@
    "kind": "krypto",
    "first_seen": 1796805068,
    "id": "d354dc02b46239d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9dda9d2eb74dedca": {
-   "title": "Ethereum Treasury Firms Need Liquid Staking To Outperform Staked ETH ETFs, Says Lido - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbUxUNTVkS25GYjJkWnNiYWQ3SU9XV3FhYUVKc1ZDWlVVUS1xZ1RwWTJ6SnZPaW5abUZzdkJsSTZmMzIzS1QtUTZmVERWY0xDbkhZRVkxQzI4N29aV3NGUFdQdTdHdmtBRWZ3NXdFQ25OODBHNXQ2dzFwckljcnZWcUx5b05xMnhMc2RqalF3TDdMbEJscThFbmIxbDRPR3RCM0VramcwaWZTZ0w0LTA2Tm5rVkF3T3EzbktzSlp4eG1UR0E?oc=5",
-   "summary": "Ethereum Treasury Firms Need Liquid Staking To Outperform Staked ETH ETFs, Says Lido CoinMarketCap",
-   "published": 1796785241,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796805068,
-   "id": "9dda9d2eb74dedca",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -37894,7 +37716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55117,7 +54939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "1874efdb055ccd62": {
    "title": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 - LiteFinance",
@@ -60461,6 +60283,61 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0f771cc548b5786": {
+   "title": "Ethereum ETH (ETH-RUB) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUGQ5TGJ3TThMazAzXzZUZEpqOHdrTXZHNl9MX2NuemFVNE51ZVhYbDlEcmR0RmdEVGdoZVVEQ1hZUERYVW1NaDVNU2UxbGxkR19qcFNn?oc=5",
+   "summary": "Ethereum ETH (ETH-RUB) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796879656,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796958087,
+   "id": "a0f771cc548b5786",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "417307a0fa9764d9": {
+   "title": "Ethereum price on December 10: Live Odds - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5STlpLSEMwUVhTWDhWNUJrcDN1c05USkc4X09mTERNVFJZTEVCYU5hU3dNdS1nV1VTQkVvblFTbDVIRnRJMkw3M0ZxMGZTdDNhUkZpR0kzNnY1MFVhQkJWTHZ2WG80NW5jXy1wWEkyLUlYeTV0RkFr?oc=5",
+   "summary": "Ethereum price on December 10: Live Odds Crypto Briefing",
+   "published": 1796917702,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796958087,
+   "id": "417307a0fa9764d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "492748bf7fac2045": {
+   "title": "Bitwise flags AI advances as crypto security pressure builds - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQm03WHBRVnhrVS1yWXFLVU9zVVhxbXZpUF9sdFR3dlU3eUVUU0ZkZzZwbTZ2MTRVNG5SWllDRTRyMjZCamNsSjlVTG5QUFBCYlpkWUdrOWJqajhFOTV1anJRZlcyU0xCZnUtY01IeU1TU3Nnc09iUWxJRGc1ZGFfN09Gb2J0MDBYTWRJT3V5cnNmYjFobnJPMXdpVC1aMVZYUDNtVkh6dE1nUEpmMUozUTFleHdBeVVFU2Fvc2Ewb1RQQQ?oc=5",
+   "summary": "Bitwise flags AI advances as crypto security pressure builds grafa.com",
+   "published": 1796958025,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796958087,
+   "id": "492748bf7fac2045",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
