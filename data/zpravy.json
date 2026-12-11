@@ -1,61 +1,5 @@
 {
  "articles": {
-  "a94db0f568f6ac4b": {
-   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
-   "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
-   "published": 1796793900,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "a94db0f568f6ac4b",
-   "score": -0.291,
-   "words": [
-    "bans",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "397e34bd4acce635": {
-   "title": "Florida Man Pleaded Guilty in Nvidia Chip Export Case",
-   "link": "https://thedefiant.io/frontier/regulation/florida-man-pleaded-guilty-in-nvidia-chip-export-case",
-   "summary": "Hon Ning Ho entered his plea in June and was sentenced in September. Prosecutors said a Tampa real estate front was used to buy restricted chips bound for China.",
-   "published": 1796794080,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "397e34bd4acce635",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7693c7d5d2917df5": {
-   "title": "Amber Group Weighs Bids Below Prior Valuation: Report",
-   "link": "https://thedefiant.io/news/cefi/amber-group-weighs-bids-below-prior-valuation-report",
-   "summary": "The crypto market maker said three weeks ago that it was shifting resources toward AI and adjusting the scale of its trading operations.",
-   "published": 1796794016,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "7693c7d5d2917df5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "12c67fff2210fa65": {
    "title": "Firefly Says Service Is Back, Promises 1.2x Repayments",
    "link": "https://thedefiant.io/news/hacks/firefly-says-service-is-back-promises-1-2x-repayments",
@@ -70,28 +14,6 @@
     "losses"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d8923798d0fa6ce": {
-   "title": "Ethereum PQAI Security: EF Enters War Mode for Hegotá Upgrade - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd29iUllhY3l3TXRkTENXNWtfdWw0WVRNZU8xYVlTMHUzMjJoSGIxWU9HZXc1QUFQdGtBRzFSQzhjeUowZEpWZ1lJcTF1Wk9rQWJtQjBqUTN6Rlh1aTgxS1VZa21lV3ZKc1ItOS1DcDNpZmRTYnVZQlVxQjBzdHhEOA?oc=5",
-   "summary": "Ethereum PQAI Security: EF Enters War Mode for Hegotá Upgrade CoinGabbar",
-   "published": 1796793900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796794852,
-   "id": "5d8923798d0fa6ce",
-   "score": -0.291,
-   "words": [
-    "upgrade",
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -134,26 +56,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9d08b9b7ddb345c2": {
-   "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - KTAR News 92.3 FM",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1hUcHpXZllBRUxNcFJOdWI0Q0pUeV8wRmRoNGg4UGtaYWxaTGxYTEx1SlhkekJIalVNeHBBVml0cmZpR1VVYmRSMTlVM3pFQ002UVFWY0FZbjUxUkx5bUk3WnBzY3JHa2ZFdHdWbTZQS21qSjQwVTdsTkMtWUFwSENsc1R1UFNNaTFsQ3ctRG8zemFUSHh0aThUaHk3OFpRblNpc3NwaW9IZE41MFpHd013UWN0LVh0Nnc2UnNPRjI?oc=5",
-   "summary": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates KTAR News 92.3 FM",
-   "published": 1796794177,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796794852,
-   "id": "9d08b9b7ddb345c2",
-   "score": 0.221,
-   "words": [
-    "lower",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "b2b32b8b6a06a1b8": {
    "title": "How US Inflation and Fed Rate Expectations Could Affect Major Currencies - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWJXc3F3OUFnTDE2MHhKbXdhSVN1MXk0YVRaZFJKcXNoMWwxUDBINV9xc3hwUEp3enc5RUxGX2F4d0tMbmpadzdEdFpYc0FoTjc3a0tIUkpsTmpIVndUYlRDZEhpeUx6b2dDRUZzTkNiSXNLbGtIcXMtem5hUzZNV2hON3hJM3JCWWZ4dkJaazJLT0dKQkdQQTAxSXpLWS1NQl95OEkxWi0xVEI2d0FmWG1UaFFtYWJZ?oc=5",
@@ -188,23 +90,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5d8d0db9927e142e": {
-   "title": "Swiss Franc holds steady against US Dollar as traders await Fed rate decision - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaWs5U3lWZlRFVUxKRzBYQkNNN2VoYjFEczQ5MnVoREU1YkI1RDJhaUlTbGUyVWhaSFlySV8xMEFCaElfaGxNX0oweVhvaTM4ajV3WS1XR2ZHTEZJc3RtbDhPeDdzdnlicnBtWnBnaGZGdEt4UlVTbHhuTUx5LXVPeVlfS1lZZjVwQjVfc016Z0J5R3dlNk1GQndPVjZiWmpXazJmNlE3RnJ2bHVjcmowaW1TWkxDNHVGUkhlZw?oc=5",
-   "summary": "Swiss Franc holds steady against US Dollar as traders await Fed rate decision FXStreet",
-   "published": 1796794225,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796794852,
-   "id": "5d8d0db9927e142e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ece0530499a3b030": {
    "title": "Sui Activates Quantum-Resistant Transaction Signing",
    "link": "https://thedefiant.io/news/blockchains/sui-activates-quantum-resistant-transaction-signing",
@@ -218,23 +103,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d4a8ad5051e452f": {
-   "title": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU250REYtdldqdTlSemFZMWpoSjhHRkg2Q1BldGJIMUxzSDdDTjFnYzBrU3djZnJmR0FYR0JjZnhMMjMwTENLalZ5blROSXlRN2xXN2ZWbjhuWktEcHhPYWNCdDZmQUZ6UDhidlVTdFJNREF5YU55OGM2bmFvSGFkZGtreEQtOThXVlE?oc=5",
-   "summary": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market CoinGabbar",
-   "published": 1796794200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796795459,
-   "id": "2d4a8ad5051e452f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -333,23 +201,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "073d41d9c57ffef5": {
-   "title": "Circle’s USDC and EURC Get UK Green Light for Securities Trials - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBONWI2WmxWT3cwLTRHY0pCekpNZlJtRWNJLWRfemk1N1JIR002dUpQTGp4b2NxOUttazFab00wRWM2cklocWRoUmpZTzN3UE1YR2JleVk3azA5VnpOTlRBTXNLbG1WTGVtY01CNEN3UmRVTkd2OERPeTBKbUU?oc=5",
-   "summary": "Circle’s USDC and EURC Get UK Green Light for Securities Trials CryptoRank",
-   "published": 1796793939,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796796664,
-   "id": "073d41d9c57ffef5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -672,25 +523,6 @@
    "id": "46b9ca99ed8911f4",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a5f8cecb62237bf": {
-   "title": "Kiyosaki Exits Crypto After AI Warning: What Is Confirmed - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWZSRmh2bEdPTDltRmhtbFAtM09TSW9aUVI5eUx0NVFnWjJUaWl3cGlKMU9LSjVFR1Z4bFlzenZBVFVpcGVWSUswTmJsa29hbWFhOVhWdjRmdTd5U1lndUJXTWZEMHFfM1FEbzBaN1BNQm03Qmt4OW12S0ZwdnhnQmt4eXFSV2p6dnRJTGJ6QQ?oc=5",
-   "summary": "Kiyosaki Exits Crypto After AI Warning: What Is Confirmed CoinGabbar",
-   "published": 1796794200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796799058,
-   "id": "9a5f8cecb62237bf",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -2349,27 +2181,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b0c42496c3cc2e34": {
-   "title": "LTC Momentum Stays Bearish as 68% of Top Binance Traders Bet Long on Litecoin - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMHpTYlEtLURWVzliSW1qdmdsYVBaZFBtMkJlSno0bVEycm1XSWExWXh3VWZYTnJIUVUzTXhXQVhGc2lPTjZKVUNoZlJLbUVvRWxsN3V6bkpNMUR3NEtsOVdDcHJfVHRKU0I4dDdRVWkyNVFPNHFJUUtjNEJQZk00N3haWXY1Wk82NEVVNnJ4ZUtfWjBFUEdXMDFDRENTOV9XVG5SdjlpZXowR3RVc21F?oc=5",
-   "summary": "LTC Momentum Stays Bearish as 68% of Top Binance Traders Bet Long on Litecoin CryptoDaily",
-   "published": 1796794200,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796805654,
-   "id": "b0c42496c3cc2e34",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -14653,49 +14464,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "93ccad3fb569f225": {
-   "title": "NEAR Token Gains 5.92% in 24 Hours, Outpacing Bitcoin's 1.92% Rise - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12b3VPdWlEa21MdHIzX2JWNkJnM0hNd0hGdE5HSGo2SjBvcHpPNjA4TWNZYXAwSTdyVVhCUm9aYUpEY3huMDRPdnVWeklhUjItRXJvdXByTVZrMWR6RDgtWjE5NmZabllyeUN5cTFOOFlTWDlJdmJUWExXT3E?oc=5",
-   "summary": "NEAR Token Gains 5.92% in 24 Hours, Outpacing Bitcoin's 1.92% Rise Wisevoter",
-   "published": 1796793900,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796835690,
-   "id": "93ccad3fb569f225",
-   "score": 0.782,
-   "words": [
-    "gains",
-    "rise"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d48be68e144ad417": {
-   "title": "Three Ethereum Safe Wallets Move 58.7 Million EDEN Tokens to KuCoin After Price Rally - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnpTd0tCNTMzRXRjQ0tfcUlWSUVFb0NDLS1lVkU2MmtSUnZhazVLT2Y0N0dkRUhPSlAtcFowUGlWMTZOLVdtZ0huckppbWEtTUUxWlAwVWk2YmFyTmdTVkxWa2VGYzBIMWlzVW85eVV6c2pkUEpnd21SNGNvNXJQXzBLZ1NaM1dtODlaZA?oc=5",
-   "summary": "Three Ethereum Safe Wallets Move 58.7 Million EDEN Tokens to KuCoin After Price Rally Wisevoter",
-   "published": 1796793780,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796835690,
-   "id": "d48be68e144ad417",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -35237,7 +35005,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -37871,7 +37639,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -48396,7 +48164,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -52489,7 +52257,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ab9618e76223533e": {
    "title": "Dogecoin Below 5 Cents, Down 58% in 2026: Is DOGE Finished? - Benzinga",
@@ -56560,7 +56328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d8a6a076d1a3b682": {
    "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
@@ -56709,7 +56477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9b8e9f2840dcf0ee": {
    "title": "Ethereum Price Forecast: ETH stays below $1,500 as CPI holds at 3.7% - www.tmgm.com",
@@ -57025,7 +56793,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3af1f37f2b4abd3b": {
    "title": "Michael Saylor: A FINAL Warning to Everybody Holding Bitcoin - Howl.Link",
@@ -57175,7 +56943,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9a9cac8c35b4f536": {
    "title": "Strike To Supercharge Liquidity! Frederik: \"I Remain Positive About The Future Of Cardano And $ADA.\" - Howl.Link",
@@ -58420,7 +58188,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a24dbbfa3a42b108": {
    "title": "Circle Internet Group Tokenized bStocks Price (CRCLB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58437,7 +58205,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "399774ffcdac0e0d": {
    "title": "Cardano Treasury Proposal Would Raise 2027 ADA Withdrawal Pace 44% - www.tokenpost.com",
@@ -58719,7 +58487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "f29087f144482af2": {
    "title": "Clear Street Selected to Clear NYSE-Affiliated Tokenized Stock Trades on Avalanche - CoinIdol",
@@ -58869,7 +58637,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6abf4a93ff6fcf86": {
    "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Cryptonews.net",
@@ -59637,6 +59405,101 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "65e2a9362a28efd6": {
+   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yLTNZc0ZNSHlCb1hwX3BtYXJKS1dqc1d0LUZac25WUmtnQl9OTTgtX2VESlRqa3kwR1BfMkZMdnVGN0x5U2NYTWl6MG1NS0ZJY1hiS3liM08?oc=5",
+   "summary": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading Cryptonews.net",
+   "published": 1796965790,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796967082,
+   "id": "65e2a9362a28efd6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dadb11c64a5d2261": {
+   "title": "Ethereum developers advance faster post-quantum consensus upgrade - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZXVESnNHN3Z2RW1mNzlMcXNXaTBERUZYbXNqSEhBaDdBN0ROUEphQzV2akhpbTBYb1RtX0ZsUDM2SzFSdGxKVG9ubHNTNVI1SmVDYTdVZlhNSGFMUzJxc19jcnZlNUhEckFubGVtWk12SUxkUC1fMlFvOUhhamZlZmsxNFNQNWJIM2F5TXd5elQ4aDdFcjFnMDdGdw?oc=5",
+   "summary": "Ethereum developers advance faster post-quantum consensus upgrade grafa.com",
+   "published": 1796966823,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796967082,
+   "id": "dadb11c64a5d2261",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a55a1a5f76727d8c": {
+   "title": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ad0ZLbS1YZkx6SUh4N2NBWVJPTms4em5JYXY1N3llakdNS0tDOTlKUUhyODlRcGRma2Y1dXp4Um1icXBHN1VvUUVJS2l1NjEzbzJHT21GVVpIUHdGMVJYSlVjVWtmZGlz?oc=5",
+   "summary": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796918314,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796967082,
+   "id": "a55a1a5f76727d8c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0596abe3c55aa774": {
+   "title": "Peter Schiff Fed Policy: The Deficit Problem Behind Inflation - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzNRam5lMFhPMEZ6ZUF4LW5RU1VQc3U0VmdoZXNGMHNrWV9hampFNW1DWlltYmY1aFNSQkhNa1lVMV9oRzltQ0xNMW5IakRaZEhTT3lld3BJZWRDbTZLSkJVa2t4Y190NlhHYmdJU1N0NldHNFc0R04tQnZXRXM5eGR6Q3FUTHhhSVZqM0ZQai0?oc=5",
+   "summary": "Peter Schiff Fed Policy: The Deficit Problem Behind Inflation CoinGabbar",
+   "published": 1796965800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796967082,
+   "id": "0596abe3c55aa774",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0de0c947aaf8d8e0": {
+   "title": "Cardano's Intersect Says Hack Copied IDs and 4,400 ADA - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjl0UkhDak9fZXBtQ2lwNGVCbnlXT0hwbGs3T3VDZDBvSDlvRnBVU0xjQ1hmYW12aVY3bnQxbnh1ZWpDRmRIcV95Ul9hVm9xV2dSalVYR1Q4THFkWTBubklxdUVyejRzRjVjZzJGLU5sS0N2Y1RUTUh1Vm40VVhFVGxheHo4WDdL?oc=5",
+   "summary": "Cardano's Intersect Says Hack Copied IDs and 4,400 ADA Altcoin Buzz",
+   "published": 1796966687,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796967082,
+   "id": "0de0c947aaf8d8e0",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
