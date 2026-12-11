@@ -1,43 +1,5 @@
 {
  "articles": {
-  "f0df29dd89340b28": {
-   "title": "Quantum Risk Sends Dormant Bitcoin Moving - and Some Big Cleanups Are Underway - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXRCUjNwdl9UWnFiUlhBVklhOE4yTnRCNTB6bC1wYmdEdlJwdlVBQUVxbnRXNlRVTFU4emZzeVIyX3FHeE5fcHlCaU5KTXkxdXotSTM3VWZET2g2Y3VzbnhhaDBja25GbnJyTE1kZmN4cWJPdlY5NVczOXNRUHBWTXlVcWlLY3lHenNodERYeU5hUQ?oc=5",
-   "summary": "Quantum Risk Sends Dormant Bitcoin Moving - and Some Big Cleanups Are Underway Briefs Finance",
-   "published": 1796784300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796785135,
-   "id": "f0df29dd89340b28",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e56125fd20abc35": {
-   "title": "AI Risks to Bitcoin Cryptography vs Quantum - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmozTVB4NzZhNTNQdGk3N3N6ZzFsZUZvSmw0UlhRaFFsdGJJVC13Z252U2xHcHNpdjEyaloxTjNZRVNVeUJjS1dSV3FSdm5hTEtzYmJXNjhvSmtqR09jZ0lGNm1iYlNkN0wwSDdCYnJySks2eUNLaWplZHJFYkRaUUZUbUg2Q3FuZ0h3V0I2WkxvQQ?oc=5",
-   "summary": "AI Risks to Bitcoin Cryptography vs Quantum Briefs Finance",
-   "published": 1796784600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796785135,
-   "id": "5e56125fd20abc35",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c83844b3c2bb8c1e": {
    "title": "Robinhood launches crypto perpetual futures for its US customers - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RSUxnc1RxMFkzdEpuWUI4M3dpaVFzbkgzLWhlV3BDMEtIT1g1azJnbjlBbWVXNG02UFJBaU1TT1lwdFZjSVZBQzFjUG9GNHpJQkoxLVE0VQ?oc=5",
@@ -35264,7 +35226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f80d5c1e47968ce0": {
    "title": "AVAX rose 1.26% to $5.77 in 24 hours, while its price remained below key moving averages. - Pluang",
@@ -37708,7 +37670,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "1fdf13d8bc6d7a5d": {
    "title": "Bitget launched a custody network that lets ins... - Pluang",
@@ -40342,7 +40304,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "3c83b69d5634f2d0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
@@ -45033,7 +44995,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "99eb4bda5e43586c": {
    "title": "US CPI Data Holds at 3.7% as Inflation Remains Above Fed Target - CoinGabbar",
@@ -50867,7 +50829,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "8d2fd1b71dff7a17": {
    "title": "Chainlink fell 31.1% in a month to about $7.33; a weekly buy signal points to a possible rebound. - Pluang",
@@ -51082,7 +51044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4841d72fc15c2b2b": {
    "title": "Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto? - Yahoo Finance",
@@ -54960,7 +54922,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ab9618e76223533e": {
    "title": "Dogecoin Below 5 Cents, Down 58% in 2026: Is DOGE Finished? - Benzinga",
@@ -55307,7 +55269,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "105aae8626cd20d5": {
    "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed - Yahoo Finance",
@@ -59496,7 +59458,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3af1f37f2b4abd3b": {
    "title": "Michael Saylor: A FINAL Warning to Everybody Holding Bitcoin - Howl.Link",
@@ -59656,7 +59618,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "9a9cac8c35b4f536": {
    "title": "Strike To Supercharge Liquidity! Frederik: \"I Remain Positive About The Future Of Cardano And $ADA.\" - Howl.Link",
@@ -60299,7 +60261,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b58490f8e8081c3f": {
    "title": "Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface - Bitcoin News",
@@ -60361,7 +60323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d7e90ddc1afa25c7": {
    "title": "APE FIGHT CLUB #11 | Friday Night Fights | Suited Ape Society | Cardano Feed - Howl.Link",
@@ -60393,6 +60355,109 @@
    "id": "d015e61197870241",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b702d6d14ec1583": {
+   "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+   "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+   "published": 1796957007,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1796957466,
+   "id": "0b702d6d14ec1583",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "920190531031d8f3": {
+   "title": "Ledger Wallet Security Alert: Is Your Bitcoin at Risk?",
+   "link": "https://bitcoinist.com/ledger-wallet-security-alert/",
+   "summary": "A possible security flaw has raised concerns about Ledger Bitcoin Taproot accounts. The scope and affected software versions have not been confirmed.",
+   "published": 1796956815,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1796957466,
+   "id": "920190531031d8f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8396e14c1954e309": {
+   "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero” - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSmdYdm9vMzlZYjAzNGR5S3VzUzhiVGJPaVJacHdHWHE1S3EtNG51NEhBdFhyYjNBc21ob0Z0bnJEb1RQRXJlbXBzWGFHYlc0WDFuZFpUbGFVcVZTTkJ0dDNzSkFfdks1cVpNVjBOS3BGSnZsYk9qYU9OeVVBY3AwZVBESC1RQjl4UEh3Umdub2tHSjJZQzlEYjd5WE1WZkpFZFl6SE1CR0liaGpodmNtbmtpRWc5UXhDN1F5aVR1bm03cVRL?oc=5",
+   "summary": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero” TIKR.com",
+   "published": 1796950575,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796957466,
+   "id": "8396e14c1954e309",
+   "score": -0.635,
+   "words": [
+    "hawkish",
+    "rally",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1a616026963a1c8a": {
+   "title": "Institutions shed Bitcoin and Ethereum amid market slump and quantum fears - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZUNlZ0lNekFRYWFpYl8zOEUzSEV3ZkJDaE91NXEzV3U2Sm84N19aUEtUM2d1R245UU1OM3Nzdm9aTFJTaHphOU9FSVBJWFdGa1I3eXJ4eTlNWkJ3dlVEVnpaQ3pNV2gwbm9PcHFqM1JITVRjc0JCR2NPV2VqVHBhVjVpQVo0UTAtLWZaMWlmMHkzaTY0RDZXNnkzZF84VnRUTnNCYWFGS1RiY1IxejZHdVUyak1lMEpGc09sOE0zUzRqZnJYNDhsdmpCZUNQR3c?oc=5",
+   "summary": "Institutions shed Bitcoin and Ethereum amid market slump and quantum fears FXStreet",
+   "published": 1796956163,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796957466,
+   "id": "1a616026963a1c8a",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "378cf2d8f7b68f88": {
+   "title": "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXZEWXhzbmVXZG5YZXFwVVlpOU8yUTNyMXZRdjVERkduTzN0TVJqSURVMHZHWWZDTDExMUZxdlY3Zk83bTdaRnBFOWZqR3o3SG5oMkxyQ3N3UDRrTzMyT0hCSFNtTDBybks2M3FzU0FYblJXNk0za1F6Tlc5b3hzMW9PZXFXY1ppeEZ4QTQzRDUyWjIxTU5qRA?oc=5",
+   "summary": "Nvidia Stock (NVDA) Gains a New Bull in Canaccord as “Risk/Reward Skews Positively” After Recent Selloff Yahoo Finance",
+   "published": 1796927400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796957466,
+   "id": "378cf2d8f7b68f88",
+   "score": -0.482,
+   "words": [
+    "gains",
+    "selloff"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
