@@ -41,25 +41,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8f31e179bc594f9c": {
-   "title": "Solana Foundation forms post-quantum security working group - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTJsWmtqNlAzYjZBY255RkFpWUhjUEtYZ3RJdHRGWS1qMk01a2RqbmFDV2dXTUllOC1Na2gxZGZsRkk1U0twRlNmWm5HRTVNTkk0aFlSaWNORDg3UzZEWllDdjhUU2Y1dDg2NGNBM1ZqQUpZR0pzTkh3akltV0xrRUNqUXl5THp1ekEweHVBd3N0Tms?oc=5",
-   "summary": "Solana Foundation forms post-quantum security working group grafa.com",
-   "published": 1796859512,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796860254,
-   "id": "8f31e179bc594f9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "57b690cc8d445f45": {
    "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
    "link": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/",
@@ -140,25 +121,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "010d227471708197": {
-   "title": "Cardano's Leios Testnet Tops 30x Mainnet Throughput as Attack Drills Begin - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mWlhsdzZKTFdlLU9FampBX2psQ2hhMWhyaUZXbzZtZTdQQTNUdExMVmVubm5BMEpzdDJYTnktOFZVRnFsR2g2eVRnMklhUmhIcmY1R2h2bEFTc0dyMS03YVFXa2I5NjBXZ25uSmZPeFVoWVlyLUE?oc=5",
-   "summary": "Cardano's Leios Testnet Tops 30x Mainnet Throughput as Attack Drills Begin BigGo Finance",
-   "published": 1796859300,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796861459,
-   "id": "010d227471708197",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "23bd511db5412da0": {
    "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
@@ -493,28 +455,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "32052e7699412920": {
-   "title": "Bitcoin Drops on NSA Encryption Warning - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-   "summary": "Bitcoin Drops on NSA Encryption Warning WSJ",
-   "published": 1796859286,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796864480,
-   "id": "32052e7699412920",
-   "score": -0.782,
-   "words": [
-    "drops",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -35161,7 +35101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a07d1a69a88b78f3": {
    "title": "Spot Trading Tournament Season 16: Trade to Share Up to 400 BNB Token Vouchers - Binance",
@@ -45088,7 +45028,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -50684,7 +50624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "16586bfc76e6c9ac": {
    "title": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55818,6 +55758,162 @@
    "macro": true,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "7b25e907904bf12d": {
+   "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
+   "link": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
+   "summary": "Treasury funding held steady from Dec. 7 to 9, giving traders a baseline for watching Bitcoin futures at year-end. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797031824,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797032458,
+   "id": "7b25e907904bf12d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b779122c11ecf16b": {
+   "title": "GameStop Sells All Bitcoin, Keeps Big Cash, eBay Stake - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVThFTGIxSXRJd20yQ2Vua0ViRzVwVUZ1YXVlSTBoVG5kMjRnNHdpNXExcktRR2Nza3RXd3lUWkNXY2JXbW9WSWNjTmxhNUl5SFA1bmtDa0ZUOGlCT18xd0l6TmVrU2x0cmJGTkhNaTRNZEsyeTJxRW1KZXRQd0I2ckVfS2lSNTdWWldVRF9nTXphZw?oc=5",
+   "summary": "GameStop Sells All Bitcoin, Keeps Big Cash, eBay Stake Briefs Finance",
+   "published": 1797031800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797032458,
+   "id": "b779122c11ecf16b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e23c816f94f949a0": {
+   "title": "1 HYPNOTOAD to XRP - HypnoToad to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xVWpkUHVKVTlrNzQyQ3JZLTRoUjBDSGFXLWJqekxCUUVBOUlrTGFVV3lydDRaclQ2NDlLZlU4eno0VDRkbFByODhTTmFvMkl0aGkzWUNoa0NVc0tMYXlGUUhn?oc=5",
+   "summary": "1 HYPNOTOAD to XRP - HypnoToad to Ripple Live Exchange Rate Bleap",
+   "published": 1797023230,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797032458,
+   "id": "e23c816f94f949a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5692811a59b94078": {
+   "title": "Ripple ex-CTO David Schwartz again denies being Satoshi Nakamoto - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUdUNDBMVk1jR0FNRWNxODBSSTl1UUw5eEdWcGc0TUNZZGplVVVxUGkwTFBZUlZYd2F3aHRVY054MWFVUktoX1NPR0hjc1RsRGRSbFZQZWctMjRmVTE1ZXRXYk5iV0VZeWZ4aGlVdUU3dC1rWFl6cU03bXd4X2phNnlORHBRZjNOdFQyVFU1dFcwS1lxS29nXzFOUXdiVXpKSjh5WDU3NEplekdSV1I4?oc=5",
+   "summary": "Ripple ex-CTO David Schwartz again denies being Satoshi Nakamoto 디지털투데이",
+   "published": 1797022800,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797032458,
+   "id": "5692811a59b94078",
+   "score": -0.537,
+   "words": [
+    "denies"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "abdaac2db8ec1298": {
+   "title": "Avalanche and Ethena Expand Banking Capabilities Through MoonPay Integration - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BYlJrRGNBLUlZaDc4Q0UxTWRNQzRjb0hpaE9FLXltT2Y5bzFXanpMQ0FLZC00NjJ2Q0FvdlJpdUhRanNxTGhUMXlwNUJoRkRCcGNlWGFENHdEY0R1a242dEJpMm5wTExxZGdGOFlZMVdTTVp5d0Z5QVlNYw?oc=5",
+   "summary": "Avalanche and Ethena Expand Banking Capabilities Through MoonPay Integration Kriptofoni",
+   "published": 1797030120,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797032458,
+   "id": "abdaac2db8ec1298",
+   "score": 0.422,
+   "words": [
+    "integration"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72a5c2abcf749955": {
+   "title": "Anchorage Digital Partners With Atlantic Council on Future of Money - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzFmY1VkMThnZE5Ic3ZhTFlHMFVkNzNiTWhITlRLT0NWeUR0enNvQ3FsQWVCV0ZmUlhKOVhTS3JxeG5JdWNXc0t6ZHFQNzBCb2xFamYwWE1Lb3E0ZEsxbUFhdWZkMEVHbU9qemlaSmR6aEJPOElGN25uWXhGT0JiNTRoZjJZUVZqS1dEeU5fb1VCbmpHUDYzNnhNWQ?oc=5",
+   "summary": "Anchorage Digital Partners With Atlantic Council on Future of Money Crypto Economy",
+   "published": 1797024091,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797032458,
+   "id": "72a5c2abcf749955",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3aed6177aca8b6e4": {
+   "title": "What the Fed rate hike means for credit cards, mortgages and savings - New Hampshire Union Leader",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWV9RODc2Ull4bENkb2lZSWhoYl8zUzFqeF9xT2VEUmlkZnRadFE0WE1RTGxMNldrbl93ZjN0THZZMVFRU1pIZ1czREx4MjJwREF4Qm13cjV1RTRvNnB4YzhCU2M3cHJHekNnZHRzM1ZWY28tX2lKWlJlUkxhLWFNWmszdVNZcXVia004Ry15MnRaWU5wQnppY0xPbkc1QjlIdnZBOTM2MnBSbWU3b2F3MnRUbVRRaV9KS2JCNHVvblU?oc=5",
+   "summary": "What the Fed rate hike means for credit cards, mortgages and savings New Hampshire Union Leader",
+   "published": 1797032393,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797032458,
+   "id": "3aed6177aca8b6e4",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a2e0b5725ddb993b": {
+   "title": "'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom - MoneyWise.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnBucHNuVUNMVkp0b2lLc0tTMGVkTVhYUGRNVUVJUVB2WHBqNWZQdU9yWWZKakhjZ0dyWTNCYVRGWGhXNTZLOFQzMlFOR21leWZLSXNEel9EUzJmeWVROGFoZW96NFlQUWJxVTlTNjBVS25XUTJZMTJnX1ZhR1dBc0tqdUhnVWs?oc=5",
+   "summary": "'I'm not a day-to-day financial-conditions guy': Fed official shrugs off the stock market drop as more rate hikes loom MoneyWise.com",
+   "published": 1797032323,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797032458,
+   "id": "a2e0b5725ddb993b",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
