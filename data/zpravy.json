@@ -1,81 +1,5 @@
 {
  "articles": {
-  "0dbe5ce0f9bcc9d9": {
-   "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
-   "link": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports",
-   "summary": "The Washington Post cited one current and two former US officials who said the sharing was meant to help American AI companies stay ahead of China.",
-   "published": 1796775788,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796776149,
-   "id": "0dbe5ce0f9bcc9d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d36fbd089c289109": {
-   "title": "Peter Schiff Says Bitcoin Is Still Overpriced at $47K - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTDBnZUtBMGM2Z2IzeG9Rb0NXMl9neWE1Vm8tSnREYXMxUDhpUHAyQUpmZFZvTnBKcFpoeU1aVzhiemdJX2lyMTRGZVpwT3RqbDdvY0J2bVY?oc=5",
-   "summary": "Peter Schiff Says Bitcoin Is Still Overpriced at $47K Cryptonews.net",
-   "published": 1796775889,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796776149,
-   "id": "d36fbd089c289109",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1206df7e86ed4da8": {
-   "title": "ETH Price Forecast: EF declares 'war mode' until Ethereum is post-quantum AI secure - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0dZZHI2QjB1MU4tdnZ5ZU8yY2d0WUhyd3JYdHhiMEJFMjRQZlUwRjF1ZEhXQlBuaktpVTAtdkY5bU51QnRESEpBbG9ReEtrWVZkSnRUOThRLWFBZkRjNHUxZ3p3R1NQemFiMVJnWmtIYlFweGRvMmhJSE1VcmN2X1RIQVBJbE1MWHBRemVGUDFPd2Q2VElSVlUzcGpKUG96OElBQ3U4ckZMT2luSTNDREx4akVlVU9TNFNYN0hlZW9adm53cG4tZ1Nzb2cxS05KZndURERfaw?oc=5",
-   "summary": "ETH Price Forecast: EF declares 'war mode' until Ethereum is post-quantum AI secure FXStreet",
-   "published": 1796775807,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796776149,
-   "id": "1206df7e86ed4da8",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0626dc30516bce7c": {
-   "title": "Former Trump Treasury officials clash over expected Fed rate hike - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HYUFDQ01HTkRDancyNWlBdFFkWk9HMFBaTzZydmdXanRKNWkyY0tjQ1AzYVVFSkdlSnFCVnpidWEtLWxOTXJlSVBUN0xKMGVMME12TmtGYmtDT0E?oc=5",
-   "summary": "Former Trump Treasury officials clash over expected Fed rate hike Fox Business",
-   "published": 1796775727,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796776149,
-   "id": "0626dc30516bce7c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "f30d5d9751642ac6": {
    "title": "SEC closed inquiry into Trump-linked crypto venture - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUNBZTU0dEdPWGVOblJXY2VMbm0tTjNQRXNXLU1VNktXZnZQS2ZWdzNyMmpSWFlxZVZEa3U5UmNfYjdaUEpwbjZLTG1aai12cUFqLVhsX3otT2ZOTWtiX2ZyNC1Pd182WGl1cWFnSUM0WXdsVlRUb1RnbFlld2w5MF9kVWZUZEF3?oc=5",
@@ -92,61 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "156d1d96a4ce4f08": {
-   "title": "A second romantic scandal is blowing up Nvidia's stock filings - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkswbF9FY09IckhhMmZocDdMcWJNTkpXU05zeXFQZmh3RmIyZDFpU1pWbWZVRGhFT1pFVk1xN1c3aWNBZDJ5NUlKS2lLdzdhUXFtTVdjdkpUWWwzQU85ZHgwbnJsY0d0bGtXVllDZkZJNFFRcUQxZnJYYnItVXJKcEtZXzVaMkhVOUFUaEdSNGZQNkNtaTNMa1F0YkRuZw?oc=5",
-   "summary": "A second romantic scandal is blowing up Nvidia's stock filings Yahoo Finance",
-   "published": 1796776080,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796776857,
-   "id": "156d1d96a4ce4f08",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "99f129971262b4d6": {
-   "title": "Euro flatlines above 1.0850 as traders await Fed rate decision - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlYzUVNsRUxFaEw3V0NOOUhDQVh3VHkxS0JmTFdISDBwNjBDNmluT0xqMU9tbENWQ21YcWlxelpMbHAzaEwyX0hYZXpYUUxoQTM4WVlBUXlHdlpQNkJINXNyTXQzb0U0ZS05em5OVDduMEJiNW52X0tDMkNCd3dWSmJHWU5UZ1pWNHVsdVdWWUxqQ21LRWRDN1VySkpUcm52SDh5Ql9TOA?oc=5",
-   "summary": "Euro flatlines above 1.0850 as traders await Fed rate decision FXStreet",
-   "published": 1796776271,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796776857,
-   "id": "99f129971262b4d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "72323b277a288968": {
-   "title": "Robinhood Launches U.S. Crypto Perpetual Futures With 10x Leverage - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XaDFnSWI5bEhwYzVlOFVHYXJJb04zZV9JNHpXVkFaaUJtWmJxSmZ3aS1jUi1DOHRfTWlrM2VqQmxxbll1bHh3TVVaTmlTSHkzQWg2bFdZZ20?oc=5",
-   "summary": "Robinhood Launches U.S. Crypto Perpetual Futures With 10x Leverage www.tokenpost.com",
-   "published": 1796775840,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796777453,
-   "id": "72323b277a288968",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "aed64762f5b66254": {
    "title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
@@ -203,23 +72,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "21b39f133f76eb08": {
-   "title": "Gold subdued as US Fed rate decision looms - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaklGVzl2enN4MWs0emJENzRRUHV0V3VnbE55dnNCUlh6SHZZYzd0SkpTa0xTeFZfc1haOUF1V0VGZ0VSb2M3a1U4Y3FnWnpkcXM2Z3hfaURvUXFyT2xYNkxPVHNZTlFQamRNX2NKMWlobVhBaWZWY1k3NTMzQTVjcVVrU04zVkpwY0xQRVltQXROY01wZDR0dkh3bGF4dl9rLVQ2b0VYUVMxZVAxaU1ZeXFR?oc=5",
-   "summary": "Gold subdued as US Fed rate decision looms TradingView",
-   "published": 1796775660,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796778088,
-   "id": "21b39f133f76eb08",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "ef217d89b77c67d3": {
    "title": "British Pound faces downside as US Dollar gains ahead of Fed rate decision - FXStreet",
@@ -422,23 +274,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2f0ac33e49f7505f": {
-   "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5",
-   "summary": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take Yahoo Finance",
-   "published": 1796776200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796779257,
-   "id": "2f0ac33e49f7505f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "15818a26b5efb080": {
    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict - CNBC",
@@ -31353,7 +31188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a465a31706e77de5": {
    "title": "Q3 2026 Ethereum Validator Performance Report - Coinbase",
@@ -34409,7 +34244,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d20de3b5e7f9dbdb": {
    "title": "A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim - BeInCrypto",
@@ -38583,7 +38418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c54306efcc61593a": {
    "title": "Binance Research Unveils Migration Plans for Post-Quantum - Coinfomania",
@@ -46127,7 +45962,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "0d89b395fd29f6e7": {
    "title": "‘Fear is easing’: Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
@@ -46691,7 +46526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ead65911ba6c4fe3": {
    "title": "French Bank Societe Generale Inks Bitcoin Custody Deal With 21shares - Bitcoin News",
@@ -46857,7 +46692,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fcb2c1cae7c29826": {
    "title": "Solana price falls 30%: Can SOL hold above $50? - Crypto News",
@@ -47281,7 +47116,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6c0537d28aeb7a59": {
    "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike - 24/7 Wall St.",
@@ -47721,7 +47556,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "7709df23a28dec80": {
    "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions - CBS News",
@@ -51859,7 +51694,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "56a55089d008e403": {
    "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike - MarketWatch",
@@ -52751,7 +52586,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "4059c37aa6603305": {
    "title": "Bitcoin holders see first paper losses in nearly 4 years - Yahoo Finance",
@@ -58297,7 +58132,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "dccfe9ad4029b7c2": {
    "title": "Here’s what the Fed’s rate hike means for St. Joseph County homebuyers - WNDU",
@@ -59008,7 +58843,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "b059e8eadfe444d9": {
    "title": "Fintech stocks slide as prospects of more Fed rate hikes and crypto losses weigh on the sector - CNBC",
@@ -59528,7 +59363,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "378b5f93bab2b675": {
    "title": "Why the Fed changed interest rates and what it means for your wallet - NBC Los Angeles",
@@ -60452,6 +60287,59 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "d043071844ae6956": {
+   "title": "Chainlink's Sergey Nazarov says post-quantum security could spare blockchains a card-replacement headache - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53cTFKS1lFLVZyemlaMDFXelRFS3ZSR0otLVdBSXMyT0I4M3BUb0NZZ19feld0UGxuV0NTcGVTUG5UMVYwdkI0RlVlZWUwSkcyd3psN1N6WFE2T3IzeWV5UUdBV3gzU2htSHBoQjdOQU5hWlVwUkUwUGplSzNtdw?oc=5",
+   "summary": "Chainlink's Sergey Nazarov says post-quantum security could spare blockchains a card-replacement headache Crypto Briefing",
+   "published": 1796948535,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796949087,
+   "id": "d043071844ae6956",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8cacddad6c7b22e3": {
+   "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
+   "summary": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang WSJ",
+   "published": 1796945465,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796949087,
+   "id": "8cacddad6c7b22e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24b3c63f7798322e": {
+   "title": "Amid high prices, the Fed raises interest rates. What Tennessee consumers should know - The Tennessean",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzNrUVBpNjZKMmptZ01JWDZJeUFIWEN6bUNhUk0zeDFvSkN2R1dNbVlRbzY1WTlQSWNMQ0JUbmVOTVNtWnlILWtlelg0VGtrMFYwT3IzZUdvWEs5c2NkUjNscXZuQ3Zia3VYMWl5dFNKeHFPd1V1c05PWFVLSHpZNzlTbmFyVTd4STk4TWhDaGVrUTZvODhEeUJrampMV3FQZmFHZ253?oc=5",
+   "summary": "Amid high prices, the Fed raises interest rates. What Tennessee consumers should know The Tennessean",
+   "published": 1796928060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796949087,
+   "id": "24b3c63f7798322e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
