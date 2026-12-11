@@ -1,43 +1,5 @@
 {
  "articles": {
-  "4b13e61a397fc87c": {
-   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd3dFNkNULWh1SkJFZmFoME9DdzZaVGRseVdLOVFPZXlEdHBONlBISVA3Y3VRblRrRmpxSkp2Z0RPbHhDbE9oSm9XM1gzR2k2ZndlMlRtTFRqZHkzR292emFaUjZCVlVaUUx0MWxoWlpXZklFSDNFR1lUZmFZbmt2RHU5WFU5aVJLbHRPdHR6SW9CcVFDeVVtR3ptSUlPV0I0eEZKXy1CbXJBODRyMVctMVpZVTJHcHhuZS1hOGo1Zm1zdzlHeVlpV2FCcFFlODVhUUFuSTdQRjlidjVYTXlV?oc=5",
-   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. The Globe and Mail",
-   "published": 1796791324,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796791860,
-   "id": "4b13e61a397fc87c",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "dbfb1a572f0cc9d0": {
-   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IZUNVNFN1a2RiMmQzVENKWkF5dFF0SFlSMHZiUjJ6THlYSGRTVDFMNW9FRHdkaDRTWHJRSzNoVl9FcktxN2dZVzYwYnVGVC02a0VEU3FR?oc=5",
-   "summary": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers Cryptonews.net",
-   "published": 1796791783,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796791860,
-   "id": "dbfb1a572f0cc9d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "edf2e02b353a8989": {
    "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
    "link": "https://bitcoinist.com/gamestop-bitcoin-sale/",
@@ -53,27 +15,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e84041f144d33456": {
-   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMzlMSXl6U1had3RucEd5dHpuLWNMTGhWYzNDWGMyTURlcmFGRVF5dFV3ODI3Z3czRUZ6UkFIVnd5ME0ybV8xOXJYaVNGcFIzc1VacE9IQVhMM2ZSZU1VR3lsaVpEVWxFNDI5RmIwNFdOa2J1VVg1T2JmZVhrakdhMFl3WG90VG5JYTJvM1dKY3hMdm16cEU1SU5TNlRmcURvaXRYQmRtNnJSX1Mwd1Rwc3R5RVNaa1BGd1JCRjdfb0pTWG5OV1lNbDBhU2Z1T0tGbXctYQ?oc=5",
-   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. The Globe and Mail",
-   "published": 1796791692,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796792495,
-   "id": "e84041f144d33456",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -139,26 +80,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "33b9d0d51e9ef9f6": {
-   "title": "Silver Price Forecast: XAG/USD rises to near $45.50 despite Fed rate hike odds - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOODFudWlVMFByQWV6YmZLcTAxejZ1QktoNzJIQ3FEeGwxcG81aVJRcU9ITnZ2SFJyeENZYnZrbFphM2hlbXQ1Yk5LbGxHR19FODhCZmFwNmJ2QmN5VFBNMVZPbDJ1cm1ubW5ZR18yV01vMU5LdnRYRzc2UDB4M1NjblhwTTlIOThlSXVPWGJKajlmQjdqbmJ6TnlFZFRwTTE4U013OEhVU2R0VTN5c2VlclAtX2JGdUZFa2c?oc=5",
-   "summary": "Silver Price Forecast: XAG/USD rises to near $45.50 despite Fed rate hike odds FXStreet",
-   "published": 1796791756,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796793061,
-   "id": "33b9d0d51e9ef9f6",
-   "score": -0.588,
-   "words": [
-    "rate hike",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "92696a5fca4dbb60": {
    "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Q0F0MUl3T1Jvd1ZoQTFYenE0TG9wNFhUV0doRlVKQmN3QUdTVlNlQ1V2Z2xRbm9VaFFNcnlfanNaR29zYUhzd0FNWmMyRlYxZ1VWME5WbkhxT2VhbDNPcmpOeGhDaGdoemc?oc=5",
@@ -178,25 +99,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "30ddb8da1f31bfd1": {
-   "title": "Trump aide emailed Fed’s board urging lower rates - CNN",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
-   "summary": "Trump aide emailed Fed’s board urging lower rates CNN",
-   "published": 1796791680,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796793663,
-   "id": "30ddb8da1f31bfd1",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "ab3480c37c269628": {
@@ -2165,27 +2067,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "efb5254f9bc16b91": {
-   "title": "Former Ripple CTO in XRP Freeze Debate: “They Just Can’t Force Others to Accept Changes They Don’t Agree With,” - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TMkVCWmhCa3lvWkVncXVjTXFHMG5Sbmc1dU5EeG1SbS1YZldZaDFFZllpcW95QmZqdEo4?oc=5",
-   "summary": "Former Ripple CTO in XRP Freeze Debate: “They Just Can’t Force Others to Accept Changes They Don’t Agree With,” Howl.Link",
-   "published": 1796791489,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796803287,
-   "id": "efb5254f9bc16b91",
-   "score": -0.716,
-   "words": [
-    "freeze"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -12365,25 +12246,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "413fc8d797225dc5": {
-   "title": "Arbitrum One Leads Chains With $7.4 Million Rise in Tokenized-Fund DeFi TVL - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHNWbTVlUUxhWnlOVFBUMmNEUVNfY1l5aXJ4SVlUX1dmS0RiUFluR05Hd2FBM3pzRDkyd0phdEQxZWMzcS05bWY4Y1JnUDVyTlBmM1lQbG9jWVBFazNkb1VvdHZqY2dZamh0MmFNOURlVmlmNUo5Ymg2MnByTnprcg?oc=5",
-   "summary": "Arbitrum One Leads Chains With $7.4 Million Rise in Tokenized-Fund DeFi TVL Wisevoter",
-   "published": 1796791440,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796829654,
-   "id": "413fc8d797225dc5",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -36036,7 +35898,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53259,7 +53121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1874efdb055ccd62": {
    "title": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 - LiteFinance",
@@ -55229,7 +55091,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "15c2b67614029c96": {
    "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - Yahoo Finance",
@@ -56608,7 +56470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9f12a48375e20af7": {
    "title": "Quantum computers could crack bitcoin in just 21 seconds, Google says - The Independent",
@@ -58834,7 +58696,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "24600cedfc80a161": {
    "title": "Washington Judge Rules for Coinbase in Staking Case",
@@ -59791,6 +59653,145 @@
    "id": "5e080bc68ec912c8",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7434b3cc62a1e89": {
+   "title": "On the Chain: Bitcoin slides below $47,000 as persistent inflation derails crypto recovery - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQR0VxcU9Mb3Yzc1hvMHZtWExtaFprZmhRVVY2bFNoazVZWmtLM3ljdDBsM0dtZE5KUzAtTjBxZEZHd0dxWGxSVWtfX0NNOWpsdGdMYnRCNkNmWVVhbTdPR2EzazFnT3VjQnNuS2RmM0V0Q3huZ3ZkVW1aM1Y5SlBtdzIzdThUTUZHTVZhb21rcHZCTDNSVHB0eEdDcWFtc1RlY2wydWRlNHFKckp3RnAtYmJtV25LRmsxMUowT2N1Ylp4Yk5jbWZTWUFlZWFmZ3UxQjVwOFgyaVlUOGlTRzQ0UE5zR19yNHV1VURxWlFKOTY?oc=5",
+   "summary": "On the Chain: Bitcoin slides below $47,000 as persistent inflation derails crypto recovery Proactive financial news",
+   "published": 1796959200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796964656,
+   "id": "f7434b3cc62a1e89",
+   "score": 0.0,
+   "words": [
+    "recovery",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a3d00933ed7c47c": {
+   "title": "Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ29pclBmdWNGVzFuY0cwRUZibHBEZ0pKcVUtYUptR3VWLUNGMkZIVm04WGdhcEFJMWhJQk5zeVl3eGZvelU3RWVSdDc4Y0llQVR1MllkM0hzLXJqOHBZUTdtZUphekJDWGduajltNk1DVXl5NEstS0U4TTE1dEJ6QlVDaVRHcDBGcVRNZlFSM3FIaTVuOEVfVlZvcThvZFMweXFNcDR0dGtVb3gxaFBndkZ2aGp0d2h3QzJhYkc4VkRaLTA?oc=5",
+   "summary": "Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks CryptoSlate",
+   "published": 1796958600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796964656,
+   "id": "7a3d00933ed7c47c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1afeeaa3067c28b2": {
+   "title": "Nexo Executive Advocates Hybrid Cryptography as Bitcoin, Ethereum Race to Address Quantum Risks - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalZCT3Z2Z0ctWXRUcmhMcWRZemtUcnpqSE9vNmlOWUh4OFBfY1hJN0J5cmhsd0N4d0RueTlKMGxvZVpxczRONmJRU0J3QXd0UUdKX1RCQWxQek1tM0dyYUdmdlhheDNER1g4M1M4NWw5NFhZREd1TEJTSFdIamZINnVpUXh4MWhieW8xcUlWM3NBdER3R2ZzdkYyaXI1Ymh2SURsemNwYTczUE56ZGg2T1FfR2ZlemJtQUtIS3NXMDE?oc=5",
+   "summary": "Nexo Executive Advocates Hybrid Cryptography as Bitcoin, Ethereum Race to Address Quantum Risks Bitcoin News",
+   "published": 1796952600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796964656,
+   "id": "1afeeaa3067c28b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e21a20c6d24caa7": {
+   "title": "Ethereum Institutional Establishes First Global Office in Abu Dhabi's ADGM - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSFNIeG1VcUdLb0xIcktQdlNyT1NubGhCWlBCQWtYTHpVQmNGSkNoekd6TDJBTTNDWkp0aXBhRENLVGRXaXBaN1l3M3UtVnhrNFVjTTZWWkh0MEFMWm1hb2xmcmIzdms5b0YzVFE0ZUc5d1RyU1IzcmpVdGpCeXJSUVdFaVBmTnkxSmNIVWVmakZOd2djby1oN1hYQmhaWjBpX1RldkltdGxhLXFuREFweEVSOA?oc=5",
+   "summary": "Ethereum Institutional Establishes First Global Office in Abu Dhabi's ADGM FF News",
+   "published": 1796964627,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796964656,
+   "id": "8e21a20c6d24caa7",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05e61a6b89846d1a": {
+   "title": "Ethereum ETH (ETH-INR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZ1kxMVd5TTR6LTY5aEd2RTNJczZ2dnh5b0swWjFheFhtYlZfbEVITFdZNGxfelI0MFRpRFVkb24xQ3hGYU9aSzNybzVWWVp5M3R4Q1FB?oc=5",
+   "summary": "Ethereum ETH (ETH-INR) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1796896830,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796964656,
+   "id": "05e61a6b89846d1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "560d8e9eb35948d9": {
+   "title": "Nvidia: The Dark Days Are Over (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzhTNkt1TkRLdEQ1TmJIa0xRUUlwVzRLNUtyRDFzTDZIbkdzZkxtOHRZX01MMEFROUNLeml0MWNxanZDVUZhaTNmNnpmT2JESGlVM3lmS2Uxek1jeTlrN2VUV3dDMzRadjhSNmg3VVR5bUlJd0x5cmpEZU5lNE1KbjRoU0UwaXdnVVdCWHZR?oc=5",
+   "summary": "Nvidia: The Dark Days Are Over (Rating Upgrade) (NASDAQ:NVDA) Seeking Alpha",
+   "published": 1796920749,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796964656,
+   "id": "560d8e9eb35948d9",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c367a968a21d286a": {
+   "title": "Nvidia Stock (NVDA) Falls 5.5% on Possible Export Fines (Dec 10) - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelRTTFIzQXAtUVJkUWV5SXJCVnNvaUc4Z1ZSaE5HeURhR2tlNndUaXBRdnBPX3lTUU9uRGZJZmJrOEw0M1VCMjBmRHJnSXhfOEJ3UVFhcGowLVo1cnZ1bWZXVHhhaWhRYXJnY2M0UjFaTDR3STJvM1ZRRUNTdWRqTA?oc=5",
+   "summary": "Nvidia Stock (NVDA) Falls 5.5% on Possible Export Fines (Dec 10) Gotrade",
+   "published": 1796958900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796964656,
+   "id": "c367a968a21d286a",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
