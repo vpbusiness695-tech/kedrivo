@@ -1,83 +1,5 @@
 {
  "articles": {
-  "e6bed9c3e74a7e66": {
-   "title": "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wSldxOE91TWx5NlhvdzJmWW5DUzFEdGFuRmdmYkktUE1idXRtVl9XNlcydU1oZ0VzSXZKSTJKUXhXcTAtTVR5WTF1djhzY3pkaU5USVdEQmNWdE8tOTREVXZlV0pmNHpScUF1QkZVaGlMZXhyVGc?oc=5",
-   "summary": "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection finance.biggo.com",
-   "published": 1796797500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796798467,
-   "id": "e6bed9c3e74a7e66",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "939ed621cc66720b": {
-   "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVE9OMldGbzlXSlFDNTVTSVNPbWJSNjBZOFJMZFAzcjE1TEZ3MHJxQ1kyS19lZUhNUEFwdG9mMGUzSXBEa3pxSTd6VEZLeWFIQXVpNnZpVUQtUzRIX1JLNGI1blpUaWoxaUZJbUFldkNCVHRFcmkwR19TNTctT2NVRHdSX2Q1R0ZFUy1GM1U0OHZMcmNzREFycDJDN3ZUQTVKZFlTeWphOHBFUHRlbDFWRXhjQ1Y5dm1lYzc5NW8yTDVBbmpMQVE?oc=5",
-   "summary": "Solana Price Forecast: SOL struggles as ETF outflows return www.tmgm.com",
-   "published": 1796797350,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796798467,
-   "id": "939ed621cc66720b",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "501929c4aa700c87": {
-   "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlc4WWNLV0UzWXVaeW5BYzNyTFFVQVg5X0Q1UTNEbnZvRk1QZ0xTMXhGSG8wZVRqdHctN2NFb0ZDTXpSaXhRbU5DZk1RTTZSd2FuNGRQTDAyWjBWUmdUTV9ma0sxWm5XbUtUbXlEV0xJaGFjUW8tTXBGZ084bmZmV0lyLW01NjNCeDY4cXV1YUNJLUYwWTl0ZkZibG1WNmEyTlhtcUhYdkwzSUdhcVJPWXBn?oc=5",
-   "summary": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. The Motley Fool",
-   "published": 1796797802,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796798467,
-   "id": "501929c4aa700c87",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "583d3174c383b917": {
-   "title": "Solana consolidates near $59.87 resistance as seller pressure limits upside - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjhlVWd0YWtxLWdXWUI3a0w1MzBPelZhLWZBNk1oSjFCRFlZSnkxQmNKU1lIVjZOWC00c2dUWjB0U0dFTmIyUE04TExFcm9uTlhRMDVfYXljSWI4QjNDazZfRXJjR0FTRWViVHRtWXBYMXBabVV5c0dyVmlfdmd6UFNqN3QtMGQxSWpGYmd5T2Y3MHZsOEp0RzQ4YTN0dmpkbEE?oc=5",
-   "summary": "Solana consolidates near $59.87 resistance as seller pressure limits upside Traders Union",
-   "published": 1796797473,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796799058,
-   "id": "583d3174c383b917",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "46b9ca99ed8911f4": {
    "title": "Could DOL's New Move Change 90M Plans? The 401(k) Crypto Rule - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XR0txZ3RaYnRicE9MTmtnV0FzeDg4QlE3OVAwc0xNVnlVb3FmeEg2WEFiRTd0U19TbmNFakJtZENQa2VlYnZJMXE0eGhncWNlQnh6Y2ZOb2d3WUU2WW1vOFNOeTdESG9vWHREaDlzREJrdFc3YUE?oc=5",
@@ -747,23 +669,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "35598d5fa2834d6a": {
-   "title": "Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6% - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmdGd0ItcnRzajhUc1JZSVFRdFVJVHdUVTJ5NjdwRXZJTDRLcXlOWlJZUm11NUthMVZIZWtYWkNEMm1ZY2wxdTluNXVmQUlnTjYxNzJjbW9HanB4X2RpTzB2NEVCMkl4M0NOZi1wWUJUeFFFUkFKOUt6X3AwZllpSTg2dWZqVFQ4alV1ckZZTnJYN3lTXzZ6TDdZeUJfRTYtVUhBTGEzS1QxMHk1TGh5X1M1TQ?oc=5",
-   "summary": "Asia markets retreat ahead of Fed rate decision; China inflation eases to 0.6% Seeking Alpha",
-   "published": 1796797366,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796801473,
-   "id": "35598d5fa2834d6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "fd18366f7c323bd6": {
    "title": "GameStop exits Bitcoin treasury after $328.7M sell-off - Crypto.news",
@@ -1572,25 +1477,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f34e21a841e5d545": {
-   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSklGcDVsTVVIb0FuVm5YTWU4Um9SdkhXdF9FVUo0aWdPdy1QRGJXNFY1RG5yaWpwdm5BWnJPd1hBLXhPOTRfWnZBeERZeDU3ZFJGMFhUMUdDb3pEX2hMV3JiMjRPaEM4bGxFZlJJUVJtdjFuUGQ2eXAtYlFISUo3NWUtLVdTdG1vYlE4Tld1ZVVkR1dPRWpFdDdjM19NQmV6VVhZLXhzVnZrUEF6SWdiNVZR0gG3AUFVX3lxTE5JMHRWcWZOUWRYaEVoTmZWRzYyU1dRNEoxVld1YXpUQm9CUnNkOFpjQm4xUGN2Q2t4Rzh3WE01MENvRGxaQndxT3hFQkx0RkYxMXdmOFVOanN3U281TllNNEk2eFQ1M2hZT01wSF9zWVBhX1ctWWFrTHh6NjRQMndROGtMQlpqR29OODlNdldWUGVJTnJLMnVxVGpwWTNUVTVvNFVVQXAzR0FKbzBtOXhYenJSWGNENA?oc=5",
-   "summary": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike Coinpedia",
-   "published": 1796797614,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796805654,
-   "id": "f34e21a841e5d545",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "f6ab601cb585b412": {
    "title": "Strategy Expects Bitcoin Quantum-Security Upgrade Consensus Within Weeks - Strategy (NASDAQ:MSTR) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEhzdHlWNmxuaTlFamNyV2dCNWxZSDJfSFAxRXA1Y25vVVNlM0xZT0dFeFJLcHhIeDF1TTBHUnhkTC1mVFhVekpHV3FOX0pkdlJkVEhsaDE3LWNuVml5ek41ZG9pbUVGek10ZFVIVEVCOEVBY1l6aEYwOFplRlZ3aFBaaVZvYlBNSmsxZ2lZcVd1REJlMjAyOF83aXdIWEtvVFlJTkZn?oc=5",
@@ -1987,25 +1873,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "ee81c1475f8cbc3c": {
-   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUEdCQzlMUGxyNkNEbk5FajBqZ1hnUVVwNzVtNzBFZ1U4Qk1kT0w5QjVFcnp0anJHcW5zQTBsU2R1SzhhYTdwNFdGTzQzbDQwbWVLVnFONGU2SU05MEsybEdjQmxodVhvNDlhMXpwcVBUaHhJdXJyR0h1a0MwUWdEWEMxRVh4N1dFVXpGcEs2Y1V0cFlpWGJJcm9PQWoxN2dSZFQ1cVg5WlhCdUtyQ0dfdGNWNTI1Y1lzZTRRSUdBaVg1R3l1Ykl3emdzN25tT0JvV2o4anFiX2NyWTNu?oc=5",
-   "summary": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike TradingView",
-   "published": 1796797620,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796807459,
-   "id": "ee81c1475f8cbc3c",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "f023491f3ba0d717": {
    "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
@@ -11462,27 +11329,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9b7d66eda3fca119": {
-   "title": "The Economist Asks Whether Bitcoin Is Dead After a Cryptographic Breakthrough Warning - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT3NpZWJPVDQwcTFrTDFOaEpCODUzcUROWHgtV1lyRkxkZHZZQ25SalVsMlRib3RuaFNkUEFrQjJVUWNob1pEeXpCWUZMbjZpekhUYUdxalJBc3U1Sm5IUGZUM2o1UENoeFJsTDJ4MEZxZmRXdDE3clVkdm9oaWtpR05XUmFRdTRiWC01RzJTemx3akNQR1JCeg?oc=5",
-   "summary": "The Economist Asks Whether Bitcoin Is Dead After a Cryptographic Breakthrough Warning Wisevoter",
-   "published": 1796797560,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796830863,
-   "id": "9b7d66eda3fca119",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8a879b7f1bbc873": {
    "title": "Virtune Adds BitGo Europe GmbH as Custodian for Selected Crypto ETPs Effective Dec. 15 - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4X0YyZkRtWnp4ejVGRmRUMTVNYnNKNzFIMXdBREFmeDcxcnFPaEN0TEhWOFNoN1dLYWJsTkUxcHdEMWU1TU1UUXVUZFJ6UkluNjhSbG5wWFd0Q3dJbkV0QTItZmtKWlA5eXFzNEQyT19VaHR5aFBReGZaR0s3OXc?oc=5",
@@ -11495,25 +11341,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "372dae9fe4167bab": {
-   "title": "Peter Schiff Says Bitcoin Has Lost About 20% of Its Gold Purchasing Power Since 2017 Peak - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1VXc2NSTy1xWUQ1bWFiZHZIMHpsTVlGRUFXcVd2NzRLbF9KcURnb292QTVtZDBEMTlOQTdla1V0NEhJMkdDUkhmMG1YWW0xSFRLN05TTTlhbEo5Wk9kckJHZ3RWb2NoWkI4aHJwVVhla01jTFBnbjJKQTZsRUdxRm81ajNkWTYzMlYw?oc=5",
-   "summary": "Peter Schiff Says Bitcoin Has Lost About 20% of Its Gold Purchasing Power Since 2017 Peak Wisevoter",
-   "published": 1796797680,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796830863,
-   "id": "372dae9fe4167bab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -11545,23 +11372,6 @@
    "kind": "krypto",
    "first_seen": 1796830863,
    "id": "ccb02053925c6778",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6955d9e68d5eee11": {
-   "title": "Gate Reports $394 Billion in November Derivatives Volume as Users Pass 64 Million - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LM1I1UXhTWElLbzhWRGdOSWdCSURuWmxMZXdOM3Ztcm1nYkhFd1I0ODhCVVlZQmdlN1VKcm9LLTBoSGJRNTFQam9SYXJGWnNCdDN2SzFmQVNEN1pnTjZsTS01aWUzdEhQNFRlT09PWTh4a2laN0ZvdHFBQlQ?oc=5",
-   "summary": "Gate Reports $394 Billion in November Derivatives Volume as Users Pass 64 Million Wisevoter",
-   "published": 1796797620,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796830863,
-   "id": "6955d9e68d5eee11",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -24134,23 +23944,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c631a23b4e483fc9": {
-   "title": "Thailand's iGaming Payments: TrueMoney, PromptPay & Webhooks - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWdQZmZhWDd5WlhSbUVWVTdHQVg0MU11TzYzQnNQaU9rNkl1TTRNMjFDT2F2T0hEbDBBYU9mRm9CWkhuOFNZdUFqQ1B1MS1CczJySlhHZ1B1OVJSTWx2dllIdW5HNlNsS1JqcEJLNWZhcF9Od2RfM2NKbkl5Qy1fay0xaUY2Zl9SdFRyN3dEQlprZ1U?oc=5",
-   "summary": "Thailand's iGaming Payments: TrueMoney, PromptPay & Webhooks CoinGabbar",
-   "published": 1796797320,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796857854,
-   "id": "c631a23b4e483fc9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -59309,6 +59102,27 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09f05f063c90da1a": {
+   "title": "Ethereum researcher proposes faster alternative to Vitalik Buterin’s quantum security upgrade - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUEwNkY3VFI3Zmx3czl5X05Id1JXZ1loaC13VGNBT3ZBYW91ZDVzc3hpbHM5VERyNGFaQzlNd0FjNjc0dl9yekFKRURoNEk3SVFfaGY1TURuMU5xbTMxaS1IVmw4bTFFZm1CX1NkUEpwZlo5eUw2dU14UFJEc1pQWQ?oc=5",
+   "summary": "Ethereum researcher proposes faster alternative to Vitalik Buterin’s quantum security upgrade Crypto News",
+   "published": 1796970000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796970677,
+   "id": "09f05f063c90da1a",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
