@@ -1,81 +1,5 @@
 {
  "articles": {
-  "ece0530499a3b030": {
-   "title": "Sui Activates Quantum-Resistant Transaction Signing",
-   "link": "https://thedefiant.io/news/blockchains/sui-activates-quantum-resistant-transaction-signing",
-   "summary": "Protocol 145 accepts the new signatures on their own or in Sui’s current multisignature format. Existing accounts aren’t switched over automatically.",
-   "published": 1796795401,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796795459,
-   "id": "ece0530499a3b030",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5acc94bf7ea83840": {
-   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
-   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
-   "published": 1796795047,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796796089,
-   "id": "5acc94bf7ea83840",
-   "score": 0.052,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "d39e6294c7c58366": {
-   "title": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlRNbUJfcll1VnY0UlVZTlZocG9yM0l6c2ljR1JTVkF1MnVsamJ1d2h0ckdPX0JKN3hDb25vVEJmcExsSF9nSmhURkVmdUg3a2o4cmpreWRmT3VKek02ckVpYXdEZVcwWUxMZWR2dnBjN2oyX1J6OEVnWmJ3SGltYVdRUHlCd1VuY3hJTlcyMjJQYmljU2R2aW9ld1M2Rmt3VnpMT1dYUUQwUU1IUzhXYjhqZEdlc1g4M1I2V2NONmxsTzBhWDExQnJUZEhBTFdGZG92WlhmV3JVVkduZHR5M2U5Y0p5YWF2U3lxWHhCTllkcHhuQlg1RVZjNWIxN2hCNHFIeHhKWm5wOTB2bHAwelBn?oc=5",
-   "summary": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) Seeking Alpha",
-   "published": 1796795394,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796796089,
-   "id": "d39e6294c7c58366",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "520d025009c50c0f": {
-   "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU1NURHFhT3hhREkyRkZIM291YnZCb1I4d09yc0psaHdMaHdWWDhpU3F2eF9aYkpvWnJ3YU16ckthR1NyWkJldG43V3l3V09xTFM5eEZNbmg4cHMtb1BjdUNVRmhDbHk1eHR3Ylh6NkZwUWMzUVNHb2pXbG9DS0dJUTc5RzlKak4yUXFVSjBDb09NdEZoeVAtRFRXbDhSbHBwbFhqRmhRRFFUVHZ1eGQ1enplanJZenJEQUtOZEFjYkNuSDNpYnN6bGdWckg?oc=5",
-   "summary": "Ethereum’s post-quantum testnet hums along for 18 hours and counting TradingView",
-   "published": 1796795040,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "520d025009c50c0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "a4ee19d7224dc0b5": {
    "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWF1bVJsQzF5WF9aSy02ajRoalh1Yk1mZnE2c04zSjhVUTZaMVBFZlk0emhnTy1FSEFZcDJvZU5rWnM2cWlwbjRuY19KVDJ1bEdhMVRuRWprWlNkMUlpZ1VUd0w3dklnWm9PQjZRMEV3T09lQ3dGVWVhR0M2WEhtQ3hVOHZ5UHZiSEdCQlJ3dDlTSFFweERQd0hPOHhRU2tCUm5lWGx3MHAtQWg0RXlEZmNSeTd0X3ZKcC03M1BLVTNFRm8?oc=5",
@@ -227,25 +151,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "710bf38fe079e1b6": {
-   "title": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlUydmstclBSNGRDNTYxT1VSSW5nSmRuUnB5bEFWTUNxWTNtUW1OODZxRmVqX0o1TTdEYjV5X21HWWdIOFRMOXIxeXdSSGZrTndEdzhuN19OLXJvRFhJdjhCMGlPQkpvTlhjZGVRb1VaUnNxSTlvQzJKT1VYeVNJMUo5WGt2SHdUZHY4dElWcHh3THJPNUs0Q1FfNkJQa0dDM0kta0M5dXZQd3lvU2tBSXpyR3ViQXR5cy1mY3Zn?oc=5",
-   "summary": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) Seeking Alpha",
-   "published": 1796795394,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796797268,
-   "id": "710bf38fe079e1b6",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "00939a6fdcd703d1": {
    "title": "‘Most People Who Invested in Bitcoin Are Losing Money,’ Says Peter Schiff, but the Gold Bug Isn’t Doing a ‘Victory Lap’ - Benzinga",
@@ -1248,25 +1153,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "584f8af8f4c429b6": {
-   "title": "Ethereum’s Largest Post-Quantum Testnet Finalizes Blocks for Nearly 19 Hours - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWN2NVJsb2w4VlFpUlZYMmhfUDQ5OFBwZDBjaVBpN0JQVUxsbkp6WnhaN29xZVdnWnFXakgyblBfMXlPcUVsdUFlcjVSV2JkQWc2RWVQUmw2b0h6VS1ZSUhHWU5zYVRXMWJWVEE2ZWdET1g2NFo3eTU1bDE4ci1zYURHVjI3Z2p5MWxTb01wdXNjVkFpOHdaM0JrcHVOVlF0TC1KNGo1NWxNNkctUC1VWi1RR0RYbVJyTnd3RjVSZFROS3h0dFQtSWktYjhyaGFOMGZoYXVn?oc=5",
-   "summary": "Ethereum’s Largest Post-Quantum Testnet Finalizes Blocks for Nearly 19 Hours TradingView",
-   "published": 1796795160,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796802056,
-   "id": "584f8af8f4c429b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b0696052a7ac1d07": {
    "title": "Ethereum launches post-quantum testnet with 65,536 validators - grafa.com",
@@ -10959,27 +10845,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "beaab980d37b825a": {
-   "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVlRaWVJzUk9URHNtNWQ3T0MwcHhnUS1EZjhLeGtrZ3Jjc2doV3N4bUo1TnZQWF9TeGxzc19iLTJkaDVad3RxcGdXaTE0bG9LLTROVkNXaXlnOXpqWVpUeFRTMzByVUJtMk1vbDE2MVRBZzdTbnpaUmNLUTUwME1nbFVDck92RzF6ZU5qblQ4ME9DVUk4Tm44TkliYXh2a1Fwajk5NHdXYmtYaXI4emNuVlhWN2xzU3JOSGRLWVh2SmdFMlFTdXBJ?oc=5",
-   "summary": "Ethereum’s post-quantum testnet hums along 18 hours after launch TradingView",
-   "published": 1796795040,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796828391,
-   "id": "beaab980d37b825a",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "2fa14b4da1d40290": {
    "title": "Five Servers Breached at Major Solana Validator Host Latitude.sh - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VS3NTaFFOM3RIbkFBSVJ1MEVtTHdUOHZjdEJUdmVnSXlWWFVjc2gxV04ydTFiZTVtclZVdE44UnIzRkQ0dmNpaDJvaUZZWnU0blRGYm1kUm10LUFqRjJHLVBmZXNXX0JqaDNWRUV3dldFX0lvMVJvRDZGZXI?oc=5",
@@ -17686,25 +17551,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "35f2a171aeff35fa": {
-   "title": "Huobi HTX Reports All Eight Listed Assets at or Above 100% Reserve Coverage - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX2NnZl9EZU5wNlFoS1ZkME43NFpvWFdKZ1VqOWJzM1lyczE2cDhtZ2YwQzJYWE9mVGw0cGNYeThoZGwtVXVSYS13ODFuc3lDZXJKOUpvcEdaTHQ3RjgtNDMzZ3N3Umw1LS0yS01SeWN1ZkF4Nk5vdEtmaEEySGhTYl9jTm5rRDQ?oc=5",
-   "summary": "Huobi HTX Reports All Eight Listed Assets at or Above 100% Reserve Coverage Wisevoter",
-   "published": 1796795100,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796843449,
-   "id": "35f2a171aeff35fa",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -29077,23 +28923,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "12d5c2e51b81cedf": {
-   "title": "Nu Holdings Tokenized bStocks Price Today | Live NUB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kR0Vza3JyLUk2a0VWcUw3NjdKT3lNOFJ4bzhvZmtoajExNGFMNlZyekkzVUszaVNCY2RfblZOMXNGT1BYcHdCdVBGa2NLLUxKeTB4X0E3RERzdmdEYXN3UWsyaVhEcjV5NGV3aWpzY0x3TzA?oc=5",
-   "summary": "Nu Holdings Tokenized bStocks Price Today | Live NUB Price, Chart & Market Data Binance",
-   "published": 1796795326,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796876461,
-   "id": "12d5c2e51b81cedf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "8c6a52703422cc50": {
    "title": "Binance Research Releases Bitcoin Quantum Report: 7.12 Million BTC Have Exposed Public Keys - Kriptofoni",
@@ -59467,6 +59296,146 @@
    "crypto": false,
    "big": true,
    "cluster_size": 8
+  },
+  "00b0796d5d0444f7": {
+   "title": "Three cities where Bitcoin fans can spend in style - Austin Daily Herald",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzdnWWNDTUdacllQVEtlQTZwZ0tEREVmb2Z5czhaaVhlV1M4RDRNLU1JVzljdWRLU0s2MFdtWTJwWFZXbzI1bzJ4bklPa05ob0Q1RlZOZFBsemthTkxPRncwOGtsVjNYNkFrdVhvc29rM2xPeWFkMC14aFNKWVhZQUNCVXNxajVxS3ZieEpOSWN4ZHFfS0JDMjZ6cUJqUHlVQ0RqOVhNMmdQclJybU1BTg?oc=5",
+   "summary": "Three cities where Bitcoin fans can spend in style Austin Daily Herald",
+   "published": 1796963559,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796968264,
+   "id": "00b0796d5d0444f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f82820140597280b": {
+   "title": "Ethereum Staking Interest Rises Despite Price Decline as Lido Hits Eight-Month High - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9od3M4N3JCQXNYM2dMdEJ1MDk0WE5hTlVINGpubm1MQ1l5YU0yU3VHRWlmU0g5OUZDOGFCUy1yNXZWM3Z1YUVDQ0dPeVdKNWVKWTZTdzZ2T0dCQQ?oc=5",
+   "summary": "Ethereum Staking Interest Rises Despite Price Decline as Lido Hits Eight-Month High Cryptonews.net",
+   "published": 1796967256,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796968264,
+   "id": "f82820140597280b",
+   "score": 0.0,
+   "words": [
+    "decline",
+    "rises"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b806537bdf96ae22": {
+   "title": "Ethereum Rejected at $1.55K as Sellers Defend Resistance - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yMnhNMzgyeEFHMnp3a1dPYkhseGcxdDNKU0RNbmtFV2NnMThwTDlQX3VKUFpFTjg0bVBtNGdZckw5eDNnbDJJTXNMRVhZdEFFMnZkOFU4NHRvQQ?oc=5",
+   "summary": "Ethereum Rejected at $1.55K as Sellers Defend Resistance Cryptonews.net",
+   "published": 1796955360,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796968264,
+   "id": "b806537bdf96ae22",
+   "score": -0.716,
+   "words": [
+    "rejected"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30c0b513aa974f81": {
+   "title": "Bitcoin News: Are Taproot Funds on Older Ledger Devices at Risk? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0M0RVNKQk95ZEltUndLdUVqZ3h0T0d4SXFyTFpDZzdIOUVRQTBfZnJFMVktNHlua0tfa1VWanJYTXIwSmF4SmdGNVZjaFNCeFktdmdJbnptNUtoX1lha0ZMYllJT0F1SDRGRHh2UktzWDh3OXJ4UWk2bU1IWDhxS0tUeE1aUE9RbmhKSU9YOFBLRUZG?oc=5",
+   "summary": "Bitcoin News: Are Taproot Funds on Older Ledger Devices at Risk? CoinGabbar",
+   "published": 1796967480,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796968264,
+   "id": "30c0b513aa974f81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15330eb1b64ca4f1": {
+   "title": "EMURGO and Yoroi plan to leave Cardano governan... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDVyUDgycEZodlNGNTZBeWJ4Q18zckc0ZU1PTmlfZTNEdndIeExZVkh3TG1vTnFUNE40TVdKdTB1aHdSaC1MVjRsX2FFT0hKMFRocldwbjRkX19RNk9VbXRQam1CYU9kRDdwdWl4c0xHdWM3cDJWQTBibVlWel9ncE5oQ1dNRy11RDIyeXlxakg?oc=5",
+   "summary": "EMURGO and Yoroi plan to leave Cardano governan... Pluang",
+   "published": 1796967892,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796968264,
+   "id": "15330eb1b64ca4f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "027455e942367325": {
+   "title": "A Cardano membership system breach exposed memb... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0RpdFdnMWs1Q3doQnZSaC1EbkdaSjdmYkp4eVN0Wm00cE41MHpTYWl2LTd5bkFUZWg0MXNCcTdnSk9uZ3JCNzFXcm0tQ2REZUxuSEV2QnA3UjM3VmhILTNLVkJFdEp5MFlpMWphSlE0Z3l4OVdDeVdEeVowdzFwNlpsemRpcEgxczlCakJnY19sVFhyLUp3ZHpvaDkzbGRJ?oc=5",
+   "summary": "A Cardano membership system breach exposed memb... Pluang",
+   "published": 1796967891,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796968264,
+   "id": "027455e942367325",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9121f6cdec9c8fd": {
+   "title": "Cardano: EMURGO and Yoroi DReps exit, 591M ADA affected - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IYU5xUXlwZFB1M2RXNzRheG1WZ09MWkQzWnpibmtaa0lSUkQ5YkZaWWZWSWdDdV9RN1pSUExpd3oySGl1VjVKV3Z1Q1l6QzNIdE9ZVFBpV2FnV1N2MFVneUdUZ2txQjVXXzFqcG9aRzJseTBOeWd0cldMOE0wYkE?oc=5",
+   "summary": "Cardano: EMURGO and Yoroi DReps exit, 591M ADA affected CryptoTicker.io",
+   "published": 1796966910,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796968264,
+   "id": "d9121f6cdec9c8fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
