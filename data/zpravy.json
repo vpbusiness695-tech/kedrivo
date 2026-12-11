@@ -40,29 +40,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a06ef0d73d26ec25": {
-   "title": "Avalanche Enterprise Adoption Eyes Strong $8.64 Recovery - TronWeekly",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ycmZtQll0ckFWblFuRm9VeURIdFVfdXRKREIzblhFWUhQT3Vna1M3VnlEYnB6REVwdnFZcmNYcF9TZnBzM080cnZVdUNjN2s5eEhfMDBjODd4QkRfTkNRYWtFWjJCek50OVpoRTJtTQ?oc=5",
-   "summary": "Avalanche Enterprise Adoption Eyes Strong $8.64 Recovery TronWeekly",
-   "published": 1796857200,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796857854,
-   "id": "a06ef0d73d26ec25",
-   "score": 0.938,
-   "words": [
-    "adoption",
-    "recovery",
-    "strong"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "649c1e8f379ee132": {
    "title": "Broadridge pilots stock tokenization for employee shareholders",
    "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -98,26 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2a408b34dd4b0ae1": {
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-   "published": 1796857152,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796858466,
-   "id": "2a408b34dd4b0ae1",
-   "score": 0.075,
-   "words": [
-    "lower",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9be0d95d9e2d6a51": {
    "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
@@ -178,61 +135,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b75786f43fe4302": {
-   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
-   "summary": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal BBC",
-   "published": 1796856904,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796859066,
-   "id": "4b75786f43fe4302",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "be9ede12acb3c7d1": {
-   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVR5SWdteHhSdW9ETWFPbTgxTWMtRDR2SEZMUWYzb1BTMDJ3ZjJQX0s3bFJTNTI0MGZCUjVNOVpETVJwOXNUeFlNY2RjXzVUbEdGVnJNUW10cG40RnF2QnQydFR6bFktbmJpQTJQam81NjBCaU84bUo2LVVGVThrNmZxU0dzSTAzLVJaOXBJVmpZMEdBb1ZLYUNmbDZpdw?oc=5",
-   "summary": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger? Yahoo Finance",
-   "published": 1796857252,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796859066,
-   "id": "be9ede12acb3c7d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "e1fb8c31a92182a8": {
-   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5",
-   "summary": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing Yahoo Finance",
-   "published": 1796857072,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796859066,
-   "id": "e1fb8c31a92182a8",
-   "score": 0.422,
-   "words": [
-    "lists"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -364,23 +266,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "c06cb99a9c864f48": {
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPS2tHem5tc3NhSl80c2lvUGdNYnp2QXM2a3BQVFpEejZuenljcXNRbkNBc0JoaXFtVlM4dm9HSWEtN2UtMzd5eTR0dm42UVdvc3p0VllkWm5rUkdlRTlyMnd1eU1uSjh0aXZqV0NsRnFjdHBWSjVPY19xVDJWc2ZEaHVFNnYyZTNZSXRCdVRhN2RJZERlUzdVN2ZlRDlOVW5uSjhaUXhOQTNDMjljTGJ2ekRncEU4V2RsOVUzNktXdlBMRkJMZmE2SmxVUUtKc3ZyT1MteGEtQS1WbFRiMk9kWjJscldqOElTcTRfaDRmR0JsYVVialhaZG5RUENyUUJlWDlF?oc=5",
-   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
-   "published": 1796856654,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796860254,
-   "id": "c06cb99a9c864f48",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "5f05d5fd4f8d6c41": {
    "title": "The Fed is raising interest rates again. How does that impact demand for bank loans? - Marketplace.org",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGVLLVBSZkpJT0FZNHY4aFhPWkpHMi1USVBDd0ZLV1JkMThic0xnSGlRRXBROC1TNkZSMFg3ZzZDOV9jWW9xTVg1OU5aM3M1ZTk0U044bFBjTTRVc3YyZXE2LU5keURfcDhkRW9pR0pQaHliOHFrWXlUUG5xWlJ6WnNBZjlGZDUwMEFfbS1Nc3h6cjQ2M1NnTjFRdmF1Zw?oc=5",
@@ -479,23 +364,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "26b692bc1985a55e": {
-   "title": "Nvidia Outlines New Risks to Its Business in Filing - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ01GOW9xYUgxeGlYdnNPamt1ODZFMjR0cUE0c0lyeFNhby14aGE3YkZ6X2NoTzBueThNM2JjWVgyQUZDRzNqNWNiTmoxbzBSVUpEOGVMM1N4bUlDcUZjQk8wOXFvR2FqeXZSRTNERXZsVHFrZXFVY1pKZGItZUdnTExIT2VVUQ?oc=5",
-   "summary": "Nvidia Outlines New Risks to Its Business in Filing The New York Times",
-   "published": 1796856678,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796860891,
-   "id": "26b692bc1985a55e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "57b8e738220832ab": {
    "title": "Nvidia CEO Huang's salary cut to $1 a year - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
@@ -587,42 +455,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9a6c8b48751b62df": {
-   "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5",
-   "summary": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay Reuters",
-   "published": 1796857030,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796861459,
-   "id": "9a6c8b48751b62df",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6711bce3ae8ad878": {
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbmJycXMwdlpwcWdGV1ZKN1g2eDRJeXpENmNGQ2s5am9zc2VCUnlQMW5XUFB0eFZ2TUIwN21DVVVhMlY0NUxZb2FPbW1MeDVmQk14S0FESWxJcDZJVW1xR1BnM2lfTXZtc0dyTjc2NWZURmRYamQwTWt0Zm1OX1RGU3BoRk9jOVY2YVctcFdYTk1sVFNkWmhJYmhGYUh2aGp4UGhOWUwzSi1Oakkwazh4NjlxbkRJSlVCQjdBTHNydDlfbm55QWNsSVBDMERiajRUcHFsSGpnVTEzbDF4S1JCUWJrbU55a3pjOGNCYVFWRk5nWXJ3clpuTjNhcUktWUpz?oc=5",
-   "summary": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen. The Globe and Mail",
-   "published": 1796857183,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796861459,
-   "id": "6711bce3ae8ad878",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "23bd511db5412da0": {
    "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
@@ -1517,27 +1349,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "75867bba55f498cd": {
-   "title": "Crypto and Options Fraud Kingpin Faces 20 Years in Prison Over $62 Million Scheme - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVotaWc1cF9wbExVRi1xcG13SndFRGFwcngzaEVXbnMzVFNsVFZEa2NJeWlpd2JwNEdmVDQ3SGh1NEZyVm1VQzBidVpCdklJNEdiMXFaV2JzcnV2TVRGNFZaV0txdkV0WTVhdGdmWlVCSnJCX2hBeXk5LUttOExodmhXQ1dVZmJqR2pXeEdJMFU0U3FKRk9YN2E4bnJIdHl0dDA1R3BkZHA3WndmbUFnMHU0NjNqZkNpeTBnT2V5alJ4Zw?oc=5",
-   "summary": "Crypto and Options Fraud Kingpin Faces 20 Years in Prison Over $62 Million Scheme Bitcoin News",
-   "published": 1796856900,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796868090,
-   "id": "75867bba55f498cd",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "94f57e815cd406ac": {
    "title": "Charles Unveils Cardano's Massive Post-Quantum Advantage! RealFi To Launch On Ethereum! | Cardano Feed - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1COFBGYlZ0VkFoeDN0V0JXZVZGbFVUMFhvTVNLeXliaF9Fd0ZZYmJZc1BqVWtMUmJhOVFZ?oc=5",
@@ -2009,23 +1820,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "658779cd22e9b770": {
-   "title": "OP Labs Engineer Says He Was Laid Off in Broad Cuts - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2NZcnExQlJHYUVyUDZET3NvMXpwU1JzcW5SYkNFNG45TGNNTGFGQzNVTUl5R01lclVVZDFMN0x4S2tEa2NITXdFYUlfcHowQTVDZGdDVW4tTmxpYWtYMWJ2dUh0aFkwTlhkNkFhd3NsOTl4RlZtby1qc3hfREUxSnByU0owVENfZ2huUjd3?oc=5",
-   "summary": "OP Labs Engineer Says He Was Laid Off in Broad Cuts The Defiant",
-   "published": 1796857160,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796871694,
-   "id": "658779cd22e9b770",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0ba91069694c6bc8": {
    "title": "Solana to Mandate sBPFv3 for New Program Deployments, Updates on Mainnet - bloomingbit",
@@ -10521,23 +10315,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6ca53636dc6568f6": {
-   "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iUGw3dC03cTl6c0dRTHMxTjBqWnBMR2V5V3dkSWh0QkpwM0I2OGF3TlFoMVBSZ2FpMTJrVzFVb1phQ0cybkNfOGRmb2VMbHdlWmZHcG81dkFkb3UwaXlfMGtxWVJhRUNKSDZoVkN2S0s?oc=5",
-   "summary": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796857020,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796907057,
-   "id": "6ca53636dc6568f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6ec907cd99b5eab5": {
    "title": "Convert 0.001 ADA (Cardano) to INR (Indian Rupee) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpUjdlYzNZUjRzazAwSll5U1YzMXZZQ0Q4TzRwSWNHbW8wWnZBU1ItRnBMTHFocnB4aHBfbzFZeDM3dnRLeHZwWlJCVU14X0dUamdSRFkwazA3dGZtcDFz?oc=5",
@@ -11153,27 +10930,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "152e7abc2eaedbcb": {
-   "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQS1XbDhaQy1lV1BGR0haZ2JGUnVCUHZYLWpoVWpiRFE5V3pMaHdsdnd4NDhCdHlhVmdRaktuLTUwckpCNzViRWJ5Y21SS0xCYlBWR3dnSWxXOHE4NmdfSTE0aUUzXzR1LWtvSUpCcDVDMFo4YmdfU1hsN1lCT0FRby1STFU0R3NTby11VzRMWWpLekRWU281WGM4WWFLcV8xWnJwSXg3Tk9vX2tjQ2dFWlgtbUNjcWdpcnc?oc=5",
-   "summary": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost Nasdaq",
-   "published": 1796856780,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796908862,
-   "id": "152e7abc2eaedbcb",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "5fc3460cda6018f2": {
@@ -30891,7 +30647,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6abf4a93ff6fcf86": {
    "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Cryptonews.net",
@@ -31043,7 +30799,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5b93bf36dbcac2b6": {
    "title": "Crypto summary for December 10: Mixed market, Bitcoin -4% - Bit2Me News",
@@ -31103,7 +30859,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "c7f945d9a4e6c126": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade - FXStreet",
@@ -31128,7 +30884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5ed53a1591f2433d": {
    "title": "Top Ripple Price Predictions as XRP Hovers Around $0.80 - CryptoPotato",
@@ -35620,7 +35376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "89c8fe00c330e484": {
    "title": "Blockchain.com Secures Full Nigerian SEC Registration - TradingView",
@@ -38803,7 +38559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e79201e3b6a1ac6c": {
    "title": "US Bank Capital Rules: Who Gets the Biggest Capital Relief? - CoinGabbar",
@@ -40926,7 +40682,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "238a913809e7f0f3": {
    "title": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
@@ -43712,7 +43468,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "0e2fa6ab1860c2f7": {
    "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows - CNBC",
@@ -44877,7 +44633,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f5153da7e58ab6db": {
    "title": "Quantum Headlines Rattle Bitcoin, but Upgrades Are Underway - ETF Database",
@@ -45302,7 +45058,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "67e778af386a9165": {
    "title": "Why Bitcoin’s Developers are Rethinking its Cryptography - Bitfinex",
@@ -56097,7 +55853,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fc10d3565f8a0d5c": {
    "title": "News | Fed officials warn inflation could worsen, prompting more rate hikes - CoStar",
@@ -56114,6 +55870,150 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "08a1ae672cb6f561": {
+   "title": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU3ZkZUJScVNvYzNscjU4Y19HWnhJUURCQ3pNbEhJRGlzTF9sZTVWd2FWYjcyVVdDajkyTzU3WHRIVjZVQWFnZjlCMkVDME84c2ZlZUl2VTQ1UGs4R3JQMGlPUm15TkYycnc5NVVnRmJXc3FwdlMzcWp3OXhoSC1xNHdBUmU5Y3YtWjdBLVpvTU5FT09nWUMxMGloWnRGckhCVTZGYXhjYkN6NkNIWno3dl93cTdlRV8wYXFjeEdUYjJqbnhQSmdIX2Uzd3hDWFE5RnRMdE9kT0pRdGQtQUYtR2NjNjJreVFmLTdSQ29DNzJuSlpHaWo0NWZR?oc=5",
+   "summary": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” TIKR.com",
+   "published": 1797029459,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797030087,
+   "id": "08a1ae672cb6f561",
+   "score": -0.947,
+   "words": [
+    "hawkish",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2bc418a6cb8fa46": {
+   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFM4TjBzQmRYRVQ0eThrS1hreE1ydkRpQzlCYnN2Y3FVZFlQWlpGcjFxTDkxVzMxZXBHZG40UEw1YXJoVVFZZExpU05aNXp2bURud0t5bEdnMl95Tkd5M3lZSWNOVTNlRGNHdm12ZzlUSms2aE9GZWM4N002TzVXbTQ3SWZmNDJkR1Y1ZlJxTmJNZFhDeHBzaUJ1WFg?oc=5",
+   "summary": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto Yahoo Finance",
+   "published": 1797001417,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797030087,
+   "id": "e2bc418a6cb8fa46",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "88d8a8f4df792a79": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC gives up weekly gains while ETH and XRP retreat as rebound attempts falter - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQN3d6X0lwVUlUdk5kNzNTanh2UEdsR2l5UTFrUkFfVEtXWXhTclVQQWc1MGotbkNrRUdfTlItUDBXN0I4czhsQ2Y4dnliRVFHbVdqSERYWXJIMnV6TEstN2M4SlpvZEhCaEoyMkNncENYdmducGNwbzJ4N2hUbC04NFR2X2FQc0ZEV3lZcGUtUVNMN3VNel9vejh4d2JZUWphaVhGWDV5bHIteGo3UzlRYzU4NkxXTHFoVmhFWnhFOVVKVXVTdElmR29JOUF4MEs5TXhrOHNiWG5aUVhSOXdZVjZwVnZrNE5wNUg1YU8tN3BWZFl5Z3JVSmtCM3ZUSkRYbDlMNEtfTlFmeE45YVd5N2p5bw?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC gives up weekly gains while ETH and XRP retreat as rebound attempts falter www.tmgm.com",
+   "published": 1796962928,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797030087,
+   "id": "88d8a8f4df792a79",
+   "score": 0.918,
+   "words": [
+    "gains",
+    "rebound",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8db68186b9fcdea6": {
+   "title": "Bitcoin Miners’ Revenue Hits Historic Low: Where Could Selling Pressure Come From? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDZ3MXRGSXhDYm1EUkpXVTEzMEJoZ1JBVUp5YVB2SHY4UHcxWUpvUEpGRFMxNTFiRzZrMUpKNEJkU29PVF9qaFJDdUFvbFVpNmo5emF4SWVHNHlOelJ2aU9oMXQ0dkxqcXQxcXktWTdZUGs5WHM3UkJmcl9JYVNJb3FtSkdhenpFalI1ajh4ejV6RktBc05nYVF1UlVVQlhsZWtPMU1KNnducUhveGVjaDBMaXNXNFByZEE?oc=5",
+   "summary": "Bitcoin Miners’ Revenue Hits Historic Low: Where Could Selling Pressure Come From? Koin Bülteni",
+   "published": 1796986065,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797030087,
+   "id": "8db68186b9fcdea6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b1d09f7cf4ff027": {
+   "title": "Bearish Crypto Signal Could Emerge Within 2–3 Weeks: Bitcoin Level Analyst Is Watching - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc01iWFZlUHJGVTR2b05RYko2YWhvYVpQYjFaMTJFUzk5VzlyOVZHYjJkUDViaHVOVjdncDRLa0pfSzByM1BSX3lMbWRCMjFGQS13YWRabEJnY1BudWtLTnpYckhWaFQyc25nMzBzX0REMVBXTjYtVTJON0ptZVMybC1YeDQxd2ZLc0ZNcDFrUjMtVUl4QmZUaEx3NThObmRNRlVaajg2akxJel9waXJRUjBNOVdvcWw2TXRmNVZSdEo0dw?oc=5",
+   "summary": "Bearish Crypto Signal Could Emerge Within 2–3 Weeks: Bitcoin Level Analyst Is Watching Koin Bülteni",
+   "published": 1796970600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797030087,
+   "id": "1b1d09f7cf4ff027",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d22617083c85c93": {
+   "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
+   "summary": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens CNBC",
+   "published": 1797028096,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797030087,
+   "id": "9d22617083c85c93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4922ae2a0c14939e": {
+   "title": "Fed’s latest rate hike raises questions about the future of the bull market - Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NbEdPa0JhTXl4WlJhZWdwOGlBb29qeDVDcFV6REIzQnFacWdiRnlKa1JjM3Fqay1WeGlVaVg4dzE0WTg0S0VldnpvLWFQbjB2TmxJOGZuZlhET2M?oc=5",
+   "summary": "Fed’s latest rate hike raises questions about the future of the bull market Fox Business",
+   "published": 1797028740,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797030087,
+   "id": "4922ae2a0c14939e",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
