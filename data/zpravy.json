@@ -1,64 +1,5 @@
 {
  "articles": {
-  "1bff7f911dacca08": {
-   "title": "Tokenized bonds could trade around the clock in Britain while their payments still have to wait",
-   "link": "https://cryptoslate.com/tokenized-bonds-could-trade-around-the-clock-in-britain-while-their-payments-still-have-to-wait/",
-   "summary": "The Bank aims to link securities delivery to sterling payments, with Sunday settlement still a proposal for 2029 at the earliest. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796793016,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796793061,
-   "id": "1bff7f911dacca08",
-   "score": 0.197,
-   "words": [
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "92696a5fca4dbb60": {
-   "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Q0F0MUl3T1Jvd1ZoQTFYenE0TG9wNFhUV0doRlVKQmN3QUdTVlNlQ1V2Z2xRbm9VaFFNcnlfanNaR29zYUhzd0FNWmMyRlYxZ1VWME5WbkhxT2VhbDNPcmpOeGhDaGdoemc?oc=5",
-   "summary": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash BeInCrypto",
-   "published": 1796793000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796793663,
-   "id": "92696a5fca4dbb60",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "ab3480c37c269628": {
-   "title": "The Fed laces up its boots - The Economist",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZDktbHpDRTJBWVBYclRXMFBFaGk2c0NUVWU3dkhEWGxBVjM2TWJkMGpxZnJwV1ktNS1tNl85SDZGM3ZYQkhwR3JKaEFfREM2TFd4RmRuRl9WUHphMnBZN3pXbWNNZXNMMkJqSnd2YkdOZDVIV1phQXN5YmxETHlhRElNZDRvY2RZa2s2M1lhdi1MVW54VERV?oc=5",
-   "summary": "The Fed laces up its boots The Economist",
-   "published": 1796793263,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796793663,
-   "id": "ab3480c37c269628",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a94db0f568f6ac4b": {
    "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
@@ -115,44 +56,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9c8972b0a3307526": {
-   "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDE5TkR0QmpoMjhPdUFnNXJNWFpSRXFrTTM4RlV6UkMzUGlJclpOczR3cWZna0JjMDk5enJubXkxZTcyUENpbTNHWHY4ZTZEaVhxdHVnWmU0SFc2U2tmQWlJNXVQdEw4al9iOWZGSmNVaWdlUXBNazlWNENpZk1pQ3hONHNNMTh5UkQtZjRQbDA?oc=5",
-   "summary": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash CryptoPotato",
-   "published": 1796793300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "9c8972b0a3307526",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9c97ddb078147b1e": {
-   "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlZnWkhKRzlaRElISVFXU1Z4VVBPSTh3WE9LeXVwcURua0pyLWFHNkdxcFZzNWNWZ2s1LWYzazdPZlVIRzJta21CZFFwd1RtVzY0Z2VtdXphZDgtdGRIbmJSYTA5ekJNZG1YVlByV1RNOUdTUnhoMTRYRXFJTFNJWlh6UTdwbW90VUxpSEFBOVVOUXBQVU1VZG90WkFubER2enBiWEJlYUptNzM5ZGJYT0syS1NEOGlFYlJMbVB1YWxXZlNTRXJjVw?oc=5",
-   "summary": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation CoinDesk",
-   "published": 1796793370,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "9c97ddb078147b1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "12c67fff2210fa65": {
    "title": "Firefly Says Service Is Back, Promises 1.2x Repayments",
    "link": "https://thedefiant.io/news/hacks/firefly-says-service-is-back-promises-1-2x-repayments",
@@ -167,25 +70,6 @@
     "losses"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21c1e4d69488c3dd": {
-   "title": "GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INEdRXzMtdk1vTFJwU1NRUXdUSW9VQ24yTmRjNXFoM3J3UnlqVVpJcUUtTl9JUV9TcEFsd3g5NVdRNUhBblkyR2R1NmtDdk0xUDZCSjBSZWN0cjBXeFVHMmlycXQ?oc=5",
-   "summary": "GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price Bitbo",
-   "published": 1796793300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796794852,
-   "id": "21c1e4d69488c3dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -207,27 +91,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb6968b17772b454": {
-   "title": "Cloudflare Bitcoin Warning: CZ Names Alternatives After Service Issues - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG5oN3dzZmhfOEk0anNRelAxd3FjZjVrMXh3NkFVS1JQMHhaUnZ0U0hHclFoWndDeDZTY25zQUdGVXlIcElpR3lxT3V3LWt0dWh6SnVsaGZwRW05cUh5VlZabEVUdVlHSjcxR1ZnZnRaVm9jLTVmZHRJREhMcjR1cXNuSkJRbVJJa2ttWWgxVlo?oc=5",
-   "summary": "Cloudflare Bitcoin Warning: CZ Names Alternatives After Service Issues CoinGabbar",
-   "published": 1796793660,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796794852,
-   "id": "eb6968b17772b454",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -359,27 +222,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6c2e65a42047846d": {
-   "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjlBaUZKMmdxZGJvUm1YdWFOaXh3S3RzU2RGaTlsdGljOWZHZnUwOW9LcW9JclVDS1E2T0pNRGUtUVlJdXpOdTVzNXRESW9wNmM1bWFXT0hrcUNDeFA2OVQ3eUg0YzRVMjFhT3BmRS03VDc2S2x6WVBiRVlJSzZlQkNtV2d3TTJjbUppMkRqdTE5ZDRVdjljU2lxd0tzRUVy?oc=5",
-   "summary": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash Yahoo Finance",
-   "published": 1796793120,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796795459,
-   "id": "6c2e65a42047846d",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "2d4a8ad5051e452f": {
    "title": "US Lowest Interest Rates: Trump's Fed Demand Could Shake Global Market - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU250REYtdldqdTlSemFZMWpoSjhHRkg2Q1BldGJIMUxzSDdDTjFnYzBrU3djZnJmR0FYR0JjZnhMMjMwTENLalZ5blROSXlRN2xXN2ZWbjhuWktEcHhPYWNCdDZmQUZ6UDhidlVTdFJNREF5YU55OGM2bmFvSGFkZGtreEQtOThXVlE?oc=5",
@@ -434,44 +276,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3f3cd621436c6349": {
-   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWluckxlUkdNb3FOWHk4YTVEdklkU0NFaDBwak9IR3NNNjl1T01XVHRGd0ZiU3Z3Q0JkaTdPdjVubG5PZF9tWHU5SlhBajJ2RFlIOGhrdHVIM1kwX0F0MlZ5a2dVRTNNaTJBaXNyYUZMVTRWcGtYcnI3QllJWW5hWGNNOC1TRFlxTTBTS3N1YUs2ak0yQjlaOEVPQWtPU3la?oc=5",
-   "summary": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention Yahoo Finance",
-   "published": 1796793000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "3f3cd621436c6349",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "92b8db769cce6596": {
-   "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TdkJ1STRFcDJGcnRxUjY5cHVkaTJFVzZtZzJ1aG12dWJ0ZVZGeE8zSkJxOGZzYkxOT2s1aGUtNnpJb2ZtY1B3MVNUeVROOWFKMW5YQzNsd1Q2LUhYSXZid0ZYc19rYlFzdXc?oc=5",
-   "summary": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention BeInCrypto",
-   "published": 1796793000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "92b8db769cce6596",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 2
   },
@@ -1529,25 +1333,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d1cf56a92f5ed03a": {
-   "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tVU5USldqUXJIMjZpbFNMSWlUc00teWJ6a0NxSGRFSHdzMmstaFltblZGRTR0V1ZRSVNwMFNTczBoRldzampidmJ6RFN4ZEhXLVI4NGdLY3h4UW40YWFmX2lBbk5ZR1M1?oc=5",
-   "summary": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan BeInCrypto",
-   "published": 1796793130,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796801473,
-   "id": "d1cf56a92f5ed03a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a6ce806c6ccbf94c": {
    "title": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdUM0Wjl0Vy1LSTcwLW5CZ0c3b2FoVHVlTUQ1SlBDUjk5dHRxRmFXTGJLS3Bzd1VHb0xvX2xPcE00NmF1LWI1RmdEVWxDeWNUbXo2RGVyRXNDOWp6M01jaUYtWVBiOHp0SjRGQkZ3YjN0RGY2S1VCZUwwcFJDaGdPLU5fQVdXU1JqT3VDeG9sVTVDNTFuWEFJeUdDZFNsa21INklnVHRfOVB4NXNzbnRxaU9PM0dablJ2QndjaVdpanJlZlRQMFZGZ3c2ZUFhUjZYSDZUeVJUcE1MRGNtaXpZRkxMeTZBT3lZZGVKOVN4ak1XZmdZMFdKcVRZOUFoUmdEdlE?oc=5",
@@ -2008,30 +1793,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "23bf86881a08244f": {
-   "title": "Crypto Price Analysis, BTC, XRP, ENA, SOL and LINK, Dec. 9: Bitcoin stalls below $48,200, XRP Fails to Hold $0.80, as Ethena Gains 19% in 24 hours - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93VVBGZXpaSXl0SG1UMVhBNTJya1IxRWg4TExlUkx1U1ZxZW44emJDTlFJU0JJbFpvdHhZ?oc=5",
-   "summary": "Crypto Price Analysis, BTC, XRP, ENA, SOL and LINK, Dec. 9: Bitcoin stalls below $48,200, XRP Fails to Hold $0.80, as Ethena Gains 19% in 24 hours Howl.Link",
-   "published": 1796793636,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796803287,
-   "id": "23bf86881a08244f",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC",
-    "SOL",
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5a6cf0eae8dcab01": {
    "title": "Forex Today: Markets brace for volatility on final Fed rate decision of 2026 - FXStreet",
@@ -15208,25 +14969,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d81a12118c8a8d3a": {
-   "title": "Early Bitcoin Miner Consolidates 19,300 BTC Mined in 2009 and 2010 - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFBXekJ3a0thc0s2by1DbWZIdHEzQm5sMTJoVjFNZ0JGMUFvQzlpa1B4eExKd1k2TUMyYmwyWE5MU1pVRWNNakY4ZDVLTXB1WmNWcEUwd2xZM1d2VEk1MWttbE13cjVfTWFxeXhmY0lSclZhd3dXTGhHRWp2ak05NmpHaVJ0WGNW?oc=5",
-   "summary": "Early Bitcoin Miner Consolidates 19,300 BTC Mined in 2009 and 2010 Wisevoter",
-   "published": 1796793360,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796836263,
-   "id": "d81a12118c8a8d3a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6b79b71d3776d897": {
    "title": "Litecoin price Today at 6:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQODJHVmhMdW9GYW5xQ0ZYRWR5YklBdnNOWkVrVUtwY1lxdnJTVWpPTkpsNElGSHdtUHJxOGlQNnQ5dlhTVUdDSmtYVUs1X2JsOHJ0SGMwejdLUzJoMGlkUXVtdUNJb1IxOVd0dVRsWURPaFpw?oc=5",
@@ -19128,25 +18870,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd898c7de6d67afe": {
-   "title": "Cyber to Shut Down Its Layer 2 Network on January 11, 2027 - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqQV9ZZFcwTW1SX2xxU0ZZVHhMbnNhSnUwYmFqRk9WdGRWc1ROSGxId3QzTFFkMEQzZzN4cnlILTBObnJNakx6dUNZMVFPcTZlb0JiUEVuamhnTE9hVUpua3o3RFlfanBUc205VXc5RlpyLW5JZlRKc21zWDA0Umc?oc=5",
-   "summary": "Cyber to Shut Down Its Layer 2 Network on January 11, 2027 Wisevoter",
-   "published": 1796793180,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796844676,
-   "id": "bd898c7de6d67afe",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -27170,25 +26893,6 @@
    "words": [
     "scam"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34e323857b0fc9f6": {
-   "title": "Is Bitcoin mining legal? What applies in Germany - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56SnhaYnRIN1B5dEItLTVSdmtucWp0SE5YTm9MWHpnY045YmlvUUk1Tl9uM2lWbnVMTXR6MTdEMGlJVUVoRDNVdHhuaVZLOVpfQ190VF9aOEhvMFJZN0ZZeGV6SW85NG1PeHJZ?oc=5",
-   "summary": "Is Bitcoin mining legal? What applies in Germany CryptoTicker.io",
-   "published": 1796793431,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796863862,
-   "id": "34e323857b0fc9f6",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -52980,7 +52684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "1874efdb055ccd62": {
    "title": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 - LiteFinance",
@@ -54526,7 +54230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "ad0c214f25237b05": {
    "title": "Buterin Pushes to Strip Ethereum's Next Big Upgrade Down to Its Security Core - BigGo Finance",
@@ -57750,7 +57454,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "64640f420e50641f": {
    "title": "BNB Chain BNB - Blockworks",
@@ -58680,7 +58384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ef9f13a960dd8889": {
    "title": "Solana Price (SOL - USD) price chart - Business Insider",
@@ -59577,7 +59281,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8e21a20c6d24caa7": {
    "title": "Ethereum Institutional Establishes First Global Office in Abu Dhabi's ADGM - FF News",
@@ -59811,6 +59515,129 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "67944cded2ca2d06": {
+   "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5",
+   "summary": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins CoinDesk",
+   "published": 1796965726,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796966461,
+   "id": "67944cded2ca2d06",
+   "score": -0.929,
+   "words": [
+    "stolen"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29f6d015a6e18738": {
+   "title": "Nexo Executive Advocates Hybrid Cryptography as Bitcoin, Ethereum Race to Address Quantum Risks - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lcmdEMkRPWnRHa3p4VXdMTjFvdTFPRHMtZU1PaXpYdXVJeVQ4OUlTNjY4Rmx1U3doa0tMdENFdXB2QlExTlNpdS00RGo5eU5KS1h1T3d3ejM?oc=5",
+   "summary": "Nexo Executive Advocates Hybrid Cryptography as Bitcoin, Ethereum Race to Address Quantum Risks Cryptonews.net",
+   "published": 1796966381,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796966461,
+   "id": "29f6d015a6e18738",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "78ffab3808abe0b0": {
+   "title": "Ethereum EUR (ETH-EUR) interactive price chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZNzNQNVl6dGVPQmtvMmpnNjUwM3BETkZuV2FCQ2R0anZQOHE0V21raEVsREZQdUNSNzZqcVM4S19kcGN5WmZQSzFVbzF0TG4wMDhlclozZThlLWhhalE?oc=5",
+   "summary": "Ethereum EUR (ETH-EUR) interactive price chart Yahoo Finance UK",
+   "published": 1796902342,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796966461,
+   "id": "78ffab3808abe0b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a04a69e638d45f9c": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DbzhzbjZHUVhBdlVxbDlxV2VhWElROG15ekZwZjFBMnRsWVU3MjREdm1TMk1VRmVyY2NVWFZvUHpZXzZ6QUw2QXRTSXF2Qk9DX3R0LXJjRGlyQUk?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 Cryptonews.net",
+   "published": 1796966393,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796966461,
+   "id": "a04a69e638d45f9c",
+   "score": -0.978,
+   "words": [
+    "crashes",
+    "drop"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fae73dfa7f305826": {
+   "title": "Ripple Hits Historic Milestone as RLUSD Surpasses $3 Billion - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CbGRseUVjd1FTa1VhSVd1QWdrWWVLczFIRmVhNnFJQ19uQUFLRWZrXzctckdacENrODZhVm1aS2oycXJLRGRjbXpuRW5tbTc2eHpJV3JCZ24yRUdqX2ZZNEFmRjZMWHBpaWN5Yg?oc=5",
+   "summary": "Ripple Hits Historic Milestone as RLUSD Surpasses $3 Billion Kriptofoni",
+   "published": 1796964004,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796966461,
+   "id": "fae73dfa7f305826",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6677d93961e83256": {
+   "title": "Cardano (ADA) Validators at 2,060, 6th on Chainspect Nakamoto Ranking - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdjlCUFM1SXVLZkNuM19nY2wta21palBMak1sRjd1VUhhRlRLdFh5am1Ya3RyWmlUSFdRMVZsUlRCWFNoVFdZeWJER1JZRi1uR0tsdg?oc=5",
+   "summary": "Cardano (ADA) Validators at 2,060, 6th on Chainspect Nakamoto Ranking Cryptonews.net",
+   "published": 1796965787,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796966461,
+   "id": "6677d93961e83256",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
