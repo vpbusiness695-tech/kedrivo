@@ -1,51 +1,5 @@
 {
  "articles": {
-  "eea7af816ee0b9ad": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb1dQOTB0eXdvRnhSQ3lUbHFHc2M1OEkwZ2ZBdEx1Z1Jyb2w2WFNpVmppd1BOdGVHZzcxT0hEcGFiRnlSbElzOE1LcEQ2ZXVZX1Bsdm44dU9ZUzljUnpXQWhvZXlJTkFrUjVFcmUxc016ZDB4VVY3WHpFWnZIb0hLaWhldUpvbG5CcWk4VEEyWUhtbEpSaXJUdDBtdHlFOGlYN1FkUE04dU44dldKNHNobXBIeDBkaXlLZUxuQkhVWUdBS3cyNGE4X2pCZXl2Ykh0MF9CSFVNcjFQd0ptenJGMjhZbVhONHZoT2Q5ZW5yOGJFU2NVZDY1aUVLa1c5Qm1ianZuckFJajRBQlVGVlpIR1IzS0Qtdw?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms www.tmgm.com",
-   "published": 1796790364,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796790444,
-   "id": "eea7af816ee0b9ad",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "fccf058e800cefe1": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbkJrQnE5SFhuWGJFN2xfT01Cd0FyRmtNM00xUlNBZEpQLUZ4MjVLMUZlRllTQ3hvajgyRFV3bm05OEFwaVVmbzJqZDlsc0lFWUpMbk1OSG5wYy1Ud3JfSnFPU2NsSjNSdWVlZFl6dF9Od2d6UGtQMzRiSlpIdGJZamJadXNVTkFjdU1ObnBYOF82Y25iMmU3T2szcUd5VExqY3Qxa216aVdwSnFyS3BNUUVyWThENnZEUk5Rak10dlZvYnhycE9SWDFKVUJBNTFGcExBVHY2WkZETVJWSnJYeTdSUC1hb2dYXzNadXdDZ21aZ0JjX0lIWEd6SWhzZHVMd1lmcWQtb0c0Zw?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms FXStreet",
-   "published": 1796790131,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796791262,
-   "id": "fccf058e800cefe1",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "4b13e61a397fc87c": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd3dFNkNULWh1SkJFZmFoME9DdzZaVGRseVdLOVFPZXlEdHBONlBISVA3Y3VRblRrRmpxSkp2Z0RPbHhDbE9oSm9XM1gzR2k2ZndlMlRtTFRqZHkzR292emFaUjZCVlVaUUx0MWxoWlpXZklFSDNFR1lUZmFZbmt2RHU5WFU5aVJLbHRPdHR6SW9CcVFDeVVtR3ptSUlPV0I0eEZKXy1CbXJBODRyMVctMVpZVTJHcHhuZS1hOGo1Zm1zdzlHeVlpV2FCcFFlODVhUUFuSTdQRjlidjVYTXlV?oc=5",
@@ -121,29 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "810c9ff642af515f": {
-   "title": "3 Top Price Predictions: Bitcoin, Ethereum, Ripple – Fed rate decision approaches as BTC, ETH and XRP struggle to maintain recovery - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTkdwa2NVTmI3NlZwTHkydWpadldOV0xtbGZQSExuOE5RNFpXeVBUcFdsQWRmbjYtejBOY0EtN2JpdFNMSElJWExaMFFtY3RxUjQydzBlWm5ybnR2VFlJX2cwQnpycVFzcHNkaWE4MDhIOEZmcjFZdkZhalVkc0dkajF0Y202RG1QQnFmYmFuS0tiMS1Ba0VxNG9uZ2ZfMVZoOUo0dG1ySUxmXzFCYnBNU1hBOGVTS3gyLXdZaEl2T2R4aXh1NGMwc3M1TzRsUWhDbjdUdGpVczBGMGFJUm1hcXNFU0tmUURXUUl6dlZtbllhcktYc01ydDA3dV8waDhWRDRjZjVwTlVDbUhHQmlPeTBhWQ?oc=5",
-   "summary": "3 Top Price Predictions: Bitcoin, Ethereum, Ripple – Fed rate decision approaches as BTC, ETH and XRP struggle to maintain recovery www.tmgm.com",
-   "published": 1796790655,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796792495,
-   "id": "810c9ff642af515f",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e84041f144d33456": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
@@ -423,27 +354,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8da45631b1610d23": {
-   "title": "Ethereum (ETHUSD) Remains Under the Dominance of the Main Bearish Trend – Analysis –09-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb2E4UE1uc3A1dkRNMXVZOFBnNEVhMGp6ckVucGUzemdiSXVyTWJsMk1pN3lkbk5nbm9GZVlpSFNkWm5aZTRzZUlYdEp6SDZLejl5TmZMVFFxdkdUZXNfSjlqdTdqclZ1d2FpdXE3UGptUmNRT3c3YVJ1RlNQTmFJS3R5V081NXRtc25pbElzSTI3MU90cDc3dzJHU3NBT1gwNklBZVlYUGhHZTlPODFZSWcyWFBadkEwUDJ0N1JmWTlreDh6VGx5clRJLWRPZFBpbHBKWHFtaXpOWU0wdTBTQ1lPUHhUamVULUVIMjNDRy0?oc=5",
-   "summary": "Ethereum (ETHUSD) Remains Under the Dominance of the Main Bearish Trend – Analysis –09-12-2026 Economies.com",
-   "published": 1796790268,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796794275,
-   "id": "8da45631b1610d23",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9c8972b0a3307526": {
    "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDE5TkR0QmpoMjhPdUFnNXJNWFpSRXFrTTM4RlV6UkMzUGlJclpOczR3cWZna0JjMDk5enJubXkxZTcyUENpbTNHWHY4ZTZEaVhxdHVnWmU0SFc2U2tmQWlJNXVQdEw4al9iOWZGSmNVaWdlUXBNazlWNENpZk1pQ3hONHNNMTh5UkQtZjRQbDA?oc=5",
@@ -519,46 +429,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "220f36812a0be722": {
-   "title": "XRP News Today: Where XRP Stands In BlackRock’s Quantum Readiness Review - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjBGVGRvSzViNnZLZVV6RGNlaGVmejZseE81VDRycXNjUDVGTVJvVC1BSjZHSUFoajNqNmJmTVFEUUJUMHpFcU5JZlZwVkdmblU5dC1KYzdoQ1dqdnVhNnZPY0ZmQkJTYl9oaDNyTHN3WXJmVjhpZFRQZTdob1Q3ZjY4RF9MdGJhaGdDMFkzNDhQQ0l6UjljaUdmeE9OQkhFQzJubnFRdkhSVTFDUGgxVGhGN0rSAbQBQVVfeXFMTkIwRlRkb0s1YjZ2S2VVekRjZWhlZno2bHhPNVQ0cnFzY1A1Rk1Sb1QtQUo2R0lBaGozajZiZk1RRFFCVDB6RXFOSWZWcFZHZm5VOXQtSmM3aENXanZ1YTZ2T2NGZkJCU2JfaGgzckxzd1lyZlY4aWRUUGU3aG9UN2Y2OERfTHRiYWhnQzBZMzQ4UENJelI5Y2lHZnhPTkJIRUMybm5xUXZIUlUxQ1BoMVRoRjdK?oc=5",
-   "summary": "XRP News Today: Where XRP Stands In BlackRock’s Quantum Readiness Review Coinpedia",
-   "published": 1796790499,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796794852,
-   "id": "220f36812a0be722",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "603784b0f9715e2d": {
-   "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BQXMyazBqWE5lSmloX3Y1N0tLemVJUDFWUlBKaGdPaUw3elVISnRHbmhxMGdRR2N4MERpY052UzJHbHlreFE0aXFoTF8tajhyblRSMXcxd1hOSEE?oc=5",
-   "summary": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More Cryptonews.net",
-   "published": 1796790583,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796794852,
-   "id": "603784b0f9715e2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "5d8923798d0fa6ce": {
    "title": "Ethereum PQAI Security: EF Enters War Mode for Hegotá Upgrade - CoinGabbar",
@@ -1153,27 +1023,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 15
-  },
-  "0cdad447c63b10b8": {
-   "title": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmp2bWVqM05SX0k3QmVFTFNvOW04TExPaE1nTEhKeXYyUEpyT2Q3Nk1lckFjQ0dxcklmTTBJRVVONkF4TXZQaGRJdmlQVFVkbERDTlZUUGtNeC1ZMGZmcm5fUkFnb0pGVzAyY1BiU2ZwdkJURzBaMUpWU2lpMmNvWkptcml1MmUyRTlIZ2FhWnQ0YUJBNE05akYyQkpnQXlUOUI3SFpB0gGmAUFVX3lxTE1aanZtZWozTlJfSTdCZUVMU285bThMTE9oTWdMSEp5djJQSnJPZDc2TWVyQWNDR3FySWZNMElFVU42QXhNdlBoZEl2aVBUVWRsRENOVlRQa014LVkwZmZybl9SQWdvSkZXMDJjUGJTZnB2QlRHMFoxSlZTaWkyY29aSm1yaXUyZTJFOUhnYWFadDRhQkE0TTlqRjJCSmdBeVQ5QjdIWkE?oc=5",
-   "summary": "Best Altcoins to Buy as Quantum Fears Grow: Solana, XRP, Ethereum and More Coinpedia",
-   "published": 1796790501,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796797870,
-   "id": "0cdad447c63b10b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c9bcb122e44f41c1": {
    "title": "XRP Ledger tests three quantum-resistant signatures in five days - Crypto.news",
@@ -2014,25 +1863,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f41594eadc5fbcf7": {
-   "title": "Alexandra Botez Among Influencers Competing in Solana Showdown at WSOP Paradise - PokerNews",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTVKZGIwQ0dpemtjTDlMNmUzWFdfbDloOEVHWFNaOGlydzRJM1pJdUdqOENEaEl5aGtEdTBfd0NIeld3cVhoYlhydFpzVl9UMkVqVG5rdXhlckpGaUpfZVBJajRZNFdIRnpTdkRRUWlBWUZTMTlmN3NNSEhWNmd5OWdzNXk?oc=5",
-   "summary": "Alexandra Botez Among Influencers Competing in Solana Showdown at WSOP Paradise PokerNews",
-   "published": 1796790600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796801473,
-   "id": "f41594eadc5fbcf7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -2886,25 +2716,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "600facafa8af0cec": {
-   "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXJCcVlIQW1tS0J5ZktzeVRBMG9vTktiNjNlSDEyVS1kMUpnWU1mNkIxNUNmWDB0NmJUdHBMLXd3bS1VSVdtMnR4YldzSGlwSWF5R0x3TkFHM0x3QUFvelI2UG01ME1ocVE0MFpvNndFd3BHVWdNRHpEeVZBWDRyblJSUTBkQlQzVjUyc08yTHBFcjA?oc=5",
-   "summary": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns Yahoo Finance",
-   "published": 1796790300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796805068,
-   "id": "600facafa8af0cec",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d1bb3b75f916ab87": {
    "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike - Coinpedia",
@@ -9593,30 +9404,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "745a1b66746b001f": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to hold recovery gains ahead of Fed rate decision - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNTkVmM1JxR1ZHSFdyYUpsSXUzT2RPbHRqUXhjNFhWMDV5NVlNYVo4aUZFMl8tUkdLeE5DWGJOZ2lFbFBGWjNIREdpdkE4eE9lOTl3dzkxTDdGRjE3WUM1dndPVU5jcHJGQUJpcjJLYWdNQkFEbFhhUVZtN29kTXpfOUQtXzdzZTlQS05HLW8tODBzVzdic2gyRDNOR244QmlOUGxmN1NEWEZ4MFVTNF9BeHBSeHQwcWgyQ3dLZndZNnlLaGpXZnlZY1F5eUkwYmlRWUhOSndSTnNpV3FMRGFhMFY5d1RSdzhQbUZwN3FMLUlRMzJTdTUzNWh6RV8yNnZjS0sxamxVYUZrX0h4WHh5NE1KYjMtdw?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to hold recovery gains ahead of Fed rate decision www.tmgm.com",
-   "published": 1796790482,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796823661,
-   "id": "745a1b66746b001f",
-   "score": 0.834,
-   "words": [
-    "gains",
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "28089e6259921bd6": {
    "title": "Anza CEO Says Solana May Finish Quantum-Proofing Before Its Own 2027 Deadlines - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIQ1gxUndvbVA5cGhScGJmcC1ZenlXNXB6OXBGWktlekJ6MUFDNnkyZmdieHNSN2VrOXlfcWtfSk9xWDdGcGZiUzV6WmZmekh3dVYwb19TS0x0dGJWdmc3QUk5Y3pzbVNvSnBxV2NoVV9lSkpJSVE?oc=5",
@@ -16229,27 +16016,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3ef169eeb57ba5fd": {
-   "title": "GMX Returns 408,541 USDC to Solana Pools After $420K Loss - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bjZMTG54S0p5MjJHOFh6OFYxZ3dMT3NzaUtZTmRHWUtmdjBvVGRPQ3ZpV3VwRk9YM1JxUHlzb3p4Wk9fcXJWTXpqdjZ3dC1XN0ZsNA?oc=5",
-   "summary": "GMX Returns 408,541 USDC to Solana Pools After $420K Loss Cryptonews.net",
-   "published": 1796790480,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796836862,
-   "id": "3ef169eeb57ba5fd",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "819d5c1db8e43fde": {
    "title": "French crypto regulation could bring 5 years in prison for privacy-coin use - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1la0pXQXh1YTNMX0NwdjFJY0owa1JlUFR4azFjN0dsLXBWTmtEVDVHM2YxWWp4YzRlQ3R2bDN5QjVMRG93Q2FpSzFKZEtmM2hLSHMyaUFHVVZsb1pfY2pacmhYVnJEMDIzXzJPb2xFREg?oc=5",
@@ -20117,25 +19883,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa22e35f27057321": {
-   "title": "Saturn Plans December 9 Launch of STRN Token, Unlocking 15.5% of Supply - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUozUURqWGd6amtjaEJpX3ZyVF83b2lDS2cxTUJWTkMyUGFIelVFMFNZTDRnSjZxSXlQa0hheWpTdmdIcTJHd180alBlVUE0MjE2NXFlVDZZTkhTeTVqejNGNFoyOW1Bb3VnWVRMTlBNR1c5RDVtRWtvYkFWYkZ3T2J2MA?oc=5",
-   "summary": "Saturn Plans December 9 Launch of STRN Token, Unlocking 15.5% of Supply Wisevoter",
-   "published": 1796790360,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796845260,
-   "id": "aa22e35f27057321",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -25075,27 +24822,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "5f3f5481c2309cdf": {
-   "title": "Analyst Haipo Yang Projects Bitcoin Could Fall to $20,000-$30,000 Before Late 2027 Cycle Bottom - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFVqcXFhNVZYaF9EcmhRYUpMTXo0UFhUNm90OUFVcDNvR05ydzhwbUktOXUtTHg5SEtSMDQxLTVsT2pIT0JzNllyMDVRZUpxVjdHc3VvT2tqRmp6ZDBnOVhxU3YycGI1Vkp4dHR1YWVmTGdMR01nTkVGWEpVeHVwbmwzZGhldlk?oc=5",
-   "summary": "Analyst Haipo Yang Projects Bitcoin Could Fall to $20,000-$30,000 Before Late 2027 Cycle Bottom Wisevoter",
-   "published": 1796790240,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796855469,
-   "id": "5f3f5481c2309cdf",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d057dfd2ddb8434b": {
    "title": "Nvidia just filed its delayed quarterly financial report - Axios",
@@ -38357,7 +38083,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d9b55c260268b029": {
    "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -55411,7 +55137,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "756bf2d4a39c7ce8": {
    "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.",
@@ -55870,7 +55596,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c0b8ef7a6b28a82c": {
    "title": "Dogecoin and Shiba Inu Are Back Near 2021 Prices. Could They Rally Again? - The Globe and Mail",
@@ -56027,7 +55753,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "ac8e1d9026d535b4": {
    "title": "Chainlink and Ripple Both Work With Banks. How Do LINK and XRP Benefit? - The Globe and Mail",
@@ -56482,7 +56208,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "091847bb316075e8": {
    "title": "‘Most People Who Invested in Bitcoin Are Losing Money,’ Says Peter Schiff, but the Gold Bug Isn’t Doing a ‘Victory Lap’ - Yahoo Finance",
@@ -56544,7 +56270,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6268085c0894b866": {
    "title": "1 ANIME to XRP - Animecoin to Ripple Live Exchange Rate - Bleap",
@@ -58742,7 +58468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "368d4f2ce71d0b07": {
    "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes - BeInCrypto",
@@ -59105,7 +58831,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "412cb0bf50277f0a": {
    "title": "Bitcoin dips below $47k, but set for first positive week in 10 - Investing.com",
@@ -59146,7 +58872,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "7eb9bf488a28cd94": {
    "title": "RealFi brings USDrf and sUSDrf to Ethereum, with reserve and pricing data onchain from day one - www.tokenpost.com",
@@ -59988,7 +59714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5b93bf36dbcac2b6": {
    "title": "Crypto summary for December 10: Mixed market, Bitcoin -4% - Bit2Me News",
@@ -60026,6 +59752,91 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "ea966eb1dc35e84e": {
+   "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQSHV6c2R3dXFOVlFDSjRLWVpBel9VRk1tcGthUWJzcFk3WkhtVEtiUm1Gc2gwTldUdHZtamVwVG82T3ZxM3VsU0VfLVQxTHlTSkI3ZVhrX2Y0aFFKU0tEZEhHUktyNG1BN2FsYkJNOGViVGxleHpDZmxOOFpoVVlaejZSTUtVcW9yaS1jcDhQeFZzbTY4QWR5VlR0M0hvZkVfV1hvSE5NZXdpaV9yNEdRMURvS0hPdzJxSDZ0bVI2ODFlMnNaWGRfbVVJaXdmdlVOcWdiRk51SGF5dm55N1ZGQ3NIWElLTFdiYk5La2FpMVk1MmpDWjRyR2tnMGg0Q0xUNTY1NGJmZ2tsSEc5WjFGRnVwSFEtcF9zYXFxTURXd0R6dlRGRGNyUmZYaUV2Q0dT?oc=5",
+   "summary": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto The Globe and Mail",
+   "published": 1796960724,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796963479,
+   "id": "ea966eb1dc35e84e",
+   "score": -0.874,
+   "words": [
+    "falls",
+    "sticky inflation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "c7f945d9a4e6c126": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcDBmVElzWVNwYV9pYU43NG04X2NtVGMyeFJnd0ItU3FMY3dFbDk0YXRudTh4bTJLZmw4Qm1SZUE3Q0RmRWI2b1R2ZUt5QnlhbXZ0U0xoZ0R2MlRuT2xkRWcxVEtoUDZSanJWNS1yRHNnNVlNWHBfTF9jU2tsU2dmSlJCWmNXaGlIVlAwVUFYWEJpQnhUNnNKOUVodXVzNURQTExDTE42LTBnc2JmUEx6YVBJckxLU1k5NzAySlE4emlkbVVkR2JUbGlocXJOWHg4bzVGWm5hcC1PMXVtMEcyQWJobC1qSkZwbHZWYVJyU2dDRmExZDZmMzNvenZWelBudjJpNkxaaw?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade FXStreet",
+   "published": 1796962275,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796963479,
+   "id": "c7f945d9a4e6c126",
+   "score": 0.588,
+   "words": [
+    "decline",
+    "gains",
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5ed53a1591f2433d": {
+   "title": "Top Ripple Price Predictions as XRP Hovers Around $0.80 - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNlpaMm8wZG1vTURpMmxzOEVzc0Vxa2xDemg5ZWxkbl9ld3BYQTFGaC1HemVBNWROT3lqdVZGNXJuQm9JVGxrbE1xSEVZOVFIeFRPUElBMVZVT2dvWHVYNmpUcDYwcTI3MFpiVjBNcGt5azFRSTNfRncyV1lqaHAzUVhNanpCZWs?oc=5",
+   "summary": "Top Ripple Price Predictions as XRP Hovers Around $0.80 CryptoPotato",
+   "published": 1796962500,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796963479,
+   "id": "5ed53a1591f2433d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afce6fad32170f9d": {
+   "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+   "summary": "Gold set for biggest intraday drop in over one month as Fed outlook weighs Reuters",
+   "published": 1796930791,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796963479,
+   "id": "afce6fad32170f9d",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
