@@ -223,6 +223,14 @@
    "direction": "long",
    "ts": 1796995241,
    "trade_id": 50
+  },
+  {
+   "key": "bitcoin slides to 46 400 as trump blames fed rate hike for market selloff",
+   "title": "Bitcoin Slides to $46,400 as Trump Blames Fed Rate Hike for Market Selloff - PrimeXBT",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1796997692,
+   "trade_id": 51
   }
  ],
  "moje": []
