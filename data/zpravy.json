@@ -19,59 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "032a2b0aeb49dd5c": {
-   "title": "Amca Raises $960 Million to Redesign Hard-to-Source Parts",
-   "link": "https://thedefiant.io/frontier/technology/amca-raises-960-million-to-redesign-hard-to-source-parts",
-   "summary": "Andreessen Horowitz led the $660 million equity portion. J.P. Morgan and Erebor Bank jointly arranged $300 million in debt.",
-   "published": 1796852694,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796853073,
-   "id": "032a2b0aeb49dd5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a0a9334d3cc95285": {
-   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-   "summary": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
-   "published": 1796852880,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796853073,
-   "id": "a0a9334d3cc95285",
-   "score": 0.336,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "22813e33f0dc3656": {
-   "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSXRmQlFRbWpCRmtDQjA4OG5fSmdTN0FnWmhyZmRKal9rcVNOQlkyaGJVb0xpbm5OQ25BRHhCYjhtM3JMVTdtNWs5LXZLRTFNSVZZaHpCWXJEU0RZX1FWNUlFY1c0ZDdZUk5Qb2o2N3ByUVE2LVBRTlpfZEdQZWJ1SXR3TTE2MVRMNS1DLXhmdjQxcTN5VWozTnhId0xKcTVEYzRvcUtnRkM0eVVtOFpma21UWjB1NmxELVdKSXpJdVB2a0dyMlZzTHRTMGdEUWM?oc=5",
-   "summary": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ Benzinga",
-   "published": 1796852728,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796853073,
-   "id": "22813e33f0dc3656",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "c96fe0063b90e4f8": {
    "title": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report",
    "link": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
@@ -149,23 +96,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9cba9625529bf31d": {
-   "title": "Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
-   "summary": "Nvidia files delayed 10-Q report after missing last week’s deadline CNBC",
-   "published": 1796852579,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796853687,
-   "id": "9cba9625529bf31d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -303,23 +233,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e02154b23850a5b0": {
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1 - TechCrunch",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnFyelQtVVFpMk5NaVZJWXBqc0lDWFBJYm9mZ1pEeFN0a1RkeTc0N1NjWko5OFVCT3FDOHVVeVdRLUVTdDhSTjlBOEg1czROR2huRF9iZkJDOTQ0elhoY3FMZkhZU2NhM3Z4U0M3cC11b0Y1Z1hXWWhjWGhUTV96QmlmSDhtUQ?oc=5",
-   "summary": "Nvidia has reduced CEO Jensen Huang’s salary to $1 TechCrunch",
-   "published": 1796852936,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796854270,
-   "id": "e02154b23850a5b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "9d6dd4deb13769d3": {
    "title": "Nvidia has finally published its quarterly report that was delayed - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5",
@@ -412,23 +325,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "ee3ab63de9c808c5": {
-   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzJoeGkwRGhfU3BfTkd5TF9HOEVJemgzcldmRVRQTHZ3TzNYdzM0QW45SzRydTFvbEtUcXZsZTFOVm1LUDZMLVVESloxdWRDR3h3ZU1PMGdpZlF0S0NNd1ZudTZNMmNXRzNYQ2lobjVjc0hMWGoybHU4c0pLdm1xNnIyTzg0bVlhWXlkMTJoRm1VZ9IBlwFBVV95cUxPMGE3c2RqNVBRTzBTMmRQM29HUTZPYkFwY0U3Y2FjdGxFTU05RTZlOVJ2czhrMWpoXzZWeFFTNEVBVkg4WW9oTW0ta3lGRnJ4enQzSUtMdXJEWkNkV0RYdUZKU1g5Y1FxVGVpU0gxQ2VCZDFwVE1ESTAtMDh5NlpKOXlSNlgyeE9rSHZPMGR5VVZiWkg1Qmhz?oc=5",
-   "summary": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference CNBC",
-   "published": 1796852562,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796854270,
-   "id": "ee3ab63de9c808c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3c6076097492817f": {
    "title": "How the Fed’s interest rate hike affects you - Vox",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUN6VjFqMDNxd0xoQUliR0ZYOUhGRGhaU2N3ZXpfM2s2ekIyYWhGM3MxUHk1a3FZZktrOGJrOXl5bTlvaGtLcWNrRFVjVmtfUzJ1dm5NSTlnaXpfSmFvZnpQYkpaVkVjTDJZT2xkVmpETlFzNDVsRHptTlo5R1BIVTlqcmdRd21i?oc=5",
@@ -447,25 +343,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "98262eecdcd34799": {
-   "title": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5",
-   "summary": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike Forbes",
-   "published": 1796852821,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796854270,
-   "id": "98262eecdcd34799",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "d664e6503a7b6305": {
    "title": "What consumers can expect from the Fed rate hike - The Boston Globe",
@@ -1045,27 +922,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8b46041f2ff4a8f4": {
-   "title": "XRP ETF Price Forecast — AMEX:XRP ($9.07) $10.05 Upside Target on $31.69M Outflows and Fed Hike - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNUt4TUJVWnZ1djB0TVhTeWFzS2RPMnFFc2hlTFEzOVExWExYNHduTWVwOHNLZjV5MEV2UzJudGhkR0FOQWxzS0hWU3NUZ09fUjM5TWlKNlFDZGNmV0EtSjFMUXdieFh3Xy1lOE9KRTRVMVVDcTZGMzVJQ3JRcElSd2NNZnJiRGxKQ0FPQ0t2dXl5LTN2WHpYQXZOeHNiVzVLVzA1bklraWVoWWp4WDJ2elQ0U2xfdGhna2h4LV9oRXlUTUtBX0dz?oc=5",
-   "summary": "XRP ETF Price Forecast — AMEX:XRP ($9.07) $10.05 Upside Target on $31.69M Outflows and Fed Hike TradingNEWS",
-   "published": 1796852718,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796856060,
-   "id": "8b46041f2ff4a8f4",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "5252aed202874f44": {
    "title": "XRP (XRP) Called 'Extremely Bullish' by YoungHoon Kim at $0.81 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEWHNiaDliUFotNU5Ubkx3UUlmZFUtRjdJNlZSbHp2ZHRVQVJzYUtWYmxMTWpmczdVeTh1RVNiRndmVDQ5VVhTSXBfMTlXZmRXVWg5bGoxeXE1Mjg?oc=5",
@@ -1485,25 +1341,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9a2594a84cdc840e": {
-   "title": "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
-   "summary": "Fed Hikes Rates Again and Signals More Increases Are Likely WSJ",
-   "published": 1796852520,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796856672,
-   "id": "9a2594a84cdc840e",
-   "score": -0.834,
-   "words": [
-    "hikes rates"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "39e69741e6527a36": {
    "title": "Critics Warn Fed’s Interest Rate Hike Will Harm Working Families - Common Dreams",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40cDVfQ18xRVJRdmxtbU43QU5LaHV5NEs5bzRZS3FmVmRiOE1xTHJ2aVBEWnhNNDZramZ3QlhsMFNwX053dzV1bHFPUjQ2cEllekZZVTM2UHNCYUl3ZTlvc2tZLUhhTHRRd1h3X1dJVWpNV1E?oc=5",
@@ -1744,23 +1581,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "739fc7f818099631": {
-   "title": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUTRSQ2UyN3RDUU5iTjQ1aXpnb0l1YkQwQi0tMFNMNGZmSHc3NEUtd2dIdzNCczhsY0Y3a2NmYmRsYnM3VmNJQ1l0UDc0TjRLeTdoWXRRb3o3YnpZZDAzUDNtTHdWcW5UbkFReWZUQ3YzNWhqdHRadkZYS0F0WUxZSnF3ZW5uTFZzNDlFeWJSNWd0UnJkOEprNktBQ1BMRzhUMUNPMmMzZnZNTGNzU2hONV9ZMEs4SjJmUi0xSldkRnlpcmxxNEJfaktHZjkwQjBPZEN3N29jQQ?oc=5",
-   "summary": "Avoid Nvidia Stock: Former Hedge Fund Manager Says ‘Huang Lost All Credibility When…’ TradingView",
-   "published": 1796852728,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796857854,
-   "id": "739fc7f818099631",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "3180f693d1a1d7ff": {
    "title": "Democrats snub GOP stock trading ban because they want to make sure another Trump doesn't happen - Fortune",
@@ -3206,27 +3026,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "923ec21e27c88cb4": {
-   "title": "US dollar jumps against yen after Fed delivers hawkish rate hike - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5",
-   "summary": "US dollar jumps against yen after Fed delivers hawkish rate hike Reuters",
-   "published": 1796852537,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796865053,
-   "id": "923ec21e27c88cb4",
-   "score": -0.874,
-   "words": [
-    "hawkish",
-    "jumps",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "01279b7f72397463": {
@@ -7177,23 +6976,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5d7bb2c119166011": {
-   "title": "Nvidia cuts Huang's salary to $1 per year, files 10-Q (NVDA:NASDAQ) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnVIRmVVd1VqTHQ1RlFpUlpPbEJtbXdUN0M3VFRqa01EdjNDdFJadVhUX2ZUbWd5NFBxZTZkVGV0eTFralkzZFRYWjJ2eFZfVWtNV1BDMjFHckc3dHNoVzBFQ0xaMkVTNHN3V1ExNmdXQkUzVm5BMHE3dWNhNVZHeHJrUXBQWWZEamVaeUJkMjQ?oc=5",
-   "summary": "Nvidia cuts Huang's salary to $1 per year, files 10-Q (NVDA:NASDAQ) Seeking Alpha",
-   "published": 1796852941,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796887265,
-   "id": "5d7bb2c119166011",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e97ecd1b94da3e4f": {
    "title": "AMINA Opens Tokenized Money Market Funds to Bank Clients",
    "link": "https://thedefiant.io/news/tradfi-and-fintech/amina-opens-tokenized-money-market-funds-to-bank-clients",
@@ -10140,23 +9922,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20b5e39570d6a1f0": {
-   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUQ?oc=5",
-   "summary": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others CNBC",
-   "published": 1796852579,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796899867,
-   "id": "20b5e39570d6a1f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -28981,7 +28746,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ed195da2a1736434": {
    "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s - The New York Times",
@@ -29209,7 +28974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f6135fb64a3dd00a": {
    "title": "Cardano Remains Below Three Daily EMAs as Recovery Stalls - www.tokenpost.com",
@@ -54725,7 +54490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "db547ec7f6b765e1": {
    "title": "Solana Forms 60-Member Post-Quantum Working Group - Briefs Finance",
@@ -55498,7 +55263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "525c92d17c056545": {
    "title": "Ethereum, Solana or Avalanche: Which Could Benefit Most From Asset Tokenization in 2027? - 24/7 Wall St.",
@@ -57236,6 +57001,215 @@
    "coins": [],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16aab0f403ec3c59": {
+   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+   "published": 1797025260,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797025767,
+   "id": "16aab0f403ec3c59",
+   "score": -0.38,
+   "words": [
+    "fear"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bafcb68119eebaf": {
+   "title": "Fox Business Host CRASHES OUT on Bitcoin Investor Anthony Pompliano - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0xNRkZTaTlNUmF3dXlLTDNHM000dm5mVmt4XzFqa2wtZXByc01KSU9KNEtaX0l2WXl5Q2JEeXRXSGtxOUdvX2IzQkEyRzN6bGZ1ekQybVB4RGI4NzhETjEwd3JaU2h0b1hucTctRGllQjdwSklLNWNyUkhKQ0dTRS1zREExLWJMdE9lYUp3NTRyS2hZZTdNT0VMazczOC05LWlmUEtQZ1NUNzNJMUV4T0xVcUkzYXBWRjBzUDFn?oc=5",
+   "summary": "Fox Business Host CRASHES OUT on Bitcoin Investor Anthony Pompliano Moomoo",
+   "published": 1797025514,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797025767,
+   "id": "3bafcb68119eebaf",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2d03913790846b2": {
+   "title": "Is Bitcoin Dead for Real This Time? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZG5neXZwUzNYaFd0NFloeEkteWc3SDF0Xy1HLVllTTJTU2xpOW9QYlYzaE85NGs1Y1U3UExfTWFNS3dyLXp6Y0ZjS2pMd0xhdXJWbThCNEFNOThnQ0taZlNlLUNzU3dTQnVNbVdzZXc3VG5raGt0MmdmYjFmLWd5c1MtMzhDUkN6ZnFmeG5Xd3JMX0M0NFRFR2VBME1pRFBTQ2Q3bVEzZF9wdF9yNE5GdzhpMk5VUjBnUTBTMVBTMDFXUGxmd0Nn?oc=5",
+   "summary": "Is Bitcoin Dead for Real This Time? 24/7 Wall St.",
+   "published": 1797019500,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797025767,
+   "id": "f2d03913790846b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8ade32344554411d": {
+   "title": "NEAR Protocol vs Solana: Which Blockchain Is Better for Developers? - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5Z3lCQlU1eXFRV3NvYUQ2TDBaaE41YkpJbXBuQzM1bXJ5T3p5V2hYVTRteXZkYk16dWlpTnZHaHNOckZRek1oN0xHaVdkNGk3WlRvaHBBSUhnUXBXY0VINEsxOU1LNk9NWXdSckp1UVRmX0JFM2Zv?oc=5",
+   "summary": "NEAR Protocol vs Solana: Which Blockchain Is Better for Developers? OneBullEx",
+   "published": 1797001978,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797025767,
+   "id": "8ade32344554411d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9913fe09caacead0": {
+   "title": "XRP (XRP): Schwartz Satoshi Claim Called Fake by Clavicular - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZTmtwTDktYTE5ZUV4ZmVPSngzU05CWEdjcFRVaXpVZGhmaHEyZkVGd1VLSmx3UXE4aTkyYkVQWVhHcXJ4WHY2aWZhR0tqaWlCT1ZzalFnMUw?oc=5",
+   "summary": "XRP (XRP): Schwartz Satoshi Claim Called Fake by Clavicular Cryptonews.net",
+   "published": 1797025309,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797025767,
+   "id": "9913fe09caacead0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5899cf57788814a": {
+   "title": "TD Cowen Cuts Bitcoin Target 35%: What’s Its New 2027 Forecast? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemUtY1FvQ0FWUlozTDNmZWVvR0RhY042VER2OXlTa2J5R09VWEFmNjc2WExISlg5bF9BVUFhYi0xaWxmbEtBemhXQjlvR05BMkdzNERmdzV1XzdyQ2dWNVZTQkllTFZUcEJzekZ3UmVBNlg2NEZvdXduTERBVnBsNDh3Zl9xZVc2M2JiVlYyeEp2WGdNLUtIcUs5NURpb0E?oc=5",
+   "summary": "TD Cowen Cuts Bitcoin Target 35%: What’s Its New 2027 Forecast? Koin Bülteni",
+   "published": 1797004007,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797025767,
+   "id": "e5899cf57788814a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f577937569cb11e8": {
+   "title": "A Bitcoin Indicator Hits Its Lowest Level Since 2018: What Does CoinShares See? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb3JxTGN3QzdOVTZCSTlhRmUycm5HZ19kY3ROUl9VTTB5anl5dDdRTFZQOExyTzdnY0N0eWN5SGpVc0M1SFhGQm1WSFNXUXEzdVR4M04wSGgtTlJQc28wdVJHOFBKOUF4M2tVdmV1QVdQLVNDNU5feXVCWnE2aE83eFBOUkxlSnFrMnMwVk1tSlM0TC1SMXY2QmN2d2pBRDBwYzVhbk9YcXI0ZG9vNGx0ZW43d2wxTWs?oc=5",
+   "summary": "A Bitcoin Indicator Hits Its Lowest Level Since 2018: What Does CoinShares See? Koin Bülteni",
+   "published": 1796987880,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797025767,
+   "id": "f577937569cb11e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf80530304a887d4": {
+   "title": "McGuire disclosure shows Nvidia stock sale around time Huang fired - cbs19news.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc3BMdGtUR0p6TDJXUV9tWlZUNURYWXphZGpnR2ZKcFR2X2dadVBLd3NRYXBaTEFpRTFUZWxSdV9vNUVWYkh1OGU2emViXzdEeXFVeXRYZ3dKX0UyZThLTVBZN0x5V0xWTjhDUnBsY1ZFdUk1dlpyUF9HeVJKdlpzR3M4MnVXbWhBcXFyWjVYb3ZGWjBZWUN0TGtiS1ZkcjdxR28wRFVrUEotY0tvT29qeElPWGx2RF9GMzNqWU5hRkhGa1JqcWYzbVlGUHM2X2VrdFJWb2EzLUhSb0tBOHdveA?oc=5",
+   "summary": "McGuire disclosure shows Nvidia stock sale around time Huang fired cbs19news.com",
+   "published": 1797024900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797025767,
+   "id": "bf80530304a887d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69cc6b5113eaa7cd": {
+   "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - CFO Dive",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2hOSDRMU2pRYkcxSTRMNlZQSXhaZDB0emVTMTl3ZFJLM3NCalo2ZHNNeWJWYVVnakI0V3VoWWJqREc5M2I4MXlQMXU1VXlSV29nbDA2dy1fcUJPVkFQbTZueUxqS2NpcmRwUlhBVV9JY1lqV2NYemJ5YkdNMksya0d0X0thUE12WmNCaFN4VHMyTl8yVk1zUnpqZTlPampfV3daSDFZcnBnN01UNktaelp6eGh5TWs?oc=5",
+   "summary": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut CFO Dive",
+   "published": 1797025318,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797025767,
+   "id": "69cc6b5113eaa7cd",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5f57c2335693d3b6": {
+   "title": "Fed officials express inflation concerns amid rate hike outlook - ColoradoBiz",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2hVREUyWnpNZzNwS0M5cHJ6Q2J5NGxtZmRCVlV2Z3phYUhqaC1CNjVJdWV6M2JMUUZ2WlRpeTRHeEFfNURBTjNzblprWWZ4RXFtU1hfSW13OXJKZ3g4WkhLM05VZHJsMHNJXzRCZjJiQjIya1lGSlp0X01lam94Sm43aEFvVzdodnZN?oc=5",
+   "summary": "Fed officials express inflation concerns amid rate hike outlook ColoradoBiz",
+   "published": 1797022768,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797025767,
+   "id": "5f57c2335693d3b6",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "15aff527517880aa": {
+   "title": "Equities fall again on inflation, interest rate fears - Courthouse News Service",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnlXaTV1N3dLSFNtaTA2NmYtYnNhaVpUUnRLTjlldUNXSVJQZ3NDQVY0M0ZVRW1LUmN2VUpONGZuLXhWV09tM0JHTENUTzlaLXRtU1I4ZUU5RWJ6eDJQaWp3elI5VTdqMEw1RFBQaHlfUjBLX2VqSERmVmM1dmlEWVBydHZ3emRNRXZvaA?oc=5",
+   "summary": "Equities fall again on inflation, interest rate fears Courthouse News Service",
+   "published": 1797025268,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797025767,
+   "id": "15aff527517880aa",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
