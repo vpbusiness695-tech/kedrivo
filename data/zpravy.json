@@ -1,22 +1,5 @@
 {
  "articles": {
-  "f30d5d9751642ac6": {
-   "title": "SEC closed inquiry into Trump-linked crypto venture - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUNBZTU0dEdPWGVOblJXY2VMbm0tTjNQRXNXLU1VNktXZnZQS2ZWdzNyMmpSWFlxZVZEa3U5UmNfYjdaUEpwbjZLTG1aai12cUFqLVhsX3otT2ZOTWtiX2ZyNC1Pd182WGl1cWFnSUM0WXdsVlRUb1RnbFlld2w5MF9kVWZUZEF3?oc=5",
-   "summary": "SEC closed inquiry into Trump-linked crypto venture grafa.com",
-   "published": 1796776328,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796776857,
-   "id": "f30d5d9751642ac6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "aed64762f5b66254": {
    "title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
    "link": "https://cryptoslate.com/ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays/",
@@ -85,25 +68,6 @@
    "score": 0.537,
    "words": [
     "gains"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f8c9fa62b73339c": {
-   "title": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pM05wSHNFaExFTDlqNmZUWnpWZVVvSWg4UTduQkVmejBjTjczb1N2bTg0b2VndDBtMVlyRVRoNWVRaEV2dnNUYmhyNkFXQklZc20tSUVFaw?oc=5",
-   "summary": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision The Korea Herald",
-   "published": 1796776457,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796778088,
-   "id": "8f8c9fa62b73339c",
-   "score": -0.221,
-   "words": [
-    "lower"
    ],
    "coins": [],
    "macro": true,
@@ -7283,23 +7247,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e74f22c0f6a11d2": {
-   "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaMm9PV1djaTBiTlg2bDQ5dXdZOFJZUG0tLWE5dXJxbmdyaEt5bFA0U193ZlRCRS0tMUJma2x1NVJZd3V6dWhpU0JFcHVKY1dzb0hTRw?oc=5",
-   "summary": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796776500,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "1e74f22c0f6a11d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "3ccb429f092e0884": {
    "title": "Binance Coin weekly forecast: More than 20% slide puts sellers in control as downside risk remains - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejRzaGt1N0VPQUY5Rk5JNFNNVFN3WktDVnBaNHdVbTRGeHFHbURGV1otRmg0SldGX1h4OWQ0dlZXa0lwYWEtWDNHQVg1emEwejJPMmlydFA4a00xTUZpb2NnMk9qNGRBM3NXd2FTRkt2NmxyZk9rMFNhSWo4b0tYLUNWZXlFVktfV3N0eVNkcjNQMElNekVIZHh3ZWhBNFl5R2c?oc=5",
@@ -12530,23 +12477,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6e4964e5e110708b": {
-   "title": "SEC closed inquiry into Trump-linked crypto venture - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTmd1QWZ1eXBPcVNMMlB0czFpVWZ4Mk5VV1RBQzRnOWF6R1FGUVQwZTF5UDlCWjlkcHo4NnU5X29HSkdTdGxZbmdpVGNhdVRPaEFTVHB3WmR0R2IyZ244NndmWTBmVXZSVE91TUx0M3RnUE96SThJMDRsVHVMeDFrSHExR3FSaTlTV3FmYw?oc=5",
-   "summary": "SEC closed inquiry into Trump-linked crypto venture grafa.com",
-   "published": 1796776321,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796823661,
-   "id": "6e4964e5e110708b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4d43e79f61bcf221": {
    "title": "Nvidia stock finally breaks higher. Here's why this recovery looks different - investingLive",
@@ -32073,7 +32003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b37de3c21d29664b": {
    "title": "Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security - PYMNTS.com",
@@ -34728,7 +34658,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "18b5483adc0185b5": {
    "title": "REALITY CHECK | Ethereum Foundation Declares ‘War Mode’ Against Quantum and AI Threats - BitKE",
@@ -52131,7 +52061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6f5b688f9c2c741c": {
    "title": "Cryptocurrencies Price Prediction: Cardano, XRP & Bitcoin – American Wrap December 10 - FXStreet",
@@ -55891,7 +55821,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1d919ff115e761d9": {
    "title": "Jim Cramer Says Nvidia Stock Will Decide Jensen Huang's Fate - Gizmodo",
@@ -60340,6 +60270,165 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1ea92b41f8613a72": {
+   "title": "Trump Media Hits Another Record Low As Bitcoin’s Price Slides - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlZwVlJueVJGVWxnSmxQcTJlYVNDMHJHa2gwYjRkTzhHMmJuYUdnS1dqSGdVeWdGUXU2Z0N4UmwtekF0RGh5TTdlS2lEZ3FFdVJheTNrbWV4cENhanEtVk1acUsxQnVDbmJVYTFXN2k2MEpPUFIwOWxkYi1KZzFvbTJkQkJKZXZPQUY3RVJCekFiQmVYQUZJcVBwWWR5UEZtZzVXOWY3SUFGM2lXXzdjRm1KTQ?oc=5",
+   "summary": "Trump Media Hits Another Record Low As Bitcoin’s Price Slides Forbes",
+   "published": 1796930871,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796949669,
+   "id": "1ea92b41f8613a72",
+   "score": -0.149,
+   "words": [
+    "record",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6dca1c0366853058": {
+   "title": "Coinbase Sets Jan. 19, 2027 Deadline to Make Stored Bitcoin Quantum-Resistant: 6 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUEZ2aDBuZmVFRk4zWkIyUWhILVlwYU91dzNXa3BqMHkwNlBXdFJ3LXpwQXB2TWx2eUdtQTA5Ny01QllUV3BQV1ZEQ19tYlZJM3VteURVYjlybjMyVjdIbmNyTUxKNDBPeTJ1Vm56NVk2U2RwV3hsSTBGOHRxN01tdkoya3ZmamRyalNOUGdscUp6N1dOa0hvLXcwLVN6NGhDSUpuRHFkSzVrU0MtendHUGEwWDdIMHVIMmN1ZldMdGxnb2EyX1c0dnNuM01QV2FFOXlTYWlxOFB2NjNwM200VmRoZw?oc=5",
+   "summary": "Coinbase Sets Jan. 19, 2027 Deadline to Make Stored Bitcoin Quantum-Resistant: 6 outlets compared NewsCord",
+   "published": 1796945501,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796949669,
+   "id": "6dca1c0366853058",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb52dded7d5f97cf": {
+   "title": "Vitalik Buterin Says Ethereum Developers Cut Hegotá Scope to Speed Post-Quantum Switch: 8 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNjlOVEc5YW9peWluMDB3S2NlUXhsMnJXNHNQMzBnWmV1YTNiZ0s3VWpNUlpSb3Z3M0NHVkNyVzY4ZkZlY1FzdVhLVVZUdEVtaXZheHF4UVV1bVg3SmRzQk9fRGVhVG85b1lsM0pXal9kUWRmSFFCQjdyT093Q0hsbnFpV2ZFcnNGOTZ1cEdvM09mWlAteWNEVF9mdjVxNzdWelltdzhHZ3pHeWQyMkIzZjg5Tm9zemI1TGc3MEw4NmR4SFQ4SzZzRDJETW9iZ3pLdC03cldSUzJoa2J6Z0tGNEt2N1dZRXAxTXc?oc=5",
+   "summary": "Vitalik Buterin Says Ethereum Developers Cut Hegotá Scope to Speed Post-Quantum Switch: 8 outlets compared NewsCord",
+   "published": 1796945307,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796949669,
+   "id": "bb52dded7d5f97cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40c0dbc987cdda47": {
+   "title": "Bitcoin Slumps Below $47,000 as Fed Tightening Fears Grip Crypto Market - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5keGszZE9MaEZxRnMyWnpPbEMtSVJJcWxkdnJnMW16b3YwbEE4azlKSWUxQzRzcFZ2a0pZZ0lEeUluNm1uODl5allKVzdiZmwxZGNXZGdPRG1EakZUNXBOclhlWGtWN2s3ZF8xQTV4TS1DSWJTMmc?oc=5",
+   "summary": "Bitcoin Slumps Below $47,000 as Fed Tightening Fears Grip Crypto Market BigGo Finance",
+   "published": 1796948700,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796949669,
+   "id": "40c0dbc987cdda47",
+   "score": -0.782,
+   "words": [
+    "slumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04c0846210bc8f86": {
+   "title": "What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2xjQ3huUE5YaWNLblBnZDdwcU1YeXBpdUU3M0F5TVVTOWN0MHd1VkNhMW9vSTgxMGZtWXdjWGpwNXliLVoteWE4dFZrdFNGMFJlSlQ5YUpaZHV1WUo2YmtHYkFWb0VEd2lNNGhYeFJ4SEMtYkZvZ1VDbm9GSjlHTDZRQlp2SVgxUDYybE9yaWxfUW91MGxB?oc=5",
+   "summary": "What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve? Yahoo Finance",
+   "published": 1796925688,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796949669,
+   "id": "04c0846210bc8f86",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "180954dffe2c1c53": {
+   "title": "Ripple’s David Schwartz Jokes \"Not Anymore?\" on Clavicular’s Satoshi Reveal Meme - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX2xramNkOFZ1UTB0eXl0dmp2T3FlS1drREZzRXVWZzlad1hWMktyUjBZUmpxMW9VWWpNMHBma0pZeEt3QXJwRzk1aDUwUzhpck95eGU5WXgyejZva2c0YUNkMFBpQUZ3T1J0Z2RwWGo1dU9LQzBXT043TVhLUmV4TjRGZ1BwVkhURnE1NUxzdXFJN1oxOWdtNzVzMWUyX1RyTS0yc1VpLTk1QUJqbjJvMVRJODk?oc=5",
+   "summary": "Ripple’s David Schwartz Jokes \"Not Anymore?\" on Clavicular’s Satoshi Reveal Meme The Crypto Times",
+   "published": 1796889878,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796949669,
+   "id": "180954dffe2c1c53",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "998979c421e48cac": {
+   "title": "Chainlink Launches Prediction-Market Service Adopted by Polymarket - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94X2x5dnRkeXBIMUFQa0hPWFdndW01ZVItZU9HQUtpY0hEekFRQU9QM01TM2gxcWRRN3VWTmk5RUVCdWpKSGc2RXNSYTl5OWlfcUZWRl9tMUFLaG8?oc=5",
+   "summary": "Chainlink Launches Prediction-Market Service Adopted by Polymarket www.tokenpost.com",
+   "published": 1796948700,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796949669,
+   "id": "998979c421e48cac",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3526cfa720cdabb8": {
+   "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOFBqLVB2YzJtTVRWNTVFOU1XMzRGYTJDc2J6ank3Q21hYmtQZzlEcnEtRmJmSzR3dHgyNm5UdzFJMlgxcW80d2tla2dQbV9sXzhnVVRzU25GNlozT2RSSHdUSW11bF9EcHVfTVVaUjRWZnVTN0F1Nk13aWJ5SkgtZmp0VWx1NEdua184SFQ0WHkwUnFVclJuMndPakI4NFFGLVBaUHZyUmJvQS1FYzlWQmRFN0NTYl9xRE9N?oc=5",
+   "summary": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) Nasdaq",
+   "published": 1796935020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796949669,
+   "id": "3526cfa720cdabb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
