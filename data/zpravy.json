@@ -1,22 +1,5 @@
 {
  "articles": {
-  "42da4acf6236b460": {
-   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
-   "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
-   "summary": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
-   "published": 1796786973,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796787074,
-   "id": "42da4acf6236b460",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d908510383d2f119": {
    "title": "Bitcoin’s cryptography gets a new stress test without a quantum computer",
    "link": "https://cryptoslate.com/bitcoins-cryptography-gets-a-new-stress-test-without-a-quantum-computer/",
@@ -35,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "51bd6cbc8e3e6247": {
-   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers - The Block",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmdSVkxEam5oWTJmVXJBOU9VNXVkX0tyc19fTHRDT2hrLU9pSGFwc3plSmphQmNwLS1sdXJJQWFDUHU2Mk9UWDNDMkVzYy05MWZUbEN2b1ZZamV0WmtodWFJN2tNMDlIWkxocVdLSmlnRDA0bzVIRE00OWdRMWZLQUlRNHQ1QmtOTG5HMUh2MnJOZXpUeldocXd2VVlRM3FW?oc=5",
-   "summary": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers The Block",
-   "published": 1796786940,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796787663,
-   "id": "51bd6cbc8e3e6247",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "fe25b920684da887": {
    "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments - Cryptonews.net",
@@ -172,25 +138,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "f7dbfba3e3dc0397": {
-   "title": "Cathie Wood Dumps $4.8M of Nvidia Stock, Loads Up on Tesla and Rocket Lab - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WSjlneWk2NWQzcVFuRy0xZndvU3BfRWZfQU4tQzhZR1lkWWNyMjljdDN1aGYtNmwxNjVTOVZNZ29XRFgxRjQwMUR5SjdlZFJUb21NS2Q3N0pxOVMwVVpBTDNIWkNJOWtyZ3Nwa0hoeEg0WnJvUVE?oc=5",
-   "summary": "Cathie Wood Dumps $4.8M of Nvidia Stock, Loads Up on Tesla and Rocket Lab BigGo Finance",
-   "published": 1796786700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796788262,
-   "id": "f7dbfba3e3dc0397",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "0dabefb1d8d1a83d": {
@@ -420,27 +367,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3754df11c6f7446": {
-   "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnVHV1FTaXY2MW1UaVJzVlFWZGkzOHItTlotd1FmRFV0Y1h4UGtSNWd4SHZsamVWcmlaLUp0MFZvalBGRXV1NERTd0J5MlFRejFpRF9pdWczTlo1U0FSakk5T0VBSmhvZ1lEMUpfcmQ4M0xOQ3N3bjZXSFlRYjVxQjJhTTFrZXFnYjJnTkFDOU9BNlBr?oc=5",
-   "summary": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout Yahoo Finance",
-   "published": 1796787000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796790444,
-   "id": "b3754df11c6f7446",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -13853,25 +13779,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34596a05e1fc7cd6": {
-   "title": "Two Whale Wallets Open $25.96 Million in Nvidia Long Positions Showing $535,900 Unrealized Loss - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lTUZGOTB0emxmQWxiNXVOYXU5YmdBSExwQm5sZk9vNngza0sxRHZxVXd2UUdtMVZBUzh1cU01MlB2M09sbHc0QUZqeEV0VmpJcjJRenBWVTJlRjYzWkRlUGZWenRzRUFrVlhqcy1USE5fb1NGa2k0cW93RVA5c28?oc=5",
-   "summary": "Two Whale Wallets Open $25.96 Million in Nvidia Long Positions Showing $535,900 Unrealized Loss Wisevoter",
-   "published": 1796786640,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796830279,
-   "id": "34596a05e1fc7cd6",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -45896,7 +45803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ae230d0338cf36ef": {
    "title": "ADA Traders Weigh Cardano Founder's Warning of 2027 Crypto Ban Calls in Congress - CryptoDaily",
@@ -50845,7 +50752,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a25b5217e20e4554": {
    "title": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve - Cryptonews.net",
@@ -60447,6 +60354,117 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "3a2b936f844a6974": {
+   "title": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
+   "summary": "",
+   "published": 1796855580,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1796959879,
+   "id": "3a2b936f844a6974"
+  },
+  "1897667e2116c258": {
+   "title": "Top Cryptocurrencies Fall; Bitcoin Drops Below $48,000 Level - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzJpT2p5WnRkVmlQdWtMMzllczdBSWdpUmFsVjEtY281Y0cyRjZNSjlHMzh3bnVySWdtWUoyVWFjTVBmVU1UTDd1MVlJWGRqMVFtdUE5cWVLalg1Z0FucDYyVkEyaHZXaVdFajBCN2ZQbWRpMk9BZ3E2ZW50Q09DV29mU0YtUWVSOFkwa1RSZU5ubjhNTzEwdEhYTm93emY4RUtv?oc=5",
+   "summary": "Top Cryptocurrencies Fall; Bitcoin Drops Below $48,000 Level Moomoo",
+   "published": 1796959516,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796959879,
+   "id": "1897667e2116c258",
+   "score": -0.782,
+   "words": [
+    "drops",
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21ea87662c1a3d69": {
+   "title": "Lido adjusts its staking for Ethereum's Glamsterdam fork - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHJUbTlUQTVjT1lZa0wwSFE1RkthLUZUZVo4RFdSOFNZdmRGWm5tNkN4a0VRdGljTld6Z0pjdVMxa1hBbWZlZE4zTGo1OVlJU3JGdEZBbmlRNkJlcUtwWDhheXIzbmZtaE96WkVRNGZUdUVDQzkwX2lXQWFzaHRWS1psRmVuSkNRN2dkdXB3VWNXQQ?oc=5",
+   "summary": "Lido adjusts its staking for Ethereum's Glamsterdam fork Observatorio Blockchain",
+   "published": 1796922000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796959879,
+   "id": "21ea87662c1a3d69",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0743e36b5f7f69b5": {
+   "title": "Dogecoin Rocked by 14,895% Liquidation Surge Amid Market Reversal - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEN6Sm1VbVB6S2hKdjdrcFhsNEdMTEtzYmgzVG5wMW9ySW9IT29RdklabEozUEJQN1U0Nm9MWXFfSlF4SlJrWEYxZjNtMUV0N2lCb2NjbW52TXk2amxIOHVDU19PVzI5c3RQQVV2ZTNnNFNSN01MNWJ6SFNZcVJhczdaYXh2d9IBiwFBVV95cUxNUjhVdFpVZ3FYSTc4ZlZfZm1qQUQxOFFwMEpvYUpldGxGOFA2eGg0emQ1NWZqSUpfUzBSYWprVnphWFoyUzJqQWNTVWxhdjJVRFJwdjV5MVNSaGRYVWxHaFZTaU9LYnhqcXhwXzFjWUdNMTJyd0pUQUxEUmpNeTBXdEVHcURGbjJ5Rk1J?oc=5",
+   "summary": "Dogecoin Rocked by 14,895% Liquidation Surge Amid Market Reversal U.Today",
+   "published": 1796918976,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796959879,
+   "id": "0743e36b5f7f69b5",
+   "score": 0.291,
+   "words": [
+    "liquidation",
+    "surge"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a99f7d4bfd1732b6": {
+   "title": "Coinbase Targets Bitcoin Cold-Storage Migration Completion Around Jan. 19 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZG81OC1JU3MxeF9HOWY4NlpkYWt5eXhkOWdQYWozSmFFc3AzSjU5V3lXWlhCZk1MOUI3SlpVaXBtME9pOXFtWkpVdGUzVVkxaGVrUmFEMjBaZk0?oc=5",
+   "summary": "Coinbase Targets Bitcoin Cold-Storage Migration Completion Around Jan. 19 www.tokenpost.com",
+   "published": 1796959020,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796959879,
+   "id": "a99f7d4bfd1732b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58d8ebfa0580559a": {
+   "title": "Washington Only Wants to Regulate the Crypto It Can Freeze - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WaFVDWjBWY1o5T3p1RU1wQnJ1d1FuWEM0SV9WQzBDTFlqN0tyUXdlbE5EcG40X3JHVkNMUWtLc19wSWRXT3JXRG81WXFiM1VxSzFGdnJR?oc=5",
+   "summary": "Washington Only Wants to Regulate the Crypto It Can Freeze Cryptonews.net",
+   "published": 1796904668,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796959879,
+   "id": "58d8ebfa0580559a",
+   "score": -0.716,
+   "words": [
+    "freeze"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
