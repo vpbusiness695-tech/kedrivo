@@ -1,81 +1,5 @@
 {
  "articles": {
-  "a9c2a09041aa9457": {
-   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-   "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-   "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
-   "published": 1796789668,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796790067,
-   "id": "a9c2a09041aa9457",
-   "score": -0.336,
-   "words": [
-    "liquidated"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e9c6c66b546b1764": {
-   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
-   "summary": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin The Block",
-   "published": 1796789640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796790067,
-   "id": "e9c6c66b546b1764",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c00440b66eeeb176": {
-   "title": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ndFRQSEl2d2ZlWEJjSFpxejEyMTZUYXd0MEt2RGRkUlhoY19Gd3VrN2J6Tmk2emFyR05HcldsUmZWTE5PMEZpVWFwRGU3Q2tDT0ZEMw?oc=5",
-   "summary": "US CFTC Moves to Codify Protections for Digital-Asset Software Developers bloomingbit",
-   "published": 1796789667,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796790067,
-   "id": "c00440b66eeeb176",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "523170e992071fee": {
-   "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUcteUNPN2g2TEw2V1hYeWotX1ZDdmJSOV9GMHpmam0zak4yZ3VkMHRfdWdiU3JOYi01dHJnWkpMZ0ZMQXpSZXdsQkFncFZPZDNza0QzZEIybi0taDFDaVFEdVRzUTU0RGdvZjBFMmRnVXM3SVY4aU9WbnpoV2MtU29rc0xwT0c0eVhleEtLUmJKM2RXeUdYM0pzT2IyelAwQjJkbmQ2ZXN0b1ZUN3RPNndEWG1ZSkNvcVNyVi0tSUlIS2t6MUxfM3BvYnlkcFJPRVBNaW9meF8?oc=5",
-   "summary": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet CoinDesk",
-   "published": 1796789640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796790444,
-   "id": "523170e992071fee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eea7af816ee0b9ad": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb1dQOTB0eXdvRnhSQ3lUbHFHc2M1OEkwZ2ZBdEx1Z1Jyb2w2WFNpVmppd1BOdGVHZzcxT0hEcGFiRnlSbElzOE1LcEQ2ZXVZX1Bsdm44dU9ZUzljUnpXQWhvZXlJTkFrUjVFcmUxc016ZDB4VVY3WHpFWnZIb0hLaWhldUpvbG5CcWk4VEEyWUhtbEpSaXJUdDBtdHlFOGlYN1FkUE04dU44dldKNHNobXBIeDBkaXlLZUxuQkhVWUdBS3cyNGE4X2pCZXl2Ykh0MF9CSFVNcjFQd0ptenJGMjhZbVhONHZoT2Q5ZW5yOGJFU2NVZDY1aUVLa1c5Qm1ianZuckFJajRBQlVGVlpIR1IzS0Qtdw?oc=5",
@@ -98,27 +22,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "5f01a637a83875c3": {
-   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGdfY2R3cjFOMC1ocXVWTWdSZnkwVE9XUVQtLVlZaWNDdVJNVGQ2WjJKNHJmUDBpQ2FJZUVEbjAwUk1IaG44MlFPTkpzbmotY05LYUtEQ0xndGFaLWZuYjUzRDQySm5WajNwMFI3ZEJNa1FmdGVIVzFocGloYlBTM2xpU01hX3ZPdVF4aDlCWGpvSE5nZ0ZhdnhGWXU3bnFfZmdVNg?oc=5",
-   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. The Motley Fool",
-   "published": 1796790000,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796790444,
-   "id": "5f01a637a83875c3",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "fccf058e800cefe1": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - FXStreet",
@@ -143,25 +46,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "536219d2bab01bab": {
-   "title": "Gold ticks up with Fed rate decision on tap - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTFPcnEtNnZ4eVhpNnVyMUt6UUZJdEQwaGJwc1BDeWRlX1pzS3N0TmZGQzNWVHJqZGRYVUhSQXZPeWk4czdFSVRnLUpqcjZZajhqUGloS19SeFVqdFFGSy1vQkV5eTBLQ0o5Rko0YXoyVEtQSWUtSnp0bUtjdVVNcHVWX2ZsaXN1TjljWUM2TTVXWGhoYnRNb0V0VkR4Uy1aWUZ0bTNwaUp2T0NpZVphOE96bw?oc=5",
-   "summary": "Gold ticks up with Fed rate decision on tap TradingView",
-   "published": 1796790060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796791262,
-   "id": "536219d2bab01bab",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "4b13e61a397fc87c": {
    "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd3dFNkNULWh1SkJFZmFoME9DdzZaVGRseVdLOVFPZXlEdHBONlBISVA3Y3VRblRrRmpxSkp2Z0RPbHhDbE9oSm9XM1gzR2k2ZndlMlRtTFRqZHkzR292emFaUjZCVlVaUUx0MWxoWlpXZklFSDNFR1lUZmFZbmt2RHU5WFU5aVJLbHRPdHR6SW9CcVFDeVVtR3ptSUlPV0I0eEZKXy1CbXJBODRyMVctMVpZVTJHcHhuZS1hOGo1Zm1zdzlHeVlpV2FCcFFlODVhUUFuSTdQRjlidjVYTXlV?oc=5",
@@ -182,25 +66,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ddfd495acba4365e": {
-   "title": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWl9uVVJQMUlmejF2c1NrMGpXWmU4Q2xRYkRkUjJOQ0VWQy1rLWtqYzNsU3hmUlpLR1VJQkw2NVFfaElBcmJZeW10R01PR3RsVmFfTi01LVcyZVJaVkw5VHZrcE1WYkpra3A2amllUTRPRzZRcXNvNW10c2pJSmJ6YjlEWWRHWTA?oc=5",
-   "summary": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09) Binance",
-   "published": 1796789741,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796791860,
-   "id": "ddfd495acba4365e",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "dbfb1a572f0cc9d0": {
    "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers - Cryptonews.net",
@@ -300,25 +165,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "99941d7ef1fe6624": {
-   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTNDQkpRcEJibVNnQWMtajhNc3Q5WHgxQW5YR2xTWlpwUjlMYzBrRkQ2djhwZHl1MkNZeXNRS2pOQ2o2Q25fWkRIT2ZLUHV2bnliQm1KT09mWlJyYVpHaEV0VklXeUdja1pkSjRGV0VWOVNIbTB6SFRBMjVOenhPNW1fVkwtQ2MxSE1fd0RUX3FaLWhDYlhaWVhNdWRDZFE?oc=5",
-   "summary": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity Yahoo Finance",
-   "published": 1796790060,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796792495,
-   "id": "99941d7ef1fe6624",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1bff7f911dacca08": {
    "title": "Tokenized bonds could trade around the clock in Britain while their payments still have to wait",
@@ -20293,23 +20139,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "48f709eaee413cab": {
-   "title": "Aster Burns 43.9 Million ASTER Tokens Through Stage 6 Buyback Program - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1c4NGs5bkVxWnlTOGxaNC1tSWNaSEd1QUZJUmdqU2tNaTRTMGp3dDJIZEt6ZnAzalJIdXFsOGxPN0prYXYwcXdyNFdhTVFyOU1RMFNGV1dwZWl6Z01VbmNZV1dmMEFqRjE1Q09lMDNhZ0xlcHc1M1NlNElhbG96VQ?oc=5",
-   "summary": "Aster Burns 43.9 Million ASTER Tokens Through Stage 6 Buyback Program Wisevoter",
-   "published": 1796789580,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796845260,
-   "id": "48f709eaee413cab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c78ff3cc639dc5f0": {
    "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027 - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDB1a05NUzllaTl3SlE4VkVaMnRrc3paSXhjUGd1MHp3NUk3V3RNSjJldGJSOFZ0bGZsdWRhVUt0d29NVFpvc2FTdkt1SXhuZnFKVm8wNzhoMC1BQ0pfOWlrN0szS3Y2aTMtN2h6RHpvaXRWT3IxVk1FVUlhMWM2eDB6OWRubmVFVnN3eUhxTE5nVHdSVnhyX3RFMkVTVWtWZ1IzbXpxTm1QRGc4VzVfekJHb1JkZjlaNmxOdkhUX1Z5MzloMFZoUGE0TQ?oc=5",
@@ -26166,23 +25995,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8ca138bcd7d17088": {
-   "title": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRRWhfeVZFb0lpU1VBS3VTSEt5bkE1VkFwZmFpUnZUNGNaUXJHYTBpbC05ZjBBX3JGUS1kVmR1dWU2Y3lRMzlRay14OVVJd3BMYkZJajNVRTQ0SlJvbWpoV1hBWHU?oc=5",
-   "summary": "Hunter Biden’s Laptop Price (LAPTOP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796789700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796857294,
-   "id": "8ca138bcd7d17088",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "7459ad85c84b2269": {
    "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report - Kitco",
@@ -60130,6 +59942,90 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "be503a27f17e793c": {
+   "title": "Bitcoin Slides to $47,000 as Fed Rate, AI and Quantum Fears Batter Crypto - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tNnNXMjZveExzRGQ5eFMyWi1idlZnY1p1ZEhtR1gyNEZacUVOSnF2QTlpSGxvLUhIeHktTzlnUjM1SWt5Nlp2YzRHLWhJcWZJY2xrQ1VNU3JUUkZISDA3ZzJPZzZSWEItdFJWQ21PWlFvblpY?oc=5",
+   "summary": "Bitcoin Slides to $47,000 as Fed Rate, AI and Quantum Fears Batter Crypto Businesskorea",
+   "published": 1796950090,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796962864,
+   "id": "be503a27f17e793c",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbe8961bb6e2dae0": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQl9xcEtVMldOcjFBOTIzUGZnWGxuZG51TGx5MDdKNWtwUlY0bjNGY1U4UG5PX2l2QUg0aUlRZ195YmtMclE0UmVBQnZBS3AyODF0dGk0Z3V3TEVYckwwRUdQVmFYWjF1T2FiWmMtQnBVNEhVUGJkNDlSWDBVTlJyaVVaaXduR24xMDZvbzFYeHh2Y2dzNVJGT0laZ2J6RmZyTXdicGFwckkwQVpMcjBJSHdxRVBBMXBPVXZXd3FycW92SHRfclBjc3Qta2NTU1BSN1E4WWMxZnZ2dkh4c1RfWHUzLTJ0ZEdKeWJINkFkYm1ZenFSaGc5SEZqdDBVUFhrT2RGWEg1czQ5TXN2NFRsUg?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade www.tmgm.com",
+   "published": 1796962567,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796962864,
+   "id": "bbe8961bb6e2dae0",
+   "score": 0.588,
+   "words": [
+    "decline",
+    "gains",
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b93bf36dbcac2b6": {
+   "title": "Crypto summary for December 10: Mixed market, Bitcoin -4% - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FTi1pcmhQcVc1Mm9DWW5yalExS2dmMTVoNGRJWk1DT0JUQTA2OVVkaFdLS0ZucmhlelRuMlpVTkdmeTBEYllDREItSmNEYVFLd0VpZW9iQ2pmRXJocHBjU3dNMA?oc=5",
+   "summary": "Crypto summary for December 10: Mixed market, Bitcoin -4% Bit2Me News",
+   "published": 1796932817,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796962864,
+   "id": "5b93bf36dbcac2b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "789473be876ae9b2": {
+   "title": "What the Fed’s Rate Hike Means for You - Katie Couric Media",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjlJaTlDeEF2blVBSC1iMHdSMTV2ajRGTXl0MVo2NXVGcmR5R29VNnRFNGd2anB5Um96MThoX2JUbUE1WFJiVXVRdERvZXg0YTRIQ3dYcndRbnVyckgwZnBlcmRNQWxVUHVva2hMMXRfcW9EZG9VSzJZOEd0c2phcGxQRFU2NnZnM2FPRGVIS3RwaWRHeEE?oc=5",
+   "summary": "What the Fed’s Rate Hike Means for You Katie Couric Media",
+   "published": 1796938450,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796962864,
+   "id": "789473be876ae9b2",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
