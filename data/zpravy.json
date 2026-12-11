@@ -1,64 +1,5 @@
 {
  "articles": {
-  "134fc4ed2ee12c1c": {
-   "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
-   "summary": "The famed investor says post-quantum fears may not be so great for cybersecurity stocks either.",
-   "published": 1796809380,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796809651,
-   "id": "134fc4ed2ee12c1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "25d52b6f11a91474": {
-   "title": "Solana price today: is a $50 crash looming as ETF investors rush for the exit? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX2JBcThCVE56V1NsdlVjbGk4UmVIWHVsMlQ3UUo4dTFBMEtPaUREcEYwQTdtd1VPZUVrdHVLYjRXVEE5RnVMU280LTBna2NkY211N0QzOGNDS0plNXhQM2xBZHhBNHpkMmR0anU0SUxwamNBeTQwb0dzVjhQbF9RcmdycHFDUkEzQnZBdjJOdnNjdHlORVJ6TFYzX3VtYWx0Z3MtZzRvM0dzSVpvWF9SY2tpS09iTS14dDZNRQ?oc=5",
-   "summary": "Solana price today: is a $50 crash looming as ETF investors rush for the exit? Invezz",
-   "published": 1796809353,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796809651,
-   "id": "25d52b6f11a91474",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "cf6d4ce7423fb59a": {
-   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-   "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
-   "published": 1796809742,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "cf6d4ce7423fb59a",
-   "score": 0.149,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "749a64f290275ccc": {
    "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
    "link": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
@@ -78,90 +19,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "70ad5a9b96fefca4": {
-   "title": "Bitcoin Obituary Count Jumps 68% in 2026, Up 5x in 2 Years, as AI Poses New Existential Threat - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWRqcnZlUVE0QXF6MUtOX0I2WVpBU214MHUyWnQ4Z3FIT253TmtSM0htb05pdzRoR2ZmemR0ZXVFVThZMjlQUGlXT05EZW91NERrN0dxMm4xYnhDRXRJWkNDUWNabnhJbVNIazc2LXlVQVVQR18xZjkzQ09BTXhJYnI2NFRuYjM1Q3Y0eDJtbmVNejBSTTFEVGdteHpTRFlJQVNnU3Vsd1ZQME9Nb091SWtmeklja3RfTG5R?oc=5",
-   "summary": "Bitcoin Obituary Count Jumps 68% in 2026, Up 5x in 2 Years, as AI Poses New Existential Threat Benzinga",
-   "published": 1796809442,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "70ad5a9b96fefca4",
-   "score": 0.751,
-   "words": [
-    "jumps",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "82be52110aaa4820": {
-   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnBPNXhXR3hwWHJCSVZHSDNMYnpfODdkay1LSDBMVnJITzZzNHlIMzJBT25peDY1dWp3V0VhMlhUelhqVlpFcndNc1RlbjN1MktUcXRGeE1lYXo0Rl9EbXA1Qk03TXZVLWxJZGRzYzJ2Y0J4QU5MWWowT3d6QkM0TDFTMmNmX3JnajZXTnRaZEJEUk5fWVBjdmFmYw?oc=5",
-   "summary": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M Decrypt",
-   "published": 1796809742,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "82be52110aaa4820",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "df3b38c392aa8c70": {
-   "title": "ADX And Grayscale Launch Abu Dhabi’S First Bitcoin And Ethereum Exchange-Traded Funds - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaUl0amIxOXk2R09yN3lPdWpGeU12YnJlS1NCbGdhaFh5aE9qamxwLTFjRi1CbHdHamJzN0Z0RnVZdUNITGxMTW9rancyLU0tVmJ5bEhydjAyRGMyVWQ0c1c1emtiM2djS1pBRXFMXzVDd01EaTlfS0UxQ0RmUV9fOTdsUTZHS1J3emRSSmxmQVFvTmJ1VDU5TGttNFd5a2t2cm12Ry1OaUxKX0RDTnBSeENvVGlwZkZGQ3BtVm81czJsOWVDOTdVNUk3ZkVQTUtzbXN4ODhVRWpNcE5BVUctbDd5ckpnTXlXSjJv?oc=5",
-   "summary": "ADX And Grayscale Launch Abu Dhabi’S First Bitcoin And Ethereum Exchange-Traded Funds TradingView",
-   "published": 1796809586,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "df3b38c392aa8c70",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4b0aea6d1cf2634e": {
-   "title": "Solana price today: is a $50 crash looming as ETF investors rush for the exit? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDhLREF6R3ZibmJHR1JfWmRER0w1UmFRZ2QtOVZsa2doT0xhV1R4Zkx2V2xRekNqdldpUFA0TTZXcndGZzdlX1hOcnNTTUVtUXUyMUFIU1l3MWtBalFUUXJJMzlpcTZXZERtS1lLYnZaREJJOGF4VjB2SFE5Wlk1NWZvNjVnRG9QakpjSm1pTlAzUzFCVHpBTi1xeVN0SmpRZmZNQkpDQndnZU9Fb09hWg?oc=5",
-   "summary": "Solana price today: is a $50 crash looming as ETF investors rush for the exit? Invezz",
-   "published": 1796809312,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "4b0aea6d1cf2634e",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "725ea7c48e725e28": {
    "title": "XRP-backed loans at Maple face less pressure after a $20.5 million repayment - Crypto News",
@@ -200,45 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a38de8900d32254c": {
-   "title": "Chainlink Price Bearish Trend Weighs on Recovery - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM09kSkpYMmVybGJhUTE2UElfUFdTRHJOdnBxUG9fc1RQclQ0dVd4Tmc4NmYydlM0WkR2NW1qZlpLSDRKYVdsVHZESWVNUEFRdGVXSWtob3RBVjUxckpULXN6cjdVWjhVTFJ5emJfTy1jWEEzT1Z0eUNtQWxockFYTWxkSHUzMTh6ZVBNU0xTTmNhdmhSc3l5eHVR?oc=5",
-   "summary": "Chainlink Price Bearish Trend Weighs on Recovery The Cryptonomist",
-   "published": 1796809569,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796810491,
-   "id": "a38de8900d32254c",
-   "score": -0.291,
-   "words": [
-    "bearish",
-    "recovery"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "310ec8121f08620f": {
-   "title": "Nvidia’s 10Q and Huang Baggage Are ‘Distractions’ But Here’s Why The Stock Will Still Double - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5",
-   "summary": "Nvidia’s 10Q and Huang Baggage Are ‘Distractions’ But Here’s Why The Stock Will Still Double Barron's",
-   "published": 1796809680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796810491,
-   "id": "310ec8121f08620f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "69cc84c4b88ba43f": {
    "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus - WSJ",
@@ -314,25 +132,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e0664ef37b2ae4db": {
-   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTFtaGYwQVhVUVBMT3JMUjIyQ2NGdkhjQnVzOVNFYWc1aGNOZTVMOU4wMGl1QWR3NTFvcGFFd1RMSTZfOXZCTzcybUFQRHZKbnhESmdTLTN4OWhZXzNoWWx4d3hGLWxOdGpDN3pCQ1ZaUHRyanpwU3N6ZUtUN1F3WHJTa2hycHRpaG5oSTJUbDhrMElJS25MRHA5OXdLdWc3MVE?oc=5",
-   "summary": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M Yahoo Finance",
-   "published": 1796809742,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796811062,
-   "id": "e0664ef37b2ae4db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "a19082eb28365c42": {
    "title": "XRP price at Dec 9, 2026 at 6am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU1g4S3dPMHVXVXlRWXlCd3Y5NDEyMmFQOXotbFlISXhVclZ4SWRUaUFuWmtlM1BlNmxoSmpka2dmU3l5WWNaWVhJTUR3Q2ZYY1NiM3QtdWo5OTExZkw2TGFMUHBpNWFRdHJ4b01ickFfSmpHd2FtWGhPdWRQVEliYXZTTmRvT2NvZ0NXem5WUHc4N0NWWE1ycEF4WTdzUlljUy1EeXYyamdWVGZQ?oc=5",
@@ -390,26 +189,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf257ae5100d976f": {
-   "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbTRwMFNJLS1nTTNFYndmR0h4eF9PVC1hN0ZjUkR4T2FibUVnYWg0TUF2MUgxVFVLSzZDcmJmZnB2emdtTVRKOGZrT00tOTVKYWszMHB6bFpNNTY3RGRxLTAtRnpwSmlxSW5TSG1PQdIBdEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo0?oc=5",
-   "summary": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision CNBC",
-   "published": 1796809737,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796811062,
-   "id": "cf257ae5100d976f",
-   "score": 0.221,
-   "words": [
-    "lower",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1004,28 +783,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "666fb352bc73a03a": {
-   "title": "Bitcoin Obituary Count Jumps 68% in 2026, Up 5x in 2 Years, as AI Poses New Existential Threat - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUk1sa3pvTHJTV2xzMzhremFrYThWTE1MQW5hWEZBY2FfZVpvekF6eXI2bGxxYzlCRUZ1aGxmY3B4cmVFRzh6TlZrXzJ3X3ZTV1pxYXp4enVsZGJJZGUtdmljbEdaS2JKRlVldkVNSHloWjg2bEhyMEJPbTVDS3FpQXZmbThCYmNsRnM1aDN5Q1R6NDc2TUstY2JkbkRtUFZyVEZpNFU4NHFRWF9mM0VlOWNiLVI1eHNQWUoycUUzbS0xZ1NibWYxNGVVQXZhOTJnM0JFT1pfWm9fTnZITUc5c2tOalc?oc=5",
-   "summary": "Bitcoin Obituary Count Jumps 68% in 2026, Up 5x in 2 Years, as AI Poses New Existential Threat TradingView",
-   "published": 1796809442,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796814089,
-   "id": "666fb352bc73a03a",
-   "score": 0.751,
-   "words": [
-    "jumps",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f6d1008154714d01": {
    "title": "Ethereum price eyes $2,800 as rare weekly buy signal returns amid quantum fears - Crypto News",
@@ -13139,23 +12896,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c7c4bdd4ec3b0e2a": {
-   "title": "Nvidia’s 10Q and Huang Baggage Are ‘Distractions’ But Here’s Why The Stock Will Still Double - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPejc0T09uMmxnR2hWWTU3dmVFUGVoU3pjSGUzRHVGc3F1TG9sRng3U3ZZT01NdTBIcGpPTUxnVmN1REVuclFoNTdzMUtVOVN6bVRGYTFYZThJRFJtUTRLZEFjeWxsZDB1OV9OUUMwQmcydll4dW1fOExPYnpzNmlpSXdkVjlUenNKT0tZSTZlem5kUEl2WC1pQ2hCNA?oc=5",
-   "summary": "Nvidia’s 10Q and Huang Baggage Are ‘Distractions’ But Here’s Why The Stock Will Still Double Barron's",
-   "published": 1796809680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796842883,
-   "id": "c7c4bdd4ec3b0e2a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "610074088ec07540": {
    "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
@@ -25513,25 +25253,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "385347c2b1b6d411": {
-   "title": "Ozak AI Listing: Can $OZ Complete Its TGE Before 2027? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOC1EZnlOU3FCOGdxdDU1cG5haXRBb3ZaVmI1QTVIWVQ4dEZ4cHpJV1cxNHhpbXpkMUpjbl8tN1R6ZUhLUmZWYzZKd0hUQzMzQVZ1b05leVY4bEdsbUhuQ1ZXa1JPX0xfeFJ3Q3VjTXJQLXdrZENTYXRkci04ZWRlTzZFczU?oc=5",
-   "summary": "Ozak AI Listing: Can $OZ Complete Its TGE Before 2027? CoinGabbar",
-   "published": 1796809500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796881860,
-   "id": "385347c2b1b6d411",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -39909,7 +39630,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "3fb550b19b9efae1": {
    "title": "Fed rate hike exposes Trump's dimming influence over US central bank - Idaho Statesman",
@@ -40395,7 +40116,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "21bfab1d634e524d": {
    "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
@@ -40703,7 +40424,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "ab8cd0ad168c5b47": {
    "title": "Trump 'disappointed' with Warsh's support for hiking Fed interest rate - WKYC",
@@ -42261,7 +41982,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "ec2f8979d3f1cc9a": {
    "title": "3 CFO Payment Strategies to Offset the Fed’s Rate Hike - PYMNTS.com",
@@ -45646,7 +45367,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "290895b9ad78747e": {
    "title": "Ripple's RLUSD Is Now a $3 Billion Stablecoin - TradingView",
@@ -53759,7 +53480,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c3fea0259c0083ee": {
    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -55814,7 +55535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bb950de20c272e5c": {
    "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - Yahoo Finance",
@@ -57798,7 +57519,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7cc46c20bc8c741e": {
    "title": "Bitcoin Quantum Risk: Why 33% of Supply Has Exposed Public Keys - Bitcoin Foundation",
@@ -58076,7 +57797,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2bf68063bbbdbeca": {
    "title": "UBS Global Wealth Management Sees Two More Fed Rate Hikes in 2027 - US News Money",
@@ -58093,7 +57814,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9b6f98ca28a092c0": {
    "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 - The Lufkin Daily News",
@@ -58110,7 +57831,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4d7209883776037c": {
    "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
@@ -58652,7 +58373,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66cbf22df13f3388": {
    "title": "Uniswap votes on a 150% fee hike with uncertain benefits for UNI burns",
@@ -59135,6 +58856,217 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "493e01fb028cf2db": {
+   "title": "OpenAI Registers Shanghai Supply Chain Unit: Caijing",
+   "link": "https://thedefiant.io/frontier/ai/openai-registers-shanghai-supply-chain-unit-caijing",
+   "summary": "The subsidiary was registered in October with a business scope that includes procurement and electronics sales. OpenAI still does not support ChatGPT or its API in mainland China.",
+   "published": 1796982122,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "493e01fb028cf2db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96e9da00465ce453": {
+   "title": "Bitcoin Weekly Forecast: BTC sell-off looks far from over despite renewed ETF inflows - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ2hfWWhuWFpXaVhSNFdVd1JDc040X0pHNmh2UjdhWGtQaDJObTQ1UXJRTE1EWHowWTNFT1lVc0JxNUgycWtKWDYtTXB6NUdDS1BILXJvSGxoWU9pYVM3UWNvR1hSMkVzMGpDdmV5QW1zTkFETjJQV2ZtLUNUblhtUnRBMHdXTEI1bGZQam5RVGdaOUlXb1c4aFNLd0VEdGRTbW1kdW1wMWVCN3FxN2NpVUlMbVl3dktoUFNLaVlmSlotNXBFTUZqcUZsVm9KSi14SUVNc29JYU5LZjB0?oc=5",
+   "summary": "Bitcoin Weekly Forecast: BTC sell-off looks far from over despite renewed ETF inflows FXStreet",
+   "published": 1796981552,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "96e9da00465ce453",
+   "score": -0.221,
+   "words": [
+    "inflows",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9932b263329f5b27": {
+   "title": "Bitcoin's Failed Rebound Leaves Futures Open Interest Mixed: Institutions Cut, Retail Adds - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3RXktX2Y5WnBxRGpCMjJuQ1Z2WnlweW9kblB4aDFseGhSNG9xejFCbGNpaEVveEFVdHBMTnFTZmlkaXQ5NElWemx6ZThoV2x0TnhkelhmQ184Q1ZlTV9qdWE2TXgyYVkyMXNLMWNCbDV4Q2J1bWc?oc=5",
+   "summary": "Bitcoin's Failed Rebound Leaves Futures Open Interest Mixed: Institutions Cut, Retail Adds BigGo Finance",
+   "published": 1796975700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "9932b263329f5b27",
+   "score": -0.482,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b378d9f53fb9a57": {
+   "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYS2ZXM0E1Ukp0VGJHVlhCczZEdFZmc2dDdHhUd1pQY0dITVY0OWdaa0lnQk90RFcyM0pUUFg2RUxPcVNnZ1lVNXBMWncyUFlFRTBvVmxpZHBVVkE2V2tQRlAwSWViTWdreG82dU5HeVdlSDNvZGlWbjF4VDA?oc=5",
+   "summary": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight CryptoRank",
+   "published": 1796973295,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "5b378d9f53fb9a57",
+   "score": 0.635,
+   "words": [
+    "victory"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "467460f5b47af180": {
+   "title": "Solana and Ethereum each added nearly $900 mill... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOajZYN1AxQldsVHVaSUhBd0NwdWloSEdBMUxwbVdBUDVzNkstQVNvb05EV3FWUEVnWDZXbnhwd0MzaGx0RklpNnBYSjZnRXFtYmF1MEhFRW55ZkhramlodC1CZXpYMnltemhrOFJGT3dRbDNiT0E1V3lUNklQaW5LQko4NGZxSFFPeVl2MXpzcGd6NElEMmV2TQ?oc=5",
+   "summary": "Solana and Ethereum each added nearly $900 mill... Pluang",
+   "published": 1796938004,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "467460f5b47af180",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8040459f1da9c4f7": {
+   "title": "Solana (SOL) Price Prediction: Standard Chartered trims 2026 target to $250 as SOL tests $57 support - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONnYwQjltTW85V0hVZnFtcUFucjVkeEN0dW1FMHVPV1lvNUtnN1FSTHFpOVAtZUxPMThHOFNGRklrR05XWFdBd1lGTmRIOGllNkYzYVRCclpkeXhrSlBGMG9hSUx4azQxM0tEbmo4eUc2bFdseTVUc3d2M01WQ1pHMFBGYWxSamNVUmZGQ0JJTnp3ZXFTbTNfdTVteTRyb1BlZkJSNw?oc=5",
+   "summary": "Solana (SOL) Price Prediction: Standard Chartered trims 2026 target to $250 as SOL tests $57 support blockchain.news",
+   "published": 1796972826,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "8040459f1da9c4f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b1d601afc52980d": {
+   "title": "U.S. spot Solana ETFs reported $6.8 million in December 10 net inflows, led by Fidelity’s FSOL at about $3.5 million. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdVZGellCcGlLNDhCRDh2YUt5cXp0MF9LRjNucjI0N1BuVXdMcFkwcXdJLXRrNk5iczB1blpyak9RcnhrU3JsTk1sQmE2Mm0zbFRkcWhabVBOTnU1TUlrakU1RG4taEZfY1NxcVpWMjhod1pZYUFObGEwbzhqdw?oc=5",
+   "summary": "U.S. spot Solana ETFs reported $6.8 million in December 10 net inflows, led by Fidelity’s FSOL at about $3.5 million. Pluang",
+   "published": 1796966811,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "6b1d601afc52980d",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d30c0ef078f8ce0": {
+   "title": "Positive funding rates across five crypto perpe... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3cxMF8yalJOY1NJUDgwOFBxd21uV1VkcWtmMTJtUk9aa3VyaVNxbElKbGUzMWJWSjBoQ1ZOU0VOaENOcWRQTG1YWThEMWhwZktKWHl3TzNENlZWaEhoZGZ6V0J5R0lBWVlJYzFjbDAwQ1NkQjZobDI5OE1Ga2M5U0xFZkcwdlRnOExtZHpZa1lLQU5t?oc=5",
+   "summary": "Positive funding rates across five crypto perpe... Pluang",
+   "published": 1796957430,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "9d30c0ef078f8ce0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed71c902167dbb29": {
+   "title": "Why Did the Highly Anticipated XRP Ledger Upgrade Fail to Go Live? - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93cXF3WVZYTTNmcFNVM2p0ZHl2blZNMTUwVGZwaUNGUlN2TFdaRnN6dGxPM295RkM1VUxSb0REVVNLaVdFMXJ1cnJ1ZC1uMXZlV09MN3ZpcnNrSHdLWWRaSktSV1Z2RHZTeXItSnJJaWtQWlVYajFqdHVqX0tWclU?oc=5",
+   "summary": "Why Did the Highly Anticipated XRP Ledger Upgrade Fail to Go Live? Kriptofoni",
+   "published": 1796980320,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796982661,
+   "id": "ed71c902167dbb29",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c7f3aa4a986eae3": {
+   "title": "Washington state judge rules Coinbase staking is not a security - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTERiX21TajNjaUVaTFFXRUVSLXpOVGE0SldWZHBmMDZTeGxfbDdVMFNfVy11RUc4dFRZaHFpMUtoTDhaMmh4YVE5aG1HTXZjT3l1MUhjWTVQUklsRjV3eS11QXUtMXJqNS1kYkthcXFEQzJOb1JUMjNLc0FaWC1DWVU2X1QydGozb2xpV045X2JiS0pNemdqWUtuWVExakMtdTJVZzBvMUxqVC1JYXBseFl4T2lxY294VXljQlRHYW54MFFRT3c?oc=5",
+   "summary": "Washington state judge rules Coinbase staking is not a security TradingView",
+   "published": 1796980493,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796982661,
+   "id": "1c7f3aa4a986eae3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "18d2a1c0dccc36b8": {
+   "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlp5NXhOdFlGR2VYTUFtT0c2b2VFd21pUEN1Z05lMVlGM1FReWFWcWFDb1VQQk51RlFLMVliUG84SUl6a0VlVWhwaXhxWkJ2b2lsdS04SlNOV3RvQUxZWFhqcG42TllGYUh1NE1nTVVhYzJSTEpFOUVGbDhqaXRvb1pxZnZaNl9vUlFMRzJ1Q1dKNjVmT05CODNnRlBYdmFCZ00tbUxrczhEMzNKZnp4U01EMW1yUkQ5anc?oc=5",
+   "summary": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 marketscreener.com",
+   "published": 1796977418,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796982661,
+   "id": "18d2a1c0dccc36b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
