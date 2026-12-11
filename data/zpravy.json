@@ -38,23 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6f27e8447533409c": {
-   "title": "British Pound steadies above 1.3000, Fed rate decision in focus - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFFqYko2WVBQZDEyU3hoX1lGRGMxRTlQaEhfZDV4emFxTlFJRWJVRFl3YjJKLVZFYVVVWmR2bXFvcUU0dHRZZ1lBTjc4WFZ2eFVPRl9MeTNnbFFYNTFBX0tMckt5Zlk5NVJQcEFtc1NLTDUxWXJVX0l6ekQtNmFEOHFkNlJRZmRUOTNSQUdXZTE5WVNPcEJXVWl0T05xbHVlVXdISjBXbw?oc=5",
-   "summary": "British Pound steadies above 1.3000, Fed rate decision in focus FXStreet",
-   "published": 1796790917,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796791860,
-   "id": "6f27e8447533409c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "edf2e02b353a8989": {
    "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
    "link": "https://bitcoinist.com/gamestop-bitcoin-sale/",
@@ -135,27 +118,6 @@
    "big": false,
    "cluster_size": 15
   },
-  "bc1655d0ea7e0e0b": {
-   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnVudGhNRkdnMHp1R1Vad1hIaHdlZC1RZTkxVlUyaWxYMW0wMFJsQ1VtcHItcm9lMWUxVDF5UDVQVHhiMXp5SmQ0amI0TzN5UkJjemZOREdQY1VieXo0MmZhbXJ2RXhqTERvS2dvRTJIdE5tVFhGU0dWODJmLUp3Q1FIb0ZKSHhXcVpHT0ZFbTYzaEhCU1ZwYw?oc=5",
-   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. Yahoo Finance",
-   "published": 1796791200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796793061,
-   "id": "bc1655d0ea7e0e0b",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "0116aa499c1b328e": {
    "title": "Binance Coin Trades Below $522 as Futures Volume Falls 27.52% - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MXJlc25SUnliOTNIY01hWDFWbTdMZDZRSVpXYVAxN0M2NEdabzBfblpIUG13d01YOHNvOXJhVFYzVzBUWVdIN3hSSDNwMUpiUjhTdFF4OC1Ddw?oc=5",
@@ -217,48 +179,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "0b3ca9d9b1839ce3": {
-   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3ZYQktSVzRtTTQ2ZE9ZR0N6YVlBV3NDUjNhWm9iQ1FRSEg1dDhDWU5mZWxCMzNxbTA4eE9DU2h4aGtyQXdGSklwOXVkYTVrNVh3Q1hjdjhEQ0xwcm91VWFjOHNRd05iTUpTUUpTVDZ4YU9iUTFfdUFKLWFaRFFWMWpqZWYxQmdXd1QtRjRyN2U?oc=5",
-   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. Nasdaq",
-   "published": 1796791200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796793663,
-   "id": "0b3ca9d9b1839ce3",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "34824c58ebfba4a6": {
-   "title": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VcUdXam5NUmluYXZwY1pJejNrWXFqRGVsYVVFRkl6WHVGekxNQUZ4akJ1UEtMZ04tbUdKWm1Mal84ZmJlSkdicDBIaW4wVE1yYVhMaWRVSHVuQ1UwTzZLUTZKSWhFRHNtaVV5ODN0TVI5dWNXYndfREtNSzY?oc=5",
-   "summary": "XRP Has a Quantum Plan. It Still Needs a Better Track Record. AOL.com",
-   "published": 1796791200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796793663,
-   "id": "34824c58ebfba4a6",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "30ddb8da1f31bfd1": {
    "title": "Trump aide emailed Fed’s board urging lower rates - CNN",
@@ -753,27 +673,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "7f22f3a90ef2ce15": {
-   "title": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObndKRFNVNWNYd1F0dkZjTlZlODByMnJWbnJab0JqTDZ5SEFxZlNEckktdEJuWkJmMnRlLWpyRmhRaUxOSzM5Y19xX3pGRmNGbmdmcE1UcG93OU5USjd6TE5zTzNlTUZMb3h6Y2xQRE1oSDhMWk52QjdSSUkyaEw4NHFMaWlSWDliQkE?oc=5",
-   "summary": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving Mitrade",
-   "published": 1796790716,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796796664,
-   "id": "7f22f3a90ef2ce15",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a4ee19d7224dc0b5": {
    "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
@@ -5081,23 +4980,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3a8c78efd738c5b": {
-   "title": "US CFTC Formalizes Rule Protecting Crypto Software Developers; Selig Says 'No Forced Broker Registration' - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kdFZxOVB2d05DRmtydURaU0JRZTVyTXFoTzlRZkFKTml1MndrU2Z0NW5EMG9TaWtkRWF6bV9sTElyYU9nRnRFYlVROWhOUk1jSW1hbENzVjVCVGRLX1l0YkVZR0xSMUtNaUlfdnI4SFRWRXdWQVE?oc=5",
-   "summary": "US CFTC Formalizes Rule Protecting Crypto Software Developers; Selig Says 'No Forced Broker Registration' BigGo Finance",
-   "published": 1796790900,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796812861,
-   "id": "c3a8c78efd738c5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -59835,6 +59717,82 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e21c46a9754e668": {
+   "title": "\"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSjVrRk5NMnQ5bkdFdUZYQXdFdlVWaTZ0dFFHTFVVVGxYYVVUdnBNVC1mQ2FDWXNtYWhGUENTOFpLaDdGb1RQZnF6RlNyOEtLZ0lxdmxvOGl3aHJPTWoyWGNtZzZyNW5JOXE4S0hNMXJUdkhFcjJFQzlpYWZVVUh6bDU0bGRjX3J0czY3YThycFNOdzB1YjBIVHBhem9GX2trRlhEU1lBRlZmYUYzQmVCRUY4UWtSeTdpOS1CZUxLbUdzTGkxNGY5SXUwNXJ3NTZSMFZ2cTBlSVQxSkFQ?oc=5",
+   "summary": "\"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move. The Motley Fool",
+   "published": 1796962740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796964058,
+   "id": "2e21c46a9754e668",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1ea536466aa846c": {
+   "title": "XRP Ledger (XRP) New Accounts Hit 146,000 in November, Up 39% - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLTGRkZGRTZVdLRVpURHV5TnF4QUVacmI0VTRjanJLWDZCS0pxQmdDdV9PakJEd2Q0ZHBBQ29lSGx1TWpRNzhrLUJKS1FZLTdPbWphbjZqVk5SQQ?oc=5",
+   "summary": "XRP Ledger (XRP) New Accounts Hit 146,000 in November, Up 39% Cryptonews.net",
+   "published": 1796963981,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796964058,
+   "id": "d1ea536466aa846c",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba234414451143c6": {
+   "title": "World Liberty Financial Lawsuit: Sun Claims Judge Slams Disclosure - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHQWdMQ2xrNGpMdlFzVkVJTmJCV1pDNlltS1pneHBEZHhOQWZwVzlKVWF1QUxWZVdGWlV6ZEFlUFd6S2g5dlEtTERCSTdtdzlNUldVSGxvVE5hNldsZE5uV2JROFVLOFJjazVkZElaeUxJVnV2TDFBWDZ3OUg?oc=5",
+   "summary": "World Liberty Financial Lawsuit: Sun Claims Judge Slams Disclosure CoinGabbar",
+   "published": 1796963400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796964058,
+   "id": "ba234414451143c6",
+   "score": -0.809,
+   "words": [
+    "lawsuit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5e080bc68ec912c8": {
+   "title": "When the White House Steps Into Nvidia’s Boardroom - Stanford Law School",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWhiSVpFalAwZkJjWGFxb1I0Um5zVnBNcndxUXZSVlFLaFJtMjBNUVExSUcteklQZkllTnlEYjJrYTJsUi1GZi1uZXBON3JZNnpjeGNLa25rUEFiNjNCeHpEWkpOSDFxT19MX29pZGxpYzZhcEJCRGVQSG53LVVtX05aeUFKZzlET2NsUzRsWXphWk96?oc=5",
+   "summary": "When the White House Steps Into Nvidia’s Boardroom Stanford Law School",
+   "published": 1796913510,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796964058,
+   "id": "5e080bc68ec912c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
