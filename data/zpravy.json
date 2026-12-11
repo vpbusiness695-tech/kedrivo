@@ -1,41 +1,5 @@
 {
  "articles": {
-  "46b9ca99ed8911f4": {
-   "title": "Could DOL's New Move Change 90M Plans? The 401(k) Crypto Rule - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XR0txZ3RaYnRicE9MTmtnV0FzeDg4QlE3OVAwc0xNVnlVb3FmeEg2WEFiRTd0U19TbmNFakJtZENQa2VlYnZJMXE0eGhncWNlQnh6Y2ZOb2d3WUU2WW1vOFNOeTdESG9vWHREaDlzREJrdFc3YUE?oc=5",
-   "summary": "Could DOL's New Move Change 90M Plans? The 401(k) Crypto Rule CoinGabbar",
-   "published": 1796798700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796799058,
-   "id": "46b9ca99ed8911f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e00207fca668cb2e": {
-   "title": "Litecoin slipped below $34.66 as Binance Futures accounts remained long-biased and spot trading activity weakened. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUTV3V2hTZGxtcEMxSWJwWTJuS2hjOWJJVWx6SGxfNFZJY2tYSDFVR1hZcktvaDN1QTg0UmVUQmY1VFBkeXZlbEhhbHA3Y0l0WkhRMk9lMjdZMEVIRUwyWHU4VjYtSjYzUjY0cUhUSm50Tnp0bS1aMHN1bVFUZHJqcElUbXFLNXQyOGVMaG5VT1dFVjVwRFI0?oc=5",
-   "summary": "Litecoin slipped below $34.66 as Binance Futures accounts remained long-biased and spot trading activity weakened. Pluang",
-   "published": 1796798801,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796799058,
-   "id": "e00207fca668cb2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2298d82aca66c977": {
    "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners. - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTExNHdoMEJfVmpBWW1jWDdoNGZBZWc0MDRyVDVTVk9LWENRQV9OamxaTjlEdlNoMjl2QWVobGt4MXdCcXFhS0NJb1BiZVNMeW1zQmhGcFNKay1heXdaRXNFdkp3ekw5OThzZVdQRDFjSTZjNnNkcEF3VzBadjB2M0NRVFB1OFRDZ3d3ZWQ4VGpjMEpqUlR0TGZ3NA?oc=5",
@@ -1148,25 +1112,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d1bb3b75f916ab87": {
-   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTB0VnFmTlFkWGhFaE5mVkc2MlNXUTRKMVZXdWF6VEJvQlJzZDhaY0JuMVBjdkNreEc4d1hNNTBDb0RsWkJ3cU94RUJMdEZGMTF3ZjhVTmpzd1NvNU5ZTTRJNnhUNTNoWU9NcEhfc1lQYV9XLVlha0x4ejY0UDJ3UThrTEJaakdvTjg5TXZXVlBlSU5ySzJ1cVRqcFkzVFU1bzRVVUFwM0dBSm8wbTl4WHpyUlhjRDTSAbcBQVVfeXFMTkkwdFZxZk5RZFhoRWhOZlZHNjJTV1E0SjFWV3VhelRCb0JSc2Q4WmNCbjFQY3ZDa3hHOHdYTTUwQ29EbFpCd3FPeEVCTHRGRjExd2Y4VU5qc3dTbzVOWU00STZ4VDUzaFlPTXBIX3NZUGFfVy1ZYWtMeHo2NFAyd1E4a0xCWmpHb044OU12V1ZQZUlOcksydXFUanBZM1RVNW80VVVBcDNHQUpvMG05eFh6clJYY0Q0?oc=5",
-   "summary": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike Coinpedia",
-   "published": 1796798618,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796805068,
-   "id": "d1bb3b75f916ab87",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "f4ecca0c9df69f83": {
    "title": "Trump demands world's lowest interest rates for US ahead of Fed decision - A News",
@@ -3041,25 +2986,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7b91aaea211b98a": {
-   "title": "Bitcoin Could Soon Sit Alongside Stocks In Brokerage Accounts Under SEC’s New Crypto Proposal - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVVRdDd2RE9jQ0hFdjJadUt1Q0FVQ3VBaFU5RUJYVVhYTWxUZUhKUldCNnNQWUxKTHJZOHM2UURSek4tQVJCVFBtNUhHdGJadzIyYjluYkFUMnd0dDAyazllbVpVeTBHWWlaZUo0OVU5Y3Q0ZHFpSHZiT2VUbmxVUG5yZVdyamZMQTl3M1pJN01CcUVCSXZ5cl9RV1ZhdnhPbmU2RlV1YmNvNnlpNFZlZURaS2tLVk11LVNJWW93RjVyeU0zOS15LVFfRXUyQQ?oc=5",
-   "summary": "Bitcoin Could Soon Sit Alongside Stocks In Brokerage Accounts Under SEC’s New Crypto Proposal Stocktwits",
-   "published": 1796798643,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796811659,
-   "id": "d7b91aaea211b98a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -25016,25 +24942,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f7b46ce455c564e0": {
-   "title": "South Korean Giant Announces New Listing: Bithumb to Open Trading for This Altcoin! - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXNaY0wyX2k5Mk42YXd0dDNCNFFCYTY0a2c2Rk9SWXpMVDFtY3ZLT1VmSnQxc1FfWmFGN00zaVVzekxVMlJtWjIxM0NVbWp5NUJOaXhVdG1FOHFYTV96NjU3WWR3NVVnZ0d2ejNBWDZJa1c3ODNZREVrRnYyTnp5MEpNSDNGYW1BeFFMUHluaFczbGNYN24weHdpOEF2OWx5VXZvMkIxenI2eDJ1MnktTlNKY29TUzhFOTV5S2YyMA?oc=5",
-   "summary": "South Korean Giant Announces New Listing: Bithumb to Open Trading for This Altcoin! Koin Bülteni",
-   "published": 1796798785,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796862057,
-   "id": "f7b46ce455c564e0",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -56254,7 +56161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "368d4f2ce71d0b07": {
    "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes - BeInCrypto",
@@ -56755,7 +56662,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "fd1d8dd02f5d5842": {
    "title": "Bitcoin Long Liquidations Top $220 Million on 3x ETF Launch Day",
@@ -56990,7 +56897,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "3a2b936f844a6974": {
    "title": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
@@ -57312,7 +57219,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c3fea0259c0083ee": {
    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -58482,7 +58389,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "e36950f42569258c": {
    "title": "BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk",
@@ -58734,7 +58641,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0f0bd5e647a9b3cc": {
    "title": "Spot gold slips to $3,650 on Fed rate expectations - Anadolu Ajansı",
@@ -59069,6 +58976,322 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
+  },
+  "a4f2af06b6b9943b": {
+   "title": "Ethereum L2 Fhenix Temporarily Takes Platform Offline After Malicious Ciphertext Incident - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPakt6dWlNbUNFWU81bWo2amQ2Sjl0QmpydnVfUk9uQXo5U0FiOWY4dEV5Z0dzZHdDVk9DZHVHWGN5a1lQZHRHaFVicnF4V3UzVlI2UHpHbkZ2bjJLOElJcTNuSVhkYmVfRXM2MVpfVzBPNlFHM2pnT0hNX3phdVZNWXVvNUtueDFaZks1VzdSQno2OHJmUmw4bmVnX1pQQlhDU2VMS3RFemtIaDYzTjlZTzRGR0pKNFJKVHlDd211ZzN4emQzNzNiS1AwR19JWDcwQVZheDR0d1RRbnVHeFVyUTlJb0lPdjQ?oc=5",
+   "summary": "Ethereum L2 Fhenix Temporarily Takes Platform Offline After Malicious Ciphertext Incident TradingView",
+   "published": 1796956140,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796971632,
+   "id": "a4f2af06b6b9943b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfb4f8214391a9d2": {
+   "title": "Coinbase Quantum Roadmap Targets 85% Asset Readiness by Feb 2027 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZkh0Z3lxV1NBRklQa3RkTjlkMXc3Ty1DaFZBZnZPTkh3clNNdTNoR3JkZ25ObTFpa05sX0hqOFV1ZU9xM3dRYUM1T3B5YXVMU1RqcnpzR0dpcTlKbXlRR2dFaEI?oc=5",
+   "summary": "Coinbase Quantum Roadmap Targets 85% Asset Readiness by Feb 2027 CoinGabbar",
+   "published": 1796971108,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796971632,
+   "id": "dfb4f8214391a9d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d294cb37e7c921ca": {
+   "title": "U.S. Regulators Advance Crypto Rules Ahead of 2027 Power Shift - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90bkwyVkl6cnBDQnNkcXF0ZEMyNGgyY3lnajR6WTJuRGViNVlPcVdHVnhVRnMxUEdWY29UUXlJbEpvb21xd1dyR185NFVxLVBjWXNyWU9mLWlmVFE?oc=5",
+   "summary": "U.S. Regulators Advance Crypto Rules Ahead of 2027 Power Shift www.tokenpost.com",
+   "published": 1796954880,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "d294cb37e7c921ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26b25fcd6993a989": {
+   "title": "U.S. Agencies Advance Stablecoin, Crypto Custody and Retirement Rules as 2027 Outlook Remains Uncertain - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQ0sxdmhiTlJ3ZHJiMDYydTFaY25PYkU4V0NvbkRncHp1ZmlYbXREVUNETmFlVkVhdGdtT2hXOFhnZHhpVDFMQWt3b2h1UGFlc19FWlBnbTA0MFlaX2c0LXdTNkdlemk4aXhZMGRodkFVOE00SFd1cUlNT2lvVHVPUHVVNFV0RUFJVnhpUm04aC1aWHIxYUFPenBzQVNxdlVaV2h1Zy1TeFRoQU02WXNVU0xKMUNQbnE5cHdoc09YeTBFNFVXbTBVbFhWT1dvYlBiWEsxMWlSNWFRaGxtNGFwc19ZYTRfcUZLbmkyd2pTd0wyZHRMMUVN?oc=5",
+   "summary": "U.S. Agencies Advance Stablecoin, Crypto Custody and Retirement Rules as 2027 Outlook Remains Uncertain TradingView",
+   "published": 1796937432,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "26b25fcd6993a989",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01897c19ccd57dbe": {
+   "title": "BNB Price Today: Live BNB Price in USD and EUR - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OdHYyR01ubXhkUTEtLTlNZWlWLU9UTlI4VEttMEVhanZtNm94OTk3d3V5S2FubnBCWTVrakZzZHBNa0xtNlBkYTdIZ3Zrdw?oc=5",
+   "summary": "BNB Price Today: Live BNB Price in USD and EUR CryptoTicker.io",
+   "published": 1796952661,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "01897c19ccd57dbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "64f33c97f4117faa": {
+   "title": "U.S. Agencies Prepare Crypto Rules After Senate Bill Stalls - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZT2k2U0EtZnJ0b2dvNVNqdXhwZ2g1bFh4U3V5LWM1cGhRcTRFeUdEeFc2RUlaNFhvbDZBZVR3dXdWcUVHcm9EQ0NiT1hJSGJfNDFtTzlKcXhZRzQ?oc=5",
+   "summary": "U.S. Agencies Prepare Crypto Rules After Senate Bill Stalls www.tokenpost.com",
+   "published": 1796954160,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "64f33c97f4117faa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2875cc18e14da280": {
+   "title": "Indonesia’s OJK Sets 2027–2031 Roadmap for Crypto, Digital Finance - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BbEZydVRBOFNIcU01T1BfemI5aFpjX3QxQS1nd0g4VGpJUGh3S0xPTG1GSVdqVkMzblB0N056YU5LN1VqMnRBdmRTeC1NRU9HVFlCeV9SVXZTMEU?oc=5",
+   "summary": "Indonesia’s OJK Sets 2027–2031 Roadmap for Crypto, Digital Finance www.tokenpost.com",
+   "published": 1796963580,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "2875cc18e14da280",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f23304f2d7dc0f2": {
+   "title": "Quant Price Today: Live QNT Price in USD and EUR - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00ZV9EYnptb0FYV2htYjFFVlZCN2JqaGxmYUZJM2k2N1IzRXhITzFEUVJyckRYQnh6R0phYzhZOUNkRXYzTDRFZDlHRGx1c2xO?oc=5",
+   "summary": "Quant Price Today: Live QNT Price in USD and EUR CryptoTicker.io",
+   "published": 1796952632,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "8f23304f2d7dc0f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9e51e9ba44e51078": {
+   "title": "Washington Judge Rules Coinbase Staking Is Not a Security - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLcTZaU2FDUFBtUmJYSFN1TEJJWHNhR3ZNS09Ha1ZvMnY2NWpTalM0SzNKcHZ0dlJpSG1ia3lOWlRRc05VM0ZMUlN5VDA0eC1QXzRUc292Wk81aFZ1dHhnLVBEUEI2RzVEcEVZbGRyYjlSeDJPOW16Zy1WQ1JuQQ?oc=5",
+   "summary": "Washington Judge Rules Coinbase Staking Is Not a Security Cryptopolitan",
+   "published": 1796966148,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "9e51e9ba44e51078",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "cd5395475c642f5b": {
+   "title": "U.S. Banking Regulators Finalize Basel III Endgame Rules - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdjJiTllNSWZobnlBaENPcHFYRU5PdjF6bG04QW9MckJQaEZsd3FBS1VHQ25TSWtTUTV2Skoyc0Y1eDVUTGY5MExrOWJPc3BxaV85NkZtS2dDdWc?oc=5",
+   "summary": "U.S. Banking Regulators Finalize Basel III Endgame Rules www.tokenpost.com",
+   "published": 1796952480,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "cd5395475c642f5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce07a4050cabfccc": {
+   "title": "Coinbase Wins Washington Staking Case, Judge Sets Aside $4M Fine - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGcwRXVjcXFMUjVBOUlpdlh4YlpqVnFidlZpRkxmQmpaUmJJemk1WFFGRmdvcmt6NGM2Sm9obVVadWZQSjMwZHUxVzhDUE45cUJneHFPMnVMUzFxS09mRmlQd2E4NEJaQzQxOEp4MmhMbVRoSHNhYndoajM4QWEwYXFEUC1Tc1JNdU55Q0Nya0pZT0thbGUzMUZLVDFuQmxhUVg4?oc=5",
+   "summary": "Coinbase Wins Washington Staking Case, Judge Sets Aside $4M Fine The Crypto Times",
+   "published": 1796966516,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "ce07a4050cabfccc",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58a9e663018538fe": {
+   "title": "Robinhood’s U.S. Perps Could Be Affected by CME-CFTC Case - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoelJWLXVoZ3FkZ0QteUdZRXNKUUVreVhhM2dwYWczNlA0S0lpcEhPXzZhX2xCQm9iLUFDMzlGVlE3QXBHSmFzcm9DNWxKV0JLRTF0ZVB3Zy03Yms?oc=5",
+   "summary": "Robinhood’s U.S. Perps Could Be Affected by CME-CFTC Case www.tokenpost.com",
+   "published": 1796953140,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "58a9e663018538fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23dbebb61aa40804": {
+   "title": "SEC Official Sets Two-Year Agenda for Tokenized Securities - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NLWJ6YkNrTFR2Y1gwMnc3SDNwN1NfNWZpcHBZdkxWcC14YzFBczJUV2EzVmNaWWU3cXB2U05lUkRzb29sZ1BHLUItNnpxeXlFTjlWU2pvWTV1M1k?oc=5",
+   "summary": "SEC Official Sets Two-Year Agenda for Tokenized Securities www.tokenpost.com",
+   "published": 1796960520,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "23dbebb61aa40804",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84d76e45005a3d07": {
+   "title": "FDIC Approves Stablecoin Rules With 120-Day Response Period - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VC0wUGYwTXdmcVFBbGI5TFlWc3dXc2pRSHhXeHpKbHlxSUwzVUJtMEM3cWlwQ3ZCaXNHbzZUanVXR3d5amZTUmppSldaVjhEOUU5UzBYWHc3Mkk?oc=5",
+   "summary": "FDIC Approves Stablecoin Rules With 120-Day Response Period TOKENPOST",
+   "published": 1796951700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "84d76e45005a3d07",
+   "score": 0.716,
+   "words": [
+    "approves"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c045e1283eec4d1b": {
+   "title": "SEC Moves to Shield Self-Custody Wallets From Broker Registration - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xVkRWMjY4Vkh3SGR2bzdlU2Izay1Eb0VOeTBidzRRLTQwOTJnd1dIVjY2MFh6S250U2RxR29LSy0tRHVSX1pzU2U3X2tQbnBmYXQ2WGo4SEVyNnBtMXc0T0k0YmhSUmlnSGFqTkdGNA?oc=5",
+   "summary": "SEC Moves to Shield Self-Custody Wallets From Broker Registration Altcoin Buzz",
+   "published": 1796969272,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "c045e1283eec4d1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ddea91ab51ca0a0b": {
+   "title": "Nigeria Grants Formal Crypto Licenses, With Quidax First to Register - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEUDVuSXl4X0gxUFJ0Z2JDeG1CQlMwMW54TGhZbGJPTlB6bHlaR3lHQUpzTUZkYnlLWVVKTU9nR0dYQmFGUWMxMHlDTmFfeFVWYkE5cDRWNUJCUTg?oc=5",
+   "summary": "Nigeria Grants Formal Crypto Licenses, With Quidax First to Register TOKENPOST",
+   "published": 1796944166,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "ddea91ab51ca0a0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c7f82f4d765a3979": {
+   "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2w3QkxwSFJIamgzX0xwQ2lhcDh5d21KN25vMDdkM3diMUxkazRVdHBoR21zQzdBM3h6NVVXZER0TXJ1SFR2VzF5ejJLRUNyWksxVjBnYmZvYl93ZjRNTWRqUnBWNFkwX2d3MDk5LU1LWXhseHU0QXNDRVFNODFRd2xYRkZKUmpkM1dxSlBjYzJMQ2RHdmJQXzNxUnJNR2p1WTczanpsdDNuS0tGSFR3eUdwSW96VXh0QlZXSnJqQTdMdw?oc=5",
+   "summary": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight WEEX",
+   "published": 1796963647,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796971632,
+   "id": "c7f82f4d765a3979",
+   "score": 0.635,
+   "words": [
+    "victory"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bb950de20c272e5c": {
+   "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHdtcmg4LVZGb28wLTZVMFFCMW1qVHVjd0JYd2NEYWYxWDljS2lyUWJnMDk3LVU5eVlqLUdHS0p2NUY5QUZNbnR1Wm1GYVhUWE9WYzdVd3JjOTVzZWF3VFB3a051OWtITE02aUVsRTBtaEdNS0h2WFU1Qk9GUGFpMWxKRXFJR2RXcG5iY0JodWRuWFhxS0d0OUF3?oc=5",
+   "summary": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? Yahoo Finance",
+   "published": 1796970420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796971632,
+   "id": "bb950de20c272e5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
