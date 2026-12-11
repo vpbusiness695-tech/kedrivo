@@ -1,39 +1,5 @@
 {
  "articles": {
-  "13af4ceec099fdcc": {
-   "title": "Kamino Cofounder Reports $13.3M Commodity Vault Queue",
-   "link": "https://thedefiant.io/news/defi/kamino-cofounder-reports-13-3m-commodity-vault-queue",
-   "summary": "Kamino’s cofounder said the oldest open request was nearly 18 days old and an expected $1 million interest payment would go to the front of the line.",
-   "published": 1796779746,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796779873,
-   "id": "13af4ceec099fdcc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9828de93e91c9269": {
-   "title": "Anthropic restricts frontier AI models from code-breaking research",
-   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
-   "published": 1796779651,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796780461,
-   "id": "9828de93e91c9269",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e4fafc5df9b54bee": {
    "title": "Ethereum Foundation targets early 2027 for quantum security upgrade - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcUc0UzFpV0xnLWRVazFYNXB1aFZXMDhyN1RlOW9pcVJ0M1E0LVVSNURpSXE4WWhQNWNzaFNLUTVfYmlxNXRBcnhyT0pySHRjV0ZHakZFSDJWMEFJZHJ2Vl8tZUt3VXh3RjNDRldhdkh4Wm5zWXhSN1J2RnZUYTM2bnNNSGJQUHBnaXFUcnJMR3N1VlJ3NUV3MnhTZXlIRkt2RzlnZ3dwbXBtcjZQSkhwY0xGem4tcnctT09zU0Zuc3FYYVl0ZS1lWTNobnNzODljWEIw?oc=5",
@@ -268,25 +234,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "01b8e0fd794fe4b1": {
-   "title": "Is Bitcoin, or gold, the path to a better money? - The London School of Economics and Political Science",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbnFLbHJXUmZ2R1Y2aFBmNFNfd0V3MWFDU3hlY3VRSUppbldqcUVOVUVMSmNTX0FvVUtFekxad0djNUxVZjZPNGhmbXdpcW5nd0s0R0xSY1hrQTZHeExyNVlVdGI1d2JHSm5KM1pWbWVpTU1iNHdRMG1wdk1MTWVNZUV6V0Z1QUw1TVpPbWtDWi1YWGhMSkRJMEk4aTY?oc=5",
-   "summary": "Is Bitcoin, or gold, the path to a better money? The London School of Economics and Political Science",
-   "published": 1796779406,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796782262,
-   "id": "01b8e0fd794fe4b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5a40bf67137a458f": {
    "title": "Ethereum plans quantum security upgrade for 2027 — Channel NewsAsia - UA.NEWS",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLXlBM0FsNHBPRHhUV3ROZUxUQXNTTkJkY1dmM1Vud3hHMlJwaEVVUGEybThQOGZlVGlPNWYwSjhibldMNTdrVUt2cGZYMjd4MFlRWlBFTm5CLXJKTmQtTnVKY3VDbjVFRVBYdVh6WXlHLV9RNzdxVk96OWY4Tm9INUZGMGMxeTdldnhMWkVIRUFYT2dBd2lUVU5tbXJQX2J5ckpsWWRZMmZMTl9FMUdEOEQ5WmlKRDdqUkxaZDlmNk1uSVFsUmxIU19YYW1WSk1pNlE?oc=5",
@@ -379,27 +326,6 @@
    "words": [],
    "coins": [
     "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ddfa08250e2b0385": {
-   "title": "GameStop dumps bitcoin about 20% below cost, but the viral \"$300M loss\" claim is wrong - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTXJmYnlaSXd4ZzZLLTkwV3E0VlJJSW4tbW12RENuVDBwQ3dKRkJ1RGpOQ011c204Z0RmZzJsY0hGb180SDBueGlSUmpWZjF2elU4b1k2RnNyU1ExMnpJaG84Mld5WVJhYWZpcDR6eVVzZHBIZTVPejQzT3hpTnhybEl3UXZZeGVFM0VUMThqUE1RVUJXX2hwbHBncUpnbGRVdEJIUVR1bDk3NXFCZXZPLWVrUjR0bVF1bUJrT1J1emQ?oc=5",
-   "summary": "GameStop dumps bitcoin about 20% below cost, but the viral \"$300M loss\" claim is wrong investingLive",
-   "published": 1796779295,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796783471,
-   "id": "ddfa08250e2b0385",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -17384,25 +17310,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c00e5e7f1993bbcb": {
-   "title": "SEC Fines Former Dogecoin Firm Over Missing Disclosures - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS3FVSklkZm5zOWxwMkFSUVpONTFqb1JJZ1NzenA1OUdWMVYyaHd4WmZfallwUnROcW9EbV83Q0JUQVYwcTItdlZfOEFYTXdGSy1PNG9DSXhLbldQbUYtcXVSUVRVR1dvTFRzb3FpLUR0bDdCOUYyYzlhZ0laanpXaXhtOTU1aHBBelBj?oc=5",
-   "summary": "SEC Fines Former Dogecoin Firm Over Missing Disclosures Crypto Economy",
-   "published": 1796779351,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796834458,
-   "id": "c00e5e7f1993bbcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "28bc4135605e0223": {
    "title": "JD Technology Partners with Avalanche for Blockchain Supply Chain Applications - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDRW8tV25CR2lTaVVrdGpNMFp1ZzRBSVlLbDJYbkluYk1fd05teWdJcXZ2eGJkd0VHSEFGemZMLS03ajNHNmhMTWFXRTNZNWdrd2Q0REwzTlk3MXNiVWUyVHFseU81ZGRCV0duMDJjeW1Oc0k?oc=5",
@@ -18643,25 +18550,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e50a96274e419514": {
-   "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HVzRVWkgtYlVrYzFnTzJEa19XQmRKNkJ2UWlSOFRXV2ExdVJaaXRFdklxWXJZZEF3NGpVaHNOajNsMko2ZUNyQmZBWjhUT2l1V2syaE9Oc3A?oc=5",
-   "summary": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides Cryptonews.net",
-   "published": 1796779740,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796836862,
-   "id": "e50a96274e419514",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -22517,23 +22405,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "4d80229d5482c862": {
-   "title": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbXhWbHh2ak5kQ2l4T0lwUmtKSVVyWUk5WHozenlfSG9rdXBMa20wQ05oMmVkdE9xZ0tQSEJyM0wydjU0VTd6TTUwQUozeF9Dc3dF?oc=5",
-   "summary": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796779860,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796845260,
-   "id": "4d80229d5482c862",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "565dbccfa72974cd": {
    "title": "Binance Explores Real-World Asset Tokenization in Abu Dhabi and Central Asia - Coin Edition",
@@ -35219,7 +35090,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a05e2bc86e47609a": {
    "title": "Costco Tokenized bStocks Price Today | Live COSTB Price, Chart & Market Data - Binance",
@@ -39879,7 +39750,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c25ae023f8ec31f6": {
    "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
@@ -60534,6 +60405,101 @@
    "kind": "trhy",
    "first_seen": 1796952064,
    "id": "40322b6c4e0e8e5a"
+  },
+  "bc5f73b6917c08f5": {
+   "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY0tDNmw4R0xDWHY1T0pHZVBnSzBQTVhwcl9ic2Y0cTU3RzJZVFZhVWkwc2Vjd0FPUG9kRktIX29jNXI0Q2hDdlZBNFJ2OUZwSzNqZ1I5SnpibGVnV1QxSnFjS2NvZThrOWgwZnVMSnk2aDBSd3RleEpJX0RjY3BhUGxEWnhIWmlPN3hFc19Jbm9hZTluLUhqODhuU0dCYmJxV05RazU1bFlCdFFOWmtGeVp3cFNsRHJ3QnJFd2sxX3R6dzBMdG5fLUN0cmdveUNFVDl2bDllTE10VkFDdEdpbHI1V2QxZ2t5elJvbE9ZZko0cUQxcnJ2MXRhWXdBWG1YMXc?oc=5",
+   "summary": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom Forbes",
+   "published": 1796949957,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796952676,
+   "id": "bc5f73b6917c08f5",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a11d3dfaf2d7a20f": {
+   "title": "IMF Rules Bar XRP From Central Bank Reserves as $13.2 Trillion Stockpile Stays Dollar-Heavy - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2MVNIQ2NZNXdXd1ktQi1uWTNKNi0tcEFMajFXN2RMNVZSbUNXSTJJUTlBT1VsSFhyMEEwS2JLdkRYQ3g4R3lxbVlsX0pjTGN5UEdpYWJYOEMtbV9JcmIxejlvM1dTWTdaaDhkbnkxQkRjR3JaX2c?oc=5",
+   "summary": "IMF Rules Bar XRP From Central Bank Reserves as $13.2 Trillion Stockpile Stays Dollar-Heavy BigGo Finance",
+   "published": 1796951100,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796952676,
+   "id": "a11d3dfaf2d7a20f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50129a7076bcf8e3": {
+   "title": "Cardano’s ADA Holds Near $0.13 as November CPI Stays at 3.7% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GTE4wS1NQc2VUOVBSUUlucV9UQmY5OXFURl96V09XYmxwM1d3V3NFekQ2WUZrX0lvNV9hUmxlR3RTNlhtWFFxYVd0VXdERkhES0k2cUkxM2FHZw?oc=5",
+   "summary": "Cardano’s ADA Holds Near $0.13 as November CPI Stays at 3.7% www.tokenpost.com",
+   "published": 1796951760,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796952676,
+   "id": "50129a7076bcf8e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "217ba18d5c353108": {
+   "title": "Why Daktronics Stock Plummeted by Almost 13% Today - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2g2RVZpelY1eFpUYTlIMy0xbHhIejZiNmN6dG10ZGg2Rl95SU04VWR3NzVQM1Q4a2Z1emw3VTdONWdWRXlqTDgwSnB3OEFOWGxKeXdESnkzSWwtakx1alBxVDdDWU5tM1FmZC1SRHMxeTNMUGRiY0lHazF0SGJNOExTQlFJSVhtSFdXZHQ0ck1pRElhdXNrNkc4OUtiVEI4cXFTTQ?oc=5",
+   "summary": "Why Daktronics Stock Plummeted by Almost 13% Today Yahoo Finance",
+   "published": 1796949000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796952676,
+   "id": "217ba18d5c353108",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4e8c09d42f0bd31": {
+   "title": "How the Fed rate hike will impact your credit card debt - Fast Company",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnc3pSSzRQZldTQktaSGNkSWo2czdYRXh3OWpHUmNTVXlfMFRnVmtEQWtEQ2lDZm5CVFpqdFVrcVdVMVlBSHI0SFlMcVpYNGVxRXdEQ1liZVg0LWhvQmUwMEc1U0VOR01kc2hTWFI1SjVoNXJabVJuTXM3dw?oc=5",
+   "summary": "How the Fed rate hike will impact your credit card debt Fast Company",
+   "published": 1796940032,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796952676,
+   "id": "a4e8c09d42f0bd31",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
