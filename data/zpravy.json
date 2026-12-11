@@ -1,47 +1,5 @@
 {
  "articles": {
-  "b1621cb6cda29b3d": {
-   "title": "Ethereum Foundation Warns of Critical BN254 Cryptography Weakness, Requests Tornado Cash Users to Withdraw Funds - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWUllY19aWE11dzJzVFE0TjZJNmhuOHhlR1JOWHNGanY2SnRyTFFuNUxsbE91UUd6Sm81UWRYWDVlTEMwOWZESktta21tbE5mcXAxcmw4V1FOMTdib1lQbmt0ZkRwVzZtRS02WnBNdVR6Vk94NlRGUkVCX1ZMMzhzX051b3BYeGlOQ0I2YzF1emk0TEhmMzd0VFhOODF4SGpOckdZY3VhLXc4bHdoRURoWHN2Nng1ZkRyc1F6TEs3TUlCY1FNaENzdHJScnN5Nkl2b0d6MkVnM01CWDdFVWxMeWhYaVJQREhJYUFtMjdRMGc0Zw?oc=5",
-   "summary": "Ethereum Foundation Warns of Critical BN254 Cryptography Weakness, Requests Tornado Cash Users to Withdraw Funds Crowdfund Insider",
-   "published": 1796778814,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796779257,
-   "id": "b1621cb6cda29b3d",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a665ae36a9c4b79f": {
-   "title": "Ethereum Foundation Makes Quantum, AI Threat Response Top Priority, Targets Hegotá Upgrade in First Quarter of 2027 - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIbFJ4eWUxSUxFU3VLSGFtQ0ZBVXB4d0NuQ0Q4ZFVJMFBuS3JoYzREYkdsb3pVN1FLS194TWJkbkMtWHVPNm9VcnhyXzkzUThZQktPNA?oc=5",
-   "summary": "Ethereum Foundation Makes Quantum, AI Threat Response Top Priority, Targets Hegotá Upgrade in First Quarter of 2027 bloomingbit",
-   "published": 1796778959,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796779257,
-   "id": "a665ae36a9c4b79f",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "13af4ceec099fdcc": {
    "title": "Kamino Cofounder Reports $13.3M Commodity Vault Queue",
    "link": "https://thedefiant.io/news/defi/kamino-cofounder-reports-13-3m-commodity-vault-queue",
@@ -5134,25 +5092,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fcfd758fdc2b2f5e": {
-   "title": "Ethereum Seen as Key Asset as AI Agents Demand Tokens, Says Macro Investor - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTAwMk9qa2ZST0ZoYWtwdlpVRnpfd2xTRzZIazQ0NENRUGtETmFaNTktdFRKYk9pekpPdjlCUEIzQzZOUk5pcVZiYUdpYU1fcDlySnBVMDVyenlZa1dJUDdMYWRxZ3hzUHdxbUZERjlLQzY0bHVDMTN2eWUydTJQZ09aWEVPamFXRkVwLQ?oc=5",
-   "summary": "Ethereum Seen as Key Asset as AI Agents Demand Tokens, Says Macro Investor CoinMarketCap",
-   "published": 1796779203,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796805068,
-   "id": "fcfd758fdc2b2f5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a947f41a4bc487db": {
    "title": "Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? - Invezz",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFZxMlB0RVc2bFNSQldRYTFwRUx5MWFIem5LSVlOaXZOVlVEaElSdldjRDFRQ055WmRtTW56R1FCZFdHUVNlTFJ6dFZGUnQ0NmlVY08yNTdBUW5IOFpjRDI2d0w0ejdSMlZQZFZEQmxmV18wNERiakNhUW0xdDQ1R053NTJNakRTQmJTenJMYTcyRnZaMzdBdUVFVEVVNDVmblBxWGxkcGRrUHlw?oc=5",
@@ -5988,23 +5927,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4e1135dc77f13108": {
-   "title": "BitTorrent [New] Price Today | Live BTTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdjFvUnNFSTBMXzFkWlF3eERoaGotdTc0WUFaMU9wbi1wWmNmQzlHNWt1T19wNnlWODNUMzdaNHFhd2dvXy15blhXMDlvb0t2WV9ITHdwZVRkNmtMakln?oc=5",
-   "summary": "BitTorrent [New] Price Today | Live BTTC Price, Chart & Market Data Binance",
-   "published": 1796779124,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796808061,
-   "id": "4e1135dc77f13108",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "dff3f4ef2a2a1fac": {
    "title": "Dogecoin price on Dec 9, 2026 at 2am EST Prediction Market - Robinhood",
@@ -39006,7 +38928,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c487727c73dd184b": {
    "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40251,7 +40173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5d34b1deb17022f4": {
    "title": "COMMENTARY: AI is forcing the Fed to break things - Reuters",
@@ -41243,7 +41165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5a23e052f2f2949b": {
    "title": "MEZO Price, MEZO Price, Live Charts, and Marketcap - Coinbase France - Coinbase",
@@ -42939,7 +42861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a72b70698e32607a": {
    "title": "XRP at 80 Cents, Down 56% in 2026: Will 2027 Be Better? - Benzinga",
@@ -44870,7 +44792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7f4c655b258697bd": {
    "title": "Uphold Adds XRP-Backed Loans in Ripple’s RLUSD",
@@ -45392,7 +45314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "492e1e3d15a1fcb0": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -45608,7 +45530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a28b124d9d974c6c": {
    "title": "1 TYRION to BNB - TYRION to Binance Coin Live Exchange Rate - Bleap",
@@ -45627,7 +45549,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "0e268a4f096bca75": {
    "title": "CARDANO ADA - Important Event Today! FED's 2027 Playbook?! Leois Advances! | Cardano Feed - Howl.Link",
@@ -46971,7 +46893,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "233138d223c6c111": {
    "title": "Lummis Says US Regulators Could Use Stalled CLARITY Act as Regulatory Blueprint - TradingView",
@@ -47193,7 +47115,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "0ab1f4813fae86d6": {
    "title": "What's next after Cardano's consolidation? - FXStreet",
@@ -47484,7 +47406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8c427877c55299cb": {
    "title": "Dogecoin Rocked by 14,895% Liquidation Surge Amid Market Reversal - Cryptonews.net",
@@ -47730,7 +47652,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b478bc356a29b493": {
    "title": "Is Ripple CTO David Schwartz Satoshi Nakamoto? Hoskinson Explains Why - CryptoRank",
@@ -48380,7 +48302,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "698d2dee0b03a029": {
    "title": "Dogecoin Longs Absorb 14,895% Liquidation Imbalance as Crypto Reverses After Fed Hike - PrimeXBT",
@@ -48798,7 +48720,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "007a12db82ce2b7b": {
    "title": "Digital Euro vs. XRP: Do Central Banks Still Need Bridge Currencies? - Coinpaper",
@@ -48874,7 +48796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "26223259a36238c1": {
    "title": "Dogecoin Long Liquidations Reach $662,830 as Market Reverses - www.tokenpost.com",
@@ -49658,7 +49580,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a737f0a8d983a699": {
    "title": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) - Bybit",
@@ -49984,7 +49906,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "4b7cbd509f859f83": {
    "title": "Nvidia Stock Still ‘in the Penalty Box’, Dan Ives Says: But ‘Jensen Soap Opera’ Won't Slow the AI Boom - Benzinga",
@@ -51320,7 +51242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "48da81b3c1ff746b": {
    "title": "Stacks 4.1 upgrade activates at Bitcoin block 979,500 - Crypto Briefing",
@@ -51924,7 +51846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "7fb2da4cbed05c16": {
    "title": "Metaplex Price Today | Live MPLX Price, Chart & Market Data - Binance",
@@ -53407,7 +53329,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "dc675b5d765d7e2f": {
    "title": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders - Cryptonews.net",
@@ -56034,7 +55956,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ab9618e76223533e": {
    "title": "Dogecoin Below 5 Cents, Down 58% in 2026: Is DOGE Finished? - Benzinga",
@@ -56229,7 +56151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "1874efdb055ccd62": {
    "title": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 - LiteFinance",
@@ -57775,7 +57697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "ad0c214f25237b05": {
    "title": "Buterin Pushes to Strip Ethereum's Next Big Upgrade Down to Its Security Core - BigGo Finance",
@@ -60283,7 +60205,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "9c86d2d9a4aad4c7": {
    "title": "3.7% CPI holds steady: Ethereum Price Forecast as ETH trades below $1,500 - www.tmgm.com",
@@ -60302,7 +60224,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "10d5dcc599954ebc": {
    "title": "Google's team has released a hard-core academic paper: it only takes 21 seconds to crack Bitcoin and Ethereum - eu.36kr.com",
@@ -60507,6 +60429,111 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "8f5daae52e2a2872": {
+   "title": "Volatility Shares’ 3x Bitcoin Fund Closes Debut at $41.55",
+   "link": "https://thedefiant.io/converge/markets/volatility-shares-3x-bitcoin-fund-closes-debut-at-41-55",
+   "summary": "BITH closed 8.5% below its price in the first minute with reported trades. December CME bitcoin futures fell 2.1% over the US stock-market session.",
+   "published": 1796951649,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796952064,
+   "id": "8f5daae52e2a2872",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba3d229b28c0679a": {
+   "title": "Ethereum Price Forecast: ETH stays below $1,500 as CPI holds at 3.7% - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGN2a2djVWpoUUtpTy1pTnY1eVhDLUw0M1ZzckhRdFdqWm5HMWtidFB3NXFtNHViRlFBOFR5YWZEV240X2lkNmlJZlNUNGJpSGZGbTdhZzBMUWdiVVQ4NjJuaGwxT01xZXNpa0UzNHZGNmpLSUFNWE5rR0tWSnRWYXhVeENfaWpEUEFfdjBGaS1qMXBNNmVIUWNUaHNydUhIWlJkTnhpektMdHZ4eEVjS0pxZkRMTDRYRWFxWmdfQzZ0dw?oc=5",
+   "summary": "Ethereum Price Forecast: ETH stays below $1,500 as CPI holds at 3.7% FXStreet",
+   "published": 1796950809,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796952064,
+   "id": "ba3d229b28c0679a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "25ab5366c860bf3c": {
+   "title": "1 JTGFLIX to XRP - JtgFlix to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LT0xWRHVUQURTc1IyZ19jZHZLNnZqRlVJcHoyTDlKa1hyb25BTzRnc3ZFaXhhdWZMYU1fN0FVbzl4eDNVSDNMX2wxXy1LUGx2c0k0MndTNmZxSVNNZnhB?oc=5",
+   "summary": "1 JTGFLIX to XRP - JtgFlix to Ripple Live Exchange Rate Bleap",
+   "published": 1796905656,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796952064,
+   "id": "25ab5366c860bf3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "7b7fa66fcbd77ebc": {
+   "title": "Spartan OS Price (RM/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1dmtjTkZrWWVuYnBRMXp6SDhWMTJlbDhiTEQ2WGkyRnluQmdSZnR2d2UwcUpLOWFYajlqTUNHam01NGtRU1lvLXM1cGF0czRkX2pEZXl3?oc=5",
+   "summary": "Spartan OS Price (RM/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796911740,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1796952064,
+   "id": "7b7fa66fcbd77ebc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3af1f37f2b4abd3b": {
+   "title": "Michael Saylor: A FINAL Warning to Everybody Holding Bitcoin - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE54N2JiVGdHQS0yaDktRmpoUnY0R1F5Ymlsb1BuTzRQaXg3cEZEUmp5QUNYZm9MYzd6QWdr?oc=5",
+   "summary": "Michael Saylor: A FINAL Warning to Everybody Holding Bitcoin Howl.Link",
+   "published": 1796946551,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1796952064,
+   "id": "3af1f37f2b4abd3b",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40322b6c4e0e8e5a": {
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+   "published": 1796786159,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1796952064,
+   "id": "40322b6c4e0e8e5a"
   }
  }
 }
