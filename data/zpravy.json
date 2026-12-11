@@ -1,62 +1,5 @@
 {
  "articles": {
-  "00fc7e16c14a71b4": {
-   "title": "ApeScan Shows Zero APE in ApeChain Attacker’s Wallet",
-   "link": "https://thedefiant.io/news/hacks/apescan-shows-zero-ape-in-apechain-attacker-s-wallet",
-   "summary": "Yuga Labs says ApeChain erased about 130 million APE at restart. A transfer sent from Ethereum before the restart was delivered afterward.",
-   "published": 1796797014,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796797268,
-   "id": "00fc7e16c14a71b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b5528003bc49ba21": {
-   "title": "Solana Price Forecast: SOL struggles as ETF outflows return - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcl9CTmFuSGZTeE1RejBjS3BpanZTR2plM3k1R1RUWDdPVS15Z256YUlHX0Jlcjd6eWdHWGhBcjQyX1dXeDRaRTNveWN0NnpHWmxpLVRKUlJnRDR4Ym1zUG1LaWl1NUx0ZFNqbWpTSDIzckYzVXc4aElMalFXT2lQaWp6ZXVQaTRKa1NGMzBjRWZqV1NuMzJiamdzdi15ZnRYallod3I3M2xndzFNdHpjMmZ0ZGFfWnY5eEczcmpHc2c3UQ?oc=5",
-   "summary": "Solana Price Forecast: SOL struggles as ETF outflows return www.tmgm.com",
-   "published": 1796796868,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796797268,
-   "id": "b5528003bc49ba21",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "bbe24d00bb4eb60c": {
-   "title": "Trump Aide Natalie Harp Emails Fed Governors With President’s Rate-Cut Demands Ahead of Wednesday’s Expec - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX25JYkpnaUhCSF9rdlo5V2thaG1qalJqRDFOQ1UxUUlzbURIR3hyMktOWHFfOGVha2FiUE9lcS1IcUx0MVpIYTRfSHhiSW9iLTF1WlBNQURibDIwWW83X3Z0YXNVbVVvSk1KS21rYjVpdUc5M3hLdVZLY3h6Sm9DWG9HbFlpS2lTOHMwMXdLNWtEWXlTOWNfZURQU3JQenlBSy1SMzBnVkR4c0pKOUZ3Q1NfQjJRbjdPUkZEYmZ3OEVoT0daLXFFdEJfejdsNEt2cjd0WFhLd3lVckN4a1EzTndjMEpCdlltUTBRYWU4RnNwNW1aTnozNVl5Q3BnWUtNanlGSF84akU?oc=5",
-   "summary": "Trump Aide Natalie Harp Emails Fed Governors With President’s Rate-Cut Demands Ahead of Wednesday’s Expec Benzinga",
-   "published": 1796797077,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796797870,
-   "id": "bbe24d00bb4eb60c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e6bed9c3e74a7e66": {
    "title": "Bitcoin's Deep Rebound Draws Few Buyers as Options Market Piles Into $50K, $40K and $35K Put Protection - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wSldxOE91TWx5NlhvdzJmWW5DUzFEdGFuRmdmYkktUE1idXRtVl9XNlcydU1oZ0VzSXZKSTJKUXhXcTAtTVR5WTF1djhzY3pkaU5USVdEQmNWdE8tOTREVXZlV0pmNHpScUF1QkZVaGlMZXhyVGc?oc=5",
@@ -190,23 +133,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "60983ffb1f8486a0": {
-   "title": "ES: S&P 500 Futures Slip as Wall Street Braces for Fed Rate Decision. Priced In? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWlZPQzJpc1ZiUGNtZ1hJSU04aUxSb24xSFNlVm16RmVuVlRaZGZVWFlSUzVCdkFvei1zNE43UWZ0cHNnbU5nZ1hPZ2xLbVVfaTZqWWJ2NDlLeEZibjhFbUtPQ0JQRWliLVRIaFhWSE9uRFpnblBvS1dCWkhYSEREelBjOGx0NUlvUFJiVXBjRXIyaS1PUk9MbTVCSENjS2QyWDFUdkxLc2ZGZTRXTHNrRmZfRV9acHFwZUE1T1lXbVB5VDJ5dHFrdnh2eTRoNldzODh5VUh3?oc=5",
-   "summary": "ES: S&P 500 Futures Slip as Wall Street Braces for Fed Rate Decision. Priced In? TradingView",
-   "published": 1796797140,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796799058,
-   "id": "60983ffb1f8486a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "5e69381a5b7a6191": {
    "title": "SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - TradingView",
@@ -1664,25 +1590,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "15013b7e9ac93661": {
-   "title": "Fed Poised for Rate Hike Despite Trump Demands for Giant Cuts - South Florida Reporter",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXVrbkdSZ3ZUaTVHWEE5VnlpMTg0T1N2TU54STFydnYyNHNNNXlKSHJiWkpkNTNLUDVPaFJ5TEMtU1FIU1ZmU3IxQ0xVTTdnNldEdTJqUmZxZ29fUnczNUd1cENEel8zTkdTMnFJYTBlZmFDb0NBNGQxeGt4UzRUTU9pM3NyOThNczkyZzFtdTBVTzczM3IwckRPSQ?oc=5",
-   "summary": "Fed Poised for Rate Hike Despite Trump Demands for Giant Cuts South Florida Reporter",
-   "published": 1796796975,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796805654,
-   "id": "15013b7e9ac93661",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "f6ab601cb585b412": {
    "title": "Strategy Expects Bitcoin Quantum-Security Upgrade Consensus Within Weeks - Strategy (NASDAQ:MSTR) - Benzinga",
@@ -5552,25 +5459,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "741af6e3b341417b": {
-   "title": "Bitcoin and Altcoins: Market Overview (December 9, 2026) - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1RJZHUtOXExN05sd3ZfdnJmR2RyRERiR2ZBVjFXeDV2WjBSUGxqV21aMEZQU2FRZmM3TEYxVDY1OTNZSEc4T2xBb3E0UUlkYjNUdk14c1lmZWsxWDB5ZmsxaWIzd1BodEk1X0VlRldLQXNXZnFCRnhLbURJNGx4YkYyR0NzSS1Ub0ZxM3pjNnJpelBkYkE?oc=5",
-   "summary": "Bitcoin and Altcoins: Market Overview (December 9, 2026) Koin Bülteni",
-   "published": 1796796900,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796817687,
-   "id": "741af6e3b341417b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -11084,29 +10972,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "884c313810b647a2": {
-   "title": "Solana Slides to $59.55 as Spot ETFs Record Largest Outflow Since November - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS2hNbDZodGdpSzgyejFMNVVDNmJ6eklQd2ktel81R0dQcTA2Vktlcnc5dnRTdlMwdEU3czZHdi1nSEJibEpiMDZfTGZiUmlDQndOUzFwWXYyQXpUTG1MZFZLQzFmN2xKRDhuTDlHUk5iQnZUdktzWUMyWlg0RFhoLUp3?oc=5",
-   "summary": "Solana Slides to $59.55 as Spot ETFs Record Largest Outflow Since November Wisevoter",
-   "published": 1796796900,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796829654,
-   "id": "884c313810b647a2",
-   "score": -0.716,
-   "words": [
-    "outflow",
-    "record",
-    "slides"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -17111,23 +16976,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "1c7f6140845f0a15": {
-   "title": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuSDBMeEpkUHl0WVBWcC1mNVNPQnRkdnpVczZVX2RvclJJaVBRcVF5d0Vqb0tBUkJ4WmtQZnlHb21jbWFaeGs1OXkyZE9FWk1f?oc=5",
-   "summary": "Teller Price (DEBIT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796796780,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796843449,
-   "id": "1c7f6140845f0a15",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "68149bed4f457009": {
    "title": "Google Says Hashing Bitcoin Addresses Offers Limited Protection Against Quantum Attacks - Wisevoter",
@@ -23564,23 +23412,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "254a2e26006e0cb6": {
-   "title": "PDD Holdings Tokenized bStocks Price (PDDB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43Z0NmS001YTZzY28xTUFWYkUyc3F4dk44ZkJQWkZyOTFwU0M3Ry1SZHlQTkpGVW9FVFdmQVBSMlNDYzRIWFNyMjI5Y1pUOE5wSjZHeVJ6RDZJelFJMkNxR3RkQVhLNVhrbXR2akh0MlI?oc=5",
-   "summary": "PDD Holdings Tokenized bStocks Price (PDDB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796797080,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796856060,
-   "id": "254a2e26006e0cb6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "fdc0abcab02b313f": {
    "title": "Avalanche (AVAX) Gets JD.com Unit JINGDONG Technology as Builder - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1dENEWmNNZ3pCVk12SjF4SmYxZ0tHMGEyQWxmM29wekFxQWlwTmNBYlgxLUFKU3RiNkItdTNFbFhoME9oRzBnNWdiemhjdjN4R1NYSlBucHc3QQ?oc=5",
@@ -26816,25 +26647,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e0cbda8982d06b1b": {
-   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
-   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796797020,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796868651,
-   "id": "e0cbda8982d06b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "94f57e815cd406ac": {
    "title": "Charles Unveils Cardano's Massive Post-Quantum Advantage! RealFi To Launch On Ethereum! | Cardano Feed - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1COFBGYlZ0VkFoeDN0V0JXZVZGbFVUMFhvTVNLeXliaF9Fd0ZZYmJZc1BqVWtMUmJhOVFZ?oc=5",
@@ -27750,23 +27562,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "2c91788b64992572": {
-   "title": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PSXl2dE9sUXR0Z0dDRG42Zk5HTEpBMXR0SFlCbktpTDdHWUJVS3FuWDFaVnVxakxfMXVVMHo0YWVabE5ndldDQkFwM0Q2ZTd5SklDMU52cw?oc=5",
-   "summary": "Re Price (RE/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796797020,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796872869,
-   "id": "2c91788b64992572",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "fff47c397410bc91": {
    "title": "Cardano Foundation Supports Seven Teams in UN Blockchain Accelerator - www.tokenpost.com",
@@ -59225,7 +59020,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8ad569847fdd7f95": {
    "title": "Crypto Rules 2027: SEC and CFTC Plans Move Ahead as CLARITY Act Stalls - CoinGabbar",
@@ -59316,6 +59111,206 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "e14c91b40d243dc2": {
+   "title": "Bitcoin Explained, From Zero to Hero - LaGrange Daily News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWtPcDM1Q3JWdTFVZ2xOaEJlVWpxV2tjN1o0WVB1Q082UEdKa0JuNzZ0QURVdkZ1WUZoRmJXTnY1alRGZ1dINl9GeEdHMEtnZXBOZnRsSWJlSkE4U1F6TUpoZThlYXBXSTk5SjJWYVpybzhiTHd2cl9rVzQ4bHY4b3ZwQllMczlNeEFlNjNoaUlPc185LUE?oc=5",
+   "summary": "Bitcoin Explained, From Zero to Hero LaGrange Daily News",
+   "published": 1796963746,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "e14c91b40d243dc2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "377631ebf36d0821": {
+   "title": "Wrapped Bitcoin | Social Engagement & Metrics | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBYjBPWVlsRk9lYjZOaHM2UmFpYWhDYWFBSElsYUdTMGk0RjAwLVNMUWNXUl9wQzdPUmlvcm5FQkVaVldPbFBVU05rS3BNb0F0bkZEbW5rYkRWN2lxYTExRWZoSmJkWGRfWkl2ZW5GbzE2VTA?oc=5",
+   "summary": "Wrapped Bitcoin | Social Engagement & Metrics | Blockworks Intel Blockworks",
+   "published": 1796952899,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "377631ebf36d0821",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce9b84cb6af57f77": {
+   "title": "Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1BWZ2swWHNZeGY2Qmx0UG5fYUxBNER3U1BjMXBQNk0yMHBYNWR4UW52S0JQNDRCNWNjdGxPU3Npa3JZNXdvT3RSSHZ5YU44dU13a0pISWY2dW1nRkxNdHFxQ0xOUDlwRnQ1aUZpb0syd0p6TjZXekZOcVE5Q0pNSDJpRmpyb0FnclRpYm9tLTE4STM3U1Bxc0lJNXl2eTBSVWN1WUpR?oc=5",
+   "summary": "Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed Yahoo Finance",
+   "published": 1796968800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "ce9b84cb6af57f77",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cd9fe8194448587": {
+   "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1F3N2dLbHVXdVBianRVSHNHNm5hQlpNcUlnbXpmNVlmdHhMN2VsUmI0aE53MTc5RWJNc1g1eTNXazlrYmw4anV3T2FWRk0yaE0wMjdtWkdOVnlBYi1hNnRJNUVtVjgtTVpaaEp4dno2MjFQTDIya18tWGk3amdzdE1DTmp1Zk5iOWN0RW92VVFyaGIwTzJ5akVXM3lOQzhBb2NweUw5enBIbHBBMWYydGNleXFIZzQ?oc=5",
+   "summary": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches CoinDesk",
+   "published": 1796969206,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "5cd9fe8194448587",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0df806b9f39230e5": {
+   "title": "Ethereum (ETHUSD) Begins to Ease Its Oversold Conditions – Analysis –11-12-2026 - Economies.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTdwZldqRzZBWGJ6SEUxcmxnWTdpU3Q5S1I0ZTlLYlRHcGRfVlhLeWs0ZFdhR0RxbEY5aGtVWTZfRVNUekc2cG5Dbnp5Z2RERkQxckdGYW92VjdYN2V3Sm9YZDVpaUV3M1BORVFhanYyb0V2dENyS0N1Y3B0aWZvMmYwOEJzUVB4OVZkS1pQVGV3WnJrOTBOUGQ3RzJTbmtBN28tUENfWV9hZXBPZ0RIMkJaYW9SZjZ1V1UyYjd4TGFoVWEyS0pveGtBSGxIRHFkRXJWekQ0UzQ4YUpV?oc=5",
+   "summary": "Ethereum (ETHUSD) Begins to Ease Its Oversold Conditions – Analysis –11-12-2026 Economies.com",
+   "published": 1796962722,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "0df806b9f39230e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1aeb700c894f94ac": {
+   "title": "Will Ethereum avoid deeper losses as sellers control the short-term trend? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2FNTDZ4SW9OOGtBR3VBOTJMR1oyU2d2ekI2ZmJaa1VERTNnN3RtLVlEQWh5R241dUhzeHZNX0duVVdxX2VQTkJOOVhVSXRhUnhNY1h2bktCU2lFdzgyNkV1ZE9VRGlwX2ZrVkc1Z1BDWnRRRk10cWN4X21vTjNBT0hmMThUVEFEandCLURqU1NkcXZOaXBuSjFmdnNRNWNZbUlJ?oc=5",
+   "summary": "Will Ethereum avoid deeper losses as sellers control the short-term trend? Traders Union",
+   "published": 1796969559,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "1aeb700c894f94ac",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ead172d8d06fc42": {
+   "title": "XRP Price Forecast: ETF exodus hits hardest since March as XRP recovery runs out of steam - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHZGcHFvdTN0a1g4bmF3dFFIWnJEYlBVd3RJZ19SelYxSXJ2c1pJeFYwTy14R2JDTHpWMDRNdjlRWnoxLWNhbEUwbGpWMHZFLUJDaXpobVdGSWdlUW5XZ2Zfc185RVpFR0Q0Z2s3Y2ZWSHdKeUJLYW5EMllvZVhQYzdBSmZNMWhPZ1R3alI1V3IzTHFxQU1pV052RDdSb0hKMGhDVTVuYnJkendINl9sUFFsY2RxdzdMYWNaamZiNmpBSkFINWltdkpCM1VscWRKblRRR2dzYWpNWG43aWtIZThn?oc=5",
+   "summary": "XRP Price Forecast: ETF exodus hits hardest since March as XRP recovery runs out of steam FXStreet",
+   "published": 1796969068,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "9ead172d8d06fc42",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "dcfb5593fcf5d0c4": {
+   "title": "XRP Price Forecast: Heaviest ETF outflows since March as XRP rebound loses momentum - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNXprRUpBTGN4NjY0dW1PU0xnajZ3Zm4xQWs1c2RSNlFGWlllVEE3VGFSV09UbVo4TWUtQ1U4YjE2Ti12amJZUjFTLTdldEYwd3VjLVVjc2dCSFAwSDN3S3pvVXBld01KMlpId0xEMkpSSnB4Y3MxczRLdm9RbEtRbDJ6d2Rlc094cHYtVEpBUUNyRWs5eFRQMTlHSE9KQ1dkZklzMThMNnNxMjNlRTZma2pvU2daV3YtclRXbDJxMXVjakdzMHBoWF9OWkxPOWhTZUZLWjNDOFNiV3V1Ym1ZVXY2c2hIaDBSQ0Nz?oc=5",
+   "summary": "XRP Price Forecast: Heaviest ETF outflows since March as XRP rebound loses momentum www.tmgm.com",
+   "published": 1796969567,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796970061,
+   "id": "dcfb5593fcf5d0c4",
+   "score": -0.635,
+   "words": [
+    "loses",
+    "outflows",
+    "rebound"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "27c209b6c21d35a4": {
+   "title": "Crypto License Poland: What Businesses Need to Know About the New Regulatory Landscape - HR News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPamJlTXRMOV9ocl9CWnZTRnpaWjNUOUxGMkVucmlUYllGN3RNMDB6R1NDbXJXVnd1czA0cmhWMDMxSVF2SlFQY0FoWGRpYWJRTGI5cWRwZ2tvYTY3Y0FESkZFdjVZX2pObXNMNm9vV3JlODFWU2FvbkZlcW5JMmoybFFITFNaVGhHeXp3bUM5Vzl1U2Zzb1RkQVVJR2RrMFJkSU1BbzZDUE9ENnM?oc=5",
+   "summary": "Crypto License Poland: What Businesses Need to Know About the New Regulatory Landscape HR News",
+   "published": 1796911224,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796970061,
+   "id": "27c209b6c21d35a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ce9f5f1c3bb1a50": {
+   "title": "Nvidia Stock Slides Back to Pre-Huang Levels as AI Financing Fears Bite - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3NkpuQ2ZoWi1UMmFnNUFSMDJnY2lYRlZ1SVVxWDB3NmZ4TWsyUlJ1T1pWYmpZR0pWQ3ltQjd4bV9GdVVTWFM2QjV5RjJ3LWtVNG1QaF9GN0hTZnVRWS1CZ3o1aXFXNFVYWElmZzIwSkwtc3hJLXc?oc=5",
+   "summary": "Nvidia Stock Slides Back to Pre-Huang Levels as AI Financing Fears Bite BigGo Finance",
+   "published": 1796969100,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1796970061,
+   "id": "8ce9f5f1c3bb1a50",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
