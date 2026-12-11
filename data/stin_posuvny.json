@@ -6,7 +6,7 @@
    "coin": "XRP",
    "direction": "short",
    "entry": 0.784507,
-   "sl": 0.7801587414440436,
+   "sl": 0.7781587414440436,
    "sl_initial": 0.7922657414440436,
    "tp1": 0.7728688878339346,
    "tp2": 0.7689895171119128,
@@ -16,15 +16,15 @@
    "risk_usd": 9.97,
    "notional": 882.66,
    "entry_ts": 1796950883,
-   "checked": 1796996455,
+   "checked": 1796997072,
    "reason": "„What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.“; sentiment XRP −0,30 (32 zpráv za 24 h); trend: cena 0,7845 $ pod 50h průměrem 0,8005 $; RSI 14: 36",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.55,
-   "unrealized": 11.65,
-   "last_price": 0.7739,
+   "unrealized": 12.72,
+   "last_price": 0.772,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,7 +58,7 @@
    "base_risk_usd": 9.97,
    "orig": "papir:47",
    "tp1_ts": 1796996100,
-   "trail_best": 0.7724
+   "trail_best": 0.7704
   },
   {
    "id": 90,
@@ -75,15 +75,15 @@
    "risk_usd": 9.97,
    "notional": 804.11,
    "entry_ts": 1796953869,
-   "checked": 1796996455,
+   "checked": 1796997072,
    "reason": "„Dogecoin Extends Record Bear Market After Fed Rate Hike - www.tokenpost.com“; sentiment DOGE −0,01 (14 zpráv za 24 h); trend: cena 0,0474 $ pod 50h průměrem 0,0481 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.62,
-   "last_price": 0.04699,
+   "unrealized": 8.17,
+   "last_price": 0.04684,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -132,15 +132,15 @@
    "risk_usd": 10.17,
    "notional": 873.29,
    "entry_ts": 1796995241,
-   "checked": 1796996455,
+   "checked": 1796997072,
    "reason": "„NYSE Digital ATS Adds Clear Street for Avalanche Stock Settlement - CoinGabbar“; sentiment AVAX +0,34 (4 zpráv za 24 h); trend: cena 5,650 $ nad 50h průměrem 5,638 $; RSI 14: 58",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.16,
-   "last_price": 5.64,
+   "unrealized": -4.17,
+   "last_price": 5.627,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -6871,14 +6871,14 @@
   ],
   [
    1796995878,
-   2263.73
+   2265.34
   ]
  ],
  "next_id": 97,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1796996455,
-  2263.73
+  1796997072,
+  2265.34
  ]
 }
