@@ -1,81 +1,5 @@
 {
  "articles": {
-  "00d24b4822346e47": {
-   "title": "Polymarket’s $1 Billion Funding Round Hits a Political Roadblock",
-   "link": "https://bitcoinist.com/polymarket-billion-funding-round-political-pressure/",
-   "summary": "Polymarket’s planned $1 billion funding round reportedly faces investor concerns over political pressure and growing competition from Kalshi.",
-   "published": 1796805112,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796805654,
-   "id": "00d24b4822346e47",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "95a666550b2dedf0": {
-   "title": "BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVDFIU0U4cmliNUxyYlhvTnR4R1ZCWm80YmNPLXF5bk1tbzVJQVJFSk1aS0t6Tm5ETVV0OURIWUw2UzNWQmd1dzQyLUVwRm5RcjVIcy1laGluLWhXb0lWOGlzUDljcTV1dE5zU01hd3NYdzZCY2h5Mjhvc2ZyNUJBSWFoSDlHQlNHdVRTaW84QXJTSm9Ec2NYWjJfX2F3WEphR1ZabTRseVBJQ0E?oc=5",
-   "summary": "BTC Price Prediction: Crash Exposes Bitcoin Seller Divide Bitcoin Foundation",
-   "published": 1796805399,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796805654,
-   "id": "95a666550b2dedf0",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "cc20f8d0752d877b": {
-   "title": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOXzhaV29Hai1pYlo5dW5YQmtRNjAtXzFuWjVjRk9Ja3V6YVFNSzFHNlpQaWI3alR2c05fZlRtMzVEamliY3V3T2JQUS1GWlloaFJCOUNqRFh1TC1vbVpabzRUektaVXRMVXZWNjFXcWktakE4bDBvb3J6LS0yeF9VYTNxcUNUMHdSbWxrcVVpSmRvYU91TW9VQjFLU3ZrOV9zak9KRXBtOHZMc1FVRE0zU0lKRnY4NWpNd3JOMmQxazlKY3RwVkxpSTNJZk9CWGJIelVtZGQyUVdjLW9ZN3QzSmZ4NDhqNm9t?oc=5",
-   "summary": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision www.tmgm.com",
-   "published": 1796805413,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796805654,
-   "id": "cc20f8d0752d877b",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "af88a4ac036b4fa7": {
-   "title": "Canton ML-DSA Activation Brings Quantum-Safe Signing on December 19 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFQ3M1hPRDdBcVlkVHRWOXR0QzkxbGJNbTdkbmVaX3pweDlNZEhqUFdfOXl4TGdDRkVUaWFtY0JJeFJxOTRnUUc0UmE4TzdDNFpMR0NfN2Y4Q01uaFE3elJCNGFMRFFjUC1lbG5VOXhjcDRWNERRRFZjM1YwRkhkSS1HOXhVQQ?oc=5",
-   "summary": "Canton ML-DSA Activation Brings Quantum-Safe Signing on December 19 CoinGabbar",
-   "published": 1796805300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796805654,
-   "id": "af88a4ac036b4fa7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f6ab601cb585b412": {
    "title": "Strategy Expects Bitcoin Quantum-Security Upgrade Consensus Within Weeks - Strategy (NASDAQ:MSTR) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEhzdHlWNmxuaTlFamNyV2dCNWxZSDJfSFAxRXA1Y25vVVNlM0xZT0dFeFJLcHhIeDF1TTBHUnhkTC1mVFhVekpHV3FOX0pkdlJkVEhsaDE3LWNuVml5ek41ZG9pbUVGek10ZFVIVEVCOEVBY1l6aEYwOFplRlZ3aFBaaVZvYlBNSmsxZ2lZcVd1REJlMjAyOF83aXdIWEtvVFlJTkZn?oc=5",
@@ -150,23 +74,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a461c3e02d77d4b6": {
-   "title": "Gold Trades Steady as Investors Await Fed Rate Decision - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeE5ZYzBPSmNsWnV3eWxaYmJDTGZLc2xTalBOdmJFVGp3WjhDZWRrNThKN2JZb1BzSC1mai1BZTBmblNQSm0ta0FQZDdUbVhqYW9BVGFTOC1JSlJqdVNVZ0tMWmJzby1ZRW1LRTlGRkdNNDdTMEhQaldSMkJQZXdmSWdNMGRxaThEM3UwcjZ3R3dYTGJORXprRmZDbF8?oc=5",
-   "summary": "Gold Trades Steady as Investors Await Fed Rate Decision ASHARQ AL-AWSAT English",
-   "published": 1796805540,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796806259,
-   "id": "a461c3e02d77d4b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -496,23 +403,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "3635e129cbe5f7a3": {
-   "title": "Global markets slip as Fed rate decision looms and tech jitters mount - Newswav",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnFWTFBlc3RyTTRSOXg1aEIyU0FIYzdZWm9wdUJmMmxVTlNIMmZGb051aVpzRHlGMlRrUEVjS1RSWTBsV2RoRU05QURPakhqcHlNaTM5N3VnaVJvYVdZQzN2bzlEZ0U2VGQtZ2Fpb1FYVjROTlVONzJsMWNiSV9WZHJSMGl0OEdMVEp0LU8xVkxJMTdDa1NSSE11TEZ0Ukcxd0hfTFF6c1plU25peDFV?oc=5",
-   "summary": "Global markets slip as Fed rate decision looms and tech jitters mount Newswav",
-   "published": 1796805240,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796808061,
-   "id": "3635e129cbe5f7a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "c8a04c22ec5fc4c2": {
@@ -2853,25 +2743,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ef2528fc66daf10b": {
-   "title": "Hackers Target Solana Validator Infrastructure Provider - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWJSbXMwSXlhNG1VRXVEUENhVnJOaW5Xa1J1azFQZnk0OHJfeXVWVWxiRDNYMlB1Z09tbVdOWW9LUU5hak9hYzZ0RFdpaExhOVZEeFFtTGJrVm1UMjJRU21fdEZRTmJIV1ZCMjBNdGVtSC1kNEpCMkk1eEY2bmxmeFl3UkdjZw?oc=5",
-   "summary": "Hackers Target Solana Validator Infrastructure Provider ForkLog",
-   "published": 1796805420,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796815815,
-   "id": "ef2528fc66daf10b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1c78b76d1d7a262c": {
    "title": "Ripple's Schwartz Says XRP Freeze Is Possible If Validators Back the Code - BigGo Finance",
@@ -14500,23 +14371,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "b82e1fe8305e6cdc": {
-   "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5reEw5bndyQWRFMmJjQUZXd0tFeDgyM0ZPaFpYOWpzZFBKc2tkYTNJMkQwTVJZeFIyUFZyX0tNNm5yT1FPRm9TdGMwWm9XVHNwOWpaU19Hbk1XVWpqeXE5aDQ2Nm5Gd3lKS1liQWxtOA?oc=5",
-   "summary": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796805360,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796842883,
-   "id": "b82e1fe8305e6cdc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "845e77ce927222cd": {
    "title": "Can Dogecoin Go to Zero? Here’s What Would Have to Happen - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNS1sSDJ5dzFUdTJnZ1FCSDlYZTBxeFRBZ0RZNnoxZ20tRUU0NC05ZGtSSVdqQ2RCSkR4bTlSekhVQ2NXLXktbExzLXpBWlFkbXhDV0RaaGJ0VmlJWjVxYWtIQkwzV2JabWlha0hYR3JqLWkwWnJ6RXlnRmgybEV2MHVLRFBHQWV1SU83MzYxc1JJdDdfYzk5bUFTZHRIRmVzaUk3R3ladUVFM0NYRlRhVkZMSlo?oc=5",
@@ -23800,25 +23654,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a28993fbb8b53843": {
-   "title": "Upbit to List Two Altcoins: One Is Up 23%! - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdm1YUUhwdlgycmZzVWFjbXQyTTVRVTl6SFVXZzFYbXpsQjVuV3M4U3BLMmxfdVZwTG1XZElqUFpSOTAyTFFQd2JJTEYzYnJvUzF2LUFkYVpONm5zdHp3SjNXa1F2ckszZmdiLUxsQkFiUk9wMk9wWFpTbkZxMmVPazNpZzE?oc=5",
-   "summary": "Upbit to List Two Altcoins: One Is Up 23%! Koin Bülteni",
-   "published": 1796805159,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796865053,
-   "id": "a28993fbb8b53843",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -56576,7 +56411,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 6
   },
   "75913701bd0adaf8": {
    "title": "Trump Fed Is Killing the Market Post: Dow Falls 1,587 Points - CoinGabbar",
@@ -59225,6 +59060,140 @@
    "words": [
     "plunge"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b11637e72e991977": {
+   "title": "Aster Sets 1% Daily Fee on Remaining ALP Holdings",
+   "link": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
+   "summary": "Aster has already stopped minting its liquidity pool token. Holders can still redeem it after the fee starts, but waiting will cost them.",
+   "published": 1796978237,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1796978459,
+   "id": "b11637e72e991977",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b304349d99fcb93": {
+   "title": "Solana CAD (SOL-CAD) Seasonal returns chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sVXdiSlZ4VTg3b1k1VXVZUXVpbUJaSmdDQmhaZUdGeDlPS1hWUEdCdFZzS3RPWTRvdE5LODg0UVJxQzkxS2NBMDNLUHBEVUFiYjRJRGQxSkhfNlhSS29OZ3gwOFZPUQ?oc=5",
+   "summary": "Solana CAD (SOL-CAD) Seasonal returns chart Yahoo Finance UK",
+   "published": 1796964864,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1796978459,
+   "id": "1b304349d99fcb93",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aef608dc5a561d56": {
+   "title": "Crypto Price Analysis, BTC, XRP, VVV, NEAR and ZEC, Dec. 11: Bitcoin Gives Up $50,000 as XRP Ends a Five-Day Winning Streak and Venice Token Reverses From $27 - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JcWdnLWQyLU9nSDRJNENNTEFxYTE0Sm16eDFkLUMybHlURkF4UlBJTFJNZ0dXbm9FcU9B?oc=5",
+   "summary": "Crypto Price Analysis, BTC, XRP, VVV, NEAR and ZEC, Dec. 11: Bitcoin Gives Up $50,000 as XRP Ends a Five-Day Winning Streak and Venice Token Reverses From $27 Howl.Link",
+   "published": 1796967267,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1796978459,
+   "id": "aef608dc5a561d56",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cc444c05ee18a49": {
+   "title": "NYSE Digital ATS Adds Clear Street for Avalanche Stock Settlement - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43RjJXSUtRM1JHNXVsYkRwdks3Vld4NW5xczBUUVdmZldOV0V4b0t2emlFOWxDQkEzYlBLLUZpRndoTndvakpGeml2dE9EUGZjMnpSLU5rZFdseS0wV0dpcVFOUmJSLXNmb2o2RDRxYWJQSUl6VlFKQQ?oc=5",
+   "summary": "NYSE Digital ATS Adds Clear Street for Avalanche Stock Settlement CoinGabbar",
+   "published": 1796977260,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1796978459,
+   "id": "2cc444c05ee18a49",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07c96411730eda34": {
+   "title": "DDSC adopts Chainlink to verify dirham reserves and support distribution on ADI Chain. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVVFVnJZSkJ2WVM2a3l0WXBUNUg1dUp3NUdzS1E5aWhCLXpaRHdtbVlvelJnMjZVZ20zNWNmNWVvNm9DdlhDUU1EcHcxc0tiUTEwbHQxdFFlM2hUemFnREJFbk84d0ZTM29YN2pvRjI0SnQtRUVJU1FETHhDclNhYU1ZLV9iUDFHVG5HcmxxSG5FM1dhSXdXUkV1NS13QWY5X1h0MQ?oc=5",
+   "summary": "DDSC adopts Chainlink to verify dirham reserves and support distribution on ADI Chain. Pluang",
+   "published": 1796965270,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1796978459,
+   "id": "07c96411730eda34",
+   "score": 0.635,
+   "words": [
+    "adopts"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c078326a67e905e1": {
+   "title": "Zodia CEO Julian Sawyer on Responsible Crypto Leadership - Business Chief",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQnBRMW42LTJucUp6YndZZHowdmtlUG5kLWJaekJUSnBNNTVoTEZQRGd2LV9kUGc4SkVIaEJPVXlqU3lBak13c1FkMUxmaWc2NkEtcDNRX1EtZmhwRHVIRnBTV3FwZEJUMGhoZmk4MmVfb0J6ODV3M2J0SkRYZHEyVGV3aGJKTFdWYmFMT2NId3M?oc=5",
+   "summary": "Zodia CEO Julian Sawyer on Responsible Crypto Leadership Business Chief",
+   "published": 1796977800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1796978459,
+   "id": "c078326a67e905e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39ce68715443f0d7": {
+   "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5",
+   "summary": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 Reuters",
+   "published": 1796977559,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1796978459,
+   "id": "39ce68715443f0d7",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
