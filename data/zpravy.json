@@ -1,45 +1,5 @@
 {
  "articles": {
-  "8f2581ea6f456d82": {
-   "title": "Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVBaYnliWGxybnJORGVZMS1IYVRXQlNBeTFtbm40RHlheTI4UklmdzBFSXNkX3R3MHJqSW5vUVZZYTBaNE01NVRWTW5BdWVlSkdxcWI2cmNzLW9MUnFxeFRkd284dGlWNF9pUnZIa2lNU0FfMVJDS2lkMUo1a0F5TTl3a2xSekFsLXc?oc=5",
-   "summary": "Why is Ethereum price going up today and can ETH reclaim $1,600? Crypto News",
-   "published": 1796880540,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796881258,
-   "id": "8f2581ea6f456d82",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8a55e7f03e3e4a9d": {
-   "title": "Stellar Says Its Developer Base Ranks Second Only to Ethereum; Rival Tally Shows a Different Number - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sNzhUSmdnNHJENDRmdmpuMWU1VUtPMWFfYVNvQi0zcUEzUzhmNUd0SHBmZ0M2RnhZQlVaTHZJSnZsWV9QNUZsb3N0SXQxOUtoS2s2WDNfVk9ScXp5Q3FyNTRvbFpQUWNxQXJwNEZxbTc5NlZJVFE?oc=5",
-   "summary": "Stellar Says Its Developer Base Ranks Second Only to Ethereum; Rival Tally Shows a Different Number BigGo Finance",
-   "published": 1796880300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796881258,
-   "id": "8a55e7f03e3e4a9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "227cbd6f13e6f2be": {
    "title": "Ethereum (ETH) Should Move to SHA3-384 to Last 100 Years, Buterin Says - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqLTBvR0wybDJ1YmlTaVc3Sl9WMmswQ1FGdF9YWWdZVEN6Z2E1SUhaaGdBQXJBWFA5cDFiWjFha0RCQ1dGS2tabVJTX25HQjVNZm5jbXVpZlBaUQ?oc=5",
@@ -194,25 +154,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e68ab6b4ef1b32a0": {
-   "title": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SckxwWDlRbmNyZERCdXRnY3RkenhLdnk1V1hWX08zSy0xSXItcEdyaWJFbUwtOXFqcHJIWkZPbkZBN0FjWE8zNkdSZ05QRnAzUXZickdKd00yZw?oc=5",
-   "summary": "Ethereum Foundation publishes leanSPHINCS post-quantum signature spec Cryptonews.net",
-   "published": 1796880120,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796882490,
-   "id": "e68ab6b4ef1b32a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ff17d7085a85cbc4": {
    "title": "Binance to Adjust Minimum Price Increments for 38 Spot Trading Pairs on December 17 - Wisevoter",
@@ -683,28 +624,6 @@
    "score": 0.0,
    "words": [],
    "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "668d24bd023eb46c": {
-   "title": "ADX, Grayscale launch Abu Dhabi’s first Bitcoin, Ethereum exchange-traded funds | Gulf Today - newspaper - Magzter",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUHFaRkEyNlo3ZGJFd0JBNFlFbE1JSlQzOXNiRm5LbjFzNVJtcUlrM1ZfUTg4ZHdVZEZqcU05c2h2dlN6NWFJMDJyYVR2NHR5eEtvQ2o2Wm53b2Y3WmwtX2FUbWlmeWxMZTBsLXZNdnRYZWtxb3BQTmNJa19lcFRCZXdxVFRMRzVtbV90c3o5OGZKMjYxV3NtSkkwWEpuSElfM3B4WDJqZmdnSUNtSmtKc2Zab1lBS25uelNkeVdRSnhOWHMzbUZR?oc=5",
-   "summary": "ADX, Grayscale launch Abu Dhabi’s first Bitcoin, Ethereum exchange-traded funds | Gulf Today - newspaper Magzter",
-   "published": 1796880517,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796886089,
-   "id": "668d24bd023eb46c",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "BTC",
     "ETH"
    ],
    "macro": false,
@@ -24261,23 +24180,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5d048271d20b1b2a": {
-   "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqVUJfczNmenZxVWhiczNqdzg4eG03VW1tZ1VLT2J1Vld4eV9Xd3UzcHFlOFBINFpIQUdkeEVEcFg3NXpiTjlDR0E3UnFnTTViejBSVWdR?oc=5",
-   "summary": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint Cryptonews.net",
-   "published": 1796880060,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796953264,
-   "id": "5d048271d20b1b2a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "73d9148712ec2441": {
    "title": "Minefield!: A Bitcoin special - KFOR.com",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tMEl5cmlpTm03aUxseFc1YVFtS3otNG5ySjJ2akxwODd0NmpLQmRjVzNJSFlvdTVtYXJQejdTQ0UwR2dzZ2FBMHFaMk9zN19sNkk0MTNOclIyX0szazdmb3IyRmV2ODhFcjhacQ?oc=5",
@@ -30090,7 +29992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "c2d3c2d41d5e6749": {
    "title": "How Risky Is Nvidia Stock Right Now? - The Motley Fool",
@@ -33114,7 +33016,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "c197bd6cbc3ccea6": {
    "title": "XRP’s Price Hinges On The FED & a Stronger Yen - DailyCoin",
@@ -34894,7 +34796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "e38d6d556364bd4f": {
    "title": "Nvidia's role as AI cash daddy is in doubt - Axios",
@@ -36441,7 +36343,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "252f68e19035ef69": {
    "title": "ServiceNow Tokenized Stock (Robinhood) Price Today | Live NOW Price, Chart & Market Data - Binance",
@@ -38469,7 +38371,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "3ca2589ed7a2dc6d": {
    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -40766,7 +40668,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e2eb17e02dc8fcd5": {
    "title": "Cardano futures on Revolut X: Germany and France left out - CryptoTicker.io",
@@ -41472,7 +41374,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b82e1fe8305e6cdc": {
    "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41489,7 +41391,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bf7944d05a70ab56": {
    "title": "Gemini Predicts Dogecoin, TRUMP, PEPE and Shiba Inu Prices if the Bear Market Lasts Through 2027 - 24/7 Wall St.",
@@ -42947,7 +42849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "a5abd63fe612f676": {
    "title": "What's behind Litecoin's latest 5.4% price surge? - Traders Union",
@@ -43563,7 +43465,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "279714e2697819ad": {
    "title": "Nvidia's stock bounce fades under congressional scrutiny, legal risks - New Haven Register",
@@ -43835,7 +43737,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "b567988bbf0da2ec": {
    "title": "Chainlink's Nazarov Says Quantum Panic Has It Backwards: Banks, Not Blockchains, Will Break First - BigGo Finance",
@@ -45479,7 +45381,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e2139d103aabbfdd": {
    "title": "The Revival of Nvidia’s Stock Has Hit Some Turbulence - Yahoo Finance",
@@ -46629,7 +46531,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "ac261d2c523e4594": {
    "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers - The New York Times",
@@ -48416,7 +48318,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "270b8c4536a72e6a": {
    "title": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip - PrimeXBT",
@@ -52775,7 +52677,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "ae33724cc8952eb4": {
    "title": "3 Reasons Why Chainlink Could Rally By 40% - CryptoRank",
@@ -53220,7 +53122,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f36f5cb46eed6348": {
    "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in - Yahoo Finance",
@@ -55037,7 +54939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "2be6fd6941e6edf1": {
    "title": "The \"AI Blind Spot\" Lurking in the Fed's Rate-Hike Cycle: Labor Share Hits Record Low as Productivity Revolution Rattles Monetary Policy - BigGo Finance",
@@ -55097,7 +54999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "ddf4b93cec18da35": {
    "title": "XRP price at Dec 12, 2026 at 1am EST Prediction Market - Robinhood",
@@ -55116,7 +55018,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "322c77d84de7ed8a": {
    "title": "1 CPOOL to XRP - Clearpool to Ripple Live Exchange Rate - Bleap",
@@ -55266,6 +55168,63 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "1c8abd59d2b2a213": {
+   "title": "ETH price range on Dec 12, 2026 at 12am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1o4REVlUnJMLUFmSmJQRE11MFloZGdRUWJMdlRsVG5fS2U3eHh4dnZpN0ZCVGRhd0xickhBcnpQWk1EUlEwai1mekFyWlFQcExxVXV5NGpneGh1Mk5TZEVFeHZiT2JrckVIUTU5S1Y0QTRhREFPU3YtRVBIbkxVVHMxVzNpcDhlMEVlLWMweVRpUS1kSmJZeURGMWlzZ1JjVzRfZE16aDRRZ29pRDhoWDdGN0ZCZXM?oc=5",
+   "summary": "ETH price range on Dec 12, 2026 at 12am EST Prediction Market Robinhood",
+   "published": 1797048691,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797053478,
+   "id": "1c8abd59d2b2a213",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "315bb003619373df": {
+   "title": "How The Fed's Rate Hike Could Affect Wallets In California - Patch",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdk1YbXhSQ2Y2YmJDZk8tWXRncDJwZ2pmWmQwWkNoMVpoclhtemQzZFpzb1UyeVNmazJRaUxwa2x5QV9lNnRNck0tNk95VG9rYkJoNmIybGQtZG1nWnQ1OTJ2R3ZhTmkyX1A1M3dMRzZsNlJwOWctMDdWUmx4LTFUNEZIUE5sdy0yYkVKQ2tfM1FZYWRj0gGvAUFVX3lxTFBOT0RlNElmQk11MVlicmk5eDZPbHR6ZkxET0ZlU215WHdudUk2UW5xQzNkbWZqbnFEVU1QbEV4Y0FCNE1ab0RfOGZxQXpQRHlDd1ZQRkI3eFFxRm93bTV4VTlGTEJ0SjM3SWxEZlNQcTI2MkhQSFFSNklvNnNTSHZSaExMSTN5Snlwcnp2b1JTUkNUVkp4WFl3VFhSUkxIamxyclJfMlFZVkFCbHpPLWs?oc=5",
+   "summary": "How The Fed's Rate Hike Could Affect Wallets In California Patch",
+   "published": 1797052980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797053478,
+   "id": "315bb003619373df",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0067eec9731dbaab": {
+   "title": "Market Today: Nvidia, Amazon, Stellantis and Fed Rate Hike - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSW01WE9sZTYyVDNVWUlZNExlcTkyTFdQbGpkdVpaUjNSS3EzX0U0a3N0NHVSN2pja0N0MXhwMzBGSzlQQ2NEVlVMeXZPV0pNZHFWbGV3VEg0cVBFbVNxLW1ZeFFxNEFFT0hDQmZKZkFaajk2NjVGV0NibHQxeHI0ODdIWF8yeVJLby15dlBmQzhRSXRVcF9lQVBB?oc=5",
+   "summary": "Market Today: Nvidia, Amazon, Stellantis and Fed Rate Hike GuruFocus",
+   "published": 1797030052,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797053478,
+   "id": "0067eec9731dbaab",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
