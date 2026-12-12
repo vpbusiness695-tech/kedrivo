@@ -16,15 +16,15 @@
    "risk_usd": 45.44,
    "notional": 5365.92,
    "entry_ts": 1797073294,
-   "checked": 1797085876,
+   "checked": 1797086460,
    "reason": "„Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet“; sentiment ETH +0,05 (34 zpráv za 24 h); trend: cena 1 463 $ nad 50h průměrem 1 450 $; RSI 14: 63",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 41.0,
-   "last_price": 1474.81,
+   "unrealized": 38.43,
+   "last_price": 1474.11,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 12.42,
    "notional": 1449.9,
    "entry_ts": 1797073294,
-   "checked": 1797085876,
+   "checked": 1797086460,
    "reason": "„XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance“; sentiment XRP −0,10 (28 zpráv za 24 h); trend: cena 0,7810 $ nad 50h průměrem 0,7748 $; RSI 14: 58",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.68,
-   "last_price": 0.7862,
+   "unrealized": 9.24,
+   "last_price": 0.7865,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -7343,14 +7343,14 @@
   ],
   [
    1797085876,
-   2284.46
+   2282.45
   ]
  ],
  "next_id": 103,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797085258,
-  2265.24
+  1797086460,
+  2282.45
  ]
 }
