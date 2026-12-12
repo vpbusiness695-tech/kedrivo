@@ -1,14 +1,6 @@
 {
  "papir": [
   {
-   "key": "bitcoin price sinks to 41 666 as 3 62b in liquidations shake markets",
-   "title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News",
-   "coin": "BTC",
-   "direction": "short",
-   "ts": 1796443286,
-   "trade_id": 26
-  },
-  {
    "key": "solana crash solana price falls below 60",
    "title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
    "coin": "SOL",

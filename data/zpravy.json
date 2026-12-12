@@ -1,24 +1,5 @@
 {
  "articles": {
-  "91de7032e632cd61": {
-   "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHhXSVBMd1JrNzJ1NXRWdVZnTVRDMk1sYXNxYXVYaDB2Q1JjLVd2V1NPbkh0Z1RjQ1UtY0lFV0RSbGFaQjZ1cXhNUGpSTkpxVmpvejhoamlDcW1mMHI4aERXOGZhYTVtLXBHTVJoaHRZbGhLUVZJdHpjbE1UOU1uejBxMA?oc=5",
-   "summary": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC Kriptofoni",
-   "published": 1796874780,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796875289,
-   "id": "91de7032e632cd61",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "35505b66977396ea": {
    "title": "Tectonic Winds Down, Sets January Repayment Deadline",
    "link": "https://thedefiant.io/news/defi/tectonic-winds-down-sets-january-repayment-deadline",
@@ -206,23 +187,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c55bcd331b747fe4": {
-   "title": "Asia markets choppy after Fed hikes, Nvidia files 10-Q - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-   "summary": "Asia markets choppy after Fed hikes, Nvidia files 10-Q Reuters",
-   "published": 1796874776,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796877659,
-   "id": "c55bcd331b747fe4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -766,27 +730,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5861062e4571af79": {
-   "title": "Trump Media faces $25 million margin call after Bitcoin drop, report says - Mashable",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
-   "summary": "Trump Media faces $25 million margin call after Bitcoin drop, report says Mashable",
-   "published": 1796875201,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796882490,
-   "id": "5861062e4571af79",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4893b69b595f9a4a": {
    "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2NVd3o2N0d4cGc0bENtRGFPX2hEWEFZeUtaa2dyQUR3VmttdzNMY245ZmNtdjdxZ1FOZXNmWGItUEM4TXRjSk5XT0RhaEFvOHpidmtDZDFZZWxKTWw2ZzNvQlFERnNISGdjYUt4enpuTW5NakExUENXWnZiOUhYVjZkZFZLcEdMQ1pkYkYyeXFSc2VER3RsVl9fbU5kWmFCSExrOEh0VGVhTy0zZVo3UHU3dzRvbndZTXg0ekZJRUM?oc=5",
@@ -1167,27 +1110,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ac2732d5320c828c": {
-   "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFpvQkVLMmpNODdRWUtpbko4UnVKc2Q5dXdEWU5wX3ZXWE45QnhuTFI5YXJHNXFWS0lMaVU3QTVQYXF5U29fdlRhZ0R0Uk81MlBsOFFBV1pJM0FIMWZ6NHBNSGVjY3pZRkwxQnVENS00SmtQM1FCVmVtME9Uc3c4SWNNaDZyZWM0dlcweXJ0VVlUdFNmOVR1OG9YRQ?oc=5",
-   "summary": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000 Yahoo Finance",
-   "published": 1796875200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796884270,
-   "id": "ac2732d5320c828c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "a8c3d5ec65b48147": {
    "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzk3X2FPbWJoTG1lc0lnMGFoVkVSRVlEUFJUVmFBTTlveTVHQko1dTZlRzhVbHBKVU11a19PN1h4bl80bk54N1JYeTl5M2lWY21ubWFCUHQ3TTNuRkNyQVRNY2JtNGtQSFItY2pEVnFJS2xxU0NlXzQ5Z3dVUFJ5YVJfQjltS1ktNGVUTWdtdjNNWk14VEVZVzBxMTZUMGhnRzl5eVlnSjBoc3NkNjh5LVhycVV3V19tekp0a2RTcWk2NGs?oc=5",
@@ -1423,25 +1345,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a86c86ad8c4f1a86": {
-   "title": "Why Is Bitcoin Rallying When the Fed Is About to Raise Rates? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00dG50RlpLOVRxV252UzBqdHYtc1pUNFNmWXEweEtlbTVtUzRuZ0VrSDFVODJpWUFNS2tyUTQ5ZXRfRjktT0U4LWZsNHZhUVQ5QlU4QU1ZM1hnS25IbWdCVGpiUlZ5eWJN?oc=5",
-   "summary": "Why Is Bitcoin Rallying When the Fed Is About to Raise Rates? BeInCrypto",
-   "published": 1796875200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796886089,
-   "id": "a86c86ad8c4f1a86",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -6812,23 +6715,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "5a23e052f2f2949b": {
-   "title": "MEZO Price, MEZO Price, Live Charts, and Marketcap - Coinbase France - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLTVwclM3dXNyV2Q2QUw5VTUxelVCVlU4NEVoQ3k0OTBGNU1HWGZEX1JRYl8yWTFQYW9PUzVEaUxneU96UW1ldDMtTjRHcUxUQ2V4ejNMVTlWTDUwbGQyUHEybDFOSEF1bFlCUTJUa3VRWExyZzFueTc3VGNqSnZOOWxabUI5RGNzRHJucDBRd19zVHV2aTJrUg?oc=5",
-   "summary": "MEZO Price, MEZO Price, Live Charts, and Marketcap - Coinbase France Coinbase",
-   "published": 1796874825,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796906465,
-   "id": "5a23e052f2f2949b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "3241560de9489855": {
    "title": "France seeks tighter oversight of crypto-assets - Digital Watch Observatory",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOei1zeW9CWFR3REdwTmxsY2dlUHFsaWl3WklNMU5CRGhWVGpTMndRbGlObTE5azFWZE5FcDRmUE5sWG1IT0VvcTFWaGI5UXpSM1JsdVEzRkJmR3BQYy1aQnVzbTBOMm9qeFFXN3Y0SEdrbWNVakdfanNMRGRzcXAtdw?oc=5",
@@ -9215,27 +9101,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "82ee3894c98b6d82": {
-   "title": "Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVVdHRE9NM0FMNlZMWFRyYVZqTXMtOGppSWtJeDltMVlaTGk3d0FtVzJOckwxU2NEbjlYNmJSelBaa1ZtR2pZdC1GTHNhQ28teDZzWWhfd1pQM2c5TElvYTBWb0kzOEM5ZElfaTRTT1hjblNsQzNHalMwSTBTZHJtaDd2R3hVbnR5T2pqcGNsWU9rMjdHRUh6a2JhMndtOHc?oc=5",
-   "summary": "Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge AMBCrypto",
-   "published": 1796875247,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796911855,
-   "id": "82ee3894c98b6d82",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b4dd0002c06cfe38": {
    "title": "Ripple Restores China Payments as Under Fire Commentator Shares Viral $333 XRP Chart - CCN.com",
@@ -37575,7 +37440,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "338fe29d5bc34e52": {
    "title": "TwoStrangers Price Today, Historical Data & Market Cap - Bleap",
@@ -43573,7 +43438,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2b2e4d25794cf6aa": {
    "title": "1 FROG to XRP - FROGCOIN to Ripple Live Exchange Rate - Bleap",
@@ -53632,7 +53497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6e9723379e6da9d6": {
    "title": "Weekly Wreckoning in 7 minutes: - Moomoo",
@@ -55796,6 +55661,116 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ce9d7b935cc492b": {
+   "title": "1 XYY to SOL - 喜羊羊 to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43RTllTll6NkN1M3ZpMzgtSVhKOGM1TzExel9sbEM1dHk5M09wYkNibW1zek9WQlRQaHl0dTVRRVY4TEtHV2NOd0VYVkFJRmhhYU9ZYVNpUXdWZw?oc=5",
+   "summary": "1 XYY to SOL - 喜羊羊 to Solana Live Exchange Rate Bleap",
+   "published": 1796996044,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797048088,
+   "id": "4ce9d7b935cc492b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cf907446dd0bb5d6": {
+   "title": "Drawing Circles and the NCL - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9meTNwQlRsREFDRF9kcE1sX1pfWTVJLTJLZGl5ZXBOUkhwS3dBMzEyc2o5cHZRYjJFUHlz?oc=5",
+   "summary": "Drawing Circles and the NCL Howl.Link",
+   "published": 1797031458,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797048088,
+   "id": "cf907446dd0bb5d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57a400f8b2cabd41": {
+   "title": "Altcoin spot ETFs: ZEC and NEAR post outflows as others hold steady - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1seGZGV2pPeFR4bVRZWjJjVUJyaGxmU09EbUxmVGdkaElILVVwY2xUTmRLR2d4amt1emNQLTBhVWU1bjRvalVWRlFHX2lrOG5Pb2ZmckNMN0Fadw?oc=5",
+   "summary": "Altcoin spot ETFs: ZEC and NEAR post outflows as others hold steady www.tokenpost.com",
+   "published": 1797046800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797048088,
+   "id": "57a400f8b2cabd41",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67c49bd6722b6bfe": {
+   "title": "Milei government proposes bill letting Argentines pledge crypto as loan collateral - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMWxzMjlST08tRWlZWFRmU25LNEJHQWZla191dDJsZFlPVWZON0xkWVBxMHZpdVZuQjQ0UTR2MUFScjVpQlNsWENQeENVbmREWDBwWDVJd0wwRW5JWlhMR3RwZmx3VUFOWWRuQ04zcDctRDBPazIyNWdoTHdIcDd0OWpETG9vZG1WamNxTlBybFBISnpnc3Vuc0lycDBvMlZ2aGFVNTdqRGZwRElVOEdIS1FGZzBJWnlmNkdjTUdGdElNMC1fTGJLM18zZWhRdG1PQ2FhemE2aXVTdks4MUdyYQ?oc=5",
+   "summary": "Milei government proposes bill letting Argentines pledge crypto as loan collateral TradingView",
+   "published": 1796991765,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797048088,
+   "id": "67c49bd6722b6bfe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a471105f4f3d5e2": {
+   "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQ0NWY3ZJNFNXcmFBNlJ5OFU4UnoteDVHY2V4ZVBFU2F4U1JYOERZUkg3QXlkdjdWQXBzR3RFOE85RzVNcTJud05KUkxJeGVsemtvMFlGNTN2Z1h2dHUzdXpYbXNiWEd1?oc=5",
+   "summary": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole BeInCrypto",
+   "published": 1796997109,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797048088,
+   "id": "2a471105f4f3d5e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41b25d529fcd9bb3": {
+   "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTTVGdHRXd3A2NGlhMVlkbE0xYmRQSi1QUk9rSC1mODJPZG5uN2VRS2MxTmVhOFNYSHZfZktZVy1BZnBxX3FrLUotZm11WHRmcHJmOWJ4bXpfRlhYQ3RpSFlfMm1NWG81NEtVZWUzVmtVb0pEWG93UTRJMUJSSkpDWWkwTmdpSlJ0Z1NqU2FVaS10Nll6UU53clZaV0R3cWJYM29IcHFDTTJLRGNuUnNrUDh3S25hbWtOQ0VBXzVpN2phdkFwY0s0Tk1CdXE?oc=5",
+   "summary": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff 24/7 Wall St.",
+   "published": 1797034020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797048088,
+   "id": "41b25d529fcd9bb3",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 2
