@@ -1,85 +1,5 @@
 {
  "articles": {
-  "b9b1626c41020974": {
-   "title": "1inch Says New Router Beats Old One on 81% of Swaps",
-   "link": "https://thedefiant.io/news/defi/1inch-says-new-router-beats-old-one-on-81-percent-of-swaps",
-   "summary": "The aggregator rolled out Pathfinder v3 after testing it against the previous engine on more than 500 million live swap requests, alongside a redesigned swap screen.",
-   "published": 1796889600,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796889690,
-   "id": "b9b1626c41020974",
-   "score": 0.38,
-   "words": [
-    "beats"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "05799d84557e58b0": {
-   "title": "Bitcoin Price Recovery Under Threat: 17 Fed Officials Expect More Rate Hikes",
-   "link": "https://bitcoinist.com/bitcoin-price-50000-fed-rate-hikes/",
-   "summary": "Bitcoin’s recovery around $50,000 remains fragile after the Federal Reserve raised rates to 4%–4.25%, with 17 of 18 officials expecting higher rates in 2027.",
-   "published": 1796889208,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796889690,
-   "id": "05799d84557e58b0",
-   "score": 0.678,
-   "words": [
-    "higher",
-    "recovery",
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f5074f3c82e6623": {
-   "title": "GameStop’s Bitcoin exit shows what covered calls did to its treasury - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWZGbmJ2RjUwU0NIbG1NajBBNEEtTExJWWdmVEdzcUViYTdlMi1GZUhkMi1pZHFkRVRBVDlGa0dONV9oT2hoRmNRdlpsTU84cjd5bHpyWnduSEtvSGlrRG9RU09RVHpaRmxidFJraXBjMTg0dEliMC1NZmJ1emhPMXZXNjltdjJhRlRtSDlQMGhMUQ?oc=5",
-   "summary": "GameStop’s Bitcoin exit shows what covered calls did to its treasury Crypto News",
-   "published": 1796889600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796890252,
-   "id": "8f5074f3c82e6623",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0c4a44713928511": {
-   "title": "Vitalik Buterin proposes Ethereum’s last major cryptographic overhaul for 2027–2028 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0ydXZrZ3RldENLVWVVM1ctbmdnSjFzZmlwek1tLWd4M1BiVzZWTGN2QlVlcFFtemJDV3oyN0JIOWJpSXZHOGZsYUR0TmltdlVXVHIxd1loWkRaVUNUNk8wdFZZTk5uMWlQSnN4OExLQmFndHlmaXR3?oc=5",
-   "summary": "Vitalik Buterin proposes Ethereum’s last major cryptographic overhaul for 2027–2028 Crypto News",
-   "published": 1796889600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796890252,
-   "id": "c0c4a44713928511",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "f80d5c1e47968ce0": {
    "title": "AVAX rose 1.26% to $5.77 in 24 hours, while its price remained below key moving averages. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlNlZmhPWWVxbHJ1LWFaZHFyMHF4N1JwOG9WTlB1MWJaUjlNRFpQX0twWE9DTFZ1QThNZmJfcWhpeDNPbVV5WVoxeUJ2X0ZpbUx2aDNhTWV5UmYwRWRRTkhXWjN6U3ZrQ2J4ZnMydUk2UDF2NWtYTUdQQXZEWlhxX0VDUzNvcDN6VEE?oc=5",
@@ -94,59 +14,6 @@
    "coins": [
     "AVAX"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "66d1d2411e589542": {
-   "title": "Azerbaijan plans to develop five key regulations for crypto-assets market - Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHlDMUk2ZVUzSngwN2V5enZkM2FEX0VqT09yMTNUa3FOaFFWM0k1YW9MMXIyOERBVi1RdXR5Q1phUWJOaFpfZmQ5SWlTNER0aS1Bc3pqYVNSU21ENU9nSk9kRkZoRlBtNnhUY0hMRmZXeWtuSzBZcWdHSUFlWFJCNF9sZ1pRcGFYY1gtQXJtMnJBeHFyQk43MlVKTVlVUTh6QTcyTjF5cGQ1UQ?oc=5",
-   "summary": "Azerbaijan plans to develop five key regulations for crypto-assets market Apa.az",
-   "published": 1796889420,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796890252,
-   "id": "66d1d2411e589542",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "940558561f8085c1": {
-   "title": "SARS Crypto Reporting Rules: Draft for March 2027 - businessnewssouthafrica.co.za",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFFZN2NTQkNxSWdGaEp6VXl4QzR2cDRtYXNjRWFkSU05MUhJVGVuYkFUUy01ZDltekFzN2pPY0V3UExVWEwwUDB4Q1BCcjMwV3VXX3lWQk5XdDRPRWo3a0hNcVFZejFtYWt3VUpzNzVVU283dHRpWk4tSnNrbFRpeU82d2J2RzZFVFhzR3hWRE9HT3dITVB0UWowSjdrXzBLS3lkRlNSamVpcUdoUHc?oc=5",
-   "summary": "SARS Crypto Reporting Rules: Draft for March 2027 businessnewssouthafrica.co.za",
-   "published": 1796889627,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796890252,
-   "id": "940558561f8085c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "912b441d83d54316": {
-   "title": "Revolut Launches Regulated Crypto Futures Trading Across Europe - Serrari Group",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1BZbGh6V0ZyVmhCTDNtWkx1WHV1eGE4V3dXRHJrYnhCMDZPTlFQNEVrZ3ludHRvMGZ6UVBHSzNzWlR4bEd3aTJET0FFa0Ryb0MySklOT0J1eUlVb3JXUUZHSUNkdEpwWTdESE55ZzdnQ0JDY21UZ0VHVVByM2dMSWJsS0FWaVFvOGhFOHpSTEx1XzQ?oc=5",
-   "summary": "Revolut Launches Regulated Crypto Futures Trading Across Europe Serrari Group",
-   "published": 1796889315,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796890252,
-   "id": "912b441d83d54316",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -191,25 +58,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "53a80c6f1b0d81ac": {
-   "title": "Avalanche Trades at $5.77 as Binance Taker Flow Favors Buyers - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbE1MWi01T2s4b3Q0ellpajV5bFlUUkZWcTI1NW1saUktNnI0QTQ5LVp1bjdEMWc4T2E0ek9UV3FVU2pTUFNiNE55STQwNGgtVExpLTVDY3diUQ?oc=5",
-   "summary": "Avalanche Trades at $5.77 as Binance Taker Flow Favors Buyers www.tokenpost.com",
-   "published": 1796889191,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796890862,
-   "id": "53a80c6f1b0d81ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bf33be317380b500": {
    "title": "NYSE parent ICE will let brokers post USDC as futures margin from Dec. 21 - Cryptonews",
@@ -994,28 +842,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b82be825dd899023": {
-   "title": "Cardano Founder Charles Hoskinson Warns of Potential Crypto Ban Calls in 2027 - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xRnRMTDFNQ0ZPcXgxLWZoVWZQN0ZFZ1ViMS1hZzd2OWh5b0luTlFnVlNJUVFienplLUpBdlMtYTdtejVWTE9CZkVtbUF3eGQyWm96VXlnUE9ZVm1FQXdWNjhlSlpBZ2cwTWV1WHRDSFFZUHhVLXRXNjVoVEM?oc=5",
-   "summary": "Cardano Founder Charles Hoskinson Warns of Potential Crypto Ban Calls in 2027 Kriptofoni",
-   "published": 1796889180,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796896258,
-   "id": "b82be825dd899023",
-   "score": -0.966,
-   "words": [
-    "ban",
-    "warns"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "fac8c1def59b50a7": {
    "title": "Fed rate hike puts pressure on BOK to raise rates as early as January next year - Korea JoongAng Daily",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3hkdTZYUlFEVy1EQ0FKV29XR3dQV2Q0UzJmVkhrLWVvLXFZanRxSTB3UU1xbkZEdThSZ2ZHQTdsTy1yNUhrd1p3Qm9pZjdneGVuak0zdUh1dUY2d2tfbXBlU2NNX3lOVFdvdmZTVUhwVS10bks3U3NDcTY4eDRRc0pLLXR4UDlVbTZsa1N0QTV0SjdIaFpJU3RQd193dVpmQW1ES040cV9LQ0NnTC1mTHhXdWlyQTR3WUp5dkRselREWTZIYktTbGVkWUY?oc=5",
@@ -1607,23 +1433,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed73e71f15a06e56": {
-   "title": "Azerbaijan drafts new law to regulate cryptoasset market - Today.Az",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hTVNadUY0czZWZzFiTF9SMGswei1CdVYwZkk1NTRWNVZZSGRDUmhnTnRqQWlJaEt4UnBxS2FFdHR5akZraTB4bEhWYmtoX3pISlYzeUNRTlM?oc=5",
-   "summary": "Azerbaijan drafts new law to regulate cryptoasset market Today.Az",
-   "published": 1796889120,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796898682,
-   "id": "ed73e71f15a06e56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -10904,25 +10713,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "13e8e6c607ffbd71": {
-   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
-   "summary": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel Blockworks",
-   "published": 1796889615,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796921459,
-   "id": "13e8e6c607ffbd71",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9ca90e859e98e2b4": {
    "title": "1 ANI to SOL - Ani to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uVi0waGJCM0IwUUg2UFMyeVFYVWRPVm1lMWFQUVFnM2VBUHZ5dUNPLXZ4Ri1BSkp6dDBFZ3JxNDlhclNUaUwzWXFpX0RBVXFPVmpXUHVmYmNnRWFZWXFHR2ttcDRUUU9Ra3VxVWNfOA?oc=5",
@@ -11375,23 +11165,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "54d59c497ff7926f": {
-   "title": "MILESTONE | Quidax Becomes the First Fully Registered Digital Assets Exchange in Nigeria - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWGNCMlAwN29tQlVuWGUzS1U5UVdXUTFfdElaak84aVp4aWJDcjBkMENvam5CdWFKTHIzQlhXYkxtVmRQLW5Ib0J6SVZxZkxoOGxPZ3gyOFh5TEg5RDZTd1B5TlF1ZW0tNHZkbUhkMl9CWmQ4LW5wNGVqcU80NVVTdzB3?oc=5",
-   "summary": "MILESTONE | Quidax Becomes the First Fully Registered Digital Assets Exchange in Nigeria BitKE",
-   "published": 1796889625,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796922101,
-   "id": "54d59c497ff7926f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "049837b89a7f8a2f": {
    "title": "Bitcoin ETF Investors Could Lose Forked Coins Under Current Rules, Lummis Warns - Blockonomi",
@@ -50327,7 +50100,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1ba42fed4f21dece": {
    "title": "Mortgage Rates Rise in Weekly Survey After Fed Raises Rates | Today, December 11, 2026 - The Mortgage Reports",
@@ -50934,7 +50707,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -51531,7 +51304,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e7b09222fbd5ea85": {
    "title": "eCash Price (ECX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51548,7 +51321,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "653ce571283a009d": {
    "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Investing.com",
@@ -52245,7 +52018,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "91244c6e93605426": {
    "title": "1 ETH to TA - Ethereum to Trump Accounts Live Exchange Rate - Bleap",
@@ -52264,7 +52037,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "582775dd40fd29f4": {
    "title": "1 BALD BET to ETH - Tesla Hair Bet to Ethereum Live Exchange Rate - Bleap",
@@ -52359,7 +52132,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8cf95f0f53099051": {
    "title": "1 AMC to ETH - A Merry Christmas to Ethereum Live Exchange Rate - Bleap",
@@ -52569,7 +52342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "50937f8ffdd082cb": {
    "title": "Chainlink Whale Breaks Yearlong Silence With Million-Dollar Sale - Koin Bülteni",
@@ -53524,7 +53297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "feb20d8e6cca1bb6": {
    "title": "Dogecoin price on Dec 11, 2026 at 11pm EST Prediction Market - Robinhood",
@@ -53565,7 +53338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e4ebd23b42323f18": {
    "title": "Texas lost half of its $10 million Bitcoin investment - grahamleader.com",
@@ -54854,6 +54627,352 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "119318b9dcc95d7f": {
+   "title": "BREAKING: Kalshi experts believe Bitcoin will hit $41,000 this month. Another low could be coming… - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmU1NDI3dWZ5QWcwX0daVDZZSjhLMVNnWDlZdlItbkxRT0hyb01TV2prRENuUUJyODFyajRtWXQ3ZXNsMDlpMUJjUF91NmtQems1UXpWdUpNN1diMnl2VlhNRFVYQm5iRnJNWU1ZNGU1OFllZEhFTGZsOHNmM3F5MlpuaVM0UGpiSUhVY2t2NkJObWRMcFpfR0oxWkdpcW9abE12aUZFUmxGcFJlT0V4czRlZmE?oc=5",
+   "summary": "BREAKING: Kalshi experts believe Bitcoin will hit $41,000 this month. Another low could be coming… Moomoo",
+   "published": 1797060422,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "119318b9dcc95d7f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e61c4e79c9d44676": {
+   "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPclZVTG1mNXZVaU1TdDJobl9lMWFhSDJRTEF1OVB1TVB2MWd5ZkhRN3JnaUpWLVBfMExRWTdpalN6WGk3QWJxSGU4UWV6Qmlia1R5SUppMVNCZjRjTjFHM3RlMGlWeTZLbnltam9xalBYcDhtSTVIUlQycEFpQnRIZ3VIMVJmZE50SmVmdnNHaE1WUndNM085VXFlN2lCQQ?oc=5",
+   "summary": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh Yahoo Finance",
+   "published": 1797056100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "e61c4e79c9d44676",
+   "score": -0.149,
+   "words": [
+    "outflows",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "eee00befcc6951e3": {
+   "title": "1 PUNCH to ETH - パンチ to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YYUpaci12R1NRWG40OTF3Y1NTM0JFWmJyeGJTRkIyNnVLVmtQaEZLUTVvT3diemZ2MXJtTjhzV09jUmZLdnluX3pKbGhadDNSdGZsUW82cHpmR2x4T1dSQUdlbWlJTmJ3Uzl4SzVpMmVoZw?oc=5",
+   "summary": "1 PUNCH to ETH - パンチ to Ethereum Live Exchange Rate Bleap",
+   "published": 1797060028,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "eee00befcc6951e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e8036653678910d1": {
+   "title": "1 CALLOOOR to ETH - The Callooor to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LbGJFVDhpTVJRdzVZTFU0UXozZFBwWWtaSVZFZWJvN2VqZllEM29HakNFQ09hNjlzMUZoczU5TFNGalNvV2NXQ3BzcU9kRW1UZG5iaFFuaThLc0p4RG1hSWVybFNoY0ptNDgtX1pKRjVrZw?oc=5",
+   "summary": "1 CALLOOOR to ETH - The Callooor to Ethereum Live Exchange Rate Bleap",
+   "published": 1797060022,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "e8036653678910d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "0b0322cc2bbba329": {
+   "title": "C3.ai stock plunges after guidance withdrawal and 29% revenue decline - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WNkZXb2ZQbGNPWFJDVHRXMlFiM1VnaEVad3BETF8zM0VaWmxiazctSzJnYnpYY1dTb2gyM1N5MlEtZ2tQWnhJSE44MnQzZ1k2UHRKUi1QVXpGeHF2eWRTVzFGTGtjNkpvTXAtcFgyVFlWNEJs?oc=5",
+   "summary": "C3.ai stock plunges after guidance withdrawal and 29% revenue decline Crypto Briefing",
+   "published": 1796997071,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "0b0322cc2bbba329",
+   "score": -0.954,
+   "words": [
+    "decline",
+    "plunges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4dd456b22212f442": {
+   "title": "1 PUNCH to XRP - パンチ to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfTEw3WV8yZk56VFJpdHgtVVh6T3pnQWhTdjg2NmZDSmtZazdWMU5kVDN2d3hyM0NVTXYyMGtWQmluNEozbVRtNy1HejZSOExVOHJOd2NUOXRxRFNPZS1TT2JuOGZoWFdmUzRyZ1JUTWN6QQ?oc=5",
+   "summary": "1 PUNCH to XRP - パンチ to Ripple Live Exchange Rate Bleap",
+   "published": 1797060956,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "4dd456b22212f442",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "580e61b60a1b25e0": {
+   "title": "1 TWO to BNB - TwoStrangers to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DbVAwUVNuRzBwMzVJcGg5Tmk3eWprVk1VVmd3VVE3dTJrclJ1Z1RXeGg2dWpqeFMtQVpkRVo2bWU5Qml5U2RNVWVpckRyWnRQU244U21JUVFvZ3B4ODJlOXRQWGwwTDB5dUZlTi1vMA?oc=5",
+   "summary": "1 TWO to BNB - TwoStrangers to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797059471,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "580e61b60a1b25e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7e4ac6fc26da71b": {
+   "title": "1 ZHONGJIB to BNB - Zhongji Innolight (bStocks Tokenized Stock) to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lc3gyOVoyQ3pxeWI1bHdqRVlUcmxRZnpScF9leHphSnNhTzA2REtLRzdqd2lka0ZaUTl3eG1HZVktYnJiWE1JLU91Wkhkb0ZUbDBCbnl6TjdMSlVUNTNxSg?oc=5",
+   "summary": "1 ZHONGJIB to BNB - Zhongji Innolight (bStocks Tokenized Stock) to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797059665,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "a7e4ac6fc26da71b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20ac2fd79687f926": {
+   "title": "Are Solana ETF inflows pausing as SOL’s price sits at $57.93? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vaVBoM2MySUJaTXZzRlduZzRFRFRldDB2Zm9iNUxTLXV6bDdOTHF4Z21DaVRoN19MQjcwd04zVzc1UjVTUEhOYnFjbjZTaDBubkJkclFnTG5rTUVocVNENW5faDhRQkptTFhLRUNuRWh1VGhGY2JLOEh3?oc=5",
+   "summary": "Are Solana ETF inflows pausing as SOL’s price sits at $57.93? CoinGabbar",
+   "published": 1797061200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "20ac2fd79687f926",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "916b75657978d9ca": {
+   "title": "Cardano's ADA Perpetual Futures Debut on Robinhood and Revolut X, but Germany Left Out - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxcU11aW95ZFNmOXpxTjlvZ2NuYUtJeEZ4Y0NBUUJoQ3l4T25UbUNvc1pxZWZ0Y0ZrV3hCNXdaRU56YTAyM3ltVXhiVFNZcVJRUnozczFZN0ZFZEVUa3VIR0U3bGdLd2F0TlRBSktPWk9DSjhMY0E?oc=5",
+   "summary": "Cardano's ADA Perpetual Futures Debut on Robinhood and Revolut X, but Germany Left Out BigGo Finance",
+   "published": 1797062100,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "916b75657978d9ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edbab3c56d887e3b": {
+   "title": "Cardano’s Hoskinson pledges IOG ownership disclosure - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WS2UxZldWd2VmVGZPWUlCdjJXUmJJek9adnZvbkVPYlF3Qi1hdFFTbGlRSFIxUFdkNUZYX2ZBMElfX2dZUjFLSHUyNDNTZ1liTm10RjF0Y1BWaDRIU2tVdkZsOHBlSlVJdkFCc1FLQWo?oc=5",
+   "summary": "Cardano’s Hoskinson pledges IOG ownership disclosure Crypto News",
+   "published": 1797061500,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "edbab3c56d887e3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da9f64b432709ab5": {
+   "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jMWl0RkJpMXVlakt4b2JSOVUxMURvQWJaaFhWS2h3MXhFZ3p2cm9HdGJNRzd5Nm1pVGtNbzFKN2FXVVhiNDRtMEhWVktTVHZxRnZ6b0l6U0hFUQ?oc=5",
+   "summary": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 Cryptonews.net",
+   "published": 1797021946,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "da9f64b432709ab5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "088254adffb91386": {
+   "title": "Ethena Pay Integrates MoonPay for Seamless Bank Transfers - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDhOeGIzUW9hMExEbmVFR1pSMnZwaWNsNlY5UmlzVDI3SHZYZW83MDBnS3E0ZjBSd3BUWjlLREdmNW9Wcy1WZ3FzVGdQRlZQY0JqVzBxR2VFdVdzal9XWHVnbHpmeUxlU2c4ZHpkOWFmbVItbWhERE1la1BlVWtvbDBJM3FZMHQzbkRwblNR?oc=5",
+   "summary": "Ethena Pay Integrates MoonPay for Seamless Bank Transfers Crypto Economy",
+   "published": 1797034790,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "088254adffb91386",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bab4012880c5fc66": {
+   "title": "Chainlink rose 3.57% to $7.28 but remained belo... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMlVkdzJKT2pTVkNwZExrMWpsaW5CM3hTSjVNdnZFTjI2bno4d2hTS0taalZuOUtCX3F6aXhEYzFhOHRPbnFvWnpQY242S2hheWp1cXplM3BYcXQ2NGlURnplSjBKX0pyS0RqX1BFcWJnTFk4cEtWYlMtYVJHT2ZWZTZURFJrVXRQblRzTk5jZWhiZw?oc=5",
+   "summary": "Chainlink rose 3.57% to $7.28 but remained belo... Pluang",
+   "published": 1797061571,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "bab4012880c5fc66",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e800861234c5f358": {
+   "title": "Litecoin Jumps 13% as Whale Wallets Swell by 180; Santiment Sees $45 in Play - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbFFSd3hLam9yY3N4Yi1BYVFkVHFMYVRSaUsxQnJHRHB2RUhUdVVQeS1ESDFiUUhRS0FMLVNWZFI3c0N3RXA4LVlieG1kMEJveDRkZk4ya1N5eEI1UGNzWHl5QnltelFEWXdiTmExMUtnZEhUYnc?oc=5",
+   "summary": "Litecoin Jumps 13% as Whale Wallets Swell by 180; Santiment Sees $45 in Play BigGo Finance",
+   "published": 1797040500,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797062488,
+   "id": "e800861234c5f358",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46cf0a0b3159d574": {
+   "title": "Labor Department Safe Harbor Shields 401(k) Fiduciaries Adding Bitcoin Funds - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTkZUajQ2Mm5xNnYtYXZzLVozTl95VEJINFgtS3BhaEdaaTRGRDFMZjg5QlBkSG9TNkdKWDRUdEJuMko3aElQZlZkYTBRYk0wUnpnN1NKU0loblVyM3Y2TjhqNms5UVZYblI1c29CZHFRSTU5b1F3T1JVZnFuX0dfNFBjN2l5V1h2R2RURGQybkxlX0pmeWNkUWNxbXloWFhFcEloQWlfcEpkN3VxQk9MZnU2VGg2UQ?oc=5",
+   "summary": "Labor Department Safe Harbor Shields 401(k) Fiduciaries Adding Bitcoin Funds OneBullEx",
+   "published": 1797057616,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797062488,
+   "id": "46cf0a0b3159d574",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec7297fa7e5d3332": {
+   "title": "EU Reaches Provisional Deal on Digital Euro Legal Framework - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TcS1RRDhlc0Ytd282N0lZVG45TkJEX2N6Q3JQM0tYYURoR21TbjhxQ1pHdFMzVXlMM3RocS0yUTY3LXFadVB2aTA3V3VjQTlyRzkxSzVleE5QYUppTjV2NFo1Q0tTNFlTbkloMHBfSkJ5blhRaDd0dWlsMA?oc=5",
+   "summary": "EU Reaches Provisional Deal on Digital Euro Legal Framework Crypto Economy",
+   "published": 1797034790,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797062488,
+   "id": "ec7297fa7e5d3332",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a65abb9113ba2905": {
+   "title": "Massive Nvidia Stock Rout Erases Gains From Huang’s Return - The Bulwark",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13c2M4bnJ4MmZBSFotRUJ2U3dHR0NfMTJPMjNLbFA2MFpMelhrQmpqYjA5STU0eF9lakl4Y01zUHNPcWZRRkh0cXgwc1gzelRySWhkRzBBME10RFpkUnIta0Jxck94VFI4ZEpjZF9B?oc=5",
+   "summary": "Massive Nvidia Stock Rout Erases Gains From Huang’s Return The Bulwark",
+   "published": 1797016922,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797062488,
+   "id": "a65abb9113ba2905",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }

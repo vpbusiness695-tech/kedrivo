@@ -85,8 +85,10 @@
    "direction": "long",
    "since": 1797054654,
    "until": 1797061854,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -122,8 +124,10 @@
    "direction": "long",
    "since": 1797051693,
    "until": 1797058893,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-short": {
    "coin": "LINK",
@@ -171,12 +175,10 @@
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1797045657,
-   "until": 1797052857,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797062488,
+   "until": 1797069688,
+   "status": null,
+   "trades": []
   }
  }
 }
