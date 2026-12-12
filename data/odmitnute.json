@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 173,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 5.8,
+   "sl": 5.73913800115867,
+   "sl_initial": 5.73913800115867,
+   "tp1": 5.891292998261994,
+   "tp2": 5.921723997682659,
+   "tp": 5.921723997682659,
+   "qty": 279.97779609482217,
+   "qty_open": 279.97779609482217,
+   "risk_usd": 19.3,
+   "notional": 1623.87,
+   "entry_ts": 1797091283,
+   "checked": 1797091283,
+   "reason": "„Avalanche and Ethena Expand Banking Capabilities Through MoonPay Integration - Kriptofoni“; sentiment AVAX +0,42 (1 zpráv za 24 h); trend: cena 5,800 $ nad 50h průměrem 5,747 $; RSI 14: 50",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": "183",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.14,
+   "last_price": 5.8,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche and Ethena Expand Banking Capabilities Through MoonPay Integration - Kriptofoni",
+   "fees": 0.811936,
+   "slippage": 0.324774,
+   "funding": 0.0,
+   "funding_ts": 1797091283,
+   "trailing": false,
+   "atr": 0.04057466589421969,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "skóre kleslo na 52"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -11972,9 +12031,13 @@
   [
    1797090065,
    1860.33
+  ],
+  [
+   1797094263,
+   1860.33
   ]
  ],
- "next_id": 173,
+ "next_id": 174,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [

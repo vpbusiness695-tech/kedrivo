@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797093664,
+   "checked": 1797094263,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.1,
-   "last_price": 39.46,
+   "unrealized": -1.86,
+   "last_price": 39.38,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 20.26,
    "notional": 2210.36,
    "entry_ts": 1797091283,
-   "checked": 1797093664,
+   "checked": 1797094263,
    "reason": "„Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews“; sentiment LINK +0,72 (4 zpráv za 24 h); trend: cena 7,240 $ nad 50h průměrem 7,190 $; RSI 14: 55",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -12.23,
-   "last_price": 7.205,
+   "unrealized": -14.98,
+   "last_price": 7.196,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -112,6 +112,62 @@
     }
    },
    "base_risk_usd": 20.26
+  },
+  {
+   "id": 57,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 47977,
+   "sl": 47653.49636062088,
+   "sl_initial": 47653.49636062088,
+   "tp1": 48462.255459068685,
+   "tp2": 48624.00727875825,
+   "tp": 48624.00727875825,
+   "qty": 0.025946036808433662,
+   "qty_open": 0.025946036808433662,
+   "risk_usd": 10.13,
+   "notional": 1244.81,
+   "entry_ts": 1797094263,
+   "checked": 1797094263,
+   "reason": "„Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire“; sentiment BTC −0,18 (76 zpráv za 24 h); trend: cena 47 977 $ nad 50h průměrem 47 309 $; RSI 14: 64",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.87,
+   "last_price": 47977,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
+   "fees": 0.622407,
+   "slippage": 0.248963,
+   "funding": 0.0,
+   "funding_ts": 1797094263,
+   "trailing": false,
+   "atr": 215.66909291941514,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.13
   }
  ],
  "closed": [
@@ -4468,9 +4524,13 @@
   [
    1797090065,
    2015.97
+  ],
+  [
+   1797094263,
+   2008.39
   ]
  ],
- "next_id": 57,
+ "next_id": 58,
  "streak_reset": 1797004440,
  "pause_until": 1797090840,
  "equity_last": [
