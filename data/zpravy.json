@@ -1,47 +1,5 @@
 {
  "articles": {
-  "f037c0120fa31bd8": {
-   "title": "Dogecoin Price Forecast: DOGE vulnerable to downside amid muted whale activity - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYTZRdnIxWG1iVF9HcV9FMmpoaGV5RnVxeUQteTJ5eFpTWkZqQ0FCRk82Zk1xZHZQNXllSFhaZXJQc1FXV2ZJTXdacl96cGpKa21QS2laRVlyUmdXamxyQ1lfNGQ3WV9WejFBYjlZOWhuN3NaWFpFZVN3LWJuXzN5OU5pTmo5eFJmMkxTY1hIZURDUmNxMTdpMklhUEpUVmJSN0RrNnpIS0t0NXplTmVRYk84bVR6TWdVWFJZZWl3UXJqVko5MDdoUGhwMnktUVFENEVGbkVxUGxFeFE?oc=5",
-   "summary": "Dogecoin Price Forecast: DOGE vulnerable to downside amid muted whale activity www.tmgm.com",
-   "published": 1796887213,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796887265,
-   "id": "f037c0120fa31bd8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "75cea6ba55d1a17b": {
-   "title": "XRP, Cardano and Solana Face Renewed Selling After Fed Rate Hike Lifts Pressure on Crypto - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcFlBdVBxSUZKam9FSTZON253b3h0ZWJTeTRhb1J6ek9zZTdaMzdBbEFRakRhdHVobFJmVXV0MUlnU2ZCbUNjc1VMVnVlRWRiRHQ0RWNJZGRDYm1GMW9lM3U2ajBwXzNoUWlsVTRnV1JFT1lXZ2ZJYk5LYk9lS3oyMzNaU1lOdw?oc=5",
-   "summary": "XRP, Cardano and Solana Face Renewed Selling After Fed Rate Hike Lifts Pressure on Crypto Wisevoter",
-   "published": 1796886840,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796887265,
-   "id": "75cea6ba55d1a17b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "e97ecd1b94da3e4f": {
    "title": "AMINA Opens Tokenized Money Market Funds to Bank Clients",
    "link": "https://thedefiant.io/news/tradfi-and-fintech/amina-opens-tokenized-money-market-funds-to-bank-clients",
@@ -96,103 +54,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09599c679822307a": {
-   "title": "Dogecoin whales head for the exits: Will DOGE slide below $0.040? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXhDRVJNYlVhZ1BZSHV1bFJPSDh2eTNsTVNrbWg5dHltODNMREdfVy1Oa1dab3RTbXllQUtlSUdKTVdsSmg5ZTlmYjVIcXZIc1JSY085V0xuSTFUdzdjcTY0b2JLeVhtY3hyQWdPU051REowZWpsUEhYaS04anFHMjZGZkNyX3BzX0NtTzk5ZFV1Y2hETHRtRVdPRFFlV3FWOGdYWEo4djF1TjRkZjNvMWpGWVAtbE9VV0FLenc1V2ZBWlZoRGpLdDViQjVJZHBKcjdN?oc=5",
-   "summary": "Dogecoin whales head for the exits: Will DOGE slide below $0.040? FXStreet",
-   "published": 1796886732,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "09599c679822307a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0fdae9277a13e901": {
-   "title": "US CPI Inflation Data: Could It Trigger a January Fed Rate Hike? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXJLYjFZYXhUY21nT01UZmZsa0lXMDEwODI5aFdoc00tU25wcUhVQzMxamxaM25Vb0pzMjJjbS1rSDhhcmtMd1EwWjg4TERyYVFib19PMEZXdW5xS3VRYkY5WWlVUEpqTTZRNnlveGUwT295Mk42MHBsLUtjUTN2anc3dXQ0RUpKN2tuMWItd2RNYXcx?oc=5",
-   "summary": "US CPI Inflation Data: Could It Trigger a January Fed Rate Hike? CoinGabbar",
-   "published": 1796886900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "0fdae9277a13e901",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "8cbddf48a27c8f0d": {
-   "title": "Solana News Today: ZETA's Move and What Solana's New Upgrade Changes - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWE2RXFQekNUMno4ZzZ4RUMzQnA5TGRwRmcwNVJxOTFvSnpNTmZHeVdaYmhZZkhES1U2d1pFX1I5TXlUcjNrQWMwSzJOUXRBb0VqSnhIV1hhTTNKcUlMbjZIVzZYVWdQT2l5cjJQRjNpVFcyTlpYbEk4WEo3NkRHeDZBbTdrbXNrejVXdm5B?oc=5",
-   "summary": "Solana News Today: ZETA's Move and What Solana's New Upgrade Changes CoinGabbar",
-   "published": 1796886900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "8cbddf48a27c8f0d",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca30acbfd2f49435": {
-   "title": "Chainlink (LINK) Price Prediction: $7.48 price sits above pivot as volume stays thin and derivatives lean modestly bullish - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSk5YcEJYa0pJdExHQWFFMjlmVmwyWnFGQ0FFNng4UGxjdjVldmxfUU1nYU4yV3dBcmxDcVJCdWJXLWptNF9WS2VyM1JrN0w0X095dDA3MFFKMURVRkIyTENwM1J2Zk0xS3p1akF2SFZPeE9JdlNRUjluWGpQSW9KUjlfZENaVW00OHg3c0dTR21ZQ2FCSnhaRnA3VG0?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: $7.48 price sits above pivot as volume stays thin and derivatives lean modestly bullish blockchain.news",
-   "published": 1796887140,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "ca30acbfd2f49435",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34eef59e499cf258": {
-   "title": "NVIDIA stock rating reiterated by Wells Fargo after 10-Q filing reveals export control review - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNERHWXRTRndGZU82WHdoM0o2QmVlWDQ4QlJnQzFka1E4c0F1dXZ1ZUgwYWpURkhHampFLXo3MUo0V3RPRVZ0S3gyUVYzbm1pand0c2VBVHVaTEktNWQ4V2piX3NKd09saWpsbDE4Z3RUWjZYSVRRTXhVcnd2SlV2N0lhS1UxSHR4TXY5VURnVkZIa1I5UGFMRnhIY0cyb2JBalVKMjZXaXNPdm15MVNFR2lQdXNTTU5LajdpS3duNENaVk1QaWFnSEdsMUhQX3N4ampITWpmbGh4aS1vYUlORjBiS0pDR3c?oc=5",
-   "summary": "NVIDIA stock rating reiterated by Wells Fargo after 10-Q filing reveals export control review Investing.com",
-   "published": 1796887228,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796887892,
-   "id": "34eef59e499cf258",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -563,27 +424,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "250654159eebe8f4": {
-   "title": "ATO Wants Your Data, It's Going to Be Hacked!!! | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lT2ctZFBrRldnTi0wbUdoTEdQQWc5NzFPeTdVSmpsZHVsM25vRnBqMDB1VUlGd0hJam04?oc=5",
-   "summary": "ATO Wants Your Data, It's Going to Be Hacked!!! | Cardano Feed Howl.Link",
-   "published": 1796886786,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796890862,
-   "id": "250654159eebe8f4",
-   "score": -0.954,
-   "words": [
-    "hacked"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "53a80c6f1b0d81ac": {
    "title": "Avalanche Trades at $5.77 as Binance Taker Flow Favors Buyers - www.tokenpost.com",
@@ -996,26 +836,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3a2ddd14535fcfe5": {
-   "title": "Sui Price Prediction: Quantum-resistant upgrade lands as $0.60 tests support and Binance buying leans higher - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObER1R0JlMG4zcmFNTVRUMThWRHpCbGt6S2F2ZFZ3U0lyQTdZczdIaHJwcTAwY3pTLUlfNW9SSFRLZ3psb21OYTFxMS11R0k4eXFVUkpxRV9nclIzblFaQjRkRkM2aXZGUXVJLUdnSy04WXcxWWxRNTM2Y0pLR0pDRGZZWkdZUDgtdzNGS2MxRnk3anhPTmYzempNSWdGZw?oc=5",
-   "summary": "Sui Price Prediction: Quantum-resistant upgrade lands as $0.60 tests support and Binance buying leans higher Blockchain News",
-   "published": 1796887200,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796893863,
-   "id": "3a2ddd14535fcfe5",
-   "score": 0.678,
-   "words": [
-    "higher",
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "673032005bf8c13b": {
    "title": "Spot Trading Tournament Season 16: Trade to Share Up to 400 BNB Token Vouchers - Binance",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMUdQaEJUTlFBUnhBaUg2dlIyaXBaSndEcGNNSUJmcTF5cTFqNGRJV2Nla2pfcFNFTV9oU0dpTXl5clBSdHdzMDFkNmg1N0Q4bFFBQ3l1akFVc1ZHX1l4UDNkaEtRYTAyYjJhWjAtSzVub3BMYkhYUS00dTY0Y2V0Ql81QUhPUGc?oc=5",
@@ -1073,25 +893,6 @@
    ],
    "coins": [
     "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46c7347ccf70985a": {
-   "title": "What Is leanSPHINCS? Ethereum Wallet Testing and Migration Explained - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13c2dmVTRiRzZFeC03MFd6NnY0NExRQk16UTF0TzlORHhyZ1RRNXd6bDFyOVgtUEpxSU9XMGEtS2c3UkxNd1hWREZzVWozYTBhQ0F0MVk1NmJZYTYzMi1vUEU0T0NxU2g5MmhhRW5wUUdkbGZ4aWVSMTk0c2o?oc=5",
-   "summary": "What Is leanSPHINCS? Ethereum Wallet Testing and Migration Explained Phemex",
-   "published": 1796887127,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796895078,
-   "id": "46c7347ccf70985a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
     "ETH"
    ],
    "macro": false,
@@ -1193,27 +994,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b9a0037a5004e365": {
-   "title": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmZEZEwxNTF1dE45VkZNTDF4aHlkZ2kzUFpnRlVfWTZ5UGxFeXZvRzdTQU11WnAwVGZtamZFTk9ObVZDOElmcE5TRzZRVm9XdkVVRGo2cTNfUjhGT3piVHhFcERWb2VMWDVFRks2QzFqXy01alRmMDNkbDBXeUhndW5wekV4U2cwN0d2cEVDMEZsN2da?oc=5",
-   "summary": "Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Downturn Yahoo Finance",
-   "published": 1796886720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796895662,
-   "id": "b9a0037a5004e365",
-   "score": 0.874,
-   "words": [
-    "record high"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "29b34f4e256236fa": {
    "title": "Senator Lummis Introduces HOLD Act, Says Bitcoin Belongs to Its Users - Coinpedia",
@@ -23095,25 +22875,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6e64b07ab8a3435e": {
-   "title": "Dogecoin Price Forecast: Subdued whale activity leaves DOGE exposed to downside risk - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSTViZ1ZaY0Z2cmlsZHAwb1cxUjZCSXRPU2l0X3lKQmZ5b2ZSaWdNaEJwbGVxTllnaTZ5NmxuNnVLY2cxSldmNk5Xd3I1RjNlWGowbkdSdzRobFQyVHZwYzBfaUFSaF9nOTNDd1ZUd2VOZC05VlZrNGNSaW1YdUZ2ZVJvNXlTY0VlWU55UWptM3JUT3V3Q2IwdEk3aC1qNTMweVhMLS1XZHp3Y29nUlNxNExXeDFyRnZoTWhjcTg0amRyQ3BMRlFja0tUZmJwU0o5NEktZDdfQnhJcTgw?oc=5",
-   "summary": "Dogecoin Price Forecast: Subdued whale activity leaves DOGE exposed to downside risk www.tmgm.com",
-   "published": 1796886969,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796955065,
-   "id": "6e64b07ab8a3435e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "9bef6da6ed2170e0": {
    "title": "US CPI Holds Steady: Cardano Price Forecast as ADA Remains in Consolidation - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNURLeTZrSjc0ajl0TUlHdWxrNzV6VVB2SnpTSElISmpBVjZEVlpkMnpweWhGRGtuOGw4RlA2anBGSFgtYVNBdUZDOVBSU25zVEN4NnNPcEVJTlNlY1pRcUF1WTFidlIxSE9icUxTT2FBUm5EX0J2VEp1d2RpM1NDa1ZBZGJwNzNfbVJCSjZsdG9JV0JOaWVmUjZuZXpXSXJaOW84dXNpQ0k3QXc2aUVBc25jdzFQVnpneEs4VmJGR0pfLTVuYk14Rw?oc=5",
@@ -27200,7 +26961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6ea4b9b28c49d314": {
    "title": "SBI Holdings Faces $111 Million Paper Loss on Evernorth XRP Investment - Coinpedia",
@@ -27936,7 +27697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "46e29a7e3f7c3700": {
    "title": "Avalanche Trades Near $5.58 as Futures Positioning Firms - www.tokenpost.com",
@@ -33846,7 +33607,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "26e85936169738a9": {
    "title": "Buy Tron in Malaysia | How to Buy TRX with Credit & Debit Card - Changelly",
@@ -54640,7 +54401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7c17a304bebeb429": {
    "title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit - CryptoRank",
@@ -54883,7 +54644,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c338d232fb8f479": {
    "title": "ETH price range on Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -54941,6 +54702,298 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
+  },
+  "ee084d2e949cdb65": {
+   "title": "Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzV3T0lra0x4WGRuZGRXN2prTVd5ZXBQZ0pYbldEcXU0LTM4eFdDN2RlRTFIY0JSUVgta2Fac1RfamRLUTdVU2QxYXJVaXZwcU5saTdXamk5YlVRYkJYd1dLSXEwaGVqbjZIbTc4UWt1OEczdjdvVlhXUGk2b1lOZFF3N2JaSV95NFNscl9DTDRfbG0wYmZWM3JYUUwwb2lGMXlJYmE4SDRTMkh0aThFLVJvWTk3VE1pTlV4aGpFanVlZFhtbVc1dE5zS3NEQUtrc3RaRHh6aXRvNFlhTy0yV3R0dkZPdk5MWlhSOGkwbw?oc=5",
+   "summary": "Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security TradingView",
+   "published": 1797056520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "ee084d2e949cdb65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "618a3ec016c034fa": {
+   "title": "S&P Dow Jones to Rebuild Crypto Index Pricing on Kaiko Rates Starting Dec. 21 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjTURfaTZMWWE4dTBXVDZJSkZEcWZ5ekl4TUJ0M1VqQzZKcU5XdGZSc0ZsaGZIcS1iWmJxUklCcWltdlA2djk2R0hCTXRGWUdPT2VqMW95YkpNUlRRTVdDcG1Pd1FpaDdMUU9HdUdsNjcwdEpnSEE?oc=5",
+   "summary": "S&P Dow Jones to Rebuild Crypto Index Pricing on Kaiko Rates Starting Dec. 21 BigGo Finance",
+   "published": 1797058500,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "618a3ec016c034fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fac98f278d16765": {
+   "title": "Anthropic | Official Team (ANTHROPIC) - $0.000002511 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJc2RSbWZ0RFFTQldkcGV6MGpnRW0tQ1VTWHMycTVMSGpLRDQ0ZGRJc0hxRGNCNEZYWTBPOUlOc0tWZF8wcnBseEd2aHd2bk9xbmdVU19SeHROZXFacUxoU3I2SUxyeldfOFRkUzh4akdhZXJ2bmNxbmZ3?oc=5",
+   "summary": "Anthropic | Official Team (ANTHROPIC) - $0.000002511 Bleap",
+   "published": 1797051180,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "2fac98f278d16765",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f16b5370ba00b0ec": {
+   "title": "Crypto Today: Bitcoin, Ethereum, and Ripple at risk of further weakness - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObkc2Q1ZZRXk3TnhlbTFhXzRwdFJlMzFCbmR2SjBpaGZsaWRMRmgxTXdsOEV5TXJVX3ZlQmEtdXN1LVpSTDV2S1o4aUk3eWlxelhxa2M2MEs4M1Bqa29RRGQyVnpud1gzaEVPY0dWOVl5U0RONEJKSkxZV0xjVGpXcFdnYW5zdGwxNmFROHpncE1DWFNvRFNib1pxMXo4NnV0UHJfblF5TnhucUhOdEJtY2tSNms5SVRoUmZNMEZPV3puQUJraTJsSm5pZFM1d1U?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum, and Ripple at risk of further weakness www.tmgm.com",
+   "published": 1796973787,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "f16b5370ba00b0ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c39955c7e60c7ba": {
+   "title": "Dogecoin (DOGE) Price Prediction: Neutral funding, bearish trend structure, and a $0.05 squeeze test - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOU0wcEtINTFnWmZoandVZ01wMFVQaEU5QlpQX3UteHgzb1ZEOTZkTEJjUkpJZmxFZ3kxWl8yeHpDVno3NS1zYmtFV2pRUTFza1dJUDZTRjFkLUQ1VlYya0dpeUYyZ2o1aTNiRTZESkpxSHNPck92dGY5ejRCZkNJaXd5NnFEVUlEMGlvWFl6YkpCWFloSDZrQm5IcGtYVWR2SzJNWGhB?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: Neutral funding, bearish trend structure, and a $0.05 squeeze test blockchain.news",
+   "published": 1797059280,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "5c39955c7e60c7ba",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb8dab5818506591": {
+   "title": "Bitcoin and Altcoins: Market Overview (December 12, 2026) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcG5GY0lzWi1leXJRODh1N3c2dUEwX1pUNkFSME5TR25nMk9RUms2eFpManBnaFBwR01GOGxnLVpWeXRLTGowUEtmY2RTSWlOamJNbmxROXJJeHhDMmlIcXowRl92cXZyek91T21RdWxpU1E1SzJqdFVwQTctV25LYnZsRnVVNVJ2ZGt3by1SWFhlX1lUN25Z?oc=5",
+   "summary": "Bitcoin and Altcoins: Market Overview (December 12, 2026) Koin Bülteni",
+   "published": 1797056100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "cb8dab5818506591",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "132146ce270dc139": {
+   "title": "Hylo Exploit: HyloSOL Pricing Flaw Triggers Solana DeFi Loss - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGpzZ25fRm40Q005Tk1HQUxEaFJIOVM3Q0lBSDNvZkNMRVkwSHlNOG1MN0s1NTV4RlJYXzdJNUJ2NDNqMXV3Y1VLWUR2RDFqRkM0LWN6SWNud25KMDRBZTQwMVBKME5qSmNTLTdiRmlZNWJ3R25ObWd0cnJ1aWViakl2RThTTjA?oc=5",
+   "summary": "Hylo Exploit: HyloSOL Pricing Flaw Triggers Solana DeFi Loss CoinGabbar",
+   "published": 1797055740,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "132146ce270dc139",
+   "score": -0.981,
+   "words": [
+    "exploit",
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "70a8f8b6ba03c667": {
+   "title": "Why Is Crypto Market Down Today After CPI Data Release? 5 Reasons - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbEN2dTIxMFlkVDFEVnY3TnZEcGNfOUlYNDk4U0lUbG1rQVlLbm84SDNFdEg2eEpQNEhjUmNDYWNwTldUams1SlFGLUVrX1R1clRUZUhxcGcySnllMnpjRFhYc0dOMTExUFFzeVV4NnpBZ1gwYV9HN3plSHNySjlCc0VrMXNsLXNNUC1TZg?oc=5",
+   "summary": "Why Is Crypto Market Down Today After CPI Data Release? 5 Reasons CoinGabbar",
+   "published": 1796994120,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "70a8f8b6ba03c667",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a418d3bae131d68": {
+   "title": "Cardano's EMURGO, Yoroi to Quit Governance Roles, Leaving 591M ADA Without a Vote - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQkdqdXlLem5TemhmZjhhb2tKWTRlRjRCcll6UUVIWnNOS0hqa3dweWc2S2dpSTFCb0RDWC1OMFl1VVQzUXhENDlfLUhrdUlFN2ZMOUkyLW9ZME1tRS02bEZsNHpBelNKd09wd191b2M4ZEl2eEE?oc=5",
+   "summary": "Cardano's EMURGO, Yoroi to Quit Governance Roles, Leaving 591M ADA Without a Vote BigGo Finance",
+   "published": 1797059100,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "7a418d3bae131d68",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c829b8a809d1262": {
+   "title": "Cardano (ADA) Price Prediction: Cardano holds $0.13 as bearish trend meets weak bounce confirmation - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkJweGpZaWMydVVMRTNoMW0tZWRNdFRVa0pka1RiVGVqS2FpOXV1Y2ZveDFNbk5BODZpY2lmcHVfcFpCZ0g3OHZkc1puQ1h3OUhFQnktQlNvSWJZdTR4NFZ3d1J5dE91Y0NldXZ4ZGZPeTBiU3Rud0VwS2RHcFFlRHJOTE94M3QwY1JsYm9sYzQxUDV3RzMtcQ?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: Cardano holds $0.13 as bearish trend meets weak bounce confirmation Blockchain News",
+   "published": 1797059340,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "5c829b8a809d1262",
+   "score": -0.874,
+   "words": [
+    "bearish",
+    "weak"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c0ae01935c99161": {
+   "title": "Avalanche (AVAX) Price Prediction: Clear Street’s Avalanche buildout collides with a $5.89 spot price and mixed momentum - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWnBlUkRUdU1GVmkzakhreGRsN09hTERmcGpxQkJLOHl1LU11YjNld0xsLUFYN1lDR214SXVWNjQ4NmU4cV9NYXgxMGVFZ3RoM2o0aHdFSFo1emMydm1iZ0FSM0hMYUdGeWZrZ2xzdEpraFhsY2hKbThjd3YzTUlMWm9fNVlJcElBdHdaMUp4NEt5eVNSU0pxOU1jazBQNFpxT2ZYWEVBU1NTTEtiamNIZnBR?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: Clear Street’s Avalanche buildout collides with a $5.89 spot price and mixed momentum blockchain.news",
+   "published": 1797059580,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "2c0ae01935c99161",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f25c98d8627863f3": {
+   "title": "UAE Expands Avalanche Blockchain Use Across Key Government Systems - CoinTrust",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWk5hYzUxVmFocDljc21qaGRCaDBqN2ZGbV9zTnZ5OW9ud005akhLUnNrZVU0S2lKZW9mUFh5aEdfelc4NnUwQk1pdnIydy1sTHFnbmJNUURhWUpxR1NycWUzX0Nydkl0OURrUWt1OTNBa3BaMHBmTEprVjlhQmlzMWxMTGlZa3NfeVloSm1ucENkdW52Z3lXNkdPN3VxWGd1TWtacFRfONIBrAFBVV95cUxOdmtCRkt2WktqWFpneGtwQXB2WHhBblFPYWR1NmU3N2tmd1hQM3FvejMtQ2QzZFU3TDQ4RGx6OEs5bFhOZ2NmamVEM01pMVg4Z3FXTVJCUDNhZzF5YnVjdmlBSDc3NjVtMHVyZWRsdFIyTldBSFZrYnlrdjB4Y1RndzdJUUUzdmZUdmxVMDk2allrN2ZNdGNVS0dNeThVLXc3c3hKWjhSdjZpNkdI?oc=5",
+   "summary": "UAE Expands Avalanche Blockchain Use Across Key Government Systems CoinTrust",
+   "published": 1797051471,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "f25c98d8627863f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "182c17dd0541776d": {
+   "title": "Litecoin rises over 5% as strong session open boosts momentum - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQW0wTHlpMndOXzlRRGhjZjlqOG5Na2F3RldrbVVZaWY0TUhMajJHV0cyN3lCQ0JDSzRNV0dqZ0RWSzkxUHdkNnpScnJNNWYzM1RsVnMwMmR1V1o4RVJ1cHh4N0hOU1dEbkFwQUhjc19ZWWo0YVJ1TC04aFdKS3gyYVFmbjlHT0x2VmVHdUVRcUE4cXJqUmtjdHp2a241UV9sWGc?oc=5",
+   "summary": "Litecoin rises over 5% as strong session open boosts momentum Traders Union",
+   "published": 1797059487,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "182c17dd0541776d",
+   "score": 0.716,
+   "words": [
+    "rises",
+    "strong"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f609aa5f0640b453": {
+   "title": "PSG vs Paris FC | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFNjc3YwWnhSdmFIaklocW5HTDhzSFQ3RHpaOEx1NjcyZXhzcG40Q3ozTlRRWHgybTVNc0ZORnhNelpRa1pLWTZZQThLV0Y4cENBU3Q2V3BnYzNpX1BDNHROQzJHa1lvX09EY0tWb19UTHVBTUt6eDNlNDVZQ2RJb0RrdFJaUzJ5ei1BdWdoOXl1MVFOWnM0UGdINU5pMnRmWWhYcGstM2VuZVBtNlJVdnc4Mml3U3BPcGdZXw?oc=5",
+   "summary": "PSG vs Paris FC | Prediction Markets Coinbase",
+   "published": 1797059638,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797060068,
+   "id": "f609aa5f0640b453",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "435306d28ea870a8": {
+   "title": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHZNNjhacEMwb1NxOHV1aWxMNEg1RW1yY1A0NzAycWRlbDZScmxZRlN6alNCSGdEdzZ4TEFNQ0JGeTBTMHgyNFBpYmVMdkxFS2Qyckk3ZDN4TkNKc2M4NEMtN1RsNzdEMjViWk1TZFZyXzRWNGkyNkVNdFJuM1Y5cWRUSFNMOGFMRkZtSWp3bTBXMktFQmFVLWg4R2ZWY19MVm90N1RCQU5pcmpjcHZtU3lJNTFnZ9IBuwFBVV95cUxQZmFtUFVZYmZoUngyTzdlVDZqYTNXZFRFSlFwNXdYNVo4SHdDM1ZFQ2pxTEtXX0NybFhXeVRRTndoTXlSc2l5X2ROeEJlR3NSbE02RVZGNjAwZ3pLU2lxZE9DWTJSQnBpal9sbnVhOXFTZ3k4NURFRUU0VWF3aVVaSFMyWXF4YjA0eTd6eE9hRjNtRGNDcUlJdTlMY3ZSMHBZbnFoZ0dsb0lBdW92a3JCWEY2UDZ3ZVN3MDRN?oc=5",
+   "summary": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days Coinpedia",
+   "published": 1797057587,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797060068,
+   "id": "435306d28ea870a8",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
