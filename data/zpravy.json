@@ -36,26 +36,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "90984274608013fd": {
-   "title": "Indian shares may open marginally lower after Fed rate hike - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
-   "summary": "Indian shares may open marginally lower after Fed rate hike Reuters",
-   "published": 1796869426,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796870469,
-   "id": "90984274608013fd",
-   "score": -0.891,
-   "words": [
-    "lower",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "bc436dbc84a73044": {
    "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
@@ -210,27 +190,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "98f7409fd6b56353": {
-   "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aNUVzY2ZKTlA1VW9FZm41cTlQT0syeDV1NXZnV2RHc1J5VmFCQWlCRmJzMWYzTHctNG9oWXlHNnFFcUxNZ0pRVUVGd0t3OHNMcjJlSlhqd0tKYy03TnR6WElOV3FKRGpNWGJEamxxcFJLdnEx?oc=5",
-   "summary": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs BeInCrypto",
-   "published": 1796869680,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796872869,
-   "id": "98f7409fd6b56353",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 2
   },
@@ -403,27 +362,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "d43914efd312afab": {
-   "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQW1uMm9RNHExUGQyUDlGUWNmSFN6SlRPVVhIeEpodlBEY3Q4dWJlelZrd3AxVHBkekI3cUF4aFpFX1dJZlJ0TGlJSDZNcE9lRUNoZWQzcFc5UUJnWThlVDByZXdITzN2cTNBU0ltcWNXRXFBaWlfOTZaWjVNUkYyLW0tTTJJYUNleldVMlJKLVBYUkYyb3c?oc=5",
-   "summary": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs Yahoo Finance",
-   "published": 1796869680,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796874659,
-   "id": "d43914efd312afab",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "18cf789d6e137fc8": {
    "title": "Bitcoin's 477 \"Death Pronouncements\": The Real Test Posed by Quantum Computing and AI - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rTjFVYzNTUnp4TzA2bDByaHpnZGd1WmVrazdCMjNFVHJoZE13X3FpeFU5ekFabVJuYVdKLXpfQVdXUmhsaTBiSkZ3MFh1ei1YWDN0QjcyTnFJeWpnTEtZd2FBdkQtdV9nX3RDMlpaM3FsNi1hOVE?oc=5",
@@ -433,25 +371,6 @@
    "kind": "krypto",
    "first_seen": 1796874659,
    "id": "18cf789d6e137fc8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34bea5bc308fd11e": {
-   "title": "Coinbase Expands Card Rewards to Stocks, ETFs and Cash — Bitcoin No Longer the Only Option, US-Only - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VWG1zNGVraVJUWU52bTRiODNCWVMyVVpPR3A3VXdpcXBUUV8xZnVnZ1lSWi1SZG1Bdm1LLXRpRktDZkpzNHNZQllVaWRXQmt2RFgxY0Q5bVdRUW02NVpoTTY4ZFNXMDJwRE9hMC04T3BOd1pHTXc?oc=5",
-   "summary": "Coinbase Expands Card Rewards to Stocks, ETFs and Cash — Bitcoin No Longer the Only Option, US-Only BigGo Finance",
-   "published": 1796869560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796874659,
-   "id": "34bea5bc308fd11e",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -480,25 +399,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a8eceae070989d23": {
-   "title": "Avalanche (AVAX) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPOEVyZEN4TzJ3aFR4NnFuSW1mSnVfOVhjOThBb1FCN0JYTXRnOEM1a2pKcmswZGJ2TWs1OWJkVWFmWWtFeFEyekdCeGw3RVcyUWJWUEh1dUNxYVFwUmJBVHNZd3g2UXRtQjkxTXRROERYNjR1aXRUYW43T3JXUWZ4VXBrdVo1ZVBCWGJUd0ZtcFE0VVE2bzZtaTZHenB5cUl0YlI2aldMX19pZVB6ZzQ1VXMya3VFVWRvZzNDNjNRUjNYWXZTaHFzdEFZd0hNNW5XVmRoVnUxajh4bWdIRE0zNEFrT1RZY2xpQXprLS1fenpGOHJ0alBuQzFIMTM0c0xfQnFLYWxuXzZsNDZWcXViYVBvSmtzTWtNTGxBVzdrR3U?oc=5",
-   "summary": "Avalanche (AVAX) Price Today | Quotes & News Moomoo",
-   "published": 1796869270,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796874659,
-   "id": "a8eceae070989d23",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "b9487af5a974502c": {
    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
@@ -906,25 +806,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "85da24672e8453e5": {
-   "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkNVVGU3UVNjX1owaTVnV2E2X2oyNFRpZkR1M0xRbEd3Qk9hSV9rRk9MLXZMbnpLRlMwTUFHZlNzTEM4QVJpUVFqbUlLT3JMM3dlaGtOSHZuR3VhVV9RQXItb0JmT0lpdDgtbnZCVmJnODU1NVFab2o2bG85TGJJRjlTajIxblQwdi0tOEZ1Z0kxNTREdy0tVjF3VnJjN0NKZUUzWk94STdoMXVHXzB3SDJn0gG3AUFVX3lxTE85U3JncWk4RDFRWGI4a2ZuM3BKdGYwM0xLTnBBUWI4TG52ZlRENnQxMkVRREtyZDFaVnpkcFRjQXJFYjFtb2NNME5xdUp4dktlRUlGbm4wbEVaeUoyVkxGQXBQdVlJNWlROGwzTlU0Vk1rb1ZXMzdfcy1xSGc0R2xJZ3BGWHcySjlRWkZzTG9ab291YkJWaHY1U3lEMUlqd1ZYX0E5X2ZodUlNOXpyZWQtZGx5THhFZw?oc=5",
-   "summary": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk Al Jazeera",
-   "published": 1796869523,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796878263,
-   "id": "85da24672e8453e5",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "3544967043f2f270": {
    "title": "Texas lost half of its $10 million Bitcoin investment - Denton Record-Chronicle",
@@ -1974,25 +1855,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "a28adde8d0c53463": {
-   "title": "On the Chain: Bitcoin retreats below US$50,000 as Fed signals further rate hikes - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2p5aUNxTUFObzJIV0lESnRlaU1DWXFDTHdDbG5DYmZkWXBqUUhRV2dNZl85Tk5sYXBia1pscmg5ZmdGUllWNjV5Sndsc2xxYnNqaGpvRnZ2WHNZTE9DbmhXdDY1bFY2MTJJRWU1M2dkMzRrRC1NbWNxSzdBZ1Bxa1F2a1F2WFE?oc=5",
-   "summary": "On the Chain: Bitcoin retreats below US$50,000 as Fed signals further rate hikes Yahoo Finance Australia",
-   "published": 1796869800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796884270,
-   "id": "a28adde8d0c53463",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "a8c3d5ec65b48147": {
@@ -22449,23 +22311,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a211d3089c908529": {
-   "title": "META_TITLE_QUOTE - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-   "summary": "META_TITLE_QUOTE Yahoo Finance",
-   "published": 1796869358,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796938278,
-   "id": "a211d3089c908529",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e05b5fa0a3aaf92e": {
    "title": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
@@ -26924,7 +26769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b58490f8e8081c3f": {
    "title": "Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface - Bitcoin News",
@@ -26986,7 +26831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d7e90ddc1afa25c7": {
    "title": "APE FIGHT CLUB #11 | Friday Night Fights | Suited Ape Society | Cardano Feed - Howl.Link",
@@ -34200,7 +34045,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5952d3492c9f9e54": {
    "title": "Orbiter Finance Price Today | Live OBT Price, Chart & Market Data - Binance",
@@ -34217,7 +34062,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -39035,7 +38880,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0466873f4cf5d2e2": {
    "title": "Binance Opens Quantum Security Center: Do I Need to Move Bitcoin? - Bitcoin Sistemi",
@@ -54859,7 +54704,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6e5e6af4ceff7e29": {
    "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 - The Defiant",
@@ -55091,7 +54936,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -55306,7 +55151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6fe6d4f6ea99c5c4": {
    "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
@@ -55325,7 +55170,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "080f8087a8de9179": {
    "title": "XDC Network Price Today | Live XDC Price, Chart & Market Data - Binance",
@@ -55342,7 +55187,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f36f5cb46eed6348": {
    "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in - Yahoo Finance",
@@ -55634,6 +55479,78 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "e25a0f09e406bce2": {
+   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0w2WGJkaTZ6c2JnOVVzX0xRT3V4TkI2NkpSQ3ZqdzZEX2J4VzhldmxaYU55UGtDSmE3cklOTTRqWmp0QjJkcVZhelVYa2V5V05ibzhRX1JfVnJsTGRIWmZodWs3WEFYa3NwajV5X1BMa2syZ0h4cUtxbnJOaDJWdVNRWHZ6aWJReEhtWTE3VWZMNXlCOFIteDRkeVdwMExqbnE5cThyYWI1QQ?oc=5",
+   "summary": "Breaking Bitcoin requires computing power that doesn’t exist yet Yahoo Finance",
+   "published": 1797041580,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797042682,
+   "id": "e25a0f09e406bce2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0fb59e2e5d4a1427": {
+   "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzEwb3pOX0lyQXpIVFc5R3l1eDMwdUlleV9ZT21vOTRQdkZVdmNDalJrTDhuWXVjNGxpbEJjRHJ1S1ZuVjY1UmlxY1AtUnpaNzF1aUVrYy1EYXBWSEVGbEVrWkZoRTBjeFdvZi1RXzVTX0pmU3VhUnB3YnpHUTFWSlZFdjZ3dUpCMUswWThydFU4YTRoeWtXOElvbFpLRDlZYlB0cUpnN1ZKbXVHZkdlUkFHblBFdw?oc=5",
+   "summary": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back CryptoSlate",
+   "published": 1797040200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797042682,
+   "id": "0fb59e2e5d4a1427",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fd0df1c9622d569e": {
+   "title": "Prism Assets Price (PRISM/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FNUNub0MyZXZtLXFEYk91d1ZKS3RzcDJUY3dfUzlyWjhhWHhSbGgwY01zX052SzJ4aHZhRnA0Zk1fM0VVWUZaX0ZmTVlSVE5WNnZETWNqYUk?oc=5",
+   "summary": "Prism Assets Price (PRISM/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796996460,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797042682,
+   "id": "fd0df1c9622d569e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e7b09222fbd5ea85": {
+   "title": "eCash Price (ECX/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EMTA1dGxDQjJzSC1tRFlpREswcjhjTVpLai1tVjVrLUdBZUhvdC1uLWtWeTJrNEtQUjhIbkNHMV9QWThqXzMyYXZIYVFjb19ZMGQwNzJJMA?oc=5",
+   "summary": "eCash Price (ECX/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1797002640,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797042682,
+   "id": "e7b09222fbd5ea85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
