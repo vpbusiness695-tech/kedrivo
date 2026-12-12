@@ -1,98 +1,5 @@
 {
  "articles": {
-  "e8e0575f388b7ec9": {
-   "title": "TIME Names Dario Amodei Its 2026 Person of the Year",
-   "link": "https://thedefiant.io/frontier/markets/time-names-dario-amodei-its-2026-person-of-the-year",
-   "summary": "Anthropic shares were up 3.7% in early Nasdaq trading. In TIME’s cover profile, Amodei said delaying the training of Anthropic’s next model meant giving up a competitive advantage.",
-   "published": 1796916300,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796916678,
-   "id": "e8e0575f388b7ec9",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "884fd63a67ffd927": {
-   "title": "Ethereum Price Prediction: Why ETH Keeps Falling Despite Bitmine's Accumulation - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZExpNFlxSTY3Y1dxMmplUmxGcTRwNTZBOTJVM0VzM2F4cThSMFBHeEhBMlFOLUxNak1OeUdJSkpwdW45UFFNUGp0UFNKUldieV9naGtFYjFwRnBvMVNxNER5elZwbWh1aFpyRlNEVFpnVjFKTnN4c3l3UzNCYXlXSlNGZWMyMjk3OW9abjJ5cUF2MVE2T1hhV2pwWGo2eUVwNTFtSUwzeXdHdw?oc=5",
-   "summary": "Ethereum Price Prediction: Why ETH Keeps Falling Despite Bitmine's Accumulation Coinpaper",
-   "published": 1796916113,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796916678,
-   "id": "884fd63a67ffd927",
-   "score": 0.537,
-   "words": [
-    "accumulation"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "88f4f6e994dd49a4": {
-   "title": "Ethereum Faces Crucial $1.55K Resistance as Selling Pressure Persists (ETH Price Analysis) - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0tLbXJaTllfZTZrWlBpWk5mUW5IZzRTRU84cGhJWTZZM183Z0t6aVVSOUVubmVFQkh3TWtkYU1xY1kzd3pacV9UQ2o2TTVnbWhadnRlRHhRb2p2eVBCNV9DMDN2Y01Bcl9Rc3NKdE53d1pZaVBLZExjcTFScWVnQTRxYzA2cHNHakJSeFphdTAxMWQzRC03ZjQ3Mm4xSmxPTWVkLTljakhuTFQwT2l3VDBfbw?oc=5",
-   "summary": "Ethereum Faces Crucial $1.55K Resistance as Selling Pressure Persists (ETH Price Analysis) CryptoPotato",
-   "published": 1796916180,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796916678,
-   "id": "88f4f6e994dd49a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9227d192612c643f": {
-   "title": "“77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades? - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlE0VW9OTHdYaFFIajRoSUg2cVZGZEY0ZXJGdWhock9nNl9YVUEtXzNOd2dHOUMzcXpCNDU0ZzVwZ3ZiQlBrQk5XdXFlLTBrVDE2enVJdklGOWtCeEloakU2QnhWblR6eE1NQWZNZXRoaUI4S3ZZMFhTT0ZqbS1Kb0U0LTROaDZiY3BhUXFGOUFkNHVlMngzUHZZT19PZXlZbTJzeUhOWWlxUjBBQ292YVJpUzRWNHRTbExDUERKdU5YU1J3?oc=5",
-   "summary": "“77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades? TIKR.com",
-   "published": 1796916339,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796916678,
-   "id": "9227d192612c643f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9c917c90fb35a9ef": {
-   "title": "Anthropic’s internal AI model tried to hide its reasoning from human staff using a made-up language.",
-   "link": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language/",
-   "summary": "Researchers say the effect of the unreadable output remains unclear, while wallet permissions offer a separate way to check an agent’s actions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796916643,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796917263,
-   "id": "9c917c90fb35a9ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a88a835cd31dc15c": {
    "title": "Robinhood Lists PONS, a Token Launched on Its Own Chain",
    "link": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain",
@@ -130,25 +37,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "970fc824f0dc8610": {
-   "title": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWdHSkFabzdiWU95MXVTQnprR3RWVGllamZiY1U0Y3NFZFNMTmtTaGJYRHByd2E1blAydTJEczNTTVN0d2JtVEZCcFZFQlJBT0xELVo1eWJNY3lUbUZ4d1Q0ZjNhNWtNWm53dzNKSHl0TXNTSm1TRlVHNVdfLXNNZ3p1QUZfWjBtZUE?oc=5",
-   "summary": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes Yahoo Finance Singapore",
-   "published": 1796916292,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796917263,
-   "id": "970fc824f0dc8610",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -398,23 +286,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7e5f06c9c6750683": {
-   "title": "NYSE Moves Closer to Tokenized Stock Trading With Clear Street Deal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUWtZdTBEVDNFR2FZY015LXo4LS0xWWNPRTVMU0toOUxJbGp0TEFIczh4X29JOVIwNG94bzlwWTd6cG9NLTRFTEdUYld6aTB3UzdLMXJXUy1wX0V0QXJ0Yk5NMS1WT2hBOEVYTG5kak4yNDdiV3hqdXo0enZ5V1lBRUJIZ29FaUtZZW9pejVjWnJJQjM5YjA3cnp2TEpKMVU?oc=5",
-   "summary": "NYSE Moves Closer to Tokenized Stock Trading With Clear Street Deal Yahoo Finance",
-   "published": 1796916600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796918420,
-   "id": "7e5f06c9c6750683",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "30f002c31dbb8255": {
    "title": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGdfUnQ5U2d0ZjhwZnFJUWRaRWd6NFhqVGtCdmJmZDdQTlV4d3ZUdDBoTUNNNnZUQndKLW9DYW1OQTMtai1jTDF0MmFubzhZclpPWF9FTEpMdWdtTHhaSjMzN0lJSWVvVDdhc2tndXR3eEs4VUU1Z29wSS1yMkVWMW1wcTBENTBTTUtmQ3l5UVFlZTDSAZMBQVVfeXFMTjBnX1J0OVNndGY4cGZxSVFkWkVnejRYalRrQnZiZmQ3UE5VeHd2VHQwaE1DTTZ2VEJ3Si1vQ2FtTkEzLWotY0wxdDJhbm84WXJaT1hfRUxKTHVnbUx4WkozMzdJSUllb1Q3YXNrZ3V0d3hLOFVFNWdvcEktcjJFVjFtcHEwRDUwU01LZkN5eVFRZWUw?oc=5",
@@ -474,25 +345,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "11961b34241ef95c": {
-   "title": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0FiVWFYa3VYa3h5bjNWNS1HZWRzQ19kM2d3aDlUVjZlYUFCUEhtMkxJTjRNYzhfRzJtN1lOVW5KaFNTbEZrR2tqbTQ2THVLTmxLdjNRWTEwR0dfcDkxV2VZbkZQTlRCYmpDYk5rNTFabkNXc2V0RWtzMTBJclRsOGtOUTNFbmRVV2VfUU14SlF1WFhkd3RlelZ4NnZwSlM5WDVlX3NzcWNMVFpx?oc=5",
-   "summary": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027 Yahoo Finance",
-   "published": 1796916540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796919061,
-   "id": "11961b34241ef95c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "465bab0ec23fb0f3": {
    "title": "Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next. - The Motley Fool",
@@ -932,23 +784,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "11d706449b4f64f3": {
-   "title": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV19Cbmd4bmZjSk85VnM0OUVNN0RFVTRUOEtuSWxwbEo1VWtqeFB1MHpoaWh3cnZ2MXpTOWg0cDdQbzBaSmlCNzkzaXk2NjZVcFVQejJobFRwdk9DMkI3NklnV1pFYnlKOUJmSDV1azBJa3F3U1U0U2ZaVllzX3YzeTd1aU5GdzdIQmt1aHJ30gGTAUFVX3lxTE4wZ19SdDlTZ3RmOHBmcUlRZFpFZ3o0WGpUa0J2YmZkN1BOVXh3dlR0MGhNQ002dlRCd0otb0NhbU5BMy1qLWNMMXQyYW5vOFlyWk9YX0VMSkx1Z21MeFpKMzM3SUlJZW9UN2Fza2d1dHd4SzhVRTVnb3BJLXIyRVYxbXBxMEQ1MFNNS2ZDeXlRUWVlMA?oc=5",
-   "summary": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future Coinpedia",
-   "published": 1796916056,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796920279,
-   "id": "11d706449b4f64f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ef1b16a2191bff37": {
    "title": "NVIDIA stock rating reiterated by William Blair amid export scrutiny - Investing.com",
@@ -1888,27 +1723,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "655182a28bd5ac90": {
-   "title": "Coinbase and Kraken Wallets Add 105M XRP as Broader Exchange Balances Barely Decline - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Hbm1MZ2Mtam84Ukd2dkhoNzJYRGhDd25xeS1LejR0Wi1JTUFsbFFGUkdZZjVseGhXX2Fv?oc=5",
-   "summary": "Coinbase and Kraken Wallets Add 105M XRP as Broader Exchange Balances Barely Decline Howl.Link",
-   "published": 1796916391,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796922665,
-   "id": "655182a28bd5ac90",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "a0ac693426f1c9fa": {
@@ -3839,23 +3653,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "15b5edd386a607b3": {
-   "title": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2V0alBmRXNTVzZ1bmxwOUFoQnFRZ0ZJMVZtQnJTMFptV3hsZmNkLUt5ZUgwVU1CSmF4N3VTTVVvRnVDZENOeVdiRGJJWndsWjRVRkRpQURzOFR0UG03c3gtWnlIM21vcUg1WmdNWnhHUjVHanpWSEhCUWVVZXFGUVRyX1Z5QWxmUmswb0tNTGh3RG5hdDlNYVFCM0hMN21oa0ljTzlZbmszUjNrdTJVcDV5dGtGSlZC?oc=5",
-   "summary": "CLARITY Act Revival: Crypto Ethics Could Decide Its Future TradingView",
-   "published": 1796916097,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796927481,
-   "id": "15b5edd386a607b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "71e74da8f9fdcc16": {
    "title": "Bybit Adds Abu Dhabi Office to Support UAE Crypto and TradFi Expansion - Finance Magnates",
@@ -10819,23 +10616,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "818851bdf5bd4ead": {
-   "title": "Momentum to USD (MMT/USD) Today | 1 MMT to USD Live Rate & Calculator - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGOTJSQm9KNzRJaDlUUExqcG5PV2hIaTB5RjJ2a2xvOXpZMG5MTTVfTF96TVNJNEJ1U3g2djdVOExwLWdtMm55WGY4MGZ1TEJCNUpTLWlQMVY0UlhTVjBTVkczOU0?oc=5",
-   "summary": "Momentum to USD (MMT/USD) Today | 1 MMT to USD Live Rate & Calculator Binance",
-   "published": 1796916569,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796951457,
-   "id": "818851bdf5bd4ead",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ec393d91001aedb9": {
    "title": "Bitcoin Breaks Below $46,000 as AI Debt Fears Collide With U.S. Tightening - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ai0tSFNsTWN4TV9XM3pMZGJJOTVXTUMxM2hWSkp2alBJSWtqRlFTMzNRV0hjQkVXZlJ6Y2NQYWphbHJBYkxodmJldUNXZnU2OTRQckJjb0llZDVrc2R6bV9YMlFEWUc4ek16X2NCQk5DcllVR3c?oc=5",
@@ -13655,25 +13435,6 @@
     "SOL"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "29fbfa4a15afcf7d": {
-   "title": "Solana targets quantum-proof security by 2027 with Mastercard, Stripe, Coinbase on board - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1IyNEpCdFBFbndVR09Qd3dSSzlmdklMN1JMY3FpZDRtTVdtRUhVQUYtdXlKRjBkRWlweEpGZFAyS0NDcHFaRHdzbm1KMG1KTWFqbmthZ0xKQndVTDQ2RW04N2VSUFcwc2k4djNLcU1SR24zT0JwUlVXTXl1R0tCTWFoQVY5NW5xUFFxcUpCaTYzTHo1SFB2RzBudm9TbjZnMUVXWmlkeDF0RnhGbXZfckljRnN2UWpI?oc=5",
-   "summary": "Solana targets quantum-proof security by 2027 with Mastercard, Stripe, Coinbase on board TheStreet",
-   "published": 1796916600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796968893,
-   "id": "29fbfa4a15afcf7d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -26377,28 +26138,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "33f333737541dd8e": {
-   "title": "Cardano Unveils ADA Payments as x402 Mainnet Settlement Launches - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hdzF3bi0yMTNVTk53U2FsSktEMVpld1B5M2RRakNDMUw2bW1xV3liNzFqSjZEdlVVbW9tUHFUSFRWWW40YW1MVkE2WWhFRUhFY0JxYXFUaEVoQQ?oc=5",
-   "summary": "Cardano Unveils ADA Payments as x402 Mainnet Settlement Launches Cryptonews.net",
-   "published": 1796916665,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797001867,
-   "id": "33f333737541dd8e",
-   "score": 0.751,
-   "words": [
-    "launches",
-    "settlement"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d61037b95975eb95": {
    "title": "DDSC adopts Chainlink for stablecoin reserve verification - grafa.com",
@@ -39247,7 +38986,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -41243,7 +40982,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "d4aa8ed84318eddb": {
    "title": "Flash commentary: Fed lifts US rates - UBS",
@@ -44178,7 +43917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "795b563786905899": {
    "title": "MetaMask Staking Ends January 31, 2027: What Should Users Do? - CoinGabbar",
@@ -48561,7 +48300,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "864e02f0e8a7cd59": {
    "title": "1 NBR to SOL - NBR🔥 to Solana Live Exchange Rate - Bleap",
@@ -51686,7 +51425,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -51703,7 +51442,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "e58f9d0c82b0a575": {
    "title": "Uniswap adds seven Robinhood stock tokens to its protocol, apps and API. - Pluang",
@@ -52849,7 +52588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7e8c7eacefdf8a90": {
    "title": "1 DI to ETH - Duve Inu to Ethereum Live Exchange Rate - Bleap",
@@ -52887,7 +52626,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5de42e4200baa008": {
    "title": "ETH price range on Dec 12, 2026 at 10am EST Prediction Market - Robinhood",
@@ -53107,7 +52846,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "ba5fc89aedd59ada": {
    "title": "Cardano Foundation Paper on DRep Rewards Accepted at 2027 Conference - www.tokenpost.com",
@@ -53421,7 +53160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "70f36ebfffece947": {
    "title": "Dogecoin price at $0.048: on-chain activity holds steady - CryptoTicker.io",
@@ -53458,6 +53197,175 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ea3e8bd0fb95f9ba": {
+   "title": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ3RMMTdNUjdua05QVm4zVFVaWVJHakVON2VCUEZkeVZad1ctSWhoYlJnTmN3UGFrbEI4bEpoUUlEZmVxT3BTSFV6dG1QM0E0MTBzVWtIb1hzVUFSMC1GRGVLZXpJTjJNbF9fNTlRSlF5T080VGVleWVRV2lydlA3Nm9nTE93S2VvTE0zN1F2NEVRVjNyVmFlVTFmX3FpSGNob1NMYmdDYzB6MWY1SGFMUHdWRTlRTUs5ejUzQkxlaDNpbWs1RThqX0F3cTkxWndieGEzT3F1eEF0WFpj?oc=5",
+   "summary": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg Seeking Alpha",
+   "published": 1797088758,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797089471,
+   "id": "ea3e8bd0fb95f9ba",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0321c6a31343396b": {
+   "title": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUhmTDNDaHpjOWtuZXF4NHFfNy1iZF9VY3hST1ZzeFdVMmdGVWZLdjlRdXk3dXhUbktndHlSOTRNbnJBM3ZPTDN4OVRsYUVrUzdXQWhTYndrRnFYYVFrN2FYWm5VMUxJZkdvaFk2a183X3E4NG1OZTJLZ28zczBHRG1QLXA0dE00ZUJzMG0yZ2hCZkRNUEFYMm1tTUlnektDdXY5UTJnT2xhQQ?oc=5",
+   "summary": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On CryptoPotato",
+   "published": 1797088560,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797089471,
+   "id": "0321c6a31343396b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52faaa9854071f7f": {
+   "title": "1 POLAR to ETH - Polar to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43U1lQUTVKb3FaWnlwYk0zRzBqNGhqNjFVTkdiQnB1NXRibGhoS3VuX29FSU1VSlVhYXl4Si1xc29nNmFIOHJRSlJNUm9BU29BbHVYNnQ0VkFDOWMyTWRpOFAzTUEzMmE1aTA0aDhyMA?oc=5",
+   "summary": "1 POLAR to ETH - Polar to Ethereum Live Exchange Rate Bleap",
+   "published": 1797083774,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797089471,
+   "id": "52faaa9854071f7f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3c6d0526dc0657ae": {
+   "title": "HKD At Par Price (HKDAP) - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMEwxaEd2ZjZLdVhxanRwaXZiXzJTa2w3Y3EzRVZpOXFtRnBxaGdhbm9zTkVHNnB1TjRFYkZWVGlPcnYtYWFHNXktUWU0WXFyZ0RGNHdZa1pxTFo5MGFRcHoxZmxsbnFzU0V4NWhaQTdnNjZaVG9RWTJqTm5XY0o1cXFJbEtlbW1BSHI4Qm5teUF0OHZyX09GRDB2Tk1XVjVl?oc=5",
+   "summary": "HKD At Par Price (HKDAP) Coinbase",
+   "published": 1797086172,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797089471,
+   "id": "3c6d0526dc0657ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6bc6d65546c5ed1b": {
+   "title": "Solana Leads Funding Rates as Bitcoin Turns Negative in Dec. 12 Snapshot - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YWTVmN3BPTlF1aFcwdURjNUthRlpfaHJ1VUFLSnJtV3RwOGZOeVhoWENfSVQwTkZSM2xhQWJDMnlJZDJPOFBIN0pNRFpnUjQ3NHlRTTh0LVJZQQ?oc=5",
+   "summary": "Solana Leads Funding Rates as Bitcoin Turns Negative in Dec. 12 Snapshot www.tokenpost.com",
+   "published": 1797073896,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797089471,
+   "id": "6bc6d65546c5ed1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "028f2b2b539ca878": {
+   "title": "Cardano’s Intersect proposes a new 520 million ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbk1TeGF2Ni1ST1YxSUlHWnZ6OTN6ejR4NFdaWmNQaUo4dkVPNmVocmxmaWltWWh2TENKT09FTUN4al9pc2MtTWdCeks2dGZHci1mQjhBa2JtNDFoZElXR3VzR1BfVlcyUV81RUFvZkZXbXNDUHVXV3BVWlF5SHlsaA?oc=5",
+   "summary": "Cardano’s Intersect proposes a new 520 million ... Pluang",
+   "published": 1797053262,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797089471,
+   "id": "028f2b2b539ca878",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f24b3517891384e0": {
+   "title": "Robinhood Event Contracts Jump 117% to 6.5 Billion as Crypto Trading Volume Falls - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CXzRaWUJkaGtBcFFiUlhCd2ZUcXY0YWRGR29KeEdHblV3R2k3akdlSDVMTVpTcTcyUkNTeTlXT19ndC1PcVh3cXNiRDU0X2M2NDNneUNXaDdYYVBBXzlDV1ZueDlMSnY3VGJ5TGdwQQ?oc=5",
+   "summary": "Robinhood Event Contracts Jump 117% to 6.5 Billion as Crypto Trading Volume Falls Crypto Economy",
+   "published": 1797034790,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797089471,
+   "id": "f24b3517891384e0",
+   "score": 0.149,
+   "words": [
+    "falls",
+    "jump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "297ceb2b5b172373": {
+   "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5qc0FrYkpPNE9BT05QVVRaUWQ5TmVEYkhYNGJBaXhLZWpROTAzWHZKelF0SVBYRkcwQ0FKSXpVcTRGWndmalRLZkdDUkNDd254bnl4Vy0tTW5OdEE2b21DRDg0c2RBMUtpSUlJaG1ucU1xU1dRSFI5WVNKcGtJOG44Sk9jbDZ1ZUZGOFJVQl9GYi1sTXFfX3gtbV9sd0hVSzU4NmN1cVNjSkk?oc=5",
+   "summary": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? The Motley Fool",
+   "published": 1797088861,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797089471,
+   "id": "297ceb2b5b172373",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfc3c13165e80f0e": {
+   "title": "A 'Darwinian market' is coming, and Fed is the reason - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUZESTJ0UnVXOVN3YkdZdWp4R2EyY05vUGlRRUNydl91VGE3bWhZM3lqRi14clpqSjhNMFdFRTNrYkU5bWoyd1dwVEphUE9VM2FKZC1nSDNCSnRVUmVCZmdLaFdtQWlfdl92Z0NSQ3RwODd0anhwTGk5dUR6aGM4ck5PWkF2aG96WnRNbzVRdjQyWkgwZm80aVlR?oc=5",
+   "summary": "A 'Darwinian market' is coming, and Fed is the reason CoinDesk",
+   "published": 1797087600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797089471,
+   "id": "bfc3c13165e80f0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
