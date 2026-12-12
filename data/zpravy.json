@@ -1,85 +1,5 @@
 {
  "articles": {
-  "35505b66977396ea": {
-   "title": "Tectonic Winds Down, Sets January Repayment Deadline",
-   "link": "https://thedefiant.io/news/defi/tectonic-winds-down-sets-january-repayment-deadline",
-   "summary": "The Cronos lender stopped new TONIC rewards and unlocked staked tokens. Some suppliers may have to wait for loans to be repaid before they can withdraw in full.",
-   "published": 1796875778,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796875861,
-   "id": "35505b66977396ea",
-   "score": -0.149,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "366a014d69a7bf32": {
-   "title": "Bitcoin Falls Back Below $50,000 After Fed Rate Hike - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVd5SjVjRVJXMG5tV1k1NWlBOXJ5bW94eGdQN3B6UU9Ecnp1TUtzdS1KN2lfckRvMVlEcG5Hd0UzV2hWU01UdVFoS1cwVHJBTEkwVmhibFJ5UkVqVk43azhINmFMZXRyamlDbDR3MkVGUjgzQjZHQzQycGZxZnVlQURaMy1DeFNsbXM0THZvVmxhcWhBV2pnMWVn?oc=5",
-   "summary": "Bitcoin Falls Back Below $50,000 After Fed Rate Hike Moomoo",
-   "published": 1796875700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796875861,
-   "id": "366a014d69a7bf32",
-   "score": -0.947,
-   "words": [
-    "falls",
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "83801f7672f13c1e": {
-   "title": "Bitcoin ETFs see $632 million inflow surge as investors buy the dip - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcHRJQzVtVEgxMklBdzNmR2tCQ2F4ajV1MzFZYUwzdjlKUXBmRl91OGdKSl8wRUgzQ09hMHdzM1FDVThjMVppSjhPUkJuZTBId3JONjM4WTMxQzBpTWFab256OURJbDhiNDQyU25qNXJqeDRibm5EMkR2dnY5VnN3Z2VfUHVoNkJWWWo4SFlrd3JxLVJhOGwxOHd3?oc=5",
-   "summary": "Bitcoin ETFs see $632 million inflow surge as investors buy the dip Crypto Briefing",
-   "published": 1796875599,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796875861,
-   "id": "83801f7672f13c1e",
-   "score": 0.96,
-   "words": [
-    "inflow",
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fecf5dec86f812f0": {
-   "title": "Nvidia Stock Will Slide Below Post-Jensen Huang Exit Lows? Crypto Bettors Are Wagering This Outcome - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOVBWZ0htN3BwRnlxRjRORVBkczdiVDIySi1WeDdIMWoxVkxJZFJXUm52WkJKbFJlLUdMRHZ6YVg3TnVSX2ktdG1ZYm1vamZXRW9EaEJ6WklHY2hFSXV6N0NlNGVuTDZCemxKT0NKQXh6akI1bnZpaExuWEozQ1N6NUdIdzRtTjlsYmxRTldtUW5rSU8ybVNPQmlObl8xVjJlQzdDUHQ3MGJTX2t0OVVJbUZpYW9wRElFQUdpWWtkMktma1ByU2dhSUFrcDh3Nkh4RVExR05QdDRWaUhaOFJNWHZZUVZPWGJIZVQwcXBEbDU4UHNfYnZRcQ?oc=5",
-   "summary": "Nvidia Stock Will Slide Below Post-Jensen Huang Exit Lows? Crypto Bettors Are Wagering This Outcome Benzinga",
-   "published": 1796875624,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796875861,
-   "id": "fecf5dec86f812f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6761863895058941": {
    "title": "SEC Could Let Investors Trade Stocks From Their Own Crypto Wallets",
    "link": "https://bitcoinist.com/sec-self-custodial-wallets/",
@@ -144,25 +64,6 @@
    "kind": "krypto",
    "first_seen": 1796877659,
    "id": "e8041f8b67f6c29f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a74a952fb64ad65": {
-   "title": "Ethereum to Overhaul Cryptographic Foundation in 2027; Vitalik Buterin Signals SHA3-384 Shift Toward a \"100-Year-Unchanging\" Design - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JMmF6WUVycFZsTnJ0NVdPeFhHXzFuQk5pbFZQSk02NjJjRzA0aXBMRVhGcUFHdjNtTkY2S1NJQXR0dXUxcnZoVUtLZWI1cVFBT3ota1RkZE8yVS1JcVBPSkI3UlJoTEUwdDN2MlpwenFjRUU5Q1E?oc=5",
-   "summary": "Ethereum to Overhaul Cryptographic Foundation in 2027; Vitalik Buterin Signals SHA3-384 Shift Toward a \"100-Year-Unchanging\" Design BigGo Finance",
-   "published": 1796875500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796877659,
-   "id": "2a74a952fb64ad65",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -40086,7 +39987,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f4f1976a8a5dee94": {
    "title": "Crypto Price Analysis Dec-11: ETH, XRP, ADA, BNB, and HYPE - CryptoPotato",
@@ -41293,7 +41194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "44b967dd905ba706": {
    "title": "XRP vs. Quant: Who Will Power the Next Generation of US Banking Payments? - Coinpaper",
@@ -43457,7 +43358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2a761a0ac6b4e3c6": {
    "title": "Crypto Price Analysis Dec-11: ETH, XRP, ADA, BNB, and HYPE - CryptoRank",
@@ -55355,7 +55256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fa1e10d348038677": {
    "title": "1 APE to XRP - Ape to Ripple Live Exchange Rate - Bleap",
@@ -55374,7 +55275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "27ce60010ea988e1": {
    "title": "1 AXL to XRP - Axelar to Ripple Live Exchange Rate - Bleap",
@@ -55393,7 +55294,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ab5f7747a754edbc": {
    "title": "1 BALD BET to XRP - Tesla Hair Bet to Ripple Live Exchange Rate - Bleap",
@@ -55774,6 +55675,63 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "1130dc0817633488": {
+   "title": "Ethereum Prioritizes Quantum Security, Hegotá 2027 - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVGljekZmVG5mdm4weUkyNXRrTVE3VENVdHdVYkxZaEptSENhTUViOWwyb09fVWJWQkdINzl5N25ycDlHYkdVQnpGZXVscklvZTBmcnM0RFhpTVZOM1hNbHNHQ1hVbmtRaGNtQzNZdkdWeWd2Sk95a0VaZ2ZKNGxBd28xWFlvVElDaDNtMktrNGVBdw?oc=5",
+   "summary": "Ethereum Prioritizes Quantum Security, Hegotá 2027 Briefs Finance",
+   "published": 1797048000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797048663,
+   "id": "1130dc0817633488",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4be65702fc747ad5": {
+   "title": "1 ETH to FROG - Ethereum to FROGCOIN Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iNXktd3VjSm1uWUZmY3RZbUQ3Qlh0azVHWHU2ZnBZZXlrLTZ5aFdlUFlkaWo0TDV6MHZRamZWUzMzRS1uWmVEcG9OZnR4MGR5MTN6dEtSUEs4aktjRUt2SXpNOXdWaW8?oc=5",
+   "summary": "1 ETH to FROG - Ethereum to FROGCOIN Live Exchange Rate Bleap",
+   "published": 1797046269,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797048663,
+   "id": "4be65702fc747ad5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4804b3623522dfaa": {
+   "title": "1 ETH to SCHROQ - Ethereum to SCHROQ Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UFVnMEtpTUhsS2pkeFp5VW4wTnlMaXpxcWNPQ0UwTGcyXzFsRFpWZURZYTliY0tqVXFxa3pIa2FJdjQzN24teVdmVllqSUhfeE1CbVhWMnR6UndhRFE?oc=5",
+   "summary": "1 ETH to SCHROQ - Ethereum to SCHROQ Live Exchange Rate Bleap",
+   "published": 1797046600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797048663,
+   "id": "4804b3623522dfaa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
