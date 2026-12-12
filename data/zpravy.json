@@ -235,25 +235,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1507d5509c98ecea": {
-   "title": "Bitcoin Bear Benjamin Cowen Turns Buyer After 67% Slide, Says $40K Is 'Good Enough' - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VOE1zUE1YMW9SOEZtNl9fQzYxZmMwa2FnMEZpcU9JSGxlZWR6MEF1Y1RoeXVXTjNLUEFKUjZveHE2MkFuT29vSUZHVjE4SHBXbHYwNlhOTHp5SFVRNk1GY1YyMURHdHRIMmZCbUVwcVJjLWpRbFE?oc=5",
-   "summary": "Bitcoin Bear Benjamin Cowen Turns Buyer After 67% Slide, Says $40K Is 'Good Enough' BigGo Finance",
-   "published": 1796883960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796887265,
-   "id": "1507d5509c98ecea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fbae10b52d85d83c": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 support is in play as Binance derivatives lean long but momentum stays weak - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVl6cmllWnJIdGRBWXJyVnZHSTc1R01leFBSb0d3WTR5Vmh3UUxud3FsNnIwV19fa2k1MkFqLXRPOWZ5ei1QQ0N1YWpyWmFrbDhlUmFERGVMcER2OXpvMFJnR2FHWVZPc2FPLVR4U3dQcHRoNnJtMVhlM0xxbmpHbkFjYi0xUW5JRWJYcEZR?oc=5",
@@ -15768,23 +15749,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ba7a00f744cbeed2": {
-   "title": "Buffalo vs Green Bay: 2nd Half Total - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwV09fV1JWTEJHa0RoUFM2ZTZmOHdGMWxVYXdtRnp5ZnZCdDZ1T2xTd3F2dXR4N3YzYklqSzdoZmFpUlZKRkExdWlDNV9BUm95LVM0ZXo1OHVWdzVjR182MkpqbXEyQVhpVU1rTkxhMzNOLWw3aE1J?oc=5",
-   "summary": "Buffalo vs Green Bay: 2nd Half Total Coinbase",
-   "published": 1796883857,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796928662,
-   "id": "ba7a00f744cbeed2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c1ae98b22966e37c": {
    "title": "FDIC approves final rule allowing banks to issue stablecoins under GENIUS Act - Crypto Briefing",
@@ -31716,7 +31680,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f187c2a46e9ad647": {
    "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets - Reuters",
@@ -32770,7 +32734,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5437e1ce14d6cc34": {
    "title": "Bank of England Aims to Accept Digital Gilt as Collateral",
@@ -52863,7 +52827,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c5c4152de0e54238": {
    "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
@@ -54934,6 +54898,118 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "22f3ba012143b820": {
+   "title": "Hylo offers 10% bounty after exploit burns 9.86M hyUSD - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GRmxtYzRmRDd0bnFTOFlxSXdWWnBoLVlic2ZIZnU2d3JTV0phTUJvb2NGTVVZNEp5TXlIc29QRzVRSURGM0R6b1VBWW5LcThwOWVMVkt4TVRLbG5qZjJ0TTZLaTZEU2swcjliVFowaw?oc=5",
+   "summary": "Hylo offers 10% bounty after exploit burns 9.86M hyUSD Crypto News",
+   "published": 1797056400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797057081,
+   "id": "22f3ba012143b820",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "590886c0bddf7472": {
+   "title": "Solana price forecast: Largely sideways with short-term firmness in focus - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0piLW8xZVFBczZqcEg3Rm5nSWp0NnVVeGstTkl6TkpDR2xHUzFKRkNnOUU0UmVBRGZQVkptVzV6MThha3J6Qm9CNEVoT2pSVkszQmd1SWZBdS1BR2k4VFlxY2VsTF9zMk9ENWFhS3pFWWVPNmVCREVpYjd1N3FIVlFwSlBQT0lNMXVab3R2OW03VkUwTG5yeDRHYVdvUQ?oc=5",
+   "summary": "Solana price forecast: Largely sideways with short-term firmness in focus Traders Union",
+   "published": 1797056428,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797057081,
+   "id": "590886c0bddf7472",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff9d9fca351ddee5": {
+   "title": "Fed Reserve Management Purchases Restart at $10 Billion in Bills - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3lIWnhUTGlLbzE5R3RsNGFRMkxXSy1RZlhIODVpekthdmJxblBPRHRMVHpXOW9jTkRVOWlEb2xTQXpEZklLTXRoczBoTV9CVnNmMmY5YTQ1ZmxZLWVSZGJycHVsbFVRUUlOeWR4MVlYZlhfZ1UxWTUxUkpVSVVwNUp6R1pBRmhVdk9ZcWJ0dmk?oc=5",
+   "summary": "Fed Reserve Management Purchases Restart at $10 Billion in Bills CoinGabbar",
+   "published": 1797056100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797057081,
+   "id": "ff9d9fca351ddee5",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f696cb7993a443f3": {
+   "title": "Analyst Reveals 3 Altcoins to Avoid Buying? BNB, TAO and ZEC at Risk - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQW85MllyaGFaMVV5YXk3TXBLekdPNlp5Nkk1ZUNxY2EySHV0X2U1VlNBT2F0TVl3U2Z0OF9LN0l6cnVVc2xjdFpMcW5ncTRCcUdERWpmdjlUTzFHQ01sT0xJbER1THpkdzJac3FwSllWTGNiVVl6QjlNOU8weml6RjRwam81SlpsMm1MVlZDd00yVktXUHZhVw?oc=5",
+   "summary": "Analyst Reveals 3 Altcoins to Avoid Buying? BNB, TAO and ZEC at Risk CoinGabbar",
+   "published": 1797052020,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797057081,
+   "id": "f696cb7993a443f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "942f05f80f0f6746": {
+   "title": "THORChain proposal would let node operators screen wallets for illicit funds - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTl3UVdmei1YS1hycjRIX0ZWOS1QWDVhZzBTMktHRXJfR0llT2luQUdjRkFrb2t5U2hvbkdMMjZzWXcwM1duanZNZmN4NV9jVFZhVVVqU29QQjdmcVE1Y1pGNlZjUUxza2MySkJvbmFZNS1SdXlKc0RQaV8wYk9wLXQyWThiaVR5ZURkQmh4X2R3TjUtVGxMblVGLXpnVHI3aU43ZEFn?oc=5",
+   "summary": "THORChain proposal would let node operators screen wallets for illicit funds PrimeXBT",
+   "published": 1796990535,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797057081,
+   "id": "942f05f80f0f6746",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b48b7262fbc1a22c": {
+   "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQVdCVzkyZzRWai1vR1d0WUx5QUtubGZCcC1naDAtWWhFZzBhLVBMbU9hYlZXUE9GTnFrLVlJMmk3TG9RaVdacmdNb0R1NHI2SW5ySTVtWEs2SkxVcjl0SnFnWnQ1dDNCdGhTWTFEelA0UmpidUpHVFV5bGt0amlPWnM5UUgwaGs0ck5yVGc3LW5JNVQtOF9iazhKaXc0R0g3dl80aERubGtaV2E3M0dSVTdqRC1RMHJJNl9FUURhTUdlUTBKVzQ0Q1JIdm9USzV5Q2ZGMGtqUVdtTGJfN3NtT2xGcWJ6Q3VOb3cxRDNJaWViS1AtdnduSmZVNGNSWGQt?oc=5",
+   "summary": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts TradingView",
+   "published": 1797042600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797057081,
+   "id": "b48b7262fbc1a22c",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
