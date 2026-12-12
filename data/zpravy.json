@@ -1,24 +1,5 @@
 {
  "articles": {
-  "998a045fc5401c67": {
-   "title": "When private keys are no longer the ultimate proof of asset ownership, how does Solana reshape on-chain security? - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZMXd4bDV4elMtQ3Y4Q3NEcEtnRDhaLWczX3M2Z3hWMkVYLTd6VWRiaXYxT2xBa2d6NFpNREFjeE1RaW85RGFjTXJ2dUZMcVVELTNqeVNuc05sWlcxTWVfVWFlVVUwczJLeElCakxpZm91OGFpeGQzYUloai0tUQ?oc=5",
-   "summary": "When private keys are no longer the ultimate proof of asset ownership, how does Solana reshape on-chain security? 深潮TechFlow",
-   "published": 1796874246,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796874659,
-   "id": "998a045fc5401c67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "91de7032e632cd61": {
    "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHhXSVBMd1JrNzJ1NXRWdVZnTVRDMk1sYXNxYXVYaDB2Q1JjLVd2V1NPbkh0Z1RjQ1UtY0lFV0RSbGFaQjZ1cXhNUGpSTkpxVmpvejhoamlDcW1mMHI4aERXOGZhYTVtLXBHTVJoaHRZbGhLUVZJdHpjbE1UOU1uejBxMA?oc=5",
@@ -118,23 +99,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "39b7f9b2e651d1de": {
-   "title": "Three Fed rate hikes in 2027 is 'a bit excessive', says former Dallas Fed President - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWlSUVRxWkp6M29aaE5MQ2llSnZZTWN1YkxzRnAwczdoUkw3dUwyUHk0eWlfOHdRSHVzSFZLcFBZenJROVo4ckhiTmxPQXd6VElnclk3d292YlYyeWdMS0xGN2xmQTFPVFhPbnFhUDYxU2pVUGdpZGVxM2xONnhTTi1UZW44RUtvT1c5ck9pSWxDTVhNeFZNcVpVT3lCcEZZbGNhSjhLUTFrbnplb0VF?oc=5",
-   "summary": "Three Fed rate hikes in 2027 is 'a bit excessive', says former Dallas Fed President CNBC",
-   "published": 1796874434,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796875861,
-   "id": "39b7f9b2e651d1de",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6761863895058941": {
    "title": "SEC Could Let Investors Trade Stocks From Their Own Crypto Wallets",
    "link": "https://bitcoinist.com/sec-self-custodial-wallets/",
@@ -151,23 +115,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "45f889c378a79968": {
-   "title": "OCC Chief Says Agency Is Rebuilding Trust as Democratic Oversight Looms - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtVjVKclpHWHNORFdXN1BXQ0JaM3hNYVBGWm5sdk8yelpyZDhFYXQxOWVzUGRER3FpcmM3Q2pfSURJMUpQemxaR0lIU3RQMEZXUnpUbTVBNVZrZmc?oc=5",
-   "summary": "OCC Chief Says Agency Is Rebuilding Trust as Democratic Oversight Looms www.tokenpost.com",
-   "published": 1796874540,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796876461,
-   "id": "45f889c378a79968",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1142,25 +1089,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d5aa7aa60a065f52": {
-   "title": "Solana Switches Consensus Engine in About 1 Second; Anza CEO Says Protocol Versions Are Released Monthly - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd1d3d0lOUC1ZU1plV25IRW1yRmxCREEzcGwyczhrOWl1Q29UZVJhTnVkUTkwUDUzX1BlNkRCcmhvaE9qNjFua284SEJqTDFsYzUxVWN6bnJnWl9rMnF3eGJxcktZMmVYSGJRdzZRdnZwYUtiT2hNSzZueGgwS1docDA5NG9VOWYwcENsVGdNS2p3NTNyYXl5VXVvSHFsWnJ1YlktX0l4VUVDZ1N1ejdNVVFyQi1ZRFVfTzBrVTRGOUtHN2J0ZU9NRkY0LVZCS1B1andMRUJYUFhhbDRscnR0c1NhRGY0SkZ4SjlXR25POUdjaVBQZnc4TThR?oc=5",
-   "summary": "Solana Switches Consensus Engine in About 1 Second; Anza CEO Says Protocol Versions Are Released Monthly TradingView",
-   "published": 1796874600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796883655,
-   "id": "d5aa7aa60a065f52",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -5000,23 +4928,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "637c2607c268a627": {
-   "title": "Crypto cleared for $11 trillion in 401(k) plans - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnRqTmx0dXVJbnl5WU1ucWc3eGFpcW5lSHNEc21DOFhwZEx2SnpwWXpYVEE4dU14SnRBX0J3Z3RrVlF1bGdfZkVaYkloT0k0d3dEWkNwbzdLVml3N3ppRFJDWFZkSmN4ajNFYVFtUWk2TkxhaFlqR3JnMkF0TFJOTA?oc=5",
-   "summary": "Crypto cleared for $11 trillion in 401(k) plans CoinDesk",
-   "published": 1796874393,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796901056,
-   "id": "637c2607c268a627",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "08f2a8c16dbbaea9": {
    "title": "Coinbase, Tether and Ledger Sign On to Help Move Solana to Quantum-Safe Cryptography - Unchained - Howl.Link",
@@ -28710,7 +28621,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "a4f2af06b6b9943b": {
    "title": "Ethereum L2 Fhenix Temporarily Takes Platform Offline After Malicious Ciphertext Incident - TradingView",
@@ -31237,7 +31148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "c2d3c2d41d5e6749": {
    "title": "How Risky Is Nvidia Stock Right Now? - The Motley Fool",
@@ -34261,7 +34172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "c197bd6cbc3ccea6": {
    "title": "XRP’s Price Hinges On The FED & a Stronger Yen - DailyCoin",
@@ -36041,7 +35952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "e38d6d556364bd4f": {
    "title": "Nvidia's role as AI cash daddy is in doubt - Axios",
@@ -39616,7 +39527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "3ca2589ed7a2dc6d": {
    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -39735,7 +39646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a827bda6b3e7be35": {
    "title": "Ethereum's Glamsterdam Upgrade Locked In for Mainnet on January 26, 2027; Hegotá Shifts Core Focus to Quantum-Resistant Keys - BigGo Finance",
@@ -44094,7 +44005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "a5abd63fe612f676": {
    "title": "What's behind Litecoin's latest 5.4% price surge? - Traders Union",
@@ -44450,7 +44361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "13185ad0d917dc4f": {
    "title": "Tacit Token Price, TAC Price, Live Charts, and Marketcap - Coinbase",
@@ -44982,7 +44893,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "b567988bbf0da2ec": {
    "title": "Chainlink's Nazarov Says Quantum Panic Has It Backwards: Banks, Not Blockchains, Will Break First - BigGo Finance",
@@ -47776,7 +47687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "ac261d2c523e4594": {
    "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers - The New York Times",
@@ -49355,7 +49266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2ca590f84d4002b7": {
    "title": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? - The Globe and Mail",
@@ -49563,7 +49474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "270b8c4536a72e6a": {
    "title": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip - PrimeXBT",
@@ -50691,7 +50602,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aae0d156a72f1d6b": {
    "title": "Convert 0.1 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -51282,7 +51193,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e04a460027524415": {
    "title": "US lawmaker moves to block CFTC’s prediction market framework",
@@ -53922,7 +53833,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 10
   },
   "ae33724cc8952eb4": {
    "title": "3 Reasons Why Chainlink Could Rally By 40% - CryptoRank",
@@ -54463,7 +54374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4f16cf0ee5c484fd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - NewsBreak: Local News & Alerts",
@@ -55788,6 +55699,106 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e697e60f8d977960": {
+   "title": "Coinbase Shifts Custodial Bitcoin to New Wallets - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSUxrcHp6V0pwUmhzWXMtaEhJUXZkSVg4VnBVQXBya0VyNnZ2bjYxRmFENWtxSDVVS0JBejZvSXpiT2oyQkVOLTROTkxJQnc4SkJvS3BwbkdkSTIwOHdMQzJBaWJEQjZOOURDMXRqd2tTdURFYUFUdFVVcDdrbmFsUERpaUJyeUdOd1lmR1c4dEkxUQ?oc=5",
+   "summary": "Coinbase Shifts Custodial Bitcoin to New Wallets Briefs Finance",
+   "published": 1797047160,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797047461,
+   "id": "e697e60f8d977960",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4028086b7f25d576": {
+   "title": "Ethereum, Solana or Avalanche: Which Could Benefit Most From Asset Tokenization in 2027? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU1JmT2hZbzNwSE5XU1BiZ21Mc3A3SGpUdUljYmpIc2tRSExnWExSLUhDb2phWVdxWEx3NHRZRTRKbWthWUswTThqYkU1dUU4UUl5QmFXemNSZUxiR2F4U1dGa3VyX0E4Y1RIeUJGblZNU2RXRzlNcnNwQ1JPdFhxMjZzakJHT0NVLVF2UWpSV25YWVUtZURXMkRMenBKdnc2TWVwNndvNVFSSGpBTll4LWVUYjhvenJJWmZTcndBVG1hbUxycFJOY25aSHBKeWlySFEzMnVTNlRoZGItbDFySVhVQWp4RzgtLUF6Q0I0NUxROV9jQzVnalBpNktTZw?oc=5",
+   "summary": "Ethereum, Solana or Avalanche: Which Could Benefit Most From Asset Tokenization in 2027? The Globe and Mail",
+   "published": 1797044543,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797047461,
+   "id": "4028086b7f25d576",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "89395d9abf2e403f": {
+   "title": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YZ1k1LTgySzl1TndjMGJpZ2N2NmV1TktOQXJ1YXlRdkNnRWRpbno1aEZRTXZYR1FaT2JVS2dTaDhVMldGSEktemw5cVhWeWwyaVVwRWJB?oc=5",
+   "summary": "XRP XRP (XRP-BTC) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1797020466,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797047461,
+   "id": "89395d9abf2e403f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "37d457d2153cda48": {
+   "title": "AI Bitcoin Cryptography: Gates Warns as Armstrong Pushes Upgrades - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlhndDJSZXo4YUpKWnFZUkhpY1RGM1IyWC10NlNQUGJoWTlVTlVQQ1RlMTJYUE5scHZlNE8xbDFKcFpUczIxcVhYUWp4QkU1cXB5Qmk0RlJhSFZEdjB4cWQzQmY2Rk9jT2lpU01UYkJGb2U3TVdCQ21DM1I2MTJSSlJNT0czU3RIVi1OWk5EbzI?oc=5",
+   "summary": "AI Bitcoin Cryptography: Gates Warns as Armstrong Pushes Upgrades CoinGabbar",
+   "published": 1797046200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797047461,
+   "id": "37d457d2153cda48",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5840d53f452d93b0": {
+   "title": "Equities fall again on inflation, interest rate fears - Courthouse News Service",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSWZCQ18xY2Q2VlB5bGZDNTVBRWNzOHNuTGd2UEw2WGlzWnQ1TUdoZTVURUZVaWNHVWE4U1dzaFdWLWNRUFpJVG5QM1B5STU1UlFvVVU2Q05NWUtKQ3JpS2dtd25zbjdFOWpRVTB5eHNlNDBja2pqTU44eXF3ZTZ2ZmlxS2syRGZ6N3A0?oc=5",
+   "summary": "Equities fall again on inflation, interest rate fears Courthouse News Service",
+   "published": 1797025287,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797047461,
+   "id": "5840d53f452d93b0",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
