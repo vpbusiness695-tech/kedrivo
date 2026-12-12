@@ -1,88 +1,5 @@
 {
  "articles": {
-  "e4a02753e6349f9b": {
-   "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
-   "published": 1796902456,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796902870,
-   "id": "e4a02753e6349f9b",
-   "score": -0.772,
-   "words": [
-    "hawkish",
-    "loses",
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "00da8c66030b0a8b": {
-   "title": "IBC Eureka Bridge Paused After Ethereum Security Warning - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFQzai11bHVGQ0prci1pal9mNkU5LWN5aXNCTmNQU0lsNGdnaUR4akNFSE1ta3Z5eENmQl9Lb0xSV01fTVNwTmVTMTMyQzk0UHNzWk9DN0VqdkxLemlvLUVwdXhOR09KaWhNMGVLN0xURXQ4YWVLbG9BbkxwZUl3dUs1VjhJZzFnb2VhQllRMFRjTldKZHIw?oc=5",
-   "summary": "IBC Eureka Bridge Paused After Ethereum Security Warning The Defiant",
-   "published": 1796902291,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796902870,
-   "id": "00da8c66030b0a8b",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3ef5167d333814e7": {
-   "title": "XRP’s $333 Price Chart Gets Airtime: Here’s The Real Test - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeE8wSnZjbmFYME15NTg3aW1uSHJZQWZjMXhRYzk3YWU3cmdqb3BZR1A4c1BYOHpoSmRRS1JXMlZOOHhRLXE0U3hFUzYyOTI5by1GRHZYRzlzeHU4UVV3eGNubVkxUjI1Z2RmcHdjYXFjN1NGWGVxT08tS0NUUHVCcE13?oc=5",
-   "summary": "XRP’s $333 Price Chart Gets Airtime: Here’s The Real Test DailyCoin",
-   "published": 1796902380,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796902870,
-   "id": "3ef5167d333814e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03685eb8af853c47": {
-   "title": "Chainlink Explained: How LINK and Oracles Work - IG",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qWTRmcV9FdUEyWmp6VTR1VVgyU0lHUjVzblJ6ZVJJeXF1cUM2LWpab3pvRnprc09YdXhqLU1QSEZIaTVtRjNiZ3hORnpRRmVKX09kSU5NYw?oc=5",
-   "summary": "Chainlink Explained: How LINK and Oracles Work IG",
-   "published": 1796902556,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796902870,
-   "id": "03685eb8af853c47",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c25ae023f8ec31f6": {
    "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
    "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
@@ -100,23 +17,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "4966ceea3620de8b": {
-   "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVI4eFk4SzN2MGFGQlF1TzdYSExSTVFaWjg1UVUwSjJENWN1b2QyM2ttTUdUVXdYRS1SaG45V3dLaTVRZ25mbmlNRXJTZTl1dXcyZTY2dlBzbS1hcUFKalRDVDA?oc=5",
-   "summary": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market Barron's",
-   "published": 1796902860,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796903455,
-   "id": "4966ceea3620de8b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "7ac1e3ad1f53e798": {
@@ -270,25 +170,6 @@
    "words": [
     "denies"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6e7476f59f4b4e19": {
-   "title": "Old Bitcoin Hits Binance: 670 BTC Deposited Over Four Days - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWVkzc3BCaEt3R1pUSlYyaXY2OGhWS3NxV2VmN09rZ1YxM0dmanFtQVlvWEZDZHk4azdnSDZWa1V3UFE3MkNPSzRiZVRldV9meEJvQ0ZBaHZrdm4xUkgtM0RiejJkUUIxLUhrNVZUUXNxOHpPTHo3SzRwdGJwcWNNZmFJSmIyZnVJVkE?oc=5",
-   "summary": "Old Bitcoin Hits Binance: 670 BTC Deposited Over Four Days Coinfomania",
-   "published": 1796902642,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796904665,
-   "id": "6e7476f59f4b4e19",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -673,25 +554,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8792ba7dbea0bc15": {
-   "title": "Bitcoin Whales Add $177M Before CPI Print as Fed Signals More Hikes - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2MW5HZ01hOVdydlJFUE1UOEZZS2g2U2MtbXAtU0swLUFDSUo4bUVQTVl2YnNrRFpyN041NS04cUFBRkt3ak1rTUVvNzhSSlBuTWhKNGg1eE5kS3dxMnZxV25tci1XNklfUjN3ZjV1Q2lnaEdzUEE?oc=5",
-   "summary": "Bitcoin Whales Add $177M Before CPI Print as Fed Signals More Hikes BigGo Finance",
-   "published": 1796902500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796905877,
-   "id": "8792ba7dbea0bc15",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d9b55c260268b029": {
    "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
    "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
@@ -1053,30 +915,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3c83b69d5634f2d0": {
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TVHppaEl5a3c0Ym1ycHB0ZFZVeHUxY09WZExQaTF2Sm5rc0dMVzlVT25MSUJHeEYxS2c3NEVGTDJwaHg0SHR4TjQ2aVU3cE56RjA3d1o5Tk4wOGc?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ Cryptonews.net",
-   "published": 1796902623,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796907057,
-   "id": "3c83b69d5634f2d0",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -13433,27 +13271,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "23c3402fd1b5a10a": {
-   "title": "Solana Faces $59.60 Breakdown Trigger as Bearish Trend Persists - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yS05XUGV4eUZXck9OLTlnMURfZ19pWHJpUXBJVW1BVWVWdG5KSlFRZG9RNFNZWEtaVDI4bWpGZGtmTDBhNWVXWldLSy1xOFBpUjdlSW9JTTRLQQ?oc=5",
-   "summary": "Solana Faces $59.60 Breakdown Trigger as Bearish Trend Persists TOKENPOST",
-   "published": 1796902481,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796935259,
-   "id": "23c3402fd1b5a10a",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e1fa4c3d2cbfa893": {
    "title": "Bitcoin sees $153.29 million outflow as Solana leads inflows - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vaW9RSzA1bnl5UHVjRDRYa1A2LVlOdTVaeGFIaWxEMm5oa3FLTFVxTGZlQ3pwZEtNQmtCdzdmeVpNajdGUTJRX2UwR0RYZEhZZnVyZy1HVXZhZw?oc=5",
@@ -20452,25 +20269,6 @@
    "words": [],
    "coins": [
     "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78ffab3808abe0b0": {
-   "title": "Ethereum EUR (ETH-EUR) interactive price chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZNzNQNVl6dGVPQmtvMmpnNjUwM3BETkZuV2FCQ2R0anZQOHE0V21raEVsREZQdUNSNzZqcVM4S19kcGN5WmZQSzFVbzF0TG4wMDhlclozZThlLWhhalE?oc=5",
-   "summary": "Ethereum EUR (ETH-EUR) interactive price chart Yahoo Finance UK",
-   "published": 1796902342,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796966461,
-   "id": "78ffab3808abe0b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
     "ETH"
    ],
    "macro": false,
@@ -30724,7 +30522,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d069694f24cc44bc": {
    "title": "SBI’s Investment in Evernorth’s XRP Treasury Devalues by $111 Million - ForkLog",
@@ -32677,7 +32475,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8865879429031512": {
    "title": "Is Saylor's Bitcoin Machine Breaking? MSTR Dives 8% in Market Rout - Bitcoin News",
@@ -47184,7 +46982,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4f16cf0ee5c484fd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - NewsBreak: Local News & Alerts",
@@ -48568,7 +48366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "37d457d2153cda48": {
    "title": "AI Bitcoin Cryptography: Gates Warns as Armstrong Pushes Upgrades - CoinGabbar",
@@ -49248,7 +49046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4eac23cf0ce0d898": {
    "title": "BlockDAG Price Prediction: Can BDAG Reach $0.000030 in Q1 2027? - CoinGabbar",
@@ -51235,7 +51033,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "33db46d083f44021": {
    "title": "IOG pledges to disclose its Cardano ecosystem i... - Pluang",
@@ -55396,7 +55194,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "52fd9b7bb0c989f5": {
    "title": "Ripple Sets 2027 Date for Big NYC Event: What's Coming? - Cryptonews.net",
@@ -56332,6 +56130,204 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a54bdce6c3a3fd7d": {
+   "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
+   "link": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
+   "summary": "Slowing American hiring usually gives financial markets a cushion: once job growth stalls, the Federal Reserve typically trims interest rates to keep the economy moving. But in December 2026, that playbook broke down, trapping Bitcoin between fading payrolls and elevated consumer prices. Because Bitcoin has historically rallied when cheap money encourages investors to take bigger… Read the full st",
+   "published": 1797075040,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "a54bdce6c3a3fd7d",
+   "score": -0.314,
+   "words": [
+    "down",
+    "loses",
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5b7147a0351446d1": {
+   "title": "MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI",
+   "link": "https://thedefiant.io/frontier/ai/minimax-keeps-m4-public-opens-limited-tests-of-stronger-ai",
+   "summary": "The Chinese AI lab cut back some M4 capabilities after unexpected cryptography results. Its Dec. 11 notice for testing the stronger model listed application routes for companies and individuals in China.",
+   "published": 1797075101,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "5b7147a0351446d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9babf1ea0d79a7ab": {
+   "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHpocEFyVGdKZ25SRktmUjlsSWI0UzlfMXZ3WUlNakFVcUJnMUhtOG1nME5qVVcxM3FzbTlNS1hoaXYtTUFJT1doc1RfcTNwODJuRDlxTjZzaU5RSkx3QWQ4SUswTWdraml6TWFFQXB2MF8zMkVHSFBaYzM4MW1UXw?oc=5",
+   "summary": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market CryptoSlate",
+   "published": 1797075040,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "9babf1ea0d79a7ab",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2fb98c777263371e": {
+   "title": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger' - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wYzVUUFJVODlBcHdUckRqSk01VEpaVWc4Wkp4RGcydEViN0ozSHIzOEl6VEFMVFFNR20tMFRING9JbjBnWXk2NFBJcGwtNGlXRXE3bzhPX1VDcEljWDdVTS1paHdxQUpYWjFKR29EVzdIb0N5NHc?oc=5",
+   "summary": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger' BigGo Finance",
+   "published": 1797075300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "2fb98c777263371e",
+   "score": 0.929,
+   "words": [
+    "inflows",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2bf243eeeea954ef": {
+   "title": "Bitcoin Crypto Overhaul Debate: Skipping P-521 Could Delay Asset Migration by 20x, Developer Warns - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4bVROUFhCelhLem1UMnBMRllucTVDaFJpMHA3RWxweGRJcm1uYlg2RlQ5OEtBWG9WaFZOLXc0YTlrTG0ySTdXbklLYVhqa29NTmpUWEtsUWNpMnFGbWQ5cXVjS2lQVFBjOG5vSUZIN190RER6Y3c?oc=5",
+   "summary": "Bitcoin Crypto Overhaul Debate: Skipping P-521 Could Delay Asset Migration by 20x, Developer Warns BigGo Finance",
+   "published": 1797073500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "2bf243eeeea954ef",
+   "score": -0.751,
+   "words": [
+    "delay",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b06547ed21304e4d": {
+   "title": "Solana Foundation Launches Post-Quantum Working Group as 83 Crypto Firms Commit to Stronger Security - Tekedia",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblRtX0VJaGVZc3dVMDdrS0RNbHpOMHlHNkU3U2ZmOENJQjh2TlZWS2s1N2pNQlBYeHg2NVN4TjFHM2x4eDBoQkhOVko4QUV1TGlVaEs4bWMyOUR5a0ZSd2s1cS1GSi0xNE9uWFVuUmtUZ29lWjhiVU1zaDd3ZzFWTW1SbTNtUjNaOFJ5QnlWWXg5Rnk3azB4RGVncjBlYjk1bVNwbl95REtCSDQxb2EtOVRhUTl2RW9ISWRKa2lmSjZZM2M?oc=5",
+   "summary": "Solana Foundation Launches Post-Quantum Working Group as 83 Crypto Firms Commit to Stronger Security Tekedia",
+   "published": 1797057386,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "b06547ed21304e4d",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df4541de2632d53c": {
+   "title": "VYNetwork Presale Is Live: Will VYN Launch as Planned on December 20? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1pIXzZLVms1QzJ4czB5Z2xzNWpnNU1rTFBQYWNYbXd6ak5rT0VHelJiVG5Ha2pLbUhzdzJZMXBueUVQQk0xQzhhaVM0YXZkYkE0OUpWQjF1c1IwYjVzcjR3OVREYk9pNGJnZUNjOEtyV25KUDhNTVVnSk9KMVh1RV9pQkljNE9w?oc=5",
+   "summary": "VYNetwork Presale Is Live: Will VYN Launch as Planned on December 20? CoinGabbar",
+   "published": 1797075300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "df4541de2632d53c",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84201b70017224c4": {
+   "title": "Convert 0.01 LTC (Litecoin) to HUF (Hungarian Forint) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54RkhUXzhOaS1LUWtRekpjSERSQURwODNqR1VPVWxiZnNrVVZUWUt2a1BnUV9BTkRZSTFJbWNqWGpWcTRSZFU2bC1Xbzd5LTZrQ1NkWHU0R2dvSDdObVE?oc=5",
+   "summary": "Convert 0.01 LTC (Litecoin) to HUF (Hungarian Forint) Bybit",
+   "published": 1797033600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797075661,
+   "id": "84201b70017224c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4524a9317495dc09": {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1BPQ3lGNm9PbTNpRUJSSVRpbzE4OVFscExSWFZlbmtjSWlyYU9Cd1dSLXpKU1hQX0NKaDlXMktqeTZDWW5DY1Z5MFlscHR5WFFKT01wXzUtZ1V1ZVNiSHdyNU5wNXZ6RnFVYWtUMjFqSFI1NzBHR0hPTUlyZVJpdmVDUzZHMkoyM3ViQnpfc0xDSS15VzNoZE1nVHAzWWw1ek14aHhwMDAtVUJJMFE?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031 The Motley Fool",
+   "published": 1797075362,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797075661,
+   "id": "4524a9317495dc09",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d3e22bc63f0a5cc": {
+   "title": "Welcome to the $1 club, Jensen Huang - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFFaRldvMktkY1RuSWN3T0pWRm9VMWhjbFBhX2J0T05Vc0g0YXlONmdXRHdWRkotUDJXM1dVay1MS3JIRmV5M2JocGRIRXp2bGNKZHhzR1lQWmRLVHVHNFlBWGtIeWtGYVlIakZEQkJuVEJvd1B5VkM1OHNsTjlKRlpZRXdJRDhBUjF2UlFPNEgtOVdLYUtzUzZLaVpvajcwWmtOUFFZbV8?oc=5",
+   "summary": "Welcome to the $1 club, Jensen Huang Business Insider",
+   "published": 1797075600,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797075661,
+   "id": "4d3e22bc63f0a5cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
