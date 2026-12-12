@@ -1,181 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 165,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.768284,
-   "sl": 0.77620251568372,
-   "sl_initial": 0.77620251568372,
-   "tp1": 0.7564062264744199,
-   "tp2": 0.7524469686325598,
-   "tp": 0.7524469686325598,
-   "qty": 2144.6930277331185,
-   "qty_open": 2144.6930277331185,
-   "risk_usd": 19.3,
-   "notional": 1647.73,
-   "entry_ts": 1796998867,
-   "checked": 1797033700,
-   "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,30 (37 zpráv za 24 h); trend: cena 0,7683 $ pod 50h průměrem 0,7862 $; RSI 14: 31",
-   "quality": 79,
-   "trend_ok": true,
-   "suggestion_id": "175",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -14.67,
-   "last_price": 0.7747,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value - The Block",
-   "fees": 0.823867,
-   "slippage": 0.329547,
-   "funding": -0.244741,
-   "funding_ts": 1797033600,
-   "trailing": false,
-   "atr": 0.005279010455813381,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.6 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "RSI 27 je přeprodané"
-  },
-  {
-   "id": 171,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.768396,
-   "sl": 0.7766410074807425,
-   "sl_initial": 0.7766410074807425,
-   "tp1": 0.7560284887788862,
-   "tp2": 0.751905985038515,
-   "tp": 0.751905985038515,
-   "qty": 2069.52564272345,
-   "qty_open": 2069.52564272345,
-   "risk_usd": 19.3,
-   "notional": 1590.22,
-   "entry_ts": 1797003667,
-   "checked": 1797033700,
-   "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,28 (36 zpráv za 24 h); trend: cena 0,7684 $ pod 50h průměrem 0,7839 $; RSI 14: 39",
-   "quality": 86,
-   "trend_ok": true,
-   "suggestion_id": "179",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -13.91,
-   "last_price": 0.7747,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato",
-   "fees": 0.795108,
-   "slippage": 0.318043,
-   "funding": -0.252036,
-   "funding_ts": 1797033600,
-   "trailing": false,
-   "atr": 0.0054966716538283325,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.3 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  },
-  {
-   "id": 172,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1434.08,
-   "sl": 1453.1065640278614,
-   "sl_initial": 1453.1065640278614,
-   "tp1": 1405.5401539582076,
-   "tp2": 1396.026871944277,
-   "tp": 1396.026871944277,
-   "qty": 0.9170406569499694,
-   "qty_open": 0.9170406569499694,
-   "risk_usd": 19.3,
-   "notional": 1315.11,
-   "entry_ts": 1797004270,
-   "checked": 1797033700,
-   "reason": "„Bitcoin drops below $47,000, Ethereum nears $1,400 as ETF outflows weigh on crypto - The E“; sentiment ETH −0,05 (47 zpráv za 24 h); trend: cena 1 434 $ pod 50h průměrem 1 453 $; RSI 14: 44",
-   "quality": 73,
-   "trend_ok": true,
-   "suggestion_id": "180",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -14.9,
-   "last_price": 1449.36,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Bitcoin drops below $47,000, Ethereum nears $1,400 as ETF outflows weigh on crypto - The Economic Times",
-   "fees": 0.657555,
-   "slippage": 0.263022,
-   "funding": -0.028758,
-   "funding_ts": 1797033600,
-   "trailing": false,
-   "atr": 12.684376018574328,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -10881,6 +10706,198 @@
    "gross_pnl": -17.33,
    "pnl": -19.29,
    "r": -1.0
+  },
+  {
+   "id": 165,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.768284,
+   "sl": 0.77620251568372,
+   "sl_initial": 0.77620251568372,
+   "tp1": 0.7564062264744199,
+   "tp2": 0.7524469686325598,
+   "tp": 0.7524469686325598,
+   "qty": 2144.6930277331185,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1647.73,
+   "entry_ts": 1796998867,
+   "checked": 1797033700,
+   "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,30 (37 zpráv za 24 h); trend: cena 0,7683 $ pod 50h průměrem 0,7862 $; RSI 14: 31",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": "175",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7747,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value - The Block",
+   "fees": 1.656225,
+   "slippage": 0.66249,
+   "funding": -0.244741,
+   "funding_ts": 1797033600,
+   "trailing": false,
+   "atr": 0.005279010455813381,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 27 je přeprodané",
+   "exit": 0.77620251568372,
+   "exit_ts": 1797033960,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.98,
+   "pnl": -19.05,
+   "r": -0.99
+  },
+  {
+   "id": 171,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.768396,
+   "sl": 0.7766410074807425,
+   "sl_initial": 0.7766410074807425,
+   "tp1": 0.7560284887788862,
+   "tp2": 0.751905985038515,
+   "tp": 0.751905985038515,
+   "qty": 2069.52564272345,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1590.22,
+   "entry_ts": 1797003667,
+   "checked": 1797033700,
+   "reason": "„Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato“; sentiment XRP −0,28 (36 zpráv za 24 h); trend: cena 0,7684 $ pod 50h průměrem 0,7839 $; RSI 14: 39",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": "179",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7747,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent? - CryptoPotato",
+   "fees": 1.598747,
+   "slippage": 0.639499,
+   "funding": -0.252036,
+   "funding_ts": 1797033600,
+   "trailing": false,
+   "atr": 0.0054966716538283325,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 0.7766410074807425,
+   "exit_ts": 1797033960,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.06,
+   "pnl": -19.05,
+   "r": -0.99
+  },
+  {
+   "id": 172,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1434.08,
+   "sl": 1453.1065640278614,
+   "sl_initial": 1453.1065640278614,
+   "tp1": 1405.5401539582076,
+   "tp2": 1396.026871944277,
+   "tp": 1396.026871944277,
+   "qty": 0.9170406569499694,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1315.11,
+   "entry_ts": 1797004270,
+   "checked": 1797033700,
+   "reason": "„Bitcoin drops below $47,000, Ethereum nears $1,400 as ETF outflows weigh on crypto - The E“; sentiment ETH −0,05 (47 zpráv za 24 h); trend: cena 1 434 $ pod 50h průměrem 1 453 $; RSI 14: 44",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": "180",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1449.36,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin drops below $47,000, Ethereum nears $1,400 as ETF outflows weigh on crypto - The Economic Times",
+   "fees": 1.323834,
+   "slippage": 0.529534,
+   "funding": -0.028758,
+   "funding_ts": 1797033600,
+   "trailing": false,
+   "atr": 12.684376018574328,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 1453.1065640278614,
+   "exit_ts": 1797033960,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.45,
+   "pnl": -19.27,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -11894,14 +11911,14 @@
   ],
   [
    1797031265,
-   1874.22
+   1860.33
   ]
  ],
  "next_id": 173,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797033700,
-  1874.22
+  1797034259,
+  1860.33
  ]
 }
