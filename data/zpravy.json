@@ -1,24 +1,5 @@
 {
  "articles": {
-  "80d5737201b94ae1": {
-   "title": "Senator Lummis Introduces HOLD Act, Says Bitcoin Belongs to Its Users - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0NUWXpwVnJKVDlNbTBZMFJaS0VMeVpwTlVxVFBWbDQ5eUNXWTNSWlhxMlE5VGFGTXI2WG16OTVObGhsMjlpbVhLQ1R0bFJXemZjUmluNHhKeFpIbVQtSWJYT2djNUtISFJyM25PdFZ0M2RnQmhNZEpHVzRXZWROVFJISEowZ0huOHRVeUdYWDE3aDY1cUNIb01GajBSVDFWLWfSAaIBQVVfeXFMTW9DVFl6cFZySlQ5TW0wWTBSWktFTHlacE5VcVRQVmw0OXlDV1kzUlpYcTJROVRhRk1yNlhtejk1TmxobDI5aW1YS0NUdGxSV3pmY1JpbjR4SnhaSG1ULUliWE9nYzVLSEhScjNuT3RWdDNkZ0JoTWRKR1c0V2VkTlRSSEhKMGdIbjh0VXlHWFgxN2g2NXFDSG9NRmowUlQxVi1n?oc=5",
-   "summary": "Senator Lummis Introduces HOLD Act, Says Bitcoin Belongs to Its Users Coinpedia",
-   "published": 1796893476,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796893863,
-   "id": "80d5737201b94ae1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "673032005bf8c13b": {
    "title": "Spot Trading Tournament Season 16: Trade to Share Up to 400 BNB Token Vouchers - Binance",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMUdQaEJUTlFBUnhBaUg2dlIyaXBaSndEcGNNSUJmcTF5cTFqNGRJV2Nla2pfcFNFTV9oU0dpTXl5clBSdHdzMDFkNmg1N0Q4bFFBQ3l1akFVc1ZHX1l4UDNkaEtRYTAyYjJhWjAtSzVub3BMYkhYUS00dTY0Y2V0Ql81QUhPUGc?oc=5",
@@ -55,27 +36,6 @@
    ],
    "coins": [
     "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9528994cfee79f14": {
-   "title": "Optimism Cuts About Half Its Staff as ZK Proof Rollout Stalls on Ethereum Curve Warning - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NUnp5bm5zMENWd25Kb01YRFJrcExiaEZKTXl2aExKS1BvR29XaTdNcFdxQ0dzRFk2ZTktUFhzckoxR3ktWkNoVjZ6dndpc2J1R0ZWT1Z2RnZsWVV3bGxYWHJtMVB4bjI1SnBYaHU2QXZ5NjdwSWc?oc=5",
-   "summary": "Optimism Cuts About Half Its Staff as ZK Proof Rollout Stalls on Ethereum Curve Warning BigGo Finance",
-   "published": 1796893500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796895078,
-   "id": "9528994cfee79f14",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
     "ETH"
    ],
    "macro": false,
@@ -232,27 +192,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "08d3f579d9c9f344": {
-   "title": "Bitcoin price drops below $48,000 as market pressures mount - UkrMedia News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTlNITE9DRnVhM09saGNRZ2RUR2NCSldQbVJKZ2xwRWk1dGVWZFJtUzNlaTFLSllIUHhTZ0lmYmVmSkFtbWtrUGdyaV85YlpfbFpsSGxqeG9LTmpzbHV5dnRldnRQNGFOZThmMUFHZE9Lc1pTa1g4Rk9YRQ?oc=5",
-   "summary": "Bitcoin price drops below $48,000 as market pressures mount UkrMedia News",
-   "published": 1796893828,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796896258,
-   "id": "08d3f579d9c9f344",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "bcb4b1ac901b77ef": {
@@ -1230,23 +1169,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "61eb6ba97be69d6b": {
-   "title": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WcFFXZURta3hHRThOa0l5ODFXSnVVd1UtOFQ4ZlpIZnZGXzNoaFVuNnF1MGNlelg3dEwtTXhYMVoySlBEVklRUXVkbkkyTE9R?oc=5",
-   "summary": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796893680,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796899867,
-   "id": "61eb6ba97be69d6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "4708ca8f0c0c6d5d": {
    "title": "Dogecoin trades below $0.05 as whale confidence weakens - PrimeXBT",
@@ -16968,23 +16890,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1874efdb055ccd62": {
-   "title": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 - LiteFinance",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2pfRU9na1dzaWYta2dmR1NSd2wtNVkybS1VdEtiTEgwTmJsd0I1OEZDMVJ1cUFWM0hzZG5LNG1LWVJDTlBZcUpsNlBkVHlBMEhBcW01ckhmQjY2SnVEYnN3TkgzS1B5c203RmhhbWg5UWNOanFzckx0QUlLbVlqYUZiT0lFM2toNGpSenZSZTlXcUFvNWctdUlUNHVmX2lMYkVicDBIclFCLVBJT0pnRGFwWQ?oc=5",
-   "summary": "Short-Term Analysis for BTCUSD, XRPUSD, and ETHUSD for 10.12.2026 LiteFinance",
-   "published": 1796893513,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796937054,
-   "id": "1874efdb055ccd62",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b8730ff9bdd50b06": {
    "title": "Chainlink Integrates with Polymarket to Support Prediction Markets - Crypto Economy",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVjc0elluZS1LLTZ2NFJzbG1rd3V2ODVvMXZ1NVNHQklOdHNPX0RjNUlhdzVBTmdwbDZ0S29lbXdUcTM4VHl6SXp4a0VaaW1sbE1DN1ZkNllyQ3p5cUxzd0ZOYU1WTUVfeF9NSGNRQ3Y0RTdsVzJNdGp0eWJfbkk3Q3VPZldpWXhfUmZrNGtMWmpBdWpVN0lTVnpB?oc=5",
@@ -28971,7 +28876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "7e92c318a271a978": {
    "title": "Canary Capital's Amber Reedy Pitches XRP as a SWIFT Bypass, Claiming Settlements in Seconds - BigGo Finance",
@@ -29576,7 +29481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "5b9403115884748e": {
    "title": "What if the future of crypto isn’t just about making money? Ethereum’s Vitalik Buterin weighs in - The Straits Times",
@@ -29729,7 +29634,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "50349fa6c5a7fc1c": {
    "title": "XRP Holders Can Now Borrow Ripple's RLUSD Without Selling as XRPL Leads RWA Market With $3.2 Billion - Cryptonews.net",
@@ -31207,7 +31112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "c2309a69b1e62404": {
    "title": "Ripple CEO Warns Human Error Is the Weakest Link After $3.5 Billion Binance Breach - BigGo Finance",
@@ -33078,7 +32983,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "7eb51dabd739640d": {
    "title": "[Analysis] XRP Whale Transfers to Binance Drop 40.46%, Raising Hopes of Easing Selling Pressure - bloomingbit",
@@ -35008,7 +34913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "1a5649357081af41": {
    "title": "Analyst Sees XRP Gaining Ground as Markets Move Toward 24/7 Trading - BigGo Finance",
@@ -38750,7 +38655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "b5dd9e33336cd9c1": {
    "title": "Pump Fun App Referral Code \"get25\" – Explore Token Price Trends and… - Steady",
@@ -38808,7 +38713,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -38849,7 +38754,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -40767,7 +40672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -42736,7 +42641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -43296,7 +43201,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -44443,7 +44348,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -46042,7 +45947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -47162,7 +47067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "679df64261cf482d": {
    "title": "What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.",
@@ -48218,7 +48123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "f0b0f7d4e40c707a": {
    "title": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide - GuruFocus",
@@ -48258,7 +48163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "8c1cbd549e89b789": {
    "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
@@ -48925,7 +48830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "dd7221cfbc52bf3f": {
    "title": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent - 디지털투데이",
@@ -49198,7 +49103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "db14cf0e30eb7403": {
    "title": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD - Global Banking & Finance Review",
@@ -49690,7 +49595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "e34db3ec3158462d": {
    "title": "hehe Price Today | Live HEHE Price, Chart & Market Data - Binance",
@@ -49804,7 +49709,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "38f0d7c8433f23f0": {
    "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause - Cryptonews.net",
@@ -49922,7 +49827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "5dbe90cb84e1760a": {
    "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -50037,7 +49942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "db2f140504699513": {
    "title": "Top 3 Price Forecast: Bitcoin, Ethereum, Ripple – BTC surrenders weekly gains as ETH and XRP retreat and recovery efforts falter - www.tmgm.com",
@@ -50929,7 +50834,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "2713c9768059fa84": {
    "title": "Nvidia Stock Just Plunged to a New 52-Week Low. The Last Low It Set Was After Jensen Huang Resigned as CEO. - Yahoo Finance",
@@ -51971,7 +51876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "ad6143f250020558": {
    "title": "Hylo Identifies Hacker Wallet, Estimates Net Profit at $5.19 Million - bloomingbit",
@@ -52331,7 +52236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "f1e30c87939e038f": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -52548,7 +52453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "2f769ff3cc5cc9f5": {
    "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
@@ -55597,7 +55502,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "806fe2c49ea5e904": {
    "title": "Will ATOM Inflation Fall to 10% After the Hub’s Minting Cut? - CoinGabbar",
@@ -55898,6 +55803,114 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4b44718ee94f6c6": {
+   "title": "Bitdeer sells 249.8 BTC as Bitcoin holdings stay at zero - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xNG94clZOSjcwNkQydmZBQkJvR2ZmT09DUGl0cUdFMWdQT05oeUVkSFVpTmd1Zk1MQVc0Rl9EZGtjY0tGazJyTXpqZ2RrN2ZwN3dlYTNWeHRDN2dWRUJta3Riak1RNmZEQ1FjaW9mSjA2Zw?oc=5",
+   "summary": "Bitdeer sells 249.8 BTC as Bitcoin holdings stay at zero Crypto News",
+   "published": 1797060060,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797066655,
+   "id": "e4b44718ee94f6c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af050ae0ae9d5ad7": {
+   "title": "A $100 XRP price would imply a $5.8 trillion ma... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tZ0NLZWNNb3RpcHhKZ3BoQ0JtUFJKbzBCZ2Z3ckJKUzliWUpsbURMQzZuR0hURGpndTJaSWRWdlZsN0FBeDRzcHlsTklCUzdPeEx0QWNlS3lIazQtRGZWMk4xTTRUM1ZrdXlnZmw1azh4MTQ4TWR6MzJVZ3M?oc=5",
+   "summary": "A $100 XRP price would imply a $5.8 trillion ma... Pluang",
+   "published": 1797066252,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797066655,
+   "id": "af050ae0ae9d5ad7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe5c71bec1a8b93c": {
+   "title": "A NYSE-affiliated tokenized stock platform plan... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUm5kbW9NMHdlZkNBSVg0bFg3cEh6SkdJQ1FGZ2RTMzBnZVJSSTAwVEhXWFdYdGNWUmgzMGE5Ry1GcEkwZEcwWENqZkMyRl9BdGt2Vk9KZ1M4bENkQ1RRMmVNeXU4Ul9yUGo1dFVFX2F3SzhDdkREZEZmaU9XUHRtYllWTTVvc3gxTnRXXy1Jaw?oc=5",
+   "summary": "A NYSE-affiliated tokenized stock platform plan... Pluang",
+   "published": 1796990213,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797066655,
+   "id": "fe5c71bec1a8b93c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebb1bb4f160e882d": {
+   "title": "Litecoin Price Prediction: Can LTC Reclaim $40 And Quantum-Resistant? - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjNObWZOb3VRVmRkSlp2MldIdWVFbzVWRlFDQkNzZEVZVGliOEZmb3pZbENFc1hMbVJMUmx1Q2dsUkozTjBQc2xRTGU5NzFmbnpMVzItZnNMazNzQTFQcGhnQ0dqWmZyR25FZWJaOWlYVXgwUThLTGVUbkFqbk82cFdCaDBaczA2STZweVNGY3pHazhnSWc?oc=5",
+   "summary": "Litecoin Price Prediction: Can LTC Reclaim $40 And Quantum-Resistant? Coin Edition",
+   "published": 1797066308,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797066655,
+   "id": "ebb1bb4f160e882d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d4ac7d4b0fc2c8e": {
+   "title": "A new era for crypto assets: The market will operate with new rules - How will the control be? - Medianews.az",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRllac25KNUVaV3RHX2EtaDJRaEFoMlZnZVpXU3k1Y3ZoeW9DSjVIRkcyZ1lEa0taZjVxTHNwamE2S2E5dzAteHktTGdueUExRXdvcmd6dHg0aFZaMUN2bEttT2ZyR2dfWlJUaHAwcVNWVjNOWUhMN1U5NFFyNDIyUHJEVEhmNDY0aHAxV3g3Q0dySUdsYnlCU2dRa2pLcmFFU1hNazhBVFk?oc=5",
+   "summary": "A new era for crypto assets: The market will operate with new rules - How will the control be? Medianews.az",
+   "published": 1796994124,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797066655,
+   "id": "8d4ac7d4b0fc2c8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1edeb4f70e2a4a3c": {
+   "title": "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5",
+   "summary": "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus WSJ",
+   "published": 1797066014,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797066655,
+   "id": "1edeb4f70e2a4a3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
