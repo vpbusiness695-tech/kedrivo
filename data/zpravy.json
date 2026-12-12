@@ -1,29 +1,5 @@
 {
  "articles": {
-  "1eeb9e5c391341ca": {
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUtJaV8zckVEMm1mNnBxdFB1c2VrSDNqWlBPbEc2SzU5UTZIeTVrVENYdkluc2czdTdldzUxSFNKU3QzbXYzRlpnVWhublVUZEFWd0plaXhpQ1R4NTlOQWlCMmFYbVVEMWxKaDZjaVBEUFJ0WkRMQ2F1dUlzb2pJRVExbmwyaHlKa20yNm5Yd0hFQUxMemdUQXRNdl9rZ0VZRWItajlfWjE5czdhZDdFbTVWRQ?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry Benzinga",
-   "published": 1796867100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796867462,
-   "id": "1eeb9e5c391341ca",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "03fcef8ee2791eb4": {
    "title": "Texas lost half of its $10 million Bitcoin investment - KABB",
    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQbDFtYkJsTGpJbHlITERfRmFXU05KWFZDQ21lLVNkYUgxVHBPWl8ta1kxOVBlQzNUdmxfcUtRTlA2eGE4SXU4dk5iUS1zamMySEZnNDU5V2huMUE3cl9Ua1JhUlNrbTFBLVhDd09GOGxUdFRURjB3ME10ZXBjbE5jZFg3VmJvNnlzLUZjWGFUbFpnMFNHOXBoNXdiSk5WNFk5a3FVRHZXSkNSWWRicW1LbmRkT0E5Yl94VlFJemk1OEtrd21TZW1CYmk2QV8teU9idXVCOURuaHRJRzlpd1JCVFlLeDF3X2lyZUwySWlmRWZNRDc0Ynl1d0lWYmxScG5hQnVMdXpYanNOb09lX3F5dU5XTkNNTVhlSmZETU13dFZ5V0JPVm5ZNzdMR0lrbHRSbGpTRTJQalRQcVBZdGZmcklyVzBuNVZLeWx2N0ZNQkdic2J3Z2pR?oc=5",
@@ -42,28 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "e95b0ffc5772bbd2": {
-   "title": "Datavault Sues Biconomy Over $53M Bitcoin Freeze - Law360",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQW41aGdGcVI4LUl2cld6b0RXcVNuX2h2c3ViLWZfYTh5dXEtNVJjaWFSdmZycGhTZmhkUTRPMGxQWWtQYW1PY2szOGVnbXVXZU9zRDA3Mm1NNzdUNnFCa0NBR2NxT0hhX2gyVHJfa2U0OC1oLURUaDRCZlFIYk5lZXEzTDI2azZoMmJNZ3ZpOWjSAVZBVV95cUxPbU9rNkxVVTZmUmVVSXdNc3hFQnJyZGEwQkRfak1fZ0syOC0xZWZXVndVWG9UWnFKdEpEZ3lTOGZaemNSWkhnRFFUZEFKcUktRUtlenFudw?oc=5",
-   "summary": "Datavault Sues Biconomy Over $53M Bitcoin Freeze Law360",
-   "published": 1796867160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796869258,
-   "id": "e95b0ffc5772bbd2",
-   "score": -0.966,
-   "words": [
-    "freeze",
-    "sues"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ede9c1f2c928acec": {
    "title": "Updates on Tick Size for Spot Trading Pairs (2026-12-17) - Binance",
@@ -325,30 +279,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5162053aacc6d5e9": {
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPM1dfUkg3REVqLXc4WWxJT241S0JWZFNsUDB4RFVZZlMyTkFmT3NBYzhlZjZEOFkyNk1ZR1lIekdzTzJsaklOWjhHZG1Cc2dnSV9Sd2RDRU52RVZRM2VjUkZNV05BVlBuYlMyWnVkUTFSTkFfU0RETXRxVDFFYkg5TGZGT3A4ZHhwRGF5ZzFyaVZZLUpuMWxoRi0yaHFJbWhhUkk5aTRMbTJHN1Fkeng5am5aU3BJMVVNZlRfYW5uZTFIQzJ5RHBXN244N3pydU9teUV1RVZKcG4zb2VVcU1hZWZDVzRsalh5V1duWjR2dVg4UFVzQWN5MnB2V3Qtejc5RXhpdVZmYy1RekplVFJXeVlsaGpWdw?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ TradingView",
-   "published": 1796867100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796871694,
-   "id": "5162053aacc6d5e9",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "0ba91069694c6bc8": {
    "title": "Solana to Mandate sBPFv3 for New Program Deployments, Updates on Mainnet - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rQkNkczk2NDBGVkI3ZDhybTlrN2JDSjJEQkVZdUU2NnJPWEdoM0hpN1pvTGhJZzc4VS1CMm04eG1ZWklkRWZsSzN3VFpqcEQ5WFM1OQ?oc=5",
@@ -506,27 +436,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0365b385e8fd2304": {
-   "title": "Bitcoin Will Underperform Ethereum, Solana — Standard Chartered - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQk4xamFsekI5LVlWcklnTXJYMmxlOGY2NERVcEJORVVVVmRjbm9lZ0Q1VUxTa1FzV0I4cGlYSWZRRWVwTmhwU2lIMl9mRkZyN3BiR1NtTlhsMWZnOTZVNjFhSkRQT1pFX2NCNV9RbTV4ZGJDZXZHQ0h1WE8tNVJ0S0xkT2xSR2llZzV3NlpBaw?oc=5",
-   "summary": "Bitcoin Will Underperform Ethereum, Solana — Standard Chartered CoinMarketCap",
-   "published": 1796866969,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796873470,
-   "id": "0365b385e8fd2304",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -18678,27 +18587,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "a25b5217e20e4554": {
-   "title": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WRXA2ZXlnTEF2NENYLVZyMmxaYlc3SlgtT2xsQWJfZWtfQ09NNEtoWlhJcHVnaFRjNWswdmtxQ3pTOGZIQ1dleXRQaDhjRjNIdXhWZzZTR2xjdw?oc=5",
-   "summary": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve Cryptonews.net",
-   "published": 1796867061,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796928062,
-   "id": "a25b5217e20e4554",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e4c6b191f7b42bed": {
    "title": "Cardano Foundation confirms mainnet launch of x... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXFKWHZPaHpabGVuSE1KN01wQS1KbW9MdzlhMDBZZ05DM0lpOWRGZUJlNzh4MjhHMzdfNkxuczcwanplOGdDUzF4Zzl5T3k0eHEzZW5wWmpRNnFCaDE5RFdSYjVIQk1uUnYtSlcyVFlYOU5WdnVlTGFBR1dUeThBVDRLN3Y?oc=5",
@@ -28531,7 +28419,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5b93bf36dbcac2b6": {
    "title": "Crypto summary for December 10: Mixed market, Bitcoin -4% - Bit2Me News",
@@ -28616,7 +28504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5ed53a1591f2433d": {
    "title": "Top Ripple Price Predictions as XRP Hovers Around $0.80 - CryptoPotato",
@@ -30491,7 +30379,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dc750f6a28c0b954": {
    "title": "Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist - Yahoo Finance",
@@ -44374,7 +44262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -44415,7 +44303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -46333,7 +46221,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -48302,7 +48190,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -48803,7 +48691,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "271b1c1980bf2226": {
    "title": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. - Yahoo Finance",
@@ -48862,7 +48750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -50009,7 +49897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -51608,7 +51496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -52728,7 +52616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "679df64261cf482d": {
    "title": "What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.",
@@ -53670,7 +53558,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8db68186b9fcdea6": {
    "title": "Bitcoin Miners’ Revenue Hits Historic Low: Where Could Selling Pressure Come From? - Koin Bülteni",
@@ -53784,7 +53672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "f0b0f7d4e40c707a": {
    "title": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide - GuruFocus",
@@ -53824,7 +53712,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "8c1cbd549e89b789": {
    "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
@@ -54491,7 +54379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "dd7221cfbc52bf3f": {
    "title": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent - 디지털투데이",
@@ -54764,7 +54652,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "db14cf0e30eb7403": {
    "title": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD - Global Banking & Finance Review",
@@ -55256,7 +55144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "e34db3ec3158462d": {
    "title": "hehe Price Today | Live HEHE Price, Chart & Market Data - Binance",
@@ -55370,7 +55258,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "38f0d7c8433f23f0": {
    "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause - Cryptonews.net",
@@ -55488,7 +55376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 16
   },
   "5dbe90cb84e1760a": {
    "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55564,6 +55452,144 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "81879ad124835e9b": {
+   "title": "Goldman Sachs Abandons Plans to Launch Bitcoin Premium Income ETF - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMW94cGdGWVU4ZzlHWFRsQ2hFX1pzNXNQaDhtd09WTUtVLVBzVmE3UWdKcGpZNEZ4ZEExZEVKcElFVVp3a2ZCTzI2ZHl1bS1naGdiMUU2Ty1acDZvZ1ZxUDRxUXBCdExwQjNURUQ1Z0NYb2VTSm1Mbm1aaFZORWZsQ1JiblcxcjdVZk9uNlFxLVNEd2dIT01kTGtaVjc?oc=5",
+   "summary": "Goldman Sachs Abandons Plans to Launch Bitcoin Premium Income ETF Bitcoin News",
+   "published": 1797034500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797040257,
+   "id": "81879ad124835e9b",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "31fd9e24a2011298": {
+   "title": "ETH price range on Dec 11, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzM3dmVMZFNFbmhzdXpRcDl0WF82cGU3enNnTmp6dlNGWnNZLXZESjluT1dqQXFxQWh5ZWVwUkhtUHNtdnJ6Y3VrSmhFZ2J6d0kxT3JYTktIcHcwRzhabHVfcVl0MUllaDMxY3lCMUNidUJCRXJhWm1sbWd2MmNSTzh1TnBQbjlaTGpuUzdQUTRvQmZlbElVdkFUNVcwZkY2YV92OGlTZ1BDZ2xJb0YwNUw3TTFoZw?oc=5",
+   "summary": "ETH price range on Dec 11, 2026 at 8pm EST Crypto Prediction Market Robinhood",
+   "published": 1797033792,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797040257,
+   "id": "31fd9e24a2011298",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 16
+  },
+  "db2f140504699513": {
+   "title": "Top 3 Price Forecast: Bitcoin, Ethereum, Ripple – BTC surrenders weekly gains as ETH and XRP retreat and recovery efforts falter - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQaHNXTDc5TkJYTWNlcllaNDdFZC10Sjd4MVUtMmxGcnktNEJiVHhVdzViWTJ2emZTa0daVVdHT18tV2RBS3hVSnhuQlN3VmlKT285N0EyV1JrQkxhTWlSczBBdEVNSk9LN3RHVjltSXhlTXg0NDdmcVFQeVNZT3JvOXV4d2FKZ2dVMlZNLV8zdVktcFlKc203Y25UQ2gzQWIxRWZ0UG5PZjUxcTNWYXNZUzU3LXBxWmlSTHhYS29TVUptaXB4MUROdmVPX2FzSGpfUElLTmduQm9ZZGg2ckNYTC1HVVhyNkYwc1NSeWpfUE4yRm5oMFpXYkpORFUzNVlOdVg5RDZCRDMwZFlKU1Q2dVQyNA?oc=5",
+   "summary": "Top 3 Price Forecast: Bitcoin, Ethereum, Ripple – BTC surrenders weekly gains as ETH and XRP retreat and recovery efforts falter www.tmgm.com",
+   "published": 1796963650,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797040257,
+   "id": "db2f140504699513",
+   "score": 0.834,
+   "words": [
+    "gains",
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c63b604e1cabe4f0": {
+   "title": "Savaspin Online Casino – Payment Methods and CAD Transactions in Canada - Rockfort Times",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUw4SUk1SkxoV1ZzN3JtYnVPVHQxcjM0SGhSUlZ5dldmYjZ5Uzh0V1lUWWl6U3l6ZnBVUDRQZzRfZ3ZNN3RJaUZublY3bFhFcXQzRlItZ2hJNFVQMkVxWTJhSHA1MEZQOE1vZHAxZ09jQ0dQcmViZkt4eC0wUjVwc3VYenF3cmVjYk1idDZMSVJ5SE56V0J6LXlOdw?oc=5",
+   "summary": "Savaspin Online Casino – Payment Methods and CAD Transactions in Canada Rockfort Times",
+   "published": 1797028224,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797040257,
+   "id": "c63b604e1cabe4f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3b659e43acd0d0e": {
+   "title": "U.S. Rules Advance Bitcoin-Linked 401(k) Funds and Stablecoins - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmZBMnBxREpHNXVkWng2bnhrNUR1SElrd1AzSHB3YTNhRjVyQTVqNGtkUURZdE43LTFkZ3I1cTREUHNRSEprU2tVb0tvdVh1eUdUNkFCb2QxTkU?oc=5",
+   "summary": "U.S. Rules Advance Bitcoin-Linked 401(k) Funds and Stablecoins TOKENPOST",
+   "published": 1797038700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797040257,
+   "id": "a3b659e43acd0d0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6c923e35e62cba5": {
+   "title": "Rand Paul Calls for Stock Trading Ban as He Purchases Thousands in Nvidia Stock - Mediaite",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmloVjVSQlN0ZVZ5Qmhqcjd2OHhsNGdYdFNCc2ZWdHpwX042MktOVmhZTUdaQzZWVGhNSkx6ZnJVVmdHcm9jUkQtdHg0ZTB1akxUQ3BabExNS29XREd0akIwS2RnbEtNN2RDQzdvOWNvanJRUU1KTXRudS1CMUE0UldCM0N4T3VkNFAxbUE2aktJLUo4TVo5di00dTVVV0FMQjFXTFdDTG9Sb2dsVDAwV05CU2s1TnM?oc=5",
+   "summary": "Rand Paul Calls for Stock Trading Ban as He Purchases Thousands in Nvidia Stock Mediaite",
+   "published": 1796999220,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797040257,
+   "id": "c6c923e35e62cba5",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8046bcf3de82c6a6": {
+   "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONENiWkVpMFl4elo3SVd5NmtGREZnWEdsZ05RNUI0dUotdGlLWlpHb2dENXhsbFhkZjlVR1Q0NEVLZFhtT3V5SHJOQ1FObTZ0eER5OEpkNTB1dXNBSnNWMmdTNWxDaFN6UGxaaENPXzBiQXp3MFJWWlB2MHJBQnJyRk1DTFJmQ3NzSzdqVUhwSV9tUUtlbU9KcjBZME5NVHZvcC03dTVxRVY?oc=5",
+   "summary": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles TheStreet",
+   "published": 1797039180,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797040257,
+   "id": "8046bcf3de82c6a6",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
