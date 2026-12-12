@@ -1,68 +1,5 @@
 {
  "articles": {
-  "444c0c0c1317e897": {
-   "title": "US Fed lifts interest rate with more rises to come - World Socialist Web Site",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jbWNUemRuemVka1MtUVRGU0NCdXNwTjJoUW5OUk1Cd1VKbUZ5RUxUbFB5djVMR3NEbkFUVUhKdmlReEtHOVR6ZUk2cmlRQW42QVAzdkhPc0piWG1sVlN2SU0wRkR0UkRB?oc=5",
-   "summary": "US Fed lifts interest rate with more rises to come World Socialist Web Site",
-   "published": 1796873010,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796873470,
-   "id": "444c0c0c1317e897",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5252d293994d20f9": {
-   "title": "Bitcoin falls back below $50k as post-Fed rebound stalls",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-back-below-50k-as-postfed-rebound-stalls-5078075",
-   "summary": "",
-   "published": 1796872970,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1796874057,
-   "id": "5252d293994d20f9",
-   "score": 0.1,
-   "words": [
-    "falls",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "026843dbf18e8cc9": {
-   "title": "Bitcoin falls back below $50k as post-Fed rebound stalls - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVk2Q3RZRHRuNUU0OXRMS3F2VGpubVkzbUdnbGY0RG9jdHNBSkN3X1hmY2h1aHpoWGJjT3NJRGpaREp6NXV1a01Zc2l3NjRVYmxsRldJcmRSY2hDS1g2aFJvS2R6V090ZVlHTGk0ZWxJRlktbWF2RHFleWtJOGVfMW5EcXRqazc5TnpvQlU5ZmZWSnJxUXEyLWhfS1lmdE5nc05mcWg2QjdYOFpLNTdaQ0dpMA?oc=5",
-   "summary": "Bitcoin falls back below $50k as post-Fed rebound stalls Investing.com",
-   "published": 1796873057,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796874057,
-   "id": "026843dbf18e8cc9",
-   "score": 0.149,
-   "words": [
-    "falls",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "570693a7f72c2100": {
    "title": "Cardano (ADA) Leios Testnet Tops 30x Mainnet Rate, Moves to Attack Drills - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yU2d5NVYyemxwZHMwNE5DOWYzUFBhZDVOR0FwcURJcUhQYmlhdjVwcUpzd2dCUUtfaUR5Z2pLWTRtTE90TWpLWUVlZXI3RTNjRjk4REw2b3c0UQ?oc=5",
@@ -1645,27 +1582,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c34d1df99d337e6d": {
-   "title": "Washington Only Wants to Regulate the Crypto It Can Freeze - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaV9WdEdmNlVxVENTeFVzMjJtbVpvWGNhYldVdWFOcjRUcXVzdlV2N2RnaFQtSVdqV2V3R2FUTVV3TThheGUxY3VVMV9NSzBlZzUwY3FLTlB5N05PNXpvc1p3NjRiX0p3RHJfQU83QzM5SVdXODEzMlZMZzM0VFFjdFJ1MWxjX3FoYm1mUGtVdTB6ZG1DMWdVaDFYZUNMLW5TdWlsc2Nfcy0?oc=5",
-   "summary": "Washington Only Wants to Regulate the Crypto It Can Freeze Bitcoin News",
-   "published": 1796873400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796885458,
-   "id": "c34d1df99d337e6d",
-   "score": -0.716,
-   "words": [
-    "freeze"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -6933,25 +6849,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d1009fcf73d35d27": {
-   "title": "Stellar Cites 3,922 Developers to Claim Second Behind Ethereum - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZTXBYdTNxN09MeHZHR1plUjE3MVBuU19yOURZbS1saU5reTlQSkZIQlFjRnhVcjlGUnVScGx1bzE4WXNvN3kwTEU2elZnVmlYVGdHQ25LaTY5dw?oc=5",
-   "summary": "Stellar Cites 3,922 Developers to Claim Second Behind Ethereum Cryptonews.net",
-   "published": 1796873400,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796906465,
-   "id": "d1009fcf73d35d27",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -37835,7 +37732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "252f68e19035ef69": {
    "title": "ServiceNow Tokenized Stock (Robinhood) Price Today | Live NOW Price, Chart & Market Data - Binance",
@@ -45553,7 +45450,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "77eab7c57c4c8d6a": {
    "title": "Litecoin Climbs 10.24% In Rally By Investing.com - Investing.com UK",
@@ -54363,7 +54260,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -54960,7 +54857,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e7b09222fbd5ea85": {
    "title": "eCash Price (ECX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54977,7 +54874,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "653ce571283a009d": {
    "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Investing.com",
