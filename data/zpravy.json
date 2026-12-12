@@ -1,64 +1,5 @@
 {
  "articles": {
-  "25162fc4d61b49ed": {
-   "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUXJEQU9ObFgySUtDMnJEZWhON1A3YS1naFlzVEs1TE1LWi1SOGtVQjdKYkJTTzZzOHRrdzc0WDJYZ0RDeDV3c3o2UWNBMFBkWDd5VlZmQl9nbHpUYWFZbThGZEpDNG1QZEJsM0pDckx2bXFOam5tcFRMcmk2RmVSMURZcm9XdW1lT1FXWW5tWm91OE52bC1STVJ3cVpLQ3p5MUdkdGFMNGozZ3pXQXdlMlhrYW4tX1o4Q1pTTUh1enotQ1E?oc=5",
-   "summary": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? 24/7 Wall St.",
-   "published": 1796862360,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796862677,
-   "id": "25162fc4d61b49ed",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "2c469a2ac39d6f9e": {
-   "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1RMdExXaWNtdWRtNmRtVUpoZEoydWllU292QnEweDdWTXZqM2ZoOWR0Zk11R2tSd1VLZDRFSGFrVndhV1NlWng3aWNZazFTeE9mV0I1cklfMTd3dkkzR1hnc1VGdEt4WktzdkF4SDBoNERKQ0JZM0ZNcXFMZ0VETlcwbG85bDByM3RCM2JBeUNyNV9YYlFEdHM4dllweUN2?oc=5",
-   "summary": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday The Motley Fool",
-   "published": 1796862600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796863258,
-   "id": "2c469a2ac39d6f9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "66ecab9abcc8032e": {
-   "title": "Trump Rages Over Fed Rate Hike - The Fiscal Times",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcUhMUnFrRTNQRGl4bFdXYmZUbmd2c3VnaUxnMDhwMzQzSE5oWEh1ZVdwblY1QXR3THl6Vks3TUJ3UGFiYXVpMjhJaWp3Z01yREpHNVZGNmtyRW16aXRBQlNET0pQUF95Vkt2MGpjZS1Jb21RSVpNaVY2VXdFa3NPclBSZkpOLTdW?oc=5",
-   "summary": "Trump Rages Over Fed Rate Hike The Fiscal Times",
-   "published": 1796862354,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796863258,
-   "id": "66ecab9abcc8032e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "04c4ecf001bf7f11": {
    "title": "Fed raises interest rates, and experts say the Magic Valley housing market is already feeling the slowdown - KMVT",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMU9MenhNNHFWTE1YcGt1YTJtTUljZGo2ZXU1N1drLXhqZzFmSmFmNXFTYnlvbVFpdVEyX2VhMnJ3UER5STc2aXBJb0kxU01GR25sUDlxRGIzTXBZMTItckxxalJnVlRCOE1oeHF6ckI4LXhDSTdCYjJxM25hRjY2X3h4N1M0dElUSllsOHJ2R29yaW9EVksyQi12TURIU3N3bEpCVDRWSWpwWG1QMlpLNmxpVnhza1dOWDlrUmhNOTFUY1FsQjFNMk5JNUdiaDJVZ0NMQlJDaUczQQ?oc=5",
@@ -145,42 +86,6 @@
    "kind": "makro",
    "first_seen": 1796863862,
    "id": "e93bb062517ddae6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e05adb506159554c": {
-   "title": "Fed rate hike could make holiday credit card debt more expensive - AZ Family",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTV6cnBGWVhTODJoZFRYWDd1ZXRDQ1k0RHM4T1p3WW9lckpZWmYzM01oWE1iY01YbE1hYmROZFZ2SnhjOTEwUzJGdzhVdjNQN3diMTNGeGZXOUhwdFZxczhna0hlcngwSTJFcEpwZ2xPeXJ3T3h6d21GakIxWFBxTmdxV280UUhwWmtjeDBkOHNPRHFFelRnQkZUN0s3OTFJZTkw0gG3AUFVX3lxTFBXM3p2b2ZwbS1qbDg1dG1kZ0NtcnY4M3Z0a0dtZFBSSnFkT0plVlRWXzBSNHlhOG9BSjB4T2N3dXQ2WTVYWGpQajJ2b2VKeV9FUUtWbU43aHNVd2lzZWhMVW5mTU1FSW05dUFLQ0dyQ1U3MzlYZFZLU0UyWkFaYlFKUV9qMmk0c01kTEZpWkIzNkNaU01MSWJfOFJoeElBQzMwb2VCTWhJemwzd3IwdVkwUTJJRmJYRQ?oc=5",
-   "summary": "Fed rate hike could make holiday credit card debt more expensive AZ Family",
-   "published": 1796862660,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796863862,
-   "id": "e05adb506159554c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
-  },
-  "63d3d3989e321b7b": {
-   "title": "Fed raises rates a quarter point. Trump says they are too high. - WEEK | 25 News Now",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWndqY1JBSFBXUnJFZWZReUs4b2htdlFKWkxuaXZKY1QzR0lOamwtZHI5eTVFNklhdDBuQ3EwNzNfYXNINjVWOE9XNzhCc0VuNERoUWVsWmloUC1CYndFRUY3d2s2X1J2Z1RmbnlnSk5VS3VSX0htNXRjTEVHekZxMFBhSURUOVA2bWJoT1hjZVNOdkRSSWk5MTc1NGZHaU41eUR6TjJR?oc=5",
-   "summary": "Fed raises rates a quarter point. Trump says they are too high. WEEK | 25 News Now",
-   "published": 1796862480,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796863862,
-   "id": "63d3d3989e321b7b",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -378,25 +283,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "fe136ab3c20bddac": {
-   "title": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks - CUToday",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVTNyZy1qWk5OT2doSVlMNVAyOG81QUpRZlZLWDRPRWkxZUI1M2drWWdaSWFkOGpMTFJlUzdVTzc4SHhfX3dUQURjYVZVRi1fVXJrMVlyYXVKNUR6NUxoQnY0cUl2cnFCeXdwU3cxUVdaUEpibXVnLVZMV0JUMzlVMzU1MWI2VFd5NlI0U2ZONnhaOHJBLVZKWnlsUXNpd2pERDAyTmI3dTNPUnVUcUNmaVdJY0VCN1FCaDYw?oc=5",
-   "summary": "Square’s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks CUToday",
-   "published": 1796862116,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796866274,
-   "id": "fe136ab3c20bddac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b886150c62091a09": {
    "title": "Nvidia stock jumps as Jensen Huang's pay slashed to $1 - USA Today",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHBETW9pMEdUMGRzd1hjOE5fd1FLdVRicWNaU1pkT3M4LW16RVE3bTZydUYxUVVCcnZfTm9OamR4ZlZuNThTR3Z6eXd6d1VKWjhsRjFYQlBQemVaaXhCdk0tOHRET0JJLW5wLWVMaUhPTVo5UTN6SWNySjdEOHBsRDdOdDloT1Y3VGhDYVV5OTI2UUNjaE80Ujk3ZE82ZFNsVW04ZV9n?oc=5",
@@ -414,27 +300,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
-  },
-  "3a979e50e784f5e1": {
-   "title": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2VjQS00RjJWaDhqdHVBeTNvenlvOThrb0Z4cEFvVE0xVDJMR3ZWTDl2QVgwSjREYlRhTk1YbmtKYVdacWdDQ0ZuZGhqb05WUFMxa3lMbE9wODgzRDlXWUsyMWNOWm9ZbmVmRzF0emNzZjJ1ZWd5dVQyRGJWSWFGSnJpZWlwRjQ0cXVCRDJ2azdia0JWa2RPM0hiRHU2WG5LR0V0bG8yWmdXRE9MNnVOd3phLUJ3dlBHTVRRQVE4Z25IN3EtR24zd2ZHcV82R1NkZUhCWXBrcXlUVzMwYkVUc29oQ19lUktrNXhkYUlETjg1dw?oc=5",
-   "summary": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? 24/7 Wall St.",
-   "published": 1796862360,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796866863,
-   "id": "3a979e50e784f5e1",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 2
   },
   "6aac1c524497efcb": {
@@ -517,45 +382,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "94f57e815cd406ac": {
-   "title": "Charles Unveils Cardano's Massive Post-Quantum Advantage! RealFi To Launch On Ethereum! | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1COFBGYlZ0VkFoeDN0V0JXZVZGbFVUMFhvTVNLeXliaF9Fd0ZZYmJZc1BqVWtMUmJhOVFZ?oc=5",
-   "summary": "Charles Unveils Cardano's Massive Post-Quantum Advantage! RealFi To Launch On Ethereum! | Cardano Feed Howl.Link",
-   "published": 1796862142,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796868651,
-   "id": "94f57e815cd406ac",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6d08a5c3960d6fe": {
-   "title": "Interest Rate Predictions To Know For 2027 And How To Prepare - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbndEMm9oVUZReWlkZGJJSUJpY0RjNzFhZ2RBTTVZOG13OWJRMGd4SVRodlNjNWxPNHZXc3ZqMThxNmo3Wlhqdl9pYmptSzhvRm91RlNjWDIyTFhVeVJ3SFVYRC1WWmVYN19yU1dlM2hkZW1FZFlRZVVGRHBaOGNURXl0Y3NsLWht?oc=5",
-   "summary": "Interest Rate Predictions To Know For 2027 And How To Prepare Forbes",
-   "published": 1796862204,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796868651,
-   "id": "d6d08a5c3960d6fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "03fcef8ee2791eb4": {
    "title": "Texas lost half of its $10 million Bitcoin investment - KABB",
@@ -1701,25 +1527,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "90d1720115e83107": {
-   "title": "Fed rate hike will hit those with credit card debt hardest - East Idaho News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZk1zazFXNVJJdExGeTA5WFR1ZVlmU2RZWXVTUmdKek1zTXcyWGNWSkJFX2I0TEpuQV9wN2NVSW5DZ3I1X2dobnl2cWxFVkU4eTBIOFVxVW14cFJWcWJBbTY0VEc0eXVoQUxDQ09Gd3lrSEQ5WGs4cUFpV04tTUdmVk81RFhrbU4xY3lMc1FMbjlUdWhUVkxpcFVUNzNmUQ?oc=5",
-   "summary": "Fed rate hike will hit those with credit card debt hardest East Idaho News",
-   "published": 1796862600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796876461,
-   "id": "90d1720115e83107",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 4
-  },
   "362818c1a536f39a": {
    "title": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 - PRESS Insider",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FempoNVYxcFJQY2MyTXNFd2RwaE1JckF4VUY3MUZrbVJmSXNKX1BrdU1wamltZFBBa0E3RHJ4Z2lnandUOFFZcEJ1eFZwMThiMkRvTTlGQmVTcENrRlBSeGJJVFNwVlRtU1FKYWZPVEpNU2pZU1BSZHpjbw?oc=5",
@@ -1788,25 +1595,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc4bcba1b6a3929d": {
-   "title": "XRP holders targeted by 'quantum threat' scams; do not enter secret wallet details - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzRYYnhvRG9NaXpYdk5BN2Y2YUJ0TEtlWG9LUndMbjhNOXlUTmpfbGNxNTV4VHZKYzBaZ2MwT0RlSEpDTDh5TTFYZkhBOE1BajZQNlU4RjFTcGRTcmlyV2stRFp0My10UTZmWE1BU2tUZG5qaV9FME5maGk0ejlYMThpSnVzVjV1bkFmWVVOVjNYa2hSWFJYYmxuLXo3bnl1NW0xYkVuZzFRQ2NQek5fOEdaeFBjc3k3UG5sZFAzdXp0WjA?oc=5",
-   "summary": "XRP holders targeted by 'quantum threat' scams; do not enter secret wallet details 디지털투데이",
-   "published": 1796862343,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796877659,
-   "id": "fc4bcba1b6a3929d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -12435,26 +12223,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00145f4d3cb003ed": {
-   "title": "Ethereum vs Solana | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
-   "summary": "Ethereum vs Solana | Blockworks Intel Blockworks",
-   "published": 1796862545,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796913659,
-   "id": "00145f4d3cb003ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -27384,7 +27152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d23182174cdb5632": {
    "title": "DDSC integrates Chainlink reserve verification and data feeds on ADI Chain. - Pluang",
@@ -35582,7 +35350,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5952d3492c9f9e54": {
    "title": "Orbiter Finance Price Today | Live OBT Price, Chart & Market Data - Binance",
@@ -35599,7 +35367,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -39945,7 +39713,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "252f68e19035ef69": {
    "title": "ServiceNow Tokenized Stock (Robinhood) Price Today | Live NOW Price, Chart & Market Data - Binance",
@@ -42706,7 +42474,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6f0b6e09673f225f": {
    "title": "Zcash NU8 Upgrade Hits Testnet as Zodl Readies PQ Wallet Option - CoinGabbar",
@@ -47282,7 +47050,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9b40679bc56f2cb3": {
    "title": "XRP price at Dec 11, 2026 at 1pm EST Prediction Market - Robinhood",
@@ -47663,7 +47431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "77eab7c57c4c8d6a": {
    "title": "Litecoin Climbs 10.24% In Rally By Investing.com - Investing.com UK",
@@ -49754,7 +49522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a63723a570e349b2": {
    "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - KFOR",
@@ -50899,7 +50667,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "153ebf512b476411": {
    "title": "Is Bitcoin Dead for Real This Time? - 24/7 Wall St.",
@@ -55673,7 +55441,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a0c0b85d420748ff": {
    "title": "Trump Media's Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins' Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - 24/7 Wall St.",
@@ -55692,7 +55460,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b39bcdb9a08258c7": {
    "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
@@ -55771,6 +55539,121 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "08e37346b482cc6e": {
+   "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause",
+   "link": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause",
+   "summary": "Loopscale put two Hylo-linked lending vaults on hold while Hylo investigates. A DeFi analyst estimated a suspected exploit at about $5.1 million.",
+   "published": 1797034881,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797035482,
+   "id": "08e37346b482cc6e",
+   "score": -0.772,
+   "words": [
+    "exploit",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8968478387026485": {
+   "title": "Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc25kTWdha3BvdFA4RnRVdXQtM0ROWDl6T2ptajZfemVMejBxamlFTmRjT3RiR2xNSno5MFNpLUxfV3ZOLXZidXA4azNkUjNYaUFfckNGenpQZjZNVTIzSFAyM2Nza3FUOGY1RHE1NlFCYk91ZEk1TGhjQm9mNjY2Y3dhVGhNR0k?oc=5",
+   "summary": "Goldman Sachs Scraps Bitcoin ETF PYMNTS.com",
+   "published": 1797035249,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797035482,
+   "id": "8968478387026485",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0337e28e65cb2639": {
+   "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNX3VDTkxDTmV6VGl4R01Jc1JEYU9fMjhYRmVyUHp1VkV4ZFI2QmV6emdPbG95VWtJUFdWd3dKSG9TV2VPNXFHNzFkdXNvRC02RDRLSlo5S182TGhEcDRHTFlMZjdPRnkxT1RrY29tMFJ2X01UdGN0ZVJkemdnYU1jUDJ5aDNtYkNLMXA2VFRsaFRkOTBVNFBWQTloTUJUTnFRUlBkMUJLMXlXdlpZZUlJWEZqN3ctSHY4TzVBSFRxc1hZQ3JPcUw4QXdrWHBwTGgwWHNPb3o3QlJoQjZVb0xBWUl6OVBaMlgzMTh6S2ItSGs2VHpHaDJjMHQxU0t1TXFyYkM3OWxSdnB3N1B1SFlJdUh2ZWhrOF9ycjE4ZWhSN1JsanduMWR6ZDI3QXUxbzJJbkpTLWFOeG1QanpWMW1VX2dUZm13d1BfQ01nX2VFMUNydHFzNkZhNzRTME1XVXBxWTNZeFVuQ0M0UDlyVldUWG1DQjBJVEU5eHlSTXNQY3RlOGE1OWU3dg?oc=5",
+   "summary": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls The Globe and Mail",
+   "published": 1797034129,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797035482,
+   "id": "0337e28e65cb2639",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "32668adc0e9255ac": {
+   "title": "Solana Price Prediction: Can SOL Rebound Toward $295? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN09fWWpuWklaazI5NXlSWmlicF9Zc0dQWUFNdzVSR21tb3ZkQjBUTVdDcHU0UjR4WEZpSUtnWGFvSDZIYlJPemJwb0RTRWxtM2JTRkNTLW5TdFU5cDdBbEFKSHRja081NFVyRVdOY2dYVXhpdDdudm8zM1hfLWJmWVRfS3NvaDN1STNCV0p2Q3psUdIBzgFBVV95cUxQd2pPRzVqaVE0Z2dIY1U5UXM1LTV6d1N6RlNzZlhZeDFwa0dnVXJYVm9HLXQ1NWgxLUJ0eDZxcDlyUHZSeVZkaW1tR2hTYWxqb3U2TVFhRWlBdFN3bVlPVE91MjhoYkhDc2dRZ2k0UFVnSmVGcE5DLWkyZ3lUMzg2TlZya0RmMTJBUUExMzVwSnlCTzNPUHRrd0tjR1doMmpwYVRCX3lJbnlXUHpuVkVsQk92SmhLY05pQTMwd0hDVTBFUGFvekdPMXlQYUlTQQ?oc=5",
+   "summary": "Solana Price Prediction: Can SOL Rebound Toward $295? Coinpedia",
+   "published": 1797011056,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797035482,
+   "id": "32668adc0e9255ac",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d5b25b08fe93991f": {
+   "title": "Extended Price (XTEN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00MlMzcFBOTWRyM2diMlRwVzlDWk5nSVRidURpU1duZGdLYmNKVGE0NHFuUDhnNndOWVhBLTNDT095cGJ3MFI0dDFSZHZGWUpnTGNB?oc=5",
+   "summary": "Extended Price (XTEN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796993220,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797035482,
+   "id": "d5b25b08fe93991f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1ba42fed4f21dece": {
+   "title": "Mortgage Rates Rise in Weekly Survey After Fed Raises Rates | Today, December 11, 2026 - The Mortgage Reports",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFp5Y0VXZk9JdHlmOHZlNE11TUhPcW9tekxqNXJXRHpzN3o2Y2FaM21YS3Q3djVma3VMblNLUng4bWgzTVRUWHQ4N3pNMlRHOWlrd2VqM0VXY0dGaF9CV2hpZl9EdERNTEd3T2U1UmJCQW9wMkg5X29qSnlGU0EwaTZ6TkhQLURXbDZ3Z0VrN0E?oc=5",
+   "summary": "Mortgage Rates Rise in Weekly Survey After Fed Raises Rates | Today, December 11, 2026 The Mortgage Reports",
+   "published": 1797017900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797035482,
+   "id": "1ba42fed4f21dece",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
