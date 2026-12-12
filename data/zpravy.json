@@ -1,80 +1,5 @@
 {
  "articles": {
-  "08aa23cac09a8d7a": {
-   "title": "Crypto Regulation Explained",
-   "link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
-   "summary": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining policy, and international coordination.",
-   "published": 1796909180,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796909476,
-   "id": "08aa23cac09a8d7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "83f7faf69d947151": {
-   "title": "Can you spend Bitcoin you bought on margin? The CFTC is asking",
-   "link": "https://cryptoslate.com/can-you-spend-bitcoin-you-bought-on-margin-the-cftc-is-asking/",
-   "summary": "The regulator is asking when a US retail buyer can take delivery of the coins while a lender keeps a lien. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796909455,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796909476,
-   "id": "83f7faf69d947151",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5c59085fc85cf49c": {
-   "title": "Bitget to Delist ACE, Plans Refunds for Users After Bridge Hack",
-   "link": "https://bitcoinist.com/bitget-ace-delisting-refunds-bridge-hack/",
-   "summary": "Bitget is moving toward delisting ACE following the Fusionist bridge hack. Other major exchanges have announced different approaches to token recovery and customer compensation.",
-   "published": 1796908935,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796909476,
-   "id": "5c59085fc85cf49c",
-   "score": -0.995,
-   "words": [
-    "delist",
-    "delisting",
-    "hack",
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "0aac13674010ce4b": {
-   "title": "Purchases by New Customers Rose 26% on Paybis During Cyber Week, as Cyber Monday Crypto Buying Ran 17% Above Normal - EIN News",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ0xnSnJDVGJzb2RNWUZpV0c4cDM2Nk9Xa1cxejA5Z0NMaVVpYlpQaGxDRmFBYlp4eF9xWk50cWpiTUp4eWZiWlZISDZfek9EQVRoODRQWFAxOEdPQnludW5TdzFZSTY5TG93ZThkS3lGTWVnSXNuNGpzN1VCZGdUQW1sMGFoeUV2TVNSbWJlcTVncENVQURHRFdEMFRZUldINlo1Sk44T3Z2U09IYkZoU3M0N0NpYUNTcHltdVRtcF9qTl9OQTZlTUN5X0x2Y05kOURDaE5fTWg3WUljNHBvbzl0b01ueE9qSlE?oc=5",
-   "summary": "Purchases by New Customers Rose 26% on Paybis During Cyber Week, as Cyber Monday Crypto Buying Ran 17% Above Normal EIN News",
-   "published": 1796909040,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796909476,
-   "id": "0aac13674010ce4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "87f0a52d8cb3e308": {
    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
@@ -155,80 +80,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a6ae235ca1f9abe3": {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-   "published": 1796909400,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796910063,
-   "id": "a6ae235ca1f9abe3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52ce98a012e0cfdc": {
-   "title": "Bitcoin price retreats ahead of US CPI, but these altcoins are rallying: Market watch - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2eTFmN05tMWtWNERIT1hieUhRNms0X2xieGhBdV93T3RUd1EyMkJVOTIyZFUxbmd0YUpUYks4MXpqeG44YzIwRm53WWstNWlSU2xxV1dlZ3JfeXJKeXZvQVVRTEFOY3BhT3ZNMTl0U0RlcjFPeTJLc2RyNlZBdw?oc=5",
-   "summary": "Bitcoin price retreats ahead of US CPI, but these altcoins are rallying: Market watch Crypto News",
-   "published": 1796908960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "52ce98a012e0cfdc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e4ca0f6f2b0c9756": {
-   "title": "Building Verifiable Provenance for AI Trading Agents on Solana - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcm9RN3RRaGszeG9sOUU3VHB3ODI0SXVFOEdHelg0bnJUYVpyU3B3XzlldUJuV09SVjFqZVRpekpkQ2FITG1sTEFjTi1fRGY4X3JvSE8yWlNlNnFTbTYyLXJkdGQ5OUhpWk5wS3pkbS1VeGluSVl3WmpLSVFUZkhlQlpDN0VaUlktekVLR29B?oc=5",
-   "summary": "Building Verifiable Provenance for AI Trading Agents on Solana HackerNoon",
-   "published": 1796908873,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "e4ca0f6f2b0c9756",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "38bd372db1fd24ce": {
-   "title": "Forward Industries borrows $141.4M against 2.89 million SOL from Galaxy and FalconX - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FVVpkWE5XN182bkN6Nk1vVmliaXppeHQzTUNHZk9nUVJsZ0s3bmNjRkk0OVdWZE1KenpFQkMzTG9SUEZSZ0M3NFBJZ1NYRS1XbEphWDZKdEwzZEhlWU1lYzIwbjZFbnM1enhzNHJPX3lSNXFpMlpfeQ?oc=5",
-   "summary": "Forward Industries borrows $141.4M against 2.89 million SOL from Galaxy and FalconX Crypto Briefing",
-   "published": 1796909303,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "38bd372db1fd24ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4d8a54ef5db7b74c": {
    "title": "Pump.fun says bundlers are shifting to block 1 after its block0 fee - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkVFRWUFI1Q0FJUmFDSDNIOHd4VmZjd3paSVVfM0tNemx3N1l1ZkNlWVJGR2JqdDRnRXJ5N0wycEg4dVYySHlhV29VVTYxZl9FbHk4WWdRTGo0WFBnY1RFSHZmUUZTZ0lyWkNxbVR2dVo?oc=5",
@@ -243,82 +94,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a72b70698e32607a": {
-   "title": "XRP at 80 Cents, Down 56% in 2026: Will 2027 Be Better? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVpmYy1GQ2RhSV9ld1hKRUFmMXAxdXNKMXZ0b3BBQkJ6QmVRY1BwdVBIZGZOeXF2cHFFcUllSEFCdGFqU0NkSkFidlk1REhHUUdsd0NBaU5uVzBCV2t6NXUwNUczS3RBYjg0ejU3NzJRdEcxOVh4SjQ5MVh6R2g0UHRZSG9iWXFDWXdYSl8xbU9QRUQ1S3MzTXlFckh6LVVkX3o1MUZKS3R6S1BBcXJUcHM2Yw?oc=5",
-   "summary": "XRP at 80 Cents, Down 56% in 2026: Will 2027 Be Better? Benzinga",
-   "published": 1796909409,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "a72b70698e32607a",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e47f48473728ff0a": {
-   "title": "Dogecoin fell below $0.05 after the Fed raised rates, while its current downturn reached a record 2,038 days. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdmRrdWdOZ3R6eG4yZ2VTcEVqMUxHYkRVNDdhUlBsLVhFSjhPRGRVb3FFcjN1cm4ydXRQM3dxb2xUQVpIdXJEdVh4cm10VTJiNmhSNnVBUWFsMlg3RzhTbkxBdlBzZVlPM1Y3NmZrVkNjZDFFTHhvOVVMcWwtRXdrR1FuWkJJb1IxSlNMMw?oc=5",
-   "summary": "Dogecoin fell below $0.05 after the Fed raised rates, while its current downturn reached a record 2,038 days. Pluang",
-   "published": 1796909108,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "e47f48473728ff0a",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "087f71224d968850": {
-   "title": "Intersect Says Membership Portal Attack Exposed Some User Documents - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01aHY3T1EyLWJ0VjRRWC1wZjZNT0hUM3N3VGRhZjlhYThEaTB6MXFQSEQ1bmVIdnBrV0NsbzQ1dUVxVExGS1k1Q3I2NkxoODZ6Mk94N1F4TjRENzA?oc=5",
-   "summary": "Intersect Says Membership Portal Attack Exposed Some User Documents www.tokenpost.com",
-   "published": 1796909008,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "087f71224d968850",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4e8955db10028383": {
-   "title": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEJfUGxIcHBHR1VPQ0xLMzlSVDQtRmVoOU5vSmRCRWZhanN3NXI2Z0luNU9fRURNSVplNFJvT29oSTJ3bFU4SVNUNHpDdzFfeEwtVG8zb19LeXk3UDdoMENtWDlSWjhzQzlHLWRWN3F5WE1hdEZKeU9oYUNoX1NsSVd1ck53elFZMWlaMnFhdEdoZWVHZEVBTWxNdFZKM01GeFZOQURhLU9RM0RWS1I5S19NeGs?oc=5",
-   "summary": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks NBC News",
-   "published": 1796909471,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796910063,
-   "id": "4e8955db10028383",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -356,25 +131,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "d2227e710fc623fa": {
-   "title": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVXhSUkVlZWR0OXhVZmZ3VFBRVmdfNFhPZjZwRFkyc0hQZE1YdmlHTHZnUkFqTHVVcTVtaW5sTURCTkx1RVRyRnZLazlCMXFSbEllVE9qc0gwY01QSE5iLTZVbmREZTcxUTBjcV9rS3dxdGdzejh2bHZldGoyanpXbURUMzhfYTQ1Wm1GWTBUQnN3VThoeXJZQ3dqLThzYTI2TWpiX2RTOUZxQV9mX0s1MkR5NWF5SXhXSml4NHNB?oc=5",
-   "summary": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. Nasdaq",
-   "published": 1796908920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796910063,
-   "id": "d2227e710fc623fa",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "6578073e39566b1e": {
@@ -511,57 +267,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "4b87aaba0d284f31": {
-   "title": "Crypto Regulation Explained: A Beginner's Guide - The Block",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OM0FGSkd0QTd5Ri1LOWFGZXVTNURGbVdCM1dzUE9oa3hjRXNEaThZMkRCUGVfcWZ4SmhuaE5oT2tRUnBSRV80T29IV2lNMnMwODkzNUpySnJLbXp3NXNhaThPYUotaFY0WVoyZnZKMndacE83SXJoVnlWWQ?oc=5",
-   "summary": "Crypto Regulation Explained: A Beginner's Guide The Block",
-   "published": 1796909340,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796910669,
-   "id": "4b87aaba0d284f31",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b21b702914c9d4b3": {
-   "title": "KuCoin EU Challenges Austrian FMA Order Prohibiting Business Operations - FF News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3Y1enBZbTdIdnJDVWhuVjNOalI2ZmFUYzVHZ2wtWGl2T3dOUVkwNnBmWDIzdXJmcmViR3ZTbXFyM2dJR1dNY05lT3RjOWNXYU5laHFsSHU2YkR1cW9DSjNCZWFqZEdYYXR3a1p5UkhtTXhnSWk4S1BGd3ZyNEZEM1lSWVlUX0lFZjVDSU51aUJjOVFhQXc?oc=5",
-   "summary": "KuCoin EU Challenges Austrian FMA Order Prohibiting Business Operations FF News",
-   "published": 1796909426,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796910669,
-   "id": "b21b702914c9d4b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e667065dbdcae856": {
-   "title": "South Korea to name, shame and sanction state hackers under new cybersecurity strategy - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SU3VUYzFTSi11VUtCOHNrN1dFNUotaGpuTW9SWE5sLWkxMThnZ3VnYm1ra0s0QkRob2pYTFQtUFNDdlNVaFp5YVExRzFxQmdnSW5ZcE9QU29sT2ZScGtYTWl0NWg1ZFIxbi1QbEVFamhVTFJSM3dr?oc=5",
-   "summary": "South Korea to name, shame and sanction state hackers under new cybersecurity strategy Cryptopolitan",
-   "published": 1796909422,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796910669,
-   "id": "e667065dbdcae856",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8260be31b12d84d1": {
    "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock - MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0JTNERUTGdaWTlzb0NVZWxFcWdhZlNIV0I3Y0JvSnFtalBYX2ZrOWhiQXpQZjhUYWFMXy04Zk9MeW1sLTFJSnZqZmN1UngzQjRNY0xRTnJ6Zk5UYkVvTkNPQnQ5WjkzZEZNbVdnenBCUVhSMjlaUjV3TThiX1c0cHkxb2U4X2ViUThpaHROUmNnVEY2N1ZadE95cmY3T3hBV0Q0WHlUMTBjeGNUU3FWRFQxNlROUGttV0tBY3YtTDlNWnlLR2VfUk0teWRkd3hPV3dNZ0NYWHNUZWhMX1NiaDEyQ1A?oc=5",
@@ -675,23 +380,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2e4739c0798b5a82": {
-   "title": "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5",
-   "summary": "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) Seeking Alpha",
-   "published": 1796909417,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796911290,
-   "id": "2e4739c0798b5a82",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -810,25 +498,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b018cbf4c32facb5": {
-   "title": "Can you spend Bitcoin you bought on margin? The CFTC is asking - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkNsekdyUE5fcWZvd3M5Z0p5dkRQYWZTXzNjTGppUDZKS2VvZFlCRW5UOFRiNDEtN3VzOUxTckt6cTVIRjdkSHJnZEpkUmN6RXlhSW1sZjdRSTVrRWJSN1NpNXV6Wkc1RUJMVngyQU1pQnZ5ZHpSeTgtN19NZDdEYjJzWHoxWl9lWXMyM29aTQ?oc=5",
-   "summary": "Can you spend Bitcoin you bought on margin? The CFTC is asking CryptoSlate",
-   "published": 1796909455,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796911855,
-   "id": "b018cbf4c32facb5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b655d26c51a20328": {
    "title": "Bitcoin developers propose Tripwire rule to disable P-521 after a catastrophic break - TradingView",
@@ -1055,42 +724,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "32890ca2a136d75a": {
-   "title": "Lummis Bill Targets Bitcoin ETF Fork Policies With BlackRock in Focus - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NeU9lLTNlSjYwV0VnVnpwTGVzemRxd19Ra1ltYnFTMXZkVW9lSlh1UUpaRlBVUUh0M0JXVGNyWEJKaDFHMDFDbUYyMXhLeEoyQW1Yenl1RUR6S0RiLVhOZ2tFbzZZdVp5MTVBbncwWnVmYU5RWHU3ZlV5emVEdw?oc=5",
-   "summary": "Lummis Bill Targets Bitcoin ETF Fork Policies With BlackRock in Focus Crypto Economy",
-   "published": 1796908887,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796912477,
-   "id": "32890ca2a136d75a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94f4943d393704a4": {
-   "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEdTR2EyYWpIaUhndExfT0MwYVVOd21MQXVLWmZaYi1XdVNZUWZIeUpTVk1zUGpSWFVjbmIwcDBaNndidjc2MTEyaXJVWFU1MVZGeVNNRkZDOTZKbElSU08yNE5ZTW9kckdWczNWRUo1LUQ0dmpmSmRLX0FfNjQ0SzQ4NWxsQ1hjb3c5TXpQNkx2eGtNeG9zRWdkalppQQ?oc=5",
-   "summary": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning Yahoo Finance",
-   "published": 1796909067,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796912477,
-   "id": "94f4943d393704a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bb7346f0619159f8": {
    "title": "NVIDIA’s Disclosures Prove Quarterly Reports Are Essential for Investor Protection and the Economy - Better Markets",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSU53SG5GbkV6cE1oTHR6NW5CT0YyMjNXREZ3N0xSdkxFUGg3R21aQW1McXQ1VU1aOXlrbFdBUHJtdXBmUFVGS0J0NWszdUoxTFBuNi1qUEpIVGczMEhZenMxNWpsZzRpajNpdlpWXzNkLW1UUDZWQmIxX2VFUnh0aExhU1dyS3pVSjk5NzJFRXF6SXVMQ1p4REM0X2pZazAtQXlQWXNVQTJzQlRKTTRLSTB6NW9lRDZPSnJwQ0FlbExCT2ZXbVdkcS1qd0REUQ?oc=5",
@@ -1303,25 +936,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "dc3b2dab5b000030": {
-   "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOVjJDNVRCRmpHc3NIRFRJSVd4enA5NW56TXc1VFZ1VTlqTzJFVjFjX2tPZ3NzTWhYWVRGNmdvQ3hDd1hHcEpPdk5LbjFFM1FLZ3JJU0x2NjhVcTZGTWhkOTkyeUVtckEya1BNOHdrMFlmNjRYNzJoNWV1clBBRlU2NEJHTFVGWVNpY0JacWtTbGsxQUppOXVyaWk3QmJlX2l2UldabDd5cnlLLVJqbVdlRnhzN3ZoenU2YWM3bWZibURyTkdoLTBva2VqZzFtNlJRNnRMME9xRkR3azJOTDZBanFiN1VGcmJCRGVuOF80clJfTm9fYkpMUG1zcVpnZmV3Zms2d2ZyZzZvb3prdnU4QTNJTFItcE1TQTV5V3dn?oc=5",
-   "summary": "ChainLink (LINK) Price Today | Quotes & News Moomoo",
-   "published": 1796908975,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796913079,
-   "id": "dc3b2dab5b000030",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 11
   },
   "4cd423cd499852f2": {
    "title": "Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask - Yahoo Finance",
@@ -1917,23 +1531,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "fb1930f81969bca3": {
-   "title": "US markets subdued after Fed signals more aggressive stance on rates - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRTA4dmtWdHRxT0gyV2FZUWs2RERJbWlmZTBGbG8wMDYyMzBxY05NanRVeHNHLXZCbmd4UjBDbWsybTN3QnVjdGVoM21PWmVZcjFGQnlvUU1qMFdRM3djdTBWZjEwS1RPdGxpZzdXN1VfZ0k?oc=5",
-   "summary": "US markets subdued after Fed signals more aggressive stance on rates Boston Herald",
-   "published": 1796909473,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796914892,
-   "id": "fb1930f81969bca3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "a7b2f1155de329ba": {
@@ -3776,25 +3373,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6f50329eef446a23": {
-   "title": "0.5 OHM to BNB - Olympus to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kcTlNbjZ3WG1UYkVPZmxTNy1lNWItZnZibGxvS3g5TEZYc0lPTjB1R3h6bTJ6SWl6RXZXbHZMSVpwZlN6dnJvVlFGa3ZjSGpZLU5jUjAyU0VXZWxab2dLb09aaHY3SWhy?oc=5",
-   "summary": "0.5 OHM to BNB - Olympus to Binance Coin Live Exchange Rate Bleap",
-   "published": 1796909003,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796920279,
-   "id": "6f50329eef446a23",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "6116f1d0d9f5a25b": {
    "title": "This Won't End Well! FED Just Projected Way More Rate Hikes... TRUMP FURIOUS! Google: BTC Is Secure! - Howl.Link",
@@ -6424,25 +6002,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 20
-  },
-  "97043d60348a7465": {
-   "title": "5 OHM to BNB - Olympus to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWXzViaG9TaVdsbHRHRjB1OW1oX190Nk03X0tMeldNTFJEbmp1LU1SQ3F6M1lDN2p0ZFFaOTJRemdRY0ZYOGlGaUdfVGU2VTNkdy1oZFVzZFpwZDJPeHZSRWhWNHpUQQ?oc=5",
-   "summary": "5 OHM to BNB - Olympus to Binance Coin Live Exchange Rate Bleap",
-   "published": 1796909142,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796926264,
-   "id": "97043d60348a7465",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "30ff4ffa5310bf78": {
    "title": "Dogecoin price: Vexo Wallet releases new DOGE security controls - ad-hoc-news.de",
@@ -10148,29 +9707,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "e1fa4c3d2cbfa893": {
-   "title": "Bitcoin sees $153.29 million outflow as Solana leads inflows - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vaW9RSzA1bnl5UHVjRDRYa1A2LVlOdTVaeGFIaWxEMm5oa3FLTFVxTGZlQ3pwZEtNQmtCdzdmeVpNajdGUTJRX2UwR0RYZEhZZnVyZy1HVXZhZw?oc=5",
-   "summary": "Bitcoin sees $153.29 million outflow as Solana leads inflows www.tokenpost.com",
-   "published": 1796908876,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796935259,
-   "id": "e1fa4c3d2cbfa893",
-   "score": 0.149,
-   "words": [
-    "inflows",
-    "outflow"
-   ],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "72d0899e4bdbc6fc": {
@@ -36768,7 +36304,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a036a29586c0b1bc": {
    "title": "BlackRock sees major opportunity in tokenization but warns blockchain adoption alone will not drive token value - Crypto Briefing",
@@ -53181,7 +52717,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b3f94ea5d848a2f5": {
    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
@@ -54459,6 +53995,117 @@
    "kind": "trhy",
    "first_seen": 1797081661,
    "id": "1d57ce755073ea89",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "77804d6299a41130": {
+   "title": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
+   "summary": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes Investor's Business Daily",
+   "published": 1797081480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797082280,
+   "id": "77804d6299a41130",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aaf89e7d67ea24e7": {
+   "title": "Why Is Crypto Market Up Today? Whale Buying and Shutdown News - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeHNEX2pRN1gxRHBRdlRlSmtENnQtUldxbV9nRjkyZmRhTWZLeXJBTWJKZkNNMmotUFNQM2lLMUowYzJlQTZiWjZTTnVxR3hNdnJDdW5EN2tJZG4tRE1zSndFNGU2T21zZmVxOVd6WHFrZUJ0WDhKdGVGdUFRcXpXVXN1QXByVXBfY2lOT3JqamRNVHZtdVE?oc=5",
+   "summary": "Why Is Crypto Market Up Today? Whale Buying and Shutdown News CoinGabbar",
+   "published": 1797080640,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797082280,
+   "id": "aaf89e7d67ea24e7",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9d5dd3e972a0d37": {
+   "title": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzYtdHQ0amtWN0o3bU5aNUZiRVg4WE1feXhSejJfSjdyLTdqNllKYTRVQjFZWE5GSEdsZ2J2aDR1MnprTnl2RjBPY1FwYlItQUMxc1JwLUdfVmIyZGdrd1A2a0VHbHJYNEJ3SEZmRWFFVkxhbkwzY0ViMS05YnNydURicHlwUjV1NFHSAY8BQVVfeXFMUGdDYzVobjFack5scTJsTFB3OTVVYmN6UWk5V1g2TGwzanM3OGRHbnkwWGlYZ1JMcnFuOTVDdVNzQWJoRHhuWU53WXgtMlU2Sm10bEhrMVZDSU5RQXFwbEZLQUxkNmJEUUhRaXRWQ1BLWGxDczVIdGpISUJiZ1FYN1ZqSVlQeTd4MzA0QTdST1k?oc=5",
+   "summary": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X U.Today",
+   "published": 1796996626,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797082280,
+   "id": "e9d5dd3e972a0d37",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dacdb9eb755154e2": {
+   "title": "Nvidia’s 10-Q Warning Is “Very, Very Bearish” for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGpQcVJCYUxhNnFUb00xb1Zkb3p6WmxPVE9VQ1VIYldURVBTRDQxenRCUnNHRVRlTDcwRHNqVWwxbERySzViSDJtc0hUMUZEb1hfaUNRdGotSV9oSHB0TllZNHhNaWFvV1hzdnlaeTdfdmJBWkpmMHJBbGZGaFJlSGtGbnlKSmNNY0ZhR1pRd0VQbVE?oc=5",
+   "summary": "Nvidia’s 10-Q Warning Is “Very, Very Bearish” for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry Yahoo Finance",
+   "published": 1797078997,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797082280,
+   "id": "dacdb9eb755154e2",
+   "score": -0.874,
+   "words": [
+    "bearish",
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbed9019863324c8": {
+   "title": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkJLOEVtLWNYRlZQR0VGNVdCZ3JGZk5BU2VxNHBiQkZmcThkWGVMWHd3d1lBdHlKdE9wSTVBOVpPTHpDbHJmNFI1UVNHNTlxcF80MjBrTVlBX3hLS0p0TkpFMTJSZkYwb3FrOWc1blQwWl9HYjljdmdxSFEzOWp0Y09ETE1aWnIyLUhrdHdiY2ljczZLR1IxQkJrUQ?oc=5",
+   "summary": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus Yahoo Finance",
+   "published": 1797080947,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797082280,
+   "id": "bbed9019863324c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48879bdd6b499690": {
+   "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5",
+   "summary": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) Yahoo Finance",
+   "published": 1797076562,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797082280,
+   "id": "48879bdd6b499690",
    "score": 0.0,
    "words": [],
    "coins": [],
