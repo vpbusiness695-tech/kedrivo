@@ -1,43 +1,5 @@
 {
  "articles": {
-  "88ee26e2e1084dd3": {
-   "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
-   "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
-   "published": 1796880000,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796880055,
-   "id": "88ee26e2e1084dd3",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1724f1bb19ecd5f": {
-   "title": "Lummis Urges SEC, CFTC to Use Stalled CLARITY Act Blueprint - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SOF84akdtZExqZ3pVRms2MV94MlkwMkJzWFFDOFVBZG55ckM2bWg1WFRHQ0NNMFJ6LVdWUEpPVEdTWmh6dFFOMHNMY1RpMUowZWxDREhTYUEySm8?oc=5",
-   "summary": "Lummis Urges SEC, CFTC to Use Stalled CLARITY Act Blueprint www.tokenpost.com",
-   "published": 1796879818,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796880685,
-   "id": "c1724f1bb19ecd5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8f2581ea6f456d82": {
    "title": "Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVBaYnliWGxybnJORGVZMS1IYVRXQlNBeTFtbm40RHlheTI4UklmdzBFSXNkX3R3MHJqSW5vUVZZYTBaNE01NVRWTW5BdWVlSkdxcWI2cmNzLW9MUnFxeFRkd284dGlWNF9pUnZIa2lNU0FfMVJDS2lkMUo1a0F5TTl3a2xSekFsLXc?oc=5",
@@ -528,25 +490,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a8c3d5ec65b48147": {
-   "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzk3X2FPbWJoTG1lc0lnMGFoVkVSRVlEUFJUVmFBTTlveTVHQko1dTZlRzhVbHBKVU11a19PN1h4bl80bk54N1JYeTl5M2lWY21ubWFCUHQ3TTNuRkNyQVRNY2JtNGtQSFItY2pEVnFJS2xxU0NlXzQ5Z3dVUFJ5YVJfQjltS1ktNGVUTWdtdjNNWk14VEVZVzBxMTZUMGhnRzl5eVlnSjBoc3NkNjh5LVhycVV3V19tekp0a2RTcWk2NGs?oc=5",
-   "summary": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting Reuters",
-   "published": 1796880008,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796884270,
-   "id": "a8c3d5ec65b48147",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "24896a9d94dae7b1": {
    "title": "Cardano’s Intersect Discloses Member Portal Breach",
    "link": "https://thedefiant.io/news/security/cardano-s-intersect-discloses-member-portal-breach",
@@ -790,23 +733,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ba442ada3d4fa24": {
-   "title": "Binance Announces New SAPIEN and USDS Trading Pairs With a One-Month Zero Maker Fee Promotion - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16cHpUbFhzekFfTS1pUEJjUWVPWDNGUFFxVlhIZVpjLW9nMVVfdTc1SUhNZmhhN3ZiSFh1cFR2d3VwalM1ZGZCWVNxbEhxMTdIMUlZOW96dF82MFJMUldzREwyX0w5c1VST2E0a283bw?oc=5",
-   "summary": "Binance Announces New SAPIEN and USDS Trading Pairs With a One-Month Zero Maker Fee Promotion Kriptofoni",
-   "published": 1796879700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796886089,
-   "id": "7ba442ada3d4fa24",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -25141,25 +25067,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a0f771cc548b5786": {
-   "title": "Ethereum ETH (ETH-RUB) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CUGQ5TGJ3TThMazAzXzZUZEpqOHdrTXZHNl9MX2NuemFVNE51ZVhYbDlEcmR0RmdEVGdoZVVEQ1hZUERYVW1NaDVNU2UxbGxkR19qcFNn?oc=5",
-   "summary": "Ethereum ETH (ETH-RUB) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1796879656,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796958087,
-   "id": "a0f771cc548b5786",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "417307a0fa9764d9": {
    "title": "Ethereum price on December 10: Live Odds - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5STlpLSEMwUVhTWDhWNUJrcDN1c05USkc4X09mTERNVFJZTEVCYU5hU3dNdS1nV1VTQkVvblFTbDVIRnRJMkw3M0ZxMGZTdDNhUkZpR0kzNnY1MFVhQkJWTHZ2WG80NW5jXy1wWEkyLUlYeTV0RkFr?oc=5",
@@ -27070,7 +26977,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e36950f42569258c": {
    "title": "BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk",
@@ -38681,7 +38588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a827bda6b3e7be35": {
    "title": "Ethereum's Glamsterdam Upgrade Locked In for Mainnet on January 26, 2027; Hegotá Shifts Core Focus to Quantum-Resistant Keys - BigGo Finance",
@@ -43396,7 +43303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "13185ad0d917dc4f": {
    "title": "Tacit Token Price, TAC Price, Live Charts, and Marketcap - Coinbase",
@@ -49637,7 +49544,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "aae0d156a72f1d6b": {
    "title": "Convert 0.1 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -53409,7 +53316,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4f16cf0ee5c484fd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - NewsBreak: Local News & Alerts",
@@ -54793,7 +54700,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "37d457d2153cda48": {
    "title": "AI Bitcoin Cryptography: Gates Warns as Armstrong Pushes Upgrades - CoinGabbar",
@@ -55302,6 +55209,63 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "2ef906cd4e1385bb": {
+   "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91VE9xeEJ0aFZEZVFxemYwdEVoN1dCUnNVRDZPeU1SQmlmR25NdFJlUEpWWE5LY1BJWWw5RGNYcXZJZ2V5YURaVWVDQjRIWW94VUU2ZkpR?oc=5",
+   "summary": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1796971920,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797052852,
+   "id": "2ef906cd4e1385bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "9df8613a9ad020fc": {
+   "title": "INK Network Price Drop: Did Phase 2 Trigger More Selling? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QdzF1d2ZfdXJ2WW9jSFBER1FrdzR2UjAwRG44V1Z5aVNUT0QwSDhiWTlPZkdXMlMxUFNQTUtjYTZudkc5dFNKaGtJanVhQjNxTzJVTjlZcWRxX1p3dkNVUW9JVlU5MkY4Y3JhSzh1RmowbXZhWnpKdW1LcWsxOTQ?oc=5",
+   "summary": "INK Network Price Drop: Did Phase 2 Trigger More Selling? CoinGabbar",
+   "published": 1797052380,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797052852,
+   "id": "9df8613a9ad020fc",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd6f6a2db7dd4b28": {
+   "title": "Cardano News: ADA Futures Go Live as Tatra Banka Joins OmniQ - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbDNmdDRGZ2U5Mkh2aEhSbnhLLVhTUGhMWFlVcm0tSnlvX1RvSmVfUmtZMjdPOUtITnhwSFlQYU4yeXYzT0h0VmVXNTlXeDFpdHc1XzQ1dDJPd2tQUVNuSXNXdUpIWnFSNEFGbUdNNV9Ob2htZE13R09nTjE0VW9lc0NLa2xVM2lLSkE?oc=5",
+   "summary": "Cardano News: ADA Futures Go Live as Tatra Banka Joins OmniQ CoinGabbar",
+   "published": 1797051900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797052852,
+   "id": "cd6f6a2db7dd4b28",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
