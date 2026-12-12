@@ -1,22 +1,5 @@
 {
  "articles": {
-  "3103d26b49827f26": {
-   "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
-   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
-   "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
-   "published": 1796872640,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796872869,
-   "id": "3103d26b49827f26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "444c0c0c1317e897": {
    "title": "US Fed lifts interest rate with more rises to come - World Socialist Web Site",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jbWNUemRuemVka1MtUVRGU0NCdXNwTjJoUW5OUk1Cd1VKbUZ5RUxUbFB5djVMR3NEbkFUVUhKdmlReEtHOVR6ZUk2cmlRQW42QVAzdkhPc0piWG1sVlN2SU0wRkR0UkRB?oc=5",
@@ -98,57 +81,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b708c4d809b3c977": {
-   "title": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets - The Block",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzdKcDV0XzdRdUxlcnhyODJFcktHU0ZBMkNFLU1QV3lJdDhyTTFjSGVxaVAzdnpwRm9PTXl3RHpHUW5nZjVybDRzWWsyMU5PVzBLcDlza3NWVDh4OHFOWHJQaXRCRHVDUi1xeU5ab05OSzFZdDVnekNmOGhDMXdQNlQ0Z3BnNnFfNVV3UU5nMVlvYWR0ZWF2Q3F6V3lNdlE?oc=5",
-   "summary": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets The Block",
-   "published": 1796872620,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796874057,
-   "id": "b708c4d809b3c977",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4e50a8311a9fdd97": {
-   "title": "SEC Trading and Markets Director Sets Five-Point Tokenization Plan - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HMGhEempRSFJKSUJpOGxYeDZMS050aldJVXpxaXRLZnJSc015b2NlUWo1OXhRQXNCTEdqeEVWbXVCaEJGakZpOEF4dWxYcXI2dExsR2gwdnhvRUk?oc=5",
-   "summary": "SEC Trading and Markets Director Sets Five-Point Tokenization Plan www.tokenpost.com",
-   "published": 1796872320,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796874057,
-   "id": "4e50a8311a9fdd97",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6719b96ac12c318": {
-   "title": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemliSHpLRENORnNWZFkwcV9OREk5VHpQV1VxR2VXSjRZd292MXVnTlZIVjNyc1NXaEZ3Z2kzN1lvVHBYSVZYMWxYM1lRSUY0RWNaMmNpaDNDbEY4UVdHYlhWSU1fbXBLZEpZbGhiMkYzSDEzc0cxWEZUUTdwWUZMNDVWTVpYTmpWcTVQSlY2V21zNEU5RTVEZFVPVDJaSUM4dGlnX3cxM0JnNGEtM3lqbFV5MTNHNnc?oc=5",
-   "summary": "Here's What $5,000 Invested in Nvidia Could Be Worth by the End of 2027 The Motley Fool",
-   "published": 1796872560,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796874057,
-   "id": "b6719b96ac12c318",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "18cf789d6e137fc8": {
    "title": "Bitcoin's 477 \"Death Pronouncements\": The Real Test Posed by Quantum Computing and AI - BigGo Finance",
@@ -28439,7 +28371,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "e36950f42569258c": {
    "title": "BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk",
@@ -29182,7 +29114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "cd5395475c642f5b": {
    "title": "U.S. Banking Regulators Finalize Basel III Endgame Rules - www.tokenpost.com",
@@ -39541,7 +39473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "53310a196149ea2e": {
    "title": "Nesa Price (NES/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54163,7 +54095,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d9733f44a5e30fb5": {
    "title": "XRP price at Dec 11, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -55536,6 +55468,106 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "f68ff5e01c00db13": {
+   "title": "FWDI’s Solana holdings are 73% underwater – It needs a 272% SOL rally to break even - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdS1DMEVscDBhYkdOYjhVaE1WOUhzZW94amt4Nzk1UHhSNjJTVExZQUZ1X3JvQTBvMzJMRWN0cUZMM3NPMUEtVHpxaTZhREJselVkNTVmYXBXeWRHTlhVQnRlRW1FcFJCUXlCa2Z0cXAtbWRQZld4WFV6YXZnRk5VekQyRDhjdHJmQUFlTXBKTVh5M1dLbFNTZVpvckVtQUJUaFN3?oc=5",
+   "summary": "FWDI’s Solana holdings are 73% underwater – It needs a 272% SOL rally to break even AMBCrypto",
+   "published": 1797001212,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797045657,
+   "id": "f68ff5e01c00db13",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc38122647825af4": {
+   "title": "Near Protocol (NEAR), Hyperliquid (HYPE) and Solana (SOL) Price Analysis for December 12: Are Bears Dominating Again? - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnQtWEsydFZhdVNZd2NxMXpkaEdJV1hwZ2lXS0pHRWxiZ0VpaGNWWHJtTVhlRzBLckNWVXpsaTRHUWtQVWl5eVZWMVVaaERVLUpzei1nZVdmQnFYT0F0V1lIZUJPWUdlUTFCbzRpTGVzclZrb1Z2R21UVmZXa2tVYTBhWjdHbzJTYUVzemVnd1lrSC1NakRHNzdsZHRsQjNsUGpfV2NQV3ZIYWJSbnBXT3dEbW1BSzJKMUVQSDhqSdIBxAFBVV95cUxQbGNkN0ZNdVhBc2d6MFVDS05abmplN2JqSHhxcVB4VE5qVEZ4UVBYQmVUam1zd3NjYWZLZEZvYTFadVVTMDNPN1JEWlpncl9IY2VXNzAwSXNndE1FT1lkbjFiblMwR0NBMmk4anFxaVpILWVMSEZlekk5LURrVW9mWksxNldCSkVJd2QzTjVSbENhUllsWVBvZjBETXAydDg2RUp4VHpwSThnY3o0a1dMdFRRZXUtQkRaWXpuME1zQU1zZThS?oc=5",
+   "summary": "Near Protocol (NEAR), Hyperliquid (HYPE) and Solana (SOL) Price Analysis for December 12: Are Bears Dominating Again? U.Today",
+   "published": 1797033953,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797045657,
+   "id": "cc38122647825af4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36958f616e3ac27f": {
+   "title": "S&P Is Changing How Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and XRP Are Priced - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTTMxbzdsb25XdDhWbkpFeDhLZGNxdUlwM3VMNTBoWkkxLU81MTVmS1pCYU9pRnZaVnI2REF3UTVLbDZKRWFlV0syNk5FR2RpVWRfMGJpLVZtZFQ0SE4yMzM1SGNXZWt4aFlfRjE3TDA5SVAwUmZmWGFaTWd1dkZYb0ZLdHByTnBMdXdqaGw0ai1mY1XSAZgBQVVfeXFMTXlHU0M3Nktwbm1RWkE0U1h5eFBfVTdjX21JbW1IeFJoMHpKd3pTVTlFVnY2X1FyS01HNmljUW80N29yRW1vdjkxQkRWZk93VVpaWDMtekpGLTN1LVNNMEtHOUlVSHhIVktEYkhvamcwQl94ajhlWUgtVmhrMXZqcF9ZWnc0M0J2cWw4NnFyME1kVEotbld0R3g?oc=5",
+   "summary": "S&P Is Changing How Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and XRP Are Priced U.Today",
+   "published": 1796985513,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797045657,
+   "id": "36958f616e3ac27f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "862c97b99332c900": {
+   "title": "Here is an Updated XRP Rich List for December 2026 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2tXbDBiQzBiVWFRQnktR2hjcXdoTzhOR3k0c1BuZFFJWWZyVmRtQllubUVkR0ZXazlqNlZGVkNscGlFXzh0d05DVkJ2UFpReFJRRHdfWWpHOGRmdFA0amMxQmxQdHpsMXVvVFV2dzRJZ1VVYXFZNXZod0NFU2V4YzVpQ0HSAYoBQVVfeXFMT1BDUXdtTjNPVlFnMjFldFNOYjVOZmxqTkVWak00Q2ZnNjk0bjltZWd2UnZ6U0JfOWFFaUp1VVI0MnpqbnE4eDl0b3JyOWREbDNFWDB6S0oyTk9QZU5YX1B1d1dvVk81TWxmeWNpSkxTV2JGQVBDdkNDS0NQU0V6Nk41MTc4NEZNdnVB?oc=5",
+   "summary": "Here is an Updated XRP Rich List for December 2026 Coinpedia",
+   "published": 1797037236,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797045657,
+   "id": "862c97b99332c900",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "27b480294303c9be": {
+   "title": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU00zcmZzbm5oZXNSamVFVzNZb0RIVkJfal9SQVA1akFiZ05DU2tySWZReTZVZ0FoYUl4V2M4TE10Nk5PUWU3QUtzMFBGTVppdDR3VEljcjU0U2ljQWRtM1pYZksxdk1Kdlk4UTVtZWhSbk1uMG1lODhzaUo1aV9XMHN6dlRlb2wySmhZU1ItRGFab2JXUHlVcUxtRnlteWpJS1NOOW5lVWVuUmpLWkpXVURDcy1ROUhzMDVkRUtGZmNMLUlMMkdmX0dBUk1nMDJh?oc=5",
+   "summary": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. The Motley Fool",
+   "published": 1797004801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797045657,
+   "id": "27b480294303c9be",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
