@@ -1,24 +1,5 @@
 {
  "articles": {
-  "c25ae023f8ec31f6": {
-   "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
-   "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
-   "summary": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
-   "published": 1796902917,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796903455,
-   "id": "c25ae023f8ec31f6",
-   "score": -0.762,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "7ac1e3ad1f53e798": {
    "title": "EU Weighs Human Final Say on Algorithm-Assisted Firings",
    "link": "https://thedefiant.io/frontier/regulation/eu-weighs-human-final-say-on-algorithm-assisted-firings",
@@ -194,23 +175,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4cf33ad4ca6b7b43": {
-   "title": "Remittix Price Prediction 2030–2040: Will RTX Deliver 10x Growth? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CNE14amtzVjRUYVIyMEgzYVdSVXFOR2VCQUF3dkJuVUZXUnAyR2tzaGk1UWppdnNQTGdjbVU5ZXpmNUo3cGo0MmE3cXpsV1FqYjJVWERrUGdnWlpxckFDSEttOWo2SkEyNDQxOGF1ekRlcWM?oc=5",
-   "summary": "Remittix Price Prediction 2030–2040: Will RTX Deliver 10x Growth? CoinGabbar",
-   "published": 1796903400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796904665,
-   "id": "4cf33ad4ca6b7b43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -525,25 +489,6 @@
    "kind": "krypto",
    "first_seen": 1796905877,
    "id": "2339f76e180a940c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "31af12a2380914bd": {
-   "title": "Braiins mining pool moves 568 BTC after 15 years of dormancy - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0tIbE1lU0F2SWVMTjU3Tk9fSGdhTEN3cDRvVlA3V3JPTmEtZ05sNXpHcXlLbTh1TlpuLTFxU1Q0c1F6TEpVN0I5VVpEWlBWS3NRVGU1M20tZjk0SVRreTlaNTd6UVNDQ0pfcHpTeVA5TWs3bWF1LW9aaWtMRk1BX0dOa2ZOT1JIa0pmbV9iMXZETzBZdmgtMHFiWkNyR0ZKM29QNg?oc=5",
-   "summary": "Braiins mining pool moves 568 BTC after 15 years of dormancy CoinDesk",
-   "published": 1796903301,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796905877,
-   "id": "31af12a2380914bd",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1022,25 +967,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6d101a4d4ff4a01c": {
-   "title": "Fed rate hike exposes Trump’s dimming influence over US central bank - WTVB",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWHJlVHlBeF9Zei04MExXaHFfWVUyNHhWVWZiUThvOWlPYUZIdm5oQWxkeExWMnNPZEVGRXp2MDdrYjdYTXAzTjAwZ1hWRkdzQ0dHdXZRbE5oUm55czMwZU9OTHJGckRiQlZmUF9nS190UExmeWZfcnFYMGM1NF9sWTVqQmpuY3FkRkw3ZUZoUktQSm5ObFl2SFBueFJVVUE?oc=5",
-   "summary": "Fed rate hike exposes Trump’s dimming influence over US central bank WTVB",
-   "published": 1796903113,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796907057,
-   "id": "6d101a4d4ff4a01c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
-  },
   "7fdb3f9792019566": {
    "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
@@ -1410,27 +1336,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1cdedb441236adb6": {
-   "title": "House Votes to Ban Congress and President From Trading Individual Stocks - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm5QZlVLSmRGckdEMk9nWFU4clJtcXBHclZoWE90MlBUSjhTYkVJeTFBY3ctLTJUek1xeHkyQUZlakVMRUpkbkl4Y09hMmNwQmtPc3VHTU5LMnVNTFFJaVlvR1NFN0R2OEd3Wkg0Zkd1Rm9kZXd5RGdBYzZkZG9wUnBJU3gyeTRpVXh6amZWR19HTmg4UVV3QXAzMUIyWGhlME9HNVBYZWtjT1U?oc=5",
-   "summary": "House Votes to Ban Congress and President From Trading Individual Stocks Bitcoin News",
-   "published": 1796903126,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796908263,
-   "id": "1cdedb441236adb6",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "a84f35ba83c4feea": {
    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
@@ -1487,27 +1392,6 @@
     "BTC"
    ],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6d3bf88a323d3e84": {
-   "title": "Bitcoin’s Fed Rally Faces a New Test as CPI Fears Weigh on BTC Price – What’s Next? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQS14WlFLczlzdlF5cldnZjN3eHRCREthblhpSVNPcVdiMERKdU5jTnBCaGQzVG91VHRGdk5HZ0dOeGJDNzJDa0RVRkVoSWh1WFAzMDFWdlBpaUZJTXpELVN2cmpXdEpuZl92T18wZFYtQ0FzelhMckhxT2p6MlJybWRmRlBTdUc4UXk3RThMcUtyWjhfS2FtQXhFdmV2UDlzTm5aU0c2TXo0eWhoclVHQXJ2WFEzN1FNQjRLempfYW1wckZjaUdfaS1TeTJSWTlhZ2d0aUNlTQ?oc=5",
-   "summary": "Bitcoin’s Fed Rally Faces a New Test as CPI Fears Weigh on BTC Price – What’s Next? TradingView",
-   "published": 1796903248,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796908862,
-   "id": "6d3bf88a323d3e84",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 2
@@ -3479,23 +3363,6 @@
    "kind": "trhy",
    "first_seen": 1796913079,
    "id": "4cd423cd499852f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "68350fe8037bb977": {
-   "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkU1bWZhWG5DWGlwcE9ZTmtESDBwaXFJWjloNVVnSUVFejRvNGFYaWhXeEZHUWNGejFxNHJhMWdKTEJoOGVFYVlxWXdxQ25zblE0emlRM0xubzBXOHZhakVrLXNQTGlxNkhqLWVjei1pTnJXNTlVMEtRcHNjU3l4WkJSX25fN2pmR2c?oc=5",
-   "summary": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero CNBC",
-   "published": 1796903325,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796913079,
-   "id": "68350fe8037bb977",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -28325,7 +28192,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a03a39e35a8d17ee": {
    "title": "Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some on Wall Street are inclined to agree - Fortune",
@@ -28991,7 +28858,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fe119ec631dfb1fe": {
    "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily - Barron's",
@@ -32384,7 +32251,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "466a0f59f0b056ce": {
    "title": "The Fed just raised rates. Here’s how to lock in top CD and savings yields now - MarketWatch",
@@ -33222,7 +33089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "0313adfedb7521bb": {
    "title": "Reports of bitcoin's death have always been greatly exaggerated - CoinDesk",
@@ -44175,7 +44042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8c8ce6f678258c1c": {
    "title": "Why Do People Think XRP Will Reach $10,000? - 24/7 Wall St.",
@@ -49524,7 +49391,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b48b7262fbc1a22c": {
    "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts - TradingView",
@@ -49975,7 +49842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "87e83b3b6e443a84": {
    "title": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days - Coinpedia",
@@ -56329,6 +56196,57 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70e9d2a9421dd24b": {
+   "title": "S&P DJI will use Kaiko reference rates for Bitc... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlUtYWFTYXUwZE12bkxzcXNWZDNDTlpnNmZjQjZBSkpJSUtZQ2hSV3FGT3JHYjVsQTk2SmdITUpudnQtMExXT181aHBPQk9Pc2haNk1peFNOdGVrc2F5TWxOZDc2eUJpWG1xZFRfNWNGMy1RRXMzY2xZRDF5ZlQzdlhHUGM?oc=5",
+   "summary": "S&P DJI will use Kaiko reference rates for Bitc... Pluang",
+   "published": 1797075885,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797076259,
+   "id": "70e9d2a9421dd24b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ac5f74b64589307": {
+   "title": "Quantum Computing Threat: China Scientist Names a Key Year for Crypto - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX05pUWhYMUNyWHlNWGg5WFE3eVZqUXhkeG1ISURFUzVXR1ZpQVBRenpfNnFMRFZiRnlYY2pHcWZVUjlXUFBDYTlEdVM2SDgydkd2SE5rWDdWTm5LWm51R01vWEVidDd6TjBHaU5hcE1rNkxvWGpOejY1WWRtaEg0R1g5bEpDSHF4aEZENFpn?oc=5",
+   "summary": "Quantum Computing Threat: China Scientist Names a Key Year for Crypto CoinGabbar",
+   "published": 1797075900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797076259,
+   "id": "7ac5f74b64589307",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14145141390bb8da": {
+   "title": "Paris Blockchain Week organizer fined €375,000 over clickable logos - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40RGFHN0hpaUhMN0h1QmdmVEwtTm1TcGRkdnJ6SEdzR1J6V0VHNzgxcV9kRVZjc3VKZFpHSUsxaW1DM3hxdkJQbXFUamxMUUhEZmFLRHgyU1JSNGtCVWlkdk1zTlhQZ2d2SDJISF9yeEVQWF9DbC03TGt3Yw?oc=5",
+   "summary": "Paris Blockchain Week organizer fined €375,000 over clickable logos Crypto News",
+   "published": 1797021489,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797076259,
+   "id": "14145141390bb8da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
