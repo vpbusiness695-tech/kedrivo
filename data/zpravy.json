@@ -36,42 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a76ae535f9202abb": {
-   "title": "Nvidia board reduced Huang’s base salary to $1 after reinstatement - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yaDVnUUVQRG9wQ283OEdxV2x5ZFQwaENFazBCTmJoMFVvdm5HWk84MkhKeGRQZGxTUGQ4WW00SGtnVmVnQjdQRzZIc2ZlZEtuX2RPOXp1RnZoZkRBYlZHcWF4emNTLXQyWmw5SmJqRS1fcnRu0gF6QVVfeXFMUGxhMnVJYWVHazZGNFNRSXJCc01Sa2d5Y1h0aExGVmF1LUxDeTA2WXB1S1kzMVFmNjNPMlVLZ1FacUlic0NvY3RIVEE3dkVreVp5OFV4S1h4REtMMnZ5OWh3U19NSXJzN0Z1QnEzeHUyRHRNZl9KdUxrR1E?oc=5",
-   "summary": "Nvidia board reduced Huang’s base salary to $1 after reinstatement The Hill",
-   "published": 1796868540,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796869258,
-   "id": "a76ae535f9202abb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e26869a950e351a1": {
-   "title": "Fed rate hike could add pressure to Triangle homebuyers - ABC11 News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1dQV2hQcjNUbTJpb0dGQjE1Tmk5YlpxUjc4blNlMDh5Q1ZkYUFNQjY1RGt2U2VMR0hXUUpIWE5YOEI2VVNZRlRzaTNaWHN2UVM4eVV5N3NMa1BQWjRYdzVLQTMtQTQ1bmQ0VlRCNE42QjNjeS1aZEFmTU5XdmNSeWZiTGdSTl9aT2NsajVGaWN5UDFrR3c?oc=5",
-   "summary": "Fed rate hike could add pressure to Triangle homebuyers ABC11 News",
-   "published": 1796868597,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796869258,
-   "id": "e26869a950e351a1",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "2b2288c434c15528": {
    "title": "Federal Reserve rate hike: Impact on mortgages, loans and credit cards - ABC11 News",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEV3dUhPUGN1eHc3TjZIejhZcF9QTnJraHlQMFUyV1dMZzlRcGNKc1ZIcVBubTA2SmFDTXRpOEpoUE9lZWxfOFExclhPOV9kTm8xTW5vUWEwMFVVeDY4a2RCZTBTNDRYWTAtZkpTTVlMS19jZzZ5WnVtTG8yTmIxWUpiUXBBQ0hZaDcwTlhPaGVmNnl3amlLWFZR0gGfAUFVX3lxTE4tdkZOVjRsZ2ZhMjZIUnNZV1E1d3dnQUFYQUpJNnhuUzdkeUdJeTVINDNCMEVnRF8xNS1LTnRjcDFGejgwa1VNZ2Nyd2lnX25OcURid1NoQldtZG4zc0c2X2M2aVZNNnJGM2l4d0M3TjJXREFIbldJUlhoVmk0UXhKV2EyWk9KS1BpVW0zemUyclptWW5Bb3ZYQ1c1VnRTVQ?oc=5",
@@ -129,25 +93,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "261d703076ee079a": {
-   "title": "Fed rate hike could add pressure to Triangle homebuyers - ABC11 News",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wTUFEU18tSXRCaHhBa0hST0VSWWFRZ0F5RjQyMnd5dDdVelBTeXhVeTd1Y0gzT0pLTnNvTFhqNUROU2ptQTlQeDFvV3p1UQ?oc=5",
-   "summary": "Fed rate hike could add pressure to Triangle homebuyers ABC11 News",
-   "published": 1796868597,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796869879,
-   "id": "261d703076ee079a",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "7b24157fe5ac6237": {
    "title": "EU Reaches Deal on Digital Euro and Cash Safeguards",
@@ -2300,26 +2245,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc0a1c004bf371cc": {
-   "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjVXV04tOG8xcWIyMUV6QjdxX2F3Mk03Ti1TVkxzMVdORTJXbEVvTGhXQTNHdVpySXpKT3BLRUxEQ3BwdFBuNVNrcWtqT2E5azhUMG1jUG9USnlfamI0MTFQUjRpOXo4dS16dDFUX2EzdFlWWnFDZUtyeXRiekJ6dDdBbw?oc=5",
-   "summary": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights Investing News Network",
-   "published": 1796868115,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796885458,
-   "id": "bc0a1c004bf371cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -6202,25 +6127,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "f064b6ebe8039575": {
-   "title": "Dogecoin price on Dec 9, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQW1nb3VmUEJuNVBLYUc4c2RTUGwzcS1nbnkzcm9lM3BOeS1XeHNaUzhwRlpteUtyUmZ0d3BlMVpkN3IwVzFYTTkwc2NEc1hnRFJPQmZSR2FpeHpFck9vYnpKTHhUM3VlOGRYUldjSm16azhlejY1Yk5zNWlFWHA5V0lXRS1zZGZDTW8xZi04TUpwNVpveDVfZUpDb0lwa185WXhRbG81cGZPRFM0WEg3SXRwaHM?oc=5",
-   "summary": "Dogecoin price on Dec 9, 2026 at 10pm EST Crypto Prediction Market Robinhood",
-   "published": 1796868258,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796901662,
-   "id": "f064b6ebe8039575",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 17
   },
   "7c9bf6e9214a8479": {
    "title": "INK Phase 2 Distribution: 10+ Hour Wait, What Holders Must Know - CoinGabbar",
@@ -28919,7 +28825,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fae73dfa7f305826": {
    "title": "Ripple Hits Historic Milestone as RLUSD Surpasses $3 Billion - Kriptofoni",
@@ -34460,7 +34366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "52f3ac439de8018e": {
    "title": "Canton price today, CC to USD live price, marketcap and chart - CoinMarketCap",
@@ -40934,7 +40840,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a827bda6b3e7be35": {
    "title": "Ethereum's Glamsterdam Upgrade Locked In for Mainnet on January 26, 2027; Hegotá Shifts Core Focus to Quantum-Resistant Keys - BigGo Finance",
@@ -45649,7 +45555,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "13185ad0d917dc4f": {
    "title": "Tacit Token Price, TAC Price, Live Charts, and Marketcap - Coinbase",
@@ -51890,7 +51796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aae0d156a72f1d6b": {
    "title": "Convert 0.1 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -55102,7 +55008,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "34f38cf9b016b051": {
    "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
@@ -55584,6 +55490,165 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "85d3650742cfeb81": {
+   "title": "ChatGPT Enterprise Makes Access to Dots the Default",
+   "link": "https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default",
+   "summary": "Employees still have to set up their own AI agents, but those agents can use existing app connections. Admins can restrict access before billing starts Jan. 14.",
+   "published": 1797041417,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797041462,
+   "id": "85d3650742cfeb81",
+   "score": -0.588,
+   "words": [
+    "default",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "748005a481d3b17b": {
+   "title": "Ethereum PQAI Devnet-3 Testnet Launches With 65,000 Validators and WOOF Proof Propagation - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSmJoaTNVRzM1ZTc2Y1hsVTBJZ1FwVG1kSW5rajExa244U2Rpd3l3TWtXWUd5THVrc1FQMEZhUVYzMG5mZzJMQTN3c3hGbENLaXB0dnNCMDRMTDVHZl9uRVFLcVphQUZ6RFZQN3ZUWE1tVVdPWTlJUngyOG1hT18xSzR4dHlxNXdoYng0TWJyOHlIWHlTUkM5aXZaLUVrekNhUnRsOUhLdUtTZ0xzczNLUkZ6UFVlNkNGc01VTHJweEhHTjRQYVFOX2pyZlpWNlVsWkRORVNRVFFYQlU0c3dGaDB6Yk1hSFU?oc=5",
+   "summary": "Ethereum PQAI Devnet-3 Testnet Launches With 65,000 Validators and WOOF Proof Propagation TradingView",
+   "published": 1797033334,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797041462,
+   "id": "748005a481d3b17b",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f04afa7b5198161d": {
+   "title": "Solana Leveraged Yield Protocol Hylo Suspected of Attack - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGZJX0Z4bENHTF9SZ3lhOFZId0Njb2ppMThad0swMllsd0toM3JMNHNrR25rOHRSNjhPd1ppNHh0bHRTMENyVllWRk5INFlmaUZWUERENXIzR2ZEU1Q4MFMzYWhjSFFpdGw3TlhNUHpGN05hLWNSYTNaVzlnU3ZnYV8xZkZxMGROS2pJN3dzVnNvVlMwcHBveG8xbkhwWXpyNzV3U0t2dFQ4bzlIU19vZ0J6UGlqWngtcmR3?oc=5",
+   "summary": "Solana Leveraged Yield Protocol Hylo Suspected of Attack TradingView",
+   "published": 1797038160,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797041462,
+   "id": "f04afa7b5198161d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f739871239cd6203": {
+   "title": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95WGdBT2NJRklCNk12MzFmR1A1alRSdE56QlFqWlVqVUR3MS1qZmMycWpkVG5Wai1fa3J5VDA3N1VrMGtBZUJWc0xwWjk0bUV4c2NEOHhB?oc=5",
+   "summary": "XRP XRP (XRP-EUR) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1797020464,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797041462,
+   "id": "f739871239cd6203",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4f16cf0ee5c484fd": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQ0hqcFFYTHp1SENoNU1HUTI3R2RWVDZidGREWWNBM2VxXzVRMUp2aTdzV1dCVjBPRE9ia2FLdTh0YmV0NGt5VUZ3RDZFc1ByRDI0eGpOYUtraG9TRkVCeGp5Rk5hNDhWVDV1c1BCbW4tV2V1aW5JVVBSUnhWc3NJSXd3amJyOW9IWmQ2YjNheXNPM3V0UExMajhrQWJPSFh3MC1tYVZleVFfU0o2M1pUSElWTTJuaTJKU214WHFMcUM0SDlxMHpFTnItbE5xUUlnQ0VManB6MnBkMXpYU3Q5V0ppOUdkQXRmNmJMcVkxa3lDcWpVNmxjNHVCWQ?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 NewsBreak: Local News & Alerts",
+   "published": 1796957841,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797041462,
+   "id": "4f16cf0ee5c484fd",
+   "score": -0.978,
+   "words": [
+    "crashes",
+    "drop"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1e06dff5608b208a": {
+   "title": "XRP Moves From a Cross-Border Tool To Collateral - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZX3JOUkNTLVRoMHBxZ1hycWRkNXZhQmcxQS01SzYwWmtQSno5dW92eDBBM0tJTGxTR2x0ZHh2SHdjQURtOE82REZsSExLOU1rX0Z4V09TeGJDWVBZaEplS2piZURZWlJZMU9pU1l2THdvOEREM3BORXhxWQ?oc=5",
+   "summary": "XRP Moves From a Cross-Border Tool To Collateral DailyCoin",
+   "published": 1797040740,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797041462,
+   "id": "1e06dff5608b208a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d44d9628806fda4": {
+   "title": "New Crypto Startup Count Falls More Than 90% From Peak: Where Did the Investment Go? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnNRV3Jwb3dFbkZwUkU4N1Z4aDhiT1paeEUteVlMUldPc0h0eGNsNjk2UGFERWtYU3ZFbklCUTNiNU0zcUlXYzZ4UGkwQlFlUW5nRXB6eXo2SFF3R3d0OHFxX0NVdWQteWNFQlFZT0dsbHZKSTdTRUdCcHprRDEtdlpWcy15RFBDTVRSZlpBS18wajk2MEE1d0w3M3FORmJDaXp3MXdSOVlyZDZDMFFHU3JzcTZQQ3p3dURyZw?oc=5",
+   "summary": "New Crypto Startup Count Falls More Than 90% From Peak: Where Did the Investment Go? Koin Bülteni",
+   "published": 1797036605,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797041462,
+   "id": "7d44d9628806fda4",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c0716948be507b0": {
+   "title": "U.S. Lawmakers Seek to Overturn CFTC Prediction-Market Rule - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PcC1ESGx6X2t5OG4xME5zOGpnd1Rzd0RvNlhla0tPLThvTVRXWjlaeHcydXpKaGVKcXkwMmE4UWx5VUMzR1MxWTBuM1B4UGt1eFo0X0ZwZU5KS1k?oc=5",
+   "summary": "U.S. Lawmakers Seek to Overturn CFTC Prediction-Market Rule TOKENPOST",
+   "published": 1797038640,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797041462,
+   "id": "7c0716948be507b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
