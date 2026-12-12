@@ -1,46 +1,5 @@
 {
  "articles": {
-  "cb010f2db62131f7": {
-   "title": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVUJoMXZIbnJjdlpXZ2d3VW5ENnF5RE90V3VnelNMU2tRd0tGWnBKTkJ5cFRaWHpaU3l2SE9HUkc2OEI4bmZSR0IxY21TcTFmMzJNWGhiMGlVWm4wdm1ES21zTTRkVHVtVDlYd2FtWmxqZlhuelpDZkU4Z0ZFbl9OWm9OeHpBNnpsZ2lWQUFPQkI5WHJmMGlDWXpndDdYSWFOUkwtYVhRNjJmZjktdDZGTnYwc0Z2UnB5Y29lQzBQSHRQRkVFeWgwX1I2ZUJnSHFDUDh1dXhrV2c4OE4yZENr?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades www.tmgm.com",
-   "published": 1796878047,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796878263,
-   "id": "cb010f2db62131f7",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3544967043f2f270": {
-   "title": "Texas lost half of its $10 million Bitcoin investment - Denton Record-Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0NNbXZMU2dWek5zWjJpcTJKM0NQanR4V1lVMTdlLTFNcWtBcFFPcmVzSk5xUGIzazBtN2toMV83ak1SRU9wVGxYZGFfS19ocU5HMjFva01UY1lNNDN2LUFMd3NUbUNFY2VrVGNkS3hNMUdMM29mZlhIZVhTRTBtb09Vd19tTzl2XzNVU21lZWhjejdGRXJVekxqMUJtNEpTMG1SRVlLWFhINE9VcW82aDZPXzgzLThBM190bHlKQ2kzZW5yQTBGZ3pPTHlfVHM?oc=5",
-   "summary": "Texas lost half of its $10 million Bitcoin investment Denton Record-Chronicle",
-   "published": 1796877866,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "3544967043f2f270",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3b97474503068da7": {
    "title": "BTC news: Prices drop to $49K ahead of U.S. inflation report - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
@@ -86,28 +45,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "0d81cee3fdd512fa": {
-   "title": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbzhKalV0aDJ6ME5JOGViZnF4dnlTRzBFV3hLWDk2OXFycjRieldsVTZuMW9lOWg0eEcyaGpzSnRHbWo1MEhybEdxZWYtZFc3dWR6by0xTmhtQmlNRTRXOEwwMW1sSjFXa0w3cGczdHl1eUYxMnZ1VWZVcWV3LW1IZ1JNUGltVWVzMnlIeU94bkwtVXE0NlpUcWtzbnB6dGs3dE1Kb3RKNlRoVG8zclZ2bGlrZTNrbERYcXc2Q1Jtb0x0UnNPMVhHUnJEZ09YSWIxUGxz?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades FXStreet",
-   "published": 1796877684,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "0d81cee3fdd512fa",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "283867e606b484a4": {
    "title": "Ripple and Stellar outlook: XRP and XLM sustain rebounds as bearish pressure eases - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTFZvbUhuRnQyajljSk44MzNUU25pMVZMN3JkdUJVX2FRb3N0SGhtc0diZlVMRWFWWV9GOWtFM0ZRZ2tnU2hNOEhYV1Y3RDVsR3BqdDFxSFFvenhzMng3bmdzeVF5ZW9RYWFFUmYxaXEwSGZIMC1LTEZLR3YwVW1EeG9WM2J1anluN0pYc2Zaa000VEdHOTdObFl6bm52bVhVT0dEbnE1dW1HM2lwbTlrU2xBQlBWNUQ0dS1TcnZtWXVFRTd6WGtjLXl5ekxVOU85YjV5OFE5UDJHc2Z6?oc=5",
@@ -127,23 +64,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1683cc11f656debb": {
-   "title": "France Proposes Prison, Fines for Privacy-Coin Activity; Mixers Could Also Be Covered - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RX1dSTXlzQ3BmYWhVZTV3SzRBTEREZUR0dnRvQ0s5VzRzRlBhSXlOWFhfV3lSb1ZZWURPYUVrSmxxQnl6YWZSNFpfT1NVSW9HX2ZaSnphX1g4N3c?oc=5",
-   "summary": "France Proposes Prison, Fines for Privacy-Coin Activity; Mixers Could Also Be Covered www.tokenpost.com",
-   "published": 1796877840,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796878891,
-   "id": "1683cc11f656debb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4333,25 +4253,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "523123198157805b": {
-   "title": "Asian Stocks Mixed After Fed Rate Hike as Nvidia Filing Raises AI Sector Concerns - Modern Diplomacy",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkV0UVNyVmo1ejRzQVFMbXlmaXlNcjJTZ1NYM01pekI5YlQ5ajA0VHJUck45enlSNEY2aTNVdy1wcjFGUmN1U0ZWTW5wSHdOSHVFR2FCOEtObGlTd1BvMTZfcDFTTlpDaWpDWkk3ZlNYQ2Y1OWRIS3pZekpDcEt2VHVHMVl5OTFIblV2U1NMNmhjWTlIbVpabEJXWEtUTWdaVEZTakJuUE5KN1dtTzNiRmx5bUlfTG9EZFhUNA?oc=5",
-   "summary": "Asian Stocks Mixed After Fed Rate Hike as Nvidia Filing Raises AI Sector Concerns Modern Diplomacy",
-   "published": 1796878139,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796899867,
-   "id": "523123198157805b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "2d256cf9fc062148": {
@@ -20730,29 +20631,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "19a3da34951d8715": {
-   "title": "Ripple and Stellar outlook: With bearish momentum easing, can XRP and XLM sustain their rebound? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQazRsUTdENVpTZDNKUjVQazJtM19MNVRtcERLaVRpbk1kOUpoSHVRS3J2aEI0OG14dWRHQWYxcm1WZFRlZEhQaWhDaE5DMmJmejFscUxORWFQNVIwM3k1d2pLV1hrdXhDVTBRZkJvR1pwVUxJdzN5NHRxdHBhOVRlME10WU9HUGFsNC1ubVBua19zYlg0Rkl5eG0wSTlrR214dnZ0YThtd01Ib2RST202bnpIVFpLNUJrQjB5aFd2cHdSd0diZVBGRzA2YjhiZHRGOXdMYThxQ1RmSFpoRkIw?oc=5",
-   "summary": "Ripple and Stellar outlook: With bearish momentum easing, can XRP and XLM sustain their rebound? www.tmgm.com",
-   "published": 1796878047,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796937663,
-   "id": "19a3da34951d8715",
-   "score": 0.422,
-   "words": [
-    "bearish",
-    "easing",
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d1b4a2cfeb22e73d": {
    "title": "Dogecoin Price Forecast: Could subdued whale activity leave DOGE at risk of losses? - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc2p2QTlSVTROV0tNa1BTbm9ndFVORk5nOS1FekZxWldGNlJxNXRFNUNTUGZITEYzaHQ3aWlXU0VkcG8zbnRqWHZJOVhubUhpWThpb1lEb19GemFoaXFURGEwQU5LQ2V4TXFIZWdjUXdEb1N0WVFSTWhyaUlmN2cyQnpXT3dKTnZpcTdNWEtBZkhHTGhLZ3Y5b21SRDhINWhNZGxvX2YzQ2pIQ0ZVOXNpbjlTLTJJZDRkSFJnbU9BclJuZE8zSmt6ZXhwenlhNXJzOUFFRV9rQzhiTGZNeWJR?oc=5",
@@ -26534,25 +26412,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d5310afaa17d0c47": {
-   "title": "$Ripple (XRP.CC)$ - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yN3FtNlR6dm9UVDIwM3liakJFcFJVZk5YNXJpMjUtMmk4bXBTbjljSHJlc2xUc0RBS2NpeGUzX1pHajFIZlV5SzRKcWpCRy1sV1VfT0tUaGZWcXRpQXVQd0MtOGtYd3FGeGYyQmI4Nm5mNE1KNFE?oc=5",
-   "summary": "$Ripple (XRP.CC)$ Moomoo",
-   "published": 1796877899,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796962260,
-   "id": "d5310afaa17d0c47",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "15f47a05a641196d": {
    "title": "2026 Year in Review: Reyna May Genove on a \"Rollercoaster Year\" of PH Crypto Regulation and AI-Driven Services - BitPinas",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LOXFwYTBjQktNMGU2SVM4RHdjaTdtVEc4TnRRZnVNTThieDRyV3J3TTRobndFWHA4dzlDdmVaV0xsd1IzSzEybEtZeDNiSmxVYlRmT2J0dkFQSTVNTmVIUmlEMkNpMkJ0R0NPVFlFWUd6aE9N?oc=5",
@@ -28216,7 +28075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a4f2af06b6b9943b": {
    "title": "Ethereum L2 Fhenix Temporarily Takes Platform Offline After Malicious Ciphertext Incident - TradingView",
@@ -30743,7 +30602,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c2d3c2d41d5e6749": {
    "title": "How Risky Is Nvidia Stock Right Now? - The Motley Fool",
@@ -33767,7 +33626,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c197bd6cbc3ccea6": {
    "title": "XRP’s Price Hinges On The FED & a Stronger Yen - DailyCoin",
@@ -35547,7 +35406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e38d6d556364bd4f": {
    "title": "Nvidia's role as AI cash daddy is in doubt - Axios",
@@ -39122,7 +38981,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "3ca2589ed7a2dc6d": {
    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -43600,7 +43459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "a5abd63fe612f676": {
    "title": "What's behind Litecoin's latest 5.4% price surge? - Traders Union",
@@ -44488,7 +44347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b567988bbf0da2ec": {
    "title": "Chainlink's Nazarov Says Quantum Panic Has It Backwards: Banks, Not Blockchains, Will Break First - BigGo Finance",
@@ -47282,7 +47141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "ac261d2c523e4594": {
    "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers - The New York Times",
@@ -49069,7 +48928,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "270b8c4536a72e6a": {
    "title": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip - PrimeXBT",
@@ -53428,7 +53287,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "ae33724cc8952eb4": {
    "title": "3 Reasons Why Chainlink Could Rally By 40% - CryptoRank",
@@ -55655,6 +55514,61 @@
    "crypto": true,
    "big": false,
    "cluster_size": 30
+  },
+  "ad6143f250020558": {
+   "title": "Hylo Identifies Hacker Wallet, Estimates Net Profit at $5.19 Million - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wTHNncUdEU0M1N2o2M200REVQcXEyNi0wTWU3UWpQY2UwMkZfUmY5UjI2M3hOVjhsXzdNUjJLTDFoYnVXeGZJczNNVjdmeGhXSnZBdw?oc=5",
+   "summary": "Hylo Identifies Hacker Wallet, Estimates Net Profit at $5.19 Million bloomingbit",
+   "published": 1797050409,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797051055,
+   "id": "ad6143f250020558",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4728fb89f76b67b6": {
+   "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNOUR2SkxvX18tY2VPZF9YYmx2UFhMbHctWGxsLXdvcjNOOThHTjQ1UXQ3YmV6ZDhrSlZWWTZNWlR4eTlybVNweUFVRTFjc2ZzcS1mN0NlSU9hLXQtZUJNRkpnNmwtTDFWcEJKM2w2UkFjLXFVanlpMUpGcGJ6cDBIek5jLUlRaTJVa2daWGdQZ2Z2S1pCWEltNFlITTRYYk1CV0tFUUdRLUVXMXI4YUppZUExNGlXLVFycm9ZMlVLN245OVpXSEJ6cUswa245VVNDLUp1UFUxdWRlZ0NBQVR3NWRqWVRVUFd0a2F2bDY5Nlh1Q3pMZXA3dDQ5Y0lJOEZpTFZGX05sWnFJbjRNWXBDR0ZCQlNoZnlWamc?oc=5",
+   "summary": "ChainLink (LINK) Price Today | Quotes & News Moomoo",
+   "published": 1797039135,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797051055,
+   "id": "4728fb89f76b67b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "2be6fd6941e6edf1": {
+   "title": "The \"AI Blind Spot\" Lurking in the Fed's Rate-Hike Cycle: Labor Share Hits Record Low as Productivity Revolution Rattles Monetary Policy - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54U1cxSWdfNk9VODRYUkdjZkVVRE1JNkV4dEpNc1ZnOUxKTzU0SDJqNU1uTEFRLWM5WDA1QUI3a2xSMlRwZzZYR1ZBZXY1VVNJWk92WXZKdUktMUFERHFZajgwcGQwYjRBbjRwNUVCWnItMGktM0E?oc=5",
+   "summary": "The \"AI Blind Spot\" Lurking in the Fed's Rate-Hike Cycle: Labor Share Hits Record Low as Productivity Revolution Rattles Monetary Policy BigGo Finance",
+   "published": 1797049500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797051055,
+   "id": "2be6fd6941e6edf1",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
