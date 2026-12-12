@@ -1,62 +1,5 @@
 {
  "articles": {
-  "e97ecd1b94da3e4f": {
-   "title": "AMINA Opens Tokenized Money Market Funds to Bank Clients",
-   "link": "https://thedefiant.io/news/tradfi-and-fintech/amina-opens-tokenized-money-market-funds-to-bank-clients",
-   "summary": "The FINMA-regulated Swiss bank says eligible clients can reach tokenized funds from BlackRock, Franklin Templeton, UBS and WisdomTree, and move some holdings to whitelisted self-hosted wallets.",
-   "published": 1796887800,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "e97ecd1b94da3e4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "851db03182a0690e": {
-   "title": "Ethereum Foundation launches Kernel to prioritize funding for critical network infrastructure - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wcW9fRW9PNU9iTm4xWEU4eGQxWXNjTXZOUzZPQzFPM0tvTjJCMGMyU09jZWhNMEdzajNTaXlaLWJtdk4tbjhsQjNGemtKN2FzMmh6a3NyTkstZnd4ZnI5dXpGQ0hPcDZ1azB6X3czcDZnTEtlNFRmX2xR?oc=5",
-   "summary": "Ethereum Foundation launches Kernel to prioritize funding for critical network infrastructure Crypto News",
-   "published": 1796887800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "851db03182a0690e",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1ca12c86d80f1a87": {
-   "title": "Solana (SOL) Flashes a Major Buy Signal: ‘Generational Opportunity’ For Investors? - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNTFEbm4tSHFSSlFRaV9HNjJiT2t3RWdIRVBadVFxaXVzcDRuWE1YaU9JZ3IyMzlfWl9Mc2VlZzZnOUgyeWJHUU52TzBzbGhTbGk5SGdUbXd1aXJBVGNvbTJlMnUwV1NRNVdxcWFXY3FXWjM0R0FzcUhfUXRnNlVPQ2dYelZKdmhQaXpJbFBJb0ozaTFuV25LRVJWZXlmZ0xfM0hiUQ?oc=5",
-   "summary": "Solana (SOL) Flashes a Major Buy Signal: ‘Generational Opportunity’ For Investors? CryptoPotato",
-   "published": 1796887740,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796887892,
-   "id": "1ca12c86d80f1a87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "496c07aa261f3e3e": {
    "title": "Cryptocurrencies Price Prediction: Dogecoin, Ripple & Stellar – Asian Wrap 10 December - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGNQRW9rRmFOakZzSGJLQ3J0bDJEeExjeEhoRlg0WnV3S0ZmdW9XNDZzMmEwTG1KbVA3Y2JRWkpvekV0NWZGMEUyZ2Qzb1Jldk9CYUJDY0dTZXBfWmc2SDlUOHNFVGtzeGc2TnFxWHAxX1BUTlJaQ3otMzNRNlZZMHBDcm1Xc203dmM4OFhVZjJqOWViRHpCdExZMXMxdkxBR1N1V0tKN0thOTMwdHUtd1htY09ySkY3aUZBb3pqTHpsVXliLUVYd1czTzJaX0lXbHRVazFadw?oc=5",
@@ -76,42 +19,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "2845774fd68f638f": {
-   "title": "Avalanche (AVAX) Price Prediction: Buyers lean in at $5.77, but AVAX still trades below key moving averages - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazh0RkhkWUZsTTU3YmdfYjJCSDJFQ1VIdXFLNmZRQjV5dnRfazlqdElFU0xXUkdaMFVmM0dsQTdndFVFa1BlRVF6X3c1ekxJWi1XMlQ0NzM0UEZ6NVkxNUpzZ3BCSG9DYkQ5SjlkTVJLdjJMV2RwMFdmMDJiTVh4bkNGMkFEcWY4WTlwZE5n?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: Buyers lean in at $5.77, but AVAX still trades below key moving averages blockchain.news",
-   "published": 1796887810,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796888460,
-   "id": "2845774fd68f638f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a30dbceca1e07fbb": {
-   "title": "Polkadot (DOT) Price Prediction: $0.55 tests resistance as Binance futures flip tactically positive - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTkpTS3g3dzVnakY2RHgwYnk3RllBbnYyUGpqbjJPSmY4R09lLU10dnRDSFRCQXhvdFNoVTZKLWt3VmlZY0ZseWtQaUVlb0VETWpEVk1VbjNOTnRLcy16R25oVmI5ZUFKcTl6alh4WEE2NGZHNGdrd1NSRTVURnVmM2p6UURnWGJOaGZGaW14NjZWRGVUVFNRaFNJaEJFOE0?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: $0.55 tests resistance as Binance futures flip tactically positive blockchain.news",
-   "published": 1796887800,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796888460,
-   "id": "a30dbceca1e07fbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3313c48ad97c7b10": {
    "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K - TradingView",
@@ -133,23 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0b0a216cedc2949f": {
-   "title": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xMVBXNnpmUWZXbXhhUi16c2o5VTVNdzU4czVRaU50YW12cXVKd1NwVUd3SkVHTm9IRUNDaXFwUk53WUZlQWlTMmdobWcxRFpKN2ljcXlIaHRpZV9rQVNzYTJhYw?oc=5",
-   "summary": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears CoinGabbar",
-   "published": 1796887800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796889058,
-   "id": "0b0a216cedc2949f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "30a6c477cc41ca27": {
    "title": "Litecoin (LTC) Price Prediction: $36.18 rebound faces $36.95 resistance with trend still below key averages - Blockchain News",
@@ -382,25 +272,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6fba356700475e53": {
-   "title": "Bitcoin Stuck Around $48,000 Despite 'Historic Undervaluation' as New Buying Interest Vanishes - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYc1RZYkhyUUtNWEw0ME5BRHMyNEJIWUdPaWxfMTNaZlMyNDVMRFlib0Z4SGlKODlzWGhzU0xvZ1ZDaUxmT0ROU0ZUYkFzVmNWdDV2SWNKdkd2LWYwNEt1NGNWWmhwZ1RuTjhmeHlLcy04VjNKR1E?oc=5",
-   "summary": "Bitcoin Stuck Around $48,000 Despite 'Historic Undervaluation' as New Buying Interest Vanishes BigGo Finance",
-   "published": 1796887560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796890862,
-   "id": "6fba356700475e53",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5811,27 +5682,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "27d6a75372c3fc26": {
-   "title": "Solana Foundation Launches Working Group on Quantum Attack Defenses; Google Cloud and Mastercard Join - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxOWJ1M2VDMjFfSGZDbUJnS1BreFloeTBMM2JQZUxwd3ZwYTNFUjIzdEpvOXloSi14bk94aDdPSW1nNF9laTdUMlRGM3M0M2gxQVBOUzRTczJKRzdTek5qQ0d2X1VRWXhhcS1DeUZidTV1bmVCWFE?oc=5",
-   "summary": "Solana Foundation Launches Working Group on Quantum Attack Defenses; Google Cloud and Mastercard Join BigGo Finance",
-   "published": 1796887500,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "27d6a75372c3fc26",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -18533,27 +18383,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d1b4a2cfeb22e73d": {
-   "title": "Dogecoin Price Forecast: Could subdued whale activity leave DOGE at risk of losses? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc2p2QTlSVTROV0tNa1BTbm9ndFVORk5nOS1FekZxWldGNlJxNXRFNUNTUGZITEYzaHQ3aWlXU0VkcG8zbnRqWHZJOVhubUhpWThpb1lEb19GemFoaXFURGEwQU5LQ2V4TXFIZWdjUXdEb1N0WVFSTWhyaUlmN2cyQnpXT3dKTnZpcTdNWEtBZkhHTGhLZ3Y5b21SRDhINWhNZGxvX2YzQ2pIQ0ZVOXNpbjlTLTJJZDRkSFJnbU9BclJuZE8zSmt6ZXhwenlhNXJzOUFFRV9rQzhiTGZNeWJR?oc=5",
-   "summary": "Dogecoin Price Forecast: Could subdued whale activity leave DOGE at risk of losses? www.tmgm.com",
-   "published": 1796887570,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796937663,
-   "id": "d1b4a2cfeb22e73d",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "19d16537112fd0d6": {
    "title": "Dollar Stablecoins Win EU Survey, but MiCA Rules Still Squeeze USDC - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1helhIMTNiNUlTa3NoZUNfUEhRZDNWRm9EZDRhUUpjUzlSUXRNZ0xfOGEweU0zVkR5YzE1VlhsUkxIQl9vV09hOFYxbmNuLUpEZ0NLWG5LeHFXZ09EQ1dZLWxZTHJvSW16TGNZYWhpMA?oc=5",
@@ -26733,25 +26562,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "687a557a24f26990": {
-   "title": "Dogecoin Price Forecast: DOGE vulnerable to downside amid muted whale activity - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQzl1MVRfYVRDNlBGVXc3alBORnFhc3hnZ3RialJERFozY1JJbmZlYXRtd09WRVAzRXUtdlJXa01pN1NqalB2aFdHT1BSUFpjSjFOQU1QdVVhRnY1eF8xLTA3aWFzdVVoYzRrNldvRFU5M2tqRTZFNFlLZU5CRE5INlU5Yw?oc=5",
-   "summary": "Dogecoin Price Forecast: DOGE vulnerable to downside amid muted whale activity Mitrade",
-   "published": 1796887513,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796973652,
-   "id": "687a557a24f26990",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "69de752f4b220a3b": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds the line as Binance flow data leans buy-side - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0hzV0h1WW1hMV9QRWMtOWF4dTc1OTRRY0NjeE8xT3BNUVNyR1dxcEJsTmFuMU9feVRRRkk1MDdUbDBnSy1IVnFtZzZBVXViZFhwUmdFRXUzVDZCNE4zUTFnYmthTUgzdDF2Ukl1VGtnOTF2c3o2WUpJMFB3ZHB2SGVOVW1DVlF6M2kxZ1lYWTQ3bEE?oc=5",
@@ -27060,7 +26870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7f27e73c5bc8bf59": {
    "title": "1 SEDA to XRP - SEDA to Ripple Live Exchange Rate - Bleap",
@@ -30147,7 +29957,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "7eccd4453af95a99": {
    "title": "Will the Huang Affair Bring Down the Stock Market? - Bloomberg.com",
@@ -31430,7 +31240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "c197bd6cbc3ccea6": {
    "title": "XRP’s Price Hinges On The FED & a Stronger Yen - DailyCoin",
@@ -32288,7 +32098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bb4c4ef3b0fb4883": {
    "title": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -33210,7 +33020,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "e38d6d556364bd4f": {
    "title": "Nvidia's role as AI cash daddy is in doubt - Axios",
@@ -36785,7 +36595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "3ca2589ed7a2dc6d": {
    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -41263,7 +41073,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "a5abd63fe612f676": {
    "title": "What's behind Litecoin's latest 5.4% price surge? - Traders Union",
@@ -42151,7 +41961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "b567988bbf0da2ec": {
    "title": "Chainlink's Nazarov Says Quantum Panic Has It Backwards: Banks, Not Blockchains, Will Break First - BigGo Finance",
@@ -44945,7 +44755,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "ac261d2c523e4594": {
    "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers - The New York Times",
@@ -46732,7 +46542,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "270b8c4536a72e6a": {
    "title": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip - PrimeXBT",
@@ -51091,7 +50901,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "ae33724cc8952eb4": {
    "title": "3 Reasons Why Chainlink Could Rally By 40% - CryptoRank",
@@ -53353,7 +53163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "2be6fd6941e6edf1": {
    "title": "The \"AI Blind Spot\" Lurking in the Fed's Rate-Hike Cycle: Labor Share Hits Record Low as Productivity Revolution Rattles Monetary Policy - BigGo Finance",
@@ -53413,7 +53223,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "ddf4b93cec18da35": {
    "title": "XRP price at Dec 12, 2026 at 1am EST Prediction Market - Robinhood",
@@ -54475,7 +54285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 11
   },
   "2c28af6030a2896e": {
    "title": "US Department of Labor finalizes 401(k) rule easing the path for crypto funds - TradingView",
@@ -54994,6 +54804,82 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "2dd70aa9137a4c38": {
+   "title": "AVAX: a +8.63% Week Contrasts With a -31.24% Month in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1janJ3dmFzV2RVOFNodDVlQVZjVlFWVkJ5bU8zOGRsckx6N013TXh2eGZyS0MtbGt3VjBCaUJqek9OTWJ5NkF2T2RadmdiV0k5Y0ctTTc3TUhqbXotNmxpZlJ0QTJpcVRNVWRKWXZFbW8?oc=5",
+   "summary": "AVAX: a +8.63% Week Contrasts With a -31.24% Month in CMC Data CoinMarketCap",
+   "published": 1797055380,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797060678,
+   "id": "2dd70aa9137a4c38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee7afad5f06cd04c": {
+   "title": "Shiba Inu (SHIB) Price Prediction: $0.00000323 holds near a weak bounce as bears still own the trend - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ3RBVDhnaWswTnduNTRhbUM3STlkSWtPZmhhRWM2TUR4UXZDVU1xb1JXLUFyZHNvVEhVUEZCNERLMDY1UFlhTGpCN1dGT3VEQncxRXU4S1BGSmw3TFIzTVZQMXNVR2lvcE9fNWZwSllGa1lvQVpZTnQ1NkVqUEw2TE9aYlhWRWxxcHNVdkhqV3EyQ2xNMU1NOUlR?oc=5",
+   "summary": "Shiba Inu (SHIB) Price Prediction: $0.00000323 holds near a weak bounce as bears still own the trend blockchain.news",
+   "published": 1797059920,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797060678,
+   "id": "ee7afad5f06cd04c",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72f9c849e4d27f22": {
+   "title": "Chainlink at $7.24: Analyst Maps Path to $10.10, but First Test Is $7.20 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vY3RlWERYeXMyWG1UWWVpd3RNVGFTWGg1NHhxRWNVX2hOMElRejNqUWFzMXdReVFnV1VRMkpLRWJydTVHMWh3NENqY0tocTFmbGhLU1l3ZllMWWVacENpRjV6aGRKZkl3WWxIT19SM0FNaGxiNlE?oc=5",
+   "summary": "Chainlink at $7.24: Analyst Maps Path to $10.10, but First Test Is $7.20 BigGo Finance",
+   "published": 1797058500,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797060678,
+   "id": "72f9c849e4d27f22",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c995af24e3bf67a": {
+   "title": "Chainlink (LINK) Price Prediction: $7.28 sits below key moving averages as Binance derivatives lean long - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORHVOUVRhUWZjd1l1YmhLcE1zallRSVdmdjJkc2UzNXFOYXZBT1ZiUmJGN1dSNlNQeWRKSjVuMzBtQjJLQWlpTllMMUZLa0YzamlFdFA1THJpLU0zUWRvR2ZjaGtvdjZBUVpPYm5RdGRfTlpWd0FQeFp5VEFjM2FJRkpvbEh0dUphbU9iODJqeGNpWHZLZ25ZdExB?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $7.28 sits below key moving averages as Binance derivatives lean long blockchain.news",
+   "published": 1797059460,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797060678,
+   "id": "1c995af24e3bf67a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
