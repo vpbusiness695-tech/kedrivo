@@ -1,43 +1,5 @@
 {
  "articles": {
-  "362818c1a536f39a": {
-   "title": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 - PRESS Insider",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FempoNVYxcFJQY2MyTXNFd2RwaE1JckF4VUY3MUZrbVJmSXNKX1BrdU1wamltZFBBa0E3RHJ4Z2lnandUOFFZcEJ1eFZwMThiMkRvTTlGQmVTcENrRlBSeGJJVFNwVlRtU1FKYWZPVEpNU2pZU1BSZHpjbw?oc=5",
-   "summary": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 PRESS Insider",
-   "published": 1796876700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796877037,
-   "id": "362818c1a536f39a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e8041f8b67f6c29f": {
-   "title": "Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals",
-   "link": "https://cryptoslate.com/fluids-29-6-million-usdc-vault-had-just-one-cent-available-for-instant-withdrawals/",
-   "summary": "Its biggest Ethereum positions carry stablecoin debt. Unwinding them can fund withdrawals once net proceeds come back in USDC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796877057,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796877659,
-   "id": "e8041f8b67f6c29f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1b121b146d9aa336": {
    "title": "SEC to Rework Rules for Self-Custody Crypto Wallets, Set Brokerage Standards - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pT0RYc010OFNGYjdjWFNxQnl0ajBJdWFHV2VIeGY5WklmZnQwSjV3MXFMMndGUlg0anFUTlZZZDlqU1BpNDZKR1FmSS1aSHFSeEZiag?oc=5",
@@ -475,27 +437,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21cbf182363e4bc2": {
-   "title": "Ethereum (ETHUSD) Faces Signals That Could Threaten Its Recent Gains – Analysis –10-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNHZDUnd1QVd5NHA2MTRoUXo0VnRyX1pQTkg0d2RZMThCa3dQbzhSWm5uSlBQZVVCRURwRUdfXzhnZ0cwWEhEOU1nR2JDc3hKM0gzeHJFY0FaN3piTzhLMTdJQU9oNTBOT0hWSmtkajVFZGhsVG5Qd3BjN0MwZjVIZ3ZEMGppX2NTZDRIRFh1SXJPOTVUNGNUTUZQaGNxbUVfcG9jQXVGUHN3YlloMVVrZ0J4bktPMWtZc191UXpWa3NlUDI3TWdiY1I3V1BZaGZ5NEMwYkY5VXIxWm91YlNYYXo2NHpkMDVQN1l1Yw?oc=5",
-   "summary": "Ethereum (ETHUSD) Faces Signals That Could Threaten Its Recent Gains – Analysis –10-12-2026 Economies.com",
-   "published": 1796876534,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796881860,
-   "id": "21cbf182363e4bc2",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -9003,25 +8944,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e5d14f05c5100205": {
-   "title": "Chainlink price today, LINK to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43RFdobTM1M1ZQdkM5VWItem1mX2F1d0QySFlUMVFxTHcwbFdqUUVZYWlWV0luRUxyZzhlbFVjVWduaVQ4Wmw2YjUyeHY2YS1jY0hGRlNZR0Y0dGs?oc=5",
-   "summary": "Chainlink price today, LINK to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1796876754,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796911855,
-   "id": "e5d14f05c5100205",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "43502da3ec37a1c8": {
    "title": "Introducing Chainlink for Prediction Markets: Quickly Launch Fast & Accurate Markets for a Fraction of the Cost - Chainlink",
@@ -48687,7 +48609,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cbaf0a3537d651a8": {
    "title": "TD Cowen Cuts Bitcoin 2027 Target 35% to $104,000 on Quantum Fears - BigGo Finance",
@@ -53110,7 +53032,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1ba42fed4f21dece": {
    "title": "Mortgage Rates Rise in Weekly Survey After Fed Raises Rates | Today, December 11, 2026 - The Mortgage Reports",
@@ -53717,7 +53639,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -53839,7 +53761,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c63b604e1cabe4f0": {
    "title": "Savaspin Online Casino – Payment Methods and CAD Transactions in Canada - Rockfort Times",
@@ -54314,7 +54236,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e7b09222fbd5ea85": {
    "title": "eCash Price (ECX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54331,7 +54253,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "653ce571283a009d": {
    "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Investing.com",
@@ -55678,6 +55600,59 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "084e8860b2208de7": {
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUlNKQ2tFTENpR3FlX0o3TlZ5NjgwdmJ6bm50blFGWm9EX0R3akNXM0ZRMjhkaUFkbWJUUUlxVUxhNGlxZ2sxSjdHMjNiU3E1TTRZWGJqd3hZVV8zM0h4YmY4MmZjN2xuMWFONkhqdHhSWUhkcGhyRjBldVRKQnBuZzQxb2VVY3VMVndyQmtzLURlZjg2VklMeXQtTXd4Z2RfUnZGZ3U3Y25VOHlBZjFZLXhpRFV4VWpxeFBYX21MRTRmTURodlpmQWFKa0Vvc2lHbXNKaWNRTzloei1lYlJZU1BMaGZpbFF4M041Q0hFc1ZEcEMzSXl6bFJZVTJvSEhJcWc?oc=5",
+   "summary": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis TradingView",
+   "published": 1797048660,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797049878,
+   "id": "084e8860b2208de7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c487727c73dd184b": {
+   "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pd2V0RnJLM3E0QzVFd0VXMHhkTGFOaWpXblQxZHlJQmZDTHM0OWh2Z2VXUDJYaXduTjE3LWdjZ1RBME0yNjFQRG5USzZCcnZl?oc=5",
+   "summary": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1797042164,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797049878,
+   "id": "c487727c73dd184b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "d4aa8ed84318eddb": {
+   "title": "Flash commentary: Fed lifts US rates - UBS",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMXBudUd6LWlrQWtkdmZmdS1YWTlpeGpOUFEzel9CemdySVktT21BNldVQ2p0Y1pXMXhwYkpiQ25URjJxSDZHd2RTaDZlOTRyMHZMNFk3S1NCY2NnRnZTNzFJY1FpTExpNVFVRnVoRTdyQ0RrSUZKLU9HZXNPVFNqOHhnN3loOVdrdnJ1ejJUd3VjNVpCSWgtVFBHdEthTVk?oc=5",
+   "summary": "Flash commentary: Fed lifts US rates UBS",
+   "published": 1797021146,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797049878,
+   "id": "d4aa8ed84318eddb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
