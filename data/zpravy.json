@@ -1,138 +1,5 @@
 {
  "articles": {
-  "87f0a52d8cb3e308": {
-   "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-   "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-   "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
-   "published": 1796909660,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "87f0a52d8cb3e308",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "e4df3fa1a120cf09": {
-   "title": "Coinbase Targets January for Bitcoin Quantum Safeguards",
-   "link": "https://thedefiant.io/news/security/coinbase-targets-january-for-bitcoin-quantum-safeguards",
-   "summary": "The exchange expects its safeguards to cover 85% of platform assets by the end of February. It says customers who store assets on Coinbase don’t need to act.",
-   "published": 1796909867,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "e4df3fa1a120cf09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "43bc8d490c14aa2f": {
-   "title": "Forward Industries Pledges 2.89M SOL for $141.4M in Loans",
-   "link": "https://thedefiant.io/news/markets/forward-industries-pledges-2-89m-sol-for-141-4m-in-loans",
-   "summary": "The interest-free loans paid off $133.1 million in existing debt. In return for downside protection, Forward gives up gains above set prices on the SOL it pledged to Galaxy.",
-   "published": 1796909689,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "43bc8d490c14aa2f",
-   "score": 0.268,
-   "words": [
-    "gains",
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "703cc60ce5f7e002": {
-   "title": "Nasdaq Plans Same-Day Settlement for Tokenized Stocks",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/nasdaq-plans-same-day-settlement-for-tokenized-stocks",
-   "summary": "BNY and Kraken parent Payward would be the initial settlement counterparties for Latitude ATS, which Nasdaq aims to open in the second quarter of 2027 if regulators approve.",
-   "published": 1796909671,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "703cc60ce5f7e002",
-   "score": 0.691,
-   "words": [
-    "approve",
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4d8a54ef5db7b74c": {
-   "title": "Pump.fun says bundlers are shifting to block 1 after its block0 fee - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkVFRWUFI1Q0FJUmFDSDNIOHd4VmZjd3paSVVfM0tNemx3N1l1ZkNlWVJGR2JqdDRnRXJ5N0wycEg4dVYySHlhV29VVTYxZl9FbHk4WWdRTGo0WFBnY1RFSHZmUUZTZ0lyWkNxbVR2dVo?oc=5",
-   "summary": "Pump.fun says bundlers are shifting to block 1 after its block0 fee Crypto Briefing",
-   "published": 1796909762,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796910063,
-   "id": "4d8a54ef5db7b74c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a750c1daf832cf4": {
-   "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkozOURUVEpfMkRoMEVkYzgtVmlqZGFTYWphVmVrcXdXMXhaUkNHLURqZDhWNzdXWXZlQWVMeUxNR3FxR3pNSGh6SXF3WV8xSnNMWE1oQTB5NG16RzlQRDBROGlZQjJNbVZtNlJCTTRBX3ZHN2k4eTA1RXBwMXVKVlBDQWFQbkdrMkMxTnVxYjNVUFpraXplYWpBMjc0TFVMbTRKOW11dzZEZw?oc=5",
-   "summary": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals Yahoo Finance",
-   "published": 1796909498,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796910063,
-   "id": "3a750c1daf832cf4",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b0cc71b6912ae250": {
-   "title": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGQyZTNSam5jaXlhVGV1TElMbWE4VXFMUll4WTJYNFF4c0g4QlFDNDVkOGNmZTEzSlkwWnFaME1oWHVTMG51c1RiRTNTRnlFd25KcjhSaEVnM1B3YTZIWUZ2ZDliSWNEeEpacEJ2YkRQMDA1dGc5V09iTzh2NXM1NHpfM0Q0ZTdya0ViOUtCZjRzdTdMMWxPSE9RTnlUczFnVG5wTVRMQzRMS0MyVEFfQkZDbTNQUkZmdWc?oc=5",
-   "summary": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street Bloomberg.com",
-   "published": 1796909489,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796910063,
-   "id": "b0cc71b6912ae250",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6578073e39566b1e": {
    "title": "US Inflation at 3.7% as Gasoline Drives Monthly Drop",
    "link": "https://thedefiant.io/news/markets/us-inflation-at-3-7-as-gasoline-drives-monthly-drop",
@@ -228,25 +95,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "160f8eacb95c2ca6": {
-   "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU2hOX1RHakhxY1kxX3NpQmdwZWFyeURleTg4Rml0cVF6RERXM2JpQzd0TmJqU0wtRnNjZ0w2ZTJZYklscVBpOGp6eGJMVDdZM0FxZ3JXRGZJMzB0NUhweUZPZVlQVDhPTDJtNDZ0ZUlzWm5UYzc2WVNYS0s0OHpkS3EtNmF4QzNfaVE?oc=5",
-   "summary": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC Decrypt",
-   "published": 1796909660,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796910669,
-   "id": "160f8eacb95c2ca6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c6dd23309311a5af": {
    "title": "Binance Bans Staff From Traveling With Primary Laptops - DailyCoin",
@@ -615,23 +463,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c1a8e0a3b82c45fe": {
-   "title": "SEC grants Quidax full licence as Nigeria’s first crypto exchange - Vanguard News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmJmTkhGOFV1NXpFbW90dURRSjBjLXdUdXpBOHEtX3AyWV94b05hSUF1c2dGWE4ycDZydy1ncDZZZHJJRFZyQjY4MzVMa0pzLWcxamxpWk9rNjdCN3NNMlRQV1ozbTBzYUJVTzNZUHRDeERCdVFscGJfTHBjZjFudUUtYmduZHNLbEtJb2NtWHF0em1Vc1d0X0NfSTRuQ0Z5aXc4?oc=5",
-   "summary": "SEC grants Quidax full licence as Nigeria’s first crypto exchange Vanguard News",
-   "published": 1796909965,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796911855,
-   "id": "c1a8e0a3b82c45fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "70380bf86c6a9964": {
    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
    "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
@@ -842,25 +673,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "50b566282c9ec980": {
-   "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjlWWUNtbWlTQ0RaNWw1Zm9jaWVTY1o1UnpTZ1BadmJkd3VtaUttNndpX0l0RWdfOXA0T2Z5NjY3dWRTaElKUjNhdENYNE9hZjJsQ0swd001Sl84TU9lb2xlNkVnNGhJckRnVnBCc2FLUjE3VkVRYmo2ZG5zZTltZkZXeHJFdVdfZW5Od1pjYVRUM3Jn?oc=5",
-   "summary": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC Yahoo Finance",
-   "published": 1796909660,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796913079,
-   "id": "50b566282c9ec980",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "00a99cd9b689a360": {
    "title": "Coinbase Sets Jan. 19 Target For Quantum-Resistant Bitcoin - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJd0gwREJoQzVrZTVzckNqWmRZd2M3eS00VHU3ZllHMWxmSVV3d0w0OFNwMXY5TWFuUGtoczc0Qk5ITG5NcUdNbmxPQVdlY0NrTzVWUmJkaVBRWFBsNXZkLW5DYkNaVmoxM3dpcWdmVnFWN2hrZ1Rv?oc=5",
@@ -950,25 +762,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f17d59468cdfc356": {
-   "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEJwY19qTW8zV1Z2UVc2bjVfbmt6Q1pNTFJUeE9PT3BxcHZXTkkzRFVyZjJoMk1xM05aNS1HNThJeDJNY05ZTVNKaHVDV29nX0F6T2tLUkh3dnhUN2s4Nkk3RWdndFRLZEFYNXNfRVF0czY2NkdNeF9uSk5WdkRzRmFPcw?oc=5",
-   "summary": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates The New York Times",
-   "published": 1796909769,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796913079,
-   "id": "f17d59468cdfc356",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -1337,25 +1130,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e790add667a1d927": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - Hawaii News Now",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeFhvTTdlWDJlUWFwcGZJZ0szc293c2ZFZmJwRXd2VExZWktRdS1lbjRnUVdGZ0xtZUY0bUktX0hlU0RHb1BDZWh5ekxpUVFuTlBRaDUycTM3NEpFbVVObWViZHU2ZXhzTjVTd2pLSnMzY0t3X0xheGFoSko0QzF3aHRBNG5FREg2ekI4NUJnd2NwNDlRQ1FPRlhsVGJSUEZfNF9BX2pMdjJyRkFfb09MNTZZeG55RmR5M2xYcGsyY2EtY0HSAdcBQVVfeXFMTmxmWVVuUXcxMHpOYThIeld2TGp3YjJUWWtWRUpmemlBZ25WX1lzTEdTSUtsTlk3U1VMMUxfYUJFOV9PbkZWeUY1U3RBTzl1OV96N2V5LUtmUy1BYXFBNXk4a1JNVXZkQzZyMDc1bnBpZS05MDRkZlkydVdtV01vMTVLMU5SNkdqMFBtMVRjZXJrQTRuRUVPNE9rMkZmcHotMVZ2T1lSTXVHcktqbGdqQVhZRE94cEN6V0k2ODBpRzlUUURkWXBzbnA4QjlVeUhvMVdHWVdwU1U?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do Hawaii News Now",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796914265,
-   "id": "e790add667a1d927",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
   },
   "0d89b395fd29f6e7": {
    "title": "‘Fear is easing’: Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
@@ -2151,25 +1925,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "febba02e193d0f43": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - Cleveland 19 News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlo0cml4VWRTZGtMMG1kYlY2cWpjQkJtVzRFamJXZkJtSlV3QmZFdkV4cXcwdmcwb0JTMjR3dUxYc0JFMmhXRzZzUVpOdGlBcHVGa2JkY0ZvSlBVdFdGaGI4dUxiR2Q1ZmlpQVdnZk5UVXliUHR4QmRxdzZWbVRFUU1YY0swTnJ4SV84M3hnRzRrSlV5bl8waGk3TkVrV3BUTDh1emprSzA4XzAyc2VWWDJPMDF2bEVkWEZLclp1VVjSAdQBQVVfeXFMT2JXSC04NXZkS0l1VVBjNGFabWN5TG5NbGJ4ejl1S2lNajc4Q0VWVG9GOEJ1MGVCTjdZU3c2dS1NMkdwNWJIZ09TbGJlR2dyRy1nY0ItYVM1cTFtbFd2NGZJM1J3Y1lvaV9QOE92OEM3eWNkNXBYMzRoa1oxVkdoMWJTcU1ZRlFPRUdEejB3dmhfR0hSNlFaX181QlVqcWFzRnN0RGpxd3BhZ3ZhMnotQS16a3E4QldnV05HWlh4ZlQ2Qnc0a0NHdnQwZ21fRUxFbHUzb3M?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do Cleveland 19 News",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796916678,
-   "id": "febba02e193d0f43",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
-  },
   "6c0537d28aeb7a59": {
    "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWgtQ2dqczFhSy0tai1HUFdvOHN5MmxvVjA0T20tWWhXZUN3c211RGJXVWZpb0ktTXN6VmdXR1JoR3Zxa2JTMnlnNVlQcGFJMk1vTlRUU1JxSVdoNnMyY1MzdGlCczRHREp4QmNEcGFmQ25ETTJ3TnlqSUkyVEN0MlpOWkVwTFMzMlowaTlfVkVFTnF4UkpZTVZucXBCT1dmYTVMSi1TSlA3Zw?oc=5",
@@ -2462,23 +2217,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "7a62840611d54693": {
-   "title": "SEC grants Quidax full licence as Nigeria’s first crypto exchange - Vanguard News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmJmTkhGOFV1NXpFbW90dURRSjBjLXdUdXpBOHEtX3AyWV94b05hSUF1c2dGWE4ycDZydy1ncDZZZHJJRFZyQjY4MzVMa0pzLWcxamxpWk9rNjdCN3NNMlRQV1ozbTBzYUJVTzNZUHRDeERCdVFscGJfTHBjZjFudUUtYmduZHNLbEtJb2NtWHF0em1Vc1d0X0NfSTRuQ0Z5aXc40gGoAUFVX3lxTE5WTXZUeVRpdEI3VHh3M3FaejZuZWxHMEJiYlZoR3RqcnhlX2tpSk8wZ09VVlNrYkdPd2ZhRzMxNk5FSEI1ZGVQSk1NT0xaay13QThSYk11NWN1a2ZicXRrNUp6M2NRdHFyUkZLeERfellZOFJRRGdzc29obXZObXliNGkweEJMd1RGU3A4T2RLZHQ0WU1rTUQ2QVQ0V19MWERKRnlhelJZLQ?oc=5",
-   "summary": "SEC grants Quidax full licence as Nigeria’s first crypto exchange Vanguard News",
-   "published": 1796909965,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796917859,
-   "id": "7a62840611d54693",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "119724f16efea418": {
    "title": "Société Générale Bitcoin Custody Expands with 21shares ETPs - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00MmFVcFBNQnF3MTBpaWxtQ1pLMk5YZGZhMEVWYk9uSlNsamZyUUdqS0tmMmJEY2tQSUhGcnNFdUI5LWhyR01Ua3lYTXFobVY1V3diRmt5ZnpDQzhpU3FnX09KQVhqaHd6QzBRd1dDOExoV0p6VkwwN3Nkbw?oc=5",
@@ -2516,25 +2254,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4c12c88925b81f7f": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - WDBJ7",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM1pkLXB4TEYySk9KUkNCUzlmOXRzcUEyWkktakRMcE1pcnFRcXF6dEVCcmlILWViR0gtZUdfVkJ0aWh4S3hnMC1Gb3UzNzhJYWIxNWlYLU5td3Y1MWtLb1pvZnBQTDVzdERLQlA1ank4cXVvZExQUEhMX3hmZmJqc2I2YmFoSTZhdUh0cDQxWFhBZ3hKSlptZnNubWpIczktZUdCX2JBNHhZLXlMTWI4QTRZTTViYjJM0gHMAUFVX3lxTFBTbXVPZFAtRFp0RGRRNXQtM28yTmY5dWJlY3EzdC1TS2g5U1UzQ29zR19ZLU9pTHZrS3d5YS1xNDJ5aWR2VmpEQjJ3OGRCMmFGNV96S1BfdV9ZZXRZaUs1RWVCdlBxTnVFeWtTWFl4V2RRM0hrdWpWVG8teHBqZ1Z3ZE9Pbzk2QmJ3STNOYU1nTVIwWFZJWEx3NDFLNUMtY0dfbVpiUTRyaWlIdkZQb1NITk1BbEFlel9hUndMSnhRLWtvbDI0SFdhZWYzaw?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do WDBJ7",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796917859,
-   "id": "4c12c88925b81f7f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
   },
   "7709df23a28dec80": {
    "title": "Trump blasts Fed interest rate hike, gives AOC \"a lot of credit\" for Senate ambitions - CBS News",
@@ -5844,25 +5563,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b68e3d30a2185266": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - KSLA",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZE9hd3NPZXk2QWZOdjdYZWNNLXZLMXBBRjYyTHhwcEhFeS1hQUZRSk1BS05DeFhtZ0xCck9YWmNOcUVCOGl1OWEwWDZlZjZ3OWsxN1E3X1FxeW0xclFUNjBGbTcxV19BaVJsMHEwQjIweGhuNldFU1Nlc1hjcWlNa0wycER2VjJQWXd0NGNoSlFMUHd5UGhZTElNUkJSNHRJaV82bEQyY0QyUk5HbGhXM2owRFRWVUXSAcsBQVVfeXFMUERCT3M2dXRkQUJpRXdZc2MyVGx0N0FVUmp0X1U2QUtCZG9vSk5xRVB2WmlZS3I3dThJZWxXWXJSZW05YURiaTVnTkRjS1NEbGRadzNLSFEtVUdYUExWQlpkVUN3X0dlOFZNY1Y5QVJmNUVRZmVYcENPMy04dFhMNGxzZk5Ld0tXeUtJdVFOZHhOTjlzTlFNRzVkWnlFTVgtZTNBWHJQSDE3N0lBRko3V1puSlY3bmFSRk0zUVRtMkJoMm5YalV1dkticTQ?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do KSLA",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796925694,
-   "id": "b68e3d30a2185266",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
-  },
   "56a55089d008e403": {
    "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike - MarketWatch",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzV1OFFFQ2ZHcFNpZUhQUjM4QTdlWk44RHhFVUJjUWgya0t6LUxrQnBMcHk1Y0pOU1VybldlOG1janJFR1B6dUtYSDlOVUlxWVZBcEotLTh2eTkyLUh4TzgtSXBweEg0NDdXNjBkeDdfMGJ2Y3NrbWJ3X3Zwakw0ODV3QXAwM1J2dHlGREFfMl9POGhIS2NlTWs2NERzMFJXNGtiVkY4X2hnQnRpTjhQZTlVOTZQbWxKeVE?oc=5",
@@ -6677,25 +6377,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "989d294032d13fba": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - WTOK",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVThrRVh1N0RQYjFVcGVRSzFXNDU4M0NYQ3pSLV9xeWhxLVhzRDVDY0lmMldWOVBqV3NzTTg4cXlkYlJPRld4UHdRZ3ItMjRJcnlxclFCdU1aWF9nNUFoUlhKT1VaMktDOVBJVWN2bnpwUU44N1NCSWUzdkJ0VjBWWm96MHNzWE84azlWOER3eXlwWURkYk9sMjg1Tzk0ZXJpR0RpOXF2cmFfSVFLZ1VSRTB5ckJpZVnSAcsBQVVfeXFMTWowMkdwQy1PMjBpTm52czgyVnBHdW5lNS1UZS1veWNHRnFubHZaS1VwbE9SNnp3VzZVZS1wbVVuUjF1ekZsc2ZzWWgzXzNMNzZhUGpwbnB2dS1YbDJpWTQxWjdjR1FfRVc5RDBtdVh0NDVZdE9XNVFHdHJHdm9aem1FS1VRRXVObFNMYWlOMVMycjVfajZpU0ZoQmxvQ2JPd2Q2SEFIeEVCbmo5Z19LN3BzSDVsYWpPTUgzMTFKcV9FcF8tUGx3VlgtdTA?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do WTOK",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796927481,
-   "id": "989d294032d13fba",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
   },
   "4059c37aa6603305": {
    "title": "Bitcoin holders see first paper losses in nearly 4 years - Yahoo Finance",
@@ -9462,25 +9143,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2be1e6266d8f2a6b": {
-   "title": "10 OHM to BNB - Olympus to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tT0dYeEI2Q3RWUWc3bjFJdHlBazlDX2RaY3ktQy1VWEE2SDdyaUx6ejdqVWdydWcxbDY3Q1VWZk03ZHo1MTJtUUlQck9oR3hidjN0cFZGODRfQXhlbTlfdnBZSHlfZTQ?oc=5",
-   "summary": "10 OHM to BNB - Olympus to Binance Coin Live Exchange Rate Bleap",
-   "published": 1796910034,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796934677,
-   "id": "2be1e6266d8f2a6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "d5919d5e4195f3df": {
    "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPQjRobG9McDVYY0V6enRwNlgxWjVJTzV6NjBfSVl6d3FGaGdjOUxrM1VTaWROVXl6QmluekQwbkVwajdLT1B2MnBOTlFZRkNUYnFoWUJRQjlpdkZXUlJSdEFXeUg5QnBuSmRLbkkyOTlpSzZpTVNUWmRqSkkxUkpDNmVyZl9EXzF2WExWdlRBSFk2c0hZUEVZYWtJMjg1VTE4azFmUHRIbWhZUlRxU0dkb2FqeHB5V1FnUlVUVjNUc2E4ZmJqcTd3UU9YQWFWc1dNMEpvN2FxZXNEN2hBNmZTd0pacXQwdTN1MWRianREQURURDZua0VRdDhuNmtZa2dqSVpWcTZBTzJ4bzJKN2tQVG9BNDhnN21kaWJPck0tdFk?oc=5",
@@ -12096,25 +11758,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "fb5243a431267d39": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - KCBD",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWV85MWxkT1lpc1BXSU1XME9DaWpEelFoY0pZXzBaUVJkTWJIdHJwbHZlWHh0RVBWOXlLSHRtZzcwdVJ0WTJMV3dLcElfandxQlpYVGpKTTdXU3FxcEdMSVhTeF96MDJJNWZfdUl2VXk1eS11cmx2QlhfRzNvVkh2QkRZVUJIYVVzMFRlMzdRVGo4WW9iNTVrSHpMdzRaMTl4MEY5U2ZWbURKVjJmbEtlOTU4amx3VknSAcsBQVVfeXFMT19iTkh3SnNqVHkybXBIWGVtUnZnbnFYSDFPcFlXVzFWWW1YUm0xNVJ5enJKekRHZFJ0Sjl0ZTJMSGJtcU53QlR1SGVIMks4LVY5R2p6VWJPNVlwelljUjhsSm1XamdRQldiMlI3d2dySWUyd2hCSTR1cWllX2NFaF9fb2RpSlFyRDFKSU5DMF9UM0ZRSWxBbk1PakVucFRNMmM3TVBKSzluQUxBNVdoT1BUbVdTSTdmSnlPUUlaaXM4bGxoYkZ3dHF3bm8?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do KCBD",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796943058,
-   "id": "fb5243a431267d39",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
-  },
   "b059e8eadfe444d9": {
    "title": "Fintech stocks slide as prospects of more Fed rate hikes and crypto losses weigh on the sector - CNBC",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVFgyamdocEp3WF9yOGFvQ3NYV0lhNldQd2xSS2lPMGREMUhQa2hkRE5rblZSdGpDSmF2SDh3SWZIYjNRUkV2Ml9UREdFX01Gd2VmTWxEVFR5VDFvRWdaQ3hVNzRaWmotMHBzUWt0TllNYzN2TUlmTTNvc1cyMnJraU1xYTBCRW54d2pTYmxETkRIOGdiQ1JJTHZzX2JXWDhKaEhsd0NUaWpXMHBBOHpJZHhpaUdnY1Y2MVA0M3AxMlJiVkg5T0taU0pDSGJtNWJhS3dj?oc=5",
@@ -12576,25 +12219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fa8730922ae36284": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - KWTX",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3pURVpEWXZtbnB3eHBILWJzSnpHWDRVRjZvMVNTQkFtNlk5RkJQTm4yeFdKVDFnSTNVc3I2QWJ5R0xDVjE4VDh3WUp5a01RbjhjUmhhbmI2eVFka1h4c0pXdHd6MzRZYnY5Y2s5X1JoVjdROGVVRThyYmp1UGVSLUZaNW1CLTZaRjFTMmtWOTFnbFZSYTBBVmN6N1FZWnFvZkt3Y1RXU1lCTW9ucjFfY2FjTXh5bFHSAcsBQVVfeXFMTzI0VFB1RXpxNi01a09VUzU1NFAyOGtLdDBibEVGTlpsOEw2STRaT1BYbkllbGJKc1RsY013YmU4SWdMVENJaHJpZk0xY2RlODNrT3B2Q1NrVFNWNmk4QjBhMV9Jak8weGJHSUZodmQzaUUyYWJYXzFUUHpEc2dKS1BNYUlhcERQY3RnWFFFLVE5X2hEM2VCMEJHTUJMbm1vUjMyLUU2eXo5U0hSNmxSdm1zSlNiakdoNWMyb2dwSXpJMXYxZVJEOVZUUXc?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do KWTX",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796944865,
-   "id": "fa8730922ae36284",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
   },
   "378b5f93bab2b675": {
    "title": "Why the Fed changed interest rates and what it means for your wallet - NBC Los Angeles",
@@ -16574,25 +16198,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44b05cc6782439d8": {
-   "title": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do - WTVA",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkZMd3dhN3VhSFZaUWxMZDJUaFNYTy1nQmZaSUYxSTJIYXlPZ1ZQWG5HRE9vSUlTWDVTMnRoM2pVWUxIMDNhRi1EREtJVUxXMFViTEJPMlVMdFoyeGxVU2c1dGMzaGQyU09VTGdBMzFQUEY3ay1wNkJiLUs0T1JqaERDMG1Sa2hVWGVUWWJhNmZPWjYxUWtOQXltT1pxWnBPV1dXMlNubDhrZzRfSk5EQVBFaTltRVnSAcsBQVVfeXFMT3luS2pDVm5KWGVtRXJDOTUtZ2RuSUxTM1lkOHVSN0FIZHFBZkl4cllGcEFYdy1fZm5RR2VDR09fVWR6TjV6d2xGRjlnZGxZZklaX3VhZTQ3Q0hUNThvV0QydV9Ba044TF90TGtuV0liSkk3ZjFBVUFvS3huQmhOdmswTDNxbTVVTk9yUVdtN3o3ZDQwalJVMkZRMkdqUW1lY2kydGprdlprWEE2WmVnS0F0MEZpUDRNN1RJZ0hNZjdXVF9GWC1HMnNSZmc?oc=5",
-   "summary": "Fed rate hike could make your credit card debt more expensive. Here’s what you can do WTVA",
-   "published": 1796910060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796967666,
-   "id": "44b05cc6782439d8",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 8
   },
   "00b0796d5d0444f7": {
    "title": "Three cities where Bitcoin fans can spend in style - Austin Daily Herald",
@@ -35905,7 +35510,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "16586bfc76e6c9ac": {
    "title": "The Black Bull Price (ANSEM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42529,7 +42134,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -43143,7 +42748,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "653ce571283a009d": {
    "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Investing.com",
@@ -43821,7 +43426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1838fbb5d11354c6": {
    "title": "1 ETH to ALIEN - Ethereum to The Alien Live Exchange Rate - Bleap",
@@ -43840,7 +43445,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "91244c6e93605426": {
    "title": "1 ETH to TA - Ethereum to Trump Accounts Live Exchange Rate - Bleap",
@@ -43859,7 +43464,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "582775dd40fd29f4": {
    "title": "1 BALD BET to ETH - Tesla Hair Bet to Ethereum Live Exchange Rate - Bleap",
@@ -43916,7 +43521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "615e240713cb21ab": {
    "title": "1 AU79 to ETH - AU79 to Ethereum Live Exchange Rate - Bleap",
@@ -43935,7 +43540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "962531a3064663aa": {
    "title": "1 ETH to ASI - Ethereum to Artificial Super Inu Live Exchange Rate - Bleap",
@@ -43954,7 +43559,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "8cf95f0f53099051": {
    "title": "1 AMC to ETH - A Merry Christmas to Ethereum Live Exchange Rate - Bleap",
@@ -43973,7 +43578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "224bd5aa71098ff7": {
    "title": "1 DOF to SOL - Digital Oil Fund to Solana Live Exchange Rate - Bleap",
@@ -44011,7 +43616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "27ce60010ea988e1": {
    "title": "1 AXL to XRP - Axelar to Ripple Live Exchange Rate - Bleap",
@@ -44068,7 +43673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "400333025f0fa9dc": {
    "title": "1 BNB to GROGNEUR - Binance Coin to Grogneur Live Exchange Rate - Bleap",
@@ -44448,7 +44053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 6
   },
   "4804b3623522dfaa": {
    "title": "1 ETH to SCHROQ - Ethereum to SCHROQ Live Exchange Rate - Bleap",
@@ -44467,7 +44072,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "193c49c0de10a7df": {
    "title": "XRP Is Down 58% in 2026: Can a Santa Rally Actually Save It? - Cryptonews.net",
@@ -44525,7 +44130,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d4aa8ed84318eddb": {
    "title": "Flash commentary: Fed lifts US rates - UBS",
@@ -45270,7 +44875,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "97fececf3b427096": {
    "title": "Cardano price: Musashi testnet reaches protocol version 12 - ad-hoc-news.de",
@@ -46218,7 +45823,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "435306d28ea870a8": {
    "title": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days - Coinpedia",
@@ -46510,7 +46115,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e8036653678910d1": {
    "title": "1 CALLOOOR to ETH - The Callooor to Ethereum Live Exchange Rate - Bleap",
@@ -46529,7 +46134,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0b0322cc2bbba329": {
    "title": "C3.ai stock plunges after guidance withdrawal and 29% revenue decline - Crypto Briefing",
@@ -46568,7 +46173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "580e61b60a1b25e0": {
    "title": "1 TWO to BNB - TwoStrangers to Binance Coin Live Exchange Rate - Bleap",
@@ -46834,7 +46439,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "fc32f402c24c0178": {
    "title": "1 HOMELESS to ETH - Homeless to Ethereum Live Exchange Rate - Bleap",
@@ -46853,7 +46458,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "041ad389bd8387c2": {
    "title": "1 LOOP to SOL - LOOP to Solana Live Exchange Rate - Bleap",
@@ -47061,7 +46666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c202bc44a58da729": {
    "title": "1 NBR to ETH - NBR to Ethereum Live Exchange Rate - Bleap",
@@ -47306,7 +46911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "815653616dd2e449": {
    "title": "ETH price range on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -47364,7 +46969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "3adcb9f892a11f0b": {
    "title": "1 MOONCAT to SOL - MOONCAT to Solana Live Exchange Rate - Bleap",
@@ -47441,7 +47046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "297a2e1d223808fc": {
    "title": "XRP Price Today | Live XRP Price, Chart & Market Data - Binance",
@@ -47460,7 +47065,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "795b563786905899": {
    "title": "MetaMask Staking Ends January 31, 2027: What Should Users Do? - CoinGabbar",
@@ -47665,7 +47270,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e20c6f6d92986252": {
    "title": "1 AYKANYSH to ETH - AY KANYSH to Ethereum Live Exchange Rate - Bleap",
@@ -47704,7 +47309,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "16573b7a7a4f3076": {
    "title": "1 UOF to XRP - UOF to Ripple Live Exchange Rate - Bleap",
@@ -47956,7 +47561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "881d25bc5556565d": {
    "title": "1 QEPE to ETH - Quantum Pepe to Ethereum Live Exchange Rate - Bleap",
@@ -47975,7 +47580,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "8fd6bd9bfe9d4187": {
    "title": "Will Ethereum extend its gains as buyers remain in control? - Traders Union",
@@ -48678,7 +48283,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f325ec081b8e3b93": {
    "title": "1 AYKANYSH to SOL - AY KANYSH to Solana Live Exchange Rate - Bleap",
@@ -49099,7 +48704,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2e9f8bf3bed073c4": {
    "title": "1 TRASHCOIN to ETH - trashcoin to Ethereum Live Exchange Rate - Bleap",
@@ -49118,7 +48723,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "5747f273edf3a4ae": {
    "title": "1 STABLES to ETH - StablePerps to Ethereum Live Exchange Rate - Bleap",
@@ -49175,7 +48780,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "66d9266d73ef0a97": {
    "title": "ETH price range on Dec 12, 2026 at 4am EST Prediction Market - Robinhood",
@@ -49346,7 +48951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "fa4af6f00c438c6e": {
    "title": "1 PREDICT to ETH - Predict to Ethereum Live Exchange Rate - Bleap",
@@ -49365,7 +48970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "243d10c7cf79f948": {
    "title": "1 SPCX8F to ETH - SPCX8F to Ethereum Live Exchange Rate - Bleap",
@@ -49403,7 +49008,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "35de60307346dbf2": {
    "title": "1 0XTRACTION to ETH - 0xTraction to Ethereum Live Exchange Rate - Bleap",
@@ -49422,7 +49027,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9c0fcdc44c3d2ff6": {
    "title": "1 SPACEMOON to ETH - SpaceMoon to Ethereum Live Exchange Rate - Bleap",
@@ -49441,7 +49046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6ec836e94d8e74da": {
    "title": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume - Bitcoin Foundation",
@@ -49536,7 +49141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "8f9dece593e827b4": {
    "title": "1 AU79 to XRP - AU79 to Ripple Live Exchange Rate - Bleap",
@@ -49555,7 +49160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "9c56974d0cdb047f": {
    "title": "1 BUBBLANA to BNB - Bubblana to Binance Coin Live Exchange Rate - Bleap",
@@ -49707,7 +49312,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ebca31de982d670d": {
    "title": "1 DOF to ETH - Digital Oil Fund to Ethereum Live Exchange Rate - Bleap",
@@ -49764,7 +49369,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "baad3ca9181bb29c": {
    "title": "1 PQC to XRP - Post-Quantum Cat to Ripple Live Exchange Rate - Bleap",
@@ -49914,7 +49519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d0d1449f867ed5a7": {
    "title": "1 AXL to SOL - Axelar to Solana Live Exchange Rate - Bleap",
@@ -49969,7 +49574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "0463c66504850451": {
    "title": "1 CALL to SOL - apeandcall to Solana Live Exchange Rate - Bleap",
@@ -49988,7 +49593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "73a86b2933a44bd9": {
    "title": "1 SPCXON to BNB - SpaceX (Ondo Tokenized) to Binance Coin Live Exchange Rate - Bleap",
@@ -50221,7 +49826,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "bbc6c22da440b466": {
    "title": "Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - TradingView",
@@ -50259,7 +49864,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "d330e43c6b2ff0dd": {
    "title": "1 SHT to BNB - Shitcoin to Binance Coin Live Exchange Rate - Bleap",
@@ -50297,7 +49902,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 6
   },
   "b3e8adf6d1a6f5b1": {
    "title": "Gemini AI Sees DOGE Ending 2027 Near $0.033 if Bears Stay, Yet Calls It the Most Resilient - CryptoDaily",
@@ -50496,7 +50101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "85faf737d4209535": {
    "title": "Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit - CoinGape",
@@ -50537,7 +50142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "1849fe2b47f7fff0": {
    "title": "1 KOJI to XRP - Koji to Ripple Live Exchange Rate - Bleap",
@@ -50822,7 +50427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "a5b14ae0f1a47608": {
    "title": "S&P Is Changing How Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and XRP Are Priced - Cryptonews.net",
@@ -50903,7 +50508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "93d626033e586156": {
    "title": "How Stablecoins Are Changing Global Digital Commerce - CoinGabbar",
@@ -51054,7 +50659,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "8988e2379defafc8": {
    "title": "Is your crypto platform ready for MiCA? 6 compliance checkpoints you cannot afford to miss - Times Tabloid",
@@ -51278,7 +50883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "7da20d6a08e75f8d": {
    "title": "1 FROG to ETH - FROGCOIN to Ethereum Live Exchange Rate - Bleap",
@@ -51297,7 +50902,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 6
   },
   "ef45460b437da75a": {
    "title": "1 PQC to BNB - Post-Quantum Cat to Binance Coin Live Exchange Rate - Bleap",
@@ -51612,7 +51217,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "447a755ebbd3f584": {
    "title": "ETH price range on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -51650,7 +51255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "80372b2745c9bfbe": {
    "title": "XRP News Today: BlackRock Names XRPL as 3x ETF Date Moves to 2027 - CoinGabbar",
@@ -51843,7 +51448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "864e02f0e8a7cd59": {
    "title": "1 NBR to SOL - NBR🔥 to Solana Live Exchange Rate - Bleap",
@@ -51862,7 +51467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6e4d4f491ec7bec7": {
    "title": "Bitcoin funding turned negative while Solana ha... - Pluang",
@@ -52512,7 +52117,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "2396aa5596a8abf7": {
    "title": "XRP price at Dec 12, 2026 at 8am EST Crypto Prediction Market - Robinhood",
@@ -53714,7 +53319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c1561e142b7a13f7": {
    "title": "Solana Forms Post-Quantum Working Group - Briefs Finance",
@@ -54113,6 +53718,193 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "02dd36861e3a6270": {
+   "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+   "link": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+   "summary": "Three corners of the market are showing surprising strength during the technology selloff",
+   "published": 1797082200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797082862,
+   "id": "02dd36861e3a6270",
+   "score": -0.358,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6ae235ca1f9abe3": {
+   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+   "published": 1797042600,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797082862,
+   "id": "a6ae235ca1f9abe3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6becabb6b98a33e4": {
+   "title": "XRP price prediction: 8 of 35 validators back xrpld 3.5.0 - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEU4VlVhOVY2cXp1UDNHX296OFhEbWM1a1ZhbENvckxkeU5WeHBQRTNwdmEyMGpjLTJ5a1FpOV9JQmk3UEY0WXRzQmhselBVdllUcldvdngwb1RpdXZiaEhRUnpvc2lMNFpBczJGVVFxUExWQzV5alFBT25PRFF6MlRkRQ?oc=5",
+   "summary": "XRP price prediction: 8 of 35 validators back xrpld 3.5.0 CryptoTicker.io",
+   "published": 1797081327,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797082862,
+   "id": "6becabb6b98a33e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1a3d969f5b7187d": {
+   "title": "What Happens to Ripple-Backed Evernorth if XRP Falls Below $0.50? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemNJWUZqdkhSN1FoemFFYVpuUi1ERXdoc2tKYmZxb1FYcFRQM2NDdEwyZzdRSWdOOUkxUzc3VF9CdjJ0cGpFTXgtNERMME5iVnpNWWJTa0htSG93a1dDeEhDdnYxZkFUMUJIMVJRQ0NoVThHUUE3Z1ljYkM4bVprNG9XOV9sWlIwZnpSMEJjM0gwQUhXZHUtalVDZ1hheUxoOWx3?oc=5",
+   "summary": "What Happens to Ripple-Backed Evernorth if XRP Falls Below $0.50? CryptoRank",
+   "published": 1797032379,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797082862,
+   "id": "e1a3d969f5b7187d",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d92113c92f77f97c": {
+   "title": "Grayscale Projects Tokenized Assets Could Grow 50- to 100-Fold by 2027 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc0dUbk1OQ1lKQjNvN3A5REJNTGhqc1p0dGlxZkZFdTRFNG82MXVUdnNrMkRZREZBczdzY09qcjB6eVlfLVEwUk1ndWJNbFpCSUFRMjBueWtrY3BNLXdSdGJFbXhlR0ZRZnNMUkJEUTN2QWlZLWc?oc=5",
+   "summary": "Grayscale Projects Tokenized Assets Could Grow 50- to 100-Fold by 2027 BigGo Finance",
+   "published": 1797080700,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797082862,
+   "id": "d92113c92f77f97c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32890ca2a136d75a": {
+   "title": "Lummis Bill Targets Bitcoin ETF Fork Policies With BlackRock in Focus - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NeU9lLTNlSjYwV0VnVnpwTGVzemRxd19Ra1ltYnFTMXZkVW9lSlh1UUpaRlBVUUh0M0JXVGNyWEJKaDFHMDFDbUYyMXhLeEoyQW1Yenl1RUR6S0RiLVhOZ2tFbzZZdVp5MTVBbncwWnVmYU5RWHU3ZlV5emVEdw?oc=5",
+   "summary": "Lummis Bill Targets Bitcoin ETF Fork Policies With BlackRock in Focus Crypto Economy",
+   "published": 1797024091,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797082862,
+   "id": "32890ca2a136d75a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02af707821b86158": {
+   "title": "Fed rate hike will hit those with credit card debt hardest - ABC13 Houston",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMmZKY1JjZ3oxMzl4NGRnVHdHNWQzVkJkeGJSRjhYa3FJc3VyRjdSNDdNS1lQWDhZWEpiT2ZkbU1SZ3FSRGd5N3JYQXdVdktWaVVMR3NqeHF6cllpMERTMkF4SEtRUFM1TGdxcWZYdHExOXRmaVVIYkpvZ09pZk01UkR0cGhNQmVM?oc=5",
+   "summary": "Fed rate hike will hit those with credit card debt hardest ABC13 Houston",
+   "published": 1796998288,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797082862,
+   "id": "02af707821b86158",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "ef46754ef0b10cd0": {
+   "title": "‘We Should Audit the Fed,’ Says Rand Paul: Mohamed El-Erian Calls Interest Rate Hike ‘More Hawkish Than the Consensus Expectation’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUNERE5qUGZvYmtUX2ZBanVFNzV5M2NzWVlTOFU3MU55MDFzQUZRaVdHczRaTEgyTm83dlRWY2FaM2l6ZndEbVozZmh3MVlDc2kyZ3FGOHhMcXZFMTZ5NmlQYWgtQ242clNFajAyNkFKbkZXc2RTNy1wdHNaNnpMWmQ0Q3M0RmJLdEtTQk1mU3U4OVE?oc=5",
+   "summary": "‘We Should Audit the Fed,’ Says Rand Paul: Mohamed El-Erian Calls Interest Rate Hike ‘More Hawkish Than the Consensus Expectation’ Yahoo Finance",
+   "published": 1797075906,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797082862,
+   "id": "ef46754ef0b10cd0",
+   "score": -0.97,
+   "words": [
+    "hawkish",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "17e737d2acf70527": {
+   "title": "“We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkltblhDWVhEbE9CblFHNHlxbmZZeThxeHdaTTR2WmxGYnRmTy1GZ0NESlBTbTY3Z09JbWFuZ2RqWFo2WlFJbEo4R3ptcHhGWXFyTnozSUVYUzhqdkVYQm9MaENXVE10OExJZG44bDVCUnU5YkM2YVlXUkFTZzJkNnAzM0xxTDlGYUQ3N2luVHJhdmxOMWlrQ1FKa1d2b016ZnMwZw?oc=5",
+   "summary": "“We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes 24/7 Wall St.",
+   "published": 1797081480,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797082862,
+   "id": "17e737d2acf70527",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee501be65b30adc2": {
+   "title": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTk93b0RlVjdlMjVjSW5zek8weUU2d0w4MG9RN3NxMzBPUUxhTFlYVy0tNF9VdGVmcVNlUDgteENnMjFudzFMRHBSMFJlWFBmcDhRN1RDM1Y0ZVhpSVpaWDBXbElQd1FDMmF3QWNvSzRvTGJFY2VTWXRQMl9fR3l5RnQ5My1FQkFQdUxtNk1kcDctd0hRbXhYbmxTUXZVbWl3NWc?oc=5",
+   "summary": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback Yahoo Finance",
+   "published": 1796997010,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797082862,
+   "id": "ee501be65b30adc2",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
