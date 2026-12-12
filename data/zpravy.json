@@ -1,62 +1,5 @@
 {
  "articles": {
-  "2d256cf9fc062148": {
-   "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
-   "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
-   "summary": "Upbit said it holds more than 99% of users' digital assets by value in cold wallets disconnected from the internet.",
-   "published": 1796899899,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1796900495,
-   "id": "2d256cf9fc062148",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed3345cb11d0aefa": {
-   "title": "Bitcoin, Ethereum and XRP Price Prediction Ahead - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGc3TzNCeFBJYjNjLVBxQmNHTy1nTTU5Tk9xWjd3am0zQnh3ZnBuMHFDUnZVakhzQ1o5cV9felJGT2dfV2pleTJjUFY0TndKNEdSZTdSS2tvRS0yOW1qNnkxdE43X25vekNkTW5OUmRpWWJaY1U4SWZidWE2ZWxfaV9YYUVvcFRzMnZqa2NPbldpVE1PaUHSAZYBQVVfeXFMUDhnN08zQnhQSWIzYy1QcUJjR08tZ001OU5PcVo3d2ptM0J4d2ZwbjBxQ1J2VWpIc0NaOXFfX3pSRk9nX1dqZXkyY1BWNE53SjRHUmU3Uktrb0UtMjltajZ5MXRON19ub3pDZE1uTlJkaVliWmNVOElmYnVhNmVsX2lfWGFFb3BUczJ2amtjT25XaVRNT2lB?oc=5",
-   "summary": "Bitcoin, Ethereum and XRP Price Prediction Ahead Coinpedia",
-   "published": 1796900462,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796900495,
-   "id": "ed3345cb11d0aefa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d085066f1558847": {
-   "title": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUU5wUmZQMjNDQm9sdXNLaGlCN2ZGc1VINmdzQXZ4MU5HOUxjcHhHQWotSnI4cmxxbzBMcE5vWmtiYkppNW4xUko5eUdwcE1hMXA3cXBjWl9TRm9WdmdaM3ByQWoySkxwVGNFVzBxQkFGTE1FMnp1NENQcWoxX0ttR3hPTTBOWkJ1YmtTdFR6NDRJV3lrU1JfYmRkazc1S1NJWFMwVTZnT1hGTndkQ1hrMXRzUEpFYkZxdW1BUy1kVDVROXc?oc=5",
-   "summary": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps CoinDesk",
-   "published": 1796900206,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796900495,
-   "id": "7d085066f1558847",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f8961d25640c147f": {
    "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
    "link": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
@@ -94,59 +37,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "db07d73d08ad7f0b": {
-   "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats - The Block",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjlMdXU1dGJwVnpuLXZ3UFRUWjdJTmwxMmhxVXlnLW5EOWVoc3J1M01ncVVWLWdXUkhFQndEWVZaXzdsa1NBLWV4bU9RR194S3pZNEFENWJEVVRaUUhfZXhFTmtTLW4zamMxRFBvZFpLeXcyU0FMNFVXSTNac3VFMUN3NkFYdFM5d09IQU9zdzVsVndheUN1WTBRdkRlbnRG?oc=5",
-   "summary": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats The Block",
-   "published": 1796899860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796901056,
-   "id": "db07d73d08ad7f0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "08f2a8c16dbbaea9": {
-   "title": "Coinbase, Tether and Ledger Sign On to Help Move Solana to Quantum-Safe Cryptography - Unchained - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sb1pVTW4wSjNvbUwtOGJPOFd4aXRqYnFkQzRPQW5aY0dfajJPYk1mM0RjcGhVRmQxQXNZ?oc=5",
-   "summary": "Coinbase, Tether and Ledger Sign On to Help Move Solana to Quantum-Safe Cryptography - Unchained Howl.Link",
-   "published": 1796900400,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796901056,
-   "id": "08f2a8c16dbbaea9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d0b6c695be239451": {
-   "title": "Trendy na CoinGecko: Bitcoin (BTC), Pudgy Penguins (PENGU), Lighter (LIT), Algorand (ALGO), Monero (XMR), Ethereum (ETH), Starknet (STRK)",
-   "link": "https://www.coingecko.com/en/highlights/trending-crypto",
-   "summary": "Nejhledanější mince za posledních 24 h (bez sentimentu).",
-   "published": 1796900400,
-   "source": "CoinGecko trending",
-   "kind": "trend",
-   "first_seen": 1796901056,
-   "id": "d0b6c695be239451",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "big": false
-  },
   "82fc9c5396142e15": {
    "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
    "link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -165,47 +55,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6bcf291050c4fc9d": {
-   "title": "Bitcoin (BTC) Plunges Below $48K, Hyperliquid (HYPE) Soars 7% Daily: Market Watch - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmNMRkQ3Q2ZZWWd6Z0dfRkxaZXJobXBVbTZsRi1ocFRua1RmSVJmQU12ZmZFZnhyNmFHZHFwWkRKdmliNzRTUmhDcEhiTG1BSTVJcDhkU0xBOHliNXRDcTJXUWdPNkZGOENJYVFKVFd0cWcxNEU1cnJaMnJ0Y1Nqc2xMVFhZOHdyQlRuR0xFSWduQW10cWhaT1NxTWhFdXBP?oc=5",
-   "summary": "Bitcoin (BTC) Plunges Below $48K, Hyperliquid (HYPE) Soars 7% Daily: Market Watch CryptoPotato",
-   "published": 1796899920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796901662,
-   "id": "6bcf291050c4fc9d",
-   "score": -0.149,
-   "words": [
-    "plunges",
-    "soars"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "adf2edecf1b6961a": {
-   "title": "Coinbase, Tether and Ledger Sign On to Help Move Solana to Quantum-Safe Cryptography - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY041R2ZscnRaaTAzYmVNNXBUa2h2bFlBVVl1U2pTRTJvbjB5ejFDSzNrejlEcUJpeVhpWFR1b2pXM1lTdGZ0eWhfbzN0QzdlSmowRE0tR3ZTTV9aTFVVd3I2Rll0QlNDZXNNNmVTazF4Mm1yTHVrbGs2cjlkQTYtR0xIUjZmd29BYnR1NzBGV3k?oc=5",
-   "summary": "Coinbase, Tether and Ledger Sign On to Help Move Solana to Quantum-Safe Cryptography Yahoo Tech",
-   "published": 1796900446,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796901662,
-   "id": "adf2edecf1b6961a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "7c9bf6e9214a8479": {
    "title": "INK Phase 2 Distribution: 10+ Hour Wait, What Holders Must Know - CoinGabbar",
@@ -641,28 +490,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "157caca7266f5912": {
-   "title": "Cboe launches 3x leveraged Bitcoin and Ether futures ETPs from Volatility Shares - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IU1VaMVh5N3pFRndiTVpvV1o0U2ZhTGNld05QNWtuU2FBa251S2VpQlNrZ09ZRTU2R3FIRzJ5T2tmZU51UXlzS25WTG5sTWo0VjZmbDY1X3dxZ0xncW9tSzRRem5mb2NEaUpWb2VWMnFDQQ?oc=5",
-   "summary": "Cboe launches 3x leveraged Bitcoin and Ether futures ETPs from Volatility Shares Crypto Briefing",
-   "published": 1796899945,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796903455,
-   "id": "157caca7266f5912",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4966ceea3620de8b": {
    "title": "Nvidia, Broadcom, Sandisk, Adobe, and More Stocks That Explain Today’s Market - Barron's",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUOVI4eFk4SzN2MGFGQlF1TzdYSExSTVFaWjg1UVUwSjJENWN1b2QyM2ttTUdUVXdYRS1SaG45V3dLaTVRZ25mbmlNRXJTZTl1dXcyZTY2dlBzbS1hcUFKalRDVDA?oc=5",
@@ -756,23 +583,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5d34b1deb17022f4": {
-   "title": "COMMENTARY: AI is forcing the Fed to break things - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlRDRW9ZendjdXdObnFuU0EyMWdJRXRFQ1F1el9MYmZNekdCcWFqdGE5LU5Ecm9VVmtPa28xVWl6TlR5SUZyU2N0di04WnRXelNGcDNKOHhpbko3QWtkQi1Ibm52WHhUaG9pbFBvRFJsdElqeHBhSVpTWm9ac096eWxPNTBDMzRoc2xwQkNqSFphMXZvV2dna1A5blpFYU40bV93NXRKN0ZXSjh2ajYw?oc=5",
-   "summary": "COMMENTARY: AI is forcing the Fed to break things Reuters",
-   "published": 1796900478,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796904094,
-   "id": "5d34b1deb17022f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e9f9a390ee0af38b": {
    "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge - CNBC",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
@@ -785,28 +595,6 @@
    "score": -0.874,
    "words": [
     "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d97f9f7afab6b738": {
-   "title": "Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFdHUmhFNG1DdGVsdXo0eTFKdUhWY21yZHNwYmMwVnZoQnV0dkJhU3hyQzk0RW5sQ1ZsTHE5a1p2QTQzZzl6UWgyYUh4bGE0QkhKVnNpMWRTYUd6SDNPU3dudWxtTFY1aVpGY0RCZ2pldEVrVHpqRDhzc2xqYjJCT3FIdmVON01sUXRWLUFRWWVfWDF6OUhQejhZMDFDUQ?oc=5",
-   "summary": "Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%? Yahoo Finance",
-   "published": 1796900406,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796904665,
-   "id": "d97f9f7afab6b738",
-   "score": -0.635,
-   "words": [
-    "down",
-    "warns"
    ],
    "coins": [
     "BTC"
@@ -856,25 +644,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3fdd633341098129": {
-   "title": "Coinbase, Tether and Ledger Sign On to Help Move Solana to Quantum-Safe Cryptography - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjk0WVFpNEtwYmNFSjFGQjdMNU9JZ1FHX0c5LWNtUHppWHhsbGdzdG1yNjdIZjFrcVhZdHA1WkFsZlp6QnZ5WFFvcWZOb1lJdlIxang1LTFTNTF6MnZxZk5xUWxEZDBlM01vRGhKaFkwMVlRdnNNc2oxaVVmcUN6dE1qZF9hR2w4SVVtOHBud1NwLTlUQVNYSnhjSkR2eU1GTzNWRVNaaFRwMmJWOVhoUkhB?oc=5",
-   "summary": "Coinbase, Tether and Ledger Sign On to Help Move Solana to Quantum-Safe Cryptography unchainedcrypto.com",
-   "published": 1796900400,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796904665,
-   "id": "3fdd633341098129",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2f9a13db4da512b6": {
    "title": "David Schwartz Denies Being Satoshi After Claim Draws 1.9M Views - Bitcoin Foundation",
@@ -1004,23 +773,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cdb96ab4ef0be4c2": {
-   "title": "REGULATION | Luno Nigeria Secures Full SEC Nigeria Licence as a Digital Assets Exchange - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTWQ0NDJQbnR3R3pDYlBPMFNhLS16NUZJMFV3QUlGNko3VkxXVWFaR2tyMmxXM3VubVAzZVF2Rlo4bUZhV0M1cXlLaUNkY2s5NExIWXRDY0hEVjZEYmx3elBUMXB2Q1BvVkxsSUN0NDVVTlVMMzdVWXRzUjBNZEhtTw?oc=5",
-   "summary": "REGULATION | Luno Nigeria Secures Full SEC Nigeria Licence as a Digital Assets Exchange BitKE",
-   "published": 1796900401,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796904665,
-   "id": "cdb96ab4ef0be4c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "652fac2ddd2bfa69": {
    "title": "US bill targets anonymous access to foreign AI hacking tools",
@@ -1512,27 +1264,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "672a72049858453d": {
-   "title": "Bitcoin, Ethereum and Solana Outperform AI Giants in Striking Six-Month Comparison - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUWUxQZERCVVM4UjFLS1JUVmRqQmJvWjdHVV9Fd3M3QUZFZ0NfQ1JhSmhEY1lzZE9nakdVMWV3aTVSdzZxbkJSa1NBRm9MYzBsQUxKbDlCQW1SaFJjN1FzcWlWQ2JrNEs4WWxtenJNZWtETFNWbUxR?oc=5",
-   "summary": "Bitcoin, Ethereum and Solana Outperform AI Giants in Striking Six-Month Comparison Kriptofoni",
-   "published": 1796900040,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796906465,
-   "id": "672a72049858453d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -3860,25 +3591,6 @@
    "words": [],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "28f0c67677da5bfd": {
-   "title": "My Midnight Crypto View: $0.044 is The START, Not The top! | Cardano Feed - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFSHNmeDBfNWtocnB5S2pKeWtYWktZZjE4dEZnd2RnVXlyMFRaMjQ2ejNDN3dTYWw4ZWE4?oc=5",
-   "summary": "My Midnight Crypto View: $0.044 is The START, Not The top! | Cardano Feed Howl.Link",
-   "published": 1796900433,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796911855,
-   "id": "28f0c67677da5bfd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -7757,25 +7469,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "4806b06b78fed7f1": {
-   "title": "Dogecoin Price Prediction: DOGE Must Break the $0.055 Trendline Before Any Run to $0.06 - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0NsQkdOQXhzMnB3NGlMb0J6S2FKSTF4TkYtZDZrNGVjaHU2ME9fN0dLMFIyaVVxcGtJY0xSMWN5bkdreDFDR3VqOGFpbFd3OXo5bWFoRElNeHBZZVk1NUZUUUdZdy1zNkJsaEdsN2RKaHJ4NUNnZG9oT0drRkFLYzJBVHBGUXdXV0haQVVnWklGSnRPaUhiXzJkS2k1WWxqNEswRTJlSDlQOVJXdjk3bHZ3RGRXZVRWalE?oc=5",
-   "summary": "Dogecoin Price Prediction: DOGE Must Break the $0.055 Trendline Before Any Run to $0.06 CryptoDaily",
-   "published": 1796900400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796920865,
-   "id": "4806b06b78fed7f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "ba77e18b44167753": {
@@ -29008,7 +28701,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "84207bdcf129770f": {
    "title": "XRP price at Dec 11, 2026 at 8am EST Crypto Prediction Market - Robinhood",
@@ -29892,7 +29585,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e4b8066badf1c4eb": {
    "title": "Baby Bitcoin (BABYBTC) - $0.000006138 - Bleap",
@@ -31324,7 +31017,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0f8d4e78c0f2d12a": {
    "title": "Eloncoin Price Today, Historical Data & Market Cap - Bleap",
@@ -31610,7 +31303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "496a26e1774a52c1": {
    "title": "Solana weekly forecast: MACD stays negative and volatility elevated as sellers maintain control - Traders Union",
@@ -31646,7 +31339,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d069694f24cc44bc": {
    "title": "SBI’s Investment in Evernorth’s XRP Treasury Devalues by $111 Million - ForkLog",
@@ -35556,7 +35249,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e2eb17e02dc8fcd5": {
    "title": "Cardano futures on Revolut X: Germany and France left out - CryptoTicker.io",
@@ -36262,7 +35955,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "b82e1fe8305e6cdc": {
    "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38890,7 +38583,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2123018e7c92e90c": {
    "title": "Could XRP Face Another Setback With the CLARITY Act in 2027? - 24/7 Wall St.",
@@ -42977,7 +42670,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "525c92d17c056545": {
    "title": "Ethereum, Solana or Avalanche: Which Could Benefit Most From Asset Tokenization in 2027? - 24/7 Wall St.",
@@ -46269,7 +45962,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7b25e907904bf12d": {
    "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
@@ -46921,7 +46614,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d13fdf504e44337d": {
    "title": "Economist: Will Fed rate cuts impact mortgage rates? - Yahoo",
@@ -47152,7 +46845,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1ba42fed4f21dece": {
    "title": "Mortgage Rates Rise in Weekly Survey After Fed Raises Rates | Today, December 11, 2026 - The Mortgage Reports",
@@ -47759,7 +47452,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -48010,7 +47703,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f36f5cb46eed6348": {
    "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in - Yahoo Finance",
@@ -48356,7 +48049,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e7b09222fbd5ea85": {
    "title": "eCash Price (ECX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48373,7 +48066,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "653ce571283a009d": {
    "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Investing.com",
@@ -48466,7 +48159,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "abc99d89a36ca20a": {
    "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts - Benzinga",
@@ -49755,7 +49448,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d4aa8ed84318eddb": {
    "title": "Flash commentary: Fed lifts US rates - UBS",
@@ -50500,7 +50193,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "97fececf3b427096": {
    "title": "Cardano price: Musashi testnet reaches protocol version 12 - ad-hoc-news.de",
@@ -52157,7 +51850,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "33db46d083f44021": {
    "title": "IOG pledges to disclose its Cardano ecosystem i... - Pluang",
@@ -52690,7 +52383,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "795b563786905899": {
    "title": "MetaMask Staking Ends January 31, 2027: What Should Users Do? - CoinGabbar",
@@ -56301,6 +55994,115 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "9f554afc49584a45": {
+   "title": "Pnut Price Today, Historical Data & Market Cap - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RbFVGYTN4UWNXWTJDMVZ1UWpEZkFxT0tXMXo2bTVEZU11YUhWTkRVZzZoWXVJQVU3Q3BXOXNVNnhYRXY0TU1pVTBYM1hncS03YmJnQl94UWJWckNlV3RtTGNTUUhXMlZoNERVOVIxeXYwSVk?oc=5",
+   "summary": "Pnut Price Today, Historical Data & Market Cap Bleap",
+   "published": 1797065640,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797073294,
+   "id": "9f554afc49584a45",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "52fd9b7bb0c989f5": {
+   "title": "Ripple Sets 2027 Date for Big NYC Event: What's Coming? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8za216Z1E5a3dUMV9yVURGN3hZTVlnUzBncjJXS3VxVlFhaElIWWVVME14clZWQWNxTEs0RGFVREdPUGl4TTRpMVdEM3BqQ2F0a1h3aHhOZHBUQQ?oc=5",
+   "summary": "Ripple Sets 2027 Date for Big NYC Event: What's Coming? Cryptonews.net",
+   "published": 1797019468,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797073294,
+   "id": "52fd9b7bb0c989f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5334d0aab8b8ed22": {
+   "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSWk1bzRJWU1CYktuVERWMzF6MThnMm5PYzJGOHhJYnR1bVVUb2lqcU5td2JkYm84dUNlUng2YUNnQjVWVTdlZmxMeDAybm9nMWRJTG9KTlY4elFuTEttVm5QMmN6T3dDdHdqUmpjdGcydFRmN3ZqOWxjNFh6S3ZDN2t0dTdNMk9YenctN2ZTNkRTZ0tsVVE?oc=5",
+   "summary": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves Yahoo Finance",
+   "published": 1797064569,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797073294,
+   "id": "5334d0aab8b8ed22",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ecb0855247c50ebd": {
+   "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGFLNlVtdHJqYjZnOF9vWGFFaWZmZWlmMzNMSDk0Yng0NTV6bHJfUFRaN2FkOXlBSElfejNQSWx0Yzg4bWlhcnk1LVB5YzhwdC0xZ01ZZktIMzlmRTBMVGUxbTFJQXdxTGZWWWVZV0tHdnB6dHRHTXFzMEVkeFdyYkx5ZklpY3NzLWgtZFJQR3h1TVNkbzZicXExSnJaZlNHNmYyT2JLTWlfRUt5Y1JCZ0FXYkZLM0o1RmJuOFFINFhLYWNmcXl2S3M1b3h6UmxFa3dBXzBFcy0xZWZtNkpORlZpQjQ2Z3BKY1o4VDI5WlN6WHE4dFE?oc=5",
+   "summary": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages Stocktwits",
+   "published": 1797030717,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797073294,
+   "id": "ecb0855247c50ebd",
+   "score": -0.978,
+   "words": [
+    "rate hike",
+    "slump"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "0a1ef4ec16cd65af": {
+   "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+   "summary": "Today’s Refinance Mortgage Rates | Rates Chart NerdWallet",
+   "published": 1797053780,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797073294,
+   "id": "0a1ef4ec16cd65af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dfa15e222a9f432": {
+   "title": "Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRkVPRHJ5U2VBRThGakdCSEI2a0drSnRrNWZrRjVXcHdydUdfQ1BKZkVVV29zYkpTTzN4bTlmSUZ0d2RrenBwZmZhU0lkaDV5OE5PZGVtSENSLV9na0t5aS0zS0Q3bHpfZXMySm9TRFhQTWxWVC1OSlNQWUE0aTlSaHVlUDFwblhWT2tWTzFvWDRlSTBpS2tBczdneWlMMUdzb0RjM1JLeDRuNy16ck83VnhfTWZFVVFnUFhkUGxSSk83N1RPc0dzQ05aeEZQcWg4MWc2Sks5TzkxT1ZQYXoxc1Vidw?oc=5",
+   "summary": "Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move Yahoo Finance",
+   "published": 1797021688,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797073294,
+   "id": "5dfa15e222a9f432",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }

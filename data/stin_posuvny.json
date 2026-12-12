@@ -1,6 +1,113 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 101,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1462.61,
+   "sl": 1452.264973288075,
+   "sl_initial": 1452.264973288075,
+   "tp1": 1478.1275400678874,
+   "tp2": 1483.3000534238497,
+   "tp": 1483.3000534238497,
+   "qty": 3.6687273895664454,
+   "qty_open": 3.6687273895664454,
+   "risk_usd": 45.44,
+   "notional": 5365.92,
+   "entry_ts": 1797073294,
+   "checked": 1797073294,
+   "reason": "„Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet“; sentiment ETH +0,05 (34 zpráv za 24 h); trend: cena 1 463 $ nad 50h průměrem 1 450 $; RSI 14: 63",
+   "quality": 95,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -3.76,
+   "last_price": 1462.61,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
+   "fees": 2.682959,
+   "slippage": 1.073183,
+   "funding": 0.0,
+   "funding_ts": 1797073294,
+   "trailing": true,
+   "atr": 6.896684474616619,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.5 ATR"
+    }
+   },
+   "base_risk_usd": 45.44,
+   "orig": "papir_graf:54"
+  },
+  {
+   "id": 102,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.780978,
+   "sl": 0.77537775915292,
+   "sl_initial": 0.77537775915292,
+   "tp1": 0.7893783612706199,
+   "tp2": 0.7921784816941599,
+   "tp": 0.7921784816941599,
+   "qty": 1856.5217365229516,
+   "qty_open": 1856.5217365229516,
+   "risk_usd": 12.42,
+   "notional": 1449.9,
+   "entry_ts": 1797073294,
+   "checked": 1797073294,
+   "reason": "„XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance“; sentiment XRP −0,10 (28 zpráv za 24 h); trend: cena 0,7810 $ nad 50h průměrem 0,7748 $; RSI 14: 58",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.01,
+   "last_price": 0.780978,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance",
+   "fees": 0.724951,
+   "slippage": 0.289981,
+   "funding": 0.0,
+   "funding_ts": 1797073294,
+   "trailing": true,
+   "atr": 0.003733493898053328,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.5 ATR"
+    }
+   },
+   "base_risk_usd": 12.42,
+   "orig": "papir_graf:55"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -7220,14 +7327,14 @@
   ],
   [
    1797070252,
-   2234.78
+   2230.01
   ]
  ],
- "next_id": 101,
+ "next_id": 103,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797072659,
-  2234.78
+  1797073294,
+  2230.01
  ]
 }
