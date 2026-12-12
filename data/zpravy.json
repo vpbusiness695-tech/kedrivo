@@ -1,45 +1,5 @@
 {
  "articles": {
-  "6aac1c524497efcb": {
-   "title": "Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10 - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRERvT2Z3aS1sN1lsVlQ4b2RyeHRUSG9OV19JTld1clV1N2xhX1U0WERTSGppU0lHYmtvbWZ3bDNWMWJNVVQxcG1NUDBLTzAzWmFSbHhETWhmMGxJUjY2MWJRVVBDN19ZMll2V20wc1N3RnRQYllqQm4zX050elVQU0NTSHJzS00?oc=5",
-   "summary": "Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10 Binance",
-   "published": 1796866131,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796866863,
-   "id": "6aac1c524497efcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "22e04f89977eff43": {
-   "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2VlNlBOV1RURXdQdFVjcVRCenc0Z3FiU2ZxTUFtUnkxUk1fcDVNRXU1dlh4ckh0djc4UjBtY0ZJVjRSMXlIWEc4Qm9JeTRnbzE2eUhxWVNvczVtakVmRjFqVzFIcUx4MzdfVy1WSFA3Q1BjVlpVZTdqMmtneU40MDlOVjhuZGRsUk9ISTZwREV3QQ?oc=5",
-   "summary": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed Yahoo Finance",
-   "published": 1796865960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796867462,
-   "id": "22e04f89977eff43",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1eeb9e5c391341ca": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUtJaV8zckVEMm1mNnBxdFB1c2VrSDNqWlBPbEc2SzU5UTZIeTVrVENYdkluc2czdTdldzUxSFNKU3QzbXYzRlpnVWhublVUZEFWd0plaXhpQ1R4NTlOQWlCMmFYbVVEMWxKaDZjaVBEUFJ0WkRMQ2F1dUlzb2pJRVExbmwyaHlKa20yNm5Yd0hFQUxMemdUQXRNdl9rZ0VZRWItajlfWjE5czdhZDdFbTVWRQ?oc=5",
@@ -511,26 +471,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "5bc22eea1ef63b49": {
-   "title": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckdTOTFIamZGcTFXcWQ0SU04UHNFTjJYRXNJdFBMeFZEU1l1V3RuQkJETkgtUkxLTkpqQkVJWUpaeGtyLWhRX0Vzcmp1U0UySkdPZkQyUnZjNXhoR3NxUXZSdm1FOENBV2Y2YUt0VGJWS1UxbXJwTzJ4RENkWGU0TTlEb3I4bk1ibHFZWXpGMzU0aUdiWWRFZUFxTDEwVjhoQlFGZ3hB?oc=5",
-   "summary": "How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’ Yahoo Finance",
-   "published": 1796866200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796872869,
-   "id": "5bc22eea1ef63b49",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "98f7409fd6b56353": {
    "title": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto",
@@ -1243,26 +1183,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "5726487fd1abb3fa": {
-   "title": "Mastercard, Stripe Aid Solana’s Post-Quantum Transition as Crypto Races to Address Threat - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTzNXXzFxSzdicVZuNmlCZDdQZE1WUVpudEk1ai1EWS1EazZVTFBTWWh6VHA1M1ZBNDMyZGhYWm9SY29NR0RnSzhQNWFmaGtUUENteEY4QmM2Y2s2cjBBSEF6WlhvY1hESlduN2ZNZXYxemFuMWZxbF91QjhWdldrbGQtaDhpNXJlNTJOaFppQkdvNzVBSTJvdEo1cWpjZlNNTDhfUGNTdFpMdG1acXdpcG9R?oc=5",
-   "summary": "Mastercard, Stripe Aid Solana’s Post-Quantum Transition as Crypto Races to Address Threat Bitcoin News",
-   "published": 1796866200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796878263,
-   "id": "5726487fd1abb3fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cb010f2db62131f7": {
    "title": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades - www.tmgm.com",
@@ -29164,7 +29084,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "78ffab3808abe0b0": {
    "title": "Ethereum EUR (ETH-EUR) interactive price chart - Yahoo Finance UK",
@@ -31614,7 +31534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "13b595c8dfe49e92": {
    "title": "Ethereum Retreats Further as Macro Risks Advance -- Market Talk - Moomoo",
@@ -44473,7 +44393,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -44514,7 +44434,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -45109,7 +45029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9af2b8f147030d7d": {
    "title": "317K ETH rise in exchange inflows: Ethereum Price Forecast as dip-buying weakens - www.tmgm.com",
@@ -45131,7 +45051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6ba6e0158b07d318": {
    "title": "1 CATCLIPSE to SOL - Catclipse to Solana Live Exchange Rate - Bleap",
@@ -46432,7 +46352,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -48401,7 +48321,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -48961,7 +48881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -50108,7 +50028,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -51707,7 +51627,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -52827,7 +52747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "679df64261cf482d": {
    "title": "What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.",
@@ -53883,7 +53803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "f0b0f7d4e40c707a": {
    "title": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide - GuruFocus",
@@ -53923,7 +53843,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "8c1cbd549e89b789": {
    "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
@@ -54590,7 +54510,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "dd7221cfbc52bf3f": {
    "title": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent - 디지털투데이",
@@ -54863,7 +54783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "db14cf0e30eb7403": {
    "title": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD - Global Banking & Finance Review",
@@ -55355,7 +55275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "e34db3ec3158462d": {
    "title": "hehe Price Today | Live HEHE Price, Chart & Market Data - Binance",
@@ -55469,7 +55389,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "38f0d7c8433f23f0": {
    "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause - Cryptonews.net",
@@ -55541,6 +55461,83 @@
    "id": "9d138a35e52614a4",
    "score": -0.834,
    "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "457204d55f52ca7e": {
+   "title": "Ethereum Price Forecast: Dip-buying wanes as exchange inflows increase by 317K ETH - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbV82Nk1wVUZaNGxZZUotSTdKMEl4ODlOY09JSWtSZ0lMNjYwSTdpOVFlX0JjMS1DVXVSN0V0enZVLTU0bm5vMUhad256ejFIdFBDbVhVVktYOWx5VWhnblNyaUZ5S0QtQ18yRTBvMTVaT1ZVQURlbU5wb2pPZkF3cFRGZE8taVNGYkVONW5EanRjN2VfOC1WYlZQX0wzTWZOSlpPNXFLV3cyZklMUVI5N2JIUEZpSFJxSjBPU3dfckJUaWRxR0R2cGFwUzZ6S2VqNXV4Ukh3RkhYU2FZX1RJ?oc=5",
+   "summary": "Ethereum Price Forecast: Dip-buying wanes as exchange inflows increase by 317K ETH www.tmgm.com",
+   "published": 1797007698,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797039075,
+   "id": "457204d55f52ca7e",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "501a0da2f6b62843": {
+   "title": "XRP price at Dec 11, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHFSRF8ydWM5R3JGMEZfYm9ENmZQZ2lsWVpkOXUtRUdBQWdMVzlRRjJGOWhYSEpuUktMRVRxUzR0ZW94cXR3ZVRJalRLZXFDbm5JdHNJMkNnT1RIVHJqdVp6MzZzMmZuS0gyZU1odXFyM3dLSTZOZWlCX2tlVXE5RTlkMk9JM3FhZ1hfR2N5NU9ReEpCM0paOUo3X0Z2Y21WQjYzX3dvVUdodDA0NHc?oc=5",
+   "summary": "XRP price at Dec 11, 2026 at 9pm EST Crypto Prediction Market Robinhood",
+   "published": 1797038063,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797039075,
+   "id": "501a0da2f6b62843",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 15
+  },
+  "5dbe90cb84e1760a": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1797032726,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797039075,
+   "id": "5dbe90cb84e1760a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2c9db7cd3c950cd": {
+   "title": "Stocks drop worldwide after US interest rate hike - European Interest",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNEJDN1lxaHdEcTh6WGlDTEtBSkctb2RTRFg3NHJOOUtTTnhnQllHbWxuUmsxQVM2Z0hrSEI0UmhuUDN3cGRvVVFtOHdOcGItQ0VReXVULVhvbHA1VWRMQmhRMk04NU1GUmtfRnp3RmFPcGczcmpLbmtacmJZaDNKbVhWUW11VE5Ed3c?oc=5",
+   "summary": "Stocks drop worldwide after US interest rate hike European Interest",
+   "published": 1797016708,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797039075,
+   "id": "a2c9db7cd3c950cd",
+   "score": -0.947,
+   "words": [
+    "drop",
     "rate hike"
    ],
    "coins": [],
