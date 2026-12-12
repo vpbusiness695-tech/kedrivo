@@ -1,154 +1,5 @@
 {
  "articles": {
-  "6578073e39566b1e": {
-   "title": "US Inflation at 3.7% as Gasoline Drives Monthly Drop",
-   "link": "https://thedefiant.io/news/markets/us-inflation-at-3-7-as-gasoline-drives-monthly-drop",
-   "summary": "Core prices rose 0.2% in November, down from 0.3% in October. The report came a day after the Federal Reserve announced a rate hike.",
-   "published": 1796910192,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796910669,
-   "id": "6578073e39566b1e",
-   "score": -0.62,
-   "words": [
-    "down",
-    "drop",
-    "rate hike",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bfb82e554ce199f2": {
-   "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
-   "link": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
-   "summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
-   "published": 1796910360,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1796910669,
-   "id": "bfb82e554ce199f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aed9c39a661d6aac": {
-   "title": "Coinbase CFO Alesia Haas says most of its bitcoin is quantum resilient - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BcUk3MGd0ZnFaWC1aQ2xMNzgxd1dkS1k0U3dOWE9VZnBnT0EtVElsQ1hYQWNkUXI3MDh5ZEFHUFM0RkhmZGJ4TWh3Qkd3XzFwQkwzeFRFSlFYNGUwclFXQWlSY2lkWmJZcDdUeVY5czdrUQ?oc=5",
-   "summary": "Coinbase CFO Alesia Haas says most of its bitcoin is quantum resilient Quartz",
-   "published": 1796910548,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796910669,
-   "id": "aed9c39a661d6aac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5dbe113b576e0cb1": {
-   "title": "Coinbase Targets January for Bitcoin Quantum Safeguards - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlpYUkN6MEw5djM4NExJQXkxU3hoZ1FCc2VfOXp5ellfb1FpeTM2YnVRX09BTkx1YVVLdGk5Sk90aDZjSWlNSnFWUzVLUzYzMzdDX2tMNEpIRVZSWThFZTRnX0w4X2diU25ZNnJLZlM1MUpLUHpNTUM0OVJKdVpQbzBENldfTGFSU0lnTEVJemE5Q19MNEE?oc=5",
-   "summary": "Coinbase Targets January for Bitcoin Quantum Safeguards The Defiant",
-   "published": 1796910075,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796910669,
-   "id": "5dbe113b576e0cb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e0df417dd9ad8a9": {
-   "title": "Debunking Bitcoin quantum fears with Cory Klippsten + inside The Block's EOY report — Live - The Block",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmpJbjNZcC1Nb0Z2M0hnTkZub0pDR20wM1k5OVhPT0VDVXZYeEVPZ3FNdWQzNWhhUm1PbjY2VmJvOXdyeC1UTnhtSUIxcF9sbVBIT1M0blBBY2RXUkNMTmFjZjVaWW11aFpZaFhTU0xUQTNPSTJVSFFPYWpsMmw2cnRJMk4zUTN4eldxTjVONmxkQm5GZ2JSTnNuLTJrQnptOEpkX2JOZF92YnhEdFRZMWVGb2VyUzQ?oc=5",
-   "summary": "Debunking Bitcoin quantum fears with Cory Klippsten + inside The Block's EOY report — Live The Block",
-   "published": 1796910062,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796910669,
-   "id": "5e0df417dd9ad8a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c6dd23309311a5af": {
-   "title": "Binance Bans Staff From Traveling With Primary Laptops - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdnNpSldOaW5iRmlNOExmc0N5c3liZFdxb3MwMkVvdjNXSngtbk16OVFoNjVYRjN6cTFLZ0FqR1EzVS1OTDM3NUJjaE51OUpPWVpNZUdvZ0V0ZDlJeV9OZlBvU1J1RXVpWlFoT3NRajB6aDQ2TmdSN2NvQzFxUmp5dWs3UQ?oc=5",
-   "summary": "Binance Bans Staff From Traveling With Primary Laptops DailyCoin",
-   "published": 1796910180,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796910669,
-   "id": "c6dd23309311a5af",
-   "score": -0.905,
-   "words": [
-    "bans"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "8260be31b12d84d1": {
-   "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0JTNERUTGdaWTlzb0NVZWxFcWdhZlNIV0I3Y0JvSnFtalBYX2ZrOWhiQXpQZjhUYWFMXy04Zk9MeW1sLTFJSnZqZmN1UngzQjRNY0xRTnJ6Zk5UYkVvTkNPQnQ5WjkzZEZNbVdnenBCUVhSMjlaUjV3TThiX1c0cHkxb2U4X2ViUThpaHROUmNnVEY2N1ZadE95cmY3T3hBV0Q0WHlUMTBjeGNUU3FWRFQxNlROUGttV0tBY3YtTDlNWnlLR2VfUk0teWRkd3hPV3dNZ0NYWHNUZWhMX1NiaDEyQ1A?oc=5",
-   "summary": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock MarketWatch",
-   "published": 1796910360,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796910669,
-   "id": "8260be31b12d84d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f94fc7fd65e6ab3a": {
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-   "published": 1796910128,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796910669,
-   "id": "f94fc7fd65e6ab3a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2edfcc3bf170b9d0": {
    "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
    "link": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
@@ -337,25 +188,6 @@
    "kind": "krypto",
    "first_seen": 1796911855,
    "id": "74a8767d8b5c879c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b655d26c51a20328": {
-   "title": "Bitcoin developers propose Tripwire rule to disable P-521 after a catastrophic break - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSUY5MHZIQmh3azNsSDRwYnRZVnkwZDRnZUw2RjZnZXhPZWkycThMLURaRE4wOWpfQnNVVEpjMGY0dVNoQ3V6dmMzREtOZ1o2X0lYNzA2bHdPZ1g0ZU1TZWtwT2NLejR5SnFUQW5feTNOakVmelFLWVlvUzlKNFhlTmlGZ0pCX2YtM0xsN1pOWDEwdF83dmplWFhHXy1SUGxEZnphRkhaeFBhb3diQ0tLNjZ3ckR3QzYwQV8tN0M1ZG9WaEcwX01PU0NpRkt4dXB2WUNFLW9SUkQyLU45M1FNSDFaOA?oc=5",
-   "summary": "Bitcoin developers propose Tripwire rule to disable P-521 after a catastrophic break TradingView",
-   "published": 1796910421,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796911855,
-   "id": "b655d26c51a20328",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -591,25 +423,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8f0b4a30612e980c": {
-   "title": "Inflation Holds Firm at 3.7% in November, Vindicating Fed's Rate Hike - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzEtdzJNNWtXb0FXN3dMLWx2SFdqYkhGeTRjX0pPSDFZalc1bE1teDBjU2lrWklsNlBvOXQzYTlDQ1gtWVMzaU91U2dlXy1pamtfM2pfWVdMN0ZQMEtXSlJybE00Q183Ri1FVFBxYXhzcm9sR1VyUnNrUHA0TzVUdzVXcEprR2FtVDFrNjZnUW5qYWM?oc=5",
-   "summary": "Inflation Holds Firm at 3.7% in November, Vindicating Fed's Rate Hike Benzinga",
-   "published": 1796910402,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796912477,
-   "id": "8f0b4a30612e980c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "a4e346c4b9bfba5d": {
    "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
    "link": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
@@ -748,23 +561,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4cd423cd499852f2": {
-   "title": "Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQnRrYlhnY24zUXhyeElKLTZTZmNPSm5JSjFUcGdCZGs2d0N6cWZwdDQ5bHU1SDBYOFRIR3c3S3MxSVdicTFjZ1A1MWo4T1k1cHpRWnF3RU8xd20zN1hyalJsT2lHTV85LWVLOV84Q0swcWt5dU9IdlR0dGstYVFnc3VUSl9RRFhkNndOdi1KdHBvWEVTSUh2dTFXdUdZV290ZEd0YzhFSV9VYjh3ZWpXZURrZDU0aFZWZ3V2OFc1T3BHUXJwWHJZTmJsckpqYzNGdHZvd19NcjVUTmtsNEk2WkFBdW1YUDNYYzJIMU9oZWt5VjR3aUJid2x6TlVtN2px?oc=5",
-   "summary": "Jensen Huang's House Intelligence hearing: how Nvidia got here, and the security-clearance question lawmakers may ask Yahoo Finance",
-   "published": 1796910428,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796913079,
-   "id": "4cd423cd499852f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3c512afb268c98bf": {
    "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
@@ -1270,23 +1066,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "881013bf9cea4368": {
-   "title": "Jensen Huang Takes Just $1 Salary, But Nvidia CFO Colette Kress Gets $20 Million Stock Award for 11-Day I - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPT24teXF4WUlLaWRoajNnd2pFb2hBUFJQVzlZQ0N2TlJBWjhBZU9hZC1XQ2Zla2pvTkRxX3FJTzM5QVV0T0ZRdDRmdXNsX09WRFJyWEdqaUVMeGdGZWYxZXYwVXI1Tzltb3hPdkJ0NHV6SS1sZUNQTFpFcmZyb3lBMXV0YUVZTlNrWUQxcjNJQVAzLWh1YTQ1VEQ1YTVRQXEwWmRpaEJPb2V2Y0JWQ1RGQk1SNWk0ak1BV0czaFpMNVpWTkx5d1hxWEZwdE5wcVBQcndtNm9qWEwycE0zQjcwdURYNUg5REkwM215Tmg0OGlZZ01SSzBwaHdhbkI0WDBZ?oc=5",
-   "summary": "Jensen Huang Takes Just $1 Salary, But Nvidia CFO Colette Kress Gets $20 Million Stock Award for 11-Day I Benzinga",
-   "published": 1796910157,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796914892,
-   "id": "881013bf9cea4368",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "0cb108eebbc848dc": {
    "title": "Inflation Dropped in November, But Odds of a Fed Rate Hike Climbed as Underlying Trends Remain - Yahoo Finance",
@@ -3422,23 +3201,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b64ec9fa1d934095": {
-   "title": "Jensen Huang Takes Just $1 Salary, But Nvidia CFO Colette Kress Gets $20 Million Stock Award for 11-Day Interim CEO Stint - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYVhLR0RlWkVaaVd0RFNBTTA2dl9pQWN6b0FKb2o5d3dVaUJfa0ZYaHM0eGxiRHEzaFhMbllGTmJIUWI3REhTcklkUURlQWRBSGNWX0NSd0JCU21XZUtmYnA3UjhBUGc0VG9vdm5PczdVVGVvUVFOS1dIdW5LTzZZV3ZKTXhYMXdrMXZuTlkyd0tHR2FuUzlOOVdORjZBcW1uU1R6WUdmSmluMzZMYWtiNEdMY3gtOE5PcUVwbF9xcmYxNjRYbUw2TEh4dS1YSnhfdHRMNGo5UUZ4eVBQRkQ2cjJicVY0T3d0dXZlbkxkTDZnNWo4dURQQ0NvcUNQcTkzU3phOHBpemM?oc=5",
-   "summary": "Jensen Huang Takes Just $1 Salary, But Nvidia CFO Colette Kress Gets $20 Million Stock Award for 11-Day Interim CEO Stint TradingView",
-   "published": 1796910157,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796920865,
-   "id": "b64ec9fa1d934095",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "59326a4b5f3a6e23": {
    "title": "Fed Hikes Rates, Signals for More - Global Finance Magazine",
@@ -6891,25 +6653,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "46a7ff870da70d5d": {
-   "title": "1,000 BNB to OHM - Binance Coin to Olympus Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rdEJqam5tUG8zREVRZUZzbFBfQ3gtTHZuYkpqWV9KZWZWdUhVZURKbHMxa3BsSjZOclNyVzRtNE9OSGU2YWMxQlZHWUhLU2tQSE9IR0NiRmtJeXF5U1d0R24tTU55WGhMS2c?oc=5",
-   "summary": "1,000 BNB to OHM - Binance Coin to Olympus Live Exchange Rate Bleap",
-   "published": 1796910580,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796928662,
-   "id": "46a7ff870da70d5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "be463deecd4e9aa2": {
    "title": "Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets - TradingView",
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMUJnbDBCd3NRcVpnTG12Y0ptZ0hfX1d3RWg3eWl1bU93aGo2cVlPWHoybDZjR2x4Ti02M2xzVkk0NGVwSVc4ZG9BUUs3MjZwU012N1prN1c1VE80QWlQY2JMYXYxOVNDamxpeUVWLWJBOUZMaEtXU2dKTlFyZ3ZmdE5HZUQ5dDAyZ2R6YnB4LW9udUNuQm1zY0pZM2lrQjJCMzI3cjFQb1Z6X0dVYnRwVVFBUVJlemRLb0FMdnVIMi1BaHlLUXJSXzVZbGdoaXQySzhhTlZQeFlxdmJ6UmdrbHZNbDFEbzdycmR0cEk5ajAyT0hJMDNHRWg5NDl2MDF0eWNsb2tWMmF0azBmTDQ0UEhrSHY?oc=5",
@@ -8186,27 +7929,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "97d3202f5970ab81": {
-   "title": "BOXABL Launches Tokenized BXBL on Solana for Eligible non-U.S. Investors - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXlVTVQ2UzdrQl9pMmFkdGRVQ0N1WVdOQTZjcEVwX09XTFBRNTN4NWI3cXpoYlVVYjhlT05rWTFPLU9EM05zcHd4b1JyX2FsUlJPMVpYLXhfaU9jNFVWWThkQkhiZnFCemJxbnE0TWhTclQtemRkU0VRU2JYTkhfd1JyektxaWhlNU5PQzNEOEg?oc=5",
-   "summary": "BOXABL Launches Tokenized BXBL on Solana for Eligible non-U.S. Investors Briefs Finance",
-   "published": 1796910300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796932259,
-   "id": "97d3202f5970ab81",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -13396,23 +13118,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b9221424d9e8b54c": {
-   "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-   "summary": "Fed holds interest rates steady as inflation hits 3-year high ABC News - Breaking News, Latest News and Videos",
-   "published": 1796910344,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796950883,
-   "id": "b9221424d9e8b54c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0118bc851f38b519": {
    "title": "GameStop Sells $500M Bitcoin Holding - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHZIdmJudnJvQVZNeDMyS255OVFjTVhkWW5UQnFwMXZNcnlrcl9Ya2J0OHBfb0ozSXNRcHVFbjdIbFQ2bkY3S3dMd0luWl9rVWR0dThoeXA5N0drUGVMMEtraVF6a0RTS2tfTkZQbDdHNVVzaWp2d1NGX0p0aGxobXkzZ0lkYXFfTTVweEx5YkVGdw?oc=5",
@@ -17427,23 +17132,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "36b1cf5331e70343": {
-   "title": "Lean Directory Price, LDR Price, Live Charts, and Marketcap - Coinbase Germany - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uZ1BfQ1h4WTJLNlZQakhJLTlTd0l4ZGlZUmFVbldfWEEwYnl6SGlmYWx5THZNZG53amp0MHVEdkhNZjBISTI4c0QzcFJGSnpjckpNMUlkN2d1ZC0wM2RDQmJuN193aFdyQjZzQzVwWGRwaVlYVnc?oc=5",
-   "summary": "Lean Directory Price, LDR Price, Live Charts, and Marketcap - Coinbase Germany Coinbase",
-   "published": 1796910408,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796973060,
-   "id": "36b1cf5331e70343",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9ce42c2a014e0a20": {
    "title": "XRP price at Dec 11, 2026 at 3am EST Prediction Market - Robinhood",
@@ -39674,7 +39362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8c8ce6f678258c1c": {
    "title": "Why Do People Think XRP Will Reach $10,000? - 24/7 Wall St.",
@@ -53903,6 +53591,27 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06450b3d18e2f30c": {
+   "title": "Ripple Partner SBI Faces $111 Million Loss on Its XRP Treasury Investment - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkVVaFN2bjN5SzRFR3lrUUJ5M2pjb3JWUF9xSWpiY1NhMjBncF92UzdzSlNOcER1TWRDekNPZUQ5MExVS0dhRWEwYjE5bEZzckR1N19lVlVXakd3TUdHT3hhdlNxS2tBWUNJZkY3bEpJcDlZT2pFYlVwQUE4WHptY3MwdldjM1Y5c1lkcDB6OGRxLWxraUhrMlZuVXNIMEpjeE9MWkFGbUdYcXg2Y0Nr?oc=5",
+   "summary": "Ripple Partner SBI Faces $111 Million Loss on Its XRP Treasury Investment CryptoRank",
+   "published": 1797032379,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797083459,
+   "id": "06450b3d18e2f30c",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
