@@ -6,25 +6,25 @@
    "coin": "ETH",
    "direction": "long",
    "entry": 1462.61,
-   "sl": 1452.264973288075,
+   "sl": 1469.0649732880752,
    "sl_initial": 1452.264973288075,
    "tp1": 1478.1275400678874,
    "tp2": 1483.3000534238497,
    "tp": 1483.3000534238497,
    "qty": 3.6687273895664454,
-   "qty_open": 3.6687273895664454,
+   "qty_open": 1.8343636947832227,
    "risk_usd": 45.44,
    "notional": 5365.92,
    "entry_ts": 1797073294,
-   "checked": 1797088262,
+   "checked": 1797088856,
    "reason": "„Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet“; sentiment ETH +0,05 (34 zpráv za 24 h); trend: cena 1 463 $ nad 50h průměrem 1 450 $; RSI 14: 63",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 38.25,
-   "last_price": 1474.06,
+   "tp1_hit": true,
+   "partial_pnl": 28.46,
+   "unrealized": 49.84,
+   "last_price": 1477.35,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: ethereum",
    "news_title": "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
-   "fees": 2.682959,
-   "slippage": 1.073183,
+   "fees": 4.038671,
+   "slippage": 1.615468,
    "funding": 0.0,
    "funding_ts": 1797073294,
    "trailing": true,
@@ -52,7 +52,9 @@
     }
    },
    "base_risk_usd": 45.44,
-   "orig": "papir_graf:54"
+   "orig": "papir_graf:54",
+   "tp1_ts": 1797088856,
+   "trail_best": 1479.41
   },
   {
    "id": 102,
@@ -69,15 +71,15 @@
    "risk_usd": 12.42,
    "notional": 1449.9,
    "entry_ts": 1797073294,
-   "checked": 1797088262,
+   "checked": 1797088856,
    "reason": "„XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance“; sentiment XRP −0,10 (28 zpráv za 24 h); trend: cena 0,7810 $ nad 50h průměrem 0,7748 $; RSI 14: 58",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.9,
-   "last_price": 0.7847,
+   "unrealized": 8.68,
+   "last_price": 0.7862,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -7343,14 +7345,14 @@
   ],
   [
    1797085876,
-   2278.93
+   2293.3
   ]
  ],
  "next_id": 103,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797088262,
-  2278.93
+  1797088856,
+  2293.3
  ]
 }
