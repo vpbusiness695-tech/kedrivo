@@ -1,25 +1,5 @@
 {
  "articles": {
-  "496c07aa261f3e3e": {
-   "title": "Cryptocurrencies Price Prediction: Dogecoin, Ripple & Stellar – Asian Wrap 10 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGNQRW9rRmFOakZzSGJLQ3J0bDJEeExjeEhoRlg0WnV3S0ZmdW9XNDZzMmEwTG1KbVA3Y2JRWkpvekV0NWZGMEUyZ2Qzb1Jldk9CYUJDY0dTZXBfWmc2SDlUOHNFVGtzeGc2TnFxWHAxX1BUTlJaQ3otMzNRNlZZMHBDcm1Xc203dmM4OFhVZjJqOWViRHpCdExZMXMxdkxBR1N1V0tKN0thOTMwdHUtd1htY09ySkY3aUZBb3pqTHpsVXliLUVYd1czTzJaX0lXbHRVazFadw?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Dogecoin, Ripple & Stellar – Asian Wrap 10 December FXStreet",
-   "published": 1796887953,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796888460,
-   "id": "496c07aa261f3e3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "3313c48ad97c7b10": {
    "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K - TradingView",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNejN0ZXVRTldCUnZ4REM5SDZpOHdnMWhmV1l0OEFCU1Byd3Z6cmNUX2lhaFRHaXFfR1JsVkJnc3NrRHJwQXc2M2c5Q0tvaWdTMnhfczEzblBhRFVqeHJfbHp6a0J5bWowRUwwSGFONVhMbUJhZ3l6OGJkSTFCLVdxNTJaLUNxcnRJQXVZcm5yRUJXU2tIMEVsX3VfSTVTSTZKSEd4bHk5b0d3TmNiamhlTGhTY0hraVc5ekEwUjVWeWkyUG5IOVk2QmFUSTc?oc=5",
@@ -40,27 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "30a6c477cc41ca27": {
-   "title": "Litecoin (LTC) Price Prediction: $36.18 rebound faces $36.95 resistance with trend still below key averages - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTG1vWmFkY3c1cDBPZDlHUDh4eGU1U3F4WVRNbWcza3ZxYWJGT0FrM1NwUUp5OEhGbkVtSkhIWVJoNW1YR1VTN2pkaUdSQnN1dkZGa2NoeEV5eHdjQlRDbk1QR0RkOEk5UzFQa19tc1pQbnQ3c3ZqTHA3M0ctclBsYVRVMUJfNzB6RmEyNHpEbTdWTW9uNWFPSFpNcHY0MDg?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: $36.18 rebound faces $36.95 resistance with trend still below key averages Blockchain News",
-   "published": 1796888040,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796889058,
-   "id": "30a6c477cc41ca27",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b9b1626c41020974": {
    "title": "1inch Says New Router Beats Old One on 81% of Swaps",
@@ -20998,25 +20957,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1ef4d3accca8dec9": {
-   "title": "Dogecoin Price Forecast: Subdued whale activity leaves DOGE exposed to downside risk - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOWowNS12QnZscnZyVW9ybFBHZk5oTzgwbU5Rb0V5bnhxN2hGdFRfMkJZZ1ZGdDFjZ1VQeERkZW9TS0hnZjdmc0lkN19PYXYxaFFQbFJQRlJoWjFPRFZhNllPdl81em5zSm0yMWFIZXFwOEw5S081UzVmeWxmeWx6MFlYUzZSMHpnVXlsbGRxZ0NfRFp5VlBub3NzbWpzazhpRVBwaURKTG9Xc2s3NzlQWEdxT2pla1V3QTduNktiYzdBMUY2NUFCSTE0T296eGhsU3VHX0RiUTg4anAzNU1v?oc=5",
-   "summary": "Dogecoin Price Forecast: Subdued whale activity leaves DOGE exposed to downside risk www.tmgm.com",
-   "published": 1796888296,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796946658,
-   "id": "1ef4d3accca8dec9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e24d863c520ad7f2": {
    "title": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenBoZ2VJek1sOE5odnRvanVBYm1mM2Y5WTQydGw2THI3LWdEWXF1clJKTU9GbS1ad3RJVWhUdTdfSFUtS21DbzRBOEhibTE5bnBLOTJZd3RWdVdGOTVoVXpTdURSQlVfY0J2TjlUOTN4SE5JeTRIUWJyNFpwVVVZUy1NQzZsRmk0cExkUnp0aTF6c1pkazdQM1c5eURNZS1ieFo3QmZGLWhYSGxTLVNES2dXVTc0WW5ZTGxZNmZLdk1BazYydUVJd25RcHc?oc=5",
@@ -30940,7 +30880,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d09712022f9c9ce6": {
    "title": "Perpl Shutdown: Trading Ends Dec. 17, Withdrawals Jan. 31 - CoinGabbar",
@@ -54873,6 +54813,143 @@
    "id": "1c995af24e3bf67a",
    "score": 0.0,
    "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20d689655e407876": {
+   "title": "Bitcoin ETFs Return to $571.3M Weekly Inflows as Fidelity's FBTC Leads - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWliazIwZGNnNDBsNWVmUy1KX09xYmV1NXE4UjNqY0ZaN1ZzcXVWcmxCOVQ3d2VDYmFySDdHYW1sWDlnNENJUE5sbVBFMEhfNEN6WTBxVnU4N3h5VFlndkpMdEcxbzdvS0M4NHN6WGNjbzhMaXh0QldubS1UeVpvR3R2bHpMWXJDQmJYaFQwMnkzY19DU0dZR1I3MA?oc=5",
+   "summary": "Bitcoin ETFs Return to $571.3M Weekly Inflows as Fidelity's FBTC Leads PrimeXBT",
+   "published": 1797058915,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797061190,
+   "id": "20d689655e407876",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98c57be86cb3503c": {
+   "title": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlEtTkhCOVBRM1FuWU96MThqdENUZG5acDFFLUhqTVlFWnJhQWZ2Z0hneV9oTE5QRXJral8yV2tkMmlTcWxUSU5MVVE5cENNRnFLQnpJTUd1Z1R3X3BnaFVKUG02SV9XeFZhZWlwbXhmX2xpVWpOT1lITmNtejhQb0F3MjFDaXVUQ0V4R1BVeU5hc1BVS3VSV05aeTdsREhKWmcyQ2lR?oc=5",
+   "summary": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped? CryptoPotato",
+   "published": 1797059700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797061190,
+   "id": "98c57be86cb3503c",
+   "score": -0.929,
+   "words": [
+    "stolen"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b669e87dcb1051d": {
+   "title": "BNB Holds Near $449 as Bearish Moving-Average Stack Persists - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsdlZwUllDNFhDaGkwN1JaMV9SNjNfZG8zQm1KVXluZHhXQVpoMFNiVGtuYl8wZWZXQ0tycjVhaFhFb2tFbV9HV1lGMFZaY2FoMWpyR2t6RG0tZw?oc=5",
+   "summary": "BNB Holds Near $449 as Bearish Moving-Average Stack Persists www.tokenpost.com",
+   "published": 1797059632,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797061190,
+   "id": "0b669e87dcb1051d",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "970e951531e65e4b": {
+   "title": "US Government Shutdown: Senate Passes Bill, Awaits Trump's Signature - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUjNtTVZCSmNZMEpkNFNid01OSEEySnJQVERwY1g3UVRaR0JXUDZGSVEzUHlsQzBOdjUyTlBoenYydjVtWGF5N3RnZGtwVC1wbWdJc2RPeGVKdElLSHpIZDNpLVU2VjltUnhyemJVbUMwdmNmUHUtMGFIVUhiTWVwYXlWY2Q1Q1VjQnBYSDlmeTc?oc=5",
+   "summary": "US Government Shutdown: Senate Passes Bill, Awaits Trump's Signature CoinGabbar",
+   "published": 1797059700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797061190,
+   "id": "970e951531e65e4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c60e57414602885c": {
+   "title": "Pi DataLab Beta Launches: How Users Can Help Train AI Models - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbW55Tjl5dElIQXhvXzE2UTFhalNoeU1jdzB2TElBVU1DcmtFZmwtaXdRTlg4ZWR1dTI5cE5XQUdXN3RDSFdDb2h4c2U4SVEyUWVkMFh3d1Y2UURoNS11MXVzVFczNVg4cnV5eEVYeVU1cWppb0d3Y3lPVXQ3WE1wUmc4NA?oc=5",
+   "summary": "Pi DataLab Beta Launches: How Users Can Help Train AI Models CoinGabbar",
+   "published": 1797059760,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797061190,
+   "id": "c60e57414602885c",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50402106371562f8": {
+   "title": "Naira Now N1,396/$1 at Official Market, N1,495/$1 at Black Market | - Business Post Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYl9vTlpVTXlPSWRYdmM0c3pvbzRsVURFTTljeDNfMmF0NUJVUUNTUG9CdWFFTl9qcGNGcHl2Nmk5bThicVRBNlZhR2hBek85LW1GVkFlMkFIcGhpOVV3cHVNM2hOdVVqVnNVLTFackNxMHU2ME9tU2ZvS1BoZFZBN0hTOHRsVXFFM1R4d0lYeUh4WGxiTWY3VQ?oc=5",
+   "summary": "Naira Now N1,396/$1 at Official Market, N1,495/$1 at Black Market | Business Post Nigeria",
+   "published": 1797060949,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797061190,
+   "id": "50402106371562f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "873697298d7456e2": {
+   "title": "Chainlink’s LINK Rises 3.57% but Stays Below Key Averages - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkSk5HLW5pVGdGUlJPUkhBYlFsNEo2cHVfWUY4S0N6NFA1ekVqNDZEcEZZSFlZZGYzc2hHaW9yV01aZ3pmN2duZ0FBTFNrenMydDFaVVEySTZsUQ?oc=5",
+   "summary": "Chainlink’s LINK Rises 3.57% but Stays Below Key Averages www.tokenpost.com",
+   "published": 1797059832,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797061190,
+   "id": "873697298d7456e2",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
    "coins": [
     "LINK"
    ],
