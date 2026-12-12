@@ -20094,16 +20094,16 @@
   "181": {
    "coin": "LTC",
    "direction": "long",
-   "quality": 95,
+   "quality": 94,
    "components": {
-    "shoda zpráv a trendu": 28.9,
+    "shoda zpráv a trendu": 28.5,
     "síla sentimentu": 33.3,
-    "RSI": 10.0,
+    "RSI": 9.7,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
-    "volatilita": 8.0
+    "volatilita": 7.8
    },
-   "why": "síla sentimentu 33, shoda zpráv a trendu 29",
+   "why": "síla sentimentu 33, shoda zpráv a trendu 28",
    "entry": 39.39,
    "sl": 38.627694640022604,
    "tp1": 40.53345803996609,
@@ -20119,12 +20119,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LTC +0,57 (16 zpráv za 24 h)",
-    "trend: cena 39,40 $ nad 50h průměrem 38,68 $ (+1,87 %)",
+    "trend: cena 39,44 $ nad 50h průměrem 38,72 $ (+1,87 %)",
     "RSI 14: 62",
-    "ATR 14 h: 0,5103 $ (1,30 %)",
-    "riziko trhu: 🟢 Nízké (30/100)"
+    "ATR 14 h: 0,5219 $ (1,32 %)",
+    "riziko trhu: 🟢 Nízké (32/100)"
    ],
-   "reason_short": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,40 $ nad 50h průměrem 38,68 $; RSI 14: 62",
+   "reason_short": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,44 $ nad 50h průměrem 38,72 $; RSI 14: 62",
    "news": [
     {
      "title": "Will Litecoin sustain its rally as bullish momentum persists? - Traders Union",
@@ -20143,7 +20143,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 38,63 $ nebo se hodinová svíčka uzavře pod 50h průměrem 38,68 $.",
    "ts": 1797091283,
-   "valid_until": 1797099664,
+   "valid_until": 1797100270,
    "paper": true,
    "trend_ok": true,
    "sma50": 38.67602,
@@ -20191,7 +20191,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1854.5
+    "notional_after": 1817.89
    },
    "id": "181",
    "status": "novy",
@@ -20199,30 +20199,30 @@
    "messages": [
     3200
    ],
-   "checked_ts": 1797092464,
+   "checked_ts": 1797093070,
    "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>95</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 33, shoda zpráv a trendu 29\n\nVstup: <b>39,39 $</b>\nStop-loss: <b>38,63 $</b> (1,5 × ATR)\nCíl 1: <b>40,53 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>40,91 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 15/50 obchodů)</b>\nPozice: 47,25445 LTC ≈ 1 861,35 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVZzdmtVQm82dlpzeWJ2SUU4Sk9wd09sQ1VmVmlPS1hKWGJMSEw4OC1FcG5Jb2lmdnBlelVCc2Rla01XMjZqVThyNTVqY25JYVFNaldaamUyRTg2MkNMcEVEVHktTjJrU1VUOURvUkVLWU50Q2lKNlNGU1NWb040ZUhNdDBrNnE3S3ZRRktkc1J0YnAzVzBKdW40Y3BOYUpFOVE?oc=5\">Will Litecoin sustain its rally as bullish momentum persists? - Traders Union</a> (Google News: litecoin, +0,96)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVJ5ZFpNNTBwLVNEdHh5YVZ4REY5RUpDR1U3X1NsZ2FIeEotZjE0Y1VCZUdPdUl0NkhpdW5qUnVIOHE1d2JKclE2RDJaSzlucU5BS0RWdzlGVUl5UHNxY1F2YU5MSGVXdVhpNXB6VGVWTlZTaGN5bjZlZ1d5cGZKZURxMFo3SnVUZUNnWDktbEs?oc=5\">Litecoin Climbs 10.24% In Rally By Investing.com - Investing.com UK</a> (Google News: litecoin, +0,95, 2× zdroje)\n• sentiment LTC +0,57 (16 zpráv za 24 h)\n• trend: cena 39,39 $ nad 50h průměrem 38,68 $ (+1,85 %)\n• RSI 14: 61\n• ATR 14 h: 0,5082 $ (1,29 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 38,63 $ nebo se hodinová svíčka uzavře pod 50h průměrem 38,68 $.\n⏳ Platí do 19:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 15×, úspěšnost 47 %, průměr −0,08R\n🥈 Druhý nejlepší: LINK long se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "182": {
    "coin": "LINK",
    "direction": "long",
-   "quality": 89,
+   "quality": 82,
    "components": {
-    "shoda zpráv a trendu": 26.2,
+    "shoda zpráv a trendu": 19.4,
     "síla sentimentu": 28.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 28, shoda zpráv a trendu 26",
-   "entry": 7.24,
-   "sl": 7.183732123943591,
-   "tp1": 7.324401814084614,
-   "tp2": 7.352535752112819,
-   "tp": 7.352535752112819,
-   "sl_dist": 0.056267876056409066,
-   "qty": 581.6815716870808,
-   "notional": 4211.374579014465,
+   "why": "síla sentimentu 28, shoda zpráv a trendu 19",
+   "entry": 7.22,
+   "sl": 7.162660695372162,
+   "tp1": 7.306008956941756,
+   "tp2": 7.334678609255675,
+   "tp": 7.334678609255675,
+   "sl_dist": 0.05733930462783761,
+   "qty": 572.6839096259839,
+   "notional": 4134.7778274996035,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -20230,12 +20230,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LINK +0,72 (4 zpráv za 24 h)",
-    "trend: cena 7,240 $ nad 50h průměrem 7,194 $ (+0,65 %)",
-    "RSI 14: 55",
+    "trend: cena 7,220 $ nad 50h průměrem 7,193 $ (+0,37 %)",
+    "RSI 14: 51",
     "ATR 14 h: 0,0382 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (30/100)"
+    "riziko trhu: 🟢 Nízké (32/100)"
    ],
-   "reason_short": "„Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews“; sentiment LINK +0,72 (4 zpráv za 24 h); trend: cena 7,240 $ nad 50h průměrem 7,194 $; RSI 14: 55",
+   "reason_short": "„Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews“; sentiment LINK +0,72 (4 zpráv za 24 h); trend: cena 7,220 $ nad 50h průměrem 7,193 $; RSI 14: 51",
    "news": [
     {
      "title": "Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews",
@@ -20252,15 +20252,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,184 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,190 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,163 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,193 $.",
    "ts": 1797091283,
-   "valid_until": 1797099664,
+   "valid_until": 1797100270,
    "paper": true,
    "trend_ok": true,
-   "sma50": 7.19015,
-   "rsi": 54.88674173605198,
+   "sma50": 7.1931140000000005,
+   "rsi": 51.00641787675154,
    "signal_type": "zpravy",
-   "atr": 0.037511917370939375,
+   "atr": 0.03822620308522507,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -20302,7 +20302,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4144.51
+    "notional_after": 4134.78
    },
    "id": "182",
    "status": "novy",
@@ -20310,8 +20310,9 @@
    "messages": [
     3204
    ],
-   "checked_ts": 1797092464,
-   "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 28\n\nVstup: <b>7,250 $</b>\nStop-loss: <b>7,193 $</b> (1,5 × ATR)\nCíl 1: <b>7,336 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,365 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 15/50 obchodů)</b>\nPozice: 572,32730 LINK ≈ 4 149,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE0yUkpEcUROOGhqUXVSOXluWDM4MGJpbXVuX2FJTk5lWVVsV29VMzVjNmpvZm90R3Z2MGd4RUhxdmxfamZjOWpaRVl2TWU1dDI1SW0yNzN2NVNpRmhwRkxVV3FKVkk4eUVvSFJsV1NmY2FmMkNxSVAwY1Nn?oc=5\">Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews</a> (Google News: chainlink, +1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNTUctVDJVX2twRmtWcDhxc2h0ckVCeUVtTnVzSGdaMU5VZGlObTlTem11SXVVeS1zNHhGQnp1WVhOaTZsQTRWZDNrMlFvc01fZU1yX3V3MWluR1EtckpFRmNiMncyUWZrT19QSVdONGdTWDJFQjFhdDBuVGFfS1A1a2kxOTBFR3V3a081bGdxRXBJb0xnZFNyVXIxVE5OSVpvV0x2VNIBqgFBVV95cUxQR01Udlo5Y3ZLTGU1WVEwUFVQNmpZTUlVUUFHNXl2THUzUlNjY2VIWWFpZGE5UjR6OTVVMnRqS1o3bS1xVjJZZllNZHI4bndHN045MGR0VTVGOUUxaGlvUURPUlQxUjJrcWdHMEEyX1FaS2JBQ244YWRoMUV3Q2YzVFl5YUg0VG44aEpXTkVMT1dVZTJhdVdSQzl2OVQ4TmlvSlU4ZWdJMExWQQ?oc=5\">Chainlink Price Prediction: Can LINK Reclaim $20 Before a $75 Rally? - Coinpedia</a> (Google News: chainlink, +0,78)\n• sentiment LINK +0,72 (4 zpráv za 24 h)\n• trend: cena 7,250 $ nad 50h průměrem 7,190 $ (+0,83 %)\n• RSI 14: 57\n• ATR 14 h: 0,0382 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,193 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,190 $.\n⏳ Platí do 19:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 15×, úspěšnost 47 %, průměr −0,08R\n🥈 Druhý nejlepší: LTC long se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1797093070,
+   "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 28\n\nVstup: <b>7,250 $</b>\nStop-loss: <b>7,193 $</b> (1,5 × ATR)\nCíl 1: <b>7,336 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,365 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 15/50 obchodů)</b>\nPozice: 572,32730 LINK ≈ 4 149,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE0yUkpEcUROOGhqUXVSOXluWDM4MGJpbXVuX2FJTk5lWVVsV29VMzVjNmpvZm90R3Z2MGd4RUhxdmxfamZjOWpaRVl2TWU1dDI1SW0yNzN2NVNpRmhwRkxVV3FKVkk4eUVvSFJsV1NmY2FmMkNxSVAwY1Nn?oc=5\">Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews</a> (Google News: chainlink, +1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNTUctVDJVX2twRmtWcDhxc2h0ckVCeUVtTnVzSGdaMU5VZGlObTlTem11SXVVeS1zNHhGQnp1WVhOaTZsQTRWZDNrMlFvc01fZU1yX3V3MWluR1EtckpFRmNiMncyUWZrT19QSVdONGdTWDJFQjFhdDBuVGFfS1A1a2kxOTBFR3V3a081bGdxRXBJb0xnZFNyVXIxVE5OSVpvV0x2VNIBqgFBVV95cUxQR01Udlo5Y3ZLTGU1WVEwUFVQNmpZTUlVUUFHNXl2THUzUlNjY2VIWWFpZGE5UjR6OTVVMnRqS1o3bS1xVjJZZllNZHI4bndHN045MGR0VTVGOUUxaGlvUURPUlQxUjJrcWdHMEEyX1FaS2JBQ244YWRoMUV3Q2YzVFl5YUg0VG44aEpXTkVMT1dVZTJhdVdSQzl2OVQ4TmlvSlU4ZWdJMExWQQ?oc=5\">Chainlink Price Prediction: Can LINK Reclaim $20 Before a $75 Rally? - Coinpedia</a> (Google News: chainlink, +0,78)\n• sentiment LINK +0,72 (4 zpráv za 24 h)\n• trend: cena 7,250 $ nad 50h průměrem 7,190 $ (+0,83 %)\n• RSI 14: 57\n• ATR 14 h: 0,0382 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,193 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,190 $.\n⏳ Platí do 19:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 15×, úspěšnost 47 %, průměr −0,08R\n🥈 Druhý nejlepší: LTC long se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1797093070
   },
   "183": {
    "coin": "AVAX",
