@@ -1,24 +1,5 @@
 {
  "articles": {
-  "54aa2a7729673cdb": {
-   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-   "link": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
-   "summary": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-asset spot crypto ETPs to disclose their fork rules in advance and to keep forked assets for shareholders for 180 days. This post Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180",
-   "published": 1796863500,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1796863862,
-   "id": "54aa2a7729673cdb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7d986806a2c5eedf": {
    "title": "CrowdStrike Warns of Key Theft in Global ASP.NET Attacks",
    "link": "https://thedefiant.io/frontier/technology/crowdstrike-warns-of-key-theft-in-global-asp-net-attacks",
@@ -59,42 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "237b0168695e1d6c": {
-   "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5",
-   "summary": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut Reuters",
-   "published": 1796863680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796864480,
-   "id": "237b0168695e1d6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1095194fc724d69c": {
-   "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk4zWjFBdHRFVW44OHF3ZjNUOG5BVEN3V2FIWUN0SDlMTTlfUmVnMmp2eU15VEc0YXh5VFFiWnA1Xzd4di0wc1YtY0FxS2RoWWZCdHl0WGFfX3VUXzNFWXJkWWlHREtxd0Jlck5zTm5nNkNzdW1hQm5ESml5VmxJOHBtWjB3OHpsSk9pM1NwUDhvTlVYaEZfaUFLbw?oc=5",
-   "summary": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday Yahoo Finance",
-   "published": 1796863800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796865053,
-   "id": "1095194fc724d69c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "7d6184775c8c356b": {
    "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
@@ -1564,25 +1509,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "12b6a55dc76e5147": {
-   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJamVFWHdfYUJqMGFzcXplUk50SjlqLUdtbmVlQzFTMkMxZUFiczhlYXB0M0t4ckdZcUpfendCMXhpV19JSVkyNy1BVEEwUVl4cjFOVm5zRUhRd1BGY3JkYm1vNU02RVJ6djdUcy04TGNBbUpM?oc=5",
-   "summary": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Bitcoin Magazine",
-   "published": 1796863831,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "12b6a55dc76e5147",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3b97474503068da7": {
    "title": "BTC news: Prices drop to $49K ahead of U.S. inflation report - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
@@ -2515,27 +2441,6 @@
    "words": [],
    "coins": [
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b42b2bacd383e5bc": {
-   "title": "Ethereum Foundation to Launch Ethereum Kernel to Map Key Functions and Guide Funding Priorities - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOblZUSVdCdzIyd1IxcjNaT2ZrZkVpQ1Rxb2Y4ZXk5VWlxQjRSMUpqazd2bHlBV2duYVZwUUo0OFR1bDFwZXFKQ3pDSGFWWUZMbUNpa01YYWFaWTRtNjJyUEN2R0cyb3h5UGdnTkNMRE5iemVHU21IOF9wVTA1Y1pqUEFaU19PX0NoXzRYU1p5NGJMUWp1ZGMxa3dnMF9zODBGVk11aHhvQTd0TVl4RVNEdl9PZ0c1djB0RElXd085UWlSNXk5b0UzMG96c1VFdGdUaHhfQVphQzhzaWdnQlFtMzlMd1VXX29Xd0xmT0wzNA?oc=5",
-   "summary": "Ethereum Foundation to Launch Ethereum Kernel to Map Key Functions and Guide Funding Priorities TradingView",
-   "published": 1796863500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796883655,
-   "id": "b42b2bacd383e5bc",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -3632,23 +3537,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "630b07f5a0ac46e1": {
-   "title": "Fed Raises Rates as Officials Signal More Increases Ahead - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5",
-   "summary": "Fed Raises Rates as Officials Signal More Increases Ahead The New York Times",
-   "published": 1796863470,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796887892,
-   "id": "630b07f5a0ac46e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -5483,25 +5371,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d73b64a49550e444": {
-   "title": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kWkN4NmFELWZBOEc4RmM5ZjBXYmUyeklMMVNrVmVyVGFGOVNhaHVkQ0hMVjRhT2wzNGFEbGpCZFM4bEhOaDd3U2J2TzEyVjFCN2QwZ2pqc05Zb1A1a3lLQmYzUXlqdmp3RkhSanJ6aXJRTHU1dGJQU3lPU2xhMjg?oc=5",
-   "summary": "Why iShares Ethereum Trust ETF Was a Winner on Wednesday AOL.com",
-   "published": 1796863800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796897463,
-   "id": "d73b64a49550e444",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c54306efcc61593a": {
    "title": "Binance Research Unveils Migration Plans for Post-Quantum - Coinfomania",
@@ -8876,25 +8745,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "93b75cd1c8f14fef": {
-   "title": "BNB Chain BNB - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80aGx4Qi1YYXpaLU1rMDh1OFRlN1FZQXN5YjI4UUhiNE5ZZTFDb3VHdFNBZlFFYXVqNExxeWIzbzl0MmFhRTBxeVdYbWpuV2VkZ0dhRTl0MkdkUlZKM3hVbw?oc=5",
-   "summary": "BNB Chain BNB Blockworks",
-   "published": 1796863306,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796907057,
-   "id": "93b75cd1c8f14fef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -23622,25 +23472,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "6e5e6af4ceff7e29": {
-   "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejRBSTZZaGpGOVlPZDFnQWs2cWM0N013ZDh4cVpTaW9qUEUxZFE5X24waEwwazVQbXV2VEtzVE0xRFpONlVIel9JcG92RDZWQ0FmdFI5VERWRkJGenVpSEVyR2pHOFRUM3l6T3RUYWxpT1Q5OG13YVNDSkh3MVFQMkgxRHdDMVE3N0dJaWpST3RyMld5Z3c?oc=5",
-   "summary": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 The Defiant",
-   "published": 1796863282,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796939465,
-   "id": "6e5e6af4ceff7e29",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5ba73d9b3823decc": {
    "title": "Milan vs Sunderland - Coinbase",
@@ -55275,7 +55106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "189492816df3147a": {
    "title": "Dogecoin price on Dec 11, 2026 at 4pm EST Prediction Market - Robinhood",
@@ -55538,6 +55369,106 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1acba9f6e1b75ca": {
+   "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
+   "link": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
+   "summary": "The public Ethereum market offers a benchmark for how quickly fresh borrowing can raise rates for loans backed by wrapped XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797036040,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797036662,
+   "id": "d1acba9f6e1b75ca",
+   "score": 0.291,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a8980bc88af212b7": {
+   "title": "XRP borrowing costs could rise even if demand for new loans stops growing - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlBNa1J0WjlGNFlMWTQ1YTFpMDZvTnhxVTh2dVZvSU1jM2FXN1RhWkpocnFBTC1EQktWR3BmMTctSUx0VENDTnEyNXpIdUZSM2IzSktLTWp0MUpDLXNmU1FzTXlJX2dMVldoVWRNaXNoMjRFenkyd01HeVFhcmp3dzBoRHBxQjUzTENic3c2MTlWcmV0cnB6eU5QYkdhbk0?oc=5",
+   "summary": "XRP borrowing costs could rise even if demand for new loans stops growing CryptoSlate",
+   "published": 1797036000,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797036662,
+   "id": "a8980bc88af212b7",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "25944f8d180b8f00": {
+   "title": "Cyber L2 Shutdown Begins as CYBER Holders Prepare to Claim Tokens on BNB Chain - Hokanews",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51Unc2amk1ZkhLTm5ldFZpLTZ1ZWVhejl5Q1BXMVY0MTJtaWk5VExtNWdPS3dJazc0Y3hZSVIwLVUwZEJjOVdtalBJUEpvMUtDdFdVMEowLVFBd1FmTk1CeXFEUDViSE1PSzNkT3MydmNwX3g4QkhzcWdHNA?oc=5",
+   "summary": "Cyber L2 Shutdown Begins as CYBER Holders Prepare to Claim Tokens on BNB Chain Hokanews",
+   "published": 1796992860,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797036662,
+   "id": "25944f8d180b8f00",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11383f80280304a0": {
+   "title": "CryptoSlate Identifies 129,583 BTC at Quantum Risk via Bitcoin Cash - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmpvVzZ1aU5XM3d4cnRGcHNJbDNpNEZGZGhjRUhlMjRQUWExYVBUWF9XRXZzeUoyTDUyTnQ3bEJ6TFRmak9xT3ZLcXhOSkp0VDk4QU4tWUZrWmFfaWZGYjFtQ0swM1hHNHNRN0Zxa0ItY0hEbjFkRExhUzN1MVhJdDRvYXJ6WUtwNzgwZGVlbzBEV25keWYzNjFEbm5ERVhvRWlj?oc=5",
+   "summary": "CryptoSlate Identifies 129,583 BTC at Quantum Risk via Bitcoin Cash KuCoin",
+   "published": 1797036142,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797036662,
+   "id": "11383f80280304a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3aa45ed26e7779e": {
+   "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2JFb1RoTldvYktwUnpnMWFRM1BjSXpma3VlM18zamprNjhoMjM5WFplU2lCM1FZZElVS3lXSXNJWWloRkxkU3BPd1ZEanpUenRkMC1EOF9FSC11dEdWQUZYaFpvTjN5TWloWjVhWG4zSnRCQU1WemFIU3dBeUh1STVqclZYV0JoTjVpcXF5dUNyX2k0OUNpMmdqdEtxNWM?oc=5",
+   "summary": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff Yahoo Finance",
+   "published": 1797034020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797036662,
+   "id": "e3aa45ed26e7779e",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
