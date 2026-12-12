@@ -16,15 +16,15 @@
    "risk_usd": 45.44,
    "notional": 5365.92,
    "entry_ts": 1797073294,
-   "checked": 1797090661,
+   "checked": 1797091283,
    "reason": "„Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet“; sentiment ETH +0,05 (34 zpráv za 24 h); trend: cena 1 463 $ nad 50h průměrem 1 450 $; RSI 14: 63",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.46,
-   "unrealized": 42.56,
-   "last_price": 1473.38,
+   "unrealized": 38.68,
+   "last_price": 1471.26,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
    "fees": 4.038671,
    "slippage": 1.615468,
-   "funding": 0.0,
-   "funding_ts": 1797073294,
+   "funding": -0.003564,
+   "funding_ts": 1797091200,
    "trailing": true,
    "atr": 6.896684474616619,
    "shadow_rules": {
@@ -71,15 +71,15 @@
    "risk_usd": 12.42,
    "notional": 1449.9,
    "entry_ts": 1797073294,
-   "checked": 1797090661,
+   "checked": 1797091283,
    "reason": "„XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance“; sentiment XRP −0,10 (28 zpráv za 24 h); trend: cena 0,7810 $ nad 50h průměrem 0,7748 $; RSI 14: 58",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.42,
-   "last_price": 0.7866,
+   "unrealized": 8.85,
+   "last_price": 0.7863,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -92,8 +92,8 @@
    "news_title": "XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance",
    "fees": 0.724951,
    "slippage": 0.289981,
-   "funding": 0.0,
-   "funding_ts": 1797073294,
+   "funding": 0.018374,
+   "funding_ts": 1797091200,
    "trailing": true,
    "atr": 0.003733493898053328,
    "shadow_rules": {
@@ -108,6 +108,120 @@
    },
    "base_risk_usd": 12.42,
    "orig": "papir_graf:55"
+  },
+  {
+   "id": 103,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 39.39,
+   "sl": 38.627694640022604,
+   "sl_initial": 38.627694640022604,
+   "tp1": 40.53345803996609,
+   "tp2": 40.91461071995479,
+   "tp": 40.91461071995479,
+   "qty": 49.60352518626611,
+   "qty_open": 49.60352518626611,
+   "risk_usd": 40.52,
+   "notional": 1953.88,
+   "entry_ts": 1797091283,
+   "checked": 1797091283,
+   "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
+   "quality": 95,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.37,
+   "last_price": 39.39,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Will Litecoin sustain its rally as bullish momentum persists? - Traders Union",
+   "fees": 0.976941,
+   "slippage": 0.390777,
+   "funding": 0.0,
+   "funding_ts": 1797091283,
+   "trailing": true,
+   "atr": 0.5082035733182625,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 40.52,
+   "orig": "papir:55"
+  },
+  {
+   "id": 104,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 7.24,
+   "sl": 7.183732123943591,
+   "sl_initial": 7.183732123943591,
+   "tp1": 7.324401814084614,
+   "tp2": 7.352535752112819,
+   "tp": 7.352535752112819,
+   "qty": 305.2988193651256,
+   "qty_open": 305.2988193651256,
+   "risk_usd": 20.26,
+   "notional": 2210.36,
+   "entry_ts": 1797091283,
+   "checked": 1797091283,
+   "reason": "„Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews“; sentiment LINK +0,72 (4 zpráv za 24 h); trend: cena 7,240 $ nad 50h průměrem 7,190 $; RSI 14: 55",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.55,
+   "last_price": 7.24,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews",
+   "fees": 1.105182,
+   "slippage": 0.442073,
+   "funding": 0.0,
+   "funding_ts": 1797091283,
+   "trailing": true,
+   "atr": 0.037511917370939375,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.26,
+   "orig": "papir:56"
   }
  ],
  "closed": [
@@ -7349,14 +7463,14 @@
   ],
   [
    1797090065,
-   2286.76
+   2279.39
   ]
  ],
- "next_id": 103,
+ "next_id": 105,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797090661,
-  2286.76
+  1797091283,
+  2279.39
  ]
 }

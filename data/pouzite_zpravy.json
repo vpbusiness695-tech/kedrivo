@@ -215,6 +215,22 @@
    "direction": "short",
    "ts": 1797003667,
    "trade_id": 54
+  },
+  {
+   "key": "will litecoin sustain its rally as bullish momentum persists",
+   "title": "Will Litecoin sustain its rally as bullish momentum persists? - Traders Union",
+   "coin": "LTC",
+   "direction": "long",
+   "ts": 1797091283,
+   "trade_id": 55
+  },
+  {
+   "key": "chainlink eyes 40 rally as whale activity surges and bullish signal emerges",
+   "title": "Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews",
+   "coin": "LINK",
+   "direction": "long",
+   "ts": 1797091283,
+   "trade_id": 56
   }
  ],
  "moje": []

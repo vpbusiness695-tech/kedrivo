@@ -16,15 +16,15 @@
    "risk_usd": 45.44,
    "notional": 5365.92,
    "entry_ts": 1797073294,
-   "checked": 1797090661,
+   "checked": 1797091283,
    "reason": "„Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet“; sentiment ETH +0,05 (34 zpráv za 24 h); trend: cena 1 463 $ nad 50h průměrem 1 450 $; RSI 14: 63",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.46,
-   "unrealized": 42.56,
-   "last_price": 1473.38,
+   "unrealized": 38.68,
+   "last_price": 1471.26,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet",
    "fees": 4.038671,
    "slippage": 1.615468,
-   "funding": 0.0,
-   "funding_ts": 1797073294,
+   "funding": -0.003564,
+   "funding_ts": 1797091200,
    "trailing": false,
    "atr": 6.896684474616619,
    "shadow_rules": {
@@ -69,15 +69,15 @@
    "risk_usd": 12.42,
    "notional": 1449.9,
    "entry_ts": 1797073294,
-   "checked": 1797090661,
+   "checked": 1797091283,
    "reason": "„XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance“; sentiment XRP −0,10 (28 zpráv za 24 h); trend: cena 0,7810 $ nad 50h průměrem 0,7748 $; RSI 14: 58",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.42,
-   "last_price": 0.7866,
+   "unrealized": 8.85,
+   "last_price": 0.7863,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -90,8 +90,8 @@
    "news_title": "XRP Rebounds 25% From $0.65 Low, but $1 Hurdle Looms Over Recovery - BigGo Finance",
    "fees": 0.724951,
    "slippage": 0.289981,
-   "funding": 0.0,
-   "funding_ts": 1797073294,
+   "funding": 0.018374,
+   "funding_ts": 1797091200,
    "trailing": false,
    "atr": 0.003733493898053328,
    "shadow_rules": {
@@ -4240,14 +4240,14 @@
   ],
   [
    1797090065,
-   2323.92
+   2319.47
   ]
  ],
  "next_id": 56,
  "streak_reset": 1796986380,
  "pause_until": 1797072780,
  "equity_last": [
-  1797090661,
-  2323.92
+  1797091283,
+  2319.47
  ]
 }
