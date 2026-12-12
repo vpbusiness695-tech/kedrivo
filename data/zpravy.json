@@ -1,77 +1,5 @@
 {
  "articles": {
-  "7b24157fe5ac6237": {
-   "title": "EU Reaches Deal on Digital Euro and Cash Safeguards",
-   "link": "https://thedefiant.io/converge/regulation/eu-reaches-deal-on-digital-euro-and-cash-safeguards",
-   "summary": "The provisional deal would make basic digital euro services free for consumers and cap certain payment fees. The European Central Bank would still decide whether to issue it.",
-   "published": 1796870441,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796870469,
-   "id": "7b24157fe5ac6237",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6be8614560f48737": {
-   "title": "Solana Mainnet to Require sBPFv3 for Program Deploys",
-   "link": "https://thedefiant.io/news/blockchains/solana-mainnet-to-require-sbpfv3-for-program-deploys",
-   "summary": "Teams using older bytecode will need to rebuild before they can ship an update or make a program immutable. Live programs will keep running.",
-   "published": 1796870042,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796870469,
-   "id": "6be8614560f48737",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bc436dbc84a73044": {
-   "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
-   "summary": "Hong Kong Follows Federal Reserve and Raises Interest Rate Bloomberg.com",
-   "published": 1796869980,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796870469,
-   "id": "bc436dbc84a73044",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1d511d5baac93dba": {
-   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnNia2J0cHh3R2pqWHJKOC1kU0F1VzZfcm9SbTFmazdVR0tLa0dRYXpmc3l5THlfQi1SbjVxLWxiV1REcGFNNm9hbGRTcGp0amFpZDlwY21yaWQwZzY4RHo3Zi00aXp5LVl5RFQ2Z0JaUlBkalBGdjVnTHJ3ZFpoWFdnRXFFaU5pLUlUUEp1dTJxY0VxT3NaRHZZbnJuZWRSYUs5YWNETFNtUkJUTEhMTWFJWHQ4dHdZQmFR?oc=5",
-   "summary": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil Morningstar",
-   "published": 1796869964,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796871053,
-   "id": "1d511d5baac93dba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "d0d74d27066fd39a": {
    "title": "Tether’s Ethena deal faces a cash-out test for USDe holders",
    "link": "https://cryptoslate.com/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders/",
@@ -768,23 +696,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5e17ee8ca1d1f512": {
-   "title": "Asian stocks lifted by Fed rate optimism after latest hike - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzhzb2JzX0RSdlhWVFEzLXFOTHNleWdreWFrT3htTHhCajlzS3I2TVZLcnZxQV82UFdCb0NkUXJ1djVaNG9FRVZCOERVcHZoLWFLTXFLdlE3cmNuYl9vWnpfMV9HQ0NJYV96ZjB6ei1sOU5leFV5QktmaThkWmVFeGQtMHRubUJNbnJqQjZNOFNZcjJVU20xTw?oc=5",
-   "summary": "Asian stocks lifted by Fed rate optimism after latest hike Yahoo Finance",
-   "published": 1796869980,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796877659,
-   "id": "5e17ee8ca1d1f512",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "cb010f2db62131f7": {
    "title": "Ripple and Stellar outlook: XRP and XLM hold rebound as bearish momentum fades - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVUJoMXZIbnJjdlpXZ2d3VW5ENnF5RE90V3VnelNMU2tRd0tGWnBKTkJ5cFRaWHpaU3l2SE9HUkc2OEI4bmZSR0IxY21TcTFmMzJNWGhiMGlVWm4wdm1ES21zTTRkVHVtVDlYd2FtWmxqZlhuelpDZkU4Z0ZFbl9OWm9OeHpBNnpsZ2lWQUFPQkI5WHJmMGlDWXpndDdYSWFOUkwtYVhRNjJmZjktdDZGTnYwc0Z2UnB5Y29lQzBQSHRQRkVFeWgwX1I2ZUJnSHFDUDh1dXhrV2c4OE4yZENr?oc=5",
@@ -846,23 +757,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0ce90fc08ced6417": {
-   "title": "MEZO Price, MEZO Price, Live Charts, and Marketcap - Coinbase Spain - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVndqcjJBMk9jVldzVzFKVUhveDY0NUh0cWJRZVBwOGx4NHZLbG9LVHN1QVhuQjBWaTRuSnZfclhlVU1ETXV3UlZmUkh3OGpFcjN1bEJHRVVjQVhOcEFNOHoyQnFlcFU1SWVyTks1RUUta3BndlhNbVY5SVNuR1VHWDh3YkVCRnEzN21lejZta2NpNUU1dlhfSQ?oc=5",
-   "summary": "MEZO Price, MEZO Price, Live Charts, and Marketcap - Coinbase Spain Coinbase",
-   "published": 1796870278,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "0ce90fc08ced6417",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "311f2f1ed9b62b18": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds - www.tmgm.com",
@@ -1552,25 +1446,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8def8b561f2c3660": {
-   "title": "Program Deployments and Upgrades Will Require sBPFv3 as Solana Mainnet SIMD-0500 Awaits Activation - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNHZtX25ONzJmSl9jWVdnbUFhaGhDVEVsSlN4bzAxZTRRLVlIUmpsWmhpWkZIaEo4dm1kQ3hWQjhHZ09RcjNGUmFCanRMUUg5NTc3REQxOHhqQnMxbG5LVEFiVW1Cc0lobGZpTFM2NTFqTjAwNEd4Ql84Ni13WGdHSVY1Rl9nOHlmaUdGU2JINUJIXzJOU0ZwckZIREU0Umo5U3JJUFlDWmIxcGJtd1pRejlmaHg3aHhEbTAxMUREdmVoejFrVXJTU1YzV1VlM3p3aW5QeE5CRHdPOE9ySWxoVl9OQWhjR0lsMUNuZGdwajRqOXM?oc=5",
-   "summary": "Program Deployments and Upgrades Will Require sBPFv3 as Solana Mainnet SIMD-0500 Awaits Activation TradingView",
-   "published": 1796870460,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796883060,
-   "id": "8def8b561f2c3660",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -2268,25 +2143,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6dc7d2cece05afe": {
-   "title": "Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10 - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUG9wQnFOd2YxSnNORUtwU2RHdmpwYkNDU1RKME50a2FjaUppa0JVM1Z6VHhsTGROd0lKQzlQZzhBSmZTS1g4NmRUWGQ5OURHZ3JxN0JkX0xDeENmZjlRTmhzdUVBRU56WW9OY2taVHNoNWF0b1dISWlJYXRhVjFRV01iQUhBR1pRTzRTTDdLenI?oc=5",
-   "summary": "Wallet Maintenance for Bitcoin (BTC) Network - 2026-12-10 Binance",
-   "published": 1796870250,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796886665,
-   "id": "a6dc7d2cece05afe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -3829,23 +3685,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d4cdcb5fe0fed3c7": {
-   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWE3dlJoRkY2U0x4WDUxUXJUMVY2NUI3SHRKdG53TFJmRU13RTFBQkJtWmppNEczeDVabXE5UHFubllaRVN6OGd5UkZEQmlpX0lVV3d3WFJWNWxfMmYxV21Zbk9zVVN5ZWZ2cVJtYmJGa3ZVcXZ5QXl0al9tZ2VZYjFxRS14Vk5aZlc1Tl9UaWt5THZKbWlqNnZTUUNvcHlnX3lTc0VzMGI2cmRZdXBR?oc=5",
-   "summary": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil Morningstar",
-   "published": 1796869934,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796893863,
-   "id": "d4cdcb5fe0fed3c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "f9d80ec429fe7679": {
    "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum - Bloomberg.com",
@@ -40555,7 +40394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a827bda6b3e7be35": {
    "title": "Ethereum's Glamsterdam Upgrade Locked In for Mainnet on January 26, 2027; Hegotá Shifts Core Focus to Quantum-Resistant Keys - BigGo Finance",
@@ -45270,7 +45109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "13185ad0d917dc4f": {
    "title": "Tacit Token Price, TAC Price, Live Charts, and Marketcap - Coinbase",
@@ -51511,7 +51350,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "aae0d156a72f1d6b": {
    "title": "Convert 0.1 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -55170,7 +55009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "080f8087a8de9179": {
    "title": "XDC Network Price Today | Live XDC Price, Chart & Market Data - Binance",
@@ -55283,7 +55122,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4f16cf0ee5c484fd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - NewsBreak: Local News & Alerts",
@@ -55497,7 +55336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0fb59e2e5d4a1427": {
    "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back - CryptoSlate",
@@ -55551,6 +55390,118 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "653ce571283a009d": {
+   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNemRtU1dDZGo5ZzRsNDZXMnBHUDVPYUdPVTkzVGZLLVRUb1d5N3F2RkNEMmN0bDI4NXZMXzAyZmFsRy1qaE56eWN1bnlub2hqTngyOXAzem9KOEZUOTlUYlVsaldrZnk5N0tiMjg2OTFJeS1WRjJhS2x0aVNyOGNLYWtfYjhCUXN4ZTU5SFlYdlBoaWUzZDc0SXNaLUtRbDliSDVBVUN4aEV0bmJndDMwMDMyRmNkUE1MbWVTeGNlRQ?oc=5",
+   "summary": "Breaking Bitcoin requires computing power that doesn’t exist yet Investing.com",
+   "published": 1797039946,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797043262,
+   "id": "653ce571283a009d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "41266fc677f4fa06": {
+   "title": "Ethereum Foundation Flips to \"war Mode,\" Targets Hegotá Mainnet in Q1 2027 - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDRPMWgzN3ZOQlcwLUhYb1F0YldjVi1fZzF6SW9HOG9fcG5iUFZPN0M5Y3cycGtRd0pVZ2J0UkFKQWtlRVFTY08tbUlUazJJZmVpcUdha21CdmhFVlptNXdJY05nT2ZhUnBMbmM1WGdvV2huWWJseWxwb2lUUm5kaS1tcEFsQWd1Y19iNnU3cFI?oc=5",
+   "summary": "Ethereum Foundation Flips to \"war Mode,\" Targets Hegotá Mainnet in Q1 2027 Briefs Finance",
+   "published": 1797042600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797043262,
+   "id": "41266fc677f4fa06",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c767b741c0a74df": {
+   "title": "U.S. spot Solana ETFs recorded zero net flows o... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXoteExaQ2NHMHVIRWdRQlJHZ0N1N3hQa2NqbTZteFZSak1TTVYtWkF2aFpnb1lCTE1MMEVqX2VTbzBvQWVlNmtydGpVMjYyelM1MzRWVDdRY0hFczhlTHBKM1VGeE5ZNHFnQnp2RmN1WWk3amFqSEZUZlJRMDYzSERIbzhEQTNFTGRsSmd6Z1VxQQ?oc=5",
+   "summary": "U.S. spot Solana ETFs recorded zero net flows o... Pluang",
+   "published": 1797042362,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797043262,
+   "id": "1c767b741c0a74df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef70e2a1a69110e6": {
+   "title": "Analyst Reveals Top 3 Cryptocurrencies to Avoid Buying Next Week - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfNVZFVXdNM3dSUzBrdjhlaEY0endLQ3ZnS1lBYmhBUUpKTHFhajBTR1M2RHZZQS1uWDY0SjN5M1J0QXg1RjBvUUpTSjVvUlZ1YzNXUW5fbjdwT3M?oc=5",
+   "summary": "Analyst Reveals Top 3 Cryptocurrencies to Avoid Buying Next Week Cryptonews.net",
+   "published": 1797042922,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797043262,
+   "id": "ef70e2a1a69110e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c95567082472e39d": {
+   "title": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNDZfeVlqM3NZOGpjSndpZ3dXQTFVdmVncGdqSFlnN3hJN3ZNelhaQ2hmR1pFUUVOakg5MVpzNkJzM2tNQzFIQWE1VEJXREVvdnNSeEVGaVh4d3Q4V1ZyYTVXSngxMG1GU3c4SzBOdHFteHVWcEJYZUZWbV9oTGlQVVhrdEtBOVJKcmEwVGtn?oc=5",
+   "summary": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1796996222,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797043262,
+   "id": "c95567082472e39d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "abc99d89a36ca20a": {
+   "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmpNVkktRkNBSEMyakt0cWpvYWZ4aDNiS3BUYlRBVTdWWXp5cFJrVktOV2JsUlZtU0diWWRDMmxad2pYRzU0QVBRUEd6ZmNMS1UzazdFUzFSQnhJajhvZWk1bThjdzRCUTFmakNfcFdzX0lzc3RRRkU0dERNY3lTM0hRUlpLelhXcHZKcGtJbTl5X0FKLVR6OVJwdw?oc=5",
+   "summary": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts Benzinga",
+   "published": 1797042621,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797043262,
+   "id": "abc99d89a36ca20a",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
