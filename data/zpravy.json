@@ -40,23 +40,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "c4d0f51bbba9d5bf": {
-   "title": "Nvidia dodged one crisis and exposed a potentially bigger one to its global business - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2NGR1dYbTQ1OWhtZnBrdWZsb3dUSzJZN3FoQTdBQWdFVnVkVnZoTW94MkFSWHEtbVFJTHBWaEtfVjdXMzJVVFAxQS0wSzlpRzQtcGNQb3dLWTR3UjU4c19HZ3RmVHktYVpnM2FDYnFxSDY5bXNNaDFvQk5CRm1wMEt5ZUdqbEd3TC1kYWhlUDlzZ3ZiUm1TSllRVQ?oc=5",
-   "summary": "Nvidia dodged one crisis and exposed a potentially bigger one to its global business Business Insider",
-   "published": 1796861580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796863258,
-   "id": "c4d0f51bbba9d5bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "66ecab9abcc8032e": {
    "title": "Trump Rages Over Fed Rate Hike - The Fiscal Times",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcUhMUnFrRTNQRGl4bFdXYmZUbmd2c3VnaUxnMDhwMzQzSE5oWEh1ZVdwblY1QXR3THl6Vks3TUJ3UGFiYXVpMjhJaWp3Z01yREpHNVZGNmtyRW16aXRBQlNET0pQUF95Vkt2MGpjZS1Jb21RSVpNaVY2VXdFa3NPclBSZkpOLTdW?oc=5",
@@ -246,23 +229,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a4faa86cf3b29942": {
-   "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3N6bEZoUzY0LUNVeWxIa00xSTZTN1BWUzNtQUg4c1hFekJrcEhpYkdfNVQ5YWJxOHVFQzNmNzItNjZab3poUnltTzlCclU4RVZXTmQwMUt5cnFaX1lTU1hsV3VhUF9YVDZKNkRsdHFZYUZyWDVtT0FyWlNmek5KNzdwc3ZDNTJrQlE5Ynl4Sk5MTkp2UU9jX1ItS1k?oc=5",
-   "summary": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock Yahoo Finance",
-   "published": 1796861640,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796864480,
-   "id": "a4faa86cf3b29942",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "237b0168695e1d6c": {
    "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut - Reuters",
@@ -585,25 +551,6 @@
    "id": "d6d08a5c3960d6fe",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6926801f9133c9c0": {
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come - ABC7 WWSB",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1JTUGNsUUZ6VURqNjFPcHlHN2pSa1hVUF9RQTBsYVphdlRWQ0JpcnRLUkFqQlBGOVpxM1JfTFNIT0lJUDBVRGFBSVBXeWp1LWFCTHpBc2FQemYtNmR5Y05GZUFsc0JJVEZDTUJvTVVnaHE2TDFtUnNINlE1ZUZTTDRJMThfMzFXa0JGeUJ6MHZoVE1GdlZFSjlwRFZsa3pfckYzX2xEWHZCbzMx?oc=5",
-   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come ABC7 WWSB",
-   "published": 1796861760,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796868651,
-   "id": "6926801f9133c9c0",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -2723,25 +2670,6 @@
    "words": [
     "war"
    ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44a3500cce7227cc": {
-   "title": "Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUFJyS3dlVUpIdHEwSFlIZE5LT21lRHhYUF84aUtjTy1hZDRtay1CTHdsT2NCb1Z0Z2VNWW1aUlRTYTI4Nk11WFA4WWJIdDh0MmRHRWR4eHhzdw?oc=5",
-   "summary": "Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure Cryptonews.net",
-   "published": 1796861613,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796882490,
-   "id": "44a3500cce7227cc",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "ETH"
    ],
@@ -27627,7 +27555,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a11d3dfaf2d7a20f": {
    "title": "IMF Rules Bar XRP From Central Bank Reserves as $13.2 Trillion Stockpile Stays Dollar-Heavy - BigGo Finance",
@@ -45255,7 +45183,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a7e5c8c75a2079a": {
    "title": "Satoshi's $50 Billion in Bitcoin Never Moved, and His Code Style Points to Microsoft - Yahoo Finance",
@@ -45414,7 +45342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -45455,7 +45383,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -47373,7 +47301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -49342,7 +49270,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -49902,7 +49830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -51049,7 +50977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -52648,7 +52576,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -53768,7 +53696,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "679df64261cf482d": {
    "title": "What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.",
@@ -54824,7 +54752,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "f0b0f7d4e40c707a": {
    "title": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide - GuruFocus",
@@ -54864,7 +54792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "8c1cbd549e89b789": {
    "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
@@ -55531,7 +55459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "dd7221cfbc52bf3f": {
    "title": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent - 디지털투데이",
@@ -55727,6 +55655,122 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "998eaf8c8d270bbe": {
+   "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQmVLRGdmN2xuU1YwX2JWaEl6cmJfN0phUG9rbHZRaU1NcjMwdTN0ZXh5OW1iZUh4b042aEgwYm5pUE90UE1QdGRyQnIzZG15dFlHdGh5YkJSRHU5aUtDRENpX2N1eDJWT3c3ckk5aFY2VVlGSlhBV1ppckhON21iOF9ZeFNYS1RoWWtfakV6ZjVHMmdKVVhEQWFnQlA?oc=5",
+   "summary": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls Yahoo Finance",
+   "published": 1797033495,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797034861,
+   "id": "998eaf8c8d270bbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a0c0b85d420748ff": {
+   "title": "Trump Media's Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins' Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeWxfNTVSX3ZDazh3VmQ3Y0RnT0l6LXlZLTAtLWkyNlFNbkVabm5OczNpMHdMSkU3OVBqXzRjTktsUTBQMGlMRnM0bFQ5UzdQOTVLZXp6NkpVcUw4VzI4N3ZyZ193RnNHS3RSRE1NTmJjN0hzbzQ4YnFXMDA5ajVKTFYzUmFIajJwVXdtb2JmaEppTTRqcVhxaFE4blZ2ZmZKZ2wtZXJWeFBtSENUOWZaUjUyZklYYnQ1cVVNc0N2VC1rZFVFcFBOVUJpckZOZTZNVzJvVTNvQkExX2ltS3B2OS00ckFkZ2JRQVJKQzFLc1MwTUxwd1RaTWpiX2tPWHF4cDZUNGNHRldkT3FGS2p3QklfVG5xQWVvQzljc2tXTGwzUmR3d0E0UFp4YmNXWk1La2NHMjBjOHYzSnYzTU4ydGlWY0taNGhBaGptZ2NmRjhIZw?oc=5",
+   "summary": "Trump Media's Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins' Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls 24/7 Wall St.",
+   "published": 1797033480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797034861,
+   "id": "a0c0b85d420748ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b39bcdb9a08258c7": {
+   "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
+   "summary": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom Forbes",
+   "published": 1797025080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797034861,
+   "id": "b39bcdb9a08258c7",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "189492816df3147a": {
+   "title": "Dogecoin price on Dec 11, 2026 at 4pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVTd2c21HYVp1SlBSTFFVakJ1RzRfWnE1N1MySGMwbWtQeE52RmZxMWNpdUtLLTIzaWo2S0Z3QTU0ejh4SEo0NzBfVUxDTF9ZQl9oTnZ6aFF6eHd3UU56STdaM2NnQWthU194SDNNOHdqVFgzTnoyYzNoeW5aR2U3ZmRDOGNLQjBobDZOa1pXdzVIX0c4UG1rbHRzOEh3clV5MnVzNUtJZmUzakhERnJQUkRvOEE?oc=5",
+   "summary": "Dogecoin price on Dec 11, 2026 at 4pm EST Prediction Market Robinhood",
+   "published": 1797019587,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797034861,
+   "id": "189492816df3147a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "db14cf0e30eb7403": {
+   "title": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVBublBVVTlXSVFsUE1UX2lEdm55alVpVFpYbnBJbGxiOVk0TEFSajlzcXdVenZ2STBqZ1FoUlhPcDV3a3JIaFRXMkg4dS04UUpoQTZRTUhkdVV2UGpndXZJSzFkVXRBXzJSd0hVTTZ6aFRnU2dKeGozQTZUemJqMXZaNEZNQlFnRnRZ?oc=5",
+   "summary": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD Global Banking & Finance Review",
+   "published": 1797034361,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797034861,
+   "id": "db14cf0e30eb7403",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b89f513f51c9d3f": {
+   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObEJERXczeGUycjQwSmdvZnVNdk5Sa2VBMGNMMUZkYjBzT1pSTmQwZ1VpeHV5STlGeUhFU1VxdERoUkswYnpFUEJ3MTF0UEllWDF2emJlUVh6TzJaX3RjWUZ5cVZlcTdfaG8wM01wU3dZSFR5dVJpejJMVUl3OUlJdzJrNnFIV1AyT1pua2V6R21veXR4cGdzdmVaREtDelN0LVFUN3p0cVFMRDVyaWhEQ0o2T0had0htdlBWSlNSRlhubzB5dUVvbXplRS00NDQ?oc=5",
+   "summary": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. MarketWatch",
+   "published": 1797028020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797034861,
+   "id": "1b89f513f51c9d3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
