@@ -1,43 +1,5 @@
 {
  "articles": {
-  "7cf5cd18a7e82ed8": {
-   "title": "Solana cuts account storage costs by 63% as third rent reduction goes live - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2lEZlBaM0lfTjhuOHNZWGxMWHBEWjRPS3lIWDlrRGM0Z2pGcWFxV0R4c1c3czRRdWd1RTJMMUpaeE1WMnUyb1dkaGtuUWhUWE9EWUZJWVRKaUJoU0JwelBIaHBCVlJ3allsTVN0c0tEWTh1WXJvS3pxY0ZjSGdJdEZVQnNxZ2VVcWw2SEtqbUJKbzVIUkNocGNR?oc=5",
-   "summary": "Solana cuts account storage costs by 63% as third rent reduction goes live Crypto News",
-   "published": 1796881440,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796881860,
-   "id": "7cf5cd18a7e82ed8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a347088ccb17bdb0": {
-   "title": "Solana Mainnet to Require sBPFv3 for Program Deploys - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LTWdPdEVTckZ3U2NPZHZfdEVuN1RTRUxSS1hMcUhJTWVub2VFb3NwaGdpWGFBV05jV2NyRERHTWo4ODlpMW4xektTWHZRMVZEbEp1X3E3YU5qUQ?oc=5",
-   "summary": "Solana Mainnet to Require sBPFv3 for Program Deploys Cryptonews.net",
-   "published": 1796881470,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796881860,
-   "id": "a347088ccb17bdb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4893b69b595f9a4a": {
    "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2NVd3o2N0d4cGc0bENtRGFPX2hEWEFZeUtaa2dyQUR3VmttdzNMY245ZmNtdjdxZ1FOZXNmWGItUEM4TXRjSk5XT0RhaEFvOHpidmtDZDFZZWxKTWw2ZzNvQlFERnNISGdjYUt4enpuTW5NakExUENXWnZiOUhYVjZkZFZLcEdMQ1pkYkYyeXFSc2VER3RsVl9fbU5kWmFCSExrOEh0VGVhTy0zZVo3UHU3dzRvbndZTXg0ekZJRUM?oc=5",
@@ -80,23 +42,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ff17d7085a85cbc4": {
-   "title": "Binance to Adjust Minimum Price Increments for 38 Spot Trading Pairs on December 17 - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2tXOFR4aEEyZDlZTEpMUmtKMUxmUVlPcXJ0VjhMTXA4d2lLVlpVY0loS0pnU0dZX0lOMGdYQV9LWEdnLVNFZGpvOWxTbWllUHVVOFQwbl9SY1RVcHlkZl9KVW9pVmw1V1YyN2pOZHg2WVVpbEswWDhqUHhvUHAtbm9LdFJnd2FiUV9Wbw?oc=5",
-   "summary": "Binance to Adjust Minimum Price Increments for 38 Spot Trading Pairs on December 17 Wisevoter",
-   "published": 1796881560,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796882490,
-   "id": "ff17d7085a85cbc4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e4283782e5202ec2": {
    "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000 - CoinDesk",
@@ -695,25 +640,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b3642da89e558e2e": {
-   "title": "Ethereum After the Fed Hike: Market and Roadmap - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wRGowWmJhNGFXaHdWbTRaTjZtYXIwTEtkcl9qb21yTHZWb1RWT1NhRG5iamZ5TWRDRzhCeE1uazdqcDlSLTN2cEJsWVhzTGF1d3Bvc21US2JBcWx6dGxZdEhjMlFwZVZsYzVSM2FSOHhranFoSDZCOUtIZWxtY2s?oc=5",
-   "summary": "Ethereum After the Fed Hike: Market and Roadmap Phemex",
-   "published": 1796881821,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796887265,
-   "id": "b3642da89e558e2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fbae10b52d85d83c": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 support is in play as Binance derivatives lean long but momentum stays weak - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVl6cmllWnJIdGRBWXJyVnZHSTc1R01leFBSb0d3WTR5Vmh3UUxud3FsNnIwV19fa2k1MkFqLXRPOWZ5ei1QQ0N1YWpyWmFrbDhlUmFERGVMcER2OXpvMFJnR2FHWVZPc2FPLVR4U3dQcHRoNnJtMVhlM0xxbmpHbkFjYi0xUW5JRWJYcEZR?oc=5",
@@ -1200,27 +1126,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "7a3ee589e843f88a": {
-   "title": "Fed Rate Hike and Bitcoin: What to Watch - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3FWM2pQRzNxeWJSM00tVnZiSmRXY2RDQ21heHNKcEpwbC1VeHU0ejZNN29xanUyWkhjeWxMT0R2NF9SSXNUVEkzaHBMa0Z2SnRubWRXYzJaRUFwZ3ZjWUJwaWtZcUlkRVRiekRTU3d3T3RMSnV6MnZiRjE0N2RvWWlR?oc=5",
-   "summary": "Fed Rate Hike and Bitcoin: What to Watch Phemex",
-   "published": 1796881818,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796889058,
-   "id": "7a3ee589e843f88a",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "85a51319c4b3a020": {
@@ -1993,25 +1898,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c2af73909f61499d": {
-   "title": "What Moves XRP's Price? Macro Factors, Token News and Positioning - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95eGJGMkc3R2FMa0xkSWc5aG9ycEJuNEQyNEZVTkNMOFR6c20xZHYxN3YxbjBVekVTYnZpcWFtZWNOS0EwQ1dUbDRMSjBFNmhfUDhHdlNlaTNzOTFodjNZYVJnMXpGeU44d2FWbnNSb3ZPZWs?oc=5",
-   "summary": "What Moves XRP's Price? Macro Factors, Token News and Positioning Phemex",
-   "published": 1796881841,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796893863,
-   "id": "c2af73909f61499d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -8813,25 +8699,6 @@
    "words": [
     "upgrade"
    ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0dd613fec3e2e06e": {
-   "title": "Solana Targets March 2027 for Quantum-Safe Wallets - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHaTUxRDg2SlNNa0VQMWJfd0tqeVVVa0ZRcnNURXdteVM1SkptaVFNQ0lrM1I3T1U3U0ZrT3pwcjl5LVhPaDZxdVZqYjQtb29Vd0NuZzBUYVVlNElSRkZvaDdUdEZnU01oSWlPSXpOV1Q1b28?oc=5",
-   "summary": "Solana Targets March 2027 for Quantum-Safe Wallets Altcoin Buzz",
-   "published": 1796881741,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796913079,
-   "id": "0dd613fec3e2e06e",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "SOL"
    ],
@@ -25635,25 +25502,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "6abf4a93ff6fcf86": {
-   "title": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85SVk3UmRxbUNYRWVmdFFNVXRudlpEalB2dWh1Q24wX21Tb0VoUkl4SGE2T09ib0ZfUFg5TjYtSGdkbTk5RVFDNURxakRiSEo1VnVtcUx2SQ?oc=5",
-   "summary": "Binance Announces Changes to 38 Spot Trading Pairs, Including BNB and ZEC Cryptonews.net",
-   "published": 1796881455,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796961697,
-   "id": "6abf4a93ff6fcf86",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a5d1be38786a1cfd": {
    "title": "US Regulators Accelerate Crypto Rulemaking Ahead Of Democrat Shift - Mena FN",
@@ -55129,6 +54977,59 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
+  },
+  "4eac23cf0ce0d898": {
+   "title": "BlockDAG Price Prediction: Can BDAG Reach $0.000030 in Q1 2027? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXJzV0I2VU5GbUNuZzU0cS1QSjNyN2FQSWtkdDVMV0dOWWpDai1vNHZxV0FxZHdRZk93VVFYTkFPeTdyTWNzOHQ1UTcxRGluNFZCMHNoaUNGVjltQlVoX3NDZ01QbEpiNHE2SHFRNldQUGRFYk5SQzJta3V5VjZ4ZQ?oc=5",
+   "summary": "BlockDAG Price Prediction: Can BDAG Reach $0.000030 in Q1 2027? CoinGabbar",
+   "published": 1797054000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797054654,
+   "id": "4eac23cf0ce0d898",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7bef0a02fb56fd1": {
+   "title": "Is the Remittix Launch Confirmed Before the 12 December AMA? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41UFd6ZTYtblJ6ejU1RGhSSDBIR0RCR25nWFFJZUwtUkY4aXZTLVFONVBZOVI3UWpfcU9lYkFlanZGeFlvMEljTmtCMFdfa0p1eDlUa3BER1prMzdOdTFvS1I4STBpdkJwZkgzT05YV19CMmhBYlpsXw?oc=5",
+   "summary": "Is the Remittix Launch Confirmed Before the 12 December AMA? CoinGabbar",
+   "published": 1797053400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797054654,
+   "id": "d7bef0a02fb56fd1",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca681bfdc0279dc6": {
+   "title": "Binance to Suspend Deposits and Withdrawals for 12 Tokenized Stocks Ahead of Dividend Payouts - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWhrTTlpOTJkRmxuUGhKdTJmSWJmZWdJUlZ2T1RCMGJsYWhyWHFTZ2oxSFdRRzRtRHNJNF9mNkNJUkk1ek9uSTR1eEgwVlg2SmtWX1JEbi1MQ1YwdzcwNVBSU2VnODZSMnpOeDdsS3Q4TlpFUDFBUGRMQm9qUi1yVXRkQ3d6MlJfUDZBREktTHgxajlxY1otdjNnSDFNQ2ZPdWZXYkpyQnAwNUU?oc=5",
+   "summary": "Binance to Suspend Deposits and Withdrawals for 12 Tokenized Stocks Ahead of Dividend Payouts PrimeXBT",
+   "published": 1796983331,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797054654,
+   "id": "ca681bfdc0279dc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
