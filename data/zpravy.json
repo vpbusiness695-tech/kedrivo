@@ -368,25 +368,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d7c45f65cd956025": {
-   "title": "BNB Chain Unveils CAS20 Standard to Advance Stablecoins and Tokenized Assets - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NWNSRjQ4WHoyUU1KV0hGZTc4ZmFXYWh1VUg2WTNLRmYzT25OMUNTdFI4LU5lR1BCQV9YZ3JrLUlkZ3VTeUd4dXFUS2FOQnVVZU03bmpFS0Jkd08xX1NvY0tYZzJzRHhhU0Q0RA?oc=5",
-   "summary": "BNB Chain Unveils CAS20 Standard to Advance Stablecoins and Tokenized Assets Crypto Economy",
-   "published": 1796866282,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796871694,
-   "id": "d7c45f65cd956025",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "128996ee12643c8d": {
    "title": "Hong Kong passes crypto tax break, courting funds and family offices",
    "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -50151,7 +50132,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b843cb426f0c3d5a": {
    "title": "The Fed Raises Rates. What Consumers Can Expect To Pay After New Hike - InkFreeNews.com",
@@ -51931,7 +51912,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "878579c5353fadec": {
    "title": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk - TradingView",
@@ -52462,7 +52443,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "47900a9598c63c39": {
    "title": "Fed’s Waller: Core inflation too high for rate cuts despite softer CPI - Crypto Briefing",
@@ -55051,7 +55032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a8980bc88af212b7": {
    "title": "XRP borrowing costs could rise even if demand for new loans stops growing - CryptoSlate",
@@ -55072,7 +55053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "25944f8d180b8f00": {
    "title": "Cyber L2 Shutdown Begins as CYBER Holders Prepare to Claim Tokens on BNB Chain - Hokanews",
@@ -55545,6 +55526,44 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "84f99e09433af7ae": {
+   "title": "XRP borrowing costs could rise even if demand for new loans stops growing - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JMW1UdjMtTXhCMXNlY1BVWHZRZE1QZkttSkVSQWZndDVBZGR3UUxGMm02LWd0MEpuT1lDa3JQNGpjLVhJRnFneHVBWGZLVXVzLU9PajFEVlJnQQ?oc=5",
+   "summary": "XRP borrowing costs could rise even if demand for new loans stops growing Cryptonews.net",
+   "published": 1796994360,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797039660,
+   "id": "84f99e09433af7ae",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "48672964f01052ce": {
+   "title": "Fed's Waller says he read email on rate demands from Trump, and \"deleted it\" - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdvc1hKZ3VhODZSbFR5YlRQMGdseDBsMG5XblZxYVRKSGltRk9BMHFodmVGTHIwckoyQ1ViTzJKdERkNTVxUEFZNklaNzZoNnltcnJXY3NmbUZqUXRGcHZmdnlpUjBvZkNaNUg2R2VGQmtVQ3N1OFprTDc0Wi1NNU5nNTVKUXNpSVNfYjJvMlR5VE9hZ2NfZUVhaWxKeUVFQVF6ME5UWW4?oc=5",
+   "summary": "Fed's Waller says he read email on rate demands from Trump, and \"deleted it\" Reuters",
+   "published": 1797019274,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797039660,
+   "id": "48672964f01052ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
