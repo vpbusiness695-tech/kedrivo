@@ -2281,27 +2281,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ed19faf5c2993f8d": {
-   "title": "Vitalik: Ethereum May Upgrade Core Cryptography in 2027–2028, Potentially Adopting SHA3-384 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLVgxcmRIS01MRjFLejFwR3Z0T2NPaFE5Z3hlamNsZEY0R1pjRUVxMkx0bkU1UkpCd1ZTUUt0SFZ2dktWWmNqblpjMlI4YWt6UlMzVDgtWUNqY1ZvdG5hbXB2MGhUc1N0UzhjSExvNzdETnc1TkdMWG90NmhmakZUeGt2cF9QYk5nS29zMDRFMGdyZnh5OGlXZlkyUUVDVWRPdy1zck1xSzc3eERzMFpsMHAwZlFZcUllVm1VS2JkbnVaSlF3NTZ6U3FMV1JNQTFxWTZUQ0ZnbS1rSDI2VzNjVzZzekp1T2M?oc=5",
-   "summary": "Vitalik: Ethereum May Upgrade Core Cryptography in 2027–2028, Potentially Adopting SHA3-384 TradingView",
-   "published": 1796865360,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796883655,
-   "id": "ed19faf5c2993f8d",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d5aa7aa60a065f52": {
    "title": "Solana Switches Consensus Engine in About 1 Second; Anza CEO Says Protocol Versions Are Released Monthly - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd1d3d0lOUC1ZU1plV25IRW1yRmxCREEzcGwyczhrOWl1Q29UZVJhTnVkUTkwUDUzX1BlNkRCcmhvaE9qNjFua284SEJqTDFsYzUxVWN6bnJnWl9rMnF3eGJxcktZMmVYSGJRdzZRdnZwYUtiT2hNSzZueGgwS1docDA5NG9VOWYwcENsVGdNS2p3NTNyYXl5VXVvSHFsWnJ1YlktX0l4VUVDZ1N1ejdNVVFyQi1ZRFVfTzBrVTRGOUtHN2J0ZU9NRkY0LVZCS1B1andMRUJYUFhhbDRscnR0c1NhRGY0SkZ4SjlXR25POUdjaVBQZnc4TThR?oc=5",
@@ -9358,26 +9337,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "5770e53b991f0766": {
-   "title": "Ethereum BTC (ETH-BTC) interactive price chart - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MNTVWUGdKXzRpMTZnYWJGLS1QTWxDTThPaTJneWs2bktVYzhtYjltZFN5YW1DWmpYRk5vbnQ2QmFNbXdjNTgzZ3B4aXVWV05sLU5VblRqMXZCcFdWZ3c?oc=5",
-   "summary": "Ethereum BTC (ETH-BTC) interactive price chart Yahoo Finance UK",
-   "published": 1796865128,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796909476,
-   "id": "5770e53b991f0766",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "a0352fa643f4715e": {
    "title": "TwoStrangers Price, TWO Price, Live Charts, and Marketcap - Coinbase France - Coinbase",
@@ -18877,23 +18836,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0aa0342d3df9e0ed": {
-   "title": "Nigeria’s SEC Registers Quidax and Luno as Crypto Exchanges - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3VkNWpBcUZqcExQdXZmZFNYQVVLSldzSlA2OEpldzNsN3Voa21OZHN4YktxWUotVTIzSDg4ZXdpd0w4WEIzQ3c1UXlyQjFmNUtrZTdVYzUwelpPT2FxOWZNd01Pb1JOTnlrYVlHVjcxTEdDN3d4SDVuelBuZktpMWNhRlpBVEJfaE43cGRoaFRwb2dValJJbXlqbnFxQQ?oc=5",
-   "summary": "Nigeria’s SEC Registers Quidax and Luno as Crypto Exchanges The Defiant",
-   "published": 1796865609,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796928062,
-   "id": "0aa0342d3df9e0ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "05b9d6f7e1fa2558": {
    "title": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mREYzMjQtSHg0Vlp0dkdWYVlDYlpIQnJLRV81SDNZaHBkNzhPakVNQzZRdTFTejhTa283MTlnazh0MzNUSjJGdTlvREpZNENxWEV5RnpaQWpDS1JRQ2JpMmdwU25hb1BBa0tsejdYVVZ1aXVDd1UwRWlLS0Q?oc=5",
@@ -27106,7 +27048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c12f03adfa191440": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash - Benzinga",
@@ -44531,7 +44473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -44572,7 +44514,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -46490,7 +46432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -48459,7 +48401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -49019,7 +48961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -50166,7 +50108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -51052,7 +50994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "891b9bfa57b94ef7": {
    "title": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? - The Globe and Mail",
@@ -51765,7 +51707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -52885,7 +52827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "679df64261cf482d": {
    "title": "What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.",
@@ -53941,7 +53883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "f0b0f7d4e40c707a": {
    "title": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide - GuruFocus",
@@ -53981,7 +53923,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "8c1cbd549e89b789": {
    "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
@@ -54648,7 +54590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "dd7221cfbc52bf3f": {
    "title": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent - 디지털투데이",
@@ -54729,7 +54671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b9a4392698a31550": {
    "title": "Litecoin Jumps 12.5% to $40.25 as $1.3 Million in Contracts Are Liquidated - Wisevoter",
@@ -54921,7 +54863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "db14cf0e30eb7403": {
    "title": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD - Global Banking & Finance Review",
@@ -54979,7 +54921,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8968478387026485": {
    "title": "Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com",
@@ -55150,7 +55092,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2aa6e9cfd9ecfba1": {
    "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Yahoo Finance",
@@ -55413,7 +55355,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "e34db3ec3158462d": {
    "title": "hehe Price Today | Live HEHE Price, Chart & Market Data - Binance",
@@ -55508,6 +55450,103 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "30659fbabdb54648": {
+   "title": "ETH price range on Dec 11, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTXBpcENEejFOOXpHZEVGMDJucF80OW53eU5RMFdKYXE1bmowdktnZm5ubHY3YmpGWVNQNE0ybUhaa2lfYmpFVzB4WHF1QUl4X09GTnNuWk5pdUNrMmppbVN0am81ajdqZlBaSDVUYjlPcnZCYUtyLW1jTlJ3ajJxMkV5NzJiVGtibGNxM05MbnFndWs2T1Jka3pYVld5ZFo3dUp0UldhdFFjN3pUY2FDQTBxQVAzUQ?oc=5",
+   "summary": "ETH price range on Dec 11, 2026 at 7pm EST Crypto Prediction Market Robinhood",
+   "published": 1797030299,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797038453,
+   "id": "30659fbabdb54648",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 14
+  },
+  "38f0d7c8433f23f0": {
+   "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BZXlRZEFfYk5FUjNOQlplVXBjcmRacWpOblJ1N3BEZG9OQ3A2MEhZRlh0VGllR2h4YURfSHFDdUhORU04N05lRzZFcDJGb1YyOHhvYjJkbFl0dw?oc=5",
+   "summary": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause Cryptonews.net",
+   "published": 1797038410,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797038453,
+   "id": "38f0d7c8433f23f0",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a8976a6e5d4d6ada": {
+   "title": "At ADA ATH, 25 million ADA would match buying power of Intersect proposal today, Charles Hoskinson says - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVhSLU9kMm9abXhjekJQSTRqSVhtY2Zra1NZT1N3TDZJcVhSaGZ4Y25SSTRJNjhFem9nSW9VLVZJSkE5aWtCZ1hyRjZtLTU0eEkzMEowWEQwLWRMaUR2MnE1UGg2blIwRG9uUnloR091LTY0aUtacV9vTVB6MzhTc055UEs?oc=5",
+   "summary": "At ADA ATH, 25 million ADA would match buying power of Intersect proposal today, Charles Hoskinson says Traders Union",
+   "published": 1797037908,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797038453,
+   "id": "a8976a6e5d4d6ada",
+   "score": 0.809,
+   "words": [
+    "ath"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af5ff5d8255c6245": {
+   "title": "Litecoin Whales Grow Despite LTC Price Crashing Since November - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVczV0NEZGhDVmo3Y3JmamIxM1VkTUdHVkhfdXRYWUdfNHlpa0pWSGc4b2RxeXVOUGFFY3l4SE1yYnE1THA4akhfT3h1bXcyM2ZHajdvS3Zzc1dkTGp1RGFEZEc5eXYwSmRfV0hWTzlpTUJNWTd6eW02TjkwWHBqNWo0S2V1ZDRiT2ZKRXdJWTBfTGRKOG8tMy03VVdwcS1Ca3fSAacBQVVfeXFMT3hYUUxfWV9yRnU5RzltQzlLZXFBMUhMUG9MMmZPQnk4Y1ZsNE5BS2dqdE5HbWRabGFvbC0ydmF3RmdNbnE3Y2NBYlZ3YkpFRDJhcUxTR2h5V2lrd0ZFZElhX3lvd2Z2QzJTQzNYczRCUEJIMU1hUDhDQ1FPVVFfenJPenZYU1VQRUxpYUF6TlhKM3htaHhFXzE2UVpUMGp6dlhOTjBPVHc?oc=5",
+   "summary": "Litecoin Whales Grow Despite LTC Price Crashing Since November Coinpedia",
+   "published": 1797037156,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797038453,
+   "id": "af5ff5d8255c6245",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9d138a35e52614a4": {
+   "title": "Gold Roughly Flat As Investors Assess Fed's Rate Hike Projections - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3RubC1pTXZ0ZnI4QkMtN1B3cGJ4UWcyOGoxOGNYQWpNb1I2RWxaeTJtZ0pqUlVxUnA4LWZWLVVFZHlBdjdUOFpRSjB3bWY2d0NPNFl1bTNNZDZqbUh1VFgyTHh0RC01ZmZJbDNkbm16ZkdOZ2tfM1gtYUZOYTJfSGlyT20zTmhROE0xMUp0VUFqSkttT0tFcA?oc=5",
+   "summary": "Gold Roughly Flat As Investors Assess Fed's Rate Hike Projections Nasdaq",
+   "published": 1797014100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797038453,
+   "id": "9d138a35e52614a4",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
