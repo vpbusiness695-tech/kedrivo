@@ -1,14 +1,6 @@
 {
  "papir": [
   {
-   "key": "solana crash solana price falls below 60",
-   "title": "Solana crash: Solana price falls below $60 - CryptoTicker.io",
-   "coin": "SOL",
-   "direction": "short",
-   "ts": 1796451653,
-   "trade_id": 27
-  },
-  {
    "key": "ethereum price crashes 19 below 1 300 as eth liquidations reach 780m",
    "title": "Ethereum Price Crashes 19% Below $1,300 as ETH Liquidations Reach $780M - The Crypto Times",
    "coin": "ETH",
