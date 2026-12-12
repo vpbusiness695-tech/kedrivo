@@ -1,96 +1,5 @@
 {
  "articles": {
-  "3b97474503068da7": {
-   "title": "BTC news: Prices drop to $49K ahead of U.S. inflation report - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
-   "summary": "BTC news: Prices drop to $49K ahead of U.S. inflation report CoinDesk",
-   "published": 1796878312,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "3b97474503068da7",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "311f2f1ed9b62b18": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbUFMWFNMVXdVNThMUnc1X1hxQzhLT1Bjc0FfVjd5S1NGV3BDQVZrR2V2azViMzNQSXJHV2l2MVNoSUl4SEN5WGxyQUFiUWhfZTJURVJOcXZpOUJVUnZwNWFpTGdHWmNZSDB4a1ZlZHZUemNZOWd1YTBsRHN3ZXQxN1lDR3ViNi0tNXdRYnZuTHpBZjBUVm96Tmo5U3BRam9faUFYcnpxME43blVoeE1sTWJxSUZzMXh5N205cFA2ZEc4UWtqcE1sbDA3NjB6Z2ZCbHVheHJDZlFmaFlyOFllMENmZ0xBcjhSQ0Q1bFgxWklzNEE?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds www.tmgm.com",
-   "published": 1796878768,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "311f2f1ed9b62b18",
-   "score": 0.678,
-   "words": [
-    "rise",
-    "strong"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "283867e606b484a4": {
-   "title": "Ripple and Stellar outlook: XRP and XLM sustain rebounds as bearish pressure eases - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTFZvbUhuRnQyajljSk44MzNUU25pMVZMN3JkdUJVX2FRb3N0SGhtc0diZlVMRWFWWV9GOWtFM0ZRZ2tnU2hNOEhYV1Y3RDVsR3BqdDFxSFFvenhzMng3bmdzeVF5ZW9RYWFFUmYxaXEwSGZIMC1LTEZLR3YwVW1EeG9WM2J1anluN0pYc2Zaa000VEdHOTdObFl6bm52bVhVT0dEbnE1dW1HM2lwbTlrU2xBQlBWNUQ0dS1TcnZtWXVFRTd6WGtjLXl5ekxVOU85YjV5OFE5UDJHc2Z6?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM sustain rebounds as bearish pressure eases www.tmgm.com",
-   "published": 1796878286,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "283867e606b484a4",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebounds"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "55aff0ea90a0feee": {
-   "title": "Can Ripple, Cardano, and Solana rise despite strong headwinds? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNVgtT1E5MHdOa3ZvQjgwWDJHZTh3TTRqVlduMDNaWTliYmNNODN3TnYtcDZEY1RVb0JBam5XMl8yWHN1YkNwLUlLbEtrbFRGbzJWMTdaY3ZpUWZhUG5jcERjUTFIeW0tZjNRTUxKTjNlM2gyNUZWTkdISGlPeUhFUFRtZHc4WmlyRDlzSUlDV296VFNfZk9qSnJidXg5b1dvbUpSNGJtYjU3cFBJMlBxb2dMc2FTb2NBeklmdUk5X2JKT3lpS0JyRHY1MlgxVUZOam1rYWx6dnV1a1Y1cnFBcl9sbTZxamM?oc=5",
-   "summary": "Can Ripple, Cardano, and Solana rise despite strong headwinds? FXStreet",
-   "published": 1796878483,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796879458,
-   "id": "55aff0ea90a0feee",
-   "score": 0.678,
-   "words": [
-    "rise",
-    "strong"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "014ac84b108888ee": {
    "title": "Top Altcoins Price Forecast: Strong headwinds constrain gains for Ripple, Cardano, and Solana - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbmFGYkZ6UFgzTzRkQ3BjSW1UYlRvb0RuYmhSbGRhU24zU2NCUUh1TUc4a1FiNXlkb0RhbXMxSEc2S3FnMGxFUWRyQ1dLdkhLUXlsOXpLOGRGYVFGWWNkRm9GMlkzRkFQR0VKWE1WVTRtZHE0Z2pYbnhjdlg5WnBncmpzdW81b1dpbm8yWXY2VWFhZE40ajd6Z1RGX29FSmY0enVMR2g5OXdoc2N1RVc0WlA1cmVUUjdIVmZuSzl5YndwZ2tNdUpBWWpUc09NRXZObTdQMHdqVUJuWWtVWm42NHRSYjdaWWRHNGtZX0tYWk0?oc=5",
@@ -114,62 +23,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "bfed8c1154ecf66e": {
-   "title": "Blockfrost Shutdown Sets Separate Deadlines for Cardano API Migrations - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HdmJGd2lSRmtzc3p0eGg0dHVja3FwME9oclRHNWFRLThUVTFPRDkySTU3M2xRYk1LUGZHUXZ3aTJiS1JXM2dpWjc3SlByLWpLVUZCWDI1WUdva2c?oc=5",
-   "summary": "Blockfrost Shutdown Sets Separate Deadlines for Cardano API Migrations www.tokenpost.com",
-   "published": 1796878560,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796879458,
-   "id": "bfed8c1154ecf66e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "28d13300e534d658": {
-   "title": "Bangkok Operation Arrests 50 in Myanmar-Linked Scam Crackdown - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZSUQ0M2JHQjJ2aURrMWhTa0VsUHRyYWtGZ3FPdTN6cDlaUFlOZzNhRGZWcGp6ZEJrS1RFMEN5OEZFWDF2YjJ2ZURONFJWSlBkeE94cGkwYjNuR0k?oc=5",
-   "summary": "Bangkok Operation Arrests 50 in Myanmar-Linked Scam Crackdown www.tokenpost.com",
-   "published": 1796878680,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796879458,
-   "id": "28d13300e534d658",
-   "score": -0.991,
-   "words": [
-    "crackdown",
-    "scam"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "93c81f76a2611bb0": {
-   "title": "Fed Rate Decision: The Hawks Take Flight in Unison and the Market Claps - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGRYZ3NLSWtCajcwd2RseW9wMXVuTXBFNld5T1JsczBVR2xTcVhxcXNaZmc0LWMzZktzcU5vb3lsaVEtY080NkwxOHlNWi1YZUpJdWE4SW9fZmpIMHBFLWY5ajdFSTVwSVliV0xXaXI2Y0VYeW1Famgxdm15M0lndnRPSlBfWUltRW1sWHdiMzlGQlJ1MW1qenVkdF9RUG5TckFVVzZwTk9qd0tidGoxYzhGZHJydGJBSE1YMmxzRHdiVEhtRHc?oc=5",
-   "summary": "Fed Rate Decision: The Hawks Take Flight in Unison and the Market Claps Bloomberg",
-   "published": 1796878887,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796879458,
-   "id": "93c81f76a2611bb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "88ee26e2e1084dd3": {
    "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
@@ -222,25 +75,6 @@
    "id": "c1724f1bb19ecd5f",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "92902d2debab7235": {
-   "title": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX2lBdnF4RU1BVUlIVUh6cFEtaTFYaDZOMzc5VlBGaTJmUVJ6enlRWUFrTk9fRTlPVnpQN0ZSTF9ab1MwenlIRVJLX1BoZkpIMmsxbUljZWJQa2dfdW94SktxZFNfazh2MGRfQXo2TGZSUUlNTXFrSHVxUGFvRWltZ3Z3bWk2MFVEX1U5ZnNsd0Fma0JmY2trbnlIZkNjS3BqcWpfeXdmZzk1Q3EwdXZyaWd3bENvampSbm5sSVF0MmI4Q1hMOGI5YTI0Yy1LQXJQS3FEbTVqbldhd2s?oc=5",
-   "summary": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead. The Motley Fool",
-   "published": 1796878801,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796880685,
-   "id": "92902d2debab7235",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -493,27 +327,6 @@
    "id": "e68ab6b4ef1b32a0",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "18b5483adc0185b5": {
-   "title": "REALITY CHECK | Ethereum Foundation Declares ‘War Mode’ Against Quantum and AI Threats - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMmNHV1c3dk1lcFNxdlpkOHJhZFdYREUyU0ZORkZWNDVwejZGWHFIYm9hdE53VWVLUXZpUFQ3cU85ckxMbzU4VnJUVVYxYlg2OTNES3ZBX2tubVQ2VlgtNmtTYTlUbm1ob0FkUktReU5WdzE4ZHJwM1VUNVhBVHFjbWp0aHctWHJ4YVAyWmxoMWlfUDI1MkZYV3Fn?oc=5",
-   "summary": "REALITY CHECK | Ethereum Foundation Declares ‘War Mode’ Against Quantum and AI Threats BitKE",
-   "published": 1796878853,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796882490,
-   "id": "18b5483adc0185b5",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
    "coins": [
     "ETH"
    ],
@@ -1587,25 +1400,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "23ba5b9d51977df0": {
-   "title": "Bitcoin technical outlook after short-lived bounce above $50k - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUEpxZXRXSVRLTTd3WmZJS0FRNXcwekZGNkhXYWFYd0JLX3B4LVVDNTFud2UzSTVPa25GSkthS3ExT1VXcmN3ZDV1N2F3aDBuN2dVNl9fTEdlZE95MVhyejhzVzJDZlFYaUtyYXllT0ZUbkJxbXhqMWJpTGhpNVQ1clAyZW5PZzdmeTkzOENiWmZHNDhwT1VXSFJlR0EtblFUZ0pQeW5LU0FwWmMwdVJlaENNelFuZmN4cXdPbjJ3?oc=5",
-   "summary": "Bitcoin technical outlook after short-lived bounce above $50k Investing.com",
-   "published": 1796878729,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796888460,
-   "id": "23ba5b9d51977df0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "496c07aa261f3e3e": {
    "title": "Cryptocurrencies Price Prediction: Dogecoin, Ripple & Stellar – Asian Wrap 10 December - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGNQRW9rRmFOakZzSGJLQ3J0bDJEeExjeEhoRlg0WnV3S0ZmdW9XNDZzMmEwTG1KbVA3Y2JRWkpvekV0NWZGMEUyZ2Qzb1Jldk9CYUJDY0dTZXBfWmc2SDlUOHNFVGtzeGc2TnFxWHAxX1BUTlJaQ3otMzNRNlZZMHBDcm1Xc203dmM4OFhVZjJqOWViRHpCdExZMXMxdkxBR1N1V0tKN0thOTMwdHUtd1htY09ySkY3aUZBb3pqTHpsVXliLUVYd1czTzJaX0lXbHRVazFadw?oc=5",
@@ -1958,25 +1752,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "9e86d53d23ee4dd4": {
-   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
-   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
-   "published": 1796878377,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796890252,
-   "id": "9e86d53d23ee4dd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "f80d5c1e47968ce0": {
    "title": "AVAX rose 1.26% to $5.77 in 24 hours, while its price remained below key moving averages. - Pluang",
@@ -9799,31 +9574,6 @@
    "score": 0.0,
    "words": [],
    "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "71cb738dd42128b6": {
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Tick Up While Institutional Crypto Demand Fades: Analyst Says You Will Not ‘Catch’ the BTC Bottom - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMVBKcHg4dWs5OXVQdFB5eFdUcHY2LUN0bjY2ZUZYaFhESldvMkg5TUJUUzlXbEYxRGFER3BnV2ROVkhmOXZEMW1ubkNqWjVuSFBmQW9QMjJfOTVxc0JaaDZzWEF3ZlVKNmc2Unh3ZTUya09JeExzT0xPTFpTUEM5U3FYeGpQOHQwVkh5WFAxSllnSWI2U0czNFJ2UjFLTUt3VmZPdV9lVllxUXRMYmZtYmRwQy02MWRvTWZDZVF6UnBFNEdfVXdFMlZrTEl5TTY4ZmJSNmhCOFJXakgzd1B3R014dGlhUGdsejZSMUJOYTVNdGk3dzNPNUtaSXZrQ2Vkb3hZU29KT0RYWF9C?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Tick Up While Institutional Crypto Demand Fades: Analyst Says You Will Not ‘Catch’ the BTC Bottom NewsBreak: Local News & Alerts",
-   "published": 1796878874,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796913659,
-   "id": "71cb738dd42128b6",
-   "score": 0.537,
-   "words": [
-    "institutional",
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
     "DOGE"
    ],
    "macro": false,
@@ -55567,6 +55317,28 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67d074a5783bbbcd": {
+   "title": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUG5QMFBCTThpWHpidFpPbFJFLVNrUzdWMGtqbGN5N3BTcUJZTzZNdUQyMFUtU3FyNXhNTzUxTTIwT1BpSWlneG5mSlliREhiNms1X1BiRDdtTVVRckJkMXZkOHVDUkhsc01aWnRMdmxrM0duUU1WN1ljQnEzOGoxOWFpY2llMnlteDJHS3pSdDFpbDI1WjRHajRETDV1TGZ3bUZ5NmdNRXFnekxDZ2tUZm5LQW9DZURnbFFfX1Z2U25ldw?oc=5",
+   "summary": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits Bitcoin News",
+   "published": 1797027300,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797051693,
+   "id": "67d074a5783bbbcd",
+   "score": -0.986,
+   "words": [
+    "scam",
+    "sues"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
