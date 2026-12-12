@@ -1,22 +1,5 @@
 {
  "articles": {
-  "d0d74d27066fd39a": {
-   "title": "Tether’s Ethena deal faces a cash-out test for USDe holders",
-   "link": "https://cryptoslate.com/tethers-ethena-deal-faces-a-cash-out-test-for-usde-holders/",
-   "summary": "Tether’s planned investment could take USAT into more lending markets, where a separate test awaits holders looking to sell or redeem USDe. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796871056,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796871694,
-   "id": "d0d74d27066fd39a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "128996ee12643c8d": {
    "title": "Hong Kong passes crypto tax break, courting funds and family offices",
    "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -34,23 +17,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "bdc85010134566cb": {
-   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXRQMlBnT2FCUVQxU3BuVzhFcnNhYkdhZTZjZk1TYnRVbXpnV3NvdGJBRllpaHlScU11U2J1eHVuOUt4eFJrOHJibC1COTZXQzcyU0h3U3hIN05qcWhMUlZMbWtNYWxrTVlLVEUxb01ubVNOcThQNmM1eTM2cVVSc0s4QkUyTWI0ajVWOV9la2Q1QkdOek1WZElPVmdTdDBTeDA3VHQ5eVdxUTBuZDd6QV83TXpCbzh0VXNn?oc=5",
-   "summary": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil Morningstar",
-   "published": 1796871079,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796872262,
-   "id": "bdc85010134566cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b5177961f5e94a1c": {
    "title": "A majority of Americans say it was inappropriate for President Trump to push for Jensen Huang’s Nvidia reinstatement, according to a Post-Ipsos poll. Half say Huang’s return was an example of “companies feeling pressure to do what Trump wants.” https://wapo.st/4frSZol - Facebook",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWducjgwNnZ5ZkZLeERFbjVSWmVMZ0N2QnN5ZU03Ry1BYkFEcXNFa0lMLTd6R0FDZ2Fwc1ZmaDJ5cm9qZncyUzM4enQwX012MDBfc2REZWJhNnRPRnZON0h2TUN5MUp6MjFSUjZUcnQyZUhjRVkxYTMzSjUxM0lZUjVpb2VBRTltZXdRMS0xRVR2MVV0V2prM1NJVmFaUkttZF8tQWl5amVfMjVZLTc3SzJadmpmRC1IYWdfSzZsWjlwT2lRVGFwMXpkQXR4US1haVNOaEhac25MTDBkcmc?oc=5",
@@ -64,23 +30,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba5994afdce5e2bb": {
-   "title": "Hong Kong Monetary Authority raises interest rate, tracking Fed move - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDhuNTcwSnhPaEVGVWxUbjRUVlRPa3dZLWFrUDU1MDIyTGdLTXlSWDRGNHhxem9DUnlOSy0wZmpYeUVDemxnSlpOSUZEMEpSY0xWWFBZNEp1M3JEYjJQRHZabTVkdkYyaDVPVTZ0eTdvY25CVHZTeHppRGhCbW5rc3NrdG9QUEl5WVVaOWdZWDN6SHY3elhWZEhyLVo0OVg2eWNIS2kwb1pSQ2JfeHE1ZVFqVWtscDQ?oc=5",
-   "summary": "Hong Kong Monetary Authority raises interest rate, tracking Fed move Reuters",
-   "published": 1796871103,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796872262,
-   "id": "ba5994afdce5e2bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -118,23 +67,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fa1e2ee871fd7d96": {
-   "title": "House Passes Bill Restricting Stock Trades by Congres - NVIDIA (NASDAQ:NVDA) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFd2S1NFVDN5Z0JPUDhodHJNWnBSZXpjZXJLSlFrMFc3Yy1kS3ZldjJWbW85OUdTNG1NMXZoUjJ5UURmazNHcEFBQ2VhM1JIRUJwcU9TUVJRUW5NV25Sbk1keWZBYXBHemRMTTg3STVBd0t1RXU1UUpqeXhNUk4zV2dOOGJqaUJxX1hfcDRka3RqX1gwQmVqaTVEc3pIai1WVjRsNldWYXdCSEN5S3F2SXdweEtneDE3bnZvM1ZfSHJaekk?oc=5",
-   "summary": "House Passes Bill Restricting Stock Trades by Congres - NVIDIA (NASDAQ:NVDA) Benzinga",
-   "published": 1796871280,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796873470,
-   "id": "fa1e2ee871fd7d96",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1389,25 +1321,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3660908afd7dcb38": {
-   "title": "Ethereum Researcher Urges Crypto ‘Bunker Mode’ Over ECDSA Fears - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3ZPN0FQemNtQW5lQXpzbFFjbnVBQ1ZvLV8weHE0YVhaanFsenVNMUtlSFB0b3BETUpOd1hfSTJtQnFPRWdQZGYzdDFpcDJsbWdqUGNZUVV0b21SbW4wc0l5cGNGYklJWHFVa29Fc29xcGJNeVRuNXE3RkZ3YVVHRWNkdkd2aXJxT2c5RnJzeDRMQ3FRdC1VQkhNWUVTX294MEJ1V2pR?oc=5",
-   "summary": "Ethereum Researcher Urges Crypto ‘Bunker Mode’ Over ECDSA Fears CoinMarketCap",
-   "published": 1796871232,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796883060,
-   "id": "3660908afd7dcb38",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -6703,25 +6616,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "f123c523a62b8821": {
-   "title": "Senator Proposes To Ban Elected Officials From Issuing Meme Coins - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREZOc2I3VURYTVF4N01JTURXWjBZWFQ4b3p3RzFfVEdKVk9KT0VlNnByMjBrZzdGLTBhNGlUdjVIelo2dXBHdmV1RDgtdGk0S1o5ajM0LWhSX1d6ZmdiZ0JPNE5HU0dRWU15NmR5U21sWTFYb2FVaVVReG1pWFZTTGV5ZzRKMExjRDVoeFh5WQ?oc=5",
-   "summary": "Senator Proposes To Ban Elected Officials From Issuing Meme Coins CoinMarketCap",
-   "published": 1796871196,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796904665,
-   "id": "f123c523a62b8821",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "652fac2ddd2bfa69": {
    "title": "US bill targets anonymous access to foreign AI hacking tools",
@@ -25316,25 +25210,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "e32f38afff736f6a": {
-   "title": "The Potential of Litecoin and Other Lower-Friction Payment Rails - Slashdot",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcV84bHE3QkRRWjZGQ2Q5WUdwNXlIUkVROW5TM1cyYklmVVVBNWNqMjhMNWZZdVdoUnZ2U3dYdUc5TWE0SXlyZWQ5aWJmdlNjYUVZOGUySzFDVjctaTlPRzFzd1BORVN0Zm5vQUhhLU5fb3hlRmNhTU0xOUVPRnk0aXk4eTNGaWtCTlZQWVVTQldydG1BcW5MWGN3?oc=5",
-   "summary": "The Potential of Litecoin and Other Lower-Friction Payment Rails Slashdot",
-   "published": 1796871234,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1796950883,
-   "id": "e32f38afff736f6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "647a8dad19f5597b": {
    "title": "Nvidia’s stock gives back its Huang bump entirely - TechCrunch",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEdEd3FjMHotMHFuZGpYS3lPOEVwZERiY2tfQlRRRTlueHdSX2xoVjBxXzhLdGo0T25lV2JyYVpjU0NibGlOUlBHaVpZb2h3clg4WFBSVEVPOGlyQlBIZ3ZCOTU1NTUyZmszRVdRN3lJcGpUT0pYUHJWMzRtNlNQMUpPN0tGa25SVFRB?oc=5",
@@ -28285,7 +28160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fae73dfa7f305826": {
    "title": "Ripple Hits Historic Milestone as RLUSD Surpasses $3 Billion - Kriptofoni",
@@ -29817,7 +29692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "cd67273fcb9f7cb8": {
    "title": "Cryptocurrencies Price Prediction: Riple, Bitcoin & PI – Asian Wrap 11 December - FXStreet",
@@ -30870,7 +30745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "b9dd47e0c44bdb40": {
    "title": "XRP price at Dec 11, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -30889,7 +30764,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "043b23acc0eb0650": {
    "title": "1 TITCOIN to XRP - titcoin to Ripple Live Exchange Rate - Bleap",
@@ -32168,7 +32043,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "382f36e0d275c155": {
    "title": "EFG Bank completes pilot trades of tokenised products on Solana blockchain - Crypto Briefing",
@@ -32225,7 +32100,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "bf8ad3a44105aaa1": {
    "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value - The Block",
@@ -33713,7 +33588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "7e92c318a271a978": {
    "title": "Canary Capital's Amber Reedy Pitches XRP as a SWIFT Bypass, Claiming Settlements in Seconds - BigGo Finance",
@@ -34318,7 +34193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "5b9403115884748e": {
    "title": "What if the future of crypto isn’t just about making money? Ethereum’s Vitalik Buterin weighs in - The Straits Times",
@@ -34471,7 +34346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "50349fa6c5a7fc1c": {
    "title": "XRP Holders Can Now Borrow Ripple's RLUSD Without Selling as XRPL Leads RWA Market With $3.2 Billion - Cryptonews.net",
@@ -35949,7 +35824,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "c2309a69b1e62404": {
    "title": "Ripple CEO Warns Human Error Is the Weakest Link After $3.5 Billion Binance Breach - BigGo Finance",
@@ -37820,7 +37695,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "7eb51dabd739640d": {
    "title": "[Analysis] XRP Whale Transfers to Binance Drop 40.46%, Raising Hopes of Easing Selling Pressure - bloomingbit",
@@ -39750,7 +39625,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "1a5649357081af41": {
    "title": "Analyst Sees XRP Gaining Ground as Markets Move Toward 24/7 Trading - BigGo Finance",
@@ -43492,7 +43367,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "b5dd9e33336cd9c1": {
    "title": "Pump Fun App Referral Code \"get25\" – Explore Token Price Trends and… - Steady",
@@ -43550,7 +43425,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "ba35b1517d8c5cd8": {
    "title": "XRP’s Slump Leaves SBI Holdings XRP Investment in Evernorth With a $111M Paper Loss - Coinpedia",
@@ -43591,7 +43466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "0228b8c2dc0eea02": {
    "title": "Coinbase Gives a Date to Protect Bitcoin Wallets Against Quantum Attacks - Cryptonews.net",
@@ -45509,7 +45384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "4fa6ff393f755dea": {
    "title": "Crypto Enters Record Breaking CAPITULATION (But We've Been Here Before) - Howl.Link",
@@ -47478,7 +47353,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "6d9365264f8331ba": {
    "title": "Banks Are Bringing Money On-Chain… But Keeping It Private 👀🏦 - Howl.Link",
@@ -48038,7 +47913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "8bb2c76a833ccf65": {
    "title": "1 XRP to GTA6 COIN - Ripple to GTA6 Coin Live Exchange Rate - Bleap",
@@ -49185,7 +49060,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "b6f735b323e5d502": {
    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await - Cryptonews.net",
@@ -50629,7 +50504,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bef0225a05a4c890": {
    "title": "Maryland Declares Cyber Emergency as Benefits Portal Stays Down",
@@ -50784,7 +50659,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "e72be0dcb4d68ed5": {
    "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
@@ -51904,7 +51779,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "679df64261cf482d": {
    "title": "What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.",
@@ -52960,7 +52835,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "f0b0f7d4e40c707a": {
    "title": "XRPN Stock Falls 11% to 52-Week Low as XRP-Linked Holdings Slide - GuruFocus",
@@ -53000,7 +52875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "8c1cbd549e89b789": {
    "title": "Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga",
@@ -53667,7 +53542,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "dd7221cfbc52bf3f": {
    "title": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent - 디지털투데이",
@@ -53940,7 +53815,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "db14cf0e30eb7403": {
    "title": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD - Global Banking & Finance Review",
@@ -54432,7 +54307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "e34db3ec3158462d": {
    "title": "hehe Price Today | Live HEHE Price, Chart & Market Data - Binance",
@@ -54546,7 +54421,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "38f0d7c8433f23f0": {
    "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause - Cryptonews.net",
@@ -54664,7 +54539,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "5dbe90cb84e1760a": {
    "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54779,7 +54654,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 29
   },
   "db2f140504699513": {
    "title": "Top 3 Price Forecast: Bitcoin, Ethereum, Ripple – BTC surrenders weekly gains as ETH and XRP retreat and recovery efforts falter - www.tmgm.com",
@@ -55615,6 +55490,80 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "8b2e1c5c8c22341f": {
+   "title": "Smarter Web raises £21,500 to buy back Bitcoin days after a £27.5M sale - Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWt6NkhWbEN1bThHWFZUVHRaS2huODV3WGREakQ0YXhmM3FvbjN2bWZUdG95Nl9fRDg1OE5EdjVGenRkWnlHaHFwbUsxUGVITG9sOG8tVDJ3Z0N0Qmo1cXVCZ3pUUENnZ2RzbmtkZk1wT0xwM3o3dXhzS3JuMWlzclZhTEM2eGtQRW5TdFBDN3VUaTFXa1RGZk5WS3ZJTzJ5MkFOMzhn?oc=5",
+   "summary": "Smarter Web raises £21,500 to buy back Bitcoin days after a £27.5M sale Dealroom",
+   "published": 1797043362,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797044284,
+   "id": "8b2e1c5c8c22341f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bb9d63dbbd510cc": {
+   "title": "10 Best Undervalued Cryptocurrencies to Watch in 2027 - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTS14dFRrZE9PcDJtWGVrSUlad0paeEZKeC1TVHdzSU0wZm9IZ3VIbVd1bDVmRmp4SmNYOXN5NHlUQ2xrMllRYXZ5SHlnZ0l4R3BURkdpYjZSU0xldVNfVlc5ZllySmlNMkhlODAzbEI3SlV1QTkxTnJpN2MwUUxUUHNra3U4UGVDZXJNNTZnMlZOcy1wTnJUR0Q4THN2QkEzTi1sYi1tLUNHaDhDNUZz?oc=5",
+   "summary": "10 Best Undervalued Cryptocurrencies to Watch in 2027 Bitcoin Foundation",
+   "published": 1797030245,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797044284,
+   "id": "2bb9d63dbbd510cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60a3356c597e4877": {
+   "title": "ETH price range on Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQV90em43YmZFeEVtR19VZ21BZllUaGUzbnNmSjZCWURpd1dYekQ4R1VFampkQ1lNQXdVR0h2YXYwWVVrRDJFV2lkel93OTZtaXFKVWxiYUNkNlRIQkFwaFRvWGVQd1lwMXRXREx6T0dhU2JpM09sOGxLRUFkck1aYXM2V1pESTU3WmRaQmtoNWxYUXZqQlFERXFCa3RVSkpMNVRiNG91WVVMZnZEUm9jOHB3NUxnZEk?oc=5",
+   "summary": "ETH price range on Dec 11, 2026 at 10pm EST Crypto Prediction Market Robinhood",
+   "published": 1797041675,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797044284,
+   "id": "60a3356c597e4877",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 29
+  },
+  "2713c9768059fa84": {
+   "title": "Nvidia Stock Just Plunged to a New 52-Week Low. The Last Low It Set Was After Jensen Huang Resigned as CEO. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX3ZaWjJiV0RMaGhFVmpvNmowdUJELWhKUnlndC1hbVpoMXZkLTYwVDBHLWJFeG5aYVJFZzYxeFJqWHJHNVNyTHhoeVhrRHFQdWhvRkZPZk9ibmVtM0VTcHpYWV9XUzFBb3psQVhkX2ZLZFZmLXRVM1Z3R3ZfSDZ3UEFEekZyWVQ1RHJPQ2lvTk9sRmtjemlCTw?oc=5",
+   "summary": "Nvidia Stock Just Plunged to a New 52-Week Low. The Last Low It Set Was After Jensen Huang Resigned as CEO. Yahoo Finance",
+   "published": 1797021205,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797044284,
+   "id": "2713c9768059fa84",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
