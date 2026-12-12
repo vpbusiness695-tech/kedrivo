@@ -1,24 +1,5 @@
 {
  "articles": {
-  "6761863895058941": {
-   "title": "SEC Could Let Investors Trade Stocks From Their Own Crypto Wallets",
-   "link": "https://bitcoinist.com/sec-self-custodial-wallets/",
-   "summary": "The SEC is exploring new ways for investors to access regulated financial services without giving up control of their digital assets.",
-   "published": 1796875950,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796876461,
-   "id": "6761863895058941",
-   "score": -0.052,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "362818c1a536f39a": {
    "title": "Bitcoin shrugs off the Fed hike but can’t hold $50,000 - PRESS Insider",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FempoNVYxcFJQY2MyTXNFd2RwaE1JckF4VUY3MUZrbVJmSXNKX1BrdU1wamltZFBBa0E3RHJ4Z2lnandUOFFZcEJ1eFZwMThiMkRvTTlGQmVTcENrRlBSeGJJVFNwVlRtU1FKYWZPVEpNU2pZU1BSZHpjbw?oc=5",
@@ -34,23 +15,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ffb81f11a9fcf6fc": {
-   "title": "Lummis Proposes Limits on Spot Crypto ETP Hard-Fork Asset Sales - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xaVRLM3d4d05ZbzNxWlBMT0ZHTnhfNFJSU0p2U1N6YlhTdjZFcF9Xc0ItQklzSkdQTkZ6cjJxSTgxMnFrbHdPT1F3X19fcW5ZeVluWHVuaWVTNlE?oc=5",
-   "summary": "Lummis Proposes Limits on Spot Crypto ETP Hard-Fork Asset Sales www.tokenpost.com",
-   "published": 1796876100,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796877037,
-   "id": "ffb81f11a9fcf6fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -650,27 +614,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e368acfb18363c59": {
-   "title": "Bitcoin Is Not Broken and Manufactured Panic Belongs in the Trash - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkJjc0dzU0gwRl9MRTJGTHJxSzExZTlNM3htY05yQU1vVWxBc280QmRxejZ1TS1yT3JuQ0N5X0pyRWUwcGlIQ1l3WE9TVWIzQXJOdnlISFY4eUx1c3JOZ3dhNzZZRlNNSkp3aFI2X3BmQTNBLTRrUzZmQnZvN1RrLThFYlFyZG9pakFhZzNacFBKZURJazVPNURyNmZscVE?oc=5",
-   "summary": "Bitcoin Is Not Broken and Manufactured Panic Belongs in the Trash Bitcoin News",
-   "published": 1796876100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796882490,
-   "id": "e368acfb18363c59",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d4054f41467fbb9": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Crypto Is About to ‘Bounce Hard’ - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TSTJNN1d0b0ExT1lSVzZ5Ymt6V0ZuREh5cFltOUZIamU2N1BERkZ0a2xNUE03M0NXV2plZnlMLWV6aGRhTXEwZlNRWWh1SHE2TEg5SDh4Qng?oc=5",
@@ -1050,25 +993,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "8b07e983bf95eea2": {
-   "title": "Solana Foundation Says Quantum Computers Are Still Years Away - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVHVjb04tbW1tWWVaQThRWXlaYWF0enp6VUc1YUZDcWVQRUJYeVlLNEVFN3prdEhyWTlWSzZZZHlENVJuTEtpTVh2VmF6ejE4ZnlDSW5YaXZiX3ZjNDVyUTJUSmdaU0NpTGg5eTRUcDc2OW9KaFRITlMybkFBVXBseA?oc=5",
-   "summary": "Solana Foundation Says Quantum Computers Are Still Years Away CoinMarketCap",
-   "published": 1796875896,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796884860,
-   "id": "8b07e983bf95eea2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "757e0982aa7f2999": {
    "title": "Vexo Wallet Releases Bitcoin, Litecoin and Dogecoin Security Updates and Six Open-Source Libraries - openPR.com",
@@ -30708,7 +30632,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a4338c9acd10390b": {
    "title": "When Old Bitcoin Moves: How to Read a Coin Days Destroyed Spike - CryptoQuant",
@@ -35616,7 +35540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "78b198e90a6ffbe2": {
    "title": "What Happens to Ripple-Backed Evernorth if XRP Falls Below $0.50? - Coinpaper",
@@ -41787,7 +41711,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "14e89dd52a554a83": {
    "title": "Upbeat US Inflation Lifts the Dollar as Stocks Sell Off, While Bitcoin Slips to $46K - FXEmpire",
@@ -51958,7 +51882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8db68186b9fcdea6": {
    "title": "Bitcoin Miners’ Revenue Hits Historic Low: Where Could Selling Pressure Come From? - Koin Bülteni",
@@ -53915,7 +53839,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "c63b604e1cabe4f0": {
    "title": "Savaspin Online Casino – Payment Methods and CAD Transactions in Canada - Rockfort Times",
@@ -55732,6 +55656,28 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "193c49c0de10a7df": {
+   "title": "XRP Is Down 58% in 2026: Can a Santa Rally Actually Save It? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zZWhxRHdZLXVTQWRRZG8xNFJpYThfSFBxNW5zLS1yUzhKQ0w3aGc0TFpydkVuVFJ0Nl90b3RpTWxuRm02clZubmFEMWplZGkwM1Q0S0VwaHA4X1k?oc=5",
+   "summary": "XRP Is Down 58% in 2026: Can a Santa Rally Actually Save It? Cryptonews.net",
+   "published": 1797049215,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797049265,
+   "id": "193c49c0de10a7df",
+   "score": 0.678,
+   "words": [
+    "down",
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
