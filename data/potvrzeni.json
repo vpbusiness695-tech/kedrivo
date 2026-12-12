@@ -112,8 +112,10 @@
    "direction": "long",
    "since": 1797049878,
    "until": 1797057078,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-long": {
    "coin": "LTC",

@@ -1,79 +1,5 @@
 {
  "articles": {
-  "2985d3a1b581102d": {
-   "title": "Frank Elderson: Interview with Milano Finanza",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "summary": "",
-   "published": 1796886000,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1796886089,
-   "id": "2985d3a1b581102d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bff7974a2d458eec": {
-   "title": "Spot gold slips below $3,800 after Fed rate hike, signals of more tightening - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHF5SDdYQ3hieFlkQkxHWHBMXzdSM0taSE1qei1tV3g4YjFpNU5Ra2FVX09XOE9OMW5HZkNrdjRIUUdRQy1fN1JCeDZtcDhyaHd3SUdXVFVvbElMSXRlU0xMeUNqSFBqMkNNanVjMjdQQmxPcENxRmVILTNJc1NaNUxrOVB5TWVseENaWE5BMVlmbkN5WkRyNWdaWDQ0cFQ5a2JtcHF4U3Z6anF6YWRkTA?oc=5",
-   "summary": "Spot gold slips below $3,800 after Fed rate hike, signals of more tightening Anadolu Ajansı",
-   "published": 1796885692,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796886089,
-   "id": "bff7974a2d458eec",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "094d46fcf25bb746": {
-   "title": "Vitalik Buterin Wants a Final Ethereum Hash Upgrade in 2027-2028 - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSklwVzdiTVRUbjRRSzZxNENOazRUSUtxbmpDYW9lSzlZMk04REFGQ3ZGajVHX3lIbUZqQ1J2aGJhVWNpcmQ1NVJRdmh2NFZPbW9mM3hSaWU3bll5N3FGVndJTWc1VGtSSDJsQm5EMndHcDIzclNmbExWUFFWV2VKQS1FLWpoUFEtMjYwMmhOM2JwVU5zblE?oc=5",
-   "summary": "Vitalik Buterin Wants a Final Ethereum Hash Upgrade in 2027-2028 Yahoo Tech",
-   "published": 1796885880,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796886665,
-   "id": "094d46fcf25bb746",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7dffcb6afe14a633": {
-   "title": "TENET Network: $124B in Transfers, but What Actually Changes? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOXzFieWxhMkNsd3RwUnZCZEFFX2dmYWl6MUdDQjFRaWZuaXZUaDFSOGREU2Y2Tnl4eG9BUVdnUWtRQ1UwU1VNSFA0RkpjcS16Q3pnTUo0NFBVQXBLZ2dVdmxRbm9PUS1BT0oyZFl2dUVGeDNkZWFUUlRHWnJ5Y1lDWHJRbHJNUktjQjRvVA?oc=5",
-   "summary": "TENET Network: $124B in Transfers, but What Actually Changes? CoinGabbar",
-   "published": 1796885700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796886665,
-   "id": "7dffcb6afe14a633",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a9a0ff38ea147700": {
    "title": "‘What’s Real and What’s Not’: Strike CEO Jack Mallers Labels Bitcoin Quantum Fears ‘Overblown’ - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMFJmM0lockpnTnZfbklRVUtuSVhicHhENHFHc2gzRURnX1d2RFhzdHg4QXRqX2xMUlhXb0puTUYwVFAtWkRJakJrOVFxT25QdFBKdExTQkpZRmRyQW9tWFUzaW5QWmpCVU1OQWdkV1o2UWt3cUdCdkxIOVpKMy1LbTlTWXh3RTdUbmVQSkhZWnU1eUtZWldCSFFVLXpPX09CTjUxZXJCODRyeG82ejYzenVvRzZJR0pONXVXdnFnZ0lGSnJSRi1uZnRZQlpNMmxmaVJndEVkZ1BLNURCcS1rYmNlOA?oc=5",
@@ -31444,7 +31370,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "63b47b6f8c811083": {
    "title": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says - Howl.Link",
@@ -32925,7 +32851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1498ecb4bc37c8dd": {
    "title": "Is Crypto Legal in the UK? Crypto Regulation Explained - IG",
@@ -37464,7 +37390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a827bda6b3e7be35": {
    "title": "Ethereum's Glamsterdam Upgrade Locked In for Mainnet on January 26, 2027; Hegotá Shifts Core Focus to Quantum-Resistant Keys - BigGo Finance",
@@ -41229,7 +41155,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f988e2cb5f43337b": {
    "title": "Bill Ackman warns Fed rate hike could trigger US recession - Crypto Briefing",
@@ -48420,7 +48346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "aae0d156a72f1d6b": {
    "title": "Convert 0.1 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -52192,7 +52118,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4f16cf0ee5c484fd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - NewsBreak: Local News & Alerts",
@@ -53403,7 +53329,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d4bb7d73a494f3a8": {
    "title": "1 BNB to CALYPSIUS - Binance Coin to Calypsius Maximus Live Exchange Rate - Bleap",
@@ -53422,7 +53348,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1261adf77a760f39": {
    "title": "1 BNB to ASI - Binance Coin to Artificial Super Inu Live Exchange Rate - Bleap",
@@ -53460,7 +53386,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "23ba61e85e1f5782": {
    "title": "1 BNB to BWBF - Binance Coin to Built With Bitcoin Foundation Live Exchange Rate - Bleap",
@@ -53576,7 +53502,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "37d457d2153cda48": {
    "title": "AI Bitcoin Cryptography: Gates Warns as Armstrong Pushes Upgrades - CoinGabbar",
@@ -54256,7 +54182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4eac23cf0ce0d898": {
    "title": "BlockDAG Price Prediction: Can BDAG Reach $0.000030 in Q1 2027? - CoinGabbar",
@@ -55088,6 +55014,120 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7174a405e1796c62": {
+   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+   "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+   "published": 1797057840,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797058887,
+   "id": "7174a405e1796c62",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8247ee58e184e8c8": {
+   "title": "1 XRP to ANT - Ripple to Anthropic - Backpack Securities Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1V5MzNOZTYwUUJaQ2s1dTR4YXY3RkxjZDJncUp3dmNLUmtkeEFmbW9WV0NPbnR3N2xhRTF5anM1bTJRZ0dqS3UtNjlVZ2tOeGE2TUt0dkFTbFNPeHF6bnVYT2l5Zm9adXhDSHhnNk5GR0ZqU19xUnhtejVRV180MjNR?oc=5",
+   "summary": "1 XRP to ANT - Ripple to Anthropic - Backpack Securities Live Exchange Rate Bleap",
+   "published": 1797053490,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797058887,
+   "id": "8247ee58e184e8c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5085b1eccd0f3b47": {
+   "title": "Cardano Founder Hoskinson Says He Will Disclose Stakes in Ecosystem Firms, Denies Conflict of Interest - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JMGVnUXg1T0tXcGpWQVBVbUM4TVYwWVNPNkNXQ1RwektKQUFmNHNoWTM4TG9Ic3NCbW94aEVOQTRUN3dwbXpBcl9BVjREbmNfTWJLWg?oc=5",
+   "summary": "Cardano Founder Hoskinson Says He Will Disclose Stakes in Ecosystem Firms, Denies Conflict of Interest bloomingbit",
+   "published": 1797058568,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797058887,
+   "id": "5085b1eccd0f3b47",
+   "score": -0.537,
+   "words": [
+    "denies"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27b98cffb3fd02be": {
+   "title": "IOG to Disclose Cardano Ecosystem Holdings Amid Conflict Questions - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tUmFfRW5SZnluc3N3bDdCNXU4c3FrMlF1TTlHTUhqRUsxdThiQ2hWV05CcVlIakFtYVRoNGZ4TUVnckVpX2d1M2haVmlvZmE1ZmpwSXFyLWg?oc=5",
+   "summary": "IOG to Disclose Cardano Ecosystem Holdings Amid Conflict Questions www.tokenpost.com",
+   "published": 1797058161,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797058887,
+   "id": "27b98cffb3fd02be",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ef162c2ae9415cd": {
+   "title": "Cardano Ranks Sixth in Blockchain Decentralization With Score of 15 - CoinTrust",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2UyMDFBbVlmQ2NmQ0s2ZHdXY256d25BTWtqWWVOWVpIYk81UVpnVUtYbDg1alBFdEVueDBKSTdTTldtLUlfb3ZfOVhvUUJoYnp6VzBZeU9Zd1ZfdmYwT1E4UGZQSXRUbGg4OUZ6OWRUU3pZSmFBUEhJQWk5ZUVIcW44d21vLWEyUkVBVGp3WmZicmxYWUFZVWN4MjR3am5BRWtKMXJWakMzUdIBrwFBVV95cUxNUWJsYTFxUmdmMzBnbTRYWFl3cGxqM3Z6YkVIRnpUbDY1VVBqN0NENzlKOXJzY1JoaTVnNXdRVjlOd3A3aVQ0Z0hGQkUteUR0TEloSG5YVUNyV2Q1cXRhRWdoNnpEeGVVTlZsWHVRcFhCZ2VfQlBUYTNqVW9kU21MTDlnaGhFVk1FWkxldVJJQkFJUkp3bEhHUk9HTDRRZF9WTkJlY0VKV3lwWjlpa3FF?oc=5",
+   "summary": "Cardano Ranks Sixth in Blockchain Decentralization With Score of 15 CoinTrust",
+   "published": 1797055373,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797058887,
+   "id": "2ef162c2ae9415cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "87e83b3b6e443a84": {
+   "title": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmFtUFVZYmZoUngyTzdlVDZqYTNXZFRFSlFwNXdYNVo4SHdDM1ZFQ2pxTEtXX0NybFhXeVRRTndoTXlSc2l5X2ROeEJlR3NSbE02RVZGNjAwZ3pLU2lxZE9DWTJSQnBpal9sbnVhOXFTZ3k4NURFRUU0VWF3aVVaSFMyWXF4YjA0eTd6eE9hRjNtRGNDcUlJdTlMY3ZSMHBZbnFoZ0dsb0lBdW92a3JCWEY2UDZ3ZVN3MDRN0gG7AUFVX3lxTFBmYW1QVVliZmhSeDJPN2VUNmphM1dkVEVKUXA1d1g1WjhId0MzVkVDanFMS1dfQ3JsWFd5VFFOd2hNeVJzaXlfZE54QmVHc1JsTTZFVkY2MDBnektTaXFkT0NZMlJCcGlqX2xudWE5cVNneTg1REVFRTRVYXdpVVpIUzJZcXhiMDR5N3p4T2FGM21EY0NxSUl1OUxjdlIwcFlucWhnR2xvSUF1b3ZrckJYRjZQNndlU3cwNE0?oc=5",
+   "summary": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days Coinpedia",
+   "published": 1797058458,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797058887,
+   "id": "87e83b3b6e443a84",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
