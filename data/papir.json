@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797091858,
+   "checked": 1797092464,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.61,
-   "last_price": 39.45,
+   "unrealized": -4.84,
+   "last_price": 39.32,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 20.26,
    "notional": 2210.36,
    "entry_ts": 1797091283,
-   "checked": 1797091858,
+   "checked": 1797092464,
    "reason": "„Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews“; sentiment LINK +0,72 (4 zpráv za 24 h); trend: cena 7,240 $ nad 50h průměrem 7,190 $; RSI 14: 55",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.12,
-   "last_price": 7.252,
+   "unrealized": -3.99,
+   "last_price": 7.232,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -4467,14 +4467,14 @@
   ],
   [
    1797090065,
-   2029.83
+   2017.27
   ]
  ],
  "next_id": 57,
  "streak_reset": 1797004440,
  "pause_until": 1797090840,
  "equity_last": [
-  1797091858,
-  2029.83
+  1797092464,
+  2017.27
  ]
 }

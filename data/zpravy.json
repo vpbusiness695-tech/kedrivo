@@ -1,44 +1,5 @@
 {
  "articles": {
-  "9057f9e607cca188": {
-   "title": "Osero Opens Foundry to Fund Credit With Sky’s USDS",
-   "link": "https://thedefiant.io/news/defi/osero-opens-foundry-to-fund-credit-with-sky-s-usds",
-   "summary": "Osero announced up to $2.5 billion in capacity, but Sky’s latest vote capped Osero’s allocator vault debt at 500 million USDS. Individual deals still need approval.",
-   "published": 1796919090,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796919665,
-   "id": "9057f9e607cca188",
-   "score": 0.314,
-   "words": [
-    "approval",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f25cb1725714763": {
-   "title": "Tesla Launches Cybercab Rides in Miami",
-   "link": "https://thedefiant.io/frontier/technology/tesla-launches-cybercab-rides-in-miami",
-   "summary": "Miami is Tesla’s third Cybercab city after Austin and Dallas. The two-seater joins the company’s existing Model Y ride service.",
-   "published": 1796919075,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796919665,
-   "id": "9f25cb1725714763",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3d9dc355db6649af": {
    "title": "Aptos Labs names new CTO to lead post-quantum push",
    "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -139,29 +100,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ae93696e7ff63f46": {
-   "title": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb3BJUndvX1ROUURienF0ODNhdEhWaExYX0pyYXRoQ2otY0RqM2N0SlR6d2dGLXA4bndrRlBYdm10bGhYbDZHV1BkNkNVdGVGRnpRcDU2Nkc4RjJyOVFaOHZka3k0anhrNXVVakc1ZWplZDhLMDBQQ3ZRaHVlQlpKMzRPTzhBbjh2MHNpTkQtVllFaWMzclhhb1NoaEpPZzhUTl9xZ3g0SlRRcVZLSXVXdkpSblVkMEFlT2pMd2RyQXdpQXRWUmlzNlM0YjdoUzVtNTQtWHZCSENMU1lRa2YtaFlhVTlwR2xmNjJNT1dn?oc=5",
-   "summary": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana The Motley Fool",
-   "published": 1796919601,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796920279,
-   "id": "ae93696e7ff63f46",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "328b03aee29d738f": {
    "title": "Cardano Opens ADA Payments to AI Agents - Coindoo",
@@ -522,25 +460,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "71ffaff01dc8cf8a": {
-   "title": "How The Fed's Rate Hike Could Affect Your Wallet In Illinois - Patch",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEM3LTV5UmQzUGQ1Z1RjOVgzWTlsWXBDVXVTS0oxNnVaazIxMm5MSnhrVWdOXzFqZjNGUDJCQ01pZ1I0S0xiTFlUSnhlVHFjUGRmLUd1azE0MUE5SnpjNEhvOXRkWDJESUFWelFtbFlPNzE5NTJzZWZsRU1lSGFtMmRaOU9IQ1FySGdyVk5wRHJZNVnSAa4BQVVfeXFMT2tnd0dVdkp5TG1rbmF5U3Q4eDc2MmZaTEhTSXdTelJOM1dlT01rZ2Z2WkdqUWw0eDI0aUN0aEhhTV82cWpFTnI2MHVjTFJOd2sxQkxFandxU2RuY0IzeWRHb0M2alhMOEtsaE40RThkTmh1RDNOM1NraVpvcUNmWkxRXy1XSlRXNi02VEZmRU95SXVaTHpzUjhhT0ktZms0eDhhdFlZbDFlZkVZYTVB?oc=5",
-   "summary": "How The Fed's Rate Hike Could Affect Your Wallet In Illinois Patch",
-   "published": 1796919380,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796921459,
-   "id": "71ffaff01dc8cf8a",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
   "21bfab1d634e524d": {
    "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
    "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
@@ -636,27 +555,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a2af74de8db08f02": {
-   "title": "Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn’t Exist Yet - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOeXEwekNFWlJWRE5mdXgtMnZEWlQ5dkVmQ190c25teTlWRXZVU1duOHd6aUhzRVBEdWh4YXkxOE1NT0t1eFJsa25pdzctUktBRVhsN2VaV1pONkVVSEptclZqa01ONVJuam94bkx0TEVWU3h4Q1AtdHFHTDhXV3ZiOVlUN3pGbERmY2JtM3A3VlRPa1FYUGp6TXZEUWFHZDNDd2NPQ0x6TEJvTWc0OTRtVl8zcVJTMVhmNEZPQmlpWFNJTnNmX3dLOWJNcGhaQURZTjlPOWRESW5DLVBGdXByaG5rd0wxeEphc0U3VFdtVnlmX0hPLVZjS25acF9BaDlmQmFUYnpYU1dkRlhCX3hJWmpwWjVEeXBRRjdUdm51MVRXTnN2TTFHMW1hY3Mtem9lSWRqTmdSME9TMWozaUQwTkdhY0JoX3ZS?oc=5",
-   "summary": "Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn’t Exist Yet The Globe and Mail",
-   "published": 1796919234,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796922101,
-   "id": "a2af74de8db08f02",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f3a53520d6fc666f": {
    "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets - TradingView",
@@ -1754,23 +1652,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8815b79fe1a28e51": {
-   "title": "“77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades? - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUxWUkdKYWttLTQyVFBOaF82VmQtOXNGNmFXUzFleXdDRmZYTk9Qa1IyOHpTemx4SFhLaU9ybkM5bFl2UGk5S1VWR1pQOEhuY0c4Qjd4US1RNVZ4aS1IaFlScm5JY3BlYVNTOWdWTFJIN1B2NFZBR1gwMHhKTFZuY2tGZEhDSGJrdi0zcTBELWZKdWZld2NZQVpseGRZYWs?oc=5",
-   "summary": "“77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades? TIKR.com",
-   "published": 1796919525,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796925064,
-   "id": "8815b79fe1a28e51",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cf9144465a097953": {
    "title": "Fed rate hike exposes Trump’s dimming influence over US central bank - Virginia Business",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLWxkTGNvWFhZNTZFX0tzdVdXclYwem1YSXp1dVFYM1B0RE40QVdyZW5BdnpLMW5WZ3JzWkpJcnVlZHdJcklLVFlBU0RrVlFfanRLekE3bHpnY244RGZYb3JuRzVoUUctQjdUa0x0anIyV000NHVMT1N4WkpQV190V0UwWHk?oc=5",
@@ -2350,25 +2231,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "11ab2df6a991213a": {
-   "title": "Should BlackRock and Other Giants Shape How Bitcoin Handles the Quantum Threat? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkJmRWFoVWx0eU5pV25ZamtrSS1aemlEYUdiWURXQVlqcllIM0d6RW1PNXZEYk9XSUV1dFlvN1ZId3JfX0xRRElxalJtTW0xQWFUbmNITndIMGhOSXZVRUZsTGp2UVJIYlB5TEtLUG43ajI4ZWZTdUpiVm5Hb0d0eVhjcTY0dW44Y0ln?oc=5",
-   "summary": "Should BlackRock and Other Giants Shape How Bitcoin Handles the Quantum Threat? Yahoo Finance",
-   "published": 1796919300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796926856,
-   "id": "11ab2df6a991213a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a2f40bc2abdb2edf": {
    "title": "Why Bitcoin, Ethereum, XRP Could Face ‘Worst-Case’ Targets Way Lower - TradingView",
@@ -6083,25 +5945,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "35155c38ccdf5912": {
-   "title": "Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON19oNE9wdjZrTWZDQk5RSVJKcWZ0eDJtVDFlc0FMbDFzMF92dktwa19zRUlVWTh5X3VucVRWbDhVbnUyX2JlQnJOQndxaU1JUUNKd1FxeFhFVlFJX2I5SkdfUHRPQXdoYjZrR2tDaEl3YW1WaFVUZnFHa2ZqeFNFeTlSUVV3STFySmJNaW9YemZFQThSTjFHVG80YU16dw?oc=5",
-   "summary": "Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next. Yahoo Finance",
-   "published": 1796919504,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796937663,
-   "id": "35155c38ccdf5912",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a17a9731af4d6066": {
    "title": "Investigation finds bitcoin mining operations in Oklahoma have avoided safety inspections - Oklahoma Energy Today",
@@ -27910,7 +27753,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "c375613743d42c5a": {
    "title": "Trump wanted a disruptor at the Fed — instead, he got Jay Powell 2.0. - The Hill",
@@ -28689,7 +28532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "b567988bbf0da2ec": {
    "title": "Chainlink's Nazarov Says Quantum Panic Has It Backwards: Banks, Not Blockchains, Will Break First - BigGo Finance",
@@ -29622,7 +29465,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "7013384929448110": {
    "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027 - Yahoo Finance",
@@ -29662,7 +29505,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7a41b3e269e57460": {
    "title": "Waters Asks SEC to Probe Huang’s Return as Nvidia CEO",
@@ -31483,7 +31326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "ac261d2c523e4594": {
    "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers - The New York Times",
@@ -32812,7 +32655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d761669ecfde58ad": {
    "title": "‘That Was Literally Why XRP Was Created’: Ripple's Ex Chief Engineer - U.Today",
@@ -33270,7 +33113,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "270b8c4536a72e6a": {
    "title": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip - PrimeXBT",
@@ -36371,7 +36214,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e23c816f94f949a0": {
    "title": "1 HYPNOTOAD to XRP - HypnoToad to Ripple Live Exchange Rate - Bleap",
@@ -37629,7 +37472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "ae33724cc8952eb4": {
    "title": "3 Reasons Why Chainlink Could Rally By 40% - CryptoRank",
@@ -38170,7 +38013,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4f16cf0ee5c484fd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crashes to $27,000 - NewsBreak: Local News & Alerts",
@@ -38734,7 +38577,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d805bad69a6e64fd": {
    "title": "AVAX Holds Up Better Than Bitcoin as NYSE Picks Avalanche for Tokenized Stock Trades - CryptoDaily",
@@ -39554,7 +39397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "37d457d2153cda48": {
    "title": "AI Bitcoin Cryptography: Gates Warns as Armstrong Pushes Upgrades - CoinGabbar",
@@ -39891,7 +39734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "2be6fd6941e6edf1": {
    "title": "The \"AI Blind Spot\" Lurking in the Fed's Rate-Hike Cycle: Labor Share Hits Record Low as Productivity Revolution Rattles Monetary Policy - BigGo Finance",
@@ -39951,7 +39794,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "ddf4b93cec18da35": {
    "title": "XRP price at Dec 12, 2026 at 1am EST Prediction Market - Robinhood",
@@ -41013,7 +40856,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "2c28af6030a2896e": {
    "title": "US Department of Labor finalizes 401(k) rule easing the path for crypto funds - TradingView",
@@ -42147,7 +41990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "041ad389bd8387c2": {
    "title": "1 LOOP to SOL - LOOP to Solana Live Exchange Rate - Bleap",
@@ -43269,7 +43112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8fd6bd9bfe9d4187": {
    "title": "Will Ethereum extend its gains as buyers remain in control? - Traders Union",
@@ -43972,7 +43815,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f325ec081b8e3b93": {
    "title": "1 AYKANYSH to SOL - AY KANYSH to Solana Live Exchange Rate - Bleap",
@@ -44431,7 +44274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "dafc82ec535d95ba": {
    "title": "1 CLAVTOSHI to ETH - Clavtoshi to Ethereum Live Exchange Rate - Bleap",
@@ -51383,7 +51226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9e6fe6ebf470c889": {
    "title": "Long-time Bitcoin holder loses 23.2 BTC to wallet address bug - Crypto Briefing",
@@ -51902,7 +51745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e835ec872ce885ef": {
    "title": "1 USFF to ETH - United States Federal Fund to Ethereum Live Exchange Rate - Bleap",
@@ -53089,6 +52932,164 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96e3d7f792770e12": {
+   "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+   "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+   "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+   "published": 1797091953,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797092464,
+   "id": "96e3d7f792770e12",
+   "score": -0.555,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "89dfe72832063603": {
+   "title": "Coinbase sets Jan 19, 2027 Bitcoin cold storage plan - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVpxUGdfZXQteXl2SFF0cGdBNlZ3dHQwN1M0VzJnV05MY3N1a0NPTC1mb0s2dFJzY2JuOVlMTjZIRUJLSE53alV6R1FQak5EVGphdVdhRV9ndHB4VlFmam1aRzdaaXVULXFocktyMl9zTDJsam1Ic1NEdFpmc09laDFYc2ppbnBTdnkxdDVURC16Zw?oc=5",
+   "summary": "Coinbase sets Jan 19, 2027 Bitcoin cold storage plan Briefs Finance",
+   "published": 1797091620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797092464,
+   "id": "89dfe72832063603",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "744bfd30ae414ffd": {
+   "title": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡: Tether CEO Paolo Ardoino says “Bitcoin will support post-quantum cryptography soon.” - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOQlBtbWx5S1M5ZThuN01pNVFmblpMYXg4d1Zfa2lQem1Zd2ItMkE3RHd3VUt4Y3JyLXlGemNKOThFcUJXdGw1eW04ZWxpU3BJdFpBMDYtN1E2TWJhUTBTU1lOWkJneEQ4QWxWNmlWdl9UNU1aeENpcTd2QTg3ck5BSW5mSkNOYmZ3U2cwTE15Nzl4amVpb19BRGZjUmZPdkExQXJyZTM0cDhEZ3RycDFkbDNWVlFmZDZZaDgtLWlwRmtHb1BES3B1TGIzb1pmckQzWEhKSGtxZUgwQ19SbkRKNC1HU0VBc193amxLWHp0RVFmX1JOMnVNYTFNYm5pblI0SHozSzllcFpwcjZ2d1ZlMjgwbWpLWjk1SzFYZllHSjEwVUE2YnI5T2ZULVQ4Y09GdUpMbUxPNzU3cHhsS3B3dnNqb3lHd0hqSlM5c0gwWnZZUDBUMWRHV2d6djdSTHdGbmVHS1dlTUt5TmJ0R0ppY0FPbWdLVUZfY3MwRXJMam5jVDRPb1Y2TU5n?oc=5",
+   "summary": "🚨𝗝𝗨𝗦𝗧 𝗜𝗡: Tether CEO Paolo Ardoino says “Bitcoin will support post-quantum cryptography soon.” Moomoo",
+   "published": 1797087392,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797092464,
+   "id": "744bfd30ae414ffd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "368eb8fae8e91ad9": {
+   "title": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWS1kV1NFYWFCY0l2dVhZTmJPZmViOWNZN1g4em84NWxGY3ZPVlBTa0dJUmxRNEk0djhaa2MzUEs3bDY0a2ZMU0dEbURxYzM4S3N3eTh1NDFSTm5Jc240c3cxbGc2U0xybHRZQnZtTEdCajVvV3M3bVBGT3BGM0tvN0ZpOEpuU1JCcEF4bGRQQTRjdTRBV09uaTB4aWNFYTNhSjhyYkJZeVlBSS1kTXRFTEZUcEltMHRnVXFZMjY2V0N6QQ?oc=5",
+   "summary": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds The Block",
+   "published": 1797091920,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797092464,
+   "id": "368eb8fae8e91ad9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e7de1fa88c1af287": {
+   "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZ3NSV1FBZ25lRjdqUURIQVFSQldpbWhaS0lPaldMX0pmZXp4SXkzbkpXX2ZqZ3hFTURjcmlHemR1ZllxUHJCRG1Qejh0YUFHaWJ5WHRLS0Fxbk5UZDZkZEIwRnduNlZycXBuS28zekpLZw?oc=5",
+   "summary": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit Crypto Briefing",
+   "published": 1797092134,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797092464,
+   "id": "e7de1fa88c1af287",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d9440293147074e6": {
+   "title": "1 QEPE to SOL - Quantum Pepe to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pNkZuTUtpaElnb2V5Nl92T1BvQjdCVFVvN1pFb01KR21LZ2phMjBoSUVKOFpyclo2SWtEV0dCXzJzU3pieVYtSFBLWmU1NXFNZFhWQWE3c3Z0YlZUZm9YTjkwSUVYZnhzbGJxbUJ3?oc=5",
+   "summary": "1 QEPE to SOL - Quantum Pepe to Solana Live Exchange Rate Bleap",
+   "published": 1797060433,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797092464,
+   "id": "d9440293147074e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "90b26d5c7dd285b3": {
+   "title": "Jupiter launches Adaptive Swap in beta to split large Solana trades - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vNGxUQ1UwS2dZdUxkMFFabGZoNWFsZkNWaF9jN2ZyMmg5ejNiMmZpbnpmejNoclA0elBDNnBISFVyLTd5cUdYLTFRaXZXLTdBSTU2NzNLVQ?oc=5",
+   "summary": "Jupiter launches Adaptive Swap in beta to split large Solana trades Cryptonews.net",
+   "published": 1797008573,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797092464,
+   "id": "90b26d5c7dd285b3",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cda2cbbd976e23e7": {
+   "title": "Your index fund owns a lot of Nvidia: How one company's CEO scandal and filing delay is quietly hitting or - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQN3BOdVVLOE1Hb1o4a2N2ZkdaLXNkM0xUeWkzSjlYelpUQ3M1bGhJejFDYVBUQTJwVnhETUV0MVFWNFRWcVVGRlFqM3VUTHV4eDAzbWI4VlRnQklzdnVXZUxaTVloaGxsUmFzREJSWFROX0dSQjZkYW1FU3lQc1oySTNIbmVvM0NJZF9FanI0eS1Ud3FMSEJ4UEhUSExoWWNLVWVVLWducDBpblU3ZlBjTGpWaUVEaUp4YzByX0d5MWNUZThBdTR5N2hWczhQZ1ljaWVHTXlEYUN2UDA5VW4zMXMya0lOZnIwUjVEcmJUREhLTW5yTDhzWHZFbEVoSVlzU09HVlZFZ2pRM3puVTBz0gGUAkFVX3lxTE1iSEpjc3ZJSXdBMnhIUnlIaGhJUXNjbzVjeUtoczBoYVU0dkxHdjlvQkJCdW5LYkFGU05DTUJDSHFLRXBqUy1NVHFobkxCTzVqVmhnS04zclRBT041WVVMRFN6REQ3aU5zUE1YcFRRUHdUSElSOHZoWFdYYUJQenJ5UzFoeG1McDJVSDRMc1AxYzhtRnhyY2lLd2oxVF9QNnd5WHQ5RVFJYVVhVDdvMmpKTUUza1pEblkwazZkZVBpdUIxWlhiSGd2MlFUYUJITDJhOTNhTlY3YW5UMEJqUkhvTld5NjhPc0swMDRhb2JEX3RBVV81N0tjOExZalctVHExX3hxVUlxZHJjSlJISFZCNnkwYQ?oc=5",
+   "summary": "Your index fund owns a lot of Nvidia: How one company's CEO scandal and filing delay is quietly hitting or The Economic Times",
+   "published": 1797089439,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797092464,
+   "id": "cda2cbbd976e23e7",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
