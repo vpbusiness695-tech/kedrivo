@@ -92,27 +92,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "96a26da8fa4bb70c": {
-   "title": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000 - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyUF9OUnMtWGVnWnhuZTFuQXNnYk9HeWh5YWRCeUJ3Y0doT1BVZUh5NFBwSFd6Z09yWDBCUFhJTkVJcHpVSEVLaUNWWGtJNkcwb2xfNUFxbGNBeEp6MjZtOTJvX0ZZWk83RHhiUTNLTXk?oc=5",
-   "summary": "Crypto Analyst That Called Bitcoin's Drop to $40,000 a Year Early Gives His Roadmap to $160,000 BeInCrypto",
-   "published": 1796867575,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796869879,
-   "id": "96a26da8fa4bb70c",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b37de3c21d29664b": {
    "title": "Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security - PYMNTS.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzctblFjTUZmM0V0NG5xc0xHU2pRb3E5SzlPRVJSVXBwWVNUYmFwd1NfemRHMmZnLWtoWUlBVXhRb25xWTRKNXNveFd4VmFCMU90UHpvajFLT3pubk5RY3REdFRiRkdfS0dOWlB1Q0lFTHFuQ0tNRy1YVGlqT1ZKMFVRWUR2ZHVUa3VKZWMwOW83azVGR3gyR1RRd2ZGRnNNZUlSbzVhclFPblRoSXRsYXJPNkE1OEcy?oc=5",
@@ -403,25 +382,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5bbb622a5a6fedb7": {
-   "title": "Solana Sets 2027 Mainnet Targets for Post-Quantum Security - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVVLdk5EZ3hJRGlud0FLN0hkUDdDU1ZQZFFBcG5GSmk0aHR3VUxiOXR5aFZiM1lqU2l2b2twaU1lX3VlNkhMcFRyOE5YdGFHSEJZcjJLUW53alhjUmNxM3NjQWhaV2F5aUY5TnlSSVN5NEhLUDlNd05RdkRmWGx1QmhHZ0RnME41bVJMQ1d2cDhmR21malpDUHg1c2I?oc=5",
-   "summary": "Solana Sets 2027 Mainnet Targets for Post-Quantum Security CryptoRank",
-   "published": 1796867495,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796872869,
-   "id": "5bbb622a5a6fedb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fff47c397410bc91": {
    "title": "Cardano Foundation Supports Seven Teams in UN Blockchain Accelerator - www.tokenpost.com",
@@ -1551,25 +1511,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d278ab95b53b7002": {
-   "title": "Chainlink brings S&P Global Ratings’ stablecoin peg assessments to Canton Network via DataLink. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONTlXVkpSaVJWcEh0M0NVMjlNaGgta2thcWNxdzc1R1Nacmd5aDBvVWpOcUM5WTdrTU9EODVZWlJhVlRpcklBUjhrR3NxT0t1Sm5zWWYxMThXdnA4and6OTYwRGNvdWJsODVoZHJWelVVNm5vaHRwVFRUZ0RncnJmVmNNQXZBSjJNRUo3dEZuTQ?oc=5",
-   "summary": "Chainlink brings S&P Global Ratings’ stablecoin peg assessments to Canton Network via DataLink. Pluang",
-   "published": 1796867830,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1796881258,
-   "id": "d278ab95b53b7002",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a09fb02446b8a47e": {
    "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors i - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONUZ2YXFLY1pNUEw1eTVmbjBQTVpQS2hLN1lKdU5pWmI2VDYtV1JJYkRnbFEzQnFIOXVEQWo1VENaODBWcjlCVGFaU01HZ09qVVpyTk5lelZzTENHWmNPTjdJRG1VUVJyNUI0dVZqcERjbndfWVZoZ1RCWDQtM2NYVkdfdGJObzg4TG1kVDVTMTN2R3N2WGlXU0toN2g2ckp6M0FmclBhUUFxX25yZ01SaVVBZTZQMVZETWpnbjdISVU5NlZSeExEc0kyazFXbG5CaUxib1BMZlVtZEg3cUQwdm1GVDZweEZqekltUnFSa01kMFBM?oc=5",
@@ -2126,25 +2067,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5b2707b3a8d4b86d": {
-   "title": "SEC Proposes Requiring Brokers to Custody Bitcoin Under UCC Article 8 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1kTVNHZnJhbVVrT0NmR1AwNjJMcjQ3V2tOemhMZWFTb2pNLW9PLW9sXzJTdUwxTWVPbGtWTlNrRWduWnplY1IxTnRCTzF6TDEzcGx1SW9obGU1ZzhMR0RiMkpKekhmWVctcjNJdWZ6NW5WSzdDTjlfWTJTNzVwSUdxei1wZ1htZk81eDh4a1RYNGVOT29MUlBFeS1acU9lMEVZRGpSNkJTcHV3ZVlEUkRPYnZQZS1SMjZ5TUxJM2I0ZE9aUDRZWTVGSW8?oc=5",
-   "summary": "SEC Proposes Requiring Brokers to Custody Bitcoin Under UCC Article 8 TradingView",
-   "published": 1796868060,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796883655,
-   "id": "5b2707b3a8d4b86d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0aec8fc1ada983e1": {
    "title": "Lummis Introduces Bill to Limit Institutional Influence Over Bitcoin Fork Assets - www.tokenpost.com",
@@ -34502,7 +34424,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5952d3492c9f9e54": {
    "title": "Orbiter Finance Price Today | Live OBT Price, Chart & Market Data - Binance",
@@ -34519,7 +34441,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7d3258454ed0272c": {
    "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -35083,7 +35005,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2f9b1e717eb0fd8a": {
    "title": "Ethereum’s Staking Exit Queue Tops 1.5 Million ETH",
@@ -43190,7 +43112,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e2eb17e02dc8fcd5": {
    "title": "Cardano futures on Revolut X: Germany and France left out - CryptoTicker.io",
@@ -43896,7 +43818,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b82e1fe8305e6cdc": {
    "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43913,7 +43835,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bf7944d05a70ab56": {
    "title": "Gemini Predicts Dogecoin, TRUMP, PEPE and Shiba Inu Prices if the Bear Market Lasts Through 2027 - 24/7 Wall St.",
@@ -55161,7 +55083,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6e5e6af4ceff7e29": {
    "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 - The Defiant",
@@ -55393,7 +55315,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "a2c9db7cd3c950cd": {
    "title": "Stocks drop worldwide after US interest rate hike - European Interest",
@@ -55590,6 +55512,78 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "8980e6c42c37310d": {
+   "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
+   "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
+   "summary": "The 250-share MORE resale adds about £3,000 in annualized dividends at the current variable rate, equal to 13.9% of net proceeds. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797040203,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797040897,
+   "id": "8980e6c42c37310d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6fe6d4f6ea99c5c4": {
+   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
+   "link": "https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077",
+   "summary": "",
+   "published": 1797039784,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1797040897,
+   "id": "6fe6d4f6ea99c5c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "080f8087a8de9179": {
+   "title": "XDC Network Price Today | Live XDC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9udlRhSFU2NUpxck1sYWxYQlpXZGpIaUw2cDBkemc3TGVTbWNoVDV6UWZ3R3RIMFV5T0YwazhIbkVvcGhFX0pJWGxrWVh5a0FSQ3o4YU9UTk1ZUWM?oc=5",
+   "summary": "XDC Network Price Today | Live XDC Price, Chart & Market Data Binance",
+   "published": 1796987820,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797040897,
+   "id": "080f8087a8de9179",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f36f5cb46eed6348": {
+   "title": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzA5NGhBT29DM0xiMG5fOWZYRnIwSGV5aFpTckNLWldRWTBvdk0xN3NlYVFDcEFIY1c0emtzWGtldmFKblVKWF9fVjFlbU9qeDBrdlFUSnRTcXhicmhJcGVFRUlZZ05UM2FFZDFRaTltcTA4RUE4Zk0wY0V2VWdVa3Q0S1ZjNEI1RkV4X3NuOVVPc2N1amdfUHhEaVhidw?oc=5",
+   "summary": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in Yahoo Finance",
+   "published": 1796987535,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797040897,
+   "id": "f36f5cb46eed6348",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
