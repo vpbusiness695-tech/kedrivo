@@ -17,25 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0ba91069694c6bc8": {
-   "title": "Solana to Mandate sBPFv3 for New Program Deployments, Updates on Mainnet - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rQkNkczk2NDBGVkI3ZDhybTlrN2JDSjJEQkVZdUU2NnJPWEdoM0hpN1pvTGhJZzc4VS1CMm04eG1ZWklkRWZsSzN3VFpqcEQ5WFM1OQ?oc=5",
-   "summary": "Solana to Mandate sBPFv3 for New Program Deployments, Updates on Mainnet bloomingbit",
-   "published": 1796870981,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796871694,
-   "id": "0ba91069694c6bc8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "128996ee12643c8d": {
    "title": "Hong Kong passes crypto tax break, courting funds and family offices",
    "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -530,25 +511,6 @@
     "up"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c6a52703422cc50": {
-   "title": "Binance Research Releases Bitcoin Quantum Report: 7.12 Million BTC Have Exposed Public Keys - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWRBcEtIM0JtOEpGQ2NWSGxLc0N3WHQ1eDdabkhJYkItMUpkazFtUkgxVFJmYURYa3ZhUXdHX0JydjhJbFRWRUYzR0tIclNMZzluMjNjOTdYNUI0bUlGR2pEVWZvZmJTSGxVYTg4NHF2akFuNm5sYktoZkRFXzFZcUYzSi1YT3RqWWhpNA?oc=5",
-   "summary": "Binance Research Releases Bitcoin Quantum Report: 7.12 Million BTC Have Exposed Public Keys Kriptofoni",
-   "published": 1796870542,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796876461,
-   "id": "8c6a52703422cc50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2827,25 +2789,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 16
-  },
-  "3c8ff5ea222395ea": {
-   "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3SWFjUVBZSFY0bXBjN21kRTM4VmtGMmM3ZU1vX0dSN2FQblFULUw4WXl0WGg2S3NKUFBqZWgwbjU3T3Nid3FNM0dFc1hEQ1haQ3RDZzVRYnl0UWRSSFE?oc=5",
-   "summary": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) Bybit",
-   "published": 1796870640,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796889058,
-   "id": "3c8ff5ea222395ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0b0a216cedc2949f": {
    "title": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears - CoinGabbar",
@@ -19075,26 +19018,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "e37c9f44b97fb4b9": {
-   "title": "Chainlink vs XRP Ledger | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxSmU5NWFyYzVyOTJnMW5jeXhxZllYUVZLejVtaEZ6Vk9aTFZILVViT1QyRk1IUmRFYzRZcjBhRzI5QlNQLVJBOTlfN1VXaDkxR0dpY1luNk5fZEl0eUpFb2F6TDg5Nm9qTVE?oc=5",
-   "summary": "Chainlink vs XRP Ledger | Blockworks Intel Blockworks",
-   "published": 1796870904,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796930467,
-   "id": "e37c9f44b97fb4b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "60486aaea19addab": {
    "title": "Read CEO Jensen Huang's statement to Congress, which outlines a major shift in Nvidia's business model - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTGZkYW9mOXZ4S1RSWUdqSjhsUkJMcFNkeG0xcExkOEdvOUFRcmVhY1ZHMjNlMG5TNnZLZmp1ZV9iWU5xS1BacVpydmpYbllvN1ByRWJSV29ULW5pWkNHWDBXbVZ6NzBacy12VFRQa1o3RlJNajJiclJhZmwwTl9aN3E5UlR4U0Z1aTF6OVA4aWRoTG1oQVFqX1ExU3ZPMzQ?oc=5",
@@ -20501,23 +20424,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "80ac4cff5689b966": {
-   "title": "Manadia Price Today | Live UMXM Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHTmNWTGJoRUtjbU5UdHFhdzhYRVJkM0UzNEJJek9QeHg0WHh4S0ZEWldPdWI3SWE1NUlyZVRCakJfTGtVUGxmNzhMMFJ5dHNuQmtxaFpB?oc=5",
-   "summary": "Manadia Price Today | Live UMXM Price, Chart & Market Data Binance",
-   "published": 1796870640,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796934006,
-   "id": "80ac4cff5689b966",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "6fa7ada3b970cbe3": {
    "title": "A Net Change Limit proposal for 2027 - Intersect MBO",
@@ -44103,7 +44009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5e623dd43ebb45f8": {
    "title": "NYSE Taps Clear Street As Sole Clearing Broker For Avalanche Tokenized Stock Platform - OneBullEx",
@@ -51563,7 +51469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a15c1c87bd5f94ea": {
    "title": "Solana Price Forecast — SOL-USD ($57.40) $65 Upside Target on ETF Inflows and 63% Rent Cut - TradingNEWS",
@@ -55500,6 +55406,213 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5c4152de0e54238": {
+   "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
+   "summary": "The memorandum also covers tokenizing Cboe-listed stocks and ETFs for eligible investors abroad. The firms announced no launch date.",
+   "published": 1797043849,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "c5c4152de0e54238",
+   "score": -0.087,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d19f810f34921095": {
+   "title": "Ex-Supermicro Sales Director Sues Over China Chip Warning",
+   "link": "https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning",
+   "summary": "Joshua Brown says he was fired about a month after flagging a possible export violation. Supermicro and CEO Charles Liang deny the firing was unlawful and have asked a judge to dismiss the suit.",
+   "published": 1797043825,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "d19f810f34921095",
+   "score": -0.782,
+   "words": [
+    "sues",
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4d82216f74a1f65": {
+   "title": "Hawley Proposes One-Year Pause on AI Data Center Builds",
+   "link": "https://thedefiant.io/frontier/regulation/hawley-proposes-one-year-pause-on-ai-data-center-builds",
+   "summary": "The bill, now before a Senate committee, would also cover upgrades. Work could proceed only if projects meet conditions including protections against higher household utility rates.",
+   "published": 1797043798,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "a4d82216f74a1f65",
+   "score": 0.075,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73c6e0917c8a056e": {
+   "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
+   "link": "https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor",
+   "summary": "The GENIUS Act rule takes effect Jan. 18, 2027, and sets out how eligible state banks and savings associations can apply to issue payment stablecoins through subsidiaries.",
+   "published": 1797043775,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "73c6e0917c8a056e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56e5c88de4b790a9": {
+   "title": "Global Server Revenue Nearly Doubles to $227.6 Billion",
+   "link": "https://thedefiant.io/frontier/ai/global-server-revenue-nearly-doubles-to-227-6-billion",
+   "summary": "GPU-accelerated systems accounted for 57.3% of third-quarter vendor revenue, IDC says. Non-accelerated server revenue grew faster than GPU server revenue.",
+   "published": 1797043752,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "56e5c88de4b790a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a91033471cdbe3f": {
+   "title": "House Bill Would Require Registration for Some AI Uploads and Downloads",
+   "link": "https://thedefiant.io/frontier/regulation/house-bill-would-require-registration-for-some-ai-uploads-and-downloads",
+   "summary": "The bipartisan TRACE Act draft calls for government ID from individual uploaders and verified email addresses and phone numbers from downloaders.",
+   "published": 1797043732,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "4a91033471cdbe3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b40fb13f75eb1ffc": {
+   "title": "Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves",
+   "link": "https://thedefiant.io/converge/markets/fed-plans-10-billion-in-t-bill-buys-to-bolster-reserves",
+   "summary": "The New York Fed scheduled six bill-buying operations through Jan. 12, covering about $12.4 billion in reinvestments and the first planned reserve-management purchases since the July–August period.",
+   "published": 1797043709,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "b40fb13f75eb1ffc",
+   "score": 0.336,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "364a5fcc8ce28cd6": {
+   "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjRGcXA5Nk1vMlBGeDVPY1BWSGN1NzF4YWtUYVVXN0xucVFNYlZHeEtsQkYtckZzR2hpTU52TDV4cmVldjRDaFp0czI1ZFNaOHU4RXFXQXZib3QxRHZVNGR5TlVXXzJ6eXE2aTJVUk1NUWVwZHg3R20xOVhxS0tiaGhQVXNIZzYyc0ZWamotSHV6TGlLSWEzdlRTTDlUNGY5T2c?oc=5",
+   "summary": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks Yahoo Finance",
+   "published": 1797039000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "364a5fcc8ce28cd6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22c209a73350d6df": {
+   "title": "Long-term bitcoin investor Scaramucci says rout may deepen into the low US$30,000s - The Edge Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXpZNXVmNWJ5OTdwaXBiUEw3NVc4ajk5a2tQUWU0QTN6VVdMeXVFc2tkQ0E4eVRQNHB0TUVPMy1sb0hDTURWNU5lRm5mVDRNcFA2TDcwSTJ6UGxEdnpQdE9jdXE5RE4wSDhRSWV2aVdQajItRVBsYmgyOHM3MjZzX2Y5bUtuMHBJRGNhaWlYTW9lT3lWbmtTVjlEV3A5Mi04am44azRGTXlyS2RXN1RfM2l5QlpmOFdWb1p4TDZjNXl2UQ?oc=5",
+   "summary": "Long-term bitcoin investor Scaramucci says rout may deepen into the low US$30,000s The Edge Singapore",
+   "published": 1797037624,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "22c209a73350d6df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "848fb6747f88e4ab": {
+   "title": "Important Ripple News and XRP Price Update: December 11 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNblB5X2dYc0w5LS1YcWpRYk0yTUZaOFItZ3ptWVRTSXZhd1dscmFkT19sUmk2M0Mwb0pQLUY5ckd0T01ycnhmMTdvRmVNSTFrWXZTMGlST0lvX29wUGx1ODBxSjlFSEVxUVQycktnaWJlMnYyUGhzbDZjQ3o5WExfYkYtSlpSQlJfZmRZelAwMEhCQzVjSDZ3?oc=5",
+   "summary": "Important Ripple News and XRP Price Update: December 11 CryptoRank",
+   "published": 1797031056,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "848fb6747f88e4ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d805bad69a6e64fd": {
+   "title": "AVAX Holds Up Better Than Bitcoin as NYSE Picks Avalanche for Tokenized Stock Trades - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWm5JcWR4WVJXblc0akQ5aV9ybl9OMThjVE01d2g1NDF0cE1tVjlicy1SMVg0NlFuS0x2REZEeDRobG5DeVhBMjlwUlY3dXlMTno2Sm1pTnM5VkpKS1JuMzExbzN4Slo3bl9rcFZoM0lpZVREUHBnRXNJMnp2NXlyT2dIUk4zVEZCTzJ0X0dNMHZHbm82dHhwRndwWXRRWGxHelJaVEgzU2NteVZXN2FzNUY3ajdHR1JIWVE?oc=5",
+   "summary": "AVAX Holds Up Better Than Bitcoin as NYSE Picks Avalanche for Tokenized Stock Trades CryptoDaily",
+   "published": 1796995800,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797043854,
+   "id": "d805bad69a6e64fd",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
