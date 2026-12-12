@@ -55,8 +55,10 @@
    "direction": "short",
    "since": 1797069059,
    "until": 1797076259,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-short": {
    "coin": "DOGE",
@@ -81,12 +83,10 @@
   "AVAX-long": {
    "coin": "AVAX",
    "direction": "long",
-   "since": 1797065464,
-   "until": 1797072664,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797076884,
+   "until": 1797084084,
+   "status": null,
+   "trades": []
   },
   "BTC-long": {
    "coin": "BTC",
