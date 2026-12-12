@@ -1,77 +1,5 @@
 {
  "articles": {
-  "e4283782e5202ec2": {
-   "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000 - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUmpwMmxXTzZjNGhwZFdBajlFanNYbzFLbVVDdDBfYklWVWRvLUZmcEtLMTlwdzg2LTdOYm5DbXAxdDZLbkx3aGlUTS1ucFRmMElMczNqZ2oyZFVvNHI5VEJpSksya3A5RjJ3Z3R2Mks3VEstWXphaS1XS0xXWXViZGVoVWpVMVA4OFEwSDd6T1dSR3kySFg3YkY1Yl83Ri1Wc3RKUlRaY2E4TUFqdE82dU5wY0RBM0RuTVF5QktvUUs?oc=5",
-   "summary": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000 CoinDesk",
-   "published": 1796882634,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796883060,
-   "id": "e4283782e5202ec2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b77c7b3a44284942": {
-   "title": "83 Crypto Organizations Unite for Post-Quantum Security: What's Next? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdnJHZEhydVFocTZFZWIzeTBPcHNISUN3LWVoOVlOM0pxUFAtMVRBaDdGdXNkQnZfMFJLdG02RGZvWVEtV0M2V2M0TjBPbHR0UTdfRGw3NEZQWlVlS2ZZTHdwSDZJeEpIOV9oV21adkhtRksxektmU0RPM1V5dUVQUGpvOFpENVBhNGc?oc=5",
-   "summary": "83 Crypto Organizations Unite for Post-Quantum Security: What's Next? CoinGabbar",
-   "published": 1796882700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796883060,
-   "id": "b77c7b3a44284942",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd62a0d0034ff18a": {
-   "title": "Cardano price: Developer Experience Hackathon scheduled to begin with USD 20,000 in prizes - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWnRqbC0wZ21zRGtDVUdKcUFzQW9UZ1RiaVZGYWNmb0VDMVJYTXVtUTFZR1dudURSYmY3bDZZZG80ekFSdXlhLXRsUWdoLUZVZENFX1JqbndkLUtGbUpvSHNOalFvd3hYZG1fRkVEcngxc0E1X05qdDladDM3WDJOeld0STAyUzhTaWZQaHNpRGgzMVgwM2JLUkFiNXdycjhxLURWOUpyWmpWdTVBcVNkQVJsb3A3UTdrVnFEN1B5VXRDclg3ZUJ1SWFaekc2RTZxZDlQNl8wS1VCVU8tbm9EUzNUMGtydw?oc=5",
-   "summary": "Cardano price: Developer Experience Hackathon scheduled to begin with USD 20,000 in prizes ad-hoc-news.de",
-   "published": 1796882662,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796883060,
-   "id": "bd62a0d0034ff18a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "942a745f7bd0d02e": {
-   "title": "JINGDONG Technology is testing supply-chain app... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yRlIwQWFzUHNBMFAtUXY3c0plREpLMlRIOGdzNnZCbmpXeUFsV2JHMjNtNWhqUXIzSGUzeUZ4djc1eGpLd2pSYlpxQUVVN0xYb2ItSW1haDEyREFsellHUVo4aFlsbEdmNE92emdlQ0wxQmRRcDAzOFJsMDNCaVE?oc=5",
-   "summary": "JINGDONG Technology is testing supply-chain app... Pluang",
-   "published": 1796882482,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1796883060,
-   "id": "942a745f7bd0d02e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "809f5de213311052": {
    "title": "Vitalik Buterin: Ethereum’s Cryptographic Infrastructure Must Reach a Security Level That Can Last 100 Years - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZckRrSzRvX1BNUVltS2tfRFpBQjNjTlNfTV9zcWc0bVhvMjZiVlBEekc3MDd4Ul9lRzNyWlAtaC01U1AxUlc1d2hhSTBiT3pSSHYwNy0tWDZrUQ?oc=5",
@@ -88,57 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "811c2f24392704b6": {
-   "title": "Ecuador Crypto Regulation: Budget, Banking and Tax - Global Advisory Experts",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzhmcUNGWl9SdEJiNEF6bVFlYllJWFdVQzRsYjl2bmdKZ2lJQVV4TmxHN25oS1pvY2dVNFhSaGE4SXNYZWZaRzU2c1EyRzdPNWJiU28zdTZieWZ4cUJEWWFvOVBkeWsxOGFRMk5CaHJNQ3RDeFlPS0tEVEZSb2x1X0NUME11NFh3S1BfSVMzZTdqN3Z2VlhYTl9GdEVBbHdBQVE?oc=5",
-   "summary": "Ecuador Crypto Regulation: Budget, Banking and Tax Global Advisory Experts",
-   "published": 1796882845,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796883655,
-   "id": "811c2f24392704b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1e76b4fbdcdd7bee": {
-   "title": "SEC Prioritizes Self-Custody Wallet Rules to Clarify Broker Lines - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yUUtKM0ZsRW5oYWtCNzFUaWRxb21WZ3NabjN0THh1dlJ2NkZydFh3LU5XX2ExaFNGTWltLXB5bVI5Z0UyYk9TWDRrVEtzWHIwdG5iaDQzYjRNQnc?oc=5",
-   "summary": "SEC Prioritizes Self-Custody Wallet Rules to Clarify Broker Lines www.tokenpost.com",
-   "published": 1796882501,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796883655,
-   "id": "1e76b4fbdcdd7bee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ee0dd4a9baa8690": {
-   "title": "Investors brace for growth risks as Fed signals more rate hikes - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEVkVGg5TEtUNFlQVjRXd0YzcVJzM0NEdzNDVEhqNFNTVVBJaENMVnBodHVyeWEzUENLeWtiZ3pRekhzTnVLbUZNMC0yaHdFY3dGbm9PUnBHd1BMdzA3VXNDWXNVZ05lN2NpQkJnZGtiU2ZhbHBhZlMxSnRVMGpFbmVHRW1pYlVLd0hBRnhOdzl1ZDB6X1JGNUlBQXAyeWx6Nk1z?oc=5",
-   "summary": "Investors brace for growth risks as Fed signals more rate hikes Reuters",
-   "published": 1796882932,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796883655,
-   "id": "5ee0dd4a9baa8690",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -27249,7 +27126,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d4a06d63b64e2a61": {
    "title": "Bitcoin Price Drops Below $47,000 in Global AI Stock Sell Off",
@@ -31918,7 +31795,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f187c2a46e9ad647": {
    "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets - Reuters",
@@ -34678,7 +34555,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "502853c7ccf03097": {
    "title": "Prediction: Nvidia Stock Will Do This in the First Half of 2027 - Nasdaq",
@@ -46689,7 +46566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "82f6cd8326d79901": {
    "title": "SEC grants Blockchain full approval to operate digital assets exchange in Nigeria - Nairametrics",
@@ -54889,6 +54766,66 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "a90f0ff150c90f83": {
+   "title": "$Bitcoin (BTC.CC)$ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYalBFUFM5dEdMN0FRS2FUaFRra2JoT2NsMXRPaHRKUHFtNXk3cGRYUGdqSWRFS2ZVaE93TFh3OC1fRUttLXN0YktqTnhobkZpMHVDTkdiNmFMcjRUemg0cVJVSGVTNFdNNDZ0dTB3TEVrcWZwVE5V?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ Moomoo",
+   "published": 1797052288,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797055859,
+   "id": "a90f0ff150c90f83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "609dbe99b289caf8": {
+   "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTZWUHB6Wng4ejFNOHhnZ0FmRjQ3QXl4LWx4aGVGXy04emoydVJEQW9GWTdieVZyNTRPWFVxSFpqYjZPUEp4cGpjeUV6V3BPbkVnc2dEYUwxNWpscDhRWlUxeWRib0VzUFl5NE5zYTlPTjlyMHNwS2otTEpySDF4N1BaSDdGVjNaWTBjNjlPai1iZkxuRUF2WlktTnBuWTFzYTA4WVRQQ2Y0MHVLUDBIb1psd1l4d25RU1JaOGNJbTVjYjYyMGs4cXp3?oc=5",
+   "summary": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh Investing.com",
+   "published": 1797054855,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797055859,
+   "id": "609dbe99b289caf8",
+   "score": -0.149,
+   "words": [
+    "outflows",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "feb20d8e6cca1bb6": {
+   "title": "Dogecoin price on Dec 11, 2026 at 11pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV1N6SVc2dXdpTWROekl2Q3NReVUtcEctaHNhUVZUSFpUUHU4cXJsbGx3T1JBVGlwWk9qZDhiQVhnby1OTVBwdC12TkRQUEFGeFFOcWh0d3pkMG9IZ1hSNGVrWWJiMWl3NUhjRWdISnBrc1BTYWhlaS01U0RIT0doaE9HWWVvaktFVUh5WUxldEg1c0Uxc3JObjRJRFF2R21oMzVyYnhkcllNT3RsTUVsZXo4WWl3UQ?oc=5",
+   "summary": "Dogecoin price on Dec 11, 2026 at 11pm EST Prediction Market Robinhood",
+   "published": 1797044958,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797055859,
+   "id": "feb20d8e6cca1bb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 30
   }
  }
 }
