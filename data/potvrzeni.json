@@ -145,8 +145,10 @@
    "direction": "long",
    "since": 1797034259,
    "until": 1797041459,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-long": {
    "coin": "DOGE",
@@ -163,16 +165,20 @@
    "direction": "long",
    "since": 1797036066,
    "until": 1797043266,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
    "since": 1797034259,
    "until": 1797041459,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }

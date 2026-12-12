@@ -1,39 +1,5 @@
 {
  "articles": {
-  "128996ee12643c8d": {
-   "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-   "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
-   "published": 1796871826,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1796872262,
-   "id": "128996ee12643c8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "b5177961f5e94a1c": {
-   "title": "A majority of Americans say it was inappropriate for President Trump to push for Jensen Huang’s Nvidia reinstatement, according to a Post-Ipsos poll. Half say Huang’s return was an example of “companies feeling pressure to do what Trump wants.” https://wapo.st/4frSZol - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWducjgwNnZ5ZkZLeERFbjVSWmVMZ0N2QnN5ZU03Ry1BYkFEcXNFa0lMLTd6R0FDZ2Fwc1ZmaDJ5cm9qZncyUzM4enQwX012MDBfc2REZWJhNnRPRnZON0h2TUN5MUp6MjFSUjZUcnQyZUhjRVkxYTMzSjUxM0lZUjVpb2VBRTltZXdRMS0xRVR2MVV0V2prM1NJVmFaUkttZF8tQWl5amVfMjVZLTc3SzJadmpmRC1IYWdfSzZsWjlwT2lRVGFwMXpkQXR4US1haVNOaEhac25MTDBkcmc?oc=5",
-   "summary": "A majority of Americans say it was inappropriate for President Trump to push for Jensen Huang’s Nvidia reinstatement, according to a Post-Ipsos poll. Half say Huang’s return was an example of “companies feeling pressure to do what Trump wants.” https://wapo.st/4frSZol Facebook",
-   "published": 1796871605,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796872262,
-   "id": "b5177961f5e94a1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3103d26b49827f26": {
    "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
    "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
@@ -50,25 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "fff47c397410bc91": {
-   "title": "Cardano Foundation Supports Seven Teams in UN Blockchain Accelerator - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQMml3Uml0dWpjS0R4elRXa1dsVThPZFlQZG00c2xJSzRrU3VwZkUta1RSdnFaVm5jbEd0R0prMGd2bi1MaWdjRmNMUm1WREZPOGI3aEFRdGo?oc=5",
-   "summary": "Cardano Foundation Supports Seven Teams in UN Blockchain Accelerator www.tokenpost.com",
-   "published": 1796872140,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1796872869,
-   "id": "fff47c397410bc91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "444c0c0c1317e897": {
    "title": "US Fed lifts interest rate with more rises to come - World Socialist Web Site",
@@ -238,25 +185,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b9487af5a974502c": {
-   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
-   "summary": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary CNBC",
-   "published": 1796871840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796874659,
-   "id": "b9487af5a974502c",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -717,23 +645,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "32abd6b55da0cb48": {
-   "title": "Binance to List These 2 Altcoins: New Trading Pairs Added! - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN2J3eDZ1eVdydmh3UVpMTlVsYTRHV2dfT1U1WGxINFNoMjdZUld6TFRJYW40MG5SZzF2SXk2ZjFlNS1mZ1Etb0FZMXlRU2lBMzJRdG15WDdlcVpTazRBX3BsWE9KMUdoZm5hM3MwcFllQXFvcU5ST3I4X2JldGFvTUR3bFB4ckJEcUZpNTFYNml0cDVwT2xFcVN2UQ?oc=5",
-   "summary": "Binance to List These 2 Altcoins: New Trading Pairs Added! Koin Bülteni",
-   "published": 1796871794,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796878891,
-   "id": "32abd6b55da0cb48",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2301,23 +2212,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c660d95bc813082f": {
-   "title": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNQm12SjVjY3Z1ODUwbW5LcHVSV25nMzVoOEVqUEhyNEpoMXZwUXd2bzFtbTdaTm4yRWxnSzdiZXlURmswUEJQbXJZakpaaS1KUTVnR1F4dWo0RTBsOTZlMl83alJjS01zT25v?oc=5",
-   "summary": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted BeInCrypto",
-   "published": 1796871900,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796887265,
-   "id": "c660d95bc813082f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e97ecd1b94da3e4f": {
    "title": "AMINA Opens Tokenized Money Market Funds to Bank Clients",
    "link": "https://thedefiant.io/news/tradfi-and-fintech/amina-opens-tokenized-money-market-funds-to-bank-clients",
@@ -2683,25 +2577,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "46a60e15ea41b388": {
-   "title": "Dogecoin price on Dec 9, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNDU1MTBWNTk5ODFnX21kclk1VTJrMWdBRVFzdllUOUJLOVBoNFNrT2pLd2s4Tmx4d2FVeUlUUk9od1N6SU84SExCTndBOVJNRWNVNGNOczlmWGVxa2h5QWlCemVuYmdwaklIRTlMNkxaM215Y0JJZjQyckVOTnBSLWNDUGRCN3JkVDlpcF9Gb0dpQkljTkhoXzVpVGFEMkM5VFBLcFVja2JMV1JtOUxsR3ZFTUs?oc=5",
-   "summary": "Dogecoin price on Dec 9, 2026 at 11pm EST Crypto Prediction Market Robinhood",
-   "published": 1796871862,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796889058,
-   "id": "46a60e15ea41b388",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 16
   },
   "0b0a216cedc2949f": {
    "title": "Arbitrum Price Forecast as the 139.2M ARB Token Unlock Nears - CoinGabbar",
@@ -29449,7 +29324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bb950de20c272e5c": {
    "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - Yahoo Finance",
@@ -32848,7 +32723,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "467460f5b47af180": {
    "title": "Solana and Ethereum each added nearly $900 mill... - Pluang",
@@ -42850,7 +42725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a61970d2fcdf5f36": {
    "title": "Bitcoin drops below $47,000, Ethereum nears $1,400 as ETF outflows weigh on crypto - The Economic Times",
@@ -53698,7 +53573,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0ff76cc10e9a7d88": {
    "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages - Yahoo Finance",
@@ -55562,6 +55437,103 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0dde5b3c449d2385": {
+   "title": "Bitcoin devs propose dual-signature quantum backup - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1hpNENRT1BqZUdoYlg2OGFqMTM3cmRFNnBWQmZyTEVGUk1HWWFwWi1pMmdTWkZheDhXSE1iQTFkbGxweTJEX01OYnhyMWpiYmlEVGxmSzRYMFN4THdPNnYxazNncUtJZ3VZUXRhdXVlWGFIYmVZSkVFMWFvVDkwRDhBZEMwQjNvbDY4YzFvTHltZw?oc=5",
+   "summary": "Bitcoin devs propose dual-signature quantum backup Briefs Finance",
+   "published": 1797044400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797045056,
+   "id": "0dde5b3c449d2385",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b542ade9976f5b75": {
+   "title": "Tangem Completes First Quantum-Resistant Ethereum Transaction on Mainnet - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGFmalFpeXRmQkhtejBhOE05S2hGVkh0emRrSkdBUklsSGpJcUJzUWtiRDFFeWtKLURLY3V5QTFhLXE1RG9MeEc4bFg5Q21ITm5aWDdXb1FualFYM2JRWVJxY2xEaFRoM0doYjV2RXJCR1hOME43QkwyZVM5enprUFhNZXVPa3hIX1BQcnh0czNPazdQVmxGbU9oby00eEFkSlVHMDVrT29CZw?oc=5",
+   "summary": "Tangem Completes First Quantum-Resistant Ethereum Transaction on Mainnet KuCoin",
+   "published": 1797035918,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797045056,
+   "id": "b542ade9976f5b75",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d4e643290f1d511f": {
+   "title": "Chainlink Price Prediction as LINK Whale Activity Signals a 40% Rally - Blockonomi",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWctZXMxQ2s3aFQ0SUlRTjVfYXdScEEtNkZWZDh1U05iXzA1bW5Mb0pxeXBhcHZrNUdMOE5obV9USnlHZzM1Y0d3NVFsTndfekFUZElIZ3FqRjUtLWlMcmhvV0lXOXNJeGVkNGFaZ25XZVM5WFV1ZnpGYURCWm1paFBncWNHMmlrOHRSN2JoWER3U215Q2dR?oc=5",
+   "summary": "Chainlink Price Prediction as LINK Whale Activity Signals a 40% Rally Blockonomi",
+   "published": 1796994140,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797045056,
+   "id": "d4e643290f1d511f",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ebb49e5d38b616d": {
+   "title": "Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDRvSXNRdzdkaGYwYjdmUk9TOXdVMGVDSU16bmFCUGRvSHBUZzdzWGMzREJLZnMwM0lIQlRtaDBvVFBtWmF3SGFhdjBla3VLMG9kMGhJT1RGTGhmajJlMzIzeVNodnZnYndsV0ZYSVpLLTRVVjdYQVNkMUpaV1c0WXQzRmpBSUFoQTFIR1BYNy13cVdJeTJFbHNITQ?oc=5",
+   "summary": "Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? Blockonomi",
+   "published": 1797034635,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797045056,
+   "id": "5ebb49e5d38b616d",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0728cdc3a18946e": {
+   "title": "Blockchain.com Secures Full SEC Registration to Expand Regulated Crypto Trading in Nigeria - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSmhmcnY5cFJFRHRGNDlBYzNmRjFUQjVyTXd1WDhwRU5IVF9TaWVFdzZ2MTJBY3h3aS1wSkxCUmpsWlV2ZmMzQWhKU0xlaXloM2F4bEcxaERhaUp0eUJNa0NzYTJqbUV2NlNUa2x1NHd4aW1Tblg2aEtpS0RsVG1jTWIxV201UnVnM1FWV3A2ckhGZ1VtdGJPU1g0WVc?oc=5",
+   "summary": "Blockchain.com Secures Full SEC Registration to Expand Regulated Crypto Trading in Nigeria Coin Edition",
+   "published": 1797029797,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797045056,
+   "id": "f0728cdc3a18946e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 2
   }
