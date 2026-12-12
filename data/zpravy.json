@@ -1,26 +1,5 @@
 {
  "articles": {
-  "3313c48ad97c7b10": {
-   "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNejN0ZXVRTldCUnZ4REM5SDZpOHdnMWhmV1l0OEFCU1Byd3Z6cmNUX2lhaFRHaXFfR1JsVkJnc3NrRHJwQXc2M2c5Q0tvaWdTMnhfczEzblBhRFVqeHJfbHp6a0J5bWowRUwwSGFONVhMbUJhZ3l6OGJkSTFCLVdxNTJaLUNxcnRJQXVZcm5yRUJXU2tIMEVsX3VfSTVTSTZKSEd4bHk5b0d3TmNiamhlTGhTY0hraVc5ekEwUjVWeWkyUG5IOVk2QmFUSTc?oc=5",
-   "summary": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K TradingView",
-   "published": 1796888400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796889058,
-   "id": "3313c48ad97c7b10",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b9b1626c41020974": {
    "title": "1inch Says New Router Beats Old One on 81% of Swaps",
    "link": "https://thedefiant.io/news/defi/1inch-says-new-router-beats-old-one-on-81-percent-of-swaps",
@@ -62,48 +41,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "de8b5e57be89b0a1": {
-   "title": "Solana Foundation Has Set Up a Post-Quantum Security Working Group - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcnM1N01vN0kzSHE0NmtVVDd1enRjeVI5S1I5cC0ySFlwNjVYMnYzSGxQUVVDRThPV2VkNFc4dVhEek1xTzFEcUIzN0x3cTJrczFzVmFuTm41M0drRkFnZjVrbkdWQmlYbEVKNnp6bmVIX3FKUFA5TEQ3SVdGNC1VYVZHRkVDcjRwN1l0NDlTbnVwaGdVeG9V?oc=5",
-   "summary": "Solana Foundation Has Set Up a Post-Quantum Security Working Group Incrypted",
-   "published": 1796888832,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796889690,
-   "id": "de8b5e57be89b0a1",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f79b3c1fef37fe2f": {
-   "title": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0QtQ0dsamlHeG16TUNuRU5EbDRZRlBjT0dhZElITzczdEIwTHp5Qm9KVXkxNkhTaHNGUlJET0IwYTlJZ0ZzNGJPYWJRcldWdXJMdFNDNE1Uc09JVjdKeGZ5SWdDWGhTS09DMnN2U0Vaa2lQRElTc1JIZHMya0xUV1VuM09rRGhPM0lkbTE3TTBMNmRlc3lQUy1yaU1nNTdoWmNsMHFGSVltUQ?oc=5",
-   "summary": "Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency) Seeking Alpha",
-   "published": 1796888418,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796890252,
-   "id": "f79b3c1fef37fe2f",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8f5074f3c82e6623": {
    "title": "GameStop’s Bitcoin exit shows what covered calls did to its treasury - Crypto News",
@@ -687,27 +624,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b99752af8bf355ce": {
-   "title": "GameStop Sells Entire Bitcoin Holdings for $150 Million, Takes a Loss - Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTzNEMzZhcWRKeEN2TWJfSmZjNUJUeFpKaHZxc2FDUVBkNzJFWklnMDJNSXROb185NXRnYUtkZENIY3NfNU1HSGpFUzg2c2YxU0tBN2IxS183M19vM0g4RGxSZW03MVR0YmVRRXotZW9pRkYyVUEyaHZGYk1tRm90MHFBUERhOEthNllZUm9qRVBvbkpCS1hiMzI0b2FXa000cDE3XzNrUExDNGpTOEphbjFYeWZ3UXc?oc=5",
-   "summary": "GameStop Sells Entire Bitcoin Holdings for $150 Million, Takes a Loss Tech Times",
-   "published": 1796888420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796895078,
-   "id": "b99752af8bf355ce",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d78d9c2fdacf0a67": {
    "title": "Ethereum Hash Upgrade: Buterin’s 100-Year Stability Plan - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaE5fM1BUSjE1LUt2VDZHWS1FSHhsNlFoaXNFVGhMWGJqSXVQZ3ZPWF81M0hzMTlDMFlTNENuLTZfWHc3VDVMVXlQRGc0UWhkcmdfSkNLZkhVbDhNUmVqVjhRM3V1OXkxT2xNUXlERDhEd2tLSmRaSlp5U3hzMkh1MTQ3ajZabE5TeVBoUUpmM3YxRXlKRVZjZFRxUU9uMHBqOF96QnJPSGJXOUQzX0JFYVZBekg?oc=5",
@@ -940,23 +856,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "3e15e231d2110439": {
-   "title": "Lummis Suggests Using CLARITY Act Framework for Crypto Regulations - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHgwLWJmYkFueFU0OXZwd0h3cVJocjMybGc2VU9HVDEyejBfYnF0TDhGQXlDS2NjdEpNcGpia3R0Q1FjaEJnMDFpeklWNXdvaDB2TDI3blZ6V2dsME85ZzR2dG9NRkFQbUtjdjlUQ0VLS0Vrc2IzX2lfX3dyMGRubWFNaGI4eXI3NDlMVjRtT2twZk53?oc=5",
-   "summary": "Lummis Suggests Using CLARITY Act Framework for Crypto Regulations ForkLog",
-   "published": 1796888959,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796895662,
-   "id": "3e15e231d2110439",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3b99f9551e756a5e": {
    "title": "Binance IT Security Hack Prompts Primary Laptop Travel Ban - The Cryptonomist",
