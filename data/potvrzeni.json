@@ -161,17 +161,10 @@
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
-   "since": 1797080494,
-   "until": 1797087694,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     56
-    ]
-   ],
-   "confirm_ts": 1797084000,
-   "confirm_price": 7.186
+   "since": 1797091858,
+   "until": 1797099058,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
