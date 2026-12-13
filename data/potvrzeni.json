@@ -91,12 +91,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1797151759,
-   "until": 1797158959,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797162657,
+   "until": 1797169857,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
@@ -109,17 +107,10 @@
   "DOGE-long": {
    "coin": "DOGE",
    "direction": "long",
-   "since": 1797105680,
-   "until": 1797112880,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     58
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797162657,
+   "until": 1797169857,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
