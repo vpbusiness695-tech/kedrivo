@@ -1,39 +1,5 @@
 {
  "articles": {
-  "48f92433b949d7b8": {
-   "title": "Trump Sets Cybersecurity Deadlines for Civilian Agencies",
-   "link": "https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies",
-   "summary": "The Dec. 11 directive calls for voluntary work with AI firms and could tie some federal infrastructure funding to minimum, risk-based cybersecurity practices.",
-   "published": 1797028984,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797029405,
-   "id": "48f92433b949d7b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc10d3565f8a0d5c": {
-   "title": "News | Fed officials warn inflation could worsen, prompting more rate hikes - CoStar",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXJKZ0FKdjBRWnlyWU9fTmx4Wml5TWZzVHRfRzVIRHZobUE2UlR1bE9VZFJRQTFsZEpQNFlNbXJJZlEzaklRTDl5NWZwZVZoNWF2NmgtQ2VNblZnM2kteHIxS0k4eWk2NDhUMzBuQ1U5dXlZOHlsQzJuTXFJNWItcTBndDZkRGRRdlF5b0tPM2R1dVJLSmlOY3VSMUVEVTZWTlppU0JscGZ2bUJKa3c?oc=5",
-   "summary": "News | Fed officials warn inflation could worsen, prompting more rate hikes CoStar",
-   "published": 1797029227,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797029405,
-   "id": "fc10d3565f8a0d5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "08a1ae672cb6f561": {
    "title": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU3ZkZUJScVNvYzNscjU4Y19HWnhJUURCQ3pNbEhJRGlzTF9sZTVWd2FWYjcyVVdDajkyTzU3WHRIVjZVQWFnZjlCMkVDME84c2ZlZUl2VTQ1UGs4R3JQMGlPUm15TkYycnc5NVVnRmJXc3FwdlMzcWp3OXhoSC1xNHdBUmU5Y3YtWjdBLVpvTU5FT09nWUMxMGloWnRGckhCVTZGYXhjYkN6NkNIWno3dl93cTdlRV8wYXFjeEdUYjJqbnhQSmdIX2Uzd3hDWFE5RnRMdE9kT0pRdGQtQUYtR2NjNjJreVFmLTdSQ29DNzJuSlpHaWo0NWZR?oc=5",
@@ -55,25 +21,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9bb0da1c26144dfc": {
-   "title": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVRscUUxZ2s0amx5dHVPZWtDdy01X1h5MlhvMFVsVE5sVWdNcE1vTjZxQTV5dnByRWQyLWJMSEVwLWdIX0VON3h2TjhLeXRENzFhZy0zYlRtUkhMd3ZJMGdrUHJuU3VfVHN2YnRpYjJSYllQU21mbFlYV1Q4SVVPSUMxamFtcUpnSnc2QW9BeUFIZw?oc=5",
-   "summary": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong Yahoo Finance",
-   "published": 1797028920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797030661,
-   "id": "9bb0da1c26144dfc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "89e594c56be3800f": {
    "title": "XRP price at Dec 11, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -330,25 +277,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "574939dc5526f2d8": {
-   "title": "Why Bitcoin's Security Scare Is Overblown: BitGo CEO - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONWRjajB1UHpoV1NSNmFzZzVRZC01Q0NBRUQ3eVdUTFBKLUl1T2tvQXk3eWRjVkpRdVJKX1N2QWNURjAtZUtPLXZIUENqd05HYlRUVkdyZ0phb0pZd0Q5OVBTemlxLVNYUWdWYk9XTVNjdDVOSXNZVkRMNDhwdm10YmVLRXVsNFpiMF9PNg?oc=5",
-   "summary": "Why Bitcoin's Security Scare Is Overblown: BitGo CEO Yahoo Finance",
-   "published": 1797028920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797033700,
-   "id": "574939dc5526f2d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ce2017f9989826d2": {
    "title": "Litecoin rose 12.5% to $40.25 as short liquidat... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdE9JNndHVF9pbDEwVVE0NXItUWxIdmk3MFdiVVh5cWRkWDBILXg3RTZWZ2VEa0xVQUNRVGpLQmdJUjNTaV9YMEtuU3dlR08xWUVTQ2Z2NDVRSUh1c0FwWFF2by0yR0pmTHR2T2owMEVLT1N5b3dVNFUzOTlKTFRMZ2U1dnV6SVNsendCdWZ0RnVFVjhJQjdTV2Z4VFl0dw?oc=5",
@@ -365,23 +293,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "622747c62a32045c": {
-   "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmJuWFVMaVBXTzh2R2FTZ2xUZzE4UFVlTjRfSEJ1X3E1UXpOWkgtckp0eV9Ea0J6bVI0OFU4RkJUY2dQa1ZvcFg1SFJzQTdNOWtNUFNjRGV1b3hhWjVYbVl6bG1ZZkpMSHNoYWtkVDJHbUlPUk5kQW5mZFZRbndIS2ZUbFFqYjJTNmpBemIxb2Z0SktYb3c?oc=5",
-   "summary": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. Yahoo Finance",
-   "published": 1797029402,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797033700,
-   "id": "622747c62a32045c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -11185,25 +11096,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "4dc2c6a9b4b44975": {
-   "title": "When Will Refinance Rates Go Down? 2027 Forecast - The Mortgage Reports",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaaFRZTWplSkstUGtzNEttbWNDd205eXNaeG5Ha1RyYjNpa3RvWUc4TE5hY3MwYW1FbkZack5IU3dlbWJ5bmdkUjJiRWxVRTk1bmY0REtrTm11WU9hSk5HaUhjQ0JWamhkcjY2VE13?oc=5",
-   "summary": "When Will Refinance Rates Go Down? 2027 Forecast The Mortgage Reports",
-   "published": 1797029054,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797085876,
-   "id": "4dc2c6a9b4b44975",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a84f35ba83c4feea": {
    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
@@ -13206,25 +13098,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "d6b3c80a5c1c78ed": {
-   "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3V4cXdsRU9fRzNKeHIzMkZtT1RBdGZZRTlIc0owb2YxQ3lOY0MtdDVCbkhFaFRyRS1GMWFoZUlQRU1UUFEyVnpXMUFtREJtS1BOM2poeFhESG9GcF9oSXhVM3NLZlBBc1dSSGlVV3hSSUc4a1RWRExKYVlfTTd0dWw2NVE0VkxfNGVMNm5RLWcteGNDai1nRG9JRTl0OVdiMFpuX3dnTklieXV1Rjd6QkxrdnBPRlJSeGtIY1N5cGJDUQ?oc=5",
-   "summary": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. www.stonex.com",
-   "published": 1797029391,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797090661,
-   "id": "d6b3c80a5c1c78ed",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "497fe6b7645c00dc": {
@@ -35713,7 +35586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8ee69c621dd6d9a9": {
    "title": "Upcoming Crypto Listings: Which 10 Projects Could Still List by 2027? - CoinGabbar",
@@ -41007,7 +40880,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "487be371122b43dc": {
    "title": "Dogecoin price on Dec 13, 2026 at 12pm EST Prediction Market - Robinhood",
@@ -43752,7 +43625,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "45226ac297506fc0": {
    "title": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right? - TIKR.com",
@@ -44634,7 +44507,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ce19318506e87cb0": {
    "title": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - 24/7 Wall St.",
@@ -45011,7 +44884,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "09362c7aef0341a0": {
    "title": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore - TIKR.com",
@@ -45367,6 +45240,154 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "139047e801c366ed": {
+   "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
+   "link": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
+   "summary": "Microsoft’s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services.",
+   "published": 1797202174,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797202236,
+   "id": "139047e801c366ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51f99670bfb66380": {
+   "title": "Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaS1IZ0RtZXFTTVFmbGtHUjl6dTlaRjhmdUs3WUlRQ2g0QWI3QmpvRGcyVjBCWXNhZnBiZHJpb3BCVUNSZTd3SWFxRXo3REkzSE1FSERBNWprRnJzOXBWaXAzYzZIbzJiUFpuQ0pFODZtLWhteDA0MUF1dFd4SnFWRmZwVDJJMlBPMU1hOWZEejF2bTA?oc=5",
+   "summary": "Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor Yahoo Finance",
+   "published": 1797197545,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797202236,
+   "id": "51f99670bfb66380",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "def54ff605370511": {
+   "title": "Where Could XRP, Solana, Cardano and Stellar End 2026? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjd1M1Izbk11dkxTY0lnQXVzTHNIYkg5YUNXdXc3RXBkTksxbUhZU2FzbUkwdURvUlFLcHpLV0F3bnFyaWs3dDJTaE5PS2NmM19oOGo5N0owemY3MV81a1VjV0pBMkJ5UmNHSU5uMUZaMHdCbUJzRUZkLTB0R2JoX1hvVXNtT0dzVDhmdUM0S1d6T2RnbWFYT1VCTTN2Wk5SdFJpU2FZWWpydjM1WEE0?oc=5",
+   "summary": "Where Could XRP, Solana, Cardano and Stellar End 2026? 24/7 Wall St.",
+   "published": 1797201540,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797202236,
+   "id": "def54ff605370511",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92bc7325823e9fd3": {
+   "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBUmc4LTlNT2RORkNOckw3YzJfWXZDOEtTb2laaVZXRE1MRTJ1MnJkLUFnRUZZWl9PcTZQYzBydHhyaXdkRW1pMVYzR29STFV0bkZvOUtPeTNjY3Ju?oc=5",
+   "summary": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps Cryptonews.net",
+   "published": 1797117881,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797202236,
+   "id": "92bc7325823e9fd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb4c4ef3b0fb4883": {
+   "title": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lOGxyQWVzdWJXNHFDZXctbGNYMjdIcUxnM3NvU1NjNi1xY0JVRHZwbzd3Y1pNTFZqMTd1VHczUjRLYUp4ZGRrTmVobTItZENLV2thZ2poSzVmdGZzY1E?oc=5",
+   "summary": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) Bybit",
+   "published": 1797120000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797202236,
+   "id": "bb4c4ef3b0fb4883",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "a193dc2383261ae1": {
+   "title": "Binance-Peg Cardano (ADA) - $0.1244 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96RUlTVWJYMmNOVXRnS0JKSHd5d0ZZd01hUFhEV0ZLbzVGOGVRczhCNnBUMnJaWUItYkdNYUlVdnhMLUwxbVdJeS1oelQzYlRjWWhtY19PWlJQRjlzUWpxVzN0eXBrcHpfcHdkQ0dCZ2JJdw?oc=5",
+   "summary": "Binance-Peg Cardano (ADA) - $0.1244 Bleap",
+   "published": 1797196920,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797202236,
+   "id": "a193dc2383261ae1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4159a3586e919fe": {
+   "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRPOVM3aTZKSTF3NWNGX3NFaDZQVFAwZkFRa2JqVzA0ZF9ZLUdsMWpmcDBGYkExSGw1YzNMZHBIdjZsRTZmYnRuZkZFY09DZnlNZVJoMGt5SU9ESkZxaVM0QTNKWmFNeERXZFhrMS1fbFdqZVkzaDkzWXF5ejZ6eUU0R1pPWTBNUGNvZWhhdDVMcFBX?oc=5",
+   "summary": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. Yahoo Finance",
+   "published": 1797201002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797202236,
+   "id": "c4159a3586e919fe",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5b75e9bd159e08f2": {
+   "title": "Minneapolis Fed’s Kashkari Says Inflation Still Too High, Vows to Keep Curbing Prices - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hRnF3QmdicmFZY1pKZFNIQUVQbjl0S1JyRHQ5T3JJRDNaNDVJUF91Yk4ydVdSdGxHUVlYZFEwNl9yM29JU0M1RGJVU3g3ZV9vU3Baag?oc=5",
+   "summary": "Minneapolis Fed’s Kashkari Says Inflation Still Too High, Vows to Keep Curbing Prices bloomingbit",
+   "published": 1797201614,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797202236,
+   "id": "5b75e9bd159e08f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
