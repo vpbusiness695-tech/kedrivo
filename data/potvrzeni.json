@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1797165075,
    "until": 1797172275,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797166800,
+   "confirm_price": 1472.92
   },
   "BTC-short": {
    "coin": "BTC",
@@ -23,8 +25,10 @@
    "direction": "short",
    "since": 1797157881,
    "until": 1797165081,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "XRP-short": {
    "coin": "XRP",
@@ -137,8 +141,10 @@
    "direction": "short",
    "since": 1797164459,
    "until": 1797171659,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797166800,
+   "confirm_price": 450.66
   }
  }
 }
