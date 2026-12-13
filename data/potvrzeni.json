@@ -13,12 +13,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1797180664,
-   "until": 1797187864,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797195689,
+   "until": 1797202889,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
@@ -75,8 +73,10 @@
    "direction": "long",
    "since": 1797187858,
    "until": 1797195058,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
@@ -93,8 +93,10 @@
    "direction": "long",
    "since": 1797186679,
    "until": 1797193879,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
@@ -131,8 +133,10 @@
    "direction": "long",
    "since": 1797186051,
    "until": 1797193251,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
@@ -149,8 +153,10 @@
    "direction": "long",
    "since": 1797186051,
    "until": 1797193251,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }

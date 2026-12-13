@@ -1,115 +1,5 @@
 {
  "articles": {
-  "574cdf18127cbf5c": {
-   "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
-   "link": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
-   "summary": "The Labor Department’s $240 billion illustration counts entire funds that include alternatives, and Bitcoin exposure would depend on which investments plans select and where contributions go. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797022851,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "574cdf18127cbf5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "57f81884bbcc6d89": {
-   "title": "AI Agent Exploited Power BI Report Server Flaw, Zscaler Says",
-   "link": "https://thedefiant.io/frontier/ai/ai-agent-exploited-power-bi-report-server-flaw-zscaler-says",
-   "summary": "The attacker already had administrator credentials. Microsoft has not publicly confirmed which versions are affected or whether the latest release fixes the flaw.",
-   "published": 1797022785,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "57f81884bbcc6d89",
-   "score": -0.848,
-   "words": [
-    "exploited"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "79a8acedb28d3ffc": {
-   "title": "TON Core Leaders and Foundation VP to Step Away",
-   "link": "https://thedefiant.io/news/people/ton-core-leaders-and-foundation-vp-to-step-away",
-   "summary": "Anatoly Makosov says TON Core will keep releasing updates, while foundation vice president Anthony Tsivarev says Telegram is taking on more of the foundation’s work.",
-   "published": 1797022618,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "79a8acedb28d3ffc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "712580e27bcbcc55": {
-   "title": "Hashcover Would Keep Bitcoin’s Current Signature Curve",
-   "link": "https://thedefiant.io/news/security/hashcover-would-keep-bitcoin-s-current-signature-curve",
-   "summary": "The proposal would add opt-in hash-based signatures and leave out an earlier design’s shutoff for elliptic-curve-only spending.",
-   "published": 1797022298,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "712580e27bcbcc55",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "9cc4203c15014541": {
-   "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-   "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
-   "summary": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
-   "published": 1797022560,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797022892,
-   "id": "9cc4203c15014541",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7619c31c96617a0f": {
-   "title": "Litecoin fell 3.67% in an hour to $39.07, despi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONS1qbC1aTWJZSjFwZ0tuOE1QcGtoaHAwZGJDY084dTlYSE9vT095MWFsMTk0QW9LamVsYlFFbHRNQWVjQjZiempXa3ZFVGtjNFY5M0hqS1FJRnRBZzdfZEZuLVJ5cU9jMjFLckdKWUNsMFNnYW1na0hicnNYeUQ3ZnJpZGVJMTRLY3doanhJcjR3OHJuenNGc0FR?oc=5",
-   "summary": "Litecoin fell 3.67% in an hour to $39.07, despi... Pluang",
-   "published": 1797022500,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "7619c31c96617a0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bef0225a05a4c890": {
    "title": "Maryland Declares Cyber Emergency as Benefits Portal Stays Down",
    "link": "https://thedefiant.io/frontier/technology/maryland-declares-cyber-emergency-as-benefits-portal-stays-down",
@@ -128,48 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e9680b7860434b65": {
-   "title": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFJrenNESEVYNW9leWNITlpWNC1PdjVGa0hJMmpqcmNFNWZUOVJNSHl2cXFCb1RxcDBucG5Mb3AyNlhIbmlNRDRHU2xPQVYxRExVWFFfLWlSLXFJekd3eVQ4a1FNTTg3YWJXaWxHV3dvTnlrTldFMEo3cFB5ZTdWWWNOOXdxTHptYS0tRDVsQ3pxY3hWWlozYg?oc=5",
-   "summary": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets Yahoo Finance",
-   "published": 1797022320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797023467,
-   "id": "e9680b7860434b65",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6d32b967b854c70": {
-   "title": "Do Banks Actually Need to Hold Ripple (XRP), Stellar (XLM), or Chainlink (LINK) to Use Their Technology? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVTdJTkNkenJKZTk2VWtvU2ZrblJ3NllJY3ZqeW5QTVJ3Q1NzYlBZRlAtWHJTRTg1bEJaTzVMQno1R2E3Nl9VbGFfakhUS0RRUVBDU2dsR3lmOF9xNFIxNXQzRjNRRE9fUW9mOVRiVVl5dU1yWWlSTnpDMTBOV1l1SnR5TDJMZURWSUd5c2xiWngwbi1DdHk4VXBKSVhQeDVhRVJ1ZGVkakFqenJ3VndESXFqQkJKa2Y4WGszQ01KU3pwNmxELUQtREI4b0ZDMENLMkpldF92cjlTMXhyWFFYSEpITlRpZHBHMkE?oc=5",
-   "summary": "Do Banks Actually Need to Hold Ripple (XRP), Stellar (XLM), or Chainlink (LINK) to Use Their Technology? 24/7 Wall St.",
-   "published": 1797022620,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797023467,
-   "id": "c6d32b967b854c70",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "81f31caacd523724": {
    "title": "Ex-Ripple Executive Says XRP Was Built to Fix Bitcoin's Flaws, Not to Replace Banks - BigGo Finance",
@@ -209,23 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 30
-  },
-  "309b72dddece9283": {
-   "title": "Fed’s Waller says Trump email didn’t change rate outlook - American Banker",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONnFZWXJodlhuazBPN1dheDhocDFQdEM1ZUtpNzhvV0M0ekJiY1pDRk9mbzRxSWs5TlFmUk16SHpTM2J1Y25ZZ0hoSlFKNExVV3VqRmpNemxweWZzNGktTnE2WHgtekRLWHpSZ0FHa09CRjI1WlJGeXFqZzkyQl9CNEh2bHo0SkF0eDNtOHRsUnVBUEFHd2t3?oc=5",
-   "summary": "Fed’s Waller says Trump email didn’t change rate outlook American Banker",
-   "published": 1797022761,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797023467,
-   "id": "309b72dddece9283",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "944a33cbef51c121": {
    "title": "Render Says Budget Passed With 23% Issuance Cut",
@@ -323,25 +154,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0d5ad2abe674a2b6": {
-   "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdsVEY5d2x3LUx1R21PX3RkQVFiZHA1bDdHQ0FtaE9NZ3M2a1JnZTVfLUNOZk90b2g5Z0RhZ2FZakhtT3F3YWw2ODhaRzc3NHE4ZFByampOV2lxaWNmdEFEcjNTSEYySjJpWHhycWFUTTRTb3FrVF9SSXhTTWFhM1d5VWhkcE9UQ1RKeVJjTzgtQW56Tl9nakVLSmZiZnN0Vlo3dVVsLUpmaU9IR2lkM0ZB?oc=5",
-   "summary": "90 million Americans could gain a new route to Bitcoin through their retirement savings CryptoSlate",
-   "published": 1797022851,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797024067,
-   "id": "0d5ad2abe674a2b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "788d764c3abb9aef": {
    "title": "Five Chinese AI Flagships Debut Without Open Weights",
@@ -476,25 +288,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3d5fe75cfaac1157": {
-   "title": "Dow falls more than 1,500 points Thursday after Fed rate increase, inflation report - ABC7 WWSB",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpRY0xjWmExU1FQX05nNzJWTk4yMFU5RkJhRHA0WHFKRFRaWUd4ZjNUODZnYVRQUkZyMFQ1ekxhVGdNa2s0bUE1ZHpya19fUmJDckdkaGlEbXo1Sm5Ga3dpNXN2QTg4QkI1SE5GWkE3eEwxOThfWXZpUUFnNzRCell6RUJKQy1SczIyNEdrakptQ0xlb2w5dEJ0M1NKVFRZUERaYTc3a0VFSFZwdnFVUF9KUEoydnREN2R2RdIB0AFBVV95cUxNcHo3QXd3YWFFalpwMUtWQnZKQ3p3Y05jWVQtTkI4MW5lZ0FVNEdHUUR3Q2I3UUdtbTBiZVhDTWtnU2JId25aMW05OEptdFlYQmRzYnNFMEtHTE0tcFNiTy1HOUhRLS1VZ1dfZjJVSkM4eFhSNFR0OHZBMmp1Xy1BRHF0VC1hRXRkYThlOTlERnJPRE1zWlVJbFNQRmFja0VzSUtpcXQ1OTBHakcyTHFQc1Q0YnZIQ2ozcVA0YlR2N3o2R0FMWkVoNXRUME1GRGo2?oc=5",
-   "summary": "Dow falls more than 1,500 points Thursday after Fed rate increase, inflation report ABC7 WWSB",
-   "published": 1797022680,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797024680,
-   "id": "3d5fe75cfaac1157",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e1ddd8ada56917cc": {
    "title": "Dow falls more than 1,500 points Thursday after Fed rate increase, inflation report - ABC7 WWSB",
@@ -706,25 +499,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "5f57c2335693d3b6": {
-   "title": "Fed officials express inflation concerns amid rate hike outlook - ColoradoBiz",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2hVREUyWnpNZzNwS0M5cHJ6Q2J5NGxtZmRCVlV2Z3phYUhqaC1CNjVJdWV6M2JMUUZ2WlRpeTRHeEFfNURBTjNzblprWWZ4RXFtU1hfSW13OXJKZ3g4WkhLM05VZHJsMHNJXzRCZjJiQjIya1lGSlp0X01lam94Sm43aEFvVzdodnZN?oc=5",
-   "summary": "Fed officials express inflation concerns amid rate hike outlook ColoradoBiz",
-   "published": 1797022768,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797025767,
-   "id": "5f57c2335693d3b6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "15aff527517880aa": {
    "title": "Equities fall again on inflation, interest rate fears - Courthouse News Service",
@@ -1067,25 +841,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "57cc556c232312c3": {
-   "title": "A Fed governor says he read Trump's email pushing rate cuts — and deleted it - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Td25Pc19yQWxlU01NWF9hcVlEVzRwSGYzZnBMdDlNVm5JSTkwaWZCc1FhZkRSc3pQWE5yRkZIOHE2RmJkUU1rQWRPSnE1Rlk2eXc4Skp2Sm4wQkhNR0U0Y2VtaXlQakFDa0pKdzQ2UQ?oc=5",
-   "summary": "A Fed governor says he read Trump's email pushing rate cuts — and deleted it Quartz",
-   "published": 1797022272,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797027657,
-   "id": "57cc556c232312c3",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "2b951b93e99546d6": {
    "title": "'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - RochesterFirst",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFHc0V2T1FnMXN6eEhlOFBXM0JoR244UTdEeWRKVS1XN19UX1NQQ2NpZV9SZkR0TmVFTlUwMGpyaVNNZnZMSjAxQVhIZVdOdW5tcjQ3YVlER2w3ZWc4aFdDc2pMUGNnRjdFV2tEMUJMd2xQUTVOakYxeW1yc1RiWHpUS09GZnZzZTExcHhkYUUxM29LOVlVOUktaWZqMnh4QkNNb2YxSjdPRTBiZHY1WW9XWWE2cV9rZjlBRXVKQ3FvRi1Ic2JhODVXNFNUYTJSVzliMWZ3?oc=5",
@@ -1197,25 +952,6 @@
    "id": "2cdc110bfeaff704",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc1ddf222a5859ba": {
-   "title": "Why should the new Congress tell the Fed to bring interest rates back down? - Tomorrow's Affairs",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQzZlSUZsaUhWY3h4THVpcWw0cUhXVE1UdjJJWWVXbDJJVEtXaGhUMGptdUNUZ0s0aDFvWGplNkpuOUItV2EtYzhoc3hTdXhuekdUbUlBZnRlN1BtNzVrbVBrQnRpMlliMjkwWGJURFRZOTktVDMzYlgtaXUtR0FYQloza0dUVnhBYkExLUppVExDSkZZekc3S0cxNmtOR1NmR3FNOWxn?oc=5",
-   "summary": "Why should the new Congress tell the Fed to bring interest rates back down? Tomorrow's Affairs",
-   "published": 1797022573,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797028269,
-   "id": "cc1ddf222a5859ba",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -1680,27 +1416,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "5692811a59b94078": {
-   "title": "Ripple ex-CTO David Schwartz again denies being Satoshi Nakamoto - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUdUNDBMVk1jR0FNRWNxODBSSTl1UUw5eEdWcGc0TUNZZGplVVVxUGkwTFBZUlZYd2F3aHRVY054MWFVUktoX1NPR0hjc1RsRGRSbFZQZWctMjRmVTE1ZXRXYk5iV0VZeWZ4aGlVdUU3dC1rWFl6cU03bXd4X2phNnlORHBRZjNOdFQyVFU1dFcwS1lxS29nXzFOUXdiVXpKSjh5WDU3NEplekdSV1I4?oc=5",
-   "summary": "Ripple ex-CTO David Schwartz again denies being Satoshi Nakamoto 디지털투데이",
-   "published": 1797022800,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797032458,
-   "id": "5692811a59b94078",
-   "score": -0.537,
-   "words": [
-    "denies"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "abdaac2db8ec1298": {
    "title": "Avalanche and Ethena Expand Banking Capabilities Through MoonPay Integration - Kriptofoni",
@@ -14144,23 +13859,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f49e058ca0022092": {
-   "title": "Nvidia Stock Hovers Near 2026 Low Ahead of Jensen Huang's 4th Congressional Hearing - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnTGRDeWtIMW9CdW5iLTZkMWdHT3RXM3lGbVNKSEFmZWVvd1E0cDRaLUVuOWpHRW94OV92VENWMEt6V3VpdjlwLWktQzhtXzVfOUxsZ0s2TDZZLXlaelQwSmg1Uk1qQ01DT2t3aE13ZTZkc3BGQm96cjF3?oc=5",
-   "summary": "Nvidia Stock Hovers Near 2026 Low Ahead of Jensen Huang's 4th Congressional Hearing BeInCrypto",
-   "published": 1797022800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797088262,
-   "id": "f49e058ca0022092",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2649e484661a2498": {
    "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
    "link": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
@@ -18984,23 +18682,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3990161e80f32762": {
-   "title": "Utrecht vs Waalwijk | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaUxHdE9HRDNsOFR5Tjk2eU1HZTVNUzU2TmdmS19vQms0eWpUYkkxYmRKblhDdDRoY2w5dnJZWkxmMTVUbTUxQmdadmZkN24xTnZiLWc0Zkh0LUlsTHJkOVJuOEdNSkRzb1lvdFlaQllkdGFrTTU4STNoTWcwU25CdXlybUp6cWtiS0RRQklDMkZrZl9pMHdhdDY2dmVOMkI5c0o2d2NXNk4ycUY4RWxkWWhUWmo4OXJVSjc2S3VSeGhHYWVO?oc=5",
-   "summary": "Utrecht vs Waalwijk | Prediction Markets Coinbase",
-   "published": 1797022560,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797103263,
-   "id": "3990161e80f32762",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2ac24d2f80ad6516": {
    "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - AOL.com",
@@ -30291,7 +29972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "24ac3dc88c9556b9": {
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit - TradingView",
@@ -31205,7 +30886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7b4c2c49ac0d4648": {
    "title": "Chainlink traded at $7.25, down 0.26% in 24 hou... - Pluang",
@@ -36714,7 +36395,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "daa833ba71384052": {
    "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - Nasdaq",
@@ -40700,7 +40381,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c5370b1d1be828af": {
    "title": "Can the Dollar Rally Continue Into 2027? for TVC:DXY by Trade8Eight - TradingView",
@@ -40964,7 +40645,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1d35524b8f6e2a00": {
    "title": "The Fed Just Raised Rates. 5 Economic Reports This Week Could Shake Wall Street - Yahoo Finance",
@@ -45660,6 +45341,44 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "458e2e5f7564c138": {
+   "title": "Solana Price Prediction: Will SOL Crash to $43 After $60 Break? - The Coin Republic",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFJfOHF5bHFhTFA4LVBEa1J6VmZxZjZrQU1NWVNKYTdCQVZyMmJtb25WelhJTXRzWGRhVUlZZTZiTGxGazhwUEhjQ09UeVcyeGhzOTUwcGJtRFd4NFJYUTBGaThsRURNLU1DLXhvazZXSUJma3JFS1NLNVhtYTY4dnYweGVJbjhmbzNtLVFTelpIYnl4blAzRjFkazlmdEc3T3pxbjFKcUw0bmvSAasBQVVfeXFMT0xSXzhxeWxxYUxQOC1QRGtSelZmcWY2a0FNTVlTSmE3QkFWcjJibW9uVnpYSU10c1hkYVVJWWU2YkxsRms4cFBIY0NPVHlXMnhoczk1MHBibURXeDRSWFEwRmk4bEVETS1NQy14b2s2V0lCZmtyRUtTSzVYbWE2OHZ2MHhlSW44Zm8zbS1RU3paSGJ5eG5QM0YxZGs5ZnRHN096cW4xSnFMNG5r?oc=5",
+   "summary": "Solana Price Prediction: Will SOL Crash to $43 After $60 Break? The Coin Republic",
+   "published": 1797169189,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797195689,
+   "id": "458e2e5f7564c138",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2998b029d38ad142": {
+   "title": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0oxaDZjeWJZWENVbGV2UVR0WEdnb09fdXVwVDBtNGV2NnYyUjNMb2RVNXNKaUVYMUh1a2dDOEhiaG0tdVNkNFdwQS1uanRUaTNoc1JWWG0wNFpScTBlMWI5YkJueUlqZzlmaWJ4X3ZpdldQdFFWcTRJWFQxcmk1WkJTdnhqdXdjZGZNblBlZFlROG1nakFBQ2prb3Q1Q3lZSlkwb2F3OHVMdXp3T0xOS0NJWXh2d3ZKXzZEa0t3eTdBMk5hSmdXQ053?oc=5",
+   "summary": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia? TIKR.com",
+   "published": 1797190875,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797195689,
+   "id": "2998b029d38ad142",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
