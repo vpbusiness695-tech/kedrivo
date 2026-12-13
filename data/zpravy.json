@@ -1,84 +1,5 @@
 {
  "articles": {
-  "1dbd3ee74d3e21a6": {
-   "title": "Patel Bought Chip Fund the Day Trump Announced a Tariff Pause",
-   "link": "https://thedefiant.io/frontier/regulation/patel-bought-chip-fund-the-day-trump-announced-a-tariff-pause",
-   "summary": "The FBI director bought back into the leveraged fund in July 2026, when federal investigators were already looking into alleged shipments of Nvidia-equipped servers to China.",
-   "published": 1797016681,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797016864,
-   "id": "1dbd3ee74d3e21a6",
-   "score": -0.38,
-   "words": [
-    "tariff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cfecfd4e65f78ee1": {
-   "title": "Senate Passes Supersonic Flight Bill, but US Overland Limits Stay",
-   "link": "https://thedefiant.io/frontier/regulation/senate-passes-supersonic-flight-bill-but-us-overland-limits-stay",
-   "summary": "The House passed a different version in March. The Senate bill would give the FAA two years after enactment to set a noise-based certification standard.",
-   "published": 1797016647,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797016864,
-   "id": "cfecfd4e65f78ee1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7fc5622c260b1a07": {
-   "title": "Hyperliquid or Solana: Which Could Benefit More From a Recovery in Crypto Trading? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSHktZEZqNkhmZ0hFNEZmTGNWNVRNQVJMTTdqVEJEY3lxY2lTeEswNUp2WnVLWTlGTnJwU0hSZlFuNDR5bDZfT1ZJcE02SEk5NFhHNW9rUHhpbWIyZE5WR0EtSlNUTURXRGVEY1FuQjlpbHQ2YXFnUDhNN3FBUlNZYjlvaEhMZjl5ZE01WmxoSzFzRkxURXBmdmttQ0FUS1A1WHdqdEs2QjVjbjQ5Mk1kcWVYM2VITlpycllrcG1jNldSMWM1aXlaT3g2Zkk4ajdkSnEySk9B?oc=5",
-   "summary": "Hyperliquid or Solana: Which Could Benefit More From a Recovery in Crypto Trading? 24/7 Wall St.",
-   "published": 1797016620,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797016864,
-   "id": "7fc5622c260b1a07",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "de5de1cd5c2fc3f2": {
-   "title": "Ethereum’s Glamsterdam Upgrade Targets January 26 as Developers Reject Delay - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GZkVlV2xRVXE4UGU1c1dvNWlqNUhYdlU1SGJ3S0M1c0d5U29QTzRLMEh1MWlwRXJfOWFxMDdkcHlHaGphX0ctUWZmUWhSYmpoMEMwZldhMXFPZw?oc=5",
-   "summary": "Ethereum’s Glamsterdam Upgrade Targets January 26 as Developers Reject Delay Cryptonews.net",
-   "published": 1797016787,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797017240,
-   "id": "de5de1cd5c2fc3f2",
-   "score": 0.149,
-   "words": [
-    "delay",
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "93275e209dd2f7fb": {
    "title": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X | Cardano Feed - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Ua0EyRUhkTjI5Qi1rcGFub0w3TnJrWlZNUlZQeDdZUmk2X2lHbkNHelNXaGYwb1I0Zm44?oc=5",
@@ -96,25 +17,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "52af8eff09b8a140": {
-   "title": "New CNN reporting: Senator pushes for stock trading ban weeks after buying Nvidia stock - CNN",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXy0wMFJDN3dTOFN5eU1XMGszZnZkSEdDMDJIVXlPbGxLVGpMOTJCLWh3Z3ppTzN5aGZDdy1FVnBiZ0tTTm1WV09TcXJmSm5OSzFHMTgxcjd1cU9hZUIyUW5NT19RY1hzREYxV2dfbTdONjNuRzZWeGtLRXlLdkctRDgzRV96cVphX095emJhdndlOVpfLV9HRk1xYUNvQnpQLWJ0N0lBU3M3Uzg?oc=5",
-   "summary": "New CNN reporting: Senator pushes for stock trading ban weeks after buying Nvidia stock CNN",
-   "published": 1797016589,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797017240,
-   "id": "52af8eff09b8a140",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "3b86b56090c0ca61": {
@@ -351,23 +253,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0579b02504bd4304": {
-   "title": "Fed's Cook says financial system resilient amid volatility - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnVEcVVaMG1WM1p5QUJobEpGcmxsTHlrZHVWNzJNVmVkTUVDZ2NBUTA0dzFiY2RzdUdUVzZVWWI1ckV6VDN6Z1ZCUzZOVzVyVF9XdmhRdkltdU56QWw4ZWd2c3AyMWJ4cUo4V0hZTlVoeEUzdmRZTEdObjdjZlRYOTNOeFY4dVZkODQ4eGxRZUJHYW1oQmNXMzdjZ2Y?oc=5",
-   "summary": "Fed's Cook says financial system resilient amid volatility Yahoo Finance",
-   "published": 1797016652,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797019288,
-   "id": "0579b02504bd4304",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "4f4a4d9699cdd7e5": {
    "title": "Ledger finds seven more apps affected by private key vulnerability",
@@ -1022,25 +907,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "57c70efdd03fd597": {
-   "title": "Asian Stocks Fall as Markets Await Fed Rate Decision - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2hLaVEwQU84LUVad1J6VW12cWtaX2lzQWd0MmdQZER1S3FLNnZTV01TT2FWT2dDejcwWWI0OU5KVGhzWEx2M0RGLXQ3UlFmNDY3Vk9UYnpoTjhaR3VKWDM2c2JweUFaXzFITERDaTBhT3pQQzNiN3liLVA5VGR5UVpzMDRJc1c4VmxzZGpkV0VYcHp2WEhiYVNoTE8?oc=5",
-   "summary": "Asian Stocks Fall as Markets Await Fed Rate Decision WSJ",
-   "published": 1797016511,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797021668,
-   "id": "57c70efdd03fd597",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6a27701e40b7d8c5": {
    "title": "Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFR2Nl9IS01VX196TjF0YmNqbVlPa2Z6T1ZzX1FWS2pKUzBrZE9IN0I5SUlCbV9VRGdjVlNsR1B0ZzVOWWkzX1FNQk02RTV1MElHSlkwak1PemhDR1lFSy11Wlpxdk96dHdCVHg4T1JCSWJLX215Z0VXUDdhcDV4U0ZxWTRXQWIxY180VVZYbENiZUNXTzQtUEtCSEJYaGM3?oc=5",
@@ -1517,23 +1383,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e693a58e73c9013": {
-   "title": "Ficovich vs Andrade Da Silva - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPREp5dWs5Y1lCS1MyTHdwVmNqVFBvU0w0X3lDRzU4aGNLR1d6ZVBqWDdGYW13ejlsTFdhOUd3VlRER0RQeG1YVmpDT0VCdHV6d3RhMVdST21rbVJwY2ZGb0dfZ3VjeFNOS05nVVpVYWtaRTdlajNrZk5RWTNnMlhYNktXZw?oc=5",
-   "summary": "Ficovich vs Andrade Da Silva Coinbase",
-   "published": 1797016725,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "1e693a58e73c9013",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7efa22329df3d91d": {
    "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmtESkFtdHJvQjd1Q2RWbk1sWFYxdkdlZ1pyR3JOOVdxZXkxUGlDd3I5OEhUZFZIZGhhWlJCWUtWZ0JSZE5mTDJCUldLTWJlQmJFY1Q1NzdlVmh2T0ltbXE1a2tBN1E0SWJfSk1PLTJWcmYwT2tEUTI4MWN1Y3RtZ1hDQzNFTHl2MnpYRnpkRDV3S2loZDZMVw?oc=5",
@@ -1739,23 +1588,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0f96c9d0d23e86ba": {
-   "title": "Fed's Cook says financial system resilient amid volatility - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
-   "summary": "Fed's Cook says financial system resilient amid volatility Reuters",
-   "published": 1797016670,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797023467,
-   "id": "0f96c9d0d23e86ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "944a33cbef51c121": {
    "title": "Render Says Budget Passed With 23% Issuance Cut",
@@ -4605,26 +4437,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "a2c9db7cd3c950cd": {
-   "title": "Stocks drop worldwide after US interest rate hike - European Interest",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNEJDN1lxaHdEcTh6WGlDTEtBSkctb2RTRFg3NHJOOUtTTnhnQllHbWxuUmsxQVM2Z0hrSEI0UmhuUDN3cGRvVVFtOHdOcGItQ0VReXVULVhvbHA1VWRMQmhRMk04NU1GUmtfRnp3RmFPcGczcmpLbmtacmJZaDNKbVhWUW11VE5Ed3c?oc=5",
-   "summary": "Stocks drop worldwide after US interest rate hike European Interest",
-   "published": 1797016708,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797039075,
-   "id": "a2c9db7cd3c950cd",
-   "score": -0.947,
-   "words": [
-    "drop",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "48672964f01052ce": {
    "title": "Fed's Waller says he read email on rate demands from Trump, and \"deleted it\" - Reuters",
@@ -21165,25 +20977,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "defdcbacd4f94661": {
-   "title": "Ethereum holds 48% of stablecoins and 41% of tokenized RWAs - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tMDEzVjhkYVlleC1CZjVxY01OT2c4VXRvYy15bVBrdTlUTUd4c3VpLWlJaUNJdnBxZlYzMzhDME5jWWYyNTBhU2RDekM5ck1FN04tOWZxbHZhUQ?oc=5",
-   "summary": "Ethereum holds 48% of stablecoins and 41% of tokenized RWAs Cryptonews.net",
-   "published": 1797016768,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797102663,
-   "id": "defdcbacd4f94661",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "30d9d41be1586fbd": {
    "title": "Could December Mark the End of the Bitcoin Bear Market in 2026? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV29DNDdFRi1jcnZLcmJwX1hWQzlIeU9SdVptVXdMcmdIcUFrMFNka0U2bFVsamgwTTJkbldCMEI5WDhLVkh6YlJWS3l1dk9WSnJUeXFVU2l4bXV2U3F2MEZvRkVyZ2ZLcDdFLVI4aWMtUnRQcFpIN0lKOV9RZmpvNzhBYkk?oc=5",
@@ -29719,7 +29512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e4816bd62d9c6e9f": {
    "title": "1 USPR to ETH - United States Power Reserve to Ethereum Live Exchange Rate - Bleap",
