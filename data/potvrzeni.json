@@ -1,0 +1,155 @@
+{
+ "pending": {
+  "ETH-short": {
+   "coin": "ETH",
+   "direction": "short",
+   "since": 1797017240,
+   "until": 1797024440,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "BTC-short": {
+   "coin": "BTC",
+   "direction": "short",
+   "since": 1797117663,
+   "until": 1797124863,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "SOL-short": {
+   "coin": "SOL",
+   "direction": "short",
+   "since": 1797132053,
+   "until": 1797139253,
+   "status": null,
+   "trades": []
+  },
+  "XRP-short": {
+   "coin": "XRP",
+   "direction": "short",
+   "since": 1797028269,
+   "until": 1797035469,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "ADA-short": {
+   "coin": "ADA",
+   "direction": "short",
+   "since": 1797069059,
+   "until": 1797076259,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "DOGE-short": {
+   "coin": "DOGE",
+   "direction": "short",
+   "since": 1797017240,
+   "until": 1797024440,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "XRP-long": {
+   "coin": "XRP",
+   "direction": "long",
+   "since": 1796882490,
+   "until": 1796889690,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "AVAX-long": {
+   "coin": "AVAX",
+   "direction": "long",
+   "since": 1797088262,
+   "until": 1797095462,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "BTC-long": {
+   "coin": "BTC",
+   "direction": "long",
+   "since": 1797105064,
+   "until": 1797112264,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "ADA-long": {
+   "coin": "ADA",
+   "direction": "long",
+   "since": 1797049878,
+   "until": 1797057078,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "LTC-long": {
+   "coin": "LTC",
+   "direction": "long",
+   "since": 1797129656,
+   "until": 1797136856,
+   "status": null,
+   "trades": []
+  },
+  "ETH-long": {
+   "coin": "ETH",
+   "direction": "long",
+   "since": 1797045657,
+   "until": 1797052857,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "DOGE-long": {
+   "coin": "DOGE",
+   "direction": "long",
+   "since": 1797105680,
+   "until": 1797112880,
+   "status": false,
+   "trades": [
+    [
+     "papir",
+     58
+    ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "LINK-long": {
+   "coin": "LINK",
+   "direction": "long",
+   "since": 1797091858,
+   "until": 1797099058,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "SOL-long": {
+   "coin": "SOL",
+   "direction": "long",
+   "since": 1797073294,
+   "until": 1797080494,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  }
+ }
+}

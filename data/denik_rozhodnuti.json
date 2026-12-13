@@ -1,0 +1,44 @@
+{
+ "items": {
+  "16": {
+   "sid": "16",
+   "coin": "BTC",
+   "direction": "short",
+   "decision": "beru",
+   "ts": 1796073071,
+   "quality": 74,
+   "trade_id": 5,
+   "book": "moje",
+   "confidence": 4,
+   "why": null,
+   "plan": null,
+   "plan_asked": 1796077259
+  },
+  "10": {
+   "sid": "10",
+   "coin": "XRP",
+   "direction": "short",
+   "decision": "beru",
+   "ts": 1796056854,
+   "trade_id": 4,
+   "book": "moje",
+   "confidence": null,
+   "why": null,
+   "plan": null,
+   "plan_asked": 1796076666
+  },
+  "5": {
+   "sid": "5",
+   "coin": "ETH",
+   "direction": "short",
+   "decision": "beru",
+   "ts": 1796052670,
+   "trade_id": 1,
+   "book": "moje",
+   "confidence": null,
+   "why": null,
+   "plan": null,
+   "plan_asked": 1796077259
+  }
+ }
+}
