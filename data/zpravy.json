@@ -21,25 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ba234414451143c6": {
-   "title": "World Liberty Financial Lawsuit: Sun Claims Judge Slams Disclosure - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHQWdMQ2xrNGpMdlFzVkVJTmJCV1pDNlltS1pneHBEZHhOQWZwVzlKVWF1QUxWZVdGWlV6ZEFlUFd6S2g5dlEtTERCSTdtdzlNUldVSGxvVE5hNldsZE5uV2JROFVLOFJjazVkZElaeUxJVnV2TDFBWDZ3OUg?oc=5",
-   "summary": "World Liberty Financial Lawsuit: Sun Claims Judge Slams Disclosure CoinGabbar",
-   "published": 1796963400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796964058,
-   "id": "ba234414451143c6",
-   "score": -0.809,
-   "words": [
-    "lawsuit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "8e21a20c6d24caa7": {
    "title": "Ethereum Institutional Establishes First Global Office in Abu Dhabi's ADGM - FF News",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSFNIeG1VcUdLb0xIcktQdlNyT1NubGhCWlBCQWtYTHpVQmNGSkNoekd6TDJBTTNDWkp0aXBhRENLVGRXaXBaN1l3M3UtVnhrNFVjTTZWWkh0MEFMWm1hb2xmcmIzdms5b0YzVFE0ZUc5d1RyU1IzcmpVdGpCeXJSUVdFaVBmTnkxSmNIVWVmakZOd2djby1oN1hYQmhaWjBpX1RldkltdGxhLXFuREFweEVSOA?oc=5",
@@ -22526,31 +22507,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "88d8a8f4df792a79": {
-   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC gives up weekly gains while ETH and XRP retreat as rebound attempts falter - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQN3d6X0lwVUlUdk5kNzNTanh2UEdsR2l5UTFrUkFfVEtXWXhTclVQQWc1MGotbkNrRUdfTlItUDBXN0I4czhsQ2Y4dnliRVFHbVdqSERYWXJIMnV6TEstN2M4SlpvZEhCaEoyMkNncENYdmducGNwbzJ4N2hUbC04NFR2X2FQc0ZEV3lZcGUtUVNMN3VNel9vejh4d2JZUWphaVhGWDV5bHIteGo3UzlRYzU4NkxXTHFoVmhFWnhFOVVKVXVTdElmR29JOUF4MEs5TXhrOHNiWG5aUVhSOXdZVjZwVnZrNE5wNUg1YU8tN3BWZFl5Z3JVSmtCM3ZUSkRYbDlMNEtfTlFmeE45YVd5N2p5bw?oc=5",
-   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC gives up weekly gains while ETH and XRP retreat as rebound attempts falter www.tmgm.com",
-   "published": 1796962928,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797030087,
-   "id": "88d8a8f4df792a79",
-   "score": 0.918,
-   "words": [
-    "gains",
-    "rebound",
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8db68186b9fcdea6": {
    "title": "Bitcoin Miners’ Revenue Hits Historic Low: Where Could Selling Pressure Come From? - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDZ3MXRGSXhDYm1EUkpXVTEzMEJoZ1JBVUp5YVB2SHY4UHcxWUpvUEpGRFMxNTFiRzZrMUpKNEJkU29PVF9qaFJDdUFvbFVpNmo5emF4SWVHNHlOelJ2aU9oMXQ0dkxqcXQxcXktWTdZUGs5WHM3UkJmcl9JYVNJb3FtSkdhenpFalI1ajh4ejV6RktBc05nYVF1UlVVQlhsZWtPMU1KNnducUhveGVjaDBMaXNXNFByZEE?oc=5",
@@ -28708,7 +28664,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "1eaae0f321c1d3e5": {
    "title": "Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’ - Yahoo Finance",
@@ -34959,7 +34915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e31d96139a225ded": {
    "title": "Binance Exchange Review 2026: Fees, Features and Security - TradingView",
@@ -35203,7 +35159,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "17857424f1d6cc41": {
    "title": "ZENTRA Liquidity Vault Engine Targets Deeper Canton Network Liquidity - CoinGabbar",
@@ -35679,7 +35635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c42cee83f8d5d671": {
    "title": "Cardano price Today at 8:15 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -35698,7 +35654,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "0004e31e4558f086": {
    "title": "Whale 0xDEd1 Sells 300,001 LINK, Sparking Market Interest - Coinfomania",
@@ -38000,7 +37956,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "dfef513dcc07003a": {
    "title": "Solana community project aims to keep Punch story alive, Kate Miller says - Traders Union",
@@ -38112,7 +38068,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ba5fc89aedd59ada": {
    "title": "Cardano Foundation Paper on DRep Rewards Accepted at 2027 Conference - www.tokenpost.com",
@@ -39920,7 +39876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "dca6abbf77ee27d5": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
@@ -40720,7 +40676,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c81c40ecd1d5b5b9": {
    "title": "Hoskinson Says IOG Will Disclose Its Stakes. Cardano’s Treasury Vote Still Cannot See Them. - Howl.Link",
@@ -47619,7 +47575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "badb0cdcac409e7c": {
    "title": "An attacker exploited Hylo on Solana, wiping ou... - Pluang",
@@ -50582,7 +50538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "8a2e2ca7b4166145": {
    "title": "Ohio House lawmakers advance crypto ATM regulations - WKYC",
@@ -50920,7 +50876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "9875edabd6405cfa": {
    "title": "NVIDIA Offers Additional Stock to Employees After Price Plunge - 조선일보",
@@ -50937,6 +50893,45 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cef7c4af063e6aed": {
+   "title": "Dogecoin price Today at 10:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LN3A2b2hZaEVqVXhoa2VldkRJb2J5OW9EUzRfQzY3UmViLUs1SkFnUF96bFJiQVRRX3hpTTJGaE9kMHI3TEVZSEhwcHdUb1pqS20zLUlKUXpVVFpMVmIxMmdEYVhJV3hnYWUtd04zd1hwdFR1SkdF?oc=5",
+   "summary": "Dogecoin price Today at 10:15 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1797131494,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797136272,
+   "id": "cef7c4af063e6aed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "136d2025156b40fb": {
+   "title": "Hawkish Fed vs Dovish Warsh - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LWFctZG1DV1FHdU5DbHBOWlhldnRpSjhkamVKb2VHN0pHbm1NUXI1NVZLVkhCY2FIMGVNa0VoQldXN1ptVTFvX3VhRURsYnJnQ0RHVGFmMmVHdXQxU0pDcmVMYXlqU0pJb1gyZ1BPbU9tdVVBYkxCLU43SzY?oc=5",
+   "summary": "Hawkish Fed vs Dovish Warsh BusinessToday Malaysia",
+   "published": 1797135734,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797136272,
+   "id": "136d2025156b40fb",
+   "score": 0.0,
+   "words": [
+    "dovish",
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
