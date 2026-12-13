@@ -1,118 +1,5 @@
 {
  "articles": {
-  "946d1f1c4f0b03dd": {
-   "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-   "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-   "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-   "published": 1797021780,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797022287,
-   "id": "946d1f1c4f0b03dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "02574a9c6842a539": {
-   "title": "Ethereum’s rebound faces key resistance as daily downtrend holds - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DZ2twZGJMUlBpcFVKT0JHMzRBV2lXVklFdnBSMVBnLTRYcUtwbkc3OU04aDhPWlVRLWVnWWo2YXIwV3BheGZZbGg3a3d6Vzg1TC1hdVlSRVI0dw?oc=5",
-   "summary": "Ethereum’s rebound faces key resistance as daily downtrend holds Cryptonews.net",
-   "published": 1797021857,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797022287,
-   "id": "02574a9c6842a539",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d9bd499e5d4e0163": {
-   "title": "Solana’s rebound faces a $58.96 resistance test as trend stays bearish - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aU293ZjdONlBWcHBNOEZPem5XRFBrbzJzS3BSZDdfWGdhUmU5emRMeWQ1dzh3TEdxaTFMb1c2eDJBX01zcXNXTlNVVXZaTlJZNGh0NkZJUXhxVXM?oc=5",
-   "summary": "Solana’s rebound faces a $58.96 resistance test as trend stays bearish Cryptonews.net",
-   "published": 1797021903,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797022287,
-   "id": "d9bd499e5d4e0163",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebound"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "541b4f3928faefc6": {
-   "title": "Cardano (ADA) Validators at 2,060, 6th on Chainspect Nakamoto Ranking - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zVXJZUVdOZ2VlSDlXcTVDeHRUUXM5VXlZdHpIdzFhNl9EXzZBVUR2aTFWYVhqS3A0dzRxM00tbGpjSFdKcTlCYy1ZUEVlME5WeFlUNUR0THRsZw?oc=5",
-   "summary": "Cardano (ADA) Validators at 2,060, 6th on Chainspect Nakamoto Ranking Cryptonews.net",
-   "published": 1797021945,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797022287,
-   "id": "541b4f3928faefc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8600a4558d347a97": {
-   "title": "Crypto Brief - Lowenstein Crypto Newsletter - December 10, 2026 - JD Supra",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjaEFOVEJkQlJMRFBFZHNBYzhCWE52dnZTRHpZektsOTJuX1puU3o1UmlsY3VBNUMtYWxoTnZwS2xXcWlMZ1ItSmtqcHNRX1N2aHJHSjZDeXh4V0tycERqWld2ZTZ6ZkxDWlRlV2h1VXhweDY4NVdZTFd3VDlDUQ?oc=5",
-   "summary": "Crypto Brief - Lowenstein Crypto Newsletter - December 10, 2026 JD Supra",
-   "published": 1797022138,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797022287,
-   "id": "8600a4558d347a97",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab2be349d18d6f17": {
-   "title": "Fed supports rate increase to end year - Springfield Business Journal",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uYV9RcThTdW83UlBzd1B4NG9yX3RrekIzVE5sU2xYbnRkUk80X0o5VGtrRExjcWl4d2NIRjJhWVBEVlFMN095Sjd0QVV6blVoUEtzNlNTVWF0X1pJaGFtWGFocXRfNndjVjhzY0FrZXlPUmdqdFBJ?oc=5",
-   "summary": "Fed supports rate increase to end year Springfield Business Journal",
-   "published": 1797021746,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797022287,
-   "id": "ab2be349d18d6f17",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "574cdf18127cbf5c": {
    "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
    "link": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
@@ -204,46 +91,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cd059ff10e40991e": {
-   "title": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnpKc3N2cUZjVEtSdTYwdDg3Z2twYTc5MmJ1ZkJIUWhYdXZmeWkyQmlBVHJ2cnJFZHU0X2xNY3FYUkd6SV9IVU9jOUxMMURWOUNEUnY4bUFseDBRdThNd1BPc3puR3JiUXhqX2pxTDZtRzdkQjVZUmh3c1EtOUtXYXB0Mk1Qc3NITXhwSklHRDZWMjdZeHEtdUpERHVTYUIzZlY0RnF1Q0cwTnJuOW9BM3RKQmxvTHNxRThtY0lMeEg4aHA2cWtvbGlLNmhscHF0VHhjYmxCVQ?oc=5",
-   "summary": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. The Motley Fool",
-   "published": 1797022013,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "cd059ff10e40991e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d13793dfa343956a": {
-   "title": "Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGNjcG5NSUtZVWhleXhmR1dpcnRqT2RnUWVubkNTMTdWNkRjNUk2bG5nSWNva3cwZ2ZuclpVMldWY3hNVlEzRDdfRnVxcjdJclFhbF9lclJuQTc0Z1NRQ1NpZjRkNVVGTlBvWk43OGtnaE5EN0NMTUhQMVdSWTJtYndhdUJ3a01RRlUwSWpJblhoMi1Qa3FMbGxCbERwZE0?oc=5",
-   "summary": "Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half The Defiant",
-   "published": 1797021981,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "d13793dfa343956a",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7619c31c96617a0f": {
    "title": "Litecoin fell 3.67% in an hour to $39.07, despi... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONS1qbC1aTWJZSjFwZ0tuOE1QcGtoaHAwZGJDY084dTlYSE9vT095MWFsMTk0QW9LamVsYlFFbHRNQWVjQjZiempXa3ZFVGtjNFY5M0hqS1FJRnRBZzdfZEZuLVJ5cU9jMjFLckdKWUNsMFNnYW1na0hicnNYeUQ3ZnJpZGVJMTRLY3doanhJcjR3OHJuenNGc0FR?oc=5",
@@ -279,25 +126,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cef088b5234fd47f": {
-   "title": "More selling in bitcoin and crypto stocks - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjJyNVNiRHM0R3Jta2pMeHlyNUJEa1BoaVIyUTFjWnRQdlMxTHhUQlBPZmI0UGliRmNXZlRjQ2ROWnF0YnU1RmtnZUdmQWxDMlk2dUxLNk5iUlM2aGMxRWNsdVdBX0FYVVZ6QkJrOTUxaGhsUUJyR041YlhfX3JzaUtMMXhXWG5QcG4ycA?oc=5",
-   "summary": "More selling in bitcoin and crypto stocks CNBC",
-   "published": 1797022166,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797023467,
-   "id": "cef088b5234fd47f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1124,25 +952,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5514d86b939ef475": {
-   "title": "Bitcoin's bear market is brutal, but one major technical pattern is still intact. - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDA3aEZzenp2M1d1aUJPUW5qck4waHNQSnNSdWktMHkxV2lCN1JYZzVGTEZBaVFUWnBvcnJnMWIwSTZURUhDU084Mm5hR1JRV0NSMnJzQjJJZUpnNUIwMmNqNmVySkhQWDNBQ3k1M1BLRDhqQndVdGVIRHFPeUltdHFXaWFwQXYzVUhNTldMRjFtZlo4cHRLNUdXX0FjSnpfd0s2QXhhLWlKRFY0bEVISExWY1Z2Q01HMGRlUm9R?oc=5",
-   "summary": "Bitcoin's bear market is brutal, but one major technical pattern is still intact. investingLive",
-   "published": 1797022140,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797027060,
-   "id": "5514d86b939ef475",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4b4ff699defecbe7": {
    "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3V3dXQ4T3BWazRzbWhseFNvWTRuSGJmR1V4NmNLMjJCdjZaaUcyU2dra3ljT1BjcXNqNU9lM3RDdzhmeWJzTUFObkY5blZLa1FVWTFjZkdCUEhpUG9pQ2d3aXdudkhZbFZXSHo0WlU4U1hINjBDR25JWlpITXd5SnlXdDZ2Tko5U2wzNW5fRjBlcXpSTURwa3p2NGJaVGZSV0E1NQ?oc=5",
@@ -1750,25 +1559,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4bf0090288b8ff7e": {
-   "title": "Why Don't Central Banks Simply Buy XRP for International Payments? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHMkxNQTlZS0l2X241YlVGMUdCaFVaLUZsZFNIQVlkeXVFYlB3WlR3YVgtSzBfNEg2NGt1R0tUajRVbmc3OFdlNXBPSWZhdHRjeEFQbnVXTlpqZw?oc=5",
-   "summary": "Why Don't Central Banks Simply Buy XRP for International Payments? Cryptonews.net",
-   "published": 1797021946,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797031265,
-   "id": "4bf0090288b8ff7e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -6250,25 +6040,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "da9f64b432709ab5": {
-   "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jMWl0RkJpMXVlakt4b2JSOVUxMURvQWJaaFhWS2h3MXhFZ3p2cm9HdGJNRzd5Nm1pVGtNbzFKN2FXVVhiNDRtMEhWVktTVHZxRnZ6b0l6U0hFUQ?oc=5",
-   "summary": "Cardano Weighs 520 Million ADA Treasury Cap for 2027 Cryptonews.net",
-   "published": 1797021946,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797062488,
-   "id": "da9f64b432709ab5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "088254adffb91386": {
    "title": "Ethena Pay Integrates MoonPay for Seamless Bank Transfers - Crypto Economy",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDhOeGIzUW9hMExEbmVFR1pSMnZwaWNsNlY5UmlzVDI3SHZYZW83MDBnS3E0ZjBSd3BUWjlLREdmNW9Wcy1WZ3FzVGdQRlZQY0JqVzBxR2VFdVdzal9XWHVnbHpmeUxlU2c4ZHpkOWFmbVItbWhERE1la1BlVWtvbDBJM3FZMHQzbkRwblNR?oc=5",
@@ -9572,25 +9343,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7bdbd0677fd5efc6": {
-   "title": "100 richest XRP accounts control nearly one-third of all XRP - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VeFZjYjZ4TUU3Y3NQd25ReU1ab2xCY1ozNHlGZzJLc3ozNnlEZXBGaXZjNUJ3UkRtT0VRQkw5YjE1SDVreWVManlnU3J3YmpEM0U4cDBNYkpLdw?oc=5",
-   "summary": "100 richest XRP accounts control nearly one-third of all XRP Cryptonews.net",
-   "published": 1797021947,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797072659,
-   "id": "7bdbd0677fd5efc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a6b927229fa6c5e7": {
    "title": "1 SPCX8F to BNB - SPCX8F to Binance Coin Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVczNfNkp6Zy1nd2RpbTl0blQ3WW14MFUxTU03TTVBWm9JVUJNdllzNENJUjlOQXIxOXRFYlVNbE9pQTctOGNGRUhkdWRPX09nWUVsYk1ZU2t2UjNETHc?oc=5",
@@ -9679,25 +9431,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "5dfa15e222a9f432": {
-   "title": "Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRkVPRHJ5U2VBRThGakdCSEI2a0drSnRrNWZrRjVXcHdydUdfQ1BKZkVVV29zYkpTTzN4bTlmSUZ0d2RrenBwZmZhU0lkaDV5OE5PZGVtSENSLV9na0t5aS0zS0Q3bHpfZXMySm9TRFhQTWxWVC1OSlNQWUE0aTlSaHVlUDFwblhWT2tWTzFvWDRlSTBpS2tBczdneWlMMUdzb0RjM1JLeDRuNy16ck83VnhfTWZFVVFnUFhkUGxSSk83N1RPc0dzQ05aeEZQcWg4MWc2Sks5TzkxT1ZQYXoxc1Vidw?oc=5",
-   "summary": "Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move Yahoo Finance",
-   "published": 1797021688,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797073294,
-   "id": "5dfa15e222a9f432",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "6c909378912bda6a": {
@@ -20842,7 +20575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c517f6f4ef8af0dd": {
    "title": "Bitcoin in the AI age: How real is the attack vector? - Investing.com",
@@ -22062,7 +21795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "18ecee331b87e0a9": {
    "title": "Bitcoin’s Sleeping Whales Stir as 2011 and 2013 Wallets Move $26M - Cryptonews.net",
@@ -33903,7 +33636,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ba8b2b01d76ffeb8": {
    "title": "Fed Gov. Christopher Waller Questions DeFi’s Intermediary-Free Promise - www.tokenpost.com",
@@ -34266,7 +33999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0cb200d036fa5c68": {
    "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Nasdaq",
@@ -34698,7 +34431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7b2de51f2a9ba59a": {
    "title": "Bitcoin Developer Warns of Private Key Hack Risk by 2027 - ForkLog",
@@ -37396,7 +37129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "168844a5cdc5e2ed": {
    "title": "How a Bitcoin ETF can record an inflow without a new market purchase - CryptoSlate",
@@ -37870,7 +37603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8ee69c621dd6d9a9": {
    "title": "Upcoming Crypto Listings: Which 10 Projects Could Still List by 2027? - CoinGabbar",
@@ -43164,7 +42897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "487be371122b43dc": {
    "title": "Dogecoin price on Dec 13, 2026 at 12pm EST Prediction Market - Robinhood",
@@ -45845,6 +45578,81 @@
    "kind": "trhy",
    "first_seen": 1797194461,
    "id": "7bc217db5f36e109",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba131519761a5877": {
+   "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRDlzODJPWTNPRHljZ2ZmX3NGUzY3c3JrVm5uYkpYSjczUUFrQjNXZURlYk9GMkxmaE1ZZ0JsSlJlbWZ1cU1TN25mc0pGWl9tVnUtVWtFdzQzbUcydmNLMG44d25kT01PdE9zei1rQlF4LXNfOEFCdkozcUoxMkZiNUt3VmFBb0g2Z29tYmlYRWZDNWNMYkgzNS1hTUFleHZjeHl3SkpR?oc=5",
+   "summary": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out FOREX.com",
+   "published": 1797182458,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797195069,
+   "id": "ba131519761a5877",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7c5e99e2ddf765d6": {
+   "title": "Reflect freezes eHYUSD withdrawals after the Hylo exploit cuts its value by 78% - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGNlX2tVMlFkaHJNaGUyaDVmRnhlemlVSXMzZUVYbjVOd0s0dmpRNno0SGtQeml3aXhXa3l2WlQ5WXFvbmRlb1ZraVVPMExUdWJITEFhWTFuYVNFOFd3NVFFU01MLXIyWTluaG1oNDQzb0pCeFFLX2VBc0hYUjFiSVVIbWpBTWI5VUdGWWgtWmd4NjBKQVEtZ2lXV3pHQVlxMGo3R0JETGhsQQ?oc=5",
+   "summary": "Reflect freezes eHYUSD withdrawals after the Hylo exploit cuts its value by 78% Startup Fortune",
+   "published": 1797194791,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797195069,
+   "id": "7c5e99e2ddf765d6",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f0593109d1efd9b0": {
+   "title": "Convert 10 LTC (Litecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZThyb244MmRFVjF5NG9VaHhSaGtXRzB1YXlyUlJ6QUdEeGVZVHhELTV3VUNtdmxILTRXWm1uM0xXbFBqTHpCendlX1prdWxEZ29zMjhvRzJQWG8?oc=5",
+   "summary": "Convert 10 LTC (Litecoin) to USD (United States Dollar) Bybit",
+   "published": 1797120000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797195069,
+   "id": "f0593109d1efd9b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "45226ac297506fc0": {
+   "title": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0xjVVNralNXTjdhcWxMLUxyUW05S2lheFdVOXFnLUg2c3JaMWFzeVcyOVgwQUtLeUdBcmlSMm1TOThEQk5WQTd0cWlqUWpLWk1IX0JPVnlVb3VqV0JGanZJUzMwRmp2NnoxaXktbmdtY2FiMkdqMm9PVXI5OElRaGdiRHlyM2xXSmgzdmc0N0RBZE0yQkFuS1BiVUtYOFFUQnhxZzJHUmJzeUhUUFFHNnZ2N0dQcnVObS0tSGFzRkN3djVmbTg3U3lJVjY3SUZOVVE?oc=5",
+   "summary": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right? TIKR.com",
+   "published": 1797194651,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797195069,
+   "id": "45226ac297506fc0",
    "score": 0.0,
    "words": [],
    "coins": [],
