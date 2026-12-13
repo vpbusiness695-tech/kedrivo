@@ -1,117 +1,5 @@
 {
  "articles": {
-  "e04a460027524415": {
-   "title": "US lawmaker moves to block CFTC’s prediction market framework",
-   "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
-   "published": 1797025945,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797026498,
-   "id": "e04a460027524415",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3dc9c01f27faeaf5": {
-   "title": "Ethereum Foundation Targets Q1 2027 for Hegotá Quantum-Resistant Upgrade - FF News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZTU2ODV2d182RWN4X0syenZwNzVGYk5lU2RDVFNWZWl4RGZ3amN4Yy1QMXFJRnBNUlVmbmRIMGMzWGpFTVh6TGstODhNOGFjRy0tOXc1VTRFdVRveWc2UVhWY2VEdVlCSzlLRGstTC1OeE5pZndfV2tkYzNVbEtZMmxiRDFWMnY4Njl1Z1c3V3pXVXhZdGFfdzdCUlhsYUl6YTNjZUc0OA?oc=5",
-   "summary": "Ethereum Foundation Targets Q1 2027 for Hegotá Quantum-Resistant Upgrade FF News",
-   "published": 1797025831,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797026498,
-   "id": "3dc9c01f27faeaf5",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "56c19a4d4002d58d": {
-   "title": "Fed's rate hike just made your holiday shopping more expensive - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYzVuSU90WmQyWGpibWpKa25IdThfa0w5WnN4MnFZUmRiZ3NZMXFISEQxYlFkUDhjNlVnMXZEMTNaYmtxLTloWEI1UDM4VGFxYVdLZ2xnOW0tVk1udDcwUEtRbnFKeS1CakFXa19FVEl4a2lWYkdDbEYyQkZQLS1zTVR0MVp1bGlSdkFmR0tVSk8yYzFKbjRpVGd3cGtyMUdoaFFoRVg2aHo2ZkR6YUFPaHlIbE5WWW9IUkdmVDR4NjZTbkVpbHdFV1hhRWkzTG96SFVpMEVXdw?oc=5",
-   "summary": "Fed's rate hike just made your holiday shopping more expensive Yahoo Finance",
-   "published": 1797026033,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797026498,
-   "id": "56c19a4d4002d58d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "a8c7c4df0c026ea9": {
-   "title": "US Fed’s Lisa Cook says two or three more interest rate hikes needed to bring inflation down | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPV0hjRmtlRU9OUTlVZXlBeDB1ZTM5b2hlQmExYWRub1ZBbktCc1NUUGJUNmFBNjZWalVvc0lqN3ZlRG9KXy1yQnQyTm5DM2JvN3RGVVUtVnhkcXdHQzVtT19YTy1SOVdGempuRzJCWGwxaWRoYi10bFBMenJJeVZwM0JuTVN6R2FZZnBPUURfLWVaYTVjQ2tLZGxGeTJfUmUzNmJjRUdEdF9FZUxPQngzVWpHYkV6RU1FcmRWa25PRi1qTlVOMHZrMWVpV2x2Z3duRlJlRjZTbjRFRFRIdGlzNXlMN2VYenRyV3dqdXl4b1NRTmFfQ1HSAfsBQVVfeXFMT2pLT3l2YmprNjlFaldKRG9LX0lNNlFSeXhEcTlRRGJDUktKZHBsZWVGbVByS3pQS2VZdm5HWENzQjU4cGpiT1IxbVhmMTFhQlJ6N1hCZE9SU0tvNDBXbXNyZXo2aTdHeDBvbE1PZmM2aW5iNGpDU1l2RkJSMnZKVmdJbWhFS0JvbWcwWW1qTHpITUFRX3JEcGJleTZNUGswa3pQaHZldWMxNmNTSnJaS3Q3UkVxaDZ5eXNBV0U4MjBPRnp2U3dZbkNoZlNxc0s3SFZOVjd6aWZaMFZIWGNjTW5rM3dQc1J5WlNDUXVUNjE2dVdBWlJnanJLVms?oc=5",
-   "summary": "US Fed’s Lisa Cook says two or three more interest rate hikes needed to bring inflation down | Hindustan Times Hindustan Times",
-   "published": 1797025785,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797026498,
-   "id": "a8c7c4df0c026ea9",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c456cbf7111064b3": {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-   "published": 1797026400,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797027060,
-   "id": "c456cbf7111064b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b4ff699defecbe7": {
-   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3V3dXQ4T3BWazRzbWhseFNvWTRuSGJmR1V4NmNLMjJCdjZaaUcyU2dra3ljT1BjcXNqNU9lM3RDdzhmeWJzTUFObkY5blZLa1FVWTFjZkdCUEhpUG9pQ2d3aXdudkhZbFZXSHo0WlU4U1hINjBDR25JWlpITXd5SnlXdDZ2Tko5U2wzNW5fRjBlcXpSTURwa3p2NGJaVGZSV0E1NQ?oc=5",
-   "summary": "Could Nvidia Stock Fall Below $100 Before the End of 2026? The Motley Fool",
-   "published": 1797026402,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797027060,
-   "id": "4b4ff699defecbe7",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "5659af720e3978a6": {
    "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
    "link": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/",
@@ -15886,23 +15774,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "945f6a4c5b4efc56": {
-   "title": "Ticker: Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzlwVkdUenltczdDUHVkVzVPSVBEZHhEczNKdHdQODExd2FvMmIySWRZaDE5SlhVNmlVVFVCRWFrQ1phSHJUdFdVZmMxS2oxdnlBR1U2R2pZWUMtMUhDbmZtWDFqaVZTMXRQRnJHdUNyMHVuVkpISnU4Yks4dWd2eElzZVJIeWFTd0FGUUdlMm1JdFBZb2MydHAwcGUyNGcyMVp6bVQtZE9jMWt6bUl1ZVBkMzRrbVdGQ09CQ0ljS2p1c0lWdUpzRHF5UlZhQQ?oc=5",
-   "summary": "Ticker: Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone Boston Herald",
-   "published": 1797025788,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797097262,
-   "id": "945f6a4c5b4efc56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "64eba8e2935a1efa": {
    "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - www.stonex.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2lfVWJhSXk1dEwzOTVLOTFjeWsxNVhqQmE4T3Etc2xad1Q0WXM5MWJWNzJzRG9SYnBHR2VZcWhaal9MMTBBWlowTFphVWFybHNGWGVaWThRWkpRSE5ZTUE0OFlkaXhPYm9IOGYtQjVfSUtmNmd2SGhLUnJqRUR6VHNUR2xQYmExeFBTZmJfQkdUM0RYdmt2OVlTYVZNVzRlalN0Yk5rdWUzYS13aFdRV19DRHQ2UDNo?oc=5",
@@ -16939,25 +16810,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a86c86ad8c4f1a86": {
-   "title": "Why Is Bitcoin Rallying When the Fed Is About to Raise Rates? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00dG50RlpLOVRxV252UzBqdHYtc1pUNFNmWXEweEtlbTVtUzRuZ0VrSDFVODJpWUFNS2tyUTQ5ZXRfRjktT0U4LWZsNHZhUVQ5QlU4QU1ZM1hnS25IbWdCVGpiUlZ5eWJN?oc=5",
-   "summary": "Why Is Bitcoin Rallying When the Fed Is About to Raise Rates? BeInCrypto",
-   "published": 1797026400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797100270,
-   "id": "a86c86ad8c4f1a86",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -22083,7 +21935,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "81726246a5bb73d3": {
    "title": "Solana Foundation Sets March 31 Deadline for Quantum Protections - Briefs Finance",
@@ -42702,7 +42554,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ab91a93c9db85da1": {
    "title": "Fed raises rates, projects two additional hikes in 2027 - Fairbanks Daily News-Miner",
@@ -45377,6 +45229,25 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "967d2f78df9e9968": {
+   "title": "$31 Million in Bitcoin Moved From Rare Physical Casascius Coins as Quantum Threat Draws Scrutiny - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SMDcxNG13d01GQXJfVEw2NE9qUGRKWVR6TmI5blIzZ0ZrUG9IelNYQXFWRWlqV1hPb2VLZ09hMW9BZXljMmVjdFA4WXg0Y2VzYVZUaA?oc=5",
+   "summary": "$31 Million in Bitcoin Moved From Rare Physical Casascius Coins as Quantum Threat Draws Scrutiny bloomingbit",
+   "published": 1797198705,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797199282,
+   "id": "967d2f78df9e9968",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
