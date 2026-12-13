@@ -1,41 +1,5 @@
 {
  "articles": {
-  "379364a6caa37086": {
-   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-   "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-   "published": 1797031200,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797031265,
-   "id": "379364a6caa37086",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dbd7d4cb8e801d8f": {
-   "title": "Could AI change the future of Bitcoin? Recent breakthroughs in AI are raising concerns whether AI will threaten encryption systems. While federal officials say there's no immediate threat, the concerns are adding to the uncertainty surrounding Bitcoin's recent s - LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHVrR3ZQeHNDc1VpZC1ROTJ5YTdObWFIOHFsUGFaS2tVWU15czJfbktxaV9HMmdXVU4wVWdOcHJTdE13WTdrUlg0MUtTQjFGVzRqVFFxZWFhSEx6VzBjZjY1ejZoczI2REVuZUhuRnpNUFltaUJIbDNtM3poaEUtRWVaMkZtZjMxWVFRNkRBMHBlQmVGSHJPX3RxTkV4R1RUYWZTdVpvWHpZaWt1bExBUUxadjF3WWwyOHByaTVIeUx6Mnc?oc=5",
-   "summary": "Could AI change the future of Bitcoin? Recent breakthroughs in AI are raising concerns whether AI will threaten encryption systems. While federal officials say there's no immediate threat, the concerns are adding to the uncertainty surrounding Bitcoin's recent s LinkedIn",
-   "published": 1797031228,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797031873,
-   "id": "dbd7d4cb8e801d8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "51f497217056f8d4": {
    "title": "Litecoin Bulls Take Control: LTC Rally Triggers $1.19M in Short Liquidations - Crypto Economy",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Q5anFwaU9zd3JNMGNGMHBSalFmdi1QeW1CMGZoZkhVeENIa1BqbE50M0ZMd2NsS1VXbzhTUl8yUkI0Um42MnRHaUxqbl9NX3I5UUg0ck5lNk9hT2Q4UEw3bG1CTEFKUWJGNF9mTWtHdFVzdndlazJKUVg1eVF1b2JuOFFfOFpYbjZfSllPVmJ3cUdjTndUVXViVWhqTDN6bzVObA?oc=5",
@@ -231,27 +195,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "dd7221cfbc52bf3f": {
-   "title": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent - 디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnRKZlZKdGZmenZONkhBYVYzaU12UklydnlQSFhfdVV5ZDJyUXpEYnh3b3RIUF95UXlWRklYM0tBajJUZEtvMlZXbDZnajJjWkthZzNDSDY0SGdtX2diRVk0andtT0VYX1RlNjBSWWQ3RE4yTkNjb1NpWUNieFFrM1BfaTdHZUsyU1VDNnBNRnR6SGktMi0yaU94WE1MUGZDdnVJ?oc=5",
-   "summary": "SBI Holdings' stake in XRP-holding firm Evernorth down 57 percent 디지털투데이",
-   "published": 1797031196,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797034259,
-   "id": "dd7221cfbc52bf3f",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8a0c399c0b3448b6": {
    "title": "Litecoin Whales Grow Despite LTC Price Crashing Since November - Coinpedia",
@@ -566,40 +509,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6e9723379e6da9d6": {
-   "title": "Weekly Wreckoning in 7 minutes: - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHdLejZoT3psNDFkSktQM2RKcnhsU25TbWVqOWw3a0xJSmFFZ2J0X09LNGVlOWw4VXEtc3ljeHctUkFnOFZ4ekZVZ2d5NzRxaVlCS2RJUHNSR2hNekhHM1p4QnRQUS1wTHNUak5ON3RKR0VmN2lVRGx3SHlOSkNxalluTm8xMXpURFoyQXZCOUFIQUZjaXppenJtaUJDUk84QjhFQjVOS0Z5UlhYQk1j?oc=5",
-   "summary": "Weekly Wreckoning in 7 minutes: Moomoo",
-   "published": 1797031104,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797037286,
-   "id": "6e9723379e6da9d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b9fcb1f8b7a82ce8": {
-   "title": "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmtWa3l5NnlKUmdxbEl4SzlMb3lEclJXQndwRTM3X3B2djJ0UUVZcHBiYkVKRlpxNnpfWGZ5VUlWV0ZzelR3VjAtSjJJZHJGWEFuMERaTlF2OWl2YXlaNnRQUGxOMTlXQXZlTHpGOGRzaGlNV2U2QXZfTTZ0dW1TVmRaTERNVXBTajREd05CM1ZpNkFRa1ZMZWJsTlVYSmxUTHl3SG5n?oc=5",
-   "summary": "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute CryptoRank",
-   "published": 1797031055,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797037286,
-   "id": "b9fcb1f8b7a82ce8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f74834fda3c6a919": {
    "title": "Trezor: Bitcoin Finally has Quantum Proposals but the Real Fight is Over Satoshi's Coins - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdXhzV2lDNUszWXI0S085bXJlcHViaUVLZUZrN3JEbkNReDI1Q1Zsb1gyTDN4QmJfV3FWby1KSVpkdndwci1hd2R5b0FtRlR3YVlYTTEzM0U0QjZWblZkUDAtM0RuQ1B4SWg0bVYxZzViQWJFTXJtVG82STl6Y0R0RnNqMEFzaF9KTS03dGt3ZEwtMDIxMDBMU05wVmRRTzNUbWx3aTNQMzA3aXMteG9Vcm1RdEwteTNnRkVQd25RZklydnRt?oc=5",
@@ -656,27 +565,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "ae33724cc8952eb4": {
-   "title": "3 Reasons Why Chainlink Could Rally By 40% - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb3ZUUmxaS1c2aFpTVFRZVzItSWJXNk9JSkdjYkRHZzdkd1RKeWp1M094dVp4eHFQSU5kM0ZFa0F1WWFzMmJYZ045eUlWOG9wRVJ6aVZIVkpDX0J4elNPczZIc2VHQlhvYzRUTmJmWXY0R1EwN0FyVGw4QVFpbnYydEJnTmJrUQ?oc=5",
-   "summary": "3 Reasons Why Chainlink Could Rally By 40% CryptoRank",
-   "published": 1797031056,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797037854,
-   "id": "ae33724cc8952eb4",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "01fe0d5e447ea302": {
    "title": "Litecoin rose 13% Friday as wallets holding 1,0... - Pluang",
@@ -1393,25 +1281,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "848fb6747f88e4ab": {
-   "title": "Important Ripple News and XRP Price Update: December 11 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNblB5X2dYc0w5LS1YcWpRYk0yTUZaOFItZ3ptWVRTSXZhd1dscmFkT19sUmk2M0Mwb0pQLUY5ckd0T01ycnhmMTdvRmVNSTFrWXZTMGlST0lvX29wUGx1ODBxSjlFSEVxUVQycktnaWJlMnYyUGhzbDZjQ3o5WExfYkYtSlpSQlJfZmRZelAwMEhCQzVjSDZ3?oc=5",
-   "summary": "Important Ripple News and XRP Price Update: December 11 CryptoRank",
-   "published": 1797031056,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797043854,
-   "id": "848fb6747f88e4ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -7356,26 +7225,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "ecb0855247c50ebd": {
-   "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGFLNlVtdHJqYjZnOF9vWGFFaWZmZWlmMzNMSDk0Yng0NTV6bHJfUFRaN2FkOXlBSElfejNQSWx0Yzg4bWlhcnk1LVB5YzhwdC0xZ01ZZktIMzlmRTBMVGUxbTFJQXdxTGZWWWVZV0tHdnB6dHRHTXFzMEVkeFdyYkx5ZklpY3NzLWgtZFJQR3h1TVNkbzZicXExSnJaZlNHNmYyT2JLTWlfRUt5Y1JCZ0FXYkZLM0o1RmJuOFFINFhLYWNmcXl2S3M1b3h6UmxFa3dBXzBFcy0xZWZtNkpORlZpQjQ2Z3BKY1o4VDI5WlN6WHE4dFE?oc=5",
-   "summary": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages Stocktwits",
-   "published": 1797030717,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797073294,
-   "id": "ecb0855247c50ebd",
-   "score": -0.978,
-   "words": [
-    "rate hike",
-    "slump"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "0a1ef4ec16cd65af": {
@@ -17864,27 +17713,6 @@
    "big": false,
    "cluster_size": 40
   },
-  "c4e445b9f8cebc5e": {
-   "title": "Solana Price Prediction: Can SOL Rebound Toward $295? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWd5OEtDWjlMZGdSRXBBX1REOTBNekQ3WlBxNXBLcW1VeHU0WkhXdHRmNlpJVm0zdG1JX0RRWTlqcl9QSkFCVzZJald0NEttcnYycVFIUTNmcmR3amw5MTVTTGhVa0F4MERfMWFTdGFyMjFaVWtoMERBZ1lQNkFXNi0yVWJPd2t5VUNwdWVVeTlkQQ?oc=5",
-   "summary": "Solana Price Prediction: Can SOL Rebound Toward $295? CryptoRank",
-   "published": 1797031056,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797108058,
-   "id": "c4e445b9f8cebc5e",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5678811ca62c2165": {
    "title": "Ethena Pay adds MoonPay bank transfers for USDe on Avalanche; AVAX rises about 6% over seven days. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVm9uMkc3UWN1aC1rMTAzMEdocUhWU0d0bkVab25JbVBfdjRRSU1lNmdSZWxIaUwxeHdEZFpPOGlfWld3bEtSTmpOb0k3QXdvYVNKaEdSTmFwRzlmTFgzU2p0dFNscFRwNVFBZUdMMDd6M291TVcwdjJDcXN3M19INW9SQU1nemR0RlVCRQ?oc=5",
@@ -19332,23 +19160,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "766f99eda1bf8daa": {
-   "title": "Fed’s Goolsbee sees risk that officials are behind on inflation - Crain's Chicago Business",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTWZYLVItZGw1emdLYTlTdVJEb1ZtWWtDZm0ta080SmtyaHBkcFUxQWdzTUl5Q1JQVmljdFpfR0VKbnVqT1FnX2plaUNXQ0l6ZWljSjEtZ1RVQlRjejJKQmwwQTU5NXh1VG1IZVZBS21XUjQ0VGNWUmRpTy0yTHpGTDNmRHp6RHN2QXY2TUZsQ3hjNFZSQXRhRDIzX3lQMXFENDZTTUln?oc=5",
-   "summary": "Fed’s Goolsbee sees risk that officials are behind on inflation Crain's Chicago Business",
-   "published": 1797030920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797112199,
-   "id": "766f99eda1bf8daa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a7fa0a7fffda5eee": {
    "title": "Debate Grows over Freezing Vulnerable Bitcoin, Including Satoshi's 1.1 Million Coins - Briefs Finance",
@@ -44027,7 +43838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "44666064dc1d0bc1": {
    "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally - BeInCrypto",
@@ -45384,6 +45195,116 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e94c70c3005a043": {
+   "title": "Ledger Signing Bug Fallout: Bitcoin Thefts Rise and $37M in KAS Moves - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzMzcDBHSU4wd3QwaVFOM3J4bUR5ZzNTSHpoY2ItanVweHljS2NrVXJMQURiWU0wTGZaZVJXZjFkTzVVaWxRRHprLU9KbHpFWmNjRC1UR09ySk16aDdFZlQ4M3c4UEtNVGRxb3NSUEV4cGs4VVJVMkFrWjR4OERzNnU4UHNOYkxlRFd0VnlCSGstaXZpdjhsbjdB?oc=5",
+   "summary": "Ledger Signing Bug Fallout: Bitcoin Thefts Rise and $37M in KAS Moves PrimeXBT",
+   "published": 1797202920,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797204061,
+   "id": "3e94c70c3005a043",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf46926e1591dec7": {
+   "title": "XRP Leads Five-Asset Funding Snapshot at 8.0% Annualized - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UQy1pc1BCci03VC11bGVLaG9nWHdnTjNuVVVJd285cTNIM29HUXlOUjl5dlYzanJwTTZXd0o2SXBtRlRlM1k5Z2RVM1JTcFVBV1BnczFhdGNFdw?oc=5",
+   "summary": "XRP Leads Five-Asset Funding Snapshot at 8.0% Annualized www.tokenpost.com",
+   "published": 1797203550,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797204061,
+   "id": "bf46926e1591dec7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "827db6a8dedc378d": {
+   "title": "Convert 0.001 LTC (Litecoin) to UAH (Ukrainian Hryvnia) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQ2N3emlxNzZ2cExXbmdLWXdwdTRCbGVjVDRpZEg5Ylh3UmxHeUNaWGtuczhrc1FYbzdRc2dOcXpta3dSVVNjU1Mya1k4N0hqSGNvUFRRQ3phU250T1RF?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to UAH (Ukrainian Hryvnia) Bybit",
+   "published": 1797120000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797204061,
+   "id": "827db6a8dedc378d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54b5360ba2d60424": {
+   "title": "Bleap vs Xoom 2026: Which One Should You Use? - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90b25QMzdlNWRacDhxMzZ5dDNqaUVKYzVHSzduRFNfcXlSTzB1d0NtVFlKVHdHb3ZaMzB1NWZsS19ERmV6bHN6VXVuRF9KUVd1Y2hQM2RFdw?oc=5",
+   "summary": "Bleap vs Xoom 2026: Which One Should You Use? Bleap",
+   "published": 1797201302,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797204061,
+   "id": "54b5360ba2d60424",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ded81848c91715c": {
+   "title": "What is Tezos (XTZ)? Baking, staking and upgrades explained - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kOFZCQmRaaFhfTlJjQTY2R2NHVVlaSVRVSktZYzB0TWNTUGZwVnRNUUx3cjBWXzg0TW54STVmZ1F2VDNiWWZ1LWQ4RlJzNUt1WVVfSHQ5ZFU?oc=5",
+   "summary": "What is Tezos (XTZ)? Baking, staking and upgrades explained CryptoTicker.io",
+   "published": 1797203820,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797204061,
+   "id": "9ded81848c91715c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c53237168df92671": {
+   "title": "SEC Grants Full Registration To Three Cryptocurrency Exchanges In Nigeria - The Trumpet Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeWpYSFMwOW91UHlBR01VVnFRdEdCdEZ3ZjV5bVBMZ01RSkR1YVVQOUNjWHZFSmpFaGx1bHdrUDM0TWhmOWxMUjV1SmRlVXdHQnZzeFRfaV8yRW9NcERJUkpqcmpMVlR1MEFnUWxzeDdLWkFjcUdLOUh5LVZXY2Z6NktDdTJ4SjdvMktPZXN6REhnUjBwd0otUGRrMm0?oc=5",
+   "summary": "SEC Grants Full Registration To Three Cryptocurrency Exchanges In Nigeria The Trumpet Newspaper",
+   "published": 1797181866,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797204061,
+   "id": "c53237168df92671",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

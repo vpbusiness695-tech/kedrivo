@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797203453,
+   "checked": 1797204061,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.36,
-   "unrealized": 41.55,
-   "last_price": 40.0,
+   "unrealized": 40.81,
+   "last_price": 39.97,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -57,6 +57,62 @@
    },
    "base_risk_usd": 40.52,
    "tp1_ts": 1797138090
+  },
+  {
+   "id": 59,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 47712,
+   "sl": 48032.31196849476,
+   "sl_initial": 48032.31196849476,
+   "tp1": 47231.53204725786,
+   "tp2": 47071.37606301048,
+   "tp": 47071.37606301048,
+   "qty": 0.05126674120974352,
+   "qty_open": 0.05126674120974352,
+   "risk_usd": 19.86,
+   "notional": 2446.04,
+   "entry_ts": 1797204061,
+   "checked": 1797204061,
+   "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.71,
+   "last_price": 47712,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
+   "fees": 1.223019,
+   "slippage": 0.489208,
+   "funding": 0.0,
+   "funding_ts": 1797204061,
+   "trailing": false,
+   "atr": 213.54131232983988,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.86
   }
  ],
  "closed": [
@@ -4714,14 +4770,14 @@
   ],
   [
    1797202882,
-   2027.28
+   2024.83
   ]
  ],
- "next_id": 59,
+ "next_id": 60,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797203453,
-  2027.28
+  1797204061,
+  2024.83
  ]
 }

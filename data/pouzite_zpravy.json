@@ -215,6 +215,14 @@
    "direction": "long",
    "ts": 1797105680,
    "trade_id": 58
+  },
+  {
+   "key": "bitcoin btc long liquidations pass 10 2 billion in q4 2026",
+   "title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1797204061,
+   "trade_id": 59
   }
  ],
  "moje": []

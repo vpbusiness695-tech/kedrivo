@@ -1,6 +1,117 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 110,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 47712,
+   "sl": 48032.31196849476,
+   "sl_initial": 48032.31196849476,
+   "tp1": 47231.53204725786,
+   "tp2": 47071.37606301048,
+   "tp": 47071.37606301048,
+   "qty": 0.05126674120974352,
+   "qty_open": 0.05126674120974352,
+   "risk_usd": 19.86,
+   "notional": 2446.04,
+   "entry_ts": 1797204061,
+   "checked": 1797204061,
+   "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.71,
+   "last_price": 47712,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
+   "fees": 1.223019,
+   "slippage": 0.489208,
+   "funding": 0.0,
+   "funding_ts": 1797204061,
+   "trailing": true,
+   "atr": 213.54131232983988,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.86,
+   "orig": "papir:59"
+  },
+  {
+   "id": 111,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 450.39,
+   "sl": 452.6909881168184,
+   "sl_initial": 452.6909881168184,
+   "tp1": 446.9385178247723,
+   "tp2": 445.7880237663631,
+   "tp": 445.7880237663631,
+   "qty": 7.582510053900928,
+   "qty_open": 7.582510053900928,
+   "risk_usd": 22.24,
+   "notional": 3415.09,
+   "entry_ts": 1797204061,
+   "checked": 1797204061,
+   "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.39,
+   "last_price": 450.39,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap",
+   "fees": 1.707543,
+   "slippage": 0.683017,
+   "funding": 0.0,
+   "funding_ts": 1797204061,
+   "trailing": true,
+   "atr": 1.53399207787896,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.2 ATR"
+    }
+   },
+   "base_risk_usd": 22.24,
+   "orig": "papir_graf:59"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -7907,14 +8018,14 @@
   ],
   [
    1797202882,
-   2199.65
+   2195.55
   ]
  ],
- "next_id": 110,
+ "next_id": 112,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797203453,
-  2199.65
+  1797204061,
+  2195.55
  ]
 }
