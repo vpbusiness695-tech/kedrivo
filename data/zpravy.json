@@ -1,24 +1,5 @@
 {
  "articles": {
-  "7fbd876779708df6": {
-   "title": "Ethereum price prediction: is ETH heading back to its four-year low? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUpWTWJuOVQ1TzRzUjNHZlFsV29iWlpRaERmb0ROQl9wYU1qSWp0U2JqZ3hBZ2s2T1RSbm5ReHlBc3BXOWNRM25CUHhGR1FfTkM0NEpjREtzWHV1Zm9tNTRUbXV4SkZFZFA3WGVrbHg2ZHRJd1JCZmRqbEY1Nll4cTZ6NVV5MVA3SDdLT3JDR3VpTDRrUHBqYTdzT3RHWGZvOHlVaGlfUWM?oc=5",
-   "summary": "Ethereum price prediction: is ETH heading back to its four-year low? Invezz",
-   "published": 1796977343,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796977877,
-   "id": "7fbd876779708df6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "b11637e72e991977": {
    "title": "Aster Sets 1% Daily Fee on Remaining ALP Holdings",
    "link": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
@@ -35,61 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2cc444c05ee18a49": {
-   "title": "NYSE Digital ATS Adds Clear Street for Avalanche Stock Settlement - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43RjJXSUtRM1JHNXVsYkRwdks3Vld4NW5xczBUUVdmZldOV0V4b0t2emlFOWxDQkEzYlBLLUZpRndoTndvakpGeml2dE9EUGZjMnpSLU5rZFdseS0wV0dpcVFOUmJSLXNmb2o2RDRxYWJQSUl6VlFKQQ?oc=5",
-   "summary": "NYSE Digital ATS Adds Clear Street for Avalanche Stock Settlement CoinGabbar",
-   "published": 1796977260,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796978459,
-   "id": "2cc444c05ee18a49",
-   "score": 0.537,
-   "words": [
-    "settlement"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c078326a67e905e1": {
-   "title": "Zodia CEO Julian Sawyer on Responsible Crypto Leadership - Business Chief",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQnBRMW42LTJucUp6YndZZHowdmtlUG5kLWJaekJUSnBNNTVoTEZQRGd2LV9kUGc4SkVIaEJPVXlqU3lBak13c1FkMUxmaWc2NkEtcDNRX1EtZmhwRHVIRnBTV3FwZEJUMGhoZmk4MmVfb0J6ODV3M2J0SkRYZHEyVGV3aGJKTFdWYmFMT2NId3M?oc=5",
-   "summary": "Zodia CEO Julian Sawyer on Responsible Crypto Leadership Business Chief",
-   "published": 1796977800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796978459,
-   "id": "c078326a67e905e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39ce68715443f0d7": {
-   "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5",
-   "summary": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 Reuters",
-   "published": 1796977559,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796978459,
-   "id": "39ce68715443f0d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "7cc46c20bc8c741e": {
    "title": "Bitcoin Quantum Risk: Why 33% of Supply Has Exposed Public Keys - Bitcoin Foundation",
@@ -174,27 +100,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8ad1c786c2f8766b": {
-   "title": "Solana News: Will Old Apps Still Run as the SOL Price Falls? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4T0FweU9kWWk5MmhlVUVhTHZZc1B4eS1yckRvVU5EZU8wUEtWMV9xRTU2RjY3R012eTV2ZTM0cm1nWUtVRmp0RXc1R3hLSldycGZvMUpfUjlVbV9TOENXN3lJNlcxRXc2d2JocHdJSzMyX2NteEtWa05KMmVaOXM?oc=5",
-   "summary": "Solana News: Will Old Apps Still Run as the SOL Price Falls? CoinGabbar",
-   "published": 1796977800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796979063,
-   "id": "8ad1c786c2f8766b",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c2d3c2d41d5e6749": {
    "title": "How Risky Is Nvidia Stock Right Now? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVpmNU12Q2FEa2FuNGo1QkVpQ05HdHR4d3lRUWxFRjM3SVV2dFpUWnVuMWJ4XzQtc1BTTUl5ZnBHdEF3R0JsdzB5UU1WdkFfcExGUDNVOFQxNjdjWjNWXzNPSHJYaDNvVHVwN1VTdHdOTmJEdDRWSFRtR1NaMm1NVGtiVVk?oc=5",
@@ -228,40 +133,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "2bf68063bbbdbeca": {
-   "title": "UBS Global Wealth Management Sees Two More Fed Rate Hikes in 2027 - US News Money",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGk0a1ZEend5UTRPQjZoWk1ndWdqcElSZUt0WW15SVJkSTJYbnRlMFkwM3p2NF96X0xIQ1FXZXFnZU9zTTdYMlVLMG94Mml3dFJtZFl0cmFiR1V5bWE5OWdOelV5YnZHWm9MWjFNS2VsMnB0dEV4YXZBRWNQTHJSQnk2Mm9xbGQ1WlpTVnVwWWxqN3lCR1IyMnNDSi1paGR6VTRkR0liN2NSQkJBMUx6enVLaG9mUzk4LWY2YVhMMlhwSVE?oc=5",
-   "summary": "UBS Global Wealth Management Sees Two More Fed Rate Hikes in 2027 US News Money",
-   "published": 1796977500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796979063,
-   "id": "2bf68063bbbdbeca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "9b6f98ca28a092c0": {
-   "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVOcTdVUnNzMnl5OTlGYlJqU2V3bVBPak5UT2l0OXFWMDVFSW9udm9KcEJMeThHaF9aSUdBLWkzUlNjbUtHUHQxLVNOUVBDcEJSVUQzNzVxN1ZfRmJ0XzQ0aGpWS0o4RDdvcl9ORFd1QXBnMjQtNS1jSU1vVHF5dnlMOEtoUGZ5YTNyV21DU21aVWN0X2hudXdrNXViVXJZTEw2dWhmek1iLW9GcHBSM2EzNHMyWW9Sd1dMb0tFdWFPN2VrZTAyRzMtN0QwRHpRbm5QS0hMSUV4ZEJ6T2I3UTA0ZFdyOHBoWTVHRWZSRWZKMTZqUmlfaw?oc=5",
-   "summary": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 The Lufkin Daily News",
-   "published": 1796977540,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796979063,
-   "id": "9b6f98ca28a092c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "4d7209883776037c": {
    "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
@@ -545,23 +416,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "89c8fe00c330e484": {
-   "title": "Blockchain.com Secures Full Nigerian SEC Registration - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmdTTkR2dE5BOGhhaVI5RWFhNHFid2pSb055WEdoV1RKYWtWN291Mnl5SkQ3SUlFOG80TjVQRHNneFNoOXlxN3o5dEZXQWdWN05rTTVXUFBaU1FNbEp2VGxVQkVEWmtXcG5NX1NPMjBiRGs4RFRWMW9qVHA2c0E0dmZEMEQ5MTF0UDFRV2xmUFZvOHhlcDJCN3BmdVp3X0szeGVHSDZXRGc1OWVNaEhnbWUwOA?oc=5",
-   "summary": "Blockchain.com Secures Full Nigerian SEC Registration TradingView",
-   "published": 1796977613,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796980264,
-   "id": "89c8fe00c330e484",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a19f011907017472": {
    "title": "Nvidia stock risk rises amid investigations and leadership concerns: Motley Fool - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWi0yUVhuc2dZQkUtMWZYbEpIT1c0TEdNZFpfWHAyMzMwTkxKaUl4Si1EWk40dVU4RHZlbW5YY3c4dVcxM2dOckxHVF9GUXhocVQ5TDFGcFd0Qm03VE8zVUUyX1hfSHVtS3FpamVES3YxWTlLcG9CekRQenJCR2hKTThPMkc3UGhRY0cycjZlLXZMSHJMU1NqWWltSW82NVZxNnB4OS1KaHhNcmc?oc=5",
@@ -834,23 +688,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "a5d4fff3436c838d": {
-   "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist - Kansas City Star",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHdJa1BaYzdqU2dVRGs1VGU3LTA5RE9IQ3EwMDhFaFU1aTB6VFpFaDdlM0JrMnZyZjJmdlItaU5vTFA3dTdXSm5OdkRmN3VzVXhsLVVEUlJKSTJ1NmRFMF9peWJsT3haRllnbmVsMzF0RTk1eE9KM0pCeEFxTm5FYw?oc=5",
-   "summary": "UBS sees further Fed tightening in 2027 as inflation pressures persist Kansas City Star",
-   "published": 1796977500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796981476,
-   "id": "a5d4fff3436c838d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "35839cdbae89c068": {
    "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
    "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
@@ -911,23 +748,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "e4cb8a2a8dfa8639": {
-   "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist - Belleville News-Democrat",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84Q2N5WFQydVZMS3FaZjNuaWlxdnd2Z0V3dUp1TGVqLWVKdm9zeUhmX0d0NTBxRjlZY08wUVdVcTREcWdVQkxlLTl5akd0UkVPX0FJVFVYOFoyUTJPTUFJTnVEaFk0dU1uUXJ3SDRyZ0F0V29wUUlr?oc=5",
-   "summary": "UBS sees further Fed tightening in 2027 as inflation pressures persist Belleville News-Democrat",
-   "published": 1796977500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796982066,
-   "id": "e4cb8a2a8dfa8639",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "493e01fb028cf2db": {
    "title": "OpenAI Registers Shanghai Supply Chain Unit: Caijing",
@@ -1005,23 +825,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "18d2a1c0dccc36b8": {
-   "title": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlp5NXhOdFlGR2VYTUFtT0c2b2VFd21pUEN1Z05lMVlGM1FReWFWcWFDb1VQQk51RlFLMVliUG84SUl6a0VlVWhwaXhxWkJ2b2lsdS04SlNOV3RvQUxZWFhqcG42TllGYUh1NE1nTVVhYzJSTEpFOUVGbDhqaXRvb1pxZnZaNl9vUlFMRzJ1Q1dKNjVmT05CODNnRlBYdmFCZ00tbUxrczhEMzNKZnp4U01EMW1yUkQ5anc?oc=5",
-   "summary": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 marketscreener.com",
-   "published": 1796977418,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796982661,
-   "id": "18d2a1c0dccc36b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "39f4e9619ea66c97": {
    "title": "Primal Patches Web Exploit That Exposed Nostr Keys",
@@ -34389,7 +34192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d14e2020f8571f22": {
    "title": "1 ANT to XRP - Anthropic - Backpack Securities to Ripple Live Exchange Rate - Bleap",
@@ -37558,7 +37361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "012154e7c3aae47e": {
    "title": "1 SHRINCS to XRP - SHRINCS to Ripple Live Exchange Rate - Bleap",
@@ -43161,7 +42964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ccc48998c17292f8": {
    "title": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? - 24/7 Wall St.",
@@ -44967,7 +44770,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0692244f1f1000fb": {
    "title": "U.S. CFTC Chair Michael Selig Says Agency Does Not Intend to Hold Software Developers Liable or Require Registration - TradingView",
@@ -45903,7 +45706,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2d01cd8f21b0cc1d": {
    "title": "Here is an Updated XRP Rich List for December 2026 - Cryptonews.net",
@@ -46156,7 +45959,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5df20b1651ccba4b": {
    "title": "1 ELF to XRP - The Christmas Runner to Ripple Live Exchange Rate - Bleap",
@@ -46375,7 +46178,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66137196140ff798": {
    "title": "Cloudflare CEO says AI threat to Bitcoin is real - Ticker News",
@@ -47121,7 +46924,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fccb5bb8b56e4940": {
    "title": "Atlanta vs Portland: Threes - Coinbase",
@@ -47229,7 +47032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "98e0fcca0d030289": {
    "title": "1 DOOMSDAY to SOL - DOOMSDAY to Solana Live Exchange Rate - Bleap",
@@ -47478,7 +47281,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "811e318e61160fed": {
    "title": "1 ASHVANE to SOL - ashvane to Solana Live Exchange Rate - Bleap",
@@ -47936,7 +47739,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "00d6f847415f26b0": {
    "title": "1 DACALY to ETH - Dario Calypso to Ethereum Live Exchange Rate - Bleap",
@@ -47974,7 +47777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1555a937de8148e8": {
    "title": "XRP price at Dec 13, 2026 at 1am EST Prediction Market - Robinhood",
@@ -48107,7 +47910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a1d766463e0d43fa": {
    "title": "1 GTA6 COIN to ETH - $GTA6 Coin Solana to Ethereum Live Exchange Rate - Bleap",
@@ -48165,7 +47968,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8ff31b82479a0c08": {
    "title": "1 HODL to SOL - HODL to Solana Live Exchange Rate - Bleap",
@@ -48732,7 +48535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "81c067fee3907c51": {
    "title": "1 HAL to ETH - HALBOT to Ethereum Live Exchange Rate - Bleap",
@@ -48751,7 +48554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ff3ae9d595dec29f": {
    "title": "1 ASTRA to ETH - ASTRA to Ethereum Live Exchange Rate - Bleap",
@@ -48770,7 +48573,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "202ff01770795c9b": {
    "title": "ETH price range on Dec 13, 2026 at 1am EST Prediction Market - Robinhood",
@@ -48982,7 +48785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "312eb92ca118be91": {
    "title": "1 RENT to XRP - RentCoin to Ripple Live Exchange Rate - Bleap",
@@ -49172,7 +48975,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "ab5e603e1d7b10b5": {
    "title": "1 VIRUSBALL to ETH - 病毒球 to Ethereum Live Exchange Rate - Bleap",
@@ -49191,7 +48994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "844ea28e22d16e7f": {
    "title": "1 VIRUS to ETH - VIRUS to Ethereum Live Exchange Rate - Bleap",
@@ -49210,7 +49013,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "f73adc19a6ba1b1d": {
    "title": "1 PIXIU to ETH - PIXIU to Ethereum Live Exchange Rate - Bleap",
@@ -50369,7 +50172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f37e9e3a6a26d9ec": {
    "title": "1 ASHVANE to XRP - ashvane to Ripple Live Exchange Rate - Bleap",
@@ -50388,7 +50191,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "655b37a5bdb053be": {
    "title": "XRP Holds Near $0.79 as Low Volume Limits Rebound at $0.80 - www.tokenpost.com",
@@ -51137,7 +50940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "862d35baf0f325ba": {
    "title": "1 MAVUNO to ETH - Mavuno the Rhino to Ethereum Live Exchange Rate - Bleap",
@@ -51513,7 +51316,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "38cf782c7d024eb1": {
    "title": "1 PAYAI to XRP - PayAI Network to Ripple Live Exchange Rate - Bleap",
@@ -51699,6 +51502,103 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "3c6e908104619082": {
+   "title": "Why is Ethereum Classic price up 11.2% today? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmNRU3pheHBFSm1KUkstQkxFMTVWZGVhSDBvUjdtRGRaTnNBMzltS19ZalBxSjhvRW1rSGkzcGoyczlaSDhpV1RKN2YyRzdyZS1fZHhNaHJBQnU5ZmgyMTNoUlpEVVpjZ291Y3RGZC1IRFRzVlI2Y3ZKd3lYUXdIam5sSHRsbHNyU0V3Sk5kc2ZGWGJsUnphcDlhdHhkSmV1ek9KTnlNelFwdw?oc=5",
+   "summary": "Why is Ethereum Classic price up 11.2% today? Traders Union",
+   "published": 1797149628,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797150671,
+   "id": "3c6e908104619082",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56f2d48caf3403b2": {
+   "title": "1 BNBXRPSOLA to XRP - bnbxrpsolanatronhyperliquidzcash to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xNk9ybmV0VHZGYmlSZW5nc1daMzRSQ3QtRmpGSkw1UDUyX3RtMFcwb0FYX0Nsa0lKVFdZUFlKYnRqMm0tS3N2Ql9nM0RhY0dNdVNoR0lrRF92MnlfOTdzVDNicw?oc=5",
+   "summary": "1 BNBXRPSOLA to XRP - bnbxrpsolanatronhyperliquidzcash to Ripple Live Exchange Rate Bleap",
+   "published": 1797134281,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797150671,
+   "id": "56f2d48caf3403b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d8a427b0755a5021": {
+   "title": "1 SATOSHI to XRP - @satoshin to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQNUhGT1F0dHFQRVdIYWRyWWs0V2VjTTh5aXhIa0hXTnJER2ZHdnhodWN0alVjejdMOUxYaFNlRjYyTFVLcjVmX0ZCVEloLVk5eGFDMmNYQ1BwVjFEbmxKag?oc=5",
+   "summary": "1 SATOSHI to XRP - @satoshin to Ripple Live Exchange Rate Bleap",
+   "published": 1797134732,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797150671,
+   "id": "d8a427b0755a5021",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "e2c60cfa2535d8d9": {
+   "title": "1 SNOWBALL to XRP - snowball-v3 to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15Q2hvWVBJOVpCZXRIcTh0SlB1U2pEZVFkS3d0ZlJHUzVKUlZ0OWw4X2VnLVlxWUJUVGV5NmNCdV93ems0dmJaUUtDNGJjSkFlVV9QQkR5d0labGozQ2NsVy1OeUk?oc=5",
+   "summary": "1 SNOWBALL to XRP - snowball-v3 to Ripple Live Exchange Rate Bleap",
+   "published": 1797134529,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797150671,
+   "id": "e2c60cfa2535d8d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "79f57cd39fd5703d": {
+   "title": "Barkin Highlights Inflation; Goolsbee Favours Rate Hike | 12 Dec 2026 - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbW5GMVZRMXZZMXlSV181ZkstMTZtNl9xNFNOMlY0VWhWeEdZYjhMMzNocHFFejRTTUROZ2s0VjYxaUtvUFQ5U0hrc2ZmekNOVVVOSzFmaUxpd0x6V3U3bVlXYzY3Q3cyQURXWUlFMlQzNDlBQWJDMDVkNWdXalZvSw?oc=5",
+   "summary": "Barkin Highlights Inflation; Goolsbee Favours Rate Hike | 12 Dec 2026 www.tmgm.com",
+   "published": 1797150487,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797150671,
+   "id": "79f57cd39fd5703d",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 2
   }
  }
