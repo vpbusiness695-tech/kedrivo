@@ -1,26 +1,5 @@
 {
  "articles": {
-  "d1ea536466aa846c": {
-   "title": "XRP Ledger (XRP) New Accounts Hit 146,000 in November, Up 39% - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLTGRkZGRTZVdLRVpURHV5TnF4QUVacmI0VTRjanJLWDZCS0pxQmdDdV9PakJEd2Q0ZHBBQ29lSGx1TWpRNzhrLUJKS1FZLTdPbWphbjZqVk5SQQ?oc=5",
-   "summary": "XRP Ledger (XRP) New Accounts Hit 146,000 in November, Up 39% Cryptonews.net",
-   "published": 1796963981,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796964058,
-   "id": "d1ea536466aa846c",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8e21a20c6d24caa7": {
    "title": "Ethereum Institutional Establishes First Global Office in Abu Dhabi's ADGM - FF News",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSFNIeG1VcUdLb0xIcktQdlNyT1NubGhCWlBCQWtYTHpVQmNGSkNoekd6TDJBTTNDWkp0aXBhRENLVGRXaXBaN1l3M3UtVnhrNFVjTTZWWkh0MEFMWm1hb2xmcmIzdms5b0YzVFE0ZUc5d1RyU1IzcmpVdGpCeXJSUVdFaVBmTnkxSmNIVWVmakZOd2djby1oN1hYQmhaWjBpX1RldkltdGxhLXFuREFweEVSOA?oc=5",
@@ -40,25 +19,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "7107e262c4ce4a5c": {
-   "title": "Jim Cramer Says Aggression Will Crush Investors After Fed Rate Hike - Invesco QQQ Trust, Series 1 (NASDAQ - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTGhqWFBkUTZqMFY5MGpaZENQTC1iTDJ2dWdPdHZUMFJ5R2RyUzVtSlhTUmJ2YzhraUlYSEN3azNzeE94WnhpOUh1SlBPZUpHTktBVlNWV3Z1Umh2WFJhQkM3cXpOV0RJbHc3VGdqcjJzNHpmZU5WVUdKQW1FWmVCMEQ4R09mcUxWYTFQQklKMlQyZ3c2VTg1SUh1MmJzNHNPbFE0bXFmTDVKaXBFT1ExMTNxS1BNLTdHb1UtZXF3SVg?oc=5",
-   "summary": "Jim Cramer Says Aggression Will Crush Investors After Fed Rate Hike - Invesco QQQ Trust, Series 1 (NASDAQ Benzinga",
-   "published": 1796963613,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1796965284,
-   "id": "7107e262c4ce4a5c",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "cefcffb606206640": {
@@ -178,25 +138,6 @@
     "ETH",
     "XRP",
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fae73dfa7f305826": {
-   "title": "Ripple Hits Historic Milestone as RLUSD Surpasses $3 Billion - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CbGRseUVjd1FTa1VhSVd1QWdrWWVLczFIRmVhNnFJQ19uQUFLRWZrXzctckdacENrODZhVm1aS2oycXJLRGRjbXpuRW5tbTc2eHpJV3JCZ24yRUdqX2ZZNEFmRjZMWHBpaWN5Yg?oc=5",
-   "summary": "Ripple Hits Historic Milestone as RLUSD Surpasses $3 Billion Kriptofoni",
-   "published": 1796964004,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796966461,
-   "id": "fae73dfa7f305826",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -371,25 +312,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00b0796d5d0444f7": {
-   "title": "Three cities where Bitcoin fans can spend in style - Austin Daily Herald",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzdnWWNDTUdacllQVEtlQTZwZ0tEREVmb2Z5czhaaVhlV1M4RDRNLU1JVzljdWRLU0s2MFdtWTJwWFZXbzI1bzJ4bklPa05ob0Q1RlZOZFBsemthTkxPRncwOGtsVjNYNkFrdVhvc29rM2xPeWFkMC14aFNKWVhZQUNCVXNxajVxS3ZieEpOSWN4ZHFfS0JDMjZ6cUJqUHlVQ0RqOVhNMmdQclJybU1BTg?oc=5",
-   "summary": "Three cities where Bitcoin fans can spend in style Austin Daily Herald",
-   "published": 1796963559,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796968264,
-   "id": "00b0796d5d0444f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -682,25 +604,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e14c91b40d243dc2": {
-   "title": "Bitcoin Explained, From Zero to Hero - LaGrange Daily News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWtPcDM1Q3JWdTFVZ2xOaEJlVWpxV2tjN1o0WVB1Q082UEdKa0JuNzZ0QURVdkZ1WUZoRmJXTnY1alRGZ1dINl9GeEdHMEtnZXBOZnRsSWJlSkE4U1F6TUpoZThlYXBXSTk5SjJWYVpybzhiTHd2cl9rVzQ4bHY4b3ZwQllMczlNeEFlNjNoaUlPc185LUE?oc=5",
-   "summary": "Bitcoin Explained, From Zero to Hero LaGrange Daily News",
-   "published": 1796963746,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796970061,
-   "id": "e14c91b40d243dc2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ce9b84cb6af57f77": {
    "title": "Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1BWZ2swWHNZeGY2Qmx0UG5fYUxBNER3U1BjMXBQNk0yMHBYNWR4UW52S0JQNDRCNWNjdGxPU3Npa3JZNXdvT3RSSHZ5YU44dU13a0pISWY2dW1nRkxNdHFxQ0xOUDlwRnQ1aUZpb0syd0p6TjZXekZOcVE5Q0pNSDJpRmpyb0FnclRpYm9tLTE4STM3U1Bxc0lJNXl2eTBSVWN1WUpR?oc=5",
@@ -925,23 +828,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2875cc18e14da280": {
-   "title": "Indonesia’s OJK Sets 2027–2031 Roadmap for Crypto, Digital Finance - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BbEZydVRBOFNIcU01T1BfemI5aFpjX3QxQS1nd0g4VGpJUGh3S0xPTG1GSVdqVkMzblB0N056YU5LN1VqMnRBdmRTeC1NRU9HVFlCeV9SVXZTMEU?oc=5",
-   "summary": "Indonesia’s OJK Sets 2027–2031 Roadmap for Crypto, Digital Finance www.tokenpost.com",
-   "published": 1796963580,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796971632,
-   "id": "2875cc18e14da280",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9e51e9ba44e51078": {
    "title": "Washington Judge Rules Coinbase Staking Is Not a Security - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLcTZaU2FDUFBtUmJYSFN1TEJJWHNhR3ZNS09Ha1ZvMnY2NWpTalM0SzNKcHZ0dlJpSG1ia3lOWlRRc05VM0ZMUlN5VDA0eC1QXzRUc292Wk81aFZ1dHhnLVBEUEI2RzVEcEVZbGRyYjlSeDJPOW16Zy1WQ1JuQQ?oc=5",
@@ -994,25 +880,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c7f82f4d765a3979": {
-   "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2w3QkxwSFJIamgzX0xwQ2lhcDh5d21KN25vMDdkM3diMUxkazRVdHBoR21zQzdBM3h6NVVXZER0TXJ1SFR2VzF5ejJLRUNyWksxVjBnYmZvYl93ZjRNTWRqUnBWNFkwX2d3MDk5LU1LWXhseHU0QXNDRVFNODFRd2xYRkZKUmpkM1dxSlBjYzJMQ2RHdmJQXzNxUnJNR2p1WTczanpsdDNuS0tGSFR3eUdwSW96VXh0QlZXSnJqQTdMdw?oc=5",
-   "summary": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight WEEX",
-   "published": 1796963647,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796971632,
-   "id": "c7f82f4d765a3979",
-   "score": 0.635,
-   "words": [
-    "victory"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "bb950de20c272e5c": {
    "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - Yahoo Finance",
@@ -1770,25 +1637,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "313e0aff26451ba0": {
-   "title": "Wrapped Bitcoin | Mindshare Charts | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wRlpoQm1XbXdYaGF5QWxZZUVTY2todnNhMVdBV01naXFKT2JjQ1h5Tkh4RUhob3BGbjJTTDVwbnduS0RIRnNSR2Q0VWxqQmVCWUFGcGU4Z0pvWEliNGM4bkM0VEtJeG45dkQ4RXVJcHVwS2k4czRn?oc=5",
-   "summary": "Wrapped Bitcoin | Mindshare Charts | Blockworks Intel Blockworks",
-   "published": 1796963676,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796976083,
-   "id": "313e0aff26451ba0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -2580,25 +2428,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "92e7d63e69ea4f63": {
-   "title": "\"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0VwX3BRZ3V4c3prZDhWNS1JM1dubFh3Ym13U2Q2UTBYQ2xLc01TakNTYWd6aUhrR2tIUE91MnZzNmhDaUlOMWp2anU0S2xiZVBQQnJfLUV4SkI1QkNOeDVpMVNyVWZ1R0tYZjAtMFFMTThidU4xQVdSLUZHekg3eHd6Y2JLaG9ubENqMUptTW5tanc?oc=5",
-   "summary": "\"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move. Yahoo Finance",
-   "published": 1796963940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796979063,
-   "id": "92e7d63e69ea4f63",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a4338c9acd10390b": {
    "title": "When Old Bitcoin Moves: How to Read a Coin Days Destroyed Spike - CryptoQuant",
@@ -12580,25 +12409,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "da4007122860f7a9": {
-   "title": "\"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUY4Y1pqblprZXd4UXF5VUJlS3BWc1VON185RmFlNmFhZDNzNzdPUloyNDdzVjlMb1pINHZudGxmM0VRQjV2Z1psRXRVZW1GaFFFenlEM0Y4M1hxckZFMXFSWDB6blRNNFBsM3BfWVFTeFlFR3FpM1BtRFF2NVF1Q2VHVV84VWNhdFQxSGQ1N1ZPRHdkNzZleHF4am8xa0ZEaVNWNHUyaXBqeXJvRTV4Ni1oMy0?oc=5",
-   "summary": "\"Rich Dad Poor Dad\" Author Robert Kiyosaki Just Sold All His Bitcoin. Here's Why That's a Misguided Move. Nasdaq",
-   "published": 1796963940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797003667,
-   "id": "da4007122860f7a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -24362,30 +24172,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "db2f140504699513": {
-   "title": "Top 3 Price Forecast: Bitcoin, Ethereum, Ripple – BTC surrenders weekly gains as ETH and XRP retreat and recovery efforts falter - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQaHNXTDc5TkJYTWNlcllaNDdFZC10Sjd4MVUtMmxGcnktNEJiVHhVdzViWTJ2emZTa0daVVdHT18tV2RBS3hVSnhuQlN3VmlKT285N0EyV1JrQkxhTWlSczBBdEVNSk9LN3RHVjltSXhlTXg0NDdmcVFQeVNZT3JvOXV4d2FKZ2dVMlZNLV8zdVktcFlKc203Y25UQ2gzQWIxRWZ0UG5PZjUxcTNWYXNZUzU3LXBxWmlSTHhYS29TVUptaXB4MUROdmVPX2FzSGpfUElLTmduQm9ZZGg2ckNYTC1HVVhyNkYwc1NSeWpfUE4yRm5oMFpXYkpORFUzNVlOdVg5RDZCRDMwZFlKU1Q2dVQyNA?oc=5",
-   "summary": "Top 3 Price Forecast: Bitcoin, Ethereum, Ripple – BTC surrenders weekly gains as ETH and XRP retreat and recovery efforts falter www.tmgm.com",
-   "published": 1796963650,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797040257,
-   "id": "db2f140504699513",
-   "score": 0.834,
-   "words": [
-    "gains",
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c63b604e1cabe4f0": {
    "title": "Savaspin Online Casino – Payment Methods and CAD Transactions in Canada - Rockfort Times",
@@ -38325,7 +38111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d14e2020f8571f22": {
    "title": "1 ANT to XRP - Anthropic - Backpack Securities to Ripple Live Exchange Rate - Bleap",
@@ -39311,7 +39097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a839492e4e6010c": {
    "title": "Trump Coin Price Today, Historical Data & Market Cap - Bleap",
@@ -50932,6 +50718,163 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69f58f707b554d79": {
+   "title": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVDbEFZS1J6SXB6eWg3UDBEb2RkY24wa3F6SFhja210VUhRWktFMWswUGpTc2pVMmlBdE1sTWFNdlBvQTM3b1pXRTExY0V6cnZZcVptQk5SN1hYc1BPRDlUM2RpWTZUeWQxcTl2VkQ2TFBObTJzbklGR05JMGZvUGhKYVJfMGhQWFg2N3dtczJGbmZFYmE3NXIxOUtnRHM?oc=5",
+   "summary": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger Yahoo Finance",
+   "published": 1797135720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797136860,
+   "id": "69f58f707b554d79",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd448a9bec24847c": {
+   "title": "Solana price prediction: Hylo exploit costs $9.9M - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVU81YmRWM2hZN2pPeDFLV1lOY1JaWTRhWXBISE5RTWdJdVB5R1JsQ3NUVEFHTVhmVU1taTBSMnRaRkNhS1NnTWNfYnBfNld6R1ZpRFBHMW9HNUFrazBGZGp5djVBVXdxU3g1bHFoTnVXelRSZTZudUVkMzJVV0Ntd3F3?oc=5",
+   "summary": "Solana price prediction: Hylo exploit costs $9.9M CryptoTicker.io",
+   "published": 1797117295,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797136860,
+   "id": "fd448a9bec24847c",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3711c05a8b9cea34": {
+   "title": "Solana’s share of WSOP buy-ins climbs to 18% at Paradise in the Bahamas, from 5.3% in Las Vegas - eGamers.io",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZERFdjJ4a0RwVFNjclhHUWNzNjNROEdGWHFRd2ZZcWdQMTV2dU4xZnRfeHhYa3pHTXpWVUxMZ1FEMXlLemZ3RjJoZFQ5WjdzRWlQbWUtZWFfRFBURkxuLWl4NHJERWZkUGt4VEFYQ2pocHpSN3RxUEY3ZnQ1T2otQWlMS3AydU1MWDlIT3RKMkhwOFVGVkNZUjFjVFBWS3IxYVh4dkNSRms1RHF5SjE2Nw?oc=5",
+   "summary": "Solana’s share of WSOP buy-ins climbs to 18% at Paradise in the Bahamas, from 5.3% in Las Vegas eGamers.io",
+   "published": 1797100215,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797136860,
+   "id": "3711c05a8b9cea34",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab355b5525837680": {
+   "title": "S&P Moves Bitcoin, Ethereum, Solana and XRP Benchmarks to Kaiko Rates - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGQzc0FIaGphRmF0VWpWUWRaR0xLYnhhWXFsQ3I4eXQ2S09aTlhpcTZHdFZOUVlYQjU1U1hQMUc1RENWMkJ1VTljZk5EMHhfZXI4WXhCWGFsTDJHTGhrRHNMZEZuUzJHMEczV1VweHUySjc0dE90Y3ZfUlFtanptYlFNSFpmMmJDd2F4UFFLbmVRMHd4a2V6OTZR?oc=5",
+   "summary": "S&P Moves Bitcoin, Ethereum, Solana and XRP Benchmarks to Kaiko Rates Altcoin Buzz",
+   "published": 1797074509,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797136860,
+   "id": "ab355b5525837680",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c509fcb40e5d5fb4": {
+   "title": "1 MDFP to XRP - motion-defined from perception to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iOE1iVUtna3BkNldRWjJjTU9oQXg2THZPdWNDcnVxUXRpNzVmLWdicE1NZzhLRXdJNk1QcWxkUG5MTHN4d01iX1lfLXhvUURGWjNmUXlGdkJkYWM?oc=5",
+   "summary": "1 MDFP to XRP - motion-defined from perception to Ripple Live Exchange Rate Bleap",
+   "published": 1797134743,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797136860,
+   "id": "c509fcb40e5d5fb4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b0905a5662283397": {
+   "title": "1 G0TF to XRP - G0TF to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZTEV6WW82dkNTcTBtWWRxeFBWNUhfZzFmQTdOQmlFdE5YWkNmN2RNUEZ0cDk4R2pWc1hVVTNjUnNhcmd4bFp6aGhTTzdIRFFGTHNub3FXMFlXeWFwM1NmTldB?oc=5",
+   "summary": "1 G0TF to XRP - G0TF to Ripple Live Exchange Rate Bleap",
+   "published": 1797134282,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797136860,
+   "id": "b0905a5662283397",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fccb5bb8b56e4940": {
+   "title": "Atlanta vs Portland: Threes - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFQSUVpcEpFQ3hWcjdrSXExRndIelloMnZWc3YyXzFZV3FwM0FTTFZyRDRRQmN3MTBKeUNnWWJaQkJUWVJxc0lqb0dRNTJQQzRPMXo4Y0JiWDJQLVBLelFqRVRzY1gzYmxDZVVjREZ6ejlMV2FHWjctdHFyTWRGVEV3TWozbFNEanJxQ2RyMUxHb09HNWZkVlhJQ0FBclVubFQtSC1ZMHFLcnlsdVJTbnpoRlctamZIV3FneGdqaFlnV3VEU1V4SVhR?oc=5",
+   "summary": "Atlanta vs Portland: Threes Coinbase",
+   "published": 1797051000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797136860,
+   "id": "fccb5bb8b56e4940",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3eda3b587deed6c6": {
+   "title": "South Korean Regulators Allow KDAC to Broker OTC Trades Between Custody Clients - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90bGUtMVlvM2tGYUhjMmUwOFp2MHBuSDU0YWthRnhmdGhlRFhwbVo4VmdiRkc5c096Y2N5eUlYZEdQMVlyVUtQVjc2R0Z1X0Nia3IwTQ?oc=5",
+   "summary": "South Korean Regulators Allow KDAC to Broker OTC Trades Between Custody Clients bloomingbit",
+   "published": 1797134758,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797136860,
+   "id": "3eda3b587deed6c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
