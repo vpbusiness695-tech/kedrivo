@@ -1,22 +1,5 @@
 {
  "articles": {
-  "493e01fb028cf2db": {
-   "title": "OpenAI Registers Shanghai Supply Chain Unit: Caijing",
-   "link": "https://thedefiant.io/frontier/ai/openai-registers-shanghai-supply-chain-unit-caijing",
-   "summary": "The subsidiary was registered in October with a business scope that includes procurement and electronics sales. OpenAI still does not support ChatGPT or its API in mainland China.",
-   "published": 1796982122,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796982661,
-   "id": "493e01fb028cf2db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "39f4e9619ea66c97": {
    "title": "Primal Patches Web Exploit That Exposed Nostr Keys",
    "link": "https://thedefiant.io/news/security/primal-patches-web-exploit-that-exposed-nostr-keys",
@@ -38,25 +21,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "532dce197392f95b": {
-   "title": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcDBnb1dCajRRUzExaDhJMW9UaUJISXRiblhXbV9zQmhlX2oyeHNkckEzY2g5UTJycjBfQUwzM1BmMVVnVTdicTV0WkVqUjNyNXVZYUR5WVc4OWlfWk9aNHhqNkZYcG9oWlpzQ3F3T04takhuaFd4T1lTQnVGWnMteXJxQmczd0VqNkltWFBVOXBtM3NKdF93VE90QnNmWTFCZ01HQlhvaWRVOEZacU1jVU5JMk81U0xkVTB2YWtIQzU3SFpWZnUzaXVQY0tPNkoxaThMZEtB?oc=5",
-   "summary": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. The Motley Fool",
-   "published": 1796982361,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796983281,
-   "id": "532dce197392f95b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "0a2aa05cdd0d8ded": {
    "title": "Blockchain Transaction Fee Revenue Falls to Lowest Level Since 2020 - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tZGo4VWhGUnlGcUZsS3lWYW5UaDgzWjhYUlV4b3d6X2VYZEVOTlIybXY4cGxuQ2RrZXlsYzQtZmdPVUFhVndWYWVlNVJPWm54VzhvQQ?oc=5",
@@ -71,27 +35,6 @@
     "falls"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "856737f9ce76dbdd": {
-   "title": "XRP News Today: Ledger Hits 2026 High as SBI's XRPN Loss Tops $110M - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVNneUNnV0hvdEl2QUNrblBnbDNjWFMwbmhZQjktREF3Ykd1YU1LR3VkU1ZwazdwWDFFMk45ckk5SlVsTE9NMUJCeDI4OTkxVXJLY1pRY1hrc0ZFLVVDU3FfaWZxX2FoakgydFBXWTJUZ1ZkTlFBLWQzWkpkUm14WHQyU3VjeElG?oc=5",
-   "summary": "XRP News Today: Ledger Hits 2026 High as SBI's XRPN Loss Tops $110M CoinGabbar",
-   "published": 1796982300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796983281,
-   "id": "856737f9ce76dbdd",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3952,23 +3895,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "27eed1a4da39ad5e": {
-   "title": "Axe Compute Tokenized bStocks Price (AGPUB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83Z0oxWGl3NEtZcUpoYXhYZm1xclpLQ3kwbzJGX1BFY3pNWHhNVjN1SmpKOThpY2taZ2pON3BNNGc1MTNNOUQ1dUF2MUlPMnVDRWhKN2MtZ2hwREdkeWlKSjNqdkM3MUdsMjNvWEVHQQ?oc=5",
-   "summary": "Axe Compute Tokenized bStocks Price (AGPUB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1796982480,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1796995241,
-   "id": "27eed1a4da39ad5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "3676b9ed0e9cc449": {
    "title": "Quantum-Exposed Bitcoin Balance Falls by 593K BTC: Upbit Moves Wallets - Koin Bülteni",
@@ -33169,7 +33095,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bfc3c13165e80f0e": {
    "title": "A 'Darwinian market' is coming, and Fed is the reason - CoinDesk",
@@ -45264,7 +45190,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "faf2a030322bf069": {
    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb - CNBC",
@@ -51552,6 +51478,120 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "f3ca81f05b49a36d": {
+   "title": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHpLeXYtTzRoNXp2QTZrN09vR0o1YjZ0VjBqbzlPZUdFMzRSZVlqanNfcm5TSnAzaVJlYUFnM0w2LWw5NGhmaUdOVWRpNXBrVW82eDdLd0tZR1B1ZTBwYWRBWHNyalhkTEJHZERLS1BiV0NpblBIeXBYS1BWUkV5NHdtTmlxdVVzLV9BZXRTNjh4WU83b2pOWlJJR2tRaXM?oc=5",
+   "summary": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak Bitcoin Foundation",
+   "published": 1797155346,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797155458,
+   "id": "f3ca81f05b49a36d",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5641f0088bc69888": {
+   "title": "3x Bitcoin ETF BITH falls 16.5% on debut - 99Bitcoins",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WWhfbUlvLTRIM09jRVVqY2Rxc3l3cEFhUThVdmxNVllvOEpqLXV1VFBvWmtBZUZnWEhZdkFVOVdFX0wydGw5Z3U0S0lpTXFrcVZJYTUxQXYyVm9DRENpeXVxME1Bc1ZMMHc?oc=5",
+   "summary": "3x Bitcoin ETF BITH falls 16.5% on debut 99Bitcoins",
+   "published": 1797153717,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797155458,
+   "id": "5641f0088bc69888",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fbd37e0ec52a7756": {
+   "title": "Pump Fun App Referral Code \"CUT100\" – How to Connect Your Wallet and Exchange Crypto Tokens - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE9RSXlQdERJcEVZZmZReWlNdGp5NmhDcWhaYjIzVXZBS2FZcWoyTnVkUm5IUWtoZzZ6ZGNzbFBrSG5RR2xwZnVaUTM5UkdWY29kQ3hUcUs3R0YycXlEY21tWER4UWFmOFJyT2ktNDd4UlF4MjIwOTVtU2dWaFBPd1VkYklIZWVyNVVDTXYzaTR2U0lfTXY4ZmFHaEJZLWw3VWpLWg?oc=5",
+   "summary": "Pump Fun App Referral Code \"CUT100\" – How to Connect Your Wallet and Exchange Crypto Tokens Steady",
+   "published": 1797150265,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797155458,
+   "id": "fbd37e0ec52a7756",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d44d25ac145b3de0": {
+   "title": "Bitcoin’s Cryptographic Future Sparks Revolt Over Sidelining secp256k1 - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVXhsNWpDZkozZXd1eE5mQTJuZVZJYkx4M2VtVXZwaWtvWl91Q1ZUMW5sQ1pZU0VlV1Fwa21PcFRTOGRaSWZTdnFOQjhoWWFhWXpsRlp6ZkUtQWVCYXQ3SHBwMUJLUHZ3NlFaNE03ZkU2dmNxVmkwc09KTXZqMWExcU1SYksyM0R4OGRYZWZTRFZJZWNGTkNJT0hmbW90eHJCcnpCS1NlWQ?oc=5",
+   "summary": "Bitcoin’s Cryptographic Future Sparks Revolt Over Sidelining secp256k1 Bitcoin News",
+   "published": 1797102900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797155458,
+   "id": "d44d25ac145b3de0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f64bc9118e96c47": {
+   "title": "I think 162.84M ADA bought in a day says ADA is ALIVE! | Cardano Feed - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xLVFhdFd6NDctdF9yb1lMTkgyTGJNNk9iZ0w4aEZHd2UyUVlZSVBLV1MyLTBtZTNaa0Vj?oc=5",
+   "summary": "I think 162.84M ADA bought in a day says ADA is ALIVE! | Cardano Feed Howl.Link",
+   "published": 1797098433,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797155458,
+   "id": "9f64bc9118e96c47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05e94d46d7231009": {
+   "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1BoMUJzVzB4c2dtaldIYzRjOFR0S1Qxdy03UDFhSWc5bWRhM1FpUU0zVWhNY1RzNzJDOGtwcmRUQUM3YWlBRDg4ZXR4UnBOTnRlZmU0aE5SM09CRlkzOS02bHhtUk1WWXpLc0I2YzBDS1JFM1JMWTFma2RRSlFOTnlHSlltalhncUVKMDhMS1M?oc=5",
+   "summary": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? Nasdaq",
+   "published": 1797090060,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797155458,
+   "id": "05e94d46d7231009",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
