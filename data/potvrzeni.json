@@ -11,22 +11,18 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1797169269,
-   "until": 1797176469,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797180664,
+   "until": 1797187864,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1797169269,
-   "until": 1797176469,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797180664,
+   "until": 1797187864,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
