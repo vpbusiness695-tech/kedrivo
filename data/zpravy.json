@@ -1,22 +1,5 @@
 {
  "articles": {
-  "b11637e72e991977": {
-   "title": "Aster Sets 1% Daily Fee on Remaining ALP Holdings",
-   "link": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
-   "summary": "Aster has already stopped minting its liquidity pool token. Holders can still redeem it after the fee starts, but waiting will cost them.",
-   "published": 1796978237,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1796978459,
-   "id": "b11637e72e991977",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7cc46c20bc8c741e": {
    "title": "Bitcoin Quantum Risk: Why 33% of Supply Has Exposed Public Keys - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFU3T1Zfd045YWpqbldVQzJDclBaZldmb0ROYkp1aExwWWpadFhFZ3RjM1J2QTZ2ZkJoVmdMQ1BmVWs2MVd1ZmhkMkZkRkZ5YUtPTHVMUzFJOTdrSkcyWDREaHg2YmRaQ09qbi1xX3JMQzcxUTB2MlFac0haVWh3YmtxRnVSODhFQVN0THptWklqaVdwdXFIZHVCck1CUTg1UjFVSDRVamo?oc=5",
@@ -34,30 +17,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "afffa9fd1c1db109": {
-   "title": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZkJmMkNUWHY1VWhmcUZrUk9BR0RDLThVRXZVUzEtaENtVGJTRlkxSnRSOWcwVDVyZnpDcXdOeHlQel9pVFB2SklvZXdvWFUzcEZRdm9UZkF0VE01aXNqcTY4M2I0YV9sN3VTdTloRmpSRXRPcFhGWFA0MVBKUWN0R19wOFRHT2ZBZjZJa3dJWFJSTWt0YzlFbGJzeDdiZlJ6VXdTM3pfXzRFOEowNGdKaGc5cFdZNDc2TUE?oc=5",
-   "summary": "Bitcoin and Ethereum ETFs Record $154 Million in Preliminary Outflows Following Fed Rate Hike FinanceFeeds",
-   "published": 1796978428,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796979063,
-   "id": "afffa9fd1c1db109",
-   "score": -0.929,
-   "words": [
-    "outflows",
-    "rate hike",
-    "record"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "4de2aa8067cd9b29": {
@@ -155,28 +114,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4468de1be6810a84": {
-   "title": "Bitcoin Sinks Below $47K as Kospi Crashes on AI Funding Fears - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nSGljRGtDX2ZLMG9icll5LXNJMXRWbW9YbzhqeHJWU1ZzNXEzcUw4M3J3TU5nUXEwVGlvM3kwcXl1bWJmUFBhODhaQnZMS0ZsZzNrRjVRbl9ud3V0NFBSSG1mMA?oc=5",
-   "summary": "Bitcoin Sinks Below $47K as Kospi Crashes on AI Funding Fears Bitbo",
-   "published": 1796978100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796979692,
-   "id": "4468de1be6810a84",
-   "score": -0.988,
-   "words": [
-    "crashes",
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "69328539f6c80514": {
    "title": "Hong Kong Opens 2 Chip Lines as Ethereum Enters War Mode - shattered.io",
@@ -492,28 +429,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0e5dda7f39d1b969": {
-   "title": "Goldman Sachs drops Bitcoin Premium Income ETF before launch | The Moon Show - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fakpQYnl3Rmh1cGdqWV95VjU4ay1DNVEtcFRwVm80cHhLcU5PazVZSzROM1dYM0RjYlpN?oc=5",
-   "summary": "Goldman Sachs drops Bitcoin Premium Income ETF before launch | The Moon Show Howl.Link",
-   "published": 1796978419,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796980865,
-   "id": "0e5dda7f39d1b969",
-   "score": -0.221,
-   "words": [
-    "drops",
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "379e7e61bb8edecc": {
    "title": "Ethereum: Vitalik-Backed PQ-Orbit Splits Developers Over Voting Power - Cointribune",
@@ -4256,27 +4171,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "89cfd3159164a257": {
-   "title": "Uphold Launches XRP-Backed Loans With RLUSD Payouts - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yLXRjZDZmZjJNQUMyblI4RERpbFVKdV8zTEpBY19aeDROakVsaWVVSW1qS280ejhZeF9lQ3QxSGxqZ0d5R3J6ZE4tM3pmeUxpV2YtNQ?oc=5",
-   "summary": "Uphold Launches XRP-Backed Loans With RLUSD Payouts bloomingbit",
-   "published": 1796978442,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796993459,
-   "id": "89cfd3159164a257",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5c6c7acb5c4deb15": {
    "title": "1 RIP BLIZZ to BNB - Blizzard Crisis to Binance Coin Live Exchange Rate - Bleap",
@@ -22303,25 +22197,6 @@
    "big": false,
    "cluster_size": 8
   },
-  "9e86d53d23ee4dd4": {
-   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
-   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
-   "published": 1796978160,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797052257,
-   "id": "9e86d53d23ee4dd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "c8ca69e2a1327a86": {
    "title": "Litecoin Whales Grow Despite LTC Price Crashing Since November - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN2s3OWpCM3cwNmR1elpaVlhQNDlVTlZGbmtULXZKZ19hUDVJTmRMRHVvazdQbUxzMXFYZndVUVc0aVhDMDUxNl9semVXRVVGanhNN0wtd1JyZEJKRWRJa1BaaTkybmxxVUJsVTE0UjJaNzZveGtLOHozM0VvTEhFTXA4YjQ3WTIydXJVVl9WNEduSVdCRE5NRFJnYURWaFNLMVE?oc=5",
@@ -32089,7 +31964,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "26c159e7df4e55ea": {
    "title": "Quantum Doge (QOGE) - $0.00007576 - Bleap",
@@ -37139,7 +37014,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "582e26a2b23d767a": {
    "title": "Cardano Foundation paper on DRep rewards accepted at Financial Cryptography 2027 - Crypto Briefing",
@@ -39786,7 +39661,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d208cbeb29728826": {
    "title": "Rate Bump Likely To Impact Supply Chain Issues - KCCR-AM",
@@ -43898,7 +43773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b34aec66443171e4": {
    "title": "1 ALIEN to ETH - The Alien to Ethereum Live Exchange Rate - Bleap",
@@ -43936,7 +43811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "26929c86813eb367": {
    "title": "Midnight at One: The Milestones So Far #Shorts | Cardano Feed - Howl.Link",
@@ -44504,7 +44379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "68deb8dd3916f19c": {
    "title": "ETH price range on Dec 12, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -45301,7 +45176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6c30fd7157a0a8b6": {
    "title": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending - Yahoo Finance",
@@ -46822,7 +46697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fd448a9bec24847c": {
    "title": "Solana price prediction: Hylo exploit costs $9.9M - CryptoTicker.io",
@@ -47242,7 +47117,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5edb302f1f99540e": {
    "title": "1 QOGE to ETH - Quantum Doge to Ethereum Live Exchange Rate - Bleap",
@@ -47472,7 +47347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3a17dd4d47a1615b": {
    "title": "1 MUBI to ETH - Multibit to Ethereum Live Exchange Rate - Bleap",
@@ -48458,7 +48333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "37e5436b8bde742a": {
    "title": "Bitwise Ethereum Staking ETC (ET32.L) Seasonal returns chart - Yahoo Finance Australia",
@@ -48728,7 +48603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b9870ddd94e33324": {
    "title": "1 USFF to SOL - United States Federal Fund to Solana Live Exchange Rate - Bleap",
@@ -49032,7 +48907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "04aa6c43506b091e": {
    "title": "1 TRUMP to SOL - Trump Coin to Solana Live Exchange Rate - Bleap",
@@ -49503,7 +49378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c31589f5c6a017ea": {
    "title": "Hylo exploiter moves 1,428 ETH into Sky Ecosystem, PeckShield says - Crypto Briefing",
@@ -50075,7 +49950,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bcfde2110c09ce34": {
    "title": "After Six Weeks of Outflows, Bitcoin ETFs Make Their Return to Green - Cointribune",
@@ -50115,7 +49990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3339015b571cd622": {
    "title": "1 RENT to ETH - RentCoin to Ethereum Live Exchange Rate - Bleap",
@@ -50418,7 +50293,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c58889d14196100c": {
    "title": "Bitcoin Mining Profitability Hits Record Low as Difficulty Drops 7.18% - bloomingbit",
@@ -50461,7 +50336,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "374a0d526b008aed": {
    "title": "Dogecoin Holds Near $0.05 as Binance Futures Positioning Skews Long - www.tokenpost.com",
@@ -51600,6 +51475,225 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "6a4e888f82f27f48": {
+   "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
+   "link": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
+   "summary": "In November 2026, Luxor's ASIC hardware desk told CryptoSlate it completed a US bulk sale of 10,000 used Bitmain Antminer S19j Pro machines at roughly $38 apiece. Every Bitcoin mining rig is a purpose-built computer designed to run cryptographic lottery guesses competing for block rewards, where speed ratings count trillions of guesses per second, a… Read the full story on CryptoSlate Understand t",
+   "published": 1797150656,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "6a4e888f82f27f48",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f06a623c1e60183c": {
+   "title": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHF3OVhuV2pKWFpiby1HV1R5NlFBQ1hMY2dSa0hwcXo4QllOT1hZeDJfTXY0b0xkaEVYWXMzeTZua1JTSC1feVdOT1kwWHRuTWhmMTlIRmptb3dfaEFUbjRyS0N1T0VZZ2dFZGJ5UmNvLVNvSDNXQmVTak55VThjWGVVWkNGQ3Z0Z25vdWVzTnB5TXVCaUlFZXdMa1dIMTEtWDJYaDlNUWV2dm9HNk1neUZSVDQzeVVwcGh6UndKRWd6eEVRd3dWd3BaM3lwUS1VU3J4WGd6eGpmTS02N2dpNW51SXVtNHItQTVv?oc=5",
+   "summary": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger Stocktwits",
+   "published": 1797135720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "f06a623c1e60183c",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a74fda9846c9a998": {
+   "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wRG9iQW8xX3VWVzY4VjBSRVlYSExJTlZ1QVBqMVVOSkZvNUpYeFlYdkhrT29wX1hiRVdKdmJHU3l6cTFxQWVCMEFhWnAyU1hhcG1rUlQzUEdPZWlzZ1FoZ2d2OGdpZGdpbENTd2VreVpvM0tS?oc=5",
+   "summary": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again CryptoRank",
+   "published": 1797147122,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "a74fda9846c9a998",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "73a2e226be231434": {
+   "title": "1 FOMO to ETH - fomo to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42eDAydDRXbmZoN2REaHEwWjkyNC1GNXFPSVMxRHFMajlRNGhDUEV4M29iT1BRWjhOYmd5Ti14b1ZTUE5kTlJIWHNYT2M0YlpPNHc5cDZMTjN1UjRYN3ZlRWk0NjlLSmJMdUFLS2NfVm4?oc=5",
+   "summary": "1 FOMO to ETH - fomo to Ethereum Live Exchange Rate Bleap",
+   "published": 1797134743,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "73a2e226be231434",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0bdf027dd1d4f5e4": {
+   "title": "1 ARTIFICIAL to ETH - Artificial Coin to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11LTlicVBxYThpbVN5cmtfckpPbHNVUVlJZTdQeldlODBMSl9pUHVIX3RTaHA5WDAweHNwSmk4NFZnYWp5UFNkamtKQUE3Q3lVQ3FfNTZxS3RyLVZtaXBMOUhMUEVyWFJjOF9tdXhGWFhaZm81c21rcA?oc=5",
+   "summary": "1 ARTIFICIAL to ETH - Artificial Coin to Ethereum Live Exchange Rate Bleap",
+   "published": 1797138099,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "0bdf027dd1d4f5e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ae1ef605bd92f835": {
+   "title": "1 MATOKY to ETH - Matoky the Lemur to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9naUo3eTRuYzRnek9OeGdIdWFWYWxsQ1I0UFUtS2tRVTJvT1JIYlVua21wdXJUeGtlS3NHMU14YnlaNXZ5eGdyZUFpWVpZeXhQQVp0dFdTbEswTlU5c0E?oc=5",
+   "summary": "1 MATOKY to ETH - Matoky the Lemur to Ethereum Live Exchange Rate Bleap",
+   "published": 1797137936,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "ae1ef605bd92f835",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "81d025d8e03ef255": {
+   "title": "Hylo Promises 10% Bounty To Recover Funds From $9.86M Solana Exploit - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXZMV2ZWQTBFNjA0UEl1bzJvYnRPSUJnZmRUeVFyYjhVTWJEbHRxbXN6TG9EbUhHV2JZcXpzb1Z0enUtVWh1d2VDX3QxUEFkSkNzSDZPRTUyY1p0VjQyQjNmenRMOGRGVVczck1Wd0NvcFdLQ1p4RkRQdHN5S3RZamdmbmZNS0tIYTMtaFhJOVlzRWJDM25tVk9URQ?oc=5",
+   "summary": "Hylo Promises 10% Bounty To Recover Funds From $9.86M Solana Exploit Mena FN",
+   "published": 1797149183,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "81d025d8e03ef255",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "cd7eb5eaae56bbe8": {
+   "title": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRnBvNUoteERvNVFOMzhVdU1USEw1TkQ0cTlTbm5PX3hPS2cwQXA0bWpJM2pvVUdfaF9ibVJBSjR6QkszYlhtSjU1YXNzdExURG1oOTBaLU9jMlp2c0l4ZkZYZWRHdjNWSExXdE9aN0JGeV9RT1ZZdHJXWXgwRHhyUENSS3lCa2RxbmZndE5ZYUNfeFd6S0ROSGxpLXFhd0JldjhVYmFOa2NOY1IwdG43dmt3Q005OUQtX3NfeGpzNlZfRVhDdmIzcmhQaDd1T1ZPenVkUXhR?oc=5",
+   "summary": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? TradingKey",
+   "published": 1797140616,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "cd7eb5eaae56bbe8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1e747d33bcb3bdf": {
+   "title": "Coinbase Sets Quantum Security Deadlines: Bitcoin, Ethereum and Altcoin Wallets to Undergo Upgrades - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORy1aTGFBQU1BVFNaMW8yMUJUejhEa0RGWld4a3ZrdWlGZlFuVUM0VlNyRUgwX256ZkdJandfdjlhcnFqNWZuTEdzc1poZ2VBd1FiaE5kS3MtNTg1ZXROODV2MjdEbW5SZUg1OUhqYmdKeW1hQk5mV2lVSmFRcUlYb2daVG5aVHc?oc=5",
+   "summary": "Coinbase Sets Quantum Security Deadlines: Bitcoin, Ethereum and Altcoin Wallets to Undergo Upgrades Kriptofoni",
+   "published": 1797149460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "e1e747d33bcb3bdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a95f3a4e8950270e": {
+   "title": "Crypto Market Cap Falls 1.35% as Bitcoin Gains 1.52% Over 24 Hours - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mMUI5R3pUWHBtMkRBbXFJdG1ENWJIZ3hnSUp3U0l3b0xQLUU4ZEhNbkh5QXN0RHltWVF5MXg4UVFSaXB2QXJ1S2tzYngwQUNad0NLNk5vcDN3QQ?oc=5",
+   "summary": "Crypto Market Cap Falls 1.35% as Bitcoin Gains 1.52% Over 24 Hours www.tokenpost.com",
+   "published": 1797138713,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "a95f3a4e8950270e",
+   "score": -0.0,
+   "words": [
+    "falls",
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c678df620e73856": {
+   "title": "Futures traders: Ether coin-margined long positions rise 2.76 percentage points - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SVXBDcHRhLWw5ZGpyR192M1d6TGZWcWVwZWhERlZFWXY0QjNuU1oybFp1VDNZUUIxYkphRFV3bTNTVU9aNTFxQ0JJNzhvcTRLWUQxSlEtQ3B0dw?oc=5",
+   "summary": "Futures traders: Ether coin-margined long positions rise 2.76 percentage points TOKENPOST",
+   "published": 1797077075,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797151257,
+   "id": "9c678df620e73856",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
