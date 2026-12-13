@@ -151,12 +151,10 @@
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
-   "since": 1797186051,
-   "until": 1797193251,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797196860,
+   "until": 1797204060,
+   "status": null,
+   "trades": []
   }
  }
 }
