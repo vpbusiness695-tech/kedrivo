@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 974.78,
    "entry_ts": 1797091283,
-   "checked": 1797177058,
+   "checked": 1797177679,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,54 (12 zpráv za 24 h); trend: cena 39,96 $ nad 50h průměrem 38,86 $; RSI 14: 69",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": "181",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.34,
-   "last_price": 39.79,
+   "unrealized": -1.82,
+   "last_price": 39.77,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Will Litecoin sustain its rally as bullish momentum persists? - Traders Union",
    "fees": 0.487389,
    "slippage": 0.194955,
-   "funding": -0.07825,
-   "funding_ts": 1797148800,
+   "funding": -0.085347,
+   "funding_ts": 1797177600,
    "trailing": false,
    "atr": 0.4888256408486379,
    "shadow_rules": {
@@ -12439,14 +12439,14 @@
   ],
   [
    1797175255,
-   1766.3
+   1765.82
   ]
  ],
  "next_id": 179,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797177058,
-  1766.3
+  1797177679,
+  1765.82
  ]
 }
