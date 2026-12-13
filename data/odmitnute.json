@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 974.78,
    "entry_ts": 1797091283,
-   "checked": 1797163288,
+   "checked": 1797163853,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,54 (12 zpráv za 24 h); trend: cena 39,96 $ nad 50h průměrem 38,86 $; RSI 14: 69",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": "181",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.21,
-   "last_price": 40.18,
+   "unrealized": 10.41,
+   "last_price": 40.27,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,65 +58,6 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "RSI 70 je překoupené"
-  },
-  {
-   "id": 178,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 39.82,
-   "sl": 39.82,
-   "sl_initial": 39.25127224894582,
-   "tp1": 40.673091626581275,
-   "tp2": 40.95745550210837,
-   "tp": 40.95745550210837,
-   "qty": 61.8560855653645,
-   "qty_open": 30.92804278268225,
-   "risk_usd": 38.6,
-   "notional": 2463.11,
-   "entry_ts": 1797101454,
-   "checked": 1797163288,
-   "reason": "„Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi“; sentiment LTC +0,56 (7 zpráv za 24 h); trend: cena 39,82 $ nad 50h průměrem 38,93 $; RSI 14: 60",
-   "quality": 97,
-   "trend_ok": true,
-   "suggestion_id": "185",
-   "tp1_hit": true,
-   "partial_pnl": 26.38,
-   "unrealized": 35.11,
-   "last_price": 40.18,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi",
-   "fees": 1.860525,
-   "slippage": 0.74421,
-   "funding": -0.197724,
-   "funding_ts": 1797148800,
-   "trailing": false,
-   "atr": 0.379151834036123,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -2.0 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
-   "tp1_ts": 1797151560
   }
  ],
  "closed": [
@@ -11272,6 +11213,71 @@
    "gross_pnl": -15.92,
    "pnl": -19.3,
    "r": -1.0
+  },
+  {
+   "id": 178,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 39.82,
+   "sl": 39.82,
+   "sl_initial": 39.25127224894582,
+   "tp1": 40.673091626581275,
+   "tp2": 40.95745550210837,
+   "tp": 40.95745550210837,
+   "qty": 61.8560855653645,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 2463.11,
+   "entry_ts": 1797101454,
+   "checked": 1797163288,
+   "reason": "„Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi“; sentiment LTC +0,56 (7 zpráv za 24 h); trend: cena 39,82 $ nad 50h průměrem 38,93 $; RSI 14: 60",
+   "quality": 97,
+   "trend_ok": true,
+   "suggestion_id": "185",
+   "tp1_hit": true,
+   "partial_pnl": 26.38,
+   "unrealized": 0.0,
+   "last_price": 40.18,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi",
+   "fees": 2.476302,
+   "slippage": 0.990521,
+   "funding": -0.197724,
+   "funding_ts": 1797148800,
+   "trailing": false,
+   "atr": 0.379151834036123,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.0 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1797151560,
+   "exit": 39.82,
+   "exit_ts": 1797163560,
+   "exit_reason": "break-even",
+   "gross_pnl": 26.38,
+   "pnl": 23.11,
+   "r": 0.6
   }
  ],
  "equity": [
@@ -12418,6 +12424,10 @@
   [
    1797159690,
    1787.85
+  ],
+  [
+   1797163853,
+   1778.05
   ]
  ],
  "next_id": 179,
