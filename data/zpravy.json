@@ -1,187 +1,5 @@
 {
  "articles": {
-  "6cee015506917ff6": {
-   "title": "Uniswap Voters Weigh Raising Some v4 Fees, Cutting Others",
-   "link": "https://thedefiant.io/news/defi/uniswap-voters-weigh-raising-some-v4-fees-cutting-others",
-   "summary": "Proposal 104 would change what traders pay on selected aggregator routes without changing the mechanism that links protocol fees to UNI burns.",
-   "published": 1797013103,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797013271,
-   "id": "6cee015506917ff6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "55e6b99298634122": {
-   "title": "Dolomite’s USD1 Pool Still Nearly Dry After $27.5M Paydown",
-   "link": "https://thedefiant.io/news/defi/dolomite-s-usd1-pool-still-nearly-dry-after-27-5m-paydown",
-   "summary": "Dolomite’s Ethereum lending contract held 0.063 USD1 on Friday against 75.36 million supplied. Lenders withdrew nearly all of each of the 13 World Liberty repayments Bitquery tracked within a minute.",
-   "published": 1797012989,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797013271,
-   "id": "55e6b99298634122",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d741fc91fc28feaf": {
-   "title": "Clear Street Adds Weekend Trading for US Stocks",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/clear-street-adds-weekend-trading-for-us-stocks",
-   "summary": "The first session is set for Friday at 8 p.m. ET, with eligible stock, ETF and depositary receipt orders routed to off-exchange venues.",
-   "published": 1797012925,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797013271,
-   "id": "d741fc91fc28feaf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "38cc1088edfd0f02": {
-   "title": "Bitcoin Will Rely on a Small Community to Make It More Secure - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTJsbHN1Vnh2NFUwNWdIMDNzUVF2b184YktsaEFiZ2R2OEI5Z3lBVnNJV0RKWWNpOUhyMlh5dTgxQnZLX3I4MkV4UDM1aWN0R1l5cEs1SHVnOGRUZTVFQkJNVC11ZlNSUjZ2bmd0dzdxRVRTOENIWDdlcURWNFQxOW0tTDQ3NW1qM3lSY1dGQ0lLdFkxd2d3SDRyYW9jdFBzelJ6U0JfbnZoaWhUdHNCYzRZU09hX0tkYjZoTm9PTy1FR0RvbU50OVFn?oc=5",
-   "summary": "Bitcoin Will Rely on a Small Community to Make It More Secure Bloomberg.com",
-   "published": 1797012792,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797013271,
-   "id": "38cc1088edfd0f02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2ceb981929dba2aa": {
-   "title": "Altcoin Newsletter #303 - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VN0VSb0RzcUFRV1lXSXpOVV9FZGVQS2JqT2ZGeTZMREZhWDNEX0FObUlMcm1UY05mYUdV?oc=5",
-   "summary": "Altcoin Newsletter #303 Howl.Link",
-   "published": 1797013002,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797013271,
-   "id": "2ceb981929dba2aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26d7d573ed953868": {
-   "title": "Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges - Hokanews",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yUkpEcUROOGhqUXVSOXluWDM4MGJpbXVuX2FJTk5lWVVsV29VMzVjNmpvZm90R3Z2MGd4RUhxdmxfamZjOWpaRVl2TWU1dDI1SW0yNzN2NVNpRmhwRkxVV3FKVkk4eUVvSFJsV1NmY2FmMkNxSVAwY1Nn?oc=5",
-   "summary": "Chainlink Eyes 40% Rally as Whale Activity Surges and Bullish Signal Emerges Hokanews",
-   "published": 1797012720,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797013271,
-   "id": "26d7d573ed953868",
-   "score": 0.996,
-   "words": [
-    "bullish",
-    "rally",
-    "surges"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e361524590e6718a": {
-   "title": "Washington judge rules Coinbase staking is not a security and sets aside $4 million fine - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVjJGeUNNRmlUNnJvNk5pUk1KdVZURmZEUlZNTXlLTU1WS1g0SWRrOXY1LUFUYm9RdFRvOF9odExoUF8tbm83dkxRMEhWN1hKRnpvVlJLNlcweEhibGs3bjB2MnNFX2xjTkhiNTRVM3I1UkFweXFFd1kxRzRUSnBTdEl2UDRCTVNlcnU2aGwwOFl1M0ZldDJ2MHVyNVB1ZjNBWVZ4aW96MnMtMEplVGJ0NC1mMWFBUQ?oc=5",
-   "summary": "Washington judge rules Coinbase staking is not a security and sets aside $4 million fine Startup Fortune",
-   "published": 1797012672,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797013271,
-   "id": "e361524590e6718a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "093d36dfdda65d1d": {
-   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-   "summary": "Trump blames the Federal Reserve for stocks slumping. Is he right? CBS News",
-   "published": 1797013048,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797013271,
-   "id": "093d36dfdda65d1d",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c2cb855e656bf43": {
-   "title": "Fed policymakers express concerns about inflation path - The Mighty 790 KFGO",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVlWak4yTk05MTZjQ2dTdDNsYzRsczdxOGNYSkFqVU90TUxIcHdVWkV1aEhkWEdtdGwyTkQ1SXYwVnlmRnpiYkNTUkJYeWpqTDBORGc1akRpcEFoa0Z3YVc4czR4ajNsRjRMaWo5WG5SWkxmOFhLWS1RQlBQUm9wSWFnY2dmbVFIN1Jv?oc=5",
-   "summary": "Fed policymakers express concerns about inflation path The Mighty 790 KFGO",
-   "published": 1797012947,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797013271,
-   "id": "2c2cb855e656bf43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "893eaef4f674cdcc": {
-   "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
-   "link": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
-   "summary": "Glassnode’s November comparison shows a gap that also appeared in one-day snapshots of NVIDIA and SOXL perpetuals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797013207,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797013891,
-   "id": "893eaef4f674cdcc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0bc78a5553f7eb5a": {
    "title": "Hong Kong Passes Crypto Tax Break for Funds and Family Vehicles",
    "link": "https://thedefiant.io/converge/regulation/hong-kong-passes-crypto-tax-break-for-funds-and-family-vehicles",
@@ -212,27 +30,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17f4c8b692e316af": {
-   "title": "XRP Slide Puts Evernorth's $846.6 Million Treasury Under Pressure as Token Sinks Toward $0.50 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZWVY5NTRxVElxbnBKMG5mdEtPYU1rdDFpSE9MOTdCcF9SVmxYVmdya3JBalF5SnBiZ09kNGxpUTRXVjVHZWdaeEg2SlRpeXNLVGtPcmRWUkR1b0VmRVRJaDB4ckhJQ2YxVVFLRl8yWkQ0Y3Z4a0E?oc=5",
-   "summary": "XRP Slide Puts Evernorth's $846.6 Million Treasury Under Pressure as Token Sinks Toward $0.50 BigGo Finance",
-   "published": 1797012900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797013891,
-   "id": "17f4c8b692e316af",
-   "score": -0.716,
-   "words": [
-    "sinks"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -350,27 +147,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ff34f710f2389933": {
-   "title": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQXFYdXNTSkpjcEI1b2xDS2VMcVBlWU9nb0pHejgtdWlZLUdhSjlpQ0YyT2s1TExNbTFTQXdXM0J4QmdkU0VTTUxrcHdVdTRHbGRyWFVBS2VXdHMzOHJ3cjIxcEF6alozSWpEN2pPZXRLUzJidU8xOTZSajdmclFZejBVdURrNHBBZzhaY2t6OHpqWVIxV2x0MDhWS2JVQkFnT2xuRkVrd0twSEZlOWU5UUVzRXpxbTNxaWcwQg?oc=5",
-   "summary": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. The Motley Fool",
-   "published": 1797012661,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797014469,
-   "id": "ff34f710f2389933",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "1aafbf320b73d86d": {
    "title": "Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now? - The Globe and Mail",
@@ -4536,25 +4312,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4dcef55a5a45ac9b": {
-   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmczaGVjQ2F3dEpOOGdRejkyZHc5NHhOMWRaZXZKVnQtaGE1dk1NY2VITmVZbkhfOUp5aGpfcTZWWWVXTDhrVGZ2UG1JOGZYOG1pSmdmQ05LanhldVBMZExhS1c0MERrWGdBZWJkbkZNX3V0SWZtLS13TlZBVE9XXzBFVE1EbGZwRjhyMXU0TEg?oc=5",
-   "summary": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Bitcoin Magazine",
-   "published": 1797012964,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797033700,
-   "id": "4dcef55a5a45ac9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -21840,7 +21597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e62eca02adfdfbee": {
    "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - The Motley Fool",
@@ -28298,7 +28055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6fd8f855e298c9c1": {
    "title": "1 ETH to BELIEVE - Ethereum to believe in something Live Exchange Rate - Bleap",
@@ -30665,7 +30422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e4816bd62d9c6e9f": {
    "title": "1 USPR to ETH - United States Power Reserve to Ethereum Live Exchange Rate - Bleap",
@@ -40976,7 +40733,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8ee69c621dd6d9a9": {
    "title": "Upcoming Crypto Listings: Which 10 Projects Could Still List by 2027? - CoinGabbar",
@@ -43639,7 +43396,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "29986309c858704a": {
    "title": "U.S. $10.8 Trillion Retirement Market May Open to Crypto Under Rule Taking Effect in February 2027 - TradingView",
@@ -45045,7 +44802,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "472b8020ead4522a": {
    "title": "Credit card bills might go up for millions: ‘Unwelcome news’ - MLive.com",
@@ -45178,7 +44935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d6b2329463642a63": {
    "title": "1 MAGNUS to XRP - Magnus to Ripple Live Exchange Rate - Bleap",
@@ -45307,7 +45064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "33691cef139b2f6d": {
    "title": "1 CRM to ETH - CreamCoin to Ethereum Live Exchange Rate - Bleap",
@@ -45345,7 +45102,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e533c6bceecc3bb3": {
    "title": "1 SHOWERDUMP to SOL - Shower Dump to Solana Live Exchange Rate - Bleap",
@@ -46249,6 +46006,99 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c963d0bba5764662": {
+   "title": "Convert 50 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wb1BUbVRRMUJNZi1kQ3V1OGRHd0xNWnAtZ2NGend1cE1aYldreTdxbUhuNlJleUN1YVRBaHJLNGRJLTZVNFgwWDR6cE9MMnp5aXRsYTFkanhjcHM?oc=5",
+   "summary": "Convert 50 USD (United States Dollar) to BNB (Binance Coin) Bybit",
+   "published": 1797120000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797186051,
+   "id": "c963d0bba5764662",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "487be371122b43dc": {
+   "title": "Dogecoin price on Dec 13, 2026 at 12pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFRLclg5ZmNCaW9YWUNpeFJ2RjM4dXQzLVdvZ0hqVkYxVzBuZ1NyU0loanRFbzhJM3cyU0xYZ3MzSGlfeFpoNXdrbXRJbHdiUlJoVTJsU1dXY05VdTlQTEhxN1pJbm5YZ3dZdjRYaHRmRjNfUUVTQWcxdVZRUGlTNFJ3aVNieVZqMzZuMWxjYjFnbFFZNTN2VEh0SE5kUnVVVEd4bEM3MTBHVGQ1cmtFdmhmc2NSQQ?oc=5",
+   "summary": "Dogecoin price on Dec 13, 2026 at 12pm EST Prediction Market Robinhood",
+   "published": 1797177864,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797186051,
+   "id": "487be371122b43dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4975a3eeadc277bb": {
+   "title": "Dogecoin price: Dogechain records verified post-quantum signature test - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSWxsUVI2cU1vaWNlZHYwcW5fYnBIQVoxY2FDcWxwak4yQlo4aXREa0FHZDZrZlRYSXA4am5RT1NFSmp4VlJ2S05Kc2NTcnh2c08xa1JzNXhISWo3d2tIVV9zeVBoN01lQk0zZjdLb01TTUNObVp5U2gtYVV3R0ZJZ24wYzVnR29lSFZJN0VhUVNKQTZhTzBHeVhwVHQ0aWllYWEyejFYRkRZdTVrLUJZYVhtZmJjZUtCX3d0OUtXTFRWeTRTNzU2ZUhfdw?oc=5",
+   "summary": "Dogecoin price: Dogechain records verified post-quantum signature test ad-hoc-news.de",
+   "published": 1797163665,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797186051,
+   "id": "4975a3eeadc277bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a85587bf5e1b8057": {
+   "title": "Initia Price Bullish Daily Structure - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDcxRFNCLU9DX3BueXE4YWRpendoUGZqYnZKM05XcHI2VmVtU0E0X1otVGN5TndDdTA5TGhUczQ2eFhJNmRLMkYwck5Lc3pSY3ZzOUNpOENaSUdTTDJjNUsxUm9FTFVXUmhmRy1xZFMyeGwtY1RwTmxlT3kwX2psZTVGRDFjN3U3RzY1b1hIVElGMzN4MFE5bGlCY201OW8tT0VOcEoxYWNsY0h2?oc=5",
+   "summary": "Initia Price Bullish Daily Structure The Cryptonomist",
+   "published": 1797185188,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797186051,
+   "id": "a85587bf5e1b8057",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25c7b56877713f06": {
+   "title": "Is Broadcom Stock a Buy Right Now? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQamEwSTZSRzFiUGlqME9ONERVajZvRzBrb3VBYlhFWDFRVWg2SEVEOFBVSkI1Yzh6bEIydzh0b1FWSHRrRDUzSHdBc1JrZlpFcVJ2dTlNVFJnM0VqWkZ3LWc3SzlMZWh5WGdsQzl1VHJkRFJTaG5kODNYdzdkYzJrdlhXelBkUkxTUll0WmtUTzBWNFFnRG83VzhkU1dIYTV6ME0wNHJZd1FkRThxY0ZFOG10RVZXT2pmVkFHdg?oc=5",
+   "summary": "Is Broadcom Stock a Buy Right Now? The Globe and Mail",
+   "published": 1797181250,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797186051,
+   "id": "25c7b56877713f06",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 2

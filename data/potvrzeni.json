@@ -127,12 +127,10 @@
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1797073294,
-   "until": 1797080494,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797186051,
+   "until": 1797193251,
+   "status": null,
+   "trades": []
   },
   "BNB-short": {
    "coin": "BNB",
@@ -147,12 +145,10 @@
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
-   "since": 1797174660,
-   "until": 1797181860,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797186051,
+   "until": 1797193251,
+   "status": null,
+   "trades": []
   }
  }
 }
