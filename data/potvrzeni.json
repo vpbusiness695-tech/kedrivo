@@ -133,6 +133,14 @@
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "BNB-short": {
+   "coin": "BNB",
+   "direction": "short",
+   "since": 1797164459,
+   "until": 1797171659,
+   "status": null,
+   "trades": []
   }
  }
 }
