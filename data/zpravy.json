@@ -1,60 +1,5 @@
 {
  "articles": {
-  "39d6ff7580462e01": {
-   "title": "Ethereum holds 48% of stablecoins and 41% of tokenized RWAs - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLU3pITFlFVnM3aU54VkpkaURmdVl4N3hNbnNaSEtEQU01YVRDcHJma1pVcEtaOHBrRnlYaUl0XzBlaHFfWkFZVFBPY3gzT3FxTml1dUhHWVRsd0dnYmg4TUtQMlR6LU0tNksxOHFHRlg1cXZpZWhBamEwdE1lVk0?oc=5",
-   "summary": "Ethereum holds 48% of stablecoins and 41% of tokenized RWAs Crypto Briefing",
-   "published": 1797015886,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797016256,
-   "id": "39d6ff7580462e01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4a18b35309cdf3cb": {
-   "title": "XRP price at Dec 11, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWVyN2VfQ1ZyZm5GZFhCVzloQ2lod1ZuTmFJUXhYTm9lYmVmR0JXWmJkT2tnejFPdFdmYUdkQ3lBNncxcEpVWTRWdnZBX3hWX3BxRlZIdHBoN2xBMlhqcnhwZjJLZDRZVzlZSnZkc3pfdHpTUXJ5M0ladXY5RHl1ZGl3Y0hHNUM1MVhMS3hINFBOd3ZxZEJhaUdJQ3lzdmp0dXl0bjRDSk9wMGpxOFE?oc=5",
-   "summary": "XRP price at Dec 11, 2026 at 3pm EST Crypto Prediction Market Robinhood",
-   "published": 1797016089,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797016256,
-   "id": "4a18b35309cdf3cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 33
-  },
-  "ec417b4311f7e7f7": {
-   "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
-   "summary": "Nvidia Makes Changes To Block China's Access To Its AI Chips Investor's Business Daily",
-   "published": 1797016020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797016256,
-   "id": "ec417b4311f7e7f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1dbd3ee74d3e21a6": {
    "title": "Patel Bought Chip Fund the Day Trump Announced a Tariff Pause",
    "link": "https://thedefiant.io/frontier/regulation/patel-bought-chip-fund-the-day-trump-announced-a-tariff-pause",
@@ -109,25 +54,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d006909cec86dd65": {
-   "title": "Fed’s Goolsbee Warns More Aggressive Interest Rate Hikes May Be Needed - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01qSEJMYVJ1ME9UMEZ3ZWpRVno0VFJLTTFNeW42dEUtbG5mVlU4dGJQNXJCR0hSdVA1QnVLZVRmS2JaWnRwSE1QclJhY2pwdi15UmU4c0t3WW5neVhfcld2SGZJTHRaa29CMTFzX3lvSjZJeDdDRFdUbmdLdUJ1aVZfcVNZcEpnbGFTcA?oc=5",
-   "summary": "Fed’s Goolsbee Warns More Aggressive Interest Rate Hikes May Be Needed Barron's",
-   "published": 1797016200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797016864,
-   "id": "d006909cec86dd65",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -828,25 +754,6 @@
    "id": "4a7c766f816679d3",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7e9ba4ab88c52f3": {
-   "title": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZ2V2YUxTQ0xXbDhFaFJPWHVXQlpHV05YN05nMWlkbGk1c2habHFlTjZ2dGgtS3NRRzdzcnFLYVpKaUkzd09vUHZHQ3ZGSTNXd1VVRXFNbVhZMHBwdGJqWUJ3RFdXV3ozcXRkZmpOUzJETk03eEFrMXFfMWVKc1oxc0RmVVRIbEtIWU1lNElpVmlobXBkRWVBOUx3TG9SZm14X1l5SjZEakZjZHZZdjRkZ1NDc25RVS11MkJZejFxUzdmUnVvTUVZUW9JSUdLcjUtV2c0WFdTdE02N0R3VHQzLUtnRi1sTlJPUkdWcERPdzBkS0I3QWdSS21YaVFvY2VZLUtFQWRuc2NFNi1zb3p3SUdrNnF0cmo3b2ltUXd1RG9oRjRoMHlNVA?oc=5",
-   "summary": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25? 24/7 Wall St.",
-   "published": 1797016080,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797020461,
-   "id": "c7e9ba4ab88c52f3",
-   "score": 0.422,
-   "words": [
-    "up"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -3053,23 +2960,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b300876935f3a03": {
-   "title": "These Privacy Projects Lead the Way in Development Activity! - Santiment",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZS1ldXQwWC1vbjZtd3dTUlRZYTZ2eXRnY3RCSV9TNnZ5T1hRSVdPR3lucncxT216aHdKNVp0WXpfRzlrZVNCejdJVUVmRjAwRmF4N2Vsc2JVNnlvS09JWXplZjRPSGc0ZkNDXzdVZFZwT3RidWVOcHMtcWFDTnFHa1ZOemM2SmJ2UkJ4aDN6R1F0eURhUzVRZFhNTEhDTkZKOTFRbmZjbjU?oc=5",
-   "summary": "These Privacy Projects Lead the Way in Development Activity! Santiment",
-   "published": 1797016180,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797028269,
-   "id": "1b300876935f3a03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -21707,7 +21597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "5d288582efc6b359": {
    "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases - WSJ",
@@ -21953,7 +21843,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6c3e095ac084ea66": {
    "title": "Opinion: “$120 Was Probably the Floor” for Nvidia, per a Fund Manager. Time to Buy? - Yahoo Finance",
@@ -22118,7 +22008,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "c379c963102bb9ef": {
    "title": "Opinion: “$120 Was Probably the Floor” for Nvidia, per a Fund Manager. Time to Buy? - TIKR.com",
@@ -22135,7 +22025,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c402296f3bb04039": {
    "title": "Nvidia warns AI data center partners face funding, land and power shortfalls - PrimeXBT",
@@ -22381,7 +22271,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "b477628a606fcbf4": {
    "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade - TIKR.com",
@@ -22778,7 +22668,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "26745f39395c9a9f": {
    "title": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com",
@@ -23350,7 +23240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "20d6b01c820f67ea": {
    "title": "Live Ripple USD Price Today: RLUSD to USD, Market Cap & Charts - CryptoDaily",
@@ -23403,7 +23293,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "fc75bf8cdfa02f65": {
    "title": "DXY price forecast: dollar holds near 21-Month high ahead of fed rate hike - Equiti Global",
@@ -24207,7 +24097,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "f513e948b6e0ca50": {
    "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -24591,7 +24481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "3b41a681154ddf35": {
    "title": "Base aims for 12 to 24 hard forks next year, says Jesse Pollak - Cryptonews.net",
@@ -24646,7 +24536,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "25129b1fcd8dea54": {
    "title": "What Happens if Dogecoin Falls Below 4 Cents? - The Globe and Mail",
@@ -25185,7 +25075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "da0f706dc1a9f325": {
    "title": "1 UKFLMS to ETH - UK FINANCIAL MOONSHOT TOKEN to Ethereum Live Exchange Rate - Bleap",
@@ -25510,7 +25400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "e84baae7d778afaf": {
    "title": "1 SPACEMOON to XRP - SpaceMoon to Ripple Live Exchange Rate - Bleap",
@@ -25548,7 +25438,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "e13f62544f22da23": {
    "title": "ADA Futures Go Live for Revolut's 16 Million Crypto Users and Robinhood Traders - CryptoDaily",
@@ -25700,7 +25590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "c935b71b0a7fcdc5": {
    "title": "XRP Price Rebounds, But Can the Bulls Defend $0.65 as Bearish Pressure Persists? - Coinpedia",
@@ -25944,7 +25834,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "18e74224ad0efce1": {
    "title": "Fed's Cook says central bank has more rate hikes ahead of it - صحيفة مال",
@@ -26178,7 +26068,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "843fac16a47e36b6": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -26911,7 +26801,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "b9dd52779061ba29": {
    "title": "BlackRock’s Ethereum ETF drew $242.7 million, b... - Pluang",
@@ -27139,7 +27029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "42ce9c9e657c215b": {
    "title": "1 XRP to APE - Ripple to Ape Live Exchange Rate - Bleap",
@@ -27306,7 +27196,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "84410e72f708f7ef": {
    "title": "Ethereum Spot ETFs See $3 Million Net Outflow; Fidelity FETH Leads With $43 Million - TradingView",
@@ -27744,7 +27634,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "4c0fae96bda1d37b": {
    "title": "1 ETH to EMZMEQ - Ethereum to Complete Failure Live Exchange Rate - Bleap",
@@ -28430,7 +28320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "134c3fdb9b9375c3": {
    "title": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout",
@@ -28483,7 +28373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "c83931cf788db8d4": {
    "title": "Highest temperature in Chicago on Dec 13, 2026? - Coinbase",
@@ -28855,7 +28745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "bd875f719d26cdf9": {
    "title": "1 BNB to SKYLINK737 - Binance Coin to Boeing 737 Skylink Live Exchange Rate - Bleap",
@@ -28990,7 +28880,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "b3b6996802721d1f": {
    "title": "XRP Maximum Drawdown Exceeds 80% in This Bear Market: Is It Time to Buy the Dip? - TradingKey",
@@ -29064,7 +28954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "2ef7481b110598da": {
    "title": "1 GOATIE to XRP - Goatie to Ripple Live Exchange Rate - Bleap",
@@ -29888,7 +29778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "aea3b8084560c7ce": {
    "title": "1 NBR to XRP - NBR to Ripple Live Exchange Rate - Bleap",
@@ -30021,7 +29911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "878a5905db601f76": {
    "title": "Strategic Bitcoin Reserve Hits 'Breakthrough,' Says White House Digital Assets Director Patrick Witt - Stocktwits",
@@ -30174,7 +30064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "85cc3f74eaccb6af": {
    "title": "1 AU79 to XRP - AU79 to Ripple Live Exchange Rate - Bleap",
@@ -30970,7 +30860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "ad36bd8c216adccc": {
    "title": "1 FIGHT to SOL - FIGHT to Solana Live Exchange Rate - Bleap",
@@ -31448,7 +31338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "6aa458d547b1b281": {
    "title": "1 MDFP to BNB - motion-defined from perception to Binance Coin Live Exchange Rate - Bleap",
@@ -32297,7 +32187,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "6bbf5c61fc9d7036": {
    "title": "Bitcoin Falls Below $74K After Hot US Inflation Fuels Fed Rate Hike Bets – Solana, Ethereum, XRP Hit Harder - Stocktwits",
@@ -32974,7 +32864,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "c4114d6adb2992b7": {
    "title": "Hylo offers its Solana attacker a 10% bounty after a 9.86M hyUSD pool drain - Startup Fortune",
@@ -33675,7 +33565,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "5ed686695b0bef6d": {
    "title": "1 PIXIU to XRP - PIXIU to Ripple Live Exchange Rate - Bleap",
@@ -34275,7 +34165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "13eb4516c74980ba": {
    "title": "USDT Loses $3.6 Billion in 30 Days as Trump-Linked USD1 Supply Plunges 35.8%, While Ripple’s RLUSD Grows - Howl.Link",
@@ -34911,7 +34801,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "9e879c6e27b96012": {
    "title": "Ripple CTO emeritus David Schwartz questioned w... - Pluang",
@@ -35437,7 +35327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "4b05e89175a8466e": {
    "title": "1 SHIPPY to ETH - Shippy to Ethereum Live Exchange Rate - Bleap",
@@ -35759,7 +35649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "66ea997a629d8380": {
    "title": "Nebraska AG Mike Hilgers Sues Kalshi Over Illegal Sports Bets - Bitcoin News",
@@ -36468,7 +36358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "5951396c0afdbfc9": {
    "title": "1 ARTIFICIAL to SOL - Artificial Coin to Solana Live Exchange Rate - Bleap",
@@ -36999,7 +36889,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "951f504775542261": {
    "title": "Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback? - Livemint",
@@ -37366,7 +37256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "3cfee9fc49d2c56f": {
    "title": "Dogecoin Funding Reaches 10.2% Annualized as Open Interest Rises - www.tokenpost.com",
@@ -38241,7 +38131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "12b8935f2f38f54a": {
    "title": "1 NOF to SOL - National Oil Fund to Solana Live Exchange Rate - Bleap",
@@ -39698,7 +39588,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "c376a16d4792651b": {
    "title": "Vitalik Buterin shows Ethereum support while traders remain cautious with price consolidating - Traders Union",
@@ -41318,7 +41208,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "43996a11e0624057": {
    "title": "Solana Launches Post-Quantum Working Group as Crypto - Coinfomania",
@@ -42116,7 +42006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "360eab348a96b8ba": {
    "title": "Ethereum Name Service advances as sustained buying keeps momentum stretched - Traders Union",
@@ -42725,7 +42615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 40
+   "cluster_size": 38
   },
   "0e8dfdb3aabdc319": {
    "title": "1 SUNNY to SOL - The \"Investor\" to Solana Live Exchange Rate - Bleap",
@@ -46227,6 +46117,25 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3066e50952a889d8": {
+   "title": "Bitcoin Options Expiry: $12.4 Billion on Christmas. Can BTC Hit $64K?",
+   "link": "https://bitcoinist.com/bitcoin-options-expiry-christmas/",
+   "summary": "Bitcoin faces a $12.4 billion Christmas Day options expiry in a four-exchange snapshot, while Deribit’s $64,000 max pain sits roughly 34% above BTC’s price.",
+   "published": 1797188112,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797189075,
+   "id": "3066e50952a889d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
