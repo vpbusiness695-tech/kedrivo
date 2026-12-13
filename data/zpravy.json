@@ -19,27 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "05bc251d48553c6f": {
-   "title": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmlyYTdSclB5M3cxR3N0SUZMbmpLTnZPUG1UaFAxTWEteTVLMjdxeDNpUkVmbzViN1hKdlVGc1dNZlZTcVhsM1FnRmRsQ01BZW5kbDlITUg5UUloMXQyNnpPbnlfOV85SjJKRWFrRWpmV2RlNWdGeHVNM0lkNEYwNjYzMzVtblBPV0tWWXE0andNUklHSzN6LVNfWVA4eEhQcndKZk1FOA?oc=5",
-   "summary": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside CryptoPotato",
-   "published": 1797032700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797034259,
-   "id": "05bc251d48553c6f",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0a4244e38d87654b": {
    "title": "XRP price at Dec 11, 2026 at 8pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHFVQV9PN1loLS1LMVVjRjZ0a2xJSW05MzI3SFpBU01QYnlNb3F1azdieDk0SEZWVlgxclJTNktGbTZSamFIdEdKWEpGMkIxRnM3Nkt4UkwzQU5GV211b2NsRGFPU3UwSXMtNXBJb1F5dGtsc0FGN3Q2NTg2VVhNeDBsYVhFb1QwUVNDNnAtUXdzVjI0SDBuWUlXNDRoXzk3MS1ncV9DeGNxRDFYRHc?oc=5",
@@ -506,23 +485,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 23
-  },
-  "5dbe90cb84e1760a": {
-   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
-   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1797032726,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797039075,
-   "id": "5dbe90cb84e1760a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "81879ad124835e9b": {
    "title": "Goldman Sachs Abandons Plans to Launch Bitcoin Premium Income ETF - Bitcoin News",
@@ -5894,25 +5856,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "6ec836e94d8e74da": {
-   "title": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0FTcmZsX2w2ZzNMdGtpbFktd2FWZjdCRG11QnIxQmdMNE0wZHFkb0Z6dEVoNGFvUXRUd0JWWHRUUjB2Slk1RkR0MWNNal80MkpDSHJiNEdmV0JTMXlpWnMtVUVtNk91T2paZzRvSjd3RXZhX0NlWmRwRE5GMURJMzVLZjMxdm9ybUtVMFBhQ0NsRWFjX0l1VXhhd3Rvb0xuVUVmZjk4YUc?oc=5",
-   "summary": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume Bitcoin Foundation",
-   "published": 1797032960,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797069059,
-   "id": "6ec836e94d8e74da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "99fb68c8530cf4df": {
    "title": "1 SPCX8F to SOL - SPCX8F to Solana Live Exchange Rate - Bleap",
@@ -45520,6 +45463,42 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4a75467f03d6839": {
+   "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
+   "link": "https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot",
+   "summary": "OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers’ limits in Google’s own apps untouched.",
+   "published": 1797205438,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797205852,
+   "id": "c4a75467f03d6839",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b67af2faffe796a8": {
+   "title": "Can Dogecoin Reach $1 as Billions of New DOGE Enter Circulation? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUFqTG01SGtEYkM2cjJJc2dnRUpVTy1BbGdVSURwREU5NWtTMHo0bGpLTkFybWpmT3dQSEZHQkVRXzZJVVhieUtGMU9sRUJCMGZLeTVVNmk5UjlxZzRpVzlXRU5oSUhJdjNHbmdCTEJVY0luR3F3UV90bHZnOUFDdFhRU0wzSFhtVU5MQ3d2MnR3M2xJWVpoQVkzMkJaUXhidGRHQ3FKRGdBUThTdVNfaTNWTnh5S3NvV29YUnln?oc=5",
+   "summary": "Can Dogecoin Reach $1 as Billions of New DOGE Enter Circulation? 24/7 Wall St.",
+   "published": 1797205020,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797205852,
+   "id": "b67af2faffe796a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
