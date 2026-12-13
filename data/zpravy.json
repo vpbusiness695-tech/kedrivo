@@ -1,41 +1,5 @@
 {
  "articles": {
-  "8afcf34776ac4057": {
-   "title": "GPT-6.3 Astra Trails Fable at 23% of Benchmark Cost",
-   "link": "https://thedefiant.io/frontier/ai/gpt-6-3-astra-trails-fable-at-23-of-benchmark-cost",
-   "summary": "OpenAI is rolling out its new flagship to eligible users in ChatGPT Work and Codex. Direct analysis of audio and video recordings is also rolling out in both products.",
-   "published": 1797018230,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797018664,
-   "id": "8afcf34776ac4057",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "254da88c3c6b012a": {
-   "title": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWZhUlg1OWxjV1kwR1dKN2J6TVhYUHBzOFpJTk1YRjdpNXpzTVlqbGtMN0N6WGpsNktkWGZ1QzZRelZfVFhUWjFnYTdHRlpFRUx5YjF0SVJhRlZqaVAyMmZVU05tbVRuRFVWcVpISFNuN3lfdWd6NTdqY0x1QkhCR2FnRmhaNzRSbUJSdHVieWZJdW4zWjlPb21sM3Y0enI5dUt5QkduS1lMRGpydjI0T3pYZUFxUHJVREE?oc=5",
-   "summary": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? 24/7 Wall St.",
-   "published": 1797018180,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797018664,
-   "id": "254da88c3c6b012a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "5cf889f0df7466a4": {
    "title": "US Expands Export Controls on Quantum Computing Gear",
    "link": "https://thedefiant.io/frontier/regulation/us-expands-export-controls-on-quantum-computing-gear",
@@ -223,23 +187,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "9f8e3d8b849b8c62": {
-   "title": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXNobDJMUUd5XzF2a2d5R2VwNEZaY0I3M3NWMHBDWDg3Nkhyd19fWXE0Yklhd1dnRVpmMXlIOTZ2bTBfS0pPdVMxQlBqOXoxaEl5UlhDSWZuTWZGZHEzTlRxVjhGdndWYkNveHV3WTJEU0ctRzMtNk15VnV3d2o3ZEtpdmtac3luNnlXQU0tUEloOEtLci1BNW5ycU50TTl6U1VhSDhQdlpQeENZN1g2UUU1RGZCbWM2MFRF?oc=5",
-   "summary": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now The Motley Fool",
-   "published": 1797018121,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797019855,
-   "id": "9f8e3d8b849b8c62",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "db45183f4621abf6": {
    "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case - The Motley Fool",
@@ -1138,27 +1085,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "dbbcd00b84e62ca3": {
-   "title": "Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdG4wQ1RQMEZ2UFllVzlKS0w3OS1ERDRTalZ6QTd0RjVTN0dpM1FmaDVkR0tNMnA5dGU3SnRMaEtxQTRfNEZrdGI5RXJPRWVoLVB2UHFWb1l6bzVzQ0dOR2NpU1FBaFVkWnB1c25YMHQ?oc=5",
-   "summary": "Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call BeInCrypto",
-   "published": 1797018121,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "dbbcd00b84e62ca3",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d13793dfa343956a": {
    "title": "Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGNjcG5NSUtZVWhleXhmR1dpcnRqT2RnUWVubkNTMTdWNkRjNUk2bG5nSWNva3cwZ2ZuclpVMldWY3hNVlEzRDdfRnVxcjdJclFhbF9lclJuQTc0Z1NRQ1NpZjRkNVVGTlBvWk43OGtnaE5EN0NMTUhQMVdSWTJtYndhdUJ3a01RRlUwSWpJblhoMi1Qa3FMbGxCbERwZE0?oc=5",
@@ -1174,44 +1100,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "092a47e2feb57738": {
-   "title": "Chainlink’s Sergey Nazarov says blockchains cou... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0pSWHNzUGVtWjYxSlVTRG4xY1JEdHJuVjhWQUk4czgwWnJZRGMxamwxdnQ4SXVsMGVSdWxTQWFTVTFqcVBHcEctM3Y3djBTeHI2dVh1M2xxTUoxclAzNFZCLTkyeWExeHRVZHZQNlMyWEh1MF9PUk10TlhQQk16WFQwVnliODhwQjNHeHZB?oc=5",
-   "summary": "Chainlink’s Sergey Nazarov says blockchains cou... Pluang",
-   "published": 1797018161,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "092a47e2feb57738",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e591741c940b66d5": {
-   "title": "Chainlink plans to offer prediction-market infr... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlVfUjRNWFBZOTJYZnlOSW5rcmIzRmFOSDZBLTdvYUdIMjNMM19JTXZwWk1HSmtNWE1uV2Uwak1ZQ1ZZZ3J6NmZPbVY1VVRfd0RSOTR2MTk3YXBYOXd2bGQwc3ZNN05rWTVHbWxTLVdKYXo3dFJBc0JFTnp0TlI4YWZJa3Qwb0RxVmh5cElMNjFCeUU?oc=5",
-   "summary": "Chainlink plans to offer prediction-market infr... Pluang",
-   "published": 1797018160,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797022892,
-   "id": "e591741c940b66d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -1534,27 +1422,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0322c409b460047c": {
-   "title": "Why the Cryptocurrency XRP Is Down Today - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2plYzBzV0JyYUI2aVkyV1dDQ1RKVzgxS19tVThONjdCWm1VZXJzYjVpdnNpR3AwRUtiUjFyQmw3NjhhSHlCQTYyUFN4ODBja2ZlQXFxWjhqaVQ3VzRYZUxRMEgtQmhxQk9Wd2hrOEZpaThEcmhtZ05YZEU2ZktJTUoyTQ?oc=5",
-   "summary": "Why the Cryptocurrency XRP Is Down Today AOL.com",
-   "published": 1797018601,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797024067,
-   "id": "0322c409b460047c",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -11062,25 +10929,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b1a83ea33b307b45": {
-   "title": "XRP ETFs Are on Track for Their Worst Month Ever After a Brutal December Slide - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UQnNwZjVFcVk0dW9wT2dBY3A4RVhZV2dBTHFCM1U0aS0yZVpYa1I2SjJ0S0pZYnBPSmowTDNhUjJVSU5wYjZPeTFSSzZkakZFeWs0ZmJ3ZUJ5UzdsNmhGaEJCUkl3TXBJR0tKRg?oc=5",
-   "summary": "XRP ETFs Are on Track for Their Worst Month Ever After a Brutal December Slide BeInCrypto",
-   "published": 1797018121,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797072659,
-   "id": "b1a83ea33b307b45",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7bdbd0677fd5efc6": {
    "title": "100 richest XRP accounts control nearly one-third of all XRP - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VeFZjYjZ4TUU3Y3NQd25ReU1ab2xCY1ozNHlGZzJLc3ozNnlEZXBGaXZjNUJ3UkRtT0VRQkw5YjE1SDVreWVManlnU3J3YmpEM0U4cDBNYkpLdw?oc=5",
@@ -13333,23 +13181,6 @@
    "kind": "regulace",
    "first_seen": 1797079854,
    "id": "11310c3a35ff7d35",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "360b12f0c48634d4": {
-   "title": "Waller Says Tokenization Has Moved Crypto Away From Its Trustless-Society Goal - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TVB1YnV5OF9jT1UtSlJCRS1LM2YtUFFGRFdhQ3NsSDhmaXJwem0zOUxaOXpIbnU3OUpqbjdhTnV0cW9CdXFfMWFnMWtmdER6R3V5TFZUTnBGc2s?oc=5",
-   "summary": "Waller Says Tokenization Has Moved Crypto Away From Its Trustless-Society Goal TOKENPOST",
-   "published": 1797018212,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797079854,
-   "id": "360b12f0c48634d4",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -21787,7 +21618,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "66ccf328c1eb47c3": {
    "title": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com",
@@ -21804,7 +21635,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "46ac292515856ac0": {
    "title": "Fed Rate Hike Deepens Wall Street AI Stock Selloff - cwibc.co.id",
@@ -45446,7 +45277,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "19225db9f3ec8434": {
    "title": "Bitcoin's Security Scare Raises a Question for Wall Street's Tokenized Stocks - Moomoo",
@@ -46097,7 +45928,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d0c0124095fe9035": {
    "title": "Bitcoin Options Worth $12.4 Billion Expire on Christmas With Max Pain at $64,000 - PrimeXBT",
@@ -46430,6 +46261,137 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "cc7ac009ee2eba5e": {
+   "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+   "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+   "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+   "published": 1797191359,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797191454,
+   "id": "cc7ac009ee2eba5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "450f910db446f0df": {
+   "title": "GameStop Tumbles 17.6% After Quietly Dumping All Its Bitcoin and Floating a Massive Share Sale - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZl9teUN4MDk5TjVzV2lZTVlNRTFULTZraXZnZ3ROZm53OXc2OXoxYzRhOXF2em15U3hLT2Zxa2tnc2M0Z0JPX3FLMEFGQzVYSkNEV3lGeVYzZWRBdHZ1S0pkakU1RnJrSlNSZHJKaDZ5S0tDYUM5cTEyTzZHcWR6VE13Q05KcTU1SUpTZF93?oc=5",
+   "summary": "GameStop Tumbles 17.6% After Quietly Dumping All Its Bitcoin and Floating a Massive Share Sale Latin Times",
+   "published": 1797191139,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797191454,
+   "id": "450f910db446f0df",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48655b74253d744d": {
+   "title": "Binance cold-wallet moves drove most of Bitcoin's Dec. 6 coin days destroyed spike, CryptoQuant estimates - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVA0NUFDR2lQU3dsejBRaDRaYWhXbFZrb3lDMHZNWklXUmxBTFlJQW1wYXpLejBOWjF4TFFOTUY2am9RRWpqNXYxNGgzdk5xdDI0R3hUMUJhUWJkMlUwMVNjYUZwelByRFgzOFpJNk1sdGthMkZ0b0E2RVktc3lFeQ?oc=5",
+   "summary": "Binance cold-wallet moves drove most of Bitcoin's Dec. 6 coin days destroyed spike, CryptoQuant estimates Crypto Briefing",
+   "published": 1797188504,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797191454,
+   "id": "48655b74253d744d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2ad8a77a42518f55": {
+   "title": "United States Oil Ventures Price, USOV Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtmZGttd2J6Q2hMNDk5UmlpZVVkdFRlLVd1VFQzLVB3Nm82c2EtajcxckZtdmF4UXpNSXFFQlZ1dS10bHpQSUtWVjRpd2U2TjBFdFUza21MMXE3OHJkTnpOMWdobUNNWkxTdHhDRmY2MUItOWdQQ1d4OWJfUXZtQXk3V29uN2dRd0xpNkREejNvUHowNGd4d0ZOSlJOclZ1NlhfdFpTTmZuNEF3UFpwUk1YYnY?oc=5",
+   "summary": "United States Oil Ventures Price, USOV Price, Live Charts, and Marketcap Coinbase",
+   "published": 1797190151,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797191454,
+   "id": "2ad8a77a42518f55",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a176788b3a953175": {
+   "title": "Jensen Huang's political missteps threaten Nvidia's future, analyst warns - China Labour Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0pwdG9OUFhqQzNIZThxM0ZkbXZkanMtMGJGZ19fdXJDbUZBSmI1b3pYLVpnbV91U0RmME5SRzZuVGVzd0IxQ2hEdVdFT1JKaHVSODNTMkxJOFNQX2J4RlRMeWdzYjRrMGRDZ2tSckhmdVJHRmRGdzZzWHJldTFwWEVLZnpFZTJlS0dIWDdNWUoyUWtVNE05cHNoYUJiaWM?oc=5",
+   "summary": "Jensen Huang's political missteps threaten Nvidia's future, analyst warns China Labour Bulletin",
+   "published": 1797159921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797191454,
+   "id": "a176788b3a953175",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f51e1a6db84aa4cd": {
+   "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjBLaFcyZ1FFeEVrY3dTTDY1cVJXWjBLdkNpVnJld0huOThUcHZBQWhLMFFxQjlBM1VhZjNIWm1SbTdDVUtKVE0xRjZHYUJ0YXhrT1VTZ055d2oxcVliN3VtS0J1MVduM1g2TkdtV1VKWThFNjFUM296SGE3a3JhNDUxT3lsczJUcTFEWVp3dVJRbW53THRSS2hIczNlRDBoeXpQREV2dF9OYmx4RlJTdEY4SVY?oc=5",
+   "summary": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation Bloomberg.com",
+   "published": 1797179929,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797191454,
+   "id": "f51e1a6db84aa4cd",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46e82edf6fe8056b": {
+   "title": "What Did Fed Governor Do With Trump's Aide's Email? Christopher Waller's Reply SHOCKS Natalie Harp - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcnF4d0VXRjdYcjA5WHl4ZGVBR2JiT3FSWG1EdUxZT3hOVGUwU0FMZHEtY1BEMnJvZ3FvcThsMG1hbzZiQUM2dzdPNFVLRXpKTXRHQ3ZsaFdNTlFjRHI3NkxreXYzV0lNQ05ya0wwWTFKaWwwdlhPbTRQOFI3OG1EdGJ6WV9naE9PY0dudEpLODMzc1RoUm5HVzNWWExEVjluLVFRVXFnOThaQjZPcHpBbFlFM1RvY1h6d0wtTElTT0JCckJCcG9YcUFreEJvNnI5M0syZnAtbFEyS3ktWlRwQ1JzblFZWHVZbGEtZ0hSMjByZUJReXVuMGJ2R2lENEotRnRucGRBcF9UTTDSAYsCQVVfeXFMUHJxeHdFV0Y3WHIwOVh5eGRlQUdiYk9xUlhtRHVMWU94TlRlMFNBTGRxLWNQRDJyb2dxb3E4bDBtYW82YkFDNnc3TzRVS0V6Sk10R0N2bGhXTU5RY0RyNzZMa3l2M1dJTUNOcmtMMFkxSmlsMHZYT200UDhSNzhtRHRiellfZ2hPT2NHbnRKSzgzM3NUaFJuR1czVlhMRFY5bi1RUVVxZzk4WkI2T3B6QWxZRTNUb2NYendMLUxJU09CQnJCQnBvWHFBa3hCbzZyOTNLMmZwLWxRMkt5LVpUcENSc25RWVh1WWxhLWdIUjIwcmVCUXl1bjBidkdpRDRKLUZ0bnBkQXBfVE0w?oc=5",
+   "summary": "What Did Fed Governor Do With Trump's Aide's Email? Christopher Waller's Reply SHOCKS Natalie Harp The Times of India",
+   "published": 1797187441,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797191454,
+   "id": "46e82edf6fe8056b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
