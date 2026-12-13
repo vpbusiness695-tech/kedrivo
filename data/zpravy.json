@@ -1,24 +1,5 @@
 {
  "articles": {
-  "298bf7ded1b147c2": {
-   "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Pc1A5aVJRUXItYkNFNWZDVVNEbTdHaGpUU05oM1VaWF80dnlHZmRGWjRpcjNZOVowZU5UUW1CdTVuQlg2MXdBSWxmSm9xenRXdnN2WjRaNmdZMUc1MkRfZWMtdE1rNjlwNm9aN1gwUEI?oc=5",
-   "summary": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act Bitcoin Magazine",
-   "published": 1797014462,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797015068,
-   "id": "298bf7ded1b147c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "39d6ff7580462e01": {
    "title": "Ethereum holds 48% of stablecoins and 41% of tokenized RWAs - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLU3pITFlFVnM3aU54VkpkaURmdVl4N3hNbnNaSEtEQU01YVRDcHJma1pVcEtaOHBrRnlYaUl0XzBlaHFfWkFZVFBPY3gzT3FxTml1dUhHWVRsd0dnYmg4TUtQMlR6LU0tNksxOHFHRlg1cXZpZWhBamEwdE1lVk0?oc=5",
@@ -56,27 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 33
-  },
-  "6302bb16ba547ac0": {
-   "title": "Crypto news: Litecoin rallies 13% against the market - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BYUtsN3dyVFM3b2l6ajZmc0xDMkJ2cHlvRC1rOTAxYjNWVHEyaEd4MWFacnZlS3FsX0tsVHVDV0JoTFNyMWlkMnQ4d3FiQXFOenVxSVA4UE1OSkZKaDhVREt3QUJHQ0lJTjZCWU5ZTTNQNWc?oc=5",
-   "summary": "Crypto news: Litecoin rallies 13% against the market CryptoTicker.io",
-   "published": 1797015022,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797016256,
-   "id": "6302bb16ba547ac0",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ec417b4311f7e7f7": {
    "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips - Investor's Business Daily",
@@ -6876,28 +6836,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9aae3ffe9a8fd416": {
-   "title": "YZi Labs Flags Elliptic-Curve Signatures On Bitcoin, Ethereum, BNB Chain And Solana As Quantum Risk - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc29MdjkzRVFUNnlHSWlHNGg5XzBXc0xURWJDNmpFanZJZVZxN0VHOEo0UFZWS0EzdUxPRTRHbFVIV1JYM3l4aU5ta0hfZkJfQ1oxYUR0WEZ5alJwVlpZdFNwSjRWU0FDb2dqYlFrV3hUcmdRYnNyM0lFN0VWQ0lCVTBHcFBVenZWTGZwV2ZLMUNUd050ZDFBYjd1NkdGUEdMOEtEVE1lR084M2xBOU5sb2g3T3lHRlAwcmRoNmctUGNPaG9KZnN6SGQ5clRhNXA3SU44?oc=5",
-   "summary": "YZi Labs Flags Elliptic-Curve Signatures On Bitcoin, Ethereum, BNB Chain And Solana As Quantum Risk OneBullEx",
-   "published": 1797014672,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797055278,
-   "id": "9aae3ffe9a8fd416",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -15446,25 +15384,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d32538b1a2e004b1": {
-   "title": "ADA perpetual futures became available on Robin... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkxUWmNpbW1Ed1Z4ZHhieEZmclNUX0hMNWpSZm96UkZDVW1rS3g3c1pLOW1ObjJiTXJwSFNDZGZjQnEyWXpqQ3R4dW5ZMlpWX2c0NjduaEZrS19rMVMtVEZ4cS03LXJGSGg0OUhVQTN3QmlxdHhPeEZTXzdxa1dJM0tsb2g5Q0U?oc=5",
-   "summary": "ADA perpetual futures became available on Robin... Pluang",
-   "published": 1797014793,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797085876,
-   "id": "d32538b1a2e004b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -42038,7 +41957,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3f733364e0ce1f71": {
    "title": "15-Year Mortgage Rate Drops 18 Basis Points to 6.37%: Is a Shorter Loan Worth It? - Norada Real Estate Investments",
@@ -44419,7 +44338,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "472b8020ead4522a": {
    "title": "Credit card bills might go up for millions: ‘Unwelcome news’ - MLive.com",
@@ -44795,7 +44714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eb9a4d3e91e6db9e": {
    "title": "Crypto Ponzi schemes: warning signs and real cases - CryptoTicker.io",
@@ -45517,7 +45436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8a8a8fde7c85fd7c": {
    "title": "Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls - CryptoDaily",
@@ -45718,7 +45637,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eb110e2866064e94": {
    "title": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.",
@@ -45839,7 +45758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "048f09c7f2855e72": {
    "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? - 24/7 Wall St.",
@@ -45858,7 +45777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "d4e6bea8c4548468": {
    "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
@@ -46065,6 +45984,206 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b81d5226fa76c841": {
+   "title": "Why Is Coinbase Moving Its Dogecoin and Litecoin? What Holders Should Know - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjJiSHNIX001SVVOLUo2ZkdBTlJZUm9KVjZaUWhVbWFtRzEzZ2VCX0VpcWpvQndwV3FDM0hKcVFmYWtKb2RlTER2dDUzNXhaVWZYQ0NTaTh5ZXJRSnRzUnJlcnFoUFNqNXVkR2hQcTBrMWN5cFltTVQ3QmpndFFiVVVheTRXYWVEQThmTW9OdDFNaTJWRkxldjUxX2NkcV85MmZrSkpKM0hEbXdSWmFFbjRzRzV2Y0ZVLV8zaUdJOFBMWU1mSW9CbWdfRDk?oc=5",
+   "summary": "Why Is Coinbase Moving Its Dogecoin and Litecoin? What Holders Should Know 24/7 Wall St.",
+   "published": 1797187020,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797187858,
+   "id": "b81d5226fa76c841",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6f50cb2648b7561": {
+   "title": "Qiao Wang Buys Ethereum for First Time in Five Years, Targets $8,888 - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHZER0hYVVlnLURkNnFOWlJaYWcyMlRlWDJNQnhsc0xaMEJqazZYRGlQRjdFQ18xSFBmcVM1V3pXYWxlaU5EU0gyMWpnZ0N1WExVcWhlM3BHUHVjWGxZSXg4RUZvclYxRXhPM080WjJRWjJyMWRRNEJfTXE5OEFiNE03VUVUU3JmVlZDdm9sc3JuT0NZalBuVlgxeUdUN1g4NEE?oc=5",
+   "summary": "Qiao Wang Buys Ethereum for First Time in Five Years, Targets $8,888 KuCoin",
+   "published": 1797186913,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797187858,
+   "id": "e6f50cb2648b7561",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7523e873f7cab3c8": {
+   "title": "1 PUMPMAS to BNB - Pumpmas to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TVUVlNkN0ODRTa0l3b185WGVIT0xKS0Rna3BZMEI5TXNqZEpQUFhCRWY4SFRoZUIzUVk2aVlyYjBuZGdEaVNyRGo1WHBabG01V05ldEN5MS11UmtGMzBNWVl4VnRhSzVLM2c?oc=5",
+   "summary": "1 PUMPMAS to BNB - Pumpmas to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797179097,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797187858,
+   "id": "7523e873f7cab3c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4a41c1eaf3e7fb37": {
+   "title": "SMSF professionals urged to apply ‘rule of three’ to crypto - SMSF Adviser",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGlJblBsTl9VeXdKV1Q2TkhKLS1KelotRFNXTWZQNDU4Rk1wbTFnRFpDd294Ykp2UGJWT2RSSlM4WXhQRGxjSkQ4QXcteXhmVDdvM0NYWFpIcUMzQXdqSUZNWFJKTHJDUHB6Uy10VzA2aUtvc3ZhOFpWQnZQc2hxenNaN1kta3JfQ1pqdzAxYw?oc=5",
+   "summary": "SMSF professionals urged to apply ‘rule of three’ to crypto SMSF Adviser",
+   "published": 1797187180,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797187858,
+   "id": "4a41c1eaf3e7fb37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96d22959a52b193c": {
+   "title": "Crypto News: ZachXBT Says One Insider Controls 99% of BTW as FDV Hits $45B - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUhZRzV5aWR1aWtPSFN4blpKblZaZDB5MTZJbEE0dWZyMWNyRlJPV29wSFpQdTVrUlhPdWdxbDI4YjQwRkJLUzN5VmUwaEVlM2RCc0x5VEJEbnc5YktVb0RQbm9NQ1ZTSUN1WDdETWE3R1dCdGxXb3E1YkVaZ1Y0bU53WFZRa2tQYmpXUS1jRDQ4YzhwMm9ybDdGZlVyRjk0QmRYNXU5c1RucHlMZzBDVTBzejNVdw?oc=5",
+   "summary": "Crypto News: ZachXBT Says One Insider Controls 99% of BTW as FDV Hits $45B The Market Periodical",
+   "published": 1797187216,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797187858,
+   "id": "96d22959a52b193c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29b05529a5fbd3cd": {
+   "title": "A Critical Stock Buying Signal Has “Only Happened Four Times in 50 Years” – and It’s Flashing Right Now. - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS21GbVdja21najVLSzJ5MU02cU1jU2ZFOTdZbWJtbzVtSko5SDRzeUYxNmR3bGdIaFVhdmV6Ny1RN2J2NWhpazdWaFRDZllvSmx6anNRQV9lMDl6YTJoNXVBOWxENmljX0ZtUmR0SXZQS2hDaWlIV1hfTnlPSWhHa0pDYmZTUmd2alhGNmRlVzVmTlhKZUt2cFIwd3cxbER3UlNhdXRGZGswc1kxaHpRUDQzd3lUbWFORl80Q3haRjRjQQ?oc=5",
+   "summary": "A Critical Stock Buying Signal Has “Only Happened Four Times in 50 Years” – and It’s Flashing Right Now. TIKR.com",
+   "published": 1797181425,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797187858,
+   "id": "29b05529a5fbd3cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "50fa5732be1f609c": {
+   "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2VldldSd2RqNHBPME1HTng5V0tMNmJVRUJSY1FpaVpnVnlhWms0TlVKdXZuU3Yxa1hGd2ljR1FkYVJ3d0RYTENBX0R2ZDV6TGc3blNOQlNCZmc2RDV6enpLVWlVUWVHTVNXSUZzVGhGMl9ibm95ZmllcWxlMW9JLWp3QWxVWUo4Qy16Y1NSNnJmMEpMQVBNOTg4NXI2Vl9WdHc?oc=5",
+   "summary": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? Yahoo Finance",
+   "published": 1797185971,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797187858,
+   "id": "50fa5732be1f609c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "90f6afd50f4434ab": {
+   "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSExoRnFEWkI1amRNMEVabU1Ral9RM2hxaFRhUHZod1hHXzYzTWRtbGxZLUM4cjduWlRwNUhBR280QndkMFFfdGhUclZ3Rk5rNlNPbEpjV1NLVlpPVFBKUEtSVmNHUmJUNlZUQ2MxbkMtampFczJoUHRKTTN5VVpPWlF2WW5vNF8yY3R4Qk9tMl9pU2JlandzbHNJNm1oMDVXeDVIVjkzYXRSaG1VeGNWRFA0d1BYd1R1M1pFMWxSU1k5VGxscF9yNU9ISkdrV2hiNTdQalBSV1d3dWs?oc=5",
+   "summary": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? The Globe and Mail",
+   "published": 1797186762,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797187858,
+   "id": "90f6afd50f4434ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "98edfaf5a8f9dc70": {
+   "title": "Is Broadcom Stock a Buy Right Now? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMV9NSl9SNGo5SDdGVnpFNTcyMENRVHpZNzdtdFRpN0RZa01RZFo5QVZBSEJWRFZOUWJwN0Q2MzlzRVhkM2tvNHgxUThFY0ROVkRoSHN0b240c0lDTU9FVUNwN1E3RUtOMlNYY1VnNlJTYUhtNG5sS2t6R3F6SGJGX2hSa0F3U1lhdjU3SmxjNTdXd2RGcHBUbVFMNnpRSFp2VGFNU1dmaTdDaXNTVXlMbGlKejhhakwzOVE?oc=5",
+   "summary": "Is Broadcom Stock a Buy Right Now? The Globe and Mail",
+   "published": 1797181918,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797187858,
+   "id": "98edfaf5a8f9dc70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "36e8328f5e7d6866": {
+   "title": "3 Bank Stocks Most Exposed To Fed And BOJ Rate Decisions - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVFCOEhzZ1dpcnBzekFFV3dUN2hxSnB0bE1wVFlTX1NBemo2c29wRU53TjlCNDczTUZWOWNlTUwybXZmaEtDS0J6U2FZSS10ekRoaThFdHV1VFM5NnVMQXo0cnhDZ3pLNUpTLXEyNkhmakNwRkZvWHh3UVh2X1ZvVUIwd203RXctMFlEMjJsQ0JwNi1wcWc?oc=5",
+   "summary": "3 Bank Stocks Most Exposed To Fed And BOJ Rate Decisions Yahoo Finance",
+   "published": 1797185427,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797187858,
+   "id": "36e8328f5e7d6866",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b3d98107687311c": {
+   "title": "What Did Fed Governor Do With Trump's Aide's Email? Christopher Waller's Reply SHOCKS Natalie Harp - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNc0R4ZjdUdk1kZHRaVGlZd0sya2p0a3hlbEdPdl9TVzdwRHd2bHJGcS1GcEVoXzc1YkQ4cVJJZlBxTXhxcFNXYXVrbjVxZ1gtV0V4Yk9VQTRHUVpRTkVjTm82U1pLSHJueEFPS2Y4RkhKZ2dkREJwT0lZX0FPeXFsSHFyVHkzRXhTSW85dl9KQlJ2dDNrbmRHQ3RSN3AxeURLbUw5alRyYXZENWp3RUtlLWZqWlZGVW1mMVdNVkdobWoyVC1LQzBDU0tRTG92TWNrcmlfT3p1c3pjamxwb3FiTkxTTmh6WHh6ZE81MVRULUo2YjI3azlTek1jOWVUdmlNZHNRR2h30gGLAkFVX3lxTFBycXh3RVdGN1hyMDlYeXhkZUFHYmJPcVJYbUR1TFlPeE5UZTBTQUxkcS1jUEQycm9ncW9xOGwwbWFvNmJBQzZ3N080VUtFekpNdEdDdmxoV01OUWNEcjc2TGt5djNXSU1DTnJrTDBZMUppbDB2WE9tNFA4Ujc4bUR0YnpZX2doT09jR250Sks4MzNzVGhSbkdXM1ZYTERWOW4tUVFVcWc5OFpCNk9wekFsWUUzVG9jWHp3TC1MSVNPQkJyQkJwb1hxQWt4Qm82cjkzSzJmcC1sUTJLeS1aVHBDUnNuUVlYdVlsYS1nSFIyMHJlQlF5dW4wYnZHaUQ0Si1GdG5wZEFwX1RNMA?oc=5",
+   "summary": "What Did Fed Governor Do With Trump's Aide's Email? Christopher Waller's Reply SHOCKS Natalie Harp The Times of India",
+   "published": 1797187441,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797187858,
+   "id": "8b3d98107687311c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
