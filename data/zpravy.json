@@ -1,79 +1,5 @@
 {
  "articles": {
-  "0bc78a5553f7eb5a": {
-   "title": "Hong Kong Passes Crypto Tax Break for Funds and Family Vehicles",
-   "link": "https://thedefiant.io/converge/regulation/hong-kong-passes-crypto-tax-break-for-funds-and-family-vehicles",
-   "summary": "The relief would apply from the 2025/26 tax year. New local staffing and spending requirements for funds would start in 2027/28.",
-   "published": 1797013640,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797013891,
-   "id": "0bc78a5553f7eb5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "27b9d185b91a386d": {
-   "title": "Dormant Ethereum Wallets Reactivate, Moving $133 Million - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UWm0wOUI4SzRlTzZCM0xucmc0Z0FjUUxtVzduNnROU0pxaW1zeFE0eXdLaUF0TWg0Y1RHSjFvODk0M0ZseGdHRnRQdVUtOUNobUdacA?oc=5",
-   "summary": "Dormant Ethereum Wallets Reactivate, Moving $133 Million bloomingbit",
-   "published": 1797013487,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797013891,
-   "id": "27b9d185b91a386d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0d1fd3d87cc9255e": {
-   "title": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbjBUWHEzMkxZbFpPNk1LeDluR3JvSXdJWDB3VVpSalBKdF8zd2NlRHRNNVh3cXBJeFJVYXhVQXFEaXhMUm5YaGZWejdJNTN1dklhVzVXSjFOdS12eVlpUzJaUGtWZzdCVHBFMzJxbWZZcThC?oc=5",
-   "summary": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X Crypto Economy",
-   "published": 1797013800,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797013891,
-   "id": "0d1fd3d87cc9255e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fd42d3c96929e708": {
-   "title": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdlotUGJ4WkFkN3h4S1hFQlJLWnpIcmtmTGxGS3NtVXpjTHJIay1Zc3VKSkpSbEdJaTQtLUFOc2V4c09jYldHSTFxZE15eUVMUWtFZHc5bXYzZWY1amhXdTN4ZnFZUGtqTVpaV293cWFUUDd1c01ESVhmWGUyenBzTmpCSjNxUDVJT2tyUVRaOHZ1QTFyY2JOemhueUhSclBYTF9hS0R5dFRnZlBSazFQSXhNTk5oMkdmN3lmaFd4bThUbVc5Q2JlYTBDVjBOUXRM?oc=5",
-   "summary": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end CNBC",
-   "published": 1797013265,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797013891,
-   "id": "fd42d3c96929e708",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "85fbf6f65ad1a4de": {
    "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
@@ -148,27 +74,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1aafbf320b73d86d": {
-   "title": "Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXQ2X09EWXFDVkg3bmpoOTU4eVJmZU1TVjV1NjRpUzBiNVNfZFpicFFFMk94SjJ0WmFtdGtiWGVRMjhRcDdrTFpxX0Z0dlMtY1hQUVRjV3ZVX1ZRUnQ2djNNOGJKdjhhdTA4VkRoOGM5ZzVtT1IxOExHaElCZ0dncWhJQWxoQlVqeTE0T195LVdnVVNQWjBXWWxCd19lNG5SaXZSVXBPREw0SDQtY2Q4TEdRanJibko3M1p6WmwxUjRoMmU0QU44Znh2ZmRDUW1jR0hobnYxOVE5QTZtQWZVTVVFbUVjZHI0clpOYQ?oc=5",
-   "summary": "Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now? The Globe and Mail",
-   "published": 1797013522,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797014469,
-   "id": "1aafbf320b73d86d",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "63a43305d8d65e46": {
    "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says - The Block",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeF9TSnpNcEJmd3FPZFV0NWlVTVJUbVZVVHVXem5TQ0JnUHZ3Y0RrbGJBRjk3eVk2MUwtTW0td0JKdW1ZMWNydGxLODZ6bGx3eU1jTkJ1VEpKLU93S0NPZG9mc1RHTjV5c0VXNWtKNTdYcVBHajVXQko1aVhLNXgyTWxOSGt5dWMtVWZZcnJ3NE9YdDFuaDVTYlFKTl8tRjY3LUFCVzd1eVBGaE85MkN6X1llYTlNSlRJNEZSenRzanBzR1J4M21mWWVqQ1BBeGYybFhoTVhKdVRKUQ?oc=5",
@@ -227,27 +132,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "271b1c1980bf2226": {
-   "title": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenpVc2oybzRFN1J2dlFrQnNORjRfWGhQOUJWeG01eU5rOFF2a0NzaDI2bjVPRkhqOHpGWFMxOUc0SjVsZ0NXa3ZhUndLNFJFdnB6TW82SDA3SVNJRzFFMEUzaDE1RXZZWjFTY2J5QmdPOTI3RkIzbnVUQ180SVJtZ3liekdwMWVRUTNLMnp4UDBRM1E1c2Vkb1d5bw?oc=5",
-   "summary": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. Yahoo Finance",
-   "published": 1797013861,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797016256,
-   "id": "271b1c1980bf2226",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "39d6ff7580462e01": {
    "title": "Ethereum holds 48% of stablecoins and 41% of tokenized RWAs - Crypto Briefing",
@@ -403,25 +287,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3542ac97c0ed12ba": {
-   "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNbDJkVmZUeTNjX3BpbDJmUW1RelhWQTNjQkdWYndIVFItMzJRSEZ0Z3kzb0RVaXNIMUxETmxsbDZ4MmRlV0JVeHlpTHdfMy03NkgyTlA3VDU5RV9iOUlIcmlZWHpKUlNzVWZXZmlMbGRXenpYaGw0SDhkdm0yVUowNFJsWExKSllKVy1wRkVsU2JITWhPa0h2cHAydEhudDdNUkx4UVVHMDh1S3JRTlVXVVhWR0NRcFVPY001TDd1cHZ5Z0FoRENiUjRwWk0xSjhuYmFmcUhGRlB5U01YRC1RVml2UmVFNUNCSnlBS080QndkcnZKZ3phT0tJZVlINHJmd1psUjdHeENhajQ1R0F5b2I0ZXlUcENYWUNQYUxySQ?oc=5",
-   "summary": "ChainLink (LINK) Price Today | Quotes & News Moomoo",
-   "published": 1797013276,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797016864,
-   "id": "3542ac97c0ed12ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "d006909cec86dd65": {
    "title": "Fed’s Goolsbee Warns More Aggressive Interest Rate Hikes May Be Needed - Barron's",
@@ -609,27 +474,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "da855d3e7687d62e": {
-   "title": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWZ1RnFVMnZ3REN4cjlBa3pZN3ZnbVI5UmYtUnVGcXJ5R0kzVkhlci1XaDF0NFQwTzZIbmFuRUhjNEFDVHRvTU5RM2R5RWJxS0VuelR3OTZ3VE9uLTNHLWVkV1ZVYmtjZXgwNmtSZXA2VzJwYUFOaDFRMzhDMTdRakR0TnZUb0pNN2hhbXlRZ3g4N1Y4c2J1MjJpaw?oc=5",
-   "summary": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. Nasdaq",
-   "published": 1797013860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797018664,
-   "id": "da855d3e7687d62e",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "254da88c3c6b012a": {
    "title": "XRP or Ripple Stock: Which Benefits More From Ripple’s Growth? - 24/7 Wall St.",
@@ -4297,23 +4141,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "995a39a463b567a0": {
-   "title": "How Gold and Silver Moved Around the 2026 Fed Rate Hikes - GoldSilver",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0RsLVUxVXVPS0xKaW8yOE5TSVhrbVNXejlxMGJiT0k2M2RpRDlWVWVoaWFDVGJQZVNrOWM5VE5NTENON0VkckI1OGFDdWVkekcxWXhyRUVDTDFyUURNZndKRkdSbXpzZzcyODVUbmFtLU1uN3hycHc5THlsRVdRTnh0TQ?oc=5",
-   "summary": "How Gold and Silver Moved Around the 2026 Fed Rate Hikes GoldSilver",
-   "published": 1797013665,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797033054,
-   "id": "995a39a463b567a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "574939dc5526f2d8": {
    "title": "Why Bitcoin's Security Scare Is Overblown: BitGo CEO - Yahoo Finance",
@@ -20791,23 +20618,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "28032ed17d3ad39c": {
-   "title": "Blockchain.com secures full crypto exchange licence in Nigeria - Africa Business Communities",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWE1jaW9wOWVNRmthSzIwekwzckRxb0xFam5aYXhLVVJDd0dhMzU4Q2t3bThwemV1NHlwREUyNjAtTjFDQXpIVlYwRGtYTW12YloxbVVFV3I3ckdvZWctd3pfQkhxd3FTSXp2Z18tTVJYdmlNbFpnYnY5OFZ0MUdFaXVCUUpKQUtkUWN0d1gtNWhsS0NSbEdEdEpUalJ3ZnQ0ZmRjNzRSVzFuRXBYYUE?oc=5",
-   "summary": "Blockchain.com secures full crypto exchange licence in Nigeria Africa Business Communities",
-   "published": 1797013804,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797099052,
-   "id": "28032ed17d3ad39c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f952d02ee35bf613": {
    "title": "FDIC Opens Stablecoin Route for State Banks on Jan. 18 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14VFVDVEtIbDF1aVZ1NnZseVV2UEhNcHlJN0JNT2VFVUQzajFHNDAxNlVheHNrVl82ZEZDUGtkNHBsZ25rSDRzR0lJZ3JhRjJSNUJjMFM4LUZUbms?oc=5",
@@ -21341,7 +21151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "11d4422d5f62c07f": {
    "title": "Why Is SBI $113M Down on Its Ripple Treasury Stock - Altcoin Buzz",
@@ -23047,7 +22857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f9457fa5573487df": {
    "title": "Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says - TradingView",
@@ -46100,6 +45910,146 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "eb110e2866064e94": {
+   "title": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdy1xOE5Ebm9OX2h4MkU2dGlVUmZEWHBqdjlsNmVhUzI0WDgzNVNtcUhSX1B1bXY4dlk4ek5fYURVTkRsNlFpWElhTkRnQmM4b19wTUxDNjMyd3ZfVC0tY3BrbWE4TnZMQjdDNGVjc0xKcTZXb19qSktrci1tT0tUVlg2VUlvN1Jna0ZOVE1oUUJwVUU2dHhrV3RKeVI2YWhzMVZ4cnd2TTBmd1FVR1UtdHpkemoxSlNabWlVb3NkZUhXUU1leFZKVGhyU0U5cEVZZ0dBVXRR?oc=5",
+   "summary": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? 24/7 Wall St.",
+   "published": 1797184860,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797186679,
+   "id": "eb110e2866064e94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be0a25f29219f109": {
+   "title": "Eric Trump's $1.3Billion Fortune Reportedly Drops 80% as His Bitcoin Empire Loses Nearly All Its Value, Then His Feud With Zohran Mamdani Over Taxes Resurfaces - Yahoo Lifestyle Canada",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByczctSm13ODRWQW5vRFFEcjAzOFNwM3FEVlBEWXhyVUwwaFcyaWliOWlpWU1oVG0wNmRsMFEwaUVhRmVDUncwc3doZlZKSHY4SENwR3BmMmdTbVZTQ2hXa2J1eDRrQ1c5d0hHV19CZnhUY19FOG9nYXFNQ3k?oc=5",
+   "summary": "Eric Trump's $1.3Billion Fortune Reportedly Drops 80% as His Bitcoin Empire Loses Nearly All Its Value, Then His Feud With Zohran Mamdani Over Taxes Resurfaces Yahoo Lifestyle Canada",
+   "published": 1797176686,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797186679,
+   "id": "be0a25f29219f109",
+   "score": -0.834,
+   "words": [
+    "drops",
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "518992896eb2406a": {
+   "title": "Bitcoin hits two-year low on cryptography warning as Wall Street presses on with tokenized stocks - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXFQejM0NUNZZXNVa05rY3ZxVDU2ZDExZWZxNjhLNXpUYk9rbFdVeTdpVHlUelpsR3QwNVE4dUt0Vm1lal85R1ZTLU94UnRtOEJpMGRtNS02T2RyRGg1SG5kMWttaTlrcmlOZ0NxSm1iT0RBSnlXOTF1cU5hcUtmYk5sLU9EYmRtMkJLZlNvTS14ZVRmQ2RSVmlxTlNYc3g5b1pERVNlQzFocWc?oc=5",
+   "summary": "Bitcoin hits two-year low on cryptography warning as Wall Street presses on with tokenized stocks PrimeXBT",
+   "published": 1797184918,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797186679,
+   "id": "518992896eb2406a",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb6cd05a1d0fa035": {
+   "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmZJc1VOMHMxOS1NdFVKRTVxQXlkdGZNRW52WEhMMmNUbTBwSmlWQmFZV2FDOThSMzV0RVE5c3Z2c05zUGlTYXJhcWNFVzA3eGpNM2NWc2lUMWtlY19zMF8wNnBPbmRxZlVwSTNHNDNvTzZvaFhLVlMzOXFleFBUdGZsQ1lieW1IVUVET2N0U2tOOVNQWm9OYnJHdDViR1BLQ1BsaDd2ekY?oc=5",
+   "summary": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch CryptoPotato",
+   "published": 1797186300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797186679,
+   "id": "eb6cd05a1d0fa035",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c18e1db4feb8acd5": {
+   "title": "Vitalik Buterin Says He Won’t Sell Ethereum Despite Risking 90% of His Fortune - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjVvRks3MUc3eXFIQzVoMmc5V1NFdUdpbEl1TWN4YmpPTzIyeVZJMDZyd3B6TnJ6UFpMMkF6RU54OERBczdYb3otUW41OFRzeGxad3NBek5SWExpOXVXdHZSSExxbkxGWjg4b2lHb1hCcTU0N2tEd0dUYXdJc1IzQQ?oc=5",
+   "summary": "Vitalik Buterin Says He Won’t Sell Ethereum Despite Risking 90% of His Fortune Kriptofoni",
+   "published": 1797184878,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797186679,
+   "id": "c18e1db4feb8acd5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43fde626a0f89d32": {
+   "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2tfTlZ2Zk0yaFBTUW1pTWlUZEVyVE52Y0F3cDJNbWROc2VJeWo0cXdjbTNjYmk4R2ExOHZTUEd1X0hYVHZyMnZOaEpZOFEzemNhSGowbWNoNU5Ob0JtNUM2T1QyR0c1OHVSaERIdm5wWG02YXR1T25LcWJLalhLMmhRdlRXUEYyWkMzTG90ZWJWM1lIdGNSRGU2RDBsTHVYUXN3NEE2Tk9VRGpUTlE1Tlc0Tzg2VS1ROHRrbXBRWVNOd2tJaDZxdE81eUh0VncwbTNyY2xwdDg3djFiTkVvWUVDZER5TVk?oc=5",
+   "summary": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? 24/7 Wall St.",
+   "published": 1797185940,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797186679,
+   "id": "43fde626a0f89d32",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "048f09c7f2855e72": {
+   "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObE1yRExPTG5fUllmVGNieHMzbGZCb0J6VnlNcXU1cFNLR19LV09oS2U5b0d4eEM1aE5uRnkwbng5Z09WbGd2SC1pX3lvU0hFYlhqcm9DTUR5WmRRYXI2QWxQbmJmSlh6VzJ3SHBTYXYxUy1RLW5LZ1B3LS1JMmJianRHcWVFVFREZ0N2aG51eEQ2bk96V00xM2IydjVqa2FqX2dqSGRDNUQxNzhFUXRJdEZESTBMZVl3?oc=5",
+   "summary": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? 24/7 Wall St.",
+   "published": 1797185940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797186679,
+   "id": "048f09c7f2855e72",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 2
   }
