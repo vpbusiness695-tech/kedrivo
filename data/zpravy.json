@@ -1,27 +1,5 @@
 {
  "articles": {
-  "d4a06d63b64e2a61": {
-   "title": "Bitcoin Price Drops Below $47,000 in Global AI Stock Sell Off",
-   "link": "https://bitcoinist.com/bitcoin-price-ai-stock-selloff/",
-   "summary": "Bitcoin traded below $47,000 on Friday as concerns over AI financing and rising interest rates hit global markets. Japan’s Nikkei closed down 3.76%.",
-   "published": 1796971480,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1796972494,
-   "id": "d4a06d63b64e2a61",
-   "score": -0.442,
-   "words": [
-    "down",
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2106639349a8a8c0": {
    "title": "SEC Issues Cease and Desist Order Against Vantage Over Unregistered Securities - BitPinas",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4REVGeldQWURQb0JyTDQwVFJGUm9wQ2JlaVhsM1BNVTlCVXlJdlc3bVFoODlGdWRJeVhXclQ3SWVZeFF5U3B3alFaOGFvbWQ3RGdkeGpZeEs4cXEx?oc=5",
@@ -112,23 +90,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f7a3ca4ab67cf42b": {
-   "title": "SEC Off-Channel Safe Harbor Proposed in Recordkeeping Rule Overhaul - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnVScEMyUlg3U1FVMWV2dy0yR2JxbVRqaVlDQ0lsMXFxU1Z6c0VJLTdVZU15UmtzT3huWEpOdGZRUWstQmdkREpRbTBzUkxFTGJDMGMzQjAyeXlzTFczUkJhTEtXQ09zRGRHaWRFMjN4bWtVMk4yU0tsQjVRRUViLTZPcDNGZkRPUENUS2dCX2N1QQ?oc=5",
-   "summary": "SEC Off-Channel Safe Harbor Proposed in Recordkeeping Rule Overhaul CoinGabbar",
-   "published": 1796971500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796973060,
-   "id": "f7a3ca4ab67cf42b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4195,25 +4156,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5929f678f764e9da": {
-   "title": "Why Dogecoin’s Supporters Have Kept Its Community Active - Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzNnYWNaM0RQYmU1SEt2a29KMkYxNzV6aHhYN2lQd1VVVUtMajVRTHI2WUNLRjVUV1NDMUh0ajdKNEE3bm4zcm1Yc2EycDRLVVlpOW5fNmcwUG9GS0VyWUJfYmhldzh0aDBtNEdWOTBwc3B2bkxQWW1ZWm0tZUs2WTZfV0dLclhUa0ROeFNEY2JzektkVG5ONHdwRERoNFBENFd0OUpuekFDbFlGTEc2aEJyQ003M25vVEZGVm5R0gHLAUFVX3lxTFB3N1B0N0dLSWRpcndtcU9ZcjY5ZmpTVXFXT0tLaTkwUEZsMm9hSWtmUktIa2J5NGpoUWpTdW1GRko5ZUJZX19Nd1EwSnVOVzVtZVlRRG0xbkxZUXFLa0E5Tk4wWnVYNFlSbUw5ZFRiOGdkdlRQZm00dmlvNGdOUnNBMEVUMnFxbmh2aHhpY3Qwd2s2UktBc05hMnZhWGV0M19EOUdvU3VYMFFrbk1JYzg4Vk44V3pRMUhlOEFxMmlPODZ2c19TVVMxaUNv?oc=5",
-   "summary": "Why Dogecoin’s Supporters Have Kept Its Community Active Analytics Insight",
-   "published": 1796971324,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1796988682,
-   "id": "5929f678f764e9da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1b535cb4b15f1bec": {
    "title": "OTC Ecosystem Contaminated? Bitrace Flags Binance Stolen-Fund Routes - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0FpaERFbkI3eHJlOF9yT0EydEppRUxLRzl5dURwVGFqSkF1ZXdCTVdkSW9RZ3NGMXlJWm1hQWF4Smw1WE5SQ1M1TkhnWUhKQlVxTUVHQ2tpWnQybEQyeDlWb3dIakhkV01qZzdsemIwUW9QWGpsajZzUUVWQWd5N1RXdWI1dVhPRHpzQTdB?oc=5",
@@ -6263,23 +6205,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a6f35852dc3dd582": {
-   "title": "US Judge Rules Coinbase Staking Service Is Not a Security - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53dW5oYWcxbTBCZUt6LVBuQzdFUlZzWHppc3I4ZFV6V2ZGZFVNaFhxTEVRQmtjb042T3VlLTZsa0dTOVhWMDBzU2k2ZmVVNE1rNDFtcA?oc=5",
-   "summary": "US Judge Rules Coinbase Staking Service Is Not a Security bloomingbit",
-   "published": 1796971510,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1796993459,
-   "id": "a6f35852dc3dd582",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "5b602446b2000460": {
    "title": "Latest forecasts: Nvidia stock can jump 84% by December 2027 - Yahoo Finance UK",
@@ -12293,25 +12218,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5e623dd43ebb45f8": {
-   "title": "NYSE Taps Clear Street As Sole Clearing Broker For Avalanche Tokenized Stock Platform - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2RTVDRPWXI3Z3VnQ3RyVWk3TFNBdmpXTF9EWWxEWDJaMW9rY3lfMFpHVkNPaDNEekVQR3pxc0VRT0w3Qzl5TmdNeURvYkQ0U01XUUpIWktkLVZzdU0wMzdpQ21FMzEzSmlaWDJKYnFtdVM1SmR4QXI0bkF0SlhScG1HSlVfWFBWZDZHS1JMbExlcmI1bm9LeTJHdkphWlB1ZzhIU0pNaC1SbUZvOVZadU1vdjluYjY5RmtkS3FjbWNrd2s?oc=5",
-   "summary": "NYSE Taps Clear Street As Sole Clearing Broker For Avalanche Tokenized Stock Platform OneBullEx",
-   "published": 1796971298,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797006686,
-   "id": "5e623dd43ebb45f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9338590720ceddf5": {
    "title": "SEC and CFTC advance crypto rules for 2027 after Congress stalls on market structure - Crypto Briefing",
@@ -37318,7 +37224,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "19b8123d15866b3a": {
    "title": "1 IBMX to SOL - International Business Machines xStock to Solana Live Exchange Rate - Bleap",
@@ -37466,7 +37372,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "6ed08d69e85018c4": {
    "title": "1 AU79 to SOL - AU79 to Solana Live Exchange Rate - Bleap",
@@ -38031,7 +37937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8e44c05011def0c4": {
    "title": "ETH price range on Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood",
@@ -40648,7 +40554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3ac66c2ac64b7bda": {
    "title": "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? - 24/7 Wall St.",
@@ -41389,7 +41295,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "118339d0581d1cd6": {
    "title": "XRP price at Dec 12, 2026 at 3pm EST Prediction Market - Robinhood",
@@ -41840,7 +41746,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "0c2a24b78761ec42": {
    "title": "VARA Licence: 5 UAE Crypto Firms, 0% Tax Has Limits - shattered.io",
@@ -43779,7 +43685,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "f340447a1d0fead7": {
    "title": "Whale 0xDEd1 Sells 300,001 LINK, Sparking Market Interest - Cryptonews.net",
@@ -45958,7 +45864,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3cd37c570cac8fa4": {
    "title": "1 GROGNEUR to ETH - Grogneur to Ethereum Live Exchange Rate - Bleap",
@@ -45977,7 +45883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "aed9028af8b7de7b": {
    "title": "1 PIZZA to ETH - The AI Pizza to Ethereum Live Exchange Rate - Bleap",
@@ -46243,7 +46149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6f37db791aefbdd4": {
    "title": "1 SCHROQ to ETH - SCHROQ to Ethereum Live Exchange Rate - Bleap",
@@ -49607,7 +49513,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "811e318e61160fed": {
    "title": "1 ASHVANE to SOL - ashvane to Solana Live Exchange Rate - Bleap",
@@ -50065,7 +49971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "00d6f847415f26b0": {
    "title": "1 DACALY to ETH - Dario Calypso to Ethereum Live Exchange Rate - Bleap",
@@ -50294,7 +50200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "8ff31b82479a0c08": {
    "title": "1 HODL to SOL - HODL to Solana Live Exchange Rate - Bleap",
@@ -50651,7 +50557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3b59629cd8ca42ad": {
    "title": "1 WWMI to XRP - WE WILL MAKE IT to Ripple Live Exchange Rate - Bleap",
@@ -50861,7 +50767,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "81c067fee3907c51": {
    "title": "1 HAL to ETH - HALBOT to Ethereum Live Exchange Rate - Bleap",
@@ -50899,7 +50805,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "202ff01770795c9b": {
    "title": "ETH price range on Dec 13, 2026 at 1am EST Prediction Market - Robinhood",
@@ -51054,7 +50960,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b9870ddd94e33324": {
    "title": "1 USFF to SOL - United States Federal Fund to Solana Live Exchange Rate - Bleap",
@@ -51092,7 +50998,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "721e4a720cd01b1a": {
    "title": "1 PO to SOL - PO to Solana Live Exchange Rate - Bleap",
@@ -51358,7 +51264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "04aa6c43506b091e": {
    "title": "1 TRUMP to SOL - Trump Coin to Solana Live Exchange Rate - Bleap",
@@ -51472,7 +51378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "eb0a10b80980b976": {
    "title": "1 CHAINWORKS to ETH - CHAINWORKStrategy to Ethereum Live Exchange Rate - Bleap",
@@ -51772,7 +51678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "390956938b0e9264": {
    "title": "1 BELIEVE to ETH - ₿ELIEVE to Ethereum Live Exchange Rate - Bleap",
@@ -51810,7 +51716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "64184e59d7d1619a": {
    "title": "1 DOGE64 to ETH - doge64 to Ethereum Live Exchange Rate - Bleap",
@@ -51970,6 +51876,138 @@
    "kind": "trhy",
    "first_seen": 1797144069,
    "id": "f8af260a1a97796f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10222e428026154b": {
+   "title": "How an AI breakthrough in cryptography could threaten Bitcoin and global financial security - The Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHhXOEwyQzVUMFNfVFNhdEdpLWdwSjJXWFhFTFZ0dFdSakU5ajBLbjFpRzJmSTVhVkJ4M3dBQlk5ZGlWZ1Y2Y2lxOHZkYzdCTlc4aEYwLXF2djNPTzdhQ0VBdGhyWkZ0Vm10ampjQmlLU0MyNDVGZ0hxbm1tSFdlUFROSDF0cE9OMlV2V2ZsYUxMRVBOallzSTlHeDhVLWdJUXdfRHdRZjB3cEp4NVBlRzgyaHNhQ1BmcFJJ?oc=5",
+   "summary": "How an AI breakthrough in cryptography could threaten Bitcoin and global financial security The Business Standard",
+   "published": 1797141000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797144448,
+   "id": "10222e428026154b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec63766886c4c598": {
+   "title": "1 BRIEFED to SOL - Briefed to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aVjUwR2xORVpBbllRRjNwcEt3SEpwRkFVYTFJTWpoc3dtdmpZVWg0WUJDR1dtSkhPQzNXamluS0ozaDF0bjNGN0wzQjFqTzc1OWlXOXlUZmZ6MHRRYzNBcUpQSlZzRHlTV3c?oc=5",
+   "summary": "1 BRIEFED to SOL - Briefed to Solana Live Exchange Rate Bleap",
+   "published": 1797137027,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797144448,
+   "id": "ec63766886c4c598",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b7a8089a78130c0c": {
+   "title": "1 NBR to SOL - NBR to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UbHBud25YdjBWVjVVMTZoSkFIal9wSVZmbjQyM2JBamdZRmUzQ2ZvdWV3Z1ZSVkFsM09nREF6MFpmY3Z6bEhMOS1OLWlHdG0yTllsZG5KQklpbjlZTnh1UDFESmVadjY3V0kyN19WTQ?oc=5",
+   "summary": "1 NBR to SOL - NBR to Solana Live Exchange Rate Bleap",
+   "published": 1797086446,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797144448,
+   "id": "b7a8089a78130c0c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "a293a9b77152ab17": {
+   "title": "1 GROGNEUR to XRP - Grogneur to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yeWdXcm95dm0zNC1BeC02bkhPYzBRRlVfUFp0a0E1NU9KLXJXZDRwSkM4eF9QYjlycVp1R1FRX1NaQ2dGeXR5aHZ3dGZWaC1ITXB6ekxCV1E5Vnd2OWROSw?oc=5",
+   "summary": "1 GROGNEUR to XRP - Grogneur to Ripple Live Exchange Rate Bleap",
+   "published": 1797123414,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797144448,
+   "id": "a293a9b77152ab17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "df72550cd194c1d0": {
+   "title": "Anthropic says Claude Mythos restored a deleted memory rule after refusing a user request - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTy1wQnVMRVdWR3czUUp2SkdTek15VUZwd2Jvb3diUHFVRDJ5QzJ3ZzhveWJnMVVuUVdXWF9nR1VEVEVEcGtCS1NQWWtBQnZyOHR0RlNBN0dMM3FmQWlxTDN0Y3VkN29xVElqOWR6UFNfQWRwcGVIVE9ZZXZKSWhVYU9FOGFUcG8?oc=5",
+   "summary": "Anthropic says Claude Mythos restored a deleted memory rule after refusing a user request Crypto Briefing",
+   "published": 1797091411,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797144448,
+   "id": "df72550cd194c1d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2b081799bf3ffe6": {
+   "title": "Ethereum’s stablecoin decline hit $30.2B, topping the tracked market’s $21.5B drop - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CeWJjRHJycjZVVVpVa1RwYWZNWG5GZmFqYTliS3lEcmZFWU8yTlJkNTJVUWxTcTdUMEtHcExtcHJobEtadFZ4UVBQc1BtUjNCT2oyeFU5TWdCZVFEX0ZKQkI1TG1LSGZhR1I4Qng1YU9MOVBl?oc=5",
+   "summary": "Ethereum’s stablecoin decline hit $30.2B, topping the tracked market’s $21.5B drop The Cryptonomist",
+   "published": 1797077723,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797144448,
+   "id": "a2b081799bf3ffe6",
+   "score": -0.809,
+   "words": [
+    "decline",
+    "drop"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "296ed162ae145d98": {
+   "title": "(NOFR-B3.TA) interactive stock chart - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoZVd5NWdjWG9CWWcwc1MwQ3FjVVdCRUtPTFlMSWxoVzB3c2w4V2FtVjdqVjBJNUhYeTdER0o5Uk45NUR2QWdwUG5MV1p6Qjh3c1dKODFWN2lLZWdXOS00NU5R?oc=5",
+   "summary": "(NOFR-B3.TA) interactive stock chart Yahoo Finance Australia",
+   "published": 1797118484,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797144448,
+   "id": "296ed162ae145d98",
    "score": 0.0,
    "words": [],
    "coins": [],
