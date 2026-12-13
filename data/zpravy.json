@@ -1,26 +1,5 @@
 {
  "articles": {
-  "b6ae6be3a015d2f2": {
-   "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1loQXN0aWp1NFMtcWcwLTEwelJHakQtSVdUcVo0Z3RBRkt2QXM0Ymt3T0pVcnJxTlZOY29Tbk9kV1ZDNW5fZUFfZVFJNG9xZUVQTjdpWjctYjRSSzYyMldSLXdqNnhkMllXNEIzVzRTTk1ONjhrNGd6WVZDejlLRlRmTms0eTVlZjUtbmRSSVBCbW1sRjJtWjROWVVveFBReFVJQ2J3?oc=5",
-   "summary": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks Yahoo Finance",
-   "published": 1797027420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797028269,
-   "id": "b6ae6be3a015d2f2",
-   "score": -0.716,
-   "words": [
-    "sinks"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "90104c0862ae5273": {
    "title": "Avalanche CEO Emin Gün Sirer Named to 2026 National Academy of Inventors Fellows - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGduVW10d3FiZE1XODBlaENTOFN1NjJBaWJnZ3YzQ1FzckVwanRsSWkwOXVKcWNRU041ZDNmQmNyRHFROUZqRzZjVHRKVERCZEJwb1FMN3BGRUNReHhydnk4Mk8tY1lUSUNfZTFqWDlZVHhFUFNGbGhiVzRTWWtBcXE2RmtkTkFsYllmSmlDQW83WjlOSDBLdUU4aTUyOTV2a3ZJ?oc=5",
@@ -59,44 +38,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "43adf3266e41cacb": {
-   "title": "Did mortgage rates go up or down after the Fed rate hike? - Deseret News",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbW5fNmd1N2cxcmI5MS1pZVl3VWtMRzVIVEt0NVkwSm0wMktrbWZuZDNqQ2t0X2xIVm5oakZ1VjV1RkxyeW8ydDdJMzVIWlFTOHJDRExNYTRTeWpSc0RaVHhUNHFKTzRJelcxZExTS2FxT0pSZVp6WnM4VzRZaWk4QWlhUEJValFZLUdySXh4Q2tjeEFDeUZmLWdjVTlFeUc4Tzcwa1VFcTZEVEkwUzJTRVFua1duUUxtRURhQ2pzcjZja0hPM080VldB?oc=5",
-   "summary": "Did mortgage rates go up or down after the Fed rate hike? Deseret News",
-   "published": 1797027237,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797028269,
-   "id": "43adf3266e41cacb",
-   "score": -0.834,
-   "words": [
-    "down",
-    "rate hike",
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "2cdc110bfeaff704": {
-   "title": "Mike on the Money: Fed's Interest Rate Decision - WYFF",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWZJNTdmTjNKczdsWWVDSlJyVkZCXzZPOHNGQUVWYXRlUHU4dEVwbnF4M2ZHMjlRd1l3Yk56cHJ4OVFVcVdXZldyYjh6ZU1fa3FEeGZ2bzdwYnh1Y2dVakU1U3A5VWZvdzQ2ZHlhYmp3MmZxbklXNjlVVWg0R1Z3MDVHeVBIQQ?oc=5",
-   "summary": "Mike on the Money: Fed's Interest Rate Decision WYFF",
-   "published": 1797027420,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797028269,
-   "id": "2cdc110bfeaff704",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "386a1593cae1d97e": {
    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
    "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
@@ -115,25 +56,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "758e0d90acc733d3": {
-   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVdXQ3FVRkNlQ3hJUlh0a2hwZ0RQVXpDeml2Z21NY3hkV3NsZERWTWs5cTJRZ0d1UkJoa3JMT3FoZDNubVZPQXJrejBieEtVLUs4em42X0ZaLVdDanp0YmotVk93RXNaaW44cnpoYW1fUTJBcTlyc1BIN1BLRTdmUWgtcUQwOUNfanhLTFhKLVZkcHBWRUJ0cmpR?oc=5",
-   "summary": "Could Nvidia Stock Fall Below $100 Before the End of 2026? Yahoo Finance",
-   "published": 1797027602,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797028864,
-   "id": "758e0d90acc733d3",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "547d1f792522b3d1": {
    "title": "Fed’s Waller Makes the Case for Smaller, Steadier Rate Hikes - Barron's",
@@ -556,25 +478,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c83324369914cc5d": {
-   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40aXlNTVRzR1VwMWdoTlZvdEJGcHpuckpMUU1sbTkyaDdtM2xWeXNKRmhOSnpLQ3pmZFd4TTAyeTlLeVk3Z2NrTExzTW5SYWdWN2pNSzctUWVwV2FKM3hHam03WU5XOEFpRHpoaU5Nb1dBc0lZczJ1V2xuVUtvNjg?oc=5",
-   "summary": "Could Nvidia Stock Fall Below $100 Before the End of 2026? Nasdaq",
-   "published": 1797027600,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797033054,
-   "id": "c83324369914cc5d",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "cebc55ad32670ebc": {
    "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - The Motley Fool",
@@ -2935,28 +2838,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67d074a5783bbbcd": {
-   "title": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUG5QMFBCTThpWHpidFpPbFJFLVNrUzdWMGtqbGN5N3BTcUJZTzZNdUQyMFUtU3FyNXhNTzUxTTIwT1BpSWlneG5mSlliREhiNms1X1BiRDdtTVVRckJkMXZkOHVDUkhsc01aWnRMdmxrM0duUU1WN1ljQnEzOGoxOWFpY2llMnlteDJHS3pSdDFpbDI1WjRHajRETDV1TGZ3bUZ5NmdNRXFnekxDZ2tUZm5LQW9DZURnbFFfX1Z2U25ldw?oc=5",
-   "summary": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits Bitcoin News",
-   "published": 1797027300,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797051693,
-   "id": "67d074a5783bbbcd",
-   "score": -0.986,
-   "words": [
-    "scam",
-    "sues"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -25274,7 +25155,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fccb5bb8b56e4940": {
    "title": "Atlanta vs Portland: Threes - Coinbase",
@@ -25917,7 +25798,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "38466a6b01701910": {
    "title": "1 2026 to BNB - Trump 2026 Coin to Binance Coin Live Exchange Rate - Bleap",
@@ -26637,7 +26518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e475ec8653518b54": {
    "title": "1 PAYAI to ETH - PayAI Network to Ethereum Live Exchange Rate - Bleap",
@@ -29892,7 +29773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d8a427b0755a5021": {
    "title": "1 SATOSHI to XRP - @satoshin to Ripple Live Exchange Rate - Bleap",
@@ -38116,7 +37997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "606c4ec0893c26e4": {
    "title": "Cardano Foundation Research on Paying DReps Lands at FC 2027 as ADA Lags Bitcoin - CryptoDaily",
@@ -40323,7 +40204,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "513c127759d07fed": {
    "title": "Bybit Leans into UAE Rule Changes as It Opens Abu Dhabi Office - Briefs Finance",
@@ -40547,7 +40428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "eb9a4d3e91e6db9e": {
    "title": "Crypto Ponzi schemes: warning signs and real cases - CryptoTicker.io",
@@ -41038,7 +40919,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f75de13ce069228a": {
    "title": "Today’s Mortgage Rates, December 13: 30-Year Fixed Rate Down 27 Basis Points - Norada Real Estate Investments",
@@ -41269,7 +41150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8a8a8fde7c85fd7c": {
    "title": "Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls - CryptoDaily",
@@ -41686,7 +41567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "912a77688ee58bd5": {
    "title": "1 ADAPT to ETH - Adapt WSOP to Ethereum Live Exchange Rate - Bleap",
@@ -41724,7 +41605,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "89b8d06ebf67b4a9": {
    "title": "1 BLAH to ETH - blah goat to Ethereum Live Exchange Rate - Bleap",
@@ -41879,7 +41760,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4a41c1eaf3e7fb37": {
    "title": "SMSF professionals urged to apply ‘rule of three’ to crypto - SMSF Adviser",
@@ -42444,7 +42325,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cb1925dede61cf4f": {
    "title": "Broadcom Is The Classic Anti-Nvidia Trade (NASDAQ:AVGO) - Seeking Alpha",
@@ -44158,7 +44039,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "458e2e5f7564c138": {
    "title": "Solana Price Prediction: Will SOL Crash to $43 After $60 Break? - The Coin Republic",
@@ -44471,7 +44352,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e45c03c3eaee5c11": {
    "title": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore - TIKR.com",
@@ -44490,7 +44371,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "181220ae85820de2": {
    "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - The Mirror US",
@@ -44640,7 +44521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ffd5666a276716a9": {
    "title": "Dogecoin price today, DOGE to USD live price, marketcap and chart - CoinMarketCap",
@@ -45265,6 +45146,249 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "28a9aaeb1f129372": {
+   "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZTBsXzNlSGJLellVcWhZXzlFMURlalZrcFB2dlRVdk1JbVdESFNZaXBhXzlTM01veGVFWkJrN2t1bldXb0F0aXVPRXQzbmtpT3QxdUNuUFNnSWVoRXg3aWpXMDUtWnZfUjF3V0t5c3ltQVphN2VPN2s4VWp4YjZMNmJUVGU2MlUtV3Z1Umlhdm83a3lLVkF0Q0VCdGVTeXBKT2s5a1F2VFJhYXNjVEdFSThZaXFoUnFOUnVtMHoxRVF6MVlzdzdoWnNzRVRMSDRqVzUteGxDY0pKaTVMV2FqbFE3U0VCMVQzSXR4UWp3?oc=5",
+   "summary": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms The Motley Fool",
+   "published": 1797199445,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797200459,
+   "id": "28a9aaeb1f129372",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3c575cdf3d4c24b": {
+   "title": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3NpNDU5YjdncmYyNnhWWTRJeVpNRTAxVXVNNk54OWpMWHJMT0JPcG96b1h6MDk5TExzUlF2RHQwM09Ta1JockpzSXdWd2NiZEE2VzVfVEt1M2FrelAtcUo0Z2oxMkRZaml3Z3RrWm5vbFFnblNQOXEwMXNnZVVJUjFCdXNPUVJlVlc2ODB3NGFONm9xNThUODdpTUR4T1BTODdUTy1RZG0yVWtMTldwMVFieWY?oc=5",
+   "summary": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally Bitcoin News",
+   "published": 1797199019,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797200459,
+   "id": "d3c575cdf3d4c24b",
+   "score": 0.929,
+   "words": [
+    "gains",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f943c9491978cbe0": {
+   "title": "TFOS extends crypto-backed borrowing from bitcoin to Ethereum - Moneyweb",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT1dSZldMUUprUjZXU0RXT0ZqZnFJVUdjMjFlcE1vNmd0RTRJMktoUnJaMmNTRWxMakUwV3pTUTRISXRsZm9kVEk0WUlZNVlKbm45UGI0NkJCRVFidjVCd0hKZ1RGX3NPaW9qUHRCZFpnRmlnbURQVWw4ZnRRN1piNTY4d053NVgxcERsTWM2TzctYnZEdG1nQlU1SGRVTTM2U3FjSWR1MnlZNUFXRGwtUlpoQnRubFRHT1JZanFGVjhzUDFGRTBFVkxR?oc=5",
+   "summary": "TFOS extends crypto-backed borrowing from bitcoin to Ethereum Moneyweb",
+   "published": 1797199378,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797200459,
+   "id": "f943c9491978cbe0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f05c412f35915c7d": {
+   "title": "Vitalik Buterin Says He Won’t Sell Ether Even if AI Attack Cuts Net Worth by 90% - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TVnhVQ2dsZ3lwQ2xOQ0hQOHYxMTlyWXI3bk9DSU41Nk1tY05XODhRVkI1eHBnS2Z2Ym81SDA2Q1laWHdSbzI5OTFITmhmTTVvc2hIQQ?oc=5",
+   "summary": "Vitalik Buterin Says He Won’t Sell Ether Even if AI Attack Cuts Net Worth by 90% bloomingbit",
+   "published": 1797199320,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797200459,
+   "id": "f05c412f35915c7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a05f51dc87dd498c": {
+   "title": "1 BARIC to BNB - Za Barič to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCbVc5eWNPUDhNVzhwdHNIeGt3VUVvV3NnZXhwQmh5bjE5WTQ0dnJNNXl2emFPWk9mWTV2VzRZX083OElpTk5nWUpHcVVBVUlqekNaZk9NSjlYR1Vz?oc=5",
+   "summary": "1 BARIC to BNB - Za Barič to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797178972,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797200459,
+   "id": "a05f51dc87dd498c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "55a9212bb8463fda": {
+   "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdGxQU3h4bzlaVHRtbjdGWmdHQXY3aGEzM1NLUWRQR0xhNFJ5WVFQZEhqcDJMSzBmUHhWWk9IN0xGV2N1dHA5bi1nRThNbGw2U0JmX21CNUMzZlJ5OXNnd3lKSVhjODFEa25FX3h1dU1hVHpuR093Mk4yaFMwRU1MSEVGc1JKR2JjRG82NTBBZ25QYWZDUnZzVnI5Y1R3VnlBV2NHSFpHV2g3NmxKYzBKWWI2d29mNnN0MUtRUDlkbEZ4Vnc0dXZUb1Jn?oc=5",
+   "summary": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays TIKR.com",
+   "published": 1797200325,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797200459,
+   "id": "55a9212bb8463fda",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2a64ac23a3f86a44": {
+   "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWgwX2xpMnRJbEtNOWx6ajhHMDJEa1dpY25neXd5eG12QjlsVTBhbkktSXk2emtwbGRmM1NWZDFoRmR2ZnVlVk45cGJoQk00UUg3bFN1ai1rMGNtM281WGF0RjJORTBrQ1czZU9kY1JqWFdvVG11SHdxZmNRN1ZXTTJ1WnhrakdWU0FxaXFyckRrMWxPX25UNWdhRnltNVE4Qk9fakNEV0pHa200VnhxVGNTeFZoNkhnQlJqQnRDNEdVUmFaQ0w5dw?oc=5",
+   "summary": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. The Motley Fool",
+   "published": 1797199802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797200459,
+   "id": "2a64ac23a3f86a44",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09362c7aef0341a0": {
+   "title": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0gtaER2OTRQSjZsaTl5alQ3VTduZ0VXVG0tOHlzOGNEM0hnazdJT3UwTmVDTGwyaUdSYlVUVEVoeFU1U3gzN1RPY0k4TWxmbV9acnBJM2dnMFZFRU1wdl9leWFCVjFVN0U5R0tDSE9vZXAyUTBvU1o4aEZCOFVxS21JOVVLWWNKS01Ed0UzY3o1OVlsQUVsNGJSOFVOczd3VklSSlV5cjJxNVJfcElmYTA2SWE1c1k5SmlZalJ4R1BKbjA?oc=5",
+   "summary": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore TIKR.com",
+   "published": 1797199650,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797200459,
+   "id": "09362c7aef0341a0",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "08952d8191725c4c": {
+   "title": "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don’t Show It - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNejhSaUxsaHRLbzZLN3JnVFF0VF9zZGF3MndnbG5VS1ZHZlE4UjhvWEpUMjRKNU52WVNpdUtCVVZKWEdHT3AzcWJiejREaThLSGR4U1licVpTcnZTc0xkbTdvVkVQNEVlNVBRdXN0MVlIblY5emVqMGpRYnpBRnZTZThLd2lxMjBoNkdNZkhrenlYZEIyUjBvcjVZaVJOOXZkdWMzUk41UjctZ3Vwb0NPYkI3ZVZWMTFRQ0laMDRxWmhVYnZpa1VKckVIcjZRZEU?oc=5",
+   "summary": "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don’t Show It TIKR.com",
+   "published": 1797190990,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797200459,
+   "id": "08952d8191725c4c",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a183f964e39b6c20": {
+   "title": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSHRlRF9JU2U4V29PV2U2bXk2anY5YVlvSDZqNnZDYThPcUdYWnpCVmJfdnJhbUNkOGdzR3ZNb1BWQzVCWEJIWVRyaDJxdWZnUk5JWUpNMTY0R1RJLWdBVzZoazRjZEM2NnE3N3puY2RDbDlUN3pGQThRVFpQbklzWUI0SjYwXzBCU3hSUmFiVV9MUE5haFAtbHRHTmJ5cjR1TlZtV184M3JudXh6UmhYSGNBX0lBZ1FCVEcxMkJxSWxYUnAyNlRNUVFOOE5vVE1I?oc=5",
+   "summary": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right? TIKR.com",
+   "published": 1797199650,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797200459,
+   "id": "a183f964e39b6c20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "20f45d9493c856f1": {
+   "title": "24 AI Stocks Lost $5.37 Trillion Since Sept. 30; Nvidia 45% - FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONC10Zk1YUkhHT3RGT3VYTHFVUG5UXzUzcE93cGJBOXRiVEF6SFNBaG1sU21DVEtuNjhNVDhNUk1BMzRhbHZaTUhKc2NFczAwVjVZQV9qd0pVYmZLeHpvTGtvbWJEVUt2ZGxFQnJoMkxlUU5KYVFGdDF1NmE1eWk5WmN5T0l0aklFN2Jn?oc=5",
+   "summary": "24 AI Stocks Lost $5.37 Trillion Since Sept. 30; Nvidia 45% FourWeekMBA",
+   "published": 1797198991,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797200459,
+   "id": "20f45d9493c856f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79cfea149fb24bca": {
+   "title": "While many are saying homes aren't affordable, Indiana homes sold for about 30% less than the national median in November. - Hoosier Enquirer",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdmJDM1QxRE11SU1BOXRJOXk3dUtGVHplRTRKMzRJMjhvOWg1ajJ3NzQ2TWxTaGp2OFo4VkhOWU9pY0FPbnJxMzJodUxWNnYwRVhkNkd0ZVhrVHl4Y1h5d3ZGY0hsSVpVdDkzaFhxQUZHUldnMUNGMzV1clRpNUtHTS1wcmpTVW1ZQUIwRWRvN0lFclV5SDN2QVRVSkU?oc=5",
+   "summary": "While many are saying homes aren't affordable, Indiana homes sold for about 30% less than the national median in November. Hoosier Enquirer",
+   "published": 1797196343,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797200459,
+   "id": "79cfea149fb24bca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98343a7f4c89e8ff": {
+   "title": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdUE4S3NWX3hrd3RuMXducmEweTYwTXFTTVFJZGVTcUdMREpLRmh3SS1BeVYtejV3bFJCMTBkVVk0Nzl1NWlrRWdiNy15UVlTZHItT0g3ZXRncDdkV1VLenhJRFNUdG52OUpzZDdVQ29Ubnh6clc5cmVNMTdkOE92Mm5SbFRxQ25halJQT19scWZSM21UeUxpYUJ3STF6MEZ1d3YwZTF3WS1WbDQzcnZrdFRjYk56dlBSZVVqZTctWldOd0pfTFlr?oc=5",
+   "summary": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates 24/7 Wall St.",
+   "published": 1797199620,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797200459,
+   "id": "98343a7f4c89e8ff",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }

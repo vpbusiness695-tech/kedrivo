@@ -155,6 +155,14 @@
    "until": 1797204060,
    "status": null,
    "trades": []
+  },
+  "LINK-short": {
+   "coin": "LINK",
+   "direction": "short",
+   "since": 1797200459,
+   "until": 1797207659,
+   "status": null,
+   "trades": []
   }
  }
 }
