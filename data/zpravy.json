@@ -1,41 +1,5 @@
 {
  "articles": {
-  "388dd384a1e12e3f": {
-   "title": "Could Nvidia CFO’s $20 million stock award redefine interim CEO pay? - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGJxZ2pGVkZMU3JqZEgtY21yZWhCZkZoNUdDSUMzVEItNGd0eDNiVkpzRTBfWHZ3NVkwNERSZWFZUEgwOUhYWWkyN3plQkRwLUNBWXJGMmMzV0ZpSGdKdmctYTlmeVZCdzZYR1lsck10NGZzeTZ4Y0lpcGlQUWtJOU12b1Z0dW9Ecjlnc2lESld3M0M1SGd6VzQtY0s?oc=5",
-   "summary": "Could Nvidia CFO’s $20 million stock award redefine interim CEO pay? Fortune",
-   "published": 1796996700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796997072,
-   "id": "388dd384a1e12e3f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69e6e6fac26030f2": {
-   "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
-   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-   "published": 1796996515,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1796997072,
-   "id": "69e6e6fac26030f2",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "1173b5625eb624cb": {
    "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
@@ -57,27 +21,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7b1dcc1aebad0bde": {
-   "title": "Reusing a ‘bc1p’ Bitcoin Taproot address on an older Ledger could put the whole account at risk",
-   "link": "https://cryptoslate.com/reusing-a-bc1p-bitcoin-taproot-address-on-an-older-ledger-could-put-the-whole-account-at-risk/",
-   "summary": "Galaxy Research found 22 emptied addresses with activity it said fit the warning, while affected versions remained unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796997055,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796997692,
-   "id": "7b1dcc1aebad0bde",
-   "score": -0.149,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c006457b2af8e13c": {
    "title": "Nvidia Gives Back Nearly All of Its Rally on Huang’s Return",
@@ -193,25 +136,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "37337a6b14dd2b2f": {
-   "title": "Reusing a 'bc1p' Bitcoin Taproot address on an older Ledger could put the whole account at risk - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORW03WTlxblFzczhkazk5SHpKV3pMNUxfTWROTTZPVkRyaHVFeUEyendkVDloelcwS1hyZ21YMFE5VnNKa3pqZW5ZemZzeDNpZlBEMmJrUnUyMmJXdWNrSmZpTXZFSV9GTENYY3FMMWVCMEdaZ2h1TGhvQ0hpbkZRM3dUUjJJdkpsZklLUWU3TXMwT0FuQ3cxX2FuMmtySmVybmxYRFdwdWFZYll2OUZacFVlakgyRFBCV2c?oc=5",
-   "summary": "Reusing a 'bc1p' Bitcoin Taproot address on an older Ledger could put the whole account at risk CryptoSlate",
-   "published": 1796997055,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796998263,
-   "id": "37337a6b14dd2b2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5eb9aab823bb64ca": {
    "title": "Binance News: Launches Post-Quantum Security Hub, Preparing - Coinfomania",
@@ -389,25 +313,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "d142a9563f95a5e4": {
-   "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3FKaFUtN01pZGEtdUo5VFJhZ2tDVS1zbDczWkUzQnBscUJKWnZsSUZ4R0lWeGM2TGZ0bW9tbjZEeGJhVjhvaUtid1dwT0RRclZxcV9MeFR2cEd3Z0VlVi16cGM1LW1RcUdXYllvQnNHTDFERFFfVDNlVWtoSFBrZXhpSmMwdV80WDJiT1pzY09jUGc?oc=5",
-   "summary": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model Yahoo Finance",
-   "published": 1796996655,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796998867,
-   "id": "d142a9563f95a5e4",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ca119e6953ed8476": {
    "title": "Fed raises interest rates as inflation persists - MarketPulse",
@@ -992,25 +897,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "7071104138a8c975": {
-   "title": "Bitcoin, Silver Outlook: Have They Finally Reached a Bottom? - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkNoN1FlSTFOWV83aVE2bE9Rb3lBa3RmSkUyNVV4NEQxRV9pbmRzM0xGNWJ1UmxfUmNpNFdpQjBhbmxKOTBGVlk5X01EeVhUN1BkcW50SmxRcWw4WXhUcnlWNklSTUpzeU1jc19KSS1TbEkzdFNMcG05V2hzeDExYmpNZ1lXOWp1VzRfUVZYUzFvTXgycHZQN0wweFNFeWVRa21aaUwyNHJVU29US3BXckZmYkhJbjA?oc=5",
-   "summary": "Bitcoin, Silver Outlook: Have They Finally Reached a Bottom? www.stonex.com",
-   "published": 1796996723,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797001298,
-   "id": "7071104138a8c975",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0313adfedb7521bb": {
    "title": "Reports of bitcoin's death have always been greatly exaggerated - CoinDesk",
@@ -12978,25 +12864,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2873cae45ff2cac0": {
-   "title": "Convert 5 ETH to BOBA — Ethereum to BOBA Converter - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WMjNVOVNMemJuaDl6MkRjUUFvbDZaZUd4SnVnd0FJWTQtTnpwaW1jVjdidGFvQVNyX1RKb3JuT0c3dlotdHBYXzJWVDRSV1ZZaTJSalVlV1Z2UmdROHdoYXpFVmRFTWhP?oc=5",
-   "summary": "Convert 5 ETH to BOBA — Ethereum to BOBA Converter CoinCodex",
-   "published": 1796996654,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797042058,
-   "id": "2873cae45ff2cac0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3fd4193818c4ff1a": {
    "title": "How regulations governing crypto exchanges in Malaysia are changing the cryptocurrency sector - Citizens Journal Malaysia",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkhsemk2cjlSdWRXVGpZbkwzUlZuVVJOS1NuQWtrVjRtdEFXY21RMVJlSVJ3ZzMyNUR4RGFGUnVnRFRyc0RJU0p1SGtpbFBuNUpUU2VBZVVSNzcybDV6V1ZDUW44eGxsZXFOV3lJNWU0MlhpVjg0MUplSU85UXViVkRYb0pSYmZXUnBlMk9uOTU4RmJSZXMzaV9JSng2elRhY054ZzRBU3pRenhiaGd1RFQyWklnQQ?oc=5",
@@ -22916,25 +22783,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e9d5dd3e972a0d37": {
-   "title": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzYtdHQ0amtWN0o3bU5aNUZiRVg4WE1feXhSejJfSjdyLTdqNllKYTRVQjFZWE5GSEdsZ2J2aDR1MnprTnl2RjBPY1FwYlItQUMxc1JwLUdfVmIyZGdrd1A2a0VHbHJYNEJ3SEZmRWFFVkxhbkwzY0ViMS05YnNydURicHlwUjV1NFHSAY8BQVVfeXFMUGdDYzVobjFack5scTJsTFB3OTVVYmN6UWk5V1g2TGwzanM3OGRHbnkwWGlYZ1JMcnFuOTVDdVNzQWJoRHhuWU53WXgtMlU2Sm10bEhrMVZDSU5RQXFwbEZLQUxkNmJEUUhRaXRWQ1BLWGxDczVIdGpISUJiZ1FYN1ZqSVlQeTd4MzA0QTdST1k?oc=5",
-   "summary": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X U.Today",
-   "published": 1796996626,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797082280,
-   "id": "e9d5dd3e972a0d37",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dacdb9eb755154e2": {
    "title": "Nvidia’s 10-Q Warning Is “Very, Very Bearish” for Neoclouds, per a Market Analyst. CoreWeave Holders Should Worry - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGpQcVJCYUxhNnFUb00xb1Zkb3p6WmxPVE9VQ1VIYldURVBTRDQxenRCUnNHRVRlTDcwRHNqVWwxbERySzViSDJtc0hUMUZEb1hfaUNRdGotSV9oSHB0TllZNHhNaWFvV1hzdnlaeTdfdmJBWkpmMHJBbGZGaFJlSGtGbnlKSmNNY0ZhR1pRd0VQbVE?oc=5",
@@ -23151,25 +22999,6 @@
    "id": "17e737d2acf70527",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ee501be65b30adc2": {
-   "title": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTk93b0RlVjdlMjVjSW5zek8weUU2d0w4MG9RN3NxMzBPUUxhTFlYVy0tNF9VdGVmcVNlUDgteENnMjFudzFMRHBSMFJlWFBmcDhRN1RDM1Y0ZVhpSVpaWDBXbElQd1FDMmF3QWNvSzRvTGJFY2VTWXRQMl9fR3l5RnQ5My1FQkFQdUxtNk1kcDctd0hRbXhYbmxTUXZVbWl3NWc?oc=5",
-   "summary": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback Yahoo Finance",
-   "published": 1796997010,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797082862,
-   "id": "ee501be65b30adc2",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -38243,7 +38072,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fccb5bb8b56e4940": {
    "title": "Atlanta vs Portland: Threes - Coinbase",
@@ -41160,7 +40989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "41211fb4b581ecba": {
    "title": "Ethereum Price Forecast: Can ETH Break $1,520 Resistance Level? - CoinGabbar",
@@ -42297,7 +42126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ebd250323fdba5d6": {
    "title": "1 DACALY to SOL - Dario Calypso to Solana Live Exchange Rate - Bleap",
@@ -47485,7 +47314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3fd789aeb0f22c6b": {
    "title": "1 ASI to SOL - Artificial Super Inu to Solana Live Exchange Rate - Bleap",
@@ -47542,7 +47371,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2f246b036e68b2a1": {
    "title": "1 SOL to G0TF - Solana to G0TF Live Exchange Rate - Bleap",
@@ -47828,7 +47657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ea0753bc08072268": {
    "title": "Today “Is the First Time” a Fund Manager Doubts AI Capex Estimates. Nvidia Holders Should Listen - TIKR.com",
@@ -47975,7 +47804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "efae579c1891e354": {
    "title": "Vitalik Buterin says reversible crypto transactions could offer better security than traditional banking - Crypto News",
@@ -48009,7 +47838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "489922fb98d58c71": {
    "title": "Hoskinson pledges IOG disclosure as Cardano’s 2027 budget stalls - Cryptonews.net",
@@ -48045,7 +47874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "421fa3f379a005bc": {
    "title": "Crypto Holder Loses $282 Million in Seed Phrase Scam - www.tokenpost.com",
@@ -48334,7 +48163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "747fe02f5af00acb": {
    "title": "1 ABR to ETH - ABR to Ethereum Live Exchange Rate - Bleap",
@@ -48387,7 +48216,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9a4326ab48ddd8fc": {
    "title": "CASE STUDY | The Collapse of This Crypto Investment App Exposes Hidden Ownership Risks in Crypto Micro-Investing - BitKE",
@@ -48424,6 +48253,160 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "955f76c46cf5f2bb": {
+   "title": "Bitcoin Trades Near $47,000 as Scaramucci Says It Could Fall Into the Low $30,000s: how 13 outlets framed it - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObWE2RVE3RnVhTWZtcnREZUc0UUYtZlJVQ1BCN1hpeS1QVlhOQ29CQU0waGIxcDBqR2RyTjcwV2hHbmI4bk5wOFlPbG9SNHRlczM5LWNFdktwMndlRHEwcEFjRk96X0YyWmV6cGhRM3JUQ0EtNm5iV1ZPY1MtOFVGUzlEc2FUeFROZkU5SlhDSThuZWpMc3JERmpHNXdsZ1JSNkdNV3lDU013TmZHUVB5ejVyTHA4dG5jaVdGRTJEdHZWZjdPVEtsNENmdWxaaFpUVXZ0UU5zYmhhTG8tOUVOOXpQOEZRa3c?oc=5",
+   "summary": "Bitcoin Trades Near $47,000 as Scaramucci Says It Could Fall Into the Low $30,000s: how 13 outlets framed it NewsCord",
+   "published": 1797166422,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797169856,
+   "id": "955f76c46cf5f2bb",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edb6e31f8cc7ce2d": {
+   "title": "Bitcoin slips below $47,000 as US Fed rate hike triggers sell-off in risk assets - The Indian Panorama",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXJnWXkyOEtQbEE0YkFhQzdBMXVOdnFtbTZCUkU5eGtIZUl4ZWh0SnV0M3FjMDFjMHJUclJzME00UGw2N01LOEZlNnRLQjdBUHE2UllkeXEzcUZZRjRnTDJpMkY2VmxyWDJ0SlNhLUN2X0xQdUt5dFBIVW9WYXo1M1B1WWl5c2RWYXZ1c2NtZ0ViTXRTbHkxMVNQVzlMVGJHNmo4b2Jib05IZ0U2X2FTdkxtZzY?oc=5",
+   "summary": "Bitcoin slips below $47,000 as US Fed rate hike triggers sell-off in risk assets The Indian Panorama",
+   "published": 1797168900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797169856,
+   "id": "edb6e31f8cc7ce2d",
+   "score": -0.981,
+   "words": [
+    "rate hike",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8a0874d04869a0bd": {
+   "title": "The 5 Best Crypto ETFs to Buy for 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEhuQUYzN3lQRks5akxkV21NS3FIaWFzWTVEVTJaaWxFclA1Nk9lN2tKaTdkYkNtaWFaTW85U3hxVDgzS29ZeXJUUHJfaVFoZXZNbWhUbGZKYjFPZjllSG41YUo0d3BBX2hZcUZaVGNVUXZZX3RuNnp6emMwN1lZSTNobWFOQURXUXNDNWJkZW03UjViOFE0a2FLRTV6SEY3N0pNbHM2R2RtLWFKWmJWR0c2ZDhxVUlJdnJKY3g3QUc?oc=5",
+   "summary": "The 5 Best Crypto ETFs to Buy for 2027 The Globe and Mail",
+   "published": 1797166384,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797169856,
+   "id": "8a0874d04869a0bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "68b7e0a64a58d8a3": {
+   "title": "1 HPC to SOL - High Poly Cat to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSXBwTllVNmQ0OG1NcnNtMVRUU09UMVZISUdIOFltalhPR3JHbzltUXhCVTd3Nk5kMVR4ekFwdG5haDNoYmpSRmYtRHh5S1ZkVTdaWjhBUWI4UQ?oc=5",
+   "summary": "1 HPC to SOL - High Poly Cat to Solana Live Exchange Rate Bleap",
+   "published": 1797137683,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797169856,
+   "id": "68b7e0a64a58d8a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "062cc35d04b96d48": {
+   "title": "Hoskinson Vows IOG Stake Disclosure In Cardano Row - Blockchainreporter",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbGZEbWxGM0Y5amlYZGJsQ2JHNlNGbXhHOExWQWtnVldHTU5BZXlodkVINWZCb1RWa3ljbkE2LUloYlFmOWhVODBwZDE5QkxTeGRlcS1OdTY4WUEzSGhyZDNEMDZXdVhJMlN3VG1PWlNkWUo1SFEzM1lHYnJReFFjQThyNVh4QQ?oc=5",
+   "summary": "Hoskinson Vows IOG Stake Disclosure In Cardano Row Blockchainreporter",
+   "published": 1797092197,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797169856,
+   "id": "062cc35d04b96d48",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5aa335ce82f0565d": {
+   "title": "How Malaysia’s New National Blockchain Policy Could Impact - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTmF5d1FlOE1lQWI3aHNVd0JXcF94STJreVgxNWNvQlFIV0ZkUEpJX3dZdWJHbkJDRThqUVVoNzBlWkNsZGxqSW1VOHVSdlpaVFN5LXFDWFpBSXRneVFDTWlfRDlnRF93aE0zQXlCY0ozV1pFem1UOUNhUGxYUXFIeElDbEpSSHA2NlE?oc=5",
+   "summary": "How Malaysia’s New National Blockchain Policy Could Impact Coinfomania",
+   "published": 1797167303,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797169856,
+   "id": "5aa335ce82f0565d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89dac5b8ec53d51d": {
+   "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0ViOUhtWkZyMVltbVVRcnBHMUlhbXYyM0IxZWxLU2xITFdIOURvSzFJd25UOVMtTTFlbmRDVjNFUWRoSHU5cmw0Y3RDUHA2VTFsRDRTNHRnN0NwRmtaQy1tYkRDTlh4dzBTQnhxN0FhdFQxX2tBQ05aNzVWRTNzTVNETDFSMC1VT3EyQ1VtWmZVVG95WDlMdjY1amRENjJmcjBv?oc=5",
+   "summary": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’ Yahoo Finance",
+   "published": 1797165005,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797169856,
+   "id": "89dac5b8ec53d51d",
+   "score": -0.291,
+   "words": [
+    "crackdown",
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f26cd25aa3b8789b": {
+   "title": "Peso likely to stay at P64 level on hawkish Fed view - BusinessWorld",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZnRwUzVydk1WQWRLLU5JNUtUU3lMbDNEU2kta2tXRUhvTVNIUWFuUm53aWJLM0lONTRxVS1BU1F0WEtMRm5NS0pCOUlWWHVsQkRsUjlQMU1pVlo4LXl3TE5HbmltRWx0dlc4Q3FrTE03QkN0NjdQdWw5ZXNqX1lxaHRKb0V3VmlXRndKdkd2UEM2djVJMXVsYXFjVlRGZnNDelpKWWdQbC1qODdicFcyS3NR?oc=5",
+   "summary": "Peso likely to stay at P64 level on hawkish Fed view BusinessWorld",
+   "published": 1797162126,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797169856,
+   "id": "f26cd25aa3b8789b",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
