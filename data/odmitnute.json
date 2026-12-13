@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 974.78,
    "entry_ts": 1797091283,
-   "checked": 1797141679,
+   "checked": 1797142257,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,54 (12 zpráv za 24 h); trend: cena 39,96 $ nad 50h průměrem 38,86 $; RSI 14: 69",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": "181",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.64,
-   "last_price": 40.24,
+   "unrealized": 11.85,
+   "last_price": 40.33,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 2463.11,
    "entry_ts": 1797101454,
-   "checked": 1797141679,
+   "checked": 1797142257,
    "reason": "„Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi“; sentiment LTC +0,56 (7 zpráv za 24 h); trend: cena 39,82 $ nad 50h průměrem 38,93 $; RSI 14: 60",
    "quality": 97,
    "trend_ok": true,
    "suggestion_id": "185",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 24.37,
-   "last_price": 40.24,
+   "unrealized": 29.94,
+   "last_price": 40.33,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -12396,14 +12396,14 @@
   ],
   [
    1797139875,
-   1778.54
+   1786.32
   ]
  ],
  "next_id": 179,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797141679,
-  1778.54
+  1797142257,
+  1786.32
  ]
 }
