@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 974.78,
    "entry_ts": 1797091283,
-   "checked": 1797151257,
+   "checked": 1797151759,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,54 (12 zpráv za 24 h); trend: cena 39,96 $ nad 50h průměrem 38,86 $; RSI 14: 69",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": "181",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 15.06,
-   "last_price": 40.46,
+   "unrealized": 21.18,
+   "last_price": 40.71,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -64,25 +64,25 @@
    "coin": "LTC",
    "direction": "long",
    "entry": 39.82,
-   "sl": 39.25127224894582,
+   "sl": 39.82,
    "sl_initial": 39.25127224894582,
    "tp1": 40.673091626581275,
    "tp2": 40.95745550210837,
    "tp": 40.95745550210837,
    "qty": 61.8560855653645,
-   "qty_open": 61.8560855653645,
+   "qty_open": 30.92804278268225,
    "risk_usd": 38.6,
    "notional": 2463.11,
    "entry_ts": 1797101454,
-   "checked": 1797151257,
+   "checked": 1797151759,
    "reason": "„Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi“; sentiment LTC +0,56 (7 zpráv za 24 h); trend: cena 39,82 $ nad 50h průměrem 38,93 $; RSI 14: 60",
    "quality": 97,
    "trend_ok": true,
    "suggestion_id": "185",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 38.06,
-   "last_price": 40.46,
+   "tp1_hit": true,
+   "partial_pnl": 26.38,
+   "unrealized": 51.5,
+   "last_price": 40.71,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: litecoin",
    "news_title": "Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi",
-   "fees": 1.231555,
-   "slippage": 0.492622,
+   "fees": 1.860525,
+   "slippage": 0.74421,
    "funding": -0.197724,
    "funding_ts": 1797148800,
    "trailing": false,
@@ -115,7 +115,8 @@
    },
    "base_risk_usd": 38.6,
    "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1797151560
   }
  ],
  "closed": [
@@ -12404,14 +12405,14 @@
   ],
   [
    1797148258,
-   1797.65
+   1817.21
   ]
  ],
  "next_id": 179,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797151257,
-  1797.65
+  1797151759,
+  1817.21
  ]
 }
