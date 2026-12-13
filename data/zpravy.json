@@ -1,58 +1,5 @@
 {
  "articles": {
-  "9c4c224a3a14c3c3": {
-   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
-   "link": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
-   "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
-   "published": 1797010747,
-   "source": "SEC",
-   "kind": "regulace",
-   "first_seen": 1797010865,
-   "id": "9c4c224a3a14c3c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e57346b0245257c1": {
-   "title": "Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone - The Boston Globe",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWpTcm5TTkhDQlNLM1dORjV0bjItTUVlaTRzLWtfV3JpMGZlZE52WTFWdFpWTE9uWHVFNXc0NEZ5ZWt4c0hzWXN0dW11QUQwS1VjVktUbkJCNVFKeXVsYTVXcWlEN1NBXzg1dUhudjRla08taDlZakdBVnlGX3VDUHlJZUU1UE9DQVBneUd3?oc=5",
-   "summary": "Nvidia stock boost from the return of Jensen Huang is short-lived and just about gone The Boston Globe",
-   "published": 1797010562,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797010865,
-   "id": "e57346b0245257c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e567668e8da0ec55": {
-   "title": "Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXZuSENpbzJJdHQtWTR0NlhlWjVHeExES1VfeWZNbHhHcmNvcFF1eTlRTTQ1VWI1N251Qkt2bW02aTlhbHE5dm1SaWNJNkdtZVdOOVJaRzlaQVljS3hJZmV6SldvQWRrY0M5ZklYbXhIMHA2U0RqaHlHYV8tWnNmdG5HN1V1bW9vakZNODBPNlQzRGtEdW42SklYVVdlVk14SEZaTE9SbktDQ3I0YTBMUE05QXB3ZVhm?oc=5",
-   "summary": "Gold Weekly Forecast: Fed Rate Outlook Threatens a Recovery in Gold FXEmpire",
-   "published": 1797010652,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797010865,
-   "id": "e567668e8da0ec55",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e31d6fc4de33d485": {
    "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
    "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5788,23 +5735,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "89b412dbd36bf3ea": {
-   "title": "The Policy Protocol - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SRXlTaC12LWNnd0FRRk5FVEJpVTB4NzByb3ZjRHNDT0h1algzWEVyWWZPOEdMR3ktZHJHcTdIaWU1aC1Pb1RKdTdtcWpEQ0hoOXdYcEozUGxXMGVGQ1ZXMXkybw?oc=5",
-   "summary": "The Policy Protocol CoinDesk",
-   "published": 1797010381,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797034259,
-   "id": "89b412dbd36bf3ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -26081,7 +26011,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d502d5427c790c49": {
    "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
@@ -39580,7 +39510,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "00b6feb9241845ce": {
    "title": "UBS Ranks Nvidia 1st of 7,065 Stocks; Microsoft Cut 15% - FourWeekMBA",
@@ -43052,7 +42982,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ab6a1e43e42b62a5": {
    "title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
@@ -43361,7 +43291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "14de0e99343745cd": {
    "title": "Ripple Links Blockchain Work to About 10 Governments, XRP Role Varies - TOKENPOST",
@@ -43588,7 +43518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e383708cbefc0723": {
    "title": "1 WIPEOUT to ETH - Wipeout to Ethereum Live Exchange Rate - Bleap",
@@ -43777,7 +43707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d299caa9a4d99bb6": {
    "title": "1 BRIEFED to ETH - Briefed to Ethereum Live Exchange Rate - Bleap",
@@ -43818,7 +43748,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5568e8b91c88d83c": {
    "title": "Why Loopscale paused two Solana vaults after the Hylo attack - CryptoSlate",
@@ -44047,7 +43977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "127cd3f808c5d0f1": {
    "title": "XRP Ledger Adds 146,000 Accounts as XRP Price Falls Nearly 58% in 2026 - Coinpaper",
@@ -44199,7 +44129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d407c34f715dded8": {
    "title": "ETH price range on Dec 13, 2026 at 10am EST Prediction Market - Robinhood",
@@ -44846,7 +44776,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "56fe61952077479f": {
    "title": "Hylo Offers 10% Bounty After $9.86M Solana Exploit - TradingView",
@@ -45375,7 +45305,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4d238f8a14f30942": {
    "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com",
@@ -46103,7 +46033,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3255f9303a7745c5": {
    "title": "Spot Bitcoin ETFs keep most of their inflows despite a roughly 60% price drop - Crypto Briefing",
@@ -46707,6 +46637,176 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "e81bedaff7964211": {
+   "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
+   "link": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
+   "summary": "When Bitcoin fell below $42,000 at the beginning of December, one trader on Binance had a $52 million position forcibly closed. According to Alphractal data, exchanges liquidated more than 832,000 positions worth over $7 billion on Dec. 3 and 4, and nearly $6 billion came from longs. While that sounds like an unbelievably profitable couple… Read the full story on CryptoSlate Understand the crypto ",
+   "published": 1797183003,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797183575,
+   "id": "e81bedaff7964211",
+   "score": -0.782,
+   "words": [
+    "liquidated",
+    "liquidations"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5e444c8b98839c2c": {
+   "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "summary": "“I finally decided on two separate brokerage accounts.”",
+   "published": 1797183000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797183575,
+   "id": "5e444c8b98839c2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e50d92067efc349": {
+   "title": "Bitcoin’s Quantum Fix Could Be Coded In Weeks. Consensus Will Take Longer - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYy1yUVlGcnc2QUJaT0tKNEJWM2lqekpGcmw1RGJkaTE4WUowano5anJsdUktV2ZiSXhyWWxrcGRyTkJVX2Y1LTdfMmVhVHFVNy1XcGRZYWxCNHZhTHFtRjRiQlZET0JqWDdpMkVXOFJNaEpSLXNZUFN3dkppUDNMMFRlREdEWU5FRmpzekY2ZXJWel9RRFN3V3FJQXNRaldQdG5KUHptNmt0Zw?oc=5",
+   "summary": "Bitcoin’s Quantum Fix Could Be Coded In Weeks. Consensus Will Take Longer Bitcoin Magazine",
+   "published": 1797167130,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797183575,
+   "id": "9e50d92067efc349",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bafe1585cf4f66a": {
+   "title": "If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZDhlcnFrTmhqcE90RXJpVkpkUXVITmdVRkRTRElwYlBRc2xzRXVHU1BzZkVkQU1GV2RuODhGMVFpeS0wWVp2WHI2ZjZydUFubHJ1RDZLM01iRjNHNEZsbXRzY1pjZnczaVA2bzZWamZ1YmJORjNtT3VEWm56UFZ0X2NWbjdUYWI5UVpCYjFsMWxMdERUYXNMNDB0ckpMRXhrX2lXbmdjTmxDM240MnliMGtMZVRtU0YwaG11dDZpVFhRbTBo?oc=5",
+   "summary": "If bitcoin's (BTC) cryptography is at risk, so is your bank's CoinDesk",
+   "published": 1797183340,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797183575,
+   "id": "4bafe1585cf4f66a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "333bc9eb4d9bec04": {
+   "title": "1 SOL to NODE - Solana to NodeOps Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMHpTUzZhVERDcnp4VmFwWWhCNEYzWHlsUDFHNzVwNWhpLURmV0dkYmNHcks5akdSQThuSWREZFlCd2NHV3R0UkZGXzJRbVg1a3hsRlVwZGpsVFU?oc=5",
+   "summary": "1 SOL to NODE - Solana to NodeOps Live Exchange Rate Bleap",
+   "published": 1797170570,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797183575,
+   "id": "333bc9eb4d9bec04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b43497b481e5ba4f": {
+   "title": "Why DOGE Fell to a One-Year Low of $0.0415 After the NSA Quantum Warning Hit Crypto - CryptoDaily",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbGd6UTk5UkduSTJ5REx1MUROSmVTdERxMmk0VUo1X1FKbmNXUHVMVEtIVVk2RF9vUk9zc01maEZHUmxvMmVwSDQ1dWh4MFZzd2h4dkFLTGhHNjBoQmFMRS1vaVpUQUhxN1k5VDdLS2RNZGFzOGtPNXg4VjZ6TnlVTTZmQzA2NnZ5QXItdGtLVFdXX2V3X3hDNThkUF85NGFGdHVfSUhMZHpGRGN6YUF5RTBfOE52a3c?oc=5",
+   "summary": "Why DOGE Fell to a One-Year Low of $0.0415 After the NSA Quantum Warning Hit Crypto CryptoDaily",
+   "published": 1797166800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797183575,
+   "id": "b43497b481e5ba4f",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06680b02386e7ea8": {
+   "title": "Multi-Strategy Hedge Funds' Impact on Market Selloff in 2026 - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90d2JPbDFQZXZ6UzhsOUVWSnhkVkUzd21SdFdiM3pQUnFGMGRLeTJQbV9xYmd5cl9iRnVfTzRRUmN0cVhSWVdCY1BZdU90M0o4dWI0cENENGZZbGpua0RYWTFmVVZCMEhCaDBJMi1sLXZqOEk?oc=5",
+   "summary": "Multi-Strategy Hedge Funds' Impact on Market Selloff in 2026 The Cryptonomist",
+   "published": 1797182218,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797183575,
+   "id": "06680b02386e7ea8",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "622ae04181b126d4": {
+   "title": "Nvidia Looks “a Little Bit Less Generous” With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd2NFcm5wc0YxeG90eWxFc1VkMWNRZkxtQ244Z2RxZzQ3ZDVrNmk3UkxnSG02ejktM045c1llOEpNc3VkQlFRdzdGSjRBRkdIaU1QRGhsNWZMWHNGVnZsWEtWM0JhNVh2TWJ6clA4LUx1NFk5blB4aHdzVlh0V19uT0RsbjhhRFduN3VsTjBNSTFNVk52OVppTnVSQWEyMzIxZFkwMmdscWREdUlwajhDdHdaNEFvUHltTjlQYnl6b3djNzQ4cUtZYVlESkFiWmlISTVFdlFkaFdiT1RqaGdGZUloMzlQUQ?oc=5",
+   "summary": "Nvidia Looks “a Little Bit Less Generous” With Financial Support, per a Closing Bell Guest. CoreWeave Feels It First TIKR.com",
+   "published": 1797179400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797183575,
+   "id": "622ae04181b126d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0a229388fad70abf": {
+   "title": "Inflation keeps central banks in spotlight - Kuwait Times",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDdzVWRSRnBFcjJ2NnVrZHRjQ0dNQ09rXzM3NS1icm51WXVDb19aN3VNSFZ6THU0aXhTQ1pLVjVDWklXdUQ2TEVMT3JHdi1CajdXVVRXUGI4ZmNVdnRpMHRpT19lSEhwTUVXckpuMkxwa3dIZW1rQjF6ZFc5STUzc0s0OUNQeldfMjk1YmpYdXc5cXprRXFUZNIBmAFBVV95cUxNRDdzVWRSRnBFcjJ2NnVrZHRjQ0dNQ09rXzM3NS1icm51WXVDb19aN3VNSFZ6THU0aXhTQ1pLVjVDWklXdUQ2TEVMT3JHdi1CajdXVVRXUGI4ZmNVdnRpMHRpT19lSEhwTUVXckpuMkxwa3dIZW1rQjF6ZFc5STUzc0s0OUNQeldfMjk1YmpYdXc5cXprRXFUZA?oc=5",
+   "summary": "Inflation keeps central banks in spotlight Kuwait Times",
+   "published": 1797177960,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797183575,
+   "id": "0a229388fad70abf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
