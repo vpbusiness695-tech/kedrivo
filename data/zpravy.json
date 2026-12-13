@@ -1,43 +1,5 @@
 {
  "articles": {
-  "90104c0862ae5273": {
-   "title": "Avalanche CEO Emin Gün Sirer Named to 2026 National Academy of Inventors Fellows - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGduVW10d3FiZE1XODBlaENTOFN1NjJBaWJnZ3YzQ1FzckVwanRsSWkwOXVKcWNRU041ZDNmQmNyRHFROUZqRzZjVHRKVERCZEJwb1FMN3BGRUNReHhydnk4Mk8tY1lUSUNfZTFqWDlZVHhFUFNGbGhiVzRTWWtBcXE2RmtkTkFsYllmSmlDQW83WjlOSDBLdUU4aTUyOTV2a3ZJ?oc=5",
-   "summary": "Avalanche CEO Emin Gün Sirer Named to 2026 National Academy of Inventors Fellows Coin Edition",
-   "published": 1797027952,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797028269,
-   "id": "90104c0862ae5273",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7a0d60282be8fa0": {
-   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVnMwQVFsT0thaXNyOExJWGN3SHpILURqX2pURTZjX2wyN1praTRGcUZjbjZCU01qSS1SLVZvOURZQlFPR0tTWWNmS2UzSW1QVlNNQ2ZrN2FBOURKdjJJZmpyYUJ1N3NNMWdvdkswd281aTlNSDRzSlRsVEZ4NTk1emtva0V4dW5sZkZWSWxVMzBfYWFvS2VZLWYwbl84Yy15LWlLdHFQaWU4NFpBeHZhZWhxQVpTbWhKWXlKd1c0NUR0T3phV2xPclItbWVVYTUybURoRkFPVUNLZw?oc=5",
-   "summary": "Could Nvidia Stock Fall Below $100 Before the End of 2026? The Globe and Mail",
-   "published": 1797027756,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797028269,
-   "id": "d7a0d60282be8fa0",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "386a1593cae1d97e": {
    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
    "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
@@ -113,23 +75,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dc056145e950f1cc": {
-   "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn?oc=5",
-   "summary": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens CNBC",
-   "published": 1797028096,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797029405,
-   "id": "dc056145e950f1cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "fc10d3565f8a0d5c": {
    "title": "News | Fed officials warn inflation could worsen, prompting more rate hikes - CoStar",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXJKZ0FKdjBRWnlyWU9fTmx4Wml5TWZzVHRfRzVIRHZobUE2UlR1bE9VZFJRQTFsZEpQNFlNbXJJZlEzaklRTDl5NWZwZVZoNWF2NmgtQ2VNblZnM2kteHIxS0k4eWk2NDhUMzBuQ1U5dXlZOHlsQzJuTXFJNWItcTBndDZkRGRRdlF5b0tPM2R1dVJLSmlOY3VSMUVEVTZWTlppU0JscGZ2bUJKa3c?oc=5",
@@ -166,23 +111,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9d22617083c85c93": {
-   "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
-   "summary": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens CNBC",
-   "published": 1797028096,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797030087,
-   "id": "9d22617083c85c93",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -478,23 +406,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cebc55ad32670ebc": {
-   "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeE5iX3pKN3A0b2dOdXRqeVhvYWVjUnFVUFBaUGdQQWJINFVZRGR6dUJaM2JMVnNOa01oVXc3TEFGalBsQzFjWmh2UmUxTmVDQWlieWdXaUlmbHI4eFppVV9sQjN3SW1Xb1ZYcnRselVpRmZnbFh1c2daM0NPTWcwc2tQdnczMTNKRDRNUHJManNKZHppTEdjbDAzcF96QU56Q1pNUGxvUGhNemNKSEZSdFFR?oc=5",
-   "summary": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests. The Motley Fool",
-   "published": 1797028202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797033054,
-   "id": "cebc55ad32670ebc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "574939dc5526f2d8": {
    "title": "Why Bitcoin's Security Scare Is Overblown: BitGo CEO - Yahoo Finance",
@@ -806,23 +717,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b89f513f51c9d3f": {
-   "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObEJERXczeGUycjQwSmdvZnVNdk5Sa2VBMGNMMUZkYjBzT1pSTmQwZ1VpeHV5STlGeUhFU1VxdERoUkswYnpFUEJ3MTF0UEllWDF2emJlUVh6TzJaX3RjWUZ5cVZlcTdfaG8wM01wU3dZSFR5dVJpejJMVUl3OUlJdzJrNnFIV1AyT1pua2V6R21veXR4cGdzdmVaREtDelN0LVFUN3p0cVFMRDVyaWhEQ0o2T0had0htdlBWSlNSRlhubzB5dUVvbXplRS00NDQ?oc=5",
-   "summary": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue. MarketWatch",
-   "published": 1797028020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797034861,
-   "id": "1b89f513f51c9d3f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1304,23 +1198,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "c63b604e1cabe4f0": {
-   "title": "Savaspin Online Casino – Payment Methods and CAD Transactions in Canada - Rockfort Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUw4SUk1SkxoV1ZzN3JtYnVPVHQxcjM0SGhSUlZ5dldmYjZ5Uzh0V1lUWWl6U3l6ZnBVUDRQZzRfZ3ZNN3RJaUZublY3bFhFcXQzRlItZ2hJNFVQMkVxWTJhSHA1MEZQOE1vZHAxZ09jQ0dQcmViZkt4eC0wUjVwc3VYenF3cmVjYk1idDZMSVJ5SE56V0J6LXlOdw?oc=5",
-   "summary": "Savaspin Online Casino – Payment Methods and CAD Transactions in Canada Rockfort Times",
-   "published": 1797028224,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797040257,
-   "id": "c63b604e1cabe4f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a3b659e43acd0d0e": {
    "title": "U.S. Rules Advance Bitcoin-Linked 401(k) Funds and Stablecoins - TOKENPOST",
@@ -19035,23 +18912,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5246b60a82717887": {
-   "title": "MEXC Sees $110.6 Million Flow Out After Treasury Prohibition - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LVjFwUC1oNW8yZGlicEJ1ZDJXdm5jNmNabWFZaU1UbE14a2poY0FiNnUwQUdBbm5odWM0YXJDdUl5d2NwMGUwTWRNdUNyai1Vd1piLWoxY2RpdW8?oc=5",
-   "summary": "MEXC Sees $110.6 Million Flow Out After Treasury Prohibition TOKENPOST",
-   "published": 1797027975,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797109288,
-   "id": "5246b60a82717887",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e49a5f2917a582ac": {
    "title": "What is Jensen Huang’s net worth after Nvidia cut his salary to $1? - NewsNation",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHp5QXI5VEtvbTgtcmNtV2FvVTlzOWpQdk9CNTQxSk0wUVZaeFVNWHVkLVZmNGEwUi1udU5xNGlkb2pncW9jRnpNSlU1TXFNVkQ2LURCVHFYREN1aFNtVVJtWmdXTV9UM21qODVnRTRMMXBMY2VfWi10b2NPT0xwYThsblQzdlI1b3JCNGVRLTnSAZYBQVVfeXFMUG9xQThLN0IwWjhESWxXUnVRYU1IVmdJdDlaTUozZ0RHNi1wVVpPR2ROcmo1UEhoTG5OSEJtNDdkNjNNSExvOHFSLUdWbGN1Ykk2MzdsLVdNOXFKZnBUN2pnblQ0ZjFiRFNKUWdWWmZmMDQ5a0lWbTJzeW85a3J6MlNBU3FFSzI5UUtRa3ozZDJyYnh3RGtR?oc=5",
@@ -21076,7 +20936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6e528a335b5f7cef": {
    "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps - CryptoPotato",
@@ -21344,7 +21204,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "039093bbac61fbcc": {
    "title": "XRP price at Dec 12, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -23718,7 +23578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "13f896f48cf07d49": {
    "title": "1 ETH to AXL - Ethereum to Axelar Live Exchange Rate - Bleap",
@@ -24171,7 +24031,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8cdc62cdd459f9e0": {
    "title": "1 XRP to PIXIU - Ripple to PIXIU Live Exchange Rate - Bleap",
@@ -25263,7 +25123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "98e0fcca0d030289": {
    "title": "1 DOOMSDAY to SOL - DOOMSDAY to Solana Live Exchange Rate - Bleap",
@@ -25473,7 +25333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5edb302f1f99540e": {
    "title": "1 QOGE to ETH - Quantum Doge to Ethereum Live Exchange Rate - Bleap",
@@ -25722,7 +25582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "dfc1c82ba2516628": {
    "title": "ETH price range on Dec 13, 2026 at 12am EST Prediction Market - Robinhood",
@@ -27225,7 +27085,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "844ea28e22d16e7f": {
    "title": "1 VIRUS to ETH - VIRUS to Ethereum Live Exchange Rate - Bleap",
@@ -27677,7 +27537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "390956938b0e9264": {
    "title": "1 BELIEVE to ETH - ₿ELIEVE to Ethereum Live Exchange Rate - Bleap",
@@ -29171,7 +29031,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "862d35baf0f325ba": {
    "title": "1 MAVUNO to ETH - Mavuno the Rhino to Ethereum Live Exchange Rate - Bleap",
@@ -35265,7 +35125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4da0e99feede922b": {
    "title": "Pump.fun Referral Code \"fun100\" – Unlock 10% Trading Fee Savings - Steady",
@@ -37329,7 +37189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e383708cbefc0723": {
    "title": "1 WIPEOUT to ETH - Wipeout to Ethereum Live Exchange Rate - Bleap",
@@ -37348,7 +37208,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6e0414b4c54c2304": {
    "title": "1 SHANEQIU to XRP - Shaneqiu to Ripple Live Exchange Rate - Bleap",
@@ -37559,7 +37419,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5568e8b91c88d83c": {
    "title": "Why Loopscale paused two Solana vaults after the Hylo attack - CryptoSlate",
@@ -40295,7 +40155,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4c647a7b790a9e22": {
    "title": "ETH price range on Dec 13, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -44464,7 +44324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "4d4d0460bc26beb6": {
    "title": "1 BI to ETH - Builder Inu to Ethereum Live Exchange Rate - Bleap",
@@ -44483,7 +44343,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "d53113e21057d86f": {
    "title": "1 BNB to BNBXRPSOLA - Binance Coin to bnbxrpsolanatronhyperliquidzcash Live Exchange Rate - Bleap",
@@ -44678,7 +44538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "704a5073614aa5ff": {
    "title": "1 GROKIA to ETH - Grokia to Ethereum Live Exchange Rate - Bleap",
@@ -44697,7 +44557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "416ce859228a092f": {
    "title": "Prediction: Could 10,000 XRP Be Worth $100,000 by 2035? - 24/7 Wall St.",
@@ -45387,6 +45247,81 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90913a0f11b72b54": {
+   "title": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTE9WZ1hYcUNId0VFTTZSMUhCVFpMY1hkWGktZkNPOXVZVUt1aXFBWnpLdUVuYXBKMkthMUtIQm5rMVE4QS1mVzk4a0RuQzA5VXpZQUFoeWtHcXRjYWpZVkc2dDVQM3VxdGUtVklyclJUOEY4LUplOG9JbHV2ejVlSndPTjJ0Sy1LbUIwWDJwU0RCcTh6cFU4ZnlCVnVfYXhmT2o5dVpobFdodVVodmZGUm5NU2ZUUzJXUHYzTHhNMjN3dmRzZ1NZUHVB?oc=5",
+   "summary": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? 24/7 Wall St.",
+   "published": 1797200460,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797201071,
+   "id": "90913a0f11b72b54",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4c76ea9f0857926": {
+   "title": "1 CRAP to ETH - WHAT THE CRAP to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fU1o4azh3ZGptZXlYM2VHT3ZsQ3kxaVBWbjhqRERhcWFoRF81OXdQN0E5T2dwZGdVSEhiazl0Q3VSQVh5cUFHNWw4QnB5U2JOYmYzMWlFa2NMUHR6a2Q5cWdTRVRLRnM?oc=5",
+   "summary": "1 CRAP to ETH - WHAT THE CRAP to Ethereum Live Exchange Rate Bleap",
+   "published": 1797179096,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797201071,
+   "id": "e4c76ea9f0857926",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "80d5ac58765bef21": {
+   "title": "We are shy of .8, then I realized we can visit .82 again.. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNdXhKMmlQc3g1clE4ZDJwX1lNV3Azemt1emFKQWdqQXdtSm5oYlBPVE5JdVNGckVYQ3hfZ0EwWFZkSGhVUmlzVkJTT3F5S2JaNzl0MnpPY2Y0N0w0cjlTZTNiQ2lReDBrYnIyNW5ad2JBMHQtTVZxMVVpdFYyYVFmTkp0bjU4ZUlBaGt5RTlRRWpIUTViU3pCSjlpU0xNQkN6RXk0OHVPSTZIMkpudC10NmtDU09DWnZTZDk2ZWsxLTcwQkp4ZWFhdDZvbEJvZ1hQOVM4ajFJU2N2OFlTN05FSERTamtzU19IV1ExazFLaHVEM3ZMX1Z3U1IxN0ltTGFYODA5V1FyQkJqTVhfQ2xkSTFjclhMS2ZPVFFWMEpFTlIzNnpadEdaeGMwVTJPSkZwbHMwM1dsaWdQQVZHdExpT1c2cjI5ZHhDeXIwRXIzRG5YQ2FnUDJpZjZEV2Y1U0ZuVGJHZk1wZnU0UQ?oc=5",
+   "summary": "We are shy of .8, then I realized we can visit .82 again.. Moomoo",
+   "published": 1797148800,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797201071,
+   "id": "80d5ac58765bef21",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f64ace0d31c5fea": {
+   "title": "Kalshi Asks U.S. Supreme Court to Delay Prediction-Market Case Pending CFTC Review - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51bEppeHNHTzd6TFNEcGRUS0pkYkFvZ2x4TUYyY1FjSTZpaHkycXNaNWtBRl9RZ210RmY2WnhqNGVjUzJSYWdIUm9UVV9CZURrQ1RtZw?oc=5",
+   "summary": "Kalshi Asks U.S. Supreme Court to Delay Prediction-Market Case Pending CFTC Review bloomingbit",
+   "published": 1797200554,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797201071,
+   "id": "8f64ace0d31c5fea",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
