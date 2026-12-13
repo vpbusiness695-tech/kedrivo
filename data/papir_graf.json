@@ -16,15 +16,15 @@
    "risk_usd": 22.24,
    "notional": 3415.09,
    "entry_ts": 1797204061,
-   "checked": 1797204676,
+   "checked": 1797205254,
    "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.31,
-   "last_price": 450.38,
+   "unrealized": -0.49,
+   "last_price": 450.14,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -41,6 +41,58 @@
    "funding_ts": 1797204061,
    "trailing": false,
    "atr": 1.53399207787896,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.2 ATR"
+    }
+   },
+   "base_risk_usd": 22.24
+  },
+  {
+   "id": 60,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1471.89,
+   "sl": 1481.6991437911204,
+   "sl_initial": 1481.6991437911204,
+   "tp1": 1457.1762843133197,
+   "tp2": 1452.2717124177593,
+   "tp": 1452.2717124177593,
+   "qty": 1.8726314579522936,
+   "qty_open": 1.8726314579522936,
+   "risk_usd": 22.24,
+   "notional": 2756.31,
+   "entry_ts": 1797205254,
+   "checked": 1797205254,
+   "reason": "„Hylo Exploit: Hacker Moves 1,428 ETH ($2.09M) to Sky - shattered.io“; sentiment ETH +0,00 (26 zpráv za 24 h); trend: cena 1 472 $ pod 50h průměrem 1 476 $; RSI 14: 43",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.93,
+   "last_price": 1471.89,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Hylo Exploit: Hacker Moves 1,428 ETH ($2.09M) to Sky - shattered.io",
+   "fees": 1.378154,
+   "slippage": 0.551262,
+   "funding": 0.0,
+   "funding_ts": 1797205254,
+   "trailing": false,
+   "atr": 6.539429194080227,
    "shadow_rules": {
     "A2": {
      "ok": true,
@@ -4594,14 +4646,14 @@
   ],
   [
    1797202882,
-   2221.75
+   2221.64
   ]
  ],
- "next_id": 60,
+ "next_id": 61,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797204676,
-  2221.75
+  1797205254,
+  2221.64
  ]
 }
