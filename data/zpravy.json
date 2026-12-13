@@ -1,41 +1,5 @@
 {
  "articles": {
-  "386a1593cae1d97e": {
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-   "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-   "published": 1797028380,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797028864,
-   "id": "386a1593cae1d97e",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "547d1f792522b3d1": {
-   "title": "Fed’s Waller Makes the Case for Smaller, Steadier Rate Hikes - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5MXVOdHBBSGRLa2JLMUFlTHRNVnRxNkpqUFAtRnBxTjg4YjljVUdaQWF6bmpTTmJwRXlBLWRhczVnczBlYk13VlpVeXltNmF5MVRheGhuQXZHNC10SlJJcnR4a1oweGl4SXBuQWlTVEs5N1g4U3Vtd3Awdw?oc=5",
-   "summary": "Fed’s Waller Makes the Case for Smaller, Steadier Rate Hikes Barron's",
-   "published": 1797028500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797028864,
-   "id": "547d1f792522b3d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "48f92433b949d7b8": {
    "title": "Trump Sets Cybersecurity Deadlines for Civilian Agencies",
    "link": "https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies",
@@ -50,28 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b54362ebf7c0f5c": {
-   "title": "Zcash Is Up 46% This Year While Bitcoin Is Down 46%. Can It Hold On? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkllb00tdnh3RS1mTVMwcDdYeHBJSkFuZF9KbUVqQVN0YTJRYWd6YmtSNk9UT1VqSWFKa0d0RjBranRrT1JLQ3Zidzl4eXpUQnZmbmlrTVRrZkRzcTRwMjlVZlFaTjd4TXZsbzNRRmJfTEE2Wm5HNlJPdm5qQV9NakxHR1hBV2lZZUZxcEF4SldCSGxGLXEwaWllYW1TcHRrSEc4bC1zZ0JxeUEzU3FZeDZxOEdUVlFyMENsRVdSUTA?oc=5",
-   "summary": "Zcash Is Up 46% This Year While Bitcoin Is Down 46%. Can It Hold On? 24/7 Wall St.",
-   "published": 1797028620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797029405,
-   "id": "8b54362ebf7c0f5c",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -113,25 +55,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4922ae2a0c14939e": {
-   "title": "Fed’s latest rate hike raises questions about the future of the bull market - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NbEdPa0JhTXl4WlJhZWdwOGlBb29qeDVDcFV6REIzQnFacWdiRnlKa1JjM3Fqay1WeGlVaVg4dzE0WTg0S0VldnpvLWFQbjB2TmxJOGZuZlhET2M?oc=5",
-   "summary": "Fed’s latest rate hike raises questions about the future of the bull market Fox Business",
-   "published": 1797028740,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797030087,
-   "id": "4922ae2a0c14939e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "9bb0da1c26144dfc": {
    "title": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong - Yahoo Finance",
@@ -641,25 +564,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 5
-  },
-  "d13fdf504e44337d": {
-   "title": "Economist: Will Fed rate cuts impact mortgage rates? - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWE1mQlhOZ09VSWZZbjR5YVhFVWpHTnFZUFRoVGVXNHBsRTlpNkdoZ0R2TWsxXzZ0bGR4eGpTUXEzdjJOdElmOEl3UTZLN01FS2MyRkhLV29PeTY5QUVGcV9kUFRSS3ZwNS1Eb0VLajExc3dUUXRSM2ZwWW9OVVNCOC02RHlyQQ?oc=5",
-   "summary": "Economist: Will Fed rate cuts impact mortgage rates? Yahoo",
-   "published": 1797028650,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797034259,
-   "id": "d13fdf504e44337d",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "998eaf8c8d270bbe": {
    "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - Yahoo Finance",
@@ -7326,23 +7230,6 @@
    "words": [
     "upgrade"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6cc88cb957e61ab": {
-   "title": "The Policy Protocol | Video Playlist - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81QUlpZEZwLXlyRkhkTEpaSjVqbGZfaWVEdjdDU1BhSThoOWFyYkl2NzFBT0RGc2lBZmhoMkJKaVdBMVJHbXotSXMwWXR0akxGdmlEM2FXSWZyZHZ0QXlLaw?oc=5",
-   "summary": "The Policy Protocol | Video Playlist CoinDesk",
-   "published": 1797028275,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797070859,
-   "id": "c6cc88cb957e61ab",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -17388,23 +17275,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "159a9b82c49e4eec": {
-   "title": "Bonk Price Today | Live BONK Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94b3hjemozc2tSSlFfV2NtX0N6amMtRGtSdFEtOTlObVJnQklsa2JRWnc0SmNlYnEtd19pV25WaktfUUEyWF85dm92VEh5bzR4Tnlz?oc=5",
-   "summary": "Bonk Price Today | Live BONK Price, Chart & Market Data Binance",
-   "published": 1797028313,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797104263,
-   "id": "159a9b82c49e4eec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "40a44a37b4523952": {
    "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SU0VhaFhvZU5zY1dsR3BVMkltbmw1OVlqVndOYVNBRzZ3RVI0MVNDVm9vb0hLTnRjTEJlMjduWl9fUS1oZjdYelJvUGpKNEQ5ZWJTX0dWc0xFalduaU84?oc=5",
@@ -21204,7 +21074,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "039093bbac61fbcc": {
    "title": "XRP price at Dec 12, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -35691,7 +35561,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "518d69d2ed6cf53f": {
    "title": "Fed delivers another blow to real estate’s hopes for cheaper debt - The Real Deal",
@@ -38506,7 +38376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "29986309c858704a": {
    "title": "U.S. $10.8 Trillion Retirement Market May Open to Crypto Under Rule Taking Effect in February 2027 - TradingView",
@@ -40045,7 +39915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "d6b2329463642a63": {
    "title": "1 MAGNUS to XRP - Magnus to Ripple Live Exchange Rate - Bleap",
@@ -40174,7 +40044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "33691cef139b2f6d": {
    "title": "1 CRM to ETH - CreamCoin to Ethereum Live Exchange Rate - Bleap",
@@ -40212,7 +40082,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "e533c6bceecc3bb3": {
    "title": "1 SHOWERDUMP to SOL - Shower Dump to Solana Live Exchange Rate - Bleap",
@@ -41156,7 +41026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "4975a3eeadc277bb": {
    "title": "Dogecoin price: Dogechain records verified post-quantum signature test - ad-hoc-news.de",
@@ -41798,7 +41668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "d10fe7577a84624e": {
    "title": "BlackRock leads return to inflows for U.S. spot Ethereum ETFs - Traders Union",
@@ -41857,7 +41727,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "0f56ece0cc25f99a": {
    "title": "XRP Gets Mention in SanDisk’s New Hardware Wallet Patent - TradingView",
@@ -41990,7 +41860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "521877721c3485c3": {
    "title": "XRP Work Must Finish Before Switching to Bitcoin (BTC), Says Flare CEO - TradingView",
@@ -42951,7 +42821,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "b0cf79765c949d21": {
    "title": "Litecoin rose about 24% in seven days to near $40.18 but stayed below its 50-day and 200-day averages. - Pluang",
@@ -43046,7 +42916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "3da6a5304d8a560d": {
    "title": "XRP price at Dec 13, 2026 at 4pm EST Prediction Market - Robinhood",
@@ -43065,7 +42935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "a1ad77c6b933762a": {
    "title": "Dogecoin price on Dec 13, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -43084,7 +42954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "82c58eb92079ede0": {
    "title": "Dogecoin price on 13 Dec at 12:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -44519,7 +44389,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "3214998ae0703bd9": {
    "title": "1 GG to ETH - gg no re to Ethereum Live Exchange Rate - Bleap",
@@ -44747,7 +44617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 14
+   "cluster_size": 15
   },
   "4cd1c081c34d9909": {
    "title": "Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor - BeInCrypto",
@@ -45025,7 +44895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d3c575cdf3d4c24b": {
    "title": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally - Bitcoin News",
@@ -45047,7 +44917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f943c9491978cbe0": {
    "title": "TFOS extends crypto-backed borrowing from bitcoin to Ethereum - Moneyweb",
@@ -45249,7 +45119,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "90913a0f11b72b54": {
    "title": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - 24/7 Wall St.",
@@ -45325,6 +45195,178 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "df98081da1f6c8f3": {
+   "title": "Bitcoin Gains 2.6% in Week as Fed Hike and Hot Inflation Cap Rally; Zcash Reverses - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0RMSXUtbm9GdFZuZzZ3aXJkeXJlb0dhRWIxV0RxRG0teXE3aDFvWENNeHlXVmJvYVNyRkR0N0hOc0I5eDdtbDRRdmpDQ3ZROGJXN2NWVFRyQXZuZHJHZHkyWUIxcEpTSVU2ajhyMEthUW9Wem1mV2dlbVM2Y0RuWGFtRDRFcUNRWEIxNlExYzRob1FsaWE0RWltcFVEZi01b3lYQlNoVW85TVE?oc=5",
+   "summary": "Bitcoin Gains 2.6% in Week as Fed Hike and Hot Inflation Cap Rally; Zcash Reverses PrimeXBT",
+   "published": 1797199303,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797201660,
+   "id": "df98081da1f6c8f3",
+   "score": 0.929,
+   "words": [
+    "gains",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c10fece49da85f19": {
+   "title": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMnR3OFlyWjV0ZVFibmI0NU9oVzNyTFpwOXRianViMVJDVk03eHRETFpIbU5VN2JVYlBPVlZPQjVYMWRwR1VRYTlBNVZpQnIwYS15ZHI1SWhYdHk2M0FPYVpic3R2bjlkYjA4NDd3YXpvc2VEY0E?oc=5",
+   "summary": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion BigGo Finance",
+   "published": 1797199500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797201660,
+   "id": "c10fece49da85f19",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eca90c1453b1dee8": {
+   "title": "Bitcoin’s 66% drawdown looks mild, but volatility-adjusted it is the deepest bear market yet - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVDVtbjBiQXFRVjJXNWVWQnZPNzhzbUR4MDFRNHVLZ1ZhTjdWTkVqWjc1ZVdIazZmZkdyakdTOURkTFk4eU1YWnRBbTdPMVJNdlNhQ3hteF9YMEk3Z3NEeG1mM0pxZWV0NzBiZlZ4SGtaQnZ1VmctZll5VTVaX2x1RmVNMkVfWEhZMkh6S1o3NUxSTDg0eHQxVUFkSXBydWgyZG1WNDlCckFWOU0?oc=5",
+   "summary": "Bitcoin’s 66% drawdown looks mild, but volatility-adjusted it is the deepest bear market yet PrimeXBT",
+   "published": 1797199304,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797201660,
+   "id": "eca90c1453b1dee8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f5e5bc450dada0b": {
+   "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZUNmMVYzMVp6REpOUHF5MGtKZ1BnNTR3Z1k1UFlEcThYaE9CZGhjQVZtMm9LYjNwYUNzSnNkalBzZk9mbEZsZVd4b3YxSFJtS1g2ZTJsaW1NSTVMMzFPRFpyeHBjQ1U5QmpGLUhOTVVhSkFmVDlHUFYxcGFGSTR0Wjc0R05CNXJVY28weWp5NGg3R1oxbzhVM1htTEJhUkRsZm9QSzM0c2ZCRk42eFdYaDN1dXJaQTZvMnVqcnhSbnZyaG81d25pTGdsWkJJM2hCb2ktY21vTHlxeTVUeHNGX3FIUFg4RmhGQW5mcXV1Vkt5aTRURlQ2QUFuWVNPX0czeXpRYUVhR3c3N0k?oc=5",
+   "summary": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms The Globe and Mail",
+   "published": 1797200664,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797201660,
+   "id": "7f5e5bc450dada0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "047fe647b9a0dfdc": {
+   "title": "Prediction: Could 10,000 XRP Be Worth $100,000 by 2035? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXotTy1xcW1yTmxtaTI0bjBzYnRoeTg1YWQwSGFLVzhZSkVwUFdhQTlwMlRWNUc4dExCNFJDOXRrVk4tbjFDTENKVmdsNXZ5OVlvMm90RmozWHFNM09LNG5qT0ZzVUNrY25aMUxnQnJOU3R5NjRPYWZKOG94aGRZOF9MSXkzbU40VmVUTUlfRzJzZlpMOGlN?oc=5",
+   "summary": "Prediction: Could 10,000 XRP Be Worth $100,000 by 2035? Yahoo Finance",
+   "published": 1797197248,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797201660,
+   "id": "047fe647b9a0dfdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24f63ee1c6cc6860": {
+   "title": "XRP price at Dec 14, 2026 at 5pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1FtU3E3RC1lbkVON2V4MHlwbUkxRU5SM01vT1JmY3BaWEh0RmxXcl9FZHNaWkI3RHBZeUdzRDlEV28xTzVSWXc2ajdlWWJGRnpWU2JIUlUwbFFjVkhNcnJhMkttaHFUc3I3Q2h3RE5RRVE5UEpCcXdvRkp3MU1jdzRPaVpobUpHRkFoM09VZ0RiMlRlSnAyY2dQMW1BaEd0VDhzSmtETkNwX1ZtNkE?oc=5",
+   "summary": "XRP price at Dec 14, 2026 at 5pm EST Prediction Market Robinhood",
+   "published": 1797195888,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797201660,
+   "id": "24f63ee1c6cc6860",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 15
+  },
+  "aaf60c26af3f06b8": {
+   "title": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUNqdEZuMFlDaWZBdlRXVTVZcHZTNEFicURsdTQ1VFEzQWZxQ1Y5RU5tOEV0QVVHMXN1S3phZ3dXYUNiLU9zUXJCQUkwcTdja2xOTnhMMHk3Y1M1SFFsYWt5VEp1dkp2MlVXQmlkMTlOd3g4MmVLQ291X0R2eU1CVklfWWJKWkFJVHY0YXQ5LW5qS3ZXTDBOaWt3QmFpVEd4RjJtX2pR?oc=5",
+   "summary": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates Yahoo Finance",
+   "published": 1797199625,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797201660,
+   "id": "aaf60c26af3f06b8",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7487f4684b058dd7": {
+   "title": "Inverse Correlation Between U.S. Treasuries and Stocks Revives as Durability of AI Investment Becomes Key in Rate-Hike Phase - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wdjE0QmJKU0ZMY0ltcERQVWNFQW04SHpLb2c0UnpGU25yal9oNXhkZENwS3BWTUFkQ2FwejdTOWo5UU9pd0JoQUsyVHBJS0hEOXBRUG55cEw1SWJmMEpFcGc2NGFOYWVBOHlkLXFlTjJWYjhOWWc?oc=5",
+   "summary": "Inverse Correlation Between U.S. Treasuries and Stocks Revives as Durability of AI Investment Becomes Key in Rate-Hike Phase BigGo Finance",
+   "published": 1797200700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797201660,
+   "id": "7487f4684b058dd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b8ebfcffa2d2a23": {
+   "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16WVVNZXlmVUNyUUdCUjFMMjJ5Ym11c0Jja2EyV2dtb3ZuOGUzLW0xWWdGU1duczlhSHFmZzQ0TWFTR0RndjE4SmstbzZpWExiZTRMNzM3cUtYMi1EV1dsdDhMX21RbnAwYm5HZEo1RTVZVHRlSkhsLU5n?oc=5",
+   "summary": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power AOL.com",
+   "published": 1797170453,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797201660,
+   "id": "0b8ebfcffa2d2a23",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
