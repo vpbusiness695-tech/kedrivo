@@ -88,53 +88,61 @@
  ],
  "auto": [
   {
-   "nazev": "Fed – rozhodnutí o sazbách (FOMC)",
-   "cas_ts": 1796842800,
-   "druh": "fed",
+   "nazev": "Ceny výrobců USA (PPI)",
+   "cas_ts": 1797341400,
+   "druh": "ppi",
    "detail": [
     {
-     "co": "Federal Funds Rate",
-     "ocekavani": "4.25%",
-     "predchozi": "4.00%"
-    }
-   ],
-   "zdroj": "ForexFactory"
-  },
-  {
-   "nazev": "Fed – tisková konference",
-   "cas_ts": 1796844600,
-   "druh": "fed",
-   "detail": [],
-   "zdroj": "ForexFactory"
-  },
-  {
-   "nazev": "Inflace USA (CPI)",
-   "cas_ts": 1796909400,
-   "druh": "cpi",
-   "detail": [
-    {
-     "co": "Core CPI m/m",
+     "co": "Core PPI m/m",
      "ocekavani": "0.2%",
      "predchozi": "0.3%"
     },
     {
-     "co": "Core CPI y/y",
-     "ocekavani": "2.9%",
-     "predchozi": "2.6%"
-    },
-    {
-     "co": "CPI m/m",
-     "ocekavani": "-0.1%",
-     "predchozi": "0.4%"
-    },
-    {
-     "co": "CPI y/y",
-     "ocekavani": "3.7%",
-     "predchozi": "3.7%"
+     "co": "PPI m/m",
+     "ocekavani": "-0.2%",
+     "predchozi": "0.3%"
     }
    ],
    "zdroj": "ForexFactory"
+  },
+  {
+   "nazev": "Maloobchodní tržby USA",
+   "cas_ts": 1797427800,
+   "druh": "retail",
+   "detail": [
+    {
+     "co": "Core Retail Sales m/m",
+     "ocekavani": "-0.1%",
+     "predchozi": "0.6%"
+    },
+    {
+     "co": "Retail Sales m/m",
+     "ocekavani": "0.0%",
+     "predchozi": "0.2%"
+    }
+   ],
+   "zdroj": "ForexFactory"
+  },
+  {
+   "nazev": "ECB – rozhodnutí o sazbách",
+   "cas_ts": 1797513300,
+   "druh": "ecb",
+   "detail": [
+    {
+     "co": "Main Refinancing Rate",
+     "ocekavani": "2.90%",
+     "predchozi": "2.65%"
+    }
+   ],
+   "zdroj": "ForexFactory"
+  },
+  {
+   "nazev": "ECB – tisková konference",
+   "cas_ts": 1797515100,
+   "druh": "ecb",
+   "detail": [],
+   "zdroj": "ForexFactory"
   }
  ],
- "auto_updated": 1797136272
+ "auto_updated": 1797157881
 }

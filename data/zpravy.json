@@ -1,41 +1,5 @@
 {
  "articles": {
-  "1bd3d377f094c061": {
-   "title": "Binance’s European withdrawal exposes an unintended consequence of MiCA",
-   "link": "https://cryptoslate.com/binances-european-withdrawal-exposes-an-unintended-consequence-of-mica/",
-   "summary": "French lawmakers propose prison terms for certain anonymized transactions as Binance’s wind-down puts investigators’ access to alerts and exchange records in focus. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1796985036,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1796985080,
-   "id": "1bd3d377f094c061",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8adf1f59661a574d": {
-   "title": "Nscale halts Anthropic data center as AI debt crisis hits Nvidia stock - Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkN1NThZSlJXWWdmeU9UOW9vdnVjUkt6NGFxSFF5aDJmZlp2NUxmTFpLNHVtWTFjekR3b01qaXllaHRvVE9xdlg1ekw5X1U3SGs4a1RCcTQ2ZHVzUm5mYkJHTmJxd0xzQUxIRjZudVItd1RuZkx3ZjBWMDEyOV95SlBGTm1JX1pmajZpYjBMNVQtMUdVTTNKRGdLOXV4UQ?oc=5",
-   "summary": "Nscale halts Anthropic data center as AI debt crisis hits Nvidia stock Beinsure",
-   "published": 1796984505,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796985080,
-   "id": "8adf1f59661a574d",
-   "score": -0.782,
-   "words": [
-    "halts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "355ae0087666c0b2": {
    "title": "Yusko Says Bitcoin Is Trading Below Fair Value, Morgan Creek Speeds Up Buying After Selloff - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSy1jZmtVMC00eTItWml4emxTYXRmS3JYbFZGMHRpMUVuZlhNMlhjUG5ONEROdmNwWTM4alBla242MFNZUjhZMTVNRWpndG1zSnRkLVd4MTFBbkk2WXBhQWhYWFpfWng1WlpJYWF6Vnh1NnBTNnc?oc=5",
@@ -77,40 +41,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0c4011c1f5cddbbe": {
-   "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNk8xOEdvMU1hX3dzQ2duSXhOV0pHN0pQUU0tTy11Rm1QeDJoSTZmVUdOSmFCTzZPWVFBM1FseFg1dW5WcFYySDBTdlBfTmprZmVpM2E1Sl9yZ1o2aXk5WjA0Zjl4cnNnbHZ1aE9VNC1fUkUwanlaQ2c1U2QzTlBaVXJrLVZlSmx4RjhDM2dPZ0ZBaUlidEk0SEZpTmdiTGJZbDRCTlZn?oc=5",
-   "summary": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good? The Motley Fool",
-   "published": 1796985002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796985658,
-   "id": "0c4011c1f5cddbbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "dce80a8c22ceeefb": {
-   "title": "What Past CEO Scandals Say About Nvidia’s Future - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanB3MERlSFo0V0ktRDh5SDd1OFdzUm4zcFpCVVpzUldlaFdpWFVsN3BaQkdscFVUZC1aMlpFSGVpTWtfT0hZX3BBVnJwMG40YW5mOUluMG1CbVczOVRERjVmTnF4Yk9pX1ZHM0VnNURldzJycEw1UW5OejJhTTZoVFQ5ZzFPQllhTzY1OS1LQnJscHVmeVE?oc=5",
-   "summary": "What Past CEO Scandals Say About Nvidia’s Future WSJ",
-   "published": 1796985000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1796985658,
-   "id": "dce80a8c22ceeefb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "37942ef305d396ce": {
    "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
    "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
@@ -130,44 +60,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "546ef36e0934c10a": {
-   "title": "How to Spot the Bitcoin Bottom (Before Everyone Else) - YouTube - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WUG1WVTlLQ1RIN2k0SkJJR3FsNTNZbkJ4anY2VnBQSzhLNlI1SDVyYkxxWDg0bU9aOVBJ?oc=5",
-   "summary": "How to Spot the Bitcoin Bottom (Before Everyone Else) - YouTube Howl.Link",
-   "published": 1796985003,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1796986263,
-   "id": "546ef36e0934c10a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a444bd8fa1b7c8ad": {
-   "title": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGxmWGU4d1BhM1NyVGJLUVhHQ0wtcG1pZERmUTNvUGNyVTJSNklPVXREUjdPOXctdFlqbmJpeVFiNlkxLURiN002N1lZczlMMTlLTTUxVDdpYWZGb25JRDBnSVZMT3REN3hJejY5cVBJSDNHczBYdnpSS0JRcFVlbjZaTEJVMExXOUxFajUzU1VLUQ?oc=5",
-   "summary": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says Yahoo Tech",
-   "published": 1796985013,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796986263,
-   "id": "a444bd8fa1b7c8ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "a70c97f04b3b7df3": {
    "title": "SBI Unit Delivers Real XRP to 68,000 Shareholders in Japan, Drawing Attention to Ripple Ties - BigGo Finance",
@@ -206,25 +98,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "63b47b6f8c811083": {
-   "title": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2cUh3QnFfbVdiNGppdk9YRVdOT2JhdHgxV0FlRy01eEJFamNVUGctem1nMERGWTFFTkdn?oc=5",
-   "summary": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says Howl.Link",
-   "published": 1796985000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796986888,
-   "id": "63b47b6f8c811083",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "524414f9b48d4187": {
    "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good? - Yahoo Finance",
@@ -2586,25 +2459,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f3acfafc40d36cd5": {
-   "title": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQkd2dUV6TDBBYjIxTnZIUzllUWtMZlhhVnEtZ3lpVnJPRVdXM0pvSS04TkdUZjcxdFdXSGcxb1FjWFplbmpkam10NzhoeU9FTkRrc3RXdmdZdTV6aVZOcGpXTVphOHBwRjRrSEpqT0tzaHQzbXJHdXZWeFV1bV96NFdxeHhwZEFNejlBOThraVJHZ1AwY0Y3NEtIUkdCNWtLUzlLQTdqQ240TDBuQWxtNmpoY2E2UGF3UDBfVQ?oc=5",
-   "summary": "Ethereum Devs Slim Hegota Package to Make Room for Post-Quantum Validator Plan, Buterin Says unchainedcrypto.com",
-   "published": 1796985000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1796994095,
-   "id": "f3acfafc40d36cd5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "367eeaf7d96ec735": {
    "title": "Ethereum Price Prediction: Could ETH Hit New 2026 Lows Before Christmas? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUJwNEMzTDZKUHNzZWhDcUZFR1FTZERSbE5JNHp0dUNobk92X05nT3JNRTBzQ2szQ2k3UG9aNW5mQm51OVlXWmxLRVFJUTZJN08wWUZCUVVOUGQ2T2FLLTl3LWlfTGFXRjlZWHhwYTUzZXhFNFpPeklwQmwzQXRQTTJJX3REclltNnY4VnNLUUl5TDJraWdxZzA0ZTdHbFU?oc=5",
@@ -2639,25 +2493,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "af8075c51ea31cac": {
-   "title": "Carnegie Mellon and ETH Zürich study finds at least 17% of Pump.fun trades were wash trading - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12X0Jkc1NMVnNPbEg2Uk5VQkZ5RDJncGZJX2FsZVAwR0otTGpicmk3eEY5SGpvTWw3bWQwaEZoVUVPRTd6SWl4amN3UEl4U1V6UGFtN19UOWdTdDZIQnlLZEY1TW01WVBib3hrOFRoYnpRQ2Fn?oc=5",
-   "summary": "Carnegie Mellon and ETH Zürich study finds at least 17% of Pump.fun trades were wash trading Crypto Briefing",
-   "published": 1796984730,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1796994095,
-   "id": "af8075c51ea31cac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -4430,28 +4265,6 @@
    "big": false,
    "cluster_size": 23
   },
-  "12954bdb9911cd1b": {
-   "title": "S&P Is Changing How Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and XRP Are Priced - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHhkU2I1VlN1ZGZPaVZ4NTd2Rm1UUzJNcXBJQ1R2RjdsRks3TVpQejhhNXFySDFOMTBvUGUxYkVOUFRNYTBMLXp5bUtZam9HZTEyWG5hU1pMTUtlUmtuVDZBMmZySlB3Wm1TNkRoMGEzMmtzQ2s0cDVUdnVfVlZUZ1NwUERJZTl4aWxURzhtaklqWFNrWkJZZm51UkhDVWEyOXB1dDVtNjNWUmkzSUR3MElfeFZEaFR6a1JwMWRiYWZNYVJoX3ZhOFpfT1M?oc=5",
-   "summary": "S&P Is Changing How Bitcoin (BTC), Ethereum (ETH), Solana (SOL) and XRP Are Priced TradingView",
-   "published": 1796985000,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1796998867,
-   "id": "12954bdb9911cd1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "788376bec1d0121f": {
    "title": "Nvidia stock stabilizes as chip sector attempts rebound - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXRCREpLek1LRDJySzNhY1M3TFhMMnBXVUU2TGJnV2lrU0dzX0FBb2Rwc2t0VFZMWmZmYy1TbnpicEY4U3VLSEZ3cklZNnZRY1BMX0ZjNVBRRVI3SkV3ZmlXN2lDMXVvclF6WmEzTXFBNTY4NDJ5S0xTbUppOFY1ZGkxOUlCSTVuQmhuRE1XTlRtSFpvUENMM2NjOVoxU0NJVUdZM2Q1T0Jvd2ZUT1RZNWJn?oc=5",
@@ -4820,25 +4633,6 @@
     "liquidations",
     "rebounds"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d2deac1c7ffd0408": {
-   "title": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUDFnTWtleXQ2SzJES1Vyd1otdGswNXNaTHpWT2dpNjZYT1c2cmRwek1DckE2NUZMb2hzODRlZXA5QkVDRHFPNjkxLWhQdGpkMHR0MUdXUlRZbnJpcmtkQlJvT3VLOU9VR1pyajY3NXFXVnhfaEhCNVFZSkFvSnVpZmZ0QUJia3FzbVgtRHVvTzJTX00wR0U5ZVdTVnJsSHhranZYVGxCWlBxYks3YkFSOXJ1WXYwa01rRl80M0xsaDdyS0QwSXRzcGhNM1o1cG5MUHAwOFRsRmRFYnYyUDBKVlNpcWdad1dJb2VydHBvM19qY19HbzA4LXR0SzA4dUZYM0Rfekpxbw?oc=5",
-   "summary": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. The Globe and Mail",
-   "published": 1796984860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797000062,
-   "id": "d2deac1c7ffd0408",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -27306,7 +27100,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "76e8aeb3ce46738c": {
    "title": "TSMC Just Delivered Welcome News for Nvidia Stock Investors - Yahoo Finance",
@@ -28452,7 +28246,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "269191fe3b17772d": {
    "title": "Bitcoin: Mining Revenues Hit Record Low, Massive Sell-Offs Feared - Cointribune",
@@ -29818,7 +29612,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ba7efd672e35c70f": {
    "title": "$GTA6 Coin Solana (GTA6 COIN) - $0.00003672 - Bleap",
@@ -29892,7 +29686,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "84b29434bf9ba397": {
    "title": "NOAF Price Today, Historical Data & Market Cap - Bleap",
@@ -31537,7 +31331,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b586e67db44e9bc0": {
    "title": "National Oil Fund (NOF) - $0.001958 - Bleap",
@@ -32541,7 +32335,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4e1c38bc455d191b": {
    "title": "Dogecoin trades at $0.0481 as daily DOGE transf... - Pluang",
@@ -32962,7 +32756,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "58f9b7e121070df1": {
    "title": "XRP price at Dec 12, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -43650,7 +43444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bd13a9da77371987": {
    "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
@@ -51238,6 +51032,101 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ca852c866d1d6de": {
+   "title": "Phantom App Referral Code \"Get100\" – How to Swap Solana and Other… - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZy03YXdhS1BmcGFieE9tX2FGTGxGVHIzakFjeHZMemwwTFJIdERWSG9qeG11SE9jS1FodDROelZwTHpqUmRMaDdCbE4waERvZUxhSFBqTW1xZHVKSUFjX213d0VDX0c3MEFmRUNxMUJQZ2pQdkpFWHpZTDNuYjF6Z01aOHpyN1Q1d0lqbTVYZE9CeGM1WXRjYk5TSVFFNzlhNWtDdA?oc=5",
+   "summary": "Phantom App Referral Code \"Get100\" – How to Swap Solana and Other… Steady",
+   "published": 1797152310,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797157881,
+   "id": "0ca852c866d1d6de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33f72bd634eea5aa": {
+   "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsRjBaenRYSGJ2azdyV212bGtzVkhIQUVmcHlKa3Y5RDV3WUo4NTM0VHNaMXZ0ai03MGdXLXVScHdYd0Q1TUVRbURwSEVTX3ZkdUlsd0RzbWw3V1NnT1ZZ?oc=5",
+   "summary": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation BitKE",
+   "published": 1797152449,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797157881,
+   "id": "33f72bd634eea5aa",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "397305e2a0c86358": {
+   "title": "Phantom App Referral Code \"bonus100\" – How to Track and Manage Your… - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2ZGa0o1b3BFQ2w5aXVCMFRTdjBXV3lwYWxlNHl6RUYzS2Q2bnZGblcxbllReGU4ODNhQ2x4bmdoaGZtelZtTWx1S3NFbTV0aHdDeVBsY2VyNTREaFlwcGphelZkZW1iZnVUdnA4UWo3dlJETDFoOWhUSEdvdm9YMXEzZEpxX2xpTmJCa0o1aUhRY2VRd3JYeC1sZlk0UzJ4eXhZMg?oc=5",
+   "summary": "Phantom App Referral Code \"bonus100\" – How to Track and Manage Your… Steady",
+   "published": 1797152313,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797157881,
+   "id": "397305e2a0c86358",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "222369b24fe6b573": {
+   "title": "Analyst Warns Quantum Threat Is Real, Not a Bitcoin Psyop - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckhfMnFjOUJMb2NuZW96cHQwRTRvMVg2SGJKRGZpdHZLMTZRU0dTWDVQSXdHVFlRNXpxcnBiZ1JKaGo5VzRIckJlWHRkZjZJVkNlVFZiZWZtUG5EUVJNRWs5bHVxaGJpclFlTXBEeFdJOTlrSThxZHNGV2RqT2wtWV9JWVZIYzlKLWQxXzNodVI2YXAyOFE?oc=5",
+   "summary": "Analyst Warns Quantum Threat Is Real, Not a Bitcoin Psyop Bitcoin News",
+   "published": 1797152454,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797157881,
+   "id": "222369b24fe6b573",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "254ace4f05af8c0c": {
+   "title": "Crypto: For the Fed, the original dream of DeFi belongs to the past - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0c3Q1Jsb3dsUnBLb2JfMUktVDlVaWVkYkw5UncyYllSNkRRRXZXYU5ETWNDM1FDQUNIMVpEYkZKclF1VkdHZEFuMlU5VHNfYlU3UmJCam9HcldrLTZhNzNGNy01ZFgyT2s1Mk1hU2tmbUpOZ3VRM0F2bHhianA4MjhBMFJ1SDNXS1pDYXU1WmJZQVdwa21SWHhPNWdRbmwzX1Z5Mg?oc=5",
+   "summary": "Crypto: For the Fed, the original dream of DeFi belongs to the past Cointribune",
+   "published": 1797156300,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797157881,
+   "id": "254ace4f05af8c0c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
