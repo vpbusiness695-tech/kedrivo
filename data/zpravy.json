@@ -1,45 +1,5 @@
 {
  "articles": {
-  "41266fc677f4fa06": {
-   "title": "Ethereum Foundation Flips to \"war Mode,\" Targets Hegotá Mainnet in Q1 2027 - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDRPMWgzN3ZOQlcwLUhYb1F0YldjVi1fZzF6SW9HOG9fcG5iUFZPN0M5Y3cycGtRd0pVZ2J0UkFKQWtlRVFTY08tbUlUazJJZmVpcUdha21CdmhFVlptNXdJY05nT2ZhUnBMbmM1WGdvV2huWWJseWxwb2lUUm5kaS1tcEFsQWd1Y19iNnU3cFI?oc=5",
-   "summary": "Ethereum Foundation Flips to \"war Mode,\" Targets Hegotá Mainnet in Q1 2027 Briefs Finance",
-   "published": 1797042600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797043262,
-   "id": "41266fc677f4fa06",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c767b741c0a74df": {
-   "title": "U.S. spot Solana ETFs recorded zero net flows o... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXoteExaQ2NHMHVIRWdRQlJHZ0N1N3hQa2NqbTZteFZSak1TTVYtWkF2aFpnb1lCTE1MMEVqX2VTbzBvQWVlNmtydGpVMjYyelM1MzRWVDdRY0hFczhlTHBKM1VGeE5ZNHFnQnp2RmN1WWk3amFqSEZUZlJRMDYzSERIbzhEQTNFTGRsSmd6Z1VxQQ?oc=5",
-   "summary": "U.S. spot Solana ETFs recorded zero net flows o... Pluang",
-   "published": 1797042362,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797043262,
-   "id": "1c767b741c0a74df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef70e2a1a69110e6": {
    "title": "Analyst Reveals Top 3 Cryptocurrencies to Avoid Buying Next Week - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfNVZFVXdNM3dSUzBrdjhlaEY0endLQ3ZnS1lBYmhBUUpKTHFhajBTR1M2RHZZQS1uWDY0SjN5M1J0QXg1RjBvUUpTSjVvUlZ1YzNXUW5fbjdwT3M?oc=5",
@@ -54,25 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "abc99d89a36ca20a": {
-   "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmpNVkktRkNBSEMyakt0cWpvYWZ4aDNiS3BUYlRBVTdWWXp5cFJrVktOV2JsUlZtU0diWWRDMmxad2pYRzU0QVBRUEd6ZmNMS1UzazdFUzFSQnhJajhvZWk1bThjdzRCUTFmakNfcFdzX0lzc3RRRkU0dERNY3lTM0hRUlpLelhXcHZKcGtJbTl5X0FKLVR6OVJwdw?oc=5",
-   "summary": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts Benzinga",
-   "published": 1797042621,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797043262,
-   "id": "abc99d89a36ca20a",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -858,23 +799,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c487727c73dd184b": {
-   "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pd2V0RnJLM3E0QzVFd0VXMHhkTGFOaWpXblQxZHlJQmZDTHM0OWh2Z2VXUDJYaXduTjE3LWdjZ1RBME0yNjFQRG5USzZCcnZl?oc=5",
-   "summary": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1797042164,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797049878,
-   "id": "c487727c73dd184b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "4b3ac23cfce72c64": {
    "title": "ETH price range on Dec 11, 2026 at 11pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZno4ZnVZQkRTWHRxVW5VTDkyMzVwckJud01EemJVMlRWUE5QdHRXTnNFYV9paVI5UHpkSHpXS2I3NkdHbzV0Y0hsOW8xaGJHSnVtVXF1MzNnelpEYjlVU3V0OTBDUmJ2ZXRWV0I4Umw2OV9OV2ZUYURzM3ZWYUo5VHA1QWdBX29RQ2tVS0lHOThyX1ZXcEFpYkxLcUUxNXNScXI4Z3NTVDlzSGxSUE5yTHBEakM3Ujg?oc=5",
@@ -1428,25 +1352,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b48b7262fbc1a22c": {
-   "title": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQVdCVzkyZzRWai1vR1d0WUx5QUtubGZCcC1naDAtWWhFZzBhLVBMbU9hYlZXUE9GTnFrLVlJMmk3TG9RaVdacmdNb0R1NHI2SW5ySTVtWEs2SkxVcjl0SnFnWnQ1dDNCdGhTWTFEelA0UmpidUpHVFV5bGt0amlPWnM5UUgwaGs0ck5yVGc3LW5JNVQtOF9iazhKaXc0R0g3dl80aERubGtaV2E3M0dSVTdqRC1RMHJJNl9FUURhTUdlUTBKVzQ0Q1JIdm9USzV5Q2ZGMGtqUVdtTGJfN3NtT2xGcWJ6Q3VOb3cxRDNJaWViS1AtdnduSmZVNGNSWGQt?oc=5",
-   "summary": "‘I Read It and Deleted It’: Fed Governor Christopher Waller Reveals Response to Trump’s Push for Interest Rate Cuts TradingView",
-   "published": 1797042600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797057081,
-   "id": "b48b7262fbc1a22c",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "8bc64f30baea4610": {
    "title": "Hylo Offers 10% Bounty to Recover Funds From Exploit",
    "link": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
@@ -1466,25 +1371,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "7a3420a20c59369c": {
-   "title": "Bitcoin Reclaims $47K: Scaramucci Sees $30Ks, TD Cowen Cuts Target 34% - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdEsydFB4MzFTQXpCVWhQNWNQaHI3bFpSQzEzWllmYjZodnhVQkxqRDgtX1RsNVVwVnN0U0ZzRjhodF92cG1TQnlHOUxrdVpITFpFQ1ZNYl9OdVRtaGpnb1FpTnoySDNCdmNmbjA3RlVLbnd1VkFCQTFkLUpYWTF6WWZpZFNFWk85cFpJY2VZd0Nsa2thVHZCVDV3?oc=5",
-   "summary": "Bitcoin Reclaims $47K: Scaramucci Sees $30Ks, TD Cowen Cuts Target 34% Bitcoin News",
-   "published": 1797042600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797057658,
-   "id": "7a3420a20c59369c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "91fe8022ee18f086": {
@@ -8090,23 +7976,6 @@
    "words": [
     "selloff"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6ae235ca1f9abe3": {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-   "published": 1797042600,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797082862,
-   "id": "a6ae235ca1f9abe3",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -34574,7 +34443,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4f38ff40445f55d4": {
    "title": "1 KRILLION to SOL - One In A Krillion to Solana Live Exchange Rate - Bleap",
@@ -36286,7 +36155,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3594dbd1513660e5": {
    "title": "Ethereum staking exit queue reaches $2.2 billion - Traders Union",
@@ -38372,7 +38241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "912a77688ee58bd5": {
    "title": "1 ADAPT to ETH - Adapt WSOP to Ethereum Live Exchange Rate - Bleap",
@@ -44027,7 +43896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1990761dbbffb8d9": {
    "title": "Vitalik Buterin says he will not sell even if AI breaks Ethereum and wipes out 90 percent of his net worth - 디지털투데이",
@@ -44065,7 +43934,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 8
   },
   "e40a507548293366": {
    "title": "1 TRIBE to XRP - Tribe to Ripple Live Exchange Rate - Bleap",
@@ -44310,7 +44179,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "0a6fb3fb41328563": {
    "title": "1 TRIBE to ETH - Tribe to Ethereum Live Exchange Rate - Bleap",
@@ -44329,7 +44198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6fc2b5ee623ece9e": {
    "title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
@@ -44659,7 +44528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "d18cf15b932e4fbe": {
    "title": "1 NBR to XRP - (NBR) National Bitcoin Reserve to Ripple Live Exchange Rate - Bleap",
@@ -45652,7 +45521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3d3c6e4fa1223401": {
    "title": "1 REFUND to SOL - refund pad to Solana Live Exchange Rate - Bleap",
@@ -45671,7 +45540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4d51d5ac3f217e22": {
    "title": "1 BLINDDATE to SOL - blinddate to Solana Live Exchange Rate - Bleap",
@@ -45976,7 +45845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2fc4e08a6737910a": {
    "title": "Solana (SOL) Hosts Swiss EFG Bank's First 2 Tokenized Trades - Cryptonews.net",
@@ -46014,7 +45883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "013a7bca4c524d04": {
    "title": "1 CRAP to XRP - WHAT THE CRAP to Ripple Live Exchange Rate - Bleap",
@@ -46454,7 +46323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "17c49d8ed31a35df": {
    "title": "1 FAIR to ETH - Fair to Ethereum Live Exchange Rate - Bleap",
@@ -46737,7 +46606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "77d4340f83a62bc3": {
    "title": "1 ANTICIPATE to SOL - Anticipate to Solana Live Exchange Rate - Bleap",
@@ -47160,7 +47029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "179640b84cb5ba09": {
    "title": "1 PRINTER to ETH - Stranger Printer to Ethereum Live Exchange Rate - Bleap",
@@ -47179,7 +47048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0db21d6ea347d577": {
    "title": "1 THROWING to SOL - throwing cat to Solana Live Exchange Rate - Bleap",
@@ -47309,6 +47178,118 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d72b5cbbbe2cff83": {
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+   "published": 1797215113,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797215473,
+   "id": "d72b5cbbbe2cff83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cf41c3592122e9b": {
+   "title": "Alibaba’s HappyWan Tops Six AI Video Benchmarks",
+   "link": "https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks",
+   "summary": "Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard models at 1080p.",
+   "published": 1797215065,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797215473,
+   "id": "0cf41c3592122e9b",
+   "score": 0.149,
+   "words": [
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfd713bc7e7f493b": {
+   "title": "1 AIPAD to ETH - AIPAD to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaZHhYYjdYVUFweDNHV2RlQldfVnl3aFVXaHYwVWtyY3BPRHQtRG1WS2lLVXlEb0NCSUhCSVdNVEJtWTN1d3VUZlhxb1RUaUhDTTlxbTUybXdUN2lMcFVzR19wS0V0VHl0R21CTU13RQ?oc=5",
+   "summary": "1 AIPAD to ETH - AIPAD to Ethereum Live Exchange Rate Bleap",
+   "published": 1797209721,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797215473,
+   "id": "dfd713bc7e7f493b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "20d0fc8378dbba77": {
+   "title": "1 GOTF to ETH - GOTF to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NU0xRQzlVNnUyX2haMkdweGlrSS16X0l6ZXd2dnZaY0N5Nm9qNE5GSzQ1dWFUQlRmbEItZG9lQjV0RVpmekhiT3lETl9sSlBtSHNFUjV1ZlVtYm01cTJ2RDd2OEZZYzZuVVVBQldONGU?oc=5",
+   "summary": "1 GOTF to ETH - GOTF to Ethereum Live Exchange Rate Bleap",
+   "published": 1797204003,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797215473,
+   "id": "20d0fc8378dbba77",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "2df1286c71855b3d": {
+   "title": "1 HOLD to ETH - Horse + Gold to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tc3JhbVMwekVvU3o3djZPVzd6NV8xY0QwaDRycUdqTEtqUVVXU3lrMDY3SnhCakNUckRNVUR4aUpKWDBTN29WR3JieEFiWmlfZUhOZW1JZ3k0R2Y1NE04REVmUQ?oc=5",
+   "summary": "1 HOLD to ETH - Horse + Gold to Ethereum Live Exchange Rate Bleap",
+   "published": 1797204049,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797215473,
+   "id": "2df1286c71855b3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "8d71e13e062ab733": {
+   "title": "CBN Governor Cardoso Inaugurates Nigeria Virtual Asset Office in Abuja - Head Topics",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNXzBjWlBpNlFKMlBmNllRZlE5S1o5b1VtaTNCS2JhdzA4TDlmMEpIdjdVZDVRVUlWX2lOVHRDNVR1RzRBN0RvQk1VYTA0bkJvTkowUGRaV0RUd2VlMVpVZjhVNkUzQ3VoazV0b2d0VEhqTTUzY2VJYWZpTENtNXFjRzU2TVBKc1JCVmU3Ynh3Um4waVd0aUV0Y2JB?oc=5",
+   "summary": "CBN Governor Cardoso Inaugurates Nigeria Virtual Asset Office in Abuja Head Topics",
+   "published": 1797196800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797215473,
+   "id": "8d71e13e062ab733",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

@@ -16,15 +16,15 @@
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797214852,
+   "checked": 1797215473,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.22,
-   "last_price": 0.1257,
+   "unrealized": 9.05,
+   "last_price": 0.1258,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 19.75,
    "notional": 2207.53,
    "entry_ts": 1797214852,
-   "checked": 1797214852,
+   "checked": 1797215473,
    "reason": "„Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment“; sentiment BTC −0,11 (87 zpráv za 24 h); trend: cena 47 493 $ pod 50h průměrem 47 937 $; RSI 14: 36",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.55,
-   "last_price": 47493,
+   "unrealized": -13.56,
+   "last_price": 47751.5,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -114,63 +114,6 @@
    },
    "base_risk_usd": 19.75,
    "orig": "papir:63"
-  },
-  {
-   "id": 117,
-   "coin": "BNB",
-   "direction": "short",
-   "entry": 448.77,
-   "sl": 451.62440980460633,
-   "sl_initial": 451.62440980460633,
-   "tp1": 444.48838529309046,
-   "tp2": 443.0611803907873,
-   "tp": 443.0611803907873,
-   "qty": 2.833512203831935,
-   "qty_open": 2.833512203831935,
-   "risk_usd": 9.87,
-   "notional": 1271.6,
-   "entry_ts": 1797214852,
-   "checked": 1797214852,
-   "reason": "„Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com“; sentiment BNB −0,30 (3 zpráv za 24 h); trend: cena 448,77 $ pod 50h průměrem 451,57 $; RSI 14: 38",
-   "quality": 70,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.89,
-   "last_price": 448.77,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
-   "fees": 0.635798,
-   "slippage": 0.254319,
-   "funding": 0.0,
-   "funding_ts": 1797214852,
-   "trailing": true,
-   "atr": 1.9029398697375708,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.6 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.87,
-   "orig": "papir:64"
   }
  ],
  "closed": [
@@ -7225,6 +7168,69 @@
    "gross_pnl": -8.29,
    "pnl": -9.88,
    "r": -1.0
+  },
+  {
+   "id": 117,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 448.77,
+   "sl": 451.62440980460633,
+   "sl_initial": 451.62440980460633,
+   "tp1": 444.48838529309046,
+   "tp2": 443.0611803907873,
+   "tp": 443.0611803907873,
+   "qty": 2.833512203831935,
+   "qty_open": 0.0,
+   "risk_usd": 9.87,
+   "notional": 1271.6,
+   "entry_ts": 1797214852,
+   "checked": 1797214852,
+   "reason": "„Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com“; sentiment BNB −0,30 (3 zpráv za 24 h); trend: cena 448,77 $ pod 50h průměrem 451,57 $; RSI 14: 38",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 448.77,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
+   "fees": 1.27564,
+   "slippage": 0.510256,
+   "funding": 0.0,
+   "funding_ts": 1797214852,
+   "trailing": true,
+   "atr": 1.9029398697375708,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.87,
+   "orig": "papir:64",
+   "exit": 451.62440980460633,
+   "exit_ts": 1797215040,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.09,
+   "pnl": -9.88,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8402,14 +8408,14 @@
   ],
   [
    1797214852,
-   2195.32
+   2175.15
   ]
  ],
  "next_id": 118,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797214259,
-  2204.75
+  1797215473,
+  2175.15
  ]
 }
