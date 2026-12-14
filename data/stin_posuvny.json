@@ -16,15 +16,15 @@
    "risk_usd": 40.53,
    "notional": 3865.81,
    "entry_ts": 1797271855,
-   "checked": 1797280862,
+   "checked": 1797281466,
    "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.02,
-   "last_price": 46606.9,
+   "unrealized": -6.79,
+   "last_price": 46604.2,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 20.26,
    "notional": 1302.71,
    "entry_ts": 1797277262,
-   "checked": 1797280862,
+   "checked": 1797281466,
    "reason": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,52 $ nad 50h průměrem 39,79 $; RSI 14: 68",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -15.06,
-   "last_price": 40.08,
+   "unrealized": -16.02,
+   "last_price": 40.05,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -9161,14 +9161,14 @@
   ],
   [
    1797280862,
-   2043.59
+   2042.86
   ]
  ],
  "next_id": 129,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797280278,
-  2048.34
+  1797281466,
+  2042.86
  ]
 }

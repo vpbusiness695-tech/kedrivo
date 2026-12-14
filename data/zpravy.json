@@ -1,46 +1,5 @@
 {
  "articles": {
-  "fac49df260fc2985": {
-   "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
-   "link": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
-   "summary": "The retarget slightly more than erased the Nov. 27 increase. At unchanged bitcoin prices and rewards per block, it lifts expected mining revenue per unit of computing power by 7.73%.",
-   "published": 1797108540,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797108661,
-   "id": "fac49df260fc2985",
-   "score": -0.38,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "92ba2d8e51810f0b": {
-   "title": "Solana and BNB Chain hold about 67% of tokenized stocks’ market cap, excluding ETFs, according to Token Terminal. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjdWOWFxbFBoaWdaUUNFbC1neTEwTzMwb1hXbU9JNTRrWWh4S29laHdlNGp5YS1rajFEUWhjWnYtd2lSWmhxVWstUlJPZ0VDem1TQnJoM19MSVdxd3dIeXdtVTlWLU1hMk42RFRFUEVVakZuYWpuakJLYllvSmQ5ZEJJcDZKWmstYkF5ZWhjTDlwZ1AtVFE?oc=5",
-   "summary": "Solana and BNB Chain hold about 67% of tokenized stocks’ market cap, excluding ETFs, according to Token Terminal. Pluang",
-   "published": 1797108136,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797108661,
-   "id": "92ba2d8e51810f0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "00cf74a63ecd4248": {
    "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1QtaXJGRjBCaEdqbjhRTFkxdGFYQVlsRWlmeF83VnVJQW5SVGJkYzVmY0RIbHNwVHloS2I2N1NwVmxVTjRGWjhxcFlrVUVoVDFJVU56NjBBSHlTRVJ4NzNuTmJqeHo5V0NDY1BzRXZXREtvS0lqRVJ1S2szZzhqcW00ZWNIWW5qcjFpQk9VUmltYjFiYVl5Sl80VQ?oc=5",
@@ -22360,7 +22319,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "20f45d9493c856f1": {
    "title": "24 AI Stocks Lost $5.37 Trillion Since Sept. 30; Nvidia 45% - FourWeekMBA",
@@ -27091,7 +27050,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2100b2e622dbf744": {
    "title": "Cardano Holds 4.66 Billion Value Despite Low DeFi Use Dec 13 - Demokratis.co.id",
@@ -44252,7 +44211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ebf027f6b4e9b0dc": {
    "title": "Ethereum Price Prediction: Could ETH Reclaim $2,000 in Early 2027? - Coinpaper",
@@ -56088,7 +56047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8301d8a2effa3ff1": {
    "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
@@ -56390,7 +56349,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e750a282832890c8": {
    "title": "1 AI to XRP - Agency Inu to Ripple Live Exchange Rate - Bleap",
@@ -57101,7 +57060,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fc601dfd4b828f53": {
    "title": "AMPLIFYWORLD price today, AMPS to USD live price, market cap and chart - The Block",
@@ -59200,7 +59159,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d2d227486df34475": {
    "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny - The Globe and Mail",
@@ -60629,7 +60588,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b2fbad63a66536fd": {
    "title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang - TradingView",
@@ -60663,6 +60622,157 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "ace39d72b4f66b81": {
+   "title": "Congress Gives Final Approval to Supersonic Flight Bill",
+   "link": "https://thedefiant.io/frontier/regulation/congress-gives-final-approval-to-supersonic-flight-bill",
+   "summary": "The bill heads to President Trump and would give the FAA two years after enactment to set a noise-based standard. The overland flight restriction stays in place.",
+   "published": 1797281049,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797281466,
+   "id": "ace39d72b4f66b81",
+   "score": 0.462,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a44682307ebf46e2": {
+   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzb19KelE3a002S2lyanItRndOWVpYWVVnMzFCV3AwUWZLREo3Mk5obmpDRXZGb05pYlphVWUxd0doSHNCV2djOW85eHJRLWtjLTlab0plTmw?oc=5",
+   "summary": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks Cryptonews.net",
+   "published": 1797279197,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797281466,
+   "id": "a44682307ebf46e2",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7bc840d0d53b7320": {
+   "title": "Will Ethereum (ETH) Hit $1,500 This Week? Price Aims Higher Amid Positive Comments From Foundation - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JTW1sYVpvb2pxekZHRGFQVGcxVUNHQWlKa2RWd25DU2wzNWNZbkVVZUxjVU1HNkxLWWpMRjQtWWJISi1kLXUzY3hUaHNEQkVnQjk2eUluRmxrZw?oc=5",
+   "summary": "Will Ethereum (ETH) Hit $1,500 This Week? Price Aims Higher Amid Positive Comments From Foundation Cryptonews.net",
+   "published": 1797281248,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797281466,
+   "id": "7bc840d0d53b7320",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "11374d3de820beea": {
+   "title": "Charles Hoskinson Welcomes Cardano's Post-Quantum Era as ADA’s Rising Wedge Signals a Critical Price Battle - ZyCrypto",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtUnlRczhGZlhvQkhXSmRva1NTdjBmRVg5U2d3Y0hOb1FMcW1tMEZOOHdjZ0dwNFZ4TjVCYkNhWUN0STZxbDRMa0JDSXdqQkFzU0xNdFg5YzNiU0JENWpaQk9PSHhMVE1HeUUzUWpVY0l2R05hUG5Nbkt4T3NXZw?oc=5",
+   "summary": "Charles Hoskinson Welcomes Cardano's Post-Quantum Era as ADA’s Rising Wedge Signals a Critical Price Battle ZyCrypto",
+   "published": 1797281206,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797281466,
+   "id": "11374d3de820beea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8848b5021338a3dd": {
+   "title": "Hyperliquid Policy Center backs CFTC push to regulate retail digital commodity trading - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcDVveXdjSVhMaS1kTzlXWGxvSVl5WkU2dkhCeXV1OWlRaEhLb0hEckhyNDJxWFBYNlVkMlBub2R6MEFyUS15VXQyNy1Vb1gtWXpvTWNZUXBNR0x5dEpFQ3FUOTRTYTdzYU8xYzNzMXpWM0YxeFMwZThSaEJfeHJDSzRtUHlWQQ?oc=5",
+   "summary": "Hyperliquid Policy Center backs CFTC push to regulate retail digital commodity trading Crypto Briefing",
+   "published": 1797280618,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797281466,
+   "id": "8848b5021338a3dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5c5b66501a8ae3d": {
+   "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNThScExWUkZXMlAyZXA4YktJeDZXNmJBakF0cklTQ2dWb0t6WDA4a3R5ci13dXAwTXZOb1lxMFVEZy12WEU0cGlsSElPMHFqaUpYY0lyRDFmSGE2MGZVbEEtMUZWT21BQ0k1aVJHTHp2cTJsVmh6MXQxM2FKTkY3QnJtRmZaS2tuQWtzOFY0NmxJRG9N?oc=5",
+   "summary": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 Nasdaq",
+   "published": 1797277560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797281466,
+   "id": "e5c5b66501a8ae3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "774d702dc3219415": {
+   "title": "Why the Fed Raised Interest Rates in December and What Comes Next - Norada Real Estate Investments",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmhsNEk4R1FUREt2dEJLZXdDVXJSSGo1d1dlQzhNbFJQYWcwcVl6QWZNSEFycXU2cTJ6a1Y2TkkyNGRKT2JxWWl6S3dvN3pqMEdLWXFMZ21UUkdCcndlNDFjSzV1Z1NpSkFPU0JGSkRlbG5GSFFuemIwenR2bTQ0YW5ISFV4WVFXVjNmZA?oc=5",
+   "summary": "Why the Fed Raised Interest Rates in December and What Comes Next Norada Real Estate Investments",
+   "published": 1797281329,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797281466,
+   "id": "774d702dc3219415",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ba9a0fc6e96ffd8": {
+   "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5",
+   "summary": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals Coinpaper",
+   "published": 1797281211,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797281466,
+   "id": "7ba9a0fc6e96ffd8",
+   "score": -0.947,
+   "words": [
+    "falls",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
