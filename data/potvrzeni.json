@@ -16,7 +16,12 @@
    "since": 1797217862,
    "until": 1797225062,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     65
+    ]
+   ]
   },
   "SOL-short": {
    "coin": "SOL",

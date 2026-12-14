@@ -1,6 +1,64 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 118,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 47325,
+   "sl": 47746.65064265764,
+   "sl_initial": 47746.65064265764,
+   "tp1": 46692.524036013536,
+   "tp2": 46481.69871468472,
+   "tp": 46481.69871468472,
+   "qty": 0.07968647357973765,
+   "qty_open": 0.07968647357973765,
+   "risk_usd": 38.9,
+   "notional": 3771.16,
+   "entry_ts": 1797221468,
+   "checked": 1797221468,
+   "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.64,
+   "last_price": 47325,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
+   "fees": 1.885581,
+   "slippage": 0.754232,
+   "funding": 0.0,
+   "funding_ts": 1797221468,
+   "trailing": true,
+   "atr": 281.10042843842695,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.9,
+   "orig": "papir:65"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -8425,14 +8483,14 @@
   ],
   [
    1797218465,
-   2168.79
+   2166.15
   ]
  ],
- "next_id": 118,
+ "next_id": 119,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797220889,
-  2168.79
+  1797221468,
+  2166.15
  ]
 }

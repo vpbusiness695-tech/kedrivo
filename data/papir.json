@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797220889,
+   "checked": 1797221468,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.36,
-   "unrealized": 44.48,
-   "last_price": 40.12,
+   "unrealized": 46.71,
+   "last_price": 40.21,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,7 +73,7 @@
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797220889,
+   "checked": 1797221468,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
@@ -114,6 +114,62 @@
    },
    "base_risk_usd": 9.88,
    "tp1_ts": 1797215820
+  },
+  {
+   "id": 65,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 47325,
+   "sl": 47746.65064265764,
+   "sl_initial": 47746.65064265764,
+   "tp1": 46692.524036013536,
+   "tp2": 46481.69871468472,
+   "tp": 46481.69871468472,
+   "qty": 0.07968647357973765,
+   "qty_open": 0.07968647357973765,
+   "risk_usd": 38.9,
+   "notional": 3771.16,
+   "entry_ts": 1797221468,
+   "checked": 1797221468,
+   "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.64,
+   "last_price": 47325,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
+   "fees": 1.885581,
+   "slippage": 0.754232,
+   "funding": 0.0,
+   "funding_ts": 1797221468,
+   "trailing": false,
+   "atr": 281.10042843842695,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.9
   }
  ],
  "closed": [
@@ -5098,14 +5154,14 @@
   ],
   [
    1797218465,
-   1996.82
+   1996.41
   ]
  ],
- "next_id": 65,
+ "next_id": 66,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797220889,
-  1996.82
+  1797221468,
+  1996.41
  ]
 }
