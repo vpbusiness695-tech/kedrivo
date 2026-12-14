@@ -1,5 +1,5 @@
 {
- "next_id": 188,
+ "next_id": 189,
  "items": {
   "1": {
    "coin": "SOL",
@@ -20774,43 +20774,43 @@
   "187": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 74,
+   "quality": 64,
    "components": {
-    "shoda zpráv a trendu": 28.0,
-    "síla sentimentu": 15.9,
+    "shoda zpráv a trendu": 17.0,
+    "síla sentimentu": 17.3,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 28, síla sentimentu 16",
-   "entry": 47595,
-   "sl": 47914.37816854027,
-   "tp1": 47115.93274718959,
-   "tp2": 46956.24366291945,
-   "tp": 46956.24366291945,
-   "sl_dist": 319.3781685402743,
-   "qty": 0.04997349626527333,
-   "notional": 2378.4885547456843,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "why": "síla sentimentu 17, shoda zpráv a trendu 17",
+   "entry": 47836,
+   "sl": 48159.56544221597,
+   "tp1": 47350.65183667604,
+   "tp2": 47188.869115568064,
+   "tp": 47188.869115568064,
+   "sl_dist": 323.565442215969,
+   "qty": 0.02469723681346605,
+   "notional": 1181.417020208962,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,10 (83 zpráv za 24 h)",
-    "trend: cena 47 671 $ pod 50h průměrem 47 946 $ (−0,57 %)",
-    "RSI 14: 39",
-    "ATR 14 h: 203,92 $ (0,43 %)",
+    "sentiment BTC −0,12 (84 zpráv za 24 h)",
+    "trend: cena 47 836 $ pod 50h průměrem 47 949 $ (−0,24 %)",
+    "RSI 14: 48",
+    "ATR 14 h: 215,71 $ (0,45 %)",
     "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,10 (83 zpráv za 24 h); trend: cena 47 671 $ pod 50h průměrem 47 946 $; RSI 14: 39",
+   "reason_short": "„Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment“; sentiment BTC −0,12 (84 zpráv za 24 h); trend: cena 47 836 $ pod 50h průměrem 47 949 $; RSI 14: 48",
    "news": [
     {
-     "title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95bW9SMFEyTlRXQS1LaGxnREVYLUR3dVFHaDNDZWFWclpVVW9EQnNGekRJYXJuM2F0Z3JBMDdVaDdPOWVzWS1tSll4OEVldERqNWU2MERMX1A?oc=5",
+     "title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5",
      "source": "Google News: bitcoin",
-     "score": -0.782,
+     "score": -0.834,
      "count": 1
     },
     {
@@ -20821,28 +20821,28 @@
      "count": 2
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 914 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 951 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 48 160 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 949 $.",
    "ts": 1797204061,
-   "valid_until": 1797214261,
+   "valid_until": 1797214859,
    "paper": true,
    "trend_ok": true,
-   "sma50": 47950.865999999995,
-   "rsi": 37.05587395135176,
+   "sma50": 47949.072,
+   "rsi": 47.67305505964518,
    "signal_type": "zpravy",
-   "atr": 212.91877902684953,
+   "atr": 215.710294810646,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 28,
-    "winrate": 35.7,
-    "winrate_low": 22.7,
+    "bucket": "60–69",
+    "n": 13,
+    "winrate": 38.5,
+    "winrate_low": 20.2,
     "kelly": null,
-    "why": "zatím neověřeno – 28/50 obchodů",
+    "why": "zatím neověřeno – 13/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -20867,11 +20867,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 0.25,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 2467.87
+    "notional_after": 1181.42
    },
    "id": "187",
    "status": "novy",
@@ -20879,9 +20879,120 @@
    "messages": [
     3493
    ],
-   "checked_ts": 1797207061,
+   "checked_ts": 1797207659,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>72</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 25, síla sentimentu 17\n\nVstup: <b>47 712 $</b>\nStop-loss: <b>48 032 $</b> (1,5 × ATR)\nCíl 1: <b>47 232 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>47 071 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 28/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04983 BTC ≈ 2 377,57 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE95bW9SMFEyTlRXQS1LaGxnREVYLUR3dVFHaDNDZWFWclpVVW9EQnNGekRJYXJuM2F0Z3JBMDdVaDdPOWVzWS1tSll4OEVldERqNWU2MERMX1A?oc=5\">Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net</a> (Google News: bitcoin, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMzNUaHVlSm1CSVlhcXlJSDBFLUthaWlWcmI1M0x2RjZWUDV5M2E4aFZlYVFYZzNaSFFCVThYTmlJYUVqMUFzc2pyVFNiYnMzcGRaMTdXVHA?oc=5\">Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance - Cryptonews.net</a> (Google News: bitcoin, −0,72, 2× zdroje)\n• sentiment BTC −0,11 (83 zpráv za 24 h)\n• trend: cena 47 712 $ pod 50h průměrem 47 959 $ (−0,51 %)\n• RSI 14: 41\n• ATR 14 h: 213,54 $ (0,45 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 48 032 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 959 $.\n⏳ Platí do 02:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 13×, úspěšnost 46 %, průměr +0,19R\n🥈 Druhý nejlepší: BNB short se skóre 70\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797205852
+   "updated_ts": 1797207659
+  },
+  "188": {
+   "coin": "LTC",
+   "direction": "long",
+   "quality": 75,
+   "components": {
+    "shoda zpráv a trendu": 10.3,
+    "síla sentimentu": 35.0,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 35, shoda zpráv a trendu 10",
+   "entry": 40.07,
+   "sl": 39.58607606344572,
+   "tp1": 40.79588590483143,
+   "tp2": 41.037847873108575,
+   "tp": 41.037847873108575,
+   "sl_dist": 0.48392393655428556,
+   "qty": 35.76450103476365,
+   "notional": 1433.0835564629795,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment LTC +0,69 (5 zpráv za 24 h)",
+    "trend: cena 40,07 $ nad 50h průměrem 40,06 $ (+0,02 %)",
+    "RSI 14: 51",
+    "ATR 14 h: 0,3226 $ (0,81 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
+   ],
+   "reason_short": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
+   "news": [
+    {
+     "title": "Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkMxdTdOR01WT1NrbHJrVWhCUEkwTUxoNkc5N3JVUEJKMllBRkNSWWx1VlZNYktOdFJJU2dETzU3cGg0ZTUzZWpjX2JmanF2Rlo2X3lFU2lrdWRxVm1mTGpwcGM1Ri03eUNHT2ZzVVdiTVY0N0N6RzNyNGkxN1NNVjhLalkwNDNkT09ZQ1R2S3NDeTBKOUJuMG9jU1VCMGxOUVE?oc=5",
+     "source": "Google News: litecoin",
+     "score": 0.891,
+     "count": 1
+    },
+    {
+     "title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZC1qdF9mZzlHZVNHb1BCUkRxM0F0SmZvMHNzVy1RTUhxd01BdlNoZGRJMDhvLUhuTFExYkIxeDc4dkh3QWlpMjM4Z3M3S1dXbDJLcDZsOU00MzBRdkUtSElCWG5FZTFBaURTMDF5RVdUYzEyZHc?oc=5",
+     "source": "Google News: litecoin",
+     "score": 0.834,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 39,59 $ nebo se hodinová svíčka uzavře pod 50h průměrem 40,06 $.",
+   "ts": 1797207659,
+   "valid_until": 1797214859,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 40.062806,
+   "rsi": 51.27978736960957,
+   "signal_type": "zpravy",
+   "atr": 0.32261595770285706,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 28,
+    "winrate": 35.7,
+    "winrate_low": 22.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 28/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders Union",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1433.08
+   },
+   "id": "188",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    3503
+   ],
+   "checked_ts": 1797207659,
+   "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 10\n\nVstup: <b>40,07 $</b>\nStop-loss: <b>39,59 $</b> (1,5 × ATR)\nCíl 1: <b>40,80 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41,04 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 28/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 35,76450 LTC ≈ 1 433,08 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkMxdTdOR01WT1NrbHJrVWhCUEkwTUxoNkc5N3JVUEJKMllBRkNSWWx1VlZNYktOdFJJU2dETzU3cGg0ZTUzZWpjX2JmanF2Rlo2X3lFU2lrdWRxVm1mTGpwcGM1Ri03eUNHT2ZzVVdiTVY0N0N6RzNyNGkxN1NNVjhLalkwNDNkT09ZQ1R2S3NDeTBKOUJuMG9jU1VCMGxOUVE?oc=5\">Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders Union</a> (Google News: litecoin, +0,89)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZC1qdF9mZzlHZVNHb1BCUkRxM0F0SmZvMHNzVy1RTUhxd01BdlNoZGRJMDhvLUhuTFExYkIxeDc4dkh3QWlpMjM4Z3M3S1dXbDJLcDZsOU00MzBRdkUtSElCWG5FZTFBaURTMDF5RVdUYzEyZHc?oc=5\">Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance</a> (Google News: litecoin, +0,83)\n• sentiment LTC +0,69 (5 zpráv za 24 h)\n• trend: cena 40,07 $ nad 50h průměrem 40,06 $ (+0,02 %)\n• RSI 14: 51\n• ATR 14 h: 0,3226 $ (0,81 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 39,59 $ nebo se hodinová svíčka uzavře pod 50h průměrem 40,06 $.\n⏳ Platí do 03:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 18×, úspěšnost 39 %, průměr −0,24R\n🥈 Druhý nejlepší: BNB short se skóre 69 – skóre kvality 69 &lt; 70 (návrh jen z grafu)\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
