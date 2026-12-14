@@ -1,66 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 115,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.124629,
-   "sl": 0.12559088870578777,
-   "sl_initial": 0.12361988870578777,
-   "tp1": 0.12614266694131834,
-   "tp2": 0.12664722258842445,
-   "tp": 0.12664722258842445,
-   "qty": 8351.653531821616,
-   "qty_open": 4175.826765910808,
-   "risk_usd": 9.88,
-   "notional": 1040.86,
-   "entry_ts": 1797214259,
-   "checked": 1797217862,
-   "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.32,
-   "unrealized": 11.78,
-   "last_price": 0.1262,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
-   "fees": 0.783804,
-   "slippage": 0.313522,
-   "funding": 0.0,
-   "funding_ts": 1797214259,
-   "trailing": true,
-   "atr": 0.0006727408628081517,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -2.9 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 9.88,
-   "orig": "papir:62",
-   "tp1_ts": 1797215820,
-   "trail_best": 0.1266
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -7239,6 +7179,71 @@
    "gross_pnl": -16.65,
    "pnl": -19.75,
    "r": -1.0
+  },
+  {
+   "id": 115,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.124629,
+   "sl": 0.12559088870578777,
+   "sl_initial": 0.12361988870578777,
+   "tp1": 0.12614266694131834,
+   "tp2": 0.12664722258842445,
+   "tp": 0.12664722258842445,
+   "qty": 8351.653531821616,
+   "qty_open": 0.0,
+   "risk_usd": 9.88,
+   "notional": 1040.86,
+   "entry_ts": 1797214259,
+   "checked": 1797217862,
+   "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.32,
+   "unrealized": 0.0,
+   "last_price": 0.1262,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
+   "fees": 1.046027,
+   "slippage": 0.418411,
+   "funding": 0.0,
+   "funding_ts": 1797214259,
+   "trailing": true,
+   "atr": 0.0006727408628081517,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.9 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 9.88,
+   "orig": "papir:62",
+   "tp1_ts": 1797215820,
+   "trail_best": 0.1266,
+   "exit": 0.12559088870578777,
+   "exit_ts": 1797218400,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 10.34,
+   "pnl": 8.88,
+   "r": 0.9
   }
  ],
  "equity": [
@@ -8417,6 +8422,10 @@
   [
    1797214852,
    2171.69
+  ],
+  [
+   1797218465,
+   2168.79
   ]
  ],
  "next_id": 118,
