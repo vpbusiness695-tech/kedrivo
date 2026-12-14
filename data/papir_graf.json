@@ -16,15 +16,15 @@
    "risk_usd": 22.24,
    "notional": 3415.09,
    "entry_ts": 1797204061,
-   "checked": 1797207659,
+   "checked": 1797208285,
    "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.68,
-   "last_price": 451.23,
+   "unrealized": -7.39,
+   "last_price": 451.06,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -41,58 +41,6 @@
    "funding_ts": 1797206400,
    "trailing": false,
    "atr": 1.53399207787896,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.2 ATR"
-    }
-   },
-   "base_risk_usd": 22.24
-  },
-  {
-   "id": 60,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1471.89,
-   "sl": 1481.6991437911204,
-   "sl_initial": 1481.6991437911204,
-   "tp1": 1457.1762843133197,
-   "tp2": 1452.2717124177593,
-   "tp": 1452.2717124177593,
-   "qty": 1.8726314579522936,
-   "qty_open": 1.8726314579522936,
-   "risk_usd": 22.24,
-   "notional": 2756.31,
-   "entry_ts": 1797205254,
-   "checked": 1797207659,
-   "reason": "„Hylo Exploit: Hacker Moves 1,428 ETH ($2.09M) to Sky - shattered.io“; sentiment ETH +0,00 (26 zpráv za 24 h); trend: cena 1 472 $ pod 50h průměrem 1 476 $; RSI 14: 43",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -15.98,
-   "last_price": 1479.37,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "Hylo Exploit: Hacker Moves 1,428 ETH ($2.09M) to Sky - shattered.io",
-   "fees": 1.378154,
-   "slippage": 0.551262,
-   "funding": 0.040311,
-   "funding_ts": 1797206400,
-   "trailing": false,
-   "atr": 6.539429194080227,
    "shadow_rules": {
     "A2": {
      "ok": true,
@@ -3473,6 +3421,64 @@
    "gross_pnl": -18.97,
    "pnl": -21.97,
    "r": -1.01
+  },
+  {
+   "id": 60,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1471.89,
+   "sl": 1481.6991437911204,
+   "sl_initial": 1481.6991437911204,
+   "tp1": 1457.1762843133197,
+   "tp2": 1452.2717124177593,
+   "tp": 1452.2717124177593,
+   "qty": 1.8726314579522936,
+   "qty_open": 0.0,
+   "risk_usd": 22.24,
+   "notional": 2756.31,
+   "entry_ts": 1797205254,
+   "checked": 1797207659,
+   "reason": "„Hylo Exploit: Hacker Moves 1,428 ETH ($2.09M) to Sky - shattered.io“; sentiment ETH +0,00 (26 zpráv za 24 h); trend: cena 1 472 $ pod 50h průměrem 1 476 $; RSI 14: 43",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1479.37,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Hylo Exploit: Hacker Moves 1,428 ETH ($2.09M) to Sky - shattered.io",
+   "fees": 2.765492,
+   "slippage": 1.106197,
+   "funding": 0.040311,
+   "funding_ts": 1797206400,
+   "trailing": false,
+   "atr": 6.539429194080227,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.2 ATR"
+    }
+   },
+   "base_risk_usd": 22.24,
+   "exit": 1481.6991437911204,
+   "exit_ts": 1797207840,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.37,
+   "pnl": -22.28,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -4650,14 +4656,14 @@
   ],
   [
    1797206493,
-   2199.4
+   2194.39
   ]
  ],
  "next_id": 61,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797207659,
-  2199.4
+  1797208285,
+  2194.39
  ]
 }
