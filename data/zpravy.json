@@ -1,24 +1,5 @@
 {
  "articles": {
-  "4e1c38bc455d191b": {
-   "title": "Dogecoin trades at $0.0481 as daily DOGE transf... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBld3BkZ3g2NTJZeFlOLXVsRWRET2pFN1lCWlowbUVabk5McWFDNXNFNzNWQUJUWU90VjRkTzAzTndHcXBjVFVuTFNrUHhaWmJhMGNHWU52OTBoZnBxYm5XRVVaMVdYMTB5RkE5c3I5Wk1BSlBzNjZNYlNwVjQ?oc=5",
-   "summary": "Dogecoin trades at $0.0481 as daily DOGE transf... Pluang",
-   "published": 1797090084,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797090661,
-   "id": "4e1c38bc455d191b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "497fe6b7645c00dc": {
    "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
    "link": "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/",
@@ -118,25 +99,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
-  },
-  "0d53c663a351a1b4": {
-   "title": "XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55 - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGQzVDhTZjRueEVzNFdLaXJBOWZpZUFCZnpQZkw4YjZ0SUFOaF9YNENIeWpONXUzLVJPWFd6UWR4ejFZSzJXSE1uMFU0OVZ5WHdYeGN2ejl5LXNXYy1CeTgybVg2NDRxYjdxR3FueDV1T2ZuOTltTDdqRXd1Rzc0b0lCREtXTnVNZ1lRSmJHNGIzR0NhbXc?oc=5",
-   "summary": "XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55 CryptoPotato",
-   "published": 1797090480,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797091858,
-   "id": "0d53c663a351a1b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "32a0017e2fa4cce4": {
    "title": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal - Yahoo Finance",
@@ -312,40 +274,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "9be6b8b7004aa5cf": {
-   "title": "Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbHBQSTR5SWN2Z2V6MGppd1lqX1FycjJlTUdSTWVUSkFGZ21tQS1LRjUzVW8wOExabDgzOXlRdUhXd01iemJVMWNScXZtaGx6bm5rUVQtR2M3ZVJrYTljTDhxQ1hRb25pWXU3XzY3MmdraVdFNDRYSmZtUTk3WmpubFppcVU5OTlZOWk3OWY5aXQzMEZQakJSSjY1MmVVVUNqLXNVUk5NQTZLQ3ZMdXRBQkstVDNpX2l3YlhkZ2ljRnZMSDRvVUwxdDB0Rm8wT2xVeEQzM2c5dkFhNWN2OWZRb3RnQlkzMlZvWDdUZHlQNF8tWGYwLTBiUzMxMUlnMnVOZl9mVHE4U3A3QlpEdkljUk1wN0lHX3hoTUZxbnNzRng?oc=5",
-   "summary": "Hyperscaler Capex Growth Slows to “About 45%” After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift TIKR.com",
-   "published": 1797090122,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797093070,
-   "id": "9be6b8b7004aa5cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "872be38c094adf31": {
-   "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZWp1dzFQT2hrUzY5amJQMWVBTHllT3hLY0pmRXRWaWZnQ0VFMFpIZjE1VkJkeGpOa1k4alpxQVRiekIyWl94SHFhWU1QNWNhdlhSR0ZFbllITVhYeHJyQ0sxWVNKbjJQTEdTUHJwRzdMMXUxN3kxSHlMZk1NREpqeE1Xa0RqRDY1ZzRVU082dVI3LU04Nk5ybUpsdGNKY3QxRldHX25NeTNYQV9PT1dWSTRzNTE2a1BZTlVQMDZNaWFIRkZUeDE2REYtVS16c2lqZU5IZnhFZVg1MnYyLTVFRlA0WlJveFJ1TzlIdElYYVlxQkdfYzFkancyeGFVSXh1RmlXYWowMGtPY2tFakI4Zw?oc=5",
-   "summary": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft TIKR.com",
-   "published": 1797090613,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797093070,
-   "id": "872be38c094adf31",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "dca6abbf77ee27d5": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
@@ -19711,7 +19639,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "27edfc9ef469a588": {
    "title": "(FI92V.NX) interactive stock chart - Yahoo Finance Australia",
@@ -55902,7 +55830,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "47c52b0829c5a2ed": {
    "title": "What Two More Fed Rate Hikes in 2027 Mean for Mortgage Rates - Norada Real Estate Investments",
@@ -57611,6 +57539,230 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "863bb3f47aea0b08": {
+   "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+   "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+   "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
+   "published": 1797262740,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797263464,
+   "id": "863bb3f47aea0b08",
+   "score": 0.291,
+   "words": [
+    "higher",
+    "partners"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7cb4d81de7068d0a": {
+   "title": "Nearly $300B of Bitcoin Exposed in Potential Quantum Event -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRldXTW9KMXotVGtOZE45NFE4cGJUYy11Ny1lTWF2RDBScWVlVDdJSnpEQmYxT2dLaUtfekstcjZKV1I2VllaNXhqSS1zVzZfQ0UyR2FNU1FBbWZ4NTlaSXFiRmVPRXhLQ19BLU5OVW5NUWJUZjZqTzB6cGFDYS1nV2JPMkRIVVZ3eGNOaUN3OXAzM2k4LTYyUEtRbDQ5UExEVjlWVHNlRzE2M193?oc=5",
+   "summary": "Nearly $300B of Bitcoin Exposed in Potential Quantum Event -- Market Talk Moomoo",
+   "published": 1797260308,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797263464,
+   "id": "7cb4d81de7068d0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81ef91af4e2ed5a8": {
+   "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01enkwNDVkeThmc1hVRzNWUmJGVFc4dnV6Qmg1Q3ZlWWY5aEEyN3J5MFNmMUlNczdCZV9GZXJnQndqTnBGeFZ3R2J2dVBaYjVpSHAyZmdCTm4?oc=5",
+   "summary": "Bitcoin has bounced from its lows, but history suggests the recovery could take months Cryptonews.net",
+   "published": 1797262980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797263464,
+   "id": "81ef91af4e2ed5a8",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "485825a0bf071a19": {
+   "title": "Crypto Firms Delay IPOs as Investment Bank Expects Acquisitions to Rise in 2027 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWVkT21lRmpMRXVQV0VZQXN0amRGd0M0dGhTcWRHaXBoaXRSQmR6MjhtMmtWYVJfS2hNMjFDUUFkeExBZ2lNT0x1Q2RYbVoweFFxZWdoVDNBUGJxTnRaTUoxSjB1R1NlWUFWZHFRRDY1LUZkQjdIMU1uN1BkaXFvMVBKV3d3WVNybzdOeGZvYkVfek9JQVdUd2txWHV5ZHdzdklHRDJ5R3dSbWVmWDhHV2NNcUxzNFFmeVE?oc=5",
+   "summary": "Crypto Firms Delay IPOs as Investment Bank Expects Acquisitions to Rise in 2027 Koin Bülteni",
+   "published": 1797259259,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797263464,
+   "id": "485825a0bf071a19",
+   "score": 0.0,
+   "words": [
+    "delay",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8650d09237da954": {
+   "title": "Bitcoin’s Record-Tying Losing Streak Ends: Price Nearly Halved in 9 Weeks - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVJXdU1tWWVNMnJDLVpfNWljLTQwNFVnNEJuS3F3LUdVdlFSSkZaWS1OZzh0dzkxRl8wbk1DSndDMTlqdmREODhzUzQ3d0NZS2w1bjc5VThGUExBRHdTYW9ZcFpoaFpCRUllMUlncWJWREF5QW5rUVY0UHRCQmRVMHNObVpYeWFMQmk3ampNZEtzaDlGN29UVHo2SnFrbEFxcDZCeVVtRzRtc3JTMXlz?oc=5",
+   "summary": "Bitcoin’s Record-Tying Losing Streak Ends: Price Nearly Halved in 9 Weeks Koin Bülteni",
+   "published": 1797258359,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797263464,
+   "id": "b8650d09237da954",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20bfb167bc8671e9": {
+   "title": "CBN Virtual Asset Office: what P2P crypto traders face - theradar.ng",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnlxNUtqT3R4NHBvUGk0U1RHZmYtMTh2VTMtNWxUZWxzRnlidm1WR2tCYTVYaUtXakRTRTNIaHJEeGVVVkVyLVRoLUV6MTB4RkZyQ0hUak0xNFpPV25ObUJuaXAtb0tQMHkyOGZwSm5LNnVtbVdpRHQ0eXUwWGI1cWRVR0hGY29pcGJjdktZci1kYkxhaG1qMUpidlBzN3l3djBQRkRMLUdMUHc?oc=5",
+   "summary": "CBN Virtual Asset Office: what P2P crypto traders face theradar.ng",
+   "published": 1797263008,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797263464,
+   "id": "20bfb167bc8671e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9760dc344f4f882d": {
+   "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM0xWME50N1R6WG0wSmtTdFAzbHBxcVlBSkE1RGlNZUs0bngzZDVMRGlaeFJXSmtLdW9vd0trc2lrSEhsd1BKbklCRnVXcU5RYlpERzhkVU9PbFd0d0xsSUVCVVVsTTg3SGJVQmI1VktNNlpBT2dWam10TS12dVdqVW1pa3hXYjZSc0pUdDdoVl9rclhmdFowRm1CWm5jNTFiOWJ0N2RNZkdjUWpFbXFWck1GdFFBQ1p4VnpTZEhNR0w1ZVZk?oc=5",
+   "summary": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says MarketWatch",
+   "published": 1797262740,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797263464,
+   "id": "9760dc344f4f882d",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fe29021d0302830e": {
+   "title": "AI’s “Biggest Bottleneck” Is Now Plumbers and Electricians, Not Chips. That’s a Warning for Nvidia - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORVpjanNSOUlCZF83UHZDUmZKSnRxTzJ1Nm1ISmxoU29MWjU3RkR3eDc3MlNXRDlaY1hmY2o4Ym94bUtWcEViZ0lwU0loQ0otWlVoUEdaOXNfVVBIbEFSVDFscmNYMjl5MWJJUHFsOGtQSjRpMGZfR0tIMjBIYS0yY3otQTdFZVJvREpmbnE0cHdpamJST1RWUC02MGsyWnZUZmpDaTVLS010b1doMUpYUklXbHhraFpxc2c?oc=5",
+   "summary": "AI’s “Biggest Bottleneck” Is Now Plumbers and Electricians, Not Chips. That’s a Warning for Nvidia TIKR.com",
+   "published": 1797263340,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797263464,
+   "id": "fe29021d0302830e",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01750367d5e0991b": {
+   "title": "Lisa Cook hearing proceeds as White House admits no DOJ probe exists - InvestmentNews",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbFVJbmR5RjhCcFYyWXhWNThlNm5GQ3g3c21UcllqeG8tRkZPd2Q4OVhYekRIb3dFS0oxUm05R3RWX0JXTGlzQV9qRjd3MjdGRXNCQU1kSWk5Z0RGSDRGZExxVHVQNXZ1TDdMMU53dHJiTmRWckpfLVBkcWp4SXVPX2g1T1RvV3dJNEZoemE2ZklxZzlRaFNFWGdDQUd2aERkRzRTUGxfZkVrckM4RVVjSmx5ZS1oTHBmMXUtdXVHYjNZZWlrc1BWLWstMWl1MTA?oc=5",
+   "summary": "Lisa Cook hearing proceeds as White House admits no DOJ probe exists InvestmentNews",
+   "published": 1797262690,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797263464,
+   "id": "01750367d5e0991b",
+   "score": 0.482,
+   "words": [
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5eddd5e7e8a0b003": {
+   "title": "Interest Rates Move on Central Bank Words Before Decisions - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUVENmhXTzhjUXFWaHdjX0JCaHhNRGZmaWt6UHF3U2VmN1R6ZnBUeDJpTEpsTFJPV0hZY0hMalJlM0xkSWt5U3kxX1NpQ0gyQVdnOEZ3VFdhRDl0RnFvWGtoY2RTMWpkNldFZjFFY2kzMjdlbmF2UENCTHhiV2FzWnhPY2FGN2lKZzFQR2pB?oc=5",
+   "summary": "Interest Rates Move on Central Bank Words Before Decisions 조선일보",
+   "published": 1797263100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797263464,
+   "id": "5eddd5e7e8a0b003",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3974481422722d7": {
+   "title": "Gold Weekly Forecast: Central Bank Buying Meets Fed Hike Pressure - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajFqdWVpa3U1TzJ5d1BONFNRM1JKYjEtQVF1NkMxMTdlUjNCWUVtZVlwT2pUUnRFaUZ5aldIUGViTTN2eHJlMTZfa0J6cGRZUnc1cWU5ZDBVTmdhVXY3Mi0tQkxPMzZOUi1IZnJldXU4RU9YQTZyRGdhR1VnN2o4ZGpBVnk4bFpKcjJIVlNIcjd3WFhwMmxMaVJuVml6R3FnbnNxQldpaXRnZ214czNaU05CSDVSQQ?oc=5",
+   "summary": "Gold Weekly Forecast: Central Bank Buying Meets Fed Hike Pressure FXEmpire",
+   "published": 1797262797,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797263464,
+   "id": "b3974481422722d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e7dda38df1827b7": {
+   "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMWY0ay05NXdLMExIQ1JJclRQdkg0TXppZFNQYTZrR2hBMUZlNWdvTjVGdXhPamJYaDR5TmNwUkd0U0piQWtkTjVGUTVzOTl3ajhqT1hmR1l4RjBBRzJFTWVUX2dtTkhmU3AxNEg5THc4SjJmUzJfQWdUR1h3RldxSHdGUzRiZFVIZnNwbzRtUElTOENSMlF0NmlsUGdmUTZxdlhuSmRablgtNU1kNDlRbTlLZlVOREtERUgyQmVtT3FoOEc3VjBPN21WVXpGcjdsdXV1UFdsaVVtOWg3MDhZdGNqQ0E?oc=5",
+   "summary": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move 24/7 Wall St.",
+   "published": 1797258780,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797263464,
+   "id": "6e7dda38df1827b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
