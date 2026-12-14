@@ -1,26 +1,5 @@
 {
  "articles": {
-  "e1fbf1bc3ed9fac1": {
-   "title": "Bitcoin Cryptography Upgrade: Adam Back Favors SHRINCS Plus a Curve - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa212WllnRTJQSVBfOWZBcXRrUV96a0IzMVhZZDk2T3Q3Z0t3S3hiS01zRnFqejlDRnVRNEUyTWVpZzZ1N1oxWjlCYzRZc0hFaUdaNll0RlpwZ0cxOEVCTW9zY1pRUDJ3NnAwTDEydGJDY25xR1J0OUxnLUtkcTQ0S1lEeUZMcG1T?oc=5",
-   "summary": "Bitcoin Cryptography Upgrade: Adam Back Favors SHRINCS Plus a Curve CoinGabbar",
-   "published": 1797067500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797068451,
-   "id": "e1fbf1bc3ed9fac1",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5c2b0d65ce530d9f": {
    "title": "Babylon Bitcoin Staking Sunset Looms: What Did a Huge BTC Move Reveal? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3UwcFhjRTlRYklXQXRnN1FFaVR1NkhTbVZWeGJMRnBBUkkyLXNyZ1pyNXJBU2o0ZlpyeTI1QTIwS25nNnJiNGFPcTg4UTlaLWE5WmUwUnhHOW9jR01SOHdHYnlOYlBUbE5lSVVLSjhFMEp1ZFFrb3FrSHpHOTJtNnh4cFBsXzFrbDRtRnpSdlVzZkZDb2c?oc=5",
@@ -37,23 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f204a9d23143e33": {
-   "title": "David Sacks Accuses Anthropic CEO of Regulatory Capture in Washington - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HSkN0bHd5d2NSU0FVMXBqM0ZJMjQ1OFVQVzlFMmhaUmJRTmdhX2pmcnE5bi0yLXpxWnFXODFnemNQb05XcjlINE5aVjYzLXp3TGZZNGNQUHdXUUU?oc=5",
-   "summary": "David Sacks Accuses Anthropic CEO of Regulatory Capture in Washington www.tokenpost.com",
-   "published": 1797067683,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797069686,
-   "id": "3f204a9d23143e33",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -199,25 +161,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b3e8adf6d1a6f5b1": {
-   "title": "Gemini AI Sees DOGE Ending 2027 Near $0.033 if Bears Stay, Yet Calls It the Most Resilient - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3RLVndUVXBvODBZaVVyQ0lNSHBjYmJqZHNJQ2JOOFFYVjRoYjJOLTQxTGtMN3U5YjhoZ2NrekgxYk1wQUVIQ1VuaFB1Tl8yRDlIaDdQQ0J3SFZqUnVNWE1FN0doVTlQdUs3WjlWQW9CbEVpVlh0WlpoanROYk9XUVBTMGRfS1FNZ1AwUzdnN3FGTE1UMG9qSUNXZFNSTGJoR3FyLTFwNE9zem1ySkxnblB3WHVCVmZOTUFfV3ZoZw?oc=5",
-   "summary": "Gemini AI Sees DOGE Ending 2027 Near $0.033 if Bears Stay, Yet Calls It the Most Resilient CryptoDaily",
-   "published": 1797067800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797070859,
-   "id": "b3e8adf6d1a6f5b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "52c5b2f70c944c50": {
    "title": "Monero FCMP Upgrade: What Changes With the March 2027 Target? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck0zUFNZWlV3TlVHTXNOdjdlclY5QXdGdjNybzdtTFUxM01BdE1oOGtJNnRXN2tEY0RTbFgyeFNsN3FMS2M4b1dpOENQVFZlUGE5azNfMUt5M0J0a1pkSk9BVUZVUzBVNVFub0E0RnlMclJpSmdZR3o5MkxyWjVqUQ?oc=5",
@@ -231,23 +174,6 @@
    "words": [
     "upgrade"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7c86ce8e5de89ef": {
-   "title": "Broadcom: A Dividend Growth Machine Coming For Nvidia - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVU0eXRDZFBpQmhSU2kySGd4dktQdnBhY0tDQ01PMzJqSjhlOUg2YXFob3JKSkpxVE5JR3psZGFWejZZc3R1WndlcUQ5NlJacFhsVjI4cVlQaG9DTHM5V3NxV2o5Tl9pQkJNajhuV1phaThlMzhZRnBlS0Q4TlhwVUVYak9PemEyMlQyZXpBdkQtZ2tKWmc?oc=5",
-   "summary": "Broadcom: A Dividend Growth Machine Coming For Nvidia Seeking Alpha",
-   "published": 1797067328,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797070859,
-   "id": "d7c86ce8e5de89ef",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -405,26 +331,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "374f9bdbaa23f245": {
-   "title": "Altcoin Rebound Offers Little Comfort as Liquidity Shrinks, Raising Risk of Further Losses: Kang Min-seung’s Altcoin Now - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aVWExMXlFWWZrS0NGcnZNVzRwcERBVzBxV3I5cjlCZFM2aEl2cjhwZ3ZqSkZSejRiM3BkZkh6cEJmMS1SeTNJNmdNeE13dUVsLVhkbA?oc=5",
-   "summary": "Altcoin Rebound Offers Little Comfort as Liquidity Shrinks, Raising Risk of Further Losses: Kang Min-seung’s Altcoin Now bloomingbit",
-   "published": 1797067832,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797072060,
-   "id": "374f9bdbaa23f245",
-   "score": 0.221,
-   "words": [
-    "losses",
-    "rebound"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "143127355b82b536": {
    "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027? - The Motley Fool",
@@ -4712,23 +4618,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fa0438accad55a9d": {
-   "title": "Is UiPath Stock a Buy for 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY1VqNFQySERTYlFQNzlxeGhrYWpvS19selVuZ1BZUlRSLXdiTDFTOG9RakNydm95Q0lNUXJKVzczT2R1Q0ZYMmJibklFWUNJYlE5bGQ2UDRNLUktWG1XNjduUEZ5RWhwMDR0dS1qeGpLdUZ3UjQtSG5sQjMzY2dsTnMwR0ZuTFZoSF9MNE9NUQ?oc=5",
-   "summary": "Is UiPath Stock a Buy for 2027? Yahoo Finance",
-   "published": 1797067682,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797090065,
-   "id": "fa0438accad55a9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "96ec202e4f37c948": {
    "title": "Fed Signals Two More Rises as US Builders Warn of a ‘Policy Mistake’ - Wood Central",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XcmE1TEYzbUlPZ2tUTkIxUFdGMWNyUERfcXRqSmJqTTJYWGNGTWE0aFdTeXRGeWR2QUI1R01lbHZNZ2dCT3QtQWhNOFdKLU1BM2VrR3hwMFVaOVRidko0Xzhn?oc=5",
@@ -6974,23 +6863,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "415c97d3a74e8644": {
-   "title": "David Sacks claims Anthropic's Dario Amodei has achieved regulatory capture of Washington - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14N01oanc5aWFSanFvMUROSjVWOWJsbGMxSkpUek9Cd2NfNU9lbWFIMGpNdE5OZ3BVXy03d0x5Smw3M3Q0RnJXVnFoMy1hUzlVa3pKclQzMjdZcDBQSXVKc2R2d3FIQ1dFU0FqbXg0cXRQNkRSUnFLN1NNRQ?oc=5",
-   "summary": "David Sacks claims Anthropic's Dario Amodei has achieved regulatory capture of Washington Crypto Briefing",
-   "published": 1797067448,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797097863,
-   "id": "415c97d3a74e8644",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -9804,25 +9676,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 37
-  },
-  "20d6b01c820f67ea": {
-   "title": "Live Ripple USD Price Today: RLUSD to USD, Market Cap & Charts - CryptoDaily",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aTFkxWWw2Ynk5RF9Hd2JPRjUtQWxRTU9henNpX1ZzT0ZKT25vWk4teC1oYXFFZFFuOU4xSTlTTEVwQU9IOVBkdWRtUWRMVlBPWi1nNQ?oc=5",
-   "summary": "Live Ripple USD Price Today: RLUSD to USD, Market Cap & Charts CryptoDaily",
-   "published": 1797067667,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797109858,
-   "id": "20d6b01c820f67ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "72c1d94615ccf0f5": {
    "title": "Crypto ETF Developments Captured in Recent Buzz Report - Coinfomania",
@@ -17592,23 +17445,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c80f60f8b3dfa82": {
-   "title": "Coinbase Accelerates Quantum Protection for Crypto Assets - Peradaban.id",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTWmxMTXlyQU1pbjJGeFNNZ0J4MEZ5MUFQc3RsXzZVczMyWEJNOHB0RGQyc3RtMENGVnZQZFd0S1J4emtKMjQ5RXhOdDlHcXJ6a2poNFk2X0pRcXhDUEZUb3g1TGdaOWRxS3c?oc=5",
-   "summary": "Coinbase Accelerates Quantum Protection for Crypto Assets Peradaban.id",
-   "published": 1797067822,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797145861,
-   "id": "8c80f60f8b3dfa82",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -49572,6 +49408,48 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "482a69ad1e07a06b": {
+   "title": "Lido temporarily suspends direct staking on four Ethereum layer-2 networks as mainnet remains unaffected - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSWcwcmhtd1JNMEV1TF9WQXkzSjRLY2ViNm4xaVFxT2lnZkJmVDhCeG01UVVxYUhIc2RTckFVNGNyUlhGbGhKSDhCbUFuQV9vN3hvVHk4UG5na0RvTlBHQ3VzbUUxaklTbko5Ql9TQXFZU1RwR2hPbWNFZ3NBQQ?oc=5",
+   "summary": "Lido temporarily suspends direct staking on four Ethereum layer-2 networks as mainnet remains unaffected Crypto News",
+   "published": 1797240190,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797240673,
+   "id": "482a69ad1e07a06b",
+   "score": -0.809,
+   "words": [
+    "suspends"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d13659a047bedd6c": {
+   "title": "CURSE Solana Launch: 22M Tokens Set for 1,000 Addresses - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xd0NKbGs2NVVFYkhEd2I4a3pmRWVPTmZGMDNranlxMHVWdC05LTB1RFhYeXUzQzdIb3ZzNVczM0Y5a2dVeFk1UVlBQjdUMjgxUDVibm0wM2hWYmFCYUZmTVFUVzRnaVg4?oc=5",
+   "summary": "CURSE Solana Launch: 22M Tokens Set for 1,000 Addresses CoinGabbar",
+   "published": 1797238260,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797240673,
+   "id": "d13659a047bedd6c",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
