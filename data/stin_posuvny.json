@@ -16,15 +16,15 @@
    "risk_usd": 9.88,
    "notional": 943.62,
    "entry_ts": 1797237069,
-   "checked": 1797256900,
+   "checked": 1797257468,
    "reason": "„Hylo exploit drains $9.86 million from Solana protocol - grafa.com“; sentiment SOL −0,34 (15 zpráv za 24 h); trend: cena 57,53 $ pod 50h průměrem 57,69 $; RSI 14: 46",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.5,
-   "last_price": 57.52,
+   "unrealized": -2.96,
+   "last_price": 57.67,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,7 +73,7 @@
    "risk_usd": 43.1,
    "notional": 3936.17,
    "entry_ts": 1797240673,
-   "checked": 1797256900,
+   "checked": 1797257468,
    "reason": "„Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls“; sentiment LINK −0,09 (3 zpráv za 24 h); trend: cena 7,200 $ pod 50h průměrem 7,239 $; RSI 14: 42",
    "quality": 77,
    "trend_ok": true,
@@ -110,6 +110,63 @@
    },
    "base_risk_usd": 43.1,
    "orig": "papir_graf:63"
+  },
+  {
+   "id": 125,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 39.97,
+   "sl": 39.49739483087691,
+   "sl_initial": 39.49739483087691,
+   "tp1": 40.67890775368464,
+   "tp2": 40.91521033824619,
+   "tp": 40.91521033824619,
+   "qty": 37.4022911851845,
+   "qty_open": 37.4022911851845,
+   "risk_usd": 19.76,
+   "notional": 1494.97,
+   "entry_ts": 1797257468,
+   "checked": 1797257468,
+   "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,97 $ nad 50h průměrem 39,79 $; RSI 14: 59",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.05,
+   "last_price": 39.97,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
+   "fees": 0.747485,
+   "slippage": 0.298994,
+   "funding": 0.0,
+   "funding_ts": 1797257468,
+   "trailing": true,
+   "atr": 0.3150701127487302,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.76,
+   "orig": "papir:68"
   }
  ],
  "closed": [
@@ -8880,9 +8937,13 @@
   [
    1797253854,
    2115.18
+  ],
+  [
+   1797257468,
+   2111.67
   ]
  ],
- "next_id": 125,
+ "next_id": 126,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
