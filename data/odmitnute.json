@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 903.35,
    "entry_ts": 1797233477,
-   "checked": 1797267059,
+   "checked": 1797267566,
    "reason": "„Hylo exploit drains $9.86 million from Solana protocol - grafa.com“; sentiment SOL −0,34 (15 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 57,70 $; RSI 14: 50",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "205",
    "tp1_hit": true,
    "partial_pnl": 6.29,
-   "unrealized": 13.36,
-   "last_price": 56.66,
+   "unrealized": 9.37,
+   "last_price": 57.17,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -59,122 +59,6 @@
    "source": "neplatny",
    "reject_reason": "cena je nad 50h průměrem, skóre kvality 46 < 60",
    "tp1_ts": 1797266940
-  },
-  {
-   "id": 208,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 39.87,
-   "sl": 39.39205118051716,
-   "sl_initial": 39.39205118051716,
-   "tp1": 40.586923229224254,
-   "tp2": 40.82589763896568,
-   "tp": 40.82589763896568,
-   "qty": 72.36720242502751,
-   "qty_open": 72.36720242502751,
-   "risk_usd": 38.6,
-   "notional": 2885.28,
-   "entry_ts": 1797263464,
-   "checked": 1797267059,
-   "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,86 $ nad 50h průměrem 39,77 $; RSI 14: 56",
-   "quality": 77,
-   "trend_ok": true,
-   "suggestion_id": "219",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -33.2,
-   "last_price": 39.44,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
-   "fees": 1.44264,
-   "slippage": 0.577056,
-   "funding": 0.067012,
-   "funding_ts": 1797264000,
-   "trailing": false,
-   "atr": 0.31863254632189253,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.8 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "cena je pod 50h průměrem"
-  },
-  {
-   "id": 209,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.768223,
-   "sl": 0.774613751880438,
-   "sl_initial": 0.774613751880438,
-   "tp1": 0.758636872179343,
-   "tp2": 0.7554414962391239,
-   "tp": 0.7554414962391239,
-   "qty": 1291.8068479978074,
-   "qty_open": 1291.8068479978074,
-   "risk_usd": 9.65,
-   "notional": 992.4,
-   "entry_ts": 1797250864,
-   "checked": 1797250864,
-   "reason": "„Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato“; sentiment XRP −0,02 (29 zpráv za 24 h); trend: cena 0,7682 $ pod 50h průměrem 0,7826 $; RSI 14: 30",
-   "quality": 62,
-   "trend_ok": true,
-   "suggestion_id": "213",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.69,
-   "last_price": 0.768223,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato",
-   "fees": 0.496198,
-   "slippage": 0.198479,
-   "funding": 0.0,
-   "funding_ts": 1797250864,
-   "trailing": false,
-   "atr": 0.004260501253625337,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.1 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "RSI 26 je přeprodané"
   }
  ],
  "closed": [
@@ -13256,6 +13140,134 @@
    "gross_pnl": 56.58,
    "pnl": 50.33,
    "r": 1.3
+  },
+  {
+   "id": 208,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 39.87,
+   "sl": 39.39205118051716,
+   "sl_initial": 39.39205118051716,
+   "tp1": 40.586923229224254,
+   "tp2": 40.82589763896568,
+   "tp": 40.82589763896568,
+   "qty": 72.36720242502751,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 2885.28,
+   "entry_ts": 1797263464,
+   "checked": 1797267059,
+   "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,86 $ nad 50h průměrem 39,77 $; RSI 14: 56",
+   "quality": 77,
+   "trend_ok": true,
+   "suggestion_id": "219",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 39.44,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
+   "fees": 2.867986,
+   "slippage": 1.147195,
+   "funding": 0.067012,
+   "funding_ts": 1797264000,
+   "trailing": false,
+   "atr": 0.31863254632189253,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.8 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem",
+   "exit": 39.39205118051716,
+   "exit_ts": 1797267360,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -34.59,
+   "pnl": -38.67,
+   "r": -1.0
+  },
+  {
+   "id": 209,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.768223,
+   "sl": 0.774613751880438,
+   "sl_initial": 0.774613751880438,
+   "tp1": 0.758636872179343,
+   "tp2": 0.7554414962391239,
+   "tp": 0.7554414962391239,
+   "qty": 1291.8068479978074,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 992.4,
+   "entry_ts": 1797250864,
+   "checked": 1797250864,
+   "reason": "„Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato“; sentiment XRP −0,02 (29 zpráv za 24 h); trend: cena 0,7682 $ pod 50h průměrem 0,7826 $; RSI 14: 30",
+   "quality": 62,
+   "trend_ok": true,
+   "suggestion_id": "213",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.768223,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato",
+   "fees": 0.996524,
+   "slippage": 0.398609,
+   "funding": 0.0,
+   "funding_ts": 1797250864,
+   "trailing": false,
+   "atr": 0.004260501253625337,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 26 je přeprodané",
+   "exit": 0.774613751880438,
+   "exit_ts": 1797251400,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.26,
+   "pnl": -9.66,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -14509,14 +14521,14 @@
   ],
   [
    1797265269,
-   1396.22
+   1377.1
   ]
  ],
  "next_id": 210,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797267059,
-  1396.22
+  1797267566,
+  1377.1
  ]
 }
