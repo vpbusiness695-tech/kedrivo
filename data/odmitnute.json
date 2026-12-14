@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 903.35,
    "entry_ts": 1797233477,
-   "checked": 1797270065,
+   "checked": 1797270666,
    "reason": "„Hylo exploit drains $9.86 million from Solana protocol - grafa.com“; sentiment SOL −0,34 (15 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 57,70 $; RSI 14: 50",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "205",
    "tp1_hit": true,
    "partial_pnl": 6.29,
-   "unrealized": 10.07,
-   "last_price": 57.08,
+   "unrealized": 11.48,
+   "last_price": 56.9,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -59,6 +59,122 @@
    "source": "neplatny",
    "reject_reason": "cena je nad 50h průměrem, skóre kvality 46 < 60",
    "tp1_ts": 1797266940
+  },
+  {
+   "id": 210,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 39.85,
+   "sl": 39.32444140781349,
+   "sl_initial": 39.32444140781349,
+   "tp1": 40.63833788827977,
+   "tp2": 40.90111718437303,
+   "tp": 40.90111718437303,
+   "qty": 66.44454785181011,
+   "qty_open": 66.44454785181011,
+   "risk_usd": 38.6,
+   "notional": 2647.82,
+   "entry_ts": 1797270065,
+   "checked": 1797270065,
+   "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,85 $ nad 50h průměrem 39,77 $; RSI 14: 55",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": "220",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.85,
+   "last_price": 39.85,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
+   "fees": 1.323908,
+   "slippage": 0.529563,
+   "funding": 0.0,
+   "funding_ts": 1797270065,
+   "trailing": false,
+   "atr": 0.35037239479100807,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem"
+  },
+  {
+   "id": 211,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.767102,
+   "sl": 0.7738427398836878,
+   "sl_initial": 0.7738427398836878,
+   "tp1": 0.7569908901744683,
+   "tp2": 0.7536205202326244,
+   "tp": 0.7536205202326244,
+   "qty": 2468.4115192905933,
+   "qty_open": 2468.4115192905933,
+   "risk_usd": 19.3,
+   "notional": 1893.52,
+   "entry_ts": 1797270065,
+   "checked": 1797270065,
+   "reason": "„Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato“; sentiment XRP +0,05 (30 zpráv za 24 h); trend: cena 0,7671 $ pod 50h průměrem 0,7820 $; RSI 14: 30",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": "221",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.33,
+   "last_price": 0.767102,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato",
+   "fees": 0.946762,
+   "slippage": 0.378705,
+   "funding": 0.0,
+   "funding_ts": 1797270065,
+   "trailing": false,
+   "atr": 0.004493826589125199,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 26 je přeprodané"
   }
  ],
  "closed": [
@@ -14525,14 +14641,14 @@
   ],
   [
    1797268869,
-   1377.8
+   1379.21
   ]
  ],
- "next_id": 210,
+ "next_id": 212,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797270065,
-  1377.8
+  1797270666,
+  1379.21
  ]
 }
