@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1433.08,
    "entry_ts": 1797207659,
-   "checked": 1797207659,
+   "checked": 1797208870,
    "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "188",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.0,
-   "last_price": 40.07,
+   "unrealized": -2.43,
+   "last_price": 40.03,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,122 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "cena je pod 50h průměrem"
+  },
+  {
+   "id": 180,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.04823774,
+   "sl": 0.04785048701398754,
+   "sl_initial": 0.04785048701398754,
+   "tp1": 0.0488186194790187,
+   "tp2": 0.049012245972024936,
+   "tp": 0.049012245972024936,
+   "qty": 42466.169064111506,
+   "qty_open": 42466.169064111506,
+   "risk_usd": 19.3,
+   "notional": 2048.47,
+   "entry_ts": 1797208285,
+   "checked": 1797208285,
+   "reason": "„Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni“; sentiment DOGE +0,48 (5 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0481 $; RSI 14: 57",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "190",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.43,
+   "last_price": 0.04823774,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni",
+   "fees": 1.024236,
+   "slippage": 0.409694,
+   "funding": 0.0,
+   "funding_ts": 1797208285,
+   "trailing": false,
+   "atr": 0.0002581686573416444,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem"
+  },
+  {
+   "id": 181,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.124373,
+   "sl": 0.1233905382654344,
+   "sl_initial": 0.1233905382654344,
+   "tp1": 0.1258466926018484,
+   "tp2": 0.1263379234691312,
+   "tp": 0.1263379234691312,
+   "qty": 8349.149262040564,
+   "qty_open": 8349.149262040564,
+   "risk_usd": 9.65,
+   "notional": 1038.41,
+   "entry_ts": 1797208285,
+   "checked": 1797208285,
+   "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,63 (3 zpráv za 24 h); trend: cena 0,1244 $ nad 50h průměrem 0,1242 $; RSI 14: 54",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": "191",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.73,
+   "last_price": 0.124373,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
+   "fees": 0.519204,
+   "slippage": 0.207682,
+   "funding": 0.0,
+   "funding_ts": 1797208285,
+   "trailing": false,
+   "atr": 0.0006549744897103954,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60, jen 3 zpráv za 24 h (plná váha od 5)"
   }
  ],
  "closed": [
@@ -12535,14 +12651,14 @@
   ],
   [
    1797206493,
-   1766.12
+   1763.69
   ]
  ],
- "next_id": 180,
+ "next_id": 182,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797208285,
-  1766.12
+  1797208870,
+  1763.69
  ]
 }

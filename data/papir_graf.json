@@ -16,15 +16,15 @@
    "risk_usd": 22.24,
    "notional": 3415.09,
    "entry_ts": 1797204061,
-   "checked": 1797208285,
+   "checked": 1797208870,
    "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.39,
-   "last_price": 451.06,
+   "unrealized": -4.21,
+   "last_price": 450.64,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -4656,14 +4656,14 @@
   ],
   [
    1797206493,
-   2194.39
+   2197.57
   ]
  ],
  "next_id": 61,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797208285,
-  2194.39
+  1797208870,
+  2197.57
  ]
 }

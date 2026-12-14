@@ -1,48 +1,5 @@
 {
  "articles": {
-  "d1acba9f6e1b75ca": {
-   "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
-   "link": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
-   "summary": "The public Ethereum market offers a benchmark for how quickly fresh borrowing can raise rates for loans backed by wrapped XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797036040,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797036662,
-   "id": "d1acba9f6e1b75ca",
-   "score": 0.291,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a8980bc88af212b7": {
-   "title": "XRP borrowing costs could rise even if demand for new loans stops growing - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlBNa1J0WjlGNFlMWTQ1YTFpMDZvTnhxVTh2dVZvSU1jM2FXN1RhWkpocnFBTC1EQktWR3BmMTctSUx0VENDTnEyNXpIdUZSM2IzSktLTWp0MUpDLXNmU1FzTXlJX2dMVldoVWRNaXNoMjRFenkyd01HeVFhcmp3dzBoRHBxQjUzTENic3c2MTlWcmV0cnB6eU5QYkdhbk0?oc=5",
-   "summary": "XRP borrowing costs could rise even if demand for new loans stops growing CryptoSlate",
-   "published": 1797036000,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797036662,
-   "id": "a8980bc88af212b7",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "11383f80280304a0": {
    "title": "CryptoSlate Identifies 129,583 BTC at Quantum Risk via Bitcoin Cash - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmpvVzZ1aU5XM3d4cnRGcHNJbDNpNEZGZGhjRUhlMjRQUWExYVBUWF9XRXZzeUoyTDUyTnQ3bEJ6TFRmak9xT3ZLcXhOSkp0VDk4QU4tWUZrWmFfaWZGYjFtQ0swM1hHNHNRN0Zxa0ItY0hEbjFkRExhUzN1MVhJdDRvYXJ6WUtwNzgwZGVlbzBEV25keWYzNjFEbm5ERVhvRWlj?oc=5",
@@ -52,25 +9,6 @@
    "kind": "krypto",
    "first_seen": 1797036662,
    "id": "11383f80280304a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6177827d99a6b9f4": {
-   "title": "Gregory Maxwell says Bitcoin migration could be about 20 times slower without a P-521 option - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVTAyS2JUT0tndjc0R0tuNDg3RXVtbXJfWGlEMVBQUkI1WUJwYTAtNWZUd25qQjFjM2RWQ01iSzdvVWl3U0JjdGJ4SElXT0VxNEpNT1Z1cXhPLThuV0s2bTZqQV9SLTVBRGJrSU14aEttcVJoaG54MEd3ak1mTkxQaEtRMzJIZU4yTDgzY0hJSnhfZ2tXeDBpWnlyTGU1T1RUZlQ3NzBWR0I5emJFN0pJblgyU0N2N0ZuOXN3ZW0tUENRLWhzSFVsYXJyR2NwQnVKNlVreHhTcnI0S18tcmV0V0E2M29ZYlhDM2ZZWVZB?oc=5",
-   "summary": "Gregory Maxwell says Bitcoin migration could be about 20 times slower without a P-521 option TradingView",
-   "published": 1797036000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797037854,
-   "id": "6177827d99a6b9f4",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -774,25 +712,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b542ade9976f5b75": {
-   "title": "Tangem Completes First Quantum-Resistant Ethereum Transaction on Mainnet - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGFmalFpeXRmQkhtejBhOE05S2hGVkh0emRrSkdBUklsSGpJcUJzUWtiRDFFeWtKLURLY3V5QTFhLXE1RG9MeEc4bFg5Q21ITm5aWDdXb1FualFYM2JRWVJxY2xEaFRoM0doYjV2RXJCR1hOME43QkwyZVM5enprUFhNZXVPa3hIX1BQcnh0czNPazdQVmxGbU9oby00eEFkSlVHMDVrT29CZw?oc=5",
-   "summary": "Tangem Completes First Quantum-Resistant Ethereum Transaction on Mainnet KuCoin",
-   "published": 1797035918,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797045056,
-   "id": "b542ade9976f5b75",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -3851,25 +3770,6 @@
    "coins": [
     "XRP",
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "297a2e1d223808fc": {
-   "title": "XRP Price Today | Live XRP Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmTTdLUEs2WjdPWkx3M25MUW1tWnd4cmlkNVp3ZW1iczlUQTlvTkE1cjVQWmdhSFNQaVBSQ0ROSTd4YjVtQlhBV0tTamt2V1gw?oc=5",
-   "summary": "XRP Price Today | Live XRP Price, Chart & Market Data Binance",
-   "published": 1797036014,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797064270,
-   "id": "297a2e1d223808fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -9224,25 +9124,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 30
-  },
-  "1134f389db457957": {
-   "title": "Solana vs Sui | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13UmxCcVhvTWJrWERZaEF5ZWI3ak1TSGFCVnBXT1F2V0Fpd2tUaHR1SnNiS00tbkt5M1hMa1RHV2pISGt4MVYtN19iOGlqXzBpSHhRTjlsRExiX0gt?oc=5",
-   "summary": "Solana vs Sui | Blockworks Intel Blockworks",
-   "published": 1797036015,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797083886,
-   "id": "1134f389db457957",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0a77c9a41822b422": {
    "title": "Merkle Price, MERKLE Price, Live Charts, and Marketcap - Coinbase Singapore - Coinbase",
@@ -17117,25 +16998,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0fb0d8da555bed86": {
-   "title": "Fed Hikes Rates - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Fa1hGSXE3anV2UXJocDJielV0Qm5ZMGhBeno1bWpQdGRTX0tUUXViY2pXam1XX2hYaUY0eG9XY1F1SXkyNWpwR0ZELXBVVHZLd0ZxNHQ3WDJzb011RVJWVjE4Zm9JNmJheUFwZExVVQ?oc=5",
-   "summary": "Fed Hikes Rates WSJ",
-   "published": 1797035796,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797109288,
-   "id": "0fb0d8da555bed86",
-   "score": -0.834,
-   "words": [
-    "hikes rates"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fa9c5e3f737ccb93": {
    "title": "Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbHJ0d2RWYXFQc0c0cVRVMU9BNlFLS3p3STZaZUtnN1dvc0xtdFB5d3pRbmQwS1QzX214TjdKWGhabEp6bGlLZFpzYllwLU1Ga3MzT3dHOHZxUFFpZGJ1cURIc29fWXh1eGhzbmEzOGJfTlZGY1N6VjF0ai1BNzNzTFMtLWYzWDA5TmgxWU9yd2NNNzZ4c3NiOGttdVI?oc=5",
@@ -19791,27 +19653,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "03cac183948b9c0d": {
-   "title": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mVVBuV3M0SjFLRGN4cWNoOTNoTFF2Nmd3RHpWTkVVYmFwZmc1ak1ZR3FtdUZvR2toXzNsa0tBeWw1OTQxVS1NeXA3bVlwN1JnNWY1Y1g2bXdWQQ?oc=5",
-   "summary": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside Cryptonews.net",
-   "published": 1797035668,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797119459,
-   "id": "03cac183948b9c0d",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c86f3c003d3d9fd1": {
    "title": "1 BERT to ETH - Pondering Kangaroo to Ethereum Live Exchange Rate - Bleap",
@@ -34712,7 +34553,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "df47a1e9c3840470": {
    "title": "1 UKFLMS to ETH - UK FINANCIAL MOONSHOT TOKEN to Ethereum Live Exchange Rate - Bleap",
@@ -35594,7 +35435,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1555d8e2b23f1cc8": {
    "title": "No Time To Comply: Crypto’s Licence To Evade? - Legal 500",
@@ -37801,7 +37642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3255f9303a7745c5": {
    "title": "Spot Bitcoin ETFs keep most of their inflows despite a roughly 60% price drop - Crypto Briefing",
@@ -38161,7 +38002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "513c127759d07fed": {
    "title": "Bybit Leans into UAE Rule Changes as It Opens Abu Dhabi Office - Briefs Finance",
@@ -38290,7 +38131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "587b00a00798756c": {
    "title": "ETH price range on Dec 13, 2026 at 12pm EST Prediction Market - Robinhood",
@@ -39069,7 +38910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f7c42573ea8baeef": {
    "title": "Buterin Proposes Opt-In Two-Day Reversal Window For Ethereum Transfers - OneBullEx",
@@ -39562,7 +39403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "89b8d06ebf67b4a9": {
    "title": "1 BLAH to ETH - blah goat to Ethereum Live Exchange Rate - Bleap",
@@ -42309,7 +42150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e45c03c3eaee5c11": {
    "title": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore - TIKR.com",
@@ -44763,7 +44604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "89cd68b364818890": {
    "title": "1 BEATMAS to ETH - HeartBeat Christmas to Ethereum Live Exchange Rate - Bleap",
@@ -44896,7 +44737,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5ff56327db93dc12": {
    "title": "Bitcoin Price Could Hit $30Ks — Anthony Scaramucci - CoinMarketCap",
@@ -45179,7 +45020,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1990761dbbffb8d9": {
    "title": "Vitalik Buterin says he will not sell even if AI breaks Ethereum and wipes out 90 percent of his net worth - 디지털투데이",
@@ -45331,7 +45172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "6949926342d4193d": {
    "title": "1 BURNBALL to BNB - BURNBALL to Binance Coin Live Exchange Rate - Bleap",
@@ -45350,7 +45191,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "3331491d4becae02": {
    "title": "1 CRM to BNB - CreamCoin to Binance Coin Live Exchange Rate - Bleap",
@@ -45369,7 +45210,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "7fb694b1da64c93e": {
    "title": "1 BANKLESS to BNB - Bankless Coin to Binance Coin Live Exchange Rate - Bleap",
@@ -45388,7 +45229,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e6a6e4d5b0f064af": {
    "title": "1 PIXIU to BNB - PIXIU to Binance Coin Live Exchange Rate - Bleap",
@@ -45564,6 +45405,135 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05f67e419f47be7c": {
+   "title": "1 DOJI to ETH - The Onchain Jesus to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zYjl3aC1iNk5nRGZWVm5kTnJ3SURlZDJ5a3FsTXBqTjlFaTd0UXZuWWxrR2I0eXpHeEExQmtqZUt6Smp0cWFEZFAtMnFEcTJ1ZTdsZ0RLZWI0VmRYcHhMb2FVRjVxci1fTVlxaQ?oc=5",
+   "summary": "1 DOJI to ETH - The Onchain Jesus to Ethereum Live Exchange Rate Bleap",
+   "published": 1797204493,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797208870,
+   "id": "05f67e419f47be7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b2d6a7d8b53267a": {
+   "title": "1 SUNNY to ETH - The \"Investor\" to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TZVE5YzZUelBlbHBnaDJFOFYzcUR3WmJsaVAxQ2JsWTBuVzJPbGx3eFZ6Y2x1dl9feFcwWWlQRGNDNzhiWXJPMG9JcnhOODlyNmsxcG9XLXRTcG9BQkV5WjVENllfZw?oc=5",
+   "summary": "1 SUNNY to ETH - The \"Investor\" to Ethereum Live Exchange Rate Bleap",
+   "published": 1797204004,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797208870,
+   "id": "0b2d6a7d8b53267a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6600b35e1b5d0b9a": {
+   "title": "1 RETURN to ETH - Return to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKdkhwd1FPLU0ycXU5aXpDM1AxMHRQM21jSzVmQ2hGNWwzbE95SFdBajJ1cTdjajZRUlhlTVk0eFNtZ09UaUxsYkNzTW1uc2lrZThkRmlPb2NKUkt2VHc?oc=5",
+   "summary": "1 RETURN to ETH - Return to Ethereum Live Exchange Rate Bleap",
+   "published": 1797178938,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797208870,
+   "id": "6600b35e1b5d0b9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "0dc6d85d6b35a125": {
+   "title": "Bitcoin ends 9-week losing streak with nearly 3% gain - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4X0VMOVJRMlNoZWN3aUNsS294UGRsR2Ric1hQT2xGYmU1RThieFRKZDk3d194QXZhYUZHQlY5bkJWUDJuYXRjWS1FSTA5dmVEYmF2VGtZTGZGcVduUncwNGpNT2JibzBtcTRXa3lTenhqZw?oc=5",
+   "summary": "Bitcoin ends 9-week losing streak with nearly 3% gain Crypto Briefing",
+   "published": 1797207452,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797208870,
+   "id": "0dc6d85d6b35a125",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "70b96131119d7b51": {
+   "title": "Phantom vs MetaMask | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQQThqOS1GOWhFY3F1OGRQTGoyMWRoTThJdnVMSW5CUk9zd0tER3BYQi04T2w5YWUwSlNxakVEZ2N0YUdyQTZlNzY1bXpvaU8wWmY2WmMzSVlaMzN2Y2REOFhxTGxJY2lTbGVXcGhn?oc=5",
+   "summary": "Phantom vs MetaMask | Blockworks Intel Blockworks",
+   "published": 1797122962,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797208870,
+   "id": "70b96131119d7b51",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c66bf959efb2e45": {
+   "title": "Bitcoin’s Million-Block Countdown Begins With the 2028 Halving in Sight - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjdZTE52dE1mRE9neXUta0JBSWVmM3dYSGxXSzREZjFvV3lydS1YMUM0RjdLdXNCajh0VnpkR182TTlCcE1ZS0FtZ1VId3FzYldtU3JqcjJzLXU2ZFB5VkZJVzI2Xzh6Ymlab1FDckdPcjQ0Vm9JV2R2d1IyLUplbEtwOGZlVmdvbE1kN0Jjc25aNEltRmM1TE12ajZRd2hsVkxKZHFIVEM?oc=5",
+   "summary": "Bitcoin’s Million-Block Countdown Begins With the 2028 Halving in Sight Bitcoin News",
+   "published": 1797197400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797208870,
+   "id": "5c66bf959efb2e45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfcd09be8bae7947": {
+   "title": "Dollar-Yen Hovers in 161 Range as BOJ Meeting, Fed Rate-Hike Bets Pull in Opposite Directions - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BS0c1UzVMazhubWxTeTVjUHlTMTliZVJGSC1jNHBEMDFxYmREQVFOVUlaRlpnekY3eDlncjNpeUFzNFdfR2RDa2MwWUpzd1hIT0FvbFo3bWpROW9BN2dYY01wakM3M2V4by10aW9iTHhvaXA5SGc?oc=5",
+   "summary": "Dollar-Yen Hovers in 161 Range as BOJ Meeting, Fed Rate-Hike Bets Pull in Opposite Directions BigGo Finance",
+   "published": 1797207900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797208870,
+   "id": "cfcd09be8bae7947",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
