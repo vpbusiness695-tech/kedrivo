@@ -1,86 +1,5 @@
 {
  "articles": {
-  "497fe6b7645c00dc": {
-   "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
-   "link": "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/",
-   "summary": "BITH is eligible for Sunday evening trading on Cboe EDGX, while its 3x futures benchmark target runs through Monday’s scheduled 4 p.m. ET valuation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797091232,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797091283,
-   "id": "497fe6b7645c00dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "380671af6c272494": {
-   "title": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzYxTWtrRzJUOEpPcjEycExCeEFSdnhfVnBLS0dlZ284S20xNG5lZHVkMGtrdmFuMFNCV09iM2t6VGVyUURGZWE4WE1UbU1DN09SOGhPYzE4dGlzSlM4bkVLTkNzR2duTFRqWkxfamhHZzlRRFlzZjd0YVFmNVNxclY3Yk9MQ195c0Roa09UWDdzUmNCb3FkVHBkSEM5T0FWRTlUNXNjTTdTemNRZHRhQ1FnYlpjazZHeVFQLUkwc2RKR3B6Y2c?oc=5",
-   "summary": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive FXEmpire",
-   "published": 1797090846,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797091283,
-   "id": "380671af6c272494",
-   "score": 0.96,
-   "words": [
-    "inflows",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "5c395d501b359d6c": {
-   "title": "Triple-Leveraged Bitcoin ETF Drops 16.5% on Debut - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUV9UTGlKN3RsVHRPNkhLR2FJU3RnWE11blN1YnI4SFpPVWRzR19lNWRMZFNaWm9rUXN6SWFDYXFMNVEzLWZHZG9KMUQyZWNjTnQ3UUowZmFHdjI5RVpNaTBPRDRYYWh1aGxnbzFkRWE5OXJaTGxnRk5MVGt4OVlmTHhR?oc=5",
-   "summary": "Triple-Leveraged Bitcoin ETF Drops 16.5% on Debut Briefs Finance",
-   "published": 1797090720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797091283,
-   "id": "5c395d501b359d6c",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "19f547c38689d78b": {
-   "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0l4ZkoxVllxc3dKcDJtS1FVWDV4T1FsekNEYmZzalNsM3pHNjdORUctWUJMdk5wQncteGNreWNhdDYwZzN5VFJZWmNGNVVNTVVSbTdHbndmUnR2d1h2NEd3clhGejNzbnVMMS1nbXBOeGxTN1VtOTFHNjZ5QVpCVkRXeXo?oc=5",
-   "summary": "Why one day lasts 72 hours for the new 3x Bitcoin ETF CryptoSlate",
-   "published": 1797091232,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797091858,
-   "id": "19f547c38689d78b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "58f9b7e121070df1": {
    "title": "XRP price at Dec 12, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNREdfazh0MnV6TFRoOFRfOUlFZXpyN09YazlwY2x1RkwzMU0tc1JZV0tZVEt1RFlsOUc3Yi1iYjRRMExTM1FNNGtselkzWlRKcFI1djUwVXpUbHhhZXFlLWptd3p1anJvbnVERVhUWG8teTVyaWNMQ2R0TUR5SzRHUGVEY3owU3lYdlZzemZ0UXlqQlhVVDV6VlVwRUw2M3JibVRMWGx4VXZiY1I4YVVN?oc=5",
@@ -99,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
-  },
-  "32a0017e2fa4cce4": {
-   "title": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSU5uZURCQzBwMEJCQlRnY3UwSWN0VWtTVTV6LVBVLW5CRmdLdVlLUEFVbjE4V291MHFnaWltdWNTTnhGeUxfaUkyLV9Sc3RULVNZVWhCVW40V1BDYzlGaHplWlptRW5VRi1NaEVjOWU4eGFBcm1pM21MN2F2WUJJaEt0NXMyaGlqbjFqVXIyTFlYeUlFeHh0TWNjVQ?oc=5",
-   "summary": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal Yahoo Finance",
-   "published": 1797090705,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797091858,
-   "id": "32a0017e2fa4cce4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "96e3d7f792770e12": {
    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
@@ -592,25 +494,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "614cc768f1216847": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUk91aUw4dTlQaEJHVG5uYVVDTXNEMnlGeTRYR0MzcDVJV0xqenpTcXQ2WXc4SlI4aDlpQmFFN19RS09PcmU5eDEtSl9KWmJBSGxfVTRxTEVXTjFBZEp6WVBYNGg2TExRTnRXeG5GTDlBNFpQRi11OG1ld2NVRy1qa1pUaVBxYVBoVWlxR0JXMHZtZE1tQXZzZWg4aEhfVFZqcDI4X0FaSW5FYmVjYkpic2gxTmZZV1BIcFc3ck9jV2ZEby05TlNacERPemhhVzJvNlppUjBJYW5haXZFdXkzVlVHeVRRU3lWbDdZS09qMm5WT0xPdDFqMkVGYWJrRTB1OVdMREVvbi1qYUVLb09kSHFrYVpRbUVEazdEVllxc1VMQQ?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1797090926,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797095468,
-   "id": "614cc768f1216847",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "30b6bb65f69cd399": {
    "title": "XRP price at Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVExOWGRtMXlHVkpVUUs0UXU4c1BCLThmcUlwR3JHaVJLcU04Ni1JYWpDLUdOdUE1Rkc4Y2RNRGlLRnlmSlVNY3RkVHV2b1dDcE9ZQlM1Yzl5eV9oTHY1NWhuYnhHQjMwT0xyNzI1dVZBQ1JhdXFhc0NDZ1hCbThNN3BoR3FZUFRkeVZrSTA4eUsyeXlUQ1YzZkk0X041cVA1Nlc0NlZfNTloSDVLWlE?oc=5",
@@ -629,25 +512,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 44
-  },
-  "e7a3302ddd26bb2d": {
-   "title": "Should I DUMP My XRP Or Buy More?! @JakeClaver - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jam5xMzlIYmdQck5ZaUVhejlEc3EyQnhWMm9WYjBKY1ZUeUFHamZ1bEFNQ1dVNjBiNmkw?oc=5",
-   "summary": "Should I DUMP My XRP Or Buy More?! @JakeClaver Howl.Link",
-   "published": 1797091206,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797095468,
-   "id": "e7a3302ddd26bb2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c81c40ecd1d5b5b9": {
    "title": "Hoskinson Says IOG Will Disclose Its Stakes. Cardano’s Treasury Vote Still Cannot See Them. - Howl.Link",
@@ -3365,28 +3229,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8caab29dee18fd9f": {
-   "title": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1hSRThpZUFrQjFNeXVRT0lEbGJERFpJOVJaVFBIdk5OVmlBd01RWE9NNEtTQkhCQVlfS2sweUkxdlpzLVpHQUNKR1hZcmo1WHlickQ1RzVlU0FIQVhUMENSekVzVHNGX3FMM3NLeHhab3ItSDZZenRkOXlGMHBtTFZyel9LckpJbFBN?oc=5",
-   "summary": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive Yahoo! Finance Canada",
-   "published": 1797090846,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797109858,
-   "id": "8caab29dee18fd9f",
-   "score": 0.96,
-   "words": [
-    "inflows",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
   "6fceb95f0053ac8f": {
    "title": "Gemini Predicts XRP, Cardano and Stellar Prices if Fed Liquidity Improves - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa3hqODJGX1hsQmZxSkVzT0FwMS1VRS1qSlp1VEpaWE5TSm1nSFkyRV9aNEFWalN2eVdjbkJfUlMzblZIcGNxaVl1dnRzZ3Q0RDh1VFY0aFFUeTdSaVcyNEFJNVJvbHhJdjU4Q1djdFluRDIyRGwzeDJuajZrakJlTjRSZmlwSG40OXJmUU9uYXNTc25WcGlRVUkwVWh3bC1FbVA4Zk9SMHNNV1plenY3dHg3aWJLNVZRc2VmQkp4NTRGRUFmSW53TkV1OUt3cW95WUQyRFdneDU5el84QU1yeTNkU0dyX3pXckQ3ZGpJMA?oc=5",
@@ -5505,28 +5347,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "00c80778d8f6a7e5": {
-   "title": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXlkSmJJNzVTSnB1a3FvQmRWQUc3dHhmUEl4dTg2dzIxOEliQnRMb2hGN09tTnpQaU81M0JOSjM1Q1FObnFzTG9YR0czTDAzWGp4UkpRc2VXUmpxZVdKQkQ3S0xSTXhIODZ0NkJvSnVuaHhrcU1sbFBkSDI1dE1IMWpSYTV0dE5GTHNJ?oc=5",
-   "summary": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive Yahoo Finance UK",
-   "published": 1797090846,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797120096,
-   "id": "00c80778d8f6a7e5",
-   "score": 0.96,
-   "words": [
-    "inflows",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
   "00dbc4595f4d1a40": {
    "title": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOQ1ZzelpGeFN4N1FzNWtIOENvN2xqVGJEYXBUbTNXYUQ1OWcyZ1d3QmdfUFRSSl9XTTlmS0RFRl9BVXU5WGJZOTd6M3VaemVuSnNGMkF3cEtTTklJOVdhY1VNbkJiN2NsdFpjd3J6bGxwSHZFRVpmVG4zSlRSNUoyU0tLMjhMalB3MFp1bmgydXRIcjZTSUxDZFhBeXg5b2NlZUZHeWVTd0ZtYU1NSmhnZGM2STFycW1mVnlHSDJPdFd6ekhOUWdWU0lSSHZVTUdjdVlvc2NCS1JaMThBTElwOXFCUXBteDhDWWIzQWp0WTJfdEtISF94NTIyNFpMS3hzQU9qU0laaG0tMUM4WkRDNWtOUWF3S0ZjMmlTUDdvNGNGZE0?oc=5",
@@ -7040,25 +6860,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "36f81be9016353dc": {
-   "title": "Phoenix Surpasses Jupiter in Solana Perpetuals Open Interest - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVpNUVFUbVZnRTl0T1AzbjVUeTl5UWFDOVZZNEFhZXdUYXh4bHdFMXBaXy1nRDA0S050NjVMRzlWMEVMaU4xbjJWQzFYMEkxNW5JcWN5TUhIR3k3N2lsOVpUdHlYSzZKOWhxby1BbUNEOGlXQzlUN0NyU1FUSFNYU1JRMGNaM3NWYjVZMkNKc3V2RXIxdFhXWGxMUFNGaWQyVHdlVVliVnhPVTZEcTBhUW5pd3VDUk5hRVZ0dmFJVDE?oc=5",
-   "summary": "Phoenix Surpasses Jupiter in Solana Perpetuals Open Interest TradingView",
-   "published": 1797090676,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797129069,
-   "id": "36f81be9016353dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a67ea061ac4052f4": {
    "title": "1 BNB to BRUCE - Binance Coin to Yippee Ki‐Yay Live Exchange Rate - Bleap",
@@ -8653,23 +8454,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "89911a2b9948fc99": {
-   "title": "US requires licenses to export quantum technology - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNWZ6MkQ1TlpVeTRmMnRFdTBlQVkta0lMR0RLZG9FelpDdFV1Vm5nWjJUNGNRS2RnWW5UU2ZtZXF4VGRIcmloMmdVa3FIS2dPNlY1amM2OXZEYVEyeC1OeG9SUEl4UGhveGZSNXZBNzRudzdnZXVVdF9LVEhEYm1qVFlIREZjcmZ0Q0ZVckpfbkJkdw?oc=5",
-   "summary": "US requires licenses to export quantum technology Observatorio Blockchain",
-   "published": 1797091200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797139267,
-   "id": "89911a2b9948fc99",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c72b85c68d3b581c": {
    "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance - Cryptonews.net",
@@ -42388,7 +42172,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4663fdc674f72ac3": {
    "title": "Bitcoin ETF single-day outflows surged fivefold, while Ethereum fund flows reversed. - Moomoo",
@@ -57760,6 +57544,64 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9668b6920b2bfa0f": {
+   "title": "Tydro Ranks No. 2 on Aave V3 With $514 Million in Loans",
+   "link": "https://thedefiant.io/news/defi/tydro-ranks-no-2-on-aave-v3-with-514-million-in-loans",
+   "summary": "The Ink lending market’s loan book grew nearly ninefold in a month as USDT0 went from about 16% of outstanding debt to more than 99%.",
+   "published": 1797263491,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797264087,
+   "id": "9668b6920b2bfa0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51b0e542b4311b54": {
+   "title": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JRlRDWDNIWUlKQnYwdHVfYTdsMnE5eTVZQTJCcGxLbFU2ZVFGbHBOWHpmU1J4RThTbGpkR1NpdHRVNHgydGFUc1dWdzEybDNPaFhUZVE3Wm5fbmkzUXRCS09qcjVYMzk4SV9iUUptdGN6QQ?oc=5",
+   "summary": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% Kriptofoni",
+   "published": 1797262800,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797264087,
+   "id": "51b0e542b4311b54",
+   "score": -0.954,
+   "words": [
+    "losses",
+    "plunges"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0bc7086e87c59e8a": {
+   "title": "U.S. Treasurys Edge Higher as Investors Weigh Further Fed Rate Hikes - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPajQ5WGN6dGwzOGVDQ3huZnpfRVFPbF8xWTFlQk5RUGNDZFYtdEUwaWE3UVI2OGY4bEh5eDBaMHNLLTFDa2VWR2tjbjBKMnRTRmlpdHROdVJZb2JfbHkwVEl1RlNXcTRUX1lrT2k2OUhqdHZXdk9Jb1NxVnY4Wmd5eE10VVNqeGFMeWJnOWpOS3Flb0pMYkREdHEyVjRaVUREUWY3ck9JWW11enhlUmctejFsdnM2OFM0bFE0Yko2bjlVQ1Vucm9GRDVB?oc=5",
+   "summary": "U.S. Treasurys Edge Higher as Investors Weigh Further Fed Rate Hikes TradingView",
+   "published": 1797240784,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797264087,
+   "id": "0bc7086e87c59e8a",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 2
