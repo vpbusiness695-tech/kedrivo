@@ -247,6 +247,22 @@
    "direction": "long",
    "ts": 1797214259,
    "trade_id": 62
+  },
+  {
+   "key": "bitcoin struggles to reclaim 48 000 as quantum fears and fed rate hike weigh on sentiment",
+   "title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1797214852,
+   "trade_id": 63
+  },
+  {
+   "key": "binance coin bnb trades below 450 as 24 hour loss remains below 1",
+   "title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
+   "coin": "BNB",
+   "direction": "short",
+   "ts": 1797214852,
+   "trade_id": 64
   }
  ],
  "moje": []

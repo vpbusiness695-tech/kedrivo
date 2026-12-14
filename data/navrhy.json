@@ -1,5 +1,5 @@
 {
- "next_id": 195,
+ "next_id": 197,
  "items": {
   "1": {
    "coin": "SOL",
@@ -21560,36 +21560,40 @@
     "notional_after": 1085.75
    },
    "id": "193",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3528
    ],
    "checked_ts": 1797214259,
    "updated_ts": 1797214259,
-   "text": "🎯 <b>Nový návrh: LINK SHORT 📉</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>7,170 $</b>\nStop-loss: <b>7,223 $</b> (1,5 × ATR)\nCíl 1: <b>7,091 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,065 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 29/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 307,73229 LINK ≈ 2 206,44 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVV4djNZQTkxa1ZWRUJaMk1NcVJSNW9iWUNaU1lPRmVPVW9FYUtxNUIxRVRjamFDcFp1SUJiYm9KYnppMWRZaTlVdFJnbC1Ib2FDMGtvUmx1TGYzMGxjTVFTQnM2a2kxNzl3aWpxTl9IdV9HTW5BU1JNNU9GYXI2dV9IMVJmMTFnQ0UwNk5hZ3JfTmtRbHZRNUw0VHRlaFZQdmFGZnNfMXhKclJKMUFkRDRBUEYtY3RscUVoSmZwNA?oc=5\">Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls - CryptoDaily</a> (Google News: chainlink, −0,54)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNME5MSXVlazBTeWY0S2lIZVVvUVJmV2hjemc3TktSR0lEMnBrVXFfeFpkYl9MZlRnNkttYTc0cWZsWkRxNEVUbGN3Y3lfSHhFNDRXSERISGNjUW5JZ0FRc2tQVUdQcmJ1Z0g4VFZQZ2MwXy1DQTdadUltOHd6SDctREhHQ3RIV2dvT3FxOEZrRnJneXFj?oc=5\">Chainlink traded at $7.25, down 0.26% in 24 hou... - Pluang</a> (Google News: chainlink, −0,22)\n• sentiment LINK −0,44 (2 zpráv za 24 h)\n• trend: cena 7,170 $ pod 50h průměrem 7,222 $ (−0,72 %)\n• RSI 14: 39\n• ATR 14 h: 0,0351 $ (0,49 %)\n• riziko trhu: 🟡 Střední (37/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 7,223 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,222 $.\n⏳ Platí do 05:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 39×, úspěšnost 44 %, průměr +0,07R\n🥈 Druhý nejlepší: BTC short se skóre 66 – RSI 28 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: LINK SHORT 📉</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>7,170 $</b>\nStop-loss: <b>7,223 $</b> (1,5 × ATR)\nCíl 1: <b>7,091 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,065 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 29/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 307,73229 LINK ≈ 2 206,44 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVV4djNZQTkxa1ZWRUJaMk1NcVJSNW9iWUNaU1lPRmVPVW9FYUtxNUIxRVRjamFDcFp1SUJiYm9KYnppMWRZaTlVdFJnbC1Ib2FDMGtvUmx1TGYzMGxjTVFTQnM2a2kxNzl3aWpxTl9IdV9HTW5BU1JNNU9GYXI2dV9IMVJmMTFnQ0UwNk5hZ3JfTmtRbHZRNUw0VHRlaFZQdmFGZnNfMXhKclJKMUFkRDRBUEYtY3RscUVoSmZwNA?oc=5\">Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls - CryptoDaily</a> (Google News: chainlink, −0,54)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNME5MSXVlazBTeWY0S2lIZVVvUVJmV2hjemc3TktSR0lEMnBrVXFfeFpkYl9MZlRnNkttYTc0cWZsWkRxNEVUbGN3Y3lfSHhFNDRXSERISGNjUW5JZ0FRc2tQVUdQcmJ1Z0g4VFZQZ2MwXy1DQTdadUltOHd6SDctREhHQ3RIV2dvT3FxOEZrRnJneXFj?oc=5\">Chainlink traded at $7.25, down 0.26% in 24 hou... - Pluang</a> (Google News: chainlink, −0,22)\n• sentiment LINK −0,44 (2 zpráv za 24 h)\n• trend: cena 7,170 $ pod 50h průměrem 7,222 $ (−0,72 %)\n• RSI 14: 39\n• ATR 14 h: 0,0351 $ (0,49 %)\n• riziko trhu: 🟡 Střední (37/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 7,223 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,222 $.\n⏳ Platí do 05:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 39×, úspěšnost 44 %, průměr +0,07R\n🥈 Druhý nejlepší: BTC short se skóre 66 – RSI 28 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "cena je nad 50h průměrem, skóre kvality 36 < 60, jen 2 zpráv za 24 h (plná váha od 5)",
+   "closed_ts": 1797214852,
+   "tracked": true,
+   "trade_id": 185
   },
   "194": {
    "coin": "ADA",
    "direction": "long",
-   "quality": 76,
+   "quality": 84,
    "components": {
-    "shoda zpráv a trendu": 18.5,
+    "shoda zpráv a trendu": 28.1,
     "síla sentimentu": 27.5,
-    "RSI": 10.0,
+    "RSI": 8.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 28, shoda zpráv a trendu 18",
-   "entry": 0.124629,
-   "sl": 0.12361988870578777,
-   "tp1": 0.12614266694131834,
-   "tp2": 0.12664722258842445,
-   "tp": 0.12664722258842445,
-   "sl_dist": 0.0010091112942122275,
-   "qty": 16317.301830080314,
-   "notional": 2033.6090097810795,
+   "why": "shoda zpráv a trendu 28, síla sentimentu 28",
+   "entry": 0.125182,
+   "sl": 0.12410985543717462,
+   "tp1": 0.12679021684423802,
+   "tp2": 0.12732628912565072,
+   "tp": 0.12732628912565072,
+   "sl_dist": 0.0010721445628253628,
+   "qty": 15482.707756811073,
+   "notional": 1938.1563224131235,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -21597,12 +21601,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ADA +0,30 (5 zpráv za 24 h)",
-    "trend: cena 0,1246 $ nad 50h průměrem 0,1242 $ (+0,34 %)",
-    "RSI 14: 58",
-    "ATR 14 h: 0,0007 $ (0,54 %)",
-    "riziko trhu: 🟡 Střední (36/100)"
+    "trend: cena 0,1252 $ nad 50h průměrem 0,1242 $ (+0,78 %)",
+    "RSI 14: 63",
+    "ATR 14 h: 0,0007 $ (0,57 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
    ],
-   "reason_short": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
+   "reason_short": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1252 $ nad 50h průměrem 0,1242 $; RSI 14: 63",
    "news": [
     {
      "title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
@@ -21619,15 +21623,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1236 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1242 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1241 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1242 $.",
    "ts": 1797214259,
-   "valid_until": 1797221459,
+   "valid_until": 1797222052,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.12420199999999999,
-   "rsi": 57.67524763980347,
+   "sma50": 0.12420908000000001,
+   "rsi": 62.97271878134013,
    "signal_type": "zpravy",
-   "atr": 0.0006727408628081517,
+   "atr": 0.0007147630418835752,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -21635,12 +21639,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 29,
-    "winrate": 34.5,
-    "winrate_low": 21.9,
+    "bucket": "80+",
+    "n": 16,
+    "winrate": 56.2,
+    "winrate_low": 36.5,
     "kelly": null,
-    "why": "zatím neověřeno – 29/50 obchodů",
+    "why": "zatím neověřeno – 16/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -21669,7 +21673,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2033.61
+    "notional_after": 1938.16
    },
    "id": "194",
    "status": "novy",
@@ -21677,8 +21681,228 @@
    "messages": [
     3531
    ],
-   "checked_ts": 1797214259,
-   "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 18\n\nVstup: <b>0,1246 $</b>\nStop-loss: <b>0,1236 $</b> (1,5 × ATR)\nCíl 1: <b>0,1261 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1266 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 29/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 16 317,30183 ADA ≈ 2 033,61 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxPVnRqVFNzSzZWWDRNdlBNdEVvcTRvM3JPYnN3aG1HTXNEdjBUUGtaUFBkYUVXUGJGUGZQdGZlWF94cWZhbUpyRy1aMWI5bThCZ1M2c0t3TE9ldV9rZ20zVjZDSG5URDd4YkkxQXBpWlhXWUVJcncxS0dLVVJkNVZIb1UwZ3JkQUhGeVMyYkplZVctanF6NFdnNEYwellwSXRDb2s4SjBEQVhXSnFWbEtwTnAtdHBqUnFIb1hDRmZQWjd4Vnd5aDEyRVQzYTZrMEs1YXU3alJScGlyeWdMakkxQVBkb0NxZVlQckRFbUdrTF9qUTJ6ck94bTVyem94RHAyb3k5UTN6NVJBb2pjcGZITkU4bDZucmYxemJETEx1TWM5bkVLTWxQMzBNSFlDTzJvN2p2VUo2QlVNQQ?oc=5\">Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Ca</a> (Google News: XRP, +0,81, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmItaWxlcDFrZmRLX2w2Vks0WUt5MzBpTXVVcXRwZDRKQTZGYnJyOUMwODZsV0VJZE9TdlZsU2NuSWhVY2RxaWpRZW56TW9ZTWN3M0lJMnNDR1gwSU5YSkVidXE2aTVma2JlQTlxQVpDUXJBQUU2X3JNNVQ4Z1FyZG5TanVLUEZr?oc=5\">Cardano Price Prediction: ADA Could Rally Nearly 50% if… - CaptainAltcoin</a> (Google News: cardano, +0,78)\n• sentiment ADA +0,30 (5 zpráv za 24 h)\n• trend: cena 0,1246 $ nad 50h průměrem 0,1242 $ (+0,34 %)\n• RSI 14: 58\n• ATR 14 h: 0,0007 $ (0,54 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1236 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1242 $.\n⏳ Platí do 05:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 19×, úspěšnost 37 %, průměr −0,28R\n🥈 Druhý nejlepší: BTC short se skóre 66 – RSI 28 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1797214852,
+   "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 18\n\nVstup: <b>0,1246 $</b>\nStop-loss: <b>0,1236 $</b> (1,5 × ATR)\nCíl 1: <b>0,1261 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1266 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 29/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 16 317,30183 ADA ≈ 2 033,61 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxPVnRqVFNzSzZWWDRNdlBNdEVvcTRvM3JPYnN3aG1HTXNEdjBUUGtaUFBkYUVXUGJGUGZQdGZlWF94cWZhbUpyRy1aMWI5bThCZ1M2c0t3TE9ldV9rZ20zVjZDSG5URDd4YkkxQXBpWlhXWUVJcncxS0dLVVJkNVZIb1UwZ3JkQUhGeVMyYkplZVctanF6NFdnNEYwellwSXRDb2s4SjBEQVhXSnFWbEtwTnAtdHBqUnFIb1hDRmZQWjd4Vnd5aDEyRVQzYTZrMEs1YXU3alJScGlyeWdMakkxQVBkb0NxZVlQckRFbUdrTF9qUTJ6ck94bTVyem94RHAyb3k5UTN6NVJBb2pjcGZITkU4bDZucmYxemJETEx1TWM5bkVLTWxQMzBNSFlDTzJvN2p2VUo2QlVNQQ?oc=5\">Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Ca</a> (Google News: XRP, +0,81, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmItaWxlcDFrZmRLX2w2Vks0WUt5MzBpTXVVcXRwZDRKQTZGYnJyOUMwODZsV0VJZE9TdlZsU2NuSWhVY2RxaWpRZW56TW9ZTWN3M0lJMnNDR1gwSU5YSkVidXE2aTVma2JlQTlxQVpDUXJBQUU2X3JNNVQ4Z1FyZG5TanVLUEZr?oc=5\">Cardano Price Prediction: ADA Could Rally Nearly 50% if… - CaptainAltcoin</a> (Google News: cardano, +0,78)\n• sentiment ADA +0,30 (5 zpráv za 24 h)\n• trend: cena 0,1246 $ nad 50h průměrem 0,1242 $ (+0,34 %)\n• RSI 14: 58\n• ATR 14 h: 0,0007 $ (0,54 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1236 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1242 $.\n⏳ Platí do 05:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 19×, úspěšnost 37 %, průměr −0,28R\n🥈 Druhý nejlepší: BTC short se skóre 66 – RSI 28 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1797214852
+  },
+  "195": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 74,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 16.5,
+    "RSI": 7.8,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 16",
+   "entry": 47493,
+   "sl": 47851.11493365854,
+   "tp1": 46955.827599512195,
+   "tp2": 46776.77013268292,
+   "tp": 46776.77013268292,
+   "sl_dist": 358.1149336585387,
+   "qty": 0.04543070698076247,
+   "notional": 2157.640566637352,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BTC −0,11 (87 zpráv za 24 h)",
+    "trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)",
+    "RSI 14: 36",
+    "ATR 14 h: 238,74 $ (0,50 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
+   ],
+   "reason_short": "„Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment“; sentiment BTC −0,11 (87 zpráv za 24 h); trend: cena 47 493 $ pod 50h průměrem 47 937 $; RSI 14: 36",
+   "news": [
+    {
+     "title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.834,
+     "count": 1
+    },
+    {
+     "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.99,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.",
+   "ts": 1797214852,
+   "valid_until": 1797222052,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 47936.862,
+   "rsi": 36.02633797282309,
+   "signal_type": "zpravy",
+   "atr": 238.74328910569247,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 31,
+    "winrate": 35.5,
+    "winrate_low": 23.0,
+    "kelly": null,
+    "why": "zatím neověřeno – 31/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2157.64
+   },
+   "id": "195",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    3535
+   ],
+   "checked_ts": 1797214852,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "196": {
+   "coin": "BNB",
+   "direction": "short",
+   "quality": 70,
+   "components": {
+    "shoda zpráv a trendu": 29.6,
+    "síla sentimentu": 10.5,
+    "RSI": 9.9,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
+   "entry": 448.77,
+   "sl": 451.62440980460633,
+   "tp1": 444.48838529309046,
+   "tp2": 443.0611803907873,
+   "tp": 443.0611803907873,
+   "sl_dist": 2.854409804606356,
+   "qty": 5.538949736402242,
+   "notional": 2485.714473205234,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BNB −0,30 (3 zpráv za 24 h)",
+    "trend: cena 448,77 $ pod 50h průměrem 451,57 $ (−0,62 %)",
+    "RSI 14: 38",
+    "ATR 14 h: 1,903 $ (0,42 %)",
+    "riziko trhu: 🟡 Střední (35/100)"
+   ],
+   "reason_short": "„Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com“; sentiment BNB −0,30 (3 zpráv za 24 h); trend: cena 448,77 $ pod 50h průměrem 451,57 $; RSI 14: 38",
+   "news": [
+    {
+     "title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQVM3SUVKUTY3dHN0ZndhUlRfQWVIYUl2QlIwWVE5NFhfZmdZS0hOSlZHaVhfSDUtTlM2WFZLSzRrZUR0RFJrQ2F2QVctMFd3N0k5RnhuakVKdw?oc=5",
+     "source": "Google News: BNB",
+     "score": -0.422,
+     "count": 1
+    },
+    {
+     "title": "1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95TnlWWlFRdTZQRDAxMF9pczdMN1dUY2dwdzg2TWxfRzY4OWRzUzZZYjhsRXFCc3cxVHFDM19Ed0FkdGlTSVNWZGNqLW9yWDBnbHMtWFh1NTFncWhQMTRiOHZSeFd1NDc1MFZsVXRha1IzU2M?oc=5",
+     "source": "Google News: BNB",
+     "score": -0.162,
+     "count": 5
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 451,62 $ nebo se hodinová svíčka uzavře nad 50h průměrem 451,57 $.",
+   "ts": 1797214852,
+   "valid_until": 1797222052,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 451.56764000000004,
+   "rsi": 37.9048379924691,
+   "signal_type": "zpravy",
+   "atr": 1.9029398697375708,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 31,
+    "winrate": 35.5,
+    "winrate_low": 23.0,
+    "kelly": null,
+    "why": "zatím neověřeno – 31/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2485.71
+   },
+   "id": "196",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797214852
   }
  }
 }
