@@ -16,7 +16,7 @@
    "risk_usd": 19.3,
    "notional": 1433.08,
    "entry_ts": 1797207659,
-   "checked": 1797213692,
+   "checked": 1797214259,
    "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
@@ -74,7 +74,7 @@
    "risk_usd": 9.65,
    "notional": 1038.41,
    "entry_ts": 1797208285,
-   "checked": 1797213692,
+   "checked": 1797214259,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,63 (3 zpráv za 24 h); trend: cena 0,1244 $ nad 50h průměrem 0,1242 $; RSI 14: 54",
    "quality": 65,
    "trend_ok": true,
@@ -118,64 +118,6 @@
    "reject_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60, jen 3 zpráv za 24 h (plná váha od 5)"
   },
   {
-   "id": 183,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 47388,
-   "sl": 47740.43146701689,
-   "sl_initial": 47740.43146701689,
-   "tp1": 46859.35279947467,
-   "tp2": 46683.13706596622,
-   "tp": 46683.13706596622,
-   "qty": 0.046063283225974,
-   "qty_open": 0.046063283225974,
-   "risk_usd": 19.3,
-   "notional": 2182.85,
-   "entry_ts": 1797204061,
-   "checked": 1797204061,
-   "reason": "„Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment“; sentiment BTC −0,12 (85 zpráv za 24 h); trend: cena 47 388 $ pod 50h průměrem 47 940 $; RSI 14: 32",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": "187",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -1.53,
-   "last_price": 47388,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
-   "fees": 1.091423,
-   "slippage": 0.436569,
-   "funding": 0.0,
-   "funding_ts": 1797204061,
-   "trailing": false,
-   "atr": 234.9543113445919,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "RSI 28 je přeprodané"
-  },
-  {
    "id": 184,
    "coin": "BNB",
    "direction": "short",
@@ -190,15 +132,15 @@
    "risk_usd": 9.65,
    "notional": 1334.93,
    "entry_ts": 1797213066,
-   "checked": 1797213066,
+   "checked": 1797214259,
    "reason": "„Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com“; sentiment BNB −0,31 (3 zpráv za 24 h); trend: cena 448,32 $ pod 50h průměrem 451,55 $; RSI 14: 36",
    "quality": 69,
    "trend_ok": true,
    "suggestion_id": "192",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.93,
-   "last_price": 448.32,
+   "unrealized": 3.35,
+   "last_price": 446.88,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -11644,6 +11586,70 @@
    "gross_pnl": -31.84,
    "pnl": -38.6,
    "r": -1.0
+  },
+  {
+   "id": 183,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 47388,
+   "sl": 47740.43146701689,
+   "sl_initial": 47740.43146701689,
+   "tp1": 46859.35279947467,
+   "tp2": 46683.13706596622,
+   "tp": 46683.13706596622,
+   "qty": 0.046063283225974,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 2182.85,
+   "entry_ts": 1797204061,
+   "checked": 1797204061,
+   "reason": "„Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment“; sentiment BTC −0,12 (85 zpráv za 24 h); trend: cena 47 388 $ pod 50h průměrem 47 940 $; RSI 14: 32",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": "187",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 47388,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
+   "fees": 2.190964,
+   "slippage": 0.876385,
+   "funding": 0.0,
+   "funding_ts": 1797204061,
+   "trailing": false,
+   "atr": 234.9543113445919,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 28 je přeprodané",
+   "exit": 47740.43146701689,
+   "exit_ts": 1797204420,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.23,
+   "pnl": -19.3,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -12841,14 +12847,14 @@
   ],
   [
    1797210671,
-   1704.68
+   1688.73
   ]
  ],
  "next_id": 185,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797213692,
-  1704.68
+  1797214259,
+  1688.73
  ]
 }

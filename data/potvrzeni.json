@@ -86,7 +86,12 @@
    "since": 1797208285,
    "until": 1797215485,
    "status": true,
-   "trades": [],
+   "trades": [
+    [
+     "papir",
+     62
+    ]
+   ],
    "confirm_ts": 1797213600,
    "confirm_price": 0.1244
   },

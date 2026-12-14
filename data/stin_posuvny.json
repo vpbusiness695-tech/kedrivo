@@ -6,7 +6,7 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 47712,
-   "sl": 47473.11196849476,
+   "sl": 47450.01196849476,
    "sl_initial": 48032.31196849476,
    "tp1": 47231.53204725786,
    "tp2": 47071.37606301048,
@@ -16,15 +16,15 @@
    "risk_usd": 19.86,
    "notional": 2446.04,
    "entry_ts": 1797204061,
-   "checked": 1797213692,
+   "checked": 1797214259,
    "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 12.32,
-   "unrealized": 22.55,
-   "last_price": 47210.7,
+   "unrealized": 21.12,
+   "last_price": 47266.6,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,14 +58,14 @@
    "base_risk_usd": 19.86,
    "orig": "papir:59",
    "tp1_ts": 1797213060,
-   "trail_best": 47152.8
+   "trail_best": 47129.7
   },
   {
    "id": 111,
    "coin": "BNB",
    "direction": "short",
    "entry": 450.39,
-   "sl": 448.5409881168184,
+   "sl": 448.28098811681843,
    "sl_initial": 452.6909881168184,
    "tp1": 446.9385178247723,
    "tp2": 445.7880237663631,
@@ -75,15 +75,15 @@
    "risk_usd": 22.24,
    "notional": 3415.09,
    "entry_ts": 1797204061,
-   "checked": 1797213692,
+   "checked": 1797214259,
    "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 13.09,
-   "unrealized": 22.33,
-   "last_price": 447.03,
+   "unrealized": 22.9,
+   "last_price": 446.88,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -113,7 +113,7 @@
    "base_risk_usd": 22.24,
    "orig": "papir_graf:59",
    "tp1_ts": 1797213480,
-   "trail_best": 446.24
+   "trail_best": 445.98
   },
   {
    "id": 114,
@@ -130,15 +130,15 @@
    "risk_usd": 9.88,
    "notional": 1129.32,
    "entry_ts": 1797213692,
-   "checked": 1797213692,
+   "checked": 1797214259,
    "reason": "„Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls“; sentiment LINK −0,44 (2 zpráv za 24 h); trend: cena 7,170 $ pod 50h průměrem 7,222 $; RSI 14: 39",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.79,
-   "last_price": 7.17,
+   "unrealized": -5.99,
+   "last_price": 7.203,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -171,6 +171,63 @@
    },
    "base_risk_usd": 9.88,
    "orig": "papir:61"
+  },
+  {
+   "id": 115,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.124629,
+   "sl": 0.12361988870578777,
+   "sl_initial": 0.12361988870578777,
+   "tp1": 0.12614266694131834,
+   "tp2": 0.12664722258842445,
+   "tp": 0.12664722258842445,
+   "qty": 8351.653531821616,
+   "qty_open": 8351.653531821616,
+   "risk_usd": 9.88,
+   "notional": 1040.86,
+   "entry_ts": 1797214259,
+   "checked": 1797214259,
+   "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.73,
+   "last_price": 0.124629,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
+   "fees": 0.520429,
+   "slippage": 0.208172,
+   "funding": 0.0,
+   "funding_ts": 1797214259,
+   "trailing": true,
+   "atr": 0.0006727408628081517,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.9 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 9.88,
+   "orig": "papir:62"
   }
  ],
  "closed": [
@@ -8209,14 +8266,14 @@
   ],
   [
    1797210671,
-   2211.54
+   2204.75
   ]
  ],
- "next_id": 115,
+ "next_id": 116,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797213692,
-  2211.54
+  1797214259,
+  2204.75
  ]
 }
