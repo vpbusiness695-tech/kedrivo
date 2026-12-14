@@ -16,15 +16,15 @@
    "risk_usd": 40.53,
    "notional": 3865.81,
    "entry_ts": 1797271855,
-   "checked": 1797273082,
+   "checked": 1797273662,
    "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -13.92,
-   "last_price": 46690.0,
+   "unrealized": -22.03,
+   "last_price": 46787.7,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5535,14 +5535,14 @@
   ],
   [
    1797273082,
-   2012.36
+   2004.25
   ]
  ],
  "next_id": 71,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797272274,
-  2023.72
+  1797273662,
+  2004.25
  ]
 }

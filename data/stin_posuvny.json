@@ -2,65 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 126,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1463.07,
-   "sl": 1447.2723764840698,
-   "sl_initial": 1476.2623764840698,
-   "tp1": 1443.281435273895,
-   "tp2": 1436.6852470318602,
-   "tp": 1436.6852470318602,
-   "qty": 0.6445382660880483,
-   "qty_open": 0.32226913304402416,
-   "risk_usd": 9.83,
-   "notional": 943.0,
-   "entry_ts": 1797261066,
-   "checked": 1797273082,
-   "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
-   "quality": 78,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.38,
-   "unrealized": 11.33,
-   "last_price": 1444.76,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com",
-   "fees": 0.704065,
-   "slippage": 0.281626,
-   "funding": -0.036157,
-   "funding_ts": 1797264000,
-   "trailing": true,
-   "atr": 8.794917656046575,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.1 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.83,
-   "orig": "papir:69",
-   "tp1_ts": 1797266820,
-   "trail_best": 1434.08
-  },
-  {
    "id": 127,
    "coin": "BTC",
    "direction": "short",
@@ -75,15 +16,15 @@
    "risk_usd": 40.53,
    "notional": 3865.81,
    "entry_ts": 1797271855,
-   "checked": 1797273082,
+   "checked": 1797273662,
    "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -13.92,
-   "last_price": 46690.0,
+   "unrealized": -22.03,
+   "last_price": 46787.7,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -7853,6 +7794,71 @@
    "gross_pnl": -17.68,
    "pnl": -19.82,
    "r": -1.0
+  },
+  {
+   "id": 126,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1463.07,
+   "sl": 1447.2723764840698,
+   "sl_initial": 1476.2623764840698,
+   "tp1": 1443.281435273895,
+   "tp2": 1436.6852470318602,
+   "tp": 1436.6852470318602,
+   "qty": 0.6445382660880483,
+   "qty_open": 0.0,
+   "risk_usd": 9.83,
+   "notional": 943.0,
+   "entry_ts": 1797261066,
+   "checked": 1797273082,
+   "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
+   "quality": 78,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.38,
+   "unrealized": 0.0,
+   "last_price": 1444.76,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com",
+   "fees": 0.937271,
+   "slippage": 0.374908,
+   "funding": -0.036157,
+   "funding_ts": 1797264000,
+   "trailing": true,
+   "atr": 8.794917656046575,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.83,
+   "orig": "papir:69",
+   "tp1_ts": 1797266820,
+   "trail_best": 1434.08,
+   "exit": 1447.2723764840698,
+   "exit_ts": 1797273360,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 11.47,
+   "pnl": 10.19,
+   "r": 1.04
   }
  ],
  "equity": [
@@ -9090,14 +9096,14 @@
   ],
   [
    1797273082,
-   2052.89
+   2043.64
   ]
  ],
  "next_id": 128,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797272274,
-  2065.91
+  1797273662,
+  2043.64
  ]
 }

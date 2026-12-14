@@ -1,98 +1,5 @@
 {
  "articles": {
-  "0578053b38506233": {
-   "title": "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkVMYmVpQktmN2dQMTBEQnVSLV9kYjRjc3NjeWU5U0dvSXd4QWcwVVdWQzhveXRwbjIwMUNRYmlaOXVtbGhIZGlJTUF1TXBORjhGS3U5UjhkNzNRYnlaQ1dMajlySm1uaHR3MEtndTk0bUd6dVVUZTdxUW9fZGFId2xaaFlyZlEyeHFnNllMdF8?oc=5",
-   "summary": "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? Yahoo Finance",
-   "published": 1797100315,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797100853,
-   "id": "0578053b38506233",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "11d4422d5f62c07f": {
-   "title": "Why Is SBI $113M Down on Its Ripple Treasury Stock - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhM3o5aHZTZWFNSkR5R05kRHY5VWhpYVc5ZEVPRzZyTDdraERHSVRUcXEtX3psdE5rTUtmVFcyazJ2a0ZNV2E2a282djJKVXc4ZmJiWWhmTl9kWklXNGtLM0l3Mk1CREJOVHFXaEdxQWlHaTNMalE?oc=5",
-   "summary": "Why Is SBI $113M Down on Its Ripple Treasury Stock Altcoin Buzz",
-   "published": 1797100521,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797100853,
-   "id": "11d4422d5f62c07f",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "137fef3b65b0bf7d": {
-   "title": "These investors didn’t blink when their retirement accounts fell 30%",
-   "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-   "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-   "published": 1797100860,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797101454,
-   "id": "137fef3b65b0bf7d",
-   "score": -0.149,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "92fe4fcdb6063806": {
-   "title": "Prediction: Nvidia Will Be Forced to Move On From Jensen Huang - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUpqLTNFZHhEeUNETy1WRW5GQUhuT0lNVm5aME5NYy0yN0tjREoycFQ3c1hCR0NmTjNMd1Y1Z18tM0VHMTZ2MzI2Si0wdW4zRnBNRDNwZGVoRWN2RVlnMEp5REtwVUlTNVZrbVJpWXUxUm1kV2xMSVZiOHdRTFNZRkFPQ3FKYVBwTklzV0tkWmp1NzRPMmxQN0tkdVRWSmRlcHRv?oc=5",
-   "summary": "Prediction: Nvidia Will Be Forced to Move On From Jensen Huang Yahoo Finance",
-   "published": 1797100502,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797101454,
-   "id": "92fe4fcdb6063806",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e62eca02adfdfbee": {
-   "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWR1c3ZxaTZnUXlGbXpXanhTeXdsS1VWbUQzYXFrdnBJc2FtN0dxWlZBMGdVUjZZTC1QYVRCVWVXYllTV2puaTB4dmx2MlEwY3FYTmNJNXVXdDFSOG0teWtoSGEteVdneHpkU2x1WWhGcFpCc1VUWU1jSGRPS1FncGUtTHNRcTlsU0NCQWY1TGRLaGYxakZpbl80NVZhMG5TUXhITmJTdUc3MHM0eXN1VllhVGNaMVJ5TURTTjE4Yw?oc=5",
-   "summary": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. The Motley Fool",
-   "published": 1797100742,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797101454,
-   "id": "e62eca02adfdfbee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "d499f80ffc881dcc": {
    "title": "Jensen Huang Net Worth: How Much Has the Nvidia CEO Lost as the Selloff Deepens? - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMnpJRHpkaklLQ2JLNVU0RTg2ajYtd1VOamZsWEJYZkpDb1lNanRYOFNtc0JsX3JrajZiUExaYzRyNThDeHlYemNQLVRuUXgzanNnZVRUdC1ia3p4N0ZKTnhkeUxlNGNzdVQwVk1rUWRZTHJyNzdWdWk1VWdXUFVNTFNHMVI4X0tlX3Q0Z0dEV2tiNTBrOHdHNE02Z215ZEdiVWRTS2gxZUtRdmZqT2ZORDBjemZVZWdIbjVZNUpzRWM?oc=5",
@@ -235,25 +142,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "30d9d41be1586fbd": {
-   "title": "Could December Mark the End of the Bitcoin Bear Market in 2026? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV29DNDdFRi1jcnZLcmJwX1hWQzlIeU9SdVptVXdMcmdIcUFrMFNka0U2bFVsamgwTTJkbldCMEI5WDhLVkh6YlJWS3l1dk9WSnJUeXFVU2l4bXV2U3F2MEZvRkVyZ2ZLcDdFLVI4aWMtUnRQcFpIN0lKOV9RZmpvNzhBYkk?oc=5",
-   "summary": "Could December Mark the End of the Bitcoin Bear Market in 2026? CoinGabbar",
-   "published": 1797100800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797102663,
-   "id": "30d9d41be1586fbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e380192fe7c48ae": {
    "title": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTdHMGVTYUhWcnNrX0tWcy1sODNCbHp2YlhDdmtRRWdOSlQ4dThka2lwOXNFdHJkZkVBTVdjZGllaE8yaXcyNEhoTDh3YlRZbXVOYkpwRkRLc2ZIRFl3RkxpRXU3emMtYms4R3pZUHlMbnRNbE9XTTlldy12NnJVOTFyMWFHVE9ld1J0QnljaC1MUUFxcnhyTS1xVHRuUjVYZ0ZHLUp2ZldvZ2liLUR5SlBXcw?oc=5",
@@ -270,23 +158,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 8
-  },
-  "69377b0f42de5625": {
-   "title": "Nvidia Made a Choice That “Arguably Cost Them Over $2 Trillion,” per a Hard Fork Guest. Was It Worth It? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOHpXckNwZk83ekZiVDViVGF0QzY1amVIRkVGMmdTdzNZVWxtMndIVHd1STg5TEF0Nmk3aWlDM0ZaTkFEUnBtQVMtTmZvSGlEcHhwTE1iYnc0NGtsVVpRb2JwS0s0TDIyWXFQcEFSQnBkWmJ5VFJ3SlNOUlR2V05tQUx4dWxwOUJzMnlvUXVkNks2TEE1VHhUMzgydkdJdw?oc=5",
-   "summary": "Nvidia Made a Choice That “Arguably Cost Them Over $2 Trillion,” per a Hard Fork Guest. Was It Worth It? Yahoo Finance",
-   "published": 1797100586,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797102663,
-   "id": "69377b0f42de5625",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c407846a2ab69259": {
    "title": "Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right? - TIKR.com",
@@ -945,23 +816,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "165e8fc4db8289a1": {
-   "title": "These investors didn’t blink when their retirement accounts fell 30% - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkpMQ2x5SC10Q3diMDFLeEgwaGxBQzBuMDlFUmRQd2Z4bkNwLXhmeU85cFZWSWQxS29lZ19EcU1VcEg4djd0TG1RaUJwVXB6d1R1VlE2eXZCemYtekFDZk1vdHUwdWl1b2M3N09hVDRjTTk2N3lIakNjT2JpdDF6MV8xVkxMblBkTUNNMzlnclh0Qm9DWUR4NzAxSjdqbG8?oc=5",
-   "summary": "These investors didn’t blink when their retirement accounts fell 30% MarketWatch",
-   "published": 1797100860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797108058,
-   "id": "165e8fc4db8289a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9fe62f9bc440c0c5": {
    "title": "From tulips and scrips to bitcoin and meme stocks – how the act of speculating became a financial mania - Japan Today",
@@ -2393,23 +2247,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "c4d595b4af0b523e": {
-   "title": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2ZWTjZhdTZRQjBNbHZFR3h2Mm42LWlXNnUtSmYyeTllcml4VWt1UGR3U0lPaFMxdW9RazdyTnpKME1nY1F5bmRJLVBQTkdPVVF4dXFocEliTVIxQ05VTlpTOGEtMkIycnRJVF9LbjdRQ1RIM2tGRFQ0NGVvN1JNOHIwaw?oc=5",
-   "summary": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules Crypto Briefing",
-   "published": 1797100336,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797114064,
-   "id": "c4d595b4af0b523e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "eedf1ee23672d2b0": {
    "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - Yahoo Finance",
@@ -21485,7 +21322,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a855725950cf929f": {
    "title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
@@ -22230,7 +22067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0cab17fe745eff4d": {
    "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout - CryptoSlate",
@@ -53037,7 +52874,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9158c5001f831f44": {
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Tulsa World",
@@ -55403,7 +55240,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f6279f6c89e72ca8": {
    "title": "Your S&P 500 Fund Already Owns the AI Leaders – Keep Any Extra Bet Small - Money Crashers",
@@ -58669,7 +58506,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "32098555561bdf5f": {
    "title": "Rising Fed Rates and Oil Prices Are a Pincer on Developing Asia - The Diplomat – Asia-Pacific Current Affairs Magazine",
@@ -59653,7 +59490,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b1f5ef448d553415": {
    "title": "Nvidia stock: Evercore, BofA cut PTs as neocloud funding risks threaten growth - Invezz",
@@ -59701,6 +59538,268 @@
    "score": -0.482,
    "words": [
     "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c4c66484e644084": {
+   "title": "Apple Delays Siri Recap and Live Rewind for Apple Watch",
+   "link": "https://thedefiant.io/frontier/ai/apple-delays-siri-recap-and-live-rewind-for-apple-watch",
+   "summary": "The opt-in tools will stay in developer and public betas. Apple did not give a new date for a wider release.",
+   "published": 1797273370,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797273662,
+   "id": "1c4c66484e644084",
+   "score": -0.291,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8235b40ef322d0a7": {
+   "title": "Why Bill Nygren says the S&P 500 should not be your only stock holding",
+   "link": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
+   "summary": "The Oakmark Fund manager explains why a 50-50 mix of the S&P 500 and a value fund can lower risk, how he decides whether to buy or sell a falling stock and what the market is missing about Meta",
+   "published": 1797273420,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797273662,
+   "id": "8235b40ef322d0a7",
+   "score": -0.075,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1d8d9f07817e974": {
+   "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
+   "link": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster-5085746",
+   "summary": "",
+   "published": 1797273446,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1797273662,
+   "id": "f1d8d9f07817e974",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83fa4486ddd443f0": {
+   "title": "BitMine Slows Ethereum Purchases as Tom Lee Says Selloff Largely Over - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzQ2UWRQejFhQ3JPREFlOG4wTmd4REZieHAtTnRYSzQxd004LUYtY00yb19YTkp3LTlvRHQ5QUloYXN2LWxRUktDQTM1WmROdVlfVFYwZFVFVFBqckUxMDMtb0lVTmw4VkhKN293djQzTWFVTGFBNkpRR3FLRE1rUnpQb2JOcElYV3FwdXZwNFc?oc=5",
+   "summary": "BitMine Slows Ethereum Purchases as Tom Lee Says Selloff Largely Over CoinMarketCap",
+   "published": 1797272193,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797273662,
+   "id": "83fa4486ddd443f0",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "877c314f614cda76": {
+   "title": "Is Chainlink Dead? What LINK's Price and Data Feeds Show - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IcHpiWkYxQ2Y3dHpfRUIyYlRNVGZUdzdfdzE0LTY3VGdYT1NlS0ZObzRCQlJWdjBFalphSE1pSjR1SkNuTVN5N2xadEhPTUY3SlQ0Tw?oc=5",
+   "summary": "Is Chainlink Dead? What LINK's Price and Data Feeds Show Phemex",
+   "published": 1797254315,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797273662,
+   "id": "877c314f614cda76",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1ec00cf17bbd775": {
+   "title": "Turbocharge Your Crypto! - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jdWt5NkZXQ29xUW9MM3NRVjdlcDZseGluTHdCSnpXYzZMOWdpX0FjQUsyaDViMWs1dFBiT1ZFcGwwd0FxcEVsMXkxYWlkV3FZdTlBUlFiMk1kT1p2bWpnVDVUMEIyZHA1SUpIQnJR?oc=5",
+   "summary": "Turbocharge Your Crypto! DailyCoin",
+   "published": 1797272203,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797273662,
+   "id": "f1ec00cf17bbd775",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d68a729ca29c28e1": {
+   "title": "UK Launches Stablecoin Review Prior to Crypto Regulations - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XRHBBV3JNRW54ZDJSMzk5R2tVRWNxNEUxenI2dV9UVTZhMXgtLVQxYThuM0JrbmxUNHFUUDBVaFlDU0M2b1FkS1BlaWgyTzdFbWdFREZn?oc=5",
+   "summary": "UK Launches Stablecoin Review Prior to Crypto Regulations Cryptonews.net",
+   "published": 1797273482,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797273662,
+   "id": "d68a729ca29c28e1",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b92251ea1d7732f2": {
+   "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmdNX1p1NkowV1N4MGYwMW5KbzdTTUJtVkxJekRlaEJBZTlrX3lWRmk1RDY1RVV2ZDlaTGlUblZ1bVRBU3RkdF9uYUg2TnZReWFfSmRsRVJ3VWZhQVYxR2ZxajNPTkFCbU9FaktETDRHZjRKX1otSTh0QnJacFRhTFdxMVJIbHdUdDFRNHQwQnNid00xT3BoRzdQNGRSaUx3Qk9PYnp4TkM0M3I5X3ZWMDM5SkhhMUVX?oc=5",
+   "summary": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now Nasdaq",
+   "published": 1797271500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797273662,
+   "id": "b92251ea1d7732f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "acc8330a51661260": {
+   "title": "Anthropic Stock Jumps to Record Levels Amid Flurry of Wall Street Analysts’ Reports - Investopedia",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1ZZRExkWlNOSW9meXNJN0VGOGxMbWFhTkxuWU1PQUZlbEJzMlJLTUtaZUY0bkNlWVQ3M0toR1pLbkZjRnN1czFHOTlkd1pHeW5GOWFmM0NSNndNTW5meTRHRTdvSnNIX3dfcXlReWdUN1lFbDI0U204RGQ1d01QRW56XzNQQjk4MXFubTFIbGV0ZU5tZXVZVnFOTmlaSGFLSXRsSEJweXJFdmtFS2hwbjBwVFBvWHhISWhiWTF3VXVlZw?oc=5",
+   "summary": "Anthropic Stock Jumps to Record Levels Amid Flurry of Wall Street Analysts’ Reports Investopedia",
+   "published": 1797272874,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797273662,
+   "id": "acc8330a51661260",
+   "score": 0.834,
+   "words": [
+    "jumps",
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e75af53ff3312fc": {
+   "title": "Harsh: “Nvidia Is a Heart Attack,” per Josh Brown. Is the Damage Priced In? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRU5jY2lkQWVjcHFWS3liODB6U204TmdSaGxGZWhXMlNLVlJWNVZqMV9JaUk5TEZEeEtSMERVdU1ZRTZGcnZFcDk2RnNNU0lmOWllVFc5aHA2ZXd5cFRXUFRzZ2VEY2xNX2o1clpSRC0tZU1kRFRVUldxdzM?oc=5",
+   "summary": "Harsh: “Nvidia Is a Heart Attack,” per Josh Brown. Is the Damage Priced In? TIKR.com",
+   "published": 1797267825,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797273662,
+   "id": "5e75af53ff3312fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "da162ca7996d13e6": {
+   "title": "How a cap on credit card interest rates could impact borrowers and rewards programs - PBS",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMS1OV21RV3hpWWVVQ1EzaGg4NWNxOVo1OU0tTmtMN2h2eXpRSG1ucVZMb1lJWGhsOGhhQnhRZy1HTEFTYWhHcXM0aTJReHdpV0lsT0FDWlZnQW1RTFFiREpaUWdGRXJLSDlkbEFtcVlBWEJyZHBCZkJzd3RmaFhqTmpaa0x2ck1BSm1kQXdLSFU3SDhYa3AyWk54V2RsY0U4QzRlZVl3MFU0MUswd0t2TG1ySWM4VU8xdm1jQg?oc=5",
+   "summary": "How a cap on credit card interest rates could impact borrowers and rewards programs PBS",
+   "published": 1797271247,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797273662,
+   "id": "da162ca7996d13e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f29064d561a5f7c7": {
+   "title": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjZjZ0h3dmFKSzN3Z1k3MzREa1VzQUt6bEpjTUJwZGFrdjY3NW16cFJsNnRJRmRxUE9ad2NjUE4wcWdTdXBXTk5VRDNVcHVCSHM1b2dzSUZWdndvVTBPRGFVazlRX1ZHeVBYX3JPaTUxSnRLeVNSVjN3QTJUUmF4WWJyYXp1SHlXNjRZS0xVS0FLeFZMdEsyRG5zSjUzWXNwNEZMYVc1VTVZaUZXYnVR?oc=5",
+   "summary": "Fed Rate Hike Fears Lift Dollar as S&P 500 and Bitcoin Slide FXEmpire",
+   "published": 1797273139,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797273662,
+   "id": "f29064d561a5f7c7",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3985f65bf04bbffe": {
+   "title": "Fed's Musalem sees more rate hikes by spring - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUk14SkZsSnBEUVc3QU5pSWkzVHlUTjVISXVweWNDLS15eld5VmMyd3BMQ0ZNR2k0LVdtOTBYOWNldFVlZllPaFpWX2NFQnVBWW8xZF9UNmVvcGhEWG5GaWlIXzVtTEItcllaa3JnUkJNWGdoXzBaS211ZEE5T1l6UzYxMDhyUGxkTE5PQ0pqVjdaS0E?oc=5",
+   "summary": "Fed's Musalem sees more rate hikes by spring Breakingthenews.net",
+   "published": 1797255840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797273662,
+   "id": "3985f65bf04bbffe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "224c1bed8ccf8fb4": {
+   "title": "TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFJLVlFFVTNmWWV2Z2JwV3hVTUVxaURzdGoybUtmQXJuMlRUV21HRXFEdTBmUjNoVzBWdTFwc25tUWNjOFREVVB1Y1hqeTZlNU4zVWtQYkhBUktVRVZ0V0lUR1R0WnFFOTgyWFo1SzZtNXJDVEJpWkt1Y1A4S0Y3T09mVHAyeFlnTXQ0SmlUV2Y3OGlFWmVjMnR0bDVMbnJjQlZPWThxTGNNMVhxVm9LblFvelhSa3dKT2c?oc=5",
+   "summary": "TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI Investing.com",
+   "published": 1797272214,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797273662,
+   "id": "224c1bed8ccf8fb4",
+   "score": 0.149,
+   "words": [
+    "drops",
+    "rebound"
    ],
    "coins": [],
    "macro": true,
