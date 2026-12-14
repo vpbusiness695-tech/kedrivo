@@ -3475,25 +3475,6 @@
    "big": false,
    "cluster_size": 8
   },
-  "4c0c8aeebce03c43": {
-   "title": "1 RIPINDEX to XRP - RipIndex to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TT0UxdkY1aFdweWlQNXBwOGdVMVdVaVozaGdPZmlKVVFZMDBqOXZ1NGRWaEFjVmtoN1RsM21waVNoQllZUFFRaEdPanVjUVVFZVVIc2RpYVVWTkRiTDVhWA?oc=5",
-   "summary": "1 RIPINDEX to XRP - RipIndex to Ripple Live Exchange Rate Bleap",
-   "published": 1797067896,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797087062,
-   "id": "4c0c8aeebce03c43",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "3802b99744037f3a": {
    "title": "XRP Ledger Hits 2026 High of 146,000 New Accounts as Token Sinks 25% - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KNGVNV0NMcHhDSGlWQ0lnSkQ1cXpqTnBJaTktaVc2VDdIOXhidGZHV3RBYUNybXZLSWJWNUt2UHg3dzBORXNBRDYwbEFEQ3p3R0dwYjJrbVlxemM5bHhfdHNfTF80UGw3cDd1TTNHZWotN00yX0E?oc=5",
@@ -31293,7 +31274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e184b741cc63487d": {
    "title": "Will XRP Become a Privacy Coin After the XRP Ledger’s Next Upgrade? - 24/7 Wall St.",
@@ -41450,7 +41431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bdd57787feef08a2": {
    "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week - LCX Exchange",
@@ -46547,7 +46528,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d6e402bd31c8e7d8": {
    "title": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model? - The Motley Fool",
@@ -47139,7 +47120,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ba150052e6bf7cd5": {
    "title": "Bitcoin Starts the New Week Around $47,500, Market Grew with Extreme Fear - Cryptonews.net",
@@ -47366,7 +47347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6d81a4ecf1c0df2a": {
    "title": "Ethereum price prediction: Can buyers clear $1,500 as staking exit queue grows? - Traders Union",
@@ -47501,7 +47482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cda69c1dd0d4aed0": {
    "title": "Trump Media moves $21.35M in Bitcoin to Binance amid debt pressures - Crypto News",
@@ -48470,7 +48451,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7a81a230e910fb27": {
    "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - Yahoo Finance",
@@ -48529,7 +48510,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9735e49f894224a3": {
    "title": "CryptoQuant data shows Bitcoin spot buyers stepping in near $43K - TradingView",
@@ -48665,7 +48646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4b1655357371fa06": {
    "title": "1 ETH to BUNKER - Ethereum to Bunker Mode Live Exchange Rate - Bleap",
@@ -48987,7 +48968,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "a7565f30ecc17cc1": {
    "title": "Nvidia Paid $7.13B for Mellanox; in NVDA Stock, $122B Now - FourWeekMBA",
@@ -49180,7 +49161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "84befc6fd93a9714": {
    "title": "Early Solana Investor Kyle Samani Linked to $74.5 Million in SOL Transfers - Kriptofoni",
@@ -49449,6 +49430,291 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "b9567ff87f98a141": {
+   "title": "Bitcoin and Gold Test Oversold Conditions Last Seen in 2022 - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFBwZTJfY0s3M0NHSHBTS0NpUlNuQXJwREp3RWM4SV9DdU43aFhjTWgyOEloZ0lsVmV3SlBqNVJlQXdZRWdPQnlNcnE1X3RmeWY4a2N4OXJUdTlORXd6djR1NTVCZzByRTY1M1E2WTN4OFVWZ0kzelU1S2d3dmctZkZzUGxKc3dVbElfZzNoZTB5U0MxQVRVLV8wVUxPd19aaEJCbHR3?oc=5",
+   "summary": "Bitcoin and Gold Test Oversold Conditions Last Seen in 2022 FOREX.com",
+   "published": 1797237801,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "b9567ff87f98a141",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dbf9ab8afcdfb2c1": {
+   "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTnI5UWdDRk9TSUthUXJlc2Q4SWNyRHppelZPTk1rbWhISGJsYWlnN0djNHhJcmh4S0JHb1JKVmlDbklzc2t1YzZobUNGUlBtWHYyUkNzb3BadGpldk90Y3ZNT2RZYUpDbURVeDcxVHJKeU9QdkhEdlpPaFNTT1ZoYmVXclpCR2hhWWU0bGtSLUJDdlQ0ZFBDZDhTYWY2UWJKMzM3SEtOZWhYc1NpTENHSUt6cTVkZGtLYlpIYXl1UWZNZ3BtWlNpdg?oc=5",
+   "summary": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. The Globe and Mail",
+   "published": 1797238044,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "dbf9ab8afcdfb2c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d4969adf3667cab6": {
+   "title": "Bitcoin Braces For A $12 Billion Christmas Options Expiry - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1ljWDNEVk9DQXF4N05NLUgybGV2MmpseDFJckExcEZuT21adnJGUW02dWZkU2tPQUlFYjN1N3d5cGZnTlZUQk4wdE9VSkZYLU9lSFlud3dZdnZ2ZEN1OGZ2ZWFKOERXbklITHFlR3NwWnNTdHBLV2hGaXJ0SzdtSm11b0VXVFk2TmczUTlfTG5hZw?oc=5",
+   "summary": "Bitcoin Braces For A $12 Billion Christmas Options Expiry Cointribune",
+   "published": 1797237900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "d4969adf3667cab6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "acb460fa635d9408": {
+   "title": "Bitcoin's Market Cap Wipes Out 46%… Falls to World No. 19, Overtaken by Walmart - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12TnZ4M3lKMXdodGxjbXBvYmdLRlNzbjFHVXUwTXVEMHF0QmFxSXhiRkd0Y2kzOFE1QWtlWEhPOUdBQ19HTl9EbmhOVUxEWlVrTlQ4T1piUGNZeUV4WXdMSzVhVjlPUEJYMWpPX0syVWZkYVoyNmc?oc=5",
+   "summary": "Bitcoin's Market Cap Wipes Out 46%… Falls to World No. 19, Overtaken by Walmart finance.biggo.com",
+   "published": 1797240300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "acb460fa635d9408",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99800cf69fadad27": {
+   "title": "Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVRvdEpJT0p3VFBNZlh2VHZsTlA3M3VCVkFXb19wWE01dkJtWWFuNGFxNzUzVTdnZlVnMVRvR2pjbU1FNjkwa19KMEFlNFZoVWFDUFBva25wZk8zYjlhbEZuclY4UnJmZnFDS29QZFRKdTUxdE5Id0RpdlhpR2xTLVVGSUFkU1pLNkdlem1XSUVRWWVoazIyUnEta3hCc1EwZl9OUFg4d1A?oc=5",
+   "summary": "Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery Coinpaper",
+   "published": 1797239719,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "99800cf69fadad27",
+   "score": 0.905,
+   "words": [
+    "inflows",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bbbb7cfa8a928acb": {
+   "title": "Ethereum's Lubin Sees 'Epic' Opportunity Amid AI Security Crisis - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNy03R2lMMUtCOEloZi03UElrVWNtcTRGbE9PNnhxSmVRWVotYnNQSWZoZGFYcGZHNTlCN2R0cGhtbkxNUXA4M3V3cTBlX24xMlBmLTFzVm9YTDVJS2RkSUNneGZkdDJxM25odkpnZ0luemhYdWU2aEZqVnZPSFJZVjRjRVpkeGMxaGFLYlNYaDNBNnNNaUZNWnFydmRzNEpCMzFHSk02c1pnWGNhdER0U1pIT3lJZDRsWkZneA?oc=5",
+   "summary": "Ethereum's Lubin Sees 'Epic' Opportunity Amid AI Security Crisis TradingView",
+   "published": 1797232140,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "bbbb7cfa8a928acb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e29c1fa061bbddd6": {
+   "title": "1 ETH to ASTRA - Ethereum to Astra Backrooms Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjQ1N4NDU5bjdCTkMxcXJMYXNPbzhRM1BPelZHc3VuZnlIUU1jN2xGLVd0MUREb2NkNHUwS3VmQnhteXp5SEFoOEphQi1tMTVmTFREa2JGVnZqVDlHaVQzWVFQRkttZldnc2c?oc=5",
+   "summary": "1 ETH to ASTRA - Ethereum to Astra Backrooms Live Exchange Rate Bleap",
+   "published": 1797234835,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "e29c1fa061bbddd6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "970dd57b70737a2b": {
+   "title": "Sunrise teams up with Vibed Cards to let users fund virtual cards with tokenized stocks - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KeW1RYXVGOUxmNzhPUXhGY19tSTNBMGEyNWlkSnJHYnAxSE5KZThiaWVMOW5Nb1o5dnNpTFhuYzhSNnhPNDJ3dVlRQVJWdTk2djNZSmFSeXdteVo1bjdUeURnVGF5V1N4OFp6d0xiZ0YwN0NwNUdUMThNdWl3QQ?oc=5",
+   "summary": "Sunrise teams up with Vibed Cards to let users fund virtual cards with tokenized stocks Crypto Briefing",
+   "published": 1797240668,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "970dd57b70737a2b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31bdf07adc59cbcc": {
+   "title": "1 LINGDEX to XRP - lingdex to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JUFlPVmxGSUpqZC04bWNiQ29PLUNlZkNpVDRENzBjWVg1RXBDUmktMDluYTRsdDJtLUtkWWpkRmVSRjM4emwtZ2dYT1oxelJkcjlpRVJySGhfMGZYbGhB?oc=5",
+   "summary": "1 LINGDEX to XRP - lingdex to Ripple Live Exchange Rate Bleap",
+   "published": 1797234908,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "31bdf07adc59cbcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2594031f2f33c424": {
+   "title": "1 XRP to TWO - Ripple to TwoStrangers Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1laXlTemt3d0ZCam5hNmlfRGVVMVlkRTdjWWMwTkNHZmt0NzBPbnFnUGRCa1FzdkpXQWZaWVJnbGo0TklpMlByUjAzMkpqcGd0dnJrem1xd3A0aXcxcVl2S1plLWJuVV82UXlIeg?oc=5",
+   "summary": "1 XRP to TWO - Ripple to TwoStrangers Live Exchange Rate Bleap",
+   "published": 1797236450,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797241037,
+   "id": "2594031f2f33c424",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "499583a46bdbffbf": {
+   "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXZjSlBRa3l6QWo4dFUzTm1zN0VPbVIzX3gwcU01Ymh1Ukh6YkNGZlROeVE2VC1Vd2NVWFVoWjR1U3BFdmdQcHhOTGpwUHczcVpNNkR0aTRkX0FqSjR5UnJjS1pGazk3d3pvQ24xRnllS0NzQkRYQXlZaTVWZGZZQTNCLXpoTUhxQXhuaDl1TS1VNnhDNUpFbzJUbWY?oc=5",
+   "summary": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take. Yahoo Finance",
+   "published": 1797239402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797241037,
+   "id": "499583a46bdbffbf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3638fa67f195c3ee": {
+   "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZlNxc00waEZhcXduVkRUc1FWdzJ4aE8zTUdvWExTZnliMEFlM3hGcHNFRjZPZkt1bFpWdzhpMlluZUdaLUhmMlZSYWprX2RkeHdYSHVyT2pEUXJSOW5WLXp4OUhmaE4wZ2tkS2hzcXA0S21hMXdKTnNjNlc5bERHTlk2TGFhRk5CdXhFMzZ6amJVU1lUVXNOZG93cHp6dDJWQ2FvcFdjbkwzNnhheHBJOTZUekhkcUlCU2ZCbzh3NEFIemxLNmhPblpQVEdFcml0WTZtcnQwUWxxbTBwSy1wN0RUV2tHVjVHQy1R?oc=5",
+   "summary": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father? 24/7 Wall St.",
+   "published": 1797239220,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797241037,
+   "id": "3638fa67f195c3ee",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de03fb7dc399d640": {
+   "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take. - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjMwMTdid2JyMWw3MTE0OGxuOVI4LWFyTVlCNjcxeDBtVVl6SmhrZ0NvRTM0eUgxTVNLOFVtaGpZRXp3b0pmS29DR3NmNVYzTlFlX20wRmRCd1dhQzNtemVLRGFaOEh2SmFwbDVWVGd4RzdrUlA4MHdwVzhEcWNpOQ?oc=5",
+   "summary": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take. AOL.com",
+   "published": 1797239402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797241037,
+   "id": "de03fb7dc399d640",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dac669a150faf8f1": {
+   "title": "Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdjRLRV9udGJtSUtOT3VsMDl0WGtRLTFmWEllMXczcVd0ZURrQ01VczRhaWMzT1B1Vl92TWNPSHZfNE1zWDVYX2ZoMlE0LTBHbUJXZGFjekd0MFp2N2RBN0VKb01BRGd0UHZrVXpSMFFNREpqSThaN29xbU90RWFUQm82Y29IOVBiNlpPMnpPc3ZqSUlWNlczQWRLZDFDTUZfSDZPQmx3RU9nMWliV2h0SnRFQ3VGd1RzWVU3VXRzSVEyZFpPdjlxVlRBbGt1S3ZGWTJjQWNKSGhqQ0dYekF0N1J1LWlnM2dleUdNLTB3eFZCYUEtNXVILXczLTNMQzNReTB4MQ?oc=5",
+   "summary": "Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders TIKR.com",
+   "published": 1797240668,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797241037,
+   "id": "dac669a150faf8f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf7918780fa1fc95": {
+   "title": "Dollar-yen holds firm in upper 161 range on U.S. rate hike bets and stock gains; BOJ Tankan improves for seventh straight quarter - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1NVh2QS1fZTMzYmt3bUtpRlVNWllaelJheF9HX1BYOEs2RUF3cS1mTzJQb2xzQTBnd3VfSTdfOTRRc2ZIZkhTWElzS1UtcmI2eG5YY0x6b2Q4RmI2dVZPQzNQS1MySjYyS2JrNEJBS1NSZlg0TVE?oc=5",
+   "summary": "Dollar-yen holds firm in upper 161 range on U.S. rate hike bets and stock gains; BOJ Tankan improves for seventh straight quarter BigGo Finance",
+   "published": 1797238500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797241037,
+   "id": "cf7918780fa1fc95",
+   "score": -0.537,
+   "words": [
+    "gains",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
