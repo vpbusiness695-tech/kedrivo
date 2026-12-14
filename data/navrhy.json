@@ -20374,13 +20374,13 @@
    "quality": 70,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 14.2,
-    "RSI": 6.3,
+    "síla sentimentu": 13.4,
+    "RSI": 6.8,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 14",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 13",
    "entry": 46380,
    "sl": 46801.983795683955,
    "tp1": 45747.024306474064,
@@ -20395,13 +20395,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,07 (147 zpráv za 24 h)",
-    "trend: cena 46 379 $ pod 50h průměrem 47 173 $ (−1,68 %)",
+    "sentiment BTC −0,06 (147 zpráv za 24 h)",
+    "trend: cena 46 407 $ pod 50h průměrem 47 144 $ (−1,56 %)",
     "RSI 14: 35",
-    "ATR 14 h: 281,39 $ (0,61 %)",
-    "riziko trhu: 🟡 Střední (37/100)"
+    "ATR 14 h: 293,91 $ (0,63 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,07 (147 zpráv za 24 h); trend: cena 46 379 $ pod 50h průměrem 47 173 $; RSI 14: 35",
+   "reason_short": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,06 (147 zpráv za 24 h); trend: cena 46 407 $ pod 50h průměrem 47 144 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
@@ -20420,7 +20420,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 802 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 173 $.",
    "ts": 1797214852,
-   "valid_until": 1797291072,
+   "valid_until": 1797291660,
    "paper": true,
    "trend_ok": true,
    "sma50": 47173.174000000006,
@@ -20468,7 +20468,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1836.96
+    "notional_after": 1769.7
    },
    "id": "195",
    "status": "novy",
@@ -20476,7 +20476,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797283872,
+   "checked_ts": 1797284460,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797282661
   },

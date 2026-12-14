@@ -1,79 +1,5 @@
 {
  "articles": {
-  "5eb82909b21199d4": {
-   "title": "Bitcoin is Predicted to Reach $ 66,304 By Dec 17, 2026 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaFI2Z1V5Nk1VQ19hcGt3QU0yTVNRNl9zaGtNVk9JZ2F4UXk3TDYzd1Vkd3pPYkxxLVRpQ3ZSTUtCQXctQURyWnhCbHNMeXVuR3JQVEItWjA?oc=5",
-   "summary": "Bitcoin is Predicted to Reach $ 66,304 By Dec 17, 2026 Cryptonews.net",
-   "published": 1797111581,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797111661,
-   "id": "5eb82909b21199d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f340447a1d0fead7": {
-   "title": "Whale 0xDEd1 Sells 300,001 LINK, Sparking Market Interest - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNcVozQ3NSRnFBdUxpeVg5SXhpVm9xS2NtLVF0OG5ERGhkbmxWZ1NsUXdPelh1ZXRfYk4wZ1RIQV8wUFg2YjFHNU1wcEttV0pRTHBVV1RMLURqQQ?oc=5",
-   "summary": "Whale 0xDEd1 Sells 300,001 LINK, Sparking Market Interest Cryptonews.net",
-   "published": 1797111619,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797111661,
-   "id": "f340447a1d0fead7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2bda0d37046ca575": {
-   "title": "Billionaire Abigail Johnson's Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORDFaNHZyZGhPXzBqQjF3clkyaHFob2xUM2ZfR3gwdU1QbHFaN3U0QVJJdFczQnpLd2xUekpCcXpFTTI5RDFDSTk2RVFEcmNYUjBnY1ZIaEJLY2JUaHFhTXh2SXZmVTlER1BKb3ZQbDNJS2VPUkxEMHQ5SjVVN29Qb0hieVp6MnpubzJ5TjBfVkI1eV95ejV4WTFrX0tVeUgtTm9aRFhmU09SRC1SZVVMVFBSNnZBWlFmRnJ2WXY2Vk5vMlNiX0IzRlp2Ym5SOXJfOHhDZkdLQVRDWjQwZldZRDI5aw?oc=5",
-   "summary": "Billionaire Abigail Johnson's Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It 24/7 Wall St.",
-   "published": 1797111180,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797111661,
-   "id": "2bda0d37046ca575",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d502d5427c790c49": {
-   "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
-   "summary": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects Fortune",
-   "published": 1797111300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797111661,
-   "id": "d502d5427c790c49",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b13f286992fb4685": {
    "title": "Cobo Co-Founder Says AI Agent Moved $37M in Kaspa",
    "link": "https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa",
@@ -152,23 +78,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f513e948b6e0ca50": {
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbnhhcGEtOXpqM09MZEJBQXZfZHhPeExQV0IxLTNTek04QjRpYjFDelVzMzNRb3lELTc5bmNlaElDaHhvS1JrcGsxeGtydTlpakVoWmNqTjRleUcwUlFYNFNuVmNfQnVlamlocF96VlhBNnBpdk1FcmlUY3BqUXFVZGlucFNDLUp5ekpCb3VSdzU4a3cyOURJQnZ4RjM5ZTdBVU1jTmozWlBVczQtWHduaXUteWl1SVRrSWJ5M2lmdllOQUJXMEdLSlJHWmRfbTdTWlBNaF9rbFh1TG82R2o2QVpnNlN4ZkhOemVScnpNZExsUDJKbndrYVFBeDltaFJiRGVqdW84WjdIQWJLTi1vcVhpS3FRd1FUVExZ?oc=5",
-   "summary": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Globe and Mail",
-   "published": 1797111352,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797112199,
-   "id": "f513e948b6e0ca50",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "a7fa0a7fffda5eee": {
    "title": "Debate Grows over Freezing Vulnerable Bitcoin, Including Satoshi's 1.1 Million Coins - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkYtNjRSQksyVkZiSG15Xy1ubFoySlNONnVqMndTTmVLdjJWSXdLQmdVcGtqVjN4UzEySllZelBCaWFES1M3VGYxVWFoOXdsTjNmWWZoMnhaMmFycW1zUDZEcFJZNWxqR2FLRHZjVUVpbDc1NlhsOGh5MGlEU3hwclBxaWo1UkM2b0hVQUZpWXpRQQ?oc=5",
@@ -202,25 +111,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4eb07d7beb48c5ae": {
-   "title": "Aster (ASTER) Perp Volume Jumps 39% to $18.1 Billion in a Week - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZVVNabzVCRTg5dmZCVUp5ZGxSSzVKdERyUUQxTE9VbEp6dmRlUWJsY1RvQmJLU0JRTnVTUzluVFlVdy0tZUhfZWhPZlNub3JjbEdtZkJpWQ?oc=5",
-   "summary": "Aster (ASTER) Perp Volume Jumps 39% to $18.1 Billion in a Week Cryptonews.net",
-   "published": 1797111581,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797112889,
-   "id": "4eb07d7beb48c5ae",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -261,23 +151,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b41a681154ddf35": {
-   "title": "Base aims for 12 to 24 hard forks next year, says Jesse Pollak - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBERXBOS3N6ZWZyeUhMRHVEc2dJVTNnU1pUeXotQzRuMU1xUnZudWRlTDdyNi1aTVV2eFRXZkFDYTBBOWlBNktINm9FcldNRjZCUnBmTG5DZXc2V0dh?oc=5",
-   "summary": "Base aims for 12 to 24 hard forks next year, says Jesse Pollak Cryptonews.net",
-   "published": 1797111584,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797113459,
-   "id": "3b41a681154ddf35",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -343,23 +216,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d6e434ba1b46e0dd": {
-   "title": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMExWZGZZbm45SFVRZEJXbWxNOEVuT013RmowRDZzSExsczBzOWthVFk1bGtjSFkxTW1hbk5JRzNUUjdwTTVqODhSTjlPR1VlUHd1SXpoUDlLcFRLOS1OdVl5bVZuNzVvVnQwZ0cyeTQ3STNXMW1IbGU3MVFDS25rSnZSMkh6bG05YUFTLThBdEVWUU96SUtwTGNaNm5wcW1aYndmRUVDUS1vR3c4N2VZ?oc=5",
-   "summary": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It Yahoo Finance",
-   "published": 1797111191,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797113459,
-   "id": "d6e434ba1b46e0dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "1b1c488024b7879e": {
    "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
@@ -547,23 +403,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "d912f64babc2b36b": {
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ2g0dnd0ZFhuaWY3U3ZhVlFiOHFOMnVkQkJjR1o3bDFRT2FRS2R0R01CXzEyRzg4ZDQwa3gwNFJPYUlkWGFTUmhYeW56MGhObWRyd0otcWtNOWdUYWNGMElWaE8tV08tR1g5T01aUms5QTd0X3FFWGZHMnRDdlEtN0JDclA4ZHlKcDBSdThjN2JodHgyNXF4QWdKM2J2MXMzVFp3ekRSQjlHVWN6MDVFMjRDVmhmek1abkR6c0F4NFc1TVFTcERiVTd2Y0NRNkx6WkQ3LV81X0c4NVk2ZUl1X1NTUzlZT2V4eWNIeURJZktkb3EwaUFZaGNDNWg4SjZvZ1c2aWQzQUVYNFZ3dFJ2bjBHdTExR1VfN2c?oc=5",
-   "summary": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Globe and Mail",
-   "published": 1797111577,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797115255,
-   "id": "d912f64babc2b36b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "3629c79350d7bed3": {
    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -946,25 +785,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "d519441a0a2af8fb": {
-   "title": "Gold Braves Hawkish Fed - TalkMarkets - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjWER3THpIY09ZU1BMZEdRS3RXdE9JUEk2b1JEZ0tEMV92aXVYTktlbXRmTl8xbmJ5Y0c4?oc=5",
-   "summary": "Gold Braves Hawkish Fed - TalkMarkets Howl.Link",
-   "published": 1797111600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797117663,
-   "id": "d519441a0a2af8fb",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "badb0cdcac409e7c": {
    "title": "An attacker exploited Hylo on Solana, wiping ou... - Pluang",
@@ -1375,23 +1195,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "16cf18ad57c72ef5": {
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWxjVmJsWFFFTUQyQnVaYlBTZzdLQlg3RHVYV0dvbXk1RlhIOE1lNEQ5VFQ5LXZWNlMyOWRUNUdZNWVIRWktSWY2UmdiQ1hYNlBKZXVicGE4X0JqUEJsSUItaTh1SmtKNkJJRVEwc19jcU9GWGRRU01rei01WmRqSy1KeXRBdTZBa2o3c0tOT1k3WUFtbXdrOUJEM1V6T3F2bWtOMm9DcWRNbHEwZ3c?oc=5",
-   "summary": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? Yahoo Finance",
-   "published": 1797111346,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797121883,
-   "id": "16cf18ad57c72ef5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "7b83dd4c354fe26d": {
    "title": "- Ethereum Price Prediction: Can ETH Recover as BlackRock and Fidelity ETF Flows Diverge? - Coinpaper",
@@ -8922,23 +8725,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "0cb200d036fa5c68": {
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTg5ajlKWENZWDVqbVBWemlONGZ3QVQ4di1sa3AxWVFJaTZIbEtSY1QtYTRaakc3R2dVMGVYVEFQOHNVOTNtRVBvRTJmeERlbC1uRUM4WUgxVDdrYk10UUstcURzSmRJemJPSTJZU1ZSdDhFMFNSeG8zS3NoSXhIb2dJdUVhTWNTUFNvdXd5YzBFNlB6aTNWVzNJakphaTI1MjJFcjNVQUpEb2ZtRmlQTlc0bXZwX2VTUFRv?oc=5",
-   "summary": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? Nasdaq",
-   "published": 1797111300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797160251,
-   "id": "0cb200d036fa5c68",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "e8fa3e58444e65b6": {
    "title": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings - Benzinga",
@@ -39046,7 +38832,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5d050917cb26f91e": {
    "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - CryptoRank",
@@ -39086,7 +38872,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f2b892f187377cf8": {
    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market - TradingView",
@@ -51069,7 +50855,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "25c793c5ea37da76": {
    "title": "Since 1928, stocks have risen in late December 75% of the time. Can the 'Santa Claus Rally' survive a Fed - The Economic Times",
@@ -52075,7 +51861,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "70a069515b835e92": {
    "title": "St. Louis Fed's Musalem says a 'few' more rate hikes are needed - Seeking Alpha",
@@ -53905,7 +53691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "263498be1a1ea2e4": {
    "title": "What’s behind the Nvidia stock's popularity? - RESIDENT™ | A Luxury Lifestyle Magazine",
@@ -54328,7 +54114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bde9f915b203290e": {
    "title": "Tether Froze More Than $3.7 Billion in USDT in 2026: How Much Was Tied to the Binance Attack? - Koin Bülteni",
@@ -54833,7 +54619,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "0e2401b5c4089610": {
    "title": "Best Private Student Loans Of 2026 - Forbes",
@@ -54907,7 +54693,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "df22d4ec541c65b9": {
    "title": "Bitcoin Seen Supported by Leverage -- Market Talk - Moomoo",
@@ -57839,7 +57625,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "1cc646d4307704ee": {
    "title": "The Fed Says the Economy Is Running Too Hot. Meanwhile, 41 Applications Are Competing for Every Drive-Thru Coffee Shift at Dutch Bros. - 24/7 Wall St.",
@@ -60996,6 +60782,210 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
+  },
+  "862bd7fc46b30c93": {
+   "title": "OCC Opens Stablecoin Licensing Ahead of Jan. 18 Rule",
+   "link": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule",
+   "summary": "Eligible US issuers can seek temporary waivers, but a pending application alone won’t let them keep issuing.",
+   "published": 1797284108,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797284460,
+   "id": "862bd7fc46b30c93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61d0bdf5be051c2c": {
+   "title": "Cloudflare Signs $8.6 Billion-Plus AI Compute Deal",
+   "link": "https://thedefiant.io/frontier/ai/cloudflare-signs-8-6-billion-plus-ai-compute-deal",
+   "summary": "Cloudflare expects to spend about $2.3 billion on the buildout and deliver the first CPU capacity at the end of its second fiscal quarter of 2027.",
+   "published": 1797284097,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797284460,
+   "id": "61d0bdf5be051c2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51d4a9521c6db0ad": {
+   "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+   "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+   "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
+   "published": 1797284340,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797284460,
+   "id": "51d4a9521c6db0ad",
+   "score": -0.149,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b5e1806968d3e53": {
+   "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+   "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+   "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+   "published": 1797283800,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797284460,
+   "id": "9b5e1806968d3e53",
+   "score": 0.462,
+   "words": [
+    "jump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d11fd7a9aac8fe5c": {
+   "title": "Bitcoin (BTC) Price Rebounds to $51,000 as Rare Bottom Signal Faces CPI Test - InsuranceNewsNet",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVdNN3VaMURCNDdqQmpFSDJmZXhGeXJ4WGFZbGg0c1RqalByRFA1ODUwWEJKQmVCVXV2WXRLeFpPNWRwZi1XRDdxNGJ4QlNhUjlld1FPTV9rM3pldVJfdG1XS3A3T296cDBSYjVXM2VaYWJYTWthNnEwTFVuX0JhOXREUEZCS2E1WjlwNmRmOEo3cnZscEg3RHdaaUNxMWV3OS1pcGltUEYxTFRQX0dN?oc=5",
+   "summary": "Bitcoin (BTC) Price Rebounds to $51,000 as Rare Bottom Signal Faces CPI Test InsuranceNewsNet",
+   "published": 1797284312,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797284460,
+   "id": "d11fd7a9aac8fe5c",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eab269de3e7063a8": {
+   "title": "Eric Trump loses $1bn as his family’s crypto empire collapses - The Times",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2hKZmpYU3lpTnUzeUNwYTVxODB2R0RMajVzUGNFelRrdjNxTlRaX1ZxaW13MjJRWVJUSDRGMGdoSlFDMUxvS0RtOWZNU0dQVGFwT0VSckg0bDQycEoyeXYza3RTNFcwazU1cm1pTFY0U2ZrNDRVUGo1czlPd3FhcEt0Yzg2LTZJbzhIYUtfeExJb3lWemRmeUsyX3FsWlU?oc=5",
+   "summary": "Eric Trump loses $1bn as his family’s crypto empire collapses The Times",
+   "published": 1797276909,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797284460,
+   "id": "eab269de3e7063a8",
+   "score": -0.978,
+   "words": [
+    "collapses",
+    "loses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4b3f1d1e53cbbee": {
+   "title": "Ethereum’s share of tokenized real-world assets falls to 36.5%, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aeGtjTXlhME5HN3NkU1FzalR4VWJHZ0thNEN1eWw5OEJ5a2JaZk1qZWR1amJYNmFHckxnaERzdEVLRWNSYmJ6VXZ0NW03bEVCM004MXhwVWxFRmZDbVJXSzJTZHhKLVFidUlTeDBhUDJydw?oc=5",
+   "summary": "Ethereum’s share of tokenized real-world assets falls to 36.5%, Token Terminal data shows Crypto Briefing",
+   "published": 1797283600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797284460,
+   "id": "f4b3f1d1e53cbbee",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5076e48bc16f4d95": {
+   "title": "Dogecoin price Today at 2:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfMnkwUjhyNXJWZ01xeXJBandvX3hIODI0VzVCbFpRekRRRG1XRUYxdGR0S0ltdUZLaWl6ZC1sOHBmMklIZ3o2QVA2QjM2ZHF6dEp5aUpONVIwT1N3dW1yZll6M3VQQjRDWGJTWE8yVVdlY1pXbkE?oc=5",
+   "summary": "Dogecoin price Today at 2:15 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1797275344,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797284460,
+   "id": "5076e48bc16f4d95",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4631e3ca15358c3f": {
+   "title": "Massachusetts high court upholds Kalshi sports injunction in state-court first - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVZOaEpXOURLdFVwM0M3Z3lrRHBKVGZNSFpLSTliQjVrdHpCM3NkbmM0TFR2eUZFVVFlSTZPTmlIUl9Rd0RDX001ZGFidVdSbksyS0QydGl3cFp3bk92bzVVNTlLc2xSaUlGUENxTEVfSUI1QTJFVGFtMDVnWXVJZXFmY3d4RFQ2Z3daMGpTek9jdFRDazBzelJDaWJRbC00bmxXSUdoOWVWekt6bFE?oc=5",
+   "summary": "Massachusetts high court upholds Kalshi sports injunction in state-court first Cryptopolitan",
+   "published": 1797282900,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797284460,
+   "id": "4631e3ca15358c3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "33814e2ed799d10e": {
+   "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Arizona Daily Star",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWJHY1M0WFo1QVJFSzBIalVjeWVvYnBNTlBJci14Sm83aDJJTUprSURvTlo5dzdLVTFDN01Rd2x5U1psU0hyZ2t4VDJCYUNKYlVubjJxR2NJcngwckNWRktIOGRhby1KeDBQWVVwSFFySldJNl85ci02ckFIUFNGRF9VRk1YeDdaX2hJ?oc=5",
+   "summary": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune Arizona Daily Star",
+   "published": 1797259500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797284460,
+   "id": "33814e2ed799d10e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "9ff712d9441e10d0": {
+   "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - STLtoday.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczZkVDQxWkQ2LUIzNF9jYy1zUU5xc2l2d3ZjOFp3UXM5RW9waWszSU5xNEd2UWNla2N5d3dCdHctcVNZeUMxZ196ZHRodFEyaDZZb2k0QmFIbTgxOTZoTkt3alFDUHJzWGJhc3o1OE9OdzZJcmlLazZGdk01NVlVUWxyeEg1VHNqQ0hlcGo4aVR2Qkk?oc=5",
+   "summary": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune STLtoday.com",
+   "published": 1797259500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797284460,
+   "id": "9ff712d9441e10d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
