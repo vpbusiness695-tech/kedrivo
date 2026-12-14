@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1433.08,
    "entry_ts": 1797207659,
-   "checked": 1797216066,
+   "checked": 1797216660,
    "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "188",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.73,
-   "last_price": 40.37,
+   "unrealized": 16.16,
+   "last_price": 40.55,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 2392.52,
    "entry_ts": 1797214852,
-   "checked": 1797214852,
+   "checked": 1797216660,
    "reason": "„Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com“; sentiment BNB −0,30 (3 zpráv za 24 h); trend: cena 450,12 $ pod 50h průměrem 451,53 $; RSI 14: 50",
    "quality": 65,
    "trend_ok": true,
    "suggestion_id": "196",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.67,
-   "last_price": 450.12,
+   "unrealized": -7.84,
+   "last_price": 451.28,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -12986,14 +12986,14 @@
   ],
   [
    1797214852,
-   1692.22
+   1690.81
   ]
  ],
  "next_id": 187,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797216066,
-  1692.22
+  1797216660,
+  1690.81
  ]
 }
