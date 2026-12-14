@@ -1,125 +1,6 @@
 {
  "next_id": 226,
  "items": {
-  "16": {
-   "coin": "BTC",
-   "direction": "short",
-   "quality": 74,
-   "components": {
-    "shoda zpráv a trendu": 29.1,
-    "síla sentimentu": 10.0,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
-    "volatilita": 10.0
-   },
-   "why": "shoda zpráv a trendu 29, síla sentimentu 10",
-   "entry": 58748,
-   "sl": 59413.26178685022,
-   "tp1": 57750.107319724666,
-   "tp2": 57417.47642629956,
-   "tp": 57417.47642629956,
-   "sl_dist": 665.2617868502206,
-   "qty": 0.013168895142758964,
-   "notional": 773.6462518468036,
-   "risk_usd": 9.85,
-   "profit_tp1": 7.387499999999999,
-   "profit_full": 17.237499999999997,
-   "rr": 2.0,
-   "size_factor": 0.25,
-   "reasons": [
-    "sentiment BTC +0,01 (127 zpráv za 24 h)",
-    "trend: cena 58 748 $ pod 50h průměrem 59 383 $ (−1,07 %)",
-    "RSI 14: 46",
-    "ATR 14 h: 443,51 $ (0,75 %)",
-    "riziko trhu: 🟢 Nízké (33/100)"
-   ],
-   "reason_short": "„Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance“; sentiment BTC +0,01 (127 zpráv za 24 h); trend: cena 58 748 $ pod 50h průměrem 59 383 $; RSI 14: 46",
-   "news": [
-    {
-     "title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTzkySkh4R1U2V0d3aTc4Z2JLOHg4cFJmMjBvTmp1Tm9QNy0yMjRkZjhSOWlONnJHTkVJWExKQ1BoYkpQMzdWNU50ZGhFRm9zQlBPMFltM1Q5Mkc0Z2lZTHJnSDBVVThJUDZzb180SHZNeTFlWkw5Tjg5NjZNMzcxWXJ5YTlRZkNSV1JIb3N1eC1HZjl3WktPa2dyMHRTdw?oc=5",
-     "source": "Google News: bitcoin",
-     "score": -0.929,
-     "count": 1
-    },
-    {
-     "title": "Mercado Bitcoin Restores Order-Book Trading After Hack - The Defiant",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSzJlMy1iVEJQUlZURXpkQ25fY0NKWGFaVUszYV9DMGJ1V0ozQ2V3TExZYTZKVG9YODRFZEV3OVBmSThNTDhvRmJvS2cwOXpVbFdOTUR2TXg3aXlrOGNkeC01LU1Qd2hwdHowVU1tdEFIUlVId1VkOUJhd2RtcGplTDZVbDhSQXo3ZllLSDdYcFQ?oc=5",
-     "source": "Google News: bitcoin",
-     "score": -0.901,
-     "count": 2
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 59 413 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 383 $.",
-   "ts": 1796071262,
-   "valid_until": 1796080271,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 59382.53599999999,
-   "rsi": 46.47412530679618,
-   "signal_type": "zpravy",
-   "atr": 443.50785790014703,
-   "base_risk_usd": 39.4,
-   "normal_risk_usd": 39.4,
-   "market_factor": 1.0,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "70–79",
-    "n": 2,
-    "winrate": 50.0,
-    "winrate_low": 12.1,
-    "kelly": null,
-    "why": "zatím neověřeno – 2/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance",
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [
-     "ETH short",
-     "XRP short"
-    ],
-    "factor": 0.25,
-    "notes": [
-     "Už máš otevřeno: ETH short, XRP short. Velikost snížena na 25 % kvůli korelaci."
-    ],
-    "risk_after_pct": 2.02,
-    "risk_limit_pct": 4.0,
-    "notional_after": 3510.14
-   },
-   "id": "16",
-   "status": "beru",
-   "auto": false,
-   "messages": [
-    150
-   ],
-   "checked_ts": 1796073071,
-   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>58 188 $</b>\nStop-loss: <b>58 840 $</b> (1,5 × ATR)\nCíl 1: <b>57 209 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>56 883 $</b> (2R)\nVelikost: <b>25 % (skóre 70–79, zatím neověřeno – 1/50 obchodů; korelace s ETH short, XRP short)</b>\nPozice: 0,01341 BTC ≈ 780,49 $\nRiziko: <b>9,85 $</b> · zisk při cíli 1: 7,39 $ · při cíli 2 celkem: <b>17,24 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOTzkySkh4R1U2V0d3aTc4Z2JLOHg4cFJmMjBvTmp1Tm9QNy0yMjRkZjhSOWlONnJHTkVJWExKQ1BoYkpQMzdWNU50ZGhFRm9zQlBPMFltM1Q5Mkc0Z2lZTHJnSDBVVThJUDZzb180SHZNeTFlWkw5Tjg5NjZNMzcxWXJ5YTlRZkNSV1JIb3N1eC1HZjl3WktPa2dyMHRTdw?oc=5\">Trader who nailed 2018 Bitcoin crash admits his model is broken - Yahoo Finance</a> (Google News: bitcoin, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPSzJlMy1iVEJQUlZURXpkQ25fY0NKWGFaVUszYV9DMGJ1V0ozQ2V3TExZYTZKVG9YODRFZEV3OVBmSThNTDhvRmJvS2cwOXpVbFdOTUR2TXg3aXlrOGNkeC01LU1Qd2hwdHowVU1tdEFIUlVId1VkOUJhd2RtcGplTDZVbDhSQXo3ZllLSDdYcFQ?oc=5\">Mercado Bitcoin Restores Order-Book Trading After Hack - The Defiant</a> (Google News: bitcoin, −0,90, 2× zdroje)\n• sentiment BTC +0,00 (126 zpráv za 24 h)\n• trend: cena 58 188 $ pod 50h průměrem 59 398 $ (−2,04 %)\n• RSI 14: 35\n• ATR 14 h: 434,95 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (29/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 58 840 $ nebo se hodinová svíčka uzavře nad 50h průměrem 59 398 $.\n⏳ Platí do 23:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (2 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 82\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796073071,
-   "trade_id": 5,
-   "decided_ts": 1796073071
-  },
   "17": {
    "coin": "SOL",
    "direction": "long",
@@ -20490,16 +20371,16 @@
   "195": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 73,
+   "quality": 72,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 13.1,
+    "síla sentimentu": 12.5,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 13",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 12",
    "entry": 46566,
    "sl": 46983.82002553525,
    "tp1": 45939.26996169713,
@@ -20514,13 +20395,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,05 (145 zpráv za 24 h)",
-    "trend: cena 46 562 $ pod 50h průměrem 47 228 $ (−1,41 %)",
+    "sentiment BTC −0,04 (143 zpráv za 24 h)",
+    "trend: cena 46 577 $ pod 50h průměrem 47 205 $ (−1,33 %)",
     "RSI 14: 39",
-    "ATR 14 h: 278,83 $ (0,60 %)",
-    "riziko trhu: 🟡 Střední (35/100)"
+    "ATR 14 h: 288,81 $ (0,62 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Bitcoin Crash Warning Grows as 2026 Market Cap Loss Hits Record - CoinGabbar“; sentiment BTC −0,05 (145 zpráv za 24 h); trend: cena 46 562 $ pod 50h průměrem 47 228 $; RSI 14: 39",
+   "reason_short": "„Bitcoin Crash Warning Grows as 2026 Market Cap Loss Hits Record - CoinGabbar“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 577 $ pod 50h průměrem 47 205 $; RSI 14: 39",
    "news": [
     {
      "title": "Bitcoin Crash Warning Grows as 2026 Market Cap Loss Hits Record - CoinGabbar",
@@ -20539,7 +20420,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 984 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 228 $.",
    "ts": 1797214852,
-   "valid_until": 1797287478,
+   "valid_until": 1797288062,
    "paper": true,
    "trend_ok": true,
    "sma50": 47227.818,
@@ -20587,7 +20468,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1857.9
+    "notional_after": 1802.61
    },
    "id": "195",
    "status": "novy",
@@ -20595,7 +20476,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797280278,
+   "checked_ts": 1797280862,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797279661
   },
@@ -24018,14 +23899,18 @@
     "notional_after": 608.76
    },
    "id": "225",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3753
    ],
    "checked_ts": 1797280278,
    "updated_ts": 1797279063,
-   "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 28, RSI 10\n\nVstup: <b>40,32 $</b>\nStop-loss: <b>39,73 $</b> (1,5 × ATR)\nCíl 1: <b>41,20 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41,50 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 37/50 obchodů)</b>\nPozice: 59,94662 LTC ≈ 2 417,05 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE0xREFtWGRVZ1d3UmJ6QTF5b25BSzFPbzJOV1RfVFlSa3QtakpEdy1HUERnUlRseVA5OWxSX0I3Z3N0UmsxVmR5OUtGbFBYX1BEVXhacWZMQXJ3Rlk2TS1YMkJrcTdTX0xUOWJJSFBTbzM4RnhiSFNQRVNhTQ?oc=5\">Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo</a> (Google News: litecoin, +0,64)\n• sentiment LTC +0,64 (1 zpráv za 24 h)\n• trend: cena 40,32 $ nad 50h průměrem 39,80 $ (+1,30 %)\n• RSI 14: 61\n• ATR 14 h: 0,3919 $ (0,97 %)\n• riziko trhu: 🟢 Nízké (33/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 39,73 $ nebo se hodinová svíčka uzavře pod 50h průměrem 39,80 $.\n⏳ Platí do 22:47 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 22×, úspěšnost 41 %, průměr −0,23R\n🥈 Druhý nejlepší: BNB short se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 28, RSI 10\n\nVstup: <b>40,32 $</b>\nStop-loss: <b>39,73 $</b> (1,5 × ATR)\nCíl 1: <b>41,20 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41,50 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 37/50 obchodů)</b>\nPozice: 59,94662 LTC ≈ 2 417,05 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE0xREFtWGRVZ1d3UmJ6QTF5b25BSzFPbzJOV1RfVFlSa3QtakpEdy1HUERnUlRseVA5OWxSX0I3Z3N0UmsxVmR5OUtGbFBYX1BEVXhacWZMQXJ3Rlk2TS1YMkJrcTdTX0xUOWJJSFBTbzM4RnhiSFNQRVNhTQ?oc=5\">Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo</a> (Google News: litecoin, +0,64)\n• sentiment LTC +0,64 (1 zpráv za 24 h)\n• trend: cena 40,32 $ nad 50h průměrem 39,80 $ (+1,30 %)\n• RSI 14: 61\n• ATR 14 h: 0,3919 $ (0,97 %)\n• riziko trhu: 🟢 Nízké (33/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 39,73 $ nebo se hodinová svíčka uzavře pod 50h průměrem 39,80 $.\n⏳ Platí do 22:47 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 22×, úspěšnost 41 %, průměr −0,23R\n🥈 Druhý nejlepší: BNB short se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "skóre kleslo na 54",
+   "closed_ts": 1797280862,
+   "tracked": true,
+   "trade_id": 216
   }
  }
 }

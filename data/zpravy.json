@@ -21,64 +21,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "9649dc141ef5b015": {
-   "title": "Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDlaVzRnX2NVQjQzTEctdlJXZG1YMVFMR2UxZzhQY0dHc1BzMGtuN0xUTlZubk1JODF1YUlKS1l6Mkx6NFhQYTF6OF95cU9DYms1RFhDM1ByUjNyWXp5MGtkb0p3S01lR2ZmZ183Y0FiQmFLNnVKVHBVcnFKMF82UDVQSkFMLUZ0ZmFPN0tVbHQwOGZMbDB2SnRQbnYzWWlsOHdjTF9WMW84YkswSTlDdmh4X3dXQQ?oc=5",
-   "summary": "Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them The Motley Fool",
-   "published": 1797107642,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797108661,
-   "id": "9649dc141ef5b015",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "dea4fadeda47ee8c": {
-   "title": "Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnhvaTVOQkJTa1o5OGQ5RU1qdjJRNzA0Q2xmVVl5SjFaTU9RSHdXSTFzYXVXalY0dFFlRDVvbHZtM0ZseXZyWjRyajdRNkE3OS1PQzNUdlotQmx2aG1GSWpxWDBOaDFNeFhPci12ZEFiOVNxQTlkWE05TDVPX1FZX1RKSldTcEpuM3VNdmdSWVRlMlVKbjFFcjRrV2lZNGx5OWJvUmVkVm1FbWZkYUZrcldnWkt6UU9INTIwLVA1ZG1VdEd6N1JaUDl2R3lUOVdr?oc=5",
-   "summary": "Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? 24/7 Wall St.",
-   "published": 1797108060,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797108661,
-   "id": "dea4fadeda47ee8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e1fb8cc2807d7f88": {
-   "title": "Planned Ethereum upgrade could deepen security focus on quantum and AI risk - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQW15bk90SjYyc1kxMHVJMzBvN2lNd0hpRXJyQ21oZmtYeFN4S0xWTFk1ZXVZaHlUcFV2cVZtakJHNEpXaDhlOXdPdGF1c01ReTg1d2duT3h4QWJvS2x4c09IMThQSW5tWFlwOHRJUTZyWTB5NEQzODVJWHRQMjdTbFJUMXBlUmlDX3c5eHZQQ05XeWx3a1ZaOTMydEpudw?oc=5",
-   "summary": "Planned Ethereum upgrade could deepen security focus on quantum and AI risk Traders Union",
-   "published": 1797107904,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797108661,
-   "id": "e1fb8cc2807d7f88",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "92ba2d8e51810f0b": {
    "title": "Solana and BNB Chain hold about 67% of tokenized stocks’ market cap, excluding ETFs, according to Token Terminal. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjdWOWFxbFBoaWdaUUNFbC1neTEwTzMwb1hXbU9JNTRrWWh4S29laHdlNGp5YS1rajFEUWhjWnYtd2lSWmhxVWstUlJPZ0VDem1TQnJoM19MSVdxd3dIeXdtVTlWLU1hMk42RFRFUEVVakZuYWpuakJLYllvSmQ5ZEJJcDZKWmstYkF5ZWhjTDlwZ1AtVFE?oc=5",
@@ -97,44 +39,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "eba03b5c46f5293a": {
-   "title": "Nigeria SEC Grants Blockchain.com Subsidiary Full Exchange Registration - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mMWtreUJCQXEwUEJWRnEzdVFtOFlyc2FKRzdIMWtEMlVZMU15MlZkQUNSQWw5Nk44d2UyWlVlaFZHR3BOM1Y2bDRVSDlnanFzdjdJSkhTYlBaNUU?oc=5",
-   "summary": "Nigeria SEC Grants Blockchain.com Subsidiary Full Exchange Registration www.tokenpost.com",
-   "published": 1797108045,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797108661,
-   "id": "eba03b5c46f5293a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "168860331b732ce2": {
-   "title": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWEozYnVFUkRVTlpHeTNNY3VxTFVaelZxWGZ2azBRVm1nc2VCR2JPWGdhLUIzZ3FlV0JRRThoZkUzck93Sm1HaHhubXpKTmw5N1cwT3JXOHpmLURKTjhiUzdtQmlJZWFoNWw5SkVybEVmYWwzaE5XWDJkYUZNNm5xRXlRYy1wWHJaNGlBTUNQMEhFXzh3MzVvcy1MUi1FeGw5ZkhSQWE4dnBPa29naVhwdXJqRlp6cWhPS3JMekkzQXdGWWQ5QjFWR2ZHNHJ3bUxzZUhvc2VpcHFsZXo4MDltaTNFMA?oc=5",
-   "summary": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? The Globe and Mail",
-   "published": 1797107495,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797109288,
-   "id": "168860331b732ce2",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "00cf74a63ecd4248": {
@@ -157,27 +61,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3797e5147c7d2cb7": {
-   "title": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVN0UWM4QktqaVZPSjlncVdOWG5wQmJ2QUNXUXNBM3V3NjJHdDVQZDhIM1NrUjdjZG8xNU5yRVA3Z2FiaXpyaGMyd1ZVVHRFOV9Sc3NjcTViemxtcFM4bGxiY1ozTTlEMkZVNzZEc0thQVZhalB2X2YyNURONGFaalhwTjZwZ0RVNUc1cW5OWlpDOEVfU3JVT1hoeEpSN3pL?oc=5",
-   "summary": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival Bitcoin News",
-   "published": 1797107930,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797109288,
-   "id": "3797e5147c7d2cb7",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fa9c5e3f737ccb93": {
    "title": "Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.",
@@ -1373,23 +1256,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab10d4391bd88c85": {
-   "title": "PI近24小时涨超12%，一度触及0.05491美元 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsRHhnU3NnSnQ0ejd6UVlQNEJyMW1NM2ZXTjRKUVhSMnhQTmJkQ2ZRM0RSNURHcU1IVE93dy02ek1RaWtUdENnMVFCNUxnejdyMzdLelZHWm9waTBNa2cxLTk1c2JDN2psVFBoUk5TM1RVRFJPZ3o2bnJUbUJBOUU?oc=5",
-   "summary": "PI近24小时涨超12%，一度触及0.05491美元 CryptoRank",
-   "published": 1797107967,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797115855,
-   "id": "ab10d4391bd88c85",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -44831,7 +44697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "e8d5dbb73baf4ea2": {
    "title": "EFG Bank’s first live tokenized transactions put a note and fund on Solana - Cryptonews.net",
@@ -47201,7 +47067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ca589ec6176e7996": {
    "title": "1 SOL to CLANKER - Solana to tokenbot Live Exchange Rate - Bleap",
@@ -47873,7 +47739,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6ee6690e8517d095": {
    "title": "1 SPYX to ETH - SP500 xStock to Ethereum Live Exchange Rate - Bleap",
@@ -47931,7 +47797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "71bfbe488bd8335b": {
    "title": "1 SOL to COOKIE - Solana to Cookie DAO Live Exchange Rate - Bleap",
@@ -47950,7 +47816,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "fe17a6a2029d02b6": {
    "title": "1 METADEAD to SOL - Meta Rug Us Again to Solana Live Exchange Rate - Bleap",
@@ -48903,7 +48769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "991dc7cd454ea1a7": {
    "title": "1 XRP to FORTHNITE - Ripple to Forthnite Live Exchange Rate - Bleap",
@@ -49284,7 +49150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f8ce8cf3c5f6fa71": {
    "title": "1 WET to SOL - HumidiFi to Solana Live Exchange Rate - Bleap",
@@ -49303,7 +49169,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "25d6a554fd1d33df": {
    "title": "1 SOL to GRT - Solana to The Graph Live Exchange Rate - Bleap",
@@ -49972,7 +49838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "72f8801a4b46cd76": {
    "title": "1 HY to ETH - Hooke Yang to Ethereum Live Exchange Rate - Bleap",
@@ -50010,7 +49876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "af3ee28ccc77654c": {
    "title": "1 SOL to QQQX - Solana to Nasdaq xStock Live Exchange Rate - Bleap",
@@ -50239,7 +50105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "a715921895879af5": {
    "title": "1 BNB to KAKI - Binance Coin to Doge KaKi Live Exchange Rate - Bleap",
@@ -50623,7 +50489,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4b5c8ffe6eeeb8c1": {
    "title": "1 SOL to LCS - Solana to LocalCoinSwap Live Exchange Rate - Bleap",
@@ -50680,7 +50546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "1230eb47116793b3": {
    "title": "1 XRP to ZEC - Ripple to Zcash Live Exchange Rate - Bleap",
@@ -52663,7 +52529,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2c9e96746ded827d": {
    "title": "Asia’s Stock Bounce Runs Into Rate Hikes And Nvidia Heat - Finimize",
@@ -53751,7 +53617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "356012ee80ef82ee": {
    "title": "Dogecoin price on Dec 14, 2026 at 11am EST Prediction Market - Robinhood",
@@ -54471,7 +54337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "4e4288c54ac80bb4": {
    "title": "1 XRP to SOLCHY - Ripple to Solchy Live Exchange Rate - Bleap",
@@ -55137,7 +55003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "751b152924c240a4": {
    "title": "1 HYPE to SOL - HYPE to Solana Live Exchange Rate - Bleap",
@@ -55156,7 +55022,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "b3786873faf7e053": {
    "title": "1 PUMPBALL to SOL - pumpball to Solana Live Exchange Rate - Bleap",
@@ -55175,7 +55041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "eddd876cad100ae8": {
    "title": "1 GOTF to SOL - GOTF to Solana Live Exchange Rate - Bleap",
@@ -55664,7 +55530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "e5a8a9e9258b2b5e": {
    "title": "💥BREAKING: Bitcoin developer proposes new upgrade to protect solana:E4Ap4icMLwKot8rkkTbq5JkS5kZxt5XCE3yfxbzYBjHx from future quantum attacks. It would introduce a new address type that keeps public keys hidden until users spend their coins. Tim - Moomoo",
@@ -55705,7 +55571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "b6c37e09e0ddc5bf": {
    "title": "Ross finance expert on Fed move to raise interest rates for 2nd time in 3 months in bid to curb inflation - University of Michigan's Ross School of Business",
@@ -56334,7 +56200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "1bf8cac5d4aac465": {
    "title": "1 PINO to ETH - Pino to Ethereum Live Exchange Rate - Bleap",
@@ -58987,7 +58853,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aded821770820aec": {
    "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny - Yahoo Finance",
@@ -59334,7 +59200,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d2d227486df34475": {
    "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny - The Globe and Mail",
@@ -60189,7 +60055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d9d08685f78cbd56": {
    "title": "1 CHF to AVAX - Swiss Franc to Binance-Peg Avalanche Live Exchange Rate - Bleap",
@@ -60278,7 +60144,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c130c263b57e357": {
    "title": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft - The Globe and Mail",
@@ -60496,6 +60362,308 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "9cc551377b3dce94": {
+   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "summary": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
+   "published": 1797280328,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "9cc551377b3dce94",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cf3ffaadf3751816": {
+   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+   "summary": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
+   "published": 1797280562,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "cf3ffaadf3751816",
+   "score": 0.314,
+   "words": [
+    "launches",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "232b9d0a3efa25e8": {
+   "title": "Strategy buys 500 Bitcoin as BTC struggles to reclaim $48,000 - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUZEZGFBZjVxNkJRb0hHVUFlZGVyYXFPUkVoZGMxbXhNTlNmTTJnR29fekNYU2lqdlFCMzdsM3ZpMDFINjdRSS1xZVdyejZtYWo1YkhWOGlxU3hTMmFGN0JyMzJXbkNTS25RNVIxSDJXVWhBbjJZa0xDU0dRZ19ZS1o4YmRMVHJGSHowQm5NTWEzYXBKOXpzOTdxMWNub3N5cWxIcUJZYTZPN29zaGhVU0pjMHF5a0FfYzRtbw?oc=5",
+   "summary": "Strategy buys 500 Bitcoin as BTC struggles to reclaim $48,000 FXStreet",
+   "published": 1797280013,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "232b9d0a3efa25e8",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9da17ab8f6663b7": {
+   "title": "Bitmine Buys 7,578 ETH and Sits Just Below Its 5% Ethereum Cap - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSjJpd1RFYmw0REhLaHBCS0JlaC1mUk5PN1dwaktTWFlvWkVhNjhGbmpiSkNjakpJUVU3WUFobW5jeUt4SVZPODVWbUZxNHRnVVRpeEpWM1NGLUxlWVlCN3JLSm5Ja0RnZmo4ZmJ3Sks3TXhxOVVWVEVVc1dvQzI5cWQ1enBqaGdiYWtwNWV3VXk?oc=5",
+   "summary": "Bitmine Buys 7,578 ETH and Sits Just Below Its 5% Ethereum Cap PrimeXBT",
+   "published": 1797278525,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "a9da17ab8f6663b7",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe1e3916f8e19651": {
+   "title": "Optimism layoffs affect about half of OP Labs; BN254 issue delays fast withdrawals - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSZ0NWcnRBUWZOV2ZCMDhOT0FDWTFHRmhzN25UVEM4cU1mV3lOMUFPbkpGeXlwejFmTzVvdUhMb2dXTUlvNnB4UGQteDExWDlHQVpZVnkwaEN1aDI3?oc=5",
+   "summary": "Optimism layoffs affect about half of OP Labs; BN254 issue delays fast withdrawals Cryptonews.net",
+   "published": 1797280691,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "fe1e3916f8e19651",
+   "score": -0.782,
+   "words": [
+    "delays",
+    "layoffs"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "737c5afa9e7fdd47": {
+   "title": "Solana’s daily MACD histogram turns positive, but the downtrend still holds - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6TURmYmRmanExQTJlcVFyQXYxSkp6WnJEUDRhNTlETlF5cVVQdlJuSkhiOHRVOWNpaEVGNFQxUnd2YlVXNzRPM2RnbEFVWUw1al9hQ0tSOTZZU1E?oc=5",
+   "summary": "Solana’s daily MACD histogram turns positive, but the downtrend still holds Cryptonews.net",
+   "published": 1797280689,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "737c5afa9e7fdd47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c9c44ee12c80726": {
+   "title": "50 SOL to POL - Solana to Polygon Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CY2RfYi02TFQ3OVdzYjV5bHMzRHVFMm1HenQ0MnZlUFl3cElKeXRDcDBfN1N5ZFB2dTFnbjlaZndMNHJyUjdfUlRUcklUemdudTlvREZuZlUyci1vNXNob0g2UlRoVG8?oc=5",
+   "summary": "50 SOL to POL - Solana to Polygon Live Exchange Rate Bleap",
+   "published": 1797251404,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "7c9c44ee12c80726",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "d2c17baf4b42c029": {
+   "title": "Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEZoTVZWUVBTVmRHMmpUNS1nX0l3N0ZfVXEyb1BEdXAtYmxSVDJocU9wRUlaRW9tUXpoUEJ0WmhvRnlGWFNDdWNVZFdDLWFFVWp1WGdSTHlfWUdZSnB4WG13Z1NtMXVvelJEeExMNzhQbjd2LVJkZFd0QThyRXhTcV81a3JlM05pdkNjcDk4VW90Y3hhWUVFYkFlUXlMVWRxYmc?oc=5",
+   "summary": "Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target Yahoo Finance",
+   "published": 1797278400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "d2c17baf4b42c029",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9574d9efb63c09e0": {
+   "title": "‘Smart Money’ Hayes Buys Back These Alts After 45% Drop - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWlpZNkRwSVBfcEdrSFVXV3dtQzJ2ZGlwcUtUVXM0TnY3TmRjTlVOTng3bEFuNHdXQ0txQVhUT0FQYm1ZNTR2akJ3WHMtZktPbHhEZTBWaDRVaGI4bjlyU2ZobXlEMUY1aUhoc1oyVGQ5QkZDWG52MUVFbWJHWlQzZw?oc=5",
+   "summary": "‘Smart Money’ Hayes Buys Back These Alts After 45% Drop DailyCoin",
+   "published": 1797280500,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "9574d9efb63c09e0",
+   "score": -0.075,
+   "words": [
+    "buys",
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f302a572ff80263": {
+   "title": "A $107 Million Week for Crypto: 42 Altcoins on the List - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaC1Pc1I1ZmtKNk9ZNHpYSDh0QkhFRHc4LTRCd21BUDFWVEZuRGUtWFJBaVlPZVZiWmljMmIwbEp6RHZoVmgybkl2QzZiYWZRbnQ1ekxJdmJfUEJvTnlieUdtX0pKNkRCZVVKWmo5RnA3OWx2ajJrVXJPRkh4MGN0MFZFWlJsSWpxUEdMMkktbU5XRVhZaExr?oc=5",
+   "summary": "A $107 Million Week for Crypto: 42 Altcoins on the List Koin Bülteni",
+   "published": 1797252435,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797280862,
+   "id": "8f302a572ff80263",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e15191953742a42": {
+   "title": "Mica and crypto:“Europe has written the rules that reward people for leaving” - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03S2hBYWlJcUlxR2pSVzZpZVBvX3JKVjFleEZ6enR2c19ZYmxjNGRnSlg3Uk9pTnl3SFI1VjNIaTdtWjJMUkdpQ0tOOFR4ZktZUWRmTzlR?oc=5",
+   "summary": "Mica and crypto:“Europe has written the rules that reward people for leaving” Cryptonews.net",
+   "published": 1797280648,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797280862,
+   "id": "5e15191953742a42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db4c888067ee9abd": {
+   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers - The Block",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnZDRVZ6RzAwNHRIaGh3M2lIcUt2dDJ6X1VMWlE0RnUzdXE5MEJPLXBsZFEzSWk0YzVaYVZaMXQ5RGpxQWFkeG1CMHNnQ1hYMjhIREl0X3VkX2gwNWp3T0hrLXRBRFRIWGNwMHdFTUR6d2tXWmcybGxueVdvei15eTVfajN6eFFpdVpRSFJTVDlqSndLUHQ1dUFvcVhhWTVCLTBEanJqQ2MyQzR6aDFwUndVZDNJR3JncE8xRllpZDF2S3RaNkJZQnotcmhhUQ?oc=5",
+   "summary": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers The Block",
+   "published": 1797280320,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797280862,
+   "id": "db4c888067ee9abd",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b620b0f1d6c06fad": {
+   "title": "Here is Why Bank of America Cut its Nvidia Stock Price Target for 2027 by Over 35% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTENhLXI0WnA3b041NlVJenRJVkNFRVluQ3BGX3E5Q01mLU1yRzREQmsxcW1hRnV1cVpGZkI5cFpES3FIVWpaeUZwcjlvSnpQYTlPMHdZMnRSZnR2WkFmUjdrRkhpZTJ5emtnM0FrUEN2dHVNUVhQdjhhcFdPSUNhQndERXRRemUzSDdDdm5HNEtJdkNEWjBjS0hKOWM1dmpaZDN2cEtXUnFwTUQ3VHJFUFVYek9nWUs1VkVhYW0tQjZ2WHAzcjdfMGJhWXk4MTI2TVJockY2cWM?oc=5",
+   "summary": "Here is Why Bank of America Cut its Nvidia Stock Price Target for 2027 by Over 35% TradingView",
+   "published": 1797273087,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797280862,
+   "id": "b620b0f1d6c06fad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b3f14b08c69030d4": {
+   "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQWwtWXJObW13dDlUQnJvQkZCc2loRFM4XzJEUElkTUhrbV9ZY1RhOGR5bDZqLWVJNXFMcVljWUZXckFaZVpHVDVINndDYnZpMGstV04tYWhjZFB1SE1KNUxvQklmSXE0c1dmU25PY1dKZkFHQWRnX3U3bVZLVjhhYnlOV3d3Qzlsa242YUlPT19IdkswV3h4MXdTUHUzZlZDLW1IMXREU2VYZTgxaXNPYzU5amdPa2lqd3FUdllsc1FFOGlDb3VlV0JHZXE5aXBDbzJyWnpKOGVFWmpjU2c?oc=5",
+   "summary": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 The Globe and Mail",
+   "published": 1797278254,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797280862,
+   "id": "b3f14b08c69030d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b2fbad63a66536fd": {
+   "title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPanBXOEdFRjVFQnpTMEJqNjFkZE1YVEN6c0o1LVRqcldqUWlnam5JVlRNblp4OWtKUGNTTWlTX3VXQjFYeFh6OWNhQ2g2cFloZWVialMzdFRPU1hDOWNSNjZhZzRZWjRtLW9SUUFaXzFETi1rQWw2bUlaUkFwOXNaakdEMzhOOGI2Y2t2aEhIZEM5bndyc1hSR1FjcUtjOWxaeDFiRHVaTnFjMUdlZFNMUkI2VF9aLXRBMURscmVHS1V2VXJNc1BEdjg3RV9GcTBIYUdTNjZHazAzNTEybXVpTlQyVURNcjRvRklyYktTZw?oc=5",
+   "summary": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang TradingView",
+   "published": 1797274611,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797280862,
+   "id": "b2fbad63a66536fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "41c351a38eb0be78": {
+   "title": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVG9wQzZNckkyUFpHTlUzNlZ5aFZGemU0enZIMncwOVkzZlA2VDZCOHRicHNzbWJoMUVZU3VWMlQ1amxKanBSdEd0T2k4SXR0THROYVRLSEpjNWUwb2ZVMGVadS1vNms1Slo2RlluZ2xBTDhpYUE1bTdjOHN5V3laLTVmUFl0cUl1NHhOZ2dBaTlVbXhDTFBndGhEakFtSXVjOTBMNGZzTHVGd01meUtjZ21B?oc=5",
+   "summary": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own? The Motley Fool",
+   "published": 1797280262,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797280862,
+   "id": "41c351a38eb0be78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
