@@ -16,15 +16,15 @@
    "risk_usd": 9.83,
    "notional": 943.0,
    "entry_ts": 1797261066,
-   "checked": 1797268264,
+   "checked": 1797268869,
    "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.38,
-   "unrealized": 11.17,
-   "last_price": 1445.27,
+   "unrealized": 11.02,
+   "last_price": 1445.73,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -9026,6 +9026,10 @@
   [
    1797265269,
    2066.65
+  ],
+  [
+   1797268869,
+   2066.5
   ]
  ],
  "next_id": 127,
