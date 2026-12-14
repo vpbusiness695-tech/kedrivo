@@ -16,15 +16,15 @@
    "risk_usd": 22.24,
    "notional": 3415.09,
    "entry_ts": 1797204061,
-   "checked": 1797206493,
+   "checked": 1797207061,
    "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.14,
-   "last_price": 448.88,
+   "unrealized": 1.86,
+   "last_price": 449.84,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 22.24,
    "notional": 2756.31,
    "entry_ts": 1797205254,
-   "checked": 1797206493,
+   "checked": 1797207061,
    "reason": "„Hylo Exploit: Hacker Moves 1,428 ETH ($2.09M) to Sky - shattered.io“; sentiment ETH +0,00 (26 zpráv za 24 h); trend: cena 1 472 $ pod 50h průměrem 1 476 $; RSI 14: 43",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.84,
-   "last_price": 1470.39,
+   "unrealized": -5.23,
+   "last_price": 1473.63,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -4650,14 +4650,14 @@
   ],
   [
    1797206493,
-   2234.04
+   2220.69
   ]
  ],
  "next_id": 61,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797205852,
-  2230.63
+  1797207061,
+  2220.69
  ]
 }

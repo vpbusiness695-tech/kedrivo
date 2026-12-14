@@ -1,60 +1,5 @@
 {
  "articles": {
-  "0a4244e38d87654b": {
-   "title": "XRP price at Dec 11, 2026 at 8pm EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHFVQV9PN1loLS1LMVVjRjZ0a2xJSW05MzI3SFpBU01QYnlNb3F1azdieDk0SEZWVlgxclJTNktGbTZSamFIdEdKWEpGMkIxRnM3Nkt4UkwzQU5GV211b2NsRGFPU3UwSXMtNXBJb1F5dGtsc0FGN3Q2NTg2VVhNeDBsYVhFb1QwUVNDNnAtUXdzVjI0SDBuWUlXNDRoXzk3MS1ncV9DeGNxRDFYRHc?oc=5",
-   "summary": "XRP price at Dec 11, 2026 at 8pm EST Prediction Market Robinhood",
-   "published": 1797033794,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797034259,
-   "id": "0a4244e38d87654b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 25
-  },
-  "8a0c399c0b3448b6": {
-   "title": "Litecoin Whales Grow Despite LTC Price Crashing Since November - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeFhRTF9ZX3JGdTlHOW1DOUtlcUExSExQb0wyZk9CeThjVmw0TkFLZ2p0TkdtZFpsYW9sLTJ2YXdGZ01ucTdjY0FiVndiSkVEMmFxTFNHaHlXaWt3RkVkSWFfeW93ZnZDMlNDM1hzNEJQQkgxTWFQOENDUU9VUV96ck96dlhTVVBFTGlhQXpOWEozeG1oeEVfMTZRWlQwanp2WE5OME9Ud9IBpwFBVV95cUxPeFhRTF9ZX3JGdTlHOW1DOUtlcUExSExQb0wyZk9CeThjVmw0TkFLZ2p0TkdtZFpsYW9sLTJ2YXdGZ01ucTdjY0FiVndiSkVEMmFxTFNHaHlXaWt3RkVkSWFfeW93ZnZDMlNDM1hzNEJQQkgxTWFQOENDUU9VUV96ck96dlhTVVBFTGlhQXpOWEozeG1oeEVfMTZRWlQwanp2WE5OME9Udw?oc=5",
-   "summary": "Litecoin Whales Grow Despite LTC Price Crashing Since November Coinpedia",
-   "published": 1797033955,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797034259,
-   "id": "8a0c399c0b3448b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "6d53c65716090f42": {
-   "title": "Blockchain.com Secures Full SEC Registration to Expand Regulated Crypto Trading in Nigeria - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55OThWWHZmaDhJZ2FRa1BYajdmVXRUZTN1NEJ2aUpzTUJhc0VOb0dBT1pjWUxCelhRYXEtR29Fc3pjd2gyaXZmZFplZGxpSWVpaW1Hb0dn?oc=5",
-   "summary": "Blockchain.com Secures Full SEC Registration to Expand Regulated Crypto Trading in Nigeria Cryptonews.net",
-   "published": 1797033868,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797034259,
-   "id": "6d53c65716090f42",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "db14cf0e30eb7403": {
    "title": "Litecoin rises 5.72% in 20-hour window, reaching 38.57 USD - Global Banking & Finance Review",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVBublBVVTlXSVFsUE1UX2lEdm55alVpVFpYbnBJbGxiOVk0TEFSajlzcXdVenZ2STBqZ1FoUlhPcDV3a3JIaFRXMkg4dS04UUpoQTZRTUhkdVV2UGpndXZJSzFkVXRBXzJSd0hVTTZ6aFRnU2dKeGozQTZUemJqMXZaNEZNQlFnRnRZ?oc=5",
@@ -114,44 +59,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0337e28e65cb2639": {
-   "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNX3VDTkxDTmV6VGl4R01Jc1JEYU9fMjhYRmVyUHp1VkV4ZFI2QmV6emdPbG95VWtJUFdWd3dKSG9TV2VPNXFHNzFkdXNvRC02RDRLSlo5S182TGhEcDRHTFlMZjdPRnkxT1RrY29tMFJ2X01UdGN0ZVJkemdnYU1jUDJ5aDNtYkNLMXA2VFRsaFRkOTBVNFBWQTloTUJUTnFRUlBkMUJLMXlXdlpZZUlJWEZqN3ctSHY4TzVBSFRxc1hZQ3JPcUw4QXdrWHBwTGgwWHNPb3o3QlJoQjZVb0xBWUl6OVBaMlgzMTh6S2ItSGs2VHpHaDJjMHQxU0t1TXFyYkM3OWxSdnB3N1B1SFlJdUh2ZWhrOF9ycjE4ZWhSN1JsanduMWR6ZDI3QXUxbzJJbkpTLWFOeG1QanpWMW1VX2dUZm13d1BfQ01nX2VFMUNydHFzNkZhNzRTME1XVXBxWTNZeFVuQ0M0UDlyVldUWG1DQjBJVEU5eHlSTXNQY3RlOGE1OWU3dg?oc=5",
-   "summary": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls The Globe and Mail",
-   "published": 1797034129,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797035482,
-   "id": "0337e28e65cb2639",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6ccc11cd090036c8": {
-   "title": "Major Cardano Governance Shift as Two DReps Representing 575 Million ADA Prepare to Exit - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zMzJMbU1VTVpRMDI4ZXFWYnRWeC1MLXV6bjFXSXdBWS1IZTZMR3ZuTlF4WnVlemFQTERNSTZwV0FXZmx1VXNWU3V0VlBWcUlqVk1TdzU0bUZPVEFILTMxQllfdDlaUEVHTDlPcnozekVBS3pTbEpxb0EwYw?oc=5",
-   "summary": "Major Cardano Governance Shift as Two DReps Representing 575 Million ADA Prepare to Exit Kriptofoni",
-   "published": 1797033780,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797036066,
-   "id": "6ccc11cd090036c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2fcf1d269f47f217": {
    "title": "Litecoin Whales Grow Despite LTC Price Crashing Since November - Cryptonews.net",
@@ -233,25 +140,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e3aa45ed26e7779e": {
-   "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2JFb1RoTldvYktwUnpnMWFRM1BjSXpma3VlM18zamprNjhoMjM5WFplU2lCM1FZZElVS3lXSXNJWWloRkxkU3BPd1ZEanpUenRkMC1EOF9FSC11dEdWQUZYaFpvTjN5TWloWjVhWG4zSnRCQU1WemFIU3dBeUh1STVqclZYV0JoTjVpcXF5dUNyX2k0OUNpMmdqdEtxNWM?oc=5",
-   "summary": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff Yahoo Finance",
-   "published": 1797034020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797036662,
-   "id": "e3aa45ed26e7779e",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6177827d99a6b9f4": {
    "title": "Gregory Maxwell says Bitcoin migration could be about 20 times slower without a P-521 option - TradingView",
@@ -408,25 +296,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "31fd9e24a2011298": {
-   "title": "ETH price range on Dec 11, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRzM3dmVMZFNFbmhzdXpRcDl0WF82cGU3enNnTmp6dlNGWnNZLXZESjluT1dqQXFxQWh5ZWVwUkhtUHNtdnJ6Y3VrSmhFZ2J6d0kxT3JYTktIcHcwRzhabHVfcVl0MUllaDMxY3lCMUNidUJCRXJhWm1sbWd2MmNSTzh1TnBQbjlaTGpuUzdQUTRvQmZlbElVdkFUNVcwZkY2YV92OGlTZ1BDZ2xJb0YwNUw3TTFoZw?oc=5",
-   "summary": "ETH price range on Dec 11, 2026 at 8pm EST Crypto Prediction Market Robinhood",
-   "published": 1797033792,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797040257,
-   "id": "31fd9e24a2011298",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 25
   },
   "a3b659e43acd0d0e": {
    "title": "U.S. Rules Advance Bitcoin-Linked 401(k) Funds and Stablecoins - TOKENPOST",
@@ -1051,25 +920,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cc38122647825af4": {
-   "title": "Near Protocol (NEAR), Hyperliquid (HYPE) and Solana (SOL) Price Analysis for December 12: Are Bears Dominating Again? - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnQtWEsydFZhdVNZd2NxMXpkaEdJV1hwZ2lXS0pHRWxiZ0VpaGNWWHJtTVhlRzBLckNWVXpsaTRHUWtQVWl5eVZWMVVaaERVLUpzei1nZVdmQnFYT0F0V1lIZUJPWUdlUTFCbzRpTGVzclZrb1Z2R21UVmZXa2tVYTBhWjdHbzJTYUVzemVnd1lrSC1NakRHNzdsZHRsQjNsUGpfV2NQV3ZIYWJSbnBXT3dEbW1BSzJKMUVQSDhqSdIBxAFBVV95cUxQbGNkN0ZNdVhBc2d6MFVDS05abmplN2JqSHhxcVB4VE5qVEZ4UVBYQmVUam1zd3NjYWZLZEZvYTFadVVTMDNPN1JEWlpncl9IY2VXNzAwSXNndE1FT1lkbjFiblMwR0NBMmk4anFxaVpILWVMSEZlekk5LURrVW9mWksxNldCSkVJd2QzTjVSbENhUllsWVBvZjBETXAydDg2RUp4VHpwSThnY3o0a1dMdFRRZXUtQkRaWXpuME1zQU1zZThS?oc=5",
-   "summary": "Near Protocol (NEAR), Hyperliquid (HYPE) and Solana (SOL) Price Analysis for December 12: Are Bears Dominating Again? U.Today",
-   "published": 1797033953,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797045657,
-   "id": "cc38122647825af4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "862c97b99332c900": {
    "title": "Here is an Updated XRP Rich List for December 2026 - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2tXbDBiQzBiVWFRQnktR2hjcXdoTzhOR3k0c1BuZFFJWWZyVmRtQllubUVkR0ZXazlqNlZGVkNscGlFXzh0d05DVkJ2UFpReFJRRHdfWWpHOGRmdFA0amMxQmxQdHpsMXVvVFV2dzRJZ1VVYXFZNXZod0NFU2V4YzVpQ0HSAYoBQVVfeXFMT1BDUXdtTjNPVlFnMjFldFNOYjVOZmxqTkVWak00Q2ZnNjk0bjltZWd2UnZ6U0JfOWFFaUp1VVI0MnpqbnE4eDl0b3JyOWREbDNFWDB6S0oyTk9QZU5YX1B1d1dvVk81TWxmeWNpSkxTV2JGQVBDdkNDS0NQU0V6Nk41MTc4NEZNdnVB?oc=5",
@@ -1625,25 +1475,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "41b25d529fcd9bb3": {
-   "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTTVGdHRXd3A2NGlhMVlkbE0xYmRQSi1QUk9rSC1mODJPZG5uN2VRS2MxTmVhOFNYSHZfZktZVy1BZnBxX3FrLUotZm11WHRmcHJmOWJ4bXpfRlhYQ3RpSFlfMm1NWG81NEtVZWUzVmtVb0pEWG93UTRJMUJSSkpDWWkwTmdpSlJ0Z1NqU2FVaS10Nll6UU53clZaV0R3cWJYM29IcHFDTTJLRGNuUnNrUDh3S25hbWtOQ0VBXzVpN2phdkFwY0s0Tk1CdXE?oc=5",
-   "summary": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff 24/7 Wall St.",
-   "published": 1797034020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797048088,
-   "id": "41b25d529fcd9bb3",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "1130dc0817633488": {
    "title": "Ethereum Prioritizes Quantum Security, Hegotá 2027 - Briefs Finance",
@@ -11322,23 +11153,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "11984845758b300e": {
-   "title": "Niko Springer vs Tom Bissell - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWi1SckxoS2dqUENFdlg1Y2JqSGU1NTFQVmRQazI5cENzWEJYNG9jS0ozcGtsSVpGR1JrR1NLX1NLdHFEbFBRU2pDcE8yOThOZ3NZdXNybjNXRHNjNnVDVHRaY0tpdjgtcmVpeFFDYjlzVF9FTU5iSUNkUkFlVkZjLQ?oc=5",
-   "summary": "Niko Springer vs Tom Bissell Coinbase",
-   "published": 1797033960,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797088262,
-   "id": "11984845758b300e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ac73d3c4f95a8ebc": {
    "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV0l4bGVTbnFnUWgxbS1VT0NLZklFRlM3bkF6TDRxNVNFYXN6ckhEOFRSd2pURmFDMVF6WGJ2NWNPWXVFWng3ek5RQUI1WkduMVJoMGd2U0prZ1RFbVV3SFBieFhWTWpyT0FqeG96Ym4taWZqSEV5R3pwaTNGb3FhR3duUUEwSmM2QXI0R1RtU0VXQVpqelRWLVNEOGljbVI0cDVfWHNxOFZ1SnhFY25LVVN0WGhwaENBY1dqMk5sNkhRMXpMbGtzajVrNTBTRUxINGQ5TG43dXZsc2hHbExKTENqWEc1c3ZWWjlEUUtjNEhaZw?oc=5",
@@ -19697,25 +19511,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "611eb80b201a6dfe": {
-   "title": "Avalanche CEO Emin Gün Sirer Named to 2026 National Academy of Inventors Fellows - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9POEZ2eEtXY3h5WktsclBQWi11VWJvQ2RXcnhfWElLa3lkODE0RlZnUTV1WlVmaGNRMHZmSjB1MS1RaldOY1dXWGtxSUx4SUZadU10Y0ZSOTNoZUdz?oc=5",
-   "summary": "Avalanche CEO Emin Gün Sirer Named to 2026 National Academy of Inventors Fellows Cryptonews.net",
-   "published": 1797033868,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797116494,
-   "id": "611eb80b201a6dfe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d99ca3541fff2836": {
    "title": "Neocloud Stocks Face a Double Threat From Nvidia's New Model and a Texas Report on Key Risks - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdk9lOVdlTmJRSkZXYk5SVG9qSnJGeGtUYnBFZmw4VmdONld0VFh6NGZNT1Bxb2JBa0JVYzlvZzdTXzM3RjAxUTRhTmJjOU1zcElGT1dHdm9xS2J5MVlRYzA4LVZqMXVqVURTcTB1bklSMmVxLVNYNVhiNmtsRGxkWkF3MExUWU5pd0NLMUxfMm5pYTd4QmtBdGlKc3FHaXlJOGJvVWhaWmlUXzd3X3VJbE9DZVRfUHBzbkh6MzE2SmRObmtuT0VkOEpCSU1wZldZQmc?oc=5",
@@ -21399,7 +21194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "42ce9c9e657c215b": {
    "title": "1 XRP to APE - Ripple to Ape Live Exchange Rate - Bleap",
@@ -21566,7 +21361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "84410e72f708f7ef": {
    "title": "Ethereum Spot ETFs See $3 Million Net Outflow; Fidelity FETH Leads With $43 Million - TradingView",
@@ -22004,7 +21799,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "4c0fae96bda1d37b": {
    "title": "1 ETH to EMZMEQ - Ethereum to Complete Failure Live Exchange Rate - Bleap",
@@ -22164,7 +21959,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "275b1c6f0b579b65": {
    "title": "1 XRP to ARC - Ripple to Winter Arc Live Exchange Rate - Bleap",
@@ -22690,7 +22485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "134c3fdb9b9375c3": {
    "title": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout",
@@ -22743,7 +22538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "c83931cf788db8d4": {
    "title": "Highest temperature in Chicago on Dec 13, 2026? - Coinbase",
@@ -22912,7 +22707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "53987616e9e532cb": {
    "title": "1 AOF to USDT - AOF to Tether Live Exchange Rate - Bleap",
@@ -23115,7 +22910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "bd875f719d26cdf9": {
    "title": "1 BNB to SKYLINK737 - Binance Coin to Boeing 737 Skylink Live Exchange Rate - Bleap",
@@ -23250,7 +23045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "b3b6996802721d1f": {
    "title": "XRP Maximum Drawdown Exceeds 80% in This Bear Market: Is It Time to Buy the Dip? - TradingKey",
@@ -23324,7 +23119,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "2ef7481b110598da": {
    "title": "1 GOATIE to XRP - Goatie to Ripple Live Exchange Rate - Bleap",
@@ -24148,7 +23943,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "aea3b8084560c7ce": {
    "title": "1 NBR to XRP - NBR to Ripple Live Exchange Rate - Bleap",
@@ -24281,7 +24076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "878a5905db601f76": {
    "title": "Strategic Bitcoin Reserve Hits 'Breakthrough,' Says White House Digital Assets Director Patrick Witt - Stocktwits",
@@ -24434,7 +24229,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "85cc3f74eaccb6af": {
    "title": "1 AU79 to XRP - AU79 to Ripple Live Exchange Rate - Bleap",
@@ -25230,7 +25025,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "ad36bd8c216adccc": {
    "title": "1 FIGHT to SOL - FIGHT to Solana Live Exchange Rate - Bleap",
@@ -25708,7 +25503,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "6aa458d547b1b281": {
    "title": "1 MDFP to BNB - motion-defined from perception to Binance Coin Live Exchange Rate - Bleap",
@@ -26557,7 +26352,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "6bbf5c61fc9d7036": {
    "title": "Bitcoin Falls Below $74K After Hot US Inflation Fuels Fed Rate Hike Bets – Solana, Ethereum, XRP Hit Harder - Stocktwits",
@@ -27234,7 +27029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "c4114d6adb2992b7": {
    "title": "Hylo offers its Solana attacker a 10% bounty after a 9.86M hyUSD pool drain - Startup Fortune",
@@ -27935,7 +27730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "5ed686695b0bef6d": {
    "title": "1 PIXIU to XRP - PIXIU to Ripple Live Exchange Rate - Bleap",
@@ -28535,7 +28330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "13eb4516c74980ba": {
    "title": "USDT Loses $3.6 Billion in 30 Days as Trump-Linked USD1 Supply Plunges 35.8%, While Ripple’s RLUSD Grows - Howl.Link",
@@ -29171,7 +28966,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "9e879c6e27b96012": {
    "title": "Ripple CTO emeritus David Schwartz questioned w... - Pluang",
@@ -29697,7 +29492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "4b05e89175a8466e": {
    "title": "1 SHIPPY to ETH - Shippy to Ethereum Live Exchange Rate - Bleap",
@@ -30019,7 +29814,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "66ea997a629d8380": {
    "title": "Nebraska AG Mike Hilgers Sues Kalshi Over Illegal Sports Bets - Bitcoin News",
@@ -30728,7 +30523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "5951396c0afdbfc9": {
    "title": "1 ARTIFICIAL to SOL - Artificial Coin to Solana Live Exchange Rate - Bleap",
@@ -31259,7 +31054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "951f504775542261": {
    "title": "Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback? - Livemint",
@@ -31626,7 +31421,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "3cfee9fc49d2c56f": {
    "title": "Dogecoin Funding Reaches 10.2% Annualized as Open Interest Rises - www.tokenpost.com",
@@ -32501,7 +32296,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "12b8935f2f38f54a": {
    "title": "1 NOF to SOL - National Oil Fund to Solana Live Exchange Rate - Bleap",
@@ -33958,7 +33753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "c376a16d4792651b": {
    "title": "Vitalik Buterin shows Ethereum support while traders remain cautious with price consolidating - Traders Union",
@@ -35414,7 +35209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b04b1a4f5919fb8c": {
    "title": "1 SKYLINK737 to ETH - Boeing 737 Skylink to Ethereum Live Exchange Rate - Bleap",
@@ -35568,7 +35363,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "43996a11e0624057": {
    "title": "Solana Launches Post-Quantum Working Group as Crypto - Coinfomania",
@@ -36366,7 +36161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "360eab348a96b8ba": {
    "title": "Ethereum Name Service advances as sustained buying keeps momentum stretched - Traders Union",
@@ -36975,7 +36770,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 29
+   "cluster_size": 28
   },
   "0e8dfdb3aabdc319": {
    "title": "1 SUNNY to SOL - The \"Investor\" to Solana Live Exchange Rate - Bleap",
@@ -37053,7 +36848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "29986309c858704a": {
    "title": "U.S. $10.8 Trillion Retirement Market May Open to Crypto Under Rule Taking Effect in February 2027 - TradingView",
@@ -37448,7 +37243,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9271711c7364dacf": {
    "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom - Yahoo Finance",
@@ -38592,7 +38387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "d6b2329463642a63": {
    "title": "1 MAGNUS to XRP - Magnus to Ripple Live Exchange Rate - Bleap",
@@ -38721,7 +38516,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "33691cef139b2f6d": {
    "title": "1 CRM to ETH - CreamCoin to Ethereum Live Exchange Rate - Bleap",
@@ -38759,7 +38554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "e533c6bceecc3bb3": {
    "title": "1 SHOWERDUMP to SOL - Shower Dump to Solana Live Exchange Rate - Bleap",
@@ -39703,7 +39498,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "4975a3eeadc277bb": {
    "title": "Dogecoin price: Dogechain records verified post-quantum signature test - ad-hoc-news.de",
@@ -40051,7 +39846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "87dd7d48d2da4536": {
    "title": "Bitcoin Cryptographer Urges secp256k1 Exit as Critics Demand Proof - Bitcoin News",
@@ -40345,7 +40140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "d10fe7577a84624e": {
    "title": "BlackRock leads return to inflows for U.S. spot Ethereum ETFs - Traders Union",
@@ -40404,7 +40199,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "0f56ece0cc25f99a": {
    "title": "XRP Gets Mention in SanDisk’s New Hardware Wallet Patent - TradingView",
@@ -40537,7 +40332,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "521877721c3485c3": {
    "title": "XRP Work Must Finish Before Switching to Bitcoin (BTC), Says Flare CEO - TradingView",
@@ -41498,7 +41293,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "b0cf79765c949d21": {
    "title": "Litecoin rose about 24% in seven days to near $40.18 but stayed below its 50-day and 200-day averages. - Pluang",
@@ -41593,7 +41388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "3da6a5304d8a560d": {
    "title": "XRP price at Dec 13, 2026 at 4pm EST Prediction Market - Robinhood",
@@ -41612,7 +41407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "a1ad77c6b933762a": {
    "title": "Dogecoin price on Dec 13, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -41631,7 +41426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "82c58eb92079ede0": {
    "title": "Dogecoin price on 13 Dec at 12:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -42371,7 +42166,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ba131519761a5877": {
    "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
@@ -42986,7 +42781,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bc4923c9e4471c02": {
    "title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
@@ -43066,7 +42861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "3214998ae0703bd9": {
    "title": "1 GG to ETH - gg no re to Ethereum Live Exchange Rate - Bleap",
@@ -43294,7 +43089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "4cd1c081c34d9909": {
    "title": "Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor - BeInCrypto",
@@ -43988,7 +43783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 15
+   "cluster_size": 17
   },
   "aaf60c26af3f06b8": {
    "title": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates - Yahoo Finance",
@@ -44331,7 +44126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e6acfcb8c44dea17": {
    "title": "5 Economic Tests for Gold After the Fed's Rate Hike - U.S. Gold Bureau",
@@ -45326,6 +45121,209 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "6d7cc9b07977dba0": {
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+   "published": 1797206563,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "6d7cc9b07977dba0",
+   "score": -0.173,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ff56327db93dc12": {
+   "title": "Bitcoin Price Could Hit $30Ks — Anthony Scaramucci - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0d1cjVFNjJrVVJnTmtlM0NsRnExRFVPR0dZT2Y5UjVJU1UtYXJRdmNvY0gwNkw5azhXZ0tnN2JoeUQxNzhJcHUyZ195MFFlNVhsUGt2OUJUTmpnY1Q4Y2lWLTRtZHFSUFVHVG05b0dvNlZpcm43ZmtLYXh3RnVTZlVuUXBqZmM?oc=5",
+   "summary": "Bitcoin Price Could Hit $30Ks — Anthony Scaramucci CoinMarketCap",
+   "published": 1797206400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "5ff56327db93dc12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f92f017841be375e": {
+   "title": "ETH price range on Dec 13, 2026 at 6pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWVJKUHJ0Q25hQnFJSExFX2xFS0FGVURSWGhBZlVtc0paYWtZMkRYeUdtUS12WU11akhIYUtua01adTU5eEdIc0tVLUNUVkhjVTdEWHdZY08wZEhvWkxvbWdJdlliRGpIZ0NxcVJCbl9ILUJRLV9TWXdaZjhDbGRzM1hiOV9HZkNOdk9vVVNIOVk0MjJxZy1EdWVDYzBnNS1yTVZrRUh4TUhBRTduakFDVkFVVW4ydw?oc=5",
+   "summary": "ETH price range on Dec 13, 2026 at 6pm EST Prediction Market Robinhood",
+   "published": 1797199369,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "f92f017841be375e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 17
+  },
+  "8f2a127a8829621c": {
+   "title": "GDollar Price, GDLR Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0FoQWtBaFgyZTdLd3NyMVBoNjl5S2E5eFhXcWV0R2ptYTFQYmViNkpyY0VaZjVGSHV3LXF4cUpwcEIzcHVqb19TWUVBQ09NZWl3Z3I2ZDhrUTNPa3Z4dC1mNkNVTUhJRXlGTlNOd3NJUWlReTU5M0FKZG1tNU92QlNJOVhhQnBLLW9wNmpHRnVSRG5aWWl0V0dhSHI?oc=5",
+   "summary": "GDollar Price, GDLR Price, Live Charts, and Marketcap Coinbase",
+   "published": 1797200928,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "8f2a127a8829621c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8c8b40547ec71a34": {
+   "title": "1 BTC to CNN - Bitcoin to BREAKING Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4NEVSWWJ4VzA1TXM5UWJfMTRFNlVfU0ctaTF6UF9ZM2hQQlJVdXlSaXFUempDWk4yTnNGZHdQQklfUVlpVG9Ib19KLWNabGxOajVpQV9ONEpzSjBsODVuYW8zWEpoWWVWVzlnNXozSQ?oc=5",
+   "summary": "1 BTC to CNN - Bitcoin to BREAKING Live Exchange Rate Bleap",
+   "published": 1797191317,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "8c8b40547ec71a34",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "6432b73a72f63f3f": {
+   "title": "XRP price at Dec 13, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFp6MDExWHk2cEswTEgteHNmdDlSbkY4RHFGNEJiTXl4TGhIUi1iX3NFakhRczVtak1wVVQxdU9STTNJM1c5R3liLXdfNEJrSUdwcFMtUXN3aWxhSkZZV1V5V1Y3RmI4LWpXZHRXLUt4dzVMZTVreWZNR2xfUlpPNzg5TEppUlROQ0taZFI0YUMwX2Q1SnlzN1VuV0hJU2ZQYlZOaVlXT1IwOU54enc?oc=5",
+   "summary": "XRP price at Dec 13, 2026 at 8pm EST Crypto Prediction Market Robinhood",
+   "published": 1797206619,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "6432b73a72f63f3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 17
+  },
+  "d5adc1ab3aa8e033": {
+   "title": "$Ripple (XRP.CC)$ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CRFJKS3pNQ1UzY3lrdmNnbzE1WFJTTlRaRE9hYV9EdEdsOEVKWEFLZHhEazNaX1htZjRGOFZMbnVmQk9melpqNlJVWTYyOFE0NGc1bXhzZVNqellRVlI2a3FsM1V5ZE9vVkZMUE5XU0MyamJvTmc?oc=5",
+   "summary": "$Ripple (XRP.CC)$ Moomoo",
+   "published": 1797142882,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "d5adc1ab3aa8e033",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f239f10626c5d360": {
+   "title": "AVAX One Reauthorizes $40M Buyback Program - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXdqdWh5S0IwQWo1VmhabzRTbGRCVFJmVGlDOVZsNjA3Qmd3VENKN0RzeklsRnhMMEIyNm1oYzVqdjZ1b2VrUlRjVVdqeEZodmp1TllJMmlnbTRpWmVndExDbVVYVXVQQUJXMzZESks4ODVWREp5YWhBQ0Q1U1lyZjJ1QXJYdkdDaTI1YTFvdXZXdw?oc=5",
+   "summary": "AVAX One Reauthorizes $40M Buyback Program Briefs Finance",
+   "published": 1797132660,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797207061,
+   "id": "f239f10626c5d360",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "79449176d0b412e9": {
+   "title": "South Korea Crypto Regulation Clears KDAC for OTC Brokerage - The Coin Republic",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTZ1eGUzd1ZjekZIV2ZRLVVYNGxCZnlCcGJlMzhscjdPTWd3MEZNN0FRc2tNdU9COFlsMEh2Qk1NWjhvVEhEQVlrTG5iN3pQTmVRNXBFUXQ0YzdMdGFzUWJWR3Joc2M1cG1QWV9lWUtMY3pLcEx4UWdTQlkwS2RmZFRTU19DeTc5WWtTb1d3WWpKTWFSQk1rN1VmZzgzeFNnNkVfck04VDlNWlhHSU9qa0ZyRjh5ZGJZVFlUWlhKRXBHSEdtVVlJ0gHHAUFVX3lxTE1FNnV4ZTN3VmN6RkhXZlEtVVg0bEJmeUJwYmUzOGxyN09NZ3cwRk03QVFza011T0I4WWwwSHZCTU1aOG9USERBWWtMbmI3elBOZVE1cEVRdDRjN0x0YXNRYlZHcmhzYzVwbVBZX2VZS0xjektwTHhRZ1NCWTBLZGZkVFNTX0N5NzlZa1NvV3dZakpNYVJCTWs3VWZnODN4U2c2RV9yTThUOU1aWEdJT2prRnJGOHlkYllUWVRaWEpFcEdIR21VWUk?oc=5",
+   "summary": "South Korea Crypto Regulation Clears KDAC for OTC Brokerage The Coin Republic",
+   "published": 1797184813,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797207061,
+   "id": "79449176d0b412e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65d157260a35507e": {
+   "title": "(SSTO) interactive stock chart - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdXpVUEY0a3V5UFNNWlE5YUV0WkpZQXMwOWRLSWc4dkxOR1pYTU9OMVM5YUJ3eWpZbHVXWDdadHh3SmlVX2Rwd0dKWDN4U1hoOHcteGN4TlFHZw?oc=5",
+   "summary": "(SSTO) interactive stock chart Yahoo Finance Australia",
+   "published": 1797172192,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797207061,
+   "id": "65d157260a35507e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "08b4904b7a2175f7": {
+   "title": "Nvidia reportedly impacts Taiwan supply chain, excluding TSMC: DigiTimes - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVW82bUV0eEVrVzhTQklsMGtRMkFFNHN2UTR0bHVINldHUEFPNVg1VFlIZXhWYjd5T1lWWnBDOGwyRXZUWDgwZGwyZ0FkVTRlVVNHTUhheXY2bkxiUWc4TE5aV3Vwc1dlVjlEdEZHc3puZXNpOEVFaGVvUUZCbjRnS0IyeS1odE5JOVlod2M0YlBLTjNISzU2R0JiVG9XUDQ?oc=5",
+   "summary": "Nvidia reportedly impacts Taiwan supply chain, excluding TSMC: DigiTimes Crypto Briefing",
+   "published": 1797206473,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797207061,
+   "id": "08b4904b7a2175f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
