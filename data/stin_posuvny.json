@@ -16,15 +16,15 @@
    "risk_usd": 40.53,
    "notional": 3865.81,
    "entry_ts": 1797271855,
-   "checked": 1797281466,
+   "checked": 1797282027,
    "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.79,
-   "last_price": 46604.2,
+   "unrealized": 9.31,
+   "last_price": 46410.3,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,63 +57,6 @@
    },
    "base_risk_usd": 40.53,
    "orig": "papir:70"
-  },
-  {
-   "id": 128,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 40.52,
-   "sl": 39.94606393229235,
-   "sl_initial": 39.94606393229235,
-   "tp1": 41.38090410156149,
-   "tp2": 41.66787213541532,
-   "tp": 41.66787213541532,
-   "qty": 32.14978842841346,
-   "qty_open": 32.14978842841346,
-   "risk_usd": 20.26,
-   "notional": 1302.71,
-   "entry_ts": 1797277262,
-   "checked": 1797281466,
-   "reason": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,52 $ nad 50h průměrem 39,79 $; RSI 14: 68",
-   "quality": 66,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -16.02,
-   "last_price": 40.05,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo",
-   "fees": 0.651355,
-   "slippage": 0.260542,
-   "funding": 0.0,
-   "funding_ts": 1797277262,
-   "trailing": true,
-   "atr": 0.3826240451384397,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -1.0 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 40.52,
-   "orig": "papir:71"
   }
  ],
  "closed": [
@@ -7916,6 +7859,69 @@
    "gross_pnl": 11.47,
    "pnl": 10.19,
    "r": 1.04
+  },
+  {
+   "id": 128,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 40.52,
+   "sl": 39.94606393229235,
+   "sl_initial": 39.94606393229235,
+   "tp1": 41.38090410156149,
+   "tp2": 41.66787213541532,
+   "tp": 41.66787213541532,
+   "qty": 32.14978842841346,
+   "qty_open": 0.0,
+   "risk_usd": 20.26,
+   "notional": 1302.71,
+   "entry_ts": 1797277262,
+   "checked": 1797281466,
+   "reason": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,52 $ nad 50h průměrem 39,79 $; RSI 14: 68",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 40.05,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo",
+   "fees": 1.293484,
+   "slippage": 0.517394,
+   "funding": 0.0,
+   "funding_ts": 1797277262,
+   "trailing": true,
+   "atr": 0.3826240451384397,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.0 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 40.52,
+   "orig": "papir:71",
+   "exit": 39.94606393229235,
+   "exit_ts": 1797282027,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.45,
+   "pnl": -20.26,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9161,14 +9167,14 @@
   ],
   [
    1797280862,
-   2042.86
+   2054.72
   ]
  ],
  "next_id": 129,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797281466,
-  2042.86
+  1797282027,
+  2054.72
  ]
 }
