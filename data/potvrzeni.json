@@ -107,12 +107,10 @@
   "DOGE-long": {
    "coin": "DOGE",
    "direction": "long",
-   "since": 1797208285,
-   "until": 1797215485,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797220258,
+   "until": 1797227458,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
