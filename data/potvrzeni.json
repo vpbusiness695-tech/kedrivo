@@ -3,17 +3,10 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1797259873,
-   "until": 1797267073,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     69
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797271294,
+   "until": 1797278494,
+   "status": null,
+   "trades": []
   },
   "BTC-short": {
    "coin": "BTC",
@@ -88,8 +81,10 @@
    "direction": "long",
    "since": 1797261559,
    "until": 1797268759,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-long": {
    "coin": "LTC",
@@ -124,8 +119,10 @@
    "direction": "long",
    "since": 1797261559,
    "until": 1797268759,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",

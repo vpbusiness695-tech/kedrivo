@@ -16,15 +16,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797270666,
+   "checked": 1797271294,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 25.2,
-   "unrealized": 45.56,
-   "last_price": 46717.3,
+   "unrealized": 53.4,
+   "last_price": 46520.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -57,63 +57,6 @@
    },
    "base_risk_usd": 38.9,
    "tp1_ts": 1797253980
-  },
-  {
-   "id": 69,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1463.07,
-   "sl": 1463.07,
-   "sl_initial": 1476.2623764840698,
-   "tp1": 1443.281435273895,
-   "tp2": 1436.6852470318602,
-   "tp": 1436.6852470318602,
-   "qty": 0.6445382660880483,
-   "qty_open": 0.32226913304402416,
-   "risk_usd": 9.83,
-   "notional": 943.0,
-   "entry_ts": 1797261066,
-   "checked": 1797270666,
-   "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
-   "quality": 78,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.38,
-   "unrealized": 11.77,
-   "last_price": 1443.39,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com",
-   "fees": 0.704065,
-   "slippage": 0.281626,
-   "funding": -0.036157,
-   "funding_ts": 1797264000,
-   "trailing": false,
-   "atr": 8.794917656046575,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.1 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 9.83,
-   "tp1_ts": 1797266820
   }
  ],
  "closed": [
@@ -4198,6 +4141,69 @@
    "gross_pnl": -17.68,
    "pnl": -19.82,
    "r": -1.0
+  },
+  {
+   "id": 69,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1463.07,
+   "sl": 1463.07,
+   "sl_initial": 1476.2623764840698,
+   "tp1": 1443.281435273895,
+   "tp2": 1436.6852470318602,
+   "tp": 1436.6852470318602,
+   "qty": 0.6445382660880483,
+   "qty_open": 0.0,
+   "risk_usd": 9.83,
+   "notional": 943.0,
+   "entry_ts": 1797261066,
+   "checked": 1797270666,
+   "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
+   "quality": 78,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.38,
+   "unrealized": 0.0,
+   "last_price": 1443.39,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com",
+   "fees": 0.935565,
+   "slippage": 0.374226,
+   "funding": -0.036157,
+   "funding_ts": 1797264000,
+   "trailing": false,
+   "atr": 8.794917656046575,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.1 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 9.83,
+   "tp1_ts": 1797266820,
+   "exit": 1436.6852470318602,
+   "exit_ts": 1797271200,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 14.88,
+   "pnl": 13.61,
+   "r": 1.38
   }
  ],
  "equity": [
@@ -5463,14 +5469,14 @@
   ],
   [
    1797268869,
-   2016.35
+   2026.03
   ]
  ],
  "next_id": 70,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797270666,
-  2016.35
+  1797271294,
+  2026.03
  ]
 }
