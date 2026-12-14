@@ -16,15 +16,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797259873,
+   "checked": 1797260498,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 25.2,
-   "unrealized": 44.16,
-   "last_price": 46750.4,
+   "unrealized": 38.03,
+   "last_price": 46904.3,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.85,
    "notional": 1098.26,
    "entry_ts": 1797236463,
-   "checked": 1797259873,
+   "checked": 1797260498,
    "reason": "„Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni“; sentiment XRP +0,16 (26 zpráv za 24 h); trend: cena 0,7818 $ pod 50h průměrem 0,7858 $; RSI 14: 43",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.23,
-   "unrealized": 9.31,
-   "last_price": 0.7758,
+   "unrealized": 8.18,
+   "last_price": 0.7774,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -130,15 +130,15 @@
    "risk_usd": 9.88,
    "notional": 943.62,
    "entry_ts": 1797237069,
-   "checked": 1797259873,
+   "checked": 1797260498,
    "reason": "„Hylo exploit drains $9.86 million from Solana protocol - grafa.com“; sentiment SOL −0,34 (15 zpráv za 24 h); trend: cena 57,53 $ pod 50h průměrem 57,69 $; RSI 14: 46",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.48,
-   "last_price": 57.58,
+   "unrealized": -8.37,
+   "last_price": 58.0,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -186,15 +186,15 @@
    "risk_usd": 19.76,
    "notional": 1494.97,
    "entry_ts": 1797257468,
-   "checked": 1797259873,
+   "checked": 1797260498,
    "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,97 $ nad 50h průměrem 39,79 $; RSI 14: 59",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.05,
-   "last_price": 39.97,
+   "unrealized": 1.95,
+   "last_price": 40.05,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -221,8 +221,8 @@
      "why": "BTC za 4 h +0.4 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": true,
+     "why": "potvrzeno"
     }
    },
    "base_risk_usd": 19.76
@@ -5376,14 +5376,14 @@
   ],
   [
    1797257468,
-   2026.65
+   2015.5
   ]
  ],
  "next_id": 69,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797259873,
-  2026.65
+  1797260498,
+  2015.5
  ]
 }

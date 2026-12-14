@@ -13,8 +13,10 @@
    "direction": "short",
    "since": 1797251471,
    "until": 1797258671,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -31,8 +33,10 @@
    "direction": "short",
    "since": 1797256260,
    "until": 1797263460,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797260400,
+   "confirm_price": 0.775
   },
   "ADA-short": {
    "coin": "ADA",
@@ -89,13 +93,15 @@
    "direction": "long",
    "since": 1797257468,
    "until": 1797264668,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      68
     ]
-   ]
+   ],
+   "confirm_ts": 1797260400,
+   "confirm_price": 39.99
   },
   "ETH-long": {
    "coin": "ETH",

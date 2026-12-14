@@ -1,15 +1,10 @@
 {
- "last_run": 1797259873,
- "last_ok": 1797259873,
+ "last_run": 1797260498,
+ "last_ok": 1797260498,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1797080494,
-   "ok",
-   ""
-  ],
   [
    1797081068,
    "ok",
@@ -1504,15 +1499,19 @@
    1797259873,
    "ok",
    ""
+  ],
+  [
+   1797260498,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
  "warnings": [
-  "AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data",
   "LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1797259873,
-  "AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data; LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
+  1797260498,
+  "LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
