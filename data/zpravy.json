@@ -1,43 +1,5 @@
 {
  "articles": {
-  "e146e7f564aacf9d": {
-   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-   "published": 1797102960,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797103263,
-   "id": "e146e7f564aacf9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4819229c834bbb44": {
-   "title": "What Is Driving Pepe Coin’s Rally While Dogecoin and Shiba Inu Struggle? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSU5EYzljT2lmUS1zSVNJX3IzZ3hscDc3MHJkWTVQclN2WHRKa3V2ZnlvTkhRQjY5bnV6dXdCX0VfVU9nR3N3TkM3QkVoaGthb3FMaHo5SWxHeEcyUHBEVHhPUElINlplbWp6QldYYXcydW5DRXZDZGhPdWJqRGMwcWV3STRwYkZLTTFJY0t4WEtZU1BNX0hRbkJRdVhEU2R1Wm4wNkY0TjctcjhsaXB2ajhnNUcwTzhMQXJZbmZKMTVSRFo1TzVkNg?oc=5",
-   "summary": "What Is Driving Pepe Coin’s Rally While Dogecoin and Shiba Inu Struggle? 24/7 Wall St.",
-   "published": 1797102780,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797103263,
-   "id": "4819229c834bbb44",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8085cef4674ab04a": {
    "title": "Retail Buys 17,400 BTC, FTX Bottom Saw 3x the Rush - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVZkQ2J4X20wQkhDaVdPalhtU2NiaUpPRm1GejRHb0Z6Q0l5OG9sdDgzNG01Z1Jvd3hpUklxN2pDYzVtaXQ2NjktQnNneVNoWG1nVEN4d2s2ZjRYSHQ1VkRXWmtpcDl4RUstQXNvTXdlTTZ6dENZaFczXzRGNWVLd2xETHJvZnF6OGcxLQ?oc=5",
@@ -1618,23 +1580,6 @@
    "kind": "makro",
    "first_seen": 1797112889,
    "id": "56869bb91fced981",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8252690a148800fc": {
-   "title": "Fed officials warn of worsening inflation; UK and Mexico industrial output beat forecasts - www.equiti.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOXp2Sjh5ZlduWUtrdlQxTmpJTzZsOGxvcllINF9MZDM3eC1LTUdaRDJuWjRjT0M3el9JdktEM0ZabGFHaEo5U3BRTHRERWZIbmhxQ0Z1MG5xN2EtcmVUcUM2WGk2QmRhYVExcmFPdjk3eHNWOWU5YzMwbGwzTlVZeHRlVDNORVE0VS1ja05lZmtXT29PcWZPYkpFd3gzWTFkUXdfcXM4SkNfZkgtZnFGR1pnVGVrX016ZWwyczMzUHpiZjJxdi1DWEJCMWpjN0pD?oc=5",
-   "summary": "Fed officials warn of worsening inflation; UK and Mexico industrial output beat forecasts www.equiti.com",
-   "published": 1797103178,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797112889,
-   "id": "8252690a148800fc",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -3614,25 +3559,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "04fc4b422d74e489": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQai1NRkxzVXZ2b3Z2Y1RUb0xUdW5OWTljT1l3Z2lNMms4Q1RJcVRNaTduQjBaNm0yZk1jSTFucVNCOVVCRGY2RVJYdnM4UDRSYTJLNXlGbjZ2RVRYelBvcGkyZWVlRF9FbHdjZVZRNE0wdWprNWZkN1J0bndZTzRvVVJET3pNTDAtcWlUclB0X21HRV93TUwtcHNlQ3kwX2RmTFlCRWt2VTdNWV9fa0ZUd1B4c2tra2ZPTk14SFp1Zmt1SnJkeElhU09XTlIyb05QSXkwcHQ4bzVLVTEyZlhIRS1NTjZuTmhMaHh2WmZELUlfTFpiNDVxSTFYZXRvdjNFbVhGdllTZE8wb2JMRktIWDAyWGt0THZNQWlaTWdZamc3UkxoU1Badzg0Q0Y3WUhrbmtxUmRQbVNiOWsyMGNHaG1BZnZ5anl4bXdWRXBB?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1797103209,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797125473,
-   "id": "04fc4b422d74e489",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6fd8f855e298c9c1": {
    "title": "1 ETH to BELIEVE - Ethereum to believe in something Live Exchange Rate - Bleap",
@@ -9631,25 +9557,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d44d25ac145b3de0": {
-   "title": "Bitcoin’s Cryptographic Future Sparks Revolt Over Sidelining secp256k1 - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVXhsNWpDZkozZXd1eE5mQTJuZVZJYkx4M2VtVXZwaWtvWl91Q1ZUMW5sQ1pZU0VlV1Fwa21PcFRTOGRaSWZTdnFOQjhoWWFhWXpsRlp6ZkUtQWVCYXQ3SHBwMUJLUHZ3NlFaNE03ZkU2dmNxVmkwc09KTXZqMWExcU1SYksyM0R4OGRYZWZTRFZJZWNGTkNJT0hmbW90eHJCcnpCS1NlWQ?oc=5",
-   "summary": "Bitcoin’s Cryptographic Future Sparks Revolt Over Sidelining secp256k1 Bitcoin News",
-   "published": 1797102900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797155458,
-   "id": "d44d25ac145b3de0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -17120,23 +17027,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3e0c638773e0a27c": {
-   "title": "UBS makes a bold new call on the Fed's next moves - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdU5RMGtVS1ZlTDZ6YWktVmVqeFA4WTZBNFpoOVQxVGhxUUE1NzJvTGdzSU56SXBIUm5lTmpjOEFwVnJWWVpIWWdNOE4wTUg1eFphdjM1R3lSZTdtelFTQnNaQURGWnREdHNGa0NucXgyeDFQY3p2eVJVZ1l6czB3SXdBWkx5c0F3TU1kVEZiNTFhVWM?oc=5",
-   "summary": "UBS makes a bold new call on the Fed's next moves Yahoo Finance",
-   "published": 1797103020,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797178866,
-   "id": "3e0c638773e0a27c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2d0e9f11d052529d": {
    "title": "Ethereum’s staking exit queue now exceeds its entry queue at about 25 days - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWk9taXpCdG1YTU1qcVNBR2Y4cUt4RkhRTE0tcktua3hCSk1Bb3U5TExCZ3EwNzNwUndKLW83QnRNOHJaWXM5NWEyQ1RYTGdPX1hmcUNTM2FkX0NFemVNZXR1ODlxQ1dpRjJLS1lqM3hVSFdkQUw0UmZqMmVtN0I0YjQtOFY0MUVFMEdfTm9XRjVzX2hyUGE5YkVLQ09UVFJzblE?oc=5",
@@ -20931,7 +20821,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "82e102836fcb74e0": {
    "title": "Pi Network's Pi Gains 18% on the Week as Bitcoin Extends Weekend Recovery - Wisevoter",
@@ -60095,6 +59985,95 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "3d9374941807bc33": {
+   "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+   "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+   "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
+   "published": 1797275381,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797276066,
+   "id": "3d9374941807bc33",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43f4455d0e4b10e3": {
+   "title": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears",
+   "link": "https://cryptoslate.com/bitcoin-shorts-have-tripled-but-two-catalysts-could-turn-the-tables-on-the-bears/",
+   "summary": "Tuesday’s producer-price report gives traders a test of whether any futures rally can hold in the Bitcoin spot market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797275408,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797276066,
+   "id": "43f4455d0e4b10e3",
+   "score": 0.336,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ccefac8fa2946e92": {
+   "title": "OpenAI’s Skydive Lets ChatGPT Control a Mac by Voice",
+   "link": "https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice",
+   "summary": "A live desktop feed replaces the old screenshot loop, letting the agent see what changes on screen as it clicks and types.",
+   "published": 1797275828,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797276066,
+   "id": "ccefac8fa2946e92",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48cb9327a419bee7": {
+   "title": "MetaMask Adds Robinhood Stock Tokens Through Arcus",
+   "link": "https://thedefiant.io/news/defi/metamask-adds-robinhood-stock-tokens-through-arcus",
+   "summary": "Arcus says it quotes 250 or more stock tokens in the wallet’s browser extension and mobile app. MetaMask’s standard swap fee still applies.",
+   "published": 1797275705,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797276066,
+   "id": "48cb9327a419bee7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45c41f94bd2eb8c8": {
+   "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
+   "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
+   "summary": "A bear market would cut the value of stocks held by U.S. residents by roughly $25 trillion, J.P. Morgan Asset Management said.",
+   "published": 1797275700,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797276066,
+   "id": "45c41f94bd2eb8c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
