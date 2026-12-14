@@ -1,24 +1,5 @@
 {
  "articles": {
-  "315bb003619373df": {
-   "title": "How The Fed's Rate Hike Could Affect Wallets In California - Patch",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdk1YbXhSQ2Y2YmJDZk8tWXRncDJwZ2pmWmQwWkNoMVpoclhtemQzZFpzb1UyeVNmazJRaUxwa2x5QV9lNnRNck0tNk95VG9rYkJoNmIybGQtZG1nWnQ1OTJ2R3ZhTmkyX1A1M3dMRzZsNlJwOWctMDdWUmx4LTFUNEZIUE5sdy0yYkVKQ2tfM1FZYWRj0gGvAUFVX3lxTFBOT0RlNElmQk11MVlicmk5eDZPbHR6ZkxET0ZlU215WHdudUk2UW5xQzNkbWZqbnFEVU1QbEV4Y0FCNE1ab0RfOGZxQXpQRHlDd1ZQRkI3eFFxRm93bTV4VTlGTEJ0SjM3SWxEZlNQcTI2MkhQSFFSNklvNnNTSHZSaExMSTN5Snlwcnp2b1JTUkNUVkp4WFl3VFhSUkxIamxyclJfMlFZVkFCbHpPLWs?oc=5",
-   "summary": "How The Fed's Rate Hike Could Affect Wallets In California Patch",
-   "published": 1797052980,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797053478,
-   "id": "315bb003619373df",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
   "c4be1165f9b942d5": {
    "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
@@ -49,25 +30,6 @@
    "id": "4eac23cf0ce0d898",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7bef0a02fb56fd1": {
-   "title": "Is the Remittix Launch Confirmed Before the 12 December AMA? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41UFd6ZTYtblJ6ejU1RGhSSDBIR0RCR25nWFFJZUwtUkY4aXZTLVFONVBZOVI3UWpfcU9lYkFlanZGeFlvMEljTmtCMFdfa0p1eDlUa3BER1prMzdOdTFvS1I4STBpdkJwZkgzT05YV19CMmhBYlpsXw?oc=5",
-   "summary": "Is the Remittix Launch Confirmed Before the 12 December AMA? CoinGabbar",
-   "published": 1797053400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797054654,
-   "id": "d7bef0a02fb56fd1",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -8689,25 +8651,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "028f2b2b539ca878": {
-   "title": "Cardano’s Intersect proposes a new 520 million ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbk1TeGF2Ni1ST1YxSUlHWnZ6OTN6ejR4NFdaWmNQaUo4dkVPNmVocmxmaWltWWh2TENKT09FTUN4al9pc2MtTWdCeks2dGZHci1mQjhBa2JtNDFoZElXR3VzR1BfVlcyUV81RUFvZkZXbXNDUHVXV3BVWlF5SHlsaA?oc=5",
-   "summary": "Cardano’s Intersect proposes a new 520 million ... Pluang",
-   "published": 1797053262,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797089471,
-   "id": "028f2b2b539ca878",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "297ceb2b5b172373": {
    "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5qc0FrYkpPNE9BT05QVVRaUWQ5TmVEYkhYNGJBaXhLZWpROTAzWHZKelF0SVBYRkcwQ0FKSXpVcTRGWndmalRLZkdDUkNDd254bnl4Vy0tTW5OdEE2b21DRDg0c2RBMUtpSUlJaG1ucU1xU1dRSFI5WVNKcGtJOG44Sk9jbDZ1ZUZGOFJVQl9GYi1sTXFfX3gtbV9sd0hVSzU4NmN1cVNjSkk?oc=5",
@@ -13551,25 +13494,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "998578eb82f88982": {
-   "title": "Bond yields and bitcoin: the relationship in numbers - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6bEN1ZEZaZWZVdXBWWjBXekhGd2JPdU5BVmRqc0Z3dmVScUdUUGl4WGxFRGVGVVhPYl9ibFJRMkNCRnMzb3llQXFnUmtvY1NYa2w3WUl0enNYMXY2NGhGWC11LWxlOF9wUzhZ?oc=5",
-   "summary": "Bond yields and bitcoin: the relationship in numbers CryptoTicker.io",
-   "published": 1797053112,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797106861,
-   "id": "998578eb82f88982",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -18839,25 +18763,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "2d01cd8f21b0cc1d": {
-   "title": "Here is an Updated XRP Rich List for December 2026 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kS2s3QU4wem96aTdYY01LUk5VSDVDMkF6V01oWk5PWDZabW9PcXZSUUVLeVRHa0ZQc1dyQ2pZNmRaVU5DNUlsV08xY2JRX1dJeEtKRlpCcFNsZw?oc=5",
-   "summary": "Here is an Updated XRP Rich List for December 2026 Cryptonews.net",
-   "published": 1797053078,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797128454,
-   "id": "2d01cd8f21b0cc1d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c78bc4b952b00914": {
    "title": "CEX.IO Exchange Review 2026: Fees, Features, Security and Payment Options - TradingView",
@@ -27002,7 +26907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "dea4db95634f82d4": {
    "title": "Dagestan Authorities Seize 14 Machines From Illegal Crypto Farm - www.tokenpost.com",
@@ -29063,7 +28968,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "edb150eb44cd490f": {
    "title": "Dogecoin had the highest funding rate in a Dec. 13 futures snapshot as its open interest rose while Bitcoin’s fell. - Pluang",
@@ -44713,7 +44618,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2f6b91a123bd71a2": {
    "title": "1 BTW to ETH - Buttway to Ethereum Live Exchange Rate - Bleap",
@@ -46231,7 +46136,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9c1a8b0aecabc109": {
    "title": "1 ANTICIPATE to XRP - Anticipate to Ripple Live Exchange Rate - Bleap",
@@ -47469,7 +47374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "166e31a142072596": {
    "title": "Bitcoin Ends Nine-Week Slide as Market Dynamics Shift - Coinfomania",
@@ -48523,6 +48428,249 @@
    "id": "733970e29022ac8d",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e861d098c7581ff": {
+   "title": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNHdpWk9EUDQwcmJwS2VpRjlIRjYyRXpvR1JQWGljODc3MF9VWURzNFF1QWdFX2R6dWlnOUlaMmFob0NLUTEyQXpja3phUEl4cVRPbkNjTkxjRlVtMmEyZzdpclJLSklWekdfTVZSbHdqbmhfZW5haEJUMVphdlBIeTRpUVl6LTRaX3B3VFhLbU1OWTlUSDc0RXNPZUtEcFRrc2VSRC0xUlpzQ3pWRmE3VTB6Rm1EYlZ0X0RFTFJTZkNYbmZlWkR5ZEln?oc=5",
+   "summary": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns CoinDesk",
+   "published": 1797225373,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "3e861d098c7581ff",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "92566213bbe5a279": {
+   "title": "Bitcoin block 980,072 logs 11,423 transactions, second-highest ever - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQjU0WG1ianRlSTAxT2NPdGF4d2kyVm56VUM3cG9yMnlIdEZqaGg3MUJNN2tDZEIwMUtVTmd5SkxEZ1hYWWZUTFRRcnJXUHB4Y3k3UFdFekhEWWwyLVgyZ0toc2hBaHVlNGNKQ1I5NFhlVzlhT3hFZmVFdzJRN1ZlV0hwRU8tUUg1NXpNT0pqOUs0SzZyeW1pWmFwWUM3ZDdYU1hPeWk0T0RZdVRTMWxSN25TRXdTSkVBLU1NWURHZHhqRlpTNUdjWmgxMA?oc=5",
+   "summary": "Bitcoin block 980,072 logs 11,423 transactions, second-highest ever TradingView",
+   "published": 1797224659,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "92566213bbe5a279",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca0f5ba9a740c6b0": {
+   "title": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTURTZG9RZ0Y4cXRnTzkxR2FlRXNMaVZVU3JtLXRFaXJxS0dLX0tuTm90azF0Y095bWZ2SXB6TFZ1OTR2cUdteHczRTU3R3h1Yk5lYzcta01sOTB0S0NiQzNUWUlnR1RBVFVHOWx4dFBqYkJaektXT1duUWRJQXc4VUJvZ3RaNGY0ckdOSjBOQWpEeVlMcVJtcUl1RGFvUlBVTnJISDhpdndyaXkway1LXzc5d1hNb25WSHZraE1GZDdHSWpUUkJCcXVhY1VCUQ?oc=5",
+   "summary": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns CoinDesk",
+   "published": 1797225373,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "ca0f5ba9a740c6b0",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dc19f54a5899594f": {
+   "title": "$672M in 'Lost' Bitcoin Moves in 3 Days, Chainalysis Data Shows - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNUjl5RF9tR0tIRXBTS1d1YjB6LWxzTHg5eWJ2dEstVTZ2d2x0X0hCbUdZaTZuSVdMSXBHOHFMTzlHY2R1eDhsUS0tdkNuc1hVU19aTUFXdTI?oc=5",
+   "summary": "$672M in 'Lost' Bitcoin Moves in 3 Days, Chainalysis Data Shows Cryptonews.net",
+   "published": 1797225768,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "dc19f54a5899594f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fb6593e372c6928c": {
+   "title": "Bitcoin’s Quantum-Exposed Supply Falls by Nearly 910,000 BTC in Nine Days - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZE8zQWZRM2JwbmxVUE10Z0VoSkYtWlhLckxuMk40NER4QTBzRERNSEs3UTUyLUZ2M2wzWHgtYlY4QlkzZ2xjeE9QV1dlVU50ejI1V1ZfcE1nR1VjTDd5QTU1TmVyV2F3d05sb0k5Y2I4OWNfdEE?oc=5",
+   "summary": "Bitcoin’s Quantum-Exposed Supply Falls by Nearly 910,000 BTC in Nine Days Cryptopolitan",
+   "published": 1797224473,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "fb6593e372c6928c",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c9f500218077d1b": {
+   "title": "Ethereum Holds Near $1,479 as Buterin Vows Not to Sell - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TSlJ1WDBNRGVmRG1KeFhaTXl2Mm1KRW5FTExwMndZLXR2alBwYlUySU1DV1g1SmhETVhnQ3c4MFRXS2xtdzhqMUlhamxxSFpaeXNDVlEtVzhxdw?oc=5",
+   "summary": "Ethereum Holds Near $1,479 as Buterin Vows Not to Sell Cryptonews.net",
+   "published": 1797194760,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "4c9f500218077d1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "293c35ec7f324560": {
+   "title": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUlhIZGpZdXdJOUJhZVdRU3Z6Zk1IS2czc1Z0N1lCLUNTc3VKVWVpdkNNSVB5WFJOQTVIN0EtU3kyWng1Xy1McGx4R1dlWkE4VzRFQUs1eGZ2dEFsa2tuX0hPTlEwUHoxSGV6M09xUFJ1a1Ayclk4NHRPYnhEaHBoaUJEaEJTMVR6TkpYa2FMZU02UWlSODZxaDdEaXJxSnFQd0tXTm1ISTB5UHJOX0xoLW1HWnY0SVF2R0hxb1JZUTRCVjNSWUQ0Z19kR1FQZw?oc=5",
+   "summary": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns CoinDesk",
+   "published": 1797225373,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "293c35ec7f324560",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "de37ab525f614487": {
+   "title": "Vitalik: Crypto Reversibility Beats Bank Protections - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaY1E1VUp5U25hUWMyVVROa2xPWTMtUFZVZFNGWkdYNm82THNfTTNzVmx5aDBUX1V6czE2ekZyNEFSTVhxYUtuaU5ZNHBVZWNZekpCei1nQnliZw?oc=5",
+   "summary": "Vitalik: Crypto Reversibility Beats Bank Protections Cryptonews.net",
+   "published": 1797225773,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "de37ab525f614487",
+   "score": 0.537,
+   "words": [
+    "beats"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bbb300cf86888a0": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Edge Up as ‘Extreme Fear’ Persists: Analyst Highlights $2 Billion BTC Sale by Whales - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NQV9wNjdFY3JEZ2F5bnkwRDhSdzdmSmtDZnZ0cVBPZWJnVndkd2NZRlo3bkZybmc5eXRNemZtcmZFTXNiTWl4c1BEVTZTNTFuNzd1Y0ZlWkdtakk?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Edge Up as ‘Extreme Fear’ Persists: Analyst Highlights $2 Billion BTC Sale by Whales Cryptonews.net",
+   "published": 1797225771,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797226283,
+   "id": "3bbb300cf86888a0",
+   "score": -0.358,
+   "words": [
+    "fear",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f628d1fcc25a669c": {
+   "title": "DW News. . A warning that AI could crack crypto security sent markets into a tailspin. But the bigger threat to digital assets may already be here: hacks, falling prices and a growing crisis of confidence. #dwbusiness - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1FUb0V0eXlXZWhEQlphZi02SjFuUy1TUk5BOU5oZmdpUkxqaV95dzRzZjNvZEtPWEN0bFNjeUktcXpzb3Y0WlFQTE5tbi1yZUZQZnZaZGRwdkV6RUdjaHRpaXE4Si1COXVlWXNEOUplNTJlczlfX0NBQjNPMFVCc3NhajB3WDhtS21xSTJGVU1oWC1FTlpaZFVZcTZNT3ktOWRWUGVGRklzbHYwTjA3MTZmOXM1ODVfd0N1V2gxUDBERmoxemdldWthUnB2aUZEZU1DbFhFeHcyS005QW5PemxR?oc=5",
+   "summary": "DW News. . A warning that AI could crack crypto security sent markets into a tailspin. But the bigger threat to digital assets may already be here: hacks, falling prices and a growing crisis of confidence. #dwbusiness Facebook",
+   "published": 1797210003,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797226283,
+   "id": "f628d1fcc25a669c",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9b1f1c88d0bf50b": {
+   "title": "EUR/USD Price Forecast: Holds gains above 1.0750, but technical bias stays bearish - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmhObkxsS2F0YWZEU0lhMW9FbVdXeDUzWWJRMFZxczdidXduNDRXRTY1Z3plcVVtakt1SGtudm8wMlppUkFQSnNkZnI5bUdwSkVSYmQ5d3VHWTNnUnFOTWIybjU4WlZlUzlTb2NZT3VIMXBIc09RQjVheVVYbXFZcGVaeFducEpfdmVzM1I1S2pBNk56c0hTMmpfbXpZVDRsblZzS0FGSl8tOWZXLVNsUDRoRFo1OUs4am9rdmtURQ?oc=5",
+   "summary": "EUR/USD Price Forecast: Holds gains above 1.0750, but technical bias stays bearish FXStreet",
+   "published": 1797226045,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797226283,
+   "id": "a9b1f1c88d0bf50b",
+   "score": -0.291,
+   "words": [
+    "bearish",
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7786541c0a6f3624": {
+   "title": "Indonesian Rupiah under pressure from US Dollar strength on hawkish Fed rate expectations - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOFh5RWJpclF6d0Myd2IyZDgxc1hHb3hlTW11SEhXZWNzTllGY3h6Wm9FV2JyOWl1dEE4Wm5vMGh3V0d6Zkhva043TEFhN2M5czZ6M0w2WEcwTWxOOHZlUmdTZkdLMHlILTlqb3JZWElvWDJYWGdqS3hYVkRxU1lJdE1fMVFMeWpQME16Q2xoMzBXVlJwZ3VwX3AycGJNWEdfR0Q3NTZlMGlCWG85WVQtMkxMNUNxRGhQMmhTS2FOcmlILWVyNlRkTjBKeGd0ZkV1?oc=5",
+   "summary": "Indonesian Rupiah under pressure from US Dollar strength on hawkish Fed rate expectations www.tmgm.com",
+   "published": 1797225857,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797226283,
+   "id": "7786541c0a6f3624",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
