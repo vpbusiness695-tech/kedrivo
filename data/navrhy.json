@@ -21312,11 +21312,11 @@
   "195": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 74,
+   "quality": 70,
    "components": {
-    "shoda zpráv a trendu": 26.5,
-    "síla sentimentu": 13.0,
-    "RSI": 10.0,
+    "shoda zpráv a trendu": 26.0,
+    "síla sentimentu": 13.4,
+    "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -21336,13 +21336,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,05 (133 zpráv za 24 h)",
-    "trend: cena 47 125 $ pod 50h průměrem 47 454 $ (−0,69 %)",
+    "sentiment BTC −0,06 (134 zpráv za 24 h)",
+    "trend: cena 47 134 $ pod 50h průměrem 47 454 $ (−0,68 %)",
     "RSI 14: 50",
-    "ATR 14 h: 265,89 $ (0,56 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
+    "ATR 14 h: 266,54 $ (0,57 %)",
+    "riziko trhu: 🟢 Nízké (33/100)"
    ],
-   "reason_short": "„Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures - CCN.com“; sentiment BTC −0,05 (133 zpráv za 24 h); trend: cena 47 125 $ pod 50h průměrem 47 454 $; RSI 14: 50",
+   "reason_short": "„Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures - CCN.com“; sentiment BTC −0,06 (134 zpráv za 24 h); trend: cena 47 134 $ pod 50h průměrem 47 454 $; RSI 14: 50",
    "news": [
     {
      "title": "Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures - CCN.com",
@@ -21361,7 +21361,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 524 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 454 $.",
    "ts": 1797214852,
-   "valid_until": 1797268759,
+   "valid_until": 1797269481,
    "paper": true,
    "trend_ok": true,
    "sma50": 47454.227999999996,
@@ -21409,7 +21409,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3911.41
+    "notional_after": 3903.95
    },
    "id": "195",
    "status": "novy",
@@ -21417,7 +21417,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797261559,
+   "checked_ts": 1797262281,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797261559
   },
@@ -23378,16 +23378,16 @@
   "213": {
    "coin": "XRP",
    "direction": "short",
-   "quality": 77,
+   "quality": 81,
    "components": {
-    "shoda zpráv a trendu": 25.7,
-    "síla sentimentu": 16.6,
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 16.2,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 26, síla sentimentu 17",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 16",
    "entry": 0.778622,
    "sl": 0.7845224054080142,
    "tp1": 0.7697713918879788,
@@ -23403,12 +23403,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment XRP −0,11 (28 zpráv za 24 h)",
-    "trend: cena 0,7786 $ pod 50h průměrem 0,7833 $ (−0,59 %)",
-    "RSI 14: 48",
-    "ATR 14 h: 0,0039 $ (0,51 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
+    "trend: cena 0,7770 $ pod 50h průměrem 0,7830 $ (−0,77 %)",
+    "RSI 14: 45",
+    "ATR 14 h: 0,0040 $ (0,52 %)",
+    "riziko trhu: 🟢 Nízké (33/100)"
    ],
-   "reason_short": "„Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato“; sentiment XRP −0,11 (28 zpráv za 24 h); trend: cena 0,7786 $ pod 50h průměrem 0,7833 $; RSI 14: 48",
+   "reason_short": "„Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato“; sentiment XRP −0,11 (28 zpráv za 24 h); trend: cena 0,7770 $ pod 50h průměrem 0,7830 $; RSI 14: 45",
    "news": [
     {
      "title": "Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato",
@@ -23427,7 +23427,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,7845 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7833 $.",
    "ts": 1797250864,
-   "valid_until": 1797268759,
+   "valid_until": 1797269481,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.78326336,
@@ -23441,12 +23441,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 35,
-    "winrate": 34.3,
-    "winrate_low": 22.6,
+    "bucket": "80+",
+    "n": 17,
+    "winrate": 58.8,
+    "winrate_low": 39.3,
     "kelly": null,
-    "why": "zatím neověřeno – 35/50 obchodů",
+    "why": "zatím neověřeno – 17/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23475,7 +23475,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4297.19
+    "notional_after": 4213.06
    },
    "id": "213",
    "status": "novy",
@@ -23483,7 +23483,7 @@
    "messages": [
     3662
    ],
-   "checked_ts": 1797261559,
+   "checked_ts": 1797262281,
    "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 12\n\nVstup: <b>0,7756 $</b>\nStop-loss: <b>0,7811 $</b> (1,5 × ATR)\nCíl 1: <b>0,7672 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7644 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 34/50 obchodů)</b>\nPozice: 5 780,00456 XRP ≈ 4 482,71 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNTF8tb1ZRa3VyR2VUaFR6eFRVQndySTNQN2dBWEdFYkZxSzJJOGNtOGtFdEVlYk5aWXRINm9vbnhOVHJVWTE5bEQ1Mk00RG1wTGZJYmI1RTZvdHgwNVdJVFF3ZDhHUXZuUlFyQlFlU2JCYmp1c2xvVk1yUzByOU5ic1ZkVk4tTno3SDBaLThTYw?oc=5\">Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato</a> (Google News: XRP, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhQV3ZXMHM5VDI0bTlzRGRDY2x0VmVRRTRKYTllZEJfc3g3LUlCZVRLcXlfVHg4Q181NTBIWmVCWXhTcXBMdkVPcE9jUmNUcjkzVUxPVWI5bXVuNXQ5VnhwSkVjNnlOal8waWtteHdLV1p6SmtsQmNzVWdfZDF5SVcyNnRUT1hMTE13NXpUOHhENXcxcFI3aXlOTnVRa1ZyVnc?oc=5\">XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato</a> (Google News: solana, −0,72, 2× zdroje)\n• sentiment XRP −0,03 (26 zpráv za 24 h)\n• trend: cena 0,7756 $ pod 50h průměrem 0,7841 $ (−1,09 %)\n• RSI 14: 35\n• ATR 14 h: 0,0037 $ (0,48 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,7811 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7841 $.\n⏳ Platí do 15:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP short): 5×, úspěšnost 60 %, průměr +0,52R\n🥈 Druhý nejlepší: SOL short se skóre 89\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797261559
   },
@@ -23606,16 +23606,16 @@
   "215": {
    "coin": "LTC",
    "direction": "long",
-   "quality": 79,
+   "quality": 76,
    "components": {
-    "shoda zpráv a trendu": 16.0,
+    "shoda zpráv a trendu": 13.3,
     "síla sentimentu": 28.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 28, shoda zpráv a trendu 16",
+   "why": "síla sentimentu 28, shoda zpráv a trendu 13",
    "entry": 39.97,
    "sl": 39.49739483087691,
    "tp1": 40.67890775368464,
@@ -23631,12 +23631,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LTC +0,66 (4 zpráv za 24 h)",
-    "trend: cena 39,92 $ nad 50h průměrem 39,78 $ (+0,35 %)",
-    "RSI 14: 58",
-    "ATR 14 h: 0,3072 $ (0,77 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
+    "trend: cena 39,85 $ nad 50h průměrem 39,77 $ (+0,19 %)",
+    "RSI 14: 56",
+    "ATR 14 h: 0,3122 $ (0,78 %)",
+    "riziko trhu: 🟢 Nízké (33/100)"
    ],
-   "reason_short": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,92 $ nad 50h průměrem 39,78 $; RSI 14: 58",
+   "reason_short": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,85 $ nad 50h průměrem 39,77 $; RSI 14: 56",
    "news": [
     {
      "title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
@@ -23655,7 +23655,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 39,50 $ nebo se hodinová svíčka uzavře pod 50h průměrem 39,79 $.",
    "ts": 1797257468,
-   "valid_until": 1797268759,
+   "valid_until": 1797269481,
    "paper": true,
    "trend_ok": true,
    "sma50": 39.793128,
@@ -23703,7 +23703,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2984.35
+    "notional_after": 2937.04
    },
    "id": "215",
    "status": "novy",
@@ -23711,22 +23711,22 @@
    "messages": [
     3685
    ],
-   "checked_ts": 1797261559,
+   "checked_ts": 1797262281,
    "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 18\n\nVstup: <b>39,97 $</b>\nStop-loss: <b>39,50 $</b> (1,5 × ATR)\nCíl 1: <b>40,68 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>40,92 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 34/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 36,53979 LTC ≈ 1 460,50 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZC1qdF9mZzlHZVNHb1BCUkRxM0F0SmZvMHNzVy1RTUhxd01BdlNoZGRJMDhvLUhuTFExYkIxeDc4dkh3QWlpMjM4Z3M3S1dXbDJLcDZsOU00MzBRdkUtSElCWG5FZTFBaURTMDF5RVdUYzEyZHc?oc=5\">Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance</a> (Google News: litecoin, +0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE0xREFtWGRVZ1d3UmJ6QTF5b25BSzFPbzJOV1RfVFlSa3QtakpEdy1HUERnUlRseVA5OWxSX0I3Z3N0UmsxVmR5OUtGbFBYX1BEVXhacWZMQXJ3Rlk2TS1YMkJrcTdTX0xUOWJJSFBTbzM4RnhiSFNQRVNhTQ?oc=5\">Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo</a> (Google News: litecoin, +0,64)\n• sentiment LTC +0,66 (4 zpráv za 24 h)\n• trend: cena 39,97 $ nad 50h průměrem 39,79 $ (+0,44 %)\n• RSI 14: 59\n• ATR 14 h: 0,3151 $ (0,79 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 39,50 $ nebo se hodinová svíčka uzavře pod 50h průměrem 39,79 $.\n⏳ Platí do 17:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 21×, úspěšnost 43 %, průměr −0,20R\n🥈 Druhý nejlepší: XRP short se skóre 76\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "216": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 63,
+   "quality": 64,
    "components": {
-    "shoda zpráv a trendu": 11.4,
-    "síla sentimentu": 20.7,
+    "shoda zpráv a trendu": 16.0,
+    "síla sentimentu": 16.6,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 21, shoda zpráv a trendu 11",
+   "why": "síla sentimentu 17, shoda zpráv a trendu 16",
    "entry": 1470.28,
    "sl": 1484.24487648407,
    "tp1": 1449.332685273895,
@@ -23741,13 +23741,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment ETH −0,18 (35 zpráv za 24 h)",
-    "trend: cena 1 470 $ pod 50h průměrem 1 471 $ (−0,07 %)",
-    "RSI 14: 55",
+    "sentiment ETH −0,11 (37 zpráv za 24 h)",
+    "trend: cena 1 467 $ pod 50h průměrem 1 471 $ (−0,28 %)",
+    "RSI 14: 53",
     "ATR 14 h: 9,310 $ (0,63 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
+    "riziko trhu: 🟢 Nízké (33/100)"
    ],
-   "reason_short": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 470 $ pod 50h průměrem 1 471 $; RSI 14: 55",
+   "reason_short": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,11 (37 zpráv za 24 h); trend: cena 1 467 $ pod 50h průměrem 1 471 $; RSI 14: 53",
    "news": [
     {
      "title": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com",
@@ -23766,7 +23766,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 484 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 471 $.",
    "ts": 1797259873,
-   "valid_until": 1797268759,
+   "valid_until": 1797269481,
    "paper": true,
    "trend_ok": true,
    "sma50": 1471.2785999999999,
@@ -23814,49 +23814,52 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1770.01
+    "notional_after": 1766.09
    },
    "id": "216",
    "status": "novy",
    "auto": false,
-   "messages": [],
-   "checked_ts": 1797261559,
-   "updated_ts": 1797261559
+   "messages": [
+    3704
+   ],
+   "checked_ts": 1797262281,
+   "updated_ts": 1797261559,
+   "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>64</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 17, shoda zpráv a trendu 16\n\nVstup: <b>1 467 $</b>\nStop-loss: <b>1 481 $</b> (1,5 × ATR)\nCíl 1: <b>1 446 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 439 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 13/50 obchodů)</b>\nPozice: 1,20425 ETH ≈ 1 766,09 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOYWNuNkdmYktpV2trcTExSWd5bzJZVDdyNHR4S2owb3phQmpoRE5neUFydzlWajNYcXd6Zk5KNWZ4eDJZMGcySmRwaEozTXBQLU5Xc2ppWjhtWGhpSExCZ2lpcFF6b2pWMzZwU0U0OTNkcURRYjIxcUF2cEdGTXM5RzFRZm9aQWw2dVBuQkk1ZzIzT2FkaVlJdVJR?oc=5\">Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com</a> (Google News: ethereum, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnYtSVMzbjhwcmUwa0U3anVYQ3AyRkxsTmhfUE9WVUp0UE9QRmg2S2JvUExoS0VkZ2pTS2JpbTFfVkpWY21nNWo2ODBIZ3c2LWVtZDFCem9VYnhmVm9rWWJmOEJ5QmpFdkZmcmNXeU5lQngzMHBHTEZQSlFLYkVRVjE3MmlDYTBYS1JvbVV3Sm9CeVNHeFE?oc=5\">Etherscan Discloses Server Breach After Security Review - The Defiant</a> (Google News: ethereum, −0,80, 2× zdroje)\n• sentiment ETH −0,11 (37 zpráv za 24 h)\n• trend: cena 1 467 $ pod 50h průměrem 1 471 $ (−0,28 %)\n• RSI 14: 53\n• ATR 14 h: 9,310 $ (0,63 %)\n• riziko trhu: 🟢 Nízké (33/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 481 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 471 $.\n⏳ Platí do 18:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 44×, úspěšnost 41 %, průměr −0,02R\n🥈 Druhý nejlepší: XRP short se skóre 81\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "217": {
    "coin": "LINK",
    "direction": "long",
-   "quality": 76,
+   "quality": 65,
    "components": {
-    "shoda zpráv a trendu": 21.5,
-    "síla sentimentu": 19.2,
+    "shoda zpráv a trendu": 13.1,
+    "síla sentimentu": 16.7,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 22, síla sentimentu 19",
-   "entry": 7.27,
-   "sl": 7.199538276709236,
-   "tp1": 7.375692584936144,
-   "tp2": 7.410923446581526,
-   "tp": 7.410923446581526,
+   "why": "síla sentimentu 17, shoda zpráv a trendu 13",
+   "entry": 7.24,
+   "sl": 7.169538276709237,
+   "tp1": 7.3456925849361445,
+   "tp2": 7.3809234465815265,
+   "tp": 7.3809234465815265,
    "sl_dist": 0.07046172329076311,
-   "qty": 479.00246132968226,
-   "notional": 3482.34789386679,
-   "risk_usd": 38.603,
-   "profit_tp1": 28.95225,
-   "profit_full": 67.55525,
+   "qty": 239.62611274415465,
+   "notional": 1734.8930562676796,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment LINK +0,33 (5 zpráv za 24 h)",
-    "trend: cena 7,270 $ nad 50h průměrem 7,229 $ (+0,56 %)",
-    "RSI 14: 59",
+    "sentiment LINK +0,36 (4 zpráv za 24 h)",
+    "trend: cena 7,240 $ nad 50h průměrem 7,229 $ (+0,15 %)",
+    "RSI 14: 54",
     "ATR 14 h: 0,0470 $ (0,65 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
+    "riziko trhu: 🟢 Nízké (33/100)"
    ],
-   "reason_short": "„Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform “; sentiment LINK +0,33 (5 zpráv za 24 h); trend: cena 7,270 $ nad 50h průměrem 7,229 $; RSI 14: 59",
+   "reason_short": "„Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform “; sentiment LINK +0,36 (4 zpráv za 24 h); trend: cena 7,240 $ nad 50h průměrem 7,229 $; RSI 14: 54",
    "news": [
     {
      "title": "Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform - Crypto Briefing",
@@ -23873,28 +23876,28 @@
      "count": 2
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,200 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,229 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,170 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,229 $.",
    "ts": 1797261559,
-   "valid_until": 1797268759,
+   "valid_until": 1797269481,
    "paper": true,
    "trend_ok": true,
-   "sma50": 7.2294582,
-   "rsi": 59.25254731550931,
+   "sma50": 7.229112199999999,
+   "rsi": 54.36309657677977,
    "signal_type": "zpravy",
    "atr": 0.04697448219384207,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 35,
-    "winrate": 34.3,
-    "winrate_low": 22.6,
+    "bucket": "60–69",
+    "n": 13,
+    "winrate": 38.5,
+    "winrate_low": 20.2,
     "kelly": null,
-    "why": "zatím neověřeno – 35/50 obchodů",
+    "why": "zatím neověřeno – 13/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23919,11 +23922,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 1.0,
+    "factor": 0.5,
     "notes": [],
-    "risk_after_pct": 2.0,
+    "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3482.35
+    "notional_after": 1734.89
    },
    "id": "217",
    "status": "novy",
@@ -23931,8 +23934,9 @@
    "messages": [
     3700
    ],
-   "checked_ts": 1797261559,
-   "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 22, síla sentimentu 19\n\nVstup: <b>7,270 $</b>\nStop-loss: <b>7,200 $</b> (1,5 × ATR)\nCíl 1: <b>7,376 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,411 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 35/50 obchodů)</b>\nPozice: 479,00246 LINK ≈ 3 482,35 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFB1TVJtZFQ2MEpZMmIzVDVaRkZPOXJxRUh5TS1wRG9ITFdVNlB5NU1YcFZGN202aWpENTRiSUN3X043NU9pcmVsM01mRXAtVjUzV2VocGhBc0FnemtQM1cwNVlCVEltbXNLY0xiS0o3M1F5d3VDS2pDWVR2WQ?oc=5\">Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform - Crypto Briefing</a> (Google News: chainlink, +0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWG5MM092cGQ4dE5JVERSNGRqOUtVRjl6a1Y3NDNpc2Z0c2tnY0VmNm9XTzRoOHlGV3U5cS1idzVTZzlkQTZBVDlDOVlGYUM1MllFanpoTHR5QQ?oc=5\">Chainlink Reserve Adds 152,137 Chainlink (LINK), Holdings at 7.21M - Cryptonews.net</a> (Google News: chainlink, +0,42, 2× zdroje)\n• sentiment LINK +0,33 (5 zpráv za 24 h)\n• trend: cena 7,270 $ nad 50h průměrem 7,229 $ (+0,56 %)\n• RSI 14: 59\n• ATR 14 h: 0,0470 $ (0,65 %)\n• riziko trhu: 🟢 Nízké (34/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,200 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,229 $.\n⏳ Platí do 18:19 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 21×, úspěšnost 43 %, průměr −0,20R\n🥈 Druhý nejlepší: LTC long se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1797262281,
+   "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 22, síla sentimentu 19\n\nVstup: <b>7,270 $</b>\nStop-loss: <b>7,200 $</b> (1,5 × ATR)\nCíl 1: <b>7,376 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,411 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 35/50 obchodů)</b>\nPozice: 479,00246 LINK ≈ 3 482,35 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFB1TVJtZFQ2MEpZMmIzVDVaRkZPOXJxRUh5TS1wRG9ITFdVNlB5NU1YcFZGN202aWpENTRiSUN3X043NU9pcmVsM01mRXAtVjUzV2VocGhBc0FnemtQM1cwNVlCVEltbXNLY0xiS0o3M1F5d3VDS2pDWVR2WQ?oc=5\">Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform - Crypto Briefing</a> (Google News: chainlink, +0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWG5MM092cGQ4dE5JVERSNGRqOUtVRjl6a1Y3NDNpc2Z0c2tnY0VmNm9XTzRoOHlGV3U5cS1idzVTZzlkQTZBVDlDOVlGYUM1MllFanpoTHR5QQ?oc=5\">Chainlink Reserve Adds 152,137 Chainlink (LINK), Holdings at 7.21M - Cryptonews.net</a> (Google News: chainlink, +0,42, 2× zdroje)\n• sentiment LINK +0,33 (5 zpráv za 24 h)\n• trend: cena 7,270 $ nad 50h průměrem 7,229 $ (+0,56 %)\n• RSI 14: 59\n• ATR 14 h: 0,0470 $ (0,65 %)\n• riziko trhu: 🟢 Nízké (34/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,200 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,229 $.\n⏳ Platí do 18:19 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 21×, úspěšnost 43 %, průměr −0,20R\n🥈 Druhý nejlepší: LTC long se skóre 79\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1797262281
   },
   "218": {
    "coin": "ADA",
@@ -24037,10 +24041,14 @@
     "notional_after": 1862.12
    },
    "id": "218",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797261559
+   "checked_ts": 1797261559,
+   "invalid_reason": "cena je pod 50h průměrem, skóre kvality 53 < 60",
+   "closed_ts": 1797262281,
+   "tracked": true,
+   "trade_id": 205
   }
  }
 }
