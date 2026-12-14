@@ -20146,13 +20146,13 @@
   "195": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 69,
+   "quality": 75,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 13.2,
-    "RSI": 5.6,
+    "RSI": 6.6,
     "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
+    "riziko trhu": 10.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 13",
@@ -20162,21 +20162,21 @@
    "tp2": 45536.03240863209,
    "tp": 45536.03240863209,
    "sl_dist": 421.98379568395535,
-   "qty": 0.01980814544119074,
-   "notional": 918.7017855624265,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
+   "qty": 0.07923258176476296,
+   "notional": 3674.807142249706,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
    "rr": 2.0,
-   "size_factor": 0.5,
+   "size_factor": 1.0,
    "reasons": [
     "sentiment BTC −0,06 (148 zpráv za 24 h)",
-    "trend: cena 46 357 $ pod 50h průměrem 47 143 $ (−1,67 %)",
-    "RSI 14: 34",
+    "trend: cena 46 397 $ pod 50h průměrem 47 113 $ (−1,52 %)",
+    "RSI 14: 35",
     "ATR 14 h: 279,20 $ (0,60 %)",
-    "riziko trhu: 🟡 Střední (35/100)"
+    "riziko trhu: 🟢 Nízké (34/100)"
    ],
-   "reason_short": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,06 (148 zpráv za 24 h); trend: cena 46 357 $ pod 50h průměrem 47 143 $; RSI 14: 34",
+   "reason_short": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,06 (148 zpráv za 24 h); trend: cena 46 397 $ pod 50h průměrem 47 113 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
@@ -20195,26 +20195,26 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 802 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 173 $.",
    "ts": 1797214852,
-   "valid_until": 1797292889,
+   "valid_until": 1797293463,
    "paper": true,
    "trend_ok": true,
    "sma50": 47173.174000000006,
    "rsi": 34.70196506705072,
    "signal_type": "zpravy",
    "atr": 281.32253045597025,
-   "base_risk_usd": 19.3015,
+   "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 0.5,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 15,
-    "winrate": 40.0,
-    "winrate_low": 22.3,
+    "bucket": "70–79",
+    "n": 37,
+    "winrate": 35.1,
+    "winrate_low": 23.6,
     "kelly": null,
-    "why": "zatím neověřeno – 15/50 obchodů",
+    "why": "zatím neověřeno – 37/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -20239,11 +20239,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.25,
+    "factor": 1.0,
     "notes": [],
-    "risk_after_pct": 0.5,
+    "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 924.34
+    "notional_after": 3700.14
    },
    "id": "195",
    "status": "novy",
@@ -20251,7 +20251,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797285689,
+   "checked_ts": 1797286263,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797282661
   },
@@ -23692,35 +23692,35 @@
    "direction": "long",
    "quality": 63,
    "components": {
-    "shoda zpráv a trendu": 26.0,
+    "shoda zpráv a trendu": 21.2,
     "síla sentimentu": 7.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
+    "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 26, RSI 10",
+   "why": "shoda zpráv a trendu 21, RSI 10",
    "entry": 40.27,
    "sl": 39.71374892248045,
    "tp1": 41.10437661627934,
    "tp2": 41.38250215503911,
    "tp": 41.38250215503911,
    "sl_dist": 0.5562510775195548,
-   "qty": 15.76302544930306,
-   "notional": 634.7770348434343,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
+   "qty": 31.52605089860612,
+   "notional": 1269.5540696868686,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
    "rr": 2.0,
-   "size_factor": 0.5,
+   "size_factor": 1.0,
    "reasons": [
     "sentiment LTC +0,64 (1 zpráv za 24 h)",
-    "trend: cena 40,27 $ nad 50h průměrem 39,83 $ (+1,11 %)",
-    "RSI 14: 57",
-    "ATR 14 h: 0,3708 $ (0,92 %)",
-    "riziko trhu: 🟡 Střední (35/100)"
+    "trend: cena 40,14 $ nad 50h průměrem 39,82 $ (+0,79 %)",
+    "RSI 14: 55",
+    "ATR 14 h: 0,3780 $ (0,94 %)",
+    "riziko trhu: 🟢 Nízké (34/100)"
    ],
-   "reason_short": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,27 $ nad 50h průměrem 39,83 $; RSI 14: 57",
+   "reason_short": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,14 $ nad 50h průměrem 39,82 $; RSI 14: 55",
    "news": [
     {
      "title": "Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo",
@@ -23732,16 +23732,16 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 39,71 $ nebo se hodinová svíčka uzavře pod 50h průměrem 39,83 $.",
    "ts": 1797285689,
-   "valid_until": 1797292889,
+   "valid_until": 1797293463,
    "paper": true,
    "trend_ok": true,
    "sma50": 39.826266000000004,
    "rsi": 57.13404933220697,
    "signal_type": "zpravy",
    "atr": 0.37083405167970324,
-   "base_risk_usd": 19.3015,
+   "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
+   "market_factor": 1.0,
    "quality_factor": 0.5,
    "sizing": {
     "factor": 0.5,
@@ -23776,11 +23776,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.25,
+    "factor": 0.5,
     "notes": [],
-    "risk_after_pct": 0.5,
+    "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 634.78
+    "notional_after": 1244.0
    },
    "id": "226",
    "status": "novy",
@@ -23788,7 +23788,7 @@
    "messages": [
     3774
    ],
-   "checked_ts": 1797285689,
+   "checked_ts": 1797286263,
    "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>63</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 26, RSI 10\n\nVstup: <b>40,27 $</b>\nStop-loss: <b>39,71 $</b> (1,5 × ATR)\nCíl 1: <b>41,10 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41,38 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 15/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 15,76303 LTC ≈ 634,78 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE0xREFtWGRVZ1d3UmJ6QTF5b25BSzFPbzJOV1RfVFlSa3QtakpEdy1HUERnUlRseVA5OWxSX0I3Z3N0UmsxVmR5OUtGbFBYX1BEVXhacWZMQXJ3Rlk2TS1YMkJrcTdTX0xUOWJJSFBTbzM4RnhiSFNQRVNhTQ?oc=5\">Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo</a> (Google News: litecoin, +0,64)\n• sentiment LTC +0,64 (1 zpráv za 24 h)\n• trend: cena 40,27 $ nad 50h průměrem 39,83 $ (+1,11 %)\n• RSI 14: 57\n• ATR 14 h: 0,3708 $ (0,92 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 39,71 $ nebo se hodinová svíčka uzavře pod 50h průměrem 39,83 $.\n⏳ Platí do 01:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (LTC long): 5×, úspěšnost 60 %, průměr −0,03R\n🥈 Druhý nejlepší: BNB short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
