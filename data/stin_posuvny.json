@@ -16,15 +16,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797222059,
+   "checked": 1797222678,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.25,
-   "last_price": 47307.6,
+   "unrealized": 4.87,
+   "last_price": 47230.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -8484,6 +8484,10 @@
   [
    1797218465,
    2167.54
+  ],
+  [
+   1797222678,
+   2173.66
   ]
  ],
  "next_id": 119,
