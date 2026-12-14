@@ -1,64 +1,5 @@
 {
  "articles": {
-  "7427c3685ed2da55": {
-   "title": "Ethereum (ETH): BlackRock Ethereum ETF Draws $242.7M in 5 Straight Days - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xVU9aM1JwMGtwME94S0RkTXJ3UVZ2alUwWklLOGl0bVNLdXRsU0UyM0JDOFFsM0tva1AxdTJjcTJVWHhsdU96Sm54MEZSR05kOGJhYkFQV0s4UQ?oc=5",
-   "summary": "Ethereum (ETH): BlackRock Ethereum ETF Draws $242.7M in 5 Straight Days Cryptonews.net",
-   "published": 1797111008,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797111077,
-   "id": "7427c3685ed2da55",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6fac9090d33de02": {
-   "title": "Pepe (PEPE) Holders on Ethereum Near 580,000, On-Chain Data Shows - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13QUlaN2dyOXBNYWo4SFBIUFdfZFk2dEUycUZXSGtOMHAwS1lVaVczOTZ3TEtLYVB5N0ROSlphN0JJU241djN3MTU4XzBEelE4YzlWb21GZVRRQQ?oc=5",
-   "summary": "Pepe (PEPE) Holders on Ethereum Near 580,000, On-Chain Data Shows Cryptonews.net",
-   "published": 1797111006,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797111077,
-   "id": "e6fac9090d33de02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d365ca715d22b565": {
-   "title": "What Happens if Dogecoin Falls Below 4 Cents? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWpJVmVnRUpZMF81Yk1QdDJncE00QUxKTDhOeXdXNDNoT3d4ZzE5OU42VkNjbENxY2xfOVZSdVZMMENFVFNuOVRKNEVGLUZyanhJYW5ITmtEZU11aXV0QTE2WFVlNE51WlgzWnR6YlFPUzBmV3d4LXJqMHpSbWlMNTM2VkZhMjUxS3NDbDN2NV9ENGtDX1pzUTIzbzFWZVlqLTJINnlB?oc=5",
-   "summary": "What Happens if Dogecoin Falls Below 4 Cents? 24/7 Wall St.",
-   "published": 1797110820,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797111077,
-   "id": "d365ca715d22b565",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "5eb82909b21199d4": {
    "title": "Bitcoin is Predicted to Reach $ 66,304 By Dec 17, 2026 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaFI2Z1V5Nk1VQ19hcGt3QU0yTVNRNl9zaGtNVk9JZ2F4UXk3TDYzd1Vkd3pPYkxxLVRpQ3ZSTUtCQXctQURyWnhCbHNMeXVuR3JQVEItWjA?oc=5",
@@ -97,23 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "803b5bde5cfdcf7f": {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY2FId2VDMjltXzk4RlJPQnd2ZGdmYVRIalc3YjVLZ3dueEVkTUllS1pKZE5RR1p6Y1U3LUd1WWVBQnhHcmF0MEt4emN5dFQ4eTdOZHZVbzctMlNXUVBpQ3B3aEN3cXRNTVMyazJGN0l2eFJhMU44WmZYUnNNczBiS3Z6MXRFTF92UXNqanAzdDZHc3VycEpZS19MMjZvUWhsZk9fUVBnSFlBUzIwTTNIamdpRUJDelAzaWFJVVJCZGJ0eFFnSlVlYjNOdGFTV3RZYXd6aQ?oc=5",
-   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 The Motley Fool",
-   "published": 1797111002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797111661,
-   "id": "803b5bde5cfdcf7f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "2bda0d37046ca575": {
    "title": "Billionaire Abigail Johnson's Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORDFaNHZyZGhPXzBqQjF3clkyaHFob2xUM2ZfR3gwdU1QbHFaN3U0QVJJdFczQnpLd2xUekpCcXpFTTI5RDFDSTk2RVFEcmNYUjBnY1ZIaEJLY2JUaHFhTXh2SXZmVTlER1BKb3ZQbDNJS2VPUkxEMHQ5SjVVN29Qb0hieVp6MnpubzJ5TjBfVkI1eV95ejV4WTFrX0tVeUgtTm9aRFhmU09SRC1SZVVMVFBSNnZBWlFmRnJ2WXY2Vk5vMlNiX0IzRlp2Ym5SOXJfOHhDZkdLQVRDWjQwZldZRDI5aw?oc=5",
@@ -130,23 +54,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "ef4799ee04c030eb": {
-   "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iRDVVbDlMWUs3eXc3d29yMDVKUmRzUC12UHFKQXJwYTB0VFR5Qi1QNlRyQ3NtbWx0SVgwWms2TC1nSk1sYmFrWXkxNWp2U0hyX1RwOXZjVG12OElMdC1hWUpaYWdLQ3piR21EaVdwR3hGeGFnWVdYanVodHU?oc=5",
-   "summary": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening TIKR.com",
-   "published": 1797110550,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797111661,
-   "id": "ef4799ee04c030eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d502d5427c790c49": {
    "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
@@ -1023,23 +930,6 @@
    "big": false,
    "cluster_size": 34
   },
-  "8e46be6972a36fc2": {
-   "title": "SEC Grants Full Registration To Three Crypto Exchanges in one week - innovation-village.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkd2X0ZVeF9rcWs5Y0xrWUo0N1NJX2x5cmV3dlZhUDZWQnVfSFduZUJXQ1V3Q2dDUkdiNXV1YXhxM0xOclJGSzNCdThaUW44T1dDMnY3X0hCX25wc1I1ekhZc1BFczQteHlzTGd0MWZpUE8zT2UwWGZXNnhKaDNQS2lhUEgzS2pYUjhETDNhNVo1dUtTQWZnZFdvNkZZams?oc=5",
-   "summary": "SEC Grants Full Registration To Three Crypto Exchanges in one week innovation-village.com",
-   "published": 1797110643,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797117663,
-   "id": "8e46be6972a36fc2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "49f2e29cf7b6bb71": {
    "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold? - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeXZyRFpLUktoTzFKd0ZQVGYtWFhGeE5WeVNpMTBjRnEzZFJZY0xfUUFlSnBnMk85bkZWbGxnTjl6c2lsM1N2a1M0bzFSOXRra3lPeU9yYlMxajVTbGtfOWVGUjRON0NTcC1rYmJwU1dYNXV4d0h0NDZPMTNQeFEyS2FwSGREMVBBdVg4Z2pCY2RwWkJKS1BIeDlQZTlRUi1PZWlIc3lQc0xPR3Utb0FaX1B4UmxLRF9FN0lMZm5KN0ZrQTRGVU5QUzZmUXVyYUdCV2JtTWlTSmxNbjl6Z0JKLVlfT3NhT0FYMHUwSERSQmowLTFINUpuUHBVVTU0Y3Z6bkhnSA?oc=5",
@@ -1650,25 +1540,6 @@
     "warns"
    ],
    "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dcf15c554f60b279": {
-   "title": "Fed Governor Waller Declares Trustless DeFi World Long Gone - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd21NMUZTd3hRVzVZc0lVdWszVTlmem5sRFpaTGlaSFROQ00xWW1FLThEMnZXSllmV3pFVF80V2VvWEVNXzd2aVc2MGF5T3l6Y0VzbnZJZXQ2N0x6NmRtUjJpQUdRanktYkxQTTFuamtrdHJ5N2lMVUdZOFlrWmJWaVJvT21zbEVHN2YwUkREbVk4d2JCV0VRdw?oc=5",
-   "summary": "Fed Governor Waller Declares Trustless DeFi World Long Gone Bitcoin News",
-   "published": 1797111000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797123065,
-   "id": "dcf15c554f60b279",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": true,
    "crypto": true,
    "big": false,
@@ -10835,25 +10706,6 @@
    "kind": "krypto",
    "first_seen": 1797166262,
    "id": "f05bd74de7c75456",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f65839329459d3fd": {
-   "title": "Binance Explains 20,000 BTC Movement as Wallet Reorganization - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RVWFhdjlPZkxnWWpYUDhBLWx0QmtEb0FsNVpxNkltdlMtN1BFQ3ZkMTFNMC0zNExBN3lLZnU1Sl9FU0JDeGt1dmV1OHBfODRSbVF0UDRJaFU?oc=5",
-   "summary": "Binance Explains 20,000 BTC Movement as Wallet Reorganization www.tokenpost.com",
-   "published": 1797110870,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797166262,
-   "id": "f65839329459d3fd",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -28356,7 +28208,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9baff772808de850": {
    "title": "Cathie Wood Said Bitcoin Bottomed vs Gold, Then It Hit a 2023 Low - CoinMarketCap",
@@ -57048,7 +56900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4b15f85ad8070024": {
    "title": "Clear Street Takes Tokenized Margin for CME Futures",
@@ -58555,7 +58407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d2d227486df34475": {
    "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny - The Globe and Mail",
@@ -59071,7 +58923,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a1ef4ec16cd65af": {
    "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
@@ -59552,7 +59404,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d770eb56505be078": {
    "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy? - AOL.com",
@@ -59984,7 +59836,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b2fbad63a66536fd": {
    "title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang - TradingView",
@@ -60132,7 +59984,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "774d702dc3219415": {
    "title": "Why the Fed Raised Interest Rates in December and What Comes Next - Norada Real Estate Investments",
@@ -60395,7 +60247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c74e43d0c5abc168": {
    "title": "Nasdaq-100 to Drop CoreWeave as Anthropic Joins",
@@ -60914,6 +60766,235 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "22576def75d3ac3e": {
+   "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+   "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
+   "published": 1797283626,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797283872,
+   "id": "22576def75d3ac3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0bc796a8e9bf923d": {
+   "title": "Strategy’s $5 billion buyback spree could leave half its original STRC shares in circulation",
+   "link": "https://cryptoslate.com/strategys-5-billion-buyback-spree-could-leave-half-its-original-strc-shares-in-circulation/",
+   "summary": "Strategy spent nearly 13 times more on repurchasing its preferred stock than on acquiring Bitcoin last week, as its common shares continued to slide. In a Dec. 14 filing with the US Securities and Exchange Commission (SEC), the world's largest corporate Bitcoin holder disclosed that it raised $364.9 million through the sale of approximately 5.55… Read the full story on CryptoSlate Understand the c",
+   "published": 1797283206,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797283872,
+   "id": "0bc796a8e9bf923d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce021ee7f5815d65": {
+   "title": "Trump Media Shareholders Back TAE Fusion Deal: Report",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-shareholders-back-tae-fusion-deal-report",
+   "summary": "The Truth Social owner borrowed $450 million against bitcoin to retire debt and says it will look to sell unpledged coins to fund operations, including after the merger.",
+   "published": 1797283702,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797283872,
+   "id": "ce021ee7f5815d65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0821587f984875cb": {
+   "title": "Babylon’s Active Bitcoin Stake Falls About 90% - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmE1RlUyRzQ3N3cxaVBmczRoUUhJYnZnS29qT3o4QVJWRHJGZERad29OeTliUU80SEJIbWN1MXJad3NBQnNaTVZpM040Wi1tZXJxYUR6UFJFRWFTbFdnRTJ6aGlpZkJYOVNLaEU4bGo2eXA2bjRORjloV0xGLTFDZWVBSQ?oc=5",
+   "summary": "Babylon’s Active Bitcoin Stake Falls About 90% The Defiant",
+   "published": 1797283645,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797283872,
+   "id": "0821587f984875cb",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "359f8fd42498aeb6": {
+   "title": "Solana brings US small-business credit to Kamino via Hastra - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55WHNJbWN6SXU0cXpMZXNTOVVxNmdBM2JFLUs4MlhJejRzNjhvc1FnNy00S01QZmIyblB2TWhCdnMzSzdMTHhWTkloRURMTGIxOF9jeDRvczZKTmtSNTdUYUlIRVJDVGZPTERPc0RqcmIwWG5q?oc=5",
+   "summary": "Solana brings US small-business credit to Kamino via Hastra Crypto News",
+   "published": 1797283226,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797283872,
+   "id": "359f8fd42498aeb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "751dbd27608c016c": {
+   "title": "Solana: World Series of Poker adds USDC and USDT prize withdrawals - 14 Dec 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWt5eDRobVhWdGU2dHE3aWZpcTZtUDlDVWRrLTQ1eUp3YzVrY2RhY0xsTjdDWHRJcWFvSXd3UTFybzJUcDhJd1FFSVdLVzlJY21yRjRweWUwUHVXM25pc0pwNnVmTWUxS21ubEZCaTJVY2dER3pLYU9PbkUzVGdubnVGUFNBVzlTR2NIQmk4bWJydW9hNTJPY1ZhTTVram9pU0lXaHB3Y2duX3hTTHZsY2ttdVBXczBaZkZadDlhRFJyUktRT25EZkZrVDljdHpYdXlkVGh6M2Q?oc=5",
+   "summary": "Solana: World Series of Poker adds USDC and USDT prize withdrawals - 14 Dec 2026 TradingView",
+   "published": 1797282024,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797283872,
+   "id": "751dbd27608c016c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "437dbdb47f792c20": {
+   "title": "Coinbase schedules four-hour exchange shutdown for December 19 system upgrade - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tZThlTHJpRTdYdVNLeXBoY2tIZXlxLWtuanZ5VUpMVFhZVFViZ2ttV2dOdm5tbEd5QnRTUFNrdXAzTk8yMFBDZXljMWlSc3U2RjRsVVB6bjNpYnN4czJvSW5tc19peTFJZ2h5eWZrLVJhWlc4US1vVDJRYXQ?oc=5",
+   "summary": "Coinbase schedules four-hour exchange shutdown for December 19 system upgrade Crypto Briefing",
+   "published": 1797282647,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797283872,
+   "id": "437dbdb47f792c20",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3dbab841aac281db": {
+   "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONFRhdGhVTUpqUk5pdVRidmZfQWpoS2c1eWt5T3c1X1dDLXVlaVBUQ3VlbEtNbzBpaXBFN2VrTzZZYnY3bkctc3hreEtNYldJZjQ1eEJwaDNXbFkwcXQta3JQbXRtRGF3MElnMC1BcVUyM0hVMHZVTGtVUWVXNGNDbTNUdnNGNjB4TU5JcUxnWlNBOV9aMG1DaUxKbTNuWDVJblNtVVRUaURVdEQ0WERGUDItb3llTEJJYVVZNHF3TEc0OHZKWGlRQzlUZ3VLTXN1TGI4WkR6YWFaVG1RN0RpNkNYUnRGczA?oc=5",
+   "summary": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 The Globe and Mail",
+   "published": 1797277642,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797283872,
+   "id": "3dbab841aac281db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c8219ded6b4d0983": {
+   "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQM2ZJdTBqeS0tRlpRLVUzclh6Z2hZaHc4RmFZQ1dTMUpJR0ZibW15azQ5amtiN0cxSXA1Q19kcFhNOVpJNjNSTHNDdDZmN09rUkhhV2xtTVlEX1o3SFB6c3RmRnNjMFhCaThGVi1mc01rakpGSG9BS016djlnSHBIc2VTSlV0aXJYLUNJT2hIMXI5RGZoYzloWENEQ3dvX2JMX1hFWGlvZy1URHlHV2ZpaDh0a216V0tadm1fYXNFUm4tQWxtTWxRM2YwaWR2Y25iMlZxajktNDlIRUZVWldqYkZKcDdfR3VFX24xQ2VsNjQzYmowRl8tdFZEeUNtbF9fT1VleEY1bG1DNXNxakpaVVQ3Z3hyek52Z3FFNkpGRWFhMUQyM2JmcGo2WDduOUlFMnFGYWJxN3ZKM0JsTEY4?oc=5",
+   "summary": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year The Globe and Mail",
+   "published": 1797279043,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797283872,
+   "id": "c8219ded6b4d0983",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f768803edd4025bf": {
+   "title": "What the Fed's Half-Point Rate Cut Means for Real Estate Investors, According to Brandon Gilkey - finchannel",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOWQ0WGpTOVpWTXktNHpfZWxUUlRTcjV4RU9yUnpoX29JenFMamRFcEl5dUVGMEJvTVBKSnVqS2FaN1VFVWtKRElrLXdtNGlQclZpRFBjZW8xeERyVnNpTGR0WVMzMzAwdkJtc0JzOWtEbm1TNDhkTHJMQ1lwUGVDc3dfYlZjZ09sX0Zpb292Y3NWWGt3ZzZEd1piVWJWZ0pDYUpKM3hzYk5qT19wV2hYUnRPakk0VTcyVGU4UjhRTDhEQ0hDbTM1WXhLR2hqTWJKNThpWlZxcTNVQXZZMkREMUQxeUJ1OEwzOVNfMFZR?oc=5",
+   "summary": "What the Fed's Half-Point Rate Cut Means for Real Estate Investors, According to Brandon Gilkey finchannel",
+   "published": 1797279543,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797283872,
+   "id": "f768803edd4025bf",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b176d0f0f5c7ffda": {
+   "title": "U.S. Stocks Close Lower on AI Funding, Further Fed Tightening Fears; Nasdaq Drops 1.18% - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90cmJ6bU1FdWNYbG8yTC1qcTNFY0JXSURIQUFqMTVGNTYtZmZ0cFhrWm1tUnNXdlprX2N2N2Y3cy1oVHJKRGtnanlYanhBYmlLS19qSA?oc=5",
+   "summary": "U.S. Stocks Close Lower on AI Funding, Further Fed Tightening Fears; Nasdaq Drops 1.18% bloomingbit",
+   "published": 1797283138,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797283872,
+   "id": "b176d0f0f5c7ffda",
+   "score": -0.678,
+   "words": [
+    "drops",
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f890af6b27665fcc": {
+   "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONk5wYXJKZkhjUjBGcjVlZV96SWl4T1hhZTRSQWNlaDJIWEZBOHhFbWZUQmdoeDJJdC1DMnY0UEtkc0lVWl9ON0lQM21YbkpxMC16THBWaGR0bUJqWE1Ud1ZfelpmOU1CZnh2ay04WFNKc2NXOGhnRE9nVlp5Q0I5WkkyWG8tNUNzVmNuVkNRRHpzeG96ZGdESS16d2Y3eGUzV1VNOXUxa211RVdZT2Mzb1BsSkh1SUcwXzVweFU0ZEJkal94dW8weHZsRE1mcllyMTUwR1RrM1QtUmVRclZaRHQ5akJwZnpYQm12UmlLYWdNeGh0SFNxSjdrY2p6d3BpTlZTcmlLc1MwTUdUUVI2WEM2Mk4yejhRcVkzQUhJVzg0em95bWE4TmtTSDRSSC1tWTRDWkI4TGdXbS1GSGs3WtIBxgJBVV95cUxQeHhaWlZaU1Q0a0pYYTR5NW9OcV9JZjBWck9ud1FVQkV4eUNkRFcwbnlGRDNPdGVSVGIyTTJOWVlQZ0d4cjQ4MUUtVXRZZUFSN0hkZnVubWxrLWgzcjFjZWlsSkVSb1FiMTJGa2RrYTNQLUN2aGlYQ1JNLTZXdnJFUkZZMDVaMU0yQnhNUTJCQXY3Wmo5am13QVYwdmdlblY0X1d1Rlc4eTNKVDI2TVYtaWRXQW52V19qeFZqVXJXV0lsWDlxMjFoYTVzaTRYVHVyUTFybE1wNHdMWU9qaHFtckZlRThmQXlsVjhmaHVyaWdQVDhnbnpqWGp1ejBDSUN3T0IzTWd0WFNVaU5BQi1XVklyOUZ0cDhjU3NCOFc5Vk1XSkpnTERpclNHZU9QV0cwOWt4czJFcTVsbXdzWWR2dG93dEk1Zw?oc=5",
+   "summary": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi The Economic Times",
+   "published": 1797281545,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797283872,
+   "id": "f890af6b27665fcc",
+   "score": -0.984,
+   "words": [
+    "crash",
+    "rate hike",
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }

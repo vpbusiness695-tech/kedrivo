@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 616.84,
    "entry_ts": 1797276680,
-   "checked": 1797283255,
+   "checked": 1797283872,
    "reason": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,19 $ nad 50h průměrem 39,81 $; RSI 14: 58",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "225",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.34,
-   "last_price": 39.93,
+   "unrealized": -4.11,
+   "last_price": 40.01,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -14989,14 +14989,14 @@
   ],
   [
    1797280862,
-   1491.29
+   1492.52
   ]
  ],
  "next_id": 217,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797283255,
-  1491.29
+  1797283872,
+  1492.52
  ]
 }
