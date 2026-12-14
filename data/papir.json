@@ -16,15 +16,15 @@
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797235861,
+   "checked": 1797236463,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.32,
-   "unrealized": 6.78,
-   "last_price": 0.125,
+   "unrealized": 6.37,
+   "last_price": 0.1249,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797235861,
+   "checked": 1797236463,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.93,
-   "last_price": 47316.2,
+   "unrealized": 1.85,
+   "last_price": 47268.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -113,6 +113,62 @@
     }
    },
    "base_risk_usd": 38.9
+  },
+  {
+   "id": 66,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.781814,
+   "sl": 0.7877301991686793,
+   "sl_initial": 0.7877301991686793,
+   "tp1": 0.7729397012469812,
+   "tp2": 0.7699816016626416,
+   "tp": 0.7699816016626416,
+   "qty": 1404.7567240137475,
+   "qty_open": 1404.7567240137475,
+   "risk_usd": 9.85,
+   "notional": 1098.26,
+   "entry_ts": 1797236463,
+   "checked": 1797236463,
+   "reason": "„Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni“; sentiment XRP +0,16 (26 zpráv za 24 h); trend: cena 0,7818 $ pod 50h průměrem 0,7858 $; RSI 14: 43",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.77,
+   "last_price": 0.781814,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni",
+   "fees": 0.549129,
+   "slippage": 0.219652,
+   "funding": 0.0,
+   "funding_ts": 1797236463,
+   "trailing": false,
+   "atr": 0.003944132779119474,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.7
   }
  ],
  "closed": [
@@ -5176,14 +5232,14 @@
   ],
   [
    1797234653,
-   1975.69
+   1978.29
   ]
  ],
- "next_id": 66,
+ "next_id": 67,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797235861,
-  1975.69
+  1797236463,
+  1978.29
  ]
 }

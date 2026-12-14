@@ -34,7 +34,12 @@
    "since": 1797233477,
    "until": 1797240677,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     66
+    ]
+   ]
   },
   "ADA-short": {
    "coin": "ADA",

@@ -1,24 +1,5 @@
 {
  "articles": {
-  "540dc22f3909b0fb": {
-   "title": "Gates Says AI Can Break Bitcoin's Cryptography as Musk Feud Boils Over - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJUHhqTVhEajZQZUdXUDFHQlB4b0tCWnhiMG1wc0N2Qkd3dlpBNmZHV0o5NGctUEtzelplM2hTYmhBMkx2cVVqNUVMZmxRSURPNDNVcHJ2eG1sQkJwTVNRay0tc2JjZw?oc=5",
-   "summary": "Gates Says AI Can Break Bitcoin's Cryptography as Musk Feud Boils Over Bitcoin News",
-   "published": 1797063405,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797064270,
-   "id": "540dc22f3909b0fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "159ee89cd3cd1f3e": {
    "title": "Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEVHVU5QZE8xakkyblkzaXJnVmFpUTRsMS1JZkJLeFpzU2xncG16RmJrWVFtNlVJVy1xWUxGT1hLZHVsOFJUeTVCbGdIOGh3a25HRm5sbGV6SVlaRUtFYWJpUHk2RDRKbV9MN0FtaUFUaDc5WmlKQ3ppMnVpaDA4SU1zT0FHckx6bGZXWWxvWHExUTYtaGMtOGhzQVpEUzJnYVEtVzZtbUlPUQ?oc=5",
@@ -39,25 +20,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cf06aa533af06683": {
-   "title": "TikCoin Listing Date Is Today: Why Is TIK Silent on December 12? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmVxOXBScF9tYVVWbHluZ1dhbnFlNEswV3BwQkFGaDdiZVUtcHpvLUNCVlkyclh0empPY29UOFUweUlyVkpNQ2xiOUdGZVpLdmVqSnBlcGhZRl9lN3hJUGdOUHdiVVloWHRPTkp6ZEp3ajUwVHRCN09hQ2dOMC1MZUd4ZU5TRzZMOEFkVFhHUGNtQjRXcFFF?oc=5",
-   "summary": "TikCoin Listing Date Is Today: Why Is TIK Silent on December 12? CoinGabbar",
-   "published": 1797063660,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797064270,
-   "id": "cf06aa533af06683",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "104696794d0c9e6b": {
    "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
    "link": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
@@ -75,27 +37,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "ca4d2b4b4a4fa649": {
-   "title": "Bitcoin falls below $47K, SEC, Sui updates | Weekly recap - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90ZW5ZcjlLcTRaY2FXcTVOeVVRQ1VWZEtMNVpPTFV2R3NrdkpRVGxzR0haZjBkU0d6dVo3Q3BNR2JZSnFnTmZ6V0JONEt6MDE4TGFIcXk4akF4UzZUWEdPUnlmb3FIRnpheFQwTHIxeUJEZVByRGtvRl9DVDY?oc=5",
-   "summary": "Bitcoin falls below $47K, SEC, Sui updates | Weekly recap Crypto News",
-   "published": 1797063429,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797064867,
-   "id": "ca4d2b4b4a4fa649",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "c2e4bfa5bf50b6e4": {
@@ -191,25 +132,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c38d5236f505993f": {
-   "title": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGhDWVZlQ2c4S2JoTlRNbWJvMUxOZ191UTZ0WWI0Uk5KTWhoelhjNl9QdVRzV0dlR2lYUGlsYUZWVEhwWHRubVRuM3VsbVl6MWxSMHNxQlZURWU4eVp3Tk1VamNxbGRDQ3dXeGN2WVJ6VjdtR1BRbjJZSi11djRsVjZ0WGhhRXVJM0g5MjBWWWlkd3FoS2c?oc=5",
-   "summary": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data Yahoo Finance",
-   "published": 1797063375,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797066096,
-   "id": "c38d5236f505993f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -9690,25 +9612,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7baa3377c56dfb54": {
-   "title": "Grayscale Ethereum Staking ETF (ETHE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVW92S0ZQTjJyVlc3OThnZGV6YUhrX2FmVExGUlkweXZiTDVuNlR5U09rVWlsb3VkSGxjUmkwSDlOamotc2MzMTQ1QlVKS1RDUWc?oc=5",
-   "summary": "Grayscale Ethereum Staking ETF (ETHE) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "published": 1797063517,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797103263,
-   "id": "7baa3377c56dfb54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "cb7829f559e2aa8d": {
    "title": "1 ETH to KOTAKO - Ethereum to Kotako Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XVnExVGtMQ3dVRVNwSVZWMjVwemJ1ZWY5Z1ZyQnNkNGlhdnBpOTFGVnBfTnExejJtTGRmTEFFVkRIWldTczFYaHFwekkyZXU3cmR1d1hydXd5TzBQQnc?oc=5",
@@ -11085,25 +10988,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "040f2d47ca7fc10b": {
-   "title": "Melbourne Victory vs Newcastle - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYVpGNVA4WmNWZW1rWDlvRlY2eVFIdGszZENfWFhtMTJONkRRNWhUTWRjQnZjazNTdjZRVWNxcWxaUHVGXzNFSmNUTmVkTzQ5cW1faFFSaG5kWVBrNW8zZ2VONTVETkRCMlRaeWFMMkk4WTktRDJMWElJVlZsVHlnTF9ZdnBZNWhoVk9uOHc0a1ZIUTdSU3QxVnY3OXA1V1M3ZUhkcFVDdDFZbEVHajQ1c09EYnZEV19TYWVZTDQ1QQ?oc=5",
-   "summary": "Melbourne Victory vs Newcastle Coinbase",
-   "published": 1797063488,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797109288,
-   "id": "040f2d47ca7fc10b",
-   "score": 0.635,
-   "words": [
-    "victory"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -25067,7 +24951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "deda5f8f6b676fbe": {
    "title": "Key facts: Bitcoin Drops 50%; MARA, Ionic Sell BTC; AI Threat Unclear - TradingView",
@@ -45702,7 +45586,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a0432fc413769612": {
    "title": "1 ETH to NFL - Ethereum to NFL Legends Live Exchange Rate - Bleap",
@@ -47774,7 +47658,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "17a9473e9c4940b0": {
    "title": "Gold falls as Fed rate-hike expectations weigh on prices - سانا",
@@ -48865,7 +48749,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ab79a27a77cee9a0": {
    "title": "Gold slips on Fed rate-hike fears; inflation data in focus - BusinessLine",
@@ -48882,7 +48766,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "10f4b215389deca2": {
    "title": "Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg.com",
@@ -49211,7 +49095,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9ed860a594af1d4d": {
    "title": "South Korea to Launch Three Free Public AI Assistants",
@@ -49306,7 +49190,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6d81a4ecf1c0df2a": {
    "title": "Ethereum price prediction: Can buyers clear $1,500 as staking exit queue grows? - Traders Union",
@@ -49727,6 +49611,243 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "55fe9b9d76c23109": {
+   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+   "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
+   "published": 1797236039,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "55fe9b9d76c23109",
+   "score": -0.173,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c32048b213a86418": {
+   "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+   "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+   "summary": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
+   "published": 1797236282,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "c32048b213a86418",
+   "score": -0.868,
+   "words": [
+    "halts",
+    "insolvency"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0152796a3e5c0acc": {
+   "title": "Bitcoin ETFs: Fidelity Attracts 14 Times More Money Than BlackRock",
+   "link": "https://bitcoinist.com/bitcoin-etfs-571-million-inflows/",
+   "summary": "US spot Bitcoin ETFs have ended six consecutive weeks of outflows with $571 million in net inflows, led by Fidelity's Bitcoin fund.",
+   "published": 1797235773,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "0152796a3e5c0acc",
+   "score": 0.0,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8ffa6fe16e1a199": {
+   "title": "What price will Bitcoin hit on December 13? - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSno4WVh2ZXVubjE4bm5xUnN4YURrM1Z1RjZ6Z19hZFpNU2pnbU1XTnZGQjlGa1BIUXA5Q2FpWHhuLWwxZ29udDZGeXdtckV6dExUNWdFek9saGZ6eUtrM3BRUkdwbEZ1MmxXSEt0ZEN5bWpxb0xDNWRYUlVPc1Y1YUNB?oc=5",
+   "summary": "What price will Bitcoin hit on December 13? Decrypt",
+   "published": 1797235917,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "f8ffa6fe16e1a199",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4e6562ee23fed6db": {
+   "title": "A new rule opens 401(k)s to crypto, Bitcoin fits best - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ19zUWZjT2tCbnNwNERXTlYtcC1BWTJ4d2VfZGhlNVFRMmlvVnV2eVJFZDQtckVwZmNSZ3Q4bldqRkZiSVhQQ1E2TlhEZkNTOEs5TDBLOGxsMWhzUDRkSjI4SE05N3lpbnlxRjhfcms5RW9mLWpiOUpqMkZIeEpSQnVtMUU?oc=5",
+   "summary": "A new rule opens 401(k)s to crypto, Bitcoin fits best Crypto Briefing",
+   "published": 1797236196,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "4e6562ee23fed6db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e20231e4e8f4c36": {
+   "title": "Bitcoin Hovers Near $47,000 as Rate Fears and Quantum Anxiety Cap Rebound - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WWDh6TmxzUUlMTTlOck94VDNodWstemtyZ0MwYVRYT0ZLcUR0YzhUdkRFNFB5aDFPZS1hSWtoVm5saTUwUTFyUDlocFVMdmZVRDhWS2VhWXhfb0FfRi1nVl9wR294QV9ldXdCRkR1UkMybnZJZXc?oc=5",
+   "summary": "Bitcoin Hovers Near $47,000 as Rate Fears and Quantum Anxiety Cap Rebound BigGo Finance",
+   "published": 1797235500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "8e20231e4e8f4c36",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ba257666a244864": {
+   "title": "TD Cowen cuts 2027 Bitcoin forecast to $104K - 99Bitcoins",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fZVdCTUU2X3B4aUYtR1N0RlpkbHozMVBHYldPSUhmdnFtS1dSWGpjZGVJOEF5UXlqaTd6XzVzMUthS09sRHlhUy1ieFNEblo5WUdraWJDTmt0MzdJbU9WWldpcDg3d1pVUTNwLVBLZ0dZcHM2RUZLRA?oc=5",
+   "summary": "TD Cowen cuts 2027 Bitcoin forecast to $104K 99Bitcoins",
+   "published": 1797235973,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "3ba257666a244864",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a85e2b479b9e617": {
+   "title": "What price will Ethereum hit on December 13? - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUm5jTElBdWs1Mm95VFo2STRxNUdGUXlGUTBxMlZXcFo4cUh6X0tvUnpkLWpoVzN3SWNSSnY5aGI5em9rblNUSUgtZHZnUWFCbTBsUUtvQUk1WDc1STdZTG9ydlBnVWhFQ3NTTGk3RHp2cUxReXI2R2xtb0VUeG9SOExqWQ?oc=5",
+   "summary": "What price will Ethereum hit on December 13? Decrypt",
+   "published": 1797235916,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "0a85e2b479b9e617",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "48720401eac8fe16": {
+   "title": "1 XRP to BORDERS - Ripple to Borders Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFdHEyMmxHXy1LRnNjbklfUFNrcjM0MTY0TlNvZHl6TS1ndG9KNGZsT1FsQU9zdVJTdTZOM3ktY3MtcF9HV21rYkdfb2xpN0Z0d25PMXNRTUlQNnY1MTNnLXl0LVB6WlMzWVE?oc=5",
+   "summary": "1 XRP to BORDERS - Ripple to Borders Live Exchange Rate Bleap",
+   "published": 1797233168,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "48720401eac8fe16",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cb09cb90e030a736": {
+   "title": "BitGo CEO Warns: Why Bitcoin's Quantum Upgrade Raises New Wallet Risks - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQW9lVHNybzVCZThGNUZNV1UyNWVSdlVoaF9SdzJtdGFvcHZ6QXBlRmdEc2FqRHFsRXRNbkM2SEpZRU5RRURoRlFnSWp5T1AyMDc1aFJfQjRXVS1YYnVZX1AwZS1Sc2VPbXpJbUMwM0dNc196bnNKU0VCb092M0lraDBkaDNaOXgxa0NFRE93cjZ6aVFUOFE?oc=5",
+   "summary": "BitGo CEO Warns: Why Bitcoin's Quantum Upgrade Raises New Wallet Risks CoinGabbar",
+   "published": 1797235200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797236463,
+   "id": "cb09cb90e030a736",
+   "score": 0.075,
+   "words": [
+    "upgrade",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97a8cc870be63dbc": {
+   "title": "Aussie, kiwi attempt recovery as USD dominates after Fed - Convera",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV01HdnFFTlJYWEdtUEsxaC01VURJdGRLWGItNEFCTnN5LVlxVV90XzhSbVFrYjRmaVQ4TGYxM1FZUndiekJiYmtaY2JoQ1cxUDhUX1RmUk5nbFJKRnc3TmJKYTF6cWxLQzBWWG5vNklIcnpycE1La2xab1BfaVdfcnJZVGZvajNudmkxZW1RQ2l3Mm9hTXJRSENzWUM2aVdEMGhWemNlUnNOUQ?oc=5",
+   "summary": "Aussie, kiwi attempt recovery as USD dominates after Fed Convera",
+   "published": 1797203868,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797236463,
+   "id": "97a8cc870be63dbc",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33bac025d3a2755a": {
+   "title": "Gold slips on Fed rate-hike fears; inflation data in focus - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtdkFkV1p5eFNrcG1Ud1NLYXpvWnN0anFCRDNDX1RZVjZST2FtNk5NVk1oMzBNXzhIN25HMDdMVm5PTXJ5S3pRUEJ6dHotcTBD?oc=5",
+   "summary": "Gold slips on Fed rate-hike fears; inflation data in focus The Edge Malaysia",
+   "published": 1797213798,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797236463,
+   "id": "33bac025d3a2755a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
