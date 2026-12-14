@@ -16,15 +16,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797266460,
+   "checked": 1797267059,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 25.2,
-   "unrealized": 38.08,
-   "last_price": 46904.9,
+   "unrealized": 52.88,
+   "last_price": 46533.4,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -63,25 +63,25 @@
    "coin": "ETH",
    "direction": "short",
    "entry": 1463.07,
-   "sl": 1476.2623764840698,
+   "sl": 1463.07,
    "sl_initial": 1476.2623764840698,
    "tp1": 1443.281435273895,
    "tp2": 1436.6852470318602,
    "tp": 1436.6852470318602,
    "qty": 0.6445382660880483,
-   "qty_open": 0.6445382660880483,
+   "qty_open": 0.32226913304402416,
    "risk_usd": 9.83,
    "notional": 943.0,
    "entry_ts": 1797261066,
-   "checked": 1797266460,
+   "checked": 1797267059,
    "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 6.66,
-   "last_price": 1451.77,
+   "tp1_hit": true,
+   "partial_pnl": 6.38,
+   "unrealized": 13.52,
+   "last_price": 1437.97,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -92,8 +92,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: ethereum",
    "news_title": "Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com",
-   "fees": 0.471502,
-   "slippage": 0.188601,
+   "fees": 0.704065,
+   "slippage": 0.281626,
    "funding": -0.036157,
    "funding_ts": 1797264000,
    "trailing": false,
@@ -112,7 +112,8 @@
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 9.83
+   "base_risk_usd": 9.83,
+   "tp1_ts": 1797266820
   }
  ],
  "closed": [
@@ -5458,14 +5459,14 @@
   ],
   [
    1797265269,
-   2003.76
+   2025.42
   ]
  ],
  "next_id": 70,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797266460,
-  2003.76
+  1797267059,
+  2025.42
  ]
 }
