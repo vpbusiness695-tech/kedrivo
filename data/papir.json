@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797212459,
+   "checked": 1797213066,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.36,
-   "unrealized": 40.51,
-   "last_price": 39.96,
+   "unrealized": 38.78,
+   "last_price": 39.89,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -63,25 +63,25 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 47712,
-   "sl": 48032.31196849476,
+   "sl": 47712,
    "sl_initial": 48032.31196849476,
    "tp1": 47231.53204725786,
    "tp2": 47071.37606301048,
    "tp": 47071.37606301048,
    "qty": 0.05126674120974352,
-   "qty_open": 0.05126674120974352,
+   "qty_open": 0.02563337060487176,
    "risk_usd": 19.86,
    "notional": 2446.04,
    "entry_ts": 1797204061,
-   "checked": 1797212459,
+   "checked": 1797213066,
    "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 9.29,
-   "last_price": 47496.2,
+   "tp1_hit": true,
+   "partial_pnl": 12.32,
+   "unrealized": 20.44,
+   "last_price": 47292.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -92,8 +92,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
    "news_title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
-   "fees": 1.223019,
-   "slippage": 0.489208,
+   "fees": 1.828371,
+   "slippage": 0.731349,
    "funding": 0.058737,
    "funding_ts": 1797206400,
    "trailing": false,
@@ -112,7 +112,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 19.86
+   "base_risk_usd": 19.86,
+   "tp1_ts": 1797213060
   }
  ],
  "closed": [
@@ -4840,14 +4841,14 @@
   ],
   [
    1797210671,
-   2025.61
+   2035.03
   ]
  ],
  "next_id": 61,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797212459,
-  2025.61
+  1797213066,
+  2035.03
  ]
 }

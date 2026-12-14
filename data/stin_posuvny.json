@@ -6,25 +6,25 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 47712,
-   "sl": 48032.31196849476,
+   "sl": 47548.81196849476,
    "sl_initial": 48032.31196849476,
    "tp1": 47231.53204725786,
    "tp2": 47071.37606301048,
    "tp": 47071.37606301048,
    "qty": 0.05126674120974352,
-   "qty_open": 0.05126674120974352,
+   "qty_open": 0.02563337060487176,
    "risk_usd": 19.86,
    "notional": 2446.04,
    "entry_ts": 1797204061,
-   "checked": 1797212459,
+   "checked": 1797213066,
    "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 9.29,
-   "last_price": 47496.2,
+   "tp1_hit": true,
+   "partial_pnl": 12.32,
+   "unrealized": 20.44,
+   "last_price": 47292.9,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
    "news_title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
-   "fees": 1.223019,
-   "slippage": 0.489208,
+   "fees": 1.828371,
+   "slippage": 0.731349,
    "funding": 0.058737,
    "funding_ts": 1797206400,
    "trailing": true,
@@ -56,7 +56,9 @@
     }
    },
    "base_risk_usd": 19.86,
-   "orig": "papir:59"
+   "orig": "papir:59",
+   "tp1_ts": 1797213060,
+   "trail_best": 47228.5
   },
   {
    "id": 111,
@@ -73,15 +75,15 @@
    "risk_usd": 22.24,
    "notional": 3415.09,
    "entry_ts": 1797204061,
-   "checked": 1797212459,
+   "checked": 1797213066,
    "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.45,
-   "last_price": 448.97,
+   "unrealized": 16.79,
+   "last_price": 447.87,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -8148,14 +8150,14 @@
   ],
   [
    1797210671,
-   2185.19
+   2204.68
   ]
  ],
  "next_id": 114,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797212459,
-  2185.19
+  1797213066,
+  2204.68
  ]
 }

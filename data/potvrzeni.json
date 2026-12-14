@@ -135,12 +135,10 @@
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
-   "since": 1797164459,
-   "until": 1797171659,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1797166800,
-   "confirm_price": 450.66
+   "since": 1797213066,
+   "until": 1797220266,
+   "status": null,
+   "trades": []
   },
   "XRP-long": {
    "coin": "XRP",
@@ -158,12 +156,10 @@
   "LINK-short": {
    "coin": "LINK",
    "direction": "short",
-   "since": 1797200459,
-   "until": 1797207659,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797213066,
+   "until": 1797220266,
+   "status": null,
+   "trades": []
   }
  }
 }

@@ -1,43 +1,5 @@
 {
  "articles": {
-  "8980e6c42c37310d": {
-   "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
-   "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
-   "summary": "The 250-share MORE resale adds about £3,000 in annualized dividends at the current variable rate, equal to 13.9% of net proceeds. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797040203,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797040897,
-   "id": "8980e6c42c37310d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6fe6d4f6ea99c5c4": {
-   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
-   "link": "https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077",
-   "summary": "",
-   "published": 1797039784,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1797040897,
-   "id": "6fe6d4f6ea99c5c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "85d3650742cfeb81": {
    "title": "ChatGPT Enterprise Makes Access to Dots the Default",
    "link": "https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default",
@@ -152,44 +114,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0fb59e2e5d4a1427": {
-   "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzEwb3pOX0lyQXpIVFc5R3l1eDMwdUlleV9ZT21vOTRQdkZVdmNDalJrTDhuWXVjNGxpbEJjRHJ1S1ZuVjY1UmlxY1AtUnpaNzF1aUVrYy1EYXBWSEVGbEVrWkZoRTBjeFdvZi1RXzVTX0pmU3VhUnB3YnpHUTFWSlZFdjZ3dUpCMUswWThydFU4YTRoeWtXOElvbFpLRDlZYlB0cUpnN1ZKbXVHZkdlUkFHblBFdw?oc=5",
-   "summary": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back CryptoSlate",
-   "published": 1797040200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797042682,
-   "id": "0fb59e2e5d4a1427",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "653ce571283a009d": {
-   "title": "Breaking Bitcoin requires computing power that doesn’t exist yet - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNemRtU1dDZGo5ZzRsNDZXMnBHUDVPYUdPVTkzVGZLLVRUb1d5N3F2RkNEMmN0bDI4NXZMXzAyZmFsRy1qaE56eWN1bnlub2hqTngyOXAzem9KOEZUOTlUYlVsaldrZnk5N0tiMjg2OTFJeS1WRjJhS2x0aVNyOGNLYWtfYjhCUXN4ZTU5SFlYdlBoaWUzZDc0SXNaLUtRbDliSDVBVUN4aEV0bmJndDMwMDMyRmNkUE1MbWVTeGNlRQ?oc=5",
-   "summary": "Breaking Bitcoin requires computing power that doesn’t exist yet Investing.com",
-   "published": 1797039946,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797043262,
-   "id": "653ce571283a009d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "41266fc677f4fa06": {
    "title": "Ethereum Foundation Flips to \"war Mode,\" Targets Hegotá Mainnet in Q1 2027 - Briefs Finance",
@@ -21984,7 +21908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "38739c7ddb55ee19": {
    "title": "1 FOMOCAT to BNB - 🐈‍⬛ Fomo Cat 🐈‍⬛ to Binance Coin Live Exchange Rate - Bleap",
@@ -22673,7 +22597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "34ebb104c7f87a6c": {
    "title": "Satoshi Nakamoto Searches Hit 90-Day High as Early Bitcoin Moves, Quantum Threat Stoke Interest - bloomingbit",
@@ -23379,7 +23303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "885fb3dafda98784": {
    "title": "1 PIXIU to SOL - PIXIU to Solana Live Exchange Rate - Bleap",
@@ -27030,7 +26954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "d8a427b0755a5021": {
    "title": "1 SATOSHI to XRP - @satoshin to Ripple Live Exchange Rate - Bleap",
@@ -34283,7 +34207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b3998352f4730926": {
    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix - Decrypt",
@@ -41454,7 +41378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "8b9fcf26bd1da681": {
    "title": "Convert 100 NOK (Norwegian Kroner) to ADA (Cardano) - Bybit",
@@ -41759,7 +41683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "a0f044389a54a2ec": {
    "title": "1 BANKPUMP to BNB - BankPump to Binance Coin Live Exchange Rate - Bleap",
@@ -44726,7 +44650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b17d48f47f37c11f": {
    "title": "Houston vs Chicago: Points - Coinbase",
@@ -44884,7 +44808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0b2d6a7d8b53267a": {
    "title": "1 SUNNY to ETH - The \"Investor\" to Ethereum Live Exchange Rate - Bleap",
@@ -46312,7 +46236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "33dc4146b350408d": {
    "title": "1 BANKLESS to SOL - Bankless Coin to Solana Live Exchange Rate - Bleap",
@@ -46428,7 +46352,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2fc4e08a6737910a": {
    "title": "Solana (SOL) Hosts Swiss EFG Bank's First 2 Tokenized Trades - Cryptonews.net",
@@ -46652,6 +46576,162 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ac723cccf0688557": {
+   "title": "Bitcoin Tops 980,000th Block, With 1 Millionth Expected in Early May - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mRDBJT3U4cHBXR3RSY2p5NHE0SkRibXVCWUE0LXhxYldtRzJhN0tXZDZqczRHNEVhRkNHaWl4NTkyMDJzOFFRWEdnWHRyQmR6S01XTQ?oc=5",
+   "summary": "Bitcoin Tops 980,000th Block, With 1 Millionth Expected in Early May bloomingbit",
+   "published": 1797212597,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "ac723cccf0688557",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63c240ae289a9082": {
+   "title": "Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aVFpkMGNMbTJMbk43WHJ6SGVpLVpYd0tSRmU3NnRwaVVCWG1RajhIYjZPdzFBT2NLTDVyU3BwLUdiYzVqV3VGRUtYQTc2UXV4dE5BdFRyUGRWQQ?oc=5",
+   "summary": "Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days Cryptonews.net",
+   "published": 1797140384,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "63c240ae289a9082",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bba6310580a7e296": {
+   "title": "1 JEWDOLPH to ETH - Jewdolph the Red-Nosed Nigdeer to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1meHhnZFdiN2VWdWhERFpGNVEwdFZvWGJuemtESFotMS1ORFktNXVFanpGZkZkQlNrc3ZvTk12ZmlURXVjcnlpUWJsVHJSV3F4UGdVaEh0anhpM284eVhBSw?oc=5",
+   "summary": "1 JEWDOLPH to ETH - Jewdolph the Red-Nosed Nigdeer to Ethereum Live Exchange Rate Bleap",
+   "published": 1797204464,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "bba6310580a7e296",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e0aa5a5a9f101b75": {
+   "title": "1 BLUEDRAFT to XRP - BlueDraft Studio to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83d1VvYzRJMkxxQzhQb29nUXdDNWNJN01GSFV0SHRZNFplNEo4SXdDQWVVSGpzLVJUX1JpOXQ3S3NuTUE2TUNhNU5EeGdGRnVhV0pRbkJZcDI2RmNBYkFJTm93?oc=5",
+   "summary": "1 BLUEDRAFT to XRP - BlueDraft Studio to Ripple Live Exchange Rate Bleap",
+   "published": 1797210177,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "e0aa5a5a9f101b75",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3052f57e8d4d9935": {
+   "title": "1 NBR to BNB - NBR to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UM24tdHdUM0dObjMtNFprTTMwVnNwcnZreEppTzJvNm9DRWJPYTBuLWxMVUZYR2s2SjExV3Z5b0FTQ1U2M0ZueUtTZU4tNHdnQVFJZkpNclYzWGl4Z1ZLTlhSWVBVMUJTMjFJa0hrdw?oc=5",
+   "summary": "1 NBR to BNB - NBR to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797134627,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "3052f57e8d4d9935",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "343c35944fc599f5": {
+   "title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQVM3SUVKUTY3dHN0ZndhUlRfQWVIYUl2QlIwWVE5NFhfZmdZS0hOSlZHaVhfSDUtTlM2WFZLSzRrZUR0RFJrQ2F2QVctMFd3N0k5RnhuakVKdw?oc=5",
+   "summary": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% www.tokenpost.com",
+   "published": 1797211560,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "343c35944fc599f5",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d2be5eb9e9f1645": {
+   "title": "XRP, Monero and Dogecoin rebound but three headwinds weigh on gains - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXowbWVfVUZ0UEFTSGctQkRvMFlyRGk4ZnoxNDZkd29iQm5TcEdqTG9yYkRtTnNKMFYwQmgzU29xUkVjRHdaamNuNmNSWlNNeVpPc1U5bWtOeWQ5ckhTRGhnRnUzclZJRTh4V3o5dWlISVlNc3JYVmFud3lXQk9DOU14dG1xN1VzOGNsOFkwUWgzeUk?oc=5",
+   "summary": "XRP, Monero and Dogecoin rebound but three headwinds weigh on gains 디지털투데이",
+   "published": 1797210921,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "1d2be5eb9e9f1645",
+   "score": 0.874,
+   "words": [
+    "gains",
+    "rebound"
+   ],
+   "coins": [
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "649e73d749fecec7": {
+   "title": "G2 Esports vs. Fnatic | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeUpwMzJ5ZWhPSWZ5dXFmbGpTQ2JIYkljUU1xZVVfelFLbGZtWDZGNlFLRU9pUVVKRkh6UndyeWZfa2JqX0xON2RRTlRVc1NwZ3F2MnNKdTFLQUJDeUMxc0JGWk8taDVUYWFNNUcwR3Y1aDFibTg0dVduS1Y4SjBpN2pKWGV1Qk5JWVNOOEpKXzBOamNCMXhyNGp1eXAteGMyc2luRS1Ydm1UVFl5d2xiM2Z5Y25wYVR4NlZqODV3N18wcG14LW5vRg?oc=5",
+   "summary": "G2 Esports vs. Fnatic | Prediction Markets Coinbase",
+   "published": 1797144300,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797213066,
+   "id": "649e73d749fecec7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
