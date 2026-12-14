@@ -19,42 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4172d44814bf1603": {
-   "title": "Hashcover Would Keep Bitcoin’s Current Signature Curve - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52VDM2R0kwVTBENE9sS0U0Q3I1bHpNQ2hTR3FfMC1wanJGQVdsekd6ejlmRFRHeV81VzZ4dFEweldBZ3VDcTFORWJWVVI3clFaeWp0Uk1xSS0?oc=5",
-   "summary": "Hashcover Would Keep Bitcoin’s Current Signature Curve Cryptonews.net",
-   "published": 1797104681,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797105680,
-   "id": "4172d44814bf1603",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46af3636b482ccea": {
-   "title": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMVpRY0staFNtMDlOaDdyUm5vbEtURUYxdVdnZEotblplQ3dqZm5TeHVlSFRqZjVFNEdCaTVDdUc3WWJXZDgzQUVtNTZmR0dFVjd3RmhpbHU3QW5vZW5UOWs0OGRxSDFoQldfRzJ4Y1FYZ3lYQ2xBT0tSMFU3T1I4ai0wQnpDNUN6Q3JiSUFmZWt4SjBiRGNpYjdhLWxjYXk5M1NWeDkwRzVxZFZEb05LRktiTXNNLV9PRWtFN2tuUG9jdE9ycjBFOFExSjlLSzN0RzE0NlEwSGNvUjZpMGZxUjExdGh0MThaWk9yQVV3?oc=5",
-   "summary": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks The Globe and Mail",
-   "published": 1797104674,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797105680,
-   "id": "46af3636b482ccea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f266911e528512c5": {
    "title": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzZCbVNHZjhtZjJscnVha0dtMVNZV2JiX0RLSU9Mc0F2Nkg4Sm5zOGQtazM2czI3YjFCaE1xaXdWeXVsUHJrbWNjTVloNlZBZ093M0VNckFTbDZNdTAtb0x2cENYbTFBcWR6VHJBSW5wVlFIZWJsVFpzQlZZbjJrSVJ5XzloZnNzTHgtLVVncEtqVXBUY29rb2tmR0FYcXMzYWJZMDdHNUNjTVdxcWVoMFVURUZaLUhPa3o2Z0pLaDdDOVk?oc=5",
@@ -1478,23 +1442,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "575ac061285355bf": {
-   "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDVSRVJfUUdSa3otdk45bnpqRzg0VmNobXpfYmdtc19QSXQybno3UlRUYUt3aF9ndDBGX0hnc3FEaFVIMUwzT2l1WC12YzJrUjFleEh4Rll4NC1aYklyc0l1RzM2dFNwaVFEbU5ldDRQVkpXUGtacVhfVXlLcmRBeDUyLTRCTmZNZzdoWWpPSjRfaE0?oc=5",
-   "summary": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade Yahoo Finance",
-   "published": 1797104658,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797113459,
-   "id": "575ac061285355bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "d6e434ba1b46e0dd": {
    "title": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It - Yahoo Finance",
@@ -29950,7 +29897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b4035209e683eb22": {
    "title": "South Korean Exchanges Face Licensing Hurdle for Digital-Asset Futures - www.tokenpost.com",
@@ -43022,7 +42969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "55f9433c10d433bb": {
    "title": "Saylor: Strategy buys back STRC instead of Bitcoin - CryptoTicker.io",
@@ -59989,7 +59936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "64c2e806eb19ff7b": {
    "title": "Antares Nuclear Raises $465 Million for Microreactors",
@@ -60138,6 +60085,160 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "22bbc9564cf4ab42": {
+   "title": "Decade-Old Bitcoin Fortune Goes Up for Grabs After Bizarre Software Error - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWRfZUtuSnBHTEo0amJiZldXaHBUNkdsQ2ZSOU13S211QlpGNnhuN1dETHlEY0ZDMnY2UnRxdHd0aXVza25jMklzc01qdTk2ZHl1VFgwN29NTk91QmgtY2Q4cHIxV0M3M3dLYzk5aVZHTUdOZEozYUZVMmpYRHd5czFDUV9rMENlQ1Z0eQ?oc=5",
+   "summary": "Decade-Old Bitcoin Fortune Goes Up for Grabs After Bizarre Software Error Bitcoin News",
+   "published": 1797277029,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797277625,
+   "id": "22bbc9564cf4ab42",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e09d386a96e0f8b5": {
+   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsZkcwY1RHLW8tLUdSM1NScHVJM3VTQmZVV3A3ZThfYjFpSl9ldGV6Q1JJa1JmRm9zVm5XX3A5UWRGcW1VT1l5SG9EX3lyaFlsZFhXZVBWTjVKcmZ0UkxHbUJiNGV4WV95ZWxzamkwbl96YVlyVV93TzdOaw?oc=5",
+   "summary": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak Decrypt",
+   "published": 1797276964,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797277625,
+   "id": "e09d386a96e0f8b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "deb75edd9ef14184": {
+   "title": "Solana price holds at $57 as EFG Bank completes first tokenized trades - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PTklydnA0RWhibjVnTVB5WnQxak4zLVBoVk95TWtZdGtzb2Z5TjUtNFBHYnBTb2twRGZFTTk4bjdia1BmVlFiNlNQSFA4S3VObks0dVJMdzBMQXBHOC1yVWJVajFmWm5YQXlWQ2xJTW5mbU82dzFfTWRCQXBrQQ?oc=5",
+   "summary": "Solana price holds at $57 as EFG Bank completes first tokenized trades CryptoTicker.io",
+   "published": 1797239665,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797277625,
+   "id": "deb75edd9ef14184",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2f9209bd97151ae": {
+   "title": "Solana Price Shows Bearish Trend with Boost - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcndNYkdVNjZ6b2lBSVhBS3RvMk4xdmRnWHU3bmt3SWNmanZXcFVuSk9UUUxUMWw4YW5VM3AzVlBwOVFGQ3djUllBRGJCTEYtRS1EWl9BTUlSanJBcFpfR241c2wwNTlUaU9ORGFjcS1ubVI1WjNhQjBmWGJwdWREX3RDOUR2V0NJS2JVQlFYM0VMdm1fVTEyUWYzVm5udw?oc=5",
+   "summary": "Solana Price Shows Bearish Trend with Boost The Cryptonomist",
+   "published": 1797249465,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797277625,
+   "id": "f2f9209bd97151ae",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a4399a3b04809d7": {
+   "title": "Crypto market December 14: Bitcoin $47,300, Gates AI row, MetaMask ends staking - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYV90VlBuZmhhdjdaWFNWUkQzWU9tVTJkRGp0VXFxdlNfV1dmcWpqNUVWODlmdmUtemdudkp1M0gyQS1pVnhoUURsUXZMLW9tZnZJd05FeTZ1WHJLVjY2eElIdEJlN2k3cWc?oc=5",
+   "summary": "Crypto market December 14: Bitcoin $47,300, Gates AI row, MetaMask ends staking CryptoTicker.io",
+   "published": 1797236374,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797277625,
+   "id": "5a4399a3b04809d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27c6e893dedb7d5a": {
+   "title": "Chainlink Reserve Adds 152,137 Chainlink (LINK), Holdings at 7.21M | BSCN - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPQ0VTWGlvY1ZIcEVyZzJ3NDYwd1NBaFFMQzV1VmZGdDNiLXNPWU1qNzllYUN0LVlleW84?oc=5",
+   "summary": "Chainlink Reserve Adds 152,137 Chainlink (LINK), Holdings at 7.21M | BSCN Howl.Link",
+   "published": 1797211565,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797277625,
+   "id": "27c6e893dedb7d5a",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "208c5e566b9db9a6": {
+   "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnphVmVsSkhpMTZkWElGZUUwb2ZqYlRzZFpEUXNwUXZNSWhvSE1UaXRVeGlXQkxrX3plQ1hHcU5BSjlaYl9GRmNNbTlBc0FKM0RjQVdYR01nYWVIOGVGZTZOMWExVmd1LXF0eXRybzFZczdxaGpqWlFGZnFQLWJLWF9wUEpDaUNtel9aNzc5WUJhelNobndWNE0tWC1ZbXVxM1pGeEVZVllTMUdiU20tSVM5VGtGZGUxalJDMDZqbTQ3V2w4T3VjZUh6WTFGMkstYkQwTDFNSQ?oc=5",
+   "summary": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy? The Motley Fool",
+   "published": 1797277135,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797277625,
+   "id": "208c5e566b9db9a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12fbbac5d58272a9": {
+   "title": "Cboe NVIDIA Call Writing Index (^NVDACW) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JdjNnY2xSQ1NaeDhjYk5McjMwWTgxV05DNFlUV3ZaUnlRYVJ5S1FGWGlzNU40a3p5QU1LYXlwSUVFaWtfM3lmRVc0UlNIY3M0dmNYRDBmWXhQd0RTYzBJ?oc=5",
+   "summary": "Cboe NVIDIA Call Writing Index (^NVDACW) Latest Stock News & Headlines - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1797267462,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797277625,
+   "id": "12fbbac5d58272a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
