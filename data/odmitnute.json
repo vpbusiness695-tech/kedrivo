@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1433.08,
    "entry_ts": 1797207659,
-   "checked": 1797209456,
+   "checked": 1797210089,
    "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "188",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.65,
-   "last_price": 39.94,
+   "unrealized": -7.44,
+   "last_price": 39.89,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 2048.47,
    "entry_ts": 1797208285,
-   "checked": 1797209456,
+   "checked": 1797210089,
    "reason": "„Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni“; sentiment DOGE +0,48 (5 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0481 $; RSI 14: 57",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "190",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.98,
-   "last_price": 0.04806,
+   "unrealized": -9.41,
+   "last_price": 0.04805,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -132,7 +132,7 @@
    "risk_usd": 9.65,
    "notional": 1038.41,
    "entry_ts": 1797208285,
-   "checked": 1797209456,
+   "checked": 1797210089,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,63 (3 zpráv za 24 h); trend: cena 0,1244 $ nad 50h průměrem 0,1242 $; RSI 14: 54",
    "quality": 65,
    "trend_ok": true,
@@ -12651,14 +12651,14 @@
   ],
   [
    1797206493,
-   1746.81
+   1744.59
   ]
  ],
  "next_id": 182,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797209456,
-  1746.81
+  1797210089,
+  1744.59
  ]
 }
