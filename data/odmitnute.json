@@ -1,123 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 217,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 46380,
-   "sl": 46801.983795683955,
-   "sl_initial": 46801.983795683955,
-   "tp1": 45747.024306474064,
-   "tp2": 45536.03240863209,
-   "tp": 45536.03240863209,
-   "qty": 0.01980814544119074,
-   "qty_open": 0.01980814544119074,
-   "risk_usd": 9.65,
-   "notional": 918.7,
-   "entry_ts": 1797214852,
-   "checked": 1797214852,
-   "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,07 (150 zpráv za 24 h); trend: cena 46 265 $ pod 50h průměrem 47 110 $; RSI 14: 32",
-   "quality": 67,
-   "trend_ok": true,
-   "suggestion_id": "195",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.64,
-   "last_price": 46380,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
-   "fees": 0.459351,
-   "slippage": 0.18374,
-   "funding": 0.0,
-   "funding_ts": 1797214852,
-   "trailing": false,
-   "atr": 281.32253045597025,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "RSI 24 je přeprodané"
-  },
-  {
-   "id": 218,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 40.27,
-   "sl": 39.71374892248045,
-   "sl_initial": 39.71374892248045,
-   "tp1": 41.10437661627934,
-   "tp2": 41.38250215503911,
-   "tp": 41.38250215503911,
-   "qty": 31.52605089860612,
-   "qty_open": 31.52605089860612,
-   "risk_usd": 19.3,
-   "notional": 1269.55,
-   "entry_ts": 1797285689,
-   "checked": 1797285689,
-   "reason": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,14 $ nad 50h průměrem 39,82 $; RSI 14: 55",
-   "quality": 63,
-   "trend_ok": true,
-   "suggestion_id": "226",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.89,
-   "last_price": 40.27,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo",
-   "fees": 0.634777,
-   "slippage": 0.253911,
-   "funding": 0.0,
-   "funding_ts": 1797285689,
-   "trailing": false,
-   "atr": 0.37083405167970324,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.6 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "skóre kleslo na 48"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -13842,6 +13725,134 @@
    "gross_pnl": -8.79,
    "pnl": -9.65,
    "r": -1.0
+  },
+  {
+   "id": 217,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 46380,
+   "sl": 46801.983795683955,
+   "sl_initial": 46801.983795683955,
+   "tp1": 45747.024306474064,
+   "tp2": 45536.03240863209,
+   "tp": 45536.03240863209,
+   "qty": 0.01980814544119074,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 918.7,
+   "entry_ts": 1797214852,
+   "checked": 1797214852,
+   "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,07 (150 zpráv za 24 h); trend: cena 46 265 $ pod 50h průměrem 47 110 $; RSI 14: 32",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": "195",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 46380,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
+   "fees": 0.922881,
+   "slippage": 0.369152,
+   "funding": 0.0,
+   "funding_ts": 1797214852,
+   "trailing": false,
+   "atr": 281.32253045597025,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 24 je přeprodané",
+   "exit": 46801.983795683955,
+   "exit_ts": 1797215400,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.36,
+   "pnl": -9.65,
+   "r": -1.0
+  },
+  {
+   "id": 218,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 40.27,
+   "sl": 39.71374892248045,
+   "sl_initial": 39.71374892248045,
+   "tp1": 41.10437661627934,
+   "tp2": 41.38250215503911,
+   "tp": 41.38250215503911,
+   "qty": 31.52605089860612,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1269.55,
+   "entry_ts": 1797285689,
+   "checked": 1797285689,
+   "reason": "„Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo“; sentiment LTC +0,64 (1 zpráv za 24 h); trend: cena 40,14 $ nad 50h průměrem 39,82 $; RSI 14: 55",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": "226",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 40.27,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Rebounds 17% as Futures Traders Pile Back In - Coindoo",
+   "fees": 1.260786,
+   "slippage": 0.504315,
+   "funding": 0.0,
+   "funding_ts": 1797285689,
+   "trailing": false,
+   "atr": 0.37083405167970324,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "skóre kleslo na 48",
+   "exit": 39.71374892248045,
+   "exit_ts": 1797287640,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.54,
+   "pnl": -19.31,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -15115,14 +15126,14 @@
   ],
   [
    1797285060,
-   1486.98
+   1458.02
   ]
  ],
  "next_id": 219,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797288061,
-  1486.98
+  1797288653,
+  1458.02
  ]
 }
