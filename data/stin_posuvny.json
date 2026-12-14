@@ -16,15 +16,15 @@
    "risk_usd": 19.76,
    "notional": 1494.97,
    "entry_ts": 1797257468,
-   "checked": 1797262281,
+   "checked": 1797262865,
    "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,97 $ nad 50h průměrem 39,79 $; RSI 14: 59",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.91,
-   "last_price": 39.84,
+   "unrealized": -6.28,
+   "last_price": 39.83,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.83,
    "notional": 943.0,
    "entry_ts": 1797261066,
-   "checked": 1797262281,
+   "checked": 1797262865,
    "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.84,
-   "last_price": 1468.0,
+   "unrealized": -2.5,
+   "last_price": 1465.93,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -9013,14 +9013,14 @@
   ],
   [
    1797261559,
-   2065.55
+   2066.52
   ]
  ],
  "next_id": 127,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797262281,
-  2065.55
+  1797262865,
+  2066.52
  ]
 }
