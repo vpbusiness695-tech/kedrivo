@@ -105,8 +105,10 @@
    "direction": "long",
    "since": 1797207659,
    "until": 1797214859,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
@@ -123,8 +125,10 @@
    "direction": "long",
    "since": 1797208285,
    "until": 1797215485,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-long": {
    "coin": "LINK",
@@ -151,39 +155,45 @@
    "direction": "short",
    "since": 1797213066,
    "until": 1797220266,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      64
     ]
-   ]
+   ],
+   "confirm_ts": 1797217200,
+   "confirm_price": 450.5
   },
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
    "since": 1797208285,
    "until": 1797215485,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      60
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-short": {
    "coin": "LINK",
    "direction": "short",
    "since": 1797213066,
    "until": 1797220266,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      61
     ]
-   ]
+   ],
+   "confirm_ts": 1797217200,
+   "confirm_price": 7.283
   }
  }
 }

@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797216660,
+   "checked": 1797217282,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.36,
-   "unrealized": 55.15,
-   "last_price": 40.55,
+   "unrealized": 50.19,
+   "last_price": 40.35,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797216660,
+   "checked": 1797217282,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.32,
-   "unrealized": 11.78,
-   "last_price": 0.1262,
+   "unrealized": 10.11,
+   "last_price": 0.1258,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -3625,8 +3625,8 @@
      "why": "BTC za 4 h -0.4 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 9.93,
@@ -3750,8 +3750,8 @@
      "why": "BTC za 4 h -2.9 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": true,
+     "why": "potvrzeno"
     }
    },
    "base_risk_usd": 9.88,
@@ -3812,8 +3812,8 @@
      "why": "BTC za 4 h -1.6 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": true,
+     "why": "potvrzeno"
     }
    },
    "base_risk_usd": 9.87,
@@ -5094,14 +5094,14 @@
   ],
   [
    1797214852,
-   2012.08
+   2005.45
   ]
  ],
  "next_id": 65,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797216660,
-  2012.08
+  1797217282,
+  2005.45
  ]
 }
