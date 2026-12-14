@@ -17,25 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cc46acf60e19d9f2": {
-   "title": "How Much XRP Would You Need to Become a Millionaire? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWVpZUhDdWhhelZQSTI1RHk5UXEyUERvYnJJdXNRakdvcXBXaUQzU0NWYzZEWkZHLTFKYlN2MVJOZ1NpSnAwTzhRNW8yVUl3bWVBTHg2NEppUUhDUHI0ZzE1TlowWFFDUTlhbG84Y2ZCUjIxMFRXTFJrWmgxUGFrYWh4Uy1zcHBrcVpQeTViTzQtNGNIVi04?oc=5",
-   "summary": "How Much XRP Would You Need to Become a Millionaire? Yahoo Finance",
-   "published": 1797114708,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797115855,
-   "id": "cc46acf60e19d9f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6e528a335b5f7cef": {
    "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM2c5R2xPNVF3LWxkV3Q3clhnMnF5eF9YbXRIcmlPbE1samJqclJRcW5kNUs3cWUtel9jSHdlellxUHI1aE5zY0RfUEFGdlNEMzBqazN5MmhpWnU1Z2hJTGIxQlJaNnpVdlJfVUFsWHp1d3c2OWgwWEZvNk16bzlSWkE3aThpVDJTUF9DeDJQQVNWd3VLLU15VHRNR3k4eG9PaXJpZjgzQkRXZ1l4SXNhSTc0NA?oc=5",
@@ -76,27 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2fd4ad10c319fbf9": {
-   "title": "XRP Remains 78% Below Record as Markets Price More Downside - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PUjFRYWs2dHlna1Z2YVpubHNQMUp6LXBSZFhLT3dvZnhiN01KdlBvVEhtVkhHdzJYZHprSThySDFDSHJ0SjY5aENpUDZvUDY5VUNoQ3p4Qm5Tdw?oc=5",
-   "summary": "XRP Remains 78% Below Record as Markets Price More Downside www.tokenpost.com",
-   "published": 1797115129,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797116494,
-   "id": "2fd4ad10c319fbf9",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d99ca3541fff2836": {
    "title": "Neocloud Stocks Face a Double Threat From Nvidia's New Model and a Texas Report on Key Risks - Benzinga",
@@ -4122,23 +4082,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "c93aee411e24742a": {
-   "title": "Football Manager SPAC Inc. Class A ordinary shares (FBLL) interactive stock chart - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53b3JXbW83amdJdnd1MDFWWEFWNndxREU3TTFYcVc4WDR2cEw5TU5FT2NHSkM4YlhoS0RKQzZ5SThBazNIVlVFY1J2dkJSTTlFcm4yTThDTXk4QQ?oc=5",
-   "summary": "Football Manager SPAC Inc. Class A ordinary shares (FBLL) interactive stock chart Yahoo Finance Australia",
-   "published": 1797114753,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797143470,
-   "id": "c93aee411e24742a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "f1f3f88ff14a4197": {
    "title": "1 TRUMP to ETH - Trump Coin to Ethereum Live Exchange Rate - Bleap",
@@ -22286,7 +22229,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6d7cc9b07977dba0": {
    "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
@@ -27285,7 +27228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "09ec7280ddedb18d": {
    "title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
@@ -54044,7 +53987,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "df22d4ec541c65b9": {
    "title": "Bitcoin Seen Supported by Leverage -- Market Talk - Moomoo",
@@ -54432,7 +54375,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8301d8a2effa3ff1": {
    "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
@@ -54734,7 +54677,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e750a282832890c8": {
    "title": "1 AI to XRP - Agency Inu to Ripple Live Exchange Rate - Bleap",
@@ -59047,7 +58990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7bc840d0d53b7320": {
    "title": "Will Ethereum (ETH) Hit $1,500 This Week? Price Aims Higher Amid Positive Comments From Foundation - Cryptonews.net",
@@ -60302,7 +60245,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "33814e2ed799d10e": {
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Arizona Daily Star",
@@ -61137,7 +61080,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0913dc90731591c5": {
    "title": "If I move my Bitcoin off an exchange what happens to the photos of my passport used for KYC?",
@@ -61175,7 +61118,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4bc6670feeb4a6f9": {
    "title": "1 USOV to SOL - United States Oil Ventures to Solana Live Exchange Rate - Bleap",
@@ -61396,6 +61339,224 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e2b0f2ef7f0dc5d0": {
+   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+   "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
+   "published": 1797287365,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "e2b0f2ef7f0dc5d0",
+   "score": -0.762,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "8dbba4d3efaccd4d": {
+   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
+   "published": 1797269262,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "8dbba4d3efaccd4d",
+   "score": 0.025,
+   "words": [
+    "higher",
+    "liquidations",
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7724dc0831755491": {
+   "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+   "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+   "summary": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
+   "published": 1797287763,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "7724dc0831755491",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95992c978d291185": {
+   "title": "Could Bitcoin Crash Another 94% to $3,000? Peter Schiff Says It Could - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYlJiaGdCd2E3Wkt4NkVXM3o2V3dCOXdUT3o4aXM0a0xjS1VNbThzaTkwVEZfOUh5RmQxczNXTGduTmN5NlVOYk1CYnlqNEhlX3FYM0FPX3FvTG01cDI4bjlQZGphQ0FtV2d5SmZwdnNUSE9PTzdCYVNPNGZ6Rlo1RGlVYTNCSExLemNjX1l3RmFzMWcxWll2TTdVQmhCa3ctTkJuT3daOE1oVl9sUmlvdWtPRUF0Wk5wRHROV2hkTWlfSjRrckE?oc=5",
+   "summary": "Could Bitcoin Crash Another 94% to $3,000? Peter Schiff Says It Could Benzinga",
+   "published": 1797287406,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "95992c978d291185",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6410996da397c094": {
+   "title": "Bitcoin Price Rises 2.5% to End 9-Week Losing Streak - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTRuOG1fZUw3cFgtUEw3b3RlOU1taThnWTlGcnVoMDdQcWN3T19LTktuc1NOeUtkbDMyZVNMR2gzdkI4NDVLUEc5Y19NMVhtYnJpa25qQkxVRzFBQkUtay1xLUk3cDFUSnRrYXVVMFFmUUVWVU5tY0tLSDhaWkFFM0xaU1lYWWYwUko0NzRWTFFIbDlkbWxR?oc=5",
+   "summary": "Bitcoin Price Rises 2.5% to End 9-Week Losing Streak Bitcoin News",
+   "published": 1797287788,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "6410996da397c094",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f24b0e6e4dd98473": {
+   "title": "Ethereum Drops 1.54% in One Minute on Binance - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbGhjYVktOXpVTHh5U1BKN3EyS1E5ZFVYOXJZM0JtTWpWMmxuRTZJdE1EX3NsbWxRM09EaHhQWDVEbDE4WlYzRGp4M0M5RXd6MzluLQ?oc=5",
+   "summary": "Ethereum Drops 1.54% in One Minute on Binance bloomingbit",
+   "published": 1797287682,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "f24b0e6e4dd98473",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fd30de5d56a797a": {
+   "title": "1 BLACK to ETH - Blackcoin to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ia1dDYl83TlZJQnBDZS1rNEZ1bENRY0JUanFscmNDQTZNS3V1bUd0ZEg4dF9sOGRMbFZudzBVYU9SMVBscGx5bFg2UUZaSDdlaHJJRTBzenlhdF9fWGt0Z3FXbFZrbXpOdEE?oc=5",
+   "summary": "1 BLACK to ETH - Blackcoin to Ethereum Live Exchange Rate Bleap",
+   "published": 1797284295,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "7fd30de5d56a797a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f1a1349074066c2b": {
+   "title": "1 MIND to XRP - OpMind to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aTEpUT2pGY2VlSXlycmdoaDZtTmlyZG9JNFNuN0s0MjlsbERGLXlkYlU0dlpVNjRVOUFOeTljUUs2eXM2T2VRbUJjWXRlMmNsY0VIcURpdUJYbHJlU1E?oc=5",
+   "summary": "1 MIND to XRP - OpMind to Ripple Live Exchange Rate Bleap",
+   "published": 1797283846,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797288061,
+   "id": "f1a1349074066c2b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8cd2c2606a0e0873": {
+   "title": "U.K. Crypto Exchanges May Retain Passport Scans After Bitcoin Withdrawals - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aX0FBM3gwZXoxSlBIYl9qSWRQWEFIcElWYXNzQWRRSWZhOXVKNnM0WDdIeDZGaUx5azdLcmpnbHpFeXN4UUxiVmFod0ZYcDZrY2I0Y09FaFJiYUU?oc=5",
+   "summary": "U.K. Crypto Exchanges May Retain Passport Scans After Bitcoin Withdrawals www.tokenpost.com",
+   "published": 1797287292,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797288061,
+   "id": "8cd2c2606a0e0873",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed2ca5728236a1a5": {
+   "title": "Stock Futures Rise Monday After AI Selloff: Oracle, Nvidia and Inflation Data Ahead - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQThQZkYzbjktZ09QdDlfOWxrVjBhSHoxSERSZjJoQUhoQ0g3LXAwNF83TTJSeEs0Y2FtUDk2T2wtSDJOX0Q5eHoza2tNZVEtZmp5Nm1VdGEtQXhEMVpsZ3YzR1k0N1ozMlNOSm9kVDZjajh6WHBkNTRBbmI0MVUzQ2wwY2kxY1dHR1U1RmtPSDNNMzl5MVJrTmJPSFR1YXdmcnppRXpmS0JrWGNyR09N?oc=5",
+   "summary": "Stock Futures Rise Monday After AI Selloff: Oracle, Nvidia and Inflation Data Ahead Around Prague",
+   "published": 1797286157,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797288061,
+   "id": "ed2ca5728236a1a5",
+   "score": -0.588,
+   "words": [
+    "rise",
+    "selloff"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ca727b67021e69f": {
+   "title": "Don't bank on the Fed's interest rate forecast, market expert says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90cTlIamlTZVp1U2lFUFFQQ0xWZUN4bmlCTFc0OUpjN3NTTWRpTzI1VnVuYmlYeDA3eXFpYndfRy1wWlBsNW9PTWlJd2dPNmd2ZWtPUEwzYk5mdml0cnJtX19oakIxZ00?oc=5",
+   "summary": "Don't bank on the Fed's interest rate forecast, market expert says Reuters",
+   "published": 1797287422,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797288061,
+   "id": "2ca727b67021e69f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
