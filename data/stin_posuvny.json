@@ -16,15 +16,15 @@
    "risk_usd": 19.86,
    "notional": 2446.04,
    "entry_ts": 1797204061,
-   "checked": 1797211251,
+   "checked": 1797211876,
    "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.54,
-   "last_price": 47667.0,
+   "unrealized": 5.18,
+   "last_price": 47576.5,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 22.24,
    "notional": 3415.09,
    "entry_ts": 1797204061,
-   "checked": 1797211251,
+   "checked": 1797211876,
    "reason": "„1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap“; sentiment BNB +0,10 (2 zpráv za 24 h); trend: cena 450,39 $ pod 50h průměrem 451,78 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.19,
-   "last_price": 450.11,
+   "unrealized": 4.66,
+   "last_price": 449.47,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -8148,14 +8148,14 @@
   ],
   [
    1797210671,
-   2167.8
+   2177.29
   ]
  ],
  "next_id": 114,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797211251,
-  2167.8
+  1797211876,
+  2177.29
  ]
 }
