@@ -1,6 +1,59 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 61,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 57.92,
+   "sl": 57.43596921717244,
+   "sl_initial": 57.43596921717244,
+   "tp1": 58.64604617424135,
+   "tp2": 58.88806156565513,
+   "tp": 58.88806156565513,
+   "qty": 78.26658704365433,
+   "qty_open": 78.26658704365433,
+   "risk_usd": 44.2,
+   "notional": 4533.2,
+   "entry_ts": 1797225062,
+   "checked": 1797225062,
+   "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment SOL −0,08 (13 zpráv za 24 h); trend: cena 57,92 $ nad 50h průměrem 57,70 $; RSI 14: 58",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -3.17,
+   "last_price": 57.92,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
+   "fees": 2.2666,
+   "slippage": 0.90664,
+   "funding": 0.0,
+   "funding_ts": 1797225062,
+   "trailing": false,
+   "atr": 0.32268718855170847,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.3 ATR – nelongovat altcoin"
+    }
+   },
+   "base_risk_usd": 44.2
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -4678,14 +4731,14 @@
   ],
   [
    1797222678,
-   2210.17
+   2207.0
   ]
  ],
- "next_id": 61,
+ "next_id": 62,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797224489,
-  2210.17
+  1797225062,
+  2207.0
  ]
 }
