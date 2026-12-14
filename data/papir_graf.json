@@ -16,7 +16,7 @@
    "risk_usd": 43.1,
    "notional": 3936.17,
    "entry_ts": 1797240673,
-   "checked": 1797244859,
+   "checked": 1797245461,
    "reason": "„Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls“; sentiment LINK −0,09 (3 zpráv za 24 h); trend: cena 7,200 $ pod 50h průměrem 7,239 $; RSI 14: 42",
    "quality": 77,
    "trend_ok": true,
@@ -4874,7 +4874,7 @@
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797244859,
+  1797245461,
   2149.59
  ]
 }
