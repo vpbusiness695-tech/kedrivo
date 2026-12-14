@@ -21,65 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "54dee3a7bceb29ac": {
-   "title": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDlrd1ZWMG1GVEtWaFZ1QUVZR0ljNkxzeTE3RTVNc3BDWXFGTU50NTdtYVZZdHRldHpLbmhud0dyNFVyTmlSTDlILVR4bnU2a3NYX0IxSlpTZUIzenRXMUpfLTNvSEVjYUZGV3M3RlhiclE0S205WDhEX2FkNGZBZEtkTnE2dkhPUUgwMi00Nm85c0JMNlg4Q053ZUZpY2Fhbm5jU253cw?oc=5",
-   "summary": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush CryptoPotato",
-   "published": 1797064560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797065464,
-   "id": "54dee3a7bceb29ac",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "806fe2c49ea5e904": {
-   "title": "Will ATOM Inflation Fall to 10% After the Hub’s Minting Cut? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OeTBTaWpZQUdNcHp6V3pJbkE4VThfZTN3NEdPZHVET1pqZjFyTldHWU1lLXlXRjZUdE5VeUJhcHMxM0MwWUdCLXNNSTY0cTRCWVFCTE9LSVpmd2cwNjRCZHhGWEdiRldZbl9sSm10YUc5QnhpVkE?oc=5",
-   "summary": "Will ATOM Inflation Fall to 10% After the Hub’s Minting Cut? CoinGabbar",
-   "published": 1797064500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797065464,
-   "id": "806fe2c49ea5e904",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "563dd10ce3d1df06": {
-   "title": "XRP’s $100 Price Target: Dream Or Remittance Necessity? - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpZFBZNkp2UjBBSXFrY2x1cEFuRjBqOVRLNU0tR24yM3AzcWw2VjEyUTc1TERHekx5MzBhaFlmSF9DaG55ZHJpSmpLUDRXMkFVemFjQy1tWkptU2tSdUFLbzM4M3N5a0FBNEdsWDVMM0pqeWlKci1NemRVdTlKYkU?oc=5",
-   "summary": "XRP’s $100 Price Target: Dream Or Remittance Necessity? DailyCoin",
-   "published": 1797064800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797065464,
-   "id": "563dd10ce3d1df06",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d66ba7cf98627c4d": {
    "title": "Velo Protocol PayFi May Outgrow the Crypto Card Race, Says Javon Marks - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EN2UxWFpINDE3NUhkWlNzcFJfSlBhRm1uQVVnTW1oNkNtTnFHMFFVYUFRZFF6LTBneDFWY0xHMXhaZEhNdS1PZ3djMHQ3TDJmNkk2ckN5ZkpfR2dtTGlhRGZYRXVFSkZWOHpzWUNTRzN3ZWpQM3NXa1M4dU9Fd2M?oc=5",
@@ -334,25 +275,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "25e8416fb04d5d0f": {
-   "title": "Fed Interest Rate Hike, Great Places to Live - AARP",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWtIUFo0eHlXVVhvZVlnMVV6eERfVjFyMGI5VkJoNnVTU3pCUUw1VTA0MkdOZFVSb2NWNTQ3WUJyRHdIZlZtcC14eFVUY0g5N2hmclJ3NEk2d0JrRUUxdmkyVUNMTEY0S2tfRzFlRV8zX3ktSjlwZjdmVDZOd282UldNLVYtakpqaGc?oc=5",
-   "summary": "Fed Interest Rate Hike, Great Places to Live AARP",
-   "published": 1797064321,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797067878,
-   "id": "25e8416fb04d5d0f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "9b6c6c5b11be788e": {
    "title": "1 AXL to ETH - Axelar to Ethereum Live Exchange Rate - Bleap",
@@ -1425,23 +1347,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "5334d0aab8b8ed22": {
-   "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSWk1bzRJWU1CYktuVERWMzF6MThnMm5PYzJGOHhJYnR1bVVUb2lqcU5td2JkYm84dUNlUng2YUNnQjVWVTdlZmxMeDAybm9nMWRJTG9KTlY4elFuTEttVm5QMmN6T3dDdHdqUmpjdGcydFRmN3ZqOWxjNFh6S3ZDN2t0dTdNMk9YenctN2ZTNkRTZ0tsVVE?oc=5",
-   "summary": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves Yahoo Finance",
-   "published": 1797064569,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797073294,
-   "id": "5334d0aab8b8ed22",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6c909378912bda6a": {
    "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0VBbDlzZTRRUHZXUW55bUNyTFFicXFzQ3ZqeUphczJ3aVlqdzZZb0Q4eVlCcm9NZmtaNUVibzRjMlJTSGl5cHk5ZUFYZkdXc25YT3N6UlpWUm54Q2ZtZ2ZzZVRmdG1UZXJpbXkzdU1SQThsRDZwMm9MMjBnV2NDeUNWQXkyNnA5b0lKV2hlelVXMFZPV01TR1NxTVZWODNPWUJzUVRiTmhMRWNRV0ZNWA?oc=5",
@@ -2302,25 +2207,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cd2f16f476ae0a31": {
-   "title": "Solana Price Today: Live SOL Price in USD and EUR - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkTnU2czVMOVd3NXNqUTNEYUp3MU5JdzB4MXNNaG02dGJiLVNfcTBGaktWTkNqYUZIU2Z2dzYxR2lrbTVPVVhLY0piQ2VBMFNEbEE?oc=5",
-   "summary": "Solana Price Today: Live SOL Price in USD and EUR CryptoTicker.io",
-   "published": 1797064546,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797076884,
-   "id": "cd2f16f476ae0a31",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "855f3a57cf4dc3ac": {
    "title": "100 XRP to ETH - Ripple to Ethereum Live Exchange Rate - Bleap",
@@ -8546,23 +8432,6 @@
    "kind": "regulace",
    "first_seen": 1797099052,
    "id": "f952d02ee35bf613",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2374d716fd576ac9": {
-   "title": "Nasdaq's Tokenized Stock Venue Gives Issuers the Final Say - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcEZXbXg4Wnh0dmJRdnNCM1MxZVRQVVhQVmthdGVmbThsVzh3ZUpQdDBENldlbnJnQXluMERrZnRfQTVSbk1IcXM3WUJIRm9USDJDbXVfa0x5YWR6Y2tzOGJSczhNUXRBVVA2MjhBQmtZZkc1?oc=5",
-   "summary": "Nasdaq's Tokenized Stock Venue Gives Issuers the Final Say Altcoin Buzz",
-   "published": 1797064694,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797099052,
-   "id": "2374d716fd576ac9",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -19780,23 +19649,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e2f8d3005a775fc9": {
-   "title": "Lopez vs chang yuk shan | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUp0dGZ5eE9CU01jZWZObDBKWTF5c2ZZTXE0eDR5V29qb0FBM0hoaXZ5Y3FkczFBbFAyRlI0M2VVbkhHZE5BcFpYTTQ4VTN0VTNZb2pSZ0RjdURjOVNzT0pZVHRoZ0xVcGtYMk5TRFF3cDVNVHZGamt6TV9mZzdvbEktb2hYUERwUVB0QnBMWUIyeGZDT1JxUnhmelpCeUI3YU85Y3dncXNOcFpNUFAwTFBGZXVSRXNJQkE?oc=5",
-   "summary": "Lopez vs chang yuk shan | Prediction Markets Coinbase",
-   "published": 1797064860,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797147666,
-   "id": "e2f8d3005a775fc9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "66716177043c5003": {
    "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
@@ -28993,7 +28845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4b276b8e394bce2d": {
    "title": "Vitalik Buterin Vows To Hold Ethereum Even If AI Attacks Wipe Out 90% Of His Net Worth - OneBullEx",
@@ -47890,7 +47742,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a65e7f9914c90a21": {
    "title": "Bitcoin Set to Become AI’s Money? Cathie Wood Calls the Crypto ‘Ahead of Curve’ in a Nod to Coinbase CEO’ - Benzinga",
@@ -47909,7 +47761,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "55dc7d004c2d935e": {
    "title": "Cango's AI Business Generates First Revenue As It Trims Bitcoin Mining - Benzinga",
@@ -49459,7 +49311,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1809403ab575c5b7": {
    "title": "Mortgage rates Monday, Dec. 14, 2026 - Fortune",
@@ -49517,7 +49369,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c32048b213a86418": {
    "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
@@ -49966,6 +49818,162 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "dae7a0fac255f1ce": {
+   "title": "TD Cowen cuts 2027 Bitcoin forecast to $104,038, slashes Strategy and Strive targets - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEhwSmp4Z2FtaU9JVmhRZ3VYUHVwMWs1MWR0Tkp6VkhIU0tQa1J2NFdwREk2S3ByMlYwaVVCSmhOMXFnR0hvOF9LT2pJbTBQUEFWZ1RXdVh4MVozekMtel9MSE9qaDlkdkpqN2laQkR0VXUwWW5WMTVDc0lzM0NxWmFPaTc5c2p1RDNqWlpBQXlicFpjb3c?oc=5",
+   "summary": "TD Cowen cuts 2027 Bitcoin forecast to $104,038, slashes Strategy and Strive targets Yahoo Finance",
+   "published": 1797235770,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237663,
+   "id": "dae7a0fac255f1ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3c5e9260cd362d6": {
+   "title": "Worst December in 13 years? Three things to know in Bitcoin this week - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVVIZlJId0Y4emFuWXQ3aVFsdnRYYk80NHZ1bWk5Yk13T2hZMTJ5Z1JWaHF5STdZUnJ2RDE0UmwySDNsRFZYVkhaREZMT3A2U0ZSUlkyS3hJeUxrSDZnc1NINUdnbzNVQ293LXpRQXJFMzBhVXFsRmQ2R2FoMkVkdjFyQlI5eEdzVnFIMl9sOHU3RDJ5c3o0eFBiRWIzNmhtZkdXclJSNEdPbXpmY3dUMjc2VGRWMkJwdWRlRkotODNXQUNoeWVNOEU5dGM?oc=5",
+   "summary": "Worst December in 13 years? Three things to know in Bitcoin this week TradingView",
+   "published": 1797236039,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237663,
+   "id": "c3c5e9260cd362d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "98020a3b966dc48d": {
+   "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONlg3RGNMT19wQVRjaHZrSk1paThXcFljdUIwRl9KRnNLRVF2OElRbDFsT0xKTlNZWDRzUFJDWWxtQ2RWNEY4YnJMVHlwVktjbXhxS0I5blpzRkFFTGtYT3Q3eFY3QllZZUZkV0dLbHh2LWNTSWZ6VndVWk50VEJEQTBTeXNnQTlITE5B0gGLAUFVX3lxTE42WDdEY0xPX3BBVGNodmtKTWlpOFdwWWN1QjBGX0pGc0tFUXY4SVFsMWxPTEpOU1lYNHNQUkNZbG1DZFY0RjhickxUeXBWS2NteHFLQjluWnNGQUVMa1hPdDd4VjdCWVllRmRXR0tseHYtY1NJZnpWd1VaTnRUQkRBMFN5c2dBOUhMTkE?oc=5",
+   "summary": "Bitcoin, Ethereum And XRP Price Prediction This Week Coinpedia",
+   "published": 1797237316,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237663,
+   "id": "98020a3b966dc48d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73bfb7a71fbc6cce": {
+   "title": "Bitcoin Set to Become AI’s Money? Cathie Wood Calls the Crypto ‘Ahead of Curve’ in a Nod to Coinbase CEO’s Optimism - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlhEU215WXF3a0hVRGoxcVJIeTItWndIWm1nbmFCZVpQZjM5bUVTd21GYkVtN3otZVpXTGZKZG9uVkJqNE1ReHctV2xtb0RYUVR3c18xbERKekpyRG9wZUR4eERPbzlpM2RqV09LMG1hZ2RhUlJPMHZRZ0lLcnpZbjBITjFkTEVseS00d3kxb0ZDeXdNeVd2NHlDa3dvNXJFQVo4Ny1IU0tuVDZnWjZHX250cXpweGlFQXd4SDNaakVrbkdNbEtHV3BYb21sU1d5LVBPRVhIc2Z1eWdESE1iQlhMVUxUaWVXWjJKcEtLWlBkMzBpOEJLdFlUOElFYUNN?oc=5",
+   "summary": "Bitcoin Set to Become AI’s Money? Cathie Wood Calls the Crypto ‘Ahead of Curve’ in a Nod to Coinbase CEO’s Optimism TradingView",
+   "published": 1797232980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237663,
+   "id": "73bfb7a71fbc6cce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "236562da778554d6": {
+   "title": "‘Great’ Bitcoin Buying Opportunity in 2 Weeks? Arthur Hayes Wants to See Apex Crypto At $40,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQUpObmlxTVQwNUxDLTFneWlfd2JMcW5qcFpldUh3TlhxNFA2N1libU1OZXVxRXp2Xy05NElJWnZlZ1kwS0YzYmpiVjItcEdWZTBDd1RrOTdjaVlHbjZvTEpfbkY1cUdHRllrZ0pfajQxQVFfZGxZVjBrTFBvMGpYckZqU1dKd1dXT2xJYVlVWDRkdWFYNnVYMFFSTnJ1aXFjQWZndWlUdFVIeFhOMURNQjJneGJYckpWZEFvSGpScjFUSElVbGh3bERhbmduZHV3Y3ZscTdSV1lhQ0NGN1J5dWtfN0Q?oc=5",
+   "summary": "‘Great’ Bitcoin Buying Opportunity in 2 Weeks? Arthur Hayes Wants to See Apex Crypto At $40,000 TradingView",
+   "published": 1797232860,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237663,
+   "id": "236562da778554d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "181b2227fbc260c8": {
+   "title": "A $185M Bitcoin Whale Just Woke Up After 6 Years, but Hasn't Sold Yet - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVVaUVN4VTlkcHFUZ0FKY3I5SFdDWFMtckpaZmlBRldPOWsyWDZVcXRZRE5DV3JrMVJDWmpsZFcwZlV1Ql9uUmE5OGFoVXJvaUNXZkpHckJpOUlZU2RySlNqMk9hNzRGTjU1bmFCWEo5UkU2c3RLOVJoaGZaUjh0SmxsanUxOE41UENhN0pVTldreEdW?oc=5",
+   "summary": "A $185M Bitcoin Whale Just Woke Up After 6 Years, but Hasn't Sold Yet Bitcoin News",
+   "published": 1797237145,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237663,
+   "id": "181b2227fbc260c8",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "821feaac7cb8708c": {
+   "title": "Pepeto Listing Plans: What Could Hold the Price Without Fees? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlQUDc4SGpHLXY3RkQ0c0I1M1lLZmRvaTh3TVFTVVJSLWh2RkVCRk9hQ0xqM043T1BLUXVHR2dUSVhlWW9BejEyd1ZQbzZ5YXMxSVlUOXBKMTBQOGtBRFlreF9xTjc1bi02Q1ZSUFg2MzlEWXlRZlVuNUI4SmN1WlNkTEE?oc=5",
+   "summary": "Pepeto Listing Plans: What Could Hold the Price Without Fees? CoinGabbar",
+   "published": 1797237000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797237663,
+   "id": "821feaac7cb8708c",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "123b495c698ac8c3": {
+   "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOS1mN0dlMUIxaUFZa1RxSFl6NmR1c0NEUHJpRkpqY1laNmFVWGhLaHRKRDRIbVRlekhGdnd1SWd6UFYyTFVlVVpER0FnZjhlVXBRbldRdTBnRjNBcUxYdnRPa1NzS0N2WklGS0FFRWFYRXRmVXpMc0NncTNBeGVmQjFvbFNJdHJkNHNjeVh4bXU1UDFoc1FjLVdwZTk?oc=5",
+   "summary": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst Yahoo Finance",
+   "published": 1797234900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797237663,
+   "id": "123b495c698ac8c3",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
