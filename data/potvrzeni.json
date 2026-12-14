@@ -19,32 +19,18 @@
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1797233477,
-   "until": 1797240677,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     67
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797244859,
+   "until": 1797252059,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
    "direction": "short",
-   "since": 1797233477,
-   "until": 1797240677,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     66
-    ]
-   ],
-   "confirm_ts": 1797238800,
-   "confirm_price": 0.7779
+   "since": 1797244859,
+   "until": 1797252059,
+   "status": null,
+   "trades": []
   },
   "ADA-short": {
    "coin": "ADA",

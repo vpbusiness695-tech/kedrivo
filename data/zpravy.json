@@ -1,43 +1,5 @@
 {
  "articles": {
-  "143127355b82b536": {
-   "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY09NLVVvV0FBcngyVU9pNFZjcXBJdlpMVjRyRkdvbmxiNnlRbjIyeGg2dXhVeDY0VElWa252Zlk3aEhqZjBRQl9ad2ljTmhvbzVBSWxWMHlVVEg0U0hWLUJoRGNrc0dSbUhic3RGX0pkMmVobXh1VW0wMnFqTXV5MmViQkttZy1iWW9PRVpuYjJpM3E4TDlPYmVlTFFleG5NZjZ0Y1BR?oc=5",
-   "summary": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027? The Motley Fool",
-   "published": 1797071641,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797072060,
-   "id": "143127355b82b536",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "80a50e1cd97bb05e": {
-   "title": "Bitcoin Developer Says Future Crypto Overhaul Should Include Stronger P-521 Elliptic Curve - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqX0E1NDZsaC1ILVBrbnh5eXFoOTcwcHN1VUYzcWVIS1dfcGE2RkVqUE02OXE4N1dIcmhqcnJHTklsUjNxWUlfLUZjTzVQRGVtSnJEcQ?oc=5",
-   "summary": "Bitcoin Developer Says Future Crypto Overhaul Should Include Stronger P-521 Elliptic Curve bloomingbit",
-   "published": 1797072058,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797072659,
-   "id": "80a50e1cd97bb05e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6c909378912bda6a": {
    "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0VBbDlzZTRRUHZXUW55bUNyTFFicXFzQ3ZqeUphczJ3aVlqdzZZb0Q4eVlCcm9NZmtaNUVibzRjMlJTSGl5cHk5ZUFYZkdXc25YT3N6UlpWUm54Q2ZtZ2ZzZVRmdG1UZXJpbXkzdU1SQThsRDZwMm9MMjBnV2NDeUNWQXkyNnA5b0lKV2hlelVXMFZPV01TR1NxTVZWODNPWUJzUVRiTmhMRWNRV0ZNWA?oc=5",
@@ -96,23 +58,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "77c5d56aefc02f86": {
-   "title": "Ondo Stocks Weekend Trading Outlasts Wall Street's 23/5 Shift - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PRHhOYm5Ba19LX2t0R2FXVE4yNUhZMHdSSG5GdmpEQUZETjFLMlIxcFh0ZmJvdDd5c0E5RmwzQllBMk9IRGhEUDZ1cUdDMlBPQnU4RFRiamJuWUV1cHlCc016U25HZXE2?oc=5",
-   "summary": "Ondo Stocks Weekend Trading Outlasts Wall Street's 23/5 Shift CoinGabbar",
-   "published": 1797071520,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797073863,
-   "id": "77c5d56aefc02f86",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "29985d9695ecbe27": {
    "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFA1X0lUdkgzc2hSb0NoejdjeGk4YVpFbkhCVTEzVG1ubW1hNEt4RU9iMzFsQzJaSEhMSWRQQ0czWlVPV2U1d0JyLUVOSkVFWjMwejFLaGVLQnBMSHhpT0NhZjVRTjRQZEppQzdLcDB5MXJWMUM1NWVvR05FVEE1MjdFbTRIS2xPWFJxVWxLXzY2WWM?oc=5",
@@ -146,25 +91,6 @@
    "coins": [],
    "macro": false,
    "big": false
-  },
-  "59710bfee4f56de7": {
-   "title": "Bitcoin Looks Like A 'Nothing Burger,' But Small Investors Are Buying At Fastest Pace In 3 Years - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR1hURTlOTVhpdmdqQnBTT2lzQmhJYUdGcUdFYThlYVlRb0FPU3BESWVmOVVCalNReng3TkJqb3FuaGs5NkxIaTV0YUhxUTZVLXVGbm1RYXBkQWM3N2xQSjIzdDVXSEQtYnpjVkxTM3lvOXRra08wV0hrNTl5aW9lTnc1Qmd1Yi11NlRPeG1pQ01acVdUY3U3bzFvZjhxUFNpWEtEYkY5VjdKVnFjUXUyVFF3Q2NaRjJqVFhPaTlPUm8zenNjbUJiOWM5UWo4Si14c1lLWTAtU0hBRUM1YXZPclhMTUw5bV95c0c1azR0Z2FtSjRQUE5kamt4WTMtaDQ?oc=5",
-   "summary": "Bitcoin Looks Like A 'Nothing Burger,' But Small Investors Are Buying At Fastest Pace In 3 Years Stocktwits",
-   "published": 1797071823,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797074456,
-   "id": "59710bfee4f56de7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e13f1efa3594dbf0": {
    "title": "Bitcoin falls nearly 7.5% in a week as death cross puts $37,500 in focus - PrimeXBT",
@@ -205,23 +131,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ac6c57506602190d": {
-   "title": "Opinion: Nvidia Could Be “a $30 Stock,” per George Noble. Here’s What Its Earnings Would Have to Do - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbXpka3E1aXFEMFBWZGVPY1JoZjRZa1hRazkyQmdmYjRMbWFDc0ZnTkhNYXRrd01NT2xmQ05wSG1tSTlNc0dEWW52MDhtS0JtTlBPZ0tkTlk1RGVvSVRDNFhxUksxMHY3aDA2aXpSMTUtZnRCSEF6dTdraTNBeVdtUjBZQS1MM0owQWJYRzVNcklXemNFOHloSHJNUDB6R2FrWVBkakt4RWx6eUJ3VGl1cmdTd25rb1RrUWJ2M3B1QmpCYnJYcUtCN3diMkhnSHU4QWJTcUJNUkItQktCZHhJcGR4VHU1ZjFLNHlRWlpIdUU0OVNaanRmb2MyZTNJUQ?oc=5",
-   "summary": "Opinion: Nvidia Could Be “a $30 Stock,” per George Noble. Here’s What Its Earnings Would Have to Do TIKR.com",
-   "published": 1797071938,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797074456,
-   "id": "ac6c57506602190d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ad15af02523d9693": {
    "title": "Weekend Drive: Stellantis reverses Brampton sale; House passes Chinese car ban - Automotive News",
@@ -337,25 +246,6 @@
    "coins": [
     "BTC",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e5d14f05c5100205": {
-   "title": "Chainlink price today, LINK to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43RFdobTM1M1ZQdkM5VWItem1mX2F1d0QySFlUMVFxTHcwbFdqUUVZYWlWV0luRUxyZzhlbFVjVWduaVQ4Wmw2YjUyeHY2YS1jY0hGRlNZR0Y0dGs?oc=5",
-   "summary": "Chainlink price today, LINK to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1797071918,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797075077,
-   "id": "e5d14f05c5100205",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -937,27 +827,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "ff591b49172193e6": {
-   "title": "Bitcoin price falls 7.5% in a week, is $37,500 next? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZnlwcldJckMwckYtcjI3eUk5ZVhXMzd1dzhIZ3lfTC1uZ0s0NjNnaFpvU1hZbVRYTV9kZ3hudVdaVUY5US1QS0EtRFdwWjZrZVRkWE1DcEc3RW10SlhKT0F0N281eGg0c1NPNFZuR29nUQ?oc=5",
-   "summary": "Bitcoin price falls 7.5% in a week, is $37,500 next? Crypto News",
-   "published": 1797072052,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797078058,
-   "id": "ff591b49172193e6",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a687f6d8562ad0fe": {
    "title": "Scaramucci Sees Bitcoin Sliding Into Low $30,000s as Selloff Deepens - BigGo Finance",
@@ -17066,23 +16935,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2a92826a9cfa8f50": {
-   "title": "ECB Considers Crypto-Agile Design for Digital Euro Security - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDOWo1TGFHejRXZEphNEZBMGZ6ajFGYmZOWFNudFZVWWRfTWlmbXp6eWtaQlZ3ZUZ0MlZ1dUZEWUVKTk1UTjREby1iaWp6dzc0RzJ2UjRPYVdjZ0U?oc=5",
-   "summary": "ECB Considers Crypto-Agile Design for Digital Euro Security www.tokenpost.com",
-   "published": 1797071745,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797146451,
-   "id": "2a92826a9cfa8f50",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9cf9c26f9a58a07f": {
    "title": "Uniswap Price Shows Bearish Recovery Test - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGZPZTdBd0pPRnM5VFdPX3JpZm51SXI3bGtwWWhjMjJId21CU0tianVLM3VscW9jeG80LThnZHdZZ0tEcktYN29Hck1oTjRoaDl2dWNyWE5UOUFablg4NDVWb3NXek9DaXphUmtKRTlQdV9CNjhMREhfR3AyUl9RaFVxU1FTcHdzQXNURnFTaEZISjE2eUdXY29ZNzFJVGZKaEdv?oc=5",
@@ -18545,28 +18397,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 45
-  },
-  "13eb4516c74980ba": {
-   "title": "USDT Loses $3.6 Billion in 30 Days as Trump-Linked USD1 Supply Plunges 35.8%, While Ripple’s RLUSD Grows - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oSU1NbEVtcUxhT0tpS21maWhCbENMMGl3OG1Mc2JIQ2tfYjFvbWl0d1VzUElhZXZyQ3Vz?oc=5",
-   "summary": "USDT Loses $3.6 Billion in 30 Days as Trump-Linked USD1 Supply Plunges 35.8%, While Ripple’s RLUSD Grows Howl.Link",
-   "published": 1797071772,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797151759,
-   "id": "13eb4516c74980ba",
-   "score": -0.96,
-   "words": [
-    "loses",
-    "plunges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bd4dfe115cdaeab7": {
    "title": "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says - Pasquale Pillitteri",
@@ -42920,7 +42750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cab3951d00c93de4": {
    "title": "Japan’s Remixpoint Continues Buying Bitcoin With ¥470 Million in Remaining Purchase Capacity - Kriptofoni",
@@ -50040,7 +49870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f6c86843ed976421": {
    "title": "ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead - CoinDesk",
@@ -50154,7 +49984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "75b7365864628460": {
    "title": "$0.0500 caps DOGE: Dogecoin Price Forecast points to further downside risk despite testnet growth - www.tmgm.com",
@@ -50173,7 +50003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "17b1e1c196f48261": {
    "title": "Cardano’s 520 million ADA spending plan faces a revolt as opposition outweighs support 24 to one - CryptoSlate",
@@ -50436,7 +50266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2a1ee2907a49a87f": {
    "title": "1 BUFFETT to XRP - BuffettCoin to Ripple Live Exchange Rate - Bleap",
@@ -50584,7 +50414,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5e65f1e44b425ae0": {
    "title": "Fed projects two more rate hikes in 2027 after 2026 increases - Crypto Briefing",
@@ -50631,6 +50461,221 @@
    "id": "ce9a9e6697479ed3",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7da1815c3181b2f7": {
+   "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+   "link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
+   "published": 1797243949,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797244859,
+   "id": "7da1815c3181b2f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e56df0e5603bdd95": {
+   "title": "Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0JZY2xabmFtTXFIUVBLVndVOF9aMEY4MVJZeXJoaF9CaTlReGIxbXBWUFpYM3hiLXB3REkzTUpVejhZQ1UtVU51YnZza2RsUldSeTJBc2JLcTdBS094Z3dRX3VDTjZCbmd3cW5VXzV5dElYVklKN2pUNzhZTy1lRE5Sc0VKUQ?oc=5",
+   "summary": "Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M CCN.com",
+   "published": 1797244234,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797244859,
+   "id": "e56df0e5603bdd95",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "924abf46069fbb7c": {
+   "title": "BitGo CEO Warns Bitcoin’s SHRINCS Upgrade Could Risk Wallet Security, Adam Back Responds - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLXhpdGhCWjZMR05NMFFjdnh3SEZ3b0pOQk44RWh3SDctc2pKTi0zaU9KTVpCT1QwOV93Y0F2VkswOVVLODNkYVpfQm1SY0sxSDVkdmdGRlpCSklMMmRiVFc0TlJGbk8yNFJNS20xVkpWWDBfWVVCSGtZbDYxOE5lWWFZWUdOSC1nRWlFV0tYY0tVU0dhNENNcVV2WnNFbVlJY1RUNm9TLWl4b3lmeWF2SzB4QzMwWndvUmMzTlExbF83QWVJY3kyeFM4R2xpV0VYcVR2QmJyTS1HUk8yTzM5NQ?oc=5",
+   "summary": "BitGo CEO Warns Bitcoin’s SHRINCS Upgrade Could Risk Wallet Security, Adam Back Responds TradingView",
+   "published": 1797239067,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797244859,
+   "id": "924abf46069fbb7c",
+   "score": 0.075,
+   "words": [
+    "upgrade",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dc6d46438440b6a0": {
+   "title": "Hong Kong man loses HK$15 million in Ethereum romance scam - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXNmMU9WcURIelEweWM3SXEtV0FiVkNoQkUxZGxJZXloVk5COHBNOUMyWExMNHlHSlBkYW1ieWdGQTZnbHBJYWlDUm1HdEdVMVZDbVVhUDB5X0RfMmpBUjg3U1ptaTFjV1FpN09CUUhGbF93UjI5VzBueGg4eHp4c0FKa3BvR2lLYTNRUUxRb2ZVSkJCMmxBNU1mUXNvVDBNdnNrSFBYM0lBS0NNMFVDaU9KME13SndkTUtBWA?oc=5",
+   "summary": "Hong Kong man loses HK$15 million in Ethereum romance scam South China Morning Post",
+   "published": 1797227040,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797244859,
+   "id": "dc6d46438440b6a0",
+   "score": -0.96,
+   "words": [
+    "loses",
+    "scam"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "72f8737f4d75b7a2": {
+   "title": "Dogecoin Price Forecast: DOGE capped under $0.0500 risks further downside despite testnet growth - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRENnazUtRklzZjl3MEp5MFpIaWdqV2ZVVXBURHhYODExN3dwOW8zSVp2Mkg2bV9sOGd3ME1najJHUWlDSTVVcE9hMndFMzd5REJmOHgxZ1J3dVJGeXhkOVJKWDFfbk5QMjQ0T0RsUkViM2RnOUlWeGNxN3U4NExTMUhKMHNHTHBIZUcwM2xlZDBtVmd1MWtybjJnT0tDMmxBSy0ydnM5Ump5VFg5R2hxLVRIOU5fTzFYdzF3X25sNlpfaTVlMmRZWUtiQk5YYW1Ha19QWjZiUzA4c1VtMjBZbjNNcW9LM1NL?oc=5",
+   "summary": "Dogecoin Price Forecast: DOGE capped under $0.0500 risks further downside despite testnet growth FXStreet",
+   "published": 1797243017,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797244859,
+   "id": "72f8737f4d75b7a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b3bf2b3d63d94181": {
+   "title": "Dogecoin Price Forecast: DOGE capped under $0.0500 risks further downside despite testnet growth - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVXc3SDQzZ2s1Zlp5bVRhQUxmVnVRYWJIcDBfVDkxTzg1RlRWUUJBc3N5YVZLb1o5N3VrQ2RvXzBtckxkanhnUFR5VUljS0FNZjRaaGo5Q3AyUzN5THluMmtKTVduRm1qYlBjd3VlUVY5NHlfX0pmck9DU0Z2dW1CVEtnYXZtTXoxV1pLVEx2Ml9Hd0xBZGpJalVHQTJ1OEFwWXYtQ2pzOWZFYUNHU0ZBOWlNZVdlWmJjTlNNb0taNWp6d3RacjdvSzVTamxkTUdFMFdwaVZ1MnZWbXJ4dVBzQW54V09pUmNCNTVYSUhJVUJnYkRN?oc=5",
+   "summary": "Dogecoin Price Forecast: DOGE capped under $0.0500 risks further downside despite testnet growth www.tmgm.com",
+   "published": 1797243987,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797244859,
+   "id": "b3bf2b3d63d94181",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "685783aa11f9e50c": {
+   "title": "KuCoin Rejects Proposed EU Transaction Ban Over Alleged Russia Sanctions Violations - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVaWlTWWZfT3BEa1NqUEJRMlRjRDJuNE1LRkVQbFk5c0Y4bFNVRjZvUHMtaWRCZEFHMFlj?oc=5",
+   "summary": "KuCoin Rejects Proposed EU Transaction Ban Over Alleged Russia Sanctions Violations Howl.Link",
+   "published": 1797233088,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797244859,
+   "id": "685783aa11f9e50c",
+   "score": -0.995,
+   "words": [
+    "ban",
+    "rejects",
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "580ab762af26f84f": {
+   "title": "Ecash Inventor David Chaum Drops a Quantum Shield for Bitcoin, No Fork Needed - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkdyN01lUGhUR0YwU0VzdkhJZ2xSOHJFZm9KSWx6dUtTYno4N1R6YjZpNktKNkpVZUcyVkNrMHdXWjlIMERhbnhzaDdDNXhNbThZb0JSZmpKYlZyQWJTdTB2dnlsQjRnOWFqY01tMnRJQWphOTNTbG9TVHlnZUdpaG9mdS12VEFGUXYtZTRQZEdRRjNjc25xS1o4V0hSS00zQ29JNkV6YWotMGhiNEY1Yg?oc=5",
+   "summary": "Ecash Inventor David Chaum Drops a Quantum Shield for Bitcoin, No Fork Needed Bitcoin News",
+   "published": 1797244613,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797244859,
+   "id": "580ab762af26f84f",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "154016617e449711": {
+   "title": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3dGQ3VSTDI2bmkyU0dNQzNRckoyZnZhbW1QV3hMUExFWWRqcFRoRUNGMjhfaWR1cUhzc1BhamkzNkJGejhKalVEVmpidE5kMnhMSjdRcG5MZGtzcHd4S05Na18zMC11UERJQnlPN2hVdnZXSENPYzJMTE1EYWVIbmN5MGNWRU96R0FkUmQyZGk2OGpiQjVoVmFGd0Z0SlhjWUhxSDFHNG5hUEdGcTJn?oc=5",
+   "summary": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue? Invezz",
+   "published": 1797244469,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797244859,
+   "id": "154016617e449711",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "60051931be56801e": {
+   "title": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjlhMlU0SlhHWTY0LXFOZlAybjhoQ3UwOHZtZjNWWXphbVg2SWFzTmZfYUFtVE9GaHItVUozTTloUFhjeWtsZHJSQzJzY1ljZ3BaUVktbVMtTjV4TFA4UXZDVVVDREZaM0NvWi15d1RqVE5fUmhRY0VraENQOEttWmdnMzcyT21UZS13MGRMalg3YzR2MWEzcjNCdUNLNURvSWEw?oc=5",
+   "summary": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand Yahoo Finance",
+   "published": 1797242493,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797244859,
+   "id": "60051931be56801e",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed1f41f906034e7b": {
+   "title": "Gold Extends Losses as Dollar Nears 21-Month High and Further Monetary Tightening Remains in Focus - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1JLVzFlUS1kcjJPM2FIWTRYRjd4emk5XzJ4b25oX0U3S3RYSkxkT0tmNERlc2hYVTZSLVlYem9TamQ3Z0tMbG02SzhNQkwxanl0ZG5OOEdORTFweGFyb2xpVnRYcXpRWDRnOTlsZlZ2dlNKbXFua3E4UkNNR2NFbnpHS1FQX1Vo?oc=5",
+   "summary": "Gold Extends Losses as Dollar Nears 21-Month High and Further Monetary Tightening Remains in Focus Yahoo Finance UK",
+   "published": 1797242590,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797244859,
+   "id": "ed1f41f906034e7b",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
