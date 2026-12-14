@@ -16,15 +16,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797268869,
+   "checked": 1797269483,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 25.2,
-   "unrealized": 42.58,
-   "last_price": 46791.9,
+   "unrealized": 45.17,
+   "last_price": 46726.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.83,
    "notional": 943.0,
    "entry_ts": 1797261066,
-   "checked": 1797268869,
+   "checked": 1797269483,
    "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.38,
-   "unrealized": 11.02,
-   "last_price": 1445.73,
+   "unrealized": 11.56,
+   "last_price": 1444.06,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5463,14 +5463,14 @@
   ],
   [
    1797268869,
-   2012.62
+   2015.75
   ]
  ],
  "next_id": 70,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797268264,
-  2015.87
+  1797269483,
+  2015.75
  ]
 }
