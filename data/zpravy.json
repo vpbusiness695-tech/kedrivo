@@ -1,46 +1,5 @@
 {
  "articles": {
-  "609dbe99b289caf8": {
-   "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTZWUHB6Wng4ejFNOHhnZ0FmRjQ3QXl4LWx4aGVGXy04emoydVJEQW9GWTdieVZyNTRPWFVxSFpqYjZPUEp4cGpjeUV6V3BPbkVnc2dEYUwxNWpscDhRWlUxeWRib0VzUFl5NE5zYTlPTjlyMHNwS2otTEpySDF4N1BaSDdGVjNaWTBjNjlPai1iZkxuRUF2WlktTnBuWTFzYTA4WVRQQ2Y0MHVLUDBIb1psd1l4d25RU1JaOGNJbTVjYjYyMGs4cXp3?oc=5",
-   "summary": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh Investing.com",
-   "published": 1797054855,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797055859,
-   "id": "609dbe99b289caf8",
-   "score": -0.149,
-   "words": [
-    "outflows",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e4ebd23b42323f18": {
-   "title": "Texas lost half of its $10 million Bitcoin investment - grahamleader.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUko4WmwzVW5YYlgwLVRRU2NvT0ljYkhxcnBXNHpIRnVCOERGU3VET0RBTExZZDJoN0RGMWZJbTNmb2loRFNRbEQ2eGcteS1XRzRVZWFaQjZtb2FlTmZPaHdMbXlVbFk1VnVZclhkbV9iTVRNdW1VOXNDdm9RVjVjS2RGSV91Vkx3U1J1aThhNEdJcUpySUdQWTlmcG5vMmU3U0E?oc=5",
-   "summary": "Texas lost half of its $10 million Bitcoin investment grahamleader.com",
-   "published": 1797055200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797056461,
-   "id": "e4ebd23b42323f18",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ea0f0b7bc1e0eb39": {
    "title": "Bitcoin's Steep Slide: The Weight of \"Opportunity Cost\" as U.S. Long-Term Yields Hold Above 5% - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nWGMxdzI4ZlIyQjRibV9TUmhreHU0WTRmUVQ2NEhVWWkxbHZnSmRjcUNFenNHYWUycG9LeUE2LV9mRXRWNGNNLVNvZ1otdlRwQnM5Z2RyNnpkWFlZd3daRndoMG1Dbkh4cnAwaTNyVElIdERySEE?oc=5",
@@ -78,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b4d0d65289aa7583": {
-   "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd2xIUldfU3llRzloMGZ4emROMXBtS2l0OTJHS0pZVEFvODh2a3dQa3BvLTFXNXhJTVRvR3hrYjV3emVrV0RjR1lTa3pvY01UaS1QalJpZ2FIY0dhMVlvMmIwamZBTlpxdG10bGkwSHpRVGNQUjVCcFRlYjVOeHdIMk1ReW1ab2VNX1NZNXpxdmxCWnZSbUlwc3AxY212WXluMTF6alBoVEc3ODltNW85X3VReXgxSTZTUmlmNXBlSlF2QW45eDNpbXdDcHl2dDQ1NzFvNmRLQlJnc3FyQkdVcGJtaDQtWWVTZFUtdFFB?oc=5",
-   "summary": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027. The Motley Fool",
-   "published": 1797055202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797056461,
-   "id": "b4d0d65289aa7583",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "22f3ba012143b820": {
    "title": "Hylo offers 10% bounty after exploit burns 9.86M hyUSD - Crypto News",
@@ -195,25 +135,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "54ac3d8484a2d141": {
-   "title": "Bitcoin Quantum-Resistant Security: Nic Carter's 18-Month Risk - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYXRBQTBmc1VJUWJsMjhkR1NLUUNORzB4dFJoM0dsTC1nRklTbzJVdnBQZDFVeUVRaGtJcWZqa0RHY29KWTRlVzRacFAtLTl4MjRSalBiNnY0XzZpRDNucUV3YTU0NFZQdGlXQW5MNEpzemVwTWlxZ0dCWUhYend2bmdTd2NDc0k?oc=5",
-   "summary": "Bitcoin Quantum-Resistant Security: Nic Carter's 18-Month Risk CoinGabbar",
-   "published": 1797055020,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797057658,
-   "id": "54ac3d8484a2d141",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "452c9a8bde66b90c": {
    "title": "AI Cryptography Research: Why Are Experts Demanding AI Access? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW0yTWFsVnBCcFpkMUlDX3lmaGw4bVNOV0g2M0FCTUVFUEltd2ZZcGlkQjJHamNZT2lPNk5hNUhxdTlIRmtfYXd6RkJzbE1iZl96czlUcGt3S2h0OTdKaW5HNmtLckdFbXE1ZzBQVXJQdGRGb1RPXzRDWUhmLVgyQjdkMWVUQ3hjT21qa0RR?oc=5",
@@ -228,23 +149,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ffe036f16beedec": {
-   "title": "Natalie Harp’s Email Target, Christopher Waller, Delivers Humiliating Response - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2ZVWEx6TllMcFJ4M0pfN3hRNDNEaXhZUF9UWWhHMmRWaWhNQ3Y0b3VzWkZwTTh2ZkFRcDBNVTBnWWowRWFVb3Q2VHhYT2xIT3FwNFpNR3VNODRrN0FGQ2NRSS1hVW91dkZxaEhXUTVOZmZWTkRhS2NFd3lkLWJiYWtWQ2h0MzNPY0lQR0wtNA?oc=5",
-   "summary": "Natalie Harp’s Email Target, Christopher Waller, Delivers Humiliating Response Yahoo Finance UK",
-   "published": 1797055200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797057658,
-   "id": "8ffe036f16beedec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3891,25 +3795,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "dd40bf3ca8f875a9": {
-   "title": "Ethereum Developers Cut Hegotá Scope for Quantum Defense - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SRWd4SVV4YkM2dE50OTVEV0t3Mi1sTVFQZ2xTbkZESGoxbUFaN2N6SG5GVzFObVAyR3dXSk9uTXYtRHVCVFB2TTlMU1pzQ0hqUFVrZHpvVTBGQQ?oc=5",
-   "summary": "Ethereum Developers Cut Hegotá Scope for Quantum Defense Cryptonews.net",
-   "published": 1797055140,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797072060,
-   "id": "dd40bf3ca8f875a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9aadc526a177540e": {
    "title": "1 GOATIE to ETH - Goatie to Ethereum Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RRmtYMjlZVEZGY1dpSUtIRmJTYlJlRE84U0U2NWhuQWtSSEtYeGcwVjh0Z3NxczI1czBNNS1BV3A5dUhZdjVIel90MDhOdDlUWlZQZld6blpWZlB1bHc?oc=5",
@@ -4965,25 +4850,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "a87cedfc9a735b9c": {
-   "title": "Ripple Books Swell 2027 in New York as RLUSD Tops $3B Market Cap - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OQTVQWUZqcjF6NUctOTZzQnpYVHZ5UmNqanNqNkd4dmkzQ21JLTFoZi05WWgzYlFVQ1BNMU51cklCOXpBVTBCZHg3TmNnQkVYbThCVjQ5UWdaS21RQzhGRmVHQ2VJSmp5NHdKVF95MTdnUE9xOXc?oc=5",
-   "summary": "Ripple Books Swell 2027 in New York as RLUSD Tops $3B Market Cap BigGo Finance",
-   "published": 1797054900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797076884,
-   "id": "a87cedfc9a735b9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "36a95e940d38ee35": {
    "title": "Predict.fun Price Forecast: Price Discovery Between Key Levels - CoinGabbar",
@@ -17981,25 +17847,6 @@
    "big": false,
    "cluster_size": 8
   },
-  "5765a1eb90410d54": {
-   "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tS2JqeENsMTFHMDdzbWtfbHN4eVVNZWp2cjA1djRBR1VYbUdzMXdxMmpMekVQVERRWGZnRzcyVHVKMlhmaUNRZGVEYm9RZkNXcGRMb3pub0g?oc=5",
-   "summary": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading Cryptonews.net",
-   "published": 1797055178,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797124861,
-   "id": "5765a1eb90410d54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a34b1b5cd5b5b69d": {
    "title": "Bitcoin Sees 1,206 BTC Transfer to Unknown Wallet, Raising - Coinfomania",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMFJuaWZfSThGbklNRkpvOTJibDNoSnJGMEc1YTZBdTNhWmVaZm56UGRyVkFoUDUzRk8tdEM1VEdwcTBxVUFEQlBoc2hhR2NiNks5b0l5VlEtOHprUUZwSnRvZU5pbDBtNjJZbDE1RWZDRldJT1MtVUM1VVVvenBjRkxLNVFJc2Jz?oc=5",
@@ -21739,7 +21586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "313c5b76fc09b9e4": {
    "title": "1 N878UP to ETH - The Challenge Cluster to Ethereum Live Exchange Rate - Bleap",
@@ -26854,7 +26701,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d2d1147f050d7078": {
    "title": "ETH price range on Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -39092,7 +38939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b77161d6e65888a0": {
    "title": "Crypto Market Cap Falls 3.96% to $1.74 Trillion as Bitcoin Rises - www.tokenpost.com",
@@ -48973,6 +48820,145 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "df2209b514f1f821": {
+   "title": "XRP Price Faces Its Biggest Volatility Test in 3 Months After a 66.4% Surge",
+   "link": "https://bitcoinist.com/xrp-price-volatility-binance/",
+   "summary": "XRP volatility has reportedly reached a three-month high, even as futures traders reduce their exposure. Recent price data offers clues about the strength of its recovery.",
+   "published": 1797227225,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797228083,
+   "id": "df2209b514f1f821",
+   "score": 0.762,
+   "words": [
+    "recovery",
+    "surge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28d59af793a40c8a": {
+   "title": "$185.85 Million Moved From Bitcoin Wallet Dormant for Six Years as Quantum Threat Gains Attention - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBub0x1MzA2YXA5V1NMNHJHNTFqLUhwXzBod08zcGFQTXd3aW1rTlpRVzBrcW8xdWNkWHJxRWJUdTg4RDE1VFNoQTdxWjV0YkFHbnpUNQ?oc=5",
+   "summary": "$185.85 Million Moved From Bitcoin Wallet Dormant for Six Years as Quantum Threat Gains Attention bloomingbit",
+   "published": 1797224580,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797228083,
+   "id": "28d59af793a40c8a",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c11ad27c1c421a85": {
+   "title": "Bitcoin's Quantum-Exposed Supply Shrinks by 910,000 BTC as Holders Flee Vulnerable Addresses - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aSlFmeVMwcGtuZDY1aldTeWJGV01MQWxOdFZFSXAzQUI2QzRHYWtudEY0QU9mcUlZV21PV0xHLXJSa0hPemxuYjM0NlRjQkstbHplWWtEVXphT0pOekdQNV9WUmNUdFFzcThFZjlrVm5ackxnWUE?oc=5",
+   "summary": "Bitcoin's Quantum-Exposed Supply Shrinks by 910,000 BTC as Holders Flee Vulnerable Addresses BigGo Finance",
+   "published": 1797226500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797228083,
+   "id": "c11ad27c1c421a85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9950c566476a52c8": {
+   "title": "Hong Kong man loses HK$15 million in Ethereum romance scam - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXNmMU9WcURIelEweWM3SXEtV0FiVkNoQkUxZGxJZXloVk5COHBNOUMyWExMNHlHSlBkYW1ieWdGQTZnbHBJYWlDUm1HdEdVMVZDbVVhUDB5X0RfMmpBUjg3U1ptaTFjV1FpN09CUUhGbF93UjI5VzBueGg4eHp4c0FKa3BvR2lLYTNRUUxRb2ZVSkJCMmxBNU1mUXNvVDBNdnNrSFBYM0lBS0NNMFVDaU9KME13SndkTUtBWNIBvAFBVV95cUxPV3YxWTNiREJjRm5kQ1BpU0JsajZ0ZXQ3RGhZV01VeUx4VUNDYzJnNGloY2ozUEtsLV9PZjVrUk92dEpMWlZtTzhfdTY4Y1dpbkQzT0V6WHF5S2JnQWluZ2R0Nm9uTG1VTmZSd3BsTUxxeklCYzFJWTRaZGNVLUE3M1dGMnNibVNkVC1TMVRUYjNoaDRaSXhHdDJkMGpuOEx3REVzWmNMWjV1MjdXVXpmMGR5LXhwZ2xSRnBrNA?oc=5",
+   "summary": "Hong Kong man loses HK$15 million in Ethereum romance scam South China Morning Post",
+   "published": 1797227040,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797228083,
+   "id": "9950c566476a52c8",
+   "score": -0.96,
+   "words": [
+    "loses",
+    "scam"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cab3951d00c93de4": {
+   "title": "Japan’s Remixpoint Continues Buying Bitcoin With ¥470 Million in Remaining Purchase Capacity - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RRFdPY0s2UVBVVWxkMDc1aG8wdVh6WHQ2M1VxdG1Fei1yemxROWp4ekxuQjhPbmdHUFdmNEFqUG1HRTAtRUVoTWVWNEdNY1N6a1pjNDdkeldoM1BUZm9lRDI1YkVoRWtRWlpzcHhBMHpyQUFXSG1DcWxVT1dMc28?oc=5",
+   "summary": "Japan’s Remixpoint Continues Buying Bitcoin With ¥470 Million in Remaining Purchase Capacity Kriptofoni",
+   "published": 1797223585,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797228083,
+   "id": "cab3951d00c93de4",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89e7e74456af2fc6": {
+   "title": "Participants Urge Faster Progress on South Korea’s Digital Asset Bill - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3NHUybUtLQ1JXUDBsNE4tblRGOFR6TUVrdjJuR3JPcXlPUjYyNWE5VFRuU0Jnc0p4cjlybXJNTzJXdXhIa1NZTmNmdkZWdjRWQVIwUzVueUw1eGM?oc=5",
+   "summary": "Participants Urge Faster Progress on South Korea’s Digital Asset Bill www.tokenpost.com",
+   "published": 1797227642,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797228083,
+   "id": "89e7e74456af2fc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "126fbb3c7ce4b5bd": {
+   "title": "Gold slips on Fed rate-hike fears; inflation data in focus - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXBQWjRzU21GLXRyMUFWZjdnd3hOOW5fU1ptcEdTT2Y1MlplWExvMVRqcmN0SWVYRDJOVk9WNnVaMUhmaFh0QnBuWFRBeFlXSlZpVnM3TXRhRXVuZUg2cUF0dk5tenM3bDh3QUhhREdaLUN1em43OGFHdm5paTVYS3JVdzhuVzNsOHhTT1BqalI4b3RBTTZydTVodkY1d2hRdkk5WlJ1NHo3d0JjMURPV1V2V1RLbHVEVWpQdmNIZ3M1ZjZiYlE?oc=5",
+   "summary": "Gold slips on Fed rate-hike fears; inflation data in focus TradingView",
+   "published": 1797220860,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797228083,
+   "id": "126fbb3c7ce4b5bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
