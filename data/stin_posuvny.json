@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 125,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 39.97,
-   "sl": 39.49739483087691,
-   "sl_initial": 39.49739483087691,
-   "tp1": 40.67890775368464,
-   "tp2": 40.91521033824619,
-   "tp": 40.91521033824619,
-   "qty": 37.4022911851845,
-   "qty_open": 37.4022911851845,
-   "risk_usd": 19.76,
-   "notional": 1494.97,
-   "entry_ts": 1797257468,
-   "checked": 1797265269,
-   "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,97 $ nad 50h průměrem 39,79 $; RSI 14: 59",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -11.95,
-   "last_price": 39.68,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
-   "fees": 0.747485,
-   "slippage": 0.298994,
-   "funding": 0.055252,
-   "funding_ts": 1797264000,
-   "trailing": true,
-   "atr": 0.3150701127487302,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.76,
-   "orig": "papir:68"
-  },
-  {
    "id": 126,
    "coin": "ETH",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 9.83,
    "notional": 943.0,
    "entry_ts": 1797261066,
-   "checked": 1797265269,
+   "checked": 1797265878,
    "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.15,
-   "last_price": 1461.87,
+   "unrealized": 4.4,
+   "last_price": 1455.27,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -7788,6 +7731,69 @@
    "gross_pnl": -37.56,
    "pnl": -43.1,
    "r": -1.0
+  },
+  {
+   "id": 125,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 39.97,
+   "sl": 39.49739483087691,
+   "sl_initial": 39.49739483087691,
+   "tp1": 40.67890775368464,
+   "tp2": 40.91521033824619,
+   "tp": 40.91521033824619,
+   "qty": 37.4022911851845,
+   "qty_open": 0.0,
+   "risk_usd": 19.76,
+   "notional": 1494.97,
+   "entry_ts": 1797257468,
+   "checked": 1797265269,
+   "reason": "„Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance“; sentiment LTC +0,66 (4 zpráv za 24 h); trend: cena 39,97 $ nad 50h průměrem 39,79 $; RSI 14: 59",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 39.68,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
+   "fees": 1.486132,
+   "slippage": 0.594453,
+   "funding": 0.055252,
+   "funding_ts": 1797264000,
+   "trailing": true,
+   "atr": 0.3150701127487302,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.76,
+   "orig": "papir:68",
+   "exit": 39.49739483087691,
+   "exit_ts": 1797265620,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.68,
+   "pnl": -19.82,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9017,14 +9023,14 @@
   ],
   [
    1797265269,
-   2063.5
+   2059.88
   ]
  ],
  "next_id": 127,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797264660,
-  2069.07
+  1797265878,
+  2059.88
  ]
 }
