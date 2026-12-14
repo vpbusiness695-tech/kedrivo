@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1433.08,
    "entry_ts": 1797207659,
-   "checked": 1797210671,
+   "checked": 1797211251,
    "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "188",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.58,
-   "last_price": 39.97,
+   "unrealized": 0.07,
+   "last_price": 40.1,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -60,64 +60,6 @@
    "reject_reason": "cena je pod 50h průměrem"
   },
   {
-   "id": 180,
-   "coin": "DOGE",
-   "direction": "long",
-   "entry": 0.04823774,
-   "sl": 0.04785048701398754,
-   "sl_initial": 0.04785048701398754,
-   "tp1": 0.0488186194790187,
-   "tp2": 0.049012245972024936,
-   "tp": 0.049012245972024936,
-   "qty": 42466.169064111506,
-   "qty_open": 42466.169064111506,
-   "risk_usd": 19.3,
-   "notional": 2048.47,
-   "entry_ts": 1797208285,
-   "checked": 1797210671,
-   "reason": "„Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni“; sentiment DOGE +0,48 (5 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0481 $; RSI 14: 57",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": "190",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -12.8,
-   "last_price": 0.04797,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni",
-   "fees": 1.024236,
-   "slippage": 0.409694,
-   "funding": 0.0,
-   "funding_ts": 1797208285,
-   "trailing": false,
-   "atr": 0.0002581686573416444,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "cena je pod 50h průměrem"
-  },
-  {
    "id": 181,
    "coin": "ADA",
    "direction": "long",
@@ -132,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 1038.41,
    "entry_ts": 1797208285,
-   "checked": 1797210671,
+   "checked": 1797211251,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,63 (3 zpráv za 24 h); trend: cena 0,1244 $ nad 50h průměrem 0,1242 $; RSI 14: 54",
    "quality": 65,
    "trend_ok": true,
    "suggestion_id": "191",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.84,
-   "last_price": 0.124,
+   "unrealized": 1.17,
+   "last_price": 0.1246,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -174,6 +116,64 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60, jen 3 zpráv za 24 h (plná váha od 5)"
+  },
+  {
+   "id": 182,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.788295,
+   "sl": 0.7831174534247701,
+   "sl_initial": 0.7831174534247701,
+   "tp1": 0.7960613198628448,
+   "tp2": 0.7986500931504597,
+   "tp": 0.7986500931504597,
+   "qty": 6149.387968449709,
+   "qty_open": 6149.387968449709,
+   "risk_usd": 38.6,
+   "notional": 4847.53,
+   "entry_ts": 1797208285,
+   "checked": 1797208285,
+   "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment XRP +0,35 (18 zpráv za 24 h); trend: cena 0,7881 $ nad 50h průměrem 0,7858 $; RSI 14: 53",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "189",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -3.39,
+   "last_price": 0.788295,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
+   "fees": 2.423766,
+   "slippage": 0.969506,
+   "funding": 0.0,
+   "funding_ts": 1797208285,
+   "trailing": false,
+   "atr": 0.003451697716819901,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60"
   }
  ],
  "closed": [
@@ -11458,6 +11458,70 @@
    "gross_pnl": -0.24,
    "pnl": -1.52,
    "r": -0.08
+  },
+  {
+   "id": 180,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.04823774,
+   "sl": 0.04785048701398754,
+   "sl_initial": 0.04785048701398754,
+   "tp1": 0.0488186194790187,
+   "tp2": 0.049012245972024936,
+   "tp": 0.049012245972024936,
+   "qty": 42466.169064111506,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 2048.47,
+   "entry_ts": 1797208285,
+   "checked": 1797210671,
+   "reason": "„Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni“; sentiment DOGE +0,48 (5 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0481 $; RSI 14: 57",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "190",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.04797,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni",
+   "fees": 2.040249,
+   "slippage": 0.816099,
+   "funding": 0.0,
+   "funding_ts": 1797208285,
+   "trailing": false,
+   "atr": 0.0002581686573416444,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem",
+   "exit": 0.04785048701398754,
+   "exit_ts": 1797210960,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.45,
+   "pnl": -19.31,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -12655,14 +12719,14 @@
   ],
   [
    1797210671,
-   1744.9
+   1748.05
   ]
  ],
- "next_id": 182,
+ "next_id": 183,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797210089,
-  1744.59
+  1797211251,
+  1748.05
  ]
 }

@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797210671,
+   "checked": 1797211251,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.36,
-   "unrealized": 40.76,
-   "last_price": 39.97,
+   "unrealized": 43.99,
+   "last_price": 40.1,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 19.86,
    "notional": 2446.04,
    "entry_ts": 1797204061,
-   "checked": 1797210671,
+   "checked": 1797211251,
    "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.3,
-   "last_price": 47574.0,
+   "unrealized": 0.54,
+   "last_price": 47667.0,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -113,62 +113,6 @@
     }
    },
    "base_risk_usd": 19.86
-  },
-  {
-   "id": 60,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.790886,
-   "sl": 0.7857084534247701,
-   "sl_initial": 0.7857084534247701,
-   "tp1": 0.7986523198628448,
-   "tp2": 0.8012410931504597,
-   "tp": 0.8012410931504597,
-   "qty": 1580.7025682767676,
-   "qty_open": 1580.7025682767676,
-   "risk_usd": 9.93,
-   "notional": 1250.16,
-   "entry_ts": 1797208285,
-   "checked": 1797210671,
-   "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment XRP +0,32 (17 zpráv za 24 h); trend: cena 0,7909 $ nad 50h průměrem 0,7856 $; RSI 14: 60",
-   "quality": 78,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -6.7,
-   "last_price": 0.7872,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
-   "fees": 0.625078,
-   "slippage": 0.250031,
-   "funding": 0.0,
-   "funding_ts": 1797208285,
-   "trailing": false,
-   "atr": 0.003451697716819901,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.93
   }
  ],
  "closed": [
@@ -3629,6 +3573,68 @@
    "gross_pnl": -8.23,
    "pnl": -9.98,
    "r": -1.0
+  },
+  {
+   "id": 60,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.790886,
+   "sl": 0.7857084534247701,
+   "sl_initial": 0.7857084534247701,
+   "tp1": 0.7986523198628448,
+   "tp2": 0.8012410931504597,
+   "tp": 0.8012410931504597,
+   "qty": 1580.7025682767676,
+   "qty_open": 0.0,
+   "risk_usd": 9.93,
+   "notional": 1250.16,
+   "entry_ts": 1797208285,
+   "checked": 1797210671,
+   "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment XRP +0,32 (17 zpráv za 24 h); trend: cena 0,7909 $ nad 50h průměrem 0,7856 $; RSI 14: 60",
+   "quality": 78,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7872,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
+   "fees": 1.246064,
+   "slippage": 0.498425,
+   "funding": 0.0,
+   "funding_ts": 1797208285,
+   "trailing": false,
+   "atr": 0.003451697716819901,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.93,
+   "exit": 0.7857084534247701,
+   "exit_ts": 1797210840,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.18,
+   "pnl": -9.92,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -4834,14 +4840,14 @@
   ],
   [
    1797210671,
-   2025.09
+   2020.34
   ]
  ],
  "next_id": 61,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797210089,
-  2017.08
+  1797211251,
+  2020.34
  ]
 }
