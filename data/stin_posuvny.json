@@ -16,15 +16,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797226861,
+   "checked": 1797227455,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.56,
-   "last_price": 47311.4,
+   "unrealized": -3.44,
+   "last_price": 47335.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 44.2,
    "notional": 4533.2,
    "entry_ts": 1797225062,
-   "checked": 1797226861,
+   "checked": 1797227455,
    "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment SOL −0,08 (13 zpráv za 24 h); trend: cena 57,92 $ nad 50h průměrem 57,70 $; RSI 14: 58",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -19.61,
-   "last_price": 57.71,
+   "unrealized": -15.7,
+   "last_price": 57.76,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -8544,14 +8544,14 @@
   ],
   [
    1797226283,
-   2147.62
+   2149.65
   ]
  ],
  "next_id": 120,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797226861,
-  2147.62
+  1797227455,
+  2149.65
  ]
 }
