@@ -2,64 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 179,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 40.07,
-   "sl": 39.58607606344572,
-   "sl_initial": 39.58607606344572,
-   "tp1": 40.79588590483143,
-   "tp2": 41.037847873108575,
-   "tp": 41.037847873108575,
-   "qty": 35.76450103476365,
-   "qty_open": 35.76450103476365,
-   "risk_usd": 19.3,
-   "notional": 1433.08,
-   "entry_ts": 1797207659,
-   "checked": 1797226283,
-   "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
-   "quality": 75,
-   "trend_ok": true,
-   "suggestion_id": "188",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -16.74,
-   "last_price": 39.63,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders Union",
-   "fees": 0.716542,
-   "slippage": 0.286617,
-   "funding": 0.0,
-   "funding_ts": 1797207659,
-   "trailing": false,
-   "atr": 0.32261595770285706,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.5 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "cena je pod 50h průměrem"
-  },
-  {
    "id": 187,
    "coin": "XRP",
    "direction": "long",
@@ -74,7 +16,7 @@
    "risk_usd": 19.3,
    "notional": 2027.12,
    "entry_ts": 1797215473,
-   "checked": 1797226283,
+   "checked": 1797226861,
    "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment XRP +0,40 (22 zpráv za 24 h); trend: cena 0,7863 $ nad 50h průměrem 0,7861 $; RSI 14: 50",
    "quality": 70,
    "trend_ok": true,
@@ -132,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 958.14,
    "entry_ts": 1797215473,
-   "checked": 1797226283,
+   "checked": 1797226861,
    "reason": "„XRP, Monero and Dogecoin rebound but three headwinds weigh on gains - 디지털투데이“; sentiment DOGE +0,37 (6 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0482 $; RSI 14: 56",
    "quality": 65,
    "trend_ok": true,
    "suggestion_id": "199",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.41,
-   "last_price": 0.04815,
+   "unrealized": -3.8,
+   "last_price": 0.04808,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -190,15 +132,15 @@
    "risk_usd": 19.3,
    "notional": 1808.83,
    "entry_ts": 1797220258,
-   "checked": 1797226283,
+   "checked": 1797226861,
    "reason": "„XRP, Monero and Dogecoin rebound but three headwinds weigh on gains - 디지털투데이“; sentiment DOGE +0,36 (7 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0482 $; RSI 14: 56",
    "quality": 69,
    "trend_ok": true,
    "suggestion_id": "201",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.31,
-   "last_price": 0.04815,
+   "unrealized": -6.94,
+   "last_price": 0.04808,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -12094,6 +12036,70 @@
    "gross_pnl": -34.78,
    "pnl": -38.6,
    "r": -1.0
+  },
+  {
+   "id": 179,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 40.07,
+   "sl": 39.58607606344572,
+   "sl_initial": 39.58607606344572,
+   "tp1": 40.79588590483143,
+   "tp2": 41.037847873108575,
+   "tp": 41.037847873108575,
+   "qty": 35.76450103476365,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1433.08,
+   "entry_ts": 1797207659,
+   "checked": 1797226283,
+   "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "188",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 39.63,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders Union",
+   "fees": 1.42443,
+   "slippage": 0.569772,
+   "funding": 0.0,
+   "funding_ts": 1797207659,
+   "trailing": false,
+   "atr": 0.32261595770285706,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem",
+   "exit": 39.58607606344572,
+   "exit_ts": 1797226380,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.31,
+   "pnl": -19.3,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -13307,14 +13313,14 @@
   ],
   [
    1797226283,
-   1600.64
+   1594.06
   ]
  ],
  "next_id": 192,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797225663,
-  1677.38
+  1797226861,
+  1594.06
  ]
 }

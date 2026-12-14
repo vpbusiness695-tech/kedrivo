@@ -1,41 +1,5 @@
 {
  "articles": {
-  "c4be1165f9b942d5": {
-   "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-   "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
-   "published": 1797054000,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797054056,
-   "id": "c4be1165f9b942d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4eac23cf0ce0d898": {
-   "title": "BlockDAG Price Prediction: Can BDAG Reach $0.000030 in Q1 2027? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXJzV0I2VU5GbUNuZzU0cS1QSjNyN2FQSWtkdDVMV0dOWWpDai1vNHZxV0FxZHdRZk93VVFYTkFPeTdyTWNzOHQ1UTcxRGluNFZCMHNoaUNGVjltQlVoX3NDZ01QbEpiNHE2SHFRNldQUGRFYk5SQzJta3V5VjZ4ZQ?oc=5",
-   "summary": "BlockDAG Price Prediction: Can BDAG Reach $0.000030 in Q1 2027? CoinGabbar",
-   "published": 1797054000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797054654,
-   "id": "4eac23cf0ce0d898",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "209917a6019f5aa8": {
    "title": "US Spot Ethereum ETFs See $3 Million in Net Outflows - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wNkkybkxlb0Ewd1R5Y0VzV1lvWVdiVzAzTmFwM3cxSnZQd3BkNlUtZ2ViMDl2dWFuWnZVM1JtTnNzWXc3cXBuN3hRMGdSTWphNlJLYw?oc=5",
@@ -453,25 +417,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8247ee58e184e8c8": {
-   "title": "1 XRP to ANT - Ripple to Anthropic - Backpack Securities Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1V5MzNOZTYwUUJaQ2s1dTR4YXY3RkxjZDJncUp3dmNLUmtkeEFmbW9WV0NPbnR3N2xhRTF5anM1bTJRZ0dqS3UtNjlVZ2tOeGE2TUt0dkFTbFNPeHF6bnVYT2l5Zm9adXhDSHhnNk5GR0ZqU19xUnhtejVRV180MjNR?oc=5",
-   "summary": "1 XRP to ANT - Ripple to Anthropic - Backpack Securities Live Exchange Rate Bleap",
-   "published": 1797053490,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797058887,
-   "id": "8247ee58e184e8c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "5085b1eccd0f3b47": {
    "title": "Cardano Founder Hoskinson Says He Will Disclose Stakes in Ecosystem Firms, Denies Conflict of Interest - bloomingbit",
@@ -4169,23 +4114,6 @@
    "kind": "trhy",
    "first_seen": 1797073294,
    "id": "5334d0aab8b8ed22",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a1ef4ec16cd65af": {
-   "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-   "summary": "Today’s Refinance Mortgage Rates | Rates Chart NerdWallet",
-   "published": 1797053780,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797073294,
-   "id": "0a1ef4ec16cd65af",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -32342,7 +32270,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1555d8e2b23f1cc8": {
    "title": "No Time To Comply: Crypto’s Licence To Evade? - Legal 500",
@@ -32474,7 +32402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4f38ff40445f55d4": {
    "title": "1 KRILLION to SOL - One In A Krillion to Solana Live Exchange Rate - Bleap",
@@ -32702,7 +32630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "606c4ec0893c26e4": {
    "title": "Cardano Foundation Research on Paying DReps Lands at FC 2027 as ADA Lags Bitcoin - CryptoDaily",
@@ -34186,7 +34114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "3594dbd1513660e5": {
    "title": "Ethereum staking exit queue reaches $2.2 billion - Traders Union",
@@ -35569,7 +35497,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0bd788010cfc0d69": {
    "title": "1 BNB to ZEUS - Binance Coin to Zeus Live Exchange Rate - Bleap",
@@ -36272,7 +36200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "912a77688ee58bd5": {
    "title": "1 ADAPT to ETH - Adapt WSOP to Ethereum Live Exchange Rate - Bleap",
@@ -39950,7 +39878,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "55a9212bb8463fda": {
    "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",
@@ -45418,7 +45346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0534fa0d8b3eb5f3": {
    "title": "ETH price range on Dec 13, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -47300,7 +47228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b5f8240ab6787532": {
    "title": "1 ETH to SOON - Ethereum to SOON Token Live Exchange Rate - Bleap",
@@ -48182,7 +48110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "170a2ce52d5098db": {
    "title": "DBS, OCBC and UOB shares to face test amid Fed rate hike, deposit competition | The Straits Times - newspaper - Magzter",
@@ -48360,7 +48288,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9e504a63367eb84c": {
    "title": "KBIPA Urges Lawmakers to Drop Bank Majority Rule, Exchange Stake Cap in Won Stablecoin Bill - bloomingbit",
@@ -48472,7 +48400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ca0f5ba9a740c6b0": {
    "title": "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns - CoinDesk",
@@ -48671,6 +48599,270 @@
    "words": [
     "hawkish"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8934fbadb9f4f6f8": {
+   "title": "Bhutan’s Bitcoin Holdings Fall to 500 from 13,000 Peak - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nN0JFQnZFTHZCZVpLXzVSYWFyQnhHa01wODBGc21QX2JWUzNVZ2FsNS1vT21zVGJaem1lOEswUFF1d3k0OE9nd2V0cDlmV0ZzS21mYWZScTk?oc=5",
+   "summary": "Bhutan’s Bitcoin Holdings Fall to 500 from 13,000 Peak Cryptonews.net",
+   "published": 1797226645,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "8934fbadb9f4f6f8",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79bd911809f62847": {
+   "title": "Bitcoin block 980,072 logs 11,423 transactions, second-highest ever - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVQwV2ZlQVFJdzBvczB4dEhmVEh3MXJGbTNSamF0cnBnVkk3REV6TnFGMnNjTVlTcV9iZDlZclpsaFBLNDNTUE9ON3pyWEZIM0xRbnM0eHZKQXI1QnVXcUFiVUxITEtTdGYxSGh2QzZwck14VW5nRDU1SWNveGhxVEpR?oc=5",
+   "summary": "Bitcoin block 980,072 logs 11,423 transactions, second-highest ever Crypto Briefing",
+   "published": 1797224659,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "79bd911809f62847",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2a12a1892faceabf": {
+   "title": "Bitcoin Holders Move $30 Billion in a Week as Quantum Threat Spurs Wallet Shift - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iRFFYYTlyQ0JQaE5VVmRWWHBnRWk2WTJISWVxM3JMQzVCWmwzZXNBZEU5U0xkWnF0RXNsRzFTbVVSazJ5M2dvWVc2UzVoQlNKMUhuVw?oc=5",
+   "summary": "Bitcoin Holders Move $30 Billion in a Week as Quantum Threat Spurs Wallet Shift bloomingbit",
+   "published": 1797226597,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "2a12a1892faceabf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "669e1a96c1fce2fe": {
+   "title": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNa2p4SGdMeUNINF9ybGhGX0VZekNaZFNxczN3a0Y4N1VMYmdTZFF3SUtJcVlLU3NObmFpMDNzYTVxT0RUbzVBcUZwSk9IUE1NdUZOY2RmaVJqUlpaYkZFQkt4cmhRMll6aDM0UnZuUTIyNVIzNUJoUnpnSnRDUGozQ05WbVJBUmNUTG5rV2lGSU9NejBiTEV6a3pKaTJMcnVTaFZ4V1FqeG8tbGt3SzVWbWNsT1N2NWJEVXNHNlF2aUlxeEUydU04a2RjYnhCODE4dGRrYXR5WUVxUFZUWDVuNFpoQWJzcHppbUdtMkUtc05lSFdIVmc3YWtoVHhFSjVUY3l1aGI5a1hfb1VvQ09NN0VaRXJlR3l5VWg0?oc=5",
+   "summary": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His Blockchain Investment Thesis TradingView",
+   "published": 1797222420,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "669e1a96c1fce2fe",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0569ddf2d5488d5c": {
+   "title": "1 ETH to BARIC - Ethereum to Za Barič Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45Nm1kdDlDWVpxZEI0azhXUVNhYVVWdE1Lc2NkeFpUdHA2OHNFU091LXdnd1JIZFd3eHprLXNmemFMV2tsV1U0LUF0UW1vY0dUbzdSZ2d0bG4wbm9D?oc=5",
+   "summary": "1 ETH to BARIC - Ethereum to Za Barič Live Exchange Rate Bleap",
+   "published": 1797220382,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "0569ddf2d5488d5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "8bb4fe0921ca34d2": {
+   "title": "Bitcoin Safe From Hacks? Crypto Rover Cyberattack Claims Fact-Checked - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTHkwMTVyeW84TTU5cURJbHViVERPOU4xN0ZnWVFaVHlLSHIyS2JWRE0tQjMyMnp3VkVSSGp2QlNGYXE2U3pVbmpnV1l4V1JHQ0htVUE4SjBQVnN6RmlxTWI0RHNsN3N2VFJ3aEZpd1dLR2ZPNG1ocUxSekEzX1RDSW1kOA?oc=5",
+   "summary": "Bitcoin Safe From Hacks? Crypto Rover Cyberattack Claims Fact-Checked CoinGabbar",
+   "published": 1797224760,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "8bb4fe0921ca34d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c739bbbefafb8846": {
+   "title": "Where Could BDAG Trade After the BlockDAG Launch Countdown Ends? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RaUVnV1VvSThROEtvVzdIWWVndEtQaDBnZmJTS3lBYjB0N3NYbi04Y25uM0JsUGk4c1pjZndPQk1oLWo4OHA0d2JQYkZ1UGhpOXU4UndHV3hSMUR3VHFLcElKcFhrTzNSdi1JNzhqSGs3eEdWTlFUNkZn?oc=5",
+   "summary": "Where Could BDAG Trade After the BlockDAG Launch Countdown Ends? CoinGabbar",
+   "published": 1797225300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "c739bbbefafb8846",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b43021213182068b": {
+   "title": "Abstract Chain Shutdown Due Dec 15: Move Your Funds Now - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2tIbDJBWEVOdzR1SzM2ODdIbTJGbTFsS09DdHVFczBQMXA2SkMyTGhnM1U5NXBZWlFmREtBMXluNUhGTkszblk0THhvcGZYU25GQnBxa21pdFhUZEZtN0RLUjExZjBzZ0pPMUNpaXI3bGxJVmdmUEdGVDd4YkVpdEhTZHF3Sm42RHdVUg?oc=5",
+   "summary": "Abstract Chain Shutdown Due Dec 15: Move Your Funds Now CoinGabbar",
+   "published": 1797225900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "b43021213182068b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8064011c661fa92d": {
+   "title": "Where is Cardano heading after a 10-week losing streak? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMzZfM29GallJcEowWmpnYm4yZGpZYTFRSFpXWmExUlVDQ00tOFlNRFBnYk9jM01zTUdLai1SajhVejNSLVpSUzYzdlBWenFud3V3VXZCT0syaGZmZENKRlhFb3lubllrX3huRHhKQXBSbVNCbWdOQnNKVkRMaGFVcHlONUJNZEd4cHh1RFRVWmFrSjJlTmlOWXh4V2NCZEhuQlZtTDRKT0FQQmFRUEQzaGVVdUpUaGF2bGlQRmlRZTJWRUFJT3FacmdNZmpIMjlDbmZYYWdDODZFdU81eW5ZQzBhZGN0dTlzU05iRWJMV2NmWkNWVXExQ3FnUmNwdm1j?oc=5",
+   "summary": "Where is Cardano heading after a 10-week losing streak? FXStreet",
+   "published": 1797224451,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "8064011c661fa92d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "308b9570fc9f9747": {
+   "title": "Cardano’s ADA was near $0.125 after 10 weekly d... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd292dUs3UlVpNWxvbUpwS0RKUzFEV1hqbFlHcVpwRDdxeFc2Q2FVRVdzN0FQOFhJUHF1dTF3N1NmLVRRbk1aTV9kU3FKXzlmbVlhbTN0MEJEMjZWNG9TRHpndWpXT3dSSG4zenNxU3pmWE53bDZUQ3BjSUZ3VVJMVXRrUG5KRG9MQnMw?oc=5",
+   "summary": "Cardano’s ADA was near $0.125 after 10 weekly d... Pluang",
+   "published": 1797226723,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "308b9570fc9f9747",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "464b8b3453e25b81": {
+   "title": "Strategy Spent More Than Five Times as Much on Buybacks as on Bitcoin - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnBreUZsN2FwWXU0cDdpelZIa1YweEgzYmY4OVk4SUMtVnZxZG1uaG1GdGZ4SHZ6SjR1Z3BycnhMVm01WHhuaWdpWDBnZENLNHVaeWFHZFR4VC1BeU5HNk5kNU5Wd0NmYmduelRHQ3lOVVVYR0hDUUdiS3QyWUp5Z1lzUXZyVV9JNnRpQTB5dHZaM3dIb01SSjdFNGw2T09hNDNoa1pJTnl0NmVQ?oc=5",
+   "summary": "Strategy Spent More Than Five Times as Much on Buybacks as on Bitcoin Koin Bülteni",
+   "published": 1797191778,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797226861,
+   "id": "464b8b3453e25b81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b03e77794ac3900": {
+   "title": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUFNkRWo4V2luT1JOYlJ4MV9DeEZxUGFnb1ktRVdNU0t1ODFJRVp5NlBvZkJNUGhJT0FaN3J0VVEtdW54aEVRMklpM25RblZkdVJSMGtHcHdKMzZXa3hpTW9XbzVIRUtJbUJEaWVLelVtcks4NGo5UDh4MnhZNGVraVZwZ21DT2pJdkJrRktnUFQ5TldqblpaREZvQy1XLUFINkNqOF8ybTV1LVBTQ1QwTzVibUd0b3BDTlhiN2VGLUN2bUIwazdVaXZMVWhReW9sYlQzWkpWbFh4NUpUZVhBZEtDcUVXdkdtRDFuNm9fNnF0d1Vm?oc=5",
+   "summary": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands The Globe and Mail",
+   "published": 1797226101,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797226861,
+   "id": "7b03e77794ac3900",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "61e215ad8457338a": {
+   "title": "Indonesian Rupiah weakens as hawkish Fed rate bets bolster US Dollar - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWtaU1huRXVCbWhOMkJiVWxZRDVtYmtuTEVSUlFJdmZBTHMxcjhlZnktZWpYNU55ZXV5T1hCZUlNSUVZR3A3V2JpYzJSRjItTll4dndkUkJ6cnoybEk3aURzVWRyNjI4UUR3TlBHRkZBZWZJc083WTJ6SjJWaTMzYTZCc04tMWFybm9FU3NXUlBLZTZOU2pYMG5rSnpQZFdtYmRCNVVWVUtsQU1LUjBRdA?oc=5",
+   "summary": "Indonesian Rupiah weakens as hawkish Fed rate bets bolster US Dollar FXStreet",
+   "published": 1797225477,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797226861,
+   "id": "61e215ad8457338a",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2722f8827850933f": {
+   "title": "RBI vs US Fed: How independent is India's interest rate policy? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanl4UUhxaDg3eFAyMnh5TGgtMmNscjR2eXZMZWhDcEZicFpCZl9rc0pSRk5uRG5CbmdUUFM3ZXcybVR3Z3o4d2o3ZDFFT2NwcHhtNnBXWnVEVE1HNXJjZ3ZPMGNUQ003Nm9udHk5eEZ6QjB4aTk0VlZiTktwYWZ4d0xCdGJwMnFlMC1vMDhYOUV3eTdla0gwYnhXd3RGVHllejBzMmd1bmZ2ZDRnN0cwdWVvZE1TNW44ek1OSjRNSDVfUQ?oc=5",
+   "summary": "RBI vs US Fed: How independent is India's interest rate policy? TradingView",
+   "published": 1797225060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797226861,
+   "id": "2722f8827850933f",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
