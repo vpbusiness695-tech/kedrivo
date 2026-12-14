@@ -1,27 +1,5 @@
 {
  "articles": {
-  "193c49c0de10a7df": {
-   "title": "XRP Is Down 58% in 2026: Can a Santa Rally Actually Save It? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zZWhxRHdZLXVTQWRRZG8xNFJpYThfSFBxNW5zLS1yUzhKQ0w3aGc0TFpydkVuVFJ0Nl90b3RpTWxuRm02clZubmFEMWplZGkwM1Q0S0VwaHA4X1k?oc=5",
-   "summary": "XRP Is Down 58% in 2026: Can a Santa Rally Actually Save It? Cryptonews.net",
-   "published": 1797049215,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797049265,
-   "id": "193c49c0de10a7df",
-   "score": 0.678,
-   "words": [
-    "down",
-    "rally"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ad6143f250020558": {
    "title": "Hylo Identifies Hacker Wallet, Estimates Net Profit at $5.19 Million - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wTHNncUdEU0M1N2o2M200REVQcXEyNi0wTWU3UWpQY2UwMkZfUmY5UjI2M3hOVjhsXzdNUjJLTDFoYnVXeGZJczNNVjdmeGhXSnZBdw?oc=5",
@@ -152,25 +130,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1c8abd59d2b2a213": {
-   "title": "ETH price range on Dec 12, 2026 at 12am EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1o4REVlUnJMLUFmSmJQRE11MFloZGdRUWJMdlRsVG5fS2U3eHh4dnZpN0ZCVGRhd0xickhBcnpQWk1EUlEwai1mekFyWlFQcExxVXV5NGpneGh1Mk5TZEVFeHZiT2JrckVIUTU5S1Y0QTRhREFPU3YtRVBIbkxVVHMxVzNpcDhlMEVlLWMweVRpUS1kSmJZeURGMWlzZ1JjVzRfZE16aDRRZ29pRDhoWDdGN0ZCZXM?oc=5",
-   "summary": "ETH price range on Dec 12, 2026 at 12am EST Prediction Market Robinhood",
-   "published": 1797048691,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797053478,
-   "id": "1c8abd59d2b2a213",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 25
   },
   "315bb003619373df": {
    "title": "How The Fed's Rate Hike Could Affect Wallets In California - Patch",
@@ -405,23 +364,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6e6845094b86708a": {
-   "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtVFdMLUdwNzRkZ1JNNnREXy1xc0hVU1dfa1dCM0JmWjJUS0dNVkE3WURGbWk5ak52RnhIdjgwMGNXWlJHUXI0Q3BndWc3WU5VNHpHQWlDNFBqREc4WHNRZUVqVzVCUkc3SVItSUExSUNkZVdXNHlF?oc=5",
-   "summary": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act CryptoRank",
-   "published": 1797049010,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797056461,
-   "id": "6e6845094b86708a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b4d0d65289aa7583": {
    "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027. - The Motley Fool",
@@ -1682,23 +1624,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "7542e11e710d8f65": {
-   "title": "MOONDOG Price Today, Historical Data & Market Cap - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnVTg3RHVsWEFDMUwxLTltVWE4a3pBbGVMcVRDVGdESnBVelNwQUlBOE52VTBrNWpVTDNucjJLVGlGQnI1LWZIWm1Ka3puTV8yS2pxN0V5U2ItZUVVWXFkbDFNTlpZZEpDLTZBRXdTQ3RobHRyaGUw?oc=5",
-   "summary": "MOONDOG Price Today, Historical Data & Market Cap Bleap",
-   "published": 1797049200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797063062,
-   "id": "7542e11e710d8f65",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "33db46d083f44021": {
    "title": "IOG pledges to disclose its Cardano ecosystem i... - Pluang",
@@ -8740,25 +8665,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 11
-  },
-  "3e2f0700c0578b13": {
-   "title": "Solana price on 11 Dec at 11:20 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VSHRBSlF3b090cFR0TjhBOHlQX25ETU1SOXNPM2tOOXRBRGNZdGxMWDdtRXRtaHo2RUpqdXl2RU1zYVZVZkc0NDB3ZXVrSG5pTUgzV2tIUGwwN1hmS0JRTF9YZDgzSjhuVzJsbGx0d2Y1UkJN?oc=5",
-   "summary": "Solana price on 11 Dec at 11:20 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1797049200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797088262,
-   "id": "3e2f0700c0578b13",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
   },
   "f0bbfbdf886c05e9": {
    "title": "Solana Price Update: Bearish Pressure Holds - The Cryptonomist",
@@ -37564,7 +37470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e184b741cc63487d": {
    "title": "Will XRP Become a Privacy Coin After the XRP Ledger’s Next Upgrade? - 24/7 Wall St.",
@@ -42413,7 +42319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5ff56327db93dc12": {
    "title": "Bitcoin Price Could Hit $30Ks — Anthony Scaramucci - CoinMarketCap",
@@ -43158,7 +43064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "70b96131119d7b51": {
    "title": "Phantom vs MetaMask | Blockworks Intel - Blockworks",
@@ -43230,7 +43136,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "75e1e7c131a41b9b": {
    "title": "Bitcoin Whale Moves $28M in BTC for the First Time in 15 Years - CryptoRank",
@@ -43860,7 +43766,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "80d57a5bdc89aa49": {
    "title": "Michael Saylor Hints at New Bitcoin Buy: 'Dots Don't Panic' - CoinMarketCap",
@@ -44471,7 +44377,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9fe22e202d8d2980": {
    "title": "Euro gains ground on ECB rate hike odds - FXStreet",
@@ -44510,7 +44416,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c18b77dc82d5c469": {
    "title": "1 T37 to ETH - Tiger Kumar to Ethereum Live Exchange Rate - Bleap",
@@ -45345,7 +45251,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9a8b624de1995f2a": {
    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -45999,7 +45905,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0cf41c3592122e9b": {
    "title": "Alibaba’s HappyWan Tops Six AI Video Benchmarks",
@@ -46130,7 +46036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4d6c51ba25833c6e": {
    "title": "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves - Bitcoin News",
@@ -47432,7 +47338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d2372daf3156bed8": {
    "title": "Bitcoin’s Million-Block Countdown Begins With the 2028 Halving in Sight - Cryptonews.net",
@@ -47682,6 +47588,255 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c00af9c85271edd": {
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2UWpnNHhWWkh2UHNHZlg0TEFvRXlteUgtR3lmU3NablJGSnJIX0J0QjRqemkxejVwT00tNDRHNVF3c19NUWwyLWxERTgyTkpsRmRlY1ZRM3g?oc=5",
+   "summary": "Bitcoin snaps 9-week losing streak with nearly 3% gain Cryptonews.net",
+   "published": 1797221860,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "4c00af9c85271edd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "42a9217f8cabb67d": {
+   "title": "Bitcoin’s Christmas Options Expiry Holds $9.84 Billion and a $64,000 Max Pain - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sZVZyeGkwVFBRTzRycDBWUmlYV1gxQzk4M1dDa1VQQjUtMTVENnZGMTBkYjNUVjVDbG14NE1iM3AxOHkyeEQ0aGtQSWtqNXUxMkhMYTNmRnY?oc=5",
+   "summary": "Bitcoin’s Christmas Options Expiry Holds $9.84 Billion and a $64,000 Max Pain Cryptonews.net",
+   "published": 1797221845,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "42a9217f8cabb67d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bdd57787feef08a2": {
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week - LCX Exchange",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXJ6LVJSbk9aWXJDUklERG1JVU5aM0ROU205T2ZmeFpZU3JBcWRJVHl2aUlobTNWaHhNQVJuTUMyUWVlbUo0VHl6LTE5LW9NZm55NnFKV3dzc1hOLUpZdTVvOFVJQ1hGckMxTFlVVngwZ25LZjZEY0g1aTNaeG5PUEtLb1NmNlNDc1ltdTZibEZhOEFpSEQ0dlVDVnlnNEl3WVc0?oc=5",
+   "summary": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week LCX Exchange",
+   "published": 1797219204,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "bdd57787feef08a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f546b825e2d26b89": {
+   "title": "How Could Transferring Funds Potentially Leak Private Keys and Lead to Bitcoin Being Stolen From Ledger? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOUFyNFQzcHJEY3hHRzlOanlrN3JVV0pkUEw4WjhZSmgzNWVLSlZGWHNxZnB2T05JSlhqVG1qd3NBZlRDd0lqZXoyenFXOEsxbEJGcjZNOWZYREFGVXZ3bTltVU1sdWl0ZW1DbVVVNXhFeXZCLUxMdTFTN2lsU1c5MTI0dEZ5UDNrUlJPTE5yMmVkN0xmbm1udmowNThLYWFPTlJHdGxhU05ZTWdib2lZZw?oc=5",
+   "summary": "How Could Transferring Funds Potentially Leak Private Keys and Lead to Bitcoin Being Stolen From Ledger? Moomoo",
+   "published": 1797213391,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "f546b825e2d26b89",
+   "score": -0.929,
+   "words": [
+    "stolen"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b3aac8d08c1a821": {
+   "title": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVdm5VWjFVU3d5UEFla2RwaW1iLWNIUU5oZVJqbkMtZWd0RVQxWktMSWdKakdrakY1b3ZRRS1RQklBSU5sNjdobWhXZWJlemliV1EwcQ?oc=5",
+   "summary": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow bloomingbit",
+   "published": 1797221469,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "0b3aac8d08c1a821",
+   "score": 0.0,
+   "words": [
+    "inflow",
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04d6564afbd793e7": {
+   "title": "Qiao Wang Buys Ethereum (ETH) After 5 Years, Eyes $8,888 Exit - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4cDVTcC1GdHVVN05HVTRxaU1kSjJhT3BIOURrVFVYWkxyazhWUmVzQjl5SDhOZEd5YkZieUxiZmoxTXZnNHFvdUxTRTREWWQwRGMzZkF2dkotUQ?oc=5",
+   "summary": "Qiao Wang Buys Ethereum (ETH) After 5 Years, Eyes $8,888 Exit Cryptonews.net",
+   "published": 1797206760,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "04d6564afbd793e7",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb2351a0669f91df": {
+   "title": "SanDisk patent names XRP alongside Bitcoin and Ethereum - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaFRrZFhtb0wtNDR0YTJqb0RfNjQtVEZKbEZoLUsxUS1Da1RybGQ4YjVKXzJhNFM5bUNGUWhIT2o5THBaSnlESW1xU19qbi1JR1BZQ0F3UDZYVGh3WENhSHpJR0RXUEkwMzVMMW9IYTBCODFqQWlOM2JTZ2t4c3d6cjJaQlNEd0hSSUZOMTc1UVZQc1JDTlZ1bkRZSTBfOVkwa1BV?oc=5",
+   "summary": "SanDisk patent names XRP alongside Bitcoin and Ethereum 디지털투데이",
+   "published": 1797210785,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "eb2351a0669f91df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3db06274ea001cb3": {
+   "title": "Flare blockchain platform CEO says XRP top priority, bitcoin next - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeW95dkVvZVFEWmVRVDlWRS1aWkhNR1dPUzAyMnlWeFZ1NUFVTU5VcWY5ZXF2bUZ5QkdiVFBCMmUwNWVXTjlYbXNOa21Ebkw2eXhzUHNJSEh4d0FMUEtwZWFXZkhKRWJFNjRsbTl6WW1lbmpxaUhqZDdRVEppVU96Z25IU2JVRUtJYVZiYURmcGpvdjVuajg1YUI0YUhjc1QxeUtwVEZHRW95TW5oSFZr?oc=5",
+   "summary": "Flare blockchain platform CEO says XRP top priority, bitcoin next 디지털투데이",
+   "published": 1797210712,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797222059,
+   "id": "3db06274ea001cb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc88a29438d1188b": {
+   "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmFyZ1BiVkR6eVQzUGVVWURqZGJGZW9TenplUXFTQWRaSi1IemhoWHZQVktQenpPVzFsRms4TnpoRlBXX0FDZm9HNFBqZDkyaDIwaS1jTXBpSEVTU3VBazJoaFJqcjVCNVBYb296bnVjZmJlRFJYUkp0NG9yekxMLW4wVm84WWZQblk1VkdVTlRMNllWLU1vVUVWQ1BnTVFEajdZdlREVHBwMmlYaHRBQjVnNDJycmdWa0VuVkJSSHVKeEJnYWxETUVmUEhCTFh2dGpKR01rNXF4bmEzM0N0ZHFPcWJUdw?oc=5",
+   "summary": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now. The Motley Fool",
+   "published": 1797221580,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797222059,
+   "id": "cc88a29438d1188b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6d932dc6fbcd295": {
+   "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzFlTlhqejFNdldNejhKSjdMWnIwZnY5TUpqZUV6NWs5M2xENXZxNTQ5bjR5SWljRkk2VWlxd3c2U0F6NWwycE5RWUtZdlQ5Wi03WFNISlhJX3RheHFwOTNtUkpPQkNWbXJpal9UVzUtRGN0cWx1ZjJfYXJqVnZGcHlSZl9Da3VmVHVKdm52SFh3VXJzMUdfYmNqVUxOWmNTNnpqdW5vTFVvYjFyOGZFdzUtWGtiU0VlRVE?oc=5",
+   "summary": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report FXEmpire",
+   "published": 1797221648,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797222059,
+   "id": "d6d932dc6fbcd295",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9c2af895910dc0c": {
+   "title": "Gold holds steady with inflation data in focus - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+   "summary": "Gold holds steady with inflation data in focus Reuters",
+   "published": 1797212343,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797222059,
+   "id": "a9c2af895910dc0c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "401a8916aa25d91e": {
+   "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZURobGxndG5mTTBxTGRhSHNGSHFhVTBfcFVZSUFKZEU5TWtPRkt2TlFmRmk2bnQwVV81VVVOM2gxQm9MLWozcHBPdWFKQVktMG5iMVd5Y2J3eGdfc09uM3l4WkJNNWhIQ2RxNENrcW1Kak05WTh6X2dnenhvTXdiWnh5S245QVFqT3lkOVU3R3JaZHRFUXFseTBmNHBWelRZYm1UM0laNmplX1IyZFJvaHVJX1pxZnFwRkZTNUJ4dk9qOVpsR0FTRWlPSFhTNUpacDY0bkg0RdIB3AFBVV95cUxQWGNMd3BROGg1X19rT1FiMmkyNkVManZrSWl4dW9ReEZjdDNDOXJHd3dtVWtCbmhDdFFXNENHTGljVmtuUWhXLU5xRDZQQTctaGJPR1gxdTFOWUlkWF9tUm40aHdhLU8ya3lxMnlvRE9JWTJ0RlotYk5ZRkFEamh4b0hVWV81dngzQmZfVU9MR3doRldxOHBxWXdpUlJ5MzdBWFhQMW1xNEZGVlJveXpFb2dfdjVYd3gtYng3REdGQUVBYklva3lSZVlKcHhUUm1NVUVnTm0xTDM3SXhP?oc=5",
+   "summary": "Gold rebounds from one-week low, Fed rate outlook in spotlight The Economic Times",
+   "published": 1797214000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797222059,
+   "id": "401a8916aa25d91e",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "1b52f193ece28d63": {
+   "title": "Fed Raises Rates High US Inflation Worries Markets - ActionForex",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2h2eDZ4aTVlUERXT3c2b3FBM1llZHJaQU5TOWhQTG5OZUh5UkxDUDRtQm96dnQ3SDIySkpyOTEzdk5aekx2MTVqX3dKS2ZEMk1NQmEyU0NKZmRhSUdTeEJ0TzJNMXZYbWlCWHAzM1l2MmVDTW1NR0R3aWhFbkhXZU5KdW5ZYW13RWJ6RnZCMXZXaVNpaGtZTEJwTGEwUE1YT29oMUhLSGlLcWxralEtaDdrTFVnanFHdWc?oc=5",
+   "summary": "Fed Raises Rates High US Inflation Worries Markets ActionForex",
+   "published": 1797212080,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797222059,
+   "id": "1b52f193ece28d63",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
