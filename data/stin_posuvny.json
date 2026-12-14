@@ -1,66 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 127,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 46555,
-   "sl": 45472.56761620608,
-   "sl_initial": 46977.56761620608,
-   "tp1": 45921.14857569089,
-   "tp2": 45709.864767587846,
-   "tp": 45709.864767587846,
-   "qty": 0.08303738558506203,
-   "qty_open": 0.041518692792531016,
-   "risk_usd": 40.53,
-   "notional": 3865.81,
-   "entry_ts": 1797271855,
-   "checked": 1797288653,
-   "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
-   "quality": 75,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 26.32,
-   "unrealized": 67.33,
-   "last_price": 45469.9,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak - The Block",
-   "fees": 2.886196,
-   "slippage": 1.154478,
-   "funding": 0.0,
-   "funding_ts": 1797271855,
-   "trailing": true,
-   "atr": 281.71174413738385,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 40.53,
-   "orig": "papir:70",
-   "tp1_ts": 1797287640,
-   "trail_best": 45050.0
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -7924,6 +7864,71 @@
    "gross_pnl": -18.45,
    "pnl": -20.26,
    "r": -1.0
+  },
+  {
+   "id": 127,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 46555,
+   "sl": 45472.56761620608,
+   "sl_initial": 46977.56761620608,
+   "tp1": 45921.14857569089,
+   "tp2": 45709.864767587846,
+   "tp": 45709.864767587846,
+   "qty": 0.08303738558506203,
+   "qty_open": 0.0,
+   "risk_usd": 40.53,
+   "notional": 3865.81,
+   "entry_ts": 1797271855,
+   "checked": 1797288653,
+   "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 26.32,
+   "unrealized": 0.0,
+   "last_price": 45469.9,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak - The Block",
+   "fees": 3.830177,
+   "slippage": 1.53207,
+   "funding": 0.0,
+   "funding_ts": 1797271855,
+   "trailing": true,
+   "atr": 281.71174413738385,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 40.53,
+   "orig": "papir:70",
+   "tp1_ts": 1797287640,
+   "trail_best": 45050.0,
+   "exit": 45472.56761620608,
+   "exit_ts": 1797288720,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 71.26,
+   "pnl": 65.9,
+   "r": 1.63
   }
  ],
  "equity": [
@@ -9174,6 +9179,10 @@
   [
    1797285060,
    2112.74
+  ],
+  [
+   1797289293,
+   2111.31
   ]
  ],
  "next_id": 129,

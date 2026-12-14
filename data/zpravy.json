@@ -1,27 +1,5 @@
 {
  "articles": {
-  "ccc48998c17292f8": {
-   "title": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb293X1VWODUwZ2picG5JallsMklRZEhhQ2xFZ3N4dDlIVDBlNEU1V3V1dHJFUWJzTnNhODJVcHBsZldNTWdDWkdpOUswT3hrRDdzYW4tdy0yTDYzYzZMSl8tck45QW14M3BfTGFkcjN6eV9HZFhtR1JHYlh5SlNESlpLNUdoWExqQnJfandiYmpvaHI5aTR3cEJENVZTQmVDOFFKclVmTHdkVGd1STFRbEt6YW5FYm51UmhuWHl1M3dxaVlLQmd2S0hfbGo2VWFDUmtrelBlWm9qMXJ0MGY1akxaSmpjcUIta3FHZVQwa2xOem1O?oc=5",
-   "summary": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? 24/7 Wall St.",
-   "published": 1797115860,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797116494,
-   "id": "ccc48998c17292f8",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ADA",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "039093bbac61fbcc": {
    "title": "XRP price at Dec 12, 2026 at 7pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORXI5RjllVEkwa0xsQUxPRWM3Ql9uMVZfaDQzenNWZzV3YkpUZmlhY09mOEV4aHk2RU84dVhQWi1lTDl2VzdCZW1CaHdWdEZsYUQtU0x0UXFYYnlhQzVUNUxmQmhKdWZKLTJ1ZE03V0p1VkpVS2VLbXNmRUhGalJnV1JDS3k1aWV0S2lBVS1NVDZSNlh2NURXRENELUZpaXplM1Vwd2FvYVo4WjJJTEE?oc=5",
@@ -175,45 +153,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "00dbc4595f4d1a40": {
-   "title": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOQ1ZzelpGeFN4N1FzNWtIOENvN2xqVGJEYXBUbTNXYUQ1OWcyZ1d3QmdfUFRSSl9XTTlmS0RFRl9BVXU5WGJZOTd6M3VaemVuSnNGMkF3cEtTTklJOVdhY1VNbkJiN2NsdFpjd3J6bGxwSHZFRVpmVG4zSlRSNUoyU0tLMjhMalB3MFp1bmgydXRIcjZTSUxDZFhBeXg5b2NlZUZHeWVTd0ZtYU1NSmhnZGM2STFycW1mVnlHSDJPdFd6ekhOUWdWU0lSSHZVTUdjdVlvc2NCS1JaMThBTElwOXFCUXBteDhDWWIzQWp0WTJfdEtISF94NTIyNFpMS3hzQU9qU0laaG0tMUM4WkRDNWtOUWF3S0ZjMmlTUDdvNGNGZE0?oc=5",
-   "summary": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? 24/7 Wall St.",
-   "published": 1797115860,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797120096,
-   "id": "00dbc4595f4d1a40",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ADA",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0a5aba8623d3ebd6": {
-   "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2ZYOHhCQ3lsQjNkd3JMY1JxUTZyVDc4bXFlVFF6R2M4d0xsS2hpU2lteE1mbDQxRl9ZVjFUcXNGSFNBSkw2cDNtckljaW5rT2k5N0MwMEoxVHZGZnRmLUVFbjVvUXVtRDhfN1Zyd0JKb2JGb0hRWWRQYnk0ZXlQVEU0cVB2WjhnMVNENG84V1ctUHM?oc=5",
-   "summary": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold? Yahoo Finance",
-   "published": 1797115880,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797120096,
-   "id": "0a5aba8623d3ebd6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "4dfbc9509fedbb0c": {
    "title": "Ethereum draft would limit finality votes to 6,144 top-staked validators - PrimeXBT",
@@ -25368,7 +25307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "144470e19b61462b": {
    "title": "Avalanche (AVAX) Ranks Fourth in BlackRock Onchain Value at $319M - Cryptonews.net",
@@ -61389,7 +61328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f1a1349074066c2b": {
    "title": "1 MIND to XRP - OpMind to Ripple Live Exchange Rate - Bleap",
@@ -61408,7 +61347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8cd2c2606a0e0873": {
    "title": "U.K. Crypto Exchanges May Retain Passport Scans After Bitcoin Withdrawals - www.tokenpost.com",
@@ -61671,6 +61610,278 @@
    "words": [
     "fraud"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c325be723374ba86": {
+   "title": "Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings",
+   "link": "https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/",
+   "summary": "The streamer said a person he described as a relative of an alleged Bitcoin coder asked him to withhold his proposed identification. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797288614,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "c325be723374ba86",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f37995bbd5036278": {
+   "title": "Oracle Says OpenAI’s Texas Stargate Campus Is Complete",
+   "link": "https://thedefiant.io/frontier/infrastructure/oracle-says-openai-s-texas-stargate-campus-is-complete",
+   "summary": "OpenAI was already running AI workloads at the Abilene site. Its 1.2-gigawatt grid connection measures power capacity, not how much computing power is online.",
+   "published": 1797289027,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "f37995bbd5036278",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "732eb8e8d9386048": {
+   "title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400",
+   "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
+   "summary": "Ether fell 5.6% in 24 hours on Coinbase, outpacing bitcoin’s 4.4% drop. Both stayed above their Dec. 5 lows.",
+   "published": 1797288660,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "732eb8e8d9386048",
+   "score": -0.537,
+   "words": [
+    "drop",
+    "falls"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3629c79350d7bed3": {
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "published": 1797280200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797289293,
+   "id": "3629c79350d7bed3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfca53b48c8b173d": {
+   "title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdndVdG1jdXJoSzl3OUo5M2d5Q0piT19vaFM2VG93UXhLUmRidjFWSmdxZXhld2lnUTVlWmNPLVZPc2JfNVJHc0Jod3ZFQkFUdktTdmw1QThkZ011OC1iY0xveUd0R3pQMlBZdWRHejJmeGpid0VQVjY1MWRYdHJLV1hfZ0tYdWFPdHQ3N0tOZHRJUQ?oc=5",
+   "summary": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400 The Defiant",
+   "published": 1797288712,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "bfca53b48c8b173d",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f39bbd28db930b7b": {
+   "title": "Why Is Ethereum Up Today? Rises 0.0% to $1,378.07 - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2lDeEVLS19iOG9MRldET2ZRWUVNX0l2SkFQc09XUUdKQlZEdnRGcFp1NHNvVmxsQkZaSG42YnNCM1ZDbEZBZjI4RWc3aVdhRmNOaWdVYkRCMTQ2eHZ4N3pqeWp1TFluX1A4V29qcWFYQWpLTHdPdFkyeHZGM29OZ0lkbk0wX2VJ?oc=5",
+   "summary": "Why Is Ethereum Up Today? Rises 0.0% to $1,378.07 Around Prague",
+   "published": 1797288688,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "f39bbd28db930b7b",
+   "score": 0.635,
+   "words": [
+    "rises",
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99c92ea68424963a": {
+   "title": "1 AGENT to ETH - Life Insurance Agent to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qbXJLNDE1Ymo2OUZlVzc2bElSOTVYQjdvUWM1V1JmVlA4bXlIQ3Zxc2NCbjBpQVB3UXc5VjE4cUs5cE5xYU9FaEZFa2VscUhlMFJqM0s1LU1sck9LMGszOUdHa3lydmNyWmYwanBKR0U?oc=5",
+   "summary": "1 AGENT to ETH - Life Insurance Agent to Ethereum Live Exchange Rate Bleap",
+   "published": 1797283810,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "99c92ea68424963a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e0431a1a4d629f41": {
+   "title": "1 MIND to BNB - OpMind to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42QmloeENacjNaT0YyemF6ZHRsLUExYTdQaWRhVUpieEhxYUlkQk9kX25aeExwLWhjZG9VU2JxMFdQTl9SNGo1cVNKMTV2Slg3dzdUOUprZGh6MEJkMEE?oc=5",
+   "summary": "1 MIND to BNB - OpMind to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797283846,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "e0431a1a4d629f41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "01f92f92a6292f1a": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUE1sbzlNWlRaM1l6RTN2UFMtOWtfVllpbndjLW9Md3djOG1JLVBWY2RucXowQTJId2hENHpBQzVuX0QwTlNDSkNTOS1XYXB0T3BSY2dLb0hBOWF6RXhKMlA2WUhPQUhSUzZSV2VFc1h5QlV5bUFmQ1g0bk5lc3ZJclptYnhIelhVQjhBb0dQMGFqem5ZQVNvTTYtc0tNNVFsNXUzRA?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1797263520,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797289293,
+   "id": "01f92f92a6292f1a",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "147099bc23423b2c": {
+   "title": "Why the UK Parliament stablecoin inquiry is good news for founders and the economy - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlVmQ1d4RUdjZzZET09tM1Fpa2g3TS11ZENxcGh5Y1dFT2JrMVg5RkZqZkoydXUtcXdCNFU3c1VfV1pGcjZ2UkFEeEJ0SDQ5ZnhvOGk1SEtNc1NqZnFiVjZwT0U4OXRZSkNkanFOaS04X3RFc29lQ0JZY3BvWE93YzVybE5iSXVTRER4YkRZazVZSV9nTHoyd3lZME92bXRFSmt3VXRyVkdIejc1U2Fr?oc=5",
+   "summary": "Why the UK Parliament stablecoin inquiry is good news for founders and the economy Startup Fortune",
+   "published": 1797288466,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797289293,
+   "id": "147099bc23423b2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7db65f74b787539": {
+   "title": "Nvidia Stock Down 35% in 2026, but Bill Ackman Still Isn’t Buying: ‘Doesn’t Fit’ - NVIDIA (NASDAQ:NVDA) - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGp2aE93RUt2SHJZVkc1OURyblU5N3VUZHJOdUZYdHJIdTZ1b1I1OXg2S2hxZV9lRFJKT0lIRFFFTVJOTlBGdmg4N3pyVl9UM2xxbzFROF9LdlFEbWltUGxacjh0X2FXbldOcWUxTFp3a3J2ZVRYUkZIUVlfZ2ZtbU15YWtCeUhjbjdBbFotdk1BeFBmU1dmTFdIM1d0QlZ5Wm1HYThFVzlRcDJYVHVscTVxNnNnemFpSW9uNEtDNlg?oc=5",
+   "summary": "Nvidia Stock Down 35% in 2026, but Bill Ackman Still Isn’t Buying: ‘Doesn’t Fit’ - NVIDIA (NASDAQ:NVDA) Benzinga",
+   "published": 1797288944,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797289293,
+   "id": "d7db65f74b787539",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a0c4a70f871ddfd": {
+   "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "summary": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop Forbes",
+   "published": 1797255960,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797289293,
+   "id": "5a0c4a70f871ddfd",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "acb909d26a1884fe": {
+   "title": "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next - Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalo0YTZkdlZYcFBDQXBpMDExWnM1akMwR2tJVkxGN2tjSEdIYjJkNk1teFc5Ymo4aUtOam5jRU85WE5zNThpT2ZrVXNwdHRoTzRwbzdPcmpvSW10SEZvc1JkZHZrd0I5ZjZIRzhPbm9SRXNXQzJrRmVOWjNteGNPZ0RmU1gwMDZrcEE?oc=5",
+   "summary": "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next Realtor.com",
+   "published": 1797285884,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797289293,
+   "id": "acb909d26a1884fe",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d673eb3294975cc": {
+   "title": "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXd2bmVIaVFCcEo1ZXpjOGNzdzBqaG1tWlVaWXBWcjhUSmVKb1VJZzBnZ201dGYwc0R6LXRmOUZnVnh2ZlRBcXN6QnlDeEpOT2lZSmsyYVl5Z29wdDZybjFaeGU0eWJWMlBNWFFnVktiaXppcUJXcGVqUmQwakxHX3BicEg2SGtYOEF1SDZneFY3Sk1JeTJlVjVCOFlKTlJSbEtacXhRVW95b1p6dlh2MTF5UdIBuAFBVV95cUxPLWVqSDhwQUZvelZ5X3ZwMTBvekxjM1MxVVQyWEVfTGVjbDF4d193RjJITXhRLVo1RVpteDVUekJ3VEdybVEzYWNnWXJGSm5aVFFNdU1PSHgya0ZYQUxEWTk2b0JVSHdWZldIYnZGV0t0S1c5eW9wSGhiWWZveU5NaGJFcVlYWHlULTR0eTVtNHZWUVotVzNENzRiRHlzNXd5SFg5ZXBveEFYNHZNbms3MENIcGE4TFY4?oc=5",
+   "summary": "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar Livemint",
+   "published": 1797285491,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797289293,
+   "id": "3d673eb3294975cc",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,

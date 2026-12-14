@@ -1,22 +1,22 @@
 {
  "sources": {
   "Google News: solana": {
-   "n": 7,
+   "n": 8,
    "avg_r": -1.0,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: litecoin": {
-   "n": 6,
-   "avg_r": 0.223,
+   "n": 9,
+   "avg_r": -0.003,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: bitcoin": {
-   "n": 13,
-   "avg_r": -0.024,
-   "target": 1.0,
-   "weight": 1.0
+   "n": 17,
+   "avg_r": 0.112,
+   "target": 1.056,
+   "weight": 1.056
   },
   "Google News: avalanche": {
    "n": 1,
@@ -31,14 +31,14 @@
    "weight": 1.0
   },
   "Google News: BNB": {
-   "n": 2,
-   "avg_r": 0.325,
+   "n": 3,
+   "avg_r": -0.117,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: XRP": {
-   "n": 4,
-   "avg_r": -0.36,
+   "n": 7,
+   "avg_r": -0.09,
    "target": 1.0,
    "weight": 1.0
   },
@@ -49,7 +49,7 @@
    "weight": 1.0
   },
   "Google News: chainlink": {
-   "n": 3,
+   "n": 4,
    "avg_r": -1.0,
    "target": 1.0,
    "weight": 1.0
@@ -61,11 +61,11 @@
    "weight": 1.0
   },
   "Google News: ethereum": {
-   "n": 6,
-   "avg_r": 0.392,
+   "n": 7,
+   "avg_r": 0.533,
    "target": 1.0,
    "weight": 1.0
   }
  },
- "day": "2026-12-14"
+ "day": "2026-12-15"
 }
