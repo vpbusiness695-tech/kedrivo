@@ -16,15 +16,15 @@
    "risk_usd": 9.83,
    "notional": 943.0,
    "entry_ts": 1797261066,
-   "checked": 1797271294,
+   "checked": 1797271855,
    "reason": "„Ethereum’s $2.1B Staking Exodus — Is Another Crypto Crash Brewing? - CCN.com“; sentiment ETH −0,18 (35 zpráv za 24 h); trend: cena 1 463 $ pod 50h průměrem 1 471 $; RSI 14: 49",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.38,
-   "unrealized": 14.28,
-   "last_price": 1435.6,
+   "unrealized": 13.38,
+   "last_price": 1438.4,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -59,6 +59,63 @@
    "orig": "papir:69",
    "tp1_ts": 1797266820,
    "trail_best": 1434.08
+  },
+  {
+   "id": 127,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 46555,
+   "sl": 46977.56761620608,
+   "sl_initial": 46977.56761620608,
+   "tp1": 45921.14857569089,
+   "tp2": 45709.864767587846,
+   "tp": 45709.864767587846,
+   "qty": 0.08303738558506203,
+   "qty_open": 0.08303738558506203,
+   "risk_usd": 40.53,
+   "notional": 3865.81,
+   "entry_ts": 1797271855,
+   "checked": 1797271855,
+   "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.71,
+   "last_price": 46555,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak - The Block",
+   "fees": 1.932903,
+   "slippage": 0.773161,
+   "funding": 0.0,
+   "funding_ts": 1797271855,
+   "trailing": true,
+   "atr": 281.71174413738385,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 40.53,
+   "orig": "papir:70"
   }
  ],
  "closed": [
@@ -9029,14 +9086,14 @@
   ],
   [
    1797268869,
-   2069.76
+   2066.15
   ]
  ],
- "next_id": 127,
+ "next_id": 128,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797271294,
-  2069.76
+  1797271855,
+  2066.15
  ]
 }

@@ -2,29 +2,29 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 65,
+   "id": 70,
    "coin": "BTC",
    "direction": "short",
-   "entry": 47325,
-   "sl": 47325,
-   "sl_initial": 47746.65064265764,
-   "tp1": 46692.524036013536,
-   "tp2": 46481.69871468472,
-   "tp": 46481.69871468472,
-   "qty": 0.07968647357973765,
-   "qty_open": 0.03984323678986883,
-   "risk_usd": 38.9,
-   "notional": 3771.16,
-   "entry_ts": 1797221468,
-   "checked": 1797271294,
-   "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
-   "quality": 82,
+   "entry": 46555,
+   "sl": 46977.56761620608,
+   "sl_initial": 46977.56761620608,
+   "tp1": 45921.14857569089,
+   "tp2": 45709.864767587846,
+   "tp": 45709.864767587846,
+   "qty": 0.08303738558506203,
+   "qty_open": 0.08303738558506203,
+   "risk_usd": 40.53,
+   "notional": 3865.81,
+   "entry_ts": 1797271855,
+   "checked": 1797271855,
+   "reason": "„'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million“; sentiment BTC −0,04 (143 zpráv za 24 h); trend: cena 46 555 $ pod 50h průměrem 47 331 $; RSI 14: 36",
+   "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 25.2,
-   "unrealized": 53.4,
-   "last_price": 46520.5,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.71,
+   "last_price": 46555,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -34,13 +34,13 @@
    "quality_factor": 1.0,
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
-   "fees": 2.815772,
-   "slippage": 1.126308,
-   "funding": -0.085694,
-   "funding_ts": 1797264000,
+   "news_title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak - The Block",
+   "fees": 1.932903,
+   "slippage": 0.773161,
+   "funding": 0.0,
+   "funding_ts": 1797271855,
    "trailing": false,
-   "atr": 281.10042843842695,
+   "atr": 281.71174413738385,
    "shadow_rules": {
     "A2": {
      "ok": true,
@@ -51,12 +51,11 @@
      "why": "na BTC se nevztahuje"
     },
     "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
     }
    },
-   "base_risk_usd": 38.9,
-   "tp1_ts": 1797253980
+   "base_risk_usd": 40.53
   }
  ],
  "closed": [
@@ -4204,6 +4203,69 @@
    "gross_pnl": 14.88,
    "pnl": 13.61,
    "r": 1.38
+  },
+  {
+   "id": 65,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 47325,
+   "sl": 47325,
+   "sl_initial": 47746.65064265764,
+   "tp1": 46692.524036013536,
+   "tp2": 46481.69871468472,
+   "tp": 46481.69871468472,
+   "qty": 0.07968647357973765,
+   "qty_open": 0.0,
+   "risk_usd": 38.9,
+   "notional": 3771.16,
+   "entry_ts": 1797221468,
+   "checked": 1797271294,
+   "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 25.2,
+   "unrealized": 0.0,
+   "last_price": 46520.5,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
+   "fees": 3.741763,
+   "slippage": 1.496704,
+   "funding": -0.085694,
+   "funding_ts": 1797264000,
+   "trailing": false,
+   "atr": 281.10042843842695,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 38.9,
+   "tp1_ts": 1797253980,
+   "exit": 46481.69871468472,
+   "exit_ts": 1797271500,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 58.8,
+   "pnl": 53.65,
+   "r": 1.38
   }
  ],
  "equity": [
@@ -5469,14 +5531,14 @@
   ],
   [
    1797268869,
-   2026.03
+   2023.57
   ]
  ],
- "next_id": 70,
+ "next_id": 71,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797271294,
-  2026.03
+  1797271855,
+  2023.57
  ]
 }
