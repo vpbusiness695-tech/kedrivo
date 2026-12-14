@@ -6,25 +6,25 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 47325,
-   "sl": 47746.65064265764,
+   "sl": 47325,
    "sl_initial": 47746.65064265764,
    "tp1": 46692.524036013536,
    "tp2": 46481.69871468472,
    "tp": 46481.69871468472,
    "qty": 0.07968647357973765,
-   "qty_open": 0.07968647357973765,
+   "qty_open": 0.03984323678986883,
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797253854,
+   "checked": 1797254291,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 42.79,
-   "last_price": 46755.0,
+   "tp1_hit": true,
+   "partial_pnl": 25.2,
+   "unrealized": 45.27,
+   "last_price": 46722.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
    "news_title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
-   "fees": 1.885581,
-   "slippage": 0.754232,
+   "fees": 2.815772,
+   "slippage": 1.126308,
    "funding": -0.008616,
    "funding_ts": 1797235200,
    "trailing": false,
@@ -55,7 +55,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 38.9
+   "base_risk_usd": 38.9,
+   "tp1_ts": 1797253980
   },
   {
    "id": 66,
@@ -72,7 +73,7 @@
    "risk_usd": 9.85,
    "notional": 1098.26,
    "entry_ts": 1797236463,
-   "checked": 1797253854,
+   "checked": 1797254291,
    "reason": "„Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni“; sentiment XRP +0,16 (26 zpráv za 24 h); trend: cena 0,7818 $ pod 50h průměrem 0,7858 $; RSI 14: 43",
    "quality": 68,
    "trend_ok": true,
@@ -129,15 +130,15 @@
    "risk_usd": 9.88,
    "notional": 943.62,
    "entry_ts": 1797237069,
-   "checked": 1797253854,
+   "checked": 1797254291,
    "reason": "„Hylo exploit drains $9.86 million from Solana protocol - grafa.com“; sentiment SOL −0,34 (15 zpráv za 24 h); trend: cena 57,53 $ pod 50h průměrem 57,69 $; RSI 14: 46",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.9,
-   "last_price": 57.13,
+   "unrealized": 4.75,
+   "last_price": 57.2,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5315,14 +5316,14 @@
   ],
   [
    1797253854,
-   2034.55
+   2035.88
   ]
  ],
  "next_id": 68,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797253286,
-  2025.58
+  1797254291,
+  2035.88
  ]
 }
