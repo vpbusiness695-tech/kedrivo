@@ -1,48 +1,5 @@
 {
  "articles": {
-  "6e4d4f491ec7bec7": {
-   "title": "Bitcoin funding turned negative while Solana ha... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MRG9iYXAwS1dhZF85Qm1jMnoycFNTYmc0TjBydWhhbWp1b3V3RUxOZml1eG1mWGV4S0pjT1piUEIzVU9OWTZ4bnJaNVRCMmhtMkk2eUkzTlVRLTJNakJra08tVVRrVE1OSnAtdXRpdUhOcTlhcUdzdExsem5JY2c?oc=5",
-   "summary": "Bitcoin funding turned negative while Solana ha... Pluang",
-   "published": 1797074802,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797075077,
-   "id": "6e4d4f491ec7bec7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a54bdce6c3a3fd7d": {
-   "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
-   "link": "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/",
-   "summary": "Slowing American hiring usually gives financial markets a cushion: once job growth stalls, the Federal Reserve typically trims interest rates to keep the economy moving. But in December 2026, that playbook broke down, trapping Bitcoin between fading payrolls and elevated consumer prices. Because Bitcoin has historically rallied when cheap money encourages investors to take bigger… Read the full st",
-   "published": 1797075040,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797075661,
-   "id": "a54bdce6c3a3fd7d",
-   "score": -0.314,
-   "words": [
-    "down",
-    "loses",
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5b7147a0351446d1": {
    "title": "MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI",
    "link": "https://thedefiant.io/frontier/ai/minimax-keeps-m4-public-opens-limited-tests-of-stronger-ai",
@@ -59,27 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9babf1ea0d79a7ab": {
-   "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHpocEFyVGdKZ25SRktmUjlsSWI0UzlfMXZ3WUlNakFVcUJnMUhtOG1nME5qVVcxM3FzbTlNS1hoaXYtTUFJT1doc1RfcTNwODJuRDlxTjZzaU5RSkx3QWQ4SUswTWdraml6TWFFQXB2MF8zMkVHSFBaYzM4MW1UXw?oc=5",
-   "summary": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market CryptoSlate",
-   "published": 1797075040,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797075661,
-   "id": "9babf1ea0d79a7ab",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2fb98c777263371e": {
    "title": "Bitcoin ETF Inflows Return as Small Wallets Add $800M in BTC, Analyst Calls the Rebound a 'Nothing Burger' - BigGo Finance",
@@ -243,23 +179,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1e001caaf3ed1196": {
-   "title": "Ledger SDK Randomness Flaw: Seven More Device Apps Need Updates - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU3N1Sk02SHM4YUMwMFhJOW9TSXVsbjFLT0hsTUEwUDliS2ktTVJ4X1NVaUl0MjNiMFpWWmNqY3pud2Y3aS1Gdjl3UjE4dXNabG1sdTJzQ1JLMkdiZEp0SnFjOGNMZzZJNnM0aHZDcWJLMTZkOVlYS0FzaWlqaGxXY0dLOFRKclZTbDBHY0F3?oc=5",
-   "summary": "Ledger SDK Randomness Flaw: Seven More Device Apps Need Updates CoinGabbar",
-   "published": 1797074820,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797076884,
-   "id": "1e001caaf3ed1196",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bb32bab02826be6e": {
    "title": "State banks can issue stablecoins via subsidiaries from January 18 - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NcEJwUVJqRE94Q3puNWprY1FDa2gyM2pseGtsMWpaNEExcTBWWUFjampUcnctc3p1b2wxSG92QUh0NDQ5N3FfcDRfSk1UTFpnSEV2NUk4Q2JYdlpNUmVjbjQxZzBqekZtZUw5dm16QWF2aDIyOXRsR1M4RTlXZw?oc=5",
@@ -312,23 +231,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 31
-  },
-  "bc6447e6adc7380b": {
-   "title": "Top 5 Meme Coins December 2026: Which Ones Are Worth Watching? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByX3NRQTh1ck9DYmRJaTBvNk5GM09qcE5xRkNGaVZSaTJ6TVhwakhselVTSGwxWEVvZ0dBMGU1TllqTWE4QVZNRzlhMmNZa2tka3owRjJtSDB6V25SSkZzdkljeXd5VTF1VXFqbw?oc=5",
-   "summary": "Top 5 Meme Coins December 2026: Which Ones Are Worth Watching? CoinGabbar",
-   "published": 1797075060,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797077457,
-   "id": "bc6447e6adc7380b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3da7849756ec671c": {
    "title": "How to Read a Crypto Order Book Without Getting Fooled - CoinGabbar",
@@ -6411,25 +6313,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "003f121cd57f661f": {
-   "title": "Arthur Hayes Altcoin Bets: Risk Doubles on $10B Fed Plan - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVpQS1dIajJ0X3ZUR2JhWFZjLVZabHVBSS1pY1k0eHZ2NDlIaXJMV2xYb1VUOTlKNTNmd3drU3pWQjNPSUxhNkhXNDFJYmRzTUZweGsxRlNSTTV4czZxMTNOOWp3b0dka081VzNEYlpKcUc4ZHBwT3BTWDV4ejBvYmFBczRhaHhjdHhISkNTd25uYWd1bEdmTEZpR29IV29LZnYwRDBidERGQ3F0UmNOa19jWm0?oc=5",
-   "summary": "Arthur Hayes Altcoin Bets: Risk Doubles on $10B Fed Plan Bitcoin Foundation",
-   "published": 1797074548,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797100853,
-   "id": "003f121cd57f661f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -13170,28 +13053,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab355b5525837680": {
-   "title": "S&P Moves Bitcoin, Ethereum, Solana and XRP Benchmarks to Kaiko Rates - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGQzc0FIaGphRmF0VWpWUWRaR0xLYnhhWXFsQ3I4eXQ2S09aTlhpcTZHdFZOUVlYQjU1U1hQMUc1RENWMkJ1VTljZk5EMHhfZXI4WXhCWGFsTDJHTGhrRHNMZEZuUzJHMEczV1VweHUySjc0dE90Y3ZfUlFtanptYlFNSFpmMmJDd2F4UFFLbmVRMHd4a2V6OTZR?oc=5",
-   "summary": "S&P Moves Bitcoin, Ethereum, Solana and XRP Benchmarks to Kaiko Rates Altcoin Buzz",
-   "published": 1797074509,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797136860,
-   "id": "ab355b5525837680",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -20889,7 +20750,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c235026c64500ae4": {
    "title": "1 DACALY to XRP - Dario Calypso to Ripple Live Exchange Rate - Bleap",
@@ -22122,7 +21983,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "36e41fd2fdcef8ef": {
    "title": "Bessent warns of 'policy mistake' if the Fed hikes interest rates too high — and they just hit 4.25%. Are you ready? - شبكة تواصل الإخبارية",
@@ -24962,7 +24823,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9a0ad87675fc2f52": {
    "title": "TSP Week: Dec 7-11 2026 — Stock Funds Hit Hard, Fed Rate Hike - MyFederalRetirement",
@@ -25407,7 +25268,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2cc4c3f8a9c3d7f2": {
    "title": "Northern Trust Ranks Nvidia 1st of 4,016; a $57B Stake - FourWeekMBA",
@@ -25424,7 +25285,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "54d3bf34fb017130": {
    "title": "FEDERAL RESERVE RAISES INTEREST RATES - InsuranceNewsNet",
@@ -40397,7 +40258,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "514583b051309059": {
    "title": "South Korean Blockchain Group Calls for Won Stablecoin Redemption Rules - www.tokenpost.com",
@@ -46652,7 +46513,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "73bfb7a71fbc6cce": {
    "title": "Bitcoin Set to Become AI’s Money? Cathie Wood Calls the Crypto ‘Ahead of Curve’ in a Nod to Coinbase CEO’s Optimism - TradingView",
@@ -48449,7 +48310,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6b42db27e7549255": {
    "title": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
@@ -50377,7 +50238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1ac5340fcf22bd7e": {
    "title": "Litecoin price Today at 8:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -50849,7 +50710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "36e5410b1683336b": {
    "title": "Introducing Quick Pick: you choose if an asset price will rise or fall, and we set the rest",
@@ -51174,6 +51035,218 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9839cecf14180d0a": {
+   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+   "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
+   "published": 1797247717,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "9839cecf14180d0a",
+   "score": -0.291,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9de363dd23fc6b9": {
+   "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+   "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+   "summary": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out.",
+   "published": 1797247320,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797247874,
+   "id": "d9de363dd23fc6b9",
+   "score": 0.291,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f621b46d8d2538a4": {
+   "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04V3pBb0V1dFV1eTFfZWNBdlNhNzJ2dFlzZzRRdG9Ka3BxOV8yNTRqX1R3bmZvMk4walZ6MU5kdVZROThya1hGdjVUVUtRTTdNVW9oczRWMWhvNXM?oc=5",
+   "summary": "Bitcoin, Ethereum And XRP Price Prediction This Week Cryptonews.net",
+   "published": 1797247405,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "f621b46d8d2538a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "43b75f99dd782806": {
+   "title": "Bitcoin Snapped Its Losing Streak, While Ethereum Remains Range-Bound: A Trader Weighs Up Possible Market Scenarios - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMGlrZXJuR1JlS3ZLYUpfbllxcTRiME95Q1NJTjVpOEdLcVNGNllDXzlfQnI1SWlNTXI2bmp0NzIwUTdvMHdXY2JVd2o4N3pxd3FwcUtST3dPYXBYNkNXOU5qb0J4TmpPNWJ0dmJVaFhVcGVPSXV1a3VvbFN6VzlKLW9fT0lERlh4a2N4OVZLMWpXbHgxbFVKa0RHX2E3THVTQWRaQ01mYWxhUzRTTVlMN0Q4NVlTVTJaVlp5VDlVUVl0YzF2bncybzRCa1JLQWxwQWJBUkF3?oc=5",
+   "summary": "Bitcoin Snapped Its Losing Streak, While Ethereum Remains Range-Bound: A Trader Weighs Up Possible Market Scenarios Incrypted",
+   "published": 1797246169,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "43b75f99dd782806",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e1ce8b04522fc55": {
+   "title": "Bitcoin SOPR falls to levels seen at the 2018 and 2022 market lows, CryptoQuant says - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DUWk2dzJmNE5NOFhocUZ0OWtJMlpRNFhDdm9nS2FTejBZc25aS3dGandTZGVtSXBOanFpUGMyYWVNdXc1NldQYWhZQ3JLb1R6b3dMOGtrYU1NaE1jdVJXY3M5WXFoQXlpaXlaaHQtN2Rra0g0Zm5IYXFQZ3M?oc=5",
+   "summary": "Bitcoin SOPR falls to levels seen at the 2018 and 2022 market lows, CryptoQuant says Crypto Briefing",
+   "published": 1797247187,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "0e1ce8b04522fc55",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0450d7752faea82e": {
+   "title": "Lido Halts Direct Staking on Four Ethereum Layer-2 Networks for Maintenance, Mainnet Untouched - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44bW1NOEdJT1pvYi1oUHR6QVZjN3pRel9oLVZMUWNtV0hyNFRFblVIODQzLUVRWFNNVmpEc01jeTR6UGswS1o3N041UnJFa2l0SkZhYkFsellPUmxoUk82QnpaUXY3ZHp3TmEzenpSbFQyNnJSeHc?oc=5",
+   "summary": "Lido Halts Direct Staking on Four Ethereum Layer-2 Networks for Maintenance, Mainnet Untouched BigGo Finance",
+   "published": 1797245700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "0450d7752faea82e",
+   "score": -0.782,
+   "words": [
+    "halts"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77e30a7223d79aa2": {
+   "title": "Vitalik Buterin Says He’s Holding Through AI Encryption Scare as Ethereum Fast-Tracks Defenses - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUhVRk95VlBnWEZIUVA0ODBMUllfeTBnOXhCdXI5RlZ4eGZnTmwwWVpYUEpuUDRfZWFyQTVndzJDaWZTRlZhNlRyQlQ1aTFvN3BZckZPYmVqcnhEaHBLVTloQmhOMUYtVFFrcjlDN1JQdkdscmxxYy1Galk3ZXhaSGhkdHJYbWRRZnJRbVpxNnc1VnN4aWJn?oc=5",
+   "summary": "Vitalik Buterin Says He’s Holding Through AI Encryption Scare as Ethereum Fast-Tracks Defenses Yahoo Tech",
+   "published": 1797246921,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "77e30a7223d79aa2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0fb6e5271619517e": {
+   "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility' - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkp4QzFCc0czbjB2RksyWExTUmEybVlFbFNja1hlRi1lVXpLa1UwQl8xaU0xTjVIcWtfY1IybGRkN3EzNjcwNlF1c0prNFd4Ul9TN1pvQ0wzaFNUalc4a0JFSnNlNFEwaXlBUHcwTzQzWmxpOHFQUV9vY2d5cnIyVkg3V0hrT0NNUzBnUVpwRUc?oc=5",
+   "summary": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility' Decrypt",
+   "published": 1797246532,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "0fb6e5271619517e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ec68e66028be597": {
+   "title": "Pump Fun App Referral Code \"get10\" – Beginner's Guide to Creating an Account and Getting Started - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3RMV0g3Njh6U2RfRXFGY2VHbGJWMTZZVFR0YU5nbGNQdXl4Tk9pWUtZeG1sMFAwSllzN25OS2pGNkpHRFV3TEEtYWtHZ1pEM0J3SUo2OGNUdHRLc3FoUEtzOXViTHJhMG5LUHE1N3hFZXBIWTNMQjFjbjN3RERGeHktc1dpTlNZbXkydzIyLXQyelVxZjROck5mMXZfVmJRcWx5UA?oc=5",
+   "summary": "Pump Fun App Referral Code \"get10\" – Beginner's Guide to Creating an Account and Getting Started Steady",
+   "published": 1797242062,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797247874,
+   "id": "8ec68e66028be597",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "835652085bf6b5dd": {
+   "title": "Former OTO Executives Face SEC Complaint Over Duty Failures - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWkJJcHdlTlRBYVNxTzZUZF81N2FqOUlNblViN3h1MkcwU1A3VjNzSkZiNzlobkNPRW9tbllJLU1UTV9namNmQmlTTTRHclhKYUt2UENmN3lpMGN1X0tqcFZIMmxKWTZQaGdwTzYtbU9ybFhRU3NKUHhPSFNONlVLVFhZb2hhQ1BPQllEOQ?oc=5",
+   "summary": "Former OTO Executives Face SEC Complaint Over Duty Failures Coinfomania",
+   "published": 1797247224,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797247874,
+   "id": "835652085bf6b5dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95656f43e7df118a": {
+   "title": "AMD Stock Nearly Doubled in 2026. Its New Leadership Move Could Give Nvidia a Bigger Fight. - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2ZaQVBGMkMtOUc4V0Z3b2x4R1cwQ3g5VWtoMXVYa0NTWUZYdUE2YUl4b05iM1FSM2cxNWx4VnhteXJkb2psR2Z2UDE2Tl9yc2lJek5PQzZFaENRcFM2WjhCM2M4UTAxZkJFVzg1Yl9RVlJQdHc3T1o2MGkyY0xlcmpTNVlEWmF4VFlTc3pVazhBSzI0WmhhcGxKNEI5bnpocm81b3l6dHozVDBvZDhXRk9tdEl0TkV4ODAzWlJFTF9Gc3VMYmtvSjRSZUliQQ?oc=5",
+   "summary": "AMD Stock Nearly Doubled in 2026. Its New Leadership Move Could Give Nvidia a Bigger Fight. Barchart.com",
+   "published": 1797247291,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797247874,
+   "id": "95656f43e7df118a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
