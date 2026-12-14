@@ -40,23 +40,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1b1c488024b7879e": {
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcFhfblNLMUE2SDhYcW9ZLXUtTUhudGw0a1IyajVEWnRqcGt0eUdHWVAxc05PYnVtbS1UWWFOUndJTGswcVE3Yl9RS3ZjbVZEY09uZEtTcUZGOUdISkN1ZFVuQWQyN1FnTVJaRUZ2RENTZkpDdG9mUGFPMTBpbkxuRmlMYlFHVVZGZm9pODY1OVhLS2xQeThVTERDdHlfTHlsOGdlTWp5Z0tLUUN3NlZvQ1RjLXFEbXMwcnBDWEw3cXZ1TVhFaGJoT3YtcFpVczBjNW95eGpBYml2VXMtMEExUHh3ZTBnRWxEd0dOZXBCa0YzRFNNaHVEeGJjcFAybVBuTjJoZmhkcTdRMGpVeGt4M3ln?oc=5",
-   "summary": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Globe and Mail",
-   "published": 1797112408,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797113459,
-   "id": "1b1c488024b7879e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4f4c742f6cbbde03": {
    "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality",
    "link": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
@@ -12516,23 +12499,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ea58d20904b40077": {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOM0dscjVTX3kyR3ljdWNyZGl6cUZmcV81VF9XR2JmLUlRdjFtcEZWalBvVzZLWjBFT0EydVJtWkZpX21yc0h3eU9pWDEtbUprOTFHNDdSNWwzN0NuYV9mbFEzcE5OOGdZeHQ5TnhZU2NNRXhIeVJub2tHT1NnWVo2QklJNWVuNVJ0QWJFMlh5ejIyaGxnR2xZTEZ5dmxsUmFXMHhiclJwcms0blFJbHplZllidjhHc1l3eVVfdVdoSDRfeW5PVVhJWjZjNW1nd2lMZkJzb0FWQnNHNERDRU9HVVFIWjJ1RGV1eVpqazcxZ25KTlVDTkp5VGVkR3F5OFhESU1ScEVoMGtYaHM?oc=5",
-   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 The Globe and Mail",
-   "published": 1797112364,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797173466,
-   "id": "ea58d20904b40077",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "a266ba7475d2ed47": {
    "title": "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1gtNElnazU3MDd0RnM4M3dwMloxZDMwdVlHSWNrYmk3MThLRWFwQS1rZDVVZWVMV0dPOHlfWW5UWEhjZHcyMWNmTjhETlFNOW1hZS1fWVd3S0c5c1lwLVdTcExZSVMxcER1eGJjS2FnZTgyYzhFSmY2d2pxRGZtOVFrNGhSMUZPTmtIMzdPOA?oc=5",
@@ -21254,7 +21220,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c10fece49da85f19": {
    "title": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion - BigGo Finance",
@@ -22555,7 +22521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "19acf47b18036b42": {
    "title": "1 PJN-1 to ETH - PrivateIntelGatheringEyeOnNation to Ethereum Live Exchange Rate - Bleap",
@@ -29264,7 +29230,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8795e5a68f92776c": {
    "title": "1 CRM to SOL - CreamCoin to Solana Live Exchange Rate - Bleap",
@@ -42831,7 +42797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0f33f56e3a2b3037": {
    "title": "Hylo Markets Reopening: 4 Markets Planned After Exploit - CoinGabbar",
@@ -43859,7 +43825,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8e9e6b20b71dc5b4": {
    "title": "Dogecoin Whales Add 2.2 Billion Coins as Weekly Buy Signal Returns - PrimeXBT",
@@ -43878,7 +43844,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e94a8a88ef0c1da6": {
    "title": "XRP News Today: $31.69M ETF Outflows Put Investor Demand in Focus Now - CoinGabbar",
@@ -60246,7 +60212,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e8922a6129e36584": {
    "title": "Can Cardano (ADA) Plunge to $0.10 by Christmas? 3 AIs Weigh In - CryptoRank",
@@ -60912,6 +60878,195 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ac7327655e10c2a": {
+   "title": "US regulator kicks off stablecoin licensing under new federal rules",
+   "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
+   "published": 1797285101,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "9ac7327655e10c2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d30e9fe8861c7458": {
+   "title": "Meta Releases Open-Source Tools for AI Code Proofs",
+   "link": "https://thedefiant.io/frontier/ai/meta-releases-open-source-tools-for-ai-code-proofs",
+   "summary": "Meta says it used the tools on Apache security fixes and internal C++ code. The proofs cover specific properties, not entire systems.",
+   "published": 1797285233,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "d30e9fe8861c7458",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c11de0989431e42": {
+   "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+   "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+   "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+   "published": 1797285120,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797285689,
+   "id": "9c11de0989431e42",
+   "score": -0.245,
+   "words": [
+    "rebound",
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92620e059884fe04": {
+   "title": "$571 Million Flows Into Bitcoin ETFs After $7.8 Billion Exodus - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUdoVUhXaWdueVBtMExYSjI1WklRSmhPQlR6WFl5dDhGWmUybklhNVlZTERFWlZVbDRNbWEtdUI5T3ZmcEFKekNaY1hYbktkcDFfdjNaOUtud1kyeUJnNkYzYU53UHJkVjktNXpDb0x4dkhsaHZ0bE5jSXN1dHkwQWNrQnQ0Vl9VVUpfQk8xTE83OXFCMUQzaQ?oc=5",
+   "summary": "$571 Million Flows Into Bitcoin ETFs After $7.8 Billion Exodus Bitcoin News",
+   "published": 1797280200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "92620e059884fe04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46aa5c344cac1e82": {
+   "title": "Velocity Winds Down Solana Perps Exchange, Once Known as Drift - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakR6ckZsd3hTaGhCU29YVDlNUWdRdmlQMTVYeFRXRWllbWZpbW5URWVMUUdfYm04X2ctRG9XYjVNSTF5Um5jWDBJbjZLWjR6THREdUVWMDZtRU5QOGEwdm5ZdjNtaGh3ekwyVkV6bUJYazFTSVVWQkV0YTFKYXdMbUROWm5ldC1yYlRoaWxSa0l4N2JLaTZGYlRuYnFHQQ?oc=5",
+   "summary": "Velocity Winds Down Solana Perps Exchange, Once Known as Drift Yahoo Finance",
+   "published": 1797261465,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "46aa5c344cac1e82",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a9f5597e3650265": {
+   "title": "XRP Price Prediction: What Would It Take for XRP to Return to Its 2025 High? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzNvTFE3dG5BMUJMVW9WU2NrM0ZWVU5PR3ZmWWl3UG54eERiRThycF9qd2ZFZ2F6VW5Na01heGFaUWNQQ0tfdDUxMFV3VTVrdTB1TTBLOTlqRmI2aHVIeG01MTExYjZVeFE0dDUzc1dLUEZRdUdwZVR3OUdETlhNM2twNjJUNUJYci1sZEk1WE0tdHM0N2lXLUNtcHVqLUhBN2pnNQ?oc=5",
+   "summary": "XRP Price Prediction: What Would It Take for XRP to Return to Its 2025 High? Coinpaper",
+   "published": 1797285071,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "0a9f5597e3650265",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a072d7e9fb93dc75": {
+   "title": "Dogecoin Records New Quantum Security Experiment Affecting 113 Billion DOGE - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Zl9ET3Z6Mjc5YXRzNEhzUGRHWmtUdE05aXJkWWw2LTZWSERXNTN3MzlNMWFjY2xVSlVGVmpnRDFtanFuVzE3RW5ab1V0YjdiRUhpZkVrMWkwQlhJMDBYYWVjaWpQa0Z6dUZXdHNZWWk3RWRHTlE?oc=5",
+   "summary": "Dogecoin Records New Quantum Security Experiment Affecting 113 Billion DOGE Kriptofoni",
+   "published": 1797284400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "a072d7e9fb93dc75",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15e644fc8fb44ea2": {
+   "title": "Dogecoin (DOGE) Whales Add 2.2 Billion Coins as Signal Behind 55% Bounce Returns - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTQ4S0daY2VBbXVMODQ2eHBYRmtpUW8zTXRBZFVGbVZMdGFVaGNhZmJRamZJQ3A1ZFB0ZVUxZXBoVkZGdVpmZDVSU2NQcFhUbHliblMzVHhlNXFnSm5oaXVXVkkydWpEVVlibFNiTExyak9MVjNfSjVzUndIQU1SVjItMzNuenJQbjJoeGpJM0xDOEozSl9V0gGcAUFVX3lxTE5pMkVtRU9ieEp2Zm5XSVZTS0x2cFlvdWtMSDdkbjlVMWhtU0hOdDhpSEFpU2FGZVNnakpQS2xhT09uWTVkczdJblFzRFhpSnY0eUIyM01OR2JoYXNfNFBaMWZpdmRPLV9FQ2VUV244MjBuUWh3aTJSQ2FWTFlpLVJhSUlqNmJLOTlRY2NteWozb2hLX29GeXZWM3JCMQ?oc=5",
+   "summary": "Dogecoin (DOGE) Whales Add 2.2 Billion Coins as Signal Behind 55% Bounce Returns U.Today",
+   "published": 1797248198,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "15e644fc8fb44ea2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4a74c34a5b5baba2": {
+   "title": "Hoskinson Reaffirms ADA Holdings, Backs Cardano Governance - ZyCrypto",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kcklUbGJfNXJsNG4zSUsxcHpyazZnNUFTVTE3bUhIV3RRTzAxMWRlb1ZWVExJM1Q2dXZHR1kyRmFkc3lEQVZRYTJWeDN1SXFZcGhSZDA4MHBzUDFDQmFmcEpZbGcyNGRfN1lXWWRMRUxfMzA3SmVPS1JZOA?oc=5",
+   "summary": "Hoskinson Reaffirms ADA Holdings, Backs Cardano Governance ZyCrypto",
+   "published": 1797285461,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797285689,
+   "id": "4a74c34a5b5baba2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e33d7b76521a0e92": {
+   "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+   "summary": "Wall Street falls with chip stocks; AI concerns linger Reuters",
+   "published": 1797282091,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797285689,
+   "id": "e33d7b76521a0e92",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
