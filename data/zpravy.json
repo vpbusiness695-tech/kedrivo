@@ -1,45 +1,5 @@
 {
  "articles": {
-  "bd73fd350905de90": {
-   "title": "Gold’s down. Bitcoin’s worse. What to do when safe havens no longer feel safe - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaVdrSWRDcUpFWGNmTDRyQlNJVjMzLXJNdVJxMnlfUWZ1ZWc0eGxRbU5wakl3SklsaU1GSjRrQzhBYkE5SmxPeTk1cWF1WDhmZGNDWm1ENzBIVXhocjJwdnphQkdfWDVrM0FSRk9NOGJPZGNWcnRaOVpDQkR3RmxGVV9OaTJWcmtZWGdhdkRlM1JLbm10TXhuZllMM2JhN1gzYjBtbUhNQnBfTWhlajU2WFlxSTk4RWNoSkhGVUFKZExlZ0hmQ2t0X0FYSmo?oc=5",
-   "summary": "Gold’s down. Bitcoin’s worse. What to do when safe havens no longer feel safe The Globe and Mail",
-   "published": 1797069600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797070252,
-   "id": "bd73fd350905de90",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "edcbbe0838d43149": {
-   "title": "Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORDhWb080N0J0dnhoYVE5NzBkWXNOOXBXNWE5TmZ1RHZXT1ZacGt4VmlkaG5TMlR0enYxUjhacF9nUzhncTlROFU3WEh1QmJxSXoyTXQxaC1CV2Q1RTllTzF3a2N4OHlLVThtS2lEOHBqUm5iRzFWc3VjcGRlRW13QjRDbzZ0TmhxTTJJYS05THlnbjFTUUl1MmFUbTJ0QkxVSG1VVkYtNWdlcHZFczdSNG5Dc3FoblFza1JyVnVlZkt0N0JZenNicXgxM1dmZjI3RHpHUEtVYV9KclgzMWhnbFBIRzhLOTBvdmtQX242d3RkMXdPbTBGSXZIMA?oc=5",
-   "summary": "Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers TradingView",
-   "published": 1797069366,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797070252,
-   "id": "edcbbe0838d43149",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "067128edc05786ab": {
    "title": "Gemini AI Maps Dogecoin's 2027 Bear Path: $0.033 Mid-Case, $0.021 Worst, $0.048 Best - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNNFlaU0EyaXQwMXoyTU1wV3RTS1hTWUpoS3owRGMySjU2TEJjRWUxMEdNSlZmYjZIdUZzWU1BNmRBcWJMU3dQS2lDU1lycm83YXQxMmlZTGJGV0o3aVQ1ODdrc2piZ2h0dFIybzA1RGoyZXB3Y3c?oc=5",
@@ -56,25 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0733480a10ddd5cf": {
-   "title": "Government Shutdown Averted as Senate Beats Deadline in 82–14 Vote - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdjU0RlAybG02VnZWT1lTUG1FLXg5TF82T19QQlpVeVJWMXpvYlNQVjBLYmtRRHlhanZYdzB1Q2VJcy0yQ29sc2JiOG9QRFRWZHFjRzQtaXNZeEM2YzIzMHRGbGpxRXNvMUlwQzVFOG0yMUlIMEk1YU8xZWpTdE1qTDRBVU1qV3pVcGRF?oc=5",
-   "summary": "Government Shutdown Averted as Senate Beats Deadline in 82–14 Vote CoinGabbar",
-   "published": 1797069600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797070252,
-   "id": "0733480a10ddd5cf",
-   "score": 0.537,
-   "words": [
-    "beats"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -177,23 +118,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6fc0973dc45b969b": {
-   "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
-   "summary": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 Bloomberg",
-   "published": 1797069600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797070859,
-   "id": "6fc0973dc45b969b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "85faf737d4209535": {
    "title": "Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit - CoinGape",
@@ -1067,25 +991,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "36826bab20e7f5d0": {
-   "title": "Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdDlESVNQcmJ6WFQzSXdURG52RWlkc2FSR3F6TjhKdzN1TTk3ZEJ1cUVWZDZYS1owSnlvX2FMOC1abkppMThuX3NBbWtkWFlFX2dUdzI2WjhMV3BtMkd0UEtRS0pCQmYwdkdxWnV2TkVDZXZzRmpVRE1hVC1GVDRKUi1YMVA0WE1UeUJDSURLNWl2OVFfclhTek02UVBfQnBqcVNLREFUVlpUdC1Bai1iUjJzTk5Jd3diZVNWQUJhNWgwaVdjMlJ2N1ZTYktVeUtfNHhETHYwTGFIWm9HRVZiVTQ2MC1DME9tcl9GeXZOOC1fdnpSdnVHc1JqTVE4UDlia2xfOEp6VmFEUQ?oc=5",
-   "summary": "Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers Stocktwits",
-   "published": 1797069360,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797076884,
-   "id": "36826bab20e7f5d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "36a95e940d38ee35": {
    "title": "Predict.fun Price Forecast: Price Discovery Between Key Levels - CoinGabbar",
@@ -2958,25 +2863,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1d55475f57037dc7": {
-   "title": "Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUdRU3VKX2tEdHQ5ZWpDWjBYcTZmaDZFUE1GREtGRGZsM2lqSzRZSmZCTVNrajAwbzFobzE1MWRTdFVVbnBINlg3OXUtNWs1Q1A4Y0lXRHladjJrUEdBNWNqSFVEVGJmb05jQ2FaZzB5OUtBOXNwSmJEVTRVcW9taFhiRkhSRWhuUmI5SUE3NTZPMGthWU44SQ?oc=5",
-   "summary": "Ethereum Co-Founder Vitalik Buterin Says He's 'Deeply' Disappointed With Tech Elites' Closed Doomsday Bunkers Yahoo Tech",
-   "published": 1797069366,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797085258,
-   "id": "1d55475f57037dc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "115123e6df9a402b": {
    "title": "Fed rate hike could benefit savers but raise credit card costs - WTOP News",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHlKR3NKSmNFNEJEUjVORVZWbTFac0ZQeTRjQnd5Vmc1aFdLNTNHUnBETDFZRENaNHE3WVJrSm5ST0pWci1fX195S2J4dlk1aDFpZjE3SEc3Nk1rSDZ1YVBEZmY0R2FCa0dkcEpfNHJCRFctNUNTX29KcXFhM1NqOHE4b3EyYjBkcVZPNmJjamtpQ3NqQ0JzR1RXbkZETDNxZmVKSURuQ1F4MDdZOUgwOEgtbkR6QlFnc1E?oc=5",
@@ -3030,27 +2916,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ae31cd3139225cce": {
-   "title": "Ethereum launches PQAI devnet-3 with 65,536 validators - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yMmxzbTMyOGVlU1JReVZTajU3ek9Sc3QxR0pIdmF4eUQ1eVZZX3dMWG9qR1phVG5lY1UtMVZtZGRRZThjX0JjdmtVcWRSU2E0ekNJc3BfWEhtLTRBZEpCbnpCRWZHYmRkaHpuSFRJdnZQckdDZmNjR0VB?oc=5",
-   "summary": "Ethereum launches PQAI devnet-3 with 65,536 validators Observatorio Blockchain",
-   "published": 1797069600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797085876,
-   "id": "ae31cd3139225cce",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -21486,7 +21351,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d3f3b156405fdd64": {
    "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
@@ -42664,7 +42529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "97a12bfd556249be": {
    "title": "XRP price at Dec 14, 2026 at 1am EST Prediction Market - Robinhood",
@@ -49314,7 +49179,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1e4890061e401ba8": {
    "title": "Gold slips on Fed rate-hike fears; inflation data in focus - The Star",
@@ -49963,7 +49828,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b2dd4679a847d0af": {
    "title": "Nvidia Is Changing the Way It Supplies Its New Chips. Here's What That Could Mean for Revenue. - Moomoo",
@@ -50072,6 +49937,287 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "4663fdc674f72ac3": {
+   "title": "Bitcoin ETF single-day outflows surged fivefold, while Ethereum fund flows reversed. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3g1azJkeFp3VXlmRE45M056dWZDMjlCcUk2SjU3WDJfbkUxalBJZ1J6OFljUm5Vb0FNZk1EQWxibC13Sk42UFpBc042dnZmWGJsVXdRblYzZ3JJYWZqblF3S1ZMQTBtMHZNNzhpNU01YkpQNFE1U25UMVF3ZEJISW1mVEdKLWdISW1pQmxJZXEwd25IdHpNNDY3d1oyZzNyQlJVaksyTXd1LXZINXFWdg?oc=5",
+   "summary": "Bitcoin ETF single-day outflows surged fivefold, while Ethereum fund flows reversed. Moomoo",
+   "published": 1797236328,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797242493,
+   "id": "4663fdc674f72ac3",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "059b5b34a402d4df": {
+   "title": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3Q0OE9faEFIUjQ5ZEg2OXVwdWZ5Q1BIaHZIT1AxaGdFNUdEajBiam5FWVg5eTBoMHVDYWRKU21acU9lM3pxN1pNakM2QzAxR0ZEYjB3M0FIeWhtY1c1ZDBPOXhXQTlIZkxJVWI0S19LdEtuckhCdjNJZU1aZ0JOSTJiU2pLOE56M2NYSzlBNDlHZGI4X2JmdmtJbTBVSm9jcmZ6ZEJPajhNWDFYTDR4SjhYUk92ZU0zYXJfeGtQSVhkaVJyd0E0UEhrWTNETEU2?oc=5",
+   "summary": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? FXStreet",
+   "published": 1797241776,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797242493,
+   "id": "059b5b34a402d4df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3b9182794770f05": {
+   "title": "Optimism to Activate Lagoon Hard Fork on January 11 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVpTYkRHWWJqTTQ0R2hNNmVENWxHRlVHWkQwVnhEa25wY1JmMlFNSW80YTYyd3cxcTEyU2RWejZoQVZJbkNlS1h6OWIzRWNoZkhjNGJLWkVBWC04MWJYNVFVU05nUER0QTFyNGZxRml6WDdXX3ZLampZaXVaR3RvM1dxd1V0ZXJGMUgtb3pIOXB2YncxXzVxdVh6LVdpd3pHTDlRNDczRmtkWmdPWnc?oc=5",
+   "summary": "Optimism to Activate Lagoon Hard Fork on January 11 TradingView",
+   "published": 1797241783,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797242493,
+   "id": "b3b9182794770f05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea7da9421a91ec4b": {
+   "title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRTRtRXJqRzBwOVh6VnhqNnU4XzZ5b2ZzcFExQV9vNUhOTExIMWc2QU45UFBqb2d3Y0xnclJvSnZLbktvRWdwb0ZKUWpEWE5qelYxbVpzcERpTnhfV2lhX2VxblRuNEwxTEh4Xy1nX055anFWZGJiN3RXRmZ5NGo5bDZLMS1PbV82V0s3VENWRmtPU0hMQ2lMS1Y2NVUwREE0YjhxN0p0Ukt1dXJ4SkZZdGln?oc=5",
+   "summary": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak CryptoRank",
+   "published": 1797233688,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797242493,
+   "id": "ea7da9421a91ec4b",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c705edb8d8c3e264": {
+   "title": "Matsuya Ginza Stablecoin Payment Pilot Begins With USDC - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFBMcmFibjdZeWZoUE1FRTh0TEJSM1FOaHBJdTZnQ1ZIVFgyNklEc29acDZmNzNBNmYwYk44a242dVJrOEpXRktRbUFKY1lUcmc2M2x1T25raG9CWDlFUWVFNW9ZbFNEUUNSeUV0SVpobi1mdm5ZY1JUYjQ1RWZHTFlIblU?oc=5",
+   "summary": "Matsuya Ginza Stablecoin Payment Pilot Begins With USDC CoinGabbar",
+   "published": 1797240900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797242493,
+   "id": "c705edb8d8c3e264",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d319354685c7ccbc": {
+   "title": "Is TikNode Live on PC? TikCoin Announces 10% Mining Bonus - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OMXV2YnFfa2tWM1o1dk51UjRDVVF1U3ZLdm5PelRrT2N5V0Vrdm9KbzlQVlo0dVRsOWt5cTlrRXNaR3J0c2xsZmVFVEJodFUyOWdGYkZ2M0dDMWdxSWhvcEhXX0hXVGZHNTRiYkNDTTBoaktJd2Jj?oc=5",
+   "summary": "Is TikNode Live on PC? TikCoin Announces 10% Mining Bonus CoinGabbar",
+   "published": 1797239040,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797242493,
+   "id": "d319354685c7ccbc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "165b7619346c6bc6": {
+   "title": "Cardano whales accumulate 280 million ADA as price holds near $0.125 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzRqUGhfaHN2bGhkeFdKMncyTWNSalR4T0hFT1U2dTZfSWhROFZEbjNCcnIxUWk5OTlXeHNOZlRiUFoyTFN2enNPTWFFRi1NeVVXUEJxd3lnVG1YVmxaelhfSWYxdlJUUmQtTHVvV014UnJDekNIaDBCbmJ2QXBEcnRiY01ZS2xtZkhMSnNxVVZrcXBBWW84V0N3?oc=5",
+   "summary": "Cardano whales accumulate 280 million ADA as price holds near $0.125 PrimeXBT",
+   "published": 1797238930,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797242493,
+   "id": "165b7619346c6bc6",
+   "score": 0.537,
+   "words": [
+    "accumulate"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2aafab527871dad7": {
+   "title": "Blockchain.com gains Nigerian SEC registration - The Paypers",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQakZrVnVIdkRXakFuWURRRkRhTlpaMlJqejJBamowTHMxX2IzcnJTXzhFOHYzc0hkU2c2QktlSGtJbUhIbjhNN0Z4TXZfVU5mSWZTczFEZnZ4NlpPMVIxV2pFNm1GVUxfZ2xhRklvQmxtZzlGSkFWT080a2RVRUZLWXVvTmhpcy15WDdoRGFiaXVZUWpxOXlWVDItTnRvaERaSkFFUC13?oc=5",
+   "summary": "Blockchain.com gains Nigerian SEC registration The Paypers",
+   "published": 1797241721,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797242493,
+   "id": "2aafab527871dad7",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c33ae8ff45ecba06": {
+   "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUR4ck9RV29YRzA4VTZsQUlyVEdxU0w0LW5ydzVOM01lcVBqeWswQ3NNZkdORXBfNEJKZkpRRjdwUWpuMnBybXhZRVRPeGhaV0p5aGZIUlV5MVMyR0Nrc1Y0S1hEZFE5Z3plMzhLTUI3eWhOOFdRN3NRYVV0TFZlZUVzeVlMbllWRm96Ni1YUXRpOWx1RF9OalE3TlpoQ1E?oc=5",
+   "summary": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? Yahoo Finance",
+   "published": 1797237367,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797242493,
+   "id": "c33ae8ff45ecba06",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ff4a32c8ad94853": {
+   "title": "Why Sell Nvidia Chips to “Highly Questionable Kazakh” Banks if Demand Is Insatiable? Jim Chanos Asks - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHEtcFFSM2p0T3VXelJDUnBYRWxtZTdhcHl6cnA1Mnh5RFl4NmFRa3ZmS0hoUGNtM0FxLUFDVzNJLWdYVk95T093aDIzaXNsMjBMVHgzXzlBYkFyVmVaUnpRUGNwaHo1VFQtY0I1a0h6QmR2OE4tamt2MTRibmJlX29INThwUW05MmRxSzIxZWxJMkZsYy1fQ19ONGZ1Nmtybi1rd01CUURsNkluMVBaV0NxcWlLRmlMamp3Y0lPaUc?oc=5",
+   "summary": "Why Sell Nvidia Chips to “Highly Questionable Kazakh” Banks if Demand Is Insatiable? Jim Chanos Asks TIKR.com",
+   "published": 1797241910,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797242493,
+   "id": "8ff4a32c8ad94853",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4cc70e811231c26": {
+   "title": "The Zacks Analyst Blog Highlights NVIDIA - Zacks Investment Research",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTV4bjBEYm8xcVhVVWNCQm80b2Q2NTNzSmVrR1Y3V3pvUktiemdJRjN1aEU5UnRPQlpRLUtlV3lqLTE4ZGhPZzVIblVyZXJ3SzJjQk1MU3JlaXR1QmdDbU16T1BmVEppbkRFZTFITHdXaFYxZVktNi14dzhXVk54MTZnT0FXZEd1?oc=5",
+   "summary": "The Zacks Analyst Blog Highlights NVIDIA Zacks Investment Research",
+   "published": 1797242459,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797242493,
+   "id": "f4cc70e811231c26",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eabd205d6fe33eb5": {
+   "title": "NVIDIA (NVDA) Stock: Analysts Flag Possible Revenue Guidance Cut - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUl3YWJjTGEtOHhxRkxKTThVS0xfLThzOElDWUE5UXc1YXZNQ2hDWFVYbDNVb3BNUHI0UjVoYkNwZUNESXJuMHlkNTBTeUh0bUJBY3RpX3ZJbm1YUjhMRi1sSnF1c181N1YzLUFkaWdMNG5FVVJfUDZ4eV9zQmx3T00zekhPV2pnck5fTmFFRnhyNUZhLS1iWWdJUmZEMUZpdFE?oc=5",
+   "summary": "NVIDIA (NVDA) Stock: Analysts Flag Possible Revenue Guidance Cut GuruFocus",
+   "published": 1797240463,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797242493,
+   "id": "eabd205d6fe33eb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb640922b2d45e60": {
+   "title": "Kevin Warsh Just Said the Fed \"Will Deliver Price Stability\" -- That Could Be Bad News for Wall Street - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPU3BBX29xUVZTS3VBMTYzU3VQS0puMTIxY0pBZ09TOG9XUUZ4NTNfYUQxa21ablR4NGNIYlJrb1lESE5nOUVyNmNfNEg1QVR5dzVQc3JmcUhCcW92dFJQVExVOXA1UVdFS08wY2QxSk9kdnpnR0VvNHlpWHU4TGdlZGtGcDlPVEhLeEtHVWRWSno0MTE1TU90MnBBVWxEU3MwYnl4UGFmSXdneU5rcXJaNmtnVVBEdHU0MW9tREY5em5PM1d3dUJFUlRySzVXdHZGXzZYZ3ZEWS0xTEJJTFBkb2RrU3RDSTBKZnVzQ3ctRUJERVp3c1ZMSE0yRXlaUEl2U2F4RmVaSQ?oc=5",
+   "summary": "Kevin Warsh Just Said the Fed \"Will Deliver Price Stability\" -- That Could Be Bad News for Wall Street The Globe and Mail",
+   "published": 1797233830,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797242493,
+   "id": "cb640922b2d45e60",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65e04e0588a57205": {
+   "title": "Gold silver prices fall on MCX amid Fed rate concerns - www.newsage.in",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Q0x1QlQxN2dvM1M0OVM3eEl4RmlwV21wVTBObWlVdDVOanFwNTNoUHlSODE1RGNZeTVIckJrYmhqX1A3bkZFcnV2bGxnbDFuV3ZJdFBVaVRqbzBJeWttQUJwV0wxc3NxWHMxMzN3?oc=5",
+   "summary": "Gold silver prices fall on MCX amid Fed rate concerns www.newsage.in",
+   "published": 1797241795,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797242493,
+   "id": "65e04e0588a57205",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bb0141e87ffac29": {
+   "title": "Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qNXVPLVJ1UXBnTVhpdzM3TzBLTlRoaFJQM2dxcEpHVzRya0JCbFpUUWFxR1ctSm1pd0o2R2UxTS1za3BscnhhQ1BXR1dWQjRNZ3h2ZzFoVlR1czlWeGNKRnVNV1RWTVhwbUF0ejFB?oc=5",
+   "summary": "Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away BeInCrypto",
+   "published": 1797226740,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797242493,
+   "id": "4bb0141e87ffac29",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
