@@ -38,12 +38,10 @@
   "XRP-short": {
    "coin": "XRP",
    "direction": "short",
-   "since": 1797256260,
-   "until": 1797263460,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1797260400,
-   "confirm_price": 0.775
+   "since": 1797270065,
+   "until": 1797277265,
+   "status": null,
+   "trades": []
   },
   "ADA-short": {
    "coin": "ADA",
@@ -96,17 +94,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1797257468,
-   "until": 1797264668,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     68
-    ]
-   ],
-   "confirm_ts": 1797260400,
-   "confirm_price": 39.99
+   "since": 1797270065,
+   "until": 1797277265,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",

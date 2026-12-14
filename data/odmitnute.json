@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 903.35,
    "entry_ts": 1797233477,
-   "checked": 1797269483,
+   "checked": 1797270065,
    "reason": "„Hylo exploit drains $9.86 million from Solana protocol - grafa.com“; sentiment SOL −0,34 (15 zpráv za 24 h); trend: cena 57,68 $ pod 50h průměrem 57,70 $; RSI 14: 50",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "205",
    "tp1_hit": true,
    "partial_pnl": 6.29,
-   "unrealized": 11.56,
-   "last_price": 56.89,
+   "unrealized": 10.07,
+   "last_price": 57.08,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -14525,14 +14525,14 @@
   ],
   [
    1797268869,
-   1379.29
+   1377.8
   ]
  ],
  "next_id": 210,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797269483,
-  1379.29
+  1797270065,
+  1377.8
  ]
 }
