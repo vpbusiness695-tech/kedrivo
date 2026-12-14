@@ -37,65 +37,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "70f36ebfffece947": {
-   "title": "Dogecoin price at $0.048: on-chain activity holds steady - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNXhTbEdFQi11MU5Vc0FBMVZIb3dhVGVmUnVTUFRfeEV6ODVGWEp2cGlpb0NOc0k0N2FpOXVuODM2MmowMktsYVFDemhDX3k4UFkzc3pzTXBYSFRwODd0UXd5SVRsZHJ3WEcwTjAxQkpaYV9mQ3hzOGdFVEFtYmhFbQ?oc=5",
-   "summary": "Dogecoin price at $0.048: on-chain activity holds steady CryptoTicker.io",
-   "published": 1797088509,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797088856,
-   "id": "70f36ebfffece947",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea3e8bd0fb95f9ba": {
-   "title": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ3RMMTdNUjdua05QVm4zVFVaWVJHakVON2VCUEZkeVZad1ctSWhoYlJnTmN3UGFrbEI4bEpoUUlEZmVxT3BTSFV6dG1QM0E0MTBzVWtIb1hzVUFSMC1GRGVLZXpJTjJNbF9fNTlRSlF5T080VGVleWVRV2lydlA3Nm9nTE93S2VvTE0zN1F2NEVRVjNyVmFlVTFmX3FpSGNob1NMYmdDYzB6MWY1SGFMUHdWRTlRTUs5ejUzQkxlaDNpbWs1RThqX0F3cTkxWndieGEzT3F1eEF0WFpj?oc=5",
-   "summary": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg Seeking Alpha",
-   "published": 1797088758,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797089471,
-   "id": "ea3e8bd0fb95f9ba",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "0321c6a31343396b": {
-   "title": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUhmTDNDaHpjOWtuZXF4NHFfNy1iZF9VY3hST1ZzeFdVMmdGVWZLdjlRdXk3dXhUbktndHlSOTRNbnJBM3ZPTDN4OVRsYUVrUzdXQWhTYndrRnFYYVFrN2FYWm5VMUxJZkdvaFk2a183X3E4NG1OZTJLZ28zczBHRG1QLXA0dE00ZUJzMG0yZ2hCZkRNUEFYMm1tTUlnektDdXY5UTJnT2xhQQ?oc=5",
-   "summary": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On CryptoPotato",
-   "published": 1797088560,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797089471,
-   "id": "0321c6a31343396b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "297ceb2b5b172373": {
    "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5qc0FrYkpPNE9BT05QVVRaUWQ5TmVEYkhYNGJBaXhLZWpROTAzWHZKelF0SVBYRkcwQ0FKSXpVcTRGWndmalRLZkdDUkNDd254bnl4Vy0tTW5OdEE2b21DRDg0c2RBMUtpSUlJaG1ucU1xU1dRSFI5WVNKcGtJOG44Sk9jbDZ1ZUZGOFJVQl9GYi1sTXFfX3gtbV9sd0hVSzU4NmN1cVNjSkk?oc=5",
@@ -148,48 +89,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "74004b10d4df4fdb": {
-   "title": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnhyQ1lJbWc2VGwtcXdTcC1UVnN5VzJsbjRjYlJwRWdia2JTU3RYSnVjUXk2MGNMTV83TWlYX1VVYjlmTWpHaW43RDNIREZnbVh5amxrckRmSkotT1dVbUFnbVdxMUY0SXN3Ylg0ZHFqY1JtYURvOElwVllhZ2pTWnIwN2V1dw?oc=5",
-   "summary": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg Seeking Alpha",
-   "published": 1797088758,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797090065,
-   "id": "74004b10d4df4fdb",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "503e0447191b256d": {
-   "title": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM09scHh2bUtXRUZoXzFDcUJoNHM3ZUp5LWgtSVo0NXlnelRtNmpJQ3U3NHYtRTQ3bXFjR25GejV0eHNUUktzWGhPX1RLdmtwU0thOGM3YTRDQzVkdXBwZ0lseFZ6ZE9PVlA1cW9pOE9keEtwTkpPR2EwX2g4SnFMbHhoNHdxT1dGYXZiLVJlWHloanlBOXpxQVhNejI0TnNhRlM2NmhhQlMwT0F4dG9MaUhEX0xzRTNodFVLdnBpZ01HWTg?oc=5",
-   "summary": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg TradingView",
-   "published": 1797088758,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797090065,
-   "id": "503e0447191b256d",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "76f0be73cf7b3632": {
    "title": "Lost-key Bitcoin from Jailed Irish Grower Moves Another 500 BTC to Coinbase - Briefs Finance",
@@ -343,23 +242,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "38624049d44df2cb": {
-   "title": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVndlM05KcThldUVBNzNPNEFUdXI5aUNZeXUtV0FZZ1lzbUdjcTlCQU1tY2xFUTF1QkxSZU9oaUVkS3liWFJJQlQwRkdjeGZlNWZlQTZLbTRJMFNMVTdCUHhJSndXbVR4NnBSdnhVOWg0OGVCMHBhZThVbTZzZVphemd1NDVob0FuSFZPR01sVjRPSHVwcEtVSTVZSDg?oc=5",
-   "summary": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG Yahoo Finance",
-   "published": 1797088308,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797090661,
-   "id": "38624049d44df2cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "35b8e7e998af7bf8": {
    "title": "UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRhUHd3empjS2ZrQmo0b2ZxVXZvVTFiNFRjQ2djU2ZXeHk1RmhqekYyQjdsXzBOeDQ5VTJSczItQlZlVHZUcFNVckVQV21FSmFrM2VjZmZ4U05kU1FZN2tMbkNuVl9lWE5qRml1SEJPdkFycGFYa01nd2toa25vb2FNd2ticDY4RmkwcEhQbGEwRGp0SkduQTRBdDM?oc=5",
@@ -440,26 +322,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "9279942d6b61c113": {
-   "title": "Ripple’s Stablecoin Reveals a Striking Trend as Ethereum Outpaces XRP Ledger - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0bk5UMUNyamVCT1VtQ19kajBhdnNxeVRhb2ZsSnJFbkNnRmtjOFA1RW4zb0NnaEJjdmdvUTQtaW1TNENTLTZ1bTE4SlphWDJuMDlfOER3MnpkOThuTHBZc1FHWVFQNmZnTjl5UnpvaG8xSHEzcEhaRTZtQ1hoWkU?oc=5",
-   "summary": "Ripple’s Stablecoin Reveals a Striking Trend as Ethereum Outpaces XRP Ledger Kriptofoni",
-   "published": 1797088680,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797091283,
-   "id": "9279942d6b61c113",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "19f547c38689d78b": {
@@ -765,25 +627,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "8e44c05011def0c4": {
-   "title": "ETH price range on Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSzFGT2JzNkVLdDhyZnUzX0FNLTl1SlFUVWptc25felF5czY4ZjZDN29STDAwNEFUbUlCM2VFSjREcHJOblBCeWFoYkRnUzIxU295aUlwV01qaUkzaC1Va0FUem1EUkszdEh5UkhSdEFuSFM3eFpSaDdPb0M4VDVQRDlrMHRRR3V6bVJkVlRCNEptNXg1Sm5mZWRIN1l5NnEtbFA5R25MTXc1RFlDMTctNlBzdjRsRGM?oc=5",
-   "summary": "ETH price range on Dec 12, 2026 at 11am EST Crypto Prediction Market Robinhood",
-   "published": 1797088415,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797093664,
-   "id": "8e44c05011def0c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 30
   },
   "c4e7608a5f4dc9e2": {
    "title": "Cardano price on 12 Dec at 9:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -1249,27 +1092,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "27dfa5df8cb6624e": {
-   "title": "Chainlink Price Prediction: Can LINK Reclaim $20 Before a $75 Rally? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR01Udlo5Y3ZLTGU1WVEwUFVQNmpZTUlVUUFHNXl2THUzUlNjY2VIWWFpZGE5UjR6OTVVMnRqS1o3bS1xVjJZZllNZHI4bndHN045MGR0VTVGOUUxaGlvUURPUlQxUjJrcWdHMEEyX1FaS2JBQ244YWRoMUV3Q2YzVFl5YUg0VG44aEpXTkVMT1dVZTJhdVdSQzl2OVQ4TmlvSlU4ZWdJMExWQdIBqgFBVV95cUxQR01Udlo5Y3ZLTGU1WVEwUFVQNmpZTUlVUUFHNXl2THUzUlNjY2VIWWFpZGE5UjR6OTVVMnRqS1o3bS1xVjJZZllNZHI4bndHN045MGR0VTVGOUUxaGlvUURPUlQxUjJrcWdHMEEyX1FaS2JBQ244YWRoMUV3Q2YzVFl5YUg0VG44aEpXTkVMT1dVZTJhdVdSQzl2OVQ4TmlvSlU4ZWdJMExWQQ?oc=5",
-   "summary": "Chainlink Price Prediction: Can LINK Reclaim $20 Before a $75 Rally? Coinpedia",
-   "published": 1797088493,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797095468,
-   "id": "27dfa5df8cb6624e",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "545fa90cab6ce760": {
    "title": "Crypto rulemaking continues after Clarity Act fails, with legislation possible in 2028 or beyond - www.tokenpost.com",
@@ -20086,7 +19908,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2cc4c3f8a9c3d7f2": {
    "title": "Northern Trust Ranks Nvidia 1st of 4,016; a $57B Stake - FourWeekMBA",
@@ -26167,7 +25989,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7bc217db5f36e109": {
    "title": "Miro Sciences Ltd (MSX.AX) interactive stock chart - Yahoo Finance Australia",
@@ -43128,7 +42950,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6b42db27e7549255": {
    "title": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
@@ -49795,7 +49617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "ced226a35dba8d50": {
    "title": "Swiss bank EFG completes first live trades on Solana with tokenized assets - Crypto Briefing",
@@ -50806,7 +50628,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6d9da8bcbb08e515": {
    "title": "Bitget unveils post-quantum roadmap, completing Bitcoin cold storage migration by year-end - Crypto Briefing",
@@ -50825,7 +50647,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "feb714d304ec4199": {
    "title": "1 XRP to MICRODUCK - Ripple to microduck Live Exchange Rate - Bleap",
@@ -52282,7 +52104,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c0925328972bde3e": {
    "title": "DeFi Development Corp. adds 5,249 SOL, extends treasury growth streak to 14 weeks - Crypto Briefing",
@@ -53145,7 +52967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "eaf3ef50feaf554a": {
    "title": "$Ripple (XRP.CC)$ $just noodling around! - Moomoo",
@@ -53927,7 +53749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6f3002546743f5b2": {
    "title": "1 SOL to LPT - Solana to Livepeer Live Exchange Rate - Bleap",
@@ -56102,7 +55924,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f231e5c1d1c127e4": {
    "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? - TIKR.com",
@@ -56193,7 +56015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb3bce02e8cc3a9f": {
    "title": "Velocity Shutdown Cuts Off Fee Revenue for Drift Recovery",
@@ -56721,7 +56543,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1f9561cc4be5f5c6": {
    "title": "Vitalik Buterin Wants a 48 Hour Undo Button for Crypto Transfers",
@@ -56848,7 +56670,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "2a4b492459e83b9f": {
    "title": "1 XRP to TRU - Ripple to Truebit Protocol Live Exchange Rate - Bleap",
@@ -57291,7 +57113,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f8308a8b3d804ee5": {
    "title": "Bill to ban stock trading by government officials passes House - Missoula Current",
@@ -57376,6 +57198,385 @@
    "words": [
     "rise"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bbe4acbff9f219b": {
+   "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
+   "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+   "summary": "Kraken has launched Onchain Borrow, a product that lets users borrow USDC against their bitcoin without having to sell it.",
+   "published": 1797261392,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "9bbe4acbff9f219b",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b452d9a7aad01914": {
+   "title": "Figure Says Users Can Seek Credit From Goldman Sachs",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/figure-says-users-can-seek-credit-from-goldman-sachs",
+   "summary": "Loan originators and investors can discuss new or extended warehouse lines directly with Goldman, which Figure had already named as a user of its lien registry.",
+   "published": 1797261307,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "b452d9a7aad01914",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d310b7bed369b6c": {
+   "title": "Old NiftyConnect Contract Used to Drain 29 Ethereum NFTs",
+   "link": "https://thedefiant.io/news/hacks/old-niftyconnect-contract-used-to-drain-29-ethereum-nfts",
+   "summary": "A Bored Ape and an Azuki were among the NFTs taken from six wallets. Holders should revoke any remaining NFT approvals for the old marketplace contract.",
+   "published": 1797261110,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "5d310b7bed369b6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c733073944b6a3f9": {
+   "title": "Bitcoin Price Today: $46,921 at 3:07 PM UTC, Dec. 14 - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjdzbXlKZmtTemd5Y0xoSFNTblhiUEJOYkg2R1U3TkVydWQ1X080SjlNZWVTWTNtcmVsNUhaVzQ0VHpPckJ2bzBhYXI3cEtnVU1ucDdEVVdvaFNSU3l1Y3FCOXBXTlZhNFlrblhqRzRFY1BXaGNieXBfbVJhekpvVDdqSHlxWmh6OXhxLVEzc1p3dw?oc=5",
+   "summary": "Bitcoin Price Today: $46,921 at 3:07 PM UTC, Dec. 14 shattered.io",
+   "published": 1797260820,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "c733073944b6a3f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fd00c5c74ad7248": {
+   "title": "Michael Saylor's Strategy Buys 500 Bitcoin as MSTR Fights to Hold $60 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd19hNnh0SjJBM0ZFU2RsSVFyNTNJMi1fR29la2R6ekEtTlhQeGNaYU9kcjI2ZHhYUHNlQmRFcmNneU1ZajQ1NE1jTEU1WVNXWUs2aHp0azc2ZlZYZVJWbENQSTNEczJtNVJGSmx0TDBTOHRrN0xoQk1vWXhUdVNrWXExQUdLa1dWdGdtRkVvM1RPdFR0bktXSGFSQU5aT0dkbVNuMnlMMklnX2RsVVpYRTRrdXk0V3c2dVhNajQxeGJHVjFJb1Vveg?oc=5",
+   "summary": "Michael Saylor's Strategy Buys 500 Bitcoin as MSTR Fights to Hold $60 Benzinga",
+   "published": 1797261121,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "7fd00c5c74ad7248",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "374b6a69a8434ab2": {
+   "title": "Bitget Unveils Post-Quantum Roadmap, Completing Bitcoin Cold Storage Migration by Year-End - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4RDluYWQ1OXBtM3VEY3dmcEpSYzlEZTRrS1h5bHNpdVVBekVqR2loMWRsOVBKRHI0RlpYeVJObnpFa1N5RWpzTmhETGRnSnFYNk9fZ2NxUTdxR3hJR3duOXg3TThzUzVKemZN?oc=5",
+   "summary": "Bitget Unveils Post-Quantum Roadmap, Completing Bitcoin Cold Storage Migration by Year-End BeInCrypto",
+   "published": 1797259806,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "374b6a69a8434ab2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7e00028f846e6e52": {
+   "title": "Old NiftyConnect Contract Used to Drain 29 Ethereum NFTs - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0ZYUHJzOF9YeDNIRm1ZWmxCaG1mcjRCOG1Hd1U1NEtqLW0wZjE3UF9aTS1FR2dudHA0bE50b3RjZ2duVUxoa0tlNnlZQWI2bHpSR2tzREJMcWhWdmp3aktwRXVHd21WZ0VkeGN3SkMycmZ4RXhGZlZ2dkFHZ3RMOERPSFYtODJuMWlXaF9lT3Fkak0?oc=5",
+   "summary": "Old NiftyConnect Contract Used to Drain 29 Ethereum NFTs The Defiant",
+   "published": 1797261546,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "7e00028f846e6e52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cae420bf94ec6049": {
+   "title": "Ethereum price stalls below $1,500 as analyst eyes a return to $5,000 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04N0p4RUh2THB2TmhzUmxpQ2t2SDhCQWlFV0JkQ2pLWHl4ZlRWelA1eFVlN2VWZFB4WjRZc3JrQXFFOU51U0FfWlktT01HNkxwQlNyTWpQZkhCRWpIUk43a3JjSjNmR0lTa1ZCdUFkSQ?oc=5",
+   "summary": "Ethereum price stalls below $1,500 as analyst eyes a return to $5,000 Crypto News",
+   "published": 1797260853,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "cae420bf94ec6049",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "117c07cc4e06adbb": {
+   "title": "Abstract Moves Shutdown Countdown to Noon Tuesday - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOam0wMkQyM2RRcWtnUmZXUW9JYkx2Z2YzWFRfd3NRSU9ialh4NkRfaFNnUXA1c0pHVFZqVWdGMVZ6R2R2NEQyVTR5NUduY2lDNy1BcmFVM3BfMVRwZ09jLVRsS2puMjJlbjlnS3NfcFI3czlEQThOc0F1QjRIbnpnWVBDVWlWZERVZmpNRnMtenFFUQ?oc=5",
+   "summary": "Abstract Moves Shutdown Countdown to Noon Tuesday The Defiant",
+   "published": 1797259610,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "117c07cc4e06adbb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d811f5734cdfeb40": {
+   "title": "DeFi Development Buys 5,249 More SOL, Extends Holdings Growth to 14 Straight Weeks - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81Nlk5aWdYc1RXUFFieWUxNU45dzlOOXJHV2VHeWZOdTFlcGlLY0NydENndWRkU3JBSUF4UFBQSkYweE5HdmtoRnhvSkRZX3NRWU9jTA?oc=5",
+   "summary": "DeFi Development Buys 5,249 More SOL, Extends Holdings Growth to 14 Straight Weeks bloomingbit",
+   "published": 1797258467,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "d811f5734cdfeb40",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f1d3e717020a4ac": {
+   "title": "Certora brings AI-powered formal verification tools to Solana programs - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JVG51cThiQWt0UUFGR0luSGM4SU9XaTNvNllDZ3dSckdLOVY4SUtUWXRmbW96UVluYkZyLVZTUDFMaTNQNnpKQlA5eHFmdXo2cE50Qi1uSXhMcWQ5MXNJSlp2b3h2WHJOQTFYNmp6b242TXM?oc=5",
+   "summary": "Certora brings AI-powered formal verification tools to Solana programs Crypto Briefing",
+   "published": 1797261071,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "2f1d3e717020a4ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f47c40e9bb9a768": {
+   "title": "1 AI to SOL - Agency Inu to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uWGE3ek14UVJWb3RSLS00b1hjNjlYV2Q5cjl0X1I1elhHZnQydkdGX0hwMkxuOUNSR0pzRUhKR3MzMjBERU5uUEFReG9ZZzQtalNER2JKaDFKWXlSWXdCaG5iVQ?oc=5",
+   "summary": "1 AI to SOL - Agency Inu to Solana Live Exchange Rate Bleap",
+   "published": 1797250140,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "2f47c40e9bb9a768",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "db0e267cd947fc4b": {
+   "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZTnZjSmxicnpjU3dOcEkxZ2JfdDhSYUVSc1Flc05id1BqZTNaZnRKTEtyZ2xCY3JldEhYMS16XzRDWFZMYUhOWmhVVFNrOW8zeElWbTY0cHhOb1pfSkV4VmFtT2dmdGRk?oc=5",
+   "summary": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP CryptoRank",
+   "published": 1797251046,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "db0e267cd947fc4b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1958dfce7d9a3ea": {
+   "title": "Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1TVJtZFQ2MEpZMmIzVDVaRkZPOXJxRUh5TS1wRG9ITFdVNlB5NU1YcFZGN202aWpENTRiSUN3X043NU9pcmVsM01mRXAtVjUzV2VocGhBc0FnemtQM1cwNVlCVEltbXNLY0xiS0o3M1F5d3VDS2pDWVR2WQ?oc=5",
+   "summary": "Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform Crypto Briefing",
+   "published": 1797259500,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "a1958dfce7d9a3ea",
+   "score": 0.782,
+   "words": [
+    "partners",
+    "settlement"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "863d66471d25521c": {
+   "title": "Bottomline’s Chainlink Deal Gives Banks a Route Onchain - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnRTZzZLMTNGSEZZbG9uUFNLNEwzZlB0ZllybDViVTdJT1hoTmhSN2lEXzlWZUFWcHlzblpBTFQ3X2xfZmdfTDZHQUoxVUhpX3pKR29sNzQyYjRjcDlPU1JXVTd6THRuZXZudUpUTTBHQUdfWlpUeWNPTTFXblItcWMyTjBZLUtmc1ctRVBrR0thWU9aMUhDYlI3ZURacjJJbXA1MVU2V0o?oc=5",
+   "summary": "Bottomline’s Chainlink Deal Gives Banks a Route Onchain The Defiant",
+   "published": 1797209805,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "863d66471d25521c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5ea9317cef1874fc": {
+   "title": "Bottomline Pay and Chainlink partner to add onc... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM002VUROd3UtNUlZTklmMmp5ZW5QbURjSjdhMHU4cmVVQnc0Y28zNU1lOHNRWDg2ZXo2ZHpZMHA5NHNmcWxfV3RhSl8yWnR4a1MyR1hDV3d4aUJ3MU5JRC0yX2hwYlE4eVFHQ08xaGlLQnY3Q1AwSXRtQ201dmtxbUVzUVRxdlN6XzZ1V1ptMk9wQVNFRllWVA?oc=5",
+   "summary": "Bottomline Pay and Chainlink partner to add onc... Pluang",
+   "published": 1797260902,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797261559,
+   "id": "5ea9317cef1874fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb396b2021464824": {
+   "title": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOT1hURUMxc3RwSUVHVld0Xzh4M2oyMGx4RkctTXJvZkxZdVVMSXd0cGY1ckhjRnF5aU9zWDlCanB4UUlka1NiaWUyNjlEaWo4Ykg2UmtPV2hjRjd5ZnFFalNIRzZ4RlZoVEE2TVcwajNMSW52cV9IMVhkSkRFSDVoOUdieGF5T3ZmVVVMN0RLVllveklNWXlWNlVoTVdTU0NIcEZUT0FzWU0zUHptdWJZYVhMTGpZNm1pbU1BalVjWnZGa1NOUlJkNUlRTnItdjV2THpBRldTaU9CU1c4ckx3ZzZSLTZ0Q3dGWXFrSVdCRHFGRkZGclBfTmcydFFfR0VickFwb1JMZS1FQnJUU1N0ckE4N0p4eE93dVhUM2JPam9xWkNkMlN2MnJld3loYjliMWhLSUJHTWdTZ2tqMnBZaG5yOFRQaW9abndadDRPNTJBdnNONS1CSV9vLVRfUQ?oc=5",
+   "summary": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA The Globe and Mail",
+   "published": 1797258813,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797261559,
+   "id": "cb396b2021464824",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c3ecc482ddeeff1b": {
+   "title": "Scotiabank Ranks Nvidia 1st of 879 Stocks; Microsoft Cut 65% - FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkVHX3BfcVg5VmtfYWltazdXb3FidnVBYUxNbDBzWDlYM0p6anFUU1k3NEJBRUYwdnlMUDJCMmNrUk1BUUFSQ1NvM2lVLU81cWE3UDBoZ1ZMck42a2xoUlQ1QVFYZ0l0c2gxdHEyOUVGM18xSzVaaE5vTUxIemZYRzJ6QWdlTnh2NFk1UnpXTQ?oc=5",
+   "summary": "Scotiabank Ranks Nvidia 1st of 879 Stocks; Microsoft Cut 65% FourWeekMBA",
+   "published": 1797259199,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797261559,
+   "id": "c3ecc482ddeeff1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2c9e96746ded827d": {
+   "title": "Asia’s Stock Bounce Runs Into Rate Hikes And Nvidia Heat - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0loOXZyUWRSRUNORXlXckpoVkpmVnc3NHBXYjZRRjBuSkludnJzRHJJZloyVC1TRkhSQmlYc0owSWw2cnpMR3RReDNrYWgzeEJlcm91VFRfUDFaRlljMDNBTXM3d0tSUzdlQ2Z5a0paNDVmWU1xb2c1R0VKQ251eGQtM09QTjRJVlUxaQ?oc=5",
+   "summary": "Asia’s Stock Bounce Runs Into Rate Hikes And Nvidia Heat Finimize",
+   "published": 1797255066,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797261559,
+   "id": "2c9e96746ded827d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e751f78500c14d8": {
+   "title": "Euro starts the week under pressure as ECB meeting looms - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3JjYWFiRFF0RVRRcklrTGNtRnktRjVNcnhQaGd5R3lCWVUwSjhoRm16WjZCZ3NudDRnZ3lKRGlDbWItMWNWeWxXM04xd19vYVUxSjNnblpmVXJWYVdUZlZhbllkX1RqUXhoa3c0WUM5emlCaWYwYnF1MGxRTXg5d2NqZzFMcEFQMHlMdldMb29WNlJGamphS3Y3bm5ra21D?oc=5",
+   "summary": "Euro starts the week under pressure as ECB meeting looms FXStreet",
+   "published": 1797260995,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797261559,
+   "id": "2e751f78500c14d8",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
