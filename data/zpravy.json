@@ -1,63 +1,5 @@
 {
  "articles": {
-  "b3d729270287b6f4": {
-   "title": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hbjlvQW8wVlFWel9NcUJ2REFlUm9HU2hlblg4T2lWdncza016TVFweGRfc1hoQTloQkIzemh5U2RzN1RmQnd2RFFGaDBibEJRWHhTQmRManlpYi1rcXk0N1dJOHBwZ3IxUWFGbmtZek1hb2tZNGNtZFlsUQ?oc=5",
-   "summary": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows Crypto Briefing",
-   "published": 1797106950,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797107470,
-   "id": "b3d729270287b6f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0fc5d8f2da5b2c8e": {
-   "title": "Encryption fears: Is bitcoin facing an existential threat? - Japan Today",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFBMakZ1RXZXeUdta21hUVFKalEtZkZjY1NfMjBKb3E4eFhfZ1pjUTRRTENoMk1wQ2tBMHRvSnVfLXBrbGw1d0FFS0I3Y2M1b0tDRGJmVHEtVzNHczJ0bTFPcXRha2JTVldORk1lV3NmeC1uYTVvU3FMaXM2WHR1ZXZuNnBnTWNxUnpubTFTUUtPTFh6TU1QYQ?oc=5",
-   "summary": "Encryption fears: Is bitcoin facing an existential threat? Japan Today",
-   "published": 1797106920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797108058,
-   "id": "0fc5d8f2da5b2c8e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9fe62f9bc440c0c5": {
-   "title": "From tulips and scrips to bitcoin and meme stocks – how the act of speculating became a financial mania - Japan Today",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYWFsQzFENVRSZ2dsSzhCYmt5NmdwWXdtZUNkUFdScmJraGJxb1JWTkxkWFdOV2VTcjF6WXZYaFlhdC1SS2lKTlUzU2VQeU1BbDRLWXp2RjkwenJGcE5Qb1htOXYzRlRVZlFDcUZpejdCcENVV1ZNc0hQQmxwdXhKSDNmc2UtS3gzNFQ5ckxLQ0RVTzQ3UkhkQWVoN3BWa0FxR0VTLWlqN2k2aFJyMkZKV1dSV3JBMUk1ZUtpZU1JdGVlMjJRVmc0UkVhUkY2eWVjbUdBZXVLQ2U1RC05RXdzeVlQeWxQR3VYQ0ZTNmlDQXRsSXM?oc=5",
-   "summary": "From tulips and scrips to bitcoin and meme stocks – how the act of speculating became a financial mania Japan Today",
-   "published": 1797107458,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797108058,
-   "id": "9fe62f9bc440c0c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fac49df260fc2985": {
    "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
    "link": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
@@ -273,26 +215,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "6fceb95f0053ac8f": {
-   "title": "Gemini Predicts XRP, Cardano and Stellar Prices if Fed Liquidity Improves - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa3hqODJGX1hsQmZxSkVzT0FwMS1VRS1qSlp1VEpaWE5TSm1nSFkyRV9aNEFWalN2eVdjbkJfUlMzblZIcGNxaVl1dnRzZ3Q0RDh1VFY0aFFUeTdSaVcyNEFJNVJvbHhJdjU4Q1djdFluRDIyRGwzeDJuajZrakJlTjRSZmlwSG40OXJmUU9uYXNTc25WcGlRVUkwVWh3bC1FbVA4Zk9SMHNNV1plenY3dHg3aWJLNVZRc2VmQkp4NTRGRUFmSW53TkV1OUt3cW95WUQyRFdneDU5el84QU1yeTNkU0dyX3pXckQ3ZGpJMA?oc=5",
-   "summary": "Gemini Predicts XRP, Cardano and Stellar Prices if Fed Liquidity Improves The Globe and Mail",
-   "published": 1797107108,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797109858,
-   "id": "6fceb95f0053ac8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "ADA"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "e4a7f0a72f0e200e": {
    "title": "XRP price at Dec 13, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
@@ -541,25 +463,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "3e114433200da1be": {
-   "title": "Cardano Enters a New Era as Charles Hoskinson Calls for Greater Transparency From Founding Entities - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ES3lYdGo3Z19SeTN4ejRCMFFUQTktdFBlYmxfMHFoNFFpdmhjOGZBb1piTjhKZG9OYzVnN1hZcDFkakIwb2dzRnU2WElILXlFUV94Rl9mMmV2Yk1OeVlYUUh4Y1k5ZFdMNkRIZDB3eGVack5xOGY3QkUteFVlY3M?oc=5",
-   "summary": "Cardano Enters a New Era as Charles Hoskinson Calls for Greater Transparency From Founding Entities Kriptofoni",
-   "published": 1797106980,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797111077,
-   "id": "3e114433200da1be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5eb82909b21199d4": {
    "title": "Bitcoin is Predicted to Reach $ 66,304 By Dec 17, 2026 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yaFI2Z1V5Nk1VQ19hcGt3QU0yTVNRNl9zaGtNVk9JZ2F4UXk3TDYzd1Vkd3pPYkxxLVRpQ3ZSTUtCQXctQURyWnhCbHNMeXVuR3JQVEItWjA?oc=5",
@@ -658,23 +561,6 @@
    "kind": "trhy",
    "first_seen": 1797111661,
    "id": "e58e0c2702e45279",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6c4c2791ad793170": {
-   "title": "Congress Squandered Its Chance to Get Answers from Huang - The Free Press",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORHlOanhYQzR6UTB1Q245WDFPcTB5MERnSV9DeGdLdGVERy1FeVo5TDVxYlkyQVBSWnIwbHZSc25ZQllXVDdsTGZNZmpIaGxkYlVlcW9KNDFHQ3VjWjAxb25CdXd2QjFJbVRlbVd6ZEpSc0s3N3JYX2dKZHRQNmxDZnRSZjE2NTZtUUIxSVlHNmJ1dw?oc=5",
-   "summary": "Congress Squandered Its Chance to Get Answers from Huang The Free Press",
-   "published": 1797107037,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797111661,
-   "id": "6c4c2791ad793170",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -8121,25 +8007,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "57dcbca2dc475494": {
-   "title": "Bitcoin’s Sleeping Whales Stir as 2011 and 2013 Wallets Move $26M - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTdEQ0pSUkZ2VHFYcDBEdkVoaDVrZ0VTWXVDbEZmRzVZZGV2cFlUWVo2OWhUbXV4aGpYWW1KOHhDWE9USkNBb3BQc21PQ2g4WGVIdjJwOG5WY1JOV0tfVTlEWVRUTVNVQkI1NUNPMVNwdW1qQmVlcDlWbWhTXzc4MmQ2TVh3bHVpaXJmR2Vxdm9pY0JZZC1tcUFYTUFGOGRNZ3VB?oc=5",
-   "summary": "Bitcoin’s Sleeping Whales Stir as 2011 and 2013 Wallets Move $26M Bitcoin News",
-   "published": 1797107400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797152483,
-   "id": "57dcbca2dc475494",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a5c44577fa0288ab": {
    "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It - TIKR.com",
@@ -27760,7 +27627,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "2d0ed07dce6b6269": {
    "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
@@ -29791,7 +29658,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f170ce17c73ab70c": {
    "title": "1 TAOTAO to ETH - Taotao to Ethereum Live Exchange Rate - Bleap",
@@ -32002,7 +31869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1cf270834153a0ef": {
    "title": "1 SNOWLOOP to ETH - Snowloop to Ethereum Live Exchange Rate - Bleap",
@@ -32021,7 +31888,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2c4e0b59f1b1230e": {
    "title": "1 ETH to WAHA - Ethereum to Waha Live Exchange Rate - Bleap",
@@ -57716,7 +57583,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "23284a025b8e60f7": {
    "title": "NEAR Intents posts record $1.8 billion week as Zcash trading rises, Delphi Digital says - Crypto Briefing",
@@ -58729,7 +58596,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0c27545f868d67d8": {
    "title": "1 ACT:C to ETH - Act C: The Cyberpocalypse to Ethereum Live Exchange Rate - Bleap",
@@ -58748,7 +58615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "17fdb2547b50055b": {
    "title": "1 TRUMPCHAN to BNB - Trump-chan to Binance Coin Live Exchange Rate - Bleap",
@@ -59577,7 +59444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "4566c567a91e2e79": {
    "title": "Aave Trades Near $88 as MiCA Debate Pressures Lending Model - www.tokenpost.com",
@@ -60536,6 +60403,99 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "5baf0d002eabb167": {
+   "title": "Extended to Require Delegation for XTEN Staking Rewards",
+   "link": "https://thedefiant.io/news/defi/extended-to-require-delegation-for-xten-staking-rewards",
+   "summary": "Stakers who choose a validator and delegate before 7 p.m. ET on Dec. 14 can keep earning without a gap. Delegating does not change their League tier.",
+   "published": 1797280068,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797280278,
+   "id": "5baf0d002eabb167",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d9cc5051e93ab8d": {
+   "title": "Here’s how we will know if know U.S. inflation is starting to slow",
+   "link": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+   "summary": "If inflation in the U.S. starts to cool off, the first signs should appear in the wholesale prices that businesses pays for supplies. Just don’t expect much evidence of that before the end of the year.",
+   "published": 1797279840,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797280278,
+   "id": "4d9cc5051e93ab8d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dab518061b1e2933": {
+   "title": "TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc's $14 Target by 2028? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOelVVb3I5bTlHSjFxQ0pybnpVTS1sNzFrMFNNODlZcGtGeTBFbjlOaFVmbWQ0VmVCYnFWeFMwdzRET19QUThmRHo0emEzYXNWd0xqdERkdFN6cVRFeFJZREVxdkxTOHJJOUlDUFZmamFtVDRQVEx3VGFaRUV6bjlnOWFqOUFPTldfOVBxejBiVjRoV2VGcnVGUnZBajBTZ3FFeE9uUFUzRlNBNXEwWGdoZEkzaWFsaW5XSFlxeVp3UjdxOTV5MHJkeFNvNmp2YnhmTWlvT1plTHNhVmxBaGlZM0lXMUZ2MURtb0I5WmVlSUo4M044ZGhTNHo0OFQwM0thV0NBQVFpZTg?oc=5",
+   "summary": "TeraWulf Is Down 32% in a Month Despite Its Pivot From Bitcoin Mining to AI Data Centers. Can WULF Stock Hit KeyBanc's $14 Target by 2028? 24/7 Wall St.",
+   "published": 1797267300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797280278,
+   "id": "dab518061b1e2933",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0da174eb533a3185": {
+   "title": "Bitcoin Faces 'Death Cross' in 3 Weeks—And Even $60,000 May Not Stop It - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMnJtcF9DM2N5RlRRZ19JTTJ2bG5HWTkzaVdrR0FoV2dWTWRTcXc3QkNxX3JheC1ieUc2cE92Z0tBeVFLT09zZEdaaWV4TndhV2xaQ1BHcXlxdVcwX0VHRUNIa3EwR2xwb2xBVV9VeWlMcDY0bmZHOUlJSEZJZGxvVmhJVFJmcDdPdHFqYmRZQnltb3N0SHFROTJ1aTlLSUpPOTFtVFRBem4yYzY5UkNlWG02U3NuUlN6cks0dlpXdzBMbUtocVlwOA?oc=5",
+   "summary": "Bitcoin Faces 'Death Cross' in 3 Weeks—And Even $60,000 May Not Stop It Benzinga",
+   "published": 1797276208,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797280278,
+   "id": "0da174eb533a3185",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75179746bff1cb81": {
+   "title": "1 THREE to XRP - three.ws to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzUGdBQ2J6LTk4OXYwdUlHTVVzNWZEcGNzYkFzQzZlU01YSVhadEVzRTdzRlRpOFZMQ3F0ekdOd3BMV2tsR3Z0QjJLb2VxQ3Ywb3BPY21xRm9IV1RO?oc=5",
+   "summary": "1 THREE to XRP - three.ws to Ripple Live Exchange Rate Bleap",
+   "published": 1797267751,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797280278,
+   "id": "75179746bff1cb81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
