@@ -21692,16 +21692,16 @@
   "195": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 80,
+   "quality": 81,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 18.7,
-    "RSI": 6.6,
+    "síla sentimentu": 18.0,
+    "RSI": 7.7,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 19",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 18",
    "entry": 46883,
    "sl": 47313.341977108685,
    "tp1": 46237.48703433697,
@@ -21716,13 +21716,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,15 (120 zpráv za 24 h)",
-    "trend: cena 46 844 $ pod 50h průměrem 47 573 $ (−1,53 %)",
-    "RSI 14: 35",
-    "ATR 14 h: 250,84 $ (0,54 %)",
+    "sentiment BTC −0,14 (117 zpráv za 24 h)",
+    "trend: cena 46 877 $ pod 50h průměrem 47 574 $ (−1,46 %)",
+    "RSI 14: 36",
+    "ATR 14 h: 235,28 $ (0,50 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures - CCN.com“; sentiment BTC −0,15 (120 zpráv za 24 h); trend: cena 46 844 $ pod 50h průměrem 47 573 $; RSI 14: 35",
+   "reason_short": "„Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures - CCN.com“; sentiment BTC −0,14 (117 zpráv za 24 h); trend: cena 46 877 $ pod 50h průměrem 47 574 $; RSI 14: 36",
    "news": [
     {
      "title": "Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures - CCN.com",
@@ -21741,7 +21741,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 313 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 737 $.",
    "ts": 1797214852,
-   "valid_until": 1797256258,
+   "valid_until": 1797256890,
    "paper": true,
    "trend_ok": true,
    "sma50": 47737.154,
@@ -21789,7 +21789,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4090.28
+    "notional_after": 4320.98
    },
    "id": "195",
    "status": "novy",
@@ -21797,7 +21797,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797249058,
+   "checked_ts": 1797249690,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797237663
   },
@@ -23298,8 +23298,8 @@
    "quality": 80,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 20.7,
-    "RSI": 4.4,
+    "síla sentimentu": 20.6,
+    "RSI": 4.7,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -23319,13 +23319,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment ETH −0,18 (39 zpráv za 24 h)",
-    "trend: cena 1 452 $ pod 50h průměrem 1 474 $ (−1,44 %)",
+    "sentiment ETH −0,18 (38 zpráv za 24 h)",
+    "trend: cena 1 453 $ pod 50h průměrem 1 474 $ (−1,41 %)",
     "RSI 14: 33",
-    "ATR 14 h: 8,797 $ (0,61 %)",
+    "ATR 14 h: 8,204 $ (0,56 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„Etherscan Discloses Server Breach After Security Review - The Defiant“; sentiment ETH −0,18 (39 zpráv za 24 h); trend: cena 1 452 $ pod 50h průměrem 1 474 $; RSI 14: 33",
+   "reason_short": "„Etherscan Discloses Server Breach After Security Review - The Defiant“; sentiment ETH −0,18 (38 zpráv za 24 h); trend: cena 1 453 $ pod 50h průměrem 1 474 $; RSI 14: 33",
    "news": [
     {
      "title": "Etherscan Discloses Server Breach After Security Review - The Defiant",
@@ -23344,7 +23344,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 468 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 475 $.",
    "ts": 1797237663,
-   "valid_until": 1797256258,
+   "valid_until": 1797256890,
    "paper": true,
    "trend_ok": true,
    "sma50": 1475.1772,
@@ -23392,7 +23392,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3679.46
+    "notional_after": 3908.73
    },
    "id": "209",
    "status": "novy",
@@ -23400,7 +23400,7 @@
    "messages": [
     3617
    ],
-   "checked_ts": 1797249058,
+   "checked_ts": 1797249690,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 17, síla sentimentu 13\n\nVstup: <b>1 472 $</b>\nStop-loss: <b>1 486 $</b> (1,5 × ATR)\nCíl 1: <b>1 451 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 444 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,61045 ETH ≈ 898,52 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnYtSVMzbjhwcmUwa0U3anVYQ3AyRkxsTmhfUE9WVUp0UE9QRmg2S2JvUExoS0VkZ2pTS2JpbTFfVkpWY21nNWo2ODBIZ3c2LWVtZDFCem9VYnhmVm9rWWJmOEJ5QmpFdkZmcmNXeU5lQngzMHBHTEZQSlFLYkVRVjE3MmlDYTBYS1JvbVV3Sm9CeVNHeFE?oc=5\">Etherscan Discloses Server Breach After Security Review - The Defiant</a> (Google News: ethereum, −0,80, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXNmMU9WcURIelEweWM3SXEtV0FiVkNoQkUxZGxJZXloVk5COHBNOUMyWExMNHlHSlBkYW1ieWdGQTZnbHBJYWlDUm1HdEdVMVZDbVVhUDB5X0RfMmpBUjg3U1ptaTFjV1FpN09CUUhGbF93UjI5VzBueGg4eHp4c0FKa3BvR2lLYTNRUUxRb2ZVSkJCMmxBNU1mUXNvVDBNdnNrSFBYM0lBS0NNMFVDaU9KME13SndkTUtBWNIBvAFBVV95cUxPV3YxWTNiREJjRm5kQ1BpU0JsajZ0ZXQ3RGhZV01VeUx4VUNDYzJnNGloY2ozUEtsLV9PZjVrUk92dEpMWlZtTzhfdTY4Y1dpbkQzT0V6WHF5S2JnQWluZ2R0Nm9uTG1VTmZSd3BsTUxxeklCYzFJWTRaZGNVLUE3M1dGMnNibVNkVC1TMVRUYjNoaDRaSXhHdDJkMGpuOEx3REVzWmNMWjV1MjdXVXpmMGR5LXhwZ2xSRnBrNA?oc=5\">Hong Kong man loses HK$15 million in Ethereum romance scam - South China Morning Post</a> (Google News: ethereum, −0,96)\n• sentiment ETH −0,05 (34 zpráv za 24 h)\n• trend: cena 1 472 $ pod 50h průměrem 1 477 $ (−0,34 %)\n• RSI 14: 47\n• ATR 14 h: 9,159 $ (0,62 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 486 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 477 $.\n⏳ Platí do 11:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 43×, úspěšnost 42 %, průměr +0,00R\n🥈 Druhý nejlepší: BTC short se skóre 73\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797244275
   },

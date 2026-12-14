@@ -13,8 +13,10 @@
    "direction": "short",
    "since": 1797240069,
    "until": 1797247269,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
