@@ -16,15 +16,15 @@
    "risk_usd": 44.2,
    "notional": 4533.2,
    "entry_ts": 1797225062,
-   "checked": 1797232861,
+   "checked": 1797233477,
    "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment SOL −0,08 (13 zpráv za 24 h); trend: cena 57,92 $ nad 50h průměrem 57,70 $; RSI 14: 58",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.74,
-   "last_price": 57.97,
+   "unrealized": -14.13,
+   "last_price": 57.78,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 11.05,
    "notional": 1132.37,
    "entry_ts": 1797232270,
-   "checked": 1797232861,
+   "checked": 1797233477,
    "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment ETH +0,05 (33 zpráv za 24 h); trend: cena 1 487 $ nad 50h průměrem 1 477 $; RSI 14: 60",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.86,
-   "last_price": 1484.22,
+   "unrealized": -6.03,
+   "last_price": 1480.06,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -4791,14 +4791,14 @@
   ],
   [
    1797230470,
-   2208.05
+   2190.01
   ]
  ],
  "next_id": 63,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797232861,
-  2208.05
+  1797233477,
+  2190.01
  ]
 }
