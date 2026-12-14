@@ -140,17 +140,10 @@
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
-   "since": 1797213066,
-   "until": 1797220266,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     64
-    ]
-   ],
-   "confirm_ts": 1797217200,
-   "confirm_price": 450.5
+   "since": 1797224489,
+   "until": 1797231689,
+   "status": null,
+   "trades": []
   },
   "XRP-long": {
    "coin": "XRP",
