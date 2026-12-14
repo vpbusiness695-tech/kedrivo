@@ -16,15 +16,15 @@
    "risk_usd": 9.88,
    "notional": 943.62,
    "entry_ts": 1797237069,
-   "checked": 1797256260,
+   "checked": 1797256900,
    "reason": "„Hylo exploit drains $9.86 million from Solana protocol - grafa.com“; sentiment SOL −0,34 (15 zpráv za 24 h); trend: cena 57,53 $ pod 50h průměrem 57,69 $; RSI 14: 46",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.28,
-   "last_price": 57.69,
+   "unrealized": -0.5,
+   "last_price": 57.52,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 43.1,
    "notional": 3936.17,
    "entry_ts": 1797240673,
-   "checked": 1797256260,
+   "checked": 1797256900,
    "reason": "„Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls“; sentiment LINK −0,09 (3 zpráv za 24 h); trend: cena 7,200 $ pod 50h průměrem 7,239 $; RSI 14: 42",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -18.06,
-   "last_price": 7.228,
+   "unrealized": -12.6,
+   "last_price": 7.218,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -8879,14 +8879,14 @@
   ],
   [
    1797253854,
-   2106.94
+   2115.18
   ]
  ],
  "next_id": 125,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797256260,
-  2106.94
+  1797256900,
+  2115.18
  ]
 }
