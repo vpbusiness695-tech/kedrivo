@@ -16,15 +16,15 @@
    "risk_usd": 44.2,
    "notional": 4533.2,
    "entry_ts": 1797225062,
-   "checked": 1797229877,
+   "checked": 1797230470,
    "reason": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment SOL −0,08 (13 zpráv za 24 h); trend: cena 57,92 $ nad 50h průměrem 57,70 $; RSI 14: 58",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 13.26,
-   "last_price": 58.13,
+   "unrealized": 10.13,
+   "last_price": 58.09,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -4736,6 +4736,10 @@
   [
    1797226283,
    2223.43
+  ],
+  [
+   1797230470,
+   2220.3
   ]
  ],
  "next_id": 62,

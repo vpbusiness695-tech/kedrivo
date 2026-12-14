@@ -1,45 +1,5 @@
 {
  "articles": {
-  "8bc64f30baea4610": {
-   "title": "Hylo Offers 10% Bounty to Recover Funds From Exploit",
-   "link": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
-   "summary": "The Solana protocol says its Earn Pool lost 9.86 million hyUSD and estimates the attacker netted $5.19 million.",
-   "published": 1797057140,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797057658,
-   "id": "8bc64f30baea4610",
-   "score": -0.848,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "91fe8022ee18f086": {
-   "title": "Bitcoin holds near $47,600 as crypto markets face pressure - UkrMedia News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yUWUwUXJXT085U29ReXFwWF9Tck9JYXo0MmxUUFljSTF6NEo4OEJuZXZhc3hHZ3NtbFZQZTJGOGVZUFdyR05UOXN0b0dZWDl6Q2xjNWNFbUxxZXFVOF83SklpV09UQ2wzOFVqVmZJZVVWbkVpWXJCUHFoUGZPQQ?oc=5",
-   "summary": "Bitcoin holds near $47,600 as crypto markets face pressure UkrMedia News",
-   "published": 1797057119,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797057658,
-   "id": "91fe8022ee18f086",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4337a9a489ae1951": {
    "title": "MetaMask to End Validator and Pooled Staking Jan. 31",
    "link": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
@@ -54,42 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5559bc5a19e9fef3": {
-   "title": "Crypto Weekly Roundup: Did AI Find a Math Flaw? Nasdaq Has a Twist - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWU9QZjk0MS11Z1lYUV9wMmdaMGpEQ0cxLS1wbmFXM3o2dzlOTDd1ckxrdkNIQVc1NHBrejNrdEdxWVd1aGphT3FpRUJlVWUtYzZKWFRCS3RnREFzbHZDUUlTTzZzZHVvVy1veENvZ0s2V3c3dWgwMFlqWFhtMXZBTE5NOUItNEhVVFQ3bW1yMHE?oc=5",
-   "summary": "Crypto Weekly Roundup: Did AI Find a Math Flaw? Nasdaq Has a Twist CoinGabbar",
-   "published": 1797057600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797058267,
-   "id": "5559bc5a19e9fef3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "83463d19cde48fae": {
-   "title": "Cardano Governance Shift: Could the Exit of Major DReps Mean for ADA - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLVR5OWo1VWtIWEJ3UUJRcWxvQ0NZeFBjaHFJX2RhS3BGbTBGWWxhSk4tcXJuQlY2Q0J0S2RoUjd4QUdxRnFQV2hudGhSVGRtMS1wQ0FCOS15RzlhYVREV0s5Z3lzODlaekktVGRyVXpWWHpjOUtjYk9xSGVRY2g3OS10NzBWb1hyRUE?oc=5",
-   "summary": "Cardano Governance Shift: Could the Exit of Major DReps Mean for ADA CoinGabbar",
-   "published": 1797057458,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797058267,
-   "id": "83463d19cde48fae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -319,25 +243,6 @@
    "id": "f609aa5f0640b453",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "435306d28ea870a8": {
-   "title": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHZNNjhacEMwb1NxOHV1aWxMNEg1RW1yY1A0NzAycWRlbDZScmxZRlN6alNCSGdEdzZ4TEFNQ0JGeTBTMHgyNFBpYmVMdkxFS2Qyckk3ZDN4TkNKc2M4NEMtN1RsNzdEMjViWk1TZFZyXzRWNGkyNkVNdFJuM1Y5cWRUSFNMOGFMRkZtSWp3bTBXMktFQmFVLWg4R2ZWY19MVm90N1RCQU5pcmpjcHZtU3lJNTFnZ9IBuwFBVV95cUxQZmFtUFVZYmZoUngyTzdlVDZqYTNXZFRFSlFwNXdYNVo4SHdDM1ZFQ2pxTEtXX0NybFhXeVRRTndoTXlSc2l5X2ROeEJlR3NSbE02RVZGNjAwZ3pLU2lxZE9DWTJSQnBpal9sbnVhOXFTZ3k4NURFRUU0VWF3aVVaSFMyWXF4YjA0eTd6eE9hRjNtRGNDcUlJdTlMY3ZSMHBZbnFoZ0dsb0lBdW92a3JCWEY2UDZ3ZVN3MDRN?oc=5",
-   "summary": "Nvidia Stock Volatility: Jensen Huang’s Company Loses $2.9 Trillion in 66 Days Coinpedia",
-   "published": 1797057587,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797060068,
-   "id": "435306d28ea870a8",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -724,25 +629,6 @@
    "words": [],
    "coins": [
     "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46cf0a0b3159d574": {
-   "title": "Labor Department Safe Harbor Shields 401(k) Fiduciaries Adding Bitcoin Funds - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTkZUajQ2Mm5xNnYtYXZzLVozTl95VEJINFgtS3BhaEdaaTRGRDFMZjg5QlBkSG9TNkdKWDRUdEJuMko3aElQZlZkYTBRYk0wUnpnN1NKU0loblVyM3Y2TjhqNms5UVZYblI1c29CZHFRSTU5b1F3T1JVZnFuX0dfNFBjN2l5V1h2R2RURGQybkxlX0pmeWNkUWNxbXloWFhFcEloQWlfcEpkN3VxQk9MZnU2VGg2UQ?oc=5",
-   "summary": "Labor Department Safe Harbor Shields 401(k) Fiduciaries Adding Bitcoin Funds OneBullEx",
-   "published": 1797057616,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797062488,
-   "id": "46cf0a0b3159d574",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -4279,27 +4165,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b06547ed21304e4d": {
-   "title": "Solana Foundation Launches Post-Quantum Working Group as 83 Crypto Firms Commit to Stronger Security - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPblRtX0VJaGVZc3dVMDdrS0RNbHpOMHlHNkU3U2ZmOENJQjh2TlZWS2s1N2pNQlBYeHg2NVN4TjFHM2x4eDBoQkhOVko4QUV1TGlVaEs4bWMyOUR5a0ZSd2s1cS1GSi0xNE9uWFVuUmtUZ29lWjhiVU1zaDd3ZzFWTW1SbTNtUjNaOFJ5QnlWWXg5Rnk3azB4RGVncjBlYjk1bVNwbl95REtCSDQxb2EtOVRhUTl2RW9ISWRKa2lmSjZZM2M?oc=5",
-   "summary": "Solana Foundation Launches Post-Quantum Working Group as 83 Crypto Firms Commit to Stronger Security Tekedia",
-   "published": 1797057386,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797075661,
-   "id": "b06547ed21304e4d",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -23014,7 +22879,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0128d363f8648554": {
    "title": "What Is LayerZero? How ZRO Works Ahead of Its Next Token Unlock - CoinGabbar",
@@ -49719,6 +49584,169 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "720a0d041653d957": {
+   "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWXRSa0JUWXRvallSVWRaR19GLXg5TkNabEYzaDdpbGk5UkI2c0kxQS12NEZDQmg3NzgxX0VJMlItaDZoYWd0c1diX0M3VUZYak5vSmw2azhvZ3dHRF9UZ2VJUjdnempNbExzNTh2OTVwMDJmWXlCejdwcEhIdTVpOXhGQ0JYU0RnLVNKNV90eExtMWQ4cEROWU1Pam9UTEdBTkUzT0VmMDNYOTJIUGRONTJjVlNIaG5vTlFZUC1PX0RpZEVx?oc=5",
+   "summary": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 CoinDesk",
+   "published": 1797229794,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797230470,
+   "id": "720a0d041653d957",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "67eca392a0df857f": {
+   "title": "Solana holds steady amid buyer support and neutral intraday momentum - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjlTRFIxMDJ0R0kyc2dEbXVQOHlRZUhKUlFSOFBFclRnSExINHVldWFYcmZ6VzVldXNiZUZkdXN6MXRBZms2azl3REwza19IZEwzVkxoWkNSRDFndlJEYU14YURVTUpLOF90bmFIUjZjcUxRRktBNzFZSTl3NHFfQzRrM296R2I5QmVZSzU2WjV1cGx5MVdnRUhR?oc=5",
+   "summary": "Solana holds steady amid buyer support and neutral intraday momentum Traders Union",
+   "published": 1797229705,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797230470,
+   "id": "67eca392a0df857f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "497c8f9baa4a2339": {
+   "title": "Debate Flares Over 20% Cap on Exchange Major Shareholders as Delay Fears Grow for Digital Asset Basic Act - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KeGVNV0lqeU1weVFsNkRwVEJvWVhIVHdGc2NIUkdWNFdkREpPcDh1dVBzMnF5MC02cUE3ODBORmo2V21JRGItUk1SSGNJa18wZms2Vg?oc=5",
+   "summary": "Debate Flares Over 20% Cap on Exchange Major Shareholders as Delay Fears Grow for Digital Asset Basic Act bloomingbit",
+   "published": 1797230172,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797230470,
+   "id": "497c8f9baa4a2339",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ce46ac82fa05fe8": {
+   "title": "How Australians can buy, sell and invest in property with crypto - Property Update",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdVp1VGJOMzVZQkk4V2RDNVJhLWd6WEtxVnl1Q2hPb08xdUVkak0wQVEwS0R3Nnlod2lrRXNzbDBmMG42ektNTElnN3k1bG1WMXBBZGROcVVqYVUtRTZ4SmFsa0xkQmRzUjROWXJ6NHJNYXZkOWlxZDlaTUg3eE9PX2h4ZTY4V1JTUUVTVXFkTG1vVkNOUEZjSzNqRGJIc0FHWEE0RDl4eTljeExfV2JSWjdXc3hiSzBoUjN6cUJqSTRoZFBlMjIwRkdzbTREWnJYclN6dUxWWWdYbTNocmhqTWlzU2Rpc211eVFOV1lQWnB1cmc5QnVwLVBnU0RsTlBmTGdFaEstUTdnZGNtejVkbFlETFBpTk5OSWNYcE9FNjVvcnVfUnBqeg?oc=5",
+   "summary": "How Australians can buy, sell and invest in property with crypto Property Update",
+   "published": 1797229040,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797230470,
+   "id": "6ce46ac82fa05fe8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "619dae6f915e10f8": {
+   "title": "Kalshi Asks Supreme Court to Wait for CFTC Rules to Settle - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0VE1KU3pVRldBV0ZUU1FoUjdzZDZSU1JTakpIdnlqd1lDbDJoVlV5NW13RGJlanNBdlh4QjduMUFOTTV6U09EV0JXbG1pZnVuTzhpNHRuMERrTlI5bjdlNDROY21BQnItZHc?oc=5",
+   "summary": "Kalshi Asks Supreme Court to Wait for CFTC Rules to Settle Altcoin Buzz",
+   "published": 1797229692,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797230470,
+   "id": "619dae6f915e10f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64c32fd3050fc67b": {
+   "title": "Bitcoin $100K in 2027: Grayscale Finds 28% Odds 'Strikingly Conservative' - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFNpcllRaWVEc1VWamUwdTk3bmloOUlzRTIwYm5YYjZpdzhvYnVzUlJ0UG1paTh1MkliRlhKTldfTUdyZlZVM1VLdjFnU3ZkYmM5eWJnQWtpYUxGS3MwZWxTYWJzM1N5S3JvUWJjZ0dYMTMzM0VEcWpPbjVOMVB5V2dXSjNXZ0g1SFNweldWY2FMMENPS0FLQU9kWHIzS1VKOXhHdmFB?oc=5",
+   "summary": "Bitcoin $100K in 2027: Grayscale Finds 28% Odds 'Strikingly Conservative' Bitcoin News",
+   "published": 1797219000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797230470,
+   "id": "64c32fd3050fc67b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af9299291c078a95": {
+   "title": "Did The Market Read Nvidia Stock Right? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGF4aW01OEZYTUdxRHJTZjdRV2xCcEE4Rk9lU0RxWm9zelJJcmlPaFRlelJ4Tzc1RVdTUUVueWxfQ09CSkRkRDh4eDUzZjNXSzNOcjBGTTJBSEJGRk9GMlR5dGpQMUFOMzNGb1RIb19YT2ppNGF0Q3B2SHlKa09Sa0N2SFNicTZ6S004Y0R2T1JldjRSM0x0blpDdVVQNTRP?oc=5",
+   "summary": "Did The Market Read Nvidia Stock Right? Trefis",
+   "published": 1797228728,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797230470,
+   "id": "af9299291c078a95",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43547b0734994ba3": {
+   "title": "Klay Group’s Aadil Ebrahim says Nvidia should cut its revenue forecast - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONm1uSW1QSExxMnVrVEhfY3ZFbnZtbjJKMzNsb0VxZHlhZzZveENsVHRzLVBhRzc1cFRtV3pXbGxyeTR2TkRXU0xnNm9NbkNMM1JHVDlCX01IT1RHblF1VmV6Ty1IUkZfX2NqY3k1dkZNOGJXZTgxQUZ2ckh3Um4yZlRBWERwb1ZLWWNqa2NCQjZQTFAyN2NrVjV0a01FNWJiWFNZajZKYTRfNTJEdVZYVUFKUEhnLUhZUWd2djJzTmZoOVl1OGJOZFdxVHdQWDJJ?oc=5",
+   "summary": "Klay Group’s Aadil Ebrahim says Nvidia should cut its revenue forecast TradingView",
+   "published": 1797227640,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797230470,
+   "id": "43547b0734994ba3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "278bf124df3a30b6": {
+   "title": "UBS sees two Fed rate hikes in 2027, revises outlook - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0ZVcXhOWjd3ekxibWl0MlpvVEU5dkt6YjVNTjZQSlB5bER4US1OQ0UtRjZranZSMXhTY1ppZmdMdG04T3kwQ2J2UXlvT1FFNkFPZ0V4X3VXa1JIMWNoMXpROE4wOXp3cjQyTXRmSXZxelYxaHlYanNQTlRnM09yOFFVVi1URzBmbHp0Qi0tR2RCUGkteEgtT2tUN3plQlY0UE9mSTV6WFhIbFlsbjdLTVVvT2ZhT0NON200Mk5rZ0VVUEFJNUxSLUJlTUdPSTRhSWtIWHJTa2TSAd4BQVVfeXFMTkdYcUdKU2NQekFBZkVONm1FekR4OWNjQlFkOU9GOHFscWlSTjBZT2N0TzFSQUdGX0RaTGlaSFJ2Tm1rbjRpLUM1M0JTS2FTZEVhbEF5R3NtZDA5Ry1BSVhGY0NrY1NFUDdOT1hDWGVLYlljOXZHYUJURWJrd2hXR0NwM3N3TlIyWmZ0RGplMWtCWExFT2hnT2J6cmxFeXR6S293UGZlcDhhZ253SVJlX211eEtPX2dpMzVESDRPbTlxNHMzdzZmZEYwNHhnQU8zOTJ2SW56Q0I2RC0yV2NB?oc=5",
+   "summary": "UBS sees two Fed rate hikes in 2027, revises outlook The Economic Times",
+   "published": 1797225655,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797230470,
+   "id": "278bf124df3a30b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
