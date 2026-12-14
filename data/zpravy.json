@@ -1,65 +1,5 @@
 {
  "articles": {
-  "bb6d643c706ad570": {
-   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
-   "published": 1797066780,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797067261,
-   "id": "bb6d643c706ad570",
-   "score": -0.197,
-   "words": [
-    "drop",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "123097c103e137a4": {
-   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa19rRUJiMHRWUG9jZ1M5REMySzdtd05ZY1lfSjg4dG8ycnpyenM0c2hfRGduOVBGWUt4YUpHOW1oWWc2WU93bGZZU0dTR2xRVnR2ck9RQ0s5ZGtGTTFtdUwtRUVqYTNpdjhyU2taWGUxRERBSlo1QnZtR2JnYjNzb0Q4eDR5cjgtOGRUaTlDYVNIakVRcWk2azFmakh4NlBOdmh3eXZlZXNheVZCSWo3dWFxNjdsb3kwRWxBZDJ3SnhQWHFtTFF0d19LLWJHekpZbi1R?oc=5",
-   "summary": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report TradingView",
-   "published": 1797066780,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797067261,
-   "id": "123097c103e137a4",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "cf5a7769b22bbc6f": {
-   "title": "Flash commentary: Fed lifts US rates - UBS",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjVYd2NlejNQZmUwSWRDQkZsRDgzX3V2M2x3YkVqamhsTkxPb2ZaMkV6SkZKOXVZWFFxZWZsSkYzcFR1WGRJeVpITGxXeER5U3NteXN0bEMxTHAydDZ1QnJna1VFNjg5VlBoUVlSaFJvUmFWaXR0clhGNFNSZ1JYeEZRZ2RhSkJ4eEdNdHlNRXNJMXRUaXcwbVBVUm1lNUE?oc=5",
-   "summary": "Flash commentary: Fed lifts US rates UBS",
-   "published": 1797067187,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797067261,
-   "id": "cf5a7769b22bbc6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "e1fbf1bc3ed9fac1": {
    "title": "Bitcoin Cryptography Upgrade: Adam Back Favors SHRINCS Plus a Curve - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa212WllnRTJQSVBfOWZBcXRrUV96a0IzMVhZZDk2T3Q3Z0t3S3hiS01zRnFqejlDRnVRNEUyTWVpZzZ1N1oxWjlCYzRZc0hFaUdaNll0RlpwZ0cxOEVCTW9zY1pRUDJ3NnAwTDEydGJDY25xR1J0OUxnLUtkcTQ0S1lEeUZMcG1T?oc=5",
@@ -3404,26 +3344,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "683ffd8ae273930c": {
-   "title": "1 ETH to XRP - Ethereum to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HS3cyb2kxWEUxUDUzM3VfdGN2bEdwWlFjQnNoaHVjWFF0OEkzcjE3R3lrZV83T054eVZrMnltd1prblQ2QW01RE5CX0VNSTBGRkxMWVprMDRxZw?oc=5",
-   "summary": "1 ETH to XRP - Ethereum to Ripple Live Exchange Rate Bleap",
-   "published": 1797066834,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797086460,
-   "id": "683ffd8ae273930c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "4f2a35281a009ddd": {
    "title": "1 SNOWBALL to BNB - snowball-v3 to Binance Coin Live Exchange Rate - Bleap",
@@ -11197,25 +11117,6 @@
    "id": "c4d595b4af0b523e",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6d613ed9738273ab": {
-   "title": "Zcash Gains Attention as a Private Crypto Store of Value - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTFWMkNuOUpycFAxVTJmckwzbVR1YmhIaWZ6cmIxXzBDaTl0ZUNKRzE3cDFlclFvRVZPeHZWT19tazhFSFkyR1BHUG93V2t4RV9OMGJ2S1k2U09TRVAtNHB6c2tza2h5d2pfMzZxOEFDOWRmNzNmdU9HVGJ4WVJGZ3dLNTcwV1dB?oc=5",
-   "summary": "Zcash Gains Attention as a Private Crypto Store of Value Coinfomania",
-   "published": 1797067103,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797114064,
-   "id": "6d613ed9738273ab",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -22277,7 +22178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7b2de51f2a9ba59a": {
    "title": "Bitcoin Developer Warns of Private Key Hack Risk by 2027 - ForkLog",
@@ -24975,7 +24876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "168844a5cdc5e2ed": {
    "title": "How a Bitcoin ETF can record an inflow without a new market purchase - CryptoSlate",
@@ -33450,7 +33351,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7c5e99e2ddf765d6": {
    "title": "Reflect freezes eHYUSD withdrawals after the Hylo exploit cuts its value by 78% - Startup Fortune",
@@ -34484,7 +34385,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "894dec0dfc076524": {
    "title": "Who Is Austan Goolsbee? Chicago Fed President and Economist - Phemex",
@@ -44025,7 +43926,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a0432fc413769612": {
    "title": "1 ETH to NFL - Ethereum to NFL Legends Live Exchange Rate - Bleap",
@@ -46097,7 +45998,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "17a9473e9c4940b0": {
    "title": "Gold falls as Fed rate-hike expectations weigh on prices - سانا",
@@ -47188,7 +47089,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ab79a27a77cee9a0": {
    "title": "Gold slips on Fed rate-hike fears; inflation data in focus - BusinessLine",
@@ -47205,7 +47106,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "10f4b215389deca2": {
    "title": "Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg.com",
@@ -47534,7 +47435,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9ed860a594af1d4d": {
    "title": "South Korea to Launch Three Free Public AI Assistants",
@@ -48286,7 +48187,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b1e3b061b76aa604": {
    "title": "Can AI Break Bitcoin? What the Anthropic–OpenAI Cryptography Warning Actually Says: By Andrii Bilous - Finextra Research",
@@ -49554,6 +49455,123 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "378d1775534e0328": {
+   "title": "Cosmos Hub’s ATOM Trades Below $1, Above December Low",
+   "link": "https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low",
+   "summary": "ATOM fell much more than bitcoin or ether over the past week, but it was still above the record low CoinGecko logged on Dec. 4.",
+   "published": 1797239838,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797240069,
+   "id": "378d1775534e0328",
+   "score": 0.149,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef93e9e4f378542f": {
+   "title": "Ethereum Classic Slips 3.28% to $4.83 as Intraday Reversal Wipes Out Earlier Gain - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fTmdmN3pGaG9mQ2NjdlQwY05qNGpLNHZTTHZacHhGOEVxMjMyWmZRYW1fb3h1NEVmT3hGRllsbm9uS2NJZUd5eWlneDFlYkIyb0xreDM0S1RMano4RTlWYUpLMEhBOVRoOGJkSkNnVWZCbDR4bkE?oc=5",
+   "summary": "Ethereum Classic Slips 3.28% to $4.83 as Intraday Reversal Wipes Out Earlier Gain BigGo Finance",
+   "published": 1797239100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797240069,
+   "id": "ef93e9e4f378542f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4e508a0679dcbb3": {
+   "title": "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YZGRiQ0lfT1lQZHpBNm84TlF3SjNiZHMyLVVHaDd5a3FPTlRuQ0xyS2MwRXZtWWRJbWg3Z1BMVTBsVEtLdldYSGctbldEV0Iwckd2U1VON0h6TXdFRHB6MW9iMTVKQjBKSlE?oc=5",
+   "summary": "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead BeInCrypto",
+   "published": 1797231493,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797240069,
+   "id": "b4e508a0679dcbb3",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ee6372ffc2de6c72": {
+   "title": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RNWhXaWtLejJGcGdjU3ZlVmJwdnVoamlCRkMzbEtqZWx4YS01NzExTnUtVlBzMXVYN1p2R3oxUlV2ZV8zeENjc0doQkgxZVZ5NEdUNng4dGpPdzRpdzh3VWQxMUpXWXpzejJF?oc=5",
+   "summary": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December BeInCrypto",
+   "published": 1797236167,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797240069,
+   "id": "ee6372ffc2de6c72",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31c5f1e974c5c407": {
+   "title": "Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXZmdm9XSkpxbGpVSmlTb2liWG9KSUp4cmxKeFNKRG5vYnR2VGZYVmo3MlE4Nnh1QzctdDlCT3lUSzM1aENMYXpXVFpPdHNpMWhjT1daVTdqR1N3RWdvbjJzellsbFlKUWZmYUVCTXNNMjhmbklwN1lFckVkb2EyNHNlUHhoMGZEVnZYSE9iSm51MkFqS2paVQ?oc=5",
+   "summary": "Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away Yahoo Finance",
+   "published": 1797226740,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797240069,
+   "id": "31c5f1e974c5c407",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e4890061e401ba8": {
+   "title": "Gold slips on Fed rate-hike fears; inflation data in focus - The Star",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd19jT19VUExWLUJXM2c5MXB4Q1ZMZzFFYWNTejQ4Z1NTLUUwYldIQkIyTDdEZWN1N1N2MXc0bFBUb0w0ZmRYcUdvbW9HZU5RNjZpRGhrQmhiUDgzdDZ1TnQtRnVOVjk5N0p3eFB1dy0tVFhaaUdQX2cwMkwxamZZQkdYLThISW1DLS1VSzEyNHJiN0J2ODFnc3l6TmFWT0tORXhNcHliX0NDRHVJeER0Vk1DclJmcnRlWGc?oc=5",
+   "summary": "Gold slips on Fed rate-hike fears; inflation data in focus The Star",
+   "published": 1797235020,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797240069,
+   "id": "1e4890061e401ba8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
