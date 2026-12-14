@@ -1,22 +1,5 @@
 {
  "articles": {
-  "3d0ec4c69798a646": {
-   "title": "Flash commentary: Fed lifts US rates - UBS",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGVBZHNsY280Q3d6VmUzVHpNSmFBMVN2TG5aRGVqSk0yazVubXFRelh2TUhiTlhWUFpMdkpQX2M0SUh3dVlJTE4wVHdndm1BcFhfS0dwWHgzRTYzQVdfMzFWSDRMTkR2M3BXMDcweS1JSk96YjBJUnBDUkxhWEJKQlF2VWZVTlRjNkltZURobjZQZkJNMExEQnh4Q2dmV2M?oc=5",
-   "summary": "Flash commentary: Fed lifts US rates UBS",
-   "published": 1797070585,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797070859,
-   "id": "3d0ec4c69798a646",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "85faf737d4209535": {
    "title": "Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit - CoinGape",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWFnNzVSMnhlams1UEFYOEdEaDdmcWJ4Z0ZpTlBkVlZQUWdUSDA4STEzTUJrYkozZzNkVFVjS2piVTVaMUZDSVhJVEFZOXJ2RlBlbU53Tksyd1A4VFJHMGpVeUNKZlp5YjJNcnplYVYwYnFXcVh1ZW9iQUJ2R2hqZy1RcW1iczFE?oc=5",
@@ -37,26 +20,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "e7cc013904a42ae7": {
-   "title": "Crypto Market Outlook: Can Santa Rally Defy $1.06B in ETF Outflows? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVdMb2ZBZTQ0WDZCNmdXNy1IV28wT1FkSHVBUEJadUVDRHIySnE0dmJFckVGT2ZnVzBSSDJiUlFSdGhiVnR6a1dCS3BkV2hWamt6OXN2Q2lXTmVLMS1XSDR6d2lfWUVnV1MzZlIyeFRWdFdZRjhkVEI1TEtiWnlBQnZDemIyTV9PUzRBdFNiOA?oc=5",
-   "summary": "Crypto Market Outlook: Can Santa Rally Defy $1.06B in ETF Outflows? CoinGabbar",
-   "published": 1797070800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797071467,
-   "id": "e7cc013904a42ae7",
-   "score": 0.149,
-   "words": [
-    "outflows",
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "9a353290718e7dd3": {
@@ -93,27 +56,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "4fb8653ff1b595e2": {
-   "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
-   "summary": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? Yahoo Finance",
-   "published": 1797070396,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797072060,
-   "id": "4fb8653ff1b595e2",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "143127355b82b536": {
@@ -265,23 +207,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "5494862a66d1860f": {
-   "title": "Fed raises rates, signals more hikes in 2027 to fight inflation - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczU2bDdSQjFyRHFFRXBzWEQ1d3FfSGJENlpWZmdhRFhqTW1OUGdaRGcxN1lINjJhZjY4YldvVTZnOUhidTJXOUpjZHM1RGI1U3IzREhaV0NidWVXZ1pkYkxwdE55OFZDR3pXV1ExNkFkeEh5Wi0weDJxN1Y2VTNlQzFod0g3Q3ZSdTdHSk9hdUZPa0p2?oc=5",
-   "summary": "Fed raises rates, signals more hikes in 2027 to fight inflation Crypto Briefing",
-   "published": 1797070791,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797073863,
-   "id": "5494862a66d1860f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "d0b6c695be239451": {
@@ -1405,27 +1330,6 @@
    "id": "2c6cf73aa9adf0fd",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5830f5a8e6921ed0": {
-   "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0k2WUx1dzQ3WVhqNnk5ckVVcGtkeWxSUWRNVXp5dnUydjN5alZqSGlUS0RqSFYwWmtRUWVLZDRHVnRyQ3RUWExPTjNvUTJmS1RxbENOeHdudm1LVGYtRm5XcDdLSjhiclZyNmlieVJ5UDBqMkk1ckwwTlcwMU9hUVJNTmpqZw?oc=5",
-   "summary": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? Yahoo! Finance Canada",
-   "published": 1797070396,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797079262,
-   "id": "5830f5a8e6921ed0",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
    "coins": [
     "BTC"
    ],
@@ -13595,23 +13499,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "28c82202c744cfc2": {
-   "title": "David Sacks Anthropic Charge: 4 AI Rules in Dispute - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkxhNnA4NWF1NkowMXlGQk12cFdIMGt5V3JCTUFScjVIMmpkZXBWTDZRdkFObUFrcGFMN1VyNFhCcDdfOGJ0ZlRrWU1TS0kzS1Y5S29INjMxeFRhSmtSX3hiQTFvbVJ3MEo2enBiZjdQQllZSGJsX0hwalN3aXVDQ2daZUhXRHN2cDhlMVl3?oc=5",
-   "summary": "David Sacks Anthropic Charge: 4 AI Rules in Dispute shattered.io",
-   "published": 1797070856,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797132669,
-   "id": "28c82202c744cfc2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3967ad1b64840d40": {
    "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc096XzZyM3BZajBWNnR6N0F3b0ItM213MHFUX0UwV0J4c2FHTlNtTWxNWnZkQUV1cmUwLW5BQ2JfMTJXcU1kb3VPako3U2pKVi1WVDNTU0tlelVvRDI2UV85azVxV1NaeW1IWU05azFTNzhtU09CRDdONDNVRzBiTmhMV3lyUQ?oc=5",
@@ -21816,7 +21703,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8e8eea3dc8ef124b": {
    "title": "What the latest interest rate hike from the Fed means for your wallet - Toledo Blade",
@@ -22064,7 +21951,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "c235026c64500ae4": {
    "title": "1 DACALY to XRP - Dario Calypso to Ripple Live Exchange Rate - Bleap",
@@ -26137,7 +26024,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9a0ad87675fc2f52": {
    "title": "TSP Week: Dec 7-11 2026 — Stock Funds Hit Hard, Fed Rate Hike - MyFederalRetirement",
@@ -31525,7 +31412,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1df3db587788b0cd": {
    "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto - CoinDesk",
@@ -33356,7 +33243,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "24b37819dfa2b916": {
    "title": "ETH price range on Dec 13, 2026 at 4pm EST Prediction Market - Robinhood",
@@ -33584,7 +33471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bd6917c84ec25467": {
    "title": "ETH price range on Dec 14, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
@@ -36857,7 +36744,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e7ab239404df3edb": {
    "title": "1 KRILLION to ETH - One In A Krillion to Ethereum Live Exchange Rate - Bleap",
@@ -36895,7 +36782,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3c10edc61026cc4f": {
    "title": "1 BWAAH to ETH - BWAAH to Ethereum Live Exchange Rate - Bleap",
@@ -39298,7 +39185,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2df1286c71855b3d": {
    "title": "1 HOLD to ETH - Horse + Gold to Ethereum Live Exchange Rate - Bleap",
@@ -43770,7 +43657,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "28a821911366ff53": {
    "title": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia - TIKR.com",
@@ -46974,7 +46861,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "95e7b91921130666": {
    "title": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model? - Yahoo Finance",
@@ -49193,7 +49080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "de03fb7dc399d640": {
    "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take. - AOL.com",
@@ -49624,7 +49511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6b42db27e7549255": {
    "title": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
@@ -49981,7 +49868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e48b0213047478bb": {
    "title": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? - TradingView",
@@ -50237,6 +50124,368 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ba51671a5b5887d": {
+   "title": "Cardano’s 520 million ADA spending plan faces a revolt as opposition outweighs support 24 to one",
+   "link": "https://cryptoslate.com/cardanos-520-million-ada-spending-plan-faces-a-revolt-as-opposition-outweighs-support-24-to-one/",
+   "summary": "A shorter window would lift Cardano’s average withdrawal capacity as delegates weigh four requests totaling about 31 million ADA. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797243041,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "3ba51671a5b5887d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3f52678ee10dc655": {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "published": 1797243300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797243667,
+   "id": "3f52678ee10dc655",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b09b2708571f3e43": {
+   "title": "Bitcoin's recovery stalls as hawkish Fed and geopolitical uncertainty limit the upside - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFduaDRnOExORHVyOU5qaktuTHVqWG5KaF9BSHV1UXQzSUQ4SEE4ZDBkeUx4OUdwYllNdmZYTDN4WXBNOE1zUlVhdjBYUlJnR05WNUNWZ0ltSW1Wd3dBeTFoVUU1VjQ3WE5HRXRvUTZnYWx5YzZhdENFR3J2V0xxSUpfekh4Yjh0bGc0RTdyRng3dkU4dWRPYzdlWmhyNTllN0pGM1lxdGpMQ1pkSVQwbU51LVkxb0E1ZXZVY1lFMjY2ZTdmS0Jv?oc=5",
+   "summary": "Bitcoin's recovery stalls as hawkish Fed and geopolitical uncertainty limit the upside investingLive",
+   "published": 1797241929,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "b09b2708571f3e43",
+   "score": -0.291,
+   "words": [
+    "hawkish",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56c04ffe360fe4b7": {
+   "title": "Remixpoint buys 4 Bitcoin for about $186,000, lifting holdings to roughly 1,645 BTC - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QUVFuOGhrVkVtV3pVQ09OT0JrTlZKYWRlTmxTUnJyWG5YVl9qVHFQSjAxRHdWdmxYaDMyQzVQZklCRzdiRm1XZnhibWdyakduMDAzc1pCUnc?oc=5",
+   "summary": "Remixpoint buys 4 Bitcoin for about $186,000, lifting holdings to roughly 1,645 BTC Cryptonews.net",
+   "published": 1797243436,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "56c04ffe360fe4b7",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4a2f03468ea6dd84": {
+   "title": "BitGo CEO Warns Bitcoin’s SHRINCS Upgrade Could Risk Wallet Security, Adam Back Responds - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUHlXSWxVVnhDX1pmeTNHWUMzMVg0WVRIRks0RVhiQXA2VTBFX0xjR2tFNmh3eXNPZzhlOHh4U29Zckp2c3Bfd2EwTUcyS25fcUNsUkxBNzJGVWQ0OEgyZ2d1aTZMZXk1LWYxVVhzNnNubkRiM3dlSmJvbjBNVUtkU0dpS3FQS1hkdmFmcThTdWxDUTdzOFJOVVFlOU5HRUNMaDgwVWx2WHVoRmNNRy01TmhBN1fSAboBQVVfeXFMUFVya3Y0NzFJU1k5QWJ3c09GeTFveUJHVDlKTUlTcFphamhVSnIwMWZOUWVlcjVCaDVhTTBEa3ZkOU5NNE52eXZFMVgzUWtDTmwtMWN1cjI0bkQ0THQ0aS1jeDBQMDU4bHh1eWg0bERiQVVicDQ0RVNYT1RPbEJpZ1otR0tXZHI5bG1DZzFKbnRwZndFRjZnMG53Zy1CdVJld1Jqc1VFaEFfTFN5TVp0LXN5cEZDY3h6R2J3?oc=5",
+   "summary": "BitGo CEO Warns Bitcoin’s SHRINCS Upgrade Could Risk Wallet Security, Adam Back Responds Coinpedia",
+   "published": 1797235779,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "4a2f03468ea6dd84",
+   "score": 0.075,
+   "words": [
+    "upgrade",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6c86843ed976421": {
+   "title": "ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFRibWNOTzJpTVd4WnRHN2YtNk5IY3JLbGFtc2ZIaV9CNmNqaEFESkk5WW1zT2FiaUNoSUVkQXppSVJiYURzTXdfZWJEWGVEaC1fWXJPQVV5VmJ3Wjd2TzkzbG9EUXZlUHZJY0R5dS15ZEtObTBSOGlQVHd2OTdEZk44N0tKcE1FYVUyOGZXakY4bGZsalNpWHFwWmVraTNsZHVyVUR6bzVUWDlZTGM3T0oxTzFOTmNV?oc=5",
+   "summary": "ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead CoinDesk",
+   "published": 1797243362,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "f6c86843ed976421",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75b707e5021c6063": {
+   "title": "Best Solana Crypto Presale 2026: The Whale Bought at 3 A.M. Orluna Was Already Watching. - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHEtclBZRHZ1TTdCSVFfN2ZOT2tTMVlhT3VLYVMtam5zSXN4SGwtTnhwc0VYRThSeFR4eFk2eEZSbERDOERxWU5jZGRuQlUtNndtOTZnOHdHb1NrQXhDOXQtamJ1QmF5emUxclRzeGNPdlJLa21lNnNVcGRRZVhpNi1MZEJuYzdWNHhjZVJZLUdTZC04UlI3eHlkV2RWRE9GV2hzQWVUNzNleGMyTGU0?oc=5",
+   "summary": "Best Solana Crypto Presale 2026: The Whale Bought at 3 A.M. Orluna Was Already Watching. TechBullion",
+   "published": 1797243101,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "75b707e5021c6063",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29c1f05cb4063c94": {
+   "title": "Solana reclaims top spot in weekly blockchain app revenue with $17.9 million - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pd0E2UE5VZEtBN21PdnJjLW9qQ19GZVA5ZnZJTzNqYkJtS1Z2bHNqSm1hVHlwZVIzemJrVUthOFJqWW9rOHQ5NGJ3Y0tsMnNhM1VzVGxGT0Q4RlVvTlY2RmI4NXE2elVUeXAxZzlQY3RlWWJ5?oc=5",
+   "summary": "Solana reclaims top spot in weekly blockchain app revenue with $17.9 million Crypto Briefing",
+   "published": 1797242808,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "29c1f05cb4063c94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e3b896f8f55a252": {
+   "title": "1 BNB to DURIF - Binance Coin to Satoshi Nakamoto Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vVzFjbHBVd2VNMDViYkI0cGdvMWhZdlBWVXhqdW1EZFJqSlB2M2hTMFVLTXYzcXc5N1dwdEo3VDkwVExWelhNSFlITjgtZ3RFZmpNblhTLVE1blRDMTJwQ2FIaXVQNkJsWWcxWFY3Ylh1ZWM?oc=5",
+   "summary": "1 BNB to DURIF - Binance Coin to Satoshi Nakamoto Live Exchange Rate Bleap",
+   "published": 1797237776,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "6e3b896f8f55a252",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7be8416cdb4a7072": {
+   "title": "1 BNB to BSP - Binance Coin to Bart Simpson Pattern Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04eE9jQUFjQTg0eHM2ZGlIQVN4dVBHYjJyU01SYzNDM21GZXA2RWpTbXBpTm1ySWR4OHl5ckZ3anVKUWtrbWNrUEFCV0V1NEpEUDZKNTNKM08tdW84MlZaMkJvMVowcGUwS2xRNmlvRGhDZmh1dEE?oc=5",
+   "summary": "1 BNB to BSP - Binance Coin to Bart Simpson Pattern Live Exchange Rate Bleap",
+   "published": 1797240817,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "7be8416cdb4a7072",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "8493388853c5309a": {
+   "title": "Dogecoin Price Forecast: DOGE capped under $0.0500 risks further downside despite testnet growth - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPamJqOWR2MjZPelBoQlN2cmRSY1lHNlptdjNndWI4UUYyRGlFTV9Jb0I1ZmMzMmRfWDR0ODdTV2NjdjNNTjRRYWl3MjR5eklzMnM1MVRjc2d2WS1UNm1JNldrQmVXa0ZnTUFjS0RHekRuVW9tOVo1YWFucTdsR3M1LW1lYTE1d09vYmZsUlhJOU5ubXBZYTVkUV93MlBXN2tDS2xmN0Foa3FJRkcyaWVYME5UbHlENjRBRGI5OEcyQU44Z3dZNzRISTJxRklvcjRPcGVaVl9QSlZVei0zY2szMk9RZ1RpMnV5bzFoZDhabjg?oc=5",
+   "summary": "Dogecoin Price Forecast: DOGE capped under $0.0500 risks further downside despite testnet growth www.tmgm.com",
+   "published": 1797243267,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "8493388853c5309a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "75b7365864628460": {
+   "title": "$0.0500 caps DOGE: Dogecoin Price Forecast points to further downside risk despite testnet growth - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd2hsWEVrMl9lcmMtdGxBQUJid3JkS0VYV2JnNVJNOUxtV0lVYS03TWFHRFc1elVpNUNicVAzbXVHcDdBcVNvNmFrWDdGQVZiZUF5MXlmVmF5NV8xVVJaT3RIYkNsNmN0VUFrRzRiOGZ1Z2xncDdXb2dNS2FGanRnc1BDRVlBanFtRzg5WXNNY1BJcmVKeUsyb3h2YXlnWWJVdXBkQVVWOGFYYldfcE9JTEhFNU5EUVY4UTJVcTZ1MV8wdGJFZ2ktdDdPUGlrcGYtaWZDUG5VdzdTTFNpODV5WHNTN1htZzFjblpUdTk1WGNjQQ?oc=5",
+   "summary": "$0.0500 caps DOGE: Dogecoin Price Forecast points to further downside risk despite testnet growth www.tmgm.com",
+   "published": 1797243388,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "75b7365864628460",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "17b1e1c196f48261": {
+   "title": "Cardano’s 520 million ADA spending plan faces a revolt as opposition outweighs support 24 to one - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTJtd2FvbmJpbnNmTDZwd0l0NEJZZXoybTdpVjRxMjhWVmJEVlhBVjhGUEVZNldYM3JfSnBfMFRvNThDa21TaDk1UWVBZk1td0JRTmNaM3UxbUZXRFRVaTJ4Q0F1TlIwbkoyQ242OXZzX2NfZ1RpNkVCWUd5dUxjYWY4RElaZWgtdGpXQmx0MjNfVF9oaHJMTjllbjVmZmpLRnJKUHE0SVRRdy11dy1GOEl1NExOLW5LYWFIUw?oc=5",
+   "summary": "Cardano’s 520 million ADA spending plan faces a revolt as opposition outweighs support 24 to one CryptoSlate",
+   "published": 1797243041,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797243667,
+   "id": "17b1e1c196f48261",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7df324722e8798f5": {
+   "title": "Are we staring at a once-in-a-decade entry point into beaten-down Nvidia stock? - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDdYMnVCZTIyNk9WSU1SREtFbTk2ZWpnUEJzdUdXNGlONUhUTENjMXNQLUEtdGRUNnFiSjNkZHRzdkp3VDYyRzc1SzA4Snp6Z25SLThqeDZNZmRlRDFfOFdmWXRBVmx3aW1naEtRb0J3WVM2ZWZ5WUFJSVM4Z25UNGlqemlCV1k?oc=5",
+   "summary": "Are we staring at a once-in-a-decade entry point into beaten-down Nvidia stock? Yahoo Finance UK",
+   "published": 1797242110,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797243667,
+   "id": "7df324722e8798f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "59d66c5c234004a8": {
+   "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPR3ZPVDRyeTZFU0JUWjFldy1TMWZGcnVVSTh2OTdwcTdlMXNIN2xEdlFYeXNURkV0WUhjdnItS0ptRnhra1dVMUp4a1l5Vm1MMlVPVElPNUZPVnp3SGVxMkhTU3RsNU1Cd1g4VWE5MWZmSHRQQ0doWGswUUxCalNMa0Y4aVd1V0FSYlpkY0V1TWhRRlZ6Qkt4cXBQbjVIOTAtXzJFNmJWcnphQnRXSjFPSlhZUHNSZk44SVplUWpqM0VzNVhPekd3MUJQRWFTYVNoWjhhZXRfdmt2aFBQV1FhNnhxX2tMWVNoOS04dVNVRHVkdlZyNEN5S2JhUFdHS0lUMGkxcXhaWTR2cFJxaTY3ZGl1Mm81R0Z0?oc=5",
+   "summary": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father? The Globe and Mail",
+   "published": 1797241669,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797243667,
+   "id": "59d66c5c234004a8",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1890ea1b109df0ed": {
+   "title": "“A Lot of Things Down 50, 60, 70 Percent Since the Spring,” per Jim Chanos. Is the Selloff Done? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRV9PcDJDMExFODlIU1I5SDZ2UGJLZG1IU0s0a0RhdFY5WjJ4N2hCVjlROC1KdmcwbFV0azVua0FidFdnU0s1Qk0tb3ZLWWtPVjNwRDhXVUhLcTNobzVVVzg0NTdGS0Z2bFpqOW44V0NKSXhOUzh6OFh1MUxLVUc2VGt5Z3JEeVdDZnZFSHpQN0tTS0poT3lQdjVCMTlJVHdsWlBlVHZMQVdRXzMtNUlVRmpTYml4WF9DVW5WUVl6dEdIcG9xRi1R?oc=5",
+   "summary": "“A Lot of Things Down 50, 60, 70 Percent Since the Spring,” per Jim Chanos. Is the Selloff Done? TIKR.com",
+   "published": 1797236775,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797243667,
+   "id": "1890ea1b109df0ed",
+   "score": -0.874,
+   "words": [
+    "down",
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2779a2d17d9751cf": {
+   "title": "Nvidia Is “Not Pursuing Licenses” for an H200 Successor in China. Holders Should Write China Off - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSHAwMkpLMG0wcVg0eld6TUdDWWNGMV9Md1h6dGJhV3hGU1l2X1lGVVEtNVlfbzhCSlNIOWVad1AxRGF6WkhQRml0WjhINFdjbHo5T0gwdzNWeXROUXZjSTBJTkV5ZXk0NlgtR2VwcW00SGd5bGlhQWc2ZXlMZkpnMUt1NVpQdmlTaTd5TmpQQjlGSHNWcmpKcFVGWWk3TzRYd2hSdUhHeXhVaHBpTkpSdDZXSHVpM2I5b0lac0xVUTVZdWJvdmxtd0xuNlJpd3YwUEFxZE1odTR6TWY0QVp6RkIya2NnTm5OTXczT29UUHdkdw?oc=5",
+   "summary": "Nvidia Is “Not Pursuing Licenses” for an H200 Successor in China. Holders Should Write China Off TIKR.com",
+   "published": 1797243507,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797243667,
+   "id": "2779a2d17d9751cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85e4594906e4a7d5": {
+   "title": "Asia stocks rally into rate decisions, Nvidia test By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2dNS1VxRXdEZ3p5Tzh6OGl5dUF0MVdXb0g0WGQ2N3hHb21URkVCeGdwaFFXUDllakI2cC15ZjFZdTdwQWRZMDJxY2tmUWZGcHV5T05DT0Q2dXU0ME5GZHlsanhGQnNwVmpHaDJTSWFvclJQYm9mSEJwb3VhRnJCWmE0amZQWUxkcVFrdllza0xKczEwaGhFSFV4bUF5VEhWOXZBMWFLVFdKUTVy?oc=5",
+   "summary": "Asia stocks rally into rate decisions, Nvidia test By Reuters Investing.com",
+   "published": 1797229502,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797243667,
+   "id": "85e4594906e4a7d5",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ce95d0cbd5cbbc01": {
+   "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTi1yekFXWWk1SEVNbnRyUVRlekpEVVVlYzdBaUNWalNBQldULWFJMVdISTB1bUV3X1ZzUUNJQkd1bExzVzJPcHZQRFhiOVRBUlU5ZFc5V05kVXVqdHpzdy1GRXN5WmJGUDMwR2owQkFmemhyLWJ6NDY3RlBfRE1tTlF1RDljbjBGQ3U0ZEVNS0xjTFFqejVTRkFybVdITTB3VGVJY21EVHFteWNv?oc=5",
+   "summary": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes Bloomberg.com",
+   "published": 1797224400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797243667,
+   "id": "ce95d0cbd5cbbc01",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
