@@ -58,25 +58,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7153e94733153ef3": {
-   "title": "Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYTViQnlzb2I1LXZ0N2lCekpuSmp2VjZJMG1jeEFLTDI5bmNNMDExblg3c19qdVpOWlBGOG04YUgzWFVySURWNHRlNVdhR0YwejcwZnhNZjdkdE5FUmtjQ1FUVm8wY3NLSUVVMENPM0p4dDR1M21fcFIwTmVvdzlFUm9TU0Jtc1BmaVFUenlZLTlCd09nZnVEUWVuTzRQeGJXZ3pCdFJ3?oc=5",
-   "summary": "Marathon Digital Stock What Changed After Its Bitcoin Sale And Loan Repayment Yahoo Finance",
-   "published": 1797113543,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797115855,
-   "id": "7153e94733153ef3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cc46acf60e19d9f2": {
    "title": "How Much XRP Would You Need to Become a Millionaire? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWVpZUhDdWhhelZQSTI1RHk5UXEyUERvYnJJdXNRakdvcXBXaUQzU0NWYzZEWkZHLTFKYlN2MVJOZ1NpSnAwTzhRNW8yVUl3bWVBTHg2NEppUUhDUHI0ZzE1TlowWFFDUTlhbG84Y2ZCUjIxMFRXTFJrWmgxUGFrYWh4Uy1zcHBrcVpQeTViTzQtNGNIVi04?oc=5",
@@ -112,23 +93,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "db7a122759bbba49": {
-   "title": "Grok Bots and XRPL Regular Keys: Xaman Signer Setup and Safety Tips - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvOGY5R1BPOWFnTzU2cUo2VWp0U21KX1ZiX1RITWFGREtQZHRweURWRG1NZmQ3NGQ5dXZV?oc=5",
-   "summary": "Grok Bots and XRPL Regular Keys: Xaman Signer Setup and Safety Tips Howl.Link",
-   "published": 1797113572,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797115855,
-   "id": "db7a122759bbba49",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -26517,7 +26481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "81e3b359899b75fd": {
    "title": "1 REFUND to XRP - refund pad to Ripple Live Exchange Rate - Bleap",
@@ -31557,7 +31521,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "965654d3602ba6a6": {
    "title": "BitGo CEO Warns: Bitcoin's Quantum-Resistant SHRINCS Proposal Could Leave Wallet Security 'Shrunken' - BigGo Finance",
@@ -32197,7 +32161,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5fd10aeda60cf5f7": {
    "title": "XRP price at Dec 14, 2026 at 3am EST Prediction Market - Robinhood",
@@ -33307,7 +33271,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "03e91eb053163142": {
    "title": "AI | 3 Dormant Ethereum Wallets Move Over $100 Million in ETH After More Than a Decade - BitKE",
@@ -37960,7 +37924,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1a678df13e9ccb48": {
    "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week - FXStreet",
@@ -53445,7 +53409,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "751b152924c240a4": {
    "title": "1 HYPE to SOL - HYPE to Solana Live Exchange Rate - Bleap",
@@ -54623,7 +54587,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "868b07f444938551": {
    "title": "1 HYPE to ETH - HYPE to Ethereum Live Exchange Rate - Bleap",
@@ -55187,7 +55151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "68fb5e025ef6d19d": {
    "title": "1 SNOWBALL to ETH - snowball to Ethereum Live Exchange Rate - Bleap",
@@ -55206,7 +55170,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "50ab97ddfbbe5bab": {
    "title": "Bitcoin Breaks 9-Week Losing Streak as Solana’s Onchain Activity Defies the Bear Market - Howl.Link",
@@ -56904,7 +56868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0c27545f868d67d8": {
    "title": "1 ACT:C to ETH - Act C: The Cyberpocalypse to Ethereum Live Exchange Rate - Bleap",
@@ -56923,7 +56887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "17fdb2547b50055b": {
    "title": "1 TRUMPCHAN to BNB - Trump-chan to Binance Coin Live Exchange Rate - Bleap",
@@ -57184,7 +57148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "59e0e709e507edd5": {
    "title": "XRP price at Dec 14, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -57560,7 +57524,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2679e34ca095e344": {
    "title": "BitMine Adds 7,578 ETH, Buys Back $121M in Shares as Tom Lee Sees Selloff Nearing End - Yahoo Finance",
@@ -59389,7 +59353,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8cde3ed6f1e0d125": {
    "title": "Hyperliquid Policy Arm's Pitch to CFTC: Let U.S. Exchanges Run on Public Blockchains - TradingView",
@@ -60952,6 +60916,285 @@
     "rate hike",
     "surge"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f668e9aff702a44": {
+   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+   "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+   "summary": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
+   "published": 1797286184,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "1f668e9aff702a44",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "879ed062da583274": {
+   "title": "Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’",
+   "link": "https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government",
+   "summary": "Bitcoin Magazine Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’ Cynthia Lummis, whose Senate term ends Jan. 3, 2027, spoke to Bitcoin Magazine, saying that bitcoiners should watch Washington and that she was \"really sick\" the Clarity Act did not pass. This post Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’ first appeared on Bitcoin Magazine ",
+   "published": 1797286500,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "879ed062da583274",
+   "score": -0.38,
+   "words": [
+    "up",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f93104d6b554b267": {
+   "title": "Bitcoin: Crashing Upward",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
+   "summary": "▶ Bitcoin Magazine Bitcoin: Crashing Upward Bitcoin's lowest closes have climbed every cycle, from $176 in 2015 to about $42,000 this month. This post Bitcoin: Crashing Upward first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1797283802,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "f93104d6b554b267",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "167c555027fe9903": {
+   "title": "Kodiak Starts Driverless IKEA Freight Runs in Texas",
+   "link": "https://thedefiant.io/frontier/technology/kodiak-starts-driverless-ikea-freight-runs-in-texas",
+   "summary": "The overnight service runs with no one in the cab on a 219-mile stretch between Dallas and Houston, not the full delivery route.",
+   "published": 1797286679,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "167c555027fe9903",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0eaa1ef9aa7cb645": {
+   "title": "Polymarket Switches DeFi Trading to New NEX Engine",
+   "link": "https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine",
+   "summary": "Polymarket reported a roughly 200-fold gap in order placement response times at the 99th percentile. It tested NEX in a sandbox over a private connection.",
+   "published": 1797286644,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "0eaa1ef9aa7cb645",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d1e87e3774990f7": {
+   "title": "24 States Sue to Block CFTC Prediction Market Rule",
+   "link": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule",
+   "summary": "The coalition wants a federal court to delay the rule’s Feb. 8 start and declare that it does not override state sports gambling laws.",
+   "published": 1797286557,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "5d1e87e3774990f7",
+   "score": -0.149,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0ee1a81b22f4c57": {
+   "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+   "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+   "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+   "published": 1797286320,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797286852,
+   "id": "f0ee1a81b22f4c57",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7976d1f94ede9c1": {
+   "title": "Is Bitcoin's 17% recovery a bull trap before another brutal crash? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03M2M1T0tVLWlzdGdCeG10NVdpUlNuYU1qamV0U1JiVWJSTDVNdmNjdDh3Nnh0MEpZWjRkWWNBc0JzRkYyZUUxekNPRG50N2lwSll0ZmNJN2c?oc=5",
+   "summary": "Is Bitcoin's 17% recovery a bull trap before another brutal crash? Cryptonews.net",
+   "published": 1797285794,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "f7976d1f94ede9c1",
+   "score": -0.782,
+   "words": [
+    "crash",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 5
+  },
+  "3be5b554fb24772f": {
+   "title": "1 DAUNTLESS to ETH - Dauntless to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nNGF3Z0JFLThnV0RyNnEtb0hDbGd4TFg4cVl4ZzBPclZNVDRjNG1fUm5rZHRxSXVRRlUyZU9xYXAzeGIwTHRQRmZVVDROTGVqYXBabWNfVVI2SUlQRTJKT0Nn?oc=5",
+   "summary": "1 DAUNTLESS to ETH - Dauntless to Ethereum Live Exchange Rate Bleap",
+   "published": 1797283250,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "3be5b554fb24772f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "1177599e101dcbd1": {
+   "title": "1 FIGHT to SOL - FIGHT to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPczVVQk5ybmhfanp6VzFtRXI3enA2UTZuMUV5Z0lmbVVqVHQ4S3BZNE9lQ1J0aDVYa1NkY29MblRpUklmV1VrUmVIZGVxdnJKVlFBOWsyY1pDVlVwSExxMmlDLTIyZ0xtaFFQVzlPMHo5QQ?oc=5",
+   "summary": "1 FIGHT to SOL - FIGHT to Solana Live Exchange Rate Bleap",
+   "published": 1797283249,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "1177599e101dcbd1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f1d80a0aefc42e4f": {
+   "title": "Cardano founder Charles Hoskinson says he remai... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQU83d0I4TG0zdGIzWU1feEpGSldOWGZMZ2puVVdQV0NPTjJMRGpCdzBGMmllc2pES2kweE0yWUU2TmVPS3pSd2ZndENNcnBhVFlJSTlxLVBQNHBBcmJLT1NEaHZuejIxRVNHUEtCN1NuTjljOUZjdm9wd0dMbkw4T085M0M4YXdLVUxHa1NreXdpWGNTSlJuOE8ydGREUQ?oc=5",
+   "summary": "Cardano founder Charles Hoskinson says he remai... Pluang",
+   "published": 1797286254,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "f1d80a0aefc42e4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b36889f4cf8be71": {
+   "title": "These DeFi Projects Lead Development Activity! - Santiment",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEx4V3dkSzd3MmZCMmlpazhRWGRhcjQxVFJ3dXFUdDRKcGlyOFk0dFZvai1iVUpKTmp0V2VqYnZYZ3NjUnBGY1BTbHBoZkZuYW0tdkJlQTdIWkcyN1ktdFczMWpZN3A5R1ljOFJUOTEyQlNuZDBJVEs5TGx5OFZlSjJZbVdUMmhtX1pzQWt1R3dxMU5qQVE?oc=5",
+   "summary": "These DeFi Projects Lead Development Activity! Santiment",
+   "published": 1797264635,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797286852,
+   "id": "3b36889f4cf8be71",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f92f890be4c8171": {
+   "title": "Hyperliquid Policy Center urges CFTC to let US exchanges run on public blockchains - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yaTdNWDN2SDcxYTRQTnFSNS0zNFBhNkMwdlpraUhjT2FQZU5sYUVlVmo0TThGYi1QTTJWcXZDdHk0a2NPVXFUUTBPRjJOT1o3LTFicmRsWHZQbktQUkM0ZkJPeGhGX2FTQjFFRzJPVW1uMXhnb2pRN2hibHFtQQ?oc=5",
+   "summary": "Hyperliquid Policy Center urges CFTC to let US exchanges run on public blockchains Cryptopolitan",
+   "published": 1797286076,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797286852,
+   "id": "7f92f890be4c8171",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c9b5536b7213ac91": {
+   "title": "Bitcoin Transaction Error Causes $1.1 Million Loss Due to Taproot Mistake - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QVEF5Snd6S3RTb2Z6Y3Naa2dqTmdLQW1FSmRQVXBVQXpiVnk1bWFoQ0Q5QTc2amY1NFJLN1VvaHoxLTRQMnk2NUlwcjhkalpfUmJMN3FVTXlpNXNWbFNOMTdkaGFHQUsxZW45OGtuVmZqQQ?oc=5",
+   "summary": "Bitcoin Transaction Error Causes $1.1 Million Loss Due to Taproot Mistake The Cryptonomist",
+   "published": 1797266800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797286852,
+   "id": "c9b5536b7213ac91",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e366440b8d35466c": {
+   "title": "Don't bank on the Fed's interest rate forecast, market expert says - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1NXb0FkbFNtLVJ1Mk04OHRqTzZWZlVFS3NyUXBjck9HR01YMkhGcDFPaWN3YktxMG1fcXFNTU1IZ3BIUGVUU0hPTDV4WEJuQWFWSmN1RWtBRG1LNG5xZzVIMmNmMDFfbUdkRFJBMDhQM1NiODNFY0MxeHFlM1JuWlA0NA?oc=5",
+   "summary": "Don't bank on the Fed's interest rate forecast, market expert says Yahoo",
+   "published": 1797285943,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797286852,
+   "id": "e366440b8d35466c",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
