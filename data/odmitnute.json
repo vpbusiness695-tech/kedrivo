@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1433.08,
    "entry_ts": 1797207659,
-   "checked": 1797215473,
+   "checked": 1797216066,
    "reason": "„Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders “; sentiment LTC +0,69 (5 zpráv za 24 h); trend: cena 40,07 $ nad 50h průměrem 40,06 $; RSI 14: 51",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "188",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 7.22,
-   "last_price": 40.3,
+   "unrealized": 9.73,
+   "last_price": 40.37,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -60,30 +60,30 @@
    "reject_reason": "cena je pod 50h průměrem"
   },
   {
-   "id": 181,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.124373,
-   "sl": 0.124373,
-   "sl_initial": 0.1233905382654344,
-   "tp1": 0.1258466926018484,
-   "tp2": 0.1263379234691312,
-   "tp": 0.1263379234691312,
-   "qty": 8349.149262040564,
-   "qty_open": 4174.574631020282,
-   "risk_usd": 9.65,
-   "notional": 1038.41,
-   "entry_ts": 1797208285,
-   "checked": 1797215473,
-   "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,63 (3 zpráv za 24 h); trend: cena 0,1244 $ nad 50h průměrem 0,1242 $; RSI 14: 54",
+   "id": 186,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 450.12,
+   "sl": 453.1190526617492,
+   "sl_initial": 453.1190526617492,
+   "tp1": 445.62142100737617,
+   "tp2": 444.1218946765016,
+   "tp": 444.1218946765016,
+   "qty": 5.31528480204866,
+   "qty_open": 5.31528480204866,
+   "risk_usd": 19.3,
+   "notional": 2392.52,
+   "entry_ts": 1797214852,
+   "checked": 1797214852,
+   "reason": "„Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com“; sentiment BNB −0,30 (3 zpráv za 24 h); trend: cena 450,12 $ pod 50h průměrem 451,53 $; RSI 14: 50",
    "quality": 65,
    "trend_ok": true,
-   "suggestion_id": "191",
-   "tp1_hit": true,
-   "partial_pnl": 6.15,
-   "unrealized": 11.01,
-   "last_price": 0.1258,
-   "sign": 1,
+   "suggestion_id": "196",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.67,
+   "last_price": 450.12,
+   "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
    "config_version": "v6.0",
@@ -91,32 +91,31 @@
    "max_hold_h": 24,
    "quality_factor": 0.5,
    "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
-   "fees": 0.781882,
-   "slippage": 0.312753,
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
+   "fees": 1.196258,
+   "slippage": 0.478503,
    "funding": 0.0,
-   "funding_ts": 1797208285,
+   "funding_ts": 1797214852,
    "trailing": false,
-   "atr": 0.0006549744897103954,
+   "atr": 1.9993684411661439,
    "shadow_rules": {
     "A2": {
-     "ok": false,
+     "ok": true,
      "why": "denní závěr pod 20denním průměrem"
     },
     "A3": {
      "ok": true,
-     "why": "BTC za 4 h -0.4 ATR"
+     "why": "BTC za 4 h -1.6 ATR"
     },
     "A4": {
      "ok": null,
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 19.3,
+   "base_risk_usd": 38.6,
    "source": "neplatny",
-   "reject_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60, jen 3 zpráv za 24 h (plná váha od 5)",
-   "tp1_ts": 1797214920
+   "reject_reason": "skóre kleslo na 48"
   }
  ],
  "closed": [
@@ -11721,6 +11720,71 @@
    "gross_pnl": -8.13,
    "pnl": -9.66,
    "r": -1.0
+  },
+  {
+   "id": 181,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.124373,
+   "sl": 0.124373,
+   "sl_initial": 0.1233905382654344,
+   "tp1": 0.1258466926018484,
+   "tp2": 0.1263379234691312,
+   "tp": 0.1263379234691312,
+   "qty": 8349.149262040564,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 1038.41,
+   "entry_ts": 1797208285,
+   "checked": 1797215473,
+   "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,63 (3 zpráv za 24 h); trend: cena 0,1244 $ nad 50h průměrem 0,1242 $; RSI 14: 54",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": "191",
+   "tp1_hit": true,
+   "partial_pnl": 6.15,
+   "unrealized": 0.0,
+   "last_price": 0.1258,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
+   "fees": 1.045586,
+   "slippage": 0.418234,
+   "funding": 0.0,
+   "funding_ts": 1797208285,
+   "trailing": false,
+   "atr": 0.0006549744897103954,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60, jen 3 zpráv za 24 h (plná váha od 5)",
+   "tp1_ts": 1797214920,
+   "exit": 0.1263379234691312,
+   "exit_ts": 1797215880,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 14.35,
+   "pnl": 12.89,
+   "r": 1.34
   }
  ],
  "equity": [
@@ -12922,14 +12986,14 @@
   ],
   [
    1797214852,
-   1687.83
+   1692.22
   ]
  ],
- "next_id": 186,
+ "next_id": 187,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797215473,
-  1687.83
+  1797216066,
+  1692.22
  ]
 }

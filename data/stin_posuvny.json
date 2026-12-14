@@ -6,25 +6,25 @@
    "coin": "ADA",
    "direction": "long",
    "entry": 0.124629,
-   "sl": 0.12361988870578777,
+   "sl": 0.1253908887057878,
    "sl_initial": 0.12361988870578777,
    "tp1": 0.12614266694131834,
    "tp2": 0.12664722258842445,
    "tp": 0.12664722258842445,
    "qty": 8351.653531821616,
-   "qty_open": 8351.653531821616,
+   "qty_open": 4175.826765910808,
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797215473,
+   "checked": 1797216066,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 9.05,
-   "last_price": 0.1258,
+   "tp1_hit": true,
+   "partial_pnl": 6.32,
+   "unrealized": 12.2,
+   "last_price": 0.1263,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: XRP",
    "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
-   "fees": 0.520429,
-   "slippage": 0.208172,
+   "fees": 0.783804,
+   "slippage": 0.313522,
    "funding": 0.0,
    "funding_ts": 1797214259,
    "trailing": true,
@@ -56,64 +56,9 @@
     }
    },
    "base_risk_usd": 9.88,
-   "orig": "papir:62"
-  },
-  {
-   "id": 116,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 47493,
-   "sl": 47851.11493365854,
-   "sl_initial": 47851.11493365854,
-   "tp1": 46955.827599512195,
-   "tp2": 46776.77013268292,
-   "tp": 46776.77013268292,
-   "qty": 0.04648118101260012,
-   "qty_open": 0.04648118101260012,
-   "risk_usd": 19.75,
-   "notional": 2207.53,
-   "entry_ts": 1797214852,
-   "checked": 1797215473,
-   "reason": "„Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment“; sentiment BTC −0,11 (87 zpráv za 24 h); trend: cena 47 493 $ pod 50h průměrem 47 937 $; RSI 14: 36",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -13.56,
-   "last_price": 47751.5,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
-   "fees": 1.103765,
-   "slippage": 0.441506,
-   "funding": 0.0,
-   "funding_ts": 1797214852,
-   "trailing": true,
-   "atr": 238.74328910569247,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 19.75,
-   "orig": "papir:63"
+   "orig": "papir:62",
+   "tp1_ts": 1797215820,
+   "trail_best": 0.1264
   }
  ],
  "closed": [
@@ -7231,6 +7176,69 @@
    "gross_pnl": -8.09,
    "pnl": -9.88,
    "r": -1.0
+  },
+  {
+   "id": 116,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 47493,
+   "sl": 47851.11493365854,
+   "sl_initial": 47851.11493365854,
+   "tp1": 46955.827599512195,
+   "tp2": 46776.77013268292,
+   "tp": 46776.77013268292,
+   "qty": 0.04648118101260012,
+   "qty_open": 0.0,
+   "risk_usd": 19.75,
+   "notional": 2207.53,
+   "entry_ts": 1797214852,
+   "checked": 1797215473,
+   "reason": "„Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment“; sentiment BTC −0,11 (87 zpráv za 24 h); trend: cena 47 493 $ pod 50h průměrem 47 937 $; RSI 14: 36",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 47751.5,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea",
+   "fees": 2.215853,
+   "slippage": 0.886341,
+   "funding": 0.0,
+   "funding_ts": 1797214852,
+   "trailing": true,
+   "atr": 238.74328910569247,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.75,
+   "orig": "papir:63",
+   "exit": 47851.11493365854,
+   "exit_ts": 1797215880,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.65,
+   "pnl": -19.75,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8408,14 +8416,14 @@
   ],
   [
    1797214852,
-   2175.15
+   2172.11
   ]
  ],
  "next_id": 118,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797215473,
-  2175.15
+  1797216066,
+  2172.11
  ]
 }
