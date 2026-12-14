@@ -16,7 +16,7 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797229266,
+   "checked": 1797229877,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
@@ -73,15 +73,15 @@
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797229266,
+   "checked": 1797229877,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.32,
-   "unrealized": 11.78,
-   "last_price": 0.1262,
+   "unrealized": 10.53,
+   "last_price": 0.1259,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -130,15 +130,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797229266,
+   "checked": 1797229877,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -17.11,
-   "last_price": 47506.6,
+   "unrealized": -18.98,
+   "last_price": 47530.1,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5162,14 +5162,14 @@
   ],
   [
    1797226283,
-   1971.4
+   1968.28
   ]
  ],
  "next_id": 66,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797229266,
-  1971.4
+  1797229877,
+  1968.28
  ]
 }
