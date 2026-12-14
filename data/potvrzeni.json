@@ -26,7 +26,12 @@
    "since": 1797233477,
    "until": 1797240677,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     67
+    ]
+   ]
   },
   "XRP-short": {
    "coin": "XRP",

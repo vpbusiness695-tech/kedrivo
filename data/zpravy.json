@@ -1,63 +1,5 @@
 {
  "articles": {
-  "159ee89cd3cd1f3e": {
-   "title": "Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEVHVU5QZE8xakkyblkzaXJnVmFpUTRsMS1JZkJLeFpzU2xncG16RmJrWVFtNlVJVy1xWUxGT1hLZHVsOFJUeTVCbGdIOGh3a25HRm5sbGV6SVlaRUtFYWJpUHk2RDRKbV9MN0FtaUFUaDc5WmlKQ3ppMnVpaDA4SU1zT0FHckx6bGZXWWxvWHExUTYtaGMtOGhzQVpEUzJnYVEtVzZtbUlPUQ?oc=5",
-   "summary": "Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL) Benzinga",
-   "published": 1797063983,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797064270,
-   "id": "159ee89cd3cd1f3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "104696794d0c9e6b": {
-   "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
-   "link": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
-   "summary": "For much of the past two years, anyone trying to understand who was buying Bitcoin could start by looking at the data tracking the daily flows into US spot Bitcoin ETFs. The funds had become such an important source of demand that their activity often explained how the market absorbed billions of dollars' worth of… Read the full story on CryptoSlate Understand the crypto stories that matter and wh",
-   "published": 1797064252,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797064867,
-   "id": "104696794d0c9e6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c2e4bfa5bf50b6e4": {
-   "title": "Cardano Treasury Funding Controversy Widens as Founder Hoskinson Pledges Full Disclosure of IOG Holdings - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtWmVWNUZFSXNIUld6cm9tUmFhT083cTgxNmVVRU9kYl9pVl85a09SVlBPMTlWRWZXck5JRk9DV090bkpnNVZ3bFBJd012LU1Fdy01Njc5a0FsbVRWLUdVSm8zWEdXZkZUMmV0SGZ0b3VPODlRbnc?oc=5",
-   "summary": "Cardano Treasury Funding Controversy Widens as Founder Hoskinson Pledges Full Disclosure of IOG Holdings BigGo Finance",
-   "published": 1797063900,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797064867,
-   "id": "c2e4bfa5bf50b6e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "81a8cb34683a8a5d": {
    "title": "[Analysis] Bitcoin’s Long-Dormant Holdings Are Moving at a Record Pace - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mZjhvMHRjaXVKYXE1aDFJelJfdW5BSUFabW84bllXekRqb2hSdHJOQmtzQ25DRlp5MW9CN2IxZXcwVWxQRTY4d1VDYnc2Zk5jVEJCSQ?oc=5",
@@ -411,26 +353,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "f280002671a74153": {
-   "title": "Anthony Scaramucci Says Bitcoin, Ethereum Could Become Safer Than 'Legacy' Banking After Quantum Transition: 'Greatest Cybersecurity Risk Lies...' - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRWVWQ0NVcFZtd3dSTkdQWlh3QjFja2VCeGdNTU13UU5jT3V6UG1xLXQtNzhwd0Y2YzhVNDFDZlZPNk9xaFg3a0J6eHRfVk4tcTMxWDRxblhSSmtSd0ltcUpSa0VDdWh0QlliMWloOHdXLVI2Y28tdGNwd1FqbWlCaERHVXVIM2RhbEZwblRIVTdBSXlvbFlKS3V5czY1dFJ0UklnNFlfRnc5blJsMlVveWp6NXd3RVlQRC1KZTZtVV9xWmR2VV9pZEN3VlNGNFdWRnQ1ajlqd1dLN2R5dWpVQU0xQkF4VmpmaTdQTXJRNHVlVU41eDhVenVMbmJTTDFBS1RRMXVoei1oZEptc3Q0Z3RKZEszV0FLcFU0M0hHal9iUQ?oc=5",
-   "summary": "Anthony Scaramucci Says Bitcoin, Ethereum Could Become Safer Than 'Legacy' Banking After Quantum Transition: 'Greatest Cybersecurity Risk Lies...' TradingView",
-   "published": 1797063983,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797068451,
-   "id": "f280002671a74153",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9b6c6c5b11be788e": {
    "title": "1 AXL to ETH - Axelar to Ethereum Live Exchange Rate - Bleap",
@@ -15001,25 +14923,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "4b5475bb3c4d5862": {
-   "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - Charleston Gazette-Mail",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdm1FTVBpZFJUcE1DWDd4MDFCYzRQUTFibE15WklTVzg2LWNQYjBCNGxybERKWHhndlhCZFM0RnlXZVhtdEFwVFRMUXFDajVOc2VUQmZBTzZzNmJiREhsWE5COWppVy1yeGFHQW1ncTNFeXRITm1UcWtETS1kNUphNDdnTXZvZTYwWDRUd0E3eThQaTlOSjVMaHFSSGNjOW5GU0xDa3pER0R2eU9LNzJCbWtlRks4N1ZSMllOX2h3WU5ZVElKLUpfQV9tZ3NQSmR4NDVYb3R5aTQyVlF3Z0VHZzNsR0RCcWR3LWd5eVJpVko2MGh0UVdGWUpmS29YdWxUS1p3?oc=5",
-   "summary": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent Charleston Gazette-Mail",
-   "published": 1797064200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797126652,
-   "id": "4b5475bb3c4d5862",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "07ddd31cdbab54d2": {
    "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
    "link": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
@@ -18798,23 +18701,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "13f809f04b640417": {
-   "title": "Aptos News Today: Big Security Shift Is Brewing, What Next for APT? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1F5cWVobUJQOXlhTkVfbkV2akR5NGlHN3hXNEtYWWljdjNnUktRdjFHekZYZGFraTA0XzQwWGdWajQwdG9WakgzV2RBQzFoRmhXZUpqeThfQmRXUWJ2TEhUNm1BN3FzWDhYeGNsY0s3YjFGUXNHeHV3MTNSbi12cnNOcWxsckw5NURQYVBzSldGdw?oc=5",
-   "summary": "Aptos News Today: Big Security Shift Is Brewing, What Next for APT? CoinGabbar",
-   "published": 1797064200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797144069,
-   "id": "13f809f04b640417",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -34991,7 +34877,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "ba131519761a5877": {
    "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
@@ -35606,7 +35492,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bc4923c9e4471c02": {
    "title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
@@ -38249,7 +38135,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1990761dbbffb8d9": {
    "title": "Vitalik Buterin says he will not sell even if AI breaks Ethereum and wipes out 90 percent of his net worth - 디지털투데이",
@@ -38306,7 +38192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "52aea0e431ca2f5c": {
    "title": "XRP price at Dec 13, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -38551,7 +38437,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "6fc2b5ee623ece9e": {
    "title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
@@ -39225,7 +39111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0d957308b56bfb05": {
    "title": "EFG Bank Completes First Live Tokenized Trades on Solana - BigGo Finance",
@@ -39472,7 +39358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "660e1793c204c57d": {
    "title": "1 HOLD to SOL - Horse + Gold to Solana Live Exchange Rate - Bleap",
@@ -45857,7 +45743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "57096ab865f1e564": {
    "title": "XRP price at Dec 14, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -47311,7 +47197,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1e0d180cd2883ec8": {
    "title": "1 GOTF to XRP - GOTF to Ripple Live Exchange Rate - Bleap",
@@ -49228,7 +49114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ab134872f37119ef": {
    "title": "1 ADAPT to SOL - Adapt WSOP to Solana Live Exchange Rate - Bleap",
@@ -49651,7 +49537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0152796a3e5c0acc": {
    "title": "Bitcoin ETFs: Fidelity Attracts 14 Times More Money Than BlackRock",
@@ -49711,7 +49597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8e20231e4e8f4c36": {
    "title": "Bitcoin Hovers Near $47,000 as Rate Fears and Quantum Anxiety Cap Rebound - BigGo Finance",
@@ -49848,6 +49734,238 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "b1e3b061b76aa604": {
+   "title": "Can AI Break Bitcoin? What the Anthropic–OpenAI Cryptography Warning Actually Says: By Andrii Bilous - Finextra Research",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMVZKX1ptWkhaVkZnajhET3U3TEd2WGljdzBlUTVzLXIxSC1ORUxoSXRKeElhZ1gxdVZxY3BLR2c2clpKU2RfTGZXbXYtU0JNM0VBOXEyZHJ1TFZBR0NOS0R6a2twem4tQ3V5OXdLNGRDSnhHSlJ3QlNXYXZHZHA2V0VLRG5ldWpsaUZTVFVZeEd6S3RFdnZpY2tval9WU2pER3FQRUlkQVdERElUUWJ3aEo0cWpRTVZjd1lrZEg3b1A?oc=5",
+   "summary": "Can AI Break Bitcoin? What the Anthropic–OpenAI Cryptography Warning Actually Says: By Andrii Bilous Finextra Research",
+   "published": 1797236789,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237069,
+   "id": "b1e3b061b76aa604",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bba76671450c2418": {
+   "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDF0ZXA0RV9sYUp0c1N4cExzZVhiekEwZks1UjJVUXZnajJKSlFnSDBzV2s3QU00WXdZc3N3RnF6Sm1LNkJwbGJvLVBKQm40OFhGUVpUSkt1NWdhbGFPd1BuemJfMlRVbW5Da1lQbzVCUGZGbFNveVhDOUNfVzFuZGFvOERsWHNncTFFeWdJYnpaZFh3ZFFRQkMxOA?oc=5",
+   "summary": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. The Motley Fool",
+   "published": 1797236042,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797237069,
+   "id": "bba76671450c2418",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4203c6052364ffd8": {
+   "title": "Ethereum Climbs Off Its Lows, Yet 3 Signals Point to Lingering Pressure - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ycDNOSGJPejJUcDJxUklpSExZSHFiWVIwVjRSdTVfVldFUWYwcS1IQWJLWG9TOE5vTVdKd0RtOGFoNUNhN2drWmJhUDRMcldTc2lkMldKOTcyZE16NUFYbGM2eF9uSXV0NHNYejYwT2J6WGZycGc?oc=5",
+   "summary": "Ethereum Climbs Off Its Lows, Yet 3 Signals Point to Lingering Pressure BeInCrypto",
+   "published": 1797224400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797237069,
+   "id": "4203c6052364ffd8",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d1f34f4e49e220a": {
+   "title": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yTm45R3BWanM1OG1xOGxjWVdOZ0ExSTB1SDZ6NlNWUXEyLWcxa0o2d1NBREdSc1oxNGktYnZnTUJQUWN3VkR3NktLVjUtUW9BaVFIZnE4S3NhOVQyM2VSWEVobVVCc1Zjc3k4N2RqQzlPQ2FW?oc=5",
+   "summary": "Accretion admits its Hylo audit flagged the flaw behind the $9.86M exploit Cryptonews",
+   "published": 1797235750,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797237069,
+   "id": "8d1f34f4e49e220a",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4ad3ce09b93b48a6": {
+   "title": "Bitwise aims to expand retail access to crypto ETPs on Borsa Italiana - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaGpodXVnTDdPVnIxamRxRmJ1dTZlVFpRSjlIek1wZUxtUFdlZW9sQWphZEtwRXh4aXg0aVMwMERLOG9DdFQ4TkMwekpTS01NckJRV3RaSWFHcklTUFJHbkZET3RSWjFDR3dWejk3YndaTzVlX0p6Z01wcGlMaDc4NnNkZTVEQktsdy1UMDZjcmNnQmhtWUpGUV9KMEhwNFFHb0ZoMVJNRlVfYjlRS190eXNEcUJ5ZUwySnRWblcydkRnVURlM1NJMGFnd05kWUlxeXZvLVliQXNzSUnSAeABQVVfeXFMTlFxeHExUDQtSFVQMnZnZ1ZreS1KMGRJTW5ZNkd4Y2tGenlCSzc5b3VKS1VyYjl5WVhQckR5WUc3UVQ5UTNOZkNZOVprY251UThIcEcyXzA1ZVppcEVUdkRaaXRQaHhoU3FfQV83dy0xVHFxZWYyc0RYaU1pN0pSTWkyN3pjVG5aWVB1dk5rZ0xnUVktYXcxWUNNZU90aWdxaG5OOWdBYzdvTmVNOHhTOEtYZllHdVltNmJPdy1fNlA0aXV3YmZmT2I5Yk9PVXN5Q2RTVUd2MzBNY2ZoZDlZbEk?oc=5",
+   "summary": "Bitwise aims to expand retail access to crypto ETPs on Borsa Italiana The Manila Times",
+   "published": 1797236564,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797237069,
+   "id": "4ad3ce09b93b48a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6d14d4d5c840186": {
+   "title": "1 ROBLOXROT to XRP - Robloxrot to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kdDJZN1hKSDlDc3FubVZXczZtTGdSaDdUdTBHcERoWWV3T1dvRzd4bG93cVJNazJIcUxaTnFJSlNGa0tYRFlNQWlEZWpuMThoY2xZWGFTSWFVUWZMNGVwMlp3?oc=5",
+   "summary": "1 ROBLOXROT to XRP - Robloxrot to Ripple Live Exchange Rate Bleap",
+   "published": 1797204463,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797237069,
+   "id": "d6d14d4d5c840186",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "8c0ec21e4da4915e": {
+   "title": "Analyst Who Predicted Bitcoin’s Sharp Drop Is Watching One Level for a Bottom - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlZfWVIxbmpVRzFCRnMxTVJFSkZ2NWsyUzlsX3JLbW9FV2FydVNRR3ZQUTZXME9aaUpxT1FiTFpEblNEeEtRRnNIU0dJdlFvUTN3U21MMndZaFMtTnVVRnE0U3NxM1FTNjR0R0hMOHpiRG9zZVJ6Mmw2MDlYMHMyaTZvLUZVaElyMmxlZFpIRlBDYm1kVl9zbmpGWEpIRW1PT2ZOaXdoOUliVUtWZDNHckg4eEVpZw?oc=5",
+   "summary": "Analyst Who Predicted Bitcoin’s Sharp Drop Is Watching One Level for a Bottom Koin Bülteni",
+   "published": 1797234097,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797237069,
+   "id": "8c0ec21e4da4915e",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "029715ff3e00e06b": {
+   "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake - The Block",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeE9sckRFSXpaZ29CeFRPdlJqaE9vMmp0cFpRYVk4Q1J4RDZ4SDZpUlQ0VFlaWjJuX2xTYUQtVW5lUjdvbzdoUEJvd184WFRlaHh3WC1NSVViY3hUX3dSUDBNbFpBREo1TS16UGh2RGlvWklsQkJKeWlhc0tSZ2J5V1hHOWFlME0?oc=5",
+   "summary": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake The Block",
+   "published": 1797236280,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797237069,
+   "id": "029715ff3e00e06b",
+   "score": -0.782,
+   "words": [
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1baf20aa1d263aa6": {
+   "title": "Nvidia keeps control of its chips leased to foreign cloud providers - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHp3ZkR0VnU4cFZ2MFBKNFJ0Zk94b0l3QWxVa2RmMVdBS2J1QXQtaDM0TXdzU2lKYzhKUWlURURRcHUwM3JoXzJid3RhdFZaREZ3d2ZXUGlGRTdpQm1TcUFIdXc3bFVsUy01QS16Wk1JU3JHWTZXVjl2ZW05UlhRMkNVdjNiT09fOTBQaDBCam1HbkpPbFhGZjNwUU5TRnZOV0pTZFl6aTJTeDNWc3F2X2IxTkd5TXNNWDdpbw?oc=5",
+   "summary": "Nvidia keeps control of its chips leased to foreign cloud providers marketscreener.com",
+   "published": 1797234826,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797237069,
+   "id": "1baf20aa1d263aa6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e908e9644c00ab9": {
+   "title": "Bank Stocks Plunge Despite Rate Hike as Hawkish Fed Shift Chills Investor Sentiment - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04WFBZNElTSjNjSlJjNmNrbVRHNHZQRFZkZC1jaFR4ZXdpWFNUcDNvbGJXQ3VNNXJ3NFBva3hnaDhCcTB3WEVwZGRJQXFKeW5vX0FieXh0eTh4SksxUzd1ZlBMOWlZN1YxQ1AxMDN2TFQ3ZHd3Q1E?oc=5",
+   "summary": "Bank Stocks Plunge Despite Rate Hike as Hawkish Fed Shift Chills Investor Sentiment BigGo Finance",
+   "published": 1797231900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797237069,
+   "id": "3e908e9644c00ab9",
+   "score": -0.998,
+   "words": [
+    "hawkish",
+    "plunge",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2c4bcd8958f596b4": {
+   "title": "Week ahead: Focus turns to BoE, ECB and BoJ rate decisions after hawkish Fed signals - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEE5azdHS2RPM2J6T3pEUUNDVXcwcWdOWUItUElaeHVQWFh1eTZVWTFTeTFPZ1NHaUtGXzJvazdaRTJrNTVKSHFpeXpvUUVrNE5BSXRXekJBWmhYNUxXWDFnb2tKcGVqWjZRX2lJaTl2SWpMN3lqTEEyWFN2amdDdnFLNDlRTjdvVlVTNXg3NGF4Qm5EWHlSVjg3ZUJnbVB1Q25WNHU1VEZLMEw5Slk0XzhTSjFUZ2s?oc=5",
+   "summary": "Week ahead: Focus turns to BoE, ECB and BoJ rate decisions after hawkish Fed signals www.tmgm.com",
+   "published": 1797236898,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797237069,
+   "id": "2c4bcd8958f596b4",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4262e6dfa62b2f11": {
+   "title": "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028 - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRENvY0NrRFJBZmM5X0dzdnpnMVNXVktMM3pNY1NPb0hjVXMxNlYtZ0FUcHVTNVVUMWN3clc0bmpsMGN3UHNmYmxyQ3JsTERuM09UWnB1Z3N2cUhMclBfX0pTMzhRQ3JmNHVUWXJzdVhobEk5Ty1RQnQzZ2tOWkI0eWxrbWduektXWnJOOF9WMnZCM3dpMGQ3WXlqclZ3ekJ2dlc4M1BLOHVZX3FWeHJsWWJGNkN5MTJZMlktdGZoT1JCa2lXZGZuOXVWMXFEeFVIZF9mbHR0Z0s5a0NkaGozNEJtQUZUNDdXckYta3NfNHQxOUJGVUllZ0FTTUdWMkdWWG5v?oc=5",
+   "summary": "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028 PR Newswire",
+   "published": 1797235216,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797237069,
+   "id": "4262e6dfa62b2f11",
+   "score": 0.537,
+   "words": [
+    "easing"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
