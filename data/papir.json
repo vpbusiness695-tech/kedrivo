@@ -16,15 +16,15 @@
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797234653,
+   "checked": 1797235290,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.32,
-   "unrealized": 6.77,
-   "last_price": 0.125,
+   "unrealized": 7.2,
+   "last_price": 0.1251,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
    "fees": 0.783804,
    "slippage": 0.313522,
-   "funding": 0.0,
-   "funding_ts": 1797214259,
+   "funding": -0.011423,
+   "funding_ts": 1797235200,
    "trailing": false,
    "atr": 0.0006727408628081517,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 38.9,
    "notional": 3771.16,
    "entry_ts": 1797221468,
-   "checked": 1797234653,
+   "checked": 1797235290,
    "reason": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,12 (87 zpráv za 24 h); trend: cena 47 325 $ pod 50h průměrem 47 905 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.45,
-   "last_price": 47310.1,
+   "unrealized": -2.66,
+   "last_price": 47325.4,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -94,8 +94,8 @@
    "news_title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
    "fees": 1.885581,
    "slippage": 0.754232,
-   "funding": 0.0,
-   "funding_ts": 1797221468,
+   "funding": -0.008616,
+   "funding_ts": 1797235200,
    "trailing": false,
    "atr": 281.10042843842695,
    "shadow_rules": {
@@ -5176,14 +5176,14 @@
   ],
   [
    1797234653,
-   1976.16
+   1975.38
   ]
  ],
  "next_id": 66,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797234057,
-  1972.25
+  1797235290,
+  1975.38
  ]
 }

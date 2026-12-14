@@ -21717,12 +21717,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment BTC −0,20 (102 zpráv za 24 h)",
-    "trend: cena 47 321 $ pod 50h průměrem 47 788 $ (−0,98 %)",
-    "RSI 14: 42",
-    "ATR 14 h: 274,85 $ (0,58 %)",
-    "riziko trhu: 🟡 Střední (35/100)"
+    "trend: cena 47 306 $ pod 50h průměrem 47 788 $ (−1,01 %)",
+    "RSI 14: 41",
+    "ATR 14 h: 256,29 $ (0,54 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,20 (102 zpráv za 24 h); trend: cena 47 321 $ pod 50h průměrem 47 788 $; RSI 14: 42",
+   "reason_short": "„Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView“; sentiment BTC −0,20 (102 zpráv za 24 h); trend: cena 47 306 $ pod 50h průměrem 47 788 $; RSI 14: 41",
    "news": [
     {
      "title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView",
@@ -21741,7 +21741,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 733 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 788 $.",
    "ts": 1797214852,
-   "valid_until": 1797241853,
+   "valid_until": 1797242490,
    "paper": true,
    "trend_ok": true,
    "sma50": 47787.865999999995,
@@ -21789,7 +21789,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1907.59
+    "notional_after": 2024.89
    },
    "id": "195",
    "status": "novy",
@@ -21797,7 +21797,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797234653,
+   "checked_ts": 1797235290,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797234653
   },
@@ -22365,14 +22365,18 @@
     "notional_after": 2195.7
    },
    "id": "200",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3555
    ],
    "checked_ts": 1797234653,
    "updated_ts": 1797234653,
-   "text": "🎯 <b>Nový návrh: BNB SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>446,28 $</b>\nStop-loss: <b>449,47 $</b> (1,5 × ATR)\nCíl 1: <b>441,50 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>439,91 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 33/50 obchodů)</b>\nPozice: 10,12464 BNB ≈ 4 518,42 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQVM3SUVKUTY3dHN0ZndhUlRfQWVIYUl2QlIwWVE5NFhfZmdZS0hOSlZHaVhfSDUtTlM2WFZLSzRrZUR0RFJrQ2F2QVctMFd3N0k5RnhuakVKdw?oc=5\">Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com</a> (Google News: BNB, −0,42)\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE95TnlWWlFRdTZQRDAxMF9pczdMN1dUY2dwdzg2TWxfRzY4OWRzUzZZYjhsRXFCc3cxVHFDM19Ed0FkdGlTSVNWZGNqLW9yWDBnbHMtWFh1NTFncWhQMTRiOHZSeFd1NDc1MFZsVXRha1IzU2M?oc=5\">1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap</a> (Google News: BNB, −0,20, 4× zdroje)\n• sentiment BNB −0,31 (3 zpráv za 24 h)\n• trend: cena 446,28 $ pod 50h průměrem 451,30 $ (−1,11 %)\n• RSI 14: 36\n• ATR 14 h: 2,124 $ (0,48 %)\n• riziko trhu: 🟢 Nízké (34/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 449,47 $ nebo se hodinová svíčka uzavře nad 50h průměrem 451,30 $.\n⏳ Platí do 07:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 43×, úspěšnost 42 %, průměr +0,00R\n🥈 Druhý nejlepší: ADA long se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: BNB SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>446,28 $</b>\nStop-loss: <b>449,47 $</b> (1,5 × ATR)\nCíl 1: <b>441,50 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>439,91 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 33/50 obchodů)</b>\nPozice: 10,12464 BNB ≈ 4 518,42 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQVM3SUVKUTY3dHN0ZndhUlRfQWVIYUl2QlIwWVE5NFhfZmdZS0hOSlZHaVhfSDUtTlM2WFZLSzRrZUR0RFJrQ2F2QVctMFd3N0k5RnhuakVKdw?oc=5\">Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com</a> (Google News: BNB, −0,42)\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE95TnlWWlFRdTZQRDAxMF9pczdMN1dUY2dwdzg2TWxfRzY4OWRzUzZZYjhsRXFCc3cxVHFDM19Ed0FkdGlTSVNWZGNqLW9yWDBnbHMtWFh1NTFncWhQMTRiOHZSeFd1NDc1MFZsVXRha1IzU2M?oc=5\">1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap</a> (Google News: BNB, −0,20, 4× zdroje)\n• sentiment BNB −0,31 (3 zpráv za 24 h)\n• trend: cena 446,28 $ pod 50h průměrem 451,30 $ (−1,11 %)\n• RSI 14: 36\n• ATR 14 h: 2,124 $ (0,48 %)\n• riziko trhu: 🟢 Nízké (34/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 449,47 $ nebo se hodinová svíčka uzavře nad 50h průměrem 451,30 $.\n⏳ Platí do 07:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 43×, úspěšnost 42 %, průměr +0,00R\n🥈 Druhý nejlepší: ADA long se skóre 86\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "zprávy nepodporují short (sentiment −0,23), skóre kvality 46 < 60, jen 3 zpráv za 24 h (plná váha od 5)",
+   "closed_ts": 1797235290,
+   "tracked": true,
+   "trade_id": 196
   },
   "201": {
    "coin": "DOGE",
@@ -22946,16 +22950,16 @@
   "206": {
    "coin": "XRP",
    "direction": "short",
-   "quality": 60,
+   "quality": 61,
    "components": {
-    "shoda zpráv a trendu": 19.5,
+    "shoda zpráv a trendu": 20.9,
     "síla sentimentu": 10.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 20, síla sentimentu 10",
+   "why": "shoda zpráv a trendu 21, síla sentimentu 10",
    "entry": 0.783003,
    "sl": 0.7892370991047315,
    "tp1": 0.7736518513429028,
@@ -22971,12 +22975,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment XRP +0,16 (26 zpráv za 24 h)",
-    "trend: cena 0,7830 $ pod 50h průměrem 0,7860 $ (−0,38 %)",
-    "RSI 14: 45",
-    "ATR 14 h: 0,0042 $ (0,53 %)",
-    "riziko trhu: 🟡 Střední (35/100)"
+    "trend: cena 0,7826 $ pod 50h průměrem 0,7858 $ (−0,40 %)",
+    "RSI 14: 44",
+    "ATR 14 h: 0,0039 $ (0,50 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni“; sentiment XRP +0,16 (26 zpráv za 24 h); trend: cena 0,7830 $ pod 50h průměrem 0,7860 $; RSI 14: 45",
+   "reason_short": "„Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni“; sentiment XRP +0,16 (26 zpráv za 24 h); trend: cena 0,7826 $ pod 50h průměrem 0,7858 $; RSI 14: 44",
    "news": [
     {
      "title": "Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni",
@@ -22995,7 +22999,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,7892 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7860 $.",
    "ts": 1797234653,
-   "valid_until": 1797241853,
+   "valid_until": 1797242490,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.78597064,
@@ -23043,13 +23047,13 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 1030.25
+    "notional_after": 1090.34
    },
    "id": "206",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797234653
+   "checked_ts": 1797235290
   }
  }
 }
