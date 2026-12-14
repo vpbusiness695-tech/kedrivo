@@ -1,161 +1,5 @@
 {
  "articles": {
-  "b13f286992fb4685": {
-   "title": "Cobo Co-Founder Says AI Agent Moved $37M in Kaspa",
-   "link": "https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa",
-   "summary": "Unlost’s broader custody tally covers 98 Bitcoin and Kaspa addresses. The project tells original owners to email to verify ownership and reclaim their funds.",
-   "published": 1797111722,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797112199,
-   "id": "b13f286992fb4685",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "904484d2cbbebe97": {
-   "title": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWG5tZGJBSDQ3QjBLSi14TXVJZmNiYVNVTjc4Mnk4TXRVNlpxclAxVkhpQWhxMDlTeUhUYnlEZ0xHVVRab1pCWFRLa2pBMU1mWDQ4RWtpR1lLQmJIZll2ZlFaa0Vpa2xvOTNQckhBeWdtdFVjS2dBUmpITjJ6clZNYWVZcEZZalZYeFpQSWI4Ry15bE5ZbU52YS0xWTQ5ZkJpUU4yNWVkaU5LaTRMWTZmcjh5ZTBXUktnNzA4c0llWk51QU5jZ1dhbUtYV2pmMGVBZnZZRTVxQm5CTEJwaHljbmZxckxQdlh5MmZQQ3FXWVJYOGNY?oc=5",
-   "summary": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains 24/7 Wall St.",
-   "published": 1797112020,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797112199,
-   "id": "904484d2cbbebe97",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1b56c9dab8a83796": {
-   "title": "Cardano ADA Gains Perpetual Futures Listings on Robinhood and Revolut X - Hokanews",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DRkRWNFY0Y3dYUXFqbXNhS1RjZjczNkktSVg0ZGtSdFRxWkdYdEpqeGlkUllJQ1pxQ3ZfYmV1VmJDcnVEcGp0dG5pVVFwcmZRZXZrNmFFR25WZnFRamVGNXUtQlFRaFBJOHZIaDd2Z0ZOeGoxb1dUOERLTzRWUQ?oc=5",
-   "summary": "Cardano ADA Gains Perpetual Futures Listings on Robinhood and Revolut X Hokanews",
-   "published": 1797111900,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797112199,
-   "id": "1b56c9dab8a83796",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4393505238d40b90": {
-   "title": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPbmdLeUxNdFhacmg4YVhqSXBuUllNTjdILUVyeE1pWTQybWJrbThfVlVXd2k3QjB0aXVtbmc5ZWo3eWpOQ0swR2NEb0xISmF4TVNCSERaMl9IajFFRnUtMjU3SlY4VjJ3Qm8yVTBMZnBxSG5ZTjlaYk1xcEY3dE5wdF9jb2NGNzgtS2pGUHBZMHU4RzJmTWhtR3ZQdnNzbkFWZmo3QWFMcThnQkhPajhCS3I2OUxybFkwQnJ2NlhNSnNjZFJKZnRIWkhTMlFmYU91djNiYmZCVE5UTDQzWXhfY2dpTVU0VWhNSnZvNVBGRkpMZUxZUk9QOUtSdGd4V1hmbld6QnRRQVhJRmMwZ1MtTjdrU0xWaTZwcnlKQWdfVmtxSVk?oc=5",
-   "summary": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains 24/7 Wall St.",
-   "published": 1797112020,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797112199,
-   "id": "4393505238d40b90",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a7fa0a7fffda5eee": {
-   "title": "Debate Grows over Freezing Vulnerable Bitcoin, Including Satoshi's 1.1 Million Coins - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkYtNjRSQksyVkZiSG15Xy1ubFoySlNONnVqMndTTmVLdjJWSXdLQmdVcGtqVjN4UzEySllZelBCaWFES1M3VGYxVWFoOXdsTjNmWWZoMnhaMmFycW1zUDZEcFJZNWxqR2FLRHZjVUVpbDc1NlhsOGh5MGlEU3hwclBxaWo1UkM2b0hVQUZpWXpRQQ?oc=5",
-   "summary": "Debate Grows over Freezing Vulnerable Bitcoin, Including Satoshi's 1.1 Million Coins Briefs Finance",
-   "published": 1797111960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797112889,
-   "id": "a7fa0a7fffda5eee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "18ecee331b87e0a9": {
-   "title": "Bitcoin’s Sleeping Whales Stir as 2011 and 2013 Wallets Move $26M - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuUTlBOG1kVjRmblI0UFZKR0Rzb0lsODVOeHpQbFFTVVJmN1QtNFdxbWlvdjBZcF96N0MxYllpVk95Tl95Qk9CV00xUzZOLUwtVXdmQnZKTm8?oc=5",
-   "summary": "Bitcoin’s Sleeping Whales Stir as 2011 and 2013 Wallets Move $26M Cryptonews.net",
-   "published": 1797112222,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797112889,
-   "id": "18ecee331b87e0a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "64e6e8301dfc79e0": {
-   "title": "Chainlink Revisits the Critical Support Close to $7: What’s Next for the LINK Price Rally? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YN3I4Q2JrR1hSUkpadHhmRkVwUnkwaGZXaHZjSjlDUWFZeUVyeW4xMEtMd3llYUJSOGhwS3hnWk1EaVliSVF4bFloeFpqaFowTHY3OFUxNTdHSEU?oc=5",
-   "summary": "Chainlink Revisits the Critical Support Close to $7: What’s Next for the LINK Price Rally? Cryptonews.net",
-   "published": 1797112238,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797112889,
-   "id": "64e6e8301dfc79e0",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2bdcd42383f9bb0": {
-   "title": "Chainlink Transforms AI Consensus into Ground Truth for All - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DV3hhb3NtYzNpRE5BVm4wOHRjUExZT3FSOTFaSGI3WWhmTkVsaTBUc1p0WU5KeFlWMW9RZFd4X3lkU0pMbC1JbTRua0xfRGR1MGx0OU9oTTNBVVh5?oc=5",
-   "summary": "Chainlink Transforms AI Consensus into Ground Truth for All Cryptonews.net",
-   "published": 1797112241,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797112889,
-   "id": "e2bdcd42383f9bb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c632254a14da5080": {
    "title": "XRP price at Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEFHbVh0SmV0YUhEMWhGWWFRa0ZVcnBKOUxSOWR3c2FvSEhna2MtMzVGODdrLUwySkxaRVJyQzMweUhzYUdJbi1XN2NSRkdkdmNrQ08yTy05cmpZeERMUFZQTTlRTUVveXdqUDd0Ri1RLXlZX0JDbmxOanE1eDZITlNPMkpaaGV3QldEaTNuaGhhMjFpbEI0ZVlsS01pS2VGVWNKLXVXdXVZeUpqWEE?oc=5",
@@ -174,27 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "25129b1fcd8dea54": {
-   "title": "What Happens if Dogecoin Falls Below 4 Cents? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVXFWZGFUWnBBd3BkZHNLQnVmdDRfUWhZeGFXb0kwbTBJQXBxVHhaVEVSZTdoV0M4S094Wk1CODROVlhJMU1IdXlmTm50bEJJVENpUi1qcW5RYnpiSFp4RWJYNElxRHdxM0p6dGxXSzlJYTJOQy05bS1WNFNLb0NNV0JBeGdOeXdETEh0WldGQ1dqS3dlWTE1Q2hpN3FDYTI4R3BXeUN0cFd0OXRIN2tHXy1GYURNVFpwZ1JxRXk0ZjZWd0pZTG42Yw?oc=5",
-   "summary": "What Happens if Dogecoin Falls Below 4 Cents? The Globe and Mail",
-   "published": 1797111900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797113459,
-   "id": "25129b1fcd8dea54",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b5c90d9ab702e436": {
    "title": "Chainlink (LINK) CCIP Token Value Falls to $60 Billion From $84 Billion - Cryptonews.net",
@@ -274,23 +97,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "884296940c03f1f7": {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONTR3dF8tY1lxVC1TQ0JzTFRXdDdjM2R6Y2c2QXRJdHlQWEVzNC1HRVdya2x0SEswQTZFZm9pdE1nNk1MVEs4QWh2Y1hSOVpxZ08xRF9pYjlBaUpIRnRNaklCX2MzVGswTzRWUVR3N2JaYy1RaU9SUnR1bUUzWDR5Z0dWRUluQQ?oc=5",
-   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 AOL.com",
-   "published": 1797112202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797114064,
-   "id": "884296940c03f1f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "928628f444028749": {
    "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality - CryptoSlate",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalZZSTVWZDRocVFHWnBSMXZ0eno2NTIzOGxBQl9OWnZ2NW13UlBwRzZpVVJjb3IteWtkV1oxaWJ5ZnNnMmE2NDFlOFZKTlluN3pUNkJ4Y1Nna1BOTnNURFdCaXVnRVd5akwzWFE0V1FDTHFxMlExalVyU2czZnYtaTN6cTZPTEhEclZCSnVHQ3FMaXJVVy1sUng3RXBMTmFoY2N6NDlFc0NUTUlBM0FyRDJHUURfZkY1bEI2bTB3?oc=5",
@@ -309,23 +115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9303eb0a3b444da2": {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUnJPSmRSWWozRFNyUE44QkQ0N2RMeFdsbVppVlIwWHRwVUFHQjRFTlJZTTZiT1prZDZSYUxqUzJDR3M0ZlFESDJybWNLM2ExdmlzdTlCb0hadEl0MUllZS00MzJtVzZFYlZQdV9NXzVFMHJ5Qm40RWJ0X3NlWVN4VFIwdjdYd2xoTjNCS0F1QTBtcy1jWlBqemRTS2QwR2hGQnliOFRn?oc=5",
-   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 Nasdaq",
-   "published": 1797112200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797114679,
-   "id": "9303eb0a3b444da2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "1ab192dbf583ec4c": {
    "title": "How Much Bitcoin Would You Need to Become a Millionaire? - Yahoo Finance",
@@ -386,23 +175,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "534ee5d9b64e09ab": {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnFYTURNRG9WZ3ZQQllBQnFrbTRVUGZ3dzl6M09DbEozUnFFQmNSdUJBQzc1azRDdjQ5N3MwUEVweTJsLTRSamFyRng4LU5rYUJuMy1WbzVoUGhLdHU1a1pMbVA3MENQeFZOVFMtVTNQblVSeVFJbEFlTmJyaDJULTd3a0w5S3RFQ19SZklPUkhJY00zdV9lQk1JejhjZUNiM0E?oc=5",
-   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 Yahoo Finance",
-   "published": 1797112202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797115255,
-   "id": "534ee5d9b64e09ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "3629c79350d7bed3": {
    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -15976,27 +15748,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "b6ede23d697e37f8": {
-   "title": "What Happens if Dogecoin Falls Below 4 Cents? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaVgydDI3anlYSHNEN3RTUXhjV1lyZ29Uci1Yc0V3d01YS1NBWTgyenZQUmlNTlhkcHoyQVhBZkUxOER5VnpPVEZnZlFtckZpVWFfckx2eFh0UWxWZ1FLRzJRZmp1dDc4UWRfVjdhQmVBaTRtSzFCRHcwUnRkSE0zNWZTc1V5TTIwRnM1UVdDS2YyYWxHSnVlWkdTSngxeV9ZV2FKYzdjWU5GSHpBLW1xdEJYYi1EQVhBeGJHUFE1dnRTd204V2ZBQw?oc=5",
-   "summary": "What Happens if Dogecoin Falls Below 4 Cents? The Globe and Mail",
-   "published": 1797111983,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797181860,
-   "id": "b6ede23d697e37f8",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "33821a975692aabf": {
    "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT - The Block",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOckhzRXB6WkhkVFh5Qm53eXVNMzJRb2I0X3lYVEExMk1HRDJDYV9GcHlLaUw5M1FNMXZEMWFtaDdSSnIyRWtUQ0xCTmVCakF5RWllOUc4QkxWeGJmbnpJSUF5REo1WVhvUVByY1laMFUzYWhsQnRCM0YwQ21Bbk5ueVRjbWFlZnFnZ20tamxncFFxdFoyeHUwWjhaemtEUTJ6aUNHcmZCaW9tZTE4aFBCYS05T05IVkVhbVFSand3MC1ybVpQakpCVXZRSC1Da243bHVFVUptOHJFajRxS0E?oc=5",
@@ -22436,7 +22187,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "a98dc24b6c902ca9": {
    "title": "EFG Bank’s first live tokenized transactions put a note and fund on Solana - The Cryptonomist",
@@ -26202,7 +25953,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cfddfd947330c9b6": {
    "title": "US Futures Rebound After Wall Street's AI Rout; Nvidia Probe, Fed Hikes Loom Over Year-End - BigGo Finance",
@@ -33703,7 +33454,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ec5f8abce8cb6804": {
    "title": "'Something Will Break:' Moody's Mark Zandi Warns Fed Against More Rate Hikes Amid Housing Stress - TradingView",
@@ -42119,7 +41870,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a40a1f57268c7ff0": {
    "title": "5 Events That Could Move Crypto This Week: PPI, Retail Sales - Altcoin Buzz",
@@ -44182,7 +43933,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d2763b44aac7d8a3": {
    "title": "Blockchain.com Secures Full Digital Assets Exchange Registration from Nigeria SEC - FF News",
@@ -49971,7 +49722,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ad36f378699535de": {
    "title": "Abstract Moves Shutdown Countdown to Noon Tuesday",
@@ -50736,7 +50487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bba79b3416b0e75e": {
    "title": "Hyperliquid Policy Group Asks CFTC to Allow Onchain Trading Venues - The Crypto Times",
@@ -53119,7 +52870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "373d3d426fcde656": {
    "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
@@ -53275,7 +53026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1acb95d99655c365": {
    "title": "BitMine Stock Rises Monday: What’s Happening? - Benzinga",
@@ -53858,7 +53609,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4e7c224d049726ad": {
    "title": "Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed? - Yahoo Finance",
@@ -58895,7 +58646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "18a1f02098948bbd": {
    "title": "St. Louis Fed's Musalem: More Rate Increases Likely as Inflation Runs Hot - Briefs Finance",
@@ -60986,6 +60737,183 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "f12846c951e5ee10": {
+   "title": "US Weighs Mandatory Approval for Top AI Models: Axios",
+   "link": "https://thedefiant.io/frontier/regulation/us-weighs-mandatory-approval-for-top-ai-models-axios",
+   "summary": "Classifying some advanced AI research, another option Axios reported, could limit which researchers can work on it.",
+   "published": 1797285000,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "f12846c951e5ee10",
+   "score": 0.462,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "004a16a56a0ac7fc": {
+   "title": "Franklin Templeton Holds Lead in Tokenized Treasuries",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/franklin-templeton-holds-lead-in-tokenized-treasuries",
+   "summary": "Token Terminal puts Franklin’s share at about 21%, up from 9% at the start of 2026. RWA.xyz also ranks it first, but shows Ondo much closer.",
+   "published": 1797284645,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "004a16a56a0ac7fc",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bb6d6920f5f1188": {
+   "title": "Strategy Inc. Buys 500 Bitcoin Despite Mounting Losses - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV09qV05OSEZOeWVScWR5b21jbXBqdnNWNjg1emJTWHI5S0RpU1p0Rkt5UG05ZEJRWWd1RWhpRDZxYTJsNmtzczFFTVFNNEZxMjdWVWx5TjJCdjRTMDdxVGxpTDNZVHBqelh6ZGVZY1YyOVhYQTFVSFlYRG1kYUk1ek1HV0dZTHlLTnlENERsWk4?oc=5",
+   "summary": "Strategy Inc. Buys 500 Bitcoin Despite Mounting Losses Briefs Finance",
+   "published": 1797284460,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "9bb6d6920f5f1188",
+   "score": 0.0,
+   "words": [
+    "buys",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "269a7144f71b07c7": {
+   "title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpWWF3TzItbFdSdF9rVVFlZGFtUjNHQURKeWVvZm1qc1haX0JFR1VJTG9KOUo2eFd4VE5hMWRVU2p5RzBSMG1fZk0xQVNWb3pseXJtaWd0bEJ2QVJVY2VQc0lSak8yUnJTMk1rTU1NaFVhQlJXdTZEOEN5RQ?oc=5",
+   "summary": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers Bitcoin Magazine",
+   "published": 1797259938,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "269a7144f71b07c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "439719e5edb34b32": {
+   "title": "Bitcoin Hashrate Falls Below Year-Ago Levels for 133 Straight Days, Longest Streak on Record - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yUEFiaUlYOHZ1cGduTWdqU1ZvMVE5dHhJU21KcTBwSnFSTTVVUjZkbGhaNWN0TUtaMGFCWkMyMzN2NW5Tc1A2akliSlV3NlYzMXZnLQ?oc=5",
+   "summary": "Bitcoin Hashrate Falls Below Year-Ago Levels for 133 Straight Days, Longest Streak on Record bloomingbit",
+   "published": 1797279430,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "439719e5edb34b32",
+   "score": -0.149,
+   "words": [
+    "falls",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4046a9fe052ad51b": {
+   "title": "XRP Price Falls To $0.767 As Crypto Buying Interest Bottoms Out - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2I2S04yWWFXVnUtcHVCaFNWdE00OEg4QUdwSUVqT3ZQa2xiVmdlZTBuWl80MkJQLUgzem5WYUdNR1haTDdRcXVTRDRsdFpTRWJkb0NMUUoyallRU0MydndmeXdUaXdqRkwyVGJYYUdKVEN5Y2dOQkNtWGJxUlZpVkpvNFBDRFliaHdYU3FrYWVyMUk?oc=5",
+   "summary": "XRP Price Falls To $0.767 As Crypto Buying Interest Bottoms Out MarketForces Africa",
+   "published": 1797279918,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "4046a9fe052ad51b",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68b8cc60703b94b5": {
+   "title": "Bitcoin Bought at $123 Moved After 13 Years: Now Worth $32.8 Million - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzhnRWNRSDdGVjJBYXRCa0FOdndVdm1GbEViWXJCVHFxUzBZeE83c01YeHluM2dNZS1xY3liOHc5eUk0Tlp5VDBwZ2UzWnRCMncwa2wzNXhYeVg1Y05icVgycjVMdHRpa05IR05lazhJRWVjR1Q5b3hOQzdTZWYxalRXUVdIMEtrOTVnQmlJSGVOMUhVcFNDNkZsUGFENW5GRDVzMzJYTQ?oc=5",
+   "summary": "Bitcoin Bought at $123 Moved After 13 Years: Now Worth $32.8 Million Koin Bülteni",
+   "published": 1797245859,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "68b8cc60703b94b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "575fdcb5a9cfea2c": {
+   "title": "Bitcoin Sees the Same Signal Before Halving: What Happened in the Previous 4 Cycles? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMy1jcXlrMmtjanF0MWRTNURmMzFuam95LWxqQjE5Tk5VX0o1LTJnOU56UHU4V3ZuY0VGc0VzdEtKZFU4NnpFM0hnTDdRdW9MSXFoUjlzb1hNY21JQzl1UUJLMTRSUkhzTkpsbVotRHdORk1yZ0M5X3VWcFhYQldFdlVJMXU5MmJ2MGtEalBzYm9Tdzdlc2ZiTkJBWW5HTVM1a1hQMVJGOEN3YTQ1VlppS1FnWnM3NWMtWlpKZjVR?oc=5",
+   "summary": "Bitcoin Sees the Same Signal Before Halving: What Happened in the Previous 4 Cycles? Koin Bülteni",
+   "published": 1797249045,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797285060,
+   "id": "575fdcb5a9cfea2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3ec599d60c85060": {
+   "title": "A Guide To Blockchain And Cryptocurrency Laws And Regulations 2027: Bermuda (GLI Chapter) - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeDZKRGh4R2FoT0hPaEtNUlVCVFhkWVdjNVRGZnRCbWdDWDkxY2dORTdtN1U3WXJJeEMxcXB1TnRqTlhUQl9PYndZT2VsaXVlb2lIYWUtRk5iYl90M2M2c1ppQV9vM3R5NWVKbHhsVkt4NzEtRFQyZGRfV2thMy0zTXI3TUJlSzBPajNJcTFjczhiTnBwNzZuT190bnZqTGFGcEhnUDVrVEFNOEhlWUVJUThQcERaSmZGTGhXay1HMzB0d1JoMWoxWlVoRGgwNi02NkIwOGdKWC12dWttS1RxM1d0azFPOC1fX2QtemhR?oc=5",
+   "summary": "A Guide To Blockchain And Cryptocurrency Laws And Regulations 2027: Bermuda (GLI Chapter) Legal 500",
+   "published": 1797279411,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797285060,
+   "id": "f3ec599d60c85060",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

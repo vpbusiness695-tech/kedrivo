@@ -1,123 +1,6 @@
 {
  "next_id": 226,
  "items": {
-  "17": {
-   "coin": "SOL",
-   "direction": "long",
-   "quality": 71,
-   "components": {
-    "shoda zpráv a trendu": 16.8,
-    "síla sentimentu": 19.2,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
-    "volatilita": 10.0
-   },
-   "why": "síla sentimentu 19, shoda zpráv a trendu 17",
-   "entry": 71.16,
-   "sl": 70.36085319723988,
-   "tp1": 72.35872020414018,
-   "tp2": 72.75829360552024,
-   "tp": 72.75829360552024,
-   "sl_dist": 0.7991468027601216,
-   "qty": 32.34294713375319,
-   "notional": 2301.524118037877,
-   "risk_usd": 29.05080382507584,
-   "profit_tp1": 21.788102868806877,
-   "profit_full": 50.83890669388271,
-   "rr": 2.0,
-   "size_factor": 0.7373300463217218,
-   "reasons": [
-    "sentiment SOL +0,33 (17 zpráv za 24 h)",
-    "trend: cena 71,37 $ nad 50h průměrem 71,11 $ (+0,36 %)",
-    "RSI 14: 57",
-    "ATR 14 h: 0,5097 $ (0,71 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
-   ],
-   "reason_short": "„Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing“; sentiment SOL +0,33 (17 zpráv za 24 h); trend: cena 71,37 $ nad 50h průměrem 71,11 $; RSI 14: 57",
-   "news": [
-    {
-     "title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0w0THp5QmRzc0VaSXFUcC1UeTcyVzdxQnd6MnBoQlB1SEp0aTF1TEZhQkFocThnNHRaaTVhNVZTNm9xYXJ4UERla19JZURwNHRvaFg5M01Sc3JxWGV1QXpNYTBISUg5RzE4d1pITTZVdURxMjlPd25wZTFkU3ZReXBtcGI?oc=5",
-     "source": "Google News: solana",
-     "score": 0.834,
-     "count": 1
-    },
-    {
-     "title": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
-     "link": "https://bitcoinist.com/solana-stablecoin-senders-growth-supply/",
-     "source": "Bitcoinist",
-     "score": 0.791,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 70,36 $ nebo se hodinová svíčka uzavře pod 50h průměrem 71,10 $.",
-   "ts": 1796075460,
-   "valid_until": 1796083286,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 71.10077199999999,
-   "rsi": 54.48969860402908,
-   "signal_type": "zpravy",
-   "atr": 0.5327645351734144,
-   "base_risk_usd": 39.4,
-   "normal_risk_usd": 39.4,
-   "market_factor": 1.0,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "70–79",
-    "n": 3,
-    "winrate": 33.3,
-    "winrate_low": 7.8,
-    "kelly": null,
-    "why": "zatím neověřeno – 3/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: solana",
-   "news_title": "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing",
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.9 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.737,
-    "notes": [
-     "Zmenšeno kvůli limitu hodnoty pozic 3 × kapitál."
-    ],
-    "risk_after_pct": 3.44,
-    "risk_limit_pct": 4.0,
-    "notional_after": 5910.0
-   },
-   "id": "17",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    168
-   ],
-   "checked_ts": 1796076086,
-   "text": "🎯 <b>Nejlepší obchod teď: SOL LONG 📈</b> · skóre <b>66</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 19, shoda zpráv a trendu 12\n\nVstup: <b>71,16 $</b>\nStop-loss: <b>70,36 $</b> (1,5 × ATR)\nCíl 1: <b>72,36 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>72,76 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 2/50 obchodů)</b>\nPozice: 21,93248 SOL ≈ 1 560,71 $\nRiziko: <b>19,70 $</b> · zisk při cíli 1: 14,77 $ · při cíli 2 celkem: <b>34,47 $</b>\nCelkové riziko po vstupu: <b>3,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0w0THp5QmRzc0VaSXFUcC1UeTcyVzdxQnd6MnBoQlB1SEp0aTF1TEZhQkFocThnNHRaaTVhNVZTNm9xYXJ4UERla19JZURwNHRvaFg5M01Sc3JxWGV1QXpNYTBISUg5RzE4d1pITTZVdURxMjlPd25wZTFkU3ZReXBtcGI?oc=5\">Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing</a> (Google News: solana, +0,83)\n📰 <a href=\"https://bitcoinist.com/solana-stablecoin-senders-growth-supply/\">Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%</a> (Bitcoinist, +0,79)\n• sentiment SOL +0,33 (17 zpráv za 24 h)\n• trend: cena 71,16 $ nad 50h průměrem 71,10 $ (+0,08 %)\n• RSI 14: 54\n• ATR 14 h: 0,5328 $ (0,75 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 70,36 $ nebo se hodinová svíčka uzavře pod 50h průměrem 71,10 $.\n⏳ Platí do 00:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Historická úspěšnost: zatím málo dat (1 papírových obchodů tohoto směru).\n🥈 Druhý nejlepší: DOGE long se skóre 90\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "invalid_reason": "moje: pauza po 3 ztrátách v řadě",
-   "closed_ts": 1796076666,
-   "tracked": true,
-   "trade_id": 9
-  },
   "18": {
    "coin": "AVAX",
    "direction": "long",
@@ -20371,11 +20254,11 @@
   "195": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 70,
+   "quality": 71,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 13.4,
-    "RSI": 6.8,
+    "síla sentimentu": 13.2,
+    "RSI": 7.8,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -20395,13 +20278,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,06 (147 zpráv za 24 h)",
-    "trend: cena 46 407 $ pod 50h průměrem 47 144 $ (−1,56 %)",
-    "RSI 14: 35",
+    "sentiment BTC −0,06 (148 zpráv za 24 h)",
+    "trend: cena 46 445 $ pod 50h průměrem 47 145 $ (−1,48 %)",
+    "RSI 14: 36",
     "ATR 14 h: 293,91 $ (0,63 %)",
     "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,06 (147 zpráv za 24 h); trend: cena 46 407 $ pod 50h průměrem 47 144 $; RSI 14: 35",
+   "reason_short": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,06 (148 zpráv za 24 h); trend: cena 46 445 $ pod 50h průměrem 47 145 $; RSI 14: 36",
    "news": [
     {
      "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
@@ -20420,7 +20303,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 802 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 173 $.",
    "ts": 1797214852,
-   "valid_until": 1797291660,
+   "valid_until": 1797292260,
    "paper": true,
    "trend_ok": true,
    "sma50": 47173.174000000006,
@@ -20468,7 +20351,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1769.7
+    "notional_after": 1770.97
    },
    "id": "195",
    "status": "novy",
@@ -20476,7 +20359,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797284460,
+   "checked_ts": 1797285060,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797282661
   },
