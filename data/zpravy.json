@@ -1,60 +1,5 @@
 {
  "articles": {
-  "84a459153d17619d": {
-   "title": "Bitcoin developer Tim Ruffing says moving off secp256k1 should be a priority - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOem54OS1YcEtnMXMyWXBmNXBMcTAybGkxY2ZwcWplTWV2OEE4SzRaVTcxNmdiQnota0NHX2VYMGlPNUt2OEdnMV9LaTg1bDEzMWg2ZXZuOVhpM3pSRjdTTmV1bF95YnZqU3FHV3kzQmR6OEdBYnZ2XzFPcldGV1JKZEdn?oc=5",
-   "summary": "Bitcoin developer Tim Ruffing says moving off secp256k1 should be a priority Crypto Briefing",
-   "published": 1797079343,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797079854,
-   "id": "84a459153d17619d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81e32de1f5c4d408": {
-   "title": "Solana activates SIMD-0433 on mainnet, letting programs resize automatically - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ESHRwcHRpbElUUEJXQ3k1MXE5WE9qMlZ1UC1oUUJpdHZUODk1RFRUMzBKcmNTV3owcFFCSEt0XzhXb0tVT21TT21JOG9kcWtSa1BXalBLXzFzUGcwdEpMaVV2ci1hLWQzaTdiYVlrUUFwZWxVSnhvN09Qdw?oc=5",
-   "summary": "Solana activates SIMD-0433 on mainnet, letting programs resize automatically Crypto Briefing",
-   "published": 1797079314,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797079854,
-   "id": "81e32de1f5c4d408",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "17857424f1d6cc41": {
-   "title": "ZENTRA Liquidity Vault Engine Targets Deeper Canton Network Liquidity - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUZVeWxObHY2enJ1cnE0MGd6eHBNN2RRWlpRWHMyRmZRd05IOFFkRjc1LUVxMTJwVk11UVFweTVFbjFyWS1JX3UyVFhJNm1FVURKVDQ5NXZ3Ymw0UV9UWUpla3RCdlBSWHFuVk13Z0YtQWxILTJDNlhFOVVkeDRodFVrRTFHMTUtcEFqZw?oc=5",
-   "summary": "ZENTRA Liquidity Vault Engine Targets Deeper Canton Network Liquidity CoinGabbar",
-   "published": 1797079380,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797079854,
-   "id": "17857424f1d6cc41",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f3bde683e4749369": {
    "title": "How a Bitcoin income ETF lost 23% in November even after paying investors",
    "link": "https://cryptoslate.com/how-a-bitcoin-income-etf-lost-23-in-november-even-after-paying-investors/",
@@ -74,25 +19,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0d6b5bb4729651bb": {
-   "title": "Public Companies Rethink Bitcoin Treasuries as Buyers and Sellers Move - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFBMVVVHNmdNMGtBMWNSUnVRMWhSdFk5OVJ3QnFZeEQ2U0hvMFB4Y3NSMktPWTY0VlZiN3djMjdZMVBGV3h0ZjJjQWRtdmd5XzBhQjE3VTIxQWxwajIwcHd2RmNkb2tBMFByeThjZHFVNmMtUzNPUmtVV1EyeVRGNWRSTDJFZXZEdmt6X1pSNi1IQQ?oc=5",
-   "summary": "Public Companies Rethink Bitcoin Treasuries as Buyers and Sellers Move Briefs Finance",
-   "published": 1797079500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797080494,
-   "id": "0d6b5bb4729651bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3147d77f8ebcaa85": {
    "title": "Bitcoin is down 47% year to date as AI and quantum encryption worries weigh on investors - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XVmdlV1ZxSWVRRFlSemFWNGJmMjZoeEFlMjlld3dILXBGaUdIOVZLUlRRYzJxWEZtMVNrMHNDcWxtSHlEc2QyZ0MyNHJzNnNMeVpLV092NXhuQ1BVV1JWWE4zeTY3QU9aYlhILUJOQlZTOWtLWjdN?oc=5",
@@ -108,26 +34,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4931fafee08564e0": {
-   "title": "Charles Hoskinson Issues a Call to the Cardano Community for 2027 - Bitcoin Sistemi",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3ZZdnQwMzJnNzBwQ3JtV3llOXFWRDg1bEVjNHF3TmRKRjNON2lfdkVPUGhvTmNCZ2xPbWRudGdCdjJwUnhONFVMTEdNcVIycFkzMTlTNG1PMmdndEo3WGo2R3N0Y3BKLV9RdVItd05nX2ZkX3lrMWQ2ak5IME84cnoxQU5NeTB5SkNUSU5aMU50VEYtcUoxMGI0bmg?oc=5",
-   "summary": "Charles Hoskinson Issues a Call to the Cardano Community for 2027 Bitcoin Sistemi",
-   "published": 1797079626,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797080494,
-   "id": "4931fafee08564e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -19101,25 +19007,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c75146d1298e24f1": {
-   "title": "Who Owns What in Cardano? Hoskinson Promises Ownership Disclosure - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWW5uSldzUllqUXA1SEFTMFlSSmlvWlZBNHB0N09WdkNUT1ZBc3NLMVFOU2hpWnlHdzRvd2laelNyRjUzSEJpRVBXeS04dWMwbHI5NjFDUzNVTlA5aGE2S01sSWU2bjhSajlLU1UxSXpBblNobnpfYXV5d05PX3FpZnFhVXRueXfSAYwBQVVfeXFMT0lQc0pyeDVrWEpyT2VleFJWUTA4TmxXNVhNYXpVMjZSTWdzZmtoVmhvRlYzLUdqZmd1bW5xRmdheDdyRm1mb3ZmZWJrYVJhRTVJYVEyNkQ2Z2NQaU9FUS1vSmdTQzM2V1RKc0phbXdIQnZ3cDR1Q1VVV3BkLW5yZWVRSnNKajM5Nm9JTWk?oc=5",
-   "summary": "Who Owns What in Cardano? Hoskinson Promises Ownership Disclosure U.Today",
-   "published": 1797079298,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797162657,
-   "id": "c75146d1298e24f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7bcc81b927195c1e": {
    "title": "Bitcoin Dominance Could Fall in 2027, Opening Doors for Altcoins - The Market Periodical",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSWNaTnJJREd4eE5Vb0lWLXRpcGNCdER6Si1mQjNWWTJqSFRpcTBOdlhxRzA1eHVpdlk3d183QVozSDRLSklVdWZXVmJqT3BLT2E2NTJEWUd3N01zdnlaOEFtQjR5Y090a2Q1YW1ETkxpMkFmX0VqdHlWUmN6OWdMTFZ4d2RPeE1MVzBhbWl1WFM4Rkw2bHFsX19yMTdYTzh1Vzl4UnJQWU1ydDQ?oc=5",
@@ -20442,7 +20329,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1fc72ac9fb20d2fa": {
    "title": "Bitcoin’s $40,000 Question, Cynthia Lummis’ New Investor Bill and More: This Week in Crypto - Benzinga",
@@ -23263,7 +23150,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9a0ad87675fc2f52": {
    "title": "TSP Week: Dec 7-11 2026 — Stock Funds Hit Hard, Fed Rate Hike - MyFederalRetirement",
@@ -23708,7 +23595,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "2cc4c3f8a9c3d7f2": {
    "title": "Northern Trust Ranks Nvidia 1st of 4,016; a $57B Stake - FourWeekMBA",
@@ -23725,7 +23612,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "54d3bf34fb017130": {
    "title": "FEDERAL RESERVE RAISES INTEREST RATES - InsuranceNewsNet",
@@ -29789,7 +29676,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7bc217db5f36e109": {
    "title": "Miro Sciences Ltd (MSX.AX) interactive stock chart - Yahoo Finance Australia",
@@ -46750,7 +46637,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6b42db27e7549255": {
    "title": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
@@ -51419,7 +51306,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cfcbf18354e0cd05": {
    "title": "Bitwise Plans 10 Crypto ETPs for Italian Retail Investors, Subject to Exchange Approval: 5 outlets compared - NewsCord",
@@ -52286,7 +52173,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "46b58370a4c222cc": {
    "title": "Fitch Sees Two Fed Rate Hikes Next Year in March and June; Bank of Korea to 3.75% - BigGo Finance",
@@ -52732,6 +52619,286 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a4a978b33152c10e": {
+   "title": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster",
+   "link": "https://thedefiant.io/frontier/ai/deepseek-updates-v4-1-flash-says-agents-finish-faster",
+   "summary": "The new model uses parallel tool calls to cut waiting time, DeepSeek says. API calls and pricing are unchanged, and the weights are available under the MIT license.",
+   "published": 1797252291,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "a4a978b33152c10e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65ee6d9d23680353": {
+   "title": "Ledger Bitcoin App Flaw Can Expose Taproot Keys: Update to 2.6.0, Then Move Funds - Rescana",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmdROVdmbmFnb3lJU2VCREduODBCQnB2bjdTcTNCam5WMUVSVS1NaUJSZE94WE1kcEhBN3NkRU1oel9PSUZWMksySk1HTXdwUUg1T1JOZ09yRl9kQXJsRzg5UzJ4RTZLYjFUWjJGVG0ybDlGdDJBV1ViVkRldzdXZFFJeW5OUGhOdlZ3Qkx4czhIZmdqTFFNeWxPNTk2Z0tSVDUxTFd3bTY1Sk5I?oc=5",
+   "summary": "Ledger Bitcoin App Flaw Can Expose Taproot Keys: Update to 2.6.0, Then Move Funds Rescana",
+   "published": 1797250860,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "65ee6d9d23680353",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe23e76caa557431": {
+   "title": "Anthropic’s 303M Share Unlock, Bitcoin’s Rebound And Oracle, Micron Earnings: 3 Charts To Watch This Week - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPa0JZd2FyUl93bTJ0TGJFeDVuZlJRSWZNSl9QbDVHbFJqbjBzVnRnYzM0VzdRLXBRSzhBckZialR4MkZaNEJpQWI5SGs3Z0NQcTljNmtDR2JaWE00d0lERnZrNUx1RXFIM3NzZlVtX05Oa21LYkFCdzFTN1Z6ZU9qeDk4UlltdlgzTFNibHctMEpDNVBGYW5mZmItLXhmaTk2akNKVEJIc29FaHRqckl3UENIN0Y5bWxrbmFtb0NjNy05NmQ3OTN4a1BhREZrbDJRSFA1YkVnaFdZbmlnajVicnEzY3JCZk9sNUUyVjVEYzhkNkU2QUt1SkxWRDFfQ3p4M2VvQW1CTEVPVWdLY2N6VUZHOE5vZmtuRUE?oc=5",
+   "summary": "Anthropic’s 303M Share Unlock, Bitcoin’s Rebound And Oracle, Micron Earnings: 3 Charts To Watch This Week Stocktwits",
+   "published": 1797250280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "fe23e76caa557431",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b56c435d64465d38": {
+   "title": "CRO Moves +5.74% Against Bitcoin's Daily Direction in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zRDhXY0tYZDgxdXpEUjRZeXVWY0Z2RUdsb3I0RWZyOHROaTZ4cG4xMGUtWWE1dnhmcGhLU2pKZGF3UnJEMDlpSVB5ODdFXzUxMlEzMDNqMmVmVWxoNlpBRDBfTnNUS0pFa1FCMVdmaGw?oc=5",
+   "summary": "CRO Moves +5.74% Against Bitcoin's Daily Direction in CMC Data CoinMarketCap",
+   "published": 1797251580,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "b56c435d64465d38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95413b1df38beb65": {
+   "title": "Ethereum Final Testnet Fork Tuesday: Glamsterdam Keeps Gas Repricing Developers Declined to Change - Tech Times",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQTNyYXJKbmVueGxBblJJNjFyaGhvb0xMLVhnSmJCVXZTaVc5enI5NDdIV3VaZklhZmd4OFhCTGtsY050SzdzX2YwX0lldDRtRkZaSlRXUzNKMkZfMzZfNENzZXFHMmh3VktaaHk5bDE1SWduYXI1VExpTmFHS0xta1h6UVVndVJObXdKQ3Q3RHBKdkVVUzRwcklIOG5xYUVOaFd2eE1jSWxtVnY2NUwwbFlJSUhUQUJxSHhXSThRSlBNQ1RkS1ZnN0NVRTd6d1lRRy0zWWxocE1EMHp6NXdWc2I5RQ?oc=5",
+   "summary": "Ethereum Final Testnet Fork Tuesday: Glamsterdam Keeps Gas Repricing Developers Declined to Change Tech Times",
+   "published": 1797251985,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "95413b1df38beb65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "706811c583da39db": {
+   "title": "Dogecoin price down 24% in a month, but whales are accumulating billions of DOGE - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YN1B4ZG9EZnlXZWVkZS0zMFhsUXZvY3NyRVFobGswdVBkalhzTU4yQVpvMFpJQU5aUE5wTUVmamZmUUhQd0J5UU8wZWt2UWpyNW5JLXFURXZNX1IzT19vVXZkZkV4bVVZT2p2UVRvdUlCdU5MbHFCRVpFdDQ?oc=5",
+   "summary": "Dogecoin price down 24% in a month, but whales are accumulating billions of DOGE Crypto News",
+   "published": 1797252372,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "706811c583da39db",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07e38c9641df5158": {
+   "title": "DOGE Price Prediction 2030: What $1 Would Require - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT21oUnlTSVowc2p5bUM0RFhoV2dscXl3T1piZUlpN2FVVHRsVnc2eVNMSS1FUGRVNThJM2IzcGRSQUtEbmlGWEpsNFBGQ1lKdHM0cEpVMDlFdGltV2VfWnlQVWhpUTNqZjJKLWZUc3F0Z1Nza0tQdVV3WWppV2k1TUw1WmtyZEl6eHFhd1h6M2pfdW5PcFo0S2h6S2FpTEhl?oc=5",
+   "summary": "DOGE Price Prediction 2030: What $1 Would Require Bitcoin Foundation",
+   "published": 1797251966,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "07e38c9641df5158",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcdaa781c0d52728": {
+   "title": "Dogecoin whales added 2.22 billion DOGE in two weeks as a weekly buy signal returned near $0.047. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUw2dE9JRktjRFJKS1NjVl9LaUFYTzgyWXNBcHd1MGE1dndjY1pkdzN5d1RQb2ptSjJ2em5UUlZPRlc1S2lETlgydUowa0w3eE5UcllpTW1oZklDVmpkVUpjN0JZQW10WnBPZVRHUUxieTJmV1JQNDY3NzB4cUpveHpMSHR3X3N4elJtQlZTSlZvWGxzMWJzWQ?oc=5",
+   "summary": "Dogecoin whales added 2.22 billion DOGE in two weeks as a weekly buy signal returned near $0.047. Pluang",
+   "published": 1797252357,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "bcdaa781c0d52728",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65484da064cda042": {
+   "title": "Dogecoin Whales Add 2.2 Billion DOGE as Weekly Buy Signal Returns - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXBEZUZtUS1iMV94NVNHTzJLaDNwOHBVQTY4S1dpYy05ZGlOZUxFWVJBTmlPQWpfY3lTVjloVGxLd1JVSVZUNW5mSHBzUTZhR0NBOVVKOFp6OUU5ZFh2anBHRzA5d0EtemlVR1duSVJmR1hYRVVKZXgwQkV0S0JaVXhqalZ5VkgtWGc?oc=5",
+   "summary": "Dogecoin Whales Add 2.2 Billion DOGE as Weekly Buy Signal Returns JournalArta",
+   "published": 1797251907,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "65484da064cda042",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0f33f56e3a2b3037": {
+   "title": "Hylo Markets Reopening: 4 Markets Planned After Exploit - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhT1lXUzBUYUxyUWFvTnAxV1N1RmJUbVFtbEhqdkYxWmQ2empNSEQ4MDZjWEg0d2RsSUtDSW9pVHZlRThCVVJrNEdtVk4xanF2amkxMmFkbVJQYVdjSDhBNjN3?oc=5",
+   "summary": "Hylo Markets Reopening: 4 Markets Planned After Exploit CoinGabbar",
+   "published": 1797248460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "0f33f56e3a2b3037",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "318d0766fc8bd51f": {
+   "title": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZFFmRXhzSm82Q1ZYUlFoQ2FHRTVGM2F5cWtFU1FDSlFpSVRJb3QxYXV2VG5LNkFYbHlUNHFkMXhfQlJmZGZvTlBLTkdsc19TcEtEUy1OYW9pN3FuMWJFUkRaTFFoSF95YkhFUnRlNEZXaWdwM3hVODlJZWhYYVpZVzRKZy05ajUyYTB5R0pzbkdLckdQUC1DTDQ4dWRsVkZqaVdUcUM1ZGMxWk1lUDMzR0FoR0lvcWx0Y3Vza0V1SGhRX1VSVVlkc2VxTUwwRnB1NVlfWVZsUkZUbmJyZW9wbExwcHJOVzZPRUNIamVwNXJVdmFX?oc=5",
+   "summary": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. The Globe and Mail",
+   "published": 1797252175,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "318d0766fc8bd51f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "839557aef411277a": {
+   "title": "Azure Outage Disrupts 35+ Regions, Affects IndiGo Flights in India - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc0prVExrb0N5c1hmbk8zdWE0Y2h1c3NaWWstOVpjNUhRa0FsNEhkRVdvRUpLZk5UdW8zcG5nRW16bzN0bTlVd0hzb2gxQl9XZUo1VkRueFdqSTFRR0RuQmx5Q2V4YWVPNmFsXy1QdFdHZVdlVFZ1Y0hSS3JEZTg3Um80OEJBX1czU0tWbWZEdlVBWUNaelB2N2REOU9ZTF9zeVlNbmNneUZLd2lH0gGsAUFVX3lxTE5zSmtUTGtvQ3lzWGZuTzN1YTRjaHVzc1pZay05WmM1SFFrQWw0SGRFV29FSktmTlR1bzNwbmdFbXpvM3RtOVV3SHNvaDFCX1dlSjVWRG54V2pJMVFHRG5CbHlDZXhhZU82YWxfLVB0V0dlV2VUVnVjSFJLckRlODdSbzQ4QkFfVzNTS1ZtZkR2VUFZQ1p6UHY3ZEQ5T1lMX3N5WU1uY2d5Rkt3aUc?oc=5",
+   "summary": "Azure Outage Disrupts 35+ Regions, Affects IndiGo Flights in India Coinpedia",
+   "published": 1797226849,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797252661,
+   "id": "839557aef411277a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6281a888cfebde9": {
+   "title": "Expect Fed rate hikes in January and March 2027 as USD gets boost through rate differentials - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRzl2Z0lSSjBRc08waUdwWjN3Q1VpOC1yXzFqeVd1YWtIeE51M3NxRDR3UHpXRGVXSjRtN3JRb3VXQWpWMk13a3YyeE9XQTFiSHVRUXhLdEJZeE9DQjN2QlRrelhJRUQ1S0FsWWRWR1FNRXpzckFsZTBuOXVNVk03Y3ZHMk1lVlI5NXJiM2tlNHRMS2F5Y0Mxd0tUSmluemZ0c0czbWdPY3lKNXVBYjViQWlFVXY4VE02dmxtVkU2RF80TlRXaUZMYmx6MGZhVnRSb25uS0hR?oc=5",
+   "summary": "Expect Fed rate hikes in January and March 2027 as USD gets boost through rate differentials FXStreet",
+   "published": 1797251246,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797252661,
+   "id": "c6281a888cfebde9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8215d45fc0b2145": {
+   "title": "Fed’s Kashkari Says Inflation Is “Still Way Too High” and More Rate Hikes Are Likely in 2027 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTTR0X3BIQkFGSmVjT0VjOUdvMlI4aTh4YlZxb2pRNzlLMHNtVGVIdWNVUk44SkhvVVlIOFcyVUwxY3JzSmRQMFpoX2ZQcGJMeDJhaWc5Wl9RdlNRdmFUZVZ4OTBXenNfTjdLNnhqQlFYR0hfNzJTM2lZc1pQVHZmbEkzeVJnQ3pmWnFWMmpILTFhbEtQaDhhX3laM2dXZnMtLUEzWG1XTzlVTUZfOVRjcDEzREFtZWlfV1hzenBZSDlsUWRCWEVJWFZmcTN6dw?oc=5",
+   "summary": "Fed’s Kashkari Says Inflation Is “Still Way Too High” and More Rate Hikes Are Likely in 2027 24/7 Wall St.",
+   "published": 1797252180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797252661,
+   "id": "f8215d45fc0b2145",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ea1a401fe170d90": {
+   "title": "S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYTM4ZzlTazZ0LXhNbGV4V2tQX1VMOUR3NEJKNFlieWVTbXhVamZtN3hxd0lJelZVTlFvdFh6b2NWUGZKWW50UjVnTlpHQU11ZnNiTkx6TXRHcE5xNVd4bzd1M2t2TW9TektQODdnN1E0Z0RZVVZHMVV0Mkl5MlM4T0ptckFYTm5hTEdBYWZiMldlOTl5ZncwYXV0Ymt5T3hwU3NlTFBfRk1Ea2k0VjB6SHZjOHRvYUxlWlV5bUlQQQ?oc=5",
+   "summary": "S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming Seeking Alpha",
+   "published": 1797252060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797252661,
+   "id": "4ea1a401fe170d90",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
