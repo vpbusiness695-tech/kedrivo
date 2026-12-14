@@ -16,15 +16,15 @@
    "risk_usd": 40.52,
    "notional": 1953.88,
    "entry_ts": 1797091283,
-   "checked": 1797205852,
+   "checked": 1797206493,
    "reason": "„Will Litecoin sustain its rally as bullish momentum persists? - Traders Union“; sentiment LTC +0,57 (16 zpráv za 24 h); trend: cena 39,39 $ nad 50h průměrem 38,68 $; RSI 14: 61",
    "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 28.36,
-   "unrealized": 41.3,
-   "last_price": 39.99,
+   "unrealized": 41.75,
+   "last_price": 40.01,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Will Litecoin sustain its rally as bullish momentum persists? - Traders Union",
    "fees": 1.479592,
    "slippage": 0.591837,
-   "funding": -0.131987,
-   "funding_ts": 1797177600,
+   "funding": -0.087488,
+   "funding_ts": 1797206400,
    "trailing": false,
    "atr": 0.5082035733182625,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 19.86,
    "notional": 2446.04,
    "entry_ts": 1797204061,
-   "checked": 1797205852,
+   "checked": 1797206493,
    "reason": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,11 (83 zpráv za 24 h); trend: cena 47 712 $ pod 50h průměrem 47 959 $; RSI 14: 41",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.48,
-   "last_price": 47610.8,
+   "unrealized": 2.8,
+   "last_price": 47622.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -94,8 +94,8 @@
    "news_title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
    "fees": 1.223019,
    "slippage": 0.489208,
-   "funding": 0.0,
-   "funding_ts": 1797204061,
+   "funding": 0.058737,
+   "funding_ts": 1797206400,
    "trailing": false,
    "atr": 213.54131232983988,
    "shadow_rules": {
@@ -108,8 +108,8 @@
      "why": "na BTC se nevztahuje"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 19.86
@@ -4771,6 +4771,10 @@
   [
    1797202882,
    2030.51
+  ],
+  [
+   1797206493,
+   2030.28
   ]
  ],
  "next_id": 60,

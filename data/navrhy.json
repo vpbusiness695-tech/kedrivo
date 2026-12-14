@@ -20774,11 +20774,11 @@
   "187": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 75,
+   "quality": 74,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 15.9,
-    "RSI": 9.0,
+    "RSI": 8.6,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -20798,13 +20798,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,10 (84 zpráv za 24 h)",
-    "trend: cena 47 595 $ pod 50h průměrem 47 951 $ (−0,74 %)",
+    "sentiment BTC −0,10 (83 zpráv za 24 h)",
+    "trend: cena 47 584 $ pod 50h průměrem 47 951 $ (−0,76 %)",
     "RSI 14: 37",
-    "ATR 14 h: 212,92 $ (0,45 %)",
+    "ATR 14 h: 198,50 $ (0,42 %)",
     "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,10 (84 zpráv za 24 h); trend: cena 47 595 $ pod 50h průměrem 47 951 $; RSI 14: 37",
+   "reason_short": "„Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net“; sentiment BTC −0,10 (83 zpráv za 24 h); trend: cena 47 584 $ pod 50h průměrem 47 951 $; RSI 14: 37",
    "news": [
     {
      "title": "Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net",
@@ -20823,7 +20823,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 914 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 951 $.",
    "ts": 1797204061,
-   "valid_until": 1797213052,
+   "valid_until": 1797213693,
    "paper": true,
    "trend_ok": true,
    "sma50": 47950.865999999995,
@@ -20871,7 +20871,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2378.49
+    "notional_after": 2519.25
    },
    "id": "187",
    "status": "novy",
@@ -20879,7 +20879,7 @@
    "messages": [
     3493
    ],
-   "checked_ts": 1797205852,
+   "checked_ts": 1797206493,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>72</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 25, síla sentimentu 17\n\nVstup: <b>47 712 $</b>\nStop-loss: <b>48 032 $</b> (1,5 × ATR)\nCíl 1: <b>47 232 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>47 071 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 28/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04983 BTC ≈ 2 377,57 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE95bW9SMFEyTlRXQS1LaGxnREVYLUR3dVFHaDNDZWFWclpVVW9EQnNGekRJYXJuM2F0Z3JBMDdVaDdPOWVzWS1tSll4OEVldERqNWU2MERMX1A?oc=5\">Bitcoin (BTC) Long Liquidations Pass $10.2 Billion in Q4 2026 - Cryptonews.net</a> (Google News: bitcoin, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMzNUaHVlSm1CSVlhcXlJSDBFLUthaWlWcmI1M0x2RjZWUDV5M2E4aFZlYVFYZzNaSFFCVThYTmlJYUVqMUFzc2pyVFNiYnMzcGRaMTdXVHA?oc=5\">Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance - Cryptonews.net</a> (Google News: bitcoin, −0,72, 2× zdroje)\n• sentiment BTC −0,11 (83 zpráv za 24 h)\n• trend: cena 47 712 $ pod 50h průměrem 47 959 $ (−0,51 %)\n• RSI 14: 41\n• ATR 14 h: 213,54 $ (0,45 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 48 032 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 959 $.\n⏳ Platí do 02:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 13×, úspěšnost 46 %, průměr +0,19R\n🥈 Druhý nejlepší: BNB short se skóre 70\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797205852
   }
