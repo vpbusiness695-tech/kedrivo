@@ -16,15 +16,15 @@
    "risk_usd": 9.88,
    "notional": 1040.86,
    "entry_ts": 1797214259,
-   "checked": 1797217282,
+   "checked": 1797217862,
    "reason": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,30 (5 zpráv za 24 h); trend: cena 0,1246 $ nad 50h průměrem 0,1242 $; RSI 14: 58",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.32,
-   "unrealized": 10.11,
-   "last_price": 0.1258,
+   "unrealized": 11.78,
+   "last_price": 0.1262,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -8416,14 +8416,14 @@
   ],
   [
    1797214852,
-   2170.02
+   2171.69
   ]
  ],
  "next_id": 118,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797217282,
-  2170.02
+  1797217862,
+  2171.69
  ]
 }
