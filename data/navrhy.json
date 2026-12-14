@@ -21692,11 +21692,11 @@
   "195": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 75,
+   "quality": 73,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 18.3,
-    "RSI": 6.7,
+    "síla sentimentu": 18.4,
+    "RSI": 5.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -21716,13 +21716,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,14 (117 zpráv za 24 h)",
-    "trend: cena 46 858 $ pod 50h průměrem 47 645 $ (−1,65 %)",
-    "RSI 14: 35",
+    "sentiment BTC −0,14 (116 zpráv za 24 h)",
+    "trend: cena 46 813 $ pod 50h průměrem 47 644 $ (−1,74 %)",
+    "RSI 14: 33",
     "ATR 14 h: 271,07 $ (0,58 %)",
     "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Bitcoin's Green Candle Is a Mirage: Volume Collapse and Quantum Migration Tell the Real St“; sentiment BTC −0,14 (117 zpráv za 24 h); trend: cena 46 858 $ pod 50h průměrem 47 645 $; RSI 14: 35",
+   "reason_short": "„Bitcoin's Green Candle Is a Mirage: Volume Collapse and Quantum Migration Tell the Real St“; sentiment BTC −0,14 (116 zpráv za 24 h); trend: cena 46 813 $ pod 50h průměrem 47 644 $; RSI 14: 33",
    "news": [
     {
      "title": "Bitcoin's Green Candle Is a Mirage: Volume Collapse and Quantum Migration Tell the Real Story - Blockhead",
@@ -21741,7 +21741,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 313 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 737 $.",
    "ts": 1797214852,
-   "valid_until": 1797250867,
+   "valid_until": 1797251475,
    "paper": true,
    "trend_ok": true,
    "sma50": 47737.154,
@@ -21789,7 +21789,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1914.19
+    "notional_after": 1912.6
    },
    "id": "195",
    "status": "novy",
@@ -21797,7 +21797,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797243667,
+   "checked_ts": 1797244275,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797237663
   },
@@ -23163,14 +23163,18 @@
     "notional_after": 1151.51
    },
    "id": "207",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3607
    ],
    "checked_ts": 1797243667,
    "text": "🎯 <b>Nový návrh: BNB SHORT 📉</b> · skóre <b>67</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 28, RSI 10\n\nVstup: <b>447,17 $</b>\nStop-loss: <b>450,30 $</b> (1,5 × ATR)\nCíl 1: <b>442,48 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>440,92 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 2,57053 BNB ≈ 1 149,47 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQVM3SUVKUTY3dHN0ZndhUlRfQWVIYUl2QlIwWVE5NFhfZmdZS0hOSlZHaVhfSDUtTlM2WFZLSzRrZUR0RFJrQ2F2QVctMFd3N0k5RnhuakVKdw?oc=5\">Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com</a> (Google News: BNB, −0,42)\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1EbF9IeVg0YjJuUVZmNFVKSEFtemVxY2xYRjh4bmhKMV9sUWNYbC11N3lwSEZ0RVhBRzlDeDdlV2hldXI4d0x3bDZuVHE3ODFoYVJHVDhrdWhyQ2xJMFZ5NlkzUDZsOEtZV2FHREVFSG1nMEU?oc=5\">1 BNB to QPANIC - Binance Coin to Quantum Panic Live Exchange Rate - Bleap</a> (Google News: BNB, −0,20, 4× zdroje)\n• sentiment BNB −0,26 (3 zpráv za 24 h)\n• trend: cena 447,17 $ pod 50h průměrem 450,04 $ (−0,64 %)\n• RSI 14: 44\n• ATR 14 h: 2,084 $ (0,47 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 450,30 $ nebo se hodinová svíčka uzavře nad 50h průměrem 450,04 $.\n⏳ Platí do 11:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 43×, úspěšnost 42 %, průměr +0,00R\n🥈 Druhý nejlepší: BTC short se skóre 80\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797237663
+   "updated_ts": 1797237663,
+   "invalid_reason": "zprávy nepodporují short (sentiment −0,23), skóre kvality 42 < 60, jen 3 zpráv za 24 h (plná váha od 5)",
+   "closed_ts": 1797244275,
+   "tracked": true,
+   "trade_id": 199
   },
   "208": {
    "coin": "SOL",
@@ -23291,24 +23295,24 @@
   "209": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 82,
+   "quality": 79,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 23.1,
-    "RSI": 8.4,
+    "RSI": 6.2,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 23",
-   "entry": 1460.16,
-   "sl": 1473.534441188687,
-   "tp1": 1440.0983382169698,
-   "tp2": 1433.4111176226263,
-   "tp": 1433.4111176226263,
-   "sl_dist": 13.374441188686927,
-   "qty": 1.2510672704801307,
-   "notional": 1826.7583856642677,
+   "entry": 1454.47,
+   "sl": 1468.4540840458299,
+   "tp1": 1433.4938739312554,
+   "tp2": 1426.5018319083404,
+   "tp": 1426.5018319083404,
+   "sl_dist": 13.984084045829789,
+   "qty": 1.2040762558206373,
+   "notional": 1751.2927918034422,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -23316,12 +23320,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ETH −0,23 (36 zpráv za 24 h)",
-    "trend: cena 1 458 $ pod 50h průměrem 1 475 $ (−1,17 %)",
-    "RSI 14: 37",
-    "ATR 14 h: 9,067 $ (0,62 %)",
+    "trend: cena 1 454 $ pod 50h průměrem 1 475 $ (−1,40 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 9,323 $ (0,64 %)",
     "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„Etherscan Discloses Server Breach After Security Review - The Defiant“; sentiment ETH −0,23 (36 zpráv za 24 h); trend: cena 1 458 $ pod 50h průměrem 1 475 $; RSI 14: 37",
+   "reason_short": "„Etherscan Discloses Server Breach After Security Review - The Defiant“; sentiment ETH −0,23 (36 zpráv za 24 h); trend: cena 1 454 $ pod 50h průměrem 1 475 $; RSI 14: 35",
    "news": [
     {
      "title": "Etherscan Discloses Server Breach After Security Review - The Defiant",
@@ -23338,15 +23342,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 474 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 476 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 468 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 475 $.",
    "ts": 1797237663,
-   "valid_until": 1797250867,
+   "valid_until": 1797251475,
    "paper": true,
    "trend_ok": true,
-   "sma50": 1475.746,
-   "rsi": 37.87762269704389,
+   "sma50": 1475.1772,
+   "rsi": 34.53246378683576,
    "signal_type": "zpravy",
-   "atr": 8.916294125791284,
+   "atr": 9.32272269721986,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -23354,12 +23358,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "80+",
-    "n": 17,
-    "winrate": 58.8,
-    "winrate_low": 39.3,
+    "bucket": "70–79",
+    "n": 34,
+    "winrate": 35.3,
+    "winrate_low": 23.4,
     "kelly": null,
-    "why": "zatím neověřeno – 17/50 obchodů",
+    "why": "zatím neověřeno – 34/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23388,7 +23392,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1798.1
+    "notional_after": 1751.29
    },
    "id": "209",
    "status": "novy",
@@ -23396,44 +23400,44 @@
    "messages": [
     3617
    ],
-   "checked_ts": 1797243667,
+   "checked_ts": 1797244275,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 17, síla sentimentu 13\n\nVstup: <b>1 472 $</b>\nStop-loss: <b>1 486 $</b> (1,5 × ATR)\nCíl 1: <b>1 451 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 444 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,61045 ETH ≈ 898,52 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnYtSVMzbjhwcmUwa0U3anVYQ3AyRkxsTmhfUE9WVUp0UE9QRmg2S2JvUExoS0VkZ2pTS2JpbTFfVkpWY21nNWo2ODBIZ3c2LWVtZDFCem9VYnhmVm9rWWJmOEJ5QmpFdkZmcmNXeU5lQngzMHBHTEZQSlFLYkVRVjE3MmlDYTBYS1JvbVV3Sm9CeVNHeFE?oc=5\">Etherscan Discloses Server Breach After Security Review - The Defiant</a> (Google News: ethereum, −0,80, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXNmMU9WcURIelEweWM3SXEtV0FiVkNoQkUxZGxJZXloVk5COHBNOUMyWExMNHlHSlBkYW1ieWdGQTZnbHBJYWlDUm1HdEdVMVZDbVVhUDB5X0RfMmpBUjg3U1ptaTFjV1FpN09CUUhGbF93UjI5VzBueGg4eHp4c0FKa3BvR2lLYTNRUUxRb2ZVSkJCMmxBNU1mUXNvVDBNdnNrSFBYM0lBS0NNMFVDaU9KME13SndkTUtBWNIBvAFBVV95cUxPV3YxWTNiREJjRm5kQ1BpU0JsajZ0ZXQ3RGhZV01VeUx4VUNDYzJnNGloY2ozUEtsLV9PZjVrUk92dEpMWlZtTzhfdTY4Y1dpbkQzT0V6WHF5S2JnQWluZ2R0Nm9uTG1VTmZSd3BsTUxxeklCYzFJWTRaZGNVLUE3M1dGMnNibVNkVC1TMVRUYjNoaDRaSXhHdDJkMGpuOEx3REVzWmNMWjV1MjdXVXpmMGR5LXhwZ2xSRnBrNA?oc=5\">Hong Kong man loses HK$15 million in Ethereum romance scam - South China Morning Post</a> (Google News: ethereum, −0,96)\n• sentiment ETH −0,05 (34 zpráv za 24 h)\n• trend: cena 1 472 $ pod 50h průměrem 1 477 $ (−0,34 %)\n• RSI 14: 47\n• ATR 14 h: 9,159 $ (0,62 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 486 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 477 $.\n⏳ Platí do 11:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 43×, úspěšnost 42 %, průměr +0,00R\n🥈 Druhý nejlepší: BTC short se skóre 73\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797242493
+   "updated_ts": 1797244275
   },
   "210": {
    "coin": "SOL",
    "direction": "short",
-   "quality": 72,
+   "quality": 79,
    "components": {
-    "shoda zpráv a trendu": 20.4,
-    "síla sentimentu": 21.8,
+    "shoda zpráv a trendu": 26.6,
+    "síla sentimentu": 22.8,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 22, shoda zpráv a trendu 20",
-   "entry": 57.4,
-   "sl": 57.91024276266269,
-   "tp1": 56.63463585600596,
-   "tp2": 56.379514474674615,
-   "tp": 56.379514474674615,
-   "sl_dist": 0.5102427626626934,
-   "qty": 32.661266754910436,
-   "notional": 1874.756711731859,
+   "why": "shoda zpráv a trendu 27, síla sentimentu 23",
+   "entry": 57.22,
+   "sl": 57.725449449148904,
+   "tp1": 56.46182582627664,
+   "tp2": 56.20910110170218,
+   "tp": 56.20910110170218,
+   "sl_dist": 0.505449449148908,
+   "qty": 32.9427017259003,
+   "notional": 1884.981392756015,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment SOL −0,20 (13 zpráv za 24 h)",
-    "trend: cena 57,38 $ pod 50h průměrem 57,64 $ (−0,45 %)",
-    "RSI 14: 42",
+    "sentiment SOL −0,22 (14 zpráv za 24 h)",
+    "trend: cena 57,22 $ pod 50h průměrem 57,64 $ (−0,73 %)",
+    "RSI 14: 39",
     "ATR 14 h: 0,3370 $ (0,59 %)",
     "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,20 (13 zpráv za 24 h); trend: cena 57,38 $ pod 50h průměrem 57,64 $; RSI 14: 42",
+   "reason_short": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,22 (14 zpráv za 24 h); trend: cena 57,22 $ pod 50h průměrem 57,64 $; RSI 14: 39",
    "news": [
     {
      "title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
@@ -23443,22 +23447,22 @@
      "count": 2
     },
     {
-     "title": "Hylo exploit drains $9.86 million from Solana protocol - grafa.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOURwcm0yaGNsb2VTS2R0MldJOUNGMVZRQjBrVEdxUVg2SGEwODFHOGd6VW1vRU8tSzBPTnBDSDlEYjM5OXVrbGVKUlZfYVJSSEhETlNtV2hhYnJKTmhldlZBd2VhSXN3ckE5V3kyZ0lGRWZvSnN2X3M0QjNTemlPOWxWczl1SEZRRzQ0?oc=5",
+     "title": "Hylo’s 12-second exploit puts Solana DeFi lenders on alert - Cryptopolitan",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HaUZMVkcwaklIczVaeTM0MnNXYTkwbDlvUUkxcXZEd0p1RkdEVDRxaUNzOFBONHB0ZVoyUVE3WVFQbV9saTI3T3BLRXBVTUY3OVBvQ3JLblNQSzFxX0N0ZjF5Z1ctYlY0SE55eVdFOVVTZ3htTWdvcUJkTEJ3SkU?oc=5",
      "source": "Google News: solana",
      "score": -0.954,
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 57,91 $ nebo se hodinová svíčka uzavře nad 50h průměrem 57,65 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 57,73 $ nebo se hodinová svíčka uzavře nad 50h průměrem 57,64 $.",
    "ts": 1797242493,
-   "valid_until": 1797250867,
+   "valid_until": 1797251475,
    "paper": true,
    "trend_ok": true,
-   "sma50": 57.65208,
-   "rsi": 42.87172529577153,
+   "sma50": 57.638512,
+   "rsi": 38.835881145731,
    "signal_type": "zpravy",
-   "atr": 0.3401618417751289,
+   "atr": 0.3369662994326053,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -23500,7 +23504,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1889.53
+    "notional_after": 1884.98
    },
    "id": "210",
    "status": "novy",
@@ -23508,18 +23512,18 @@
    "messages": [
     3639
    ],
-   "checked_ts": 1797243667,
-   "updated_ts": 1797243062,
+   "checked_ts": 1797244275,
+   "updated_ts": 1797244275,
    "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>72</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 22, shoda zpráv a trendu 20\n\nVstup: <b>57,38 $</b>\nStop-loss: <b>57,89 $</b> (1,5 × ATR)\nCíl 1: <b>56,62 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>56,37 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 34/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 32,93011 SOL ≈ 1 889,53 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhQV3ZXMHM5VDI0bTlzRGRDY2x0VmVRRTRKYTllZEJfc3g3LUlCZVRLcXlfVHg4Q181NTBIWmVCWXhTcXBMdkVPcE9jUmNUcjkzVUxPVWI5bXVuNXQ5VnhwSkVjNnlOal8waWtteHdLV1p6SmtsQmNzVWdfZDF5SVcyNnRUT1hMTE13NXpUOHhENXcxcFI3aXlOTnVRa1ZyVnc?oc=5\">XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato</a> (Google News: solana, −0,72, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOURwcm0yaGNsb2VTS2R0MldJOUNGMVZRQjBrVEdxUVg2SGEwODFHOGd6VW1vRU8tSzBPTnBDSDlEYjM5OXVrbGVKUlZfYVJSSEhETlNtV2hhYnJKTmhldlZBd2VhSXN3ckE5V3kyZ0lGRWZvSnN2X3M0QjNTemlPOWxWczl1SEZRRzQ0?oc=5\">Hylo exploit drains $9.86 million from Solana protocol - grafa.com</a> (Google News: solana, −0,95)\n• sentiment SOL −0,20 (13 zpráv za 24 h)\n• trend: cena 57,38 $ pod 50h průměrem 57,64 $ (−0,45 %)\n• RSI 14: 42\n• ATR 14 h: 0,3370 $ (0,59 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 57,89 $ nebo se hodinová svíčka uzavře nad 50h průměrem 57,64 $.\n⏳ Platí do 13:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 43×, úspěšnost 42 %, průměr +0,00R\n🥈 Druhý nejlepší: ETH short se skóre 82\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "211": {
    "coin": "XRP",
    "direction": "short",
-   "quality": 69,
+   "quality": 67,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 10.0,
-    "RSI": 9.2,
+    "RSI": 7.3,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -23540,12 +23544,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment XRP +0,14 (25 zpráv za 24 h)",
-    "trend: cena 0,7772 $ pod 50h průměrem 0,7848 $ (−0,96 %)",
-    "RSI 14: 37",
+    "trend: cena 0,7761 $ pod 50h průměrem 0,7845 $ (−1,07 %)",
+    "RSI 14: 36",
     "ATR 14 h: 0,0040 $ (0,51 %)",
     "riziko trhu: 🟡 Střední (36/100)"
    ],
-   "reason_short": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP +0,14 (25 zpráv za 24 h); trend: cena 0,7772 $ pod 50h průměrem 0,7848 $; RSI 14: 37",
+   "reason_short": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP +0,14 (25 zpráv za 24 h); trend: cena 0,7761 $ pod 50h průměrem 0,7845 $; RSI 14: 36",
    "news": [
     {
      "title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
@@ -23564,7 +23568,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,7836 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7848 $.",
    "ts": 1797242493,
-   "valid_until": 1797250867,
+   "valid_until": 1797251475,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.7847945799999999,
@@ -23612,7 +23616,7 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 1061.53
+    "notional_after": 1062.04
    },
    "id": "211",
    "status": "novy",
@@ -23620,7 +23624,7 @@
    "messages": [
     3633
    ],
-   "checked_ts": 1797243667,
+   "checked_ts": 1797244275,
    "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>65</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>0,7754 $</b>\nStop-loss: <b>0,7811 $</b> (1,5 × ATR)\nCíl 1: <b>0,7668 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7639 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 1 413,13462 XRP ≈ 1 095,70 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhQV3ZXMHM5VDI0bTlzRGRDY2x0VmVRRTRKYTllZEJfc3g3LUlCZVRLcXlfVHg4Q181NTBIWmVCWXhTcXBMdkVPcE9jUmNUcjkzVUxPVWI5bXVuNXQ5VnhwSkVjNnlOal8waWtteHdLV1p6SmtsQmNzVWdfZDF5SVcyNnRUT1hMTE13NXpUOHhENXcxcFI3aXlOTnVRa1ZyVnc?oc=5\">XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato</a> (Google News: solana, −0,72, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPYW96bWJuXzF4RXJxcE1rcU10YTl2TUV1ZmpoRkNOanNHMzFiUkxzWXU2ZlhqZk56WTU3dktYQ21WVkV1dmljUWFfZV9YNkl4NElyZVF6dkloOUcwd3BIUkkxckNjdk13czRieXA3UDJYd05hWHRFcjRfUTVTOXdPWmFGRE95UQ?oc=5\">Is XRP Selling Pressure Easing? Binance Long Liquidations Plunge 89.5% - Kriptofoni</a> (Google News: XRP, −0,95)\n• sentiment XRP +0,13 (26 zpráv za 24 h)\n• trend: cena 0,7754 $ pod 50h průměrem 0,7848 $ (−1,20 %)\n• RSI 14: 33\n• ATR 14 h: 0,0038 $ (0,49 %)\n• riziko trhu: 🟡 Střední (37/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,7811 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7848 $.\n⏳ Platí do 13:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP short): 5×, úspěšnost 60 %, průměr +0,52R\n🥈 Druhý nejlepší: ETH short se skóre 83\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797243062
   }
