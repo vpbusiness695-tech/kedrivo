@@ -20371,11 +20371,11 @@
   "195": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 69,
+   "quality": 70,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 12.7,
-    "RSI": 6.4,
+    "síla sentimentu": 12.8,
+    "RSI": 7.2,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -20387,21 +20387,21 @@
    "tp2": 45536.03240863209,
    "tp": 45536.03240863209,
    "sl_dist": 421.98379568395535,
-   "qty": 0.01980814544119074,
-   "notional": 918.7017855624265,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
+   "qty": 0.03961629088238148,
+   "notional": 1837.403571124853,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
     "sentiment BTC −0,05 (146 zpráv za 24 h)",
-    "trend: cena 46 380 $ pod 50h průměrem 47 173 $ (−1,68 %)",
+    "trend: cena 46 417 $ pod 50h průměrem 47 174 $ (−1,60 %)",
     "RSI 14: 35",
     "ATR 14 h: 281,32 $ (0,61 %)",
-    "riziko trhu: 🟡 Střední (40/100)"
+    "riziko trhu: 🟡 Střední (37/100)"
    ],
-   "reason_short": "„Bitcoin Crash Warning Grows as 2026 Market Cap Loss Hits Record - CoinGabbar“; sentiment BTC −0,05 (146 zpráv za 24 h); trend: cena 46 380 $ pod 50h průměrem 47 173 $; RSI 14: 35",
+   "reason_short": "„Bitcoin Crash Warning Grows as 2026 Market Cap Loss Hits Record - CoinGabbar“; sentiment BTC −0,05 (146 zpráv za 24 h); trend: cena 46 417 $ pod 50h průměrem 47 174 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin Crash Warning Grows as 2026 Market Cap Loss Hits Record - CoinGabbar",
@@ -20420,7 +20420,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 46 802 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 173 $.",
    "ts": 1797214852,
-   "valid_until": 1797289861,
+   "valid_until": 1797290455,
    "paper": true,
    "trend_ok": true,
    "sma50": 47173.174000000006,
@@ -20430,16 +20430,16 @@
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
-   "quality_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 15,
-    "winrate": 40.0,
-    "winrate_low": 22.3,
+    "bucket": "70–79",
+    "n": 37,
+    "winrate": 35.1,
+    "winrate_low": 23.6,
     "kelly": null,
-    "why": "zatím neověřeno – 15/50 obchodů",
+    "why": "zatím neověřeno – 37/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -20464,11 +20464,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.25,
+    "factor": 0.5,
     "notes": [],
-    "risk_after_pct": 0.5,
+    "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 918.7
+    "notional_after": 1838.67
    },
    "id": "195",
    "status": "novy",
@@ -20476,7 +20476,7 @@
    "messages": [
     3535
    ],
-   "checked_ts": 1797282661,
+   "checked_ts": 1797283255,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>47 493 $</b>\nStop-loss: <b>47 851 $</b> (1,5 × ATR)\nCíl 1: <b>46 956 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 777 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 31/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,04543 BTC ≈ 2 157,64 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbk9Zekh1SllVd2dPTllELUIyQWJzeldDX2NJYTdFS3p5bnExVnYxYk5wdEprVlQxOGF2aHJ1N0FaZUx1VU8ySUtnMHVVOERwcUZzQXhFRDFOTFFFcFhGUDNtQ0VsRXZ3VmJtb1J0SW1ZbHUz?oc=5\">Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea</a> (Google News: bitcoin, −0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5\">Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yaho</a> (Google News: bitcoin, −0,99, 2× zdroje)\n• sentiment BTC −0,11 (87 zpráv za 24 h)\n• trend: cena 47 493 $ pod 50h průměrem 47 937 $ (−0,93 %)\n• RSI 14: 36\n• ATR 14 h: 238,74 $ (0,50 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 851 $ nebo se hodinová svíčka uzavře nad 50h průměrem 47 937 $.\n⏳ Platí do 05:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 14×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: ADA long se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797282661
   },
