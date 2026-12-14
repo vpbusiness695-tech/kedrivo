@@ -1,22 +1,6 @@
 {
  "papir": [
   {
-   "key": "litecoin climbs 10 05 in rally by investing com",
-   "title": "Litecoin Climbs 10.05% In Rally By Investing.com - Investing.com UK",
-   "coin": "LTC",
-   "direction": "long",
-   "ts": 1796646679,
-   "trade_id": 32
-  },
-  {
-   "key": "cardano jumps 10 as bitcoin gains 12",
-   "title": "Cardano Jumps 10% as Bitcoin Gains 12% - Wisevoter",
-   "coin": "ADA",
-   "direction": "long",
-   "ts": 1796646679,
-   "trade_id": 33
-  },
-  {
    "key": "ethereum xrp dogecoin crash to historic lows bottom levels to watch",
    "title": "Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga",
    "coin": "DOGE",
