@@ -55,28 +55,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "465690d7b841b516": {
-   "title": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcl93Z3MwRjRtTS16SzhRdUxzc1E3UWR6R004SnBVRHhZejNWQ0g1bnJkVV9zNnFPOVFuWFo5U1dmWGZZODhDSHBEWXdVTl9SeXQxRzFnSEJSTW1YMmpQS0tMQVo2UVdSRm5zQzBoQ0FLZXFPY0ZFVldYcXZGWkU5NjR4R0tlTEd3Yy1uVlRrd0Z5aUVCTEc0MmFCNDFlVDhwb2ZmV1dVN0piV2VIZ0wzejBCUFpncDdMaDNZdlFCc0VBOUZzU2x1NUdFRzlQMExLVGNiRFV1d0d5QWg0QlhhdzVOcXl1Zw?oc=5",
-   "summary": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report TradingView",
-   "published": 1797158870,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797160251,
-   "id": "465690d7b841b516",
-   "score": 0.221,
-   "words": [
-    "record high",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e8fa3e58444e65b6": {
    "title": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamJJRlQ3d3VmZUd3eXctcC1MUnk3OFVyTzFkNnkzWFZNTjFKWnZ2R0RZUC1VcDNKODB2WVhBN0lka2VIVWdtT3Y1b0YyaHdMVXFGZm5EQkdlb0xNVEVtamJINDB3ajB0U1J3dzMxQ01ZTlM3bFRoYm0ydGJtQklTbjlzclJseFV6RHBjOVAyaEZZWHYwSUdSY1J6TnRMYzZzZ1czN0d1REFSMElHUWVDT19senA0OWJmZW5NNWxIWndNcnVPaFRSbkhB?oc=5",
@@ -110,46 +88,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b731efcd94686576": {
-   "title": "Weekly: Quantum Threat, Record Crypto Industry Losses, and the Fed Rate - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc25fNHY1Y3Y3cXN1R3dxWTVKcGZ6VXp6RDEzb3IydHFKM3BLN200S1VRWTBZZndoVE1NQ1Q4WjVyRTkyVXRaVVRMQU5mdkpTWUx5SnZkYjdlWmdTWTFuY2NncHRSXzlMWklLV3ZqWEx6MFA1U3diaDZSZjB3dEZIVlJ3X2FhX2ZLay04dUhwYzhzR2k0MVFjRk93?oc=5",
-   "summary": "Weekly: Quantum Threat, Record Crypto Industry Losses, and the Fed Rate Incrypted",
-   "published": 1797158893,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797160251,
-   "id": "b731efcd94686576",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8a8eaae07f56e3a": {
-   "title": "US mortgage rates to average 7.02% in 2027 as high borrowing costs delay housing market recovery | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd3dlVWNGRkZuQ0V0RDJBZWpZcEYzNW5qOV9nY1ozaHFpVldjVFI3TmFQUWh4aGFvWUV0azhwWWZoNEZwaUhRSmZGNVA1b05sQ2VuelhVVkVhak43N2JncURmT0hmem91SkRzQ2xXMVJyM3ZOUmRkX1RSRnRPSjFLeU43dkhhdWQ5V3M0b21rbU9GYmhCdW1pYWR2OFNycE12UDROcGtnN1JwRFA0V2NidWdndFlZVVMzVjlUMDl0ZzJYU2kwYkxtUnR1N2xjNDYzS2VjRGVVbGVNZ3BxZVVSN0RSaEhJLVlrc2xJbElIWVFqQTd3TGNFaHdR0gH_AUFVX3lxTE05NUhybGxDeFRiX21nN1pGeG5YdnBiNkVRRThpanY0NC1DVzJlMDNGRDhzSVJwakRheDJYcnhwS3AtTGZNVEJWbU9ZSW9FMVgtdkFFdFFxQlFtd2pOMHRTN1ZSekszZVloazczVUs2ekxqWlVyRk1BU0xMdzliZDNrdEtaeU1Xc0M4RU9iU2VVVXJYM3c5Z2JKR3FZc0Jmc0UyY05lUTlaUlFybnJacEl1b1RvektiTjBhWkgyNFd1azhXNmYyQmhuZW9hOHJzUzZrZFVYZWUzYS1TcjRPTXV3VTY1SV9Ic05EOE52Y3BvWVQwbUtkZ0lCaTg0dmJoOA?oc=5",
-   "summary": "US mortgage rates to average 7.02% in 2027 as high borrowing costs delay housing market recovery | Hindustan Times Hindustan Times",
-   "published": 1797159035,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797160251,
-   "id": "c8a8eaae07f56e3a",
-   "score": 0.149,
-   "words": [
-    "delay",
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -221,28 +159,6 @@
    "score": -0.537,
    "words": [
     "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "abfc0a41e86195d0": {
-   "title": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXoxNUZGVHhMQW1JTjZ6YUxuLU11dFVLa0FJanZkZ2dXbzZ4SUZtTWpteEJTMkI1UU9CT2dKb1cxaC1aT0NKMEtXMXRobzBRekJ1cUsxdE5xdWVOSV9icXUxYVdMLWxXWHFrZVMyZmpFWkREX0lubGFSU1VaQmhhMHY2TUp6SDRtRkltN1JrTFRMSEpjTTJlZ00yZDdYdw?oc=5",
-   "summary": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report Yahoo Finance",
-   "published": 1797158870,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797161473,
-   "id": "abfc0a41e86195d0",
-   "score": 0.221,
-   "words": [
-    "record high",
-    "selloff"
    ],
    "coins": [
     "BTC"
@@ -1557,25 +1473,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "d2f2f8ea1da4675e": {
-   "title": "$1 XRP Comeback Is Troublesome With This Trading Volume - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmNEMUp0TzI4WTQ0cGxiUENwbC1nbEo2dU9kUkFTeFVDTGM4SmFEQzJJT2VIcUlrX1E5X09hMGQ4R1ZFMjNBZV9UVVlKbVJCcVgxanBYYzBQWHZyTXdyNjRqVG5ZSkVDbTQzTEJIc0xOZVZabkdDRTRyUmNaenVlanNQZE10cEFoNkROUXdRb01JNGFmdHZORnJfcDV5aXFpTndEY2xXWTQ1TnQ2S3o3MkVB?oc=5",
-   "summary": "$1 XRP Comeback Is Troublesome With This Trading Volume TradingView",
-   "published": 1797159000,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797167456,
-   "id": "d2f2f8ea1da4675e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "5acaa8f1ad9b6f02": {
@@ -12895,23 +12792,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "87b09c356ac604da": {
-   "title": "SC Vianense vs Mafra | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54ZS1oZzhMdldadEliZmdNbVZpVDBYWmNLbGVMWjk2bTU4b2pISXEtU0VQRHA2NFVsZkU2b1lYZWRpTmhTUVdIdFFUMUYxaU5JWldvX01rVUdNaVotaU5UNTFGaGVXOTFuRXhjRHh4RDRDakprWmFQd19tMEdHMnM?oc=5",
-   "summary": "SC Vianense vs Mafra | Prediction Markets Coinbase",
-   "published": 1797158533,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797209456,
-   "id": "87b09c356ac604da",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -27376,7 +27256,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5cbe397e97398ce6": {
    "title": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion - Reuters",
@@ -27977,7 +27857,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "51feb8be50a120af": {
    "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on - MarketWatch",
@@ -28011,7 +27891,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dc6b8dd924f7ef70": {
    "title": "The Zacks Analyst Blog Highlights NVIDIA - Yahoo Finance",
@@ -42123,7 +42003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "263498be1a1ea2e4": {
    "title": "What’s behind the Nvidia stock's popularity? - RESIDENT™ | A Luxury Lifestyle Magazine",
@@ -42546,7 +42426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "bde9f915b203290e": {
    "title": "Tether Froze More Than $3.7 Billion in USDT in 2026: How Much Was Tied to the Binance Attack? - Koin Bülteni",
@@ -49366,7 +49246,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "4631e3ca15358c3f": {
    "title": "Massachusetts high court upholds Kalshi sports injunction in state-court first - Cryptopolitan",
@@ -55522,7 +55402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "c28c6c22534bce03": {
    "title": "Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside - CryptoRank",
@@ -55828,7 +55708,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "abac3b9044f5e365": {
    "title": "Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com",
@@ -56785,7 +56665,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "52096268ecc53fc7": {
    "title": "Congress clears supersonic flight bill, targets $18 billion aviation market - Cryptopolitan",
@@ -58785,7 +58665,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3c36acd8d98e9ea7": {
    "title": "1 ENTROPY to ETH - entropy to Ethereum Live Exchange Rate - Bleap",
@@ -58804,7 +58684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "027e1f45d04a17ef": {
    "title": "1 SANTAHAT to ETH - Santa Hat to Ethereum Live Exchange Rate - Bleap",
@@ -61001,7 +60881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b467cf499f7c862e": {
    "title": "Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year - TradingView",
@@ -61912,7 +61792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "70ca7406def3dd8e": {
    "title": "Cardano price Today at 5:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -61931,7 +61811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "e015613b9e346b3c": {
    "title": "Cardano Price Prediction: Is ADA Oversold Enough for a Bounce? - Coin Edition",
@@ -62654,7 +62534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a468ece57815bf28": {
    "title": "Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here’s What History Says. - Nasdaq",
@@ -63473,6 +63353,220 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4d02b18a0b2e2da": {
+   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+   "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
+   "published": 1797331227,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "a4d02b18a0b2e2da",
+   "score": -0.05,
+   "words": [
+    "hawkish",
+    "strong"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cad80d3d04f2f1b": {
+   "title": "Why Is Litecoin Holding Up Better Than Bitcoin in December? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2pRTDdFdTMwekZRd3NldWo1bktna1VlcEdQMDZvZTItWGlnOTRIY0RTR3kySlNQRllab3lNVXdxb0ZlVzQ3WTFJR05oLWxTemVoYTl6ZkwyVDVYNEo1VGFJczl1U0pOWEZHOHJXYmNnTnlIaUhYMGxzalpuc28wMEhucTJnZFRYeG45Vy0yVkl5WGxOdUlnNW5LSEN5YU51ZlE?oc=5",
+   "summary": "Why Is Litecoin Holding Up Better Than Bitcoin in December? Yahoo Finance",
+   "published": 1797328645,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "0cad80d3d04f2f1b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6c1de65d2d5007f2": {
+   "title": "Bitcoin bleeds below $44,000 as Gold holds $3,700 and G20 shakes markets - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelpkcGRIUWw5WWtJdzllNGFidW1TbHJETjctUUdRaFNNWXBUbVFoX3dUSGI2X0UyZ2RuWlRTQzBSQVN1TjVYRS1QdDREYWRxN3ZNTm50WWtCWG8wOGRRTl92TzdaZllNRWxqaUxDNnNDM3hrMnJVNDBDSUVvcHMwZjBVNjJpQnNBRjY4SEpTclFqUUxyNVpvNzdJUGNNUmppdmwtVlpyc1hUem1tLUFoNnNEaHZMM0J4?oc=5",
+   "summary": "Bitcoin bleeds below $44,000 as Gold holds $3,700 and G20 shakes markets FXStreet",
+   "published": 1797329350,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "6c1de65d2d5007f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d01a7efe1104f04": {
+   "title": "Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPNmxUVVd2UnN6SXo0WG5SbG1ua0pKV3U2SE1teXo5RHgyVlhzYnZrbGh1bXRSbmZSdVpjWFNvZjhHZXhxcVpJNHR0X2xwT0NPZXg5V21sc3NCUmVkd3pTZkI5V0ZUdjRhazNDRGtaeDVBNUNEVS1Lejk1VVhKanVnYm1hWkFON28yTDNMM0J5OWRHa09MdU5oSEczak5PS3RYQjY0ci04andPWVRQanJadG5wN2hfYzRGRk5aR3ktMHJRVUZkT3VSbURYMWhqbWxEdEU0NHp1Nk5VUEIwRDF2dDRjdmFIdXRlUF8yZ0gwdFBHV2dqQnhwZHNwSkRDbDhjamh0TDRCaVFaZ2c4dUwyLVVCMVpMY3QyLWdDeWhISFl2Qm10NGR5TA?oc=5",
+   "summary": "Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You. The Globe and Mail",
+   "published": 1797326870,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "2d01a7efe1104f04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "679c414138df950f": {
+   "title": "Gemini unveils post-quantum security plan, says Bitcoin cryptography remains intact - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wekZNUkRJM1d4OFB2dWNISm9YYTR4aGgtZy16WWJoTWJySjZkTXJTU2xNSFhfTTVlNjA0N3B2VXdyUllzMXVVazRKUllZWnJ0RlhvSkVkZDZ6T3RmMGtGanFENndwQlJzUEp2VEdpWW5NUWVYQVdZVk1GbmV3UQ?oc=5",
+   "summary": "Gemini unveils post-quantum security plan, says Bitcoin cryptography remains intact Crypto News",
+   "published": 1797330253,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "679c414138df950f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19d2abff4a2fd598": {
+   "title": "1 ETH to SKL - Ethereum to SKALE Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wOVBqYUEtUGVaRlh0M1BhZTJIVTlwcjBUWmtoUUVVNHhCQ204dGJJbUh5enhpTDNFTjFtNGdKWWM2bnF6LS1iU183dmxxMEU4Vk1iSUgzc0d2QQ?oc=5",
+   "summary": "1 ETH to SKL - Ethereum to SKALE Live Exchange Rate Bleap",
+   "published": 1797323068,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "19d2abff4a2fd598",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9103a8772404c39c": {
+   "title": "Solana risks falling below $50 as Fed rate hike expectations rise - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcElCOVdsMkdSMEZkbkloNmdXeHZfRTVKNHc0ODZTbkFuVTRwZ2JXUmlfY2twcHpfV2hqTnlRY3M5cmVnZ2d2azdzMGJ0bW5CZmxBdkxYMVJYX2wxNjJTVTZhZ1E5QmtFalZWYlp6blNxN3Fpbjl1Y0F6WkdENmE0T1hNaDNiNXdFR3VUS1RjWmJRejJpT2c?oc=5",
+   "summary": "Solana risks falling below $50 as Fed rate hike expectations rise PrimeXBT",
+   "published": 1797328922,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "9103a8772404c39c",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "18f700cbefe552f5": {
+   "title": "Who is Skynet on X? The @Skynetonsol account behind the 'internet will shut down' post - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQndKMUNLVHRJSHNaOWtpTS1HTDJWNjE3bEtSV2hnMTB5aGVPX0tYLTVQODlDbDYwcTJnWUd4UVdtNkhkNFN4NmlWaEhqRWpKakZYQ2xwS0ZyTWpIak5YSWR0SXlQQWsyRndhMk5HVVNsa3V4eEp1bnI2SVAxSDFwNkpWVHNieUtaay1oVWpFZlU2SWdnQ1RJWUIwWVV6UGxVWEU0QWlDTm1xUQ?oc=5",
+   "summary": "Who is Skynet on X? The @Skynetonsol account behind the 'internet will shut down' post Nacionale",
+   "published": 1797331285,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "18f700cbefe552f5",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26e47c6d31c71934": {
+   "title": "OCC GENIUS Act Waiver: Stablecoin Issuers Get Application Guidance - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUllXbndmd3BhSmpxQnJOWVh1SlN2Vkp5RXBoT05JOFhSSWY5bm93MUoyN0RNOF80OXpRVlJfRm51RXMzWWRmV1lnNFQ0MjNjWWJDSDBkZEtTbmczUWJOYlhOVWFrc0tLMkJKVjVkZjVtbWFIeWd2VDBpYkVxRHhPTGN1OHRFaW9LOFI2OVNRc0JGQQ?oc=5",
+   "summary": "OCC GENIUS Act Waiver: Stablecoin Issuers Get Application Guidance CoinGabbar",
+   "published": 1797330420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797331865,
+   "id": "26e47c6d31c71934",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c175173c45a1c481": {
+   "title": "The NSSMC Has Revealed Details About Regulating Ukraine’s Crypto Market - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjl3QjZib0F4ZTVfb0VzR0xBUlh3N0lfQVNDNXFDUllFcVh6NHpVUXR2N2VoS0lHQlBZY1pqUFBaYlBoMTh6UFdSS2NSdzZadWlWYUNQVWZiYjJwTlRneTFmNnJEdzhuV2JJb09CWHdEVEwzWE0zZ1ZHamc0LXE4Mkx3bTVvRmVoZHVnSkJEVFllREE5dVN1aG5Xams?oc=5",
+   "summary": "The NSSMC Has Revealed Details About Regulating Ukraine’s Crypto Market Incrypted",
+   "published": 1797330277,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797331865,
+   "id": "c175173c45a1c481",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36219e1985d757af": {
+   "title": "Nvidia stock is down 19% in December: could its latest China move make things worse? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeEdvZVNkTmpXX0oxQXJjZTBNeFJCaVdvU3loTTh6UTdrdnZUNmY4WXBjYkU1MmstZGtaUGF1UnJxMWZkRnp4QTRLRWFlV0t4WTNHU19PMkZhdUkxSnM5UDdiamZZRWJVMkFjRkRkZWJORVFvTEVXSHA1cE1ZMUd1WjgtV0NQVTE3Y21LZ21fYTQxdEZuTDJ5ZkQtS2xQb1pCX2NUTE5oU2lOb3l1eGhHVGNlNzU0US1iTVd4NWFEN1ozTWNEUEE?oc=5",
+   "summary": "Nvidia stock is down 19% in December: could its latest China move make things worse? Invezz",
+   "published": 1797328387,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797331865,
+   "id": "36219e1985d757af",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
