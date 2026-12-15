@@ -2,29 +2,29 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 228,
-   "coin": "ADA",
+   "id": 229,
+   "coin": "BNB",
    "direction": "short",
-   "entry": 0.119624,
-   "sl": 0.12089473488310831,
-   "sl_initial": 0.12089473488310831,
-   "tp1": 0.11771789767533751,
-   "tp2": 0.11708253023378336,
-   "tp": 0.11708253023378336,
-   "qty": 13412.22073352559,
-   "qty_open": 13412.22073352559,
+   "entry": 427.66,
+   "sl": 432.7686656610852,
+   "sl_initial": 432.7686656610852,
+   "tp1": 419.99700150837225,
+   "tp2": 417.4426686778296,
+   "tp": 417.4426686778296,
+   "qty": 3.3797261133235947,
+   "qty_open": 3.3797261133235947,
    "risk_usd": 19.3,
-   "notional": 1604.42,
-   "entry_ts": 1797318664,
-   "checked": 1797318664,
-   "reason": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,61 (8 zpráv za 24 h); trend: cena 0,1199 $ pod 50h průměrem 0,1201 $; RSI 14: 63",
-   "quality": 71,
+   "notional": 1445.37,
+   "entry_ts": 1797324660,
+   "checked": 1797324660,
+   "reason": "„Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST“; sentiment BNB −0,34 (3 zpráv za 24 h); trend: cena 428,81 $ pod 50h průměrem 436,55 $; RSI 14: 48",
+   "quality": 72,
    "trend_ok": true,
-   "suggestion_id": "233",
+   "suggestion_id": "243",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.12,
-   "last_price": 0.119624,
+   "unrealized": -1.01,
+   "last_price": 427.66,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -33,14 +33,14 @@
    "max_hold_h": 24,
    "quality_factor": 1.0,
    "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni",
-   "fees": 0.802212,
-   "slippage": 0.320885,
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST",
+   "fees": 0.722687,
+   "slippage": 0.289075,
    "funding": 0.0,
-   "funding_ts": 1797318664,
+   "funding_ts": 1797324660,
    "trailing": false,
-   "atr": 0.000847156588738879,
+   "atr": 3.4057771073901333,
    "shadow_rules": {
     "A2": {
      "ok": true,
@@ -48,16 +48,16 @@
     },
     "A3": {
      "ok": true,
-     "why": "BTC za 4 h -3.1 ATR"
+     "why": "BTC za 4 h -0.3 ATR"
     },
     "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
    "base_risk_usd": 19.3,
    "source": "neplatny",
-   "reject_reason": "cena je nad 50h průměrem, skóre kvality 58 < 60"
+   "reject_reason": "zprávy nepodporují short (sentiment +0,15), skóre kvality 26 < 60, jen 4 zpráv za 24 h (plná váha od 5)"
   }
  ],
  "closed": [
@@ -14491,6 +14491,71 @@
    "gross_pnl": -16.82,
    "pnl": -19.3,
    "r": -1.0
+  },
+  {
+   "id": 228,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.119624,
+   "sl": 0.119624,
+   "sl_initial": 0.12089473488310831,
+   "tp1": 0.11771789767533751,
+   "tp2": 0.11708253023378336,
+   "tp": 0.11708253023378336,
+   "qty": 13412.22073352559,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1604.42,
+   "entry_ts": 1797318664,
+   "checked": 1797318664,
+   "reason": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,61 (8 zpráv za 24 h); trend: cena 0,1199 $ pod 50h průměrem 0,1201 $; RSI 14: 63",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": "233",
+   "tp1_hit": true,
+   "partial_pnl": 12.78,
+   "unrealized": 0.0,
+   "last_price": 0.119624,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni",
+   "fees": 1.589511,
+   "slippage": 0.635805,
+   "funding": 0.0,
+   "funding_ts": 1797321600,
+   "trailing": false,
+   "atr": 0.000847156588738879,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.1 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je nad 50h průměrem, skóre kvality 58 < 60",
+   "tp1_ts": 1797318780,
+   "exit": 0.11708253023378336,
+   "exit_ts": 1797323100,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 29.82,
+   "pnl": 27.59,
+   "r": 1.43
   }
  ],
  "equity": [
@@ -15809,9 +15874,13 @@
   [
    1797329455,
    1435.22
+  ],
+  [
+   1797333055,
+   1462.81
   ]
  ],
- "next_id": 229,
+ "next_id": 230,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
