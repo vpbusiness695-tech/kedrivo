@@ -17827,25 +17827,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "63c240ae289a9082": {
-   "title": "Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aVFpkMGNMbTJMbk43WHJ6SGVpLVpYd0tSRmU3NnRwaVVCWG1RajhIYjZPdzFBT2NLTDVyU3BwLUdiYzVqV3VGRUtYQTc2UXV4dE5BdFRyUGRWQQ?oc=5",
-   "summary": "Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days Cryptonews.net",
-   "published": 1797140384,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797213066,
-   "id": "63c240ae289a9082",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bba6310580a7e296": {
    "title": "1 JEWDOLPH to ETH - Jewdolph the Red-Nosed Nigdeer to Ethereum Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1meHhnZFdiN2VWdWhERFpGNVEwdFZvWGJuemtESFotMS1ORFktNXVFanpGZkZkQlNrc3ZvTk12ZmlURXVjcnlpUWJsVHJSV3F4UGdVaEh0anhpM284eVhBSw?oc=5",
@@ -23388,7 +23369,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6e946b2d21220317": {
    "title": "AI Chip Stocks Diverge: What Separated Nvidia's 8% Weekly Drop From Broadcom's 10% Gain - BigGo Finance",
@@ -23859,7 +23840,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "02e6a2e84271d172": {
    "title": "MORNING BID EUROPE-Fistful of central banks shoot it out with Nvidia - marketscreener.com",
@@ -54895,7 +54876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e0431a1a4d629f41": {
    "title": "1 MIND to BNB - OpMind to Binance Coin Live Exchange Rate - Bleap",
@@ -55130,7 +55111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "992214da6fe18287": {
    "title": "1 ZAZU to ETH - zazu to Ethereum Live Exchange Rate - Bleap",
@@ -55149,7 +55130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bc774bb7925f330d": {
    "title": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - Nasdaq",
@@ -57414,7 +57395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f3b685556c018fb8": {
    "title": "Ethereum's \"Hegotá\" Quantum-Resistance Testnet Goes Live, Targeting First-Half 2027 Implementation with Validation at Both Execution and Consensus Layers - BigGo Finance",
@@ -57547,7 +57528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b645c6ee2604e8df": {
    "title": "1 AUGHHH to XRP - AUGHHH to Ripple Live Exchange Rate - Bleap",
@@ -58110,7 +58091,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f303a7fd9a75a882": {
    "title": "1 DOF to ETH - Digital Oil Fund to Ethereum Live Exchange Rate - Bleap",
@@ -58451,7 +58432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "35fde98b0e6bae35": {
    "title": "GENIUS Act: Ripple, Circle and Paxos Face Five-Week Stablecoin Licensing Deadline - Coinpaper",
@@ -59111,7 +59092,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5f2576799f377c76": {
    "title": "0.5 XRP to ASTER - Ripple to Aster Live Exchange Rate - Bleap",
@@ -60557,7 +60538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7e7e145ebfe815bd": {
    "title": "Solana News Today: 18K TPS Test Advances Quantum Security Push - CoinGabbar",
@@ -60742,6 +60723,226 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "171d3490dc942720": {
+   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+   "published": 1797313091,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "171d3490dc942720",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa32b11886692810": {
+   "title": "Bitcoin Price Recovery: Is 12 Days Enough After a 30% Crash?",
+   "link": "https://bitcoinist.com/bitcoin-price-recovery-after-crash/",
+   "summary": "A historical chart puts Bitcoin’s median recovery time at 12 days after a 30% drawdown. December’s price action and past bear markets show why a quick bounce may not mark the bottom.",
+   "published": 1797312044,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "aa32b11886692810",
+   "score": -0.462,
+   "words": [
+    "crash",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ec7c68b98239d661": {
+   "title": "Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1hJeFdsNUFfSkV5UHVHdEZYMGpwS050bERza2RYQTVGaU1FR1RERlhUejV1Nk5wNjdTN0t3LVQ1V0hQVmZTT19yWTBfbUF0Y0dqVFdKUlBCcEp6VjBrMk50QmNlaWpid2o1dkdDem4xOFpHSVN0bGlKODNhWEw0akRIeTZBeGJiZHNVOFFBOG1ZU00?oc=5",
+   "summary": "Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data Yahoo Finance",
+   "published": 1797311400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "ec7c68b98239d661",
+   "score": -0.716,
+   "words": [
+    "liquidation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9154cda8803687c2": {
+   "title": "US Spot-Bitcoin ETFs See Third Straight Day of Net Outflows as $288.94 Million Exits - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54TjlBMmpKaENtUlgxTXZDMGNZWVdaN1lwNWgxanpIMGoycXJna0hmc0JicDdHTjZWRHdDRlI2NEpPc25TeVR3UElGTDhpRVo4S1NFMQ?oc=5",
+   "summary": "US Spot-Bitcoin ETFs See Third Straight Day of Net Outflows as $288.94 Million Exits bloomingbit",
+   "published": 1797312482,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "9154cda8803687c2",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fb137df781afe80": {
+   "title": "Bitcoin Falls Below $45,000 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CeU9KMHV0R29YOV8yQ0lvS2x2SURFa3VNOTZRb3RJM0IxOHdTZmw4VlN2ekpyLTJESVNhZE41Szl6a0IwSzNpeUlUSUQ0Y2Y5aDA1Qg?oc=5",
+   "summary": "Bitcoin Falls Below $45,000 bloomingbit",
+   "published": 1797307632,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "2fb137df781afe80",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94a0ec13c7960077": {
+   "title": "Ethereum Price Forecast: BitMine purchases 7.5K ETH as Glamsterdam approaches Hoodi testnet - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMnBEekp3cjJ0cmlxeVhaRlE5UG9rNERBVDV6OVRJUlE1ZV9oQ2VQV2tNUkprejB4RVFGR2JIeS05OW9HX2pZYUczUFE0dlF4Z2VZWDJDRTFYeTZRWnF3SVZyYXg0dUVTTjNwaUZLX0Vuam5LSFNkUkg5ZnRUVV9KRjBOQ1hNVzhHWlVCRmJiTzhPbDM3RHZQRElqaGt0SDZjR1hlaGVEY3NQczFTWmlYZXBNMmdHWTNrVlM4SklZUHNucEk0OGpuVXVoWEgyYm1HSF9HT2dSX3ZPNUNabW9GSFRR?oc=5",
+   "summary": "Ethereum Price Forecast: BitMine purchases 7.5K ETH as Glamsterdam approaches Hoodi testnet www.tmgm.com",
+   "published": 1797298131,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "94a0ec13c7960077",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cbefa5bfd76e98f1": {
+   "title": "1 ZAP to ETH - Zap Labs to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BZ2d6MDRSM0Z0bURoQ254eFlVS3YyOFNyRlp6NHRkdGR0eEwyNlpyN3JZR3g4aTlxTWN0c2ZKTmhRSVdiSjdaZnVvc2hiWlNnbFFFX2VLNXdHblpicjZhNA?oc=5",
+   "summary": "1 ZAP to ETH - Zap Labs to Ethereum Live Exchange Rate Bleap",
+   "published": 1797309385,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "cbefa5bfd76e98f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7ea68e5d69879860": {
+   "title": "1 POCAT to SOL - Poppy Cat to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2LW9SSEMyQzU4SmktWmxKbGpWaGxncEZrdTByNEJkYXVkaHB5NUJwNVhGYk9DbjktT1NYYm5lOThnUGNBWnVyR1czSV9EVnZNZnd4eWFObFJJbFBONktxQ3R3?oc=5",
+   "summary": "1 POCAT to SOL - Poppy Cat to Solana Live Exchange Rate Bleap",
+   "published": 1797303494,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "7ea68e5d69879860",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7babfdafa5dcf52d": {
+   "title": "Ripple and Stellar outlook: XRP and XLM face pressure as bears threaten - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3N4Z1N2dDk3NnF2SGFyS09QQkJOajR0cGJHUjZVYkdCcnpHV05SYmNhT2twNGJ1Q2w4bmM4Uk9ZbUtpU2JvTVYyRkVGWGZkX3BXMndxaTVMSy11WXp6aURjNXh6M2pJYlVsY1dJcnI1MnN4b3A0SXpUWEdEWUljamxNbzR2bVNPNmJYMnJLVlE5N20wR01wbjlDWmktTG1mLW5UVW9ZOU5oNVM4M0FMNU9CZDVqNVF4TVFnTnZXX05uQWhPbVpmak42bWJnQW83eGc?oc=5",
+   "summary": "Ripple and Stellar outlook: XRP and XLM face pressure as bears threaten www.tmgm.com",
+   "published": 1797307907,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797313265,
+   "id": "7babfdafa5dcf52d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1324285a7adeb968": {
+   "title": "Nvidia Stock Wipes Out All Gains Since Huang's CEO Return - The Tech Buzz",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHhXLV9mLV9XRExYdElSWHJvMThuaXI5R0Njbm9zRVd1TkNGTzRmU1BpTHM1dGRBY2dodXR2U0NGRjc4WkpQWi1fai1VU19STEp6WjFKcHlrUVFJQ1RuQ1Q0ckc0Q1hVd2dIR0E0UXVDYUNGZHEzUzBET2szVklsX0luS1JOZF9WTDRPbjdrNjNYYkVz?oc=5",
+   "summary": "Nvidia Stock Wipes Out All Gains Since Huang's CEO Return The Tech Buzz",
+   "published": 1797312869,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797313265,
+   "id": "1324285a7adeb968",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2194c84fe1c94396": {
+   "title": "Gold climbs to $3,700 as lower bond yields offset Fed rate rise bets and USD strength - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMVNsYkMzVWJmUmRWSkpleUtwLVJFQ0dlS01OdGpaN2F3d0J3ZDlFaGtkbXZjQ0RaMUJZbV9ZZWdRVWtsZFBTWVozNXZrZ2JsUVZmYlhsSnJOdDdpVENTQ1IzYWFRRGllX3RlUERlRmRYUFJZdm1NR1hETVA0N20tLTh0VVg5cmZBOTA4MXhxR2p6cnp4cXNuUWk4TFhEV2RsaXRzT2VTb3VfNkt5WjZCMmx5WFR3WWNTTWRrOXNKS3BNQU5tT3lKbjlEVzJzV1hjZTlDMnRsN19vczVXbk1VODBzQmpuQ1k?oc=5",
+   "summary": "Gold climbs to $3,700 as lower bond yields offset Fed rate rise bets and USD strength www.tmgm.com",
+   "published": 1797310568,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797313265,
+   "id": "2194c84fe1c94396",
+   "score": 0.751,
+   "words": [
+    "climbs",
+    "lower",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

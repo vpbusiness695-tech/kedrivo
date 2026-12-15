@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1712.05,
    "entry_ts": 1797300658,
-   "checked": 1797312674,
+   "checked": 1797313265,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": "228",
    "tp1_hit": true,
    "partial_pnl": 12.67,
-   "unrealized": 21.0,
-   "last_price": 0.7409,
+   "unrealized": 22.82,
+   "last_price": 0.7393,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 19.3,
    "notional": 1763.94,
    "entry_ts": 1797310900,
-   "checked": 1797312674,
+   "checked": 1797313265,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,34 (29 zpráv za 24 h); trend: cena 0,7424 $ pod 50h průměrem 0,7660 $; RSI 14: 32",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": "232",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.28,
-   "last_price": 0.7409,
+   "unrealized": 6.08,
+   "last_price": 0.7393,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -112,6 +112,64 @@
     "A4": {
      "ok": false,
      "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 30 je přeprodané"
+  },
+  {
+   "id": 223,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.118025,
+   "sl": 0.11915651098786208,
+   "sl_initial": 0.11915651098786208,
+   "tp1": 0.1163277335182069,
+   "tp2": 0.11576197802427585,
+   "tp": 0.11576197802427585,
+   "qty": 14875.479039819058,
+   "qty_open": 14875.479039819058,
+   "risk_usd": 19.3,
+   "notional": 1755.68,
+   "entry_ts": 1797310900,
+   "checked": 1797310900,
+   "reason": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,51 (11 zpráv za 24 h); trend: cena 0,1176 $ pod 50h průměrem 0,1215 $; RSI 14: 31",
+   "quality": 87,
+   "trend_ok": true,
+   "suggestion_id": "231",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.23,
+   "last_price": 0.118025,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni",
+   "fees": 0.877839,
+   "slippage": 0.351136,
+   "funding": 0.0,
+   "funding_ts": 1797310900,
+   "trailing": false,
+   "atr": 0.0007543406585747172,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
    "base_risk_usd": 19.3,
@@ -15399,9 +15457,13 @@
   [
    1797309079,
    1537.29
+  ],
+  [
+   1797313265,
+   1542.91
   ]
  ],
- "next_id": 223,
+ "next_id": 224,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
