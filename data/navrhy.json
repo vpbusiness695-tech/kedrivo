@@ -24247,14 +24247,18 @@
     "notional_after": 1399.21
    },
    "id": "230",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3843
    ],
    "checked_ts": 1797334211,
    "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>55,49 $</b>\nStop-loss: <b>56,14 $</b> (1,5 × ATR)\nCíl 1: <b>54,51 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>54,19 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 26,47510 SOL ≈ 1 469,10 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhQV3ZXMHM5VDI0bTlzRGRDY2x0VmVRRTRKYTllZEJfc3g3LUlCZVRLcXlfVHg4Q181NTBIWmVCWXhTcXBMdkVPcE9jUmNUcjkzVUxPVWI5bXVuNXQ5VnhwSkVjNnlOal8waWtteHdLV1p6SmtsQmNzVWdfZDF5SVcyNnRUT1hMTE13NXpUOHhENXcxcFI3aXlOTnVRa1ZyVnc?oc=5\">XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato</a> (Google News: solana, −0,72, 2× zdroje)\n📰 <a href=\"https://thedefiant.io/news/hacks/omnipair-halts-new-borrows-after-suspected-v1-exploit\">Omnipair Halts New Borrows After Suspected V1 Exploit</a> (The Defiant, −0,96)\n• sentiment SOL −0,21 (17 zpráv za 24 h)\n• trend: cena 55,49 $ pod 50h průměrem 56,83 $ (−2,36 %)\n• RSI 14: 40\n• ATR 14 h: 0,4339 $ (0,78 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 56,14 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,83 $.\n⏳ Platí do 08:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (SOL short): 5×, úspěšnost 20 %, průměr −0,47R\n🥈 Druhý nejlepší: ADA short se skóre 78\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797332488
+   "updated_ts": 1797332488,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797335460,
+   "tracked": true,
+   "trade_id": 231
   },
   "231": {
    "coin": "ADA",
@@ -25045,14 +25049,18 @@
     "notional_after": 1308.11
    },
    "id": "237",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3887
    ],
    "checked_ts": 1797334211,
    "text": "🎯 <b>Nový návrh: LINK SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>6,800 $</b>\nStop-loss: <b>6,885 $</b> (1,5 × ATR)\nCíl 1: <b>6,673 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>6,631 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 40/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 205,04313 LINK ≈ 1 394,29 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhiMi1ZclNCUERVUHhfeFdTTGxCdTdheHBuelEzTll3M1lnRUM4a3JGamVFMkRHcC1US2ZUYVl3RVFqT0ZHYWRIb2JGUnRMOVVXMFZMNFdKOF9HUEtMbjkxYnJ6TjFRdEpfMVpWLURNS19xVWFYYTBYamhRSXdteDN1allpQVYyeXdsZkhYZmJ3VlhESWx1b2szTnlNMGFwazhR?oc=5\">Chainlink drops amid renewed selling pressure and weak upside attempts - Traders Union</a> (Google News: chainlink, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yTW5yRWxjM25raHh1ODRZU2puRXkyMERaSzJqdjhfSzZzWFNtQlVEMHVmUVpOWmh0WmRqN2djTzQtcnktcGFxSnJhQWltd2xwUGRjQmtvMDNrdw?oc=5\">Chainlink (LINK) Trades at $6.82 as Oversold Signals Meet Weak Structure - www.tokenpost.com</a> (Google News: chainlink, −0,42)\n• sentiment LINK −0,28 (7 zpráv za 24 h)\n• trend: cena 6,800 $ pod 50h průměrem 7,054 $ (−3,60 %)\n• RSI 14: 36\n• ATR 14 h: 0,0564 $ (0,83 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 6,885 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,054 $.\n⏳ Platí do 11:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 50×, úspěšnost 48 %, průměr +0,15R\n🥈 Druhý nejlepší: SOL short se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797333055
+   "updated_ts": 1797333055,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797335460,
+   "tracked": true,
+   "trade_id": 232
   },
   "238": {
    "coin": "XRP",
@@ -25272,14 +25280,18 @@
     "notional_after": 1301.52
    },
    "id": "239",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3897
    ],
    "checked_ts": 1797334211,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>87</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 32, shoda zpráv a trendu 30\n\nVstup: <b>44 303 $</b>\nStop-loss: <b>44 896 $</b> (1,5 × ATR)\nCíl 1: <b>43 414 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>43 117 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02945 BTC ≈ 1 304,76 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZjFQY0pwejZjelVWdGs2ajNKc3pnUjBlbzNjQmVBZGVQZlllaE5LdjJQSExUb0FlNWJ1aV9oeGRaM0dEMVJ6Z3JacFVseUhLNnFPYkJPYV9pUjJQWUZVelNEb2FuTS1TVVlFdDl4b2Q1ZkFzd1h5a0Y1ODNOTDZPbkM2WlRBcmdkak1LM2trY2JZTXR6dVJn?oc=5\">Bitcoin Falls Below $45,000 as Crypto Liquidations Reach $646 Million - FinanceFeeds</a> (Google News: bitcoin, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingV</a> (Google News: bitcoin, −0,99, 3× zdroje)\n• sentiment BTC −0,38 (155 zpráv za 24 h)\n• trend: cena 44 303 $ pod 50h průměrem 46 034 $ (−3,76 %)\n• RSI 14: 33\n• ATR 14 h: 395,29 $ (0,89 %)\n• riziko trhu: 🟡 Střední (42/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 896 $ nebo se hodinová svíčka uzavře nad 50h průměrem 46 034 $.\n⏳ Platí do 11:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 18×, úspěšnost 56 %, průměr +0,34R\n🥈 Druhý nejlepší: ADA short se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797330676
+   "updated_ts": 1797330676,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797335460,
+   "tracked": true,
+   "trade_id": 233
   },
   "240": {
    "coin": "ETH",
@@ -25384,14 +25396,18 @@
     "notional_after": 1358.43
    },
    "id": "240",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3920
    ],
    "checked_ts": 1797334211,
    "updated_ts": 1797331260,
-   "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 33, shoda zpráv a trendu 30\n\nVstup: <b>1 373 $</b>\nStop-loss: <b>1 390 $</b> (1,5 × ATR)\nCíl 1: <b>1 348 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 340 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 19/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 1,04675 ETH ≈ 1 437,25 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingV</a> (Google News: bitcoin, −0,99, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNelA3WEtzZ1ExRkNMRjkyWHNzOU5lUk9fbGpURlRDblJHOWphWnVHdkl5a3M2RGUyTlZiNUJBWGlYR1FRUXN1R1duNEhsSk9nckV5NkNURVlpWWVYeHpFcktFOFJZYVJpNUlRYWVTYTdWOTQwQ2FfNUsyampLeDNpNmhudVFJdG83ZFRzcVN4ODNnQ1JORWltRUs2SkgwbXRWU1Nxdw?oc=5\">Ethereum: Etherscan Hacked Through a Vulnerability in Microsoft Servers - Cointribune</a> (Google News: ethereum, −0,99)\n• sentiment ETH −0,39 (43 zpráv za 24 h)\n• trend: cena 1 373 $ pod 50h průměrem 1 419 $ (−3,25 %)\n• RSI 14: 39\n• ATR 14 h: 11,00 $ (0,80 %)\n• riziko trhu: 🟡 Střední (45/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 390 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 419 $.\n⏳ Platí do 13:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 51×, úspěšnost 47 %, průměr +0,12R\n🥈 Druhý nejlepší: XRP short se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 33, shoda zpráv a trendu 30\n\nVstup: <b>1 373 $</b>\nStop-loss: <b>1 390 $</b> (1,5 × ATR)\nCíl 1: <b>1 348 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 340 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 19/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 1,04675 ETH ≈ 1 437,25 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingV</a> (Google News: bitcoin, −0,99, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNelA3WEtzZ1ExRkNMRjkyWHNzOU5lUk9fbGpURlRDblJHOWphWnVHdkl5a3M2RGUyTlZiNUJBWGlYR1FRUXN1R1duNEhsSk9nckV5NkNURVlpWWVYeHpFcktFOFJZYVJpNUlRYWVTYTdWOTQwQ2FfNUsyampLeDNpNmhudVFJdG83ZFRzcVN4ODNnQ1JORWltRUs2SkgwbXRWU1Nxdw?oc=5\">Ethereum: Etherscan Hacked Through a Vulnerability in Microsoft Servers - Cointribune</a> (Google News: ethereum, −0,99)\n• sentiment ETH −0,39 (43 zpráv za 24 h)\n• trend: cena 1 373 $ pod 50h průměrem 1 419 $ (−3,25 %)\n• RSI 14: 39\n• ATR 14 h: 11,00 $ (0,80 %)\n• riziko trhu: 🟡 Střední (45/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 390 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 419 $.\n⏳ Platí do 13:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 51×, úspěšnost 47 %, průměr +0,12R\n🥈 Druhý nejlepší: XRP short se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797335460,
+   "tracked": true,
+   "trade_id": 234
   },
   "241": {
    "coin": "AVAX",
@@ -25612,14 +25628,18 @@
     "notional_after": 1724.03
    },
    "id": "242",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3917
    ],
    "checked_ts": 1797334211,
    "updated_ts": 1797333055,
-   "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>95</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>0,7411 $</b>\nStop-loss: <b>0,7483 $</b> (1,5 × ATR)\nCíl 1: <b>0,7303 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7267 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 19/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 2 343,80386 XRP ≈ 1 737,06 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingV</a> (Google News: bitcoin, −0,99, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5\">Will Ripple, Cardano, and Solana extend their crash? - FXStreet</a> (Google News: solana, −0,93)\n• sentiment XRP −0,46 (24 zpráv za 24 h)\n• trend: cena 0,7411 $ pod 50h průměrem 0,7575 $ (−2,16 %)\n• RSI 14: 42\n• ATR 14 h: 0,0048 $ (0,65 %)\n• riziko trhu: 🟡 Střední (46/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,7483 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7575 $.\n⏳ Platí do 12:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP short): 7×, úspěšnost 71 %, průměr +0,76R\n🥈 Druhý nejlepší: BTC short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>95</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>0,7411 $</b>\nStop-loss: <b>0,7483 $</b> (1,5 × ATR)\nCíl 1: <b>0,7303 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7267 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 19/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 2 343,80386 XRP ≈ 1 737,06 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingV</a> (Google News: bitcoin, −0,99, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5\">Will Ripple, Cardano, and Solana extend their crash? - FXStreet</a> (Google News: solana, −0,93)\n• sentiment XRP −0,46 (24 zpráv za 24 h)\n• trend: cena 0,7411 $ pod 50h průměrem 0,7575 $ (−2,16 %)\n• RSI 14: 42\n• ATR 14 h: 0,0048 $ (0,65 %)\n• riziko trhu: 🟡 Střední (46/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,7483 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7575 $.\n⏳ Platí do 12:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP short): 7×, úspěšnost 71 %, průměr +0,76R\n🥈 Druhý nejlepší: BTC short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797335460,
+   "tracked": true,
+   "trade_id": 235
   },
   "243": {
    "coin": "BNB",
@@ -25833,14 +25853,18 @@
     "notional_after": 1438.21
    },
    "id": "244",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3906
    ],
    "checked_ts": 1797334211,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>87</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 32, shoda zpráv a trendu 30\n\nVstup: <b>0,0448 $</b>\nStop-loss: <b>0,0453 $</b> (1,5 × ATR)\nCíl 1: <b>0,0440 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0437 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 19/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 32 257,83489 DOGE ≈ 1 443,68 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2FzX1p4aGxrcTZaYzc0Y2JtOTloRjJYaThaQWZRQ0xxdkhiMXRNaDdxNDRJdTBRNVZndW1ZSDlQV3ZzR3pHRTQyWkdyRDRwNlJtZ1ljUk14ZUlvdld3VlJqNFlEMkpwNG8zSEUzelBkNzNzZHRsTVotTHZMWTh6OF9aQQ?oc=5\">Dogecoin crash: rate fears drag DOGE toward December low - CryptoTicker.io</a> (Google News: dogecoin, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingV</a> (Google News: bitcoin, −0,99, 3× zdroje)\n• sentiment DOGE −0,38 (14 zpráv za 24 h)\n• trend: cena 0,0448 $ pod 50h průměrem 0,0464 $ (−3,50 %)\n• RSI 14: 34\n• ATR 14 h: 0,0004 $ (0,80 %)\n• riziko trhu: 🟡 Střední (47/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0453 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0464 $.\n⏳ Platí do 12:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 51×, úspěšnost 47 %, průměr +0,12R\n🥈 Druhý nejlepší: BTC short se skóre 93\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797332488
+   "updated_ts": 1797332488,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797335460,
+   "tracked": true,
+   "trade_id": 236
   },
   "245": {
    "coin": "ADA",
@@ -25945,13 +25969,17 @@
     "notional_after": 812.27
    },
    "id": "245",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     3937
    ],
    "checked_ts": 1797334211,
-   "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>69</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 11\n\nVstup: <b>0,1199 $</b>\nStop-loss: <b>0,1212 $</b> (1,5 × ATR)\nCíl 1: <b>0,1181 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1174 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 15/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 6 772,39590 ADA ≈ 812,27 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9JRlRDWDNIWUlKQnYwdHVfYTdsMnE5eTVZQTJCcGxLbFU2ZVFGbHBOWHpmU1J4RThTbGpkR1NpdHRVNHgydGFUc1dWdzEybDNPaFhUZVE3Wm5fbmkzUXRCS09qcjVYMzk4SV9iUUptdGN6QQ?oc=5\">Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni</a> (Google News: cardano, −0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5\">Will Ripple, Cardano, and Solana extend their crash? - FXStreet</a> (Google News: solana, −0,93)\n• sentiment ADA −0,61 (8 zpráv za 24 h)\n• trend: cena 0,1199 $ pod 50h průměrem 0,1200 $ (−0,05 %)\n• RSI 14: 64\n• ATR 14 h: 0,0008 $ (0,70 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1212 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1200 $.\n⏳ Platí do 14:30 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ADA short): 5×, úspěšnost 40 %, průměr +0,02R\n🥈 Druhý nejlepší: DOGE short se skóre 93\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>69</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 11\n\nVstup: <b>0,1199 $</b>\nStop-loss: <b>0,1212 $</b> (1,5 × ATR)\nCíl 1: <b>0,1181 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1174 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 15/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 6 772,39590 ADA ≈ 812,27 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9JRlRDWDNIWUlKQnYwdHVfYTdsMnE5eTVZQTJCcGxLbFU2ZVFGbHBOWHpmU1J4RThTbGpkR1NpdHRVNHgydGFUc1dWdzEybDNPaFhUZVE3Wm5fbmkzUXRCS09qcjVYMzk4SV9iUUptdGN6QQ?oc=5\">Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni</a> (Google News: cardano, −0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5\">Will Ripple, Cardano, and Solana extend their crash? - FXStreet</a> (Google News: solana, −0,93)\n• sentiment ADA −0,61 (8 zpráv za 24 h)\n• trend: cena 0,1199 $ pod 50h průměrem 0,1200 $ (−0,05 %)\n• RSI 14: 64\n• ATR 14 h: 0,0008 $ (0,70 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1212 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1200 $.\n⏳ Platí do 14:30 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ADA short): 5×, úspěšnost 40 %, průměr +0,02R\n🥈 Druhý nejlepší: DOGE short se skóre 93\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797335460,
+   "tracked": true,
+   "trade_id": 237
   }
  }
 }
