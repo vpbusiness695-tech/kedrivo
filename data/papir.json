@@ -16,15 +16,15 @@
    "risk_usd": 20.62,
    "notional": 1536.35,
    "entry_ts": 1797291548,
-   "checked": 1797300090,
+   "checked": 1797300658,
    "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.13,
-   "last_price": 45599.6,
+   "unrealized": 0.14,
+   "last_price": 45629.1,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,6 +56,62 @@
     }
    },
    "base_risk_usd": 20.62
+  },
+  {
+   "id": 73,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.749761,
+   "sl": 0.7571588815392988,
+   "sl_initial": 0.7571588815392988,
+   "tp1": 0.7386641776910519,
+   "tp2": 0.7349652369214025,
+   "tp": 0.7349652369214025,
+   "qty": 1219.7604255823157,
+   "qty_open": 1219.7604255823157,
+   "risk_usd": 10.31,
+   "notional": 914.53,
+   "entry_ts": 1797300658,
+   "checked": 1797300658,
+   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.64,
+   "last_price": 0.749761,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
+   "fees": 0.457264,
+   "slippage": 0.182906,
+   "funding": 0.0,
+   "funding_ts": 1797300658,
+   "trailing": false,
+   "atr": 0.004931921026199185,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.31
   }
  ],
  "closed": [
@@ -5684,14 +5740,14 @@
   ],
   [
    1797297070,
-   2063.19
+   2061.56
   ]
  ],
- "next_id": 73,
+ "next_id": 74,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797300090,
-  2063.19
+  1797300658,
+  2061.56
  ]
 }
