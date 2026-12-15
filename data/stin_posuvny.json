@@ -16,15 +16,15 @@
    "risk_usd": 10.46,
    "notional": 796.25,
    "entry_ts": 1797310900,
-   "checked": 1797330063,
+   "checked": 1797330676,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,21 (17 zpráv za 24 h); trend: cena 55,49 $ pod 50h průměrem 56,83 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.96,
-   "last_price": 55.52,
+   "unrealized": -1.82,
+   "last_price": 55.58,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -59,29 +59,29 @@
    "orig": "papir:74"
   },
   {
-   "id": 133,
-   "coin": "BTC",
+   "id": 134,
+   "coin": "XRP",
    "direction": "short",
-   "entry": 44680,
-   "sl": 45313.335200194764,
-   "sl_initial": 45313.335200194764,
-   "tp1": 43729.997199707854,
-   "tp2": 43413.32959961047,
-   "tp": 43413.32959961047,
-   "qty": 0.015052334309144053,
-   "qty_open": 0.015052334309144053,
-   "risk_usd": 10.48,
-   "notional": 672.54,
-   "entry_ts": 1797324660,
-   "checked": 1797330063,
-   "reason": "„Bitcoin Falls Below $45,000 as Crypto Liquidations Reach $646 Million - FinanceFeeds“; sentiment BTC −0,39 (154 zpráv za 24 h); trend: cena 44 680 $ pod 50h průměrem 46 041 $; RSI 14: 41",
-   "quality": 93,
+   "entry": 0.744935,
+   "sl": 0.7521395525232581,
+   "sl_initial": 0.7521395525232581,
+   "tp1": 0.7341281712151129,
+   "tp2": 0.7305258949534837,
+   "tp": 0.7305258949534837,
+   "qty": 1263.737539868565,
+   "qty_open": 1263.737539868565,
+   "risk_usd": 10.43,
+   "notional": 941.4,
+   "entry_ts": 1797330676,
+   "checked": 1797330676,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key S“; sentiment XRP −0,56 (25 zpráv za 24 h); trend: cena 0,7449 $ pod 50h průměrem 0,7561 $; RSI 14: 49",
+   "quality": 95,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.23,
-   "last_price": 45195.4,
+   "unrealized": -0.66,
+   "last_price": 0.744935,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -91,29 +91,29 @@
    "quality_factor": 1.0,
    "sizing_phase": "A",
    "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Falls Below $45,000 as Crypto Liquidations Reach $646 Million - FinanceFeeds",
-   "fees": 0.336269,
-   "slippage": 0.134508,
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingView",
+   "fees": 0.470701,
+   "slippage": 0.18828,
    "funding": 0.0,
-   "funding_ts": 1797324660,
+   "funding_ts": 1797330676,
    "trailing": true,
-   "atr": 422.2234667965094,
+   "atr": 0.0048030350155054205,
    "shadow_rules": {
     "A2": {
      "ok": true,
      "why": "denní závěr pod 20denním průměrem"
     },
     "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
+     "ok": false,
+     "why": "BTC za 4 h +1.9 ATR – neshortovat altcoin"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 10.48,
-   "orig": "papir:76"
+   "base_risk_usd": 10.43,
+   "orig": "papir:77"
   }
  ],
  "closed": [
@@ -8237,6 +8237,69 @@
    "gross_pnl": 13.09,
    "pnl": 11.82,
    "r": 1.15
+  },
+  {
+   "id": 133,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 44680,
+   "sl": 45313.335200194764,
+   "sl_initial": 45313.335200194764,
+   "tp1": 43729.997199707854,
+   "tp2": 43413.32959961047,
+   "tp": 43413.32959961047,
+   "qty": 0.015052334309144053,
+   "qty_open": 0.0,
+   "risk_usd": 10.48,
+   "notional": 672.54,
+   "entry_ts": 1797324660,
+   "checked": 1797330063,
+   "reason": "„Bitcoin Falls Below $45,000 as Crypto Liquidations Reach $646 Million - FinanceFeeds“; sentiment BTC −0,39 (154 zpráv za 24 h); trend: cena 44 680 $ pod 50h průměrem 46 041 $; RSI 14: 41",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 45195.4,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Falls Below $45,000 as Crypto Liquidations Reach $646 Million - FinanceFeeds",
+   "fees": 0.677305,
+   "slippage": 0.270922,
+   "funding": 0.0,
+   "funding_ts": 1797324660,
+   "trailing": true,
+   "atr": 422.2234667965094,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.48,
+   "orig": "papir:76",
+   "exit": 45313.335200194764,
+   "exit_ts": 1797330360,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.53,
+   "pnl": -10.48,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9530,14 +9593,14 @@
   ],
   [
    1797329455,
-   2139.36
+   2135.59
   ]
  ],
- "next_id": 134,
+ "next_id": 135,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797330063,
-  2139.36
+  1797330676,
+  2135.59
  ]
 }
