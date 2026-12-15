@@ -16,15 +16,15 @@
    "risk_usd": 10.46,
    "notional": 796.25,
    "entry_ts": 1797310900,
-   "checked": 1797319260,
+   "checked": 1797319879,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,21 (17 zpráv za 24 h); trend: cena 55,49 $ pod 50h průměrem 56,83 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.89,
-   "last_price": 55.25,
+   "unrealized": 2.03,
+   "last_price": 55.31,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.53,
    "notional": 962.45,
    "entry_ts": 1797318664,
-   "checked": 1797319260,
+   "checked": 1797319879,
    "reason": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,53 (9 zpráv za 24 h); trend: cena 0,1173 $ pod 50h průměrem 0,1210 $; RSI 14: 30",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.72,
-   "last_price": 0.1175,
+   "unrealized": -3.54,
+   "last_price": 0.1176,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5886,14 +5886,14 @@
   ],
   [
    1797317472,
-   2106.96
+   2105.28
   ]
  ],
  "next_id": 76,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797319260,
-  2106.96
+  1797319879,
+  2105.28
  ]
 }
