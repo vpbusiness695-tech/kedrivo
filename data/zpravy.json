@@ -1,43 +1,5 @@
 {
  "articles": {
-  "655b37a5bdb053be": {
-   "title": "XRP Holds Near $0.79 as Low Volume Limits Rebound at $0.80 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0RkVSUHVDb3ZYTVdqYmFyYzRvMzFVeUJTemVsYkFicjlyeG5oMVZCNTJQSmswRTVkeF8tQU1qVG1CdFRONnp6SFkwak5QSTF5RUNURFY5LV9OZw?oc=5",
-   "summary": "XRP Holds Near $0.79 as Low Volume Limits Rebound at $0.80 www.tokenpost.com",
-   "published": 1797145866,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797146451,
-   "id": "655b37a5bdb053be",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67ce7ecc7c233811": {
-   "title": "Southeastern Louisiana vs Hawai'i: Spread - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rTEtabFNuT1F4UzFvM29tWGktY2N5bXp5NFZxajdWUXRsUXZKQWljU3RDUy1JWFJ1TVdOc1N3MHQyT2ZJbUUxcHJBbVNaMGVxYlFrTUhIdGRQUmh1NWRNT3cxZGkwTTl2Y0hvMTFueHVpeXI1TkVWZDZ4Ujg?oc=5",
-   "summary": "Southeastern Louisiana vs Hawai'i: Spread Coinbase",
-   "published": 1797145980,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797146451,
-   "id": "67ce7ecc7c233811",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c58889d14196100c": {
    "title": "Bitcoin Mining Profitability Hits Record Low as Difficulty Drops 7.18% - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0MUZJcWZnT2FVekFnb2I3ZC1OLXlRdzU1OU12VE9CVHQ3ZFZuS19zMHdhUlh1NTQtNEVLMVdCUGljVmxHeXgwLUlfNVlwU1AzTUZoYw?oc=5",
@@ -59,63 +21,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "374a0d526b008aed": {
-   "title": "Dogecoin Holds Near $0.05 as Binance Futures Positioning Skews Long - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiVmEtTFBaOElqeW5SbUxpRjlFVDNyengzVVg1cW9SSHdmVlVvUDd2SGNKck9Pdm1nQXBCQ0IwNERjX01EU3pvVjFZM0pyNkl0VU02ZUV4VURZdw?oc=5",
-   "summary": "Dogecoin Holds Near $0.05 as Binance Futures Positioning Skews Long www.tokenpost.com",
-   "published": 1797146191,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797147067,
-   "id": "374a0d526b008aed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "90004a0cfc8f42c7": {
-   "title": "Avalanche (AVAX) Price Prediction: $5.83 holds above pivot as futures stay tilted to shorts - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONy10dENJT2tJbTRIUTY3RG1mQWpuSElPRFNpQk5jclAybEQ0c295Z0EyWGxydlJNTVp3RThJNnZXeWRMM3JKVmdxcWdzSlZ6Tmx0bnJOMy02RnpRTHpUWXR5YlRTRWFpWmNXZUZfTWpLOE01QWFoaVJkNlNPVHZLT1BCVzZsRDVhZHZ6amh5TDdEY2ZQREZV?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $5.83 holds above pivot as futures stay tilted to shorts Blockchain News",
-   "published": 1797146040,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797147067,
-   "id": "90004a0cfc8f42c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d62328554ab89122": {
-   "title": "Chainlink Trades at $7.25 as Binance Positioning Skews Long - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQV0RDMVZsMnRWeUd3MUplM0NsOFlFbmtScFkzMHVVbkdlUC1DYnlsUUxuWW82VmVlTUZsaFc1SDA4Rms4SGVoanE3eHgyajdZVVpDanVnUmxQQQ?oc=5",
-   "summary": "Chainlink Trades at $7.25 as Binance Positioning Skews Long www.tokenpost.com",
-   "published": 1797146247,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797147067,
-   "id": "d62328554ab89122",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "da349d8ea96852d8": {
    "title": "JPMorgan Ranks Nvidia 1st of 4,826 Stocks; Microsoft Up 17% - FourWeekMBA",
@@ -212,43 +117,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "681d91119c3394c6": {
-   "title": "Shiba Inu (SHIB) Price Prediction: Holding near $0.00000323 while December outlook stays split between weak volume and a low-probability rebound - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlFhOHU3OUhhVElCZVk1R1I3NktkOC02WUl4OE00RW41dENENW9yLXdubHFmcVE4MVhuRElsdWVTRXhlMUVZYkNBV052Tk9fRHhXTmFzcW90QkZ2THZ2T1ExbWFaZ2gxU2ZvbGkwSWNJcTBPUGZPMVJxMmtJa05tVjRZLTM4eTJZZllzZzIyT2tJZVN5Mk90Wngxa0pvRm40TWswMXItWWc?oc=5",
-   "summary": "Shiba Inu (SHIB) Price Prediction: Holding near $0.00000323 while December outlook stays split between weak volume and a low-probability rebound blockchain.news",
-   "published": 1797146322,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797148258,
-   "id": "681d91119c3394c6",
-   "score": 0.291,
-   "words": [
-    "rebound",
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b0f061584e02bd2": {
-   "title": "Analysis: Fed signals tougher 2027 for borrowers, deals - Retail Customer Experience",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkVZQ3huc0xBcEJVVlE2dkdrdlhTVlNUR1JqRjR4cFNGZzRLVEVVQkx6ZXE0dHNCUzk1LUhVc2dGbE15WHZ6MHF4NWowLUhGQkdqdm40dFNpcU12UG8xMnltT2pab0FSbjJCVHpNV1ZEcjVwMnpOeEM2aUlaV1V5ODNkMUdVa0hhSG0yT0tEemMza0RCc0lTRTdPbmk2aUJydml1TFM2NA?oc=5",
-   "summary": "Analysis: Fed signals tougher 2027 for borrowers, deals Retail Customer Experience",
-   "published": 1797146394,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797148258,
-   "id": "0b0f061584e02bd2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0e4e475d4f849799": {
    "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
@@ -954,23 +822,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c5db375ebdcff35c": {
-   "title": "Sui Price Prediction: $0.59 holds the line as resistance, low-volume bounce and heavy sell pressure clash - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1RxUC1ra3ViQlBMdExqVnYxZnMycTE2cWtHNTM5Z190bng0dEg5azQ2RXltRVlTeVhHNUE1eDNLcUtBbzMwRnhZTmY4Y2ctbllySXM1T3ZJS2gxS2xBblFESEpWdTZ3N1BaX0x5bzZ0NlhiSmxidExKRVFnOVVfVUN2LW02aW90TnN4eVdwZGlmR2pZZmc?oc=5",
-   "summary": "Sui Price Prediction: $0.59 holds the line as resistance, low-volume bounce and heavy sell pressure clash Blockchain News",
-   "published": 1797145980,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797153663,
-   "id": "c5db375ebdcff35c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -24606,7 +24457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7f4e5832ab7fa11f": {
    "title": "Interview: Circle CEO sees room for Kenyan shilling stablecoins - TechTrendsKE",
@@ -24843,7 +24694,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "500cd6e79026fad4": {
    "title": "ETH price range on Dec 14, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -25405,7 +25256,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9ed860a594af1d4d": {
    "title": "South Korea to Launch Three Free Public AI Assistants",
@@ -27541,7 +27392,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "482a69ad1e07a06b": {
    "title": "Lido temporarily suspends direct staking on four Ethereum layer-2 networks as mainnet remains unaffected - Crypto News",
@@ -30575,7 +30426,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "99af78966517e6bd": {
    "title": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster - Chicago Tribune",
@@ -54480,7 +54331,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6b4111d1d7515f72": {
    "title": "1 FEELESS to SOL - Feeless Coin to Solana Live Exchange Rate - Bleap",
@@ -56487,7 +56338,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "00145f4d3cb003ed": {
    "title": "Ethereum ETH - Blockworks",
@@ -59800,7 +59651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aa32b11886692810": {
    "title": "Bitcoin Price Recovery: Is 12 Days Enough After a 30% Crash?",
@@ -61616,7 +61467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ccbb04aceb9cd48c": {
    "title": "1 DRIP to ETH - Drip to Ethereum Live Exchange Rate - Bleap",
@@ -61961,7 +61812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bcbea0663fe1623b": {
    "title": "1 ETH to FEELESS - Ethereum to Feeless Coin Live Exchange Rate - Bleap",
@@ -62018,7 +61869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b56d4edd78beb8f4": {
    "title": "Cryptocurrencies Price Prediction: Bitcoin, Ripple & Stellar – Asian Wrap 15 December - FXStreet",
@@ -62110,6 +61961,201 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1d30560adc9976da": {
+   "title": "Bitcoin Falls Below $44,000 Amid Dollar Strength - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLX3dPeElFeU9PM2FpT19zRGpYcjNoa09LYkxNUk1ZRjJjYWFxeE1nXzVZUXotSF84SHpKd0JhNW9UaUxUWjFoUjEyeGpRVmJkeGV4bU5rem5JOGxZalY2UHFZSkk5c1R0eXhZT2N3Mk45Q0RmSDJaUkl3?oc=5",
+   "summary": "Bitcoin Falls Below $44,000 Amid Dollar Strength ForkLog",
+   "published": 1797318148,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "1d30560adc9976da",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9563f17b2d5f1836": {
+   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaV9PcFdmQURhTnJkU0pJU2FMdTZKRUZRQllGVWQtWFR4aGQ4bHYwcjF5b0RWemJjaDQzTV9SZkhtWUFBdmNCc2l5bUxwQzYtV1EtaXpza0ZnMVRzdFphVTV6R1NqNlprV29ndDZvb2dtZ0didEVYMzJJQTBJemtoWmNRb3ZhdGNfVjc0MnlZRUx3NWtJLXktbHM2NUVPNXZsbUtub2h5RC12YXY0aFRyV1pNRUE2WXBPSm9QWEx1V1dNVkxnM3lRZlJaeWlYVU0?oc=5",
+   "summary": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security TradingView",
+   "published": 1797313080,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "9563f17b2d5f1836",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "67a5ac98bec0b834": {
+   "title": "Why Ethereum is plunging despite BitMine's relentless buying spree - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdFRHVEZ1N0MzR2tZUXpqTmcyN2NQcFN6TDVqUTFEZ2thMmdHcjR3WUVSZEgtdGc2bExXY09WOW02ZkplSEJjVmlXSHBmQVdRZkdvb2VFS05ubDhNeHFOUmplZVJtaERrdlFhd3Z5X3NtMW1WdUhZWVRiNVkyWnB0UzZQT25uMUVraGNXd2JWSkcyX3NfNGg3bjZUQmpFVFpudFY3WW05QQ?oc=5",
+   "summary": "Why Ethereum is plunging despite BitMine's relentless buying spree Invezz",
+   "published": 1797319235,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "67a5ac98bec0b834",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5dd5f5385547f4d3": {
+   "title": "Ripple Veteran Offers Hilarious Take on Satoshi's Identity - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWRfSXl2VTRFczh3VlROUmpuMkwyTXBFTU0zZlM0dnFoeE45eWpQR0lLc2oxeDBXUkluWW1WVjdXd0JkUDBLMlJyVlp5cTl2SEplVGZyV2pyN1dVSEdPQ1pGS3dOeEpQQklWS19mcTVpQW9JZTFST1M2SkhMY1o1ckl6UmZRdE9IajEwanU2aEstUXZ6V1RUeXlrRC1OdFVNR2c1elpuZzdsUllXY1F0QXhQY3VQVFU?oc=5",
+   "summary": "Ripple Veteran Offers Hilarious Take on Satoshi's Identity TradingView",
+   "published": 1797312420,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "5dd5f5385547f4d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f33158c0275a0e8": {
+   "title": "1 XRP to HAMX - Ripple to Cupsey Hunter Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83QWVXQXRCSjBnQkpsdTFrMXB4cFo3bEgtMjl5N0RSRGlJMXExOTNGZ2lsYUU3NnZGUDNZTEZvUVJoeDBUejhmSXZoZ3p3aE52US02b1cza2k1ODVEZHF3VXlHWEJja2s?oc=5",
+   "summary": "1 XRP to HAMX - Ripple to Cupsey Hunter Live Exchange Rate Bleap",
+   "published": 1797317123,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "4f33158c0275a0e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4a2283275d2e98ee": {
+   "title": "Dogecoin Tests $0.04 Support as Futures Open Interest Rises 5.67% - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwWFRxaDBzWlV5TXZ4TjIwanVyOUVoU0l3UERaSm5fRDZfeE9GbzI2SndTLVRQRVNudFFlQVlfZEtvZnV4ZWQtd19lQXdjLVhFLUdybG5DdGMzZw?oc=5",
+   "summary": "Dogecoin Tests $0.04 Support as Futures Open Interest Rises 5.67% www.tokenpost.com",
+   "published": 1797318819,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "4a2283275d2e98ee",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32f04e1ed1517572": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.04 tests lower-band support as futures positioning builds despite spot weakness - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSXctUjQ0ZVZzcjh1VC1hRFBpMVpodEhUQ0hhaGpMOXRReVB1Q3F6ZkxUMldpV1AzYU5aanhZamtxUF8teUJ1WXExR081V1plNFJDWVI3WkhMUHN2WmdkTTRrOEV6V3dIcXdQNVlKZGs5Y1dTSHVGN0FOOWU5Q3RnM0t2S1ItTl9jYU9tNURPVGdPMXE2WkE?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.04 tests lower-band support as futures positioning builds despite spot weakness blockchain.news",
+   "published": 1797318480,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "32f04e1ed1517572",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f62f828f91dc98cb": {
+   "title": "Kraken Onchain Borrow Opens USDC Loans Backed by BTC - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZkFnWXVUTFQ4ODJSMGVPMWQyMFE1aS1mUVVZQURXSm9IZ3JaZVBUakFucjljZjYySVA2TUdjNERnTFpua2txZ01kTHJ0WTNiVTdjckhHbFBuYkZ3MzlFcnpxMHFMTkJYXzNjZ291V2IwU2RWZi1XY0tWNFBseVpvMm43Yk9CR3hER3ZhdQ?oc=5",
+   "summary": "Kraken Onchain Borrow Opens USDC Loans Backed by BTC CoinGabbar",
+   "published": 1797318600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797319260,
+   "id": "f62f828f91dc98cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cad638dedf4a059c": {
+   "title": "NVDA: Nvidia Stock Sinks to 18-Month Low as AI Financing Fears Deepen $2.8 Trillion Selloff - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTN2M3BWbUNKU3JWQkZHRzFzNUpNRDAtYlFuSTA2U2FmbGIzU3hHdzhOVm1feTB0cExESkw1Tm9LMXM1RFNrSG9QT20xUF9vX1lwLTdRZy00d1NpRGRNSnY0Z04tRkY5UDlrOXlPM2s5VE9vTzcxNE1wUms2MVExd3h2UFhsMURUVFN0ZFJjYVRmSTRoTllfVEg3djkweHdZNEQzeUVhQmRUUGthb2xFSTZ0MURSdVNLSDk0UUlFZkFQeWxWdEMtTXNmX1BCVmxFZ0E2VTdpU1hxWHFKWTB4eWpNaTZ4dw?oc=5",
+   "summary": "NVDA: Nvidia Stock Sinks to 18-Month Low as AI Financing Fears Deepen $2.8 Trillion Selloff TradingView",
+   "published": 1797317820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797319260,
+   "id": "cad638dedf4a059c",
+   "score": -0.966,
+   "words": [
+    "selloff",
+    "sinks"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92c944bcce089ec0": {
+   "title": "Fed set to turn down the heat - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVXhGZFdWWDZYcC13VXF1ZzljLXVNb1U1VHpJUzRGRTdSQXJMeF9Cb0R0VllPbVJYamZEZXpLVXlTQktRdi1xY1FIaTFxcERaMmhBT2hielktYmlRQ2lXRHVZbGhTN1pCdkV3d1dnTFpXNG11S0NmelE1V0RTb2hQNmktTXJxYllIR2Y2dDFIWjNrNzNkNlhsMHF0STRiZ0s3UW55MGx1NWVpRHhlMVQ2UUFyOXVjMVltZ1E?oc=5",
+   "summary": "Fed set to turn down the heat The Globe and Mail",
+   "published": 1797313877,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797319260,
+   "id": "92c944bcce089ec0",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
