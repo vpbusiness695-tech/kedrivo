@@ -1,43 +1,5 @@
 {
  "articles": {
-  "79f57cd39fd5703d": {
-   "title": "Barkin Highlights Inflation; Goolsbee Favours Rate Hike | 12 Dec 2026 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbW5GMVZRMXZZMXlSV181ZkstMTZtNl9xNFNOMlY0VWhWeEdZYjhMMzNocHFFejRTTUROZ2s0VjYxaUtvUFQ5U0hrc2ZmekNOVVVOSzFmaUxpd0x6V3U3bVlXYzY3Q3cyQURXWUlFMlQzNDlBQWJDMDVkNWdXalZvSw?oc=5",
-   "summary": "Barkin Highlights Inflation; Goolsbee Favours Rate Hike | 12 Dec 2026 www.tmgm.com",
-   "published": 1797150487,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797150671,
-   "id": "79f57cd39fd5703d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "6a4e888f82f27f48": {
-   "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
-   "link": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
-   "summary": "In November 2026, Luxor's ASIC hardware desk told CryptoSlate it completed a US bulk sale of 10,000 used Bitmain Antminer S19j Pro machines at roughly $38 apiece. Every Bitcoin mining rig is a purpose-built computer designed to run cryptographic lottery guesses competing for block rewards, where speed ratings count trillions of guesses per second, a… Read the full story on CryptoSlate Understand t",
-   "published": 1797150656,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797151257,
-   "id": "6a4e888f82f27f48",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f70683ba36189ddd": {
    "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHdleEF5V18wa1dMY1dBdkd3QlRyUkZxRGZhcWI4OUgteDNMWVdiWkxNRVVQdlhiUGMyQ0ZNUkU1VWN3NHd6VmlsckpEX0Fsbm1kc3YxRnY5VzhsRlBGZklSSVlUbnNUZG5TUy04TjNYWjNsX3lYMjh1ekN1V054VDhuY0xVNk1MVXA1c2xERHBXOUl1NFZxalJWdi1CTVpHb2NPMw?oc=5",
@@ -115,23 +77,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7f5a35558987cdab": {
-   "title": "Pump Fun App Referral Code \"get10\" – Beginner's Guide to Creating an Account and Getting Started - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcFVBMzk3ei1OOXp2enA3aDM4enVDblFVQTBOVzN0RVBYYUdnQUpzUXhBMlg3b0JRVld0eHR6NXBFcDgwc1B0ZEtaOGFNMFJZU1ZzOC1lUGdBWEt0c0RaV3Mxal9EMFJSYlp4ZkpLRVNTSlU5Zm9IbThEOHpvVUNXUnd6Mm40cUxyZml2UDd0bnlrS1ZiSmNYSUJmb2paSGtMcEJ6aw?oc=5",
-   "summary": "Pump Fun App Referral Code \"get10\" – Beginner's Guide to Creating an Account and Getting Started Steady",
-   "published": 1797150264,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797152483,
-   "id": "7f5a35558987cdab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a5c44577fa0288ab": {
    "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGlmVWo5VXZaQUZQOTgyaEhSNkNQdGZlamkzWVEyYkwydEFrdzBvcUQ2Ynp5dFlNNTZqek1NMW9ZRFZYVUJ1VDRaZ213eVRJWjNmTkVJOGgyZEEzYTNIbUg1MGVZN3R0UkNnNmloR2M2enU5bExBTVUxdDNjckttZjdCNjlfS0tzbWpBTTVKLXdNODROSHhwb3Jmell5SWpGS1BnQVZENWhReEZqM051TDZKQ3Z5ZjJ0NTljZDdBNmZNcVlJTFNCTi1UU09LeXBleTBvbU5aNkFVckQwU0N3bmF2ZnJzMDFETmdkV1Rn?oc=5",
@@ -148,97 +93,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "86c59c122a4b255a": {
-   "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
-   "summary": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks Yahoo Finance",
-   "published": 1797150650,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797152483,
-   "id": "86c59c122a4b255a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a47404bcac9b1159": {
-   "title": "2027 KOSPI Forecasts Fall Short of 10,000, With Bio, Robotics, Chips, Power Equipment in Focus - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12X001c1JFU0pSQkQ1a1E1SF81d1FtQ0JxNVludDVUaDY2d3ZEdmFpWU9uQUFsSFB3ckxjUklLVGtmam9XaUdtZEJpa3FvXzA?oc=5",
-   "summary": "2027 KOSPI Forecasts Fall Short of 10,000, With Bio, Robotics, Chips, Power Equipment in Focus 매일경제",
-   "published": 1797150426,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797152483,
-   "id": "a47404bcac9b1159",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6e2e8920e949fd4": {
-   "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIa1RqS0dsYUp6ZDJWeDdNUy1NVW01Rm5oTDZ5ZEJuRk0yRmtFeGpIckZma3ZVZ1JGbF84MzYzREhUZUwyaEtYRlBnSDBkUjNiUUFYMGpaZHh0ZE8wMEsyaFFJN254NlJKUDhiNDNoaw?oc=5",
-   "summary": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price CryptoSlate",
-   "published": 1797150656,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797153057,
-   "id": "e6e2e8920e949fd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1990791d92d5fe7c": {
-   "title": "Investors Moved over $30 Billion in Bitcoin from Addresses Vulnerable to Quantum Attacks — Chainalysis - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNblVDaW42UWJtRTg3S0EwSzdVMk0xX25ISzNqcEpHQ3lGZmY4MjA3cDkxOG9PRWVzTzdYeU9iMUNkZURnSXF2R1hXS2dRQ3dHckZ0VVlwZk9oSEFKdDBIcDYtbWdSVE82QnJYcjlSLWRDYXA0MFpOMlo5TFdtbXRtdExianBibjFtX0w1bXNoWm15U1VEaGlkeTM5bkFXUy1Gc0FlVWRQeHpXQ0h5QThJdG1zQkhmWElvaVhGLUg0UF9tcE0?oc=5",
-   "summary": "Investors Moved over $30 Billion in Bitcoin from Addresses Vulnerable to Quantum Attacks — Chainalysis Incrypted",
-   "published": 1797150434,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797153057,
-   "id": "1990791d92d5fe7c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b36ce6b73d050fa": {
-   "title": "Pump Fun App Referral Code \"FLAT100\" – How to Buy, Sell, and Swap… - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjBUbGM0YThaejZ5UmQ3TkpvN0F2aHotSTVvdjhCdWF5TEtOVU5tdnJFLW02akNIVUE0ZElvVXU5ay10YTdzWjNJb1RkMjdyRkg0WTNDTHU2aURvcmo1c29TNmVUS1FfRUFtUnY2dnpaeEdwNVk1YW4xQ1RxdFhod0JPdVd2N2JPLVh0bXg5TGkyY28zOXYteXVwdU94OW1hazhnZA?oc=5",
-   "summary": "Pump Fun App Referral Code \"FLAT100\" – How to Buy, Sell, and Swap… Steady",
-   "published": 1797150264,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797153057,
-   "id": "8b36ce6b73d050fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b49161ff855e6798": {
    "title": "Solana DeFi Protocol Hylo Suffers $9.86 Million Hack, Offers Attacker 10% Bounty - bloomingbit",
@@ -260,23 +114,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "09e1b7787cf1ef9d": {
-   "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcUtYZmNpMTdaZ2V5QVRmRXloRFFCT2gwT1U3SzMxaG5RamV5WXBYSHlLdWR4NTZjcl84aUxUQnQyWjU0dkZyQWJXRzdOZWN4Ujh5WkVqbHdlU2RTLXQ1V1RDandPenhTbzBfZUlrbTViZTFkbk1ZaU13VWc4N01fYmRaR3d4SnJfaHMzSlA2UG1EbVMyaTdlcFZxQ1BQeklTb3RfLWc5b2k5VWJlYXRybC1NSGUyUkVJbFhUWVFfdXpNWnJzbmMycVJoOXBycGFTZFZjQkpEcWYtWEoxQ0Q5aTFEcHBENTNI?oc=5",
-   "summary": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks TradingView",
-   "published": 1797150650,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797153057,
-   "id": "09e1b7787cf1ef9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8980e3f057f5a435": {
    "title": "Traders react to the Fed rate announcement on the floor of the NYSE in New York - The Daily News | Texas' Oldest Newspaper",
@@ -587,23 +424,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "fbd37e0ec52a7756": {
-   "title": "Pump Fun App Referral Code \"CUT100\" – How to Connect Your Wallet and Exchange Crypto Tokens - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE9RSXlQdERJcEVZZmZReWlNdGp5NmhDcWhaYjIzVXZBS2FZcWoyTnVkUm5IUWtoZzZ6ZGNzbFBrSG5RR2xwZnVaUTM5UkdWY29kQ3hUcUs3R0YycXlEY21tWER4UWFmOFJyT2ktNDd4UlF4MjIwOTVtU2dWaFBPd1VkYklIZWVyNVVDTXYzaTR2U0lfTXY4ZmFHaEJZLWw3VWpLWg?oc=5",
-   "summary": "Pump Fun App Referral Code \"CUT100\" – How to Connect Your Wallet and Exchange Crypto Tokens Steady",
-   "published": 1797150265,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797155458,
-   "id": "fbd37e0ec52a7756",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "520cd7cf69201c4c": {
    "title": "Cardano Treasury Holds 1.44B ADA as Hoskinson Vows Disclosure - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHdKWlRjelhXbG95aW52QVJZbUJFZzdiSC1xQzd4Nmx4V0hGWkxnWGJ6bUg3Y3U4WmJ0ZGx3UW52eENHYUZSeUt4UXpVRGpFdVNsQWhwUmQ0SXoxOGVNdlVFVXNYVTViM3lSNXJMNjR0anYxYmV6eU9iNmV4WjE1SGxUek9xR2ZRYmluOVBkQVdpUQ?oc=5",
@@ -623,23 +443,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "090135f3a911ff61": {
-   "title": "(DNK9B.NX) interactive stock chart - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yb2hXU0J4djRhN3dZNi1DaFJYaU9FRlNmSk9fZzJ0elpSU2xSaU11Y1AxUnViOXV0VFJ6Sm00ZGtGd3JsZXNZVExMN0JFczJyRGhZYjAwOVc0SlZicVU4?oc=5",
-   "summary": "(DNK9B.NX) interactive stock chart Yahoo Finance Australia",
-   "published": 1797150427,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797156084,
-   "id": "090135f3a911ff61",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "efa1380e77d60369": {
    "title": "ETH price range on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVFJIVnByNXJ2ZUpRMW0zMWFPc1dmeHNRTmtzbF80aHJyQUJDTUJLa2tOTkZFaTJsM0ZaaWU2LWhfakJGNUd5TWs1ZElYSjdSbTRkcU1FRGo4YTNsbHBaOGVfUzNWZ2labjBxZGszc01iaTJ5T2NzY2VRbEc5aXNHOEJCbURzZHNYWlVSRGtKLUNGSjhhU1A2dkZzYVZTaXpvLWE1cnp6RlBGSlRoZ1hsQVZhaldBZw?oc=5",
@@ -658,23 +461,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "c7ebd3c6294de373": {
-   "title": "Pump Fun App Referral Code \"join100\" – How to Explore the Platform and Start Trading Tokens - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbks3YXl5YzlFTjlHaU9GemJNMjc0YlRkNlhibFExUXpaYk5ZZmx4Ym5xNFY0MUlmNHBjNGZTSm15SHdUTDZCaVA1blRsOG9NZXpTeTRFOGpyb1A5dHpVc1dlZm0wQm4wdEZobU5TR0FoUTVZbWF2WDl2VWsyVzE1eWs3djg2SVF0S195U3h1c2ZYN2ZGZnd2UnFhdEl4QTBmZHNPVA?oc=5",
-   "summary": "Pump Fun App Referral Code \"join100\" – How to Explore the Platform and Start Trading Tokens Steady",
-   "published": 1797150264,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797156660,
-   "id": "c7ebd3c6294de373",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "213a7a246c16f728": {
    "title": "BlackRock’s first blockchain study found Solana... - Pluang",
@@ -4213,23 +3999,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 4
-  },
-  "8ee69c621dd6d9a9": {
-   "title": "Upcoming Crypto Listings: Which 10 Projects Could Still List by 2027? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDlzTGtwSERkOEx0aXBVX2lpd29YNkItUWIybkJEWFVqSHJwYjZzN1YwSFdsNTJOcUVQOEFVdDdUTkNkeXhHVXYydUZOaWltNHFhU0ZkenlYcE9uU0Jha1RDY2VwM1RRMUFCaUpWSGozMHlGNlE0Z2lEX0xCMnBfSVNqZmpNZw?oc=5",
-   "summary": "Upcoming Crypto Listings: Which 10 Projects Could Still List by 2027? CoinGabbar",
-   "published": 1797150600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797171654,
-   "id": "8ee69c621dd6d9a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "14774d4fda265dfc": {
    "title": "Russia’s $10B Tether network highlights stablecoin regulatory risks (BTC-USD) - Seeking Alpha",
@@ -26300,7 +26069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ab916d5c252b017e": {
    "title": "Bitcoin's Green Candle Is a Mirage: Volume Collapse and Quantum Migration Tell the Real Story - Blockhead",
@@ -53812,7 +53581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e0901a00698a9cef": {
    "title": "1 MOCHIMARU to XRP - もちまる to Ripple Live Exchange Rate - Bleap",
@@ -62408,6 +62177,85 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3a6d70c5401032c": {
+   "title": "Bitcoin falls to $44K on stronger dollar, outflows, encryption woes - Daily Sabah",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVlMMzNYUVBIVmdVcGh6UG1Sa2JsOE5LVnlpcTNBNWFYbmN5UXBRbjFfT3dKNFpMbFJVVC1Lam1RZjZpbGluWG9fam5sdFBqd1pvMDZHZkJRcTZBeUotVlpxakNsd1E0eWppTV8zdzRNQU43aG80TUdzUnhPbE1tcUozNnBTUXZTQ0N3clA0RVpBeU0wRGlpbHBhWWZsSEpTYkRHZlpIc2M?oc=5",
+   "summary": "Bitcoin falls to $44K on stronger dollar, outflows, encryption woes Daily Sabah",
+   "published": 1797321840,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797323476,
+   "id": "b3a6d70c5401032c",
+   "score": -0.905,
+   "words": [
+    "falls",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba2fa3ceed27aba7": {
+   "title": "Bitcoin price outlook for 2027, Where is BTC headed? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IRmJ3RHJ5VEVvX2Z1OEdQWWpBcjRhcnF6U0NVV2ttMXd5UGhOc3FyWDVKb05Nd3czaFFGbWMtVUVBWGY3a2NEcUg2RF9VbTBNRGNKNS1uQm40NEhUZnVLaEg4V3gyM29rWnBHRW5PYVd6a1loaDdIcWdBVQ?oc=5",
+   "summary": "Bitcoin price outlook for 2027, Where is BTC headed? Crypto News",
+   "published": 1797322996,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797323476,
+   "id": "ba2fa3ceed27aba7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a13ef2187d9382b7": {
+   "title": "Bitcoin : Mike McGlone Warns Of A Broader Bear Market - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSllnd0I5NFhtdnpnUmdwUkY1NW9IVU9aUEZIWTdMeGo1V1JCRkxua0Q2V1NHTkpPUGlUOTBZYVBXc1oxZ0xQaHNFOXFrZGJVT2g1QlI0cElBTklhbDkxZEFpX1YtNmIwY2ZKTEVHeU1wNTBGYkdtYWNoRHZsbXdDR2xWQkZpZm43MHBr?oc=5",
+   "summary": "Bitcoin : Mike McGlone Warns Of A Broader Bear Market Cointribune",
+   "published": 1797321900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797323476,
+   "id": "a13ef2187d9382b7",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "651ded0dec17a408": {
+   "title": "DOJ filings: Akira ransomware is Conti with new names - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nNWVsQ09YMEVtMDBlRnRsN3hXY1Rmdms1eXhaaDFDaTI1NGo0SDFLanhsdXVMdXpiR01BUlVydGEwajRsSVpPSExXeW5oaVk3dlZ6cUZHRzhaOXluRDZrSGFESGdHNWw1UGFQNk5qZnlBQzZ2aU9aUWdoVmw?oc=5",
+   "summary": "DOJ filings: Akira ransomware is Conti with new names Cryptonews",
+   "published": 1797322060,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797323476,
+   "id": "651ded0dec17a408",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

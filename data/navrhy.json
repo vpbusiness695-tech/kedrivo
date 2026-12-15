@@ -24147,11 +24147,11 @@
   "230": {
    "coin": "SOL",
    "direction": "short",
-   "quality": 91,
+   "quality": 90,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 31.4,
-    "RSI": 10.0,
+    "RSI": 9.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -24172,12 +24172,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment SOL −0,37 (20 zpráv za 24 h)",
-    "trend: cena 55,05 $ pod 50h průměrem 56,49 $ (−2,55 %)",
-    "RSI 14: 39",
-    "ATR 14 h: 0,4343 $ (0,79 %)",
-    "riziko trhu: 🟡 Střední (46/100)"
+    "trend: cena 54,93 $ pod 50h průměrem 56,43 $ (−2,66 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,4420 $ (0,80 %)",
+    "riziko trhu: 🟡 Střední (45/100)"
    ],
-   "reason_short": "„CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefi“; sentiment SOL −0,37 (20 zpráv za 24 h); trend: cena 55,05 $ pod 50h průměrem 56,49 $; RSI 14: 39",
+   "reason_short": "„CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefi“; sentiment SOL −0,37 (20 zpráv za 24 h); trend: cena 54,93 $ pod 50h průměrem 56,43 $; RSI 14: 37",
    "news": [
     {
      "title": "CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefing",
@@ -24196,7 +24196,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 55,81 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,61 $.",
    "ts": 1797310900,
-   "valid_until": 1797330052,
+   "valid_until": 1797330676,
    "paper": true,
    "trend_ok": true,
    "sma50": 56.609246000000006,
@@ -24244,7 +24244,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1457.47
+    "notional_after": 1432.11
    },
    "id": "230",
    "status": "novy",
@@ -24252,7 +24252,7 @@
    "messages": [
     3843
    ],
-   "checked_ts": 1797322852,
+   "checked_ts": 1797323476,
    "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>55,49 $</b>\nStop-loss: <b>56,14 $</b> (1,5 × ATR)\nCíl 1: <b>54,51 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>54,19 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 26,47510 SOL ≈ 1 469,10 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhQV3ZXMHM5VDI0bTlzRGRDY2x0VmVRRTRKYTllZEJfc3g3LUlCZVRLcXlfVHg4Q181NTBIWmVCWXhTcXBMdkVPcE9jUmNUcjkzVUxPVWI5bXVuNXQ5VnhwSkVjNnlOal8waWtteHdLV1p6SmtsQmNzVWdfZDF5SVcyNnRUT1hMTE13NXpUOHhENXcxcFI3aXlOTnVRa1ZyVnc?oc=5\">XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato</a> (Google News: solana, −0,72, 2× zdroje)\n📰 <a href=\"https://thedefiant.io/news/hacks/omnipair-halts-new-borrows-after-suspected-v1-exploit\">Omnipair Halts New Borrows After Suspected V1 Exploit</a> (The Defiant, −0,96)\n• sentiment SOL −0,21 (17 zpráv za 24 h)\n• trend: cena 55,49 $ pod 50h průměrem 56,83 $ (−2,36 %)\n• RSI 14: 40\n• ATR 14 h: 0,4339 $ (0,78 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 56,14 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,83 $.\n⏳ Platí do 08:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (SOL short): 5×, úspěšnost 20 %, průměr −0,47R\n🥈 Druhý nejlepší: ADA short se skóre 78\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797318664
   },
@@ -24486,11 +24486,11 @@
   "233": {
    "coin": "ADA",
    "direction": "short",
-   "quality": 92,
+   "quality": 91,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 35.0,
-    "RSI": 6.9,
+    "RSI": 6.4,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -24511,12 +24511,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ADA −0,54 (11 zpráv za 24 h)",
-    "trend: cena 0,1175 $ pod 50h průměrem 0,1207 $ (−2,63 %)",
+    "trend: cena 0,1174 $ pod 50h průměrem 0,1207 $ (−2,66 %)",
     "RSI 14: 35",
-    "ATR 14 h: 0,0007 $ (0,62 %)",
-    "riziko trhu: 🟡 Střední (46/100)"
+    "ATR 14 h: 0,0007 $ (0,63 %)",
+    "riziko trhu: 🟡 Střední (45/100)"
    ],
-   "reason_short": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,54 (11 zpráv za 24 h); trend: cena 0,1175 $ pod 50h průměrem 0,1207 $; RSI 14: 35",
+   "reason_short": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,54 (11 zpráv za 24 h); trend: cena 0,1174 $ pod 50h průměrem 0,1207 $; RSI 14: 35",
    "news": [
     {
      "title": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni",
@@ -24535,7 +24535,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1184 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1210 $.",
    "ts": 1797318664,
-   "valid_until": 1797330052,
+   "valid_until": 1797330676,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.12100004,
@@ -24583,7 +24583,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1811.61
+    "notional_after": 1772.35
    },
    "id": "233",
    "status": "novy",
@@ -24591,7 +24591,7 @@
    "messages": [
     3873
    ],
-   "checked_ts": 1797322852,
+   "checked_ts": 1797323476,
    "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>92</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>0,1176 $</b>\nStop-loss: <b>0,1187 $</b> (1,5 × ATR)\nCíl 1: <b>0,1159 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1153 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 14 619,70457 ADA ≈ 1 719,15 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9JRlRDWDNIWUlKQnYwdHVfYTdsMnE5eTVZQTJCcGxLbFU2ZVFGbHBOWHpmU1J4RThTbGpkR1NpdHRVNHgydGFUc1dWdzEybDNPaFhUZVE3Wm5fbmkzUXRCS09qcjVYMzk4SV9iUUptdGN6QQ?oc=5\">Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni</a> (Google News: cardano, −0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5\">Will Ripple, Cardano, and Solana extend their crash? - FXStreet</a> (Google News: solana, −0,93)\n• sentiment ADA −0,53 (9 zpráv za 24 h)\n• trend: cena 0,1176 $ pod 50h průměrem 0,1210 $ (−2,82 %)\n• RSI 14: 36\n• ATR 14 h: 0,0008 $ (0,65 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1187 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1210 $.\n⏳ Platí do 10:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 50×, úspěšnost 48 %, průměr +0,15R\n🥈 Druhý nejlepší: SOL short se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "234": {
@@ -24968,7 +24968,7 @@
     "trend: cena 6,790 $ pod 50h průměrem 7,044 $ (−3,61 %)",
     "RSI 14: 35",
     "ATR 14 h: 0,0571 $ (0,84 %)",
-    "riziko trhu: 🟡 Střední (46/100)"
+    "riziko trhu: 🟡 Střední (45/100)"
    ],
    "reason_short": "„Chainlink drops amid renewed selling pressure and weak upside attempts - Traders Union“; sentiment LINK −0,28 (7 zpráv za 24 h); trend: cena 6,790 $ pod 50h průměrem 7,044 $; RSI 14: 35",
    "news": [
@@ -24989,7 +24989,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 6,888 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,065 $.",
    "ts": 1797320469,
-   "valid_until": 1797330052,
+   "valid_until": 1797330676,
    "paper": true,
    "trend_ok": true,
    "sma50": 7.0645056,
@@ -25045,7 +25045,7 @@
    "messages": [
     3887
    ],
-   "checked_ts": 1797322852,
+   "checked_ts": 1797323476,
    "text": "🎯 <b>Nový návrh: LINK SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 16\n\nVstup: <b>6,800 $</b>\nStop-loss: <b>6,885 $</b> (1,5 × ATR)\nCíl 1: <b>6,673 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>6,631 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 40/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 205,04313 LINK ≈ 1 394,29 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhiMi1ZclNCUERVUHhfeFdTTGxCdTdheHBuelEzTll3M1lnRUM4a3JGamVFMkRHcC1US2ZUYVl3RVFqT0ZHYWRIb2JGUnRMOVVXMFZMNFdKOF9HUEtMbjkxYnJ6TjFRdEpfMVpWLURNS19xVWFYYTBYamhRSXdteDN1allpQVYyeXdsZkhYZmJ3VlhESWx1b2szTnlNMGFwazhR?oc=5\">Chainlink drops amid renewed selling pressure and weak upside attempts - Traders Union</a> (Google News: chainlink, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yTW5yRWxjM25raHh1ODRZU2puRXkyMERaSzJqdjhfSzZzWFNtQlVEMHVmUVpOWmh0WmRqN2djTzQtcnktcGFxSnJhQWltd2xwUGRjQmtvMDNrdw?oc=5\">Chainlink (LINK) Trades at $6.82 as Oversold Signals Meet Weak Structure - www.tokenpost.com</a> (Google News: chainlink, −0,42)\n• sentiment LINK −0,28 (7 zpráv za 24 h)\n• trend: cena 6,800 $ pod 50h průměrem 7,054 $ (−3,60 %)\n• RSI 14: 36\n• ATR 14 h: 0,0564 $ (0,83 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 6,885 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,054 $.\n⏳ Platí do 11:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 50×, úspěšnost 48 %, průměr +0,15R\n🥈 Druhý nejlepší: SOL short se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "238": {
