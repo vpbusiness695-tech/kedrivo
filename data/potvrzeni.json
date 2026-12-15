@@ -167,6 +167,14 @@
    "until": 1797326460,
    "status": null,
    "trades": []
+  },
+  "DOGE-short": {
+   "coin": "DOGE",
+   "direction": "short",
+   "since": 1797325863,
+   "until": 1797333063,
+   "status": null,
+   "trades": []
   }
  }
 }
