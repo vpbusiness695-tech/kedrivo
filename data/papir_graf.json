@@ -1,6 +1,59 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 65,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 430.27,
+   "sl": 435.91610309499146,
+   "sl_initial": 435.91610309499146,
+   "tp1": 421.8008453575128,
+   "tp2": 418.97779381001703,
+   "tp": 418.97779381001703,
+   "qty": 3.3433862901768134,
+   "qty_open": 3.3433862901768134,
+   "risk_usd": 20.9,
+   "notional": 1438.56,
+   "entry_ts": 1797347459,
+   "checked": 1797347459,
+   "reason": "„Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST“; sentiment BNB +0,07 (4 zpráv za 24 h); trend: cena 430,27 $ pod 50h průměrem 434,49 $; RSI 14: 49",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.01,
+   "last_price": 430.27,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST",
+   "fees": 0.719279,
+   "slippage": 0.287712,
+   "funding": 0.0,
+   "funding_ts": 1797347459,
+   "trailing": false,
+   "atr": 3.7640687299943094,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    }
+   },
+   "base_risk_usd": 20.9
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -5034,14 +5087,14 @@
   ],
   [
    1797344462,
-   2090.43
+   2089.42
   ]
  ],
- "next_id": 65,
+ "next_id": 66,
  "streak_reset": 1797256260,
  "pause_until": 1797342660,
  "equity_last": [
-  1797346899,
-  2090.43
+  1797347459,
+  2089.42
  ]
 }
