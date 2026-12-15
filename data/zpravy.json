@@ -1,45 +1,5 @@
 {
  "articles": {
-  "eb6cd05a1d0fa035": {
-   "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmZJc1VOMHMxOS1NdFVKRTVxQXlkdGZNRW52WEhMMmNUbTBwSmlWQmFZV2FDOThSMzV0RVE5c3Z2c05zUGlTYXJhcWNFVzA3eGpNM2NWc2lUMWtlY19zMF8wNnBPbmRxZlVwSTNHNDNvTzZvaFhLVlMzOXFleFBUdGZsQ1lieW1IVUVET2N0U2tOOVNQWm9OYnJHdDViR1BLQ1BsaDd2ekY?oc=5",
-   "summary": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch CryptoPotato",
-   "published": 1797186300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797186679,
-   "id": "eb6cd05a1d0fa035",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "d4e6bea8c4548468": {
-   "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
-   "link": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
-   "summary": "The Dec. 9 merge enables BOLT 12 receiving in standard builds of the updated code, which has yet to appear in a published release. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797186658,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797187259,
-   "id": "d4e6bea8c4548468",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "87dd7d48d2da4536": {
    "title": "Bitcoin Cryptographer Urges secp256k1 Exit as Critics Demand Proof - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1paSjl6ZjVZajNRUVozcVVkb3M1T2I5X3R0a2FHQnFzOWU3SzF0bFR1ZEV5LVpKYzhGeU9TTF9mcXU0Z3BIaHYtdE1MM2NpMlRKX0wySE5LQ2VmVE55R3hNQWxiMDlJaElZUjQzcG5MUW00Z3pTejNLc2JsNUZRUEZmLVU2WUFOTjBiX0c0N3VzQk84SDVzMWI4QmFWX1NfTmFj?oc=5",
@@ -364,25 +324,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "abf671cf08e21aaf": {
-   "title": "US Federal Reserve raises interest rates by 0.25 percentage points - News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpncFBQcTB2WEdyWV9VMmNvWl9VYXU1TGRvR192c0YxTXdwSHlaWTduZ2JlSmwyVDZReVc4N1IwM0lUejRwcmhoRjdPQUpGd3J6NEhZTDExS2Itdk1pc3QxRC1OTmMxMkRpREZEY0ZkM1Q2OUVCRS1iY3RSR2plUEpXV0x2Qk9JM2NIRkRFNEpOT0MyLW5J?oc=5",
-   "summary": "US Federal Reserve raises interest rates by 0.25 percentage points News On AIR",
-   "published": 1797186315,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797190277,
-   "id": "abf671cf08e21aaf",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "5f1cde6e37e53d47": {
@@ -1097,25 +1038,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0cab17fe745eff4d": {
-   "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEh6UWpyRF9nalNFZ292YS1HOS1ZdXVXM1gxUy1YZ2pXT0pSV1BFLVA0ZjJIM0Y0cElqc2hrUTNCT2U2b1ZqUm1mVW9WaGlUQzNMUGRNVkxKZFFkRDJBSEVwcHo0Z1VPT0hqWURjWFZEMjZPUTJYUWl3d1dOSVl4VEp3dE9HdThFcTFHZlo2dmpyWFdQV3FTR05TZHVxVFV3dGJIUHlxUzVMYjhobk40?oc=5",
-   "summary": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout CryptoSlate",
-   "published": 1797186658,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797193870,
-   "id": "0cab17fe745eff4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "772b3753064549a9": {
    "title": "Alliance DAO Co-Founder Returns to Ethereum After Five Years With an $8,888 Price Target - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04WDRaUkVXbmwzSEpsb05HdG9yRlJ6VkxFQVdGWE56UzdSTkpOWWU4NTN5LXkzNV9IVjdrYkxqYjBmSjQzX1hISHRZVDRvWV9EcmdTVjNqRjZ2NG8yT1BMclI4WTAxZllTY3ozbXducDROcjNTN2c?oc=5",
@@ -1223,25 +1145,6 @@
    "coins": [
     "BTC",
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "be951563311e1e95": {
-   "title": "Cathie Wood Raises Concerns Over Bitcoin's AI Readiness - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMS1HeDA4Z3JBSlhFaXo2UGM2UkR3azY5LVppSWpCMDJhMFh0UGxKVjM0NWJwRXNtOEN0QXlUSDQySUpEbTRQY2NBb0dKN0Z0Zi1NaG56VEdKSGpHZkdMcWhPUDI4ZXoxRFUxUmg4Yjk1Uk5KVGRTZ0x1czFfMjZIYjFUY3FvUmlJOUdmZFp0Nm1GLUNVclhndDYwTUhTTzhUeFlyUUtieUl3VVVTYm5tOXh0WQ?oc=5",
-   "summary": "Cathie Wood Raises Concerns Over Bitcoin's AI Readiness TradingView",
-   "published": 1797186105,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797194461,
-   "id": "be951563311e1e95",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -1611,25 +1514,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "15dc32bb039f5234": {
-   "title": "Credit card debt more costly with rate hike - PressReader",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHdIRXdpVzl3MXVOSU9PRTl0ckpITkl6ZlVVZXliam1YZDgza3lKeEFIT3JxUVRNYV9YUjRwektSSW0yVUFZb2gyQ0NOeWQ3QzJDQm1KeVhMWjJnaGlHOVdFdmdpVld5OG9sWHVyV0FmcC0tTk5rSHJvd3pYb1lVQi13c1NvWFpM?oc=5",
-   "summary": "Credit card debt more costly with rate hike PressReader",
-   "published": 1797186179,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797196261,
-   "id": "15dc32bb039f5234",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "8c16141dacb3c51c": {
    "title": "Ethereum Institutional Opens Its First Global Office in Abu Dhabi - Hubbis",
@@ -19397,28 +19281,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f217d07ed26289a2": {
-   "title": "Bitcoin’s Latest Sharp Drop Surpassed FTX’s Crash Week: Only 3 Weeks Have Been Worse Since 2020 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTTFxaVVKNlBVLUNRRnJWQmVJOGEyalJ2blpRMDFVREg1ZFVWMWp1X0RXVEx0eGlwME5JN2wzdVRiWDZIbXNmVmo4WmtjZkJHV2RUZHZ1V0Rfd3ZPX2dfUGhHUjlsU0lRNWRUWUNYS1RYTHNZODNSdFZrc3hpMkRZcDM4dXlLbXJiZnF5NDhXSGJxcGJZYmlvT284bk92UnhuYlZzaUdFZWluWEIweWtCQ1dmdENXbTFhSWJfMms0SnZSbktPOWZoWnZSQQ?oc=5",
-   "summary": "Bitcoin’s Latest Sharp Drop Surpassed FTX’s Crash Week: Only 3 Weeks Have Been Worse Since 2020 Koin Bülteni",
-   "published": 1797186377,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797248456,
-   "id": "f217d07ed26289a2",
-   "score": -0.978,
-   "words": [
-    "crash",
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": true,
    "cluster_size": 1
   },
@@ -38369,7 +38231,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b3f14b08c69030d4": {
    "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 - The Globe and Mail",
@@ -42513,7 +42375,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "563e4e0549f143a7": {
    "title": "Solana News: Developers Target March 2027 for Quantum-Resistant Asset Security - Coinpaper",
@@ -48518,7 +48380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f8ed53a2276de39b": {
    "title": "ECB Plans Pontes Expansion as France Targets Anonymizing Crypto Tools - www.tokenpost.com",
@@ -56745,7 +56607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7116a08ee6a83cf7": {
    "title": "Senator Presses Ripple's Garlinghouse Over Donation to Trump's $400M Ballroom - Bitcoin News",
@@ -66448,7 +66310,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6730dfcc45ba4ee3": {
    "title": "Spacecoin Price Today | Live SPACE Price, Chart & Market Data - Binance",
@@ -67075,7 +66937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "55ebb11b6827e9c2": {
    "title": "Cardano price: Roadmap outlines 2027 post-quantum milestones - AD HOC NEWS",
@@ -67327,7 +67189,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3955d41b13088566": {
    "title": "Google Cloud Sets Dec. 15 Shutdown for Two Blockchain Node Services",
@@ -67743,7 +67605,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e1a023e23f2ed7cf": {
    "title": "Google’s Lyria 4 Edits Songs Without Starting Over",
@@ -67998,6 +67860,199 @@
    "id": "a4d71eb1b8da5272",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e46aa19cd5534df4": {
+   "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+   "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
+   "published": 1797358779,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797359484,
+   "id": "e46aa19cd5534df4",
+   "score": 0.149,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0bdfd7b755ed0f1f": {
+   "title": "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing",
+   "link": "https://cryptoslate.com/a-38000-bitcoin-price-could-leave-strives-common-shareholders-without-residual-asset-backing/",
+   "summary": "SATA closed at $67.94 on Dec. 14, about 32% below the minimum Strive can charge for new shares. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797358854,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797359484,
+   "id": "0bdfd7b755ed0f1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9a8b624de1995f2a": {
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "published": 1797355800,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797359484,
+   "id": "9a8b624de1995f2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e9e2b7f7e010f38": {
+   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3Z6OWo1amRWMFBsY1pMS2Njek9YdFFVZC0yMHFEdGR6NkUtTmZUdmZCSWt5NzYwM0xKdXJZZ0EwWU5KNlc1RDAteTVpeVg3VkJtSHN6NmN5Z0t5T1VVSDh6cHRMWC1Eemh1c29NX0xtNDFNNUpZYVMtTTlIbTE2UmxYX3N1T09UdDltZg?oc=5",
+   "summary": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying Decrypt",
+   "published": 1797358563,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797359484,
+   "id": "3e9e2b7f7e010f38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "27fb8fd029685599": {
+   "title": "US producer prices fall less than expected as Bitcoin slides to $44K - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRVQyN1dJcG9NbVkwaXNEWXFsSWdxVy1rZkNkcEczOHpPeDREZko4Q0Z6UGNQUmtnRzNlMHc5TUJKaGcxZWRlVm9iYTBVS0kyd3FteFFmVXlXbWd3RE11RXlueHhQNWJic2I0U3BmWGlaU3d6QmVhY3ZoVDVuT1ZFa054a2hxaVRvek9Nd2NSMGFKOFE2YUZ1TFdScWNCZTBMR1BoM3pkbUdoYjF0aWVzT0trbjEyNHY3SHgwTFcyVG5ET2hxVDZSeUI4TQ?oc=5",
+   "summary": "US producer prices fall less than expected as Bitcoin slides to $44K TradingView",
+   "published": 1797357812,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797359484,
+   "id": "27fb8fd029685599",
+   "score": -0.782,
+   "words": [
+    "fall",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cc7c271ad30cdc39": {
+   "title": "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1EtYV80ZEtrek9ieTBKRFRsVmtHc3dxY1VzLTFvUDZXbThuUG1JT3NWY3BBbWIxWmZocHNDU0tJa010bGNEdzJpX0d0R0tnclY2dDR4TXJhUUpiMUZEa215WlFtU0J6VXQtSXBFM0ZzSDdiamNPRFU4WUE4RjFnWVRwaTZRNENkNl84c3NRS2ppUU1YWDFKS2d4dDlZbFFNREtEQ0RydTRRd2daNzYyZDRIMzdYRXoy?oc=5",
+   "summary": "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing CryptoSlate",
+   "published": 1797358854,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797359484,
+   "id": "cc7c271ad30cdc39",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0362ea7a9c4a6ebd": {
+   "title": "XRP Price Forecast — XRP-USD ($0.7566) $0.83 Upside Target on Lending Launch and Record ETF Outflows - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmo5VTBQWXVKVldIX3ludHY4bWdEX3NsRGNQSEhRS0lab3AwbVp1Zl8ySTFhMUEwVWU5aGMyamhxUHJkZDFTUkhsR0M3X2YxeVNqbW8tVjQ1dFpDdGtIeGJmcVZTN2RTUURNQkdXMXE0RzNaMEZfTV95NnI4YWhlV3VVT2h1ZDRsREZ2YWY2N2x3VVRWVGdDN295cGV6WHQtVjBMRnc4VEZRU2kyZXFFSEFyMWJGelFlTGc?oc=5",
+   "summary": "XRP Price Forecast — XRP-USD ($0.7566) $0.83 Upside Target on Lending Launch and Record ETF Outflows TradingNEWS",
+   "published": 1797357892,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797359484,
+   "id": "0362ea7a9c4a6ebd",
+   "score": -0.075,
+   "words": [
+    "launch",
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c569ca783db90562": {
+   "title": "501 Million XRP: Evernorth Keeps Adding After $271 Million Write-Down - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVEo4MVZ5S3R0MlFkUE1rNHRTem1TQnJydHI0VFZfMzY3MEVMYldDRThNSVJMdlZsaEV0UUtMeXYyRUl4RFg0LUJITl8xRGMyY0FCX2N5TmIyM2t0VUZNZUFvUU4zWUZFRHBYYVNRRXhvNDF4WHM2T2VPUTZYSndSclpnaHdVUzFfbzg1dkdYdUp0SmJNelFjSm1HelBiWXlYal9rTjNGSmlUTmpHdk9RZmlic0xrRTNwUzZTVDVFUjlYLWs?oc=5",
+   "summary": "501 Million XRP: Evernorth Keeps Adding After $271 Million Write-Down TradingView",
+   "published": 1797350840,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797359484,
+   "id": "c569ca783db90562",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "08e069d813cacf20": {
+   "title": "Crypto investors urged to check providers' authorization under EU rules - MLex",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0ljcEhHRXpsMmNOWWpnQjJxdV9Kdk4tQThsTm5EZWhJOWFiS0pxNnd1M0VuT3FKckZYR0xiYTRoa3R2dG00QUVRU0NaSDF1SUdRMzM4eFY1cVNuNmkyeDFGWl94azB0VTVibmpBRnFyRFhxZ3RYdWhWQmpQTHc2REhPY19zWmtNaVQ2ZnZYX3E2SlFaV0g1RnVtaG5EWlhNNS1YbnNXSmR4QW1uamctS2NrZ0x2UDZHQ2hlWjlYQ2RsX1pTUk5oSmt1bXnSAVpBVV95cUxQOGx1b3lCQ3BOeHN1dWVXTkt6eDRjNC1LWFlzdTNSUDlGTk1UcG1GLUlEcEs2ZGZTX2JlaVR6V1BxTU93eHhkU2FReGR2T2RZbVFMQnE5X3EyUnc?oc=5",
+   "summary": "Crypto investors urged to check providers' authorization under EU rules MLex",
+   "published": 1797331608,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797359484,
+   "id": "08e069d813cacf20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ec7709b2c59443d": {
+   "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLVdocXlfRFJhc1otTUxycU14RldBcW5xYkd1alNBWGdzam9FZHJ6elFTVnIwSUQtbElfX3pHcUZ6WDlucy12NnI1S2xUQzFyVzV4MWdmSk12QWI0NGhsMERTdFExSU85Y29rakZsektBd2N5MXotTGZHZkR4Qm5hSU1VQmQxRngxOXZHRTFhRTRyS05vNVFNSDJHUlk1MGxhZ2NTRk45T01tcG8?oc=5",
+   "summary": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow Nacionale",
+   "published": 1797359342,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797359484,
+   "id": "3ec7709b2c59443d",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
