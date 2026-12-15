@@ -1,39 +1,5 @@
 {
  "articles": {
-  "2a51d6c6d94f2ad9": {
-   "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
-   "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? Yahoo Finance",
-   "published": 1797148020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797148879,
-   "id": "2a51d6c6d94f2ad9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "7f27d3a58e62c835": {
-   "title": "State Street Ranks Nvidia 1st of 3,983 Stocks, a $234B Line - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdW1Lak1ldDA1TVhyTzdtMnJzdDRGNFJhdF9tU09zbUtwQi1TNFhpdVNTN3lWU1p3TDIxSjNlMzVGblkzU2ExVzA2N2RSNnREVk9MUXFjd1lrQkNLdTZtTWowUlNlM2lHTDh3Z1RyS1JZVnczTldnTDlXaGNINGlFNWdmMG1pLVFKeUtNcg?oc=5",
-   "summary": "State Street Ranks Nvidia 1st of 3,983 Stocks, a $234B Line FourWeekMBA",
-   "published": 1797148038,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797148879,
-   "id": "7f27d3a58e62c835",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "08abbf6d6b81feab": {
    "title": "Arthur Hayes’ $2.6 Million Crypto Move: Why HYPE, ENA and UNI?",
    "link": "https://bitcoinist.com/arthur-hayes-hype-ena-uni/",
@@ -49,28 +15,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "e7797d10df329c82": {
-   "title": "Why is Bitcoin price up today as ETF inflows return despite $2 billion in whale selling? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wSlZCRTVUWnFIZ1V3UF9mQW1lakdUZ0k3am5DRFRJbnRSc1FJdWQ4bHg5Y21WM042eFAtclRSSV9TQ1RNYnUtRDZOcElPc3liSWsydFgxUmRvU2tuRlBaQ2d5bUhYcWQ0ME9vNjFnN2NDaHM3V3dMeTlFNG51Zw?oc=5",
-   "summary": "Why is Bitcoin price up today as ETF inflows return despite $2 billion in whale selling? Crypto News",
-   "published": 1797147900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797149452,
-   "id": "e7797d10df329c82",
-   "score": 0.809,
-   "words": [
-    "inflows",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "501b9b788db4ddeb": {
@@ -4406,23 +4350,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "93cc96c09f2f3cdc": {
-   "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM25ZWFZSS29IeTJyQXA4SFhqcHpNZTRSMGRJRWs5NUlVMmEtd1JNUFc1WjlIREhnM3RDN2ZwbUdOci04aGpfLUJFenJUWTNibEdxX1F3MEptcDd6NGUzcW9NVy0wNk9zRUJnVXhzV3hKbzdrMno5R0h5N2o5RVRrSm5BWUpBcnRtMS1j?oc=5",
-   "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? AOL.com",
-   "published": 1797148020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797171048,
-   "id": "93cc96c09f2f3cdc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "0db98da69869a9f6": {
    "title": "Trump accuses the Fed of trying to 'kill' the US economy after it hikes rates to 4.25% — signals more increases ahead - moneywise.com",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IdlVNcDFTdzNUQzFwQkZCVmxiNEdQR1RMTzZVVEhKejRlc1dmcmxzYUhtZkJkcVVld3pxT2ZseGpuQi1wUEY4NU1nLU9RRFJySmIwRi0tLVRyUmRJN0JTTTQwN09SbXdvQTFpelFYdi1UT3VFRlNPSWE1ZFpfZkE?oc=5",
@@ -6897,25 +6824,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "6b5f8c65d3b38bd2": {
-   "title": "EFG Bank Completes First Live Tokenized Transaction on Solana, With CHF 206 Billion in Client Assets - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmNlNXgyMVZiTlZuRmNoWEV1MEFBczVWMk5ZbWNzRTJxNWo2bklyRS02UW9CUGFBWUNycTM1WGZZZlpYMlNxMXI3UU13ZDcxQzNDRzdidEZIeW5tX3Z1TGdjNGRDcUNEYzA2dnNHQjdBb0NBLTdiVXdVVERMamt4Z2JUWjFNTTl3eEZ2NHU2NUYwS0VOLWxyN3dCZDYxdF9oaUF6NmVtNHl2VTByTF9GTUJiUDBzS1JWcGVhbmFkY25PdlVXekJpYk1hbWFnWE9xMmh4V0tpVWdJNDZzN203S2Rwa0V4OUZGOWpsVU9RU0hsMG53?oc=5",
-   "summary": "EFG Bank Completes First Live Tokenized Transaction on Solana, With CHF 206 Billion in Client Assets TradingView",
-   "published": 1797148200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797178258,
-   "id": "6b5f8c65d3b38bd2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "074d0a55a6359a42": {
    "title": "XRP price at Dec 13, 2026 at 12pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmhIS094Tm1zTUkwNWE0VmFvVXJuaVBNcEloaWhmaGJTWUdfMmJxYnFwbkZLSWJvY05KLU1kSEtseHF2ekNucGllemR1OEYzb1JyWDN6WXpZUmJxd3hfOUdCSU9HR3BQY3ROd19sUkEzTTJUUTE0eWRaajA3cGRCNVlGcjdBQnVxRGhGTjNDWE9BTl95VUlUcy1fdExYVUdZM1RzUVZ6RVpGQnhsQzU0?oc=5",
@@ -7177,23 +7085,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d00c588521a4f1e9": {
-   "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNd2J5bl8wX0ZyLXVsNFU1U3hZTnpxd2U4STlxVXd0emdFUjA4YldNcVVodGV0enkzbEVkQ3VfaWZzdE5IZUg4Nm5kY1FPVmNDQjd3NkVhMnRUX3hhMVBybEcwamhYMWZ1RkdZQThsamJXVGpfYkg2aXNHVW9rV2I4TExIMGNSMlZ6eXl4Nnh1bVdudTNFWXgzN2ZYWXczZjZjdEx3dnE1cjhJN3VkQm94WERodi05MFl0U3Y0MnNZb2VVak94cHBqYS03dVJtazdFYUdwUVA1V1RidS1zd0pLUko5SWZ2VFQzYW1UTnNGNXFCOHA0bHZIang0Qk9pd3pxeHJSY3RDZmNVWDA?oc=5",
-   "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? The Globe and Mail",
-   "published": 1797148076,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797178866,
-   "id": "d00c588521a4f1e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "49707df0edd70b8a": {
    "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. - The Globe and Mail",
@@ -7833,23 +7724,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c6aa5aea964dcac8": {
-   "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORDJVVWJOemtRc1BCRTlIRXhDQXNtSTkzdDUzdVV1TVhyazNYanhEa3dsNUJkSEo5eVMxUWZoeDdLdjZ5aUJ4T0lLUFZfWjlsMUdPVTdncUhQbmtkYkE5U3N3b1N3bEJCdjVaR2hiM2xtVElpMFFuUFZHRE9BeWR3enlnQ0lIcU44cGJGRllNQWladTBsVlZfMm1uQ2h4NVNlbkRDYVpDWGZrT0otQXcyeQ?oc=5",
-   "summary": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? Nasdaq",
-   "published": 1797148020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797181283,
-   "id": "c6aa5aea964dcac8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "faa1f06af84fc247": {
    "title": "Jensen Huang Got His Nvidia Job Back. A Dec. 17 Senate Grilling Could Blow Up His Comeback - 24/7 Wall St.",
@@ -27109,7 +26983,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "482a69ad1e07a06b": {
    "title": "Lido temporarily suspends direct staking on four Ethereum layer-2 networks as mainnet remains unaffected - Crypto News",
@@ -35396,7 +35270,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9095d9260585c8c3": {
    "title": "GameSquare sells 97% of Ethereum holdings, raising $19.3M - Investing.com",
@@ -39604,7 +39478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f076199eac0c3713": {
    "title": "Bitcoin Forecast 2027: Why Experts Warn Of A ‘Challenging’ Year - HuffPost UK",
@@ -39681,7 +39555,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5144d589d3a144bb": {
    "title": "1 NFL to ETH - NFL Legends to Ethereum Live Exchange Rate - Bleap",
@@ -46999,7 +46873,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "df65e9fc33728cde": {
    "title": "Nvidia stock: Evercore, BofA cut PTs as neocloud funding risks threaten growth - Invezz",
@@ -60032,7 +59906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "48fa378549bb39dc": {
    "title": "1 BNB to SPEED - Binance Coin to IShowSpeed Live Exchange Rate - Bleap",
@@ -61184,7 +61058,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ccbb04aceb9cd48c": {
    "title": "1 DRIP to ETH - Drip to Ethereum Live Exchange Rate - Bleap",
@@ -61529,7 +61403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bcbea0663fe1623b": {
    "title": "1 ETH to FEELESS - Ethereum to Feeless Coin Live Exchange Rate - Bleap",
@@ -61739,7 +61613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5dd5f5385547f4d3": {
    "title": "Ripple Veteran Offers Hilarious Take on Satoshi's Identity - TradingView",
@@ -61894,7 +61768,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "76b190983153431b": {
    "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
@@ -62212,7 +62086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "926d8f7fe84ec2d1": {
    "title": "Why Ethereum is plunging despite BitMine's relentless buying spree - Invezz",
@@ -62231,7 +62105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e0c40012ecb80064": {
    "title": "Bitcoin and Altcoins Continue to Fall: Here’s the General Market Data – Tuesday, December 15 - Cryptonews.net",
@@ -62380,6 +62254,139 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2048eabc6777b579": {
+   "title": "Bitmine Repurchases $121 Million in Stock as Ethereum Holdings Reach 4.99% of Global Supply - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVJqemtXWklUTkFtMU9nSVI2d0hVZGtrdHQ4LWRwRW12enFvNUo4bHZ1Z1pKblRlYlNYQlFvX0R0aUtWc2lWbnFwMENSdXZTYklhM3dQUkhXWkNvRVlNbnVqczRRaDhYTVFfYWJvVkFUdS13d2RFQ2twNWJIbnpIS2RheGtEQ3g2ZEs1ZHp0QWlIYXBHc2FRaWtVbTNDbGlTVWFGckZWbTZSc1FmZlZkNm8zYnRlMkRDa2hmamtYdkEweGgtTHBOTmU2SkNZUQ?oc=5",
+   "summary": "Bitmine Repurchases $121 Million in Stock as Ethereum Holdings Reach 4.99% of Global Supply Barchart.com",
+   "published": 1797292867,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797321066,
+   "id": "2048eabc6777b579",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c89777eb792e5c1f": {
+   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWNHU0Nlc1VrTEYyam5YQ0U1ajFVMlFlUTF1cTlIWldwU25iWS1XWkUzTk1LS3NwUmpHek9kMUxraFBjSk9WWXFJLXNNY1FlWnhjTDJSTEwzRnhxRnZhUDluSXpUOEtoaWZma0VMbUNFWkdha1d4WmE2R3RUMVVZUlBwYlhSRGw0eEV0QkZUaUF0UzdCS0E?oc=5",
+   "summary": "Vitalik Buterin proposes 160-bit security target for Ethereum grafa.com",
+   "published": 1797320988,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797321066,
+   "id": "c89777eb792e5c1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4e761870b827241f": {
+   "title": "Why Ethereum is plunging despite BitMine's relentless buying spree - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEhSbDRhYkEwMDIzTm10cmE3ZjhKYzFYZFVBZzBxV2UtZ2w4d09fdi12NXZjQWszc0w5ZGZRYkZLanpOOFVNNHhmUVpFZkZIekY1WDN0Ri1BNHhVb2FmWno0dzZQV0E1ZEN6Qzc4S1QyMUs3ME54RnlpWmxSaUVVWlRYNWNIN1YxZ0QtRG01OUlyR0NrT3p0MGs1dFVYak1xaXVJ?oc=5",
+   "summary": "Why Ethereum is plunging despite BitMine's relentless buying spree Invezz",
+   "published": 1797317544,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797321066,
+   "id": "4e761870b827241f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "add303236992eadc": {
+   "title": "USD3 Outflows: $19.46M Exit Before December 17 Maturity - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Va0JROXlWNi16UjBHSjZXc0N3RXFSc2VfZXRnWngxaFJWdHJ3d2tNN19RMDh6M1l4OGRvRzZEYURtaTZET2NpZlFRQVRFeU5UMko4NHF1dTlLUmM2alJScGtlRXhJSTBjTHJIYV81dXBweTJlR21aTUFwZ1A?oc=5",
+   "summary": "USD3 Outflows: $19.46M Exit Before December 17 Maturity CoinGabbar",
+   "published": 1797317160,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797321066,
+   "id": "add303236992eadc",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48237d1f5e4e3713": {
+   "title": "Avalanche Trades at $5.48 as $5.35 Support Comes Into Focus - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxLWRoWWkxZzVCS0VFdk1idXBiQ0dIWUVENzNqbUsyVnBVYTZySWxVblBrUDBYMEhOSW15aV9CU21MSDVUbnFTSGZUQlVTZ2JYSU02aXY3VzctZw?oc=5",
+   "summary": "Avalanche Trades at $5.48 as $5.35 Support Comes Into Focus www.tokenpost.com",
+   "published": 1797320004,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797321066,
+   "id": "48237d1f5e4e3713",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd8a5814f058a09d": {
+   "title": "Litecoin Holds Near $39 as Futures Positioning Stays Long-Biased - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYc2t0QjIwREdyZ2NxTnRBZ004dUQ0a1dKbXhSeDZpNDlpa2JGSGYzUHc2VE01b2xrMHAwbmJjWThYWjY0Q2M5RkFyb1A3TEtNbktiR0lyRU9rQQ?oc=5",
+   "summary": "Litecoin Holds Near $39 as Futures Positioning Stays Long-Biased www.tokenpost.com",
+   "published": 1797320336,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797321066,
+   "id": "fd8a5814f058a09d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "302d7a61c2eb35d3": {
+   "title": "Litecoin (LTC) Price Prediction: $38.98 tests support while futures positioning stays long-biased but muted - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ054RXBhYzlTdTU2eTRaNUxlTmJDUjUyNXNja1FoeXVaajRlZTRXeGR6czZVTTVBTE54QVlPNWFaNUlzSjU4a2dMUjNhRnNRZ1BlS3NBX1JPaUFvVzZMNV9QbXRiZGxBOHZsTlQxV2pWbElQdlRVWHVtV1R4NC1JWHQyZHlVV2tWWFJya2xCeklBVUltV0w5TFFienlKblNzdjlYOXl3?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $38.98 tests support while futures positioning stays long-biased but muted blockchain.news",
+   "published": 1797319920,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797321066,
+   "id": "302d7a61c2eb35d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
