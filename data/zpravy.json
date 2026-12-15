@@ -1,46 +1,5 @@
 {
  "articles": {
-  "136d2025156b40fb": {
-   "title": "Hawkish Fed vs Dovish Warsh - BusinessToday Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LWFctZG1DV1FHdU5DbHBOWlhldnRpSjhkamVKb2VHN0pHbm1NUXI1NVZLVkhCY2FIMGVNa0VoQldXN1ptVTFvX3VhRURsYnJnQ0RHVGFmMmVHdXQxU0pDcmVMYXlqU0pJb1gyZ1BPbU9tdVVBYkxCLU43SzY?oc=5",
-   "summary": "Hawkish Fed vs Dovish Warsh BusinessToday Malaysia",
-   "published": 1797135734,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797136272,
-   "id": "136d2025156b40fb",
-   "score": 0.0,
-   "words": [
-    "dovish",
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69f58f707b554d79": {
-   "title": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVDbEFZS1J6SXB6eWg3UDBEb2RkY24wa3F6SFhja210VUhRWktFMWswUGpTc2pVMmlBdE1sTWFNdlBvQTM3b1pXRTExY0V6cnZZcVptQk5SN1hYc1BPRDlUM2RpWTZUeWQxcTl2VkQ2TFBObTJzbklGR05JMGZvUGhKYVJfMGhQWFg2N3dtczJGbmZFYmE3NXIxOUtnRHM?oc=5",
-   "summary": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger Yahoo Finance",
-   "published": 1797135720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797136860,
-   "id": "69f58f707b554d79",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "aecc604aeba7487b": {
    "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
    "link": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
@@ -1940,27 +1899,6 @@
    "id": "6a4e888f82f27f48",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f06a623c1e60183c": {
-   "title": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHF3OVhuV2pKWFpiby1HV1R5NlFBQ1hMY2dSa0hwcXo4QllOT1hZeDJfTXY0b0xkaEVYWXMzeTZua1JTSC1feVdOT1kwWHRuTWhmMTlIRmptb3dfaEFUbjRyS0N1T0VZZ2dFZGJ5UmNvLVNvSDNXQmVTak55VThjWGVVWkNGQ3Z0Z25vdWVzTnB5TXVCaUlFZXdMa1dIMTEtWDJYaDlNUWV2dm9HNk1neUZSVDQzeVVwcGh6UndKRWd6eEVRd3dWd3BaM3lwUS1VU3J4WGd6eGpmTS02N2dpNW51SXVtNHItQTVv?oc=5",
-   "summary": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger Stocktwits",
-   "published": 1797135720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797151257,
-   "id": "f06a623c1e60183c",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
    "coins": [
     "BTC"
    ],
@@ -5565,25 +5503,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 9
-  },
-  "2f246b036e68b2a1": {
-   "title": "1 SOL to G0TF - Solana to G0TF Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RbmZpUE5uS0JQakhBMENmcDlmZDhJTXAxYkloMGtfRUpyejdQR3NETjlrOUxRWDVFX3lsMS04dnYzOW5QSjlwbDRtTEdBWXF3aEdPdEhjNzducGxhMElXemNFSGhxOENZTy1Bb0oxRQ?oc=5",
-   "summary": "1 SOL to G0TF - Solana to G0TF Live Exchange Rate Bleap",
-   "published": 1797136252,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797166889,
-   "id": "2f246b036e68b2a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "be6eb604681a93d0": {
    "title": "South Korea Clears KDAC to Broker Off-Exchange Crypto Trades - www.tokenpost.com",
@@ -14270,25 +14189,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7e2c03f922a8f081": {
-   "title": "1 CYBERCAT to BNB - Cybercat to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52OWFpbC1JWnZpMENuUS10aHRucTNVYTY3M2pKM3NOdVBMTHpJcmxOZTBzOUJxeVdRVzNWVXlSTWtGU0JJSV9NLW5wQkdQaWk2YVRNVy1QTE14d2lIbXpmOEFFaGxoSFhSY21ubA?oc=5",
-   "summary": "1 CYBERCAT to BNB - Cybercat to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797136218,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797194461,
-   "id": "7e2c03f922a8f081",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "e10a9fece3469e91": {
    "title": "Vitalik Buterin Refuses to Sell ETH Despite AI Cybersecurity Threats - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlJNWnZRdkVMZlowX0V6ZlJvdlB0NEFHYVRKekhCVG9fY25UWFNrZ0JMTUVhQjJlQWhpaWVBZTRPTE1vTXh4S0QwbDNuSVNnYktISXdMajM4R0xsVkxBUDBiUjVlVWhqLWh3S1JZVS1pc1pLd2NKNzY4RzZ1MzVjcU42LXpEeXdwR2lhZHJyWjc1NmRTbWVrb0QtV0xsbmQ2dG1aV3NrTXloQQ?oc=5",
@@ -16881,25 +16781,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d66df57d52f8b643": {
-   "title": "Sergei Pavlovich vs. Alex Pereira: Round of Victory - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2cEozUFdLSWdxRDFZb2x3aTVQRnFaYXdyem95blpIZ0FLczI1dm1CbkRrdDgyTzVkYmUtUlBPUkItalZZM1lveGFDVHB6YXBxbWlQNzFGdnZaN1RZei0zR0xGOWx1QURfM3g5MEl1dGFMVFN1Rkdad2x3?oc=5",
-   "summary": "Sergei Pavlovich vs. Alex Pereira: Round of Victory Coinbase",
-   "published": 1797136140,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797205254,
-   "id": "d66df57d52f8b643",
-   "score": 0.635,
-   "words": [
-    "victory"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -29741,7 +29622,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b2bc74b5c1f70e08": {
    "title": "GameStop sells all its Bitcoin, reviving doubts over the treasury model - PrimeXBT",
@@ -32735,7 +32616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5d050917cb26f91e": {
    "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - CryptoRank",
@@ -32775,7 +32656,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f2b892f187377cf8": {
    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market - TradingView",
@@ -47594,7 +47475,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "263498be1a1ea2e4": {
    "title": "What’s behind the Nvidia stock's popularity? - RESIDENT™ | A Luxury Lifestyle Magazine",
@@ -48017,7 +47898,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bde9f915b203290e": {
    "title": "Tether Froze More Than $3.7 Billion in USDT in 2026: How Much Was Tied to the Binance Attack? - Koin Bülteni",
@@ -54837,7 +54718,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4631e3ca15358c3f": {
    "title": "Massachusetts high court upholds Kalshi sports injunction in state-court first - Cryptopolitan",
@@ -58761,7 +58642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "43654cb2c413d87a": {
    "title": "1 QRL to XRP - QRL to Ripple Live Exchange Rate - Bleap",
@@ -59125,7 +59006,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "75a16a11c4f139f7": {
    "title": "Bitcoin Traders Keep Paying Up for Downside Protection Ahead of $9.8B Christmas Expiry - CryptoRank",
@@ -60993,7 +60874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c28c6c22534bce03": {
    "title": "Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside - CryptoRank",
@@ -61125,7 +61006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ba30b818f5554977": {
    "title": "After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer - BeInCrypto",
@@ -61200,6 +61081,207 @@
    "id": "c2de60bec47e58ff",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae70f78352d57e2b": {
+   "title": "Bitcoin’s performance during past rate-hike cycles analysed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWtxRDJPMkVKcEhsQ0JrWk9FdFFBc3M2eDlVS2VTbU5CUXVWSTBSTUU0Qy1EcTJNUUtQdVk5OS1VakxlNXd1Vk05SjR1Q01rZkpJQ2Y2b3ZUMDFrR3VKMzRnUVhGWVZoTXRIQzFXM2VNVVlHRjlFb1lYZU4xTlhnZXZtSDV2YlZZdHVpZ1VzdjcwZ0RuWFYxZXFjZ3phRHEwc2xZ?oc=5",
+   "summary": "Bitcoin’s performance during past rate-hike cycles analysed Yahoo Finance",
+   "published": 1797307920,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "ae70f78352d57e2b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1657e9946b1cf4c5": {
+   "title": "Is Bitcoin a Safe Haven Against Inflation and Government Debt? - The Acquirer's Multiple",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yLXdfMmRocEw4UDRScUNSUW04aWFEb2pXMGpBMFVELWo2UHBYOHlTYVFEMWV1UWZqRDIyY0lMSUhvaEJjd1JZTXR4N3ZBcFIzbE9yaF9n?oc=5",
+   "summary": "Is Bitcoin a Safe Haven Against Inflation and Government Debt? The Acquirer's Multiple",
+   "published": 1797296362,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "1657e9946b1cf4c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5625e9481af27ddb": {
+   "title": "Trump Media Transfers $28.4 Million in Bitcoin to Binance Over Four Days - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CLVUxSjRFWjRwSmFLcHBNTTRscElIVWROaFZDZDlwQ0Vtcm12cmxIaVhIa0syZ0lScnY3TnEtRmNYX2VsLURkRFJ2a0VFMEJaZGRFMw?oc=5",
+   "summary": "Trump Media Transfers $28.4 Million in Bitcoin to Binance Over Four Days bloomingbit",
+   "published": 1797308840,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "5625e9481af27ddb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2d7c5081cd92a7b": {
+   "title": "$93M Binance XRP Exit in 30 Days Defies Price Slide - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDhMZWpmWDRPVF9xMnI5S1M2b1JaMk91eFhDX3ZqRU9VVy1IWTFjSHhQcTRpMzFYcmJCcEM5bjc1VEtQcHY1SnQ3Wm1LLWVidTFMQUdmU0VtdWVpVnFVb3BINlhHUHh6Qy1LNEtNSmRtSUt0bi1QUUJmMkJFUTk4MExIdzTSAYoBQVVfeXFMTU5XdVp5OHJIQ3djTy1IMTB4Y2lfa2gxNlZxY3UxYnlacmZzbW44Q2ZxTkFuOXRPb3plRHd2dzJuNG9VcWMwOXNWRzJjdzAyNmpXeFRFNjRuOXFHaEIxTXY1MTdiSE92SDZwdXV5U2pRLUpEeEUwT3dDeDNZQlZJZ1BVZXU3akhRVDN3?oc=5",
+   "summary": "$93M Binance XRP Exit in 30 Days Defies Price Slide Coinpedia",
+   "published": 1797295825,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "b2d7c5081cd92a7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26ab236a2db1e4bd": {
+   "title": "Dogecoin price Today at 11:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOSlh6VV9Edk8tRVJvQnN5VDloRFBtRThHX3MxUndvZE9uTU8wbzRpTkxhZW5aOG85VEdIeGtJREFmQ0Z6SVJRbU9xUFc2TnJnTklrTnRGVlI0NzRzVjZmc0JoUHEtcDFJMDJETEJwMS1qM25PM1RF?oc=5",
+   "summary": "Dogecoin price Today at 11:00 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1797304172,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "26ab236a2db1e4bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "abac3b9044f5e365": {
+   "title": "Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9aMGJjOHduejA5Wi05MTQwc0djMUk2Z3IzSTNjTjNTWWt3VHpVR2hxV01jWHNOZzVKVWZXSWE1MXVNdGlhanphLQ?oc=5",
+   "summary": "Sell Polkadot (DOT): How to Cash Out Polkadot Bitcoin.com",
+   "published": 1797287400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "abac3b9044f5e365",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "830b79034741c0bb": {
+   "title": "South Korean Broker Brings Stocks and Crypto to One App in Hong Kong - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTYwQ2dFYVh3NFdyOEY3SEVNZnpmRWt1dlhMYktkcjhQS2pyUDZNbDh2cGZ0a3dhZHV6WlRFazVuaURnMndmd3gwbGpvTWxDLV9hS2poMzIxSDhZRXNoNUZmcFFjWlg1U19sY195dXYySmNOcjNLdzRSclRiYkJRZlFZZmxfelpaTHlFY3NXMjQ3dXNvYXdQRWdsWHpZMEVIWERzek5XZDEtNGs?oc=5",
+   "summary": "South Korean Broker Brings Stocks and Crypto to One App in Hong Kong Koin Bülteni",
+   "published": 1797297730,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "830b79034741c0bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0460063fd231f7b5": {
+   "title": "Upbit to List Three Altcoins - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MG90WE1uS2ZVaXIxYjJpQWc2NTVxX2ZNSmdZdzVfVnktSmt4Um9JTlAyYVdOTk9VWGhBbTdJTlJIS3pxWUNVUnhXVE1vck1FcUlpZDlab0IxclRUYWFsT0RQOVdNeXNWeEdxRTlqQUVLYlFSckE?oc=5",
+   "summary": "Upbit to List Three Altcoins Koin Bülteni",
+   "published": 1797302789,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797309079,
+   "id": "0460063fd231f7b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a211d3089c908529": {
+   "title": "META_TITLE_QUOTE - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+   "summary": "META_TITLE_QUOTE Yahoo Finance",
+   "published": 1797303608,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797309079,
+   "id": "a211d3089c908529",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bea485351b094eb": {
+   "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1g3SktmeERDMzhSR015UjdOTHJTNk8zcXJiYTFjXzlsWnlZZldRSDRNWGExczRBMF9kNEU4ak1zT05oZHh5SnRLT090RGhZZmxEd1lfYnpSdU5lLWRNMFpNYVplODhzUG9PZUJkRG9qSGRVLXduQVk3ckloUGY0ZFVibkh0bUkzQk1IRzBjRjhnampmVG1HR0Ixd3I?oc=5",
+   "summary": "‘Bank of Nvidia’ is closed and top analysts are finally noticing Yahoo Finance",
+   "published": 1797304620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797309079,
+   "id": "5bea485351b094eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "260ebdb0d38c6554": {
+   "title": "An analyst believes Nvidia needs to lower its forecast. Why this would help chipmakers' stocks - Oninvest",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFZVT2FlSnlJbmJ5MkxJQlFxUG5NUlVUaFBzcHFwUThMazhvSGxTQUhNcHJqMVI5NjBUdzZuUmZkMFVINFFwc0xtWDZXZ3ZTN3lPZmVUTV9ESjRlS2U2eXlKYllPMWEyU1otTTBKZ1E1YmFKcFJnbVJZdVUzWTZ1X240OGdaYWdtZEtvQml1TjBZdXpkNHZuWmQtaElfOUhjZDR2VUtSVXl4ZDRtdUo2bVpfTS1ZR2oxMkttYmpWNS1QUQ?oc=5",
+   "summary": "An analyst believes Nvidia needs to lower its forecast. Why this would help chipmakers' stocks Oninvest",
+   "published": 1797307200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797309079,
+   "id": "260ebdb0d38c6554",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
