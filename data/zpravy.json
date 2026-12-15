@@ -1,26 +1,5 @@
 {
  "articles": {
-  "40326679a189de8f": {
-   "title": "Bitcoin Price Rises To $47.9K As Strategy Inc. Boosts Holdings - MarketForces Africa",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkU4MGdNQzZGaUF6WUhwUjF0WHhJNEYwNkRwcHVzRi1LRE1VeVdiZE04UHhmZUtXNTcwRU5GdU4yMG5NMEhlcVp6d0dlVmhQMFFlRVJTblExV0xYRmxsU3BuY2x6azVaTFJvTU85b3pKWDJfcmtuaVE1MnJkX3RvV1BSUVZ0VlllSmhVTGY4b0E?oc=5",
-   "summary": "Bitcoin Price Rises To $47.9K As Strategy Inc. Boosts Holdings MarketForces Africa",
-   "published": 1797193975,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797194461,
-   "id": "40326679a189de8f",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dc0b201d22a6c303": {
    "title": "Stellar (XLM) Holds 10% of $31 Billion Tokenized RWA Market: BlackRock - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tdlEteTNMSURCbWtmVFQ1MEZJaXhZTVRJV2xBRmJRMlpiRlR6ZW9WQTVpRVVDUDVwMWR6TjNkRnFyOU9zWHFSMGh5dWgwQlpjRDkxdUgza3dBbVVu?oc=5",
@@ -33,45 +12,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a499a585f610d43c": {
-   "title": "XRP Ledger (XRP) RWA Value Nears $7 Billion, Fifth Among Networks - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LM0ZrZ0psRXc1WEVuZVdUWGJKTUcwa0YwZHdteHhST1VoVHpkVWp1X2E0U0pNVG5VZGZ1T1p2UTFFMzcwUHZmbi1icnViaFdWVms0WWNfQWtWdw?oc=5",
-   "summary": "XRP Ledger (XRP) RWA Value Nears $7 Billion, Fifth Among Networks Cryptonews.net",
-   "published": 1797194243,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797194461,
-   "id": "a499a585f610d43c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e10a9fece3469e91": {
-   "title": "Vitalik Buterin Refuses to Sell ETH Despite AI Cybersecurity Threats - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlJNWnZRdkVMZlowX0V6ZlJvdlB0NEFHYVRKekhCVG9fY25UWFNrZ0JMTUVhQjJlQWhpaWVBZTRPTE1vTXh4S0QwbDNuSVNnYktISXdMajM4R0xsVkxBUDBiUjVlVWhqLWh3S1JZVS1pc1pLd2NKNzY4RzZ1MzVjcU42LXpEeXdwR2lhZHJyWjc1NmRTbWVrb0QtV0xsbmQ2dG1aV3NrTXloQQ?oc=5",
-   "summary": "Vitalik Buterin Refuses to Sell ETH Despite AI Cybersecurity Threats Bitcoin News",
-   "published": 1797194230,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797194461,
-   "id": "e10a9fece3469e91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -95,25 +35,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "7e0a68cf4df5c9eb": {
-   "title": "Deutsche Bank Ranks Nvidia 1st of 3,308 Stocks; AMD Up 15% - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmRtdXU3WG1kMzNSdkdOcUx3d1FYWjdNWWJEY0U1eTlwTDBGUDctbWR5RVlwWlJLcUtVRU9OVVhVMlhHODlBUUxwVDgzNWlBaFZTdDEwTU13SjZnSldraDBxaXpqR01oT0wxSmo4REtXMHpwanBtTzVxUEY5UWIzdGk4cWZIMmJVMzFr?oc=5",
-   "summary": "Deutsche Bank Ranks Nvidia 1st of 3,308 Stocks; AMD Up 15% FourWeekMBA",
-   "published": 1797194058,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797194461,
-   "id": "7e0a68cf4df5c9eb",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7c5e99e2ddf765d6": {
    "title": "Reflect freezes eHYUSD withdrawals after the Hylo exploit cuts its value by 78% - Startup Fortune",
@@ -49653,7 +49574,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "1edeb4f70e2a4a3c": {
    "title": "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus - WSJ",
@@ -50352,7 +50273,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "e4cf9e83c3a6e8cc": {
    "title": "Global markets stay cautious over Fed hike bets, bond yield curve inversion amid US inflation fears - Anadolu Ajansı",
@@ -53616,7 +53537,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "13e5c1686601878d": {
    "title": "Fed Adds Liquidity While Tightening Financial Conditions - Real Investment Advice",
@@ -58454,7 +58375,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "099df0a0d13865c4": {
    "title": "Trump's Push for Rate Cuts Falls Flat: Fed Hikes 25 Basis Points in Unanimous Vote as Cook Removal Hearing Convened Same Day - BigGo Finance",
@@ -61264,7 +61185,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dc9fd2cc32f896ef": {
    "title": "The government cleared the way for crypto in 401(k)s amid a Bitcoin (BTC USD) market crash: What to check - The Economic Times",
@@ -66048,7 +65969,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a4d71eb1b8da5272": {
    "title": "Fed’s Williams calls for more rate hikes to tame inflation - Investing.com",
@@ -67093,7 +67014,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4fb942eabe73c7ed": {
    "title": "NY Fed's John Williams sees more rate hikes, cites AI inflation - Quartz",
@@ -68853,7 +68774,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d04a5f8533b45db3": {
    "title": "Robin Brooks Says Fed Won’t Pivot Until S&P 500 Falls 10%: ‘We Need A Tantrum’ - TradingView",
@@ -69356,6 +69277,241 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "b7808ba269b1ae92": {
+   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+   "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
+   "published": 1797366388,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797367061,
+   "id": "b7808ba269b1ae92",
+   "score": -0.604,
+   "words": [
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a547cf18c28e0600": {
+   "title": "Short Sellers Circle Crypto Stocks Strategy and Coinbase After Bitcoin’s 45% Dive - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWGVaNGJqTUpOS3A1NllaVUtHOTh4aXVXcGpITklPR0g1TmZpREpsa1JnSEc3RXNQRW5jWmRETzQ1dEk0LWUzTFVRcTJManpkWkJ6OTJla1NtdUVYazluV3VkdGdJV0M0VUV3YlM0dC1kM3RDV1NPbFRCTV83OVpWeEkwcXJDN3pyWGNKLXNZWTlXeXIyRzJpdTRKcnh6QzhOUzU2YmlXSjg1TXhvMWJwR2dIYkxiVHgtMzdJMGZfSnB2Mng2dVkzY3k2aVNMUFQtQnFlMU1XYw?oc=5",
+   "summary": "Short Sellers Circle Crypto Stocks Strategy and Coinbase After Bitcoin’s 45% Dive Benzinga",
+   "published": 1797366699,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797367061,
+   "id": "a547cf18c28e0600",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a49f7fc3219abbe": {
+   "title": "1 SOL to WENB - Solana to Wendy’s (bStocks Tokenized Stock) Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84OV9BV2wzaEY3SWNrOGg2NzhVOFplWlVfWk44U0ltaFBNNmhsbS1xR1dLOFM0TmlGel9tR2t5VklBRVNmX2dBekp1bi1ubUw1OC1oZ3dnNHVwdmZPc1BaVS1GMFg3QWRCZnc?oc=5",
+   "summary": "1 SOL to WENB - Solana to Wendy’s (bStocks Tokenized Stock) Live Exchange Rate Bleap",
+   "published": 1797358031,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797367061,
+   "id": "6a49f7fc3219abbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f42da84a6db8e36": {
+   "title": "Convert 1 ADA (Cardano) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DMVhza1BhSm5HWGxnRFFTWDVHWkZkQ0ZtRHJoNGhORzRROF9DTGFQTnI2QkZxVnRFNVhuZ3dYYXZkN3Q3Vkp5RWpDaVNfTUtrZW4wQnlTVFZNdw?oc=5",
+   "summary": "Convert 1 ADA (Cardano) to USD (United States Dollar) Bybit",
+   "published": 1797292800,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797367061,
+   "id": "5f42da84a6db8e36",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f801cfde331591f8": {
+   "title": "Cardano Plans Quantum-Resistant Features for Leios Upgrade - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mUTVZdk12TFlFZmxxQmZOZnhxMDlYZG5JTjhjbDNuRjJtcDlUeWF2aUtINEFLSUQxbE5QRDdUSmE0eFMzNmtMdmhvZU9yMUUtMUlzNVZjbDNzc1U?oc=5",
+   "summary": "Cardano Plans Quantum-Resistant Features for Leios Upgrade www.tokenpost.com",
+   "published": 1797366164,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797367061,
+   "id": "f801cfde331591f8",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1391e3ecf9be3c68": {
+   "title": "Hyperliquid Policy Center backs CFTC push to regulate retail digital commodity trading - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZb1ZUX1RoZlV4elJfT0lmRWZFTWJMMThOTVdady1PdElPWTRrMEtKdzEzVEhnTmZsUDNHZC10YVN4a29odnIyLWZob3NIV3N6Z0lvZXBB?oc=5",
+   "summary": "Hyperliquid Policy Center backs CFTC push to regulate retail digital commodity trading Cryptonews.net",
+   "published": 1797283648,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797367061,
+   "id": "1391e3ecf9be3c68",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c001a44ef07d354": {
+   "title": "NVIDIA Proves SEC’s Semiannual Reporting Proposal Is Anti-Investor, Comment Letter Details - Better Markets",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckJFdF9XUVIyWGxhMm5ZWkYxU3BRZ2dJd0F2dUhxUm1WZWJLZDV6ck4xNWVNUjFBRDVuRERhY0NDdXlWV0M2Y25LSDB5eXQyaGlHaUU5TFlxSTZJYnpjVl9XYldlN2lYQVpaZWY1VEFQTGdlNnVwZzhKSGV2SXdWdmRxd2tFejlDbEtITDdYZEQySjlHcTZfbm5MSVVpdk1MS29oWU51Q2lWMDg0aXpMTU9ab3RtN1hFa2hldDQxX0tuZw?oc=5",
+   "summary": "NVIDIA Proves SEC’s Semiannual Reporting Proposal Is Anti-Investor, Comment Letter Details Better Markets",
+   "published": 1797366362,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797367061,
+   "id": "8c001a44ef07d354",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f47cb890667a27a": {
+   "title": "5 Resilient Dow Giants Flash Warning As Nvidia Hits New Low - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUxUQ0xjUUs4UWVyLWdrZTFFbEpRTHVWT3pVTVpmbkc3ZHl0WHR5c29sQjZxaTVKbzA0ZXFTN1p6dVE5WGMzWFVQOE5hZkdScXlHbF94OERxSGtxUFR6TWJZUjdmbFhZTm9DcWxjeW85VVljcE5La19UT21Ub0xuSTNNZzZMby1HdUJ3OER0WWw?oc=5",
+   "summary": "5 Resilient Dow Giants Flash Warning As Nvidia Hits New Low Investor's Business Daily",
+   "published": 1797366840,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797367061,
+   "id": "0f47cb890667a27a",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab07fa5c0fcb107c": {
+   "title": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUFzQnBmUzBSamFpeWdMd0VmRE9sWmJkdmNvcDFpOS1mcVk3cVhnNzE3RE9RN1gyR19BSmtQcmJZa1ZyeTdJaEdFV2w4VTc0SldvcXdiek5mcUhMRWNNUjBWVUU1N2ZTVVF3ODhmOTdkYUUxVi0tcEhfX3JfZUVCTktrWW1pbkVzRERSRWY0dzYtRUtq?oc=5",
+   "summary": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years? Nasdaq",
+   "published": 1797326400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797367061,
+   "id": "ab07fa5c0fcb107c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "7cd31bf11c2dc1c4": {
+   "title": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlV2dzQ2Q2NHTWNYNDhObE40ZGN1VUZDdzFmaVk4UE83eloxdm13RGFvYkN5Q1JZZDlxbEhRS3dvY0s4RFJGOXpRY2xLLXZvaGxMNFZ4c2c3MGFKc1R4blRpbERQT3FZaVpCQUxZYzR2UDcwa01jRXpHVl9jaURzNGY2b0xuVS0tUk1qSnc5VUtwNkZGZzVRMA?oc=5",
+   "summary": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years? Yahoo Finance",
+   "published": 1797326402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797367061,
+   "id": "7cd31bf11c2dc1c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "1309013212fb4b9b": {
+   "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Hilton Head Island Packet",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3o3MEFaX2Ffb0htNTUxVXlWZ3g3dHV0ZzRpaERyUTdKYW55MmV5LVNOcUl1aS1QSU1lVEtDT1Utc0hsd29jWVdOTksyOVR0UVJ5R3Z6emV0WDR6SDYtWFFyZExheTQ4emd5eXZuRGdWZw?oc=5",
+   "summary": "Fed's Williams says 'some further tightening' of US monetary policy likely Hilton Head Island Packet",
+   "published": 1797360371,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797367061,
+   "id": "1309013212fb4b9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e842d067af9ae01d": {
+   "title": "Fed's Williams says 'flow of data' will drive future policy decisions - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczRtejhyQ2ppdXNYalpvM1ZLSURyTUlmNHRvdVE0Z3gzc3lncWgyU0JVZ1J3VVVwam5CQ0VLTml1Ql8xNlNWY2k1dnRkRFNSZThvbGEtdTJqdDFWQldqclNGbDFpVU9hZExZanlYbExTMWtWcUFfWTItVXA0cnQxa2tONGpYbTRzZ3hjLUU0SXFGbVgzRHRsWQ?oc=5",
+   "summary": "Fed's Williams says 'flow of data' will drive future policy decisions Yahoo Finance",
+   "published": 1797364873,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797367061,
+   "id": "e842d067af9ae01d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "645390676f85ed6e": {
+   "title": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObXZJN0ZiOVBRUllPLXVvaGhENVJvNFdsdDBTLTR6TnZ6bE5YazBCRlN4ZWdZZTFVWkdpWTdOWVNYVTVBREJKc194UjRob1NQUWt2ZmxVaDdUMk9XUnp2Z2hWLVRiTnJUd1pFSE4wclBmdVp6YWk1cW03Mmw3ZGtOc1ZralQ4aHdhQlc4?oc=5",
+   "summary": "New York Fed's John Williams signals more rate hikes may be needed next year as inflation remains stubborn International Business Times",
+   "published": 1797366176,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797367061,
+   "id": "645390676f85ed6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
