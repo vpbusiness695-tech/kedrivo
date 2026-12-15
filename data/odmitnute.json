@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1712.05,
    "entry_ts": 1797300658,
-   "checked": 1797310900,
+   "checked": 1797311466,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": "228",
    "tp1_hit": true,
    "partial_pnl": 12.67,
-   "unrealized": 18.14,
-   "last_price": 0.7434,
+   "unrealized": 20.31,
+   "last_price": 0.7415,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -59,6 +59,64 @@
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment −0,24), skóre kvality 46 < 60",
    "tp1_ts": 1797307680
+  },
+  {
+   "id": 222,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.742378,
+   "sl": 0.749457025180421,
+   "sl_initial": 0.749457025180421,
+   "tp1": 0.7317594622293685,
+   "tp2": 0.7282199496391579,
+   "tp": 0.7282199496391579,
+   "qty": 2376.063540288226,
+   "qty_open": 2376.063540288226,
+   "risk_usd": 19.3,
+   "notional": 1763.94,
+   "entry_ts": 1797310900,
+   "checked": 1797310900,
+   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,34 (29 zpráv za 24 h); trend: cena 0,7424 $ pod 50h průměrem 0,7660 $; RSI 14: 32",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": "232",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.23,
+   "last_price": 0.742378,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
+   "fees": 0.881969,
+   "slippage": 0.352787,
+   "funding": 0.0,
+   "funding_ts": 1797310900,
+   "trailing": false,
+   "atr": 0.004719350120280667,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 30 je přeprodané"
   }
  ],
  "closed": [
@@ -15340,14 +15398,14 @@
   ],
   [
    1797309079,
-   1532.15
+   1534.32
   ]
  ],
- "next_id": 222,
+ "next_id": 223,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797310900,
-  1532.15
+  1797311466,
+  1534.32
  ]
 }
