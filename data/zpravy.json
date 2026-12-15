@@ -1,65 +1,5 @@
 {
  "articles": {
-  "c31589f5c6a017ea": {
-   "title": "Hylo exploiter moves 1,428 ETH into Sky Ecosystem, PeckShield says - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hbmFQTUNYVFFpR2dva1pKUFZzSEZNeTBJSXNtSUpDNlgtS3J6QWxtYVZGajBEcmJGd3NJOUs5WVhEak9POEEtT3JjYUFDMnVtOERBQk1kU3lKbmVDZkUzVEkyT0xYMnh4VVZPemZvRzB5SmM2?oc=5",
-   "summary": "Hylo exploiter moves 1,428 ETH into Sky Ecosystem, PeckShield says Crypto Briefing",
-   "published": 1797143682,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797144069,
-   "id": "c31589f5c6a017ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "55489b3ea01897f9": {
-   "title": "Solana technical analysis: Buyers defend $57.77 support despite mixed momentum signals - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZjJUV0FXTXVpN3gzZGlZVFRHUURBREExd1N2am1RdVh3MjMyQ0c4WUN0TmZqLXQ3RHBHdE5MOWxuTmtsOFNGUkozQktVd1Y3eG1YbGhuOFlGaUthZ1V0NWFWdnhEUTBDcDdTNC0yRlU2Ym9rNmRDMl9yS19Vcm9oTGZFcUh2TmY2RVBrMkJ2akdfOElBZmg0ZUw0ZnV1a05CTXc?oc=5",
-   "summary": "Solana technical analysis: Buyers defend $57.77 support despite mixed momentum signals Traders Union",
-   "published": 1797143485,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797144069,
-   "id": "55489b3ea01897f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09ab4ee99c7f001a": {
-   "title": "Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkMxdTdOR01WT1NrbHJrVWhCUEkwTUxoNkc5N3JVUEJKMllBRkNSWWx1VlZNYktOdFJJU2dETzU3cGg0ZTUzZWpjX2JmanF2Rlo2X3lFU2lrdWRxVm1mTGpwcGM1Ri03eUNHT2ZzVVdiTVY0N0N6RzNyNGkxN1NNVjhLalkwNDNkT09ZQ1R2S3NDeTBKOUJuMG9jU1VCMGxOUVE?oc=5",
-   "summary": "Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance Traders Union",
-   "published": 1797143785,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797144069,
-   "id": "09ab4ee99c7f001a",
-   "score": 0.891,
-   "words": [
-    "bullish",
-    "rises"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e0e1625794dcd57d": {
    "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
    "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
@@ -42547,7 +42487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bba79b3416b0e75e": {
    "title": "Hyperliquid Policy Group Asks CFTC to Allow Onchain Trading Venues - The Crypto Times",
@@ -50706,7 +50646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "18a1f02098948bbd": {
    "title": "St. Louis Fed's Musalem: More Rate Increases Likely as Inflation Runs Hot - Briefs Finance",
@@ -53487,7 +53427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1177599e101dcbd1": {
    "title": "1 FIGHT to SOL - FIGHT to Solana Live Exchange Rate - Bleap",
@@ -53673,7 +53613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ce56db66007f3e23": {
    "title": "1 BLACK to SOL - Blackcoin to Solana Live Exchange Rate - Bleap",
@@ -54113,7 +54053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f3565a8d00d5644a": {
    "title": "Hastra’s SMB token brings US small-business credit to Solana through Kamino - PrimeXBT",
@@ -57228,7 +57168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "98aafd965e6ea054": {
    "title": "1 WHYPE to BNB - Wrapped HYPE to Binance Coin Live Exchange Rate - Bleap",
@@ -57417,7 +57357,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8918216eb6884a98": {
    "title": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October - The Globe and Mail",
@@ -57638,7 +57578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f303a7fd9a75a882": {
    "title": "1 DOF to ETH - Digital Oil Fund to Ethereum Live Exchange Rate - Bleap",
@@ -57886,7 +57826,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2cf55dc25a58f1ed": {
    "title": "1 METANOIA to XRP - Metanoia to Ripple Live Exchange Rate - Bleap",
@@ -57960,7 +57900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3b23bc4498bfe69e": {
    "title": "100 XRP to POL - Ripple to Polygon Live Exchange Rate - Bleap",
@@ -57979,7 +57919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "35fde98b0e6bae35": {
    "title": "GENIUS Act: Ripple, Circle and Paxos Face Five-Week Stablecoin Licensing Deadline - Coinpaper",
@@ -60414,7 +60354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7ea68e5d69879860": {
    "title": "1 POCAT to SOL - Poppy Cat to Solana Live Exchange Rate - Bleap",
@@ -60532,7 +60472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f35064961ff6e78d": {
    "title": "European Construction Industry Under Pressure as Cement Prices Rise 66% and Orders Decline - Kriptofoni",
@@ -61479,6 +61419,154 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "401216571eb32478": {
+   "title": "1 ZTX to SOL - ZTX to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XWnhvOWhEU09TZ29YaklaaGdkQ1FMOE1jWkVVYUlweDczMVFndkF0c2pQb0FITmk2RnZ5Z1RvQVB4czYzVHAyV1RMV1FON2l0TjFyMkNlMG9SZw?oc=5",
+   "summary": "1 ZTX to SOL - ZTX to Solana Live Exchange Rate Bleap",
+   "published": 1797303469,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797316856,
+   "id": "401216571eb32478",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "3079dbcf61411a52": {
+   "title": "1 BOXABL to XRP - BOXABL to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nQUpWYzEtX1pxZkhvX283RllaRWE4Tm41emt0dFFPZ0RoOG5nNVhjaTJwT1l6RjNCblBuOHJHYkVKMl82VXdFOHpvc25xb0dseUIwMzZ0QnB2S2EteWdwX1p3N01UcFE?oc=5",
+   "summary": "1 BOXABL to XRP - BOXABL to Ripple Live Exchange Rate Bleap",
+   "published": 1797309612,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797316856,
+   "id": "3079dbcf61411a52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "e1fe773fe12d22d2": {
+   "title": "Dogecoin fell to $0.0447 amid a crypto sell-off as investors priced in possible Fed rate hikes in 2027. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalJLYzNkRndtOVFMUUlzUGtPWkJXcjREMUJVajFYZ1owOUtYZXBPRndGZmJJUzVLb0dIaXZwWHcxTVNDclVMQjl3NU1DM1BfXzBtNWlLWU5PNURPMGdJUlgyY09MdXNBUEh1R01qMFRTT2dSemFmRTdadzJmQ25TUUp6bjB2WTlOM0pYUGpGMjZIcjlmN3pYanY1alhoMG9JMmZMRTlKTS0?oc=5",
+   "summary": "Dogecoin fell to $0.0447 amid a crypto sell-off as investors priced in possible Fed rate hikes in 2027. Pluang",
+   "published": 1797316503,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797316856,
+   "id": "e1fe773fe12d22d2",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e40b1d872bda21e9": {
+   "title": "Cardano ADA (ADA-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DakhDRG1XQm5JaGxjWWZ6bUtDdmItdWFqSEdjQldJQ1RXd2RoWS1TdVFpRmY5OGswSWs1RmtUMnFpY01qNGFmMzZ6X3NnNXVpdWVaNE5B?oc=5",
+   "summary": "Cardano ADA (ADA-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1797254333,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797316856,
+   "id": "e40b1d872bda21e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f921ea4a54df8d3f": {
+   "title": "REGULATION | Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PZkJ2VjIzSkhZTG5ReGRkTXRmZDBaVkNNSGJrU2RUeGRKQ05aTGRQSllUTGNBT2ZnYXVEejQ1ZVZDa0U3SjJIMHlpYmswUGt2bGtQNGwwdDhVaGFwQ2pIc2VERTRrTWxNOU45MjdMZTRRdXdiQU9XeFpn?oc=5",
+   "summary": "REGULATION | Nigeria Opens Virtual Asset Office to Coordinate Crypto Regulation BitKE",
+   "published": 1797314416,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797316856,
+   "id": "f921ea4a54df8d3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f8ed53a2276de39b": {
+   "title": "ECB Plans Pontes Expansion as France Targets Anonymizing Crypto Tools - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RRnZHbm1IeG14cjYxUEdKMEpHWFdBR0l2dm9mdHFPM21waUNiNUxya01qOW85c2lEX2ptbE9oZHhFWllSUHZJMTFIWnJTZlRkUmpoTGJ3TV9Zd1k?oc=5",
+   "summary": "ECB Plans Pontes Expansion as France Targets Anonymizing Crypto Tools www.tokenpost.com",
+   "published": 1797316037,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797316856,
+   "id": "f8ed53a2276de39b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0f337036329c1b7": {
+   "title": "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDZhMnQ3emxsQXJ2ZkJrcl81S3FrZ3J1YjJBazYwQjlYd19WZmIzY01hQXJuSDRJSWg5T0wtbEN4M2NOWHdfMHJrRHpWaVd0NGRjM3ItRGNCOTNlcXZKMThhNzdfYU90bmF3b2lyV0g1ekpSdlJMNzNpd2hfUi03MmVwRTAzcTBJMTU5ODZhS0d1QzBGSVBGZTM2WQ?oc=5",
+   "summary": "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters Yahoo Finance",
+   "published": 1797313980,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797316856,
+   "id": "f0f337036329c1b7",
+   "score": -0.782,
+   "words": [
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "574197599eda83f1": {
+   "title": "How to Pronounce Nvidia, According to Nvidia - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXdjRUhTZ0VLSnNoRndCLVRpaGlXMWZwQnN6blRjTldsejV6eEM3Si04THlDTEZ5dFZvN3VGWWpBeGxYUDk4clY1WTh3Rk1vc3dsVFVCX0paVUtUNlQzc1NXLTdzYllTS2ZyYzRXRGdLNGpiMkI5cnlIdnNhRUFYUGtB?oc=5",
+   "summary": "How to Pronounce Nvidia, According to Nvidia Business Insider",
+   "published": 1797316440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797316856,
+   "id": "574197599eda83f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
