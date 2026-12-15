@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1763.94,
    "entry_ts": 1797310900,
-   "checked": 1797330676,
+   "checked": 1797331260,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,34 (29 zpráv za 24 h); trend: cena 0,7424 $ pod 50h průměrem 0,7660 $; RSI 14: 32",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": "232",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.42,
-   "last_price": 0.7454,
+   "unrealized": -8.89,
+   "last_price": 0.7456,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -15744,14 +15744,14 @@
   ],
   [
    1797329455,
-   1446.1
+   1445.63
   ]
  ],
  "next_id": 228,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797330676,
-  1446.1
+  1797331260,
+  1445.63
  ]
 }
