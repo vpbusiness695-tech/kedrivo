@@ -15,13 +15,15 @@
    "direction": "short",
    "since": 1797320469,
    "until": 1797327669,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      76
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -36,8 +38,10 @@
    "direction": "short",
    "since": 1797321066,
    "until": 1797328266,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
@@ -157,16 +161,20 @@
    "direction": "short",
    "since": 1797320469,
    "until": 1797327669,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
    "since": 1797319260,
    "until": 1797326460,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-short": {
    "coin": "DOGE",
