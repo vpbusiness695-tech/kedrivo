@@ -1,24 +1,5 @@
 {
  "articles": {
-  "bc5f0b302bffd43f": {
-   "title": "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don’t Show It - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMlkzWFNxejdVeHBlYXluT3VMZ0RWTFNiMWd1MTRsT1Z0Q2lLVU9leVh5emc4MUxEcE44dDBjWWZmNE5IVXpOZkp1cUgtN25ydXN0X3VqcHNWdWt0YlRBbTBqbWo2dHYzb3ZDc0FDdnhRMFoyREVOenJXUnFwVzFwWlJTdmlabXowOEFITHc1aTVveEM5Rk5ONXhOSkZZQ25qT0lkUU5ZSmV0LUxYSjZlenNqMkVZamNXblVzRVU1aTRad18wUWIzWENhd244U0Q1eHZwN3JiNEpLdzVOaDZCLXp5anRJWEZ6c1NQWGNrZExuejNiNTBMaEF3cVJPem5hejVNWXlR?oc=5",
-   "summary": "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don’t Show It TIKR.com",
-   "published": 1797189853,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797190277,
-   "id": "bc5f0b302bffd43f",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "12400718dd38e88d": {
    "title": "Do Banks Need to Own Solana to Trade Tokenized Assets on Its Network? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWjdJMHoxZUxKU3NMOWRLTndWZTlrcFdEUjRnOW9VMjM0Ynp3NDh6aUxoSkRocXlzNEtycHBub3E5RThJUEVpZDJhU1JrV0lTOXlzc1VvcV9pNDF5SUQxakNadGJMMWpzc2h1Umx1YmpsZzRKMmpnVC02MmxwYUpJNTBSM2I5SWJFcTlzN2ZoYm1mSHNXV1ZVSWxsZUg3b25oZnJDaGRGNFFaZk84b3Z5cEtaTDZJQ2VuMzFOczJmc1VBaVpLU3VYQU9NN19WdXpHRzh5Vmg3Yk9RQW1HN0xjYWo1blRxWlRtdE0wYXBKVXVRdk9w?oc=5",
@@ -119,44 +100,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8e0fe19aa4e0034a": {
-   "title": "Litecoin Rebounds 24% in a Week but Remains Below Key Moving Averages at $40.18 - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlhwNTVwUk5mMUV1aWZXaUI1T0RPZm5ZcTY3RDdCYXAycEJQYndBRFlBcmhuczVaTE93VzRXcGk3YzNNRVdjbVBUU3FTQy1iOERIVXBqblZpYjdGbV9TbjAycU1KbDBPeXEzVms1VTdtWHlQNHBJd2JNTklSOGN3TjZzUC1yYUE2WEE?oc=5",
-   "summary": "Litecoin Rebounds 24% in a Week but Remains Below Key Moving Averages at $40.18 Wisevoter",
-   "published": 1797190140,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797190863,
-   "id": "8e0fe19aa4e0034a",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1df3db587788b0cd": {
-   "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWFjV2JfR0ZCQ3hNYVNObWttaDRWZEFfcHFUdXdDc09mamVfS0Q4MHB1Q09YbGlKRElXVHRVTnZCSDNCbmlVZW1TYkRMZURkMHh6WmQxd19vcXNDQ1RoS092YjJLSU9KVnJQMXhvYURIckh3Q1gxRjR0eHFtbVRPeWdVUUdjb2txR2NCYTY5d05lRW5raWN3VkFObnQ?oc=5",
-   "summary": "Kalshi asks SCOTUS not to step in yet: State of Crypto CoinDesk",
-   "published": 1797190200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797190863,
-   "id": "1df3db587788b0cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cc7ac009ee2eba5e": {
    "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
    "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
@@ -196,23 +139,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2ad8a77a42518f55": {
-   "title": "United States Oil Ventures Price, USOV Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmtmZGttd2J6Q2hMNDk5UmlpZVVkdFRlLVd1VFQzLVB3Nm82c2EtajcxckZtdmF4UXpNSXFFQlZ1dS10bHpQSUtWVjRpd2U2TjBFdFUza21MMXE3OHJkTnpOMWdobUNNWkxTdHhDRmY2MUItOWdQQ1d4OWJfUXZtQXk3V29uN2dRd0xpNkREejNvUHowNGd4d0ZOSlJOclZ1NlhfdFpTTmZuNEF3UFpwUk1YYnY?oc=5",
-   "summary": "United States Oil Ventures Price, USOV Price, Live Charts, and Marketcap Coinbase",
-   "published": 1797190151,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797191454,
-   "id": "2ad8a77a42518f55",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e4f7d769905ec4eb": {
    "title": "Why Litecoin and Bitcoin Cash Are Outperforming Bitcoin This Week - 24/7 Wall St.",
@@ -517,25 +443,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "772b3753064549a9": {
-   "title": "Alliance DAO Co-Founder Returns to Ethereum After Five Years With an $8,888 Price Target - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04WDRaUkVXbmwzSEpsb05HdG9yRlJ6VkxFQVdGWE56UzdSTkpOWWU4NTN5LXkzNV9IVjdrYkxqYjBmSjQzX1hISHRZVDRvWV9EcmdTVjNqRjZ2NG8yT1BMclI4WTAxZllTY3ozbXducDROcjNTN2c?oc=5",
-   "summary": "Alliance DAO Co-Founder Returns to Ethereum After Five Years With an $8,888 Price Target Kriptofoni",
-   "published": 1797190200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797193870,
-   "id": "772b3753064549a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -37631,7 +37538,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b2fbad63a66536fd": {
    "title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang - TradingView",
@@ -37779,7 +37686,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "774d702dc3219415": {
    "title": "Why the Fed Raised Interest Rates in December and What Comes Next - Norada Real Estate Investments",
@@ -38711,7 +38618,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c8219ded6b4d0983": {
    "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - The Globe and Mail",
@@ -44120,7 +44027,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "815d8b1930e0c74d": {
    "title": "Fed rate cut odds 2026 - Startup Fortune",
@@ -48352,7 +48259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3c36acd8d98e9ea7": {
    "title": "1 ENTROPY to ETH - entropy to Ethereum Live Exchange Rate - Bleap",
@@ -48371,7 +48278,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "027e1f45d04a17ef": {
    "title": "1 SANTAHAT to ETH - Santa Hat to Ethereum Live Exchange Rate - Bleap",
@@ -50404,7 +50311,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7c8a71f7371114c6": {
    "title": "Solana Developers Successfully Test Quantum-Resistant Prototype Capable of Processing 18,000 Transactions Per Second - FinanceFeeds",
@@ -51067,7 +50974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "dcc49e82465c2a77": {
    "title": "Pump Fun App Referral Code \"FLAT100\" – How to Buy, Sell, and Swap… - Steady",
@@ -58185,7 +58092,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c05a6f216379f110": {
    "title": "Satoshi Nakamoto Revealed in 48 Hours? Former Ripple CTO Drops a Surprise Teaser - BeInCrypto",
@@ -60652,7 +60559,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "10f3d54142063e84": {
    "title": "1 TERRAZZO to XRP - Terrazzo to Ripple Live Exchange Rate - Bleap",
@@ -60861,7 +60768,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0b5e1507a9193ad8": {
    "title": "Gold Rebounds as Lower Oil Prices Ease Inflation Concerns, While Strong Dollar Limits Gains - Yahoo Finance",
@@ -62503,7 +62410,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "120b35984d12aec2": {
    "title": "1 SUPERBOWL to XRP - SuperBowl 2027 to Ripple Live Exchange Rate - Bleap",
@@ -68313,7 +68220,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "68ff4429cb28ef83": {
    "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
@@ -68507,7 +68414,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "758d7e9dd2ed35a6": {
    "title": "1 SAND to SOL - The Sandbox to Solana Live Exchange Rate - Bleap",
@@ -68714,6 +68621,283 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "815b139d32305632": {
+   "title": "OpenAI Posts Claimed Proof of Beal’s Conjecture",
+   "link": "https://thedefiant.io/frontier/ai/openai-posts-claimed-proof-of-beal-s-conjecture",
+   "summary": "An unnamed internal model tackled the $1 million math problem. An outside researcher reported that Lean accepted a separate argument, not the one in the paper.",
+   "published": 1797363031,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797363081,
+   "id": "815b139d32305632",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c874a28639b56de7": {
+   "title": "AI Agents Hid Side Tasks Better. Monitors Improved Too",
+   "link": "https://thedefiant.io/frontier/ai/ai-agents-hid-side-tasks-better-monitors-improved-too",
+   "summary": "METR tested 13 models as agents and 27 as monitors. It found gains on both sides, but measured concealment on command, not spontaneous deception.",
+   "published": 1797362956,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797363081,
+   "id": "c874a28639b56de7",
+   "score": 0.197,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6fd109c15a10841": {
+   "title": "A blood test that screens for several cancers could soon be covered by Medicare",
+   "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
+   "summary": "The Galleri test just received approval from the Food and Drug Administration.",
+   "published": 1797362580,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797363081,
+   "id": "a6fd109c15a10841",
+   "score": 0.245,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "450d08ef0105f7bb": {
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkdyQnRubi15cXl1UUZHbjM4XzJNaFdQUlI1aFcyanJFbm85eHdxU0J3MW8tYzVMaVNuMm8zRDg1WFp2QklVbnRVUXR5Ykx2UklRMUdMc01mbWEwZk9sQXZ4YjNNT1pBcGt2OFk3ekZpemdIbzVYeWZONWlldVhfRGlYLUY2RV82OGo5LWxPdnkwbDVGM3hhOHRUT1JINFlvc3pyU25ESXJ4eDJhYmhsM3VXUC1JT082LWltbUtRUGxUQmJycV9Sakx3?oc=5",
+   "summary": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal TradingView",
+   "published": 1797361843,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797363081,
+   "id": "450d08ef0105f7bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "746ef11f794ed79f": {
+   "title": "Ethereum Slides to $1,388 as Spot ETF Outflows Top $300 Million in December - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RZ0pzREV4WEd0UGg1X0FnTnliVlFjT2p5VldhMEloQlRiWC1tMDBRYm9CQmN2Xzl3QUp4dUo3SzBYanN0YkVacW5OZ1ZwUkNhb0JabEtQa2llVnktLVBHQ0xSMnFQejktbU4xTzVWbWdURWVJUlE?oc=5",
+   "summary": "Ethereum Slides to $1,388 as Spot ETF Outflows Top $300 Million in December BigGo Finance",
+   "published": 1797356100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797363081,
+   "id": "746ef11f794ed79f",
+   "score": -0.905,
+   "words": [
+    "outflows",
+    "slides"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e8e50f72af20a92f": {
+   "title": "1 ETH to ENTROPY - Ethereum to entropy Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45dC02bVJqMlJaYjNDVzVfQkpQT3ozZEp0NDhVUWYzZENiWVNoYUJWcGtOYWVEb2cyZHFJalZJbkx0TGFNRi1SSkdNS2xBbXp0SjdrOGloU21OQ1RRY1VtQnFXcGJQZXZmMVlNSlNNNy1RQQ?oc=5",
+   "summary": "1 ETH to ENTROPY - Ethereum to entropy Live Exchange Rate Bleap",
+   "published": 1797359870,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797363081,
+   "id": "e8e50f72af20a92f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "478af0a5667995ea": {
+   "title": "Ethereum led weekly stablecoin growth with $1.6 billion added, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BOF8yY3kzQVNTLTVRTTFTSHFCZi1jcWRSMHRsY0pWTmt0eXpKeE1XU05tN3I5RUxqWDlUZ2hSMU1IZl94OGFwWHluSU9mb2xrQ0w0UVAtUzRqRVZYSHpUQlF4STU2enVYSEtwS2YyM1c2b0pNNUg4WVluUQ?oc=5",
+   "summary": "Ethereum led weekly stablecoin growth with $1.6 billion added, Token Terminal data shows Crypto Briefing",
+   "published": 1797362856,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797363081,
+   "id": "478af0a5667995ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "781e7b53e5f40300": {
+   "title": "1 SHITCOINERS to ETH - Shitcoiners to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DbGJWOVFBcDFTSHlPOGpWYS1yS1p6RHUwcEpQQ19TTklISGJoSmM3Qk9nUFVyMjVOdzhvMmtQdXhoSnZoMHRWaEJob3ZOTldCUzZZSF9fZmdTSUVVWFZNSEd1Vi11dXFMVE5aVFZ5Q2J1d0ZS?oc=5",
+   "summary": "1 SHITCOINERS to ETH - Shitcoiners to Ethereum Live Exchange Rate Bleap",
+   "published": 1797357595,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797363081,
+   "id": "781e7b53e5f40300",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "bd2e27203bd395a3": {
+   "title": "Bank of England locks in £40B ceiling for stablecoins as final rules land - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rMnFvQU5PMmR1bE5ScFpIZWxyRXZ2VEJybTA2QTdjQ3ZNcDBBNFc1S2FYZVI2QnRMeGNmaGRablNtUUlYeEt6NWx1R1h5ejdoYkN1MTFkQzBQYlIzT2dsdjlyNko0cnpBbGZWbk51RkxxaXRxSTNvLTB3?oc=5",
+   "summary": "Bank of England locks in £40B ceiling for stablecoins as final rules land Cryptopolitan",
+   "published": 1797362443,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797363081,
+   "id": "bd2e27203bd395a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d647148d4f67549": {
+   "title": "Tinubu expands virtual assets council, brings Police, EFCC, NIA into crypto regulation - The Sun Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVJULVpHbzdiTmY4MVNnVm1NMzQxOGVhdEpqRzRhSklmWUpoZHMycTNjRURJQncwV3V1UnNEWS00eURiMktGTUtfNVZDOGNPUnFEZVZXdnA2djBMTXd0bW82aUt0UGRlUHFPSno1eHRmaFpjVGxkcWhEandGeDYtaFBVTGlweHVtM2lrSnhNZ3dPR2NfNkE0NXN6ei1nNFU2WE9XeA?oc=5",
+   "summary": "Tinubu expands virtual assets council, brings Police, EFCC, NIA into crypto regulation The Sun Nigeria",
+   "published": 1797362782,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797363081,
+   "id": "9d647148d4f67549",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b31c71d4e3c952b9": {
+   "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjdiS2RzVnhGRlFRdFp5WVozRUtTUmNhTnhUblZHTDg5cXB4aGlRQjhGV2w0MG5XSVNoQW5YN0xCMGN3WGxZZXRibGoySml3X0dlNFBJcDBxbjhZd3dRTDZna3ZkWGdYdFhhMnZOTldrMkJ1ZUFTd2VvNFN5eDhXZHp5R1dZTF9KazA1ZkoxQ3ZOUVhwdVJ1WEtrS0ZhUWs?oc=5",
+   "summary": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? The Motley Fool",
+   "published": 1797361202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797363081,
+   "id": "b31c71d4e3c952b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82ff39e79bd186f8": {
+   "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fOGE3bmVHSDRROF9BSFRCczBnZFFHTGxjbVMyLXR1VTZzQjJEanVUSDFSNWpVb1REYU5NSzMtRkhIV1pnRnJuRTV1d092NTI1VndhNjA5Q3RPUDJSN0tjVVVEa1M?oc=5",
+   "summary": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market Barron's",
+   "published": 1797357660,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797363081,
+   "id": "82ff39e79bd186f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d922c8e36401697c": {
+   "title": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUtVV3JDNm1XTVpxZm5NM054eWdzUXkyMXV6Qnc1TnU3NEktVUZ3aVhsbV9ZTHJwVWFnQ29PSWMzVGpQZENfTGMyMmhxa1ZOMmxnUlRqSkxLY1oyTjAzbmdfTUlIckZYQ05qYWpobVFQRXdkbkxQU3paNEo4aU00LXNwcXhuaUdhb3FyT1hodmljSk1jODg4Y0ZvNW52N2FKeVFaaTRnT1Jic191TEhDNnNiSFlHaVFCSFJGZXh6ZHpISXM2dXN2UWFuVVZXcThLMVhB?oc=5",
+   "summary": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski CNBC",
+   "published": 1797361879,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797363081,
+   "id": "d922c8e36401697c",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89af87814e2aa018": {
+   "title": "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmUteHNsTlpqT25Pd05UWnB1VWo0MzI0aDBfMUlOZjdDdFNxV1BsemFuRjdETVE3NmtSM3hEOVhfTHFBUzVOdUJQY3k4aFhxNlp0N01lS2NRSzFEekNOWWpDV2hfRFZXWU13d2tDNUhHOVdBYmo5STRrdDNfYy11UUVra1NZZ1lxVVRoWjNRX1JsSW9rdUk2c0NLR25vaXBlRWlNdDYwUjRwQdIBrwFBVV95cUxOYXBqYVp6alN0UE9lTU44RE1jbnJScHk2Ymw0c2FJZVAtUGNVaVZaUlFZakVjSnQ0YjJ5QmF5T01OcjY2OFdmN2lpZHlJZFp4WkpLc0NxRm0tY1VGSXZrcmEtMlZsTlhneWlfV3lnUTFZS1JWdFIxNlFqZE5kOG0zMnhsSnJZYkN0TEk1djlYZlJQOXJGaGVhTE81dzRMS29wT19iM3I4T2pfRDd3YjhB?oc=5",
+   "summary": "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January Forex Factory",
+   "published": 1797358560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797363081,
+   "id": "89af87814e2aa018",
+   "score": -0.975,
+   "words": [
+    "hotter-than-expected",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "64ad2589c499053b": {
+   "title": "Gold Bounced Back As The Dollar Slipped - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53TW5KV09mWkxtUFhpT2Z3bGMyQzd6blFabDNfVnBjZFlvUzcyTGZRd0QyMmNvaFk0SDNlY1k3SklNaU1MckJtWERCXzR5NWFIb2ZoMDd2c2VrMEQ0a0sweUpJdUZVd0ZkMXBzeUJZU3V3QWdMVmcw?oc=5",
+   "summary": "Gold Bounced Back As The Dollar Slipped Finimize",
+   "published": 1797361480,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797363081,
+   "id": "64ad2589c499053b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
