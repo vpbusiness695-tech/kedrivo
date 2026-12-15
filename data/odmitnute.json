@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1438.07,
    "entry_ts": 1797291548,
-   "checked": 1797301876,
+   "checked": 1797302463,
    "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,21 (157 zpráv za 24 h); trend: cena 45 671 $ pod 50h průměrem 46 773 $; RSI 14: 34",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": "227",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.8,
-   "last_price": 45606.6,
+   "unrealized": 6.11,
+   "last_price": 45437.9,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1712.05,
    "entry_ts": 1797300658,
-   "checked": 1797301876,
+   "checked": 1797302463,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": "228",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.14,
-   "last_price": 0.7483,
+   "unrealized": 0.31,
+   "last_price": 0.7491,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -116,6 +116,64 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment −0,24), skóre kvality 46 < 60"
+  },
+  {
+   "id": 221,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 45632,
+   "sl": 46129.43002662679,
+   "sl_initial": 46129.43002662679,
+   "tp1": 44885.85496005982,
+   "tp2": 44637.13994674643,
+   "tp": 44637.13994674643,
+   "qty": 0.034364911076512655,
+   "qty_open": 0.034364911076512655,
+   "risk_usd": 19.3,
+   "notional": 1568.14,
+   "entry_ts": 1797301876,
+   "checked": 1797301876,
+   "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,21 (159 zpráv za 24 h); trend: cena 45 632 $ pod 50h průměrem 46 773 $; RSI 14: 32",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": "229",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.1,
+   "last_price": 45632,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: Fed rate",
+   "news_title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
+   "fees": 0.78407,
+   "slippage": 0.313628,
+   "funding": 0.0,
+   "funding_ts": 1797301876,
+   "trailing": false,
+   "atr": 331.6200177511905,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 29 je přeprodané"
   }
  ],
  "closed": [
@@ -15259,14 +15317,14 @@
   ],
   [
    1797301264,
-   1460.96
+   1464.44
   ]
  ],
- "next_id": 221,
+ "next_id": 222,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797301876,
-  1460.96
+  1797302463,
+  1464.44
  ]
 }

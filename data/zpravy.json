@@ -1,43 +1,5 @@
 {
  "articles": {
-  "9ff02fbcf452b5ba": {
-   "title": "Bitcoin Transfer Error Costs Holder 23.2 BTC as Miner Reaps $1.1 Million - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SQ2h6dE0yQVl4YWFXVW8wLWVWUDdHSDlqMWF4aVY3U0YzaUE4cWw0Q0VFN1djU2c4VjNBdk5uNnZ2Y1FMQ3pXRGtWSW9NVVVGQzdGVQ?oc=5",
-   "summary": "Bitcoin Transfer Error Costs Holder 23.2 BTC as Miner Reaps $1.1 Million bloomingbit",
-   "published": 1797129624,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797130263,
-   "id": "9ff02fbcf452b5ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "42005124ec4c3f6a": {
-   "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MFF5Wk0zeDdELVh3SGV4VDFMYkZsdnVpWklKOGpoUWxrMGVzOEVoM0RGcHRoNDNweHc0VFhhZXJvQzJORThIN0Q3SVdWTlFNblZBNklCSjNVZTYtYW9TM1hrb2daSl9OWFBBOU9ieE5R?oc=5",
-   "summary": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? The Motley Fool",
-   "published": 1797129420,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797130263,
-   "id": "42005124ec4c3f6a",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "134c3fdb9b9375c3": {
    "title": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dlllRFlHbDNLOHJDYm5HS0ljWl83MnZ3dmJ3QTV1TGpOZHJFOWNyU0laWC1RalQ3UFFka2UwOTJUOHlkZ3I2UkF3WnM4VHN6WGhkcHdiekxOSUtKam40YzFR?oc=5",
@@ -40406,7 +40368,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "857b84e73677f258": {
    "title": "1 SOL to AVAX - Solana to Binance-Peg Avalanche Live Exchange Rate - Bleap",
@@ -42739,7 +42701,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "b338a31bb8f3aeb0": {
    "title": "1 JEPA to SOL - JEPA to Solana Live Exchange Rate - Bleap",
@@ -42758,7 +42720,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "4e0d2490e3bbdd99": {
    "title": "1 SOL to OPAIPON - Solana to OpenAI (Ondo Private Market Note) Live Exchange Rate - Bleap",
@@ -42853,7 +42815,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "5abd63157a8174d4": {
    "title": "1 STRK to XRP - Starknet to Ripple Live Exchange Rate - Bleap",
@@ -50085,7 +50047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "18b1d94261a836f0": {
    "title": "Bitwise Crypto ETPs Set for Retail Trading on Borsa Italiana - CoinGabbar",
@@ -50789,7 +50751,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "16ec3dcb61b95455": {
    "title": "Hyperliquid ETFs Attract Inflows as XRP, ETH and SOL Funds Lose $68 Million - Coinpaper",
@@ -51300,7 +51262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "b6c37e09e0ddc5bf": {
    "title": "Ross finance expert on Fed move to raise interest rates for 2nd time in 3 months in bid to curb inflation - University of Michigan's Ross School of Business",
@@ -52195,7 +52157,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "49fe304e8edf7d90": {
    "title": "1 PUMPBALL to BNB - pumpball to Binance Coin Live Exchange Rate - Bleap",
@@ -54471,7 +54433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "59e0e709e507edd5": {
    "title": "XRP price at Dec 14, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -54929,7 +54891,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d2d227486df34475": {
    "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny - The Globe and Mail",
@@ -56358,7 +56320,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b2fbad63a66536fd": {
    "title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang - TradingView",
@@ -56506,7 +56468,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "774d702dc3219415": {
    "title": "Why the Fed Raised Interest Rates in December and What Comes Next - Norada Real Estate Investments",
@@ -57438,7 +57400,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c8219ded6b4d0983": {
    "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - The Globe and Mail",
@@ -57862,7 +57824,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "575fdcb5a9cfea2c": {
    "title": "Bitcoin Sees the Same Signal Before Halving: What Happened in the Previous 4 Cycles? - Koin Bülteni",
@@ -58923,7 +58885,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f1a1349074066c2b": {
    "title": "1 MIND to XRP - OpMind to Ripple Live Exchange Rate - Bleap",
@@ -60010,7 +59972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "375bac2b5576e513": {
    "title": "XRP Posts -7.7% Annualized Funding as Crypto Open Interest Falls - www.tokenpost.com",
@@ -60561,7 +60523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "efa370cde29d4e1a": {
    "title": "1 XRP to CAT - Ripple to Catcoin Live Exchange Rate - Bleap",
@@ -61516,7 +61478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "bfd8f5d24e028202": {
    "title": "Ripple’s XRP Drops 2.46% in One Hour to $0.7413 - www.tokenpost.com",
@@ -62019,7 +61981,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 10
   },
   "bbb7dd31754d9dd3": {
    "title": "1 BNB to CONCENTRIC - Binance Coin to Concentric Live Exchange Rate - Bleap",
@@ -62304,7 +62266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "4e6940a69d39bc1e": {
    "title": "1 GTA 6 to SOL - GTA 6 Intel to Solana Live Exchange Rate - Bleap",
@@ -62323,7 +62285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "586b1985c1712d27": {
    "title": "Chainlink LINK (LINK-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -62563,7 +62525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f303a7fd9a75a882": {
    "title": "1 DOF to ETH - Digital Oil Fund to Ethereum Live Exchange Rate - Bleap",
@@ -62773,6 +62735,99 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "d559c1cd4013b32f": {
+   "title": "1 ACR to SOL - ACR🔥 to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sa3NZa0tGTDIxZlBMWjFFZ1M1SVBqbjNxeGRnOE5lTzhIejJSLUwxaThQanltT3Q3YXM3UXJoczVQUTdJMWJkcno2NU1ETlJkZk1WdDVMZXEtWThMYWo1N09Va3haWk5xQWVMTA?oc=5",
+   "summary": "1 ACR to SOL - ACR🔥 to Solana Live Exchange Rate Bleap",
+   "published": 1797297428,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797302463,
+   "id": "d559c1cd4013b32f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "c887377dee3021b1": {
+   "title": "1 BEFI to XRP - BeFi Labs to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VVZiN2Jqa0FyUENOQTBadEdtcXVKaFlVMUxhM3kyeURzZU95cWhrZmU1LXJ1NG1xQ3JUUHhBb1BOTUFVVF83V1U0X0p3eEtjY3JQeXJubEdIeGs?oc=5",
+   "summary": "1 BEFI to XRP - BeFi Labs to Ripple Live Exchange Rate Bleap",
+   "published": 1797295170,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797302463,
+   "id": "c887377dee3021b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2cf55dc25a58f1ed": {
+   "title": "1 METANOIA to XRP - Metanoia to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IWnp2Y09SNnByZG14MVk2T3lOV0tLVEkwOTk4R0NwSlRYWjdtTkpmclpBVFNvTm1tSVBQSUlqYmxIbVRsaXo4OWM1T0d2NmVWaFlPanlmNTlVbG5oUGRJaA?oc=5",
+   "summary": "1 METANOIA to XRP - Metanoia to Ripple Live Exchange Rate Bleap",
+   "published": 1797264774,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797302463,
+   "id": "2cf55dc25a58f1ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "d8b36407a694fda8": {
+   "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjR6Q3VxM1M2dHU3WmhvZHh4czkyVk5FQXhGVFJJVWtyTFFJTXdBX3JhZTNVNGV4VG1NcUotV1o0Zk93VTZDMkl0WGxnTGg5UzZQQW04WkJTdzRRUlpqdWJodDM3RS1LZkQzYjVpaWZWcjdRb1RhYVlkajZUYzJUSmNwMTlrN05JcS1QTDdRN3M3dTlOYUhOMQ?oc=5",
+   "summary": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 Yahoo Finance",
+   "published": 1797277583,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797302463,
+   "id": "d8b36407a694fda8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "815d8b1930e0c74d": {
+   "title": "Fed rate cut odds 2026 - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HVFo2UWxsdUZGZGw0TWFfYXh6MU04WFZCMVBMYzM4UFJ0RXpwZ0pMc25vWXVWV2lpbUZYTFZwc3FoQ1c3Y0hRSklMUzRMM2tKbWc5d3ozb3oxQU92TldVbDF5U24?oc=5",
+   "summary": "Fed rate cut odds 2026 Startup Fortune",
+   "published": 1797286315,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797302463,
+   "id": "815d8b1930e0c74d",
+   "score": 0.874,
+   "words": [
+    "rate cut"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
