@@ -1,103 +1,5 @@
 {
  "articles": {
-  "8df8a55e2aa44c3b": {
-   "title": "Adam Back backs proposed Bitcoin security upgrade for quantum-resistant signing - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TSzR0WDB2a1phQUo5RkI5QS1YWVVsM21YZ3hpUUYzc2ZqNHJNSi1kYk9OOEMxdTB4cWxWTmNaUDNLNTVLaTB2WWhid3hnMjQ1a0ZWS0xTM04?oc=5",
-   "summary": "Adam Back backs proposed Bitcoin security upgrade for quantum-resistant signing Cryptonews.net",
-   "published": 1797193643,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797193870,
-   "id": "8df8a55e2aa44c3b",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "700be94d835f822a": {
-   "title": "Bitcoin Cryptographer Urges secp256k1 Exit as Critics Demand Proof - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qOGdOV3BwQ3pBUjF6a1hyb3dock02RkFtMkJkVXpzajNqMWxjSlctUFVpUEpLWGZnTmhaLWZpS0pWZ1NUaHhKUXZLVTRkaDdvMi04QnI5Z18?oc=5",
-   "summary": "Bitcoin Cryptographer Urges secp256k1 Exit as Critics Demand Proof Cryptonews.net",
-   "published": 1797193596,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797193870,
-   "id": "700be94d835f822a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8eda0e584e5a8e58": {
-   "title": "Solana needs an hourly close above $57.77 to trigger a rebound - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wN0hvVEV1ZmE5d3RIa2hZYUpnSnZ4Qkxqa2oyQ0ZmZk52ek1KaXYxMnNlalE1YlpyMUY5US1pQlNpN0FSejhkVzNxNHB4R0h2aHg4cEdEOXF1SVk?oc=5",
-   "summary": "Solana needs an hourly close above $57.77 to trigger a rebound Cryptonews.net",
-   "published": 1797193575,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797193870,
-   "id": "8eda0e584e5a8e58",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "195f62ddaca78351": {
-   "title": "Congress advances AI chip-tracking legislation to combat smuggling into China (NVDA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjRielM5eVVaNjdqYWZOZHAwM2t2cXMtUktqcXZGcEtsUUZwdmtWWVBuSE9fcW1DQ0pLYnFMT2VpU0c0TnBpZEwzaGxYbEhlakZHRUdSUzR3MW5MekpoaUtTSk44NG9zaHdSLUpqdHU4SkZkZzNJSThSeXVqNE5hM3FSODZHWUVKOV80S2luVzN5QktHTmpiWnNmNFVjN25sYzE3SG1kVmVmcmNBb3ZLQ2I1Ulpldw?oc=5",
-   "summary": "Congress advances AI chip-tracking legislation to combat smuggling into China (NVDA) Seeking Alpha",
-   "published": 1797193475,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797193870,
-   "id": "195f62ddaca78351",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7fb0332bb40e9ec6": {
-   "title": "Why Litecoin and Bitcoin Cash Are Outperforming Bitcoin This Week - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM1ZENFFKTnFxQjROSEthSzItYlFhQjBEWUt2VzdyeWZqVEdHVEV6U1psaFJ2MWpOakdhYmV0UjRqUC0wcHZES3BxR1VPM2tXWHNndXNKSkdNMkw0aV9saENJdzhVdFVlMXRuZmZBMmFEb0dTNnVOQ08zR29Xcks1SEFlbzd6eWdtNGtnQnBwMW9ramRwMmJvZGJ0UURXbFgyM3pfLUk2OUt1TE9UY2ZHTTNtZFAxZ1F0R2s0RmlHNHRoRVU0OHA1V3RONEVjdDNuWlY2Sm41RklabVdqSTRNX2NBRkE?oc=5",
-   "summary": "Why Litecoin and Bitcoin Cash Are Outperforming Bitcoin This Week The Globe and Mail",
-   "published": 1797193716,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797194461,
-   "id": "7fb0332bb40e9ec6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "40326679a189de8f": {
    "title": "Bitcoin Price Rises To $47.9K As Strategy Inc. Boosts Holdings - MarketForces Africa",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkU4MGdNQzZGaUF6WUhwUjF0WHhJNEYwNkRwcHVzRi1LRE1VeVdiZE04UHhmZUtXNTcwRU5GdU4yMG5NMEhlcVp6d0dlVmhQMFFlRVJTblExV0xYRmxsU3BuY2x6azVaTFJvTU85b3pKWDJfcmtuaVE1MnJkX3RvV1BSUVZ0VlllSmhVTGY4b0E?oc=5",
@@ -113,27 +15,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed161284ec29a4cf": {
-   "title": "Could a $50,000 Portfolio of XRP, Solana and Ethereum Fund Your Retirement? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVFTOHQyRmNuZ25Xd1VQU04zb2haWG50STdJSDRna295WDVORVdrMG9FN0JmclplaDJDNGxUWFdrMzMxYjBmTXhPaWp1SlFqVkR4Rm1SY05ENUNQcGJNVHMyajNHak9tVkRzUjYwY1dPdS1VNFZ4ZF9jQk82WGRfUjRNUThxM1NOU3ZmVjJaenctUDBZaVVtLVlLZ0x5eklFOUlCdk4tSVFldDlnTXQ0VlA1aHhiMXMxTzFHa2ozRF81VUlNWXhoTlRB?oc=5",
-   "summary": "Could a $50,000 Portfolio of XRP, Solana and Ethereum Fund Your Retirement? 24/7 Wall St.",
-   "published": 1797193740,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797194461,
-   "id": "ed161284ec29a4cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -432,42 +313,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "44666064dc1d0bc1": {
-   "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmEyZUViSWtTWGdGN1JQUXFHWnhpMTlNU0xKanFSWU1FRFk3YUZYdGoyNS02MGtyTWVpSTF0d0lDRnhMVVVJemo5SDdnOWp6NlVKTEh2NE14Zm5vQzBENndHWDJsS2Y1bXUzbjlVTDFReFV4QWExTnM3ZVJROTdUajVmQTR6RElDY29LWVNjbnVDRndxU0o3R3NvckNRR2ZrUzY1Qg?oc=5",
-   "summary": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally BeInCrypto",
-   "published": 1797193848,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797198060,
-   "id": "44666064dc1d0bc1",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "9a85ff33d7768237": {
-   "title": "Trump vs. Warsh: The Next Fed Fight Wall Street Should Brace For - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yQXE0bGtZMGlSaE9xYTNJYUlWeHh1MlpDalVRaXBxVkowcnFueWhJbXJNSUtiT1l6NEl2ZWlKdEhuNnBiTEl3V3JKWi1uV1RVd3kzRDA5N3NWOGh2QWhXblh1TTFXYTA2R1c1X01GZGRFUEVjM0E?oc=5",
-   "summary": "Trump vs. Warsh: The Next Fed Fight Wall Street Should Brace For BigGo Finance",
-   "published": 1797193500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797198060,
-   "id": "9a85ff33d7768237",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "97294fe4ec661438": {
    "title": "Bitcoin Cash Price (BCH - USD) price chart - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdFFHbFJsbkdndEp6VGxqX3RhWGpRUGhaMVZZYjN5b1NpcFVMTU4yYlFVbFRseDlNNWFSbHRuZGNvWExXZlk2NVozSDAyejhzNnozSjgydGJDZ2hmZUhabnAtZVA?oc=5",
@@ -543,25 +388,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "f0bf32245d0bab53": {
-   "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44bjVnZWtWYWhINmN5TjVET3RWMXppN1gybjdsbERTU0tMN0tWMllURzYtTDV2bUNzTVVhcEtwR2lyVUtIekZ4V2dMdVhDMDFZWGt6WE5VZWxwOGh5ZkVnR19XSkVPYlhsdWI1MWQyOA?oc=5",
-   "summary": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally BeInCrypto",
-   "published": 1797193848,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797198497,
-   "id": "f0bf32245d0bab53",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 3
   },
@@ -2188,25 +2014,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "ee66b2fc897f8b2d": {
-   "title": "Scaramucci Makes Case for $20 Trillion Bitcoin - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04WE9yTzBpSjdGWGZlZVVSTVNudk5RbzZFMzNqdXRCXzRUa2RDU0Q3YVd6ejQ1aDVyYkhaZW5qbEpSaHU0N0xjVEZWajBOTXNsVmNmMm1GMVY?oc=5",
-   "summary": "Scaramucci Makes Case for $20 Trillion Bitcoin Cryptonews.net",
-   "published": 1797193643,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797207659,
-   "id": "ee66b2fc897f8b2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "62b61141779ebde9": {
@@ -37214,7 +37021,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3cf4b54392fcb5f3": {
    "title": "Joseph Lubin: \"Ethereum Has Already Won the Category\" - Decrypt",
@@ -47060,7 +46867,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4341f1a18bce7ac4": {
    "title": "10 XRP to USDC - Ripple to USD Coin Live Exchange Rate - Bleap",
@@ -47783,7 +47590,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a33227345c109346": {
    "title": "Tracker: The Federal Reserve’s Balance Sheet Assets - The American Action Forum",
@@ -63205,7 +63012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "508437d1f96730ff": {
    "title": "Dogecoin price on Dec 15, 2026 at 8am EST Crypto Prediction Market - Robinhood",
@@ -63573,7 +63380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ba5ce6fc54d22a67": {
    "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -66097,7 +65904,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8c4479b106e6f0d7": {
    "title": "Altcoin to Be Delisted From Binance: Price Drops 18%! - Koin Bülteni",
@@ -69371,6 +69178,184 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "26158a9274ead932": {
+   "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+   "link": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
+   "summary": "The turbulence of President Donald Trump-backed World Liberty Financial’s token last month resurfaced Tuesday.",
+   "published": 1797366085,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797366676,
+   "id": "26158a9274ead932",
+   "score": -0.291,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4809e8a82c7b4638": {
+   "title": "AI Labs, Meta Disclose Russian War Recruitment Takedowns",
+   "link": "https://thedefiant.io/frontier/ai/ai-labs-meta-disclose-russian-war-recruitment-takedowns",
+   "summary": "Investigators say ads promising civilian jobs led applicants to recruiters and an app that could track their location.",
+   "published": 1797366599,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797366676,
+   "id": "4809e8a82c7b4638",
+   "score": -0.537,
+   "words": [
+    "war"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0c52a9ebd880e3f": {
+   "title": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+   "link": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+   "summary": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies.",
+   "published": 1797366180,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797366676,
+   "id": "b0c52a9ebd880e3f",
+   "score": -0.519,
+   "words": [
+    "selloff",
+    "tariff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29dc1e98873cfe38": {
+   "title": "WisdomTree Physical Ethereum ETC (WETH.PA) - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03anVveU5PbWphazltSm1VTFJQd3dZR1R0aWtsX2N2WE1KU2p6Y1BqeXF2aG8tYl91a0loUFRxQUktcjFoSk1qa1hmSW9iR3JZRVZ6Ry1PSUkzMXlUV0ctT1dn?oc=5",
+   "summary": "WisdomTree Physical Ethereum ETC (WETH.PA) Yahoo! Finance Canada",
+   "published": 1797355096,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797366676,
+   "id": "29dc1e98873cfe38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bce4fde46ea0f9d1": {
+   "title": "Ethereum Faces $2 Billion Staking Exit Queue as Glamsterdam Upgrade Seeks to Lift Daily Withdrawal Cap More Than Fivefold - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEVThxYmM0UnVuY3o5YkVjZHJhbHpZRjBVbmtadWlleV9OZzNma19HWWVMY2ZwWDFsV2xTUUd1bkJ0NDl2akFwWFQyX3hwNC1ibzhCUA?oc=5",
+   "summary": "Ethereum Faces $2 Billion Staking Exit Queue as Glamsterdam Upgrade Seeks to Lift Daily Withdrawal Cap More Than Fivefold bloomingbit",
+   "published": 1797366133,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797366676,
+   "id": "bce4fde46ea0f9d1",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db0521318cb08459": {
+   "title": "1 XRP to DRKT - Ripple to DAREKATO Official Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HVVBJelJnX1c1T21SaGFvdXJZQlVnWlZEWGFEaEROMzByM01PcnZGVzEzYUJQbGVncVVvTXZlSGpYRzhzVGtJX1I1UnU5b09aTmxqaFRnNFViQjQ?oc=5",
+   "summary": "1 XRP to DRKT - Ripple to DAREKATO Official Live Exchange Rate Bleap",
+   "published": 1797359598,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797366676,
+   "id": "db0521318cb08459",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "bbf065ceb5cf28e8": {
+   "title": "Hoskinson: Ouroboros Leios to Speed Cardano Quantum Upgrade - ZyCrypto",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UZXh4Yng0a2NFd1FGWDMtSHlzUEdhdHY4bmxHbGk2M0x2Tk1ybFpwd3NFTGJmQmJVMDJSTlRCbnQ1VFdaLVU0SE9QdndxS285bGVNWUdiUlRobGliZk00T2I4SGV0ZXdnY2xDYlJiYm1lbGM1TzRBazNMUQ?oc=5",
+   "summary": "Hoskinson: Ouroboros Leios to Speed Cardano Quantum Upgrade ZyCrypto",
+   "published": 1797365879,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797366676,
+   "id": "bbf065ceb5cf28e8",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed1185bb67d4811c": {
+   "title": "Vet Analyst Says 80% XRP Price Rally’s On The Horizon, But This Level Must Hold First - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnNmUVRMUExiY1NyVmdFWm1HbGstcU9VZHB4c3lMbDg1cHc0LXFDX0tFQ0ZWa0luTUtWR1o0R1E5NHFBZjVuZXBadnFjZHI1cFd3U3JydXpjcERBT3BLZXhQSHlLWS1QdnRWdE5pdmNLSWlJU1Q0NExreXJnMjJkaHNB?oc=5",
+   "summary": "Vet Analyst Says 80% XRP Price Rally’s On The Horizon, But This Level Must Hold First DailyCoin",
+   "published": 1797366300,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797366676,
+   "id": "ed1185bb67d4811c",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cf95d42fd7a40db": {
+   "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdjUzWUh1R2g3RnNsMUJaUE5udXhQaHlIQmQ1UjJmaEZGellsWGFuYVFQOFpsc1BZQmxYdW9PYmdGb21veHNyR01KV2V6UjkzelMycWxoLWs4enJMVTdlUDJWWWxyWGlOWkJRanFxQnV4SEFITDZDVEdDV2Fiak5nTTBJSjB4enFfRl9yY1JibnVlcFJ6Qmt2dDRKbzhobUZIVWpITEt5ZWdmaVRPQjlvM25hYVh2MUo2MGxJZzEzQlJuc3plVmxXcFhoOXVKWXN2TW04cDhvTQ?oc=5",
+   "summary": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall The Block",
+   "published": 1797366060,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797366676,
+   "id": "7cf95d42fd7a40db",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
