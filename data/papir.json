@@ -6,25 +6,25 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 45664,
-   "sl": 46212.57843966305,
+   "sl": 45664,
    "sl_initial": 46212.57843966305,
    "tp1": 44841.13234050543,
    "tp2": 44566.84312067391,
    "tp": 44566.84312067391,
    "qty": 0.03364475062560149,
-   "qty_open": 0.03364475062560149,
+   "qty_open": 0.016822375312800744,
    "risk_usd": 20.62,
    "notional": 1536.35,
    "entry_ts": 1797291548,
-   "checked": 1797307289,
+   "checked": 1797307864,
    "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 16.07,
-   "last_price": 45155.5,
+   "tp1_hit": true,
+   "partial_pnl": 13.84,
+   "unrealized": 28.33,
+   "last_price": 44709.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: Fed rate",
    "news_title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
-   "fees": 0.768177,
-   "slippage": 0.307271,
+   "fees": 1.145344,
+   "slippage": 0.458138,
    "funding": -0.037627,
    "funding_ts": 1797292800,
    "trailing": false,
@@ -55,32 +55,33 @@
      "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
     }
    },
-   "base_risk_usd": 20.62
+   "base_risk_usd": 20.62,
+   "tp1_ts": 1797307680
   },
   {
    "id": 73,
    "coin": "XRP",
    "direction": "short",
    "entry": 0.749761,
-   "sl": 0.7571588815392988,
+   "sl": 0.749761,
    "sl_initial": 0.7571588815392988,
    "tp1": 0.7386641776910519,
    "tp2": 0.7349652369214025,
    "tp": 0.7349652369214025,
    "qty": 1219.7604255823157,
-   "qty_open": 1219.7604255823157,
+   "qty_open": 609.8802127911579,
    "risk_usd": 10.31,
    "notional": 914.53,
    "entry_ts": 1797300658,
-   "checked": 1797307289,
+   "checked": 1797307864,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 8.83,
-   "last_price": 0.742,
+   "tp1_hit": true,
+   "partial_pnl": 6.77,
+   "unrealized": 13.05,
+   "last_price": 0.7379,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -91,8 +92,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: solana",
    "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
-   "fees": 0.457264,
-   "slippage": 0.182906,
+   "fees": 0.682512,
+   "slippage": 0.273005,
    "funding": 0.0,
    "funding_ts": 1797300658,
    "trailing": false,
@@ -111,7 +112,8 @@
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 10.31
+   "base_risk_usd": 10.31,
+   "tp1_ts": 1797307680
   }
  ],
  "closed": [
@@ -5748,14 +5750,14 @@
   ],
   [
    1797305477,
-   2086.96
+   2103.44
   ]
  ],
  "next_id": 74,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797307289,
-  2086.96
+  1797307864,
+  2103.44
  ]
 }
