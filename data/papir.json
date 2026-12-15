@@ -16,15 +16,15 @@
    "risk_usd": 10.31,
    "notional": 914.53,
    "entry_ts": 1797300658,
-   "checked": 1797310263,
+   "checked": 1797310900,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.77,
-   "unrealized": 12.13,
-   "last_price": 0.7394,
+   "unrealized": 9.69,
+   "last_price": 0.7434,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -51,12 +51,68 @@
      "why": "BTC za 4 h -2.1 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.31,
    "tp1_ts": 1797307680
+  },
+  {
+   "id": 74,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 55.49,
+   "sl": 56.14090176330432,
+   "sl_initial": 56.14090176330432,
+   "tp1": 54.51364735504352,
+   "tp2": 54.18819647339136,
+   "tp": 54.18819647339136,
+   "qty": 14.349420183170809,
+   "qty_open": 14.349420183170809,
+   "risk_usd": 10.46,
+   "notional": 796.25,
+   "entry_ts": 1797310900,
+   "checked": 1797310900,
+   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,21 (17 zpráv za 24 h); trend: cena 55,49 $ pod 50h průměrem 56,83 $; RSI 14: 40",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.56,
+   "last_price": 55.49,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
+   "fees": 0.398125,
+   "slippage": 0.15925,
+   "funding": 0.0,
+   "funding_ts": 1797310900,
+   "trailing": false,
+   "atr": 0.4339345088695478,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.46
   }
  ],
  "closed": [
@@ -5760,14 +5816,14 @@
   ],
   [
    1797309079,
-   2104.4
+   2101.4
   ]
  ],
- "next_id": 74,
+ "next_id": 75,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797310263,
-  2104.4
+  1797310900,
+  2101.4
  ]
 }

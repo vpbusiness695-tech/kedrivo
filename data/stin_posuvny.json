@@ -16,15 +16,15 @@
    "risk_usd": 20.62,
    "notional": 1536.35,
    "entry_ts": 1797291548,
-   "checked": 1797310263,
+   "checked": 1797310900,
    "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 13.84,
-   "unrealized": 29.86,
-   "last_price": 44618.6,
+   "unrealized": 26.03,
+   "last_price": 44846.3,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 10.31,
    "notional": 914.53,
    "entry_ts": 1797300658,
-   "checked": 1797310263,
+   "checked": 1797310900,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.77,
-   "unrealized": 12.13,
-   "last_price": 0.7394,
+   "unrealized": 9.69,
+   "last_price": 0.7434,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -118,6 +118,63 @@
    "orig": "papir:73",
    "tp1_ts": 1797307680,
    "trail_best": 0.7371
+  },
+  {
+   "id": 131,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 55.49,
+   "sl": 56.14090176330432,
+   "sl_initial": 56.14090176330432,
+   "tp1": 54.51364735504352,
+   "tp2": 54.18819647339136,
+   "tp": 54.18819647339136,
+   "qty": 14.349420183170809,
+   "qty_open": 14.349420183170809,
+   "risk_usd": 10.46,
+   "notional": 796.25,
+   "entry_ts": 1797310900,
+   "checked": 1797310900,
+   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,21 (17 zpráv za 24 h); trend: cena 55,49 $ pod 50h průměrem 56,83 $; RSI 14: 40",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.56,
+   "last_price": 55.49,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
+   "fees": 0.398125,
+   "slippage": 0.15925,
+   "funding": 0.0,
+   "funding_ts": 1797310900,
+   "trailing": true,
+   "atr": 0.4339345088695478,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.46,
+   "orig": "papir:74"
   }
  ],
  "closed": [
@@ -9321,14 +9378,14 @@
   ],
   [
    1797309079,
-   2153.3
+   2146.47
   ]
  ],
- "next_id": 131,
+ "next_id": 132,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797310263,
-  2153.3
+  1797310900,
+  2146.47
  ]
 }

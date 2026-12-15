@@ -23,35 +23,38 @@
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
-   "since": 1797244859,
-   "until": 1797252059,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797310900,
+   "until": 1797318100,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     74
+    ]
+   ]
   },
   "XRP-short": {
    "coin": "XRP",
    "direction": "short",
    "since": 1797300658,
    "until": 1797307858,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      73
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1797069059,
-   "until": 1797076259,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797310900,
+   "until": 1797318100,
+   "status": null,
+   "trades": []
   },
   "AVAX-long": {
    "coin": "AVAX",
