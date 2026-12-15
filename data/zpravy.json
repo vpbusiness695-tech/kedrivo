@@ -1,22 +1,5 @@
 {
  "articles": {
-  "139047e801c366ed": {
-   "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
-   "link": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
-   "summary": "Microsoft’s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services.",
-   "published": 1797202174,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797202236,
-   "id": "139047e801c366ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c6dd7e93553fbe30": {
    "title": "How Much Would XRP Need to Gain to Recover Its 2026 Losses? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONVZ2MXFrcUVnVXo1MEp3bWtBa0ZtQXFxS3ZhamUtRjlZd19WWWZEN2JwN1NuX2pqYUt0aFlacTZkLUNJZ0RkRFhnMXBleGZ3UjJlRDFLcE45dGlZZmJOS1dGemNvdjRpZkJOSk94MWl1azVoTzBfUVdlYnVLOF93LW5iNi1FdjNIZnZqQkw4em9jMjFvSlFlNEl2ZWJHdmZJd18xX0Fjb2F2bXV4Y3JkcVYxRVZ2bW1a?oc=5",
@@ -37,42 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e6acfcb8c44dea17": {
-   "title": "5 Economic Tests for Gold After the Fed's Rate Hike - U.S. Gold Bureau",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LNS1Tc2k5M0I1bGdWSnpNZEVPQVNOV1JRdFR1YnJ1dC10WEw3RUstQXkzQlV2N09GbVVuYk5DS3NJTlFTZU4xbVdTZGxYSUNHcFdZT3R5X3FCT0RQbGNDaEV0elhaQzVfUnhOSWZn?oc=5",
-   "summary": "5 Economic Tests for Gold After the Fed's Rate Hike U.S. Gold Bureau",
-   "published": 1797202066,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797202882,
-   "id": "e6acfcb8c44dea17",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "44f9771d88ec4256": {
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-   "published": 1797202051,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1797202882,
-   "id": "44f9771d88ec4256",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a3d91de6aa77bc38": {
    "title": "Even With Bitcoin Down 74%, Strategy Says It Can Weather the Storm on Reserves; $2.02 Billion for Preferred Stock Buybacks - BigGo Finance",
@@ -246,27 +193,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2c6a1b680f7965a2": {
-   "title": "BSCN Debrief: Bitcoin's record losing streak is on the line - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sYlREOE1KSHc5STB4dGxMWWxSajU1dDJCSUVkTWRBR2RuQnhBTXhabUxtT0dLVDFWVFFz?oc=5",
-   "summary": "BSCN Debrief: Bitcoin's record losing streak is on the line Howl.Link",
-   "published": 1797201829,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797204676,
-   "id": "2c6a1b680f7965a2",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fa824ab33f6064e7": {
    "title": "What Could Chainlink, Avalanche and Hedera Be Worth if Bitcoin Hits $70,000? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUhFVktrY1o5dWt4a0pENTQwT2MycTFHR3ZVbUxLSy0xbU9DX2VJRGpqZEV5SlJHS3kyaDNfVEdIMUJiNHhoNTlUMTZfMFhQYlJaNWlVUDNaSWJmZndLb2pOQWZKZlp0S2NqTVJic2ZJX1BLSzNtdGdXTWg1LXc5LWFGY0Q3djltWVQ3NHRSYVVwRWJzcmxaX0llT2RkWDZiU3JYTDdlZzF0eFFHb21iS09seE9tU0dseEllVHVFV3EzNTJrTC1DZUhjOA?oc=5",
@@ -419,23 +345,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "54b72d95dbc9b42a": {
-   "title": "Optimism Cuts About Half Its Staff, Says Laid-Off OP Labs Engineer - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOUhvQ3prSUcxRG92cVZqam9QeEZfdFpuQTZvb0UzcFRqX1Y2Nmp6SXdRTmZEakVGWjdGaTJacnNRaUZsV1FWeXJXMlZTeC10TmpNQk1PbTMxRkVMQ2l1aUljY3R1ZXlEdjg2amJMQTE1a0JiS3lnWjV5Wk5FQVZ3OGJpRlhSUnhDNDk0WUQ1NmxiUHdULWc?oc=5",
-   "summary": "Optimism Cuts About Half Its Staff, Says Laid-Off OP Labs Engineer CryptoPotato",
-   "published": 1797201840,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797205254,
-   "id": "54b72d95dbc9b42a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c1a7b2376ed37aa5": {
    "title": "Microsoft President Brad Smith Urges Congress to Tighten AI Rules Before Major Incident - bloomingbit",
@@ -15867,25 +15776,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "c59a87952f7c13e5": {
-   "title": "1 CRAP to BNB - WHAT THE CRAP to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41eklOa3Yxc2QtazBIVzhuQnpIZDNkUTRMbWxDSWdzWEdCZjkwbWdSMmR5NzFDV2UwbjdjN3lTMTBQUHFNaDh2Z2NOWUVqVmZyRmh3QWxVZm1vNGp0dkI4MjJ5dVk3ZkE?oc=5",
-   "summary": "1 CRAP to BNB - WHAT THE CRAP to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797201864,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797248456,
-   "id": "c59a87952f7c13e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "0f00f78b78569ccf": {
    "title": "1 BNB to OSOR - Binance Coin to Official Saudi Oil Reserve Live Exchange Rate - Bleap",
@@ -48082,7 +47972,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c0ee7e9b1ac109b8": {
    "title": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years? - The Motley Fool",
@@ -54650,7 +54540,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b96ffe68749bd4f4": {
    "title": "Farm Debt in 2027: 75% of Agricultural Lenders Expect More Loan Restructuring - AgroLatam",
@@ -55633,7 +55523,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b1c4eaa52d28344d": {
    "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries - Yahoo Finance",
@@ -66844,7 +66734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2f1309d9c192fb1e": {
    "title": "1 MCSTR to BNB - McDonald’s Strategy to Binance Coin Live Exchange Rate - Bleap",
@@ -69241,7 +69131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eca77e736f1d7351": {
    "title": "Does Donald Trump Support XRP? What His Public Statements Show - Yahoo Finance",
@@ -69511,7 +69401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9a3d37c9b896bd4c": {
    "title": "1 TESSERA to XRP - Tessera to Ripple Live Exchange Rate - Bleap",
@@ -69840,7 +69730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "265a51aeea901dda": {
    "title": "The memecoin market cap fell 78% from September 2025 – Dogecoin leads the decline - Cryptonews.net",
@@ -70185,7 +70075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9a259c4ed4cfa50e": {
    "title": "1 BALLCHY to XRP - Ballchy to Ripple Live Exchange Rate - Bleap",
@@ -70544,7 +70434,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "347559b75b19dda5": {
    "title": "1 UPDUCK to XRP - UPDUCK to Ripple Live Exchange Rate - Bleap",
@@ -70563,7 +70453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "80bc89019d76b16c": {
    "title": "1 BOX to XRP - Stonkbox to Ripple Live Exchange Rate - Bleap",
@@ -70582,7 +70472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1e884ef25bc55cac": {
    "title": "1 Q3B to XRP - Q3B to Ripple Live Exchange Rate - Bleap",
@@ -71195,6 +71085,97 @@
    "words": [
     "up"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "168f14edfee4e1c2": {
+   "title": "1 DORAL G20 to ETH - Doral G20 Summit to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12dHdFVk1keVdzNERpOHk1NnJFQVBWc2k3Yi1xNmVXRmV4bXg3aUFnSGlZUUQ1LVhScm9rekFuS3JPMi0yWG91UV9YZ0JSNGJDRnkyZE5faGF1WnM2QlpHdzNR?oc=5",
+   "summary": "1 DORAL G20 to ETH - Doral G20 Summit to Ethereum Live Exchange Rate Bleap",
+   "published": 1797368718,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797375060,
+   "id": "168f14edfee4e1c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "c4a222e628296273": {
+   "title": "1 HAMUNIGIRI to SOL - はむにぎり to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHT1h0dzZDMlBuN3FjME9JV2hUMzJzcnJEa1VkU2tWTWltTFRIOHhRbnNES241N0dWaXQyWHRDazNwSjE0bVpKYVVsT3AwQkJFMlBwenR1Y2ppVG9Vakg0VkFERHNKUlVUMTgxa1htMzlFMER0YmZpUw?oc=5",
+   "summary": "1 HAMUNIGIRI to SOL - はむにぎり to Solana Live Exchange Rate Bleap",
+   "published": 1797368975,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797375060,
+   "id": "c4a222e628296273",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "885e7c307aff69b0": {
+   "title": "1 ENERGY to XRP - Energy Coin to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10YlhPU0hPQUZBUm9mWGZkWHhidXN0dy1ZWm14NnhvcXFLM1JXemVrYmxLaEd6X1A2REtFRHk3WG1kaGdOT3VOSTQ4VkNyMFpyNVpMOHRadkRpTnJRVHpqSmVDaEtLRjNvRGlKYmxRYXk?oc=5",
+   "summary": "1 ENERGY to XRP - Energy Coin to Ripple Live Exchange Rate Bleap",
+   "published": 1797369176,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797375060,
+   "id": "885e7c307aff69b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "e5c5ee18f9af8135": {
+   "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdQWGFBZnYyN0dqWTBreVVscWp5T2M5S0FQNndSdncyUkZvb0tGWk1GZ2xuQ25xeDlyakl0T2drVDY4RkFvZjh1RW9lY2YyYzdfNi1CTzNtUldnMWc4VWozdEJaMVZvRGdiV0tNanNoMGFtN2s2NUFPNlA0d1dmYlVZMUZHSjgxb043bU53SVBlOXN4RzlDMXFlaFE?oc=5",
+   "summary": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors Yahoo Finance",
+   "published": 1797326522,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797375060,
+   "id": "e5c5ee18f9af8135",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "00b134c5406db07a": {
+   "title": "2 AI Stocks That Could Be the Next NVIDIA by 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wNHNIcG93TS1fTWNsZjJkcnFLQmhxTGlaWk16N1BZUWhmbVhSRFZjejhpeDAybGY0OXh3ZFV6QTVaUzh5Tm80M3VVbEtaWFl2clZBTE85alVBM2xiOERuMDUtOE9BYi1NZ041ZG1fUkQydkpiTnBEYg?oc=5",
+   "summary": "2 AI Stocks That Could Be the Next NVIDIA by 2027 Nasdaq",
+   "published": 1797361200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797375060,
+   "id": "00b134c5406db07a",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
