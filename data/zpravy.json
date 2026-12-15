@@ -1,105 +1,5 @@
 {
  "articles": {
-  "12400718dd38e88d": {
-   "title": "Do Banks Need to Own Solana to Trade Tokenized Assets on Its Network? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWjdJMHoxZUxKU3NMOWRLTndWZTlrcFdEUjRnOW9VMjM0Ynp3NDh6aUxoSkRocXlzNEtycHBub3E5RThJUEVpZDJhU1JrV0lTOXlzc1VvcV9pNDF5SUQxakNadGJMMWpzc2h1Umx1YmpsZzRKMmpnVC02MmxwYUpJNTBSM2I5SWJFcTlzN2ZoYm1mSHNXV1ZVSWxsZUg3b25oZnJDaGRGNFFaZk84b3Z5cEtaTDZJQ2VuMzFOczJmc1VBaVpLU3VYQU9NN19WdXpHRzh5Vmg3Yk9RQW1HN0xjYWo1blRxWlRtdE0wYXBKVXVRdk9w?oc=5",
-   "summary": "Do Banks Need to Own Solana to Trade Tokenized Assets on Its Network? 24/7 Wall St.",
-   "published": 1797190380,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797190863,
-   "id": "12400718dd38e88d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aa29b6968692dc92": {
-   "title": "Do Banks Need to Own Solana to Trade Tokenized Assets on Its Network? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV0VHa2s1YU1JYXNRNnpuQU1KeDIzSzAyazVjaFNBOUktX3NYVXlQSHpWRUFjLVNfN2pUb25pVkZMTzZDeVhJblJ2LS1XcWZYV2lBdS1sSDlFb2xzeDlZQWt1WFQ4aHAyNFVXV0FTTlpJNURtX090RU5CTkt3NHJSRHluWlBFMDl5VXVpU2NaUFg0cy1WMDl1b2xINGlWWmJKd2hqbUhEZV83NXhFc2hMSkNoNC0zb0xXUHh0a3k1MVRQTHpyTWc?oc=5",
-   "summary": "Do Banks Need to Own Solana to Trade Tokenized Assets on Its Network? 24/7 Wall St.",
-   "published": 1797190380,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797190863,
-   "id": "aa29b6968692dc92",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "46e5fd622292bcdb": {
-   "title": "What Is AU79 Crypto? Gold-Themed Solana Token Falls 13% - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY2FZX0drVGlPaE9jZ3lSbzJOYXpZd3dwWTNqUGFPTXdYUWhXenBob1lPQjY1SllndXI3RG9GV1BENHQ1b2JyMnNrZEQzckVWUWpKbnhwTXpOTGJtalpUQmc0U2xsdmZCSEtlbXdHb0lxWjRkX2JfMk5GTmhPY1QzUTFNSEU0c3JyT3NYQlcwV1Ita0pHSDBBSUhwSFR4Z0E?oc=5",
-   "summary": "What Is AU79 Crypto? Gold-Themed Solana Token Falls 13% Bitcoin Foundation",
-   "published": 1797190760,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797190863,
-   "id": "46e5fd622292bcdb",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5687375b0f184bde": {
-   "title": "Best Web3 Wallets 2027: Top Crypto Wallets for DeFi - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeU9mZ0tNcUdYYjJzLUhHTHNwVXJiSmtlcGx6WUJhU0RGLXlEb0dSeUVERHRJODMxTHFKVkRNOWpNQWNhclJwWWkxTHY5MUVQMFNhMnpNc3VRT00tbTRyMy01Uk42cG1BZE12b0tDUEpVZTVpSTRlTHJ2cDRzbVpNZXVTTQ?oc=5",
-   "summary": "Best Web3 Wallets 2027: Top Crypto Wallets for DeFi Bitcoin Foundation",
-   "published": 1797190759,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797190863,
-   "id": "5687375b0f184bde",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a855725950cf929f": {
-   "title": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZC1qdF9mZzlHZVNHb1BCUkRxM0F0SmZvMHNzVy1RTUhxd01BdlNoZGRJMDhvLUhuTFExYkIxeDc4dkh3QWlpMjM4Z3M3S1dXbDJLcDZsOU00MzBRdkUtSElCWG5FZTFBaURTMDF5RVdUYzEyZHc?oc=5",
-   "summary": "Litecoin's 24% Weekly Surge Stalls at $45.68 as Sellers Defend Key Ceiling BigGo Finance",
-   "published": 1797190500,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797190863,
-   "id": "a855725950cf929f",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cc7ac009ee2eba5e": {
    "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
    "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
@@ -501,25 +401,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4d11169d1068979e": {
-   "title": "ARK Invest sells another $6.9 million in Nvidia shares as stock slides - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5acXNyNmxqU2pETkF3emEwcjBSbUFxRlN1eXhhY2p6VF94QjNEQWJoQ1VWVXNIVi1uRFdYY1FGVE5kVnMwWWV2WFZxV2pDemswYlFNQTg5QldBSGN0TmdIbmZtQzlOT0FheFZ2bWU4blIwQVFWMlJRb3I0WWM4QQ?oc=5",
-   "summary": "ARK Invest sells another $6.9 million in Nvidia shares as stock slides Crypto Briefing",
-   "published": 1797190661,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797193870,
-   "id": "4d11169d1068979e",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1058,27 +939,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "eb9b3ab88c77a71d": {
-   "title": "Ethereum Price Analysis: ETH Bounce Hits Critical Wall – Is a Liquidation Sweep Below $1.4K Next? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZTVLUzNCT3J6T1Q2b2RXdk1RbHAxRHFaRk5MRlZIUGFjRXNyNmdsOFg4QjRwZVlKTnMxNzZmYmNnV1RkX3VKaVc1cGZRYlBkSVNZSGx4ckFwUURHNXFNcmk3UkJ5OEFmQkd2b3o3bUxwdE9HTVpuUWFFNE5GTGV0Sk5IWFJrcnFhVUc5M29SS1V1QmVZMUVjU2tWaUxpTlJZSEFFUG5Ib0Q1Q3VvYy1ZTkJoNGtlWnF1Sl8xYWlpOWFBT25iR3VGRml3Yw?oc=5",
-   "summary": "Ethereum Price Analysis: ETH Bounce Hits Critical Wall – Is a Liquidation Sweep Below $1.4K Next? CryptoRank",
-   "published": 1797190818,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797198060,
-   "id": "eb9b3ab88c77a71d",
-   "score": -0.716,
-   "words": [
-    "liquidation"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -4316,25 +4176,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "013a7bca4c524d04": {
-   "title": "1 CRAP to XRP - WHAT THE CRAP to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03S0NNbDhYVFBYZHdqVnhtS1hOU3k3Rl9IT1V4Q0RkZmd6TWc1SWJKUWhWVHN2NVFENU1kb3E1TURwYzRWS2RoUU82bjBFRkM5SV9JNzRkVW4zZGhKZkxESEx3bnZsbkU?oc=5",
-   "summary": "1 CRAP to XRP - WHAT THE CRAP to Ripple Live Exchange Rate Bleap",
-   "published": 1797190444,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797212459,
-   "id": "013a7bca4c524d04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
   },
   "f1a39bb7ea0f3f46": {
    "title": "Ripple to overhaul XRPL cryptography, making quantum security top priority for 2027 - 디지털투데이",
@@ -37036,7 +36877,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "53f22162c3455ec3": {
    "title": "Here is Why Bank of America Cut its Nvidia Stock Price Target for 2027 by Over 35% - Coinpedia",
@@ -37123,7 +36964,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e8f390494ba53d8b": {
    "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
@@ -41948,7 +41789,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fed5cfcfddd04b0f": {
    "title": "Bill Ackman Isn’t Ready to Buy Nvidia Stock, Yet: ‘Doesn’t Fit our Criteria’ - TradingView",
@@ -64450,7 +64291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "98810e7a090d5cc6": {
    "title": "1 XRP to XPAY - Ripple to xpayllc Live Exchange Rate - Bleap",
@@ -65025,7 +64866,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7ba808f6664ee57c": {
    "title": "Best Crypto Casinos in 2026 – Top Bitcoin Casinos With Fast Payouts - Houston Press",
@@ -68898,6 +68739,158 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0dc3dded44c74847": {
+   "title": "Anthropic Takes 15-Year Lease on Sydney Data Center",
+   "link": "https://thedefiant.io/frontier/ai/anthropic-takes-15-year-lease-on-sydney-data-center",
+   "summary": "Macquarie Technology Group will lease all 55 megawatts at IC3 SuperWest to the Claude maker. The operator expects to start billing in June 2027.",
+   "published": 1797363084,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797363660,
+   "id": "0dc3dded44c74847",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bccd3cfc347cf9ce": {
+   "title": "Gemini Says It May Sell Bitcoin to Meet Redemptions on Proposed $50 Million Retail Yield Product - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmpLSi0wNjhuYWVKWlZ2eE83cEZJd1c4UnlzR1I0cnM4aVhSQmZ5bmpCX0gtWlJqRllSM1AxbU9FWktpNDc0NlktMmVqTms1dHZYZXdEZDZ0bVBSUFRpTExnS2tBejJBbS1TX21ERjkyMnUyaTRESFpNcU5UUkt4LTd5dUQxdldTeVBvUzNpUXFsbDM3enBMOUdxVHFkem8?oc=5",
+   "summary": "Gemini Says It May Sell Bitcoin to Meet Redemptions on Proposed $50 Million Retail Yield Product Moomoo",
+   "published": 1797358373,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797363660,
+   "id": "bccd3cfc347cf9ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8301f5e32897a031": {
+   "title": "Strengthening U.S. Dollar Exerts Downward Pressure On Bitcoin - Baystreet.ca",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00em1LWVF2MFN1WExPTzdsYkZBaXBIWFFRS0RBbFlNQVpvUkhvc3o0QzBqUjd4ZnR5LVlJcDJwVnZsYUhJcGwtWkxUN2dDRnZUVk1Kd1ozS0ttcnhaenJDSEFfMGdtaWpZeExUcktPVFdvZTBWZGV6OGF30gF6QVVfeXFMTTR6bUtZUXYwU3VYTE9PN2xiRkFpcEhYUVFLREFsWU1BWm9SSG9zejRDMGpSN3hmdHktWUlwMnBWdmxhSElwbC1aTFQ3Z0NGdlRWTUp3WjNLS21yeFp6ckNIQV8wZ21pall4TFRyS09UV29lMFZkZXo4YXc?oc=5",
+   "summary": "Strengthening U.S. Dollar Exerts Downward Pressure On Bitcoin Baystreet.ca",
+   "published": 1797358778,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797363660,
+   "id": "8301f5e32897a031",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5594158965694bb": {
+   "title": "Circle Stock Tumbles as Bitcoin Dips Below $45,000 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZG5LN1ExRVJVTGxGcFJ1Sll3bFMtekxvUmpmRkVPekxUeU8xZ1B1Z3lIQXFpTzhDeEh1SVgtS0FtX05La2tmWE40Qkg1R0NPZWF4TVhEY2ZfRmJHVHBZSDVSYm5IdHRfb0V5STQ4c3gtUG5ZQzZOY3g2YzE1VnhiRTd4SXRucF96ZlcyR09VYXNSdXVzUnpRbXRVd1F2MWpaY25nRUFCMlA5NU5LaEE?oc=5",
+   "summary": "Circle Stock Tumbles as Bitcoin Dips Below $45,000 Benzinga",
+   "published": 1797363345,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797363660,
+   "id": "d5594158965694bb",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e5698c2ceafb81f": {
+   "title": "Dogecoin Price Prediction: Memecoin Winter Could Intensify as DOGE Hits 5-Year Low - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMURLb0tzYUIyNkpRXzNqNlhjVHNWNmRzUUZIM280X1BkUmt0NmxScXR3Y0lPNlVHdEZDaG12eHEyakY3QjVRdHdMcHpZYkgzQkZuNDVSZ0swVG1BcFhzaEs4d29PYTVLenBvcHNldWhqemdqNHhweXphWDRJMFdYeEotZE5CQVM1cHRMc1UxR0dld05JVlI1TEJ1dXBhNGVvWWVaNFVMNFhLYW0tVHlBUzNpbDYtTFhNaG9wLXo2QmcyV0NkLXIxdUJZc2U?oc=5",
+   "summary": "Dogecoin Price Prediction: Memecoin Winter Could Intensify as DOGE Hits 5-Year Low FXEmpire",
+   "published": 1797363276,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797363660,
+   "id": "9e5698c2ceafb81f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8541485153470441": {
+   "title": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45TVVsYkJscm9fVlNtRXJxdkc4Nm80Y2FYdEMyOFJ2ZFZoOXZtMHlfNnVIaFpUX19qaWI4cXNGN3FMQkhYbk1FcFBEcWJMMVZua1ZzVUp3?oc=5",
+   "summary": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1797319918,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797363660,
+   "id": "8541485153470441",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a21d6984b309d27f": {
+   "title": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGg5Tm1tMGZtbUZZV3BmVmFfRDc5M3RUZWI0SncwUDBDSlR3R3VIVkJPYmFlZFZyWTVIU2lURGU3d3R1X3NqMjFoVV9aNHdpYkVzVjFKcUhsU0VZcnYxR29BcTExSG5rUTFFdzd0eVhRLTZEb0JuelRMNmJidnJHVXoxYW4?oc=5",
+   "summary": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 LiteFinance",
+   "published": 1797359653,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797363660,
+   "id": "a21d6984b309d27f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0e3d2f1c4b0e5b2": {
+   "title": "Fed’s Williams says tariffs hit U.S. inflation rate - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE1hSFVXc19DcHFvU3BqUmNxN0V0eFNWS0lFVHJyOTNmTU9YcUFUVTR1RFBWQk1jbGQ4SjlINVU3LUZScUpDZHhYcE1RUUp2cUJMV0NmaWRhVmpyejFrbjhKYXQ1U2FQUUJycVphLUc2RXJWa1RfcDVBOHNtR2Z4eEh6SENhVmdoX3htSjQyUXBUSXRDN1h5Mnl4aUZ2a2RjRkE?oc=5",
+   "summary": "Fed’s Williams says tariffs hit U.S. inflation rate Investing.com",
+   "published": 1797362517,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797363660,
+   "id": "b0e3d2f1c4b0e5b2",
+   "score": -0.537,
+   "words": [
+    "tariffs"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
