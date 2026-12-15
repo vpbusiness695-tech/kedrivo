@@ -25,13 +25,15 @@
    "direction": "short",
    "since": 1797310900,
    "until": 1797318100,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      74
     ]
-   ]
+   ],
+   "confirm_ts": 1797318000,
+   "confirm_price": 54.81
   },
   "XRP-short": {
    "coin": "XRP",
@@ -53,8 +55,10 @@
    "direction": "short",
    "since": 1797310900,
    "until": 1797318100,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797318000,
+   "confirm_price": 0.117
   },
   "AVAX-long": {
    "coin": "AVAX",
