@@ -1,24 +1,5 @@
 {
  "articles": {
-  "bd13a9da77371987": {
-   "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
-   "link": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
-   "summary": "Binance's Bitcoin futures exposure relative to realized cap has dropped to its lowest level since June 2022. Wider futures data shows why the market is not necessarily out of trouble.",
-   "published": 1797128752,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797129656,
-   "id": "bd13a9da77371987",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9ff02fbcf452b5ba": {
    "title": "Bitcoin Transfer Error Costs Holder 23.2 BTC as Miner Reaps $1.1 Million - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SQ2h6dE0yQVl4YWFXVW8wLWVWUDdHSDlqMWF4aVY3U0YzaUE4cWw0Q0VFN1djU2c4VjNBdk5uNnZ2Y1FMQ3pXRGtWSW9NVVVGQzdGVQ?oc=5",
@@ -1379,25 +1360,6 @@
    "kind": "krypto",
    "first_seen": 1797140466,
    "id": "88fbf1436a8ca688",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9442b81d366171bf": {
-   "title": "Scaramucci Sees Bitcoin Capitulation Into the Low $30,000s - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qVGFxRjdZVllPNllQdGNXeWR1Vzk1VWNwelY3QVFHUllWbF9jSDRiYmNHakY1S294Y1JPaXFTcFltbGVtUzl0TkNGbXRaLTcyRF9GNGZ2VW8zYWYxbkpDZkVn?oc=5",
-   "summary": "Scaramucci Sees Bitcoin Capitulation Into the Low $30,000s Bitbo",
-   "published": 1797129000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797140466,
-   "id": "9442b81d366171bf",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -24278,7 +24240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c91c153aeb8bf05a": {
    "title": "Quantum Threat Looms Over Bitcoin as Wall Street Presses Ahead with Tokenization - Moomoo",
@@ -24749,7 +24711,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "d2372daf3156bed8": {
    "title": "Bitcoin’s Million-Block Countdown Begins With the 2028 Halving in Sight - Cryptonews.net",
@@ -25057,7 +25019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "f546b825e2d26b89": {
    "title": "How Could Transferring Funds Potentially Leak Private Keys and Lead to Bitcoin Being Stolen From Ledger? - Moomoo",
@@ -30216,7 +30178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "6e35c2514d93dfb3": {
    "title": "Bitcoin Drops Below Cycle-Bottom CVDD Level; 55% of Supply Now at a Loss - bloomingbit",
@@ -35304,7 +35266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "daca95715e7a85a6": {
    "title": "1 ETH to YARANAIKA - Ethereum to Yaranaika Live Exchange Rate - Bleap",
@@ -62694,6 +62656,119 @@
    "id": "5ac596f8e86e317e",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04156e91d6168b24": {
+   "title": "Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHhCazQ3ZWdGanBUSm1nWnAwSFp1ZjV1R0dMNktEVmd4RG80V0NySzRLREdaVUlKQ09YcEpHZFJ0QTFBcXRJWWVZUVBmUHZOYk9BY2RPWHp6QTVtR1FHb3lNYzRXQVZSSHFGOXNoeVpuQnRwM2I3OWRxMUtUYVFMMU5JcnlrcExUOVhzVWFSM19BSjd5TmNvR2o1aFRRVmg3cDk5a203TQ?oc=5",
+   "summary": "Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says Bitcoin News",
+   "published": 1797289500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797301876,
+   "id": "04156e91d6168b24",
+   "score": -0.149,
+   "words": [
+    "bearish",
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4727ff96af43b17": {
+   "title": "Cardano DReps Oppose 520M ADA Spending Cap 24 to One - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDEtMUI5N05sTzVFZXpNS3BRRnVjR1FsWGdEYWo4c2hMRlpnQzFjMUtVUnVfcllJTEJJS3lHVkNMSHU4Z2stNTlmbDhCWHJ2YkwwTUM3NkFsTXNpQUFaRDdxSFRadlFwRUNjQ1FiSE41N3JOLVFjU2Z6WE13Yjl2YXpqckRndw?oc=5",
+   "summary": "Cardano DReps Oppose 520M ADA Spending Cap 24 to One Altcoin Buzz",
+   "published": 1797301468,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797301876,
+   "id": "c4727ff96af43b17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85792a9653269a3d": {
+   "title": "Pi Coin Targets $1 Price After Core Team Update - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XbmxveGZlbXhsLURFRnktNng2ZjhwWEo0RmEwQXAtWll4Vy1HR2YzYjJCUEw5SktvMzg5VHJqTnpwUmROdVJ3SFZwWVZ0SjFVTXFWdUxvVW9Na0YzVWZOS3RETml6S0FMZ1ZOSFowMTJtNkt4R0tVbQ?oc=5",
+   "summary": "Pi Coin Targets $1 Price After Core Team Update DailyCoin",
+   "published": 1797301200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797301876,
+   "id": "85792a9653269a3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d49a319afa6b286e": {
+   "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
+   "summary": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh WSJ",
+   "published": 1797300180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797301876,
+   "id": "d49a319afa6b286e",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35bd35f7a2f70e3a": {
+   "title": "Fed’s Musalem Expects Further Rate Hikes Through Spring to Curb Inflation - Action Forex",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlZXNDEyRUdrQXNBNnNGR0FXb0VFdFBuVFZYaUdiWWpoY2ZEZjJqX0RjMnBaOFBMZkxDVDRKTlNEcGp1V1J4THhydERRR0JoWFg5R1FyejJWOWZGcGgyUldfZVBraC1VRVZ1aklnbGtuanR3dUN6OE1KUDlhaXJKUDVHZ1dWa1ZzRTVqeFdyNVdkX3JoeXlrTDY0czFMQVBlaUhnZkhuc1hORGNoeWZXNzFYSjduRHlKVmN5NW9raw?oc=5",
+   "summary": "Fed’s Musalem Expects Further Rate Hikes Through Spring to Curb Inflation Action Forex",
+   "published": 1797299135,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797301876,
+   "id": "35bd35f7a2f70e3a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ed709d99d9d8ab6": {
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "published": 1797301201,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1797301876,
+   "id": "1ed709d99d9d8ab6",
+   "score": -0.336,
+   "words": [
+    "slump"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
