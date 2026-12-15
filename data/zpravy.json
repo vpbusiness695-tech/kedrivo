@@ -229,25 +229,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "10222e428026154b": {
-   "title": "How an AI breakthrough in cryptography could threaten Bitcoin and global financial security - The Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHhXOEwyQzVUMFNfVFNhdEdpLWdwSjJXWFhFTFZ0dFdSakU5ajBLbjFpRzJmSTVhVkJ4M3dBQlk5ZGlWZ1Y2Y2lxOHZkYzdCTlc4aEYwLXF2djNPTzdhQ0VBdGhyWkZ0Vm10ampjQmlLU0MyNDVGZ0hxbm1tSFdlUFROSDF0cE9OMlV2V2ZsYUxMRVBOallzSTlHeDhVLWdJUXdfRHdRZjB3cEp4NVBlRzgyaHNhQ1BmcFJJ?oc=5",
-   "summary": "How an AI breakthrough in cryptography could threaten Bitcoin and global financial security The Business Standard",
-   "published": 1797141000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797144448,
-   "id": "10222e428026154b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e0e1625794dcd57d": {
    "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
    "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
@@ -1375,25 +1356,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "cd7eb5eaae56bbe8": {
-   "title": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRnBvNUoteERvNVFOMzhVdU1USEw1TkQ0cTlTbm5PX3hPS2cwQXA0bWpJM2pvVUdfaF9ibVJBSjR6QkszYlhtSjU1YXNzdExURG1oOTBaLU9jMlp2c0l4ZkZYZWRHdjNWSExXdE9aN0JGeV9RT1ZZdHJXWXgwRHhyUENSS3lCa2RxbmZndE5ZYUNfeFd6S0ROSGxpLXFhd0JldjhVYmFOa2NOY1IwdG43dmt3Q005OUQtX3NfeGpzNlZfRVhDdmIzcmhQaDd1T1ZPenVkUXhR?oc=5",
-   "summary": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? TradingKey",
-   "published": 1797140616,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797151257,
-   "id": "cd7eb5eaae56bbe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e1e747d33bcb3bdf": {
    "title": "Coinbase Sets Quantum Security Deadlines: Bitcoin, Ethereum and Altcoin Wallets to Undergo Upgrades - Kriptofoni",
@@ -16262,23 +16224,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "b17d48f47f37c11f": {
-   "title": "Houston vs Chicago: Points - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85SXJYb2JPd0VfS1ZQazhZZ2VUa05ldW9mc3FnZjg0bkJQZnNqU0JKY2p0VktfNmZuZzRNNXBydklpOFRaTXdVODUzaWlwWG8wd0tYSEkteHJKNGc1SVJGT0E0M3lMSXlMREdRQzZBeGVxM0wwSGVGag?oc=5",
-   "summary": "Houston vs Chicago: Points Coinbase",
-   "published": 1797141000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797207659,
-   "id": "b17d48f47f37c11f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f306688ac370183f": {
    "title": "1 CTO to ETH - Cat Takeover to Ethereum Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtUDRtekZRZmduUEh5WVNydE10Mlg0V3R1QkVhOTRMeWlwZjc1dzN0RzJMd0Y3WnJyVWFLYkhvRWhrdkVoNFc4Nk1GRHNKZ0lqUGZ2RGo2OUI4RWwxMXBkaW5zejZPQQ?oc=5",
@@ -23352,7 +23297,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ca40a1d459cc6eb6": {
    "title": "Morning Bid: Fistful of central banks shoot it out with Nvidia - Yahoo Finance",
@@ -24331,7 +24276,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b384d50badd347c0": {
    "title": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades - TradingView",
@@ -32958,7 +32903,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dad2bd5436ee0f72": {
    "title": "Senators poised to press Lutnick for Nvidia chip export crackdown - PrimeXBT",
@@ -33076,7 +33021,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "1b39c99737cd8e5f": {
    "title": "Vitalik Buterin Says He’s Holding Through AI Encryption Scare as Ethereum Fast-Tracks Defenses - Howl.Link",
@@ -60867,7 +60812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "7ea68e5d69879860": {
    "title": "1 POCAT to SOL - Poppy Cat to Solana Live Exchange Rate - Bleap",
@@ -60940,6 +60885,125 @@
     "climbs",
     "lower",
     "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee936481a9c60da7": {
+   "title": "Bitcoin Retreats Below $46,000 as Selloff Continues -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2s0c1oyTEEyeEtMRk9WelJ5dkR0alliWU5zV3RteGNEbEx4Rmh2Y18zWXdJSTljazg2dTl1SHBGQmpaQV9nLWNaV2xoem1kRWQtUi1lMVBrWkhtRF9JUUFhR3p3eXBIZHBZWVUxNVBWNW05UTBzblB3WncydDhaSGZtMk95Q1Q2c0JqbTFQNVpGMEhPUGxLMmFiN3VWbFN0T3VwS0h2aGM?oc=5",
+   "summary": "Bitcoin Retreats Below $46,000 as Selloff Continues -- Market Talk Moomoo",
+   "published": 1797306060,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797313861,
+   "id": "ee936481a9c60da7",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9072c8e684b82e6": {
+   "title": "50 ETH to CRO - Ethereum to Cronos Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtTEc4enY4U01fS29xSzJRT2xnZmRWUTNmM2VIRDQ4b0docUZwalQ4YlkxbHA3dmNXcVo4QU0tLWx5LVRPcWw2Z3l4cEJZRVF1dzRXWUxyUjZqdktDUGRGWHB4SUhiZDA?oc=5",
+   "summary": "50 ETH to CRO - Ethereum to Cronos Live Exchange Rate Bleap",
+   "published": 1797308614,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797313861,
+   "id": "d9072c8e684b82e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "f35064961ff6e78d": {
+   "title": "European Construction Industry Under Pressure as Cement Prices Rise 66% and Orders Decline - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3ZxRXdIclRkU3FqdHVac05EY1A1aVJpNnpjdVJrM3AySGJwN0o0Vmt0RlF3R0phTmQzRXNjSGJyXzZQQXNHdWljQ3ItN2lZUExpZS1ETVdDcm5Nc1h0bllCR21waWdxWWR5bDdsTTVzWWFiMk9lZUtndEl0QXhRYUctZ2hqVldRMEg1UDVsdDRncXJO?oc=5",
+   "summary": "European Construction Industry Under Pressure as Cement Prices Rise 66% and Orders Decline Kriptofoni",
+   "published": 1797302400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797313861,
+   "id": "f35064961ff6e78d",
+   "score": -0.075,
+   "words": [
+    "decline",
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da4f732b4bb0a48f": {
+   "title": "Kraken Launches Bitcoin-Backed Loans: How Much Can You Borrow? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWTRhTDhkNE5rYzFKZnk1SExocV93dXhvWTNlbEc0NU5xM3dGd1laeTRTMVUwRm9fNFlEZlJDTUZpd2hKN0pDU0xIZWhTSmdrUmpiTlVGTHltdHdyMGRmb0NOcTctMVB6VDY4bWY3U2V2Q0t3dFdtd2ZnTlJnejItNzZfSF9LaVpXamtTMllRSEZmd2RYUXJFWkRFSkZkTGdG?oc=5",
+   "summary": "Kraken Launches Bitcoin-Backed Loans: How Much Can You Borrow? Koin Bülteni",
+   "published": 1797262744,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797313861,
+   "id": "da4f732b4bb0a48f",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d73c662d8178bd3": {
+   "title": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEkteWRoYTlMc2VYMHRQRDB5cXJHdHgyM2VTZ3BGaXZZdTlGcGFiVUNhM2E0TG5xYWtrTlNaVHdDdndPdg?oc=5",
+   "summary": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern KOKI FOX 23",
+   "published": 1797313335,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797313861,
+   "id": "7d73c662d8178bd3",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c279b9cb62a7aea8": {
+   "title": "Gold drifts higher, US inflation data on radar - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "summary": "Gold drifts higher, US inflation data on radar Reuters",
+   "published": 1797305573,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797313861,
+   "id": "c279b9cb62a7aea8",
+   "score": 0.221,
+   "words": [
+    "higher"
    ],
    "coins": [],
    "macro": true,

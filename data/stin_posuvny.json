@@ -6,7 +6,7 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 45664,
-   "sl": 44950.57843966305,
+   "sl": 44908.67843966305,
    "sl_initial": 46212.57843966305,
    "tp1": 44841.13234050543,
    "tp2": 44566.84312067391,
@@ -16,15 +16,15 @@
    "risk_usd": 20.62,
    "notional": 1536.35,
    "entry_ts": 1797291548,
-   "checked": 1797313265,
+   "checked": 1797313861,
    "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 13.84,
-   "unrealized": 33.12,
-   "last_price": 44424.8,
+   "unrealized": 32.84,
+   "last_price": 44441.5,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,7 +58,7 @@
    "base_risk_usd": 20.62,
    "orig": "papir:72",
    "tp1_ts": 1797307680,
-   "trail_best": 44402.0
+   "trail_best": 44360.1
   },
   {
    "id": 130,
@@ -75,15 +75,15 @@
    "risk_usd": 10.31,
    "notional": 914.53,
    "entry_ts": 1797300658,
-   "checked": 1797313265,
+   "checked": 1797313861,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.77,
-   "unrealized": 12.19,
-   "last_price": 0.7393,
+   "unrealized": 11.46,
+   "last_price": 0.7405,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -134,15 +134,15 @@
    "risk_usd": 10.46,
    "notional": 796.25,
    "entry_ts": 1797310900,
-   "checked": 1797313265,
+   "checked": 1797313861,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,21 (17 zpráv za 24 h); trend: cena 55,49 $ pod 50h průměrem 56,83 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.61,
-   "last_price": 55.06,
+   "unrealized": 5.47,
+   "last_price": 55.07,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -9382,14 +9382,14 @@
   ],
   [
    1797313265,
-   2162.23
+   2161.08
   ]
  ],
  "next_id": 132,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797312674,
-  2159.27
+  1797313861,
+  2161.08
  ]
 }
