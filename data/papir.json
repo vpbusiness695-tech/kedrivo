@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 73,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.749761,
-   "sl": 0.749761,
-   "sl_initial": 0.7571588815392988,
-   "tp1": 0.7386641776910519,
-   "tp2": 0.7349652369214025,
-   "tp": 0.7349652369214025,
-   "qty": 1219.7604255823157,
-   "qty_open": 609.8802127911579,
-   "risk_usd": 10.31,
-   "notional": 914.53,
-   "entry_ts": 1797300658,
-   "checked": 1797315668,
-   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.77,
-   "unrealized": 14.21,
-   "last_price": 0.736,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
-   "fees": 0.682512,
-   "slippage": 0.273005,
-   "funding": 0.0,
-   "funding_ts": 1797300658,
-   "trailing": false,
-   "atr": 0.004931921026199185,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.1 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.31,
-   "tp1_ts": 1797307680
-  },
-  {
    "id": 74,
    "coin": "SOL",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 10.46,
    "notional": 796.25,
    "entry_ts": 1797310900,
-   "checked": 1797315668,
+   "checked": 1797316284,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,21 (17 zpráv za 24 h); trend: cena 55,49 $ pod 50h průměrem 56,83 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.19,
-   "last_price": 55.02,
+   "unrealized": 4.03,
+   "last_price": 55.17,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -4511,6 +4454,69 @@
    "gross_pnl": 32.3,
    "pnl": 30.21,
    "r": 1.47
+  },
+  {
+   "id": 73,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.749761,
+   "sl": 0.749761,
+   "sl_initial": 0.7571588815392988,
+   "tp1": 0.7386641776910519,
+   "tp2": 0.7349652369214025,
+   "tp": 0.7349652369214025,
+   "qty": 1219.7604255823157,
+   "qty_open": 0.0,
+   "risk_usd": 10.31,
+   "notional": 914.53,
+   "entry_ts": 1797300658,
+   "checked": 1797315668,
+   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.77,
+   "unrealized": 0.0,
+   "last_price": 0.736,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
+   "fees": 0.906632,
+   "slippage": 0.362653,
+   "funding": 0.0,
+   "funding_ts": 1797300658,
+   "trailing": false,
+   "atr": 0.004931921026199185,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.1 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.31,
+   "tp1_ts": 1797307680,
+   "exit": 0.7349652369214025,
+   "exit_ts": 1797316020,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.79,
+   "pnl": 14.52,
+   "r": 1.41
   }
  ],
  "equity": [
@@ -5820,14 +5826,14 @@
   ],
   [
    1797313265,
-   2112.67
+   2110.82
   ]
  ],
  "next_id": 75,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797315668,
-  2112.67
+  1797316284,
+  2110.82
  ]
 }

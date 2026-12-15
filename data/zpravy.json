@@ -1,45 +1,5 @@
 {
  "articles": {
-  "05778f5dbba94c00": {
-   "title": "Bitcoin's slide into $40,000 range fuels Korean appetite for leveraged bets - The Korea Times",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkVBT2g5WWtwLWwyRVQ4UGdGV2V5SWN6NGJ6MlB4UzBzVjZRRktkUjB4QU5IRVVzc0d1RkViVVVhZFpoWnVJbmRhcXlmQUh5OTNuS3lTYmJqTnREVm1kTGhDUlhfelJuNjRhWWYteU9xeTAtSVk5bmk5MGZKalNGZFRwNmJnNUpnMlRoeU5TM01zdVNiMERlQ0xUTjJpQlVGYmdDR09DRTdxM0Ruak9teFNqSmo3ZjdxWXVZeVlPdzV6TkhjNXZldUk4VW8zUdIB0wFBVV95cUxNMkZXOTlyUUdDZUJCRHVYcnE3aUx3bW9Qa1dJX0hEaE1nWWxRWl9lNVZsN2pmelBQcnFudzlIZ3hoRzFtd2VoV25tR2JuVTFZN0tyaUVfYkxxVnd1VWhVTUpUZlJuekFwd0NYRU04Y0Q0Vk5ZY250ckVPV2ZxTzlKTVRnbzFXakl2blVjeDZTYW1COUIxZlhnTjRER3NaMThpenNfYmFBdDhoTEd5LXI0R3hRQU85MlV0T0k2ek9raUJnRUUtMGVncWVCTHJHVllva2Y4?oc=5",
-   "summary": "Bitcoin's slide into $40,000 range fuels Korean appetite for leveraged bets The Korea Times",
-   "published": 1797142923,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797143470,
-   "id": "05778f5dbba94c00",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69f5bdc81cc63f8b": {
-   "title": "Can Ethereum Classic extend its upward run amid sustained bullish momentum? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXFGVnZKelZOVHprVUdQcDk2TzZLZ05YcXlzT2pZbzdaWGNBWkxnRmFwRnp5cGgxRVJkU05MUjI3ODdzVU9fRU1JbV9xSlJUTzkzRGFsby1Iek5xemsyYXBvS3Nsd1VwWERpZjA0d1hNNDQzUm93dlRseGIyU0FSdDZqWDRTRUl4YlF0Z0pIR3ltbUd6cm5VbUp2d1BRRWczaGNB?oc=5",
-   "summary": "Can Ethereum Classic extend its upward run amid sustained bullish momentum? Traders Union",
-   "published": 1797143130,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797143470,
-   "id": "69f5bdc81cc63f8b",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c31589f5c6a017ea": {
    "title": "Hylo exploiter moves 1,428 ETH into Sky Ecosystem, PeckShield says - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hbmFQTUNYVFFpR2dva1pKUFZzSEZNeTBJSXNtSUpDNlgtS3J6QWxtYVZGajBEcmJGd3NJOUs5WVhEak9POEEtT3JjYUFDMnVtOERBQk1kU3lKbmVDZkUzVEkyT0xYMnh4VVZPemZvRzB5SmM2?oc=5",
@@ -99,23 +59,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f8af260a1a97796f": {
-   "title": "BlackRock Ranks Nvidia 1st of 4,465 Stocks, a $443B Stake - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUlQ1UHlhcUttNlpOcDcwLTRXOW5TUktRU2VyUUlfMW0xdG9nZGJjMUVMV2NmTG9YbkdHQkl1X0pWVlBLYkV3cC16eFl4YnhoaVlZdDhHT3R1RzFpRUp2cGU0SGdFTFA1ZjVZSEI3WnhhcVlFLUtUQUJGaWdPV19hYzdsdldHakp4MVE?oc=5",
-   "summary": "BlackRock Ranks Nvidia 1st of 4,465 Stocks, a $443B Stake FourWeekMBA",
-   "published": 1797143113,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797144069,
-   "id": "f8af260a1a97796f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "e0e1625794dcd57d": {
    "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
@@ -631,25 +574,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1d75357c972db813": {
-   "title": "Wellington Ranks Nvidia 1st of 1,716 Stocks; Meta Up 68% - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUlhOXJkQi1KOExoNVJrOTBKVG5rNW1tLThsaVI3TjJybVFqOUpGS0VXLTItTWYtSkxZRHhVRTFUNVdHRXE4Mk9sRjY1N0ZobTFRSWl3RkZIbGJnSmZxMjliV3dkczM2dDlYcXBKTVBSMHc4ZDJydUdBRkM0ci1XMnI5S0NBR0FJ?oc=5",
-   "summary": "Wellington Ranks Nvidia 1st of 1,716 Stocks; Meta Up 68% FourWeekMBA",
-   "published": 1797142950,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797148258,
-   "id": "1d75357c972db813",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "0b0f061584e02bd2": {
    "title": "Analysis: Fed signals tougher 2027 for borrowers, deals - Retail Customer Experience",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkVZQ3huc0xBcEJVVlE2dkdrdlhTVlNUR1JqRjR4cFNGZzRLVEVVQkx6ZXE0dHNCUzk1LUhVc2dGbE15WHZ6MHF4NWowLUhGQkdqdm40dFNpcU12UG8xMnltT2pab0FSbjJCVHpNV1ZEcjVwMnpOeEM2aUlaV1V5ODNkMUdVa0hhSG0yT0tEemMza0RCc0lTRTdPbmk2aUJydml1TFM2NA?oc=5",
@@ -745,23 +669,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "fcc668e7464a8027": {
-   "title": "Jane Street Ranks Nvidia 1st of 3,188 Stocks; Broadcom 7x - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUFud1lUdXhySUVSU21MOXFqc1EzVERQNzJsaEZGd1k4aUdTbEVjeWlTajNzSWdaaEhuVkptTmlRN0FlSjYwVnhtTUpQWWJBZEhGenZLMjVrOHVCODJFS0pLdzBTZm9rX2FWZ2x1YV92eVptcVZ2Z0I1TkFjd3drb2FjTmpITHRPRjNn?oc=5",
-   "summary": "Jane Street Ranks Nvidia 1st of 3,188 Stocks; Broadcom 7x FourWeekMBA",
-   "published": 1797142950,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797148879,
-   "id": "fcc668e7464a8027",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "7f27d3a58e62c835": {
    "title": "State Street Ranks Nvidia 1st of 3,983 Stocks, a $234B Line - FourWeekMBA",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdW1Lak1ldDA1TVhyTzdtMnJzdDRGNFJhdF9tU09zbUtwQi1TNFhpdVNTN3lWU1p3TDIxSjNlMzVGblkzU2ExVzA2N2RSNnREVk9MUXFjd1lrQkNLdTZtTWowUlNlM2lHTDh3Z1RyS1JZVnczTldnTDlXaGNINGlFNWdmMG1pLVFKeUtNcg?oc=5",
@@ -791,25 +698,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6f2c287db439588": {
-   "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YW9TZllJbWJVQnhWUkJVXzVZQkpTczVmbjhzSlNqY0FKMGxXaHYwd05seEV2Yy1aSmNqbmUwU3psQmJwNzRlZ2g5WHU4MHp6S0Vxc1dRM3FLalptNzVpdU1hcmpoVGxlRW53?oc=5",
-   "summary": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low BeInCrypto",
-   "published": 1797143242,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797149452,
-   "id": "b6f2c287db439588",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -851,28 +739,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "76db50325fdbff03": {
-   "title": "Ripple CTO Emeritus Raises Key Bitcoin Adoption Question - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRU8zOFVwbG96akJWV2U1Q0Z3alVfaHM3eEdyNW5EX3h6Z2FPUFkzNTgtd0N3M1lxell4YmF0aG53RUw2N3J6X091MGthV2pyZnBsd3ZDdkYtci13TlhCQVJuSWZ5QVprWWhZWnVZS20wMGdweU8yYWk5Zy1nMWM5eU9Ld2hpdVkyeHNWdG5HVUV2NUczbGxDODFJYmp5R2htNEc1Y3BtM3dUSjl5a1lydnY4YWk?oc=5",
-   "summary": "Ripple CTO Emeritus Raises Key Bitcoin Adoption Question TradingView",
-   "published": 1797143220,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797149452,
-   "id": "76db50325fdbff03",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -1050,23 +916,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "90984bd8d45b35c2": {
-   "title": "T. Rowe Ranks Nvidia 1st of 3,129 Stocks; Micron Cut 17% - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEtqNEx3LXplVDZYa0Y3cGU3TWJ4S1ZwSEllbS0zM1Z6OFgtTnFOcWk1alU1SWI0ZW5MMW45MnBwSldFN0doSWE5VXBoMXRpYWxibDNXLUZlWDJZQlVnckN5eWF2aXkyMWRLQnJ5QXJDTzhjeVRIcEJ4MVpOZGdfNGVlbVpRUjg?oc=5",
-   "summary": "T. Rowe Ranks Nvidia 1st of 3,129 Stocks; Micron Cut 17% FourWeekMBA",
-   "published": 1797142950,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797150058,
-   "id": "90984bd8d45b35c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "3c6e908104619082": {
    "title": "Why is Ethereum Classic price up 11.2% today? - Traders Union",
@@ -2197,23 +2046,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "0133b2267c59fef4": {
-   "title": "Fidelity Ranks Nvidia 1st of 3,835 Stocks; AMD Stake 2.1x - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdk1xWVZ6NVFoTlZtd2FrX3VxTm9tWGctZkhBZTNWQTRyZS1zcHZIUFpfY1hYRmJrU29rQ1V1OHk1Y3ptamQtU3JPYUhtLXdhVnIyVExxZ1FsaVRuSVc0VUc4MEZ1ZFl0TkJnWFMxU1Z5RmFSOUxUdVhCcnhhaEVac0hOQTRxZEwy?oc=5",
-   "summary": "Fidelity Ranks Nvidia 1st of 3,835 Stocks; AMD Stake 2.1x FourWeekMBA",
-   "published": 1797142950,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797157261,
-   "id": "0133b2267c59fef4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "0ca852c866d1d6de": {
    "title": "Phantom App Referral Code \"Get100\" – How to Swap Solana and Other… - Steady",
@@ -3585,27 +3417,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "02c8356529af1d2c": {
-   "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4waUNkRHFUT3UtNXBVbnhoTUoycU9nQnNjOExWcy1RYkFFRUZ1dE5iV2JwSFc0Y1Bzd2dEaTJreXlia2VoWGkteGgtTGZjY29RX1d5ZHRYb0p4QXBSaXRSR1psazhCV0ZHNk44LVhxRQ?oc=5",
-   "summary": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% BeInCrypto",
-   "published": 1797143242,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797163853,
-   "id": "02c8356529af1d2c",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d9286fed64107926": {
    "title": "Ethereum Targets Post-Quantum Security by Q1. Why Arca's David Nage Says Speed Matters - unchainedcrypto.com",
@@ -15692,25 +15503,6 @@
    "big": false,
    "cluster_size": 25
   },
-  "d5adc1ab3aa8e033": {
-   "title": "$Ripple (XRP.CC)$ - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CRFJKS3pNQ1UzY3lrdmNnbzE1WFJTTlRaRE9hYV9EdEdsOEVKWEFLZHhEazNaX1htZjRGOFZMbnVmQk9melpqNlJVWTYyOFE0NGc1bXhzZVNqellRVlI2a3FsM1V5ZE9vVkZMUE5XU0MyamJvTmc?oc=5",
-   "summary": "$Ripple (XRP.CC)$ Moomoo",
-   "published": 1797142882,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797207061,
-   "id": "d5adc1ab3aa8e033",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "79449176d0b412e9": {
    "title": "South Korea Crypto Regulation Clears KDAC for OTC Brokerage - The Coin Republic",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTZ1eGUzd1ZjekZIV2ZRLVVYNGxCZnlCcGJlMzhscjdPTWd3MEZNN0FRc2tNdU9COFlsMEh2Qk1NWjhvVEhEQVlrTG5iN3pQTmVRNXBFUXQ0YzdMdGFzUWJWR3Joc2M1cG1QWV9lWUtMY3pLcEx4UWdTQlkwS2RmZFRTU19DeTc5WWtTb1d3WWpKTWFSQk1rN1VmZzgzeFNnNkVfck04VDlNWlhHSU9qa0ZyRjh5ZGJZVFlUWlhKRXBHSEdtVVlJ0gHHAUFVX3lxTE1FNnV4ZTN3VmN6RkhXZlEtVVg0bEJmeUJwYmUzOGxyN09NZ3cwRk03QVFza011T0I4WWwwSHZCTU1aOG9USERBWWtMbmI3elBOZVE1cEVRdDRjN0x0YXNRYlZHcmhzYzVwbVBZX2VZS0xjektwTHhRZ1NCWTBLZGZkVFNTX0N5NzlZa1NvV3dZakpNYVJCTWs3VWZnODN4U2c2RV9yTThUOU1aWEdJT2prRnJGOHlkYllUWVRaWEpFcEdIR21VWUk?oc=5",
@@ -24667,7 +24459,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "17a9473e9c4940b0": {
    "title": "Gold falls as Fed rate-hike expectations weigh on prices - سانا",
@@ -25758,7 +25550,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "ab79a27a77cee9a0": {
    "title": "Gold slips on Fed rate-hike fears; inflation data in focus - BusinessLine",
@@ -25775,7 +25567,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "10f4b215389deca2": {
    "title": "Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg.com",
@@ -26104,7 +25896,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "9ed860a594af1d4d": {
    "title": "South Korea to Launch Three Free Public AI Assistants",
@@ -28240,7 +28032,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "482a69ad1e07a06b": {
    "title": "Lido temporarily suspends direct staking on four Ethereum layer-2 networks as mainnet remains unaffected - Crypto News",
@@ -31274,7 +31066,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "99af78966517e6bd": {
    "title": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster - Chicago Tribune",
@@ -45178,7 +44970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "854c3d3f7dd58aae": {
    "title": "Strive Adds Another 100 BTC to Its Growing Bitcoin Stash - Yahoo Finance",
@@ -61513,6 +61305,180 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f19e1655aa982d46": {
+   "title": "Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenhUalFaNmw3M01SRy1xQW9kT2VHN0tlR3hGMlp4Z0xDMFdPU1NCWFdsNGRMeDdsMlM4OEFRR0Z3aDBWVHVxM2ZCQnpZWWwxemhoZHNPbU0wS28yMVVOYWM0aG9MVGtwTlF2UlBUbDdwXzkxenhYUkVIX2tvRmdHQldyRGJyYTkyYV80X2llZnVadk5DZGxKNVFCcnhwVVpDNnRld0U1bnpOdHNKVXFnSnR0cUVXWk5HVzl5SmxMQk54NGpWNG9pTWNDeW8?oc=5",
+   "summary": "Bitcoin At $90,000? Crypto Punters Weigh Chances of a Pre-2027 Rally Benzinga",
+   "published": 1797315648,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797316284,
+   "id": "f19e1655aa982d46",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f170aa146b713b5": {
+   "title": "Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXFwT0RaZTdRN2xoUGpob2FXSFIzbENfVklGUEFhQk1JaXBlTlpIZHJCcVFocEtZNGk0UmRIMkxFRkR4Nkk4VWx3bEw2NjVBdVZpenplQmZCUlF5dk5zT3RBdTAwWnljZFE2YmF6RG00QnU4OEFrTE5FRHhfVkIweXVVdXVFYnowSWUyLUVEdVdIX2kwTmk3eldLaEg3Wk05eFJJ?oc=5",
+   "summary": "Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week Yahoo Finance",
+   "published": 1797264034,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797316284,
+   "id": "8f170aa146b713b5",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "42a82a1683236922": {
+   "title": "Bitmine lifts Ethereum holdings to 6.109 million - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSDV6UkQ1M3BhQzA3NnduNk8zeE9pQ1Z0aG9qQzBBM3JnMVBsZ0NCS2tibThZekxyendnb1lvTU1QVjRtQWZPQWZVR0JJRmJXX0Z3bzMtTERMbTJqWXlYMFktb01LczRvU21la3lVM3RFaVd5dXpGakhDU2ZDUi1LYXUtVFo?oc=5",
+   "summary": "Bitmine lifts Ethereum holdings to 6.109 million grafa.com",
+   "published": 1797315879,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797316284,
+   "id": "42a82a1683236922",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61eed8a0faf4ee76": {
+   "title": "Dogecoin crash: rate fears drag DOGE toward December low - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa2FzX1p4aGxrcTZaYzc0Y2JtOTloRjJYaThaQWZRQ0xxdkhiMXRNaDdxNDRJdTBRNVZndW1ZSDlQV3ZzR3pHRTQyWkdyRDRwNlJtZ1ljUk14ZUlvdld3VlJqNFlEMkpwNG8zSEUzelBkNzNzZHRsTVotTHZMWTh6OF9aQQ?oc=5",
+   "summary": "Dogecoin crash: rate fears drag DOGE toward December low CryptoTicker.io",
+   "published": 1797315456,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797316284,
+   "id": "61eed8a0faf4ee76",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f3f66d5f510b43b3": {
+   "title": "Trezor Skladon Data Breach Hits 114K Users: Is Your Crypto Safe? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHJZNzllMmN6RjhfVHFiQ1MwQ3FWa3pPZHlhQ19wM21EcmFqTks3SjZFZU5jek5UQVJyLTJxNXB5Q0VBdU4yb0Nxa09WSDNIQWlyR2ZoSEREVUxFQzhvLXh4TEJwYW1GeFBXMmw5QmpsbFBDaVhsdGNKZTl0cFVCb0wwZUN5Rms?oc=5",
+   "summary": "Trezor Skladon Data Breach Hits 114K Users: Is Your Crypto Safe? CoinGabbar",
+   "published": 1797315720,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797316284,
+   "id": "f3f66d5f510b43b3",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bcae59beb16c9ff": {
+   "title": "Cardano technical analysis: Downward momentum persists toward $0.113 support - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmZIeDRzRzFxdXZFRkFoVklScV9jRmQxQV9nSVRaZ1lFM2IySmhHNjd4ZjdHMkdEbjZBSnpDMDVQQnZSNWVXSGozaGlzcGZ1RVUwNjI0Y3B1NTQweEpHUHhXSnIzVkRwZVlnUmplLUFwMTBPUXEtT3pkMEhHU1BaSFhyNHNiTTJNaThsYlFDbU15eE9FRTFHdzg5ckdvaFAy?oc=5",
+   "summary": "Cardano technical analysis: Downward momentum persists toward $0.113 support Traders Union",
+   "published": 1797315868,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797316284,
+   "id": "5bcae59beb16c9ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7beae0abf7a1ac9": {
+   "title": "South Korea’s Crypto Giants Upbit and Bithumb Announce Five Altcoin Listings - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONGI1bnFlMmtNRlRGeEdZOTlRbGxsZ1FxZWdXQ3BTTnZOcTZfVU9RWEg1cTdjQmlOcE1xemJUSTF1WWZQaXZTc21ZRDViS3JmbVVnaVVzX3BKaHFBT2cwcm9CYmthTktzcXhkcU9DUnM3S1lCYlZ2cDRaZk02aTdHb1dn?oc=5",
+   "summary": "South Korea’s Crypto Giants Upbit and Bithumb Announce Five Altcoin Listings Kriptofoni",
+   "published": 1797313200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797316284,
+   "id": "f7beae0abf7a1ac9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3de31c0fc723c4e": {
+   "title": "Russian Central Bank Says Crypto Trading Is Too Small to Require Price Limits - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZldZc3htcHhoaTZGNDJIVjM0Ym40SWpxa3FFNC1ZWGJMYUtPUVRXbXB0cUJSaEdpZ1VnR2UyZHhlLTZrckpBcm9FdDdiM2NLREEwUEpkM3EyRHlSdlc4OWZNaWp5MmFpTFNxUEdJbkF0cnhhVnhnbW9IZEluM1NoS0FDSDNIakhCOFhVTFM3VzNWdDRLZUs5MXhxOGRSVDk2UDJQRjlFdlM5ek43MG1zU2duRk8tLTk3SVNWVV95OUZ4SGV5QXVOTWkyNGtaN21mc1dFYjNIcw?oc=5",
+   "summary": "Russian Central Bank Says Crypto Trading Is Too Small to Require Price Limits TradingView",
+   "published": 1797305460,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797316284,
+   "id": "b3de31c0fc723c4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51f2a92c6b5c8256": {
+   "title": "Apple suspends developers who left Russia over EU crypto sanctions - news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZHZKSlM2ZlVWRHFJTlBnd0E1RWF2Sl9vd0phOFpqVHU3SUhhYi1MdlI5ZmRoTk5SRUJUSGozc2l3WVRfQ05FdU85bEdpeC1lOWt4T21JbC02QUk0VzZPSUJmRnFJUzR5MWpVSGZ2WWdLX1hDclV1Zkh3YjluWVptdE1FMVg3THlSQlRMS2NKYi1JaTlvREt6MDZEaw?oc=5",
+   "summary": "Apple suspends developers who left Russia over EU crypto sanctions news.lavx.hu",
+   "published": 1797307249,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797316284,
+   "id": "51f2a92c6b5c8256",
+   "score": -0.938,
+   "words": [
+    "sanctions",
+    "suspends"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
