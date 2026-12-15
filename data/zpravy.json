@@ -1,22 +1,5 @@
 {
  "articles": {
-  "134c3fdb9b9375c3": {
-   "title": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dlllRFlHbDNLOHJDYm5HS0ljWl83MnZ3dmJ3QTV1TGpOZHJFOWNyU0laWC1RalQ3UFFka2UwOTJUOHlkZ3I2UkF3WnM4VHN6WGhkcHdiekxOSUtKam40YzFR?oc=5",
-   "summary": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap Beansprout",
-   "published": 1797130647,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797130883,
-   "id": "134c3fdb9b9375c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2ecc8f2cac5ef96e": {
    "title": "XRP price at Dec 12, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmMwR0JRdl9CSDVwd2QwOHlWclFzZHhvcGVRTjFjMkpSNUUtYmozNXZ1VVRtalpNYmpsc2l4blFhZ2ZlSlUwTVhmWHVWdkRRX1RwWmZwcE12bk5pZWtfdXVfOFhTWlFWRjRyNUNYeFVJdndRRlY5aDJHVnpPd1owVjlwWFdFbWdpbkZHSzgyNE15VmlMbS1Mcy02RHUtQjYwVW1FT0lpVE9BQVdaTzBV?oc=5",
@@ -53,25 +36,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "14afb7e1262c7ac5": {
-   "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYl94UHlvMU5JTWZ4QnRhaTBQRTNyYTB4cXBNa2xoc0wzbE9obU4yZEVMYmxHSlRKc0FvSVAwZkY4eTdlRmdWbTY1eGl2c192SmlPcUdiejZVa0RuNEhGZjRRQWJnbnJwUzNrcmpaRDRIS05TMThRV1FiaE5OU0VmYW5HRHpkbU5SWmcyVWgtU21WZGc2X3E2cXdldExReHVkU1E?oc=5",
-   "summary": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? Yahoo Finance",
-   "published": 1797130620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797131462,
-   "id": "14afb7e1262c7ac5",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "66137196140ff798": {
    "title": "Cloudflare CEO says AI threat to Bitcoin is real - Ticker News",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BSnRCWXZ2bVJsS0JpQU8taW1GNG9EVnFCWHJtQXl4TkVhRzZORGp2SjAzV0JIbWZMR0lyVl9tcDAxc2Fpek1tY1ZZSkRkeGphTjVlNjdzSm0zUU1NLUhaVUdQQV92cWZRbGVCLW42NzlTMnprbG1haHQ3QQ?oc=5",
@@ -90,25 +54,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3967ad1b64840d40": {
-   "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc096XzZyM3BZajBWNnR6N0F3b0ItM213MHFUX0UwV0J4c2FHTlNtTWxNWnZkQUV1cmUwLW5BQ2JfMTJXcU1kb3VPako3U2pKVi1WVDNTU0tlelVvRDI2UV85azVxV1NaeW1IWU05azFTNzhtU09CRDdONDNVRzBiTmhMV3lyUQ?oc=5",
-   "summary": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? AOL.com",
-   "published": 1797130620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797132669,
-   "id": "3967ad1b64840d40",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "ca57e6bd7d4a035d": {
    "title": "1 CNN to BTC - BREAKING to Bitcoin Live Exchange Rate - Bleap",
@@ -394,25 +339,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "668eb2b7f22c53a1": {
-   "title": "Sergei Pavlovich vs Alex Pereira: Method of Victory - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYSjBhT0dYTzFMTjNUdDhUR3FkY3ZuUHVhc09XTnI5UHN0NkJXVVpjSlVTMkU5UXBiUUJFMlBHWGk4QmdMakhfRFJQQ19YcXRqU2ZnR0NwLWNVNEZtSHc4Wlc4QjlRT0pLajlYWmgxUUpUVXc?oc=5",
-   "summary": "Sergei Pavlovich vs Alex Pereira: Method of Victory Coinbase",
-   "published": 1797130808,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797135059,
-   "id": "668eb2b7f22c53a1",
-   "score": 0.635,
-   "words": [
-    "victory"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "497f13e67cc8e3e0": {
    "title": "LTC: a +20.77% Week Contrasts With a -16.93% Month in CMC Data - CoinMarketCap",
@@ -3595,25 +3521,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f4da8951d6e99f06": {
-   "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVNPeEJXYTFnUU1WRW1PNTUzS1VncTFSdmhxOXVnR2xMSDNDSjVFVzFWOHRDODAwS2FTRFBQUGhqQTdMZDJ5UlBfTlkyTGlPLV9la3RxNkZzZExZbVVLbENHVkpWUm9rQzZKa0l0N2YtRGJtelBoc2RhVEZmQUtVc2hhSmpMRUphREwwX2dDSEw3QVJEWVh0RTIzRGxuSVF2ZnlQdGNHMA?oc=5",
-   "summary": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? Nasdaq",
-   "published": 1797130620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797150058,
-   "id": "f4da8951d6e99f06",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "90984bd8d45b35c2": {
    "title": "T. Rowe Ranks Nvidia 1st of 3,129 Stocks; Micron Cut 17% - FourWeekMBA",
@@ -26627,7 +26534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f628d1fcc25a669c": {
    "title": "DW News. . A warning that AI could crack crypto security sent markets into a tailspin. But the bigger threat to digital assets may already be here: hacks, falling prices and a growing crisis of confidence. #dwbusiness - Facebook",
@@ -37766,7 +37673,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "11950b73bc50eef0": {
    "title": "Could Nvidia Really Go to $0? My Honest Answer. - The Globe and Mail",
@@ -40038,7 +39945,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "98584854b6c804e2": {
    "title": "S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming - Seeking Alpha",
@@ -45700,7 +45607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0a3957f92f001c94": {
    "title": "1 BNB to MASK - Binance Coin to catwifmask Live Exchange Rate - Bleap",
@@ -52005,7 +51912,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7681a102742c5a4b": {
    "title": "1 BNB to WIBWOB - Binance Coin to WibAndWob Live Exchange Rate - Bleap",
@@ -57174,7 +57081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "32b4ddb1b43c8d78": {
    "title": "Dogecoin (DOGE) Whales Add 2.2 Billion Coins as Signal Behind 55% Bounce Returns - Cryptonews.net",
@@ -62953,7 +62860,43 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
+  },
+  "d5f4cb670dea72a0": {
+   "title": "1,000 BNB to TON - Binance Coin to Toncoin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95dVNfR0JtTFhLMUJocVpIQnhCYnRJTUhIaF9vbzJWemZVM1BVaTBGc1BQeXZ1QkVlUS1sNWRxNTJOVThSWGwteXhJb0d4ei13X0lmY1VFUjZNLUNmZzhRNWMxQ3QxV2ZPX0E?oc=5",
+   "summary": "1,000 BNB to TON - Binance Coin to Toncoin Live Exchange Rate Bleap",
+   "published": 1797253668,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797303691,
+   "id": "d5f4cb670dea72a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1f81697c7e609557": {
+   "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - The Daily Progress",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY3AyQ09QU3FkOXlEd3FUX1B5bGRnLUJiSmgyUmprcXZhNDhpeDBJajl5NWRfazVuQ1djV0JuWGZYTzNhNGsyUm1UemlSUDYyY1FxSmVTQjE4cWI2Y1VaVzZ2MlR0dXZIQWpQdkZXUE1OQ2lfNU9lMTJQZVZ5bi11WmNmZUhIYmZlcUd5Y2tPT0RRbEZ1?oc=5",
+   "summary": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune The Daily Progress",
+   "published": 1797259500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797303691,
+   "id": "1f81697c7e609557",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
