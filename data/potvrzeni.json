@@ -3,8 +3,8 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1797343292,
-   "until": 1797350492,
+   "since": 1797354097,
+   "until": 1797361297,
    "status": null,
    "trades": []
   },
@@ -33,8 +33,10 @@
    "direction": "short",
    "since": 1797345090,
    "until": 1797352290,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
