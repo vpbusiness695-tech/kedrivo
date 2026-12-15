@@ -16,7 +16,7 @@
    "risk_usd": 20.7,
    "notional": 1433.8,
    "entry_ts": 1797366676,
-   "checked": 1797369064,
+   "checked": 1797369672,
    "reason": "„Cardano Price Prediction: Will European Bank Support Spark an ADA Breakout? - Coinpedia“; sentiment ADA +0,03 (8 zpráv za 24 h); trend: cena 0,1215 $ nad 50h průměrem 0,1193 $; RSI 14: 58",
    "quality": 92,
    "trend_ok": true,
@@ -68,15 +68,15 @@
    "risk_usd": 10.35,
    "notional": 773.06,
    "entry_ts": 1797366676,
-   "checked": 1797369064,
+   "checked": 1797369672,
    "reason": "„Vet Analyst Says 80% XRP Price Rally’s On The Horizon, But This Level Must Hold First - Da“; sentiment XRP −0,08 (27 zpráv za 24 h); trend: cena 0,7530 $ nad 50h průměrem 0,7472 $; RSI 14: 56",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.75,
-   "last_price": 0.7562,
+   "unrealized": 2.44,
+   "last_price": 0.7559,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -5221,14 +5221,14 @@
   ],
   [
    1797367855,
-   2068.29
+   2067.98
   ]
  ],
  "next_id": 68,
  "streak_reset": 1797256260,
  "pause_until": 1797342660,
  "equity_last": [
-  1797369064,
-  2068.29
+  1797369672,
+  2067.98
  ]
 }
