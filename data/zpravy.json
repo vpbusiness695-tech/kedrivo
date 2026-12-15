@@ -1,80 +1,5 @@
 {
  "articles": {
-  "90913a0f11b72b54": {
-   "title": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTE9WZ1hYcUNId0VFTTZSMUhCVFpMY1hkWGktZkNPOXVZVUt1aXFBWnpLdUVuYXBKMkthMUtIQm5rMVE4QS1mVzk4a0RuQzA5VXpZQUFoeWtHcXRjYWpZVkc2dDVQM3VxdGUtVklyclJUOEY4LUplOG9JbHV2ejVlSndPTjJ0Sy1LbUIwWDJwU0RCcTh6cFU4ZnlCVnVfYXhmT2o5dVpobFdodVVodmZGUm5NU2ZUUzJXUHYzTHhNMjN3dmRzZ1NZUHVB?oc=5",
-   "summary": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? 24/7 Wall St.",
-   "published": 1797200460,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797201071,
-   "id": "90913a0f11b72b54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8f64ace0d31c5fea": {
-   "title": "Kalshi Asks U.S. Supreme Court to Delay Prediction-Market Case Pending CFTC Review - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51bEppeHNHTzd6TFNEcGRUS0pkYkFvZ2x4TUYyY1FjSTZpaHkycXNaNWtBRl9RZ210RmY2WnhqNGVjUzJSYWdIUm9UVV9CZURrQ1RtZw?oc=5",
-   "summary": "Kalshi Asks U.S. Supreme Court to Delay Prediction-Market Case Pending CFTC Review bloomingbit",
-   "published": 1797200554,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797201071,
-   "id": "8f64ace0d31c5fea",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7f5e5bc450dada0b": {
-   "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZUNmMVYzMVp6REpOUHF5MGtKZ1BnNTR3Z1k1UFlEcThYaE9CZGhjQVZtMm9LYjNwYUNzSnNkalBzZk9mbEZsZVd4b3YxSFJtS1g2ZTJsaW1NSTVMMzFPRFpyeHBjQ1U5QmpGLUhOTVVhSkFmVDlHUFYxcGFGSTR0Wjc0R05CNXJVY28weWp5NGg3R1oxbzhVM1htTEJhUkRsZm9QSzM0c2ZCRk42eFdYaDN1dXJaQTZvMnVqcnhSbnZyaG81d25pTGdsWkJJM2hCb2ktY21vTHlxeTVUeHNGX3FIUFg4RmhGQW5mcXV1Vkt5aTRURlQ2QUFuWVNPX0czeXpRYUVhR3c3N0k?oc=5",
-   "summary": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms The Globe and Mail",
-   "published": 1797200664,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797201660,
-   "id": "7f5e5bc450dada0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "7487f4684b058dd7": {
-   "title": "Inverse Correlation Between U.S. Treasuries and Stocks Revives as Durability of AI Investment Becomes Key in Rate-Hike Phase - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wdjE0QmJKU0ZMY0ltcERQVWNFQW04SHpLb2c0UnpGU25yal9oNXhkZENwS3BWTUFkQ2FwejdTOWo5UU9pd0JoQUsyVHBJS0hEOXBRUG55cEw1SWJmMEpFcGc2NGFOYWVBOHlkLXFlTjJWYjhOWWc?oc=5",
-   "summary": "Inverse Correlation Between U.S. Treasuries and Stocks Revives as Durability of AI Investment Becomes Key in Rate-Hike Phase BigGo Finance",
-   "published": 1797200700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797201660,
-   "id": "7487f4684b058dd7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "139047e801c366ed": {
    "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
    "link": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
@@ -112,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c4159a3586e919fe": {
-   "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRPOVM3aTZKSTF3NWNGX3NFaDZQVFAwZkFRa2JqVzA0ZF9ZLUdsMWpmcDBGYkExSGw1YzNMZHBIdjZsRTZmYnRuZkZFY09DZnlNZVJoMGt5SU9ESkZxaVM0QTNKWmFNeERXZFhrMS1fbFdqZVkzaDkzWXF5ejZ6eUU0R1pPWTBNUGNvZWhhdDVMcFBX?oc=5",
-   "summary": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. Yahoo Finance",
-   "published": 1797201002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797202236,
-   "id": "c4159a3586e919fe",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "5b75e9bd159e08f2": {
    "title": "Minneapolis Fed’s Kashkari Says Inflation Still Too High, Vows to Keep Curbing Prices - bloomingbit",
@@ -246,25 +152,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d6c5c7cf7ad5a151": {
-   "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUjJIOWJEYTZ5ODlzWkxfOUtWLTJvYW5WblhTUTFfRUZuNXlfT0o4OURvT3VIMmIzOVkwUU5NMGF2d3M1NC1ZbXhtYUE3MDJXT2pseWEyOXhYa21hQU1CQU9udHNyc2JLYXV3bjVldTVucmVVZnlWOE8tUFZ5VENkUEdlQndLTE1Mb2ZzNzFaa2ZMUGk1QjhESF9nWmhFekJzYVZDdS1aWnA2M3RaQXRRdWFmX2pKd2JteFJaVEhpWnYzQXVNaG9GM0tXN1QxTWFvLUdoWXV2MXlIREJwQUxQaEJfZm0zTFZIaWtrVnpGUnAwTVR6VXJOSW80UEgwbHZCQkVNUTA4NA?oc=5",
-   "summary": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms The Globe and Mail",
-   "published": 1797200958,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797203453,
-   "id": "d6c5c7cf7ad5a151",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "52008a24ee0c2542": {
    "title": "What Would Pepe and TRUMP Meme Coins Be Worth at Shiba Inu’s Market Cap? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNGJlTndpWHROTlViUXpDOHZNeTc4dVdtcWF6LWZhVnZGaWRGamhzT1hNTjZtWHJtSzFudVpxNkdmcVRSb1Y3ZWVDQjY2cVpIYmNfVUVIaHlxTm5taFVoelNhbU0yRHRKa09vRVVuZTNKZ2lOeUN1Yms0M0lZZ3lMQllBc1dNcTZsc1NFVEg4WUNTZWZzdk1sN3ZOTnQ0cHkwLTJHMEtYNWN1YlpoM00tOVJYa1hBVXZvQlN4T1ZzSDZ2QjZSNnpkMg?oc=5",
@@ -319,25 +206,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "62789ee51c2f8de5": {
-   "title": "Fed's Hawkish Hike and AI Setbacks Push S&P 500 Toward Correction Territory; Oracle and Micron Earnings Loom as Key Test - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yUEVWTXVpbV8zdy01MktRdnN5MU5lYlo5VmUxSE9sMGdocUprRmszR202U0xxU3BKeDZLMjRzSWFMZ0VCcndBNTNaXzR6OW9EM2o0UDBQY3Y2S0JFb2Y3eWk5LTUxNFdUWDh5OUMzb0RHMF9GZnc?oc=5",
-   "summary": "Fed's Hawkish Hike and AI Setbacks Push S&P 500 Toward Correction Territory; Oracle and Micron Earnings Loom as Key Test BigGo Finance",
-   "published": 1797200700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797203453,
-   "id": "62789ee51c2f8de5",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3e94c70c3005a043": {
    "title": "Ledger Signing Bug Fallout: Bitcoin Thefts Rise and $37M in KAS Moves - PrimeXBT",
@@ -532,25 +400,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "249aa823b26d1a46": {
-   "title": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUF8xbXVNRW1kclRaQzFyQjlldURTX0VhZEZHcWdVbTJPMTBkWjR6eEVBc1VQRnB2ZGdLQkZuM0ZucXgzNTVMVXBfQ1pmN0kxSUhLOENZNHAyUnNGeTM4SjE4TDFwWFZHNmF5c3VPNUlETk50djctb2N0OW1kYkZ1OEFRd1hlRDRORXB0ZGpSeUxOSjE2U1ZYZ2NjSmt1RndSLUFBVzZWREp1QU9hYUdGNGdkR2d6OHJQLVRfZXE3RUQtS2puVnozZzRxUkF4d1R2RHJSZGVuTHJoVVk?oc=5",
-   "summary": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? The Globe and Mail",
-   "published": 1797200603,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797204676,
-   "id": "249aa823b26d1a46",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c6d7a97fe86724e9": {
    "title": "Uphold launches XRP-backed RLUSD loans; Ripple ... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZRzhja19jTHptSHJZV01MSU1RWlVocTE1X0hsWW8xc2NWa09XZXUwXzExQjRqX0o4SENfdXI3cWNTZjdFdDl1bmxCa0xZVXQwMkZjQlFmUU1GU09CeWQ3Zk54dklxZkRsZlVsb0RsMllwazlDOWVJeEt3ckM?oc=5",
@@ -662,26 +511,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "87f683e5faca0fed": {
-   "title": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeC1HejBGQWNRU3duTjVRMDE0SmpSWEd4R0RtdGFOVVFNNkdSbEtlbmdvWVYtbF9USkEtN1FSeGlXaks5VDhLb0VUZHdfNXNhWE11XzZNbHhuMS1LSjJ5QVZEZGVXNW9lYnFybjVRRWtsYU9XQU5fQ3JHUzZpbU5xbENGaWZpZ1lhbXRPT3BqZ1JRak1feTBiZWltS0VJVkZWQzNENkxmTGM1dDZ4TkkxSllSN2VQUGNNOHM2SnM1Zi1YYlprR1VpQ0hTSzVuVFYxWTFVRjZmaUFlZlRHY2plRUtYYmkwVDRvMVNjMUUwN0dtSHFYZkZxWg?oc=5",
-   "summary": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? 24/7 Wall St.",
-   "published": 1797200460,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797205254,
-   "id": "87f683e5faca0fed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c1a7b2376ed37aa5": {
    "title": "Microsoft President Brad Smith Urges Congress to Tighten AI Rules Before Major Incident - bloomingbit",
@@ -964,23 +793,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8f2a127a8829621c": {
-   "title": "GDollar Price, GDLR Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0FoQWtBaFgyZTdLd3NyMVBoNjl5S2E5eFhXcWV0R2ptYTFQYmViNkpyY0VaZjVGSHV3LXF4cUpwcEIzcHVqb19TWUVBQ09NZWl3Z3I2ZDhrUTNPa3Z4dC1mNkNVTUhJRXlGTlNOd3NJUWlReTU5M0FKZG1tNU92QlNJOVhhQnBLLW9wNmpHRnVSRG5aWWl0V0dhSHI?oc=5",
-   "summary": "GDollar Price, GDLR Price, Live Charts, and Marketcap Coinbase",
-   "published": 1797200928,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797207061,
-   "id": "8f2a127a8829621c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6432b73a72f63f3f": {
    "title": "XRP price at Dec 13, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -1788,25 +1600,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "c2faad5bdc194c6d": {
-   "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWVdXREg4SmlKOWYwMXF3ODZQeEpjMkV3YkR5NVRBMGJhMUltcWNNalgxZy1sRnVpdUw4QW16dzVWUTlscUFaUWVONFpTYzBPT0duYUx2NmtQMm9OSExzeHdGb2o3ckgtWlhvOWgwclpKaW9PU183dVZoRUdoVkZiZlJOMnFIaUhIOFhEMUplTFlrd25vREJlWlBDWkFfYXNyd3NRTDlZN0xEbTZGa0R5b3VVb25nVF9NQkk5V3FCS0lKNlJWYl9tTnA4dGlpbndYZnFSZmhQVVlXWldybmV1N0dyUDh2SEFLSXJGc3htRy04V1dnTnFYNmJoTGZhLWhKbENUTDNjRWh6QQ?oc=5",
-   "summary": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. The Globe and Mail",
-   "published": 1797201015,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797210089,
-   "id": "c2faad5bdc194c6d",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "d71139cf46e35813": {
    "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight - TradingView",
@@ -47591,7 +47384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0d38dd3a1d21a68f": {
    "title": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers - Yahoo Finance",
@@ -67221,7 +67014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "38a21749c674cccd": {
    "title": "Hong Kong puts wholesale e-HKD to work as HKEX edges toward round-the-clock derivatives trading - Cryptopolitan",
@@ -68593,7 +68386,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "341818aa7f3c8733": {
    "title": "Nvidia shares are at their lowest level in a year. BofA says the stock’s underperformance relative to the market could drag on - Oninvest",
@@ -69101,7 +68894,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ddb68668f687ae58": {
    "title": "Copper touches one-year low on AI spending doubts, Fed rate hike - TradingView",
@@ -69945,7 +69738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "08bd1f5b0901a0ef": {
    "title": "US monthly producer prices ease; underlying trend firmer - WTVB",
@@ -70061,7 +69854,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d085eefeb8fc2213": {
    "title": "Coinbase Falls 4% as Bitcoin Slides Below $45,000 and Misses Tech Rebound - Yahoo Finance",
@@ -70617,7 +70410,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d5d6394394b27ed1": {
    "title": "Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High - Forbes",
@@ -71054,6 +70847,221 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11cb9947be53d145": {
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+   "published": 1797373200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797373873,
+   "id": "11cb9947be53d145",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8faefa423ef6ff27": {
+   "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5",
+   "summary": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar Nasdaq",
+   "published": 1797372120,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797373873,
+   "id": "8faefa423ef6ff27",
+   "score": -0.988,
+   "words": [
+    "rate hike",
+    "slides",
+    "sticky inflation"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "15de380c2a4f971a": {
+   "title": "Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZFZMUFRfWVBfVl9wQWc0SXhnS1JSdFNtaDVYRGx2NFVsbGhOc3QxV1BsZXJ6Q2tTaXg2bjVjVFRicUotZzRFaDhsa3ZjLWs2aUJxYXJtckVPNGtESFR3Y091Q2JYb1RseTdVUElMdWhBV1ZQUzlDTFpuaGhDSDhUMjhudUp6c2JjMnB4TFBuek12b1hnb2htdkpGODhiTzl1dk0zZktLcXBGa0pkMTVyTXBlVHB4UkItQlI3TVJGN0M4ZENa?oc=5",
+   "summary": "Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks Forbes",
+   "published": 1797372661,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797373873,
+   "id": "15de380c2a4f971a",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d4e785a6c2edc866": {
+   "title": "Can Elon Musk Push Dogecoin to $1 in 2027? We Asked Grok AI - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNERwMzRHaVhmbHV2TlhiQ2U3cWhpd0RjNWVLMUpwMzdqcTJYR25rd3p3Mml4NGJCQWlFOXN1a2pRYXFFYU5ocExzd2Z0YlVBYk9sdnh5Q2JUM0xkQXlOeE1lZFpWWmEzTUI0clRWV3pMNElfS2pXYlZ5Q2ZxQWQwckJCeHA2T2tCUnZBYVBnOWVpMkczQi1zaDhxaldiZk81ZGFLbEt0ZnBzTWczcDVJQmNlZ0JhdTVkRXVIRUNKNUVXX3VDa1NBV1N3SnBnX2RDTlhuRV9TQ08wUQ?oc=5",
+   "summary": "Can Elon Musk Push Dogecoin to $1 in 2027? We Asked Grok AI The Globe and Mail",
+   "published": 1797372400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797373873,
+   "id": "d4e785a6c2edc866",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7de6299f621b265d": {
+   "title": "Dogecoin, Cardano, Stellar and Shiba Inu Are Down in 2026. Which Has the Most Ground to Recover? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbV9DNThldTRHY0RWNVdsa3F1dGpQVXZtWDY0SUpINkpHclhDaUN6Q0JCS3hreFVOSWx0QnlnaXNiRjVIT1BhQVNtUzdlbl92OGZZTFE2cTV6bXpRd09yUGhCbEVwQ2xCR24yc1ZWWFVSNjhQNm1rNXFGaXpRQzlhR0dFWWt1eUlXWFVCbU9nOHJBbFZqSXp1cEF5dE9OZDlmRGRsZERjUW5CdjMycXprc1hMa1gxc3NmRnh1N1c2bHM4MF84X2ZmSHhGeHdVbHFGQVJ1Y2FLTmZrSXFXbjhlS19IRlMtZw?oc=5",
+   "summary": "Dogecoin, Cardano, Stellar and Shiba Inu Are Down in 2026. Which Has the Most Ground to Recover? 24/7 Wall St.",
+   "published": 1797373620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797373873,
+   "id": "7de6299f621b265d",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "DOGE",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b58cdbd0ddd39e4a": {
+   "title": "A Guide To Blockchain And Cryptocurrency Laws And Regulations 2027: British Virgin Islands (GLI Chapter) - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPc2Zyem5pV01Pckl2cXJ2STZWUGNRX3g1NXpYcnNma005NS1DNE85ci1wdkNfLTNjN0NHYkgtNm5sSEhybzFfWXlCZjJwQXNONXF3ODItOUNIaXphU2U4U1MxWDZpSnhwZXk3Tkc3Q3pPVHpDWW1FNnMyQ1ZfYS1qQ2xGQTlUVW5kdlhBTVZVR000dWhScmY4eHUyR1k1N1RuS0w3V1IwRDlCYXpyeFd1VHpWQjJJb2NNaTRJZTdjakdaWm9acXpDcUlYQnlNaG4zM2hBU2F3RW5uYXV4el82UzkxakRsR1dLc3F1U2pHWGpqMVhNNmVyY1hZSUxoSUViRVJudGVJcGIyeWdzd2tLTUU2em01d3BtcUhHN3Vvcw?oc=5",
+   "summary": "A Guide To Blockchain And Cryptocurrency Laws And Regulations 2027: British Virgin Islands (GLI Chapter) Legal 500",
+   "published": 1797371984,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797373873,
+   "id": "b58cdbd0ddd39e4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba55dbd645dcdbf4": {
+   "title": "U.S. Justice Department Charges Alleged Aide in Myanmar Crypto Scam - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RVzU2a3RWTnZldkVPaXRqZ2twSnU2WEZTcm14VkUyUVNDOVo4QVZ4TV8tVFEwNjZxZjdFbWJsR1BfbzdGV3NyR3VoTXBLbkhFRlQ4U2ZfZnFBNVU?oc=5",
+   "summary": "U.S. Justice Department Charges Alleged Aide in Myanmar Crypto Scam www.tokenpost.com",
+   "published": 1797372291,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797373873,
+   "id": "ba55dbd645dcdbf4",
+   "score": -0.978,
+   "words": [
+    "charges",
+    "scam"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fdd320ee115709f6": {
+   "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWmdmdFQxV1JHeFBwV0lvOXBxMUVIVHpQTzZTSW80eTFEMFppM1ZaYm1Nd2QyR011dW4wbzl2MVZlUmFabE5ycXdLUnp5ajJLQUhnaE5VdTdzQkZfNjk0eUVGOXhYTGZLMHZHamxjTTBIMHR3VDlSUkUxNnZRTnhKMEtBMDBKUjZGNlNjUzRVTW13VnNZOHFBclM4MThwOFppNUVnR0ZCTXlrQ0I1TXdIS2pWTWRqamxSSUNjQV9yV3pBSUNxT2FzMzh2amhJWUNJS3AxajRpYlpTTWVVSEZVX0pyQ2ZDSzNtUDEzclM4OA?oc=5",
+   "summary": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge The Globe and Mail",
+   "published": 1797368130,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797373873,
+   "id": "fdd320ee115709f6",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "044afc319b6f6cca": {
+   "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5",
+   "summary": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off Nasdaq",
+   "published": 1797372660,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797373873,
+   "id": "044afc319b6f6cca",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ff5f2834ee342258": {
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5",
+   "summary": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ MarketWatch",
+   "published": 1797373200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797373873,
+   "id": "ff5f2834ee342258",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "36075d503062abb0": {
+   "title": "Nvidia Drops as Much as 3% Amid Fresh Revelations About Alleged $2.5B Chip Smuggling Scheme - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmlaWUh5NU1yTFA5Z0tlMVNTb2dXcXhGdUN5VmZBWUNfYng2ZWt5dVFUcXRHbUlKYy00bDZjaHJZMURfMVZPY3lwSjVESGNMV2hoME1zOHVTbGlIdDYxdzhQQzZLMlV1MEp6Rm8teTRyTG9hRkZ0NGhNZzZocUp6NjdxbzNrQ3RfeW9jMzhPbGdtWlE?oc=5",
+   "summary": "Nvidia Drops as Much as 3% Amid Fresh Revelations About Alleged $2.5B Chip Smuggling Scheme Yahoo Finance",
+   "published": 1797372007,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797373873,
+   "id": "36075d503062abb0",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
