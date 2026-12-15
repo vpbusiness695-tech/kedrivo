@@ -1,118 +1,5 @@
 {
  "articles": {
-  "71f8d1542a3dd640": {
-   "title": "Ripple CTO Emeritus Challenges Bitcoin’s Growing Ties With Traditional Banks - 36Crypto - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rR0RvMEhDc09VQVdQcnBMYkV5aDVRaXZzUTVmck1uZENuZ2M3aHphYXFTWkxRYTlrWXI4?oc=5",
-   "summary": "Ripple CTO Emeritus Challenges Bitcoin’s Growing Ties With Traditional Banks - 36Crypto Howl.Link",
-   "published": 1797172261,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797172858,
-   "id": "71f8d1542a3dd640",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fbc92cfbc52f7db0": {
-   "title": "Where Will DraftKings Stock Be in 5 Years? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFVCQnYtaUEtYTRnaFdpeWhzUFVtV3I2MzQ5NWVSQWt3OVdCTkFERVVzR0pNZkpvblhnalotWlVERDA2SXV5bHJvWlZ6SXRiT3JrMUpyM09oRGFwUWlfZzFnaGtna3ZJcUlBVllKd2luSmRsa1V4VDRWRFk3RklYblBmZEdpbnpYQkV6dTl0YlBEaF9YTXRTdE9fZw?oc=5",
-   "summary": "Where Will DraftKings Stock Be in 5 Years? Yahoo Finance",
-   "published": 1797171962,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797172858,
-   "id": "fbc92cfbc52f7db0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "752bc9a0367514da": {
-   "title": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5",
-   "summary": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia TIKR.com",
-   "published": 1797171937,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797172858,
-   "id": "752bc9a0367514da",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "027e03d2cdff1886": {
-   "title": "Trump calls Fed rate hike 'absolutely killing the market,' blames midterms for stock slide - CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM01MWHpPR1VTVTVncmtnbThPUURaNDJmUjQtaDdxN1JaaGV0cW45eFUwMEJ1WDk2VHExM1VtWGpnLXk0ZkJxZEpsc1hPQUpLVVRQdUxWVVJCYUpNRUUwcnpHRXF1R0tLSmtxc1c0M05xTGk0dmdObnhxMkpjTWF3NzNURFhQWmZxeTd6WkRXSTVkdUluZEtsMkVIN05iSFR1WnlN?oc=5",
-   "summary": "Trump calls Fed rate hike 'absolutely killing the market,' blames midterms for stock slide CEO Economy",
-   "published": 1797171747,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797172858,
-   "id": "027e03d2cdff1886",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "aeba5ecab30120e5": {
-   "title": "Trump says the Fed is trying to 'kill' the economy after it raises rates to 4.25%, with more hikes planned for 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTdBVWQwUXFYbUlGQUNOTTB1VDhUc2hlYlNIbGk5UWVKY0pzVGplTlBiRHlFWG5GQkdMVTF1QU1qcW1aLVBRRHN4NmJ5bUlMeTFiU1EyZWlFS01BX05vdFBhd296c0hhUVhIbzBCbUhMTzN6ZEoxLWd2NUJSUTdYeTFGUG8zSW1VeWNmZG1DNXVsajBrSnc?oc=5",
-   "summary": "Trump says the Fed is trying to 'kill' the economy after it raises rates to 4.25%, with more hikes planned for 2027 Yahoo Finance",
-   "published": 1797172200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797172858,
-   "id": "aeba5ecab30120e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0616a3765dd1de5b": {
-   "title": "Bitcoin's Cryptographic Security Margin May Be Eroding; Blockstream Founder Back Calls for Early Signature Upgrade - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5NHZyN2t6eXc2ZUkxU2JiVUN5dEdYc0QzWG5KNnhGS3NRR2JiMTlHUXBEM1NTVDJtTXhvRHpSZzdjVEJ3QzB6dmZTd2xQbUFYa3hMNkxDSE1Jel8zMDh5Z3Q2bTlOdE00WkllUkJSbUdRRjVJdlE?oc=5",
-   "summary": "Bitcoin's Cryptographic Security Margin May Be Eroding; Blockstream Founder Back Calls for Early Signature Upgrade BigGo Finance",
-   "published": 1797171900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797173466,
-   "id": "0616a3765dd1de5b",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a7216c6032eb9b14": {
    "title": "Ripple Maps XRP Ledger’s Post-Quantum Plan Across Three Layers - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BLWNKNko3bmpwSGVMVXJWNW55NjJRMlZFcXUzemRUQzQzQk4tcEF3WlB6VHl1dmpkWXU0eWpQcUpRV1RzeHBFMEVrRGZnNjFQT0RSMkVKSm4tTjQ?oc=5",
@@ -145,27 +32,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a266ba7475d2ed47": {
-   "title": "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1gtNElnazU3MDd0RnM4M3dwMloxZDMwdVlHSWNrYmk3MThLRWFwQS1rZDVVZWVMV0dPOHlfWW5UWEhjZHcyMWNmTjhETlFNOW1hZS1fWVd3S0c5c1lwLVdTcExZSVMxcER1eGJjS2FnZTgyYzhFSmY2d2pxRGZtOVFrNGhSMUZPTmtIMzdPOA?oc=5",
-   "summary": "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance ForkLog",
-   "published": 1797171820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797174085,
-   "id": "a266ba7475d2ed47",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -369,23 +235,6 @@
    "kind": "trhy",
    "first_seen": 1797174660,
    "id": "2d9e68421fb2cebf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7469262d89d0192d": {
-   "title": "Fidelity's $2.3 Trillion Portfolio Keeps Nvidia (NASDAQ: NVDA) At The Top Despite A 31% Stock Slide - Foreign Policy Journal",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSkZoMUd4WnFaSDgxMXEyQWtVUzlNVERyOW51bHd4SDhrSTB4dEpTWXZmWmhqbHhpQ1BNWGpMbmtHcjY5S1MwYXYtWGxlU01jNXgyel9xXzlOYlhqYlJxd0tENWNKYnZFUWVmVE41bmRFOUhqbmtMWGJJR3VZelVld1V6RllYMGNST2ZZS2hxblo1anpzQ004SWYyZ3d3c29aSHpQUUUyZ2FzWWgzV2Q3aTQxX3MzMm9WX2JGMWNxejBBMDA5TVJPTlg5eEROMW02Z051ZU9zMEFzdw?oc=5",
-   "summary": "Fidelity's $2.3 Trillion Portfolio Keeps Nvidia (NASDAQ: NVDA) At The Top Despite A 31% Stock Slide Foreign Policy Journal",
-   "published": 1797171780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797174660,
-   "id": "7469262d89d0192d",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -699,25 +548,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "160f2d9fea95313e": {
-   "title": "1 CONCENTRIC to BNB - Concentric to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdWVTSlNhUzdQMFpMcVpYNXp1T3JQR3lPbHNqUlk3THdWWTZXZVloYXlXaWwyQkFiVVNNb0wzbzQyRHY5RHMweUVfYWh2WndoUFVBcElFcGRaeGE4ZkhsUmVIQmRrS2s2aDRIWW5lcjBFQQ?oc=5",
-   "summary": "1 CONCENTRIC to BNB - Concentric to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797171886,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797177058,
-   "id": "160f2d9fea95313e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
-  },
   "439271cabf1db88d": {
    "title": "Nebius: Nvidia's Warning Makes Me More Bullish (NASDAQ:NBIS) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFByUWdySU1lM2tVeEJhY0RWMTBTMS15QzIxc3N1VS01cDg0Y1J4eDVJcExkMWVpeHE0dnBIMFRiSFEtZnZES2FHRjdYLVNNd1NGaHJOTDhNS2lpUjNmWndGUUpERzVXdC1HRWhUeHRpeDdSejZxTlo2Q1E1VUFKMjVSNnp1OHhHMy1XTW9R?oc=5",
@@ -906,25 +736,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "87c5f72171c8c3e0": {
-   "title": "Vitalik Buterin Backs ‘Prime Year’ Joke About Ethereum in 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbXpkaVZTRTNMb2gxVVRmYnVzVXdIZ1Z4Wk9yY2xTMTMtYjdzd1puTXJsQmhqbHctTktISEwyTEJMYlZBM3JqQk9FN0p5V09iWHRCZURqSzYyTW50RkE0QXRSSS1IS1ZTQmZfM29hNXlDNVlEdWxMdHdIX1A1cjBoX1hCR2tXQ0t2Qzg0Qzd0RzI0REFwWjBUaWVuSTFkZXdndklLMU1VdC1XLVU3YS1DV1hRaTNINU9TSENrUUYwZFQ?oc=5",
-   "summary": "Vitalik Buterin Backs ‘Prime Year’ Joke About Ethereum in 2027 TradingView",
-   "published": 1797171763,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797178258,
-   "id": "87c5f72171c8c3e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -2549,28 +2360,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6d9776576b0eeb9c": {
-   "title": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ESXEtUTZ0UUphT0hWRnBBV0ZpNFEzVDlCQms1Zi14NTdmcFVzcEVFaWx3bUhOYVBLYm9URVhBM0NubGVKdE1rZktYZTB1YzlYRE9GbWVpZ3BscXcyYVhxNHdqNTREblNWVmtTY3JKNTdpYkVtdDdIcGo0R1BsUQ?oc=5",
-   "summary": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate Bleap",
-   "published": 1797171819,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797184891,
-   "id": "6d9776576b0eeb9c",
-   "score": 0.929,
-   "words": [
-    "reserve",
-    "soar"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "909096050de009e2": {
    "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWFFTTlgzZ0JVb2VkTVVOOUVmTWV3ZzlwdmNpTzFPRXBGaWxqUm1vSXZ3bERRcGl0V0M2WUExWjExWWt1OWNSVVdpei1aVW9ITVpkeWtJNE4tbTJlcWhwS0pmNE9iTXlicEdubkl6ZUdzdlowSzFGb1FGbkxvYUVwVGFjbDhLemFfdGFMNkNxWjY1aDlVZmlsQTdjZDZUUk5LZ1N4Z3ZCSVc4eEEtbTRtekRlMUFuWllUaERscUJFOTlLZ0NraXFxeTdMTENMQ1FBNGhiRjgxNlBtakhrQ0p1cXJwSExoRm5oTlM1U1dQT1NkWDFvQzA2b1pGZjEzZ3Vw?oc=5",
@@ -3064,25 +2853,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "53dbd136c4ea7db6": {
-   "title": "1 CONCENTRIC to ETH - Concentric to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IOEFfTng0RzZvcVN6aGw4cnh4Qi1GRHJTNG0wQU1wWWkxNHpUbktDOGc3VUJmeG00eHJOeFk0RVJKZGh5bFVuRlEtamo3SGdXMmZDZXBiUXJfRm1TYjI0ZFhlNWFjWlR0RmZ0TFpldGFPZw?oc=5",
-   "summary": "1 CONCENTRIC to ETH - Concentric to Ethereum Live Exchange Rate Bleap",
-   "published": 1797171886,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797187259,
-   "id": "53dbd136c4ea7db6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "a15c1c607e92957c": {
    "title": "1 MAGNUS to ETH - Magnus to Ethereum Live Exchange Rate - Bleap",
@@ -4527,23 +4297,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "d3a17a791b35599d": {
-   "title": "Trump accuses the Fed of attempting to ‘kill’ the US economy after it raised rates for the second time this year - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTRvZmQwa0RablVpTVNxX0pUR3hSQkQxZ2dubEdVRG1LcE43R2ExOXA0Yi11My1idjZiSlRTck90R3VUbC10LXlJU01qVGhjM011RUhfTldBaTQ2UzRNY01XZVppX0Q0RFJ6SFc1TjJnNVhDdEpjbUVoSkZ3V1FsRGg3Yw?oc=5",
-   "summary": "Trump accuses the Fed of attempting to ‘kill’ the US economy after it raised rates for the second time this year AOL.com",
-   "published": 1797172200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797193257,
-   "id": "d3a17a791b35599d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "d7236a5af33572dd": {
@@ -7654,23 +7407,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "65d157260a35507e": {
-   "title": "(SSTO) interactive stock chart - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdXpVUEY0a3V5UFNNWlE5YUV0WkpZQXMwOWRLSWc4dkxOR1pYTU9OMVM5YUJ3eWpZbHVXWDdadHh3SmlVX2Rwd0dKWDN4U1hoOHcteGN4TlFHZw?oc=5",
-   "summary": "(SSTO) interactive stock chart Yahoo Finance Australia",
-   "published": 1797172192,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797207061,
-   "id": "65d157260a35507e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "08b4904b7a2175f7": {
    "title": "Nvidia reportedly impacts Taiwan supply chain, excluding TSMC: DigiTimes - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVW82bUV0eEVrVzhTQklsMGtRMkFFNHN2UTR0bHVINldHUEFPNVg1VFlIZXhWYjd5T1lWWnBDOGwyRXZUWDgwZGwyZ0FkVTRlVVNHTUhheXY2bkxiUWc4TE5aV3Vwc1dlVjlEdEZHc3puZXNpOEVFaGVvUUZCbjRnS0IyeS1odE5JOVlod2M0YlBLTjNISzU2R0JiVG9XUDQ?oc=5",
@@ -8275,25 +8011,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "eb920d607aa554b2": {
-   "title": "1 CTO to XRP - Cat Takeover to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YbG4tTkFkOUlNRlRteXEyaF9QcWV4czQ5dDc5NGJQZWhETGhfYTR6ZDc0bldzdzhwcUtJYXBOd3RyWW5MU2ZORHQxaDdUSzRZVkVSRUYyMWlOVXVjZXRyVHZmSndMQQ?oc=5",
-   "summary": "1 CTO to XRP - Cat Takeover to Ripple Live Exchange Rate Bleap",
-   "published": 1797171777,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797209456,
-   "id": "eb920d607aa554b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "9d8be912a4d550cb": {
    "title": "Former Ripple CTO questions whether banks' bitcoin adoption helps or hurts, reigniting mainstreaming debate - 디지털투데이",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSzN6UjZRRjFhU3poVHctRUEyclZkQWZrbmJCY04yeUh6dGl4VWw0OXY0V1J1V3o4M2ZJc01sTW1ZdC0yNGE3QzZ2TnBtZ1MxMjBLbXBDUllYWTdxN29naGxYSnVXMHBOV0p1TlpfVjRBSkJBTzhhRDJQbmY3QkowcTFTX2hOVkxTVUJtLWlYOXVFUHFkR20wMnI2azVneWs3U1BZazlJdi1iMjVITDBWT0xPd19aSWhwQU93dDNqcmNJT1FPWGNOZUNFTUpzdTlZemxKOE8tcjJTY3BsM3NwdXNTd2xxZw?oc=5",
@@ -8503,25 +8220,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "63db81aa14f28092": {
-   "title": "1 SOL to XLM - Solana to Stellar Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Rdm11QlRKcm42MHhNNzZ4MmVvZWtleHhTMFlZcXlESGpLeDh4VTBEeHM5cFNCMVQxX1BPLUtXTDd5ZjZXaE9fSE4tTXlKdFFVWkNzNGREVWI4dw?oc=5",
-   "summary": "1 SOL to XLM - Solana to Stellar Live Exchange Rate Bleap",
-   "published": 1797171886,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797210089,
-   "id": "63db81aa14f28092",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "a25b5217e20e4554": {
    "title": "Cardano Holders Put Billions of ADA Coins to Block $5 Million Copper Reserve - Cryptonews.net",
@@ -10829,25 +10527,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "81e3b359899b75fd": {
-   "title": "1 REFUND to XRP - refund pad to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEMnJTVS1yel9NOFowcV96dnlIUUY2OHNpekN5cU5kTHp1TzZNaTF1WEZIVkw1NXpDamNCS1NqWTZWN2dnX2hObzQ3NS1pMmY3RW9jZlRlajRsRzVHRkZFWldwOA?oc=5",
-   "summary": "1 REFUND to XRP - refund pad to Ripple Live Exchange Rate Bleap",
-   "published": 1797171697,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797217282,
-   "id": "81e3b359899b75fd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "da33cbbaebb14adb": {
    "title": "Guadalajara vs Cruz Azul: Regulation Time Moneyline - Coinbase",
@@ -34469,7 +34148,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f8308a8b3d804ee5": {
    "title": "Bill to ban stock trading by government officials passes House - Missoula Current",
@@ -34886,7 +34565,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c3ecc482ddeeff1b": {
    "title": "Scotiabank Ranks Nvidia 1st of 879 Stocks; Microsoft Cut 65% - FourWeekMBA",
@@ -64397,7 +64076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "007fce8a5f444d5c": {
    "title": "Solana takes another major step toward quantum resistance ahead of its March 2027 deadline",
@@ -65378,6 +65057,193 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "576d53816f688412": {
+   "title": "New margin pairs and higher leverage for xStocks on Kraken Pro",
+   "link": "https://blog.kraken.com/product/xstocks/new-margin-pairs-and-higher-leverage-on-kraken-pro",
+   "summary": "New margin pairs and higher maximum leverage on five popular xStocks pairs take Kraken Pro to over 300 markets enabled for margin trading.",
+   "published": 1797292800,
+   "source": "Kraken blog",
+   "kind": "burza",
+   "first_seen": 1797345090,
+   "id": "576d53816f688412",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6775106a11327da9": {
+   "title": "16 single stocks are now live on Kraken Prop",
+   "link": "https://blog.kraken.com/product/prop/16-single-stocks-are-now-live-on-kraken-prop",
+   "summary": "Take a view on NVIDIA, Tesla, SpaceX, and 13 more names around the clock, under the same rules you already use for indices and commodities.",
+   "published": 1797292800,
+   "source": "Kraken blog",
+   "kind": "burza",
+   "first_seen": 1797345090,
+   "id": "6775106a11327da9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "180a2d84794fbf65": {
+   "title": "Bitcoin: 4-Year Cycle Has Played Out, Ignore The AI-Quantum Panic, Strong Buy (BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcFBVb1J4bEpFZ3NzbzlrUzJOTUdaUDNUeVNDZTAzQjljVENjQUZQQlN4NUNleWpNeXh1U3A0TkFkalRQNHRxWW9Zd2p5RlNPaERvYUxmLXpLWTNwUElaVmlfVUhfX00tSUo3bkpBOEV5Tmx5ODR5bGlfSC1mVF94b0NHNWhrTTRYa016UlVRNi13QnMtZjZlRW5uZDFjZWhHV1d4TExkRXBqczQ2ZlpVakRaV0EwQQ?oc=5",
+   "summary": "Bitcoin: 4-Year Cycle Has Played Out, Ignore The AI-Quantum Panic, Strong Buy (BTC-USD) Seeking Alpha",
+   "published": 1797344771,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797345090,
+   "id": "180a2d84794fbf65",
+   "score": -0.635,
+   "words": [
+    "panic",
+    "strong"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b4b9a61e0f94b4c": {
+   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUzVYREZKM0lEUkFWQ2VhY1ZQUk51VmhkMUVWYVpaLU8wZUgxUW5WS0VJVGNCdHN6RFpUOHB1cGNXaV9YLVVrcDBXbFZPd2tTQUwyOUVyZkZJcWJBbUxSNjNHb1VHTnRhaHhkRXFBcHFPd0JMbWRyQkFxZmw0LWUxRU1qM2tKMkhYZGptbkJrYzJYTkp3TXkwY18zNnEyMndMVGRmSm5HWERfTDB1eXlTLTYwWVFILWRFbENtSlJRZDNtR01GU3dCQWQtYWpCUTh1Ym40Y25WWTFWeDQ2RGJZUzk4QU9Yd2h4SXBhUmdCbVlqejRX?oc=5",
+   "summary": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem The Block",
+   "published": 1797343140,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797345090,
+   "id": "7b4b9a61e0f94b4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9a3668743a010387": {
+   "title": "Chainlink Starts Delivering Real-Time NYSE Stock, ETF Data to More Than 70 Blockchains - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lWWgzV3FEYU8xaTZESFkzenlqYXhaYUg0NFBiMDRFY3JfbmlmS0hoNGhWMVRGYmUwQ1h4UTlJTl9HSlhhTW9iVHI5end5YmtDRXBhYg?oc=5",
+   "summary": "Chainlink Starts Delivering Real-Time NYSE Stock, ETF Data to More Than 70 Blockchains bloomingbit",
+   "published": 1797344190,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797345090,
+   "id": "9a3668743a010387",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5410f34163f8a542": {
+   "title": "EU anti-money-laundering Watchdog Sees Threats from Crypto - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3RXMGxlLVpnU0E2QUJGTE04V0hTb2NIcnZCRjhtcTI5T0dyMTVwTmx2TTlMZXhlbTU0N1h3d3Qwa1hEVHhGdktKM25YLXBWUHR1blkySG05M3FkV0VrV09OeExFaGlZWkpWM0VMUmZiZE1tMnhCR254Z1FROHhSM2JFLUJiRGFnOWItWTNpQ1Y0VkhUbFdZeTV4OA?oc=5",
+   "summary": "EU anti-money-laundering Watchdog Sees Threats from Crypto WSJ",
+   "published": 1797343260,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797345090,
+   "id": "5410f34163f8a542",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3b3eb6cb4c8cacd": {
+   "title": "Catcher Predict：“Counter-Strike：M80 对阵 Eternal Fire (BO3) - PGL Major 新加坡第一阶段” “地图 2 胜者” 胜率暴跌 41% - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuWjhYQW80NWwwN3ZpTy1GdHRzdzZ3M2duSU5KN0drdlJNbkRjOHM4bFJVd0c2OHF5VUNqQTFWOUFRV01JYXVmSjhJM2NlUUpnamJucV9mQ1Q?oc=5",
+   "summary": "Catcher Predict：“Counter-Strike：M80 对阵 Eternal Fire (BO3) - PGL Major 新加坡第一阶段” “地图 2 胜者” 胜率暴跌 41% CryptoRank",
+   "published": 1797288508,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797345090,
+   "id": "c3b3eb6cb4c8cacd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38a22fc43baeb9c4": {
+   "title": "Cathie Wood Makes Bold Nvidia Stock Move After 48% Plunge - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXd1bVRmcGFCYnRkdHlxeFVsRFZBNFJnTTBieVp3QTJDVVY3akhPYVVZNFBJNjVlSlplVlVHejhnQW1TTGpRSVJUQ2RWVzRsbTM5V3p5V2dORlYzZ2h6cUQ2dzBNWVVSSDR2eVExVm9CeEQ1VE1rQmVzZGZPRFdKdVdjWDZwWDhhNWwwN2JzUkRiWlVNQ1ljMGlTUVJpellUbnZHTHVyLWJ1ZG4tbGFrbnFCV0t0WVk?oc=5",
+   "summary": "Cathie Wood Makes Bold Nvidia Stock Move After 48% Plunge TradingView",
+   "published": 1797343300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797345090,
+   "id": "38a22fc43baeb9c4",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d0ef7e379e7d1a5": {
+   "title": "'I Think This Stock Would Soar' if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here's What It Means for a 65-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNWnNDdlA5M0xnTVJicUtPcXFmbXdZMDNkeTZNTmJEQkdCOGk4STF0VlNHemNoSVpSRWEzMy1VTld6UXh0X3FlUG84akIyZ21rQ0VGSUJKTUpSb2Rkbkl5RHN3alNDajRULVlfa3JPTUREd1FKTWQxSk9mc1F0dXhwU3NXd3RobzlmV2drX2NqZFVsd1hpTlJ5aWR0VERZU3VnSHYydHJCeG01N3VwWmdNbFFhVzliV2R3NEJ5SDVPUmw4TThFalFMZ2lNY3pfYW1ITUVTTGQzOFN5V0txWE5FVzVlaEVtZzkzRmJkQ1d1OTZuR0RjemdpbUpEYmVIY1Z1bGctYUlkOGhyZ2o2dlZ2M1VwR1FlODZtNTRWNXJ5T0h0LWEzbG5xMXBXVEVOT1J3ZmhELU9uZ2FlMnFZR1E?oc=5",
+   "summary": "'I Think This Stock Would Soar' if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here's What It Means for a 65-Year-Old With $200,000 in NVIDIA 24/7 Wall St.",
+   "published": 1797344340,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797345090,
+   "id": "9d0ef7e379e7d1a5",
+   "score": 0.834,
+   "words": [
+    "soar"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4b7609f2b900179": {
+   "title": "Gold Slides as Fed Rate Increase Fears Return for 2027 - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOU1SRUtNWkZUeXFqR0VEY0tvMmJ4NnZ5czB3c0hpVEdLRm5mc3k0ekJHdXdNZVBaTXF6ZHRNTEl2dGpaMGxFNjdGdTNfRElfeTJtVGU5dWtUMVZvRUlEdmVyakROVG5WeXVmZllLQkotbmEyemRMd2RZSE1icEM1eFlBV3c4QQ?oc=5",
+   "summary": "Gold Slides as Fed Rate Increase Fears Return for 2027 JournalArta",
+   "published": 1797333675,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797345090,
+   "id": "f4b7609f2b900179",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
