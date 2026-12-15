@@ -1,24 +1,5 @@
 {
  "articles": {
-  "ee166529000d2576": {
-   "title": "Crypto market week 50: Bitcoin winners and losers - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVDdqSXRrZ1FXM1c3Yi15MGhWTVNLbllmWVp1NmVaTzdxZi1nUkZ3Z3ZBT1Z1TkUxdnVYUWJJUlBHRFlucl9KWUhPSDl5blNnM1h4dXBNcmxYTEJqZFZiV1BxZ2c2QXNBOU0tSVN1b09Kbmtt?oc=5",
-   "summary": "Crypto market week 50: Bitcoin winners and losers CryptoTicker.io",
-   "published": 1797160526,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797160854,
-   "id": "ee166529000d2576",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "575dc2d811bf18d5": {
    "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
    "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
@@ -80,27 +61,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ca0a8f8358c926d3": {
-   "title": "Hylo Offers Attacker 10% Bounty After $9.86 Million Solana Exploit: 9 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFVMUlJ1NFBOM3JYVUtfOFM3QndEcjNfMks5bk9pWjkwRUozd0N4eHU1X3g3YXB3SU9ZTjZheDlRVFNmODNQR0xJOGNCXzJOMktYd3o0MlNRZXFBMHRuNTlLM2JmSnNGTFZqT1BrODAxSi1GdzZaS1pJMExqRWREb0tSQXA1d1F2SEU4TTJiYUlKbEZMUGRndUNZbHVMWG9TWmc0cmVFWHR5cHdLUFpWX0M3MEpGdzVQTEJabkJWaFFNTElONXVzaVEyeXBSVnBHRkNJ?oc=5",
-   "summary": "Hylo Offers Attacker 10% Bounty After $9.86 Million Solana Exploit: 9 outlets compared NewsCord",
-   "published": 1797160765,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797161996,
-   "id": "ca0a8f8358c926d3",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "c0366158c693cb1f": {
    "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers - CryptoSlate",
@@ -845,23 +805,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "577aa7c8d6b91650": {
-   "title": "Beyond The CPI: The Complete Inflation Story -- November 2026 - TalkMarkets - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41dEVYUHdLM2hzZ2JSQnlFaGNyTzV4bDA1bEY2QVVrU2gzS25ONUdMREltRm1sTldDeDdJ?oc=5",
-   "summary": "Beyond The CPI: The Complete Inflation Story -- November 2026 - TalkMarkets Howl.Link",
-   "published": 1797160500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797165654,
-   "id": "577aa7c8d6b91650",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "51421199cddefc16": {
    "title": "Adam Back backs Bitcoin upgrade combining SHRINCS and P-521 to counter AI and quantum threats - Crypto News",
@@ -15232,25 +15175,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "626696ac766faba6": {
-   "title": "Tom Lee Teases Bitmine’s Next Big Ethereum Move After Nearing 5% Goal - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDhGVmVkQXlIc0tsVk43cTFjZV8zWlJjWDV4ZDhLeTYzdG5kT0wzMjNkSHNLV1JVV1FyQ3Y4Vzl0ZTNySThjUWlIb2p2OFFvcmVPX28tZzU3MVBoU2hteEc2M1JyOTh3V1k4RDFGQU90SHp4azJlQldWYi1GbDhnOFg4OTJZTXB0eWtwNWIyeVI0bUFuT1lfWlZkbTVWSlBIcG9pbzdaWHBZaUZYdmN5QTNaUHBZVWJDUV9n?oc=5",
-   "summary": "Tom Lee Teases Bitmine’s Next Big Ethereum Move After Nearing 5% Goal Stocktwits",
-   "published": 1797160506,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797217862,
-   "id": "626696ac766faba6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b107803c455fcc72": {
    "title": "XRP price at Dec 13, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTc5QkIyWkZYeTBGTkYxNzJyeE53ZzRoNncxeFdpdWdNa1VveWNWUzlrdmFLaUgzXy1nczRPSnRDb3FER1JBX0VwbVN3ck42ZnVrMmQ1N2lNRHg5QTQ3ajJac2Z3bGd4b3BmeG55Z1AyRVR5dUpBMDdyVFl5QTNjaVk0SC1WUVAzamNmNkR4YkZKZ0FEYzdUZW5INGpSQjlYUXBNZ1BPdHdhSzB2WS1j?oc=5",
@@ -29133,7 +29057,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "1b3028003250ff55": {
    "title": "1 PRINTER to SOL - Stranger Printer to Solana Live Exchange Rate - Bleap",
@@ -60857,7 +60781,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "da2ddf6981a39db6": {
    "title": "The next generation of crypto speculators may no longer need altcoins",
@@ -61659,7 +61583,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "046e8decfaf6dd3c": {
    "title": "Clavicular Scraps Bitcoin Creator Reveal, Faces Backlash Over Satoshi Claim - CCN.com",
@@ -63755,6 +63679,268 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e276bdb22bee7579": {
+   "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+   "summary": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
+   "published": 1797333067,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "e276bdb22bee7579",
+   "score": -0.635,
+   "words": [
+    "scam",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9e30dc5e9d8dbe0": {
+   "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
+   "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+   "summary": "Tesla’s stock got a boost in premarket trading on Tuesday after a European Union vote to allow assisted driving on the Continent.",
+   "published": 1797333420,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797333665,
+   "id": "d9e30dc5e9d8dbe0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03be59811a3c9972": {
+   "title": "Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTFidDVtendWRWoxSGhybnpkVjlQU25VZmpuSDhRXzYybS1GalVSXzkxb3dwZFdOWU9qbEl2V2pUR0tNZ2ZTdlhXWlJhaVk0UDhlLTJXcV9LUG1PaHFEaW83Rk9LdVBiQ2hlb255eXFKRHgwU0oyOURrMi1Dc0RpdXk5cE1nZDBENjJxTXQwR3hpQ0N2XzJySQ?oc=5",
+   "summary": "Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds Yahoo Finance",
+   "published": 1797326977,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "03be59811a3c9972",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c47865d7e5cb9094": {
+   "title": "The crypto market selloff deepens as Solana's quantum-resistant progress awaits a macro turning point - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQXMwN2dRZnh1YmtmcW1aQUVZOUVRZ2FZQ25mRnBrWHlVak5PUEdob0swMFNGREpZS1J0d1RtWldzdy1haWowMlRFNEIwVGNlZDkwQnBzZmlSSktQbHgzUjdFNmF5dzlKWjMyb2YwTWp1REhYVDhhSF9YWXlLWVRTcmE2MjZtam9aUm9pRVA5R2RLZmloU0FfU2xNam1VMlpsZVY1Tld3cm8xM0NVVEF3SFhiN2dlcHRuWkt5dndyc0pKMzNUcUF1SjIwbXFfbUNtZnFMZzZhWVRWVm8?oc=5",
+   "summary": "The crypto market selloff deepens as Solana's quantum-resistant progress awaits a macro turning point investingLive",
+   "published": 1797331082,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "c47865d7e5cb9094",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b2969943ddcebff": {
+   "title": "Ark Invest buys roughly $145.9M of Anthropic stock and trims Solana and Ether staking ETFs - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbk93d0pHTFhZYzVZUnNjbzNlNGltbEJ6TExkMWpSMnAxVlctbGxlNnIzb1Rpa0dScXNVdVRwLVZ3THpRZGdKc1pGWTE1MVBkWkVCcmszdkV3S0RqQS12dFBTU0E2d29SWXA5cHBrcGpDWXY3YXprREdMMElrQ1cxMnl2ZDY4TUVOVEZUOVFyUHMwNVVVSFExenZDYTVOMGQtWjFjbHVlQTVVcGhRVVpNQktqeGdISlJYVmlITFh6QzN2WldZRTRXMm5wTW5tRDB0amZQSThfU3NNSXYyWWlDa1hEUS1BRHpmLVE?oc=5",
+   "summary": "Ark Invest buys roughly $145.9M of Anthropic stock and trims Solana and Ether staking ETFs TradingView",
+   "published": 1797332397,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "4b2969943ddcebff",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f51e0a4df27d93a2": {
+   "title": "Solana Achieves Major Quantum Security Milestone With 18,000 Transactions per Second - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLNUJiTFlFSTNIVGVsekZ5WXc2dVZvYWVCRENJV05XMVZWS3Q5STBQMUI5Q0pJZ1M4Y2dYOWEwdTdPakZKSkJYd3ZneEh3N2U0VXFhQTFaM1I5aG1jbXFOalFXdTRTcU5YdThfSGZ0c0k5eUZVTGxPYzA5bFF5UQ?oc=5",
+   "summary": "Solana Achieves Major Quantum Security Milestone With 18,000 Transactions per Second Kriptofoni",
+   "published": 1797331200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "f51e0a4df27d93a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d2a6b47c148b3a3": {
+   "title": "Dogecoin Funding Reaches 7.8% Annualized in Dec. 15 Snapshot - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pVzBqLWo5NERacDloQk9aS3JUR2pTMjM0enRtaE9JWmFrcHdBZlZwcFVudVpMYjBFbUgyWmlLaGxEb0Q1azA1dk1ld3gtVjRIOG40bDluZHJsZw?oc=5",
+   "summary": "Dogecoin Funding Reaches 7.8% Annualized in Dec. 15 Snapshot www.tokenpost.com",
+   "published": 1797333101,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "7d2a6b47c148b3a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2422f8851671ce6": {
+   "title": "Orion Fund Says It Funded 31 Companies and Raised $5 Million - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaQlA0UU5PYzlseGN4UHpocnVtOVE0SDFLbGNIdmhTTkJEOGVHN3ZGMnhRazZ0ak1WVjdXMktLdnJ6alF2TDNMWmFkMmNUQ3pTVjRYajRCSGI?oc=5",
+   "summary": "Orion Fund Says It Funded 31 Companies and Raised $5 Million www.tokenpost.com",
+   "published": 1797332346,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "f2422f8851671ce6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "622d2eb4ed4d67ac": {
+   "title": "Avalanche New Addresses Surge 150% as Weekly Fees Hit Nine-Month Low - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVURfeUdnaHVLYk5PWnpKVlRGRHY4MXhtNklHWlc1Z29MN3E2V25Tdlk1UGg0S2U1bGNKZl9pOHk5OEloWUxFSGlNYm5oSjd0aUVzLVlrUm85RkpFbkJrRDlHdG8xME1ubzF0OEd4RTY2OFhTZ0RQVVJ3VnVJbUV4dUtIak9MdlE?oc=5",
+   "summary": "Avalanche New Addresses Surge 150% as Weekly Fees Hit Nine-Month Low Kriptofoni",
+   "published": 1797333000,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797333665,
+   "id": "622d2eb4ed4d67ac",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0eff47b15d2c5a75": {
+   "title": "Russia’s State Duma to Consider USDT VAT Exemption Dec. 17 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hSm1zVGYwb0t5Y29HZ2VwTUYxQng4d2lINGx2YzhZSjVGRGoxSU9tYWJqaW9sajYxd1d6dVBzS1hzRi1JQm1XYnR5empYcG9mMXdYTFBaR2o0QUU?oc=5",
+   "summary": "Russia’s State Duma to Consider USDT VAT Exemption Dec. 17 www.tokenpost.com",
+   "published": 1797333100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797333665,
+   "id": "0eff47b15d2c5a75",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89229a7cd7694c20": {
+   "title": "ESMA Issues Alert on Unauthorized Crypto Providers - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEZXY0RaazRabWZJMDRFck9PcDlmVUEya3E1SHp4VlZFaXd2NTluQllDdngwSjJTR2lsajFuSmJmZTR2b280bmtSWHJUWU9ZcTNxYm9jU1pORGh6MUIzR0NTZjBQV3V5ZmR3NjZqV0p0ZDNiTkkwZ2lSQ2Z0VkwyZQ?oc=5",
+   "summary": "ESMA Issues Alert on Unauthorized Crypto Providers Coinfomania",
+   "published": 1797330624,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797333665,
+   "id": "89229a7cd7694c20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "682ce1cd1ccd12f1": {
+   "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWk1LTRMYUEwWUJLNWRIR1IzTEQwSTE4OUgxTEgwLUpGSkt3MmJOelVpdlRlSU40THRJcXJsQkI0QVk5YTM0a1pRcEI5SkJ0TW1Yb0E5NjR5RWNpblRFNDNjS3RmOVVyRVptcUZvaHdKcnItclhBR1BDS2lBcTZ5b1lvR0xKcE5EQVpSM045Wkdtd2ZPTXlBVGVMUGI4bGRvd1dIUlNnYUIyeVpqWFFER1dwdEd5UQ?oc=5",
+   "summary": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm Bloomberg.com",
+   "published": 1797332517,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797333665,
+   "id": "682ce1cd1ccd12f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f4832a8472fd430": {
+   "title": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlloN2lVYVZpekVwTWtuRVM4b0lTT3hRZ0xhVWxmWVYxYy1oREhmNzk0elFtdDA1WDB2V0Zpak9sYWRrdkFiUWZ0QXY2UlBJYk5hVEJnZXY1aGl5ZjVfWEY3N1JqX1NLakloRzd6bDFiTlpLNERSeVVYUE1aQkp4RWR3ODJvbk5qeHVGb0J1ZXRpN21RTC1YR1J3?oc=5",
+   "summary": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports Yahoo Finance",
+   "published": 1797331957,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797333665,
+   "id": "7f4832a8472fd430",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "391ef5fe0de908f4": {
+   "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUG5fMDhlZVVBV0NLSUVCc1dnTEJ0UWFrbXhFR2MxcGVkc2NIMS02ZGE0aVc3MTg2NHlYSi1ZWE9MeTE5NDB4b0FUSFJMWW5wdmxSeUMxR0dlVlhVa3pwOHV5Szk4NnM2YXlDRjB3Y3FJMEs2REtYSXhjOGl3VmlVRmpseEtESDBjZWtrdTM3SjJMRTFIMXc?oc=5",
+   "summary": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates Yahoo Finance",
+   "published": 1797326761,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797333665,
+   "id": "391ef5fe0de908f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

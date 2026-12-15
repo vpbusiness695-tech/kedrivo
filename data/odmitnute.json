@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1445.37,
    "entry_ts": 1797324660,
-   "checked": 1797324660,
+   "checked": 1797333665,
    "reason": "„Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST“; sentiment BNB −0,34 (3 zpráv za 24 h); trend: cena 428,81 $ pod 50h průměrem 436,55 $; RSI 14: 48",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "243",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.01,
-   "last_price": 427.66,
+   "unrealized": -9.36,
+   "last_price": 430.13,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,64 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment +0,15), skóre kvality 26 < 60, jen 4 zpráv za 24 h (plná váha od 5)"
+  },
+  {
+   "id": 230,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.53,
+   "sl": 5.589113257455442,
+   "sl_initial": 5.589113257455442,
+   "tp1": 5.4413301138168375,
+   "tp2": 5.411773485089117,
+   "tp": 5.411773485089117,
+   "qty": 288.52721066186183,
+   "qty_open": 288.52721066186183,
+   "risk_usd": 19.3,
+   "notional": 1595.56,
+   "entry_ts": 1797324063,
+   "checked": 1797324063,
+   "reason": "„Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - K“; sentiment AVAX −0,74 (2 zpráv za 24 h); trend: cena 5,530 $ pod 50h průměrem 5,599 $; RSI 14: 50",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": "241",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.12,
+   "last_price": 5.53,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - Kriptofoni",
+   "fees": 0.797778,
+   "slippage": 0.319111,
+   "funding": 0.0,
+   "funding_ts": 1797324063,
+   "trailing": false,
+   "atr": 0.03940883830362801,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment +0,17), skóre kvality 30 < 60, jen 3 zpráv za 24 h (plná váha od 5)"
   }
  ],
  "closed": [
@@ -15877,14 +15935,14 @@
   ],
   [
    1797333055,
-   1462.81
+   1453.45
   ]
  ],
- "next_id": 230,
+ "next_id": 231,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797332488,
-  1435.22
+  1797333665,
+  1453.45
  ]
 }
