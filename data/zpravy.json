@@ -1,26 +1,5 @@
 {
  "articles": {
-  "c72b85c68d3b581c": {
-   "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMzNUaHVlSm1CSVlhcXlJSDBFLUthaWlWcmI1M0x2RjZWUDV5M2E4aFZlYVFYZzNaSFFCVThYTmlJYUVqMUFzc2pyVFNiYnMzcGRaMTdXVHA?oc=5",
-   "summary": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance Cryptonews.net",
-   "published": 1797139830,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797139875,
-   "id": "c72b85c68d3b581c",
-   "score": -0.782,
-   "words": [
-    "liquidated"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6c354db6473368a0": {
    "title": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTI3c2dZT3h0WEc4aDZjdDVkWU1iM0lmUzZpREdSMTFtQXFaaE9OUnZqbEI0V2tvWmVKSmxWaHhGbDV0RlVkMm1EdUxTMmV4THRtSDFneGFZRFU1LWgzRUt0S2RELTB0WjZWQWNhS1ZrZlpWMURlcU9vSFh0NU9teXJMd3RJVXFYY3ZvTFo1eHhfeG1uTVV4ZmJmcnc1eE1hc25XRnpwbElfZFBqYUtKS1l3TTlNbzIwNjBZVkJMLUJtay0tZTV6dVlYbmhidw?oc=5",
@@ -12440,25 +12419,6 @@
    "big": false,
    "cluster_size": 34
   },
-  "82c58eb92079ede0": {
-   "title": "Dogecoin price on 13 Dec at 12:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FUl9IR0phMDBuX290Z1hlOWNQQUxQaDNZamJGejFvTFhFTE1Td2xSekZ6ZkZOakwzWHp2OTlrdk5yTkU2ZGJWUC0xaDg4dmFocmlYbElKamJlTDJWYVRpOW1Edjg0WXEtd0hNa05Rb1VHd0E0V3NF?oc=5",
-   "summary": "Dogecoin price on 13 Dec at 12:30 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1797139800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797192667,
-   "id": "82c58eb92079ede0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "3f007408745b70b0": {
    "title": "Russia’s $10B Tether network highlights stablecoin regulatory risks - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0lBYW5SSGdFT1N1d2c1Y3RZYXVNMlVxR21LTGJ4TjZqM1k4NDVESkREay04WV9fV2tSOE4yVTNsblNjR3hjeFQ3MEpmaEU2dGtXbWhLaXBXMWFidlBTaUZvRnlWaDFJWVRkeVhSYWIxWGRXOFd1cEk1MS1NQm5wS3RVUE9jU1JHUkloeXhSNTgtTFotYi0wY3hLVnJFY2dPdzJnX2ZwSXBFdUxWOWE3Mzc0Y2djSGxMNlNpVmp6YTFMcGgyR0M4Qw?oc=5",
@@ -12783,25 +12743,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "7d04771f482c4834": {
-   "title": "Litecoin price on 13 Dec at 12:30 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxSFM1eTd4VmZILW5tcWtSWjF5ZldwYW90RjhuWlc0bTNKSGRzcHgySHh0V0tWa2RWYkJtQ2VBV2xyWnpXS3A5THVqbXA3RUZ1NHd6MC15OUM3RE9vVTduX3MyZEttNjBybWJoM2UzTVg3WUZrMEFj?oc=5",
-   "summary": "Litecoin price on 13 Dec at 12:30 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1797139800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797193870,
-   "id": "7d04771f482c4834",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "195f62ddaca78351": {
    "title": "Congress advances AI chip-tracking legislation to combat smuggling into China (NVDA) - Seeking Alpha",
@@ -23901,7 +23842,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "dbce2b716b0e59ae": {
    "title": "Morning Bid: Fistful of central banks shoot it out with Nvidia - Reuters",
@@ -24373,7 +24314,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "d7aa93fdd89a685a": {
    "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027 - Yahoo Finance",
@@ -37269,7 +37210,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f1fd3b23809d27f8": {
    "title": "1 VAGUEPOST to BNB - Vagueposting to Binance Coin Live Exchange Rate - Bleap",
@@ -38573,7 +38514,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3be6096d89817a77": {
    "title": "1 OCTA to BNB - OctaSpace to Binance Coin Live Exchange Rate - Bleap",
@@ -41325,7 +41266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f6b4653482591ae8": {
    "title": "1 BNB to FEVO - Binance Coin to Flappy bird evolution Live Exchange Rate - Bleap",
@@ -49157,7 +49098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c718795fcf697e2d": {
    "title": "Dogecoin Flashes Bullish Signal After 20% Drop: What Is Going On? - TradingView",
@@ -60732,6 +60673,78 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "6f25726cc3586f6b": {
+   "title": "Chinese PhD student claims he cracked an AI architecture that could help robots learn and act",
+   "link": "https://cryptoslate.com/chinese-phd-student-claims-he-cracked-an-ai-architecture-that-could-help-robots-learn-and-act/",
+   "summary": "His published robotics experiments give researchers a baseline for judging what a release would add. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797312027,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797312674,
+   "id": "6f25726cc3586f6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8818b21a1a3e4014": {
+   "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxYXlLc1E1ZXpQaUJsbVNzaXBfamduX0JsNklqU0JzZ19obHdpWHZqQWw0VDVsNEpZQWQzUFR3NjZRVDZEYTAxc1lCbjZlVjNNaElZWGY2WjZSYTNod0tZRzdjV0Q1NG5zNEQ1X3pXeHlTeUZhMXc?oc=5",
+   "summary": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? BeInCrypto",
+   "published": 1797304218,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797312674,
+   "id": "8818b21a1a3e4014",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fe230a5bcf64221": {
+   "title": "1 PSANTA to BNB - Pump Santa Hat to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uVGtuOU1fU0JQWE8xNktUMW5jcThrWTduWExHUEp0YUhscUhoYmlQRjdyTldLYmZMZGZKT1I1bWNrS2Y1VEZHWDgtVzUxelE4cGNEdmVIcHpMRFNjMFE?oc=5",
+   "summary": "1 PSANTA to BNB - Pump Santa Hat to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797251128,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797312674,
+   "id": "2fe230a5bcf64221",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "e4352abb57678863": {
+   "title": "Asia stocks near 3-week low as Oracle offers little relief to AI worries - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+   "summary": "Asia stocks near 3-week low as Oracle offers little relief to AI worries Reuters",
+   "published": 1797300369,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797312674,
+   "id": "e4352abb57678863",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
