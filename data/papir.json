@@ -16,15 +16,15 @@
    "risk_usd": 10.46,
    "notional": 796.25,
    "entry_ts": 1797310900,
-   "checked": 1797327077,
+   "checked": 1797327659,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment SOL −0,21 (17 zpráv za 24 h); trend: cena 55,49 $ pod 50h průměrem 56,83 $; RSI 14: 40",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.83,
-   "last_price": 55.72,
+   "unrealized": -1.97,
+   "last_price": 55.59,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.48,
    "notional": 672.54,
    "entry_ts": 1797324660,
-   "checked": 1797327077,
+   "checked": 1797327659,
    "reason": "„Bitcoin Falls Below $45,000 as Crypto Liquidations Reach $646 Million - FinanceFeeds“; sentiment BTC −0,39 (154 zpráv za 24 h); trend: cena 44 680 $ pod 50h průměrem 46 041 $; RSI 14: 41",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.5,
-   "last_price": 44748.3,
+   "unrealized": -0.95,
+   "last_price": 44711.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5956,14 +5956,14 @@
   ],
   [
    1797325300,
-   2090.95
+   2093.36
   ]
  ],
  "next_id": 77,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797327077,
-  2090.95
+  1797327659,
+  2093.36
  ]
 }
