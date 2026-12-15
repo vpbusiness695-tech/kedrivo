@@ -75,8 +75,10 @@
    "direction": "long",
    "since": 1797358259,
    "until": 1797365459,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
@@ -166,8 +168,10 @@
    "direction": "short",
    "since": 1797358864,
    "until": 1797366064,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
