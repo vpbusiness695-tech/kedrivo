@@ -1,22 +1,5 @@
 {
  "articles": {
-  "e93a4f2a265f924a": {
-   "title": "Trump: Fed is ‘absolutely killing’ stock market - Washington Examiner",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUZPQzNiTURYcERUMmRkVDVqak9jTGxKQ1h5aTc0MTJIczBfYWU2QnFyeENubkRfZFYybnY1RHktaHdmT1RXTlFTWGp4OENpUlN0OU82M21YZ2NDVGIwNW10MldsUm5uOGFBQ3FHcWpEbkNrSFIxVFgwNEUtbWppWVUtVndFRW80a0lWX1hpWmx0UXBiNkgzbmp2TUEwd01lTXc?oc=5",
-   "summary": "Trump: Fed is ‘absolutely killing’ stock market Washington Examiner",
-   "published": 1797124918,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797125473,
-   "id": "e93a4f2a265f924a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "07ddd31cdbab54d2": {
    "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
    "link": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
@@ -20951,25 +20934,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a234530785808f91": {
-   "title": "- Ethereum Price Prediction: Can ETH Recover as BlackRock and Fidelity ETF Flows Diverge? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16bGYzSXBEMjFpaHR6ZFRiU3Fra0J5MEY2X2RIQ0ZLODRsOUE4M2N6MGowcl9aMFhEUV9aSG9pRXhHZHJZQ20tbUtrYVAzR0JsZm5XLWlrT3UxUQ?oc=5",
-   "summary": "- Ethereum Price Prediction: Can ETH Recover as BlackRock and Fidelity ETF Flows Diverge? Cryptonews.net",
-   "published": 1797125384,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797209456,
-   "id": "a234530785808f91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "56f3c095e6b5e3b6": {
    "title": "1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5faXlhU2c5UjlqNzBWdmhtdTZZbC1DY2tucWExMUM1ellObGJrUWJHclpwdXI3Mk9tSF94QTNhZ196Q0doX2l4WDlGa05IeWt4OHRXMTVobEhTN3FhMlBtb3hiWDdsZlJPYldTN3V4T3p1NHNvYUJYLVNSQlBhQQ?oc=5",
@@ -26962,7 +26926,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fb6593e372c6928c": {
    "title": "Bitcoin’s Quantum-Exposed Supply Falls by Nearly 910,000 BTC in Nine Days - Cryptopolitan",
@@ -31129,7 +31093,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ecc8883c58beb2bd": {
    "title": "Dogecoin Pinned Near $0.05 as Binance Spot Turnover Dries Up and Futures Traders Stay Long - BigGo Finance",
@@ -53232,7 +53196,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fc601dfd4b828f53": {
    "title": "AMPLIFYWORLD price today, AMPS to USD live price, market cap and chart - The Block",
@@ -60298,7 +60262,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6b4111d1d7515f72": {
    "title": "1 FEELESS to SOL - Feeless Coin to Solana Live Exchange Rate - Bleap",
@@ -62206,6 +62170,158 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41248056905033cd": {
+   "title": "Bitcoin Slides to $45,000 as Fed Tightening and AI Fears Hit Crypto - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IeXU1dEgtZW5qeFk5cWc3LWhtbHJha3Fib25NRG43akZkRmdPYVJEemNRUmZhUjlWSUZDZVppODBqZXBpSXAzQlRZTnEzNTNBamRjN2lFa2VPTHMxVzJxUXdQb1Z0NXZuSXRvZWpNOHoxcGY3?oc=5",
+   "summary": "Bitcoin Slides to $45,000 as Fed Tightening and AI Fears Hit Crypto Businesskorea",
+   "published": 1797295233,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797298276,
+   "id": "41248056905033cd",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f91f04c526b025b": {
+   "title": "Strategy Spends $2 Billion on Buybacks, Over 5x Its Bitcoin Purchases - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZVRuMWVMbWtHdm9ycXNSdU1oMWE4SmZDNGdjMlVrNWVhcTdOcGpTNHI2UnhXOVhpVXZoMnEwcG5ZSVViVzhsbUYycW01aDl4Rk8xenppNjhmWlg5OF9mSm9lYU51OGhqVVV2TkxrSDVyQm56aGpmQ1hZMk1RMWs4Ymp5UmFtOFJMUzhBUDhackthX1I3WU5qN3pn?oc=5",
+   "summary": "Strategy Spends $2 Billion on Buybacks, Over 5x Its Bitcoin Purchases Bitcoin News",
+   "published": 1797285600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797298276,
+   "id": "7f91f04c526b025b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "131518a3ea6b9993": {
+   "title": "Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmdJUGlQMGI3Tzh0ZjJjYW1sb1NLN09MNWZqMVlJbnBzdnhodkljbWxmQ25TT2ZhSU9Ndy02R1RKQkJXT0RsbGJzZk85WF9WU2NDNkZ1c21ldTVUdzYxQ0w3R3VCTHF5djlVLU4zbmxDaXU4alFSVDFPTG1qblB5VHV2X2t1V2dyR3NzeDBpR2Eya2dLS0ZGeWJzS1lBcHduMWF3aVFTdFE5NF93ZFRDMVlMRmM2Smw1bW1yUjZGcHJPcW1PRWVocS1zcWxaUXJkQmRPUUdWS3QyS1RwLTVaeE13?oc=5",
+   "summary": "Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet www.tmgm.com",
+   "published": 1797297888,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797298276,
+   "id": "131518a3ea6b9993",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3b685556c018fb8": {
+   "title": "Ethereum's \"Hegotá\" Quantum-Resistance Testnet Goes Live, Targeting First-Half 2027 Implementation with Validation at Both Execution and Consensus Layers - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54SUVnanRnd25OSEpFQlVkQk5Yakg2emRrZmxMRmNibXhJYWlyN2RacG9oR0FHX0w1aVdtdUVodWFzYUxaUXFfVjZVWGdhQVd0QWVBa0JELTA3YTFGNm01SzktSVE0Yzk5Y3dQUnRvaFU5U29YSVE?oc=5",
+   "summary": "Ethereum's \"Hegotá\" Quantum-Resistance Testnet Goes Live, Targeting First-Half 2027 Implementation with Validation at Both Execution and Consensus Layers BigGo Finance",
+   "published": 1797296760,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797298276,
+   "id": "f3b685556c018fb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc15f5bb8c6df0b6": {
+   "title": "Ant Colony Price, COLONY Price, Live Charts, and Marketcap - Coinbase Netherlands - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10MXRZcjl6SXhURkxYV0JiMnVsZ25TYUVlSDZZWkdnNzBQM0ZheVF3bHpMNDY5dV82M1dONno2czczQ0czbnFGdzNXRjQ4MmhhVkRxdk9ncmtpbkFyaVY5Uk1YQ0pucmhGMkxiWHBuOHM?oc=5",
+   "summary": "Ant Colony Price, COLONY Price, Live Charts, and Marketcap - Coinbase Netherlands Coinbase",
+   "published": 1797294034,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797298276,
+   "id": "bc15f5bb8c6df0b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "00145f4d3cb003ed": {
+   "title": "Ethereum ETH - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
+   "summary": "Ethereum ETH Blockworks",
+   "published": 1797212296,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797298276,
+   "id": "00145f4d3cb003ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0754672709ebc5c": {
+   "title": "'That Stock Could Go Down Considerably,' Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock's 7 Worst Days Since October - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSUMzVU55QWhwXzh2aE9SUFc1eXZIRDRFenNnRFp1bUdvN1BvZjlQaGJyR0RvWkdjckdVc2lPTnZzTW1mbk1rOHUweGV0MVVRZjRpQXN3OXJ5Ri1VeFd0QXhDRjg2THRpNlVDQkJBd1hCQUVVTmxXZkhJT0ZPNlhwVENDYWZNRjNxTHFGTDB1N0hmd2tHUkg1ZG1HQkNTNnJELVNyaDg4UkVmWkY0Vktia0JmVHRpWnQ4aURoMmtqZmZPcDM5UGlWZjBIcklqS0dmRVU4ZnBPWWNwTEJtR3JaMDI5X1h2aEpYX1V3V2ZRX3JjWGx1eVZUWmZQREN3cGQ2UzJlcXBZSVZ5WWtaelNHN3A1WkJvSTI0OWp3a1pMYTFCSHl6S0t3Uk16YjByMEZ4Rnc5c244SUNLa0pYRVVN?oc=5",
+   "summary": "'That Stock Could Go Down Considerably,' Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock's 7 Worst Days Since October 24/7 Wall St.",
+   "published": 1797297420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797298276,
+   "id": "a0754672709ebc5c",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93514321545e359f": {
+   "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUdrY1djTWVwczZHc00xcW9kejB2SjQ5LWk0cUxrWGtJaG5XSDUyX2hWd1diUzVlaUxDUWQyUVlVS251ckQzcGVoX2xZTXdoRThDSEVSWThjcnh3bkN3SGdPTmlYYXg1bmxpWE1TTzZTNXdCdnB1TmdRcG1Dakw5b0NLamx6OGRhQ0k5TG9QblpmUy1qakVmTVlkV2N1Tm43QW9hZ3NVWnA?oc=5",
+   "summary": "‘Bank of Nvidia’ is closed and top analysts are finally noticing TheStreet",
+   "published": 1797293820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797298276,
+   "id": "93514321545e359f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
