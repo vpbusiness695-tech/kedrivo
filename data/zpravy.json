@@ -1,100 +1,5 @@
 {
  "articles": {
-  "005766ec46067360": {
-   "title": "Nvidia grants new hires extra stock to retain talent after share decline - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUFOUWRmNGd2d3dSaWZfaUJzWjUzdUtJb3c2SEJ4M3hIaENlVlllN0hzcy1JYjhmZEpBYUl4YnpvZVdmNVZOeURaWFhTOVZVaHFqdzlqNmVrdFdfNTFVUEZfd2tldjlPX2lJb244QkpQMTVpbFBwQVAxaVp0RWdPcU9fTm1Yd3R20gGcAUFVX3lxTE0zMWZ4QmdyWGl0MzZaWnVLTC1OLXViVlh4SWd4MklEOWdaZmR2WC1GWGdYMmd0azhLTlVfdDJoWDlwdDc3LVk0QU9tTk9ZWjNleHNHaVpfYkN3VGExTk4zRnJWcV9ROW5SX0NWM3BHazNMT1NGNW5nRUNIc1ZBZHlKaWlLRkhVRzFOQ3h6cDRBRjBJVlRPWUlPemdmOA?oc=5",
-   "summary": "Nvidia grants new hires extra stock to retain talent after share decline Chosunbiz",
-   "published": 1797126840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797127290,
-   "id": "005766ec46067360",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "096cd2e85eb44c20": {
-   "title": "Nvidia Offers Additional Stock Compensation to New Hires Amid Plunging Shares to Prevent Talent Drain - news.sbs.co.kr",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXeXotR0laeUhmTFIybWQ3c0RlYXhZNkZFei13R2tTLUd0eVhzdEZzUzNvWlhtY2NyemRlUzBSQnBLSTJ0emtNdnVlMi1NZ3psQXdhcHRrM2RtSW9pcTA2MVhNaFQ2WWxsSnkwV1JB?oc=5",
-   "summary": "Nvidia Offers Additional Stock Compensation to New Hires Amid Plunging Shares to Prevent Talent Drain news.sbs.co.kr",
-   "published": 1797126795,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797127290,
-   "id": "096cd2e85eb44c20",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "427e5ddaef7bd279": {
-   "title": "Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGMwWVpockhNX1pmN0M3RDFTaTJzS3hZZHc4a1dfWkFvbGZVWnpDWm5adHhSd2V1MUxYOUs5ci1UcE1CdDJ3U0k2eUsyWTJZRDVybGlXMWQ0SlZaTjMzZDNCNFMxQkZQUnh5Z1pyS013dmRpaDRtM0N2T3I5Q1dyOWNsTV91X2l2RjQ4RFRuM1dOX3VKWjFFYlFOVXgxYjVyUjJZV0doVGxZRUFwdm9nV2Vn?oc=5",
-   "summary": "Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low TradingView",
-   "published": 1797126780,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797127861,
-   "id": "427e5ddaef7bd279",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5360ac8034e3458f": {
-   "title": "Litecoin Price Jumps 22% in a Week: Can LTC Reclaim $40? - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRTgyeFBZUGVtdDVraW5TZXRMc3Y5Uy1YY2lXdEY0Y3RsSnlvVURWQnpZT3ZYR0hmY1hES21QSE1mVmJJZVZhSFlBVGliWjAzc0VxQVJXNWJ4ampGZU1SN3RZRHBSQjVyVm5WWVJTZFhwcmJCcXdaRXQ5MzRfRE5DSFRLV2syWUV6cExqc0p0ZjgyeXRUMnJfRTVHdEY?oc=5",
-   "summary": "Litecoin Price Jumps 22% in a Week: Can LTC Reclaim $40? The Market Periodical",
-   "published": 1797127201,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797127861,
-   "id": "5360ac8034e3458f",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b5a2e157818dae6": {
-   "title": "Sunday Review: Fed rate hikes, mining slump and cautious shoppers cloud economic outlook - thenational.co.za",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2djOE9CZ1hxYlZGZ2NFUmFmM1Z4eWNIejlOSjFLd2VUa0J4ak1qcEpNMGJVM1JadXN1Q0U5Qm9XeVBpVEVZWEZwdzBZS25vc1AwcVI0eUZrVWFJZWNVQkNnaW1GdTNhZVpaY0dVMWRRMUQzSjdfYklxM2x2QjN2cEg2SDh3UExpOGlqUEdBc3ZMOVV0UmhDVmpWQlhQWjZDUG82RXlFYVh4bGJkSTBoeEZOVmZGblU4OEFocVVPci1NQU15b2R5dQ?oc=5",
-   "summary": "Sunday Review: Fed rate hikes, mining slump and cautious shoppers cloud economic outlook thenational.co.za",
-   "published": 1797127200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797127861,
-   "id": "4b5a2e157818dae6",
-   "score": -0.782,
-   "words": [
-    "slump"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd13a9da77371987": {
    "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
    "link": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
@@ -1174,25 +1079,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3a17dd4d47a1615b": {
-   "title": "1 MUBI to ETH - Multibit to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PZlYzT2xMcjhmdm5GbDkybFdJSjc5MlhpRWdLaTgyUDhSVlVySFk3aVE4UGx6TFNuenJZUGRQVXJyMkJYMGtCbkhjTm9XMmh4UnFuTHpRRnpjQ1k?oc=5",
-   "summary": "1 MUBI to ETH - Multibit to Ethereum Live Exchange Rate Bleap",
-   "published": 1797126684,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797138659,
-   "id": "3a17dd4d47a1615b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
   },
   "dfc1c82ba2516628": {
    "title": "ETH price range on Dec 13, 2026 at 12am EST Prediction Market - Robinhood",
@@ -11925,25 +11811,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0806c48f2009b2a9": {
-   "title": "Alliance DAO Co-Founder Wang Qiao Holds Ethereum for First Time in Five Years, Sets $8,888 Take-Profit - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQWF3b21kQ1EwZEwtYTJUSXNkbHhURUZKbnZVRjRyS2ZsTUJyTnM4b0xOZTJxYmlReUVDZUFfRnZKbFBXdnJlVkc5dzdIeERVOWh5ekRNMW1EQ1VpZmJ0WF8zWlptRkM0bDRnN0tFYnFiNk40dzBsTjlSekpvS3M4VnZmSVMteTA5T3R2dmRDbW9DTWJ5ZG5xc0JOOXdnZkExS0t4TkhmbVVKMUtVUXd3RmFCemlDa1V3bzNvNHFCOEdWMlgtSkNwVTg5Y3ZtcU9ZZk9QNFFHT0xIUjNxVXVoazRjY2FwT3hwVUpXeVVSVlUydzZEUmc?oc=5",
-   "summary": "Alliance DAO Co-Founder Wang Qiao Holds Ethereum for First Time in Five Years, Sets $8,888 Take-Profit TradingView",
-   "published": 1797126840,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797178258,
-   "id": "0806c48f2009b2a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4ece3af3ea5bf9cb": {
    "title": "ETH price range on Dec 13, 2026 at 11am EST Prediction Market - Robinhood",
@@ -40629,7 +40496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ced226a35dba8d50": {
    "title": "Swiss bank EFG completes first live trades on Solana with tokenized assets - Crypto Briefing",
@@ -40688,7 +40555,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cee91c32610645df": {
    "title": "1 AUGHHH to SOL - AUGHHH to Solana Live Exchange Rate - Bleap",
@@ -40707,7 +40574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "857b84e73677f258": {
    "title": "1 SOL to AVAX - Solana to Binance-Peg Avalanche Live Exchange Rate - Bleap",
@@ -43040,7 +42907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b338a31bb8f3aeb0": {
    "title": "1 JEPA to SOL - JEPA to Solana Live Exchange Rate - Bleap",
@@ -43059,7 +42926,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4e0d2490e3bbdd99": {
    "title": "1 SOL to OPAIPON - Solana to OpenAI (Ondo Private Market Note) Live Exchange Rate - Bleap",
@@ -43154,7 +43021,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "5abd63157a8174d4": {
    "title": "1 STRK to XRP - Starknet to Ripple Live Exchange Rate - Bleap",
@@ -45753,7 +45620,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f076199eac0c3713": {
    "title": "Bitcoin Forecast 2027: Why Experts Warn Of A ‘Challenging’ Year - HuffPost UK",
@@ -47682,7 +47549,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2a4b492459e83b9f": {
    "title": "1 XRP to TRU - Ripple to Truebit Protocol Live Exchange Rate - Bleap",
@@ -49863,7 +49730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b500a70e030bcc0e": {
    "title": "💥BREAKING: ETHEREUM LAUNCHES TESTNET FOR QUANTUM-SAFE TRANSACTIONS, TARGETING MAINNET LAUNCH IN Q1 2027. - Moomoo",
@@ -50386,7 +50253,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "18b1d94261a836f0": {
    "title": "Bitwise Crypto ETPs Set for Retail Trading on Borsa Italiana - CoinGabbar",
@@ -51601,7 +51468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b6c37e09e0ddc5bf": {
    "title": "Ross finance expert on Fed move to raise interest rates for 2nd time in 3 months in bid to curb inflation - University of Michigan's Ross School of Business",
@@ -52496,7 +52363,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "49fe304e8edf7d90": {
    "title": "1 PUMPBALL to BNB - pumpball to Binance Coin Live Exchange Rate - Bleap",
@@ -61817,7 +61684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "bfd8f5d24e028202": {
    "title": "Ripple’s XRP Drops 2.46% in One Hour to $0.7413 - www.tokenpost.com",
@@ -62242,7 +62109,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "93514321545e359f": {
    "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing - TheStreet",
@@ -62508,6 +62375,199 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "3f0f74110c7c1ecb": {
+   "title": "Sakana AI Open-Sources Sakana Code’s Core and CLI",
+   "link": "https://thedefiant.io/frontier/ai/sakana-ai-open-sources-sakana-code-s-core-and-cli",
+   "summary": "The coding agent is free to install, but its default model, Fugu Max v2, is a paid, hosted service. In Sakana’s tests with Fugu held constant, Sakana Code outscored Codex only at the higher effort setting.",
+   "published": 1797299771,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797300090,
+   "id": "3f0f74110c7c1ecb",
+   "score": -0.291,
+   "words": [
+    "default",
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e092e26344f92f7": {
+   "title": "Bitcoin’s Crash Has a Tax Silver Lining, But the Clock Is Ticking - Poole College of Management",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDd4aXQxdzY3MnRNczVKeWMzMmNzbHBEclEwVGVDT1FNWklIT1hPZ2tyOFdGeXBEQ3ZRUUp2TFFOR3J4MlNJYmgzWlFCaF9qLWg4QjJRLXVWYlVwaEpKbFFOV252Y2VjUS1DelMweF9WZXliQnVJZzFTVl94Tlk4Zy1ac3FPQVFrUmtuZ2ItV0VydG5SaWtpSDVDTlRUbUF5LTBZVlkyZl9TMFJqeXZVbTlHdnc?oc=5",
+   "summary": "Bitcoin’s Crash Has a Tax Silver Lining, But the Clock Is Ticking Poole College of Management",
+   "published": 1797268001,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797300090,
+   "id": "9e092e26344f92f7",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2cbcde1e6c4311ab": {
+   "title": "Before the bell: Bitcoin slips as the dollar flexes - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3EwbVdnNzIzSzdxRVBJTHBsbWlkWXFCeXluOGFhU1RkS2dNUVJzM3RBT19ubUZ6QUZLX3M5TVZITVowVDhILWhzODg3RUJQWHNNS1RXWWtNVDBjSko1TGExUFpBLXgycHpHMFFVMVFsNmtQVnEzWVJIU0VJM2JsS2VfeWhVd2ZDTEpwLXhNVVZZejd1OWVxSEtnOERCUQ?oc=5",
+   "summary": "Before the bell: Bitcoin slips as the dollar flexes Yahoo Finance",
+   "published": 1797263979,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797300090,
+   "id": "2cbcde1e6c4311ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76ae026ac5e58701": {
+   "title": "Ethereum Enters the Quantum Crisis Era: Risks, Impacts and Security Solutions for ETH Holders - eu.36kr.com",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYSVpxVl96LS16S3V3TzdxSF94NGVfY2JETU1QT2E1TGRYZFFZSFVsYVRfa250NkhmajVPeW56MlNNeWVjZWJVT2V0cThWNHVlZ3E4?oc=5",
+   "summary": "Ethereum Enters the Quantum Crisis Era: Risks, Impacts and Security Solutions for ETH Holders eu.36kr.com",
+   "published": 1797299651,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797300090,
+   "id": "76ae026ac5e58701",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c25276a0bc48dea3": {
+   "title": "1 UOX to SOL - UOX to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMeVZXTlJtTGQ2b3F6c1JhVDJUS0pUa0ZMR3FTblNPSFJJdFVBUVprY1dMajNvQ1BXYXJwaWJ5emFsd3Z1VDVnQ21HUFRhTTBsa0tzajBzMlpULU5hWTZjYll6MHl5Z1QyaWpua1VEQQ?oc=5",
+   "summary": "1 UOX to SOL - UOX to Solana Live Exchange Rate Bleap",
+   "published": 1797264961,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797300090,
+   "id": "c25276a0bc48dea3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "4e6940a69d39bc1e": {
+   "title": "1 GTA 6 to SOL - GTA 6 Intel to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QMlJHWnpxbUVFTEZaVXhPWWZjRXpPbXRMSUgwaldtNFU3bFE4ZzhOTDVVb2VMUkYyYVdXcDZPallGOHM4NGR2UHF5dXg3MVM3ZXpTaXpFZUw3aF9kMUNfc25GTGF4blYtU0VpalRud3dZMlM0?oc=5",
+   "summary": "1 GTA 6 to SOL - GTA 6 Intel to Solana Live Exchange Rate Bleap",
+   "published": 1797265133,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797300090,
+   "id": "4e6940a69d39bc1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "586b1985c1712d27": {
+   "title": "Chainlink LINK (LINK-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jSEFZRWZrTVU0WkVUNzlKa1Z3d2EzUDZrUFp0SkNTV0lFQXNEa1BaNEZIZW0wTnZfRVVoQ2VuTHFYZmlrYU9DaHZUaklUbUxyQ3VXSFJTOA?oc=5",
+   "summary": "Chainlink LINK (LINK-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1797286263,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797300090,
+   "id": "586b1985c1712d27",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8918216eb6884a98": {
+   "title": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPc0xseFlRTndTX0M0V3piQmRlQzNwclByZzJSU1RsLU9GWkxjSERjaDRlb2g1S1dWV0JSc2s2VlFoazRTUXpmWHVuSUxWSEY3TkVjbXh0TEh0cVN6MjBvbGFxYnVGaWZFVWN3Yy1MTkhaLWpEdUh3aHV6aWlINHk4Mi1KWDdDRl9kNXEyZUlDQWZtaTNNRmc4TnQ3SDBaS3VHM2YySlVSTmR2NGNsV1RBVXd1VkJSajVZRllRQlAxS3JVUFZWZjFoNVpjeWlOWXJUVE9fTzhYSjFtSk5CSXc3b3dQX045bS1SWE9iZ284LUZNZ2RjQlA2dzNxbWhiVGJHRjVqem5QazY1X0ptd29rVjk5Rm96VHhBV2lsY093Y25iTTM0SXRDNUpPVldBeXY5Qm5ZNEFBR0I5ZDBpeV9ic3B2WTdtOHVSaDVDUHMtTFZIbUZZaDltQmtMT2ZmQzVNSkRDeVI4QzEtaEJwMEtHWWFWOGc4UQ?oc=5",
+   "summary": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October The Globe and Mail",
+   "published": 1797298134,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797300090,
+   "id": "8918216eb6884a98",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aa8350d9498c83c0": {
+   "title": "Yen Falls to Upper 161 Range in Tokyo on Fed Rate Hike Expectations; Gains Against Euro - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FVWVyeEFJckpSck93Um5zcWNvMnoyTDlJS1BmUWFNZ0RESkhLOWJ2a01aMFM4OUx6Vm9TMEhaTGxqa2hidVVwckp0VmVtYzlzVmhfNGVMbm9JMkNHdmtVRjZPM29KNjFacm83eWFuMFo1RmdxSGc?oc=5",
+   "summary": "Yen Falls to Upper 161 Range in Tokyo on Fed Rate Hike Expectations; Gains Against Euro BigGo Finance",
+   "published": 1797298500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797300090,
+   "id": "aa8350d9498c83c0",
+   "score": -0.834,
+   "words": [
+    "falls",
+    "gains",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "654800d8df626bac": {
+   "title": "St. Louis Fed President: \"More Hikes Needed by Next Spring... Core Inflation at 3.5% Is Too High\" - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMkNWZ3lfWVJQT0Zwc1Z3QUVac1lxUkdDVjhpY2JBREw1Q2tWZ25ndXR1VXplWlljU09UX2pfOTd2Vm5walFuQTFFTVJ6akF1ZkxrOTBGVlRSemlLeXlHMldsR0lWMzBIc1pVVGtUWWNqck41VEE?oc=5",
+   "summary": "St. Louis Fed President: \"More Hikes Needed by Next Spring... Core Inflation at 3.5% Is Too High\" BigGo Finance",
+   "published": 1797297900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797300090,
+   "id": "654800d8df626bac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
