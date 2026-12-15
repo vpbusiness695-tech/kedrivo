@@ -1,24 +1,5 @@
 {
  "articles": {
-  "57d372644260b084": {
-   "title": "Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nV3pIVTlNV3BjSjU1cmNSV3ZsNTlXclNLdjk3a21BdFVEaTdIdmdtZEFTWmxxTk82WGpHUmhlQVF2TlZNSS1DRy1EMWdXVXFpWXhBcFl6SGJWUQ?oc=5",
-   "summary": "Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH Cryptonews.net",
-   "published": 1797193078,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797193257,
-   "id": "57d372644260b084",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8df8a55e2aa44c3b": {
    "title": "Adam Back backs proposed Bitcoin security upgrade for quantum-resistant signing - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TSzR0WDB2a1phQUo5RkI5QS1YWVVsM21YZ3hpUUYzc2ZqNHJNSi1kYk9OOEMxdTB4cWxWTmNaUDNLNTVLaTB2WWhid3hnMjQ1a0ZWS0xTM04?oc=5",
@@ -526,25 +507,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a3510f85cf96fa98": {
-   "title": "1 ETH to AI - Ethereum to All Inu Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Qc3ZPY1NqaVpmWEhyTy1lZ0REU2F2OExmX2V2alhpY211LTY2RzZXMTFDOGNhcTNzcDc3VFpGdTdTVzluZXJkODFtV1AyQTlFNnVyVVA1dHR4VWFtWGJqanpBVFc4YzBldmYw?oc=5",
-   "summary": "1 ETH to AI - Ethereum to All Inu Live Exchange Rate Bleap",
-   "published": 1797192989,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797198497,
-   "id": "a3510f85cf96fa98",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "bd6917c84ec25467": {
    "title": "ETH price range on Dec 14, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
@@ -35805,25 +35767,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d1bfab3bbeb2762b": {
-   "title": "Bitcoin price today, BTC to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ldXltRXZTakZoYUpJWXFZdnpLS3dHMFYxRXFKSlJWQVVwYXQteWFuOXV2aW15WURqNERmdlpyZW1lb0xfbTF5OXVmOW40MUQtXzlNckJHNzI?oc=5",
-   "summary": "Bitcoin price today, BTC to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1797192716,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797279063,
-   "id": "d1bfab3bbeb2762b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f793b9b85064908c": {
    "title": "Bitcoin to $10,000? Bloomberg's McGlone Says Trump Made Crypto 'Blow Its Top' - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRlozNGEwR29xUm1XRWlvWkI1RDg1bVZMNEpPekw3MWRkaGhtYW04U3UxNXJfV1NFSWZ0THFscHRfVFByUzBWU0F2Y2R4RWtNamxRaXRWZF9scmZ2TzlwOEZtRWVQUGlFRjhwY001b3FSaEpMUnlqNXhkMkNCVjZsbWdydnE3LTJZWlZJQmtWeG9TM1dEenpEc2piRVhPN01ZWC1CNnk5aHJSbnJvVGdwbkxFa1gydF9UTENsYU13QkpFRTYzUldpYVVQb2RaZw?oc=5",
@@ -39264,7 +39207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f1a1349074066c2b": {
    "title": "1 MIND to XRP - OpMind to Ripple Live Exchange Rate - Bleap",
@@ -41201,7 +41144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "19b192bd91219b0f": {
    "title": "Where Will XRP Be in 5 Years? - Yahoo Finance",
@@ -44167,7 +44110,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c28c6c22534bce03": {
    "title": "Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside - CryptoRank",
@@ -44473,7 +44416,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "abac3b9044f5e365": {
    "title": "Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com",
@@ -45430,7 +45373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "52096268ecc53fc7": {
    "title": "Congress clears supersonic flight bill, targets $18 billion aviation market - Cryptopolitan",
@@ -50547,7 +50490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "70ca7406def3dd8e": {
    "title": "Cardano price Today at 5:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -50566,7 +50509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e015613b9e346b3c": {
    "title": "Cardano Price Prediction: Is ADA Oversold Enough for a Bounce? - Coin Edition",
@@ -56091,7 +56034,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "45ea0c0e091ab7a6": {
    "title": "1 UGR to XRP - UNITED GOLD RESERVE to Ripple Live Exchange Rate - Bleap",
@@ -56681,7 +56624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c302a351cab68b3b": {
    "title": "US Prediction Markets Face NYC Scrutiny as 24 States Sue CFTC Over Sports Contracts - CCN.com",
@@ -57742,7 +57685,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1d526dce0e2c12b9": {
    "title": "Nvidia Just Hit a 52-Week Low. Here Are 5 Reasons to Buy It - Nasdaq",
@@ -58009,7 +57952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7dbc08dc7e6e34e8": {
    "title": "1 ETCHY to BNB - EtchydotFun to Binance Coin Live Exchange Rate - Bleap",
@@ -60147,7 +60090,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e37102de0e3fa60f": {
    "title": "1 METANOIA to BNB - Metanoia to Binance Coin Live Exchange Rate - Bleap",
@@ -67575,7 +67518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "758d7e9dd2ed35a6": {
    "title": "1 SAND to SOL - The Sandbox to Solana Live Exchange Rate - Bleap",
@@ -67691,7 +67634,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7a6c34e23dc5210b": {
    "title": "Bitcoin hovers near recent lows as crypto selloff deepens - TradingView",
@@ -67899,7 +67842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "478af0a5667995ea": {
    "title": "Ethereum led weekly stablecoin growth with $1.6 billion added, Token Terminal data shows - Crypto Briefing",
@@ -68375,7 +68318,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4f6f2fd2f1c8700e": {
    "title": "1 ETH to HIVE - Ethereum to Hive Mind Live Exchange Rate - Bleap",
@@ -68472,7 +68415,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e0062d88849b237e": {
    "title": "Litecoin price Today at 3:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -68491,7 +68434,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0bafbbf174a66f40": {
    "title": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86% - Yahoo Finance",
@@ -69046,7 +68989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "606e71ecd34811b3": {
    "title": "Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside. - Yahoo Finance Singapore",
@@ -69120,6 +69063,311 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fad345356f6d0de3": {
+   "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
+   "link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+   "summary": "▶ Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1797364853,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "fad345356f6d0de3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "984a7b42740960b5": {
+   "title": "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWGFvUUIwenJGR05UMExRYlpYT01STXhRc2V6X2FTMjUyV3ZVTEZuMDV3U29OUWFDTlBzYzQ4YVQwWDk2NnZGX2pEREJmdDJoam9CM29KYXBjRzF2Z19rNndERHozX28tcW1QaEdfdFlfS2FLeDc3ZDh1WklndUJDOUdzM2VsZnNINlVHVnB5RU9qQW55OVVLN0ZzVQ?oc=5",
+   "summary": "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' Yahoo Finance",
+   "published": 1797360923,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "984a7b42740960b5",
+   "score": -0.975,
+   "words": [
+    "crash",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a53b42a7318948ed": {
+   "title": "Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment - The American Bazaar",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY3dkZWFOdmttdEtuSkFUWTY3VG5jd1k5V0FYVkVkV1BpZ1BodDR5UE5zejQ3OXRsWHBKV29zclpPbXZoR3JBNk1NZVJGV3V5M2pldHZUWXNYSHgtNUNaRFdBZFZ4NUJrY2hlV3FKelNlOTVGZ0VNVGJUbEk1bVlSRC1HUERrV2ZNSHI1VXpPZm1UZkFsSndrdWU0LWoxQmNjZTAyUFRkVnNjQ1JZWWVVc2VfbTBvYTN0SXJEQWVnQXlIMFpIS1ZUeFRGTm02QQ?oc=5",
+   "summary": "Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment The American Bazaar",
+   "published": 1797365479,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "a53b42a7318948ed",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1673a6c433e0127c": {
+   "title": "Gemini May Sell Bitcoin as Shares Plunge Below $1 - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ta3hSQXJuLWp1NGdSZHFYalJ4VW55THd3YmtraXNTeVdmQUQwUEhLNDJGNmRUVkU5dGlJZnNZSDliUlRiZ3lZM0JWM25na2xEeVp3S0VUS2NZY0RTdFYzcElzRUVrSU4zQjczUXBHS2ZxYldCdFJrRHNCWWZ6Zw?oc=5",
+   "summary": "Gemini May Sell Bitcoin as Shares Plunge Below $1 Bitcoin News",
+   "published": 1797365042,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "1673a6c433e0127c",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6eb5f26ed342af9a": {
+   "title": "Lyn Alden On Bitcoin & AI Hacking’s Threat To Markets - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd290M0x1THYwcGRSdXFTZUlJRXpiUzZGbHN4dkFPbERlQjNkX2NSanMzd0NPRVo4ZGM5OUU4NkJPY2ZwOUFCTFZrRElkNWEzODFBNU1SMnpTckRHSTBLbmdXNDhIQVpBQ19xeDNWZW1VSXVfRmZ6cnBPQnVnVVpzYThsdk95MlR2czBRcTJR?oc=5",
+   "summary": "Lyn Alden On Bitcoin & AI Hacking’s Threat To Markets Bitcoin Magazine",
+   "published": 1797364853,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "6eb5f26ed342af9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "886094b4eeb7eb22": {
+   "title": "1 ETH to SOYJAK - Ethereum to Soyjak Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KUFVYQTZWUWZSTmtacVJxZWRjaXlMOHpOcjlzTkxFTDFJeEJnYnpveWlwZzUyNnhLSHpzYWxXQUZyQkVfeGk3LXZjdUp1Nkt5dmQxQjc4Y2RKQk5pOGhRZ1lWVDQ2YkE?oc=5",
+   "summary": "1 ETH to SOYJAK - Ethereum to Soyjak Live Exchange Rate Bleap",
+   "published": 1797361155,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "886094b4eeb7eb22",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "5820da913eb9bc18": {
+   "title": "1 RILEY to ETH - Riley to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oTk9Tc0xkZnFITVJpeWctNW1nYUcwZXVVUllzWGRmSXZVb1c5dWQ3ejFFbXE3LUh0Q1laX0lBd2QtODhXWmliamd5b1BMRHhGdW9fblNjZTF1Y0pGcFFXM0dqTzJNb09wck15c1NYYw?oc=5",
+   "summary": "1 RILEY to ETH - Riley to Ethereum Live Exchange Rate Bleap",
+   "published": 1797361154,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "5820da913eb9bc18",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "69413892dcbd62fd": {
+   "title": "1 NBR to BNB - NBR to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wenFLbWw4SGVOUHJZUjBscVUxUTBWT3hsN2k2c0h5NmU0bTFROWp2c1J6N084Rlh1ZUtCQjBIQm9QM0ZjSFlJV010ZnVhU3Q3RmQ1WjBBQi1Xa0t1UkJRV3ZXT1lFdzY2bVBEN0hXZw?oc=5",
+   "summary": "1 NBR to BNB - NBR to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797358066,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "69413892dcbd62fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "08920051fb361b2a": {
+   "title": "Dogecoin has fallen 62% in 2026, and the article says it could drop another 75% to $0.01. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlA3cE9HQXFheU9OMHNpUkFPeWRubExDMWppelVkWi0wR1hCVWZLRTdOblNheFJhWmhQcTh3Uzc3TVczV3pLNVprdlNfWjNiU3JlN3cxME9yVHc4MXFDcHY4cjQ4WklLRF9CbV80Zl9WVDQ1TDZOSmtJZ1ctQlEzOHl2VGw2RmFHbjNHMVMxNlU?oc=5",
+   "summary": "Dogecoin has fallen 62% in 2026, and the article says it could drop another 75% to $0.01. Pluang",
+   "published": 1797365225,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "08920051fb361b2a",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b97c4904692dec26": {
+   "title": "Dogecoin price Today at 2:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QZzR6N0FQTXVuZUZvOVE2cmo2Rmd2TzNNcXBRTTBCTjZITEp4UEE0eGQ2WHRpdjNMa1hoY0dpVWJScmtCelB4OWJ6bXRkWl9IYm9QNFBKSEgzQmN4dmZSd1hQOC1lc2s0b096LWRrem0yS3pxQkE?oc=5",
+   "summary": "Dogecoin price Today at 2:15 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1797362005,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "b97c4904692dec26",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "e9b42cc12fff9fd7": {
+   "title": "Trezor Makes a New Move for Cardano (ADA): Staking Infrastructure Is Being Revamped - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kSDBFSS1tYm80U2VudkZObXcyOWw4SkRPeGktMnFOMS1ocEt1UzFTcDhVNFJaOUlFTW1scGZseVBQS0liR3R0NkpwVGE0ajlMZ2pQTXhhTFNiNW00OE1ZUzJMS0tWY3pDb3RvUERZVWFxTUg4cHdKRVJmdUg?oc=5",
+   "summary": "Trezor Makes a New Move for Cardano (ADA): Staking Infrastructure Is Being Revamped Kriptofoni",
+   "published": 1797365400,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "e9b42cc12fff9fd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "229094c6f50bb5ba": {
+   "title": "Grayscale sees securities tokenization accelerating in 2027 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oR0tka2lDb0ZqV3FLQnpoNkFrNlAwc3dQQ3ZwN0xFVDFqQ0NxVHk3TjFDS2kxRmhHREgyNHcwb3ZmdjhpTXdseHFZM1pEeFBwSXo5QXNnQ00?oc=5",
+   "summary": "Grayscale sees securities tokenization accelerating in 2027 www.tokenpost.com",
+   "published": 1797363636,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797366067,
+   "id": "229094c6f50bb5ba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "638ffd45d585f43c": {
+   "title": "Beyond MiCA: How Europe is shaping the future of digital finance and tokenised markets - The Paypers",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYnZlOHh4Y0h6N2RBSURaWTVUOU5MZlBQNzZyX1VwXzRNRXlYazRjeWdlLVJmcGJZQ1NJSjUtRnBYZ0JfUFlnU2dkYkVlSThoWWNMTUZoOWQtUV9LNWpHNnNqdnJsV25jbEVHU1V5anlocnpyRkZfd0NWUDJJRHNyU1ZMZk5JQjl4QzZGbnRIQmlMMlJsTUlCaWRhZWstZ0FjclpYb2pJQ2hQM2lzTk4yMXM4ejhDc3ZMalRxZUIyTUpLOXAxRldXcmdIU0c2NVVoZFlUM2ZNYw?oc=5",
+   "summary": "Beyond MiCA: How Europe is shaping the future of digital finance and tokenised markets The Paypers",
+   "published": 1797322655,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797366067,
+   "id": "638ffd45d585f43c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df1437f547bef2fd": {
+   "title": "Fed’s Williams Says More Tightening Needed to Curb Inflation - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWxZTzJlU2FPcGRmTkN4UExKTjZhR1BZYk5sUkljNWtGMll3b0U3cmVrd3BFUkh2aWJzWFlNd0tqdmU0UjNvUGdGOFVzVlpTSVg1QjJxcUU1a2VKZVVXWjJfM0E5M3VlN0MxdDJEWS0zSlVhSUtWTmY5TmhqVWt2ZDZ2alhiaE5XMGo4cDh3SjY3TVp4TjF4N19tY2w0Rmw1eEJvYlBIWnlXTWYzUzNWdA?oc=5",
+   "summary": "Fed’s Williams Says More Tightening Needed to Curb Inflation Bloomberg.com",
+   "published": 1797358500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797366067,
+   "id": "df1437f547bef2fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "040da3f0891ef3ac": {
+   "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGc3VTVpa1FCNk5tTlUxREl5ei02eW55bjd3d2FtVVZEakJldFN4UmdJUWt4dTk1QkQ3blY3aHVneUVKLUlKLWtPcHBZa3hBSjZydEt6MjlDY1BaYTBSZmtPMThvUjlJQUVWQXRNSFZwelJrYVg1X0xUTjc2YmkwTGViSENPOVJjV29SR1NTaDQ1WGxHMjJhMjlvRDdZUQ?oc=5",
+   "summary": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. Yahoo Finance",
+   "published": 1797365102,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797366067,
+   "id": "040da3f0891ef3ac",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0d6a44879563c69": {
+   "title": "What’s in the cards for the US economy in 2027 - CFO Brew",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlVHYkJKLXl5clZxQnpxMnJyOWI4RGN2VjRoRDFXbldhblJZeEs1b1FTbE5NUmhhcUhaSVZvOHZMLVp2V2FTeFpsdnFaLTFNRVBSZGk3aUhWd2I1bHg0MXUtWlkzeG9peVFCakMxd3QwTWdVdlJRQ0FWS1hTVlE5QTNhbw?oc=5",
+   "summary": "What’s in the cards for the US economy in 2027 CFO Brew",
+   "published": 1797342990,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797366067,
+   "id": "c0d6a44879563c69",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
