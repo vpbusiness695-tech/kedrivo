@@ -23,8 +23,10 @@
    "direction": "short",
    "since": 1797345090,
    "until": 1797352290,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797350400,
+   "confirm_price": 55.34
   },
   "XRP-short": {
    "coin": "XRP",
@@ -144,8 +146,10 @@
    "direction": "short",
    "since": 1797345654,
    "until": 1797352854,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797350400,
+   "confirm_price": 6.954
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -162,8 +166,10 @@
    "direction": "short",
    "since": 1797348063,
    "until": 1797355263,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797350400,
+   "confirm_price": 0.04464
   }
  }
 }

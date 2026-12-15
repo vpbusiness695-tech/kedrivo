@@ -16,15 +16,15 @@
    "risk_usd": 20.9,
    "notional": 1438.56,
    "entry_ts": 1797347459,
-   "checked": 1797349865,
+   "checked": 1797350498,
    "reason": "„Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST“; sentiment BNB +0,07 (4 zpráv za 24 h); trend: cena 430,27 $ pod 50h průměrem 434,49 $; RSI 14: 49",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.4,
-   "last_price": 432.78,
+   "unrealized": -2.24,
+   "last_price": 430.67,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST",
    "fees": 0.719279,
    "slippage": 0.287712,
-   "funding": 0.0,
-   "funding_ts": 1797347459,
+   "funding": -0.099505,
+   "funding_ts": 1797350400,
    "trailing": false,
    "atr": 3.7640687299943094,
    "shadow_rules": {
@@ -5091,14 +5091,14 @@
   ],
   [
    1797348063,
-   2081.03
+   2088.19
   ]
  ],
  "next_id": 66,
  "streak_reset": 1797256260,
  "pause_until": 1797342660,
  "equity_last": [
-  1797349865,
-  2081.03
+  1797350498,
+  2088.19
  ]
 }
