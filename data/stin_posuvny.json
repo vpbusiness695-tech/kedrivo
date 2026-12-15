@@ -16,15 +16,15 @@
    "risk_usd": 20.7,
    "notional": 1433.8,
    "entry_ts": 1797366676,
-   "checked": 1797376862,
+   "checked": 1797377480,
    "reason": "„Cardano Price Prediction: Will European Bank Support Spark an ADA Breakout? - Coinpedia“; sentiment ADA +0,03 (8 zpráv za 24 h); trend: cena 0,1215 $ nad 50h průměrem 0,1193 $; RSI 14: 58",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -17.07,
-   "last_price": 0.1201,
+   "unrealized": -13.53,
+   "last_price": 0.1204,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -9824,14 +9824,14 @@
   ],
   [
    1797376269,
-   2068.98
+   2072.52
   ]
  ],
  "next_id": 138,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797376862,
-  2068.98
+  1797377480,
+  2072.52
  ]
 }
