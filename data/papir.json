@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 72,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 45664,
-   "sl": 45664,
-   "sl_initial": 46212.57843966305,
-   "tp1": 44841.13234050543,
-   "tp2": 44566.84312067391,
-   "tp": 44566.84312067391,
-   "qty": 0.03364475062560149,
-   "qty_open": 0.016822375312800744,
-   "risk_usd": 20.62,
-   "notional": 1536.35,
-   "entry_ts": 1797291548,
-   "checked": 1797309665,
-   "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 13.84,
-   "unrealized": 25.97,
-   "last_price": 44849.7,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: Fed rate",
-   "news_title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
-   "fees": 1.145344,
-   "slippage": 0.458138,
-   "funding": -0.037627,
-   "funding_ts": 1797292800,
-   "trailing": false,
-   "atr": 365.71895977536394,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 20.62,
-   "tp1_ts": 1797307680
-  },
-  {
    "id": 73,
    "coin": "XRP",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 10.31,
    "notional": 914.53,
    "entry_ts": 1797300658,
-   "checked": 1797309665,
+   "checked": 1797310263,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.77,
-   "unrealized": 11.22,
-   "last_price": 0.7409,
+   "unrealized": 12.13,
+   "last_price": 0.7394,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -4449,6 +4392,69 @@
    "gross_pnl": 61.41,
    "pnl": 56.04,
    "r": 1.38
+  },
+  {
+   "id": 72,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 45664,
+   "sl": 45664,
+   "sl_initial": 46212.57843966305,
+   "tp1": 44841.13234050543,
+   "tp2": 44566.84312067391,
+   "tp": 44566.84312067391,
+   "qty": 0.03364475062560149,
+   "qty_open": 0.0,
+   "risk_usd": 20.62,
+   "notional": 1536.35,
+   "entry_ts": 1797291548,
+   "checked": 1797309665,
+   "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.84,
+   "unrealized": 0.0,
+   "last_price": 44849.7,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: Fed rate",
+   "news_title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
+   "fees": 1.520204,
+   "slippage": 0.608082,
+   "funding": -0.037627,
+   "funding_ts": 1797292800,
+   "trailing": false,
+   "atr": 365.71895977536394,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 20.62,
+   "tp1_ts": 1797307680,
+   "exit": 44566.84312067391,
+   "exit_ts": 1797310140,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 32.3,
+   "pnl": 30.21,
+   "r": 1.47
   }
  ],
  "equity": [
@@ -5754,14 +5760,14 @@
   ],
   [
    1797309079,
-   2099.25
+   2104.4
   ]
  ],
  "next_id": 74,
  "streak_reset": 1797117240,
  "pause_until": 1797203640,
  "equity_last": [
-  1797309665,
-  2099.25
+  1797310263,
+  2104.4
  ]
 }
