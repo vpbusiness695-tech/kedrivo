@@ -16,15 +16,15 @@
    "risk_usd": 20.7,
    "notional": 1433.8,
    "entry_ts": 1797366676,
-   "checked": 1797376269,
+   "checked": 1797376862,
    "reason": "„Cardano Price Prediction: Will European Bank Support Spark an ADA Breakout? - Coinpedia“; sentiment ADA +0,03 (8 zpráv za 24 h); trend: cena 0,1215 $ nad 50h průměrem 0,1193 $; RSI 14: 58",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.08,
-   "last_price": 0.1212,
+   "unrealized": -17.07,
+   "last_price": 0.1201,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,58 +52,6 @@
     }
    },
    "base_risk_usd": 20.7
-  },
-  {
-   "id": 67,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.752998,
-   "sl": 0.7439663731373338,
-   "sl_initial": 0.7439663731373338,
-   "tp1": 0.7665454402939991,
-   "tp2": 0.7710612537253322,
-   "tp": 0.7710612537253322,
-   "qty": 1026.647951274444,
-   "qty_open": 1026.647951274444,
-   "risk_usd": 10.35,
-   "notional": 773.06,
-   "entry_ts": 1797366676,
-   "checked": 1797376269,
-   "reason": "„Vet Analyst Says 80% XRP Price Rally’s On The Horizon, But This Level Must Hold First - Da“; sentiment XRP −0,08 (27 zpráv za 24 h); trend: cena 0,7530 $ nad 50h průměrem 0,7472 $; RSI 14: 56",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -3.11,
-   "last_price": 0.7505,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Vet Analyst Says 80% XRP Price Rally’s On The Horizon, But This Level Must Hold First - DailyCoin",
-   "fees": 0.386532,
-   "slippage": 0.154613,
-   "funding": 0.0,
-   "funding_ts": 1797366676,
-   "trailing": false,
-   "atr": 0.0060210845751107415,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.7 ATR"
-    }
-   },
-   "base_risk_usd": 10.35
   }
  ],
  "closed": [
@@ -3880,6 +3828,64 @@
    "gross_pnl": -18.88,
    "pnl": -20.81,
    "r": -1.0
+  },
+  {
+   "id": 67,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.752998,
+   "sl": 0.7439663731373338,
+   "sl_initial": 0.7439663731373338,
+   "tp1": 0.7665454402939991,
+   "tp2": 0.7710612537253322,
+   "tp": 0.7710612537253322,
+   "qty": 1026.647951274444,
+   "qty_open": 0.0,
+   "risk_usd": 10.35,
+   "notional": 773.06,
+   "entry_ts": 1797366676,
+   "checked": 1797376269,
+   "reason": "„Vet Analyst Says 80% XRP Price Rally’s On The Horizon, But This Level Must Hold First - Da“; sentiment XRP −0,08 (27 zpráv za 24 h); trend: cena 0,7530 $ nad 50h průměrem 0,7472 $; RSI 14: 56",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7505,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Vet Analyst Says 80% XRP Price Rally’s On The Horizon, But This Level Must Hold First - DailyCoin",
+   "fees": 0.768428,
+   "slippage": 0.307371,
+   "funding": 0.0,
+   "funding_ts": 1797366676,
+   "trailing": false,
+   "atr": 0.0060210845751107415,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.7 ATR"
+    }
+   },
+   "base_risk_usd": 10.35,
+   "exit": 0.7439663731373338,
+   "exit_ts": 1797376862,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.27,
+   "pnl": -10.35,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -5229,14 +5235,14 @@
   ],
   [
    1797376269,
-   2062.43
+   2042.2
   ]
  ],
  "next_id": 68,
- "streak_reset": 1797256260,
- "pause_until": 1797342660,
+ "streak_reset": 1797376862,
+ "pause_until": 1797463262,
  "equity_last": [
-  1797375454,
-  2067.26
+  1797376862,
+  2042.2
  ]
 }
