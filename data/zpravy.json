@@ -129,25 +129,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7a6bd7d1fefb6aa8": {
-   "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wZXN1REhzOEJaRWVCc0wwM0psS1ZxZjJsaEwxd2prTF9qeVN4X0NPV3hJUldBRlFNTGo0R1lvSkt1Rjd2anVHSmdfYl8wLVF0VlNiaVFfMTBlM1hwdy1JTGFsQ1IwYjlBZUlfNjdzaWZxQQ?oc=5",
-   "summary": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying? CryptoRank",
-   "published": 1797132642,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797134487,
-   "id": "7a6bd7d1fefb6aa8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd875f719d26cdf9": {
    "title": "1 BNB to SKYLINK737 - Binance Coin to Boeing 737 Skylink Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QQVZNRVpoVDU0NXBSRWFJQTQ5aU1Jb3NManllTnR0QW1qbXpvelR2RzFsRmhJa3dhVTJjWjE1LVVWYjNsT2NzV1FodkR3NklmV2szZEpqaHROTkZEQVF3MW51MA?oc=5",
@@ -1091,23 +1072,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "70023d265d062a9c": {
-   "title": "Fed Raises Rates to 4.25%, Signals Two More Hikes in 2027 - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTZ2picW5vcUs4LU8ydXRWQVFIWDh4U24yUU9tdkhzNGhhQVRveHlyUi1GcWhMclFGdnc2cjNiQVBNU3NyUnZuTzRUdm5WOGZ5elh1YmJRMmlZRWFvZFN6NVg4aTJ2TzNsN0xCMkVPTHcyOVpaVXZmVQ?oc=5",
-   "summary": "Fed Raises Rates to 4.25%, Signals Two More Hikes in 2027 KuCoin",
-   "published": 1797132519,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797139875,
-   "id": "70023d265d062a9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "09b9929eca0c7c6e": {
    "title": "1 OAI to ETH - Open Artificial Inu to Ethereum Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92WHZDZUdSRFY4THR6TEF1MXc3ZmpLeDNkY0xBbHE0anlFRk5LZjFhVWtqX011eVo0SXB6cVItc0pnVWgteURMZV9xbjRUWVJSNlVNQU14MDF6S2JmNENSVEtyR3hXZ3Z6dW1CRWN6dw?oc=5",
@@ -1202,25 +1166,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "37e5436b8bde742a": {
-   "title": "Bitwise Ethereum Staking ETC (ET32.L) Seasonal returns chart - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTG04bTZqaTRkYXZ4dG96eldwLW1QdlVfei1TX0dsUVBITjNEMVdCdHZOcnUxUmg0bFluYWZwdjNWLWJYcWJmUk9uYWdkSzRVUFVqVGNQUW1ReWRyYUx4SkItaG8?oc=5",
-   "summary": "Bitwise Ethereum Staking ETC (ET32.L) Seasonal returns chart Yahoo Finance Australia",
-   "published": 1797132505,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797141054,
-   "id": "37e5436b8bde742a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7e2ecabca571d9bf": {
    "title": "1 NOF to ETH - National Oil Fund to Ethereum Live Exchange Rate - Bleap",
@@ -2376,23 +2321,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "76d11e5f7d07d2f3": {
-   "title": "Pyth Network PYTH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00LXFIWjFKRlNrek41ME1RbWRzay1kaVg2M1h2YmJQRlZLSXNPNHYxQ1RodUlIZHo0WXR4cFV1OWJEU1FPbXJPbF9uckUxX0lmSW96YURMQmNCSkVEa201V2xhUDI1OVVCZE5FNA?oc=5",
-   "summary": "Pyth Network PYTH Blockworks",
-   "published": 1797132567,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797146451,
-   "id": "76d11e5f7d07d2f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4720,29 +4648,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "131342db91a2f977": {
-   "title": "XRP’s 78% Fall From Record High Has Traders Betting on More Pain - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWt1WXlReUYwdTJZUk44emE1QjdtN21FVVFHTkhLdl9XZ2hCV0RjSkNpbklULVZjdzgtclV0Um8xakFleGZid1J5VFZSb1RLeVRDekxEWjBlaXBHMHVKR0FJRllHZ2Q5SV9Ld3MtSWRzTDRwUFcwMXF5WFVQemQ3NTktSUk4cFR4N0lOVkpfMGN3aEtKNVhHMy1WMm9YQUsxRjQ5XzlR?oc=5",
-   "summary": "XRP’s 78% Fall From Record High Has Traders Betting on More Pain Bitcoin News",
-   "published": 1797132600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797156660,
-   "id": "131342db91a2f977",
-   "score": 0.716,
-   "words": [
-    "fall",
-    "record high"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "b69f5201f222488f": {
@@ -19544,25 +19449,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f239f10626c5d360": {
-   "title": "AVAX One Reauthorizes $40M Buyback Program - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXdqdWh5S0IwQWo1VmhabzRTbGRCVFJmVGlDOVZsNjA3Qmd3VENKN0RzeklsRnhMMEIyNm1oYzVqdjZ1b2VrUlRjVVdqeEZodmp1TllJMmlnbTRpWmVndExDbVVYVXVQQUJXMzZESks4ODVWREp5YWhBQ0Q1U1lyZjJ1QXJYdkdDaTI1YTFvdXZXdw?oc=5",
-   "summary": "AVAX One Reauthorizes $40M Buyback Program Briefs Finance",
-   "published": 1797132660,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797207061,
-   "id": "f239f10626c5d360",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "79449176d0b412e9": {
    "title": "South Korea Crypto Regulation Clears KDAC for OTC Brokerage - The Coin Republic",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTZ1eGUzd1ZjekZIV2ZRLVVYNGxCZnlCcGJlMzhscjdPTWd3MEZNN0FRc2tNdU9COFlsMEh2Qk1NWjhvVEhEQVlrTG5iN3pQTmVRNXBFUXQ0YzdMdGFzUWJWR3Joc2M1cG1QWV9lWUtMY3pLcEx4UWdTQlkwS2RmZFRTU19DeTc5WWtTb1d3WWpKTWFSQk1rN1VmZzgzeFNnNkVfck04VDlNWlhHSU9qa0ZyRjh5ZGJZVFlUWlhKRXBHSEdtVVlJ0gHHAUFVX3lxTE1FNnV4ZTN3VmN6RkhXZlEtVVg0bEJmeUJwYmUzOGxyN09NZ3cwRk03QVFza011T0I4WWwwSHZCTU1aOG9USERBWWtMbmI3elBOZVE1cEVRdDRjN0x0YXNRYlZHcmhzYzVwbVBZX2VZS0xjektwTHhRZ1NCWTBLZGZkVFNTX0N5NzlZa1NvV3dZakpNYVJCTWs3VWZnODN4U2c2RV9yTThUOU1aWEdJT2prRnJGOHlkYllUWVRaWEpFcEdIR21VWUk?oc=5",
@@ -23980,7 +23866,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1a6484ef4a0ad010": {
    "title": "1 RETURN to XRP - Return to Ripple Live Exchange Rate - Bleap",
@@ -60504,7 +60390,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "42e5b08a07791c80": {
    "title": "Ron Johnson traces inflation to government spending after Fed's latest rate hike - Fox Business",
@@ -61158,7 +61044,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ad9a2213bb551836": {
    "title": "What advisors should tell clients about the Fed’s latest interest rate hike - Financial Planning",
@@ -62952,6 +62838,87 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "1de92f57b037c378": {
+   "title": "Benjamin Cowen Warns Freezing Satoshi's Coins Could Change Bitcoin Ownership - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbm5kZDJha09heExvSkxMZWdOVDRONkR3X0kxSU9MVWdwLVIxQUR5MVJSaEhQRlpESVZid3ZKYkc4VHVfNXFLeEs3ZHFsbzZhLVRPX19pdGMwRlN1SURrRHhIcWkybGI2bk5HOEI3NlVpSlpPOUlsUXg0VGN4clRvS2RnTmJCdTdRNjdKTUhHR0VmOG9MN2VFbUN2elBocGF0b0ZlZFpR?oc=5",
+   "summary": "Benjamin Cowen Warns Freezing Satoshi's Coins Could Change Bitcoin Ownership Yahoo Finance",
+   "published": 1797303960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797305477,
+   "id": "1de92f57b037c378",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79c25e43419b8c8c": {
+   "title": "Bitcoin Dormant for 13 Years Awakens: Three Physical Coins Emerge, Value Surges Over 38,000-Fold - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjBXZWpwa1RLY1dBRGk1b216eTJraFMtY1RpT2VNNXRMR0kxXzRCa3cwQ0g4aVhKME80SGpMMVhMSDhoVTNwdC1YaTh2cG1CQUxXa1VMTVBseW1wekJnNmhBVjg1eWk3amVBRlJlZDdrZFdTaExkbk4wV1dxQkNaN3V5VXdidGxvMy1ldl9IZGw5bEdHS0xJRHNxcEtUeXBrakdnOHRMWUpIMkdN?oc=5",
+   "summary": "Bitcoin Dormant for 13 Years Awakens: Three Physical Coins Emerge, Value Surges Over 38,000-Fold Moomoo",
+   "published": 1797295405,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797305477,
+   "id": "79c25e43419b8c8c",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47a4bcff89ee3fd6": {
+   "title": "TEXITcoin Hacked Again as Mining Pool Loses Dogecoin - BlockTelegraph",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0TExUYUpZWjQ1b3VEYUx2YjBseHZud0RxVERMQ29DWklRNFl1d3lsdzlNWWh2Rk40VGhKdncyLURYMnlaTGZqMm45Sm5HNjlFNHI1dm9VelVwN1RXdnFOUHh0aXd6cjJNSC15QkNrZXdEMnE0Smh5X0JB?oc=5",
+   "summary": "TEXITcoin Hacked Again as Mining Pool Loses Dogecoin BlockTelegraph",
+   "published": 1797304784,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797305477,
+   "id": "47a4bcff89ee3fd6",
+   "score": -0.986,
+   "words": [
+    "hacked",
+    "loses"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7ab658544abd5155": {
+   "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEpwZzFNMzY1TXphTTNQVGlCY0taLUhjbmZ5dnFvU0JOUkV3U21qaEg0T2RGaFBZa0lxcVJHSElPUTAydmppZko5UDhkUThuU2phRzhlcDM1enlFbUYtSzgwMTB1OGxaWk9tU1o4N3ZxTjZkRDE4enFzVG10MV9OOVJnUldZZFRlYXQ2ZGJwZ0t3bmtCN3JNTk1tSjZhMENraEZiLXdNM0dLQQ?oc=5",
+   "summary": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. Nasdaq",
+   "published": 1797294240,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797305477,
+   "id": "7ab658544abd5155",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
