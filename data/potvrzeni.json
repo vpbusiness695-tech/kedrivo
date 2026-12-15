@@ -73,12 +73,10 @@
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1797154862,
-   "until": 1797162062,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797364268,
+   "until": 1797371468,
+   "status": null,
+   "trades": []
   },
   "DOGE-long": {
    "coin": "DOGE",
