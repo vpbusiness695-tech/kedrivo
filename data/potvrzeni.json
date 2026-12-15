@@ -169,12 +169,10 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1797319260,
-   "until": 1797326460,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797330063,
+   "until": 1797337263,
+   "status": null,
+   "trades": []
   },
   "DOGE-short": {
    "coin": "DOGE",
