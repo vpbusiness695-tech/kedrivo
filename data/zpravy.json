@@ -1,27 +1,5 @@
 {
  "articles": {
-  "457e6ace217e7257": {
-   "title": "Bitcoin Paper Losses Hit a Record, Yet Buyers Quietly Return - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkdXpIdEVYekpGTjlseGlqSGQ5LS0yZVhFMkYwX0FOOWZGY0JRZlhqY21Db3hvT3Rib0RBb1BOZ1RfT2VDSEU4ZWthV0JuSnphRVI0VzZyRzQ?oc=5",
-   "summary": "Bitcoin Paper Losses Hit a Record, Yet Buyers Quietly Return Cryptonews.net",
-   "published": 1797139208,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797139267,
-   "id": "457e6ace217e7257",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c72b85c68d3b581c": {
    "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMzNUaHVlSm1CSVlhcXlJSDBFLUthaWlWcmI1M0x2RjZWUDV5M2E4aFZlYVFYZzNaSFFCVThYTmlJYUVqMUFzc2pyVFNiYnMzcGRaMTdXVHA?oc=5",
@@ -37,25 +15,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "80fe36fbd68fa47c": {
-   "title": "XRP 15 min · $0.7903 target | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0Tk5mbmNGZldWUzgtM1dXckpXZ016bDFCeHFpNV9qODh6dGM0MkRSWmpFN2tXNGw1dmlpWlJvaGZENXp2UUVzS083S3psSGNiVzBaNG55Zk9uRFAxdHJlRnRPWkZ3UWVSX1dFQmthZy0?oc=5",
-   "summary": "XRP 15 min · $0.7903 target | Prediction Markets Coinbase",
-   "published": 1797138900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797140466,
-   "id": "80fe36fbd68fa47c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -1477,28 +1436,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a95f3a4e8950270e": {
-   "title": "Crypto Market Cap Falls 1.35% as Bitcoin Gains 1.52% Over 24 Hours - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mMUI5R3pUWHBtMkRBbXFJdG1ENWJIZ3hnSUp3U0l3b0xQLUU4ZEhNbkh5QXN0RHltWVF5MXg4UVFSaXB2QXJ1S2tzYngwQUNad0NLNk5vcDN3QQ?oc=5",
-   "summary": "Crypto Market Cap Falls 1.35% as Bitcoin Gains 1.52% Over 24 Hours www.tokenpost.com",
-   "published": 1797138713,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797151257,
-   "id": "a95f3a4e8950270e",
-   "score": -0.0,
-   "words": [
-    "falls",
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f70683ba36189ddd": {
    "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHdleEF5V18wa1dMY1dBdkd3QlRyUkZxRGZhcWI4OUgteDNMWVdiWkxNRVVQdlhiUGMyQ0ZNUkU1VWN3NHd6VmlsckpEX0Fsbm1kc3YxRnY5VzhsRlBGZklSSVlUbnNUZG5TUy04TjNYWjNsX3lYMjh1ekN1V054VDhuY0xVNk1MVXA1c2xERHBXOUl1NFZxalJWdi1CTVpHb2NPMw?oc=5",
@@ -1870,23 +1807,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "734933a78ac6b563": {
-   "title": "Charting the global economy: Fed signals more rate hikes in 2027 - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTUcxQmlpcVN3dGNKbmVuNXgzdzd1S3NSRzgyWDJUbHF0RDFpZkZhTnpWb0VXVmtpNHZQNGduSXlDZ2RHU1FkdXN1aGdjNHVfaVVCZF9IcnpYckI5ZE5MNWlUbHhCMDExRnV5TktHV1ZaYXo0eWdhRXQxSzVEcnp3TEN1MkhHc1VWMnF6R1F6b0lZVVlqaHlBMmRJemNaQlVPa3NFcEIwc3h4aXYxbV8tRmNqaThGaWpXV0VrTTBfenBJTVFmRWY1STFsQmJONHJ3RUlrTjl3SV8tX2RybVcwT3ZOdHQ4SFljc0ZBSk5xMUrSAeoBQVVfeXFMT1pDQkVlcGg3cmhUbldIRlFrV3NNRUNlcVdUMV9JUFc2MDNkb3R1Yl9nNWR3MWZvLTE1ZGJJMFpSRGhFeGZXUVNQTUJhVVdSMGFLX05SWVJCRHdGQUpiSmRtNlA2aDVzcWhQZGhfa3JWNm1zVzBNYnNZUXBzclpEZjU0TGd2a3hWdzlid0VYakE1TkJRdVktTGs1WHRvMkRMZjQzeVNNWmtFREF6cnlWV0prVVB1cy1pYjJZLUZnV1Y4QTktT3Jzck5TdzF1ZjZGNTI0MUdlM2Q2dXRYa2pwUHV6amgtR0d3ek9n?oc=5",
-   "summary": "Charting the global economy: Fed signals more rate hikes in 2027 The Economic Times",
-   "published": 1797138867,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797153663,
-   "id": "734933a78ac6b563",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "4a9ad61d5e298c48": {
    "title": "Tacit Token: Starfish V2 opens to public deposits on Ethereum - By 13 Dec 2026 - TradingView",
@@ -3141,23 +3061,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "bc6b3a5c80b8c31c": {
-   "title": "Charting the global economy: Fed signals more rate hikes in 2027 - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDJqaENSN2RXQkRjbnJzYTRoNUJSSlBZRm10QU9oMEstR2ZCZ09vSU5QMlFmZy1NdFhEVFo1eVJpR29Fb2VCUmhxZGxZYTZDYUZna3RZb0o2WHg2WXVXMUZ0UWJqaTN6ZnJRT0xac1ZwdEd6OFR4ZlhrdVBVZDhiSWdhOTRnNlhnVXNMRE5pTkp2SkFHLUpFd3NLLWZVWU82aXEwbHdjekNjUlhMNklYVjJVREdBemdXei1IcTktNW9XMkFudWRLT2h5dktNT2xFQTRVNTN4WHB0YWFrSGVJakRsY0PSAeoBQVVfeXFMT1pDQkVlcGg3cmhUbldIRlFrV3NNRUNlcVdUMV9JUFc2MDNkb3R1Yl9nNWR3MWZvLTE1ZGJJMFpSRGhFeGZXUVNQTUJhVVdSMGFLX05SWVJCRHdGQUpiSmRtNlA2aDVzcWhQZGhfa3JWNm1zVzBNYnNZUXBzclpEZjU0TGd2a3hWdzlid0VYakE1TkJRdVktTGs1WHRvMkRMZjQzeVNNWmtFREF6cnlWV0prVVB1cy1pYjJZLUZnV1Y4QTktT3Jzck5TdzF1ZjZGNTI0MUdlM2Q2dXRYa2pwUHV6amgtR0d3ek9n?oc=5",
-   "summary": "Charting the global economy: Fed signals more rate hikes in 2027 The Economic Times",
-   "published": 1797138867,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797160251,
-   "id": "bc6b3a5c80b8c31c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "c8a8eaae07f56e3a": {
    "title": "US mortgage rates to average 7.02% in 2027 as high borrowing costs delay housing market recovery | Hindustan Times - Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd3dlVWNGRkZuQ0V0RDJBZWpZcEYzNW5qOV9nY1ozaHFpVldjVFI3TmFQUWh4aGFvWUV0azhwWWZoNEZwaUhRSmZGNVA1b05sQ2VuelhVVkVhak43N2JncURmT0hmem91SkRzQ2xXMVJyM3ZOUmRkX1RSRnRPSjFLeU43dkhhdWQ5V3M0b21rbU9GYmhCdW1pYWR2OFNycE12UDROcGtnN1JwRFA0V2NidWdndFlZVVMzVjlUMDl0ZzJYU2kwYkxtUnR1N2xjNDYzS2VjRGVVbGVNZ3BxZVVSN0RSaEhJLVlrc2xJbElIWVFqQTd3TGNFaHdR0gH_AUFVX3lxTE05NUhybGxDeFRiX21nN1pGeG5YdnBiNkVRRThpanY0NC1DVzJlMDNGRDhzSVJwakRheDJYcnhwS3AtTGZNVEJWbU9ZSW9FMVgtdkFFdFFxQlFtd2pOMHRTN1ZSekszZVloazczVUs2ekxqWlVyRk1BU0xMdzliZDNrdEtaeU1Xc0M4RU9iU2VVVXJYM3c5Z2JKR3FZc0Jmc0UyY05lUTlaUlFybnJacEl1b1RvektiTjBhWkgyNFd1azhXNmYyQmhuZW9hOHJzUzZrZFVYZWUzYS1TcjRPTXV3VTY1SV9Ic05EOE52Y3BvWVQwbUtkZ0lCaTg0dmJoOA?oc=5",
@@ -3211,23 +3114,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26b968ce7feca462": {
-   "title": "What is Nano (XNO)? Fee-free crypto transfers explained - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jRGVRN3RxOGV2R1VDcUVtY293ZHRYYWxoYkx6amRqaFdaWk5qMEdMajE0OUxOY3RweTd3ZzEzNUpDejRRZVpJOEhOaC02bXNzYXY2M3JqNA?oc=5",
-   "summary": "What is Nano (XNO)? Fee-free crypto transfers explained CryptoTicker.io",
-   "published": 1797138875,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797160854,
-   "id": "26b968ce7feca462",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -22893,7 +22779,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "df2209b514f1f821": {
    "title": "XRP Price Faces Its Biggest Volatility Test in 3 Months After a 66.4% Surge",
@@ -30305,7 +30191,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2779a2d17d9751cf": {
    "title": "Nvidia Is “Not Pursuing Licenses” for an H200 Successor in China. Holders Should Write China Off - TIKR.com",
@@ -30341,7 +30227,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "ce95d0cbd5cbbc01": {
    "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes - Bloomberg.com",
@@ -31288,7 +31174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5d050917cb26f91e": {
    "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - CryptoRank",
@@ -31328,7 +31214,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f2b892f187377cf8": {
    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market - TradingView",
@@ -46147,7 +46033,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "263498be1a1ea2e4": {
    "title": "What’s behind the Nvidia stock's popularity? - RESIDENT™ | A Luxury Lifestyle Magazine",
@@ -46570,7 +46456,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "bde9f915b203290e": {
    "title": "Tether Froze More Than $3.7 Billion in USDT in 2026: How Much Was Tied to the Binance Attack? - Koin Bülteni",
@@ -49047,7 +48933,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "baa1296d707db672": {
    "title": "Nvidia (NVDA): Indicator? Bargain? Falling Knife? - Seeking Alpha",
@@ -53390,7 +53276,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4631e3ca15358c3f": {
    "title": "Massachusetts high court upholds Kalshi sports injunction in state-court first - Cryptopolitan",
@@ -55342,7 +55228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "65fe1d4b50b46d0c": {
    "title": "1 TRUMPCHAN to SOL - Trump-chan to Solana Live Exchange Rate - Bleap",
@@ -58624,7 +58510,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "35fde98b0e6bae35": {
    "title": "GENIUS Act: Ripple, Circle and Paxos Face Five-Week Stablecoin Licensing Deadline - Coinpaper",
@@ -59546,7 +59432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c28c6c22534bce03": {
    "title": "Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside - CryptoRank",
@@ -59852,7 +59738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "abac3b9044f5e365": {
    "title": "Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com",
@@ -60623,6 +60509,224 @@
    "id": "b29abf5371acc8cf",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ba2588a129d61b9c": {
+   "title": "Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa3dVNUIxMHJ2aWlBNXhDUGFlZjBmZkVOVzh0VTBrMVdKb0dObTF2cEFkVVVoNjVyMkRJcVpoNElESlluZVd4TUhkeHZ5WWFvR1FUVXpzYVpSN2hYYl9menNhSGRHZmR1aWgwdlR3d2Vubm1yNTd0dWRCaE1WYXpYZkh6enhYRmx1VjJ0alM1WGtMTndiNWpuZS1lcFU1ZW9NVXJaaWlFMUxjVkJlVWJOb2pjNkcycENJQlFiQUs2M2pNVDVVeC1DZnZDS1JJXzVZbXh6VHhjY3VhZHZyLVozRXhHaVRtamM?oc=5",
+   "summary": "Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone TradingView",
+   "published": 1797310680,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "ba2588a129d61b9c",
+   "score": -0.918,
+   "words": [
+    "selloff",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c57387956c8e4d2": {
+   "title": "Bitcoin seen falling to $10,000; analysts warn equities could be the next target. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFZxVUFveU5qRUI4YjBhZE9XQkZabE9uS3lMbmZzUVRIVDRiRXgtTUVWTFBfdktIUmZFTVh3RU53bTdxVU9kNlVzQnhRbDFHaTM0ajhuQXJMTzBEZnBaN1p0QnFBeURnc0V1LTRZYWxsZ25OWFVMVU5aZnRsbjItVUM0RkItelRlTTNyMnI1VHB5QUJWck5iYW93R013RTFjX0NEdUZmXzE?oc=5",
+   "summary": "Bitcoin seen falling to $10,000; analysts warn equities could be the next target. Moomoo",
+   "published": 1797298146,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "8c57387956c8e4d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dae166a253bf6cfc": {
+   "title": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlZKcGNRV2hvWUExYlV6MWNkb1VIeUZDamVwdDh3VWFoS2xFdlZBQzdPeDNJZ2cwVGFfelJnQjdkNFRwbk1lSGJhWU13dXl3X0FoRXNQRWlaY3Fob2p6N0R2TzVxNXV5cEJtYWZVU0FwQUE1SGM2dm9XaFRUclRCYUk1TU54bXR4S0R5UHpxQlRoZlFWS0M3ZG5QYTROM2hLV1pSU04wTWNEYVVsVUdRcWh5TmZqd2dodnZ1U2hrbmlrNUVBS2c?oc=5",
+   "summary": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails The Motley Fool",
+   "published": 1797287572,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "dae166a253bf6cfc",
+   "score": -0.874,
+   "words": [
+    "risk-off",
+    "slides"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b3341fd5c559c1a1": {
+   "title": "Will Ripple, Cardano, and Solana extend their crash? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5",
+   "summary": "Will Ripple, Cardano, and Solana extend their crash? FXStreet",
+   "published": 1797310017,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "b3341fd5c559c1a1",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6e1d52cefe731488": {
+   "title": "1 SOL to GINBATO - Solana to ギンバト Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qR2xuY09FZWRYY3FLWXNHZlc4YkdQUkJnMVN3R3hrMHZsVFJ0U3d1eUlvT0wybEg3S0M0dzZDb1ZGc3plb3JvWTNPNUg0QWJjWHdfZGNBcFl4cnc5eEtJ?oc=5",
+   "summary": "1 SOL to GINBATO - Solana to ギンバト Live Exchange Rate Bleap",
+   "published": 1797299137,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "6e1d52cefe731488",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7e7e145ebfe815bd": {
+   "title": "Solana News Today: 18K TPS Test Advances Quantum Security Push - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSU5Rb3pEa3ZTcFdaVF84Ym85M1dheVZpbHZTN1JHVmdUbkpXVk53T1JZZFNxNzRwVFhEclYzajlLS3JheTA2Mzlpc0NHcTdaSjUzY3otZXYxT1g3MGEwRXY5Rk1GcUx0QndtbG1Gc1VNMWRSLXNXV1dtdWY4eTdaRFRVWk5hTUtqZW83RmFTeUZLeXM?oc=5",
+   "summary": "Solana News Today: 18K TPS Test Advances Quantum Security Push CoinGabbar",
+   "published": 1797311340,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "7e7e145ebfe815bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17f044fb4d91cec9": {
+   "title": "Cardano Price Forecast: ADA attempts recovery as whale accumulation offers support after a 10-week losing streak - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZnQ0TTA1aUF6R240NlA1ckRKQVJFeVZkcnJpU2hwSVRHQ0ZzbGZVMElTLThnbkpiTkc4SlZxVEM0NGdITzFaX0w3amVsUmZLZGhzcmlESUdyOVhsY19jNU1WQkwwSlRRem5zaF9oLXhERkZVUkJCS2pjQ0wxRGlUQmZlOUQ4ZWhxekFDTExRUjRYNGRNSTJTeGRYZDFpNkZTd2pDMWNXalc5U2I5WDluOFZ2TldOeHI3MEYzc1d6aUFaTTBiakNKWkJMa1dtS0w3WTJQM3hIZGxVeFVEamo4S092QmxPZkljd3FYX0VLUzh1LV82eFNrQ0NmdmdTY2dMTGx2RjJmTmc4WnIw?oc=5",
+   "summary": "Cardano Price Forecast: ADA attempts recovery as whale accumulation offers support after a 10-week losing streak www.tmgm.com",
+   "published": 1797226650,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "17f044fb4d91cec9",
+   "score": 0.834,
+   "words": [
+    "accumulation",
+    "recovery"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be1118d6973f6c23": {
+   "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zY2lFMlJSd3RzZ01pTzduMFllWTJaaWJjcmlNMlBRVjE0MU1Rako4eW1MOXFYU0pkR3ltbmxFR0Q5SUpHeVdTSg?oc=5",
+   "summary": "How to Sell Basic Attention Token (BAT) Bitcoin.com",
+   "published": 1797287400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "be1118d6973f6c23",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1745f5121dcac543": {
+   "title": "Litecoin price Today at 10:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56Y1NaeXBzd1QzTnFJVTh2X1dTQWNEeDN6ZzhMRXlXbll4MlRMSjRDZk50RGduQlhEcGhzMVgwZm5oS0dlVThBbHNMd0pqakE5Mk1rd2dUeE03VFBZbkhPUjI3ZXZFSjdwejVTWWZCOTdycUNyUG1V?oc=5",
+   "summary": "Litecoin price Today at 10:15 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1797304173,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797312059,
+   "id": "1745f5121dcac543",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "52096268ecc53fc7": {
+   "title": "Congress clears supersonic flight bill, targets $18 billion aviation market - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMm5jcWwxMGxaT0t0Rm9Qc09PS2Z6ZWh3QWg2Z3JiWW1ZY3k4UG9VV0pHR2J3ckNtd0k0T2ZSTEdDOFhKVkVyaWR0dEdrek42WHJpYWF4UVRPQ2w1SFpsZ0l6VnF6SWw4MGEtdjFiVTFVMTBleFJia2RDZnVYY245cXFkV0cxYjRuU19YdVlFblNqeGJuU29ObmpwclJnT2duMjJoT1cxUQ?oc=5",
+   "summary": "Congress clears supersonic flight bill, targets $18 billion aviation market Cryptopolitan",
+   "published": 1797307716,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797312059,
+   "id": "52096268ecc53fc7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0b8feb241ecf805": {
+   "title": "Bank of America Sends a Chilling Warning to Nvidia Stock Investors - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzZBMlhsaWtnUG5kbzVPSzBNZmJabjFJZncweWdSYmdwQlRNdjdJeUVIeDVYS0I0QWF1LXJtR1RSZWNFeHlPQ3dvYTFPZnIyaUo5d1lRQzFLSm95ZTlfcXY1aFRMTUdVTXd3UGtPSFlqZTZvUWhhUno1ZXJPdENHdUEteXprTTZQanp6LWFrcnllV2dsNXYwYWNkRmNfbFVwVFE?oc=5",
+   "summary": "Bank of America Sends a Chilling Warning to Nvidia Stock Investors Yahoo Finance",
+   "published": 1797265581,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797312059,
+   "id": "b0b8feb241ecf805",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
