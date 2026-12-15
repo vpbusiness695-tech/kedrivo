@@ -14,7 +14,12 @@
    "since": 1797320469,
    "until": 1797327669,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     76
+    ]
+   ]
   },
   "SOL-short": {
    "coin": "SOL",
@@ -123,12 +128,10 @@
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
-   "since": 1797235861,
-   "until": 1797243061,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797324660,
+   "until": 1797331860,
+   "status": null,
+   "trades": []
   },
   "XRP-long": {
    "coin": "XRP",
