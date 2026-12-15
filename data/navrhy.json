@@ -24147,37 +24147,37 @@
   "230": {
    "coin": "SOL",
    "direction": "short",
-   "quality": 87,
+   "quality": 83,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 29.8,
-    "RSI": 7.5,
+    "síla sentimentu": 30.6,
+    "RSI": 2.6,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 30",
-   "entry": 55.15,
-   "sl": 55.830071938931894,
-   "tp1": 54.12989209160216,
-   "tp2": 53.789856122136214,
-   "tp": 53.789856122136214,
-   "sl_dist": 0.6800719389318938,
-   "qty": 25.47185285120744,
-   "notional": 1404.7726847440904,
+   "why": "síla sentimentu 31, shoda zpráv a trendu 30",
+   "entry": 54.84,
+   "sl": 55.51382077283392,
+   "tp1": 53.82926884074914,
+   "tp2": 53.49235845433218,
+   "tp": 53.49235845433218,
+   "sl_dist": 0.6738207728339127,
+   "qty": 25.698723022464584,
+   "notional": 1409.3179705519578,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment SOL −0,34 (21 zpráv za 24 h)",
-    "trend: cena 55,13 $ pod 50h průměrem 56,67 $ (−2,71 %)",
-    "RSI 14: 36",
-    "ATR 14 h: 0,4416 $ (0,80 %)",
-    "riziko trhu: 🟡 Střední (42/100)"
+    "sentiment SOL −0,35 (20 zpráv za 24 h)",
+    "trend: cena 54,84 $ pod 50h průměrem 56,60 $ (−3,11 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 0,4492 $ (0,82 %)",
+    "riziko trhu: 🟡 Střední (45/100)"
    ],
-   "reason_short": "„CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefi“; sentiment SOL −0,34 (21 zpráv za 24 h); trend: cena 55,13 $ pod 50h průměrem 56,67 $; RSI 14: 36",
+   "reason_short": "„CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefi“; sentiment SOL −0,35 (20 zpráv za 24 h); trend: cena 54,84 $ pod 50h průměrem 56,60 $; RSI 14: 31",
    "news": [
     {
      "title": "CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefing",
@@ -24194,15 +24194,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 55,83 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,78 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 55,51 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,60 $.",
    "ts": 1797310900,
-   "valid_until": 1797324056,
+   "valid_until": 1797324672,
    "paper": true,
    "trend_ok": true,
-   "sma50": 56.775972,
-   "rsi": 35.07251770796806,
+   "sma50": 56.603046000000006,
+   "rsi": 31.233093584433632,
    "signal_type": "zpravy",
-   "atr": 0.45338129262126253,
+   "atr": 0.4492138485559418,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -24244,7 +24244,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1437.87
+    "notional_after": 1409.32
    },
    "id": "230",
    "status": "novy",
@@ -24252,9 +24252,9 @@
    "messages": [
     3843
    ],
-   "checked_ts": 1797316856,
+   "checked_ts": 1797317472,
    "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>55,49 $</b>\nStop-loss: <b>56,14 $</b> (1,5 × ATR)\nCíl 1: <b>54,51 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>54,19 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 26,47510 SOL ≈ 1 469,10 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhQV3ZXMHM5VDI0bTlzRGRDY2x0VmVRRTRKYTllZEJfc3g3LUlCZVRLcXlfVHg4Q181NTBIWmVCWXhTcXBMdkVPcE9jUmNUcjkzVUxPVWI5bXVuNXQ5VnhwSkVjNnlOal8waWtteHdLV1p6SmtsQmNzVWdfZDF5SVcyNnRUT1hMTE13NXpUOHhENXcxcFI3aXlOTnVRa1ZyVnc?oc=5\">XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato</a> (Google News: solana, −0,72, 2× zdroje)\n📰 <a href=\"https://thedefiant.io/news/hacks/omnipair-halts-new-borrows-after-suspected-v1-exploit\">Omnipair Halts New Borrows After Suspected V1 Exploit</a> (The Defiant, −0,96)\n• sentiment SOL −0,21 (17 zpráv za 24 h)\n• trend: cena 55,49 $ pod 50h průměrem 56,83 $ (−2,36 %)\n• RSI 14: 40\n• ATR 14 h: 0,4339 $ (0,78 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 56,14 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,83 $.\n⏳ Platí do 08:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (SOL short): 5×, úspěšnost 20 %, průměr −0,47R\n🥈 Druhý nejlepší: ADA short se skóre 78\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797312674
+   "updated_ts": 1797317472
   },
   "231": {
    "coin": "ADA",
