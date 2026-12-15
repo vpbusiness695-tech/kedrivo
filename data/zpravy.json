@@ -21,45 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "861dad2e42fee6ec": {
-   "title": "Maxine Waters wins Financial Services chair vote 153-107 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWtoV1Zwd2JYTHV1dW4zdXFLX3F5R1RqeF9qQTNqMW42X2daUmdyQXNDa3pSYkU2eG9DcEJjUGg5d09ORnBXU0pTeTZoZGVzVE9yMzBwTm9QNUxuUXhHMEt6TTJQQ0JHTWozeWVQWUY5MDA1V3VybnZjSEQ4ZllENA?oc=5",
-   "summary": "Maxine Waters wins Financial Services chair vote 153-107 Cryptonews",
-   "published": 1797153509,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797154272,
-   "id": "861dad2e42fee6ec",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "33f5033a54033b3f": {
-   "title": "US futures head lower as markets weigh Fed rate hike and more increases to come - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2k3aldnYXhtNElQOVI3UWx2SUtucWUzcWRIMllTZ0Q0VG1jNDJXX3dDUF9OLXBhcUFkZXUycUYwczU3ZExzQ0NXSlZoQkRYLUowUlp5WmoybFNteWhsNHM3eTViakJFTjZZQktkaTVLa2NjdFF1VnRScTlDdEs4M05TMUpESGM?oc=5",
-   "summary": "US futures head lower as markets weigh Fed rate hike and more increases to come The Jerusalem Post",
-   "published": 1797153619,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797154272,
-   "id": "33f5033a54033b3f",
-   "score": -0.891,
-   "words": [
-    "lower",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "9d03f4b361ab54fe": {
    "title": "Binance ETH reserves jump 34% as deposits outpace FTX-era levels - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVSkhYN3RqY1gyUThtTmRCd1FOcXBQd1kzd3prVjRpc0owaHMxZFUzdzNER3owcWhJdVlqbkwxeEtRTkVLUUJyLUF6dDZ0SlFNN1BLVzktYkoydU45V3dRNmlJQWZWSmlBdC1CcEJnTVhyUQ?oc=5",
@@ -115,25 +76,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "da6de14ad05f88de": {
-   "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUThIMkVHRzcwUXVDY0c5QzhFbzRoRDR6endMZnBiSXY0c19rSWQ2bEkyM1l6MWp0UnFQdXhTb042VVFWMU9aWE1YM0xpUGV2VThsWDVrbDhJQU81WVNVSEd2bkRxeF82MnpzNWR2QTJVMFZTS3NBbDFUcHItdEJ0aF82NV9kYWp5VlZ6WThZcV93TG1seXZpSHBERE42RC1yRWl3YWZTYlJ5N00zUV93WERpUW43MWM?oc=5",
-   "summary": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow FOREX.com",
-   "published": 1797153166,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797154862,
-   "id": "da6de14ad05f88de",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "f3ca81f05b49a36d": {
@@ -324,25 +266,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "bb9248704ef6d600": {
-   "title": "Solana news: What BlackRock's blockchain study measures - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uM1JleHI4RDhYV056M0tKd0N2VXE0cnVEZlhSUkJEOVlpV1htblpQc054ZUN2azAwVzhqM1pyNUFKSEoyRGJ6dHNTMFN3MTBrMWJkOFpOWFRSb1g0cExNdGZsRlVraVIta0d0a2dUTHJuNVAw?oc=5",
-   "summary": "Solana news: What BlackRock's blockchain study measures CryptoTicker.io",
-   "published": 1797153245,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797157261,
-   "id": "bb9248704ef6d600",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b9fb9c33c9c0e538": {
    "title": "Nvidia “Has Its Problems Right Now. Broadcom Does Not,” per Stephanie Link. Is It Time to Switch? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2QtbGJXektUZXczczRDUDRFSzlEX041YzBOQTh6V0dSS3ZZaEtYdi1oTmFSRFhibndKd1Y3ZUVLaUZlM0pWN2pVa2YtRUlRbHFsZkRtM3FwODV0bXpsVklkYXZYd3M2UXpOZmoyRDRZb0NFYm5YajQzbXlReDg2OUp3dEtCakJ0TG56ekxVTWlpS0lRaXQwbzZkV2puSU0?oc=5",
@@ -496,26 +419,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "04bdd9e846ad42ec": {
-   "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYTd1UVZ5eDdFa2otWFZtem9meVFsN250YlZ0WTUyMzhvVHBja1AySHpOWXpXa21FT2h4RjljLU93QnR3cTl5SVFkV1NsNlhFdmtJRnJJejhnZXhNR3NtRzJHbGd6WHJ6cG9TanFtZEhxbUJsRkt1UzBmWFUzSnNFYTQ5NHI3UjR2TTJ5RkVTQVZPU0NhZllNR1VVNUR6T0JMYkHSAa4BQVVfeXFMTld0SWNKX1JQTHktNWFWYzRVVzc4MUk2NVVZRjktN3RwZFRadm5oU0ZGR2ZDQ2V4Y09kNXp2NldUZ3lZaFBVUDYxQ0ZGdENiTHk3QmZCRGhEd3FVRUhGNkZsSFhpTUdSWl9BM3lFR0lLMGZnZ0xCOFAzN0NrYkU0MWdFTVZaODhUQ3lvNkh6cW0yX2ZVcXdSdGRKQzhZYWtPc1liQ2lJUU5HbER0THRB?oc=5",
-   "summary": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out FOREX.com",
-   "published": 1797153436,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797158458,
-   "id": "04bdd9e846ad42ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "ba8b2b01d76ffeb8": {
    "title": "Fed Gov. Christopher Waller Questions DeFi’s Intermediary-Free Promise - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMUlnOUFtT2xzbDJJSHF5aENMLXU1cWhOQlFFdkRma0pXQWhubDBSX1Fmem5yLXJkWFBCZUJRTlpmU08tNk15VXM0bjJVTTdPZ2JvNmt4V0swTEk?oc=5",
@@ -542,23 +445,6 @@
    "kind": "trhy",
    "first_seen": 1797158458,
    "id": "5e080bc68ec912c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd433bfb679f37c5": {
-   "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzNlWHF4aWhjbkZGX09SclUzRVV1QnV0RGtHV3pwNEtsRTBUT3F4TzVRRzNkbGNrS3VfeERRWnRwNUM3VlVCVnduWGs2eV9ueWdpSTRUU1AxZE1wTEpQZkpRbHFTQ1FvbVNQNEZ4b2tOOWpPMFZxX2JGTHVxSmcwd0N0YWZJMW9XWG1lazRFaFBKeEloR0dQR2kydjNjWERvN3Q4Zm5WU2llQ3dKSmY5dFpsQmk3Zk0?oc=5",
-   "summary": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It TIKR.com",
-   "published": 1797153075,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797158458,
-   "id": "cd433bfb679f37c5",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -3336,25 +3222,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1825507bf15b56cd": {
-   "title": "CoinShares: stablecoins moved $33 trillion in 2025 and issuers kept the reserve interest - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WTkpvZ1VvT1RWU3RtTHNhcm9tN1dmVzFCX0VuME93TWItcF82X1ZlWDRWMlFzdWMxUFFpZUw2dmdsMTFhNDNPY1hMeXhoVHJLV3pIUC1sYWRDTUFMSTZ1c2o4NzZORlBjLTJaYUF3MG9ZcHdqRHVMYQ?oc=5",
-   "summary": "CoinShares: stablecoins moved $33 trillion in 2025 and issuers kept the reserve interest Cryptonews",
-   "published": 1797153495,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797171048,
-   "id": "1825507bf15b56cd",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -16556,26 +16423,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "79649d34ee598d6a": {
-   "title": "US futures head lower as markets weigh Fed rate hike and more increases to come - The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYTVHN09DalUwUFY1SEtxOTQ1M1haWUVXM0ZEOFhSMGs2N25jcHVCTzVuaTZONnRpV0VscmtHRXExT3JzU29aaEJlSnV1RW9SRGo1YU96T0Ruci1VLU11MmlUcWlMNS1PT0diQTBQa1JDUnBHeTVYcFA2U3VhaVlBSTByX1VtX2QxRjJCbWd4TXAzc1gyMnFzQmVxdk9vbzBPS1pxZDVJRHhYNTdIei01bEtuZWlmRHJRUkJnb28zQTNlUnFhSkxwdHRORFBuUQ?oc=5",
-   "summary": "US futures head lower as markets weigh Fed rate hike and more increases to come The Jerusalem Post",
-   "published": 1797153619,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797216066,
-   "id": "79649d34ee598d6a",
-   "score": -0.891,
-   "words": [
-    "lower",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "bb053e5246cdaa8a": {
    "title": "VALUE: After Hours: Bitcoin vs. Gold: Which Would You Hold for 20 Years? - The Acquirer's Multiple",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT280eGNMWnRFa3h0aTFOQnp2NGp5V3JXLTlmdjJjY0N1aDNYNlE0NklHbGIzTXJuamVSeUgzMzhFdXNwR1lqUE9nXzd1eUd1QXlNLWp5ZkZCMmRzeXc3bzJxZmZvNXNmTnV4RkJYUjNiT1M3cm5mV0ZRWHEyMW53X3NxcG0?oc=5",
@@ -29152,7 +28999,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "71db1f0917fcbccd": {
    "title": "Pump Fun App Referral Code \"CUT100\" – How to Connect Your Wallet and Exchange Crypto Tokens - Steady",
@@ -31925,7 +31772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1ecfe433b4ac1422": {
    "title": "Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin - 24/7 Wall St.",
@@ -55051,7 +54898,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7b6863860fd27485": {
    "title": "Coalition of 24 US states sue to block CFTC’s new prediction market rule",
@@ -55164,7 +55011,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3f0f74110c7c1ecb": {
    "title": "Sakana AI Open-Sources Sakana Code’s Core and CLI",
@@ -60392,7 +60239,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "b56d4edd78beb8f4": {
    "title": "Cryptocurrencies Price Prediction: Bitcoin, Ripple & Stellar – Asian Wrap 15 December - FXStreet",
@@ -61901,7 +61748,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "2918bff51d99d269": {
    "title": "GTFS on Solana: What the $GTFS Token Is and How to Check It - TechBullion",
@@ -62099,7 +61946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "7c8a71f7371114c6": {
    "title": "Solana Developers Successfully Test Quantum-Resistant Prototype Capable of Processing 18,000 Transactions Per Second - FinanceFeeds",
@@ -62596,6 +62443,352 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da2ddf6981a39db6": {
+   "title": "The next generation of crypto speculators may no longer need altcoins",
+   "link": "https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/",
+   "summary": "Among young adults in a matched Fed sample, 34 began reporting crypto investment in 2025 and 34 stopped. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797325852,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "da2ddf6981a39db6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09bfdeb2e8fb8727": {
+   "title": "Bitcoin fell below $44,000 — losses since December have exceeded 20% - Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUc4bDlSNjR4ZWo4TXZHZy15WlhfMHlIVlo3Y2J1aTg5ejdoV3BpemhnZFRsWEVEcWpzOEZpMVdGcDBPRWRiTGdmcnU2VFJ1RTAzRlZjNWhDR1JEanZacTFuNlF2TGZxU2plYndVM05iUHJvaURwWjVjREVrVkxRT1lJdTV4SmJKMXBPZHBUNmh1YzV5dFJuWjV3cF9KZ1VY0gGfAUFVX3lxTE5CeGVnUXVoRU1SblR3R0JhRmEwaVJvQU52NXlidS1oeHZQbE5tQkd0R3Y2bEh6S21nT0Z2OUpObDRtZHBrRHYwdU5KbGlTellkS3NGcURlZ1hPLXJwY3h2czA2Vzlla21fekxjTXhFeXVSclQwZGRoU1hzY21ubTIwelFVZW5GcUdmbkVBXzhqbi16SzRYaGFTUjA5WWN4RQ?oc=5",
+   "summary": "Bitcoin fell below $44,000 — losses since December have exceeded 20% Українські Національні Новини (УНН)",
+   "published": 1797325725,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "09bfdeb2e8fb8727",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "300275a642ef22e7": {
+   "title": "Volatility Shares launches six leveraged ETFs, debuts Bitcoin and Ether funds - Structured Retail Products",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjUwb0xlNGl6TVZVRTVSV0FENW1WOXlpbEpvQUFiWm5BaEhmZEZrMjhLTThhbWdHZk9md3JaUDdyS1hYeG0tNEFFalZZbW4wLUx1cm9lYURxdGRNMDRHWVZpM2szamNQNG1aMEZnU2dtejNPd2V3cmltOXM2SkJrb25HUjRHQzdUQ2tqazRMWlBBRWZMTnVlSzl0WkhlRXlIeTl1dkZDbHgzYV9MRWpPVWFxODJmdGhuSmhGTzBGWnoyQ2Z2RG10dkVqOWw?oc=5",
+   "summary": "Volatility Shares launches six leveraged ETFs, debuts Bitcoin and Ether funds Structured Retail Products",
+   "published": 1797321690,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "300275a642ef22e7",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb1d2a4215e09e97": {
+   "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXdHQkR1QV9uaXR6SjM3SnF6NEtmaGdGcEZKR21VeGc3UF8xWld5emNmd2VKczMyVFpwTl9pLTNGR1VHOW1vREVDWmtfTUxoNGRMWW01eW1QNWk5eU8yZjE5amdpTjc5Sm55Slh0NV8wZlMxeEtBdjZIa0k4QTViUzczSkxuNy00LUdPdl9UdFFxY01KNklTcGlrRFdDTjBjT1hKR3NYdzlHREpFWWdJc0d4SlR2dFpsajVsRF9n?oc=5",
+   "summary": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets Investing.com",
+   "published": 1797325525,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "bb1d2a4215e09e97",
+   "score": 0.149,
+   "words": [
+    "drops",
+    "jump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0a592491046b038": {
+   "title": "2027: Bitcoin’s Road to Recovery - Bitfinex",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1taGlXcnpvRm9IT0xRTnlzaW1fMzg2cUY5OEdhWGxwbmFvZXE0dEJyV090djB3OEtkR2RuQUxESDJJQ3JPcWEwejlTS01BZk93by1yQlVkWkp1V2o0eUNnV0xKV2txRFRpZlNIMjFYeTFFTDJwRGhGUDU2V0U?oc=5",
+   "summary": "2027: Bitcoin’s Road to Recovery Bitfinex",
+   "published": 1797267700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "c0a592491046b038",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58a04712d2652826": {
+   "title": "Ethereum Binance 30-Day Outflows Stabilize at Their All-Time Low - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnk0U3lUbmNsM0otNmVFREdmSTVsbUVYaERuVzFVdTQzNW9aa3k1bnZCSmtFSEZJcE9VZ2JrejJ4WXZxZTdHSWNOUjNhMTZ6WjZVYVRBMWVMUmxlVmlOVXZMNjM5SV9PNlY1bTFTeTBRNFVMcVdfekpyY3R0LTBtcFQzekZydXNSTTBZR3lhMGVxSEdIYXRrdFdOSnNUSTVyUzdrZW9kN3NOa1N2azVNVXQ1dFZBS2JMMDFfcU1meDFwWW5QcG96TldJOXU?oc=5",
+   "summary": "Ethereum Binance 30-Day Outflows Stabilize at Their All-Time Low CryptoQuant",
+   "published": 1797321948,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "58a04712d2652826",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fc40988f231c00c": {
+   "title": "Ethereum Unstaking Queue Swells to 1.51 Million ETH, Up 40-Fold in 11 Days… Withdrawal Wait Reaches 27 Days - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nc08waEIwYlM0NFpJVXJqWjdqWVNVQ3NSdm4tSHRMeTdYYnZTQTZJaG82b1RleXdGN1QxdXJXT1F6aXRiR0VLaHlzZVlyZGFpNjRSZlZuaWpvUmoxLUc4ZFFPbnF4c19fdjF0dlVNNkhuMTdId2c?oc=5",
+   "summary": "Ethereum Unstaking Queue Swells to 1.51 Million ETH, Up 40-Fold in 11 Days… Withdrawal Wait Reaches 27 Days BigGo Finance",
+   "published": 1797324900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "4fc40988f231c00c",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db09b0caaad389d4": {
+   "title": "1 ETH to NOAH - Ethereum to NOAH AI Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WdC0yTlNfZEd6XzN1NGtxNFpMQnFQMGl0c1Z4THpPeG1hajRjNkNJaEFnWWNxdi1ZTWsxaGo0YWZnWUpiaGFTbWE1bmZDTXVWbUJWbmtIdWczN0N1Yzlj?oc=5",
+   "summary": "1 ETH to NOAH - Ethereum to NOAH AI Live Exchange Rate Bleap",
+   "published": 1797317591,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "db09b0caaad389d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "dcc49e82465c2a77": {
+   "title": "Pump Fun App Referral Code \"FLAT100\" – How to Buy, Sell, and Swap… - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2RPQW1GRTFjaklLSWltZVdKcnVrNGtTdVN1R1VXYkZlTDU5akR5blZFRWFFLVlSWF9tYTA0NUU3TDJvYkJTV0FSdzRvOXJSMlBYcVkzbkU3ekRRZTl0MVBvNUN3VHZKT0M3a05LQWFFeWZ0Nmd5aklYNGNiSWxMd0lvREdZQzhwQzJTU2lPVy1iclFTWlF1X08tOFhZTHhCczduZw?oc=5",
+   "summary": "Pump Fun App Referral Code \"FLAT100\" – How to Buy, Sell, and Swap… Steady",
+   "published": 1797323202,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "dcc49e82465c2a77",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7ee961cf3ce5f426": {
+   "title": "Solana’s Post-Quantum Signatures Achieve 18,000 TPS - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YUkVObTZFU0JSN21PNmhuSlkxZG1tUDJzcFBjdWpxOEVJWnpJMDNZVnd6cjFFUm5aTkZZOGtvTTZ6QUVwMDNjS3FNbWo3MklXUXZpa2ZlSVZSU0pVN2prQlpsaEJlSUdOY2xJa0ZkSi1Cb1Y4clMxeGQyUmhOZw?oc=5",
+   "summary": "Solana’s Post-Quantum Signatures Achieve 18,000 TPS ForkLog",
+   "published": 1797325500,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "7ee961cf3ce5f426",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21b052174e430d86": {
+   "title": "New Security Crisis Hits Solana Ecosystem as Lavarage’s SOL and USDC Pools Are Drained - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41VmhwQjJCVkg1Y3NESUp3TW5SUER5eW16NkxaWG0tSFItRl81N2RNZmFkUnpXdzN6WXFySEkydnQwRTJkOXdyQTBUd3QtSU5MODdXaDBlQU9ieWhyMy1salI3aHhVUzVYZjBDV1cxcXd5d3dkZ3FXOA?oc=5",
+   "summary": "New Security Crisis Hits Solana Ecosystem as Lavarage’s SOL and USDC Pools Are Drained Kriptofoni",
+   "published": 1797320040,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "21b052174e430d86",
+   "score": -0.929,
+   "words": [
+    "drained"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "140f2713269ae0d2": {
+   "title": "1 PQC to XRP - Post-Quantum Cat to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPTGhFTlFIN0t3T2Vhb2dmYXZsay1MNmtnbm0wSlMxM1RrZTI3SjFzYl9uU0ZVeGd1ZVd2Z2JzMjI5dVEtbGoxUDI5Vm5DNW1MNmdIZld4cDZjeFhQX2tUeC1PSHV2YkE4U1c2UElfOA?oc=5",
+   "summary": "1 PQC to XRP - Post-Quantum Cat to Ripple Live Exchange Rate Bleap",
+   "published": 1797318445,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "140f2713269ae0d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "652050e5fdd897b9": {
+   "title": "Arthur Hayes Santa Baby Essay: 4 Altcoins to Watch - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUF6VzR6ZDk2THRha0xleFMzTjhfN21peUhjTG12ZXBkY1ZqaWxZazhXTzJ3dUZrdG94am9oc3JNRjlBSHRESXRhS09pMGcyODIyeEZ0UE5lQ2UtekZuM1BISV9xM0JKZzI3X0FHWnpuS3JwOTE2M1hZZXVfUmlILWhWcUZQZnBhdUZ2QkFoaHRfYWtq?oc=5",
+   "summary": "Arthur Hayes Santa Baby Essay: 4 Altcoins to Watch CoinGabbar",
+   "published": 1797325860,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "652050e5fdd897b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "177301decbf06c87": {
+   "title": "Bitmine ETH Holdings Hit 6.11M as 5% Supply Cap Nears - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkFWZTVGdDE5MHRMaXozaGtGN2p6LVVsVkF6bHpIdlJoYl8xa2lpek5JdmhIRXFtTWNlcVhzRmRNZi1KckpmdmY2OGVJaHNROHh6MHhaSUlHaGJIR2lWR0ZZUG13aFR2U015WGF6THhUTG1nLXBQdktBYVNLRkgxbXZaNG9STHlyNm1CUnUxNA?oc=5",
+   "summary": "Bitmine ETH Holdings Hit 6.11M as 5% Supply Cap Nears CoinGabbar",
+   "published": 1797325800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "177301decbf06c87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f625095347e634a": {
+   "title": "Critical Bitcoin and Altcoin Security Study Reveals More Than 410,000 Private Keys - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0NnRnNpcmNoWDNlWUpfRjN4MGNmNS0xQmxmcTBvQ3E0OTJOT1E4cTdIdlp1UTBzZng1WDVRQ3dicFBrOXlfVVZvQktIMnJQSzRtSFB5eTZjMWxVa0dkMmNvTGYtVEgwdFRKWWUxeVRBSkVtZEN4SDg0ZWJvTmNyQlRPM3QxQ21UTDZXREJUOXZBelpVQ2ZsSmJ3Yw?oc=5",
+   "summary": "Critical Bitcoin and Altcoin Security Study Reveals More Than 410,000 Private Keys Kriptofoni",
+   "published": 1797324000,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797326454,
+   "id": "1f625095347e634a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6196082428dc3304": {
+   "title": "Mortgage rates today, Dec. 15, 2026: Rates show little movement - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uYTU2MzFVbEJMME5tT1JSYzV3Z1AwNV94UzBlQ2x3ZlVuNmdjcmNuYWJ1bkN1UUh0UTludEN4eUFDWDlvalMyVTZGNm1WbHA4MVJ2S2lDNWNCN29Yemoyc0pYS3pJYzg1YmI5SzBRTQ?oc=5",
+   "summary": "Mortgage rates today, Dec. 15, 2026: Rates show little movement Fortune",
+   "published": 1797321660,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797326454,
+   "id": "6196082428dc3304",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48c50374f2939cd5": {
+   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1dNdEdQbGJEWC1Vc2FvZi1YYzhJRE1MU19QZEU3RkdvZERCZndodnpRVWlERy1GeWVYQ2ctaEFWdHZIRHNJZXFFR2duVEhyTElTekpTR0dELVlONmRpV0NjUUdkand5UjJabjh3MTk3NWppREk0d0xsV3JTTVNheWczSEpXVGRYcW4wUFRGaEY0VlFvX2lrZ0hoQTlMY1ljNkdBUUM2UXBmbk9HNklZ?oc=5",
+   "summary": "Dollar at one-year high; pressure ahead from central bank rate moves Kitco",
+   "published": 1797302800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797326454,
+   "id": "48c50374f2939cd5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "812353db8410400c": {
+   "title": "USD/CAD Price Forecast: Trades firmly near 21-month high of 1.4450 - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTW1qZlBOS21XMGxaTTBnVExqMjNkNFdrNFlvSXlVZWFkcm8xUjdKVWpweFVVdWVYbDV6cUMyY1hXUm54RF93OFhacmdoU2pxSGpPUDFqVXBQQW9lOHdwU2pPRE85T2pGdTc0X2I2WWowVVdxN245UFphYXRnQkFRMk1lQXRIa3NlRGEzMkZ4LWFXVzBPUEl1NzBsWGZUbVA4eXZLZnVCbXZubFk?oc=5",
+   "summary": "USD/CAD Price Forecast: Trades firmly near 21-month high of 1.4450 FXStreet",
+   "published": 1797324977,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797326454,
+   "id": "812353db8410400c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
