@@ -60164,7 +60164,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "a34fdad97904848f": {
    "title": "1 XRP to UGR - Ripple to UNITED GOLD RESERVE Live Exchange Rate - Bleap",
@@ -62773,7 +62773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "2cf55dc25a58f1ed": {
    "title": "1 METANOIA to XRP - Metanoia to Ripple Live Exchange Rate - Bleap",
@@ -62828,6 +62828,131 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "1bd3ec42b1a3c3e2": {
+   "title": "1 ACR to XRP - ACR🔥 to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZXFBdVI5S3FUcnNZQnNtMGh2RWRzT2Y0RzNrWDJ4SFRzYXJmcXkyRGxoY3A3eGJXaVZqVWpxN3FsXy1uRUpfNXVoUUNzemFQQTVPV0gxb1ZSTFpwekVwQ0lUd2tjNnRPRWN6Qw?oc=5",
+   "summary": "1 ACR to XRP - ACR🔥 to Ripple Live Exchange Rate Bleap",
+   "published": 1797297714,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797303067,
+   "id": "1bd3ec42b1a3c3e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "3b23bc4498bfe69e": {
+   "title": "100 XRP to POL - Ripple to Polygon Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZ014dWktV1ZBdGVSZ2tiQ2xFUmpVRFpuNG5uVlFNM19QejNKdUtQWDQ2am82NnhJR3ljNVh2dnpveHE3dTZNUFJOdHJFRS1JY3FwZTM5a3NTVTRsb2laYlU1MVBIeUpC?oc=5",
+   "summary": "100 XRP to POL - Ripple to Polygon Live Exchange Rate Bleap",
+   "published": 1797298202,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797303067,
+   "id": "3b23bc4498bfe69e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "35fde98b0e6bae35": {
+   "title": "GENIUS Act: Ripple, Circle and Paxos Face Five-Week Stablecoin Licensing Deadline - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHNORDZWeUdmQmpiVDM4eXZpNy1CSWM5d1lnWGFwZmNKUWE5cjNmOHRZd1FtR1RLNUtDUmhOdHRqTUhERFMxY2JRbjRnN3U5OEg1YXlhOXQ2bTF0M1pQSk9QcGtTVS1KMWNIU3Z0NGJtWmF6YVBDeHFTRTQ0c1pKdTd5andDRmdxVzBobWtPbFFKaTk1Y2p1d1RPLXV3bmJxM3R4OWVuQlhwMkk?oc=5",
+   "summary": "GENIUS Act: Ripple, Circle and Paxos Face Five-Week Stablecoin Licensing Deadline Coinpaper",
+   "published": 1797289874,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797303067,
+   "id": "35fde98b0e6bae35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04ca35c6651719e5": {
+   "title": "Digital Assets News – Crypto, Stablecoins & Tokenisation - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zRVRYQUlQWlRhZi1CQ0pWallTbHhXalp1eEpVYVJ0RnU5dDgwbVVrS1R0YWthaXM0N1hhc3RpTEstNFljZUZPSQ?oc=5",
+   "summary": "Digital Assets News – Crypto, Stablecoins & Tokenisation FF News",
+   "published": 1797299201,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797303067,
+   "id": "04ca35c6651719e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e40b8a1995da2f4": {
+   "title": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Anoth - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdXN1dWlicDZGSEJIVG5kRkpOZ1FPSDh4Y09VaGd4VzVrTGdaZF9lZVlwVEhZaUU2ZFJnakNSNGZrMGlseHM1ZUZtZmt1TmZrTm95NDhBNVNLSjFwNFlkWjBaWUlUVlpYTHFtN3BWeDZ6dXMyNWtSWVBEYmswQ1F3SUIzYUthZFUtMnBPTFVEcThMMmtTNG5uOEFyU29ET3VncHQtQWs5LVRlcG5Zb01CN3lZR3pCcHM?oc=5",
+   "summary": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Anoth Benzinga",
+   "published": 1797302451,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797303067,
+   "id": "9e40b8a1995da2f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f935ee1d12111c06": {
+   "title": "Gold muted as rate-hike bets weigh; US inflation report in focus - bfsi.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmZweUtrWFlBUDU4UzExQjZqcWNNbFFlVGtOZTczU24tTFJuN3EtTkpjNU5yQTcyTTRXTWhQTGt0Nk1NM29TUmtjbE5RWlJBUGx4ZnZOMzQxdHdIUDVqWlZXQl85aWVQc0UxM1pVR2NKSW5JT2R6bFZwa0Vwd2RkazJfV1FSU29LYVdoaHBUemJmbVU1eUhWV2lnREpYYl9SazlleFVrT0dhTDZrMl9MU0V0UGN4MXhQb3JydnRDRjdXQdIBxwFBVV95cUxPQnNKaGRtX1JLemlvSmRHZTFzRGg0cEtWdHdfaUU5S3lIbFU3WnlxVzBzZk50c0tWYVdoZGpTSXFWd0x3WkZ3V2Q1QzhRZ3MxaFZES0U4RmYtT1RJSHEzUWhuVEEyUnBTX3Q3TlQtcm5wMDF6YjRxbHp4dWo0djIyVmhqS05UalBTcDQxdjVwYWJUTFJkY01UWWhMUm1wYXROc1p1Y1NUWW1iRS1BZnFQS0FLZ2hzWl9pUV9JcDNReU90YUlNWTU0?oc=5",
+   "summary": "Gold muted as rate-hike bets weigh; US inflation report in focus bfsi.economictimes.indiatimes.com",
+   "published": 1797302699,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797303067,
+   "id": "f935ee1d12111c06",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad676ffb0d374896": {
+   "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Omaha World-Herald",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQjU1MU10bVNRYVhFd2N5Qkx6dzlBcVgxM3I0YlZzSXJPZ1RhRERGbFdtZi1tNEN1dmpxeGp4di1QUms5MlFnU2F4YlFEa2FHQTdlN3VvMkNjcGExX2RaMEFvdktBNXQ2blVZZjBKVkNRanFhbjhzOW0zN3U1RWNRekVxRVZKTFB2S1E?oc=5",
+   "summary": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune Omaha World-Herald",
+   "published": 1797259500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797303067,
+   "id": "ad676ffb0d374896",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }

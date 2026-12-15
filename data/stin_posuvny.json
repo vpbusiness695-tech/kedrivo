@@ -16,15 +16,15 @@
    "risk_usd": 20.62,
    "notional": 1536.35,
    "entry_ts": 1797291548,
-   "checked": 1797302463,
+   "checked": 1797303067,
    "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.57,
-   "last_price": 45437.9,
+   "unrealized": 7.01,
+   "last_price": 45424.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.31,
    "notional": 914.53,
    "entry_ts": 1797300658,
-   "checked": 1797302463,
+   "checked": 1797303067,
    "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,26 (29 zpráv za 24 h); trend: cena 0,7498 $ pod 50h průměrem 0,7710 $; RSI 14: 35",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.17,
-   "last_price": 0.7491,
+   "unrealized": -1.05,
+   "last_price": 0.7501,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -9309,14 +9309,14 @@
   ],
   [
    1797301264,
-   2118.05
+   2117.27
   ]
  ],
  "next_id": 131,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797302463,
-  2118.05
+  1797303067,
+  2117.27
  ]
 }
