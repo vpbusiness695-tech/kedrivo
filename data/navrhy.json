@@ -1,5 +1,5 @@
 {
- "next_id": 235,
+ "next_id": 238,
  "items": {
   "19": {
    "coin": "LTC",
@@ -24147,16 +24147,16 @@
   "230": {
    "coin": "SOL",
    "direction": "short",
-   "quality": 91,
+   "quality": 90,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 30.6,
+    "síla sentimentu": 30.4,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 31, shoda zpráv a trendu 30",
+   "why": "síla sentimentu 30, shoda zpráv a trendu 30",
    "entry": 55.15,
    "sl": 55.81211928906006,
    "tp1": 54.156821066409904,
@@ -24171,13 +24171,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment SOL −0,35 (20 zpráv za 24 h)",
+    "sentiment SOL −0,35 (19 zpráv za 24 h)",
     "trend: cena 55,19 $ pod 50h průměrem 56,54 $ (−2,40 %)",
     "RSI 14: 40",
     "ATR 14 h: 0,4677 $ (0,85 %)",
-    "riziko trhu: 🟡 Střední (41/100)"
+    "riziko trhu: 🟡 Střední (44/100)"
    ],
-   "reason_short": "„CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefi“; sentiment SOL −0,35 (20 zpráv za 24 h); trend: cena 55,19 $ pod 50h průměrem 56,54 $; RSI 14: 40",
+   "reason_short": "„CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefi“; sentiment SOL −0,35 (19 zpráv za 24 h); trend: cena 55,19 $ pod 50h průměrem 56,54 $; RSI 14: 40",
    "news": [
     {
      "title": "CertiK reports $155K loss in OmniPair V1 exploit affecting 27 Solana pools - Crypto Briefing",
@@ -24196,7 +24196,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 55,81 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,61 $.",
    "ts": 1797310900,
-   "valid_until": 1797327079,
+   "valid_until": 1797327669,
    "paper": true,
    "trend_ok": true,
    "sma50": 56.609246000000006,
@@ -24252,7 +24252,7 @@
    "messages": [
     3843
    ],
-   "checked_ts": 1797319879,
+   "checked_ts": 1797320469,
    "text": "🎯 <b>Nový návrh: SOL SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>55,49 $</b>\nStop-loss: <b>56,14 $</b> (1,5 × ATR)\nCíl 1: <b>54,51 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>54,19 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 26,47510 SOL ≈ 1 469,10 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkhQV3ZXMHM5VDI0bTlzRGRDY2x0VmVRRTRKYTllZEJfc3g3LUlCZVRLcXlfVHg4Q181NTBIWmVCWXhTcXBMdkVPcE9jUmNUcjkzVUxPVWI5bXVuNXQ5VnhwSkVjNnlOal8waWtteHdLV1p6SmtsQmNzVWdfZDF5SVcyNnRUT1hMTE13NXpUOHhENXcxcFI3aXlOTnVRa1ZyVnc?oc=5\">XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato</a> (Google News: solana, −0,72, 2× zdroje)\n📰 <a href=\"https://thedefiant.io/news/hacks/omnipair-halts-new-borrows-after-suspected-v1-exploit\">Omnipair Halts New Borrows After Suspected V1 Exploit</a> (The Defiant, −0,96)\n• sentiment SOL −0,21 (17 zpráv za 24 h)\n• trend: cena 55,49 $ pod 50h průměrem 56,83 $ (−2,36 %)\n• RSI 14: 40\n• ATR 14 h: 0,4339 $ (0,78 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 56,14 $ nebo se hodinová svíčka uzavře nad 50h průměrem 56,83 $.\n⏳ Platí do 08:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (SOL short): 5×, úspěšnost 20 %, průměr −0,47R\n🥈 Druhý nejlepší: ADA short se skóre 78\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1797318664
   },
@@ -24486,11 +24486,11 @@
   "233": {
    "coin": "ADA",
    "direction": "short",
-   "quality": 92,
+   "quality": 90,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 35.0,
-    "RSI": 6.5,
+    "RSI": 5.3,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
@@ -24511,12 +24511,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment ADA −0,58 (10 zpráv za 24 h)",
-    "trend: cena 0,1175 $ pod 50h průměrem 0,1208 $ (−2,79 %)",
-    "RSI 14: 35",
+    "trend: cena 0,1174 $ pod 50h průměrem 0,1208 $ (−2,85 %)",
+    "RSI 14: 34",
     "ATR 14 h: 0,0008 $ (0,66 %)",
-    "riziko trhu: 🟡 Střední (41/100)"
+    "riziko trhu: 🟡 Střední (44/100)"
    ],
-   "reason_short": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,58 (10 zpráv za 24 h); trend: cena 0,1175 $ pod 50h průměrem 0,1208 $; RSI 14: 35",
+   "reason_short": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,58 (10 zpráv za 24 h); trend: cena 0,1174 $ pod 50h průměrem 0,1208 $; RSI 14: 34",
    "news": [
     {
      "title": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni",
@@ -24535,7 +24535,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1184 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1210 $.",
    "ts": 1797318664,
-   "valid_until": 1797327079,
+   "valid_until": 1797327669,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.12100004,
@@ -24583,7 +24583,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1703.5
+    "notional_after": 1702.59
    },
    "id": "233",
    "status": "novy",
@@ -24591,43 +24591,43 @@
    "messages": [
     3873
    ],
-   "checked_ts": 1797319879,
+   "checked_ts": 1797320469,
    "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>92</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>0,1176 $</b>\nStop-loss: <b>0,1187 $</b> (1,5 × ATR)\nCíl 1: <b>0,1159 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1153 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 14 619,70457 ADA ≈ 1 719,15 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9JRlRDWDNIWUlKQnYwdHVfYTdsMnE5eTVZQTJCcGxLbFU2ZVFGbHBOWHpmU1J4RThTbGpkR1NpdHRVNHgydGFUc1dWdzEybDNPaFhUZVE3Wm5fbmkzUXRCS09qcjVYMzk4SV9iUUptdGN6QQ?oc=5\">Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni</a> (Google News: cardano, −0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5\">Will Ripple, Cardano, and Solana extend their crash? - FXStreet</a> (Google News: solana, −0,93)\n• sentiment ADA −0,53 (9 zpráv za 24 h)\n• trend: cena 0,1176 $ pod 50h průměrem 0,1210 $ (−2,82 %)\n• RSI 14: 36\n• ATR 14 h: 0,0008 $ (0,65 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1187 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1210 $.\n⏳ Platí do 10:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 50×, úspěšnost 48 %, průměr +0,15R\n🥈 Druhý nejlepší: SOL short se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "234": {
    "coin": "AVAX",
    "direction": "short",
-   "quality": 62,
+   "quality": 66,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 7.0,
-    "RSI": 5.5,
+    "síla sentimentu": 14.0,
+    "RSI": 2.5,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, volatilita 10",
-   "entry": 5.49,
-   "sl": 5.546955303132632,
-   "tp1": 5.404567045301052,
-   "tp2": 5.376089393734736,
-   "tp": 5.376089393734736,
+   "why": "shoda zpráv a trendu 30, síla sentimentu 14",
+   "entry": 5.47,
+   "sl": 5.526955303132632,
+   "tp1": 5.3845670453010515,
+   "tp2": 5.356089393734735,
+   "tp": 5.356089393734735,
    "sl_dist": 0.05695530313263236,
-   "qty": 149.20493436873517,
-   "notional": 819.1350896843561,
+   "qty": 149.2695520517214,
+   "notional": 816.5044497229161,
    "risk_usd": 9.65075,
    "profit_tp1": 7.2380625,
    "profit_full": 16.8888125,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment AVAX −0,87 (1 zpráv za 24 h)",
-    "trend: cena 5,480 $ pod 50h průměrem 5,637 $ (−2,79 %)",
-    "RSI 14: 34",
+    "sentiment AVAX −0,74 (2 zpráv za 24 h)",
+    "trend: cena 5,470 $ pod 50h průměrem 5,637 $ (−2,96 %)",
+    "RSI 14: 31",
     "ATR 14 h: 0,0380 $ (0,69 %)",
-    "riziko trhu: 🟡 Střední (41/100)"
+    "riziko trhu: 🟡 Střední (44/100)"
    ],
-   "reason_short": "„Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - K“; sentiment AVAX −0,87 (1 zpráv za 24 h); trend: cena 5,480 $ pod 50h průměrem 5,637 $; RSI 14: 34",
+   "reason_short": "„Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - K“; sentiment AVAX −0,74 (2 zpráv za 24 h); trend: cena 5,470 $ pod 50h průměrem 5,637 $; RSI 14: 31",
    "news": [
     {
      "title": "Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - Kriptofoni",
@@ -24635,15 +24635,22 @@
      "source": "Google News: avalanche",
      "score": -0.874,
      "count": 1
+    },
+    {
+     "title": "Avalanche (AVAX) Price Prediction: $5.48 tests $5.35 support as bearish structure holds - blockchain.news",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlVKZmFZdC1JM1U2WTdYcTRsOGdxRE5wajU4QXhLNUc4cjU0eXJNRFY4enFucVVSY1BBYUs2eXhTWVYzczMtZ0hhQUJzS2RYSGZIUENJOGU5U0pxeXMwRnJrUjB5UUJFMFh2a1FvUHYtTTE5bXI2ZmpscjJzWFgtQ21UVGVucU15LVE2VllIZzNlN21kTGFZ?oc=5",
+     "source": "Google News: avalanche",
+     "score": -0.716,
+     "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,547 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,637 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,527 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,637 $.",
    "ts": 1797319260,
-   "valid_until": 1797327079,
+   "valid_until": 1797327669,
    "paper": true,
    "trend_ok": true,
-   "sma50": 5.6373284,
-   "rsi": 36.40114312273819,
+   "sma50": 5.6369284,
+   "rsi": 31.1473939127101,
    "signal_type": "zpravy",
    "atr": 0.03797020208842158,
    "base_risk_usd": 19.3015,
@@ -24687,7 +24694,7 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 817.82
+    "notional_after": 816.5
    },
    "id": "234",
    "status": "novy",
@@ -24695,8 +24702,336 @@
    "messages": [
     3876
    ],
-   "checked_ts": 1797319879,
-   "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>62</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, volatilita 10\n\nVstup: <b>5,480 $</b>\nStop-loss: <b>5,537 $</b> (1,5 × ATR)\nCíl 1: <b>5,395 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,366 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 15/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 149,23724 AVAX ≈ 817,82 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUGowenEtc1NRRi15TGJScXRvNGtRMWd5ak83VHZrRjJEMWloUVMwX0ZjMDNVZ3V5aG5Gei0tZll0NXNLVFhmY05zR3VYRXJRSEwtU2l3Q0ltczJuVHBLUkRPaDRJX1d6Z1htS0NlOVNRR085MkliajMyaVhhMzdHNGk2cHk2VkxlTjhz?oc=5\">Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - Kriptofoni</a> (Google News: avalanche, −0,87)\n• sentiment AVAX −0,87 (1 zpráv za 24 h)\n• trend: cena 5,480 $ pod 50h průměrem 5,637 $ (−2,79 %)\n• RSI 14: 34\n• ATR 14 h: 0,0380 $ (0,69 %)\n• riziko trhu: 🟡 Střední (41/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,537 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,637 $.\n⏳ Platí do 10:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 50×, úspěšnost 48 %, průměr +0,15R\n🥈 Druhý nejlepší: ADA short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1797320469,
+   "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>62</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, volatilita 10\n\nVstup: <b>5,480 $</b>\nStop-loss: <b>5,537 $</b> (1,5 × ATR)\nCíl 1: <b>5,395 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,366 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 15/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 149,23724 AVAX ≈ 817,82 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUGowenEtc1NRRi15TGJScXRvNGtRMWd5ak83VHZrRjJEMWloUVMwX0ZjMDNVZ3V5aG5Gei0tZll0NXNLVFhmY05zR3VYRXJRSEwtU2l3Q0ltczJuVHBLUkRPaDRJX1d6Z1htS0NlOVNRR085MkliajMyaVhhMzdHNGk2cHk2VkxlTjhz?oc=5\">Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - Kriptofoni</a> (Google News: avalanche, −0,87)\n• sentiment AVAX −0,87 (1 zpráv za 24 h)\n• trend: cena 5,480 $ pod 50h průměrem 5,637 $ (−2,79 %)\n• RSI 14: 34\n• ATR 14 h: 0,0380 $ (0,69 %)\n• riziko trhu: 🟡 Střední (41/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,537 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,637 $.\n⏳ Platí do 10:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 50×, úspěšnost 48 %, průměr +0,15R\n🥈 Druhý nejlepší: ADA short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1797320469
+  },
+  "235": {
+   "coin": "ETH",
+   "direction": "short",
+   "quality": 80,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 28.4,
+    "RSI": 1.5,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
+   "entry": 1368.38,
+   "sl": 1386.031082731482,
+   "tp1": 1341.9033759027775,
+   "tp2": 1333.0778345370366,
+   "tp": 1333.0778345370366,
+   "sl_dist": 17.651082731481786,
+   "qty": 0.9858180667283967,
+   "notional": 1348.9737261498035,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment ETH −0,32 (43 zpráv za 24 h)",
+    "trend: cena 1 368 $ pod 50h průměrem 1 428 $ (−4,20 %)",
+    "RSI 14: 30",
+    "ATR 14 h: 11,77 $ (0,86 %)",
+    "riziko trhu: 🟡 Střední (44/100)"
+   ],
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key S“; sentiment ETH −0,32 (43 zpráv za 24 h); trend: cena 1 368 $ pod 50h průměrem 1 428 $; RSI 14: 30",
+   "news": [
+    {
+     "title": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.993,
+     "count": 3
+    },
+    {
+     "title": "Hong Kong Man Loses HK$15M in Ethereum Romance Scam - FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaaVRfV0cza3F3dVhrSjduYXdHWXJONE1LT1NodDAwMmhfc20yck1teTE2cXlGMXRsVHlOb0ZvS21LbUJESkZaRTY4YzlKdkxTcWV1RU5YVk8zX2R4OHA2cXpMNDYyRTJfcFpqLUZqeGJNM1FiVXc?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.96,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 386 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 428 $.",
+   "ts": 1797320469,
+   "valid_until": 1797327669,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1428.4428,
+   "rsi": 30.255958154195753,
+   "signal_type": "zpravy",
+   "atr": 11.767388487654525,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 18,
+    "winrate": 61.1,
+    "winrate_low": 42.0,
+    "kelly": null,
+    "why": "zatím neověřeno – 18/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1348.97
+   },
+   "id": "235",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    3880
+   ],
+   "checked_ts": 1797320469,
+   "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 28\n\nVstup: <b>1 368 $</b>\nStop-loss: <b>1 386 $</b> (1,5 × ATR)\nCíl 1: <b>1 342 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 333 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 18/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,98582 ETH ≈ 1 348,97 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingV</a> (Google News: bitcoin, −0,99, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBaaVRfV0cza3F3dVhrSjduYXdHWXJONE1LT1NodDAwMmhfc20yck1teTE2cXlGMXRsVHlOb0ZvS21LbUJESkZaRTY4YzlKdkxTcWV1RU5YVk8zX2R4OHA2cXpMNDYyRTJfcFpqLUZqeGJNM1FiVXc?oc=5\">Hong Kong Man Loses HK$15M in Ethereum Romance Scam - FinanceFeeds</a> (Google News: ethereum, −0,96)\n• sentiment ETH −0,32 (43 zpráv za 24 h)\n• trend: cena 1 368 $ pod 50h průměrem 1 428 $ (−4,20 %)\n• RSI 14: 30\n• ATR 14 h: 11,77 $ (0,86 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 386 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 428 $.\n⏳ Platí do 10:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 50×, úspěšnost 48 %, průměr +0,15R\n🥈 Druhý nejlepší: SOL short se skóre 90\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "236": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 78,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 26.4,
+    "RSI": 1.6,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 26",
+   "entry": 44281,
+   "sl": 44870.40955203388,
+   "tp1": 43396.885671949174,
+   "tp2": 43102.18089593224,
+   "tp": 43102.18089593224,
+   "sl_dist": 589.4095520338826,
+   "qty": 0.02961190529132552,
+   "notional": 1311.2447782051854,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BTC −0,28 (158 zpráv za 24 h)",
+    "trend: cena 44 281 $ pod 50h průměrem 46 164 $ (−4,08 %)",
+    "RSI 14: 30",
+    "ATR 14 h: 392,94 $ (0,89 %)",
+    "riziko trhu: 🟡 Střední (44/100)"
+   ],
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key S“; sentiment BTC −0,28 (158 zpráv za 24 h); trend: cena 44 281 $ pod 50h průměrem 46 164 $; RSI 14: 30",
+   "news": [
+    {
+     "title": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmxmVDE1WlN2cDJ3UEdxWVotalVuTnE4Y2pSdkhzMVZVQXQ3RjR1SWMyQ0ZhSW5rQVRadE1fa0RQbldCa0VGSmJJQ19xb09MSzhrVTlwSTR1SHdvcUt4U2h4UXpqSVVzMkZ5aEJJS3JkNUNGdEswN1JDQlpwa0I0MC1kR3liYWFYbUN2M3FoajJZVUMtZXNkMkt2djU5eWlwTDd1TUhVZ1pOdnNHU3l1b0R0SXdEdEl1c240LVM1NjNsLXpQWHlkQkI3Rlc4UzM4OHVYODhqUkQwWmRWWnpCRVJfUFFMMVJYSl9lM1NNWWVEVnBTcUp3?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.993,
+     "count": 3
+    },
+    {
+     "title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next",
+     "link": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
+     "source": "Bitcoin Magazine",
+     "score": -0.958,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 44 870 $ nebo se hodinová svíčka uzavře nad 50h průměrem 46 164 $.",
+   "ts": 1797320469,
+   "valid_until": 1797327669,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 46164.316,
+   "rsi": 30.354522003934775,
+   "signal_type": "zpravy",
+   "atr": 392.9397013559217,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 40,
+    "winrate": 40.0,
+    "winrate_low": 28.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 40/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1311.24
+   },
+   "id": "236",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797320469
+  },
+  "237": {
+   "coin": "LINK",
+   "direction": "short",
+   "quality": 72,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 16.2,
+    "RSI": 5.3,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 16",
+   "entry": 6.8,
+   "sl": 6.8878592533218965,
+   "tp1": 6.668211120017155,
+   "tp2": 6.624281493356207,
+   "tp": 6.624281493356207,
+   "sl_dist": 0.08785925332189645,
+   "qty": 198.08446722083588,
+   "notional": 1346.974377101684,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment LINK −0,28 (7 zpráv za 24 h)",
+    "trend: cena 6,800 $ pod 50h průměrem 7,065 $ (−3,74 %)",
+    "RSI 14: 34",
+    "ATR 14 h: 0,0586 $ (0,86 %)",
+    "riziko trhu: 🟡 Střední (44/100)"
+   ],
+   "reason_short": "„Chainlink drops amid renewed selling pressure and weak upside attempts - Traders Union“; sentiment LINK −0,28 (7 zpráv za 24 h); trend: cena 6,800 $ pod 50h průměrem 7,065 $; RSI 14: 34",
+   "news": [
+    {
+     "title": "Chainlink drops amid renewed selling pressure and weak upside attempts - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhiMi1ZclNCUERVUHhfeFdTTGxCdTdheHBuelEzTll3M1lnRUM4a3JGamVFMkRHcC1US2ZUYVl3RVFqT0ZHYWRIb2JGUnRMOVVXMFZMNFdKOF9HUEtMbjkxYnJ6TjFRdEpfMVpWLURNS19xVWFYYTBYamhRSXdteDN1allpQVYyeXdsZkhYZmJ3VlhESWx1b2szTnlNMGFwazhR?oc=5",
+     "source": "Google News: chainlink",
+     "score": -0.782,
+     "count": 1
+    },
+    {
+     "title": "Chainlink (LINK) Trades at $6.82 as Oversold Signals Meet Weak Structure - www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yTW5yRWxjM25raHh1ODRZU2puRXkyMERaSzJqdjhfSzZzWFNtQlVEMHVmUVpOWmh0WmRqN2djTzQtcnktcGFxSnJhQWltd2xwUGRjQmtvMDNrdw?oc=5",
+     "source": "Google News: chainlink",
+     "score": -0.422,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 6,888 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,065 $.",
+   "ts": 1797320469,
+   "valid_until": 1797327669,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 7.0645056,
+   "rsi": 33.75496493495886,
+   "signal_type": "zpravy",
+   "atr": 0.05857283554793097,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 40,
+    "winrate": 40.0,
+    "winrate_low": 28.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 40/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink drops amid renewed selling pressure and weak upside attempts - Traders Union",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1346.97
+   },
+   "id": "237",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797320469
   }
  }
 }

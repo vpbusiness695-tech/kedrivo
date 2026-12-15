@@ -3,22 +3,18 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1797271294,
-   "until": 1797278494,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797320469,
+   "until": 1797327669,
+   "status": null,
+   "trades": []
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1797295261,
-   "until": 1797302461,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797320469,
+   "until": 1797327669,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
@@ -173,17 +169,10 @@
   "LINK-short": {
    "coin": "LINK",
    "direction": "short",
-   "since": 1797213066,
-   "until": 1797220266,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     61
-    ]
-   ],
-   "confirm_ts": 1797217200,
-   "confirm_price": 7.283
+   "since": 1797320469,
+   "until": 1797327669,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",
