@@ -1,47 +1,5 @@
 {
  "articles": {
-  "c6dd7e93553fbe30": {
-   "title": "How Much Would XRP Need to Gain to Recover Its 2026 Losses? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONVZ2MXFrcUVnVXo1MEp3bWtBa0ZtQXFxS3ZhamUtRjlZd19WWWZEN2JwN1NuX2pqYUt0aFlacTZkLUNJZ0RkRFhnMXBleGZ3UjJlRDFLcE45dGlZZmJOS1dGemNvdjRpZkJOSk94MWl1azVoTzBfUVdlYnVLOF93LW5iNi1FdjNIZnZqQkw4em9jMjFvSlFlNEl2ZWJHdmZJd18xX0Fjb2F2bXV4Y3JkcVYxRVZ2bW1a?oc=5",
-   "summary": "How Much Would XRP Need to Gain to Recover Its 2026 Losses? 24/7 Wall St.",
-   "published": 1797202620,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797202882,
-   "id": "c6dd7e93553fbe30",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a3d91de6aa77bc38": {
-   "title": "Even With Bitcoin Down 74%, Strategy Says It Can Weather the Storm on Reserves; $2.02 Billion for Preferred Stock Buybacks - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNlk4akZsMGRVSEJrVjhXN0tYT3hTdmJGVm9FZnFLNF9TTnRQUnM2MlZwQ3dfaWdUSVZXSDZseG5BR18xREtNaXN6SUJZb1ZCNGxkdG5VMW10NFFuRzNGRW96ck5VUUdxWEU2ck9SbUM4Z3pvSmc?oc=5",
-   "summary": "Even With Bitcoin Down 74%, Strategy Says It Can Weather the Storm on Reserves; $2.02 Billion for Preferred Stock Buybacks BigGo Finance",
-   "published": 1797202500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797203453,
-   "id": "a3d91de6aa77bc38",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7bf9eca7c608a03e": {
    "title": "Bitcoin vs. Physical Gold: Digital Gold or Fool's Gold? - U.S. Gold Bureau",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSnZoUDdySlJITTN3cjRHZlJJd0E5M0p2YlBQUzhmTGpoWU9QLUIzekpiV0JSQXY1OWNKdmlIWHQ5NGFCMHBSOUpWSjBueHp6Zk9MUDVWUUJ2S0Q5XzlOOE9SYU8zVXph?oc=5",
@@ -242,25 +200,6 @@
    "kind": "krypto",
    "first_seen": 1797204676,
    "id": "082f906f01899174",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "14275ab0511825cd": {
-   "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWUQtbkR0UHRBN2lobm5rT2dEX0l0d1ctMnQzWUJ6N3BwS0ZNc0NlRGpfVm8xRWhNSEFUTTEwSXhJWGZRMXJNX1hIRFRvNHozbG4zOV9rMDl2MXBXMGxLWU5PMlB4dGd3MGtpNklud3hibUI3aWM1TURMRFlMX05HMVlWSUNyZGFidEZROEp0S3pHRG81ejAtaExGTG1rQmhIYVpha1dlQksxQWJZZ05jMUwwcV8zRzh1M2RxNlhNV1FJTXBERmJIYzNIY094a2lWSWs1bXRxRTVrdGg2VkhmTXVUbkE1bnRCS0lvdjRoM2syMmVld2djRW4yOWdfeE85Nnc?oc=5",
-   "summary": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms The Globe and Mail",
-   "published": 1797202405,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797204676,
-   "id": "14275ab0511825cd",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -2566,25 +2505,6 @@
    "coins": [
     "XRP",
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "144470e19b61462b": {
-   "title": "Avalanche (AVAX) Ranks Fourth in BlackRock Onchain Value at $319M - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94TllYSTZUVE1ycUhVSllPNFM5eXJWLUtpZVUyQ1JSN0k0X0oyQ0laaThKTGp3R2tWUndvQllHc2llR0UtRWhJcklLdHB6aVk3T2k3U1FuRGFDQzI1?oc=5",
-   "summary": "Avalanche (AVAX) Ranks Fourth in BlackRock Onchain Value at $319M Cryptonews.net",
-   "published": 1797202500,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797214259,
-   "id": "144470e19b61462b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -71181,6 +71101,33 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "fb8392ef6d4e6f16": {
+   "title": "Warren Buffett’s will: Radical transparency or TMI?",
+   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+   "published": 1797374880,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797375454,
+   "id": "fb8392ef6d4e6f16",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44f9771d88ec4256": {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "published": 1797253700,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1797375454,
+   "id": "44f9771d88ec4256"
   }
  }
 }
