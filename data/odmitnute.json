@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1445.37,
    "entry_ts": 1797324660,
-   "checked": 1797333665,
+   "checked": 1797334211,
    "reason": "„Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST“; sentiment BNB −0,34 (3 zpráv za 24 h); trend: cena 428,81 $ pod 50h průměrem 436,55 $; RSI 14: 48",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "243",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.36,
-   "last_price": 430.13,
+   "unrealized": -6.28,
+   "last_price": 429.22,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1595.56,
    "entry_ts": 1797324063,
-   "checked": 1797324063,
+   "checked": 1797334211,
    "reason": "„Avalanche Shows Diverging Trends as Stablecoin Market Grows 33% and DEX Volume Plunges - K“; sentiment AVAX −0,74 (2 zpráv za 24 h); trend: cena 5,530 $ pod 50h průměrem 5,599 $; RSI 14: 50",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "241",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.12,
-   "last_price": 5.53,
+   "unrealized": 0.33,
+   "last_price": 5.525,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -15935,14 +15935,14 @@
   ],
   [
    1797333055,
-   1453.45
+   1456.86
   ]
  ],
  "next_id": 231,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797333665,
-  1453.45
+  1797334211,
+  1456.86
  ]
 }
