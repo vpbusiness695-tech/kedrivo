@@ -1,41 +1,5 @@
 {
  "articles": {
-  "fed054f5962fa9b6": {
-   "title": "Dogecoin price Today at 6:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4QUVGZTE4enR1UjJidk9FdVE1WnQwY1ExZUNQTUY1Q2Q1c3c5QnBDeVk0U0VJTGJncEFvSm9sMHY3d0JKNTFKY3otSkZPVDBseGd0Qmk2SkMySFpnODhQYzc0aDhLZUJzNjVTaHZVTkpqQzJNeEE?oc=5",
-   "summary": "Dogecoin price Today at 6:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1797159297,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797159690,
-   "id": "fed054f5962fa9b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "dea4db95634f82d4": {
-   "title": "Dagestan Authorities Seize 14 Machines From Illegal Crypto Farm - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nb1l1V011UEFvMVhKTldVU1ZRbldQbFhLamQ1RGxlVDRRRkxoOEJtb1RfMnlKQVAzZ2EtNVVWenppMmNWU0hQYjlXNk0tN2l3QkdUcXI3SXhhV1U?oc=5",
-   "summary": "Dagestan Authorities Seize 14 Machines From Illegal Crypto Farm www.tokenpost.com",
-   "published": 1797159341,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797159690,
-   "id": "dea4db95634f82d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e3e1d96c35874d41": {
    "title": "Oklahoma Bitcoin farm workers faced injury, fires as companies bypassed inspections - The Oklahoman",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZkRQY2ozRHQyTmM2U1BobHZDdWhWNjMwWjZhVVVyTlRpd0JTZkNLU1FlM0RxNUlzZXBOQy1NV2VXV3VWTk9ueURMRjQ3dU1QdDVLMWctbW1pWXNVd1ZNWjlOTWVkalJDcXNsTTlJNmE4LVZoYkczQlFZUnd2NjBJLUpmOHQyV2VhZ2tnREQ3VWFZN2FHb2J6TFJzVm02YWZET2k5MlkzMy1KQlR2UHcwRHR6V1FmT3JYUVFnMTMzNHRDc0pkQTd1X2VvRXFzUQ?oc=5",
@@ -45,62 +9,6 @@
    "kind": "krypto",
    "first_seen": 1797160251,
    "id": "e3e1d96c35874d41",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e8fa3e58444e65b6": {
-   "title": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamJJRlQ3d3VmZUd3eXctcC1MUnk3OFVyTzFkNnkzWFZNTjFKWnZ2R0RZUC1VcDNKODB2WVhBN0lka2VIVWdtT3Y1b0YyaHdMVXFGZm5EQkdlb0xNVEVtamJINDB3ajB0U1J3dzMxQ01ZTlM3bFRoYm0ydGJtQklTbjlzclJseFV6RHBjOVAyaEZZWHYwSUdSY1J6TnRMYzZzZ1czN0d1REFSMElHUWVDT19senA0OWJmZW5NNWxIWndNcnVPaFRSbkhB?oc=5",
-   "summary": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings Benzinga",
-   "published": 1797159606,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797160251,
-   "id": "e8fa3e58444e65b6",
-   "score": -0.981,
-   "words": [
-    "rate hike",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "95e5d7866a6e27bb": {
-   "title": "Interest Rate Forecast: Fed Signals More Hikes Ahead of BOJ Decision - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN29ScGxpQTZJbVlfdHcwVzdrWjlzUlhJVk1IaHZkZjdvNlVEYm5CM1pKaEpucXZyQzM4Tk84dmh3VEtDUnIxbHN3amhzNTR5OUtUcVMxQUhwbmhtamRRdDFZX1pIOFIzb1I4enlhYVNWZmNUTU1zVm05ZVZ3ekZVZlo0Z05QSXM3TjVOSXZXc2N6UXdjUDZibkhLd09Fa0FKc1QxVmVzMWhadG12MjdxdTU1Yzl1R0g0b2c?oc=5",
-   "summary": "Interest Rate Forecast: Fed Signals More Hikes Ahead of BOJ Decision FXEmpire",
-   "published": 1797159648,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797160251,
-   "id": "95e5d7866a6e27bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f05f3c6efdaf919": {
-   "title": "Crypto Security Experts Fight Back Against Anthropic’s AI Restrictions",
-   "link": "https://bitcoinist.com/anthropic-cryptography-research-restrictions/",
-   "summary": "Cryptography researchers want Anthropic and OpenAI to restore controlled access to advanced AI models. The dispute matters for how Bitcoin’s next security upgrades are tested.",
-   "published": 1797159327,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797160854,
-   "id": "9f05f3c6efdaf919",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1063,25 +971,6 @@
    "id": "577aa7c8d6b91650",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "adf0b64a99d49d50": {
-   "title": "Lawmakers Warn About AI Bubble, Fed Hikes Rates and More: This Week in Economy - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZXFjYlNiXy01NE01T0xHUW5zWmNwcldhOGtoMVFrV3I3T2lpYXY5ZUlyYzNsQWxCRHBaY2FIZjFKbXhhc2RxU0I2NjFNOXVVYUQyOTlyN3dxby1Ic2JHY0xqYTdMbTNlRnNzVjNkVkx2enNDUE15SUVpdHI2Ukh2dmZTeGpqZG5wSGR6X3dtN2VkTFFvdFBHSlMyTkZoZTlCdU9lVXJJMGhYbWFCQU5oanZnMzBOdVRBeGR2a0o2SVFfVlRmNzZ6RmpHRmlYMDR6?oc=5",
-   "summary": "Lawmakers Warn About AI Bubble, Fed Hikes Rates and More: This Week in Economy TradingView",
-   "published": 1797159606,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797165654,
-   "id": "adf0b64a99d49d50",
-   "score": -0.834,
-   "words": [
-    "hikes rates"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -3370,23 +3259,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "eae7c939d96244c6": {
-   "title": "MAGNANIMOUS TRADE & FINANCE LT (MAGANTR.BO) interactive stock chart - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiWmxmSVd2ZTNNU1pDTFh6TTc0WTNYMjdPVEdJTjVSaFdZVTZ5S19veW1KTDIzanFoU0xwM0ZSYkF0d0R2SVktalJmVl9tWHM3ckx4S2VRd3dzeExNYzVSMUlR?oc=5",
-   "summary": "MAGNANIMOUS TRADE & FINANCE LT (MAGANTR.BO) interactive stock chart Yahoo Finance Australia",
-   "published": 1797159572,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797174660,
-   "id": "eae7c939d96244c6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "2d9e68421fb2cebf": {
    "title": "Nvidia’s Interim CEO Gets $20 Million for Just 11 Days in Charge - Men's Journal",
@@ -15911,26 +15783,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bb6823b52ef24e35": {
-   "title": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQkdfR1hiSEdfbkZxQndvMjhYNHVNNVNxZjdBcjh4NXpZM2ROTWYwOXFrcU1rU2pBYUk2N1U1aG5Hc2xfTF9neURhLUJBQTlSeFdfMV94Wmc5MmRUaTh3c0VDSWZ4YjBUdmZteDZteUxkaG9tVklkVFJyNXBiWFZxVWxFWF83S2FOVHJMSXcwbURKZnJwMGJDYkY2RFVjcm5FdXlYblZKYjRWWUQ1ZjZrbDkyR2YtZFYzcmxRNTdrcTlodnBJd3VWM0dxTVZ3ZURKTkhtNkI1dFFFZ0pGM2JGY2p1VnN1MkxlYmVj?oc=5",
-   "summary": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings Benzinga",
-   "published": 1797159606,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797219667,
-   "id": "bb6823b52ef24e35",
-   "score": -0.981,
-   "words": [
-    "rate hike",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "312adfd290a7aaf8": {
    "title": "Bitcoin Quantum Threat: $30 Billion in BTC Moves to Safer Wallets",
    "link": "https://bitcoinist.com/bitcoin-quantum-threat-30-billion-wallet-migration/",
@@ -26332,25 +26184,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fc4286bba8f1cbd9": {
-   "title": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV0xYeVB6ODlsbnZDbVZHVUZDREE3WmJLVVBPWXhLN1piVWZGbzB5ZFhEU0FLWU14akhUT1ZWNGU1eVdPWTRLdXFzdElyWENtdXhkZUxGb1lMMk9fWDkwUFg3Y3VRclJtY2Q0ZkQ1b2R1M2NSaDBBRzFGdHFNOF9Zb3VCRDZETEt3TGppS2dUNFdTYWw0aDA5NjA1cUhNRE9PU1o3QkpadmlzRHk0M2ZRaGs4N3NZRnI4Q3M3WlZqLWZVeFBKcUdIbzNqOUx0LS1EQzF1T295bmloZkN3TzJ0N08tbDJKd1JSTFZ6eTJTUUQ4cHJWazI2dHlZS0NhUQ?oc=5",
-   "summary": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now The Globe and Mail",
-   "published": 1797159625,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797244275,
-   "id": "fc4286bba8f1cbd9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a1ee2907a49a87f": {
    "title": "1 BUFFETT to XRP - BuffettCoin to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kZGNnQXh0bGtHcWZoNENrdjBfSGtRVG1nR2hyQnlFVEc5UDBRMWpENzhBWmtDX1J5OWJKRlp4TS1IWjZCendVc2pxOE5GdkxBQnZUZExta1E2SGxwMXE0UTRlRXVMM3dNT3ZjQTJfazduZWlV?oc=5",
@@ -28025,7 +27858,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "43b75f99dd782806": {
    "title": "Bitcoin Snapped Its Losing Streak, While Ethereum Remains Range-Bound: A Trader Weighs Up Possible Market Scenarios - Incrypted",
@@ -33577,7 +33410,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "26ef47bfbddbc881": {
    "title": "Ethereum Co-Founder Vitalik Buterin Vows to Survive 'AI Cybersecurity Apocalypse' - Benzinga",
@@ -38643,7 +38476,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "a6980680bb96e307": {
    "title": "Small Rate Hike, Mountain of Uncertainty - Palisadian-Post",
@@ -38698,7 +38531,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "1a4105dc80be76ae": {
    "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move - 24/7 Wall St.",
@@ -38749,7 +38582,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "96f2641b2789b737": {
    "title": "Nearly 6% of Kaspa’s circulating supply moved into a single recovery wallet after Ledger’s security warning",
@@ -39099,7 +38932,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "6a45b85424379a59": {
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Elko Daily Free Press",
@@ -39116,7 +38949,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3f3f1d10c3afd79c": {
    "title": "The Fed Just Raised Rates. Here's What It Means for Annaly's 16.7% Dividend. - The Globe and Mail",
@@ -39150,7 +38983,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "f826ba1a8cedf107": {
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Ravalli Republic",
@@ -48176,7 +48009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c535ca5c74e59cfb": {
    "title": "Ethereum Price Drops To $1,436 As Sellers Dominate Crypto Market - MarketForces Africa",
@@ -63565,6 +63398,173 @@
    "words": [
     "down"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "525efb84a4060199": {
+   "title": "Strategy Closes Below $60 for First Time Since 2024",
+   "link": "https://thedefiant.io/converge/markets/strategy-closes-below-60-for-first-time-since-2024",
+   "summary": "The bitcoin treasury company’s shares fell 29.7% from the Dec. 2 close through Monday’s close, versus 22.0% for bitcoin. At a lower price, Strategy has to sell more shares to raise the same cash.",
+   "published": 1797332230,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797332488,
+   "id": "525efb84a4060199",
+   "score": -0.075,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1168733b290cc473": {
+   "title": "Ledger Details Taproot Signing Flaw in Its Bitcoin App",
+   "link": "https://thedefiant.io/news/security/ledger-details-taproot-signing-flaw-in-its-bitcoin-app",
+   "summary": "The hardware wallet maker traced the flaw to biased random numbers and said updating won’t protect keys exposed by earlier signatures.",
+   "published": 1797331966,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797332488,
+   "id": "1168733b290cc473",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "80e98debf7367673": {
+   "title": "Solana slides below the $60 threshold as crypto market uncertainty persists - www.equiti.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ09WbkxFNzE5VGJxMl9ib294aXpSNTREYXlHUWJYNnh4UnV2VlV3ZXBFeHZ4NHJ5UjY0OXZPMUxRZ0ViS2F4eGx5WmZXNnNEa2Y5alJkV3A2ZE1tcjd2MEpkMFo5Q3V2cG1ITDVlV2RZQU8weVk5a2dNMEhDSktWc1E5RlMxSXdyb1JQcldjUy00RDMwQ1ZzUXVlMnRGM21wci10TFk4aFdQNHJtVmMyYjNlMmVINnNLX0dGemxn?oc=5",
+   "summary": "Solana slides below the $60 threshold as crypto market uncertainty persists www.equiti.com",
+   "published": 1797314327,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797332488,
+   "id": "80e98debf7367673",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66a0c062265e7b23": {
+   "title": "CFTC 24/7 Trading Roundtable Opens Today in Washington - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUlBXZlY1NWhSZ0dWcGRzcDhySXBHRURBaVRVLVBTV3F1VmdyZzBUdHVTYkQ0TFhvbmNaaUlyck1DMlg4MDYtdHVlODZnaUZBQXRkWTJjamxuODJFNlJ3R3NZakcwb3BUQ2RyREV1TWxTYXhNRGx0dVVYWTF2UldnbGxPaWc?oc=5",
+   "summary": "CFTC 24/7 Trading Roundtable Opens Today in Washington CoinGabbar",
+   "published": 1797330600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797332488,
+   "id": "66a0c062265e7b23",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db19f1a2bd1dc9c7": {
+   "title": "Phemex Marks 7th Anniversary with Post-Quantum Security Preparations - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDczT3RHajRiQ2ROSnpBcDF5NjN2NXI4cG11eG1YNzZTaGZYWHUyVVl1aGxtdWRia2txVV91YnNnTGhtNTlTU1Z5OTRKQlBESTRNa2h0U3ZveVIzdElSMUdZUURvemdNQVUwaDFLekh5LUpQVzBGMEotQjhyU09oTm9KRWNDOW9uTlF2SHNGNXdxRGhILVUxY0xCS0xsVHM?oc=5",
+   "summary": "Phemex Marks 7th Anniversary with Post-Quantum Security Preparations CoinGabbar",
+   "published": 1797330420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797332488,
+   "id": "db19f1a2bd1dc9c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "078b93f3fc8e256f": {
+   "title": "What’s Left in James Wynn’s Hyperliquid Account After a $22 Million Loss? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUVVIOWtaek9XTTRxNHlIcUR6RXF3bHlRc3ZCbTN2NV9HUmtkb1lEd0lZYjhnb2RYblozVGN2Q2F5cXExQW1fc2VBLWZ3OGl0a3NmMHdocTZCamdqRGNRbElWUDRjaWliUVlXM0szYnZPTWpvUmJFSS14MXlrLXQyQ0hVZFNrMnUxUDQyQ05KOEVlamFCMElNLWwwdnN3U0VfVmUwckRaY3pZcEZ4?oc=5",
+   "summary": "What’s Left in James Wynn’s Hyperliquid Account After a $22 Million Loss? Koin Bülteni",
+   "published": 1797328687,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797332488,
+   "id": "078b93f3fc8e256f",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d813bfe38521d150": {
+   "title": "Binance to Delist These 4 Altcoins From Margin - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGdYdjFOY1paRHBpV2dza0ZXVTItRUZZM0MwcnZSd2JHZlZLdXRGdVc5TmJ0M0prRnhZVmQtc19Oem40YUFBQ2p4dWZXbFNIODlmdWZ4UW1Da2RGQ2hQWFYtMDZyZkpWMVpvMHVXaTNLZlhabF9QZWlZS3dFOFZ4Qlhmc1hKeGRLODFob1dn?oc=5",
+   "summary": "Binance to Delist These 4 Altcoins From Margin Koin Bülteni",
+   "published": 1797327238,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797332488,
+   "id": "d813bfe38521d150",
+   "score": -0.874,
+   "words": [
+    "delist"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9ef8b920dd4b573": {
+   "title": "State Regulators Challenge CFTC’s Crypto Oversight Notice - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56cV9kNVVIYVNwd0V3cUU2Q2lyeG9tcnFTT2R2bmdDaE9vM3JwMXAyT1djVXZEWkxSbWk4VVhEX1dFV1BZRGpSWGl1d2tKT0pRQ1RVbG5WTENKdnc?oc=5",
+   "summary": "State Regulators Challenge CFTC’s Crypto Oversight Notice www.tokenpost.com",
+   "published": 1797331215,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797332488,
+   "id": "b9ef8b920dd4b573",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b615d252af43783": {
+   "title": "AUD/USD Nears 13-Month Low As Monetary Policy Expectations Diverge - TalkMarkets - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hVHluUHplRzF5djlwc2JjamRRdTM3Smk3RlRtbk5ha0FnMWZuckRZQ1VNUGFIelJuaGF3?oc=5",
+   "summary": "AUD/USD Nears 13-Month Low As Monetary Policy Expectations Diverge - TalkMarkets Howl.Link",
+   "published": 1797330600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797332488,
+   "id": "3b615d252af43783",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,

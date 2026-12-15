@@ -2,29 +2,29 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 222,
-   "coin": "XRP",
+   "id": 228,
+   "coin": "ADA",
    "direction": "short",
-   "entry": 0.742378,
-   "sl": 0.749457025180421,
-   "sl_initial": 0.749457025180421,
-   "tp1": 0.7317594622293685,
-   "tp2": 0.7282199496391579,
-   "tp": 0.7282199496391579,
-   "qty": 2376.063540288226,
-   "qty_open": 2376.063540288226,
+   "entry": 0.119624,
+   "sl": 0.12089473488310831,
+   "sl_initial": 0.12089473488310831,
+   "tp1": 0.11771789767533751,
+   "tp2": 0.11708253023378336,
+   "tp": 0.11708253023378336,
+   "qty": 13412.22073352559,
+   "qty_open": 13412.22073352559,
    "risk_usd": 19.3,
-   "notional": 1763.94,
-   "entry_ts": 1797310900,
-   "checked": 1797331865,
-   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,34 (29 zpráv za 24 h); trend: cena 0,7424 $ pod 50h průměrem 0,7660 $; RSI 14: 32",
-   "quality": 73,
+   "notional": 1604.42,
+   "entry_ts": 1797318664,
+   "checked": 1797318664,
+   "reason": "„Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kripto“; sentiment ADA −0,61 (8 zpráv za 24 h); trend: cena 0,1199 $ pod 50h průměrem 0,1201 $; RSI 14: 63",
+   "quality": 71,
    "trend_ok": true,
-   "suggestion_id": "232",
+   "suggestion_id": "233",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -10.08,
-   "last_price": 0.7461,
+   "unrealized": -1.12,
+   "last_price": 0.119624,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -33,14 +33,14 @@
    "max_hold_h": 24,
    "quality_factor": 1.0,
    "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
-   "fees": 0.881969,
-   "slippage": 0.352787,
-   "funding": 0.002992,
-   "funding_ts": 1797321600,
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano DeFi Protocols Suffer Significant Losses as Liqwid TVL Plunges Nearly 72% - Kriptofoni",
+   "fees": 0.802212,
+   "slippage": 0.320885,
+   "funding": 0.0,
+   "funding_ts": 1797318664,
    "trailing": false,
-   "atr": 0.004719350120280667,
+   "atr": 0.000847156588738879,
    "shadow_rules": {
     "A2": {
      "ok": true,
@@ -48,16 +48,16 @@
     },
     "A3": {
      "ok": true,
-     "why": "BTC za 4 h -2.9 ATR"
+     "why": "BTC za 4 h -3.1 ATR"
     },
     "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
     }
    },
    "base_risk_usd": 19.3,
    "source": "neplatny",
-   "reject_reason": "RSI 30 je přeprodané"
+   "reject_reason": "cena je nad 50h průměrem, skóre kvality 58 < 60"
   }
  ],
  "closed": [
@@ -14427,6 +14427,70 @@
    "gross_pnl": -17.4,
    "pnl": -19.32,
    "r": -1.0
+  },
+  {
+   "id": 222,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.742378,
+   "sl": 0.749457025180421,
+   "sl_initial": 0.749457025180421,
+   "tp1": 0.7317594622293685,
+   "tp2": 0.7282199496391579,
+   "tp": 0.7282199496391579,
+   "qty": 2376.063540288226,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1763.94,
+   "entry_ts": 1797310900,
+   "checked": 1797331865,
+   "reason": "„XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato“; sentiment XRP −0,34 (29 zpráv za 24 h); trend: cena 0,7424 $ pod 50h průměrem 0,7660 $; RSI 14: 32",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": "232",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7461,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato",
+   "fees": 1.772348,
+   "slippage": 0.708939,
+   "funding": 0.002992,
+   "funding_ts": 1797321600,
+   "trailing": false,
+   "atr": 0.004719350120280667,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.9 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 30 je přeprodané",
+   "exit": 0.749457025180421,
+   "exit_ts": 1797332460,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.82,
+   "pnl": -19.3,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -15744,14 +15808,14 @@
   ],
   [
    1797329455,
-   1444.44
+   1435.22
   ]
  ],
- "next_id": 228,
+ "next_id": 229,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797331865,
-  1444.44
+  1797332488,
+  1435.22
  ]
 }
