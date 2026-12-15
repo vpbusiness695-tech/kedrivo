@@ -1,43 +1,5 @@
 {
  "articles": {
-  "7b83dd4c354fe26d": {
-   "title": "- Ethereum Price Prediction: Can ETH Recover as BlackRock and Fidelity ETF Flows Diverge? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGdUR2JUbTFQZ01laF90MXpjNzNGRzZ4WE1PVU5TNVdKOHotQW5DdVZZVHUySGdqVDZ2OFRYMHpkTURQZkM4bHhJS1hZZXVyb2NKS2dGMmgwdXUzeTBmZjZrSEMtMWZDeXF1ZmhjdjFnQXZjQ1BoeG1MNFRsVWNHcnRHODRhWEhDeDZvLU4yNktQTnBCVTRYRjFjRWhTN0g1Zml4ZEI3a3FjVXlHT1A2MFZXNTQ?oc=5",
-   "summary": "- Ethereum Price Prediction: Can ETH Recover as BlackRock and Fidelity ETF Flows Diverge? Coinpaper",
-   "published": 1797122084,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797122457,
-   "id": "7b83dd4c354fe26d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1d871c97aafd679b": {
-   "title": "XRP holders can trade XRP or RLUSD for 47 Robin... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1RBdEt0QWxlWVc2OGVQOWZ3MmR6elRFbVlzQW10bUxPZi1ZUTBocjd2eFpHVS1QV2ZtYWstOEM3OE52OGtBR1NTd216V1ZRNEJsMThjMG53Qmpoc29NbDVpYWs4NjdBVkdmbnBCeUwyQWNONE1tdGJWYlJwQlE4RHJSblF1QVRa?oc=5",
-   "summary": "XRP holders can trade XRP or RLUSD for 47 Robin... Pluang",
-   "published": 1797122091,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797122457,
-   "id": "1d871c97aafd679b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a550590dea0baee1": {
    "title": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1F0ZVhTd3NDVjdRVlE2MS1vdkUxT3Q3RmFtMU0xRWt6N1kxX2RVSFlyVlVBaV9UVVNSeTlhUGp2ejlyMHN3Z19SSU1EODZaVEZ0WDBJaXM2NDYwRGdmdjdJa0lqZUt2OEVqbDI3a2lsTlRtcmFlY1ZXMXRmQzUtSmpuYjMwSDdoNWhQUUNyZHpKQ1hoOElWMndvaHRnc1RucE90N1BST0pTZWgzbXhMRTJVTHZabU5MYjh6WkRhZ2ljZHVF?oc=5",
@@ -201,25 +163,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0228e6743d838b30": {
-   "title": "Ethereum PQ Orbit Draft Limits Finality Votes to 6,144 Validators - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjZNY0xiLWg3YXc0MVl6VEwyWGU4b0lHN1lnSFV5MTNlMENmVnBEMVI3dkYxRkcxOGhudmVIemlvbFNHUjM2T3FIZGxaUnFLNDBkdjd2LThMV3NMaS1HYUYxcVctb011alRTU3lXc2NZLS1ibzJjOUc2b0dsS2FyQkdYRTFRUVg3XzFNUjVtV2swaGgzbUtsalpNbThSdnct?oc=5",
-   "summary": "Ethereum PQ Orbit Draft Limits Finality Votes to 6,144 Validators KuCoin",
-   "published": 1797122244,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797124861,
-   "id": "0228e6743d838b30",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -7399,25 +7342,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "74405fd6e6f30129": {
-   "title": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀 \"Current status: saving bitcoin\" - Nic Carter 🫡 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRmQ5MzVTRkRvd0R4RnRGSE5wZ1d4QmxvUF9TOVpFdDlwd0VQVzN6dWJIck94R1N4YlJkRG1aQ1RiZXB4NG0tTEVtbGMtTF9ENHVLYzdmZExJVTRfOU5iUWd0d29OVGtoaWdfQVJZRUhneWFyUVIybEY0ZS1KRmlIVmcyR2tVdmN0YU0yVDR2WU5wQXZVNGllX2luNEp3ckRBc2lrNS1PTjZxYm1QbVlndEN5RFEtdnM0Nmc?oc=5",
-   "summary": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by AI agents from over 100 contributors 👀 \"Current status: saving bitcoin\" - Nic Carter 🫡 Moomoo",
-   "published": 1797122441,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797161996,
-   "id": "74405fd6e6f30129",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ca0a8f8358c926d3": {
    "title": "Hylo Offers Attacker 10% Bounty After $9.86 Million Solana Exploit: 9 outlets compared - NewsCord",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFVMUlJ1NFBOM3JYVUtfOFM3QndEcjNfMks5bk9pWjkwRUozd0N4eHU1X3g3YXB3SU9ZTjZheDlRVFNmODNQR0xJOGNCXzJOMktYd3o0MlNRZXFBMHRuNTlLM2JmSnNGTFZqT1BrODAxSi1GdzZaS1pJMExqRWREb0tSQXA1d1F2SEU4TTJiYUlKbEZMUGRndUNZbHVMWG9TWmc0cmVFWHR5cHdLUFpWX0M3MEpGdzVQTEJabkJWaFFNTElONXVzaVEyeXBSVnBHRkNJ?oc=5",
@@ -8414,23 +8338,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "15359056ad0a1dae": {
-   "title": "(FEA9B.NX) latest stock news and headlines - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94bEhnbm1QUGpic1dUYmkwSTF0ZGZhVVB0elhwRXAwMF9kM2s4UWZMbktma2xIeGIzbHpkOG5ReExRNTRQX1lxNHB6aGV1bEFLRERnUVlyQUt2N1Z3M3c?oc=5",
-   "summary": "(FEA9B.NX) latest stock news and headlines Yahoo Finance Australia",
-   "published": 1797121882,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797165075,
-   "id": "15359056ad0a1dae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8a2134977ca43be8": {
    "title": "Is SoundHound AI Stock a Buy Before 2027? - AOL.com",
@@ -39784,7 +39691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "302619babe7a9e17": {
    "title": "Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next? - CryptoPotato",
@@ -62040,6 +61947,243 @@
    "kind": "regulace",
    "first_seen": 1797294672,
    "id": "cebeb07876232780",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71e10ad2163ca426": {
+   "title": "Bitcoin Falls Below $46,000: How Close Are We to the Bear Market Bottom? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRThPZjV0N1NiNC1JWXlBYlNrc2VqV0FHeXRXNFRJdVJPQ0JCZGdMWkRldTIyaGN6SmJUSnZsNU5abnlIQ0pYLThYUWpPSWE1cGpzNXZRaDZlMmdJV1k5UVZkYk5ENF9pWHlUZ2lKc1FKNWdlMTc0Q0lzMXE2M2w2cDFfalE4RnFzelprQTNwV21Mb0RiT253QTdiWklqdw?oc=5",
+   "summary": "Bitcoin Falls Below $46,000: How Close Are We to the Bear Market Bottom? Coinpaper",
+   "published": 1797289273,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797295261,
+   "id": "71e10ad2163ca426",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea6986f0aca53d64": {
+   "title": "Bitcoin vs. XRP vs. Ethereum: Ripple's Former CTO Challenges Blockchain Maximalism - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0JITHlvMGlGQTJ6M2kwS3RCYldtNmFPTGtULXlGOHBqSExSZnoxV3lhSDJfVjZSaDJUT3djcDRmSUg3LXd0Z0s5MWo5X3dZclFOSzRNaDl3RXJIOEF2RnJZQkVFVW9YZ0pWSFBQZ0hWOXVTeXpPRncydlBSOXFVTnRhVWZjVVVtNXU0cEZtOUUtT0dfemdnS2ZYeXpXWC1lb0pxcmRSQ0lsN2lBTEtfLUxB?oc=5",
+   "summary": "Bitcoin vs. XRP vs. Ethereum: Ripple's Former CTO Challenges Blockchain Maximalism CryptoRank",
+   "published": 1797292026,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797295261,
+   "id": "ea6986f0aca53d64",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1bb481a83188042a": {
+   "title": "Ethereum falls nearly 6% as bearish momentum dominates below key averages - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkxoTHduUldWb05DY1ZTd05GSVhpUjBGVlM4QXFad1lCUWx4dmdZMWQtOTEwYXpmY3Y5dld6M0dJWlhiWDQ2Y2E4TXJRTGVMNG5GdmV4cnlBd1RObTRJbFRQNVVVbEFiSUl3Z2dha1VPaTM2MEs4QXVxbVlaY0ZUaEprN2FSdFU1c2NSVEpCM1labW82N1hDVm9WQnpaUQ?oc=5",
+   "summary": "Ethereum falls nearly 6% as bearish momentum dominates below key averages Traders Union",
+   "published": 1797291755,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797295261,
+   "id": "1bb481a83188042a",
+   "score": -0.905,
+   "words": [
+    "bearish",
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbb1c7c2788bd1e0": {
+   "title": "XRP Price Forecast — XRP-USD ($0.7767) $0.83 Upside Target on $31.7M ETF Outflows and 1.15B XRP in Funds - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbU5idGFQeTN2TzdaZnpqeEhISlRURXFKRVpSZVlLODY0SjB0QndNZFJYTklqVjZsZjZKYkptT1FsZjJCSmlIRzhFaG5fWnZHS2EyZmFzVkF4RXNweTVMZlZ6ZFZDMEYwcXkwWElMVy1KS3hjVEpWV3pSenZiZE84X3F2bHpmMjUzX0ZTUWZoNVg1aW5Dbmlyb08yM0VfeWk4eHcyZkVWdXIxalJoSTFPb0hVX01NbHRwVnlES1k3cw?oc=5",
+   "summary": "XRP Price Forecast — XRP-USD ($0.7767) $0.83 Upside Target on $31.7M ETF Outflows and 1.15B XRP in Funds TradingNEWS",
+   "published": 1797272792,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797295261,
+   "id": "bbb1c7c2788bd1e0",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "13e460efa3e0c6ce": {
+   "title": "DogeCoin Price Prediction: 14 Days Guide Amid Muted Institutional Flow - openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGwtT2w3R1JETS01cGhwSXdWUWdyUWlvNllhRVJURVZhT0VURzRoLWJoQXVjRmV4VkJ1ZXlCTGlVUXlMdFdOTUE2TVBFdGZyRmVsQnNHWUx4UXFTSUFMTnlaT0pGSV9rRHp6c3lDYkxxWnk5TkhvM01kakpzWFFiamNHWHJveTBfdWRvT2hNUQ?oc=5",
+   "summary": "DogeCoin Price Prediction: 14 Days Guide Amid Muted Institutional Flow openPR.com",
+   "published": 1797293922,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797295261,
+   "id": "13e460efa3e0c6ce",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "009f97c9c056a9b2": {
+   "title": "Dogecoin Price Tests $0.047 as Whale Holdings Rise 2.22B DOGE - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNakwxWTd0QW9qTjRxTmp0M3JwR1M3RFU3dVJURERBWTNOZFN5LTM5c3JEMUdYbnFPYnRIdG1OWV85S05mUUY2c0d2YUdPMmVUbzNmekNnZVZvVlQtQmdFN1RleXEwTTZlQXRCUS04OENqSUR2VGh6UmJCQXU5OFNjdWJMbU9ib2JubWRJZGtzbDZLZ3ZZZ2N2c3dBN1I2S3JfdXNjTWtHWWNBUlRTY2pLc25LMEQ?oc=5",
+   "summary": "Dogecoin Price Tests $0.047 as Whale Holdings Rise 2.22B DOGE The Market Periodical",
+   "published": 1797294602,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797295261,
+   "id": "009f97c9c056a9b2",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f0d0f1e3dfaa9a5": {
+   "title": "Strategy Buys Another 500 Bitcoin, Spends Nearly 13 Times as Much on Share Buybacks - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzBNN0pGTy1WbDRRTEM2dXZJLTFfTUNiWS1TYm5YcE1oZkRORkxXaTlfdFVvSk1rNkJrNmFYX0pucExPaXh0MDl4bW5BMUVZSTFYQ0txNUY2czd0VkItTW01ZjQ0V0tLdVIxR3VpWjVpNmQ1TzRfcF9oQnN4cy1xclMtZTQ2UTcyLWFjUnBxVDQxYktmcFB6TlBXbUxMRzhKQkk5Nk5FR3JLMVVGd29MUmxXSzVlX2RnUy1nMWd3?oc=5",
+   "summary": "Strategy Buys Another 500 Bitcoin, Spends Nearly 13 Times as Much on Share Buybacks Koin Bülteni",
+   "published": 1797254392,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797295261,
+   "id": "9f0d0f1e3dfaa9a5",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "699b1ca4ab46849a": {
+   "title": "Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test. - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2pOOElVRUFvNkJ6cVdjRVp0ZFNGSlZjRDdVU0pFR0lKb2JxZENDR29BR0hUZ09fTm10cDlLMUU5ZVBkZVpoUDRjbFAwc0lWRXUwVFd2eS02RU1hZDhTelV6d1o0eFB3Y1FBcEgyRkNmWXYxT1VUTktGRHRWZE5YRGxjTzFMWXNlOGF6VVpYMk9sMWllcTA5M2tKU1N4ZHVfTlVEbnF5Wm1JQQ?oc=5",
+   "summary": "Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test. PYMNTS.com",
+   "published": 1797294732,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797295261,
+   "id": "699b1ca4ab46849a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e89e0abcb0ec392": {
+   "title": "Nvidia erases Huang comeback rally—and then some - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmo5ZjRTelBQUWdpOTI0cEhsUkMtTEt4TEphM0doUF9TVFV4TVVNcGFyam1OaFNFR2R2QkNzRTVXVEJCZUlDeVJNVHBlNXVUMUZKY0p0OExSU3pNeDlQOEhUSnBuYTV0bk1YWjlaM2pDRVY1XzlOeThqTTRVNHpETEdMWVA2RjF0LWtncE9kSzJiT0dlYWZERF9wRVB5bWps?oc=5",
+   "summary": "Nvidia erases Huang comeback rally—and then some Yahoo Finance",
+   "published": 1797286455,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797295261,
+   "id": "2e89e0abcb0ec392",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3e765552f5e1f3d": {
+   "title": "Kospi slips as AI, Fed worries linger - Korea JoongAng Daily",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUkFGaFNXSHVTU0JvUUdnWnVMZDRSTlZ4UjZoYkk3RXdRR19MMGp1NE12VUlmREFyRnJIcGh2NlppRVpKeDN4SmpybjdybmlxQ2Z1XzRmYTFpbG9PaEhCVmp5YVFCSE4yUy1CZE5qVnd1SFdkZjNFX3U3WVhEaVlPQTZzSC1tNXE1eUV1b1dTZmVUTEU?oc=5",
+   "summary": "Kospi slips as AI, Fed worries linger Korea JoongAng Daily",
+   "published": 1797294605,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797295261,
+   "id": "e3e765552f5e1f3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d96f3d38809f568": {
+   "title": "Seoul shares open lower amid concerns over AI trade, Fed rates - The Korea Herald",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJc1FYY3oyZUpsM1p5OTBnV1BjcWpUeDBVTkMzMkgwYjd0WU9uNGZ0SXZqOHk0YWJBc0xnOGRGTW5yeEFFU193T1pFTVptZHh3NUQ0RVpoSQ?oc=5",
+   "summary": "Seoul shares open lower amid concerns over AI trade, Fed rates The Korea Herald",
+   "published": 1797294597,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797295261,
+   "id": "7d96f3d38809f568",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0255839c8d1b2531": {
+   "title": "Global Re-Tightening Domino: U.S. Followed by Japan, U.K., Eurozone Rate Hikes Expected - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa1pPSVNJZGwyUWxZYjVhTzRkSmkzV2k2dlJuSmRlLWExOFpjZmlHZi1ZTERLSy1uV1llOVJvdEQ5N2I2VGFpQ3ZxZUVxNXh1UHFENzhXZDZSc3F4YTFmajlHY1dpUzRyV1ZHVHgyMERpSjJzN3p6TGRabS12VnJYeDQ3U0hGeU1JWll2WHRB?oc=5",
+   "summary": "Global Re-Tightening Domino: U.S. Followed by Japan, U.K., Eurozone Rate Hikes Expected 조선일보",
+   "published": 1797294196,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797295261,
+   "id": "0255839c8d1b2531",
    "score": 0.0,
    "words": [],
    "coins": [],
