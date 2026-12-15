@@ -1,43 +1,5 @@
 {
  "articles": {
-  "c58c736c9bff5cb9": {
-   "title": "Bitcoin’s next halving is about 70,000 blocks away - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uV2RaNVlPenRrSXhpNktXUHdxZHgtOVo3NG14RGdxdDFhcGNyMG1FNXdleG1ISG1NSW4zeXIwbG01NTNTal9MdVo2dGtKNG10eVVvOXJGcEc?oc=5",
-   "summary": "Bitcoin’s next halving is about 70,000 blocks away Cryptonews.net",
-   "published": 1797182278,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797182462,
-   "id": "c58c736c9bff5cb9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb9a4d3e91e6db9e": {
-   "title": "Crypto Ponzi schemes: warning signs and real cases - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkE5UlJobEJfaHJxZld6R3RIYVVlUUVCMnJHOVRzcXpRNTlLM3hfUWRVN0hSME1Eam5uQ0t1bHQzQWhWM0drcmQ2Y0NiUUdGVVBTemg0dmI4a3lHeUVwaFdrMjU3ZlRzNmFacTdEaDNOWFFFNGQ5SGlua28zLUduSy1zeF9QT0E?oc=5",
-   "summary": "Crypto Ponzi schemes: warning signs and real cases CryptoTicker.io",
-   "published": 1797182211,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797183069,
-   "id": "eb9a4d3e91e6db9e",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e81bedaff7964211": {
    "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
    "link": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
@@ -95,25 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "06680b02386e7ea8": {
-   "title": "Multi-Strategy Hedge Funds' Impact on Market Selloff in 2026 - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90d2JPbDFQZXZ6UzhsOUVWSnhkVkUzd21SdFdiM3pQUnFGMGRLeTJQbV9xYmd5cl9iRnVfTzRRUmN0cVhSWVdCY1BZdU90M0o4dWI0cENENGZZbGpua0RYWTFmVVZCMEhCaDBJMi1sLXZqOEk?oc=5",
-   "summary": "Multi-Strategy Hedge Funds' Impact on Market Selloff in 2026 The Cryptonomist",
-   "published": 1797182218,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797183575,
-   "id": "06680b02386e7ea8",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "25fc3494cf3ebeee": {
    "title": "Visser: AI Uncertainty Turns S&P 500 Into a 'Meme Coin,' Boosts Bitcoin Case - BigGo Finance",
@@ -189,25 +132,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94d3092315646cdb": {
-   "title": "Giant Bitcoin Miners Are Selling BTC! Their Bitcoin Amounts and Production Costs - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1MW5rMmh1S0FMdHlJVVg3VnFyNFZITjZpelE2bkFEZkFXaUxOSHFfc0dGcEY5YlJ4aC1haFhNMEhlYTFFS2ZCZkhDaVJCeEFkTk9vaEFWRQ?oc=5",
-   "summary": "Giant Bitcoin Miners Are Selling BTC! Their Bitcoin Amounts and Production Costs Cryptonews.net",
-   "published": 1797182281,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797184891,
-   "id": "94d3092315646cdb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -600,23 +524,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "98edfaf5a8f9dc70": {
-   "title": "Is Broadcom Stock a Buy Right Now? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMV9NSl9SNGo5SDdGVnpFNTcyMENRVHpZNzdtdFRpN0RZa01RZFo5QVZBSEJWRFZOUWJwN0Q2MzlzRVhkM2tvNHgxUThFY0ROVkRoSHN0b240c0lDTU9FVUNwN1E3RUtOMlNYY1VnNlJTYUhtNG5sS2t6R3F6SGJGX2hSa0F3U1lhdjU3SmxjNTdXd2RGcHBUbVFMNnpRSFp2VGFNU1dmaTdDaXNTVXlMbGlKejhhakwzOVE?oc=5",
-   "summary": "Is Broadcom Stock a Buy Right Now? The Globe and Mail",
-   "published": 1797181918,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797187858,
-   "id": "98edfaf5a8f9dc70",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1235,25 +1142,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f6bc488181e59482": {
-   "title": "Jensen Huang Got His Nvidia Job Back. A Dec. 17 Senate Grilling Could Blow Up His Comeback - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR1FfbXVsR29DMm5vcE1HTDFnbjE0YlNpdFhJcTVYT2Z4WERzYTI3NDBWNkV5MXdmeDRkbkZtZUdoMkNoYlYtLXVOU1JEMzJacHJmQ0Z2NFZ4bGdycEExUVZySDFQVDBOcTNYN2ZZRVk5Mm8wYjNWQjFVYkRMUlRCdGhUcjdPeHlwZlQwNk0xaVNBTFRsVFJxeWgtUXdiNTZvMDVmSDJuYk5rZkRpY1VzRlRLbEM3c29pNVlZRHRZUExCZlF3OW05QWJySGtxOHpBTE1BSkVjTGpYY05nclIxcTJ5QzdzYXlfaDI3N2NHSnpDeWtBdDdTcTYteDB3MmQ1WUdn?oc=5",
-   "summary": "Jensen Huang Got His Nvidia Job Back. A Dec. 17 Senate Grilling Could Blow Up His Comeback The Globe and Mail",
-   "published": 1797182160,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797190863,
-   "id": "f6bc488181e59482",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2038,26 +1926,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "ba131519761a5877": {
-   "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRDlzODJPWTNPRHljZ2ZmX3NGUzY3c3JrVm5uYkpYSjczUUFrQjNXZURlYk9GMkxmaE1ZZ0JsSlJlbWZ1cU1TN25mc0pGWl9tVnUtVWtFdzQzbUcydmNLMG44d25kT01PdE9zei1rQlF4LXNfOEFCdkozcUoxMkZiNUt3VmFBb0g2Z29tYmlYRWZDNWNMYkgzNS1hTUFleHZjeHl3SkpR?oc=5",
-   "summary": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out FOREX.com",
-   "published": 1797182458,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797195069,
-   "id": "ba131519761a5877",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7c5e99e2ddf765d6": {
    "title": "Reflect freezes eHYUSD withdrawals after the Hylo exploit cuts its value by 78% - Startup Fortune",
@@ -3789,23 +3657,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c53237168df92671": {
-   "title": "SEC Grants Full Registration To Three Cryptocurrency Exchanges In Nigeria - The Trumpet Newspaper",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeWpYSFMwOW91UHlBR01VVnFRdEdCdEZ3ZjV5bVBMZ01RSkR1YVVQOUNjWHZFSmpFaGx1bHdrUDM0TWhmOWxMUjV1SmRlVXdHQnZzeFRfaV8yRW9NcERJUkpqcmpMVlR1MEFnUWxzeDdLWkFjcUdLOUh5LVZXY2Z6NktDdTJ4SjdvMktPZXN6REhnUjBwd0otUGRrMm0?oc=5",
-   "summary": "SEC Grants Full Registration To Three Cryptocurrency Exchanges In Nigeria The Trumpet Newspaper",
-   "published": 1797181866,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797204061,
-   "id": "c53237168df92671",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "84022f4228e4cf67": {
    "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4019,23 +3870,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f135028e3a785547": {
-   "title": "CBN Opens Virtual Asset Office, SEC Registers Three Crypto Exchanges - Head Topics",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUhOengzbEtoRnJLdzFHMThjYmh2VV9ZNjJYWnh0b1lZRkZkTHVOVUJ1cEhvSXZkNS1OcldvZUg1WGtMQVpEazRpX3RjN1hkQUV1b3pmTGRYcXBoTE55T3dDNFA4WHRCbjNnRWhCVTZJS2daSGhaVDdyOVdZRkF0WGJPZjNKQU4xdmprdmZzeUtDZk5FVHFlQg?oc=5",
-   "summary": "CBN Opens Virtual Asset Office, SEC Registers Three Crypto Exchanges Head Topics",
-   "published": 1797182400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797204676,
-   "id": "f135028e3a785547",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -21741,23 +21575,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "acadd2ebb83a0d0d": {
-   "title": "Russian State-Backed Firm’s Wallets Received $10.4 Billion in USDT in Six Months - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzdtQUNFZ2VSMGdRd1lNQXgxR3dzdlN5UUpCMUxwclQySVJCYnNBN3hyMDRlNkFyZlNmV0tnVFFnWWVNUldnN2JFV3R4VmdoT1dXa18zOEk5RVd6RVkxeFdBb3kxaXJwZXpUcUEyQnc3cFE1VGhYSmFVaFpxTG56RTBITEczWEdRU01Ca21XejVJNnozR2tLMGpDNURzSDNSbF9DRE5QOWVNTGFNZzBjUnNRS1NPRVBK?oc=5",
-   "summary": "Russian State-Backed Firm’s Wallets Received $10.4 Billion in USDT in Six Months Koin Bülteni",
-   "published": 1797182192,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797250864,
-   "id": "acadd2ebb83a0d0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -40627,7 +40444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "33814e2ed799d10e": {
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Arizona Daily Star",
@@ -41739,7 +41556,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8dbba4d3efaccd4d": {
    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
@@ -51684,7 +51501,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0d38dd3a1d21a68f": {
    "title": "Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers - Yahoo Finance",
@@ -56631,7 +56448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2a66de01e2441a99": {
    "title": "Below $0.80: Ripple Price Forecast as XRP correction deepens - www.tmgm.com",
@@ -57163,7 +56980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8bb87bb75b457c8c": {
    "title": "XRP (XRP) ETP Set to Open to Italy's Retail Investors on January 11 - Cryptonews.net",
@@ -59138,7 +58955,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "7c371706f58b4ac5": {
    "title": "Cathie Wood of Ark Invest Is Buying Anthropic and Selling Crypto ETFs. Here's What Crypto Investors Need to Know. - The Globe and Mail",
@@ -59174,7 +58991,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2c0beed506daa173": {
    "title": "1 SHITCOIN to SOL - shitcoin to Solana Live Exchange Rate - Bleap",
@@ -59231,7 +59048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "bebe6722289aeb54": {
    "title": "Evernorth Treasury Increases XRP Holdings to Over 500 Million as Active Management with Execution Partners Begins - GlobeNewswire",
@@ -59843,7 +59660,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "79d0e09ca76f985c": {
    "title": "1 WHITEWHALE to SOL - The White Whale to Solana Live Exchange Rate - Bleap",
@@ -60772,7 +60589,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "31b44f7a703d16aa": {
    "title": "Ripple USD (RLUSD) Revenue Hits $8.77 Million in Just 30 Days | BSCN - Howl.Link",
@@ -62329,7 +62146,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "10f3d54142063e84": {
    "title": "1 TERRAZZO to XRP - Terrazzo to Ripple Live Exchange Rate - Bleap",
@@ -62348,7 +62165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "6486eb3fc4d0c6d5": {
    "title": "November 2026 PPI Inflation Data Falls to 5.7%, Fed Rate Fears Persist - CoinGabbar",
@@ -62680,7 +62497,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "68b5640d230134b3": {
    "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections - CoinDesk",
@@ -63116,7 +62933,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "ade90f05a7c408e7": {
    "title": "1 COMPUTE WAR to ETH - AI Compute War to Ethereum Live Exchange Rate - Bleap",
@@ -63137,7 +62954,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "35cc70226f8c28fe": {
    "title": "145 Blog Posts To Learn About Solana - HackerNoon",
@@ -63177,7 +62994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "c09c59f1578de483": {
    "title": "Ripple’s David Schwartz Pushes Back After $15 XRP Bull Tells Investors to Quit Their Jobs - Yahoo Finance",
@@ -63746,7 +63563,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fdd77065f9462846": {
    "title": "Solana stablecoin ramp volume hits daily record of $152.6 million - Crypto Briefing",
@@ -63786,7 +63603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "4f9382019f7f4e96": {
    "title": "XRP vs. Monero: Could XRP Ledger Enable Private Transactions? - Coinpaper",
@@ -64065,7 +63882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "113cace6f9d39128": {
    "title": "1 SHITCOINERS to BNB - Shitcoiners to Binance Coin Live Exchange Rate - Bleap",
@@ -64180,7 +63997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "120b35984d12aec2": {
    "title": "1 SUPERBOWL to XRP - SuperBowl 2027 to Ripple Live Exchange Rate - Bleap",
@@ -64408,7 +64225,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f336809562df6a8f": {
    "title": "Grayscale Says Only 5 Chains Have Quantum-Safe Wallets, Sui (SUI) Is One - Cryptonews.net",
@@ -66500,7 +66317,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c4e5d781965b07f5": {
    "title": "GM Names Autonomy Veteran Sterling Anderson President",
@@ -67101,6 +66918,179 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "6bd90d4a3bc58c92": {
+   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+   "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+   "summary": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
+   "published": 1797354936,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797355262,
+   "id": "6bd90d4a3bc58c92",
+   "score": -0.124,
+   "words": [
+    "bearish",
+    "down",
+    "recovery",
+    "strong"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0a40d6d7d10df8a": {
+   "title": "Why are more and more investors looking to exit Ethereum staking? - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnVRalhLY3I3bDlDVDFWbkFvYkozWHB3MU5WSnZ5TnhtVl91MmhlTFdFUDZYUDZDZC1KbVR5X2hFeWdNb3pMQkdkTUE1SXFBaHE0Qm1IQ0g1SjhuaUtrMGFnMGlaRnJwcGdadVdVMk00a2pVbks0X0paUkd1NzJsZ2d4ODdtM2NYWlphMDN2RGt1cU9yNFJvbg?oc=5",
+   "summary": "Why are more and more investors looking to exit Ethereum staking? Observatorio Blockchain",
+   "published": 1797341158,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797355262,
+   "id": "d0a40d6d7d10df8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d6a854d16616fd3": {
+   "title": "Hyperliquid out-earned Ethereum and Solana combined nearly twofold in November, Delphi Digital says - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWlVQUHNSQnF6eXdyRTRoalo0R1VRX1dnVng5YVRSbjFqMWxQakdJanpkMm0wQTdIVmoxdkwyYTBJQTBSNTBQZHVRNFZRcWMwRk9zcVhZWERQbno3NEVMVllDR2QtQV9ZaEk1c1ZiMmVTd0ZKZTgwTnI3MFFMb2pMWnFCelF0MHlI?oc=5",
+   "summary": "Hyperliquid out-earned Ethereum and Solana combined nearly twofold in November, Delphi Digital says Crypto Briefing",
+   "published": 1797354536,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797355262,
+   "id": "6d6a854d16616fd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a3cdff7b4133b5f": {
+   "title": "Why is Solana still falling? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXNFdDhWSERUQWRtM3FIZkUwRGxiUURnTWZBQkVtR1Bnck95NFFYYVpUb0JFRnJmOE40dkwySGpZb0w0M1dIT0ZPNnJRcEFnTEhYZVo4cXpqY0F3eEtrdnUxaTBzV2x4YVZ6RTBtWDNqQVR3bjgxcGx4cTVYdjJiYm1wYWNXZEV4YXVoemFOZF9oenoxd0h0Y2ZZa21hTTFiZjRsbEhhMVRUZWstcWFXZFd2SnpFcUtBYXJGbGFB?oc=5",
+   "summary": "Why is Solana still falling? FXStreet",
+   "published": 1797354765,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797355262,
+   "id": "5a3cdff7b4133b5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "025684e8b510870c": {
+   "title": "Decrypt Integrates MoonPay Crypto Deposits - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NSXJWUFc5cURLcjRLc2U5SUNONDk0a2ZxM2ZHUWdmaUxaRWdNWTdvdGIxTzhBRzRhdjJN?oc=5",
+   "summary": "Decrypt Integrates MoonPay Crypto Deposits Howl.Link",
+   "published": 1797354786,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797355262,
+   "id": "025684e8b510870c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba2fa674be3af069": {
+   "title": "1 $FINE to SOL - 没事狗 to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKMk1WMkh3ejZkVHdwV2FETTQxdENJUG51VEZrTjVmNTdLYjRpbkJKMWRaTlcwdFRzR2NGaXBWOFpHZUhqY29QdDlQUHdEQ3FKRF84aWh2dlRzU21nQi13UnJQZ2ZGYWNWUGJuM0JCV2ZmcjVfWGJWcjliT25Edw?oc=5",
+   "summary": "1 $FINE to SOL - 没事狗 to Solana Live Exchange Rate Bleap",
+   "published": 1797330541,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797355262,
+   "id": "ba2fa674be3af069",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a79d37a73173f510": {
+   "title": "Uphold Launches XRP DeFi Earn With a Targeted ~3% Yield in XRP - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUVVTW5IZUhhMGxjNTdsRi1FT201dGZlMWJiNW82enVVN0hHcmdObnhfTE90eUdlMmZOcnhtUEpVbEVZa3hkNTl1UXZfVmRSRDdmdXBRMGpBb1Y2ZnRMZU5PTHlxMUVQUW9HMEp0cjZYOHcxUzNBZUVYdjNOUWV4R0hPVQ?oc=5",
+   "summary": "Uphold Launches XRP DeFi Earn With a Targeted ~3% Yield in XRP CoinGabbar",
+   "published": 1797354360,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797355262,
+   "id": "a79d37a73173f510",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58c9f05e39db3eda": {
+   "title": "US banks are pushing for stricter crypto leverage limits and even 4x may be too high - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGpNallZdThTMExnUFEzcTNQZTJOSTByRDMxOXNmcG45S3BORjhkc09YUk52VW5GSDFTcDV3SmZGbEdjSUdnYUNYeTlzMmhTVGZKa3hxQXUxM25reGR4ZTBwd2RoTFZxWldlQUlaMTg2SHVVNTNxUG1NOE42Y0JFZ3p4cW55Q09kV3VBWFdEdnhoNFM4ZVJiZ3h5RERXaERjQUt2ZS1Kd2FoQTl0WlE?oc=5",
+   "summary": "US banks are pushing for stricter crypto leverage limits and even 4x may be too high CryptoSlate",
+   "published": 1797354059,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797355262,
+   "id": "58c9f05e39db3eda",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f63daa8846ac211e": {
+   "title": "US Community Bankers Seek 4x Crypto Leverage Cap, 2x Under Reg T - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0SmtVaUNXVDBqNXRLZEdST1FXU011eXFTc3l5TVowV25rQm5YejM1U1p5TEZTRHZ1eFBIZzNVTnIxcUVxbWY3UmdmeVRFT3luQkJPZWRRZjNFdlU?oc=5",
+   "summary": "US Community Bankers Seek 4x Crypto Leverage Cap, 2x Under Reg T www.tokenpost.com",
+   "published": 1797354348,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797355262,
+   "id": "f63daa8846ac211e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
