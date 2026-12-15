@@ -1,27 +1,5 @@
 {
  "articles": {
-  "f70683ba36189ddd": {
-   "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHdleEF5V18wa1dMY1dBdkd3QlRyUkZxRGZhcWI4OUgteDNMWVdiWkxNRVVQdlhiUGMyQ0ZNUkU1VWN3NHd6VmlsckpEX0Fsbm1kc3YxRnY5VzhsRlBGZklSSVlUbnNUZG5TUy04TjNYWjNsX3lYMjh1ekN1V054VDhuY0xVNk1MVXA1c2xERHBXOUl1NFZxalJWdi1CTVpHb2NPMw?oc=5",
-   "summary": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows CryptoPotato",
-   "published": 1797151020,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797151759,
-   "id": "f70683ba36189ddd",
-   "score": -0.149,
-   "words": [
-    "falls",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "732e7003cb53e133": {
    "title": "Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ybzljRmVad0QxZHN0ZHl5VWlYNkpTdV83WnZ1TVlSbXkxQjY4ZG9oMUxvLW9RV2J3amhSQWRzNGVjcWoxQml6ejdzX2M5dVdyRWxHSzhoVkNqX2YzaG9YY2F5SlM0UVcxemdzMXZNVHpOVnFBZ25IM1hSZnB2SUU?oc=5",
@@ -40,42 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bd4dfe115cdaeab7": {
-   "title": "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says - Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzZoR0s0YWtPTGZ5SjdNWmVndDlhMDhaWWZxU0lSeXJqUHpaaGU1Q3BQQzNsZWNXQ0RJSW5LRXBYZDF5b3U4RFh0MTMxbW16dDJLejhkcFRoRThERVk5TENvNFhpaUlwMTdVSV9PMzJEZXQ4Ump4UmowYXRNVkFDeUFhQkd1eGtfV0luMTFIcnVPOWx4ZUE?oc=5",
-   "summary": "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says Pasquale Pillitteri",
-   "published": 1797151123,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797151759,
-   "id": "bd4dfe115cdaeab7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ff905f6d931accf6": {
-   "title": "Dollar Rises for Eighth Straight Week vs Euro on Fed Rate-Hike Bets; Yen Stuck Near 161, Intervention Watch Persists - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iLWkySjQ3OUtTd1Z4OXczcWZfYjJlMWd2cFBZM21Oc1NiQXJpQjFjQUJIcmk1SUpjQXMtMWNQd0FkQ0paMUJWOXE4RkN1cWZvVlB3Y0RoSXc3clBXRkxBbE1Ya1lsYnFaMUlXeWowV3RuMkpDbHc?oc=5",
-   "summary": "Dollar Rises for Eighth Straight Week vs Euro on Fed Rate-Hike Bets; Yen Stuck Near 161, Intervention Watch Persists BigGo Finance",
-   "published": 1797150900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797151759,
-   "id": "ff905f6d931accf6",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a5c44577fa0288ab": {
    "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It - TIKR.com",
@@ -26010,7 +25952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "775ec63e33b6022e": {
    "title": "Bitcoin Briefly Slips Below $47,000; Kimchi Premium at 1.57% - bloomingbit",
@@ -26435,7 +26377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "d4969adf3667cab6": {
    "title": "Bitcoin Braces For A $12 Billion Christmas Options Expiry - Cointribune",
@@ -26987,7 +26929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b2dd4679a847d0af": {
    "title": "Nvidia Is Changing the Way It Supplies Its New Chips. Here's What That Could Mean for Revenue. - Moomoo",
@@ -28623,7 +28565,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "790c0f66dec9faca": {
    "title": "Is Bitcoin's 17% recovery a bull trap before another brutal crash? - TradingView",
@@ -28987,7 +28929,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1ac5340fcf22bd7e": {
    "title": "Litecoin price Today at 8:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -29847,7 +29789,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "43b75f99dd782806": {
    "title": "Bitcoin Snapped Its Losing Streak, While Ethereum Remains Range-Bound: A Trader Weighs Up Possible Market Scenarios - Incrypted",
@@ -40052,7 +39994,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2f17a603c7c92697": {
    "title": "“Just Under 80 Percent” of 2027’s Expected 16% Earnings Growth Is Tech, per Liz Ann Sonders. Nvidia Has to Deliver - TIKR.com",
@@ -61439,7 +61381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bda845b076fe6901": {
    "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof - The Block",
@@ -62254,6 +62196,187 @@
    "score": 0.0,
    "words": [],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cd9fd8e527722cc": {
+   "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+   "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+   "summary": "Bitcoin dropped its lowest level in nine days, while a broader sell-off swept across US and Asian equities amid macro uncertainty.",
+   "published": 1797323912,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "6cd9fd8e527722cc",
+   "score": -0.91,
+   "words": [
+    "sell-off",
+    "selloff",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a064c40362909176": {
+   "title": "Bitcoin hovers near recent lows as crypto selloff deepens (BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzdBQVE2SzdNSUZLVWJEcFhXdkVZZXpSU0doejhXemJ3Z2NZNTlfTlJUdWY0d2NNR1dDRXhLa19Hcm9xcFpGREdsTTQ5b0hEVzJUbktPdzJSeV9mN0R3TVRlRmYyeThSV2NZT0huZWI3blowa0hjWUREMV9SYkktUURWRzhTbU54cmk1dDZ3aVVPak42RHhhTEROaw?oc=5",
+   "summary": "Bitcoin hovers near recent lows as crypto selloff deepens (BTC-USD) Seeking Alpha",
+   "published": 1797323795,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "a064c40362909176",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "55c230ddda7ecda8": {
+   "title": "Bitcoin Holders Move $39 Billion Out of Addresses Vulnerable to Quantum Attacks Since NSA Warning, Cutting Exposure From 35.9% to 31.5% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQX19ha0RESWV6R1ctaFNQUlpjYndMSE0wOHZlUVBUMnVJTFc4LWROd3FFWWZJaUNMR2VBeHg1eDlYUVFuZkMtYXR4NG5LVjJBVVA4UU0xcmVaT01CTlljRTZDT3p5U2JiYk40TmRmM3VONkJlZkpCd2pkc2dvLS1BWWU0NWtlUE9sbFdYZXN4RDFleTNVY2Q3ak5uZWw3WVZBdnlyd0JHTG1VOExhcnBaOUpKX3h3YURQRVVuRTBNdkQtUFpKWktvbTM3ckNmQURvNm9fN1BGRjRMQmJVU3ZOeUY4SGNfUmxycU9aQUNDQUhzZnI4MVdsZmc0Nkd1UFBYZ2dVR196ZmtVX2lxTWE0ZlJWYkFTbDRyLWc?oc=5",
+   "summary": "Bitcoin Holders Move $39 Billion Out of Addresses Vulnerable to Quantum Attacks Since NSA Warning, Cutting Exposure From 35.9% to 31.5% TradingView",
+   "published": 1797319800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "55c230ddda7ecda8",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fcc9aa4995b9ee1c": {
+   "title": "1 ETH to HOMO - Ethereum to horseonfomo Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VZmFRUnFiZUNNUUsycGpaR0xpQ1ZOY2JaXzBfMFdYNXJNMl9GQjNVcFpTeW9pNU9HWXFrT203aWlMTnRybDFRaElqVnNMY2ZVUjN6V0hsWmNEREJJdFc4N2RWM28?oc=5",
+   "summary": "1 ETH to HOMO - Ethereum to horseonfomo Live Exchange Rate Bleap",
+   "published": 1797318445,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "fcc9aa4995b9ee1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2918bff51d99d269": {
+   "title": "GTFS on Solana: What the $GTFS Token Is and How to Check It - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXppZC1qQmJsc3Q2LV81QW9xSDN4YS1JeE9IbDZQZTR3VVBHLVB3dC1ZZ0lQMzQ3WDAwWDhfMmIxLXdpQW1xQnIyVlRYNmtXSzQ0N1NjWnpwT2JfYzhDdGtkbXdYUGI5TVNvNlF0c01YdFhmYk8tTl90bEZVaEFFYmpWdzJTdkFMdXc?oc=5",
+   "summary": "GTFS on Solana: What the $GTFS Token Is and How to Check It TechBullion",
+   "published": 1797318901,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "2918bff51d99d269",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6098672fc4b6022": {
+   "title": "Bitcoin Tumbles to $44K as $660M in Crypto Positions Wiped Out - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TemJDRVUyd1Fadm5VZncxRFNrSVVSYWhfd3E5b3dqZHhWNWNjWjA4LVdNNFRwZFJTSWFGWkVyWmVINnRwT09PMmVfanVuaG5aOHVUcktraHc5WE4wX2xMRG5XSE9sQWxVdHNhcW1oZEpyNzJfRlE?oc=5",
+   "summary": "Bitcoin Tumbles to $44K as $660M in Crypto Positions Wiped Out BigGo Finance",
+   "published": 1797323160,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "c6098672fc4b6022",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d8554ca31c5a150": {
+   "title": "Tokyo Stock Exchange-Listed WIZE Launches Quantum-Resistant Advisory Services for Solana-Based Enterprises - Iolite（アイオライト）",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUSXY3NFQyRVlkYThtSmp0YVZCam03d1A2dm1NVWdqanpTWGVSQThsVlVEM0VPQ1h3Rlh3YkNzZUNXdXVQcG9jaHBBWHJwSnM1WDVuOA?oc=5",
+   "summary": "Tokyo Stock Exchange-Listed WIZE Launches Quantum-Resistant Advisory Services for Solana-Based Enterprises Iolite（アイオライト）",
+   "published": 1797318981,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "5d8554ca31c5a150",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c912a3166eacd5c": {
+   "title": "Munoz vs Kawada | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGxsYlZRWWtGWUNQYVRrM0lXdFVJYTNfUVRUZ0JJTXVPODU4SzB6TnFyZ1I3a0ZQdWVtTi1fRnlWcmFrRlhOSFhYbVJHX3hSTFQ5TktHMjhPSmNLaUlRb0xIVlhwWmJZVW81R3JVTVVnU1JhcnpkZy1MeWs4YUlfZllXbG83YkI3Ql9pTE5SaWpuSmRBRVoyeHFJZ0hyanJKU3M1Qk45dHZIcHNqOFNySFFhTHMyQzg?oc=5",
+   "summary": "Munoz vs Kawada | Prediction Markets Coinbase",
+   "published": 1797286920,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797324063,
+   "id": "3c912a3166eacd5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae2d6e14eb1a431b": {
+   "title": "Bitcoin Slips to $45,000 Range as AI Regulation Talk, Anthropic Stock Jitters Weigh on Prices - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TzRRd1J5OGhiSEtNUktTd1I4cnZNRDdUZ0h0TkpyS250Z1NTUDItS3lRdklKQ0VoeUVjUU52SVMwWFhpNldoS3p5OGUtcFRRMHJvNnV6VWRIVkx3elhPV1BFaUlmaUg2N21RRWtaem5zSFVGdEE?oc=5",
+   "summary": "Bitcoin Slips to $45,000 Range as AI Regulation Talk, Anthropic Stock Jitters Weigh on Prices BigGo Finance",
+   "published": 1797323160,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797324063,
+   "id": "ae2d6e14eb1a431b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
