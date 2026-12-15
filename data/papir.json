@@ -16,15 +16,15 @@
    "risk_usd": 20.62,
    "notional": 1536.35,
    "entry_ts": 1797291548,
-   "checked": 1797296492,
+   "checked": 1797297070,
    "reason": "„Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for “; sentiment BTC −0,16 (153 zpráv za 24 h); trend: cena 45 664 $ pod 50h průměrem 46 974 $; RSI 14: 31",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.64,
-   "last_price": 45554.7,
+   "unrealized": 0.46,
+   "last_price": 45619.4,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5681,6 +5681,10 @@
   [
    1797292903,
    2064.7
+  ],
+  [
+   1797297070,
+   2062.52
   ]
  ],
  "next_id": 73,
