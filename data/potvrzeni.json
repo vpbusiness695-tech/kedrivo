@@ -53,16 +53,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "BTC-long": {
-   "coin": "BTC",
-   "direction": "long",
-   "since": 1797187858,
-   "until": 1797195058,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
@@ -116,12 +106,10 @@
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
-   "since": 1797430271,
-   "until": 1797437471,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1797433200,
-   "confirm_price": 423.03
+   "since": 1797447061,
+   "until": 1797454261,
+   "status": null,
+   "trades": []
   },
   "XRP-long": {
    "coin": "XRP",
