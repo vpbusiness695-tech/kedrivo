@@ -3,12 +3,10 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1797419461,
-   "until": 1797426661,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797430271,
+   "until": 1797437471,
+   "status": null,
+   "trades": []
   },
   "BTC-short": {
    "coin": "BTC",
@@ -117,12 +115,10 @@
   "BNB-short": {
    "coin": "BNB",
    "direction": "short",
-   "since": 1797419461,
-   "until": 1797426661,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797430271,
+   "until": 1797437471,
+   "status": null,
+   "trades": []
   },
   "XRP-long": {
    "coin": "XRP",
