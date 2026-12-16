@@ -73,8 +73,10 @@
    "direction": "long",
    "since": 1797393065,
    "until": 1797400265,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797397200,
+   "confirm_price": 42.74
   },
   "ETH-long": {
    "coin": "ETH",
@@ -176,8 +178,10 @@
    "direction": "long",
    "since": 1797387059,
    "until": 1797394259,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
