@@ -1,46 +1,5 @@
 {
  "articles": {
-  "23c60ec6496ae731": {
-   "title": "FBI and Partners Disrupt Akira Ransomware Network",
-   "link": "https://thedefiant.io/news/hacks/fbi-and-partners-disrupt-akira-ransomware-network",
-   "summary": "Authorities seized or disrupted more than 300 servers and domains on Dec. 9. US officials also reported about $3 million in USDT seizures from the wider investigation.",
-   "published": 1797265158,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797265269,
-   "id": "23c60ec6496ae731",
-   "score": 0.05,
-   "words": [
-    "investigation",
-    "partners"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62016562b22913df": {
-   "title": "Ripple Price Analysis: XRP Escapes Channel Breakdown – Can the Recovery Last? - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmJDTFhvTEMwcWNwaVEwNXZkZzBSSmZXd29XcVVRbE1ONW1Lby05aV9SNE12LWVhT1RTWWs3VzREdE85WFM1WGtVbGkweHJvRmdOUmo5aU80MUpzdVRwSGZNSGZKV04xMXJvWXdNNGhTcGc0bW5aTmFiQ0JCOC1ORHU4M2NlelJXc2hCZHVHTXRmMU9CeXpyOEdlQlMtQnJH?oc=5",
-   "summary": "Ripple Price Analysis: XRP Escapes Channel Breakdown – Can the Recovery Last? CryptoPotato",
-   "published": 1797265080,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797265269,
-   "id": "62016562b22913df",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "50842283374feb5d": {
    "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
    "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
@@ -177,23 +136,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9b7d1bb5f2ac0302": {
-   "title": "Here’s How NVIDIA Corporation (NVDA) Outperformed Multiple Contraction - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTRvTjRaSFRYVDVvZGtDbnNUbFhIRlFNQ08zenNJTHd1cFlKQkMxQ2VYbTZKQlVYakVRRmpBV0tIMGh3b25SVXZlSjhOU0FEbDdpMkkySUhRdnFoWGU1YmttdmNjQWdKd3JiQTFyNGxDMUtBcDdFOVMyRDl0cnM0ck1EM3BFc2laMENTTDd3VjY4OVIwaUVQNDNHVDNRLWJtSm9wT1JnbDNUM0pyR1JN?oc=5",
-   "summary": "Here’s How NVIDIA Corporation (NVDA) Outperformed Multiple Contraction Yahoo Finance",
-   "published": 1797265074,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797266460,
-   "id": "9b7d1bb5f2ac0302",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "1796782790701cc8": {
    "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5",
@@ -290,44 +232,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "1b81d13198a3140a": {
-   "title": "1 PAYDAY to ETH - Payday to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02TFBZREpmSklpRVVIcWV5aTV3LVd3dUJlWnkwbnhQLWYzRW5FZ1A4UW1jM256eC1CenJ1Mk9wdDZqTEtEN1g1WU81VXMydGlzdXZydEJjVEV5UTdBUjlPRFpmSTJnYmZCY190VVRQQzA?oc=5",
-   "summary": "1 PAYDAY to ETH - Payday to Ethereum Live Exchange Rate Bleap",
-   "published": 1797264775,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797267059,
-   "id": "1b81d13198a3140a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
-  "eddd876cad100ae8": {
-   "title": "1 GOTF to SOL - GOTF to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5SWdweE1yTWRUeXJpU0czZ0EzanpkaDR6cTBFbnA0QmwzODdfOUZhQ0M0bmk0RHVqUS16dy04dk9odjUtazdwZmczXy1iOFRLQ09mbmlCNEgwRGpFRHdvOGxpN0xodXFwQWE3bUxB?oc=5",
-   "summary": "1 GOTF to SOL - GOTF to Solana Live Exchange Rate Bleap",
-   "published": 1797265133,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797267059,
-   "id": "eddd876cad100ae8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "16ec3dcb61b95455": {
    "title": "Hyperliquid ETFs Attract Inflows as XRP, ETH and SOL Funds Lose $68 Million - Coinpaper",
@@ -667,25 +571,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "df22d4ec541c65b9": {
-   "title": "Bitcoin Seen Supported by Leverage -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGxsUVRZSk9ZZGp2cThjYzgxY0dXSWZ1RXlUa0tmN2czRlQ5SHQ1SmJwc1dxSC0zN0xPU2ZYTWU2MkdrR2dHWlpGTExPSnQxX0Vid2thbWZ0U0VmVmk3QjJQS0Jyb2NUM1dUQmpPM2J4cjZqWktuV0s1WGxiYl9SU3FDcG5FWjVjV3hYUVRmV2FJVVZu?oc=5",
-   "summary": "Bitcoin Seen Supported by Leverage -- Market Talk Moomoo",
-   "published": 1797264928,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797268869,
-   "id": "df22d4ec541c65b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "98124bb3d0fe5512": {
    "title": "Bitcoin miners earn half their costs as hash rate hits record 133-day slump - Crypto News",
@@ -1060,25 +945,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "ab8c3c5d525156f2": {
-   "title": "1 DISNEY to SOL - Disney Coin to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBUUoyRXUtSC0yZHN1bXNGdTh5c3R2c3JqaXZISzM5ZXI1R1MtUEJyWWNyWU1oQ1NQY0N0WVVtc21rblhTcmt1d0RySzdCdjdDMEFxSDA1MHE4cU44SnQzXzdDRG0?oc=5",
-   "summary": "1 DISNEY to SOL - Disney Coin to Solana Live Exchange Rate Bleap",
-   "published": 1797264924,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797269483,
-   "id": "ab8c3c5d525156f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "557be6c21e4c7a68": {
    "title": "Solana Foundation releases post-quantum update with quantum-resistant signatures on devnet - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUc1VnZSZndHTGl0V1ZwS3FhQWtqM2RxTjZRcEJKMktyV3FFSTZrNkhYamwzZXdRSVJVaG5tOHZERmxtN082bHNsaC13TW1TQWhVckN6dnA2bS1mMUVmQnBNeTBWbW56VklPWkEtR1lSaklVdkZuRVJlNDVRYTB4NlhQQXBld2NPY1p3U1NZS3dsSTBWWFdERUIyQTlUUQ?oc=5",
@@ -1097,25 +963,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d0c727b5dec0e1ff": {
-   "title": "1 SOLCHY to BNB - Solchy to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hY3R2MExrMDBLY0k1UTd4LWhvS01aVmNRdmtPN0lxYlJORTBlckJYWDJJcTVtdDByOFZ0eGx3YVZyN3hTLVpkM3Z3THBLci1Bbkt2dlBfYWl0UDl6OEE?oc=5",
-   "summary": "1 SOLCHY to BNB - Solchy to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797265133,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797269483,
-   "id": "d0c727b5dec0e1ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "f947c84ea554ff18": {
    "title": "MyPrize.US Crypto Review 2026: Check How Crypto Works at MyPrize.US - Sportsgambler",
@@ -1149,63 +996,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "e750a282832890c8": {
-   "title": "1 AI to XRP - Agency Inu to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56Q0l5a2JHamYwelY3UDVJVnFKYV9Ka2d6NnJkSS1kQ3BmeTM3WlJJSFBlQU90dnRjbnYzc3JvcENxX3Z5TFNXWkhaYmNWR2JfakNFQjVpQzloSHcxQjg2NXJ0VQ?oc=5",
-   "summary": "1 AI to XRP - Agency Inu to Ripple Live Exchange Rate Bleap",
-   "published": 1797264925,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797270065,
-   "id": "e750a282832890c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
-  "689ff67ff173000a": {
-   "title": "1 ETCHY to XRP - EtchydotFun to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTEZMYWRaWmgtR0tZaGRyaU05NG5NV2MyalZod1B0YmhZUDlHanFwMUNtY0QxVUFWeEZjV0xLMmRzTTBFUUZ0RFdtWFJsbW5aRFpNdEY1UXJhbEgyYmRDTUhuYmc?oc=5",
-   "summary": "1 ETCHY to XRP - EtchydotFun to Ripple Live Exchange Rate Bleap",
-   "published": 1797264962,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797270065,
-   "id": "689ff67ff173000a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "49fe304e8edf7d90": {
-   "title": "1 PUMPBALL to BNB - pumpball to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56d29FOXJhc1E4ZUNfdDJwU2JlbWowclRrY2ttY2R5dWN3LW80YTRPRUJvNzBwMlM1ZW00MFVUbS1fZTlXQlQ3ZGFvSThLRDFBbnVoRnpaU0RBcmpseEhIRURNb21aSU5ONFczZ0dtaENvVzA?oc=5",
-   "summary": "1 PUMPBALL to BNB - pumpball to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797264960,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797270065,
-   "id": "49fe304e8edf7d90",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -1356,25 +1146,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f5bff40c88d33a54": {
-   "title": "Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcC1iT0dLd291elk2Q1AxRDN5dUc1RkJXYzZlZ1dWWG92S3pHdkU1a1BhVTk2OEF0NnVOUm4xb0VQOGZmTEpnSlEzUHZYZ2pvNHduMG5fQkV3OFVvU2t4RldzSEE4cExIZ1A0MUs5azJKNE9NSGh4YnJDR3ludUZqeUV3NGVFN0l2a1hncUtXYzVnaV8tcUU4ZXl2LVlQdGFjcUVkNi13?oc=5",
-   "summary": "Bitcoin Ends 9-Week Slide as Strategy Spends Big on STRC Yahoo Finance",
-   "published": 1797265021,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797270666,
-   "id": "f5bff40c88d33a54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b4747bff8c7dbd36": {
    "title": "Jack Mallers pushes back against freezing Satoshi's bitcoin: 'We do not confiscate people's property' - The Block",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb2V1YzNLcFIxNW8wUlFxWUJlSWhnOUhRQVZMay1INElSSllWcmVob1BKZm5wMUVLTWhFYWJmaUZFekIyVlhlSTBNTXlsWTJEVmtRSFNrbEppdkVFR3VwZVNBb0VsTHZBWV9kS2didURWNGhMT011di0tYmZnN0ZiWHFBcjNzT2lIV29JYnBBRTZwTG5aVm13RjV3aE1lUGkyVzhWSUV2UVYxX2dlLUY0U2dIMDcxa3dQTkRibHlDdmV5QzRyVVg5djVCQ0pxVjlZVXdrMk9qenZLcHY5UVFOUEFVUDcwbmZj?oc=5",
@@ -1393,44 +1164,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b0b3dec3ddef499b": {
-   "title": "1 GTA 6 to ETH - GTA 6 Intel to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXcXVmUDV3Z3RzQmlnNk5VTUx1ZmgzRTNDSi02Q1NCd09ZaF9vdjlvNVJrV3l3U29vTjJEVU4tRC16Wi01Y2RaSXFFYVpteHl1QzhQZE4zOEtKTGdtVDVWVi1rdTZrSkdHeWRReERmeTg3LUNL?oc=5",
-   "summary": "1 GTA 6 to ETH - GTA 6 Intel to Ethereum Live Exchange Rate Bleap",
-   "published": 1797265131,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797270666,
-   "id": "b0b3dec3ddef499b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
-  "68fb5e025ef6d19d": {
-   "title": "1 SNOWBALL to ETH - snowball to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWQWZ6eHpUMlhUUXpnTVF3bWhfdF9XYXVVampocUdMclVJV0pWYmFDS1lCbTFPYzZHSWcza3ppRmlDY1hWT05NTWl3MmRNU1JyQTdkZ0VmQUkteXhOX0N6aDlBWnRwUkZSWHQ3SjRnZEdTd1U?oc=5",
-   "summary": "1 SNOWBALL to ETH - snowball to Ethereum Live Exchange Rate Bleap",
-   "published": 1797265133,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797270666,
-   "id": "68fb5e025ef6d19d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "50ab97ddfbbe5bab": {
    "title": "Bitcoin Breaks 9-Week Losing Streak as Solana’s Onchain Activity Defies the Bear Market - Howl.Link",
@@ -1638,23 +1371,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "2ac41767a1846273": {
-   "title": "Aave Price (AAVE - USD) price chart - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42akRlZ1BlbnlsdnpDNGZoT3IxbVIxa0tWYTVhZ1VFcXdFdWlsYTFEUDVQZ2tKUmtHQUM2cXp5b3FUY2wxalFmMUZUVXZXbFJ4MHkzTUJkZ294V1oxSk1wUlNteElSZw?oc=5",
-   "summary": "Aave Price (AAVE - USD) price chart Business Insider",
-   "published": 1797264990,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797271294,
-   "id": "2ac41767a1846273",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc601dfd4b828f53": {
    "title": "AMPLIFYWORLD price today, AMPS to USD live price, market cap and chart - The Block",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HVHlVaFJaWVlZQVh0dlBOOVV5S2NPdXJ1RHpNd1IzUkVUcWwzeE5rZkR0T2FQZlhpSl90Wmd1ZlFRcGRRbUQ0OUVla1phamZ0UC1yTQ?oc=5",
@@ -1689,23 +1405,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "38d2767a2138c736": {
-   "title": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHlfOFBBYUZwV09hWk1EYUVmbXpUeVlfYUU1NEtjLUxGLXdsRDRxMDZpLTEzeDZ2cVNBZzJrWnVMRXpRT0JuVTVfTVFoeG51TlBocEh1bGJva1VMeXRTeU5hYVlhM1JBVUZSY2Z0TXVUVUVLYjE3RUoyV3BUWTVfQU5yZHBpSzZsNGlFU1ZQMTdzUHBDMTl6OFhQX3NZWTdLV2RCbFBsRzRwZFJfWUhka2Vvbk1TSm8tNFE4?oc=5",
-   "summary": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) Seeking Alpha",
-   "published": 1797265214,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797271294,
-   "id": "38d2767a2138c736",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bc454e837d4a4a4a": {
    "title": "Federal Reserve Rate Hike Tightens Rural Credit Outlook - RFD-TV",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWhlaTJJVHpUOWtSVkg3TFl6azBsLWlfRVZ6dUlvd2lCXzB3WmtWWDFNSVRYbXpjYXExdW9tbXZXa1ZoaGh6SVFrcTd6UVdVbTRZekNqRE9XWDBUT2FiY0FmRFFzUGdlMlgwR1F0VzV6VXNjZm9zT2pBcThvaVlUYWxBWQ?oc=5",
@@ -1724,27 +1423,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "19d3e2b1de952e69": {
-   "title": "Bitcoin Has Bounced From Its Lows, but History Suggests the Recovery Could Take Months - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTU1R3haWjBtdmw5akV3Tk42WmlVMVJwb2JZTGhmbHBsSVNnV1lnMGNwdFhBZ3BPT2lDcGtKSkZLRENXRjN2a2lTVTlOc3FMODRBNy1uYUhzc2NKaGtNZ0dxc0N1TmZmTlgxd1VPWDBuTUFGa3ZlR29hVDhZbkNQc3lHamNJazFrWkhfeXcwY0g1b1hYUUtwZl9fWXBBUXlGNGQyOA?oc=5",
-   "summary": "Bitcoin Has Bounced From Its Lows, but History Suggests the Recovery Could Take Months Moomoo",
-   "published": 1797264928,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797271855,
-   "id": "19d3e2b1de952e69",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "e06bc6f092180328": {
@@ -8215,25 +7893,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c13d4678a42afeb4": {
-   "title": "1 MUSK to SOL - The Musk Foundation to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3aUR6TzVaWTdORnYzaGhISzlVblFGQ0lfemxRbGJycEc4OFl0b2tjcHZtNmQyZDNhVGZ5NlZQQ0p2OEhsMVVWckZkNmE0cDcxbzJXYVpkc0NRendZaDUxckNSMndEbWdtZVIzRkhKVQ?oc=5",
-   "summary": "1 MUSK to SOL - The Musk Foundation to Solana Live Exchange Rate Bleap",
-   "published": 1797264962,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797292903,
-   "id": "c13d4678a42afeb4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "b5b72b6bc914e409": {
    "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
    "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
@@ -9479,25 +9138,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b645c6ee2604e8df": {
-   "title": "1 AUGHHH to XRP - AUGHHH to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnS1ZzckJFUTBmdC15S1JzOHVzTEdFdk8zLUNUb0VjSDEwdkU2ci1RVVpIUnJyTk1XRHNGSkZ5MFQxLVZEUHZPei0xUENIQWxZY3hXbjVGcm5XRUVUR0E?oc=5",
-   "summary": "1 AUGHHH to XRP - AUGHHH to Ripple Live Exchange Rate Bleap",
-   "published": 1797265131,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797298892,
-   "id": "b645c6ee2604e8df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "62be8376f4ff0d42": {
    "title": "Charles Hoskinson Reaffirms His Massive ADA Holdings, Says Cardano’s Governance Could Give It a Competitive Edge - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0tOb1o3RmxPQkZ5dTdHQVVhS3FxdktqWjlwY2RVWVJ4bHRLVGM3M3NoRHpYUzlqd2Q3LXM3ZXNhVnlGM2huNVFMS1JJVWhxV0pQRXMwYWFOR3VmVWxsR3k0OEVwRDEtRDMtbUVMdWU3ak5VZFotV2tHWmFreVpFS1JBTjRCWEl5anRUd0NqcTI?oc=5",
@@ -9706,44 +9346,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c25276a0bc48dea3": {
-   "title": "1 UOX to SOL - UOX to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMeVZXTlJtTGQ2b3F6c1JhVDJUS0pUa0ZMR3FTblNPSFJJdFVBUVprY1dMajNvQ1BXYXJwaWJ5emFsd3Z1VDVnQ21HUFRhTTBsa0tzajBzMlpULU5hWTZjYll6MHl5Z1QyaWpua1VEQQ?oc=5",
-   "summary": "1 UOX to SOL - UOX to Solana Live Exchange Rate Bleap",
-   "published": 1797264961,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797300090,
-   "id": "c25276a0bc48dea3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "4e6940a69d39bc1e": {
-   "title": "1 GTA 6 to SOL - GTA 6 Intel to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QMlJHWnpxbUVFTEZaVXhPWWZjRXpPbXRMSUgwaldtNFU3bFE4ZzhOTDVVb2VMUkYyYVdXcDZPallGOHM4NGR2UHF5dXg3MVM3ZXpTaXpFZUw3aF9kMUNfc25GTGF4blYtU0VpalRud3dZMlM0?oc=5",
-   "summary": "1 GTA 6 to SOL - GTA 6 Intel to Solana Live Exchange Rate Bleap",
-   "published": 1797265133,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797300090,
-   "id": "4e6940a69d39bc1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "586b1985c1712d27": {
    "title": "Chainlink LINK (LINK-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -10207,25 +9809,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "2cf55dc25a58f1ed": {
-   "title": "1 METANOIA to XRP - Metanoia to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IWnp2Y09SNnByZG14MVk2T3lOV0tLVEkwOTk4R0NwSlRYWjdtTkpmclpBVFNvTm1tSVBQSUlqYmxIbVRsaXo4OWM1T0d2NmVWaFlPanlmNTlVbG5oUGRJaA?oc=5",
-   "summary": "1 METANOIA to XRP - Metanoia to Ripple Live Exchange Rate Bleap",
-   "published": 1797264774,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797302463,
-   "id": "2cf55dc25a58f1ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "d8b36407a694fda8": {
    "title": "Here's What $10,000 Invested in Nvidia Today Could Be Worth by 2030 - Yahoo Finance",
@@ -10754,44 +10337,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
-  },
-  "b0ff421226e4cb5c": {
-   "title": "1 CURIOSITY to XRP - CURIOSITY to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IV3JIODBNbW83dzBrSUhDUHpRekhoSzg1VUZsYU55QlNwWnB0VHNCaGd0VF9zd2R5Z0hVdDNlVlFRT2J4QXBQN0Rjeklqa2IwS0dFeEpmQXZqNjFERXNQOEV3?oc=5",
-   "summary": "1 CURIOSITY to XRP - CURIOSITY to Ripple Live Exchange Rate Bleap",
-   "published": 1797264925,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797306661,
-   "id": "b0ff421226e4cb5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
-  "1f9a2a3b0b936bcb": {
-   "title": "1 PSANTA to XRP - Pump Santa Hat to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FME1Dd0l3THBwUFRZVEpYVUdSdnNXX0p3a2J4cVBOdEJZRHpRWE9MaUQ0OTJPcDcwUGFKZTRKM184ZGZKTm11LXpITFNycENzNHhlZDZnS3c3ZkttUkE?oc=5",
-   "summary": "1 PSANTA to XRP - Pump Santa Hat to Ripple Live Exchange Rate Bleap",
-   "published": 1797264925,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797306661,
-   "id": "1f9a2a3b0b936bcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 3
   },
   "670ef6e049118a6f": {
@@ -11563,25 +11108,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "422b7d1263b05f37": {
-   "title": "1 BROK to XRP - Brok to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMlU2X0tUaXJacnNfZEdBaVdqVHhCTGlGVENqVnZremUtdS1obUxCMDJxN2h4NkRiN1JpdUhBQU83Rl8wLVhBT3dzRXpnLVNiZVBkX1RnR2J0VWctaWhyelJPNWh5NkJDeWV1WUpjWjQ?oc=5",
-   "summary": "1 BROK to XRP - Brok to Ripple Live Exchange Rate Bleap",
-   "published": 1797265134,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797309665,
-   "id": "422b7d1263b05f37",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "4e61e56c1489f836": {
    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO - CNBC",
@@ -23118,25 +22644,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "912982b49b6954ea": {
-   "title": "1 GOTF to XRP - GOTF to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kWk9mamt0UFJiaENaQjlRTVFBRmd1QWt5TXR0M3NoSkR4UkZuazM5X2FJQkwxWUpoMDZORE1GeWNIX2trb0FHenl3REZUalZ0c0kzVDZXZEltel82ZERoRUtLRGRSa2RwYU5LZU5R?oc=5",
-   "summary": "1 GOTF to XRP - GOTF to Ripple Live Exchange Rate Bleap",
-   "published": 1797265133,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797340862,
-   "id": "912982b49b6954ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "83ea771cd74f2b38": {
    "title": "1 BLUVVY to BNB - Bluvvy to Binance Coin Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZQmh0WFpWWHFPdk9vTzhSbjYzemR1TGM5U21DMzFVVi0xa0g3QTd0TzQ1NmRQUkdZb2JVc095WDcySXZ1dkRmYzA4MXBFZWplN21jaUlFV1huNkMzYlE?oc=5",
@@ -34141,7 +33648,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d922c8e36401697c": {
    "title": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski - CNBC",
@@ -35108,7 +34615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "632101acbd6140d3": {
    "title": "1 XRP to CCB - Ripple to CRYPTO COLORING BOOK Live Exchange Rate - Bleap",
@@ -36343,7 +35850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0e1ec166ef34f3aa": {
    "title": "Convert 1 AVAX (Avalanche) to USD (United States Dollar) - Bybit",
@@ -37451,7 +36958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9a3d37c9b896bd4c": {
    "title": "1 TESSERA to XRP - Tessera to Ripple Live Exchange Rate - Bleap",
@@ -37761,7 +37268,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "aaefbad62f3a7a09": {
    "title": "1 ENERGY to BNB - Energy Coin to Binance Coin Live Exchange Rate - Bleap",
@@ -37780,7 +37287,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "265a51aeea901dda": {
    "title": "The memecoin market cap fell 78% from September 2025 – Dogecoin leads the decline - Cryptonews.net",
@@ -38068,7 +37575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f204bbb3d0c5a898": {
    "title": "Solana (SOL) Successfully Completes First Major Test Against Quantum Threat! 2027 Given as a Date - Cryptonews.net",
@@ -38125,7 +37632,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "9a259c4ed4cfa50e": {
    "title": "1 BALLCHY to XRP - Ballchy to Ripple Live Exchange Rate - Bleap",
@@ -38410,7 +37917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "de50bd2be6e82c0a": {
    "title": "1 LUCI to SOL - Luci to Solana Live Exchange Rate - Bleap",
@@ -38429,7 +37936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "60aa77f1696e93c6": {
    "title": "Solana (SOL) Gets nBND Vault Backed by Fidelity's $27.9B Bond ETF - Cryptonews.net",
@@ -38484,7 +37991,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 9
   },
   "347559b75b19dda5": {
    "title": "1 UPDUCK to XRP - UPDUCK to Ripple Live Exchange Rate - Bleap",
@@ -38503,7 +38010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "80bc89019d76b16c": {
    "title": "1 BOX to XRP - Stonkbox to Ripple Live Exchange Rate - Bleap",
@@ -38522,7 +38029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1e884ef25bc55cac": {
    "title": "1 Q3B to XRP - Q3B to Ripple Live Exchange Rate - Bleap",
@@ -38617,7 +38124,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "fc1c30003dec9351": {
    "title": "1 TERRAZZO to BNB - Terrazzo to Binance Coin Live Exchange Rate - Bleap",
@@ -38655,7 +38162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "48dc6430ba98276f": {
    "title": "Dow Falls for Fifth Straight Session, Down 786 Points as Fed Rate-Hike Bets and Nvidia Plunge Weigh - BigGo Finance",
@@ -39025,7 +38532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "442440478d77264f": {
    "title": "Bloomberg Strategist McGlone Issues Year-End Warning for Bitcoin and Stock Markets - Kriptofoni",
@@ -39158,7 +38665,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c4a222e628296273": {
    "title": "1 HAMUNIGIRI to SOL - はむにぎり to Solana Live Exchange Rate - Bleap",
@@ -39177,7 +38684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "885e7c307aff69b0": {
    "title": "1 ENERGY to XRP - Energy Coin to Ripple Live Exchange Rate - Bleap",
@@ -39323,7 +38830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "8ad13cf16ae02955": {
    "title": "1 UGR to ETH - United Gold Reserve to Ethereum Live Exchange Rate - Bleap",
@@ -39344,7 +38851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e1e25dde33edfb23": {
    "title": "1 WIF to ETH - Santa Hat Wif to Ethereum Live Exchange Rate - Bleap",
@@ -39439,7 +38946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d1a277554bd3211d": {
    "title": "1 LEECH to XRP - leech to Ripple Live Exchange Rate - Bleap",
@@ -39666,7 +39173,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "58052fc4560a0f2f": {
    "title": "The outlook for Nvidia looks increasingly challenged, says Seaport's Jay Goldberg - CNBC",
@@ -39820,7 +39327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4843c86a62ee0db5": {
    "title": "1 SHITCOINERS to XRP - Shitcoiners to Ripple Live Exchange Rate - Bleap",
@@ -39839,7 +39346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9100448ed0cfb50a": {
    "title": "1 BAMBOO to XRP - Bamboocoin to Ripple Live Exchange Rate - Bleap",
@@ -40143,7 +39650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "535b0a1293f4c567": {
    "title": "1 ROXIOM to BNB - Roxiom to Binance Coin Live Exchange Rate - Bleap",
@@ -40291,7 +39798,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f193579644cc7b68": {
    "title": "1 PQC to SOL - Post-Quantum Cat to Solana Live Exchange Rate - Bleap",
@@ -40329,7 +39836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6a887864ed1e98b0": {
    "title": "1 SAFESATS to XRP - SafeSats to Ripple Live Exchange Rate - Bleap",
@@ -40405,7 +39912,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c67a5baf491a1509": {
    "title": "1 USOV to BNB - USOV to Binance Coin Live Exchange Rate - Bleap",
@@ -40424,7 +39931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "40ed269b21844591": {
    "title": "1 ILLUSION to BNB - Illusionification to Binance Coin Live Exchange Rate - Bleap",
@@ -40574,7 +40081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "b4ec95a616ffb69b": {
    "title": "1 ZAP to XRP - Zap Labs to Ripple Live Exchange Rate - Bleap",
@@ -40766,7 +40273,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "2c3f37d3a70972f0": {
    "title": "1 USOV to SOL - United States Oil Ventures to Solana Live Exchange Rate - Bleap",
@@ -40785,7 +40292,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "17fec37749086ae5": {
    "title": "1 BOBBY to SOL - Bobby to Solana Live Exchange Rate - Bleap",
@@ -40823,7 +40330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "d29ca70eabad1a04": {
    "title": "1 HAMX to SOL - Cupsey Hunter to Solana Live Exchange Rate - Bleap",
@@ -41113,7 +40620,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fa9c88818ef1aef6": {
    "title": "1 G20 to SOL - G20 Summit to Solana Live Exchange Rate - Bleap",
@@ -41132,7 +40639,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "96d6ad8d18553b4a": {
    "title": "Prediction: What Could $10,000 in XRP Be Worth by 2030? - 24/7 Wall St.",
@@ -41433,7 +40940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "01adc609d4975294": {
    "title": "1 AGENT to SOL - AGENT MODE to Solana Live Exchange Rate - Bleap",
@@ -41452,7 +40959,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "370f08202624ef03": {
    "title": "1 BLUVVY to SOL - Bluvvy to Solana Live Exchange Rate - Bleap",
@@ -41471,7 +40978,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "ab3eb8126adddc13": {
    "title": "1 ORDYNALS to SOL - ordynals to Solana Live Exchange Rate - Bleap",
@@ -41528,7 +41035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "57af9093470d7bac": {
    "title": "Prediction: What Could $10,000 in XRP Be Worth by 2030? - Yahoo Finance",
@@ -41678,7 +41185,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "f57c2ea7006be36e": {
    "title": "1 GROK AI to XRP - Grok AI to Ripple Live Exchange Rate - Bleap",
@@ -41697,7 +41204,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f244989e8942455b": {
    "title": "1 INSCRIBE to XRP - Inscribe to Ripple Live Exchange Rate - Bleap",
@@ -41792,7 +41299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5a3b804401262f68": {
    "title": "Bitcoin and Ethereum Flash Bottoming Signals as Historical Data Points to Six-Month Recoveries - Kriptofoni",
@@ -41829,7 +41336,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0b9c75556f6ce5b4": {
    "title": "Gold eases on prospects of further Fed rate hikes - marketscreener.com",
@@ -41961,7 +41468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c2e08a8e567218fe": {
    "title": "1 BNB to BRIT - Binance Coin to Britcoin Live Exchange Rate - Bleap",
@@ -42186,7 +41693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2b9c5a3b924ea392": {
    "title": "Could Shiba Inu Still Gain 1,000% After Falling 96% From Its All-Time High? - 24/7 Wall St.",
@@ -42387,7 +41894,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6e43b05ac886c587": {
    "title": "1 G20 to XRP - G20 Summit to Ripple Live Exchange Rate - Bleap",
@@ -42406,7 +41913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "95568fa8cf8256fe": {
    "title": "1 BLUVVY to XRP - Bluvvy to Ripple Live Exchange Rate - Bleap",
@@ -42593,7 +42100,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "10a4ba3f13a65be3": {
    "title": "Dogecoin price on Dec 15, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -42725,7 +42232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "75f42ae31a66bcfd": {
    "title": "1 HUMANS to SOL - REGULAR HUMANS to Solana Live Exchange Rate - Bleap",
@@ -43513,7 +43020,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "5521d0bdf2d26ef0": {
    "title": "1 CAP to XRP - capcat to Ripple Live Exchange Rate - Bleap",
@@ -43570,7 +43077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b7a48439084f2ed8": {
    "title": "1 BNB to TENEO - Binance Coin to Teneo Protocol Live Exchange Rate - Bleap",
@@ -43642,7 +43149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3252942d78e70c1b": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
@@ -44021,7 +43528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "f1db887c6e979a7d": {
    "title": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low - Benzinga",
@@ -44572,7 +44079,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "dea5a41948c64c55": {
    "title": "United States dollar - Ripple (USD - XRP) price chart - Business Insider",
@@ -44948,7 +44455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "13deafac9133b433": {
    "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000 - TradingView",
@@ -45728,7 +45235,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "ce691c443bdcb945": {
    "title": "Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwinds - www.tmgm.com",
@@ -45824,7 +45331,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "284bcd39228ca84e": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana remain weak with downside bias - www.tmgm.com",
@@ -45999,7 +45506,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3026494b1596e612": {
    "title": "5-Minute Dogecoin Prediction Markets: Short-Term DOGE Traders - SailGP",
@@ -46134,7 +45641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "8c751dd66ce5fd85": {
    "title": "1 TWO to SOL - Two Cats to Solana Live Exchange Rate - Bleap",
@@ -46153,7 +45660,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "4667875c0d8d3383": {
    "title": "1 BAGSPAY to SOL - BagsPay to Solana Live Exchange Rate - Bleap",
@@ -46172,7 +45679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "af478a017c8ccab6": {
    "title": "ADA: a +3.81% Day and a -3.82% Week Point Different Ways in CMC Data - CoinMarketCap",
@@ -46473,7 +45980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "8aa735e6ba373377": {
    "title": "1 ETH to CNN - Ethereum to BREAKING Live Exchange Rate - Bleap",
@@ -46589,7 +46096,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "873ee06f2f24194a": {
    "title": "1 #FUCKAI to XRP - #FUCKAI to Ripple Live Exchange Rate - Bleap",
@@ -46608,7 +46115,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "80419c52b67f030f": {
    "title": "1 BNB to KARMA - Binance Coin to KARMA Live Exchange Rate - Bleap",
@@ -46843,7 +46350,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "83e9cc7f2581966b": {
    "title": "1 ETH to TWOMPT - Ethereum to twompt Live Exchange Rate - Bleap",
@@ -46922,7 +46429,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6c49568b7da6949c": {
    "title": "1 SHITCOINERS to SOL - Shitcoiners to Solana Live Exchange Rate - Bleap",
@@ -46941,7 +46448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0e223e39a7baf7c9": {
    "title": "1 WAINK to SOL - WAiNK IN PUBLIC to Solana Live Exchange Rate - Bleap",
@@ -46979,7 +46486,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "407aa9cb5f9fa5e0": {
    "title": "1 QOGE to XRP - Quantum Doge to Ripple Live Exchange Rate - Bleap",
@@ -47018,7 +46525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "8c7f455d6710e8e5": {
    "title": "1 RILEY to XRP - Riley to Ripple Live Exchange Rate - Bleap",
@@ -47037,7 +46544,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "19b395a6d8662728": {
    "title": "1 STREAM to BNB - StreamPad to Binance Coin Live Exchange Rate - Bleap",
@@ -48467,7 +47974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f450cc6b5c42344f": {
    "title": "1 COMPUTE WAR to XRP - AI Compute War to Ripple Live Exchange Rate - Bleap",
@@ -48662,7 +48169,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bbd1ea1f75e900ca": {
    "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait - BeInCrypto",
@@ -49078,7 +48585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e7d452838ea9890a": {
    "title": "1 AGENT to SOL - AI Agent Army to Solana Live Exchange Rate - Bleap",
@@ -49097,7 +48604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "6804d6818ab17fcd": {
    "title": "1 NIKE to BNB - Nike | Official Team to Binance Coin Live Exchange Rate - Bleap",
@@ -50097,7 +49604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "33d63686fdf5cdb3": {
    "title": "1 SKYNET to XRP - Skynet to Ripple Live Exchange Rate - Bleap",
@@ -50116,7 +49623,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "9b5e6417dc5797d6": {
    "title": "Dogecoin price on Dec 16, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -50368,7 +49875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "ea51b2e79b8e7dbb": {
    "title": "1 MODE to SOL - MODE to Solana Live Exchange Rate - Bleap",
@@ -50387,7 +49894,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "615844eb188f9dc3": {
    "title": "1 ROXIOM to SOL - Roxiom to Solana Live Exchange Rate - Bleap",
@@ -50406,7 +49913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "17f740d0629c90a9": {
    "title": "Circle applies for Brazilian license - Finextra Research",
@@ -51192,7 +50699,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3ce69958bc823082": {
    "title": "1 BAGSPAY to BNB - BagsPay to Binance Coin Live Exchange Rate - Bleap",
@@ -51380,7 +50887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "9f7e654236c61958": {
    "title": "XRP News Today: Evernorth's 500M XRP Treasury Grows as XRP Slides 23% - CoinGabbar",
@@ -51754,7 +51261,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "87f059a3b26a6a7c": {
    "title": "1 XRP to GAS - Ripple to GAS Live Exchange Rate - Bleap",
@@ -55192,7 +54699,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "39438f47763e2f1f": {
    "title": "1 VIBESCHOOL to BNB - Vibeschooling to Binance Coin Live Exchange Rate - Bleap",
@@ -56607,7 +56114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "6ee53c434618ee0c": {
    "title": "Avalanche Treasury doubles its buyback authoriz... - Pluang",
@@ -56822,7 +56329,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "58a229e78c8288c1": {
    "title": "1 SAT to SOL - The Fomocat to Solana Live Exchange Rate - Bleap",
@@ -56860,7 +56367,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "baf29826950d2219": {
    "title": "1 ZAP to SOL - Zap Labs to Solana Live Exchange Rate - Bleap",
@@ -56898,7 +56405,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "a8939366096b4218": {
    "title": "dYdX Crypto News: What Do 27 Delistings and Grants Changes Mean? - CoinGabbar",
@@ -57108,7 +56615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "2b1c562017f5c4c5": {
    "title": "Crypto Strategist Austin Hilton Flags XRP Buy Signal, With Weekly Confirmation Still Pending - BigGo Finance",
@@ -57628,7 +57135,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "c395f052587b0f70": {
    "title": "Curve Turns to Chainlink After $292 Million Bridge Attack - Koin Bülteni",
@@ -57817,7 +57324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "5d02f5ba69e8192b": {
    "title": "1 BOX to BNB - Stonkbox to Binance Coin Live Exchange Rate - Bleap",
@@ -58214,7 +57721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d553890c43db508d": {
    "title": "1 GROK AI to SOL - Grok AI to Solana Live Exchange Rate - Bleap",
@@ -58252,7 +57759,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "85f9a2afaa287582": {
    "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low - CryptoRank",
@@ -59599,7 +59106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ee871c23cf16e35c": {
    "title": "1 EIDEN to XRP - EIDEN to Ripple Live Exchange Rate - Bleap",
@@ -59618,7 +59125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "d0aa63df6401a6b6": {
    "title": "1 NANA to XRP - Banana Cat to Ripple Live Exchange Rate - Bleap",
@@ -63128,6 +62635,285 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "339c95f7225fffa5": {
+   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+   "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+   "published": 1797437889,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "339c95f7225fffa5",
+   "score": -0.38,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c7fef5e4318f513": {
+   "title": "Anthropic Confirms Arm Helped Build AI Hardware Standard",
+   "link": "https://thedefiant.io/frontier/ai/anthropic-confirms-arm-helped-build-ai-hardware-standard",
+   "summary": "The Model Hardware Standard remains in research preview. Arm says Infineon and AWS are adding support, while NXP and Oracle are exploring integrations.",
+   "published": 1797437539,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "9c7fef5e4318f513",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4c03ef73090d68f": {
+   "title": "Google Debuts Gemini Titanium for Vetted Defenders",
+   "link": "https://thedefiant.io/frontier/ai/google-debuts-gemini-titanium-for-vetted-defenders",
+   "summary": "The cybersecurity model is rolling out through a stricter Fairwind tier. DeepMind reported that Titanium outscored Gemini 4 Neon on a software patching benchmark.",
+   "published": 1797437499,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "b4c03ef73090d68f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b3c63a1b5316799": {
+   "title": "Flint Trade Joins Solana Perps Race with Closed Alpha Launch - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oajVFUDZhMXNES3hKRkRfeTUwbDlNbEY0RWVBcDFUZWVUNUtUWmNhTkhpcFFoaW9DTk5N?oc=5",
+   "summary": "Flint Trade Joins Solana Perps Race with Closed Alpha Launch Howl.Link",
+   "published": 1797438038,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "3b3c63a1b5316799",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d918be0d91aebeb": {
+   "title": "1 BEIGHTS to SOL - weights.btc to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ySXY0S2NTaVFDc2VxVjI0U0h0M3FJRlVBUzJ5UC0yOHkxUmxESkhfZHh6UFNnRms0SFUyZlNveGNIazI3MUtsdWtIT3A5NUVady1fWFdMejMyczQ5U3E0?oc=5",
+   "summary": "1 BEIGHTS to SOL - weights.btc to Solana Live Exchange Rate Bleap",
+   "published": 1797373436,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "6d918be0d91aebeb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b335b14778d2d23c": {
+   "title": "Grayscale Tokenized Assets Could Grow 50-100x in Five Years - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzV5cTRyMlZDOU5uMkNmTUpiU2FWeUZWUGJKM1ZFNWc5ajNGaUdndW5YQ2VlR0t4dnVqaVNoVVdKWkR3MFhjU3Q4V0dqZDJUV2o3MmY1WHpzaWlZRTBkcGg0SExNLWxHWUlzRk9nNkJzLWM2dDcwMnF1ZF91NXhSakZkLW5MekU?oc=5",
+   "summary": "Grayscale Tokenized Assets Could Grow 50-100x in Five Years CoinGabbar",
+   "published": 1797404940,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "b335b14778d2d23c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d4b1b9fb2819811c": {
+   "title": "Kraken Investigates: Deposit Delays as Fix Enters Monitoring for Users - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFdzQUZuRGhUQnZiVDYwNDdkNWZ4bUlpRFgxQlgzV1VTVGV3eUI2aTJYeDZMUVQxaEpNZFBvci1fNHdGQ2o5UGRKOGZ0cXdYazhDTkpPMGxDM3RxaFB0YmYwOVJOSTl0MXIxLUxWRVd6REVlYXhUSldjcV9qWURJdzFxOFJ1S3BxTTZFU3hJTEJYYllL?oc=5",
+   "summary": "Kraken Investigates: Deposit Delays as Fix Enters Monitoring for Users CoinGabbar",
+   "published": 1797408000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "d4b1b9fb2819811c",
+   "score": -0.422,
+   "words": [
+    "delays"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "182b455eca51254d": {
+   "title": "AI Meets Crypto: How OpenAI, Perplexity and Chainlink Are Shaping Web3 - Tekedia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2FIOWFfVmJody1xbkZGVEtkWlB5SVVQQVFTM1NKd0dyZENxQ2pObzBLc1drRXBlV2RJSzE0MlFuOXh6SFVXQmtUcEwtNUl0TkU3VzEybFRySzZCUC15VE5oZnRrcjktRV9yQ2xIV0lJR01VRDlneldTRU90VWdfeTVPR0JQOFZtaEc4N2w4MFo2WmJpR09NQQ?oc=5",
+   "summary": "AI Meets Crypto: How OpenAI, Perplexity and Chainlink Are Shaping Web3 Tekedia",
+   "published": 1797418643,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "182b455eca51254d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54021ab87a13ac2c": {
+   "title": "Litecoin enters Canton with 1:1-backed cLTC for institutional trading - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xS2N5bFo1RnhHV2ZMMGJxT052Y21TLVhWcldHUlRVZ0lLVkZiTEF2Z2hkam1SZ0xrTmxmS0hXak9TUVVZUXY2NnlmeEhycE5TOFlJcDFnck9maEFqNHlKZHMzU0lnWGZ5QlBPMjB2MHk?oc=5",
+   "summary": "Litecoin enters Canton with 1:1-backed cLTC for institutional trading Crypto News",
+   "published": 1797437157,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797438059,
+   "id": "54021ab87a13ac2c",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d52fe062f931d781": {
+   "title": "Wednesday, December 16, 2026: Cramer says this chip stock’s story is very different than Nvidia’s - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWnBVQW9OMkpLejRIWUtISEVYYUV3ZE9TaVdjR0JLXzhUXzczbFBEMGpXaDFGb3BERFNXNjl6UzVLd3RhWkwyZ0RXVDhqaTQxNEc0SlBmdHhVVGt0SG5yZ0hGVU1PbHdISUN6ZHg0bXRSYzRERnR5b0p3eEQzUEYyQllyUTJFNGttYXRPRUt4RDhJUWJBMndEUW1ZUWJhMG9zeFZ3NDFOUEtjZ1FyWlNjczBVdlBaeXRlOUotaHlpMm8ycWVKbEJXdHVCUnNZbXRLQzNwLUNZbS1Iek1uWmg1YjVETQ?oc=5",
+   "summary": "Wednesday, December 16, 2026: Cramer says this chip stock’s story is very different than Nvidia’s CNBC",
+   "published": 1797435892,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797438059,
+   "id": "d52fe062f931d781",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fa98382eb67ab98": {
+   "title": "Barron’s just gave up on Nvidia. Is this the ultimate contrarian buy signal? - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjFqcEZEN1hMZVV0T254cl9ZRGpBN2xXT3QyaHhoVGg5OTdZU0FEQTR4Y2Z4MG5UeGtEejVfc2pWRWVsZnZOSzF3TUVteGhNOEhHdTlQQ21TVS05ZGI3ekhPOFBJVzJzQkN5UC1HS180a0dUMldVcUxQbHMxUjZ5cHdWQU5xZ2xQWHpOcmZ6dkJsdGxDcUdqZHR1cE1JeDlXZ3c5SFlzemozUWhkNk81SnA0U21CZlJpV0pzMGN2UXZzRmw4RjJhTldR?oc=5",
+   "summary": "Barron’s just gave up on Nvidia. Is this the ultimate contrarian buy signal? Investing.com",
+   "published": 1797433706,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797438059,
+   "id": "7fa98382eb67ab98",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c2e47025d09f202": {
+   "title": "Micron, Nvidia, GE Vernova, Caterpillar, Jabil, and More Stocks That Explain Today’s Market - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UNmllMVNsZHdWMkRPNlp3MGVKeHNVRVM2Tk41Y0JVdWJ5Y1UzSU9XcS1PclhNRU54WHVRaV9xRTBMSW5zc3dhd1J1RlBNaHl4aDlkS1o3ZXZMUl8zeU1RTlNkX1A?oc=5",
+   "summary": "Micron, Nvidia, GE Vernova, Caterpillar, Jabil, and More Stocks That Explain Today’s Market Barron's",
+   "published": 1797434460,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797438059,
+   "id": "9c2e47025d09f202",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "986104a34e5a1eef": {
+   "title": "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSGFHb2Rxdkp6X1duSFJydDlVZDNuQ0EySUk5NWYtODNxaE5MenBmWVlRekNkbXpfalJ2TUExaDZLbXQyckFtSkdsTUx0S1Zzc19pTVRwdHk4c3FPMlVnM2hLaGRiODlFRDI4Z0lKTEdrM1lwQ29CLUhkOGtIdTVpUW0wdFFydmVZb2ZUVXptSldfejhYWjNTRzZJbXM2cnZGLXo2WTBrR1lqRFR3SGpNUmFMUnlZNnd6Ulkxeng1X084UnZFVktfNXpRSHRzLTE4WjFWY09pZ1RuRmVI?oc=5",
+   "summary": "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year Yahoo Finance",
+   "published": 1797436186,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797438059,
+   "id": "986104a34e5a1eef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38c173e63af5c4c4": {
+   "title": "New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
+   "summary": "New York Fed president signals more rate hikes needed to fight AI inflation Baltimore Sun",
+   "published": 1797437508,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797438059,
+   "id": "38c173e63af5c4c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cce696c98917033": {
+   "title": "November Retail Sales Hold Up, Clearing Path for January Interest Rate Hike - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JrWGJxZ1Y0d29jUm9Db2xBN1poMk43Z054NHFoM3JFaHZ5RHRzMlhKRWw3eGY4ZzJUNHQ1Nm80MVlFUGdwZm5DNUthZ2ttZ1FnSlRSY2JyUUk0VmhEeVcwUE1KUGxxMFlCb0dfQUpGMUVyRnBkNU01VkZ5eDAyZnhUZXlRYVhHSnc?oc=5",
+   "summary": "November Retail Sales Hold Up, Clearing Path for January Interest Rate Hike Barron's",
+   "published": 1797436020,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797438059,
+   "id": "2cce696c98917033",
+   "score": -0.751,
+   "words": [
+    "rate hike",
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
