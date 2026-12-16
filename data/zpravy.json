@@ -1,62 +1,5 @@
 {
  "articles": {
-  "7783ede9428f18e2": {
-   "title": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
-   "link": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
-   "summary": "Bitcoin Magazine Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows Strategy closed at $59.05 on Monday, its lowest close since Feb. 8, 2024, while Strive fell to $8.34, as bitcoin-linked stocks lost more than bitcoin over the past six months. This post Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows first appeared on Bitcoin Magazin",
-   "published": 1797290527,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797291078,
-   "id": "7783ede9428f18e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b9fdc3d9449c2795": {
-   "title": "NEAR’s buyback wallet is growing more than 12 times faster than its network burns",
-   "link": "https://cryptoslate.com/nears-buyback-wallet-is-growing-more-than-12-times-faster-than-its-network-burns/",
-   "summary": "The multisig accumulated about 355,500 NEAR in November, while the network’s total supply increased by 2.66 million tokens. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797291057,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797291078,
-   "id": "b9fdc3d9449c2795",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c490e6fdf7e58b5": {
-   "title": "Strategy, Strive Near 52-Week Lows As Bitcoin Stocks Slump - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BcTlGR1czZl8yemNUOEhuWWtBWGs4LTZsdVo2dHIxR01tY0JqcnFaR1ViNzAxZWdRRFh3TzRYaW5vM1dIc0p5WWNhRkx6U3p1VGVMOU1ycjNKaGh1ckJ2MjdCd0hUSVAyeUFnQl92STB5d0FMQkE?oc=5",
-   "summary": "Strategy, Strive Near 52-Week Lows As Bitcoin Stocks Slump Bitcoin Magazine",
-   "published": 1797290706,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797291078,
-   "id": "1c490e6fdf7e58b5",
-   "score": -0.782,
-   "words": [
-    "slump"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "46810d7335abaeaf": {
    "title": "Google Weighed Nscale Stake Tied to Chip Sales: Reuters",
    "link": "https://thedefiant.io/frontier/ai/google-weighed-nscale-stake-tied-to-chip-sales-reuters",
@@ -70,25 +13,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85c59045d4fa9479": {
-   "title": "Money Monday: What the Fed’s higher interest rate means for your money? - News On 6",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0dFRDlBVFR2bVlGS1BxaUQ2ZVhOUmlaTTA0d3k2SzlmSmd4dllnTEN0NGpCanJaMWtoY21JaVJqVmxvM1RsQlgtWXRKRUZIX2wtNWN6dUNEdk5PZVMya3JhV1Y5bDVuQkw5SHd4QTQ5MGdJdTZIS0RmN1F6anVCUDJCcUEyR0o3a1c5Y2lvOG1ReXFwRXJ4TUo1aEk5eDlPUzk2QUpiSlQ?oc=5",
-   "summary": "Money Monday: What the Fed’s higher interest rate means for your money? News On 6",
-   "published": 1797291013,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797291548,
-   "id": "85c59045d4fa9479",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -107,27 +31,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc011f87672d08e7": {
-   "title": "Strategy Buys 500 Bitcoin, Raises Preferred-Stock Buyback Cap to $5 Billion: how 11 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQclgtUGRTQ0E2NjZQOVM1MVhuRnRiUG5QSWh2RkxSUXZiaV9VQlFOb0xiZW4yUDZrSTZQQWVuZlRDNnRPZGVwSnNTak1FOHFUV3NLZ0Jrc0lTUVlyb1N2WDNTVmROQmtJU3pPbG8zRF9YMHB5a1d6U1B4QVE2QUpueGROM3I5a05pVS02bFREMDRqRXJobmVEM2hBbWt6azg2QU5ob3l3aE11aE80aXFveFBwZlM5MHM5ZTBCYW5rR1ExWjNmbzZzMThVVWx2el9XbE1lb2QzaGhPdW1ad3YzQw?oc=5",
-   "summary": "Strategy Buys 500 Bitcoin, Raises Preferred-Stock Buyback Cap to $5 Billion: how 11 outlets framed it NewsCord",
-   "published": 1797290584,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797292264,
-   "id": "cc011f87672d08e7",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -335,25 +238,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "42e5b08a07791c80": {
-   "title": "Ron Johnson traces inflation to government spending after Fed's latest rate hike - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMnR4UVVoekJhdnlIckF3WE05RTJjbjZrWmhnYnp6c2sweGZxVmNrLWVXVFpxTDZSa1Y0eVBFc2xLU3hnT09ycVdBcUt4ZjlJQmVBMUZlSnl1cU0?oc=5",
-   "summary": "Ron Johnson traces inflation to government spending after Fed's latest rate hike Fox Business",
-   "published": 1797290675,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797294063,
-   "id": "42e5b08a07791c80",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "2541ba375a3ae589": {
    "title": "Oracle Beat Lifts US Stock Futures, but Fears of Further Fed Rate Hikes Persist - bloomingbit",
@@ -9505,23 +9389,6 @@
    "words": [
     "warns"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6653b31bd701a52": {
-   "title": "Iran Peace Deal No Silver Bullet for Fed’s Inflation Dilemma: Mike Dolan - EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQem15WlJteU91NzdsYWs3UTd3aEVNQThCaUhYUDhmY2VKSWg0Z25yZzBpSVFtUXR6WjFVZXNyWUtOaW92VklUeEYyazkxTjIxVFpqUi1PTXZYOTlHRXVIcGN0bUN4TW9BbjBCU2YzSEZ0TXh0OEtWbkNYRERsdWNUODhBbWI0c3NuY3hVSm5nU1ozWXRCOG5VQmZOOVNYLXdtdjhv?oc=5",
-   "summary": "Iran Peace Deal No Silver Bullet for Fed’s Inflation Dilemma: Mike Dolan EnergyNow.com",
-   "published": 1797290749,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797331260,
-   "id": "e6653b31bd701a52",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -27678,23 +27545,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "cedc69f60d9187d5": {
-   "title": "Arweave Price Today | Live AR Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TWFJFZGFka0hKQzkyelZzYjY1eFB5ei1fcFVDZHdwaHZ1Wk9LbGxfOUtiTUVhWThzem1TMXVBLUIwYmdOdjBXN0duN0l6S3EtOUpQZ3JR?oc=5",
-   "summary": "Arweave Price Today | Live AR Price, Chart & Market Data Binance",
-   "published": 1797290895,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797371349,
-   "id": "cedc69f60d9187d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "09097643b937d2e9": {
    "title": "Upbit Lists BNB With Buy Block and Price Limits for Korean Traders - Blockonomi",
@@ -57023,7 +56873,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "d3d92c7a58b1d43f": {
    "title": "1 SHLONG to BNB - SHLONG to Binance Coin Live Exchange Rate - Bleap",
@@ -59175,7 +59025,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "0fe537ff40dc237e": {
    "title": "1 BNB to LOOKSMAX - Binance Coin to looksmax.org Live Exchange Rate - Bleap",
@@ -59194,7 +59044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e83000c46361ee2c": {
    "title": "1 BNB to ODALL - Binance Coin to Odall markets Live Exchange Rate - Bleap",
@@ -59213,7 +59063,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5bc5d05838a608f7": {
    "title": "1 EIDEN to BNB - EIDEN to Binance Coin Live Exchange Rate - Bleap",
@@ -59640,7 +59490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "a2641589c90ab7fd": {
    "title": "1 DEAI to BNB - Zero1 Labs to Binance Coin Live Exchange Rate - Bleap",
@@ -63275,7 +63125,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ee07e76c7f062619": {
    "title": "What Would Happen to Nvidia Stock If the Proposed Chip Security Act Passes - Barchart.com",
@@ -63852,7 +63702,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0610e9acb8971fa9": {
    "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’ - The Globe and Mail",
@@ -65073,7 +64923,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "616f0349e0c83e7e": {
    "title": "1 ODALL to BNB - Odall markets to Binance Coin Live Exchange Rate - Bleap",
@@ -65092,7 +64942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "58376901295c55c0": {
    "title": "1 TARD to BNB - DepLPgyLkymEbTEgoMbY3ZBUxtQigvthEXGtnALbpump to Binance Coin Live Exchange Rate - Bleap",
@@ -65316,7 +65166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a895b203603e3e9f": {
    "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
@@ -65699,6 +65549,173 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "c40675924b22f12b": {
+   "title": "Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade",
+   "link": "https://thedefiant.io/converge/regulation/tunica-biloxi-tribe-opens-trading-on-kalshi-backed-salttrade",
+   "summary": "The Louisiana tribe owns the prediction market website, while Kalshi runs the exchange. The launch comes as other tribes challenge sports contracts in court.",
+   "published": 1797463562,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797463890,
+   "id": "c40675924b22f12b",
+   "score": 0.124,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "288d1169116f8c0c": {
+   "title": "Meta’s Muse Video 2 Tops DesignArena’s Video Rankings",
+   "link": "https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings",
+   "summary": "Meta is rolling out the model in Muse and through its developer API. In DesignArena’s user-voted tests, its biggest lead came when it had several images to work from.",
+   "published": 1797463302,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797463890,
+   "id": "288d1169116f8c0c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37fab7548510cf34": {
+   "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+   "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+   "published": 1797463620,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797463890,
+   "id": "37fab7548510cf34",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8cea6bb42e9a5ad": {
+   "title": "Aave Whale Liquidated Again, 143,308 Ethereum Lost Since Dec. 1 - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1FoNFp1QjNha05KWGRWZHpBenNBeDUxdXM5OTBERWhZUUpZTWh3Y3JudVpQSjZpcTZqdkJsZ1ZVNGF0eGc3bFBUUTQwMldkNkNFa1FWSGl4UGxvWF9SdTVLY0dFU0hUYVM4X3dCMkY0RDlmdEFkaTlHMFhNSE4wOUQyMnFzZw?oc=5",
+   "summary": "Aave Whale Liquidated Again, 143,308 Ethereum Lost Since Dec. 1 CoinMarketCap",
+   "published": 1797457500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797463890,
+   "id": "f8cea6bb42e9a5ad",
+   "score": -0.782,
+   "words": [
+    "liquidated"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e247770ea9190b88": {
+   "title": "Solana accelerates post-quantum roadmap, targets Q1 2027 for consensus safety - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa01Mc004VGF3LXB4WGZNMWRPYzJrZmI2MGFScEJHdC1QRm9LLTZLWi16WmF2TkJFdHBUYmtTeWJnaWlTYW5OTU9yV00zZmRGbTBHajFOSm82c2JrcWVJVnBhdG5WTEd3Vzd5NW5Hb3BmeDBYV1pWRTNGYmJfRHVoWTNWNXRqNV9iYmd4bGlJR19JWmljUTdKNVdiTVpuQTdEMmJGTVAzRQ?oc=5",
+   "summary": "Solana accelerates post-quantum roadmap, targets Q1 2027 for consensus safety Crypto Briefing",
+   "published": 1797463314,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797463890,
+   "id": "e247770ea9190b88",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62b679dc2200999d": {
+   "title": "Solana Draft Outlines Quantum-Resistant Finality - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGVtMFE3WU1CY2hLb2ZQVGdOZXVJWnRpZGlrdU82dW1jR0ZTZU5jMXhkMHo0WDZCWUh3cXF2OHEyUG9oVUtiVE11dURvc0FEMHBRTnVWZlFBRzFDc1dpV0p6YkQwNVJpVzM3bVVfM0lWQUpWdUcyS0FDbzFuY1lWTFZJbTNmU1pkTlpjenJkRGU?oc=5",
+   "summary": "Solana Draft Outlines Quantum-Resistant Finality The Defiant",
+   "published": 1797463473,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797463890,
+   "id": "62b679dc2200999d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c977db81dccfd492": {
+   "title": "Solana slips amid persistent US inflation concerns and weaker ETF demand for speculative assets - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWFINFV4RG9kU0habEJFUTlrWUF2NjlNUmwtMm0wcXRGYm5qMzl3ZlhjbkFWV2FMUkV4b1ktY29URUpOR21SZkpCOWptekFhR1V0QnB4VkY4UHhHYVE1YU5ncHBOX0cwQlVOdkpaWE9qczk4NFBJbFVqRlpIOHN2Mk80MTV2c1RmZGxpbXBHbHVGRWh5cHJUaWZn?oc=5",
+   "summary": "Solana slips amid persistent US inflation concerns and weaker ETF demand for speculative assets Traders Union",
+   "published": 1797458978,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797463890,
+   "id": "c977db81dccfd492",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "744a02fd1bcef4c8": {
+   "title": "1 NIUNIU to BNB - 牛牛 to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KMFBlUl9zcXl6ZGF4MldUdlB5Y1Z5UkpPZkN6eHJpeGIzRGdJdzJMdGR3RW1MYnJWMTA5ODYwclN5NXc4cUF2NXFPSGR1UHJaZ0VnMTR5cWZaSHlfNHc?oc=5",
+   "summary": "1 NIUNIU to BNB - 牛牛 to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797458029,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797463890,
+   "id": "744a02fd1bcef4c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "d705c698d8dce7f2": {
+   "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOei1ZVjVGWXdnVkJZcXFaTmN4Y1RvUEZHT1BxMV9kQWFBVUczeVhvcGk3OTNyMTFfYlo4RnR0cmZOekxSZGstRjBfXzJnWFN1NzVfQ2dIQUJEVk1CNFBGRUJtVXJIUXdBZ1NQck53XzNoOHNIMW1TcEFES2E0S3JwRWctNXpCSC1mc1hKWE9zeEp2eGUxUnkzTTYtdlQ3NzRHNEM5d2RWamRCUERtSElxSWlPOW4tYnpBNkZDVE9RZktzMG4ybUJvY1VLSnJPN2NvY201MTB0NEZqXy1HTmVVVVh4ekxOWk43SUxsTW5NLWd0X2hZVUI0X3M4d2JsTm5lcjlBZQ?oc=5",
+   "summary": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. The Globe and Mail",
+   "published": 1797458531,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797463890,
+   "id": "d705c698d8dce7f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
