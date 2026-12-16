@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 83,
-   "coin": "BNB",
-   "direction": "short",
-   "entry": 423.55,
-   "sl": 427.91088374084865,
-   "sl_initial": 427.91088374084865,
-   "tp1": 417.00867438872706,
-   "tp2": 414.8282325183027,
-   "tp": 414.8282325183027,
-   "qty": 2.0890751708920723,
-   "qty_open": 2.0890751708920723,
-   "risk_usd": 10.36,
-   "notional": 884.83,
-   "entry_ts": 1797447691,
-   "checked": 1797453081,
-   "reason": "„Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net“; sentiment BNB −0,40 (3 zpráv za 24 h); trend: cena 423,55 $ pod 50h průměrem 429,66 $; RSI 14: 47",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -7.58,
-   "last_price": 426.88,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net",
-   "fees": 0.442414,
-   "slippage": 0.176966,
-   "funding": 0.0,
-   "funding_ts": 1797447691,
-   "trailing": false,
-   "atr": 2.9072558272324356,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.1 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 10.36
-  },
-  {
    "id": 84,
    "coin": "BTC",
    "direction": "short",
@@ -72,15 +16,15 @@
    "risk_usd": 10.25,
    "notional": 728.0,
    "entry_ts": 1797451858,
-   "checked": 1797453081,
+   "checked": 1797453762,
    "reason": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (141 zpráv za 24 h); trend: cena 43 743 $ pod 50h průměrem 44 222 $; RSI 14: 52",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.68,
-   "last_price": 43873.3,
+   "unrealized": -2.14,
+   "last_price": 43841.0,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5133,6 +5077,68 @@
    "gross_pnl": -18.66,
    "pnl": -20.71,
    "r": -1.0
+  },
+  {
+   "id": 83,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 423.55,
+   "sl": 427.91088374084865,
+   "sl_initial": 427.91088374084865,
+   "tp1": 417.00867438872706,
+   "tp2": 414.8282325183027,
+   "tp": 414.8282325183027,
+   "qty": 2.0890751708920723,
+   "qty_open": 0.0,
+   "risk_usd": 10.36,
+   "notional": 884.83,
+   "entry_ts": 1797447691,
+   "checked": 1797453081,
+   "reason": "„Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net“; sentiment BNB −0,40 (3 zpráv za 24 h); trend: cena 423,55 $ pod 50h průměrem 429,66 $; RSI 14: 47",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 426.88,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net",
+   "fees": 0.889383,
+   "slippage": 0.355754,
+   "funding": 0.0,
+   "funding_ts": 1797447691,
+   "trailing": false,
+   "atr": 2.9072558272324356,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.36,
+   "exit": 427.91088374084865,
+   "exit_ts": 1797453420,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.11,
+   "pnl": -10.36,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -6582,14 +6588,14 @@
   ],
   [
    1797450665,
-   2040.1
+   2037.86
   ]
  ],
  "next_id": 85,
  "streak_reset": 1797334320,
  "pause_until": 1797420720,
  "equity_last": [
-  1797453081,
-  2040.1
+  1797453762,
+  2037.86
  ]
 }

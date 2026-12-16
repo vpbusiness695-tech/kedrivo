@@ -1,139 +1,5 @@
 {
  "articles": {
-  "9cc551377b3dce94": {
-   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
-   "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-   "summary": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
-   "published": 1797280328,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797280862,
-   "id": "9cc551377b3dce94",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cf3ffaadf3751816": {
-   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-   "summary": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
-   "published": 1797280562,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797280862,
-   "id": "cf3ffaadf3751816",
-   "score": 0.314,
-   "words": [
-    "launches",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe1e3916f8e19651": {
-   "title": "Optimism layoffs affect about half of OP Labs; BN254 issue delays fast withdrawals - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSZ0NWcnRBUWZOV2ZCMDhOT0FDWTFHRmhzN25UVEM4cU1mV3lOMUFPbkpGeXlwejFmTzVvdUhMb2dXTUlvNnB4UGQteDExWDlHQVpZVnkwaEN1aDI3?oc=5",
-   "summary": "Optimism layoffs affect about half of OP Labs; BN254 issue delays fast withdrawals Cryptonews.net",
-   "published": 1797280691,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797280862,
-   "id": "fe1e3916f8e19651",
-   "score": -0.782,
-   "words": [
-    "delays",
-    "layoffs"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "737c5afa9e7fdd47": {
-   "title": "Solana’s daily MACD histogram turns positive, but the downtrend still holds - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6TURmYmRmanExQTJlcVFyQXYxSkp6WnJEUDRhNTlETlF5cVVQdlJuSkhiOHRVOWNpaEVGNFQxUnd2YlVXNzRPM2RnbEFVWUw1al9hQ0tSOTZZU1E?oc=5",
-   "summary": "Solana’s daily MACD histogram turns positive, but the downtrend still holds Cryptonews.net",
-   "published": 1797280689,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797280862,
-   "id": "737c5afa9e7fdd47",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9574d9efb63c09e0": {
-   "title": "‘Smart Money’ Hayes Buys Back These Alts After 45% Drop - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWlpZNkRwSVBfcEdrSFVXV3dtQzJ2ZGlwcUtUVXM0TnY3TmRjTlVOTng3bEFuNHdXQ0txQVhUT0FQYm1ZNTR2akJ3WHMtZktPbHhEZTBWaDRVaGI4bjlyU2ZobXlEMUY1aUhoc1oyVGQ5QkZDWG52MUVFbWJHWlQzZw?oc=5",
-   "summary": "‘Smart Money’ Hayes Buys Back These Alts After 45% Drop DailyCoin",
-   "published": 1797280500,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797280862,
-   "id": "9574d9efb63c09e0",
-   "score": -0.075,
-   "words": [
-    "buys",
-    "drop"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e15191953742a42": {
-   "title": "Mica and crypto:“Europe has written the rules that reward people for leaving” - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03S2hBYWlJcUlxR2pSVzZpZVBvX3JKVjFleEZ6enR2c19ZYmxjNGRnSlg3Uk9pTnl3SFI1VjNIaTdtWjJMUkdpQ0tOOFR4ZktZUWRmTzlR?oc=5",
-   "summary": "Mica and crypto:“Europe has written the rules that reward people for leaving” Cryptonews.net",
-   "published": 1797280648,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797280862,
-   "id": "5e15191953742a42",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "db4c888067ee9abd": {
-   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers - The Block",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnZDRVZ6RzAwNHRIaGh3M2lIcUt2dDJ6X1VMWlE0RnUzdXE5MEJPLXBsZFEzSWk0YzVaYVZaMXQ5RGpxQWFkeG1CMHNnQ1hYMjhIREl0X3VkX2gwNWp3T0hrLXRBRFRIWGNwMHdFTUR6d2tXWmcybGxueVdvei15eTVfajN6eFFpdVpRSFJTVDlqSndLUHQ1dUFvcVhhWTVCLTBEanJqQ2MyQzR6aDFwUndVZDNJR3JncE8xRllpZDF2S3RaNkJZQnotcmhhUQ?oc=5",
-   "summary": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers The Block",
-   "published": 1797280320,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797280862,
-   "id": "db4c888067ee9abd",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ace39d72b4f66b81": {
    "title": "Congress Gives Final Approval to Supersonic Flight Bill",
    "link": "https://thedefiant.io/frontier/regulation/congress-gives-final-approval-to-supersonic-flight-bill",
@@ -192,23 +58,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8848b5021338a3dd": {
-   "title": "Hyperliquid Policy Center backs CFTC push to regulate retail digital commodity trading - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcDVveXdjSVhMaS1kTzlXWGxvSVl5WkU2dkhCeXV1OWlRaEhLb0hEckhyNDJxWFBYNlVkMlBub2R6MEFyUS15VXQyNy1Vb1gtWXpvTWNZUXBNR0x5dEpFQ3FUOTRTYTdzYU8xYzNzMXpWM0YxeFMwZThSaEJfeHJDSzRtUHlWQQ?oc=5",
-   "summary": "Hyperliquid Policy Center backs CFTC push to regulate retail digital commodity trading Crypto Briefing",
-   "published": 1797280618,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797281466,
-   "id": "8848b5021338a3dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "774d702dc3219415": {
    "title": "Why the Fed Raised Interest Rates in December and What Comes Next - Norada Real Estate Investments",
@@ -453,27 +302,6 @@
    "id": "557b53b3f9f8ddf0",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "154aded2720afeea": {
-   "title": "Strategy buys 500 Bitcoin as BTC struggles to reclaim $48,000 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSDBUSF9uVHFETUVHR0p6M1NjZkMxU211eXdJZkg1cDU1RGMtVDBIX0owYW9oeDFEZ2U1cVhrR25vUDI3VUxoOUp2YU9HaXpvUy1hMk52SXpEeVo2bGRjdFVRLTVrT1oyTjFjU1ZGVHB1SGg1TWpWOXBtR0VNdkdCVldrVnBvWk1tZjZ0NmFrbkloc3Rad1R1cFB4TFllMU4tQTlMSGNYNFVRdGVuRS1KUnNoNFlOcHFwOG5fMWQ3REpoaDJyZm5Idw?oc=5",
-   "summary": "Strategy buys 500 Bitcoin as BTC struggles to reclaim $48,000 www.tmgm.com",
-   "published": 1797280674,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797282661,
-   "id": "154aded2720afeea",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
    "coins": [
     "BTC"
    ],
@@ -4008,25 +3836,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 21
-  },
-  "38e3efc890940737": {
-   "title": "XRP Ledger Completes Final Removal of Legacy Ripple Branding - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNbklFcTEyRkV1ZFZzRHhqUGdkU3FUWE02RWpMZ1pBWnZIX1Fyd2F2NTJHZFQtOXFUb0tZQmVDdDBIaXRFZzZsMnNnb01ra1hlWl9CYVU5Wl96SlU?oc=5",
-   "summary": "XRP Ledger Completes Final Removal of Legacy Ripple Branding TOKENPOST",
-   "published": 1797280365,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797297070,
-   "id": "38e3efc890940737",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cd96638e2724fff0": {
    "title": "$93M Binance XRP Exit in 30 Days Defies Price Slide - Coinpedia",
@@ -14720,28 +14529,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "cec2c463872b68aa": {
-   "title": "Ethereum trades at $1,448.54 as bearish trend outweighs rebound - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LQWdQSXBZZ3hhMXNHSlowamkxS3RzdXJTaWllc09lQXJubVRaYVRjNHpzbFpFV0lZeU5WaEpONzRXVUhQYVVhRVhFQzk4M3pCdFhUdTN0M2Q3dw?oc=5",
-   "summary": "Ethereum trades at $1,448.54 as bearish trend outweighs rebound Cryptonews.net",
-   "published": 1797280684,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797335460,
-   "id": "cec2c463872b68aa",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebound"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6d1a386e85e8e29a": {
    "title": "Lavarage Says Stolen Funds Went Through Tornado Cash - The Defiant",
@@ -28260,23 +28047,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1d160b9400ce2f5a": {
-   "title": "Binance Confirms Full Coverage of $6.34 Billion Security Incident and Restores Withdrawals - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHg5Sl9ROE5HVm1ZYUFDdzgwTUtTUkM5WXM2cERhOTlOM0ljeHFndXZ3c1dlSWp3bWxrN0VjSk0wVzVWZGdodkdQT1ljN2x5X1loRGVfTExoY09pemhwY1EyZWtHQ3E3UWdPYUk1dzl1N0hval9hMklwS0UwdFpHYkJXM1d5SDA5eDJn?oc=5",
-   "summary": "Binance Confirms Full Coverage of $6.34 Billion Security Incident and Restores Withdrawals Kriptofoni",
-   "published": 1797280800,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797362453,
-   "id": "1d160b9400ce2f5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "dfa07127f2f619b6": {
    "title": "Superstate adds Avalanche support, aiming to le... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVI4S1VBMWFsR3lCbEI2WXFPWVZWWl9IaVZPWkFUMl9ra1BPOEdYWXJIUHBHM2JRTnEyNmdEWDZ4d0IyTlBPVGFCeWxNVy1wa2lMVFFUb2dMeTd6Tk02b3NQYzJ3bTBZREVGV0Y1czVWSk9ndEpaYjBTdDY2VGFJV01nUU5uY0VoN0toTnB2cHRzSUN5T0NMZnl1UQ?oc=5",
@@ -31131,7 +30901,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ddb68668f687ae58": {
    "title": "Copper touches one-year low on AI spending doubts, Fed rate hike - TradingView",
@@ -33246,7 +33016,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "044afc319b6f6cca": {
    "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
@@ -36984,7 +36754,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "a03dd18590dc3916": {
    "title": "1 SHITCOIN to XRP - shitcoin to Ripple Live Exchange Rate - Bleap",
@@ -41541,7 +41311,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "75102d600c78aa31": {
    "title": "Anthony Scaramucci to Bitcoin Dip Opportunists: ‘Most People Sell the Fear and Buy Back the Relief’ - TradingView",
@@ -45233,7 +45003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e53fedf221d057cd": {
    "title": "1 CLANKER to BNB - Clanker Terminal to Binance Coin Live Exchange Rate - Bleap",
@@ -57393,7 +57163,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cc9f1a4c66d8ec32": {
    "title": "'Markets Hate Uncertainty': Franklin Templeton's Crypto Chief Says AI Disruption Could Give Crypto An Edge. - TradingView",
@@ -64293,7 +64063,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9802d5949cf1c573": {
    "title": "1 BNB to TAIL - Binance Coin to RTAIL Live Exchange Rate - Bleap",
@@ -66497,6 +66267,83 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70249fbb304e72e7": {
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+   "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+   "published": 1797453363,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797453762,
+   "id": "70249fbb304e72e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba5ce6fc54d22a67": {
+   "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M0haeHNSSVVpWmhTOFlSNFFWeGpLZ2F3WXZzd0RucmdiLWpKUnFCWkd2U2FhUE12eEZINlh6Q05vZUxDck5qQnJkbWUzeXpWbENJTURR?oc=5",
+   "summary": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
+   "published": 1797432379,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797453762,
+   "id": "ba5ce6fc54d22a67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "62036f46cdbb3aea": {
+   "title": "Jensen Huang’s alleged affair count rises, Nvidia stock falls - Mashable",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxaWdOQU9tZG85cWhUcXZCSkdoOGpUZERUX1ZqaWJvZk4zSjlMVjJ2YXNjY3cxM2FtWENaTk5FOHVIN1JIWTU5T3F4eXkybDNGU0ZEZUtCQ0RISkJUckZDZU83amwtdVU5M1NYb2kzemRnbGVabldSZ3ln?oc=5",
+   "summary": "Jensen Huang’s alleged affair count rises, Nvidia stock falls Mashable",
+   "published": 1797452277,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797453762,
+   "id": "62036f46cdbb3aea",
+   "score": -0.075,
+   "words": [
+    "falls",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79a068d89b051933": {
+   "title": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmxaZUp2TTRFekFUT01ITFM1SzlycmRFQmpYcHA5NUMyejllbUlsNVlocHBEMU5uNmJfWEY3VTZYNTN3XzFUaUZocEwyWndrc3ZGNGIwTEJpbTNIamQyUy0yRG9KZWxlTFNHZ3VkcS05MHRVYndjRm5ZVUhDcUV5cVNra3ZOMGdzOWoyQXNuZFJRNTAtMS04U3V2VUV5UQ?oc=5",
+   "summary": "Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks Yahoo Finance",
+   "published": 1797447525,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797453762,
+   "id": "79a068d89b051933",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
