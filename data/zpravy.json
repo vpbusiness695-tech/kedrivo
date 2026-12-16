@@ -1,24 +1,5 @@
 {
  "articles": {
-  "0aa2b7882777bc3d": {
-   "title": "How bitcoin finally broke its 9-week losing streak - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmdZX2xTQnV1dXd5aHE0ZGNRVXpsQXJKVDAzNXppdkY5U0FnT2lUSHVtYjJqRGVBOUM0YkZwOW9hMHBBLWtwNTV2cGNfX2llQWVuUk9vRWEwVmNYVnAxVXRKWGdGakNwU1JPYzZTWUo4V0R0NUwwRExFUUxtcUJFeHQ0WG9Lajd6TmpyY3JTaGNaRkxBcnFSNEVuUW5jUQ?oc=5",
-   "summary": "How bitcoin finally broke its 9-week losing streak Yahoo Finance",
-   "published": 1797265915,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797266460,
-   "id": "0aa2b7882777bc3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c78a544711a8235b": {
    "title": "Azure Front Door Routing Issue Disrupts Microsoft 365 Access",
    "link": "https://thedefiant.io/frontier/infrastructure/azure-front-door-routing-issue-disrupts-microsoft-365-access",
@@ -32,23 +13,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21526084bf38a806": {
-   "title": "ECB selects design for new euro banknotes",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "summary": "",
-   "published": 1797266400,
-   "source": "ECB",
-   "kind": "makro",
-   "first_seen": 1797267059,
-   "id": "21526084bf38a806",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -170,23 +134,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "47bd4291c96d4b1c": {
-   "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUk56amxKb0JvNk9rWURkaVV4N1Jsa3FSNFA0YnFtLVczMUV1a0JtT2xCVlBYOHV2ZVFtMVdEaXdjdmRJdFg1TkZYUW1pZlEwUldBRjlJQ0FyQ0ljQ0t6RUJlaXliNm1KUEd3YVd3bW81YjY2aVA2elBWZ2wwUTYwQnpSOUFSMk1jV1NzSlRJdVpRakNRR2VB?oc=5",
-   "summary": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point? Yahoo Finance",
-   "published": 1797265997,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797267566,
-   "id": "47bd4291c96d4b1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e916cfc05b4c5010": {
    "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
    "link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
@@ -239,25 +186,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8082286d233cd210": {
-   "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’ - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tZVZPRzhFME04enpETnBOYnA0dWc5SFRoX180Y3V0dURVRVlfblRncllIRmdFZWt0cUZZME1UazRNTE1PZnFPMG9tUjgtRzlVUThNUEZqcUY3ZUpJTWxHdWFfUVpxeVZjdGxEdF9JUUloZmd3LVNYVV8tbw?oc=5",
-   "summary": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’ Bitcoin Magazine",
-   "published": 1797265957,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797268264,
-   "id": "8082286d233cd210",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c6d5400a6e715c3d": {
    "title": "Bitmine’s Tom Lee Says Risk Selloff Is ‘Largely Behind Us’ as It Closes in on 5% ETH Goal - unchainedcrypto.com",
@@ -689,63 +617,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "22359ce729ea77a6": {
-   "title": "1 PIKKU to ETH - Pikku to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIemVkVVd2WExZUGlWelpfZ1U0STBGUTVlOU9wNGEzYm5GOTBlYUVXVlFrLVhDNUdoYk9nMzNNcF9WU0tMa2paT1ZFeXFIZExDWGxqR016dlUwSklpVEpyOEV2aVpVZTM2YkRlaEhncw?oc=5",
-   "summary": "1 PIKKU to ETH - Pikku to Ethereum Live Exchange Rate Bleap",
-   "published": 1797266409,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797269483,
-   "id": "22359ce729ea77a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "1bf8cac5d4aac465": {
-   "title": "1 PINO to ETH - Pino to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oVlZYZXdFSnczMUtWUFdYby1BRDJQMElDMmZzRjNrRlAzOFRtWk1xbzJObUgxejVBdGloamJhTWlLV3JMX1hxM2tXODBXRExIcnhNZEVQWDVBeWtYdkhxUUdVRnV1clBHR2liNWl3?oc=5",
-   "summary": "1 PINO to ETH - Pino to Ethereum Live Exchange Rate Bleap",
-   "published": 1797266406,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797269483,
-   "id": "1bf8cac5d4aac465",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "76b4d221fa83591e": {
-   "title": "1 TOKEN to SOL - TOKEN to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZU1rR01nRlpBOURycFcxTTE0S1ZONUg2R1pPbmxEbmtRM3V4Z0tXUGt0ejVsLXhKbjJlRnZRYzAxQ0pfNmdOa2g0bWcwU1BYRGpTNkRqWkNCdE9BWENRd0ozWHdyR0ZDTDFwZTNUWVZMdw?oc=5",
-   "summary": "1 TOKEN to SOL - TOKEN to Solana Live Exchange Rate Bleap",
-   "published": 1797266061,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797269483,
-   "id": "76b4d221fa83591e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "557be6c21e4c7a68": {
    "title": "Solana Foundation releases post-quantum update with quantum-resistant signatures on devnet - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUc1VnZSZndHTGl0V1ZwS3FhQWtqM2RxTjZRcEJKMktyV3FFSTZrNkhYamwzZXdRSVJVaG5tOHZERmxtN082bHNsaC13TW1TQWhVckN6dnA2bS1mMUVmQnBNeTBWbW56VklPWkEtR1lSaklVdkZuRVJlNDVRYTB4NlhQQXBld2NPY1p3U1NZS3dsSTBWWFdERUIyQTlUUQ?oc=5",
@@ -986,25 +857,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a4aa1fa0d38cce45": {
-   "title": "1 LINGDEX to BNB - lingdex to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Q0JSdTl1MUdLTjRoZ3pGOTFkRi1RUVhrY1lTdERaaTVkZ0hMOFdLTWtSRXVYVEhKaElEOWJxQ0tHZVhfblExQjluLWtRSDVYOFlyY2NzRTdLeFhETEZZ?oc=5",
-   "summary": "1 LINGDEX to BNB - lingdex to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797266405,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797270666,
-   "id": "a4aa1fa0d38cce45",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "32401b36ec758c47": {
    "title": "Cardano price: Foundation outlines 2027 events treasury proposal - ad-hoc-news.de",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV0k2cEVoczFoUlA2ZXdVbmhLemcwR2tiVUFfSlY0a0ZOSXB4cWtyRVdkVHUzcDI4WXU5ZWdpbEI1VUhaWUFrX0U3dW9WcTBQTDNSZFhPNnhMNDRaRlk2TjNKWXRNQlpwUFkyWXhCc244d3RRTUdYakthU3JIWmlzRDJOOUZZVDAtQzRadVo0SWhwZjN3U3R6MFNjbjhGVlBvMTNsMjZMU2hONzhYNXRkN1UxOXB0YUwzdU82cnhmRldEbXc?oc=5",
@@ -1152,25 +1004,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a892c3e91bd8ab87": {
-   "title": "1 CURIOSITY to BNB - CURIOSITY to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16VU1GMlhkT25DSVZ2ZEFQbWRYX1NROWJVQTNabHF1UVZ6SHlGSjVzMS1nR21YZElzdXM3RmRZSFNKbWdOcFZweVg2eWRJYWd0NENnaXNIU1M4ZWZQXzQ3X0hn?oc=5",
-   "summary": "1 CURIOSITY to BNB - CURIOSITY to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797266065,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797271294,
-   "id": "a892c3e91bd8ab87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "fc601dfd4b828f53": {
    "title": "AMPLIFYWORLD price today, AMPS to USD live price, market cap and chart - The Block",
@@ -1408,25 +1241,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "041d9271927aa597": {
-   "title": "1 PIKKU to XRP - Pikku to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TVDNMUmtYX3RTNEc2ZnNDdGczUXJ3VW9ZS2JhbGlqWXZUVUUwYm9ZSWVBb284YWt2WG1FVzd5OWhLeThPM0doOTJRQW5PYmlyaDlMOGRUZ0FibWxjcFBXeUlkZEtKZ1FLN1pUQ1pHRQ?oc=5",
-   "summary": "1 PIKKU to XRP - Pikku to Ripple Live Exchange Rate Bleap",
-   "published": 1797266405,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797272274,
-   "id": "041d9271927aa597",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "8fb39b6c4e80b59f": {
    "title": "Dogecoin Nears Falling-Wedge Endpoint as Weekly Stochastic Stays Low - www.tokenpost.com",
@@ -3304,23 +3118,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "18a1f02098948bbd": {
-   "title": "St. Louis Fed's Musalem: More Rate Increases Likely as Inflation Runs Hot - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWEE5ekZxNHZCTlk0TzhOR0wteGppUU5sY3FGRk81QW5oV1YyU0RfU2gwZnBJY2ZjZ3JTbVYwU2lzRS1SN21XZVkxNW9RLTc0bHktQVhscUwtLTZKWnFrZnozdUxoeWN3aGxSelJoVnZSeldwdUtGdXpsZzhaSDRXRTBnWklndkxJNjVLNDhYVTRzUQ?oc=5",
-   "summary": "St. Louis Fed's Musalem: More Rate Increases Likely as Inflation Runs Hot Briefs Finance",
-   "published": 1797266280,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797279063,
-   "id": "18a1f02098948bbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d5f044610f25358f": {
    "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
@@ -32491,7 +32288,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c8dea483d10624c6": {
    "title": "Bitcoin buy orders cluster near $40,000 as losses deepen - Ticker News",
@@ -47184,7 +46981,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3223f25b188bff46": {
    "title": "Watch Pether: Bitcoin’s Quantum Risk Is No Reason to Exit - Bloomberg",
@@ -62925,6 +62722,220 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c58a9df9c609394": {
+   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+   "published": 1797438255,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "1c58a9df9c609394",
+   "score": -0.537,
+   "words": [
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "768259e2584a70c0": {
+   "title": "Tether overtakes Ethereum even as USDT shrinks",
+   "link": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/",
+   "summary": "Tether’s USDT overtook Ethereum as the world’s second-largest cryptocurrency even as its own market value fell. Bloomberg Intelligence’s Mike McGlone believes Bitcoin could be next. The dollar-pegged stablecoin ended Dec. 15 with a market capitalization of $172 billion, nearly $3 billion ahead of Ethereum’s native asset, according to CryptoSlate's data. It marked the second consecutive… Read the f",
+   "published": 1797438647,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "768259e2584a70c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0273c4cf2830c06d": {
+   "title": "Texas Approves Air Permits for Chevron’s Kilby Plant",
+   "link": "https://thedefiant.io/frontier/technology/texas-approves-air-permits-for-chevron-s-kilby-plant",
+   "summary": "Chevron expects the plant near Pecos to reach about 2.67 gigawatts once fully built. It is designed to supply a Microsoft data center under a 20-year deal.",
+   "published": 1797439061,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "0273c4cf2830c06d",
+   "score": 0.537,
+   "words": [
+    "approves"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51b5059f36c81a32": {
+   "title": "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants",
+   "link": "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
+   "summary": "Robinhood's new US trust bank application could reshape its crypto custody business. The OCC records show comments are due January 7, 2027, but the bank's services are not yet confirmed.",
+   "published": 1797438562,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "51b5059f36c81a32",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0188a47ff2eb65ee": {
+   "title": "Bitcoin’s 50% Rout in 2026 Deals Blow to Its Hedging Credentials - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVUMzSVVKcTVJbUd5REdOaFNHQXByY3JWLWlPTnZhNlMyRm9hVm9xbFpFRTZaT0ZDZXNCZjFYdjFfQjM1eUJrZTdXQTdIWWdndTV0MjNDV0Z3VGhMa0dWZUZWRGRVVHVaRkNDMHp4UzIyUGZLczhKcF9Wel9KbGdYVU5XeS1fLUE1Wm9BTHlHMDkwcHR2NXc?oc=5",
+   "summary": "Bitcoin’s 50% Rout in 2026 Deals Blow to Its Hedging Credentials Yahoo Finance",
+   "published": 1797402000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "0188a47ff2eb65ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cd9e37fe681d6d05": {
+   "title": "Strategy Stock Sinks as Bitcoin Sell-Off Continues - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU09DMTVDajRoX0RpbFFSa3JIRW5IS21VbmFEbk5tQ1k1blZoM3k0LUNZTm9CdndoanluNGRqc1RlUkZmXzVEaTl0RXdLNnFfVWg3T1ZRRzNEbkJuZzVOaW9ONXBKeFR5VkxOQjNORVl1NmJ3VTMzZE5DOEJ4TnFwTklPay1VR0ZFak9RM2prWmV2a0YwckIweWFDYnNvZXlzanNRY3NNTmVDM3lHYmNadQ?oc=5",
+   "summary": "Strategy Stock Sinks as Bitcoin Sell-Off Continues Benzinga",
+   "published": 1797438873,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "cd9e37fe681d6d05",
+   "score": -0.966,
+   "words": [
+    "sell-off",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "adc6afe315a11ab0": {
+   "title": "Best Bitcoin Casinos (Honest Reviews) | 5 Top Crypto Casinos Ranked by Experts - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjZLYnNRZlRGTjdVejdYUXBmMFJNZjNhY2RDOHlob2hTTVpYUlk3WlpwNF81Q09FRHlCcVV1cndaSFVaY0R1MnFWUy02SG5sT3ZfUW8tOFdCZ21hVW5OaU5aaVczQnZubnVtME5MR2JrZFdVUWFVaGdCZ2ZYaWc2bGgxekk4cll1dkI4N05CdVk4WXJGSWxEZ000bl9sQlBXdmVSZ0h6bTBnR040c3MxRmk1M0Y?oc=5",
+   "summary": "Best Bitcoin Casinos (Honest Reviews) | 5 Top Crypto Casinos Ranked by Experts Houston Press",
+   "published": 1797438788,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "adc6afe315a11ab0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7ed342050746415": {
+   "title": "Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWThwY1NNRXBoQk9lekJmQTRvYUEtQlExem51cjgzNWtRNENmQ0d1M3pLTVdZTlNVNUFSODROcmhLUTE0SGpzTG9TXy1NTXg4V1R3eW45eGd6aGxRdm5QajJBRUZPOTNqU1NQWmdtLS03X2ExOEE?oc=5",
+   "summary": "Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer finance.biggo.com",
+   "published": 1797438900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "d7ed342050746415",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8eec2b5f8a418b84": {
+   "title": "HYPE hits Bitcoin record as Hayes leads $100K Solana bet - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qZjBBNVU2aG9MM094MHZhUFpBMXd4bUd5ZjhTYkM5VVZIcDNLYUhKN2ROeEhlMFloNVNLYnRLWjJVbC0wQXRqX08yV0R6OHFJcW10WDdTMUhIU2JjRHljWDJRS2EzcWJmOHI3dG9GQjlTUQ?oc=5",
+   "summary": "HYPE hits Bitcoin record as Hayes leads $100K Solana bet Crypto News",
+   "published": 1797438592,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "8eec2b5f8a418b84",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bf1aa235284f3e5": {
+   "title": "Dogecoin has logged 37 verified post-quantum cr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkpfX2p4Rzd2ZHh4d0g1QXk5QXptT1AzcFhrZHd4aWduQjJtOVoyNkExRzVlZUhfNXJ4WU5YbG9vU2xULXpNZW53bC1RamhPYWZDb1hqbE9VX2pjRFh4SXZzbEdaZk5MTmxkMV91TGt6bUdwTW1EaFliUE0tZVU0Mmp4MEVPM0ZLQjJveHRvRERIdw?oc=5",
+   "summary": "Dogecoin has logged 37 verified post-quantum cr... Pluang",
+   "published": 1797437325,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "7bf1aa235284f3e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b95805897ac64b05": {
+   "title": "Best Offshore Casinos – List of 5 Top Overseas Casinos Accepting USA Players - Houston Press",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGhnb2lyeFptMmRsN2l2T0MtYWdvSElrYk5SYVJXVXdNTjNMazUyeHFsc2lXVTJkOHBxcVQ1V0NhNk95STRySGpYQUVjZGNVME5Dbl8weDFDVHFZSlRMYU9jNmJBdWtnN0NhVWhmbkloZVNQUWx6bUpMSXd3UmV2MFMtTHIzNERUN0pxdUFkNUg4aW1zcFFzNDRoRDNJVVVyYUR4cklraVdJY1dTWEI4NGZKNjk?oc=5",
+   "summary": "Best Offshore Casinos – List of 5 Top Overseas Casinos Accepting USA Players Houston Press",
+   "published": 1797438661,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797439266,
+   "id": "b95805897ac64b05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

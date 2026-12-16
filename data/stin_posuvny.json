@@ -6,7 +6,7 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 43951,
-   "sl": 43204.370884796175,
+   "sl": 43160.67088479617,
    "sl_initial": 44565.970884796174,
    "tp1": 43028.54367280575,
    "tp2": 42721.05823040766,
@@ -16,15 +16,15 @@
    "risk_usd": 20.65,
    "notional": 1340.7,
    "entry_ts": 1797421259,
-   "checked": 1797438679,
+   "checked": 1797439266,
    "reason": "„Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warn“; sentiment BTC −0,28 (136 zpráv za 24 h); trend: cena 43 951 $ pod 50h průměrem 44 879 $; RSI 14: 38",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.07,
-   "unrealized": 32.56,
-   "last_price": 42649.8,
+   "unrealized": 32.7,
+   "last_price": 42640.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,7 +58,7 @@
    "base_risk_usd": 20.65,
    "orig": "papir:79",
    "tp1_ts": 1797434760,
-   "trail_best": 42589.4
+   "trail_best": 42545.7
   },
   {
    "id": 140,
@@ -75,15 +75,15 @@
    "risk_usd": 10.32,
    "notional": 636.56,
    "entry_ts": 1797421259,
-   "checked": 1797438679,
+   "checked": 1797439266,
    "reason": "„Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This “; sentiment DOGE +0,02 (14 zpráv za 24 h); trend: cena 0,0437 $ pod 50h průměrem 0,0446 $; RSI 14: 38",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.07,
-   "unrealized": 13.3,
-   "last_price": 0.04276,
+   "unrealized": 13.59,
+   "last_price": 0.04272,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -10072,6 +10072,10 @@
   [
    1797435666,
    2090.57
+  ],
+  [
+   1797439266,
+   2091.0
   ]
  ],
  "next_id": 141,

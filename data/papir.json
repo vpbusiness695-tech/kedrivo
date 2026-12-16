@@ -16,15 +16,15 @@
    "risk_usd": 10.32,
    "notional": 636.56,
    "entry_ts": 1797421259,
-   "checked": 1797438679,
+   "checked": 1797439266,
    "reason": "„Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This “; sentiment DOGE +0,02 (14 zpráv za 24 h); trend: cena 0,0437 $ pod 50h průměrem 0,0446 $; RSI 14: 38",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.07,
-   "unrealized": 13.3,
-   "last_price": 0.04276,
+   "unrealized": 13.59,
+   "last_price": 0.04272,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -6325,6 +6325,10 @@
   [
    1797435666,
    2088.57
+  ],
+  [
+   1797439266,
+   2088.86
   ]
  ],
  "next_id": 81,
