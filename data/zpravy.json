@@ -1,22 +1,5 @@
 {
  "articles": {
-  "89e7e74456af2fc6": {
-   "title": "Participants Urge Faster Progress on South Korea’s Digital Asset Bill - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3NHUybUtLQ1JXUDBsNE4tblRGOFR6TUVrdjJuR3JPcXlPUjYyNWE5VFRuU0Jnc0p4cjlybXJNTzJXdXhIa1NZTmNmdkZWdjRWQVIwUzVueUw1eGM?oc=5",
-   "summary": "Participants Urge Faster Progress on South Korea’s Digital Asset Bill www.tokenpost.com",
-   "published": 1797227642,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797228083,
-   "id": "89e7e74456af2fc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a0432fc413769612": {
    "title": "1 ETH to NFL - Ethereum to NFL Legends Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFWVFjdXY0UmNWU09OYWNBeEgydWpBeFJVQl9iMV9rLXA4TFA0N2ZOMWljbTZvelRrNWU0QmJaN05tSERCTXFHWjZOQTBBMllyTEQ2Z2dSMjNTZmRXbFZoV2txYzc?oc=5",
@@ -269,81 +252,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "c9d32c7b53ac921b": {
-   "title": "US Recession 2027 Odds Fall as Fed Rate Hike Bets Rise: Crypto Impact - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczBtNVhYcFl4RUljVUlZQVBDb2hIeTVYZ0RvT0FvWWFzRDRobjlYSVZYakdDY05LODA4WVJSV2Q0eFZRTmtNZ3JPc2puTmlVelgxU2FsZWZ5aTVpVE05OHBOano5LWxZUDlBZ3FNNDB0eW5HSk56VXVpWGY5UUFabmQyTzdJWWc4aU9BVG9OVXE?oc=5",
-   "summary": "US Recession 2027 Odds Fall as Fed Rate Hike Bets Rise: Crypto Impact CoinGabbar",
-   "published": 1797227460,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797228664,
-   "id": "c9d32c7b53ac921b",
-   "score": -0.981,
-   "words": [
-    "fall",
-    "rate hike",
-    "recession",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "17a28b21970c2cbd": {
-   "title": "Cardano price: Foundation DRep rewards paper accepted at Financial Cryptography 2027 - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUnl1R0xUVk9JWmVCeklFVmF0c1pkMlN6ZHpYeklaYkp6R0czNWp2M0c5NzZxTnlIdGNncllkcHZXVkFpTGU2dWZhUG5STFdfZjkxQzJBTjJPYkRzMFNoRklwcHZpUlBqUHlUbmpLNE0zM2hkN3I2R2RxeldLWk03VVh5WVpkUlN4R0tnNXZaMF9wVkZuQVgwOFBPVDM3dTFWTVNCLWJ1a1JDcmlTZXBvRU9hRDJYem10WHgxWnN0NEtLWlNJOHhrSVlYbWV3dHRrWmc2ZmtqM3doWk5ibVE?oc=5",
-   "summary": "Cardano price: Foundation DRep rewards paper accepted at Financial Cryptography 2027 ad-hoc-news.de",
-   "published": 1797228048,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797228664,
-   "id": "17a28b21970c2cbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8936bbaedc533adc": {
-   "title": "Stablecoins in 2026: Rules came, supply fell, banks moved in - CoinGeek",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMk9iZGR5ODU0TTBBUlNUNGJWSnVodDZCRE1uT21EYmFrUWtuY1YxLVVtWHM4aUFBeGg1b2hFLUpWRHFQWnVvN1VDRzlSbXVDWmpOZmduUElrdm5WdEpBRHVkbGlEVDZjRzJxelB5RUJNUXlFcVA2LUUydXUzbnYxUXllQThtZw?oc=5",
-   "summary": "Stablecoins in 2026: Rules came, supply fell, banks moved in CoinGeek",
-   "published": 1797228000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797228664,
-   "id": "8936bbaedc533adc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "28a821911366ff53": {
-   "title": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN2x0VlRTSUtrelJNOVRYUDNQNVVOOXFCbGlBcmNPcG5LeVppX244Sk9IdU1VaVV4UTNmeDhUdXVRbnpRdVRCREFaRktnRHZoOFZrSVhoQjJNb25pcFM3ZzJGMGcwZFpoQW9BLUpkdHFCdHdmV0IySGRLY0JzVDBtVUVwWjlVVFBKaWtPUjZIcWxSSC1JT0VaTjduN0xCbVdnSmNNYldIeGJyQ244bTNwTzFGMTVWaWQyVm1jbnI1UVQ3Tk1IZXVVTGFTWktYcHNwandpZTdn?oc=5",
-   "summary": "“About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia TIKR.com",
-   "published": 1797227697,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797228664,
-   "id": "28a821911366ff53",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c04d11d55dd2484a": {
    "title": "'Something Will Break:' Moody's Mark Zandi Warns Fed Against More Rate Hikes Amid Housing Stress - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNUo2ejJsT0Y1Vk5OTjhrQ3JZcUJ4R29JSXlGbHN1c1IxNGIxdWlUYVRVUTVpTHVuNi1wenUtdTBQd2s5WE1vTmVXcTBiYVJCd2g3ZndDYnlSWmFseVRvYUZOTEh1SVowQ0ozMGxnUU80UDFVRjFfZVZvaEhzSDA5REFRZmM2QTlCMFUyVGRDeGRUc2xvZW9VaHNQc3NEU2lJN1A1M1BhVWJ2MUZhVnZ2NFJlWGZTdHhhMWpuOWxSSmt5cF9wOWZFVVlBbkd2eDhmN1ZmanJ5dWpyOTVG?oc=5",
@@ -374,27 +282,6 @@
    "id": "a759682fc116ebcd",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "761740d450fb093d": {
-   "title": "Why is Bitcoin price down today, and can BTC reclaim $50K? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0akdIZE1FRWJtMmNOMlJ2aVgyckNyeE5CTmtaZXdYUGNEOTcwTXloSjhfeklLVWVNQWRiZTZORFNkYnphNkI5dlBqcFZSSUhkTDVKNjB1aFg3dHZ5eF9iaGtlUWpkaW1ERm8xeDN0TXZHYzdzSEtYckdB?oc=5",
-   "summary": "Why is Bitcoin price down today, and can BTC reclaim $50K? Crypto News",
-   "published": 1797228060,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797229266,
-   "id": "761740d450fb093d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
    "coins": [
     "BTC"
    ],
@@ -591,27 +478,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "631bad50ed8a7749": {
-   "title": "Ethereum's Glamsterdam Upgrade Will Make New Addresses Nearly 10x Costlier in Gas - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fb3N6VzBNb2lVSVoxZVlMVG5VbkdfX0x6NGhFNlBMcXhtLTFib3JMYXFYUGUwTXp3c014VHZZNl9NSm1xcUNUMjNRNEZRSVdRVjhrbmMzNjktajFQeUpkRUY3SDZSNVVvVTNQQVp5S2RzR1dnUWc?oc=5",
-   "summary": "Ethereum's Glamsterdam Upgrade Will Make New Addresses Nearly 10x Costlier in Gas BigGo Finance",
-   "published": 1797227760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797229877,
-   "id": "631bad50ed8a7749",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7b1de69381115557": {
    "title": "Klay Group Urges Nvidia to Cut 2027 Guidance, Says Reset Could Put a Floor Under Chip Stocks - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRFZvSThJUkoydUdxWWN2Q3ZSQjMteVVYTS1sSTlGRmdsUlJzRlc1T1NhdHBkZGNqQUxKa1ZDVzhfeUpLdmtGNUZOQ0s0Y3FTSllGSkFhUnNGbDJDMFJBNlVrdGctMzZXZjNuZ0JGUEJOQUV4clE?oc=5",
@@ -765,23 +631,6 @@
    "kind": "trhy",
    "first_seen": 1797230470,
    "id": "af9299291c078a95",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "43547b0734994ba3": {
-   "title": "Klay Group’s Aadil Ebrahim says Nvidia should cut its revenue forecast - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONm1uSW1QSExxMnVrVEhfY3ZFbnZtbjJKMzNsb0VxZHlhZzZveENsVHRzLVBhRzc1cFRtV3pXbGxyeTR2TkRXU0xnNm9NbkNMM1JHVDlCX01IT1RHblF1VmV6Ty1IUkZfX2NqY3k1dkZNOGJXZTgxQUZ2ckh3Um4yZlRBWERwb1ZLWWNqa2NCQjZQTFAyN2NrVjV0a01FNWJiWFNZajZKYTRfNTJEdVZYVUFKUEhnLUhZUWd2djJzTmZoOVl1OGJOZFdxVHdQWDJJ?oc=5",
-   "summary": "Klay Group’s Aadil Ebrahim says Nvidia should cut its revenue forecast TradingView",
-   "published": 1797227640,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797230470,
-   "id": "43547b0734994ba3",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1144,25 +993,6 @@
    "words": [
     "losses"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48a0cd9a2898a743": {
-   "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGExOE4zNnNJYlUzNUdqeVV1eE1aQjVyUEdCRHNfQlNvZ2d3UWR6Ql8zeExfY0pLQUsyR3BVemhHZ2ZSRUhsT0Vib0g1aFBLUF9kYmZfVVdjdnBUZWhPMjVSZ0xyYUlZRFFxbnJlcHdPaE1GQVR4YlBvOTd1Rk1RM3NlN2tlOXhnYVZIZ1BXQ3JPV0ljRVpsb3AycU1pdFlHcmNudVJFWnkydm9PVVhEVEMxdDdHZ1paeW81SmlUVXA1a0RF?oc=5",
-   "summary": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024 TradingView",
-   "published": 1797227580,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797232270,
-   "id": "48a0cd9a2898a743",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -2284,25 +2114,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ec5f8abce8cb6804": {
-   "title": "'Something Will Break:' Moody's Mark Zandi Warns Fed Against More Rate Hikes Amid Housing Stress - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdTBRbk5iUEtOSDUzTXlJUS1OcWFNeHlmakZrNUI2aHRPSXlCSXphbV9TaEw0M1EtX1FleFB5Z1U3SkVwSm5zV1haTDlRVnhqN2cwVzU2ZW5wN1J3N3VLa0pXMmRELWlHNmtrRkplaXctYXl5WFllcWk2Z0lVTVJOZnBhUEZtQXdKZTNHOXFSXzR1ZUhIVU9IY0hMQXp0NDgxbHNtUkRxb0ZfMVpxWjZJYXFrWnM1STY0MUpDZHlrazhyYWFpU25oNVhJamtPUDllTV9aZUtFNElxVkVqVnk0V3V1czlnSGs?oc=5",
-   "summary": "'Something Will Break:' Moody's Mark Zandi Warns Fed Against More Rate Hikes Amid Housing Stress TradingView",
-   "published": 1797228060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797234057,
-   "id": "ec5f8abce8cb6804",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "aee7c8aca03d9dfa": {
    "title": "Gold slips on Fed rate-hike fears; inflation data in focus - Ammon News",
@@ -12496,25 +12307,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1797227677,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797255657,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -48727,7 +48519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2bf34f912e2fe2ec": {
    "title": "Ripple’s David Schwartz Pushes Back After $15 XRP Bull Tells Investors to Quit Their Jobs - CCN.com",
@@ -70468,6 +70260,143 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44f3774b891da5ec": {
+   "title": "Stablecoin Adoption: Ethereum Activity Holds Up Despite a 41% Drop in Circulation",
+   "link": "https://bitcoinist.com/stablecoin-adoption-ethereum-activity/",
+   "summary": "Ethereum's tracked circulating stablecoin supply has fallen to $94.1 billion from its peak, but 422,000 active addresses point to continued network activity. A new Japanese retail pilot tests how useful stablecoins can be at checkout.",
+   "published": 1797399918,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797400894,
+   "id": "44f3774b891da5ec",
+   "score": 0.245,
+   "words": [
+    "adoption",
+    "drop",
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cf4b84696b5cfae": {
+   "title": "Bitcoin Lows From $170 to $15,500 Back Scaramucci's Case for Holding - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVhHc3Z6YXpPZ2FhaC1kRHlRUnNmOXNWZUpnOVZTbWRhOXRSMzZnR29rX0Q1U3lHSGVRR1ZLdHRXRjgxYllpZnk4VUk5MVhncFJXeTlqb1Z3WTVnMmNYV1AwU1hFcHQ1dFhfR3V2eHd5WG5PLVhyNnRkdDk1aElBa2RwMTJkTXl2Qk43UDZicXRUZDJHOUJVbzRTWFlKZlUydHc?oc=5",
+   "summary": "Bitcoin Lows From $170 to $15,500 Back Scaramucci's Case for Holding Bitcoin News",
+   "published": 1797388200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797400894,
+   "id": "6cf4b84696b5cfae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a36bbf6e0ebd18c7": {
+   "title": "Ethereum – Why THIS leverage ratio doesn’t rule out ETH’s $1,115 dip - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONzQwQjJjTnpTeEJKVjVudk9kUlU5NUk2TThvaUtLVzdXclMxT2NSek10NlZvRzFPVjhEQTczaElteFpVYVRYYUU3blY1V2Y5bXduTUR4c0xSWXVCQ19NTGR3aUNCamJGU25XWDkxQnFBWTFwRmVuNnpselBsQTlhWHEyVDltNmg5ODVEWjBB?oc=5",
+   "summary": "Ethereum – Why THIS leverage ratio doesn’t rule out ETH’s $1,115 dip AMBCrypto",
+   "published": 1797390011,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797400894,
+   "id": "a36bbf6e0ebd18c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9af28584939cc9c": {
+   "title": "Frax Price Prediction: Can a 71.22% Daily Gain Break Past $0.3280? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ranpEUEFhdEtXREc5NUpIS3pKOGZsdlBPMWdGdC0wQzg0dHdxVTlIcFloUnJZeGt5emhuYzdDRDdySFptT0VYQzV0bDViSWpLZWp0ck9GUDk5c3JIWjktdQ?oc=5",
+   "summary": "Frax Price Prediction: Can a 71.22% Daily Gain Break Past $0.3280? CoinGabbar",
+   "published": 1797399060,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797400894,
+   "id": "d9af28584939cc9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85200c8e9dd26ee9": {
+   "title": "Remittix Listing Plans: Could the Dec 20 AMA Reveal Its Next Move? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXlOZkpzTGVBajFKcy1XcFk2N0tvWWZaV0xYNTdWcnlmUGRzem1Ta2hDUjZNRmZ0bmpYRnFmVE1ENWhtMWlVZXpaandUeFhIREwzUnRGYnNtQmxENjVuUmpJZXdkVF9tUTNta3dBTllaRUhsSUVMcXBKRUFhbGpvRFlTNGVyU2NP?oc=5",
+   "summary": "Remittix Listing Plans: Could the Dec 20 AMA Reveal Its Next Move? CoinGabbar",
+   "published": 1797400200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797400894,
+   "id": "85200c8e9dd26ee9",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c2b25d688ecfddb": {
+   "title": "Chainlink Price Rebounds as NYSE Brings $30T Market Data Onchain - The Coin Republic",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc0JRdXZibTB3bGtpOGotZS1IWC1rXzVpVDFhYUh2cDh5dmtZaUVtcVE4QTEtVUZWc0JWSEVDNHhZQjFFbE1CRzk3MTk0MnBfczVDRTJ6RWFpYVRxVVRoQkZSRjBCTWM3d0toWnRpY2tFUDdLUVJKYzRVMzk4OGVqbDZwNjRhdGMwV2xQVUFXTVBLbDc5SlhWN0tvTGlyVTM0dkU1NWZtNUE4UmZENHZfNllTQmVpb2dIQ0HSAb8BQVVfeXFMTUE3ampkVDlvc29MVDFvdGl2NXZHM1hUOXJhRFVncXpqZFdRckhYQllfRS0wdGo1eERCaXAwSGNlTEpEQUdfd1N3aHNTQkxjZzJWV01nQTlZS3NONU45eUZUaFpTSmN6VldvcG51VVZzVDZfeEgtRnpqakZweVFMWFp3bnU5R0JRZURpN0NUWElyQzhWLWZtUWlCaGxBQ0phWUxFVGdySE9fX244eWxrQU1pU0tfVnNsMTU1eVZEZk0?oc=5",
+   "summary": "Chainlink Price Rebounds as NYSE Brings $30T Market Data Onchain The Coin Republic",
+   "published": 1797382841,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797400894,
+   "id": "6c2b25d688ecfddb",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99284d1d38d12587": {
+   "title": "Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUJidEI1YXhmMVlrWXNTRWZqRjZOczhHVW5QX0luaU1hNGRMWkcxWmQwai1xc1NRODJuSVNzbUFvRVJSMmRUb0FNX05ZNE81bFU0RzdMakRGQ3BOV1ZTYktoVzhCMUFDNVp4cnc4ZkJzT01MaHl1ZjdDdklqOUJrU2pRdE94T1VWNV9uRnk1eGdtbktVekZwZ1QzYTVrZzdaX083MWhwUlFtbG9hcW12X1RaWGVfZw?oc=5",
+   "summary": "Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) Benzinga",
+   "published": 1797399893,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797400894,
+   "id": "99284d1d38d12587",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
