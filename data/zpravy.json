@@ -1,85 +1,5 @@
 {
  "articles": {
-  "f37995bbd5036278": {
-   "title": "Oracle Says OpenAI’s Texas Stargate Campus Is Complete",
-   "link": "https://thedefiant.io/frontier/infrastructure/oracle-says-openai-s-texas-stargate-campus-is-complete",
-   "summary": "OpenAI was already running AI workloads at the Abilene site. Its 1.2-gigawatt grid connection measures power capacity, not how much computing power is online.",
-   "published": 1797289027,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797289293,
-   "id": "f37995bbd5036278",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bfca53b48c8b173d": {
-   "title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400 - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdndVdG1jdXJoSzl3OUo5M2d5Q0piT19vaFM2VG93UXhLUmRidjFWSmdxZXhld2lnUTVlWmNPLVZPc2JfNVJHc0Jod3ZFQkFUdktTdmw1QThkZ011OC1iY0xveUd0R3pQMlBZdWRHejJmeGpid0VQVjY1MWRYdHJLV1hfZ0tYdWFPdHQ3N0tOZHRJUQ?oc=5",
-   "summary": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400 The Defiant",
-   "published": 1797288712,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797289293,
-   "id": "bfca53b48c8b173d",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f39bbd28db930b7b": {
-   "title": "Why Is Ethereum Up Today? Rises 0.0% to $1,378.07 - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2lDeEVLS19iOG9MRldET2ZRWUVNX0l2SkFQc09XUUdKQlZEdnRGcFp1NHNvVmxsQkZaSG42YnNCM1ZDbEZBZjI4RWc3aVdhRmNOaWdVYkRCMTQ2eHZ4N3pqeWp1TFluX1A4V29qcWFYQWpLTHdPdFkyeHZGM29OZ0lkbk0wX2VJ?oc=5",
-   "summary": "Why Is Ethereum Up Today? Rises 0.0% to $1,378.07 Around Prague",
-   "published": 1797288688,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797289293,
-   "id": "f39bbd28db930b7b",
-   "score": 0.635,
-   "words": [
-    "rises",
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7db65f74b787539": {
-   "title": "Nvidia Stock Down 35% in 2026, but Bill Ackman Still Isn’t Buying: ‘Doesn’t Fit’ - NVIDIA (NASDAQ:NVDA) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGp2aE93RUt2SHJZVkc1OURyblU5N3VUZHJOdUZYdHJIdTZ1b1I1OXg2S2hxZV9lRFJKT0lIRFFFTVJOTlBGdmg4N3pyVl9UM2xxbzFROF9LdlFEbWltUGxacjh0X2FXbldOcWUxTFp3a3J2ZVRYUkZIUVlfZ2ZtbU15YWtCeUhjbjdBbFotdk1BeFBmU1dmTFdIM1d0QlZ5Wm1HYThFVzlRcDJYVHVscTVxNnNnemFpSW9uNEtDNlg?oc=5",
-   "summary": "Nvidia Stock Down 35% in 2026, but Bill Ackman Still Isn’t Buying: ‘Doesn’t Fit’ - NVIDIA (NASDAQ:NVDA) Benzinga",
-   "published": 1797288944,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797289293,
-   "id": "d7db65f74b787539",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "826745cee8231fbc": {
    "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
@@ -426,23 +346,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2ae444b8fe9a0c67": {
-   "title": "Nomura Ranks Micron 1st of 1,013 Stocks; Nvidia Cut 34% - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTEtoV1FxZWNDb2tLYWdLd0dtUFdYNXN6aV9WSTJvQVBBY0tsUTlMYW54R3pPYmx2N0s1N2RJa1VfLVBnYWFoZXRlamtUQVlxaXgyOTZTY3A5QVNjNlBrVlVac1g3Nkw0LW5WalAtTGlrSkM4by1nTTRxOHBPQ2R4Y20wTnM1cTA?oc=5",
-   "summary": "Nomura Ranks Micron 1st of 1,013 Stocks; Nvidia Cut 34% FourWeekMBA",
-   "published": 1797288921,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797291548,
-   "id": "2ae444b8fe9a0c67",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "85c59045d4fa9479": {
    "title": "Money Monday: What the Fed’s higher interest rate means for your money? - News On 6",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0dFRDlBVFR2bVlGS1BxaUQ2ZVhOUmlaTTA0d3k2SzlmSmd4dllnTEN0NGpCanJaMWtoY21JaVJqVmxvM1RsQlgtWXRKRUZIX2wtNWN6dUNEdk5PZVMya3JhV1Y5bDVuQkw5SHd4QTQ5MGdJdTZIS0RmN1F6anVCUDJCcUEyR0o3a1c5Y2lvOG1ReXFwRXJ4TUo1aEk5eDlPUzk2QUpiSlQ?oc=5",
@@ -610,25 +513,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9bc297114a7b4a8f": {
-   "title": "Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks",
-   "link": "https://bitcoinmagazine.com/videos/dr-komal-sri-kumar-fed-pretending-inflation-is-fixed-sees-large-correction-for-ai-stocks",
-   "summary": "▶ Bitcoin Magazine Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks Economist Dr. This post Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1797289212,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797294063,
-   "id": "9bc297114a7b4a8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "58297706848a0049": {
    "title": "Bitcoin Price Prediction – Is a Crash Below $40,000 Before the End of the Year Imminent? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcXZFUTVHRzFleFFNYlJCQklOMDRKaGJpMldGWkljLW1HM2NpS3EtMWFBcGJOQjk0NlFGMVFjTldJXy1VRkFidTFhOGNMUU53dFRrU2dwaVdRWDlpRDRkSjdoT3YxaE5yZEhFNTdtVW5fUnU2SF9BczJwalF0ZTZrTUtJNXVBZHdScWpCRWxldmJKUEUwN0VFS1FwbTRaazE1OUhyLUE4RC1CSmNCMHdjeHJKZXA5VjlDUk5Jb0k2dHF2czjSAcMBQVVfeXFMUHF2RVE1R0cxZXhRTWJSQkJJTjA0SmhiaTJXRlpJYy1tRzNjaUtxLTFhQXBiTkI5NDZRRjFRY05XSV8tVUZBYnUxYThjTFFOd3RUa1NncGlXUVg5aUQ0ZEo3aE92MWhOcmRIRTU3bVVuX1J1NkhfQXMycGpRdGU2a01LSTV1QWR3UnFqQkVsZXZiSlBFMDdFRUtRcG00WmsxNTlIci1BOEQtQkpjQjB3Y3hySmVwOVY5Q1JOSW9JNnRxdnM4?oc=5",
@@ -723,23 +607,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fed5cfcfddd04b0f": {
-   "title": "Bill Ackman Isn’t Ready to Buy Nvidia Stock, Yet: ‘Doesn’t Fit our Criteria’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMGItWDFZQ3FDLU9BaTJzc05aaXhjdlJ0U3ZGeWUzQWMyc191SmFEYTJwUTFBckZXNUYxdHRjZkluOFhIOUlJa3N5eW1CWVE1MFdfZXFfVHFZMENfTkxxUWNPUWJxSVN4QlgzN1JpOGgwdGIxWW52OGdJdVU3eTRfMUc1M0ktMGFrd2dyb1pYRGtmWktoZVJwNTBLaHFPQWd4aUJqcmhDRUtLS1R0T1cteVk1Y2lxMkRqRnNaRnYzLTRKZUN1cTZYWUhXUQ?oc=5",
-   "summary": "Bill Ackman Isn’t Ready to Buy Nvidia Stock, Yet: ‘Doesn’t Fit our Criteria’ TradingView",
-   "published": 1797288944,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797294063,
-   "id": "fed5cfcfddd04b0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1234,27 +1101,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bfd8f5d24e028202": {
-   "title": "Ripple’s XRP Drops 2.46% in One Hour to $0.7413 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xU0VtM016ZzVYUjJuVzJoZFBCUE53NkNHMU43a1AwbUhIVFAteXYwbmxpaF9GY3RLMmpiLTFOekRQNFZpU0t6Wm1qSm93S2FUVUstbGRBUng2dw?oc=5",
-   "summary": "Ripple’s XRP Drops 2.46% in One Hour to $0.7413 www.tokenpost.com",
-   "published": 1797289079,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797297070,
-   "id": "bfd8f5d24e028202",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -4889,28 +4735,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "53b3f0842e46b23c": {
-   "title": "Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHX090THlycGxmbHp2clFRZW1ud0JkSkRNSWxuUmpwZ0NTcktMS0hHWmJ1UlZrdWlRWDlxUDM3alB3SWNVRmdNaUl4MGxPUUlpZEZNWldqc3RsZw?oc=5",
-   "summary": "Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen TOKENPOST",
-   "published": 1797289114,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797315668,
-   "id": "53b3f0842e46b23c",
-   "score": -0.809,
-   "words": [
-    "losses",
-    "slides"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2ce3d3db7cdd56a2": {
    "title": "Dogecoin price prediction: Bearish setup persists with sellers dominating short-term trend - Traders Union",
@@ -53758,7 +53582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5b74df160a4d1e49": {
    "title": "US stablecoin rules could lift Circle’s reserve income and pressure SoFi - Crypto Briefing",
