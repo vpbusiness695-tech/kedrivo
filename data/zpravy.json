@@ -1,99 +1,5 @@
 {
  "articles": {
-  "4c00af9c85271edd": {
-   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2UWpnNHhWWkh2UHNHZlg0TEFvRXlteUgtR3lmU3NablJGSnJIX0J0QjRqemkxejVwT00tNDRHNVF3c19NUWwyLWxERTgyTkpsRmRlY1ZRM3g?oc=5",
-   "summary": "Bitcoin snaps 9-week losing streak with nearly 3% gain Cryptonews.net",
-   "published": 1797221860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797222059,
-   "id": "4c00af9c85271edd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "42a9217f8cabb67d": {
-   "title": "Bitcoin’s Christmas Options Expiry Holds $9.84 Billion and a $64,000 Max Pain - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sZVZyeGkwVFBRTzRycDBWUmlYV1gxQzk4M1dDa1VQQjUtMTVENnZGMTBkYjNUVjVDbG14NE1iM3AxOHkyeEQ0aGtQSWtqNXUxMkhMYTNmRnY?oc=5",
-   "summary": "Bitcoin’s Christmas Options Expiry Holds $9.84 Billion and a $64,000 Max Pain Cryptonews.net",
-   "published": 1797221845,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797222059,
-   "id": "42a9217f8cabb67d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0b3aac8d08c1a821": {
-   "title": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVdm5VWjFVU3d5UEFla2RwaW1iLWNIUU5oZVJqbkMtZWd0RVQxWktMSWdKakdrakY1b3ZRRS1RQklBSU5sNjdobWhXZWJlemliV1EwcQ?oc=5",
-   "summary": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow bloomingbit",
-   "published": 1797221469,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797222059,
-   "id": "0b3aac8d08c1a821",
-   "score": 0.0,
-   "words": [
-    "inflow",
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc88a29438d1188b": {
-   "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmFyZ1BiVkR6eVQzUGVVWURqZGJGZW9TenplUXFTQWRaSi1IemhoWHZQVktQenpPVzFsRms4TnpoRlBXX0FDZm9HNFBqZDkyaDIwaS1jTXBpSEVTU3VBazJoaFJqcjVCNVBYb296bnVjZmJlRFJYUkp0NG9yekxMLW4wVm84WWZQblk1VkdVTlRMNllWLU1vVUVWQ1BnTVFEajdZdlREVHBwMmlYaHRBQjVnNDJycmdWa0VuVkJSSHVKeEJnYWxETUVmUEhCTFh2dGpKR01rNXF4bmEzM0N0ZHFPcWJUdw?oc=5",
-   "summary": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now. The Motley Fool",
-   "published": 1797221580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797222059,
-   "id": "cc88a29438d1188b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d6d932dc6fbcd295": {
-   "title": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzFlTlhqejFNdldNejhKSjdMWnIwZnY5TUpqZUV6NWs5M2xENXZxNTQ5bjR5SWljRkk2VWlxd3c2U0F6NWwycE5RWUtZdlQ5Wi03WFNISlhJX3RheHFwOTNtUkpPQkNWbXJpal9UVzUtRGN0cWx1ZjJfYXJqVnZGcHlSZl9Da3VmVHVKdm52SFh3VXJzMUdfYmNqVUxOWmNTNnpqdW5vTFVvYjFyOGZFdzUtWGtiU0VlRVE?oc=5",
-   "summary": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report FXEmpire",
-   "published": 1797221648,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797222059,
-   "id": "d6d932dc6fbcd295",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8619e8d3f69c185": {
    "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
    "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
@@ -112,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4ac08285c1d9b8a0": {
-   "title": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSGhPZ2FOdzhYZlhWeUM2dVJHWmpFcUdVNVlNNkk4dThMWUVBVEFTazBSYnk1dy1nWGlfQ3lXeV9qME1nejdETlU4V3N2VEdsMHF0ZUVSWk9yc2I3eUZ2WjFaS2VYZVVqdU5SQXluTmNpMlN3VEYzOGpIazZ2N3hQREVQM2VqLTQ3a2hiV1FvcXl4S3lSQTFvWnRkbHlBa3EtaFVySjE2UlJ3WklZN09EanVRc3EtZFY3RkZ4UGhiX08tcU9MMGVtVWxtOUI0VnF2a3NScUdTSEJOVmxTWU9sNEtTcV9JZkd0eVhHYjJvMklPSTJBaHRPX1JR?oc=5",
-   "summary": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades TradingView",
-   "published": 1797222000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797223258,
-   "id": "4ac08285c1d9b8a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ddbce4657cf3580d": {
    "title": "‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Dow - Benzinga",
@@ -168,25 +55,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "166e31a142072596": {
-   "title": "Bitcoin Ends Nine-Week Slide as Market Dynamics Shift - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaXNhaDdMLUh0NEdtVTN4WXk4MFZjU3FkR05iMlc3Ym1MWk9VRW9oa3NKOWJDckxyTXd2d1pOVnZGc0V3R2hMcnMxNFBCTGxRTzJzNU9qNG53UlFWaDlZQTdoT3BnRWVVRURocWZoNU5hbldIYTBWNDIzeXh1NXdvUXhFc1I?oc=5",
-   "summary": "Bitcoin Ends Nine-Week Slide as Market Dynamics Shift Coinfomania",
-   "published": 1797221906,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797223258,
-   "id": "166e31a142072596",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c89ef25884ad1d0b": {
    "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy? - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjRlY1k0cmRUUTNwQ3V6VHVhY3NCaXBnRkF0WlRYdFNmeGdwenBGU1hYSXhCcUg5MGQ2Z0xtQ3JtM1JySE1SWHd0YTVpWTFaVlFzSnNzVE53WFRnNWIyMGhiVUtvSmxDQXJfbnA3ejdNNlQxRWg3R1Nsbkw1YWtDWG9rZEpYSkw2N3JFc29nTUI4aDBDNFQ2c1pDNmFKSFVERzhWZzlxM3h1M2tnU0VmU3RiYjJpSm1Pd3R0X2ZUU01rUTFDdUZxbUlUcWFWcURnNVhScFMwaWNSUUVzZmFyT3phUmpzTjBP?oc=5",
@@ -206,23 +74,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "30aee236b3e27fc0": {
-   "title": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3kxQ2dBeTlwUzVqR1hkSU43OVJOMFFaY0FUUm1lc3RxclRYOGszNWd3cTFpc2RIWllsU2Z0cU8ycjJ1emlQdl9COV95VVJPZEFQVnRtcnJ0Q29qVEtMdWNoYlVFbFF0NE9ONEZBc2Z6THFMQjJRd2FtQ3k0Nmxrc0ktbzlyT21LRGNON0tfcUNRdHJhTlV3R2tyQVNuWTBCM3ZqQUd2Y1I5bTdFRU5vaE9Nc3JQb2xzWGJCNkJPWUNTbUZjdWNWenF4R0FTTTNWSFVLd2E5d1k3eE1mdUQ3eXJHR0tZXzFlZ1h6aUhsTEdaT2IyN3U3eERB0gH_AUFVX3lxTE5IaEpCZ3JCcElNNTRSODVRT1BzOVdtakZhck0zT0R2Zi15bXRJSnRvU0dtOU1OWlcxd2tWZ1hNNzAtNkh5VDBybmlEN2dwUUtJdS1TaFZIMExpVnVmRUxFTlpXSGVMVXlTTU9NZUdldkprczc1ck1mWWQ1VVdDSTFCd3dIZjZXT09zLVk1Qkhad3dHTFdjU21meFM0SldCSVZQVVdtOXlVZ1NQTVc0QlNNN2wzVi1QM0szOXVMZlNKWGRMb0JDNDloeHdoMERwZmswaWt1VU55endQOFVBeXlUQ2JJQ1RtaVNrVGxFOEtVX2FrUXAxek9OX25HRUZKcw?oc=5",
-   "summary": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook Livemint",
-   "published": 1797221812,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797223258,
-   "id": "30aee236b3e27fc0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7c00ad395a774a7c": {
    "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy - The Block",
@@ -276,25 +127,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2a10fa8d2b661474": {
-   "title": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWZZd19aVmxvZkxiTEc5OG1WTWV4eW9IazRsbWJXSDU0ZlZwZ2liQVVrZklYLWo3RjkwMUJSVDF3enVDYjRxS1VVNW5hSnNhVjlZSm15TEFfR0lYNERuSDEzVFZzZ1h5M2J6Q2xDNEZxMUdvR0JvYlVtTno5Q09kV0xOclIzTGNhUERwQk1Qd281RW9vRDlyLW9WRQ?oc=5",
-   "summary": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades Yahoo Finance",
-   "published": 1797222000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797224489,
-   "id": "2a10fa8d2b661474",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "62b3afc6a4c0a7cb": {
    "title": "Bitcoin wallet dormant for over six years moves $186 million in BTC - Crypto Briefing",
@@ -582,25 +414,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "ca5b21a07e392fc6": {
-   "title": "Ranking Member Maxine Waters Demands SEC Probe into Trump’s Role in NVIDIA CEO’s Reinstatement, Board Governance Failures, and Law Violations, Including Insider Trading – The Tennessee Tribune - The Tennessee Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRUxnTFdPSk1uZUVfUzQzekU2MmVWZHpLUVpPeEhvUmZRT0I2Rnd4TjdsLWt5ZktkRkw3eWpub0NMN3ZqVUhMdDVheUx2OUx1ckRKa3ltUjZNT2tjNkQ2UDRoZVNxNDFrTTU2bHlOQW1DcF9tRG5uRjRJUUNCR2ozdkN2TTh4YmRyS2ZmOS1uMXUwM2pNZUFwYVJDb3p0aFNpMjJKR0hzR010dDNCdUpaUGF0RUxDS0tUdUdTalJBWWdIRVdFOU5GYjRSV18wUGNvaHdudmdWRDdabWtNV0g3UGM1NkVjMm1UM1JPcWl0WktmeVFCNUZ0OVVsTEVfRzVYLVdoNTZkeUNVOGx3RDktZnRIUVhOeEwwNEJYZkRJeU1rbDlWTkNqNHdR?oc=5",
-   "summary": "Ranking Member Maxine Waters Demands SEC Probe into Trump’s Role in NVIDIA CEO’s Reinstatement, Board Governance Failures, and Law Violations, Including Insider Trading – The Tennessee Tribune The Tennessee Tribune",
-   "published": 1797221921,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797225663,
-   "id": "ca5b21a07e392fc6",
-   "score": -0.635,
-   "words": [
-    "probe"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "733970e29022ac8d": {
@@ -1453,25 +1266,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "1cf270834153a0ef": {
-   "title": "1 SNOWLOOP to ETH - Snowloop to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zLVlCYVppVlVNaXMtUnFibGNKdm1lelZ5TS1Fd2Iza0xCLUdiWGpKWm9DUnVTNVE2Zk5OQTh4QnJoTlc1Qklsd0V5bnZDZEhoQXNrTVdNdkZNLTBEc2ZJbzM4UFNUUTh1WlhRQQ?oc=5",
-   "summary": "1 SNOWLOOP to ETH - Snowloop to Ethereum Live Exchange Rate Bleap",
-   "published": 1797221523,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797228664,
-   "id": "1cf270834153a0ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "2c4e0b59f1b1230e": {
    "title": "1 ETH to WAHA - Ethereum to Waha Live Exchange Rate - Bleap",
@@ -2471,25 +2265,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "b384d50badd347c0": {
-   "title": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRXlqVTM5bVI2OE5FUXh2dmowR1VPbGRzYW9USEoyYmJBd2xfRDF3eDVtY3VPOGFHWVhzVWpiaGlvWUNRZmw1UlhZVHhtMDZ1MlN6RC1XM0U0LVd3aHZoWjI2QWRPQ0w0MnhTbmVCZl95SW5kNzh3aWNScWNZWk5SOG5tTXZSMXhUY3BYWnM2eEJvSHk3UzVqN1VNaHdDckRSS1VlendCMWdrMjB0bS1PdTdoVDBHelRqbG9wMzl4azBjVnFlMjloYV9QeURSNVAtTDdVSnp1YkJ4bk9HUktiX3VpYzdHb3JLcl9uNG41ZFdWSWZUX1BwRjFLQnhoNE1iREdaSkxoeFJkVW1tRUdSNmxNVQ?oc=5",
-   "summary": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades TradingView",
-   "published": 1797222005,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797231549,
-   "id": "b384d50badd347c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ffce60d9618e4030": {
    "title": "Is Bitcoin's 17% recovery a bull trap before another brutal crash? - Invezz",
@@ -70693,6 +70468,102 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b6f2c287db439588": {
+   "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YW9TZllJbWJVQnhWUkJVXzVZQkpTczVmbjhzSlNqY0FKMGxXaHYwd05seEV2Yy1aSmNqbmUwU3psQmJwNzRlZ2g5WHU4MHp6S0Vxc1dRM3FLalptNzVpdU1hcmpoVGxlRW53?oc=5",
+   "summary": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low BeInCrypto",
+   "published": 1797383599,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797394861,
+   "id": "b6f2c287db439588",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "191bcfabf235ab80": {
+   "title": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcUxJWmxMSk9FWjdVSHFqb1ByM0FsdHJ0NmU2T2kzTkNjOWhfOG9EbFR0WHJkT2w2SUhNWmdPMGE5SzFyYktJaTVTQ1ZwbllsRmx0SUYwQ1VMVkZjQk81akNLdjZXTG45dThDUExqWGR2QkJsc2ZRVEI3a2hUZkhUT1FTX0tpVXVhMEJ3QURPZmR3S01oWXoxb3VrdWp2S1VkVmowd3EyN091V2ZSYUE?oc=5",
+   "summary": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue Bitcoin News",
+   "published": 1797381000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797394861,
+   "id": "191bcfabf235ab80",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "86b352846d3a8f22": {
+   "title": "Vitalik Buterin: Glamsterdam Upgrade to Lift Ethereum Gas Limit About 3x, Reserve Space for Post-Quantum Signatures - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTXd2RjVhYjU3V2EyLUVtUmtabEdKWlM5bHFJSEZ3VmI4akpOUlZBMGtRTXZnLUJnZUFxOHF1V1Y1T3RhcGU3LV9YS2lRSU00WXFCZHdqVldRSURqLTM3ZDVKdVNQOHFhb2ZBekVFMzRpdkdteDFzX09uUTJLSTk3WnRYaGJ1LUNZY1dMRW1PbWRFRVBlbEdka004MVA3V00teTFwWXpyLUdEYlI1MmNNS3hlOFg4RGtqLWZVX2NoQnY3TEpac180Um96M0dWYjk4NlM2cTFOeDYwRzhhUHpRVXJfTzV6Xzhjb1lnS3JWM0JBTEZqbXZyZGJ5YjJ4RmVmMWtEXzdrVQ?oc=5",
+   "summary": "Vitalik Buterin: Glamsterdam Upgrade to Lift Ethereum Gas Limit About 3x, Reserve Space for Post-Quantum Signatures TradingView",
+   "published": 1797379320,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797394861,
+   "id": "86b352846d3a8f22",
+   "score": 0.782,
+   "words": [
+    "reserve",
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a33c8889fab99b37": {
+   "title": "Gold slips on Fed rate-hike bets - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWR5d25kVDNSRTc1RXY3TXp6MDd0eW5nS0NFemh3R19YV0hQU1BteFlfdnA4TFB1djF2T0FkNEtrUF9yQmRmVDgwTVFwazB1bHRMQUw3cDUxWmt0RmJJQXNWYjhwTFhQOG5KOWJ4WGxjcHFwWTVmbl8tMnpqS0tQVEhnX0dxT2oycm9DNHlwREwyQms?oc=5",
+   "summary": "Gold slips on Fed rate-hike bets TradingView",
+   "published": 1797394200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797394861,
+   "id": "a33c8889fab99b37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1fc0483da5b14ae6": {
+   "title": "Gold slips on Fed rate-hike bets - BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEFPT0ppN1VoY1o5UWYwT3JHUnIyb0xjaHI2a1ZEUFZPLWJSdEVMQlI5QUMyMFNLTXNsUU42UGtDYWhQSHljQjdqS05nN01hdkhvTkxfRnh2SmpQY3BFblVBU1c2VGxyVmN6QjUzS2RVc3daZUZTUTdTR01TYloxbWVTS21HWlJLTVJMakdyeGRsQ0xiV0hOT0dFTG1UeWRkYmNHadIBqwFBVV95cUxQdWZ5ZV94MVVuV3NRQWFOOU9fSURkV1JEcUhranNrSDRuN2wyMEljZElVY3dpY18wUDBhNHBuM1JtWWthNEtSSlAtRFZjeDF2a2I0clpSMnFSYW5HUGxBZnFlalNrN2tWdERQN3NSMExnN3BNZm1SMUVuRkFtYmZuSzkyUlhySmktR3JPcjZ3OFlhRUtFQzZZQXo5U3RPRGF6bnAyVXZuMW5Nclk?oc=5",
+   "summary": "Gold slips on Fed rate-hike bets BusinessLine",
+   "published": 1797393226,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797394861,
+   "id": "1fc0483da5b14ae6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 2
   }
