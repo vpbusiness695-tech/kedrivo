@@ -1,15 +1,10 @@
 {
- "last_run": 1797459662,
- "last_ok": 1797459662,
+ "last_run": 1797460131,
+ "last_ok": 1797460131,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1797279661,
-   "ok",
-   ""
-  ],
   [
    1797280278,
    "ok",
@@ -1502,6 +1497,11 @@
   ],
   [
    1797459662,
+   "ok",
+   ""
+  ],
+  [
+   1797460131,
    "ok",
    ""
   ]
