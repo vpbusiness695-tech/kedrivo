@@ -1,82 +1,5 @@
 {
  "articles": {
-  "1b0f8dfdbc62c234": {
-   "title": "Axelar Voters Approve Plan to Drop 23 Chain Connections",
-   "link": "https://thedefiant.io/news/infrastructure/axelar-voters-approve-plan-to-drop-23-chain-connections",
-   "summary": "Axelar says holders must move Axelar-bridged assets off the affected chains before Jan. 14, 2027. Separate votes are needed to cut the connections.",
-   "published": 1797256844,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797256900,
-   "id": "1b0f8dfdbc62c234",
-   "score": 0.1,
-   "words": [
-    "approve",
-    "drop"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34eef470278c518c": {
-   "title": "Bitcoin Thoughts Of The Week - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPXzM2STV4azR3QmtRSEItcFZTUzV4Y2FWQ1dacFpaZ29Kd3dDOXFHMUlQTkY1dDZiN0lIY1pLb1doVUp1VVA3XzM3ZmFrOFZIZG1oc3B2aHBoMTN1YmlVZXNkX2Q2T2RLQnF3aUo4Z0hqOUprRUVib0FFUExHTlU1ZlNhdw?oc=5",
-   "summary": "Bitcoin Thoughts Of The Week Crowdfund Insider",
-   "published": 1797256726,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797256900,
-   "id": "34eef470278c518c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aff43f1eff7de648": {
-   "title": "UK Stablecoin Inquiry Examines Digital Pound and Risks - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yS1o0WlpscF9Vcm9XQmE3SnZHWXpLOVZoRDg4U2ZzVW1GdkxMMjBwRWg4QklCd29xcVVFSzUyT1NaNUc3OUE1VTNEMnRVaGQ4Yjh1OEVac2tndUVQcmJSR3Z4T3E5Yi01aW5qeQ?oc=5",
-   "summary": "UK Stablecoin Inquiry Examines Digital Pound and Risks The Cryptonomist",
-   "published": 1797256348,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797256900,
-   "id": "aff43f1eff7de648",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f4cce28b070f2432": {
-   "title": "Bitcoin Weakens as Strong Dollar, Fed Rate Bets Pressure Crypto -- Update - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMnBIMDc5TmNtZ0kwR0dhZ2xJRVhFOGJxZDRFUzZoS1IwMlc1aU1iNkpDTGZrYk1fM3I1RjhWX0hrOThmYjVhNWVwX2RQaHQyeWVPVDVzellUTG9ZbzlzeFN5V2Z4YlhmU2V5Y0ZCN2NvVFptdENiVzlSR1hhU2tFX2YzWFlEaXNoczZRR05pbkVsbHlhcTRJY19NRmQxVzdXVHNIR2NzU2hPdUJ0dFlsUjhRSkZQOXltdVhubFFOOA?oc=5",
-   "summary": "Bitcoin Weakens as Strong Dollar, Fed Rate Bets Pressure Crypto -- Update www.marketscreener.com",
-   "published": 1797256643,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797256900,
-   "id": "f4cce28b070f2432",
-   "score": 0.358,
-   "words": [
-    "strong"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7481545d1b687f87": {
    "title": "Strategy Bitcoin Purchase Adds 500 BTC for $24M - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEpZWmt0dkZkNVpQUFlFNFhocWRYRUMyX3JVMi1Kd3RCdzZ1bHAyOVNpdC1QU1VpN2xnVkNiNFdwWGFNQUNZY1BoNGFKMkJwRGF6QWhsWTYzOUhIVEl5T3JkTlJrTnZlaGM3TVRwdGJnV3ZkQkZ5cDdLTkVVZW9WUnp2dHA0Sm16bkd1SjFma0RiWmZvdkktZk1oQkYzYTY0ekZreW1OZzItZXcwMDRPcV9fTQ?oc=5",
@@ -116,97 +39,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a2a7d3fe9120d8ee": {
-   "title": "Early Solana Investor Linked to $74.5M in SOL Transfers to Market Makers - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV01leW9pbG9udV8tZGhSMnIycjNhNHlYSV84VEdhRGFmVWppMzdpR2xOQXo2QVBpeFBlWXV3aGVlX1c5ZTZGMmpWS3dGUXo3aWJTZWVTUmJZVzZra2E2N0J5Ny0wZkNwZG5SLVNMWW8tQ1Z3VmktWnJDaVQ1TGhuQ0JVRGxNS2lvYi12dDNjMmFSNHFJVVViM3A3RW9IWmxNWW4zOTVhY0RmQQ?oc=5",
-   "summary": "Early Solana Investor Linked to $74.5M in SOL Transfers to Market Makers Coinpaper",
-   "published": 1797256830,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797257468,
-   "id": "a2a7d3fe9120d8ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "88a57a9c04278d76": {
-   "title": "Italy’s crypto ETP race begins as Bitwise plans 10 retail listings on Borsa Italiana - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1VqVUtvdlFVS0pLT0lpN1NLaUhDVjdsR2FjRF9IRXFYak44LVIyVS1TdHQ0TWRYWUxreHZvSGNVRXhXVHY4Y3pZM01CZWVzQmg0cHJOQ3BHVHRwMXdfeG9FWGFwUlVyVG84ck5FUVFHTjBCQ1ZsdHA5VUpPTXVwLQ?oc=5",
-   "summary": "Italy’s crypto ETP race begins as Bitwise plans 10 retail listings on Borsa Italiana Cryptopolitan",
-   "published": 1797256554,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797257468,
-   "id": "88a57a9c04278d76",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd7fd2ae41ab10e6": {
-   "title": "TradFi Perps Hit $1.1T, Surpassing Ethereum on Crypto Exchanges - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BQXh3TVZuZWRuMTlzQ0xxeHVMbkRCQ0lGcDJjbGhEeGhmVjFnVU1oQ3NZc2pXc1ZoMGdHU1JaM0VObXhEVFBSdHNmTmo4dWE4X0hTQjVaWXBCQllsN0ZQVnVpVEJ0MXRfenUyN3hYWURMaVdIUTkzSGRpeDY?oc=5",
-   "summary": "TradFi Perps Hit $1.1T, Surpassing Ethereum on Crypto Exchanges DailyCoin",
-   "published": 1797256800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797257468,
-   "id": "cd7fd2ae41ab10e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8315a8a98fe4e161": {
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
-   "summary": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation CNBC",
-   "published": 1797256844,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797257468,
-   "id": "8315a8a98fe4e161",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ebb5f0e8ca0d5c9d": {
-   "title": "Fed's Musalem: Economy strong enough to support rate hikes - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTW41VHZ4MG9HZWZmV0VUdmNqVnJIcU11RFAwZTJXelp2T2pLdmx3RkhIbWNjYk14UEwwY3oyS2xscmpXaHVtd29fbEJOd29CUXpfZFhPamV3YmhQN2JxS241bU5kVl91MXFKSUh3eGZkQlNWQXNSVlhIcFhkeklpSThTTVNzV0d1Um5KMDhYbXkxZ3E4dHM0Qk04S0VpTVZB?oc=5",
-   "summary": "Fed's Musalem: Economy strong enough to support rate hikes FXStreet",
-   "published": 1797256305,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797257468,
-   "id": "ebb5f0e8ca0d5c9d",
-   "score": 0.358,
-   "words": [
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -419,40 +251,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bba5c4d045ee89f2": {
-   "title": "Regulatory Scrutiny Intensifies on Prediction Markets - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWllOOWhQb05iQl8tZ0YxUWZWNWJJd2dwWU44TXJfVlBOSE5tR0l6dE5helcwMURCNUhqaWhaa0VIdW92aFpGV1NtLWdjaFAzTEpIUm9RQ1FLMktLZ2tJZHZMWFp5X21XeENxMnBPSFlxS3F5OTZmT3hDbjdqVkZRbm42dGw?oc=5",
-   "summary": "Regulatory Scrutiny Intensifies on Prediction Markets Coinfomania",
-   "published": 1797256809,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797258059,
-   "id": "bba5c4d045ee89f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b50d29a29dc4ca4": {
-   "title": "Could Nvidia be the world’s most rewarding growth stock for 2027? - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU9mVTB6X0FBM3pQOFlNajBaZ015ano5bUJ6MmJkVlRZWGNCd2k0MndSQXIxTzdnamcxU29xbUtLSVBiSElJZ2dwdmZvS1dlcmJjYUhFMzBlWVdqdldLMVA0SzZDVWQzc0pMNDNQU1MzZTNma191SElBYVRvaW5mbGxZWWZyOEVGbmc?oc=5",
-   "summary": "Could Nvidia be the world’s most rewarding growth stock for 2027? Yahoo Finance UK",
-   "published": 1797256802,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797258059,
-   "id": "5b50d29a29dc4ca4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3445,23 +3243,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "3069af3c91b7e0f2": {
-   "title": "Treasury Committee Scrutinizes Stablecoin Rules And Digital Pound Before Jan. 25, 2027 Evidence Deadline - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbHpQZkROekJlMFZzZHdzQzFoczZ2bTVRaU5Ia0xMYzF6aWxMR0g1UzFQdFBPakVRLW5kaVBBZzlsMmdyYzMxRUdqbGtQRFpZYWZsUE1HYlhXMHQzVEdzdHBwcFJQT25KZEowMWttTFNmSG1GSERPU2NwVm0xMWFqNGpQUFZjQmpHRVh3X3hBRXViMkJQWmhWTkJzcGhtUEtRUUtpOHZzR2lTX01mLUtVVXd3Tm1ZYzFNXzBEUUI1ODNnb0tqb1VqX3Z2ZTBXTHFiV1FQY3JfVmJTUQ?oc=5",
-   "summary": "Treasury Committee Scrutinizes Stablecoin Rules And Digital Pound Before Jan. 25, 2027 Evidence Deadline OneBullEx",
-   "published": 1797256344,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797265878,
-   "id": "3069af3c91b7e0f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "74f914a98e6ea708": {
    "title": "Mica stablecoin rewards: Europe rewards people for leaving - The Cryptonomist",
@@ -30175,7 +29956,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1f688c6b218f78d1": {
    "title": "$Bitcoin (BTC.CC)$ could be facing its worst December in 13 years. - Moomoo",
@@ -35579,7 +35360,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7ba808f6664ee57c": {
    "title": "Best Crypto Casinos in 2026 – Top Bitcoin Casinos With Fast Payouts - Houston Press",
@@ -37978,7 +37759,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e3f93be1f07cc70a": {
    "title": "Ethereum Price Analysis: What’s Next for ETH as Whales Stay Quiet and Retail Dominates Futures? - CryptoRank",
@@ -39490,7 +39271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8301f5e32897a031": {
    "title": "Strengthening U.S. Dollar Exerts Downward Pressure On Bitcoin - Baystreet.ca",
@@ -56252,7 +56033,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b3e02ab4d4c6a3e3": {
    "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says - TradingView",
@@ -56808,7 +56589,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "56971563e74a89ae": {
    "title": "Solana struggles near $55 as derivatives demand weakens - Invezz",
@@ -57767,7 +57548,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "727f4ef54a5b1182": {
    "title": "The Dow Plunged 3,000 Points in 4 Days. JPMorgan Warns the Fed Could Make It Worse. Here's What to Do Now. - Yahoo Finance",
@@ -60305,7 +60086,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7a2ad6efc558e198": {
    "title": "Stocks could stay under pressure until the Fed sends one critical signal - Yahoo! Finance Canada",
@@ -63972,6 +63753,250 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "ddbc4f7d6a9578ae": {
+   "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+   "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+   "summary": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
+   "published": 1797429600,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797429695,
+   "id": "ddbc4f7d6a9578ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9dd17da030a77827": {
+   "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+   "summary": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
+   "published": 1797429346,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797429695,
+   "id": "9dd17da030a77827",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ccf58a7f18eda476": {
+   "title": "Bitcoin Whales Accumulate 46,000 BTC Worth $2 Billion: Is a Major Rebound Coming? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmdPRTE5NjZjZDd4VFhLV0h6eFNBeUJLVVJGanpuZ0kyaWxzTjNCOTJKY01YZkFjT1hjdkN4Rk1XbTItMmc1bFZ0WTNYaTBmMWtXb0ExM3pqcHdQMS0zVGdTb09RTjZacFFwMnp1N2FWamxROWx5S1dsV09uWmQ5ajVFSWZNTVJkOGNIamNKVHZ0SzF3Rmp6S1N6UVg5Y2t0cUpYVDNtNEFybUtIWDFQTTN4ZElEZ9IBuwFBVV95cUxNUEItQUNhdEU4T3FTX203TlhBYnpiUmp2dVRTWGpaeE1XSGxQRzdBMXFoX3RBcUlpODh3MUc0QmhBWU4yVkRWQk12U094WlN2YlNLQnpKNjJKd0o1azU5OGN3d2hXTF9CeVQxOHFzTnNiWmhqNkZqUEpPNndMV1EzTTFScFV5QWQ0ejEtalpEN0hOUU1ndFF5QjFIUlJNeUJjSk13RDlBTXEyWDNFQmY5VElwdjlzMDRHX0Nz?oc=5",
+   "summary": "Bitcoin Whales Accumulate 46,000 BTC Worth $2 Billion: Is a Major Rebound Coming? Coinpedia",
+   "published": 1797429150,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797429695,
+   "id": "ccf58a7f18eda476",
+   "score": 0.874,
+   "words": [
+    "accumulate",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "adaefdf0abf2d897": {
+   "title": "Gemini May Sell Bitcoin to Repay Investors in Proposed $50M Retail Yield Product - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmV3hwMXBIOEJNakhxbzg3QU0yZ0VlcWRLWUdpX1pMVnFRNm8tRUl1M1F5QU9ESnY3SGJkNlNhMFBPeXc1RXdkeFNTSlF5RmR1NENYQ1U2Y2FNdEM5aXFhakNzZnRCX1QzaVUtZ1pCT21RTXowSXZaSlA0UXNZdw?oc=5",
+   "summary": "Gemini May Sell Bitcoin to Repay Investors in Proposed $50M Retail Yield Product CCN.com",
+   "published": 1797428836,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797429695,
+   "id": "adaefdf0abf2d897",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7caf8d8bf6c9838a": {
+   "title": "Bitcoin at $80,000? Coinbase Reveals Massive Christmas Options Bets - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qZVF4Vkw3T1liSlNYRGhJYkZkdjFjRkk5NHE4cjl0U2hqam9qdUE0c3Z1a1dRdDdpQ0NjTUVOUjlaVG5BU09TZldfRkFiRTRyVDZxS2pza0w?oc=5",
+   "summary": "Bitcoin at $80,000? Coinbase Reveals Massive Christmas Options Bets Cryptonews.net",
+   "published": 1797429210,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797429695,
+   "id": "7caf8d8bf6c9838a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "483560b2a0e8ba4b": {
+   "title": "Bitcoin Price Prediction: Saylor Says BTC Is ‘On Sale’ as Scaramucci Bets on $40,000 Floor - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02ekxGd1R5Q0VrenlvSW9ZZk9uRnNCcjkwZGxBcGcxeWZrQzVTVV9NdGRVYmV2dkNYQlhFRGx0X0V5SkVIbHVVQnFHeUlTelZXWWp4R3RkZUY?oc=5",
+   "summary": "Bitcoin Price Prediction: Saylor Says BTC Is ‘On Sale’ as Scaramucci Bets on $40,000 Floor Cryptonews.net",
+   "published": 1797429210,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797429695,
+   "id": "483560b2a0e8ba4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08bfd664894abec8": {
+   "title": "XRP Price Prediction: XRP Aims for New Low as Selling Pressure Ramps Up at $0.76 - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc05OM0JWcS1kOTlDaFNudWE2SUVUVVFtQXhqTl9FM29DT0xSUExUZ2otcFZ6OGxMRTZDanNBbUxrby15aklfN2ZJYm9nRHhNQUNMT3Q0R1Y1R0dFVUk0VDkwVnhodkN4RzZ2UGlzLUl2MzN4X2xiZHBWNVd6Z1ZaU3RWeWlFeGNmUnMyb2ZtemdUb1VqblAxYTFEMW1od1FZbTdETmVod3VJckNSbDBHdllySVUzbHhWcTJSczF6WVAzQVNPX0ZxMw?oc=5",
+   "summary": "XRP Price Prediction: XRP Aims for New Low as Selling Pressure Ramps Up at $0.76 FXEmpire",
+   "published": 1797429455,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797429695,
+   "id": "08bfd664894abec8",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6500cf86c0ac430": {
+   "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzdfNTZDUzFaZkQ4aGhhZEpSaFRBcHBxRmNQWTF6c2JoVUx2eXAxQ3QwejZIdlUtSVpGc000b2V2VUc4TW1sOTJwa0pYVjJsQUFELW90RDVoSnhURjBHazBlTWVPNWw1Rkg5bTliYldNWTVZWWdVUDVESUdwdmE2UHJEbVlEc09pWnJNR1doRzZ6anpxUlVfeWwtN0pVcFRzQ1p2a21fQUNGZw?oc=5",
+   "summary": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? The Motley Fool",
+   "published": 1797428701,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797429695,
+   "id": "f6500cf86c0ac430",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9a2ebd72afd4c51": {
+   "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5",
+   "summary": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more CNBC",
+   "published": 1797428703,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797429695,
+   "id": "e9a2ebd72afd4c51",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8395421ba440b40d": {
+   "title": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUXJKeXFvdFNodWxib3d1SHBpNEo5R0RjWUhJeUp6cUs3d2hjWnVON3Nncko2SzVLYjFQNG13dFhmZnNFVXlqYnN4SWMyZ3ZGZEJRcHlmQjI3XzBpcS1QOGduNW9sQnJnMkFmRUJiUUNucnRjRTlFUWxHcW44LVM3Z3FLbTh1eG1vM2xlMzZPVzFoRHg3dEliNEc2MA?oc=5",
+   "summary": "Howard Lutnick Hearing ‘Could Be the Straw that Broke the Camel’s Back’ for Nvidia Stock, Jensen Huang Yahoo Finance",
+   "published": 1797424209,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797429695,
+   "id": "8395421ba440b40d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "383e88ad14a9a14f": {
+   "title": "Sterling slips as soft economic data dampens BoE rate hike bets - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXZJRmI0ZC1YM3pjdG5wM0FWMFhDYnJuRk51amFBQUEzOXFsY3ladzRMTkQ0enNjblhNb0xjTUM1dnA2aHNzMlA1aE9hS3hRNVZHYVNUUkRRVl9JM2ZtT0ZIN0Z3MFFfTVNTMkxZeWJUdHJINmstMGROc0xnc0lzY3RKRU5YdlgxWk1RZkRhME42SG9VSjFtTjUtSjNJN09nZnM5SWUzaXVtNjF5dVg4?oc=5",
+   "summary": "Sterling slips as soft economic data dampens BoE rate hike bets Reuters",
+   "published": 1797419010,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797429695,
+   "id": "383e88ad14a9a14f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f2088c03f6a6e53e": {
+   "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so. - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZFBBcXNNUzdJNWUwMmFvSnBVV1VzT090cWtmSXB5cFZLT2lKVUd4Vmo5a0FkSkZuOGtZTk12WEJveWt5VEpqREFPeTVGUDNieHhNSTRReUNHRWlNbXBjcDMyV2I0TUFWdjFITUFBbC1zMjBlYko1dHRKNlU2a2ZuS3VZR3I4LXhJQ0NCSFBGLTlSN1plSkIwNXFXT19kSHpBNG5JeXlCVGhwMzN2ZzZjMFNyV2VQMV9acTBsVkh0YXFsQVc2em9mZE5LZHJzLXhpN1MyYml3?oc=5",
+   "summary": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so. MarketWatch",
+   "published": 1797412980,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797429695,
+   "id": "f2088c03f6a6e53e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0de61724c852e6cc": {
+   "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah - WTAQ",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWc4aFdWdWVyM1ltVkRzdlpjZ1l4TXRzM3hjRXl3Y2hmd2lXaGREcEllbU5uaEVSdDF2cFF5U0lDMm90LXVMMHVvdGt0cnh3WjBlTGhrM1dtU001UDZaRDdmNG40VVFrSjQ2TW5NS2VVRHllUUpnazFoWjFWOUM1RUdyeF8xQmp0dUtvWGhmcw?oc=5",
+   "summary": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah WTAQ",
+   "published": 1797414175,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797429695,
+   "id": "0de61724c852e6cc",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
