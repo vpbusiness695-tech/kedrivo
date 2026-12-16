@@ -1,43 +1,5 @@
 {
  "articles": {
-  "580ab762af26f84f": {
-   "title": "Ecash Inventor David Chaum Drops a Quantum Shield for Bitcoin, No Fork Needed - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkdyN01lUGhUR0YwU0VzdkhJZ2xSOHJFZm9KSWx6dUtTYno4N1R6YjZpNktKNkpVZUcyVkNrMHdXWjlIMERhbnhzaDdDNXhNbThZb0JSZmpKYlZyQWJTdTB2dnlsQjRnOWFqY01tMnRJQWphOTNTbG9TVHlnZUdpaG9mdS12VEFGUXYtZTRQZEdRRjNjc25xS1o4V0hSS00zQ29JNkV6YWotMGhiNEY1Yg?oc=5",
-   "summary": "Ecash Inventor David Chaum Drops a Quantum Shield for Bitcoin, No Fork Needed Bitcoin News",
-   "published": 1797244613,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797244859,
-   "id": "580ab762af26f84f",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "154016617e449711": {
-   "title": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3dGQ3VSTDI2bmkyU0dNQzNRckoyZnZhbW1QV3hMUExFWWRqcFRoRUNGMjhfaWR1cUhzc1BhamkzNkJGejhKalVEVmpidE5kMnhMSjdRcG5MZGtzcHd4S05Na18zMC11UERJQnlPN2hVdnZXSENPYzJMTE1EYWVIbmN5MGNWRU96R0FkUmQyZGk2OGpiQjVoVmFGd0Z0SlhjWUhxSDFHNG5hUEdGcTJn?oc=5",
-   "summary": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue? Invezz",
-   "published": 1797244469,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797244859,
-   "id": "154016617e449711",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "d3aa91dd4ab97c90": {
    "title": "Solana weekly DEX volume rebounds to $13.1 billion, SolanaFloor reports - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNWhwc0F5V1N2Zm5MRUV6X1NfT1dzUmVYZkFQbUhQalk1anZWdUxqVzlJU3pUQ1Q5cDlZcEl5elB1ZzItU2Qwa3dpeU51VjhINTJOdnVJZDJTZV9ZT3NRSVlKMHZEUlN5MFV3OEVB?oc=5",
@@ -58,23 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "570e8b8f74e5df42": {
-   "title": "Bitwise plans to list 10 crypto ETPs for retail investors on Italy’s stock exchange - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1paFJkdjA0VW1FVFVIT2hHTEVhN1JCQl95dVYzaEJkaG5ZM0VwM3U3ZjdiSjFfazZmUUFwbV9ad01tMWxSUFRVVXVSNGJzN0h3cThSb3FGcHJOS3RPYzRMb1VrTW84VDdnZFRtNmNidno?oc=5",
-   "summary": "Bitwise plans to list 10 crypto ETPs for retail investors on Italy’s stock exchange Crypto Briefing",
-   "published": 1797244634,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797245461,
-   "id": "570e8b8f74e5df42",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d7d8ba2ef2113b56": {
    "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027? - The Motley Fool",
@@ -583,23 +528,6 @@
    "kind": "krypto",
    "first_seen": 1797247255,
    "id": "27a7c2a05a21115b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "594cb645d5c13f67": {
-   "title": "Kbank and SBI Holdings MoU Targets JPYSC Cross-Border Transfers - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUNVhwMkxVT2JjS3BZbE0yVHE5UkNUUVFxdXpiTVVhakhzUDJ2MjVSY0pwaUY0aW1TSlhBY29YNFB1bW5GeG13ekRZVDZJQTQwNnVidlI5UklPbG1BbXpoeXpYN1pwN2tHeUxJSEpRMEN2U0tBdGhZWU1YWTNRMkk?oc=5",
-   "summary": "Kbank and SBI Holdings MoU Targets JPYSC Cross-Border Transfers CoinGabbar",
-   "published": 1797244440,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797247255,
-   "id": "594cb645d5c13f67",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1583,23 +1511,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7f3df3cac8184e32": {
-   "title": "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzF3THZJaWFiYzJaZG1GWGJsT2NxQUVyV1FfdVZveFpGTF9kdG1YM2NUdGx5X292U2tZN3Y3bW5RdndmTmkweEthZXFxTl9RVUhtb296UzVRUlhyN1BocE10b3VMOE5XZXprd1RBU0lsby1jbEp5VDJzdG5SdWxJdXJZZVVvVlF1ZHA4OWVTemlEN3FVMDgxbkROMEdpNkxvUjJ5LUI1cDJoT00?oc=5",
-   "summary": "Pakistan Holds Interest Rate as Inflation Risks Persist Bloomberg.com",
-   "published": 1797244836,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797248456,
-   "id": "7f3df3cac8184e32",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "40062e11878d768c": {
    "title": "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNXN2dWlWV2JSNlRmMFdsanBqaF80dVdjQXhYcVBOSmJVUkVTbkE3dnp0ZzFDVWh6aGcxTUFEclV4SUs0YUxwcU93TmpjRU1YUTdhdExFWDhUTVNlUVNBNEd1S0VGRko2bm1WTGpWTTJRM3RqVV9sRlNRQmVPUnl6NHlHa281dGpGeVRlQmtyN3FNWERBM3JvVjlCUXZvZnRrbHRzZXdLUFk3ZTlEc1JadU5ySWJqa09CTEY5dWN6eTNXOVZ5emFLbDBnTjkteGl4cmFIXzNJa0c2c0k?oc=5",
@@ -1789,23 +1700,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "79d678e7116c0b35": {
-   "title": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQW9sZ2ZIMzRXU1BEc2V4Q1V6bElYMzVTRTBqOUNGQXpRT3BVQlJsTG80T3ZnQTQwM1lVLUtqWUdXWFNLRGVuS1dFa2taMWl1bFBsN0RKU1g0aFBNYk9SOXVPeG5HQURoa0x5U0RGUUJ4YmJQWEF1bkxOejh5eUg2dWtIbEx3X1pzSG9wRkkyd2FQY0lM?oc=5",
-   "summary": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv Yahoo Finance Singapore",
-   "published": 1797244440,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797249058,
-   "id": "79d678e7116c0b35",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ab0228d80ed2e811": {
    "title": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia - TIKR.com",
@@ -2311,27 +2205,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "07965b49082bcc27": {
-   "title": "MSTR Stock Down 60% to $60: Why Strategy Isn’t A Bitcoin Discount - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWU1YS2VtMm5ueTNQX0hrUERGMVVDYVp6S0VETTQ4ai1BeTVtb3JXc1JFcEQ4VnhkZXIyc1NKdThDX1ZjM2VLNWJDci0tMjdVMW93eVEzMHZnby02elNndEEtSjl2emE0RzNxVGlsc3pxNEw2VzM3ZlVQRzZfc2R5RTlhb0VqeDR2ZXBRbWRrTlhIMnJNaGhCZEk2WWIyTEVBZi1rVEVXRGs5RDR1eDQwLW1hVTY5WkREYU5HMWx4cw?oc=5",
-   "summary": "MSTR Stock Down 60% to $60: Why Strategy Isn’t A Bitcoin Discount Trefis",
-   "published": 1797244809,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797250864,
-   "id": "07965b49082bcc27",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "12f715436da814d8": {
    "title": "Bitcoin price falls below $47K as analyst warns recovery hinges on reclaiming $58K - Crypto News",
@@ -42290,7 +42163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ade90f05a7c408e7": {
    "title": "1 COMPUTE WAR to ETH - AI Compute War to Ethereum Live Exchange Rate - Bleap",
@@ -42920,7 +42793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fdd77065f9462846": {
    "title": "Solana stablecoin ramp volume hits daily record of $152.6 million - Crypto Briefing",
@@ -43582,7 +43455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f336809562df6a8f": {
    "title": "Grayscale Says Only 5 Chains Have Quantum-Safe Wallets, Sui (SUI) Is One - Cryptonews.net",
@@ -45140,7 +45013,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a73518c95199b896": {
    "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
@@ -55039,7 +54912,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "63f9c361ad0f1916": {
    "title": "Does XRP Have a Real Use Case? ChatGPT Responds to the Fed’s Neel Kashkari - 24/7 Wall St.",
@@ -55477,7 +55350,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4843c86a62ee0db5": {
    "title": "1 SHITCOINERS to XRP - Shitcoiners to Ripple Live Exchange Rate - Bleap",
@@ -58795,7 +58668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "52d24b1befd253e8": {
    "title": "A Historical Range Edge Frames LINK's $6.87 Market Reading in CMC Data - CoinMarketCap",
@@ -66480,7 +66353,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e53fedf221d057cd": {
    "title": "1 CLANKER to BNB - Clanker Terminal to Binance Coin Live Exchange Rate - Bleap",
@@ -68728,6 +68601,251 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "1390f3963a0d6103": {
+   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+   "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+   "published": 1797416767,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797417660,
+   "id": "1390f3963a0d6103",
+   "score": 0.462,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f3a8ef67e3e7728": {
+   "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+   "published": 1797417000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797417660,
+   "id": "1f3a8ef67e3e7728",
+   "score": -0.635,
+   "words": [
+    "lawsuit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1e6bc40892691b84": {
+   "title": "Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaTVGOXdIUFctOTU5TVpiSDBKSmJVMDh4Z1lJcVhiN2Z4Y0dSWGxfM1V2UlBqRlBrZ3ROUjBNM2VvZDZ6T0pIeG5oTW9YTFpldkN0RXJ4SnNBNEc1NXQxMmZUTmNsempGTkNieHR6M0xrcVpRRlkxMzBmWWVVNnhsck00WXN6M3RWdUdWRjhUZjNvWTVuOUxiMnZSUzIwNGZ2c3FBRVBzeVREUF9hUmFLM3VmNDB0dDJiNjRsR1IzSjRuSkVIMUdVZmtGRkpxdkFFMWtEZTZyX3htZjQ?oc=5",
+   "summary": "Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite investingLive",
+   "published": 1797416581,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797417660,
+   "id": "1e6bc40892691b84",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f4fc4c337779a5c": {
+   "title": "Why is the crypto market struggling to regain ground? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMXJVUVZYOE1CQ2lsekNycmZhT04wd0hoRnhCYklva0xvUXdDM3RqbjZYQ2pqU0ExUlJfaURJSjlFNWZ2c2VGX3EtVVphVElmM0hIS0FNYkw3dHNrc0YzN01GRnZXeGpVLVVnSXF4WkJsUEVFTlRmWnBZNktuVEFYUFUtaUh5RjduODc2UjJIY2wxRGE3blBEUzRqbDdxVktHNElISS1MUmNVOTNtTFJKSExLYUMtS0JTZVJZ?oc=5",
+   "summary": "Why is the crypto market struggling to regain ground? FXStreet",
+   "published": 1797416889,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797417660,
+   "id": "0f4fc4c337779a5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e1b1e471cb15469": {
+   "title": "1 JELLY to XRP - Jelly-chan to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10aUpMNHhIUEs4SkRqOFltUUtHV2QxVFFISFV1MVRnY3JWbTVfODQxS0lSN20zcUtPVnNGZFJhYW1TYURtTlk3b3BVQzhKY00tbzdjUnFhT0YwNno5RXlFT0d3cw?oc=5",
+   "summary": "1 JELLY to XRP - Jelly-chan to Ripple Live Exchange Rate Bleap",
+   "published": 1797373252,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797417660,
+   "id": "8e1b1e471cb15469",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "32284654eaf39359": {
+   "title": "Dogecoin weekly forecast: Remains defensive beneath resistance as downside momentum dominates - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnFYcjcxdERZcnlSOFpVdnlUN1c3VWk0MTRPLU9VdnNpSEpIbXhjc1NjSnVxTEFnanFxVkVPQjdzd1B1N2I1NFpSUERLNGI3NGZDRWtTUEVKWHBNVGY3RExMaDd4eUlNLWZMcWg2WUFjTGM2OE16WEdEVmw1Q0pZbzRvXzFNMzlJbGNwR0Jpd0VwNzM1UDR6OEQycGNnOWhIc1E?oc=5",
+   "summary": "Dogecoin weekly forecast: Remains defensive beneath resistance as downside momentum dominates Traders Union",
+   "published": 1797416972,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797417660,
+   "id": "32284654eaf39359",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aebeb0b8df458312": {
+   "title": "Arbitrum Ecosystem Expands as New ARB Unlock Tests Token Value - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVlVRNVpTMmFKWDMxd0Y3VTZoMURJaHhoYVQxRGVYMUJaSlNOdjI3N3FNcnJsMGctbi1Wb0o3eHVpMWJMeGJ2UXRhdF9SbHgzTEd4QXZ5RmR6Q3BsT3pwMHRBSnNlOFVsSTd0elZmLTdTZkVCa3Uwb0MzUmpYa2R0Vl9OVDNLRnBHQUln?oc=5",
+   "summary": "Arbitrum Ecosystem Expands as New ARB Unlock Tests Token Value CoinGabbar",
+   "published": 1797414180,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797417660,
+   "id": "aebeb0b8df458312",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce2a47f050d4c551": {
+   "title": "Coinbase Urges CFTC to Segregate Assets in Leveraged Crypto Trades - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0WkpMaHIxc2g1bFRIclpLZm13SVlLOGNacjZsTVNsV0RnRDd6OXZ0eXhIY1NwOE9qb2t0U3pDc3NRaVdBOTV4RVZMeHBtN0twNTVjZTE0OGV5Yzg?oc=5",
+   "summary": "Coinbase Urges CFTC to Segregate Assets in Leveraged Crypto Trades www.tokenpost.com",
+   "published": 1797416888,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797417660,
+   "id": "ce2a47f050d4c551",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c59a7e3cd64f397": {
+   "title": "MiCA Rules Tighten Across Europe as ESMA Warns Crypto Users About Unauthorized Firms - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGZySVo1WE1uUDhqVVJfajAtNlZvQ3h0NzFpSDVjTWV5N08xNDk0TzhLd3hLV2pESmRwVklZelNLUGwydXpsdW9YS0ZGNnRGOWJSMFVxeTBWWVI4NHFZNkdiS0JjZGl5Ukw0SWdDMjJPMVF3Z1Y4NkRVYWI5NmhQaEpwQ3NvNmlSR0k1ZV9FeFlSZTk5NlRYdlJhbXU3VHlzM05xVmdZWDFMa2FjZ1N6R2dVaW1mYWZWVVdPZFpMTUQ?oc=5",
+   "summary": "MiCA Rules Tighten Across Europe as ESMA Warns Crypto Users About Unauthorized Firms The Crypto Times",
+   "published": 1797334243,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797417660,
+   "id": "4c59a7e3cd64f397",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27737a34276bed39": {
+   "title": "SEC Crypto News: WisdomTree Gets Relief for Tokenized ETF Plan - The Coin Republic",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcnRJODhkYVU0SHBGOXdwS215cXVMQUVaMS1GTUw5TGhGa0pIcjh4M19UWThyc05LLUdwbWhDNTlzYURCX1htdVpMNS1mdWx0YjdfanFYMVpPVE1WZjJpcjJnWi04NFN5ZHhlUGF3OF9XNDZBajUtZUNiMnprS3ktMTRVRU8yZ3JlaWdtRHVrTnpkNE55S3hLUUlyaXZTWTVzcmFTRUhfc1YzUEc2WEtr0gG0AUFVX3lxTE5sRUNteE9hZV8wMHczOXNZbkZsYkhuMHNtUXJSUVpnLTlOcEJpM0xzdWVwRXRsNldYOXZTaGd4ckh4WExjV2V6d2tCVW00WmxuYk1QWndOT2tPYkFockZLdGZvYV8yTUJWbkNNREM2SjhnTDBSdi1vTGcwQzN6dXYtTVBDZkNUNGVlNEpjNU9uamd1dHVvU21GeUFiUTMwdDEtOGFwZDY1Umxqdm5FTXJlUENtTA?oc=5",
+   "summary": "SEC Crypto News: WisdomTree Gets Relief for Tokenized ETF Plan The Coin Republic",
+   "published": 1797375626,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797417660,
+   "id": "27737a34276bed39",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66f79a113291242f": {
+   "title": "Nvidia has long shunned lavish holiday parties. Now it's formalizing festivities for remote workers. - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmhrZ19jUkcwRlFLb2dwZHlheG5PVWlJLW9CMXJyd1VfSXpJbkRIdGUxUGU1UUtWWGhHd01hNlN5Nk85cWotdE1aaVlpSVZfamx6Y1F3UUpkel9UREVDMmNzSzJyNXhqeEVwOE1TamRsYnhEX2tvT2J5M0dmR3BXX0pzbGMyTTF1X3hWQjU0cjNLUTg5QUhJd29n?oc=5",
+   "summary": "Nvidia has long shunned lavish holiday parties. Now it's formalizing festivities for remote workers. Business Insider",
+   "published": 1797415200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797417660,
+   "id": "66f79a113291242f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b15d1be746c3f10e": {
+   "title": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclBHbW54SVRhekVRdV92VTBTUkYtUWNYeTNNdGJFdkxPVjlyaDk2TlYyeFR1N01ITkdOdEg5cDB4RmpadzNENmFUY3dQcXdGbFc0ekpHQ0pYWVViXzltTEJPRV9FRGhXSVZyWWtPSGxfSENyWjB0dHJoU3Z1XzZsR2Y3X3FHcFhsaUpCNkF3eTBUVFNYbHducC0tUjBTUFJVbTBLNk5MakpHSW9LcmE0TWpCOGQxR2xUa1lvWVp0YXRYU29hOWdxaWhhUlM?oc=5",
+   "summary": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books Yahoo Finance",
+   "published": 1797416662,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797417660,
+   "id": "b15d1be746c3f10e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "703fe7a6d2f96895": {
+   "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUpnbVJOWmV5ME1OSG9Vb1JkOW1oLVluWW0ySGUyWld4dVhtaWdLaldzZVk4cWp5bU1IU2RuNVZDbnhIV2ZFSEd2TDQ5eXVwQXR3UUg0V0FOQzZWRXdtUG5NVVc5ckJXSWhPVjZNbmhpbTEwMDVKUUZ2WkVyaGhzVDlIb1NiN2lZRHU4YWdqTVpGb21GcHZKRVhucmpkZ0ZBZkotN0pHRll3WmpRUmc?oc=5",
+   "summary": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January CryptoRank",
+   "published": 1797413805,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797417660,
+   "id": "703fe7a6d2f96895",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ce9a9e6697479ed3": {
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+   "published": 1797258060,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1797417660,
+   "id": "ce9a9e6697479ed3"
   }
  }
 }
