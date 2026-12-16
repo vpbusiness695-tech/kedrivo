@@ -1,69 +1,5 @@
 {
  "articles": {
-  "d7c16d0730844290": {
-   "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-   "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-   "summary": "The firm's total ether holdings now stand at approximately 6.11 million ETH, including 5.23 million ETH in staked assets.",
-   "published": 1797259151,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797259263,
-   "id": "d7c16d0730844290",
-   "score": -0.38,
-   "words": [
-    "buys",
-    "selloff"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b7a7d19c88a4b93d": {
-   "title": "Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC",
-   "link": "https://bitcoinmagazine.com/news/strive-asst-buys-99-bitcoin-at-50327",
-   "summary": "Bitcoin Magazine Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC Strive bought 99 bitcoin for $5 million at an average of $50,327 per coin, lifting its holdings to 44,310 BTC, which it valued at $2.06 billion as of Dec. 11. This post Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman",
-   "published": 1797258710,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797259263,
-   "id": "b7a7d19c88a4b93d",
-   "score": 0.604,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4de9379471bc8414": {
-   "title": "Strive (ASST) Buys 99 Bitcoin, Holdings Reach 44,310 BTC - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4T3dDWlQ1WjNBVGxSUDNrTFdNQ0NKSGFSOTRva0oxMzNtdlhENXNhU0JDc0lmcF85ZUJOTEozYVZ5STZ4eV9wWFNYM3lSZy1XbFBPYjFLMGxNcWY0MWwwa1AwQ0xUb05QeG5pOWcwMDlJMEp6bmhzYw?oc=5",
-   "summary": "Strive (ASST) Buys 99 Bitcoin, Holdings Reach 44,310 BTC Bitcoin Magazine",
-   "published": 1797258710,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797259263,
-   "id": "4de9379471bc8414",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4c03fa89881edb09": {
    "title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers",
    "link": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
@@ -121,45 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2e01178c015565a3": {
-   "title": "MovitOn Enters into a US$10 Million Investment Commitment with GEM Digital",
-   "link": "https://www.investing.com/news/cryptocurrency-news/moviton-enters-into-a-us10-million-investment-commitment-with-gem-digital-5085534",
-   "summary": "",
-   "published": 1797258773,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1797259873,
-   "id": "2e01178c015565a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c6de9eae50e1b0f": {
-   "title": "Tom Lee says risk-asset selloff is 'largely behind us' as Bitmine buys another 7,578 ETH, repurchases $121M in shares - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOR0syMzlKeDd0b2t3MDM2U29Ba0w4MGhSOVdwMmZieEVvRjN3R0V3eTlDSDFvZ2JBd2RzX0JwZFZrM3JYNmJKTkRIRF9UTUc4U1gzSzVJZk9kdkNIR3k3NkhOSEE5VWNhVThIWkdhQkFST1NwV3JneVpPUWtlWk0tdkZramRPZHZiRER5TXdXQlhtSE1kX2lNRkVqc3VnRU96WGV4SFdvR2VPWWRNcDZEZ1hEWWRzWWlIQmVEM29hVmVrR1JLSHprZW1ld0JPQ0RxcGNvazVkWnNCYWtXcUVZcWF5N2dSTGw4UDEwdFNpUXlrMk0?oc=5",
-   "summary": "Tom Lee says risk-asset selloff is 'largely behind us' as Bitmine buys another 7,578 ETH, repurchases $121M in shares The Block",
-   "published": 1797259140,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797259873,
-   "id": "8c6de9eae50e1b0f",
-   "score": -0.537,
-   "words": [
-    "buys",
-    "selloff"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9774de97bdc19a08": {
    "title": "Democrats Support Hard Deadline on Digital Asset - Coinfomania",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tTjlESHJMOTRwdElYLXlCSDZjci1VMy1RWjktUGlsd1RhdGlPRFF1cmlQT1ZqTGNobkRBbXB3aktlV3o1Z1A0Q1NhYmdGSlUtRG44dk1WZkNBdHVYalViNzQtdmJDRXltNDhyWk84bnF3MVJUdkF5SGI2ZFZkUQ?oc=5",
@@ -173,42 +70,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "141f9d3117fd5dca": {
-   "title": "Treasury Committee Launches Inquiry into Stablecoins - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbUFqcXVFS2tXVnA3anFqVzBiWnJIcWs3SDdlRXJjZ3lqdEpRQVNJZ1huNFRZLUVvRk5MVzU0MTBQM2tiOUhERFVhUDJ4SE9lSldSVzgtcjN2aXdwTE10VlBjaUg5aXBSaGZGVVFrY1lUa2ZieWVFNWpJdDlfcDYxUGV1Yw?oc=5",
-   "summary": "Treasury Committee Launches Inquiry into Stablecoins Coinfomania",
-   "published": 1797259223,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797259873,
-   "id": "141f9d3117fd5dca",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "90a2b22fdcfbbe89": {
-   "title": "St. Louis Fed's Alberto Musalem sees more rate hikes through spring - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPa0lrUllnemJDYzhFU2Z1bGtNcXktS0dQYjlSS2xTR2QyNXFVNHV3T0U2bzlOS1VBR3FqbVREcVpVRkNSOE1LVEJvVkNoQjZBMHAtY3dUZlkwTHZUOTVHTEQ5WURZQktWa1NwUw?oc=5",
-   "summary": "St. Louis Fed's Alberto Musalem sees more rate hikes through spring Quartz",
-   "published": 1797259006,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797259873,
-   "id": "90a2b22fdcfbbe89",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -265,23 +126,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "1a4105dc80be76ae": {
-   "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0QwTXAtVlZjYVoxenVON1pVT2VEcUZ3Rl9ZWm5JWEd0SVg4T2Z1eUVmTUlib2ZpZXVhcGNBWTZQMHRRUkFTSmtoSGRkYk5sZHlXRW5yZFVCT0lrNUNzTHEwa2hyTGg1QS1lTVRXalA5MFhLdTZJeFl1WTY4dzZXQ3M5YjR3Uk9VVXVHNXY4VlVpR055Yld3QWN6cVd4djNxVnUxbmlPbi1TRnBWa204dXJEZl9jdw?oc=5",
-   "summary": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move 24/7 Wall St.",
-   "published": 1797258780,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797259873,
-   "id": "1a4105dc80be76ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8bd7704495218350": {
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Fremont Tribune",
@@ -376,23 +220,6 @@
    "coins": [
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f9561cc4be5f5c6": {
-   "title": "Vitalik Buterin Wants a 48 Hour Undo Button for Crypto Transfers",
-   "link": "https://bitcoinist.com/vitalik-buterin-crypto-transfers-undo/",
-   "summary": "Vitalik Buterin has proposed giving crypto users two days to cancel certain transfers before they become final. The idea could make crypto wallets safer without reversing completed blockchain transactions.",
-   "published": 1797258959,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797260498,
-   "id": "1f9561cc4be5f5c6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -689,23 +516,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ccdcdb3f7986d900": {
-   "title": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQSzFUd0htejI0Z1ZPWFZGVGpsWUc4V01FUnZ2dm12SXhVZjVzYm52bjZGUTl3VlhFU1RiQkFyekV0WDM5MlpUX3o5RkMyMzc3WFg5TlRELWZod2lCNVlWY29yVkQ5ckNhNkNrWG9veVZlMlA2UU5ROW41b3ppSDRkdlVoT2FnT3ZQQkd5cjIzZjVvOFlRdlFPVWI5Vk5BdENZajVCNG83a1JZeks3VXFJOVExQTc0QVJKM29WTGlxMzBsSndfWnF1R3MtS1Y3SDNmc3M5NlpIUm92am1lX0RkYXdFSFQwWTRhYTRoUDZzZGE1R1FhYnJIUUZSSzMwejdBb3Z6U3N6eUN4Y3djSlhwcFd0QkFMa3JILU1YY2gwZ1ZVM1hoMl9EOG5HT2Y2UVhEMUtXcGRVQ09EWHJ3LTZQbWlPYnBHUjI0Y1dZWFZVRjhaWHNva3B2Y3pCMGFzdw?oc=5",
-   "summary": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA The Globe and Mail",
-   "published": 1797258964,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797261066,
-   "id": "ccdcdb3f7986d900",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "f8308a8b3d804ee5": {
    "title": "Bill to ban stock trading by government officials passes House - Missoula Current",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45T2dpWmlmZkhzUE0tNEdBTk55NlFiWC1JR2NRNExLbFc1QWNjalNVeDFQVXZUbm01QnpxQVdkelRlVG5RVzRPM3pZa3YwcG85M1Bmb08wSW5UODA?oc=5",
@@ -775,25 +585,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "038164abcaa6bba3": {
-   "title": "Fed's Musalem tells CNBC that interest rates need to rise - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTmdpWkZpdkp5alAtdEJnOUVDakNub2VaRDVSVmpFM2NsSVBpZHlKUGtnRDJrdFVuWW8ySHJVOEZKYXc0cWZPemhDNlJYSnVlME5kRm1tTWVkakprN0hUa2FNbnlVeEYwR0pOZVZmYTBOTmZheGwwckVOZjZzMmRrMTBR?oc=5",
-   "summary": "Fed's Musalem tells CNBC that interest rates need to rise AOL.com",
-   "published": 1797259216,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797261066,
-   "id": "038164abcaa6bba3",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9bbe4acbff9f219b": {
    "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
@@ -1025,40 +816,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cb396b2021464824": {
-   "title": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOT1hURUMxc3RwSUVHVld0Xzh4M2oyMGx4RkctTXJvZkxZdVVMSXd0cGY1ckhjRnF5aU9zWDlCanB4UUlka1NiaWUyNjlEaWo4Ykg2UmtPV2hjRjd5ZnFFalNIRzZ4RlZoVEE2TVcwajNMSW52cV9IMVhkSkRFSDVoOUdieGF5T3ZmVVVMN0RLVllveklNWXlWNlVoTVdTU0NIcEZUT0FzWU0zUHptdWJZYVhMTGpZNm1pbU1BalVjWnZGa1NOUlJkNUlRTnItdjV2THpBRldTaU9CU1c4ckx3ZzZSLTZ0Q3dGWXFrSVdCRHFGRkZGclBfTmcydFFfR0VickFwb1JMZS1FQnJUU1N0ckE4N0p4eE93dVhUM2JPam9xWkNkMlN2MnJld3loYjliMWhLSUJHTWdTZ2tqMnBZaG5yOFRQaW9abndadDRPNTJBdnNONS1CSV9vLVRfUQ?oc=5",
-   "summary": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA The Globe and Mail",
-   "published": 1797258813,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797261559,
-   "id": "cb396b2021464824",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c3ecc482ddeeff1b": {
-   "title": "Scotiabank Ranks Nvidia 1st of 879 Stocks; Microsoft Cut 65% - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkVHX3BfcVg5VmtfYWltazdXb3FidnVBYUxNbDBzWDlYM0p6anFUU1k3NEJBRUYwdnlMUDJCMmNrUk1BUUFSQ1NvM2lVLU81cWE3UDBoZ1ZMck42a2xoUlQ1QVFYZ0l0c2gxdHEyOUVGM18xSzVaaE5vTUxIemZYRzJ6QWdlTnh2NFk1UnpXTQ?oc=5",
-   "summary": "Scotiabank Ranks Nvidia 1st of 879 Stocks; Microsoft Cut 65% FourWeekMBA",
-   "published": 1797259199,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797261559,
-   "id": "c3ecc482ddeeff1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2e751f78500c14d8": {
    "title": "Euro starts the week under pressure as ECB meeting looms - FXStreet",
@@ -1536,26 +1293,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "485825a0bf071a19": {
-   "title": "Crypto Firms Delay IPOs as Investment Bank Expects Acquisitions to Rise in 2027 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWVkT21lRmpMRXVQV0VZQXN0amRGd0M0dGhTcWRHaXBoaXRSQmR6MjhtMmtWYVJfS2hNMjFDUUFkeExBZ2lNT0x1Q2RYbVoweFFxZWdoVDNBUGJxTnRaTUoxSjB1R1NlWUFWZHFRRDY1LUZkQjdIMU1uN1BkaXFvMVBKV3d3WVNybzdOeGZvYkVfek9JQVdUd2txWHV5ZHdzdklHRDJ5R3dSbWVmWDhHV2NNcUxzNFFmeVE?oc=5",
-   "summary": "Crypto Firms Delay IPOs as Investment Bank Expects Acquisitions to Rise in 2027 Koin Bülteni",
-   "published": 1797259259,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797263464,
-   "id": "485825a0bf071a19",
-   "score": 0.0,
-   "words": [
-    "delay",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "20bfb167bc8671e9": {
    "title": "CBN Virtual Asset Office: what P2P crypto traders face - theradar.ng",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnlxNUtqT3R4NHBvUGk0U1RHZmYtMTh2VTMtNWxUZWxzRnlidm1WR2tCYTVYaUtXakRTRTNIaHJEeGVVVkVyLVRoLUV6MTB4RkZyQ0hUak0xNFpPV25ObUJuaXAtb0tQMHkyOGZwSm5LNnVtbVdpRHQ0eXUwWGI1cWRVR0hGY29pcGJjdktZci1kYkxhaG1qMUpidlBzN3l3djBQRkRMLUdMUHc?oc=5",
@@ -1663,23 +1400,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6e7dda38df1827b7": {
-   "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMWY0ay05NXdLMExIQ1JJclRQdkg0TXppZFNQYTZrR2hBMUZlNWdvTjVGdXhPamJYaDR5TmNwUkd0U0piQWtkTjVGUTVzOTl3ajhqT1hmR1l4RjBBRzJFTWVUX2dtTkhmU3AxNEg5THc4SjJmUzJfQWdUR1h3RldxSHdGUzRiZFVIZnNwbzRtUElTOENSMlF0NmlsUGdmUTZxdlhuSmRablgtNU1kNDlRbTlLZlVOREtERUgyQmVtT3FoOEc3VjBPN21WVXpGcjdsdXV1UFdsaVVtOWg3MDhZdGNqQ0E?oc=5",
-   "summary": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move 24/7 Wall St.",
-   "published": 1797258780,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797263464,
-   "id": "6e7dda38df1827b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9668b6920b2bfa0f": {
    "title": "Tydro Ranks No. 2 on Aave V3 With $514 Million in Loans",
@@ -8406,25 +8126,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aa97a352ea33b5e2": {
-   "title": "Bitmine's Ethereum Treasury Reaches 6.109 Million Coins, Just 1% Away From \"5% Alchemy\" Goal; Spent $121 Million on Share Buybacks Last Week - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaTjMxeGQzaFRWTXFRVUd5SVMxVUx3ZTFNSDl6YVZCaHFlQVd0QmRfeENFM0dNMGV4NGxQeE9WRFh6eGxsQzZLNElSOXJQbWJITlZ3Y185dHhHX1o5a0hVb2hrQkZVc3hpV1Q1dWRldUstWGFYT0E?oc=5",
-   "summary": "Bitmine's Ethereum Treasury Reaches 6.109 Million Coins, Just 1% Away From \"5% Alchemy\" Goal; Spent $121 Million on Share Buybacks Last Week BigGo Finance",
-   "published": 1797258900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797282661,
-   "id": "aa97a352ea33b5e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8785ec7f31ff38de": {
    "title": "Sui vs Solana: Which Blockchain Is Better for Developers and Investors? - OneBullEx",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFcm1pT0VJTkxDc2ZBdEM0Y3dTRUU0THdXM3ZFRS1vYVpTUVlyWHM3aVdGSl9rQ0ZWeFlOem93ekdWc3JIVGJCUEdTanlpQWZraGI2VzlUZXFNTWo5MEpJZnJuOERydGZGV2w5RXhhZ3JTWTlFX0c0?oc=5",
@@ -8649,25 +8350,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2f033a51486a4fc6": {
-   "title": "0.5 TON to BNB - Toncoin to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pamhCWmVHUGo1WGRidTgyTHFiSEdXMUhDdUFtM29Vd1VwM2VKMmNteUR5cDNHaHZQc2pqcHN6dEs3bGhjbzVra0dFdmwwQ2w0SURkY1NIUzhNSE1IQ0EyWTJOZmRoN052?oc=5",
-   "summary": "0.5 TON to BNB - Toncoin to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797259232,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797283255,
-   "id": "2f033a51486a4fc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "32b4ddb1b43c8d78": {
    "title": "Dogecoin (DOGE) Whales Add 2.2 Billion Coins as Signal Behind 55% Bounce Returns - Cryptonews.net",
@@ -31212,7 +30894,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "d7b0272659ea4dbe": {
    "title": "The Financial Condition Index is Having a Moment - Jared Bernstein | Substack",
@@ -31967,7 +31649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8fcacd3a34ffe302": {
    "title": "ZKsync Reports Sub-Second Median for Ethereum Proofs - The Defiant",
@@ -32134,7 +31816,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "78675285cdd2e360": {
    "title": "I’m 70 Years Old And Buying Nvidia - The Globe and Mail",
@@ -32642,7 +32324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f7452bf6c074628c": {
    "title": "Perplexity AI Predicts a Wild BNB vs Solana Showdown: Which Coin Wins by 2027? - Cryptonews",
@@ -34716,7 +34398,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6bd90d4a3bc58c92": {
    "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
@@ -36810,7 +36492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e3f93be1f07cc70a": {
    "title": "Ethereum Price Analysis: What’s Next for ETH as Whales Stay Quiet and Retail Dominates Futures? - CryptoRank",
@@ -60302,7 +59984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4e575da046000b4a": {
    "title": "Dogecoin price Today at 6:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -60639,7 +60321,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f0ec46aa43f33177": {
    "title": "1 CALLA to BNB - Calla to Binance Coin Live Exchange Rate - Bleap",
@@ -64076,6 +63758,339 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "710165fb0788d715": {
+   "title": "Singapore hospital recorded 17 fewer specialist follow-ups per 100 patients in AI-assisted allergy care",
+   "link": "https://cryptoslate.com/singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy-care/",
+   "summary": "The matched study at one hospital counted 90-day return visits and left open how much follow-up care moved elsewhere. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797431428,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "710165fb0788d715",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f06f8490f536b472": {
+   "title": "Apple and Micron Strike $8.5 Billion US Memory Deal",
+   "link": "https://thedefiant.io/frontier/technology/apple-and-micron-strike-8-5-billion-us-memory-deal",
+   "summary": "Micron will spend more than $1 billion to expand its Virginia factory and expects to start making low-power memory for Apple’s 5G modems in 2028.",
+   "published": 1797432009,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "f06f8490f536b472",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a00ac5ed6742d4f": {
+   "title": "Gemini Warns It May Sell Bitcoin To Meet Redemption Request - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUZITTZGVWhHQURUT0VEblo1eFFERGEzQzAyR2JWMG9zUlBZSDhDUzU1Y2xqS3NFc1VEb2ZsV2ZFa2cwdVNrWGN0VmthMXlyc0NWT0QwNTNKN2dPQTBRUWpyWUxxZUZZN1AtcTc5clJyRm95UWRza2ZnUUhoUnc4R0NqM0NpMEE4aGFHYmJ3Vm5JSWtEZHBGdFBn?oc=5",
+   "summary": "Gemini Warns It May Sell Bitcoin To Meet Redemption Request Yahoo Finance",
+   "published": 1797430740,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "0a00ac5ed6742d4f",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2228d2e2fbbd3e9": {
+   "title": "One Thing I'm Watching: Share of Bitcoin Supply Held at a Loss -- WSJ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzNmeGRCTGc5eVZ1bXQtQWdVaFhyMlVrWnhDQ3FMd1doUlNPM19wZ3RRbDFVZVVXaE9qclQtZDJyMFlwODd4d1FUOGJMdWUtbTZYTlYzZWstQmJmR2xXRm5xeUwzN2hFSC1WM0k1a1RESkZTWDlNckJ6RDFrdmcyS3V6aUZaOUpjMlROWGVpeFdESWlONlplQlhOTQ?oc=5",
+   "summary": "One Thing I'm Watching: Share of Bitcoin Supply Held at a Loss -- WSJ Moomoo",
+   "published": 1797424878,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "d2228d2e2fbbd3e9",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37a9ba786c75c0ce": {
+   "title": "Bitcoin Christmas rally hopes rise as historical data favors January gains - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFJSTEs4WUplMUtab2c5NzJMS0VoVDc1SzQ1ZklwTHg4eUlMRWFhMUlfTVQ0czVlTGxuSTZFdXJXd3YzdDRTZGxqQ0FPdjVzN3FLR1RtcUQwenVtb3dRaDlWM1pVT2RDdFRRSlF0ZEJDd2dzelN3aGxtUHJoejlNVFZ3cmRpV0dhdHRQYXNhazdwM0ktbFF5NnU4bw?oc=5",
+   "summary": "Bitcoin Christmas rally hopes rise as historical data favors January gains Crypto News",
+   "published": 1797431665,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "37a9ba786c75c0ce",
+   "score": 0.97,
+   "words": [
+    "gains",
+    "rally",
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "659781b0bc100745": {
+   "title": "Tether Overtakes Ethereum To Become Second Biggest Crypto - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcnNTT1Rsd3p3cmlXNmpnY3NmTGhSWTBXOGJIQWh5V3gwY0wyazdKSU9PaEJicDdNZU12LXdoSHROR25jVzlLYnZxVzl4NlEzZnl6WkFqSklURXdHWTEtcVBBRFIxQlpYV3lJVmNSN3lMOEtsbURaRE5yOWtIZ1FZSHp2UzlKcDNXQ0d4VnBrRTRhR1dhdXZiREJHWmpYQUF5RHlyVWh6dw?oc=5",
+   "summary": "Tether Overtakes Ethereum To Become Second Biggest Crypto Yahoo Finance",
+   "published": 1797430920,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "659781b0bc100745",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4961a165f9cdb034": {
+   "title": "Ethereum Staking Demand Holds Firm as Validator Exit Queue Swells to 1.52M ETH - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UZF96QUZXSjJNUlBiaUc5N0xzclgwMU1RRVlvb3piLTVnNm1PQ3NFcFRzSmhVdy1SM19ncVRlRFI5OHE1OGxkemR5a0s3UUNqLWstWGduYXFiS2c0ZTZCdFVQVWtJMk1WNVRDMnFGckhQSW9QOEE?oc=5",
+   "summary": "Ethereum Staking Demand Holds Firm as Validator Exit Queue Swells to 1.52M ETH BigGo Finance",
+   "published": 1797431700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "4961a165f9cdb034",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6bc2bb97ee40f195": {
+   "title": "Ethereum Price Under Pressure: What Needs to Happen for ETH to Reclaim $1,500? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTThZaS10Q3RPLVZlWVpPZ3VTcmVMYVQySTdoaVo3OGpTMnQtREhJS0tfcGE1SVhoS1A4OE5rZGhBZnlXak55LTNva0hvdE1YLTR5TlVzY1dxYS1SdXE1Y0V2REpvREppOTJGbURnMk9iVk9RUElPaWhBZ2JqVWdROXB5VDhlbE5SZWZSY2RwT3dWZzZ1Tk45UW1xeUhXT3hOQWNRbGgyeW5iMzZncGM3NXhn0gHoAUFVX3lxTE95aTF1NGtTREhWUHY0aVpwbkJ3Q2ZiYmRFVFIzOGdVVkxaUTlmNlN0Q2ZyemxyeEtBcmhRTzE1S3BwdWlHSXlnNmlOVTk3RzNONzFFV0pzNXViblpVUHBpbHA3NXBBMFRhdl9QSk96clAzMzJQYjlNMlZxRXF5eUxOdElwc0hRQ3JBMFZ6LVlPWVpWTFdJOGNXMXI4QmxRN05OR2J5OHF2RXphbXZsM3RlU3J4dVdrc0ZjSk9EdkF2eUdCdlJWOW5hNWVwbXcybGVPWlVjdzZSekN0NmdjQmE3alRNc19ka3A?oc=5",
+   "summary": "Ethereum Price Under Pressure: What Needs to Happen for ETH to Reclaim $1,500? Coinpedia",
+   "published": 1797368690,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "6bc2bb97ee40f195",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "184772844c74d56a": {
+   "title": "Convert 100 WART to ETH — Warthog to Ethereum Converter - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5",
+   "summary": "Convert 100 WART to ETH — Warthog to Ethereum Converter CoinCodex",
+   "published": 1797400070,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "184772844c74d56a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf80c85f39f3c315": {
+   "title": "What Keeps Solana Hovering Around USD 56 Following Its Lowest Daily Close in 249 Sessions? - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOREFITl9YSHhxNm03bVBYUkptblRYaS0xTG5Uakd1aXJJMUFXODhmbHVnNG90TGxKRUZQZlR1RXRKZ1FtVmNSdFMzS1lYcEtObVU4cGpDa0NmSU5YQnpvamZtWmdqbXVzS0RjOUo4UTE4QnhYRmJ3VFprNm9qR3kzS3VyanFIdnBGalVKV0NYRExnVzVGQzZOU0dQSy1kRjZHeGtjRS1qVHRHa3hwWXFUektDVmNkaGc2b21BRUZaWUQ?oc=5",
+   "summary": "What Keeps Solana Hovering Around USD 56 Following Its Lowest Daily Close in 249 Sessions? kalkine.ca",
+   "published": 1797428330,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "cf80c85f39f3c315",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03e1251ec5a5e270": {
+   "title": "Ripple Price Forecast: XRP stays bearish amid falling whale outflows - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRDd2OFVxUVZ6X2dvTG1YLWIyTzJuNjU3a2l1aXRVR0lkNE1iX1F1QzRzREUybFlQYk9oOE1kM1h3RVVfRnAzUG5IVG1QYVE2cUNTVHJLYkdZb2hpR3lSdlQ1Zl9iemRYUzlkdk5FVmNPbjhQaWdFX1lfejV0SlEyRVN4TQ?oc=5",
+   "summary": "Ripple Price Forecast: XRP stays bearish amid falling whale outflows Mitrade",
+   "published": 1797425903,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "03e1251ec5a5e270",
+   "score": -0.947,
+   "words": [
+    "bearish",
+    "outflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "735c81f269b3dbb3": {
+   "title": "What Could $10,000 in XRP Be Worth by 2030? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14dnFabGgyREtRSDh0dng5OGQ0RUJBX2c4WmtoQ2kwbWkxZm1tcUxNeFQ0NDdhN05VUTVEV3pHRGdYcFNlejVRSmZSV3hybEczRGVfZllVMnB6TW1UMkxya2hqQVl5TUl3VEF6cTBURTFqZzg0SUZFMA?oc=5",
+   "summary": "What Could $10,000 in XRP Be Worth by 2030? Coinpaper",
+   "published": 1797431813,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "735c81f269b3dbb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79cbf78122ec329f": {
+   "title": "Convert 1 DOGE (Dogecoin) to PLN (Poland Złoty) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fNE9oZDFtck5GazJOeFdDSU9GVVV3UUF4bjFiM2xJTzZsRDB4S2tQdHNmQVdteFFsTWlPci03b244eHg1SUt6SWFQT2VUbVowVExrc0N1T2ZFcVU?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to PLN (Poland Złoty) Bybit",
+   "published": 1797379200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "79cbf78122ec329f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "963144a2b66ecd45": {
+   "title": "Cardano's Leios Upgrade Touted as Quantum Shortcut, but Official Roadmap Shows No Post-Quantum Timeline - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5meVlhM1hCOTRQb3lENUZXWFJFUWZnLV9QOTc5UnhDOU1RaUs0UEJZZlNPaUdEV2EtaXVoZGhFbWV2NkNaYVkzQkhITjVVb3ZLTExLVllsN003dGZSOGZpblRwNTRaQkJ1LXRQaEdVckJQQXJ0ZXc?oc=5",
+   "summary": "Cardano's Leios Upgrade Touted as Quantum Shortcut, but Official Roadmap Shows No Post-Quantum Timeline BigGo Finance",
+   "published": 1797431700,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "963144a2b66ecd45",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "463eedb2ae0ef245": {
+   "title": "Cardano Price Prediction: Will European Bank Support Spark an ADA Breakout? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTeG9zN2NWWjVtMWFCakJ0TGVvQW52WmNGdjItaUREbTJOVV9uZ3pMaFVJWFBub2NjeDY3aUpWbVJLVGJZRjFCOUJLZlVteVlPM2RpMVJ6U3RsYnc?oc=5",
+   "summary": "Cardano Price Prediction: Will European Bank Support Spark an ADA Breakout? Cryptonews.net",
+   "published": 1797355406,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797432071,
+   "id": "463eedb2ae0ef245",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29cca115c93b45dd": {
+   "title": "Vietnam’s new crypto rules will require monthly reports from service providers - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iZlhaaVotTkcxMjBXTURpZnFrS2dyUkw5QkdCc3ktMzYtRXk4aVk5aVlvVjlBakZnOXNUQzRaWThUQVlCRDdDSjlIWWRVeWpMaHZJTTJFRXdpeWRnTXZPVi1uLTBMOUliZ2ZiMVQ3T255Z3VCNlNYbGxqUFRyWTQ?oc=5",
+   "summary": "Vietnam’s new crypto rules will require monthly reports from service providers Crypto Briefing",
+   "published": 1797431736,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797432071,
+   "id": "29cca115c93b45dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33b9fd69df8ef67f": {
+   "title": "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeDlZUDczVVhOZTE3MTFmSmIwNTlhVkwxVExKbS1qWDFCVnBHUnFqVFFTX3l3WnNBQkNSQ2UycEZqclktOC1pTmNjRjZJeV9udktpeFB6TTZEaDFVWnVySUxnZTliOTFFd2N4cEx3bXk5WFJEZGpzaEgwUjkzcU00TmVBd2h2UGZfRXJGNjg5UkdFSkEyNkZfMHpST3hrUUJnYTFqMUNPUDBPREtsejZ1Y0piOGhxMkJZT0RFa2lsdV9KcTJtWFR5RjlYUGVtT0pMSTkxRTNCYWJFMy1YM2tueGp3?oc=5",
+   "summary": "PPI: Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January Yahoo Finance",
+   "published": 1797348582,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797432071,
+   "id": "33b9fd69df8ef67f",
+   "score": -0.975,
+   "words": [
+    "hotter-than-expected",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
