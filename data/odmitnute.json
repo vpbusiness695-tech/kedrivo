@@ -16,7 +16,7 @@
    "risk_usd": 19.3,
    "notional": 1585.45,
    "entry_ts": 1797448259,
-   "checked": 1797462665,
+   "checked": 1797463260,
    "reason": "„Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com“; sentiment XRP −0,25 (17 zpráv za 24 h); trend: cena 0,7291 $ pod 50h průměrem 0,7390 $; RSI 14: 48",
    "quality": 75,
    "trend_ok": true,
@@ -74,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 671.67,
    "entry_ts": 1797447061,
-   "checked": 1797462665,
+   "checked": 1797463260,
    "reason": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,28 (139 zpráv za 24 h); trend: cena 43 953 $ pod 50h průměrem 44 067 $; RSI 14: 56",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": "262",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.74,
-   "last_price": 44004.5,
+   "unrealized": -0.81,
+   "last_price": 44009.2,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -132,7 +132,7 @@
    "risk_usd": 9.65,
    "notional": 785.4,
    "entry_ts": 1797456677,
-   "checked": 1797462665,
+   "checked": 1797463260,
    "reason": "„Why Binance Hackers Couldn't Steal Cardano's ADA: Charles Hoskinson Weighs In After $6.3 B“; sentiment ADA −0,24 (7 zpráv za 24 h); trend: cena 0,1197 $ pod 50h průměrem 0,1199 $; RSI 14: 56",
    "quality": 62,
    "trend_ok": true,
@@ -17993,14 +17993,14 @@
   ],
   [
    1797462665,
-   1346.65
+   1346.58
   ]
  ],
  "next_id": 261,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797462061,
-  1344.84
+  1797463260,
+  1346.58
  ]
 }
