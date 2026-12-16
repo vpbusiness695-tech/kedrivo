@@ -26532,14 +26532,14 @@
    "direction": "short",
    "quality": 78,
    "components": {
-    "shoda zpráv a trendu": 23.5,
+    "shoda zpráv a trendu": 23.2,
     "síla sentimentu": 28.7,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 29, shoda zpráv a trendu 24",
+   "why": "síla sentimentu 29, shoda zpráv a trendu 23",
    "entry": 43748,
    "sl": 44343.8590061087,
    "tp1": 42854.21149083695,
@@ -26554,13 +26554,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,32 (141 zpráv za 24 h)",
-    "trend: cena 43 786 $ pod 50h průměrem 44 158 $ (−0,84 %)",
+    "sentiment BTC −0,32 (140 zpráv za 24 h)",
+    "trend: cena 43 794 $ pod 50h průměrem 44 158 $ (−0,82 %)",
     "RSI 14: 53",
-    "ATR 14 h: 365,67 $ (0,84 %)",
-    "riziko trhu: 🟡 Střední (41/100)"
+    "ATR 14 h: 366,24 $ (0,84 %)",
+    "riziko trhu: 🟡 Střední (46/100)"
    ],
-   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,32 (141 zpráv za 24 h); trend: cena 43 786 $ pod 50h průměrem 44 158 $; RSI 14: 53",
+   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,32 (140 zpráv za 24 h); trend: cena 43 794 $ pod 50h průměrem 44 158 $; RSI 14: 53",
    "news": [
     {
      "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
@@ -26579,7 +26579,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.",
    "ts": 1797447061,
-   "valid_until": 1797462100,
+   "valid_until": 1797462661,
    "paper": true,
    "trend_ok": true,
    "sma50": 44222.28,
@@ -26627,7 +26627,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1385.05
+    "notional_after": 1383.33
    },
    "id": "262",
    "status": "novy",
@@ -26635,7 +26635,7 @@
    "messages": [
     4286
    ],
-   "checked_ts": 1797454900,
+   "checked_ts": 1797455461,
    "updated_ts": 1797450665,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 26\n\nVstup: <b>43 748 $</b>\nStop-loss: <b>44 344 $</b> (1,5 × ATR)\nCíl 1: <b>42 854 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42 556 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 24/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02935 BTC ≈ 1 284,22 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzJvVWk0LWtfZzZSSW54YUtMZWJNMUhGRjFOVVNSR1BOSWwzcHdvYlhTV21maFBfZklzQkdqRURFT1NydHo1dHZGdUlONnpRYWdZNmJPdTQ0cDJ2QThySGVMYnhYTTJUZkExMlRJMTVQN1F6Y1VqVGkxdk5vN1FVV1VGU0s4R0F0N1pRS3FaSUQ5ZWJQcUZjWHJtSl8?oc=5\">Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance</a> (Google News: bitcoin, −1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSTd6SlFZVHRTcmdVeG9WY1lheDFhNmlHU2Fubkd0bjVLdXlxM1JpT1hRMC1Kdy0yMXFYWjhtcjdlLXN3V0JJY2ctaGQ2Q0lGOVdHeDNxd1RsbDh0YWRwcnJfMFd3UWRmWFhmZ2haVEYwSEcxRlJ1NklpZFZkbi1WU3g5ampyam93VmMtQjZScDljUDZYaC1RWmE5NGh0akZ0OTZmUmJKUk82LWI5RGFNZm9ZeUhqbzUxTnlkX09BWnZIdGM?oc=5\">Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com</a> (Google News: bitcoin, −0,78, 3× zdroje)\n• sentiment BTC −0,32 (141 zpráv za 24 h)\n• trend: cena 43 748 $ pod 50h průměrem 44 222 $ (−1,07 %)\n• RSI 14: 52\n• ATR 14 h: 397,24 $ (0,91 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.\n⏳ Platí do 22:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 20×, úspěšnost 55 %, průměr +0,33R\n🥈 Druhý nejlepší: ETH short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
