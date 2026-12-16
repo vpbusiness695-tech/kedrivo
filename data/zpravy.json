@@ -1,24 +1,5 @@
 {
  "articles": {
-  "a913b3a0efab50b2": {
-   "title": "For the third time in 32 years, a Fed rate hike and falling prices coincided in the same week. What exactly is the mark… - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RWd2NUs1WFE4UzZvWl9kVUtqWTlRaDZmMVMwNjVRM3ozT25pUWVzZ0ViZkpTeU5saFpqckFuVl96bTBUVHFmQjMxVmNxNjZZSWltaGdqMXRjVjFKcTllZktjWmdlcG56RjJGSmszYUIzV2tMYUJTcmtuWWFGZw?oc=5",
-   "summary": "For the third time in 32 years, a Fed rate hike and falling prices coincided in the same week. What exactly is the mark… 深潮TechFlow",
-   "published": 1797212100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797212459,
-   "id": "a913b3a0efab50b2",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ac723cccf0688557": {
    "title": "Bitcoin Tops 980,000th Block, With 1 Millionth Expected in Early May - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mRDBJT3U4cHBXR3RSY2p5NHE0SkRibXVCWUE0LXhxYldtRzJhN0tXZDZqczRHNEVhRkNHaWl4NTkyMDJzOFFRWEdnWHRyQmR6S01XTQ?oc=5",
@@ -28,25 +9,6 @@
    "kind": "krypto",
    "first_seen": 1797213066,
    "id": "ac723cccf0688557",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f4dcd867102dff49": {
-   "title": "Bitcoin market cap fell $843 billion over the past year, Kalshi says - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zVWl4X3B5V1R0b251cjJYTXl1ZWtqZFVZeWZkSTVSM0pqb2UyeTIyMENRdlZkWGlSOEduNU5jUnpkVGNqd3dGMFUza1ZBQnN6SE1OQ1ZnQ0hpMnQ5LVRmQkhWbFBrcWlrTUNiSTNsMWFJTzJjdDItbG5LWQ?oc=5",
-   "summary": "Bitcoin market cap fell $843 billion over the past year, Kalshi says Crypto Briefing",
-   "published": 1797212191,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797213692,
-   "id": "f4dcd867102dff49",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -77,25 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c0edf9144b9e350e": {
-   "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3VlRXNBdHh1MndHdWhVYjlGQm5qMEJ3cHBoTG1vejUwRDdpdnY4TlNRV0NLWko4ODFoMHduT1lDSHktVk55ek1mSW5RSUZnRERlUS1oaWpyVDBpT1V1bmY3cGtHR0R1SUtOd3NuX0pTWWlFb0MtYTNTQmRtSE1RbEs5UjdfaXhKTk55U095aUlHNUtTajRUVWd1Tzd6WnN1NnJPMFdJWmNRWVlSLUZ4V1lxMnhPdV9jdW14MUNoNnlZNXJ6UHFTLUhTUdIB0gFBVV95cUxPTHJPVXZwNU1KdWpMWlNWeS1Ka0R1N1VkbUY1WEMzc3pST1pYTzc1SzZiZ2pObWIxYWNLUUE0R002YzJ0X2FOLVZ5eHdXT0NrYlN5aFlleU0wOGpvLVhyQmNtcG9fUzJVaU52SUtOWW5TQlBxcndDZUZqLWpHZXFFaTd2S0pPZklDdnhLbGpJZVd6S2l2cW5RenU3cDNsUWJ3dGZKM3JPSnR6c3Y0ZWZJVXkzX3FuM2xOTUlSNG1tN2kybDlzdVN1ejVSTTZZSmh1UEE?oc=5",
-   "summary": "Gold rebounds from one-week low, Fed rate outlook in spotlight BusinessLine",
-   "published": 1797212440,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797213692,
-   "id": "c0edf9144b9e350e",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e6404bb792022eac": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Edge Up as ‘Extreme Fear’ Persists: Analyst Highlights $2 Billion BTC Sa - Benzinga",
@@ -216,26 +159,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "a118a8a5ec9144be": {
-   "title": "Euro rises on prospects of an ECB rate hike - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWExMZW5icjA3aXZkV2k2OTFxd0NmTFRjbXlNTG1KWU5WejlSVzUyN0VleWFSRzZkalZtbHVXbXFraDcycWRQTXh5cF85OWpMaUxvNldCaFhQRmx3SHlRTTZIN3dXNk1LYWlwWURzQTBmM0hobUNSb0RvSEpKNVhHSkk1eEw3QU5YYmFBZU9KNWVpVXZQa2JicnZIVkRyZXNuVElWR2tXY05oR3pG?oc=5",
-   "summary": "Euro rises on prospects of an ECB rate hike www.tmgm.com",
-   "published": 1797212276,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797214259,
-   "id": "a118a8a5ec9144be",
-   "score": -0.588,
-   "words": [
-    "rate hike",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "bb5ae801c8087a73": {
@@ -423,25 +346,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "f9f3a98c6f192a92": {
-   "title": "Joseph Lubin signals confidence for Ethereum but resistance persists in cautious trading - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFF3M1p3N20wUkIxWmx4Y0NGWEEwM0tPeEswN0lQWE5paUJTcTN6bXJwSnlIT1pUeFRqR1B6Y0tsRXYxN2w4UzRtNmdJaE8wSHJQRlBJTFM1Q2lhczFKMmhXWjh3QnliN3U5NDdwcDVnbFlYUVNtcHh2VVhBODZUcU5WRlVBMVhwSG90Y2tFT2ZnVThwc3dHVTBqZEkwZnFWTkdPSA?oc=5",
-   "summary": "Joseph Lubin signals confidence for Ethereum but resistance persists in cautious trading Traders Union",
-   "published": 1797211943,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797217282,
-   "id": "f9f3a98c6f192a92",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cc5123cbb44f34ae": {
    "title": "OP_CAT Price | OPCAT Price Today, Live Chart, USD converter, Market Capitalization - CryptoRank",
@@ -1356,23 +1260,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a9c2af895910dc0c": {
-   "title": "Gold holds steady with inflation data in focus - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-   "summary": "Gold holds steady with inflation data in focus Reuters",
-   "published": 1797212343,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797222059,
-   "id": "a9c2af895910dc0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "401a8916aa25d91e": {
    "title": "Gold rebounds from one-week low, Fed rate outlook in spotlight - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZURobGxndG5mTTBxTGRhSHNGSHFhVTBfcFVZSUFKZEU5TWtPRkt2TlFmRmk2bnQwVV81VVVOM2gxQm9MLWozcHBPdWFKQVktMG5iMVd5Y2J3eGdfc09uM3l4WkJNNWhIQ2RxNENrcW1Kak05WTh6X2dnenhvTXdiWnh5S245QVFqT3lkOVU3R3JaZHRFUXFseTBmNHBWelRZYm1UM0laNmplX1IyZFJvaHVJX1pxZnFwRkZTNUJ4dk9qOVpsR0FTRWlPSFhTNUpacDY0bkg0RdIB3AFBVV95cUxQWGNMd3BROGg1X19rT1FiMmkyNkVManZrSWl4dW9ReEZjdDNDOXJHd3dtVWtCbmhDdFFXNENHTGljVmtuUWhXLU5xRDZQQTctaGJPR1gxdTFOWUlkWF9tUm40aHdhLU8ya3lxMnlvRE9JWTJ0RlotYk5ZRkFEamh4b0hVWV81dngzQmZfVU9MR3doRldxOHBxWXdpUlJ5MzdBWFhQMW1xNEZGVlJveXpFb2dfdjVYd3gtYng3REdGQUVBYklva3lSZVlKcHhUUm1NVUVnTm0xTDM3SXhP?oc=5",
@@ -1386,23 +1273,6 @@
    "words": [
     "rebounds"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b52f193ece28d63": {
-   "title": "Fed Raises Rates High US Inflation Worries Markets - ActionForex",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2h2eDZ4aTVlUERXT3c2b3FBM1llZHJaQU5TOWhQTG5OZUh5UkxDUDRtQm96dnQ3SDIySkpyOTEzdk5aekx2MTVqX3dKS2ZEMk1NQmEyU0NKZmRhSUdTeEJ0TzJNMXZYbWlCWHAzM1l2MmVDTW1NR0R3aWhFbkhXZU5KdW5ZYW13RWJ6RnZCMXZXaVNpaGtZTEJwTGEwUE1YT29oMUhLSGlLcWxralEtaDdrTFVnanFHdWc?oc=5",
-   "summary": "Fed Raises Rates High US Inflation Worries Markets ActionForex",
-   "published": 1797212080,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797222059,
-   "id": "1b52f193ece28d63",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -35614,25 +35484,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "00145f4d3cb003ed": {
-   "title": "Ethereum ETH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
-   "summary": "Ethereum ETH Blockworks",
-   "published": 1797212296,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797298276,
-   "id": "00145f4d3cb003ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a0754672709ebc5c": {
    "title": "'That Stock Could Go Down Considerably,' Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock's 7 Worst Days Since October - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSUMzVU55QWhwXzh2aE9SUFc1eXZIRDRFenNnRFp1bUdvN1BvZjlQaGJyR0RvWkdjckdVc2lPTnZzTW1mbk1rOHUweGV0MVVRZjRpQXN3OXJ5Ri1VeFd0QXhDRjg2THRpNlVDQkJBd1hCQUVVTmxXZkhJT0ZPNlhwVENDYWZNRjNxTHFGTDB1N0hmd2tHUkg1ZG1HQkNTNnJELVNyaDg4UkVmWkY0Vktia0JmVHRpWnQ4aURoMmtqZmZPcDM5UGlWZjBIcklqS0dmRVU4ZnBPWWNwTEJtR3JaMDI5X1h2aEpYX1V3V2ZRX3JjWGx1eVZUWmZQREN3cGQ2UzJlcXBZSVZ5WWtaelNHN3A1WkJvSTI0OWp3a1pMYTFCSHl6S0t3Uk16YjByMEZ4Rnc5c244SUNLa0pYRVVN?oc=5",
@@ -35915,7 +35766,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3f0f74110c7c1ecb": {
    "title": "Sakana AI Open-Sources Sakana Code’s Core and CLI",
@@ -43668,7 +43519,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "812353db8410400c": {
    "title": "USD/CAD Price Forecast: Trades firmly near 21-month high of 1.4450 - FXStreet",
@@ -52530,7 +52381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "5410f34163f8a542": {
    "title": "EU anti-money-laundering Watchdog Sees Threats from Crypto - WSJ",
@@ -55879,7 +55730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bdf492c0ed747ec9": {
    "title": "Hong Kong passes crypto tax exemptions for funds - Cryptonews",
@@ -59666,7 +59517,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a4d71eb1b8da5272": {
    "title": "Fed’s Williams calls for more rate hikes to tame inflation - Investing.com",
@@ -60711,7 +60562,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4fb942eabe73c7ed": {
    "title": "NY Fed's John Williams sees more rate hikes, cites AI inflation - Quartz",
@@ -62471,7 +62322,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d04a5f8533b45db3": {
    "title": "Robin Brooks Says Fed Won’t Pivot Until S&P 500 Falls 10%: ‘We Need A Tantrum’ - TradingView",
@@ -63174,7 +63025,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e842d067af9ae01d": {
    "title": "Fed's Williams says 'flow of data' will drive future policy decisions - Yahoo Finance",
@@ -68454,7 +68305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "75a4f2d28e10c353": {
    "title": "BlackRock Sees a $319 Trillion Opportunity Coming to Crypto - BeInCrypto",
@@ -69776,7 +69627,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0f120be66ca7a326": {
    "title": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today - 24/7 Wall St.",
@@ -70005,7 +69856,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "861c8e49a2c62b15": {
    "title": "Aave proposal targets borrowing in four volatile tokens - grafa.com",
@@ -70020,6 +69871,155 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dabdaad16eecd129": {
+   "title": "Trump Says He Spoke With Xi About Nvidia’s Jensen Huang",
+   "link": "https://thedefiant.io/frontier/ai/trump-says-he-spoke-with-xi-about-nvidia-s-jensen-huang",
+   "summary": "Speaking after the G20 summit in Florida, Trump said the controversy hurt the US economy. Nvidia’s independent board inquiry remains open.",
+   "published": 1797384865,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797385265,
+   "id": "dabdaad16eecd129",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60cbfa4e71cf2532": {
+   "title": "BTC Price Prediction: Nearly 61% of Supply at a Loss - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMGJaZG5VM2VYVG5CbmJlZkJQd093MmQwTmk5M2F0Nk55TGFDbXlrWFc4c042V1p0dlp1M1JvaVFxQ1V3WmprZFFCNEd2NUY3bjROWkNiM2RwNEdFRkNSX185QWdqVm8yR2hScGlRS3JPeEUwOVp1LU1PdktzRUw1dk9SZjI1dlFRSlhtbmVRQ1NGR1VHbzV4RDdZeHFCdTRJQzN1eFR3?oc=5",
+   "summary": "BTC Price Prediction: Nearly 61% of Supply at a Loss Bitcoin Foundation",
+   "published": 1797380095,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797385265,
+   "id": "60cbfa4e71cf2532",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "848b54edb1c670c8": {
+   "title": "What Would It Take for Chainlink, Hyperliquid and Hedera to Hit New Highs? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVGxBU2xGSjNPOEk1N1NWby1HX0hVLVE5T1lTYWtLcWpiRzNtUlRUWWtkQXJsRzkxR041MDZHc1ZwUTIwNUd4emtBTm1iM3Nia0tfTTZEcWRkZW1XSThRLUdGNTR0MFV3R0pRMlJyV0prZ1ozWkQ3UkpCbmZGaktxOGVocEN4WkRtTWFfQkhWQS0tdXR1Ni1fRDktUVlBSENFUnFUTS00TnFnZEttOGpGb3VoY3JwaUlfRGl2U0JEbjluR0pjanNXWTl3RQ?oc=5",
+   "summary": "What Would It Take for Chainlink, Hyperliquid and Hedera to Hit New Highs? 24/7 Wall St.",
+   "published": 1797384420,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797385265,
+   "id": "848b54edb1c670c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e92f3f646dee2456": {
+   "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcW5WU09sell1WkFqcTBGQmx4WGlUa0NGN3Z2QWJxc3luWVk2Qy1sV01ZTXFMR2VLcGFYNThocXdYTDlNZ1Y1S2RVNFdYUEQ0X25WRU1xWjFnMUtCaXhoN1lGVlJBbjV1SEQzdDktOVRSVEVfQXoxRlVpaWNRRVhwRm5fZlRxdTl0Slh2TFdiX1ZkQTBQU2NnaUMxbE9ENHZKcWZnVGd4OWs?oc=5",
+   "summary": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains The Block",
+   "published": 1797341460,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797385265,
+   "id": "e92f3f646dee2456",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "82f4b5ea103cb423": {
+   "title": "Tokocrypto sees five trends shaping Indonesia crypto - IT Brief Asia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWlzNWRNMFU0bVRObmpLNV9DYVRldmhya1NXS2ZtMms5NmVtdUVGX2ZrbzQ0aWJUNjVheEExOFpQMUpLc2hIS0ZMSkxsS3lRb3J3Y2wtMFFUSWhPWUNlNGphVXF1YmJ6UnlfWUtUSE5xcldOdWluT1RFdkhhZzlXR2xnQjNrdw?oc=5",
+   "summary": "Tokocrypto sees five trends shaping Indonesia crypto IT Brief Asia",
+   "published": 1797384720,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797385265,
+   "id": "82f4b5ea103cb423",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13f9bfeea4c01ef9": {
+   "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzlLTGx1a0xjOERmV19DV1FfY1NyZnFVSlljX3dsNzhRNFQ3M0xBSndJMWVERkc5c25oM2pvQzdlUFZmdXV5aVN5cF8tX0xSbHFMTVlkZ3JBcUJtMUpaX3RUTjhkV2l0QmVjcjB4TDI3QTBQbkUxTnVma1hzV09oZlQ2Q0VhLXZHYTd4OFp1TktEblNTbTR0YmY2aXJvM2ZiOEE?oc=5",
+   "summary": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? Yahoo Finance",
+   "published": 1797384000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797385265,
+   "id": "13f9bfeea4c01ef9",
+   "score": -0.834,
+   "words": [
+    "crash",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "a38d412a6100afa1": {
+   "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWlGSU5SWVVWbXRNYXROZmgxMVlJZkluRnNFeGRmYjJMQUxlcEZRYm1wNUR6dmFXckpvN1gyVUVNUFRWajFkX3k2NmVBMDJVRGRZTFVjVV9tcTV5QTAtbFFaRnctMTFKU2VER2pfdXlWM3N1WXhLV2I3OUJKR2I5VnlPTzNhMUVtbnhFYU1VMUg3UFJHdTdfRGRPUjlFejZlZW0xQjEzVTNjVkZuRERQcjBVbG5sR3lqazdz?oc=5",
+   "summary": "Fed's Williams says 'some further tightening' of US monetary policy likely Kitco",
+   "published": 1797359837,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797385265,
+   "id": "a38d412a6100afa1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "20aaf51e1fd82bfc": {
+   "title": "Dow Jones wipes out all 2026 gains as AI fears and Fed rate worries rattle Wall Street - شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55MmxFQlQ2Q2czZ2RDeGxOQTZCdDRWTEpZa19Wem5DRDd0bEo3Wl93X0xsbGJJNE4xd1B2ejJzYk1CdU44VGxlLW03cXRiQmVGeWxV?oc=5",
+   "summary": "Dow Jones wipes out all 2026 gains as AI fears and Fed rate worries rattle Wall Street شبكة تواصل الإخبارية",
+   "published": 1797380093,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797385265,
+   "id": "20aaf51e1fd82bfc",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
