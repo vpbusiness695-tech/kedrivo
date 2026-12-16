@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1797378065,
    "until": 1797385265,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-short": {
    "coin": "BTC",
@@ -71,8 +73,10 @@
    "direction": "long",
    "since": 1797380456,
    "until": 1797387656,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797386400,
+   "confirm_price": 41.3
   },
   "ETH-long": {
    "coin": "ETH",
@@ -182,8 +186,10 @@
    "direction": "long",
    "since": 1797376269,
    "until": 1797383469,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
