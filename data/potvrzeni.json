@@ -13,8 +13,10 @@
    "direction": "short",
    "since": 1797370864,
    "until": 1797378064,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -69,8 +71,10 @@
    "direction": "long",
    "since": 1797369064,
    "until": 1797376264,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
@@ -160,8 +164,10 @@
    "direction": "short",
    "since": 1797369672,
    "until": 1797376872,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
