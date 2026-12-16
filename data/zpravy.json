@@ -97,26 +97,6 @@
    "big": false,
    "cluster_size": 17
   },
-  "55de9ad78807fdaa": {
-   "title": "Gold declines to near $3,700 as hawkish Fed outlook weighs | FXStreet - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12QW9JQ1hVWjVEZXJOcDRoSEVSdU9ORTYwa3A1T2s5d0NtbG5PR3NaTGpBQ29qOTBmTnRteUhubzJSLVBpRVFXUmQ1eFlaWGxXMmhn?oc=5",
-   "summary": "Gold declines to near $3,700 as hawkish Fed outlook weighs | FXStreet شبكة تواصل الإخبارية",
-   "published": 1797216407,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797217862,
-   "id": "55de9ad78807fdaa",
-   "score": -0.891,
-   "words": [
-    "declines",
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b34f65929400aea6": {
    "title": "Bitcoin stalls at $47k as rates, security jitters persist",
    "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231",
@@ -66174,7 +66154,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cb476bb6ae283b3e": {
    "title": "1 BEIGHTS to XRP - weights.btc to Ripple Live Exchange Rate - Bleap",
@@ -69584,7 +69564,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6f2eaab4a2ad944d": {
    "title": "Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low - Yahoo Finance",
@@ -70077,7 +70057,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "22458968fa206628": {
    "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto - Benzinga",
@@ -70207,7 +70187,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "92d80881a8919e35": {
    "title": "Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time - BeInCrypto",
@@ -70334,6 +70314,122 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "afc477a87e0f7b1b": {
+   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12UGJhc0d3LTNBTkNZMmNZV1B3b2ZDdjVMQllhclJrbURHT1gwdFFJMl9PelFhc1NsWVR0SFhzY3Y2LTlrdXJ3NVNOa3FPT3h0YXItOUJJSG9vQQ?oc=5",
+   "summary": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says Cryptonews.net",
+   "published": 1797389025,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797389460,
+   "id": "afc477a87e0f7b1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9a273318691e5d75": {
+   "title": "Ethereum Glamsterdam Hoodi Upgrade: Dec 15 Schedule - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05SDdXaHVtSGNGRDhkcWNhRTVvQjd1SjdfYVFyRnZNZFJpd29wWjZjaVhiWjVZZWhNWE1kOVdfQnhiSEF4UHFxYmhvTFF0YzBvVjlPdWlKZXFMSXpTODQ1U2owZ3NVbDB2YXI2NjRFY1lCLWx1LVVB?oc=5",
+   "summary": "Ethereum Glamsterdam Hoodi Upgrade: Dec 15 Schedule Phemex",
+   "published": 1797359007,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797389460,
+   "id": "9a273318691e5d75",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d39fa6d89be7c70": {
+   "title": "1 SHITCOIN to ETH - Shitcoin to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yYU9GZ1k0ZXYtZDJhSFItLXZXVktYdHFRYTU0YnhhMWt0NVVTTWZ6SlFoWWpHT1BqWjlHYXQ5MmhMVm91WG9xUVVRNFhWaEp1U1NCWGVvMTh6M2hRYTJoZnhYVHp5OXY3TVl6MlYzdHdxdGQyWFE?oc=5",
+   "summary": "1 SHITCOIN to ETH - Shitcoin to Ethereum Live Exchange Rate Bleap",
+   "published": 1797380720,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797389460,
+   "id": "4d39fa6d89be7c70",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f1db887c6e979a7d": {
+   "title": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXFWWDI1QVR6ejZCVHlkNlBvaVZZNHJORHpsZ3JTYkx2dHlnaXJnTXFienliUFJFS3lwcElpbTRlcncwQ1dkRUxjLU5qVTNxOGxFYnM3eWx3dVZLaEhCT3ZyZTlCanh1RDNpSTJybTBaSlNpUVdBZFZDajB1M190WkJCMUFfeGRsakd3dDFCTzNJSjJaT3puZlR2aFIwbWx6eklFV2M4M3lqR3R3WGpOWnFQcWIwMVd0MGxGODQ4WQ?oc=5",
+   "summary": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low Benzinga",
+   "published": 1797388931,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797389460,
+   "id": "f1db887c6e979a7d",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0c7654e894fae7b": {
+   "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHloblBEVU1DRmUyOHlfalpEQWZiU2VLQVdGNGpkb3VtN2NQM0NOQ29yeVdSaG5uNDBiZEtQWmczdlpGZW5VZW1MUjBESWxKWTB6RGZKbHVyT0VTajJ5RlF0bG10Zm43a1FVWmdPVHZfU2F2WGZoMDhjS28xcG9Dc2xucnd4d0thb19OSW5uRmZ3dDlSTVpSQVhiUFZ2TTN0eWdNb0xRNWw0VHdKN2RnOFJPQXV5dFdJRDB3?oc=5",
+   "summary": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today? TradingView",
+   "published": 1797387180,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797389460,
+   "id": "a0c7654e894fae7b",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "546ecd74484d80fd": {
+   "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2doTEtQcTNoLV9Yc0VNQUpjQmp1QndMOC1NZmt5TjZfbDZBYlBwSHVMbVVYRl8ya3IyRnRoX3lzTVZ5dW5WS1c1dW5EeXU3V2NpUk85REdMS01rLVc3cVJITkxBV1gxOU11SkIyRG1TZ2ZtcHhKM0NudnM0cTNSdXUzVDY0YV84SjYtdmNpVFczLVdlZW1TdlBLcVlwdVNhS2NmSFBQSlc?oc=5",
+   "summary": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl Yahoo Finance",
+   "published": 1797386760,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797389460,
+   "id": "546ecd74484d80fd",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
