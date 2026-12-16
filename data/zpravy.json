@@ -1,43 +1,5 @@
 {
  "articles": {
-  "d72b5cbbbe2cff83": {
-   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
-   "published": 1797215113,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797215473,
-   "id": "d72b5cbbbe2cff83",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "0cf41c3592122e9b": {
-   "title": "Alibaba’s HappyWan Tops Six AI Video Benchmarks",
-   "link": "https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks",
-   "summary": "Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard models at 1080p.",
-   "published": 1797215065,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797215473,
-   "id": "0cf41c3592122e9b",
-   "score": 0.149,
-   "words": [
-    "lists"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "14b4f3a5bc8c743e": {
    "title": "Regime-Aware Model Improves Bitcoin Forecasts in Historical Tests - Bioengineer.org",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdHZMSkdVYkhVai1mZWxlVTlNVGdqbEhCT0FBM01fR1dNdkQ3LXU3V1pyelhzZ0F1MzlOaV9CWFRwekRqdHk5OEt1ZHdSTURDWmdOY2RsT1lJUFE1Tm1sN3V5VE1fM1hYLVhaQnRQWmlrREtYck5pTE1TMVdNT0hZMHJyNVhQaFBobEFNaE91RnloWG1n?oc=5",
@@ -56,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b18aaa1bfe451982": {
-   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM3ZkY19KUjFBekcwazNxWU9hbWhyRTl0SVNkUUNHcldYcFF1Yzl5WUEzV3NHZ1Z1Tk9vb1dCa0ZLRnNzU3pvRW5QeTI3d2VScDI2MWZrZkF6TDVhWHFxdHVMUnN5amhuOE9KaWJhcnpfS0EzVXY5VDRkZGY3TlhzMlhjMFA3VjFiTkwzSURqQnFIUTJLaTN3TXZESGszMEJlR3Z0YmE5bERNclFiRWlwM0t3YV9xdGhQUU5wSlpnb194cFZPOVRnV0lzQnBaRDB4?oc=5",
-   "summary": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week TradingView",
-   "published": 1797215100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797216066,
-   "id": "b18aaa1bfe451982",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "4d6c51ba25833c6e": {
    "title": "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves - Bitcoin News",
@@ -127,26 +70,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f26d3987c4113d44": {
-   "title": "No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly' - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZMGFhSDFvU05Xc2tOc19NLURHWmN5OE5ESDN2bkhvLVFMQTJzeEhqS3FPR0QxMTlFcjU2dllRNzlhOXBDWHNucnBRcUtsTWVDa20yTmVGSnpMc1Rnellod0dVQXVURjRSQVJ6c1FQRTFmdw?oc=5",
-   "summary": "No Blockchain Can Beat Bitcoin? Former Ripple CTO Calls That Old Idea ‘Silly' BeInCrypto",
-   "published": 1797215400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797217862,
-   "id": "f26d3987c4113d44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -4000,25 +3923,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e984d99f1365b6eb": {
-   "title": "Starknet Price Erases December Rally Before 127M Unlock - Coindoo",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WYTV1ZlJEdGFKNTlFcmxZSUdIb2tUbDB0alBFM0wtU0RWYlFCd0pmLW9UZjdsRFFkb2p2TDVaLThwUVEwZVVkRzIxdm4yVURCdFVCaGlXZDFRck0?oc=5",
-   "summary": "Starknet Price Erases December Rally Before 127M Unlock Coindoo",
-   "published": 1797214750,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797232270,
-   "id": "e984d99f1365b6eb",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -17350,25 +17254,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "21dca3fb2a6245f2": {
-   "title": "1 BNB to AGENT - Binance Coin to AI Agent Army Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85MExQNVhHdWhWSVVIb0UwVHBWMXIxTmhZb1c3ZDVKSUJ3ekpNSjJ4U0NBUmFqVFZDVFhVcHpVY1JoSlFkeTExYkZ3V2I3R3A4ZTVTQURNaU9zaGFqSnVsRkZyQmlUaF9iY1o3bDBzcw?oc=5",
-   "summary": "1 BNB to AGENT - Binance Coin to AI Agent Army Live Exchange Rate Bleap",
-   "published": 1797214677,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797256260,
-   "id": "21dca3fb2a6245f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "8e9cdba6c9410ed9": {
    "title": "1 BNB to TWO - Binance Coin to TwoStrangers Live Exchange Rate - Bleap",
@@ -39126,7 +39011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "53b3f0842e46b23c": {
    "title": "Binance Coin Slides 2.13% in One Hour to $431 as Losses Deepen - TOKENPOST",
@@ -42492,7 +42377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "fe0681ea8e5e96a0": {
    "title": "US Dollar Index Hits 21-Month High: What It Means for Crypto Market? - CoinGabbar",
@@ -43187,7 +43072,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "a382c855dac918cc": {
    "title": "Kraken Support Emails: What Happens When Someone Uses Your Email? - CoinGabbar",
@@ -53494,7 +53379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "2b7b30f3a6e17e9d": {
    "title": "1 ARCADEPAD to BNB - Arcadepad to Binance Coin Live Exchange Rate - Bleap",
@@ -54871,7 +54756,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c4596c35aba4e7b9": {
    "title": "Binance Adds Trading Access to More Than 7,000 U.S. Stocks and ETFs - www.tokenpost.com",
@@ -61705,7 +61590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "182ea39cfe71ef33": {
    "title": "牛来 (Niu Lai) Price Today | Live 牛来 Price, Chart & Market Data - Binance",
@@ -67781,7 +67666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "75a4f2d28e10c353": {
    "title": "BlackRock Sees a $319 Trillion Opportunity Coming to Crypto - BeInCrypto",
@@ -68793,7 +68678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "51f64a93e360ce06": {
    "title": "ASVEL Lyon-Villeurbanne vs Virtus Bologna: Total Points - Coinbase",
@@ -69932,7 +69817,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8f38d43586721fef": {
    "title": "Nvidia Stock Hits an 18-Month Low as Company Reportedly Halts AI Chip Shipments to China - Coinpaper",
@@ -69968,7 +69853,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fdb5e99dc8def8c9": {
    "title": "Gold eases on prospects of further Fed rate hikes - The Business Times",
@@ -70192,7 +70077,179 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 3
+  },
+  "ed19b419e52ae9ab": {
+   "title": "5 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53R2ZmU0dabXFDZnBRb2cxNndUTEhtbmhWN3J1MWZEbkhlNEp4N1VWVU5mOFU0UERxZ25oZE5Tc3c4OHBESGtDT3hNRW15b0JuTEZTdnd1dS1VRFR1VF8xSXBOYVR3Ulp0SHY1Wg?oc=5",
+   "summary": "5 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate Bleap",
+   "published": 1797354423,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797388276,
+   "id": "ed19b419e52ae9ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "3252942d78e70c1b": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzNLNkdkcGJ4TndWck5rTFBPMHNEZElHLTNPUjQ4Tko3SU4tbV9lLVlFdFV3QklnbUpLWWs3ZmhVNy0wZkZLOWMxTXo5QmtxVDZQUmVmNG1DaC1aRm5KOVpsaUg4NXB6TmlVWmk2cnhvcFc3eTlCS3F1ZG5fdDlseUM2THI1LWE1d1FCUDFsUFhXWHZuZF9xLXpMZXRLbnM?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Irish Sun",
+   "published": 1797384210,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797388276,
+   "id": "3252942d78e70c1b",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 2
+  },
+  "69cb18f097fc230f": {
+   "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUEtMVUdHNDhSbVNnVjhQWGhKZkhZMUdTUmZzMzdIVXZvZmktWlNTbmw3UV9MamplOTE5blg4al9idEQzLTRVZF9ndDhSTDRjUDBkaHdYWEVJdzN5UWFCRWgzT1AzSzJyUEw0OVBfdXc1ZDZXVTdHUWN6d0VPR2czYmtSVUFHVWo5WExwcHd6Z2RNcFlEb0x0THc1TENzRE1SaGJIRVlQZVVWYWp0cEZsMlZaODlORWRNeW1nNWRtemdqRklpY2E3ai01c0JlUVM1Z3Bxc1Z1WGZxRzBtdE1DTTZJcUQ1bkZUaG5TZ29WR3Y?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 The Globe and Mail",
+   "published": 1797387757,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797388276,
+   "id": "69cb18f097fc230f",
+   "score": 0.874,
+   "words": [
+    "record high"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "887dbb61e0e09f62": {
+   "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNci05UHRCamttYmRDTkE0eWh4c1NVbmpBZGdEMllNMXRFMlJsel9zSG9ZNEVjcHd6V3NrTWRZQzdYSG45TmYzQmU3WnRCV2dkNy1OYmtoWk85YkhVUGd0MWtqR2U0bk85bERFc3p2OFpaSlVEVVhETm9tVnJtZnJ2UHpvemhvTTE4bk1Wdm5hZzM?oc=5",
+   "summary": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today? Yahoo Finance",
+   "published": 1797387180,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797388276,
+   "id": "887dbb61e0e09f62",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22458968fa206628": {
+   "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNkhaUG02ZTZpdjlvNkxXR2wtNktCZjNDQnlVLUF3b0poczIzZGw0MzR0aDcxY1BBRjhYRUxaMmRIZlBNN2c1a2xLYmUxSDBXNkxDR1Zwb2xPcm91clN2RFlBa2M2NFNDMTlpVFJnd1d4ZHdRYzZZNi1lZmhSdE03YjI4d3VFZThranhXZUJFNDdFWl9UenZSSzcxb3lpYXpqQUJfSUt2SmpQdzBtbE9ya0g2dS0tOHRwTTdmSjU1RVpWTnJvbDNRbDR1ZGVOODNZLUpUTHNSRWpSMXJXVTJ3aDZRLTZXWENrMXpjaDJFRjN2Tml6YVlJdEFhckY4NVdtS21jejNfVEpQZ2s3TUJ0eF9LMmw5UERmX05wbHk0ckFrVUJlcDV0Z0hvNkdkNHM?oc=5",
+   "summary": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Benzinga",
+   "published": 1797387648,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797388276,
+   "id": "22458968fa206628",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e09de19501382f2": {
+   "title": "Nvidia boss Jensen Huang admits having more affairs - as shares fall further - Sky News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3FhUnhvV1FQdUlORnRFSjRUeS1pZUxYV3A3eFVoLXU0bnpvOHZsenRrb1g0OUQ4T1hkZ3BycWdqcHJyd09wdlUyTU9rU0ZZd21KVGRVSGgxdjBHMkpGS0lMMjJmX3JHTnVldlQ3bHFJRzlWLW4tRjJ3ZTBVYndNMFl4MVJRQ0l6dmxCUUFRSk1JdHpTZGFSV1RDNjBoUW9QLTBVLXJRX29sdXo5aUJN?oc=5",
+   "summary": "Nvidia boss Jensen Huang admits having more affairs - as shares fall further Sky News",
+   "published": 1797387016,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797388276,
+   "id": "9e09de19501382f2",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e35bdf70a0169fcb": {
+   "title": "Gold slips on Fed rate-hike bets - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+   "summary": "Gold slips on Fed rate-hike bets Reuters",
+   "published": 1797387054,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797388276,
+   "id": "e35bdf70a0169fcb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1dba9620d6427904": {
+   "title": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWTJIOE9EOElRcmlqOTJ4b2UtM21KaHNId0tMblgtb21rM3Z0V2dSY1RXNVc1LTEwSFl3LTBEMUhqMlZRa2dQcldIRzVGbmNQaVRTVTZJVXVLZlRlY0VIY3NETW1tVFZPdzdHN2l3am4yMDNIT2VtelpISm1GSHFfQ1FtZ2JjTEZUcDUyTUNDYm9YZzQwdWtEODk0ZzVzSWluTUV6M3BvWTNtTG1ORGYtcFNpRkJiWE9EODJFcVM1cHVpSzB3alE?oc=5",
+   "summary": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets FXStreet",
+   "published": 1797387946,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797388276,
+   "id": "1dba9620d6427904",
+   "score": -0.537,
+   "words": [
+    "gains",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "45549de4c87fe798": {
+   "title": "Gold Slips as Fed Rate-Hike Bets, Firm Dollar Weigh on Bullion - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jcjRzSXpsMDBWeGhhbGpQYW5WZ19vSGtEZHlRbDQwdXBTS1I2RlBaeGQ1ZHRiM1BUcUVjNGU2TU1CTHkxZzk1MDdRQmgwZU5hMXFuWEo2OU1tOFBCdVE4M1BWVmVLZnE4U1dkeDRIR3hqeWZJUVE?oc=5",
+   "summary": "Gold Slips as Fed Rate-Hike Bets, Firm Dollar Weigh on Bullion finance.biggo.com",
+   "published": 1797387900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797388276,
+   "id": "45549de4c87fe798",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
