@@ -13,13 +13,15 @@
    "direction": "short",
    "since": 1797415871,
    "until": 1797423071,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      79
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -72,15 +74,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1797415295,
-   "until": 1797422495,
+   "since": 1797426108,
+   "until": 1797433308,
    "status": null,
-   "trades": [
-    [
-     "papir",
-     78
-    ]
-   ]
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
@@ -170,13 +167,15 @@
    "direction": "short",
    "since": 1797417660,
    "until": 1797424860,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      80
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
