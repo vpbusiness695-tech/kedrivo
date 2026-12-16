@@ -16,15 +16,15 @@
    "risk_usd": 20.65,
    "notional": 1340.7,
    "entry_ts": 1797421259,
-   "checked": 1797436267,
+   "checked": 1797436893,
    "reason": "„Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warn“; sentiment BTC −0,28 (136 zpráv za 24 h); trend: cena 43 951 $ pod 50h průměrem 44 879 $; RSI 14: 38",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.07,
-   "unrealized": 26.56,
-   "last_price": 43040.7,
+   "unrealized": 30.65,
+   "last_price": 42775.3,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
    "fees": 0.998489,
    "slippage": 0.399395,
-   "funding": 0.0,
-   "funding_ts": 1797421259,
+   "funding": -0.042918,
+   "funding_ts": 1797436800,
    "trailing": true,
    "atr": 409.98058986411354,
    "shadow_rules": {
@@ -75,15 +75,15 @@
    "risk_usd": 10.32,
    "notional": 636.56,
    "entry_ts": 1797421259,
-   "checked": 1797436267,
+   "checked": 1797436893,
    "reason": "„Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This “; sentiment DOGE +0,02 (14 zpráv za 24 h); trend: cena 0,0437 $ pod 50h průměrem 0,0446 $; RSI 14: 38",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.07,
-   "unrealized": 11.7,
-   "last_price": 0.04298,
+   "unrealized": 13.74,
+   "last_price": 0.0427,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -96,8 +96,8 @@
    "news_title": "Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This Another Market Crash? - U.Today",
    "fees": 0.473882,
    "slippage": 0.189553,
-   "funding": 0.0,
-   "funding_ts": 1797421259,
+   "funding": -0.000639,
+   "funding_ts": 1797436800,
    "trailing": true,
    "atr": 0.00043151018693241044,
    "shadow_rules": {
@@ -10071,14 +10071,14 @@
   ],
   [
    1797435666,
-   2082.97
+   2089.1
   ]
  ],
  "next_id": 141,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797436267,
-  2082.97
+  1797436893,
+  2089.1
  ]
 }
