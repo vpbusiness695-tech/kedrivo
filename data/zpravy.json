@@ -1,121 +1,5 @@
 {
  "articles": {
-  "9839cecf14180d0a": {
-   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-   "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
-   "published": 1797247717,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797247874,
-   "id": "9839cecf14180d0a",
-   "score": -0.291,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d9de363dd23fc6b9": {
-   "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-   "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-   "summary": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out.",
-   "published": 1797247320,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797247874,
-   "id": "d9de363dd23fc6b9",
-   "score": 0.291,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f621b46d8d2538a4": {
-   "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04V3pBb0V1dFV1eTFfZWNBdlNhNzJ2dFlzZzRRdG9Ka3BxOV8yNTRqX1R3bmZvMk4walZ6MU5kdVZROThya1hGdjVUVUtRTTdNVW9oczRWMWhvNXM?oc=5",
-   "summary": "Bitcoin, Ethereum And XRP Price Prediction This Week Cryptonews.net",
-   "published": 1797247405,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797247874,
-   "id": "f621b46d8d2538a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "95656f43e7df118a": {
-   "title": "AMD Stock Nearly Doubled in 2026. Its New Leadership Move Could Give Nvidia a Bigger Fight. - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2ZaQVBGMkMtOUc4V0Z3b2x4R1cwQ3g5VWtoMXVYa0NTWUZYdUE2YUl4b05iM1FSM2cxNWx4VnhteXJkb2psR2Z2UDE2Tl9yc2lJek5PQzZFaENRcFM2WjhCM2M4UTAxZkJFVzg1Yl9RVlJQdHc3T1o2MGkyY0xlcmpTNVlEWmF4VFlTc3pVazhBSzI0WmhhcGxKNEI5bnpocm81b3l6dHozVDBvZDhXRk9tdEl0TkV4ODAzWlJFTF9Gc3VMYmtvSjRSZUliQQ?oc=5",
-   "summary": "AMD Stock Nearly Doubled in 2026. Its New Leadership Move Could Give Nvidia a Bigger Fight. Barchart.com",
-   "published": 1797247291,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797247874,
-   "id": "95656f43e7df118a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "421a821689c1b38e": {
-   "title": "Bitcoin miners have never earned so little, and Christmas Day could make things worse",
-   "link": "https://cryptoslate.com/bitcoin-miners-have-never-earned-so-little-and-christmas-day-could-make-things-worse/",
-   "summary": "An early estimate puts the next increase at 4.11%, short of the 7.73% needed to undo the Dec. 12 cut. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797247819,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797248456,
-   "id": "421a821689c1b38e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "09b6715eaeccc195": {
-   "title": "Bitcoin miners have never earned so little, and Christmas Day could make things worse - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQm1zSjI2MS1hVEgyY3hyaVI0TGQzV3VOZ2ItRURHS0UtTk1Td3psM0E0eDB6QVdSTUVFcjdRbzZ2QWpmZGZhOEd5VzZhS0drT0xRWFNVNW53RkNTNFRULXlzN2ttTkFGaV9rQWJRLTBqZUNudmQ2T05MQ29DeDJ2dVh3dTVFc2xOUHBIcGIzcUlnY3dHUVlqekJwTFdMemlXcGVIekxJUmJPSVJkcHc?oc=5",
-   "summary": "Bitcoin miners have never earned so little, and Christmas Day could make things worse CryptoSlate",
-   "published": 1797247819,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797248456,
-   "id": "09b6715eaeccc195",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "cbbbc38c1de46012": {
    "title": "Bloomberg's McGlone Warns Bitcoin Signals a Massive Bear Market - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmpLTUwxczVrZ0lfVmY4RG1UekNIalVSY19icXUwc01hVHRtcFdETVRaTk5valR3dGFQWDNQbmI2ZUtQVWlvVmhTVkVidnhWeFRTSDFRNnNWVW1QRG43aDJTbDRvNWVKSkJ6a2ZzMXVjZENZcGdiOUZOQlBYcDIydzZ6OGhYMFhjWmZWYmhmTEF1WUZDVDJvR3hR?oc=5",
@@ -158,25 +42,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4419649b00f35b2c": {
-   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmRyTU9DbFpqNWpUU2lhTlZCcC1Ranc1OG9BSEJuRGc1NURrZ1lnQVJRaFp6c0ZUM0lXZUgxV1BQUFFHc3NySHZkWUt6Nm9LMlFtN2x5Zks1cHp3X29Sb2pSR2FWT09pOFJrckh6VnBZc2ZIdXZMVDVaUmlsbktjWFZ2SHdVaFE5dzczYQ?oc=5",
-   "summary": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak Decrypt",
-   "published": 1797247717,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797248456,
-   "id": "4419649b00f35b2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "bc3b6436580358ba": {
    "title": "1 AIX to ETH - AI XOVIA to Ethereum Live Exchange Rate - Bleap",
@@ -563,23 +428,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5ee7391f0f67b477": {
-   "title": "Crypto Transaction Reversibility: Vitalik Buterin's User-Controlled Approach - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ia29SZldITWFpNm9kRXJ6VVRfQjNyX2RYVVhOdFplOTJQNm9mQjRfaGVrMlE5a1B2dnpHZVdPZHkyNk9ZRGRuZDA3Y2pLOUUxcTlmajlKR3hDdHEwRzZiWElUbFMwR1pPdUY5ZmJrN1FoWFJ0SktzbmZmZw?oc=5",
-   "summary": "Crypto Transaction Reversibility: Vitalik Buterin's User-Controlled Approach The Cryptonomist",
-   "published": 1797247728,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797248456,
-   "id": "5ee7391f0f67b477",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "add89ea384ff6ab6": {
    "title": "Binance’s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmszSldmcGthSUo1bWZIdTJXb0RfaF9sbVZoS0hyR0tlRm5QeTNVLVVtV3AyTTFTZUpJd01tSnVZR0hiMndyaXBJU3FZeW8yRE5BS3VFYzBZZExMQzk4b05pbkluRWlqOEs0UHYxeE5xSC01alZTWjhLYmkzUVR3MWZxTQ?oc=5",
@@ -600,45 +448,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "40062e11878d768c": {
-   "title": "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNXN2dWlWV2JSNlRmMFdsanBqaF80dVdjQXhYcVBOSmJVUkVTbkE3dnp0ZzFDVWh6aGcxTUFEclV4SUs0YUxwcU93TmpjRU1YUTdhdExFWDhUTVNlUVNBNEd1S0VGRko2bm1WTGpWTTJRM3RqVV9sRlNRQmVPUnl6NHlHa281dGpGeVRlQmtyN3FNWERBM3JvVjlCUXZvZnRrbHRzZXdLUFk3ZTlEc1JadU5ySWJqa09CTEY5dWN6eTNXOVZ5emFLbDBnTjkteGl4cmFIXzNJa0c2c0k?oc=5",
-   "summary": "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar www.tmgm.com",
-   "published": 1797247309,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797248456,
-   "id": "40062e11878d768c",
-   "score": -0.482,
-   "words": [
-    "hawkish",
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a1248ea67208129": {
-   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0JkYzg0U0FxOS05QXZ1NnBkbnprNzlLZ2NWYUtTNk44bHdRNTBOMGpraFozbHoxYnVJQzJTbEt5MXRRbWRPajNORDBLeXo3ajdiM3FXTFpva0Z1UzdXeUl5WWZueURoRUFIb2d1R2V3Mi1ULXRmV3pvZDM1Yy02ajZvbkJvbmtkdE8ydXlPNHFLd3VaUmlz?oc=5",
-   "summary": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak Yahoo Finance",
-   "published": 1797247717,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797249058,
-   "id": "2a1248ea67208129",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "1c2dc6bfc89added": {
    "title": "Bitwise to Bring 10 Crypto ETPs to Italian Retail Investors on Borsa Italiana - BigGo Finance",
@@ -977,28 +786,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8ca1ed80a91fcc86": {
-   "title": "Crypto Fear and Greed Index Drops to 6 Today: Is Bitcoin Dead? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkVseXV4OUtxLTRtbGhsdkdEVXVhZHdQRU50RmpDTXdVQ1l4cDBCY3ctT2ZabGt1T0hUVGJieEVONGhoRk1BbGhneVc0WUtURXM5bDZJQTRvenBTMHFPb0FwX2pYM2VWbWg2bTM3blpXRC1HZVNGYjJ0MkxIVXZLQ3ZWdzFxcVlkM3RVY1Y1dmRHSlNS?oc=5",
-   "summary": "Crypto Fear and Greed Index Drops to 6 Today: Is Bitcoin Dead? CoinGabbar",
-   "published": 1797247500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797250253,
-   "id": "8ca1ed80a91fcc86",
-   "score": -0.834,
-   "words": [
-    "drops",
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "357c95c16cf202a5": {
    "title": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUFqVkttdV9QV2I4Q2xSNHVQMVFyWXJVazhaXy1vSnlWWVFSTm5GVXpQUXBJWHBPMVNKRkwyVXQzRGxrWHVIY2lzWTROVGM3aG51OS1YZ216Z05idE9RV0ItM3pVNy1UeklTRlBBdEljbi1XaTFBSlpFSng3a3JTQWVKVjF6QWVncGVTSjBmNzRmcGVVekQ2UWJXOGZrYmdfdUNCNTM5bXB4c25MUkZuNmpYM0lpRkFmVXdqZThR?oc=5",
@@ -1015,25 +802,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "cfcbf18354e0cd05": {
-   "title": "Bitwise Plans 10 Crypto ETPs for Italian Retail Investors, Subject to Exchange Approval: 5 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRi16NTJSS3dBRC1kVHA2RDM1UlZiUjg3UnBFMHhKRmI3S1RBcFNscC1ENlAxaEZmZ0NXc0l3T2tPclQyTkNtd0hIR3hFb29MYUtpallTdFd3STBFZzJNQnNSQ0VxMXZuZ2ZzLU5uR20zQ2QyNnBXRTU4eHJ4V0FZZlQ2TWJ0SllReDBUUC0wcFY1RlBHWXA4WDc5WEJlSmNnblZBR2gyUHFsR3QwZ2RGb0Y1QnBndHlGUElmYWt4NlFadnpFaHZVVWVLZUhkOTY1TXk0NUtKMnd1NXZGZkd5cnEtOFpvTlpONlE?oc=5",
-   "summary": "Bitwise Plans 10 Crypto ETPs for Italian Retail Investors, Subject to Exchange Approval: 5 outlets compared NewsCord",
-   "published": 1797247486,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797250253,
-   "id": "cfcbf18354e0cd05",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "15ec6d4a148e0bba": {
    "title": "Bitwise Crypto ETPs Italy Launch on Borsa Italiana ETFplus - The Cryptonomist",
@@ -2337,27 +2105,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "4c76ba29f9eede3c": {
-   "title": "Will Ethereum (ETH) Hit $1,500 This Week? Price Aims Higher Amid Positive Comments From Foundation - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR2E0WFlOOVhDWU1ZMlNnc1M5Mm5aU0hZMklUWTFSQ09vWFUwSlpEWGl2Y2VWcDVyWHFfNl83VFZhejk1QXBKWEd5TWNURHB6NzFPV2dVZG9iejhyb1pma1ZGMDRvZl85RXJBU0dIMktydVp5N1V4UGJJSHJQelhKLXpEcE1rakkyNjU5UHFnX2dBRlg1VzA3YlZEUmhWeTlSUGh1Z3JjelpKSnJSU1ZLQ2FZODlxS2FYZUtJTVVJTEllMTRXWVctWkY5Z3ItaWt6R05Db2kwYi1jOHEwT3RwR2RQNkdYbkU?oc=5",
-   "summary": "Will Ethereum (ETH) Hit $1,500 This Week? Price Aims Higher Amid Positive Comments From Foundation TradingView",
-   "published": 1797247800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797253286,
-   "id": "4c76ba29f9eede3c",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ebf027f6b4e9b0dc": {
    "title": "Ethereum Price Prediction: Could ETH Reclaim $2,000 in Early 2027? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVExaekhBUjY4RENSNnQzbGxiYzFpbEkzX2w3QTAxT1U5a1VWeDF6dlRBVUdpRkpGREd5RjZJdUdkWlZncjhTSDJ6LVpzTnRPTmFRcFNna0dtRDZ1MGNkYU1lejVsaEFuZHdDamEwcng3Xy1wdEFSMWNlcDE0NmQ4b1BNUTNUeXZQdnBnS195aVBXaUdiTEE?oc=5",
@@ -2935,25 +2682,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "6e5615e9b82c0d65": {
-   "title": "Dogecoin (DOGE) Whales Add 2.2 Billion Coins as Signal Behind 55% Bounce Returns - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmtqdWVlVDJ1RXl4WnRuRVVpaTVjWGpFeEp1VUotZ3RrRFlDMHlEekQwYTRtZFVpbGpWUjVEUUlDNWpEbGNzb2MteDRSdFpyLTlUenJva2pEaEplVGtqcldQMzUtbThHV1psOC0yU2JEekVPS3FueF9HVXlzdU5HQkVXa09fU3VKY3lmTURFTDF5cEhIX2xwSGFKMWV0RmUxWGpEbDlzNjlncjQ3Y2otaXdjNkQ1SnJQYmVsM1dKSzdkR1pveEdxbU1LRkNZRk9O?oc=5",
-   "summary": "Dogecoin (DOGE) Whales Add 2.2 Billion Coins as Signal Behind 55% Bounce Returns TradingView",
-   "published": 1797247330,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797253854,
-   "id": "6e5615e9b82c0d65",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "8e9e6b20b71dc5b4": {
    "title": "Dogecoin Whales Add 2.2 Billion Coins as Weekly Buy Signal Returns - PrimeXBT",
@@ -4970,23 +4698,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "f30804890854b401": {
-   "title": "Today's Mortgage Rates: December 14, 2026 - MONEY",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
-   "summary": "Today's Mortgage Rates: December 14, 2026 MONEY",
-   "published": 1797247860,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797255657,
-   "id": "f30804890854b401",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9d34cf7df4591127": {
    "title": "Gold prices fall 1.2% to $3,684 as oil surge fuels inflation fears and raises expectations of Fed rate hikes | Hindustan Times - Hindustan Times",
@@ -60830,7 +60541,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "953cdf5e4d34d7c9": {
    "title": "1 XRP to DMR - Ripple to DeadManRolln Live Exchange Rate - Bleap",
@@ -61783,7 +61494,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "11d0a9ded49073ab": {
    "title": "1 AA to XRP - Artificial Addiction to Ripple Live Exchange Rate - Bleap",
@@ -62535,7 +62246,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "7b1b0f915faad4c7": {
    "title": "1,000 XRP to PEPE - Ripple to Pepe Live Exchange Rate - Bleap",
@@ -62846,7 +62557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b37eb7a47e8e2d40": {
    "title": "Ripple Veteran David Schwartz Makes Surprising Case for CBDCs - TradingView",
@@ -64338,7 +64049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "f6ce30a3f33a0f00": {
    "title": "1 ROXIOM to XRP - Roxiom to Ripple Live Exchange Rate - Bleap",
@@ -64395,7 +64106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "cb3ca4a8c21870bc": {
    "title": "Litecoin gains nearly 9% after holding above key moving averages and attracting intraday momentum - Traders Union",
@@ -65414,7 +65125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "86e43384aed7f49c": {
    "title": "From 80% Drawdown to Potential $10: Analyst Maps XRP’s Multi-Year Roadmap - CryptoRank",
@@ -66658,7 +66369,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e6383160757d8da5": {
    "title": "MEXC December 2026 Proof of Reserves Confirms Asset Backing - CoinGabbar",
@@ -68137,7 +67848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "3486d4183e3e0201": {
    "title": "Remittix RTX Giveaway: What Are the Rules and Rewards? - CoinGabbar",
@@ -68474,7 +68185,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "9a6385efbd4c8768": {
    "title": "Bank of England Rate Decision Puts Bitcoin in Focus After CPI - CoinGabbar",
@@ -68607,6 +68318,312 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4428e6774c288aa": {
+   "title": "AI Bust Could Hit Some US Life Insurers Hard, Study Finds",
+   "link": "https://thedefiant.io/frontier/ai/ai-bust-could-hit-some-us-life-insurers-hard-study-finds",
+   "summary": "Life insurers held about 30% of the $51 billion in US data-center securitizations the researchers could identify by tranche at the end of 2025.",
+   "published": 1797420513,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "c4428e6774c288aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8ad7f4997f2ea50": {
+   "title": "Ledger Details Software Flaw That Put Taproot Keys at Risk",
+   "link": "https://thedefiant.io/news/security/ledger-details-software-flaw-that-put-taproot-keys-at-risk",
+   "summary": "The hardware wallet maker says Taproot users who sent bitcoin with an affected version of its Bitcoin app should update and move their funds.",
+   "published": 1797420226,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "d8ad7f4997f2ea50",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e42783014092096": {
+   "title": "dYdX Votes on Delisting 27 Perpetual Markets",
+   "link": "https://thedefiant.io/news/defi/dydx-votes-on-delisting-27-perpetual-markets",
+   "summary": "The proposals include DYDX-USD. Both are short of the 50% turnout required before voting closes Dec. 18.",
+   "published": 1797420129,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "6e42783014092096",
+   "score": -0.716,
+   "words": [
+    "delisting"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cd5b2eed579a2cd": {
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "published": 1797388200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797420673,
+   "id": "9cd5b2eed579a2cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bd78906f2cb52cd": {
+   "title": "Margex Launches Prediction Markets for Event Trading Across Crypto, Sports, and Economics",
+   "link": "https://www.investing.com/news/cryptocurrency-news/margex-launches-prediction-markets-for-event-trading-across-crypto-sports-and-economics-5089585",
+   "summary": "",
+   "published": 1797420043,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1797420673,
+   "id": "2bd78906f2cb52cd",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67e1d6dbb3ca3dbf": {
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
+   "summary": "Trump made a fortune in crypto. Now billions in family wealth are evaporating CNBC",
+   "published": 1797418802,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "67e1d6dbb3ca3dbf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f379d713498198d": {
+   "title": "Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNEI5OUgzc3JqVUQ3UnhaMGJNX3B0RzF2YmtacXZheWV2VnBQcDdHYnYyeUdSSm5JVXpLVktwODVxeHFHUEZNajFRV1l5LVdNT0cxZkN1TTVRV21FdF9TNGtGMHdZYjViazZjMmZJUzBlVVQzd2lnYmxhdzc5Yzgzalo5RXJ4WUhoSkoyczFBelRGc1NEdW5CclZaYVBUQjd1UHozZWt3?oc=5",
+   "summary": "Bitcoin ETFs Bleed $289 Million as BTC Price Crashes Below $45,000 CryptoRank",
+   "published": 1797411631,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "4f379d713498198d",
+   "score": -0.929,
+   "words": [
+    "crashes"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cde52d05d0e02336": {
+   "title": "Galaxy Research: Bitcoin Movements After 15 Years of Inactivity Hit Record Levels - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVRvbklKNDgtcXRUbWk5bDBsR2tkU202MUx3NmRxZ3BYS0RORDc4TmQ1N0UxemotdFZ4ZklvcndFVUZhSmhvVFM0cjBxM3VQeFRBakEya3NYRFg4YnVialZnRFJHdDlRVGxaalNDVjZXdkc1Nk5pRlVDS0ZCWkRTVV9DQWVOc1BOcG50UmprbFllOElMSGVRQlkwWXlyajJveWhJR01UYw?oc=5",
+   "summary": "Galaxy Research: Bitcoin Movements After 15 Years of Inactivity Hit Record Levels ForkLog",
+   "published": 1797418800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "cde52d05d0e02336",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7628a6d452e16ec1": {
+   "title": "Ethereum Staking Exit Backlog Hits 1.37M ETH, About 26 Days to Withdraw - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZW82Qm5GWUQxWFFCZWNyUnM1bXJsd3p4OEdkZWVRam1XdC1leEF2X09wdGptazZEZzZHZ1Vpb0xhZ29kYXdobVlSTGJaSVZ3d1hVYkRBZXo0T2JFb2FzbG9RWVNWQ2l3dXRNcFF0eTRPcEM4VmVBQzh1Q0NVcFNaX25DSjFBaGN1Z0FjdFF0Y0xiQQ?oc=5",
+   "summary": "Ethereum Staking Exit Backlog Hits 1.37M ETH, About 26 Days to Withdraw Briefs Finance",
+   "published": 1797420240,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "7628a6d452e16ec1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50590457fecb5162": {
+   "title": "ETH price range on Dec 16, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVE3VHAtTTNZREdFMnc3NmpmOTNndGdKdGVZMXhYNTB3LWJUbWtVeF9nZFA4NzdZamMwejlIaW9naFZkVFlTVENFZjFJSnJTZjdtV09waVQ0a1Myc0V6WUZFNkJCTGhYbjF2RmxrdkRyTGpBVFhxRXcxV0x5S21OY2ppZFRfSE1aNk5SQmtUWWtpYW0zRURtREE0V05kcXpMdjgyOWZtdzRralE1VV81R1oxLWtSdw?oc=5",
+   "summary": "ETH price range on Dec 16, 2026 at 6am EST Crypto Prediction Market Robinhood",
+   "published": 1797415879,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "50590457fecb5162",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "6ec5612520cc6ec0": {
+   "title": "Coinbase Lists New XRP, DOGE Trading Pairs for Indian Users - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wVzYtWDZCUHN5LUF3X2liMkw4WkhsN0VtUnVlWEh0TGpRbUxKOVI3RTJTbHZHMDdhSnd6Y0VFd2dDeGlGa3RGbjQ0QTVOMFl1SE5GTWpkMzVQakNqc2ZaRnFhSUtDcmNDbE1GaC1EOE84STNud3FHUDVfNnFmakHSAYQBQVVfeXFMUEhhZDFjcjh6aVVjT1lxNXIyUWNCNE5zY1V2TDlLQUpVUHAwMm9Wd3NHZEppWkVzbkVKT1pWbXJDTllVeWd6LVNGVWxyMW94U013dE54b1IyRTAtamN1NXZIRXFfSFdrVk1PXzByTy1NZEFHMF9VRHdPcXFsNnB0RG0wMWVN?oc=5",
+   "summary": "Coinbase Lists New XRP, DOGE Trading Pairs for Indian Users U.Today",
+   "published": 1797419517,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "6ec5612520cc6ec0",
+   "score": 0.422,
+   "words": [
+    "lists"
+   ],
+   "coins": [
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72da2e5a361a0a07": {
+   "title": "Bitcoin Puell Multiple Hits 0.6: Is a BTC Market Bottom Forming? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1VSTTI2TnNjVWlseU1YQUxiYjlvY2txNjRwbGY5REgwUlJmRTNoM09KTGtpMVhoZWJvelZnRUhhTnBGX2NCaUg2YzN1OXBiRnNjX01kSlYyTjlTenR3aTJIWnhhOW9ta1JFT1NKSGRNYXdrQl9rY054LVJGcGpMdTVzSUYyX1ZDZmc?oc=5",
+   "summary": "Bitcoin Puell Multiple Hits 0.6: Is a BTC Market Bottom Forming? CoinGabbar",
+   "published": 1797419460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "72da2e5a361a0a07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ccdd672ceabd7a9": {
+   "title": "Analyst Says Tatra banka Added Cardano (ADA) to Its OmniQ App - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tYXpQc1BUcDlJd09tOHUydEJPNG93MkxtYkJlZnItbmZsU3BxZmpFSWhSSzgyRFVpaFoyUUhfczVUVS1JU2xkbFhWUGg1UWIwRjd2QjktaWJlZw?oc=5",
+   "summary": "Analyst Says Tatra banka Added Cardano (ADA) to Its OmniQ App www.tokenpost.com",
+   "published": 1797419033,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "6ccdd672ceabd7a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bade881b64dc2cde": {
+   "title": "$737 Million Exited from Bitcoin ETFs in Three Sessions - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBudzZKdVRtN1NXMmRmN2ZfYV9KMzFPa2RHeVVxWHFGb2pBQTlrbndBMWNESU9RVnphVkFNaDBKeVJZZ3oxV0FCX05HeExLcEFFRnU1OWFKNnU?oc=5",
+   "summary": "$737 Million Exited from Bitcoin ETFs in Three Sessions Cryptonews.net",
+   "published": 1797420256,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797420673,
+   "id": "bade881b64dc2cde",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca270a39e96fc3a3": {
+   "title": "Nvidia stock forecast: is the 50% decline a buying opportunity or a warning sign? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQzVkWExIbnllcFcxMl9VXzJaSFlKc09YdnpncjlQNmplb2pfWDZCTDcxSW9kZkVocUhhVHo5TE1WX1ZWYlE2YWpnMnczNUFYS1NiSkFRLTlKRXBBQjN6b0lNdlE2Ym9vQXcwSFZJaVVHZkUtRm5WUjFZMlZSaWdscUo0d2JHeVl5V0RsM1A3RnFwZFpwQl9Yak11SVYxWGlxN1lybWVXaUhLQlcxbWhkYzdoNlk?oc=5",
+   "summary": "Nvidia stock forecast: is the 50% decline a buying opportunity or a warning sign? Invezz",
+   "published": 1797417889,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797420673,
+   "id": "ca270a39e96fc3a3",
+   "score": -0.751,
+   "words": [
+    "decline",
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0920a1d57e695c71": {
+   "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80Y2tmbVRsVlhVd01STHVnc050bFNSYWs2eU9pZWFlOGNMaDJUc21KYUR3WDVYNHJRbFBSUTdZY1AwY2w5YlBxVFdiT21uU3NwaXVNVUowZE9EaFE?oc=5",
+   "summary": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide Cryptonews.net",
+   "published": 1797420254,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797420673,
+   "id": "0920a1d57e695c71",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
