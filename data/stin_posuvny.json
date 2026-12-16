@@ -1,64 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 144,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 43743,
-   "sl": 44297.369077100935,
-   "sl_initial": 44297.369077100935,
-   "tp1": 42911.446384348594,
-   "tp2": 42634.26184579813,
-   "tp": 42634.26184579813,
-   "qty": 0.016642604456120227,
-   "qty_open": 0.016642604456120227,
-   "risk_usd": 10.25,
-   "notional": 728.0,
-   "entry_ts": 1797451858,
-   "checked": 1797460131,
-   "reason": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (141 zpráv za 24 h); trend: cena 43 743 $ pod 50h průměrem 44 222 $; RSI 14: 52",
-   "quality": 81,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -6.08,
-   "last_price": 44077.9,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
-   "fees": 0.363999,
-   "slippage": 0.145599,
-   "funding": 0.0,
-   "funding_ts": 1797451858,
-   "trailing": true,
-   "atr": 369.57938473395683,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.25,
-   "orig": "papir:84"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -8928,6 +8870,69 @@
    "gross_pnl": -9.11,
    "pnl": -10.36,
    "r": -1.0
+  },
+  {
+   "id": 144,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 43743,
+   "sl": 44297.369077100935,
+   "sl_initial": 44297.369077100935,
+   "tp1": 42911.446384348594,
+   "tp2": 42634.26184579813,
+   "tp": 42634.26184579813,
+   "qty": 0.016642604456120227,
+   "qty_open": 0.0,
+   "risk_usd": 10.25,
+   "notional": 728.0,
+   "entry_ts": 1797451858,
+   "checked": 1797460131,
+   "reason": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (141 zpráv za 24 h); trend: cena 43 743 $ pod 50h průměrem 44 222 $; RSI 14: 52",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 44077.9,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
+   "fees": 0.732611,
+   "slippage": 0.293044,
+   "funding": 0.0,
+   "funding_ts": 1797451858,
+   "trailing": true,
+   "atr": 369.57938473395683,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.25,
+   "orig": "papir:84",
+   "exit": 44297.369077100935,
+   "exit_ts": 1797460380,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.23,
+   "pnl": -10.26,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -10353,14 +10358,14 @@
   ],
   [
    1797459058,
-   2031.54
+   2027.36
   ]
  ],
  "next_id": 145,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797460131,
-  2031.54
+  1797460859,
+  2027.36
  ]
 }
