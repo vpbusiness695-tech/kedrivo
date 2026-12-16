@@ -26554,13 +26554,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,31 (147 zpráv za 24 h)",
-    "trend: cena 43 202 $ pod 50h průměrem 44 286 $ (−2,45 %)",
-    "RSI 14: 42",
-    "ATR 14 h: 387,23 $ (0,90 %)",
-    "riziko trhu: 🟡 Střední (43/100)"
+    "sentiment BTC −0,31 (144 zpráv za 24 h)",
+    "trend: cena 43 359 $ pod 50h průměrem 44 289 $ (−2,10 %)",
+    "RSI 14: 45",
+    "ATR 14 h: 370,78 $ (0,86 %)",
+    "riziko trhu: 🟡 Střední (49/100)"
    ],
-   "reason_short": "„Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga“; sentiment BTC −0,31 (147 zpráv za 24 h); trend: cena 43 202 $ pod 50h průměrem 44 286 $; RSI 14: 42",
+   "reason_short": "„Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga“; sentiment BTC −0,31 (144 zpráv za 24 h); trend: cena 43 359 $ pod 50h průměrem 44 289 $; RSI 14: 45",
    "news": [
     {
      "title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga",
@@ -26579,7 +26579,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43 783 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 286 $.",
    "ts": 1797447061,
-   "valid_until": 1797454261,
+   "valid_until": 1797454891,
    "paper": true,
    "trend_ok": true,
    "sma50": 44285.624,
@@ -26627,13 +26627,13 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1299.4
+    "notional_after": 1355.81
    },
    "id": "262",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797447061
+   "checked_ts": 1797447691
   },
   "263": {
    "coin": "XRP",
@@ -26738,10 +26738,14 @@
     "notional_after": 1573.56
    },
    "id": "263",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797447061
+   "checked_ts": 1797447061,
+   "invalid_reason": "zprávy nepodporují short (sentiment −0,25), skóre kvality 52 < 60",
+   "closed_ts": 1797447691,
+   "tracked": true,
+   "trade_id": 254
   },
   "264": {
    "coin": "BNB",
@@ -26749,34 +26753,34 @@
    "quality": 74,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 14.0,
+    "síla sentimentu": 14.1,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 14",
-   "entry": 421.67,
-   "sl": 426.288467976029,
-   "tp1": 414.74229803595654,
-   "tp2": 412.4330640479421,
-   "tp": 412.4330640479421,
-   "sl_dist": 4.618467976028968,
-   "qty": 3.703253248286991,
-   "notional": 1561.5507972051755,
+   "entry": 423.55,
+   "sl": 427.91088374084865,
+   "tp1": 417.00867438872706,
+   "tp2": 414.8282325183027,
+   "tp": 414.8282325183027,
+   "sl_dist": 4.360883740848653,
+   "qty": 3.8938601216736592,
+   "notional": 1649.2444545348785,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BNB −0,62 (2 zpráv za 24 h)",
-    "trend: cena 421,67 $ pod 50h průměrem 429,91 $ (−1,92 %)",
-    "RSI 14: 39",
-    "ATR 14 h: 3,079 $ (0,73 %)",
-    "riziko trhu: 🟡 Střední (43/100)"
+    "sentiment BNB −0,40 (3 zpráv za 24 h)",
+    "trend: cena 423,55 $ pod 50h průměrem 429,66 $ (−1,42 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 2,907 $ (0,69 %)",
+    "riziko trhu: 🟡 Střední (49/100)"
    ],
-   "reason_short": "„Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net“; sentiment BNB −0,62 (2 zpráv za 24 h); trend: cena 421,67 $ pod 50h průměrem 429,91 $; RSI 14: 39",
+   "reason_short": "„Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net“; sentiment BNB −0,40 (3 zpráv za 24 h); trend: cena 423,55 $ pod 50h průměrem 429,66 $; RSI 14: 47",
    "news": [
     {
      "title": "Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net",
@@ -26793,15 +26797,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 426,29 $ nebo se hodinová svíčka uzavře nad 50h průměrem 429,91 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 427,91 $ nebo se hodinová svíčka uzavře nad 50h průměrem 429,66 $.",
    "ts": 1797447061,
-   "valid_until": 1797454261,
+   "valid_until": 1797454891,
    "paper": true,
    "trend_ok": true,
-   "sma50": 429.91466,
-   "rsi": 39.14603423271904,
+   "sma50": 429.66466,
+   "rsi": 46.79067845419988,
    "signal_type": "zpravy",
-   "atr": 3.0789786506859786,
+   "atr": 2.9072558272324356,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -26810,11 +26814,11 @@
     "factor": 1.0,
     "phase": "A",
     "bucket": "70–79",
-    "n": 40,
-    "winrate": 40.0,
-    "winrate_low": 28.3,
+    "n": 42,
+    "winrate": 40.5,
+    "winrate_low": 29.0,
     "kelly": null,
-    "why": "zatím neověřeno – 40/50 obchodů",
+    "why": "zatím neověřeno – 42/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -26843,7 +26847,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1561.55
+    "notional_after": 1649.24
    },
    "id": "264",
    "status": "novy",
@@ -26851,8 +26855,9 @@
    "messages": [
     4274
    ],
-   "checked_ts": 1797447061,
-   "text": "🎯 <b>Nový návrh: BNB SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 14\n\nVstup: <b>421,67 $</b>\nStop-loss: <b>426,29 $</b> (1,5 × ATR)\nCíl 1: <b>414,74 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>412,43 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 40/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 3,70325 BNB ≈ 1 561,55 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SUkJBcWMwdEtmNGI5XzJfd2JZR3hNcnBlRDI4akxwV2tuQnd6cjVBSHA3SnZ6Nmo3akNVd1VPYjRzb0o1SE5qb0VhV2dSNjA0dXRiaXE0OA?oc=5\">Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net</a> (Google News: BNB, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDAwSmx0WTlUdHhmbE5GSWxSNVVxMjNSWkVCSWlzV3p0NXR6N3R4NjZ4VWxKejJuTi1zTGxNNnVWeHp4N0pfd1QwMHZTREZoV2RPRlcyRU5fdW5HRDdYNmpubVo2R0NUaXF1c25pdlNqVnpSamRpZ2Y5YVJ6dVREMzhfSWdtSzBvTmRTVGtJN3Z6ZG9XLWRJbmJzbzNNNGRsZWc?oc=5\">Binance Coin weekly forecast: Support comes into focus after a stretched decline - Traders Union</a> (Google News: BNB, −0,48)\n• sentiment BNB −0,62 (2 zpráv za 24 h)\n• trend: cena 421,67 $ pod 50h průměrem 429,91 $ (−1,92 %)\n• RSI 14: 39\n• ATR 14 h: 3,079 $ (0,73 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 426,29 $ nebo se hodinová svíčka uzavře nad 50h průměrem 429,91 $.\n⏳ Platí do 21:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 55×, úspěšnost 45 %, průměr +0,09R\n🥈 Druhý nejlepší: DOGE short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1797447691,
+   "text": "🎯 <b>Nový návrh: BNB SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 14\n\nVstup: <b>421,67 $</b>\nStop-loss: <b>426,29 $</b> (1,5 × ATR)\nCíl 1: <b>414,74 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>412,43 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 40/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 3,70325 BNB ≈ 1 561,55 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SUkJBcWMwdEtmNGI5XzJfd2JZR3hNcnBlRDI4akxwV2tuQnd6cjVBSHA3SnZ6Nmo3akNVd1VPYjRzb0o1SE5qb0VhV2dSNjA0dXRiaXE0OA?oc=5\">Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net</a> (Google News: BNB, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDAwSmx0WTlUdHhmbE5GSWxSNVVxMjNSWkVCSWlzV3p0NXR6N3R4NjZ4VWxKejJuTi1zTGxNNnVWeHp4N0pfd1QwMHZTREZoV2RPRlcyRU5fdW5HRDdYNmpubVo2R0NUaXF1c25pdlNqVnpSamRpZ2Y5YVJ6dVREMzhfSWdtSzBvTmRTVGtJN3Z6ZG9XLWRJbmJzbzNNNGRsZWc?oc=5\">Binance Coin weekly forecast: Support comes into focus after a stretched decline - Traders Union</a> (Google News: BNB, −0,48)\n• sentiment BNB −0,62 (2 zpráv za 24 h)\n• trend: cena 421,67 $ pod 50h průměrem 429,91 $ (−1,92 %)\n• RSI 14: 39\n• ATR 14 h: 3,079 $ (0,73 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 426,29 $ nebo se hodinová svíčka uzavře nad 50h průměrem 429,91 $.\n⏳ Platí do 21:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 55×, úspěšnost 45 %, průměr +0,09R\n🥈 Druhý nejlepší: DOGE short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1797447691
   }
  }
 }
