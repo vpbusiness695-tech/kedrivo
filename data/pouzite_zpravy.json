@@ -1,22 +1,6 @@
 {
  "papir": [
   {
-   "key": "thorchain nodes approve upgrade to unblock ethereum avalanche and base swaps",
-   "title": "THORChain nodes approve upgrade to unblock Ethereum, Avalanche and Base swaps - Crypto Briefing",
-   "coin": "ETH",
-   "direction": "long",
-   "ts": 1796846484,
-   "trade_id": 41
-  },
-  {
-   "key": "why is bitcoin up today btc jumps 6 46 to 49 681 as falling yields and etf inflows lift crypto before the fed",
-   "title": "Why Is Bitcoin Up Today? BTC Jumps 6.46% to $49,681 as Falling Yields and ETF Inflows Lift Crypto Before the Fed - Around Prague",
-   "coin": "BTC",
-   "direction": "long",
-   "ts": 1796846484,
-   "trade_id": 42
-  },
-  {
    "key": "why is bitcoin going up 632m in etf inflows help",
    "title": "Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation",
    "coin": "BTC",
@@ -343,6 +327,14 @@
    "direction": "short",
    "ts": 1797447691,
    "trade_id": 83
+  },
+  {
+   "key": "coinbase sinks 5 as bitcoin slides cramer says bears think bitcoin can be hacked",
+   "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1797451858,
+   "trade_id": 84
   }
  ],
  "moje": []

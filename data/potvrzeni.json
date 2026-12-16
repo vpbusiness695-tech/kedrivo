@@ -15,13 +15,19 @@
    "direction": "short",
    "since": 1797443456,
    "until": 1797450656,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      82
+    ],
+    [
+     "papir",
+     84
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -71,12 +77,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1797426108,
-   "until": 1797433308,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797451858,
+   "until": 1797459058,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",

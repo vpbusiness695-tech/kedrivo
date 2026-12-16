@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 142,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 43359,
-   "sl": 43915.173418934704,
-   "sl_initial": 43915.173418934704,
-   "tp1": 42524.73987159794,
-   "tp2": 42246.65316213059,
-   "tp": 42246.65316213059,
-   "qty": 0.03355234555855059,
-   "qty_open": 0.03355234555855059,
-   "risk_usd": 20.71,
-   "notional": 1454.8,
-   "entry_ts": 1797447691,
-   "checked": 1797451108,
-   "reason": "„Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga“; sentiment BTC −0,31 (144 zpráv za 24 h); trend: cena 43 359 $ pod 50h průměrem 44 289 $; RSI 14: 45",
-   "quality": 88,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -15.16,
-   "last_price": 43780.6,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga",
-   "fees": 0.727398,
-   "slippage": 0.290959,
-   "funding": 0.0,
-   "funding_ts": 1797447691,
-   "trailing": true,
-   "atr": 370.78227928980317,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 20.71,
-   "orig": "papir:82"
-  },
-  {
    "id": 143,
    "coin": "BNB",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 10.36,
    "notional": 884.83,
    "entry_ts": 1797447691,
-   "checked": 1797451108,
+   "checked": 1797451858,
    "reason": "„Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net“; sentiment BNB −0,40 (3 zpráv za 24 h); trend: cena 423,55 $ pod 50h průměrem 429,66 $; RSI 14: 47",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.07,
-   "last_price": 426.64,
+   "unrealized": -7.95,
+   "last_price": 427.06,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -114,6 +57,63 @@
    },
    "base_risk_usd": 10.36,
    "orig": "papir:83"
+  },
+  {
+   "id": 144,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 43743,
+   "sl": 44297.369077100935,
+   "sl_initial": 44297.369077100935,
+   "tp1": 42911.446384348594,
+   "tp2": 42634.26184579813,
+   "tp": 42634.26184579813,
+   "qty": 0.016642604456120227,
+   "qty_open": 0.016642604456120227,
+   "risk_usd": 10.25,
+   "notional": 728.0,
+   "entry_ts": 1797451858,
+   "checked": 1797451858,
+   "reason": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (141 zpráv za 24 h); trend: cena 43 743 $ pod 50h průměrem 44 222 $; RSI 14: 52",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.51,
+   "last_price": 43743,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
+   "fees": 0.363999,
+   "slippage": 0.145599,
+   "funding": 0.0,
+   "funding_ts": 1797451858,
+   "trailing": true,
+   "atr": 369.57938473395683,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.25,
+   "orig": "papir:84"
   }
  ],
  "closed": [
@@ -8859,6 +8859,69 @@
    "gross_pnl": -9.11,
    "pnl": -10.38,
    "r": -1.0
+  },
+  {
+   "id": 142,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 43359,
+   "sl": 43915.173418934704,
+   "sl_initial": 43915.173418934704,
+   "tp1": 42524.73987159794,
+   "tp2": 42246.65316213059,
+   "tp": 42246.65316213059,
+   "qty": 0.03355234555855059,
+   "qty_open": 0.0,
+   "risk_usd": 20.71,
+   "notional": 1454.8,
+   "entry_ts": 1797447691,
+   "checked": 1797451108,
+   "reason": "„Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga“; sentiment BTC −0,31 (144 zpráv za 24 h); trend: cena 43 359 $ pod 50h průměrem 44 289 $; RSI 14: 45",
+   "quality": 88,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 43780.6,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga",
+   "fees": 1.464127,
+   "slippage": 0.58565,
+   "funding": 0.0,
+   "funding_ts": 1797447691,
+   "trailing": true,
+   "atr": 370.78227928980317,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.71,
+   "orig": "papir:82",
+   "exit": 43915.173418934704,
+   "exit_ts": 1797451500,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.66,
+   "pnl": -20.71,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -10276,14 +10339,14 @@
   ],
   [
    1797450665,
-   2046.46
+   2039.52
   ]
  ],
- "next_id": 144,
+ "next_id": 145,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797451108,
-  2046.46
+  1797451858,
+  2039.52
  ]
 }
