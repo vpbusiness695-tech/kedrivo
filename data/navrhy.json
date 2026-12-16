@@ -25716,14 +25716,18 @@
     "notional_after": 1252.05
    },
    "id": "254",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     4213
    ],
    "checked_ts": 1797432071,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>81</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 23\n\nVstup: <b>43 750 $</b>\nStop-loss: <b>44 317 $</b> (1,5 × ATR)\nCíl 1: <b>42 900 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42 616 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 22/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,03071 BTC ≈ 1 343,36 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxQNm1ZTmFUbXVzdTVvOFVkZkIwdlJvazh0Rmw4LXJQYmZtWVNQanJVek03SVRqLVJld1ZzS2UtdWF4R2xvRzhiLWNZeW1ZTzJvRFYtSHNIV1BzWXNGMjFPSGl4TF96cXotNG5QbVpFbE5xWHMwQ3h6NF80cjlLUjJTcU1INER1MXZUTzJ5SHhEYWRXTlh5M014N2JHR3J0XzhCdjdqbEpiUjgwN082VkFObkxmTWFXMmxzMEFIdk80bG9RLVREOGhveDhUTExsN3Z5Tk04OTVkczdfa0E1VXVoVk4xN3dYMS1UMUFadHdpWkhKaUFqRTg5TWx3U1VKdDJxV0lYdHF4TkdJVHY1TGFJN211aw?oc=5\">Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘</a> (Google News: bitcoin, −1,00, 2× zdroje)\n📰 <a href=\"https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">US producer prices fall less than expected as Bitcoin slides to $44K</a> (Cointelegraph, −0,79, 2× zdroje)\n• sentiment BTC −0,22 (129 zpráv za 24 h)\n• trend: cena 43 750 $ pod 50h průměrem 44 727 $ (−2,19 %)\n• RSI 14: 37\n• ATR 14 h: 377,97 $ (0,86 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 317 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 727 $.\n⏳ Platí do 17:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 19×, úspěšnost 53 %, průměr +0,27R\n🥈 Druhý nejlepší: XRP short se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797431483
+   "updated_ts": 1797431483,
+   "invalid_reason": "RSI 30 je přeprodané",
+   "closed_ts": 1797432668,
+   "tracked": true,
+   "trade_id": 249
   },
   "255": {
    "coin": "BNB",
