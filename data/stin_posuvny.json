@@ -16,15 +16,15 @@
    "risk_usd": 20.71,
    "notional": 1454.8,
    "entry_ts": 1797447691,
-   "checked": 1797448869,
+   "checked": 1797449476,
    "reason": "„Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga“; sentiment BTC −0,31 (144 zpráv za 24 h); trend: cena 43 359 $ pod 50h průměrem 44 289 $; RSI 14: 45",
    "quality": 88,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.35,
-   "last_price": 43488.0,
+   "unrealized": -8.81,
+   "last_price": 43591.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.36,
    "notional": 884.83,
    "entry_ts": 1797447691,
-   "checked": 1797448869,
+   "checked": 1797449476,
    "reason": "„Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net“; sentiment BNB −0,40 (3 zpráv za 24 h); trend: cena 423,55 $ pod 50h průměrem 429,66 $; RSI 14: 47",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.19,
-   "last_price": 424.3,
+   "unrealized": -3.23,
+   "last_price": 424.8,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -10272,14 +10272,14 @@
   ],
   [
    1797447061,
-   2061.15
+   2056.65
   ]
  ],
  "next_id": 144,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797448869,
-  2061.15
+  1797449476,
+  2056.65
  ]
 }
