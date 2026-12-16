@@ -16,15 +16,15 @@
    "risk_usd": 10.36,
    "notional": 884.83,
    "entry_ts": 1797447691,
-   "checked": 1797451858,
+   "checked": 1797452466,
    "reason": "„Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net“; sentiment BNB −0,40 (3 zpráv za 24 h); trend: cena 423,55 $ pod 50h průměrem 429,66 $; RSI 14: 47",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.95,
-   "last_price": 427.06,
+   "unrealized": -6.18,
+   "last_price": 426.21,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.25,
    "notional": 728.0,
    "entry_ts": 1797451858,
-   "checked": 1797451858,
+   "checked": 1797452466,
    "reason": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (141 zpráv za 24 h); trend: cena 43 743 $ pod 50h průměrem 44 222 $; RSI 14: 52",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.51,
-   "last_price": 43743,
+   "unrealized": -0.35,
+   "last_price": 43733.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -6582,14 +6582,14 @@
   ],
   [
    1797450665,
-   2041.9
+   2043.83
   ]
  ],
  "next_id": 85,
  "streak_reset": 1797334320,
  "pause_until": 1797420720,
  "equity_last": [
-  1797451858,
-  2041.9
+  1797452466,
+  2043.83
  ]
 }

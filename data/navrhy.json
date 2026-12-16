@@ -26530,16 +26530,16 @@
   "262": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 81,
+   "quality": 82,
    "components": {
-    "shoda zpráv a trendu": 27.3,
+    "shoda zpráv a trendu": 27.9,
     "síla sentimentu": 27.7,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 28, shoda zpráv a trendu 27",
+   "why": "shoda zpráv a trendu 28, síla sentimentu 28",
    "entry": 43748,
    "sl": 44343.8590061087,
    "tp1": 42854.21149083695,
@@ -26554,13 +26554,13 @@
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,30 (141 zpráv za 24 h)",
-    "trend: cena 43 743 $ pod 50h průměrem 44 222 $ (−1,08 %)",
-    "RSI 14: 52",
-    "ATR 14 h: 369,58 $ (0,84 %)",
-    "riziko trhu: 🟡 Střední (40/100)"
+    "sentiment BTC −0,30 (140 zpráv za 24 h)",
+    "trend: cena 43 691 $ pod 50h průměrem 44 190 $ (−1,13 %)",
+    "RSI 14: 51",
+    "ATR 14 h: 372,58 $ (0,85 %)",
+    "riziko trhu: 🟡 Střední (41/100)"
    ],
-   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (141 zpráv za 24 h); trend: cena 43 743 $ pod 50h průměrem 44 222 $; RSI 14: 52",
+   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (140 zpráv za 24 h); trend: cena 43 691 $ pod 50h průměrem 44 190 $; RSI 14: 51",
    "news": [
     {
      "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
@@ -26579,7 +26579,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.",
    "ts": 1797447061,
-   "valid_until": 1797459058,
+   "valid_until": 1797459666,
    "paper": true,
    "trend_ok": true,
    "sma50": 44222.28,
@@ -26627,7 +26627,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1370.63
+    "notional_after": 1359.23
    },
    "id": "262",
    "status": "novy",
@@ -26635,7 +26635,7 @@
    "messages": [
     4286
    ],
-   "checked_ts": 1797451858,
+   "checked_ts": 1797452466,
    "updated_ts": 1797450665,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 26\n\nVstup: <b>43 748 $</b>\nStop-loss: <b>44 344 $</b> (1,5 × ATR)\nCíl 1: <b>42 854 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42 556 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 24/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02935 BTC ≈ 1 284,22 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzJvVWk0LWtfZzZSSW54YUtMZWJNMUhGRjFOVVNSR1BOSWwzcHdvYlhTV21maFBfZklzQkdqRURFT1NydHo1dHZGdUlONnpRYWdZNmJPdTQ0cDJ2QThySGVMYnhYTTJUZkExMlRJMTVQN1F6Y1VqVGkxdk5vN1FVV1VGU0s4R0F0N1pRS3FaSUQ5ZWJQcUZjWHJtSl8?oc=5\">Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance</a> (Google News: bitcoin, −1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSTd6SlFZVHRTcmdVeG9WY1lheDFhNmlHU2Fubkd0bjVLdXlxM1JpT1hRMC1Kdy0yMXFYWjhtcjdlLXN3V0JJY2ctaGQ2Q0lGOVdHeDNxd1RsbDh0YWRwcnJfMFd3UWRmWFhmZ2haVEYwSEcxRlJ1NklpZFZkbi1WU3g5ampyam93VmMtQjZScDljUDZYaC1RWmE5NGh0akZ0OTZmUmJKUk82LWI5RGFNZm9ZeUhqbzUxTnlkX09BWnZIdGM?oc=5\">Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com</a> (Google News: bitcoin, −0,78, 3× zdroje)\n• sentiment BTC −0,32 (141 zpráv za 24 h)\n• trend: cena 43 748 $ pod 50h průměrem 44 222 $ (−1,07 %)\n• RSI 14: 52\n• ATR 14 h: 397,24 $ (0,91 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.\n⏳ Platí do 22:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 20×, úspěšnost 55 %, průměr +0,33R\n🥈 Druhý nejlepší: ETH short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
@@ -27097,16 +27097,16 @@
   "267": {
    "coin": "LTC",
    "direction": "long",
-   "quality": 64,
+   "quality": 62,
    "components": {
-    "shoda zpráv a trendu": 12.4,
+    "shoda zpráv a trendu": 10.6,
     "síla sentimentu": 23.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 8.2
    },
-   "why": "síla sentimentu 23, shoda zpráv a trendu 12",
+   "why": "síla sentimentu 23, shoda zpráv a trendu 11",
    "entry": 41.09,
    "sl": 40.30693831177501,
    "tp1": 42.26459253233749,
@@ -27122,12 +27122,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment LTC +0,39 (20 zpráv za 24 h)",
-    "trend: cena 41,09 $ nad 50h průměrem 41,00 $ (+0,23 %)",
-    "RSI 14: 54",
+    "trend: cena 41,02 $ nad 50h průměrem 41,00 $ (+0,06 %)",
+    "RSI 14: 53",
     "ATR 14 h: 0,5220 $ (1,27 %)",
-    "riziko trhu: 🟡 Střední (40/100)"
+    "riziko trhu: 🟡 Střední (41/100)"
    ],
-   "reason_short": "„Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Editio“; sentiment LTC +0,39 (20 zpráv za 24 h); trend: cena 41,09 $ nad 50h průměrem 41,00 $; RSI 14: 54",
+   "reason_short": "„Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Editio“; sentiment LTC +0,39 (20 zpráv za 24 h); trend: cena 41,02 $ nad 50h průměrem 41,00 $; RSI 14: 53",
    "news": [
     {
      "title": "Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Edition",
@@ -27146,7 +27146,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 40,31 $ nebo se hodinová svíčka uzavře pod 50h průměrem 41,00 $.",
    "ts": 1797451858,
-   "valid_until": 1797459058,
+   "valid_until": 1797459666,
    "paper": true,
    "trend_ok": true,
    "sma50": 40.997216,
@@ -27194,7 +27194,7 @@
     "notes": [],
     "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 472.06
+    "notional_after": 471.31
    },
    "id": "267",
    "status": "novy",
@@ -27202,7 +27202,7 @@
    "messages": [
     4291
    ],
-   "checked_ts": 1797451858,
+   "checked_ts": 1797452466,
    "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>64</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 23, shoda zpráv a trendu 12\n\nVstup: <b>41,09 $</b>\nStop-loss: <b>40,31 $</b> (1,5 × ATR)\nCíl 1: <b>42,26 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42,66 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 15/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 11,48845 LTC ≈ 472,06 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVN1aWtLNk1CTWxLMjJOV0diQjZHTFlFeGNaYTZGQWdncHBsLVBkc1M2Uk5yMWROMy1oQU9UQ01XQnkwTmNnZWlhLW1wUnFBVkQ1X3pkckxQNFFLbnQyZ1lHYkFNWHBhci1Wemx4TXBPakxlWDNGZlVxUTJIeGhFRmxiVXZVTnNzZDVrMkl1WmdCX0E1anFIWGUtWDhVUU0t?oc=5\">Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Edition</a> (Google News: litecoin, +0,93, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxONURYODR1MUg5Q1ZRU0otUzhjbzgwc2ZuYjlRQndpd0tsM0tFcDhsZEliVlNmclQwV1c3ZEV4dS1od2w0SGp6U1B3aG8zRTctQzBNOFJVWmNiNllwRnFtOHhIWExoMFA4Z1VUb0V2b3ZRcGZoTmJGM21NQjM3TGVrX0FyeDktRFZWaVdaWUFfQk1iTWdwbGxtYVE1ZkRyYUk4TFlBbGFra08wdFNQMkI3V2tmWWVSTXg3NWlYLVNhMjREamo1Nzc4aUtkTEdZVjlxTkRwbXlJSnMtZw?oc=5\">Litecoin Price Forecast: Bullish momentum builds as derivatives underpin rebound - www.tmgm.com</a> (Google News: litecoin, +0,93)\n• sentiment LTC +0,39 (20 zpráv za 24 h)\n• trend: cena 41,09 $ nad 50h průměrem 41,00 $ (+0,23 %)\n• RSI 14: 54\n• ATR 14 h: 0,5220 $ (1,27 %)\n• riziko trhu: 🟡 Střední (40/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 40,31 $ nebo se hodinová svíčka uzavře pod 50h průměrem 41,00 $.\n⏳ Platí do 23:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (LTC long): 6×, úspěšnost 50 %, průměr −0,19R\n🥈 Druhý nejlepší: ETH short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
