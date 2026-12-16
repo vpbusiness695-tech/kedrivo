@@ -1,102 +1,5 @@
 {
  "articles": {
-  "bdab04a559dd0246": {
-   "title": "Bitcoin security concerns rise as AI threats drive market shifts - Ticker News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmg5QmlLbUV2YmFGaVpUSU9TYUpoSTRYOGJMbTlkRm5LRWNRSXRKLVg2cGFhOTlxbE9nTW5ocDlHUUkyYzdUMnNQVFFjTTdlYmZ1eFdQMXFpLThSbXVwRE9lNlNuOUlnTmV2a2ZDMXVKSzkxYUttNEIxSmpTY3NWaTk4RFBxek0zV1ctSExTdTA?oc=5",
-   "summary": "Bitcoin security concerns rise as AI threats drive market shifts Ticker News",
-   "published": 1797288321,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797288653,
-   "id": "bdab04a559dd0246",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f630f05e37a1389f": {
-   "title": "Bitcoin, Ether and Solana fell as crypto liquid... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUQ4bzgyZ1h0WmRBZzdodmxUaHBUTWNLZE4yTVJSdzFrV2VlbGtYLUNqQ19YbGdjSlZPZmlSc2pVOS1fNjYyQmluclB5SUNHUnR3bFdLOHRpNHZvYlljUG0xOFM4XzZ0Qll2WWVuX3JDYlpsZUdZUXdsOTlQWEJ2Y283Q3ZPTHVZMEZGQVdCVQ?oc=5",
-   "summary": "Bitcoin, Ether and Solana fell as crypto liquid... Pluang",
-   "published": 1797288348,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797288653,
-   "id": "f630f05e37a1389f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "401d22af466b6ff3": {
-   "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ3NUQVBUUFBFaDdtM1lld3lILTd4MkFDdHNsNTBTektNYzVJWUFmRFJ0a3pvVzk5b0JDODlBTUxpbUVRNE1ZWEZreHRqZU9ncHFLT0xUUy11MHVrTE5QakI2em42eTVzXzhqaEsxRURQejlJdC13aWMyblJEWXFsbTU0azRhdk1JMFpETTJtQ3hBb3BwWkhqM0RoeGFUSnc5aWV4S1htQ3hDU2lpRENhUldueTY5V0ZCMHR0ejJYNUo2U1c2ZTI3bnBBdjUxdTFrenZ1TVhzRjJJc0hsbHhr?oc=5",
-   "summary": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers The Motley Fool",
-   "published": 1797288242,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797288653,
-   "id": "401d22af466b6ff3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2943810f207771bb": {
-   "title": "White House Holds Secret Hearing on Mortgage Fraud Claims Against Fed Gov. Lisa Cook - Realtor.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXZWWF9FaEVZYTZhSU9KWkNob0FJSjBQc0ozS1YxZTlDNTNkb2Fhb293c3h4MDBEMHgwekJ4Y0J1VTZtc0xDUlpIQ01FTDdOeEtTTUdEcmZDeDk2YldYR3BqbUt3TUFXTldtemZZSjdPV1Ezekx6RGx2cHN2TnRCVDFoQXZ3X2p0V3g0WllIVG9zVjlOelE?oc=5",
-   "summary": "White House Holds Secret Hearing on Mortgage Fraud Claims Against Fed Gov. Lisa Cook Realtor.com",
-   "published": 1797288224,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797288653,
-   "id": "2943810f207771bb",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c325be723374ba86": {
-   "title": "Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings",
-   "link": "https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/",
-   "summary": "The streamer said a person he described as a relative of an alleged Bitcoin coder asked him to withhold his proposed identification. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797288614,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797289293,
-   "id": "c325be723374ba86",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f37995bbd5036278": {
    "title": "Oracle Says OpenAI’s Texas Stargate Campus Is Complete",
    "link": "https://thedefiant.io/frontier/infrastructure/oracle-says-openai-s-texas-stargate-campus-is-complete",
@@ -113,29 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "732eb8e8d9386048": {
-   "title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400",
-   "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
-   "summary": "Ether fell 5.6% in 24 hours on Coinbase, outpacing bitcoin’s 4.4% drop. Both stayed above their Dec. 5 lows.",
-   "published": 1797288660,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797289293,
-   "id": "732eb8e8d9386048",
-   "score": -0.537,
-   "words": [
-    "drop",
-    "falls"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "bfca53b48c8b173d": {
    "title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400 - The Defiant",
@@ -176,23 +56,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "147099bc23423b2c": {
-   "title": "Why the UK Parliament stablecoin inquiry is good news for founders and the economy - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlVmQ1d4RUdjZzZET09tM1Fpa2g3TS11ZENxcGh5Y1dFT2JrMVg5RkZqZkoydXUtcXdCNFU3c1VfV1pGcjZ2UkFEeEJ0SDQ5ZnhvOGk1SEtNc1NqZnFiVjZwT0U4OXRZSkNkanFOaS04X3RFc29lQ0JZY3BvWE93YzVybE5iSXVTRER4YkRZazVZSV9nTHoyd3lZME92bXRFSmt3VXRyVkdIejc1U2Fr?oc=5",
-   "summary": "Why the UK Parliament stablecoin inquiry is good news for founders and the economy Startup Fortune",
-   "published": 1797288466,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797289293,
-   "id": "147099bc23423b2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -276,26 +139,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc774bb7925f330d": {
-   "title": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWU04LURZODJrSlR4Q21taUlMczNlcjV1MXJsS2pEMEt2TmszbnNadFhWZW9SaTN0VU0tSGZEd2pVOFk3czVYMWdyTUNlaE53ZG52V2xaYlVoTmVyNF9wTWZOcUZhQ2pOQnllYTcxemNBbnpfTDYxZ3k3ZWFRUWd0VGwxRkhtYXBmaXA3MjhoT0xOdHE1UkE?oc=5",
-   "summary": "Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails Nasdaq",
-   "published": 1797288120,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797289871,
-   "id": "bc774bb7925f330d",
-   "score": -0.874,
-   "words": [
-    "risk-off",
-    "slides"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -16548,23 +16391,6 @@
    "kind": "regulace",
    "first_seen": 1797345090,
    "id": "5410f34163f8a542",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3b3eb6cb4c8cacd": {
-   "title": "Catcher Predict：“Counter-Strike：M80 对阵 Eternal Fire (BO3) - PGL Major 新加坡第一阶段” “地图 2 胜者” 胜率暴跌 41% - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuWjhYQW80NWwwN3ZpTy1GdHRzdzZ3M2duSU5KN0drdlJNbkRjOHM4bFJVd0c2OHF5VUNqQTFWOUFRV01JYXVmSjhJM2NlUUpnamJucV9mQ1Q?oc=5",
-   "summary": "Catcher Predict：“Counter-Strike：M80 对阵 Eternal Fire (BO3) - PGL Major 新加坡第一阶段” “地图 2 胜者” 胜率暴跌 41% CryptoRank",
-   "published": 1797288508,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797345090,
-   "id": "c3b3eb6cb4c8cacd",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -52889,7 +52715,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "14b9d6fbc4531ee9": {
    "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid - Trefis",
@@ -55070,7 +54896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ad971bfb4a8920a5": {
    "title": "1 SOLANON to USDT - Solana Wrapped Anoncoin to Tether Live Exchange Rate - Bleap",
@@ -56549,7 +56375,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8f36033825861e4e": {
    "title": "1 GPROB to SOL - GoPro (bStocks Tokenized Stock) to Solana Live Exchange Rate - Bleap",
@@ -57106,7 +56932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bbf72f56fa967f55": {
    "title": "1 SOL to SKY - Solana to Sky Live Exchange Rate - Bleap",
@@ -60301,7 +60127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6d324e34265146ff": {
    "title": "XRP price at Dec 16, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -65562,6 +65388,158 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "2430f35823efc98f": {
+   "title": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEhIQ3F6eXUwVnM1RGJkeW1QOFpsZzlTd2ZRbUdRNGdDeTNXZE52cjVtVzh6R05keGNvdDA2LVZNUUx5Y1NZQWNwenVBTU5IS25yZ3Rla25TVGtpSmhfWmdHenlXVk9hNG1mWnluWFVfNzUtblBNdk5VX0NrVWhUeldtMG8tRXZvUjJHUmtDQW5YaXdNbDMxcF9rM250WHM2dm8tWDg4TE9admpBT3RCcVdlcU5feFliNndFWTNIbjVMQWFXMllXd29Canl4Vk1iLU9ucHkyb1VMckctUHBFbllYRzJacjlxRml0bEJYQWdCLXgyVmlRR0JlSTJGYVBFZmc?oc=5",
+   "summary": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions The Motley Fool",
+   "published": 1797459066,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797461465,
+   "id": "2430f35823efc98f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "875f6fd3503cf078": {
+   "title": "Bitcoin Could Bottom Before the Economy — Strive's Matt Cole - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUtJRnQybWpiZXNDZUFOZUFLZXBNRXZkbWZiUXdUWmFMUGJPdHVjSGVNR0d0LThZWjRTSWYyeUFpUUNTVXJ4YXFLMUtrZTEwUk1naldkLTA1VTZmZmRKR184NmkyR29FaFZiMmpCNlBQVHAwdDRqZmFyRkNGaXQyVmpiSll2ZE1sSmc?oc=5",
+   "summary": "Bitcoin Could Bottom Before the Economy — Strive's Matt Cole CoinMarketCap",
+   "published": 1797460200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797461465,
+   "id": "875f6fd3503cf078",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41e977dc88982b6b": {
+   "title": "1 SOL to YUI - Solana to Yui Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04MGR1YndUYVJMT3lMeTRzWlZISEtjRXVhcV9JRklzTnlrcHFRMmI3ZDQwM2E0bXBiM2Myck5tQU1yOXRadnNEdnNIWmVHcnN5b1Z2R2J5SlY0M0lyY3hR?oc=5",
+   "summary": "1 SOL to YUI - Solana to Yui Live Exchange Rate Bleap",
+   "published": 1797425117,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797461465,
+   "id": "41e977dc88982b6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "cbf51d08d6e04217": {
+   "title": "Bitcoin Fell Harder Than 9 Major Altcoins This Time: How Quantum Fears Split the Market - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmltWkJKVXFWTnNmQ0FpQ2s3NzhDX3JPcmlqYnphNmVsX3Zaa1JwRzlNTS1JNWZtbFdVLXZ5VWRod29YY3lCRk56bF9mMXF5TzhoRC1IQS01d3Y1Z05rbUhJMmRkZWJ0SVE5cWJiX0ZJMGhVQ1l5Y2xXVHJVX2hoUjZMVUlPM080aW90WGpUZ1pLeWpFNGR5Um1yYnFGSXVBajl3dzVmUjcxLU10VHNOZkNxZ3VXWHlHWTRtTVUzUF81bnc?oc=5",
+   "summary": "Bitcoin Fell Harder Than 9 Major Altcoins This Time: How Quantum Fears Split the Market Koin Bülteni",
+   "published": 1797447944,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797461465,
+   "id": "cbf51d08d6e04217",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e967f8bef5465760": {
+   "title": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RDJlNUN0blpBTXFjT2dTTC1xWWhoamhRWEx2Z2RpNjVsYjFKdHg5cGMxUy1xN242NjlKSHlBUUIwcHhNQ3Y1T1VqbGxza1VMQm4xLWJxTWVQNDVNenc?oc=5",
+   "summary": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) Bybit",
+   "published": 1797379200,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797461465,
+   "id": "e967f8bef5465760",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5a0c4a70f871ddfd": {
+   "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "summary": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop Forbes",
+   "published": 1797429180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797461465,
+   "id": "5a0c4a70f871ddfd",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1c135e8cb7bcb07": {
+   "title": "Trading Day: Stocks bounce back, dollar surges - The Mighty 790 KFGO",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Kd25KUzU5R01YQ0pmRUt4UUF3MHFCdzBVc2RSRlBISnBDNFpCTkppR0NGb1FYMjIyRC1pN0VuNnlaY0Vidk1Nd1VXZ1dBbjBuT0ZORGd2SkVhMUFaUGpfRFhPWEJfQm9LT0lIU2VuUXRJMXRkUWdpbGwzQlhoQQ?oc=5",
+   "summary": "Trading Day: Stocks bounce back, dollar surges The Mighty 790 KFGO",
+   "published": 1797460191,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797461465,
+   "id": "c1c135e8cb7bcb07",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cad90b05ddd0b8ef": {
+   "title": "U.S. Treasury Secretary Criticizes Fed for \"Looking Too Much in the Rearview Mirror,\" Says Excessive Rate Hikes Contributed to Stock Selloff - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qZG1McFNUMlBpaEkzdGZQekwzTEFJUXB2MEZzMWp6NmhKTnlnSkZTYVhNSTd1dF9GLW9BODhzMWlXUVZtYlJSQVlSZVFuaTVGN1h3dmNYWHpvQTJ0ZVl5WW1xU291Mnd0TmVpQjJjZTFSLXJuM0E?oc=5",
+   "summary": "U.S. Treasury Secretary Criticizes Fed for \"Looking Too Much in the Rearview Mirror,\" Says Excessive Rate Hikes Contributed to Stock Selloff BigGo Finance",
+   "published": 1797459900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797461465,
+   "id": "cad90b05ddd0b8ef",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
