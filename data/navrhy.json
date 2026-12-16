@@ -26056,14 +26056,18 @@
     "notional_after": 632.45
    },
    "id": "257",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     4217
    ],
    "checked_ts": 1797432071,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>0,0436 $</b>\nStop-loss: <b>0,0441 $</b> (1,5 × ATR)\nCíl 1: <b>0,0427 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0425 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 40/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 31 495,40387 DOGE ≈ 1 372,09 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOV0h6UVhuYmJNUVh2OE5SOHh6a0s5TmZDNXMyT3UwUmRuN2xUQTh2bGNicGlGbFpUUU9yNWVISXlpcmU4QzNERHA4UGZuNmkwN3l6ejM5SlFTUzFWal8wcFItSkpFWjUxcmV2d3V3M2lxWFE4eFZSaElEbFphU004bG1pa0hJb0xNZEVFVmdRQWZDNEhEVkJZYlNoSHdiVnc?oc=5\">Dogecoin (DOGE) Price Prediction: $0.04 tests support as bearish structure meets oversold signals - blockchain.news</a> (Google News: dogecoin, −0,72, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3dqZGttWHZlQmlyTlp0Vlhuc09VdW5JckRneTM2YTQtWFc0aTFpanc4TG16ZFhtcjBCVVJ5OGFKSEdIbV9ZLWpZNVFrR0hGTjZQMENVcFNwajRRQzZucm9VM0RPTjNOS0VZeV9Ja0FycExHaHEzLTR5eU1UTlBINzlnUjlTS1MyR1prTFZYTTNZaFJ5YzcxSXVyWTBzd1BNc01LcXRqYV91ZmNVTk5iTG04UC1UcjM2OUlnNDJBWHNTemNuUHfSAcsBQVVfeXFMTVEyUXo0bXktMXBMZEVuS0pOOFVwMWU5WXZwMGV1cS15T19jR3FsT1VVU0pnZW9vV1BxaloyTXMwZkt5UU5HMjZFR252d1hQWWswNDlxcWlpaTdjRVl6OUZoUVEyV0tXeU1xZHhVcTJaVlVHUVBOMTIxQWgwdzdDUWN3MmhpVlNqdWllU1pkand5aVFNQ3BlcnhqWk9veXR0N21iZ0FsYmYwMnNlWTFpQU1PRVVycVJ5SXkxQWs0MEpZVjVZaFN2LUo3elU?oc=5\">Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This Another Market Crash? - U.Toda</a> (Google News: dogecoin, −0,93)\n• sentiment DOGE +0,08 (13 zpráv za 24 h)\n• trend: cena 0,0436 $ pod 50h průměrem 0,0445 $ (−2,11 %)\n• RSI 14: 39\n• ATR 14 h: 0,0004 $ (0,84 %)\n• riziko trhu: 🟡 Střední (37/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0441 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0445 $.\n⏳ Platí do 17:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 54×, úspěšnost 44 %, průměr +0,06R\n🥈 Druhý nejlepší: SOL short se skóre 82\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797431483
+   "updated_ts": 1797431483,
+   "invalid_reason": "RSI 30 je přeprodané",
+   "closed_ts": 1797433872,
+   "tracked": true,
+   "trade_id": 250
   },
   "258": {
    "coin": "LTC",
@@ -26284,10 +26288,14 @@
     "notional_after": 1377.22
    },
    "id": "259",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797433303
+   "checked_ts": 1797433303,
+   "invalid_reason": "RSI 28 je přeprodané",
+   "closed_ts": 1797433872,
+   "tracked": true,
+   "trade_id": 251
   }
  }
 }

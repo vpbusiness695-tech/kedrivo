@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 138,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 41.31,
-   "sl": 40.42947315769973,
-   "sl_initial": 40.42947315769973,
-   "tp1": 42.63079026345041,
-   "tp2": 43.07105368460054,
-   "tp": 43.07105368460054,
-   "qty": 22.020284398685146,
-   "qty_open": 22.020284398685146,
-   "risk_usd": 20.65,
-   "notional": 909.66,
-   "entry_ts": 1797421259,
-   "checked": 1797433303,
-   "reason": "„Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Editio“; sentiment LTC +0,60 (13 zpráv za 24 h); trend: cena 41,31 $ nad 50h průměrem 40,44 $; RSI 14: 49",
-   "quality": 88,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -14.95,
-   "last_price": 40.66,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Edition",
-   "fees": 0.454829,
-   "slippage": 0.181932,
-   "funding": 0.0,
-   "funding_ts": 1797421259,
-   "trailing": true,
-   "atr": 0.5870178948668455,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 20.65,
-   "orig": "papir:78"
-  },
-  {
    "id": 139,
    "coin": "BTC",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 20.65,
    "notional": 1340.7,
    "entry_ts": 1797421259,
-   "checked": 1797433303,
+   "checked": 1797433872,
    "reason": "„Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warn“; sentiment BTC −0,28 (136 zpráv za 24 h); trend: cena 43 951 $ pod 50h průměrem 44 879 $; RSI 14: 38",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 16.29,
-   "last_price": 43386.1,
+   "unrealized": 20.27,
+   "last_price": 43255.7,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -130,15 +73,15 @@
    "risk_usd": 10.32,
    "notional": 636.56,
    "entry_ts": 1797421259,
-   "checked": 1797433303,
+   "checked": 1797433872,
    "reason": "„Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This “; sentiment DOGE +0,02 (14 zpráv za 24 h); trend: cena 0,0437 $ pod 50h průměrem 0,0446 $; RSI 14: 38",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 7.95,
-   "last_price": 0.04313,
+   "unrealized": 9.41,
+   "last_price": 0.04303,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -8660,6 +8603,69 @@
    "gross_pnl": -18.7,
    "pnl": -20.69,
    "r": -1.0
+  },
+  {
+   "id": 138,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 41.31,
+   "sl": 40.42947315769973,
+   "sl_initial": 40.42947315769973,
+   "tp1": 42.63079026345041,
+   "tp2": 43.07105368460054,
+   "tp": 43.07105368460054,
+   "qty": 22.020284398685146,
+   "qty_open": 0.0,
+   "risk_usd": 20.65,
+   "notional": 909.66,
+   "entry_ts": 1797421259,
+   "checked": 1797433303,
+   "reason": "„Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Editio“; sentiment LTC +0,60 (13 zpráv za 24 h); trend: cena 41,31 $ nad 50h průměrem 40,44 $; RSI 14: 49",
+   "quality": 88,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 40.66,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Prediction: LTC Rebounds 23% Weekly as Futures Inflows Return - Coin Edition",
+   "fees": 0.899963,
+   "slippage": 0.359986,
+   "funding": 0.0,
+   "funding_ts": 1797421259,
+   "trailing": true,
+   "atr": 0.5870178948668455,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.65,
+   "orig": "papir:78",
+   "exit": 40.42947315769973,
+   "exit_ts": 1797433680,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -19.39,
+   "pnl": -20.65,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -10057,14 +10063,14 @@
   ],
   [
    1797431483,
-   2074.65
+   2074.39
   ]
  ],
  "next_id": 141,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797433303,
-  2074.65
+  1797433872,
+  2074.39
  ]
 }
