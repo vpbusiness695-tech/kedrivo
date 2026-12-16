@@ -73,8 +73,8 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1797404494,
-   "until": 1797411694,
+   "since": 1797415295,
+   "until": 1797422495,
    "status": null,
    "trades": []
   },
@@ -103,8 +103,10 @@
    "direction": "long",
    "since": 1797407470,
    "until": 1797414670,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
