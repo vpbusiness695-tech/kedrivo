@@ -16,15 +16,15 @@
    "risk_usd": 10.32,
    "notional": 636.56,
    "entry_ts": 1797421259,
-   "checked": 1797440501,
+   "checked": 1797441060,
    "reason": "„Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This “; sentiment DOGE +0,02 (14 zpráv za 24 h); trend: cena 0,0437 $ pod 50h průměrem 0,0446 $; RSI 14: 38",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.07,
-   "unrealized": 11.19,
-   "last_price": 0.04305,
+   "unrealized": 11.26,
+   "last_price": 0.04304,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -57,6 +57,62 @@
    },
    "base_risk_usd": 10.32,
    "tp1_ts": 1797434820
+  },
+  {
+   "id": 81,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.723323,
+   "sl": 0.730622087052986,
+   "sl_initial": 0.730622087052986,
+   "tp1": 0.7123743694205211,
+   "tp2": 0.7087248258940281,
+   "tp": 0.7087248258940281,
+   "qty": 1247.630019696301,
+   "qty_open": 1247.630019696301,
+   "risk_usd": 10.38,
+   "notional": 902.44,
+   "entry_ts": 1797441060,
+   "checked": 1797441060,
+   "reason": "„Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com“; sentiment XRP −0,22 (19 zpráv za 24 h); trend: cena 0,7233 $ pod 50h průměrem 0,7410 $; RSI 14: 31",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.63,
+   "last_price": 0.723323,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com",
+   "fees": 0.45122,
+   "slippage": 0.180488,
+   "funding": 0.0,
+   "funding_ts": 1797441060,
+   "trailing": false,
+   "atr": 0.004866058035323973,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.38
   }
  ],
  "closed": [
@@ -6328,14 +6384,14 @@
   ],
   [
    1797439266,
-   2086.46
+   2085.9
   ]
  ],
- "next_id": 81,
+ "next_id": 82,
  "streak_reset": 1797334320,
  "pause_until": 1797420720,
  "equity_last": [
-  1797440501,
-  2086.46
+  1797441060,
+  2085.9
  ]
 }

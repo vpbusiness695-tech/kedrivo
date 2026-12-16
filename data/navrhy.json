@@ -1,5 +1,5 @@
 {
- "next_id": 260,
+ "next_id": 261,
  "items": {
   "30": {
    "coin": "ADA",
@@ -26296,6 +26296,117 @@
    "closed_ts": 1797433872,
    "tracked": true,
    "trade_id": 251
+  },
+  "260": {
+   "coin": "XRP",
+   "direction": "short",
+   "quality": 75,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 22.8,
+    "RSI": 2.6,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 23",
+   "entry": 0.723323,
+   "sl": 0.730622087052986,
+   "tp1": 0.7123743694205211,
+   "tp2": 0.7087248258940281,
+   "tp": 0.7087248258940281,
+   "sl_dist": 0.00729908705298596,
+   "qty": 2320.7708707944653,
+   "notional": 1678.6669485756652,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment XRP −0,22 (19 zpráv za 24 h)",
+    "trend: cena 0,7233 $ pod 50h průměrem 0,7410 $ (−2,38 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 0,0049 $ (0,67 %)",
+    "riziko trhu: 🟡 Střední (38/100)"
+   ],
+   "reason_short": "„Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com“; sentiment XRP −0,22 (19 zpráv za 24 h); trend: cena 0,7233 $ pod 50h průměrem 0,7410 $; RSI 14: 31",
+   "news": [
+    {
+     "title": "Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUXBlREY0dEp0U1lYQ2t1WGlUcVJOd3BBZmtMTzFNYU1wcS02bnY2emp0T0lXaTNvUUV6ek5Sek1mZWpQQ0wtYldNTVBaMURoRldKY3VackdOVV81eUFIR2h2djRULXZTd085YnNpU0NrSi1zYzN0cThFbnczMnpSVG1MZURfRVdVMkpsZlU1SHdmaE1hcXdPS2JiV1lSNjg2M29CbjB5UWdELTBydU9FVVp2MzExTV9uYkhTb3Fpa1FXbWl4cTJKTmpPMllXckRPSkE?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.947,
+     "count": 3
+    },
+    {
+     "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low - CryptoRank",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHI4S0JHX2FMMldZUEdWd2lPVjJVM0tJdnpPaEwyc2JaMmNfcVhobDdBOVhCN1NLajJpd1RtSk43ck9PUkotT1FVbVVQc2VkbHFRTk9xQUc0UzhjUmE4YmVBQ1d5RmxHSE0tY2FjSDlDT25SaW11blQzV3YtU2Vxam0yZw?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.929,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,7306 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7410 $.",
+   "ts": 1797441060,
+   "valid_until": 1797448260,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.74096366,
+   "rsi": 31.28239959898282,
+   "signal_type": "zpravy",
+   "atr": 0.004866058035323973,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 40,
+    "winrate": 40.0,
+    "winrate_low": 28.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 40/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1678.67
+   },
+   "id": "260",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    4252
+   ],
+   "checked_ts": 1797441060,
+   "text": "🎯 <b>Nový návrh: XRP SHORT 📉</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 23\n\nVstup: <b>0,7233 $</b>\nStop-loss: <b>0,7306 $</b> (1,5 × ATR)\nCíl 1: <b>0,7124 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7087 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 40/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 2 320,77087 XRP ≈ 1 678,67 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUXBlREY0dEp0U1lYQ2t1WGlUcVJOd3BBZmtMTzFNYU1wcS02bnY2emp0T0lXaTNvUUV6ek5Sek1mZWpQQ0wtYldNTVBaMURoRldKY3VackdOVV81eUFIR2h2djRULXZTd085YnNpU0NrSi1zYzN0cThFbnczMnpSVG1MZURfRVdVMkpsZlU1SHdmaE1hcXdPS2JiV1lSNjg2M29CbjB5UWdELTBydU9FVVp2MzExTV9uYkhTb3Fpa1FXbWl4cTJKTmpPMllXckRPSkE?oc=5\">Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com</a> (Google News: XRP, −0,95, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHI4S0JHX2FMMldZUEdWd2lPVjJVM0tJdnpPaEwyc2JaMmNfcVhobDdBOVhCN1NLajJpd1RtSk43ck9PUkotT1FVbVVQc2VkbHFRTk9xQUc0UzhjUmE4YmVBQ1d5RmxHSE0tY2FjSDlDT25SaW11blQzV3YtU2Vxam0yZw?oc=5\">XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low - CryptoRank</a> (Google News: XRP, −0,93)\n• sentiment XRP −0,22 (19 zpráv za 24 h)\n• trend: cena 0,7233 $ pod 50h průměrem 0,7410 $ (−2,38 %)\n• RSI 14: 31\n• ATR 14 h: 0,0049 $ (0,67 %)\n• riziko trhu: 🟡 Střední (38/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,7306 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,7410 $.\n⏳ Platí do 20:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP short): 8×, úspěšnost 62 %, průměr +0,54R\n🥈 Druhý nejlepší: DOGE short se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
