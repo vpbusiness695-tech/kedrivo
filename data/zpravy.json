@@ -1,125 +1,5 @@
 {
  "articles": {
-  "98020a3b966dc48d": {
-   "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONlg3RGNMT19wQVRjaHZrSk1paThXcFljdUIwRl9KRnNLRVF2OElRbDFsT0xKTlNZWDRzUFJDWWxtQ2RWNEY4YnJMVHlwVktjbXhxS0I5blpzRkFFTGtYT3Q3eFY3QllZZUZkV0dLbHh2LWNTSWZ6VndVWk50VEJEQTBTeXNnQTlITE5B0gGLAUFVX3lxTE42WDdEY0xPX3BBVGNodmtKTWlpOFdwWWN1QjBGX0pGc0tFUXY4SVFsMWxPTEpOU1lYNHNQUkNZbG1DZFY0RjhickxUeXBWS2NteHFLQjluWnNGQUVMa1hPdDd4VjdCWVllRmRXR0tseHYtY1NJZnpWd1VaTnRUQkRBMFN5c2dBOUhMTkE?oc=5",
-   "summary": "Bitcoin, Ethereum And XRP Price Prediction This Week Coinpedia",
-   "published": 1797237316,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797237663,
-   "id": "98020a3b966dc48d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "181b2227fbc260c8": {
-   "title": "A $185M Bitcoin Whale Just Woke Up After 6 Years, but Hasn't Sold Yet - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVVaUVN4VTlkcHFUZ0FKY3I5SFdDWFMtckpaZmlBRldPOWsyWDZVcXRZRE5DV3JrMVJDWmpsZFcwZlV1Ql9uUmE5OGFoVXJvaUNXZkpHckJpOUlZU2RySlNqMk9hNzRGTjU1bmFCWEo5UkU2c3RLOVJoaGZaUjh0SmxsanUxOE41UENhN0pVTldreEdW?oc=5",
-   "summary": "A $185M Bitcoin Whale Just Woke Up After 6 Years, but Hasn't Sold Yet Bitcoin News",
-   "published": 1797237145,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797237663,
-   "id": "181b2227fbc260c8",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0717f97458f47bf": {
-   "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkxYTmdwRFRIZXlrQ2RiTXc4YkRfS2pRcjJnUEhkWG9CSmxiUkd3aFk0UDI5bjlrMHpURlNuUnBISmFWOWx4NWlDZ29RTi12MHUwT3RBYkdTX3pIVHE5cTVGOXpKRXp0MHFEMmhXQUNodE1CaDBpb3laeF9WdUFFYUcwaw?oc=5",
-   "summary": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. Nasdaq",
-   "published": 1797237240,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797238258,
-   "id": "d0717f97458f47bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "7a81a230e910fb27": {
-   "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUt3T3dnOWZaTGMyMS1VWDdCQWN5enhUeHZPaEZtU29mbGd1NFkzTlZRQVU1ZkNZOHR2M2o5LU5ISjJwakkyRG8wX0Fib0plby1fVUJqWDFEVm0tUkVVRlJEZDRLUEhKaHE4X0UzNXFTamFGWkY1NWNGTXJENGlUWERQU0RLa0RfREs4ZUw4QkFIQQ?oc=5",
-   "summary": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. Yahoo Finance",
-   "published": 1797237242,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797238258,
-   "id": "7a81a230e910fb27",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "5cfcd1cdc8c517e8": {
-   "title": "Bitcoin market cap — Digital Gold Slumps Behind Walmart to 19th Globally - The Korea Daily",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MRk5yeGdndTBxYjFRUXhYY3NVNTJPSEw3MkdHb3BFclFkbmZfbWNtaUxzbG5xT0gwTHhyU08zQ1RmN2Fmbmt4MFpHZkJDNjRvQUR5a194T0RfT0g2Z1pQTE1pdzNtQklGdGtmbGd3?oc=5",
-   "summary": "Bitcoin market cap — Digital Gold Slumps Behind Walmart to 19th Globally The Korea Daily",
-   "published": 1797237624,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797238258,
-   "id": "5cfcd1cdc8c517e8",
-   "score": -0.782,
-   "words": [
-    "slumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9735e49f894224a3": {
-   "title": "CryptoQuant data shows Bitcoin spot buyers stepping in near $43K - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObEJMOWdUNkZUd0xrVXJycVNnUlYyNWxQaTFWMTJRU1JKOW1nNEhxZG5RMFJ4TFZpQVhNLWVMNnZJVUhlczJTbVo5R2Roc0hDd1JEM0dmT3BYVjQyMWlEd2YxSmt5elVoNllwa3VwYjNtU3N6STBfc3dnZFNZVG10N2wzWFA5eS1NX0hkeTJ3UUEwbkFGRGZCakZoenRlSnlqVWNTRWs4ZEZUNlJTOXI5TklwU1NlUE5NR0JkZkF4d1l1NWtrNjZJ?oc=5",
-   "summary": "CryptoQuant data shows Bitcoin spot buyers stepping in near $43K TradingView",
-   "published": 1797237081,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797238258,
-   "id": "9735e49f894224a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "5de0d11ca7e37ce0": {
    "title": "French Bitcoin treasury firm Capital B keeps buying as paper losses exceed 50% - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rQkVydWFUblJ5Vkw2WGZpRDdIc1VsSWVocVpfTl92RkRzcXNTWXYtcjJPU3g2R0t4b09RSFB6ZmZWMkNDbTVRNmNnVkJyQ0FwbjhwOW9UU2Z1MGsxS0hVS21fVkdRZjZuUVBWc3NBR3d2N2pKOUE3VzhTcmZqQVU?oc=5",
@@ -162,28 +42,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e3e94850be70b69d": {
-   "title": "Cardano eyes recovery as whales accumulate 280 million ADA tokens - CoinJournal",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjNnRFh5b21iaU1pdW5qNGF1WmNxOWEwb3U1dERqamxBaDg2d3VlaXdObmhqcVgwU1pMRGVwcVRSVGdiZWVDVF85M1djS3RTb3ZEWlBEOEEwWTJLZ3NEeE5faGpDMGd6MUJoNGtPeEN2ZWc0Q3o1djJVOW5XOFRQSDhhTjZ4MkdtYk5ESHNBUnphQ0dvS3dYZGpwTQ?oc=5",
-   "summary": "Cardano eyes recovery as whales accumulate 280 million ADA tokens CoinJournal",
-   "published": 1797237175,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797238258,
-   "id": "e3e94850be70b69d",
-   "score": 0.834,
-   "words": [
-    "accumulate",
-    "recovery"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3b75ac8a04b5fc74": {
    "title": "Binance: Our Australian Digital Economy Continues To Thrive - SMBtech",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaVVESnlpZ2hra1RHSjJLRncyWUNfWmJRSTN1QzFNNHBXeWpXdU5mTDZYSWdQN3gxT25odTgyWUZOWlRPWmpULU9JQ2x0NUt1c0RCU2V1bmwwLWdtZUg3SXBsQkNNNWxDX3hNWThqQk5faDRBOUNINlN0Rzl0VUpzbEpkSWNnUzZEbU43bElCbEgwTlU?oc=5",
@@ -193,23 +51,6 @@
    "kind": "regulace",
    "first_seen": 1797238258,
    "id": "3b75ac8a04b5fc74",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "47aa165bd3ac124f": {
-   "title": "5 Cheap Tech Stocks to Buy Before the New Year - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUM2Y2THh2a0FhT0dtWmRFa2pwZmoxbnRGUHY4MTE4ZEU4YklERENkYTNQMWt6SEE5SURQSmJtX1EzWkQ3YkZON3ZEbkxnRDVDRFYxN291aHhDY2NfM3ZmODhYSlNURmtyMFpiMmFLaWpqUQ?oc=5",
-   "summary": "5 Cheap Tech Stocks to Buy Before the New Year Nasdaq",
-   "published": 1797237240,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797238258,
-   "id": "47aa165bd3ac124f",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -366,25 +207,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5caf59fa780f74c3": {
-   "title": "‘Bitcoin Needs Allies In Congress’: Lummis Says Lawmakers Still Confuse Bitcoin With Other Cryptocurrencies - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPaG51UTg2WWtEZWNscmpvenNYUW9uQVk0blQ4NzNZdFJFeWhVRXpjamwyQV9sVDNoaXdTbGFVemplMHVGTmxOb1RRZHdhTlE3Z3lzS1l0b3U1TWY2ZkdPbGJvbjV6ZmZjcC1lc21pdncycTBicEJiY0UwbjBaRVlJaGFzVTVaR0h2bXM3ZFZGSTlBeGZkQ2VkZlJIOVN2UlNDQzZQX1VoZHNIdjVha1VubjhNUmJPbEZKY3lsblhjMW16ZEhQdnlkRGh4SnNoTlUwcFNvcHMzM0lMbENjNlRnSkhBaEktRlB5cjhhTGF6SXMtT3c4X2tfRHFvTGJ4Z1VSSE81Um9QNA?oc=5",
-   "summary": "‘Bitcoin Needs Allies In Congress’: Lummis Says Lawmakers Still Confuse Bitcoin With Other Cryptocurrencies Stocktwits",
-   "published": 1797237101,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797239461,
-   "id": "5caf59fa780f74c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ab916d5c252b017e": {
    "title": "Bitcoin's Green Candle Is a Mirage: Volume Collapse and Quantum Migration Tell the Real Story - Blockhead",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGxRWFc0ZkZJeGJUV0lWX2pCQ21IeWdHYzltcVZvNzBOREpZbE94Y1hqdnRINWtEUjREZjVkbVhBNmROcjk1WEhvMXQ5TkdBV3NLakJ0MXg3ZTF0RnhBTk5sVkcwZk5jM1BEaF96MWZOc2tlRno0Q3RGeDA1MmFGN1VDdHV2bkdaSUg0cUtaeGdkRnVFZTk4QUw1US1CcHlPSk0zRFFhMUoybE9CQ19hRmtJaUxTakNYY0syZTdfamh6QQ?oc=5",
@@ -404,25 +226,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "84befc6fd93a9714": {
-   "title": "Early Solana Investor Kyle Samani Linked to $74.5 Million in SOL Transfers - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQl9ZYlZIdDd3aFVrT1VZcXJTSnVxV3dyR1hweV9HVEtoUFBUcXUxenpsN3N5WlhrY3pPYmsxNmRGd2ZDQkZmSk1yVGFzcXpObnp6OG01N3licTJrc3FqZDNQSjMwc1hLOVFVZno2Y2t2bGhqUHNockpmQ1VOQXNDYjJDZw?oc=5",
-   "summary": "Early Solana Investor Kyle Samani Linked to $74.5 Million in SOL Transfers Kriptofoni",
-   "published": 1797237300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797239461,
-   "id": "84befc6fd93a9714",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "b2e6fddd8986b901": {
@@ -825,25 +628,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ed6a9d58ce3dc5ee": {
-   "title": "CryptoQuant data shows Bitcoin spot buyers stepping in near $43K - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5UHJYQXA4MU84V2tnQjFwZVlBSXhSQU9Ca3FhcjBzdFMzbDdYTmpGZWRseFdFWkkzSWhpMXc1eG10R185OUtiZ3F6bEZoNngza3JhSndVS2xXUmV1aWlEaXZvbTlMV2kxUzlvNFJ1dTNDLXVrZHNjVA?oc=5",
-   "summary": "CryptoQuant data shows Bitcoin spot buyers stepping in near $43K Crypto Briefing",
-   "published": 1797237081,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797241868,
-   "id": "ed6a9d58ce3dc5ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "ed03eb792b792a5d": {
    "title": "Why Ethereum price could plunge another 15% as selling risks mount - Invezz",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmktd3R4NUJWc3VNeTY3bGE3QVpDWkhOLXlydTVGMlM1M3dqX01NcEdOdmNZdHozTTJKTFhEVlI4V2laS1FaR2Vwd2lFTkVSWF9XZDN0M2xuZWtfUTdvU3RLbElBUVM5SXBRc01pY3lFdl9YMEZMcXZhME55d09od0RWRVU0WVpObEhjb2lYYmtJVXZQcGs1LVZhS3ZSYU1FbWNn?oc=5",
@@ -1126,25 +910,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "c33ae8ff45ecba06": {
-   "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUR4ck9RV29YRzA4VTZsQUlyVEdxU0w0LW5ydzVOM01lcVBqeWswQ3NNZkdORXBfNEJKZkpRRjdwUWpuMnBybXhZRVRPeGhaV0p5aGZIUlV5MVMyR0Nrc1Y0S1hEZFE5Z3plMzhLTUI3eWhOOFdRN3NRYVV0TFZlZUVzeVlMbllWRm96Ni1YUXRpOWx1RF9OalE3TlpoQ1E?oc=5",
-   "summary": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? Yahoo Finance",
-   "published": 1797237367,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797242493,
-   "id": "c33ae8ff45ecba06",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "8ff4a32c8ad94853": {
    "title": "Why Sell Nvidia Chips to “Highly Questionable Kazakh” Banks if Demand Is Insatiable? Jim Chanos Asks - TIKR.com",
@@ -1776,25 +1541,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "2a33bdb2cede1264": {
-   "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMEwxVTZFbTdaUkhpd2lUZEZvcXBWSFFfQ3paVEF5VHBHcmhyMnNaXzhwWUx5c1dBaEY1a0Q4Uk92MUNkUDVNcFRkRlpoRFNjUGtYWVpQZmkyQ1FDT3FRY3NNelFiSUZfV21SRzB5OWJOT1VSNUs3MnZhd2pnQjhsUnJET3FLVlVKSk91elE0Q251X3BIWlI3RUNPOU9uUkR1YXlQZm80U29WWlEtVExtbFhZWXNiNGhxOVcwUDlheEtCX1A5aTRmMUJyZ2VadGRlUHQ4?oc=5",
-   "summary": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best. The Globe and Mail",
-   "published": 1797237377,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797244275,
-   "id": "2a33bdb2cede1264",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "a45bcc8ee41d8c54": {
    "title": "Hylo’s 12-second exploit puts Solana DeFi lenders on alert - Cryptopolitan",
@@ -61800,7 +61546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "da57c6fea549587f": {
    "title": "RedStone and Securitize to Pilot Post-Quantum Signatures for Tokenized Fund NAV Data on Ethereum Testnet - BigGo Finance",
@@ -69123,6 +68869,80 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "75756fd0051e2714": {
+   "title": "Ethereum Developer Says Rushing to Quantum-Safe Wallets May Cost Users More Than It Protects Them - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uY0ZDcHJDV19pSkVIRTZhbXNzMDhkTmhKbkE3dGZ6VmplUHF4MVA2TENBdnBMc2VzU3BsMWlnNFZWSGJ1MkdJbTVhNVFLMGlVaDQtMmFZLVE2TnFfU2g4bms1QlFKT3FOOTg2alQ2cE5raVF3b0E?oc=5",
+   "summary": "Ethereum Developer Says Rushing to Quantum-Safe Wallets May Cost Users More Than It Protects Them BigGo Finance",
+   "published": 1797410100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797410460,
+   "id": "75756fd0051e2714",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e3f8112bded8d87e": {
+   "title": "Dogecoin traded near $0.044 on Dec. 16 as beari... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHptbDR2UVVyVm9lMG9mbDZWOVliaVJpcENqZVo5Q2otNmxPR2pBYkNHU1JFQklkWThRcno3bnNHVDJ5dVBsTk04U240RDhMbjFydVVOVlNUUzhoZjBJQWszLW84NDRWcXpkZlY2YnJCY1NDS0prQ2NMQXJGYmNDQzJKODk?oc=5",
+   "summary": "Dogecoin traded near $0.044 on Dec. 16 as beari... Pluang",
+   "published": 1797407693,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797410460,
+   "id": "e3f8112bded8d87e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e182ae9a166119a7": {
+   "title": "Zcash NU8 Upgrade Sets Post-Quantum Shift, Sapling Cutoff, and Funding Rule - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xemN4OFJMVzZSX0xWakwzSk1ZM3Jla19QRkE3Um9ha2JVRVp5aklKLTlNQUZpN0FCamdCMTEwX0YzNmhwdEFEaV9BOS10ZFZaS0tscnE3S1liSW5sX09LYTlfNWUtb3dzcEZTMXNteFp6RHByR1RjSkZadUJ6QQ?oc=5",
+   "summary": "Zcash NU8 Upgrade Sets Post-Quantum Shift, Sapling Cutoff, and Funding Rule DailyCoin",
+   "published": 1797409800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797410460,
+   "id": "e182ae9a166119a7",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "336d32a168754645": {
+   "title": "Gold slips on Fed rate-hike hopes - Oman Observer",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmtwY2VWNm5pV2gxUGtGUEdyRnQzdEdWaVhjVktvRjRXQVVpSkd1NW5TN29Pb2Y2VWJmMGJkb0dMZHVIcldKN0lGbGtRajdPVXp0aHZJVFl3X0JHWndCdFhNbFM1MDBvZHNnVk1QdUJUbHFOSjdUa3o3cHNVeDBBbnBOWUdKRXJGbDZhOGpULVNDR1F6Vmd2SEVB0gFaQVVfeXFMTkt0eEdoY1ZTbE9QODN2NlR0N2lIUV9tblRiVGNmaFJuZVNmMnd3T2VYSVJLdmJSMXkxMWlodXkyV3VfTlBOYVJtQUpqSHBfNnc0M3M0RUtYdk1R?oc=5",
+   "summary": "Gold slips on Fed rate-hike hopes Oman Observer",
+   "published": 1797405081,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797410460,
+   "id": "336d32a168754645",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
