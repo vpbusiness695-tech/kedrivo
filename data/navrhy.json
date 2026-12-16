@@ -26530,24 +26530,24 @@
   "262": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 88,
+   "quality": 80,
    "components": {
-    "shoda zpráv a trendu": 30.0,
+    "shoda zpráv a trendu": 25.9,
     "síla sentimentu": 28.4,
-    "RSI": 10.0,
+    "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
-   "entry": 43481,
-   "sl": 44050.24484750613,
-   "tp1": 42627.1327287408,
-   "tp2": 42342.510304987736,
-   "tp": 42342.510304987736,
-   "sl_dist": 569.2448475061333,
-   "qty": 0.030612193810962227,
-   "notional": 1331.0487990944487,
+   "why": "síla sentimentu 28, shoda zpráv a trendu 26",
+   "entry": 43748,
+   "sl": 44343.8590061087,
+   "tp1": 42854.21149083695,
+   "tp2": 42556.281987782604,
+   "tp": 42556.281987782604,
+   "sl_dist": 595.8590061086995,
+   "qty": 0.02935485294953522,
+   "notional": 1284.2161068362668,
    "risk_usd": 19.3015,
    "profit_tp1": 14.476125,
    "profit_full": 33.777625,
@@ -26555,12 +26555,12 @@
    "size_factor": 0.5,
    "reasons": [
     "sentiment BTC −0,32 (141 zpráv za 24 h)",
-    "trend: cena 43 501 $ pod 50h průměrem 44 256 $ (−1,71 %)",
-    "RSI 14: 48",
-    "ATR 14 h: 383,28 $ (0,88 %)",
-    "riziko trhu: 🟡 Střední (44/100)"
+    "trend: cena 43 748 $ pod 50h průměrem 44 222 $ (−1,07 %)",
+    "RSI 14: 52",
+    "ATR 14 h: 397,24 $ (0,91 %)",
+    "riziko trhu: 🟡 Střední (43/100)"
    ],
-   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,32 (141 zpráv za 24 h); trend: cena 43 501 $ pod 50h průměrem 44 256 $; RSI 14: 48",
+   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,32 (141 zpráv za 24 h); trend: cena 43 748 $ pod 50h průměrem 44 222 $; RSI 14: 52",
    "news": [
     {
      "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
@@ -26577,15 +26577,15 @@
      "count": 3
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 44 050 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 291 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.",
    "ts": 1797447061,
-   "valid_until": 1797457256,
+   "valid_until": 1797457865,
    "paper": true,
    "trend_ok": true,
-   "sma50": 44291.204000000005,
-   "rsi": 47.02834034619429,
+   "sma50": 44222.28,
+   "rsi": 52.41592449852782,
    "signal_type": "zpravy",
-   "atr": 379.4965650040889,
+   "atr": 397.2393374057997,
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
@@ -26627,14 +26627,17 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1319.71
+    "notional_after": 1284.22
    },
    "id": "262",
    "status": "novy",
    "auto": false,
-   "messages": [],
-   "checked_ts": 1797450056,
-   "updated_ts": 1797448259
+   "messages": [
+    4286
+   ],
+   "checked_ts": 1797450665,
+   "updated_ts": 1797450665,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 26\n\nVstup: <b>43 748 $</b>\nStop-loss: <b>44 344 $</b> (1,5 × ATR)\nCíl 1: <b>42 854 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42 556 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 24/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02935 BTC ≈ 1 284,22 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzJvVWk0LWtfZzZSSW54YUtMZWJNMUhGRjFOVVNSR1BOSWwzcHdvYlhTV21maFBfZklzQkdqRURFT1NydHo1dHZGdUlONnpRYWdZNmJPdTQ0cDJ2QThySGVMYnhYTTJUZkExMlRJMTVQN1F6Y1VqVGkxdk5vN1FVV1VGU0s4R0F0N1pRS3FaSUQ5ZWJQcUZjWHJtSl8?oc=5\">Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance</a> (Google News: bitcoin, −1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSTd6SlFZVHRTcmdVeG9WY1lheDFhNmlHU2Fubkd0bjVLdXlxM1JpT1hRMC1Kdy0yMXFYWjhtcjdlLXN3V0JJY2ctaGQ2Q0lGOVdHeDNxd1RsbDh0YWRwcnJfMFd3UWRmWFhmZ2haVEYwSEcxRlJ1NklpZFZkbi1WU3g5ampyam93VmMtQjZScDljUDZYaC1RWmE5NGh0akZ0OTZmUmJKUk82LWI5RGFNZm9ZeUhqbzUxTnlkX09BWnZIdGM?oc=5\">Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com</a> (Google News: bitcoin, −0,78, 3× zdroje)\n• sentiment BTC −0,32 (141 zpráv za 24 h)\n• trend: cena 43 748 $ pod 50h průměrem 44 222 $ (−1,07 %)\n• RSI 14: 52\n• ATR 14 h: 397,24 $ (0,91 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.\n⏳ Platí do 22:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 20×, úspěšnost 55 %, průměr +0,33R\n🥈 Druhý nejlepší: ETH short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "263": {
    "coin": "XRP",
@@ -27078,10 +27081,14 @@
     "notional_after": 1567.77
    },
    "id": "266",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797450056
+   "checked_ts": 1797450056,
+   "invalid_reason": "zprávy nepodporují short (sentiment −0,15), skóre kvality 43 < 60",
+   "closed_ts": 1797450665,
+   "tracked": true,
+   "trade_id": 256
   }
  }
 }
