@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 744.59,
    "entry_ts": 1797421259,
-   "checked": 1797424859,
+   "checked": 1797425466,
    "reason": "„Binance Coin weekly forecast: Support comes into focus after a stretched decline - Traders“; sentiment BNB −0,35 (2 zpráv za 24 h); trend: cena 426,83 $ pod 50h průměrem 432,38 $; RSI 14: 32",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": "249",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.1,
-   "last_price": 427.97,
+   "unrealized": -1.29,
+   "last_price": 428.08,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -16548,14 +16548,14 @@
   ],
   [
    1797423667,
-   1387.89
+   1387.7
   ]
  ],
  "next_id": 239,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797424859,
-  1387.89
+  1797425466,
+  1387.7
  ]
 }
