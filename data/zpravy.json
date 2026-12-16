@@ -1,41 +1,5 @@
 {
  "articles": {
-  "970dd57b70737a2b": {
-   "title": "Sunrise teams up with Vibed Cards to let users fund virtual cards with tokenized stocks - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KeW1RYXVGOUxmNzhPUXhGY19tSTNBMGEyNWlkSnJHYnAxSE5KZThiaWVMOW5Nb1o5dnNpTFhuYzhSNnhPNDJ3dVlRQVJWdTk2djNZSmFSeXdteVo1bjdUeURnVGF5V1N4OFp6d0xiZ0YwN0NwNUdUMThNdWl3QQ?oc=5",
-   "summary": "Sunrise teams up with Vibed Cards to let users fund virtual cards with tokenized stocks Crypto Briefing",
-   "published": 1797240668,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797241037,
-   "id": "970dd57b70737a2b",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dac669a150faf8f1": {
-   "title": "Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdjRLRV9udGJtSUtOT3VsMDl0WGtRLTFmWEllMXczcVd0ZURrQ01VczRhaWMzT1B1Vl92TWNPSHZfNE1zWDVYX2ZoMlE0LTBHbUJXZGFjekd0MFp2N2RBN0VKb01BRGd0UHZrVXpSMFFNREpqSThaN29xbU90RWFUQm82Y29IOVBiNlpPMnpPc3ZqSUlWNlczQWRLZDFDTUZfSDZPQmx3RU9nMWliV2h0SnRFQ3VGd1RzWVU3VXRzSVEyZFpPdjlxVlRBbGt1S3ZGWTJjQWNKSGhqQ0dYekF0N1J1LWlnM2dleUdNLTB3eFZCYUEtNXVILXczLTNMQzNReTB4MQ?oc=5",
-   "summary": "Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders TIKR.com",
-   "published": 1797240668,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797241037,
-   "id": "dac669a150faf8f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "aabd65a7b94ad6a1": {
    "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
    "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
@@ -50,67 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c8617f998823690": {
-   "title": "Bitcoin Trades 41% Below Recent Buyers’ Average Cost, Near Historic Capitulation Zones - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40TzlxbXRzSnVFOU9iVWxxalAtVEpUWTQ4V3gzVW9sZDJFYm54ZXk5TmNqa09oNHlZbGhURkNTRnI3akRmUnlPRGJkSmRVOGRPT0lqYg?oc=5",
-   "summary": "Bitcoin Trades 41% Below Recent Buyers’ Average Cost, Near Historic Capitulation Zones bloomingbit",
-   "published": 1797241238,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797241868,
-   "id": "8c8617f998823690",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed03eb792b792a5d": {
-   "title": "Why Ethereum price could plunge another 15% as selling risks mount - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmktd3R4NUJWc3VNeTY3bGE3QVpDWkhOLXlydTVGMlM1M3dqX01NcEdOdmNZdHozTTJKTFhEVlI4V2laS1FaR2Vwd2lFTkVSWF9XZDN0M2xuZWtfUTdvU3RLbElBUVM5SXBRc01pY3lFdl9YMEZMcXZhME55d09od0RWRVU0WVpObEhjb2lYYmtJVXZQcGs1LVZhS3ZSYU1FbWNn?oc=5",
-   "summary": "Why Ethereum price could plunge another 15% as selling risks mount Invezz",
-   "published": 1797241131,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797241868,
-   "id": "ed03eb792b792a5d",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "28f23e86e5b783ec": {
-   "title": "Hyperliquid ETFs Pull In $548,200 While XRP, Ether and Solana Funds Bleed $68 Million - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53eXNDV3JjWHZWNms1THZRRG9kbS0tdm1WbXdhTk5qcDRVT3ZTMWJ5QXhSVWswbHAtSm1sLURzREFIb19maWFjN0pxeVpsdHFOZVprejE2bmxMR2dXSkRUWjVHQ01uc2xpTUdKZXlSbzZkamFhMUE?oc=5",
-   "summary": "Hyperliquid ETFs Pull In $548,200 While XRP, Ether and Solana Funds Bleed $68 Million BigGo Finance",
-   "published": 1797240960,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797241868,
-   "id": "28f23e86e5b783ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -190,23 +93,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6b42db27e7549255": {
-   "title": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQW9pVm9CdTQya010TTRCbEI5MUpRcjRyV0t2TzR1YUJOckp0X0Jqel9qM0VoZFdzUVRVaVZraTV2QTVKc0FIVFVJX3JBbmF6SnFiT3NEUmJ1S0V3Q3c3eDhxUkwwVi1IRk5uSndua0dpWlEyTVdZV2RNVVh5bkNpcENFUEp0ZEp2ZVFlWUl3M2MwbXpaeXJCZ0hsb0lldw?oc=5",
-   "summary": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
-   "published": 1797241222,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797241868,
-   "id": "6b42db27e7549255",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "059b5b34a402d4df": {
    "title": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3Q0OE9faEFIUjQ5ZEg2OXVwdWZ5Q1BIaHZIT1AxaGdFNUdEajBiam5FWVg5eTBoMHVDYWRKU21acU9lM3pxN1pNakM2QzAxR0ZEYjB3M0FIeWhtY1c1ZDBPOXhXQTlIZkxJVWI0S19LdEtuckhCdjNJZU1aZ0JOSTJiU2pLOE56M2NYSzlBNDlHZGI4X2JmdmtJbTBVSm9jcmZ6ZEJPajhNWDFYTDR4SjhYUk92ZU0zYXJfeGtQSVhkaVJyd0E0UEhrWTNETEU2?oc=5",
@@ -242,23 +128,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c705edb8d8c3e264": {
-   "title": "Matsuya Ginza Stablecoin Payment Pilot Begins With USDC - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFBMcmFibjdZeWZoUE1FRTh0TEJSM1FOaHBJdTZnQ1ZIVFgyNklEc29acDZmNzNBNmYwYk44a242dVJrOEpXRktRbUFKY1lUcmc2M2x1T25raG9CWDlFUWVFNW9ZbFNEUUNSeUV0SVpobi1mdm5ZY1JUYjQ1RWZHTFlIblU?oc=5",
-   "summary": "Matsuya Ginza Stablecoin Payment Pilot Begins With USDC CoinGabbar",
-   "published": 1797240900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797242493,
-   "id": "c705edb8d8c3e264",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -373,46 +242,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e48b0213047478bb": {
-   "title": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUdYYWtPYTdEeE92NERGZlB1REp3LTI3U1FaSWhJNG9EZ1JvY2J6blJ2R3M1cWhhYXc2SVJRb19rZTB0TXpPOGdqWXZyZThrSnYtZlJXS2tudG9wVVJSMTQ0TXBZMmZGa2RaZjVtcl8tX0NIRjNCWi1rcGprNkFzYUlzUEl0UHNhdDVrOE95VW05VVNxa3hvUmlXSDZBRnY5TzQ3UEd1ekpubmZsbU5YczZVd1h0X2xHYVNFMDdNTXY3RjFsMjAwMTYwaDlBQmFKQ1l5V0J1dlk?oc=5",
-   "summary": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? TradingView",
-   "published": 1797241162,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797243062,
-   "id": "e48b0213047478bb",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "1b186f36de6a99a2": {
-   "title": "Quantum Security Debate Revives Bitcoin's Blocksize Debate - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSmVyeUNyVlcySmV4T3cyaTdvZE50R01DUFJ1VHNGTUF0TU5na21aejlLVUczTGJlM3BuUGdoa0FhWW83LWltY0RHaDRlYkdhT0NmeG5aemlqVHc4dm4tVnZJV0F2alhaNUR1TllKeFdJTkJGbXFBUG1lc2FpdGd5OVhoVXVHbWl4LU5Nek5YQ1J2U21tNGM4?oc=5",
-   "summary": "Quantum Security Debate Revives Bitcoin's Blocksize Debate Bitcoin News",
-   "published": 1797240974,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797243062,
-   "id": "1b186f36de6a99a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "93d4fcb14a430087": {
    "title": "Crypto Today: Bitcoin, Ethereum and XRP trade in broad consolidation as ETF floors remain mixed - www.tmgm.com",
@@ -648,25 +477,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7be8416cdb4a7072": {
-   "title": "1 BNB to BSP - Binance Coin to Bart Simpson Pattern Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04eE9jQUFjQTg0eHM2ZGlIQVN4dVBHYjJyU01SYzNDM21GZXA2RWpTbXBpTm1ySWR4OHl5ckZ3anVKUWtrbWNrUEFCV0V1NEpEUDZKNTNKM08tdW84MlZaMkJvMVowcGUwS2xRNmlvRGhDZmh1dEE?oc=5",
-   "summary": "1 BNB to BSP - Binance Coin to Bart Simpson Pattern Live Exchange Rate Bleap",
-   "published": 1797240817,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797243667,
-   "id": "7be8416cdb4a7072",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8493388853c5309a": {
    "title": "Dogecoin Price Forecast: DOGE capped under $0.0500 risks further downside despite testnet growth - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPamJqOWR2MjZPelBoQlN2cmRSY1lHNlptdjNndWI4UUYyRGlFTV9Jb0I1ZmMzMmRfWDR0ODdTV2NjdjNNTjRRYWl3MjR5eklzMnM1MVRjc2d2WS1UNm1JNldrQmVXa0ZnTUFjS0RHekRuVW9tOVo1YWFucTdsR3M1LW1lYTE1d09vYmZsUlhJOU5ubXBZYTVkUV93MlBXN2tDS2xmN0Foa3FJRkcyaWVYME5UbHlENjRBRGI5OEcyQU44Z3dZNzRISTJxRklvcjRPcGVaVl9QSlZVei0zY2szMk9RZ1RpMnV5bzFoZDhabjg?oc=5",
@@ -794,27 +604,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
-  },
-  "9d2d2434f5c2f69f": {
-   "title": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjB5RUNWX0RTZGdDaVN0eWNuTUtfazN4SjNxeFhDNUw3SnZYTEk4cVotVVJlYmNZNTRJbXlLM3NsU0NHb1hpT3JkRzNBWGhva3B2OFU5aXIxczROVWp6MTJQa19UVXVpeTdhekotS1FJdVNnQmM3SXhhdk1KTFFadkJ0d3MxUmNkVjJBa0hxNmRTNGhDYmRTNDhyRHQ?oc=5",
-   "summary": "Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? Yahoo Finance",
-   "published": 1797241162,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797244275,
-   "id": "9d2d2434f5c2f69f",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 2
   },
   "a45bcc8ee41d8c54": {
@@ -13131,25 +12920,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0bc7086e87c59e8a": {
-   "title": "U.S. Treasurys Edge Higher as Investors Weigh Further Fed Rate Hikes - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPajQ5WGN6dGwzOGVDQ3huZnpfRVFPbF8xWTFlQk5RUGNDZFYtdEUwaWE3UVI2OGY4bEh5eDBaMHNLLTFDa2VWR2tjbjBKMnRTRmlpdHROdVJZb2JfbHkwVEl1RlNXcTRUX1lrT2k2OUhqdHZXdk9Jb1NxVnY4Wmd5eE10VVNqeGFMeWJnOWpOS3Flb0pMYkREdHEyVjRaVUREUWY3ck9JWW11enhlUmctejFsdnM2OFM0bFE0Yko2bjlVQ1Vucm9GRDVB?oc=5",
-   "summary": "U.S. Treasurys Edge Higher as Investors Weigh Further Fed Rate Hikes TradingView",
-   "published": 1797240784,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797264087,
-   "id": "0bc7086e87c59e8a",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -39777,7 +39547,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e1e139357dfa933e": {
    "title": "Cryptocurrencies Price Prediction: Ripple, Zcash & Bitcoin – European Wrap 15 December - FXStreet",
@@ -52259,7 +52029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "632101acbd6140d3": {
    "title": "1 XRP to CCB - Ripple to CRYPTO COLORING BOOK Live Exchange Rate - Bleap",
@@ -56505,7 +56275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e1e25dde33edfb23": {
    "title": "1 WIF to ETH - Santa Hat Wif to Ethereum Live Exchange Rate - Bleap",
@@ -56600,7 +56370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d1a277554bd3211d": {
    "title": "1 LEECH to XRP - leech to Ripple Live Exchange Rate - Bleap",
@@ -57663,7 +57433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "610df8cfa33c581d": {
    "title": "Allstate Links Outage to Suspected AI Cyberattacks",
@@ -58274,7 +58044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "fa9c88818ef1aef6": {
    "title": "1 G20 to SOL - G20 Summit to Solana Live Exchange Rate - Bleap",
@@ -64004,7 +63774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "83e9cc7f2581966b": {
    "title": "1 ETH to TWOMPT - Ethereum to twompt Live Exchange Rate - Bleap",
@@ -64160,7 +63930,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "25974e316ea00aec": {
    "title": "1 AGENT to XRP - AGENT MODE to Ripple Live Exchange Rate - Bleap",
@@ -65728,7 +65498,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a332bf0fb2ec891b": {
    "title": "XRP price at Dec 16, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -67258,7 +67028,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "33d63686fdf5cdb3": {
    "title": "1 SKYNET to XRP - Skynet to Ripple Live Exchange Rate - Bleap",
@@ -67277,7 +67047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9b5e6417dc5797d6": {
    "title": "Dogecoin price on Dec 16, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -67337,7 +67107,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8f70687e20c15e86": {
    "title": "Why is Nvidia stock down? It has lost about half its value since the October 6 record - Nacionale",
@@ -68854,6 +68624,199 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4232ac3956733ef8": {
+   "title": "Why I Expect Bitcoin to Hit $42,100 Before $50,000 - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFpYTFBxT0JkTEdTdFpLUHZwYm1vYlVnRU84eUJYa1ZzY2dFVGFCWHVNa0Vka0YtMzlEUjdrWEsxMzczOTE2dVNOdGFEYm5UMGtXN0VGdHpNOUhTejBKcGkxWVNfLWQxMTZpNHgwR3pDcTlUUDlWN2JXbXBlNFowNGhzeFdvV3NNR3RkNnVLVWgxVVVnQkE?oc=5",
+   "summary": "Why I Expect Bitcoin to Hit $42,100 Before $50,000 Investing.com",
+   "published": 1797409823,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797414062,
+   "id": "4232ac3956733ef8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cacca34e1a0587d1": {
+   "title": "Bitcoin’s Oldest Coins Moved at 10 Times the Previous Record, Galaxy Research Says - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVk0U2VPZ1hWY2NOSW5GRm5xNjhUdF8wZTNqUFJuZ2dlWlJjbElBWGh5OWpKaC05bXluNTM5bGdTaDZFVFplWHMyR2ZORm1qeFdLQXAxN1c3UW43c1E4WjcwQmx0ajJMM000VjIzRkRKNXhrRjU1R3NlR1hhbHJkcUNrY3VPN0d0LV82OU1Kd3hMVzBxLXBuTHNxSGJhclZ3WUQ4d09DaWRDZw?oc=5",
+   "summary": "Bitcoin’s Oldest Coins Moved at 10 Times the Previous Record, Galaxy Research Says CryptoPotato",
+   "published": 1797410940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797414062,
+   "id": "cacca34e1a0587d1",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66e30d28e860b956": {
+   "title": "1 KARMA to XRP - KARMA to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9waDd4S3o5UTlOUWQ5WC14NmFhTm4yVTV5akNXNnIweVpoNURoUXppVEkwYVE3ODhTXzhfY1dNakRwOGtpVXdHM1BRTzA5NGZtTUNqZEtBSzR3MlVva0hRM3RXQ2U?oc=5",
+   "summary": "1 KARMA to XRP - KARMA to Ripple Live Exchange Rate Bleap",
+   "published": 1797373253,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797414062,
+   "id": "66e30d28e860b956",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "87f059a3b26a6a7c": {
+   "title": "1 XRP to GAS - Ripple to GAS Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91U3hvMjN0TTVfbWhHbDQxTjdqOTRVd3kyOU9iY0tsbDczamhCd05FMnVPcXN4Yk1GcDNzWThlZFlFc2c2Y2pxWTZ0N2cwUEsweWJWZm56UFQ2YkNXWnNrZW5Dam1adlJ0UzFXWnF5SUxoVVNORndCaGgyQQ?oc=5",
+   "summary": "1 XRP to GAS - Ripple to GAS Live Exchange Rate Bleap",
+   "published": 1797351653,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797414062,
+   "id": "87f059a3b26a6a7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "1baf598c2cbefd8f": {
+   "title": "Bitcoin Quantum Security: Upbit Report Stuns Amid BTC Price Dip - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSElzUi1PcHA3ZU5vZW9LajdtdTJHR2dXbGNTRGlTYnVMbkppQWlFU2JBUUJCVTctcEFUVUJoUGxreERmdzhJZ0xqYzNjY0tCblFPUURnamZKZWdpU01jS0tfYU5leURtXzREbjB5Vld4N1dzbXM1bG1mb3dLaXFmOWxKYzBXU1laSC0w?oc=5",
+   "summary": "Bitcoin Quantum Security: Upbit Report Stuns Amid BTC Price Dip CoinGabbar",
+   "published": 1797412800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797414062,
+   "id": "1baf598c2cbefd8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3837de0dabfaf27": {
+   "title": "Bitcoin traded at $44,135 after a failed reboun... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN09ST0JYZzZBX25Xb3NQQ3FRVDFaLVZUTjUzSTZYcmpWZl9jRmZCeS1qQUdVSW5raDdlN0tGUWg0THJob1FhU2hSaVRfZ2hyblRUdnJpdzM1cmdRZlZOTG9LR0UxNmN4RFIyVmVtZTVRWkRLcjFvc2MwaTVBTmoxaFMwdXhOYnVOY1lGOA?oc=5",
+   "summary": "Bitcoin traded at $44,135 after a failed reboun... Pluang",
+   "published": 1797413744,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797414062,
+   "id": "a3837de0dabfaf27",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb93f90a94361066": {
+   "title": "Official Trump Gains 13% as Bitcoin Trades Near $44,000 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93SGN5UHpTbmVwQjNvdDdqWWJfdjBEa3hfOUdiU25ZOXhIVlRMSlUxamItRWZsMUtTVlpCSmNvNzBWdHVCS2pid0lXWElqeDFRSWhPM0pMbkI1dw?oc=5",
+   "summary": "Official Trump Gains 13% as Bitcoin Trades Near $44,000 www.tokenpost.com",
+   "published": 1797412738,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797414062,
+   "id": "eb93f90a94361066",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9e0330aeb67dd0e": {
+   "title": "Why Jensen Huang’s Battle for Survival Is Hurting Nvidia Stock - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFFDSmk3Sm4yOHBBeEM2MzltbHhmLVFCR2x5TnU0eU9tSkNTV1VYZml5Ni15WUhwS3lnZXh2ck9tRm1DOTBvLXZnakhOLU9fa19TeEJ4MDVJUHIyUHFRWFJ0eW10VjRUamZ1QTZGX1pQZ2FPcE5aa29teU9QVkV6NjhyMG9KUlpfQXEzb1o3TXd5Zw?oc=5",
+   "summary": "Why Jensen Huang’s Battle for Survival Is Hurting Nvidia Stock Barron's",
+   "published": 1797413880,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797414062,
+   "id": "b9e0330aeb67dd0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6cd161ca873b23c": {
+   "title": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVQ1TDhxQkVXWF9OeDk4Smc1YWhCaXN0aDNsSHVDZ051SnQxZElzSnVkQmljaGxZTk5jY3cwSngyN0cxb044V0ozODNYcGUxMC1sUDNfY1pUZzNvU3d5VmtkNTBEVENWQllSdWRBSWZfU3JUR1FSWmx4cnVSVlVYUGVUdE5TVEZ4NUtjU005Tm53b0JyZ3E0MWpZT0FTRTJZVHZiXzdxa3R6cGgtZEljS1dZYXo1WVhmeUJUbUlSelpWLWpI0gHEAUFVX3lxTE15NTRiZlF2QmtudFZGWW5iNVF1Q1dnaUFlTTBTNWxQZlVZdGhXUnBnWFdUVDJXdmsyUDNUczlkcmhVSGRKZ0MzOHRVeWRWS0JWTmxrNkVEa3drSzdhVTByS2E5Vk9PYUFSSktkc0dVWG01VzhCdmRXTFZzN0FxMGlGNWRlZFk0OXFEdVNlZGk1UzJia3NweWVOVHFJczJVQjJFSVdrY2hGTnJDQ25sbVdsQnJNRk00UEdqNHZPYTc1ZlplZm8?oc=5",
+   "summary": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high South China Morning Post",
+   "published": 1797407622,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797414062,
+   "id": "b6cd161ca873b23c",
+   "score": 0.358,
+   "words": [
+    "all-time high",
+    "tumble"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "0fdd3400312b65a5": {
+   "title": "Sell-off Intensifies! Wall Street Tech Veteran Liquidates NVIDIA Holdings, Predicts U.S. Stocks to Bottom Out in Q1 Next Year - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVkYtOF91RFBYTExleUR3aUN4TlZZYUhLQmVlVXRIa3AzVTVtemdwYm9kRHptaVdQc1BQZVI0Q1FQVm1PQ1Z6WWNodjBPMnNwZll1dGg1aVpJdzM1V25rWkxLNEp3eEZUcU5NTHBncWJuaGdjMlBuZTBCNTN4MHQ3V1RTYVdmcXVtRU9qWTRsMzlQR2NHY0hlbXZ5dFZ4S0lISUNTRktxNFROaG9FRVowUlREXzVDalE?oc=5",
+   "summary": "Sell-off Intensifies! Wall Street Tech Veteran Liquidates NVIDIA Holdings, Predicts U.S. Stocks to Bottom Out in Q1 Next Year Moomoo",
+   "published": 1797411396,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797414062,
+   "id": "0fdd3400312b65a5",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
