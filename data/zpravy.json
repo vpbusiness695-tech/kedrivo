@@ -1,155 +1,5 @@
 {
  "articles": {
-  "aabd65a7b94ad6a1": {
-   "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-   "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-   "summary": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
-   "published": 1797241740,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797241868,
-   "id": "aabd65a7b94ad6a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e5cc148ff87947b6": {
-   "title": "AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2JZb1dUeFIxTnFQblZKdjZLWGRPVDljMlJpT21RZTZSamxYV1JTX2Z0ODZONVZXbUJWSEJibHFpZUY2c3otUVh4WVdlNldYeTlMYnFvRUh1SUNQZmNSTjJCM2N1SnhaMnJMWDU4YmFacUpwV2FETWgwMFZsUEdzdG9iRzJDNHp6ZU14Ykp4ZVJiTTJSMjRjQUxKX1dpOVk?oc=5",
-   "summary": "AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel CCN.com",
-   "published": 1797241581,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797241868,
-   "id": "e5cc148ff87947b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a7635c439708ab5a": {
-   "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2NQUFdmdlZVaktKUzB2M0hZV0xiazh3YS1HeXlTZ0JORUU3ZTZSWC1DLWdCeTBmdzRFSUtIRXJVYU45dmxzQkpQWk9jbEluUHdsNWQwREIyaGlObi03YnBFaGlpOXZHOTUwb1pNVE1NalZyX1Ruc2Y5a0ItUnFoTGR6anNMQ0c4VmVTbjZ0b012dnVhcWFpN1N0MjdNZGtjZUhSbWZ1T24wSm5qa3hfaVR2N2h3eGNVNE1mOWVvLWJORXlIN3c?oc=5",
-   "summary": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over? TIKR.com",
-   "published": 1797241645,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797241868,
-   "id": "a7635c439708ab5a",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e2bf1a08cabbbee1": {
-   "title": "NVIDIA Near Key Pivot as Weak Momentum Tests Targets - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2FJRlhGTmRNMkhmQ3NaZmgwSUlrd01la1pRZm90YXRySUt4bmVJZDdXZ2lubTZxMGlabFVHNkdUckFLTkJLekZZV0xBTWtmY1FGOFhSNEN2Qk4wQkRrRHZPekJoRkxrdUoyMU9SUk00UkY5ZkFUNnZna1d4Rl9pMEprZDRBdDJJOTEwRmZlOGtvMDFySkJPNg?oc=5",
-   "summary": "NVIDIA Near Key Pivot as Weak Momentum Tests Targets TradingPedia",
-   "published": 1797241665,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797241868,
-   "id": "e2bf1a08cabbbee1",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "90d9668495dfc8c0": {
-   "title": "BMO Ranks Nvidia 1st of 2,346 Stocks; Meta Stake Up 41% - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaU1pSmxic1o0bnZqQkJaWHZ2NFZUQlBkbHZwY1BrWHdzN3RUT0Rra00zRkFJeDRNdWVYZExUM1g4QnVCWFpPTTBCVnNWMlM1WUdTU3lkOHVCdmpaY1Q0dFY5d0o1TVVDX1czYzloMnhfd0VrX2VmZ1ZMREE3N2ZURU1hR195V3c?oc=5",
-   "summary": "BMO Ranks Nvidia 1st of 2,346 Stocks; Meta Stake Up 41% FourWeekMBA",
-   "published": 1797241623,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797241868,
-   "id": "90d9668495dfc8c0",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "059b5b34a402d4df": {
-   "title": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3Q0OE9faEFIUjQ5ZEg2OXVwdWZ5Q1BIaHZIT1AxaGdFNUdEajBiam5FWVg5eTBoMHVDYWRKU21acU9lM3pxN1pNakM2QzAxR0ZEYjB3M0FIeWhtY1c1ZDBPOXhXQTlIZkxJVWI0S19LdEtuckhCdjNJZU1aZ0JOSTJiU2pLOE56M2NYSzlBNDlHZGI4X2JmdmtJbTBVSm9jcmZ6ZEJPajhNWDFYTDR4SjhYUk92ZU0zYXJfeGtQSVhkaVJyd0E0UEhrWTNETEU2?oc=5",
-   "summary": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate? FXStreet",
-   "published": 1797241776,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797242493,
-   "id": "059b5b34a402d4df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3b9182794770f05": {
-   "title": "Optimism to Activate Lagoon Hard Fork on January 11 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVpTYkRHWWJqTTQ0R2hNNmVENWxHRlVHWkQwVnhEa25wY1JmMlFNSW80YTYyd3cxcTEyU2RWejZoQVZJbkNlS1h6OWIzRWNoZkhjNGJLWkVBWC04MWJYNVFVU05nUER0QTFyNGZxRml6WDdXX3ZLampZaXVaR3RvM1dxd1V0ZXJGMUgtb3pIOXB2YncxXzVxdVh6LVdpd3pHTDlRNDczRmtkWmdPWnc?oc=5",
-   "summary": "Optimism to Activate Lagoon Hard Fork on January 11 TradingView",
-   "published": 1797241783,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797242493,
-   "id": "b3b9182794770f05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2aafab527871dad7": {
-   "title": "Blockchain.com gains Nigerian SEC registration - The Paypers",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQakZrVnVIdkRXakFuWURRRkRhTlpaMlJqejJBamowTHMxX2IzcnJTXzhFOHYzc0hkU2c2QktlSGtJbUhIbjhNN0Z4TXZfVU5mSWZTczFEZnZ4NlpPMVIxV2pFNm1GVUxfZ2xhRklvQmxtZzlGSkFWT080a2RVRUZLWXVvTmhpcy15WDdoRGFiaXVZUWpxOXlWVDItTnRvaERaSkFFUC13?oc=5",
-   "summary": "Blockchain.com gains Nigerian SEC registration The Paypers",
-   "published": 1797241721,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797242493,
-   "id": "2aafab527871dad7",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "8ff4a32c8ad94853": {
    "title": "Why Sell Nvidia Chips to “Highly Questionable Kazakh” Banks if Demand Is Insatiable? Jim Chanos Asks - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHEtcFFSM2p0T3VXelJDUnBYRWxtZTdhcHl6cnA1Mnh5RFl4NmFRa3ZmS0hoUGNtM0FxLUFDVzNJLWdYVk95T093aDIzaXNsMjBMVHgzXzlBYkFyVmVaUnpRUGNwaHo1VFQtY0I1a0h6QmR2OE4tamt2MTRibmJlX29INThwUW05MmRxSzIxZWxJMkZsYy1fQ19ONGZ1Nmtybi1rd01CUURsNkluMVBaV0NxcWlLRmlMamp3Y0lPaUc?oc=5",
@@ -184,25 +34,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "65e04e0588a57205": {
-   "title": "Gold silver prices fall on MCX amid Fed rate concerns - www.newsage.in",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Q0x1QlQxN2dvM1M0OVM3eEl4RmlwV21wVTBObWlVdDVOanFwNTNoUHlSODE1RGNZeTVIckJrYmhqX1A3bkZFcnV2bGxnbDFuV3ZJdFBVaVRqbzBJeWttQUJwV0wxc3NxWHMxMzN3?oc=5",
-   "summary": "Gold silver prices fall on MCX amid Fed rate concerns www.newsage.in",
-   "published": 1797241795,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797242493,
-   "id": "65e04e0588a57205",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "eda984899c731e88": {
    "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
    "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
@@ -221,27 +52,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c72c26233d364a88": {
-   "title": "Remixpoint buys 4 Bitcoin for about $186,000, lifting holdings to roughly 1,645 BTC - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFuRDZNc0xBaVFoem9CU1BWS2hLZmhzMEh0M1FYV0xQSlgtWXk3SXhEX0tTZUlXbG84OW52eF84RFdTcUlaREo0d0NBRWtWUHB5OVZSWmlxNnRUdVhyX1h1OHlMUHFHN2djcHlZX19abXBsZlRmZHctNTVHRkk1RHFzVWdBR0tscjZtUmhoRk14Y2RYaGl0ZlIzemZsdmxQTXphc3R5enZHdHFIVkFoRDQwOU9JeWtrd0h5ZWV5UTBCVzhhcGNEQ1Zkc0hCR0d4S0RXNUFkZTZMUnNady1J?oc=5",
-   "summary": "Remixpoint buys 4 Bitcoin for about $186,000, lifting holdings to roughly 1,645 BTC TradingView",
-   "published": 1797241707,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797243062,
-   "id": "c72c26233d364a88",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "93d4fcb14a430087": {
    "title": "Crypto Today: Bitcoin, Ethereum and XRP trade in broad consolidation as ETF floors remain mixed - www.tmgm.com",
@@ -551,25 +361,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "59d66c5c234004a8": {
-   "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPR3ZPVDRyeTZFU0JUWjFldy1TMWZGcnVVSTh2OTdwcTdlMXNIN2xEdlFYeXNURkV0WUhjdnItS0ptRnhra1dVMUp4a1l5Vm1MMlVPVElPNUZPVnp3SGVxMkhTU3RsNU1Cd1g4VWE5MWZmSHRQQ0doWGswUUxCalNMa0Y4aVd1V0FSYlpkY0V1TWhRRlZ6Qkt4cXBQbjVIOTAtXzJFNmJWcnphQnRXSjFPSlhZUHNSZk44SVplUWpqM0VzNVhPekd3MUJQRWFTYVNoWjhhZXRfdmt2aFBQV1FhNnhxX2tMWVNoOS04dVNVRHVkdlZyNEN5S2JhUFdHS0lUMGkxcXhaWTR2cFJxaTY3ZGl1Mm81R0Z0?oc=5",
-   "summary": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father? The Globe and Mail",
-   "published": 1797241669,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797243667,
-   "id": "59d66c5c234004a8",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2779a2d17d9751cf": {
    "title": "Nvidia Is “Not Pursuing Licenses” for an H200 Successor in China. Holders Should Write China Off - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSHAwMkpLMG0wcVg0eld6TUdDWWNGMV9Md1h6dGJhV3hGU1l2X1lGVVEtNVlfbzhCSlNIOWVad1AxRGF6WkhQRml0WjhINFdjbHo5T0gwdzNWeXROUXZjSTBJTkV5ZXk0NlgtR2VwcW00SGd5bGlhQWc2ZXlMZkpnMUt1NVpQdmlTaTd5TmpQQjlGSHNWcmpKcFVGWWk3TzRYd2hSdUhHeXhVaHBpTkpSdDZXSHVpM2I5b0lac0xVUTVZdWJvdmxtd0xuNlJpd3YwUEFxZE1odTR6TWY0QVp6RkIya2NnTm5OTXczT29UUHdkdw?oc=5",
@@ -844,25 +635,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "daca95715e7a85a6": {
-   "title": "1 ETH to YARANAIKA - Ethereum to Yaranaika Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSTEczaEloUmEwT2d4c1Y1a2J5V1JXdUZiMC1CbEp0NjlXbzdyZW16cF9qZmFIQUxvdV90NHlmeVJzS2JxTDltMmUwVG9mNmVXdFBJeGVQdkc4R1BLVWF6ak80aldMS1M3NGR4X05SSQ?oc=5",
-   "summary": "1 ETH to YARANAIKA - Ethereum to Yaranaika Live Exchange Rate Bleap",
-   "published": 1797241712,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797245461,
-   "id": "daca95715e7a85a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "07ed6f2aaaa0f6ee": {
    "title": "Pump Fun App Referral Code \"Gift100\" – How to Find Trending Tokens and Explore New Crypto Projects - Steady",
@@ -36961,7 +36733,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "2f5f4f46000a1e3d": {
    "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
@@ -37060,7 +36832,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "9425626c44da91c4": {
    "title": "Why is XRP still falling? - FXStreet",
@@ -62413,7 +62185,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1fc0483da5b14ae6": {
    "title": "Gold slips on Fed rate-hike bets - BusinessLine",
@@ -62430,7 +62202,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6d5b419c3e2bbdb2": {
    "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
@@ -65478,7 +65250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2341fcd31cbb9310": {
    "title": "1 QOGE to SOL - Quantum Doge to Solana Live Exchange Rate - Bleap",
@@ -67144,7 +66916,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "933e9866b0ab07fe": {
    "title": "Mortgage rates Wednesday, Dec. 16, 2026 - Fortune",
@@ -68820,6 +68592,186 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1b6b873b95a8937a": {
+   "title": "15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa21zb3pqVUpGUlVIMTgxNWtNRHJKckVKZzJBcllINkV4NF9Oc2o0WnQ0c1hEYndWWFV3bTloSGVZWDhRRDdicWZiV1JPcE95VGJ2SGdQRlVKbTB5ZEc1UnNGbnI2SThvZkdZSUh2N185WW1XQVhpZTgzNi1JRFN4QmViQkJET3RFeDVzVVJlbFlmUmE2?oc=5",
+   "summary": "15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record Yahoo Finance",
+   "published": 1797411600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797414654,
+   "id": "1b6b873b95a8937a",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63cdd7e6e1dad066": {
+   "title": "Nasdaq clears listing path for GraniteShares 3x Bitcoin and Ether ETPs - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbTdZQUxJWkdlMTZjcVE5M29WN0lmc3lGWV94bkI0dE5SNE9PWmE4eTlMc3NvcTRSaVpUT2VnVkliU3dtTmtQaVFLZ3hJVnphTUhaVUVFVEtsZlFVVFdZdTk1RFBTTUlELWtYMDhuSWFVQXlsX0l3dWM5bkhGTWs5R3FuWnljeWpndGhVdnZLNksyRHRLRFRockJOLUM1Zw?oc=5",
+   "summary": "Nasdaq clears listing path for GraniteShares 3x Bitcoin and Ether ETPs PrimeXBT",
+   "published": 1797408126,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797414654,
+   "id": "63cdd7e6e1dad066",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "14a257ef5c66f989": {
+   "title": "Bitcoin Exchanges See 21,909 BTC in Net Outflows as Open Interest Hits a One-Year Low - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQazRfXzJDVkQ5QkZjaS1FcnNJVDBmMkNLdGVZV1Z3SDNjTld2cS01M2dzaE9SOUcyYjlwRWx3b3NSTkpER3FzbzlqQjhuMmhvUXJULUJ6UkcwV2pMNXVZSFdiVVZaa2tmZDVfbzJ4bW45MGNWZThwMjhTVndoWkVGNFlrNHpzLUdIZlFiZy1oNzkxeVR6OVVzcHV5eVFkVmJSSXBYalBNel9qVnpTRWotWE9ydWo5N2lONWJuaW5nbm1TYjhrd0VjMGZDMkFnZy1wb3QwMmZOVkxHQkhPLVJPeWNR?oc=5",
+   "summary": "Bitcoin Exchanges See 21,909 BTC in Net Outflows as Open Interest Hits a One-Year Low CryptoQuant",
+   "published": 1797414493,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797414654,
+   "id": "14a257ef5c66f989",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c92fc0fd712a12b7": {
+   "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FZ1ZBSkREMl94T21kWF82bk8ybVFEa3AwMF81SWlrTUoxUUs0R0MyQ25KVlRhekx3b0JNdzQzY0NNTzVNUXp3WF9kRjcwQjVHOG1Td0x4Y3hkWDJ2cTk0ZGJKTWg2ZW1nbTJvQ3F0SHJsNmNMVk43SW9oaXVSZw?oc=5",
+   "summary": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low CryptoRank",
+   "published": 1797407731,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797414654,
+   "id": "c92fc0fd712a12b7",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "953e40d1bb4cc8d3": {
+   "title": "TYTL Announces Quantum-Resilient Real Estate Tokenization Infrastructure and Upgrade to Solana Token-2022 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2NEcEgwcG9VRDR1SUFHSEFNUzhueDN6ZVU1cjQxd3FDbWxiNmhvbGU5eUdzdTZrd0ZTTWYzQVdVNUw3ZWdGMGlKY1EyOTY5SENqdVNJTzlfb1NEdUY2RmdZRUxwM1hERDhxZXhPQWFMTmJWTFkwcnBqWGo1NU5tMW5SblpiLUhNQ0lpc0JmSThQdkN1SXZ1eXdGZklXOWQ1?oc=5",
+   "summary": "TYTL Announces Quantum-Resilient Real Estate Tokenization Infrastructure and Upgrade to Solana Token-2022 Yahoo Finance",
+   "published": 1797343200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797414654,
+   "id": "953e40d1bb4cc8d3",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd6a1216ab779212": {
+   "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
+   "summary": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides Reuters",
+   "published": 1797413825,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797414654,
+   "id": "cd6a1216ab779212",
+   "score": -0.947,
+   "words": [
+    "rate hike",
+    "slides"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "809190a96fc45455": {
+   "title": "OTHERS SAY: The Fed does its job - Northwest Arkansas Democrat-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNFd4ekQwOWlGbWluejlnV1Y0X3RGdnFwVlM1RFZETmNWaUQxMUE3RVItN0stampoNHNTM2NLclo5eDhxbXE1d25FZU5BUE53OFpXbFE3TVlfQm5VanlEbHRBRnFBLWNjc0VKb0dNWmM4cjI0WmJpVGVEbnR5TjVYZw?oc=5",
+   "summary": "OTHERS SAY: The Fed does its job Northwest Arkansas Democrat-Gazette",
+   "published": 1797413700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797414654,
+   "id": "809190a96fc45455",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9185702081130a64": {
+   "title": "Gold slips on Fed rate-hike bets - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5INmhhaS01Vjc3ZHVOM3ZqWmY2NHBtZXRld05kQXM4MWpqU3JnekptRjF1ckxkcUp6ckhxWFJkUmVTb1lGQmRMOFVhNkxpbHNjamxwUUdCV29LODB4ZkhDWWJLQXJ3NHJOSU1xMXM5YjRGTEJBVkE?oc=5",
+   "summary": "Gold slips on Fed rate-hike bets صحيفة مال",
+   "published": 1797411396,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797414654,
+   "id": "9185702081130a64",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7cc506585aa367f1": {
+   "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - CNA",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2M2aHhWTDlsVkxQR3hCZzJOY3ZScWNzclV1WTNDUXQ3SUpKTzFsSlpQbElIZDFMSG83ckNZanBWLVFkN2toMi1ROGg0aGRCNGhJb2o2REZrT3RmRzI1bFRVQmt6N3BOcFJpbGd1ZEU4MWNrRjZaYzk0YVYtZ3pmV0JfZGpScFRIUVFvRGpoT1llQ2VaMDdNbjFhSkRSRmdTV21Na184bmtWS3R6V2czOWhTc20?oc=5",
+   "summary": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides CNA",
+   "published": 1797413794,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797414654,
+   "id": "7cc506585aa367f1",
+   "score": -0.947,
+   "words": [
+    "rate hike",
+    "slides"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
