@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 79,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 43951,
-   "sl": 43951,
-   "sl_initial": 44565.970884796174,
-   "tp1": 43028.54367280575,
-   "tp2": 42721.05823040766,
-   "tp": 42721.05823040766,
-   "qty": 0.030504358904578727,
-   "qty_open": 0.015252179452289363,
-   "risk_usd": 20.65,
-   "notional": 1340.7,
-   "entry_ts": 1797421259,
-   "checked": 1797435080,
-   "reason": "„Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warn“; sentiment BTC −0,28 (136 zpráv za 24 h); trend: cena 43 951 $ pod 50h průměrem 44 879 $; RSI 14: 38",
-   "quality": 86,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 14.07,
-   "unrealized": 27.45,
-   "last_price": 42982.3,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
-   "fees": 0.998489,
-   "slippage": 0.399395,
-   "funding": 0.0,
-   "funding_ts": 1797421259,
-   "trailing": false,
-   "atr": 409.98058986411354,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 20.65,
-   "tp1_ts": 1797434760
-  },
-  {
    "id": 80,
    "coin": "DOGE",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 10.32,
    "notional": 636.56,
    "entry_ts": 1797421259,
-   "checked": 1797435080,
+   "checked": 1797435666,
    "reason": "„Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This “; sentiment DOGE +0,02 (14 zpráv za 24 h); trend: cena 0,0437 $ pod 50h průměrem 0,0446 $; RSI 14: 38",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.07,
-   "unrealized": 12.79,
-   "last_price": 0.04283,
+   "unrealized": 13.96,
+   "last_price": 0.04267,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -4885,6 +4828,69 @@
    "gross_pnl": -19.39,
    "pnl": -20.65,
    "r": -1.0
+  },
+  {
+   "id": 79,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 43951,
+   "sl": 43951,
+   "sl_initial": 44565.970884796174,
+   "tp1": 43028.54367280575,
+   "tp2": 42721.05823040766,
+   "tp": 42721.05823040766,
+   "qty": 0.030504358904578727,
+   "qty_open": 0.0,
+   "risk_usd": 20.65,
+   "notional": 1340.7,
+   "entry_ts": 1797421259,
+   "checked": 1797435080,
+   "reason": "„Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warn“; sentiment BTC −0,28 (136 zpráv za 24 h); trend: cena 43 951 $ pod 50h průměrem 44 879 $; RSI 14: 38",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 14.07,
+   "unrealized": 0.0,
+   "last_price": 42982.3,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
+   "fees": 1.324284,
+   "slippage": 0.529713,
+   "funding": 0.0,
+   "funding_ts": 1797421259,
+   "trailing": false,
+   "atr": 409.98058986411354,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 20.65,
+   "tp1_ts": 1797434760,
+   "exit": 42721.05823040766,
+   "exit_ts": 1797435666,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 32.83,
+   "pnl": 30.98,
+   "r": 1.5
   }
  ],
  "equity": [
@@ -6315,6 +6321,10 @@
   [
    1797431483,
    2084.53
+  ],
+  [
+   1797435666,
+   2089.23
   ]
  ],
  "next_id": 81,
