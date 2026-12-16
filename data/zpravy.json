@@ -1,117 +1,5 @@
 {
  "articles": {
-  "d3aa91dd4ab97c90": {
-   "title": "Solana weekly DEX volume rebounds to $13.1 billion, SolanaFloor reports - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNWhwc0F5V1N2Zm5MRUV6X1NfT1dzUmVYZkFQbUhQalk1anZWdUxqVzlJU3pUQ1Q5cDlZcEl5elB1ZzItU2Qwa3dpeU51VjhINTJOdnVJZDJTZV9ZT3NRSVlKMHZEUlN5MFV3OEVB?oc=5",
-   "summary": "Solana weekly DEX volume rebounds to $13.1 billion, SolanaFloor reports Crypto Briefing",
-   "published": 1797245035,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797245461,
-   "id": "d3aa91dd4ab97c90",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7d8ba2ef2113b56": {
-   "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDI1UWtaVlZqVy1aaXJKbmhFaEhPdmJUNGtfdHVLaEZRMzk4WFJCampldHQ3cU5EZlFQRWw3RDVfU09kUkF1cWM4WW5LUTlUUnhsLXpBUU1Nbk1mVE1ObjZlN0lvRTFvNGlVUEVubjBISk1pUjlIVGszZ3BzRHIxTmNMQnFTQ0ZxOUJud0xBY2dWRnY0cFNIVTQ5WXFBMDFhZkNaWG9qRE5ybjFYUWlKSXB3WHI?oc=5",
-   "summary": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027? The Motley Fool",
-   "published": 1797244861,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797245461,
-   "id": "d7d8ba2ef2113b56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "f590a24bbe267abf": {
-   "title": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSGZENHNtUWRWcGlqUE1Sb1RwZnVONmhwSEpuUkdPNDVEMThFTjJYSzYxYlFQUWkxd3VMUEJTS25Obk5UZnhNckJVbEh5ZmlvcFgtOVpTeUJlQWh3cnhJLTZaSkwtZnFhSFNiZG5QcWt4emRnOXVRZE1aUm1JdTNKTk1WVVRMRVJ1Sm9TajZ6U1NVYmZQVFZXdkFqOGlVTXpjZ2dLUWZzOWRyM0J6OGlPdjBOUQ?oc=5",
-   "summary": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue? Invezz",
-   "published": 1797245192,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797245461,
-   "id": "f590a24bbe267abf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "881ada8f4dc53e47": {
-   "title": "Nvidia May Need to Slash 2027 Growth Forecast to Help Chip Stocks Find a Bottom, Says Analyst: 'Outright Negative' - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSnlOMndEWERGYkJPcnFrYkI2eC1tTGdHbEU5VEtucjQzRlRIdHZxNnpfelBUNDYzRklOMm55Yl80VW9sd2JoTEFBdWdwM0VIeWN2UUdmM1c2cXJlUWtXVElaRGQ1ZmpvNUo0azBaY28zS1NnU1p0LUhKMy1TaTBMVGJqX2pZNXFDTVZ5YjFzTmtnQWh5OXhieTFYaEdzMzljajEzYlNjZmcyU1FQdlBzQmpHbWRON1hxU01PVkh2TnFZNGVIRE1Oem1wOExFa2lRYmNsUk1PMFlaVkkyME5OY1JpaEZEeE9GREp5enAyYWJVQ3U2Nnc?oc=5",
-   "summary": "Nvidia May Need to Slash 2027 Growth Forecast to Help Chip Stocks Find a Bottom, Says Analyst: 'Outright Negative' Benzinga",
-   "published": 1797244899,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797245461,
-   "id": "881ada8f4dc53e47",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f9600a54cb1aafb": {
-   "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-   "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.",
-   "published": 1797245407,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797246098,
-   "id": "9f9600a54cb1aafb",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "66b07c4b1650783b": {
-   "title": "Is Solana a Good Investment at $57? A Major Inflation Cut Is Coming",
-   "link": "https://bitcoinist.com/is-solana-a-good-investment/",
-   "summary": "SOL is trading about 80% below its record. A planned cut to future token issuance could improve the investment case, but falling fees complicate the outlook.",
-   "published": 1797245073,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797246098,
-   "id": "66b07c4b1650783b",
-   "score": 0.149,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f090c6110887d3d4": {
    "title": "BitGo’s Mike Belshe urges Bitcoin to adopt stateless post-quantum signatures - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFlaQVdwQVlnQjRrSlJfWW9EUlJFZm8zSktNM3FTMUplZGNCTUtOUmwyTy1VV0E4RFpuYll3WnNSOVZ1dmxveE15TG52c1BjU2RRd2hYWmVRYzdRT2kzODRnRk5ja0w2dUsySU91TFpodG5MQVpfN2QwdlNpWlFkaVFuQzR2QWZvbVYwTFlVaVVYNU9Uc0Ytc2JhUVhJNmxiTWt1alZR?oc=5",
@@ -130,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5b8742e004fbca5c": {
-   "title": "Cardano price Today at 6:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PVl9GRGdaaEF1UGVqYnZuS1R0QlZEeTFwNkZMaTJ0N2RhRTRTaUpSUVNNdU9RdjdRZno2MUQwdWJHZ00tYkZDZWNUbEM5bzUyTHhpNk1ZSE9HUGVmZWhUOXNuUFhqVVB5bHlRQXlFUFdORmdo?oc=5",
-   "summary": "Cardano price Today at 6:00 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1797245417,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797246098,
-   "id": "5b8742e004fbca5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
   },
   "5d050917cb26f91e": {
    "title": "Bitcoin, Ethereum And XRP Price Prediction This Week - CryptoRank",
@@ -170,61 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1ac5340fcf22bd7e": {
-   "title": "Litecoin price Today at 8:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52dDhnMzJqMDdsdzNuY0h6ZTcxeFV5dk9Gb3BKTTNRaE9nZ01NVkJCOE1ubHAzeWdoTDZuOGZQQmx2VVlCcmlzOEFOVnpZZHZYSjFaazNicGhwZk1Sb0p3MUI4azk0aXR2bXpBWmk1Vjc3QVRTOHc?oc=5",
-   "summary": "Litecoin price Today at 8:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1797245419,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797246098,
-   "id": "1ac5340fcf22bd7e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
-  },
-  "f2b892f187377cf8": {
-   "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWWlwcXVxVXFVN0NnbGFtZWQyX0hYbmZ2ekt2NEswWGVXUVVzbGloVk9uOHhxVXozSXM1dzdmWEp6UFJtdDIzSmk1d3IzVzQ4VjlYb2JJUDBjdUJkVEhRWnhVbzd4X01ydjlSdEhBQjVYTGdDT2JNdThrYzgtQklfQVRkLVlMcDg2aFBzTXhwYnE1MHp4bmFiM0poMzlIZ0FPTS1HZXNrbXNYaG5VMi1nazJzYW9ZTlZCTElCNUp3?oc=5",
-   "summary": "Bitwise lines up 10 crypto ETPs for Italy’s retail market TradingView",
-   "published": 1797245407,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797246098,
-   "id": "f2b892f187377cf8",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b2a3ba704e847a5a": {
-   "title": "Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZoZVl5SFBTNm1RZk05OUV6bGFRMVFNOEhiRjhuUUdaTE9oYzNVMnpwMWJ5S2ZocEZFSzNkaE1mT0dxTWRqWGZReTRteVcwWHhHVWVoN0JuMHI0ZWhyWlhYWFdKZTkwQ2xhUm9NdlN1aGF5cWV4NDdKbXkydlpocm5aSVI?oc=5",
-   "summary": "Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street Barron's",
-   "published": 1797245460,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797246098,
-   "id": "b2a3ba704e847a5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b472103eef3837df": {
    "title": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue? - Invezz",
@@ -2066,23 +1880,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "af618c3afd297ff8": {
-   "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm5kQ3dkRTJoZmZYZFZXUUhvRUhEV2c2Q2hQT2w4VHY3MzRpcVJVY2ZBbjdIVFJUN1RTSFVTZ3JXV2Z2NkVtNFB3MkE1Zjdpa3ltZWc1bFptaHpxdHliM3hBR3dPbGZJdk1QWTlSWFJwTjh1U0c4QVRLLVJwekVjanQ2TERnQjdzbF80N2JDaHNwRlh2cTFCZTVFeWg3N0k?oc=5",
-   "summary": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% Yahoo Finance",
-   "published": 1797245106,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797250253,
-   "id": "af618c3afd297ff8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "18019d8c1ebed970": {
    "title": "Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFdYVmFkdGJVNnMtNWJxemtWb29RNVQwUlpmMHlGd0VkU2VXQzZIZDZjbmJjQzRrLUp6aG5vQk9YZl9iVndiRlhrVTBjUTFkNE0waHdpbFhwYjh1eVpMR0NpMGlLMFpnWEV2RFN6X2k1aFZ4WlRCLTJDdmRYNkdLdzZSOGlBSDI5NGhDVGFaWHFxdGpXWU84bUg3TlBFbkU4ZlRDZ2Z2SWp0MkdkcjJualFpX0xjRmZzZVNRLUxHVEtHTndUNUxZ?oc=5",
@@ -2149,23 +1946,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2736f9a76c476805": {
-   "title": "Fed Rate Outlook 2027: US Inflation and January Decision - www.equiti.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFhNTC1Tenp3ZnN5bkxfbHhKNHVrRi1RS3hmQU5ab2tDRk1ZWXNEQnRtYmNOZ05Wd1RieTBzTnNfWGktMUpkYi1EaFU4SmtJYi1xQzk1RU0tWjhkZXlVQjVMTEdCVGhsREVwNDhyVjdPbFc5aWZYbHVkVU5aNWUyLURxNjlyUU1nUEZDVmpBOXE4V0M3dkF3RFFsVWVpak9XLXc?oc=5",
-   "summary": "Fed Rate Outlook 2027: US Inflation and January Decision www.equiti.com",
-   "published": 1797244973,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797250253,
-   "id": "2736f9a76c476805",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -2610,25 +2390,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "6a23af9b0c52960e": {
-   "title": "BitGo's Mike Belshe Says Bitcoin Should Size Blocks Around Quantum Signatures, Not Vice Versa - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUhOTDMtTnhKUVYzd1pRWW9UTm0yUjlRRGdDTnFsYmZjMVlhVzhqdU9pUElqeEdzdEpDc21lZFV5NnNWZ1VjeV9reGwtRnNlOVJFVkhZYW5oR0w3R1NNSS1WZll4N0J4VnBGR3FIeFQtZ2hJcjFIeFZ5QkpsLXRtVGhGSWRqeTFKbXdkbnlwODB4eWREM2dvM0dGMDRzNExOTnNzNnk1U2xmOGRqdC1fSmU2bzNSMTVIOXgtNg?oc=5",
-   "summary": "BitGo's Mike Belshe Says Bitcoin Should Size Blocks Around Quantum Signatures, Not Vice Versa unchainedcrypto.com",
-   "published": 1797245100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797251471,
-   "id": "6a23af9b0c52960e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1dee5cb412c39939": {
    "title": "Scaramucci Allowed for Bitcoin to Fall to $30,000 - Incrypted",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0WG5Nd1JLRUNwVVFHVTNFbWlJNTdYWmF0VHZHbTBEdWFySXkwZzdxbEtoOTEwRUw0ZU9WZ0xlbExUSlFSaVkwcUJHQlNwb2tvVS1RYUFzZnZma0NzdTJSY0dHX1MtbzBmWllhdWRsdmxWVzFfQnh4WFZCaDFIZw?oc=5",
@@ -2739,23 +2500,6 @@
    "kind": "krypto",
    "first_seen": 1797251471,
    "id": "96197ee6cd44190c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1a0e2c21fb758635": {
-   "title": "3 ways retail investors changed in 2026 — and what that means for stocks now - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGUyX1hLSzlnRG9NMXY0T3RXQmFXTGY1WHR0M2FhWEQ4RTlDbERoUHNaaDFjNm1lWldoS0hxQmJDRklsQXFSa0hnWGdCMU9Pa3NGRnl2SjJnZmJQQ1dFckQxUmp3emkxRUVIXzNGM25jRVJtdWMxWGlFVmE0WkQ2cDNGSExSYXM?oc=5",
-   "summary": "3 ways retail investors changed in 2026 — and what that means for stocks now Yahoo Finance UK",
-   "published": 1797245401,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797251471,
-   "id": "1a0e2c21fb758635",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -4129,23 +3873,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "d2763b44aac7d8a3": {
-   "title": "Blockchain.com Secures Full Digital Assets Exchange Registration from Nigeria SEC - FF News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnpHOERiMFJudlEzMXhTVGNLUGpGenRWOHRTUWVReFJVRlVrc3VuWlhZUXQxRVZqWGZUMU9qbmIyaGZmSGpkWDhWc0E4OWQySXdJRU1pdndPSWhzOW5LVFQ3cjQ3b0J0b0JVOUxsdUpIOXRwTEdaQWE5VWNzMDZMMEltSEVNTXd2UnFPd1RWbw?oc=5",
-   "summary": "Blockchain.com Secures Full Digital Assets Exchange Registration from Nigeria SEC FF News",
-   "published": 1797245428,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797253854,
-   "id": "d2763b44aac7d8a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c397f16b86d509fe": {
    "title": "Stablecoin Cross-Border Remittance: Kbank and SBI Plan - The Cryptonomist",
@@ -18761,27 +18488,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "caef90d123042bf5": {
-   "title": "Etherscan Servers Attacked: Warning to Ethereum Users About Fake Messages - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV25vVkJhbWNrLVFFYVdQbXFKNWIxdFVJTkd6bU4tdTdETVZHZEt3dm9IT1N0MzBOalpGSFA0ZS1UcjY4TXZHVmIxaUxJd3FPS3dMbWY4d285Y2J2ckIzMGVhTEwyWTQtNzJXTmtoQlg4ZDZWTmtKNi00alU0VjA2cFhybXpYWWY4alBUYVpsMW44UGVrb05GcXFkU1BNWWM3WWlSUmNCZ3VtczFYbGMxcw?oc=5",
-   "summary": "Etherscan Servers Attacked: Warning to Ethereum Users About Fake Messages Koin Bülteni",
-   "published": 1797244959,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797282027,
-   "id": "caef90d123042bf5",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -39076,7 +38782,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b5aa7e3eeab0f59c": {
    "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors - The Globe and Mail",
@@ -41510,7 +41216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6da85be041992dae": {
    "title": "‘I Think This Stock Would Soar’ if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
@@ -65317,7 +65023,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "76d11e5f7d07d2f3": {
    "title": "Chainlink vs Pyth Network | Blockworks Intel - Blockworks",
@@ -68846,6 +68552,280 @@
    "kind": "trhy",
    "first_seen": 1797417660,
    "id": "ce9a9e6697479ed3"
+  },
+  "0793a42be0276c55": {
+   "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+   "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+   "summary": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett.",
+   "published": 1797418140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797418261,
+   "id": "0793a42be0276c55",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c3c7d82274122ed": {
+   "title": "Bitcoin, Ether Bottom Signals Cite 39%, 24% Medians - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmJsLVV4RTZzZ3gzSEdZaUFQSjVaX2RKRlNqMkZ4V2FyT211MUZoZTZnMEZQR09aSTUtbDRpeE5BUEtQb1VhallhTlgtTjVLa0pFcnZ1Q0s5eHJEN0k2UkhQUmlmbW8teWJHQW9oejZMX2M2MnBPTFItWEd0RkRTZ2tUVEpiVmlrSDhtdzM0aWJ6MkhPa05feTVn?oc=5",
+   "summary": "Bitcoin, Ether Bottom Signals Cite 39%, 24% Medians shattered.io",
+   "published": 1797417901,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "5c3c7d82274122ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9a1829686da0d35": {
+   "title": "Beyond Bitcoin and Ethereum, what will drive crypto adoption in 2027? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ3ZRSnlVbjFXU194bU0xbzZYWWh1NVA5LThaRlctTGctUmFWd3RHdUx2YVBhLXBvSHlfT0NzakFaZ0VWbURLTjY0UzBYRFoyc3dCdmF1YmVfSHlxXzBiRmszbDJvQ3hVeEt5WXA4dTZ2WUJlQ05jQXl5TmRqMXM0Q2tTa2oxTzNkU09CbGRBY1hkUQ?oc=5",
+   "summary": "Beyond Bitcoin and Ethereum, what will drive crypto adoption in 2027? Crypto News",
+   "published": 1797417759,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "f9a1829686da0d35",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7f48bf7f69b626e": {
+   "title": "Bitmine adds 7,578 ETH, stretching its weekly buying run to 17 months - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaEVya3ktSWdINXV0Wm5IOGM2bXhNaWhBWlFWRThqM19idFBKV1RlWVhZOTI5RkZvcGJOVDhUTXBZbmlMUC03UVB1UUt1eW1TQjNBdWlWOHZOQWR5eUNweUJZclQwRGM1VURkWmZTS3VudVBaWWw0TkJFOXhhelh0aEU5NTg?oc=5",
+   "summary": "Bitmine adds 7,578 ETH, stretching its weekly buying run to 17 months CryptoRank",
+   "published": 1797410179,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "f7f48bf7f69b626e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "492e1e3d15a1fcb0": {
+   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
+   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
+   "published": 1797350520,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "492e1e3d15a1fcb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ca809b1261d7df98": {
+   "title": "Roman Storm Ruling Set for January 8, 2027 on Acquittal Motion - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFV5ZGZCTWhXQ0tCRS11ZG1BeDQ1aVFtVDdHb0EyTXdvbDJQVVFIQUNSVWxqM1VPY1FBSTM4cU45YzVOS21LUzZ1ODhfbE5uWnRwRFFiVllfbnlRdlgxQmdwa2wxOHV1aUExczJpS1VkRTlKYnhyN3JhU1JDMU42Mw?oc=5",
+   "summary": "Roman Storm Ruling Set for January 8, 2027 on Acquittal Motion CoinGabbar",
+   "published": 1797417000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "ca809b1261d7df98",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78ea2fc25a7ff9a5": {
+   "title": "Chainlink is delivering NYSE real-time quotes a... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa0VSNENTV0pjWU1HT3NQTkdndkIzMlRlanBGV1RyRmhOQzVtVjJZRnFSc1BOcFRvUERtRjVYZy12Y0dRcms1YVNoWUNXMG4zanJETjJoN01KSGUtVjZhTVZjajBqcHI5My1TZTBrdndZcDBNTWIxd1MzaWtyV1dfeWJ1NHhBdHNsekJz?oc=5",
+   "summary": "Chainlink is delivering NYSE real-time quotes a... Pluang",
+   "published": 1797414838,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "78ea2fc25a7ff9a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37706216889da502": {
+   "title": "Cincinnati vs Alabama - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzBvb0JRMFJGdUpsYkhyQ0NtOG9aZUptZmVwN1lTUTNKX1lNT3J5UjNRdVZVMXc5V0doN0pudFVUVHlCdTkwbDdVOEo1TWN4aklEdkRLdjVYZVUzSE5uVjZCc0d6R2tjVFVNZXhOQ1gzSDhndmlSakhVV0toTWRnSEVTOXljTUdzMUdNb24yNmZHWU9HM0hTQm1pek5veDV1bGlBWENXdWlJRGl3V0JfZGwtUGozak05M3c?oc=5",
+   "summary": "Cincinnati vs Alabama Coinbase",
+   "published": 1797417946,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "37706216889da502",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de6dca89a4b7286e": {
+   "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zZE9lVVpMaTRTRFZyTGNJQWZLbFF6R2YtTkVvZjNKSXltV2pqdGRnenpzSkVfYUtQWlo1LXFlSmlYN0tHT0lZOEJR?oc=5",
+   "summary": "Sell AVAX (Avalanche): Cash Out to a Bank or Card Bitcoin.com",
+   "published": 1797391800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "de6dca89a4b7286e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f61c30d0d2cbd8d6": {
+   "title": "Calgary vs Buffalo - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUHVxNlpxSjFuLUZfTDh6Y1U4MlNIbEo1Zk1KT1RLdks5S0owaWpoMm5OLW1mQ2hSX1NmY0JJdW4xVUpBVWYwaXEtTTRpd3hldkoyT3FyZVhRY01tTWdESV9NM05jYUs4dVpPeFNJV3RnbjNGM29kYS1kTHl0Vjdmc1FvcGkxT1JZeVpoOXN4c1pmS1hsYTNscG5vWllVaEZmbHRQeGZsLXBDSGF2WlIyaVJISS0?oc=5",
+   "summary": "Calgary vs Buffalo Coinbase",
+   "published": 1797349620,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797418261,
+   "id": "f61c30d0d2cbd8d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a794ab98050c8470": {
+   "title": "Crypto Companies Face a New Compliance Challenge as US Regulatory Rules Remain Unsettled - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFcxR1M3VGpnekRhNFV5Z1UtUXBiSXlYUlduR3U4YWl3WUJ3SFkzRWpSdEZzSUJJUmNJa2xuUVcwWTNodndhY3N5SFNGRmpLU240aWN4TENCMklCOWFZVnNKb3V1NVd5NXZuVHM3VjUxQlM5UDZNRjdOLXJiazVIb0N4cTcwXzZPR1hzcmNxMW10TFVLbFZSYWk1TkQ1dUQ5SEhjSTAxcDFhVU03dnd3OU5zSQ?oc=5",
+   "summary": "Crypto Companies Face a New Compliance Challenge as US Regulatory Rules Remain Unsettled TechBullion",
+   "published": 1797417836,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797418261,
+   "id": "a794ab98050c8470",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3cdbe19c5f00972": {
+   "title": "Triple-A Obtains Full Regulatory Licence in Dubai to Expand Stablecoin Payments - Gadgets 360",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbjk4Z1ZHRG82T2xLNEhxVnBaMExTVnhXc0lHT18zeUtyeEFXc1BLVVVvTHBHMnZIN0VjcGdDa1J2dnRiRUlUbnJIb3R3bW5jSnVJYUZ0YldQUEFINTkzblhxQzh4MHd1UmdxeENtdEN1WTE0ak5jWUJJelhXSzFLZXlsWDVjalh0WTlTSmNDR0dqSTh5cDQxVXdiWFBqN3k0Y2RVTEV3TkVmRnB1ckFucDVrT3czTmFjX1AyeDZmTHB4Nk8wMTl1ZEh5cVR4bXU2Zl9zODlWX2lUdi1ic3ZmNFEwd0p2R19lZVFmcU5sWUFSOTRmVTNBR19HZnZyX1J3S2xJQUZtQ01oTmfSAZACQVVfeXFMUFh5N1REaWV6QjFlcW5OS2M5SHM4TkNPSUE2Zk9lWjBpME1lYlREOGJWY0pNYVZIZ3BuSXJ1ZTFDNDJQc3l0V24yNlRIaXc5ZUpsaTBDV2hhQzZ1aktXWm1xTGNpMWtSa3ZoWWtpM083OUIzVW5yYVJIMDBEaXRlMTVaOFJ5TDliZUhxUFdtS3RMbXBTNTN4RVo0QzVNVUVSQjVPUjd5WlppZ0NDZ083bVhESmdIUHBJRWM4WWVwbVBibXhCbXljS1l5bTI2R3dKc0RQcjNjZlhmLUI3by1hamh0eDdaZXcxZkhObktoQzFOeERhNm1WQWZpNDh1aWQ2OWNlX08yazBacFlCX0hpaUU?oc=5",
+   "summary": "Triple-A Obtains Full Regulatory Licence in Dubai to Expand Stablecoin Payments Gadgets 360",
+   "published": 1797417555,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797418261,
+   "id": "c3cdbe19c5f00972",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbe0fe9b79e270a6": {
+   "title": "Nvidia stock halves from October peak: More pain ahead? - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUW82Sm05anZqU3VKcU5wZm9za2ZtT1Z0NG5pUTk1VzJSNzFaRGtweWd5OEJEemtKYzB6Qy1KdDVOMUw0M3hsYk9XRFozTDkwWDItRDgxN3lHR0c1NTgza2RYb2R0aFdZeVJMYm5hVGlrVncwT0xKY25WbVRsUHdhRw?oc=5",
+   "summary": "Nvidia stock halves from October peak: More pain ahead? Seeking Alpha",
+   "published": 1797418036,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797418261,
+   "id": "cbe0fe9b79e270a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b88d45c61b3a9dd6": {
+   "title": "What's Going On With NVIDIA Stock Wednesday? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUNUNEpIeUlrY3ZtR1ZVZ1JYOVUwMF90YlFjT1Fab0hWT004OVhLYnZfQTdmYWphSTlXdXlhQ2JmUWc5YzY2TFNFV05vWFpfSjVucFlxM3lCOUU2UXlQRXhMXy1Wb1lwUjB3WmxnWHFsSFBOTzNyLU1ZTlRyREVMaU5rTXV0MUMyUGhBR1V3Z0pJU1RqMGVLYkFoS2oxdw?oc=5",
+   "summary": "What's Going On With NVIDIA Stock Wednesday? Benzinga",
+   "published": 1797417943,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797418261,
+   "id": "b88d45c61b3a9dd6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c0163ae60e724ec0": {
+   "title": "Silver (XAG) Forecast: Dollar Rally and Fed Rate Bets Keep Sellers in Control - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdERvNWRnUFFKNVJoX3h3d0RqUnZDcUhXazBHU3RrdVlIc1JQcEtvakRHRmVfMnhzOFFwT2JvSzFLUHFfMFNsMXRkQlNneVdvNGhXa3l5c21FdlpkSG11VTZHeHFXSlVFWVZiWWpNQlJWTE01WU1sNXRlZkFrd25jd3NqM0FpNDNPWURLSTlnd2g1OU8wN0xvZ3BjVXBORE8td0V4bWlPVjU2WVJOVTNpVHNiR1VELXN1RlJ5S3BUNFJuQ28?oc=5",
+   "summary": "Silver (XAG) Forecast: Dollar Rally and Fed Rate Bets Keep Sellers in Control FXEmpire",
+   "published": 1797416299,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797418261,
+   "id": "c0163ae60e724ec0",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
