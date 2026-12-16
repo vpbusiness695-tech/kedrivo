@@ -59,25 +59,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a72b95e636a6ce06": {
-   "title": "Federal Reserve Officials Doubt Crypto’s Future - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoV2pWaTdEYmVoMjZpOWtQS0pja2hubzJJX1pDOGJuMHRWZTFmVWRITlF5ZGJkZDNhVmZna0hpQTg5TlFXZVFGRHdrUVlmeWhhTVZCQlR0bFpnejNRRkJ0UVdCd0VERUh3MFhqMng2UW5RV3F2OFRlaUlMaw?oc=5",
-   "summary": "Federal Reserve Officials Doubt Crypto’s Future Coinfomania",
-   "published": 1797218903,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797220258,
-   "id": "a72b95e636a6ce06",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "104822b79f7332d4": {
    "title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17",
    "link": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
@@ -674,23 +655,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "915391ce5d38517f": {
-   "title": "‘Not Crypto’: Fed’s Neel Kashkari Says AI Shows No Signs of ‘Complete Bubble’ but Expects ‘Short-Term Hiccups’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQckNjcmlqZ0w1bmVndUlhM09EUmp4ejlnWjlZMVJQclhyZUxqOFBsMmc1WEtjU3Nad2Y2U0ZvTUs5RUZHRFdhX0Z2Y1Rtb1o5UkE1dkVodTRZRTFnemdwQUVjTUw0ajRBdXZNMFFLc1ltOFhoS19VYms0THJVSjBXaWZ0RGJxRC1BaHBxS09PbjFHMk9DZEJB?oc=5",
-   "summary": "‘Not Crypto’: Fed’s Neel Kashkari Says AI Shows No Signs of ‘Complete Bubble’ but Expects ‘Short-Term Hiccups’ Yahoo Finance",
-   "published": 1797218580,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797223864,
-   "id": "915391ce5d38517f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2a10fa8d2b661474": {
    "title": "Bitcoin’s AI Security Gap: Cathie Wood Backs MIT Researcher’s Concerns– Coinbase’s Armstrong Backs Upgrades - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWZZd19aVmxvZkxiTEc5OG1WTWV4eW9IazRsbWJXSDU0ZlZwZ2liQVVrZklYLWo3RjkwMUJSVDF3enVDYjRxS1VVNW5hSnNhVjlZSm15TEFfR0lYNERuSDEzVFZzZ1h5M2J6Q2xDNEZxMUdvR0JvYlVtTno5Q09kV0xOclIzTGNhUERwQk1Qd281RW9vRDlyLW9WRQ?oc=5",
@@ -742,25 +706,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9bff73dd3beee2ff": {
-   "title": "Ethereum (ETHUSD) Holds Above Its Simple Moving Average Support – Analysis –14-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORGJQRDBzemN2cDNISDIzZzdBWlpZcE8ydlpZZVJIOWxXMW9EdWs2bDlUVG9JN0lwM1JhbkRneFMtOUhzT2FZYi1XQmdYeGdLd0VWd0ZwSUJqVUpkcnlyWlY4YlpycHYzMGx4WV8xYXNvOUdzc3JTRUlIek5kZW1qU0VpQktrQ2dxQnhoS2toOUlLQ1ZSVDVsMkh4N3dTVnVKWHBmMEtHSFNBUGF6Mmc5ZHlsS2c3SHRZdDYxQjNjNHVNcmpVTlpOd2Rrd0ZFWURLdHlpNTlCX1Nwa21xSUpjdzZRSVJzUQ?oc=5",
-   "summary": "Ethereum (ETHUSD) Holds Above Its Simple Moving Average Support – Analysis –14-12-2026 Economies.com",
-   "published": 1797218946,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797224489,
-   "id": "9bff73dd3beee2ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -2817,25 +2762,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "64c32fd3050fc67b": {
-   "title": "Bitcoin $100K in 2027: Grayscale Finds 28% Odds 'Strikingly Conservative' - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFNpcllRaWVEc1VWamUwdTk3bmloOUlzRTIwYm5YYjZpdzhvYnVzUlJ0UG1paTh1MkliRlhKTldfTUdyZlZVM1VLdjFnU3ZkYmM5eWJnQWtpYUxGS3MwZWxTYWJzM1N5S3JvUWJjZ0dYMTMzM0VEcWpPbjVOMVB5V2dXSjNXZ0g1SFNweldWY2FMMENPS0FLQU9kWHIzS1VKOXhHdmFB?oc=5",
-   "summary": "Bitcoin $100K in 2027: Grayscale Finds 28% Odds 'Strikingly Conservative' Bitcoin News",
-   "published": 1797219000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797230470,
-   "id": "64c32fd3050fc67b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -23356,25 +23282,6 @@
     "ETH",
     "SOL",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fda45ec2ca2399f5": {
-   "title": "EFG Bank completes first live Solana tokenised trades - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnlyaEcyQjVKRmo4OGhYLUNOMmhmVzNwbkJ2MjViR2R6bDN5c3NHdGV3Qmh5a2pUTXExbWpyelNxSVBWZnZ6TkFpS2dEWWtyUUR3UVFaSGlEeEdIZVJOVmgwUkgyaEd4bnJpRkk5cWFwZUQxdWU0Ujl1TndPYVlHTFhKbEdkWmpUeFF5bnY0aw?oc=5",
-   "summary": "EFG Bank completes first live Solana tokenised trades grafa.com",
-   "published": 1797218641,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797267059,
-   "id": "fda45ec2ca2399f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -54476,7 +54383,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "08858c734ea726d7": {
    "title": "Ethereum Price Forecast Ahead of Glamsterdam Upgrade on Hoodi Testnet: Will ETH Rally? - Cryptonews.net",
@@ -55692,7 +55599,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "98810e7a090d5cc6": {
    "title": "1 XRP to XPAY - Ripple to xpayllc Live Exchange Rate - Bleap",
@@ -60256,7 +60163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a21d6984b309d27f": {
    "title": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 - LiteFinance",
@@ -60729,7 +60636,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2f1309d9c192fb1e": {
    "title": "1 MCSTR to BNB - McDonald’s Strategy to Binance Coin Live Exchange Rate - Bleap",
@@ -63164,7 +63071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -64070,7 +63977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "9a259c4ed4cfa50e": {
    "title": "1 BALLCHY to XRP - Ballchy to Ripple Live Exchange Rate - Bleap",
@@ -64562,7 +64469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "fc1c30003dec9351": {
    "title": "1 TERRAZZO to BNB - Terrazzo to Binance Coin Live Exchange Rate - Bleap",
@@ -64970,7 +64877,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "442440478d77264f": {
    "title": "Bloomberg Strategist McGlone Issues Year-End Warning for Bitcoin and Stock Markets - Kriptofoni",
@@ -65103,7 +65010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "c4a222e628296273": {
    "title": "1 HAMUNIGIRI to SOL - はむにぎり to Solana Live Exchange Rate - Bleap",
@@ -65122,7 +65029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "885e7c307aff69b0": {
    "title": "1 ENERGY to XRP - Energy Coin to Ripple Live Exchange Rate - Bleap",
@@ -66265,7 +66172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "07c8f4c82edc9cb2": {
    "title": "1 BOX to SOL - Stonkbox to Solana Live Exchange Rate - Bleap",
@@ -67087,7 +66994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 3
   },
   "96d6ad8d18553b4a": {
    "title": "Prediction: What Could $10,000 in XRP Be Worth by 2030? - 24/7 Wall St.",
@@ -67167,7 +67074,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "75a4f2d28e10c353": {
    "title": "BlackRock Sees a $319 Trillion Opportunity Coming to Crypto - BeInCrypto",
@@ -67916,7 +67823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c2e08a8e567218fe": {
    "title": "1 BNB to BRIT - Binance Coin to Britcoin Live Exchange Rate - Bleap",
@@ -68141,7 +68048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "2b9c5a3b924ea392": {
    "title": "Could Shiba Inu Still Gain 1,000% After Falling 96% From Its All-Time High? - 24/7 Wall St.",
@@ -68361,7 +68268,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "95568fa8cf8256fe": {
    "title": "1 BLUVVY to XRP - Bluvvy to Ripple Live Exchange Rate - Bleap",
@@ -68489,7 +68396,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0f120be66ca7a326": {
    "title": "What $1,000 in Bitcoin, XRP or Ethereum 5 Years Ago Is Worth Today - 24/7 Wall St.",
@@ -68848,7 +68755,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a38d412a6100afa1": {
    "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Kitco",
@@ -69093,7 +69000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "52d24b1befd253e8": {
    "title": "A Historical Range Edge Frames LINK's $6.87 Market Reading in CMC Data - CoinMarketCap",
@@ -69206,7 +69113,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7baa3377c56dfb54": {
    "title": "Grayscale Ethereum Staking ETF (ETHE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -69318,7 +69225,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8f38d43586721fef": {
    "title": "Nvidia Stock Hits an 18-Month Low as Company Reportedly Halts AI Chip Shipments to China - Coinpaper",
@@ -69506,7 +69413,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "794fbeb0facfda38": {
    "title": "1 HAMUNIGIRI to XRP - はむにぎり to Ripple Live Exchange Rate - Bleap",
@@ -69525,7 +69432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "b7a48439084f2ed8": {
    "title": "1 BNB to TENEO - Binance Coin to Teneo Protocol Live Exchange Rate - Bleap",
@@ -69620,7 +69527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "69cb18f097fc230f": {
    "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Globe and Mail",
@@ -69639,7 +69546,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "887dbb61e0e09f62": {
    "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today? - Yahoo Finance",
@@ -69862,7 +69769,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "68ab37b23e11eb3f": {
    "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed - Yahoo Finance",
@@ -70408,7 +70315,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4ccd130812ea1716": {
    "title": "Why is NVIDIA stock falling after-hours today? - Investing.com",
@@ -70445,6 +70352,170 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e5931d9231f613e4": {
+   "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlYanY3NkJRelRILWp1cnpNZXB0OTV3Nm1oSkVZOWtVNTZ0T0x2Ynd0M2dWaW41TU9IUk5sTmRfV2IwWmd6VGVGbllCbVBKTlNUVm12OWp4ZE82dG1weTZLdmV1YlBhZXZ4ajc1a3pubWpHTlJVWHdobldYdzQ4VEIySlBfOC1TaE80YmUzSHJRRFdLSmdXYmZkamlwUkduMGMwcndEZXduUURjeE9RT0Z6UWVwZw?oc=5",
+   "summary": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks CoinDesk",
+   "published": 1797391200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797391873,
+   "id": "e5931d9231f613e4",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca186d3801be105c": {
+   "title": "Bitcoin supply exposed to AI and quantum threats falls by 880,000 BTC — CryptoQuant - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHZ0STJ1Z0FVZFBwQjZnZlhkbTY1bEU0dm5nRGZmaThUMjNYSkxQRFhwOWM0My1FdkhmWUdoRXF5TjZFZkNxQzRWUUl4cm54SmM2X01FbkgzZm91dGxvMUloV2wxQ2pNY0FyTWVKaDFwZXNZRXo5Y3VPRy1yak9mT1MzaTZXLUNDS3VSUDhfT3pwclR6NXlqQXdleEZYUzR4OFlaNHU5VDRXSmoyVVdvZkRWNDd4VG1janc5WGZUbVVSbkdOWkRKcG5RR2djYXhac1NNR2h2NDQ?oc=5",
+   "summary": "Bitcoin supply exposed to AI and quantum threats falls by 880,000 BTC — CryptoQuant FXStreet",
+   "published": 1797391596,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797391873,
+   "id": "ca186d3801be105c",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63e953ab7dc3a79d": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could Be Nearing Its End' - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZlFDQkRtXzV5V1pwbXMtTWNSOVdtek5pT2MwcENvUXVxeUVrbzI4d1V0ZkZWZWZxNVFqeUQ5cEZ1RmkzODJsb0xHb0lCdVA4bWk1RE85Wm9wQllSd0NSV21WZGNpc1B6cjNzYkRPbVFaaUJib0hZdjBOYmlPSm5zU19naXY5ZUt1X0duU3JfSnhDOUFDMlFaUzJiWXcwblZxX3oxZ2wwNFY0V3JYVnF2dVdNazdjclp1NGcxVG9XR3l5RnZPTWxCeTEtclJ1Z3V1QTNjaUwtcGJ1YUpyLXNnX3Q2RlA2Qll6dFZJbXg2U2dHdnBkVlgtZjlrUGxTRTBWaVprUG94SjRwdw?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could Be Nearing Its End' TradingView",
+   "published": 1797386880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797391873,
+   "id": "63e953ab7dc3a79d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "01249d882db6ef9f": {
+   "title": "0.5 SOL to JUPSOL - Solana to Jupiter Staked SOL Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Y2dkVDR3bHhDVnVtRmJsYnpzOE5nYTdyVnhUUEE5ZFRLajFHU3BsTkVkcV9yTzVkZEpzWlNIN3Rfand5UzJGZFZQSTBUN2lFdkRRWUE2ZTR3TUFWWV8tWFB2YVJRRl94UFZEcQ?oc=5",
+   "summary": "0.5 SOL to JUPSOL - Solana to Jupiter Staked SOL Live Exchange Rate Bleap",
+   "published": 1797372071,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797391873,
+   "id": "01249d882db6ef9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dea5a41948c64c55": {
+   "title": "United States dollar - Ripple (USD - XRP) price chart - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHd0JiaFduMWhEemxnQ0ZsTUhGUWtEWW1kcm5WaHZCd20xbXRKLUlHSUhKTzVOeXkzT004dEVfT0xnR19DWV95MkxJcnhxakprWWhSWUZxSFNTSG5oeF9ELW1EX1o?oc=5",
+   "summary": "United States dollar - Ripple (USD - XRP) price chart Business Insider",
+   "published": 1797338999,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797391873,
+   "id": "dea5a41948c64c55",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c16ef019b1b26e9": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlNkbDhzTTVad0szYmkzRi1yVGdDdmY3RWk2Mmo5SW9wRklTNTVxbHdRX0pWRGNuTWU5eUdQdFRmVW5XQ1FHX21DS3QtdzBuT29IdHRGNUptM2RLS1RxME9pWjBXRzZGNE9QWnFEdmk5R2x3Q1RYVGpHTXRNX3Q3NmhrU093VktxWXJrakpRYktldXNPVjVsSGUxVk51XzA?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Irish Sun",
+   "published": 1797385057,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797391873,
+   "id": "1c16ef019b1b26e9",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6c6bf6d9e9f77b4b": {
+   "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYWxCSUlVajZESXFwQklxVXg3ODJINzNiNU5uT1RuQ3NId094T2YzOHE0WXpLTERtdjFjenpWQlBDUGlYa1dKYWtONTd4RURaeW5ua21MMmY4S013bnM5UEZCQkhDSGpWUDlBZjlZejQ4ZnZTNVJ3VVBPd3IwamktWGdrTlZFSlZWRjFXTEtxV3dWV0RjQnBqSnZHMWpLdTBILXFqT3pNTDZWdERqM1NRbEl4ZGFPZEVGX09halRwVTV4SXpCT3JEajR6bDgyQ3cwSDV5emxqZExnMlNnWWFXbGZCWENDNTVVN1FZb19QSQ?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 The Globe and Mail",
+   "published": 1797387618,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797391873,
+   "id": "6c6bf6d9e9f77b4b",
+   "score": 0.874,
+   "words": [
+    "record high"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "383b48f732e6b0a4": {
+   "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSkZTa1VtWUczMld5TlFqemNqZDRmRXI1Y3VBOW9YY1UtQXp6QlVQZE9HZGxaMnpNb2NCdFl4WDN3MXktRVoxQWxKX0t0M09tRUdRMVhZTXFkZXZrbDBBWTUtdlJPcUFUVWUwTkVZS2dEcFVkdW5fU0VOcHZCaHJrbTdSbUhKU0phcW9HT1daMFMtZ184WnVxTGVnTXJQYUxHbzExT2NqWWRtYlJ6dDRwZ2lSYlhMR0x5UFlPZHVHakhwNEpjMU5IOXowbVk4LUlpMjQ1S2NtdnVKZWNENFlRcFFkcm50VnJWSWFiRkFB?oc=5",
+   "summary": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? The Globe and Mail",
+   "published": 1797384262,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797391873,
+   "id": "383b48f732e6b0a4",
+   "score": -0.834,
+   "words": [
+    "crash",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
