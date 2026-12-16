@@ -16,15 +16,15 @@
    "risk_usd": 10.32,
    "notional": 636.56,
    "entry_ts": 1797421259,
-   "checked": 1797441645,
+   "checked": 1797442282,
    "reason": "„Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This “; sentiment DOGE +0,02 (14 zpráv za 24 h); trend: cena 0,0437 $ pod 50h průměrem 0,0446 $; RSI 14: 38",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 7.07,
-   "unrealized": 12.14,
-   "last_price": 0.04292,
+   "unrealized": 13.74,
+   "last_price": 0.0427,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 10.38,
    "notional": 902.44,
    "entry_ts": 1797441060,
-   "checked": 1797441645,
+   "checked": 1797442282,
    "reason": "„Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com“; sentiment XRP −0,22 (19 zpráv za 24 h); trend: cena 0,7233 $ pod 50h průměrem 0,7410 $; RSI 14: 31",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.64,
-   "last_price": 0.7223,
+   "unrealized": 5.26,
+   "last_price": 0.7186,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -6384,14 +6384,14 @@
   ],
   [
    1797439266,
-   2088.05
+   2094.27
   ]
  ],
  "next_id": 82,
  "streak_reset": 1797334320,
  "pause_until": 1797420720,
  "equity_last": [
-  1797441645,
-  2088.05
+  1797442282,
+  2094.27
  ]
 }
