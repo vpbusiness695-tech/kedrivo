@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 238,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 427.64,
+   "sl": 432.58058135692795,
+   "sl_initial": 432.58058135692795,
+   "tp1": 420.22912796460804,
+   "tp2": 417.75883728614406,
+   "tp": 417.75883728614406,
+   "qty": 1.7411528189552614,
+   "qty_open": 1.7411528189552614,
+   "risk_usd": 9.65,
+   "notional": 744.59,
+   "entry_ts": 1797421259,
+   "checked": 1797421259,
+   "reason": "„Binance Coin weekly forecast: Support comes into focus after a stretched decline - Traders“; sentiment BNB −0,35 (2 zpráv za 24 h); trend: cena 426,83 $ pod 50h průměrem 432,38 $; RSI 14: 32",
+   "quality": 62,
+   "trend_ok": true,
+   "suggestion_id": "249",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.52,
+   "last_price": 427.64,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin weekly forecast: Support comes into focus after a stretched decline - Traders Union",
+   "fees": 0.372293,
+   "slippage": 0.148917,
+   "funding": 0.0,
+   "funding_ts": 1797421259,
+   "trailing": false,
+   "atr": 3.2937209046186395,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "RSI 28 je přeprodané, skóre kvality 58 < 60, jen 2 zpráv za 24 h (plná váha od 5)"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -16486,9 +16545,13 @@
   [
    1797420055,
    1388.99
+  ],
+  [
+   1797423667,
+   1388.99
   ]
  ],
- "next_id": 238,
+ "next_id": 239,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
