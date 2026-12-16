@@ -99,12 +99,10 @@
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
-   "since": 1797261559,
-   "until": 1797268759,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797407470,
+   "until": 1797414670,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",

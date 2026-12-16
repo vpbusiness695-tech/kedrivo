@@ -1,79 +1,5 @@
 {
  "articles": {
-  "f774048644417c70": {
-   "title": "GameStop reportedly sells entire Bitcoin holdings, questions treasury model - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdU9DdDBDNlJBT1dsYlExSlpLdWE2M01LczVxNGFXdnNja19xeEdYRWJWMnlhaU5xd0E0VVd5X0lucXJTdjVwOE1SNUg0b0ZIc0R5OXpOaUlscWpJZURCSXV2b2R5RU1OUFRmM3hHdXFMNXhFSHhrUzNMM0o1X2FLNWNSMkxOYmt0QXlBdWpKcGNCSklKaTVZczdZWkZVaGphVWxLdQ?oc=5",
-   "summary": "GameStop reportedly sells entire Bitcoin holdings, questions treasury model Crypto Briefing",
-   "published": 1797234269,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797234653,
-   "id": "f774048644417c70",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba150052e6bf7cd5": {
-   "title": "Bitcoin Starts the New Week Around $47,500, Market Grew with Extreme Fear - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMWFjZEtsN2FNTXBNLU1iaVpTYXhsc2tEYnFNZzZRVHN5bUJjZENqZVV1NUh0T2N3T3BJUkhORExpMVZYakZMcjB6UUt0ZUdaMWJUNVJQZVo?oc=5",
-   "summary": "Bitcoin Starts the New Week Around $47,500, Market Grew with Extreme Fear Cryptonews.net",
-   "published": 1797234477,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797234653,
-   "id": "ba150052e6bf7cd5",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aece2b0f2a44e910": {
-   "title": "Nvidia: Is the Stock a Bargain or a Falling Knife? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1AwbkFWY2FwRlVBRU9hR1ZScHduWm5rd3dvczlPcnViSUFHZEl5aV9UTHJ4X0x1c0MxQ1VOOThubHhUbUctNTRHUWtmTkNJWDNMRWJQSFJtOWRDOGNxV1VxRXJ2UkJhUmdDb1EtQnRIUlYwOTlnSDFBQW9PZ3lxbmpydGxPYVdMVFVxRWZ1Uk9ONUF4NHZDNg?oc=5",
-   "summary": "Nvidia: Is the Stock a Bargain or a Falling Knife? Investing.com",
-   "published": 1797234075,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797234653,
-   "id": "aece2b0f2a44e910",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5c784c639834ba53": {
-   "title": "Gold Slips on Fed Rate-hike Fears; Inflation Data in Focus - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yVlQ2TkYtbUw1dU5USWpTYXU2YmpCRjlOLW9Hd0E1aHhOZExrZ0pPQnY0b2R1SE5meDNJamxrX2lxS0RDd3JKZDB5QXljczVMSUIw?oc=5",
-   "summary": "Gold Slips on Fed Rate-hike Fears; Inflation Data in Focus شبكة تواصل الإخبارية",
-   "published": 1797234219,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797234653,
-   "id": "5c784c639834ba53",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "9ed860a594af1d4d": {
    "title": "South Korea to Launch Three Free Public AI Assistants",
    "link": "https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants",
@@ -112,25 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "01ad0593729a645c": {
-   "title": "5 key events that could trigger Bitcoin price volatility: Crypto week ahead - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kdWxYODNvZzdER0s3SnN0Nl85YlNxQnd6UU1EZHJIbFFyYy1tckdlb1RndXh4emt2UGJ5UEMzdjRrVHNqU1VXZVgydWdYMnRNdVRkY2VIWVllWUlEcnNRREs3Tk12WEdfRWQzb3Bmbl8?oc=5",
-   "summary": "5 key events that could trigger Bitcoin price volatility: Crypto week ahead Crypto News",
-   "published": 1797234600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797235290,
-   "id": "01ad0593729a645c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d81a4ecf1c0df2a": {
    "title": "Ethereum price prediction: Can buyers clear $1,500 as staking exit queue grows? - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEFOQW9JVHU1U3BQa3RqMzdidVFaX0o2d2h6T1h5aUFQYW5NQTh5NTZTMW1PelMzZnI3WWNJNmtOejBybE9nQTJMckNyVElEaklOUVJKVmxvMVBaSlFRNWFOX0VEODRwck5VZzhQWTU5U3llYjFscE1mdHBxNk1sUEwwNHpsaHl0VzV2MlNxVWl2Wm5S?oc=5",
@@ -144,44 +51,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "95e7b91921130666": {
-   "title": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlFOY21HcHhsb05YRElKRmdHa2c4bWlQN1NEeXJlSzBOSk1tWi1VMDlJWldpSGpHRi1zQnhBMjAtUGJBRm5lR1l2WVlaVTlXNXoxcVpLcjVQQnVuWjF2R2hBWGZXbUNmUkVMQ3ZGVEhPVDJQeXVJWktNQTlxQjJMeGFjT0NHMUt4U0RfcEhvNkdLY2FfTzNjd2R3?oc=5",
-   "summary": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model? Yahoo Finance",
-   "published": 1797234600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797235861,
-   "id": "95e7b91921130666",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cda69c1dd0d4aed0": {
-   "title": "Trump Media moves $21.35M in Bitcoin to Binance amid debt pressures - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczJyRzFXWl93Q0wyY19McVpEV3EyMVpRWUJYOThwRXRLQ1F4SkZUWlh6VThDZnRvQ3FzRDV1YTZ5OFQ1cER3b3NOM3dFaHFTRzltQVFmTnM5czQ3OXVTY1B6djFPNGpYQWJDUS0zU0ZVdkd0alJ5eTdRaEQtQWVpcktKSDB0dFlCdnlQT1hYYk4?oc=5",
-   "summary": "Trump Media moves $21.35M in Bitcoin to Binance amid debt pressures Crypto News",
-   "published": 1797234540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797235861,
-   "id": "cda69c1dd0d4aed0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -522,27 +391,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8c0ec21e4da4915e": {
-   "title": "Analyst Who Predicted Bitcoin’s Sharp Drop Is Watching One Level for a Bottom - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlZfWVIxbmpVRzFCRnMxTVJFSkZ2NWsyUzlsX3JLbW9FV2FydVNRR3ZQUTZXME9aaUpxT1FiTFpEblNEeEtRRnNIU0dJdlFvUTN3U21MMndZaFMtTnVVRnE0U3NxM1FTNjR0R0hMOHpiRG9zZVJ6Mmw2MDlYMHMyaTZvLUZVaElyMmxlZFpIRlBDYm1kVl9zbmpGWEpIRW1PT2ZOaXdoOUliVUtWZDNHckg4eEVpZw?oc=5",
-   "summary": "Analyst Who Predicted Bitcoin’s Sharp Drop Is Watching One Level for a Bottom Koin Bülteni",
-   "published": 1797234097,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797237069,
-   "id": "8c0ec21e4da4915e",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "029715ff3e00e06b": {
    "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake - The Block",
@@ -3853,23 +3701,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3849631783540b7f": {
-   "title": "Gold Slips on Fed Rate-hike Fears; Inflation Data in Focus - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGVkUkNkb2I2SkxoLXZaeU5PWks4a2tLSkdobWFzbVlfTkV1TVdqRVZCOWZVVjhaLVVGQ1dkZmxCc1pLNF9PNTN6SkN0Mm85cl9iVkpaXzV3aWphNlVtd3FQUUxQSG54Tk8xbWJIZW5VQThmQXhBdXh2Nkw5NmJ4bk9yVWRtQlNOWUo5QTF1eVZ4d3BZUEtlQ29JRQ?oc=5",
-   "summary": "Gold Slips on Fed Rate-hike Fears; Inflation Data in Focus ASHARQ AL-AWSAT English",
-   "published": 1797234197,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797246668,
-   "id": "3849631783540b7f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "99af78966517e6bd": {
    "title": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster - Chicago Tribune",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcTZDUnM4TmVKZHZZSEpjSHFiQ1dRd1BHZl85YTdSTm1BTzg3MFlTMmFETDdCeHdkRy0wcG0yOUpxWEwyY205WGpnWjhwcG5HTHl1eVVZWjBqVGlLZ2RrcGhKNFZHMjRLajNDY3VzeHNfVk5icVNQdEJ3YzF5VVBia0NsYmZERzFTQWwzaFdKX3AzdlUyLUdQVlVVNHp1UGwyS0lpY2JlWnk?oc=5",
@@ -6955,23 +6786,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "843fac16a47e36b6": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1797234540,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797252063,
-   "id": "843fac16a47e36b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "ba8922164bc56451": {
    "title": "South Korea Crypto OTC Services Get First Provider Approval - The Cryptonomist",
@@ -37836,7 +37650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ddb1c9d622b25efc": {
    "title": "Pi Network (PI) Plunges 15%, Bitcoin (BTC) Loses $45K: Market Watch - CryptoPotato",
@@ -38707,7 +38521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "476d80816a993218": {
    "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch - The Block",
@@ -39442,7 +39256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "98132e8ebedd71ae": {
    "title": "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools - Yahoo Finance",
@@ -48716,7 +48530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "22e2466c3ee07fbe": {
    "title": "Why is Binance Coin price down 4.9% today? - Traders Union",
@@ -51321,7 +51135,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f0ca570d3184a939": {
    "title": "501 Million XRP: Evernorth Keeps Adding After $271 Million Write-Down - Cryptonews.net",
@@ -65863,7 +65677,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "94edeef54b077d43": {
    "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - TradingView",
@@ -65882,7 +65696,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a0caa66a7591c47a": {
    "title": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough - BeInCrypto",
@@ -66257,7 +66071,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "815fee0e7f60bd05": {
    "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
@@ -66585,7 +66399,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "00f9191ff5af12f1": {
    "title": "Dow Tumbles 786 Points as Nvidia Slides and Fed Rate Hike Fears Push Wall Street Into Negative Territory - Kotak Neo",
@@ -69340,7 +69154,244 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "76ce4faba3858324": {
+   "title": "Arcus Seeks $2M From dYdX’s Trader Insurance Fund",
+   "link": "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
+   "summary": "The withdrawal would take nearly a quarter of the fund’s Dec. 16 balance. The vote now open covers a separate 3 million USDC treasury contribution.",
+   "published": 1797407291,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "76ce4faba3858324",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
+  },
+  "e42c719e555f4fdb": {
+   "title": "Bitcoin Could Face ‘A Bad Time Next Year’ If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbGJZLWQwTldmODJIY3dyMHk0WGtnQVVtV1RJTkFoNEpRNHltLTVzNFp2WHJOVTlSWFB0d29uQlU0dzRCUEdGYzZ6TnRHdUhXWVVXSGtfbU9jSldVYkpHTzh4eVZjSlctcnJwWldUT2VpbkJocElPNnFjQ1dCRWlhd0hjWXBYbnRLTzRwQk56Z1R0RmMycUJj?oc=5",
+   "summary": "Bitcoin Could Face ‘A Bad Time Next Year’ If Developers Miss January Quantum Deadline, Anthony Scaramucci Warns Yahoo Finance",
+   "published": 1797405960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "e42c719e555f4fdb",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cb91528840a27b7": {
+   "title": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUjFjRlFYNDFTUDRjZVZRVHo4U3JUZG9rLVkzTVFKbkQyRGltQ0gxa21QdTVzWTJ0SWhKZU1QM3dfWlN3OFlGTC12X1Y5M3l0Y1phXzZIWWNqWExkekZUNURfaW1aTk5SLVM3dUVEamZLbmZNM2RKUGdxMkRjaVB6VWdnaC1LMFA0ejZn?oc=5",
+   "summary": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns CryptoPotato",
+   "published": 1797405000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "5cb91528840a27b7",
+   "score": -0.751,
+   "words": [
+    "fall",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f147ba08bb72c8fb": {
+   "title": "Hyperliquid’s November revenue neared twice the combined total of Ethereum and Solana - CoinNess",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XMWh2NFhBZ1RJUnlqQmN6ZC1lT0otQzRpSVctNWtHSjVRUWl5dWw0cUJsejltV2dtUGM0d0gtSWVZVTQ3anlVU3QteE8?oc=5",
+   "summary": "Hyperliquid’s November revenue neared twice the combined total of Ethereum and Solana CoinNess",
+   "published": 1797398751,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "f147ba08bb72c8fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77e2478593e5312b": {
+   "title": "Dogecoin Trades Near $0.044 as Bearish Momentum Persists - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeTkwQUlUMlNfcEJjeTE2R0ozUUNvUVNub3R4cUlZcFNqTEZ3dVJidFJ1aDF3U1lwZUxqSll6cHF4M2xLYkJOczBpbUdWak5tUEFMWnhOamdNQQ?oc=5",
+   "summary": "Dogecoin Trades Near $0.044 as Bearish Momentum Persists www.tokenpost.com",
+   "published": 1797406540,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "77e2478593e5312b",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88e021a1c4378f86": {
+   "title": "Avalanche Holds Near $5.58 as Futures Positioning Splits - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWS25HM2NHWGF0Ml9hNU5EeTZFTHM0aTJHLVZxLXE1eG1NbTN0WEUwTk9RNGZhTXdaVWc1NDljOGcwR1haWjNyM3YyT3B0MXJoNktWdTBNQlozUQ?oc=5",
+   "summary": "Avalanche Holds Near $5.58 as Futures Positioning Splits www.tokenpost.com",
+   "published": 1797406259,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "88e021a1c4378f86",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b36b6a46af991e56": {
+   "title": "Chainlink Brings NYSE's Real-Time Data Onchain for $30+ Trillion in U.S. Stocks and ETFs - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkd2MVJzVkNlNWVHMVpVcEhsQ1NEOTRHUnhkNHF0TlBnRk1LaEpCa2ZKX21EXzcySE5kODFEaHd4OUNFcFRXVVlrZUxmZ3NYeWppa1ZfNHVVY3lUcWF3R2g0a3ZxZFA2VktaU1ZDMWFOOVFFZ0N1Qk44VXB5cEQ5Q3BfT3pfN2RTclRLbExmZ1pxeFlXenhhWXBTMGVEYmp3VlhSRjlvWktQYWF3clhLVWV1Uzg2WDVUTXJEaDBMNzVxcm90RVNDeUVMSzF1b3dTZFpwZGF3?oc=5",
+   "summary": "Chainlink Brings NYSE's Real-Time Data Onchain for $30+ Trillion in U.S. Stocks and ETFs PR Newswire",
+   "published": 1797341400,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "b36b6a46af991e56",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43d1a2bd76b84a83": {
+   "title": "Litecoin Launches Institutional Token cLTC on Canton Network, Enabling Collateral Use - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50WW5fYzBtNWVCc3dKUldRaDZUX1ZCWG1ia2RGc2xibTk2OXVSNmZ4QVBza1QtNk1VNVZIZjhaM1NJM2JMdzF3XzVCcXczX3ZGenI3dg?oc=5",
+   "summary": "Litecoin Launches Institutional Token cLTC on Canton Network, Enabling Collateral Use bloomingbit",
+   "published": 1797406741,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "43d1a2bd76b84a83",
+   "score": 0.635,
+   "words": [
+    "institutional",
+    "launches"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f087385a4168c3e4": {
+   "title": "Litecoin (LTC) Price Prediction: $41.99 rebounds, but resistance at $43.80 and heavy sell flow still cap the move - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnU3T0JsUlZUN3ZaUDRtVnVacEc4bXZTZ1p4Sm1YZ3c2aGFVb1B4OUR1NDM2Zll1TDBheEdoaFBNcDZBM3FZSGUtM2J4YnB3bmRjQS1Ecy1Uc1YyeHJBa0ZiSWlJcGJDR2JLMW1qbXY2LUtjblhNVEFrelU2YjhaeENQVmxtTjRuS2p2R1NyeUNBTURweFlyME4zRQ?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $41.99 rebounds, but resistance at $43.80 and heavy sell flow still cap the move blockchain.news",
+   "published": 1797406260,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797407470,
+   "id": "f087385a4168c3e4",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f6555ccaece7df5": {
+   "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1UzNFVCek02a2VqNGdHWWdDYkpQRms2SjJIRzYzdWN3T0RHQUk1aFNTZlRhTmhrY3RNM2ZtdkZNcU1qTXBiQjRMN18xbG5FcWlha3FqY3JpVGt1dlE4V1FRM0U0T3NLY2haSDNpS3dtVWdqS3BiWERlMGMtMGFiTGJpTjlGQ0o0eG1EM2xHTE5xY0JrTmVzRkctQWVwZUFlZURoVVU4QlhjbjVmWDI4anc0bG01dG9MeENQMUdWRFVzUFJocEZF?oc=5",
+   "summary": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next The Motley Fool",
+   "published": 1797407102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797407470,
+   "id": "6f6555ccaece7df5",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b628c2de7ef62f2": {
+   "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeklmYkNRNzY3Y0g3UllMZUtsVFBscUNyUExDbkx5ampvRGJ3UUVCMDByUjlNemQzSHRYc1JjRHdZeGpXTmdYUDBzT1dsRXhZeE9nZlVDNm5zZ21Xc0U1X2U1dFlabVpWMC1WdWlNMXBINndlQ3JFR01RRzdfWmlyazZnNjB4UUZkZTlrZjBQWEprek04a3g5WVR5SDh3THdJU0tyNkpLTXFLOExMM3hON2UtNnFMT3FEVkV2NzF0aERnSnYzcVl4X3RCRHlBQjFRa1lkcTZNYjJSdmZNMlg4ajZhUGxwemFlLWlqcDB2QVljbElZNFpwaUxXZVJ3ZDFhQkFiLS1kTEc?oc=5",
+   "summary": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks The Lufkin Daily News",
+   "published": 1797396685,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797407470,
+   "id": "1b628c2de7ef62f2",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "c9ed29a8f75bc60b": {
+   "title": "Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch ₹1.30 lakh again? Here's what experts say - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPODdqdm9EUUdPUGl6OUF4eGpJZ3BoR3c0b2ZFRTlpRXd2VGlaNlBITHY4V0NFRExUa0RTVmdvc3Via0N6dV9oMjZCM3Zxd08wVjAyME5oVFNJUUZXQ0lzTTJuTDFaY0FGVVhmai1rcmtzVFZ0YlVVNzBkbHpsWlhwcTBNZ0ZLd3BlNTYxZW9OWUZITk9lZnh0LTJ1WDdzd3RQU25CVl9oeGpoM3NNOExrMnVxekk3UWFoQUJsaVJtZk1CbXJ3cXp5NnVUeDh0QWY0b0J3ZEtYeGRSYjNHejRaaDBRM1FrREFxRTdtYkVvNmg1WWpXM29fakJhdnUxRFE3TkFZX2U0X0U2QklLS0VJ?oc=5",
+   "summary": "Gold prices struggle to recover as Fed rate-hike risks loom: Will they touch ₹1.30 lakh again? Here's what experts say Livemint",
+   "published": 1797406027,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797407470,
+   "id": "c9ed29a8f75bc60b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
