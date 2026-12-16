@@ -14,7 +14,12 @@
    "since": 1797415871,
    "until": 1797423071,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     79
+    ]
+   ]
   },
   "SOL-short": {
    "coin": "SOL",
@@ -72,7 +77,12 @@
    "since": 1797415295,
    "until": 1797422495,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     78
+    ]
+   ]
   },
   "ETH-long": {
    "coin": "ETH",
@@ -163,7 +173,12 @@
    "since": 1797417660,
    "until": 1797424860,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     80
+    ]
+   ]
   },
   "AVAX-long": {
    "coin": "AVAX",
