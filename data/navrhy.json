@@ -1,5 +1,5 @@
 {
- "next_id": 268,
+ "next_id": 269,
  "items": {
   "30": {
    "coin": "ADA",
@@ -26530,37 +26530,37 @@
   "262": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 77,
+   "quality": 69,
    "components": {
-    "shoda zpráv a trendu": 23.3,
-    "síla sentimentu": 27.9,
+    "shoda zpráv a trendu": 17.1,
+    "síla sentimentu": 26.3,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 5.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 28, shoda zpráv a trendu 23",
+   "why": "síla sentimentu 26, shoda zpráv a trendu 17",
    "entry": 43748,
    "sl": 44343.8590061087,
    "tp1": 42854.21149083695,
    "tp2": 42556.281987782604,
    "tp": 42556.281987782604,
    "sl_dist": 595.8590061086995,
-   "qty": 0.02935485294953522,
-   "notional": 1284.2161068362668,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "qty": 0.01467742647476761,
+   "notional": 642.1080534181334,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
    "rr": 2.0,
    "size_factor": 0.5,
    "reasons": [
-    "sentiment BTC −0,31 (142 zpráv za 24 h)",
-    "trend: cena 43 791 $ pod 50h průměrem 44 158 $ (−0,83 %)",
-    "RSI 14: 53",
-    "ATR 14 h: 366,24 $ (0,84 %)",
-    "riziko trhu: 🟡 Střední (46/100)"
+    "sentiment BTC −0,28 (141 zpráv za 24 h)",
+    "trend: cena 43 927 $ pod 50h průměrem 44 127 $ (−0,45 %)",
+    "RSI 14: 56",
+    "ATR 14 h: 375,74 $ (0,86 %)",
+    "riziko trhu: 🟡 Střední (44/100)"
    ],
-   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,31 (142 zpráv za 24 h); trend: cena 43 791 $ pod 50h průměrem 44 158 $; RSI 14: 53",
+   "reason_short": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,28 (141 zpráv za 24 h); trend: cena 43 927 $ pod 50h průměrem 44 127 $; RSI 14: 56",
    "news": [
     {
      "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
@@ -26579,7 +26579,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.",
    "ts": 1797447061,
-   "valid_until": 1797463055,
+   "valid_until": 1797463877,
    "paper": true,
    "trend_ok": true,
    "sma50": 44222.28,
@@ -26589,16 +26589,16 @@
    "base_risk_usd": 19.3015,
    "normal_risk_usd": 38.603,
    "market_factor": 0.5,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 43,
-    "winrate": 39.5,
-    "winrate_low": 28.2,
+    "bucket": "60–69",
+    "n": 15,
+    "winrate": 40.0,
+    "winrate_low": 22.3,
     "kelly": null,
-    "why": "zatím neověřeno – 43/50 obchodů",
+    "why": "zatím neověřeno – 15/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -26623,11 +26623,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 0.25,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 0.5,
     "risk_limit_pct": 4.0,
-    "notional_after": 1383.25
+    "notional_after": 677.74
    },
    "id": "262",
    "status": "novy",
@@ -26635,7 +26635,7 @@
    "messages": [
     4286
    ],
-   "checked_ts": 1797455855,
+   "checked_ts": 1797456677,
    "updated_ts": 1797450665,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 28, shoda zpráv a trendu 26\n\nVstup: <b>43 748 $</b>\nStop-loss: <b>44 344 $</b> (1,5 × ATR)\nCíl 1: <b>42 854 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>42 556 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 24/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,02935 BTC ≈ 1 284,22 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzJvVWk0LWtfZzZSSW54YUtMZWJNMUhGRjFOVVNSR1BOSWwzcHdvYlhTV21maFBfZklzQkdqRURFT1NydHo1dHZGdUlONnpRYWdZNmJPdTQ0cDJ2QThySGVMYnhYTTJUZkExMlRJMTVQN1F6Y1VqVGkxdk5vN1FVV1VGU0s4R0F0N1pRS3FaSUQ5ZWJQcUZjWHJtSl8?oc=5\">Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance</a> (Google News: bitcoin, −1,00)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSTd6SlFZVHRTcmdVeG9WY1lheDFhNmlHU2Fubkd0bjVLdXlxM1JpT1hRMC1Kdy0yMXFYWjhtcjdlLXN3V0JJY2ctaGQ2Q0lGOVdHeDNxd1RsbDh0YWRwcnJfMFd3UWRmWFhmZ2haVEYwSEcxRlJ1NklpZFZkbi1WU3g5ampyam93VmMtQjZScDljUDZYaC1RWmE5NGh0akZ0OTZmUmJKUk82LWI5RGFNZm9ZeUhqbzUxTnlkX09BWnZIdGM?oc=5\">Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com</a> (Google News: bitcoin, −0,78, 3× zdroje)\n• sentiment BTC −0,32 (141 zpráv za 24 h)\n• trend: cena 43 748 $ pod 50h průměrem 44 222 $ (−1,07 %)\n• RSI 14: 52\n• ATR 14 h: 397,24 $ (0,91 %)\n• riziko trhu: 🟡 Střední (43/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 44 344 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 222 $.\n⏳ Platí do 22:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 20×, úspěšnost 55 %, průměr +0,33R\n🥈 Druhý nejlepší: ETH short se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
@@ -27208,6 +27208,117 @@
    "closed_ts": 1797453081,
    "tracked": true,
    "trade_id": 258
+  },
+  "268": {
+   "coin": "ADA",
+   "direction": "short",
+   "quality": 67,
+   "components": {
+    "shoda zpráv a trendu": 20.4,
+    "síla sentimentu": 20.7,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 21, shoda zpráv a trendu 20",
+   "entry": 0.119222,
+   "sl": 0.12059953573677373,
+   "tp1": 0.1171556963948394,
+   "tp2": 0.11646692852645253,
+   "tp": 0.11646692852645253,
+   "sl_dist": 0.0013775357367737321,
+   "qty": 6244.779657536556,
+   "notional": 744.5151203308233,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment ADA −0,18 (7 zpráv za 24 h)",
+    "trend: cena 0,1192 $ pod 50h průměrem 0,1199 $ (−0,60 %)",
+    "RSI 14: 51",
+    "ATR 14 h: 0,0009 $ (0,77 %)",
+    "riziko trhu: 🟡 Střední (44/100)"
+   ],
+   "reason_short": "„Why Binance Hackers Couldn't Steal Cardano's ADA: Charles Hoskinson Weighs In After $6.3 B“; sentiment ADA −0,18 (7 zpráv za 24 h); trend: cena 0,1192 $ pod 50h průměrem 0,1199 $; RSI 14: 51",
+   "news": [
+    {
+     "title": "Why Binance Hackers Couldn't Steal Cardano's ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit - ZyCrypto",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlg0aFlwM05DSV9WUkd0ODJ3c0tWZUppT1hTNDQteVlCZEE5aHhiRjhtNmtjZDU1VzhKR3NGNEI0LXk4R2VSdV9iOXFKUlBxWDlNOThGZmoxWUIzTWhoM0FfMlBqTnBqNnBxbVd4QUtlbDd5YVM0bml6Qk82YmhrOENB?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.954,
+     "count": 1
+    },
+    {
+     "title": "Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUx5TGJqSXJGcWl3a2xqQ251bnRjU1AwOFpkeS12U0dubkFqYnhkaU9neDJ5ejdJY3Jkdm5YYjRvYXRUSUo5Q2Z6QUxuUUpqUER4bDFIY0NJMzV0SFc2aVpCcmlaajdXOEhwSE53NkVELUE5al8wdmFsUUoybDZqNnZWcWRkb3BudndabTk5eEU5blg5S3M3bU1qcTJLS2F5NnA0TXFPZi1TbWY2RkxvOU1PX2ZuWnNF?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.291,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1206 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1199 $.",
+   "ts": 1797456677,
+   "valid_until": 1797463877,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.11993812,
+   "rsi": 50.70556953768718,
+   "signal_type": "zpravy",
+   "atr": 0.0009183571578491547,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 15,
+    "winrate": 40.0,
+    "winrate_low": 22.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 15/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: cardano",
+   "news_title": "Why Binance Hackers Couldn't Steal Cardano's ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit - ZyCrypto",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +3.0 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 744.52
+   },
+   "id": "268",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    4306
+   ],
+   "checked_ts": 1797456677,
+   "text": "🎯 <b>Nový návrh: ADA SHORT 📉</b> · skóre <b>67</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 21, shoda zpráv a trendu 20\n\nVstup: <b>0,1192 $</b>\nStop-loss: <b>0,1206 $</b> (1,5 × ATR)\nCíl 1: <b>0,1172 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1165 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 15/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 6 244,77966 ADA ≈ 744,52 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlg0aFlwM05DSV9WUkd0ODJ3c0tWZUppT1hTNDQteVlCZEE5aHhiRjhtNmtjZDU1VzhKR3NGNEI0LXk4R2VSdV9iOXFKUlBxWDlNOThGZmoxWUIzTWhoM0FfMlBqTnBqNnBxbVd4QUtlbDd5YVM0bml6Qk82YmhrOENB?oc=5\">Why Binance Hackers Couldn't Steal Cardano's ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit - ZyCrypto</a> (Google News: cardano, −0,95)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUx5TGJqSXJGcWl3a2xqQ251bnRjU1AwOFpkeS12U0dubkFqYnhkaU9neDJ5ejdJY3Jkdm5YYjRvYXRUSUo5Q2Z6QUxuUUpqUER4bDFIY0NJMzV0SFc2aVpCcmlaajdXOEhwSE53NkVELUE5al8wdmFsUUoybDZqNnZWcWRkb3BudndabTk5eEU5blg5S3M3bU1qcTJLS2F5NnA0TXFPZi1TbWY2RkxvOU1PX2ZuWnNF?oc=5\">Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? - 24/7 Wall St.</a> (Google News: cardano, −0,29)\n• sentiment ADA −0,18 (7 zpráv za 24 h)\n• trend: cena 0,1192 $ pod 50h průměrem 0,1199 $ (−0,60 %)\n• RSI 14: 51\n• ATR 14 h: 0,0009 $ (0,77 %)\n• riziko trhu: 🟡 Střední (44/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,1206 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1199 $.\n⏳ Platí do 00:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ADA short): 5×, úspěšnost 40 %, průměr +0,02R\n🥈 Druhý nejlepší: XRP short se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
