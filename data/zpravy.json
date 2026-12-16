@@ -1,68 +1,5 @@
 {
  "articles": {
-  "5577b62bc7a61dc4": {
-   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-   "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
-   "published": 1797254574,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797255078,
-   "id": "5577b62bc7a61dc4",
-   "score": 0.336,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "461647970368b3bf": {
-   "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
-   "summary": "Bitcoin Magazine Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks The bitcoin price fell as low as $46,660 at 6:42 a.m. ET Monday, giving back part of a 2.5% weekly gain, as bitcoin headed for its worst December since 2013. This post Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks first appeared on Bitcoin Magazine and is written by Micah Zimmer",
-   "published": 1797254932,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797255078,
-   "id": "461647970368b3bf",
-   "score": -0.664,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fb66744affea4202": {
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-   "summary": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
-   "published": 1797254916,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797255657,
-   "id": "fb66744affea4202",
-   "score": 0.336,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "1844bc8e9cfd3271": {
    "title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
    "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
@@ -75,27 +12,6 @@
    "score": 0.604,
    "words": [
     "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "225935d3705d49a7": {
-   "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQmZOWmdpWHRQdWUtNVFQUEJpc2I0SjVESW9GUnVtSU5DaGRab2RKejRScXhicThQMUcxbERnZVZ5R2ROdHJfWFIyNy1QY2ZtZmJVU2ZrQTh0THgyNU9pdjBhVFl4Yzl1YjVsb21hSUhfOGkwTVU3ZUtMU28?oc=5",
-   "summary": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks Bitcoin Magazine",
-   "published": 1797254932,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797255657,
-   "id": "225935d3705d49a7",
-   "score": -0.537,
-   "words": [
-    "falls"
    ],
    "coins": [
     "BTC"
@@ -147,27 +63,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "23f22b1f6baa3b1e": {
-   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN3NDaExncG4yeWlNS2FFTWloQ2tqOU9JMGtLanhhVU9CQ2otOVU3R3dSdEJYX1hDU1JiT0JWczJmelhQbVVfZFlnTzdNbmp6QTRKaHpwM2hMT20xbTB5clhGY01yNEpIRlpUUS1zVGgwN2prTmxmSWxOcmkzdVhaZDhBZVllTnotYTNfYVQ4aHBsQlN0bXlDWkhqOC1MUTBjWFRmdjFvMXN0SGsteHJ0a29VTHhfc1pnQjYzd1JxLU04cVh2UExRSG9fN3M?oc=5",
-   "summary": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B TradingView",
-   "published": 1797254574,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797255657,
-   "id": "23f22b1f6baa3b1e",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "c0925328972bde3e": {
    "title": "DeFi Development Corp. adds 5,249 SOL, extends treasury growth streak to 14 weeks - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81Ui1Ta3BHUFBiZzVSU0Q5aVN1N3lxUzJCYTNSLVpLNmZvdVhveVNXNTBGTUlSOTJacUp0NXpDQjhfMmFDQVcyNUtES2ZxQzZOSVJwRzBHN1BRTFFSLWNrUnpkT3NEQlc3N3pxeXROMWw?oc=5",
@@ -184,96 +79,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "51c2990ad44e5e10": {
-   "title": "Bitcoin 401k Rule Lands in February 2027: Will BTC Price React? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXh5R2k0QU9zNFFnV3l6alg5OXdhcHd0VVFjR0hVUjB1X1E0Q0kzOHItSC1sb2Z6ajZoZDV2dkVkMGYtM3JickRNV19JYUFKQXV0VkRUTEl2WFhFOXNVUkRiTWtydDZlVmFvQzhJZlhBbnRDa0RublN1bFBqUnFiS2JsemhObTRZemc?oc=5",
-   "summary": "Bitcoin 401k Rule Lands in February 2027: Will BTC Price React? CoinGabbar",
-   "published": 1797255000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797255657,
-   "id": "51c2990ad44e5e10",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "485949d9ae91793e": {
-   "title": "U.K. Parliament Opens Inquiry Into Stablecoins and Digital Pound - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XczlxWTRPeklrMm5EVF9yS0ZUazU0dnBOX2Y4dEFGQkNfYnBGYnhBRVNBMVdtN0VIZ0ZPdlZnZFpmek9RRnVMOEJRRElGQVpRV1VyUTYtdVFUcW8?oc=5",
-   "summary": "U.K. Parliament Opens Inquiry Into Stablecoins and Digital Pound www.tokenpost.com",
-   "published": 1797254668,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797255657,
-   "id": "485949d9ae91793e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c987ec9eaf057b6f": {
-   "title": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI” - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXhkbnVhU1gybmhvVElZRlp3djgzaHNmbC1Cdmw1M19aSElnSzJwcE9IdGViVTFZbnNvWjE3SzI2R1JqNUYyT3lQc3VJQldpa2ctbjBpWGlGWkk5VWxaREdIU2JoRER1TVREOHFia1lrVFpxVG9ETnBkNDdSMkhkUXpLNWp3Y1BDNlh0V1dHQjBjbnlJaEE?oc=5",
-   "summary": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI” Yahoo Finance",
-   "published": 1797254688,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797255657,
-   "id": "c987ec9eaf057b6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "492d1798709c4b9a": {
-   "title": "With Markets Reeling and Investors in Limbo Over Nvidia, Uncertainty Shrouds AI Buildout - US News Money",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZGFvYVc4RlV5LVhSVU85RDVfNE1MSk5XdmhGN2p4UnhlSHhsSGxPaDdTT0puVkEyZFdtal9vVjB4QXhyeHZKZWRyV0lJSm1lVmo4cXVneEEyZXlEVXBIMEhOQlBZSm83djAxNXRhdVlpQmY1dHh5ZUhtMlBTTnZ1aHRZZXVJaFBUTGxUR3QwNGJPZnlGSVNpOU56RVM4VnlYQWItQW5INUhjeWRpdGZEYk0yN1F0cnJXcUc1ZGlhUmpZQUNLU2FnYVZlZlh2MWU0aDJrV2pmX1NwZ3hnMTV1cA?oc=5",
-   "summary": "With Markets Reeling and Investors in Limbo Over Nvidia, Uncertainty Shrouds AI Buildout US News Money",
-   "published": 1797254762,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797255657,
-   "id": "492d1798709c4b9a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d34cf7df4591127": {
-   "title": "Gold prices fall 1.2% to $3,684 as oil surge fuels inflation fears and raises expectations of Fed rate hikes | Hindustan Times - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUJsYlRNdGRhQnhLcGtrMlBTbzdJMTRDY1JYYTgyM0xfVUtlYXFLSUVzSmZaR3ZwVmtxeVJwckZCWjNrMExzUWUxNzk0ZWgxTk1Ra3dSVDM0MmxMb3VlN0VjckNGQ21XMTJnd0NpMXlnQlNWaExmNU1XMlZDVmRsaFBMdlYxVHJNbldqbHdXNW1feENLMVVSVVZKdnBLM2N5WFpoNFRQSkNDcW0wc3lKUFFWUnRYcjY5WEFabWkxelNMS3F1NTZjMU5PUnJLek9sQ1lLcmhUcEsySENfMW1oeUFYVU04Ym14aExfN2h0MFNTRXdTa0ZYYkFwNzNRbERnNnRwSlZQM2_SAY4CQVVfeXFMT2pSMDV2YTdfRWlUMDJoaWRDWmZvU1F2MjU2Q3Z0Q3B3NkE0V0RlU1VHcGpWYXZ1Y09meVZUNlNFS1czNWZmUVlGSGEyUWg2cGpnZy1sT0tzZ3lDZ0FzRWNSZGFiNWc5NlpjZEdSMG5GUmNXbEU1OWNsbkQzMUpnbUJCckY0WkZiN2J1OUM5S09zUG5DaTFHT2FJYVNKWUpXblNnMGNjQ2VRUWVuUWtpX1dCXzhGUi1Rc1B4RzhrTzhXUlNxLUNwR0owWUZMLW1qUTNHYjQtRjBCZzhYcDIxNjhHZUNzQ0YwYllaZ0g3WUMzUUZBenRya3QtdmxCRzZPME81UDRldkpCVi1yeUhB?oc=5",
-   "summary": "Gold prices fall 1.2% to $3,684 as oil surge fuels inflation fears and raises expectations of Fed rate hikes | Hindustan Times Hindustan Times",
-   "published": 1797254725,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797255657,
-   "id": "9d34cf7df4591127",
-   "score": 0.635,
-   "words": [
-    "fall",
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -343,28 +148,6 @@
    "id": "36f3c5da9b1a399d",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ae3a155002718c17": {
-   "title": "Strategy Buys 500 More Bitcoin Despite $24.44 Billion Paper Loss - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFBRV1RiLUZ0dnM5Z0c0ZmFOMktqbVZsR2EtTDBhaHZ5bWFIc3Y4bVJPZXBUbHR1NkttV2Fzd1RYVElmcFlmdDVnZFRFQUU5ZlJTZmlfdHpDUU1STWlFNDZIUWcxeGgtN3J2b3pYVzBMNHlhQ3ZjTG1CZklBcHpwcmxhY3dnNWdWcVYyMmNuYkgtblF3eHE4T1doRjRnRndkbzRJ?oc=5",
-   "summary": "Strategy Buys 500 More Bitcoin Despite $24.44 Billion Paper Loss Bitcoin News",
-   "published": 1797254633,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797256260,
-   "id": "ae3a155002718c17",
-   "score": 0.075,
-   "words": [
-    "buys",
-    "loss"
-   ],
    "coins": [
     "BTC"
    ],
@@ -532,27 +315,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b296e1c6516723eb": {
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYW05SjM1OW9ib0tOVmFQM2NaNXhwZ3dPSXBPZFpHa1l3YkZCbHNPbXBwYWR6VzdTY2FNcWtwMF9HZ1J0UnkwX3BFZldPMTVjVVRleDd2UEt1M29pbS1GQUY3U1ZuemtsX0N0SHFBUmNFb0haVkJjcGlQQ3FSdnc3cDVmMG1QMXQyQlZHTkNMTWdVT0k?oc=5",
-   "summary": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings Decrypt",
-   "published": 1797254916,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797256900,
-   "id": "b296e1c6516723eb",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "aff43f1eff7de648": {
    "title": "UK Stablecoin Inquiry Examines Digital Pound and Risks - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yS1o0WlpscF9Vcm9XQmE3SnZHWXpLOVZoRDg4U2ZzVW1GdkxMMjBwRWg4QklCd29xcVVFSzUyT1NaNUc3OUE1VTNEMnRVaGQ4Yjh1OEVac2tndUVQcmJSR3Z4T3E5Yi01aW5qeQ?oc=5",
@@ -567,23 +329,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57f742b7c5fd07bb": {
-   "title": "Beyond Nvidia's Crisis: How Traders Can Approach AI as a Theme, Not a Single Stock - HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHJTUlhFckV5Vnd0Uy1wUzAyam1nOTloZ3VWV2M2WXVlVFk1Q0REMUF3ei1nbkhza3FGMkUyRDIwLUdhTEFud1BDT3lpeFY3Ym1YdWFSaVQ1Zld5WWZzSEM4LWdMTUtuWER3TnZGanhXVVdROUVFLVdMWkFaOFNrSWFUbDFfWFY4OVgtd2I5MkFqR3M3akczeGhEczlObXNpNEY0Qw?oc=5",
-   "summary": "Beyond Nvidia's Crisis: How Traders Can Approach AI as a Theme, Not a Single Stock HackerNoon",
-   "published": 1797254535,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797256900,
-   "id": "57f742b7c5fd07bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -663,27 +408,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e231691905a9e887": {
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONkJlZ1JQTF9CaW5EdHRhLXk1NEhyNVZQVGdPNEh0NDZvbVpvSWM1cUc0SEE4a3Z6eGlvQk1Kakllam9KdHFmS0ZCbnUwTnpyaUNRM0RrbjhBNnUzdlZEeUI4N1JIbmVpOFRSRWJ5X2JWeVc1MjV4NTZfbWYyZUdDMHZIMDd3QTJWYzFaZXZJUkdDem15TENv?oc=5",
-   "summary": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings Yahoo Finance",
-   "published": 1797254916,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797257468,
-   "id": "e231691905a9e887",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "27d034f00f6f7ad2": {
    "title": "Bitcoin Price Prediction: EOY Rally in Sight as Mega Whales Buy 430,000 BTC - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRU42Mk1ya3VTWW1mZGxvbmZNU1lJckdFT3N6QXpNMHVYM3EzcjFBTVFsck5yd18zSWxCNnQtWUp4ckUyQ0Z0U0ROVWxmdElXMUt1RGtmMEpTVF9aZlVVMHFVWlZxU1ptU0NWSlRadVhHVXBveWpPNEJ3eC1EdTFXOFlpdWY0cGxvbGVPMHZUbTR4MDlpNHVIY3NNcG1jbnQ5YmYybTNsVVNQUHFxZU9IVXdEcWx0Rk9BSVpENjZEbXFKZw?oc=5",
@@ -758,25 +482,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "d3f442c40eee918e": {
-   "title": "Fed rate hike will hit those with credit card debt hardest - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXZkRURmRDV2Z013WExxMVZfMmhaNWNKLW1NSmpZRXN5MzRycThkWXdvNVJ0Umd4OFh6MWxzY2RiRHp5Z3E2bE5iU1B6Y0JZSXpSYWVYdzJjV1AwR3FqRmRCNWpxRktOMHgteE9aOGtuYmEyZnBWM1E2SkdwMm8xTFhCTXByTGhPU3dHQUV3a0dCY0ZyQkhpY1ZfcjduT24yMHlVeA?oc=5",
-   "summary": "Fed rate hike will hit those with credit card debt hardest AP News",
-   "published": 1797255015,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797257468,
-   "id": "d3f442c40eee918e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "8315a8a98fe4e161": {
@@ -951,25 +656,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b92eb0fc0864dee9": {
-   "title": "Bitcoin Cat Price: BCAT/USD Live Price Chart, Market Cap & News Today - Coingecko",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peml2Tlo5Q2VZUDdTUEJ0VlR4NUlDS2F6ZEowSG55MUJuYUo0VTg3Y3RMX3RtX1RJc1JJLTVwdUJodXZaMGRUNTNoa2hrWE5WYk04ems4SXpXMGda?oc=5",
-   "summary": "Bitcoin Cat Price: BCAT/USD Live Price Chart, Market Cap & News Today Coingecko",
-   "published": 1797254606,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797258059,
-   "id": "b92eb0fc0864dee9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f076199eac0c3713": {
    "title": "Bitcoin Forecast 2027: Why Experts Warn Of A ‘Challenging’ Year - HuffPost UK",
@@ -2626,23 +2312,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "2c9e96746ded827d": {
-   "title": "Asia’s Stock Bounce Runs Into Rate Hikes And Nvidia Heat - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0loOXZyUWRSRUNORXlXckpoVkpmVnc3NHBXYjZRRjBuSkludnJzRHJJZloyVC1TRkhSQmlYc0owSWw2cnpMR3RReDNrYWgzeEJlcm91VFRfUDFaRlljMDNBTXM3d0tSUzdlQ2Z5a0paNDVmWU1xb2c1R0VKQ251eGQtM09QTjRJVlUxaQ?oc=5",
-   "summary": "Asia’s Stock Bounce Runs Into Rate Hikes And Nvidia Heat Finimize",
-   "published": 1797255066,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797261559,
-   "id": "2c9e96746ded827d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e751f78500c14d8": {
    "title": "Euro starts the week under pressure as ECB meeting looms - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3JjYWFiRFF0RVRRcklrTGNtRnktRjVNcnhQaGd5R3lCWVUwSjhoRm16WjZCZ3NudDRnZ3lKRGlDbWItMWNWeWxXM04xd19vYVUxSjNnblpmVXJWYVdUZlZhbllkX1RqUXhoa3c0WUM5emlCaWYwYnF1MGxRTXg5d2NqZzFMcEFQMHlMdldMb29WNlJGamphS3Y3bm5ra21D?oc=5",
@@ -2793,25 +2462,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4c2c28a18d5b3602": {
-   "title": "Ripple CEO's Latest Miami Appearance Sparks Crypto Community Interest - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUE1PNXdMeUFIbWwtV2VfUFZzNWJKeDEwZEdoaGlLOHRrSWJfVnNaNUNXdDlNaDlWNVEyQklFaWdZMmpMdzZzSEFtbi01Rk04akluOU05X3lFQ2hBemVPcksyajZGYUlIU0F4bWVxNnZWblIyVXJUWWpmNEpNTkhzTTIzTFE1bE02TWc2Z2xsT2pqb2R2ZWFCcHk3THhhdkhVLVdXb1FxLXhpenJpNGhyNWcyellkdGQzeTJpTGlMbzZSa2pSRnc?oc=5",
-   "summary": "Ripple CEO's Latest Miami Appearance Sparks Crypto Community Interest TradingView",
-   "published": 1797254714,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797262281,
-   "id": "4c2c28a18d5b3602",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -6846,25 +6496,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "fe561eaab489728a": {
-   "title": "5 USDC to XRP - USD Coin to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VT3VQaFU4TlYwT1NSbkVSdjlWajlzdk5iNHQ3eE9CbVVFbHJTQ0lIVnFtclRSM2J4NVUwTmtKT1QtajJFT251Y3ktV3RIMDdaT2RET0xudmg5RmxLRVE1MC05UFZFZDQ?oc=5",
-   "summary": "5 USDC to XRP - USD Coin to Ripple Live Exchange Rate Bleap",
-   "published": 1797254536,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797271855,
-   "id": "fe561eaab489728a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "578f03318d4aa740": {
    "title": "Fast Payout Casinos USA – Top 5 Instant Withdrawal Casinos for Real Money Play - Houston Press",
@@ -30920,7 +30551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bf061da0ba807b71": {
    "title": "Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022 - BeInCrypto",
@@ -32065,7 +31696,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "db9d956144d4f339": {
    "title": "Bottomline Pay partners with Chainlink to add onchain settlement to its payments platform - Cryptonews.net",
@@ -32471,7 +32102,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3cb5816f30b1571f": {
    "title": "Chainlink Brings NYSE Live Data Onchain, Covering $30 Trillion in Assets - Koin Bülteni",
@@ -43333,7 +42964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9e86d53d23ee4dd4": {
    "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
@@ -44277,7 +43908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b18fcb6e6b711b39": {
    "title": "Historic Crypto Security Crisis as Hackers Steal Nearly $9 Billion in 2026 - Kriptofoni",
@@ -44598,7 +44229,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "347559b75b19dda5": {
    "title": "1 UPDUCK to XRP - UPDUCK to Ripple Live Exchange Rate - Bleap",
@@ -44731,7 +44362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "fc1c30003dec9351": {
    "title": "1 TERRAZZO to BNB - Terrazzo to Binance Coin Live Exchange Rate - Bleap",
@@ -46276,7 +45907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f6e6c4a3288cf3c0": {
    "title": "Dogecoin price on Dec 15, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -46405,7 +46036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "f193579644cc7b68": {
    "title": "1 PQC to SOL - Post-Quantum Cat to Solana Live Exchange Rate - Bleap",
@@ -46956,7 +46587,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "544302488cecc87c": {
    "title": "1 EN-VID-EE- to SOL - en-VID-ee-uh to Solana Live Exchange Rate - Bleap",
@@ -46975,7 +46606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f55aa0ea070b7e06": {
    "title": "1 SOL to PIZZA - Solana to BTC•PIZZA Live Exchange Rate - Bleap",
@@ -47604,7 +47235,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3ccd906e658f6f6b": {
    "title": "1 INSCRIBE to SOL - Inscribe to Solana Live Exchange Rate - Bleap",
@@ -47623,7 +47254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "113f36cab2b65bc4": {
    "title": "1 BALLCHY to SOL - Ballchy to Solana Live Exchange Rate - Bleap",
@@ -48611,7 +48242,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1bc56b8c85647358": {
    "title": "Gold eases on prospects of further Fed rate hikes - TradingView",
@@ -51062,7 +50693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "13deafac9133b433": {
    "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000 - TradingView",
@@ -51247,7 +50878,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "474c8ca6737131de": {
    "title": "Proof of Reserves Reports: What Chartered Accountants Should Check - TaxGuru",
@@ -51842,7 +51473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "ce691c443bdcb945": {
    "title": "Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwinds - www.tmgm.com",
@@ -52113,7 +51744,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "3026494b1596e612": {
    "title": "5-Minute Dogecoin Prediction Markets: Short-Term DOGE Traders - SailGP",
@@ -52267,7 +51898,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "4667875c0d8d3383": {
    "title": "1 BAGSPAY to SOL - BagsPay to Solana Live Exchange Rate - Bleap",
@@ -53170,7 +52801,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d106b72f18d910b4": {
    "title": "HYPE vs. SOL: $100K Charity Bet Tests Year-End 2026 Performance - CoinGabbar",
@@ -54738,7 +54369,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "cf802c78ad837587": {
    "title": "1 KST to BNB - Kestrel to Binance Coin Live Exchange Rate - Bleap",
@@ -55230,7 +54861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "54a8f4223d561a01": {
    "title": "Dogecoin holds near $0.044 as futures OI surges by 610 million DOGE - CoinJournal",
@@ -55901,7 +55532,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "76d11e5f7d07d2f3": {
    "title": "Chainlink vs Pyth Network | Blockworks Intel - Blockworks",
@@ -57306,7 +56937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3ce69958bc823082": {
    "title": "1 BAGSPAY to BNB - BagsPay to Binance Coin Live Exchange Rate - Bleap",
@@ -58298,7 +57929,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "3c0fa8ec57997102": {
    "title": "Chainlink began distributing live NYSE stock an... - Pluang",
@@ -59526,7 +59157,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ca809b1261d7df98": {
    "title": "Roman Storm Ruling Set for January 8, 2027 on Acquittal Motion - CoinGabbar",
@@ -59684,7 +59315,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "c0163ae60e724ec0": {
    "title": "Silver (XAG) Forecast: Dollar Rally and Fed Rate Bets Keep Sellers in Control - FXEmpire",
@@ -60061,7 +59692,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "13730cb8548b45d9": {
    "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting? - Al Jazeera",
@@ -61786,7 +61417,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "2346909dcc7e46f3": {
    "title": "David Baker’s Lab Remeasures Data After AI-Assisted Scan",
@@ -62033,7 +61664,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5ada73236e3bda75": {
    "title": "Crypto Compliance: Why One License Is Not Enough - CoinGabbar",
@@ -62712,7 +62343,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "84afa0b0bff707aa": {
    "title": "1 BNB to OCAT - Binance Coin to ORDYNALS CAT Live Exchange Rate - Bleap",
@@ -62807,7 +62438,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b976872e6e5dc2a6": {
    "title": "Current price of Bitcoin for Dec. 16, 2026 - Fortune",
@@ -63347,7 +62978,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c4364e9da1e7de34": {
    "title": "Nvidia, Anthropic, S&P 500, STMicroelectronics | December 16 Barron’s Daily - Barron's",
@@ -63536,7 +63167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0189bd912ee67df8": {
    "title": "1 SHELVICULA to BNB - shelvicular to Binance Coin Live Exchange Rate - Bleap",
@@ -63821,6 +63452,264 @@
    "kind": "trhy",
    "first_seen": 1797427268,
    "id": "f62da86d17e15204",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe1bc312291fb5a8": {
+   "title": "Apple Sells Higher Daily Siri AI Limits With iCloud+",
+   "link": "https://thedefiant.io/frontier/ai/apple-sells-higher-daily-siri-ai-limits-with-icloud",
+   "summary": "The $0.99 US storage plan gets the same daily limit as free users. Higher allowances start at $2.99 a month as iOS 27.3 expands what Siri can do.",
+   "published": 1797427850,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "fe1bc312291fb5a8",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7bb88abde2acc1c": {
+   "title": "Ethereum staking share grows despite 1.52M ETH exit queue as Glamsterdam aims to cut wait times - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1eU54bWtvR2l3MTlVb19lbzJDMGRiSzJWNDF0QVdLc0daOGFvRURjR1kzb3ZMYW01M00tZThBcHNoeF83SlUzRjRqUnRQSnpiRHg1ZkRXcGg2dElrSG9NdHVNeVNUWFZyNEhoZFIxMmM5Z1pfdlE?oc=5",
+   "summary": "Ethereum staking share grows despite 1.52M ETH exit queue as Glamsterdam aims to cut wait times Crypto Briefing",
+   "published": 1797427399,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "a7bb88abde2acc1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c77129375cc33dc": {
+   "title": "XRP Supply in 2027: How Much XRP Will Ripple Release From Escrow? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTlFGb2RTcWVtMEs1aUwzM1B4d3YxYXdMNTl6TGoxRHgzV19pSWJRdWNaX0tSN0ZvOW8tN29zTVl4T2Z0VXEwYXFrQW1hMFFfT1JaSVdsQ3BCUWNyRktHOUpCQUcxT1FaNlozQllDUmo2ZFdPN2Q3VG1FdTAxQWhTSWZobDZtV3M3Mm9FcHZuY3U0OV9makE?oc=5",
+   "summary": "XRP Supply in 2027: How Much XRP Will Ripple Release From Escrow? Coinpaper",
+   "published": 1797427045,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "3c77129375cc33dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33d68010ae52b42a": {
+   "title": "XRP vs. XLM: ChatGPT picks 2027 best investment - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44bW9FWjg5VEg3THRiN045Q3FZTndzeUJyUk5LODNXdnl6YTdYYllKeHA1ZWg4V3RVRE9mTnRLYS1FeVNkWnBLNWxBWklNam0wT3lzS2tXcG5Pb2M?oc=5",
+   "summary": "XRP vs. XLM: ChatGPT picks 2027 best investment Cryptonews.net",
+   "published": 1797427446,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "33d68010ae52b42a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f567bf8c2a448be6": {
+   "title": "1 BNB to WKC - Binance Coin to WIKI CAT Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WN21ZNTVROUUyV21EaC1wUTVyR2gyOVRjdllWelE0bm1VeExybC02SGNfX0lIVjVlRkpaME1rMTFpZWtzMkdaUkU3SHRxNHNtSDdwTzJ5bnVVeENDYXYxaDlDZlZ5QQ?oc=5",
+   "summary": "1 BNB to WKC - Binance Coin to WIKI CAT Live Exchange Rate Bleap",
+   "published": 1797409912,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "f567bf8c2a448be6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "e38038e448ee5301": {
+   "title": "1 BALLCHY to BNB - Ballchy to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5faG8zeXVESGtQMTNtUk81aDUwaFQxbU5TOWc2MTJNMjA0WlZXNGUzUlNiZkVSRzVCX01TUVBRVkQ0ZzF2dUdmSlE0UHBEM1duc2hneUx6NXlzODNxbVpv?oc=5",
+   "summary": "1 BALLCHY to BNB - Ballchy to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797368719,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "e38038e448ee5301",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "5d02f5ba69e8192b": {
+   "title": "1 BOX to BNB - Stonkbox to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnNlQzNjFySzdMaWxkZFFIX2MzdFMzU21LZHVSa0tYZFBYdDh4dGJZZXNIdUk4Z2JRRFcyblFyLVlwSU1Ucy01WmdnMFFwS19vWEdoc2ZZMkpVQnNIVi00VA?oc=5",
+   "summary": "1 BOX to BNB - Stonkbox to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797369432,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "5d02f5ba69e8192b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "5dbe90cb84e1760a": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1797367140,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "5dbe90cb84e1760a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "da113cf3018693e8": {
+   "title": "Chainlink (LINK) Knocks Deepbook Off No. 1 in DEFI Development - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQb2xaUnFqN0lyR2JNSUZHZWdTOHIydmI3MjRrMktOZ0VGQWpISmNDWE4yb1FRaFFOd0RCc0N1elhsNkJTbzF3X25ja3hxQ2ZvVVo1SWhZRXhGZw?oc=5",
+   "summary": "Chainlink (LINK) Knocks Deepbook Off No. 1 in DEFI Development Cryptonews.net",
+   "published": 1797427764,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "da113cf3018693e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c1e10a1757969ca": {
+   "title": "Litecoin (LTC) Price Jumps 23% in a Week, Beating Every Top-25 Coin - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OZ2xKaHRtX1lnb1Y3a3VVMUZFM3BwdWJCOENKYVA5QVNISnVZNTRNWno0eFk1WXpPZW5hZXRubjJYYU05LTRlcVBEVzZySHRQeVE0VDNCMDJKUQ?oc=5",
+   "summary": "Litecoin (LTC) Price Jumps 23% in a Week, Beating Every Top-25 Coin Cryptonews.net",
+   "published": 1797427765,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797427877,
+   "id": "9c1e10a1757969ca",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9030e64eb0bff3a": {
+   "title": "Rep. Greg Landsman plans bill to create federal AI regulator - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBISE1ZbUIzTVltd3VZeHdpYWh0aVhlLXZjY2RISzZraV9WNUVhM2d6XzdLdzE0SHVCdG9RZUkzbFIxQ2p4UDhVcTVKU01MS1pjc1dUTm5oZllOOEEtVEd0MkxRaTQtSTlVNzduajg2a0FJSUVQ?oc=5",
+   "summary": "Rep. Greg Landsman plans bill to create federal AI regulator Crypto Briefing",
+   "published": 1797427592,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797427877,
+   "id": "e9030e64eb0bff3a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a3f9dac3a2b3394": {
+   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOTI5cHphdUpTZ2RWXzRma2t3emxyMWJDbm8ySnROeld6bUdHU1lZdDFmcFBoYjFXOWk2ZzI1c05yeEhpd2JNOGtCeTBqem5fQUk0bGhJaktoYmxUVzdyajNJT01xS1ExWXVteWJYZ0d3ZkNvNnFTQTY1cUhOMm13VWRyYjdZTzVpUHhaYlF2VTA4aXBTU0xad0RORU1aVEVTbXp1TkdFbGdJR0pNZjlmVC1rVnZ4Yk1qb3p5a0Z4cTVxYkljaThuS09FYWFSdlM0Z0pLa0E1U2t6N1lOaEZhZGlZeVBTR2p3?oc=5",
+   "summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 The Globe and Mail",
+   "published": 1797427203,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797427877,
+   "id": "6a3f9dac3a2b3394",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ccdb2ea6451d4192": {
+   "title": "Five Reasons Why Nvidia (NVDA) Stock Price is Falling? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPakZtblpQNWhBZ3RoM3MwUGZkWk9oQXlyRW10dmNYOC1CdUhCSWlfUVpIQjBNcl91V1N6QjVhQ0VhZ3U3MTlxN0hFbE1HT1ZiMVROeVg2amQ0TWxMRjJJSFZoSzVIVW1NSmtpOTlINWYxemtZQng3RHV6MnliZl90X0d3WTF1SXNTQy1YUWswMk9RYUNxRlhSMURoYUFMWmZTZ0JDVE54LWlKLWtYNnYwUQ?oc=5",
+   "summary": "Five Reasons Why Nvidia (NVDA) Stock Price is Falling? TradingView",
+   "published": 1797417900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797427877,
+   "id": "ccdb2ea6451d4192",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4815eee1ded8f0ad": {
+   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUZJa3VOdV9OSllNRkVnUTg1ZThPTS1ieFdlSGYwSVVvMDl6QVh5dmtXR3ZIM3IyY0hUNTNOSXc3V1FGR3ozSDBNRTFBQVJ5TE5RclNoQ0dsZzdJRlE2cHVqMWFxZmFrel9Hb29RR1U5Y0tNRUlYV0NRRFdwOGdGQXF1bGg5NGtIS055aVhmSWxkOXBVa2FPYXNMa2VMQlFNb2tlQVhEWnlRM0JFQ29WV1N3eEZfdm95MzlJckQ4Vy11TExMbGR0bzVtWjlwNEJrQzRCTGRiSXB4c3JF?oc=5",
+   "summary": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day Yahoo Finance",
+   "published": 1797426145,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797427877,
+   "id": "4815eee1ded8f0ad",
    "score": 0.0,
    "words": [],
    "coins": [],
