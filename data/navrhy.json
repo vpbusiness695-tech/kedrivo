@@ -1,5 +1,5 @@
 {
- "next_id": 259,
+ "next_id": 260,
  "items": {
   "30": {
    "coin": "ADA",
@@ -26180,6 +26180,114 @@
    "closed_ts": 1797432071,
    "tracked": true,
    "trade_id": 248
+  },
+  "259": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 73,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 21.0,
+    "RSI": 1.7,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 21",
+   "entry": 43379,
+   "sl": 43925.834144700115,
+   "tp1": 42558.748782949835,
+   "tp2": 42285.33171059978,
+   "tp": 42285.33171059978,
+   "sl_dist": 546.8341447001112,
+   "qty": 0.031748628116645985,
+   "notional": 1377.2237390719863,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BTC −0,19 (136 zpráv za 24 h)",
+    "trend: cena 43 379 $ pod 50h průměrem 44 637 $ (−2,82 %)",
+    "RSI 14: 30",
+    "ATR 14 h: 364,56 $ (0,84 %)",
+    "riziko trhu: 🟡 Střední (46/100)"
+   ],
+   "reason_short": "„Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warn“; sentiment BTC −0,19 (136 zpráv za 24 h); trend: cena 43 379 $ pod 50h průměrem 44 637 $; RSI 14: 30",
+   "news": [
+    {
+     "title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNm1ZTmFUbXVzdTVvOFVkZkIwdlJvazh0Rmw4LXJQYmZtWVNQanJVek03SVRqLVJld1ZzS2UtdWF4R2xvRzhiLWNZeW1ZTzJvRFYtSHNIV1BzWXNGMjFPSGl4TF96cXotNG5QbVpFbE5xWHMwQ3h6NF80cjlLUjJTcU1INER1MXZUTzJ5SHhEYWRXTlh5M014N2JHR3J0XzhCdjdqbEpiUjgwN082VkFObkxmTWFXMmxzMEFIdk80bG9RLVREOGhveDhUTExsN3Z5Tk04OTVkczdfa0E1VXVoVk4xN3dYMS1UMUFadHdpWkhKaUFqRTg5TWx3U1VKdDJxV0lYdHF4TkdJVHY1TGFJN211aw?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.998,
+     "count": 2
+    },
+    {
+     "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+     "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "score": -0.791,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43 926 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 637 $.",
+   "ts": 1797433303,
+   "valid_until": 1797440503,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 44637.202000000005,
+   "rsi": 30.480583743819253,
+   "signal_type": "zpravy",
+   "atr": 364.5560964667408,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 40,
+    "winrate": 40.0,
+    "winrate_low": 28.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 40/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1377.22
+   },
+   "id": "259",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797433303
   }
  }
 }
