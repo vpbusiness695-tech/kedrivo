@@ -106,13 +106,15 @@
    "direction": "short",
    "since": 1797447061,
    "until": 1797454261,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      83
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "XRP-long": {
    "coin": "XRP",

@@ -1,80 +1,5 @@
 {
  "articles": {
-  "c535ca5c74e59cfb": {
-   "title": "Ethereum Price Drops To $1,436 As Sellers Dominate Crypto Market - MarketForces Africa",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkJQSmhRcjNYaF9qZHZ3ZEFtcDlvRVZxZEtFa2ppaFBmYnNFbjNNS19tWmxsRFhadjIyUlFoVjZ2ZHMxZldGNnRrSURuSTF1UXFNbWVJTTZTRW9SVTNQTTBnREhncERzbnFqTzV5YWN6SzJrb1U4X1IyVHZ4SHVWbmFQZ0FNNmRzck1KZUVjQ0NDODQ?oc=5",
-   "summary": "Ethereum Price Drops To $1,436 As Sellers Dominate Crypto Market MarketForces Africa",
-   "published": 1797281674,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797282027,
-   "id": "c535ca5c74e59cfb",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5332e4bd9b9c63c2": {
-   "title": "Nvidia (NASDAQ:NVDA) Stock Falls Again as AI Financing Fears Threaten Chipmaker’s Growth Outlook - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBISVdDSzFobHpUUlFsaHZqdXFRcGhHM0hOUTk2S1RtT2FZTGR3TkNWS1NadzFsanhmclA2RUkzdjFtWWx6WVpqYjA1QVljWTVqOXZGZ0Q1ODl3Z0s4U0l1aUtlTnlmTHpEQ25ObXNNN0V5ZWRBYnZDbzVxQUE?oc=5",
-   "summary": "Nvidia (NASDAQ:NVDA) Stock Falls Again as AI Financing Fears Threaten Chipmaker’s Growth Outlook Stocks Down Under",
-   "published": 1797281499,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797282027,
-   "id": "5332e4bd9b9c63c2",
-   "score": -0.678,
-   "words": [
-    "down",
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "873cfa8feab294d5": {
-   "title": "Fed Rate Hikes And Gold’s Conventional Wisdom - InsuranceNewsNet",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmZXcHFpMUs2cG5FQ1EzLVBRckhoZXhiN29MYzdGd2NadC1KdEg4REs2YUpRQ3dVSkt6d19QRWI1SmlXcGRQandmVXJkdG9QX2Z2LWRjWWh4eGE4M0RXVEg4cG1fbjFGMGo0MEY0cW1zTG1CeGtpekdvQ1dRTG9xSENmU1h6TVpMSlE?oc=5",
-   "summary": "Fed Rate Hikes And Gold’s Conventional Wisdom InsuranceNewsNet",
-   "published": 1797281909,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797282027,
-   "id": "873cfa8feab294d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aad5c985b911d74a": {
-   "title": "The Fed Is Raising Rates Again. Here’s What That Means for Your Estate Plan - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVFsNDhuOVNwQkZralVEaG5FY09ST2tsRFFfYzg4d194RkRyeXplTDhCbnZrSjB3TmgtbmZVZVJVWVVzNm9LdXhqeU1ndGIySzBJLU04ampveXNEUEZaN09aWWpCZ2JTcnFldTVrSC1YTFg4SzlKT1BYb2hMM0tldTZiVGFzTldKTVNicWtzYUQ3bkxCZzd0RV9lOWdRcjhFbkZ1bTdkSXoxSFZ4STlFSGdxbEFJRDAtc2ZJMXVfTDdyRW5LX3BzWA?oc=5",
-   "summary": "The Fed Is Raising Rates Again. Here’s What That Means for Your Estate Plan Forbes",
-   "published": 1797281609,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797282027,
-   "id": "aad5c985b911d74a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "729d4f40ada1fe00": {
    "title": "Babylon’s Active Bitcoin Stake Falls About 90%",
    "link": "https://thedefiant.io/news/defi/babylon-s-active-bitcoin-stake-falls-about-90",
@@ -130,44 +55,6 @@
    "words": [
     "purchase"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf8af772e02beaca": {
-   "title": "Strive’s SATA Hits Record Low, Pushing Yield Above 19%",
-   "link": "https://thedefiant.io/converge/markets/strive-s-sata-hits-record-low-pushing-yield-above-19",
-   "summary": "Strive reported no preferred-share sales through its at-the-market programs in the latest reported week, while common-stock sales raised $11.8 million before commissions.",
-   "published": 1797282078,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797282661,
-   "id": "cf8af772e02beaca",
-   "score": 0.291,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "557b53b3f9f8ddf0": {
-   "title": "Nearly 1 million Bitcoin addresses now hold at least 1 full BTC - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41LTBLc3RZdndVb0tub1AzNVBQZTctRFcxSFdlakhCcTFheUhEbUpZWUkwc011eWJjSUtOam0weUpLTW5kV3pXcGZCTVpHOFJnRXpyd2pOMFI?oc=5",
-   "summary": "Nearly 1 million Bitcoin addresses now hold at least 1 full BTC Cryptonews.net",
-   "published": 1797281930,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797282661,
-   "id": "557b53b3f9f8ddf0",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -439,25 +326,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "751dbd27608c016c": {
-   "title": "Solana: World Series of Poker adds USDC and USDT prize withdrawals - 14 Dec 2026 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWt5eDRobVhWdGU2dHE3aWZpcTZtUDlDVWRrLTQ1eUp3YzVrY2RhY0xsTjdDWHRJcWFvSXd3UTFybzJUcDhJd1FFSVdLVzlJY21yRjRweWUwUHVXM25pc0pwNnVmTWUxS21ubEZCaTJVY2dER3pLYU9PbkUzVGdubnVGUFNBVzlTR2NIQmk4bWJydW9hNTJPY1ZhTTVram9pU0lXaHB3Y2duX3hTTHZsY2ttdVBXczBaZkZadDlhRFJyUktRT25EZkZrVDljdHpYdXlkVGh6M2Q?oc=5",
-   "summary": "Solana: World Series of Poker adds USDC and USDT prize withdrawals - 14 Dec 2026 TradingView",
-   "published": 1797282024,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797283872,
-   "id": "751dbd27608c016c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "437dbdb47f792c20": {
    "title": "Coinbase schedules four-hour exchange shutdown for December 19 system upgrade - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tZThlTHJpRTdYdVNLeXBoY2tIZXlxLWtuanZ5VUpMVFhZVFViZ2ttV2dOdm5tbEd5QnRTUFNrdXAzTk8yMFBDZXljMWlSc3U2RjRsVVB6bjNpYnN4czJvSW5tc19peTFJZ2h5eWZrLVJhWlc4US1vVDJRYXQ?oc=5",
@@ -495,29 +363,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "f890af6b27665fcc": {
-   "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONk5wYXJKZkhjUjBGcjVlZV96SWl4T1hhZTRSQWNlaDJIWEZBOHhFbWZUQmdoeDJJdC1DMnY0UEtkc0lVWl9ON0lQM21YbkpxMC16THBWaGR0bUJqWE1Ud1ZfelpmOU1CZnh2ay04WFNKc2NXOGhnRE9nVlp5Q0I5WkkyWG8tNUNzVmNuVkNRRHpzeG96ZGdESS16d2Y3eGUzV1VNOXUxa211RVdZT2Mzb1BsSkh1SUcwXzVweFU0ZEJkal94dW8weHZsRE1mcllyMTUwR1RrM1QtUmVRclZaRHQ5akJwZnpYQm12UmlLYWdNeGh0SFNxSjdrY2p6d3BpTlZTcmlLc1MwTUdUUVI2WEM2Mk4yejhRcVkzQUhJVzg0em95bWE4TmtTSDRSSC1tWTRDWkI4TGdXbS1GSGs3WtIBxgJBVV95cUxQeHhaWlZaU1Q0a0pYYTR5NW9OcV9JZjBWck9ud1FVQkV4eUNkRFcwbnlGRDNPdGVSVGIyTTJOWVlQZ0d4cjQ4MUUtVXRZZUFSN0hkZnVubWxrLWgzcjFjZWlsSkVSb1FiMTJGa2RrYTNQLUN2aGlYQ1JNLTZXdnJFUkZZMDVaMU0yQnhNUTJCQXY3Wmo5am13QVYwdmdlblY0X1d1Rlc4eTNKVDI2TVYtaWRXQW52V19qeFZqVXJXV0lsWDlxMjFoYTVzaTRYVHVyUTFybE1wNHdMWU9qaHFtckZlRThmQXlsVjhmaHVyaWdQVDhnbnpqWGp1ejBDSUN3T0IzTWd0WFNVaU5BQi1XVklyOUZ0cDhjU3NCOFc5Vk1XSkpnTERpclNHZU9QV0cwOWt4czJFcTVsbXdzWWR2dG93dEk1Zw?oc=5",
-   "summary": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi The Economic Times",
-   "published": 1797281545,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797283872,
-   "id": "f890af6b27665fcc",
-   "score": -0.984,
-   "words": [
-    "crash",
-    "rate hike",
-    "rise"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "862bd7fc46b30c93": {
@@ -819,25 +664,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e33d7b76521a0e92": {
-   "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-   "summary": "Wall Street falls with chip stocks; AI concerns linger Reuters",
-   "published": 1797282091,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797285689,
-   "id": "e33d7b76521a0e92",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -5856,25 +5682,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3d5c2799f0284ac2": {
-   "title": "Artema Labs Unveils Winter Solstice: A 198-Byte Quantum-Secure Signature to Protect Bitcoin - FF News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUExhTl9WN3hpYUN0bkd0X1VkY2RtY19BQ0ZQeUg0WVc3ZjJ4d3hJd3FINlNCUGFiN25zMmVlbjlSRHBMYjN0T0ZZYk9FZHIxUjdyZ1JzQlFOanFEQXJrMlVmZ0FKSEdUVXBwRHJfMDQ4Ylh0Q1hRRW9YbURhNTlKbDZNX0RmbXZoa1pyZ3ZQamxaMGFNLURVd3Q2empHYjNwX2NrbHdnV3RzYV9wSktjeGJLbw?oc=5",
-   "summary": "Artema Labs Unveils Winter Solstice: A 198-Byte Quantum-Secure Signature to Protect Bitcoin FF News",
-   "published": 1797282030,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797309665,
-   "id": "3d5c2799f0284ac2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5da1ebb8636e4e47": {
    "title": "Solana Post-Quantum Update: PQ Swaps Run on Devnet as Three SIMDs Target Fees and Size - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2aTZJUFVCZHF0aFhMQ04wZ1g3czdvbEVtV1FxWnNWZ2FYM3M2cFRHY3hWNXBRMDRTZXdXRlJCQ05yWS0wa2VDeWxNYTN6cVZZcThmbjNhTVdaUQ?oc=5",
@@ -8705,23 +8512,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f46f0fbeeaf8e37": {
-   "title": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYTZKVTdfU0Rhd1VrU3lvWHNYSTVCNUlZZzY1ZzMtdUlmUUlqcFZRVl9xMUoybkRnUUZ3UG1pZE1YVUtHQ1ktTld2Nm42UUowdmVwU2tjUVBQWDRPYnJYRGlDSHE0ejNQS3RXRHFnR0x3cDdkUW5BU2ZPbExwalZtU2FSUmswS1JFWUt3MUhYcnZ0VG5CUW5ILQ?oc=5",
-   "summary": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own? Nasdaq",
-   "published": 1797281460,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797318664,
-   "id": "6f46f0fbeeaf8e37",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -33255,7 +33045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d30176dac26846e8": {
    "title": "Lido pauses direct staking on four Ethereum L2s - Observatorio Blockchain",
@@ -54365,7 +54155,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "cdba4d8477f49f1e": {
    "title": "Bitcoin Falls to $43,400 as ETFs Lose $778 Million in Four Days - www.trendingtopics.eu",
@@ -54667,7 +54457,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a779833dd92e9c61": {
    "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - WTVB",
@@ -66078,7 +65868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ba5ce6fc54d22a67": {
    "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -66272,7 +66062,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "509144c356a5c190": {
    "title": "XRP : Could Today’s $0.74 XRP Be Tomorrow’s $3 Opportunity? - InvestingHaven",
@@ -66312,6 +66102,156 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "092af719e1653f41": {
+   "title": "Bubblemaps Says Two Wallets Sniped Pump.fun’s DMR Launches",
+   "link": "https://thedefiant.io/news/tokens/bubblemaps-says-two-wallets-sniped-pump-fun-s-dmr-launches",
+   "summary": "The analytics firm says two wallets bought both DMR tokens within seconds of launch, before Robert McManus shared his Pump.fun profile on X.",
+   "published": 1797454461,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797454900,
+   "id": "092af719e1653f41",
+   "score": 0.358,
+   "words": [
+    "launch",
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36891419f2dc3ff3": {
+   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+   "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+   "published": 1797454320,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797454900,
+   "id": "36891419f2dc3ff3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7671199a8c2bf127": {
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried? - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORm8yMEFmNm5aVlNleW1MVUdjZEFKTEI2c2hoLXVnMWtUYzNJMFptTlg3R09aUGJqOUIyYjd2ZU9nSDVONDZBTVoxUzVPcXpXMU1ETlFIWlh1V0cwSld5MGdQRThDaTFHdmhjUHFSUlpBYmtZWHFZai1iUnZ6Z3l2UE92UzlFMl9HdGtlMA?oc=5",
+   "summary": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried? Decrypt",
+   "published": 1797453363,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797454900,
+   "id": "7671199a8c2bf127",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a93d27f5a1570e5b": {
+   "title": "Ethereum High Income ETF declares monthly distribution of $0.4428 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQnRPVGFiV1NkNm5KbVJSSWU1WG9kYm9hR3hVTXBsS1doUkxZNXo4anRGTU0xMXJ2b2dWcGRyQzg1X1ZYVzRZb2ZyYm9FRG1Fb3l6c05qUTJDSFZQQjQ2a2JWQlQzSllSUTRPRzF3VC1BWGE5QmYxZGtuZEF2WUxCeUctMUZQME9rRFdEVUlRQm9CMXhGV1BKVnBIOWV5NUFmNTNvUU9sSERnR3VZMEU4QTViX3VkT1JOcWN2Y3RHZW8wQmozTVE?oc=5",
+   "summary": "Ethereum High Income ETF declares monthly distribution of $0.4428 TradingView",
+   "published": 1797454034,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797454900,
+   "id": "a93d27f5a1570e5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0adfb3cfe4e437f4": {
+   "title": "RLUSD Gains DeFi Boost as Ripple Adds $8.5 Billion of Stablecoins - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGFScFZYMW5LU1U5TDd0eEZfSWw1OTVST1I2amFBTmJoTzMzbndjUGFFamRMQUg4Yl9YaXNpUE1fX0JtSVdheGN0UUhZdzBJQlRLOVdCbFpHWUNGQ0JsWEdJWURGSmI4eVdVSi1ENHh3aDdRV1pIa3QtclZlVVM5NFRnUkpqQlgzN2x2aWlRWV8tTVIyVklVY3lTN01rT3dKUVllQkd4TXhnc2xGSXdJNUJGRXZ5NDFKSFNlcE5Jcw?oc=5",
+   "summary": "RLUSD Gains DeFi Boost as Ripple Adds $8.5 Billion of Stablecoins TradingView",
+   "published": 1797438373,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797454900,
+   "id": "0adfb3cfe4e437f4",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e3c50a4fbeae407": {
+   "title": "MERL CVD - Cumulative Volume Delta Indicator - CoinGlass",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MbzNsZ3RjMXFMWWFuc0R2d3J6Mk5rRHNzenJ1b3dXYl9OZE9Hd09FbHN2SjFMcG5lc2taSFk3UTJINUtlcW43MWZ3?oc=5",
+   "summary": "MERL CVD - Cumulative Volume Delta Indicator CoinGlass",
+   "published": 1797428967,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797454900,
+   "id": "4e3c50a4fbeae407",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "55c10ebe91392525": {
+   "title": "Hakeem Jeffries Unveils AI Bill of Rights Targeting Data Centers and Worker Safety - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbnpYWmpLTUpwelRBaEs3WDc4V2hpbXY2cjJWQzd6WXQxdWdxZkpsQkM5Z2NNNWVvLTRUV195U0phMU9VQVJZV3FVYWMtTjBxelMtUXBMSEtnc2lBR2toeHhRZGNMQ0FnOHpwekZoWHFBSGNkbWYtTjI2LTg1QmRnTS1KMTA0TmZzXzAyS2ppYjhybEdSMlJhM3ZZLWx5X1Nsc0JZaWhvS1Itd0dvLUJhQ0RUM1FVMzUxOU9QYlR5R3duZw?oc=5",
+   "summary": "Hakeem Jeffries Unveils AI Bill of Rights Targeting Data Centers and Worker Safety Coin Edition",
+   "published": 1797447956,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797454900,
+   "id": "55c10ebe91392525",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77d68d546ce46b04": {
+   "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXhhZmhnVC1qNkU2M1dORW5sYkNINjI2dnVGV0RhQUxaaHZpei13R21lMzZOUU53dE51dTBPV2pEZWdKMkxKSGFKZkZPQzFNMzBxb2huSHZmS01zRGdZWk9wb2ZsMG9TMUxJZHZNTW83RlFTLWF3dTVHMXdSZnRJTEZSRTU0YUd3TDlCWmwwWGpqN3cyQmRtSXZqbDl3Tm9xaWlFaHl5dWxyMWlnNnY1V0tVS2xmRHRf?oc=5",
+   "summary": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus Kitco",
+   "published": 1797427178,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797454900,
+   "id": "77d68d546ce46b04",
+   "score": -0.874,
+   "words": [
+    "falls",
+    "sticky inflation"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

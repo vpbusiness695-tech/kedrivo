@@ -16,15 +16,15 @@
    "risk_usd": 10.25,
    "notional": 728.0,
    "entry_ts": 1797451858,
-   "checked": 1797454257,
+   "checked": 1797454900,
    "reason": "„Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yah“; sentiment BTC −0,30 (141 zpráv za 24 h); trend: cena 43 743 $ pod 50h průměrem 44 222 $; RSI 14: 52",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.13,
-   "last_price": 43840.4,
+   "unrealized": -1.54,
+   "last_price": 43804.8,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5128,8 +5128,8 @@
      "why": "BTC za 4 h -0.1 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.36,
@@ -6589,6 +6589,10 @@
   [
    1797450665,
    2037.87
+  ],
+  [
+   1797454900,
+   2038.46
   ]
  ],
  "next_id": 85,
