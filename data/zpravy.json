@@ -1,26 +1,5 @@
 {
  "articles": {
-  "b194c49483dd566a": {
-   "title": "Dymension Says Hub Exploit Drained About $379,000",
-   "link": "https://thedefiant.io/news/hacks/dymension-says-hub-exploit-drained-about-379-000",
-   "summary": "The project says an emergency measure blocked the vulnerability and that DYM, staking and RollApp funds were unaffected.",
-   "published": 1797295706,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797295858,
-   "id": "b194c49483dd566a",
-   "score": -0.991,
-   "words": [
-    "drained",
-    "exploit",
-    "vulnerability"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "8413887c2549090f": {
    "title": "Vitalik Proposes 160-Bit Security Standard for Ethereum to Guard Against AI-Driven Cryptography Risks - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92SmVxbUk1UG80T0JZa3F2VGNyajJCWUo0ai0yWjZ3SC1nX3AxaEZnYk01Z0ZCSWp2MVVxZF9ZQlNueGJpUlRqQV9UdjdZQ0I4djYzUVRJM28zMGQ2YjFTWXFGVzdIV0VGYXpZYy1Ub0Z3VllNMlE?oc=5",
@@ -517,25 +496,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "543d7b03863af2b5": {
-   "title": "Michael Saylor & BlackRock Have a Plan for Bitcoin (Best 18 Crypto Coins) - YouTube - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YOGRkR29BcVhaSmhXTkRTWWV6clViTVRXXzVEbV9iQWZKWG9XQ2FMMC1rSmQxTXJHNTg0?oc=5",
-   "summary": "Michael Saylor & BlackRock Have a Plan for Bitcoin (Best 18 Crypto Coins) - YouTube Howl.Link",
-   "published": 1797295817,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797300658,
-   "id": "543d7b03863af2b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1123,27 +1083,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "79c25e43419b8c8c": {
-   "title": "Bitcoin Dormant for 13 Years Awakens: Three Physical Coins Emerge, Value Surges Over 38,000-Fold - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjBXZWpwa1RLY1dBRGk1b216eTJraFMtY1RpT2VNNXRMR0kxXzRCa3cwQ0g4aVhKME80SGpMMVhMSDhoVTNwdC1YaTh2cG1CQUxXa1VMTVBseW1wekJnNmhBVjg1eWk3amVBRlJlZDdrZFdTaExkbk4wV1dxQkNaN3V5VXdidGxvMy1ldl9IZGw5bEdHS0xJRHNxcEtUeXBrakdnOHRMWUpIMkdN?oc=5",
-   "summary": "Bitcoin Dormant for 13 Years Awakens: Three Physical Coins Emerge, Value Surges Over 38,000-Fold Moomoo",
-   "published": 1797295405,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797305477,
-   "id": "79c25e43419b8c8c",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "47a4bcff89ee3fd6": {
    "title": "TEXITcoin Hacked Again as Mining Pool Loses Dogecoin - BlockTelegraph",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0TExUYUpZWjQ1b3VEYUx2YjBseHZud0RxVERMQ29DWklRNFl1d3lsdzlNWWh2Rk40VGhKdncyLURYMnlaTGZqMm45Sm5HNjlFNHI1dm9VelVwN1RXdnFOUHh0aXd6cjJNSC15QkNrZXdEMnE0Smh5X0JB?oc=5",
@@ -1712,25 +1651,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "b2d7c5081cd92a7b": {
-   "title": "$93M Binance XRP Exit in 30 Days Defies Price Slide - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDhMZWpmWDRPVF9xMnI5S1M2b1JaMk91eFhDX3ZqRU9VVy1IWTFjSHhQcTRpMzFYcmJCcEM5bjc1VEtQcHY1SnQ3Wm1LLWVidTFMQUdmU0VtdWVpVnFVb3BINlhHUHh6Qy1LNEtNSmRtSUt0bi1QUUJmMkJFUTk4MExIdzTSAYoBQVVfeXFMTU5XdVp5OHJIQ3djTy1IMTB4Y2lfa2gxNlZxY3UxYnlacmZzbW44Q2ZxTkFuOXRPb3plRHd2dzJuNG9VcWMwOXNWRzJjdzAyNmpXeFRFNjRuOXFHaEIxTXY1MTdiSE92SDZwdXV5U2pRLUpEeEUwT3dDeDNZQlZJZ1BVZXU3akhRVDN3?oc=5",
-   "summary": "$93M Binance XRP Exit in 30 Days Defies Price Slide Coinpedia",
-   "published": 1797295825,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797309079,
-   "id": "b2d7c5081cd92a7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "26ab236a2db1e4bd": {
    "title": "Dogecoin price Today at 11:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -4011,23 +3931,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "a1e73186cd241cce": {
-   "title": "Fed raises rates despite Trump’s calls for cuts - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTVlVtSEJmVGNfWHN3RFpJTEFPTElMblJMSUVqZXV1R0JSUkd4VC1ST2tSNjJpY3lSWHFVYXhTZ2tkSkg3eW1ySkdpODlLemgtUWJSVzQ5TGdUUFJxNFJwcF9pNEthUkYyQ3BHVU83czRramtEb28tVU9La3Qyck0?oc=5",
-   "summary": "Fed raises rates despite Trump’s calls for cuts Crypto Briefing",
-   "published": 1797295777,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797317472,
-   "id": "a1e73186cd241cce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a76a2b7b6c6e9349": {
    "title": "U.S. St. Louis Fed President Musalem: To bring inflation down to 2%, we need \"several\" rate hikes - 深潮TechFlow",
@@ -31364,7 +31267,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b998b66c44f5d8c8": {
    "title": "Michael Saylor’s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low - The Globe and Mail",
@@ -53068,7 +52971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b8a93371e8e6f78a": {
    "title": "1 XRP to MOMMALIEN - Ripple to MOMMALIEN Live Exchange Rate - Bleap",
@@ -56286,7 +56189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "dc0bc5a398d42ac8": {
    "title": "XRP Price Forecast — XRP-USD ($0.7316) $0.80 Upside Target on Record $36M December ETF Outflows - TradingNEWS",
@@ -58223,7 +58126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5c47e41e9f3a0856": {
    "title": "1 OHM to XRP - Olympus to Ripple Live Exchange Rate - Bleap",
@@ -58242,7 +58145,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "88840ef2c1eaff78": {
    "title": "1 XRP to UNI - Ripple to Uniswap Live Exchange Rate - Bleap",
@@ -58826,7 +58729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "96c23c13832c11ae": {
    "title": "Coinbase Rolls Out Tokens Tracking 11 iShares Funds",
@@ -59044,7 +58947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2a0ab635e489923e": {
    "title": "Nvidia’s stock rallies, but the company’s challenges are mounting - MarketWatch",
@@ -62626,7 +62529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "cea64f478cff6b15": {
    "title": "1 ROCCO to XRP - GTA VI DOG to Ripple Live Exchange Rate - Bleap",
@@ -65438,7 +65341,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a653759d5fdb19f5": {
    "title": "SEC Says Some DeFi Lending Doesn’t Need Securities Registration if Operators Can’t Control Returns - bloomingbit",
@@ -65631,7 +65534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e7be331822c89638": {
    "title": "Interest rate vote on knife-edge ahead of decision - Yahoo Finance",
@@ -65667,7 +65570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "237e173a73d7e70e": {
    "title": "Cathie Wood buys $16 million of two tumbling crypto stocks - Yahoo Finance Singapore",
@@ -65800,7 +65703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3b133bc7170b3afa": {
    "title": "1 TWOPUMPS to BNB - TwoPumps to Binance Coin Live Exchange Rate - Bleap",
@@ -65885,6 +65788,169 @@
    "kind": "krypto",
    "first_seen": 1797468074,
    "id": "45a54b18df77352f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d7a149d468b4abb": {
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+   "published": 1797468255,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "2d7a149d468b4abb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0dfc0d4e65508f39": {
+   "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
+   "link": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
+   "summary": "Sworn statements filed in Rhode Island federal court describe pressure to shorten outside testing at OpenAI and a security rule Anthropic narrowed before launching Claude Opus 4.",
+   "published": 1797468085,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "0dfc0d4e65508f39",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2f63c6393137431": {
+   "title": "Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGRjZ3lHcFpEWDl2OGhfQlZMblBlcjFhM0VjaGpCdFlJRVU0TXZoOTFQalBrT05HWV9jbjl0b3lKd3R0czNJV2tvUEhQdFdaOVVQRGJPbFdOUEtKMEhhQmloNVlrTXZWbWVUaDJ5c1NGS3d3cE40cVJjSW9VUzZ2V25WcEotS3dvdGhIZ3B2bFBBeUN3Qkt6U2phOE16Zm9aVHpB?oc=5",
+   "summary": "Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? Yahoo Finance",
+   "published": 1797466980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "d2f63c6393137431",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2f6d084374288f0a": {
+   "title": "What $1,000 in Solana, Dogecoin or Cardano 5 Years Ago Is Worth Today - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGNoYnQzM1NVNEtoemVXM0JSQ0N0cUNsejQ0dTFxNFByYUl1bmdoa2prNFNreHdnUThsYjVBWXFBclJGUERuRGJEQXAtYzJwdkM3eV9od0xqbmJaYmROMHp5a1dhSmFZQk9Yck5YakY2dlIwaVRpRnp1LVBCU1dZSlFTX0pkakdpUUVNSm1UWDlPdHgxQ2VSMm1zMU5ja01JOWdfWFlYTGhaX210TjF3RGQwQnB2TDFkcW5wN0xjSzd3RWs?oc=5",
+   "summary": "What $1,000 in Solana, Dogecoin or Cardano 5 Years Ago Is Worth Today 24/7 Wall St.",
+   "published": 1797467940,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "2f6d084374288f0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "DOGE",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e237bdf53ba1936a": {
+   "title": "1 DUMSDAY to XRP - dumsday to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CMElQVUtOZGJVdnFfaGIta1JxeXc1VFYtcGtZdVpOTWptWlR2NThZQ1JlVmM4NGlwMFdZWERKUE9MTU03bHNBWWp4SmdhZGV6c2lCTDkzbE9KanEweDNr?oc=5",
+   "summary": "1 DUMSDAY to XRP - dumsday to Ripple Live Exchange Rate Bleap",
+   "published": 1797443607,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "e237bdf53ba1936a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "226cfea52e5faebb": {
+   "title": "1 MMM to BNB - market maker machine to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XWjNCT3I1emhrLVBoU0laYnYyalNsSm1XZ1ZEMDhzb3dNb01CbVBCdExxMzFHcGx4UG8wVkI5dWFEeWN0aUNXTEZvY0Zfc2dzLTJxT25jVE5RWWZsalp5VnBFSDVvaHdIUlFhNXY4MmI?oc=5",
+   "summary": "1 MMM to BNB - market maker machine to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797461305,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "226cfea52e5faebb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e37f85f5f61bb3f6": {
+   "title": "Stellar names Chipper Cash Ghana conversion partner - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXIzUERZV0pyTEVwQW50SmJVMFJZd01fSkRlRXVjNlRnc2hGTTgwbjFEdGRfNWF5MjFWUzJZSW5jeENnV0I3bnQtZy1XRFNKaWlPUW1yWVlaeTBKbWlQSGtYTERuSlNTQ3hKaFhON1pmOXlLZ2FOX2RqWmttekJRRUt2aG9yQ0l4cF9Ybg?oc=5",
+   "summary": "Stellar names Chipper Cash Ghana conversion partner grafa.com",
+   "published": 1797401122,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "e37f85f5f61bb3f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef9113f879f86fe9": {
+   "title": "Robinhood Seeks National Trust Bank Charter to Offer Crypto Custody - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbTNjMVBWMWM4a1NpQ0tjZU4xd185Z253c29JNExDSlVrV01yVnJOY2JXTkt0TEdaR0NndEdwXzVHajA2bTBROUt5TXRlakNzOHJmX3h3S2F0M3huOWVneGRsX1BCcDFwblVRRmV4dUFsUFlremxXcURobUZiaUtHTFR1WTFEU19ZM1gwMHFub1JfTy1VVDV4Mlphaw?oc=5",
+   "summary": "Robinhood Seeks National Trust Bank Charter to Offer Crypto Custody Crypto Economy",
+   "published": 1797466357,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797468663,
+   "id": "ef9113f879f86fe9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "2374585202ff0610": {
+   "title": "DUNCAN McLEOD: When Sars goes too far - Financial Mail",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYbVh5RV9CTjhTTUJQRmQxM0R3dkJJNjFPcF9RNXk4dTk1RlJQTUl0bktYTzVnTjR5TXBGdWN2UUxkcmR1VjF2MHhuVlVIVTVRZDlaSXZsZGpJQlE1bXlhSmFpQmJmSFRCZkxNYklKeThFMDVoVWk2d3U3YVh1QQ?oc=5",
+   "summary": "DUNCAN McLEOD: When Sars goes too far Financial Mail",
+   "published": 1797468596,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797468663,
+   "id": "2374585202ff0610",
    "score": 0.0,
    "words": [],
    "coins": [],

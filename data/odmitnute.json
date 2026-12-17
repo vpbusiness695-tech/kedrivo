@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1585.45,
    "entry_ts": 1797448259,
-   "checked": 1797468074,
+   "checked": 1797468663,
    "reason": "„Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com“; sentiment XRP −0,25 (17 zpráv za 24 h); trend: cena 0,7291 $ pod 50h průměrem 0,7390 $; RSI 14: 48",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "265",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.35,
-   "last_price": 0.735,
+   "unrealized": -9.61,
+   "last_price": 0.7342,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -18009,14 +18009,14 @@
   ],
   [
    1797466869,
-   1327.1
+   1328.84
   ]
  ],
  "next_id": 261,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797468074,
-  1327.1
+  1797468663,
+  1328.84
  ]
 }
