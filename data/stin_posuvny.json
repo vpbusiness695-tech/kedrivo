@@ -16,15 +16,15 @@
    "risk_usd": 21.11,
    "notional": 1638.51,
    "entry_ts": 1797522084,
-   "checked": 1797529262,
+   "checked": 1797529858,
    "reason": "„Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing“; sentiment AVAX −0,01 (3 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,746 $; RSI 14: 62",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.12,
-   "unrealized": 25.87,
-   "last_price": 6.049,
+   "unrealized": 25.32,
+   "last_price": 6.045,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -71,15 +71,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797529262,
+   "checked": 1797529858,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.4,
-   "last_price": 41.44,
+   "unrealized": -2.47,
+   "last_price": 41.29,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -10779,14 +10779,14 @@
   ],
   [
    1797526902,
-   2130.05
+   2127.43
   ]
  ],
  "next_id": 151,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797529262,
-  2130.05
+  1797529858,
+  2127.43
  ]
 }
