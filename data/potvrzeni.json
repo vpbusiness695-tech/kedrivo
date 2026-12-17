@@ -116,21 +116,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "XRP-long": {
-   "coin": "XRP",
-   "direction": "long",
-   "since": 1797208285,
-   "until": 1797215485,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     60
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "LINK-short": {
    "coin": "LINK",
    "direction": "short",
@@ -180,6 +165,14 @@
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "BTC-long": {
+   "coin": "BTC",
+   "direction": "long",
+   "since": 1797468074,
+   "until": 1797475274,
+   "status": null,
+   "trades": []
   }
  }
 }

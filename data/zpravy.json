@@ -1,41 +1,5 @@
 {
  "articles": {
-  "699b1ca4ab46849a": {
-   "title": "Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test. - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2pOOElVRUFvNkJ6cVdjRVp0ZFNGSlZjRDdVU0pFR0lKb2JxZENDR29BR0hUZ09fTm10cDlLMUU5ZVBkZVpoUDRjbFAwc0lWRXUwVFd2eS02RU1hZDhTelV6d1o0eFB3Y1FBcEgyRkNmWXYxT1VUTktGRHRWZE5YRGxjTzFMWXNlOGF6VVpYMk9sMWllcTA5M2tKU1N4ZHVfTlVEbnF5Wm1JQQ?oc=5",
-   "summary": "Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test. PYMNTS.com",
-   "published": 1797294732,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797295261,
-   "id": "699b1ca4ab46849a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "df8b12f5642a56f2": {
-   "title": "Etherscan confirms server exploitation as Ethereum users await answers on data exposure",
-   "link": "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/",
-   "summary": "The Ethereum explorer said it began patching and rotating credentials, and its dashboard later listed the mainnet website and API as operational. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797295237,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797295858,
-   "id": "df8b12f5642a56f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b194c49483dd566a": {
    "title": "Dymension Says Hub Exploit Drained About $379,000",
    "link": "https://thedefiant.io/news/hacks/dymension-says-hub-exploit-drained-about-379-000",
@@ -57,44 +21,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "6d66c41c840a629f": {
-   "title": "Etherscan confirms server exploitation as Ethereum users await answers on data exposure - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTFfMHQ5VS1vQ2hhUXdseUF5OWFrVk8xN2JRSTIzN0M3YzY0bWo4RGlIS2dQOEsya2xFMWxaQ1N3RjQ3d1NaX0FVaTFNX3ZGR2trRjZPbVZacmo0QUZvOGxRNUxCN1lXUjZyUXFVTWQwSXNRNGlET2RCV1hNTnJDXzFRT0VaQkxMYXpKVHJBT3Ezc0prVEtkdU9UeENrRmt2cG1qSVdaRUl0dE01ZVEzUTZR?oc=5",
-   "summary": "Etherscan confirms server exploitation as Ethereum users await answers on data exposure CryptoSlate",
-   "published": 1797295200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797295858,
-   "id": "6d66c41c840a629f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "36494626826560d2": {
-   "title": "Vitalik Buterin Calls for Ethereum to Raise Security Target to 160 Bits Against AI Threats - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cFpqQ2pHcHFfMDJodnhwTFgtVTN0aVIwQ2RaNVVxa1drRjZqUFFUVU1OZ0sxYXdSblVDdXNIRDNTN1NmaFBndGdyZ296ZkV0M1lBSw?oc=5",
-   "summary": "Vitalik Buterin Calls for Ethereum to Raise Security Target to 160 Bits Against AI Threats bloomingbit",
-   "published": 1797295184,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797295858,
-   "id": "36494626826560d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8413887c2549090f": {
    "title": "Vitalik Proposes 160-Bit Security Standard for Ethereum to Guard Against AI-Driven Cryptography Risks - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92SmVxbUk1UG80T0JZa3F2VGNyajJCWUo0ai0yWjZ3SC1nX3AxaEZnYk01Z0ZCSWp2MVVxZF9ZQlNueGJpUlRqQV9UdjdZQ0I4djYzUVRJM28zMGQ2YjFTWXFGVzdIV0VGYXpZYy1Ub0Z3VllNMlE?oc=5",
@@ -108,66 +34,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "174635bd55ffc463": {
-   "title": "ADA at $0.12 Stands Near a Recorded 90-Session Extreme in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZTkVXS1NYVE9yOG9nVGw4WndDR3lpZUFmN2pRNXMyb05teUJqLXpaeTZrZHVYYnQwLVpPa3JXN0M3WW9UeTRCaE1fbC1ldUQtQlBRTjRjazZoSlhqZ3UyNU40RW45b0FzVVpzSHdwRFo?oc=5",
-   "summary": "ADA at $0.12 Stands Near a Recorded 90-Session Extreme in CMC Data CoinMarketCap",
-   "published": 1797294780,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797296492,
-   "id": "174635bd55ffc463",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ad9a2213bb551836": {
-   "title": "What advisors should tell clients about the Fed’s latest interest rate hike - Financial Planning",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUl9hUHlyUkVtVV9zS3NqSUFEU0s1ODZQYVo0eEJ5MlN4emU3UXVLRWhsa3czVlk2cGUyWmhiaUN3NWxoR1BILUx6bV9tUWk0UWNNUzdkbEt3MnhqV0pZaFF0RGh1azIzYzk2bFR2bHZMTmstcF9vRjItaXpWcFRqNWhwR3dmY3l0UkNEazlBZkV2TmM0b2R4aWg3cVFwSDB2NWg3SEdPSG1jeFp5UGNLOC14Smo1Zw?oc=5",
-   "summary": "What advisors should tell clients about the Fed’s latest interest rate hike Financial Planning",
-   "published": 1797294871,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797296492,
-   "id": "ad9a2213bb551836",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "1fbc74a96d2a9ba0": {
-   "title": "Bitcoin Falls Back Into $46,000 Range…Strategy Buys 500 More Coins, Wells Fargo Cuts Coinbase Price Target by 39% - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrOWo1S3ExMUN6NElQenlVVExfWUlQazhPUlc5Ry0tdnBwcmdqUFBLZnBoNUdGVEJwVDA1eXNQNnFiTUVZYzFKTUhaNTRCUmtVaUhtT1VKcDRPcGNZaEU1dWdEbmI2LWlXS3EySHA3R3dBbjJjdFE?oc=5",
-   "summary": "Bitcoin Falls Back Into $46,000 Range…Strategy Buys 500 More Coins, Wells Fargo Cuts Coinbase Price Target by 39% BigGo Finance",
-   "published": 1797294960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797297070,
-   "id": "1fbc74a96d2a9ba0",
-   "score": -0.075,
-   "words": [
-    "buys",
-    "falls"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -202,25 +68,6 @@
    "kind": "krypto",
    "first_seen": 1797297070,
    "id": "cd96638e2724fff0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "45ad7395f4394d30": {
-   "title": "XRP Posts a -5.98% Move With Turnover at 0.65x Median in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiLVdXYW5TTlZMUERHQjJFN2YtUFo3LWpRQVlwdmlybFBNWGtxbkk5eXBUYnc4Ulh2YXh3Wk0tWnQwWnJac2FvaS1FWE5LN1RVWVNRSVg4d3NXN0hpd3dSMm90M1J1aG92eEctUUJTcHk?oc=5",
-   "summary": "XRP Posts a -5.98% Move With Turnover at 0.65x Median in CMC Data CoinMarketCap",
-   "published": 1797294780,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797297070,
-   "id": "45ad7395f4394d30",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -368,27 +215,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "41248056905033cd": {
-   "title": "Bitcoin Slides to $45,000 as Fed Tightening and AI Fears Hit Crypto - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IeXU1dEgtZW5qeFk5cWc3LWhtbHJha3Fib25NRG43akZkRmdPYVJEemNRUmZhUjlWSUZDZVppODBqZXBpSXAzQlRZTnEzNTNBamRjN2lFa2VPTHMxVzJxUXdQb1Z0NXZuSXRvZWpNOHoxcGY3?oc=5",
-   "summary": "Bitcoin Slides to $45,000 as Fed Tightening and AI Fears Hit Crypto Businesskorea",
-   "published": 1797295233,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797298276,
-   "id": "41248056905033cd",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -983,25 +809,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "c887377dee3021b1": {
-   "title": "1 BEFI to XRP - BeFi Labs to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41VVZiN2Jqa0FyUENOQTBadEdtcXVKaFlVMUxhM3kyeURzZU95cWhrZmU1LXJ1NG1xQ3JUUHhBb1BOTUFVVF83V1U0X0p3eEtjY3JQeXJubEdIeGs?oc=5",
-   "summary": "1 BEFI to XRP - BeFi Labs to Ripple Live Exchange Rate Bleap",
-   "published": 1797295170,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797302463,
-   "id": "c887377dee3021b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "1bd3ec42b1a3c3e2": {
    "title": "1 ACR to XRP - ACR🔥 to Ripple Live Exchange Rate - Bleap",
@@ -19157,25 +18964,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "82861b72dff0dfe8": {
-   "title": "Solana News: Developers Target March 2027 for Quantum-Resistant Asset Security - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaklYd1l2WUNyZzBra2FPT0pmSVZSYkdUa1Rqa3pySFRFS0VCd2pTZTlmZTQwWEtHNkFtWnVGMkE0MTVQd0ZNS0JoLURqRkZhZVhXT2tzQk5PSVZnYV9sTHJnS2ctbGNwb0cwZWxrYmQ1UXJzOXIyc3hUWXFqRk1qWVo5WkpISzQzNU1iQjJxMWU5YmNia21udVNma0lGQ2dBaGwwWXJLX3A5d0dNT1hhd1p3OEV5dw?oc=5",
-   "summary": "Solana News: Developers Target March 2027 for Quantum-Resistant Asset Security CryptoRank",
-   "published": 1797294992,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797353461,
-   "id": "82861b72dff0dfe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bafdcb38935eb76c": {
    "title": "GMX: Peer-to-Pool Perps Beyond Crypto - Blockworks",
@@ -66084,6 +65872,23 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45a54b18df77352f": {
+   "title": "Trump Clears Amazon and Microsoft to Sign AI Safety Pact",
+   "link": "https://thedefiant.io/frontier/ai/trump-clears-amazon-and-microsoft-to-sign-ai-safety-pact",
+   "summary": "Six companies signed the voluntary White House accord in September, committing to outside checks of AI safeguards and oversight by an independent board committee.",
+   "published": 1797467523,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797468074,
+   "id": "45a54b18df77352f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
