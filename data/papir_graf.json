@@ -16,7 +16,7 @@
    "risk_usd": 20.39,
    "notional": 1743.56,
    "entry_ts": 1797471663,
-   "checked": 1797484259,
+   "checked": 1797484861,
    "reason": "„1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap“; sentiment XRP −0,07 (16 zpráv za 24 h); trend: cena 0,7394 $ nad 50h průměrem 0,7341 $; RSI 14: 63",
    "quality": 71,
    "trend_ok": true,
@@ -68,15 +68,15 @@
    "risk_usd": 10.19,
    "notional": 783.87,
    "entry_ts": 1797473466,
-   "checked": 1797484259,
+   "checked": 1797484861,
    "reason": "„Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwind“; sentiment DOGE +0,05 (11 zpráv za 24 h); trend: cena 0,0447 $ nad 50h průměrem 0,0438 $; RSI 14: 70",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.82,
-   "last_price": 0.04509,
+   "unrealized": 7.18,
+   "last_price": 0.04511,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -5453,14 +5453,14 @@
   ],
   [
    1797483061,
-   2057.15
+   2057.51
   ]
  ],
  "next_id": 70,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797484259,
-  2057.15
+  1797484861,
+  2057.51
  ]
 }
