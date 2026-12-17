@@ -2,61 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 145,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.739399,
-   "sl": 0.7625847579857833,
-   "sl_initial": 0.7317837579857833,
-   "tp1": 0.750821863021325,
-   "tp2": 0.7546294840284333,
-   "tp": 0.7546294840284333,
-   "qty": 2358.0838709403515,
-   "qty_open": 1179.0419354701758,
-   "risk_usd": 20.39,
-   "notional": 1743.56,
-   "entry_ts": 1797471663,
-   "checked": 1797514867,
-   "reason": "„1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap“; sentiment XRP −0,07 (16 zpráv za 24 h); trend: cena 0,7394 $ nad 50h průměrem 0,7341 $; RSI 14: 63",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 13.47,
-   "unrealized": 41.07,
-   "last_price": 0.7644,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap",
-   "fees": 1.314407,
-   "slippage": 0.525763,
-   "funding": 0.035517,
-   "funding_ts": 1797494400,
-   "trailing": true,
-   "atr": 0.005076828009477779,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.2 ATR"
-    }
-   },
-   "base_risk_usd": 20.39,
-   "orig": "papir_graf:68",
-   "tp1_ts": 1797488760,
-   "trail_best": 0.7702
-  },
-  {
    "id": 147,
    "coin": "BNB",
    "direction": "long",
@@ -71,15 +16,15 @@
    "risk_usd": 10.34,
    "notional": 1008.35,
    "entry_ts": 1797490260,
-   "checked": 1797514867,
+   "checked": 1797515355,
    "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.21,
-   "last_price": 436.52,
+   "unrealized": 3.11,
+   "last_price": 436.48,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -9103,6 +9048,67 @@
    "gross_pnl": 13.51,
    "pnl": 12.38,
    "r": 1.21
+  },
+  {
+   "id": 145,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.739399,
+   "sl": 0.7625847579857833,
+   "sl_initial": 0.7317837579857833,
+   "tp1": 0.750821863021325,
+   "tp2": 0.7546294840284333,
+   "tp": 0.7546294840284333,
+   "qty": 2358.0838709403515,
+   "qty_open": 0.0,
+   "risk_usd": 20.39,
+   "notional": 1743.56,
+   "entry_ts": 1797471663,
+   "checked": 1797514867,
+   "reason": "„1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap“; sentiment XRP −0,07 (16 zpráv za 24 h); trend: cena 0,7394 $ nad 50h průměrem 0,7341 $; RSI 14: 63",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.47,
+   "unrealized": 0.0,
+   "last_price": 0.7644,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap",
+   "fees": 1.763967,
+   "slippage": 0.705587,
+   "funding": 0.035517,
+   "funding_ts": 1797494400,
+   "trailing": true,
+   "atr": 0.005076828009477779,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.2 ATR"
+    }
+   },
+   "base_risk_usd": 20.39,
+   "orig": "papir_graf:68",
+   "tp1_ts": 1797488760,
+   "trail_best": 0.7702,
+   "exit": 0.7625847579857833,
+   "exit_ts": 1797515160,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 40.81,
+   "pnl": 38.3,
+   "r": 1.88
   }
  ],
  "equity": [
@@ -10584,14 +10590,14 @@
   ],
   [
    1797514867,
-   2084.02
+   2081.15
   ]
  ],
  "next_id": 148,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797514276,
-  2081.76
+  1797515355,
+  2081.15
  ]
 }
