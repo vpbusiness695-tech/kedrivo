@@ -1,22 +1,5 @@
 {
  "articles": {
-  "38a21749c674cccd": {
-   "title": "Hong Kong puts wholesale e-HKD to work as HKEX edges toward round-the-clock derivatives trading - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MTEt4Y0xYREdjZnNYeTBEZHZyZE5pZGx6RzFXNUptOW51eTdiNWgzd2ZVTW0wNDVLU29Ick5XbVAxODZfZ0hWLXBBN3hpZzNuYnFVcy1sQms2dVJJUUFHSkhORVQ4T1Z4aTAxLXhPbUdRQU45cXVSUQ?oc=5",
-   "summary": "Hong Kong puts wholesale e-HKD to work as HKEX edges toward round-the-clock derivatives trading Cryptopolitan",
-   "published": 1797364547,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797364891,
-   "id": "38a21749c674cccd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6492752511ef2acb": {
    "title": "Ethereum’s Glamsterdam Goes Live on Final Testnet",
    "link": "https://thedefiant.io/news/blockchains/ethereum-s-glamsterdam-goes-live-on-final-testnet",
@@ -38,44 +21,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "867c9599bee883cd": {
-   "title": "History is on Bitcoin's side if the U.S. dollar slips - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejZDUW9CTHFmeHd4bVg4MW1va2NoTi04dXRLRkJnMUZnZTNOQVdfZ3YtTTQtNnFFanFxM2hBbDZrTGVlTmNrUVMzNTV4aWtfeDhfaVdDMXp6c2huV25XREpzLWZOc0oyU1BQc3otVkY4V3BPOW9mN0F5T3AwRGdia0JOZzhTeElRVjFiSnpCM0NuY0pXV2hIT0I5dw?oc=5",
-   "summary": "History is on Bitcoin's side if the U.S. dollar slips Yahoo Finance",
-   "published": 1797364800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797365463,
-   "id": "867c9599bee883cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c2d0b29d98a6e00": {
-   "title": "Bitcoin to $20,000 or $200,000? Anthony Scaramucci Says 'Both Possible' - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYjFQZVhBUXVEQmZBSmJRSE9iSmhhMjZnc1RxRGQ5RllrRFZwQmVHRl8zZzNuNFRnTGMwZ01vb09QOGpZREpEcnI2WnY5bEhXRVo1ZmtZTDRLU2dsTVUtVmpOS1F5cjZtQWtJRFQtQk9rNXZCRUZWSGZsM0h1U2pXUEJBTDBDRE1QbGItVDhUa3E3SlhQa1UzN3ZJZk5qV3l1Vnp6aFMybEo1N3ZOTnN3ZjJubThobFp1amFIT1BVT2Nlb2ln?oc=5",
-   "summary": "Bitcoin to $20,000 or $200,000? Anthony Scaramucci Says 'Both Possible' Benzinga",
-   "published": 1797364806,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797365463,
-   "id": "9c2d0b29d98a6e00",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "59e53f242c58c5eb": {
    "title": "Michael Saylor's Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low - 24/7 Wall St.",
@@ -134,46 +79,6 @@
    "big": false,
    "cluster_size": 30
   },
-  "59342d4a9cc9afe2": {
-   "title": "Wall Street falls as Nvidia, AI stocks lead market selloff - The Journal Record",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
-   "summary": "Wall Street falls as Nvidia, AI stocks lead market selloff The Journal Record",
-   "published": 1797364376,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797365463,
-   "id": "59342d4a9cc9afe2",
-   "score": -0.855,
-   "words": [
-    "falls",
-    "record",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fad345356f6d0de3": {
-   "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
-   "link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
-   "summary": "▶ Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1797364853,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797366067,
-   "id": "fad345356f6d0de3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a53b42a7318948ed": {
    "title": "Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment - The American Bazaar",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY3dkZWFOdmttdEtuSkFUWTY3VG5jd1k5V0FYVkVkV1BpZ1BodDR5UE5zejQ3OXRsWHBKV29zclpPbXZoR3JBNk1NZVJGV3V5M2pldHZUWXNYSHgtNUNaRFdBZFZ4NUJrY2hlV3FKelNlOTVGZ0VNVGJUbEk1bVlSRC1HUERrV2ZNSHI1VXpPZm1UZkFsSndrdWU0LWoxQmNjZTAyUFRkVnNjQ1JZWWVVc2VfbTBvYTN0SXJEQWVnQXlIMFpIS1ZUeFRGTm02QQ?oc=5",
@@ -215,25 +120,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6eb5f26ed342af9a": {
-   "title": "Lyn Alden On Bitcoin & AI Hacking’s Threat To Markets - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd290M0x1THYwcGRSdXFTZUlJRXpiUzZGbHN4dkFPbERlQjNkX2NSanMzd0NPRVo4ZGM5OUU4NkJPY2ZwOUFCTFZrRElkNWEzODFBNU1SMnpTckRHSTBLbmdXNDhIQVpBQ19xeDNWZW1VSXVfRmZ6cnBPQnVnVVpzYThsdk95MlR2czBRcTJR?oc=5",
-   "summary": "Lyn Alden On Bitcoin & AI Hacking’s Threat To Markets Bitcoin Magazine",
-   "published": 1797364853,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797366067,
-   "id": "6eb5f26ed342af9a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "08920051fb361b2a": {
    "title": "Dogecoin has fallen 62% in 2026, and the article says it could drop another 75% to $0.01. - Pluang",
@@ -525,23 +411,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e842d067af9ae01d": {
-   "title": "Fed's Williams says 'flow of data' will drive future policy decisions - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczRtejhyQ2ppdXNYalpvM1ZLSURyTUlmNHRvdVE0Z3gzc3lncWgyU0JVZ1J3VVVwam5CQ0VLTml1Ql8xNlNWY2k1dnRkRFNSZThvbGEtdTJqdDFWQldqclNGbDFpVU9hZExZanlYbExTMWtWcUFfWTItVXA0cnQxa2tONGpYbTRzZ3hjLUU0SXFGbVgzRHRsWQ?oc=5",
-   "summary": "Fed's Williams says 'flow of data' will drive future policy decisions Yahoo Finance",
-   "published": 1797364873,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797367061,
-   "id": "e842d067af9ae01d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -1034,25 +903,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e31a835ccfb5359d": {
-   "title": "Elliott Wave Live: Stocks Stay In Red As Fed Hikes Rates - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFZmbzFMOVZOeV9zQmd1am1OaHJ4Unh6S29RM1JTQ2poMEZ4dDh1NXY0U1l0MjV4dWFiUDZ2dUgzeXhyY2ZDOHQ3SW1VYXkyNUpRV3BJd2tOODNHR0M1YnZWWWJib2ZlaUlTdFFuazdObDlfNVd5MW9NWUdzbVAwMEFFNEIxWTVORFdVWmhuZFdtRVJnNl9PS0NyZGFJR2N5TFFyZEo1T3FzUkdna2V1S3E3dnAzYTFXQXRPYUlxQ21HNEhhY3gxa1JIOTBQUVFYV0ZPSGw1UkVsckFkM3JZ?oc=5",
-   "summary": "Elliott Wave Live: Stocks Stay In Red As Fed Hikes Rates The Globe and Mail",
-   "published": 1797364703,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797369064,
-   "id": "e31a835ccfb5359d",
-   "score": -0.834,
-   "words": [
-    "hikes rates"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "e5b4d3dde24d9e13": {
    "title": "Top Rated Real Money Online Casinos in the USA: 7 Reviewed for 2027 - Houston Press",
@@ -1744,23 +1594,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "08bd1f5b0901a0ef": {
-   "title": "US monthly producer prices ease; underlying trend firmer - WTVB",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjZKMDNoVlJYLWtXR09acTF6QjBZYXZfMkFQSzZmSXQ1SVFnMkZ4bEJDRFQ2ZXVHRUx2UjYxYjMzdVhYT3hwUFN0WEJWWG9kQlF0NXFTUldsTFVza0x2X19uYm5mMWdIZDRFVzFWTmE4cnd4czI0TzBweHNHRzlmLU54WVpTWG5Qc0MwTmtMdlBZV3B5dWc?oc=5",
-   "summary": "US monthly producer prices ease; underlying trend firmer WTVB",
-   "published": 1797364560,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797371349,
-   "id": "08bd1f5b0901a0ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d16454cf421a3253": {
    "title": "WisdomTree secures SEC relief for tokenized ETF shares",
    "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1859,25 +1692,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "469dd71e49cb3cc7": {
-   "title": "Kraken lets users borrow USDC against bitcoin at a 6.5% rate - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeDFFRG9ZVlFmWVRkT2lERlQ5YVJ2cmR5X2xWMkREV0drRVBPTXc0aDBhX25RYklnVllvWmRFalQxNlJWR1J0dmpURnphb3ctZTZDbG9FTHRsYkdnRmh6cmdIemR2TzJMYl9lTzBObVExaGx5RmU4OUZXZTB6UXU2bmtn?oc=5",
-   "summary": "Kraken lets users borrow USDC against bitcoin at a 6.5% rate Yahoo Finance",
-   "published": 1797364800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797372091,
-   "id": "469dd71e49cb3cc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d2357cff34309c76": {
    "title": "Bitcoin Outlook: Is $50K Still Out of Reach? - FOREX.com",
@@ -38012,7 +37826,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "528b05c0a3d4b93c": {
    "title": "Dogecoin price on Dec 16, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -45266,7 +45080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "537b4b44c8bbf016": {
    "title": "Binance to Remove CELO/TRY and OPEN/BNB Spot Trading Pairs - Cryptonews.net",
@@ -45603,7 +45417,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ef79646a070c3a56": {
    "title": "1 RSGP to BNB - Cambria to Binance Coin Live Exchange Rate - Bleap",
@@ -46208,7 +46022,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4c202059051fd7af": {
    "title": "Curve adds Chainlink to strengthen cross-chain governance - grafa.com",
@@ -47009,7 +46823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "146904ec231efaff": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 tests resistance as futures OI slips and post-quantum work adds a longer-term backdrop - blockchain.news",
@@ -48989,7 +48803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7cbb75ebc460a6c3": {
    "title": "1 BNB to NFLXX - Binance Coin to Netflix xStock Live Exchange Rate - Bleap",
@@ -49692,7 +49506,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4780a4e8f68687cf": {
    "title": "1 BNB to ANTHROPUG - Binance Coin to Anthropug Live Exchange Rate - Bleap",
@@ -49711,7 +49525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c1c5eb90e0f43171": {
    "title": "XYZ100 CVD - CoinGlass",
@@ -50318,7 +50132,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2d102d33f99cc528": {
    "title": "1 BNB to XARA - Binance Coin to Xara Live Exchange Rate - Bleap",
@@ -51750,7 +51564,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c56d6f7f78295077": {
    "title": "Dexari Mobile App Shutdown: Users Can Export Keys - CoinGabbar",
@@ -52103,7 +51917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "42f9c0ddbbbb08cc": {
    "title": "Dogecoin price on Dec 17, 2026 at 6am EST Prediction Market - Robinhood",
@@ -52594,7 +52408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1883b2591b155b39": {
    "title": "Coinbase Lists New XRP, DOGE Trading Pairs for Indian Users - Cryptonews.net",
@@ -53099,7 +52913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "fd52acbda5b57da7": {
    "title": "Binance Coin (BNB) - $431.87 - Bleap",
@@ -53118,7 +52932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c694f7d57daf7904": {
    "title": "1 BNB to ELECTRICIA - Binance Coin to Electrician Live Exchange Rate - Bleap",
@@ -53857,7 +53671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "6a487245a91ca76d": {
    "title": "1 BNB to 2HEARTS - Binance Coin to Two Hearts Live Exchange Rate - Bleap",
@@ -54152,7 +53966,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0d47bf78e1d28fb6": {
    "title": "1 KLINGAI to BNB - KlingAI to Binance Coin Live Exchange Rate - Bleap",
@@ -54171,7 +53985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "f14d7fdde9c970e7": {
    "title": "Convert 1 ILS (Israeli New Shekel) to BNB (Binance Coin) - Bybit",
@@ -55417,7 +55231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "331dc765ca39ff14": {
    "title": "Nvidia Stock Hits a New Low. Where Does The Price Target Stand? - 24/7 Wall St.",
@@ -60810,7 +60624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e3fa62e2b41c0166": {
    "title": "1 BNB to STEALTH - Binance Coin to stealth Live Exchange Rate - Bleap",
@@ -61302,7 +61116,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "50821672351da92c": {
    "title": "Convert 100 ADA (Cardano) to INR (Indian Rupee) - Bybit",
@@ -69167,7 +68981,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "fd56f281e46ad9d9": {
    "title": "Should You Buy Nvidia Stock Before Jan. 5? - Nasdaq",
@@ -69204,6 +69018,163 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "5b2be7b0187e5bfd": {
+   "title": "Bitcoin Jumps 8.4% but Stays Below November Levels",
+   "link": "https://thedefiant.io/news/markets/bitcoin-jumps-8-4-but-stays-below-november-levels",
+   "summary": "The 24-hour gain narrowed to 5% by midafternoon. CoinGlass tracked about $177 million in short liquidations in a separate 24-hour snapshot.",
+   "published": 1797537373,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797537686,
+   "id": "5b2be7b0187e5bfd",
+   "score": 0.149,
+   "words": [
+    "jumps",
+    "liquidations"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "20a125a4f2015770": {
+   "title": "Prediction: Where Could Bitcoin End 2026? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkQ3NFpqTEx4S0lGTnJtR3Rqc1FlM2c3ejhUM2UtTWNscU5yYUoxRkhKRUt6Zy03eHZkUlMwNTZwVmJ3Tm5CZmpCM283dDREckJFYnNiS1VXUC12ejNOTFZ2RnlUb3pIWERQU0dfb0N2QU54WklTQ0Z0cHR6ZktFV2luWFJEM3EwOUVpeVhZdlFyWUhoU09CSFBsVDhVdE0?oc=5",
+   "summary": "Prediction: Where Could Bitcoin End 2026? 24/7 Wall St.",
+   "published": 1797537480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797537686,
+   "id": "20a125a4f2015770",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e4817cf3cc6e042": {
+   "title": "Glassnode says Bitcoin sellers showed less urgency in drop below $43,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFEzZjUtSDhEM2NzcEpoRkhsd2NLY1VCODdaXzJaSDYyQWx6ZjZFTGZxcTAyY01GNkxHdVNHRmJ2RjVQNU9aaUIzQ2dpa0t4ejFfYWhNU09zczI4UEZoWmZrQzgxM0ZFNkEtNHNuaHNJNnN5Q3RHQ0p3VFVLc3lEM3EtUDVaRXVseUFqbDNXOFdvWmJvbEt1NFhrdFJlNHNzNGNiTFJfTlFRVHpVd3lRSHR6N2NISEQteWlVc0N0NVF4VzVuQi1LNURpcGczUk94Vnc?oc=5",
+   "summary": "Glassnode says Bitcoin sellers showed less urgency in drop below $43,000 TradingView",
+   "published": 1797536743,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797537686,
+   "id": "3e4817cf3cc6e042",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c60dee037348c688": {
+   "title": "Superplanet plans to build a large Bitcoin balance sheet with preferred equity, says CIO - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTmp6U1Rwcmg5WUNCbDJnNmtFa3V1Vm1mX0tJc1p4RG4ydHMzS3pJSXhhQUo1blMwQWZrMjJRb0tSaWdXa3RfcUxvRUNvT2MyTUpvUU8tcE9KMUYtYVBNMWo4QlY1Zmp3TzFVdldGQjNBMmdURTB5Sk1XQkZBNm9ZVkZodHlERWtONHlzWlRSNjNJM1dKTk5MRkRvY29vSDlzUnFGd2ZDV3BYNTJTLUM3VTNMd0pDZzJvNXpzTHV1cm9udXR1VHUtcG5qRnpoSlF5ZGRzZ3pEZk94VXdoMVAzcEdrRHd4eFE?oc=5",
+   "summary": "Superplanet plans to build a large Bitcoin balance sheet with preferred equity, says CIO TradingView",
+   "published": 1797536321,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797537686,
+   "id": "c60dee037348c688",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "792f95e783ff0c5e": {
+   "title": "Bitcoin Jumps 8.4% but Stays Below November Levels - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWNWcV9paW5jaDhEM3N2Q0VZaktOTldHWldGMnNOUEd5ZlFWdGpjVmdRV2FVVExrdVpfTzJFNk9PcUp1eXI1cHNJT2hvTXl2SHg4bnBaMWtRc0ZSRHVQOWlveXpRV29wMTduMmZSTWFWTHl4S09mc0Jfc0NTSlp3dWpQQ2xzSERLNklqVQ?oc=5",
+   "summary": "Bitcoin Jumps 8.4% but Stays Below November Levels The Defiant",
+   "published": 1797537591,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797537686,
+   "id": "792f95e783ff0c5e",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4cd1c081c34d9909": {
+   "title": "Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91NjBVVlp0RlgzcnZCRFNEaFJMaEtWUnRxN0hRZkFPY0YxTk1yMDRSR3lXVVFTbC1CSVB3LXlWLTNpWE96ZFRGSmM4MVFBa21NSHR2aWc3SXI5U3RCcE96MktOdC1mc2xVanQ2Rk9xSQ?oc=5",
+   "summary": "Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor BeInCrypto",
+   "published": 1797527495,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797537686,
+   "id": "4cd1c081c34d9909",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9aac538afcf38fbf": {
+   "title": "XRP Keeps $8 In Sight While Price Trails a Flurry Of EMAs - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmFZb2kyU1FCdFRTOG1ZTDJ1MGdCdHpKaENpdUdHeWdNdHN2MVZSdk5OZVhHamIwNVd5R2k3bXBPWm5DQVU3aDVVV3pqWHFTVE5xQ1dPUHlsTk03S3VuUC1jY2xERHF0UFRJWjZodnl4VE5OZ2xKZ2l0NU5wUlBXcHdnY1ppUQ?oc=5",
+   "summary": "XRP Keeps $8 In Sight While Price Trails a Flurry Of EMAs DailyCoin",
+   "published": 1797537480,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797537686,
+   "id": "9aac538afcf38fbf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b75889eaf0506f20": {
+   "title": "AI titans are driving a huge day of gains in stocks - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORTlkbnEwMnNDNGc3bW51aFZsUU5wRzVKWWFzTGJqWTdJT0hobWpyQ3J4UE1EZXBoMk1UODRzbEMzNTFvTEVsajlKeTFJdFM3Z1Rla1RQWnhyX2tvblRRLXcyZGJYaDFuTXFxTV83M2JOcHVOcWpTNEtRZWZPd1B1RS1kR3dRX0hzTk5kaS1JbGU?oc=5",
+   "summary": "AI titans are driving a huge day of gains in stocks Business Insider",
+   "published": 1797532920,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797537686,
+   "id": "b75889eaf0506f20",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
