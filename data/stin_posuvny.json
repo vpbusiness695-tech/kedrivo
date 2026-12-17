@@ -16,15 +16,15 @@
    "risk_usd": 21.11,
    "notional": 1638.51,
    "entry_ts": 1797522084,
-   "checked": 1797526047,
+   "checked": 1797526902,
    "reason": "„Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing“; sentiment AVAX −0,01 (3 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,746 $; RSI 14: 62",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.96,
-   "last_price": 5.98,
+   "unrealized": 13.85,
+   "last_price": 6.005,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -10721,6 +10721,10 @@
   [
    1797522686,
    2111.54
+  ],
+  [
+   1797526902,
+   2118.43
   ]
  ],
  "next_id": 150,
