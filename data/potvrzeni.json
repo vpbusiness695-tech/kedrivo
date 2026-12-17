@@ -60,13 +60,15 @@
    "direction": "long",
    "since": 1797538272,
    "until": 1797545472,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      86
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-long": {
    "coin": "LTC",
@@ -166,8 +168,10 @@
    "direction": "long",
    "since": 1797540065,
    "until": 1797547265,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
