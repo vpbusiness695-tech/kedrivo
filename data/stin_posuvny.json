@@ -6,25 +6,25 @@
    "coin": "XRP",
    "direction": "long",
    "entry": 0.739399,
-   "sl": 0.7317837579857833,
+   "sl": 0.7440847579857833,
    "sl_initial": 0.7317837579857833,
    "tp1": 0.750821863021325,
    "tp2": 0.7546294840284333,
    "tp": 0.7546294840284333,
    "qty": 2358.0838709403515,
-   "qty_open": 2358.0838709403515,
+   "qty_open": 1179.0419354701758,
    "risk_usd": 20.39,
    "notional": 1743.56,
    "entry_ts": 1797471663,
-   "checked": 1797488397,
+   "checked": 1797489073,
    "reason": "„1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap“; sentiment XRP −0,07 (16 zpráv za 24 h); trend: cena 0,7394 $ nad 50h průměrem 0,7341 $; RSI 14: 63",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 24.96,
-   "last_price": 0.7505,
+   "tp1_hit": true,
+   "partial_pnl": 13.47,
+   "unrealized": 24.13,
+   "last_price": 0.75,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: solana",
    "news_title": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap",
-   "fees": 0.871782,
-   "slippage": 0.348713,
+   "fees": 1.314407,
+   "slippage": 0.525763,
    "funding": 0.0,
    "funding_ts": 1797471663,
    "trailing": true,
@@ -52,7 +52,9 @@
     }
    },
    "base_risk_usd": 20.39,
-   "orig": "papir_graf:68"
+   "orig": "papir_graf:68",
+   "tp1_ts": 1797488760,
+   "trail_best": 0.7517
   },
   {
    "id": 146,
@@ -69,15 +71,15 @@
    "risk_usd": 10.19,
    "notional": 783.87,
    "entry_ts": 1797473466,
-   "checked": 1797488397,
+   "checked": 1797489073,
    "reason": "„Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwind“; sentiment DOGE +0,05 (11 zpráv za 24 h); trend: cena 0,0447 $ nad 50h průměrem 0,0438 $; RSI 14: 70",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.46,
-   "last_price": 0.04524,
+   "unrealized": 8.93,
+   "last_price": 0.04521,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -10493,14 +10495,14 @@
   ],
   [
    1797487297,
-   2061.78
+   2060.42
   ]
  ],
  "next_id": 147,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797488397,
-  2061.78
+  1797489073,
+  2060.42
  ]
 }
