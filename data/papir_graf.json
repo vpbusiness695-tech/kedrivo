@@ -2,82 +2,29 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 68,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.739399,
-   "sl": 0.739399,
-   "sl_initial": 0.7317837579857833,
-   "tp1": 0.750821863021325,
-   "tp2": 0.7546294840284333,
-   "tp": 0.7546294840284333,
-   "qty": 2358.0838709403515,
-   "qty_open": 1179.0419354701758,
-   "risk_usd": 20.39,
-   "notional": 1743.56,
-   "entry_ts": 1797471663,
-   "checked": 1797489664,
-   "reason": "„1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap“; sentiment XRP −0,07 (16 zpráv za 24 h); trend: cena 0,7394 $ nad 50h průměrem 0,7341 $; RSI 14: 63",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 13.47,
-   "unrealized": 25.43,
-   "last_price": 0.7511,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap",
-   "fees": 1.314407,
-   "slippage": 0.525763,
-   "funding": 0.0,
-   "funding_ts": 1797471663,
-   "trailing": false,
-   "atr": 0.005076828009477779,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.2 ATR"
-    }
-   },
-   "base_risk_usd": 20.39,
-   "tp1_ts": 1797488760
-  },
-  {
    "id": 69,
    "coin": "DOGE",
    "direction": "long",
    "entry": 0.04466982,
-   "sl": 0.04415113663722707,
+   "sl": 0.04466982,
    "sl_initial": 0.04415113663722707,
    "tp1": 0.0454478450441594,
    "tp2": 0.04570718672554586,
    "tp": 0.04570718672554586,
    "qty": 17548.005590198332,
-   "qty_open": 17548.005590198332,
+   "qty_open": 8774.002795099166,
    "risk_usd": 10.19,
    "notional": 783.87,
    "entry_ts": 1797473466,
-   "checked": 1797489664,
+   "checked": 1797490260,
    "reason": "„Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwind“; sentiment DOGE +0,05 (11 zpráv za 24 h); trend: cena 0,0447 $ nad 50h průměrem 0,0438 $; RSI 14: 70",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 11.21,
-   "last_price": 0.04534,
+   "tp1_hit": true,
+   "partial_pnl": 6.83,
+   "unrealized": 12.67,
+   "last_price": 0.04543,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -88,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: dogecoin",
    "news_title": "Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwinds - www.tmgm.com",
-   "fees": 0.391933,
-   "slippage": 0.156773,
+   "fees": 0.591313,
+   "slippage": 0.236525,
    "funding": 0.0,
    "funding_ts": 1797473466,
    "trailing": false,
@@ -104,7 +51,60 @@
      "why": "BTC za 4 h +2.3 ATR"
     }
    },
-   "base_risk_usd": 10.19
+   "base_risk_usd": 10.19,
+   "tp1_ts": 1797489960
+  },
+  {
+   "id": 70,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 434.79,
+   "sl": 430.93848145544524,
+   "sl_initial": 430.93848145544524,
+   "tp1": 440.5672778168322,
+   "tp2": 442.49303708910963,
+   "tp": 442.49303708910963,
+   "qty": 2.3191663368465085,
+   "qty_open": 2.3191663368465085,
+   "risk_usd": 10.34,
+   "notional": 1008.35,
+   "entry_ts": 1797490260,
+   "checked": 1797490260,
+   "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
+   "quality": 77,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.71,
+   "last_price": 434.79,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap",
+   "fees": 0.504175,
+   "slippage": 0.20167,
+   "funding": 0.0,
+   "funding_ts": 1797490260,
+   "trailing": false,
+   "atr": 2.5676790297031977,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.1 ATR"
+    }
+   },
+   "base_risk_usd": 10.34
   }
  ],
  "closed": [
@@ -3997,6 +3997,65 @@
    "gross_pnl": -18.7,
    "pnl": -20.69,
    "r": -1.0
+  },
+  {
+   "id": 68,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.739399,
+   "sl": 0.739399,
+   "sl_initial": 0.7317837579857833,
+   "tp1": 0.750821863021325,
+   "tp2": 0.7546294840284333,
+   "tp": 0.7546294840284333,
+   "qty": 2358.0838709403515,
+   "qty_open": 0.0,
+   "risk_usd": 20.39,
+   "notional": 1743.56,
+   "entry_ts": 1797471663,
+   "checked": 1797489664,
+   "reason": "„1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap“; sentiment XRP −0,07 (16 zpráv za 24 h); trend: cena 0,7394 $ nad 50h průměrem 0,7341 $; RSI 14: 63",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.47,
+   "unrealized": 0.0,
+   "last_price": 0.7511,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap",
+   "fees": 1.759277,
+   "slippage": 0.703711,
+   "funding": 0.0,
+   "funding_ts": 1797471663,
+   "trailing": false,
+   "atr": 0.005076828009477779,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.2 ATR"
+    }
+   },
+   "base_risk_usd": 20.39,
+   "tp1_ts": 1797488760,
+   "exit": 0.7546294840284333,
+   "exit_ts": 1797490200,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 31.43,
+   "pnl": 28.97,
+   "r": 1.42
   }
  ],
  "equity": [
@@ -5458,14 +5517,14 @@
   ],
   [
    1797487297,
-   2075.22
+   2079.51
   ]
  ],
- "next_id": 70,
+ "next_id": 71,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797489664,
-  2075.22
+  1797490260,
+  2079.51
  ]
 }
