@@ -1,64 +1,5 @@
 {
  "articles": {
-  "67a5ac98bec0b834": {
-   "title": "Why Ethereum is plunging despite BitMine's relentless buying spree - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdFRHVEZ1N0MzR2tZUXpqTmcyN2NQcFN6TDVqUTFEZ2thMmdHcjR3WUVSZEgtdGc2bExXY09WOW02ZkplSEJjVmlXSHBmQVdRZkdvb2VFS05ubDhNeHFOUmplZVJtaERrdlFhd3Z5X3NtMW1WdUhZWVRiNVkyWnB0UzZQT25uMUVraGNXd2JWSkcyX3NfNGg3bjZUQmpFVFpudFY3WW05QQ?oc=5",
-   "summary": "Why Ethereum is plunging despite BitMine's relentless buying spree Invezz",
-   "published": 1797319235,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797319260,
-   "id": "67a5ac98bec0b834",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "4a2283275d2e98ee": {
-   "title": "Dogecoin Tests $0.04 Support as Futures Open Interest Rises 5.67% - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwWFRxaDBzWlV5TXZ4TjIwanVyOUVoU0l3UERaSm5fRDZfeE9GbzI2SndTLVRQRVNudFFlQVlfZEtvZnV4ZWQtd19lQXdjLVhFLUdybG5DdGMzZw?oc=5",
-   "summary": "Dogecoin Tests $0.04 Support as Futures Open Interest Rises 5.67% www.tokenpost.com",
-   "published": 1797318819,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797319260,
-   "id": "4a2283275d2e98ee",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "88522bec31b164ff": {
-   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-   "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-   "summary": "Buterin noted that upgrading beyond a 160-bit width would be 'overkill' that would require the network to change its address format.",
-   "published": 1797319259,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797319879,
-   "id": "88522bec31b164ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "76b190983153431b": {
    "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
    "link": "https://cryptoslate.com/bittensors-answer-to-quantum-computing-creates-a-new-centralization-risk-for-tao-holders/",
@@ -120,47 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3a64ce581af1eccd": {
-   "title": "NiftyConnect Exploit: How Did 372 NFTs Get Drained From Users? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRDVpVDd3R0FyMEI3ZVlaOF9XdGFGU2JrT1dKaWpLOU1vQTF1U1U5YTdmWFVGS1BtWXV5NjU1eElja2dYUHYxWkhTdnFrTHJLQnpvMWNneXFJdjl6REphekVNajFUaGlPYVlZOUNhYVZsOUFIOVZvQ0YyT1RaYlRSbmxMTFRWVlNo?oc=5",
-   "summary": "NiftyConnect Exploit: How Did 372 NFTs Get Drained From Users? CoinGabbar",
-   "published": 1797318900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797319879,
-   "id": "3a64ce581af1eccd",
-   "score": -0.998,
-   "words": [
-    "drained",
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "ace03df9ba76982e": {
-   "title": "Chainlink (LINK) Price Prediction: Price slips to $6.82 as oversold signals clash with weak spot demand - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2cwMnpjNHAxUlVaSE5oVmU4R1RpR1ZUUkZVcUZueVdobHJMSGV6Nnl3QnZnRE1nbEdGcnQ2SG41YUl2Y3Q3OEhCeG5sZ0tQOWxPWEtzaFJIa2YtUzJrMGxsVFlYd3VxS0NaMlBGNFNrNnczakUxaGFoVHUyclhlZlNPNHd0dFJDSjlnRGQwakhibFVONDA1SDJCbXYwUmM?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: Price slips to $6.82 as oversold signals clash with weak spot demand Blockchain News",
-   "published": 1797319020,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797319879,
-   "id": "ace03df9ba76982e",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e7216656f71b073e": {
    "title": "Bitcoin Holders Move $39 Billion Out of Addresses Vulnerable to Quantum Attacks Since NSA Warning, Cuttin - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRHNMUDBXTUlxT3I4ODFZMnpmbEI0TXo0OGs1RERYRGtpUXpZTG1hUnYtZXZFVzFlVjhlWXo2WTFWUklzR1c2SVVrU09FNkwtUml3MkhVTXgwcXluSnRUS2lhRjhGNk8tN3JDcjdjTGJuRW1JQTBUbnAzMUY4YWQxeVdQd2hLbms3R0phT1pmb25wSU1ReW80b1Vzc0w1LUxJbWhCazVVZ0JsRXJ3QXVyWlhZTWhVUWhwMVZXNmdvYWZvb1l4UmhmckthbHE2ZkdHcndEYVRrSQ?oc=5",
@@ -181,25 +81,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bda845b076fe6901": {
-   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof - The Block",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGNzcnlJVWtiYVNqUjRVckh0TVNKOWdTQ2I5TC1BX3d2aUFKaC10T3dJOXdnY2RGMUNwLXhqWTZNa3hnNkMtTUI1QkNsUklxZ1JNQ24wT2ZMOXRSc19sRGVyZVh3UlA4ZlRPcWNOdG9fcERoeE9VSUM3azJxUHBFUFVnTllWZ0o1eWpYRWQ1ak8xS2Z4Vmc0eGd1UXRxVVhoMEZOeQ?oc=5",
-   "summary": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof The Block",
-   "published": 1797319200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797320469,
-   "id": "bda845b076fe6901",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "926d8f7fe84ec2d1": {
    "title": "Why Ethereum is plunging despite BitMine's relentless buying spree - Invezz",
@@ -314,23 +195,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c13e15c57dcd28a9": {
-   "title": "Why Kevin Warsh Is Right To Skip Rate Guidance - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTFUeXFzdndEQW4xTWtHX3Rkd0tmQkNBdm1hb293S3FwYXRTTzB0UDdrejJ5UDdmenNYdm9TN1NBUG1sLXBkSm11OWlaV19VMEtVTHUwLTJrUUZ5dTEybmxNTzBhci1iUHQyZUN1U1QydzFleFZid2tBdFB2UDNsTHAxZnpZR0hKRzJ5OEpYUlk?oc=5",
-   "summary": "Why Kevin Warsh Is Right To Skip Rate Guidance Seeking Alpha",
-   "published": 1797318900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797320469,
-   "id": "c13e15c57dcd28a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -856,25 +720,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "2918bff51d99d269": {
-   "title": "GTFS on Solana: What the $GTFS Token Is and How to Check It - TechBullion",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXppZC1qQmJsc3Q2LV81QW9xSDN4YS1JeE9IbDZQZTR3VVBHLVB3dC1ZZ0lQMzQ3WDAwWDhfMmIxLXdpQW1xQnIyVlRYNmtXSzQ0N1NjWnpwT2JfYzhDdGtkbXdYUGI5TVNvNlF0c01YdFhmYk8tTl90bEZVaEFFYmpWdzJTdkFMdXc?oc=5",
-   "summary": "GTFS on Solana: What the $GTFS Token Is and How to Check It TechBullion",
-   "published": 1797318901,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797324063,
-   "id": "2918bff51d99d269",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c6098672fc4b6022": {
    "title": "Bitcoin Tumbles to $44K as $660M in Crypto Positions Wiped Out - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TemJDRVUyd1Fadm5VZncxRFNrSVVSYWhfd3E5b3dqZHhWNWNjWjA4LVdNNFRwZFJTSWFGWkVyWmVINnRwT09PMmVfanVuaG5aOHVUcktraHc5WE4wX2xMRG5XSE9sQWxVdHNhcW1oZEpyNzJfRlE?oc=5",
@@ -890,27 +735,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d8554ca31c5a150": {
-   "title": "Tokyo Stock Exchange-Listed WIZE Launches Quantum-Resistant Advisory Services for Solana-Based Enterprises - Iolite（アイオライト）",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUSXY3NFQyRVlkYThtSmp0YVZCam03d1A2dm1NVWdqanpTWGVSQThsVlVEM0VPQ1h3Rlh3YkNzZUNXdXVQcG9jaHBBWHJwSnM1WDVuOA?oc=5",
-   "summary": "Tokyo Stock Exchange-Listed WIZE Launches Quantum-Resistant Advisory Services for Solana-Based Enterprises Iolite（アイオライト）",
-   "published": 1797318981,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797324063,
-   "id": "5d8554ca31c5a150",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -4624,27 +4448,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a4da7ee26f483ba9": {
-   "title": "Binance Coin Falls 6.19% as Short-Term Taker Activity Favors Sellers - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vVVZuZm9PejJDZld5bUtna1I0NVVQNkdOYXpxenBkUWtVenJ5aEJnQzh3Nkt3UDVmY1F0aG1XLXVvZnY2YTZLaVl1N2tnYWVLM050YnJ2NElIQQ?oc=5",
-   "summary": "Binance Coin Falls 6.19% as Short-Term Taker Activity Favors Sellers www.tokenpost.com",
-   "published": 1797318816,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797335460,
-   "id": "a4da7ee26f483ba9",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "543084d15ed2bdbd": {
    "title": "Cardano News Today: Can the 520M ADA Treasury Cap Proposal Pass? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazRwLWVoMmpNN1lzMk1mQjd3bDVRU1ZYNEF1ZHNpS0stM1V5UDJOU1czOFVjY3hoU0NIVk5Md2dkRjlqU2pjLThVUTY1X3NsMndNc2V2b3lyMlVUSUJfM3JqbklyX01rb3dDeldURm84OXBMUjNnUFNtNmR5NF9uNThYSklmMHdVR2VWUw?oc=5",
@@ -6563,25 +6366,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c7b5aee099fe135e": {
-   "title": "1 SOL to AXL - Solana to Axelar Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ZXkyT2I0bzdkOXNZMU45RFpVWWxsOHFZRjFlV3BjajlNNlRQbS1sY29JcVBTa0tXeEJlMFBxT2JmOFpvZmtmejRENUxEdlhvXzU0NVNDVjJ6QQ?oc=5",
-   "summary": "1 SOL to AXL - Solana to Axelar Live Exchange Rate Bleap",
-   "published": 1797319205,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797339689,
-   "id": "c7b5aee099fe135e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1eb14ef97eaaeb8d": {
    "title": "1 MCDX to XRP - McDonald's xStock to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42UElqbFRRTks4N0wwbXpmQkhoWHFPbi04VWo1aDhvcjlGRkZwTHgxMzRjNENBOGhSbThDSDFlQzlMb3poN041WVRGS2hlbUQ5RVUxRGd1UUExQ3c?oc=5",
@@ -7381,25 +7165,6 @@
    "id": "c0e535493cb47e1f",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f6475d62d9d7a8d3": {
-   "title": "Sui Price Prediction: $0.54 tests the lower Bollinger Band as Binance futures stay skewed to the downside - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnFWZjVkeWpYWXl6eTJfWk9MLTFtQnc0YzYyLVZfMk9RNHRvVXR1aXlTd1VyN0RlZVNQUTc3dGxwaC1yM1RCQk9XbGxuWDU2OHYwN2dVOFgyWHYxOW9SdUdmRGhoMHU3YmFZajBWNTh1czQwbF8wUTZjTHVQanB4TXNnaDdFaDlVcGd6Q3h1WmFkVDdRd3o5RA?oc=5",
-   "summary": "Sui Price Prediction: $0.54 tests the lower Bollinger Band as Binance futures stay skewed to the downside Blockchain News",
-   "published": 1797319080,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797341485,
-   "id": "f6475d62d9d7a8d3",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -31706,7 +31471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "db8a5d42c690a71e": {
    "title": "Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash - BeInCrypto",
@@ -41318,7 +41083,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "94b3b225be6df4d8": {
    "title": "Hyperliquid (HYPE) Leads Solana by 19 Points in Hayes-Samani $100K Bet - Cryptonews.net",
@@ -41905,7 +41670,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6f121424941a8cdf": {
    "title": "Litecoin’s $40.98 recovery still faces a bearish daily trend - Cryptonews.net",
@@ -50485,7 +50250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ef638a600e56d90a": {
    "title": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise? - MarketWatch",
@@ -51343,7 +51108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a5f90678dc05dcac": {
    "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors - Nasdaq",
@@ -59143,7 +58908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "05fc9fe27b1df2ba": {
    "title": "1 PERP to SOL - Perpetual Protocol to Solana Live Exchange Rate - Bleap",
@@ -60686,7 +60451,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a6cbfd61655e7928": {
    "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? - 24/7 Wall St.",
@@ -60817,7 +60582,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "097bebbfad400f78": {
    "title": "Bessent says Fed 'lacks foresight' on rates as dollar hits 21-month high - CEO Economy",
@@ -61652,7 +61417,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "82b034943cfa73c4": {
    "title": "Why is Nvidia stock up today? China chip hopes beat new Jensen Huang headlines on December 16 - شبكة تواصل الإخبارية",
@@ -62377,7 +62142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0692b14d1740f6c2": {
    "title": "1 BNB to NARNIA - Binance Coin to Narnia Legacy Live Exchange Rate - Bleap",
@@ -62396,7 +62161,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0f04337302de5657": {
    "title": "SEC Obtains Final Judgments Against 17 CryptoFX Defendants - www.tokenpost.com",
@@ -62756,7 +62521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ec016125e9a0b15b": {
    "title": "1 LFI to BNB - LienFi to Binance Coin Live Exchange Rate - Bleap",
@@ -63166,7 +62931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "abf4e1808652e5b1": {
    "title": "FBR proposes bringing crypto assets under tax reporting rules - Aaj English TV",
@@ -66862,7 +66627,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "22d420b49e03e068": {
    "title": "ETH price range on Dec 17, 2026 at 1am EST Prediction Market - Robinhood",
@@ -67453,7 +67218,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6acdcadf5fa35bd2": {
    "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - TradingView",
@@ -67675,6 +67440,314 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "a4f9e22bb4ff6771": {
+   "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+   "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+   "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+   "published": 1797491787,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "a4f9e22bb4ff6771",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4e260b986e817a44": {
+   "title": "Gemini Flags Bitcoin Sales to Back $50M Yield Note Offering - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JU3VZMGl0bUh6QUwybWVrWG03TXhSd3k4RXBfQ0RkR3JOb1ltOEpMV1pNZTBSX2NNU3F1MDE3bHhvQXNTdko3dlAtUGxaSnZMM2RJNWR4bUJWaVZDYV9nN0o3UHN6Zw?oc=5",
+   "summary": "Gemini Flags Bitcoin Sales to Back $50M Yield Note Offering Bitbo",
+   "published": 1797490800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "4e260b986e817a44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af98d27403a0abea": {
+   "title": "Dutch Senate Taxes Wallet Bitcoin on Paper Gains From 2029 - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WYXRBNmVwZE9kX1VkRldHRGN5dTl0NE5hYWlXV0VwZzl3X3dwd2ZiS1lXb0VfWGJMQ0RrS0xyWHRmanZMNFVZNWN1MmdYS1F0amZYUmpDQnBybWhJOVktcllTRDdPdw?oc=5",
+   "summary": "Dutch Senate Taxes Wallet Bitcoin on Paper Gains From 2029 Bitbo",
+   "published": 1797490800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "af98d27403a0abea",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6436dfc7f31c7aeb": {
+   "title": "Halving Costs to Double in 2028: Is Bitcoin Mining Facing Its Darkest Hour? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbEFNZWJBck9UcU9qS25YTFA5RUZkTmhFcWMwY0o3TUlOS1JFQmloX1pWSkd0QS1za0U5Zko3TG1ZS2I0U25tb3paVGN5aFk0T1BKbHowNWd6bEU1NlY0a2hYNFAwVXNzNEFIUjV6UVdDZ3R5TlNibkx1ZERidTVMTWNZMTQ1QnpzRTdXUm5RaGlDZXB2YXAyeGRnNDFqOWx2Vmc?oc=5",
+   "summary": "Halving Costs to Double in 2028: Is Bitcoin Mining Facing Its Darkest Hour? Moomoo",
+   "published": 1797479544,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "6436dfc7f31c7aeb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e664a2cad07c567b": {
+   "title": "Ethereum Institutional Signs First South Korea Partnership Ahead of Next Year's Token Securities Launch, Backing Financial Sector - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wWDZRbDg5SFFFZGdYSWx4akpydTM1cnpSV1A4bF81Y3g3MFlvX1RmWDlac3ExTEMtVGtaWVRoRFR5LXJUMU5DbERzT2NWWXdnMThxTlVDRFlqS0Q2UHJqRVdHTHpiMjQ0ZlBoMjVCT0MwZ1g0Umc?oc=5",
+   "summary": "Ethereum Institutional Signs First South Korea Partnership Ahead of Next Year's Token Securities Launch, Backing Financial Sector BigGo Finance",
+   "published": 1797491100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "e664a2cad07c567b",
+   "score": 0.874,
+   "words": [
+    "institutional",
+    "launch",
+    "partnership"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b73f62942d3d21d": {
+   "title": "Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy' - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHRkSElwZXBNUkRpcmZ6eHVSdkc4OUstcTNyOFF3OXMxd2VUVE1BVE1xcy0zQWh6MGFFT1A5czNIQ2ZwbFM3R2NxUW1hM3Rhc2E3aWZseXF2Q3YyWERJd3VHMGZGamxLM2RYcDg3SC0xdGR1Sjc3Um1HeExETW05N3Y2TXNBUVEzczNmMm1LcFVNZHhEVWY2bld3MjdZWV9XUng5cUZpZFY3SnRoNG5HUDRIWQ?oc=5",
+   "summary": "Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy' The Block",
+   "published": 1797491760,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "7b73f62942d3d21d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c7722cec9a834457": {
+   "title": "1 $FINE to BNB - 没事狗 to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uVi1oVGdOMmMwZk1vUElabGJLdldCZ3NqanB1TVkyZk1UVWt5Q0NsZWVROXFCV1dEcDU4YVNzZmEwQ244SHFKa0xjczFNMkpjZVFVN1dub3pxRWllUllCODQ0aUNrNUhVMTRObnRseFRvRjVmQWxFZnFLUHJtQQ?oc=5",
+   "summary": "1 $FINE to BNB - 没事狗 to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797476857,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "c7722cec9a834457",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7656090f45f1d639": {
+   "title": "1 NVDAC to BNB - NVIDIA Corporation to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nZHljbmswTWYyeEt2VFZhVE9Kb0FyUmpQQTlwUGNqN2Z0c1UwUXhTS2xjTXlTVDdMRjJrLUQ3M2NpSEt1Rjh2SWJYNUNESmlDdjBxNXdoa3lKb0pL?oc=5",
+   "summary": "1 NVDAC to BNB - NVIDIA Corporation to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797481707,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "7656090f45f1d639",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "146904ec231efaff": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.05 tests resistance as futures OI slips and post-quantum work adds a longer-term backdrop - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVk1mci1HUy1mSkZXSzRaY3BHQ1RKTDhNM2dGSGpGNnk3WUJCbGZhdGtzOGhkNmV2Tnh1QzZMUTVIbWZIakl1YmM4c052VGl5dEV3X2QxeTZ0YUw3RTRxdFcwUzB1R2NFRjhfUURJSVhDNkV1a001RldhMVAyS2ZONHZQdHVHaWsxMnhEU25pQVp1UXdxbVZONS1B?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 tests resistance as futures OI slips and post-quantum work adds a longer-term backdrop blockchain.news",
+   "published": 1797491280,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "146904ec231efaff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ec78dd2e4432e26": {
+   "title": "Zcash Quantum Upgrade Goes Live: What NU8 Changes for ZEC Holders - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wQWVJRnkwZmdpWTZPN2V5SkZLcUFkNldzWVc1UTNGck9SY1N6M1ZackR6dUhCbTRuR21ZQmF5b1pEdVZvRi04S2J1bE9EbDhFeTJ5Z1JnSWpyMkI3aV9uWlVDakd0WXJMQ09HdHNVNkRxeWc?oc=5",
+   "summary": "Zcash Quantum Upgrade Goes Live: What NU8 Changes for ZEC Holders CoinGabbar",
+   "published": 1797491100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "4ec78dd2e4432e26",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "548344c811b33676": {
+   "title": "Bitcoin Is Falling Faster Than Altcoins for the First Time in Three Years: Why? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFdQTTN4U0s2U3V6a3JfYUJNWXJwdkdxYmRHWDQzaVlKUldDdU9BVDJxai02V0JXZ0VvVXlxa1lRREZ5eDlGb19aaDI4UGFBbHdKVHFOWjE1QWJULWk4Qk05MGl3cWI5TDVVVVIyZWJiZkVvM3FFT0JMbHpGRlFabXdTRTktU1MzckhrRzljdDdNai1pd2EwYUdtQ2Z2RGluWU9wOVllb1BjcnZEeWstLUJWb2JNdw?oc=5",
+   "summary": "Bitcoin Is Falling Faster Than Altcoins for the First Time in Three Years: Why? CryptoRank",
+   "published": 1797481912,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "548344c811b33676",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f2fec9f9e9476204": {
+   "title": "Naira Weakens to N1,399/$1 at NFEM, N1,515/$1 at Parallel Market | - Business Post Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGZYa2NpUUlvVWI1MXBwUjdwTGRGOEUzTk10ZmFJVkFQa3g1dDFSRzFTRWlyczhiUzdWUDJRQlZQNENQX1JhNkplZDhPVjBQckFkYjhqeVJhbjNKVlgweDRVT2prODBERlo5b2JoaEhiWTkySTdHcUFQUXRGVDNwQ3dQYklFOFF3dFZCc3NoWlhwNGpDcmhr?oc=5",
+   "summary": "Naira Weakens to N1,399/$1 at NFEM, N1,515/$1 at Parallel Market | Business Post Nigeria",
+   "published": 1797491623,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "f2fec9f9e9476204",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c195161c0daa37c2": {
+   "title": "Cardano (ADA) Price Prediction: $0.12 holds as Binance derivatives lean long but volume stays thin - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWdLcExzUkY4VE1meno5eWNZTzdydTZGTFJHT0hNMFVkZkR6SEZiQXB4b0JEeG1VNnNYcVBaazgzdTRPYnRwUnZLaWJqM1ptVUFIajFta1U3aXhOd3hWVjFKS3dvRDBWNy04RDVSV2QtZlFJX1JmY0hBbUMwNjdTQ1d4Y0FnRjBEQ20ySVZmaXBjUkhJZDhlMk1xMEw?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: $0.12 holds as Binance derivatives lean long but volume stays thin blockchain.news",
+   "published": 1797491400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "c195161c0daa37c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d5e708c4907ab1b": {
+   "title": "LINK: a +4.16% Day and a -1.60% Week Point Different Ways in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBVkQ0V05JcDNoN3BSMDIyeXRWVVdNNVVoTTY4M0oxQVlMN01Pcmh6SElZTElUS3dkdS1DT1UzSDNXcDQ0V3JJR0t3VmM0OUpFTW56Tjl6eDZkS204ZkVhOU9SbE5zUlZxMS03c2ZpdkQ?oc=5",
+   "summary": "LINK: a +4.16% Day and a -1.60% Week Point Different Ways in CMC Data CoinMarketCap",
+   "published": 1797485580,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797492066,
+   "id": "9d5e708c4907ab1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "72e29e889a4537da": {
+   "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOWEhDRUJPNmdFMC1Gay1YODc2NDNzSDVGal9hNUxNTnpBX1pSYTdLeThXZXdWeGJ1ak5xd1hqVk90OURyVzVvWGFQVEdiX2EzSEg5T2hPWlBhUENDSDk5NDZ4MEFqZGRYdlNwUHNZZngtYXVPQ2o4eVRvZ3JzTzZrb0lRNTRLS2xYMHhNOTZaWmFKZERTS2FDalYtNUVGR1NZRVlzOVpzZDhkcl8wMzVsaXVJNmNyNVJUQ1IyMWdWWFdmdzdZSUJTb0ZscTluWEhCNzFGWkgtM2VEU1phVGVRWERLTEVVZENMV1preWhXYkVYZndWUlVRS2FYRXBINzZDZ3Q5a1VXaGRYSWdnRVNGLWVDcEdIQXlILVlRalpxUmtfVjBiUVd6YWdVVEo5alVFS2ZRb2xEVQ?oc=5",
+   "summary": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. The Globe and Mail",
+   "published": 1797489751,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797492066,
+   "id": "72e29e889a4537da",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "8016f2bbb4fd39ac": {
+   "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkZIR0l6bWtuUUtwaXNIUy1SZVBTUzRiQnJHaGkyOWJKTkVBRUhCdEFSZUZaLUhvTXJBMFZHcEFwWjZWd1VUa09CU04weGpJTHN1WUl3cU5OVi1NYnhLdWVLQjN4eWdRT0FhR2t5aHdkeXNZOFpvTUtRY2ZMS3NCc0pDSlZPR3FIbGJJWnJSNFdkeF8yemJJVWstWVNpcTg?oc=5",
+   "summary": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow Yahoo Finance",
+   "published": 1797453930,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797492066,
+   "id": "8016f2bbb4fd39ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

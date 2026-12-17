@@ -16,15 +16,15 @@
    "risk_usd": 10.19,
    "notional": 783.87,
    "entry_ts": 1797473466,
-   "checked": 1797491456,
+   "checked": 1797492066,
    "reason": "„Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwind“; sentiment DOGE +0,05 (11 zpráv za 24 h); trend: cena 0,0447 $ nad 50h průměrem 0,0438 $; RSI 14: 70",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.83,
-   "unrealized": 13.02,
-   "last_price": 0.04547,
+   "unrealized": 13.64,
+   "last_price": 0.04554,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 10.34,
    "notional": 1008.35,
    "entry_ts": 1797490260,
-   "checked": 1797491456,
+   "checked": 1797492066,
    "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.73,
-   "last_price": 434.35,
+   "unrealized": -0.4,
+   "last_price": 434.92,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -5521,14 +5521,14 @@
   ],
   [
    1797490914,
-   2078.84
+   2080.79
   ]
  ],
  "next_id": 71,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797491456,
-  2078.84
+  1797492066,
+  2080.79
  ]
 }
