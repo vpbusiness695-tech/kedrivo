@@ -16,15 +16,15 @@
    "risk_usd": 21.11,
    "notional": 1638.51,
    "entry_ts": 1797522084,
-   "checked": 1797528694,
+   "checked": 1797529262,
    "reason": "„Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing“; sentiment AVAX −0,01 (3 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,746 $; RSI 14: 62",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.12,
-   "unrealized": 26.01,
-   "last_price": 6.05,
+   "unrealized": 25.87,
+   "last_price": 6.049,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -55,6 +55,59 @@
    "orig": "papir_graf:72",
    "tp1_ts": 1797527340,
    "trail_best": 6.074
+  },
+  {
+   "id": 150,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 41.44,
+   "sl": 40.73115841946119,
+   "sl_initial": 40.73115841946119,
+   "tp1": 42.503262370808216,
+   "tp2": 42.85768316107762,
+   "tp": 42.85768316107762,
+   "qty": 13.774115082010477,
+   "qty_open": 13.774115082010477,
+   "risk_usd": 10.56,
+   "notional": 570.8,
+   "entry_ts": 1797529262,
+   "checked": 1797529262,
+   "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.4,
+   "last_price": 41.44,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Greywick launches tokenised Litecoin on Canton Network - grafa.com",
+   "fees": 0.2854,
+   "slippage": 0.11416,
+   "funding": 0.0,
+   "funding_ts": 1797529262,
+   "trailing": true,
+   "atr": 0.47256105369254076,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.6 ATR"
+    }
+   },
+   "base_risk_usd": 10.56,
+   "orig": "papir_graf:73"
   }
  ],
  "closed": [
@@ -10726,14 +10779,14 @@
   ],
   [
    1797526902,
-   2130.59
+   2130.05
   ]
  ],
- "next_id": 150,
+ "next_id": 151,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797528694,
-  2130.59
+  1797529262,
+  2130.05
  ]
 }
