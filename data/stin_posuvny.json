@@ -6,7 +6,7 @@
    "coin": "AVAX",
    "direction": "long",
    "entry": 5.95,
-   "sl": 6.005617284127653,
+   "sl": 6.009617284127653,
    "sl_initial": 5.881617284127653,
    "tp1": 6.052574073808521,
    "tp2": 6.086765431744695,
@@ -16,15 +16,15 @@
    "risk_usd": 21.11,
    "notional": 1638.51,
    "entry_ts": 1797522084,
-   "checked": 1797534667,
+   "checked": 1797535270,
    "reason": "„Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing“; sentiment AVAX −0,01 (3 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,746 $; RSI 14: 62",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 14.12,
-   "unrealized": 28.07,
-   "last_price": 6.065,
+   "unrealized": 28.76,
+   "last_price": 6.07,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -54,7 +54,7 @@
    "base_risk_usd": 21.11,
    "orig": "papir_graf:72",
    "tp1_ts": 1797527340,
-   "trail_best": 6.074
+   "trail_best": 6.078
   },
   {
    "id": 150,
@@ -71,15 +71,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797534667,
+   "checked": 1797535270,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.36,
-   "last_price": 41.64,
+   "unrealized": 6.49,
+   "last_price": 41.94,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -10784,6 +10784,10 @@
   [
    1797531077,
    2135.01
+  ],
+  [
+   1797535270,
+   2139.83
   ]
  ],
  "next_id": 151,
