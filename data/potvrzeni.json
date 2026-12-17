@@ -88,8 +88,10 @@
    "direction": "long",
    "since": 1797521480,
    "until": 1797528680,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797523200,
+   "confirm_price": 7.533
   },
   "BNB-short": {
    "coin": "BNB",
