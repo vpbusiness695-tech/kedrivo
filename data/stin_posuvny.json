@@ -6,7 +6,7 @@
    "coin": "XRP",
    "direction": "long",
    "entry": 0.739399,
-   "sl": 0.7515847579857833,
+   "sl": 0.7524847579857833,
    "sl_initial": 0.7317837579857833,
    "tp1": 0.750821863021325,
    "tp2": 0.7546294840284333,
@@ -16,15 +16,15 @@
    "risk_usd": 20.39,
    "notional": 1743.56,
    "entry_ts": 1797471663,
-   "checked": 1797500475,
+   "checked": 1797501064,
    "reason": "„1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap“; sentiment XRP −0,07 (16 zpráv za 24 h); trend: cena 0,7394 $ nad 50h průměrem 0,7341 $; RSI 14: 63",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 13.47,
-   "unrealized": 34.35,
-   "last_price": 0.7587,
+   "unrealized": 32.58,
+   "last_price": 0.7572,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -54,7 +54,7 @@
    "base_risk_usd": 20.39,
    "orig": "papir_graf:68",
    "tp1_ts": 1797488760,
-   "trail_best": 0.7592
+   "trail_best": 0.7601
   },
   {
    "id": 147,
@@ -71,15 +71,15 @@
    "risk_usd": 10.34,
    "notional": 1008.35,
    "entry_ts": 1797490260,
-   "checked": 1797500475,
+   "checked": 1797501064,
    "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.51,
-   "last_price": 432.76,
+   "unrealized": -5.91,
+   "last_price": 432.59,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -10568,14 +10568,14 @@
   ],
   [
    1797499027,
-   2068.58
+   2066.41
   ]
  ],
  "next_id": 148,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797500475,
-  2068.58
+  1797501064,
+  2066.41
  ]
 }
