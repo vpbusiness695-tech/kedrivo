@@ -1,43 +1,5 @@
 {
  "articles": {
-  "44c7c0e15fada898": {
-   "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
-   "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
-   "summary": "A New York City Council meeting grew contentious between members and executives, with council members threatening legal action.",
-   "published": 1797292772,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797292903,
-   "id": "44c7c0e15fada898",
-   "score": -0.537,
-   "words": [
-    "subpoena"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "563e4e0549f143a7": {
-   "title": "Solana News: Developers Target March 2027 for Quantum-Resistant Asset Security - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN3FsUWJmeHNUdWhGbElhUmRhTTRaZjZaN3NZb0NvLVR1NkZHaFptcWg0eWZDMGxlZVNXaXJEbW9faGFFV0pFNzE1aXF0bGw4TE9vNE9CaHY0Q2drcVg5WDFodHVCeTFoQWVUeVpkRVY1ZXVSeVBJTU01QlY5Zjc4NnhKZmdoNGktLVhRcG1xYlVOb21WcHc4c1BZQkpGNU5oVEQ4eE9qaUY?oc=5",
-   "summary": "Solana News: Developers Target March 2027 for Quantum-Resistant Asset Security Coinpaper",
-   "published": 1797292577,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797292903,
-   "id": "563e4e0549f143a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b5b72b6bc914e409": {
    "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
    "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
@@ -95,25 +57,6 @@
    "big": false,
    "cluster_size": 21
   },
-  "86301db2ac567b00": {
-   "title": "Where Will XRP Be in 5 Years? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SVFg1Y21MYm0wQ3JQVFRjbWtIQkg4Z2szU2Nvak5SOUh4WURaUzlzOEROdnh3U3Z3eHVTMDZWMGRsMkhiTE4tWGRLSEdDZVVOdEd3UWRIVXpxQWptZThVekE5OUVkSEE3T0s2WUJR?oc=5",
-   "summary": "Where Will XRP Be in 5 Years? AOL.com",
-   "published": 1797292860,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797294063,
-   "id": "86301db2ac567b00",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "dc53e017ca8475e1": {
    "title": "NYC Council speaker raises possible Polymarket subpoena at heated prediction market hearing - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTC1Pa1pTbERFUHlqaTNwRVA4YmR3ZEM5enVudk43Z3VGNjJzMHJvdWNLWjl5TEFUMkdXUkhXZTE3MkxEQ3M2eExyamdZYW9NNUV5UXRsN0c5eHAtbFlkeHFnZktLeXZXMUhhRVFlUzFMUko4VWpLYUd2WUR1NWJrdi1hcmk?oc=5",
@@ -166,25 +109,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "19b192bd91219b0f": {
-   "title": "Where Will XRP Be in 5 Years? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1dPYVBBbmEtNFNNcERldUpCQ3RIb0JIbldvWEVtWXI1bWF3RExfdUJwYk90RkN1RnZpRVFFRDUzLWE3Vmh1MXJ4d2hMeGwzdkdxOTNrRnEtU0FEZEsxMXZUVVNPY21QRUc4YkFVcmFOQWthampOU1lYeWhtTlhrUUQ0WVAzeWFYSEE?oc=5",
-   "summary": "Where Will XRP Be in 5 Years? Yahoo Finance",
-   "published": 1797292860,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797294672,
-   "id": "19b192bd91219b0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "615e6611e131326c": {
    "title": "Highest temperature in New York City on Dec 15, 2026? - Coinbase",
@@ -2215,28 +2139,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c2784bd03bade07e": {
-   "title": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLXgxaWF2VkRPcFlKRTJ2amc4VDRMTlp1Y0x5MzhsaXpZbjNsTDdheGJiNExZS1ZhVC13eFZLVEZxQXNmTDQ4VGN3YmJSX0U2a0FMR1U0b0Zjb0tQcWVXNk1UXzZndk0zWVh0VmpGTGl4eExsbWdoWDNiaW03RFlGaWxZdjhxX09lTU1XM0xkMUtIWkZFeEJpNWpRcjVBYzl4ejNoWnB3d3BJdnVIcU9SNnJIU1ZfUE1YdldvQ29MZF83Rm11djkzSnJfcEtJWm52WGIyYl94WQ?oc=5",
-   "summary": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle Stocktwits",
-   "published": 1797292736,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797308467,
-   "id": "c2784bd03bade07e",
-   "score": -0.975,
-   "words": [
-    "crash",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "c2de60bec47e58ff": {
@@ -5833,25 +5735,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2048eabc6777b579": {
-   "title": "Bitmine Repurchases $121 Million in Stock as Ethereum Holdings Reach 4.99% of Global Supply - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVJqemtXWklUTkFtMU9nSVI2d0hVZGtrdHQ4LWRwRW12enFvNUo4bHZ1Z1pKblRlYlNYQlFvX0R0aUtWc2lWbnFwMENSdXZTYklhM3dQUkhXWkNvRVlNbnVqczRRaDhYTVFfYWJvVkFUdS13d2RFQ2twNWJIbnpIS2RheGtEQ3g2ZEs1ZHp0QWlIYXBHc2FRaWtVbTNDbGlTVWFGckZWbTZSc1FmZlZkNm8zYnRlMkRDa2hmamtYdkEweGgtTHBOTmU2SkNZUQ?oc=5",
-   "summary": "Bitmine Repurchases $121 Million in Stock as Ethereum Holdings Reach 4.99% of Global Supply Barchart.com",
-   "published": 1797292867,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797321066,
-   "id": "2048eabc6777b579",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c89777eb792e5c1f": {
    "title": "Vitalik Buterin proposes 160-bit security target for Ethereum - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWNHU0Nlc1VrTEYyam5YQ0U1ajFVMlFlUTF1cTlIWldwU25iWS1XWkUzTk1LS3NwUmpHek9kMUxraFBjSk9WWXFJLXNNY1FlWnhjTDJSTEwzRnhxRnZhUDluSXpUOEtoaWZma0VMbUNFWkdha1d4WmE2R3RUMVVZUlBwYlhSRGw0eEV0QkZUaUF0UzdCS0E?oc=5",
@@ -6834,25 +6717,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c75febc1adc2addc": {
-   "title": "Earn up to 3.5% APY* on your idle assets with the EURC Vault",
-   "link": "https://blog.kraken.com/product/defi-earn/earn-on-your-idle-assets-with-the-eurc-vault",
-   "summary": "Add EURC, or convert EUR to EURC in a few taps, and start earning rewards paid in EURC",
-   "published": 1797292800,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1797325863,
-   "id": "c75febc1adc2addc",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -10289,25 +10153,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "00dc4021281130b3": {
-   "title": "Convert 0.001 LTC (Litecoin) to ZAR (South African Rand) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00VkkwOElEN2V4ZjY2SHBDVUxkdFJlQkdNaXpIZ1IzS1pjeWUxcDR5Nkk5R2dXaVYwWDNCOUxmVDJVc2FaelRXTDFqbXFtSHFsdENUbE9LNjlMcF9xVzcw?oc=5",
-   "summary": "Convert 0.001 LTC (Litecoin) to ZAR (South African Rand) Bybit",
-   "published": 1797292800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797334211,
-   "id": "00dc4021281130b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5f14a5e7431acc04": {
    "title": "Azerbaijan prepares draft law \"On Crypto-Assets Market,\" defines services in this field - Apa.az",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDB5dURlUWpOTU1haTM2Y19nODlOZkhKc01ZYUFrNXhpS1Z3R1dTMFJ6QWtPVXRobVVTLVpObHE2elk1VWhuS3NXRGNTV3VnV3FHUUt6UjF1bm13ZWxLOGkxeDI1dG1uV2lyN1lLQS1GdVotdzIxa2tzRVRBR0s2S3Nsc3luWGV5c1FjODNvcl9JSDFEWFNwTWZBcjMxNlg0eXN3eWstMllxZmJUWldGNks0TG1vUDVu?oc=5",
@@ -11091,23 +10936,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ed238ca3a38920c3": {
-   "title": "Put your euros to work on Kraken Pro with the EURC Vault",
-   "link": "https://blog.kraken.com/product/defi-earn/put-your-euros-to-work-on-kraken-pro-with-the-eurc-vault",
-   "summary": "Start from EUR or EURC and earn variable onchain yield. Learn how the EURC Vault on Kraken Pro lets you put your euros to work.",
-   "published": 1797292800,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1797336664,
-   "id": "ed238ca3a38920c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "6cccb643390a50c9": {
    "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
@@ -13714,25 +13542,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5891931466e2e97d": {
-   "title": "Convert 0.001 LTC (Litecoin) to INR (Indian Rupee) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGeXMtWUU2X3h2dnVXQ3JKQjlwSER4eUEyX0U3aWlFcFV2ZGFKVG5jV1hQZjRYZ05EN0k4Vk5WbXhZWG9kUzBUaDJYLUdqb1RGQUJzeVhVa3lkUUhvaTFV?oc=5",
-   "summary": "Convert 0.001 LTC (Litecoin) to INR (Indian Rupee) Bybit",
-   "published": 1797292800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797341485,
-   "id": "5891931466e2e97d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "859d4ca5c2b59cf9": {
    "title": "Buy Ethereum in Belgium | How to Buy ETH with Credit & Debit Card - Changelly",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nYll1YnYwZXRReEV5Z0dTeldZUEZsWXdnbDktSzVsa09PZllXQVpSSnRjbE0xUXNnTFpJWGxkLUs5LU1UdEtv?oc=5",
@@ -15327,42 +15136,6 @@
    "kind": "trhy",
    "first_seen": 1797344462,
    "id": "a73e9dcf4d094aad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "576d53816f688412": {
-   "title": "New margin pairs and higher leverage for xStocks on Kraken Pro",
-   "link": "https://blog.kraken.com/product/xstocks/new-margin-pairs-and-higher-leverage-on-kraken-pro",
-   "summary": "New margin pairs and higher maximum leverage on five popular xStocks pairs take Kraken Pro to over 300 markets enabled for margin trading.",
-   "published": 1797292800,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1797345090,
-   "id": "576d53816f688412",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6775106a11327da9": {
-   "title": "16 single stocks are now live on Kraken Prop",
-   "link": "https://blog.kraken.com/product/prop/16-single-stocks-are-now-live-on-kraken-prop",
-   "summary": "Take a view on NVIDIA, Tesla, SpaceX, and 13 more names around the clock, under the same rules you already use for indices and commodities.",
-   "published": 1797292800,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1797345090,
-   "id": "6775106a11327da9",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -17629,25 +17402,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3c8ff5ea222395ea": {
-   "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3SWFjUVBZSFY0bXBjN21kRTM4VmtGMmM3ZU1vX0dSN2FQblFULUw4WXl0WGg2S3NKUFBqZWgwbjU3T3Nid3FNM0dFc1hEQ1haQ3RDZzVRYnl0UWRSSFE?oc=5",
-   "summary": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) Bybit",
-   "published": 1797292800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797348680,
-   "id": "3c8ff5ea222395ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "dc9fd2cc32f896ef": {
    "title": "The government cleared the way for crypto in 401(k)s amid a Bitcoin (BTC USD) market crash: What to check - The Economic Times",
@@ -25600,25 +25354,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "5f42da84a6db8e36": {
-   "title": "Convert 1 ADA (Cardano) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DMVhza1BhSm5HWGxnRFFTWDVHWkZkQ0ZtRHJoNGhORzRROF9DTGFQTnI2QkZxVnRFNVhuZ3dYYXZkN3Q3Vkp5RWpDaVNfTUtrZW4wQnlTVFZNdw?oc=5",
-   "summary": "Convert 1 ADA (Cardano) to USD (United States Dollar) Bybit",
-   "published": 1797292800,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797367061,
-   "id": "5f42da84a6db8e36",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "f801cfde331591f8": {
    "title": "Cardano Plans Quantum-Resistant Features for Leios Upgrade - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mUTVZdk12TFlFZmxxQmZOZnhxMDlYZG5JTjhjbDNuRjJtcDlUeWF2aUtINEFLSUQxbE5QRDdUSmE0eFMzNmtMdmhvZU9yMUUtMUlzNVZjbDNzc1U?oc=5",
@@ -26127,25 +25862,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "0e1ec166ef34f3aa": {
-   "title": "Convert 1 AVAX (Avalanche) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5na1Y2ZmI4QWV3ZG9NaTVxMWVyX0lPLWQxem5VYm0tTTg1V21iTEFURmZEbEJuWkdGOXJKd3YteTJYalE3WVB5VUxMeDU4WV9JeEVjOExIa21pdlk?oc=5",
-   "summary": "Convert 1 AVAX (Avalanche) to USD (United States Dollar) Bybit",
-   "published": 1797292800,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797368490,
-   "id": "0e1ec166ef34f3aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "8f47d8d2edae45f5": {
    "title": "Bank of England lays out final terms for sterling stablecoins - TradingView",
@@ -26681,25 +26397,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "10e479a208829bf0": {
-   "title": "Convert 10 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WTzIwWkR1bzE4TGdDc1QxWTVsVXZGMnh4Wm96VUlCVk5Md2FHSjk1TFJITXYtc29TQnJOcDY5RVpwblU2dklvRDVMZFN1dGVUbGtTVlF5dDZvZ0FZ?oc=5",
-   "summary": "Convert 10 DOGE (Dogecoin) to USD (United States Dollar) Bybit",
-   "published": 1797292800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797369672,
-   "id": "10e479a208829bf0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "6cbf0096f3eb9e4f": {
    "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It. - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lLWNfUW45aVNRcnJ0akFlU2czakwyd0U4aWRobFl5N0lfTFNZZ0tkT3FENVo2QV83S3hPNDJEQTBsRUdWUGF5clgxdy1nRWNaY090U2lB?oc=5",
@@ -27053,25 +26750,6 @@
    "kind": "krypto",
    "first_seen": 1797370864,
    "id": "c9f109a3261a2e67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f015b4f3ffa13e1": {
-   "title": "Convert 0.01 AVAX (Avalanche) to ISK (Icelandic Króna) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSzFYcURpU0hPY1N3WW1PU0FIN2IyeDd1ekd5WFdHSGRvQUFtZTZaYklzbE9DWGdUVmp1c1VqSEwtUDhKRVY2X2g3d0l3ZDFyOGd6aUpIMldmQTNfQjJF?oc=5",
-   "summary": "Convert 0.01 AVAX (Avalanche) to ISK (Icelandic Króna) Bybit",
-   "published": 1797292800,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797370864,
-   "id": "8f015b4f3ffa13e1",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -29948,25 +29626,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 31
-  },
-  "211d271a6b337b90": {
-   "title": "Convert 100 GBP (GBP) to ADA (Cardano) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxa2x5ZFBZdnNYTDVCVEZlOGpBc2cyZUZpNzQ2WE1yZU1nb3FZQzBOOWsxUGh3WllzUjdmZFg0bWx3UW1hbzc2WWlHRW0zTXFSMUxoVVl5MlpqdnZv?oc=5",
-   "summary": "Convert 100 GBP (GBP) to ADA (Cardano) Bybit",
-   "published": 1797292800,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797377480,
-   "id": "211d271a6b337b90",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8d408a22b35bba8f": {
    "title": "European Securities and Markets Authority Cautions Consumers to Verify Status of Crypto Providers - Crowdfund Insider",
@@ -57629,7 +57288,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ec5223129255dfaa": {
    "title": "1 SOL to CALLOOOR - Solana to The Callooor Live Exchange Rate - Bleap",
@@ -58141,7 +57800,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8a10f13acf696e55": {
    "title": "1 NETFLIX to SOL - Cancel Netflix to Solana Live Exchange Rate - Bleap",
@@ -66035,6 +65694,105 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0766cd98206e9a32": {
+   "title": "Dump Bitcoin While You Still Can (Cryptocurrency:BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRcUZjMVJqbUZFcTRZWW9IbldKT3plaG5hY0lCYjFsZlF0eUE2VzZaZGxON0Qwd1Z6UkFTa1otX3dfYUk5NXBFX0d1R2lnVUI0dzdPRW5adjR1bFB6YndZd2R6T0g0Y0o5VlVXcHV3UFVWZ01YUWNTOFg1dGRJQQ?oc=5",
+   "summary": "Dump Bitcoin While You Still Can (Cryptocurrency:BTC-USD) Seeking Alpha",
+   "published": 1797462453,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797465697,
+   "id": "0766cd98206e9a32",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74f88f08b60a1cd9": {
+   "title": "Gemini Predicts XRP, Dogecoin and Shiba Inu Prices if Bitcoin Falls to Its 2022 Low - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLWloaFNkR0RTbk41Tnh1MUNjODdWcVI5d1podHZXQmRUOE16TVFvYktRNjBxUVNGRG0wZldxTGd3TlZkQ1JqdGNYbDlKQkJFaDlCUTFnMzJxcXJhUmxWR3hTWmd2bzB5d0ZUWnpxNUtIbDFTMFp1ZGRVeUQ2UlgwXzB1LXlCR3hsMHJZeVpnSDM4ZWZYeTFCamFhOGF0RjNyM3Jobm9Ld3VuOWI3VVBHWjU2cnR0RXFhY2xoZ0xsWmJxQ2diWkVfYkFyWXNJblBkZzJlMXNUMEI?oc=5",
+   "summary": "Gemini Predicts XRP, Dogecoin and Shiba Inu Prices if Bitcoin Falls to Its 2022 Low 24/7 Wall St.",
+   "published": 1797464940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797465697,
+   "id": "74f88f08b60a1cd9",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f593652bfc77bb6": {
+   "title": "Solana holds No. 5 spot on the Roundtable 100 - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTUhjTVJUVmZXWDk5YVpTbDY1Z1A1YjZCTXFGS3dlYVpvSE5QY0FMcGxqSl8xWGRfQk9sNy00bkhWRFByeVF4V0RUdmxGdmgtOWZMU0xQTnR2ekVBTzJYWVNoUk9talJyUG9IaU84V293OTh4?oc=5",
+   "summary": "Solana holds No. 5 spot on the Roundtable 100 AOL.com",
+   "published": 1797445331,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797465697,
+   "id": "8f593652bfc77bb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0221fc76f9aef0c0": {
+   "title": "Bitcoin ETF Flows Reverse: $809 Million In, $778 Million Out - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGt6bTZrQTExWXN6QVFVNjV1dEtaSkoyQVpmcDhPdElmenEwVHFUa3ZaR3lNY0hXTWJiSjczb0tueVZuN1lHUzNXaFBtQ0k1YTEwNWZOY3FQWDB1TG5mMms4QnJPMmpXVHRBZ2MweUNRQWUyYTVXaEtlWjFtV0VfaGJHaTVxVDZTYUYyODZIaTlVUVBVdU5aemk0NA?oc=5",
+   "summary": "Bitcoin ETF Flows Reverse: $809 Million In, $778 Million Out Koin Bülteni",
+   "published": 1797435001,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797465697,
+   "id": "0221fc76f9aef0c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a6ccac4c59d9acf": {
+   "title": "Bitcoin Trader Nets $15.76M From Two Shorts; New Position Tops $25M - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHMwLW12bGVZS3E0TGxnc1Z5ckFxN2pzR0ZvMG5QQ0U5ZktHSENQM1FCYWVYMWt3Zl9nQ1lCOGc3eGVsd056Z3QxZTRXRGpVMFY2bWREalZlbjVrclI2cUJBN0ZKX3NnYU8tMURCZTFyVTJoNW5Ec2lQZV9hVndDQVQ1bzdpUFpZdm85VEVIN0pPa0VYdHp0dE1rc3dtVzNOdHJkWk5R?oc=5",
+   "summary": "Bitcoin Trader Nets $15.76M From Two Shorts; New Position Tops $25M Koin Bülteni",
+   "published": 1797427856,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797465697,
+   "id": "4a6ccac4c59d9acf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

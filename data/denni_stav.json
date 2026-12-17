@@ -1,5 +1,5 @@
 {
- "last_day": 1797379200,
+ "last_day": 1797465600,
  "calib": {
   "60–69": {
    "phase": "A",
@@ -95,6 +95,12 @@
   },
   {
    "day": 1797379200,
+   "valid": 4,
+   "opened": 0,
+   "risk": "Nízké"
+  },
+  {
+   "day": 1797465600,
    "valid": 4,
    "opened": 0,
    "risk": "Nízké"
