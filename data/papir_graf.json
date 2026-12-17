@@ -16,15 +16,15 @@
    "risk_usd": 10.34,
    "notional": 1008.35,
    "entry_ts": 1797490260,
-   "checked": 1797501696,
+   "checked": 1797502260,
    "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.91,
-   "last_price": 432.59,
+   "unrealized": -3.24,
+   "last_price": 433.74,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -5535,14 +5535,14 @@
   ],
   [
    1797499027,
-   2076.44
+   2079.11
   ]
  ],
  "next_id": 71,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797501696,
-  2076.44
+  1797502260,
+  2079.11
  ]
 }
