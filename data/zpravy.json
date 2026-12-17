@@ -1,46 +1,5 @@
 {
  "articles": {
-  "c7b1c14ba48413cc": {
-   "title": "Polymarket Launches $50,000 Pre-IPO Trading Competition",
-   "link": "https://www.investing.com/news/cryptocurrency-news/polymarket-launches-50000-preipo-trading-competition-5086267",
-   "summary": "",
-   "published": 1797304432,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1797304857,
-   "id": "c7b1c14ba48413cc",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "47a4bcff89ee3fd6": {
-   "title": "TEXITcoin Hacked Again as Mining Pool Loses Dogecoin - BlockTelegraph",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0TExUYUpZWjQ1b3VEYUx2YjBseHZud0RxVERMQ29DWklRNFl1d3lsdzlNWWh2Rk40VGhKdncyLURYMnlaTGZqMm45Sm5HNjlFNHI1dm9VelVwN1RXdnFOUHh0aXd6cjJNSC15QkNrZXdEMnE0Smh5X0JB?oc=5",
-   "summary": "TEXITcoin Hacked Again as Mining Pool Loses Dogecoin BlockTelegraph",
-   "published": 1797304784,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797305477,
-   "id": "47a4bcff89ee3fd6",
-   "score": -0.986,
-   "words": [
-    "hacked",
-    "loses"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "670ef6e049118a6f": {
    "title": "Potential Privacy Risk Reported in Litecoin’s New Software Release - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sOW5uNG8wM2p2aXNic2hQbkc3R21LclZhVmtLOXJTanZRa19yZ2VLSlR0N1lUYkthR2QzQTV3N1dzV19nRk9tZlE3OWFwU09kcGpDaWZMT2RuTFQ2SmdFZXNGYUdBaTlUZEtrNWlsOA?oc=5",
@@ -384,23 +343,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "5bea485351b094eb": {
-   "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1g3SktmeERDMzhSR015UjdOTHJTNk8zcXJiYTFjXzlsWnlZZldRSDRNWGExczRBMF9kNEU4ak1zT05oZHh5SnRLT090RGhZZmxEd1lfYnpSdU5lLWRNMFpNYVplODhzUG9PZUJkRG9qSGRVLXduQVk3ckloUGY0ZFVibkh0bUkzQk1IRzBjRjhnampmVG1HR0Ixd3I?oc=5",
-   "summary": "‘Bank of Nvidia’ is closed and top analysts are finally noticing Yahoo Finance",
-   "published": 1797304620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797309079,
-   "id": "5bea485351b094eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "260ebdb0d38c6554": {
    "title": "An analyst believes Nvidia needs to lower its forecast. Why this would help chipmakers' stocks - Oninvest",
@@ -39163,7 +39105,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3b3168de26359714": {
    "title": "Is The Market Warning The Fed Is Over-Hiking? - Real Investment Advice",
@@ -42923,7 +42865,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8ffb24b0d22720c9": {
    "title": "Ozak AI TGE: Why Is the $OZ Launch Now Set for Q1 2027? - CoinGabbar",
@@ -42981,7 +42923,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f30db67d759d2a17": {
    "title": "Litecoin Price Jumps 7.6% After cLTC Goes Live on Canton Network Mainnet - The Crypto Times",
@@ -43038,7 +42980,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "399b28e9eefb6c0d": {
    "title": "Everyone Is Watching AI. Few Are Noticing How Cheap NVIDIA Has Become - Yahoo Finance",
@@ -52494,7 +52436,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "67767cd38ff214b8": {
    "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Globe and Mail",
@@ -57526,7 +57468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "09d4c5bbc994d910": {
    "title": "1 BNB to EVE - Binance Coin to Eve Singularity Live Exchange Rate - Bleap",
@@ -57605,7 +57547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "64b854ab45aa0322": {
    "title": "TRON (TRX) Price Prediction: $0.28 battle tests whether TRON can clear the 20-day EMA and $0.29 resistance - Blockchain News",
@@ -57889,7 +57831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d50f5a2d10f33232": {
    "title": "Dogecoin price on Dec 16, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -58158,7 +58100,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "64640f420e50641f": {
    "title": "BNB Chain BNB - Blockworks",
@@ -58384,7 +58326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3fdbf3a68122bef2": {
    "title": "1 AVENGERS to BNB - Avengers: Doomsday to Binance Coin Live Exchange Rate - Bleap",
@@ -58498,7 +58440,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5ffcc0f406b54260": {
    "title": "Convert 0.01 LTC (Litecoin) to USD (United States Dollar) - Bybit",
@@ -58725,7 +58667,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0b645ad97a7e168c": {
    "title": "1 USOV to BNB - USOV to Binance Coin Live Exchange Rate - Bleap",
@@ -58976,7 +58918,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "670b9c3e992efec2": {
    "title": "SLP CVD - Cumulative Volume Delta Indicator - CoinGlass",
@@ -59750,7 +59692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "683a790ce1a9e144": {
    "title": "Hoskinson says Cardano and Midnight were not am... - Pluang",
@@ -65030,7 +64972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ba7749c2b3b24a5d": {
    "title": "Dunamu Says Bitcoin Private Keys Remain Beyond Reach of Current Technology - Businesskorea",
@@ -65987,7 +65929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6a853c2de27de90d": {
    "title": "United States Dollar Index pulls back after reaching fresh 21-month highs - FXStreet",
@@ -66348,7 +66290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "bb4c66726ea5d8a6": {
    "title": "1 BITCOIN to BNB - HarryPotterObamaSonic10Inu (ETH) to Binance Coin Live Exchange Rate - Bleap",
@@ -66423,6 +66365,211 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f60f0ce00fa1388b": {
+   "title": "Bitcoin pares a chunk of losses, but remains under pressure amid AI, rate jitters",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-sinks-to-455k-as-ai-rate-jitters-subdue-crypto-appetite-5086192",
+   "summary": "",
+   "published": 1797373326,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1797477673,
+   "id": "f60f0ce00fa1388b"
+  },
+  "2b5e8645ef6c588d": {
+   "title": "Bitcoin at $300,000? Anthony Scaramucci Says Either That or It Is Going to Zero - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNME01ZExHVDJZMkdvNG5WWDlXOUE0UXlfQ2RkRGhSTlRBeHQxclZ4SlluSGxPeW82ZHhRcUt3UGVnTG9uaDBOTDAxUU9jYnJWQmUzcFhBM245WHdEQ3cwbGR3MVVGRm1KREtjZGtoZkN6NGFqMWtkcGhpRzh0TENtZUNKWnRwampzanFZdldWdjN6MTlwYnM3MUw0N0xKYzFsMlY0VWpZTFY0Z1N0c2ZtMVNfbkJTWVZRS1ZBN3BNVVlTUkw1QUlVX3puUEwyeUxWbzFvNTUxRHhEYjRkdmhnMXRkUQ?oc=5",
+   "summary": "Bitcoin at $300,000? Anthony Scaramucci Says Either That or It Is Going to Zero Benzinga",
+   "published": 1797476316,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797477673,
+   "id": "2b5e8645ef6c588d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6234c1a7d6b0c51": {
+   "title": "Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT2FGMUxNNWFrU2JzVE02Y001dmdmRmUxXzRoVkRxRFJ4dmJQZHhwMWhLN0hjaGRVNU5kVG1SVV9pN0I2X3VSSlNBOUtNWmlUMnVoOUVYV3FWTjI0VWpfQjIxdDVwMzI2ZU5DN2ZxV09BQnNDeDJpVzRBNG9HMTRNUE5kejZfY2xpZHA1QzZwNkswVnBjdHcwcU5xOTkzNE0wdThRRHkybFYxX3JJbnNTYlZNUnI5cFJhR040ZGZMeWdCTkNHRThQV2o2dkVEY3JzYm9DcXBUeGdGSTJVUDJKOEpmQTExalhMNFEyRTdCNWY?oc=5",
+   "summary": "Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst TradingView",
+   "published": 1797472800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797477673,
+   "id": "d6234c1a7d6b0c51",
+   "score": 0.422,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1ab88435fa59524a": {
+   "title": "Selling Bitcoin ETFs in December: Losses Nullified by IRA Repurchase - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3FVZjA3SmtkckZpWHZVbGpnQUREMzM4TVY1by0teWtZMy1ucWRBcW5BMjhOUmVZVTh0cWE3ZWF3RGRuY2gwQU9hbXZsek9Pc25nYVROLWtoRkdmY01YQXBicGdSejlqZjVTVU1OdEtUeDh5STEtWmwyV1l1TjhZMHNveGJiUi10eDdtdnZWZHFPV21pbUlJdnJEMC1YSUVYdFNHNWVnZHZEVjhpdVJSZQ?oc=5",
+   "summary": "Selling Bitcoin ETFs in December: Losses Nullified by IRA Repurchase Moomoo",
+   "published": 1797470746,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797477673,
+   "id": "1ab88435fa59524a",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86a0966a162ce461": {
+   "title": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajZYU3paanVaZXdZN2RNMmJQTzNJemtab2dsNGprTGZoNlJFcUxnWnZFRG5OLVFEWmZ1RDRfUlc5Y2NYZzQtV3JMZVZZWGQzTUFrQmpIOFkzM3dURnFGTHk5VGhSRk9uNHh4MjRVdGU5bEhmOWpjVDRRTTVWcXB2SGxtUTMwQTJvcUwzajQwNC1KN3N0SFFCeE1uemdBQ0pzeXJzVFNiRlltWjhES2hVSG11U0F0RHg2b3JrQmJHenc0ZUxf?oc=5",
+   "summary": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one investingLive",
+   "published": 1797476075,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797477673,
+   "id": "86a0966a162ce461",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c32fbb08a7a2758d": {
+   "title": "NonceClassic Signs MOU With Ethereum Institutional to Support Korean Financial Firms' Tokenization Push - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JYmJjSlBNNjBEZUxsa0VqQmxfb1JVamVtcTU2MEV6MFVtS3VRVDFrVEowMkZIOTliM1ViYWxTR0llV1RlOWRESzUtU2JrWkRoN2Ewdw?oc=5",
+   "summary": "NonceClassic Signs MOU With Ethereum Institutional to Support Korean Financial Firms' Tokenization Push bloomingbit",
+   "published": 1797477083,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797477673,
+   "id": "c32fbb08a7a2758d",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8519cbdeafedd3b0": {
+   "title": "Solana Developers Propose Quantum-Resistant Finality Proofs for Alpenglow - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNjI4TFAyc1czVFZIeVhpSWt6THhjbTMteE9nNm4zNnpDaXJnUHc4cm00Q1pIamRFS1BzUzBzWVZHbzNpcDJzclFPY1ZDbjYzaFRUbklaNnk3UU5GV2pwc1o1NUFiWTEzczU5M0I4ZmtiNThaWjJCYUVQaVFwLW5iTEJEX3ZDdHZrbmRTYVJNRmx1N3lpczI2d2s0RFZVWm51SHJOM05uUGhBVWgwZ0dxaFdNSHA2SkFuME1OWHNtaHZFb0lCWDQ2MzdOV1R0bWJL?oc=5",
+   "summary": "Solana Developers Propose Quantum-Resistant Finality Proofs for Alpenglow WEEX",
+   "published": 1797471517,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797477673,
+   "id": "8519cbdeafedd3b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b1bee7b42337156": {
+   "title": "1 PUMPBEAT to BNB - PumpBeat to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SQUxEZm9Za3MzVGctYkJsU0RwUE1KcEtNSHJzV2FlSnZRZWUtOVhBcEVWUlFrby1PNlFzS01VTHVaSENCZ1lUZHRyNFRMMXhhVV9ib2UwTUhQN3ZzRXFMVg?oc=5",
+   "summary": "1 PUMPBEAT to BNB - PumpBeat to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797455761,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797477673,
+   "id": "3b1bee7b42337156",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "69a886e37fb2d177": {
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFE?oc=5",
+   "summary": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say CNBC",
+   "published": 1797394380,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797477673,
+   "id": "69a886e37fb2d177",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "584772e7623e972f": {
+   "title": "Nvidia Stock Has Been Cut in Half: Why It’s Time to Load Up - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZzVvNjJ0RDh5NkdEZHZPdkk5N1ZXM0dNV19XUlRUbVZsUUNmZnd1WlJIVjdUVjdaOFZBUW95M0JNS0NzeldQS3hUZ2xZenM2XzZXaGVNc2gwNWgyN3J2cWVod0I1QkJKOC1TV1FOc1JBcTU2SWo5NEdvclQtam1XT21kLUNrbXVsZm5LWHRuQXVpVno3?oc=5",
+   "summary": "Nvidia Stock Has Been Cut in Half: Why It’s Time to Load Up Yahoo Finance",
+   "published": 1797440918,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797477673,
+   "id": "584772e7623e972f",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0114b171d281b5c0": {
+   "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+   "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says Reuters",
+   "published": 1797461924,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797477673,
+   "id": "0114b171d281b5c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
