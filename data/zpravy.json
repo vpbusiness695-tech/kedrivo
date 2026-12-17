@@ -1,22 +1,5 @@
 {
  "articles": {
-  "25a79b16aecb8a40": {
-   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - WTVB",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHM2bXZEVmtSLUl4cmFTV2dZXzR2YXhxTzJEWW5wYmtObkI2bEJseEVBRjhONFZuekNFU3NsbVVQa2FRTTI3ZVZrVUYyUGJDYlJYSzV6YzlRZVA0ZnE2X0MtS08xTU1iVEVDSUozRDN2OEpXX1FJcTZ1ZHNQeEZ4V2ZlUUZtcHN4ajk4a29JYmZkdk1JMjhZLTI3VHZQY1U?oc=5",
-   "summary": "Dollar at one-year high; pressure ahead from central bank rate moves WTVB",
-   "published": 1797298574,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797298892,
-   "id": "25a79b16aecb8a40",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "7b6863860fd27485": {
    "title": "Coalition of 24 US states sue to block CFTC’s new prediction market rule",
    "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -112,27 +95,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "aa8350d9498c83c0": {
-   "title": "Yen Falls to Upper 161 Range in Tokyo on Fed Rate Hike Expectations; Gains Against Euro - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FVWVyeEFJckpSck93Um5zcWNvMnoyTDlJS1BmUWFNZ0RESkhLOWJ2a01aMFM4OUx6Vm9TMEhaTGxqa2hidVVwckp0VmVtYzlzVmhfNGVMbm9JMkNHdmtVRjZPM29KNjFacm83eWFuMFo1RmdxSGc?oc=5",
-   "summary": "Yen Falls to Upper 161 Range in Tokyo on Fed Rate Hike Expectations; Gains Against Euro BigGo Finance",
-   "published": 1797298500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797300090,
-   "id": "aa8350d9498c83c0",
-   "score": -0.834,
-   "words": [
-    "falls",
-    "gains",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "3760b9b41f0397d2": {
@@ -431,23 +393,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6f3b39a899e0ade0": {
-   "title": "Bitwise targets Italian retail crypto ETP market - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVYxY2NObDV0TkFQUTdwWmJld2VXekczRU1PSzU0OFktX01LcFVUT01Ub1NMckdhRE0xYlRLSHIyUW95S0dKOHRUbXRiYTQwelpqcTFDU3dxYzhFemozTjZaaEJ1ZVJNNkFrb0xXaFpBX3ZSX2Z1c05Va01PZmVLOUpoY0I?oc=5",
-   "summary": "Bitwise targets Italian retail crypto ETP market grafa.com",
-   "published": 1797298784,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797304260,
-   "id": "6f3b39a899e0ade0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1566,23 +1511,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "e1cc897c44551bb4": {
-   "title": "Bitwise targets Italian retail crypto ETP market - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNczZjaDczWkVINF90U09jTy1DYzFJaW55TTBiTE5tNHREcGVZdVhWOU5aeVh5Q0Jya1E1akpqaENXTGUzSUtwbzJpczktTDVjYVlfdm53SVRsdjRYNEU5WUM1SXdfYmlmcG5HU29lQnhiaFd3MExFMkJvSlNBMmxQZDZqZDZvclhk?oc=5",
-   "summary": "Bitwise targets Italian retail crypto ETP market grafa.com",
-   "published": 1797298784,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797311466,
-   "id": "e1cc897c44551bb4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "bf951a8c2a0a1cc2": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana remain weak with downside bias - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSk9nLWNhSFp4UDhRdWFmckRndklOMzdUUDI0SVNWNXhlTDhDUE00WmJMZkI2MjhYckJNMFFOSExvMDV2SmkySzdWc0w2R3NTaHZJMGxMd0FJRnRKMTUxdmtiYXVNZ1d3b01sWEdoWXFlY0ZmMjYtcG5ncG93Vko1T0NvZHJNTzdKd0dmUVFkVFRmVTZOQjZXNi03S0JOQVdyNHl2VFllaTEzUGRkWkMyV25fOF9Qa1NSWUl6a2pCdDBjMFNqY21BOU5qcFprMzNzV0VVVDdhLVJWaGk0Y0F2UVZScTJBTFhC?oc=5",
@@ -1679,26 +1607,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39175b508f79d9b0": {
-   "title": "India Launches $400 Million Investigation Into USDT and USDC Transfers - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VYW83WmhHVUtVSWwwVl9laHRtQ3FrSnhHb0d4Snl0SUFBT3V0UVhqOEtwdk5LN1RsZjVXQWNXaVV2NVBwZ0w2LVpnOXJ3SE9mWi1YRnJRajBqZllJR1huRXpqQ3Z6Q1d5YmF1MjNpQnp5RjgtMXZCXzR5cw?oc=5",
-   "summary": "India Launches $400 Million Investigation Into USDT and USDC Transfers Kriptofoni",
-   "published": 1797298800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797311466,
-   "id": "39175b508f79d9b0",
-   "score": -0.358,
-   "words": [
-    "investigation",
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -16793,29 +16701,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "503c8eaa74114b22": {
-   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMWZXcnBFenhJeW5lMDRHM0lIbmtPWnVuTFJaM1EzdGx1R0cwNlRkbTdKVXNPWWpsRTVWVVExQVRlWTlUdERSTkUwdjdOM2FacENEY1Jhc01ZMHZ1em83T05SWUlGc3FzM0syVFp2bmtOYTYtR2UyOHFPWVB0eUpOT3B6ZXFrSGZEd0VuTThOMDFwenlUejR5a19NRnNIT3M?oc=5",
-   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Irish Sun",
-   "published": 1797298683,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797350498,
-   "id": "503c8eaa74114b22",
-   "score": 0.291,
-   "words": [
-    "crash",
-    "recovers",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2788f35f591d95cb": {
    "title": "Cardano (ADA) Staking Slides to 58% of Supply, Down From a 76% Peak - Cryptonews.net",
@@ -35110,7 +34995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "037e52c47c14adf2": {
    "title": "$30 Trillion of NYSE Stock Data Goes Live on 70+ Blockchains - Altcoin Buzz",
@@ -54613,7 +54498,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d148b2ba9e91ebb0": {
    "title": "Dogecoin price: Coinbase opens DOGE-INR market in India - AD HOC NEWS",
@@ -63028,7 +62913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6ef3acdb8dda0113": {
    "title": "Japan Finds $96.3 Million in Unreported Crypto Income Again - www.tokenpost.com",
@@ -65765,7 +65650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2fab86b5de01425b": {
    "title": "Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - The Globe and Mail",
@@ -66012,6 +65897,25 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a6cbfd61655e7928": {
+   "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVjhPSkMwc0xtNmVuNGJ4d0ZlODZXS1lNdzNLM1lQd1hPM2hKN2Z2WkozMDdhTTVFZWoteVZva3RRWk14eFFSWVZIT0ctbUtyaU53R21hcXFzQTFpM3dTQXgyUUlhUC1lX3NQR3hsWk1fa1hBclFCY1IxbEZ1VzFJaDdUaEJnNW9wQTB0YXpMazFNLTljTHJPTm1VLUdscmhBY1ZvWjVIWXp1dHFaMXVleW50clVUYWt5dXlZU3Z6SnpzNGJ6Mm5wekZDWndIMFZielE?oc=5",
+   "summary": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? 24/7 Wall St.",
+   "published": 1797470940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797471663,
+   "id": "a6cbfd61655e7928",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
