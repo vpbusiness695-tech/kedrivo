@@ -1,119 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 86,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.129057,
-   "sl": 0.12746250786378405,
-   "sl_initial": 0.12746250786378405,
-   "tp1": 0.13144873820432396,
-   "tp2": 0.13224598427243195,
-   "tp": 0.13224598427243195,
-   "qty": 5720.620539310695,
-   "qty_open": 5720.620539310695,
-   "risk_usd": 10.15,
-   "notional": 738.29,
-   "entry_ts": 1797547185,
-   "checked": 1797550280,
-   "reason": "„Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io“; sentiment ADA +0,26 (15 zpráv za 24 h); trend: cena 0,1291 $ nad 50h průměrem 0,1259 $; RSI 14: 54",
-   "quality": 75,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -7.71,
-   "last_price": 0.1278,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io",
-   "fees": 0.369143,
-   "slippage": 0.147657,
-   "funding": 0.0,
-   "funding_ts": 1797547185,
-   "trailing": false,
-   "atr": 0.0010629947574773142,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.15
-  },
-  {
-   "id": 87,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1451.7,
-   "sl": 1432.3128881228627,
-   "sl_initial": 1432.3128881228627,
-   "tp1": 1480.7806678157062,
-   "tp2": 1490.4742237542748,
-   "tp": 1490.4742237542748,
-   "qty": 0.9387356000696297,
-   "qty_open": 0.9387356000696297,
-   "risk_usd": 20.09,
-   "notional": 1362.76,
-   "entry_ts": 1797550280,
-   "checked": 1797550280,
-   "reason": "„Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SE“; sentiment ETH +0,16 (55 zpráv za 24 h); trend: cena 1 452 $ nad 50h průměrem 1 428 $; RSI 14: 44",
-   "quality": 80,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.95,
-   "last_price": 1451.7,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
-   "fees": 0.681381,
-   "slippage": 0.272552,
-   "funding": 0.0,
-   "funding_ts": 1797550280,
-   "trailing": false,
-   "atr": 12.924741251424946,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -2.5 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 20.09
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -5319,6 +5206,130 @@
    "gross_pnl": -18.16,
    "pnl": -20.29,
    "r": -1.0
+  },
+  {
+   "id": 86,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.129057,
+   "sl": 0.12746250786378405,
+   "sl_initial": 0.12746250786378405,
+   "tp1": 0.13144873820432396,
+   "tp2": 0.13224598427243195,
+   "tp": 0.13224598427243195,
+   "qty": 5720.620539310695,
+   "qty_open": 0.0,
+   "risk_usd": 10.15,
+   "notional": 738.29,
+   "entry_ts": 1797547185,
+   "checked": 1797550280,
+   "reason": "„Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io“; sentiment ADA +0,26 (15 zpráv za 24 h); trend: cena 0,1291 $ nad 50h průměrem 0,1259 $; RSI 14: 54",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.1278,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io",
+   "fees": 0.733725,
+   "slippage": 0.29349,
+   "funding": 0.0,
+   "funding_ts": 1797547185,
+   "trailing": false,
+   "atr": 0.0010629947574773142,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.15,
+   "exit": 0.12746250786378405,
+   "exit_ts": 1797550500,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.12,
+   "pnl": -10.15,
+   "r": -1.0
+  },
+  {
+   "id": 87,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1451.7,
+   "sl": 1432.3128881228627,
+   "sl_initial": 1432.3128881228627,
+   "tp1": 1480.7806678157062,
+   "tp2": 1490.4742237542748,
+   "tp": 1490.4742237542748,
+   "qty": 0.9387356000696297,
+   "qty_open": 0.0,
+   "risk_usd": 20.09,
+   "notional": 1362.76,
+   "entry_ts": 1797550280,
+   "checked": 1797550280,
+   "reason": "„Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SE“; sentiment ETH +0,16 (55 zpráv za 24 h); trend: cena 1 452 $ nad 50h průměrem 1 428 $; RSI 14: 44",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1451.7,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
+   "fees": 1.353663,
+   "slippage": 0.541465,
+   "funding": 0.0,
+   "funding_ts": 1797550280,
+   "trailing": false,
+   "atr": 12.924741251424946,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.09,
+   "exit": 1432.3128881228627,
+   "exit_ts": 1797550786,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.2,
+   "pnl": -20.1,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -6865,11 +6876,15 @@
   [
    1797547185,
    2000.79
+  ],
+  [
+   1797550786,
+   1979.2
   ]
  ],
  "next_id": 88,
- "streak_reset": 1797460380,
- "pause_until": 1797546780,
+ "streak_reset": 1797550786,
+ "pause_until": 1797637186,
  "equity_last": [
   1797550280,
   2000.79

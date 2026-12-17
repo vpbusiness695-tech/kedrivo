@@ -1,6 +1,181 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 262,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 56.76,
+   "sl": 56.05960923541178,
+   "sl_initial": 56.05960923541178,
+   "tp1": 57.81058614688233,
+   "tp2": 58.16078152917644,
+   "tp": 58.16078152917644,
+   "qty": 12.382845396203196,
+   "qty_open": 12.382845396203196,
+   "risk_usd": 9.65,
+   "notional": 702.85,
+   "entry_ts": 1797547185,
+   "checked": 1797547185,
+   "reason": "„Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News“; sentiment SOL +0,32 (22 zpráv za 24 h); trend: cena 56,76 $ nad 50h průměrem 56,40 $; RSI 14: 43",
+   "quality": 65,
+   "trend_ok": true,
+   "suggestion_id": "269",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.49,
+   "last_price": 56.76,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: crypto regulation",
+   "news_title": "Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News",
+   "fees": 0.351425,
+   "slippage": 0.14057,
+   "funding": 0.0,
+   "funding_ts": 1797547185,
+   "trailing": false,
+   "atr": 0.46692717639214726,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  },
+  {
+   "id": 263,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.127754,
+   "sl": 0.12610527156250467,
+   "sl_initial": 0.12610527156250467,
+   "tp1": 0.130227092656243,
+   "tp2": 0.13105145687499065,
+   "tp": 0.13105145687499065,
+   "qty": 21135.768428278276,
+   "qty_open": 21135.768428278276,
+   "risk_usd": 38.6,
+   "notional": 2700.18,
+   "entry_ts": 1797547185,
+   "checked": 1797547185,
+   "reason": "„Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io“; sentiment ADA +0,30 (16 zpráv za 24 h); trend: cena 0,1278 $ nad 50h průměrem 0,1259 $; RSI 14: 45",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": "270",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.89,
+   "last_price": 0.127754,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io",
+   "fees": 1.350089,
+   "slippage": 0.540036,
+   "funding": 0.0,
+   "funding_ts": 1797547185,
+   "trailing": false,
+   "atr": 0.0010991522916635479,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  },
+  {
+   "id": 264,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1451.7,
+   "sl": 1432.3128881228627,
+   "sl_initial": 1432.3128881228627,
+   "tp1": 1480.7806678157062,
+   "tp2": 1490.4742237542748,
+   "tp": 1490.4742237542748,
+   "qty": 1.8033795501001724,
+   "qty_open": 1.8033795501001724,
+   "risk_usd": 38.6,
+   "notional": 2617.97,
+   "entry_ts": 1797547870,
+   "checked": 1797547870,
+   "reason": "„Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SE“; sentiment ETH +0,16 (55 zpráv za 24 h); trend: cena 1 452 $ nad 50h průměrem 1 428 $; RSI 14: 44",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": "272",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.83,
+   "last_price": 1451.7,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
+   "fees": 1.308983,
+   "slippage": 0.523593,
+   "funding": 0.0,
+   "funding_ts": 1797547870,
+   "trailing": false,
+   "atr": 12.924741251424946,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -18159,9 +18334,13 @@
   [
    1797547185,
    1309.53
+  ],
+  [
+   1797550786,
+   1309.53
   ]
  ],
- "next_id": 262,
+ "next_id": 265,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [

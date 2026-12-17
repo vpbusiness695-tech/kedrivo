@@ -16,15 +16,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797550280,
+   "checked": 1797550786,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.56,
-   "last_price": 41.51,
+   "unrealized": -6.6,
+   "last_price": 40.99,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -49,58 +49,6 @@
     "A3": {
      "ok": true,
      "why": "BTC za 4 h +1.6 ATR"
-    }
-   },
-   "base_risk_usd": 10.56
-  },
-  {
-   "id": 75,
-   "coin": "BNB",
-   "direction": "long",
-   "entry": 439.91,
-   "sl": 436.0894635453821,
-   "sl_initial": 436.0894635453821,
-   "tp1": 445.6408046819269,
-   "tp2": 447.5510729092359,
-   "tp": 447.5510729092359,
-   "qty": 2.3820768335278557,
-   "qty_open": 2.3820768335278557,
-   "risk_usd": 10.56,
-   "notional": 1047.9,
-   "entry_ts": 1797549686,
-   "checked": 1797550280,
-   "reason": "„BNB Chain Sets Dec. 21 for Post-Quantum Signature Test“; sentiment BNB +0,03 (2 zpráv za 24 h); trend: cena 439,91 $ nad 50h průměrem 436,38 $; RSI 14: 47",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -4.93,
-   "last_price": 438.15,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "The Defiant",
-   "news_title": "BNB Chain Sets Dec. 21 for Post-Quantum Signature Test",
-   "fees": 0.52395,
-   "slippage": 0.20958,
-   "funding": 0.0,
-   "funding_ts": 1797549686,
-   "trailing": false,
-   "atr": 2.547024303078626,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -2.1 ATR – nelongovat altcoin"
     }
    },
    "base_risk_usd": 10.56
@@ -4349,6 +4297,64 @@
    "gross_pnl": 14.12,
    "pnl": 11.66,
    "r": 0.55
+  },
+  {
+   "id": 75,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 439.91,
+   "sl": 436.0894635453821,
+   "sl_initial": 436.0894635453821,
+   "tp1": 445.6408046819269,
+   "tp2": 447.5510729092359,
+   "tp": 447.5510729092359,
+   "qty": 2.3820768335278557,
+   "qty_open": 0.0,
+   "risk_usd": 10.56,
+   "notional": 1047.9,
+   "entry_ts": 1797549686,
+   "checked": 1797550280,
+   "reason": "„BNB Chain Sets Dec. 21 for Post-Quantum Signature Test“; sentiment BNB +0,03 (2 zpráv za 24 h); trend: cena 439,91 $ nad 50h průměrem 436,38 $; RSI 14: 47",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 438.15,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "The Defiant",
+   "news_title": "BNB Chain Sets Dec. 21 for Post-Quantum Signature Test",
+   "fees": 1.043349,
+   "slippage": 0.41734,
+   "funding": 0.0,
+   "funding_ts": 1797549686,
+   "trailing": false,
+   "atr": 2.547024303078626,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.1 ATR – nelongovat altcoin"
+    }
+   },
+   "base_risk_usd": 10.56,
+   "exit": 436.0894635453821,
+   "exit_ts": 1797550560,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.1,
+   "pnl": -10.56,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -5871,6 +5877,10 @@
   [
    1797547185,
    2107.93
+  ],
+  [
+   1797550786,
+   2095.14
   ]
  ],
  "next_id": 76,

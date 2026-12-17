@@ -26854,14 +26854,18 @@
     "notional_after": 702.85
    },
    "id": "269",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     4547
    ],
    "checked_ts": 1797549686,
    "text": "🎯 <b>Nový návrh: SOL LONG 📈</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>57,29 $</b>\nStop-loss: <b>56,61 $</b> (1,5 × ATR)\nCíl 1: <b>58,31 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>58,65 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 43/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 25,44469 SOL ≈ 1 457,73 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1aZUN0MDRGaFgyRDZPVElYSWpMazJIZ0VCUmRqOUw1cHo0Vld5aFVESGxKZl9oNmNmemU4MkFmYmVtaFhTbV8zeDZWcmw3dU4zYlVjbE5xR2IyMFJKcjllclRjcjVJRG9kSVhZeFdVOWZnUGpnMUtBRQ?oc=5\">Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News</a> (Google News: crypto regulation, +0,96, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9qeDZpQkZEd2VjSmFsTGVkTW43V3BNMkRaY1EtMDdDMlE1VUtjekpVNnRZX00xdS1qUWI3LUlONTRqR25iTUNwZlQ3Rl8wTVFkYUxOV3NLbkp0WUYwdW9VTWZ1TWg2MkM4V3lsQzdvb3J2WmVfcTUtVw?oc=5\">Solana price falls 8.5% in a week, but can a 15-day breakout fuel a rally? - Crypto News</a> (Google News: solana, +0,87)\n• sentiment SOL +0,32 (22 zpráv za 24 h)\n• trend: cena 57,29 $ nad 50h průměrem 56,34 $ (+1,68 %)\n• RSI 14: 50\n• ATR 14 h: 0,4526 $ (0,79 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 56,61 $ nebo se hodinová svíčka uzavře pod 50h průměrem 56,34 $.\n⏳ Platí do 01:39 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 24×, úspěšnost 38 %, průměr −0,30R\n🥈 Druhý nejlepší: ETH long se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797549686
+   "updated_ts": 1797549686,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797550786,
+   "tracked": true,
+   "trade_id": 262
   },
   "270": {
    "coin": "ADA",
@@ -26966,14 +26970,18 @@
     "notional_after": 2700.18
    },
    "id": "270",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     4554
    ],
    "checked_ts": 1797550280,
    "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>0,1289 $</b>\nStop-loss: <b>0,1274 $</b> (1,5 × ATR)\nCíl 1: <b>0,1311 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1319 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 43/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 11 466,34198 ADA ≈ 1 477,63 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9BUlJQVTFYVzZGeXVXc0s2N25pX0hHazJGN21LTzVsTmtWU0RMdTltZVN1ZVh0QmRaM0VPblJQZlZjU1dnVUpwNTJLaldSV3ZVeWNQN3JJTXRZT1M0Ry1GYWhabEtpaUxmdUFjdDlaVXBVVDg?oc=5\">Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io</a> (Google News: cardano, +0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEc2eHJUMUctaFJXblhOcmctUEpiR3RENW9KQXZYVVY3MUpqSjBKQTlvVmpkdndkQUtMbnVDMWlLNkdSWE9fWDFqczZ5S0RyLV9uaFBkbnRZSUcyU3UxUmdTRXF1WGhadkVIbWpmT19lQ1ppSk5NQktTdU05eHFEYjlqZGNLZVpRWF9uc1prek56MVZ4Q2hkdDhpTEtFZVlTY0NmdHVwOE83UDBaakM0?oc=5\">Cardano Price Prediction: ADA Eyes 10% Rally as Futures Selling Cools and Buyers Return - Coin Edition</a> (Google News: cardano, +0,78)\n• sentiment ADA +0,30 (16 zpráv za 24 h)\n• trend: cena 0,1289 $ nad 50h průměrem 0,1259 $ (+2,36 %)\n• RSI 14: 53\n• ATR 14 h: 0,0010 $ (0,78 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1274 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1259 $.\n⏳ Platí do 02:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 24×, úspěšnost 38 %, průměr −0,30R\n🥈 Druhý nejlepší: BNB long se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797550280
+   "updated_ts": 1797550280,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797550786,
+   "tracked": true,
+   "trade_id": 263
   },
   "271": {
    "coin": "BTC",
@@ -27190,14 +27198,18 @@
     "notional_after": 2617.97
    },
    "id": "272",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     4550
    ],
    "checked_ts": 1797550280,
    "text": "🎯 <b>Nový návrh: ETH LONG 📈</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>1 474 $</b>\nStop-loss: <b>1 456 $</b> (1,5 × ATR)\nCíl 1: <b>1 501 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 510 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 43/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 0,96620 ETH ≈ 1 424,51 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZEMyaHQ4NVlZNUlIWWdzMWZqN3dzUXhDeXEzMG5MSW1GelUyQ3dHODNLSWlqbG9zenNUVjZiaXRGcWZldE9VY1YtU1h1TjJVZWlLNHNBWmo0T3JVTE0yYVVXbHZvcnVsMXowal8teHJ6dDdGNFB3ZzFaY0xOYzQ5VVQ2cW53eHNLYjN4UlY1ZUFSSm1TLU9iMkR5dHl2RWUxNV9KeG8zaEEtSWItcndqc2NlcVF4TUxQSUxxUlo2NUxxV2pmWUhKdjhROThzeEJ0Nng2alZZNlY5VllLUzdYMHVrX2tZYWlweVowbjVzbEMyRDU4?oc=5\">Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motle</a> (Google News: bitcoin, +0,96)\n📰 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOeFNHRk5uVGJjeG42b3VHanM3Yjh3ZXBlaUJ5aEY0bnBSTmZoNUEwMGtBVkZ4bmw1WlZ4Z1o1QUJobjZ5UUJDOGpZenhFcjBpdGhvTlAyYzFhYjZvd01MbTZxdDlZQmtKWGpReC1VVkZTc2wtaXkwWld2b0JkZlNMT1ZXbURPdW5YWHFjeVA0THV6OXNFZzFXWFRYaw?oc=5\">Ethereum Climbs 10.08% In Bullish Trade By Investing.com - Investing.com Canada</a> (Google News: ethereum, +0,90, 4× zdroje)\n• sentiment ETH +0,14 (55 zpráv za 24 h)\n• trend: cena 1 474 $ nad 50h průměrem 1 426 $ (+3,41 %)\n• RSI 14: 58\n• ATR 14 h: 11,95 $ (0,81 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 1 456 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 426 $.\n⏳ Platí do 01:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 24×, úspěšnost 38 %, průměr −0,30R\n🥈 Druhý nejlepší: BNB long se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797550280
+   "updated_ts": 1797550280,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797550786,
+   "tracked": true,
+   "trade_id": 264
   }
  }
 }
