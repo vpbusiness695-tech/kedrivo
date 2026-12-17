@@ -1,39 +1,5 @@
 {
  "articles": {
-  "9e40b8a1995da2f4": {
-   "title": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Anoth - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdXN1dWlicDZGSEJIVG5kRkpOZ1FPSDh4Y09VaGd4VzVrTGdaZF9lZVlwVEhZaUU2ZFJnakNSNGZrMGlseHM1ZUZtZmt1TmZrTm95NDhBNVNLSjFwNFlkWjBaWUlUVlpYTHFtN3BWeDZ6dXMyNWtSWVBEYmswQ1F3SUIzYUthZFUtMnBPTFVEcThMMmtTNG5uOEFyU29ET3VncHQtQWs5LVRlcG5Zb01CN3lZR3pCcHM?oc=5",
-   "summary": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Anoth Benzinga",
-   "published": 1797302451,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797303067,
-   "id": "9e40b8a1995da2f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f935ee1d12111c06": {
-   "title": "Gold muted as rate-hike bets weigh; US inflation report in focus - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmZweUtrWFlBUDU4UzExQjZqcWNNbFFlVGtOZTczU24tTFJuN3EtTkpjNU5yQTcyTTRXTWhQTGt0Nk1NM29TUmtjbE5RWlJBUGx4ZnZOMzQxdHdIUDVqWlZXQl85aWVQc0UxM1pVR2NKSW5JT2R6bFZwa0Vwd2RkazJfV1FSU29LYVdoaHBUemJmbVU1eUhWV2lnREpYYl9SazlleFVrT0dhTDZrMl9MU0V0UGN4MXhQb3JydnRDRjdXQdIBxwFBVV95cUxPQnNKaGRtX1JLemlvSmRHZTFzRGg0cEtWdHdfaUU5S3lIbFU3WnlxVzBzZk50c0tWYVdoZGpTSXFWd0x3WkZ3V2Q1QzhRZ3MxaFZES0U4RmYtT1RJSHEzUWhuVEEyUnBTX3Q3TlQtcm5wMDF6YjRxbHp4dWo0djIyVmhqS05UalBTcDQxdjVwYWJUTFJkY01UWWhMUm1wYXROc1p1Y1NUWW1iRS1BZnFQS0FLZ2hzWl9pUV9JcDNReU90YUlNWTU0?oc=5",
-   "summary": "Gold muted as rate-hike bets weigh; US inflation report in focus bfsi.economictimes.indiatimes.com",
-   "published": 1797302699,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797303067,
-   "id": "f935ee1d12111c06",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "18e81513a1ca846a": {
    "title": "Re Plans to Restore Instant reUSD Exits Instead of Queue",
    "link": "https://thedefiant.io/news/defi/re-plans-to-restore-instant-reusd-exits-instead-of-queue",
@@ -90,40 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 33
-  },
-  "0c6addc99dcc008e": {
-   "title": "New York City Council Holds Hearing on Prediction Markets, Critics Call Them Gambling, Not Finance - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1abi0zT0V0QkpvYWNMbnREV0FyRTFUd3Nyc3h5WXhmRjFyY3JoUEFyS2J6dUdudDdaTDhlZzg4WUNsRE9famxPS0VzX085SVhtNDlocQ?oc=5",
-   "summary": "New York City Council Holds Hearing on Prediction Markets, Critics Call Them Gambling, Not Finance bloomingbit",
-   "published": 1797302917,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797304260,
-   "id": "0c6addc99dcc008e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4bcb557e04cc5fe5": {
-   "title": "Circle Applies for Brazil Crypto-Services License as USDC Expands - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkY1ZpLUlSYjRnSjl5cmhOQ2JTMFViUWQxdHhYcUZ1WFNVY3JEbzE2UGxQdkFYcW1JMkFUY0l5MWhkSnp2YU5OUm4tM1ZsRTg3S1FrQ1ZGU1BONEk?oc=5",
-   "summary": "Circle Applies for Brazil Crypto-Services License as USDC Expands www.tokenpost.com",
-   "published": 1797302940,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797304260,
-   "id": "4bcb557e04cc5fe5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d501d0777809ef66": {
    "title": "Bitcoin home miners could bypass mining pools with a new proposal",
@@ -378,23 +310,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "906daa1bfd0d5f63": {
-   "title": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Another $5.3 Million Worth of Shares - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSkRFeHZvekdGbnM4WGtlUjUyc0NkZnplYm9DQ3BtZ2RXVGFFc2VEcWtaTU1JRkIwWlUzQzROb0hHa0hTMERMTzAyZFJSOUNZTkZQbWprV2RWbTR1c1pwdF81SmkxWkFRN3dBTGxCNlItWk1EcVh5MkE1Z29MM0RNM0tFc2hWY05iNEJHc1J0TjBUa2JPcEVZYTc3QlhtOVdSVEE3eXI0Rkpab0x5ZllYTC1rdXFJcjRFaWxFSEVkYU1iZzdJMVNGNEtodDlCcDl4d1M5bXZFN28zeU9fcUFlNDlIcDJqRUczc3NyNnQzNU5GNC1MWm5UR3k3YzRTaEdWMEJ0VGR3dFd4VkF0akZLVF9paHFJc2hBYzhR?oc=5",
-   "summary": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Another $5.3 Million Worth of Shares TradingView",
-   "published": 1797302400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797307289,
-   "id": "906daa1bfd0d5f63",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ba9434f070b2b715": {
    "title": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company - Yahoo Finance",
@@ -661,23 +576,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 9
-  },
-  "0460063fd231f7b5": {
-   "title": "Upbit to List Three Altcoins - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MG90WE1uS2ZVaXIxYjJpQWc2NTVxX2ZNSmdZdzVfVnktSmt4Um9JTlAyYVdOTk9VWGhBbTdJTlJIS3pxWUNVUnhXVE1vck1FcUlpZDlab0IxclRUYWFsT0RQOVdNeXNWeEdxRTlqQUVLYlFSckE?oc=5",
-   "summary": "Upbit to List Three Altcoins Koin Bülteni",
-   "published": 1797302789,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797309079,
-   "id": "0460063fd231f7b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a211d3089c908529": {
    "title": "META_TITLE_QUOTE - Yahoo Finance",
@@ -1586,26 +1484,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "f35064961ff6e78d": {
-   "title": "European Construction Industry Under Pressure as Cement Prices Rise 66% and Orders Decline - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3ZxRXdIclRkU3FqdHVac05EY1A1aVJpNnpjdVJrM3AySGJwN0o0Vmt0RlF3R0phTmQzRXNjSGJyXzZQQXNHdWljQ3ItN2lZUExpZS1ETVdDcm5Nc1h0bllCR21waWdxWWR5bDdsTTVzWWFiMk9lZUtndEl0QXhRYUctZ2hqVldRMEg1UDVsdDRncXJO?oc=5",
-   "summary": "European Construction Industry Under Pressure as Cement Prices Rise 66% and Orders Decline Kriptofoni",
-   "published": 1797302400,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797313861,
-   "id": "f35064961ff6e78d",
-   "score": -0.075,
-   "words": [
-    "decline",
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7d73c662d8178bd3": {
    "title": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23",
@@ -5384,23 +5262,6 @@
    "kind": "makro",
    "first_seen": 1797326454,
    "id": "6196082428dc3304",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48c50374f2939cd5": {
-   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1dNdEdQbGJEWC1Vc2FvZi1YYzhJRE1MU19QZEU3RkdvZERCZndodnpRVWlERy1GeWVYQ2ctaEFWdHZIRHNJZXFFR2duVEhyTElTekpTR0dELVlONmRpV0NjUUdkand5UjJabjh3MTk3NWppREk0d0xsV3JTTVNheWczSEpXVGRYcW4wUFRGaEY0VlFvX2lrZ0hoQTlMY1ljNkdBUUM2UXBmbk9HNklZ?oc=5",
-   "summary": "Dollar at one-year high; pressure ahead from central bank rate moves Kitco",
-   "published": 1797302800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797326454,
-   "id": "48c50374f2939cd5",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -33568,7 +33429,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "79e536396597808b": {
    "title": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough - Yahoo Finance",
@@ -37920,7 +37781,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e3f8112bded8d87e": {
    "title": "Dogecoin traded near $0.044 on Dec. 16 as beari... - Pluang",
@@ -39304,7 +39165,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "809190a96fc45455": {
    "title": "OTHERS SAY: The Fed does its job - Northwest Arkansas Democrat-Gazette",
@@ -39358,7 +39219,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "da07a642c1c27299": {
    "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
@@ -44303,7 +44164,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "7c5db2f4419fe484": {
    "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides - The Business Times",
@@ -44323,7 +44184,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f15937dbc2ed09fe": {
    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
@@ -47259,7 +47120,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "662be4a10c7af3f5": {
    "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell - 24/7 Wall St.",
@@ -53615,7 +53476,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "831794bc0ca02564": {
    "title": "'The damage is arriving fast': Moody's Mark Zandi warns a Fed rate-hike campaign next year will hit a housing market already in trouble - AOL.com",
@@ -60135,7 +59996,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6cf31f2decdc4ce2": {
    "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - FOREX.com",
@@ -61003,7 +60864,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8302db3379ae85c2": {
    "title": "Amid the recent Fed rate hike, this is the No. 1 CD of December 2026 - MarketWatch",
@@ -61631,7 +61492,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "29913bb3083d8967": {
    "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn - News 5 Cleveland WEWS",
@@ -65686,7 +65547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "186418737c012911": {
    "title": "Prediction: What Could 25,000 Stellar Be Worth by 2028? - 24/7 Wall St.",
@@ -66214,7 +66075,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "98beece7f76269ef": {
    "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? - The Globe and Mail",
@@ -66233,7 +66094,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7d55ccb873e3fffd": {
    "title": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027. - The Globe and Mail",
@@ -66604,6 +66465,121 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "d8b6f6572d89e174": {
+   "title": "XRP (XRP) Won't 'Retire Your Bloodline' Without DEFI, Flare Co-Founder Says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaUzRxa0ptWHBndkZsWDJNRWxZbjVQZi1VSnpZYW8wXzVDSjJGR0hVYW5LbnBmYjRCNDV3bktGTzJtM0N3WHlWU0hJcTRoRWRyU1J0SkxXX3FPQQ?oc=5",
+   "summary": "XRP (XRP) Won't 'Retire Your Bloodline' Without DEFI, Flare Co-Founder Says Cryptonews.net",
+   "published": 1797472965,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797475857,
+   "id": "d8b6f6572d89e174",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c65c0b02a1405d0d": {
+   "title": "Can You Use Cardano or Stellar Without Owning ADA or XLM? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlNLQ3pPM2IzYjhtNDF4c1h6cUdtMmx4QmJiR1l3TXZVQjE4RW9FT3FSajU5SXBkekY1Z29xZUxmY3dnZGVaclNNaTRFR25vQjU0Mk1jLWYtS3U2NVk0YTV1WFNSdGlOZFFWVGRHbXFRQ1Bvd1VFdkZyS3A5Z2haREJvX2RYUzY0YzA2MENDTGhCRXgzQ05UbmNpTE5SUU01MkxCV29DRXBJZ2JGSmt2NHVvR19aZw?oc=5",
+   "summary": "Can You Use Cardano or Stellar Without Owning ADA or XLM? 24/7 Wall St.",
+   "published": 1797475020,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797475857,
+   "id": "c65c0b02a1405d0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb1e19b625044924": {
+   "title": "CoinShares Litecoin ETP (LITE.SW) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UWFlHa21PNXJKcU91VFVFRGNwRlBHZ1FKcldOMFUzVlpfZDFVVG83dENYbnlXOTBuMFl6T1NNUEpVeVVHa21iVVJMMUg1NEZFVUJ2TmRiQTluZHdIS3I2cUpaLWZkQQ?oc=5",
+   "summary": "CoinShares Litecoin ETP (LITE.SW) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1797457457,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797475857,
+   "id": "bb1e19b625044924",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "63ab3a87a4b06794": {
+   "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGpjQ25IQUdsNkNMLU83YVhhMjZfZEthRlJsMmZwTWRQNV9IYW01Ql9lcHI2MDFOV2d3c0FZOUpNWERJQkhnZmtVYXc3bWI2XzFtTzViR0hkLWhDYkhNWE5UVG5nbE1kWjRtYkRjczhYVDBnTGxkdHRiSXIzRzhOVlh3c1Q4OG5YdVl5ZmpqN0g1cFNO?oc=5",
+   "summary": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026? Yahoo Finance",
+   "published": 1797473400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797475857,
+   "id": "63ab3a87a4b06794",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "07a1e80e12476e0e": {
+   "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0pkaGJxWVhrS0FsaWxxWUNSdGZ4ZjQ0NkF1c19pSS1vNjNYOEpLNGtZd0JYS09CQWc1R0VWS1ozRlhzcFlfYTdtSUZlcHI0OG80UkNEajdmdk1HdURwelpMMTRXM1VXZWNpdWtocndVZ3JOZXk3Q3I5WklHR2FyTkFaRnBtRTZMYkxfVkhXRUdTRm02RW56NHZyakhTX2Nq?oc=5",
+   "summary": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’ Yahoo Finance",
+   "published": 1797453652,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797475857,
+   "id": "07a1e80e12476e0e",
+   "score": -0.291,
+   "words": [
+    "up",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1ea0c7f6ee42a403": {
+   "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx?oc=5",
+   "summary": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced Reuters",
+   "published": 1797432552,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797475857,
+   "id": "1ea0c7f6ee42a403",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
