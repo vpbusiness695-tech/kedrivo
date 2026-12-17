@@ -70,8 +70,10 @@
    "direction": "long",
    "since": 1797505861,
    "until": 1797513061,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797508800,
+   "confirm_price": 40.94
   },
   "ETH-long": {
    "coin": "ETH",
