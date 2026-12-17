@@ -79,7 +79,12 @@
    "since": 1797547870,
    "until": 1797555070,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     87
+    ]
+   ]
   },
   "LINK-long": {
    "coin": "LINK",

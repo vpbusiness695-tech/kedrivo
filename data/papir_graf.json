@@ -16,15 +16,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797549686,
+   "checked": 1797550280,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.22,
-   "last_price": 41.63,
+   "unrealized": 0.56,
+   "last_price": 41.51,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 10.56,
    "notional": 1047.9,
    "entry_ts": 1797549686,
-   "checked": 1797549686,
+   "checked": 1797550280,
    "reason": "„BNB Chain Sets Dec. 21 for Post-Quantum Signature Test“; sentiment BNB +0,03 (2 zpráv za 24 h); trend: cena 439,91 $ nad 50h průměrem 436,38 $; RSI 14: 47",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.73,
-   "last_price": 439.91,
+   "unrealized": -4.93,
+   "last_price": 438.15,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -5870,14 +5870,14 @@
   ],
   [
    1797547185,
-   2113.79
+   2107.93
   ]
  ],
  "next_id": 76,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797549686,
-  2113.79
+  1797550280,
+  2107.93
  ]
 }

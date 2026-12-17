@@ -16,15 +16,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797549686,
+   "checked": 1797550280,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.22,
-   "last_price": 41.63,
+   "unrealized": 0.56,
+   "last_price": 41.51,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -55,63 +55,6 @@
    "orig": "papir_graf:73"
   },
   {
-   "id": 152,
-   "coin": "SOL",
-   "direction": "long",
-   "entry": 57.29,
-   "sl": 56.61116381716248,
-   "sl_initial": 56.61116381716248,
-   "tp1": 58.30825427425628,
-   "tp2": 58.647672365675035,
-   "tp": 58.647672365675035,
-   "qty": 26.757557429520073,
-   "qty_open": 26.757557429520073,
-   "risk_usd": 20.3,
-   "notional": 1532.94,
-   "entry_ts": 1797547185,
-   "checked": 1797549686,
-   "reason": "„Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News“; sentiment SOL +0,32 (22 zpráv za 24 h); trend: cena 57,29 $ nad 50h průměrem 56,34 $; RSI 14: 50",
-   "quality": 79,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -14.18,
-   "last_price": 56.8,
-   "sign": 1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: crypto regulation",
-   "news_title": "Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News",
-   "fees": 0.76647,
-   "slippage": 0.306588,
-   "funding": 0.0,
-   "funding_ts": 1797547185,
-   "trailing": true,
-   "atr": 0.45255745522501206,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 20.3,
-   "orig": "papir:85"
-  },
-  {
    "id": 153,
    "coin": "ADA",
    "direction": "long",
@@ -126,15 +69,15 @@
    "risk_usd": 10.15,
    "notional": 738.29,
    "entry_ts": 1797547185,
-   "checked": 1797549686,
+   "checked": 1797550280,
    "reason": "„Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io“; sentiment ADA +0,26 (15 zpráv za 24 h); trend: cena 0,1291 $ nad 50h průměrem 0,1259 $; RSI 14: 54",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.28,
-   "last_price": 0.1284,
+   "unrealized": -7.71,
+   "last_price": 0.1278,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -183,15 +126,15 @@
    "risk_usd": 10.56,
    "notional": 1047.9,
    "entry_ts": 1797549686,
-   "checked": 1797549686,
+   "checked": 1797550280,
    "reason": "„BNB Chain Sets Dec. 21 for Post-Quantum Signature Test“; sentiment BNB +0,03 (2 zpráv za 24 h); trend: cena 439,91 $ nad 50h průměrem 436,38 $; RSI 14: 47",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.73,
-   "last_price": 439.91,
+   "unrealized": -4.93,
+   "last_price": 438.15,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -220,6 +163,63 @@
    },
    "base_risk_usd": 10.56,
    "orig": "papir_graf:75"
+  },
+  {
+   "id": 155,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1451.7,
+   "sl": 1432.3128881228627,
+   "sl_initial": 1432.3128881228627,
+   "tp1": 1480.7806678157062,
+   "tp2": 1490.4742237542748,
+   "tp": 1490.4742237542748,
+   "qty": 0.9387356000696297,
+   "qty_open": 0.9387356000696297,
+   "risk_usd": 20.09,
+   "notional": 1362.76,
+   "entry_ts": 1797550280,
+   "checked": 1797550280,
+   "reason": "„Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SE“; sentiment ETH +0,16 (55 zpráv za 24 h); trend: cena 1 452 $ nad 50h průměrem 1 428 $; RSI 14: 44",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.95,
+   "last_price": 1451.7,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
+   "fees": 0.681381,
+   "slippage": 0.272552,
+   "funding": 0.0,
+   "funding_ts": 1797550280,
+   "trailing": true,
+   "atr": 12.924741251424946,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.09,
+   "orig": "papir:87"
   }
  ],
  "closed": [
@@ -9518,6 +9518,69 @@
    "gross_pnl": -9.04,
    "pnl": -10.55,
    "r": -1.0
+  },
+  {
+   "id": 152,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 57.29,
+   "sl": 56.61116381716248,
+   "sl_initial": 56.61116381716248,
+   "tp1": 58.30825427425628,
+   "tp2": 58.647672365675035,
+   "tp": 58.647672365675035,
+   "qty": 26.757557429520073,
+   "qty_open": 0.0,
+   "risk_usd": 20.3,
+   "notional": 1532.94,
+   "entry_ts": 1797547185,
+   "checked": 1797549686,
+   "reason": "„Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News“; sentiment SOL +0,32 (22 zpráv za 24 h); trend: cena 57,29 $ nad 50h průměrem 56,34 $; RSI 14: 50",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 56.8,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: crypto regulation",
+   "news_title": "Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News",
+   "fees": 1.523858,
+   "slippage": 0.609543,
+   "funding": 0.0,
+   "funding_ts": 1797547185,
+   "trailing": true,
+   "atr": 0.45255745522501206,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.3,
+   "orig": "papir:85",
+   "exit": 56.61116381716248,
+   "exit_ts": 1797550140,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.16,
+   "pnl": -20.29,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -11031,14 +11094,14 @@
   ],
   [
    1797547185,
-   2096.93
+   2080.58
   ]
  ],
- "next_id": 155,
+ "next_id": 156,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797549686,
-  2096.93
+  1797550280,
+  2080.58
  ]
 }

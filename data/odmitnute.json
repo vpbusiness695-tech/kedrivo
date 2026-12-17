@@ -1,65 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 261,
-   "coin": "BTC",
-   "direction": "long",
-   "entry": 45696,
-   "sl": 45140.767125781014,
-   "sl_initial": 45140.767125781014,
-   "tp1": 46528.84931132848,
-   "tp2": 46806.46574843797,
-   "tp": 46806.46574843797,
-   "qty": 0.01559544238848246,
-   "qty_open": 0.01559544238848246,
-   "risk_usd": 9.65,
-   "notional": 712.65,
-   "entry_ts": 1797547185,
-   "checked": 1797547185,
-   "reason": "„Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%“; sentiment BTC +0,04 (132 zpráv za 24 h); trend: cena 45 642 $ nad 50h průměrem 45 255 $; RSI 14: 49",
-   "quality": 63,
-   "trend_ok": true,
-   "suggestion_id": "271",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -0.5,
-   "last_price": 45696,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Bitcoin Magazine",
-   "news_title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
-   "fees": 0.356325,
-   "slippage": 0.14253,
-   "funding": 0.0,
-   "funding_ts": 1797547185,
-   "trailing": false,
-   "atr": 370.15524947932414,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "skóre kleslo na 52"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -16616,6 +16557,70 @@
    "gross_pnl": -17.07,
    "pnl": -19.27,
    "r": -1.0
+  },
+  {
+   "id": 261,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 45696,
+   "sl": 45140.767125781014,
+   "sl_initial": 45140.767125781014,
+   "tp1": 46528.84931132848,
+   "tp2": 46806.46574843797,
+   "tp": 46806.46574843797,
+   "qty": 0.01559544238848246,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 712.65,
+   "entry_ts": 1797547185,
+   "checked": 1797547185,
+   "reason": "„Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%“; sentiment BTC +0,04 (132 zpráv za 24 h); trend: cena 45 642 $ nad 50h průměrem 45 255 $; RSI 14: 49",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": "271",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 45696,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Bitcoin Magazine",
+   "news_title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+   "fees": 0.70832,
+   "slippage": 0.283328,
+   "funding": 0.0,
+   "funding_ts": 1797547185,
+   "trailing": false,
+   "atr": 370.15524947932414,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "skóre kleslo na 52",
+   "exit": 45140.767125781014,
+   "exit_ts": 1797550260,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.66,
+   "pnl": -9.65,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -18153,14 +18158,14 @@
   ],
   [
    1797547185,
-   1319.18
+   1309.53
   ]
  ],
  "next_id": 262,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797549686,
-  1319.18
+  1797550280,
+  1309.53
  ]
 }
