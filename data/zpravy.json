@@ -1,85 +1,5 @@
 {
  "articles": {
-  "88a2dc9d71d13801": {
-   "title": "US Sanctions Laos Mobile in Myanmar Crypto Scam Case",
-   "link": "https://thedefiant.io/news/regulation/us-sanctions-laos-mobile-in-myanmar-crypto-scam-case",
-   "summary": "Prosecutors accuse Wu Huagang of helping keep the Tai Chang compound online through cross-border cables and services that masked users’ location.",
-   "published": 1797364189,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797364268,
-   "id": "88a2dc9d71d13801",
-   "score": -0.862,
-   "words": [
-    "sanctions",
-    "scam"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "27a53f3b7b479884": {
-   "title": "Gould Says USD1 Had Enough Reserves During Depeg",
-   "link": "https://thedefiant.io/converge/regulation/gould-says-usd1-had-enough-reserves-during-depeg",
-   "summary": "BitGo’s direct redemptions are limited to its accountholders. World Liberty’s proposed trust bank would take over USD1 issuance if it receives final approval and opens.",
-   "published": 1797363668,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797364268,
-   "id": "27a53f3b7b479884",
-   "score": -0.691,
-   "words": [
-    "approval",
-    "depeg"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "bd1a9b2e5f39c411": {
-   "title": "Opinion | The bitcoin e-Fort Knox never made sense - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5",
-   "summary": "Opinion | The bitcoin e-Fort Knox never made sense The Washington Post",
-   "published": 1797364119,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797364268,
-   "id": "bd1a9b2e5f39c411",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "300e7b3ee42fddba": {
-   "title": "Avalanche (AVAX) Expands Institutional Reach as $1 Billion Fund Platform Superstate Integrates the Network - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc3FxWV9GOUxtMUpRRmVUWTNPQV83aWZ1QkUwMUktVm5HZTNHZV9aNXhpSUt0WXBKS19TZEhweFFKLW1XTGFuRk5fQ1I0NUVKOXRYOTQtSU95SS1yNU9hdE96N2l6UndSUjZFb0RNNnRTcVdUdlhoQlBkVm1yalViM2ZZUDBmRVZV?oc=5",
-   "summary": "Avalanche (AVAX) Expands Institutional Reach as $1 Billion Fund Platform Superstate Integrates the Network Kriptofoni",
-   "published": 1797363723,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797364891,
-   "id": "300e7b3ee42fddba",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38a21749c674cccd": {
    "title": "Hong Kong puts wholesale e-HKD to work as HKEX edges toward round-the-clock derivatives trading - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MTEt4Y0xYREdjZnNYeTBEZHZyZE5pZGx6RzFXNUptOW51eTdiNWgzd2ZVTW0wNDVLU29Ick5XbVAxODZfZ0hWLXBBN3hpZzNuYnFVcy1sQms2dVJJUUFHSkhORVQ4T1Z4aTAxLXhPbUdRQU45cXVSUQ?oc=5",
@@ -7897,25 +7817,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "476ead53e3dbf591": {
-   "title": "1 SHITCOIN to SOL - Shitcoin to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vUDdub1lUalJvZWVVcU9LRzB1aE85NnY5THJtM2lRMnBXWmFUbmpMRmVtWjd4V2JkOUNlUDl2WUNRQTBaRy14VTJVbTVDbWFYNXk5MlhoWUVsQzlTNldmQW05V0JxNlVBazc0Y21TeVpFR3VWY2c?oc=5",
-   "summary": "1 SHITCOIN to SOL - Shitcoin to Solana Live Exchange Rate Bleap",
-   "published": 1797363992,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797393689,
-   "id": "476ead53e3dbf591",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "e8f29d68fe8d3f8c": {
    "title": "XRP Treasury Company Evernorth Now Holds More Than 500 Million XRP - CryptoRank",
@@ -43948,7 +43849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "62350005542f80ff": {
    "title": "1 LOOKSMAX to BNB - looksmax.org to Binance Coin Live Exchange Rate - Bleap",
@@ -46288,7 +46189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d3728d5866f296ce": {
    "title": "1 QAURA to BNB - Quantum Laura to Binance Coin Live Exchange Rate - Bleap",
@@ -46618,7 +46519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1fcf66127b3f1ba8": {
    "title": "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period - 24/7 Wall St.",
@@ -57373,7 +57274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "81c974bbc4cf910c": {
    "title": "1 XRP to GLYPH - Ripple to Glyph Live Exchange Rate - Bleap",
@@ -58007,7 +57908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2061b7d02432c40c": {
    "title": "1 WOJAK to SOL - wojak to Solana Live Exchange Rate - Bleap",
@@ -59782,7 +59683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c7ff821e1fbaad19": {
    "title": "What Happened to Every Major XRP Price Prediction for 2026? - Coinpaper",
@@ -60189,7 +60090,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "113b3cb3eb225eed": {
    "title": "Kraken Parent Payward Enters Tokenized Private Shares Market, Three Firms Seek More Than $1 Billion via xPO - bloomingbit",
@@ -62715,7 +62616,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8a090248bac877b1": {
    "title": "AWS Details Chainlink Design for Verifying Tokenized Asset Issuance - The Crypto Times",
@@ -66784,7 +66685,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "44b1d9483f22547c": {
    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla - The Block",
@@ -67859,7 +67760,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "745e46618eb7f9c3": {
    "title": "Ethereum Foundation Report: Stablecoin Freezes Underscore User-Control Gap - BigGo Finance",
@@ -67958,7 +67859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "4dcf120e3920bd56": {
    "title": "Can XRP Really Make Holders Rich Enough to Quit Their Jobs? Ripple's David Schwartz Reacts - 24/7 Wall St.",
@@ -68235,7 +68136,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9e5b91848e556efc": {
    "title": "Why Nvidia Stock Just Popped - The Globe and Mail",
@@ -68555,7 +68456,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "22a1eae3c67aa790": {
    "title": "S&P Rates Ethereum Lowest-Risk Blockchain; Solana, Arbitrum Score 2 - bloomingbit",
@@ -68849,7 +68750,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0214917d99e3fbeb": {
    "title": "Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today - Benzinga",
@@ -69076,6 +68977,233 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "6225fc32fa0c684f": {
+   "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+   "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+   "summary": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+   "published": 1797536520,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797537066,
+   "id": "6225fc32fa0c684f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e15e60bb1a74734": {
+   "title": "Is This Bitcoin’s Worst December Ever? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFZfRXVJQ0tOWXcyS3R5MnpuTTJ4WDZWeGZuV3hhekpiUkJ2Q3hvRl9JdkxyMkZvY1Jnd3NjNFJDd1puX1lLOWM5SU9LdHVKTXB6YVc3RU55QmtVSG5xaTJDZWVRemlfc0hNSmRkR3loMkNQbzA3RXk5R0dhTGdDQ2FLemJzUWkwcHNSU0FaQURMNFMyVVZ6dFljTQ?oc=5",
+   "summary": "Is This Bitcoin’s Worst December Ever? 24/7 Wall St.",
+   "published": 1797536640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "7e15e60bb1a74734",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ca13cbc8308b427": {
+   "title": "Ethereum Crowd Optimism is SURGING to Highest Level Since July - Sanbase",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUjROT1BzSkgwMUNpdU45M3c0Y2JJRzVsZUpTVWpJazZKVjM3clNzMnM1Vkk1RWVjMkdSYVl1QVkyYWU5bnFYWHByRHlHTlhXYk5NVWNjNzJBcS1nb0N2eGd5M1BrOHVrV256OEtGVWVaRllFVExxUWsxek5Nc3FjTWx5cHVqTFhGMzhJQlBYVzJST1FhN3Y3MUgyUGMycGlEdzNtYmV6a1Nfdjha?oc=5",
+   "summary": "Ethereum Crowd Optimism is SURGING to Highest Level Since July Sanbase",
+   "published": 1797536624,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "1ca13cbc8308b427",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "055d65a90a87b551": {
+   "title": "Solana’s worst year yet? SOL faces historic losses despite growing institutional interest - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzE1MUVQdWxsUGRQR21ad0RPNlg5U1llOE9pWjlKamxLWHZXdFFtYXNldnBoNEtfSnMxWFNZcmpBcFB2T0hFcERkYmFrZ2dyZ2l2Nnd4V1pIdTNlMlhrYXBsZkRLcHVPenlfdjlRYU1JQlI3MEJwNUJNNS11ZTJ5SGhtWmR6cDNRQU9xdlpRN2QzZURFOFNoLWhvNlhHV0tWT052ajhyYlFaY3ZIVGlF?oc=5",
+   "summary": "Solana’s worst year yet? SOL faces historic losses despite growing institutional interest AMBCrypto",
+   "published": 1797526811,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "055d65a90a87b551",
+   "score": -0.149,
+   "words": [
+    "institutional",
+    "losses"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16920d7e47182b12": {
+   "title": "Solana-incubated Morfi Markets launches with $2.5M in funding - Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0RIOVIyQm9DVTY1SDZmelhDRi1kVS12YnF6WEZlZ1lEeE9oZlBGRm9PZ2kzbG1oU0d4cnVYQ2MwMENPVHdNVDJTOHcySUx5U210XzNkUnRNaW5MenVySGg2RGFScnFXVV9QMXJ2UUJMek5OT2QtNWdkb2R2LWZRREwwUDhkNUZQQnZQcXNoT0FFSEowdFlEdGZR?oc=5",
+   "summary": "Solana-incubated Morfi Markets launches with $2.5M in funding Dealroom",
+   "published": 1797536809,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "16920d7e47182b12",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "156ecbcb260405ea": {
+   "title": "1 SOL to TATSU - Solana to Tatsu Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9paDY4Q1ZvODZLUVc2UVZYMWR6bjJSUjhhRnZ4Q3J0NHExUWFBN3VvQWN4T09TanExMF80OTlWblh5UmFldnNvVzdJZk9jNWo1Y281Q290ZlRVSEJtcHJZaVI4ZGpXWVBrb044?oc=5",
+   "summary": "1 SOL to TATSU - Solana to Tatsu Live Exchange Rate Bleap",
+   "published": 1797524674,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "156ecbcb260405ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "3e647832652dfc45": {
+   "title": "1 SOL to BEENZ - Solana to Beenz Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43T3hqSHdFYmVJSXNqOFZjclgtb0Rxb0NTSkRUcms0SUxKYnduMkJ5N05KdVJYS042bmdlYmpsak05UEplT3o1VzFVZ2N3ZlBpN1FkS04zSVdUZ1c5WWIzcEdWSTdEOHVt?oc=5",
+   "summary": "1 SOL to BEENZ - Solana to Beenz Live Exchange Rate Bleap",
+   "published": 1797512728,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "3e647832652dfc45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "f6cb3303eadb682d": {
+   "title": "Base Forms Quantum-Resistant Working Group With 33 Members Including Aave, Uniswap - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NakVBVkRsc1VScGVEdTVvcVc1YVc3dG9ac3o5UUhKcnBFdk11MGRUcGpxQ3ExY1l5ZEVBMDczQmZ0QkxXN25rREo2UlVCNTNLcVdsMw?oc=5",
+   "summary": "Base Forms Quantum-Resistant Working Group With 33 Members Including Aave, Uniswap bloomingbit",
+   "published": 1797535514,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "f6cb3303eadb682d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd0a9365392b00f5": {
+   "title": "Grayscale: Algorand, Stellar Lead Quantum Readiness as Bitcoin Stays in Proposal Stage - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KY25xN3MtZElONEJsbUJ3MnA5ajB2eDVhbEYzb01PTXRySE9FQ1hxNE5UVFFSa3ZVay1jRlFaSUZJXzlCSERYTGY0ZC1qVm5abWQ4d05ROTdacUlRWWdQZWFxMlVnTk8xMnQwU0JteG9CX0UtVlE?oc=5",
+   "summary": "Grayscale: Algorand, Stellar Lead Quantum Readiness as Bitcoin Stays in Proposal Stage BigGo Finance",
+   "published": 1797535500,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "dd0a9365392b00f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cda632e9b05cbbff": {
+   "title": "1 BNB to QRL - Binance Coin to QRL Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IWUFNRDk5cWd1RmpQSkswX0MxVkUwcmxzbmo3OXhhMTUteXFfYlh0c1lTa0d4bmxJYnFVWnBxV1NVUkdYY1NSUEJNZkszb0dKYVV3SG9mLUY0TXhMWVNtQU0xLVNHQjBCLUR0NXBhMA?oc=5",
+   "summary": "1 BNB to QRL - Binance Coin to QRL Live Exchange Rate Bleap",
+   "published": 1797528275,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797537066,
+   "id": "cda632e9b05cbbff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "fd56f281e46ad9d9": {
+   "title": "Should You Buy Nvidia Stock Before Jan. 5? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EMXJVRXVSYkNweXRDbVBkcGp2NjBlZjZNbEhDelBYcVdJODRiR1YwZHBWTWI1Q2Jpc1p0bVRwT3RZdFBFZjVZWmxJUWQyV3Exc2t6eXhfOFVtaXdaeUFEWHNITnFra2phT203Y1FMZnU0V1U?oc=5",
+   "summary": "Should You Buy Nvidia Stock Before Jan. 5? Nasdaq",
+   "published": 1797536340,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797537066,
+   "id": "fd56f281e46ad9d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "93f309aa5e34090b": {
+   "title": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQalE5ZURKeTgycXN2NXNlemhsSjBsOFp3c1k5c3FXcjlUM0YxQ25KQjM3WFZMSU1XN0NCdnBnbFlIUWRtSzJsRFdXT2NMem0wdHlSQXJJZ2x0b29yaENQV2pTaUc5M2R3Mi14M0xVTGNzSjJiZE9Ea3NqaE5NVlZWWmF5aTVzQ2lVWFVkWHU2MWdVakN2R2hSYnVTdVZwRWMzbTVBeEREMEpJOWZZVVVzWWRvUkNvMGZvZUE?oc=5",
+   "summary": "Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors? Nasdaq",
+   "published": 1797535380,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797537066,
+   "id": "93f309aa5e34090b",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
