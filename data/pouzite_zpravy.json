@@ -303,6 +303,22 @@
    "direction": "short",
    "ts": 1797451858,
    "trade_id": 84
+  },
+  {
+   "key": "bullish wins regulatory approval for 4 2 billion equiniti acquisition",
+   "title": "Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News",
+   "coin": "SOL",
+   "direction": "long",
+   "ts": 1797547185,
+   "trade_id": 85
+  },
+  {
+   "key": "cardano price jumps 5 and beats bitcoin ada breakout",
+   "title": "Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io",
+   "coin": "ADA",
+   "direction": "long",
+   "ts": 1797547185,
+   "trade_id": 86
   }
  ],
  "moje": []

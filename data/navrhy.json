@@ -1,5 +1,5 @@
 {
- "next_id": 269,
+ "next_id": 272,
  "items": {
   "31": {
    "coin": "BTC",
@@ -27213,6 +27213,333 @@
    "closed_ts": 1797460859,
    "tracked": true,
    "trade_id": 260
+  },
+  "269": {
+   "coin": "SOL",
+   "direction": "long",
+   "quality": 79,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 18.8,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 19",
+   "entry": 57.29,
+   "sl": 56.61116381716248,
+   "tp1": 58.30825427425628,
+   "tp2": 58.647672365675035,
+   "tp": 58.647672365675035,
+   "sl_dist": 0.6788361828375181,
+   "qty": 25.444687237078725,
+   "notional": 1457.72613181224,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment SOL +0,32 (22 zpráv za 24 h)",
+    "trend: cena 57,29 $ nad 50h průměrem 56,34 $ (+1,68 %)",
+    "RSI 14: 50",
+    "ATR 14 h: 0,4526 $ (0,79 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
+   ],
+   "reason_short": "„Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News“; sentiment SOL +0,32 (22 zpráv za 24 h); trend: cena 57,29 $ nad 50h průměrem 56,34 $; RSI 14: 50",
+   "news": [
+    {
+     "title": "Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aZUN0MDRGaFgyRDZPVElYSWpMazJIZ0VCUmRqOUw1cHo0Vld5aFVESGxKZl9oNmNmemU4MkFmYmVtaFhTbV8zeDZWcmw3dU4zYlVjbE5xR2IyMFJKcjllclRjcjVJRG9kSVhZeFdVOWZnUGpnMUtBRQ?oc=5",
+     "source": "Google News: crypto regulation",
+     "score": 0.957,
+     "count": 2
+    },
+    {
+     "title": "Solana price falls 8.5% in a week, but can a 15-day breakout fuel a rally? - Crypto News",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qeDZpQkZEd2VjSmFsTGVkTW43V3BNMkRaY1EtMDdDMlE1VUtjekpVNnRZX00xdS1qUWI3LUlONTRqR25iTUNwZlQ3Rl8wTVFkYUxOV3NLbkp0WUYwdW9VTWZ1TWg2MkM4V3lsQzdvb3J2WmVfcTUtVw?oc=5",
+     "source": "Google News: solana",
+     "score": 0.874,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 56,61 $ nebo se hodinová svíčka uzavře pod 50h průměrem 56,34 $.",
+   "ts": 1797547185,
+   "valid_until": 1797554385,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 56.342022,
+   "rsi": 50.085104672106155,
+   "signal_type": "zpravy",
+   "atr": 0.45255745522501206,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 43,
+    "winrate": 39.5,
+    "winrate_low": 28.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 43/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: crypto regulation",
+   "news_title": "Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1457.73
+   },
+   "id": "269",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    4547
+   ],
+   "checked_ts": 1797547185,
+   "text": "🎯 <b>Nový návrh: SOL LONG 📈</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>57,29 $</b>\nStop-loss: <b>56,61 $</b> (1,5 × ATR)\nCíl 1: <b>58,31 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>58,65 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 43/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 25,44469 SOL ≈ 1 457,73 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1aZUN0MDRGaFgyRDZPVElYSWpMazJIZ0VCUmRqOUw1cHo0Vld5aFVESGxKZl9oNmNmemU4MkFmYmVtaFhTbV8zeDZWcmw3dU4zYlVjbE5xR2IyMFJKcjllclRjcjVJRG9kSVhZeFdVOWZnUGpnMUtBRQ?oc=5\">Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News</a> (Google News: crypto regulation, +0,96, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9qeDZpQkZEd2VjSmFsTGVkTW43V3BNMkRaY1EtMDdDMlE1VUtjekpVNnRZX00xdS1qUWI3LUlONTRqR25iTUNwZlQ3Rl8wTVFkYUxOV3NLbkp0WUYwdW9VTWZ1TWg2MkM4V3lsQzdvb3J2WmVfcTUtVw?oc=5\">Solana price falls 8.5% in a week, but can a 15-day breakout fuel a rally? - Crypto News</a> (Google News: solana, +0,87)\n• sentiment SOL +0,32 (22 zpráv za 24 h)\n• trend: cena 57,29 $ nad 50h průměrem 56,34 $ (+1,68 %)\n• RSI 14: 50\n• ATR 14 h: 0,4526 $ (0,79 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 56,61 $ nebo se hodinová svíčka uzavře pod 50h průměrem 56,34 $.\n⏳ Platí do 01:39 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 24×, úspěšnost 38 %, průměr −0,30R\n🥈 Druhý nejlepší: ETH long se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "270": {
+   "coin": "ADA",
+   "direction": "long",
+   "quality": 75,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 15.1,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 15",
+   "entry": 0.129057,
+   "sl": 0.12746250786378405,
+   "tp1": 0.13144873820432396,
+   "tp2": 0.13224598427243195,
+   "tp": 0.13224598427243195,
+   "sl_dist": 0.0015944921362159713,
+   "qty": 10879.87203676386,
+   "notional": 1404.1236454486334,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment ADA +0,26 (15 zpráv za 24 h)",
+    "trend: cena 0,1291 $ nad 50h průměrem 0,1259 $ (+2,50 %)",
+    "RSI 14: 54",
+    "ATR 14 h: 0,0011 $ (0,82 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
+   ],
+   "reason_short": "„Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io“; sentiment ADA +0,26 (15 zpráv za 24 h); trend: cena 0,1291 $ nad 50h průměrem 0,1259 $; RSI 14: 54",
+   "news": [
+    {
+     "title": "Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BUlJQVTFYVzZGeXVXc0s2N25pX0hHazJGN21LTzVsTmtWU0RMdTltZVN1ZVh0QmRaM0VPblJQZlZjU1dnVUpwNTJLaldSV3ZVeWNQN3JJTXRZT1M0Ry1GYWhabEtpaUxmdUFjdDlaVXBVVDg?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.978,
+     "count": 1
+    },
+    {
+     "title": "Cardano Price Prediction: ADA Eyes 10% Rally as Futures Selling Cools and Buyers Return - Coin Edition",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEc2eHJUMUctaFJXblhOcmctUEpiR3RENW9KQXZYVVY3MUpqSjBKQTlvVmpkdndkQUtMbnVDMWlLNkdSWE9fWDFqczZ5S0RyLV9uaFBkbnRZSUcyU3UxUmdTRXF1WGhadkVIbWpmT19lQ1ppSk5NQktTdU05eHFEYjlqZGNLZVpRWF9uc1prek56MVZ4Q2hkdDhpTEtFZVlTY0NmdHVwOE83UDBaakM0?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.782,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1275 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1259 $.",
+   "ts": 1797547185,
+   "valid_until": 1797554385,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.12590337999999998,
+   "rsi": 54.30449433576421,
+   "signal_type": "zpravy",
+   "atr": 0.0010629947574773142,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 43,
+    "winrate": 39.5,
+    "winrate_low": 28.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 43/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.5 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1404.12
+   },
+   "id": "270",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797547185
+  },
+  "271": {
+   "coin": "BTC",
+   "direction": "long",
+   "quality": 70,
+   "components": {
+    "shoda zpráv a trendu": 27.3,
+    "síla sentimentu": 13.2,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 27, síla sentimentu 13",
+   "entry": 45696,
+   "sl": 45140.767125781014,
+   "tp1": 46528.84931132848,
+   "tp2": 46806.46574843797,
+   "tp": 46806.46574843797,
+   "sl_dist": 555.2328742189862,
+   "qty": 0.03119088477696492,
+   "notional": 1425.2986707681891,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BTC +0,05 (128 zpráv za 24 h)",
+    "trend: cena 45 696 $ nad 50h průměrem 45 216 $ (+1,06 %)",
+    "RSI 14: 51",
+    "ATR 14 h: 370,16 $ (0,81 %)",
+    "riziko trhu: 🟡 Střední (36/100)"
+   ],
+   "reason_short": "„Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%“; sentiment BTC +0,05 (128 zpráv za 24 h); trend: cena 45 696 $ nad 50h průměrem 45 216 $; RSI 14: 51",
+   "news": [
+    {
+     "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+     "source": "Bitcoin Magazine",
+     "score": 0.978,
+     "count": 2
+    },
+    {
+     "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+     "source": "Bitcoin Magazine",
+     "score": 0.966,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 45 141 $ nebo se hodinová svíčka uzavře pod 50h průměrem 45 216 $.",
+   "ts": 1797547185,
+   "valid_until": 1797554385,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 45216.328,
+   "rsi": 50.93834128044424,
+   "signal_type": "zpravy",
+   "atr": 370.15524947932414,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 43,
+    "winrate": 39.5,
+    "winrate_low": 28.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 43/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Bitcoin Magazine",
+   "news_title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1425.3
+   },
+   "id": "271",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797547185
   }
  }
 }
