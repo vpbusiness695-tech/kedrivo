@@ -1,24 +1,5 @@
 {
  "articles": {
-  "3ec7709b2c59443d": {
-   "title": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLVdocXlfRFJhc1otTUxycU14RldBcW5xYkd1alNBWGdzam9FZHJ6elFTVnIwSUQtbElfX3pHcUZ6WDlucy12NnI1S2xUQzFyVzV4MWdmSk12QWI0NGhsMERTdFExSU85Y29rakZsektBd2N5MXotTGZHZkR4Qm5hSU1VQmQxRngxOXZHRTFhRTRyS05vNVFNSDJHUlk1MGxhZ2NTRk45T01tcG8?oc=5",
-   "summary": "Why is the stock market down today? Hot wholesale inflation and Nvidia's new 2026 low drag the Dow Nacionale",
-   "published": 1797359342,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797359484,
-   "id": "3ec7709b2c59443d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "79fc030592f48886": {
    "title": "Warren Proposes Tax on AI Data Centers’ Power Use",
    "link": "https://thedefiant.io/frontier/regulation/warren-proposes-tax-on-ai-data-centers-power-use",
@@ -77,44 +58,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1001306e23da7218": {
-   "title": "Chainlink Launches 3 NYSE Real-Time Data Feeds On-Chain - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVRqMzJvUGM0QlpJbVdlUXdMc2JNaXhNQXRHRzl5bEJpS3d3UFhVNEUyVmhhTTRsVzh2VTNuVkpkR2ppNjN4ZFJKWE9xWmtZNmg4Qm1takZPY3JyYWNpa1RkQkp1bFBpY1JnNnBnU1ozV1Juc3dOakxEYkVoRFNNZmNZc21GWjgwNzRRLTkxZmtqWkMzeE1FZzNn?oc=5",
-   "summary": "Chainlink Launches 3 NYSE Real-Time Data Feeds On-Chain CoinMarketCap",
-   "published": 1797359400,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797360063,
-   "id": "1001306e23da7218",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1c21d72883c5cf7": {
-   "title": "Hot core PPI keeps a January Fed hike firmly in play as retail sales loom - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVURTT1BleFRicERlU0RId0NfMTlOV1BQdXUtd0c5ZmpaaWoyLTFJWlQwR2toZlpwb2pzOExvZnFYVk1zYktHVUpMWGpsUnloV2JMR1phVnZSZFd6aHBmQ2pkTjFKZWI3MlJaTDAwODRDRHpTUnZET2hUOUx6em0xWjRuZ2Rwdm1nNmZJbnY2SnlUUkUxZkZLeVliVUtrOTVTTDdR?oc=5",
-   "summary": "Hot core PPI keeps a January Fed hike firmly in play as retail sales loom Startup Fortune",
-   "published": 1797359088,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797360063,
-   "id": "c1c21d72883c5cf7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "018dffd95b3eb00f": {
    "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
@@ -170,25 +113,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "0e19b42e3c0b4496": {
-   "title": "Vitalik Proposes 160-Bit Security as Ethereum’s Long-Term Target - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEJQaW1mU0RmdkpMQ2Rzd2YzX1p1S0t5SXVVaTUyemlERkp6Q1FVazM1VExaWWZhZk5PNmNpZ1cwUGhJdTVJUkxaWVIzaFVoNlRvM2RmSU0wVWVYZnVsT3ptSVpvVUNyVENKUy14UkJ6TG1nWXg0SWdsWVZ4MzdUNlR5cUhrRUVrbVRVM1Q4bjd4Zw?oc=5",
-   "summary": "Vitalik Proposes 160-Bit Security as Ethereum’s Long-Term Target Yahoo Tech",
-   "published": 1797359322,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797360674,
-   "id": "0e19b42e3c0b4496",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f40bb8befadcd83c": {
    "title": "RedStone Brings Post-Quantum Signatures to BUIDL’s NAV Feed on Ethereum Testnet - Yahoo Tech",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWlFYmtSLWJPNlozV3J6NmhVYmtBRU9HU193VWNkcjRIejVET1VLcUdpcENqT2YxdUdQUDNiSzhMUFI3X2NvM3kyVUthUzhHemkwTUpCUmtWbnhqNTR1UURCSC13N044dmFlZ2xOS0JHM0RuMjQ1RmdqNUxvZVF1dWY5NTVwZUZ6eFR3Mi1OQURRbjFfckZkSFFn?oc=5",
@@ -203,23 +127,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2f5174c9844c3c7": {
-   "title": "Metaplex president predicts banks will quietly move lending onchain in 2027 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rRVpkMGR3dFdrUVlpTTBPYlM0eHA3ejdaMnlTMkwzX3ZsN1hpNkJ4N1BPZmZrV0FUYlM4M1VQY3dCYUpEU1M1Vi02MXZBcGFrRFkzR2JvcUtlaUpiRmFwb3VSMVo?oc=5",
-   "summary": "Metaplex president predicts banks will quietly move lending onchain in 2027 Crypto Briefing",
-   "published": 1797359273,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797360674,
-   "id": "e2f5174c9844c3c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -626,23 +533,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "9b7d71a59218c206": {
-   "title": "Fed's Williams signals further rate hikes in 2027 - Breakingthenews.net",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTk3VmktX0ZkLXB6VndpNlNORHhGWEF1dkZDVmRTbjM0UklvVi01cTljTnU2NFAwWlpiZW1KM19RemlBZGh3OHNNM1BDZHBTTE9TMEVyRk9qcEpOT3Z6RVZHcndIU21LNEFieTlGME5RMExZS29rR1RiMERXNnV0Nk1VdFBtS1dXVlJzR2RJUkNtZEg4X2pJeVh3?oc=5",
-   "summary": "Fed's Williams signals further rate hikes in 2027 Breakingthenews.net",
-   "published": 1797359460,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797362453,
-   "id": "9b7d71a59218c206",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "815b139d32305632": {
@@ -8674,27 +8564,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "9a273318691e5d75": {
-   "title": "Ethereum Glamsterdam Hoodi Upgrade: Dec 15 Schedule - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05SDdXaHVtSGNGRDhkcWNhRTVvQjd1SjdfYVFyRnZNZFJpd29wWjZjaVhiWjVZZWhNWE1kOVdfQnhiSEF4UHFxYmhvTFF0YzBvVjlPdWlKZXFMSXpTODQ1U2owZ3NVbDB2YXI2NjRFY1lCLWx1LVVB?oc=5",
-   "summary": "Ethereum Glamsterdam Hoodi Upgrade: Dec 15 Schedule Phemex",
-   "published": 1797359007,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797389460,
-   "id": "9a273318691e5d75",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4d39fa6d89be7c70": {
    "title": "1 SHITCOIN to ETH - Shitcoin to Ethereum Live Exchange Rate - Bleap",
@@ -26990,25 +26859,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5b74df160a4d1e49": {
-   "title": "US stablecoin rules could lift Circle’s reserve income and pressure SoFi - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXTjRFZF9MRDQxbVJNTENnQy1JXzNHTW1iUjhuUXNmMnJCNm9Uc0FhckhfR2xmaUhwWTd3MWE2Z3dXdDVlUDN1WGlzRkEtbjhRWC04Vnp0OU1heVlpT2F5SzVIVkdWWEpvbFowdkpXTVowN0E?oc=5",
-   "summary": "US stablecoin rules could lift Circle’s reserve income and pressure SoFi Crypto Briefing",
-   "published": 1797359359,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797437463,
-   "id": "5b74df160a4d1e49",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0337033d44e5292c": {
    "title": "Here's How Much $1,000 Invested In NVIDIA 10 Years Ago Would Be Worth Today - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTjN1NEUzZ00wenNoRFhyTG5LSmh1MkhoT3N0WUdmRWozTHZMX29CRTh5RjhGdjhQdkE0VjJPS1RKaWhsQ3QydjhuRnhWZXBTZXRVTVRDQ3RZc0dQQmJmR3hwbF9qNHJwcFZ2SDFlRVZ3MXR0LVVyWlhjdkVZTDdOV19CamJ5ZGltcV84eFBIRGQta0luNGhEQW9IMUdaUWdVOTcyOFhjT1ZULTJ0N0w4Q3pOaTY0MHRn?oc=5",
@@ -30030,23 +29880,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "906320b69f8a266c": {
-   "title": "24 States Sue CFTC to Block Prediction Market Rule - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fQzJtUjJWS3c2c2lPY0RZRWZpajFJcDU1Sjh4ejB3dkt5eHVEX3ZJS2FDVVRQMXZwejV3UkJhRW5MdC1FWVBycWNhYU1GZUYtUE9FWkd4OTdBczFGb01LZGZ5S040Q2VrNmljd2Vvc0RubDg?oc=5",
-   "summary": "24 States Sue CFTC to Block Prediction Market Rule Altcoin Buzz",
-   "published": 1797358966,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797442282,
-   "id": "906320b69f8a266c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d78bfe4418760438": {
    "title": "Abstract’s Proposed Post-Shutdown Claim Excludes USDC",
    "link": "https://thedefiant.io/news/blockchains/abstract-s-proposed-post-shutdown-claim-excludes-usdc",
@@ -32356,7 +32189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8a10f13acf696e55": {
    "title": "1 NETFLIX to SOL - Cancel Netflix to Solana Live Exchange Rate - Bleap",
@@ -32624,7 +32457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a5f90678dc05dcac": {
    "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors - Nasdaq",
@@ -38828,7 +38661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "58ae2fbd1709f2c7": {
    "title": "1 BNB to YAPP - Binance Coin to Onchain Social Live Exchange Rate - Bleap",
@@ -39660,7 +39493,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d705c698d8dce7f2": {
    "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now. - The Globe and Mail",
@@ -40118,7 +39951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "528b05c0a3d4b93c": {
    "title": "Dogecoin price on Dec 16, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -40424,7 +40257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "05fc9fe27b1df2ba": {
    "title": "1 PERP to SOL - Perpetual Protocol to Solana Live Exchange Rate - Bleap",
@@ -40972,7 +40805,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3b133bc7170b3afa": {
    "title": "1 TWOPUMPS to BNB - TwoPumps to Binance Coin Live Exchange Rate - Bleap",
@@ -41175,7 +41008,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e37f85f5f61bb3f6": {
    "title": "Stellar names Chipper Cash Ghana conversion partner - grafa.com",
@@ -41800,7 +41633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "95561b676e92518b": {
    "title": "50 USD1 to SOL - USD1 to Solana Live Exchange Rate - Bleap",
@@ -43468,7 +43301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "0702ffd4f12e465a": {
    "title": "1 SOL to MTV - Solana to MultiVAC Live Exchange Rate - Bleap",
@@ -43639,7 +43472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8efb7ff55d5c93b1": {
    "title": "1 HYPE to BNB - Hyperliquid to Binance Coin Live Exchange Rate - Bleap",
@@ -43846,7 +43679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "69a886e37fb2d177": {
    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say - CNBC",
@@ -43980,7 +43813,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -44037,7 +43870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ec016125e9a0b15b": {
    "title": "1 LFI to BNB - LienFi to Binance Coin Live Exchange Rate - Bleap",
@@ -45166,7 +44999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "2916934b2e5e1f22": {
    "title": "Crypto News Dec 17: Big Wallet Moves, Court Rulings and a Market Twist - CoinGabbar",
@@ -45837,7 +45670,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "e1fbf7f25a7ed3dd": {
    "title": "Dogecoin price on 16 Dec at 9:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -46169,7 +46002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "17bd0798ec77e859": {
    "title": "1,000 SOL to HYPE - Solana to Hyperliquid Live Exchange Rate - Bleap",
@@ -46340,7 +46173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8f3b7959ae75b790": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -46950,7 +46783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "df9f94b572a01e84": {
    "title": "0.5 SOL to BNB - Solana to Binance Coin Live Exchange Rate - Bleap",
@@ -46970,7 +46803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fb797bbba211df9e": {
    "title": "1 SOL to REKT - Solana to Rekt Live Exchange Rate - Bleap",
@@ -47728,7 +47561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "a48a4da58d188827": {
    "title": "Dogecoin Price Tests Resistance amid Bearish Daily Downtrend - The Cryptonomist",
@@ -48219,7 +48052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "87df1e5bc7dd6ac1": {
    "title": "50 XRP to CAKE - Ripple to PancakeSwap Live Exchange Rate - Bleap",
@@ -48548,7 +48381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "3b85c2e1b728a4fa": {
    "title": "1 IBITB to SOL - iShares Bitcoin Trust (bStocks Tokenized ETF) to Solana Live Exchange Rate - Bleap",
@@ -49172,7 +49005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f2fec9f9e9476204": {
    "title": "Naira Weakens to N1,399/$1 at NFEM, N1,515/$1 at Parallel Market | - Business Post Nigeria",
@@ -52018,7 +51851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "539a41000402afd9": {
    "title": "Dogecoin price on Dec 17, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -68527,7 +68360,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0927de7d049e6faf": {
    "title": "1 VOLT to BNB - Volt Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -68546,7 +68379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fd2051d60fef0d30": {
    "title": "1 MORPHO to BNB - Morpho to Binance Coin Live Exchange Rate - Bleap",
@@ -68565,7 +68398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "93effc7548627fbc": {
    "title": "1 VRAX to BNB - Commander Vrax to Binance Coin Live Exchange Rate - Bleap",
@@ -68584,7 +68417,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "90846564439b3af3": {
    "title": "1 DUMSDAY to BNB - dumsday to Binance Coin Live Exchange Rate - Bleap",
@@ -68924,7 +68757,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "33e9394b6a794913": {
    "title": "USD/CHF Forecast: Dollar Retreats After Fed Rate Hike As SNB Decision Looms - InsuranceNewsNet",
@@ -68978,6 +68811,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "33460f7c7619bf55": {
+   "title": "Lovable Adds Native iPhone and Android App Building",
+   "link": "https://thedefiant.io/frontier/ai/lovable-adds-native-iphone-and-android-app-building",
+   "summary": "The beta can send an iPhone app to Apple for review, but Android developers must upload their builds to Google Play themselves.",
+   "published": 1797531801,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797532286,
+   "id": "33460f7c7619bf55",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2dbf710b8146efb": {
+   "title": "Ethereum Scores Lowest Risk in S&P Global Review Ahead of Arbitrum, Solana and Base - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnd0N09YLUhpZmtIeEFfUUd0djFCcWZiWGR5X0RWLUFfcU9wZnIyTzByMGYtNDFFRE5BRGs3THlYOVVMYTU5Z193YS03eFVXT2NDbzl2enZCNk9NUE9vcmJFVGZkbXI2M1FjUk1xS2NPNHBieHE0Z0RoM1MxZENSdDdFekg1Q1hjbzg5ZlRFUURUWnYwYnV6dUZKSVdxT0gwc2RwckEwcFpiREk5TVQtZQ?oc=5",
+   "summary": "Ethereum Scores Lowest Risk in S&P Global Review Ahead of Arbitrum, Solana and Base TipRanks",
+   "published": 1797531618,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797532286,
+   "id": "b2dbf710b8146efb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9967baa74e33ba2b": {
+   "title": "XRP Snaps Three-Day Losing Streak With 3% Bounce, but ETF Outflows and Moving Averages Keep Sellers in Charge - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84ZDVWTXBJWlhqTGxmX1FKbVBmYmp3dHhKTDRKaGtkQ2RsajQxdzNhMXBiX3lnVnI4aXkwVVBVSmxfQ1V0SkF4MXhTWHpQY0xDdVFnM1dvRU1lSHRGZlQxbUFuV0tGUUI4M3lCZ2ZXcTF2Q0RUQkE?oc=5",
+   "summary": "XRP Snaps Three-Day Losing Streak With 3% Bounce, but ETF Outflows and Moving Averages Keep Sellers in Charge BigGo Finance",
+   "published": 1797531900,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797532286,
+   "id": "9967baa74e33ba2b",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9c531de28b5cb7bf": {
+   "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5",
+   "summary": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company CNBC",
+   "published": 1797529240,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797532286,
+   "id": "9c531de28b5cb7bf",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa6eaaeb9dd615ca": {
+   "title": "Midvale Remodeling Contractor Publishes Guide to HELOC Costs Following December Fed Rate Hike - Bergen Record",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb3poaERIdEZsNUhsNHRvMmNFejNBQ1lmV29MRENqRW10bHNGVEJFSDJzd3AxU0RlWElXanlnVzVyTFJsNXdHaE1xam5hdUNRWnlGLVdMZk90OVNxSVlwSXg2dWZGZkJxbmxPLVphdEh3ODlxR1VYb2ZUSTBnZzMtRUtCOVlqaE5FUjNVSGtUT0NxbXZ3LVd5ZklpTml3WHdiWmFpb0xSWTBWWW5BbUFZbDEwbW1PcWVuT0ZZeWs2SkJnek1DX2ZIMjhkRE5GT2pLeVM5eXBXaGI4a3dmZURQcklnYw?oc=5",
+   "summary": "Midvale Remodeling Contractor Publishes Guide to HELOC Costs Following December Fed Rate Hike Bergen Record",
+   "published": 1797530083,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797532286,
+   "id": "fa6eaaeb9dd615ca",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "record"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
