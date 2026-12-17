@@ -1,22 +1,6 @@
 {
  "papir": [
   {
-   "key": "peter schiff warns of bitcoin collapse as price rebounds above crash trigger",
-   "title": "Peter Schiff Warns of ‘Bitcoin Collapse’ as Price Rebounds Above Crash Trigger - CCN.com",
-   "coin": "BTC",
-   "direction": "short",
-   "ts": 1796936488,
-   "trade_id": 45
-  },
-  {
-   "key": "bitcoin at 27 000 ethereum at 250 and xrp at 0 16 how bad could the crypto crash get",
-   "title": "Bitcoin at $27,000, Ethereum at $250 and XRP at $0.16: How Bad Could the Crypto Crash Get? - Coinpaper",
-   "coin": "ETH",
-   "direction": "short",
-   "ts": 1796936488,
-   "trade_id": 46
-  },
-  {
    "key": "what has kept xrp above its 2022 low during the latest crypto crash",
    "title": "What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.",
    "coin": "XRP",
