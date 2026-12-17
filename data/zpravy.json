@@ -1,63 +1,5 @@
 {
  "articles": {
-  "7b6863860fd27485": {
-   "title": "Coalition of 24 US states sue to block CFTC’s new prediction market rule",
-   "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The coalition warns that the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
-   "published": 1797298987,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797299466,
-   "id": "7b6863860fd27485",
-   "score": -0.173,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6c5bcc45c200397": {
-   "title": "Ukrainian national charged with stealing $150,000 in Minnesotan via Bitcoin scam - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1RCVEQyZUdYYmF2aXZlaGVEbkhYZi1TTXM3N2VfMDRFRXlWRlh1djZ1MS1Zb2I2SS13dE5oT3ZNZEhsd2l1V1F3MHJOQkZvM1hVMUxUUkhycHl0MG1MSU1IWC1XWTY5NGdHYkZwT0s5Z1dYVVRaNUJycmpVUnlIUHdETmVBS0twWTBhNmtqYS04NWdsR1lRVjF2eTN1ZWdkUXhCRld5aXJxNFE?oc=5",
-   "summary": "Ukrainian national charged with stealing $150,000 in Minnesotan via Bitcoin scam CBS News",
-   "published": 1797299364,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797299466,
-   "id": "a6c5bcc45c200397",
-   "score": -0.984,
-   "words": [
-    "charged",
-    "scam"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "76a852165b40ef09": {
-   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - The Mighty 790 KFGO",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkt1ai1PUm5hNVVrNExDaXZNWkxQaUQ1VUdMU1M4NGw2NzhDR1gwYTVPZGFQRWdJeEFILTdjUHlZVDJWX1F2em8xYnlWSTBPY1JnanRlQW51ejZCMTBjMnotUXJITnNLM09veGVTOGdiWlI1dVZUQWdEdERBQlRsWEFxajV5V1ZMSmowWHJEQlg3OU9OX0RCVzM5TU4?oc=5",
-   "summary": "Dollar at one-year high; pressure ahead from central bank rate moves The Mighty 790 KFGO",
-   "published": 1797298913,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797299466,
-   "id": "76a852165b40ef09",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "3f0f74110c7c1ecb": {
    "title": "Sakana AI Open-Sources Sakana Code’s Core and CLI",
    "link": "https://thedefiant.io/frontier/ai/sakana-ai-open-sources-sakana-code-s-core-and-cli",
@@ -92,23 +34,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3760b9b41f0397d2": {
-   "title": "Businesses using multiple AI models may be diversifying less than they think",
-   "link": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/",
-   "summary": "Google is adding Claude to its business assistant as a preprint finds 18 direct data or labor suppliers shared by Google and OpenAI. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797299457,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797300658,
-   "id": "3760b9b41f0397d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -273,23 +198,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "35bd35f7a2f70e3a": {
-   "title": "Fed’s Musalem Expects Further Rate Hikes Through Spring to Curb Inflation - Action Forex",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlZXNDEyRUdrQXNBNnNGR0FXb0VFdFBuVFZYaUdiWWpoY2ZEZjJqX0RjMnBaOFBMZkxDVDRKTlNEcGp1V1J4THhydERRR0JoWFg5R1FyejJWOWZGcGgyUldfZVBraC1VRVZ1aklnbGtuanR3dUN6OE1KUDlhaXJKUDVHZ1dWa1ZzRTVqeFdyNVdkX3JoeXlrTDY0czFMQVBlaUhnZkhuc1hORGNoeWZXNzFYSjduRHlKVmN5NW9raw?oc=5",
-   "summary": "Fed’s Musalem Expects Further Rate Hikes Through Spring to Curb Inflation Action Forex",
-   "published": 1797299135,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797301876,
-   "id": "35bd35f7a2f70e3a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1ed709d99d9d8ab6": {
    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
@@ -306,23 +214,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "04ca35c6651719e5": {
-   "title": "Digital Assets News – Crypto, Stablecoins & Tokenisation - FF News",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zRVRYQUlQWlRhZi1CQ0pWallTbHhXalp1eEpVYVJ0RnU5dDgwbVVrS1R0YWthaXM0N1hhc3RpTEstNFljZUZPSQ?oc=5",
-   "summary": "Digital Assets News – Crypto, Stablecoins & Tokenisation FF News",
-   "published": 1797299201,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797303067,
-   "id": "04ca35c6651719e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1689,25 +1580,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "6e1d52cefe731488": {
-   "title": "1 SOL to GINBATO - Solana to ギンバト Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qR2xuY09FZWRYY3FLWXNHZlc4YkdQUkJnMVN3R3hrMHZsVFJ0U3d1eUlvT0wybEg3S0M0dzZDb1ZGc3plb3JvWTNPNUg0QWJjWHdfZGNBcFl4cnc5eEtJ?oc=5",
-   "summary": "1 SOL to GINBATO - Solana to ギンバト Live Exchange Rate Bleap",
-   "published": 1797299137,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797312059,
-   "id": "6e1d52cefe731488",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "7e7e145ebfe815bd": {
    "title": "Solana News Today: 18K TPS Test Advances Quantum Security Push - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSU5Rb3pEa3ZTcFdaVF84Ym85M1dheVZpbHZTN1JHVmdUbkpXVk53T1JZZFNxNzRwVFhEclYzajlLS3JheTA2Mzlpc0NHcTdaSjUzY3otZXYxT1g3MGEwRXY5Rk1GcUx0QndtbG1Gc1VNMWRSLXNXV1dtdWY4eTdaRFRVWk5hTUtqZW83RmFTeUZLeXM?oc=5",
@@ -2193,25 +2065,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cd7eb5eaae56bbe8": {
-   "title": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRnBvNUoteERvNVFOMzhVdU1USEw1TkQ0cTlTbm5PX3hPS2cwQXA0bWpJM2pvVUdfaF9ibVJBSjR6QkszYlhtSjU1YXNzdExURG1oOTBaLU9jMlp2c0l4ZkZYZWRHdjNWSExXdE9aN0JGeV9RT1ZZdHJXWXgwRHhyUENSS3lCa2RxbmZndE5ZYUNfeFd6S0ROSGxpLXFhd0JldjhVYmFOa2NOY1IwdG43dmt3Q005OUQtX3NfeGpzNlZfRVhDdmIzcmhQaDd1T1ZPenVkUXhR?oc=5",
-   "summary": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? TradingKey",
-   "published": 1797299073,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797314390,
-   "id": "cd7eb5eaae56bbe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b94aefe8ba7d9177": {
    "title": "NCA Seeks Customer Asset Safeguards in CFTC Crypto Rules - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNTVmcGN5M0tHMVRjOHZISm4yXy00SmdOc29ZQ0dHaUV0R2JfbURoY04yZngxSFVmZ2Q4ZnNzZVMwRWoteXdBYm93dldRZ0JnVmYzUFZQRVZLdXQ5bDhtNzFWcERRekF2dUwtWnpFUjdncTFRVUJNZTh1VERCSEtqWXlqdw?oc=5",
@@ -2349,25 +2202,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "48fa378549bb39dc": {
-   "title": "1 BNB to SPEED - Binance Coin to IShowSpeed Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tdS1sV0FBYlVGYmhjZ0Q2dHNraHN1WUhvS0RFWVpPd3VsSjNIMFdPQzVkd1JrNGhueXQ3TUlXUVpteFc0V0ZqTEJjZHo2dk10NnBCZXVUNmpzMUhjTnpKVmhWWTM5NW9HN2pIekNQZzBQQQ?oc=5",
-   "summary": "1 BNB to SPEED - Binance Coin to IShowSpeed Live Exchange Rate Bleap",
-   "published": 1797298961,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797315068,
-   "id": "48fa378549bb39dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "1817e0ce87ab7340": {
    "title": "Dogecoin price on Dec 15, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -58052,7 +57886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f68ace1717a35318": {
    "title": "1 STEALTH to XRP - stealth to Ripple Live Exchange Rate - Bleap",
@@ -58413,7 +58247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6fa1c44cc71e4eca": {
    "title": "1 LAURA to BNB - Laura Sats to Binance Coin Live Exchange Rate - Bleap",
@@ -59041,7 +58875,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2b99b2ad7d5a972a": {
    "title": "1 EPIC UBI to SOL - Epic Income to Solana Live Exchange Rate - Bleap",
@@ -62066,7 +61900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "548d21c5b371a00c": {
    "title": "1 ALM to SOL - Asian Lives Matter to Solana Live Exchange Rate - Bleap",
@@ -64844,7 +64678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "95ddb5075bef2bab": {
    "title": "Ripple Holds 30.8 Billion XRP in Escrow as 2027 Unlocks Loom - finance.biggo.com",
@@ -65650,7 +65484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2fab86b5de01425b": {
    "title": "Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - The Globe and Mail",
@@ -65710,7 +65544,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2c4b120b4cb4cee3": {
    "title": "1 IMO to SOL - IMO to Solana Live Exchange Rate - Bleap",
@@ -65729,7 +65563,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "95561b676e92518b": {
    "title": "50 USD1 to SOL - USD1 to Solana Live Exchange Rate - Bleap",
@@ -65896,7 +65730,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6cbfd61655e7928": {
    "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? - 24/7 Wall St.",
@@ -65915,7 +65749,153 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 3
+  },
+  "e84aa033820f7840": {
+   "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdXRxOHRLcm1aandrbnFNZmFFMHRiSEZhUXczWHliUTVfYXJ5aG91bW1oZEtEUGRhcC0wTFA0WW0xb3BoMmprODE1dnByUVZHMzkwOWFyQ3ZMbE1iRmhPWDlHYThMckFXbHdTOUhfRGtldThtVVQ0SkQxangzT0tiTTRpaWlENVVncUI0MnpvZWtZaVZtS1dfMlZlOA?oc=5",
+   "summary": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? Yahoo Finance",
+   "published": 1797470940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797472268,
+   "id": "e84aa033820f7840",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cd7cf85f19ff779b": {
+   "title": "Ethereum tests orb-devnet-0, post-quantum signatures and security - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjBwOTdwUkc4azZFLVpxY3RLMk1va2txWDM3eGYyZVRaT3RCTDczNDV3Y2RETU9qTVhaaURzSVF4cTd4N2lXUl9aVEtNU3VVR0wxU2sydzMyaWhqd3VVT2RVLVN5ZTgtNVF2NmZhX2tUT05Kbm5oT01pUTgtMFgtOEVTU0R4QTBT?oc=5",
+   "summary": "Ethereum tests orb-devnet-0, post-quantum signatures and security Observatorio Blockchain",
+   "published": 1797444000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797472268,
+   "id": "cd7cf85f19ff779b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56fbdf8254dbd2e5": {
+   "title": "1 GAMEJAM to SOL - Gamejam to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OOTN4SnZBUnJPS0lqV2RBWXFEakxvMVJGaEJJVXhwYUlzeDFSbThrOWVHYzZROVlMZDZuamNrczVfSmR4enBwNTd0WTl4ZGRtSTl4ODlWMWxLVy1VOERB?oc=5",
+   "summary": "1 GAMEJAM to SOL - Gamejam to Solana Live Exchange Rate Bleap",
+   "published": 1797444623,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797472268,
+   "id": "56fbdf8254dbd2e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "fc7d3d0eadbe5cee": {
+   "title": "1 ATA to SOL - Automata to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qMFFhWThrdjQxLTM0dW5LcDZVRFFHTnZsNjk4cWxKLWpXRUhPczVESGVLc3hTbnV4RVdMS2hWcGViUzBpdGRfVlM2Ty1oTHJEekhvMGpjMDloZw?oc=5",
+   "summary": "1 ATA to SOL - Automata to Solana Live Exchange Rate Bleap",
+   "published": 1797438793,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797472268,
+   "id": "fc7d3d0eadbe5cee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "092e8ec516b13f04": {
+   "title": "Brazil Senate Passes Bill Separating Crypto Customers’ Assets - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QUzYyVVhPWXdGQzZpRTA5ek5jX3JldDBCZThscmlPd2ZnRnlWUjhhQUtMLUV4UlN6dU5TVzhuUEtzRXpWd1REeHpGZ1R6QWRkRTAwYkg0ZjIwMlU?oc=5",
+   "summary": "Brazil Senate Passes Bill Separating Crypto Customers’ Assets TOKENPOST",
+   "published": 1797470640,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797472268,
+   "id": "092e8ec516b13f04",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee5d811cf85a2ffb": {
+   "title": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFdXN1hVVndETnNWbVRwV3FGZHZwUC1aUnFYVDBTUWFGa056TE54TEpzd1RtdjVyMFpXdmN3UzJualQtaWZFTmQtVU0zdXhOWTVpWE84eDJzUG5DRk5tZER6VVhJTElnMVRuZUdMWnRZeXo4Y3lPX3gyeEVEekVpdWtQRzhoNXpCRzZPeGx0MXFHRkY4YlR0dmpqMldYSFhRRjZKSnI5QzF2UFpzaTNoZklwc3o2bnN0Vi14LWNn?oc=5",
+   "summary": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027. Nasdaq",
+   "published": 1797471480,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797472268,
+   "id": "ee5d811cf85a2ffb",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
+  },
+  "097bebbfad400f78": {
+   "title": "Bessent says Fed 'lacks foresight' on rates as dollar hits 21-month high - CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGdmVTJjbS1FY0xTQXpIYlExTF9pOGtLZGVZU3p2NkNhWjM1VDY4YWdienA4TFU3Vm1xcDBPODNTaDJvWGNwNG5BVlliWUxXQzNkVG5sSllyTEM2RWo2NGZyN0RRUUo0dENONExmYjBrYXktQnNrWmU4eWV0dS1mU3l3X2oxM1NKRERqVWpFdmMwci1HZFJjSjhSZGtaUnRxa1dV?oc=5",
+   "summary": "Bessent says Fed 'lacks foresight' on rates as dollar hits 21-month high CEO Economy",
+   "published": 1797470206,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797472268,
+   "id": "097bebbfad400f78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d2d6441577d7370": {
+   "title": "Dollar Index Hits 21-Month High on Fed Rate-Hike Bets - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVHdnR2NjcEU4c2xlN3NBajBTb2t5dmZXS0lZRkJoWWVIQVVvZmE3SjF3Ym5mOFM3aUxlWVpCY29fVlFwM0d2LUJGRDJYczEzYmJsQTBUZ1BnUTJ4cWwtX3h2UGp0ZHJhanZsTkl2TWUtNlpqY1hWWEVPSHZiX1pqQW1nRGVBYk1P?oc=5",
+   "summary": "Dollar Index Hits 21-Month High on Fed Rate-Hike Bets Gotrade",
+   "published": 1797469200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797472268,
+   "id": "0d2d6441577d7370",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
