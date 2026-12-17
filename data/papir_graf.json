@@ -1,111 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 70,
-   "coin": "BNB",
-   "direction": "long",
-   "entry": 434.79,
-   "sl": 430.93848145544524,
-   "sl_initial": 430.93848145544524,
-   "tp1": 440.5672778168322,
-   "tp2": 442.49303708910963,
-   "tp": 442.49303708910963,
-   "qty": 2.3191663368465085,
-   "qty_open": 2.3191663368465085,
-   "risk_usd": 10.34,
-   "notional": 1008.35,
-   "entry_ts": 1797490260,
-   "checked": 1797519065,
-   "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
-   "quality": 77,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 3.6,
-   "last_price": 436.69,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap",
-   "fees": 0.504175,
-   "slippage": 0.20167,
-   "funding": 0.100636,
-   "funding_ts": 1797494400,
-   "trailing": false,
-   "atr": 2.5676790297031977,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.1 ATR"
-    }
-   },
-   "base_risk_usd": 10.34
-  },
-  {
-   "id": 71,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.758504,
-   "sl": 0.7508276324418153,
-   "sl_initial": 0.7508276324418153,
-   "tp1": 0.7700185513372769,
-   "tp2": 0.7738567351163693,
-   "tp": 0.7738567351163693,
-   "qty": 1192.2443124972785,
-   "qty_open": 1192.2443124972785,
-   "risk_usd": 10.41,
-   "notional": 904.32,
-   "entry_ts": 1797517262,
-   "checked": 1797519065,
-   "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment XRP +0,05 (17 zpráv za 24 h); trend: cena 0,7585 $ nad 50h průměrem 0,7407 $; RSI 14: 59",
-   "quality": 92,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 1.87,
-   "last_price": 0.7606,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap",
-   "fees": 0.452161,
-   "slippage": 0.180864,
-   "funding": 0.0,
-   "funding_ts": 1797517262,
-   "trailing": false,
-   "atr": 0.005117578372123114,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.1 ATR"
-    }
-   },
-   "base_risk_usd": 10.41
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -4114,6 +4009,124 @@
    "gross_pnl": 15.93,
    "pnl": 14.8,
    "r": 1.45
+  },
+  {
+   "id": 70,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 434.79,
+   "sl": 434.79,
+   "sl_initial": 430.93848145544524,
+   "tp1": 440.5672778168322,
+   "tp2": 442.49303708910963,
+   "tp": 442.49303708910963,
+   "qty": 2.3191663368465085,
+   "qty_open": 0.0,
+   "risk_usd": 10.34,
+   "notional": 1008.35,
+   "entry_ts": 1797490260,
+   "checked": 1797519065,
+   "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
+   "quality": 77,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.7,
+   "unrealized": 0.0,
+   "last_price": 436.69,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap",
+   "fees": 1.016166,
+   "slippage": 0.406466,
+   "funding": 0.100636,
+   "funding_ts": 1797494400,
+   "trailing": false,
+   "atr": 2.5676790297031977,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.1 ATR"
+    }
+   },
+   "base_risk_usd": 10.34,
+   "tp1_ts": 1797519300,
+   "exit": 442.49303708910963,
+   "exit_ts": 1797519300,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.63,
+   "pnl": 14.11,
+   "r": 1.36
+  },
+  {
+   "id": 71,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.758504,
+   "sl": 0.758504,
+   "sl_initial": 0.7508276324418153,
+   "tp1": 0.7700185513372769,
+   "tp2": 0.7738567351163693,
+   "tp": 0.7738567351163693,
+   "qty": 1192.2443124972785,
+   "qty_open": 0.0,
+   "risk_usd": 10.41,
+   "notional": 904.32,
+   "entry_ts": 1797517262,
+   "checked": 1797519065,
+   "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment XRP +0,05 (17 zpráv za 24 h); trend: cena 0,7585 $ nad 50h průměrem 0,7407 $; RSI 14: 59",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.86,
+   "unrealized": 0.0,
+   "last_price": 0.7606,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap",
+   "fees": 0.912331,
+   "slippage": 0.364932,
+   "funding": 0.0,
+   "funding_ts": 1797517262,
+   "trailing": false,
+   "atr": 0.005117578372123114,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.1 ATR"
+    }
+   },
+   "base_risk_usd": 10.41,
+   "tp1_ts": 1797519300,
+   "exit": 0.7738567351163693,
+   "exit_ts": 1797519300,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 16.01,
+   "pnl": 14.73,
+   "r": 1.41
   }
  ],
  "equity": [
@@ -5607,14 +5620,14 @@
   ],
   [
    1797519065,
-   2087.82
+   2111.19
   ]
  ],
  "next_id": 72,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797518464,
-  2083.39
+  1797519688,
+  2111.19
  ]
 }
