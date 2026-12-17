@@ -19,48 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d2e4b20f80646e33": {
-   "title": "Bitcoin falls to $44K as stronger dollar and institutional fund outflows weigh on prices - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0Q5eWNVT1E3RVFCaXhYT1FGUHR3RzB6OFg2SWlmRml6NHljeXVfWVdTY1FkbFllQmlJNG5xR3BTRkRiZFpDOVRFM25jblBjLVFQSnB5RC1kRm1kRi00MHEwLTJqWnBaQnpmLUItTmtuR3lEaEppRTZZSzNIX0lkSFZYUjBDSVNBeU44bXJMSjJ4YTRPSjZfZ2RRdGt4aHVLQ2EydGdpbmVUcGYtajhzTWNnZ0xRZmxISmhfekJJcEh2Zw?oc=5",
-   "summary": "Bitcoin falls to $44K as stronger dollar and institutional fund outflows weigh on prices Anadolu Ajansı",
-   "published": 1797319642,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797319879,
-   "id": "d2e4b20f80646e33",
-   "score": -0.809,
-   "words": [
-    "falls",
-    "institutional",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "593afa053fa7dc54": {
-   "title": "Bitcoin News Today: BTC Price, ETF Exits, Metaplanet, 401(k) Rule? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeWRGaGZqelhLN3FjMS1oUHJRemJlT0xPUVZWQzJjUWF3WnVIX3hoRl84M3NRLWlJcWR5a3pmXzNxbzdBRklPYzJGM3BpU1JEN19lUFNyRGVjSDF4d2NWSk9QUlpRenFZbDJIMDFpNzFhWFo3MUNYRUJUdXAtT1FXZw?oc=5",
-   "summary": "Bitcoin News Today: BTC Price, ETF Exits, Metaplanet, 401(k) Rule? CoinGabbar",
-   "published": 1797319500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797319879,
-   "id": "593afa053fa7dc54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e7216656f71b073e": {
    "title": "Bitcoin Holders Move $39 Billion Out of Addresses Vulnerable to Quantum Attacks Since NSA Warning, Cuttin - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRHNMUDBXTUlxT3I4ODFZMnpmbEI0TXo0OGs1RERYRGtpUXpZTG1hUnYtZXZFVzFlVjhlWXo2WTFWUklzR1c2SVVrU09FNkwtUml3MkhVTXgwcXluSnRUS2lhRjhGNk8tN3JDcjdjTGJuRW1JQTBUbnAzMUY4YWQxeVdQd2hLbms3R0phT1pmb25wSU1ReW80b1Vzc0w1LUxJbWhCazVVZ0JsRXJ3QXVyWlhZTWhVUWhwMVZXNmdvYWZvb1l4UmhmckthbHE2ZkdHcndEYVRrSQ?oc=5",
@@ -116,82 +74,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a3df397ada4b39a": {
-   "title": "Why Crypto Market is Crashing Today Ahead of Key US PPI Data Release - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkUxRUZCRmdnVGtkNFAwd2didUZ0OU4tSFUzaVp5SlJyekJidUdVSmg5dFFEVlFpNTZNSzBHMkhJaC1qd012Ykd2cWZON1RyWUtiSmtLeEtITXo0RFc5ZlpMYnd4RGtNYXllTzNBZC0xU19lX0duTzBlWE5oMUJsYTU2eGo3VlNSTE9uTi13?oc=5",
-   "summary": "Why Crypto Market is Crashing Today Ahead of Key US PPI Data Release CoinGabbar",
-   "published": 1797319500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797320469,
-   "id": "3a3df397ada4b39a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f58918ea1d8fca2f": {
-   "title": "Avalanche (AVAX) Price Prediction: $5.48 tests $5.35 support as bearish structure holds - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNlVKZmFZdC1JM1U2WTdYcTRsOGdxRE5wajU4QXhLNUc4cjU0eXJNRFY4enFucVVSY1BBYUs2eXhTWVYzczMtZ0hhQUJzS2RYSGZIUENJOGU5U0pxeXMwRnJrUjB5UUJFMFh2a1FvUHYtTTE5bXI2ZmpscjJzWFgtQ21UVGVucU15LVE2VllIZzNlN21kTGFZ?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $5.48 tests $5.35 support as bearish structure holds blockchain.news",
-   "published": 1797319500,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797320469,
-   "id": "f58918ea1d8fca2f",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a2652c93bad5c344": {
-   "title": "Polkadot (DOT) Price Prediction: $0.55 Holds the Pivot as Futures Positioning Builds and Spot Momentum Stays Soft - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ29PQjExcU1KT1F0VzlZaE5mM3FVbTdjYkhoQVBVdVFkTm9MZXVYd2lWV0pSNFpRUGs5RzFvMjJ6ek5CRENOOHVqU3ZzSWpxdkE4NTZQaW5mM01kYWVBcDgxU01nX05Xak56dUU4dURHRmR0Y2dJNUhvUXkzUUp3bklCZlMyU21XUkIzMVJvdnVkakE?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: $0.55 Holds the Pivot as Futures Positioning Builds and Spot Momentum Stays Soft blockchain.news",
-   "published": 1797319560,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797320469,
-   "id": "a2652c93bad5c344",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f7e3805ffd82ce69": {
-   "title": "Chainlink (LINK) Trades at $6.82 as Oversold Signals Meet Weak Structure - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yTW5yRWxjM25raHh1ODRZU2puRXkyMERaSzJqdjhfSzZzWFNtQlVEMHVmUVpOWmh0WmRqN2djTzQtcnktcGFxSnJhQWltd2xwUGRjQmtvMDNrdw?oc=5",
-   "summary": "Chainlink (LINK) Trades at $6.82 as Oversold Signals Meet Weak Structure www.tokenpost.com",
-   "published": 1797319441,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797320469,
-   "id": "f7e3805ffd82ce69",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -503,25 +385,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ceb659a03969b340": {
-   "title": "Vitalik Buterin Proposes a New Security Target for Ethereum: Why 128 Bits May Not Be Enough - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTmU1Yi1ZTVAzeUVLTGxoRDFHUmFGQ25VNGN5bHZmV3VqblgtUjdCN25aVExVcFZqR2otNGFoUFBnM2NScDQ4c3JtUEVITGxxSDg3cDNTZ2NkdlhkM2FsMVNFbEE2MFJRTk11emtKWk9Sb3BsTXF2Y0RtNFNPbllxbmNJal9pQlhZSGExNmdYdlAyeTRMOUtMY2VfNkQxRjNVY25TRzV0bTI3S3RhYXZZeGl0OWdGY0FEcDdHYnpMX3M4ZHVXU18wWg?oc=5",
-   "summary": "Vitalik Buterin Proposes a New Security Target for Ethereum: Why 128 Bits May Not Be Enough Koin Bülteni",
-   "published": 1797319601,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797322852,
-   "id": "ceb659a03969b340",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "03f050d16a54b70e": {
    "title": "Massachusetts high court upholds injunction on Kalshi sports - Cryptonews",
@@ -35257,7 +35120,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c3ec2fc405b630a2": {
    "title": "Where Will Nvidia Stock Be at the End of 2027 After Its 49% Crash? - The Motley Fool",
@@ -62502,7 +62365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4db5dd7bf974322e": {
    "title": "1 IMFINE to BNB - im fine to Binance Coin Live Exchange Rate - Bleap",
@@ -65077,7 +64940,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "02cb649976a9a8c4": {
    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
@@ -65136,7 +64999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8a1cd6f7da86bf7c": {
    "title": "Dogecoin price on Dec 16, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -65492,7 +65355,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "100761c899a64447": {
    "title": "INK Token Preview Reveals Q1 2027 Launch and Allocation Plan - CoinGabbar",
@@ -67254,7 +67117,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "2993872b9c3089e8": {
    "title": "1 ETH to XYY - Ethereum to 喜羊羊 Live Exchange Rate - Bleap",
@@ -67745,6 +67608,158 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3058307e74d997bc": {
+   "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
+   "link": "https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc",
+   "summary": "The custodian says about $342 million never left its addresses. A November court order set a Jan. 29 status conference in the forfeiture case.",
+   "published": 1797492244,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797492470,
+   "id": "3058307e74d997bc",
+   "score": -0.604,
+   "words": [
+    "frozen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34f308f5077beabb": {
+   "title": "Schiff warns of Bitcoin halving to $25,000 within weeks as institutional分歧 intensifies - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHc0dWY1NDJZYUNyeXdzQW9RMElEeXRUaVZsTklDRnNiM2RYWFdicTliSEZGanhSelFJbFZ2WjFia0kwWVVBUDRDT2hVcWVLRms4SHBlS09JMzVhY0FlUzZ3TWgySXYyaWdHOFN3azd3V0U3Q0FYQzdnVUpYdGtSSF9UVzYyVGdLMGVWREJrd2RKRUVVb0xDejU2QTJKMkhWdWc?oc=5",
+   "summary": "Schiff warns of Bitcoin halving to $25,000 within weeks as institutional分歧 intensifies Moomoo",
+   "published": 1797476600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797492470,
+   "id": "34f308f5077beabb",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d41ead48eff68203": {
+   "title": "1 LOGX to XRP - LogX Network to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QdDBBcUd1bmV0MXpQMEVYSDE0VnoybGMyc2hlMG1FZk40TnpiUnNUbkFoWW5rLXZQYVY2R09UaWJobnVFSWJQMFpTWFRIZFNQWHVEVzlVWndIbFU?oc=5",
+   "summary": "1 LOGX to XRP - LogX Network to Ripple Live Exchange Rate Bleap",
+   "published": 1797467717,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797492470,
+   "id": "d41ead48eff68203",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1d201f5d85b88f14": {
+   "title": "Valour DVIO AMC Launches With Exposure to 50 Digital Assets - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oNXcwM2JGY0tjZU5PU2FramlySVNULUM2ZmRXVXBQc2VDWUExTjVfbDloOU54ckpBcmtEZGp0TktIS0hRQVIyWGRleFJkZXlMdjFPbVZhYzY0WjNuTFZ1SU0zQkp6dllXNUJMVTNrU09BQV9jZk1lUWln?oc=5",
+   "summary": "Valour DVIO AMC Launches With Exposure to 50 Digital Assets CoinGabbar",
+   "published": 1797491160,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797492470,
+   "id": "1d201f5d85b88f14",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc725536bd98652d": {
+   "title": "Chainlink (LINK) Price Prediction: Rebound to $7.38 faces $7.62 resistance as Chainlink expands NYSE data coverage - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlhWR2l3WHdZVl8zS3Ffelc1LWk4WDBudWJGM2NZOEUtaVREYVY3eW9hYzRwOG9JU3RqVUNMT29jcDRBbWpMU1BHdUUwZVZjeGtmczRXUFRQRnJncnlYZmJMYUlCQ0VkQWRRWkNEZVNMbS1tY1ZhQmI2bGlibTdNSjh5MGtzU1B5LWxGSVZSWGhiOFNLbmFIUERkSQ?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: Rebound to $7.38 faces $7.62 resistance as Chainlink expands NYSE data coverage Blockchain News",
+   "published": 1797491760,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797492470,
+   "id": "bc725536bd98652d",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd388ab7d8478d4a": {
+   "title": "Highest temperature in Denver on Dec 17, 2026? - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZnRQM1N2cDBMbXBYcHkzN0lyTzdDaGR6emliYWlqSHBsdWFlS0MteDI3RzNYM1dEZTd3Tl9IWUtOa0tkbnMtaWo2VGk1NDVBQ29kd0lhUnlfRzRQejN5bkk5Rnhodmh3YkU4RDZIRGpneFVyQTlnZ21UeUhja2U4OWRkQmtFdzQ5bkNZMm9NM1ZUaFR3akJlZGRUMndnQUVtd1l4MThfTQ?oc=5",
+   "summary": "Highest temperature in Denver on Dec 17, 2026? Coinbase",
+   "published": 1797484870,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797492470,
+   "id": "dd388ab7d8478d4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5c1cc1bdf7de8a11": {
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
+   "summary": "Europe’s major central banks poised to follow the Fed with year-end rate hikes CNBC",
+   "published": 1797465660,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797492470,
+   "id": "5c1cc1bdf7de8a11",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b976fb25de16e290": {
+   "title": "Forex Today: Investors gear up for ECB and BoE interest rate decisions - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWThzY2Z3U253dVZEYVVmeXRJMXUtR0dTZW5SZlZuYWdjdngtOEEzRjUtcWpKUFFNdkZxeVhSdzhfRzY3VXJrZkpwbzAzZlhhUEhyWHNCQzlYLXVzYlBHQTBlS2xyTjJLaXk3djM1VkN1LUxNeEhhNUktY1RSM05TSWNYRnkyLTM2X2VweGE3VjJPdHN1VWJsUU5OZmlERkxSWk5Iaks0RHFTV091cTJmdU93?oc=5",
+   "summary": "Forex Today: Investors gear up for ECB and BoE interest rate decisions FXStreet",
+   "published": 1797491933,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797492470,
+   "id": "b976fb25de16e290",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
