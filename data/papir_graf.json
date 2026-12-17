@@ -2,59 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 69,
-   "coin": "DOGE",
-   "direction": "long",
-   "entry": 0.04466982,
-   "sl": 0.04466982,
-   "sl_initial": 0.04415113663722707,
-   "tp1": 0.0454478450441594,
-   "tp2": 0.04570718672554586,
-   "tp": 0.04570718672554586,
-   "qty": 17548.005590198332,
-   "qty_open": 8774.002795099166,
-   "risk_usd": 10.19,
-   "notional": 783.87,
-   "entry_ts": 1797473466,
-   "checked": 1797495070,
-   "reason": "„Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwind“; sentiment DOGE +0,05 (11 zpráv za 24 h); trend: cena 0,0447 $ nad 50h průměrem 0,0438 $; RSI 14: 70",
-   "quality": 75,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.83,
-   "unrealized": 13.44,
-   "last_price": 0.04552,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwinds - www.tmgm.com",
-   "fees": 0.591313,
-   "slippage": 0.236525,
-   "funding": 0.019202,
-   "funding_ts": 1797494400,
-   "trailing": false,
-   "atr": 0.0003457889085152881,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +2.3 ATR"
-    }
-   },
-   "base_risk_usd": 10.19,
-   "tp1_ts": 1797489960
-  },
-  {
    "id": 70,
    "coin": "BNB",
    "direction": "long",
@@ -69,15 +16,15 @@
    "risk_usd": 10.34,
    "notional": 1008.35,
    "entry_ts": 1797490260,
-   "checked": 1797495070,
+   "checked": 1797495672,
    "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.26,
-   "last_price": 433.73,
+   "unrealized": -1.78,
+   "last_price": 434.37,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -4056,6 +4003,65 @@
    "gross_pnl": 31.43,
    "pnl": 28.97,
    "r": 1.42
+  },
+  {
+   "id": 69,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.04466982,
+   "sl": 0.04466982,
+   "sl_initial": 0.04415113663722707,
+   "tp1": 0.0454478450441594,
+   "tp2": 0.04570718672554586,
+   "tp": 0.04570718672554586,
+   "qty": 17548.005590198332,
+   "qty_open": 0.0,
+   "risk_usd": 10.19,
+   "notional": 783.87,
+   "entry_ts": 1797473466,
+   "checked": 1797495070,
+   "reason": "„Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwind“; sentiment DOGE +0,05 (11 zpráv za 24 h); trend: cena 0,0447 $ nad 50h průměrem 0,0438 $; RSI 14: 70",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.83,
+   "unrealized": 0.0,
+   "last_price": 0.04552,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Price Forecast: DOGE hints at a possible bullish reversal despite strong headwinds - www.tmgm.com",
+   "fees": 0.79183,
+   "slippage": 0.316732,
+   "funding": 0.019202,
+   "funding_ts": 1797494400,
+   "trailing": false,
+   "atr": 0.0003457889085152881,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.3 ATR"
+    }
+   },
+   "base_risk_usd": 10.19,
+   "tp1_ts": 1797489960,
+   "exit": 0.04570718672554586,
+   "exit_ts": 1797495300,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.93,
+   "pnl": 14.8,
+   "r": 1.45
   }
  ],
  "equity": [
@@ -5525,14 +5531,14 @@
   ],
   [
    1797495070,
-   2077.73
+   2080.57
   ]
  ],
  "next_id": 71,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797494505,
-  2077.84
+  1797495672,
+  2080.57
  ]
 }
