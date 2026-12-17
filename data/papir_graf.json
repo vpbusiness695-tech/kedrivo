@@ -2,59 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 72,
-   "coin": "AVAX",
-   "direction": "long",
-   "entry": 5.95,
-   "sl": 5.95,
-   "sl_initial": 5.881617284127653,
-   "tp1": 6.052574073808521,
-   "tp2": 6.086765431744695,
-   "tp": 6.086765431744695,
-   "qty": 275.3791412711199,
-   "qty_open": 137.68957063555996,
-   "risk_usd": 21.11,
-   "notional": 1638.51,
-   "entry_ts": 1797522084,
-   "checked": 1797548985,
-   "reason": "„Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing“; sentiment AVAX −0,01 (3 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,746 $; RSI 14: 62",
-   "quality": 92,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 14.12,
-   "unrealized": 16.64,
-   "last_price": 5.982,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing",
-   "fees": 1.235941,
-   "slippage": 0.494376,
-   "funding": 0.151994,
-   "funding_ts": 1797523200,
-   "trailing": false,
-   "atr": 0.04558847724823155,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.3 ATR"
-    }
-   },
-   "base_risk_usd": 21.11,
-   "tp1_ts": 1797527340
-  },
-  {
    "id": 73,
    "coin": "LTC",
    "direction": "long",
@@ -69,15 +16,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797548985,
+   "checked": 1797549686,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.11,
-   "last_price": 41.84,
+   "unrealized": 2.22,
+   "last_price": 41.63,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -102,6 +49,58 @@
     "A3": {
      "ok": true,
      "why": "BTC za 4 h +1.6 ATR"
+    }
+   },
+   "base_risk_usd": 10.56
+  },
+  {
+   "id": 75,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 439.91,
+   "sl": 436.0894635453821,
+   "sl_initial": 436.0894635453821,
+   "tp1": 445.6408046819269,
+   "tp2": 447.5510729092359,
+   "tp": 447.5510729092359,
+   "qty": 2.3820768335278557,
+   "qty_open": 2.3820768335278557,
+   "risk_usd": 10.56,
+   "notional": 1047.9,
+   "entry_ts": 1797549686,
+   "checked": 1797549686,
+   "reason": "„BNB Chain Sets Dec. 21 for Post-Quantum Signature Test“; sentiment BNB +0,03 (2 zpráv za 24 h); trend: cena 439,91 $ nad 50h průměrem 436,38 $; RSI 14: 47",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.73,
+   "last_price": 439.91,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "The Defiant",
+   "news_title": "BNB Chain Sets Dec. 21 for Post-Quantum Signature Test",
+   "fees": 0.52395,
+   "slippage": 0.20958,
+   "funding": 0.0,
+   "funding_ts": 1797549686,
+   "trailing": false,
+   "atr": 2.547024303078626,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -2.1 ATR – nelongovat altcoin"
     }
    },
    "base_risk_usd": 10.56
@@ -4291,6 +4290,65 @@
    "gross_pnl": -9.04,
    "pnl": -10.55,
    "r": -1.0
+  },
+  {
+   "id": 72,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 5.95,
+   "sl": 5.95,
+   "sl_initial": 5.881617284127653,
+   "tp1": 6.052574073808521,
+   "tp2": 6.086765431744695,
+   "tp": 6.086765431744695,
+   "qty": 275.3791412711199,
+   "qty_open": 0.0,
+   "risk_usd": 21.11,
+   "notional": 1638.51,
+   "entry_ts": 1797522084,
+   "checked": 1797548985,
+   "reason": "„Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing“; sentiment AVAX −0,01 (3 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,746 $; RSI 14: 62",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 14.12,
+   "unrealized": 0.0,
+   "last_price": 5.982,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Ava Labs launches Quill for quantum-resistant signatures on Avalanche - Crypto Briefing",
+   "fees": 1.645567,
+   "slippage": 0.658227,
+   "funding": 0.151994,
+   "funding_ts": 1797523200,
+   "trailing": false,
+   "atr": 0.04558847724823155,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    }
+   },
+   "base_risk_usd": 21.11,
+   "tp1_ts": 1797527340,
+   "exit": 5.95,
+   "exit_ts": 1797549686,
+   "exit_reason": "break-even",
+   "gross_pnl": 14.12,
+   "pnl": 11.66,
+   "r": 0.55
   }
  ],
  "equity": [
@@ -5812,14 +5870,14 @@
   ],
   [
    1797547185,
-   2122.39
+   2113.79
   ]
  ],
- "next_id": 75,
+ "next_id": 76,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797548985,
-  2122.39
+  1797549686,
+  2113.79
  ]
 }

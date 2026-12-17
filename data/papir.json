@@ -16,15 +16,15 @@
    "risk_usd": 20.3,
    "notional": 1532.94,
    "entry_ts": 1797547185,
-   "checked": 1797548985,
+   "checked": 1797549686,
    "reason": "„Bullish wins regulatory approval for $4.2 billion Equiniti acquisition - Crypto News“; sentiment SOL +0,32 (22 zpráv za 24 h); trend: cena 57,29 $ nad 50h průměrem 56,34 $; RSI 14: 50",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.55,
-   "last_price": 57.16,
+   "unrealized": -14.18,
+   "last_price": 56.8,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.15,
    "notional": 738.29,
    "entry_ts": 1797547185,
-   "checked": 1797548985,
+   "checked": 1797549686,
    "reason": "„Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io“; sentiment ADA +0,26 (15 zpráv za 24 h); trend: cena 0,1291 $ nad 50h průměrem 0,1259 $; RSI 14: 54",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.84,
-   "last_price": 0.129,
+   "unrealized": -4.28,
+   "last_price": 0.1284,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -6802,14 +6802,14 @@
   ],
   [
    1797547185,
-   2024.35
+   2011.28
   ]
  ],
  "next_id": 87,
  "streak_reset": 1797460380,
  "pause_until": 1797546780,
  "equity_last": [
-  1797548985,
-  2024.35
+  1797549686,
+  2011.28
  ]
 }
