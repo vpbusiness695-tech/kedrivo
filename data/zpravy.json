@@ -1,41 +1,5 @@
 {
  "articles": {
-  "018dffd95b3eb00f": {
-   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-   "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-   "published": 1797360363,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797360674,
-   "id": "018dffd95b3eb00f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "82879ec6425d7274": {
-   "title": "Anthropic Says AI Agent Hours Rose About 500-Fold",
-   "link": "https://thedefiant.io/frontier/ai/anthropic-says-ai-agent-hours-rose-about-500-fold",
-   "summary": "On Anthropic’s most-used internal platform, 38% of working agents were in teams of at least 100 in October. Bigger teams can speed up some tasks, but they also create more work to oversee.",
-   "published": 1797360347,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797360674,
-   "id": "82879ec6425d7274",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cf7e63f6fb9eeb9e": {
    "title": "Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOFlJZHRhd09VSXJ4dWhValVXMUN0YkJlY0FYR2ZVUTVsUGJ4Xzc1bDl1aE5MM2p6TUdidU8taWx2S2NmNkpIVWlONjBCMHE3dWxGVUFYUmxYaW44OFZiWS1lNTVUdW5ObWlOb1g0RG51Z0cxWEJhUGNDUUZ6SGRjYW9lSHpaZk1OODVVZTlHa0JHUndBZEc0V1p3a244VUlXNUk5V1NrZlBCQXlh?oc=5",
@@ -170,23 +134,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e7d0be6daa7ca30c": {
-   "title": "G20 Leaders Call for a Vibrant and Safe Digital-Assets Ecosystem - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11NjNTV0tsRTZndDBjMDRyMU9yV1c0UmR1a2lZWWNNY25TNHJOdWVyZU9CVGMxSTN5SHlMSFpTMXNmQk9aZXpVdE5tR3JiTGJlbjB0YjVUNHVETVk?oc=5",
-   "summary": "G20 Leaders Call for a Vibrant and Safe Digital-Assets Ecosystem www.tokenpost.com",
-   "published": 1797360569,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797361860,
-   "id": "e7d0be6daa7ca30c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -699,25 +646,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8412db9c72816d02": {
-   "title": "Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeTJ5bmE0U3hpZ01acjJqMlJSanp4dXcwaWdROVY1VWpaelExa0FMbEgwVklOLTVPVFVhRE9JdWwyNGoxeFB5U3JOZG9DcGVLSnJta1hhcmt6dHcxbFJpYzJBYWQwVlMtNHRfRWppZVJsN3VVOC05MEpOQk0tWGtMaVNIREZHMTU4akhHOC1SLTlkbFRITUdOVEVuMXBaY243b0FZU01GbDZkSlg4bWUwNzVFT0FNRlNZdU1iUTQzUGFiMHA4ZFNsMks1OGVqSWNCNW5pRWJiVlg2TW1wX1E?oc=5",
-   "summary": "Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin The Globe and Mail",
-   "published": 1797360562,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797364268,
-   "id": "8412db9c72816d02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "71ff0ac3b2b98717": {
    "title": "Bitcoin and Ethereum Prices Fall as U.S. Dollar Surges to 21-Month High - Gadget Review",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXVWOGcybUd6cDJHMEFTVFU2Y3ZCdXlrZXpCQlVCSHZmNnhGdHN1QnBwR3JyUjlycGxLVjY5d0NoZDkxY2ZuUkNWSGs4NkZzWnd4c1ljUEV2dmNDdGVyV3dEOW9UZ2lBX0VDVUZOZkRsUkdsb2lCclhfdEdSeERGM1hrNDhlRWJzZ2d3cTN6bjhWVV84R01nSWFpRF90Y3RG?oc=5",
@@ -957,23 +885,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9c3f851cd36399a0": {
-   "title": "Fed’s Williams says ‘some further tightening’ of US monetary policy likely - WNWN-FM",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEczQWtpeTlMOVY3ZGdhNGF3eXdPUGxXc1VOVTk1ZVJycEphellMTzBPNzhJbGl3Ny1vOVBlTjcyUlp1RnFCa0thWFhUcUctMHB2aElKSWp4VlpHbnlsZmVYNFNKR0RudGJDdTItZGUyUDByTmFqUnVSc3dFX1N1VVVRbWFwSzdYR094VEhsMFlOZnRQNUQ1SnNyYlNnc0dVLVF3ejdocTdLZw?oc=5",
-   "summary": "Fed’s Williams says ‘some further tightening’ of US monetary policy likely WNWN-FM",
-   "published": 1797360434,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797364891,
-   "id": "9c3f851cd36399a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "958d06c80c766388": {
    "title": "Is the US heading for a recession? Goldman raises its odds to 20% but does not expect one - Nacionale",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMXNYbDB0UDMzT1ctNEgyRzhMX3pWb3pwRGZNbzFZUnZVSnYwU055UGs3YU1CdU94aHhEYzhuTW5xanJ0S2xpWW1ZM0tZdUFyXzNOX1R5YXBfUUxwYnY4bnplZ0RkLW1Kc3BteFREM01MNU82SlZJTm5rS2FnRFVvalFobEl5d0FidmsxbGFBNzk4TFN5dVpJeUdOMzRfS0l2U0N6RG5JaFRJbTh1ZGVN?oc=5",
@@ -1206,23 +1117,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0cf372def9f44c4e": {
-   "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Raleigh News & Observer",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lWEZXcjhlUENaZ2RVQUh0UGpxM1REQmVZbHZSOXNpNnZaZy02NGtLU3VmeTZOb3RzVWxjOEdFanhzYzNpWXdJZVpMRGVDNTdWa3I3QzlMaDF6d1VTMG1XeUdnTVZyVldLUDVYd2pIOUNWdw?oc=5",
-   "summary": "Fed's Williams says 'some further tightening' of US monetary policy likely Raleigh News & Observer",
-   "published": 1797360371,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797365463,
-   "id": "0cf372def9f44c4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "fad345356f6d0de3": {
    "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
@@ -1693,23 +1587,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "1309013212fb4b9b": {
-   "title": "Fed's Williams says 'some further tightening' of US monetary policy likely - Hilton Head Island Packet",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3o3MEFaX2Ffb0htNTUxVXlWZ3g3dHV0ZzRpaERyUTdKYW55MmV5LVNOcUl1aS1QSU1lVEtDT1Utc0hsd29jWVdOTksyOVR0UVJ5R3Z6emV0WDR6SDYtWFFyZExheTQ4emd5eXZuRGdWZw?oc=5",
-   "summary": "Fed's Williams says 'some further tightening' of US monetary policy likely Hilton Head Island Packet",
-   "published": 1797360371,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797367061,
-   "id": "1309013212fb4b9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e842d067af9ae01d": {
    "title": "Fed's Williams says 'flow of data' will drive future policy decisions - Yahoo Finance",
@@ -6508,25 +6385,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "c2e08a8e567218fe": {
-   "title": "1 BNB to BRIT - Binance Coin to Britcoin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FemRhVzVGTVZTeVdzcWJVck9FSjYzRUFoVHV5NTZxZ0hQS09nTjEtQnM3TVdnSzFidFVybk5KNEREN0ZJdXEyS3d3RkdUYTA3TFd6RFdwUmpOZ2c?oc=5",
-   "summary": "1 BNB to BRIT - Binance Coin to Britcoin Live Exchange Rate Bleap",
-   "published": 1797360273,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797382263,
-   "id": "c2e08a8e567218fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "7f80015449501c5c": {
    "title": "Study Finds 410K Compromised Private Keys Controlling $6.5M in Crypto - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeUg5RG84bUZPMGtvYmpxQVVqb0N6d1N1VmZ5TWFpTXIzX1dWWW95b2dqUndqeTZiQU9iQWp2MWZET3FvM0tIUkxVS29YdjVHdFFTcU9XeXlCamNZRjlqVW5weEVvWDRmdkVuQnNjb0JLUW9YUzFwcllnXzJtbkRiRGpoQ24temRPLTlaNTJtSWxoRWFtV3RhaDlheWFPUW8tRlhCU1ZlRHM2QQ?oc=5",
@@ -6660,25 +6518,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "3f2ec3f78d7142d0": {
-   "title": "5 PIEVERSE to BNB - Pieverse Token to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJdTJQVmFYUzNzSE00OGZMN3pzenBrRTY3VmotaFluVEMyS3lXSkF4cXQ4bmFJMlNkU091OWFzLTJfN3liV2xuWllRb0RXSFFXRmV5ZXNqZUNOVklnd1ZNLUhjcW91b1VkZjhnYQ?oc=5",
-   "summary": "5 PIEVERSE to BNB - Pieverse Token to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797360150,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797382898,
-   "id": "3f2ec3f78d7142d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "6c794b5a3e7bdca1": {
    "title": "Tinubu expands crypto regulation council, drafts Police, EFCC, NIA - The Sun Nigeria",
@@ -28429,23 +28268,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "073bdd5543e9ef46": {
-   "title": "US banks are pushing for stricter crypto leverage limits and even 4x may be too high - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHRnX2d5T1VOU2phTzB2QjdHRklCWGtrQi1uVlNqdUtsQ2thSkNCanl0U0RnZHhuUmdrcXVfdlRiNEFhUGtYVzI4X1ZZZF9PY1ZXY0V3THR2cGUzVFFoa0o4anRaRVVxWFF4WF9LaTAzLUFrNHlXSEEtaFYyX0dzVVNaS2pfYnlVRVJjUDYzTm9pNUdVdWNOazQ3WjE2TlgyVnF4U2UzOGpuU1FqaGdzU3NLZml6NXh6NjM3UzJBMGw3aWVnVWhnYmRzNTJmOXhZdS1HMDdkMmRsdw?oc=5",
-   "summary": "US banks are pushing for stricter crypto leverage limits and even 4x may be too high WEEX",
-   "published": 1797360276,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797440501,
-   "id": "073bdd5543e9ef46",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8ae1d5f5ce7b0d2b": {
    "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah - WTVB",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkRZVEJJWDE2emtLdjR0bXdJU3A1NTY0d1VzYnlDNHFLdzV4a2JxRGlRMG5KeVkzSW1WNWRZVWllQWpRMDhwUzNGNi1Wd0lGbnFYa3JITmQyT1RRbkI1V3BYWE03TzJ3dEJSNjh5U2h4c3JhZUZiTEVHdFhZX2RFQm5IWVZ3M01xa2lZZ2RHdVRaUQ?oc=5",
@@ -29182,23 +29004,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b006c1dc32010bba": {
-   "title": "SEC Hosts Examinations Summit with CFTC, FINRA, and NFA - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84NGp3cVpsckR6MkgxenZ4Nkp6NnZRenk0bnFhQ2RLUlh2RDJ4NDVSb25wVV8yUEw1S0ktMlYxYTFFZmdEX01TVzJnX0wzNjlMWWx4M2s3b1I3bzJkYlJ4UzBaWUo0SnlIdXYyN190WktrbUEzcFE?oc=5",
-   "summary": "SEC Hosts Examinations Summit with CFTC, FINRA, and NFA Blockchain News",
-   "published": 1797360180,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797441645,
-   "id": "b006c1dc32010bba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -39854,7 +39659,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "05fc9fe27b1df2ba": {
    "title": "1 PERP to SOL - Perpetual Protocol to Solana Live Exchange Rate - Bleap",
@@ -48602,7 +48407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f2fec9f9e9476204": {
    "title": "Naira Weakens to N1,399/$1 at NFEM, N1,515/$1 at Parallel Market | - Business Post Nigeria",
@@ -68915,6 +68720,45 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "d84d0c2494bc76ac": {
+   "title": "Colorado Judge Drops USDT Freeze Requirement for Tether",
+   "link": "https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether",
+   "summary": "The judge found that the plaintiffs had not shown the court could compel the USDT issuer to act. The original order targeted an estimated $526 million across USDT and USDC.",
+   "published": 1797533206,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797533468,
+   "id": "d84d0c2494bc76ac",
+   "score": -0.762,
+   "words": [
+    "drops",
+    "freeze"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17867154e62903db": {
+   "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
+   "link": "https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models",
+   "summary": "Both previews handle up to 1 million tokens of context. Nano’s standard per-token rates on Mistral’s API are half of Flash’s, and some businesses need a separate license to self-host.",
+   "published": 1797532938,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797533468,
+   "id": "17867154e62903db",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
