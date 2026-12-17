@@ -16,15 +16,15 @@
    "risk_usd": 10.34,
    "notional": 1008.35,
    "entry_ts": 1797490260,
-   "checked": 1797516672,
+   "checked": 1797517262,
    "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment BNB −0,09 (6 zpráv za 24 h); trend: cena 434,79 $ nad 50h průměrem 428,04 $; RSI 14: 69",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.04,
-   "last_price": 437.31,
+   "unrealized": 2.44,
+   "last_price": 436.19,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -53,6 +53,59 @@
    },
    "base_risk_usd": 10.34,
    "orig": "papir_graf:70"
+  },
+  {
+   "id": 148,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.758504,
+   "sl": 0.7508276324418153,
+   "sl_initial": 0.7508276324418153,
+   "tp1": 0.7700185513372769,
+   "tp2": 0.7738567351163693,
+   "tp": 0.7738567351163693,
+   "qty": 1192.2443124972785,
+   "qty_open": 1192.2443124972785,
+   "risk_usd": 10.41,
+   "notional": 904.32,
+   "entry_ts": 1797517262,
+   "checked": 1797517262,
+   "reason": "„1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap“; sentiment XRP +0,05 (17 zpráv za 24 h); trend: cena 0,7585 $ nad 50h průměrem 0,7407 $; RSI 14: 59",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.63,
+   "last_price": 0.758504,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "1 SOAR to ETH - Strategic Oil American Reserve to Ethereum Live Exchange Rate - Bleap",
+   "fees": 0.452161,
+   "slippage": 0.180864,
+   "funding": 0.0,
+   "funding_ts": 1797517262,
+   "trailing": true,
+   "atr": 0.005117578372123114,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.1 ATR"
+    }
+   },
+   "base_risk_usd": 10.41,
+   "orig": "papir_graf:71"
   }
  ],
  "closed": [
@@ -10590,14 +10643,14 @@
   ],
   [
    1797514867,
-   2083.08
+   2079.85
   ]
  ],
- "next_id": 148,
+ "next_id": 149,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797516672,
-  2083.08
+  1797517262,
+  2079.85
  ]
 }
