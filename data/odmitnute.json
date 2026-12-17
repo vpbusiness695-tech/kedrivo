@@ -1,65 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 255,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.730267,
-   "sl": 0.7381294964420114,
-   "sl_initial": 0.7381294964420114,
-   "tp1": 0.7184732553369829,
-   "tp2": 0.7145420071159772,
-   "tp": 0.7145420071159772,
-   "qty": 2171.0560233743668,
-   "qty_open": 2171.0560233743668,
-   "risk_usd": 19.3,
-   "notional": 1585.45,
-   "entry_ts": 1797448259,
-   "checked": 1797468663,
-   "reason": "„Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com“; sentiment XRP −0,25 (17 zpráv za 24 h); trend: cena 0,7291 $ pod 50h průměrem 0,7390 $; RSI 14: 48",
-   "quality": 75,
-   "trend_ok": true,
-   "suggestion_id": "265",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -9.61,
-   "last_price": 0.7342,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com",
-   "fees": 0.792725,
-   "slippage": 0.31709,
-   "funding": -0.034107,
-   "funding_ts": 1797465600,
-   "trailing": false,
-   "atr": 0.005241664294674271,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.2 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "zprávy nepodporují short (sentiment −0,24), skóre kvality 52 < 60"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -16552,6 +16493,70 @@
    "gross_pnl": -8.55,
    "pnl": -9.58,
    "r": -0.99
+  },
+  {
+   "id": 255,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.730267,
+   "sl": 0.7381294964420114,
+   "sl_initial": 0.7381294964420114,
+   "tp1": 0.7184732553369829,
+   "tp2": 0.7145420071159772,
+   "tp": 0.7145420071159772,
+   "qty": 2171.0560233743668,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1585.45,
+   "entry_ts": 1797448259,
+   "checked": 1797468663,
+   "reason": "„Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com“; sentiment XRP −0,25 (17 zpráv za 24 h); trend: cena 0,7291 $ pod 50h průměrem 0,7390 $; RSI 14: 48",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "265",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7342,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple Price Forecast: XRP stays bearish amid falling whale outflows - www.tmgm.com",
+   "fees": 1.593985,
+   "slippage": 0.637594,
+   "funding": -0.034107,
+   "funding_ts": 1797465600,
+   "trailing": false,
+   "atr": 0.005241664294674271,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment −0,24), skóre kvality 52 < 60",
+   "exit": 0.7381294964420114,
+   "exit_ts": 1797469296,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.07,
+   "pnl": -19.27,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -18009,14 +18014,14 @@
   ],
   [
    1797466869,
-   1328.84
+   1319.18
   ]
  ],
  "next_id": 261,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797468663,
-  1328.84
+  1797469296,
+  1319.18
  ]
 }
