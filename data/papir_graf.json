@@ -16,15 +16,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797552101,
+   "checked": 1797552667,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.55,
-   "last_price": 41.07,
+   "unrealized": -4.45,
+   "last_price": 41.15,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -5880,14 +5880,14 @@
   ],
   [
    1797550786,
-   2096.19
+   2097.29
   ]
  ],
  "next_id": 76,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797552101,
-  2096.19
+  1797552667,
+  2097.29
  ]
 }
