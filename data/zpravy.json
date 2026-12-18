@@ -1,67 +1,5 @@
 {
  "articles": {
-  "5a66fdaf45b147f6": {
-   "title": "Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQzlPckpoVjgtUlNaS0ttUGRLNV9QTWI3Q0RqTHZ6dWNkMk9NTlNVNVIwV3FOZWdaYk8xWEkxQllqVW95QkdHdHV5X0NlUmY3NkhOS3FOaVRkSFpQQ0Z6N1cwZUNWSXYzUEdtRmYzQWxJTkRqNy1Nam1wU0ZtZ1lqSF9Gd1ZCV09lYTIzTFE0NkZTNjJXaGhnMlBHLUdTbmlkSTNR0gGjAUFVX3lxTE1DOU9ySmhWOC1SU1pLS21QZEs1X1BNYjdDRGpMdnp1Y2QyT01OU1U1UjBXcU5lZ1piTzFYSTFCWWpVb3lCR0d0dXlfQ2VSZjc2SE5LcU5pVGRIWlBDRno3VzBlQ1ZJdjNQR21GZjNBbElORGo3LU1qbXBTRm1nWWpIX0Z3VkJXT2VhMjNMUTQ2RlM2MldoaGcyUEctR1NuaWRJM1E?oc=5",
-   "summary": "Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain Coinpedia",
-   "published": 1797415875,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797416456,
-   "id": "5a66fdaf45b147f6",
-   "score": -0.751,
-   "words": [
-    "loss",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5e61b9bae7b4eb81": {
-   "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWUpmZWxoTFhRUDFiVFc2TExzSWhLS0N0T19jNkN0NVA0SzJZeVhtQmZLUFhrNTZ0cmNJNW1jOW4wN0trVVJReHJ5MjJ5Nm55QzViZk42OGRzOF95c08tVUR2RVFhRkJxRTlvZjVmLVZ2cmswTHM0MlRyRnZtSERjVVdIamk3Um1xUnN1WWdvUDBlMlhuM2F3Uk5ya21TNFdPcEZ3b3J1elFrRWVoNjJvek8wQnN5UElsR2c1MWxZYXQwVU9DZUQ1b2xPSld3VlFDX2RtSW41dm1HREV0SjdoN05JOTk4RnBCWEdRcw?oc=5",
-   "summary": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027 The Globe and Mail",
-   "published": 1797416039,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797416456,
-   "id": "5e61b9bae7b4eb81",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b55f616718ec589": {
-   "title": "Bitcoin fell to about $43,800 as weekly losses ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWMwYWt1d2dIbl9naE9kY0JQWEZDQ0dkLV9ZRmVpM1ZteEl4M0l2MVhOOHBIeXZweUl6bXFKUmk0TDVXNnk0WEpQc0FUZjJtZVhkRlRiVzVzSjNpWlZNOFYwSXM3dXVsSnllSXpQSjBSa0RNMEpaOWQ5dW5oRGw5VmF5Z1JRV1ZrOXVXaC02bWxPQQ?oc=5",
-   "summary": "Bitcoin fell to about $43,800 as weekly losses ... Pluang",
-   "published": 1797415913,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797416456,
-   "id": "4b55f616718ec589",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c738c07192f47516": {
    "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
    "link": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
@@ -155,23 +93,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57ffc2b4cc70dc18": {
-   "title": "Carl Icahn Lost About $9 Billion Before Admitting 'Don't Fight the Fed.' The Fed Is Raising Rates Again. Here's the Rule for a 68-Year-Old With $1 Million - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeHc5UmlHNG9CR2RVZlJabVUwM1B3ZVd6Nnl3QTUwSUNtRWpiN3pHWFZUaUpiUnd1b0hpaXFCZGNJcXBuZXc4cElYWl93eVNGQlhXVUxOaGtfZHlqT28yejl5QUtQTmMzQzF4ZVdYd2xyeUpuUXBMQ1dMWlV5Wjl1ZmM3Rnk1WDNYcnU2Q0VCX0U0UXhaT3ExSDRvMWo5T3hlbnJaNXFaeWNnSXE5QTlaSFhiSjRVZkhZVHNqZDZBSmRSU0h5V0dvcHlnbW1laXJBTTR3UFpQdEpvS3AwLUg4WXpJcTlQVV9yZXcwdkZEaG5WZHlOZU1VUXlkVzlMYWUxSWZRdHZhblZUU0RIeDdFYmozeXEzOXRFSlE?oc=5",
-   "summary": "Carl Icahn Lost About $9 Billion Before Admitting 'Don't Fight the Fed.' The Fed Is Raising Rates Again. Here's the Rule for a 68-Year-Old With $1 Million 24/7 Wall St.",
-   "published": 1797415920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797417088,
-   "id": "57ffc2b4cc70dc18",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -466,25 +387,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c0163ae60e724ec0": {
-   "title": "Silver (XAG) Forecast: Dollar Rally and Fed Rate Bets Keep Sellers in Control - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdERvNWRnUFFKNVJoX3h3d0RqUnZDcUhXazBHU3RrdVlIc1JQcEtvakRHRmVfMnhzOFFwT2JvSzFLUHFfMFNsMXRkQlNneVdvNGhXa3l5c21FdlpkSG11VTZHeHFXSlVFWVZiWWpNQlJWTE01WU1sNXRlZkFrd25jd3NqM0FpNDNPWURLSTlnd2g1OU8wN0xvZ3BjVXBORE8td0V4bWlPVjU2WVJOVTNpVHNiR1VELXN1RlJ5S3BUNFJuQ28?oc=5",
-   "summary": "Silver (XAG) Forecast: Dollar Rally and Fed Rate Bets Keep Sellers in Control FXEmpire",
-   "published": 1797416299,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797418261,
-   "id": "c0163ae60e724ec0",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4ee739d2d07a6cc2": {
    "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
    "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
@@ -540,29 +442,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
-  },
-  "b1836b2af317155a": {
-   "title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNm1ZTmFUbXVzdTVvOFVkZkIwdlJvazh0Rmw4LXJQYmZtWVNQanJVek03SVRqLVJld1ZzS2UtdWF4R2xvRzhiLWNZeW1ZTzJvRFYtSHNIV1BzWXNGMjFPSGl4TF96cXotNG5QbVpFbE5xWHMwQ3h6NF80cjlLUjJTcU1INER1MXZUTzJ5SHhEYWRXTlh5M014N2JHR3J0XzhCdjdqbEpiUjgwN082VkFObkxmTWFXMmxzMEFIdk80bG9RLVREOGhveDhUTExsN3Z5Tk04OTVkczdfa0E1VXVoVk4xN3dYMS1UMUFadHdpWkhKaUFqRTg5TWx3U1VKdDJxV0lYdHF4TkdJVHY1TGFJN211aw?oc=5",
-   "summary": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ TradingView",
-   "published": 1797416017,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797418892,
-   "id": "b1836b2af317155a",
-   "score": -0.998,
-   "words": [
-    "hacked",
-    "sell-off",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 2
   },
   "9d9e015d96a0a03b": {
@@ -1049,25 +928,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "50590457fecb5162": {
-   "title": "ETH price range on Dec 16, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVE3VHAtTTNZREdFMnc3NmpmOTNndGdKdGVZMXhYNTB3LWJUbWtVeF9nZFA4NzdZamMwejlIaW9naFZkVFlTVENFZjFJSnJTZjdtV09waVQ0a1Myc0V6WUZFNkJCTGhYbjF2RmxrdkRyTGpBVFhxRXcxV0x5S21OY2ppZFRfSE1aNk5SQmtUWWtpYW0zRURtREE0V05kcXpMdjgyOWZtdzRralE1VV81R1oxLWtSdw?oc=5",
-   "summary": "ETH price range on Dec 16, 2026 at 6am EST Crypto Prediction Market Robinhood",
-   "published": 1797415879,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797420673,
-   "id": "50590457fecb5162",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 30
-  },
   "6ec5612520cc6ec0": {
    "title": "Coinbase Lists New XRP, DOGE Trading Pairs for Indian Users - U.Today",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wVzYtWDZCUHN5LUF3X2liMkw4WkhsN0VtUnVlWEh0TGpRbUxKOVI3RTJTbHZHMDdhSnd6Y0VFd2dDeGlGa3RGbjQ0QTVOMFl1SE5GTWpkMzVQakNqc2ZaRnFhSUtDcmNDbE1GaC1EOE84STNud3FHUDVfNnFmakHSAYQBQVVfeXFMUEhhZDFjcjh6aVVjT1lxNXIyUWNCNE5zY1V2TDlLQUpVUHAwMm9Wd3NHZEppWkVzbkVKT1pWbXJDTllVeWd6LVNGVWxyMW94U013dE54b1IyRTAtamN1NXZIRXFfSFdrVk1PXzByTy1NZEFHMF9VRHdPcXFsNnB0RG0wMWVN?oc=5",
@@ -1202,29 +1062,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f1fa49d4abbfef15": {
-   "title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVy1tTU83S2d5M3dReGZsNjBqdVBXc05tRVVoU3pjUUR2YTZoNzg3UnZNaXRrMlZnbHU4ZFhwcVZiTDd6ejl0UUVEQVVXX3NiZmpKMkNYQjZKSnpYZHpiTG4yc1ZIRmJxODZkaS1fdkpHUGNzNnZPY2tEM1Zfc0JxWmI1QlptQXRXMjdYNE45V0ppbTN3dGc?oc=5",
-   "summary": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ Yahoo Finance",
-   "published": 1797416017,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797421855,
-   "id": "f1fa49d4abbfef15",
-   "score": -0.998,
-   "words": [
-    "hacked",
-    "sell-off",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "65150f7fa41c5af2": {
    "title": "Bitcoin Christmas Rally: $43,800, Hayes and BitMine - shattered.io",
@@ -2538,28 +2375,6 @@
    "score": -0.537,
    "words": [
     "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f6b8e278fe244570": {
-   "title": "Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVh1WERpZXUzcTUycDBMOUw4U0lVSkl2VjFHMGlmSkFqcUZzbDB1VDJ0eVpSYTBnRm9oZ0V6ZEpicTRVM29QdWl5UGdPZDNhRkdjbnZNUmpZWVVNczdfd1hPYWVfSERKTW5XNnRac0tzQjRBNVJyMmt0SXV0VC04QllHTDZTWERteGFiUVJhQjBaZ1ZQSmZfSjF1cl9wZ9IBowFBVV95cUxNQzlPckpoVjgtUlNaS0ttUGRLNV9QTWI3Q0RqTHZ6dWNkMk9NTlNVNVIwV3FOZWdaYk8xWEkxQllqVW95QkdHdHV5X0NlUmY3NkhOS3FOaVRkSFpQQ0Z6N1cwZUNWSXYzUEdtRmYzQWxJTkRqNy1Nam1wU0ZtZ1lqSF9Gd1ZCV09lYTIzTFE0NkZTNjJXaGhnMlBHLUdTbmlkSTNR?oc=5",
-   "summary": "Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain Coinpedia",
-   "published": 1797416044,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797424859,
-   "id": "f6b8e278fe244570",
-   "score": -0.751,
-   "words": [
-    "loss",
-    "warns"
    ],
    "coins": [
     "BTC"
@@ -5997,25 +5812,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c4517ca220d0abc": {
-   "title": "Best Crypto Exchanges to Buy Bitcoin: 5 Named, 0 Fees - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOElCNThZZmVtTkVsaVlmX1JCUHJkLVRGSHE2ZGdhQW9Xc2NSTmRXTExPVFQtMWtZUU1DN2dwMGNTb0xMNXN1X0N3NkFRSTBnS3VXSUdadUZFYWJfRHZaeFlva29lYU40Z3RtQk1hLThpdXplYmhWdU5oNEJaV3F1XzhPejBWaWZ6UEN4Wk5QcXZ2SWtnZVFGcjE3VVozTm1QTjBORS04ejg?oc=5",
-   "summary": "Best Crypto Exchanges to Buy Bitcoin: 5 Named, 0 Fees shattered.io",
-   "published": 1797416276,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797433872,
-   "id": "9c4517ca220d0abc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -17346,28 +17142,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "ed1801c53e471883": {
-   "title": "XRP Ledger Takes the Lead in Ondo’s Treasury Fund as Ethereum Loses Ground, With $5.37 XRP Target in Sight - ZyCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yNHh5QnVlQUIxeHFSNHdTSmxXNkZnN1lVQmlRVVJZUy10ODZ5VzFxZlJyeS1Ydjl6ekNxSzlzZEJLeEVtSDl1ZUo3TUM4bkZsU3JRT281c1lVVkFKY05NMkZaTU5WNzJBS091UU9XOTNOZnNSVEE?oc=5",
-   "summary": "XRP Ledger Takes the Lead in Ondo’s Treasury Fund as Ethereum Loses Ground, With $5.37 XRP Target in Sight ZyCrypto",
-   "published": 1797416068,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797459662,
-   "id": "ed1801c53e471883",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f709faefe89161f2": {
    "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool",
@@ -58405,7 +58179,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "63e7d3375fb776d4": {
    "title": "1 CPR to BNB - CPR Sheep to Binance Coin Live Exchange Rate - Bleap",
@@ -58672,7 +58446,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "2dfd6ef1530d2324": {
    "title": "1 NIUNIU to XRP - 牛牛 to Ripple Live Exchange Rate - Bleap",
@@ -58691,7 +58465,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b7ec12486a76cf2d": {
    "title": "1 PABLITO to XRP - Pablito to Ripple Live Exchange Rate - Bleap",
@@ -58998,7 +58772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c622673e300db5ed": {
    "title": "1 SOL to PABLO - Solana to Justice for Pablo Live Exchange Rate - Bleap",
@@ -60193,7 +59967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3b66ef2113df0a30": {
    "title": "1 EDEL to SOL - Edel to Solana Live Exchange Rate - Bleap",
@@ -60212,7 +59986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6f1ead8313e5019e": {
    "title": "1 SOL to BASECAT - Solana to Basecat Live Exchange Rate - Bleap",
@@ -60231,7 +60005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c8b0c78a4af40645": {
    "title": "1 MIKOL to SOL - Mikol to Solana Live Exchange Rate - Bleap",
@@ -60755,7 +60529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "49acca750515b77a": {
    "title": "1 GUISE to XRP - Guise to Ripple Live Exchange Rate - Bleap",
@@ -61610,7 +61384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1cd1a7ef41662370": {
    "title": "1 SUE to XRP - 施工猫 (Construction Cat) to Ripple Live Exchange Rate - Bleap",
@@ -62090,7 +61864,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "98fd0fe9623729bf": {
    "title": "1 VSTB to BNB - Vistra Corp (bStocks Tokenized Stock) to Binance Coin Live Exchange Rate - Bleap",
@@ -62584,7 +62358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "1d23f4c990e0d65f": {
    "title": "Chainlink brings S&P stablecoin ratings to Canton, USDT gets the weakest score - CryptoTicker.io",
@@ -65017,7 +64791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "d289d3a08055db5c": {
    "title": "1 BROKAGENC to BNB - Brok AgenC to Binance Coin Live Exchange Rate - Bleap",
@@ -65267,7 +65041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9d2765958acaa1e3": {
    "title": "1 DOG to SOL - The Endless Runner to Solana Live Exchange Rate - Bleap",
@@ -65546,7 +65320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "87b1714620be3d85": {
    "title": "1 SOL to FOMOCAT - Solana to 🐈‍⬛ Fomo Cat 🐈‍⬛ Live Exchange Rate - Bleap",
@@ -65584,7 +65358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5d824907054158be": {
    "title": "XRP price at Dec 18, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -66334,7 +66108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a2e7fbf7c634f7db": {
    "title": "1 SOL to TATSU - Solana to Tatsu Live Exchange Rate - Bleap",
@@ -66700,7 +66474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "610902a4ed7da47b": {
    "title": "1 MUBARAKAH to XRP - Mubarakah to Ripple Live Exchange Rate - Bleap",
@@ -67703,7 +67477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ce9181fb4c2cf222": {
    "title": "1 NYAA to XRP - Nyaa-Chan to Ripple Live Exchange Rate - Bleap",
@@ -68544,7 +68318,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ed08b83861b008ab": {
    "title": "1 CLAUDE to SOL - The Friendly Dog to Solana Live Exchange Rate - Bleap",
@@ -69011,6 +68785,156 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "3589bf8e079eadb1": {
+   "title": "50 SOL to CRO - Solana to Cronos Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PMDkzZ2NXNDQ4R0N4QlFtUnc5Z1NEODlhckVSeHBoNFNKc0FnSUhoUi12R09CTDVNOV9rU25Jbkt3ZEZJZXBIZ3BnQng0VGlBaWNOV21VNmc2bEVYWXBiS05FMW9GWWM?oc=5",
+   "summary": "50 SOL to CRO - Solana to Cronos Live Exchange Rate Bleap",
+   "published": 1797576038,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797589267,
+   "id": "3589bf8e079eadb1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "9cedcf46e8cf4bfc": {
+   "title": "1,000 HYPE to SOL - Hyperliquid to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5veUgtRjJ1YlNEamtVSTBoMkEtaHZObW9xVEVqemRwcGZfbWswSWdlbXdTVlgzcXF5S1lwcEtvMzNIZDZNbERVY25YbUp1cDVjcXBtanZsMF9LME5uVWFHNE9fcld3SlhIOGdz?oc=5",
+   "summary": "1,000 HYPE to SOL - Hyperliquid to Solana Live Exchange Rate Bleap",
+   "published": 1797571950,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797589267,
+   "id": "9cedcf46e8cf4bfc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "eef6555e509630bc": {
+   "title": "100 BNB to PIEVERSE - Binance Coin to Pieverse Token Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jVjFwVUZLS2NENm5sZEJuZ2hXZV9ZSDhfbWNhY1lSWDBpX2oxa1VSRHhVNzhuUVUwZjBVejZBVm4xT0Y2T1dFUnBFWXJrVV82S052T29ianZOOGNXR29fR0FiTVNwU1A3SmdZVGNSWQ?oc=5",
+   "summary": "100 BNB to PIEVERSE - Binance Coin to Pieverse Token Live Exchange Rate Bleap",
+   "published": 1797568506,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797589267,
+   "id": "eef6555e509630bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "f8c0b541fd24ee18": {
+   "title": "Daniel Keller Retirement: Flux Co-Founder Steps Down as CEO - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWdJSTJENDhpUFJ0TnJGT1FUdkZpVmxnZXVSYlp3UGFySVF0cWRZQy1VaXlNNndkNUludmlqM0tUaEF5QWdHbjFyemhibURjYTU1MzZ6dk9SWFdxdlFEd0M0WXN5dDVDSFVCUnFVWFZ0cW9MeWhWd3RWcDlpWmhaSklybmw?oc=5",
+   "summary": "Daniel Keller Retirement: Flux Co-Founder Steps Down as CEO CoinGabbar",
+   "published": 1797588060,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797589267,
+   "id": "f8c0b541fd24ee18",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "172283fbfa2c65dc": {
+   "title": "What Is Web3 and How Does It Differ From the Current Internet? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGdVaU84dVJMczliY0FjLUFtcjNwTTBEUFBseDMzTmgxYTB3WU1MU09IQlI2QVZrQ29jZEE3MzM1dkZVRlVDN0FmZDZNckpOUHc2MlpHZzNLcmdUWERtWWNXVUtxZ3VkeFluTUtrdGpqa0ROU1pKb041YWlRT2wtQjVTWUlLX19jaC1KTUhxemY?oc=5",
+   "summary": "What Is Web3 and How Does It Differ From the Current Internet? CoinGabbar",
+   "published": 1797586260,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797589267,
+   "id": "172283fbfa2c65dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8f656dd2d69e01e": {
+   "title": "Cardano Funding Rate Turns Positive as Its Weekly Recovery Continues - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kcVh5a21lYVZ6SFZUWUFkZWtLZjlFSzlNQ0o5aFM5aXhaUUlhaHdaTnU4QXBQQ2tSaHVjQ2FTSFRvRXpBQXFyWFNEcnBNYlBWX1VWU1YyTXViUQ?oc=5",
+   "summary": "Cardano Funding Rate Turns Positive as Its Weekly Recovery Continues www.tokenpost.com",
+   "published": 1797587543,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797589267,
+   "id": "f8f656dd2d69e01e",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ea81f3f444c1821": {
+   "title": "Convert 1 SAR (Saudi Riyal) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Md2lDX3l0dFZjU1h3dG55TmpubVFsUnBxZ3VFMUpXT2N3azJEUkdqQ014QmZlSGtCZTktazJ3eXQ5aTgxdDE3U1pJd0lSQjU2V3pQYVYtWXJ6QQ?oc=5",
+   "summary": "Convert 1 SAR (Saudi Riyal) to LTC (Litecoin) Bybit",
+   "published": 1797552000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797589267,
+   "id": "1ea81f3f444c1821",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36c0659ae7bf6038": {
+   "title": "Fed: Common front against inflation – Disagreements over interest rate trajectory - Ink.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzJFUUZPQk5vMDdvZDIwa1l2UFdBRzllWU1RckdKRE0xaUMwQ3JaSEVYRXpYY1dGZVVTazI0bWIyX3UxLVh1TThhaHVFc2wyWG81WUx1OUlPZDdIbjlhdzlYNmJ3SHRWVVZDaEJUQjZ0cWRNdnlqOVlMUnViVEwxSFlwTEhNV0FmeFo5YmdPYzNhX0JieWRKTFpJcUU1TFBQcGFNalNZR18xaXQ3aG0wSVhKUQ?oc=5",
+   "summary": "Fed: Common front against inflation – Disagreements over interest rate trajectory Ink.com",
+   "published": 1797580004,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797589267,
+   "id": "36c0659ae7bf6038",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
