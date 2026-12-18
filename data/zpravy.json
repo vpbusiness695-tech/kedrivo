@@ -1,122 +1,5 @@
 {
  "articles": {
-  "2fa0318a249da5ca": {
-   "title": "TON Wallets Add Optional Post-Quantum Backup Keys",
-   "link": "https://thedefiant.io/news/security/ton-wallets-add-optional-post-quantum-backup-keys",
-   "summary": "Gram Wallet and My Wallet can register the backups on TON’s live network. Validator tools are next, and the keys used to approve transfers haven’t changed.",
-   "published": 1797435184,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797435666,
-   "id": "2fa0318a249da5ca",
-   "score": 0.245,
-   "words": [
-    "approve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6288ae31c2990a01": {
-   "title": "Ethereum Faces 185% Climb to Reclaim $4,000 as Whales Stay on Sidelines - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52VFctdzhQQlN4SVJtM21yMlBEY09Oa2ZvWWh3Wlp3dVVudGEtZXJYMS0zUHdpT2h6eHM0eEx6cUI0djBPbkhKOEpVRG1ZUVE0cEp3a0t3Y3g1elNsZk1KRkd4WEdLdHBqUkNzMGFvOTJCYjBCMVE?oc=5",
-   "summary": "Ethereum Faces 185% Climb to Reclaim $4,000 as Whales Stay on Sidelines BigGo Finance",
-   "published": 1797435300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797435666,
-   "id": "6288ae31c2990a01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "02bb019fb85b50fe": {
-   "title": "Ethereum leads weekly gains in tokenized US T-bills with $377.7 million - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YTVdzT05zV3V2Q3RXSHo3RVJaaklrYWZTSU53b0hCQmZqZjEwYzNqUVVRQm41Um9HR3I3T0dhRTJOSTc1c1UwNXBkZlVKT0FyTVYyMkxFTXF4T2JMQTN6ZElPVVJBSGFFVWxFU3dEb0lrTHNoejZJ?oc=5",
-   "summary": "Ethereum leads weekly gains in tokenized US T-bills with $377.7 million Crypto Briefing",
-   "published": 1797435494,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797435666,
-   "id": "02bb019fb85b50fe",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67b8c2ee4de0a516": {
-   "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-   "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
-   "summary": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
-   "published": 1797435660,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797436267,
-   "id": "67b8c2ee4de0a516",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f643c5658e7fb2c": {
-   "title": "Ethereum price drops 7%: Can ETH defend $1,300 support? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1STEliSHpWRWlTT0JkTUVCWVNNdXJjcThlbFEtbnFLX3k1Q3hCZ3VWOG55UHNFaGtNTWFYMDFmNXN6dzVKRWNyRi1ndXphU24xVi12cW9Nd29nTGFUd3VqUVREN3RNMjBWVHlNY1hwOWZfNkhVelpuWThmcUhVRlU?oc=5",
-   "summary": "Ethereum price drops 7%: Can ETH defend $1,300 support? Crypto News",
-   "published": 1797435539,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797436267,
-   "id": "9f643c5658e7fb2c",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "29f09cc62b81e371": {
-   "title": "Nvidia leads Wall Street higher, even as most of the US stock market falls - Idaho State Journal",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGx0Y0NfNjl5VjNvb1JROFA0aW1lTUhQa0w1LWNtSmkxQm1pd0M3ZkZvMzhyV1FaV3d6UHV1c1JxUXRTUEQ0QzV1SHh2eVMxb3R0c09zZmZ0aVo1S0oyVEpMYWJ1VmtfNmRId183bDhqdFVOVVpaRWdsTjZlTEZLb1NaTDNIRHhrME5wMU9Pc3FFTjkxNzRoTVhoeUtES0MxcW1FZzlwR3BGUjh3SlFyMG9telE4QjQ5NlZZTXpWeDZodm1CX05iaFRLWC1ScGlCU2UwMUVQMWdZd3pTVW4xbi0yU2FZRXhyNW9vREUxN3BXZ2c?oc=5",
-   "summary": "Nvidia leads Wall Street higher, even as most of the US stock market falls Idaho State Journal",
-   "published": 1797435316,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797436267,
-   "id": "29f09cc62b81e371",
-   "score": -0.358,
-   "words": [
-    "falls",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "2de644d63d7fa58d": {
    "title": "Bitcoin Falls Further as Fed Rate Hike Bets Hit Sentiment: More Downside to Come? - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdi1aWWJFd1hXQjgzbkZyMWZKbHNvcnNUc3dfdjNobmZjSTVZbDBzZHgxLTBKTmhaT2thY01xQmpDdVltVmpCcFdqRjIzVElKVUhTa3BDbWM3UzZtZjdxZnZFbzQwSFFVaGViQXcxVEhpLTRfb2kzZ1dhblNjTXVWVHBVR3lCbGRzWlJTVEJZMW5oWjhLSURQaFllMGRJSDIwbFVSekU3bS1xZjc0Mk5QbWM4QmZZbjBMN0lhRHU0dXhSZw?oc=5",
@@ -383,25 +266,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0545138712ffc083": {
-   "title": "Glassnode says Bitcoin loss-selling has lasted eight months, shorter than past bear markets - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMmk2ODliRWpQNGJnOHU2enNKaXA1Rmh3TmVybDU1X2RVQkt0SUNnVVIteGwydWRJaGthQTJRTTFYZTlDdWpMc0RSQm1ZRWZzeFZaanNyc2FWU0lwOXZfaGo1RWlpQks0X1hZbzJkaUt1WDgzYjRPWkhTVld1Zl9EblU4b2JGOW9FcmpPTGNKZ2tzSVQ3VlVGYm1QdjkzbUw4aXJIZ0JGSVV6S0FtN0xUdEpSSUpmZ2JhQ2hudVgtZW1oTVllYmNTd1MwLThoRW5LaGx4d1hJYUcyUFRUSnEwQVhlTTdyMlZSRU1F?oc=5",
-   "summary": "Glassnode says Bitcoin loss-selling has lasted eight months, shorter than past bear markets TradingView",
-   "published": 1797435423,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797437463,
-   "id": "0545138712ffc083",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4199974cc08e16a2": {
    "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic’s open within 0.2% - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOam9iZGZJNkhPTlhidWNJUlJKQUFGbXpUb05RajJBdFZ5cXhJMXExeXFVSnZyY0JBU1FQRThSdlVTRVNpWHlKOTZrTkNwMHJiWEUxU2d2TzNFUlowMmNreXRWZW5wX19rZ0pVU3VnbVRqcjBPU1JBNC1uTFlZYklRM1ZJeDNSMExldlU4TmdSeEMtMUpYRERBeUY5RmliUmJXOVByUUEzVGIwMXN5M3dQRUJEMVNVcHRpRlJ6aWV6blBBY2prMjNr?oc=5",
@@ -495,26 +359,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "12fb8a8189c5b8aa": {
-   "title": "Nvidia leads Wall Street higher, even as most of the US stock market falls - Oskaloosa Herald",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSGlTcEkyOGQ0T2VkbUpwR1NPS1JlbWVjSWJBV0NBV2RIT3hkdWV3VGhTS0c3bVJUazFncnpXamQxYlVJYXRQRVBqTFlMRlR4M1RlS1ZMNFdIYWhCZ29XMWdUQkZHZUJJeHI5V3A4RXVHZFJqWFQ2ZHpZeEtDTGRnd0FWNEZEVThsRFdKQlN2LWN0d1k0Vi1HOTBPRXZIdy1USzhabi1KT2NEQmxWN3kxUEZkZlJWZ1hnQzBUcmxCWjhvYzJrNDlLZTZBamZ4TmtCbWVOUWtJSjM0QWl6ckhMOGtOMWNJYmh5bjdYc1ZiN0lPSzd6el9LcEdkT2M?oc=5",
-   "summary": "Nvidia leads Wall Street higher, even as most of the US stock market falls Oskaloosa Herald",
-   "published": 1797435316,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797437463,
-   "id": "12fb8a8189c5b8aa",
-   "score": -0.358,
-   "words": [
-    "falls",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9262e573b9d4b62f": {
    "title": "Top Fed official sees more tightening in 2027 - Taipei Times",
@@ -4100,25 +3944,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b72d50ad07b061a8": {
-   "title": "BNB price today, BNB to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IMjVMdjNhNHBEWFVBQ2cxbjY1NGdVeUlhdW1mNXk2ZXlzSk9fc1lIencwMGJxYUJaNEsxOWE2TFByUHhqclFWNWxNc2g5bUZkRGRR?oc=5",
-   "summary": "BNB price today, BNB to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1797435591,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797447691,
-   "id": "b72d50ad07b061a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b1ffdec9491f2bb0": {
    "title": "1 BNB to SFG - Binance Coin to 星铸 STARFORGE Live Exchange Rate - Bleap",
@@ -33277,7 +33102,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "308ebcb3ae2e6b65": {
    "title": "Nvidia Stock Hits a New Low. Where Does The Price Target Stand? - The Globe and Mail",
@@ -33330,7 +33155,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e9ceb3adbf86b631": {
    "title": "Gold edges higher as softer dollar offsets Fed rate hike bets - PrimeXBT",
@@ -34349,7 +34174,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c02f59765864480a": {
    "title": "Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast - The Globe and Mail",
@@ -35168,7 +34993,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5c4871ec41d271ed": {
    "title": "Fed's Goolsbee: AI-related price pressure overheating must be watched - FXStreet",
@@ -36262,7 +36087,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "4ebf7979d68cbdef": {
    "title": "Nvidia stock gains $300 billion in market value today: Why are NVDA shares rallying on December 17 after L - The Economic Times",
@@ -36318,7 +36143,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6eda889ba5c5e31f": {
    "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
@@ -38341,7 +38166,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "18d161be53346e5d": {
    "title": "Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast - The Globe and Mail",
@@ -40480,7 +40305,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "4e53b857841e39d9": {
    "title": "Fed’s Beth Hammack signals more rate hikes in 2027 as inflation risks persist; Goolsbee flags AI spending - The Economic Times",
@@ -40594,7 +40419,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "849e83cd28c0642c": {
    "title": "Convert 0.001 QAR (Qatari Rial) to AVAX (Avalanche) - Bybit",
@@ -40668,7 +40493,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "c1212ae39913b461": {
    "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
@@ -40856,7 +40681,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "9b0d1f1b981fd472": {
    "title": "After Weeks of Losses, AI Stocks Bounce Back - Morningstar",
@@ -43994,7 +43819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "a1b5ed3fc5996f5b": {
    "title": "1 TESLA SI to BNB - Tesla Super Intelligence to Binance Coin Live Exchange Rate - Bleap",
@@ -46280,7 +46105,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "29ac4dd07d4f748d": {
    "title": "1 ELECTRICIA to BNB - Electrician to Binance Coin Live Exchange Rate - Bleap",
@@ -47226,7 +47051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "b85b2b713a3c93a2": {
    "title": "1,000 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
@@ -47245,7 +47070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "fbfc191ca82f7da2": {
    "title": "XRP Price Prediction: XRP Could Recover to 80 Cents Before the Downtrend Resumes - Yahoo! Finance Canada",
@@ -49275,7 +49100,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "7ae1d70e072e32a0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Around This Major Coin - TradingView",
@@ -51138,7 +50963,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "885b818f82b39af6": {
    "title": "1 SOULJACOIN to BNB - Souljacoin to Binance Coin Live Exchange Rate - Bleap",
@@ -52695,7 +52520,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "7abf23dc7ce3a8ac": {
    "title": "XRP Price Prediction: XRP Could Recover to 80 Cents Before the Downtrend Resumes - Yahoo Finance",
@@ -56133,7 +55958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "45ef2277b3282139": {
    "title": "1 OWL to XRP - Owlto to Ripple Live Exchange Rate - Bleap",
@@ -65572,7 +65397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e71840c2a6b63721": {
    "title": "Bitcoin investors are sitting on more than $400 billion in paper losses - Quartz",
@@ -66291,7 +66116,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "563a5809d8c76339": {
    "title": "Silver Prices Today: What Investors Need to Know About Silver’s Latest Move - 24/7 Wall St.",
@@ -66369,7 +66194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "95f9d89dfb51e258": {
    "title": "1 MINTER to SOL - Minter to Solana Live Exchange Rate - Bleap",
@@ -66486,7 +66311,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bfd1b4144c211d6a": {
    "title": "1 BNB to TARIFFSDON - Binance Coin to Tax the world. Live Exchange Rate - Bleap",
@@ -66594,7 +66419,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a8b38a6355d634de": {
    "title": "Fed’s Williams says demand-driven inflation calls for tighter monetary policy – CNBC - WTAQ",
@@ -66611,7 +66436,256 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "eabe5b902aa82813": {
+   "title": "DWS Says Luxembourg Approved Its Tokenized Fund Structure",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/dws-says-luxembourg-approved-its-tokenized-fund-structure",
+   "summary": "DWS plans to issue shares of its first tokenized money market fund on Canton and Stellar for eligible institutions. The fund has yet to launch.",
+   "published": 1797608146,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "eabe5b902aa82813",
+   "score": 0.62,
+   "words": [
+    "approved",
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
+  },
+  "f7e7cfb3908234fc": {
+   "title": "Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeU9nZld1UjFwN0owWERmZlc5WHFYZUpHdVJWb0hKVTY1TlU1LXRYc1ZadkVLdENIVlNDWTBEUDh1U3JvYk05N1NEbUlkaUxwaGlqVS1WM2dEVU1mZzVnY0pXc2JmWFRlcmxMMnVkcUVITWNLNnlpWWRzMktSRGpjSXZpLXJBa0tNWUZMRG12RkRQYUxWLWc?oc=5",
+   "summary": "Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105 Yahoo Finance",
+   "published": 1797605593,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "f7e7cfb3908234fc",
+   "score": -0.588,
+   "words": [
+    "down",
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "537b9be6c13fb8eb": {
+   "title": "Bill Gates Issues Bitcoin Warning, Says “The A.I.s Have Made It Possible to Break Into” the Crypto Algorithm Bitcoin Relies On - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZVdJOVhNcFAxdy1zdll1OWZGdXFjbTBmZ1hVcXpLV1RJcHJFMmNCeDFwSm1GMnlySkdXeWhMNHN6b3dnRXhzVXk1RlBrQVpWS05zb0VPSjFINC1CTzVkcHpkc0o4eFVUdTZmSlc4b1N0eElkZXYzd0J3bU1nVVNKMlJHNUlTbFBKbTRFRUlzektMVExkbHExbHVHdU81cndOaFgtYnVjSUp4eFg1a19mdzM1S0Y5OHVsWHUyVGlaMVI2Y0hDSDlWbDhrWEs0RVBWYzR3cjZWWjNnMWt3Z3NpSFpkdG9JaHdjSDNXWkU5SV9SUElzZEVTUEFUVU5NVHFIU21uQ0Z0bXZISldoanl1bk40UU84MVNtVFNRdG0tMXpHYUhNLUxnUElITjI0OGs?oc=5",
+   "summary": "Bill Gates Issues Bitcoin Warning, Says “The A.I.s Have Made It Possible to Break Into” the Crypto Algorithm Bitcoin Relies On The Globe and Mail",
+   "published": 1797607355,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "537b9be6c13fb8eb",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8f60243a78fe292a": {
+   "title": "Hyperliquid's Bitcoin whales have held net short positions for 86 days, CryptoQuant says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTk9SUElkaGx0bW9GWmxhNU16Qm9UOEFHbFlfNDRGbXEyMEJ4MVlqMmd6X2h2Rl85c1A5aEkwOFFEWjJCRldISWVDRnlBZFBKc1JEYndqU05ITlJmek5Uc0F6bG1wMW9NX01wSlM5cEJodEU2eFUxOE44cGNiWUZJRjZyT1k0MXF0Wmg3dkk4eGllNjNqQmJJYzY5TTlTNk9QQ2pTbXZ3ajBoeFhPYXJFOU9ZM3QzWjk2WW1fZHFCNUtxRGg0cVJCOVBqZXRNdE1UWmNSWFk1MThVTUZJWUJiQUtmTW9JSHM?oc=5",
+   "summary": "Hyperliquid's Bitcoin whales have held net short positions for 86 days, CryptoQuant says TradingView",
+   "published": 1797607350,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "8f60243a78fe292a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bde26f7bc1480e52": {
+   "title": "Ethereum to Add Quantum-Resistant Account Migration Feature in Hegotá Upgrade - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xTUwzUWJxVW1FS0FmUno0OHpvRW9IZVR0RU54c3ZEajNKekpLUElHaExmTWRCN3pzR3RoWldrZEN0VHZQYTJRbkR4SEJQa3g2VTlQcQ?oc=5",
+   "summary": "Ethereum to Add Quantum-Resistant Account Migration Feature in Hegotá Upgrade bloomingbit",
+   "published": 1797608298,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "bde26f7bc1480e52",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "347f0ae8b9de3e82": {
+   "title": "Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YSXdDV0E0OHZPREdxRDJNYmZKQ2VNNENlQUY2VEFTY0FPQlZhUHdmYk1jUE5helpTT0dxQ01GTlFfV2hDSlVqaUJDQmE2bnBHdzFuMElvWGZ5dWVOcDhFSWxxeXViXzZZeTVqejZ4M0NmYldq?oc=5",
+   "summary": "Ethereum price rebounds 12% from weekly low, can ETH break $1,540? Crypto News",
+   "published": 1797607775,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "347f0ae8b9de3e82",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76349791069e2611": {
+   "title": "1 TPT to XRP - TokenPocket Token to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80QzBZb3FJQ01pTFNyNldELWZ3REVLVThUNnRCSENPYU4xMzNJZVFycjNVSkFnSzhZUEV4ZTdvYmZZSUducUJlQktoS3QtR3VRb1NBeV9yV2hTZw?oc=5",
+   "summary": "1 TPT to XRP - TokenPocket Token to Ripple Live Exchange Rate Bleap",
+   "published": 1797594296,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "76349791069e2611",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "cf8793aadfcd6673": {
+   "title": "Is The AI Boom Over? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oZXhnVk1qUVpuXzR1NGJQNUExdVV6dlYyY1R6WE5WMm1PN1oteUVTaXNCbDZUXzhUR3VIcmRsVFRJN0p0eEJJbTFJMGJtUnBiMVlzeXNOQWpoMkplU3JsYlJreGVQVGJLUDU3eg?oc=5",
+   "summary": "Is The AI Boom Over? 24/7 Wall St.",
+   "published": 1797536040,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "cf8793aadfcd6673",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ae729bf23f5c34b": {
+   "title": "TotalEnergies Dividend: Ex-Date 31 December 2026, €0.90 Paid 5 January 2027 - Admirals",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHdfWVpNWWVua0hLZk9OM1lIQ3duQllMSWg5XzY5UHVweTZtMGt2dVo4cTVicUZFZkRUQWZ2cmNwTENYUFNwLXhoc0ZYckZmbkVYVmtLSVZ6ZERwVHlwZGVkTFlNeW9WdVlvWUpybkJPRlZGTExrX3pITVRTTUVCY1EwdFR2UVFVQlVDbFdqcV9nbzNHVzZPRXBn?oc=5",
+   "summary": "TotalEnergies Dividend: Ex-Date 31 December 2026, €0.90 Paid 5 January 2027 Admirals",
+   "published": 1797599583,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "0ae729bf23f5c34b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3500c5e8dd6876d": {
+   "title": "Ondo Perps reportedly adds Chainlink pricing fo... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XYlFsOGFpU1RUd1QyZHF6ZTBMN2RzTHpETGFIMEFMdTI4bElIREJFcVY3clpiVWFyOXBfaDljaExWcEczSmowVlMxcmFwOFlFS0dsZnpsRF9SU2ltRERoeHRqb2swRDZKamF1YS1mWm51SEd0dEE?oc=5",
+   "summary": "Ondo Perps reportedly adds Chainlink pricing fo... Pluang",
+   "published": 1797545865,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797608488,
+   "id": "a3500c5e8dd6876d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3aa6ef3a5795514d": {
+   "title": "The Netherlands will tax unrealized crypto gains - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTdqMFZXZ3RGcGYzS2lpNVFPTnBvbVZaTUlGandzTkUwU2Z1RVRxVEdDTFpBR3hOYnIyMXB6aVRXLWh5aERZWnVDRUJ4elZwVnMtT3F4TGlHVy1hZHJFTFBmOVR6QVZZY3lTdkVkbzREY01aZVc4VkJRbXctTTB6dW5DRm9FeW5yT1BvMw?oc=5",
+   "summary": "The Netherlands will tax unrealized crypto gains Bit2Me News",
+   "published": 1797598822,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797608488,
+   "id": "3aa6ef3a5795514d",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4987823621d8419": {
+   "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUUdLVWFuVWw1WmdpUFVBTGFTQ3pmbmsyVHFZSl9raXpDYkF6VnA1V2o1emE4aUstblR5UE1DNU5fdnpZYVRhdk9WTy1YZldCdTExdTE0Tk14bjFPdlFiazF0eU1MSkQ5S3pVTGFrMVpXa21BSU9jZVA1bWFmUk8zallnWkhMMnhWWFJEbFQ1NUZ5bkVBVzhPSVh3Q1VOaHlweVhQaVFibUc0bjNiTHItZXlQX2NHOXBETWkxV1NIbFJmeVNxLXZWMzhMcl9lYlZmUDFocW5JOTRoMEFrcDdqU0V4UE5VVVVkTEF6WXo5ODdiOVNGY3U4?oc=5",
+   "summary": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? The Globe and Mail",
+   "published": 1797607770,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797608488,
+   "id": "a4987823621d8419",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e65a7bc6188b94f8": {
+   "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTZ3VWlaUGVWMnJOTV9SVXNUbjNvTVoyZjVTTUpEcnhNWTFNZzRnWFI0b1hhR3ZEUGFnUjBKVWJTbmZsQXgtNkVrUzdJS0YxdG5rTmZBaVFqMzhmVDRLejl5Y2pqT1U4a1M1RG9oUEtJZ0lHS0tZTFFKRzN4dXBrM21wZUVrYjl4OFlFVHYzXzhPdll5RTU4THVrNU5JQQ?oc=5",
+   "summary": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC Yahoo Finance",
+   "published": 1797607161,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797608488,
+   "id": "e65a7bc6188b94f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
