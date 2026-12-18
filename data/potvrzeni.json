@@ -58,8 +58,10 @@
    "direction": "long",
    "since": 1797624112,
    "until": 1797631312,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
@@ -129,8 +131,10 @@
    "direction": "long",
    "since": 1797627069,
    "until": 1797634269,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
