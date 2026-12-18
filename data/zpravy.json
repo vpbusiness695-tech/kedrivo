@@ -1,24 +1,5 @@
 {
  "articles": {
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1797400499,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797401456,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc010c22854007b5": {
    "title": "Strategy’s Bitcoin floor price risks and what could trigger forced selling - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNnJ5NnZLR3c4ajVHNThlYzJsOTFIdnFEeDl2NFN0cVNSZWhSVElNbEhQaEhGU0Rkb1p2WjhpYU4zcDhLZm9XUGFjT1V1a3Z2azZCellIaVhMelp5cDhFRE43aGtCNzVtb3hWZ0hRVXhCbDhHaVUzaEZOVnlKMTE1N0RhcXYtb2FXa3JYdDNNbUQyZjJ2bGhIdkxMNHpVUVlaekJyNjZVY1k3ZmJkTHdiZzlTM041RXBCdkJsR3d1YzBpUjhzb01LYVhsR1lMZ0dX?oc=5",
@@ -137,25 +118,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2052c99d2645cb94": {
-   "title": "Chainlink pushes NYSE data to 70+ chains, pressuring oracle rivals - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MUVlSSjB6RUtDcFdvOXpQd3VzNTh6ZkFVSVo4eUJnZU1kUjg3eVZGTGF0Tm10MmZNZGlnajBsWU5HY3ZzUms2TE9fOEp5T0VpQ25iSTVTYjZCNTBL?oc=5",
-   "summary": "Chainlink pushes NYSE data to 70+ chains, pressuring oracle rivals Cryptonews.net",
-   "published": 1797400725,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797402053,
-   "id": "2052c99d2645cb94",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd6adc1ac987e176": {
    "title": "Litecoin Price Forecast: Bullish momentum builds as derivatives underpin rebound - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONURYODR1MUg5Q1ZRU0otUzhjbzgwc2ZuYjlRQndpd0tsM0tFcDhsZEliVlNmclQwV1c3ZEV4dS1od2w0SGp6U1B3aG8zRTctQzBNOFJVWmNiNllwRnFtOHhIWExoMFA4Z1VUb0V2b3ZRcGZoTmJGM21NQjM3TGVrX0FyeDktRFZWaVdaWUFfQk1iTWdwbGxtYVE1ZkRyYUk4TFlBbGFra08wdFNQMkI3V2tmWWVSTXg3NWlYLVNhMjREamo1Nzc4aUtkTEdZVjlxTkRwbXlJSnMtZw?oc=5",
@@ -192,25 +154,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "76ea9fc58e6e132a": {
-   "title": "Gold prices fall as Fed rate-hike expectations weigh - Latest news from Azerbaijan",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQOXRKTWZnUDM2TThqeWpRUmc1Wlg0Q0ZMSk5uTFhzVWVpUmFvVEdqVlNaVnItODBqYVpDc1pWZDRlR1FZTFBraFpNQlNyYU1RZ0MyWTVGU3JXSzVuek9IWW5zWXpTRFhNYkM3MGhXd042bFJ5S0kxeUdqckFRQQ?oc=5",
-   "summary": "Gold prices fall as Fed rate-hike expectations weigh Latest news from Azerbaijan",
-   "published": 1797400888,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797402053,
-   "id": "76ea9fc58e6e132a",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -577,23 +520,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "bbd1ea1f75e900ca": {
-   "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TMmZLeENjTjFoQWZ6WHBpTm8tc3ozZmNBUGZpN2xaNHBTbXJDdHlQNTQ1c3JaSGpFZnpXX01DU0tuWFlHOHg0V3lITHJfSnVzVENnVnpZekc2RlAxWEpfNlZUN01nVDlDN004NGxnc28?oc=5",
-   "summary": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait BeInCrypto",
-   "published": 1797400800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797405062,
-   "id": "bbd1ea1f75e900ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "92934185f6929c25": {
    "title": "Nvidia Stock $119: China Chip Halt, Lowest Since May 2025 - FinanceFeeds",
@@ -1154,25 +1080,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0dcb6ad0c208b9e8": {
-   "title": "Nvidia Stock Falls 50% from October Peak as Jensen Huang Faces Investigations and US Export Restrictions Raise Concerns - Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRFlQaTNhRlFiUU1MeGVQNDZNWE9jcDBvNmFsNDBiVlI2b21QZklRVXJmaXFGQmF2cHRRMWRaVUJDQWhkeEEzQTlDSm1wanl5NEpKOVNlMlk2TUE4SWlkZDQ5ZW40dEcxVzcxMzNCcXl4TEd1aUQzeVFTQnhsQlByd2pLODQxbnBrQ0R4VUhlZnU0T21ORjZVekl4cnlhS1RmMkJXRXlNLWVyMklIeFNVcTBQamNIVGVMVXVzdkRpQUcxbzFtMU9mM2k5Mi1uRU10bW50SHhPcTNPNEZrd3Y1SHZNZjhLUU10RzREZjhJZ2xHd1NNSV9yQ0UzajlHb3FnQXc?oc=5",
-   "summary": "Nvidia Stock Falls 50% from October Peak as Jensen Huang Faces Investigations and US Export Restrictions Raise Concerns Kotak Neo",
-   "published": 1797400338,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797406856,
-   "id": "0dcb6ad0c208b9e8",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -16541,23 +16448,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fe51df0895454cd1": {
-   "title": "Nasdaq plans tokenized shares; SocGen, HK back crypto - CoinGeek",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOZjdMeFl1NEw5Ry01OHF4WE1qQ1JmVlpHNGx2a3J4NkUyOWM3NDJoeC1NVklNY1ZYSEw4M2ZURmJSc1hFWV9BQnlhLXdVWVRRQjhXT3Fsa0xwVmZRRW9YRjF2TjRVQ2JJeHE1QkNWUW90Ry1zSUM4cDg1U3BhUQ?oc=5",
-   "summary": "Nasdaq plans tokenized shares; SocGen, HK back crypto CoinGeek",
-   "published": 1797400800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797444663,
-   "id": "fe51df0895454cd1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "468bbe97a3c48b38": {
    "title": "South Korea Urged to Speed Up Digital-Asset Rules, Phase In Spot ETFs - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoQmkzSTBSMzBlZVh4YzRKSTV4ODd6MmxXR1U1Zy13WlVxTWtibHVKemVhUWY0aG1LSXREUnltSHFWTjBwUldSWUp4TGhQcDAwcTQwag?oc=5",
@@ -19723,28 +19613,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6d9776576b0eeb9c": {
-   "title": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ESXEtUTZ0UUphT0hWRnBBV0ZpNFEzVDlCQms1Zi14NTdmcFVzcEVFaWx3bUhOYVBLYm9URVhBM0NubGVKdE1rZktYZTB1YzlYRE9GbWVpZ3BscXcyYVhxNHdqNTREblNWVmtTY3JKNTdpYkVtdDdIcGo0R1BsUQ?oc=5",
-   "summary": "1 SOAR to SOL - Strategic Oil American Reserve to Solana Live Exchange Rate Bleap",
-   "published": 1797400598,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797450665,
-   "id": "6d9776576b0eeb9c",
-   "score": 0.929,
-   "words": [
-    "reserve",
-    "soar"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "252949b43dafa615": {
    "title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
@@ -40738,7 +40606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a1f0c00341ca0584": {
    "title": "Key facts: Bitcoin ETF outflows surged; four-session outflows continued; BlackRock's fund set record - TradingView",
@@ -52682,7 +52550,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a95c92802fb4fe42": {
    "title": "Ethereum's Lubin Sees 'Epic' Opportunity Amid AI Security Crisis - Cryptonews.net",
@@ -54230,7 +54098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "be8800565d849ee8": {
    "title": "Why Is a Senator Asking Ripple About Its Donation to Trump’s Ballroom? - AOL.com",
@@ -57107,7 +56975,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "849e83cd28c0642c": {
    "title": "Convert 0.001 QAR (Qatari Rial) to AVAX (Avalanche) - Bybit",
@@ -58770,7 +58638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e436d49e7d098065": {
    "title": "Convert 1000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -60507,7 +60375,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "a1b5ed3fc5996f5b": {
    "title": "1 TESLA SI to BNB - Tesla Super Intelligence to Binance Coin Live Exchange Rate - Bleap",
@@ -62139,7 +62007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "60d09394de17b0d5": {
    "title": "Ondo Perps adds Chainlink pricing across 16 US markets - grafa.com",
@@ -62421,7 +62289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1aa4aa2fc6e08e17": {
    "title": "Worldcoin Leads Top Crypto Gainers With a 16.26% Rise to $0.224 - www.tokenpost.com",
@@ -62755,7 +62623,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e8aa91cdc3865464": {
    "title": "1 FEVO to XRP - Flappy bird evolution to Ripple Live Exchange Rate - Bleap",
@@ -63739,7 +63607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b85b2b713a3c93a2": {
    "title": "1,000 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
@@ -63758,7 +63626,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "fbfc191ca82f7da2": {
    "title": "XRP Price Prediction: XRP Could Recover to 80 Cents Before the Downtrend Resumes - Yahoo! Finance Canada",
@@ -63777,7 +63645,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "130de33e75524dbf": {
    "title": "1 HASHAI to XRP - HashAI to Ripple Live Exchange Rate - Bleap",
@@ -63835,7 +63703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "2d644a3928f9f1aa": {
    "title": "XRP Ledger Post-Quantum Testing Advances as 4 Schemes Run on AlphaNet - BeInCrypto",
@@ -64162,7 +64030,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "580c15d6e30842b8": {
    "title": "Bank of Japan to raise rates to 31-year high, signal more hikes - Reuters",
@@ -65788,7 +65656,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "7ae1d70e072e32a0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Around This Major Coin - TradingView",
@@ -67689,7 +67557,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ac281f5bb5ec96dd": {
    "title": "XRP News Today: T. Rowe Price Lists XRP as Ledger Asset Transfers Rise - CoinGabbar",
@@ -68203,7 +68071,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8cd589e702fe5a28": {
    "title": "Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns - BeInCrypto",
@@ -69089,7 +68957,200 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
+  },
+  "b0a444d201e799ef": {
+   "title": "Crypto Firms Urge Ethereum to Keep Quantum-Safe Signature Options Open - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RVpTdEhkWlpmSVpacFJxd2h2YXdWdGtpQ0dDUDg3VDNkNkhNbWpxVi1EZW1JWjBCZGJkVXlTYzZIYXNlbXhjU1dTWGNPX0dFdWJ5NGxnckVDNU0?oc=5",
+   "summary": "Crypto Firms Urge Ethereum to Keep Quantum-Safe Signature Options Open www.tokenpost.com",
+   "published": 1797569340,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "b0a444d201e799ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "085224c972158e96": {
+   "title": "BOB Plans to Move Its Token and DAO to Ethereum, End Chain in 2027 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UeGJwUXFqcWJBc2RfWXhlRmdWU1FJNjJjWmRNcmpaRHVPMk1tZmVpd3cxazVzNENZVWZBQmZNSDgtUTZTNEpEUDRVVHJwbXZZLXRCUTAwaVpqTWs?oc=5",
+   "summary": "BOB Plans to Move Its Token and DAO to Ethereum, End Chain in 2027 www.tokenpost.com",
+   "published": 1797558660,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "085224c972158e96",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "871c9bf573bedad7": {
+   "title": "Vitalik Buterin Says Security Threats Are Bringing Ethereum Teams Together - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzWFFkUVk5cTFMTjRBQ0FnVWxya0ZaRG9nYXlhMWRYN0RqcUZud214dnFpa3NiTXI0TV9UQlFOb0FkWmxuaHFiZkJMaTJMOG9IUUtYeHZUc3NUdEk?oc=5",
+   "summary": "Vitalik Buterin Says Security Threats Are Bringing Ethereum Teams Together www.tokenpost.com",
+   "published": 1797552480,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "871c9bf573bedad7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1dfefc99e263adab": {
+   "title": "Ethereum Clients Propose 200 Million Default Gas Target After Upgrade - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xeUZfbU14RjJ4WHVXR3VMVERHX244ZUJncnFyTmZGRS1JX0FOTC12U29WZ3J0V3JlMHVpOGpGZktOVGZSdmhnZGhyemhuckpjdFJlRE5LN2JMUk0?oc=5",
+   "summary": "Ethereum Clients Propose 200 Million Default Gas Target After Upgrade www.tokenpost.com",
+   "published": 1797558600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "1dfefc99e263adab",
+   "score": -0.482,
+   "words": [
+    "default",
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd06ffcabd2d2ac4": {
+   "title": "Ethereum Sets Jan. 26, 2027, for Glamsterdam Mainnet Upgrade - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQTQ4S2hvV3dCU1JaMmVTdm9CbTFtWkFJb3ljZ3RwS1hfQXdSbVljZFNsbEpnZkVQMnNlN1lHN0h5WXZZTmQ3VnNFVHdvQkJBRlJPZDhLSnRqLU0?oc=5",
+   "summary": "Ethereum Sets Jan. 26, 2027, for Glamsterdam Mainnet Upgrade www.tokenpost.com",
+   "published": 1797556800,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "fd06ffcabd2d2ac4",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28b62249f0fff48e": {
+   "title": "1 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZUzU2MnFvSy0teFJzcV90MDJ6Zl9IMktvREZueUlXYTBkSEx3clVjeG5GNkNSdGNEaFNVWEtjRkEwMXU1TGVfM1B4cW5mS3NWSlp3SGd5R3dYZThLQnUybA?oc=5",
+   "summary": "1 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate Bleap",
+   "published": 1797560161,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "28b62249f0fff48e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "7abf23dc7ce3a8ac": {
+   "title": "XRP Price Prediction: XRP Could Recover to 80 Cents Before the Downtrend Resumes - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0xJa2FXM1ZUZVliZEluckhWN25tUWk3ZlNYWWlkV2xGN000bHM3WjFCQUs4dU5XYlZtUXJwTkZSV3FCMFVBNzF4TkdKLWZVWFl6WUpYSjQ1TE9udnVzalJRdzU1ekxKV2FxdDBoTTJ1cXQyWkNkOGFpdDlqMHpPRmp6My1iQlRXMjFvNmhhS3ZUX3JsMUFUUHhjOA?oc=5",
+   "summary": "XRP Price Prediction: XRP Could Recover to 80 Cents Before the Downtrend Resumes Yahoo Finance",
+   "published": 1797533826,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "7abf23dc7ce3a8ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "31f11ba9926dbf7a": {
+   "title": "Cardano price Today at 1:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53QkF4VFhlZzBpZkFJYXhzLTNURzdRUm5jdEZDMlQtY0RvdGc1M1ZCOU9uc3lULWl4MHBobDZPaUc3MjVtYW9DZmJPY1JaWXNJZ3VRNjVFX3A1cDBOS2Q3eVJBLVB0Ylc2ZkJrYWhiS2dpa3Bq?oc=5",
+   "summary": "Cardano price Today at 1:00 am ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1797573559,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797573689,
+   "id": "31f11ba9926dbf7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2c4a8ef85e59098b": {
+   "title": "New UK Crypto Regime: Trading Platforms, Admission To Trading And Market Abuse Regime - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNU1uQVVxZWhWNm1CMFNPMVRCdTNEbU9mSVV5cWtFS2c0VTZQNmstcTlVSzlvODRROUJrVVluUjRXM20tcFJhZDBobVpfSWdtRUZjeHY4ajhNcEh1VjdrallVdVE2aHo0amxSSXRoV1V2UFdwN2tZWjRUdDVwS3FuNmNqbmJQM0p4RmtfcDhUcFNzUDBNQndmYXlOWDNuYXJ3cnZxMVc4WElIZXZuZzVRd1V1TTlpZEJOTi1pYkZ3TzRtVzYtdjU1dU5RQXY2SDlxdHZsU19ycURIaEZublBULVpHWGFUenI5Njdv?oc=5",
+   "summary": "New UK Crypto Regime: Trading Platforms, Admission To Trading And Market Abuse Regime Legal 500",
+   "published": 1797548685,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797573689,
+   "id": "2c4a8ef85e59098b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69fda8431d317c76": {
+   "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2ctREdEWEhkS05DT2JqbENxYmYtVXRMR2F4TkpNR1kwNFZSZ2hFdkFRTlFLNnRrdml5YVUtaVVidWxMLTd4cjM0alhJVUZvRU9GSEdvc0Q5VS1sMHI4TkdpR2k5REVsbjIzRVBBZndPTkh2eGRVWEhwMExjV2RDc0FBSQ?oc=5",
+   "summary": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? Nasdaq",
+   "published": 1797571440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797573689,
+   "id": "69fda8431d317c76",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
