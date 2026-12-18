@@ -5319,8 +5319,8 @@
      "why": "BTC za 4 h -2.5 ATR – nelongovat altcoin"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 20.09,
@@ -6890,7 +6890,7 @@
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797555080,
+  1797555603,
   1979.2
  ]
 }
