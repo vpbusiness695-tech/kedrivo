@@ -151,12 +151,10 @@
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
-   "since": 1797540065,
-   "until": 1797547265,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797611487,
+   "until": 1797618687,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
@@ -172,6 +170,14 @@
    ],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "XRP-long": {
+   "coin": "XRP",
+   "direction": "long",
+   "since": 1797611487,
+   "until": 1797618687,
+   "status": null,
+   "trades": []
   }
  }
 }
