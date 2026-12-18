@@ -1,127 +1,5 @@
 {
  "articles": {
-  "98f63db51beba924": {
-   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-   "published": 1797410589,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797411064,
-   "id": "98f63db51beba924",
-   "score": -0.05,
-   "words": [
-    "fear",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "b11fb589d10cb863": {
-   "title": "Solana struggles near $55 as derivatives demand weakens - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTBXeTU2QXc0OHduaUl0dDUwbU1sZ2tDQzNGWl9pcmw2ZmJodjhTYUdFblVhSWhYUi1CWWxRQXJ2SnNvNG1oblZyVy16Y255bmdCZnVpRTFUUW9jSFFNblNMV3RBR3dLNnQtX1RNYU5XcGZuRTNRMk5YSmFDM2hVUTg2UkIyZXdQWDQ5TW9oU1FpdU95UEMzM0R0SnRaV3Aw?oc=5",
-   "summary": "Solana struggles near $55 as derivatives demand weakens Invezz",
-   "published": 1797410925,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797411064,
-   "id": "b11fb589d10cb863",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "bc13cccca91e88a3": {
-   "title": "Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This Another Market Crash? - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3dqZGttWHZlQmlyTlp0Vlhuc09VdW5JckRneTM2YTQtWFc0aTFpanc4TG16ZFhtcjBCVVJ5OGFKSEdIbV9ZLWpZNVFrR0hGTjZQMENVcFNwajRRQzZucm9VM0RPTjNOS0VZeV9Ja0FycExHaHEzLTR5eU1UTlBINzlnUjlTS1MyR1prTFZYTTNZaFJ5YzcxSXVyWTBzd1BNc01LcXRqYV91ZmNVTk5iTG04UC1UcjM2OUlnNDJBWHNTemNuUHfSAcsBQVVfeXFMTVEyUXo0bXktMXBMZEVuS0pOOFVwMWU5WXZwMGV1cS15T19jR3FsT1VVU0pnZW9vV1BxaloyTXMwZkt5UU5HMjZFR252d1hQWWswNDlxcWlpaTdjRVl6OUZoUVEyV0tXeU1xZHhVcTJaVlVHUVBOMTIxQWgwdzdDUWN3MmhpVlNqdWllU1pkand5aVFNQ3BlcnhqWk9veXR0N21iZ0FsYmYwMnNlWTFpQU1PRVVycVJ5SXkxQWs0MEpZVjVZaFN2LUo3elU?oc=5",
-   "summary": "Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This Another Market Crash? U.Today",
-   "published": 1797410729,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797411064,
-   "id": "bc13cccca91e88a3",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "0c4d41a132d9287e": {
-   "title": "Avalanche Founder Denies Arrest Warrant Rumors - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IVDBwd0dzQnRtTlF0dFlaWUtHN2JYeUpfazNKSUpKWmRJZk9Xd1gtd0piVTdOaEtESDdBWldyMWR1SnF5RUZsXzgySmtHOHMyamNqMV9KaEpfc1NpRndFZTIxZDNOSzdhcnNDMXRySdIBdEFVX3lxTE1tNXgyNkU3aUdDTjhFNV9qajNpVTVuTndYaU1OUXZCU0ZOMGRZUl83WkNCTWNoeF9YRTBfOE1QUFhSeldQYjBaLTNrZzU3aUs2U3VHS083SnUycVliWkszQ3NLckM3QWFEQUNnbFJYMVUwcFFx?oc=5",
-   "summary": "Avalanche Founder Denies Arrest Warrant Rumors U.Today",
-   "published": 1797410729,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797411064,
-   "id": "0c4d41a132d9287e",
-   "score": -0.537,
-   "words": [
-    "denies"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a57816ffe6daf530": {
-   "title": "Litecoin (LTC), Zcash (ZEC) and XRP Price Analysis for December 15: Can Bulls Finally Recapture the Initiative? - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXd5RXB2VndWb1JPNy1Zekx3QlpQTXRMTklmeHdKdUs4RjRwZ09HRUhzOFg5SG9WakZGc25IVFczZGFjMVFrOUt1SWRqVEl3WlVLemVFRVhEbjZDbjdVTnotUTEzM19Uc3NqYnYycVlSTmFsWHN5UFpVT0RhbW03T3pPUGQtb0h3RTY2ZTZYX3Zab1FkaFpLWUNJa3ZLSlQ1eVVNV3hkenV2Q2FNc1RyX3VSdUxaeVBSYV9Gd2wyREdwZ9IBxwFBVV95cUxOUHE5ODFsT0hCR3pEMFlLMW5jMG5MVVRuNnJ2NURQRmdTcVBqTHhwYkJMcEpmOWR5c3l1a0ZqTnFNSUZCQ3k0LWhqZWIxOGNIOEFaajNOckNLUzJRbkhNT29GRWVuUkxlWFdVU21makJZenpOOXBNRTU4OE9PcjN2TUF5TzA5cUJsWnlELWVpdWdQamVEaHRrOGFQbFU0RGQ2OFVnclBqelJ6UjU5d0JBRDNKcXY0Ukt1NUcxRjJNQ2d1aXRpdUdJ?oc=5",
-   "summary": "Litecoin (LTC), Zcash (ZEC) and XRP Price Analysis for December 15: Can Bulls Finally Recapture the Initiative? U.Today",
-   "published": 1797410819,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797411064,
-   "id": "a57816ffe6daf530",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "af54820f575dd1e9": {
-   "title": "StarkWare CEO reveals how he would build a blockchain to survive 100 years of AI breakthroughs",
-   "link": "https://cryptoslate.com/starkware-ceo-reveals-how-he-would-build-a-blockchain-to-survive-100-years-of-ai-breakthroughs/",
-   "summary": "StarkWare's CEO Eli Ben-Sasson says he could have given a more confident answer about how long widely used cryptography, including in crypto, would hold up a year or two ago. If a mathematical problem had resisted decades of work by some of the world’s best researchers, the next advance would probably be small. That was… Read the full story on CryptoSlate Understand the crypto stories that matter ",
-   "published": 1797411016,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797411696,
-   "id": "af54820f575dd1e9",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "93456ee0d8fbbe7a": {
    "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
    "link": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
@@ -138,44 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b3e02ab4d4c6a3e3": {
-   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdWp2bFBadEtpMERCRUsweDJWZUJFcVJKVWZoSmxjMjFaSUJJOXdub1NTdnNpbnl6U3Z2YlJJUmhqTVZKNUlfbktDd01zQjFmWUlyVWUtelo4OW5FTXRUTjZoakxHbnRreTFmRWlRN1NUUzQ5aFpjWFFHREZ4LUNiU0p4bnRKQk1JZWR3NFFrbW9OWl9xcklGbXF1MEFMaDVBS1M5VGJVQ2c3ZGppNjhYM05rQzhDRUNZZDRzUWtzUHNYMndZX0E?oc=5",
-   "summary": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says TradingView",
-   "published": 1797410589,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797411696,
-   "id": "b3e02ab4d4c6a3e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "f2862bd2f5d13e54": {
-   "title": "Solana struggles near $55 as derivatives demand weakens - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0RlbnZ2YTRxTkQ0anM3VC1ockhhM25mTndnSzdDbzVYZ1o0bUNnT0kxREdsdGJmdE5sc1FldDdpWXJUQ19nTG9WalZOQ3RZdGtLclhxN0xCQ2EyUUlZTm1UX1h4V2VJclF4Vnk4OGI4d3ZzY21VNjVVQVBEMlNpa0NwbkxvWDZ6YTJSLWx0cTVCQUNZaDllTHRJc2xSN2My?oc=5",
-   "summary": "Solana struggles near $55 as derivatives demand weakens Invezz",
-   "published": 1797410925,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797412264,
-   "id": "f2862bd2f5d13e54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "57ab9ab57ec1aa31": {
    "title": "XRP price at Dec 16, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -246,25 +86,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6554d3529135ccf7": {
-   "title": "Bitcoin Price Forecast: Can BTC find a temporary bottom? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRzZoV21za1gyVF9OT3lpOWI5bEdqOWNsbjNkRUNSTTlLUkhmOVppU1czeTQ0V2F3RFpPRU1PVjVEdUFXS2JzU3Rvb2x0WXVnekE3ZWFPYXVDaDlQUjdVQnI2RVZLMjhmeUU2dXJVdVAtOFJhdWd1N2J0WmZRQ0lOaGsyTWFRWTZyVDRWM29kUHpKTTVPSHlZM1JCLXgyWll3WG5HaXc4dWFrY3BacmN1ZUhod2E5QmFWaHRjLXZHZHIzTjhxUW55dW1PUVMyNkU?oc=5",
-   "summary": "Bitcoin Price Forecast: Can BTC find a temporary bottom? FXStreet",
-   "published": 1797410918,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797412853,
-   "id": "6554d3529135ccf7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -348,23 +169,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "31ac1d6f37003537": {
-   "title": "Fed Rate Hikes in 2027: John Williams Pushes Inflation Target to 2029 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUw5QlhCbGVvNnQ3Qk40WXV2aDhVTTZRSGhJbzRxUDNWNjBuRHpudkUxV1JCVGVtWjdEeXE4WTZZQ0huRk9pZV9qaF9QMjVZRUFOc0pUOU5KYjYxdW9VSTVvVVJNY1BKSXpSNUwzWEE2NFRqMWFYUnZ6c3prdmJDRHFxMmtKQWw1NWxCUmh3?oc=5",
-   "summary": "Fed Rate Hikes in 2027: John Williams Pushes Inflation Target to 2029 CoinGabbar",
-   "published": 1797410580,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797412853,
-   "id": "31ac1d6f37003537",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "152e1c44d4b67c59": {
    "title": "Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’ - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVlJhX2c0MldMS0JWVXl6OGg1UmFVYlVYb2dtbXNwUkNweHhGTGFZRWxFRlBHeURKVFJrenJCUGs1MGpPeWF4Y1lIamVseW5wbFF1OHdqbE9xcVNlZnpVT3JEZG1hMVdUQTJBSl92MS1oVVVVYjZuSXVpNUd5c3VpVkNqdmNFVGx1dGhvYWxwcUVuWFpCd0VvUEhsZWVROWFTQ3hTSXFaaUtRN3F4SjJQR0MtTThsVjhmSGNwV2RGb3dPczNIbXZEZWd6ZEtmSFBncjNMa2Z0VW56VG5aVW1LaGhfS2MtdGhiR0I4c3N3?oc=5",
@@ -402,25 +206,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "56971563e74a89ae": {
-   "title": "Solana struggles near $55 as derivatives demand weakens - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSENJLUt1QkVqQkpYWmRfcjJ2STl6VnpFUVFvSjdNQkxMc2tZOEdBQ3F1WGRYRTNod3U1STkxQWJHVmZ3eWtWX2dOVjRWX00zX1lxQnRnSDNrbUs0bDlRY3NpYjZ2RkZmM0ZxTkM1eVFvYkpVaThGWXk1enVlVVFnVklaZlQwZEtzMEZoTmNaTkRPREhK?oc=5",
-   "summary": "Solana struggles near $55 as derivatives demand weakens Invezz",
-   "published": 1797410596,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797413377,
-   "id": "56971563e74a89ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b9e6c1c3c67ac5a6": {
    "title": "Can SHRINCS BIP-363 Make Bitcoin Quantum-Resistant in the Future? - CoinGabbar",
@@ -510,27 +295,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cacca34e1a0587d1": {
-   "title": "Bitcoin’s Oldest Coins Moved at 10 Times the Previous Record, Galaxy Research Says - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVk0U2VPZ1hWY2NOSW5GRm5xNjhUdF8wZTNqUFJuZ2dlWlJjbElBWGh5OWpKaC05bXluNTM5bGdTaDZFVFplWHMyR2ZORm1qeFdLQXAxN1c3UW43c1E4WjcwQmx0ajJMM000VjIzRkRKNXhrRjU1R3NlR1hhbHJkcUNrY3VPN0d0LV82OU1Kd3hMVzBxLXBuTHNxSGJhclZ3WUQ4d09DaWRDZw?oc=5",
-   "summary": "Bitcoin’s Oldest Coins Moved at 10 Times the Previous Record, Galaxy Research Says CryptoPotato",
-   "published": 1797410940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797414062,
-   "id": "cacca34e1a0587d1",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1226,25 +990,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "cfb0303d4c2a2b2d": {
-   "title": "Vitalik Buterin Pushes for 160-Bit Ethereum Security as AI Threats Grow - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUpsQ0h3NEFWTkdWQmRKZHBIVUd1eUtwN2dENlZmdllYVDdHTzk2NUN6Y182Uy03d3hlX0ZRcW9RNV9uY3FyS0d1cVQ5cENuSllyS3FfZ0FWeXZMQk5yUmozaWVzeEJRT21pdXhCTTRCUFYwcUZIcEJaR2E3VUpqemFFSVE4V1dTUk5KSmtJYTNwWkVyczNGR0JLVmpPVk90V3UyZER4VjA3VU1VUVE?oc=5",
-   "summary": "Vitalik Buterin Pushes for 160-Bit Ethereum Security as AI Threats Grow CryptoRank",
-   "published": 1797410547,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797416456,
-   "id": "cfb0303d4c2a2b2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5e61b9bae7b4eb81": {
    "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027 - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWUpmZWxoTFhRUDFiVFc2TExzSWhLS0N0T19jNkN0NVA0SzJZeVhtQmZLUFhrNTZ0cmNJNW1jOW4wN0trVVJReHJ5MjJ5Nm55QzViZk42OGRzOF95c08tVUR2RVFhRkJxRTlvZjVmLVZ2cmswTHM0MlRyRnZtSERjVVdIamk3Um1xUnN1WWdvUDBlMlhuM2F3Uk5ya21TNFdPcEZ3b3J1elFrRWVoNjJvek8wQnN5UElsR2c1MWxZYXQwVU9DZUQ1b2xPSld3VlFDX2RtSW41dm1HREV0SjdoN05JOTk4RnBCWEdRcw?oc=5",
@@ -1284,23 +1029,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c4fdf5811e25d0ac": {
-   "title": "Highest temperature in Denver on Dec 16, 2026? - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3VSV2NsQ1duOHVEeVBsSnZKRDdpd2IwZVZnTzctS1Q2MnVUakVPWjlaNklQbG9xODhPUXNxeVRia3h1U185MnV2U0VpWmR0ejVfT2JwNXVNd3hkVGctTmxlVjlEaklSMENnT2xlRzRJUktUcHZOdHJtQzJiLW04dktKN29mbHZnNHJLbU93QlQzNFpWaVo1VEhXWW03RlRoTkYwM1hscw?oc=5",
-   "summary": "Highest temperature in Denver on Dec 16, 2026? Coinbase",
-   "published": 1797410960,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797416456,
-   "id": "c4fdf5811e25d0ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c3ec2fc405b630a2": {
    "title": "Where Will Nvidia Stock Be at the End of 2027 After Its 49% Crash? - The Motley Fool",
@@ -4646,25 +4374,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b976872e6e5dc2a6": {
-   "title": "Current price of Bitcoin for Dec. 16, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzLTFiMnBOY2VIRll2cnh4NHlTUVY2RXRRZDJsSWVYbEJ3emg0LXEyRWdPTzhnb21DVXRvSjlIclVLLXkwaTZmcHBnZGJQdFNlclVEZHhFYWF0NDRaZVJMUXc0RGVsT1U?oc=5",
-   "summary": "Current price of Bitcoin for Dec. 16, 2026 Fortune",
-   "published": 1797410471,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797425466,
-   "id": "b976872e6e5dc2a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e3c676f558586300": {
    "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says - FXStreet",
@@ -10977,25 +10686,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "ad971bfb4a8920a5": {
-   "title": "1 SOLANON to USDT - Solana Wrapped Anoncoin to Tether Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpY2xBQmFMYmdhOEIxWld6MFM5T3ZIbTdHWjNwdlhTZzZQczZWZXVBb0FLYkVlZmwyOFpyTzNXSVJqNVBmc1gwZHRsYjRTNlNBWm95LVhuajBBUFViMnpycQ?oc=5",
-   "summary": "1 SOLANON to USDT - Solana Wrapped Anoncoin to Tether Live Exchange Rate Bleap",
-   "published": 1797410831,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797439869,
-   "id": "ad971bfb4a8920a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "ed591a7a0f08f754": {
    "title": "1 XRP to FOUR - Ripple to FourStrangers Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kZkp5TGIwYkY2SENLNkJTSTI3ZkxGbWVkbFNhdVJFS2t2OWZrOVEyVHBwbmZZbTVueVNtcjFOR29NQWxTNUh3U0ZRNTYwUzZYS25VQi1MMHJFb3ZmRFA2MHk3YlJfcWs?oc=5",
@@ -14573,26 +14263,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "b6fe226459032c62": {
-   "title": "1 XRP to BABYDOGE - Ripple to Baby Doge Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42d2NjM3NPYlFPcElCd2tvZFBrTGdoOGNSdmJWTTJvSG83WEl6NndvTlBzREFxMjhlLWNucklULU1obUk0V1ZvSFZzU2lJZTFjem9iVE1VNTNzUjZFTmlmMg?oc=5",
-   "summary": "1 XRP to BABYDOGE - Ripple to Baby Doge Coin Live Exchange Rate Bleap",
-   "published": 1797410779,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797447061,
-   "id": "b6fe226459032c62",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "61c6914258c52fbc": {
    "title": "Former Ripple CTO Defends CBDCs, Argues Banks Are the Real Problem - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm1CS2lDSDlCSHIzdmgzQmRCbFFIdjlhcTlGT2lGLV94YlV5NUd3amMwc1ZOVU94WHZOTVduWnhZeU94NW5qSXBEOHhLRWpwb1hQRkQ1VU9Pc1kxd0Qyd2lfeGROYW9qSlp1eUpWLThpUFlyRXI0akhLaEtvS2RKT01rOGQ?oc=5",
@@ -18148,23 +17818,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "256ff0eab792d4b4": {
-   "title": "Triple-A secures full Dubai VARA license to expand stablecoin payment services - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjgwSWlQYUlkN1RtV2NZTHl2TkZobUpWVlJjaVYtcnhCSkR2V3l5M0tyWG5INTFPNk9wQW9rMFRtUUk5VFpUeVBvOUw0VGRNdnJSbDFXekNPZkpDWlNhWkl1UzB3Y1d4UU9ENEU0djhmc1ltWkVSSG5GbGZ1SVoyOHNVTUFJZGVFRkcxYUM1SUZlZFhzYVRLOUw3MFkycVBJ?oc=5",
-   "summary": "Triple-A secures full Dubai VARA license to expand stablecoin payment services Crypto News",
-   "published": 1797410757,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797455461,
-   "id": "256ff0eab792d4b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -32590,7 +32243,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e9568c73961ab2ea": {
    "title": "1 XRP to VIBECAT - Ripple to vibe cat Live Exchange Rate - Bleap",
@@ -51215,7 +50868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "76a398127e7c01cb": {
    "title": "1 NOF to XRP - National Oil Fund to Ripple Live Exchange Rate - Bleap",
@@ -51234,7 +50887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fea2df7ccea5e462": {
    "title": "Ondo Perps taps Chainlink for 16 US stock markets as volume tops $36B - Crypto News",
@@ -57027,7 +56680,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c29325ec7688e279": {
    "title": "1,000 PIEVERSE to XRP - Pieverse Token to Ripple Live Exchange Rate - Bleap",
@@ -58960,7 +58613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1aa4aa2fc6e08e17": {
    "title": "Worldcoin Leads Top Crypto Gainers With a 16.26% Rise to $0.224 - www.tokenpost.com",
@@ -60202,7 +59855,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0a58a6c756b5162f": {
    "title": "1 XRP to SATOSHI - Ripple to @satoshin Live Exchange Rate - Bleap",
@@ -62830,7 +62483,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c54f531f47e44695": {
    "title": "1 HAIKUDDLE to XRP - Haikuddle to Ripple Live Exchange Rate - Bleap",
@@ -62849,7 +62502,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "49df6c8f341606f3": {
    "title": "1 XRP to LOVE - Ripple to Lovebench Live Exchange Rate - Bleap",
@@ -62887,7 +62540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "655f3ab38e2e5dd0": {
    "title": "1 XRP to AMC - Ripple to A Merry Christmas Live Exchange Rate - Bleap",
@@ -66116,7 +65769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "0eea73a66d0a9898": {
    "title": "XRP Ledger Runs 4 Post-Quantum Schemes on AlphaNet - TradingView",
@@ -66403,7 +66056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "bd2227bdd3ba5438": {
    "title": "David Schwartz Responds to XRP Influencer’s Controversial Advice to Quit Working - Coinpaper",
@@ -66655,7 +66308,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "b9618ff8c6cff395": {
    "title": "1 AMC to XRP - A Merry Christmas to Ripple Live Exchange Rate - Bleap",
@@ -67217,7 +66870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e9160e4e79f16080": {
    "title": "Does the First U.S. Bank Stablecoin Fund Subscription Matter? - CoinGabbar",
@@ -68532,7 +68185,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ed5dfe0daf3a0e8e": {
    "title": "UBS launches fund targeting stablecoin reserve managers - grafa.com",
@@ -68664,7 +68317,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8ae64fea5a499fb6": {
    "title": "Ethereum Beats Solana in Crypto Security Matters - Cointribune",
@@ -69007,7 +68660,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7111eea319c29e17": {
    "title": "Mortgage rates today, Dec. 18, 2026: Rates tick back up - Fortune",
@@ -69166,7 +68819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "3f620418d13c8eb4": {
    "title": "10 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
@@ -69242,7 +68895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3e9479a359cb3b5e": {
    "title": "1 BNB to MEMELAND - Binance Coin to Memeland Live Exchange Rate - Bleap",
@@ -69299,7 +68952,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d87124971ce65ac7": {
    "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - The Lufkin Daily News",
@@ -69320,6 +68973,117 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "f3824843835925ea": {
+   "title": "Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire - Blockhead",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXBSZnB3NGVrcy1ybnJXSXl0VlhmRVZBNFZxTkdtaXFsWHNXWmFFYWFsSy01TXV0QTFya1JEZ0p0b3Y1WnJLYk9yYjZoVzV5T0p3TUNFYmFQV2xtYVBLQW1hbnVkYklLWDNJWDhFTGlOZ0xOTUlRS2NNMF92LVhnT25BMnJwdVhGWGNvTGpialIzMGxGa2d5Unl2RnNhdkpQSTVpcjBBb1BwZUNM?oc=5",
+   "summary": "Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire Blockhead",
+   "published": 1797583626,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797583871,
+   "id": "f3824843835925ea",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ca93aadf2149ef4": {
+   "title": "Circle Urges Ethereum to Support Post-Quantum Signatures - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFNGTjdHalJxU2JsS1Nvd3UxazhkcFZDODFDcVJVX2ZDdjE1bjcwWFhxWUttU3NtWDdsZHZWZTlVT3U1RWFFU3FjcWFfTWhZenlJU09YQmYzUUlpdzl0Q1lMTUUwRUZZR3lVN25GSDlMWnpGY21feXJaZmJYRnNxSURtLTFnZ0k?oc=5",
+   "summary": "Circle Urges Ethereum to Support Post-Quantum Signatures ForkLog",
+   "published": 1797582535,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797583871,
+   "id": "2ca93aadf2149ef4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3464cef36922065c": {
+   "title": "1 NOT ART to XRP - This Is Not Art to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nY0FCRnlrV3BTTzhwQ0NfYXg0TVNyRnh3aGF0QWEyTWdub3JYNDdJY1NybUVuVDFBNFdBYTl2RUFyTGlDYnliX2cyU3Z0aERla2pBa3J4QWJyZk5UTHNR?oc=5",
+   "summary": "1 NOT ART to XRP - This Is Not Art to Ripple Live Exchange Rate Bleap",
+   "published": 1797552310,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797583871,
+   "id": "3464cef36922065c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ddec6cfccbcdfd9c": {
+   "title": "Toncoin (TON) Price Prediction: $1.60 pivots between $1.59 support and $1.63 resistance as Telegram’s TON push lands - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUThkRGpEZ3p5blhQZkMtSnZOU2FlY3FXcVFYMWd3TEVwWXpqU1JXODRRSnFtSkhzUEJjS1BBWkpZbWhoNERNYloxcHduMmZZS0paWUpNSnVLTHRVYWd5dmhyOEI1MTJrQUZyUlJ3WDNjZzZhNmlxSVp6bWpuSUJzX0ZmcTBpb1RsRkYwbl9NQmtPSlRZekRabA?oc=5",
+   "summary": "Toncoin (TON) Price Prediction: $1.60 pivots between $1.59 support and $1.63 resistance as Telegram’s TON push lands Blockchain News",
+   "published": 1797577860,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797583871,
+   "id": "ddec6cfccbcdfd9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00bf895fd41cdef3": {
+   "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQX2ZVdWRqWnpIZnA5V2w4M0JSQmRKbnhVYkYyX1RsWFVLY0lfSTk0LWkwRUdSb2FBTXVjRmFDdGpjSGVtOF95X3Z2dU1kUC15ZGllMjdDR0padklUUzI3WWZreDB3ZGxKOG95MUl6ZHZ1dXNLZUlRVkppeHZWSE8yOUZZemZFRFZlYTZGOExxcW5wMU0wQkZzMkE1aVFtckRMNExoSVY5MUtFMkVnNHhaVnJXclBjUDB0VHZuR044dmlxWW9MdE9aM1d0UVk1OHc1OWQtVHVVZHpVNkJ5WnRabU1fN2FGSGs1NjhnQ3djdUJ1RUNNdXhR?oc=5",
+   "summary": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors The Globe and Mail",
+   "published": 1797582020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797583871,
+   "id": "00bf895fd41cdef3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "375fca8f472a5411": {
+   "title": "FX Daily: BoJ Day Seven Hikes, a Halved Rate Gap and a Weaker Yen - The Dark Side Of The Boom",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmxreW1Sa3hSWTBEZEpxZl9adlBybEcwVEs2QnJhM042dXUwdEtGWUZCY1BIVDd5NFVrX3E2VzhWZEFQYnBtY19RSUZqMHl3RWtCSnFKSDNkUmZuTEhka002S19HSVJRV2VoSS01TFNzZzVId2dsU3ZzalJ5dTlmQWFvRzJkRzJP?oc=5",
+   "summary": "FX Daily: BoJ Day Seven Hikes, a Halved Rate Gap and a Weaker Yen The Dark Side Of The Boom",
+   "published": 1797583047,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797583871,
+   "id": "375fca8f472a5411",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
