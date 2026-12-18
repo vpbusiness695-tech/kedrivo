@@ -1,42 +1,5 @@
 {
  "articles": {
-  "bc653cfa97800878": {
-   "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-   "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-   "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
-   "published": 1797450363,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797450665,
-   "id": "bc653cfa97800878",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ebc4bd04610bb07": {
-   "title": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbC1URElCWU9KU3o5eFVSenlDckxDZ0hJaWhvdUxfWGRIU3NOc1pZT1plTmdnellPWXowVk00RlBtOXhieFlfNjcyN3dZbUFlRzFQWTVXbGh2aTJvNHQ2T1pvbkJuN0tidmtSR3VPNjBob1RELUdqTHBIVWZXOE5vdjBQb09ubklwclFsQVUtc3NqS0hDMm9EYzNNM1NxenNEYUpuSE1xeUVaVXdKVVV4a3B2bVgxaGZYYVB1VVFVYWN4YkpFRHc?oc=5",
-   "summary": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks Investing.com",
-   "published": 1797450075,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797450665,
-   "id": "5ebc4bd04610bb07",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "989f98f05cdf14a5": {
    "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
    "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
@@ -245,25 +208,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "835724e99f469ca8": {
-   "title": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT191OTJGMjJsd0t2cEQ3TlpYODFfN0VMSktYS24xV1M3VDhQMDdfYzUxVDAwRUVReTRCRWhjYWhSR1VnbmlodDRZSUpVZ05EYmNHeEN5clo3RVkxWmNLaTV6VWdxekp5b182TGRnVDk5Y2RGSzdGV2FKbVF4MzhwN01lREM?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond LiteFinance",
-   "published": 1797450514,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797452466,
-   "id": "835724e99f469ca8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2494fcb2cb610c95": {
    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
@@ -1715,23 +1659,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "7d6a66b37afbd58d": {
-   "title": "New York AG probes Nvidia board on CEO’s affair - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGxYR19SWG12bWhRQzJFZTM3alhKS2VXNUZELTc2Z1pDWTlIVkJKelRPRlRFMUU5UjhPOXBQOTN0bV9sWE5XVlFIUzdaVmJVaHVEdGpwWXpFS1IxMHBtYUlTaWtRcmZNZ2lUc3JDcTBOQkZpZVJzZmpDcTh0RFM2WWRGQ1NvQ2pwVGx1ZGI5WEZzUWlrRlHSAZsBQVVfeXFMTkJWUGdmd1I0OG40Xzc1dmZ4S05kdkZFNFdSejVac3AzTktlTHZsY19qdUxhbExZQzBkSURNOWZBR2gxLXB0UmtGTmhWWG9MUzJuT2FQTUcteHpiUktxRmhLXzRRTE9ZS1NYV2xBdmQwSEQ3TjVuT2hzQVF6VXJEYU5WRWxka2VPZzNaeHI4Z0JEZHhxLUJ3VE9HZmc?oc=5",
-   "summary": "New York AG probes Nvidia board on CEO’s affair Al Jazeera",
-   "published": 1797450212,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797460131,
-   "id": "7d6a66b37afbd58d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ec04f4c0bd22e316": {
    "title": "Nvidia Stock Has Crashed 51% From Its Record High: Barron's Now Says Sell - Coinpaper",
@@ -5933,23 +5860,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a4ae07bf55380b56": {
-   "title": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmI5ekdoYnhFeDZGWlQtX2NMaWswUHF6Y0hlRzdPU0hQcDZjNzlOamxvWV9IaU5xQ1lhT25zTXVoa21rQlNNSVAyekl0cXp4UmcySFNLcFFHdngzZV9HSlJmQUllSU5QWTM0RGJPNGtwUU1fTlhJbGhpNU9aelplSlJ0SmpRblQzX21IZGVmWmhrLU1zd05nb1FySlpaSkctbV80SWd6Z0Fidzh0UXQ5TTdXR2MtVTlCWEZRcHlCVDEzTVRs?oc=5",
-   "summary": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls Benzinga",
-   "published": 1797450412,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797480094,
-   "id": "a4ae07bf55380b56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "59af4a74ae715b6a": {
    "title": "Bitcoin flat below $45k with c.bank meetings in focus",
    "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
@@ -8647,23 +8557,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "992514134962c522": {
-   "title": "Morpho opens $5B in vault deposits to fixed-rate lending on Midnight - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fMEVSSDJPWGthVXZOLUpMTE1CSVdJQXpSQWExeFMzWTcxaUVRR3FGQ2FxLUtlam5Jc0FkVGNOR0ZYQjNNUjJabnJKckgxbE9RZVUxeU85M3ZKbnRFVm9DbnIyUUFURHRCT2NTSzJuZw?oc=5",
-   "summary": "Morpho opens $5B in vault deposits to fixed-rate lending on Midnight Crypto News",
-   "published": 1797450299,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797489073,
-   "id": "992514134962c522",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fa7ead818eee105b": {
    "title": "Anthony Pompliano Says Bitcoin and AI Are Emerging as One Major Investment Theme Amid BTC Pullback - ZyCrypto",
@@ -34874,7 +34767,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0eef05ff37579c99": {
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
@@ -38717,7 +38610,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "cdb5cf3b97046f6c": {
    "title": "1 BOB to XRP - bob to Ripple Live Exchange Rate - Bleap",
@@ -38736,7 +38629,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "c89c7d704454ed1e": {
    "title": "1 VTC to XRP - VICE 6 to Ripple Live Exchange Rate - Bleap",
@@ -38755,7 +38648,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "c7059dd96c253416": {
    "title": "100 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
@@ -38774,7 +38667,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "b85b2b713a3c93a2": {
    "title": "1,000 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
@@ -40823,7 +40716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "7ae1d70e072e32a0": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Around This Major Coin - TradingView",
@@ -41793,7 +41686,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "fbcdc452281c9731": {
    "title": "Top Bitcoin Casinos: Best Crypto Casinos Accepting Bitcoin - Los Gatan",
@@ -44243,7 +44136,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "7abf23dc7ce3a8ac": {
    "title": "XRP Price Prediction: XRP Could Recover to 80 Cents Before the Downtrend Resumes - Yahoo Finance",
@@ -46603,7 +46496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "5d824907054158be": {
    "title": "XRP price at Dec 18, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -47681,7 +47574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "45ef2277b3282139": {
    "title": "1 OWL to XRP - Owlto to Ripple Live Exchange Rate - Bleap",
@@ -48741,7 +48634,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3571914692a33e94": {
    "title": "0.5 XRP to ZEC - Ripple to Zcash Live Exchange Rate - Bleap",
@@ -48990,7 +48883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "019bc3fb8e2d1124": {
    "title": "1 BROCCOLI to SOL - Broccoli to Solana Live Exchange Rate - Bleap",
@@ -51509,7 +51402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "bc5bc15fbaf51c2b": {
    "title": "1 TIKTOK US to XRP - TikTok | Official Team to Ripple Live Exchange Rate - Bleap",
@@ -55673,7 +55566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0b272e3b621267d6": {
    "title": "1 X to XRP - XAI to Ripple Live Exchange Rate - Bleap",
@@ -57822,7 +57715,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "600f940315e3c52a": {
    "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool",
@@ -58302,7 +58195,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 3
   },
   "cf8793aadfcd6673": {
    "title": "Is The AI Boom Over? - 24/7 Wall St.",
@@ -63059,7 +62952,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c052c0420746c929": {
    "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report - Yahoo Finance",
@@ -63451,6 +63344,226 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c72bbe3d5d01b0c8": {
+   "title": "Nvidia Pushed to Ease US Chip Export Curbs, Times Reports",
+   "link": "https://thedefiant.io/frontier/regulation/nvidia-pushed-to-ease-us-chip-export-curbs-times-reports",
+   "summary": "The report describes how the chip designer focused on staff it saw as obstacles. Separately, senators are seeking testimony from Nvidia’s board chair and export oversight directors.",
+   "published": 1797622878,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797623467,
+   "id": "c72bbe3d5d01b0c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "772dec2011848ba8": {
+   "title": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGFTcGF0Vm5vNkpoS1NmSXN0OUd4R3VqS2V2bld6MkFlRGFwTzNmWHF2ZkhFU1VNbUtOeDVoempMSGJNVjVPRW9QMmV3SkVRUHR5MTNwZVlXdTFEYnhJd3dSZ1hieE5BNW1yRmxQdjBLQzd0cXVEc0k2WjI5T1dnQWViSFpGRmdsN05ucGxvUmVqRTZhYmtqZExZN0djS2lxcF9CVE5OVzFLc2hZTFJlUktqWUZwWVJVRDdjWEZOQzk0MUVIUEo2d1lhS0RfMXZN?oc=5",
+   "summary": "Bitcoin ETFs Face a Reality Check: What QQQ’s 2002 Crash Says About Their Future Benzinga",
+   "published": 1797622798,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797623467,
+   "id": "772dec2011848ba8",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "faf47cfcf1683f81": {
+   "title": "1,000 XRP to CAKE - Ripple to PancakeSwap Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BV0lPMUs5Z0s1LUllM3NWU1R0aWFqcmhvRmhGR1FNUlJVcEt3Qms2eUQxVVBUUGhpZUNaNzQwQ1VyWXVmU2I1YW1mdkVWeDE4NVk0eGdHc0xFX1hvY2N4OFZRNlh6S196ek5B?oc=5",
+   "summary": "1,000 XRP to CAKE - Ripple to PancakeSwap Live Exchange Rate Bleap",
+   "published": 1797592718,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797623467,
+   "id": "faf47cfcf1683f81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fcf594d086a35e9f": {
+   "title": "ECB Rate Hike to 2.75%: What It Changes for Savings, Fixed Deposits and Loans From 23 December 2026 - Admirals",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONEVKb045WVc1aVFqcVdqejJDZnJTbE92cEZmdGZ4amtUdFJTWG02M3FJazQxTExxZi0zRTN5VDFWT2syZVhQbS1KY182OGdKMjRZR2x4ZndCTWVsRU9fekpFOFBlZzAybEp2NFZtWkFnay0yMmlTUS1TUkhrem5XZUdxUHlFLTJZcE9jYVctcU1jYUlTRnc?oc=5",
+   "summary": "ECB Rate Hike to 2.75%: What It Changes for Savings, Fixed Deposits and Loans From 23 December 2026 Admirals",
+   "published": 1797601732,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797623467,
+   "id": "fcf594d086a35e9f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2bd729f78d3ccaef": {
+   "title": "Chainlink's 13% Rebound: Ondo, AWS and Curve Put LINK Oracles to Work - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xWXd6ZW1ITGFNcHgzZEFfZDB6WlVRandjcW95bHlkZGNxc0RZTFFYTXpQY1BKdm5lUGk3VWJwQkdSMmFPZW9MWWVSVmhRSXpScEtpa3RTU2UwVnBTdklEd3lKalJ5c3hUOGdUNnlNU0xqWXNnVHc?oc=5",
+   "summary": "Chainlink's 13% Rebound: Ondo, AWS and Curve Put LINK Oracles to Work finance.biggo.com",
+   "published": 1797622500,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797623467,
+   "id": "2bd729f78d3ccaef",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd6e71af96db42e6": {
+   "title": "B8 vs. Inner Circle Esports | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjBsX2JEZGlUQWowRy1abGNFVnVuc3NnM2xuTERpSlhKTTNReFc3MUVtSF9SbDZJT0lBaUtNR0dqU1kxV1NKQU4zLWw0RkRTSHpGS1pvLTBEd2pmTDhUOFFVT3BOcGt6MWlvQnlpandvX1dDXzRGY2Y5dV90S3VoblJ0RC1vZl9RUjBBekxrbzZVd2FmdXpTb2prb09peWx0ZFdwWnJrbGdfZURKQ0paQTdHblVUVnZIc2pB?oc=5",
+   "summary": "B8 vs. Inner Circle Esports | Prediction Markets Coinbase",
+   "published": 1797619140,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797623467,
+   "id": "cd6e71af96db42e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d1cd3b501992c757": {
+   "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
+   "summary": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 Morningstar",
+   "published": 1797621564,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797623467,
+   "id": "d1cd3b501992c757",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d6d0237666970c5": {
+   "title": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
+   "summary": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation Bitcoin News",
+   "published": 1797619423,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797623467,
+   "id": "0d6d0237666970c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ee51dc5fc3e9819": {
+   "title": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation - FF News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5",
+   "summary": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation FF News",
+   "published": 1797623209,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797623467,
+   "id": "4ee51dc5fc3e9819",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd5570fdfae071d8": {
+   "title": "Will the Fed Have to Keep Raising Rates Next Year? Hammack Sees \"Several More Hikes,\" Goolsbee Worries AI Boom Is Fueling Inflation - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dTQxOHozYTlPcER6Tlc1dmFrZlVMYl8wNExyWUhyUWFLQUhYU0NqdDMxQklhM3VSb0Z3NW53aC12MnNCSVZ2b25SS2NYcWFmbXVSaEVNVENKX1R5UkZ5by1iNldEWVd2QjFYTUNIcDE1N3hSY3c?oc=5",
+   "summary": "Will the Fed Have to Keep Raising Rates Next Year? Hammack Sees \"Several More Hikes,\" Goolsbee Worries AI Boom Is Fueling Inflation BigGo Finance",
+   "published": 1797621900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797623467,
+   "id": "fd5570fdfae071d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "432b9eacb7a161a9": {
+   "title": "Fed’s Hammack Says More Rate Hikes May Be Needed in 2027; Trump Says He’s Disappointed in Fed - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XZGVxSmxZVXY3RF91dTdubjdTS2Q1bVBSWlh1SWFieXJQRlNyYi1qc1F5YV9MS1FDZUwteW9kWDFXNnVrLW1xQTFiVk4xWXRwVDdHMQ?oc=5",
+   "summary": "Fed’s Hammack Says More Rate Hikes May Be Needed in 2027; Trump Says He’s Disappointed in Fed bloomingbit",
+   "published": 1797623067,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797623467,
+   "id": "432b9eacb7a161a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78f67ab532a2fa3c": {
+   "title": "The Fed Is Changing Its 2027 Meeting Calendar, and Savers Get Fewer Signals - FinanceBuzz",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VZlZTWWFhcnY2YWlaVDdZZFVGbDhtMkFNZ2dPaXMyQjYxZWRaelZvZjVuaTVMd2k4ZzFUcDY1Q0pyajR6aVFpS0laUHBnN2h0MWVZMDliS0lrRExaMUNGaWVCWnNxMFk?oc=5",
+   "summary": "The Fed Is Changing Its 2027 Meeting Calendar, and Savers Get Fewer Signals FinanceBuzz",
+   "published": 1797617400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797623467,
+   "id": "78f67ab532a2fa3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
