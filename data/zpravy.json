@@ -1,103 +1,5 @@
 {
  "articles": {
-  "e49f902ffd26ae91": {
-   "title": "Ethereum Futures Trading Volume on Binance Halved in a Week - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TcHF4QkpjVERGd0NQN0VBdjVlU2wzb05TdG1yMnRQX21iVERybTRZZXhaY3V5ajNQem9iUDBhMmR5d2Nqa2cyeS1iZExCOGQwTU9sRzM5d3FHZw?oc=5",
-   "summary": "Ethereum Futures Trading Volume on Binance Halved in a Week Cryptonews.net",
-   "published": 1797408534,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797408655,
-   "id": "e49f902ffd26ae91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bb5ec4956c48e100": {
-   "title": "XRP price at Dec 16, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXpTZk80dnpNMFhGamhTQ01tdDZVMWJTSG9xQmNqQm9iRHdPNk1LTjk2LTZJY1ZIVDdWN2VZRUNtU1lraVhldFR4d0N4MUJ3bVF3Q0thR3EwR21GeHBHSlZiU2hLZ0E0TVRfN3liRVd4VWRvZUdmTVNkamlvdm1QME1qWGN3S1RNc3J3OGZHQ0RDZXBoNWNwVnNSOVhGMDNGcm1QakNJZnc5VU1tMkE?oc=5",
-   "summary": "XRP price at Dec 16, 2026 at 4am EST Crypto Prediction Market Robinhood",
-   "published": 1797408405,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797408655,
-   "id": "bb5ec4956c48e100",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 32
-  },
-  "cb3ca4a8c21870bc": {
-   "title": "Litecoin gains nearly 9% after holding above key moving averages and attracting intraday momentum - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3NTZFlfVXNfTjJSakZnempNemltYi13NzBmbmwzME9FVnVoRHdhM0UxclliVWVsaVNLQVNTVERNajhQcE5Rbm5iNGJPd3p0WlhkSjBhMjh4QzFacmRDYXJ3TTBsOGowYWFHQzZaYzFZQTZfQjVxRWNEWGUzNWxzQjJPSF9KSTZnY2pPTE5qNFdjZ3RiaEhncUtqVGhadjlkWXFBT3RR?oc=5",
-   "summary": "Litecoin gains nearly 9% after holding above key moving averages and attracting intraday momentum Traders Union",
-   "published": 1797408146,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797408655,
-   "id": "cb3ca4a8c21870bc",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7c17bd2e960e88b": {
-   "title": "South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkxmb3d5eGFtdTBLcFVUS0VrZlVWcEQzUjQ5a1lXclBwMUlfRHF0T3NFTEMxSEVvekRWZXVxUk1wZVZ1a19rMzVaTjFYSHBpb2s2ZEY5TTlNZHhZeHFlcG9QamZ0WFlGcEhOV1lQWDJFMzExV29oYVphUWxSMVlaQ3JkUmctb3NtMDd1Nmo4d3N1YnlUMzBINmtOUTJTSGM1U2w1c1ozUTRJQVhqcml3NGpFYXQ5ZkVYak9LbGQtSmtNdDJVeWl3?oc=5",
-   "summary": "South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters marketscreener.com",
-   "published": 1797408214,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797408655,
-   "id": "d7c17bd2e960e88b",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4b63a161a94d2cc8": {
-   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-   "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
-   "published": 1797408449,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797409257,
-   "id": "4b63a161a94d2cc8",
-   "score": -0.149,
-   "words": [
-    "halt",
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9eccef5761e3d9fa": {
    "title": "Will Bitcoin Price Go Back Up? Experts Identify Three Key Catalysts - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEoxZDU5V3pZV3N1RGRMeUVwaGhjU1dYMkRrbFJsdlc2U0JIV2p4UWhCWmFmMHNlZmliQ3hia29pWmlQN3FRVkoycWhTdHU3ajI0RzhPNVFDeE1obEpHTnpRUHpYQTVlVTJ6dHhIam8zQXNjMFZSOHA4Z1FlSnhYNk14MWw0QTZiRHlLMkg0THpHY0hham45cy1HTmJUT0nSAZ8BQVVfeXFMTzRKMWQ1OVd6WVdzdURkTHlFcGhoY1NXWDJEa2xSbHZXNlNCSFdqeFFoQlphZjBzZWZpYkN4YmtvaVppUDdxUVZKMnFoU3R1N2oyNEc4TzVRQ3hNaGxKR056UVB6WEE1ZVUyenR4SGpvM0FzYzBWUjhwOGdRZUp4WDZNeDFsNEE2YkR5SzJINEx6R2NIYWpuOXMtR05iVE9J?oc=5",
@@ -140,23 +42,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "315c029d8c236c96": {
-   "title": "Where Will Nvidia Stock Be in 3 Years? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMndpeURHU3FoMm9ZUmN2ZkN4OWtESDJjczRBYXdnVUFGOE9rRmRWZ1hPblRaVHhlMkdPcWhtb0JWSmFXdkhQUVhmN1c5dUd3ZDdGUkpwS0lqQjNLbk8xWG1tSmtRVUNybEV0NzM2cFVRdFdRdnhPbWYxQzRhWnQ3TFBYTi1RNkE?oc=5",
-   "summary": "Where Will Nvidia Stock Be in 3 Years? The Motley Fool",
-   "published": 1797408602,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797409257,
-   "id": "315c029d8c236c96",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "9c04ece6a6ebbe28": {
    "title": "Despite Fed’s rate plans, mortgage stability forecast - Miami Today",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzVYMUp5RjVhZmY2UkdfZXgtQjlMOXpfaXJBR0NwSkRBVTYzeV9NXzIyY3JybHN5cHVWUFlENjdqMnJkTnRGcUNQa3R3M2didExuZXRUUlFLWktKd0NwN0I2Mll0NkZoajBodlJuQkVRZHJOcEVfWU0xNjlRQWxqS0RrMWkxcUFPc1RkOURnbHplRGpWZjRKSzRn?oc=5",
@@ -168,25 +53,6 @@
    "id": "9c04ece6a6ebbe28",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f2db48a062057502": {
-   "title": "South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWd4Z3d2NVZkX09LZE5YN0JVcWY4amExdlhySlFCNklzMk5OUjY4MlpSYkJwMXJDWm5aODhDOWQwU3hISEpkWXBVdGdBbnhrZXdUSUtoTmFzSnVHTUMtNUY5RkwyeEJSRV9adXQzNnBmTmxxb2Z1NWx2WWZFVC12LUpWZjJuSDlwOS1LQ1Nqb2NrUm1jd1cwZmY2VzVIMzQwZWhPeGdKY2o5OXdDaGI4U3ZPcVhnUFFfUkNxZzEzNC1Maml3WFNsTklJUFBLNTg3Yi1hR2VzMHdKT0lXVXc?oc=5",
-   "summary": "South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters TradingView",
-   "published": 1797408108,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797409257,
-   "id": "f2db48a062057502",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -211,46 +77,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "112521c1723114fc": {
-   "title": "Bitcoin Struggles To Hold $45K As Bulls Face Massive Liquidations - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTRoWGt4Sm1FX1I5TzRsczYxUENScDZBOHowX0hxc3VXM2RaRFBVUHp3NEZ1TjFyYVpHclV6LVpSdC1pQkJ1VnFnRmVFbVFZREE0aUxjT21oekdFWTgxVm5vZjNxWEpwWmZNUzdTMkdqR2tKTkxJYlFnampsZElaSnhJSElDaVVXckJnQV93S1BWYkxuakE0d1E0UWM?oc=5",
-   "summary": "Bitcoin Struggles To Hold $45K As Bulls Face Massive Liquidations Cointribune",
-   "published": 1797408300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797409874,
-   "id": "112521c1723114fc",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "b3c8564c7925a749": {
-   "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdEpmdEZKWHh4V2R0a2xqbWMxSFVuR0J5ZWRUbTRkdWF6eTR3eUh6aFlDbHk0Q0FqLTB5OEtEYlhhcVlKUWMyUGtoQ01aV1ltQ2VhNkFGdnNaaVBDZ293WkhaYlB6TVI3Z1NldlpRRXBDZFJGVjlKRXRVeEg2RFNKd1hoeTNDWU1mdGkxM21CNnBDYWtZTDBBeUJBX3VSMFdBc1JmUkdVNzhWVl9mekt0Q3JVS2FBS0MxdWdFRVdWTEFabUVBNlVYRkJ0a3JZb3ZvSXlKQzZYTUxTMEhBYkF1TWhJWjRydUtfc2ln?oc=5",
-   "summary": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next The Globe and Mail",
-   "published": 1797408342,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797409874,
-   "id": "b3c8564c7925a749",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "75756fd0051e2714": {
    "title": "Ethereum Developer Says Rushing to Quantum-Safe Wallets May Cost Users More Than It Protects Them - BigGo Finance",
@@ -328,25 +154,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "875d469f68d66c03": {
-   "title": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2t4eGY1S196bEwzRHdDaVc3bUZtdEIwZHdIM0pQYkNKRXpVRTlaM3E4aUxMZ1dmVUZmd0FFS0trbkpQR04wSXhQWHQ2aWdfRkxZcVJMZjFzZ01sTVc4MUZlVENNV0Y1anRhT1dpd1l4Z1pPUGJIeGpfQVVOb05lVkptTDlfREhFTzBZR211YXdFaV9EWEpGVWlwMGhDQVV2dEE?oc=5",
-   "summary": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million Yahoo Finance",
-   "published": 1797408523,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797411064,
-   "id": "875d469f68d66c03",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -656,29 +463,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b313a02ddf18b2b9": {
-   "title": "Bitcoin Falls Below $45K as Binance Inflow Pressure Rebounds to 14,600 BTC After a 60,101 BTC Wav... - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUG1SbzdXQnFGeWRkLXZxWDJhYjZId2ZCS2FLUVN3QVJTZ0xWVlpVNWlTSk5rT0dkNnpoVUk5NFhtWkd2U3kwQTdlYjl2NUYxbTRfeVVDLTl3VjM1SGlYaUhNeDNOWjNhY3Z3eU1IZzVNUkliMTVoNW1aVUl1YUFEbXVYVjVQdXRnbkhzamhkcGlTVGtKWUR3RFRpbk1RNVFMUkpPV0t3X0dseXB6dGN0Ynl3Q003MWpWTFc2emg2ODlVRGxpbHMzV2s4TkRzRnVLZlFBQ3FDd2ZMTjBjeHRqay1n?oc=5",
-   "summary": "Bitcoin Falls Below $45K as Binance Inflow Pressure Rebounds to 14,600 BTC After a 60,101 BTC Wav... CryptoQuant",
-   "published": 1797408404,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797412853,
-   "id": "b313a02ddf18b2b9",
-   "score": 0.716,
-   "words": [
-    "falls",
-    "inflow",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9889bef0f0a28439": {
    "title": "How Did Quai Convert Multi-Algo Mining Revenue While Bitcoin Fees Collapsed? - Disruption Banking",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzhfcnRzaU1NWE55NzdBSFFHVkJpRzlIb0RyX3hxZmNBdFJzeFBNalAwM3M4a1JRTXFFQ3A2UVhCZ09RaVlQUVdVUFI5ZmlzRG1vc2l6WEFQeENyZTE5eDNMb1RJSGNBRHRBdmtIVjhUWko0bGZ1NTRjbnE5NmYwTHE4WGY2WmpKWFVrd3hMZmVsNjY0cF9LYk9nM1d4OTVJT0NBVlhadHJ5MUw2RUVpOTBFNGV0LTBEeEwwbUl3?oc=5",
@@ -775,25 +559,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f221c89ada6dd30d": {
-   "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlE3aGRRYU1tWEdqSFdkUml3NnJTNGk0S0c0VnJTZjZXb3pyd2I3RmJnbzVvWmJubldqUm9WT09IRkJnalZRLXlXOWVmS3JLUVFXNzN4bFBwSVdkdkFwMllsUmtuUERNYUxrSHd0Y214aGNLU3o3NXJpSzhlQno1ZWN5YlFqZzJOY1RUZDAwYw?oc=5",
-   "summary": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next Nasdaq",
-   "published": 1797408300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797412853,
-   "id": "f221c89ada6dd30d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "152e1c44d4b67c59": {
    "title": "Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’ - TradingView",
@@ -1115,28 +880,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "63cdd7e6e1dad066": {
-   "title": "Nasdaq clears listing path for GraniteShares 3x Bitcoin and Ether ETPs - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbTdZQUxJWkdlMTZjcVE5M29WN0lmc3lGWV94bkI0dE5SNE9PWmE4eTlMc3NvcTRSaVpUT2VnVkliU3dtTmtQaVFLZ3hJVnphTUhaVUVFVEtsZlFVVFdZdTk1RFBTTUlELWtYMDhuSWFVQXlsX0l3dWM5bkhGTWs5R3FuWnljeWpndGhVdnZLNksyRHRLRFRockJOLUM1Zw?oc=5",
-   "summary": "Nasdaq clears listing path for GraniteShares 3x Bitcoin and Ether ETPs PrimeXBT",
-   "published": 1797408126,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797414654,
-   "id": "63cdd7e6e1dad066",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "14a257ef5c66f989": {
    "title": "Bitcoin Exchanges See 21,909 BTC in Net Outflows as Open Interest Hits a One-Year Low - CryptoQuant",
@@ -1734,25 +1477,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "374412fdc15220ce": {
-   "title": "CryptoQuant CEO Sets $30,000 as Worst-Case Bitcoin Price - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1VvMTFsTzYwMkF6Rmc1eVJqbGVqMTF3NFdRTEd2XzVESVhwdG91XzFfY1JhakFPYmpuXzcxbS1hQ25MbnJZdHl5ZDB2VjQwbWhvQ1lkV0VfeWxtOV94LXBOWVJKTDBJQnhLa1VsX3VSbzNlbDZtR3NZRnZkdG9RVFNCWDJJcTFI?oc=5",
-   "summary": "CryptoQuant CEO Sets $30,000 as Worst-Case Bitcoin Price PrimeXBT",
-   "published": 1797408124,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797416456,
-   "id": "374412fdc15220ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cfb0303d4c2a2b2d": {
    "title": "Vitalik Buterin Pushes for 160-Bit Ethereum Security as AI Threats Grow - CryptoRank",
@@ -4233,25 +3957,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "361366233b5d2941": {
-   "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNXhrLUdXX1F3cTVWUzFhWmh2VEtLczB4S3ZRTnphc0Z4QmFNWERxdWdJU2V5VmVYaExOY21IT01mS3dVWjJTVnJkVmlFYWhUVE5EWE1vdW5Eb2hqdlowdkNOM082c25FS1F3clN3MFFNcThHSUp4c09WVzROOVdxc1NEdkVLMTNGaFZ2VXp2TzhZZw?oc=5",
-   "summary": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next Yahoo Finance",
-   "published": 1797408302,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797423064,
-   "id": "361366233b5d2941",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "9aba2f06f7a19a52": {
    "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027 - The Motley Fool",
@@ -24477,25 +24182,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2aecff82c36a4d2e": {
-   "title": "Rushing to quantum-safe wallets may cost more than it saves, Ethereum developer says - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvQ2MyM0hQMEwxWDNaSGdTSDdIUE9XaFJ4Skt0eXV2M2xKYkdWeHJTaEZ2dkRJdUoyRmNyTV9xRHZkT0x4WjNlRjNQSUtfZlk5SGY3WlpwdDNFdw?oc=5",
-   "summary": "Rushing to quantum-safe wallets may cost more than it saves, Ethereum developer says Cryptonews.net",
-   "published": 1797408507,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797473466,
-   "id": "2aecff82c36a4d2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "186418737c012911": {
    "title": "Prediction: What Could 25,000 Stellar Be Worth by 2028? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2hIcTViNFJteGdKclJiMkpSWVJ3YnJJSmd4ZXBPbnlnSHFHMmhZZC0tWi11R2VKcnBlbjNoTHNSUkVnMVBXQkF6VzNJSEhjc2g3Mm5mU3ZJLTlMRVNtNnZhTDlOX1VPSjNDdXMyVGlrd29RdUNnY1czSENlZVhIYXZER3RUMzFNbW54MkhheW9tVmRLN3FtWV9VSF9EaG1wQ0lqaUxvYllpdklSTHZIckw0QWZxLVRXQ05IYk9wMEhXZWVPZXlZcjhjZzZvWDRCRFhJZ3Zjb1M3V0dDa19B?oc=5",
@@ -40692,7 +40378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "4a03bfdbf55e9462": {
    "title": "Cardano (ADA) Unveils Quantum-Resistant Roadmap, Targets Min-PQ by December 2027 - KuCoin",
@@ -52355,7 +52041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "75988b219358a007": {
    "title": "Sherrod Brown Picked to Lead Senate Agriculture Panel",
@@ -57819,7 +57505,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9bc7463ca40c8255": {
    "title": "What smart people are saying about Howard Lutnick's Senate grilling over Nvidia chip smuggling - Business Insider",
@@ -58698,7 +58384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5bcda92d20abe746": {
    "title": "1 SWARMED to BNB - swarmed mm to Binance Coin Live Exchange Rate - Bleap",
@@ -61586,7 +61272,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3f810f9e5b5461d6": {
    "title": "1 OWL to BNB - Owlto to Binance Coin Live Exchange Rate - Bleap",
@@ -65652,7 +65338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "15128a5260e02f11": {
    "title": "1 IOTX to BNB - IoTeX to Binance Coin Live Exchange Rate - Bleap",
@@ -69344,6 +69030,80 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "4af2a87aec457011": {
+   "title": "Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRFBWYVpOUnI0d0phX0hkSXgwWlgwdGxjVV9VNmxmSnZZelpWNVBQTERLa2JENkI3X1ozNlhGN3c0dTVDVW9XS2FSYmRKUEdBcThGRDhuMU9pNUZtLW16UGFiT0V1V0luT2l1VDExY0pvVzVjc1FlUTkzV19RSVI5eno5X2NPcXpqS2J2RXpQVGhSTWk4TEpJN0hzWklmRGtqRFN0TWoxQ2MzUm9qcjFrNVg3WnZ5QldWQkpnbmxFS3lWOElZUnNMU2dfVUkzRHZTR3ZF?oc=5",
+   "summary": "Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold CoinDesk",
+   "published": 1797580391,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797581475,
+   "id": "4af2a87aec457011",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "350e5d9871fcc5ac": {
+   "title": "THORChain stops attempted Ethereum theft as attacker fails to profit - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pYXNnVEN4UGhwTE16bHc4aDRxX3k0V214VG14bm90ZXF3MUhMZHlnVHNESHdPY25DTE1MZDgtOGJnbExMVENvLVgtc1lOVjYteFNYT0dQbGU2VXpyUE41bEx6X1NEVlRkMk05NFdfd3J6VDQ?oc=5",
+   "summary": "THORChain stops attempted Ethereum theft as attacker fails to profit Crypto News",
+   "published": 1797580921,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797581475,
+   "id": "350e5d9871fcc5ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f55eff266a6f5e22": {
+   "title": "1 BNB to SUPERBOWL - Binance Coin to Super Bowl Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sTWtiX05QRTQtMGtHRGgzSE1tbFkxMTRnU1JzUEJ3a3Y3VmdPOGhtelNTYWY0cXlvWGFhZHB0ZEdUTUcxUmJlY3Z6VXBPQjhuYzFNVng3M2ZIc3prY2JuNWh4blhscjBOVWc?oc=5",
+   "summary": "1 BNB to SUPERBOWL - Binance Coin to Super Bowl Coin Live Exchange Rate Bleap",
+   "published": 1797576110,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797581475,
+   "id": "f55eff266a6f5e22",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "88550e6b471e9507": {
+   "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFJ4c2ViZ2RqWlZsZEZJMnNLNVI4eVdfeW93blNYN2d1X2NoWlpua2t0Z2xXeVNiUWR0N1JDT0s0X3E1ZlBjcElGTXNNQ3NMcVVIcGxQNXRnYnNwVll0V0JTQU9ob2VSX0dib2tJZXVVOWdrOVcxbWw2c2NyVGhqcGZPYlF5MEUyT1VtMV9OdXNnS3BjRUtCVHpFaks1NERsa1BkN05qaHF6MHZtMEhzWldGSTlmU2NuUkNpVQ?oc=5",
+   "summary": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors The Motley Fool",
+   "published": 1797580801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797581475,
+   "id": "88550e6b471e9507",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
