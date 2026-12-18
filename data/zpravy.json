@@ -1,27 +1,5 @@
 {
  "articles": {
-  "2de644d63d7fa58d": {
-   "title": "Bitcoin Falls Further as Fed Rate Hike Bets Hit Sentiment: More Downside to Come? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdi1aWWJFd1hXQjgzbkZyMWZKbHNvcnNUc3dfdjNobmZjSTVZbDBzZHgxLTBKTmhaT2thY01xQmpDdVltVmpCcFdqRjIzVElKVUhTa3BDbWM3UzZtZjdxZnZFbzQwSFFVaGViQXcxVEhpLTRfb2kzZ1dhblNjTXVWVHBVR3lCbGRzWlJTVEJZMW5oWjhLSURQaFllMGRJSDIwbFVSekU3bS1xZjc0Mk5QbWM4QmZZbjBMN0lhRHU0dXhSZw?oc=5",
-   "summary": "Bitcoin Falls Further as Fed Rate Hike Bets Hit Sentiment: More Downside to Come? Investing.com",
-   "published": 1797435925,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797436267,
-   "id": "2de644d63d7fa58d",
-   "score": -0.947,
-   "words": [
-    "falls",
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "ce537d8c82d12961": {
    "title": "Physical Intelligence Unveils π1 for Longer Robot Tasks",
    "link": "https://thedefiant.io/frontier/ai/physical-intelligence-unveils-1-for-longer-robot-tasks",
@@ -324,25 +302,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "14462077fcf367c3": {
-   "title": "Why Did Ripple Give $5M to Trump’s Ballroom? US Senator Demands Answers From Brad Garlinghouse - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONVR6MTBTZVRmUnBYdmctdktsVTVCbGRDU2xiT1pzMXRjZUFIcVRUTWZEV1pHN1BTRC14dWQzVm02dFBSOUVkNHFKMDNQM2pHZGlmeDJSdXdYQ3pUV1NfSWg5WHZiSF92YkRKSDlDY2FZRU4wUVlqRjF4QWF6aWJ5aklibzZPWkVfejhNV1JOeXM?oc=5",
-   "summary": "Why Did Ripple Give $5M to Trump’s Ballroom? US Senator Demands Answers From Brad Garlinghouse CCN.com",
-   "published": 1797435763,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797437463,
-   "id": "14462077fcf367c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7085948491aeaa70": {
    "title": "Gemini’s 97% Slide Exposes Pressure on US Crypto Exchanges - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Eby1FejRDLTBuNHI4b2hkZ2kxU3ZGeUVCcEJhSExhbk1MVF9sY1lQalBFYnlxZTFkaVdta2tvQjZDYkhYYmI5eUNoQjJqa0NmRC1DbVFNNk5KSV9UaEJsVHk0YkpmQzdHRDkzZDJUYjJ4dkJY?oc=5",
@@ -474,40 +433,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d52fe062f931d781": {
-   "title": "Wednesday, December 16, 2026: Cramer says this chip stock’s story is very different than Nvidia’s - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWnBVQW9OMkpLejRIWUtISEVYYUV3ZE9TaVdjR0JLXzhUXzczbFBEMGpXaDFGb3BERFNXNjl6UzVLd3RhWkwyZ0RXVDhqaTQxNEc0SlBmdHhVVGt0SG5yZ0hGVU1PbHdISUN6ZHg0bXRSYzRERnR5b0p3eEQzUEYyQllyUTJFNGttYXRPRUt4RDhJUWJBMndEUW1ZUWJhMG9zeFZ3NDFOUEtjZ1FyWlNjczBVdlBaeXRlOUotaHlpMm8ycWVKbEJXdHVCUnNZbXRLQzNwLUNZbS1Iek1uWmg1YjVETQ?oc=5",
-   "summary": "Wednesday, December 16, 2026: Cramer says this chip stock’s story is very different than Nvidia’s CNBC",
-   "published": 1797435892,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797438059,
-   "id": "d52fe062f931d781",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "986104a34e5a1eef": {
-   "title": "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSGFHb2Rxdkp6X1duSFJydDlVZDNuQ0EySUk5NWYtODNxaE5MenBmWVlRekNkbXpfalJ2TUExaDZLbXQyckFtSkdsTUx0S1Zzc19pTVRwdHk4c3FPMlVnM2hLaGRiODlFRDI4Z0lKTEdrM1lwQ29CLUhkOGtIdTVpUW0wdFFydmVZb2ZUVXptSldfejhYWjNTRzZJbXM2cnZGLXo2WTBrR1lqRFR3SGpNUmFMUnlZNnd6Ulkxeng1X084UnZFVktfNXpRSHRzLTE4WjFWY09pZ1RuRmVI?oc=5",
-   "summary": "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year Yahoo Finance",
-   "published": 1797436186,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797438059,
-   "id": "986104a34e5a1eef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "38c173e63af5c4c4": {
    "title": "New York Fed president signals more rate hikes needed to fight AI inflation - Baltimore Sun",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWNOTGRZNmF4RlhBeFhBU2ZEZTdNTk1NYnpLTVZ3cmlZa2c1YlM4aVA0cDE2clVONUxMRC1YUVNkX05wTW5odm9XVGtOanFsWkJsV2djWnYtZVlNMnFwX3lLX2hYdXdQWENKZGpCZ29JbkFKXzY2c19XM2Raak9fNjhkRXpXaWF5NEwteTRjY2tZN09GRDRUVDNlbWMzZDFHZnpSTE5RVVZ0NTBneVNPNUh3dTVJNWM?oc=5",
@@ -523,26 +448,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "2cce696c98917033": {
-   "title": "November Retail Sales Hold Up, Clearing Path for January Interest Rate Hike - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JrWGJxZ1Y0d29jUm9Db2xBN1poMk43Z054NHFoM3JFaHZ5RHRzMlhKRWw3eGY4ZzJUNHQ1Nm80MVlFUGdwZm5DNUthZ2ttZ1FnSlRSY2JyUUk0VmhEeVcwUE1KUGxxMFlCb0dfQUpGMUVyRnBkNU01VkZ5eDAyZnhUZXlRYVhHSnc?oc=5",
-   "summary": "November Retail Sales Hold Up, Clearing Path for January Interest Rate Hike Barron's",
-   "published": 1797436020,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797438059,
-   "id": "2cce696c98917033",
-   "score": -0.751,
-   "words": [
-    "rate hike",
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "65dcb0d9de3b10dc": {
@@ -7999,25 +7904,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4b320d8e6d006153": {
-   "title": "At today’s supply, XRP at $100 would imply a $6... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sRUVSSEFwS0lUd2xqUHRfM0pEczdNMkt2aWF1cWZHUTJhNzRCNkx2S2JicC1qdVMyeDcyWjRoOXdyVTJzaVRXZzNsVGl3eXZDVHNxU1R5RUFTM3lENkZWV3F5aDZUZGtsUWtxRm1oYnJBVGRmWEZzdGtnWQ?oc=5",
-   "summary": "At today’s supply, XRP at $100 would imply a $6... Pluang",
-   "published": 1797435697,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797460131,
-   "id": "4b320d8e6d006153",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2df867e6e4bfdaae": {
    "title": "NYC Council threatens Polymarket subpoena over youth data - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazg3aVZEd2JodmpBVTZoYnVVWFNqdEkybHJGdlJ5S1ZwTm90RjJtNzR2T2FGTDZ2Q0JnSHhDNDM1LW5xSzNBcHk1Q0FIV2pFUF9OV2ZpQWVkYV9TSlI0c0JJM2lEOTRjWDdGTXRPOUV2S0hjVE9vWE9sZnBIY0kwQjNnVGZPbzhoR2NVV0duVQ?oc=5",
@@ -13246,25 +13132,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "e6888600bc17f2bb": {
-   "title": "1 SOL to ERA - Solana to Caldera Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VUlh3cWdKQmlFbFNpMXRMbjcyc0JraUR3NGw4QmIzcU93RFdzaHJadHoyRW82ejVkai1nWGtxUk81dEFlNGdYVmY1dnJBNGJjaVc5SFZUVzQyZw?oc=5",
-   "summary": "1 SOL to ERA - Solana to Caldera Live Exchange Rate Bleap",
-   "published": 1797436121,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797480561,
-   "id": "e6888600bc17f2bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "6d91f4824f28a108": {
    "title": "1 PUFFER to XRP - Puffer to Ripple Live Exchange Rate - Bleap",
@@ -34121,7 +33988,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ea81f4c2a721621d": {
    "title": "What Happened to Every Major XRP Price Prediction for 2026? - CryptoRank",
@@ -34348,7 +34215,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d4fa3bc0b70805de": {
    "title": "Bitcoin, Ether Bounce Back Strongly as Equities Rise -- Update - Moomoo",
@@ -35626,7 +35493,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e55d210175bdd908": {
    "title": "‘A Slap in the Face’: XRP Holders Turn on Ripple Over RLUSD’s Second Birthday - CryptoRank",
@@ -37224,7 +37091,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b021186b8c1af262": {
    "title": "XRP Slides 60% in 2026 as Standard Chartered Cuts Target to $2.80 - BigGo Finance",
@@ -40173,7 +40040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "37f80c69adb7169e": {
    "title": "XRP price at Dec 17, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -55170,7 +55037,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b6dcb8efcbb34f5b": {
    "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion - Investing.com",
@@ -55325,7 +55192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e66587076cd69882": {
    "title": "Highest temperature in San Francisco on Dec 18, 2026? - Coinbase",
@@ -59145,7 +59012,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8f7a991ead96d479": {
    "title": "1 REPO to BNB - Repobit to Binance Coin Live Exchange Rate - Bleap",
@@ -66686,6 +66553,64 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "0a6fa8c480f5c0c7": {
+   "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
+   "link": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
+   "summary": "Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ) was charged with a willful violation of the Bank Secrecy Act at Cash App and agreed to a three-year deferred prosecution agreement with a $964.4 million penalty. This post Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal first appeared on B",
+   "published": 1797608700,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797609072,
+   "id": "0a6fa8c480f5c0c7",
+   "score": -0.941,
+   "words": [
+    "charged"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f6d24d770e46fe7": {
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+   "published": 1797601800,
+   "source": "SEC",
+   "kind": "regulace",
+   "first_seen": 1797609072,
+   "id": "0f6d24d770e46fe7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "704f8bcca7ea6d2e": {
+   "title": "UBS launches fund targeting stablecoin reserve managers - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGRlejhjajVCMzZiSmVUTnZwOU5HdjJFRXFnb1FPNkJoaDlXTDZvUU01ZnlLZ1pzWXlnSWZKT0dtZGE4cWQtOS03Nnl6SXh0dkRzbEZrR05OTVA4d2dmR1hobllieW9wa25GclBlV0Z3b25vRUtHb3EwRnhPQXFyU1YwRFprdGdmY2pJNGR1Ym1hdw?oc=5",
+   "summary": "UBS launches fund targeting stablecoin reserve managers grafa.com",
+   "published": 1797580463,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797609072,
+   "id": "704f8bcca7ea6d2e",
+   "score": 0.678,
+   "words": [
+    "launches",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
