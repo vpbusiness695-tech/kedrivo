@@ -1,6 +1,175 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 88,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 7.83,
+   "sl": 7.713599265572445,
+   "sl_initial": 7.713599265572445,
+   "tp1": 8.004601101641333,
+   "tp2": 8.06280146885511,
+   "tp": 8.06280146885511,
+   "qty": 310.99630764884677,
+   "qty_open": 310.99630764884677,
+   "risk_usd": 39.58,
+   "notional": 2435.1,
+   "entry_ts": 1797637265,
+   "checked": 1797637265,
+   "reason": "„Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coin“; sentiment LINK +0,64 (10 zpráv za 24 h); trend: cena 7,830 $ nad 50h průměrem 7,615 $; RSI 14: 65",
+   "quality": 97,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.7,
+   "last_price": 7.83,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
+   "fees": 1.217551,
+   "slippage": 0.48702,
+   "funding": 0.0,
+   "funding_ts": 1797637265,
+   "trailing": false,
+   "atr": 0.07760048961837017,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 39.58
+  },
+  {
+   "id": 89,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.13057,
+   "sl": 0.1287598686421946,
+   "sl_initial": 0.1287598686421946,
+   "tp1": 0.13328519703670808,
+   "tp2": 0.13419026271561077,
+   "tp": 0.13419026271561077,
+   "qty": 9937.427815606197,
+   "qty_open": 9937.427815606197,
+   "risk_usd": 19.79,
+   "notional": 1297.53,
+   "entry_ts": 1797637265,
+   "checked": 1797637265,
+   "reason": "„Cardano rose 3.83% to $0.124 on Dec. 17 as spot markets shifted to net inflows. - Pluang“; sentiment ADA +0,35 (8 zpráv za 24 h); trend: cena 0,1306 $ nad 50h průměrem 0,1282 $; RSI 14: 61",
+   "quality": 85,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.91,
+   "last_price": 0.13057,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano rose 3.83% to $0.124 on Dec. 17 as spot markets shifted to net inflows. - Pluang",
+   "fees": 0.648765,
+   "slippage": 0.259506,
+   "funding": 0.0,
+   "funding_ts": 1797637265,
+   "trailing": false,
+   "atr": 0.0012067542385369252,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.79
+  },
+  {
+   "id": 90,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1518.03,
+   "sl": 1497.286063361239,
+   "sl_initial": 1497.286063361239,
+   "tp1": 1549.1459049581413,
+   "tp2": 1559.5178732775216,
+   "tp": 1559.5178732775216,
+   "qty": 0.4329970744086995,
+   "qty_open": 0.4329970744086995,
+   "risk_usd": 9.9,
+   "notional": 657.3,
+   "entry_ts": 1797637265,
+   "checked": 1797637265,
+   "reason": "„Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net“; sentiment ETH +0,21 (51 zpráv za 24 h); trend: cena 1 518 $ nad 50h průměrem 1 458 $; RSI 14: 67",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.46,
+   "last_price": 1518.03,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net",
+   "fees": 0.328651,
+   "slippage": 0.131461,
+   "funding": 0.0,
+   "funding_ts": 1797637265,
+   "trailing": false,
+   "atr": 13.829291092507237,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 9.9
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -6963,14 +7132,14 @@
   ],
   [
    1797634265,
-   1979.2
+   1976.13
   ]
  ],
- "next_id": 88,
+ "next_id": 91,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797636702,
-  1979.2
+  1797637265,
+  1976.13
  ]
 }

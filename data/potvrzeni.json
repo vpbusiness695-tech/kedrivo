@@ -51,7 +51,12 @@
    "since": 1797631301,
    "until": 1797638501,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     89
+    ]
+   ]
   },
   "LTC-long": {
    "coin": "LTC",
@@ -69,7 +74,12 @@
    "since": 1797628277,
    "until": 1797635477,
    "status": true,
-   "trades": [],
+   "trades": [
+    [
+     "papir",
+     90
+    ]
+   ],
    "confirm_ts": 1797631200,
    "confirm_price": 1528.14
   },
@@ -79,7 +89,12 @@
    "since": 1797633083,
    "until": 1797640283,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     88
+    ]
+   ]
   },
   "BNB-short": {
    "coin": "BNB",

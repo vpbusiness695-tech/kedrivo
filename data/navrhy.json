@@ -1,5 +1,5 @@
 {
- "next_id": 273,
+ "next_id": 277,
  "items": {
   "68": {
    "coin": "BTC",
@@ -23416,6 +23416,441 @@
    "closed_ts": 1797550786,
    "tracked": true,
    "trade_id": 264
+  },
+  "273": {
+   "coin": "LINK",
+   "direction": "long",
+   "quality": 97,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 35.0,
+    "RSI": 6.7,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 35, shoda zpráv a trendu 30",
+   "entry": 7.83,
+   "sl": 7.713599265572445,
+   "tp1": 8.004601101641333,
+   "tp2": 8.06280146885511,
+   "tp": 8.06280146885511,
+   "sl_dist": 0.11640073442755525,
+   "qty": 303.2889668595501,
+   "notional": 2374.7526105102775,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment LINK +0,64 (10 zpráv za 24 h)",
+    "trend: cena 7,830 $ nad 50h průměrem 7,615 $ (+2,83 %)",
+    "RSI 14: 65",
+    "ATR 14 h: 0,0776 $ (0,99 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
+   ],
+   "reason_short": "„Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coin“; sentiment LINK +0,64 (10 zpráv za 24 h); trend: cena 7,830 $ nad 50h průměrem 7,615 $; RSI 14: 65",
+   "news": [
+    {
+     "title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGtEMTJvRGYzNUtHd0RYTGxlcWphM3FncTZQVm5tQk84NFVTMk1ucEFwajR5cTV1aG9mWTZUcVV3RjEwLWo4TzduWnM1NV9SamFRR1VLN3otYTk4UTlIRGJHbnBpQkVzR2ozanVTejhLSm5CZ1Nyby03cERQUlE2TmdlV0ozczFheHN0WmxYaHczZFJsblI0eF9EN0t5UHhpbGdJbEsyUlMyT052UFBZU2QyVm80RWprV0t30gHAAUFVX3lxTE42WWJ1cmpaMlNKUGZkVVNCaVVJM0VRNE1OREdDNFMyZXE4bFh2V2YzY1Z2ek9QX1J2REZ3bVV1M3VHV1lGaVJJSVBrVUV4cE5YaDV0SzRubVAwMEhSSW5zTF84eG1xeVBybmEtRFRBTnhycHFYcHR5Q2dWdUNsRFpTeWQtZjNQX2lZSTBTMzRGMHRJVGgydFRFTk10amxPLUtuR3lkYUVGOUVOazR1V0hhcmtEWXVsekdoM0lQYlZ3TQ?oc=5",
+     "source": "Google News: chainlink",
+     "score": 0.984,
+     "count": 2
+    },
+    {
+     "title": "Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.96,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,714 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,615 $.",
+   "ts": 1797637265,
+   "valid_until": 1797644465,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 7.6147828,
+   "rsi": 64.96454973475545,
+   "signal_type": "zpravy",
+   "atr": 0.07760048961837017,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 27,
+    "winrate": 44.4,
+    "winrate_low": 29.9,
+    "kelly": null,
+    "why": "zatím neověřeno – 27/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2374.75
+   },
+   "id": "273",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    4787
+   ],
+   "checked_ts": 1797637265,
+   "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>97</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>7,830 $</b>\nStop-loss: <b>7,714 $</b> (1,5 × ATR)\nCíl 1: <b>8,005 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>8,063 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 27/50 obchodů)</b>\nPozice: 303,28897 LINK ≈ 2 374,75 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGtEMTJvRGYzNUtHd0RYTGxlcWphM3FncTZQVm5tQk84NFVTMk1ucEFwajR5cTV1aG9mWTZUcVV3RjEwLWo4TzduWnM1NV9SamFRR1VLN3otYTk4UTlIRGJHbnBpQkVzR2ozanVTejhLSm5CZ1Nyby03cERQUlE2TmdlV0ozczFheHN0WmxYaHczZFJsblI0eF9EN0t5UHhpbGdJbEsyUlMyT052UFBZU2QyVm80RWprV0t30gHAAUFVX3lxTE42WWJ1cmpaMlNKUGZkVVNCaVVJM0VRNE1OREdDNFMyZXE4bFh2V2YzY1Z2ek9QX1J2REZ3bVV1M3VHV1lGaVJJSVBrVUV4cE5YaDV0SzRubVAwMEhSSW5zTF84eG1xeVBybmEtRFRBTnhycHFYcHR5Q2dWdUNsRFpTeWQtZjNQX2lZSTBTMzRGMHRJVGgydFRFTk10amxPLUtuR3lkYUVGOUVOazR1V0hhcmtEWXVsekdoM0lQYlZ3TQ?oc=5\">Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia</a> (Google News: chainlink, +0,98, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5\">Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance</a> (Google News: XRP, +0,96)\n• sentiment LINK +0,64 (10 zpráv za 24 h)\n• trend: cena 7,830 $ nad 50h průměrem 7,615 $ (+2,83 %)\n• RSI 14: 65\n• ATR 14 h: 0,0776 $ (0,99 %)\n• riziko trhu: 🟢 Nízké (29/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,714 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,615 $.\n⏳ Platí do 02:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 27×, úspěšnost 33 %, průměr −0,38R\n🥈 Druhý nejlepší: SOL long se skóre 96\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "274": {
+   "coin": "ADA",
+   "direction": "long",
+   "quality": 85,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 20.4,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 20",
+   "entry": 0.13057,
+   "sl": 0.1287598686421946,
+   "tp1": 0.13328519703670808,
+   "tp2": 0.13419026271561077,
+   "tp": 0.13419026271561077,
+   "sl_dist": 0.0018101313578053877,
+   "qty": 19382.302241604993,
+   "notional": 2530.7472036863637,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ADA +0,35 (8 zpráv za 24 h)",
+    "trend: cena 0,1306 $ nad 50h průměrem 0,1282 $ (+1,87 %)",
+    "RSI 14: 61",
+    "ATR 14 h: 0,0012 $ (0,92 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
+   ],
+   "reason_short": "„Cardano rose 3.83% to $0.124 on Dec. 17 as spot markets shifted to net inflows. - Pluang“; sentiment ADA +0,35 (8 zpráv za 24 h); trend: cena 0,1306 $ nad 50h průměrem 0,1282 $; RSI 14: 61",
+   "news": [
+    {
+     "title": "Cardano rose 3.83% to $0.124 on Dec. 17 as spot markets shifted to net inflows. - Pluang",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQmZsaEZBbEczSGdvM3JfSnZWZ0lXdUJxTkU4TWZFcHdCclIydW9JNy1oVjJ2T0VUMTc2dUlVSGNfWTYwOFVWLU53bFFHWmNVdW9KUlUwMm9CQ1BFWExoRkxCb0ptZkdyVGk1NDFOclJQR2dOeHRfai1ZOUt5cmYyVg?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.716,
+     "count": 1
+    },
+    {
+     "title": "Cardano recovers above $0.125 as funding rates turn positive - CoinJournal",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnZnVjB2WlM5OWJ0RnV3SjFOLW9JcWg3UEtsTk9WUzRuMm1faTljYXA4UndDbEpNVTJnM1BYZVA0R3ZMVXJjc1BTLUd5TFYxa2V4VFIyR2duM0c0TDlQdVJIbDVxd282NDdocm45MzZqM1lHVGVLbVl5TWNFakZzVU14MUxOOU9faDVXRjIxa1NjZmc?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.635,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1288 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1282 $.",
+   "ts": 1797637265,
+   "valid_until": 1797644465,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.12817592,
+   "rsi": 60.73739541518946,
+   "signal_type": "zpravy",
+   "atr": 0.0012067542385369252,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 27,
+    "winrate": 44.4,
+    "winrate_low": 29.9,
+    "kelly": null,
+    "why": "zatím neověřeno – 27/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano rose 3.83% to $0.124 on Dec. 17 as spot markets shifted to net inflows. - Pluang",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2530.75
+   },
+   "id": "274",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797637265
+  },
+  "275": {
+   "coin": "ETH",
+   "direction": "long",
+   "quality": 81,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 22.2,
+    "RSI": 4.2,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 22",
+   "entry": 1518.03,
+   "sl": 1497.286063361239,
+   "tp1": 1549.1459049581413,
+   "tp2": 1559.5178732775216,
+   "tp": 1559.5178732775216,
+   "sl_dist": 20.743936638760857,
+   "qty": 1.6890648811033777,
+   "notional": 2564.0511614613606,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ETH +0,21 (51 zpráv za 24 h)",
+    "trend: cena 1 518 $ nad 50h průměrem 1 458 $ (+4,15 %)",
+    "RSI 14: 67",
+    "ATR 14 h: 13,83 $ (0,91 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
+   ],
+   "reason_short": "„Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net“; sentiment ETH +0,21 (51 zpráv za 24 h); trend: cena 1 518 $ nad 50h průměrem 1 458 $; RSI 14: 67",
+   "news": [
+    {
+     "title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbkR6clFfSXR4UVVBalZWa0hWMFJRbW0zclcwOEhQZmtNbHZZbUdoV2h2WnItUWFIbWhqUlNLdDJVOThuclVTX1R5UW9USGlfLWZBdVJlN1lmUQ?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.716,
+     "count": 1
+    },
+    {
+     "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2w0S0pUa2FLLWc2TUJZX2c0V2RrWFVGT2pOVlBOeDRjUkk4UTlmTUE1UHF3MkM0dmVBRmdjWVBkRXJYM1hHVzR3TUJxOHhHdkoydWdtRy1uSFFmRDN0bXFwWmJDcUVjRjZNTmpMTnU0SUxSaXZROTFsWV9rY3U3RzZtLTRZUy1BRl9aZjdVeGM3Um5HMFlXbGkzU25xTlduaF9kdTFfbzRWNmk0U1E3SzZpamZzNkQ5UDM4dTJTRUdWWDBwMjd1aGhYZTc?oc=5",
+     "source": "Google News: crypto regulation",
+     "score": 0.485,
+     "count": 3
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 497 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 458 $.",
+   "ts": 1797637265,
+   "valid_until": 1797644465,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1457.5107999999998,
+   "rsi": 67.31716173352298,
+   "signal_type": "zpravy",
+   "atr": 13.829291092507237,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 27,
+    "winrate": 44.4,
+    "winrate_low": 29.9,
+    "kelly": null,
+    "why": "zatím neověřeno – 27/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2564.05
+   },
+   "id": "275",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797637265
+  },
+  "276": {
+   "coin": "BNB",
+   "direction": "long",
+   "quality": 79,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 14.0,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 14",
+   "entry": 443.3,
+   "sl": 438.75984523594326,
+   "tp1": 450.1102321460852,
+   "tp2": 452.38030952811357,
+   "tp": 452.38030952811357,
+   "sl_dist": 4.540154764056772,
+   "qty": 7.484687651403155,
+   "notional": 3317.9620358670186,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BNB +0,65 (2 zpráv za 24 h)",
+    "trend: cena 443,30 $ nad 50h průměrem 437,09 $ (+1,42 %)",
+    "RSI 14: 61",
+    "ATR 14 h: 3,027 $ (0,68 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
+   ],
+   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment BNB +0,65 (2 zpráv za 24 h); trend: cena 443,30 $ nad 50h průměrem 437,09 $; RSI 14: 61",
+   "news": [
+    {
+     "title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNnp6Z3RwMnBlY1FjeXBqOXR2eUVFUF92ejhTZVlPMW5xR0RMQnROTUU5c3NWeEkybUNIaHJjelNxSXVpNjZxWnRuRHlwTGtmNU1rWDBWYjJmcDZ1bHQwNkY3dTI3aE9CV0ljT2JlVkE0SVlDX0RUYzVLNnM2N3NIbVk1emlYVEFEelUxYjVoeWVVT1A4Ym1Ucy1vUW1pbEZuTmU5NkQxbzlra0NUQzVINGlR0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.716,
+     "count": 1
+    },
+    {
+     "title": "1 BNB to UGR - Binance Coin to UNITED GOLD RESERVE Live Exchange Rate - Bleap",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TMWU4a2xHWnNiWFdlOVF1NTF6QU5QcjFaN0pjZlBTZEpjVVZyNnh6a3llUkh0VW40R3JDMWxSRVlLbV9laHExXzdud0xUWjlCb0tBVkNoUXNYZw?oc=5",
+     "source": "Google News: BNB",
+     "score": 0.181,
+     "count": 7
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 438,76 $ nebo se hodinová svíčka uzavře pod 50h průměrem 437,09 $.",
+   "ts": 1797637265,
+   "valid_until": 1797644465,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 437.08736,
+   "rsi": 60.57795978717821,
+   "signal_type": "zpravy",
+   "atr": 3.0267698427045144,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 45,
+    "winrate": 37.8,
+    "winrate_low": 26.9,
+    "kelly": null,
+    "why": "zatím neověřeno – 45/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3317.96
+   },
+   "id": "276",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797637265
   }
  }
 }
