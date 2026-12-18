@@ -108,16 +108,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "LINK-short": {
-   "coin": "LINK",
-   "direction": "short",
-   "since": 1797345654,
-   "until": 1797352854,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1797350400,
-   "confirm_price": 6.954
-  },
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
