@@ -16,15 +16,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797552667,
+   "checked": 1797553260,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.45,
-   "last_price": 41.15,
+   "unrealized": -5.28,
+   "last_price": 41.09,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 10.56
+  },
+  {
+   "id": 76,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.771639,
+   "sl": 0.7603497230169873,
+   "sl_initial": 0.7603497230169873,
+   "tp1": 0.7885729154745189,
+   "tp2": 0.7942175539660252,
+   "tp": 0.7942175539660252,
+   "qty": 1700.2072979360503,
+   "qty_open": 1700.2072979360503,
+   "risk_usd": 21.02,
+   "notional": 1311.95,
+   "entry_ts": 1797553260,
+   "checked": 1797553260,
+   "reason": "„XRP Ledger Burn Rate Surges 216%, but There Is a Catch - TradingView“; sentiment XRP −0,10 (20 zpráv za 24 h); trend: cena 0,7716 $ nad 50h průměrem 0,7601 $; RSI 14: 51",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.92,
+   "last_price": 0.771639,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Ledger Burn Rate Surges 216%, but There Is a Catch - TradingView",
+   "fees": 0.655973,
+   "slippage": 0.262389,
+   "funding": 0.0,
+   "funding_ts": 1797553260,
+   "trailing": false,
+   "atr": 0.007526184655341739,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.2 ATR – nelongovat altcoin"
+    }
+   },
+   "base_risk_usd": 21.02
   }
  ],
  "closed": [
@@ -5880,14 +5932,14 @@
   ],
   [
    1797550786,
-   2097.29
+   2095.54
   ]
  ],
- "next_id": 76,
+ "next_id": 77,
  "streak_reset": 1797376862,
  "pause_until": 1797463262,
  "equity_last": [
-  1797552667,
-  2097.29
+  1797553260,
+  2095.54
  ]
 }
