@@ -80,16 +80,20 @@
    "direction": "long",
    "since": 1797605482,
    "until": 1797612682,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797606000,
+   "confirm_price": 1462.01
   },
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
    "since": 1797597088,
    "until": 1797604288,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
