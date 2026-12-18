@@ -16,15 +16,15 @@
    "risk_usd": 41.82,
    "notional": 2656.8,
    "entry_ts": 1797561080,
-   "checked": 1797569461,
+   "checked": 1797570049,
    "reason": "„Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack - Decrypt“; sentiment BTC +0,07 (126 zpráv za 24 h); trend: cena 44 640 $ pod 50h průměrem 45 396 $; RSI 14: 37",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.07,
-   "last_price": 44523.5,
+   "unrealized": -1.88,
+   "last_price": 44640.3,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -11250,14 +11250,14 @@
   ],
   [
    1797566485,
-   2026.25
+   2019.3
   ]
  ],
  "next_id": 158,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797569461,
-  2026.25
+  1797570049,
+  2019.3
  ]
 }
