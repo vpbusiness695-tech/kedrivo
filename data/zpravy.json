@@ -1,88 +1,5 @@
 {
  "articles": {
-  "08b85fe1e07b5588": {
-   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-   "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-   "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
-   "published": 1797434150,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797434460,
-   "id": "08b85fe1e07b5588",
-   "score": -0.537,
-   "words": [
-    "inflows",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "172765a94870daf6": {
-   "title": "Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows",
-   "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-44-000-after-778-million-in-us-spot-bitcoin-etf-outflows",
-   "summary": "Bitcoin’s Coinbase low was 15% below its Dec. 3 trough. Four sessions of US spot bitcoin ETF withdrawals through Tuesday nearly erased the preceding three sessions’ net inflows.",
-   "published": 1797434189,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797434460,
-   "id": "172765a94870daf6",
-   "score": -0.604,
-   "words": [
-    "falls",
-    "inflows",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "25503a47cecf9868": {
-   "title": "Ethereum Price Prediction: When Could ETH Return to $4,000? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlh2SEx6cm1HdkQ3V3pqMTY4Vnk3VkxVOXdyVjNJbktZNWRsTW5aZVZKeG1WSXlzY3VHZ09mSko3akJDcHdwZlZISVNENEVUQmhzelctZEtpTndSRFNyRzNPUG5oX24xcE1JbndYcDQ4cnJCLVN4aGlhcm11ZUFBZFY4SnZ3akFnYWhIcw?oc=5",
-   "summary": "Ethereum Price Prediction: When Could ETH Return to $4,000? Coinpaper",
-   "published": 1797433915,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797434460,
-   "id": "25503a47cecf9868",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6a9acd8110ffbd27": {
-   "title": "New “Galactic” Bitcoin Elliptic Curve Attack Called “Impractical” by Experts - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oUUxGQzFaOGNPalgzVnlkOGhYanRCbFFsSUhDcXNEZjlIdHBhZGd3aE9iUGVwTDdDSURZ?oc=5",
-   "summary": "New “Galactic” Bitcoin Elliptic Curve Attack Called “Impractical” by Experts Howl.Link",
-   "published": 1797434304,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797434460,
-   "id": "6a9acd8110ffbd27",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9824122d7148bd6d": {
    "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
    "link": "https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/",
@@ -140,27 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d292776770e4592c": {
-   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYWt6anc4RE9SWXowUG1UaEdfVmFSMWZIckxKRmJzaURmR25EdlJEUjRYMTRVS1UzTlhiV0xKOVFOeHo2TzFjcnlfNGtWNUZjWUpBWkVQLXg2bGJNSi1SOXZHOEpSbVR6X2N5TWRnQTZUdjJEampxSUYtQ3NDTUtXZmxKY29FWTloQ1VXanQ0TFRLTWhhWUFQOTZkVTBUVFlqdDgxZlYzVWdpcWxhbVdRX0ttM05GaDhGQm12akxRbm5hbm1hSl9jZA?oc=5",
-   "summary": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand The Block",
-   "published": 1797434100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797435080,
-   "id": "d292776770e4592c",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "fca8dfee0e3ca78e": {
    "title": "XRP at $100 Would Require a $6.4 Trillion Market Cap, Raising Questions About the Token's Path - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51VDIzTXNEd1hZbXJDc1JjSDZHcjZzTXQ4YVBFZHNPalBlSXZ4MHJkNjZQQUhWd0FPSHJOOHp6WGpXanAzb1MxOEdES01YVW5VUVd1Z0U1cTUwYllyNkRRX2hleHBTbVlMWXJ6a0trSnE3OTROamc?oc=5",
@@ -196,23 +92,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4890ec03ebe5ad24": {
-   "title": "Burger King Hands Out 100,000 Free Snoopy Beanies - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KcTFncXlKbmVfb1dHWmU1cDlZTjVrM0VVSjRLZHRoelFNRVV5UkdKeUNacFhjTGNXOFFVLUVNcGNrWUIxSmE3WVQzVFRfTDdRMWRvZUpMY1gyU3g5SkVWZTlZcU9qS2hjTTVhN0JTR2F0LXhQZkZVZWtLTQ?oc=5",
-   "summary": "Burger King Hands Out 100,000 Free Snoopy Beanies DailyCoin",
-   "published": 1797434400,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797435080,
-   "id": "4890ec03ebe5ad24",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -470,27 +349,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "936ac534c7d5fa6c": {
-   "title": "Self-custodial money app COCA triples card volume year on year and lets users spend Bitcoin, Ether and Solana with its Visa card - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hTUNEZGhHVEo3OXdFSXdFZGVCTFBzOUMyckFqZzhSX0RvMXh6R0Q1bVNFcWNCeWxEVFQ3RVNaRGluZmVpTTZNWndyX1MtaFl0RFRzMEJxekVGc0tSY1E1NVpsa05ydm1oVkxadVFR?oc=5",
-   "summary": "Self-custodial money app COCA triples card volume year on year and lets users spend Bitcoin, Ether and Solana with its Visa card BeInCrypto",
-   "published": 1797434295,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797436893,
-   "id": "936ac534c7d5fa6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "156bd90a4a17851a": {
    "title": "Dogecoin records 37 verified post-quantum experiments - Crypto News",
@@ -1765,25 +1623,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "41f64aa9b1a18a23": {
-   "title": "Crypto Will Benefit From AI Attacks on Banks — Chainlink's Nazarov - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdWM3SXNDR3BOZE5DU3pzb01kODQ0V1JpaXgwUFlrVjIzRFFmMmR6X3l3c1p2N0d0aGQ3dTJfeUdsWUlmQnV2TUFacnRJRm1pN3l4NHhKV3ZrQWlKQmstWTlrVndCR01ENm9WNHdIUG9WbEV0TE9aampXNjhFczVlbWlBUQ?oc=5",
-   "summary": "Crypto Will Benefit From AI Attacks on Banks — Chainlink's Nazarov CoinMarketCap",
-   "published": 1797434100,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797439869,
-   "id": "41f64aa9b1a18a23",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "20d91a34a0c6c28a": {
    "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUlkTUdRamRNRmJ2ZnB4ZXpzSGVyQ0twVThFTG5VUjJWNzR1dEZhakIyTjN6dEFFVEppNk9uNXNKNnU5NlNzbExCc2syWXB6UUJLa09hcVltUkthRDRsVnZ4bzNHLUpSU3drUnhPTk5WY0tQaC1xYjB5ckJnWTVnTFM1dGlkbm1CY2F0T0RCQnlVZERVVl9fbjQtV0Y3ZjBhRWl6aTNTWVVyX05RMXFiTjFtQ015Zw?oc=5",
@@ -1817,25 +1656,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b7d32ad0bc1eec02": {
-   "title": "Nvidia leads Wall Street higher, even though most of the US stock market is falling - ABC Columbia",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOME41WWlsSXpvUk15WGhST09TcW9XMXpFRnRlZENtQmQwRTN3OFdKc1E1RnBzUEs1OGFwd0dQMi1hTFltVUI2VHVGb0ZKQmVoQUdsbjAwVnlad3dQQlZ0SjdURE5GZXBWMmVKRkpCQU5fb1hZa19MemhQMFhnS2VxZlNPOWJjcjhVZmNPbWo0WFhZZUlIMGpDMkkwWDNuTzZZcmh2ckE0N0FQR0xDWjJ1SHdmV1BPdnFSRUxMa0VTVQ?oc=5",
-   "summary": "Nvidia leads Wall Street higher, even though most of the US stock market is falling ABC Columbia",
-   "published": 1797434416,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797439869,
-   "id": "b7d32ad0bc1eec02",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "5e097fb350696c3a": {
    "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead - MarketWatch",
@@ -2107,27 +1927,6 @@
    ],
    "coins": [
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c62cd78244edfa7": {
-   "title": "TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHRjTF9SNGstVmtlaVQwUmRVXzNXejVkNFJscTB5SVlFbFdxeG1wZExSY3NJMlR1OGxrWnBfTVhtYWVmTVYzWTRxQ1Q2M1FlVUYtalZaQVhfSHpRZVI5RjVDRlpVVEMyNU1xY3JXS2VWRWxqdUdrWk5EZTlGN3Rhb0VkYlAtbTdReno2MVdXRXptQWZ4a25jSDlEVmkxOWI3UkVxY1ZrTUtabzlnbkM5OVNvQQ?oc=5",
-   "summary": "TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch CryptoRank",
-   "published": 1797434158,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797440501,
-   "id": "1c62cd78244edfa7",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -9997,25 +9796,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "9e6998c91083b6c3": {
-   "title": "1 OBI to SOL - Orbofi AI to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5elJrMm9NUkgwQ2tBT0xLSzBKV3l2VEtjQW4tUGp1Rm94WWs5VEJudlBOWkZ6cWx1NndIdUVyUExRZmY5SW80bXRGV2ZidEZpRkRGcU9UczFtQQ?oc=5",
-   "summary": "1 OBI to SOL - Orbofi AI to Solana Live Exchange Rate Bleap",
-   "published": 1797434267,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797464285,
-   "id": "9e6998c91083b6c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "2d95519d369b95af": {
    "title": "1 XRP to TESORO - Ripple to Tesoro Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NS0piWVFXOTFvRW9nRF9paUlfRUxIWndzVENQaWlEM1hvLUJpX0VJcHJDQTRJMkZYNk01V3RqQzZ1ZHRSNU0xcC1WNG5NRFcyd2RBc1VhWWJrcEN1VDZSUkEzRWQ4M2dfcnJMaG1qd29LRm1DSVlR?oc=5",
@@ -10457,25 +10237,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "96ab4e78ede12d11": {
-   "title": "1 SWOONEY to SOL - Tum Swooney to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90ZDdxS0h3VEVNTXdFelYxUTN6ZG1aQ1RJQWxkX3BuQi1ERkdoSF8zUE9YV2FNbFpLU1RDWElTY1VzTS1aWWpsZHV4dHZWTjBrWTBhR28zU01pSWxuaUEw?oc=5",
-   "summary": "1 SWOONEY to SOL - Tum Swooney to Solana Live Exchange Rate Bleap",
-   "published": 1797434207,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797466217,
-   "id": "96ab4e78ede12d11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "f4ad94cbcfb64615": {
    "title": "XRP Price Dips As Senate Digs Into Ripple’s Donation To Trump - MarketForces Africa",
@@ -14270,25 +14031,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "578f334726fbb7b2": {
-   "title": "1 KURO to XRP - Kuro to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13RUFkcllaNDVsZW9aT3ZGTEVoc2pkbllqNkplcXhmeW5ZY2pFci1ZY1NuZWU0TjBRU05hdlltSFUzdU5FWjFNWWt2bjY0UFNSQTdZZVp5eVhraWR4cnIyemFEeW9CSkoyZGh4M1A5bDloU2JUaGpaTTZn?oc=5",
-   "summary": "1 KURO to XRP - Kuro to Ripple Live Exchange Rate Bleap",
-   "published": 1797433940,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797480561,
-   "id": "578f334726fbb7b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "948281fec7821ad6": {
    "title": "SEC Unveils Landmark Interpretive Guidance, Clarifying The Application Of Federal Securities Laws To Crypto Assets - Legal 500",
@@ -23749,25 +23491,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "141baa4d681fcdcb": {
-   "title": "A kriptopiac profitálhat a bankokat érő MI-támadásokból – állítja a Chainlink társalapítója, Nazarov - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObjhueV85ejB5amRwRDMwR3hMaE9RbExZaWhUdlhYdkJQSGRRclBFYTJlUmZ2VVpnbF9qVGthMzlGeHhfYndJSk5RVGpMUVRFbWM5VVJ5UDlLUGp4RUxfYXRFZk5fNWY1V3lTZ3N6Nkw2bVF6VmxJbXpCdkhQU1lLNWtCRFZuVjQ?oc=5",
-   "summary": "A kriptopiac profitálhat a bankokat érő MI-támadásokból – állítja a Chainlink társalapítója, Nazarov CoinMarketCap",
-   "published": 1797434100,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797506455,
-   "id": "141baa4d681fcdcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6ca1b7580a3d22bd": {
    "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
@@ -33689,7 +33412,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7949b0a6693a2202": {
    "title": "Gold gains as dollar weakens; Fed rate concerns linger - Kitco",
@@ -35998,7 +35721,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5c4871ec41d271ed": {
    "title": "Fed's Goolsbee: AI-related price pressure overheating must be watched - FXStreet",
@@ -66613,7 +66336,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f02f1938920b1c36": {
    "title": "Native USDC Goes Live on Canton for Private Settlement",
@@ -66930,6 +66653,212 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f52678ee10dc655": {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+   "published": 1797607080,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797607226,
+   "id": "3f52678ee10dc655",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd08b92c90cbaffb": {
+   "title": "Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVThmeHJzN1lNeGd4YzRUdU1fcWZTOFpQeXlmbXBBTUZEbHBuYmthVi1zekZwSzk4angzOHl1OHBtOWJhb1QwVmFrNlcyWG9IVVZpay1YQ3oxTE9keWZkTjV2RVlodmN4bEVZWXp2Y2ZxZXRfYU11bm5pZVRWY2MwRk9tUVpXdGsxQkNZUGVMbGxUMGti?oc=5",
+   "summary": "Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000 Yahoo Finance",
+   "published": 1797605914,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797607226,
+   "id": "bd08b92c90cbaffb",
+   "score": -0.891,
+   "words": [
+    "down",
+    "falls",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7bf0fc25d89a5bb": {
+   "title": "Your broker could hold Bitcoin, but not protect it like stocks - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWc0Y3ZWOThRM01qQ2VFY2liRnpkZXV3cXBxbmxQdkVudFN2aTBCN2EycWFOLUxLN19VNkwzUmtac1AzLUZ2UHV1SlhaU0N4SHIyM2NQX096LV8tQW1fMEVVQmtLTDhBMXpHRHJWeE1velkwNDVNTWdQTjUwakQ2QTBIYURfZXBGTy1fRy04S2FZZloyZ0g1T2hKZXNzaFBpTzlj?oc=5",
+   "summary": "Your broker could hold Bitcoin, but not protect it like stocks TheStreet",
+   "published": 1797606000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797607226,
+   "id": "e7bf0fc25d89a5bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be225c197dba7f7b": {
+   "title": "Ethereum developers cut 20 proposals from Hegotá to focus on post-quantum security - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQTm9SSWxwLXFELXdGZVNWeHFyWkpBRDVrWWFvVjFJMW9Xd0dBYlM5dG5MYXhLVVcwVnZMZDFLbC01Y0U4TmJjLUZoa2xLZ3Zjb3p0WmtzNG5FeGdDWXlTbnRvVGxSRmxiaHdLczZFa3I0SUNBTVZHOE9Fdw?oc=5",
+   "summary": "Ethereum developers cut 20 proposals from Hegotá to focus on post-quantum security Crypto Briefing",
+   "published": 1797606460,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797607226,
+   "id": "be225c197dba7f7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e9ce5ccad9713eb": {
+   "title": "XRP Left Off Grayscale's 7-Coin Post-Quantum List: Main Crypto News This Morning - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnFfOUh4bFNpQXVmYzJ1UE01dXpCYjI2eUd0dGVlZ01jcEw0YWJ2MVpILUdJNE80WEVFbU1Nelo1YlBVSkNycXNpSER2TlVNemZ3NE9OakxqVzZSVlB2Wi01a0dZTDBFNWhqNU5pdzFiMnFUdmhzakdaeWRVWlQwNlVTOGxFYWp1SzFmNEFHQ1ZJOVNVUkV3QVhSNjZObzU4SElIT0xNNV9zTHhNRmtkblVhVVlPb1paQmV4aUdTREctcHhObWRxWjBmMU9LYllONWMw?oc=5",
+   "summary": "XRP Left Off Grayscale's 7-Coin Post-Quantum List: Main Crypto News This Morning TradingView",
+   "published": 1797598530,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797607226,
+   "id": "8e9ce5ccad9713eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64897519156a9928": {
+   "title": "Avalanche’s Quill post-quantum signing tool is ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObGQ3dlFNVTM3ZXpCalhTMXdtd0NRZktPZGVPaXl6a3RXYTlWanlvQzJnQURGc1duYjFBcGRNSFUtbjRkTi12bGNmQVI5UUNvbUttMW9ISXhmWndscVpGaF9xS1F0LUhweGEwOUowU0Q5NUU5cGxTQThiQXUxbkFsZy15aXdnU2E5anc?oc=5",
+   "summary": "Avalanche’s Quill post-quantum signing tool is ... Pluang",
+   "published": 1797527253,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797607226,
+   "id": "64897519156a9928",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db500dc87b466b83": {
+   "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - www.stonex.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1UzNVdGVXRaQVdNbmNqNUlTYWduM2hUend4bG8xbHBZMWVIZ0FscEtub19QNHc1TUp0Yk02WkRBbVVWb0dld0VPSXVGdHFmVVlXRDhzOGJoMm1LN1NJXzBJbjlGVTh1UzFaaGk1VWdIOGlNUWpvZG1QQzZfQ0w3OC1lbjNITVJ2Mi05aFBzYW8tc202RTNiLXZoa3c1amdyVm5Pa1YtNA?oc=5",
+   "summary": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out www.stonex.com",
+   "published": 1797531904,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797607226,
+   "id": "db500dc87b466b83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "581999b19c73718f": {
+   "title": "Nvidia Taught Me to Love Selling - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVVxM0Fmd0xDbUxLZ2hBVnhFRkxUbzdzV0hwMzFCbUJiS3FneWNxazhCV2dNaFk3Q01vZWl2YkVKZ2FPVnJwYnNlbmZQUmFBVzFzbEJoVHQxbFo4SEl6aDc0a3IyMzFWRUd2TUF4LTdxRDd2WFk0OElORWgtVzd5emt6ZFFZcFpqcGlvQ0dtQ1hCRUZNenc?oc=5",
+   "summary": "Nvidia Taught Me to Love Selling Yahoo Finance",
+   "published": 1797605711,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797607226,
+   "id": "581999b19c73718f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3095f1e88bd32324": {
+   "title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ1dxTWdvSWU0c0pCZ3RZS25TLWdvNmxxa2IwNWpmNmVfTHItSDN5MHRYWml1RjFvSUM1b2wzZjR0cm9qem5TWXVOY3U1SlNjOUttM0Nvc2ItQW1hTG1sbF9RbDIxUjdhWnpWMFN3SGwxZDRWOEc5NDVPcDlHYzRac1MyQUU3cE43MV9Fc3lTUmdOd3pyYktVOWlOd2M0Qm40NWdRa3FuVWowZFNkYUhwcnRPZWxIRmtjOEpHRjZTUGVXQ1czamJNdVpWUU8zYnIwd3lZbWI0YjUxVG1ud3Fr?oc=5",
+   "summary": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy? The Globe and Mail",
+   "published": 1797606269,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797607226,
+   "id": "3095f1e88bd32324",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "600f940315e3c52a": {
+   "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5",
+   "summary": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? The Motley Fool",
+   "published": 1797606002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797607226,
+   "id": "600f940315e3c52a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "563a5809d8c76339": {
+   "title": "Silver Prices Today: What Investors Need to Know About Silver’s Latest Move - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmhkdEptSkxVaVFDbGRncnU2dUtUNXJmeEVvVzg5VDhpWWxBcS1pdWlPMHNkcVh2WjN5dU82SWk5TVZMaGdTb01WQ1FOek9QNko3bzVBRUVmQXhCMzlBdUY1dkhicm8wTU1HdnFkWWZWc2h4LVgzSFRTQWx6WWZlWURPMzhyYUNTSGhtb252SEZoTmQ1Y0JUNWlzRXNPYWlBRnN4TFpxY29rbjVSalpJQV9uamVZaTdWV20w?oc=5",
+   "summary": "Silver Prices Today: What Investors Need to Know About Silver’s Latest Move 24/7 Wall St.",
+   "published": 1797606360,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797607226,
+   "id": "563a5809d8c76339",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
