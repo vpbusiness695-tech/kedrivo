@@ -16,15 +16,15 @@
    "risk_usd": 10.56,
    "notional": 570.8,
    "entry_ts": 1797529262,
-   "checked": 1797554470,
+   "checked": 1797555080,
    "reason": "„Greywick launches tokenised Litecoin on Canton Network - grafa.com“; sentiment LTC −0,09 (3 zpráv za 24 h); trend: cena 41,44 $ nad 50h průměrem 40,47 $; RSI 14: 61",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.65,
-   "last_price": 40.99,
+   "unrealized": -4.73,
+   "last_price": 41.13,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 21.02,
    "notional": 1311.95,
    "entry_ts": 1797553260,
-   "checked": 1797554470,
+   "checked": 1797555080,
    "reason": "„XRP Ledger Burn Rate Surges 216%, but There Is a Catch - TradingView“; sentiment XRP −0,10 (20 zpráv za 24 h); trend: cena 0,7716 $ nad 50h průměrem 0,7601 $; RSI 14: 51",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.55,
-   "last_price": 0.7725,
+   "unrealized": 1.23,
+   "last_price": 0.7729,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -11173,14 +11173,14 @@
   ],
   [
    1797554470,
-   2046.7
+   2049.3
   ]
  ],
  "next_id": 157,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797553872,
-  2050.29
+  1797555080,
+  2049.3
  ]
 }
