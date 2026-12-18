@@ -1,27 +1,5 @@
 {
  "articles": {
-  "0059d68dadfdea1d": {
-   "title": "Nasdaq clears listing path for GraniteShares 3x Bitcoin, Ether ETPs - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NTdEUWtYT1ZCMkhxS3RWQUxmRXpLX0E0SHJBZFJkM2hQT2ZXZXNLYnFBTVZqcEE5bzZfRlVQdXR2ZDFfbVFSeVgxZWgyZmRjdHBzWkVvbTBqeVhnR1RlTzMtWXhxVU9lOWROZXVjOWtodnNq?oc=5",
-   "summary": "Nasdaq clears listing path for GraniteShares 3x Bitcoin, Ether ETPs Crypto News",
-   "published": 1797404400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797405062,
-   "id": "0059d68dadfdea1d",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a332bf0fb2ec891b": {
    "title": "XRP price at Dec 16, 2026 at 3am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVE0Mk4wSXE2R1lvX0JmTXVoaGtiTEV5Y3BaUkV4bWQ3dHN3WkJ2SFRvR1U5NGVDYjMzN3BCR1ZpemVaRnluZm5JUFdJMU9MNmYzRnBxaXNkVXl0NnN5YkpjdzdWclpyR05NSkFnQ1dISGVKcFZhazBRRk5LbUNfZDZOUkwtQTg0ZDMyZUFWQXYzMFZFeWdwRWNRbk9ZYVl1X1ZxYWxLQlF5VmZVVGc?oc=5",
@@ -40,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "92934185f6929c25": {
-   "title": "Nvidia Stock $119: China Chip Halt, Lowest Since May 2025 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3NFS0R5ODV4c2Y4bHo5OWNvZkduVEQ5OUIxOVZaenpvOUNkbG5QRjlPNVotTXJ4YkxpcGZhMXF3S0lWWGlTUy1KUUxiZFg1TWRjQ3MtUkd5bjhybzNiVDFBTEpsaGU4enIwUFlwNFRNcGtGRXF6cndWS2UyQldnQloxMlJVQWJnUVBkVVh0VE8yUUNxaHhsbVBUeFVhbnM?oc=5",
-   "summary": "Nvidia Stock $119: China Chip Halt, Lowest Since May 2025 FinanceFeeds",
-   "published": 1797404048,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797405062,
-   "id": "92934185f6929c25",
-   "score": -0.782,
-   "words": [
-    "halt"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b5062c9363eab371": {
    "title": "Goldman Sachs brings forward Fed rate hike forecast to January from March - The Economic Times",
@@ -156,23 +115,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "45aac905beddfc88": {
-   "title": "What Is NantX? How Blockchain Could Transform US Stock Trading - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU0NJWVoxS1ZVOUVueURXcU9NNTdSdTRGNkkweC1ITnZ2a1lCbHpScUNYWjVNOFdhSVpnbjNYbFM3WGdLTWF0U1VwZm1sdUhwUlJ6bXN2QmxseUpCYTRkX3ppWTdNcXlyUGRmaU56Qy16TlNCQU1iX2tqdlpmZ3JXV3ZBaW0zUV9o?oc=5",
-   "summary": "What Is NantX? How Blockchain Could Transform US Stock Trading CoinGabbar",
-   "published": 1797404460,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797405655,
-   "id": "45aac905beddfc88",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -376,23 +318,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9dda209d2b8bcb03": {
-   "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVZrZE1IRXZQM0dxbFI5ZVMzQ1BfMEUyTXZXMnVLLVNlNmVnaWNqQjNQMmxqZ0VSWUlIV1kxQlRmaFpLekllSzVxTV9NazlRNmdWRGRQWlRWR0xRRTJmWG5SdUZUOG9WWXM5aXFxS0tpeDF2TXQwQWlHcmFHNzZYZ29MVzlRaDE3Rk9XT1N3cW9Wa1pXVjExWENOcWw?oc=5",
-   "summary": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait Yahoo Finance",
-   "published": 1797404400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797406285,
-   "id": "9dda209d2b8bcb03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -891,25 +816,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fddb65605d2bfafb": {
-   "title": "Bitcoin Below $45,000 as Fed Policy Leaves Sentiment Subdued - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNlJ4aE0zc1BZdkJ5OXBHZzZJNTVLWUhxTW5adVV4Tzl6T2tTbFFTNjVQSkNsV2ctNFJEbWtXR08zUktQOElDcVdheS1NNTJtZkZRanFuMVJ5TDlqX3ViVUg2eFV2VGZ4eWN6bnlldVVTd29oN1lTX2ZiTnN0Qk1COHZUWWdSc2hVdHdETzNrNmp4U0ZOTlpQZDhGSXZNOU5JVW4zUg?oc=5",
-   "summary": "Bitcoin Below $45,000 as Fed Policy Leaves Sentiment Subdued Moomoo",
-   "published": 1797404417,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797408655,
-   "id": "fddb65605d2bfafb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -7060,26 +6966,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8d117ce19366bd0e": {
-   "title": "50 XRP to JUPSOL - Ripple to Jupiter Staked SOL Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Sd3pzc09wYTg5RkZINWRsc3hwZndjTVBpNGJHTmRuUEN2VjlCaTFETDY5YmhRWU52UVdIZXN3VC16elM0bXlJMVZfaGFnOVIzLWtFSFBuWTFoc2RXdVRSd05nVUQ3bzBYajFJ?oc=5",
-   "summary": "50 XRP to JUPSOL - Ripple to Jupiter Staked SOL Live Exchange Rate Bleap",
-   "published": 1797403963,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797426108,
-   "id": "8d117ce19366bd0e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "2b1c562017f5c4c5": {
    "title": "Crypto Strategist Austin Hilton Flags XRP Buy Signal, With Weekly Confirmation Still Pending - BigGo Finance",
@@ -15707,25 +15593,6 @@
    "big": false,
    "cluster_size": 38
   },
-  "04690783172e3575": {
-   "title": "Naira Falls to N1,398/$1 at Official Market, Firms to N1,500/$1 at Black Market - Business Post Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa0UtdzdzZ3BoaElveU41ejZJUWNpeUUxYU5qUE51dnF6Qmlqc24wczJydUxJOUJBQWJzMjBqQWRLRVNaX2hxV1JSbEFWZDJubjlQWXk4Q1hNallEZm1VQ1R5NVVNMEFwdk82bVM4STNWS0ZCX0o5MVlhNVUwR1lzbUtYYTN4dXU5N2JhQmZaVmRRV3lTdFRDazhyR3pkQl9SajhMN25mSkNIeVk?oc=5",
-   "summary": "Naira Falls to N1,398/$1 at Official Market, Firms to N1,500/$1 at Black Market Business Post Nigeria",
-   "published": 1797404018,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797444663,
-   "id": "04690783172e3575",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "468bbe97a3c48b38": {
    "title": "South Korea Urged to Speed Up Digital-Asset Rules, Phase In Spot ETFs - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoQmkzSTBSMzBlZVh4YzRKSTV4ODd6MmxXR1U1Zy13WlVxTWtibHVKemVhUWY0aG1LSXREUnltSHFWTjBwUldSWUp4TGhQcDAwcTQwag?oc=5",
@@ -20248,25 +20115,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b9ac3bf4e2d6205e": {
-   "title": "Bored Ape Solana Club NFT Latest Floor Price, Charts, and Market Cap Data - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOem9rVTFJYXRvWG9pUlphblJrTlBFNGVwNms2bko4Q0lLaDBGaHR4bUlKOXc3VFMtcnMzeUJEd1dtM2ZpUllKTlFsbDdfbTdZZjVMR0FpeHZCZVFPR0JRVkRXdW05cFJaY295N1pkQTJpRWVKTWdyQkJMcW16dldrc1hvZlhaZFB0aVJadQ?oc=5",
-   "summary": "Bored Ape Solana Club NFT Latest Floor Price, Charts, and Market Cap Data Forbes",
-   "published": 1797404002,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797454257,
-   "id": "b9ac3bf4e2d6205e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "509144c356a5c190": {
    "title": "XRP : Could Today’s $0.74 XRP Be Tomorrow’s $3 Opportunity? - InvestingHaven",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbU1SeVNhcGFQbkpmcXdEMEs1SnlUNl83MXo3ZVpjeUN0SXhPdGNNYWROcVNhaHp5NFNPdmcwY2V0cW5sQ3dyN1h6TDFIWG9GU285MjlKeTZkZHBuR3B1LXBsaGpVNzg4T1Z4UklMWWR2M29OcG1QeFpYZnhlcE9KSU5PX1hQUFBITlNTbTdNZE5jZkI2VDZzWDNjd3E0dw?oc=5",
@@ -20732,23 +20580,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dcfc1e79d7180802": {
-   "title": "Stablecoins in the US: OCC opens licenses with GENIUS Act - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jQmdkOGk4MlJZdjNkRG5NTkd6eC10aDBJTi15OXY4R3hFdHZVcy1QWGprN0U5M3hQNG9yblhqbEtPaC00ZlQyM282SkpreUJuaVQ2UW5iRThyaEhESTd3aE5NNi13aTdEUmFkaVBwU2JTV2xQanN4dQ?oc=5",
-   "summary": "Stablecoins in the US: OCC opens licenses with GENIUS Act Bit2Me News",
-   "published": 1797404429,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797455855,
-   "id": "dcfc1e79d7180802",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -67487,7 +67318,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ab9041e05da7bcbc": {
    "title": "Cardano targets H1 2027 for mini-PQ work as ADA remains near $0.12 after a sharp drop. - Pluang",
@@ -69537,6 +69368,101 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d41fc68a64e90ca6": {
+   "title": "A mystery $Ethereum (ETH.CC)$ buyer has spent $32M across 10 wallets to buy 22,661 $Ethereum (ETH.CC)$ at an average price of $1,412 over the past 3 days. [Share Link: arkm.com/explorer/entit…] - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOXzl1VWtrMklFVHVuRW1tMVlHUVkxMHl1QlMyY1U5NE9SRW1kMzlzSnVCa0xpSlFVYmZKNDFSakRXdnczM05JVVlTTnlCZl94NHUwWnlPdVN2UjA0TjhFMHR4SWpmbEhIb2pFMlFWTGMtWFBCSVRabEZaR0pDanZHY2NQZ0puUm5rSmFBZzdhWnZkdGZ6LVJqQ1Z3LURVV3RnaWlteVl6NjJjUQ?oc=5",
+   "summary": "A mystery $Ethereum (ETH.CC)$ buyer has spent $32M across 10 wallets to buy 22,661 $Ethereum (ETH.CC)$ at an average price of $1,412 over the past 3 days. [Share Link: arkm.com/explorer/entit…] Moomoo",
+   "published": 1797570701,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797577293,
+   "id": "d41fc68a64e90ca6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0be7fc094bffe56": {
+   "title": "1 ADA to EUR - Cardano to Euro Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nWS11U0pQbndkbWJFWjJYSElvNUFsNFdmVkxLTEhWU29fa2NxbWhheGtTa25CbzRQRHZHMzgwdF94dGpXN00yU1ZfZUlISl9sNnB2aVhCTjY5bVU?oc=5",
+   "summary": "1 ADA to EUR - Cardano to Euro Live Exchange Rate Bleap",
+   "published": 1797566521,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797577293,
+   "id": "b0be7fc094bffe56",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "871927b0972d96da": {
+   "title": "Bitcoin Falls 32% as Tokenized Assets Grow 65% - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0NiSGRDQ0VsZ3BEdmhYbDIwMGVlUkttQWZuaHd2eU9JZjZ4V0FMbW9UaE5BWGxadVlEbXBVbFltU0NSQWljUGNJX3d6TXFXaTFnM3IyREI2LU8yX2ltZTRsSnF2b2RJNGtCQl9nU0lUdlBzRGZ1YjczNWNlU3I3VjFxN2wxMDFma3Nj?oc=5",
+   "summary": "Bitcoin Falls 32% as Tokenized Assets Grow 65% Koin Bülteni",
+   "published": 1797527459,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797577293,
+   "id": "871927b0972d96da",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a76d51423d06a524": {
+   "title": "Swiss Franc rises against US Dollar despite wide rate differentials - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWExoZDgyeVY3dFkxQW40akRBdXpObHZZTWRTalNMV2xVcWI5dUNwNlV0YTNsckE0X1lGQ1VBXzZKbS0yZnNmVWJfNFRKSmphNlJYNnhnZk9GQ2V3cUl1OUNPZUZ5YzBtS0VsM3lWVEIxTXZROVA2OUFnVS01T2RQejYzRlh2Z2dxVUkzblJZb1BGcEpRR1BMVmlMaXpXR0pUUDI0Wk9yeUl5RXFpQzlv?oc=5",
+   "summary": "Swiss Franc rises against US Dollar despite wide rate differentials FXStreet",
+   "published": 1797577096,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797577293,
+   "id": "a76d51423d06a524",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d64f4fc8dc3e4bd": {
+   "title": "Bank of Japan raises key rate 25bps to 1.5%, highest since 1995 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcEdHNlJTTldjSmRDUTlHSFVlSlRXSDNJYWk4Q3d0Rk4tVmhwUjZPbGhlOGp0cDUwRkhFV0tsdlVQbzF4OXBGSTQxbjZEMTgxaElGWDVkSDdFNlN3aGhQNzNYUmlEbmtkdG0wZmJtRmo5LUllZXVfOFBEV1ZOcHF2WmRMVjk2VTR3XzZhM1JxMUtrUkV2cTRaOE95TmUxdmJ1bmFuWEFLVXpfU0ZSWDJDYTRRdXlqSVFYYjNETmVqTlBEdw?oc=5",
+   "summary": "Bank of Japan raises key rate 25bps to 1.5%, highest since 1995 TradingView",
+   "published": 1797571260,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797577293,
+   "id": "0d64f4fc8dc3e4bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
