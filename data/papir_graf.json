@@ -2,58 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 76,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.771639,
-   "sl": 0.7603497230169873,
-   "sl_initial": 0.7603497230169873,
-   "tp1": 0.7885729154745189,
-   "tp2": 0.7942175539660252,
-   "tp": 0.7942175539660252,
-   "qty": 1700.2072979360503,
-   "qty_open": 1700.2072979360503,
-   "risk_usd": 21.02,
-   "notional": 1311.95,
-   "entry_ts": 1797553260,
-   "checked": 1797561673,
-   "reason": "„XRP Ledger Burn Rate Surges 216%, but There Is a Catch - TradingView“; sentiment XRP −0,10 (20 zpráv za 24 h); trend: cena 0,7716 $ nad 50h průměrem 0,7601 $; RSI 14: 51",
-   "quality": 91,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -18.33,
-   "last_price": 0.7614,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "XRP Ledger Burn Rate Surges 216%, but There Is a Catch - TradingView",
-   "fees": 0.655973,
-   "slippage": 0.262389,
-   "funding": 0.0,
-   "funding_ts": 1797553260,
-   "trailing": false,
-   "atr": 0.007526184655341739,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -1.2 ATR – nelongovat altcoin"
-    }
-   },
-   "base_risk_usd": 21.02
-  },
-  {
    "id": 77,
    "coin": "BTC",
    "direction": "short",
@@ -68,15 +16,15 @@
    "risk_usd": 41.82,
    "notional": 2656.8,
    "entry_ts": 1797561080,
-   "checked": 1797561673,
+   "checked": 1797562282,
    "reason": "„Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack - Decrypt“; sentiment BTC +0,07 (126 zpráv za 24 h); trend: cena 44 640 $ pod 50h průměrem 45 396 $; RSI 14: 37",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 13.38,
-   "last_price": 44384.0,
+   "unrealized": 6.97,
+   "last_price": 44491.6,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -4465,6 +4413,64 @@
    "gross_pnl": -9.76,
    "pnl": -10.61,
    "r": -1.0
+  },
+  {
+   "id": 76,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.771639,
+   "sl": 0.7603497230169873,
+   "sl_initial": 0.7603497230169873,
+   "tp1": 0.7885729154745189,
+   "tp2": 0.7942175539660252,
+   "tp": 0.7942175539660252,
+   "qty": 1700.2072979360503,
+   "qty_open": 0.0,
+   "risk_usd": 21.02,
+   "notional": 1311.95,
+   "entry_ts": 1797553260,
+   "checked": 1797561673,
+   "reason": "„XRP Ledger Burn Rate Surges 216%, but There Is a Catch - TradingView“; sentiment XRP −0,10 (20 zpráv za 24 h); trend: cena 0,7716 $ nad 50h průměrem 0,7601 $; RSI 14: 51",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7614,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Ledger Burn Rate Surges 216%, but There Is a Catch - TradingView",
+   "fees": 1.302349,
+   "slippage": 0.520939,
+   "funding": 0.0,
+   "funding_ts": 1797553260,
+   "trailing": false,
+   "atr": 0.007526184655341739,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.2 ATR – nelongovat altcoin"
+    }
+   },
+   "base_risk_usd": 21.02,
+   "exit": 0.7603497230169873,
+   "exit_ts": 1797561840,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -19.19,
+   "pnl": -21.01,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -5999,11 +6005,15 @@
   [
    1797558657,
    2086.18
+  ],
+  [
+   1797562282,
+   2077.09
   ]
  ],
  "next_id": 78,
- "streak_reset": 1797376862,
- "pause_until": 1797463262,
+ "streak_reset": 1797561840,
+ "pause_until": 1797648240,
  "equity_last": [
   1797561673,
   2086.18
