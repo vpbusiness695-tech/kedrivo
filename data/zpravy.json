@@ -1,85 +1,5 @@
 {
  "articles": {
-  "c99f1eb5e581bb65": {
-   "title": "Why is Litecoin rallying? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNHJTSUxqU1JNaTFDTW41NEhLX1pCd1lZc1d1WUl5QWYxZlhoM0pFV21yQm8zM3NqQkNYdkNKcG54aERrUl9CRlI3ZG92NnRNcnFEcGR4OFdINmJBMlpxRV8zUm5rQm1sQTlwS3BFUG5yMGx2MW9CZzRQbWgxRU9OZkpxVjByOUEwT0xqUmNLNXdwN0hTYUdNMGp3RUxaMEZoZDFEWXJhM18wc1NqQmFWV1VIaG9tRGVObTdRWFRTallXVmd5X2ZzU0hUaWE0MFlY?oc=5",
-   "summary": "Why is Litecoin rallying? FXStreet",
-   "published": 1797399966,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797400164,
-   "id": "c99f1eb5e581bb65",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44f3774b891da5ec": {
-   "title": "Stablecoin Adoption: Ethereum Activity Holds Up Despite a 41% Drop in Circulation",
-   "link": "https://bitcoinist.com/stablecoin-adoption-ethereum-activity/",
-   "summary": "Ethereum's tracked circulating stablecoin supply has fallen to $94.1 billion from its peak, but 422,000 active addresses point to continued network activity. A new Japanese retail pilot tests how useful stablecoins can be at checkout.",
-   "published": 1797399918,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797400894,
-   "id": "44f3774b891da5ec",
-   "score": 0.245,
-   "words": [
-    "adoption",
-    "drop",
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85200c8e9dd26ee9": {
-   "title": "Remittix Listing Plans: Could the Dec 20 AMA Reveal Its Next Move? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXlOZkpzTGVBajFKcy1XcFk2N0tvWWZaV0xYNTdWcnlmUGRzem1Ta2hDUjZNRmZ0bmpYRnFmVE1ENWhtMWlVZXpaandUeFhIREwzUnRGYnNtQmxENjVuUmpJZXdkVF9tUTNta3dBTllaRUhsSUVMcXBKRUFhbGpvRFlTNGVyU2NP?oc=5",
-   "summary": "Remittix Listing Plans: Could the Dec 20 AMA Reveal Its Next Move? CoinGabbar",
-   "published": 1797400200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797400894,
-   "id": "85200c8e9dd26ee9",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "99284d1d38d12587": {
-   "title": "Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUJidEI1YXhmMVlrWXNTRWZqRjZOczhHVW5QX0luaU1hNGRMWkcxWmQwai1xc1NRODJuSVNzbUFvRVJSMmRUb0FNX05ZNE81bFU0RzdMakRGQ3BOV1ZTYktoVzhCMUFDNVp4cnc4ZkJzT01MaHl1ZjdDdklqOUJrU2pRdE94T1VWNV9uRnk1eGdtbktVekZwZ1QzYTVrZzdaX083MWhwUlFtbG9hcW12X1RaWGVfZw?oc=5",
-   "summary": "Nvidia Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Amazon.com (NASDAQ:AMZN) Benzinga",
-   "published": 1797399893,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797400894,
-   "id": "99284d1d38d12587",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "043a2bf5f6f78168": {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -110,27 +30,6 @@
    "id": "fc010c22854007b5",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f8fcf0757ca0976": {
-   "title": "US Spot-Bitcoin ETFs Extend Net Outflows to Fourth Straight Session, Losing $250.8 Million - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zTlc4QXJrU1pXa2JHNGZER2ZBSHExUnFvLUo0dC1VZ1NvZkM2UjFhUFFxejk3Q0NjTnFSTGRQMURBOXd1OTdLZE9xUnhKeHRwTU5WSQ?oc=5",
-   "summary": "US Spot-Bitcoin ETFs Extend Net Outflows to Fourth Straight Session, Losing $250.8 Million bloomingbit",
-   "published": 1797399962,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797401456,
-   "id": "3f8fcf0757ca0976",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
    "coins": [
     "BTC"
    ],
@@ -659,25 +558,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "b37eb7a47e8e2d40": {
-   "title": "Ripple Veteran David Schwartz Makes Surprising Case for CBDCs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUR1N0JtM1RRMjFBOUxQQU1qcDE2LTNlT0Z5cWxYMVVsQXpESVlkVl9WVDNwZlJ6cmlFWVZfNnhBSUZSNGxpTUt0N3V5UFJ3TE8zRjdRbUVpaUk5WS1Ib3pCSDk5aUM1M2tibXhwbUlJaXdobEpRQU5peUEyelFTU0hiRnN6d25aajdQM1N1YjZwenhVTm9vNnd5M1R5NjFfbFo2RkNRdzJvSGRMdzBjbUZXR3M0a3pDbjNZ?oc=5",
-   "summary": "Ripple Veteran David Schwartz Makes Surprising Case for CBDCs TradingView",
-   "published": 1797399840,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797405062,
-   "id": "b37eb7a47e8e2d40",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8b5562a852320eb2": {
    "title": "1 BNB to BACKROOMS - Binance Coin to the backrooms Live Exchange Rate - Bleap",
@@ -8780,27 +8660,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7c24fea84bfa9cf3": {
-   "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONmhaLWdPSTR1ekFGTTl0RGxxV2dfRHNWQmw5MkNrdHZhd1VEWW1uRFE1ZXc0V0tONHBORmplNlBOWUlOd2ptdHZieHZKbXFab3dfY2FoNmlEWjNuMjZHTGNpeVNWVGF3OURnNkxkVHV6XzNILXR0TUVITjBFVkxHaExwS1E5TUktSGtKd3lWTU9uanpheU1oNkgybEswaGpaM0UwdWVKWEN3RE8wdXliTGtGdUhmZGFqYXR3R0VUUUY5b2E2RGprQTVpWmxTLXVpZ3lVU0VxNmNIUQ?oc=5",
-   "summary": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low TradingView",
-   "published": 1797399960,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797428465,
-   "id": "7c24fea84bfa9cf3",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "bdacb540b568de24": {
    "title": "Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5",
@@ -10618,25 +10477,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "184772844c74d56a": {
-   "title": "Convert 100 WART to ETH — Warthog to Ethereum Converter - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5",
-   "summary": "Convert 100 WART to ETH — Warthog to Ethereum Converter CoinCodex",
-   "published": 1797400070,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797432071,
-   "id": "184772844c74d56a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cf80c85f39f3c315": {
    "title": "What Keeps Solana Hovering Around USD 56 Following Its Lowest Daily Close in 249 Sessions? - kalkine.ca",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOREFITl9YSHhxNm03bVBYUkptblRYaS0xTG5Uakd1aXJJMUFXODhmbHVnNG90TGxKRUZQZlR1RXRKZ1FtVmNSdFMzS1lYcEtObVU4cGpDa0NmSU5YQnpvamZtWmdqbXVzS0RjOUo4UTE4QnhYRmJ3VFprNm9qR3kzS3VyanFIdnBGalVKV0NYRExnVzVGQzZOU0dQSy1kRjZHeGtjRS1qVHRHa3hwWXFUektDVmNkaGc2b21BRUZaWUQ?oc=5",
@@ -10867,25 +10707,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ee9d86b8b8d2e275": {
-   "title": "Ledger Issues Security Warning for 8 Apps: Why Isn’t Updating Enough? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeTZVWjFBZkMwbVlleDNvZnRuRUo4bTViT1N2bEFlZWZqUTRWYVpuVDlhQ1JHTEx4Mlgxd1Jka0dGNHFoNWJ2bXVxX005Xy1IbWJIU0dnWnV3NktXSl9PWmJ5dnRUaHN4VlZXWXByUW5xd2xzMUxkVFJVWTRFT0ZVZTlWOHBvMWsySU81dU90cUN6TWhOT3dodDktVm50R0s0OWNrUmxBSFM?oc=5",
-   "summary": "Ledger Issues Security Warning for 8 Apps: Why Isn’t Updating Enough? Koin Bülteni",
-   "published": 1797400072,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797432668,
-   "id": "ee9d86b8b8d2e275",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -11549,25 +11370,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "433a8768ebcd4f6f": {
-   "title": "CI Ethereum Fund Series I U$ NL (669090A3) (CNWVX) risk - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sUlVxMVdVVkpsdXRIMllrMUh4aEVHX0dwUE8tWEU5ZHFvRzVqX2M1VDlfZlFSb25DZFAzVk9RTnZ4NGVPOHNZQWg3WnB2NkVKQnRTYTd3a0JCUQ?oc=5",
-   "summary": "CI Ethereum Fund Series I U$ NL (669090A3) (CNWVX) risk Yahoo Finance UK",
-   "published": 1797400254,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797434460,
-   "id": "433a8768ebcd4f6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6a9acd8110ffbd27": {
    "title": "New “Galactic” Bitcoin Elliptic Curve Attack Called “Impractical” by Experts - Howl.Link",
@@ -15004,27 +14806,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c551a14ef2ebd8c0": {
-   "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVRvSzROQU0xamdOY2c4R21iNDNicXZvdU9UZTM1ZnhlM2p5c3FOaU9peHhkVGxkNGFZV3pGa3dwUXBoeldEMmRjZUxoWlFqUUl2X2toblJyVFBtdHlSUTk5SVQzeGtPMlFqRFdzWmZnRWFYTUJaY3lpRnRuSW5GNjRWdDFoYjhyeFhvT2E4WmhIY3VPYl9HOWhiRklzcWhnRjRyTlZmcGNYUUdEV3VXM0QwcEZYRDFRbmYwcEF0NA?oc=5",
-   "summary": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low TradingView",
-   "published": 1797399997,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797441060,
-   "id": "c551a14ef2ebd8c0",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "4a60fa16936fe191": {
    "title": "Why are Bitcoin, Ethereum and Altcoins crashing today? BTC USD nears $42,000 and ETH USD falls to $1,300 as extreme fear grips the crypto market - Here's what traders need to know - The Economic Times",
@@ -33567,7 +33348,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "b6f8002a81b23395": {
    "title": "Bank of England, ECB Poised to Follow Fed With Year-End Rate Hikes - TradingView",
@@ -33749,7 +33530,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "c00e6d6830934f50": {
    "title": "Dow Jones Forecast: DJIA edges higher, tech rebounds - FOREX.com",
@@ -34739,7 +34520,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "da03b77e71f6c662": {
    "title": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears - Bloomberg",
@@ -59864,7 +59645,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "f616748b33738bf3": {
    "title": "Too Soon to Buy Nvidia Stock? Investors Bet On Another Jensen Huang CEO Exit - BeInCrypto",
@@ -60197,7 +59978,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "407dcb7ca19114bd": {
    "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings - Nasdaq",
@@ -60480,7 +60261,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "900204e36a0e5b86": {
    "title": "3 - The Fed and the ECB approaches to interest rates and balance sheet size - BNP Paribas Economic Research",
@@ -61280,7 +61061,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "82540754200e2f60": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
@@ -61297,7 +61078,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "23cae1bd348cea94": {
    "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
@@ -62224,7 +62005,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e2e0748a02000942": {
    "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings - Yahoo Finance",
@@ -66827,7 +66608,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "8d2482021db7c56d": {
    "title": "Gold set for second weekly fall as Fed rate concerns loom - CNBC",
@@ -67498,7 +67279,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4fb54956581dadde": {
    "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - Yahoo Finance",
@@ -68422,7 +68203,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8cd589e702fe5a28": {
    "title": "Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns - BeInCrypto",
@@ -69216,6 +68997,99 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "4490b80286928486": {
+   "title": "River Report: 1.82M Bitcoin Will Stay Exposed After Upgrade - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzZ2RFVHdGS0FMeldRSWJEOTBiNm94V1duQ1UtQkI3TkFSbF9JY0Z0RXZ2Vy1XOEkwZk9YVGNRSzB3dVlBSXlrNG85RWtBLWc4TEtwQjh4eDFJa2ladnVZ?oc=5",
+   "summary": "River Report: 1.82M Bitcoin Will Stay Exposed After Upgrade Bitbo",
+   "published": 1797571500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797573063,
+   "id": "4490b80286928486",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7eed4f3b1d9aa18d": {
+   "title": "Chainlink rebounded from $6.71, but the article... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmdXWHg4YkdxbWZhQXRCNWI4Xy1JOHdBQ3dHeEJVRUg4YnFMTjU5NG0wV3o3YTE3bHNILTM1c0pnTmpJUU5RMHVuZkxJdkhZM3kyMm40UlBQd2tNVjNWNkE0VF9Bc1ZteDEwUDR5VlZ4VGxMVUhRN2wtLVdLTlBIWnNaeEl1SWZiYmc?oc=5",
+   "summary": "Chainlink rebounded from $6.71, but the article... Pluang",
+   "published": 1797572791,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797573063,
+   "id": "7eed4f3b1d9aa18d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b2a06d26883490a": {
+   "title": "S&P stablecoin assessments are now available on... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWWdfbjFQaXRXVFJCZXdoNUhQanFxYnFHV3NOSGNZVXpvOGp5cFpQcERoaXpUTjJpa1RJWW53WEJCbXVEc2RGTEl4OWJuaDBULXp5QnQ3NEIzVU1LbDRuZ296LTlFNnpZYzZrRDM0SFdUZVUxVmduRGRUNjVid21xcy1LNkNXZi1B?oc=5",
+   "summary": "S&P stablecoin assessments are now available on... Pluang",
+   "published": 1797572792,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797573063,
+   "id": "8b2a06d26883490a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91f85e50f0147119": {
+   "title": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWJKcjZER3dIRGdXOEtXU1d0d21JXzQ4ckF5U0JJb2ozMGFhZ0Rwdy1yT2owczUxR0tZOG5uOUxKSFdtdU56OVRuaXJucEh5ZVhWYk9zbUFQMXQ4SHhXR0o4VjdhTUJwVkVqTUFnSkowV05RMXhiX21fTE1tU3NrZVRoNS1kN3J4NEF4X1NzT2wwMTN5bFFrZHJhOGlkZw?oc=5",
+   "summary": "Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027 Nasdaq",
+   "published": 1797565440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797573063,
+   "id": "91f85e50f0147119",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 9
+  },
+  "e4dc6c96f7e9352f": {
+   "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWFrVkZkanBiSnJQTDNwc1dieHBTdjB6Z1FqNFd4cGJzYU5JRThDaUdJdldMdzlHRDBHUm9YQk83UjlSZUpfZkFWZF9kcjRxa3lKNndOc3pENjc0TlotZEFQc1BwYkI3NjJJN0lQMzdrS0FOYUhuOUtvbTV3VHNlNmVoeW54UE5JZGZNbm10dm90MzNyeDBMMEh2SQ?oc=5",
+   "summary": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends? Yahoo Finance",
+   "published": 1797571440,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797573063,
+   "id": "e4dc6c96f7e9352f",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
