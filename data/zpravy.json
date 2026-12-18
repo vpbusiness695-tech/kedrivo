@@ -1,41 +1,5 @@
 {
  "articles": {
-  "76ce4faba3858324": {
-   "title": "Arcus Seeks $2M From dYdX’s Trader Insurance Fund",
-   "link": "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
-   "summary": "The withdrawal would take nearly a quarter of the fund’s Dec. 16 balance. The vote now open covers a separate 3 million USDC treasury contribution.",
-   "published": 1797407291,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797407470,
-   "id": "76ce4faba3858324",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f6555ccaece7df5": {
-   "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd1UzNFVCek02a2VqNGdHWWdDYkpQRms2SjJIRzYzdWN3T0RHQUk1aFNTZlRhTmhrY3RNM2ZtdkZNcU1qTXBiQjRMN18xbG5FcWlha3FqY3JpVGt1dlE4V1FRM0U0T3NLY2haSDNpS3dtVWdqS3BiWERlMGMtMGFiTGJpTjlGQ0o0eG1EM2xHTE5xY0JrTmVzRkctQWVwZUFlZURoVVU4QlhjbjVmWDI4anc0bG01dG9MeENQMUdWRFVzUFJocEZF?oc=5",
-   "summary": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next The Motley Fool",
-   "published": 1797407102,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797407470,
-   "id": "6f6555ccaece7df5",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "cd096d28ab6d0305": {
    "title": "Ethereum Holds $1,400 as Glamsterdam Hits Final Testnet - TradingPedia",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkd1YjhoY0lfc3lmMmM5c2g2cGgydmJ1aXVydmszemZ1VlpaeXhlR2FLbmhydmh3LVQ3WTZwSWJKbERjR092cFBiUm83ZUhxZ2FzazRFY3dRTGVoMmVoaVpCY190ZFNKTGFSS2JxZ0VVTGgtbTVjTHdwLW5xcjZxN3MzSktfN1U1TkV4dThjY2Vhd1B3NTd4MXJn?oc=5",
@@ -49,25 +13,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba2b3131cd30bd77": {
-   "title": "Chainlink Races to Secure DeFi Against Quantum Threats as LINK Eyes a $12 Comeback - ZyCrypto",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QUnY5YTZtbXl5ZVFtQXhmUVBvVXJUMk1lMWRFR1oyc1VQVkY5enIxdGpwODdnMDNzQ1k4M0txSmJnUnpEMndGTmI1WDdGbV9ReEd1VGdUOGprQmV6Q2lsNUlSSzJKeU5xXzNxYmdPODhPZWlNVFlKNUFCU0JKQQ?oc=5",
-   "summary": "Chainlink Races to Secure DeFi Against Quantum Threats as LINK Eyes a $12 Comeback ZyCrypto",
-   "published": 1797407326,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797408089,
-   "id": "ba2b3131cd30bd77",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -398,25 +343,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "42e981138746b1b1": {
-   "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnNkVGpmZUhmNEpBNFluZC1DdUx3MjRHR3doYjdDX1g1dEc5NDR5R3l3alpPek5VbWJBNUZvN3M1MzlsOHd3QWtreVJ5UHBBN0ZNa2k2a1NLV3haWHdtMVBETmtqSFFDQlFOaHEwRFRzOUNHY0d1ZEpsZTI4LWZmVEhZNFJOdDhuaUw0Nl9Ydw?oc=5",
-   "summary": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 Yahoo Finance",
-   "published": 1797407040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797409257,
-   "id": "42e981138746b1b1",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9c04ece6a6ebbe28": {
    "title": "Despite Fed’s rate plans, mortgage stability forecast - Miami Today",
@@ -2132,27 +2058,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d02d4ba056e175f8": {
-   "title": "Bitcoin's Next Rally Could Be Six to Nine Months Away -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVE9hcEFUOW1oZHJRdklGbkcwVDMwR2h3T05mdjVqTFViTDFSVGRzS0FnYWJrRTI1T2V1Vm41SlJMejQxMUZOZHRnZU9iM0pwb0JhNWZYQjNpam0wOWdDVVFFUEx0SnBwem9RcW8wamhXZXZickl0MnZyMjlPSXVhbVNtTERTMndkSmVvWGNrSnV1dlpFX1B3?oc=5",
-   "summary": "Bitcoin's Next Rally Could Be Six to Nine Months Away -- Market Talk Moomoo",
-   "published": 1797407025,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797416456,
-   "id": "d02d4ba056e175f8",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a925d3c7d329c05a": {
    "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns - TradingView",
@@ -29624,28 +29529,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "bf6d08b557c001d4": {
-   "title": "Litecoin Price Forecast: Derivatives-backed rebound gathers bullish momentum - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMWFOcFJpNGVOUHE2Q09lNXN6ckV1QUY0OG5lTGl5M2RCNU1udzdZaFBhU0pVX1NsTWtGUWl2TDNFZGJlQnk0VmZpaUtNdU9uTzJJak5UV3N2QWJ4a2pKZS1XaWRkMFBUX3hVemhZdVR3bXNISjc5MVlZSk1QZ0c0TVlsbw?oc=5",
-   "summary": "Litecoin Price Forecast: Derivatives-backed rebound gathers bullish momentum Mitrade",
-   "published": 1797407316,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797486658,
-   "id": "bf6d08b557c001d4",
-   "score": 0.929,
-   "words": [
-    "bullish",
-    "rebound"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fe31f69e8c7a55bd": {
    "title": "BTC 15 min · $44,960.84 target | Prediction Markets - Coinbase",
@@ -63549,7 +63432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "454e6ed8d5894f6d": {
    "title": "Gold vs Silver prices: Which metal will outperform in 2027 as UBS expects two more Fed rate hikes in Q1? - Livemint",
@@ -64393,7 +64276,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5f2520bcaa15a74a": {
    "title": "1 BNB to USOD - Binance Coin to United States Oil Dividend Live Exchange Rate - Bleap",
@@ -64431,7 +64314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8d58540eabf991bf": {
    "title": "1 USOD to BNB - United States Oil Dividend to Binance Coin Live Exchange Rate - Bleap",
@@ -66848,7 +66731,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2ddd5d97811ff32f": {
    "title": "Trump ’disappointed so far’ with Fed’s Warsh, says rate cuts could help pay down debt By Reuters - Investing.com",
@@ -67527,7 +67410,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8907ec4d71a66509": {
    "title": "1 NFE to BNB - Edu3Labs to Binance Coin Live Exchange Rate - Bleap",
@@ -68009,7 +67892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "99f8c0c2295fd114": {
    "title": "1 ORDOK to XRP - ORDOK to Ripple Live Exchange Rate - Bleap",
@@ -68305,7 +68188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e07520354c26357f": {
    "title": "1 COPYCAT to BNB - copycat to Binance Coin Live Exchange Rate - Bleap",
@@ -68818,7 +68701,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c39879ef59772724": {
    "title": "1 BNB to CTSI - Binance Coin to Cartesi Live Exchange Rate - Bleap",
@@ -68856,7 +68739,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d6f5c3b146c9004d": {
    "title": "1 BSP to BNB - Bart Simpson Pattern to Binance Coin Live Exchange Rate - Bleap",
@@ -69220,7 +69103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "73582fea23aa0b62": {
    "title": "1 0772 to BNB - SIMD 0772 to Binance Coin Live Exchange Rate - Bleap",
@@ -69633,6 +69516,181 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d375036b373367f": {
+   "title": "Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmw5eXV6LWFkdk1ZZTdYaEVVQVh6akpfdE92RGliMk55ancwMUl1b25TOFRLckpMdS1MRFFVR0hkejZnU2l1R2htcUl6R0VWOUVRME9kNjBTd3UwMGFVT1h0NEY3dkdsQmZlREl1S1phYmdwbkdzQTUzM3d4bHhGY0k1blhKU3c2dV8zUmVKOEkzSGJWUDdDeHcxNWkxbWthZ1BWYmcwLUQtVzFVdGlxdlBHSUQ?oc=5",
+   "summary": "Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop Bloomberg",
+   "published": 1797573300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797580273,
+   "id": "0d375036b373367f",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27cee6aed90425cf": {
+   "title": "Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaTRnYWNOc1dKaDdyU3R2RmV6Mmh2cDA4dXNLeVBnNFFMejJNQ09lX1U0LVIwZl8xdGR1dWZ3cGhMYXY4Nlg5NXhtaUhmOXlrVjI2dldoMkJlMXZkbjA1SjFBNmJEX2RCWDVSR2FYc1R6WWxXUUJfQnI3TTItUmNMLWhOb2VqeUxNQWln?oc=5",
+   "summary": "Bank of Japan raises rates to 1.5% as Bitcoin slips below $45,000 Crypto News",
+   "published": 1797578100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797580273,
+   "id": "27cee6aed90425cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc7539c8b12bf48b": {
+   "title": "1 ETHVP to BNB - ETHvp to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92QTNNVmMzSmhsMkpyRzNNS3BVek1XRjdsdUFZUXZPc0JvRDY2c29VWVhDRXhTVHdrclpVUzhJYTkyTkgtUzRLSHhZNFZWUFRuYXBoNF9CUmxiZDRL?oc=5",
+   "summary": "1 ETHVP to BNB - ETHvp to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797573492,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797580273,
+   "id": "fc7539c8b12bf48b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7cebba40e77fa73c": {
+   "title": "1 BNB to POUCH - Binance Coin to Pouch Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zYzVrdHl2ejhNb0lKN3ZOa2lXMjJCenhoTGxlUzNkUU9Pb2lsOFdQNjhzdGt2d082ZUM4RWI5dWdOTUx2cWU5dEhsS1VBMFUwc1M0MVg1WnB2akxK?oc=5",
+   "summary": "1 BNB to POUCH - Binance Coin to Pouch Live Exchange Rate Bleap",
+   "published": 1797567555,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797580273,
+   "id": "7cebba40e77fa73c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "61d5731a41651c52": {
+   "title": "Cardano traded around $0.13 after a 2.16% 24-ho... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHFqZFlPeC1NM3Q3WURrcjF2eU5MOGZabmJzMFEtWnpyd3F2Y3h2ejdoVlFjaFBJLVZ3Qkg2VnVzWDQ2YXVvdkZENHFSNHdvcXZvOFRzamMteXBhMEYwNi1wRmU3aVlHTWdEMkJud1VYLTNKdk43RXBwQTNzZC1oN3FBVXdlVXoway11SGhTMnVvYXBWd0dtZjJHRkx6bHB5Z3c?oc=5",
+   "summary": "Cardano traded around $0.13 after a 2.16% 24-ho... Pluang",
+   "published": 1797579881,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797580273,
+   "id": "61d5731a41651c52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41adc5b2286fff85": {
+   "title": "Chainlink rose 3.20% to $7.62 over 24 hours but remained below its 20-, 50- and 200-day moving averages. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFhTQ1Q4MGpITkhmNDM1bDFBOXpjTUNDUkhpVjVKTTFlLWc0VFlRcHI3dHFlSUZYSUpiYjQ3bkNkU2ZmdzVWT19KSHo3aGVRdExOSDVlR3h5TTE2VjY3cHFDSGdGV0gxZEFvMkU3cU5Wd1FnRFBTVFUxUFNReEJfTUJxT1dGdi1oc2xTaDBB?oc=5",
+   "summary": "Chainlink rose 3.20% to $7.62 over 24 hours but remained below its 20-, 50- and 200-day moving averages. Pluang",
+   "published": 1797579882,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797580273,
+   "id": "41adc5b2286fff85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e3e38e1781aa1c3": {
+   "title": "UBS launches fund targeting stablecoin reserve managers - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmNkVXJJNGo2QVhoWElwQXhIU2FtVHVXdmJySU1vSDFqdjBHVS1YeXJRMFdMVFI1SmgzLXZzN1lWSzM2bWlTVjdIQ2xuT3JfSjV2aGQySjlic1RiSkFfTE5XTUU0S1RiQWhRYTRIWXdCa0NFbVdBUHJpcEcwc1ZnUGt1enpfRlg4b1hBYlpidEFsc1NmS3ZHY3NaSVpuM2h0MXRiUmFQTURLUUVoZEFDWEVaTnIyLWJzYUpv?oc=5",
+   "summary": "UBS launches fund targeting stablecoin reserve managers grafa.com",
+   "published": 1797580030,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797580273,
+   "id": "2e3e38e1781aa1c3",
+   "score": 0.678,
+   "words": [
+    "launches",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6dcb8efcbb34f5b": {
+   "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWllNXBYcUZsbmJmMFJmaGFCd3hQaEVOY1ZlcF9pei1DTEprUjV1Z2Fld1J2bmhFVUxmMlU5U21Rb3R3ZTFyVjlsLTB6UUc3VkNqQU43QTEtMUZsQUNSZXJMbW1DRkVJb3hjYXJLXzFTN2huMzg2VnpIQU9IbHFTTkIwZFctQngtNTJwdXdrMlVBcFYzSF93eUlpYXBNLTlZLVlldUpQNzVOTFZnb2dndjViNmd6RXhESVZ1OWJqX0g2TUxvZkhUNXllMW9xakE?oc=5",
+   "summary": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion Investing.com",
+   "published": 1797578210,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797580273,
+   "id": "b6dcb8efcbb34f5b",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "046a587caa973aec": {
+   "title": "Gold, silver prices fall again amid fears of further Fed rate hikes - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFB4clhkSnM3c0dRZjZiMW01X3FjRzUta3hqRDZkdmFqZXZaOUZ0ckZOdlZCZjNCbkhLYlFpMnc1RmZuWUtvdS1Sbnc2YkFWbWZZaV8tbWlZazZ2RS1HcmtJZkM4X29ybmhSTnJXTFdDQVB4VnNXRVRKa3U0RTAtT09jNkszS2p1SzJDakFoMzVHaFVaYVZxc2xvY3hNWDNVMHBZNGYzVTdMMW1YUlFDT1dTU1RXSXhHdmY1MjFpSUlLVkxvdTIteDBNMjlKVzdHTnJKRG1EONIB3AFBVV95cUxNbko2S05IN1NxM0VYMk1NT295LUFVSW5xZ2xtcTJ4QnpKUGlyYmpMRHpLdXdURGNQZzFKY2hudU1ObUxWX2tVdV9rcEVnOG9BbXczQWdyazNEZExZZ1dmZFppRnVaN09Xb1E1NFBOcmoxdi14VU1kcjJmc21DWU9rNS14TklJWDRVNXoxb3FwTmJaUlE1SWRmdnFleEd2U2FkUldFRmNlOWVLSUpHSGxuVFljWkhDQktUbnVRb0VvdVl6aFlVeVJjNG93Rll1VzRua1VQQVhpWklEUWRF?oc=5",
+   "summary": "Gold, silver prices fall again amid fears of further Fed rate hikes Business Standard",
+   "published": 1797579473,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797580273,
+   "id": "046a587caa973aec",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
