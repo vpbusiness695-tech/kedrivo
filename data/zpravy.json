@@ -1,27 +1,5 @@
 {
  "articles": {
-  "ef329f4d73a436a1": {
-   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
-   "published": 1797426900,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797427268,
-   "id": "ef329f4d73a436a1",
-   "score": 0.336,
-   "words": [
-    "up",
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fe1bc312291fb5a8": {
    "title": "Apple Sells Higher Daily Siri AI Limits With iCloud+",
    "link": "https://thedefiant.io/frontier/ai/apple-sells-higher-daily-siri-ai-limits-with-icloud",
@@ -59,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3c77129375cc33dc": {
-   "title": "XRP Supply in 2027: How Much XRP Will Ripple Release From Escrow? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTlFGb2RTcWVtMEs1aUwzM1B4d3YxYXdMNTl6TGoxRHgzV19pSWJRdWNaX0tSN0ZvOW8tN29zTVl4T2Z0VXEwYXFrQW1hMFFfT1JaSVdsQ3BCUWNyRktHOUpCQUcxT1FaNlozQllDUmo2ZFdPN2Q3VG1FdTAxQWhTSWZobDZtV3M3Mm9FcHZuY3U0OV9makE?oc=5",
-   "summary": "XRP Supply in 2027: How Much XRP Will Ripple Release From Escrow? Coinpaper",
-   "published": 1797427045,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797427877,
-   "id": "3c77129375cc33dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "33d68010ae52b42a": {
    "title": "XRP vs. XLM: ChatGPT picks 2027 best investment - Cryptonews.net",
@@ -154,23 +113,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6a3f9dac3a2b3394": {
-   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOTI5cHphdUpTZ2RWXzRma2t3emxyMWJDbm8ySnROeld6bUdHU1lZdDFmcFBoYjFXOWk2ZzI1c05yeEhpd2JNOGtCeTBqem5fQUk0bGhJaktoYmxUVzdyajNJT01xS1ExWXVteWJYZ0d3ZkNvNnFTQTY1cUhOMm13VWRyYjdZTzVpUHhaYlF2VTA4aXBTU0xad0RORU1aVEVTbXp1TkdFbGdJR0pNZjlmVC1rVnZ4Yk1qb3p5a0Z4cTVxYkljaThuS09FYWFSdlM0Z0pLa0E1U2t6N1lOaEZhZGlZeVBTR2p3?oc=5",
-   "summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 The Globe and Mail",
-   "published": 1797427203,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797427877,
-   "id": "6a3f9dac3a2b3394",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "26ce3a349e42ebcd": {
    "title": "Why the UK’s 24-hour stablecoin deadline could still leave you waiting until Monday",
@@ -344,23 +286,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a180f76f2b1e3eb1": {
-   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tN1JvYjVRSmpjY1ZsQmpxRVprdWtnZDdIU2ctdlVFQzIta2RtNndGN0s4VUhmRlhfWURvYV9KZGNiNTZfSHV1Zmp6eVFMazIxMHhGN0hiVC12TXRlc0NjeHNNd0QxczEtbWhaNlI0cWZtZ3lXMGljeFJLaGo0ZXc?oc=5",
-   "summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 AOL.com",
-   "published": 1797426722,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797428465,
-   "id": "a180f76f2b1e3eb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "d2661ea566596629": {
    "title": "Databricks Is Raising $4 Billion at a $236 Billion Valuation",
@@ -766,27 +691,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6a7f5986639becee": {
-   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWZxSUUyTWJ3Zm9pbHp4MWJiZExuUHdxT2pYRmV1UVlkQVVYalJscmh6TmwxRlZwdlhXWGllVlBXZGdlVDk0WFZ4ZlpCR05EbHQtTzU0bG9yMDAwMlV3UFpvSG91VWhEOHl5d1I2RnFiMmZDTm9zeWJVTHR1dFBjaG81VjdFMThyUXdoYXo1aXQ5OUMxTWVzR3d2LVIzcG1CaC1QMjVVMVMzU2RWU1Q5YnRXSk1xVlV1NW9HakExSmJVYUU?oc=5",
-   "summary": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment TradingView",
-   "published": 1797426900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797430271,
-   "id": "6a7f5986639becee",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1303048e85cd06f7": {
    "title": "Ethereum Staking Exit Queue Climbs to 1.52 Million ETH, Highest This Year - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54c1l2VHhWbUtRRVdFYUtxeFhYa0YxbDFpajBFWG9Sc3h4Y0lvSkJEZXhtQTdkWmR4WjAxc05yb3ZGcjFCZWN5cUdZQ2c2dDgyRjFZdQ?oc=5",
@@ -891,40 +795,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d62f168a1ab316f4": {
-   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFl5dGtBbkJFRldwc1lPRWVoejIxZWNPRE00ZjlTVVpzT0toZmdxNWtTOTlwRUpIVlJ1WUVlNHowWkI3QTRldkdmQ3VxMGZIdmkwMzZnbmFGcmFVYVk5RFlFd2pIX0pqbGJXUGZpb2Q1a0c2eDhLX1VNWmVEMXFWcG9fNE5fYk5WQi0zaHc4ZWkxQUk?oc=5",
-   "summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 Nasdaq",
-   "published": 1797426720,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797430271,
-   "id": "d62f168a1ab316f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "c5e86c7b16ce2e71": {
-   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXRaSnFvV2VmN1Rrc3drSWN4SzI3VEtocVJUUmV1MmZ3OWg5N3M0LXM2X0dFN0xSMzd0ZFFWZTcwX0ozX0loQlJRamZmSTF3Y0ZjWTI2X1FOa25Za0pNU19LNWk5WF9DR3dXNDBBajFsTXZPbUdjdVdPWDZjQzNva2x2SnpZalRRdjI5NldiZjNWd0FQQl9uNkl6SQ?oc=5",
-   "summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 Yahoo Finance",
-   "published": 1797426722,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797430271,
-   "id": "c5e86c7b16ce2e71",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "1f5c9f3ab0c62118": {
    "title": "Nvidia Stock Now Trades at Just 8.3 Times Forward Earnings - 24/7 Wall St.",
@@ -1214,25 +1084,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "af353286bd437145": {
-   "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVBUam1KUWZwX0thTmJyWUJic3h5ZFQ1Mmk5d2pkUDNiQlNmckM4UDd6OVVZSlU2NmZ3cnJvS2YzcjNjUldtLUYxejdMTWZDek9aSDVFQi16NF9HalZsX29QWHh2UnVZRzYtLUhTNXhIVWRvVF9ZSWJnLXBCMGxUYm9vVDZ6NlIwcWIwX2lFb3hVSGlwbFk0UlI2SDU1bF9H?oc=5",
-   "summary": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt Yahoo Finance",
-   "published": 1797427139,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797430857,
-   "id": "af353286bd437145",
-   "score": -0.782,
-   "words": [
-    "halt"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "89e7348b8650c9c0": {
    "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Globe and Mail",
@@ -2856,23 +2707,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "37428168b77aa9a6": {
-   "title": "Turkey makes first known arrests over promotion of crypto prediction markets - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVBNNFdPSUJLNGRQYXBsbC05M2tvTHVicE9CaUZ6NkJrMnh6NVBFNzg3V1JQTmtIU3QwbUFrbjFiZDl0X2Y1bFRub01yZm5LeWN0Wm0tODF2Q0FXNlVoSjBmQWozLXVCcmwtaXhOUFdTazZIc0NIelEtSDB6TGV4RFA2Z3BZWVpSa2IwRW1wVjFzdXI1Q0V3RUpadWdDYjdSajFDc29wRERzMHdDXzVuNk5ldVJyM29qcjdKdGtn?oc=5",
-   "summary": "Turkey makes first known arrests over promotion of crypto prediction markets CoinDesk",
-   "published": 1797426809,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797436267,
-   "id": "37428168b77aa9a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -4587,25 +4421,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "c5d51349a3024859": {
-   "title": "1 XRP to OGPU - Ripple to OPEN GPU Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xTUZJalBFYndmdjNDa0FjUUw4OFdFVnBnV1RBdC1pTFhjSnRKUHVLZExwdTlPQlNtbEU4UHlZdjRKcW1veFpGUFNtTnhDT1JERVhaSVdveHU5ZzA?oc=5",
-   "summary": "1 XRP to OGPU - Ripple to OPEN GPU Live Exchange Rate Bleap",
-   "published": 1797426867,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797439869,
-   "id": "c5d51349a3024859",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "5311233e81e24fb4": {
    "title": "1 BNB to M87 - Binance Coin to MESSIER Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaGxtdEVLd0ZOTms1eWlOdm9QaEhnOWllT1Q0RVlWRTVUUkpZWWxwYjdqNkVLRlB0UFhVLTB0RjEtSThEamcxMUdETnFMd0VtZzRVY0dGOTN2OVA4dVFNRUo0MnpVSUk?oc=5",
@@ -4982,25 +4797,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "14973d8038cb26b5": {
-   "title": "1 ETH to NANA - Ethereum to Banana Cat Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54N0hKR3E3bWpZQWxJQ2ZsM2U1a0lGRFgtVU8wNHJYY1dmaklKUGhPYWxfS0dkS2ZyR1RmaTk5aGNQMks3b2NDdlBzbWxCVmZZeGZJaEY2TDhxVmVvTHJnREwxUk0wZFJKUU9LYW5QZ3VEZFU4MmNENw?oc=5",
-   "summary": "1 ETH to NANA - Ethereum to Banana Cat Live Exchange Rate Bleap",
-   "published": 1797427107,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797440501,
-   "id": "14973d8038cb26b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "65a94d920ea1bbe7": {
    "title": "1 ISO to ETH - Isotrace to Ethereum Live Exchange Rate - Bleap",
@@ -5673,23 +5469,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "67767cd38ff214b8": {
-   "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUnpmNlI1bTYzRVhZVW10TkhwaFhPdFlYQ1hDdnhERFlxMHVQNm1hSTZxS014QkprengxMGc4b1VheS1HWTdBa3lab2drU0ZUSjZSV05mVm91SnRxYlV0bU9GcTRpVnFNWnZha080VHhtYmdYd0VIcVk0ak5qRmUtd2tOazZFZll1MS1MRFprRTNpY3Nyb01weEF6Ulg0RzlMS1huUDNYSVFPaWh2MW9yQmNaRW5DcVdDNVNCTWYxZ0lYWmhtS3NJQ2U2OFBqNTdvdVR1YU1sejFrb2dPS3lLSF9LeXBySExtX1ZB?oc=5",
-   "summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 The Globe and Mail",
-   "published": 1797426738,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797441645,
-   "id": "67767cd38ff214b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "31e891ca8f5697df": {
    "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA) - Seeking Alpha",
@@ -10982,26 +10761,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "77d68d546ce46b04": {
-   "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXhhZmhnVC1qNkU2M1dORW5sYkNINjI2dnVGV0RhQUxaaHZpei13R21lMzZOUU53dE51dTBPV2pEZWdKMkxKSGFKZkZPQzFNMzBxb2huSHZmS01zRGdZWk9wb2ZsMG9TMUxJZHZNTW83RlFTLWF3dTVHMXdSZnRJTEZSRTU0YUd3TDlCWmwwWGpqN3cyQmRtSXZqbDl3Tm9xaWlFaHl5dWxyMWlnNnY1V0tVS2xmRHRf?oc=5",
-   "summary": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus Kitco",
-   "published": 1797427178,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797454900,
-   "id": "77d68d546ce46b04",
-   "score": -0.874,
-   "words": [
-    "falls",
-    "sticky inflation"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -34280,7 +34039,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d4dd64e9a97495ac": {
    "title": "Rocket Lab Closes Deal for Iridium’s Satellite Network",
@@ -40526,7 +40285,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c9dbcc7fad0fe5ad": {
    "title": "EOS Climbs 12% In a Green Day",
@@ -46050,7 +45809,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b253e911d55484cd": {
    "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights - Investing News Network",
@@ -59225,7 +58984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f6441494842e54d4": {
    "title": "Bitcoin Surges as Wider Crypto Market Bounces - Moomoo",
@@ -68232,6 +67991,115 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "719e087891e268cf": {
+   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+   "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
+   "published": 1797599263,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1797600068,
+   "id": "719e087891e268cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b5613691af47b5a3": {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+   "published": 1797599700,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797600068,
+   "id": "b5613691af47b5a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68de056e2c5e6136": {
+   "title": "THORChain Says It Halted Ethereum Double-Spend Attempt - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkFIbEs0Vm45NUtlWG4yRGRTSWdqb0plMEVYOFdQaUtmcmFqMlZuZ0xyb0cyUmFnX1BFSEQxclhOc3BtQnpwdkpSelRGTVpUQ1VzcEFlMjNJajVjRjdka1MzRDdpTDdJSExxQjEtcERTM3Y2cXlLd3E4N2JmWEhudFdSTy1ybm5XWEs5UWRub1k?oc=5",
+   "summary": "THORChain Says It Halted Ethereum Double-Spend Attempt The Defiant",
+   "published": 1797578389,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797600068,
+   "id": "68de056e2c5e6136",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c2020488679caaae": {
+   "title": "IC Escaldes vs Aarhus - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGdRUS1xa0V2Y0VjbXBCNVZJZGp5dDBxQzA0THFPTldTZ25pcThMNW8wQ0RSYUxBZlUyMW5xcW5oZ0RRN0hZU04xVURCV09QaEpkMkZsam54NXZYcnRubXZKMUk0YjZpSFVUVjVfSWRtMGJXdnk3cndPNkd6dHl5LWxOU1FGVUh6aGRTZ3JPeXl4OHBfTFN0alJud1FUaG1MYWsyZm5ScC1SbW9JZzRXdjJnODZVcVk?oc=5",
+   "summary": "IC Escaldes vs Aarhus Coinbase",
+   "published": 1797540948,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797600068,
+   "id": "c2020488679caaae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "028ad0937869827f": {
+   "title": "Bitcoin Falls Below $43,000 Again as Exchange-Transfer Losses Shrink - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjd2TjFOcElWTTNia2lqYXZyOUxxYXA5WFl6ODVBbnl0dUhCOHhnQTRMVE5ZRWNhV29aaTlGelBFakxfWVlZU2E4R2lYaTZfYzd5ZnBSOVE5OTFBaERhX0R6ZmZkTEYyWUVrQk1MLVJuU29fOTNqSVpqcHlWYzB1a2lyVGlHcWlEZmt4VjVJTUNQeWFkVlNNaDVnWkJDZl9oRHg1RFJEZHc?oc=5",
+   "summary": "Bitcoin Falls Below $43,000 Again as Exchange-Transfer Losses Shrink Koin Bülteni",
+   "published": 1797536739,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797600068,
+   "id": "028ad0937869827f",
+   "score": -0.809,
+   "words": [
+    "falls",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4bc56787231aa73": {
+   "title": "Best Pepe Casinos & Gambling Sites (2026 Ranked) - CryptoManiaks",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jQ0ZwX2JtaVRmZHRiWmZzWmNUbExWaERKYmQ3Wk9LZDh0TWt2akRob1JObkR1TlRCdldEUjJDdllUQWRYaGJNSC1CNk5Paks4Si13UDQzbFhzVVIyY1J1eENkUjk?oc=5",
+   "summary": "Best Pepe Casinos & Gambling Sites (2026 Ranked) CryptoManiaks",
+   "published": 1797547771,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797600068,
+   "id": "f4bc56787231aa73",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
