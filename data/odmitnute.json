@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 2700.18,
    "entry_ts": 1797547185,
-   "checked": 1797556865,
+   "checked": 1797557491,
    "reason": "„Cardano price jumps 5% and beats Bitcoin: ADA breakout? - CryptoTicker.io“; sentiment ADA +0,30 (16 zpráv za 24 h); trend: cena 0,1278 $ nad 50h průměrem 0,1259 $; RSI 14: 45",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": "270",
    "tp1_hit": true,
    "partial_pnl": 26.14,
-   "unrealized": 49.92,
-   "last_price": 0.1303,
+   "unrealized": 48.87,
+   "last_price": 0.1302,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -18354,14 +18354,14 @@
   ],
   [
    1797554470,
-   1311.2
+   1310.15
   ]
  ],
  "next_id": 265,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797556865,
-  1311.2
+  1797557491,
+  1310.15
  ]
 }
