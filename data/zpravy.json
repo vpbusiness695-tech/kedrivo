@@ -1,61 +1,5 @@
 {
  "articles": {
-  "25740b3013127b72": {
-   "title": "Anduril Says Fury Downed a Target at Emerald Flag",
-   "link": "https://thedefiant.io/frontier/technology/anduril-says-fury-downed-a-target-at-emerald-flag",
-   "summary": "The Air Force confirmed a pilot-directed missile firing at the exercise. Fury’s July live-fire test used a digital target.",
-   "published": 1797446941,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797447061,
-   "id": "25740b3013127b72",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b44e65f10bf6bd3c": {
-   "title": "For the First Time in Three Years, Bitcoin Is Falling Harder Than Other Coins - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDNfbXd5dVpKR2FBOHFOUDdRektaYm4wX09ycXBiZ0k1amhjS3d2YmFidGJEbm1rd21ZSW54bXUxSGlTNVdHQmhaVWRVZUtrWGVJcUtuaE05VXpzUEd5bDVhNU9RbGRldzF5aEpxZzd3Vm1aWEVqeFRNUWI1aE5PUjJhSUZGQ3NpbTQ3UElJTDI5T3M1bm82RC0wa3Y?oc=5",
-   "summary": "For the First Time in Three Years, Bitcoin Is Falling Harder Than Other Coins Moomoo",
-   "published": 1797446488,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797447061,
-   "id": "b44e65f10bf6bd3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "5ed7ce552d4ca295": {
-   "title": "Poll finds low approval for Trump and Fed interest rate hike - Ticker News",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOalZkZ2tuMVhzb0VadVhKdEdUNEZqTzRRZFFDcVR0Q2ZfODdXOFQyRmhYbmVVWEZIeTVKd05fWFhoQlp5RzZsanljQ0YtU1ZabDNuTVktX1dGOWFVbmFsVWFnQ1gzcjdndmhTSWZscHBnWVUwZDFQdVczMnFRbzNhSg?oc=5",
-   "summary": "Poll finds low approval for Trump and Fed interest rate hike Ticker News",
-   "published": 1797446638,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797447061,
-   "id": "5ed7ce552d4ca295",
-   "score": -0.422,
-   "words": [
-    "approval",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "2a3d316b0f9f3a79": {
    "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
    "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -92,45 +36,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "306a3b9380cc5075": {
-   "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-   "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
-   "summary": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
-   "published": 1797446940,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797447691,
-   "id": "306a3b9380cc5075",
-   "score": 0.075,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4295357a52151eab": {
-   "title": "Stellar (XLM) Just Beat BNB Chain, Optimism and XRP Ledger in 24-Hour Stablecoin Growth - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zMzYwRVpQUS1pS1hBUDRtM0pPbmlCTm5wVWZVbEh3NkVPQzNXS0RJUlA4TkxGVHh0cHB5NzdxY2VnZ1ZaaUxBZHB3OTRweXZxTWYwMjRKR3BSSFlk?oc=5",
-   "summary": "Stellar (XLM) Just Beat BNB Chain, Optimism and XRP Ledger in 24-Hour Stablecoin Growth Cryptonews.net",
-   "published": 1797446617,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797447691,
-   "id": "4295357a52151eab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -231,23 +136,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "398af1ab07ae8420": {
-   "title": "Ava Labs names Arran Schlosberg chief technology officer - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJcWstSVl3RkJkaFMxQ0hHalVfcWRSZ3EteGhJc093YzJMYm5TakdCZmxPcG9PRUVoZjFCSWp3N2ZVTG5KUHRWZk1ESERybU93VjNRQnpXWWhtUQ?oc=5",
-   "summary": "Ava Labs names Arran Schlosberg chief technology officer Cryptonews.net",
-   "published": 1797446979,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797448259,
-   "id": "398af1ab07ae8420",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2dad4fe09d017f5e": {
    "title": "Chainlink just put NYSE data on-chain: LINK is still 70% below its ATH - AMBCrypto",
@@ -443,23 +331,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dddf67b7c2f6cee2": {
-   "title": "Jensen Huang's Net Worth Has Taken a Walloping - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHc4VWxfYnZlVlY5NDZ1OFVMZmhWajBSRktQMzYzcmFtQjhPcE9xZGxyU094ZkpSbDg1VDdGVFhPd25wclVMRnR0OEhxQWw3V0FmUE1kS2U5V0tHOVhtTFBTY3JfTTlTQ3FOZE53eGRIRnZJZVI5QVhlNVZ2R1JUV09ZNU85SlJlZDl1bDkzMVN5cWljSU9GbkRR?oc=5",
-   "summary": "Jensen Huang's Net Worth Has Taken a Walloping Business Insider",
-   "published": 1797447000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797448869,
-   "id": "dddf67b7c2f6cee2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3208,25 +3079,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "574598f5f4f78c57": {
-   "title": "How Payment Companies Use Stablecoins on Solana - Raleigh News & Observer",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FZFNQLVBuamJMQjloVDJWUTYxbldtY0xVaEh5djRnNGFUd0pyQWV0WVk0ZkNNS05QZXltVEpCbllKX0lzRW9lckdvN1g5NTIwU1NNczlhV3piWjU0bl92eFNTc2RjRGgteUh1cVhsYkZlSmM5Ykc4Vmp30gF6QVVfeXFMUFZXeG5qOUpBbTkydmtrdGpUb1FGOWM2U083SUZlN0ZIUWNlajJmMHVHbWFXLWxoeTJiZ3QzTUlYcTFSSTZmQlpKZDdtY1FyMkR3ckJqa0dDSldDbDl3X3BoSW5VY2s4cDZWVHZKcDVlb0RhMnNzWUM0MlE?oc=5",
-   "summary": "How Payment Companies Use Stablecoins on Solana Raleigh News & Observer",
-   "published": 1797446568,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797463260,
-   "id": "574598f5f4f78c57",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -28218,25 +28070,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b58f7053a4840f5f": {
-   "title": "Avalanche Treasury expands Galaxy loan to $15 million, doubles buyback to $20 million - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IZkh5V2Zud203Rm9XSHFfem5sQTVGZC1taFIweWdVcno0QkJPeUE2c0ZZNEtQY0J3UFZ4cExZNnhWNzA0TDY2N0FsaDhZYWEzOURPVHBsMzMzZw?oc=5",
-   "summary": "Avalanche Treasury expands Galaxy loan to $15 million, doubles buyback to $20 million Cryptonews.net",
-   "published": 1797446617,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797528059,
-   "id": "b58f7053a4840f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e1f6437d1ee207a3": {
    "title": "AWS Unveils Chainlink-Based Reference Architecture for Managing Tokenized Assets - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0S09vMGxMMGpJQXZGODA2dVVHM1JJbUhLSURjdEl0UjhZLUE3YUxwNURSTHR0NThOeFNiQnJ3azE1SHJyOTdOZDYwY2p5VXFuRTNuMQ?oc=5",
@@ -31466,7 +31299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "22a1eae3c67aa790": {
    "title": "S&P Rates Ethereum Lowest-Risk Blockchain; Solana, Arbitrum Score 2 - bloomingbit",
@@ -32041,7 +31874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "055d65a90a87b551": {
    "title": "Solana’s worst year yet? SOL faces historic losses despite growing institutional interest - AMBCrypto",
@@ -62141,7 +61974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8b1d336d7a9ab4b9": {
    "title": "1 MMM to SOL - market maker machine to Solana Live Exchange Rate - Bleap",
@@ -63012,7 +62845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "db4ad7bb7228242a": {
    "title": "Bitcoin Falls 2% to $44,800 as Spot ETFs Log $89 Million in Outflows - Decrypt",
@@ -63674,7 +63507,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8052baef7b87c9e5": {
    "title": "Top Fed official warns of an 'inflationary mindset' as job candidates reject offers over pennies - Fortune",
@@ -63694,6 +63527,227 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e270fea7b61d8977": {
+   "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
+   "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
+   "summary": "Traders held 51.3 million IBIT shares short at the November 30 settlement, before Bitcoin fell roughly another quarter by December 17. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797619246,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "e270fea7b61d8977",
+   "score": 0.462,
+   "words": [
+    "record",
+    "settlement"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c63b14a87e2a2f91": {
+   "title": "Anthropic Previews Rattle, a Language Built for Proofs",
+   "link": "https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs",
+   "summary": "Rattle can extend proofs to x86 machine code for verified builds that don’t link code from other languages. It relies on an unverified proof checker.",
+   "published": 1797619528,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "c63b14a87e2a2f91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28e86b49b7d4c91c": {
+   "title": "853,500 BTC and Counting: Can Strategy Keep Its Bitcoin Bet Growing? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbjBnaEU0Q3Y0Q21xdWNyZDh6djZZLWlxdGhyT2VCX1Rab3dhMHVUa1A1Q19DUmZCUnNBbFE0LXJiQ1ZEXzZyNWx5anpwQ3NRbkZGcmxOMGswWWZzY3ZoTFRCM1ZId3llTVgxMTdaNi1KVFdPOGhaaldJcDJUblNVZmI5eGEwYkxUbWtKbjktN1hialM3dm56SjdqYjgtUQ?oc=5",
+   "summary": "853,500 BTC and Counting: Can Strategy Keep Its Bitcoin Bet Growing? Nasdaq",
+   "published": 1797604980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "28e86b49b7d4c91c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3c7cff4d4acc4a6f": {
+   "title": "Bitcoin developers unveil \"Waystone\" quantum defense plan - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcDZTOWQ3djkzLWR2djNScXdqZjE1RDUwZHJTdS1lclgzRXFUd0hjMTFEVV9VUmRCRmVick1yaTlacGRMR3lmZmRXTklxZmtzTFlyX0FoMGtzUzJGUnpnUkxOWU9nRGUtdjBFc2U0QlA2WkxYMjU0MnBib244WE1pY2tYVmNTenlKRlVuM0tpdE12Yzg?oc=5",
+   "summary": "Bitcoin developers unveil \"Waystone\" quantum defense plan Yahoo Finance",
+   "published": 1797618249,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "3c7cff4d4acc4a6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bc273fa9116667ed": {
+   "title": "Bitcoin might really be dead this time - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaE1keHktak5raFNET0xndFYyaFdEdFUwN2tyVktTQkdqdjdMLXNweTBNa1E3aUtZUUFrNjROSUJlVTNTSUtSZkEwTXRsQWFCd19OZjVEYVNiOENhOUVvRUw2VXpJN2lFU0FBdEFjM2Vsb09HTVRCWlVBeTVZLTFIV04yazRYWlVYYjlnYmtiNXdPVWJNLWE2dUNpeUxycnJK?oc=5",
+   "summary": "Bitcoin might really be dead this time SMH.com.au",
+   "published": 1797616800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "bc273fa9116667ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "794fc96353c4ed66": {
+   "title": "Micron Disappointment Weighs on Bitcoin -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFI1M1Uzc2tmeGJSSlpSTHdWR3BKeFNZS3BxaEwyajhpTm5PakVXTzZsbVdjUGNvNHdOcVdrcXNJNzZuSTV4SV9hdkpNZkFmZHFuVFJ1THNVbF9JVWQzVHRqc0UxUzQ4VHB6bnpTdmZjdnRlQkpOWDA1S3RpRTlFTWpYeWRlSXFxMlZtNlMtZjVGX1F3RndYeFNiVQ?oc=5",
+   "summary": "Micron Disappointment Weighs on Bitcoin -- Market Talk Moomoo",
+   "published": 1797606848,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "794fc96353c4ed66",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10dfa5cb4be66841": {
+   "title": "Enrique Menzel Piccioli / Ortiz Gamonal vs St-Hilaire / Zapp - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFVnaEppd2JIMjdYSFRsSE4xaVhTaDVFVVREMXltWTdfaC10c3FoTE11TS1hQWNhd3R0R3h1dlRaZGVaZzZoVGhMaS03QlhBWkFUOEFtNTh0MTRHZDhjdndmWG96X0l0NWQyUk5uMGJxdjBLWFVHUDR1TTVxYWt6bEVITU9WOEw0WlJFYXMzdjA5cW1malkxOGd4Q1ZvcC1OSDFjQWEwRmNQLXVYSlhCXzFQSzR0ZWRndFVBZWVZZTVFVm9xUUNNcl9DREFsd1RC?oc=5",
+   "summary": "Enrique Menzel Piccioli / Ortiz Gamonal vs St-Hilaire / Zapp Coinbase",
+   "published": 1797619090,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "10dfa5cb4be66841",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49499c9c39bc0742": {
+   "title": "Bitcoin fell 3.7% over the week despite recovering above $45,000, while several large-cap altcoins gained. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOTVmX20wUjhpbXU3UDJ2OHV2QnRwWldJRGJKbVBLZ191eEVxcm52UmduNDVJNUwxTmJEd2FNMjZJbnFUYTdMNGZscHl4bXpKMTVRRWw1ZWFRVWkyWVJMSXcyUkRjZ0cxU3pyeU1BRlZ3TTFWX3E1U2ctTnlVdzFGU1NtUnJadw?oc=5",
+   "summary": "Bitcoin fell 3.7% over the week despite recovering above $45,000, while several large-cap altcoins gained. Pluang",
+   "published": 1797613533,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797619862,
+   "id": "49499c9c39bc0742",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "815f85708fbecfd2": {
+   "title": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1hoSUxCbnUxclVTOUVqZnQxX21OVnNIS2FneUxwMlVURzM4U3huWHV2VHk4emFEeksxUUwxRFI3aFpKQXlfZGU0NGFlaXVJWVlmRVNJUWJnenVXWDkwOWNXQ2pvbEd2d3NEQkhBT1pnUHBhMlJabW1JNjFHRFllM2h3OG9YR2drTjhzRjR3WVZyU2FWMEtmRUluLUMzU2NlaFJFM1pXZ3E0clVxVXZyLUZEZw?oc=5",
+   "summary": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws PYMNTS.com",
+   "published": 1797619331,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797619862,
+   "id": "815f85708fbecfd2",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fa33d5538f7dbde6": {
+   "title": "Recent Videos | Vayner3 President on Connecting Traditional Brands with Web3 | CoinDesk Videos - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0hLYWNyYm1WMkZBR0U0OFJYNnRYbG4xTzdva1NEV21fNUd4bkZEVHdiYklPUkFSS2U4dGdxdld3WHJWWTNvUzluU05DT2xRZnczaTRIcDh2UkhKQW0tOWJlaUcxNDdnYk1DSlpPNDRMT1VMd1d4NHVhVmVkYXNScjc0NFVVdUNILWd5Y1Z6eTdzYjBaY1dlUHlya3ctT2lKSHhKNVBqR29xQQ?oc=5",
+   "summary": "Recent Videos | Vayner3 President on Connecting Traditional Brands with Web3 | CoinDesk Videos CoinDesk",
+   "published": 1797536408,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797619862,
+   "id": "fa33d5538f7dbde6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8ece40514aa8d51": {
+   "title": "OKX Says Europe Trading Volume Jumped 22-Fold From Year Earlier on X-Perps Boost - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SRy1YX2hrdFdfaTAyRkJsT3Rfc0JaUHcyMkRFMVFHWTExUW1CLWZDbUFJR2drbnVuT3hBcEhpMkF2N0Q0QVN2aThjQnpiZEtuWUhPRQ?oc=5",
+   "summary": "OKX Says Europe Trading Volume Jumped 22-Fold From Year Earlier on X-Perps Boost bloomingbit",
+   "published": 1797593353,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797619862,
+   "id": "b8ece40514aa8d51",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6589e49cb9e5bbd": {
+   "title": "Nvidia CEO Jensen Huang Has Had 3 Congressional Hearings in December. Here's What Investors Should Know. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMXFTS3NtRGM3akowRzdiVzZNY1RaNDJMOHItNkJzWDhwQ0ZZSEVjNm5zSG1MdWU3VkJKekZ0bTFDRlpqekFsZFhEU2pIVTdac0lZMDljRWlWX3d1VDhxbWlnMTgtQldZWXRzV21mcnN0cUJTY1FobVl4TVgxeXl1VkhJNDVBbVAxXy0tVjVSU3hoQ1F5U0F3?oc=5",
+   "summary": "Nvidia CEO Jensen Huang Has Had 3 Congressional Hearings in December. Here's What Investors Should Know. Yahoo Finance",
+   "published": 1797618062,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797619862,
+   "id": "a6589e49cb9e5bbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
