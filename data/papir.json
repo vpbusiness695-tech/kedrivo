@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 91,
-   "coin": "LTC",
-   "direction": "long",
-   "entry": 42.47,
-   "sl": 42.47,
-   "sl_initial": 41.892961365820646,
-   "tp1": 43.33555795126903,
-   "tp2": 43.624077268358704,
-   "tp": 43.624077268358704,
-   "qty": 65.50020072959192,
-   "qty_open": 32.75010036479596,
-   "risk_usd": 41.66,
-   "notional": 2781.79,
-   "entry_ts": 1797647481,
-   "checked": 1797669018,
-   "reason": "„Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Trad“; sentiment LTC +0,47 (3 zpráv za 24 h); trend: cena 42,47 $ nad 50h průměrem 41,05 $; RSI 14: 70",
-   "quality": 73,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 28.35,
-   "unrealized": 56.38,
-   "last_price": 43.42,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Traders Union",
-   "fees": 2.100519,
-   "slippage": 0.840208,
-   "funding": 0.141415,
-   "funding_ts": 1797667200,
-   "trailing": false,
-   "atr": 0.3846924227862358,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +2.3 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 41.66,
-   "tp1_ts": 1797663065
-  },
-  {
    "id": 92,
    "coin": "XRP",
    "direction": "long",
@@ -73,15 +16,15 @@
    "risk_usd": 20.83,
    "notional": 1461.93,
    "entry_ts": 1797648668,
-   "checked": 1797669018,
+   "checked": 1797669658,
    "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,21 (17 zpráv za 24 h); trend: cena 0,7884 $ nad 50h průměrem 0,7655 $; RSI 14: 69",
    "quality": 80,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 23.58,
-   "last_price": 0.8017,
+   "unrealized": 18.39,
+   "last_price": 0.7989,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -129,15 +72,15 @@
    "risk_usd": 10.42,
    "notional": 878.81,
    "entry_ts": 1797649709,
-   "checked": 1797669018,
+   "checked": 1797669658,
    "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment BNB +0,72 (1 zpráv za 24 h); trend: cena 449,54 $ nad 50h průměrem 438,05 $; RSI 14: 68",
    "quality": 94,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.89,
-   "unrealized": 13.31,
-   "last_price": 457.1,
+   "unrealized": 12.62,
+   "last_price": 456.4,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -5690,6 +5633,69 @@
    "gross_pnl": 63.35,
    "pnl": 59.73,
    "r": 1.51
+  },
+  {
+   "id": 91,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 42.47,
+   "sl": 42.47,
+   "sl_initial": 41.892961365820646,
+   "tp1": 43.33555795126903,
+   "tp2": 43.624077268358704,
+   "tp": 43.624077268358704,
+   "qty": 65.50020072959192,
+   "qty_open": 0.0,
+   "risk_usd": 41.66,
+   "notional": 2781.79,
+   "entry_ts": 1797647481,
+   "checked": 1797669018,
+   "reason": "„Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Trad“; sentiment LTC +0,47 (3 zpráv za 24 h); trend: cena 42,47 $ nad 50h průměrem 41,05 $; RSI 14: 70",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 28.35,
+   "unrealized": 0.0,
+   "last_price": 43.42,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Traders Union",
+   "fees": 2.814865,
+   "slippage": 1.125947,
+   "funding": 0.141415,
+   "funding_ts": 1797667200,
+   "trailing": false,
+   "atr": 0.3846924227862358,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.3 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 41.66,
+   "tp1_ts": 1797663065,
+   "exit": 43.624077268358704,
+   "exit_ts": 1797669180,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 66.15,
+   "pnl": 62.07,
+   "r": 1.49
   }
  ],
  "equity": [
@@ -7355,14 +7361,14 @@
   ],
   [
    1797666068,
-   2176.48
+   2176.29
   ]
  ],
  "next_id": 94,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797669018,
-  2176.48
+  1797669658,
+  2176.29
  ]
 }
