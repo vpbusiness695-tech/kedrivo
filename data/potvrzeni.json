@@ -50,8 +50,10 @@
    "direction": "long",
    "since": 1797665482,
    "until": 1797672682,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-long": {
    "coin": "LTC",
@@ -81,8 +83,10 @@
    "direction": "long",
    "since": 1797663696,
    "until": 1797670896,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
