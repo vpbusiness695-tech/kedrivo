@@ -1,121 +1,6 @@
 {
- "next_id": 297,
+ "next_id": 299,
  "items": {
-  "90": {
-   "coin": "DOGE",
-   "direction": "short",
-   "quality": 62,
-   "components": {
-    "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 15.6,
-    "RSI": 5.1,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
-    "volatilita": 1.1
-   },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 16",
-   "entry": 0.04595316,
-   "sl": 0.047425959752665586,
-   "tp1": 0.04374396037100162,
-   "tp2": 0.04300756049466883,
-   "tp": 0.04300756049466883,
-   "sl_dist": 0.0014727997526655873,
-   "qty": 6274.196294688517,
-   "notional": 288.3191462012286,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
-   "rr": 2.0,
-   "size_factor": 0.5,
-   "reasons": [
-    "sentiment DOGE −0,27 (12 zpráv za 24 h)",
-    "trend: cena 0,0457 $ pod 50h průměrem 0,0505 $ (−9,35 %)",
-    "RSI 14: 34",
-    "ATR 14 h: 0,0011 $ (2,34 %)",
-    "riziko trhu: 🟡 Střední (48/100)"
-   ],
-   "reason_short": "„Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com“; sentiment DOGE −0,27 (12 zpráv za 24 h); trend: cena 0,0457 $ pod 50h průměrem 0,0505 $; RSI 14: 34",
-   "news": [
-    {
-     "title": "Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdWZGMW1CczEzb1lobEJXWGc0Qzh0aUhzdjR6dmw3SU1GaHgtU0hfdkxIRnM5cWtYWWctbkdIcHd0bVpfVGdVZEsyX2ttTmg4TG53QU9DeVhCQQ?oc=5",
-     "source": "Google News: chainlink",
-     "score": -0.73,
-     "count": 2
-    },
-    {
-     "title": "Dogecoin Drops 8.04% in One Hour as Daily Loss Reaches 16.70% - www.tokenpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aS2U0WlhXa1J5d1JCRmxSZE4teXJwNEtrWExMakpHV29nU1h3VmFsMHEweWc4MUhtMlVZN3ZaRUxYQTZreWJtVjVLY2ZXM3pZdE5UOHM4Q05JUQ?oc=5",
-     "source": "Google News: dogecoin",
-     "score": -0.782,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0474 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0507 $.",
-   "ts": 1796465456,
-   "valid_until": 1796474457,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 0.0506667092,
-   "rsi": 35.33099873018702,
-   "signal_type": "zpravy",
-   "atr": 0.0009818665017770581,
-   "base_risk_usd": 19.3015,
-   "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 0.5,
-   "sizing": {
-    "factor": 0.5,
-    "phase": "A",
-    "bucket": "60–69",
-    "n": 6,
-    "winrate": 50.0,
-    "winrate_low": 22.1,
-    "kelly": null,
-    "why": "zatím neověřeno – 6/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com",
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.6 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.25,
-    "notes": [],
-    "risk_after_pct": 0.5,
-    "risk_limit_pct": 4.0,
-    "notional_after": 264.63
-   },
-   "id": "90",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    1377
-   ],
-   "checked_ts": 1796467257,
-   "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>67</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 17\n\nVstup: <b>0,0460 $</b>\nStop-loss: <b>0,0474 $</b> (1,5 × ATR)\nCíl 1: <b>0,0437 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0430 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 6/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 6 274,19629 DOGE ≈ 288,32 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdWZGMW1CczEzb1lobEJXWGc0Qzh0aUhzdjR6dmw3SU1GaHgtU0hfdkxIRnM5cWtYWWctbkdIcHd0bVpfVGdVZEsyX2ttTmg4TG53QU9DeVhCQQ?oc=5\">Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com</a> (Google News: chainlink, −0,73, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHlqMzZhRFVPdC1LSkZTUElFT0JoalIwUERDeVpKRUwtWDdQTTA3UElmZS1fMWRnWGRJcEpmNmgxNDZKZVg4aS1nalFhT2EyNnpsdFNJY1lLbDQ4UEIwQW1VS21wb0FIS0R2VnQ5SnNQRGlxVFNwUThDeWJiTUFqNjZB?oc=5\">Will DOGE Recover in 2027? Dogecoin Price Forecast After Market Crash! - CoinGabbar</a> (Google News: dogecoin, −0,93)\n• sentiment DOGE −0,30 (12 zpráv za 24 h)\n• trend: cena 0,0460 $ pod 50h průměrem 0,0507 $ (−9,30 %)\n• RSI 14: 35\n• ATR 14 h: 0,0010 $ (2,14 %)\n• riziko trhu: 🟡 Střední (41/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0474 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0507 $.\n⏳ Platí do 13:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 20×, úspěšnost 50 %, průměr +0,25R\n🥈 Druhý nejlepší: BTC short se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "invalid_reason": "RSI 28 je přeprodané, skóre kvality 56 < 60",
-   "closed_ts": 1796467861,
-   "tracked": true,
-   "trade_id": 73
-  },
   "91": {
    "coin": "XRP",
    "direction": "short",
@@ -22074,7 +21959,7 @@
     "trend: cena 8,000 $ nad 50h průměrem 7,774 $ (+2,91 %)",
     "RSI 14: 61",
     "ATR 14 h: 0,0722 $ (0,90 %)",
-    "riziko trhu: 🟢 Nízké (24/100)"
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
    "reason_short": "„Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coin“; sentiment LINK +0,64 (6 zpráv za 24 h); trend: cena 8,000 $ nad 50h průměrem 7,774 $; RSI 14: 61",
    "news": [
@@ -22095,7 +21980,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,875 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,676 $.",
    "ts": 1797652890,
-   "valid_until": 1797681695,
+   "valid_until": 1797682275,
    "paper": true,
    "trend_ok": true,
    "sma50": 7.675646799999999,
@@ -22151,7 +22036,7 @@
    "messages": [
     4837
    ],
-   "checked_ts": 1797674495,
+   "checked_ts": 1797675075,
    "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>94</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>7,990 $</b>\nStop-loss: <b>7,875 $</b> (1,5 × ATR)\nCíl 1: <b>8,162 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>8,220 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 30/50 obchodů)</b>\nPozice: 306,23609 LINK ≈ 2 446,83 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGtEMTJvRGYzNUtHd0RYTGxlcWphM3FncTZQVm5tQk84NFVTMk1ucEFwajR5cTV1aG9mWTZUcVV3RjEwLWo4TzduWnM1NV9SamFRR1VLN3otYTk4UTlIRGJHbnBpQkVzR2ozanVTejhLSm5CZ1Nyby03cERQUlE2TmdlV0ozczFheHN0WmxYaHczZFJsblI0eF9EN0t5UHhpbGdJbEsyUlMyT052UFBZU2QyVm80RWprV0t30gHAAUFVX3lxTE42WWJ1cmpaMlNKUGZkVVNCaVVJM0VRNE1OREdDNFMyZXE4bFh2V2YzY1Z2ek9QX1J2REZ3bVV1M3VHV1lGaVJJSVBrVUV4cE5YaDV0SzRubVAwMEhSSW5zTF84eG1xeVBybmEtRFRBTnhycHFYcHR5Q2dWdUNsRFpTeWQtZjNQX2lZSTBTMzRGMHRJVGgydFRFTk10amxPLUtuR3lkYUVGOUVOazR1V0hhcmtEWXVsekdoM0lQYlZ3TQ?oc=5\">Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia</a> (Google News: chainlink, +0,98, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5\">Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance</a> (Google News: XRP, +0,96)\n• sentiment LINK +0,64 (9 zpráv za 24 h)\n• trend: cena 7,990 $ nad 50h průměrem 7,676 $ (+4,10 %)\n• RSI 14: 68\n• ATR 14 h: 0,0766 $ (0,96 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,875 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,676 $.\n⏳ Platí do 07:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: ETH long se skóre 82 – RSI 73 je překoupené\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "284": {
@@ -23068,11 +22953,11 @@
   "292": {
    "coin": "BTC",
    "direction": "long",
-   "quality": 73,
+   "quality": 74,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 10.0,
-    "RSI": 8.0,
+    "RSI": 9.1,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -23092,13 +22977,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,17 (110 zpráv za 24 h)",
-    "trend: cena 47 018 $ nad 50h průměrem 45 811 $ (+2,63 %)",
-    "RSI 14: 64",
+    "sentiment BTC −0,15 (112 zpráv za 24 h)",
+    "trend: cena 46 985 $ nad 50h průměrem 45 810 $ (+2,56 %)",
+    "RSI 14: 63",
     "ATR 14 h: 341,67 $ (0,73 %)",
-    "riziko trhu: 🟢 Nízké (24/100)"
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„Bitcoin (BTC/USDT) Surges 1.2% in One Minute on Binance - bloomingbit“; sentiment BTC −0,17 (110 zpráv za 24 h); trend: cena 47 018 $ nad 50h průměrem 45 811 $; RSI 14: 64",
+   "reason_short": "„Bitcoin (BTC/USDT) Surges 1.2% in One Minute on Binance - bloomingbit“; sentiment BTC −0,15 (112 zpráv za 24 h); trend: cena 46 985 $ nad 50h průměrem 45 810 $; RSI 14: 63",
    "news": [
     {
      "title": "Bitcoin (BTC/USDT) Surges 1.2% in One Minute on Binance - bloomingbit",
@@ -23117,7 +23002,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 46 584 $ nebo se hodinová svíčka uzavře pod 50h průměrem 45 673 $.",
    "ts": 1797669658,
-   "valid_until": 1797681695,
+   "valid_until": 1797682275,
    "paper": true,
    "trend_ok": true,
    "sma50": 45672.982,
@@ -23165,7 +23050,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3140.36
+    "notional_after": 3138.4
    },
    "id": "292",
    "status": "novy",
@@ -23173,22 +23058,22 @@
    "messages": [
     4892
    ],
-   "checked_ts": 1797674495,
+   "checked_ts": 1797675075,
    "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>66</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>47 124 $</b>\nStop-loss: <b>46 584 $</b> (1,5 × ATR)\nCíl 1: <b>47 934 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 204 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 15/50 obchodů)</b>\nPozice: 0,03188 BTC ≈ 1 502,43 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlMjZRMnJteHNkZEdxTXJ5UlVnTGdvYm1HYWtrWmRsenZidTRZR05OWVAtcm1Leld1Q3RQcXp6WDZ1dXhpV1ZXQk95ZVdMX3FPSFBmSA?oc=5\">Bitcoin (BTC/USDT) Surges 1.2% in One Minute on Binance - bloomingbit</a> (Google News: bitcoin, +0,73, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBiS1Jxa2hUQzdUdGhEbFU2ZkpHNkQ4VDF6SkNXTk13RjQ1Q24xbjhKSGFuM3Z0NVViLVVGeDJvWERfTk0yYktnRHhTRFIydlNhakRVR0RYZzN0UjlmTWFLeDdqWE9PSk02YkVGaHFwU2tXSGJYNEE?oc=5\">Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News</a> (Google News: bitcoin, +0,93)\n• sentiment BTC −0,18 (112 zpráv za 24 h)\n• trend: cena 47 124 $ nad 50h průměrem 45 673 $ (+3,18 %)\n• RSI 14: 70\n• ATR 14 h: 359,87 $ (0,76 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 46 584 $ nebo se hodinová svíčka uzavře pod 50h průměrem 45 673 $.\n⏳ Platí do 11:40 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 31×, úspěšnost 42 %, průměr −0,13R\n🥈 Druhý nejlepší: LINK long se skóre 97\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "293": {
    "coin": "ETH",
    "direction": "long",
-   "quality": 85,
+   "quality": 86,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 21.9,
+    "síla sentimentu": 23.1,
     "RSI": 8.3,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 22",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 23",
    "entry": 1567.44,
    "sl": 1547.1217740091083,
    "tp1": 1597.9173389863377,
@@ -23203,13 +23088,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment ETH +0,20 (50 zpráv za 24 h)",
+    "sentiment ETH +0,23 (52 zpráv za 24 h)",
     "trend: cena 1 566 $ nad 50h průměrem 1 508 $ (+3,86 %)",
     "RSI 14: 64",
     "ATR 14 h: 13,21 $ (0,84 %)",
-    "riziko trhu: 🟢 Nízké (24/100)"
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„Crypto ETF News: Bitcoin and Ether Funds Split as Market Prices Rally - CoinGabbar“; sentiment ETH +0,20 (50 zpráv za 24 h); trend: cena 1 566 $ nad 50h průměrem 1 508 $; RSI 14: 64",
+   "reason_short": "„Crypto ETF News: Bitcoin and Ether Funds Split as Market Prices Rally - CoinGabbar“; sentiment ETH +0,23 (52 zpráv za 24 h); trend: cena 1 566 $ nad 50h průměrem 1 508 $; RSI 14: 64",
    "news": [
     {
      "title": "Crypto ETF News: Bitcoin and Ether Funds Split as Market Prices Rally - CoinGabbar",
@@ -23228,7 +23113,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 547 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 503 $.",
    "ts": 1797670889,
-   "valid_until": 1797681695,
+   "valid_until": 1797682275,
    "paper": true,
    "trend_ok": true,
    "sma50": 1502.9404000000002,
@@ -23276,7 +23161,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2749.54
+    "notional_after": 2749.48
    },
    "id": "293",
    "status": "novy",
@@ -23284,7 +23169,7 @@
    "messages": [
     4897
    ],
-   "checked_ts": 1797674495,
+   "checked_ts": 1797675075,
    "text": "🎯 <b>Nový návrh: ETH LONG 📈</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 20\n\nVstup: <b>1 567 $</b>\nStop-loss: <b>1 547 $</b> (1,5 × ATR)\nCíl 1: <b>1 598 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 608 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 30/50 obchodů)</b>\nPozice: 1,71581 ETH ≈ 2 689,43 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmVsaGtFWmg5MnFQY21JMTB2LWExYVpwcm05OVB5YmVIdkJlY09yd2lLcnU4cm15Qk1Rd0lMdDRvd1FWRFpKckt2VEREVTJiMW9fekc5djNKTzVaa3ZqaXBJaGtzUlk4aVptWllrTTNxU0hKdTJNdW5TNUEwZG5yU2xIWGxkaHVidVY4?oc=5\">Crypto ETF News: Bitcoin and Ether Funds Split as Market Prices Rally - CoinGabbar</a> (Google News: dogecoin, +0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNVFlhYW0wWkdQY1BJR21OWmZMenF2eVpaeF92UHZLRlkyeVhmV0lJTE4yWFBsYXIzZ3dta0RneG9vdkJ0TTlqdUVseWExbXprMThZU1hvVzdSQmdxY0xfZXdpV3BDMjFYQThBclVzbVIyVC1BdG02dm5rVjRjV051UlZ4SFpzdDhESUVCdWUwbnNNOXY3bTlTM1pGWQ?oc=5\">Ethereum Climbs 10.10% In Bullish Trade By Investing.com - Investing.com UK</a> (Google News: ethereum, +0,89, 3× zdroje)\n• sentiment ETH +0,17 (49 zpráv za 24 h)\n• trend: cena 1 567 $ nad 50h průměrem 1 503 $ (+4,29 %)\n• RSI 14: 65\n• ATR 14 h: 13,55 $ (0,86 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 1 547 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 503 $.\n⏳ Platí do 12:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 31×, úspěšnost 42 %, průměr −0,13R\n🥈 Druhý nejlepší: LINK long se skóre 100\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "294": {
@@ -23402,11 +23287,11 @@
   "295": {
    "coin": "XRP",
    "direction": "long",
-   "quality": 78,
+   "quality": 77,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 18.0,
-    "RSI": 4.5,
+    "síla sentimentu": 18.4,
+    "RSI": 3.8,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -23426,13 +23311,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment XRP +0,31 (18 zpráv za 24 h)",
-    "trend: cena 0,7958 $ nad 50h průměrem 0,7742 $ (+2,79 %)",
-    "RSI 14: 67",
-    "ATR 14 h: 0,0057 $ (0,72 %)",
-    "riziko trhu: 🟢 Nízké (24/100)"
+    "sentiment XRP +0,32 (17 zpráv za 24 h)",
+    "trend: cena 0,7967 $ nad 50h průměrem 0,7750 $ (+2,80 %)",
+    "RSI 14: 68",
+    "ATR 14 h: 0,0058 $ (0,72 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,31 (18 zpráv za 24 h); trend: cena 0,7958 $ nad 50h průměrem 0,7742 $; RSI 14: 67",
+   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,32 (17 zpráv za 24 h); trend: cena 0,7967 $ nad 50h průměrem 0,7750 $; RSI 14: 68",
    "news": [
     {
      "title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
@@ -23451,7 +23336,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7871 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7734 $.",
    "ts": 1797672072,
-   "valid_until": 1797681695,
+   "valid_until": 1797682275,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.77341624,
@@ -23499,7 +23384,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3166.92
+    "notional_after": 3149.21
    },
    "id": "295",
    "status": "novy",
@@ -23507,7 +23392,7 @@
    "messages": [
     4902
    ],
-   "checked_ts": 1797674495,
+   "checked_ts": 1797675075,
    "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 20\n\nVstup: <b>0,7958 $</b>\nStop-loss: <b>0,7871 $</b> (1,5 × ATR)\nCíl 1: <b>0,8089 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8133 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 46/50 obchodů)</b>\nPozice: 3 921,38399 XRP ≈ 3 120,76 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5\">BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia</a> (Google News: ethereum, +0,72, 4× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5\">Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance</a> (Google News: XRP, +0,96)\n• sentiment XRP +0,34 (18 zpráv za 24 h)\n• trend: cena 0,7958 $ nad 50h průměrem 0,7734 $ (+2,90 %)\n• RSI 14: 67\n• ATR 14 h: 0,0058 $ (0,73 %)\n• riziko trhu: 🟢 Nízké (28/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7871 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7734 $.\n⏳ Platí do 12:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 31×, úspěšnost 42 %, průměr −0,13R\n🥈 Druhý nejlepší: LINK long se skóre 100\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "296": {
@@ -23621,6 +23506,225 @@
    "closed_ts": 1797672677,
    "tracked": true,
    "trade_id": 284
+  },
+  "297": {
+   "coin": "DOGE",
+   "direction": "long",
+   "quality": 86,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 28.0,
+    "RSI": 3.3,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
+   "entry": 0.04994806,
+   "sl": 0.04933148385773947,
+   "tp1": 0.0508729242133908,
+   "tp2": 0.05118121228452106,
+   "tp": 0.05118121228452106,
+   "sl_dist": 0.0006165761422605292,
+   "qty": 56266.70372993489,
+   "notional": 2810.4126939050116,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment DOGE +0,62 (4 zpráv za 24 h)",
+    "trend: cena 0,0499 $ nad 50h průměrem 0,0479 $ (+4,36 %)",
+    "RSI 14: 68",
+    "ATR 14 h: 0,0004 $ (0,82 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„What's behind Dogecoin's latest 9.3% price surge? - Traders Union“; sentiment DOGE +0,62 (4 zpráv za 24 h); trend: cena 0,0499 $ nad 50h průměrem 0,0479 $; RSI 14: 68",
+   "news": [
+    {
+     "title": "What's behind Dogecoin's latest 9.3% price surge? - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTll2NDBQblduY3I3UThRWHQ4Z2F3QVJsVHNSUXNtV2JjMDI4V2NSRExkXzJNaWhYdjItUjlwUTdUMmpMLTY2NFJTN25BQnhhcG1JVGNMUkpBd0tSdTZJLWJIY1RfUl9PVXVUU2lEbDJzUlVlbWF6ZWhQcGZBVUw3eVJsOVoyNDBkbmdJdVBvUk56VUxkUER1WTd6YnRfSGl1UkNhaGNqZFY?oc=5",
+     "source": "Google News: dogecoin",
+     "score": 0.834,
+     "count": 1
+    },
+    {
+     "title": "Dogecoin Tests $0.04990 Breakout Level as Daily Signals Stay Mixed - www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wYXJ4WDVmRFJ6c2M1ZjIwcHBGYTU0OWljLTlVMm1KUVVaOEprNzRTWFc2bjYxTGxaWTVaUEJjSzNVV2JxWURlZkozUU9FeVZQTW9fNGJBZldDZw?oc=5",
+     "source": "Google News: dogecoin",
+     "score": 0.716,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,0493 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,0479 $.",
+   "ts": 1797675075,
+   "valid_until": 1797682275,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.047860159199999995,
+   "rsi": 68.09190624874347,
+   "signal_type": "zpravy",
+   "atr": 0.00041105076150701943,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 30,
+    "winrate": 50.0,
+    "winrate_low": 35.6,
+    "kelly": null,
+    "why": "zatím neověřeno – 30/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: dogecoin",
+   "news_title": "What's behind Dogecoin's latest 9.3% price surge? - Traders Union",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2810.41
+   },
+   "id": "297",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    4912
+   ],
+   "checked_ts": 1797675075,
+   "text": "🎯 <b>Nový návrh: DOGE LONG 📈</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 28\n\nVstup: <b>0,0499 $</b>\nStop-loss: <b>0,0493 $</b> (1,5 × ATR)\nCíl 1: <b>0,0509 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0512 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 30/50 obchodů)</b>\nPozice: 56 266,70373 DOGE ≈ 2 810,41 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTll2NDBQblduY3I3UThRWHQ4Z2F3QVJsVHNSUXNtV2JjMDI4V2NSRExkXzJNaWhYdjItUjlwUTdUMmpMLTY2NFJTN25BQnhhcG1JVGNMUkpBd0tSdTZJLWJIY1RfUl9PVXVUU2lEbDJzUlVlbWF6ZWhQcGZBVUw3eVJsOVoyNDBkbmdJdVBvUk56VUxkUER1WTd6YnRfSGl1UkNhaGNqZFY?oc=5\">What's behind Dogecoin's latest 9.3% price surge? - Traders Union</a> (Google News: dogecoin, +0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wYXJ4WDVmRFJ6c2M1ZjIwcHBGYTU0OWljLTlVMm1KUVVaOEprNzRTWFc2bjYxTGxaWTVaUEJjSzNVV2JxWURlZkozUU9FeVZQTW9fNGJBZldDZw?oc=5\">Dogecoin Tests $0.04990 Breakout Level as Daily Signals Stay Mixed - www.tokenpost.com</a> (Google News: dogecoin, +0,72)\n• sentiment DOGE +0,62 (4 zpráv za 24 h)\n• trend: cena 0,0499 $ nad 50h průměrem 0,0479 $ (+4,36 %)\n• RSI 14: 68\n• ATR 14 h: 0,0004 $ (0,82 %)\n• riziko trhu: 🟢 Nízké (26/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,0493 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,0479 $.\n⏳ Platí do 13:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 31×, úspěšnost 42 %, průměr −0,13R\n🥈 Druhý nejlepší: LINK long se skóre 100\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "298": {
+   "coin": "ADA",
+   "direction": "long",
+   "quality": 79,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 21.6,
+    "RSI": 2.2,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 22",
+   "entry": 0.135567,
+   "sl": 0.13406458554837256,
+   "tp1": 0.13782062167744114,
+   "tp2": 0.13857182890325487,
+   "tp": 0.13857182890325487,
+   "sl_dist": 0.0015024144516274306,
+   "qty": 22826.390458789057,
+   "notional": 3094.505275326656,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ADA +0,37 (5 zpráv za 24 h)",
+    "trend: cena 0,1356 $ nad 50h průměrem 0,1308 $ (+3,62 %)",
+    "RSI 14: 69",
+    "ATR 14 h: 0,0010 $ (0,74 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
+   ],
+   "reason_short": "„Ethereum needs an hourly close above $1,440.32 to confirm rebound - Cryptonews.net“; sentiment ADA +0,37 (5 zpráv za 24 h); trend: cena 0,1356 $ nad 50h průměrem 0,1308 $; RSI 14: 69",
+   "news": [
+    {
+     "title": "Ethereum needs an hourly close above $1,440.32 to confirm rebound - Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXVVVqSkJ5eTZpS3hWVmw5SktEeGlPQWo3SzRSM1ZJa3R5c0E5dnJwaUgzUzIzQUhMT0FzYXJPTWVBZ0FHTFM4NlV0NW5GUWF1VVQ3bHVGU3ctZw?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.635,
+     "count": 2
+    },
+    {
+     "title": "ADA advances as buyer support and technical strength boost bullish momentum - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMWExQ1BFSlE2ZWpGTlJScDgzRzFYajdyX1dYbEljSVNPQ2tzemFndE9hZjQ3eXRyWDAzOHAzaThCTWhXdGVzeDdITS1VQ0xPM3pPdGxsb1BPRkRUZzhnb3FnNVJBSm9PY1pnaWhIN0tmdmRDR2c3NHFCUnE1c0lsMlVKcFdFY3NCRlhjS1hJUWpsTnVUYnNlQ2pfMmdjU0g5VEE?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.716,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1341 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1308 $.",
+   "ts": 1797675075,
+   "valid_until": 1797682275,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.13082812,
+   "rsi": 69.13369916566717,
+   "signal_type": "zpravy",
+   "atr": 0.001001609634418287,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 46,
+    "winrate": 39.1,
+    "winrate_low": 28.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 46/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum needs an hourly close above $1,440.32 to confirm rebound - Cryptonews.net",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3094.51
+   },
+   "id": "298",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797675075
   }
  }
 }
