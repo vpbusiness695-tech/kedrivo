@@ -1,24 +1,5 @@
 {
  "articles": {
-  "ec93cb6d9768108a": {
-   "title": "Gold rebounds from two-week low as investors assess Fed rate outlook - Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON3lObjh0Q19Gd2JGc1RISlpHNmlEVm5Nd2pkbXl1bkh3S0o1SnpQVVhmNlRDUlJGd3hhakJqWTlkNlk2TTFILWJ3YWYyeEZqRFAwVEpmamRwOEdUZnY1Mm5STHdrWENTV083UkQ4WnpkLUw0dThYS2YtbndEUHJoYTM0aXlrbFozbkhMcGRubmkwd2Nsd29OWDczeTJwYngzUjU3aU5GWlJWa3BFVVRmck9MSWdNazVl0gG-AUFVX3lxTE9PN01NYktmSDc2RURYdHVmQVBtSkJrN2QwREdSSm1BUHBDRlZnSzVBNmdXWFl2RGRPdk9JcW4yZFJUMVZtMVdwdi1DdFlvSTAyTjZYdGc3bDdQcTVjVFdwT294Qy1acmJTRVRTSEFYT0g4N09pZHI4Z2duRDFWMWx0Ni1Pdzd6NjhVU2tRSnFlUkp4bG9fTHBqTExGTmlOZWlYZDNkRWlwcFpvbGVYLW5ZSS1RckplcnFvTThYelE?oc=5",
-   "summary": "Gold rebounds from two-week low as investors assess Fed rate outlook Firstpost",
-   "published": 1797490903,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797491456,
-   "id": "ec93cb6d9768108a",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "a4f9e22bb4ff6771": {
    "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
    "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
@@ -40,29 +21,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e664a2cad07c567b": {
-   "title": "Ethereum Institutional Signs First South Korea Partnership Ahead of Next Year's Token Securities Launch, Backing Financial Sector - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wWDZRbDg5SFFFZGdYSWx4akpydTM1cnpSV1A4bF81Y3g3MFlvX1RmWDlac3ExTEMtVGtaWVRoRFR5LXJUMU5DbERzT2NWWXdnMThxTlVDRFlqS0Q2UHJqRVdHTHpiMjQ0ZlBoMjVCT0MwZ1g0Umc?oc=5",
-   "summary": "Ethereum Institutional Signs First South Korea Partnership Ahead of Next Year's Token Securities Launch, Backing Financial Sector BigGo Finance",
-   "published": 1797491100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797492066,
-   "id": "e664a2cad07c567b",
-   "score": 0.874,
-   "words": [
-    "institutional",
-    "launch",
-    "partnership"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7b73f62942d3d21d": {
    "title": "Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy' - The Block",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHRkSElwZXBNUkRpcmZ6eHVSdkc4OUstcTNyOFF3OXMxd2VUVE1BVE1xcy0zQWh6MGFFT1A5czNIQ2ZwbFM3R2NxUW1hM3Rhc2E3aWZseXF2Q3YyWERJd3VHMGZGamxLM2RYcDg3SC0xdGR1Sjc3Um1HeExETW05N3Y2TXNBUVEzczNmMm1LcFVNZHhEVWY2bld3MjdZWV9XUng5cUZpZFY3SnRoNG5HUDRIWQ?oc=5",
@@ -82,44 +40,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "146904ec231efaff": {
-   "title": "Dogecoin (DOGE) Price Prediction: $0.05 tests resistance as futures OI slips and post-quantum work adds a longer-term backdrop - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVk1mci1HUy1mSkZXSzRaY3BHQ1RKTDhNM2dGSGpGNnk3WUJCbGZhdGtzOGhkNmV2Tnh1QzZMUTVIbWZIakl1YmM4c052VGl5dEV3X2QxeTZ0YUw3RTRxdFcwUzB1R2NFRjhfUURJSVhDNkV1a001RldhMVAyS2ZONHZQdHVHaWsxMnhEU25pQVp1UXdxbVZONS1B?oc=5",
-   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 tests resistance as futures OI slips and post-quantum work adds a longer-term backdrop blockchain.news",
-   "published": 1797491280,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797492066,
-   "id": "146904ec231efaff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4ec78dd2e4432e26": {
-   "title": "Zcash Quantum Upgrade Goes Live: What NU8 Changes for ZEC Holders - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wQWVJRnkwZmdpWTZPN2V5SkZLcUFkNldzWVc1UTNGck9SY1N6M1ZackR6dUhCbTRuR21ZQmF5b1pEdVZvRi04S2J1bE9EbDhFeTJ5Z1JnSWpyMkI3aV9uWlVDakd0WXJMQ09HdHNVNkRxeWc?oc=5",
-   "summary": "Zcash Quantum Upgrade Goes Live: What NU8 Changes for ZEC Holders CoinGabbar",
-   "published": 1797491100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797492066,
-   "id": "4ec78dd2e4432e26",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f2fec9f9e9476204": {
    "title": "Naira Weakens to N1,399/$1 at NFEM, N1,515/$1 at Parallel Market | - Business Post Nigeria",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGZYa2NpUUlvVWI1MXBwUjdwTGRGOEUzTk10ZmFJVkFQa3g1dDFSRzFTRWlyczhiUzdWUDJRQlZQNENQX1JhNkplZDhPVjBQckFkYjhqeVJhbjNKVlgweDRVT2prODBERlo5b2JoaEhiWTkySTdHcUFQUXRGVDNwQ3dQYklFOFF3dFZCc3NoWlhwNGpDcmhr?oc=5",
@@ -137,25 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c195161c0daa37c2": {
-   "title": "Cardano (ADA) Price Prediction: $0.12 holds as Binance derivatives lean long but volume stays thin - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWdLcExzUkY4VE1meno5eWNZTzdydTZGTFJHT0hNMFVkZkR6SEZiQXB4b0JEeG1VNnNYcVBaazgzdTRPYnRwUnZLaWJqM1ptVUFIajFta1U3aXhOd3hWVjFKS3dvRDBWNy04RDVSV2QtZlFJX1JmY0hBbUMwNjdTQ1d4Y0FnRjBEQ20ySVZmaXBjUkhJZDhlMk1xMEw?oc=5",
-   "summary": "Cardano (ADA) Price Prediction: $0.12 holds as Binance derivatives lean long but volume stays thin blockchain.news",
-   "published": 1797491400,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797492066,
-   "id": "c195161c0daa37c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3058307e74d997bc": {
    "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
    "link": "https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc",
@@ -168,25 +69,6 @@
    "score": -0.604,
    "words": [
     "frozen"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1d201f5d85b88f14": {
-   "title": "Valour DVIO AMC Launches With Exposure to 50 Digital Assets - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oNXcwM2JGY0tjZU5PU2FramlySVNULUM2ZmRXVXBQc2VDWUExTjVfbDloOU54ckpBcmtEZGp0TktIS0hRQVIyWGRleFJkZXlMdjFPbVZhYzY0WjNuTFZ1SU0zQkp6dllXNUJMVTNrU09BQV9jZk1lUWln?oc=5",
-   "summary": "Valour DVIO AMC Launches With Exposure to 50 Digital Assets CoinGabbar",
-   "published": 1797491160,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797492470,
-   "id": "1d201f5d85b88f14",
-   "score": 0.358,
-   "words": [
-    "launches"
    ],
    "coins": [],
    "macro": false,
@@ -1008,25 +890,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2ce7698c2f73367a": {
-   "title": "Ethereum Researcher Justin Drake Calls on Tornado Cash Users to Withdraw Within Days - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZzBFaVRSdVVIU1Z2UDFnX296OUIwZlg4dWRGRWtzZW1FSDBDdk1sdjRmWjJlYVAzeS1YczZiNjJUdFZ5anphTDdrQVRCMlptOHl2el9iSlVocnBOR3o2TUVUdEl2TFhXaGhkdnVzZnc2VWQxckE?oc=5",
-   "summary": "Ethereum Researcher Justin Drake Calls on Tornado Cash Users to Withdraw Within Days BigGo Finance",
-   "published": 1797491100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797497460,
-   "id": "2ce7698c2f73367a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1e6da9eaa5bd26ac": {
    "title": "Ripple & Stellar Slip as Derivatives Flows Diverge - TradingPedia",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXdFb1ZBbzNyMGZMYUd0Snh4MUR6ckQxc3h5STV1cEx5eGRzVFpJcEc1YmRRcWxEUTNIR25hMmI5QU5iRTJjdHdGeFhyS1lTQm1OaHBEQThKUEdZZmFObWNkOWp2VmJnNFo5MUNjMGYySlMyN2JJeXROQzhaY18zdzh3TTJEMjM0YnJDcm91dmRYN2s?oc=5",
@@ -1519,25 +1382,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8b45497573c1445": {
-   "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOb0o3YzB5NGFhTFd4VHBINWdzZzVyZWVhS0JXa2paVDZKaklqN05JbXBESF9jNk5mdWsxVU9xbnBDMXFmaW8xYlNEd0JIR3NWMGtSczJTMlI0bGJ4TjYzNk1od0xKbllzWjZkOFRDcEFIdkZ1dTRYZzFpaUMyU3FLTTlNV3ZQRDlqaUJwLW5oc1FabnlzR29DREFDcVk3YWFnYURJS1M3XzNFaGhMbU43R3lHZGpMNFZIa1JNZDFIclhGZGNOalBPZVk4OTJvUm04NnVhUHlKMWtvRG1KanJ5cWt5WFdCRE5ob0tRU2h6YXpQSFI5aV9iX3JYUHlLcWhPa0l4clNRWXFpVGZvNkxNOUdiajYzZm9JaVphbzA0MllJMUgyR25sQ01mcVREcW1SVEpZYQ?oc=5",
-   "summary": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. The Globe and Mail",
-   "published": 1797491105,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797498661,
-   "id": "b8b45497573c1445",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -6910,23 +6754,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "797bffcef07df4ca": {
-   "title": "Charles Schwab: Take Advantage Of The New Interest Rate Environment With This Stock - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0tib3UzMV9rbFRMS1FOS3NvSXJhdVZKOUFLa2VaZndhSUE4akdaRmV3ZzRkUTVnRm5jMlhWTk9oZjdkZWZjQjZxSEc0MHVtV1AzOHhTUUx6N3BCTVNaY2Uwa01mYk9GRks4ZTZsbVhrTzQ0Q2dJYnpfZlRPMVl6QVEyT0FKZlU2UFFLTC1RTzBPOGxwWnZrblVubGZZNEprTTBDVWFuU2tXNEhsMl9iYmRyUkxKYlJHTjZ2by1YV2E?oc=5",
-   "summary": "Charles Schwab: Take Advantage Of The New Interest Rate Environment With This Stock Seeking Alpha",
-   "published": 1797490968,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797514276,
-   "id": "797bffcef07df4ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "86aa6260a40d634b": {
@@ -35228,7 +35055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "8b23f81e01c96655": {
    "title": "1 COFF to BNB - Coughing Cat to Binance Coin Live Exchange Rate - Bleap",
@@ -36626,7 +36453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "5aac1b3143f9244e": {
    "title": "1 CAPINU to XRP - Capinu to Ripple Live Exchange Rate - Bleap",
@@ -37727,7 +37554,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "b255f6fc4be88dcd": {
    "title": "1 PIZZA to BNB - BTC•PIZZA to Binance Coin Live Exchange Rate - Bleap",
@@ -38121,7 +37948,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "1f38bcb70005f547": {
    "title": "1 INTISMERAN to BNB - The Cancer Vaccine to Binance Coin Live Exchange Rate - Bleap",
@@ -41688,7 +41515,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "3934521c192fb3d8": {
    "title": "0.5 XRP to USDT - Ripple to Tether Live Exchange Rate - Bleap",
@@ -42908,7 +42735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "d3115267fd7fe082": {
    "title": "50 XRP to BTT - Ripple to BitTorrent Live Exchange Rate - Bleap",
@@ -44494,7 +44321,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "6e56657f021c1b93": {
    "title": "Bitget VARA Licence Gives the Exchange a Regulated Base in Dubai - CoinGabbar",
@@ -45993,7 +45820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "397f5527c4108b7b": {
    "title": "Litecoin ties up with Toto Finance on tokenised copper - CFOtech Australia",
@@ -47456,7 +47283,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "4c08b2923210e134": {
    "title": "1 CRTS to BNB - Cratos BEP20 to Binance Coin Live Exchange Rate - Bleap",
@@ -48405,7 +48232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "deb78e2b2d36a8c1": {
    "title": "100 XRP to USDT - Ripple to Tether Live Exchange Rate - Bleap",
@@ -48863,7 +48690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "497bfd81ce654a1e": {
    "title": "1 BNB to X - Binance Coin to X COIN Live Exchange Rate - Bleap",
@@ -50796,7 +50623,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "e0d264caa400db7c": {
    "title": "1 BITCOIN to XRP - HarryPotterObamaSonic10Inu (ETH) to Ripple Live Exchange Rate - Bleap",
@@ -50948,7 +50775,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "0e276962859d324e": {
    "title": "1 XRP to CPOOL - Ripple to Clearpool Live Exchange Rate - Bleap",
@@ -51397,7 +51224,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "b83ce4f320f5d45a": {
    "title": "Is SpaceX a Good Stock to Buy? TD Cowen Shares Its Updated 2027 SPCX Target - Coinpedia",
@@ -51694,7 +51521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "e797c5f6b5bd4567": {
    "title": "Sui Price Prediction: $0.57 holds near the pivot as futures positioning stays net long but spot volume remains thin - Blockchain News",
@@ -51711,7 +51538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "326bd19a2b52b955": {
    "title": "EU gives Poland and Romania two months to finish MiCA rules or face court - Coinspeaker",
@@ -52164,7 +51991,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "284c34bd6b00547f": {
    "title": "Dogecoin price on Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
@@ -52183,7 +52010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "f34e4529b8be8c98": {
    "title": "MEDIATEK Seasonality - CoinGlass",
@@ -53435,7 +53262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c95cbf15df9a4440": {
    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -54539,7 +54366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "de5b11bdc50b5e4e": {
    "title": "'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - Cryptonews.net",
@@ -54579,7 +54406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "0e0309f7edec1a4f": {
    "title": "1 WXT to XRP - Wirex Token to Ripple Live Exchange Rate - Bleap",
@@ -55110,7 +54937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "951634ddde851069": {
    "title": "Can Artificial Intelligence Cause Inflation? - Kriptofoni",
@@ -57538,7 +57365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "76fe5c342aa7c90b": {
    "title": "Top 2 Cryptocurrencies Under $1 To Buy Right Now - Coinpedia",
@@ -58182,7 +58009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "91c82fac87416ce5": {
    "title": "100 SOL to HYPE - Solana to Hyperliquid Live Exchange Rate - Bleap",
@@ -59475,7 +59302,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e8674c9520de720a": {
    "title": "Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today - Yahoo Finance",
@@ -59892,7 +59719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "7ffe2cb03967e0e0": {
    "title": "What Would Dogecoin and Shiba Inu Be Worth if They Returned to Their 2025 Highs? - Webull",
@@ -60111,7 +59938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "06e1decd578becbf": {
    "title": "1 BTC to ETH - Big Titty Christmas to Ethereum Live Exchange Rate - Bleap",
@@ -60623,7 +60450,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bf3eb945102208fc": {
    "title": "1 XRP to EDGE - Ripple to EdgePAD Live Exchange Rate - Bleap",
@@ -60968,7 +60795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "ff80a80373840432": {
    "title": "If Your Meme Coins Are Worth $1 Million, Could You Actually Sell Them for $1 Million? - 24/7 Wall St.",
@@ -61173,7 +61000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "618c344476573716": {
    "title": "Ethereum Drops 20 Proposals from Hegotá: How Will Quantum-Resistant Accounts Work? - Koin Bülteni",
@@ -62847,7 +62674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b5c054ca0730aaf3": {
    "title": "XRP price at Dec 18, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -62866,7 +62693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 24
   },
   "e32b8e292b531386": {
    "title": "1 JOHNNY to XRP - Johnny Solana to Ripple Live Exchange Rate - Bleap",
@@ -63217,6 +63044,180 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "9fea0df45a3a286f": {
+   "title": "1 MLT to XRP - Media Licensing Token to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ib3pTMms1SGIwdzk3OUw2YTF0R1EzeTkzVXpRUzNoOWZoVjI4c2dQXzJObF8tOHMtcDVZVGFkLUdBT2xLLUFBRmhIWUV5MWdta3F4S0tMODYzdw?oc=5",
+   "summary": "1 MLT to XRP - Media Licensing Token to Ripple Live Exchange Rate Bleap",
+   "published": 1797644555,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797664226,
+   "id": "9fea0df45a3a286f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "880ebda654eea68b": {
+   "title": "1 LEMB to XRP - Lemb the Glow to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NbjJHa1NkOEw0dFBDR1o0dk5IT3BGTGpfT29seFVOelVFT3FhU09QdUtnb0VWeU4waHYxSmZ3M0FJY1hqNC0zeXVqWUNXSXpWenNKNnNxbGI5aUk?oc=5",
+   "summary": "1 LEMB to XRP - Lemb the Glow to Ripple Live Exchange Rate Bleap",
+   "published": 1797659671,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797664226,
+   "id": "880ebda654eea68b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ae86aefdd001cf16": {
+   "title": "1 WILDER to XRP - Even Wilder to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yenhHNGpWbVFPdFBVU2FvNFhxRENfMXQzaFFBay15alhKbXRwS0hybDU1VV9acUZaXzNZUTZHSkVOSDhJeDRkTlozUUVDM25US2JEVEVyNmlwa0xMN3c?oc=5",
+   "summary": "1 WILDER to XRP - Even Wilder to Ripple Live Exchange Rate Bleap",
+   "published": 1797648731,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797664226,
+   "id": "ae86aefdd001cf16",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "51df5bc2adb83f6d": {
+   "title": "Dogecoin remained below $0.04990 resistance, wi... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWx2dGNuQXY4aUhVLVpkNDZySDQ1SmJsRXM5dXRWYW5OTmlUazYyNzJ3YWZseno4ODh5eUhqU1h5VnRrWmdPVk5TYzMyRkVZZGRpRkVZaER3Y1o5NGF1NnpSX1JVR1I0cWI1dlJpMlZXM0oyVlBFaXNndnUzWVZFRWNUc18zZWdhVnJvTGFfT21SSEltZkVuOA?oc=5",
+   "summary": "Dogecoin remained below $0.04990 resistance, wi... Pluang",
+   "published": 1797663175,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797664226,
+   "id": "51df5bc2adb83f6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9463f6e800688ed5": {
+   "title": "Binance Hack Headhunters: North Korea Paid Real Recruiters - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2lNeENfZHpGbm5Ec0htbEJtdHQ0SHo1WVZ2T3B1UmVHTmFVUmFZcWhkU0xxUW5YMUFOa1NmVDNON1Z0aHlJbnl0cHBjVVRwTnV1eDFsQWc3dGJLNWdORFJQbm1BcS1BQ1E3Q0VORTliTlVHZEk2TnRJTkxzZC1URw?oc=5",
+   "summary": "Binance Hack Headhunters: North Korea Paid Real Recruiters CoinGabbar",
+   "published": 1797663000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797664226,
+   "id": "9463f6e800688ed5",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1080956fa1be65e3": {
+   "title": "Cardano’s hourly bullish setup remains unconfir... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEZqN0lIOFE4TllPbS1oZmh0cnIxOHNPQlpwbG9ISzFaZzdQTkFpMjRRenlLMWl5bHZxR3hwT3FGQkFKWVB4LTc1dHlRcUVqaXlLUTZhekUzb0w5M1ZQRWxYN0VWZTdvdDFzTVJxdXJoNUNyN0Zpc01jMWk3M1VpSTBTS1U4M3RWS0pUbks0Y1M3dw?oc=5",
+   "summary": "Cardano’s hourly bullish setup remains unconfir... Pluang",
+   "published": 1797663809,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797664226,
+   "id": "1080956fa1be65e3",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5dd1c09b62e413e": {
+   "title": "REGULATION | Binance blocks KuCoin Transactions Following EU Sanctions - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96WHN4UU4xcnVpVTBuZUhNRVhzb0R5Yk1IcmpsYmhvMjctMVNZNzZPR3Z3anJwYVhqVG9NcDhocmY2RENrSUFJUnJuLWI4c0FKYzNwUndnM0x3bzlXdmRwYg?oc=5",
+   "summary": "REGULATION | Binance blocks KuCoin Transactions Following EU Sanctions BitKE",
+   "published": 1797660033,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797664226,
+   "id": "b5dd1c09b62e413e",
+   "score": -0.537,
+   "words": [
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c3b2e1595f388af8": {
+   "title": "SEC Scraps 20-Year-Old Order Protection Rule Easing Path for Tokenized Stock Trading - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONk43dDdXS1h0RWljVDhaa2xMVjJGcVBzbklpYWdKUGlTZ3Y4VXRGbmpIeHhrdFlPMzFqODNrY0dOWWhpSUlCeUdqczl1MzBGamUxX0tETWh5ekRXczJnUThGdU1jV1RMZXVtNEF3Q2MxLVdQdVltQTNXSlJwaUxLMlZmbW9zSXE0aHVtd3FqcEdXN2w0QTZWOHozLWJZMjdCRXc3dHJZeVhlM0NkV2VTV0pZeFBoNW92eDhNUXo5SFI?oc=5",
+   "summary": "SEC Scraps 20-Year-Old Order Protection Rule Easing Path for Tokenized Stock Trading The Crypto Times",
+   "published": 1797663049,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797664226,
+   "id": "c3b2e1595f388af8",
+   "score": 0.537,
+   "words": [
+    "easing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6a0762beb865a3fb": {
+   "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR1VfczNXWHFtVllSRnlaR3Z6RF81Rk53XzdWdVE0MVd2M3ZndUhiTk5MRWlMdWNNanlkTmRRclNqT3pQb05fcGhCTzhaT0lsZEdLenNZLVloeHg4SWEtVjQ1YzFlY1FGaGx0WnNtdUphdmIyOTU5T2tJQlRqcVBnZ01QRkZGZmZucEV1dUFoVXNuSE96S2s1RDVIX2pfVEZlaGNwcGJ6em5ueGdDWWFPVXVhYU0xRmFlcXJqMF9OeE1FQ2stU2t6OFFWRWxpSzFRWVVUdmNUV2NodlZFNGRmZGFUV1d3TmhfTmlmTVlEZktKN3N2T3pWdjh1NGxaTDFhek84WE5tMzNoUGhWQU9iZU5R0gGXAkFVX3lxTE9KNURzYks5Y1VFRE0ydEtYb3RjTi1Pcm1CWFRDUXloSUc2NzBqTm5PeUI1NjRvTVNIdGNzS1dxWHNFaWdWRzVOR0RiSHpCM2pmQnVqSmhaamJKOFpxNm9PcUtfSU9KOHNYaVN3OGZKbzNBYW5RNmduYnJOQUZ6TVJPVGx3Z1ZjNUd0S3oxeFZvS21iNEhodmNQSWM5SVlub0FIbGlBU2xSZlV6WXNOZkNoVGxfbVFwVzhfdDEwNmpndDRsbmNpTnlVdXhUQTlhdVdKd2JKRjA2MUFuOXpRd2I4MFZ5SThDZE9veFV6X2dONmxpSmJsQlVvTWlERV9ZX0hoZkhLWFI5a2UzSkxmTmVkZ2Vac2R4dw?oc=5",
+   "summary": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish? Livemint",
+   "published": 1797663400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797664226,
+   "id": "6a0762beb865a3fb",
+   "score": -0.291,
+   "words": [
+    "bullish",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
