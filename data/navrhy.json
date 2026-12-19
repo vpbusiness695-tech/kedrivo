@@ -24097,10 +24097,14 @@
     "notional_after": 838.93
    },
    "id": "278",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797642091
+   "checked_ts": 1797642091,
+   "invalid_reason": "RSI 70 je překoupené",
+   "closed_ts": 1797642667,
+   "tracked": true,
+   "trade_id": 270
   }
  }
 }
