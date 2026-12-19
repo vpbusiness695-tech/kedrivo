@@ -1,5 +1,5 @@
 {
- "next_id": 282,
+ "next_id": 283,
  "items": {
   "68": {
    "coin": "BTC",
@@ -24443,6 +24443,114 @@
    "closed_ts": 1797651659,
    "tracked": true,
    "trade_id": 273
+  },
+  "282": {
+   "coin": "XRP",
+   "direction": "long",
+   "quality": 76,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 17.6,
+    "RSI": 2.9,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 18",
+   "entry": 0.789932,
+   "sl": 0.7801404203117934,
+   "tp1": 0.8046193695323097,
+   "tp2": 0.8095151593764129,
+   "tp": 0.8095151593764129,
+   "sl_dist": 0.009791579688206495,
+   "qty": 3544.606569542309,
+   "notional": 2799.998156691695,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment XRP +0,30 (18 zpráv za 24 h)",
+    "trend: cena 0,7899 $ nad 50h průměrem 0,7664 $ (+3,07 %)",
+    "RSI 14: 68",
+    "ATR 14 h: 0,0065 $ (0,83 %)",
+    "riziko trhu: 🟢 Nízké (28/100)"
+   ],
+   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,30 (18 zpráv za 24 h); trend: cena 0,7899 $ nad 50h průměrem 0,7664 $; RSI 14: 68",
+   "news": [
+    {
+     "title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.716,
+     "count": 4
+    },
+    {
+     "title": "Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.96,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7801 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7664 $.",
+   "ts": 1797652271,
+   "valid_until": 1797659471,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.766434,
+   "rsi": 68.48171495172379,
+   "signal_type": "zpravy",
+   "atr": 0.006527719792137663,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 45,
+    "winrate": 37.8,
+    "winrate_low": 26.9,
+    "kelly": null,
+    "why": "zatím neověřeno – 45/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2800.0
+   },
+   "id": "282",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797652271
   }
  }
 }
