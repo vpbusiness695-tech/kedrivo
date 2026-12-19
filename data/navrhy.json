@@ -24339,11 +24339,11 @@
   "281": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 66,
+   "quality": 64,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 7.0,
-    "RSI": 3.9,
+    "RSI": 2.1,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -24364,12 +24364,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,72 (1 zpráv za 24 h)",
-    "trend: cena 449,50 $ nad 50h průměrem 438,05 $ (+2,61 %)",
-    "RSI 14: 68",
+    "trend: cena 449,98 $ nad 50h průměrem 438,30 $ (+2,66 %)",
+    "RSI 14: 69",
     "ATR 14 h: 3,138 $ (0,70 %)",
-    "riziko trhu: 🟢 Nízké (29/100)"
+    "riziko trhu: 🟢 Nízké (28/100)"
    ],
-   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment BNB +0,72 (1 zpráv za 24 h); trend: cena 449,50 $ nad 50h průměrem 438,05 $; RSI 14: 68",
+   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment BNB +0,72 (1 zpráv za 24 h); trend: cena 449,98 $ nad 50h průměrem 438,30 $; RSI 14: 69",
    "news": [
     {
      "title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
@@ -24381,7 +24381,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 444,84 $ nebo se hodinová svíčka uzavře pod 50h průměrem 438,05 $.",
    "ts": 1797649709,
-   "valid_until": 1797657668,
+   "valid_until": 1797658281,
    "paper": true,
    "trend_ok": true,
    "sma50": 438.05343999999997,
@@ -24429,7 +24429,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1627.04
+    "notional_after": 1628.58
    },
    "id": "281",
    "status": "novy",
@@ -24437,7 +24437,7 @@
    "messages": [
     4828
    ],
-   "checked_ts": 1797650468,
+   "checked_ts": 1797651081,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>94</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>449,54 $</b>\nStop-loss: <b>444,84 $</b> (1,5 × ATR)\nCíl 1: <b>456,59 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>458,94 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 30/50 obchodů)</b>\nPozice: 7,24509 BNB ≈ 3 256,96 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5\">BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia</a> (Google News: ethereum, +0,72, 4× zdroje)\n• sentiment BNB +0,72 (1 zpráv za 24 h)\n• trend: cena 449,54 $ nad 50h průměrem 438,05 $ (+2,62 %)\n• RSI 14: 68\n• ATR 14 h: 3,135 $ (0,70 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 444,84 $ nebo se hodinová svíčka uzavře pod 50h průměrem 438,05 $.\n⏳ Platí do 06:08 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: LINK long se skóre 90 – RSI 72 je překoupené\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
