@@ -16,15 +16,15 @@
    "risk_usd": 39.58,
    "notional": 2435.1,
    "entry_ts": 1797637265,
-   "checked": 1797643269,
+   "checked": 1797643876,
    "reason": "„Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coin“; sentiment LINK +0,64 (10 zpráv za 24 h); trend: cena 7,830 $ nad 50h průměrem 7,615 $; RSI 14: 65",
    "quality": 97,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 27.15,
-   "unrealized": 43.54,
-   "last_price": 7.953,
+   "unrealized": 50.53,
+   "last_price": 7.998,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -7155,14 +7155,14 @@
   ],
   [
    1797642091,
-   2067.02
+   2074.01
   ]
  ],
  "next_id": 91,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797643269,
-  2067.02
+  1797643876,
+  2074.01
  ]
 }
