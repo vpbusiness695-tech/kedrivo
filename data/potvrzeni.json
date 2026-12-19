@@ -50,42 +50,50 @@
    "direction": "long",
    "since": 1797631301,
    "until": 1797638501,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      89
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
    "since": 1797637878,
    "until": 1797645078,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797642000,
+   "confirm_price": 42.56
   },
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
    "since": 1797639665,
    "until": 1797646865,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797642000,
+   "confirm_price": 1543.44
   },
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
    "since": 1797633083,
    "until": 1797640283,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      88
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
@@ -137,8 +145,10 @@
    "direction": "long",
    "since": 1797637878,
    "until": 1797645078,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797642000,
+   "confirm_price": 447.77
   },
   "BTC-long": {
    "coin": "BTC",
