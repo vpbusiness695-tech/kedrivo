@@ -1,122 +1,6 @@
 {
  "next_id": 288,
  "items": {
-  "89": {
-   "coin": "LINK",
-   "direction": "short",
-   "quality": 76,
-   "components": {
-    "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 22.9,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
-    "volatilita": 3.1
-   },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 23",
-   "entry": 7.49,
-   "sl": 7.718720003079906,
-   "tp1": 7.1469199953801406,
-   "tp2": 7.032559993840187,
-   "tp": 7.032559993840187,
-   "sl_dist": 0.22872000307990648,
-   "qty": 80.6358938418247,
-   "notional": 603.962844875267,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
-   "rr": 2.0,
-   "size_factor": 0.5,
-   "reasons": [
-    "sentiment LINK −0,39 (5 zpráv za 24 h)",
-    "trend: cena 7,490 $ pod 50h průměrem 7,984 $ (−6,19 %)",
-    "RSI 14: 39",
-    "ATR 14 h: 0,1525 $ (2,04 %)",
-    "riziko trhu: 🟡 Střední (48/100)"
-   ],
-   "reason_short": "„Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com“; sentiment LINK −0,39 (5 zpráv za 24 h); trend: cena 7,490 $ pod 50h průměrem 7,984 $; RSI 14: 39",
-   "news": [
-    {
-     "title": "Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdWZGMW1CczEzb1lobEJXWGc0Qzh0aUhzdjR6dmw3SU1GaHgtU0hfdkxIRnM5cWtYWWctbkdIcHd0bVpfVGdVZEsyX2ttTmg4TG53QU9DeVhCQQ?oc=5",
-     "source": "Google News: chainlink",
-     "score": -0.73,
-     "count": 2
-    },
-    {
-     "title": "Chainlink (LINK) Price Prediction: $7.54 tests support as Binance futures positioning firms up while trend stays bearish - blockchain.news",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnZId2VXYW5mblVrUmtXTU95aFhaaVNGejhkSU1FUFZQQUJJVndIQVRrRlN2V214Rk4wQkQzWElwd1JkVS16QTlyZm01MzJVWC1XOVlaQXBOeUpiZ3JQRnk0bnZwVDYxTjNWVEs2dkdjd3lvaWNKTVBpaUdpWUlyMXJnQ25pSFF6c196UHpNcUZ6dmVSSGNJZnFKYUQ?oc=5",
-     "source": "Google News: chainlink",
-     "score": -0.588,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 7,719 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,984 $.",
-   "ts": 1796455257,
-   "valid_until": 1796470276,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 7.9841506,
-   "rsi": 39.13333342831134,
-   "signal_type": "zpravy",
-   "atr": 0.15248000205327097,
-   "base_risk_usd": 19.3015,
-   "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "70–79",
-    "n": 13,
-    "winrate": 46.2,
-    "winrate_low": 26.1,
-    "kelly": null,
-    "why": "zatím neověřeno – 13/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com",
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.9 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.5,
-    "notes": [],
-    "risk_after_pct": 1.0,
-    "risk_limit_pct": 4.0,
-    "notional_after": 603.96
-   },
-   "id": "89",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    1339
-   ],
-   "checked_ts": 1796463076,
-   "text": "🎯 <b>Nový návrh: LINK SHORT 📉</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 23\n\nVstup: <b>7,570 $</b>\nStop-loss: <b>7,803 $</b> (1,5 × ATR)\nCíl 1: <b>7,220 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,103 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 79,09080 LINK ≈ 598,72 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdWZGMW1CczEzb1lobEJXWGc0Qzh0aUhzdjR6dmw3SU1GaHgtU0hfdkxIRnM5cWtYWWctbkdIcHd0bVpfVGdVZEsyX2ttTmg4TG53QU9DeVhCQQ?oc=5\">Chainlink Drops 8.0% in Four Hours to $7.46 as Daily Loss Hits 14.06% - www.tokenpost.com</a> (Google News: chainlink, −0,73, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnZId2VXYW5mblVrUmtXTU95aFhaaVNGejhkSU1FUFZQQUJJVndIQVRrRlN2V214Rk4wQkQzWElwd1JkVS16QTlyZm01MzJVWC1XOVlaQXBOeUpiZ3JQRnk0bnZwVDYxTjNWVEs2dkdjd3lvaWNKTVBpaUdpWUlyMXJnQ25pSFF6c196UHpNcUZ6dmVSSGNJZnFKYUQ?oc=5\">Chainlink (LINK) Price Prediction: $7.54 tests support as Binance futures positioning firms up while trend stays bearish</a> (Google News: chainlink, −0,59)\n• sentiment LINK −0,39 (5 zpráv za 24 h)\n• trend: cena 7,570 $ pod 50h průměrem 8,060 $ (−6,07 %)\n• RSI 14: 42\n• ATR 14 h: 0,1555 $ (2,05 %)\n• riziko trhu: 🟡 Střední (53/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 7,803 $ nebo se hodinová svíčka uzavře nad 50h průměrem 8,060 $.\n⏳ Platí do 10:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 20×, úspěšnost 50 %, průměr +0,25R\n🥈 Druhý nejlepší: BTC short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1796463076,
-   "invalid_reason": "riziko trhu je 🔴 vysoké (prudký pohyb BTC +3,3 % za hodinu)",
-   "closed_ts": 1796470787,
-   "tracked": true,
-   "trade_id": 82
-  },
   "90": {
    "coin": "DOGE",
    "direction": "short",
@@ -22162,11 +22046,11 @@
   "283": {
    "coin": "LINK",
    "direction": "long",
-   "quality": 99,
+   "quality": 96,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 35.0,
-    "RSI": 9.1,
+    "RSI": 5.8,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -22187,12 +22071,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LINK +0,64 (8 zpráv za 24 h)",
-    "trend: cena 7,980 $ nad 50h průměrem 7,729 $ (+3,25 %)",
-    "RSI 14: 63",
-    "ATR 14 h: 0,0737 $ (0,92 %)",
-    "riziko trhu: 🟢 Nízké (29/100)"
+    "trend: cena 8,000 $ nad 50h průměrem 7,730 $ (+3,50 %)",
+    "RSI 14: 66",
+    "ATR 14 h: 0,0778 $ (0,97 %)",
+    "riziko trhu: 🟢 Nízké (27/100)"
    ],
-   "reason_short": "„Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coin“; sentiment LINK +0,64 (8 zpráv za 24 h); trend: cena 7,980 $ nad 50h průměrem 7,729 $; RSI 14: 63",
+   "reason_short": "„Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coin“; sentiment LINK +0,64 (8 zpráv za 24 h); trend: cena 8,000 $ nad 50h průměrem 7,730 $; RSI 14: 66",
    "news": [
     {
      "title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
@@ -22211,7 +22095,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,875 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,676 $.",
    "ts": 1797652890,
-   "valid_until": 1797671426,
+   "valid_until": 1797672060,
    "paper": true,
    "trend_ok": true,
    "sma50": 7.675646799999999,
@@ -22259,7 +22143,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2532.38
+    "notional_after": 2417.25
    },
    "id": "283",
    "status": "novy",
@@ -22267,7 +22151,7 @@
    "messages": [
     4837
    ],
-   "checked_ts": 1797664226,
+   "checked_ts": 1797664860,
    "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>94</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>7,990 $</b>\nStop-loss: <b>7,875 $</b> (1,5 × ATR)\nCíl 1: <b>8,162 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>8,220 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 30/50 obchodů)</b>\nPozice: 306,23609 LINK ≈ 2 446,83 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGtEMTJvRGYzNUtHd0RYTGxlcWphM3FncTZQVm5tQk84NFVTMk1ucEFwajR5cTV1aG9mWTZUcVV3RjEwLWo4TzduWnM1NV9SamFRR1VLN3otYTk4UTlIRGJHbnBpQkVzR2ozanVTejhLSm5CZ1Nyby03cERQUlE2TmdlV0ozczFheHN0WmxYaHczZFJsblI0eF9EN0t5UHhpbGdJbEsyUlMyT052UFBZU2QyVm80RWprV0t30gHAAUFVX3lxTE42WWJ1cmpaMlNKUGZkVVNCaVVJM0VRNE1OREdDNFMyZXE4bFh2V2YzY1Z2ek9QX1J2REZ3bVV1M3VHV1lGaVJJSVBrVUV4cE5YaDV0SzRubVAwMEhSSW5zTF84eG1xeVBybmEtRFRBTnhycHFYcHR5Q2dWdUNsRFpTeWQtZjNQX2lZSTBTMzRGMHRJVGgydFRFTk10amxPLUtuR3lkYUVGOUVOazR1V0hhcmtEWXVsekdoM0lQYlZ3TQ?oc=5\">Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia</a> (Google News: chainlink, +0,98, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5\">Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance</a> (Google News: XRP, +0,96)\n• sentiment LINK +0,64 (9 zpráv za 24 h)\n• trend: cena 7,990 $ nad 50h průměrem 7,676 $ (+4,10 %)\n• RSI 14: 68\n• ATR 14 h: 0,0766 $ (0,96 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,875 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,676 $.\n⏳ Platí do 07:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: ETH long se skóre 82 – RSI 73 je překoupené\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "284": {
@@ -22600,13 +22484,17 @@
     "notional_after": 1525.54
    },
    "id": "286",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     4859
    ],
    "checked_ts": 1797664226,
-   "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>46 937 $</b>\nStop-loss: <b>46 392 $</b> (1,5 × ATR)\nCíl 1: <b>47 755 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 027 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 45/50 obchodů)</b>\nPozice: 0,06323 BTC ≈ 2 967,93 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBiS1Jxa2hUQzdUdGhEbFU2ZkpHNkQ4VDF6SkNXTk13RjQ1Q24xbjhKSGFuM3Z0NVViLVVGeDJvWERfTk0yYktnRHhTRFIydlNhakRVR0RYZzN0UjlmTWFLeDdqWE9PSk02YkVGaHFwU2tXSGJYNEE?oc=5\">Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News</a> (Google News: bitcoin, +0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlMjZRMnJteHNkZEdxTXJ5UlVnTGdvYm1HYWtrWmRsenZidTRZR05OWVAtcm1Leld1Q3RQcXp6WDZ1dXhpV1ZXQk95ZVdMX3FPSFBmSA?oc=5\">Bitcoin (BTC/USDT) Surges 1.2% in One Minute on Binance - bloomingbit</a> (Google News: bitcoin, +0,73, 2× zdroje)\n• sentiment BTC −0,11 (116 zpráv za 24 h)\n• trend: cena 46 937 $ nad 50h průměrem 45 489 $ (+3,18 %)\n• RSI 14: 66\n• ATR 14 h: 363,44 $ (0,77 %)\n• riziko trhu: 🟢 Nízké (28/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 46 392 $ nebo se hodinová svíčka uzavře pod 50h průměrem 45 489 $.\n⏳ Platí do 09:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: LINK long se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>46 937 $</b>\nStop-loss: <b>46 392 $</b> (1,5 × ATR)\nCíl 1: <b>47 755 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 027 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 45/50 obchodů)</b>\nPozice: 0,06323 BTC ≈ 2 967,93 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBiS1Jxa2hUQzdUdGhEbFU2ZkpHNkQ4VDF6SkNXTk13RjQ1Q24xbjhKSGFuM3Z0NVViLVVGeDJvWERfTk0yYktnRHhTRFIydlNhakRVR0RYZzN0UjlmTWFLeDdqWE9PSk02YkVGaHFwU2tXSGJYNEE?oc=5\">Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News</a> (Google News: bitcoin, +0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlMjZRMnJteHNkZEdxTXJ5UlVnTGdvYm1HYWtrWmRsenZidTRZR05OWVAtcm1Leld1Q3RQcXp6WDZ1dXhpV1ZXQk95ZVdMX3FPSFBmSA?oc=5\">Bitcoin (BTC/USDT) Surges 1.2% in One Minute on Binance - bloomingbit</a> (Google News: bitcoin, +0,73, 2× zdroje)\n• sentiment BTC −0,11 (116 zpráv za 24 h)\n• trend: cena 46 937 $ nad 50h průměrem 45 489 $ (+3,18 %)\n• RSI 14: 66\n• ATR 14 h: 363,44 $ (0,77 %)\n• riziko trhu: 🟢 Nízké (28/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 46 392 $ nebo se hodinová svíčka uzavře pod 50h průměrem 45 489 $.\n⏳ Platí do 09:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: LINK long se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "RSI 70 je překoupené",
+   "closed_ts": 1797664860,
+   "tracked": true,
+   "trade_id": 277
   },
   "287": {
    "coin": "XRP",
@@ -22711,13 +22599,17 @@
     "notional_after": 3169.2
    },
    "id": "287",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     4868
    ],
    "checked_ts": 1797664226,
-   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>0,7935 $</b>\nStop-loss: <b>0,7850 $</b> (1,5 × ATR)\nCíl 1: <b>0,8063 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8105 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 45/50 obchodů)</b>\nPozice: 4 011,87498 XRP ≈ 3 183,47 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5\">BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia</a> (Google News: ethereum, +0,72, 4× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5\">Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance</a> (Google News: XRP, +0,96)\n• sentiment XRP +0,31 (18 zpráv za 24 h)\n• trend: cena 0,7935 $ nad 50h průměrem 0,7699 $ (+3,06 %)\n• RSI 14: 69\n• ATR 14 h: 0,0057 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7850 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7699 $.\n⏳ Platí do 10:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: LINK long se skóre 100\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>0,7935 $</b>\nStop-loss: <b>0,7850 $</b> (1,5 × ATR)\nCíl 1: <b>0,8063 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8105 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 45/50 obchodů)</b>\nPozice: 4 011,87498 XRP ≈ 3 183,47 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5\">BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia</a> (Google News: ethereum, +0,72, 4× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5\">Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance</a> (Google News: XRP, +0,96)\n• sentiment XRP +0,31 (18 zpráv za 24 h)\n• trend: cena 0,7935 $ nad 50h průměrem 0,7699 $ (+3,06 %)\n• RSI 14: 69\n• ATR 14 h: 0,0057 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7850 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7699 $.\n⏳ Platí do 10:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: LINK long se skóre 100\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "RSI 71 je překoupené",
+   "closed_ts": 1797664860,
+   "tracked": true,
+   "trade_id": 278
   }
  }
 }

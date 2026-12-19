@@ -1,62 +1,5 @@
 {
  "articles": {
-  "a4f9e22bb4ff6771": {
-   "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-   "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-   "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
-   "published": 1797491787,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797492066,
-   "id": "a4f9e22bb4ff6771",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7b73f62942d3d21d": {
-   "title": "Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy' - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHRkSElwZXBNUkRpcmZ6eHVSdkc4OUstcTNyOFF3OXMxd2VUVE1BVE1xcy0zQWh6MGFFT1A5czNIQ2ZwbFM3R2NxUW1hM3Rhc2E3aWZseXF2Q3YyWERJd3VHMGZGamxLM2RYcDg3SC0xdGR1Sjc3Um1HeExETW05N3Y2TXNBUVEzczNmMm1LcFVNZHhEVWY2bld3MjdZWV9XUng5cUZpZFY3SnRoNG5HUDRIWQ?oc=5",
-   "summary": "Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy' The Block",
-   "published": 1797491760,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797492066,
-   "id": "7b73f62942d3d21d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f2fec9f9e9476204": {
-   "title": "Naira Weakens to N1,399/$1 at NFEM, N1,515/$1 at Parallel Market | - Business Post Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGZYa2NpUUlvVWI1MXBwUjdwTGRGOEUzTk10ZmFJVkFQa3g1dDFSRzFTRWlyczhiUzdWUDJRQlZQNENQX1JhNkplZDhPVjBQckFkYjhqeVJhbjNKVlgweDRVT2prODBERlo5b2JoaEhiWTkySTdHcUFQUXRGVDNwQ3dQYklFOFF3dFZCc3NoWlhwNGpDcmhr?oc=5",
-   "summary": "Naira Weakens to N1,399/$1 at NFEM, N1,515/$1 at Parallel Market | Business Post Nigeria",
-   "published": 1797491623,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797492066,
-   "id": "f2fec9f9e9476204",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3058307e74d997bc": {
    "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
    "link": "https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc",
@@ -72,46 +15,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc725536bd98652d": {
-   "title": "Chainlink (LINK) Price Prediction: Rebound to $7.38 faces $7.62 resistance as Chainlink expands NYSE data coverage - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlhWR2l3WHdZVl8zS3Ffelc1LWk4WDBudWJGM2NZOEUtaVREYVY3eW9hYzRwOG9JU3RqVUNMT29jcDRBbWpMU1BHdUUwZVZjeGtmczRXUFRQRnJncnlYZmJMYUlCQ0VkQWRRWkNEZVNMbS1tY1ZhQmI2bGlibTdNSjh5MGtzU1B5LWxGSVZSWGhiOFNLbmFIUERkSQ?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: Rebound to $7.38 faces $7.62 resistance as Chainlink expands NYSE data coverage Blockchain News",
-   "published": 1797491760,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797492470,
-   "id": "bc725536bd98652d",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b976fb25de16e290": {
-   "title": "Forex Today: Investors gear up for ECB and BoE interest rate decisions - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWThzY2Z3U253dVZEYVVmeXRJMXUtR0dTZW5SZlZuYWdjdngtOEEzRjUtcWpKUFFNdkZxeVhSdzhfRzY3VXJrZkpwbzAzZlhhUEhyWHNCQzlYLXVzYlBHQTBlS2xyTjJLaXk3djM1VkN1LUxNeEhhNUktY1RSM05TSWNYRnkyLTM2X2VweGE3VjJPdHN1VWJsUU5OZmlERkxSWk5Iaks0RHFTV091cTJmdU93?oc=5",
-   "summary": "Forex Today: Investors gear up for ECB and BoE interest rate decisions FXStreet",
-   "published": 1797491933,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797492470,
-   "id": "b976fb25de16e290",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -158,28 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "222c3a24956140cb": {
-   "title": "Dogecoin Gains 3.97% as Binance Futures Open Interest Falls - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wUHFRU3hhRDY0NWZjNENmYmtWQ1YyZy1MTlhSUGhvcUcxZ1I1bFFzMmZXSzNKSnVoSDJVV3VGYk55ZVJFN3hacFFhY2tvWHAySHVnSFptZk5Idw?oc=5",
-   "summary": "Dogecoin Gains 3.97% as Binance Futures Open Interest Falls www.tokenpost.com",
-   "published": 1797491606,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797493254,
-   "id": "222c3a24956140cb",
-   "score": -0.0,
-   "words": [
-    "falls",
-    "gains"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "31778ae1fcb80582": {
    "title": "Dogecoin Surpasses 6.5M Blocks as Miners Maintain 10,000 DOGE Rewards - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYzhJVVpKTkhsTE5FdkZ4d25qTi1NQ25idHVnMWtXdHdrUnNmSVpiMHh6ZHdjVXROaHB2cXdPSVZRcWdxa1V4bzU0c2RTZC1McXp3RVZLdlZWdXluNE0zeE5qT0RiZHlBZmo3SXlDMWdJWW1oUnlPRlVBT3FpRkVpNUFqbHd1ZnBqZWRmaEF2c2ZRMjJsamw4QQ?oc=5",
@@ -196,25 +77,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f7081d8eed9d32f": {
-   "title": "Rujira App Layer Returns After Month-Long Security Halt - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmZkQllyRXgzQkJkWElsMG9mbkd4eU9GQ1E5d1ZGcEpqakJnc1lpOXRhdTgwODhCcWtlcWhBVUVDb201Ui1VcjRfa1phSG5vMEcxQ21VcWFhSmVFczRCaHJ2cE1CcmJ2bUFycDdueGlZN0lJYmtndDZZaG5mcXVxVjNHZGR4YWZv?oc=5",
-   "summary": "Rujira App Layer Returns After Month-Long Security Halt CoinGabbar",
-   "published": 1797491940,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797493254,
-   "id": "8f7081d8eed9d32f",
-   "score": -0.782,
-   "words": [
-    "halt"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -272,25 +134,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c19fe5913ca85b00": {
-   "title": "Silver Price Forecast: XAG/USD rises above $43.20 despite global central bank hike odds - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVpDeThLY0JvWDI1cC02MGI0NXljSk1qRXNLbFNsd3JJV1FaTF9EVzR6bk03TjlIcHBLTTJMOVNaTjgxUmx0aUJ2TnRNYXhWUHRfczJqSnE1RnJQVFVjV2lLVGpHYkExY2Z5SmFHVUw4eEF5bUpnMldya2lMMm9MZTR3RWJkbTg5X0NFY0U4REx5VXMtQTVMLTdxWTJkeGJMNGVMZkhDQlpoTGRmLTRLTDUtZUxwR0lTMDZkVDQtRGNTdlJyenc?oc=5",
-   "summary": "Silver Price Forecast: XAG/USD rises above $43.20 despite global central bank hike odds FXStreet",
-   "published": 1797491828,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797493254,
-   "id": "c19fe5913ca85b00",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "88784f5496261957": {
    "title": "Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data - BeInCrypto",
@@ -410,27 +253,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3dc9ec75b9bdbe6f": {
-   "title": "BoJ rate hike preview and its impact on Bitcoin - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3VDcHM4ZEdOMHVHWHRhTFp4VW5aenhhZXRhM1R3MVFMYmxDRndnaFRadzM4dEJja2ktMHRiZEo4ak1FekV2N1dwNDRqQnRKZlV1TjNnOHJ0R1ppdkVQN2NkTzRKbDNqbjNfWjlZVkI0M01Nb015dDh0SmdYYlUxakhUZWVZYzVTakN5eHRvMjBNbmw0SUxCY1ZR?oc=5",
-   "summary": "BoJ rate hike preview and its impact on Bitcoin FXStreet",
-   "published": 1797491893,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797494505,
-   "id": "3dc9ec75b9bdbe6f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "abc766d6dc1d354a": {
    "title": "Solana co-founder says quantum-resistant finality is achievable by March 2027 - Crypto News",
@@ -578,27 +400,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e147506560b543cb": {
-   "title": "Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYndlZGxTc2dDaE5jdm1KdkZjY3l6aDAtYXJlSklscGtDcUtua2h6ZDFwdEw3WHZ4dHlua25tWF9ZTjZvUkJwWFNleUNGck12WGh2cllnMjgyenJJV3BrTWhQdGZpT2pobzRsS2ozeWEwamxZb2xzYTdpeG5qV1NJMFRtM1F5ZVdjWE52WkFwMkFYRjRHVTEwTldR?oc=5",
-   "summary": "Is Fresh Bitcoin Demand Real? One Warning Sits Inside the Data Yahoo Finance",
-   "published": 1797491820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797495672,
-   "id": "e147506560b543cb",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0f19e5d826bf5686": {
    "title": "This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen - BeInCrypto",
@@ -815,27 +616,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fc8d2c069e15d726": {
-   "title": "Crypto Market Struggles to Turn Green as Bitcoin Rebounds From $42.5K: What Changed? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3pfOEhrR05VSFVqVWxtSG9kcDZGdjZqSVI4WWFicW1CWE1EV1VPN0FMdFA2VW1fbnJCdlJLSnFidnA5UjA5aGFQamVtSFFsbFU2RWZsREl2TDU0OUtIOVZ1VU5mRm9pWGY3azRUUUU4SVhwMk5iWDdLeE1RSUlTRzFEeVNhNEdnVUE1V2s4cU9HOGpDeVlGblRxS0RWOXY0NzVLeE51WldpUEJpZG5Fal9zMUV5Tk44R2NBRDhqbU5uVDZwUFdleTdCWlRKeERNWmVLRVZ3THI?oc=5",
-   "summary": "Crypto Market Struggles to Turn Green as Bitcoin Rebounds From $42.5K: What Changed? TradingView",
-   "published": 1797491760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797496872,
-   "id": "fc8d2c069e15d726",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "40308ce8c89c3251": {
    "title": "Dogecoin rose 3.97% in 24 hours to about $0.05 as Binance Futures open interest fell 2.07%. - Pluang",
@@ -1078,23 +858,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "871a5b01f27e5e4e": {
-   "title": "Sui Price Prediction: $0.55 sits below key averages as Binance futures lean short, but spot flow stays balanced - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzJJUGNHRnpscFhlZG5WRFNETklScEE1QjNFM2ljWDlrcFJRWWdpZmdJclE1S0M4YVZIN2M1d2s2ck1TdXNNVlBzOG40aGh0VTFXSm1STU1UNzVUQTVMWFYyMWZwMnFwM0cwMmVPazZIT3NwbmVxak1SMjFJLXdOOUNXUzUySEJ3NlFxVnZaeTRPdUE?oc=5",
-   "summary": "Sui Price Prediction: $0.55 sits below key averages as Binance futures lean short, but spot flow stays balanced Blockchain News",
-   "published": 1797491880,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797498097,
-   "id": "871a5b01f27e5e4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1583,25 +1346,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4cf02c43b16c3d50": {
-   "title": "XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iVVZROTBqMVVaTlh3UmZGNWxnejdUTFVGZFlsMmx1OUQ3RHFCakkxQjlkWVc5cFlndE1XVk84cElYVElSRjEwN3lfaldXVm5IRTctOVF5MWcyZndaalFWV2NaMS13blE0T1ZmblBITmhoSFk?oc=5",
-   "summary": "XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy? BeInCrypto",
-   "published": 1797491821,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797499879,
-   "id": "4cf02c43b16c3d50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -20156,25 +19900,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e3fd21690aace130": {
-   "title": "BNB to Close Christmas Sweater Contest on December 19 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkFXbFpFbERNMjV6UkdYc2N2ck1fN2gtUWp1YXFFajJfTW1YdS0yWmFiZlVIQWlCVVdsV0FOQ1c0dTI1TGhJR1BKTjZiS1VDZURSaVVQWkZXQUs2WkFlZUt5b3prOXpDT0RnMmtjTks3b29ON2txSXNlTU5nNGJJMlNtcmF4Si00dnhiSXRkOHhVckltQl9aMjBNNkx0SXY5ZU9GSFY2OTFQek9OYkJWVg?oc=5",
-   "summary": "BNB to Close Christmas Sweater Contest on December 19 TradingView",
-   "published": 1797491760,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797542462,
-   "id": "e3fd21690aace130",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "da384d39de0d516e": {
    "title": "Altcoins Sink as XLM and BNB Test Key Floors; Hyperliquid Buybacks Offer a Rare Bright Spot - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IY1RobkFjSk1tUlZ5dUVTeVAwVEpMZkgtV3pscnVtNkhBQ0w1cDZ2Z2g0TjdXNWd0YkktcGxEQ3NwLXNJRXlhZE1qN0VqZlFzZVlpWFNoQy05UE5hTHU0U0lnbW9GbW9SRERicEp1cEtaeXVnSlE?oc=5",
@@ -33592,7 +33317,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dab3b59974767b03": {
    "title": "Shiba Inu (SHIB) Price Prediction: Shibarium’s first x402 payment lands as Binance spot bounces on thin volume - blockchain.news",
@@ -52750,7 +52475,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2d47e4ed8ae52207": {
    "title": "Solana Treasury Faces $548 Million Loss: Is the SOL Accumulation Bet Failing? - Coinpaper",
@@ -55536,7 +55261,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ef6f3e72e684ebfa": {
    "title": "1 RE:MACHINE to XRP - re: machines to Ripple Live Exchange Rate - Bleap",
@@ -57625,7 +57350,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "301d0a1c2fa4d789": {
    "title": "1 61435 to XRP - Middle Management to Ripple Live Exchange Rate - Bleap",
@@ -57722,7 +57447,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "46c82dbb34c74f0f": {
    "title": "1 SUMI to SOL - Razer Sumi to Solana Live Exchange Rate - Bleap",
@@ -57741,7 +57466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5ca211e1dd6b0981": {
    "title": "SOL at $59.19: Price Movement and Turnover in Focus in CMC Data - CoinMarketCap",
@@ -57990,7 +57715,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f1ed78720ce4bbdf": {
    "title": "1 SI-02 to SOL - AgenC SI-02 to Solana Live Exchange Rate - Bleap",
@@ -58227,7 +57952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b8a96759e1c1cd17": {
    "title": "1 XRP to ALBERT - Ripple to AlbertMacGloan Live Exchange Rate - Bleap",
@@ -58480,7 +58205,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "97cae84bed20e16a": {
    "title": "1 USFF to XRP - United States Federal Fund to Ripple Live Exchange Rate - Bleap",
@@ -58674,7 +58399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c09085fd834c3334": {
    "title": "1 ORDYNALS to XRP - ordynals to Ripple Live Exchange Rate - Bleap",
@@ -59425,7 +59150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ba544a6902a30032": {
    "title": "Public market insider buying at Caledonia Mining (CAL) - The Globe and Mail",
@@ -60431,7 +60156,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4b76f580ebf5419d": {
    "title": "1 PUMPERS to XRP - Pumpers World to Ripple Live Exchange Rate - Bleap",
@@ -60943,7 +60668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "805cbe88bccac905": {
    "title": "1 LINE to SOL - hold the line to Solana Live Exchange Rate - Bleap",
@@ -61717,7 +61442,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3a9e6f4077296e50": {
    "title": "1 XRP to 404 - Ripple to 404 Protocol Live Exchange Rate - Bleap",
@@ -62655,7 +62380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "476273f54576ff5e": {
    "title": "1 ETH to ANONYMOOS - Ethereum to anonymoos Live Exchange Rate - Bleap",
@@ -63006,7 +62731,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "447d2aca727e762e": {
    "title": "Google DeepMind Researcher Quits, Warns AI Development Must Slow Down - bloomingbit",
@@ -63216,6 +62941,241 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2774aeb29b93925e": {
+   "title": "Crypto: Ethereum Refocuses its Upgrade on Quantum Security - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUnJwZE0zaEU3a0FiOTI1NWNoVVBQc3p6clUxZ1poRUlKanR1Y3VEQzcxTE1QQXFCNXNPQVVrQVRUUWJZSnFHWGtGRXN2UmNIT0ZOTG5PZEFrYmRCcG91dWlzYXJNT0hmWjhFXzQyb21hUE5ZRXVPaDRRZjltY1FXQTFDYWRoX2MzamFUVy1Xcks1WlU?oc=5",
+   "summary": "Crypto: Ethereum Refocuses its Upgrade on Quantum Security Cointribune",
+   "published": 1797663900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "2774aeb29b93925e",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "033abf9e02b6379d": {
+   "title": "1 ETH to OATMEAL - Ethereum to Oatmeal The Popcat Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SUzkyN0JnMkJwUUJDQkxLMnd6cWhDQU1CZGxUVVpyX3NyY3BtVVh5WjJJREVCODdyUE4yRmlXYU03V2c4al9uaFFzZngtX0VwTUc1NFVEcGJxa29KVnRR?oc=5",
+   "summary": "1 ETH to OATMEAL - Ethereum to Oatmeal The Popcat Live Exchange Rate Bleap",
+   "published": 1797664703,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "033abf9e02b6379d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d8be60e8bf575d8a": {
+   "title": "1 00 to SOL - 00 Token to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13M01SYUhPSEhEYUoxV181WXBRdlhxN1NDdU1MaC05ell3dEY2bkhXUkw4dTZ6VW9IZjB6UTFhLUE2WlpIU2t5N01fYlBJZzRmXzA3ZU9QT1c?oc=5",
+   "summary": "1 00 to SOL - 00 Token to Solana Live Exchange Rate Bleap",
+   "published": 1797664703,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "d8be60e8bf575d8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "e86177501f5df5e2": {
+   "title": "1 NEURALINK to SOL - My Neuralink Fund to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwZWx0LUthU3BXZ0I0MHBHQldWTTQwYzVudDNDc0ZWTXhqbjNYeDR3RWVaM2NKejZQaUZWUFRMTG1ZT3QwOHdPLWp2MElrQjBHdm5ZWThhekk3amdkS0FkTE9ibVIyZ1Q5UWpJbQ?oc=5",
+   "summary": "1 NEURALINK to SOL - My Neuralink Fund to Solana Live Exchange Rate Bleap",
+   "published": 1797641597,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "e86177501f5df5e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7ecb14503fb5b3ac": {
+   "title": "Dogecoin (DOGE) Price Prediction: Dogecoin tests $0.05 after an 8.61% daily rebound, but resistance and low spot volume still cap conviction - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVRwUmJGUU1XY2thcnF3YUJWckhCT2VBakRfQUd6YV9ZZjlHbl9fQUNVVGVhRklOeHRsZm1WUXpCdVB1TjNhSVdxc3pjM3c1dlhTWDJmWkZzZFRaZWhfUWdoRlYwdTE1MVpmZVVvUFUwTDZsWS1BVk8zck9KWHBQV2ZpTE9fMmQ2SGw4MFlyeE1Nd1Njc1E?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: Dogecoin tests $0.05 after an 8.61% daily rebound, but resistance and low spot volume still cap conviction blockchain.news",
+   "published": 1797664080,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "7ecb14503fb5b3ac",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2745abb8b6605124": {
+   "title": "Ethereum Quantum Upgrade: What Changes in 2027? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNTlUUTNsWnVHNVlsSDdGY1p0LWtaRy1RNVVDRFhISjAwUXlhQXZBY3hodTZ5Q2I4V0RVa0lURG1SQjFWc1FXY2VNdUJVWVhKWkFVREFhdkxzck5HUktVdlBvSGFVYzh4cWplT1J1SUFIeEtQRE12RkpLVGZRa0RzS29wNmtENEtYZWc?oc=5",
+   "summary": "Ethereum Quantum Upgrade: What Changes in 2027? CoinGabbar",
+   "published": 1797663420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "2745abb8b6605124",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f265488b85bc3f0d": {
+   "title": "GALA Price Falls 10% After Bridge Exploit: What's Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82M2VvZ2JxVUxaSmFHcDFwZld5S2RzbDgzNWwyb0NsMTdpN21pME9VYmRmSUZuWjFSQlR6STZlbUVJWVFGUDFCalJkZjMtbmRxRXZTR2Z5Tm1rZnhPaUZhNURwZ0Q4eGs?oc=5",
+   "summary": "GALA Price Falls 10% After Bridge Exploit: What's Next? CoinGabbar",
+   "published": 1797663660,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "f265488b85bc3f0d",
+   "score": -0.986,
+   "words": [
+    "exploit",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "460f7d58fbfbb3a0": {
+   "title": "Cardano Rises 6.19% to About $0.14 as Futures Traders Lean Long - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5d3Q2QklZWWpHZ2VyMVVVeUkyaWVrRXBNX1RiZzlhdnROUnhvWnR2QVMtWnNPMnphWndDdzVFNWxOZEg3enhoNGlrN2Fia1AxYVhwZE9EUkVjUQ?oc=5",
+   "summary": "Cardano Rises 6.19% to About $0.14 as Futures Traders Lean Long www.tokenpost.com",
+   "published": 1797664497,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "460f7d58fbfbb3a0",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "524244749ce11cee": {
+   "title": "Chainlink (LINK) Price Prediction: $7.99 tests resistance after a low-volume rebound and cooler futures positioning - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGVmbWRNbFVfcEx2bEtGdDRxVVdabGRMbjU5TWFreURFcjA2a3RwQzg4ZWpuLUZmaDBET2JnT3ltRmdDNmF6eHJjeVBaYlZnTTdsemcyUXlKRFZvUVJscXJiWktSRzhzQkJzZjBXSnV2d1JVVWs1MGV3SlZzVkhTeE1rRDZsWDBZTEhsUjFpVFpuNURTbTVv?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $7.99 tests resistance after a low-volume rebound and cooler futures positioning Blockchain News",
+   "published": 1797664260,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "524244749ce11cee",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a46d02b9116b45d6": {
+   "title": "Soldier Who Won $400,000 Betting on Maduro at Polymarket Convicted of One Offense - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUk4RmlfczVWT05mY3VQUE9RRlhYZWktT1U1ektoem5QeW9WdExicVQ1Q0ljMGtxdjgwak1uTzFyaDZxQ2hVaE45VUNsdklZLUgyeTFJdHRyMnBPUzdUdU9BRF8zdzVrU3dtdkp0THBiMWp5ZVhUMG5PRlU2TXM1eF9oWTE4NUVkYXc1X0xLaFRSNWo5Q2VJYjhPQ0RUQzdlT05BSWVSOUt3OGN3NGh0d0FTSUJ3bjNRaWc?oc=5",
+   "summary": "Soldier Who Won $400,000 Betting on Maduro at Polymarket Convicted of One Offense Koin Bülteni",
+   "published": 1797639877,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "a46d02b9116b45d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58a1405bca722973": {
+   "title": "Avalanche (AVAX) Price Prediction: $6.17 tests resistance as Binance buyers lean long but volume stays thin - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZzdsTlczaFhXNVlndlFHUjg4UkdzcThyc194ekNTQUZyM1dMclc1Mmg5R0tyVTdES25VR1hJaWxobmh2N016TWtPMFk4ZVo0WDJmZXVnbVctOUFaU2x4OHA3RXpkaVZwWURvMlhoaTNuaHB2Q29YYnJ5WkdJV2FDdl9qazAtTElBaV9yUnF1VExpNUdPd1lvRDZ1VFYzZFE?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: $6.17 tests resistance as Binance buyers lean long but volume stays thin Blockchain News",
+   "published": 1797664440,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797664860,
+   "id": "58a1405bca722973",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5526fa7dc0997e45": {
+   "title": "IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMXJkZlI4Tm1ObVJETFhKck5XZC1BWi1ZdVVadW1abG83dEdnZUNaR3l6NDhrRVZIRFBqcER1ZGVvWmdwVkVkUVV4UmMzSXdaNVNRWDhDOW1QSjdaNVBrNnhuR2pEMkprWDhzNmhGVkdfUS05NkZsTmpiOER4LWI3UUZrWmFNVzM1RzV2cnplQUpqU2hUTG5QSUdDXy0xby0xcEo4dk1sX1UyQ2pzQV90ODJUb0ZyR2xMQTNJamp1TW9qU2hfMDBEZnJ2T2xvNEE4QlBEZG1vRU1zUnZ1UE9J?oc=5",
+   "summary": "IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule TradingView",
+   "published": 1797663480,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797664860,
+   "id": "5526fa7dc0997e45",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
