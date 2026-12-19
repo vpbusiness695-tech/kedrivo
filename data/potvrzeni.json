@@ -69,17 +69,10 @@
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1797628277,
-   "until": 1797635477,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     90
-    ]
-   ],
-   "confirm_ts": 1797631200,
-   "confirm_price": 1528.14
+   "since": 1797639665,
+   "until": 1797646865,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
