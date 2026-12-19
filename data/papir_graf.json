@@ -16,15 +16,15 @@
    "risk_usd": 40.57,
    "notional": 2937.22,
    "entry_ts": 1797675075,
-   "checked": 1797680470,
+   "checked": 1797680895,
    "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment SOL +0,05 (19 zpráv za 24 h); trend: cena 60,09 $ nad 50h průměrem 57,75 $; RSI 14: 70",
    "quality": 83,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.79,
-   "last_price": 60.23,
+   "unrealized": 10.16,
+   "last_price": 60.34,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -6182,14 +6182,14 @@
   ],
   [
    1797678103,
-   2033.09
+   2038.46
   ]
  ],
  "next_id": 79,
  "streak_reset": 1797561840,
  "pause_until": 1797648240,
  "equity_last": [
-  1797680470,
-  2033.09
+  1797680895,
+  2038.46
  ]
 }
