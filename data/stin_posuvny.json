@@ -16,15 +16,15 @@
    "risk_usd": 39.58,
    "notional": 2435.1,
    "entry_ts": 1797637265,
-   "checked": 1797646862,
+   "checked": 1797647481,
    "reason": "„Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coin“; sentiment LINK +0,64 (10 zpráv za 24 h); trend: cena 7,830 $ nad 50h průměrem 7,615 $; RSI 14: 65",
    "quality": 97,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 27.15,
-   "unrealized": 57.84,
-   "last_price": 8.045,
+   "unrealized": 54.11,
+   "last_price": 8.021,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 19.79,
    "notional": 1297.53,
    "entry_ts": 1797637265,
-   "checked": 1797646862,
+   "checked": 1797647481,
    "reason": "„Cardano rose 3.83% to $0.124 on Dec. 17 as spot markets shifted to net inflows. - Pluang“; sentiment ADA +0,35 (8 zpráv za 24 h); trend: cena 0,1306 $ nad 50h průměrem 0,1282 $; RSI 14: 61",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 13.49,
-   "unrealized": 32.51,
-   "last_price": 0.1347,
+   "unrealized": 31.51,
+   "last_price": 0.1345,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -118,6 +118,63 @@
    "orig": "papir:89",
    "tp1_ts": 1797640500,
    "trail_best": 0.1352
+  },
+  {
+   "id": 161,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 42.47,
+   "sl": 41.892961365820646,
+   "sl_initial": 41.892961365820646,
+   "tp1": 43.33555795126903,
+   "tp2": 43.624077268358704,
+   "tp": 43.624077268358704,
+   "qty": 65.50020072959192,
+   "qty_open": 65.50020072959192,
+   "risk_usd": 41.66,
+   "notional": 2781.79,
+   "entry_ts": 1797647481,
+   "checked": 1797647481,
+   "reason": "„Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Trad“; sentiment LTC +0,47 (3 zpráv za 24 h); trend: cena 42,47 $ nad 50h průměrem 41,05 $; RSI 14: 70",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.95,
+   "last_price": 42.47,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Traders Union",
+   "fees": 1.390897,
+   "slippage": 0.556359,
+   "funding": 0.0,
+   "funding_ts": 1797647481,
+   "trailing": true,
+   "atr": 0.3846924227862358,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.3 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 41.66,
+   "orig": "papir:91"
   }
  ],
  "closed": [
@@ -11519,14 +11576,14 @@
   ],
   [
    1797645698,
-   2081.33
+   2074.65
   ]
  ],
- "next_id": 161,
+ "next_id": 162,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797646862,
-  2081.33
+  1797647481,
+  2074.65
  ]
 }

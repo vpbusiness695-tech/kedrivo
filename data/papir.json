@@ -1,6 +1,63 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 91,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 42.47,
+   "sl": 41.892961365820646,
+   "sl_initial": 41.892961365820646,
+   "tp1": 43.33555795126903,
+   "tp2": 43.624077268358704,
+   "tp": 43.624077268358704,
+   "qty": 65.50020072959192,
+   "qty_open": 65.50020072959192,
+   "risk_usd": 41.66,
+   "notional": 2781.79,
+   "entry_ts": 1797647481,
+   "checked": 1797647481,
+   "reason": "„Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Trad“; sentiment LTC +0,47 (3 zpráv za 24 h); trend: cena 42,47 $ nad 50h průměrem 41,05 $; RSI 14: 70",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.95,
+   "last_price": 42.47,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Traders Union",
+   "fees": 1.390897,
+   "slippage": 0.556359,
+   "funding": 0.0,
+   "funding_ts": 1797647481,
+   "trailing": false,
+   "atr": 0.3846924227862358,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.3 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 41.66
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -7164,14 +7221,14 @@
   ],
   [
    1797645698,
-   2083.21
+   2081.26
   ]
  ],
- "next_id": 91,
+ "next_id": 92,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797646862,
-  2083.21
+  1797647481,
+  2081.26
  ]
 }
