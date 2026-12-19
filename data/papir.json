@@ -16,15 +16,15 @@
    "risk_usd": 41.66,
    "notional": 2781.79,
    "entry_ts": 1797647481,
-   "checked": 1797659478,
+   "checked": 1797660097,
    "reason": "„Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Trad“; sentiment LTC +0,47 (3 zpráv za 24 h); trend: cena 42,47 $ nad 50h průměrem 41,05 $; RSI 14: 70",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 22.94,
-   "last_price": 42.85,
+   "unrealized": 18.36,
+   "last_price": 42.78,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 20.83,
    "notional": 1461.93,
    "entry_ts": 1797648668,
-   "checked": 1797659478,
+   "checked": 1797660097,
    "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,21 (17 zpráv za 24 h); trend: cena 0,7884 $ nad 50h průměrem 0,7655 $; RSI 14: 69",
    "quality": 80,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.34,
-   "last_price": 0.7934,
+   "unrealized": 7.78,
+   "last_price": 0.7931,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 10.42,
    "notional": 878.81,
    "entry_ts": 1797649709,
-   "checked": 1797659478,
+   "checked": 1797660097,
    "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment BNB +0,72 (1 zpráv za 24 h); trend: cena 449,54 $ nad 50h průměrem 438,05 $; RSI 14: 68",
    "quality": 94,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.12,
-   "last_price": 454.01,
+   "unrealized": 6.95,
+   "last_price": 453.41,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -163,8 +163,8 @@
      "why": "BTC za 4 h +2.8 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.42
@@ -7345,14 +7345,14 @@
   ],
   [
    1797657676,
-   2122.61
+   2116.3
   ]
  ],
  "next_id": 94,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797659478,
-  2122.61
+  1797660097,
+  2116.3
  ]
 }
