@@ -1,5 +1,5 @@
 {
- "next_id": 278,
+ "next_id": 279,
  "items": {
   "68": {
    "coin": "BTC",
@@ -23993,6 +23993,114 @@
    "closed_ts": 1797640279,
    "tracked": true,
    "trade_id": 265
+  },
+  "278": {
+   "coin": "BNB",
+   "direction": "long",
+   "quality": 66,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 14.0,
+    "RSI": 1.7,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 14",
+   "entry": 447.36,
+   "sl": 442.59015305987185,
+   "tp1": 454.5147704101922,
+   "tp2": 456.89969388025634,
+   "tp": 456.89969388025634,
+   "sl_dist": 4.769846940128152,
+   "qty": 1.7895580108128126,
+   "notional": 800.5766717172199,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment BNB +0,65 (2 zpráv za 24 h)",
+    "trend: cena 447,36 $ nad 50h průměrem 437,06 $ (+2,36 %)",
+    "RSI 14: 70",
+    "ATR 14 h: 3,180 $ (0,71 %)",
+    "riziko trhu: 🟡 Střední (38/100)"
+   ],
+   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment BNB +0,65 (2 zpráv za 24 h); trend: cena 447,36 $ nad 50h průměrem 437,06 $; RSI 14: 70",
+   "news": [
+    {
+     "title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.716,
+     "count": 2
+    },
+    {
+     "title": "1 BNB to UGR - Binance Coin to UNITED GOLD RESERVE Live Exchange Rate - Bleap",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TMWU4a2xHWnNiWFdlOVF1NTF6QU5QcjFaN0pjZlBTZEpjVVZyNnh6a3llUkh0VW40R3JDMWxSRVlLbV9laHExXzdud0xUWjlCb0tBVkNoUXNYZw?oc=5",
+     "source": "Google News: BNB",
+     "score": 0.158,
+     "count": 8
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 442,59 $ nebo se hodinová svíčka uzavře pod 50h průměrem 437,06 $.",
+   "ts": 1797641472,
+   "valid_until": 1797648672,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 437.06197999999995,
+   "rsi": 69.50105660123978,
+   "signal_type": "zpravy",
+   "atr": 3.1798979600854342,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 15,
+    "winrate": 40.0,
+    "winrate_low": 22.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 15/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 800.58
+   },
+   "id": "278",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797641472
   }
  }
 }
