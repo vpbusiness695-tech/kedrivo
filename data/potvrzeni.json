@@ -48,32 +48,18 @@
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
-   "since": 1797631301,
-   "until": 1797638501,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     89
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797665482,
+   "until": 1797672682,
+   "status": null,
+   "trades": []
   },
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1797637878,
-   "until": 1797645078,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     91
-    ]
-   ],
-   "confirm_ts": 1797642000,
-   "confirm_price": 42.56
+   "since": 1797665482,
+   "until": 1797672682,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
