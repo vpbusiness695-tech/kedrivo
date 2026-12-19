@@ -88,17 +88,10 @@
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
-   "since": 1797633083,
-   "until": 1797640283,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     88
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797652890,
+   "until": 1797660090,
+   "status": null,
+   "trades": []
   },
   "BNB-short": {
    "coin": "BNB",
