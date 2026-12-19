@@ -1,5 +1,5 @@
 {
- "next_id": 280,
+ "next_id": 281,
  "items": {
   "68": {
    "coin": "BTC",
@@ -24220,6 +24220,117 @@
    "closed_ts": 1797648066,
    "tracked": true,
    "trade_id": 271
+  },
+  "280": {
+   "coin": "XRP",
+   "direction": "long",
+   "quality": 80,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 22.5,
+    "RSI": 2.4,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 22",
+   "entry": 0.788352,
+   "sl": 0.7782147936653795,
+   "tp1": 0.8035578095019308,
+   "tp2": 0.8086264126692411,
+   "tp": 0.8086264126692411,
+   "sl_dist": 0.010137206334620525,
+   "qty": 3436.325142081488,
+   "notional": 2709.0337984102257,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment XRP +0,21 (17 zpráv za 24 h)",
+    "trend: cena 0,7884 $ nad 50h průměrem 0,7655 $ (+2,99 %)",
+    "RSI 14: 69",
+    "ATR 14 h: 0,0068 $ (0,86 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
+   ],
+   "reason_short": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,21 (17 zpráv za 24 h); trend: cena 0,7884 $ nad 50h průměrem 0,7655 $; RSI 14: 69",
+   "news": [
+    {
+     "title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.716,
+     "count": 3
+    },
+    {
+     "title": "Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.96,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7782 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7655 $.",
+   "ts": 1797648668,
+   "valid_until": 1797655868,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.7654807800000001,
+   "rsi": 68.91243577578292,
+   "signal_type": "zpravy",
+   "atr": 0.006758137556413683,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 30,
+    "winrate": 50.0,
+    "winrate_low": 35.6,
+    "kelly": null,
+    "why": "zatím neověřeno – 30/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2709.03
+   },
+   "id": "280",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    4824
+   ],
+   "checked_ts": 1797648668,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>0,7884 $</b>\nStop-loss: <b>0,7782 $</b> (1,5 × ATR)\nCíl 1: <b>0,8036 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8086 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 30/50 obchodů)</b>\nPozice: 3 436,32514 XRP ≈ 2 709,03 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2lJLUxEN2U4RFBTTFlKeGVQZ1hNYUN2RkNQNVB2M2VSWmwxcWRGd0Z3WDRqemVOTXlIMll0ZHVYeXB1a0o1WHYzYWYzM3YwYkluTFc3WUZuNW5xYkxvYU5PTEhtSFpXT0RiRDBFTzlyWHlzMFZQWlBORF9Gd2pnQXhwZUxJbXVHYUVkX3hDWERQZUF6N2l3bFZMb1E3SmtMSDRXc2sxeW5COHVa0gGyAUFVX3lxTE82enpndHAycGVjUWN5cGo5dHZ5RUVQX3Z6OFNlWU8xbnFHRExCdE5NRTlzc1Z4STJtQ0hocmN6U3FJdWk2NnFadG5EeXBMa2Y1TWtYMFZiMmZwNnVsdDA2Rjd1MjdoT0JXSWNPYmVWQTRJWUNfRFRjNUs2czY3c0htWTV6aVhUQUR6VTFiNWh5ZVVPUDhibVRzLW9RbWlsRm5OZTk2RDFvOWtrQ1RDNUg0aVE?oc=5\">BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia</a> (Google News: ethereum, +0,72, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5\">Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance</a> (Google News: XRP, +0,96)\n• sentiment XRP +0,21 (17 zpráv za 24 h)\n• trend: cena 0,7884 $ nad 50h průměrem 0,7655 $ (+2,99 %)\n• RSI 14: 69\n• ATR 14 h: 0,0068 $ (0,86 %)\n• riziko trhu: 🟢 Nízké (29/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7782 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7655 $.\n⏳ Platí do 05:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 30×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: BNB long se skóre 90 – RSI 73 je překoupené\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

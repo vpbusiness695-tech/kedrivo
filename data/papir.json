@@ -16,15 +16,15 @@
    "risk_usd": 41.66,
    "notional": 2781.79,
    "entry_ts": 1797647481,
-   "checked": 1797648066,
+   "checked": 1797648668,
    "reason": "„Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Trad“; sentiment LTC +0,47 (3 zpráv za 24 h); trend: cena 42,47 $ nad 50h průměrem 41,05 $; RSI 14: 70",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 12.46,
-   "last_price": 42.69,
+   "unrealized": 3.29,
+   "last_price": 42.55,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,6 +56,62 @@
     }
    },
    "base_risk_usd": 41.66
+  },
+  {
+   "id": 92,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.788352,
+   "sl": 0.7782147936653795,
+   "sl_initial": 0.7782147936653795,
+   "tp1": 0.8035578095019308,
+   "tp2": 0.8086264126692411,
+   "tp": 0.8086264126692411,
+   "qty": 1854.4120662216867,
+   "qty_open": 1854.4120662216867,
+   "risk_usd": 20.83,
+   "notional": 1461.93,
+   "entry_ts": 1797648668,
+   "checked": 1797648668,
+   "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,21 (17 zpráv za 24 h); trend: cena 0,7884 $ nad 50h průměrem 0,7655 $; RSI 14: 69",
+   "quality": 80,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.02,
+   "last_price": 0.788352,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
+   "fees": 0.730965,
+   "slippage": 0.292386,
+   "funding": 0.0,
+   "funding_ts": 1797648668,
+   "trailing": false,
+   "atr": 0.006758137556413683,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.83
   }
  ],
  "closed": [
@@ -7221,14 +7277,14 @@
   ],
   [
    1797645698,
-   2095.67
+   2085.48
   ]
  ],
- "next_id": 92,
+ "next_id": 93,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797648066,
-  2095.67
+  1797648668,
+  2085.48
  ]
 }
