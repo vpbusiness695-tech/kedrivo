@@ -16,15 +16,15 @@
    "risk_usd": 20.83,
    "notional": 1461.93,
    "entry_ts": 1797648668,
-   "checked": 1797670265,
+   "checked": 1797670889,
    "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment XRP +0,21 (17 zpráv za 24 h); trend: cena 0,7884 $ nad 50h průměrem 0,7655 $; RSI 14: 69",
    "quality": 80,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 16.72,
-   "last_price": 0.798,
+   "unrealized": 15.24,
+   "last_price": 0.7972,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.42,
    "notional": 878.81,
    "entry_ts": 1797649709,
-   "checked": 1797670265,
+   "checked": 1797670889,
    "reason": "„BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinped“; sentiment BNB +0,72 (1 zpráv za 24 h); trend: cena 449,54 $ nad 50h průměrem 438,05 $; RSI 14: 68",
    "quality": 94,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.89,
-   "unrealized": 11.8,
-   "last_price": 455.56,
+   "unrealized": 11.97,
+   "last_price": 455.73,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -113,6 +113,62 @@
    },
    "base_risk_usd": 10.42,
    "tp1_ts": 1797666660
+  },
+  {
+   "id": 94,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1567.44,
+   "sl": 1547.1217740091083,
+   "sl_initial": 1547.1217740091083,
+   "tp1": 1597.9173389863377,
+   "tp2": 1608.0764519817835,
+   "tp": 1608.0764519817835,
+   "qty": 0.47676238446169455,
+   "qty_open": 0.47676238446169455,
+   "risk_usd": 10.73,
+   "notional": 747.3,
+   "entry_ts": 1797670889,
+   "checked": 1797670889,
+   "reason": "„Crypto ETF News: Bitcoin and Ether Funds Split as Market Prices Rally - CoinGabbar“; sentiment ETH +0,17 (49 zpráv za 24 h); trend: cena 1 567 $ nad 50h průměrem 1 503 $; RSI 14: 65",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.52,
+   "last_price": 1567.44,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Crypto ETF News: Bitcoin and Ether Funds Split as Market Prices Rally - CoinGabbar",
+   "fees": 0.373648,
+   "slippage": 0.149459,
+   "funding": 0.0,
+   "funding_ts": 1797670889,
+   "trailing": false,
+   "atr": 13.54548399392779,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.73
   }
  ],
  "closed": [
@@ -7365,14 +7421,14 @@
   ],
   [
    1797670265,
-   2173.8
+   2171.97
   ]
  ],
- "next_id": 94,
+ "next_id": 95,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797669658,
-  2176.29
+  1797670889,
+  2171.97
  ]
 }

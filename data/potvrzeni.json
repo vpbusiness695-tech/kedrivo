@@ -58,18 +58,23 @@
    "direction": "long",
    "since": 1797665482,
    "until": 1797672682,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797670800,
+   "confirm_price": 43.46
   },
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1797639665,
-   "until": 1797646865,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1797642000,
-   "confirm_price": 1543.44
+   "since": 1797670889,
+   "until": 1797678089,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     94
+    ]
+   ]
   },
   "LINK-long": {
    "coin": "LINK",
@@ -144,8 +149,10 @@
    "direction": "long",
    "since": 1797661267,
    "until": 1797668467,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
@@ -167,8 +174,10 @@
    "direction": "long",
    "since": 1797662471,
    "until": 1797669671,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
