@@ -16,15 +16,15 @@
    "risk_usd": 41.66,
    "notional": 2781.79,
    "entry_ts": 1797647481,
-   "checked": 1797647481,
+   "checked": 1797648066,
    "reason": "„Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Trad“; sentiment LTC +0,47 (3 zpráv za 24 h); trend: cena 42,47 $ nad 50h průměrem 41,05 $; RSI 14: 70",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.95,
-   "last_price": 42.47,
+   "unrealized": 12.46,
+   "last_price": 42.69,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -7221,14 +7221,14 @@
   ],
   [
    1797645698,
-   2081.26
+   2095.67
   ]
  ],
  "next_id": 92,
  "streak_reset": 1797550786,
  "pause_until": 1797637186,
  "equity_last": [
-  1797647481,
-  2081.26
+  1797648066,
+  2095.67
  ]
 }
