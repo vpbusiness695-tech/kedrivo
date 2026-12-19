@@ -1,104 +1,5 @@
 {
  "articles": {
-  "393c69820859244c": {
-   "title": "Chainlink Price Rebound Tests $7.44 amid Bearish Daily Trend - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUVVOHFJa3hMbkt6ZzR2OFcwWV9PRVVzVVpJcUJBY1RmUzJrdUVoeDBscm14YV9zRWdvQTlpbHR5XzdHVi0xSFE1ZXVVdEluMU0zcFFtb2lYcUcwMXFENGNkTWYyMXlxeC1HTGFWNjV2MUdfaWprSUJSU0dUTlN5RDdjNFJuOENIVFhvZFBfM1BKYUVSSU1rOVhNaHBOQQ?oc=5",
-   "summary": "Chainlink Price Rebound Tests $7.44 amid Bearish Daily Trend The Cryptonomist",
-   "published": 1797488617,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797489073,
-   "id": "393c69820859244c",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebound"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a1f6c358136fcca": {
-   "title": "Cardano Price Rebounds in December as Bearish Trend Persists - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDhjcWlyejhGd3VpWlZxUkNtWmtwSzZKZTZIQ3BrQjhLNmFpd1JQd3A1ZWVyVTV0ck1BODJCa1h4eDhnb0laYmpQalo1d3E4a1VwV2ZqMmh3d01vWFFDZjdXR2hDMjd0OEJBenhVNHdsWTE2MEhnRHYtemhyaHFwMnJRV2FFbENHWGUzM1pPUUE4YXFqNlpHc1Z1dw?oc=5",
-   "summary": "Cardano Price Rebounds in December as Bearish Trend Persists The Cryptonomist",
-   "published": 1797488855,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797489664,
-   "id": "7a1f6c358136fcca",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebounds"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a799b1ab2c48cb2d": {
-   "title": "Synthetix (SNX) in 2026: Current Exchange, Legacy Staking, Governance, Protocol Risks and Indian Tax - TaxGuru",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdUE4MFhUT3NMT3pSMmFkeHUzQTB2cGFaeWpKNU14ZHRVZlE5MVZ1SjRxWUxEaUdwclI2elZ4QkZSb21OSkp2ODJrRmM3Q1NCcVY1ZDB5eUlzdXdSSWNOWWF6cEJsNUZUMW1zY05KRXQ0VlBKdmZSLUxPWi1wLU9XSUp3Qjhhc0F2elpXb09hR1R6WDRqaktORHo2NWJPa2gzSkpZdFRqb21SdkE3X0NqSlRwTzV6bVZxVmJINEVaMXJtYkh3?oc=5",
-   "summary": "Synthetix (SNX) in 2026: Current Exchange, Legacy Staking, Governance, Protocol Risks and Indian Tax TaxGuru",
-   "published": 1797488983,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797489664,
-   "id": "a799b1ab2c48cb2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "428b1700fd182409": {
-   "title": "Chainlink Tests $7.44 as Daily Chart Remains Below Key Averages - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xOEJXX2FJcDRCQTduY1dBekppcy1QeGxZVHIxNHpEZHppdzRMSU5PZm8xWnllTmx3NE54RjhjYVpZcWk2ZmtyNXJkNmI1aUluem91N2VJOWtkZw?oc=5",
-   "summary": "Chainlink Tests $7.44 as Daily Chart Remains Below Key Averages www.tokenpost.com",
-   "published": 1797488767,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797489664,
-   "id": "428b1700fd182409",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4542509a51f683d6": {
-   "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGwxdkxfa0wycy1RVTBUaDR5bFZxRjdRcFNOV1NBU09pczdEQ3dyWUQwcDBqZkFLa2oyNnl3Y01hbFFERGNRYUx6M2RVRENBNWZVQWh2bjk2RV9kSHpFN2VHcVNqUFNMVkJXaFNwa3Q2SFVnVlR5MUdlRWNZX0ROeDhhSS1ra2xlZU1aRnhRWmFWMmQtSC1WazVUT0x2RnVvakdsRDgwU0tFWjRlRXRIMTdVeEZQeEZ5bWxEWDM2eDM5akZPVTVmLTkyUjZmeG04OGNkbUNwaTdmeDRNTFJKYnBIa21kT3V5aU9uMklyeFdFNEo0QUd2UTdzcVRJdW0yMUE?oc=5",
-   "summary": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. The Motley Fool",
-   "published": 1797488522,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797489664,
-   "id": "4542509a51f683d6",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "4c202059051fd7af": {
    "title": "Curve adds Chainlink to strengthen cross-chain governance - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0ptX1NUS1AtYkhvWWkyRmdBeTFvbjVpSWJ4QW13Q01tZWxlMGJOWVJNNl96MmVoR3FUbWRUSW93aWltVV9CRG1hYi1JUk5rMTRuRnNhZ1luOTRoR2ZTNHlTNDVSYkxkTF9fUE1oR05VbHZtU0VqVGxpbVRYSU5lOXlyb0R4dWczeFFISmQ0X3k?oc=5",
@@ -733,23 +634,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4a7d048f5443475a": {
-   "title": "2026 crypto year in review: A challenging market, a transforming financial system - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3dOVDBBd2JtUmIyYkp0YUIwQmY5X3htdFIyVUt4eWd2MkFrY1Jyei16MkpMODJHQXFMamcxYkhkTndxOXFPOHlpQ0FxUHgwWjZtRnY2UXhaRDdUS1pDdlZwQ3BsS2dWRC1GV2hKZmF0X0FXSHV0X3BBRnlrSFFTSndNQThSTHBMTXo2d2Q1aUhHVEY5cjhEN0ZwdUw4Mll2VnlUNUtmWHM2Rzg5ejhpNDVHRk1NaVk?oc=5",
-   "summary": "2026 crypto year in review: A challenging market, a transforming financial system Moomoo",
-   "published": 1797488967,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797493254,
-   "id": "4a7d048f5443475a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c19fe5913ca85b00": {
    "title": "Silver Price Forecast: XAG/USD rises above $43.20 despite global central bank hike odds - FXStreet",
@@ -5840,23 +5724,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1e3222f7dc301e54": {
-   "title": "Binance Plans Ukraine Entry, Aims to Secure License Next Year - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16RHRUalBUbFlUcUEtTng2SHNsU0JSRThyR20ya0g1VGdaNnQybWJzM1VSNjBvckotLXJvVVhfU2d3cEZDM1NaSDVuYzZoT0RRMk84Tw?oc=5",
-   "summary": "Binance Plans Ukraine Entry, Aims to Secure License Next Year bloomingbit",
-   "published": 1797488596,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797510679,
-   "id": "1e3222f7dc301e54",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -25656,25 +25523,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "e57626bcf142320f": {
-   "title": "1 ALPA to BNB - Alpaca City to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVbVBIVGtZRlBxUl9YWlZWbFNnVFptek1NUHliLUlfN3RSMlh0MEtDclk3TjN0V0FPV0tMa2xFLWRtckdQeWlDNG5WemItRWVrUHp1eG9zRTVJNjA?oc=5",
-   "summary": "1 ALPA to BNB - Alpaca City to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797488984,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797556256,
-   "id": "e57626bcf142320f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "64a1fb39aa2fe7c2": {
    "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQkJBX2xGUGx5N20zWVY3Q2RjRmZHZ1ZWT3hBdTdnM2xPOUFqUVNUMlNpNjlfMzhvMi1uY3hUOUJ0TGx3OHZ4UHl4QWVwYmFlbWZ3SnplbFpZQlVVd1RTbUZLMkV1alhZUy1QV25EX0dSWm9SMTRuUVVZNXZraXJHQ09jX1YzX0stVnNvQW1CeGk?oc=5",
@@ -35309,7 +35157,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3f620418d13c8eb4": {
    "title": "10 XRP to PIEVERSE - Ripple to Pieverse Token Live Exchange Rate - Bleap",
@@ -35666,7 +35514,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "53d461dac395375c": {
    "title": "1 BNB to ORDYNALS - Binance Coin to ordynals Live Exchange Rate - Bleap",
@@ -36331,7 +36179,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "46f33f2d749d8291": {
    "title": "1 INTISMERAN to SOL - The Cancer Vaccine to Solana Live Exchange Rate - Bleap",
@@ -36388,7 +36236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3571914692a33e94": {
    "title": "0.5 XRP to ZEC - Ripple to Zcash Live Exchange Rate - Bleap",
@@ -36637,7 +36485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "019bc3fb8e2d1124": {
    "title": "1 BROCCOLI to SOL - Broccoli to Solana Live Exchange Rate - Bleap",
@@ -37229,7 +37077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b2666ee238010bab": {
    "title": "XRP price at Dec 18, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -37267,7 +37115,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "08c8c4275575e5e0": {
    "title": "1 XRP to MTV - Ripple to MultiVAC Live Exchange Rate - Bleap",
@@ -37695,7 +37543,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "9cedcf46e8cf4bfc": {
    "title": "1,000 HYPE to SOL - Hyperliquid to Solana Live Exchange Rate - Bleap",
@@ -39137,7 +38985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a92ba7ec232f524a": {
    "title": "1 POPPY to XRP - Justice For Poppy to Ripple Live Exchange Rate - Bleap",
@@ -43320,7 +43168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0b272e3b621267d6": {
    "title": "1 X to XRP - XAI to Ripple Live Exchange Rate - Bleap",
@@ -44406,7 +44254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "6fa974998635c8b1": {
    "title": "Bitcoin Taproot transaction share falls to about 7% from 66% Ordinals peak - Crypto Briefing",
@@ -45621,7 +45469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "890c2733d28da1b4": {
    "title": "Bitcoin Rebounds Near $44,000 Amid $1.06 Billion in ETF Outflows: 9 outlets compared - NewsCord",
@@ -47425,7 +47273,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e11686d710ab0580": {
    "title": "1,000 ADA to USDT - Cardano to Tether Live Exchange Rate - Bleap",
@@ -47711,7 +47559,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fe69a19aec88f29e": {
    "title": "Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Traders Union",
@@ -54671,7 +54519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0fc84179694b80c6": {
    "title": "Ether reclaims second spot with $175B market value, ahead of Tether’s USDt stablecoin - Cryptonews.net",
@@ -54733,7 +54581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 8
   },
   "ec45708a5b590a76": {
    "title": "Prediction: Could XRP Ever Be Worth $20? - 24/7 Wall St.",
@@ -55123,7 +54971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "4bb30ee305b5cce6": {
    "title": "1 SOL to HUG - Solana to hug Live Exchange Rate - Bleap",
@@ -55142,7 +54990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "52068315f856d68f": {
    "title": "XRP price at Dec 18, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -55887,7 +55735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "249d75c6ca8828f5": {
    "title": "Prediction: Could XRP Ever Be Worth $20? - Yahoo Finance",
@@ -56734,7 +56582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7228ae768030dd7b": {
    "title": "1 SI to BNB - Social Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -57670,7 +57518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "69d1284a2d1a79c5": {
    "title": "1 TAIKO to XRP - Taiko to Ripple Live Exchange Rate - Bleap",
@@ -57708,7 +57556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "56d0b7b25607215e": {
    "title": "5 USD1 to XRP - USD1 to Ripple Live Exchange Rate - Bleap",
@@ -58766,7 +58614,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "937a04d01e3f22ac": {
    "title": "1 XMAS to SOL - XMAS to Solana Live Exchange Rate - Bleap",
@@ -59060,7 +58908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "96e421b05b529847": {
    "title": "1 NEMOCHONK to XRP - NemoChonk to Ripple Live Exchange Rate - Bleap",
@@ -59790,7 +59638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2a4f487aafc422f3": {
    "title": "1 $1 to XRP - 一哥 to Ripple Live Exchange Rate - Bleap",
@@ -61552,7 +61400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9cb36640fc41add9": {
    "title": "1 NVIDIA to BNB - NVIDIA MEME Token to Binance Coin Live Exchange Rate - Bleap",
@@ -62132,7 +61980,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4c8851a65bb9e891": {
    "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wa... - seMissourian",
@@ -62149,7 +61997,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "518c4e33a6b851f3": {
    "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
@@ -62285,7 +62133,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "de289ad7650da89b": {
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
@@ -62922,7 +62770,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "a45bc2e6fcebb9c2": {
    "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - Madison Courier",
@@ -62939,7 +62787,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5940f99a10512f0e": {
    "title": "Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News",
@@ -63097,7 +62945,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "13d0ae2a1415748f": {
    "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Miami Herald",
@@ -63112,6 +62960,124 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "6529988d9b85249f": {
+   "title": "Can Solana clear $55.90 while its daily trend stays bearish? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NMnRNOUk2NGhOUkk0QUE2MDRVOFBrM083ZkotX1FsdlRHMVhsdGYyRVNDRzFLVmJ3VnItcnJqbVhLM3E1THFJM2drZDIteHNzSkgzQ3hyTUFiOEk?oc=5",
+   "summary": "Can Solana clear $55.90 while its daily trend stays bearish? Cryptonews.net",
+   "published": 1797633651,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797661889,
+   "id": "6529988d9b85249f",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07f4dc82883ab528": {
+   "title": "Solana advances while buyers maintain dominance despite overbought conditions - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbV9VQ012cGtiTFVqZHEyVUdyaDZ1QnlsSUUzVjhTSi1VLTI0aWhXYUtxNHgycE5PZzNablR2cVB3UGJjaXhZQnY2OWRuNFM0c1lMRW1WcVRpU21KNEpkdkVLdHBuYzFPak04TGRyOGtuQ0s0NGZXSl9FVk05RUZZNWEyNXhmd2U3bU5NNnVvbUJPOXkyZ0EyUGo1eTdoazJHYlE?oc=5",
+   "summary": "Solana advances while buyers maintain dominance despite overbought conditions Traders Union",
+   "published": 1797661767,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797661889,
+   "id": "07f4dc82883ab528",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2b841cf2e1ff3f1": {
+   "title": "Cardano Price Forecast: ADA extends recovery amid mixed signals - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFA2YnZueTlHcFZIb2xiXzN5blhrSjhZNGE5NDh3LUZFMkI0VlA4TFdxN1NVd0wzb0xfcWhYS1JDMTJsa1hQQWMxcDFhMWE5MVZLdGlDY3FLaU83SnpCRjc2Q0dibzMxb0k0YTktZUdSOU9ya3N2ejBFUTFSUGJBaUtDOA?oc=5",
+   "summary": "Cardano Price Forecast: ADA extends recovery amid mixed signals Mitrade",
+   "published": 1797577329,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797661889,
+   "id": "b2b841cf2e1ff3f1",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c3a631d5506054e": {
+   "title": "Cardano needs an hourly close above $0.1362 to confirm rebound - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdDZXeWhPVGtpWk1ON2FuQWEtZEF2RDZsTERvOHh5RzUtYXRjaHg4aEdIUTk5Q0d4TDZYcEExY1h5MGZoeE82dnhaR0hXQk5SWlgzbFJsdjlmaUFOTjJQdHdjenNwV0ZxRHpTX3VJUTYzZU5nYWFNYjc5YlBrLXFURGpnc2F5ZlRNd3BsRERWbWFUckNFM0xWOURENGZjZy1TdEdiZw?oc=5",
+   "summary": "Cardano needs an hourly close above $0.1362 to confirm rebound The Cryptonomist",
+   "published": 1797661547,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797661889,
+   "id": "3c3a631d5506054e",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b7105797381ca264": {
+   "title": "Chainlink Price Tests $8 amid Mixed Momentum - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTBQeUVLZEo5X1BUbTEwSlJWQWZvcUJGbmRQYUR2WmZxYUlVYjFEeWh1VC01MmprcTNEc2s1S25qLURsdW5GdFJlOFR0WWxRbElBcGhqQmNmZ3FxLVl6UmMxemxmWFp4cEJBNHlyLUlCMERPSmFNRFRiYzh3YkwzQUNqSlNFd0hYNWZ6Szk4ZEdLTTRhYlY3WEY4SGJnSW1YRWRnNkhlMA?oc=5",
+   "summary": "Chainlink Price Tests $8 amid Mixed Momentum The Cryptonomist",
+   "published": 1797661237,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797661889,
+   "id": "b7105797381ca264",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d715111a04558213": {
+   "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - Bozeman Daily Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNck43aGpXVUFDSDVnVGV3V2c4N1hwaGJvdFNPd05KVnkxQUkyVHBTWlRadXZER3FaX0lUVHkzY2hDV3hnV1ZTNFVtU3R0eVoxLWpHSkhXM3JVakN3OUdvdndNdVY5T0h6aV9RQXFnTG1sb3A4clpkZmx3eURyRkZIT2h1Vm41ck53cGhFVGZiYnJIRERZOEF4ZmFHR1BXeHdGaGlOaUREbVNrcmN1NHFvakgxVUlKcjNhWU5hdzlpN0xraEd0U2NJcm5pN1JyNXlTdlhLRlpiTlZqalc4XzVGdlV0WGlGbnh5VE5ubjJlcjQyWlI0akRHUmR0OEVQdVU4WTd3Y0R0SQ?oc=5",
+   "summary": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy Bozeman Daily Chronicle",
+   "published": 1797656406,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797661889,
+   "id": "d715111a04558213",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 4
