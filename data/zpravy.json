@@ -23,27 +23,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d9c4a3d312f01e00": {
-   "title": "Indonesian Rupiah gains as US Dollar declines despite hawkish Fed outlook - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlNBS043T3VXWW9FWG5qTldJOXFSS2k0dlZUamJLM3FfbU4xenp3TVVoS0x5RVRLR0ZUY1B3TEhFS0UxNU5Gb2tKMVQ1VnpkZVdLNXRjTldHU2owUTgzX3JncUNqcGo4eC1hSWNmc2tJaGxieFcxMWFrZm84UlpCbF9QWkJmbHhWVkdYYjJKSXo5elFMY1hiNS1KZXFpbDVYdHg4cGROUzZkTXZyamNYM3NkZnRkVVU?oc=5",
-   "summary": "Indonesian Rupiah gains as US Dollar declines despite hawkish Fed outlook FXStreet",
-   "published": 1797571908,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797572460,
-   "id": "d9c4a3d312f01e00",
-   "score": -0.678,
-   "words": [
-    "declines",
-    "gains",
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7eed4f3b1d9aa18d": {
    "title": "Chainlink rebounded from $6.71, but the article... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmdXWHg4YkdxbWZhQXRCNWI4Xy1JOHdBQ3dHeEJVRUg4YnFMTjU5NG0wV3o3YTE3bHNILTM1c0pnTmpJUU5RMHVuZkxJdkhZM3kyMm40UlBQd2tNVjNWNkE0VF9Bc1ZteDEwUDR5VlZ4VGxMVUhRN2wtLVdLTlBIWnNaeEl1SWZiYmc?oc=5",
@@ -2727,25 +2706,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "019bc3fb8e2d1124": {
-   "title": "1 BROCCOLI to SOL - Broccoli to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44MmpuNmlpWjVFLVU2Q19QVWFhQk1pcVB0MlJWQTFNc192VldzVTZoVVR4UWpOSEJNa28wTzBiTzhkRHpYMWUtZDB0dVpiWlpFdzc1dzhxYTB4M0ZDM1I5ZkRmWDZXVW1CaWpyMw?oc=5",
-   "summary": "1 BROCCOLI to SOL - Broccoli to Solana Live Exchange Rate Bleap",
-   "published": 1797572226,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797586877,
-   "id": "019bc3fb8e2d1124",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "d8aabccb0bc83b2f": {
    "title": "Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YU2hDUi1SNnp5blJxd3VjX3BnS0JsQ1JKeTdhQzdTd1pHUTRTS0l2UUVfMXJjMmxHQkVyRDF6Ti1FdlNIdjMtODhaUmhVdWNDd1JxenVleFU0bmhLUkRZS0lpMlJicVVlTFlJT3JnYXJxSmpWdVE?oc=5",
@@ -3424,25 +3384,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "cd2013db1556190b": {
-   "title": "1 FEVO to BNB - Flappy bird evolution to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOREVwSFBwMFdGN2Q0eC1SQ2RXWVZNWTVCZ2RJVDA5Y2FxQjZhWkJSU3FlcWNjWEZNWm5seVlDX0VxdDc2YmkwN0YzVjBvRTcxb0U1Y252ODJpQWM?oc=5",
-   "summary": "1 FEVO to BNB - Flappy bird evolution to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797572361,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797588667,
-   "id": "cd2013db1556190b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "7ddefcda0af4027c": {
    "title": "Monaco adopts new legislation regulating crypto-asset services - Riviera Radio",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNW8zUkkyd1NxOTdRR3I1R0lyMlRyS2s0MU1zR0hhRm1yS0FRWU5xQXk4b2VGYzlzY3ppMlZGNGVSNE51eDBPeElqLWV3eGxBNWFIcU1wWUNsdTNwbGVkNzBGajJZODRNNThXLWQ2N0FfUTdiZ3VOR0Y5c3JNc2hpYnBZbzRLa2ZMSXNhLWxPU2Y3aTY2R0dldkttSGEzX1R0X0pQbEtnWnJkaURVSlE?oc=5",
@@ -3516,25 +3457,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "9cedcf46e8cf4bfc": {
-   "title": "1,000 HYPE to SOL - Hyperliquid to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5veUgtRjJ1YlNEamtVSTBoMkEtaHZObW9xVEVqemRwcGZfbWswSWdlbXdTVlgzcXF5S1lwcEtvMzNIZDZNbERVY25YbUp1cDVjcXBtanZsMF9LME5uVWFHNE9fcld3SlhIOGdz?oc=5",
-   "summary": "1,000 HYPE to SOL - Hyperliquid to Solana Live Exchange Rate Bleap",
-   "published": 1797571950,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797589267,
-   "id": "9cedcf46e8cf4bfc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "f8c0b541fd24ee18": {
    "title": "Daniel Keller Retirement: Flux Co-Founder Steps Down as CEO - CoinGabbar",
@@ -8444,25 +8366,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "23a3b93ff4c15dee": {
-   "title": "1 POPDOG to SOL - POPDOG to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SbktLTE9NWmdqRUE0U3FlYkZGV2xBenRLOWJjZm8wRmJGZUtLeUVNODBFSmRWeGZ2Zm9ZNlZNVDVHcVRIRFpYWFItaGFELXRQd21JMDVyRmhNLTYyNk5RMDNhWG5FSjQ?oc=5",
-   "summary": "1 POPDOG to SOL - POPDOG to Solana Live Exchange Rate Bleap",
-   "published": 1797572349,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797603679,
-   "id": "23a3b93ff4c15dee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "8280779d646f78d9": {
    "title": "Binance’s He Yi admits crypto confidence crisis, bets on tokenized IPOs - CryptoRank",
@@ -53675,6 +53578,139 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "76d42f1359192e94": {
+   "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short",
+   "link": "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/",
+   "summary": "RLUSD keeps its existing status as the DIFC puts a reserve test in the definition used for certain stablecoin payments and trade settlement. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797744610,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797745171,
+   "id": "76d42f1359192e94",
+   "score": 0.05,
+   "words": [
+    "fall",
+    "reserve",
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "899b8b0d58bb2ebb": {
+   "title": "Bitcoin Devs Unveil Hashstone, a Leaner Post-Quantum Soft Fork - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XcGRDNy1TTkYzZS15R1hjZUVlT3hEcjZGVW1qb0RDQmdzRmRJQUQtV05JU2d2d1BVYzkyalBlWlhNRnJWTnktajhfTTgyMENQODlsZERhaDBZQWsxRlZBeWZXYld3UQ?oc=5",
+   "summary": "Bitcoin Devs Unveil Hashstone, a Leaner Post-Quantum Soft Fork Bitbo",
+   "published": 1797744000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797745171,
+   "id": "899b8b0d58bb2ebb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8ae8e439f94b166": {
+   "title": "Dropee Question of the Day 20 December 2026: Explained - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Udm53aWN2Sy1QRHFCMlBrT2E1SGUyTk1uVDdBNlhCb292QmR1WEt6dW1VeERpVUFZRGF4RzkyM1l5dVlpaXJlVEhjWFpVdFNVdTFwUVlCMWlEcTd2b2cyLVE2QkszaVBqNUxtbG9Yb25nOE9jMHpVVE1BU3BwZw?oc=5",
+   "summary": "Dropee Question of the Day 20 December 2026: Explained CoinGabbar",
+   "published": 1797690660,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797745171,
+   "id": "c8ae8e439f94b166",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc90611b3efa01dd": {
+   "title": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim? - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnVZNjFVSDZhNzBsOXJWS29YTTJLRjR6Y1FWYk9Bdk9aTDZSUzA3RlVSLS1tclhxOXhINU8yY21sc05ROXJzYXBsU1lKcXRKdlZmQTg1c0E5b0xkYWtyUGtOVG9WYUJVcHI0bWZkU0VieC12ZWVCd21NS3pkd0NFZlBnTXJtWWpVckdPd2stY1lMMHdSNVh6Ukk3VDVnbGxHRGNZRG5GYnBkWjZNOG9NYy1mZw?oc=5",
+   "summary": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim? Bitcoin News",
+   "published": 1797733800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797745171,
+   "id": "bc90611b3efa01dd",
+   "score": -0.954,
+   "words": [
+    "bankruptcy"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "deafdac1f28ae9f5": {
+   "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS29kRThxZTYyaHNiVVp0Nm1RUHhEWlZrVV93UGN2UWJmb0JyTkVuUnhSWElvOGgtNnpXMUhockQyOVlfWVlNRW5xek9pVGdITzNkRlpYQ0F3M2x1ai01U2dOckRLbWZSd3Rsdk9ZZklodDJaV1VLaTMyZ3hjOVFWbi1JVE00MzFTdy1VZy10NUJkVEdsN1NmOVY2WU1FZUw0WHJUMFJya2N1T2M?oc=5",
+   "summary": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short CryptoSlate",
+   "published": 1797744600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797745171,
+   "id": "deafdac1f28ae9f5",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "58d4d2f1d8f9f93b": {
+   "title": "Brazilian Court Gives Bitcoin Pharaoh’s Wife 30 Days to Turn Over Wallet Keys - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yaG9rV2VoX1IzSkhIcWVDWkRZSTNrb2swM0lzYmVoOWZGVkdscTN6LVA4YjdIcWVvN0pYQVowV090UUp5aW8xa1Q3ZnFhSkNqLVloNnZiRkRTR28?oc=5",
+   "summary": "Brazilian Court Gives Bitcoin Pharaoh’s Wife 30 Days to Turn Over Wallet Keys www.tokenpost.com",
+   "published": 1797743052,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797745171,
+   "id": "58d4d2f1d8f9f93b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bea332df17dbe4ea": {
+   "title": "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNLTBPMHBpQ0ZjZ3M2UU1zUjVCTExiV0dBOG84QVF2bk9ZU2VjZlpFZVZFUVJvbmFjRW1JaElZSUtIZk1qVVhBamdLc016ZHNCcFQ1el9rRFNBZ0YxZ3hrbDJnLUxRZmVrNGV5ZTlvYVpoQmQ2RFpPeC1KQzN5VWlycERMWGZxZU9SQzU5bWNRU0tzZ1NuaGpWbEM0b0trUF83QnAzel80M1lHWjQ1UVRyQWw0c2duMWNGdUg5TU1sakQwTG4ySTFHSXlYTjUzenVTU3NRZGQweVVyaVVFTE5qMGRZZHlJQXh5cWo1aW4yd01mTl91cE9YOU5ZUjNIVFJHVjQ0XzV5M2lZNFBFekFKRkhjcG0tcUJMUm1CVQ?oc=5",
+   "summary": "Jensen Huang Isn’t the Only Problem For Nvidia Right Now. Here’s the Bigger Risk to Its 2027 Financial Results. The Globe and Mail",
+   "published": 1797659026,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797745171,
+   "id": "bea332df17dbe4ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
