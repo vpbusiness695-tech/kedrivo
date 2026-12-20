@@ -1,84 +1,5 @@
 {
  "articles": {
-  "729ce57bd8399ebd": {
-   "title": "Waymo’s driverless cars record 84% fewer injury-crash involvements than human drivers",
-   "link": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/",
-   "summary": "The robotaxi company’s new comparisons extend beyond its established markets, while a few unresolved cases could double its pooled severe-crash rate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797624019,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797624112,
-   "id": "729ce57bd8399ebd",
-   "score": 0.291,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ab753eb2f72fdc6": {
-   "title": "Ethereum Foundation's Griffith Says His Certainty in Unbreakable Keys Is 'Being Chipped Away' - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTF92Q2pzcjV4TmZIdG1kTlpQTVJvQkVFaExmRnJCcVl3N3Y4QVZtUDE0WjJkZVdmajM2MnFJTDJjX2FCNVZtNlpoV29FU21zUmJJSlk2Sk9wcEd5VWoycTMxVXhMMUJuWTI2M19QczR3Z0FVV0NkXzF1VHJfbDR4V1VIQURscVc5Z0d5R0Z3NnkwbzliNHY0UHVDcTZRSWNfbktWVy1CZTBzbUdndTJBQS1zb1c2a1NISElV?oc=5",
-   "summary": "Ethereum Foundation's Griffith Says His Certainty in Unbreakable Keys Is 'Being Chipped Away' unchainedcrypto.com",
-   "published": 1797623700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797624112,
-   "id": "5ab753eb2f72fdc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9792f787018e0872": {
-   "title": "XRP Price Prediction: Null XRP ETF Inflows Sentiment Sets Stage for 10% Drop - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHBQUUpqclJRcDF5c2NjX19FcEtURlQ3Mi1QNWZ0X2lRRmlXczc2NGhxMU9jaWU5MUpLZnc4M19VT1V1OE1yQkZ4U3FoLUYxZkNIVXZlWkZHZ0o3Y3JWaDE4TkM2a3JmNlVxZld6U2lRSUlHWTVvaGNVM0VLNFhacHIwNHVhWm1xYzAtalJPOXVJYjJKM1ZqMTNfaUU3dWhydnJleF8zZUZvTjd6aFZLVkl5NUZFTkN0bjBJMWtCaWZadm8?oc=5",
-   "summary": "XRP Price Prediction: Null XRP ETF Inflows Sentiment Sets Stage for 10% Drop FXEmpire",
-   "published": 1797623762,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797624112,
-   "id": "9792f787018e0872",
-   "score": 0.291,
-   "words": [
-    "drop",
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "daee2e144d712dc5": {
-   "title": "Has Bitcoin's Bottoming Process Begun? ‘$40,000 Is Enough,’ Analyst Says - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPelVXT1paQlNOZHVZV0pNVWw1Ukl5b0hNeEc2LXY4NFVPdHpyRVh1YjJqQ0pBdktldW1hdFdsUzJESm1xYmRIVHU1TXFyazM0NjV1aU9rVnB1X2thamx3NklfRkhzQ01zaWNnRnVRVXBiR1F1OEMxUmRkZjJKTndIaFctUlIyQmdLZVdLT1NOeW9fT0xPQTM1Skt5OG5mRnZhRktkeTcwY29NTUdQeDBxbW9JVF9sdE5jVGo5cC1LTjluQ3VmdVE?oc=5",
-   "summary": "Has Bitcoin's Bottoming Process Begun? ‘$40,000 Is Enough,’ Analyst Says Benzinga",
-   "published": 1797624007,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797624691,
-   "id": "daee2e144d712dc5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "667c6a556428b4a0": {
    "title": "XRP price at Dec 18, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdqY2RmRlAxd3RSZktmeWhlZ0FzYkZKWlNUdXR1eUp6cE1LeF9aLVYxVHRVMmpGUk54d0stRDNhdXJCX2dsa1A4cjNzT0tZbTljLVB2WUlnLURya0lsZ01CNjNLY2xkOGZYZ3RZWGd4MTRuTTZDbkV4VURFbU1pQnMzMkg0UUZhQmdYRlNhSEtrMTNHQ2oxOGdYeU1vcGp1dWxsVlpMYlVLSGZ0LXc?oc=5",
@@ -97,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "bc13bdadde63d9c0": {
-   "title": "Former Fed Official Kaplan Urges Central Bank To Confront Inflation - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHd4d2tVZ3pxVjQwcF9jSlc3ZVRLbXBrdGJrMmtWYUJaZ0xqQ0Y0QmhzTHlRc2RUeHBiVi1zRzBrRzZvbVhkMGpZaUFnYktrUEY2QlJWT0F3Q1hTc25tMWZ6WUZGQS03WnVnTVhqamZ3SzJQN1ZjenhITHAyTlZqY0F3MFVGQzVNZE5KLVRHb3huSHJIMHlaWFM1WUF1b2sxem8wS0piOUZTbVJrT3QyRkR5aFZnU3B3NkpQU0NXdElYakhrTm1j?oc=5",
-   "summary": "Former Fed Official Kaplan Urges Central Bank To Confront Inflation TradingView",
-   "published": 1797623622,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797624691,
-   "id": "bc13bdadde63d9c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c0ed8adb9495fc45": {
    "title": "OpenAI Quiz Finds Gaps in Tracking Codex’s Decisions",
@@ -301,23 +205,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "cc7eee35a3520e4c": {
-   "title": "Bank of Japan raises interest rate to 31-year high of 1.5% - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkZHNk1qMzExMDhERG02M3BKWnpaRW9Hb0VKb09CWkdBdUtXaXhJdFhhNzdOc2FDOEM1U2hhWXViVm1MUTBud2tEOGpsLXpUZ2Q0T044NmdDdkhaU0VRY3Z3UFBwQWJGcHRlbjlMQ1pUQVJRZmhPd0NmX1V3dmJCOVo4bU83UGxrT1NOd3FYbUd1c3dxRlh2QUdzTkYxXzN3c2tFYlpBOFRGR0dybmJhODlENA?oc=5",
-   "summary": "Bank of Japan raises interest rate to 31-year high of 1.5% NewsBreak: Local News & Alerts",
-   "published": 1797623781,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797626423,
-   "id": "cc7eee35a3520e4c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "d26ba225bd9a4ba5": {
@@ -838,25 +725,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "08f5316c4d4755ab": {
-   "title": "Has Bitcoin's Bottoming Process Begun? ‘$40,000 Is Enough,’ Analyst Says - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeHBrWmdrMEFzX3BhWmoyQk9sWVhDRjhYMTl0eTctQklXMm1xR3czWG0xdnhMVHFoLXFPN20wYlBzcmg3VlNEM2NRMlZrc01hMTBiZ05La3F5aEtDRmdPbXBGVnZzRktONk4tdWVXS1otMXJHNV85NlZVYjAyUXp5YmVmOVgtbVlld0NDZXlOcXlFVGtlVlpsUXYwQTBWUkEtNldOY2FqVXF6NmNKRS1CeWVhVVFPUUZSczlacEI4dkg0djFV?oc=5",
-   "summary": "Has Bitcoin's Bottoming Process Begun? ‘$40,000 Is Enough,’ Analyst Says TradingView",
-   "published": 1797624007,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797628877,
-   "id": "08f5316c4d4755ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "d17e47647d54dd7c": {
@@ -11953,25 +11821,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "deb44abfd8c29a0d": {
-   "title": "1 YONEZU to BNB - 米津 to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrcVY5SDdEZG5DYkRrLUc4RnpUM3BwdUdzMmJLVlI1b2ZOVHBQNS12VG9pVFVGQjJGVTQ0QkpUVUtUenAyNjFPck1vNEl2b3B3SmNiM1I1bzVkcTlQX0E?oc=5",
-   "summary": "1 YONEZU to BNB - 米津 to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797623620,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797674495,
-   "id": "deb44abfd8c29a0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "a6ff61cd73a5049d": {
    "title": "Bitcoin News Today: BTC Rallies 5% as Quantum Vault, Monaco Rules Hit - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRXBiWWE5R0ZlMDRpV3JmUm53VU4tY29rRGMzbVljeEhJaEpzbkdkcWgyeGZ4NDhtZTNMNVktdHktMHhXNGpSQTlMV1FkeTJQOWVDT0FCemRuenp6OU1sdGRjbjNNdlc1NDFwOTNVMG93dTNiV0JPSGJlVGZ1aGtYeTExZC1WcjFldXUyazh0VDk?oc=5",
@@ -12852,25 +12701,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "ba5ce6fc54d22a67": {
-   "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M0haeHNSSVVpWmhTOFlSNFFWeGpLZ2F3WXZzd0RucmdiLWpKUnFCWkd2U2FhUE12eEZINlh6Q05vZUxDck5qQnJkbWUzeXpWbENJTURR?oc=5",
-   "summary": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1797623599,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797675668,
-   "id": "ba5ce6fc54d22a67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d00a2fa5b8d20203": {
    "title": "1 CATFI to XRP - CatFi to Ripple Live Exchange Rate - Bleap",
@@ -21835,25 +21665,6 @@
    "id": "b4aa48ae7c438526",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "caee5ece9b34fdd8": {
-   "title": "Colombia’s Central Bank Raises Interest Rate to 12.5% as Inflation Rises - ColombiaOne.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjZoNkRwVloxT25ndGpZUVdkNzM2ZEJRYllBakQ0MFF1Q0lFZEsxbmtMelJDbTF4MWN3eUMxRVFxUmJ0dnV2TGE4VWJqcDJlX2QxZ1lNcm9HZWw3OGxBMnpRN0xfdVNYN2lQdnBESWw5c2VxelpDSWdUbnJFWTFPLWswY1JDNUdnVm9lMzVNdEJtYXg3TnpnY0p0b1h4QXhEM3FRSFdTQkhzQQ?oc=5",
-   "summary": "Colombia’s Central Bank Raises Interest Rate to 12.5% as Inflation Rises ColombiaOne.com",
-   "published": 1797623577,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797703866,
-   "id": "caee5ece9b34fdd8",
-   "score": -0.635,
-   "words": [
-    "inflation rises"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -49532,6 +49343,80 @@
    "kind": "krypto",
    "first_seen": 1797796269,
    "id": "fc3cfb149cce7cec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e319e0c9873f658": {
+   "title": "The Pareto Investor (@paretoinvestor) - Substack",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56WERyMlNUelJUMk1DZ1FWemctNWllSF9nT3BRaFlvcWNIT0h5NGNieTN2U0hCWFk1M2s1V3FIQlRhX0ZaQTdDV2NNZFlNZUtpMVBUVUJDd2dpZEh4dGZuNm82Zw?oc=5",
+   "summary": "The Pareto Investor (@paretoinvestor) Substack",
+   "published": 1797796800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797796910,
+   "id": "6e319e0c9873f658",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "386793bffa67c62a": {
+   "title": "Solana leads all chains in tokenized stock holders, adding 194,400 in 30 days - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZYzZ0UGdvbUxsMml4UG01S0IwbGxRa293V3hIc1cwcDIzLS1iMVRhWlNCLUdiUmt1TnY0RGtjejcwTm9TR0tNUlZwZV9aZ0hsc280d3BaNmJlRFhPNVVTY1VPTnd0VjVyWmJvcFYtZFp1Zw?oc=5",
+   "summary": "Solana leads all chains in tokenized stock holders, adding 194,400 in 30 days Crypto Briefing",
+   "published": 1797796065,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797796910,
+   "id": "386793bffa67c62a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9d1fd6a6b3b941f": {
+   "title": "Crypto-Linked Stocks Slump Despite US Rally, With Many Down by Half Since Start of Year - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1raTBLdXJzWVJnQk5TdUpDWXZuak5rOXNNZ2NiYTNSUWd6VHRRT09mb1FQX01kbjZEYWtVWmZUV2tXcmZkRzBZN1FQaERVX3dEb3JaVA?oc=5",
+   "summary": "Crypto-Linked Stocks Slump Despite US Rally, With Many Down by Half Since Start of Year bloomingbit",
+   "published": 1797753004,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797796910,
+   "id": "e9d1fd6a6b3b941f",
+   "score": -0.221,
+   "words": [
+    "down",
+    "rally",
+    "slump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57b9a86bdddae2f7": {
+   "title": "AI Investing Without Nvidia Stock? New ETF Targets the AI Infrastructure Debt Market - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTJVWHNlcnAxV0dhNWRqbFRZOEpaSGF4OFNzSEg3TjVjR2JyTzdVdnZGbkdFYjBNdGlkaHFJQkVuUllydFBxRldGcVQyb1Y1bFRGU0NoNzAyRkN1U21ITk5OaVRINXcyYm9UUmFiUzNBQ3FMeEJaSVBwV0JvVEJwQVg1RGJQcHh2YnE5ZTdTNV85RDBEMTB1Vm41OWhqa2s5M2FTNXdOdmtiM2swdURLcA?oc=5",
+   "summary": "AI Investing Without Nvidia Stock? New ETF Targets the AI Infrastructure Debt Market Coinpaper",
+   "published": 1797796550,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797796910,
+   "id": "57b9a86bdddae2f7",
    "score": 0.0,
    "words": [],
    "coins": [],
