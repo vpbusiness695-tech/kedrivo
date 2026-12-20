@@ -1,6 +1,60 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 172,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 60.37,
+   "sl": 59.66757575308984,
+   "sl_initial": 59.66757575308984,
+   "tp1": 61.42363637036522,
+   "tp2": 61.7748484938203,
+   "tp": 61.7748484938203,
+   "qty": 25.011744224182674,
+   "qty_open": 25.011744224182674,
+   "risk_usd": 19.67,
+   "notional": 1509.96,
+   "entry_ts": 1797787887,
+   "checked": 1797787887,
+   "reason": "„Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape“; sentiment SOL +0,06 (14 zpráv za 24 h); trend: cena 60,37 $ nad 50h průměrem 59,85 $; RSI 14: 57",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.06,
+   "last_price": 60.37,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape",
+   "fees": 0.754979,
+   "slippage": 0.301992,
+   "funding": 0.0,
+   "funding_ts": 1797787887,
+   "trailing": true,
+   "atr": 0.4682828312734348,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.1 ATR"
+    }
+   },
+   "base_risk_usd": 19.67,
+   "orig": "papir_graf:80"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -12365,14 +12419,14 @@
   ],
   [
    1797785469,
-   2053.13
+   2052.07
   ]
  ],
- "next_id": 172,
+ "next_id": 173,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797787270,
-  2053.13
+  1797787887,
+  2052.07
  ]
 }

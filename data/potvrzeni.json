@@ -21,12 +21,10 @@
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
-   "since": 1797772257,
-   "until": 1797779457,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1797775200,
-   "confirm_price": 0.1345
+   "since": 1797787887,
+   "until": 1797795087,
+   "status": null,
+   "trades": []
   },
   "LTC-long": {
    "coin": "LTC",
@@ -51,12 +49,10 @@
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
-   "since": 1797763260,
-   "until": 1797770460,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797787887,
+   "until": 1797795087,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",
