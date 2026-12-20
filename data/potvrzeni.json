@@ -23,8 +23,10 @@
    "direction": "long",
    "since": 1797772257,
    "until": 1797779457,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797775200,
+   "confirm_price": 0.1345
   },
   "LTC-long": {
    "coin": "LTC",
@@ -91,8 +93,10 @@
    "direction": "long",
    "since": 1797772858,
    "until": 1797780058,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797775200,
+   "confirm_price": 455.98
   },
   "BTC-long": {
    "coin": "BTC",
