@@ -1,63 +1,5 @@
 {
  "articles": {
-  "61d5731a41651c52": {
-   "title": "Cardano traded around $0.13 after a 2.16% 24-ho... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHFqZFlPeC1NM3Q3WURrcjF2eU5MOGZabmJzMFEtWnpyd3F2Y3h2ejdoVlFjaFBJLVZ3Qkg2VnVzWDQ2YXVvdkZENHFSNHdvcXZvOFRzamMteXBhMEYwNi1wRmU3aVlHTWdEMkJud1VYLTNKdk43RXBwQTNzZC1oN3FBVXdlVXoway11SGhTMnVvYXBWd0dtZjJHRkx6bHB5Z3c?oc=5",
-   "summary": "Cardano traded around $0.13 after a 2.16% 24-ho... Pluang",
-   "published": 1797579881,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797580273,
-   "id": "61d5731a41651c52",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "41adc5b2286fff85": {
-   "title": "Chainlink rose 3.20% to $7.62 over 24 hours but remained below its 20-, 50- and 200-day moving averages. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFhTQ1Q4MGpITkhmNDM1bDFBOXpjTUNDUkhpVjVKTTFlLWc0VFlRcHI3dHFlSUZYSUpiYjQ3bkNkU2ZmdzVWT19KSHo3aGVRdExOSDVlR3h5TTE2VjY3cHFDSGdGV0gxZEFvMkU3cU5Wd1FnRFBTVFUxUFNReEJfTUJxT1dGdi1oc2xTaDBB?oc=5",
-   "summary": "Chainlink rose 3.20% to $7.62 over 24 hours but remained below its 20-, 50- and 200-day moving averages. Pluang",
-   "published": 1797579882,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797580273,
-   "id": "41adc5b2286fff85",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2e3e38e1781aa1c3": {
-   "title": "UBS launches fund targeting stablecoin reserve managers - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmNkVXJJNGo2QVhoWElwQXhIU2FtVHVXdmJySU1vSDFqdjBHVS1YeXJRMFdMVFI1SmgzLXZzN1lWSzM2bWlTVjdIQ2xuT3JfSjV2aGQySjlic1RiSkFfTE5XTUU0S1RiQWhRYTRIWXdCa0NFbVdBUHJpcEcwc1ZnUGt1enpfRlg4b1hBYlpidEFsc1NmS3ZHY3NaSVpuM2h0MXRiUmFQTURLUUVoZEFDWEVaTnIyLWJzYUpv?oc=5",
-   "summary": "UBS launches fund targeting stablecoin reserve managers grafa.com",
-   "published": 1797580030,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797580273,
-   "id": "2e3e38e1781aa1c3",
-   "score": 0.678,
-   "words": [
-    "launches",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "5358a2317ce7626e": {
    "title": "Telos Begins EVM Recovery With Transactions Still Paused",
    "link": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
@@ -1924,23 +1866,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "36c0659ae7bf6038": {
-   "title": "Fed: Common front against inflation – Disagreements over interest rate trajectory - Ink.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzJFUUZPQk5vMDdvZDIwa1l2UFdBRzllWU1RckdKRE0xaUMwQ3JaSEVYRXpYY1dGZVVTazI0bWIyX3UxLVh1TThhaHVFc2wyWG81WUx1OUlPZDdIbjlhdzlYNmJ3SHRWVVZDaEJUQjZ0cWRNdnlqOVlMUnViVEwxSFlwTEhNV0FmeFo5YmdPYzNhX0JieWRKTFpJcUU1TFBQcGFNalNZR18xaXQ3aG0wSVhKUQ?oc=5",
-   "summary": "Fed: Common front against inflation – Disagreements over interest rate trajectory Ink.com",
-   "published": 1797580004,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797589267,
-   "id": "36c0659ae7bf6038",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -6439,23 +6364,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "9ab6e75f5d0df688": {
-   "title": "Japan's central bank raises its benchmark interest rate to a... - seMissourian",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVgybTFtQW5oUU5NeGpOUXJMMW03QUtDbktrbXFsNEkxcEx0TEIxQVFSWnFWUGV5UnFUNmdTU0hqNHJoeWpLZHZvNUx4RnhURGVNUFBFdVdxQjMxSlp2Q2ZKUWhaRjFfa2prcUdVbkJZcE5SM2lRTWt4eXJFWTZudjRVZEk1RWxVSXpXMDJMZGFhQ0tYaGhXUWk0LUhkRTM2SjNfRVJyT0phSTVYZ1lGbi1tdHE?oc=5",
-   "summary": "Japan's central bank raises its benchmark interest rate to a... seMissourian",
-   "published": 1797579767,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797602506,
-   "id": "9ab6e75f5d0df688",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "0456e27218a1280d": {
    "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
@@ -8006,23 +7914,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f9516ad5149cfc57": {
-   "title": "Japan’s central bank raises its benchmark interest rate to around 1.5% - AP News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5",
-   "summary": "Japan’s central bank raises its benchmark interest rate to around 1.5% AP News",
-   "published": 1797579780,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797606667,
-   "id": "f9516ad5149cfc57",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "36b7d6ade3977cac": {
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates - CNBC",
@@ -17772,25 +17663,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "f903654635076656": {
-   "title": "1 ELFONT to SOL - Elfont to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JQ2tTdnM1aWRWa0JST2kxV2M5S0tPVGNpc0dQd0tzbEpxWUpMeWZQUldkTTh3TEhHUHI1VEc3ZjM3QlRzQmx5RFhleDlzWExDbTdkd1hEeENsYzRaWEE?oc=5",
-   "summary": "1 ELFONT to SOL - Elfont to Solana Live Exchange Rate Bleap",
-   "published": 1797579846,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797636702,
-   "id": "f903654635076656",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "249d75c6ca8828f5": {
    "title": "Prediction: Could XRP Ever Be Worth $20? - Yahoo Finance",
@@ -46350,7 +46222,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ad01e930403f8066": {
    "title": "How US Federal Reserve Interest Rate Decisions Affect Gold Prices in Tamil Nadu - LiveChennai",
@@ -48794,7 +48666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "f7b5520e41904f3e": {
    "title": "Litecoin price Today at 10:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -48925,7 +48797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a33b71cd09eb2952": {
    "title": "Solana led a seven-asset crypto search list at 9:08 p.m. ET Dec. 19, with four assets posting 24-hour gains. - Pluang",
@@ -49303,7 +49175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b8cddc35da063c0c": {
    "title": "1 SOL to OORT - Solana to OORT Live Exchange Rate - Bleap",
@@ -50182,7 +50054,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "459a58b403cc7fd7": {
    "title": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - TradingView",
@@ -50822,7 +50694,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cc0b86e7824bab29": {
    "title": "1 ASSET to SOL - REAL to Solana Live Exchange Rate - Bleap",
@@ -53496,6 +53368,44 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4948d347eda2484f": {
+   "title": "1 SOL to ANOMALY01 - Solana to ANOMALY01 Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1OS1QWkV4czVad0JMLTVlWlZreW5RX0JuRExvbEhQcS1JWkZ6QVJkWkRwSms3Q2R3NlVQY2RkS1h0MS1RRkp0ZmRlbk5BQ2xqODJqUHI3cVJCNUM1OUNReWF3?oc=5",
+   "summary": "1 SOL to ANOMALY01 - Solana to ANOMALY01 Live Exchange Rate Bleap",
+   "published": 1797726854,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797753068,
+   "id": "4948d347eda2484f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b8c90ab9c91e5f3f": {
+   "title": "Aptos Price Hourly Resistance Holds Daily Recovery - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWFSdWJGZDlMNkJfLXloY25lRnBPSVlxWkxIN1hIZVg3Y3prNEhtYW9icmRueUhZcEVrRXFjdW01ZWdlU3otMXFGUUVsNnN3QWNrSW95UFNzNlo5WVNZUHVDMHFjM2xFVjdEYWVLUi1mX0VZckRTNUVRWUQ5QTl0VHp1M0txU0ZTdVk3WFFKZVVzVXUxakxXUnlNLWxQanM2UkE?oc=5",
+   "summary": "Aptos Price Hourly Resistance Holds Daily Recovery The Cryptonomist",
+   "published": 1797679964,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797753068,
+   "id": "b8c90ab9c91e5f3f",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
