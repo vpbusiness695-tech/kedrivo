@@ -1,24 +1,5 @@
 {
  "articles": {
-  "45db1539eaab0b99": {
-   "title": "Ondo taps Chainlink for 16 stock perps as Coinbase scales US rivalry - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IUHNORVRlZ0tpbmM3SzgwNkY4ZnQtM2RJYldDeDJ4Z0kwcmswbE5wNHVadHB3OVpnZDhpcVlueXR6LWY0eThtWkRnUUZ6S3h1blhOUUthMWo?oc=5",
-   "summary": "Ondo taps Chainlink for 16 stock perps as Coinbase scales US rivalry Cryptonews.net",
-   "published": 1797571101,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797571273,
-   "id": "45db1539eaab0b99",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1d23f4c990e0d65f": {
    "title": "Chainlink brings S&P stablecoin ratings to Canton, USDT gets the weakest score - CryptoTicker.io",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03S21VenVUOFhKNTRxcjhVYVpFQ3Fid0JReGFoeEszYW5GUmZUdlZKVmo2X1Vqd2lqX2tFOVJUQ0Rscy1OVndIdjFiUG1jYnBSVjRQR19uSFdwRTAyYmNlaE5hM0pJNGQ4UFFnNzdYLWlVaU4tbUFhT2drX1FhRTA?oc=5",
@@ -134,23 +115,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5f1daf381f2875ae": {
-   "title": "Morocco Crypto Bill Heads to Government Council on December 24 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcTJrUUVza2UzaThSQXNZV3NUTjc3bG55dU1HN2ljTGJkaUpYQWQyNDNrM0stQzN5QU5qb2R3a0dUTXZSNkZpLUZhSXdNUzlfSDdTam1idHpFeFFnM3ZxYUhTVXVwVTZBbWs1SEJhWmlHYjJRaXd2Rm9zS2JqdjBDa1ZNc053Z0U?oc=5",
-   "summary": "Morocco Crypto Bill Heads to Government Council on December 24 CoinGabbar",
-   "published": 1797571200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797572460,
-   "id": "5f1daf381f2875ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -570,23 +534,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "f7fe8945fa6f9144": {
-   "title": "China seen holding lending rates for 19th month as Fed tightening looms - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0VKZ1dQZnNsWjQ1Y2M4dVhENk1Dc0JIWGFyengwZHJqTnNlcU5PVFB6VU9iMG5fUnlHajItVTlPT2NScTlLZE5vaGdWS0lidTNCamNnWG9RWTlOOFFHRzJld3JMSXNIZXlYcHM0SXRjWVlRdDVSZUltUFdOeW5nYW1XRXpCajBYYWJfLWpoTVJaUU5NSzZPY1ZWWW9MVnRRbHh6SFNHV0IzUjNsYTdFWm9RQQ?oc=5",
-   "summary": "China seen holding lending rates for 19th month as Fed tightening looms Reuters",
-   "published": 1797571229,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797574883,
-   "id": "f7fe8945fa6f9144",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "42595ecfbec08617": {
    "title": "Micron Shares Slide Despite Forecast Above Estimates",
    "link": "https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates",
@@ -892,25 +839,6 @@
    "words": [],
    "coins": [
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d41fc68a64e90ca6": {
-   "title": "A mystery $Ethereum (ETH.CC)$ buyer has spent $32M across 10 wallets to buy 22,661 $Ethereum (ETH.CC)$ at an average price of $1,412 over the past 3 days. [Share Link: arkm.com/explorer/entit…] - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOXzl1VWtrMklFVHVuRW1tMVlHUVkxMHl1QlMyY1U5NE9SRW1kMzlzSnVCa0xpSlFVYmZKNDFSakRXdnczM05JVVlTTnlCZl94NHUwWnlPdVN2UjA0TjhFMHR4SWpmbEhIb2pFMlFWTGMtWFBCSVRabEZaR0pDanZHY2NQZ0puUm5rSmFBZzdhWnZkdGZ6LVJqQ1Z3LURVV3RnaWlteVl6NjJjUQ?oc=5",
-   "summary": "A mystery $Ethereum (ETH.CC)$ buyer has spent $32M across 10 wallets to buy 22,661 $Ethereum (ETH.CC)$ at an average price of $1,412 over the past 3 days. [Share Link: arkm.com/explorer/entit…] Moomoo",
-   "published": 1797570701,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797577293,
-   "id": "d41fc68a64e90ca6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -7416,25 +7344,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "f93a8f0f7f0dd913": {
-   "title": "1 OXT to BNB - Orchid Protocol to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HYTJqZzF5cWZXUENsaXh2OUZqOHMyTzV4enowanVIZWJ2eTRoelgtV3hoaTRUMDdPZFhZcXdFODRjdFVmbWZKd2ZDWnpERTNGYkktZHY0ejBVQQ?oc=5",
-   "summary": "1 OXT to BNB - Orchid Protocol to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797571056,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797598909,
-   "id": "f93a8f0f7f0dd913",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "1aa5d69f37e60a46": {
    "title": "Chainlink Rises Near $7.60 After AWS, Curve, and Ondo Integrations - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQzYzZmRBQjBBaUJteWp4dlNRcHJLWlBHYUg4Nk5xRVNPcVh4MU5SVjVpNTFLblZteFZ0U0I3YVg1R29wU19za3hBV3BGVjh0UF9yS213eEdEOFN5ZDlvRHFTcDV5b2dXa1NURzl5NmFXNHFnTGxEajRMOHdQeDEtazVDS0g5XzMyY01KM1JDTkJLajZiY3l3ZWZNUFRtZw?oc=5",
@@ -13530,25 +13439,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "f750492ca7a178c0": {
-   "title": "1,000 SOL to OKB - Solana to OKB Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5RTdNOUc3RUVfcl9iUVA1eFlVOVYyLXl0dHBqY0ZwV0tUbnBwX3JCRENSWHJFSFFhSXdKVnNnMlJhLWJKa0s1V0xhQW0zVlU4TlM5c2xrREhUYkJpQ1g3LUlaM1Eya1dlcFE?oc=5",
-   "summary": "1,000 SOL to OKB - Solana to OKB Live Exchange Rate Bleap",
-   "published": 1797571167,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797615669,
-   "id": "f750492ca7a178c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "455f8d65ffa739ba": {
    "title": "1 FRVRS to BNB - FOREVERS to Binance Coin Live Exchange Rate - Bleap",
@@ -29490,7 +29380,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3fd892858de3ad4e": {
    "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - Yahoo Finance",
@@ -29658,7 +29548,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 8
   },
   "d243267a1f3fe0ae": {
    "title": "Nvidia cuts CEO Jensen Huang's pay to $1 - Mashable",
@@ -29875,7 +29765,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 8
   },
   "104ce85c608bfa65": {
    "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - Yahoo Finance",
@@ -36399,7 +36289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d3d92c7a58b1d43f": {
    "title": "1 SHLONG to BNB - SHLONG to Binance Coin Live Exchange Rate - Bleap",
@@ -37588,7 +37478,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "4082a5fa67b4812f": {
    "title": "Gold Posts Second Straight Weekly Loss as Strong Dollar and Hawkish Fed Double Whammy; Experts Turn Cautious on Next Week - BigGo Finance",
@@ -38061,7 +37951,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "a929ce7840efd8a1": {
    "title": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames - Yahoo Finance",
@@ -38452,7 +38342,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "84fb56e968a57ec9": {
    "title": "Will Bitcoin Crash in 2027? What the Data Says. - Yahoo Finance",
@@ -39591,7 +39481,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "05fcad2fcca1042b": {
    "title": "Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? - 24/7 Wall St.",
@@ -39812,7 +39702,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 2
   },
   "b6281a690d545f55": {
    "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
@@ -40916,7 +40806,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6541d004b6551b4c": {
    "title": "Nvidia investment returns by 2027: Analysts see 60% upside - Geo News",
@@ -42418,7 +42308,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2e60ea1ad808c401": {
    "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - The Globe and Mail",
@@ -45255,7 +45145,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f84530c3fbab1718": {
    "title": "Swiss franc remains near 20-month low as Swiss rates hold at zero - www.tmgm.com",
@@ -46521,7 +46411,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "072fb50c27f57301": {
    "title": "$NVIDIA (NVDA.US)$ - Moomoo",
@@ -53941,6 +53831,42 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53132c3a90ca8107": {
+   "title": "USDC supply grows by $1.1 billion over 30 days, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01cTJfUGxNQllKN0NCODNxcTZ3VDZWeVFvcERXZU0yT0FGaEgwcEYtWVFDTUZUUHdOMUtWdHRodXNuVFJWMHRuRjk0QWxWT19oM2RVRlVzTWRPa0VxV2RrWnZXc1BtM3Bla21YZjQ5N2M3d0E?oc=5",
+   "summary": "USDC supply grows by $1.1 billion over 30 days, Token Terminal data shows Crypto Briefing",
+   "published": 1797743291,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797744057,
+   "id": "53132c3a90ca8107",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f68f044a6148a157": {
+   "title": "'Like Bhutan, Nepal should also open up regulated crypto mining to consume hydroelectricity within the country' - TechPana",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3ppWUNyRTZSbl9EejFPMlpWa0ZsZ2I3SlhXSUxNei15Zi1CYlVnMVB1bHZ2WFluWHVJdTNSRGFxbXFyS3VzTkc4NzVrclVmY2NLZzUtZ3ZYRHFicTFNT2tsQ1pKeWNuYzNPa3lwN0FhOFNZWnQwZmpkdWVQRm0tb096UUlndG4zeG9RR05TN1c0NmJnMWxSekVVQV91dU9ZZHc?oc=5",
+   "summary": "'Like Bhutan, Nepal should also open up regulated crypto mining to consume hydroelectricity within the country' TechPana",
+   "published": 1797683774,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797744057,
+   "id": "f68f044a6148a157",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
