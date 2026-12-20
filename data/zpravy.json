@@ -1,85 +1,5 @@
 {
  "articles": {
-  "70a2b735fb423966": {
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
-   "published": 1797622562,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797622867,
-   "id": "70a2b735fb423966",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1fa64b2bfc2af8ea": {
-   "title": "Bloomberg Links CITA Lab to $6.3 Billion Binance Hack",
-   "link": "https://thedefiant.io/news/hacks/bloomberg-links-cita-lab-to-6-3-billion-binance-hack",
-   "summary": "Binance told Bloomberg the fake employer targeted one of its engineers. The FBI named CITA Lab in a recruitment scam warning that did not mention the exchange.",
-   "published": 1797622287,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797622867,
-   "id": "1fa64b2bfc2af8ea",
-   "score": -0.952,
-   "words": [
-    "hack",
-    "scam",
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "ff519d0470a55826": {
-   "title": "Wei Dai Says Bitcoin's Proof-of-Work Design May Spare Holders a Quantum Protocol Upgrade - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXVFUDRlOWhsdHp5ZjVlXzA0bEtxUUZLWWVCQWFqRkNNMkhOMzBnOU1URzlibkxhcEF3NkRpTUh5MGUzU0FWSVNYRDdfVlJycFJxcl9EX3F1eW00aHNOamZzcWNITmE0VUg2WTFHMEtCX25zck5yVkVTYkNEbE9Gdy1yVmpMS1puX0dYNXhick5OVnhfektqWlhPYkJxNGJqdHJQdjIxQ1JPWlZRUUZXRUd1T2NqS28?oc=5",
-   "summary": "Wei Dai Says Bitcoin's Proof-of-Work Design May Spare Holders a Quantum Protocol Upgrade unchainedcrypto.com",
-   "published": 1797622500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797622867,
-   "id": "ff519d0470a55826",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4c5bdd7e3ded7a36": {
-   "title": "34.4% of Ethereum Supply Faces Potential Quantum Risk, Glassnode Finds - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU214SFdKSjMwMm9BUTlMYmVVOEtZaGotcXpQWFlTc0lYSllGbFBqeS1DZW9LQ1hhelBjd3JuZ1Z4ZE1vMlV3dEJlQnBYS1pqOFNxcUZURFAtZy16X0czaV9USzh6N0NoTEFTS3picl84YnpXSnNfU1pab21sWEhzQVpUTzVXMHMwdENxQ0c3SG1Uamd0U3lGejFwMi1oSFFVUnfSAaIBQVVfeXFMTlNteEhXSkozMDJvQVE5TGJlVThLWWhqLXF6UFhZU3NJWEpZRmxQanktQ2VvS0NYYXpQY3dybmdWeGRNbzJVd3RCZUJwWEtaajhTcXFGVERQLWctel9HM2lfVEs4ejdDaExBU0t6YnJfOGJ6V0pzX1NaWm9tbFhIc0FaVE81VzBzMHRDcUNHN0htVGpndFN5RnoxcDItaEhRVVJ3?oc=5",
-   "summary": "34.4% of Ethereum Supply Faces Potential Quantum Risk, Glassnode Finds Coinpedia",
-   "published": 1797622522,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797622867,
-   "id": "4c5bdd7e3ded7a36",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c72bbe3d5d01b0c8": {
    "title": "Nvidia Pushed to Ease US Chip Export Curbs, Times Reports",
    "link": "https://thedefiant.io/frontier/regulation/nvidia-pushed-to-ease-us-chip-export-curbs-times-reports",
@@ -116,27 +36,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "2bd729f78d3ccaef": {
-   "title": "Chainlink's 13% Rebound: Ondo, AWS and Curve Put LINK Oracles to Work - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xWXd6ZW1ITGFNcHgzZEFfZDB6WlVRandjcW95bHlkZGNxc0RZTFFYTXpQY1BKdm5lUGk3VWJwQkdSMmFPZW9MWWVSVmhRSXpScEtpa3RTU2UwVnBTdklEd3lKalJ5c3hUOGdUNnlNU0xqWXNnVHc?oc=5",
-   "summary": "Chainlink's 13% Rebound: Ondo, AWS and Curve Put LINK Oracles to Work finance.biggo.com",
-   "published": 1797622500,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797623467,
-   "id": "2bd729f78d3ccaef",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "4ee51dc5fc3e9819": {
@@ -193,25 +92,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8d9af889c33b44f4": {
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing? - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1adTFfV3prMGVJMXUwWXMwQ1V3VHB6WDhPN3BTV3hxa1psdGdfYjlrcjVMa1RUdW1Fb3FaT2JVVmhKWXFCeVUyMHpyUmI2RE5XSU1TUjhDNG8wSjFiSDFkVzRpMi02REozb0kxOVVjX0NncHFCVExxcW9ZUHpJeDg?oc=5",
-   "summary": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing? Decrypt",
-   "published": 1797622562,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797624112,
-   "id": "8d9af889c33b44f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5ab753eb2f72fdc6": {
    "title": "Ethereum Foundation's Griffith Says His Certainty in Unbreakable Keys Is 'Being Chipped Away' - unchainedcrypto.com",
@@ -5451,25 +5331,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "74ca94de8ade7f97": {
-   "title": "1 PAUSEBIRD to BNB - Pause Bird to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kdmZCMVkzX2hKZFgxOU8zTEZZWUVrVFV0UkJzd3NKem1URTMtamZJR2hHYkxmREM0UWlFYkN6QXRhcW5yY2lvckp6QTJ6QVFyVEtCeXBVNnhKU3BFZmQ0LUtn?oc=5",
-   "summary": "1 PAUSEBIRD to BNB - Pause Bird to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797622648,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797651081,
-   "id": "74ca94de8ade7f97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "54a4fa79725bd39a": {
    "title": "Elon Musk’s $500 million Nvidia chip claim still hangs over Tesla - TheStreet",
@@ -18132,25 +17993,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "50737c851820015f": {
-   "title": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027 - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEs1Mm50NU5jUmdfVEo0YjBtYUFSVVRJR2Q4bS1ma214QjEwekhhalRwWklxOHBLemxNdDN3MlVVaEx3bUpYM2djck5Dd0hfVXN2NEtUbElneUdscFpsSEJFSjRuejY1Xy1vTjJyN1V5bkJWSkxlRU5XWFdOY29QYTVfNDNKYlZueC1pVHYyeDg3ME93Z3BPaHluSkdfcDVObk9pbXA0NFE?oc=5",
-   "summary": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027 PYMNTS.com",
-   "published": 1797622321,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797691268,
-   "id": "50737c851820015f",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3571624df0049378": {
    "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVlBa0dnUlZVQ1VVVExWTXMwS3JFSnFmWnBNcFUwa19ZNW9LaWU0UFJReVRLeEdidVBSYmFfc0drMk4wYUZGeGJ4Y0VCX2hSSnFMRV8zYkROT2xQTTQ0NFdKQk1ST3UtbHVLbEh4OGJZcEFMQ2xhWHVISmVZLXNvZmhxazlrTFA1RUZYandsTUstSi05em55TVNUUUl5ZU5DWmtrUGoxNEM5TFd0c1R1NjJhREhua0NCT1hTWTVBQVp6QQ?oc=5",
@@ -22529,23 +22371,6 @@
    "kind": "krypto",
    "first_seen": 1797705673,
    "id": "864c62976e614252",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8b58cfd18935ae6c": {
-   "title": "Gentle Mates vs. Team Liquid - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzhvZDhpR0pXcXh0bnNjYkY4NzduSVpZUXNOVE9TNXp4OXpqUXU2SlA4ci1qY0Vjczc0Q2hXcmhFWjZVVTF3RzYyVDZ2eTFNTXZuNnczb0pHVkctQnJpZWY5anJFeUNpTWxyQ21va0hROHlKdk10cVNHQnFIbk5Va1VMdGpYclNYd0xiQ0E3X1BHODJIUHpRY09RUmJrTk9VODVaempfb2RYa1VMcm5NbnpqYWRvUHNqY21TZlNBUzlydHNZS3c?oc=5",
-   "summary": "Gentle Mates vs. Team Liquid Coinbase",
-   "published": 1797622500,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797705673,
-   "id": "8b58cfd18935ae6c",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -27937,7 +27762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "81ee3a28b7aa3dff": {
    "title": "1 UGR to SOL - UNITED GOLD RESERVE to Solana Live Exchange Rate - Bleap",
@@ -32394,7 +32219,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7a2603067e129fcb": {
    "title": "1 TUFFY to SOL - Tuffy to Solana Live Exchange Rate - Bleap",
@@ -48638,7 +48463,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "434fc1fda92143ab": {
    "title": "Convert 1000 EUR (EUR) to LTC (Litecoin) - Bybit",
@@ -48864,7 +48689,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a36fd71dba60dfbd": {
    "title": "Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.",
@@ -48922,7 +48747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "28b62b4947bd7bfe": {
    "title": "1 PQAI to XRP - Post Quantum Artificial Inu to Ripple Live Exchange Rate - Bleap",
@@ -48958,7 +48783,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "51df7d220ba56c9b": {
    "title": "Nvidia to help develop research centre with Israel’s Sheba medical center By Reuters - Investing.com",
@@ -48995,7 +48820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2b311f609d32ec23": {
    "title": "1 EYEKLO to SOL - EYEKLO to Solana Live Exchange Rate - Bleap",
@@ -49147,7 +48972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1085f234eca69ed9": {
    "title": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash - TradingView",
@@ -49466,7 +49291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "16eda255f021c0c9": {
    "title": "Fed rate hikes could lift income at three nonba... - Pluang",
@@ -49498,6 +49323,218 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07a656a56dfdcff0": {
+   "title": "Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZVdJdFV0TjE1QUpLdXZzTUZ4azAtWVZjY1JRVjBFWVlaVUozQTlUeGZHYzRfZWI0RXN0cjJINGZOTk1oYVpqTHQ0bzRadktlOEQ0N2VQVEdDYWJvanFPUXBBNUJ4N0VRMXNLVWZkVGNVcVZqR0F1YUJ2UWFwUHEzN0VLZ0RwcmJBQzl0dTRvSUxQRWtSWWwwRzk3RDJWZEQ4TW9NS2gtU0s4V1Q2ZzJJY0Q0R1VLcVRCQzVwR1pQMWx4NFVOdVZlT0paNDBiSzNVbzNFX18wbTNCOVE2cDRFVkNNVjJVSVEzbE4yWnVyZklWOWdkcVJCcUYySXVPWW85Wi1yWnctdFNyc29XNUhPczgxOFNTRm1oWUVONzlySUpTY1hOWTQtUzF3?oc=5",
+   "summary": "Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? The Globe and Mail",
+   "published": 1797793968,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797795581,
+   "id": "07a656a56dfdcff0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cf2bf273047fe2f3": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IwTkJTeEJnaEY0bEdKMkkxRzhqaTNzQjRBUW8yN1RVRnE4LTUzX1ZzWVI3VEJPWk00U0EwM2xFVGVnU0xwNW1JVjQ3N2tCOTR1Q0lXdFNpT0NyUGtQOWhqbUtVdXRvODVoZjhxajVQcmpxQW1QZ29HRWdieTZsQ05nTUo3cVVxYmg0ekhud0pCcnRXdC1iWEd0b1BRS081Tm02WHF5MHJEaWhQcWVTbWhrZENxS25PLUVj?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1797789948,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797795581,
+   "id": "cf2bf273047fe2f3",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "df405e49a9c0c206": {
+   "title": "1 YOKAI to ETH - The Asian Bull to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oeVpwdXY4LVFpT0ZBbXIwSE9TVTg4MEJsMTV2WVhlSXdxSWpYNkxLcTNqajlaSlJlMjdoNEthMEJ3cGlRWElRTFU2bXF5amU2QWVBN2NTeHFaZHlTNGhjLUQwSHlMbXFIY0c5QUt3MEY?oc=5",
+   "summary": "1 YOKAI to ETH - The Asian Bull to Ethereum Live Exchange Rate Bleap",
+   "published": 1797791339,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797795581,
+   "id": "df405e49a9c0c206",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba57f3ef80bd8bc0": {
+   "title": "1 TESLA ERA to SOL - The Next Apple to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvbUZrcWpHd01DNGhIMFdDamdoODZPOXhJVkNLZFZCcFlYcE9oclhqVXNHTnEzb0gwWGgzNm4wN19RSV9fNmFBWEExZXVYUmhGYXV3cUJvUU4tblRYQUhVY0VB?oc=5",
+   "summary": "1 TESLA ERA to SOL - The Next Apple to Solana Live Exchange Rate Bleap",
+   "published": 1797784702,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797795581,
+   "id": "ba57f3ef80bd8bc0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2d5a64c824b33d29": {
+   "title": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWdRcWpJTUxuVnY4UG1EbVo4TTY5T3RvSHNwbXpRYWgxNmJveXg1ZnNsM1BaNDVWb2oxQUt2bjNFQzVTZUgtY3FOcVdxNl9sb0w1NFB1Z0RySEFWN0paM09VNXRfNTV4b3BNVkxlYlFKNHNWdElpMWV1RE85MG45OG9LRzdmVHNhV3FySVRmS3VDc01ISFQ2Nmw0OXI4N21vTzNkWmRCM3Zmd0prVTBwaTQtcDdKYmpTcUlDY3BpQnRWbFUxaFB5OVprVDNUSU5aN1lPcGxCTkRQMExBU3gw?oc=5",
+   "summary": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? The Globe and Mail",
+   "published": 1797795056,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797795581,
+   "id": "2d5a64c824b33d29",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5ea924cf2b7c1165": {
+   "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOdExmRVV4ZjA1UG4zLTJFaG5yV2xLYms2X2YycFpOLVlyNGtDSUlLdzBxRFV2S0pSNEVIMVZpeG5ra0VUbG52eTVrVG1QNm9MdGxhc1Rac3A4Nk0zYUl3NHdTUFRQT1RlRFpvS2pScDRIMkZfakl4WnZsX2ZGck5nTVEybl8tVGpDaUFaaWNVSEsxd084alhJc1gzVnI3WEJjTzU4aWsyc3E4Ni10dmNPSEFVbjAtR3pIOTZNR21nYUJZZExvV3RWRTNIcWxDYVVmcWlTaGppdlQ1bXR6SzlxTkM3NGFXdWpoOUxSb3VrQ05tNG5UZU1sNjZDVGJXYmphSHhTTTV6RllTMGxTbHZXdU1mRDloQmhS?oc=5",
+   "summary": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? 24/7 Wall St.",
+   "published": 1797790980,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797795581,
+   "id": "5ea924cf2b7c1165",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8607f95947831155": {
+   "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWRiRlk0NEdWM0lGWmNXZWpJOGdtZ1poMTBvLXY1UE45YTlpZUJ4UHZsNXlIQWVaU2FWNzRaYk5wdlNjZ3IyQVFQcnZwWDZXV1E3Tk9Za24zenZzSlFLNjV2MXZXb3Y1eDZaN1had0E1THZTOFFjeEdBRE91Z1E0TEdBX0xXczRETlJyWVZUYw?oc=5",
+   "summary": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 Nasdaq",
+   "published": 1797793500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797795581,
+   "id": "8607f95947831155",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a583d2b0525dace2": {
+   "title": "Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lSjA0dXNFVkI4MWI1bjQ1YTZ4R2NiMWxYdm5aY2RDeGlkeVFaWVFyNnh4VXlIZkNuMUFqU21JYzh4MmM4T0ZYYU1odHdCdWdVaWFmTXpMZ2lpR0U3amJJa2J5RXVYV0pidWJSQ2dXNTlkMDN4WFV2YmxR?oc=5",
+   "summary": "Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows Crypto Briefing",
+   "published": 1797793638,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797795581,
+   "id": "a583d2b0525dace2",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f1bdfafff6d01030": {
+   "title": "Nvidia Shares Halve, Anthropic Posts Huge Losses: Will the US AI Bubble Really Burst? - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xdlUtTFNyRHJETWxaQXRRQXdZYWJWdkctdV83U2RjOWEya3J2cUJhdkNQZVI2RWpDcV9xeEFfaDFhMTVEWEUyU1QtQ3ZlTnh1SWExT1ZkMWFrN2dHWXZJUE5ERVUxa0hSS1cwODNVcm5hcDh1Y2c?oc=5",
+   "summary": "Nvidia Shares Halve, Anthropic Posts Huge Losses: Will the US AI Bubble Really Burst? BigGo Finance",
+   "published": 1797789296,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797795581,
+   "id": "f1bdfafff6d01030",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "739e7f4d36964996": {
+   "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDhaUzNBRGlubnpTU29EZ1JKMWFIUlJWNHZkcEZHQVBLUExkZ1hpU2xaS2J5SUJERll6Xzk1M1FCSGVHR0JPUjFmZlJDRTFQSDdmYjJTSG50ZnV4dGdYWkJLYS1iSm5hMVlPVW1NZm4wbl9CQkt3TFBhelpaWnZjak1KMkxpTDRiZFJqTWVRbHJhaXB1RDByclNtRkYtTEJ4eEJB?oc=5",
+   "summary": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips Yahoo Finance",
+   "published": 1797791048,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797795581,
+   "id": "739e7f4d36964996",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76d9a69302a4d673": {
+   "title": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRE9BWVBDSnVzX20yNzdzZERQdEs0Mk1EcnhXOE8zX2wzNHJhWTFSOTdfTVNWTzFuaGNyeE1vWHVPV052aFFVVkJhaV9WNHFRQmpEb3kwQjlaNmRkS252SXlNLVhjV3Y4VEwwbTF1aTBkaEd0Q1ZoUjY4ZlNKSWs0VV9XaVRJbUNaUWFTeWhDaUx0OXFwYmt4emYyN3oxR1F4SHpFWm02OUtySk1JX1BIM0JCRzdNc2x3SnhLYzNLU1E5dG04bldjM3liSERxMnVaQjNkVmJvWk5jWUlTekYtMFFzNzdtUDV2SzZoeGtwS3JqWEN3aWlnQUtPVUJiLWFLak9jQ3F4bkk1Q2s?oc=5",
+   "summary": "If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make The Globe and Mail",
+   "published": 1797709893,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797795581,
+   "id": "76d9a69302a4d673",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
