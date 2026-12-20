@@ -16,7 +16,7 @@
    "risk_usd": 39.34,
    "notional": 2889.73,
    "entry_ts": 1797790271,
-   "checked": 1797803464,
+   "checked": 1797804088,
    "reason": "„Dogecoin Falls 3.36% in One Hour to $0.04923 on Binance Spot - www.tokenpost.com“; sentiment DOGE −0,06 (5 zpráv za 24 h); trend: cena 0,0494 $ pod 50h průměrem 0,0497 $; RSI 14: 46",
    "quality": 76,
    "trend_ok": true,
@@ -6545,7 +6545,7 @@
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797803464,
+  1797804088,
   1959.9
  ]
 }
