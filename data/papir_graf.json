@@ -16,15 +16,15 @@
    "risk_usd": 19.67,
    "notional": 1509.96,
    "entry_ts": 1797787887,
-   "checked": 1797794463,
+   "checked": 1797795078,
    "reason": "„Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape“; sentiment SOL +0,06 (14 zpráv za 24 h); trend: cena 60,37 $ nad 50h průměrem 59,85 $; RSI 14: 57",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.69,
-   "last_price": 60.44,
+   "unrealized": -2.56,
+   "last_price": 60.31,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 39.34,
    "notional": 2889.73,
    "entry_ts": 1797790271,
-   "checked": 1797794463,
+   "checked": 1797795078,
    "reason": "„Dogecoin Falls 3.36% in One Hour to $0.04923 on Binance Spot - www.tokenpost.com“; sentiment DOGE −0,06 (5 zpráv za 24 h); trend: cena 0,0494 $ pod 50h průměrem 0,0497 $; RSI 14: 46",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -22.31,
-   "last_price": 0.04976,
+   "unrealized": -16.46,
+   "last_price": 0.04966,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -104,6 +104,58 @@
     }
    },
    "base_risk_usd": 39.34
+  },
+  {
+   "id": 82,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.788186,
+   "sl": 0.7814729695571948,
+   "sl_initial": 0.7814729695571948,
+   "tp1": 0.798255545664208,
+   "tp2": 0.8016120608856105,
+   "tp": 0.8016120608856105,
+   "qty": 1904.9618585992066,
+   "qty_open": 1904.9618585992066,
+   "risk_usd": 14.88,
+   "notional": 1501.46,
+   "entry_ts": 1797795078,
+   "checked": 1797795078,
+   "reason": "„RLUSD Gains DeFi Boost as Ripple Adds $8.5 Billion of Stablecoins - Cryptonews.net“; sentiment XRP +0,01 (11 zpráv za 24 h); trend: cena 0,7882 $ nad 50h průměrem 0,7860 $; RSI 14: 55",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.05,
+   "last_price": 0.788186,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "RLUSD Gains DeFi Boost as Ripple Adds $8.5 Billion of Stablecoins - Cryptonews.net",
+   "fees": 0.750732,
+   "slippage": 0.300293,
+   "funding": 0.0,
+   "funding_ts": 1797795078,
+   "trailing": false,
+   "atr": 0.004475353628536839,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.7 ATR"
+    }
+   },
+   "base_risk_usd": 14.88
   }
  ],
  "closed": [
@@ -6466,14 +6518,14 @@
   ],
   [
    1797793294,
-   1945.43
+   1946.98
   ]
  ],
- "next_id": 82,
+ "next_id": 83,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797794463,
-  1945.43
+  1797795078,
+  1946.98
  ]
 }
