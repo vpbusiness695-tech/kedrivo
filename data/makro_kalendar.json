@@ -88,61 +88,36 @@
  ],
  "auto": [
   {
-   "nazev": "Ceny výrobců USA (PPI)",
-   "cas_ts": 1797341400,
-   "druh": "ppi",
+   "nazev": "Inflace PCE (sleduje ji Fed)",
+   "cas_ts": 1798032600,
+   "druh": "pce",
    "detail": [
     {
-     "co": "Core PPI m/m",
+     "co": "Core PCE Price Index m/m",
      "ocekavani": "0.2%",
      "predchozi": "0.3%"
-    },
-    {
-     "co": "PPI m/m",
-     "ocekavani": "-0.1%",
-     "predchozi": "0.3%"
     }
    ],
    "zdroj": "ForexFactory"
   },
   {
-   "nazev": "Maloobchodní tržby USA",
-   "cas_ts": 1797427800,
-   "druh": "retail",
+   "nazev": "HDP USA",
+   "cas_ts": 1798032600,
+   "druh": "gdp",
    "detail": [
     {
-     "co": "Core Retail Sales m/m",
-     "ocekavani": "-0.1%",
-     "predchozi": "0.6%"
+     "co": "Final GDP q/q",
+     "ocekavani": "4.3%",
+     "predchozi": "4.3%"
     },
     {
-     "co": "Retail Sales m/m",
-     "ocekavani": "0.0%",
-     "predchozi": "0.2%"
+     "co": "Final GDP Price Index q/q",
+     "ocekavani": "1.9%",
+     "predchozi": "1.9%"
     }
    ],
-   "zdroj": "ForexFactory"
-  },
-  {
-   "nazev": "ECB – rozhodnutí o sazbách",
-   "cas_ts": 1797513300,
-   "druh": "ecb",
-   "detail": [
-    {
-     "co": "Main Refinancing Rate",
-     "ocekavani": "2.90%",
-     "predchozi": "2.65%"
-    }
-   ],
-   "zdroj": "ForexFactory"
-  },
-  {
-   "nazev": "ECB – tisková konference",
-   "cas_ts": 1797515100,
-   "druh": "ecb",
-   "detail": [],
    "zdroj": "ForexFactory"
   }
  ],
- "auto_updated": 1797728354
+ "auto_updated": 1797750095
 }
