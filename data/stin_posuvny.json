@@ -16,15 +16,15 @@
    "risk_usd": 21.4,
    "notional": 1555.24,
    "entry_ts": 1797701483,
-   "checked": 1797737493,
+   "checked": 1797738063,
    "reason": "„Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - TradingView“; sentiment DOGE +0,53 (10 zpráv za 24 h); trend: cena 0,0495 $ nad 50h průměrem 0,0490 $; RSI 14: 45",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.56,
-   "last_price": 0.04925,
+   "unrealized": -7.93,
+   "last_price": 0.04927,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,65 +57,6 @@
    },
    "base_risk_usd": 21.4,
    "orig": "papir:95"
-  },
-  {
-   "id": 171,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 46879,
-   "sl": 46506.22619007701,
-   "sl_initial": 47245.22619007701,
-   "tp1": 46329.660714884485,
-   "tp2": 46146.54761984598,
-   "tp": 46146.54761984598,
-   "qty": 0.04853960143812995,
-   "qty_open": 0.024269800719064975,
-   "risk_usd": 20.97,
-   "notional": 2275.49,
-   "entry_ts": 1797725316,
-   "checked": 1797737493,
-   "reason": "„McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News“; sentiment BTC −0,06 (88 zpráv za 24 h); trend: cena 46 879 $ pod 50h průměrem 46 935 $; RSI 14: 45",
-   "quality": 62,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 13.33,
-   "unrealized": 20.95,
-   "last_price": 46466.8,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News",
-   "fees": 1.69995,
-   "slippage": 0.67998,
-   "funding": 0.0,
-   "funding_ts": 1797725316,
-   "trailing": true,
-   "atr": 244.1507933846731,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 41.94,
-   "orig": "papir:99",
-   "tp1_ts": 1797735840,
-   "trail_best": 46140.0
   }
  ],
  "closed": [
@@ -10599,6 +10540,71 @@
    "gross_pnl": -12.36,
    "pnl": -14.84,
    "r": -0.71
+  },
+  {
+   "id": 171,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 46879,
+   "sl": 46506.22619007701,
+   "sl_initial": 47245.22619007701,
+   "tp1": 46329.660714884485,
+   "tp2": 46146.54761984598,
+   "tp": 46146.54761984598,
+   "qty": 0.04853960143812995,
+   "qty_open": 0.0,
+   "risk_usd": 20.97,
+   "notional": 2275.49,
+   "entry_ts": 1797725316,
+   "checked": 1797737493,
+   "reason": "„McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News“; sentiment BTC −0,06 (88 zpráv za 24 h); trend: cena 46 879 $ pod 50h průměrem 46 935 $; RSI 14: 45",
+   "quality": 62,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 13.33,
+   "unrealized": 0.0,
+   "last_price": 46466.8,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News",
+   "fees": 2.264298,
+   "slippage": 0.905719,
+   "funding": 0.0,
+   "funding_ts": 1797725316,
+   "trailing": true,
+   "atr": 244.1507933846731,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 41.94,
+   "orig": "papir:99",
+   "tp1_ts": 1797735840,
+   "trail_best": 46140.0,
+   "exit": 46506.22619007701,
+   "exit_ts": 1797737640,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 22.38,
+   "pnl": 19.21,
+   "r": 0.92
   }
  ],
  "equity": [
@@ -12300,14 +12306,14 @@
   ],
   [
    1797734468,
-   2018.59
+   2017.48
   ]
  ],
  "next_id": 172,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797737493,
-  2018.59
+  1797738063,
+  2017.48
  ]
 }
