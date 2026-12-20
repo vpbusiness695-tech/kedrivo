@@ -1,43 +1,5 @@
 {
  "articles": {
-  "42595ecfbec08617": {
-   "title": "Micron Shares Slide Despite Forecast Above Estimates",
-   "link": "https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates",
-   "summary": "The memory chipmaker’s sales, margin and earnings outlook topped analyst estimates reported by Bloomberg. Micron says its high-bandwidth memory is sold out for 2027.",
-   "published": 1797575021,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797575488,
-   "id": "42595ecfbec08617",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9fd477c2ff71788b": {
-   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUXVPOGtKdVRWNnlHalhya3VjSDI4NVhmNFpBMHFoZEVJcmU3Z0NLZWhZZ1NvVENWa2VqSlRPTHRRb1lFSWJBZGxHaTdhWHNiUkFXcnd6TnRydDlCSVhqblZCZFMwUHppZ0xMVHEwVG1PaXYzSDJUbUJpcHZuNzR1R1VCZkVHMTJuUnREZG5OSFVxM3A5b25Lblg1QVd2MUZudlQtQTRLZ0VFWTRnemVkd08xNUdIelgydUlXV3M4VFJRRnh3dmc?oc=5",
-   "summary": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism FXStreet",
-   "published": 1797575026,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797576065,
-   "id": "9fd477c2ff71788b",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9bd669b61baabcf1": {
    "title": "Institutional investors increasingly view Bitcoin as a strategic reserve asset - finews.com",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEl3SU1rTVFCbFB6dEQ2a25ZakNEcFJ0X1lhclIyaWEtaUdOT0d2OUUxVC1Sa0ZTVm84YVBlcDBIVDlKVzF0aGZUTkVrU3FWUXhUUWtCMVAtTFRJcmNWM0RZUWRfWERXazdjMXVoaEUwX1NjaVM1bVl6bDZEcWR2UVBHZlhHZmx3MnlNYw?oc=5",
@@ -2358,25 +2320,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "08c8c4275575e5e0": {
-   "title": "1 XRP to MTV - Ripple to MultiVAC Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sSWZTQUVIcjRTNklBU2U0VC1fRFJZYnpJa0NPUEdPWHdWc1k1Z0dwZk4zVTVuY2hYdkFIbFUxOWs4cElpeVhrQk04T2JRRFpaOVg4WmF1a2ZWZw?oc=5",
-   "summary": "1 XRP to MTV - Ripple to MultiVAC Live Exchange Rate Bleap",
-   "published": 1797574950,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797588096,
-   "id": "08c8c4275575e5e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "e03b148ca4404577": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
@@ -18209,25 +18152,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aff70a3e75ce9385": {
-   "title": "1 S&P500 to XRP - Sock & Pussy 500 to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVUlMWUROQkRocFNrRDNlbE14eHY1Z05qd1Q0ZG5zVnhiQTVVWTBUeWRQM3dweTd4MjUzQnE5VzBUZkhKeUo4bkZfT1kwak8yb0JFUXl0UVJabVdzT0V1WWdkTGZYUXh0c0Y3RDlB?oc=5",
-   "summary": "1 S&P500 to XRP - Sock & Pussy 500 to Ripple Live Exchange Rate Bleap",
-   "published": 1797575137,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797635477,
-   "id": "aff70a3e75ce9385",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "3acada8b04e8cd6f": {
    "title": "Ripple USD (RLUSD) Reserves Have Earned Ripple Nearly $77 Million - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JbG9FQjBrNi1zRGFUNmlWUFpZTF9waElRNWVDcXpLendJV1Vkc2xJSWUya2U5TndGbC1mNENHMmNKVWFKSTZuSlQ3czFGUkVORFR3ck40REJMdw?oc=5",
@@ -25731,27 +25655,6 @@
    "words": [],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e270b8d199d87a43": {
-   "title": "Cardano Price Forecast: ADA extends recovery amid mixed signals - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelZGZmhGSTg4ZkhQSV96dTBZZDAxd3Y1Z2huUDdLcklwX1prS3pYRE8xZEJ0Q0tFeFczaVVPSVdnRDJBVXRBVzZ0Z2Y5cDF2ZDVyQ2RlRVppVHp6Mk1udzhUc2g4cE5TZGIyN0RCRHFOcy1LQXI0VGk5SkRBMkVYajhJVm1hV0tHaUpmd1ZTQk5BdW1lVXN3ekpOcWpFb1JvWENLVURFMm43Y1kzRWp0akJBdlY0QldQb1dLZEFELWllZnRMdjlHM3NCMA?oc=5",
-   "summary": "Cardano Price Forecast: ADA extends recovery amid mixed signals www.tmgm.com",
-   "published": 1797575319,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797661267,
-   "id": "e270b8d199d87a43",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -39619,7 +39522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4d402c905a47ca3f": {
    "title": "Cardano price on 19 Dec at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -53175,6 +53078,65 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "c7d4c807ae2cf631": {
+   "title": "Solana price outlook: Bearish structure holds as sellers lead short-term trend - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmpQbEt5eHMzNGJzTldXYldoUjFZeUJiSHZTYXVWVlBDYU05d3pyVTNObkxhVFVBc3gtU1A1QjhibXpLZngyOVJVR2pzNDZ6T2lNZWh6RmF3RmpMUlF5bTZScThqUElYOHNYcjRvWFRyTExjQWRuRk14LVZqZ1lkaG1fWjhtaHVXcXJYaTBGZDNvckRHM1VrWHV5QnR1RDZS?oc=5",
+   "summary": "Solana price outlook: Bearish structure holds as sellers lead short-term trend Traders Union",
+   "published": 1797747577,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797748280,
+   "id": "c7d4c807ae2cf631",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d34b42f84cfa935": {
+   "title": "Cardano needs an hourly close above $0.1362 to confirm rebound - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GU3ROR1FmQUNIZzhQcW9WcXN3S3VzcTVTSTFKTldmWEVZSEl6Vjh6WlVVbG1uR1AtQ3VjdEtkeEl6N0ZhMHFYY0JVZ1NMYTdUMnJ4UmVmRWxacTg?oc=5",
+   "summary": "Cardano needs an hourly close above $0.1362 to confirm rebound Cryptonews.net",
+   "published": 1797699217,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797748280,
+   "id": "9d34b42f84cfa935",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cc664b37145c2432": {
+   "title": "'I Wouldn't Want to Be Dario:' Anthony Pompliano Says Nvidia Could Challenge Anthropic's AI Lead - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcndFSlNwMlQ1a2VhRlJudldBdGR4OGRpdThjMmFISTRrdnp3ZGlPWXJKTWkxMTd6eGNWLXRDR2VkS3ZFaVFxelVzekc4NzRtZjV0RWt3NXM5Y2QwMzZKNkxZb0N6alg3T0pMUWs4RkNBcHpLQmxRdUQ2NmlOdFl1eW9wS0phZnQ2YmVOTGdGWnhkOU4xWU84czB3YVhtMElxS29HbFQ1RzQ0aDNwQmZheVVXRnNvODFQdUppQVRGWUV2TXdSSkpvRm5ES1Q1ejNWRlJ2Q0xTSXpPTGFv?oc=5",
+   "summary": "'I Wouldn't Want to Be Dario:' Anthony Pompliano Says Nvidia Could Challenge Anthropic's AI Lead Benzinga",
+   "published": 1797747891,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797748280,
+   "id": "cc664b37145c2432",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
