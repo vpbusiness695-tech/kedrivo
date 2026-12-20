@@ -1,60 +1,5 @@
 {
  "articles": {
-  "53a071c91ecd9491": {
-   "title": "PlatON Pauses Cross-Chain Bridge After Security Incident",
-   "link": "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
-   "summary": "The network asked LAT holders to stop moving or trading the token until further notice. It did not say whether users lost funds.",
-   "published": 1797579622,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797579657,
-   "id": "53a071c91ecd9491",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fcfd5f32c33803f4": {
-   "title": "Time to Buy Cardano? ADA Price Is Showing Its First Signs of Recovery - CaptainAltcoin",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXNQUGY0bjZ2U05LN0RGWS05ZDRlTE9xVzdUWFlaNXNHUi1BTDdxcDNOTVBpQWp5ajZ4akxxZ1BGZ213RlJHTUFuOHgyTmt1bWxGY1ZvUV9yc3FlQ0tENlQ5VmJwNVdjWS10RG52Z2R6dXdTRFVnNDJsZ05Gc0ZaZHZKTUh3bHUySU5vVHhZUERaaEk1UGpNMHlxb24?oc=5",
-   "summary": "Time to Buy Cardano? ADA Price Is Showing Its First Signs of Recovery CaptainAltcoin",
-   "published": 1797579207,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797579657,
-   "id": "fcfd5f32c33803f4",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dab3b59974767b03": {
-   "title": "Shiba Inu (SHIB) Price Prediction: Shibarium’s first x402 payment lands as Binance spot bounces on thin volume - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ25nMXR2Snh6MmFuek13VFotcktCZ1pXZUpnZExzYkwzV2JzalpZUkthU05HU1dYMk1vRVU3c0VBdE1QNkJ0M2Ftc2w2TVlzNmg2SG02OW85TC1rWjZSYmhFN3hDMkJFMHNkYzZGbm9oZmJPQk5fam81aHI3RjN3c3gzVHVtVUJwUWUtbGhCcVVrbnVjRmtJdHdrTTNSYzg?oc=5",
-   "summary": "Shiba Inu (SHIB) Price Prediction: Shibarium’s first x402 payment lands as Binance spot bounces on thin volume blockchain.news",
-   "published": 1797579120,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797579657,
-   "id": "dab3b59974767b03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "61d5731a41651c52": {
    "title": "Cardano traded around $0.13 after a 2.16% 24-ho... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHFqZFlPeC1NM3Q3WURrcjF2eU5MOGZabmJzMFEtWnpyd3F2Y3h2ejdoVlFjaFBJLVZ3Qkg2VnVzWDQ2YXVvdkZENHFSNHdvcXZvOFRzamMteXBhMEYwNi1wRmU3aVlHTWdEMkJud1VYLTNKdk43RXBwQTNzZC1oN3FBVXdlVXoway11SGhTMnVvYXBWd0dtZjJHRkx6bHB5Z3c?oc=5",
@@ -112,25 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "046a587caa973aec": {
-   "title": "Gold, silver prices fall again amid fears of further Fed rate hikes - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFB4clhkSnM3c0dRZjZiMW01X3FjRzUta3hqRDZkdmFqZXZaOUZ0ckZOdlZCZjNCbkhLYlFpMnc1RmZuWUtvdS1Sbnc2YkFWbWZZaV8tbWlZazZ2RS1HcmtJZkM4X29ybmhSTnJXTFdDQVB4VnNXRVRKa3U0RTAtT09jNkszS2p1SzJDakFoMzVHaFVaYVZxc2xvY3hNWDNVMHBZNGYzVTdMMW1YUlFDT1dTU1RXSXhHdmY1MjFpSUlLVkxvdTIteDBNMjlKVzdHTnJKRG1EONIB3AFBVV95cUxNbko2S05IN1NxM0VYMk1NT295LUFVSW5xZ2xtcTJ4QnpKUGlyYmpMRHpLdXdURGNQZzFKY2hudU1ObUxWX2tVdV9rcEVnOG9BbXczQWdyazNEZExZZ1dmZFppRnVaN09Xb1E1NFBOcmoxdi14VU1kcjJmc21DWU9rNS14TklJWDRVNXoxb3FwTmJaUlE1SWRmdnFleEd2U2FkUldFRmNlOWVLSUpHSGxuVFljWkhDQktUbnVRb0VvdVl6aFlVeVJjNG93Rll1VzRua1VQQVhpWklEUWRF?oc=5",
-   "summary": "Gold, silver prices fall again amid fears of further Fed rate hikes Business Standard",
-   "published": 1797579473,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797580273,
-   "id": "046a587caa973aec",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "5358a2317ce7626e": {
    "title": "Telos Begins EVM Recovery With Transactions Still Paused",
@@ -358,25 +284,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7feba9c002dbc6d3": {
-   "title": "Polygon Agglayer Solana Route Goes Live With 5 Assets - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pT1RQYzJKTlE1a213dFpNQ081RHNJRk5GYVB4X1VvclZHcG11SnVZY25xNHplcTAzRE1RcGstZGlvNkM0SGlHekF5S3RzajM1S2tHUlRZQzlpQ3F0MXRiOHptMFl0ZEQ3WDUyY082dHdXeDA?oc=5",
-   "summary": "Polygon Agglayer Solana Route Goes Live With 5 Assets CoinGabbar",
-   "published": 1797579360,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797582486,
-   "id": "7feba9c002dbc6d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -53555,6 +53462,40 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ec45ec648900e23": {
+   "title": "How Top Tier Firms From Coinbase To BlackRock Are Racing To Save Crypto From An Existential Security Threat - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONzNtbDRadzlwM3k1LVdRUHp0MDUtdHAyNnhoaFBZUlJpcktTWHFYRTh4YnAwT0QwLUk3REx0RUhqMEU1eVp0OWtfMEhpMEJIMEZzMVJ4aXd5MzhmS0prRjgteU9TZzlab0lLR2xoVkJId1RLVlRvcHkwOGxPRDRzV0tpbW5WcG1CaHBZbW1vQlgyQ0I5RFpYZ0lGaWkzeURRcmFLbFU4c2VKX3hhbUxidXN6cnFEWEt6QW9aX1U0UTdPM0xCU296N0N3ci1MTUd5RU5VTmlCV3BDajFNdFlDNzNTSlBwYkVlMEdkc3dIVGZycER3VUpaS2hvaC1OZHM?oc=5",
+   "summary": "How Top Tier Firms From Coinbase To BlackRock Are Racing To Save Crypto From An Existential Security Threat Forbes Middle East",
+   "published": 1797750131,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797752459,
+   "id": "6ec45ec648900e23",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "251fa068c4283b5b": {
+   "title": "SEC Repeals Two 2005 Equity Trading Rules, Citing Costs and Routing Freedom - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEpJWkxDZFdRbGYyNS01R2dCVFVQMXRuaTU0QmlBcHl1eHFHOEJyQXBHUmd3eUxUM2lGelppd3NxLVk2Uy13QVRSeWtoYmN6MTNSSWdwbjZFdUtCVlY5UVJwYlF6YVhkWmFDU1NVU1pia1NBQjRIbXdJaS0zMDRJVDNlTVZHTlpMbkFyOVZQU1YxM244dFdOYmF3YlE4TzFIOWpV?oc=5",
+   "summary": "SEC Repeals Two 2005 Equity Trading Rules, Citing Costs and Routing Freedom PrimeXBT",
+   "published": 1797681703,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797752459,
+   "id": "251fa068c4283b5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
