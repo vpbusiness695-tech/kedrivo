@@ -36,45 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a4919760a935f20c": {
-   "title": "London court rejects Meta’s challenge to Online Safety Act fees and fines - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGpIbGxZdnNxNy15WU03QnpQamlDbXV2bnNpcWJXb1pGQi1YdloyV2lQeFZBTXJvOGxDWVlab09jbDljMk95UDQ3bFZkMHZHU0NGemI0cl93N19haGQ4Z2JxMG9ZVzc0OU5iODhLLXFnUmVGZXRPdEYxWW9KVW9YUTVrbGliS1NG?oc=5",
-   "summary": "London court rejects Meta’s challenge to Online Safety Act fees and fines Crypto Briefing",
-   "published": 1797589195,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797589877,
-   "id": "a4919760a935f20c",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a9e3016ec975ca3": {
-   "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
-   "summary": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen Bloomberg",
-   "published": 1797588961,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797589877,
-   "id": "3a9e3016ec975ca3",
-   "score": -0.874,
-   "words": [
-    "hawkish",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "60fcd7f64405f6ee": {
    "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
@@ -91,27 +52,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b1385c61064fcc4": {
-   "title": "Bitcoin Developers Drop Tripwire From Draft Waystone Security Proposal: how 8 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNFA1aXhLc1E4M0dBQ1FNZUJlS1VZZ21TdW91TEY3OWZGLTA3ZzBadU1HVXpqbE5rT21yTjd6WXRHZVIzaDJYLVkyRnZ1V0JIU1lKSUpwN2Z2ZlJiSkFtQTBGWmR5NDk5SjNlU0s4cHN2SFJIS0N6OFBaWUlKN0RydDYwWVctSDhDYnEza2swVHduLXlBRkt1czVqcmNnSlNxcGpUTXJjNkFKU0NFNmRveFZzaU9CZTk2Yk9yQk1CaEJISDI0cmNSV3ktcjhCWTJQdUw3Uy1EV09yMlpG?oc=5",
-   "summary": "Bitcoin Developers Drop Tripwire From Draft Waystone Security Proposal: how 8 outlets framed it NewsCord",
-   "published": 1797589168,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797590464,
-   "id": "3b1385c61064fcc4",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1114,27 +1054,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "a63ba2353db47329": {
-   "title": "Nvidia’s 11.75% breakout vs Bitcoin’s $44k retreat: Decoding the great divergence - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV0VCeHhDM1ZvcFBfXzNSM1BlNWNzSGlXdmdmUzRJczEyS2VCMS1VS2Y4SnVFVTdQbjBMREhHYW5rWWJMMURlUkpfODNDZHd6T0RmRjZTVktmc2VIaEd1SS01VE93ZXJRWmNybU5Fb1BNaVRwbWttWHdMRDVSaW5DTS1WRGFPVlZ4X3BkRGZJNGp1WmJaVEhuNkd0WmVaNXVWZ1F6S014RkN5Q3lKeTlzTDRPQ2kxbllMVHZUcnNfdw?oc=5",
-   "summary": "Nvidia’s 11.75% breakout vs Bitcoin’s $44k retreat: Decoding the great divergence FXStreet",
-   "published": 1797588782,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797594060,
-   "id": "a63ba2353db47329",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d7292967cb6af223": {
    "title": "Crypto Today: Bitcoin, Ethereum and XRP recovery stalls amid sticky risk-off sentiment - FXStreet",
@@ -2259,27 +2178,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "63aa9c5ab9b8c2dd": {
-   "title": "Ripple Price Annual Forecast: Can 2027 be a decisive year for XRP’s recovery? - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUThEbFdTZnYzZ2lTLWw5aTZtMXpKUHhoZjZDV2ZjLXhBU245REgyM1MwMnBlbDhmWEYtQXVWdlV2T19iMklxcUhMR0RES1VPdDhtdmE1TnJkeHRzYmxsRENhZ0l0QUFoRUgta3dUTDdCYXRBalFWVGJxemx4VG90NHZwNA?oc=5",
-   "summary": "Ripple Price Annual Forecast: Can 2027 be a decisive year for XRP’s recovery? Mitrade",
-   "published": 1797588744,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797597088,
-   "id": "63aa9c5ab9b8c2dd",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e8839de0b5c839a5": {
    "title": "Remittix Android Wallet Goes Live Ahead of December 20 AMA - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzJwaW5WRGhKYjBjaGV0OHpQOElJQlQ3MDBjdG1rNHdHb2xwVzZXMVVPeFFPVVJnWDJlT0tUYmlGaU9hVm9RTGpVX2R0N1pfTUVobG9qbDhsQjhkVW5Zb0tmU0x4NnNtN1lEb1RpTUFhU2xqMzloOHYxT21SZ01leUx0b2J1MFE?oc=5",
@@ -3301,25 +3199,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b05b7a2cb23d8e3d": {
-   "title": "Can Buying XRP Make You a Millionaire One Day? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kRmktU0d2Q1FuUnUwMFRrdG1HRnhSX3B4b2ZIQk0wSjduYndZbzViMGlDZjh1U2F2cUdEM2MxOUJwVFFmckJYQ1ZWb0pDMG5YREZlMzZveGJrNjg0bUdidTVKQUJtbUVXdlMxTm90eXF4TkVaX0RLTnRrM28xY0k?oc=5",
-   "summary": "Can Buying XRP Make You a Millionaire One Day? AOL.com",
-   "published": 1797589202,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797600686,
-   "id": "b05b7a2cb23d8e3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7c66fe088ce95d74": {
    "title": "What the Latest Filings Reveal About CSE Composite Index Member Luxxfolio Holdings Inc (CN:LUXX) - kalkine.ca",
@@ -5659,44 +5538,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "716a00d627c18b22": {
-   "title": "1 SOL to HOE - Solana to Hoe Hoe Hoe Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsX3d0aEFrMWpjY3BfamFwLVlJZldXUUU0MW1OTGlaTXRuUzJiczlKRFd2R010Rk9UaWdqRTh0dWNTaUJXWGVvQklkVTBnem95UGxFTldXdXg1UDcyay0teUpUaGRfUjBPcFE?oc=5",
-   "summary": "1 SOL to HOE - Solana to Hoe Hoe Hoe Live Exchange Rate Bleap",
-   "published": 1797588717,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797607886,
-   "id": "716a00d627c18b22",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
-  },
-  "693a2adf148a4e85": {
-   "title": "Forward Industries reports preliminary $548M net loss for fiscal 2026 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10bFlJRmJKZ3hFai1LRFlxWDFPMWFhd2RaU05WYTZmOWthZUZJamF5UWdIUjYxam9VZ05uNERjVXVlVlIycncxcnUtMkZhelBYX2hKX0tycHJEWUtEZWhwckpaNjVsaVFITU9DVEI0S1pGT0NpdW84a25WN3E?oc=5",
-   "summary": "Forward Industries reports preliminary $548M net loss for fiscal 2026 Crypto Briefing",
-   "published": 1797589116,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797607886,
-   "id": "693a2adf148a4e85",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0fe4f1040b3964b9": {
    "title": "Hyperliquid’s Bitcoin whales have held net short positions for 86 days, CryptoQuant says - Crypto Briefing",
@@ -10187,25 +10028,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "586ef6cd3a051938": {
-   "title": "Can Buying XRP Make You a Millionaire One Day? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTTM1dERDWGpXempkYUJmV05KLXB2YWotZHZhYzd6VU55ZUtfbWVFQXJtVHRibUNiTmwyME9YNVBrNVJwYS0weXRUT3QyU2pVMTdNbThsV2NBam4yWmxONENnOXFlcEplcVFLdnd1bmkwUVo5QlUzUm5ZRVR1N294cGdYdXI5MmdydlN4VWZnYkRuTGoybGtiaERWYw?oc=5",
-   "summary": "Can Buying XRP Make You a Millionaire One Day? Yahoo Finance",
-   "published": 1797589202,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797621665,
-   "id": "586ef6cd3a051938",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4e5d1e03c82c3d5b": {
    "title": "Optimum (OPTU) Chapter 11: What Existing Shareholders Get - Admirals",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExtRkhmdEl5YnM2UGZJRWFaVUczb3dmSVFteTdsaDNPNmNlY0w1TWlwSTZSc0h5dFh4VGNDdWVJRWJnVTlqNWpkY240ZDQ0SE5HTDRIM0xOakU1T1g4dTBlWGtBdHBEZXpMeE41d2E2N1JmaWdMaWhaajdEbWJBS0R2OUxVUW1MNTI1YkhNNA?oc=5",
@@ -14571,25 +14393,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "06c920ce50cae88c": {
-   "title": "1 SOL to MOR - Solana to MorpheusAI Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGc1Bnb1oxRmRRa3RWMWZFbFgyVDFWRnpJRk4xUkhBLUgwQ2ZSUnFJYWhQRm5UMFEybmtDZzhNOEZiZTZlcUd2OHV6TlA1cEVDbVlvY2tiTjRkZw?oc=5",
-   "summary": "1 SOL to MOR - Solana to MorpheusAI Live Exchange Rate Bleap",
-   "published": 1797589029,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797636059,
-   "id": "06c920ce50cae88c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "2612ae153903d02d": {
    "title": "Dogecoin price on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -27827,7 +27630,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a12ebca5d5371758": {
    "title": "Nvidia Stocks Move Lower as Cloud Partners Face Tougher Export Checks - Yahoo Finance",
@@ -28413,7 +28216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "743b5949f52a72e1": {
    "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster (Editorial) - Daily Camera",
@@ -28913,7 +28716,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fc2d7b16ea3494de": {
    "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027 - Livemint",
@@ -49959,7 +49762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b851f1ec6f3a0e07": {
    "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool? - Investing.com",
@@ -51558,7 +51361,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1cd0217386bf3ea9": {
    "title": "Form 4 NVIDIA Corporation For: 20 December By Investing.com - Investing.com Australia",
@@ -51575,7 +51378,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a29103c3ed700016": {
    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -52727,7 +52530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e038bf65dbe2ace0": {
    "title": "Bitcoin to Hit $200,000 by End of 2027, Prominent Futurist Predicts - TradingView",
@@ -53277,7 +53080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ff5a8cf8b88903fb": {
    "title": "HOW-TO: Reading Market Structure and Liquidity on Bitcoin for BINANCE:BTCUSDT.P by Alhemitel - TradingView",
@@ -53332,7 +53135,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b664ca8b04e9b719": {
    "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Motley Fool",
@@ -53431,7 +53234,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d0518d76678c777a": {
    "title": "1 MULTIPOOL to SOL - Multipool to Solana Live Exchange Rate - Bleap",
@@ -53630,6 +53433,97 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0dbc9c62cc8d61c0": {
+   "title": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEdQMFM1V1JpMGw1UlZQbGFLR0wyNkVhejJHNmVJNjZjS0g5cDNUeXptbXFmQmlXSlBua29TRU1RMFNGbUJmZDJKRVlWYWxXWUgtNzJpLXpUS09LVDkyVWtJQkFJbXFpeW11Y241YjExYWNJNlVmb2VwdUdQNHZ1dV9VSjN6dzc3UlVtb3lvVVg3cFUyZlVKT3RNY0ZLdjlB?oc=5",
+   "summary": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? Nasdaq",
+   "published": 1797760200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797762064,
+   "id": "0dbc9c62cc8d61c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "48a243c185d64501": {
+   "title": "Bitcoin Miners Secure 9.7 GW of Energy Capacity in Texas - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVRwVGpsQlFoZDdFTkhEbnlMWnhpS1hiWmlNU2tscDZqUGRBSEl3cG5yNmZpTlpmdUxXWjR0SGpMR0s5aXE5QVkzNFU0aVFKcFppYWhsemllS0gxSFZyUzJScWRqd29tTkxhRF9CSmhqa2sxaEZ4TTRFcGhzQTBpYW1CNFdDam8?oc=5",
+   "summary": "Bitcoin Miners Secure 9.7 GW of Energy Capacity in Texas ForkLog",
+   "published": 1797761274,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797762064,
+   "id": "48a243c185d64501",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ea2d610e9417d3c": {
+   "title": "Ethereum plans quantum-resistant wallet upgrades without moving funds in 2027 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VeGphSlVLT1E2LVRqV2w0RHZ2WEZ2UllzOFRRaUM1R2c2V3dyTjdsWFdESTV2b3NGZ29VWkJQWFpmZERiWEdMLW4zQkZULVg4QVhPZGp3bjMwRVNFU3h0cWFsV08xQ0dyRXNvYk5INFFmWWZLa2U0?oc=5",
+   "summary": "Ethereum plans quantum-resistant wallet upgrades without moving funds in 2027 Crypto News",
+   "published": 1797761222,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797762064,
+   "id": "2ea2d610e9417d3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bec0ce94be95f01e": {
+   "title": "Form 4 NVIDIA Corporation For: 20 December By Investing.com - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmpLXzZKUHl5Rk1hX21DWEFjREYxMURDQndBb19HWHhycTNoNF9OVGxNX1ZpQVVKVUlSNUlEbXd2Z1o0YTNCdjVyY2xYb0syWWZWNDg2Y1V3NjFSQ2M2OGF1SUJWYmZzeVBXbk9MUXZSWUF2MTZyOWhVcTJoSFVKaFA5NUd4LVF3Vnh6bVA1VmxjUUFySUxYanowT0Q2dnU4STY3Ug?oc=5",
+   "summary": "Form 4 NVIDIA Corporation For: 20 December By Investing.com Investing.com UK",
+   "published": 1797756360,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797762064,
+   "id": "bec0ce94be95f01e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "438dde0888bf0e37": {
+   "title": "Warsh Raises Fed Rates Despite Trump's Push for Cuts - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OWFlwQlRBdVAxWkp5T2Y0ODB1YW1wRzE4UlBTWFdBcVBpVHVrdThKOXFIVW84OVd1R29ub2JGVTlQbTM1aUlGNzhjSGRDVFdGRTJ1bTB1aXc2TDJRbnlDLWhRMUc0RU9OS2c?oc=5",
+   "summary": "Warsh Raises Fed Rates Despite Trump's Push for Cuts BeritaJejaring.co.id",
+   "published": 1797761658,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797762064,
+   "id": "438dde0888bf0e37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

@@ -16,15 +16,15 @@
    "risk_usd": 21.4,
    "notional": 1555.24,
    "entry_ts": 1797701483,
-   "checked": 1797761455,
+   "checked": 1797762064,
    "reason": "„Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - TradingView“; sentiment DOGE +0,53 (10 zpráv za 24 h); trend: cena 0,0495 $ nad 50h průměrem 0,0490 $; RSI 14: 45",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 18.32,
-   "last_price": 0.05011,
+   "unrealized": 13.29,
+   "last_price": 0.04995,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -12331,6 +12331,10 @@
   [
    1797758319,
    2043.73
+  ],
+  [
+   1797762064,
+   2038.7
   ]
  ],
  "next_id": 172,
