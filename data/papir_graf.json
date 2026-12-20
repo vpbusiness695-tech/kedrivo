@@ -16,15 +16,15 @@
    "risk_usd": 39.8,
    "notional": 4269.96,
    "entry_ts": 1797806471,
-   "checked": 1797807698,
+   "checked": 1797808266,
    "reason": "„Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com“; sentiment BNB −0,03 (6 zpráv za 24 h); trend: cena 447,44 $ pod 50h průměrem 451,30 $; RSI 14: 37",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -15.01,
-   "last_price": 448.7,
+   "unrealized": -29.71,
+   "last_price": 450.24,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 19.9,
    "notional": 1504.68,
    "entry_ts": 1797806471,
-   "checked": 1797807698,
+   "checked": 1797808266,
    "reason": "„How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/“; sentiment SOL +0,00 (12 zpráv za 24 h); trend: cena 58,77 $ pod 50h průměrem 59,87 $; RSI 14: 32",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.85,
-   "last_price": 58.84,
+   "unrealized": -15.13,
+   "last_price": 59.32,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -6653,14 +6653,14 @@
   ],
   [
    1797805265,
-   1972.36
+   1945.38
   ]
  ],
  "next_id": 85,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797807698,
-  1972.36
+  1797808266,
+  1945.38
  ]
 }
