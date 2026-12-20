@@ -941,25 +941,6 @@
    "big": true,
    "cluster_size": 3
   },
-  "786211ab597abc44": {
-   "title": "1 SOL to SHOPINX - Solana to ShopinX Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90MXBXcEdVUFJla1NNU2NzZVJ2RERRN0hjWHZLelJIRmEydlE5TVNydUN0TEtWM1NOb05iVTR1SlZVZDZGa21FQjRpZldzZG5fOTBUbVZwX2U3SFZ5aXBR?oc=5",
-   "summary": "1 SOL to SHOPINX - Solana to ShopinX Live Exchange Rate Bleap",
-   "published": 1797568768,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797574883,
-   "id": "786211ab597abc44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
-  },
   "a4fe910496dd0cfd": {
    "title": "Cardano Price Forecast: ADA extends recovery amid mixed signals - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRUxkVlZVZjl1MHdfX2xyWXY3cXZLbkItWHN6SDQ1YnRhenhHMGNjMlAtVTRyaUtuT1lDTUZ2bDJwVElRUWRuRWtKaDJOUlNFS0NMam94bElsRTFrOGNzU3NQN3NaR3g2eVVsMGlaRmtsbl9QckZzLTdBRl9YMWVxWjk3TkpEU3ZQOENqZ2toR3FSalB6RnJETXc4WVU1MVhoTjlhajROWVZqMHhZOGhCWV9LWkxlWnpieEZGUWhydWtJcDhvekVBemg5bw?oc=5",
@@ -2228,25 +2209,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f1e2a470c2bc57a3": {
-   "title": "1 WOBBLING to XRP - The Wobbling Coin to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tbVFpd1dJeDJFdEdkeFhKbFJBd2N3RVB0clRLMWpFYWV5OW8zNk5abi02NS04akZOYkhhellhQ1RMeDZlZC1zSC0tRUE5Qks1N0JyTi05UUxGaHd4SkhwQw?oc=5",
-   "summary": "1 WOBBLING to XRP - The Wobbling Coin to Ripple Live Exchange Rate Bleap",
-   "published": 1797568548,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797580895,
-   "id": "f1e2a470c2bc57a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "ed5dfe0daf3a0e8e": {
    "title": "UBS launches fund targeting stablecoin reserve managers - grafa.com",
@@ -4405,25 +4367,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "eef6555e509630bc": {
-   "title": "100 BNB to PIEVERSE - Binance Coin to Pieverse Token Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jVjFwVUZLS2NENm5sZEJuZ2hXZV9ZSDhfbWNhY1lSWDBpX2oxa1VSRHhVNzhuUVUwZjBVejZBVm4xT0Y2T1dFUnBFWXJrVV82S052T29ianZOOGNXR29fR0FiTVNwU1A3SmdZVGNSWQ?oc=5",
-   "summary": "100 BNB to PIEVERSE - Binance Coin to Pieverse Token Live Exchange Rate Bleap",
-   "published": 1797568506,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797589267,
-   "id": "eef6555e509630bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "f8c0b541fd24ee18": {
    "title": "Daniel Keller Retirement: Flux Co-Founder Steps Down as CEO - CoinGabbar",
@@ -36499,7 +36442,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e31f8a73fb2da1e2": {
    "title": "Vietnam Introduces Strict Crypto Disclosure and Reporting Requirements - Cryptonews.net",
@@ -37530,7 +37473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5a1e89a2bf8ee231": {
    "title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List - Yahoo Finance",
@@ -41825,7 +41768,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0b0e720db7c2cd4b": {
    "title": "Chainlink’s $8 rebound faces $8.06 resistance as daily trend stays bearish - Cryptonews.net",
@@ -42706,7 +42649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ae2ad57345ed11ab": {
    "title": "Which Altcoins Are Binance’s Top Traders Positioned In This Week? - Koin Bülteni",
@@ -51976,7 +51919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6b5cbe194da99acf": {
    "title": "Fed Rate Decision: The Two Prints That Decide January - TalkMarkets - Howl.link",
@@ -52164,7 +52107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "be1118d6973f6c23": {
    "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
@@ -53133,7 +53076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c714991ae4677974": {
    "title": "21Shares Bitcoin ETF (TBIT) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
@@ -53152,7 +53095,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b6a92a2a1c9e2306": {
    "title": "1 XRP to OATMEAL - Ripple to Oatmeal Live Exchange Rate - Bleap",
@@ -54114,6 +54057,82 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "f40126ab507d19cc": {
+   "title": "21Shares Bitcoin ETF (TBIT) - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jRDFBNkY3QmRoN2JjNW82eEV1VXFqaTBnOXlFcGl5aGVhZWxSOUIxSFU2MExrWUR2bFhnbTdDczh5NmhONW9CTmtRX2hGWk1mZHhlUS1sVkExRlY4SGc?oc=5",
+   "summary": "21Shares Bitcoin ETF (TBIT) Yahoo! Finance Canada",
+   "published": 1797723469,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797741679,
+   "id": "f40126ab507d19cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "127d56e9308807ab": {
+   "title": "Litecoin price on 19 Dec at 8:45 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yRVBsZl85V0tncEtZSGxwWmFaZUZ0SGJ5N0hNdUlzRnZobXJ3cUNYd0tlUmJpWFN0b0E4RldVUTZ5NGFja0ZPY2NMWWRhamptTlNUNzRsaW5vMEhYTkFQdjJveE45TDFWX1BDMExJbWk5NVNob2c?oc=5",
+   "summary": "Litecoin price on 19 Dec at 8:45 am ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1797687900,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797741679,
+   "id": "127d56e9308807ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "00fec7bfcc64bc7a": {
+   "title": "Dubai Licenses Bitget for Crypto Exchange and Retail Margin Trading - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZXFRaVZwWFl5V2pzRF9NQVhYZHpwQ3d2VzVQMkFjTU9XVkV5QlZXZUIyNVlYcmFMb1Y2UEVOcnlMNnpnZWRuRlhjdEZVYkEwMVFvVWk1N3JzalVlVDJOTFN3VkhqLURjYkZ4OU5STEN3akwxMjk1TklTcFhJSHlkbzBUOUMwOXlKbFJ0cEtMajA0WVd6RktYaC13TDRkVlYzYjloeUFlRE8zVWs3dHFTUGVjcVM?oc=5",
+   "summary": "Dubai Licenses Bitget for Crypto Exchange and Retail Margin Trading Bitcoin News",
+   "published": 1797730200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797741679,
+   "id": "00fec7bfcc64bc7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16bfb1ee686bb3c0": {
+   "title": "KuCoin EU ban: how to withdraw your funds by January 7, 2027 - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BZ0ZDZHk4cnl1c3Z2b1RiQjdDNzdVYmhuOHRYWTNYUi04R09pVXZINEJsWnBUOVdlNjExTnc3QXJud3JtbXFoR1RYX09nWGY3VWNXNE5rUktMUDlXMWd3VWxKd0dCcnM?oc=5",
+   "summary": "KuCoin EU ban: how to withdraw your funds by January 7, 2027 CryptoTicker.io",
+   "published": 1797741368,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797741679,
+   "id": "16bfb1ee686bb3c0",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
