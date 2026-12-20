@@ -16,15 +16,15 @@
    "risk_usd": 19.67,
    "notional": 1509.96,
    "entry_ts": 1797787887,
-   "checked": 1797791478,
+   "checked": 1797792078,
    "reason": "„Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape“; sentiment SOL +0,06 (14 zpráv za 24 h); trend: cena 60,37 $ nad 50h průměrem 59,85 $; RSI 14: 57",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.81,
-   "last_price": 60.02,
+   "unrealized": -11.06,
+   "last_price": 59.97,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 39.34,
    "notional": 2889.73,
    "entry_ts": 1797790271,
-   "checked": 1797791478,
+   "checked": 1797792078,
    "reason": "„Dogecoin Falls 3.36% in One Hour to $0.04923 on Binance Spot - www.tokenpost.com“; sentiment DOGE −0,06 (5 zpráv za 24 h); trend: cena 0,0494 $ pod 50h průměrem 0,0497 $; RSI 14: 46",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.2,
-   "last_price": 0.04957,
+   "unrealized": -9.45,
+   "last_price": 0.04954,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -6462,14 +6462,14 @@
   ],
   [
    1797789070,
-   1946.04
+   1946.54
   ]
  ],
  "next_id": 82,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797791478,
-  1946.04
+  1797792078,
+  1946.54
  ]
 }
