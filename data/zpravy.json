@@ -1,62 +1,5 @@
 {
  "articles": {
-  "c0ed8adb9495fc45": {
-   "title": "OpenAI Quiz Finds Gaps in Tracking Codex’s Decisions",
-   "link": "https://thedefiant.io/frontier/ai/openai-quiz-finds-gaps-in-tracking-codex-s-decisions",
-   "summary": "Within OpenAI, Codex made 16 times as many research design decisions in November as in April, the company found after excluding bulk workflows.",
-   "published": 1797625083,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797625259,
-   "id": "c0ed8adb9495fc45",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dadc20e95a595a86": {
-   "title": "Lightning Labs Urges LND Upgrade, Citing Security Fixes",
-   "link": "https://thedefiant.io/news/security/lightning-labs-urges-lnd-upgrade-citing-security-fixes",
-   "summary": "Lightning Labs says v0.22 is now the only LND release line it will support. The update also adds opt-in support for reusable payment offers.",
-   "published": 1797624900,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797625259,
-   "id": "dadc20e95a595a86",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00fb0f49ca32ecfc": {
-   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTDJTT2FPempSUXNjb3d4RWJmVDVKMGVISXE1NnNDbS1MNHphMFg3dFdWVFdOUTdUZ0ZscnkxMU5pajByc1RCRm1CaXpTb0cyQTdBMUZUSklYanhKdDFibWNtMDA2dEItSUczNE9zRi1vQnd1ZXNISURObmpWc1NUU1ZrSjB6a3FzVG5Ua184cHExTmFLUjZlZlRXdGMzLXBhejNITzdLOF9ZZw?oc=5",
-   "summary": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades Bitcoin Magazine",
-   "published": 1797625118,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797625259,
-   "id": "00fb0f49ca32ecfc",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "527b3eb84135979d": {
    "title": "LayerZero Plans Fee Switch Vote on Zero Without Quorum",
    "link": "https://thedefiant.io/news/defi/layerzero-plans-fee-switch-vote-on-zero-without-quorum",
@@ -4156,25 +4099,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "91c82fac87416ce5": {
-   "title": "100 SOL to HYPE - Solana to Hyperliquid Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xanc3ejR5TGRJXzBhU1dPck5jVkNhLXJHRzg5dDRuVExqaks5OU9nYjE5WnZqSGxYci1yWDBXSi1Cakpkcnhjbnlpa3oyUWNpWnN6QVhzbllKR0hsTHFfRk5rVTBVa1liX3c?oc=5",
-   "summary": "100 SOL to HYPE - Solana to Hyperliquid Live Exchange Rate Bleap",
-   "published": 1797624738,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797646265,
-   "id": "91c82fac87416ce5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "8e58809baeee5442": {
    "title": "1 BULL to XRP - The Pump Bull to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZejVqRl9sUHVObnBUdlk3OHF2c0pneU9keW5BS21HdktwZll1ME45SjVOWHFIbWVuWFpwSl9ySWdrM1Z1V0VZMktBaTVCdS1vQ2JPMjdjYlFaWEdQMjlGY251MHZUODA3Qm1pam1R?oc=5",
@@ -6194,25 +6118,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "5799203d17427671": {
-   "title": "1 SOL to PEPEINU - Solana to pepeinu Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04cDZHMEpNazdrOUZnQWxzWTQ1UkdnNHFvSU5kaUQ2LU41aGh6WTBNVXUxTE1ocVdlYlZYWEtYR2NqcWo1d0JRNFFVME5DSG1NZDZiUUpkdjZZdVYwS1JDdXpqWUFPRTRsc2c?oc=5",
-   "summary": "1 SOL to PEPEINU - Solana to pepeinu Live Exchange Rate Bleap",
-   "published": 1797625204,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797655863,
-   "id": "5799203d17427671",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "85f92f3308f50210": {
    "title": "1 GWEI to XRP - ETHGas to Ripple Live Exchange Rate - Bleap",
@@ -23621,26 +23526,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "843240e8ac80bce3": {
-   "title": "Apple rises amid higher US interest rate outlook with tech sector risk in focus - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tVjZWOTl4WjE2LWpJMEhaWVZmUFphUTBhY2swek1WNjAtRUxsRGRkZkJxSlJWRi0zbldsNTZGVG9OYi16YUpXb05qNWdvV3FCLWRQbVBDbTJDYlp1ejA4c1NzM01WRjdkNUFzWkNaemU1cHJZbFdDSi1ZVWU?oc=5",
-   "summary": "Apple rises amid higher US interest rate outlook with tech sector risk in focus Traders Union",
-   "published": 1797624951,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797711066,
-   "id": "843240e8ac80bce3",
-   "score": 0.635,
-   "words": [
-    "higher",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f6172590a63af073": {
    "title": "Global central banks enter 2027 at different hike speeds | Gulf Times - Gulf Times",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWNmYlFtQkpsMXlhdXo3ZDFXMXJXdUF4eXJLdDVSYVd1Z2dtLTdhRzZDazBIQjljRlpadkd3dVgyQnpybWdnYjk0ZFFuc3RDOURQVk9KOTlWY2dfcGhwTnhQZEtQWUw1R1NyTm1lUHhlbS1IWVNnN3NuRmpqN3V0REtJS1lZY3JGMEVnbGFJQlZYSmpqRy00aUZwc2lWSEtsLWxqd1dTVWNiVW_SAbABQVVfeXFMTnp5SWJfaGgyLVF1NW1WRF94WmhZYlFxY0drcVJpVnA3ZTU5Qi1Ra2c4d0ZiQWxaRHFKajI3c204M2FGTFd4akhRVUtTUGRrbFdNQWNfZjVxNHpNdjJkS1AtNDdSRW0ybi1fcHBuVEl4NTRaV0hReE5qdWxlRS1iWVMyN2ZucHZRR1E0djNLaGdsMmJpWk1FSEtrOWxPUUE5SGpDUWFla3JsckVSOWpRWFA?oc=5",
@@ -28925,7 +28810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3a0ca6300cdfdb7e": {
    "title": "1 XRP to POPMARTB - Ripple to Pop Mart International Group (bStocks Tokenized Stock) Live Exchange Rate - Bleap",
@@ -37503,7 +37388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7604b2e2297c6c2d": {
    "title": "1 CLAWD to XRP - clawd.atg.eth to Ripple Live Exchange Rate - Bleap",
@@ -39013,7 +38898,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8eb6f5ca53ba972e": {
    "title": "1 BALL to XRP - Bounded Adaptive Liquidity Loop to Ripple Live Exchange Rate - Bleap",
@@ -45891,7 +45776,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7cbb812574f86720": {
    "title": "Dogecoin price on Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood",
@@ -46399,7 +46284,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "fd4a0f81ba887a2d": {
    "title": "Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says. - The Globe and Mail",
@@ -48373,7 +48258,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2b311f609d32ec23": {
    "title": "1 EYEKLO to SOL - EYEKLO to Solana Live Exchange Rate - Bleap",
@@ -48411,7 +48296,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "093007218c03b62c": {
    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -48582,7 +48467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e6653c6d61c4f741": {
    "title": "1 GNOYD to XRP - Gnome Floyd to Ripple Live Exchange Rate - Bleap",
@@ -48898,7 +48783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cf2bf273047fe2f3": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -49469,6 +49354,161 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "effa00be0d356732": {
+   "title": "Franklin Templeton’s BENJI can move on Christmas Day. Can investors cash out?",
+   "link": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+   "summary": "tZERO’s deal would expand access for eligible partner clients, while cash redemptions follow fund hours and intermediary cutoffs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797797926,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797798064,
+   "id": "effa00be0d356732",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad1b0dcfd21da96d": {
+   "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFJiTE1odXVCLVdRbHR3UHlKRy1hekFJeVROaE5GczNtRC1fTGVpZGRqUTJPNkhrOTdrSEVtR1RvV0pqTUV2OW13ZEthaDBsQlducE1LRmpUaTFESkl2dWtnOUNuLTVyWW1OMDlhenNyMDM1clVheEIxSkZrWnMxeXlNMkVHUklRS0tOcllQZUoyN1Vmc2tQemJPZGlNWjR3Wk1ZZnA0MlRPTHFXbFZsSFl0d28?oc=5",
+   "summary": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist Eurasia Business News",
+   "published": 1797797493,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797798064,
+   "id": "ad1b0dcfd21da96d",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e10412411ca67e8f": {
+   "title": "XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSFVwa0JpYnNMSFJjOElLX2FGemhVdnF6ODQ2QXlFSW8xakxrYy1jdjJhUmpVMUZKM01ZUkxGWENVMHI2T3lZUFRRb2V6X1FIa1FSOVpGdEh4MGZuS0VTcl9zWk5zLU5sdmNnbnA1dnQxZnp5UURoV01LVkd3d1hjaG9haHRTLVlWSzdKeUN4Mm1PejhJc3ZfRlBkTFpoYnBleE1OYmlTdVRFWEMxN0d4Y3Q1SHhUWkV2ajVtVDBmdl91OXNfZHpVZmhkZWd5Sk9vbG1TRkdmV29kdmh1TkJsa2RYNk8?oc=5",
+   "summary": "XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? 24/7 Wall St.",
+   "published": 1797797460,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797798064,
+   "id": "e10412411ca67e8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da1a1107f3611df1": {
+   "title": "Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTJEWGllQ1FqQnR1OFBDVWkwQVNOR3g4ZE5IbU9RQXVxOEQxQUU3MzhzbG50UVc2OERJQTdxdDlQUWpYYm9JZmJ6Q2lldEtLRGNKeWI1dk5iLUNIcXlGdkNKdWV3TTNrV3p1bHU4c1A0TFM2Rk5BUzZZMHBfQUxGTGZNSGNxaS1yRkNNSjc2TzF5S0p6alk1ZVpqM0lxNFRkRzdVSmxkMjdPUmxGc0E?oc=5",
+   "summary": "Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income? Coinpaper",
+   "published": 1797797451,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797798064,
+   "id": "da1a1107f3611df1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f53774f6c7c7b12a": {
+   "title": "Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPc183a2NnRWIxai1TR1FKNUh1VGQzQ0dmQ1RGc3R2VFlZZkd0LUZ6cmZTQkpJNWdFanpHVmM0TWRqMFk5TDBrZm1KUlBVaWd2LVFZeGFEZEZGaFltNTRLNklEdkhIWXd0UVliR2pjUU44VmZiTUIyYll2N0FoR2pDcWhKeGZQclRVNnhKMFBicHZMTFFHbHFSQlduSG1tNWxlLVdPTHJ1RlZER2NDOGRCUEd0SmVyb09qTWJRT0M1SzFhemNlcEs4WnhseDhzekFmaGZoTnVQMjhTTnpBb3V3dlFSNGJIdHlIaEt0c2htLUJycC1yMEZOdEJ2bU4tTW5LYmF2U21zSGZWbllDdnVhd3duN1F5ZDRzX3czbHdqRTJhcThXcUhGVHRn?oc=5",
+   "summary": "Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? The Globe and Mail",
+   "published": 1797794450,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797798064,
+   "id": "f53774f6c7c7b12a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bb7abb0b6d7663aa": {
+   "title": "1 HERMES to XRP - Hermes to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWjVZTEVnTzBObVJ6NlJ5VFZnUlp5N29zcVI3dFB2WGIxQ290eTJiaTN4aF92SC15UHVJS1NYS0Z2c2kxMXY3RkFPdU5ieTM4RWl6UXZxdnJZcldMVEIzMUpJOFJORmZZQ2doU2pvcmpla0E?oc=5",
+   "summary": "1 HERMES to XRP - Hermes to Ripple Live Exchange Rate Bleap",
+   "published": 1797752288,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797798064,
+   "id": "bb7abb0b6d7663aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "34a00ff70f022709": {
+   "title": "Doge Token Bridge Exploit Mints 1 Septillion Unbacked Tokens, Attacker Nets $2.08M - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEZVQzlraHl1S0M5a0luSWpRWERsV284Y2dDSDJ3UHFBZy1qZEU5VGFxdndWb09YZjZQU1pMUlhaMDFIYTRRcklYNnYxbzI1MDlHcXdOeklRdUMwNC1LV3pKZGpydkZvZVg4RkJwRWw2cHZUVVRYakpBUEkzaFhYMTZ2WlFhd2prT0Q2aDVlQjhRUDVyWnA3Tk1hb0ZnUFZKbkFFN2lkdm5xN1FZc2NPSVM1Mlcxd2JyeHVN?oc=5",
+   "summary": "Doge Token Bridge Exploit Mints 1 Septillion Unbacked Tokens, Attacker Nets $2.08M The Crypto Times",
+   "published": 1797797251,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797798064,
+   "id": "34a00ff70f022709",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "85bb98db56ae5070": {
+   "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUI0SmRjMUJFZUVHN0Z5SkxZMDJZLXdGelBacjV6RVN1elh1MjRkWHBhNHJFUkxHVHpKS1cxYkpFb3AwZXJoSjk0T0cxM2F6M3NWVXNUbWZOdmZsMUNqTWl4RG1jczgya3RGQ1RVa0lPREQybHZiYTAtY2cydGViekZDRTFGdzBtLUU3NHFLZTFGYS1aMU01bGEtVE9NeFdrSEJ5VQ?oc=5",
+   "summary": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027 The Motley Fool",
+   "published": 1797795901,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797798064,
+   "id": "85bb98db56ae5070",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
