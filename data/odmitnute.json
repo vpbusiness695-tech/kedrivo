@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 810.28,
    "entry_ts": 1797708070,
-   "checked": 1797738063,
+   "checked": 1797738679,
    "reason": "„Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperf“; sentiment ETH +0,20 (57 zpráv za 24 h); trend: cena 1 550 $ nad 50h průměrem 1 548 $; RSI 14: 47",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": "311",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.88,
-   "last_price": 1546.66,
+   "unrealized": -0.69,
+   "last_price": 1547.01,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -21874,6 +21874,10 @@
   [
    1797734468,
    399.45
+  ],
+  [
+   1797738679,
+   399.64
   ]
  ],
  "next_id": 317,
