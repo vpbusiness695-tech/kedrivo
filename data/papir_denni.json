@@ -16,15 +16,15 @@
    "risk_usd": 40.92,
    "notional": 408.53,
    "entry_ts": 1797552101,
-   "checked": 1797783076,
+   "checked": 1797784284,
    "reason": "sentiment; sentiment AVAX +0,00 (0 zpráv za 24 h); trend: cena 5,920 $ pod 50h průměrem 6,958 $; RSI 14: 44",
    "quality": 97,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.35,
-   "last_price": 5.987,
+   "unrealized": -5.0,
+   "last_price": 5.982,
    "sign": -1,
    "kind": "papir_denni",
    "signal_type": "graf",
@@ -60,15 +60,15 @@
    "risk_usd": 20.46,
    "notional": 195.54,
    "entry_ts": 1797552101,
-   "checked": 1797783076,
+   "checked": 1797784284,
    "reason": "sentiment; sentiment ADA +0,00 (0 zpráv za 24 h); trend: cena 0,1271 $ pod 50h průměrem 0,1527 $; RSI 14: 41",
    "quality": 96,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.39,
-   "last_price": 0.1329,
+   "unrealized": -9.23,
+   "last_price": 0.1328,
    "sign": -1,
    "kind": "papir_denni",
    "signal_type": "graf",
@@ -104,7 +104,7 @@
    "risk_usd": 10.23,
    "notional": 94.94,
    "entry_ts": 1797552101,
-   "checked": 1797783076,
+   "checked": 1797784284,
    "reason": "sentiment; sentiment LINK +0,00 (0 zpráv za 24 h); trend: cena 7,460 $ pod 50h průměrem 9,087 $; RSI 14: 41",
    "quality": 96,
    "trend_ok": true,
@@ -1577,14 +1577,14 @@
   ],
   [
    1797781275,
-   2025.77
+   2026.28
   ]
  ],
  "next_id": 7,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797783076,
-  2025.77
+  1797784284,
+  2026.28
  ]
 }
