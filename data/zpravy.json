@@ -19,99 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aa5c9709abe0888e": {
-   "title": "IRS Eases Withholding on Foreign Investors’ Staking Rewards",
-   "link": "https://thedefiant.io/news/regulation/irs-eases-withholding-on-foreign-investors-staking-rewards",
-   "summary": "The temporary relief lets payers treat qualifying rewards as foreign-source income for specified US withholding rules and leave them off Form 1042-S.",
-   "published": 1797625682,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797626423,
-   "id": "aa5c9709abe0888e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "865966d63b46e785": {
-   "title": "Unit to Close MON Bridge Between Monad and Hyperliquid",
-   "link": "https://thedefiant.io/news/defi/unit-to-close-mon-bridge-between-monad-and-hyperliquid",
-   "summary": "Deposits stop Dec. 22 UTC. Unit urged holders to withdraw their MON before the Jan. 29 UTC cutoff.",
-   "published": 1797625602,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797626423,
-   "id": "865966d63b46e785",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d532fb6b6486ec80": {
-   "title": "Dutch Watchdog Counts 500-Plus Cyber Breaches in One Week",
-   "link": "https://thedefiant.io/frontier/ai/dutch-watchdog-counts-500-plus-cyber-breaches-in-one-week",
-   "summary": "The Dutch privacy regulator said breach reports showed signs of AI use, but did not say how many attacks involved it.",
-   "published": 1797625458,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797626423,
-   "id": "d532fb6b6486ec80",
-   "score": -0.422,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7f506a5de0ad7e7c": {
-   "title": "Bitcoin falls back to $45k: Here's what you need to know - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWtoU2FXMWZRTHhXaXJlN01jOFR1MVphVkk1MzJub1JCWC1EdklPVHRJTi1lYzJld09KMFJGWTJZUUtTTzR3elNtSTBsYjdrTHktYVlVcUpvQ0sxdW9oalFBNG1INWRyeDRWc0dWQjMwdm9xN0JydnFJRHhCNjRZdERLUFlNRm95RHM3UFFzRF9xMEp2a0lXdTUydW8?oc=5",
-   "summary": "Bitcoin falls back to $45k: Here's what you need to know CNBC",
-   "published": 1797625746,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797626423,
-   "id": "7f506a5de0ad7e7c",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b0ca2e75bcd9c4b8": {
-   "title": "Goldman's Tony Pasquariello on the Fed: The third and final rate hike will be in January - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEhaZkJocktPT3lzRkctTXJPMjMzOUQwWk1ZRTJwZ3lqR1AwRGE5WlJjTDh2NGI2bnB1QzFnV3o1TnE5dWFWS1FvNW5DcHVVX2ExSGV5aGRieFVheVZVcGZNRXNod09VOTRQdmRfQnVwZVNJU2o0eFFISFpTQ2ZVal9leEZLTnFfcmhZV0FGUUFWTHFLVExHVU5rRGI1Z3ZiSEpFMkx5WjI0cjBuNjZRXy0wX3BidzhEZm1xSVd2MldQV2cwSzBKZw?oc=5",
-   "summary": "Goldman's Tony Pasquariello on the Fed: The third and final rate hike will be in January CNBC",
-   "published": 1797625507,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797626423,
-   "id": "b0ca2e75bcd9c4b8",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "d26ba225bd9a4ba5": {
    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
    "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -741,23 +648,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "80ae1bcc21dc2d8a": {
-   "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5",
-   "summary": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears WSJ",
-   "published": 1797625375,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797629481,
-   "id": "80ae1bcc21dc2d8a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -19502,25 +19392,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f07e27ec4d3f6bb6": {
-   "title": "South Korea Court Upholds 4-Year Term for Crypto Influencer in Meme Coin Rug Pull - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tNWV1a0FBbmg0NURocXBIVV9TRml4R0FHcFVhSk9GVWR0OTBkeXlyQVFWSlUyeXZLSVdZOS1lQXl5S1ljVVowaXhnSk1yd3dabTBGN29EUGlmY0F4NjAzR09PSlVZY2c2LVhyMjlUck9VSUtr?oc=5",
-   "summary": "South Korea Court Upholds 4-Year Term for Crypto Influencer in Meme Coin Rug Pull BeInCrypto",
-   "published": 1797625721,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797697048,
-   "id": "f07e27ec4d3f6bb6",
-   "score": -0.954,
-   "words": [
-    "rug pull"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eb9489f1188d30a8": {
    "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next. - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXJFdXkwTkFvSFJMenRSQmV0UnE5X0VjTlQwUDZEYUQyZE9sUzRkcklzZVpDX3BXYk8xTDVCMFlzeG5VdUYyMXc1LVUwTUJrUG9UT21EeWJ0dHU3d001azNiODl4R3QzUGNobGpWLXlORWFlN2doUHZvbmlEMklHSnFzLW10OWk5OXo2Q3VlcDFLZGJCYWF2QndGRzU?oc=5",
@@ -20659,25 +20530,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a7e654ca1f3a13f": {
-   "title": "U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SNlZZZzUzWm9id3M2ZGZiaVFoTktZOVZoS2Q1ZzdXd0trbHE0SEFpZXF6SXZUSjdNZm9uTHFSaHVJNGJYUG1wYXcxNUN4MnNxUk1QSG8zOXF2bkJVTDF4Zlk1eC1CMFppcDM0V1VXSmJTVmN6OGc?oc=5",
-   "summary": "U.S. Congressional Budget Office Raises Growth and Inflation Forecasts, Expects Federal Reserve to Hike to 4.5% in Q2 2027 BigGo Finance",
-   "published": 1797625500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797701483,
-   "id": "9a7e654ca1f3a13f",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -28199,7 +28051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "25ac61c6ee82c29c": {
    "title": "1 ETH to MURPH - Ethereum to murph Live Exchange Rate - Bleap",
@@ -30545,7 +30397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "aef59f24fe60f531": {
    "title": "1 MONKTOPUNA to BNB - Monktopuna to Binance Coin Live Exchange Rate - Bleap",
@@ -34137,7 +33989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "21441c53546e8f71": {
    "title": "Dogecoin Rises 10% as Cofounder Billy Markus Reacts to Crypto Market Rally - Hokanews",
@@ -38053,7 +37905,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "18fcc130c45af426": {
    "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - AOL.com",
@@ -39826,7 +39678,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "34b211acccc28c1b": {
    "title": "Form 4 NVIDIA Corporation For: 20 December By Investing.com - Investing.com Canada",
@@ -42229,7 +42081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0c8b62a0a998d0ae": {
    "title": "Dogecoin price on 19 Dec at 5:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -42458,7 +42310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "52c6aa8a7f8bfd69": {
    "title": "1 BNB to PINCER1 - Binance Coin to Pincer1 Live Exchange Rate - Bleap",
@@ -43575,7 +43427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2667beba909f0ebf": {
    "title": "Uniswap Whale Held Through Profits, Sells 648,485 UNI at a $950K Loss - Koin Bülteni",
@@ -45029,7 +44881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1bee650dc3e990ec": {
    "title": "Anthropic Stock Hits Record as Claude Research Restrictions Draw Fire - The Market Periodical",
@@ -45814,7 +45666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "345eba5c5efae342": {
    "title": "Wisconsin vs Auburn: Spread - Coinbase",
@@ -45907,7 +45759,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "18f919a5a060472b": {
    "title": "XRP price at Dec 20, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -46039,7 +45891,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d280cf7210d35f85": {
    "title": "1 IMAGINE to BNB - Imagine to Binance Coin Live Exchange Rate - Bleap",
@@ -46058,7 +45910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "026b070485b984d8": {
    "title": "1 SIXM to BNB - PlaySixM to Binance Coin Live Exchange Rate - Bleap",
@@ -46339,7 +46191,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "034243d5a27cb3a5": {
    "title": "Litecoin Has Rallied 28% in Two Weeks. How Does It Compare With XRP and Stellar? - 24/7 Wall St.",
@@ -47110,7 +46962,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "69fa60279910d93f": {
    "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - 24/7 Wall St.",
@@ -47843,7 +47695,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "7666c96eae22819e": {
    "title": "1 FIBONACCI to BNB - fibonacci to Binance Coin Live Exchange Rate - Bleap",
@@ -48632,7 +48484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c8d9652544fd2e6e": {
    "title": "ETH price range on Dec 20, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -49505,6 +49357,176 @@
    "kind": "trhy",
    "first_seen": 1797798064,
    "id": "85bb98db56ae5070",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "529d04f9042dc408": {
+   "title": "Ethereum narrowly leads tokenized ETF market cap at $347.1M, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93UUhPX0N6b2VkaEhXeXRVYnJRLW5uMHdseWd2QXJsVkRWYUUxU0FkMUNLOHZpUFJHTHBjeXlPSVBNUEJwUHhSX1I3VlFWeERoU1FSdThFcG5Ma241U0RQb2ZleTlSeHpfM3FNUGoxYjV1NUhrR2c?oc=5",
+   "summary": "Ethereum narrowly leads tokenized ETF market cap at $347.1M, Token Terminal data shows Crypto Briefing",
+   "published": 1797797331,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797798677,
+   "id": "529d04f9042dc408",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bba80902a9da9a0f": {
+   "title": "1 JMONEY to ETH - Joss money to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYVUl6alJqMEdJclZwNi1lWXRQR0sta3VtWXpvRGVrV3VidTR3cVM2anVYRDluU3ZYMHFfc2VIQW1lUlRzNWNBdGVVT0h6VEE3OVZHenhmTHhaUklaUGc?oc=5",
+   "summary": "1 JMONEY to ETH - Joss money to Ethereum Live Exchange Rate Bleap",
+   "published": 1797783748,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797798677,
+   "id": "bba80902a9da9a0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7dfd5c69718f5f04": {
+   "title": "1 MORPHO to XRP - Morpho to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0VVcxUDFwa2Noa1RHeU1yZHZ6SFNRTWlqYzI2al9qcDJJZE8wMVNPcmpMZmlCYzZtanNwSnRtRlNENFp1dEdXSDFqTThRMlRtWWN1Z2tZQVVieUszTGc?oc=5",
+   "summary": "1 MORPHO to XRP - Morpho to Ripple Live Exchange Rate Bleap",
+   "published": 1797781353,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797798677,
+   "id": "7dfd5c69718f5f04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5d1a3da214a4ed47": {
+   "title": "1 QWOJAK to BNB - Quantum Wojak to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sb1gwSVM5bUZKTkNjVmlJSUk3cHR6bHhia05ydVk5bnZTZzEwdTRBZzZJaGVxNFphRzdqNjdFaWg3UUk1Z0drcDE5czRhZnFicmVHN3E5S2g3Ni0tUDhfLWJ6dzViTW8wMU1IT0R6MEd2RnM?oc=5",
+   "summary": "1 QWOJAK to BNB - Quantum Wojak to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797787299,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797798677,
+   "id": "5d1a3da214a4ed47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "394e3d767b354474": {
+   "title": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZdGx5eW1vWTA3OTRRWVZwaHFhczY5SEdJRjF1YUdWLUxuSG5WWExZSVVjeFNIa1VZUmVUMWlwbzB6WkpCcW9JcW9GZU50akh4UVd6UVNoY0ZZMWJ3YkVZ?oc=5",
+   "summary": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) Bybit",
+   "published": 1797724800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797798677,
+   "id": "394e3d767b354474",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "33ad2544dd84670c": {
+   "title": "Altcoins Rally As Bitcoin Lags: Can The Recovery Last? - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRHotWHdkVi14dHl2VzVBUjBKLWd3SllqaTZQdWxJWG0tUDl4WnJ2Rkh5TldrdEcwdmhxSGxvZXN6aVc0Y1pITlFPX0RZaV9qVFVxUnhvbU05V2dXYUoybVdDRWkyNzBtTXliaFlGU3RwdC1HY2ZwYjJ2bTNmX1FwQk5LSFlFVGRBREE?oc=5",
+   "summary": "Altcoins Rally As Bitcoin Lags: Can The Recovery Last? Mena FN",
+   "published": 1797750714,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797798677,
+   "id": "33ad2544dd84670c",
+   "score": 0.929,
+   "words": [
+    "rally",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7915cd0be26701a0": {
+   "title": "Bullish's $4.2B Equiniti Deal Gets SEC Tokenization Relief - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wQU5DRWg5dWQwYkp6SHo5NUo4Y19qWnpOcUstU2JXZF9KNzhwWWZiLVhfQ0k5SUZ4SnB5dzQtbkJIOHMyZkVuZ19xVTF0b2FXVTFDLXNWbXhuUHFvV3Z2eFNjWjIxVl81ZnNDSmlrMWthcFR4WnF3NQ?oc=5",
+   "summary": "Bullish's $4.2B Equiniti Deal Gets SEC Tokenization Relief Altcoin Buzz",
+   "published": 1797798339,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797798677,
+   "id": "7915cd0be26701a0",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "42c627fd92bffbd3": {
+   "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSEhBeW9HM29vYzhhT2o2OWdOWkItUEY1UDJsTGxUU2tZbkJ2OFBxbnh0Rl9NTllhRHFPSWFfUWlKa2F4NUJrR3k4MW44Q0hZa2YtMTNKTzRmUUhXVjJyN0x3NDJkdkpuWnVHT3hmVzlyblFRTDdEa2MyY05SZDUwZjd1R1RRdmVYM0xnRzFtbVM4OGtILVJROC1mWTBDbWZWQ2V3Y1V6d2NsOWw1UV9xY1liUzA0d1lfUjdLS1JTQ1o2Q1JhUXFQZXRhdTFrRjJXeU9CZVhIVzBiblJlOGNNaERaZmhDanJwM2syOVFDRdIB9AFBVV95cUxQNXpiLXY1d2FUcWF5SHhoZDkyb051cFRTWFJxX183Tl9jajd3WWtnaS1JN2ZuSFFpSThYdDAtUFRFMHNTdXZ3dldPTFNFWEVGaUdITVFzWWoydGtWalh5MkdrbHJiWWlWaXotOW13aGpIWVlhY0JfQjloUHF3dkxUZHBqdktvOXZGZExBWWVNSHdid3RWTUg4THlyVTQxN08yV0xfTGJFT21KdDdUeG9QXzVVTmd0M0s3aXFaR0RiMjdIQlltX3hkblZ2d21Nc0RvZHMzcC1EZ2VWOUZHbE15OWNoWkFQTTdFanRod2ZDczZaenJQ?oc=5",
+   "summary": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy The Manila Times",
+   "published": 1797758520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797798677,
+   "id": "42c627fd92bffbd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4894100f7bf45a1d": {
+   "title": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business - The Dark Side Of The Boom",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzFTdTdFVFpzMUwzSVJMU3AzWkhhdEJFVkQyOXlIanlXRklXUUJwQVZKVERCMmFtRFhTTl9HTjhaU05oV3Q0MXNKUUcwb0pGM0xSNFlkS1M4Qmh4QnJjUWJOdUpFWlBWMTl4ZDBvdGg1NUcyY3h2b3p0SDFZV1hCY2psOG0xV05wT3dPWGZVYw?oc=5",
+   "summary": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business The Dark Side Of The Boom",
+   "published": 1797748254,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797798677,
+   "id": "4894100f7bf45a1d",
    "score": 0.0,
    "words": [],
    "coins": [],
