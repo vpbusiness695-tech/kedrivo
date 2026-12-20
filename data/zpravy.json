@@ -1,41 +1,5 @@
 {
  "articles": {
-  "c63b14a87e2a2f91": {
-   "title": "Anthropic Previews Rattle, a Language Built for Proofs",
-   "link": "https://thedefiant.io/frontier/ai/anthropic-previews-rattle-a-language-built-for-proofs",
-   "summary": "Rattle can extend proofs to x86 machine code for verified builds that don’t link code from other languages. It relies on an unverified proof checker.",
-   "published": 1797619528,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797619862,
-   "id": "c63b14a87e2a2f91",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "815f85708fbecfd2": {
-   "title": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1hoSUxCbnUxclVTOUVqZnQxX21OVnNIS2FneUxwMlVURzM4U3huWHV2VHk4emFEeksxUUwxRFI3aFpKQXlfZGU0NGFlaXVJWVlmRVNJUWJnenVXWDkwOWNXQ2pvbEd2d3NEQkhBT1pnUHBhMlJabW1JNjFHRFllM2h3OG9YR2drTjhzRjR3WVZyU2FWMEtmRUluLUMzU2NlaFJFM1pXZ3E0clVxVXZyLUZEZw?oc=5",
-   "summary": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws PYMNTS.com",
-   "published": 1797619331,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797619862,
-   "id": "815f85708fbecfd2",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f7a76e7bcbf585c8": {
    "title": "Chainlink CCIP Upgrade Marks USD.AI Cross-Chain Migration - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YkIyV3d6b0Z5MzZhb25lNGZkbUhOLTV1MEF3UG9wb0FuWE5oYmVQTDVRS29qOFo2Qlk1YWh1WE1JVVhzamRLeXVTb3FtLU9YUDhmV2NrbjFSb2RFaTB4RV9yMUFKdklRQU5RalVwaDM?oc=5",
@@ -56,23 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "84138523a283141b": {
-   "title": "Highest temperature in Boston on Dec 18, 2026? - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ0xFNGFmZHRUbGtUU1JhdTZJNjJuekQ1dnlpaDF6SXVYbzlFd2g3Tkh5NlNZRENwN2t5RFRIZ2dubVFMZk8ycWlBVFh3ZUoyOXpzTEd4ekd4dWZNQnp3ejhBNWRGRjdmeDlJek1ReFdKeHR6VVk4OGc3OG1CR2xaY1pZaW5nbXltdDRMNmFCX0NCaThzM3VVMUN6MVhVX1Q5Tm5HeVJDNHdTUQ?oc=5",
-   "summary": "Highest temperature in Boston on Dec 18, 2026? Coinbase",
-   "published": 1797619831,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797620488,
-   "id": "84138523a283141b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "386a1c73bc362b17": {
    "title": "Anthropic Updates Prototype to Flag AI Model Swaps",
@@ -232,23 +179,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9ecb774ad42d571d": {
-   "title": "Colombia central bank unexpectedly raises interest rate to 12.5% - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeml4cElsRHpkZjhBbktQT2xYdGJ4d2QzUXFpbXRTQnh2QmQ1MmVpZzQ2dHBIMlhvYVlMWjdMN1NmQ1JCWlZ6ckZ5a3RxY0VXUm5nTWlIV2ZnQ3B3VGhFeUF6UXIxQW0zejByZk96VTdXM3lNN01oQnh6NmJoQl85NTNvR016UnBWdlpBVG1jVFR6N0otWklUWW9WZmM?oc=5",
-   "summary": "Colombia central bank unexpectedly raises interest rate to 12.5% Yahoo Finance",
-   "published": 1797619324,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797621665,
-   "id": "9ecb774ad42d571d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "34c949df330ab5b7": {
    "title": "States Win Limits on Chat Transfers in Character.AI Sale",
@@ -458,25 +388,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0d6d0237666970c5": {
-   "title": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3ByMGNkeS1KVWZ3YkdWalBqRGUtR0tyUUlrdXAzYzFuOXdUaFpvaVgyRXAxVkllYktzaElfVEl0T3JXVHFRQ0k5X2xZRjJFZmlVN05PVEo1Y1U0MVVrbzJESTJJQjZzQlFzR2pGV29rS2RSYzZ4eGczX1NhZHN0Mi1BM0VrMk1uU1lacUV6OGlKMEl1b0E?oc=5",
-   "summary": "Fed Officials Signal More 2027 Rate Hikes to Fight Inflation Bitcoin News",
-   "published": 1797619423,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797623467,
-   "id": "0d6d0237666970c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -18248,23 +18159,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f28b5ef0e157c0a1": {
-   "title": "Ooredoo pauses Indonesian data center acquisition talks after new US AI chip rules - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LLU05SEUyeXdyVWQ5b3hKNWRiTHJZN0k3NHFKdFZkeEYwOXo5WUdabXZpMnJTWlUxNExCcEppTzR6WVpfU2w3dkdrVDJxZFVEVVlrRjZMVnZEX19nWjhuLVhuMERHRV9ZOWRraWZBRW1VdDFXRGpxa1ln?oc=5",
-   "summary": "Ooredoo pauses Indonesian data center acquisition talks after new US AI chip rules Crypto Briefing",
-   "published": 1797619393,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797689470,
-   "id": "f28b5ef0e157c0a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9205d7dc06b49e2f": {
    "title": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdURhLWE0UmkxcWh1aV9kT1VPdWYwTTNFeFoyOGMtMWxFYThRTUs5a2R1S3dvWDVDcHdWMjlxMmNLRTdZSmxPUUdOeHlyZlJHWEs3U0RGUXZ0RThscG16TndUOVZ6Nk5CQnZFNVpFZVdRSWNWN2UzTXFvaGxYZkxta2wzZGgxdWQtdGVsYVdRc0U0OFZxV0pETUZKdFE2Vk9TYlpJY3cwU042cWpfbnVxbXgyWTM3M0lmclEwNXZsU2tHUUE5OFpDMkEwWE9rck9Rdkp4VHZyVFBsWDN3aml3OXFpNFNZMUZySEdvME16eW5sWlJPN3lhRHJ3?oc=5",
@@ -34793,7 +34687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "27b936e36fc2de81": {
    "title": "1 X to ETH - XAI to Ethereum Live Exchange Rate - Bleap",
@@ -37393,7 +37287,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d70460dfa00e6f19": {
    "title": "1 SKY to ETH - Sky to Ethereum Live Exchange Rate - Bleap",
@@ -37621,7 +37515,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3e4144e9c8cd6104": {
    "title": "Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune",
@@ -38128,7 +38022,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f05e90615a11a8a8": {
    "title": "1 FINNBAGS to ETH - The Bagworker Bull to Ethereum Live Exchange Rate - Bleap",
@@ -38205,7 +38099,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ffde5c317ecfdd84": {
    "title": "1 DUNESDAY to SOL - Dunesday Showdown to Solana Live Exchange Rate - Bleap",
@@ -39016,7 +38910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "670731e87d6171de": {
    "title": "1 AU79 to SOL - UNITED GOLD RESERVE to Solana Live Exchange Rate - Bleap",
@@ -41165,7 +41059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3d015c4ce7e419a4": {
    "title": "1 SINU to XRP - SomaliNU⁠ to Ripple Live Exchange Rate - Bleap",
@@ -41966,7 +41860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "44ec1e90629fb4ff": {
    "title": "1 ETH to ANY - Ethereum to ANY Live Exchange Rate - Bleap",
@@ -48070,7 +47964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "abac3b9044f5e365": {
    "title": "Sell Polkadot (DOT): How to Cash Out Polkadot - Bitcoin.com",
@@ -48616,7 +48510,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "2b79dce47ce01e46": {
    "title": "Cardano (ADA) Price Prediction 2026, 2027 – 2030: Will ADA Price Hit $2? - Coinpedia",
@@ -49312,7 +49206,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "434fc1fda92143ab": {
    "title": "Convert 1000 EUR (EUR) to LTC (Litecoin) - Bybit",
@@ -49450,6 +49344,199 @@
    "kind": "trhy",
    "first_seen": 1797792078,
    "id": "4f03faa84b336dd2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64c2797dc8ed6ab1": {
+   "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
+   "link": "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
+   "summary": "The flagged address kept about 75,679 USDT after repaying a flash loan. Most of the vault’s stablecoin outflow ended up in a PancakeSwap pool.",
+   "published": 1797792254,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "64c2797dc8ed6ab1",
+   "score": -0.519,
+   "words": [
+    "loses",
+    "outflow",
+    "up"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29e062104ee53c22": {
+   "title": "Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUXBHcDg4Q3J6emtDYTgwZFNqSzZILW9NSlpKbjd3VUQ4SnlEcF9vZGxyekZURmliU0lWN3dhRWIydzRCLTZZQzBaOGVreV80VldxRjhDU1NuaEE4TGpkTG9kdmNmTmxfeEdsbi1QVWtqdkcwTzFpbTYzSHNUYjlzem5Od0RqMXliT2pvcmItVG1WTm4zT2dEQ3VCbS04Q3R5M3JFdVFKTl9TbmhpVnM2UFhRNHZjSG40djlWMUV3V096VGp2UHdPQVo3WDhpeUk?oc=5",
+   "summary": "Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? 24/7 Wall St.",
+   "published": 1797791880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "29e062104ee53c22",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "acfddb762b57995f": {
+   "title": "Crypto Taxes in 2027: What Bitcoin, XRP and Ethereum Holders Need to Know - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmRKN0hMZjZCN0NrZ1ZPSjlEMXZQMWVZdUhGZmMzYmFwZmIxMDZzNHVvZ2tLOUc0dzdTV1pobHNNOFlHVjdMMEtHeHpYbk9zcnYzb01GLXdSWUE1LTlETjFmNzhCU08tLXJlLW91WHp5WmpybGNic250X1Jpa2o3UkF4b25OWm8zVzRFOWNZMkpheWZ2QjJrMzlzOFg5RjRE?oc=5",
+   "summary": "Crypto Taxes in 2027: What Bitcoin, XRP and Ethereum Holders Need to Know Coinpaper",
+   "published": 1797792128,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "acfddb762b57995f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a3fdd2ba7af6059": {
+   "title": "BNB Chain added 4.9 million stablecoin holders in 30 days, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWHZxcnZuY3dhLUlabDRVdkd2NFd0R1VfQjNfOUl2dWxXS0J1bklORVk5WG5DeEd5ck9CTXVONWgxUE5pVU83VEhiNXBHZUV6TnNMcGZIWFYzRWt3bkxwMWNnSjFFZnJ5dHhZeUdHNERaLU1VUlE?oc=5",
+   "summary": "BNB Chain added 4.9 million stablecoin holders in 30 days, Token Terminal data shows Crypto Briefing",
+   "published": 1797792398,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "2a3fdd2ba7af6059",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a36fd71dba60dfbd": {
+   "title": "Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNUFibURkRjNBd0VMN3FvM2YzREVTaWF6aXRaQkpITGpfUzJQcUZJb1RnNFVsMURqdVF0TUVxdkRCRXFEWVFlRHphenA3TEt0aVBhenVkT1BzZW9fUEotZU1RZlp2UG5GdWJ0V3U0bFllRGw4em1TT05YaE4yNk1qMVNKU0pJZ3JHVWtzcDBxVlNkUkpWZVBTRTRUN19TaG45X1RSWnlzLV9Qc2JsemtIVDdnS3lUM3lma2EtaUdUcXpxTVpGTC1RWFJaRWhjNi1vb1hBOVZ0XzZfRDd4WFEwNDZHN0FkbXZzZFpUZm4xVEJ6R2hoM0NSbm1neDk3dw?oc=5",
+   "summary": "Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? 24/7 Wall St.",
+   "published": 1797791880,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "a36fd71dba60dfbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ad0058c59d18c8b5": {
+   "title": "1 MUMU to SOL - Mumu The Bull to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VcGtDLVR2MGpuSkNqMVliZGh6OFdseFNQcHA5RVJKNmlqT3hUUlpRdDdqaHZ1VHRvSFRZWEVqblo4SDhhVWhHaEc4NWtYZlJCZUNxNENLeUFIVGM?oc=5",
+   "summary": "1 MUMU to SOL - Mumu The Bull to Solana Live Exchange Rate Bleap",
+   "published": 1797780593,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "ad0058c59d18c8b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fe05e366781ad485": {
+   "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1VyYk1mVV9DT2c3aHM3d1l3RDBab2MxYnBNNFNYNEJjb2hiLVFJOUlVX2lkcFNHeklFOEZPcmpQOHFYLW9uZHMza0ZCS0l4U24xRGluaWF0RmdRRmpFRWg1eEl6Vmg0UzFSRlpnUkh1X0NYbmdYbC1EZUtUQ2hlUGRjeFhvMTNiYU16b3llXzFlSWY2Q0pXYm9kRjF3U3FMckI5d2d3?oc=5",
+   "summary": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? Yahoo Finance",
+   "published": 1797790995,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "fe05e366781ad485",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "28b62b4947bd7bfe": {
+   "title": "1 PQAI to XRP - Post Quantum Artificial Inu to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMUndHTUhYOXk4MmtsdlZLaDgxNHdEankwVDJSUTc2REFGTXhNWmRCZVNTQS11MUpnc3pNMjQ5U0R3MHJ2NmFkVGhDNnh5RmNKOWJoUU5KZzRFYm8?oc=5",
+   "summary": "1 PQAI to XRP - Post Quantum Artificial Inu to Ripple Live Exchange Rate Bleap",
+   "published": 1797752572,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797792660,
+   "id": "28b62b4947bd7bfe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "dd32d3b9ec7408f5": {
+   "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkVna3NnRzVuY3YwV3VSWmxFUGp6NmRwZUFrR3llY1o2QVI2WEVxZkJOQXhza0luZFotdV8wQmUxRnNKYkZuSVVaODJiaFA3Z0NZODJvUmJRSFBtY0hpTmlzNDdYcnFEbDBsLS1PS19hbUIzb3hneDdUdk8ydEJIQnBPWkdGbWFSS0tZLWZVYWFzT21TbnlzbkpCRXNYdC1jN29HTG1IMjJ0WFFH?oc=5",
+   "summary": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 The Motley Fool",
+   "published": 1797792301,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797792660,
+   "id": "dd32d3b9ec7408f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51df7d220ba56c9b": {
+   "title": "Nvidia to help develop research centre with Israel’s Sheba medical center By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFRHM1VoRjhhV3ZtZGJBQVBwQ3NkckJ3MzJ5Z2Zua2VPblFzel8xYmNBLTFwVUVyLVBWN0tuR3hZMnI0aHNQMmIyMFkxQVM1UTEyQklCMTZ3elQxZi1ybVR5S3hwZmh0RUpmcHkwTS1WZlVJWmo1Qjl6SndmQ0lvWHBBZTdwLTJyY1YwNEpJekZRSzRwX3UxUGNhMFdIazE1dlBvQW5hamZzcEVVVnY0UWVJYUZOYzZwMFpfenpyeWhrdTZ1d0p6UQ?oc=5",
+   "summary": "Nvidia to help develop research centre with Israel’s Sheba medical center By Reuters Investing.com",
+   "published": 1797792296,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797792660,
+   "id": "51df7d220ba56c9b",
    "score": 0.0,
    "words": [],
    "coins": [],
