@@ -1,65 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 299,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1547.22,
-   "sl": 1530.946683807283,
-   "sl_initial": 1530.946683807283,
-   "tp1": 1571.6299742890756,
-   "tp2": 1579.7666323854341,
-   "tp": 1579.7666323854341,
-   "qty": 0.5236994131363422,
-   "qty_open": 0.5236994131363422,
-   "risk_usd": 9.65,
-   "notional": 810.28,
-   "entry_ts": 1797708070,
-   "checked": 1797771696,
-   "reason": "„Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperf“; sentiment ETH +0,20 (57 zpráv za 24 h); trend: cena 1 550 $ nad 50h průměrem 1 548 $; RSI 14: 47",
-   "quality": 61,
-   "trend_ok": true,
-   "suggestion_id": "311",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 4.3,
-   "last_price": 1556.58,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 Wall St.",
-   "fees": 0.405139,
-   "slippage": 0.162056,
-   "funding": 0.034176,
-   "funding_ts": 1797753600,
-   "trailing": false,
-   "atr": 10.848877461811343,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -1.2 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "cena je pod 50h průměrem, skóre kvality 48 < 60"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -20148,6 +20089,71 @@
    "gross_pnl": -17.35,
    "pnl": -19.44,
    "r": -1.01
+  },
+  {
+   "id": 299,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1547.22,
+   "sl": 1547.22,
+   "sl_initial": 1530.946683807283,
+   "tp1": 1571.6299742890756,
+   "tp2": 1579.7666323854341,
+   "tp": 1579.7666323854341,
+   "qty": 0.5236994131363422,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 810.28,
+   "entry_ts": 1797708070,
+   "checked": 1797771696,
+   "reason": "„Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperf“; sentiment ETH +0,20 (57 zpráv za 24 h); trend: cena 1 550 $ nad 50h průměrem 1 548 $; RSI 14: 47",
+   "quality": 61,
+   "trend_ok": true,
+   "suggestion_id": "311",
+   "tp1_hit": true,
+   "partial_pnl": 6.39,
+   "unrealized": 0.0,
+   "last_price": 1556.58,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 Wall St.",
+   "fees": 0.817735,
+   "slippage": 0.327094,
+   "funding": 0.034176,
+   "funding_ts": 1797753600,
+   "trailing": false,
+   "atr": 10.848877461811343,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h -1.2 ATR – nelongovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 48 < 60",
+   "tp1_ts": 1797772200,
+   "exit": 1579.7666323854341,
+   "exit_ts": 1797772200,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 14.91,
+   "pnl": 13.73,
+   "r": 1.42
   }
  ],
  "equity": [
@@ -21909,14 +21915,14 @@
   ],
   [
    1797769880,
-   404.63
+   414.06
   ]
  ],
  "next_id": 317,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797771696,
-  404.63
+  1797772257,
+  414.06
  ]
 }
