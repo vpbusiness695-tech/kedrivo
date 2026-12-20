@@ -1,24 +1,5 @@
 {
  "articles": {
-  "527b3eb84135979d": {
-   "title": "LayerZero Plans Fee Switch Vote on Zero Without Quorum",
-   "link": "https://thedefiant.io/news/defi/layerzero-plans-fee-switch-vote-on-zero-without-quorum",
-   "summary": "Governance is set to move after a March 31 upgrade. All four previous votes fell short of the required turnout.",
-   "published": 1797626347,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797626423,
-   "id": "527b3eb84135979d",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d26ba225bd9a4ba5": {
    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
    "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -104,47 +85,6 @@
    "score": -0.716,
    "words": [
     "plunge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d72a2108107ffa15": {
-   "title": "Black Swan Capitalist Says XRP Selloff Was Designed to Purge Speculators, Touts Bank Settlement Role - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JVlBqRTdIQzRDODFUd2RBV1pzM3pIbHZXay14QWFDcEJzZXdaYXAyRkRUT0JjTlFmU1pYdlZfQVdRSXVyY28wU0M0NDl1bUdQdHpadlBGZE41aXBmS2lJc0hMbzlpV2hsTGhfWXVZZnp2cnZKSkE?oc=5",
-   "summary": "Black Swan Capitalist Says XRP Selloff Was Designed to Purge Speculators, Touts Bank Settlement Role finance.biggo.com",
-   "published": 1797626100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797627069,
-   "id": "d72a2108107ffa15",
-   "score": -0.482,
-   "words": [
-    "selloff",
-    "settlement"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "11e142e73fb589de": {
-   "title": "Culper Highlighted China Problems for Nvidia in May, Here’s Why They’re Still Short After 38% Drop - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPT3ZlTTNjQjFYWDlGdkNnWlh4bXJRS2xLV0pNZEhsNlFMLXdoZlpEbU81bWNwajhsdld1MjhZSjYydzNTSFZGbUJMOUxGeHlrMWpWTEMyRTA1dXc2dXUyemhwcVpXbktQY0d6Qk9CV0k0WHJ1SjRLWFgxWll3WERGTk9WWHlvX0FJUGJMMEtOZHBYc2hTM2JaMmMwaEM3TjAtUkswNzRCa2NNVDd2OEdTZHQwZUI5QnNZM0dtOW44TnE1QktuMGVQZXcwNEU1LURvMGozWlpGem91V2R5ejhJc1Jlajd2UWQtWTdPQ3R0OTVxZw?oc=5",
-   "summary": "Culper Highlighted China Problems for Nvidia in May, Here’s Why They’re Still Short After 38% Drop Benzinga",
-   "published": 1797626143,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797627069,
-   "id": "11e142e73fb589de",
-   "score": -0.537,
-   "words": [
-    "drop"
    ],
    "coins": [],
    "macro": false,
@@ -291,46 +231,6 @@
    "score": -0.716,
    "words": [
     "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "351aaabf2a5cff2d": {
-   "title": "Cash App previews zero-fee bill pay using Bitcoin balances - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNE5USzhfeW11QTVVSUF5ZGU2R2hPeFBpMDNIb0tFLVlFNlhOM0pzdnBKTjJYUW9qbnV3VTcxMGJmOTItWV9mTkRZUUZvckZUcnh4ZHBUR2NXMndRb2lZZV9jWWZHb2xqd29tN0VmMVFsNXNQVWo4NmlSVlE1QklMbjN0VnFEalQxQWZxanF0Y0FoQnJKTk1JeUhWOFMyUWRqdzJDM21JWWxfdFlVRW1MazJQb1Ftbmltb3AxUEVkREw?oc=5",
-   "summary": "Cash App previews zero-fee bill pay using Bitcoin balances TradingView",
-   "published": 1797625888,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797628277,
-   "id": "351aaabf2a5cff2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "421e2a30c5558c91": {
-   "title": "Galaxy Research says 1.24M Bitcoin moved by custodians overstated sell-offs and losses - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNjNXdHNZcWdVVFg0eGNsTFhQVTc1SUpsNnR1VFBvbXdYd3FfSGxyNG43azJlRmw2Wjl6S3NkcG9oYzlLOWxDbzZDbFByMWVqR1RtRHdOSXBheEhqaXBzZDRvMms5cEc0U0Faa3hadWZiNUVnVEJ2cHVrR1BBRUJZYUFTMDRhbFpmU1lsY203MEo2UTFtaTFqTFVQWHRZalZTZHYzV1dhWTZVMW1USTJtT3R5Nk9oSjY1bEtXdnV2aDhKNUhJMUNyVk1iamNzZmNlNW4tV1NPekc1VWFoTnZTcDZwY1NIdw?oc=5",
-   "summary": "Galaxy Research says 1.24M Bitcoin moved by custodians overstated sell-offs and losses TradingView",
-   "published": 1797626325,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797628277,
-   "id": "421e2a30c5558c91",
-   "score": -0.482,
-   "words": [
-    "losses"
    ],
    "coins": [
     "BTC"
@@ -648,23 +548,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "690597b0a53aff24": {
-   "title": "Dollar Near-Mania Hits Gold - TalkMarkets - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5iY2N3RmxfQTYwdmNvR3NjNVhua19YcGY0STh6U3NHMHdpbUxkMXM1aWhyTXl0MGxUREpn?oc=5",
-   "summary": "Dollar Near-Mania Hits Gold - TalkMarkets Howl.link",
-   "published": 1797626220,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797629481,
-   "id": "690597b0a53aff24",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1021,23 +904,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b06a27487e2d69fa": {
-   "title": "Strategy (MSTR) Stock Price Prediction for the Next 12 Months - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXB1N1VEUXFDNFZaWmtSRktqUS1QTnA3WTJVTHBZdTdPbGNRZWd0Y04zemxuNDFWaVkxblVTUG43eXJXMXROT29rcVp5c0Z1SlU4WDJqVEhDcEZCT0dVbVFFSzh6dmhnMl9obUhwZEFtdW9DMXBFYUQ0OTUxZjVHUnBpemVDbmhsdmF4b3htQ3Rvek5XWVHSAZYBQVVfeXFMUGFwdTdVRFFxQzRWWlprUkZLalEtUE5wN1kyVUxwWXU3T2xjUWVndGNOM3psbjQxVmlZMW5VU1BuN3lyVzF0Tk9va3FaeXNGdUpVOFgyalRIQ3BGQk9HVW1RRUs4enZoZzJfaG1IcGRBbXVvQzFwRWFENDk1MWY1R1JwaXplQ25obHZheG94bUN0b3pOV1lR?oc=5",
-   "summary": "Strategy (MSTR) Stock Price Prediction for the Next 12 Months Coinpedia",
-   "published": 1797626027,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797630657,
-   "id": "b06a27487e2d69fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1777,25 +1643,6 @@
    "kind": "krypto",
    "first_seen": 1797635477,
    "id": "eeb25adcebd72e45",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1cca2ed3ba9bf4e4": {
-   "title": "Jack Dorsey has one-word response on Bitcoin’s security - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakViQXJOdVdMWGlTZE1lLV9oQ0ZUQV84V1M0TU9MWTZXdlZSRkNwcVRvZWJyLTgwQ2loOV9qT0hjNXpteGkwTHlmWjlYeE5rTjQtOUdRRDl2c3RxN1RrTlVZNDZXNEZ0bGx4aFVQQUlIaW4xOWltM3NxN1pCWWRGWEhmSVc5SG14Qm9LdmJiQXpKUDFrYkVzWkdR?oc=5",
-   "summary": "Jack Dorsey has one-word response on Bitcoin’s security Yahoo Finance",
-   "published": 1797626306,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797635477,
-   "id": "1cca2ed3ba9bf4e4",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -3007,25 +2854,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
-  },
-  "97f0f291330d45c5": {
-   "title": "1 SOL to TIG - Solana to The Innovation Game Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55TkR5SW1jcTRPVktLUEQ1bzVkUHBEcjlRc084RHBGdWFjSmlwUmlfbzBSdGN2MlIxekpQQlVSSlE2a2ZUeXBYWXVjeWN4UEZWZlk3RWVVTmhDdw?oc=5",
-   "summary": "1 SOL to TIG - Solana to The Innovation Game Live Exchange Rate Bleap",
-   "published": 1797626250,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797640860,
-   "id": "97f0f291330d45c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -22051,23 +21879,6 @@
    "words": [
     "gains"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81bddd428716f08f": {
-   "title": "Kaplan: AI's Disinflationary Effect Years Away; Fed Must Tackle Inflation First - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TR1JpMEJGNEJEUnFzRDRFVFZsTnBST0h1djRkN1BCRncyVXR2QVBVZEpIRk9IMFBnbEhiNmkwN2dJU211WEw0eDA4cE9IbzJPejZUbmljV1VoMzlpdHNZREZibmg0Y2xxWUxBa1pQVVZ1UlpnTHc?oc=5",
-   "summary": "Kaplan: AI's Disinflationary Effect Years Away; Fed Must Tackle Inflation First BigGo Finance",
-   "published": 1797626100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797706895,
-   "id": "81bddd428716f08f",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -48581,7 +48392,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "16eda255f021c0c9": {
    "title": "Fed rate hikes could lift income at three nonba... - Pluang",
@@ -48718,7 +48529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5ea924cf2b7c1165": {
    "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.",
@@ -49532,6 +49343,130 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe7c59e3b9c18ebe": {
+   "title": "Bitcoin Price Rebounds 7%: Can Coinbase and Strategy Stocks Recover Ahead of Christmas? - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84U0UwX1pKUmUxWnBsWDZ3d3JtSjNfRWduekJxU1dheldjTWQtRV9rUDNOblhmdDItWFhTS3pFUzRaVVctQVhvamZGdjlLZ1ZtcS03VGpjVjJSZ19HRjdrTi14Q0Zpam1sdWNBS25kSkthUFBuQ3NidjlubWdvUjQ?oc=5",
+   "summary": "Bitcoin Price Rebounds 7%: Can Coinbase and Strategy Stocks Recover Ahead of Christmas? Stocks Down Under",
+   "published": 1797798587,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797799264,
+   "id": "fe7c59e3b9c18ebe",
+   "score": 0.482,
+   "words": [
+    "down",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eff18fa7b2bff839": {
+   "title": "Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRVBoX2xFYWFkUjFlbkRiMzh4dEtXRmRtVGJpLTA5cWZIRVFYakdySXpyWDR2WW1lbEFJ?oc=5",
+   "summary": "Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline Howl.link",
+   "published": 1797799102,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797799264,
+   "id": "eff18fa7b2bff839",
+   "score": -0.891,
+   "words": [
+    "bearish",
+    "decline"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7ed342050746415": {
+   "title": "Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWThwY1NNRXBoQk9lekJmQTRvYUEtQlExem51cjgzNWtRNENmQ0d1M3pLTVdZTlNVNUFSODROcmhLUTE0SGpzTG9TXy1NTXg4V1R3eW45eGd6aGxRdm5QajJBRUZPOTNqU1NQWmdtLS03X2ExOEE?oc=5",
+   "summary": "Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer BigGo Finance",
+   "published": 1797779986,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797799264,
+   "id": "d7ed342050746415",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d27b267f0fd8f23b": {
+   "title": "Altcoins Lead a Short-Squeeze Rebound as Bitcoin Consolidates Near $47,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcWhST2JZMUtGdXZtNTZGd3h1NVVBcDJLa1MzemItYjV4Z1RmS1dQNVFBSDMtcmppNHpmalpWWUFXTHdZRENBRThxRUpRSVA1MnRKc3JtaEZKUFdZaEYtbFBaS1dqRkhieUppNWljVjhJT0JNUm9KOHNPZ2U1NFJKdXp4dGNMLVBLUzY1NGhDU3FrVGloR055UUpaLWFqWGM3VnBBRVg4ZXRwWDd1U3ZuWWFMRXNLQlR2em02cElYVFFRMzRiUl9NX25fY1NFeDM0MlE?oc=5",
+   "summary": "Altcoins Lead a Short-Squeeze Rebound as Bitcoin Consolidates Near $47,000 TradingView",
+   "published": 1797732720,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797799264,
+   "id": "d27b267f0fd8f23b",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b24112f4b6babbf9": {
+   "title": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSk5iZlpKai1idE9zMXVNS3BFdXNsdGhNRmZwSzBEUFhlX3RKWWJiNzAtYWxvdGJzbzhnTzI4YUt6ZF9saUZIeFkxNUx0aVMwYXFsZF9FMmtENmNWTGNSazdEVl9hOVlIb1czT1c0SzJPNzhxYXh2cTcwQTR6TzBtVFVRb2EzQ3o1Szdfbi0xZ18wTHVIcTF5R05jbE1acVBuS29tT25Zd09mSVptMmlqNDZpTHduMmZzUjkxN0loUTNpTndrR240Q1NNcWQxX09IdmpJRXlXZ3BIV3RyaUtF?oc=5",
+   "summary": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? The Globe and Mail",
+   "published": 1797795136,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797799264,
+   "id": "b24112f4b6babbf9",
+   "score": 0.422,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "93b75cd1c8f14fef": {
+   "title": "BNB Chain BNB - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80aGx4Qi1YYXpaLU1rMDh1OFRlN1FZQXN5YjI4UUhiNE5ZZTFDb3VHdFNBZlFFYXVqNExxeWIzbzl0MmFhRTBxeVdYbWpuV2VkZ0dhRTl0MkdkUlZKM3hVbw?oc=5",
+   "summary": "BNB Chain BNB Blockworks",
+   "published": 1797728391,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797799264,
+   "id": "93b75cd1c8f14fef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
