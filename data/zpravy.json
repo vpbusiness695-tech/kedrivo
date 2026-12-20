@@ -1,81 +1,5 @@
 {
  "articles": {
-  "22887545355e223e": {
-   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-   "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
-   "published": 1797612835,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797613299,
-   "id": "22887545355e223e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c99f37a094dca6ec": {
-   "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
-   "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
-   "summary": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed. This post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on",
-   "published": 1797612900,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797613299,
-   "id": "c99f37a094dca6ec",
-   "score": 0.834,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ee2503d12a5a60db": {
-   "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-   "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-   "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
-   "published": 1797612720,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797613299,
-   "id": "ee2503d12a5a60db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2af87487055a706a": {
-   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTBBTzEwcE5lTl9NRjJYajA4S09JV2hFVElZMXVEVUUyeXc2c05FSWZIRDR5cl84N1czc18temJsZ1V4Q2VnWHdfQVFJN01JbDU2dFRqVTliN3J6UGRxSXFKT0xGdXQtb192aWlCU3g4UkFPNkdLdkZBYmpQLVR6MjFZelpXYnRIVDN4X3MtbnpPS09KdkxPRWxpQWpidF9BTTVCSENNMUNsNG80cVlKVFVXY0FITE5qV0pmYzJIZ0RUVGg1Q19jSk55LW1SaEtt?oc=5",
-   "summary": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security The Block",
-   "published": 1797612780,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797613299,
-   "id": "2af87487055a706a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b3010038e9e54d7b": {
    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
@@ -113,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "46f05a4826c3bfff": {
-   "title": "UTXO Management Calls Bitcoin’s Waystone Proposal The Best Quantum News This Month - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUhkb2RJTnBxSVdBLUYzSEl3TDdPNU9zdEdwUTZjalMwRVJvRmY2Sk9Lc3pkdXRoM0JWeUpfejBKeFRjeklJN0FpSEc4VHBVWkM2T2NNdFdXODN3YVFQZ1VwckNxekFHNFdHTTQzQ2JPX1NsUWJFN2ZwTFdrLTRCdw?oc=5",
-   "summary": "UTXO Management Calls Bitcoin’s Waystone Proposal The Best Quantum News This Month Bitcoin Magazine",
-   "published": 1797612900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797613864,
-   "id": "46f05a4826c3bfff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "efe46560d00f8391": {
    "title": "Ethereum Sets Jan. 26 for Glamsterdam in Released Specs - The Defiant",
@@ -226,25 +131,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "766598c5001513cc": {
-   "title": "Strategy says its Bitcoin is worth nearly 3x its net debt and preferred stock - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMUNWRXFIczNkR0dBd2h2ZV9OQURucmJYVklpR3pKS0FaVEg4XzNKaC1mQi1tMXA4Y0U5bnROYmFfMzhjWTRKbTN0MjBRUmM5UGJYNDI1eG04eURrZElQTURfdTJPa2F0ck5GRHpUdFBPYkpob0Y4RGJwZDd4aXlMVXllX2N0aEMtNV9ZMW1tazE5WlNPYzY3YTM1TUlyVDgwYXd2aUtaTkxXUGo5YXJPNnotT2M3SDdPbnhFZktBNE5Id1dVcU9GOTBjQXI0cmVLblVxbXh2eU15UQ?oc=5",
-   "summary": "Strategy says its Bitcoin is worth nearly 3x its net debt and preferred stock TradingView",
-   "published": 1797613223,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797614429,
-   "id": "766598c5001513cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "376314eaf6d373b3": {
    "title": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million - Bitcoin News",
@@ -2197,27 +2083,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 22
-  },
-  "e0d264caa400db7c": {
-   "title": "1 BITCOIN to XRP - HarryPotterObamaSonic10Inu (ETH) to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kQW44V2V2Tl9kVERTZS1SZUJqZTVTSV9STzh1b3EyVzJ0ZTlfWGcxaXgwb2QxTEhMSnhHclk3bzFaZTVxQ1NpZ0p5WXRxUF9QN0hsTmp3NEtPWkpqV3NjYU12Z1ZvaVgwWVhjaUFiRXZrckloOE1RRDNmMGpCQQ?oc=5",
-   "summary": "1 BITCOIN to XRP - HarryPotterObamaSonic10Inu (ETH) to Ripple Live Exchange Rate Bleap",
-   "published": 1797613246,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797624112,
-   "id": "e0d264caa400db7c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "c15ff85f2647202c": {
    "title": "Ukraine Authorizes 392.5K XRP Sale For Defense - DailyCoin",
@@ -9431,27 +9296,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "618c344476573716": {
-   "title": "Ethereum Drops 20 Proposals from Hegotá: How Will Quantum-Resistant Accounts Work? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR1dfVGJYQ3dVRE16bmdTbENNRzdfb2FlY3d2Tzg3azBfRjFRR3JNNmVrREF4NXczNVJpWTJoTlJPcDlJNS00bC1jcGl3NFA1WGNtS0xmemhKbmdOLUVvMWxycUJVcnhHenhPaU5HZTJpOFc0OXViRjRVOE9CVUlLbUswM0hiWUtLVGUxaG1DSnVHTGZJT2Jac2E2QldRTm1RclFSS2V5eG41OUNNbVJmLURwRDBIQnlLUGEw?oc=5",
-   "summary": "Ethereum Drops 20 Proposals from Hegotá: How Will Quantum-Resistant Accounts Work? Koin Bülteni",
-   "published": 1797613280,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797655863,
-   "id": "618c344476573716",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "24379a4d0997bde7": {
    "title": "1 FAMELACK to SOL - Famelack to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mMGh0M2VhbldvaEY3dTNWNVdJeW9vcXh1RFQ0Q2JpbFhvYVhad2xhSXp0TUlHaVlOYUNlaHVybWJVNHdJeVBvMXZuMUlGVkItMWxDLXBDQWNMY3NUSDRnQw?oc=5",
@@ -10540,23 +10384,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
-  },
-  "13d0ae2a1415748f": {
-   "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Miami Herald",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcFFUdmt2WWNZb3JPZ0hIM1JfNGdsSEVpVFMyUVF4YUFjVzlrdmZzWGdFcXY1LUNyYjlsVFhoZXpXbF81N0x4Y1VrVS1ON3ZOdWJCTkZVTVNOaHpYUTlHRG00OXpWenMwdEFVbVZnSGtnUmZ6Q2NfSDlvenNCVzM2c1hB?oc=5",
-   "summary": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC Miami Herald",
-   "published": 1797612669,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797661267,
-   "id": "13d0ae2a1415748f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "6529988d9b85249f": {
    "title": "Can Solana clear $55.90 while its daily trend stays bearish? - Cryptonews.net",
@@ -25907,7 +25734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "57de8f249ff9d7ba": {
    "title": "Crypto nearly faced a regulatory-capture monopoly, Hayden Adams says - Traders Union",
@@ -31066,7 +30893,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "3801220cd5e6e49f": {
    "title": "Crypto Theft Hits Record $10 Billion in 2026 as North Korea-Linked Hackers Take Nearly $8 Billion - PrimeXBT",
@@ -31145,7 +30972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "fdcebaabab5e4448": {
    "title": "1 BNB to 20267 - Binance Coin to 20267 Live Exchange Rate - Bleap",
@@ -35793,7 +35620,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "7d7c0dc3c8a96103": {
    "title": "1 NSB to SOL - 牛圣币 to Solana Live Exchange Rate - Bleap",
@@ -41471,7 +41298,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "7cc6450ee6f49011": {
    "title": "1 XRP to LYX - Ripple to Lyx Live Exchange Rate - Bleap",
@@ -42399,7 +42226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "ceb1c3e272734ae6": {
    "title": "Dogecoin price on Dec 20, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -50200,6 +50027,42 @@
    "coins": [
     "XRP",
     "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18c9af22465710f4": {
+   "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
+   "link": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
+   "summary": "Testers can add a second key to an existing address and use both keys to sign orders and transfers. Mainnet signing stays unchanged.",
+   "published": 1797785916,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797786106,
+   "id": "18c9af22465710f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "857b33045004a797": {
+   "title": "Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYOFVRUWpZM0N0X1JHTnVLM2VpTzNwSG9OMHYyOXVINU1neFl0OVZTWUFqdS1GbzNqbGlXZ3hxcGFEVHkweE8wM3BZSU5BdFdqSDdMZ3hVLUY4REdUcDY0UDBZYUtIblM1Mlk5X2xzaw?oc=5",
+   "summary": "Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor Crypto Briefing",
+   "published": 1797785142,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797786106,
+   "id": "857b33045004a797",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
    ],
    "macro": false,
    "crypto": true,
