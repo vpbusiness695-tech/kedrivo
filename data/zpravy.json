@@ -1,121 +1,5 @@
 {
  "articles": {
-  "8ceb831f83721ed4": {
-   "title": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline",
-   "link": "https://cryptoslate.com/kucoin-faces-eu-transaction-ban-as-customers-race-against-january-7-withdrawal-deadline/",
-   "summary": "Some KuCoin Global withdrawals can qualify if they are needed to end a covered relationship by Jan. 7, and receiving providers may still restrict transfers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797588001,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797588096,
-   "id": "8ceb831f83721ed4",
-   "score": -0.762,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "03737f9fbbd41f73": {
-   "title": "Curve Contains Withdrawal Bug in Its Twocrypto Pools",
-   "link": "https://thedefiant.io/news/security/curve-contains-withdrawal-bug-in-its-twocrypto-pools",
-   "summary": "Researcher banteg counted 75 exposed pools holding roughly $670,000 on Nov. 5. Curve changed their settings because it couldn’t replace their code.",
-   "published": 1797587671,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797588096,
-   "id": "03737f9fbbd41f73",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "de6cc83113b98dac": {
-   "title": "Bitcoin developers propose Waystone to fight quantum threats - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JdnA1dFVCWTVSUHk0NWlnYnREVHFVUThmSldlRlVvS2V5RXZNMDFVNUlpeERNLVpFbG9PdnFzX3RKSXU3U1A3U1JoczVmMkhyUEJhTGE4VHJjZWNUbzVzWmdsWEViTWRiT2s3QnJvdnNsLXM5dmtab1dwRQ?oc=5",
-   "summary": "Bitcoin developers propose Waystone to fight quantum threats Crypto News",
-   "published": 1797587518,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797588096,
-   "id": "de6cc83113b98dac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "506bf0c294929eca": {
-   "title": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcVRsc1NHNDh0d01lb1JRc2pMZm8yMHlvSHpjYnQyTzBaVF9nbmp2dlc3Z19JZEE4TGI4REJxUlZ6aGc1NDkxQTA3Zi10eGk3clIzZ1VWTGRsbVQ0Q1FtX19ob1E3dHZ5NnVHTWJ2M0haWHoyS2t2TjcwcHZFTUdMbUV6a1dELUl2UXM5UTRVNjJGZUxVOEozQTdGNzRFZVQ4QWN0Q2l6WG80bHhlSUhGcVJlaw?oc=5",
-   "summary": "Why Ethereum price is rebounding despite extreme fear in the crypto market Invezz",
-   "published": 1797588032,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797588096,
-   "id": "506bf0c294929eca",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "686ff019cb487e36": {
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
-   "published": 1797587659,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797588667,
-   "id": "686ff019cb487e36",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5c5bd5e55969853e": {
-   "title": "Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLVy1lbXRHY3pfRnVQeW5JSWQ2S2dPS1F1SjlrU1hCYldJOWt1ZWk2ZVAyYTJDdUs0N3A0S1M3ZnlFWVNLS1QtZVcyNFBHTkJxMVFISTlOby1oMXdvb0g3OG1qR3dDd0hGSDd2TXFvdTR0M2xmRGlmUk83azc?oc=5",
-   "summary": "Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next? BeInCrypto",
-   "published": 1797588000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797588667,
-   "id": "5c5bd5e55969853e",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0ede684e63539802": {
    "title": "Nevis premier defends bitcoin investor’s plan for a Caribbean zone with its own laws - PRESS Insider",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVI4bV9sMWtJZ1FPV0dVTkt1d3VaZGxPcnJLdlMtczdJQ3RFVzUtZjYzbEhHeG5wbFBjdkRjRjlVcWpPNkJ6M0NGQk1mdThsM1JCbmlJTWQ1VlhCcDBxUEVhdU5UT3hPVUI4QlFOTWJiQUNPbEpEMnZMNlptdFpISzdXVVdES2ZDZmFRSWhHdDcyQ2FfU0JwNWtrZmd1U2FrVFZ1eHR0YkdxdGtTeGVlcmNpQnF4S28?oc=5",
@@ -135,25 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "90ae0459a68e4080": {
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEw0S0hfc1FoZ0xUeU5jT3YzQTlUeXo0QjFFNV9SNW9lazVtZkNXZWEtQkVJS0M4Wm94ZUJuMHRuVHFPQlRiNGVUTm9tQS1CQWtrdnh3a0dxd3BEM0w5NWhCYUd5MlRFRGp1c1ZVWkpBTEJ0UDlOd09RUzVlc2hseFJTWHRsdm1jcnVpb3IyZV8wbXRqLWcwbk1VTDl4T2haUnRka19SeWtvZVBMdjEtWDBJRXZic3pvajlramdwZmtlbjJRR2ZUTS1TSmk?oc=5",
-   "summary": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft TradingView",
-   "published": 1797587659,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797588667,
-   "id": "90ae0459a68e4080",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "16b538b2f0be8421": {
    "title": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmRBZHc0NTV4SW9BVnVaOEdYSG9JSXZGc3k5Q0hmUkk4VFFRTzd3Z1hBQmRXZkNYOXRyd0M2YnJDWEFZX2lvb0J2WGY1M0ljbmpXQXhydzUyTHBEd3hyZzFGMjF4RVBrSEo2cE9La1F3eEtDOVFsYTAzNWMzbWRTRkc1MGVFamNORVF1azNQQmtsNlhhaW1YYTgtUE9YYjlvWmJsdXllNmNIalNLZDdmcUNXUQ?oc=5",
@@ -169,101 +34,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5df11f4b6e79fee3": {
-   "title": "Can Buying XRP Make You a Millionaire One Day? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaG9MTkRSdnlIelh6ZHNPWnVpU3FRbUE1aW44NFBlQUxocG9BOU5kMEZSZTRodFJsZTZOWmZORkpla0t3Y1Jzc2ROZV95RVc2UE1JR1dSeG5NRk1lR2phRUI5amxtLTRLR3h6T1prams2X29KUGoyai15QVRENzdYUVlnSE03T3JRTWlLSVE1Q0JjQQ?oc=5",
-   "summary": "Can Buying XRP Make You a Millionaire One Day? The Motley Fool",
-   "published": 1797588002,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797588667,
-   "id": "5df11f4b6e79fee3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7ddefcda0af4027c": {
-   "title": "Monaco adopts new legislation regulating crypto-asset services - Riviera Radio",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNW8zUkkyd1NxOTdRR3I1R0lyMlRyS2s0MU1zR0hhRm1yS0FRWU5xQXk4b2VGYzlzY3ppMlZGNGVSNE51eDBPeElqLWV3eGxBNWFIcU1wWUNsdTNwbGVkNzBGajJZODRNNThXLWQ2N0FfUTdiZ3VOR0Y5c3JNc2hpYnBZbzRLa2ZMSXNhLWxPU2Y3aTY2R0dldkttSGEzX1R0X0pQbEtnWnJkaURVSlE?oc=5",
-   "summary": "Monaco adopts new legislation regulating crypto-asset services Riviera Radio",
-   "published": 1797588000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797588667,
-   "id": "7ddefcda0af4027c",
-   "score": 0.635,
-   "words": [
-    "adopts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f94193de4ec927d": {
-   "title": "Top 5 Regulated Crypto Exchanges In The UAE (2026): Navigating Liquidity, AED Rails & Regulatory Excellence - Mena FN",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2JsZ1dnVkgwVzdQelpJSWlfaWpMUmlsT3RuSXFhYjJYa3dfWmw3ZjdlandUNmFFcDF3Um5ERlNJWjVOREFia09JZUs3X0RpVDM3SDlmNWM4U25SR19KMmp3Qk95T1BZb2MyalRueFJpa2JkS3R1YllRQlh0SmJYMWd4N2Nia3FjbElqYTkxdjFHWXFYc1JVMTFKSXEzd2VGRzdNekxaYTc0ZVdndUdJN0VwN1J4T0lZT1ZQQUpHSVRuOUhTMVVGMFlmZw?oc=5",
-   "summary": "Top 5 Regulated Crypto Exchanges In The UAE (2026): Navigating Liquidity, AED Rails & Regulatory Excellence Mena FN",
-   "published": 1797588023,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797588667,
-   "id": "3f94193de4ec927d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8c0b541fd24ee18": {
-   "title": "Daniel Keller Retirement: Flux Co-Founder Steps Down as CEO - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWdJSTJENDhpUFJ0TnJGT1FUdkZpVmxnZXVSYlp3UGFySVF0cWRZQy1VaXlNNndkNUludmlqM0tUaEF5QWdHbjFyemhibURjYTU1MzZ6dk9SWFdxdlFEd0M0WXN5dDVDSFVCUnFVWFZ0cW9MeWhWd3RWcDlpWmhaSklybmw?oc=5",
-   "summary": "Daniel Keller Retirement: Flux Co-Founder Steps Down as CEO CoinGabbar",
-   "published": 1797588060,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797589267,
-   "id": "f8c0b541fd24ee18",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8f656dd2d69e01e": {
-   "title": "Cardano Funding Rate Turns Positive as Its Weekly Recovery Continues - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kcVh5a21lYVZ6SFZUWUFkZWtLZjlFSzlNQ0o5aFM5aXhaUUlhaHdaTnU4QXBQQ2tSaHVjQ2FTSFRvRXpBQXFyWFNEcnBNYlBWX1VWU1YyTXViUQ?oc=5",
-   "summary": "Cardano Funding Rate Turns Positive as Its Weekly Recovery Continues www.tokenpost.com",
-   "published": 1797587543,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797589267,
-   "id": "f8f656dd2d69e01e",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -288,27 +58,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f0de34ea40940362": {
-   "title": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFl2cE5SMks4T3ZkUXBBYlFQVE8xVmNPWTVsVlFGaXhkbUR1M0p5RnFBY3R2emFTczA2RXhsU3dxbnBCbERJTHVNRjdac0d4UG9POVNzQzVaNG5UVWJXeXJCY3JSUThMUzB4X0pobnBmUDA3ZkJRQ0ZjM083M015N2duTlBNUmNXczRmZ0hmcnlaYjBuQVJRaUxhUmp0ZUQ5Mjg2MGNkM2pOcktxOVk4?oc=5",
-   "summary": "Why Ethereum price is rebounding despite extreme fear in the crypto market Invezz",
-   "published": 1797587775,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797589877,
-   "id": "f0de34ea40940362",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c4c3776360634da4": {
    "title": "Lloyd’s Senior Appointments Move to Coordinated Regulatory Review - Securities.io",
@@ -4476,27 +4225,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ede2c01270760748": {
-   "title": "Largest Solana Treasury Reports $548 Million Annual Loss as Rivals Sell or Restructure - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeklXeWRYTEVuVzd4ZUNlc0RhRHl3czhLdEZtZS1YRWVWcHBXU2VvcXJJNkNfcFVZbVhFZnFoUGFhMXlUNUxRbUU0Y1VXcERsTWcwUmZKbVlIeklnWTEtT3dWaGxVeTJiVzdBRlZmRlJTMHZ3akN1R1d2Z3VRV2JuSHhR?oc=5",
-   "summary": "Largest Solana Treasury Reports $548 Million Annual Loss as Rivals Sell or Restructure BeInCrypto",
-   "published": 1797588000,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797603679,
-   "id": "ede2c01270760748",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "917368bac63500dd": {
    "title": "Chainlink Data Streams will provide pricing for 16 U.S. stock perpetual contracts on Ondo Perps. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlhTMEhEZ21oMExPdHN3T0ZFdURHU0FJVzhvM0UzcWtvdldqRWtQVHNyVXNHZEJpbkRlRW40cDJjVXJFd3JET2ZKVVRBaVMzSHlpS2s0QTJmY3M3MDVmUkRpaUF3U0pVTnRiTFFqRGR0MEp1VXdUR0lzbUpncEQ0RmJtR3c5Zw?oc=5",
@@ -4555,25 +4283,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a03446e3d6a8d6e7": {
-   "title": "Europe sanctions KuCoin and cuts off Kyrgyzstan's cryptoassets - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzJ2eDFvMWFzSUNxVC1jZmllUDNLdEZFcy0zMHFteGloaU9jMEQ1eU9oeU42NnNuNWtkQ3JaQ210OXJtTXVBd1luTktUVm5JdTlsTTZLVVNIZEhTVm1iWUU2WFBDakhodkhKeDFwcFQ3YWxZUzlBcUVxbGFGbFd1ODB5TnBva3pRZ3A2UDhBSnpCZVZwVXE5Vi00c2Zzdm40ekpsSA?oc=5",
-   "summary": "Europe sanctions KuCoin and cuts off Kyrgyzstan's cryptoassets Observatorio Blockchain",
-   "published": 1797588000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797603679,
-   "id": "a03446e3d6a8d6e7",
-   "score": -0.537,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a3d4ff4220dc4b8a": {
    "title": "EXPLAINER: Is Cryptocurrency Legal In Nigeria? What The Latest Regulations Say - LEADERSHIP Newspapers",
@@ -11882,25 +11591,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "eb68b7437e301509": {
-   "title": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdU1DY1h1OWlnM3oza1UySzUzT0xFWEhIeXJtLUNUUXdNN0JBaWkxR0dORHI4c1RHblpiamJwZ1VWTFkwZFFVZGhpY1AwQVZjVVRwYWZHdW9jc0RTNl9XeHhYa1N4NEdyZGpfazRqWUZwcFFCbXhtREpaMEtLY2J1SjF6d05kcGdDQUw3eklqb2ZhSS1BM3E5UzZmRzVndk52WFk4c0ZObjRLdzg1WHdzS0Zn?oc=5",
-   "summary": "KuCoin faces EU transaction ban as customers race against January 7 withdrawal deadline CryptoSlate",
-   "published": 1797588001,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797626423,
-   "id": "eb68b7437e301509",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "43cb757346e359d7": {
    "title": "Beyond NVIDIA: 1 Beaten-Down AI Stock That Could Soar in 2027 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHVKV2M0V1BveE9rU0JraG8waUNtaFVKMmZuSGFoRWFkVFhMOUgxYlRfdnd3eFRVbjkyckFxMUJIYjRtR1pDWHlVa21BZGNUNzlsY0xwR2pwVkdQMTJ4RFVaTEFZRXZvTzNJc2ZHbGdCRWJTcUNFTGM1TkRYSkdHaExuTkdKSEZkTi0wSUNibHl4ZTdEbFE?oc=5",
@@ -12614,23 +12304,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "f34e4529b8be8c98": {
-   "title": "MEDIATEK Seasonality - CoinGlass",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UMzJnUC16c01aR09Bb1Jabmt0cGZZSkVhcUFDNG9QSFBLNUZHcEl3WU93dl95QXBFQjE1YkpRRUFYVnZJSENWeFZ4aktGUHQ3MVhydUVET3A0dDhKaTV5OTczcExLR3Rw?oc=5",
-   "summary": "MEDIATEK Seasonality CoinGlass",
-   "published": 1797587505,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797628277,
-   "id": "f34e4529b8be8c98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1712a797f2860476": {
    "title": "‘A Win for Jensen and NVIDIA,’ Says Dan Ives of the Lutnick Hearing. NVDA Has Jumped 8% in a Week, but Social Capital’s Chamath Palihapitiya Warns of a ‘Downward Spiral’ - Yahoo Finance",
@@ -16610,25 +16283,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "d16dc8c3e3876234": {
-   "title": "1 EVA to BNB - EVA by Virtuals to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nenprYkNVRlNueFdoV0dtMXJDN2NZaVJ3U0lDdldJYm9PWU9iR1JHXzN6ZUQ2R1hFbGV5djh4OU93SksyZXdOczJKUGhmeWVqZW53S1R0ZnBRUQ?oc=5",
-   "summary": "1 EVA to BNB - EVA by Virtuals to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797587947,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797642091,
-   "id": "d16dc8c3e3876234",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "13b70ed6c38e81cc": {
    "title": "Nvidia (NVDA) share price outlook 2031: Earnings growth and Wall Street forecasts - Beinsure",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWU92Tk5SazVSbmpwclctMmoxdUJ2ZVRmeU5kaHRXVzRkRzhmLWFFQ1EzcTBDelNERTJpQWxqcGJrbWJ6alIxTHJiOXItMlpkQ1N3bVRfbEcybGptSVQ5NDhwUG0zU3hQb0NPRWwzZjdKRHhpUUswMnRsdkZfSlZlNHg5R3JodjZFM0psVA?oc=5",
@@ -16753,25 +16407,6 @@
    "kind": "krypto",
    "first_seen": 1797642667,
    "id": "04dbf0843bad559c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "69d1284a2d1a79c5": {
-   "title": "1 TAIKO to XRP - Taiko to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MYXZhSV93Z2MxeDZCYXdmTzdHcUdaRFZOaVNqVlpIODlyQXh2ODZ1aXlCZHVTSWkyN0luWV91TmFqYUs2RVFfSF9seXNoQk9Xcl8xTHhqU0dZeTQx?oc=5",
-   "summary": "1 TAIKO to XRP - Taiko to Ripple Live Exchange Rate Bleap",
-   "published": 1797587620,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797642667,
-   "id": "69d1284a2d1a79c5",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -17027,25 +16662,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "888b4c54d55be3f2": {
-   "title": "1 XRP to SPACEMOON - Ripple to SpaceMoon Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lQXdxV2JTYjZxUnB3XzJFeGFSTDlDLTNURWZsUzdCdFI1RmlIeGl6ZVFtSnQzamR6aWMwaW1iQ1E4OXVSMjRseERZYk9naGJfUzZXOWpLQ3p4emNyVkkzZThuUUt4aDBfeDF1VEk2Yw?oc=5",
-   "summary": "1 XRP to SPACEMOON - Ripple to SpaceMoon Live Exchange Rate Bleap",
-   "published": 1797587887,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797643269,
-   "id": "888b4c54d55be3f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "131dcdcde9cd245d": {
    "title": "XRP. My Thesis Just Changed Forever. - YouTube - Howl.link",
@@ -21568,25 +21184,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 10
-  },
-  "dcbc74a002e6fa24": {
-   "title": "1 ACT:C to BNB - Act C: The Cyberpocalypse to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKRXRvSEJ1elNZeEg1RnVEWTl6TXBQTmU3aUtOZGw3cW9RT294WnRmdEVxQ0JWVzZkQmJPR2tESC13bFBsdUVLbTRxVzFKYUVSVVo0aWlBSDVJUFBI?oc=5",
-   "summary": "1 ACT:C to BNB - Act C: The Cyberpocalypse to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797587857,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797660678,
-   "id": "dcbc74a002e6fa24",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "edf8a24313ca88b5": {
    "title": "Dogecoin advances as buyer support fuels renewed optimism - Traders Union",
@@ -27712,7 +27309,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "aacb70e462e2c396": {
    "title": "1 ETH to TRD - Ethereum to The Roblox Dev Live Exchange Rate - Bleap",
@@ -28003,7 +27600,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9375ce5dfc9c5c58": {
    "title": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz",
@@ -29046,7 +28643,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "73c143495ed2bca8": {
    "title": "Ethereum jumps 8.68% to above $1,560 as crypto rebounds from selloff - Crypto Briefing",
@@ -34027,7 +33624,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "05fcad2fcca1042b": {
    "title": "Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? - 24/7 Wall St.",
@@ -34248,7 +33845,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "b6281a690d545f55": {
    "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
@@ -34309,7 +33906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b5adc56ae7f2c556": {
    "title": "Ethereum gets a perfect score from S&P Global - Yahoo Finance",
@@ -35352,7 +34949,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "6541d004b6551b4c": {
    "title": "Nvidia investment returns by 2027: Analysts see 60% upside - Geo News",
@@ -39691,7 +39288,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "f84530c3fbab1718": {
    "title": "Swiss franc remains near 20-month low as Swiss rates hold at zero - www.tmgm.com",
@@ -40957,7 +40554,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "072fb50c27f57301": {
    "title": "$NVIDIA (NVDA.US)$ - Moomoo",
@@ -49029,7 +48626,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "cdb5ebb39a1064b1": {
    "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai",
@@ -53322,7 +52919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e038bf65dbe2ace0": {
    "title": "Bitcoin to Hit $200,000 by End of 2027, Prominent Futurist Predicts - TradingView",
@@ -53603,7 +53200,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 7
   },
   "18fcc130c45af426": {
    "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - AOL.com",
@@ -53854,6 +53451,61 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "38129c5935466a3e": {
+   "title": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOXVhdXFIaDBsZnhHV24xeEt1RTlaTThpVExnM0lYOERodW9TUnNGbV84eU9HZ2pZSjFva0FIVXdMdHhIVlRNZENFNFpiWk5kSUZScWZlSDB5eG5iQUQ5TWRwZlliYW1uOVVVcmlXU2ozR2RDaE1JbERrMW9Xc0c0TGkxc3gwLUVFSEdZVC1STWxkWWU2UFgwMndJaE1tRWtyNzJBQjF5eWVJcHAzakd1NVV2UnVoZ2hILXFGdi1DNVJUTGNyT3l3dWw4ajhmT3NXeGYzT2FqWVBjTVFWejhUYTNRSFdOTFBjTnc?oc=5",
+   "summary": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? The Globe and Mail",
+   "published": 1797760327,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797760897,
+   "id": "38129c5935466a3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ff5a8cf8b88903fb": {
+   "title": "HOW-TO: Reading Market Structure and Liquidity on Bitcoin for BINANCE:BTCUSDT.P by Alhemitel - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOW03c3NNTkNqVlVCWTVIRkozQWVpWWduSi14OENJWW9pc1pKcGhBenZlVllYSjV4NjhadDY5ZktjZWlVaklCYkFWdWRIVTdKR2p2OGs5VnRlaGlRREtFS21Qd1B6TWtZLU5jXzc0M2RTRy1CUElmOWhjanB6TXh2akJfbl84NHk0dEx3T1BoTjQxelBsZHhkR09BMC1VN0o1M2lPT1kwNnA2M1BWblNj?oc=5",
+   "summary": "HOW-TO: Reading Market Structure and Liquidity on Bitcoin for BINANCE:BTCUSDT.P by Alhemitel TradingView",
+   "published": 1797759649,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797760897,
+   "id": "ff5a8cf8b88903fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "764e0257ee91afc1": {
+   "title": "Circle Files for Brazil Licence to Expand USDC - TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CeXYwVXMwWmNOZWx5dkNUT1NPbGVKUW9tTzhhalR3MHh6RHhKR0o5ZlRmQVpwM1VQVUNHem43OTFDU3RjUlZVWnYzeFE0bWFNTzJGSldSb1M0YzEzLUJwMExRaWE?oc=5",
+   "summary": "Circle Files for Brazil Licence to Expand USDC TechnoSports Media Group",
+   "published": 1797760140,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797760897,
+   "id": "764e0257ee91afc1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
