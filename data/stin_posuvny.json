@@ -6,7 +6,7 @@
    "coin": "DOGE",
    "direction": "short",
    "entry": 0.04941306,
-   "sl": 0.04871311338558567,
+   "sl": 0.04857311338558567,
    "sl_initial": 0.05001617338558567,
    "tp1": 0.0485083899216215,
    "tp2": 0.04820683322882867,
@@ -16,15 +16,15 @@
    "risk_usd": 39.34,
    "notional": 2889.73,
    "entry_ts": 1797790271,
-   "checked": 1797806471,
+   "checked": 1797806951,
    "reason": "„Dogecoin Falls 3.36% in One Hour to $0.04923 on Binance Spot - www.tokenpost.com“; sentiment DOGE −0,06 (5 zpráv za 24 h); trend: cena 0,0494 $ pod 50h průměrem 0,0497 $; RSI 14: 46",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 26.45,
-   "unrealized": 52.47,
-   "last_price": 0.04842,
+   "unrealized": 58.32,
+   "last_price": 0.04822,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -54,7 +54,7 @@
    "base_risk_usd": 39.34,
    "orig": "papir_graf:81",
    "tp1_ts": 1797805980,
-   "trail_best": 0.04811
+   "trail_best": 0.04797
   },
   {
    "id": 175,
@@ -71,15 +71,15 @@
    "risk_usd": 39.8,
    "notional": 4269.96,
    "entry_ts": 1797806471,
-   "checked": 1797806471,
+   "checked": 1797806951,
    "reason": "„Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com“; sentiment BNB −0,03 (6 zpráv za 24 h); trend: cena 447,44 $ pod 50h průměrem 451,30 $; RSI 14: 37",
    "quality": 91,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.99,
-   "last_price": 447.44,
+   "unrealized": 2.07,
+   "last_price": 446.91,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -124,15 +124,15 @@
    "risk_usd": 19.9,
    "notional": 1504.68,
    "entry_ts": 1797806471,
-   "checked": 1797806471,
+   "checked": 1797806951,
    "reason": "„How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/“; sentiment SOL +0,00 (12 zpráv za 24 h); trend: cena 58,77 $ pod 50h průměrem 59,87 $; RSI 14: 32",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.05,
-   "last_price": 58.77,
+   "unrealized": 2.02,
+   "last_price": 58.65,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -12665,14 +12665,14 @@
   ],
   [
    1797805265,
-   2067.01
+   2080.99
   ]
  ],
  "next_id": 177,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797806471,
-  2067.01
+  1797806951,
+  2080.99
  ]
 }
