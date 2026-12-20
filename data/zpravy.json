@@ -1,45 +1,5 @@
 {
  "articles": {
-  "57d406582e6c2109": {
-   "title": "Cardano price: cardano-cli 11.8.0.0 expands Dijkstra transaction tooling - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM24zSnVzWXg5cGR3VzkwM2pxLU5qOS1TSzJxcUlTd3BpRF96YXl1Z0tuRnR6WWRCTzktVElVYk9uYWVrYy1COTdOZUVscmMtSWZnUm4tU1JUdDh6bU1QLWlIV2hFYms3eHllOUV3Sjd1Qm5oVk9YeHBWNW5WR0dmQXVfaVVSbzFsT1RLTTltYlB5cXkyRlFrUEE5WEd3enYtTzhyTWRYaEd5VzFLQXc4YlotX1BRVjljekxOWHNad1h4Qkt3Smg0ZzdDQlFsUQ?oc=5",
-   "summary": "Cardano price: cardano-cli 11.8.0.0 expands Dijkstra transaction tooling AD HOC NEWS",
-   "published": 1797573882,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797574263,
-   "id": "57d406582e6c2109",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6c035ca57b2f12db": {
-   "title": "Chainlink price: Ondo Perps adopts Data Streams for 16 equity markets - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN3pCYjBhODFDeWR1eHBuSnZpMmc0TjdhTndxQTNraDZCLUF6VGVtMHhGQm1LMHJHMUVSVUR5UkZXd1l0MnNFdGF3NkE3YTVmcTY3YUpaZnBCbVZyT200Vl9UV1hGMERmald6RV93Y3VFclFxYWRCSnEwTGNmZHc2eDR1WlRfZ1Y3VUdDUVlPWTRWVjRQU3FEZlNrRlNMOHRZYXhGeTByMlpVTG5pYmpUa3JCQXdKaEM5YTZHTENYUUpXYjVMWmI3WkNB?oc=5",
-   "summary": "Chainlink price: Ondo Perps adopts Data Streams for 16 equity markets AD HOC NEWS",
-   "published": 1797573907,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797574263,
-   "id": "6c035ca57b2f12db",
-   "score": 0.635,
-   "words": [
-    "adopts"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f8922f5f4439a907": {
    "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
    "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
@@ -181,23 +141,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b7ae880bb70ea024": {
-   "title": "TRON Founder Justin Sun Says AI Will Trust Crypto Rather Than Traditional Banks - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95b1JVWkZqTFB6Y1NxREVHVGViUExkMTRfUkI3U0t1a3JqOS1UM3FySWYtb0t5OEowMDhzY2VmWFJydzFEUDhLUkNQNnNQWHYtUUlsRlc4cmEySUEteGh0QUxkalFrbl8zWFNtSnFKcW1OdXFCc3Viaw?oc=5",
-   "summary": "TRON Founder Justin Sun Says AI Will Trust Crypto Rather Than Traditional Banks Kriptofoni",
-   "published": 1797574260,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797576065,
-   "id": "b7ae880bb70ea024",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9bd669b61baabcf1": {
    "title": "Institutional investors increasingly view Bitcoin as a strategic reserve asset - finews.com",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEl3SU1rTVFCbFB6dEQ2a25ZakNEcFJ0X1lhclIyaWEtaUdOT0d2OUUxVC1Sa0ZTVm84YVBlcDBIVDlKVzF0aGZUTkVrU3FWUXhUUWtCMVAtTFRJcmNWM0RZUWRfWERXazdjMXVoaEUwX1NjaVM1bVl6bDZEcWR2UVBHZlhHZmx3MnlNYw?oc=5",
@@ -274,27 +217,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "12f413b85f2a199d": {
-   "title": "U.S. Spot Ethereum ETFs See $49.29 Million Net Inflow in a Day; BlackRock's ETHA Takes 98% - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHaG9xa09rYm55YnZ4d0JEQjJ3QTNmTkFXbTR3MkxyZDE4MTVhZkNxS0huX1JTem91NnhIdXpGTFBmb0tXeEZEZGJuYUdJZVVQeXFuMGxLY2hRNkR1X04teWtRZW1LdGxNOWZRS0s1enNlWUFnb1E?oc=5",
-   "summary": "U.S. Spot Ethereum ETFs See $49.29 Million Net Inflow in a Day; BlackRock's ETHA Takes 98% BigGo Finance",
-   "published": 1797573900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797577864,
-   "id": "12f413b85f2a199d",
-   "score": 0.635,
-   "words": [
-    "inflow"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -598,25 +520,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5d824907054158be": {
-   "title": "XRP price at Dec 18, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeVFlT2I1RTE0ampEdUM1dV8zR3ptaDhzYTk1SG9ocExtV09IcUlyYXptT1lzNER5QTlwYXBZMmV3dUloNGktLWxKYVlqOXRpUURGR2tvRnNlM2c5d3V1TEhUVXBQZjRoa0xuRXV3aV9mLTJnTENnM1ZGeWJFT21RdUdHcktlTTZSMVUwYjZNZVFNVTU2Wktzc2gyNndlZ3oyMlN3N2I5ODFvZ0N1Wnc?oc=5",
-   "summary": "XRP price at Dec 18, 2026 at 2am EST Crypto Prediction Market Robinhood",
-   "published": 1797573768,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797579657,
-   "id": "5d824907054158be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 25
   },
   "6445e4b411da6a42": {
    "title": "Coinbase Agentic Finance: Is AI the Next Big Shift for Crypto? - CoinGabbar",
@@ -6393,25 +6296,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "b7bd31c29b0124c8": {
-   "title": "1 JOE to BNB - Joe Coin to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fRkR0aFNXYVZVaHhCSGhzam5nY0pyQ0JzZzB5RWxockJjUk1GNV9INTNUMjVjLUVQeDctRDJGbDdSMVM3NWtadk5VVms5TDUxUnp3MEVBWlB6QQ?oc=5",
-   "summary": "1 JOE to BNB - Joe Coin to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797573744,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797598909,
-   "id": "b7bd31c29b0124c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "1aa5d69f37e60a46": {
    "title": "Chainlink Rises Near $7.60 After AWS, Curve, and Ondo Integrations - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQzYzZmRBQjBBaUJteWp4dlNRcHJLWlBHYUg4Nk5xRVNPcVh4MU5SVjVpNTFLblZteFZ0U0I3YVg1R29wU19za3hBV3BGVjh0UF9yS213eEdEOFN5ZDlvRHFTcDV5b2dXa1NURzl5NmFXNHFnTGxEajRMOHdQeDEtazVDS0g5XzMyY01KM1JDTkJLajZiY3l3ZWZNUFRtZw?oc=5",
@@ -7223,25 +7107,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "10316ab844738c7b": {
-   "title": "BOB Chain Shutdown: Why Are Its Token and DAO Moving to Ethereum? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0xCSnM0TzNUclY0RFhZSHBvQ3hkRm5BbEM1djJZeUs2Q1hfbllteWQ4TWowM1VoTWF2UDhmX3o4eExLTU5wYUNYYXpXNnJfVFI0d0NpRGRxT3pMYms3Qkg3akNlaEFwdlh4a01OZERRY3VVVENUR2NBUGpnSlhZU2R3UQ?oc=5",
-   "summary": "BOB Chain Shutdown: Why Are Its Token and DAO Moving to Ethereum? CoinGabbar",
-   "published": 1797573900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797601868,
-   "id": "10316ab844738c7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eda116bc573188ac": {
    "title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONllidXJqWjJTSlBmZFVTQmlVSTNFUTRNTkRHQzRTMmVxOGxYdldmM2NWdnpPUF9SdkRGd21VdTN1R1dZRmlSSUlQa1VFeHBOWGg1dEs0bm1QMDBIUkluc0xfOHhtcXlQcm5hLURUQU54cnBxWHB0eUNnVnVDbERaU3lkLWYzUF9pWUkwUzM0RjB0SVRoMnRURU5NdGpsTy1Lbkd5ZGFFRjlFTms0dVdIYXJrRFl1bHpHaDNJUGJWd03SAcABQVVfeXFMTjZZYnVyaloyU0pQZmRVU0JpVUkzRVE0TU5ER0M0UzJlcThsWHZXZjNjVnZ6T1BfUnZERndtVXUzdUdXWUZpUklJUGtVRXhwTlhoNXRLNG5tUDAwSFJJbnNMXzh4bXF5UHJuYS1EVEFOeHJwcVhwdHlDZ1Z1Q2xEWlN5ZC1mM1BfaVlJMFMzNEYwdElUaDJ0VEVOTXRqbE8tS25HeWRhRUY5RU5rNHVXSGFya0RZdWx6R2gzSVBiVndN?oc=5",
@@ -7572,25 +7437,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "692867863fa63428": {
-   "title": "Gold Slips For A Second Week As Rate Hike Bets Build - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0NhNkljMWprbjhxRXh1dnRhQXViVFB2LUlNQi0xOVY1QWdPNGdrSWFOY04tTEdtcnhTa2lWOVdha2RiZ3g0VlFkR2tHUXpjRHE2X1R0bWk5VXctTHMyNTZrTlkwc2tLOU5VN3lOUF9tV1hSazhJYWJCWlF2VGNta1NNWE9vRU14?oc=5",
-   "summary": "Gold Slips For A Second Week As Rate Hike Bets Build Finimize",
-   "published": 1797574009,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797602506,
-   "id": "692867863fa63428",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "9ab6e75f5d0df688": {
    "title": "Japan's central bank raises its benchmark interest rate to a... - seMissourian",
@@ -24220,25 +24066,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "08b92f6865dcef01": {
-   "title": "10 ONYC to BNB - OnRe Tokenized Reinsurance to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NdE1GUGhhTHhENzIxVEJsZWFnd3dyQy05ZFFBUDlsdUVrLW5jNDdrcEllaVpCWXRKa3FIdndFRXNhbl9VSzZ0bVBhZFVXM3J3RVNLM1dpYjQ3Z3Y3djNWVGtsQnhyVVot?oc=5",
-   "summary": "10 ONYC to BNB - OnRe Tokenized Reinsurance to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797574011,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797654057,
-   "id": "08b92f6865dcef01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "1279be5f6edabac2": {
    "title": "Bitcoin Drops Roughly 26% in December as Buterin Flags Satoshi Wallet Risk - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNmpEZ2dCSlFNUm9wZm8teTVaZXU4R2xzYlkzRm1iZVExalBZa1hEQmlHVEJGOHRsWVYtMXl2NDZHdDc4TDJHRjMyQVAxa3paMWtNWkhHTWV6Zw?oc=5",
@@ -25714,25 +25541,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "6ecc8b15dd2dd7a2": {
-   "title": "0.5 ONYC to BNB - OnRe Tokenized Reinsurance to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54b1NHX3ozeVRBa1pQS2F3S29lWG5FUlRhdW1IU1B5N2NvbnM1X1BJR1NUaG5LdU4tbkRIVnlCTktTN25kRzZCVUNaZjRUY3NqN1NDRDVybEQyYzN0MmxBSFhTUERLaUhoaHc?oc=5",
-   "summary": "0.5 ONYC to BNB - OnRe Tokenized Reinsurance to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797573860,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797660097,
-   "id": "6ecc8b15dd2dd7a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "aa53fed418bdb654": {
    "title": "ChainLink (LINK) Price Today | Quotes & News - Moomoo",
@@ -46926,7 +46734,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0765cae7654bec51": {
    "title": "Gold Prices Fall Below â‚¹1 Lakh: Will US Fed Interest Rate Decision Trigger a Further Decline? - LiveChennai",
@@ -48233,7 +48041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "277e60693b9e49a4": {
    "title": "Charles Hoskinson praise adds confidence as Ethereum surges 3.38% and tests resistance - Traders Union",
@@ -49759,7 +49567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "82deb5aeb8e142b2": {
    "title": "XRP price at Dec 19, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -49911,7 +49719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fdac8679de1c6f30": {
    "title": "1 TESLA to ETH - Tesla Bullish to Ethereum Live Exchange Rate - Bleap",
@@ -50985,7 +50793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aa768296a0bf3f64": {
    "title": "XRP price at Dec 18, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -51528,7 +51336,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a1ff06bd71a22321": {
    "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
@@ -53236,7 +53044,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "61090d22acf13e71": {
    "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com",
@@ -53258,7 +53066,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bee599df4f9028ce": {
    "title": "Malicious Extensions Used Ethereum as Command-and-Control Servers - Israel Defense",
@@ -53312,6 +53120,149 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "043a2bf5f6f78168": {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": 1797631136,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797747067,
+   "id": "043a2bf5f6f78168"
+  },
+  "fa6650625413a277": {
+   "title": "1 PQAI to ETH - Post Quantum Artificial Inu to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PT3VhYlhFZm9IYjJuZWkzR1BFYncwZkIyeG43M25EcElrQ1Z0Z28yZm1ONTgtVTRPQTc3MzJQRFUxamNjLUhMcEhYTHNNcGFHd19PR25oTlNlUDQ?oc=5",
+   "summary": "1 PQAI to ETH - Post Quantum Artificial Inu to Ethereum Live Exchange Rate Bleap",
+   "published": 1797733852,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797747067,
+   "id": "fa6650625413a277",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27b936e36fc2de81": {
+   "title": "1 X to ETH - XAI to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12RnFvOTNoaXhLVFRmeGszSGs4RlpmRWJhdVZwZ1FWeHdQUUQ3MUZzYy02b1hKcF9JODBxLUNsVzJFQ3ZrYWMzcnJxOE5uMmNvRUZuSDQ4OA?oc=5",
+   "summary": "1 X to ETH - XAI to Ethereum Live Exchange Rate Bleap",
+   "published": 1797722615,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797747067,
+   "id": "27b936e36fc2de81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "02545a753d64b35b": {
+   "title": "Cardano price: Daedalus 11.7.0 adds node 11.2.4 and direct Trezor USB access - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0pNVzFBNGhSNGVWYkdXa1ZNWlB5T0JsdDFDdWpnckZlMVhvS0pQaUxZTlRJdDBiWFZ3cUV4X0tQTGRVUEdMX1BwVVhaSlVfTVFfekFvbnIyQzBXRXZOOXpqUnVKZVR6SzRUUGRheTJ0eGNGWmtuXzJZYU5XSERuYnRybTNocjVHTHFGRzVMdVFzbjBrTWRVbnhEZHVtenBJMWgyTnNxUVBPT3VsbkpPbFEyUjZIMTFtbXhlbkNaVjA1YUdzYW1uZnRkcGlTOVZtdVRj?oc=5",
+   "summary": "Cardano price: Daedalus 11.7.0 adds node 11.2.4 and direct Trezor USB access AD HOC NEWS",
+   "published": 1797746677,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797747067,
+   "id": "02545a753d64b35b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db500dc87b466b83": {
+   "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - www.stonex.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1UzNVdGVXRaQVdNbmNqNUlTYWduM2hUend4bG8xbHBZMWVIZ0FscEtub19QNHc1TUp0Yk02WkRBbVVWb0dld0VPSXVGdHFmVVlXRDhzOGJoMm1LN1NJXzBJbjlGVTh1UzFaaGk1VWdIOGlNUWpvZG1QQzZfQ0w3OC1lbjNITVJ2Mi05aFBzYW8tc202RTNiLXZoa3c1amdyVm5Pa1YtNA?oc=5",
+   "summary": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out www.stonex.com",
+   "published": 1797741921,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797747067,
+   "id": "db500dc87b466b83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9db84eef3e7611c1": {
+   "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPREExYXh6TWJ5SDBTOGU0WHFXX1VDZTB6bFVaMWJlRi1zRUZsaklVVy1mWjZEYmpZSmRkTmdkYTJ2bzY1c2g3WVJyN2J3eHItQ21SLVFuSDJRenh6LWJMbS0xdno2eG5WQ2dPX3pvVmlYYk81VnlCNnVmb3lUS190UHVid1pYdE5iOEN0UE8zeEkwQk1FUlJxb1N5SmJwdVF4Y2tGSnRIZ0duYmRzZ1Q2RXZvRUczc2pfWkV6VkFkYWhiTVFpN2dEczBR?oc=5",
+   "summary": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh Investing.com UK",
+   "published": 1797746400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797747067,
+   "id": "9db84eef3e7611c1",
+   "score": -0.947,
+   "words": [
+    "bearish",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "63402f42176ef67c": {
+   "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy - Japan Today",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEttQVRjZ1dhQVZqYXFxbVV6c2xRNXI4UWs3X2syamI0dGpadXh1dnNwZHdnckVQOEYwMXlqMGpycmNzTHhwWHlDeE51Yko3YndWVUZ4Zkxja0FzeFNxMmpfOHRDaWVRM0VqUDJXTEFXNGw1Q3VPUWpuVDNVLXlOZ3RtblFJR2MyeHBmYm1ZV1RkNlZMb2tNWDhTbV8zT0JUSGp5WEdpdXVpRGR5bWZOTmo5YS1nV1ZNNUFvMkxQckJoT1Mya0E?oc=5",
+   "summary": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy Japan Today",
+   "published": 1797711900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797747067,
+   "id": "63402f42176ef67c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 9
+  },
+  "cdb5ebb39a1064b1": {
+   "title": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZjh5N2xJZVFqT18tT1BubkJndXZWU3pBSlpRVTVQT3RSN0h3WTFzSTFlMWEzcHRkcTVqMlJZbmdJNDhid2hsUTFVd0FUT3RyaUhaNENndWdGV01LbjdoQkZScm1KY2p4QzIyY1RCbGw?oc=5",
+   "summary": "US Fed Raises Interest Rates by 25 Basis Points, Signals Two More Hikes in 2027: Impact on Indian Markets LiveChennai",
+   "published": 1797728184,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797747067,
+   "id": "cdb5ebb39a1064b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
