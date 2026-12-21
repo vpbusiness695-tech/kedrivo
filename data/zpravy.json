@@ -1,106 +1,5 @@
 {
  "articles": {
-  "34337bb23b380c6f": {
-   "title": "NFT sales fall 23.57% to $24.03M as Ethereum overtakes Bitcoin - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YLTRTQ19fS3RTOVRjLXB4V1pYNzZFUG42TU85UTdOX0ptZ3VfeWMyZmhON2NUVDJwX3JGenBmZFVNQV9hOWo5eTRTUkZsWERKY256Tk1qclc3X25KczZGdXc3ODBLZml3cnA5X1NKUzlqdE84?oc=5",
-   "summary": "NFT sales fall 23.57% to $24.03M as Ethereum overtakes Bitcoin Crypto News",
-   "published": 1797662040,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797662471,
-   "id": "34337bb23b380c6f",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a34610c7708e4492": {
-   "title": "Crypto Analyst Projects XRP at $7.03 by July 2027, Drawing on 16 Past Rallies - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDU0NWMXZBd01wRm9aaV9rdGV2S2x5dFNHTlVFT2pjUnh4VmNPcU82TFN1eFA1X2Z4V0p4RnpDODY2R1JtY1ctM1ZwcExGTFo4NEl2QUp0bkFBdk1ZWkRWQU4teGo3X3FqN3ZKZkJELUF4WkZHcmc?oc=5",
-   "summary": "Crypto Analyst Projects XRP at $7.03 by July 2027, Drawing on 16 Past Rallies BigGo Finance",
-   "published": 1797662100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797662471,
-   "id": "a34610c7708e4492",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9648f2da8c06bb4d": {
-   "title": "Buterin Warns Satoshi Coins May Be Hard to Recover Amid Bitcoin's December Slide - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG12UnFaUE1aRDFOS1B2ZTdEcXVnRGVkZlh0TGtYNjRST2hIUGJrUEdfdU9oWWFJZWZXcWZkRWR2RFF3bEVOSGtyaG5HeHZaSVBUZnlZQ3IzZXBDR3RFaGt6WVcxMXJhRHZCZUxGa2Y5U25VbzlocnQtdmZQSGZJbUJpQ01rRUk0WG1RTEc0cDZpVHBLci1tbzBVdE0wSEl3bFE4cG54d3RmZ0JEZ1lqSXZVU2E?oc=5",
-   "summary": "Buterin Warns Satoshi Coins May Be Hard to Recover Amid Bitcoin's December Slide KuCoin",
-   "published": 1797662333,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797662471,
-   "id": "9648f2da8c06bb4d",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "203a2ff9d79e945f": {
-   "title": "Highest temperature in Atlanta on Dec 19, 2026? - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0VINnAzV01NeG5ieU9uVzB0VjgzLXFlakFiR3BwVnplYmhHZkQ0cHh6YmRyQm03U0NEdE1YczR4Mzd1UkRVbzZXZm41LUFmYmhSZDkwaHhua2JVWUYxSjVXNU5tbzc4RnZrNkVfY2pHNGRhcjZaVFZSc2x6RVg3S3BwbFlCVDZCRFhkUHF1eV9vN1NuSndVb3BEbUVTQ3VsNmRRZm9nanZ3dw?oc=5",
-   "summary": "Highest temperature in Atlanta on Dec 19, 2026? Coinbase",
-   "published": 1797662322,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797662471,
-   "id": "203a2ff9d79e945f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "53205a5c0c6f4e5c": {
-   "title": "GALA Bridge Exploit: Did Stolen Funds in Tornado Cash Hit GALA Price? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14aEkwOHh5R1RoY1FmZC1mYnpWdDE1QWEtUkRtbG42WE1XT1l4bTU2eE45bllqNWZDaGt6M2Fkcm1ELUpPbElJMmJVZ2t4V1VFZy1rMDdqSUI5eXVXZUZYSmlQUW5BMWRndllnbS00bnJjM0JzTDdKcF93V3VvQQ?oc=5",
-   "summary": "GALA Bridge Exploit: Did Stolen Funds in Tornado Cash Hit GALA Price? CoinGabbar",
-   "published": 1797662400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797663065,
-   "id": "53205a5c0c6f4e5c",
-   "score": -0.998,
-   "words": [
-    "exploit",
-    "stolen"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "a5163e9caee61b99": {
    "title": "LTC climbs around 6.5% after clearing 50-hour and 200-hour moving averages - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc1lPNV9RaEV1MWV4ZDVFamNLZ0tSUVpXZ3hpM243NE9jbnpoRTZDNlhOZDR4MHFuYncxSTgxQWU2M0s3dENUVXVMeEZsVGJraW1mbzdMM2g0RnVWSjdqaGExSTNiQzZveC1GVDc1NGNCVE1QeDlHeXA2NmtTVWFseFFPSnltYTl2MEZKREh3ampzaWotSEpsSS1wRmRfWUJrUWc?oc=5",
@@ -1086,23 +985,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "d46d1890188bcac4": {
-   "title": "Gold forecast ahead of FOMC as year-end seasonality kicks in - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLS1odWxYUEZKRjQ4R1ByUUhiaV84a21sb1RuY3FLWF9xaW5JYnZPeFZFN1kySHNmNlR5M3VpY0F2Rk5WZGFhVlh0M29vMWRUTTgwMC03cjNSbW1Mc2ZId2pMSHAxR2p0X3BEWkp1bUhXcnkwY1BRbzhmNUdkR2RLZndxejZQX0lZSGJNWk9oeDRzNHYxM3o0QTQwaFBOQW9xS2ZoZUFhOA?oc=5",
-   "summary": "Gold forecast ahead of FOMC as year-end seasonality kicks in Forex.com",
-   "published": 1797662192,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797668462,
-   "id": "d46d1890188bcac4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "cdf60890a8a4c13e": {
@@ -7546,23 +7428,6 @@
    "big": false,
    "cluster_size": 33
   },
-  "41fcebbb50f2a2ce": {
-   "title": "SEC Lets Equiniti Convert Shares Into Tokens Without Registration - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYV3VNZW1rN1IxUTB4TEJrM2p3WlZUMDJtVEIxRFJNcldJU3FwWFhsa0R3UkplZHZQTy11U1VIb2ZwWS1WUlNXQ3dPRGtfLUEzZGJTSkRxY0FiSE8wMzBtZjJSQl9MbnhVZ1Bpc2kyams2eWN4?oc=5",
-   "summary": "SEC Lets Equiniti Convert Shares Into Tokens Without Registration Altcoin Buzz",
-   "published": 1797662037,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797691722,
-   "id": "41fcebbb50f2a2ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fea4d31df6768811": {
    "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
    "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
@@ -12604,23 +12469,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "caa25adabd672e92": {
-   "title": "Highest temperature in Austin on Dec 19, 2026? - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWlhRE0weG83NWltNlZJOFBBS2lWREpoZk5xTjYxRUJRcmxOTHVld3pVN2VsSjVET0FsVGV2UU9Ed0otQVNRT2dYU3JycU85UkU4Q2Y2MVpJNERHd3ItaDBfdGd1cHlHNTZ4bHVIRTBUSmp3MDJyUjNwQnpETkp6VnZtRGpPX2RYb2ZLNjRORFNKYmFUX1lzZHZ6bmlnYl81SXczYnFhYw?oc=5",
-   "summary": "Highest temperature in Austin on Dec 19, 2026? Coinbase",
-   "published": 1797662321,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797710491,
-   "id": "caa25adabd672e92",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "cf7ee7fd3fadb489": {
    "title": "The Bank of Japan raised interest rates to their highest level in 31 years amid accelerating inflation - Informat.ro",
@@ -20578,26 +20426,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "4d2f8c87a4827c75": {
-   "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - inkl",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1V3czRHQWRzLVRuZGlxLVhfMlU3YjlBM1YybHZHaHNXUWV0Zl9HWXA1NnFXWFlwVkZORjN3RGtqdFhUeTVER1hmUUQ4ZjNuLWw3XzljTGlnUE15dThmNlpyc0hsNTQxR1I3dzNVa2g3UEJLQjI4cXA2dG92QVphZGNubzM5VnZTRXBfQUpzNGQzc0lyWU80UmZFSUVkZ1B6S1llYQ?oc=5",
-   "summary": "Gold set for second weekly fall as hawkish Fed keeps investors wary inkl",
-   "published": 1797662170,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797739870,
-   "id": "4d2f8c87a4827c75",
-   "score": -0.874,
-   "words": [
-    "fall",
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8746c76dd860855c": {
    "title": "US Fed Raises Interest Rates: What It Means for Gold Prices and Global Markets - LiveChennai",
@@ -42132,7 +41960,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "533feac6381002af": {
    "title": "1 ULTIMATE to BNB - UltimateWarTheFourth to Binance Coin Live Exchange Rate - Bleap",
@@ -46054,7 +45882,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1b37199d606fddea": {
    "title": "Jensen Huang, Nvidia Should Put ‘American Security’ Before Profits, Says Chuck Schumer As House Moves to - Benzinga",
@@ -46648,7 +46476,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4f8a5f2d319ca33f": {
    "title": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks? - Livemint",
@@ -47992,7 +47820,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "89691a59d202239c": {
    "title": "Nvidia vs Broadcom: Same $9.31 EPS, Different Valuations - Phemex",
@@ -48600,7 +48428,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1d3a7a9ccfb5b773": {
    "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - Forex.com",
@@ -51721,6 +51549,233 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "b49baeabc6b7eff5": {
+   "title": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMFlCQm5BSzFWd1J1ZUU2dVlRVmxwaV96Qnd4UnVkamZGVzlOa1kwaUVsWFZOazQtNERTZmhKdFZndDU1VDlBQUxscUR2UEg3M3R0T0t5bnpVN1pkbDEwN01ZQWMyVFNHR1FBX0JPVWtiMWpkdnZzOTYycUVQVmc3VWIzalcxMGxrejltODY0anFPRnVfX0NqUkJwSzVIdDB2N3JhVGx2TEpOU25PSnd3VnZOTFZvUUJvNzFuSTdXTVdKRFNJVTJNMlMxTFFVNm1MelJmbGhoWE01NVpf?oc=5",
+   "summary": "Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade Stocktwits",
+   "published": 1797834992,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797835259,
+   "id": "b49baeabc6b7eff5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1092f0a3dc4e9e6": {
+   "title": "HashKey, HKUST See Faster TradFi-Crypto Convergence by 2027 as Global Rules Take Shape - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zbUlBd3FpWENsZFZNQU5pZTJ6OG9HN29QLXdUcGpwdi1Uc0JYQTFscTdtaENMQWFZeFAxeGlISjFmLWVyMUhvc1Buc3Jaa1hKSGUtNw?oc=5",
+   "summary": "HashKey, HKUST See Faster TradFi-Crypto Convergence by 2027 as Global Rules Take Shape bloomingbit",
+   "published": 1797834738,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797835259,
+   "id": "e1092f0a3dc4e9e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1a3bf86a0e293c4": {
+   "title": "Solana trades near today's high while volatility remains moderate and oscillators signal neutrality - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONE1WbnZLVkNwdHQtMUdxSnBDc3ZOOFNOdGhFVExrbzdVMDBBeTYtSzBrN3BwUmdyRFZZcFNCdVV3ZllEZGJvd2tHcWZPVkY4RmIwV0NhOVRzdWRwMllFemdyR3NISUNIVXUzY2s3MWg5NlFqZ0NoX3JZMGFHOVE2WDBHVDQ0UDVPNmxoTkdXbmVoallOWFRSQ3Z4UE5xOUp2X0E?oc=5",
+   "summary": "Solana trades near today's high while volatility remains moderate and oscillators signal neutrality Traders Union",
+   "published": 1797834268,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797835259,
+   "id": "d1a3bf86a0e293c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a3ac407576e33f7": {
+   "title": "Dogecoin Trades Below Daily EMAs as Hourly Resistance Holds at $0.04855 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByakFmUkhBTVBodFd5YnVKcXVvZFBxVHduVG9jcHRVdTllemJYWkw0N0pZZTU5NW16blZXY28zeThmRnd1X0NDV1pJSlVWV25FRU1Ha0ZhNTVKdw?oc=5",
+   "summary": "Dogecoin Trades Below Daily EMAs as Hourly Resistance Holds at $0.04855 www.tokenpost.com",
+   "published": 1797834066,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797835259,
+   "id": "3a3ac407576e33f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01bc743b30b74829": {
+   "title": "Dogecoin Bridge Hacked! 2 Septillion Fake DOGE Produced, 40 Million DOGE Withdrawn from Reserves! - Bitcoin Sistemi",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdU9GUVkxMVB1VUNnakZ1YS01TXN0ZWtQb0tlUDhyMVpTcjBfVnVoOXh1ZzhFMzAyOTJRQS02alhvM2pVVFVoaDNjc0xJRk1RTWlBSUVvX3dPSjZmNFl2TFQ2LVV6c1Y4Xzh1Y3dBRXJ5Uk16dC00SWlvQ1hwdy1RYnFhVDY2OHJ1WktKWXUxS1BBZ1FubEhqTkVENzE5YTd1a09kbFpVaHkzYmtfcnVLUEdhTEw3d0hwRUFWYjBjeFJtVEE?oc=5",
+   "summary": "Dogecoin Bridge Hacked! 2 Septillion Fake DOGE Produced, 40 Million DOGE Withdrawn from Reserves! Bitcoin Sistemi",
+   "published": 1797834847,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797835259,
+   "id": "01bc743b30b74829",
+   "score": -0.954,
+   "words": [
+    "hacked"
+   ],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4a8b0e3fc3b86e97": {
+   "title": "Cardano Tests $0.1314 Hourly Resistance as Daily Trend Stays Bearish - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vcmlPckFiV2JUZE9hN25reEw2V3paV1dCT1ctcHhIcHhaYmx5bnk2TlYyYS1aOUQ3Y3pjZ0ZJN2gycFRWVTdUZi15R0puUDEtbEpNaXVEWDI2dw?oc=5",
+   "summary": "Cardano Tests $0.1314 Hourly Resistance as Daily Trend Stays Bearish www.tokenpost.com",
+   "published": 1797834612,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797835259,
+   "id": "4a8b0e3fc3b86e97",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b79297b7f9c6680": {
+   "title": "Chainlink Trades Below the $7.89 Daily Pivot as Trend Stays Defensive - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMbDVlYV9qejJIRlJiZ1lnOUZHZGl3Qy1VcTRGU3loTlhoRmhiMEhCTjBOajNzcXBmaE1tUzFHREFrdWNTY2tYc191WENSa3JGNVZFZjFPN0hxQQ?oc=5",
+   "summary": "Chainlink Trades Below the $7.89 Daily Pivot as Trend Stays Defensive www.tokenpost.com",
+   "published": 1797834356,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797835259,
+   "id": "5b79297b7f9c6680",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9527e94da8c83af5": {
+   "title": "Binance CEO Richard Teng: Still Believes in the Four-Year Cycle, Binance Is No Longer Just a Crypto Exchange - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVdQSFVxTDRTNFdaNFRGcG8tMXQwR1Z4amlTQ3djVWtlek42eFVJV2hQV1I0aW9SSnV4dzNsVmZzSFdtdXRJdWZWSzNjV3lWZmxKOUZULTdhSkJQUDBoWXJwSWJfTTR2eVNyWWxkQXRYZW1ISUJJUVIwdU1QUlZTcWV2WDE5bFNaSjFTRHBxSF9CNDB2VWpZQWs5V3hBT2NXM0pDT2dCdE9zU2JYOG1OcFhGN3FiZmltOC1OX3lBUGRCUzNMZ3ZN?oc=5",
+   "summary": "Binance CEO Richard Teng: Still Believes in the Four-Year Cycle, Binance Is No Longer Just a Crypto Exchange 深潮TechFlow",
+   "published": 1797834977,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797835259,
+   "id": "9527e94da8c83af5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3395df1f8f34851d": {
+   "title": "Binance Calls Ukraine a Key Market, Cautious on Timing for Local License Application - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44NEFfaUpHYTdfLVhxck45THI0UUlfdTI0NDd3dnlSWW9ieGFYQXR1RzAtaWxxQmRVdkdxRkQ2bmxYMklqVlNtQndVT203a1REQ0Fadg?oc=5",
+   "summary": "Binance Calls Ukraine a Key Market, Cautious on Timing for Local License Application bloomingbit",
+   "published": 1797834663,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797835259,
+   "id": "3395df1f8f34851d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd453acdf36cf3c6": {
+   "title": "Robinhood wants to become a crypto bank: what it means - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oNnBUazNTRjlIN0RxY2JmaDRSSUpqdXlpZnZFYnVldFNSNHJzUGI5WVhBNUhkdmVtdUhHM1NmQkE5bDNfZmFWQ3pHQXdwdkVvdE9WZjlmSlh3OTQ1dV85NmFWV0lDZVlUVmlZS1NzVEt3SDViWkE?oc=5",
+   "summary": "Robinhood wants to become a crypto bank: what it means CryptoTicker.io",
+   "published": 1797834755,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797835259,
+   "id": "cd453acdf36cf3c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "47a8430a5b63cc97": {
+   "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFRhNEQtd2NZU3RmcVJzU1BHQXBTeHp3cHBfUDR1MHctMVVBcW1reVczRnJtb2VEX2lURkxZWElNXzlJUWo0TGlwdTB6VGE1SlQ1R1hHdWZwLUNGQUgwQ3pwZ1B0X1UxTE9xcEE2Sm9lcXkxVXJQbk9YNERYVXJaVW1adzZsSUxvZVFfeno1Q3dUUQ?oc=5",
+   "summary": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? Nasdaq",
+   "published": 1797820260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797835259,
+   "id": "47a8430a5b63cc97",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "98aab184be8f63ed": {
+   "title": "Nigeria’s Eurobond yields rise 30 basis points after Fed’s December rate hike - Nairametrics",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHRXTXd4SU1pUWhmSmhGejNYTFVlckNBRnBuYUtCVl95STA3SlgyMkVvMEZBbGRoRGVhOVhTTUxSaDFpYXktVzRmM2JtbWw5N213UnBmM2ZZemVIX1NLZzJEY0l6R1NMMXdPS1gteGkwMW40QXF0YnFuVVlvQ1hZNXdLOWZuRlQzU2VBM01TTjJ3Z2d1T1RBOHM3VXgtbkVRRmZ1ZWFYTFRlQWJDRkJub0hn?oc=5",
+   "summary": "Nigeria’s Eurobond yields rise 30 basis points after Fed’s December rate hike Nairametrics",
+   "published": 1797834834,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797835259,
+   "id": "98aab184be8f63ed",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
