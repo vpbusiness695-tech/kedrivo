@@ -16,15 +16,15 @@
    "risk_usd": 42.96,
    "notional": 3744.3,
    "entry_ts": 1797822098,
-   "checked": 1797835857,
+   "checked": 1797836502,
    "reason": "„Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? “; sentiment BTC −0,22 (80 zpráv za 24 h); trend: cena 45 619 $ pod 50h průměrem 46 495 $; RSI 14: 35",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -22.4,
-   "last_price": 45860.0,
+   "unrealized": -25.13,
+   "last_price": 45893.3,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 21.16,
    "notional": 1507.06,
    "entry_ts": 1797834686,
-   "checked": 1797835857,
+   "checked": 1797836502,
    "reason": "„Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant“; sentiment DOGE −0,29 (21 zpráv za 24 h); trend: cena 0,0485 $ pod 50h průměrem 0,0492 $; RSI 14: 47",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.18,
-   "last_price": 0.04857,
+   "unrealized": -2.49,
+   "last_price": 0.04858,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 10.58,
    "notional": 862.56,
    "entry_ts": 1797834686,
-   "checked": 1797835857,
+   "checked": 1797836502,
    "reason": "„Bitget UEX Daily | Ethereum spot ETF ends 11 consecutive weeks of net outflows, US Senate “; sentiment ETH −0,07 (28 zpráv za 24 h); trend: cena 1 519 $ pod 50h průměrem 1 537 $; RSI 14: 46",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.67,
-   "last_price": 1519.15,
+   "unrealized": -0.83,
+   "last_price": 1519.43,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -163,8 +163,8 @@
      "why": "BTC za 4 h -0.7 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.58
@@ -8212,14 +8212,14 @@
   ],
   [
    1797835857,
-   2090.28
+   2087.08
   ]
  ],
  "next_id": 105,
  "streak_reset": 1797735068,
  "pause_until": 1797821468,
  "equity_last": [
-  1797835259,
-  2082.62
+  1797836502,
+  2087.08
  ]
 }
