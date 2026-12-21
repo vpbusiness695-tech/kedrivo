@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 2732.31,
    "entry_ts": 1797822098,
-   "checked": 1797858667,
+   "checked": 1797859267,
    "reason": "„DogeCoin 14 Days price prediction Guide After ETF Freeze & Musk Tweet News - openPR.com“; sentiment DOGE −0,32 (25 zpráv za 24 h); trend: cena 0,0486 $ pod 50h průměrem 0,0492 $; RSI 14: 50",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": "326",
    "tp1_hit": true,
    "partial_pnl": 26.07,
-   "unrealized": 42.55,
-   "last_price": 0.04792,
+   "unrealized": 44.8,
+   "last_price": 0.04784,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -53,65 +53,6 @@
     "A4": {
      "ok": false,
      "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
-   "tp1_ts": 1797851160
-  },
-  {
-   "id": 319,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.768136,
-   "sl": 0.768136,
-   "sl_initial": 0.7757943702848878,
-   "tp1": 0.7566484445726683,
-   "tp2": 0.7528192594302244,
-   "tp": 0.7528192594302244,
-   "qty": 4417.263200340573,
-   "qty_open": 2208.6316001702867,
-   "risk_usd": 38.6,
-   "notional": 3393.06,
-   "entry_ts": 1797822098,
-   "checked": 1797858667,
-   "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP +0,03 (16 zpráv za 24 h); trend: cena 0,7684 $ pod 50h průměrem 0,7802 $; RSI 14: 38",
-   "quality": 75,
-   "trend_ok": true,
-   "suggestion_id": "327",
-   "tp1_hit": true,
-   "partial_pnl": 25.37,
-   "unrealized": 47.86,
-   "last_price": 0.7564,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
-   "fees": 2.532108,
-   "slippage": 1.012844,
-   "funding": -0.115655,
-   "funding_ts": 1797840000,
-   "trailing": false,
-   "atr": 0.005105580189925211,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.1 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
    "base_risk_usd": 38.6,
@@ -20533,6 +20474,71 @@
    "gross_pnl": 59.8,
    "pnl": 55.55,
    "r": 1.44
+  },
+  {
+   "id": 319,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.768136,
+   "sl": 0.768136,
+   "sl_initial": 0.7757943702848878,
+   "tp1": 0.7566484445726683,
+   "tp2": 0.7528192594302244,
+   "tp": 0.7528192594302244,
+   "qty": 4417.263200340573,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3393.06,
+   "entry_ts": 1797822098,
+   "checked": 1797858667,
+   "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP +0,03 (16 zpráv za 24 h); trend: cena 0,7684 $ pod 50h průměrem 0,7802 $; RSI 14: 38",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "327",
+   "tp1_hit": true,
+   "partial_pnl": 25.37,
+   "unrealized": 0.0,
+   "last_price": 0.7564,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
+   "fees": 3.363458,
+   "slippage": 1.345384,
+   "funding": -0.115655,
+   "funding_ts": 1797840000,
+   "trailing": false,
+   "atr": 0.005105580189925211,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1797851160,
+   "exit": 0.7528192594302244,
+   "exit_ts": 1797859260,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 59.2,
+   "pnl": 54.61,
+   "r": 1.41
   }
  ],
  "equity": [
@@ -22383,6 +22389,10 @@
   [
    1797855070,
    723.88
+  ],
+  [
+   1797859267,
+   732.88
   ]
  ],
  "next_id": 323,
