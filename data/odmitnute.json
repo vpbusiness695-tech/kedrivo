@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 2732.31,
    "entry_ts": 1797822098,
-   "checked": 1797868286,
+   "checked": 1797868893,
    "reason": "„DogeCoin 14 Days price prediction Guide After ETF Freeze & Musk Tweet News - openPR.com“; sentiment DOGE −0,32 (25 zpráv za 24 h); trend: cena 0,0486 $ pod 50h průměrem 0,0492 $; RSI 14: 50",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": "326",
    "tp1_hit": true,
    "partial_pnl": 26.07,
-   "unrealized": 45.92,
-   "last_price": 0.0478,
+   "unrealized": 47.65,
+   "last_price": 0.04774,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens - bloomingbit",
    "fees": 2.036197,
    "slippage": 0.814479,
-   "funding": -0.266636,
-   "funding_ts": 1797840000,
+   "funding": -0.31193,
+   "funding_ts": 1797868800,
    "trailing": false,
    "atr": 0.0004120935578830424,
    "shadow_rules": {
@@ -22400,14 +22400,14 @@
   ],
   [
    1797867683,
-   734.0
+   735.73
   ]
  ],
  "next_id": 323,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797868286,
-  734.0
+  1797868893,
+  735.73
  ]
 }
