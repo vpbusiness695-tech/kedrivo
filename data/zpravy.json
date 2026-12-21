@@ -1,28 +1,5 @@
 {
  "articles": {
-  "17ba78e32fa8de89": {
-   "title": "Bitcoin loses half its value in 2026: $400 billion in paper losses; what's driving the selloff? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkprMHp0Zzh2VUVRUDd5UmE3MUJjSU11TXp0UXdRM2FBWnBEcUZEU0xjb1o1VGZILVBOOUpvcXRhbzlRdVgwd1d6S1lqZWFGeE8xYWVTTjQ2VXpycUtGVkc3dmtDdkNQeHY1bnlkZkplTU1fOW5DV3ktN2ZkWjJPRGx1dEhaeDBtczUtS2E5R29iS2t6WnJRR0hRQl9FUVN4WFFVREZvaVdId3FHM0t3NTJrNmRiSmlPN3lSNmp6ZURBUkpQVkp5YjVoT0QxMkdYRWZzRHN0VdIB3AFBVV95cUxNMXAxb3VvVXBQRUtqUm1BSnRuc19ySjJUc0k4YlFJckRwZ2FGcGRVMml6UzhyaXNoVlZwdFVkWGlHeHNtZlBkejN0MEV4d2piUUJLd1JudDlOTFdVQVVLbnJpUDFzdFdxaDlsUi1FYVdGamFwajVISVBqZGhhRXlKdVBNY3FscUJzTGdUbzB1eDB2WGI4UW9IR1FseHVWZW5pbDVScEcwQjZJVEFVX3huR05IWW9rUHVMdDQ4azh2ZkQ3akxXb2FJYW5iM25kbGt5cmJqYWE4ZFBrak1N?oc=5",
-   "summary": "Bitcoin loses half its value in 2026: $400 billion in paper losses; what's driving the selloff? Livemint",
-   "published": 1797690153,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797690683,
-   "id": "17ba78e32fa8de89",
-   "score": -0.978,
-   "words": [
-    "loses",
-    "losses",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8e9af0781e4054cf": {
    "title": "Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXdNWkJVRFdZaVBDbk5GTHBJS1pNZ2MybG9EemdiNkpkSjV6andYeElnaFNmaGpwUmVNNzJtYUxrLXFRY1hSMzJtVHZmY2RkOVAtWHlqOU9Dd1p6WXR0YmszNV9USGloYkFqZV9ZYWJQaDlpM0Y4c3ZCMXVscXdva1lLcnJkT3VCUzhETmE4RnRvaGpKSk1ta1JfTml0TjlBN1dhbDJ2RkVISXZ0OGp5TkxVeXhjbmJET1NsMEFR?oc=5",
@@ -43,23 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3571624df0049378": {
-   "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVlBa0dnUlZVQ1VVVExWTXMwS3JFSnFmWnBNcFUwa19ZNW9LaWU0UFJReVRLeEdidVBSYmFfc0drMk4wYUZGeGJ4Y0VCX2hSSnFMRV8zYkROT2xQTTQ0NFdKQk1ST3UtbHVLbEh4OGJZcEFMQ2xhWHVISmVZLXNvZmhxazlrTFA1RUZYandsTUstSi05em55TVNUUUl5ZU5DWmtrUGoxNEM5TFd0c1R1NjJhREhua0NCT1hTWTVBQVp6QQ?oc=5",
-   "summary": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next. The Motley Fool",
-   "published": 1797690602,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797691268,
-   "id": "3571624df0049378",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "fea4d31df6768811": {
    "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
@@ -1266,25 +1226,6 @@
    "big": false,
    "cluster_size": 50
   },
-  "ecde8e983711e272": {
-   "title": "1 COOL to SOL - Cool Project to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tYUNGcjh3R2wzWFJLVW03RDNabG42STNZXy1LMWNRWHdNS1R3WnVyaHZIM3pxTWZUUWxicktWUExUMXhZbzJhS1BWQ0JLQnd4eHFSWmVYRlpxYVFnbFZTbUsyczdzdw?oc=5",
-   "summary": "1 COOL to SOL - Cool Project to Solana Live Exchange Rate Bleap",
-   "published": 1797690402,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797697048,
-   "id": "ecde8e983711e272",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "bc725afbe2bab730": {
    "title": "Chainlink News: Team Wallet Sends $30.96M in LINK to Coinbase - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0FfVWtKaDhNbXE1U1VDbUtVbUxEVjVNWHE1ZW9zTkVZU2JZSURZVGEzUFhJVnZyYzc2RkphMEVtWmFHa2U4cHVOblB1S1RIa0RybmVwVUJDSjBhRHNtbXBrNE5FaURmSlo0ck1INkV1R0t0RWtUVF8wMGtlWVJJeTRUbWJONGNyTFBFeg?oc=5",
@@ -2146,25 +2087,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3ef684927f5b9c85": {
-   "title": "1 GAIN to ETH - GriffinAI to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xSW9iXzY4REpUcDdUU0N3M0Y1dlUtWWFuRTVDTGJ6cUk4Y2VnZkpnQ0hPOTdpMjdkdldLN012dXFaNFlGdmxZU0RlMWVpZmktYU1lZS1SYjA4aXM?oc=5",
-   "summary": "1 GAIN to ETH - GriffinAI to Ethereum Live Exchange Rate Bleap",
-   "published": 1797690388,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797702667,
-   "id": "3ef684927f5b9c85",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "74c76e6200276352": {
    "title": "ETH price range on Dec 19, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -3108,23 +3030,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b7e17fb106934c2f": {
-   "title": "The latest scenario for gold prices during Christmas week. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjdDVk5Pc0xzWmp4OEFUZ3QzSXo0MUFxRUh3MzlodUpfWENQZFpzRlB0S1J4Tmp3VXFpck5sMTFoTmRwWDRSWmpjMEg4YS1YbWJKTHBuUjZRbFBfaVVvc0JpSTB3MXJyNFI2blRyWHJ3b0hYcF82VGFiQ2Z4aDc2akRiWQ?oc=5",
-   "summary": "The latest scenario for gold prices during Christmas week. Vietnam.vn",
-   "published": 1797690685,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797706895,
-   "id": "b7e17fb106934c2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d20e4c04b817d34": {
    "title": "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZ2NvWnRhOTVrbGEtQnVuLVNNcTNveHpKNTBnYVJJSlg2RXFlVDNNeXh6WW5vMldSYU81TXM3Ykw1eExSazExWVlnbGdPRlI2NWlERUIwLUdFa09pY3R4cW94bExOWTQ5WjctOEk5LVozM2VpVU5B?oc=5",
@@ -3727,26 +3632,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "de6dca89a4b7286e": {
-   "title": "Sell AVAX (Avalanche): Cash Out to a Bank or Card - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zZE9lVVpMaTRTRFZyTGNJQWZLbFF6R2YtTkVvZjNKSXltV2pqdGRnenpzSkVfYUtQWlo1LXFlSmlYN0tHT0lZOEJR?oc=5",
-   "summary": "Sell AVAX (Avalanche): Cash Out to a Bank or Card Bitcoin.com",
-   "published": 1797690600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797709276,
-   "id": "de6dca89a4b7286e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a30b934b71b6bac8": {
    "title": "No Meme Coins Launched in 2026 Reached $1 Billion: Which Token Leads? - Koin Bülteni",
@@ -7316,27 +7201,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "25639d0d8c7dd4b8": {
-   "title": "StonkFun Just Became Solana's Hottest Launchpad: STONK Surges 250% to Prove It - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQmdqb2ZVRkZ6bXhaZTdyTlg1WGdaRFJ2Q2NYOFN2c0d0ejU4RVg5NGlGd2cwOGxjdHo1WU9DRGo3T3RZcmRSY3prcUN3VWhxamVUYjc1Y3FoMnNqd2J5dFdiTXdCUmhYN05pN3htYTNsY0hmT0FEZ09wc0tFai13cFI3aDdfWk9kUDJSQUZqQ3pheHlmX3VCSUcyWVV3X1k2c1I1SlRXbk9fcVFyQ1dBNGJTSXVSR0puXzlIdUVWUGJqbWFzS01fV0ZBZ1U2Q3ZCSnc?oc=5",
-   "summary": "StonkFun Just Became Solana's Hottest Launchpad: STONK Surges 250% to Prove It WEEX",
-   "published": 1797690446,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797728354,
-   "id": "25639d0d8c7dd4b8",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "956af009b1e53680": {
    "title": "1 BNB to SANTA - Binance Coin to Santa Rally Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkbDY2LWJhanRhUFo3cDVOVi1WZ2ZtNjVZcS1TZUdPUmFOQzh6amFacWFGYkttZ2cxeWtCTHI5NGJOTE16WkZiVEwtYkN2VmhTVjJWc19fcVA4Z3RXMzBFSTRSYXRCRmNnN2lEdg?oc=5",
@@ -8829,25 +8693,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "be1118d6973f6c23": {
-   "title": "How to Sell Basic Attention Token (BAT) - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zY2lFMlJSd3RzZ01pTzduMFllWTJaaWJjcmlNMlBRVjE0MU1Rako4eW1MOXFYU0pkR3ltbmxFR0Q5SUpHeVdTSg?oc=5",
-   "summary": "How to Sell Basic Attention Token (BAT) Bitcoin.com",
-   "published": 1797690600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797734468,
-   "id": "be1118d6973f6c23",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "135f9a14ac42ae1c": {
    "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? - The Motley Fool",
@@ -10721,23 +10566,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8ae8e439f94b166": {
-   "title": "Dropee Question of the Day 20 December 2026: Explained - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Udm53aWN2Sy1QRHFCMlBrT2E1SGUyTk1uVDdBNlhCb292QmR1WEt6dW1VeERpVUFZRGF4RzkyM1l5dVlpaXJlVEhjWFpVdFNVdTFwUVlCMWlEcTd2b2cyLVE2QkszaVBqNUxtbG9Yb25nOE9jMHpVVE1BU3BwZw?oc=5",
-   "summary": "Dropee Question of the Day 20 December 2026: Explained CoinGabbar",
-   "published": 1797690660,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797745171,
-   "id": "c8ae8e439f94b166",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -22157,7 +21985,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c1a267a12115a74e": {
    "title": "Better AI Stock for 2027: Nvidia vs. Anthropic - The Globe and Mail",
@@ -33582,7 +33410,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6425470d2729f45f": {
    "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 - The Globe and Mail",
@@ -54311,7 +54139,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c944bf511ecebf7f": {
    "title": "1 ETH to MUSK1000 - Ethereum to Elon Musk 1000 Live Exchange Rate - Bleap",
@@ -56247,7 +56075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "fafa5d597bd417c0": {
    "title": "Project Harmonia Publishes First Independent Risk Assessments of 12 Tokenised Funds on Solana - Business Wire",
@@ -56419,6 +56247,214 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "96307cd383c24b43": {
+   "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
+   "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form 8-K filed Monday, tripling the 500 BTC it bought in each of the prior two weeks while spending $328.3 million to buy back shares of its STRC preferred stock. The",
+   "published": 1797863394,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797863486,
+   "id": "96307cd383c24b43",
+   "score": 0.751,
+   "words": [
+    "buys",
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f00cf414ae27420": {
+   "title": "Up to 13% APY staking GRAM, the native token of the TON network",
+   "link": "https://blog.kraken.com/product/staking/ton-gram-13-apy",
+   "summary": "If your GRAM isn’t earning, it’s not working. GRAM staking is now live, with up to 13% APY.",
+   "published": 1797811200,
+   "source": "Kraken blog",
+   "kind": "burza",
+   "first_seen": 1797863486,
+   "id": "0f00cf414ae27420",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ee17f1f0ce5ad3e": {
+   "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50cDJnWE5Kd09RRHJQOTlQbFRjMHZCZTJrcTNyRlp0cjhFWnI0MGN5Z3pVSU42UFFiajhsa3QybDJZMTZ1dUhtUGJDV01BVkRCeVJZM25iZ0I5bnExajNROWtRODFUb3dzZy1GcjJsRnAwaHdlVXc?oc=5",
+   "summary": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree BeInCrypto",
+   "published": 1797823471,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797863486,
+   "id": "1ee17f1f0ce5ad3e",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5027b5807d4c483e": {
+   "title": "1 RENEE to ETH - SAVE RENEE to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FODJFSUVJSnZDSE9CeFV4ODR2cEsxVEdnaGdKODUyYlU0VTF5UGtwT3hQZUstSEhxZm8yTUVFVFFyZXlvNTdYeHhxaTlxMkVvQmk5UURiSWZldFQw?oc=5",
+   "summary": "1 RENEE to ETH - SAVE RENEE to Ethereum Live Exchange Rate Bleap",
+   "published": 1797859654,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797863486,
+   "id": "5027b5807d4c483e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5beb41b342809b13": {
+   "title": "Bitmine hits 5% ETH supply milestone - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pTWFhWFRsRk1Kd2I5SlcteTROT0s5QTJGMS1wR3JHTF9BRDZPQTJxVTYzTG00NjBjNmxibk5qZktIN3NXaWxwWkFzRmtFNGZwenpUcDNuYWd2UQ?oc=5",
+   "summary": "Bitmine hits 5% ETH supply milestone Cryptonews.net",
+   "published": 1797863181,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797863486,
+   "id": "5beb41b342809b13",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35c6b4796a7fd7bb": {
+   "title": "1 404 to ETH - DEAD INTERNET to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54TkZ4THVJbE5FNTZGYUY1VHNWdFc3N2dSaldEbzIzdnlrX1hqXzhFQjNqNi1VNDdKX1Qwb0kwS3RSQU51YkF5ejVSSDMzU0h5T1d3RHhIZjNkY19DdnZnRzNlRklkbVU?oc=5",
+   "summary": "1 404 to ETH - DEAD INTERNET to Ethereum Live Exchange Rate Bleap",
+   "published": 1797859653,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797863486,
+   "id": "35c6b4796a7fd7bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "59c379cf05d58344": {
+   "title": "Blip Price, BLIP Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2Q2VGT3kwNFdqRkZsNDBtQXlRblFvOE9SbzR2TkRXWUtCOXgyUE5EU2IwQ1k1MHFKdjhKWHVWUUtDUFdBM0k4RVV5STZ0REE0OEhJVUxNQWgyeHpZYnFhUQ?oc=5",
+   "summary": "Blip Price, BLIP Price, Live Charts, and Marketcap Coinbase",
+   "published": 1797859154,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797863486,
+   "id": "59c379cf05d58344",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3146ca00402dc3f6": {
+   "title": "1 FAIL to SOL - FAILCoin to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51WnZENnAwVklxR0lDRklXR2dYTUF6QnBKZUxieTlGc2lXME9JTUQwNTFvV0dFMzlISWpMMWZ3c2pKNzM1NDFLS0JHcVZXU1oxREdxV2Z6aGlUMGNhWjNCY1QyeVVIdFk?oc=5",
+   "summary": "1 FAIL to SOL - FAILCoin to Solana Live Exchange Rate Bleap",
+   "published": 1797859651,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797863486,
+   "id": "3146ca00402dc3f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b47a0e4be101db9f": {
+   "title": "Gold News: Gold Slips Despite Softer Dollar as Fed Rate Hike Bets Hold Firm - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGFQVkJIZHZTV09vVWNfa2JDV0RxTGk1YlRXV3k5cDF4aUV6d0hmVFJ1OGJWNmd4NXA4X1R3Zm84WnlBeEt0c2U3MkVnaWRpODA2bU9XR1dOOGdkdDh4b2F5bWJnamtMZjIyRG9JTGFoVFdEU1dXeUc4NFU5LXpDY2tnOExSMTZ5ODJDUE4xblMxQ055VE5ORjVnVUp1OTkxNktjV0xHeXVGNlhseUc0MXZ3Wl9NM3lCdmpkMU41Z3ZvN1k?oc=5",
+   "summary": "Gold News: Gold Slips Despite Softer Dollar as Fed Rate Hike Bets Hold Firm FXEmpire",
+   "published": 1797862819,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797863486,
+   "id": "b47a0e4be101db9f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "86f9bfd225447d6f": {
+   "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3gxeHVNMXFXQVUwYkFMbGUzWTNPOGVqTVJ6NURidENNNXBfczdzeWstY05LbEhIWHRidXRmY1RtakFTWl9DRlBsLWdQLWlmQlNKRDBoMm1uc1llamh3bDJnSHc0LUJWRVJ6dzVLQS1DVmd0WHVNbkdGLU9uR2ctRGNseWVqRkxVQUd5YzdYMnZmc1ZPbHlhWDg2cXhjbFVZMXliZC05TmdQVGlYMmpKZEppMTdoZw?oc=5",
+   "summary": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell 24/7 Wall St.",
+   "published": 1797862800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797863486,
+   "id": "86f9bfd225447d6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "306310ecf6f73d06": {
+   "title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWVjR0RXYTBkT2JrY3lEeU0xM0FHVXRIY3RiUE9TTmtqai1RdzdIVVhtaUVLOEk4d1hyU3hmY3ZhWTA3UERsWVZLZW5EVldaY1l1YVRCNEp2X2lSWkEtT1FjamVycUJ4OVJULVNqUVppZmQwNktrSDFaMUl1UnlTM2FoWGpCanJQaWhUcERWcXE1dW9VSTFveE9lc2t0UFpWSk51aGZKTnoxSXBLMmQwQzhoSWdhQkNUMGUxaQ?oc=5",
+   "summary": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell 24/7 Wall St.",
+   "published": 1797862800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797863486,
+   "id": "306310ecf6f73d06",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

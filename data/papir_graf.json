@@ -16,15 +16,15 @@
    "risk_usd": 9.79,
    "notional": 968.02,
    "entry_ts": 1797821460,
-   "checked": 1797862866,
+   "checked": 1797863486,
    "reason": "„Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com“; sentiment BNB −0,08 (4 zpráv za 24 h); trend: cena 445,16 $ pod 50h průměrem 450,39 $; RSI 14: 36",
    "quality": 96,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.32,
-   "unrealized": 10.97,
-   "last_price": 440.0,
+   "unrealized": 12.78,
+   "last_price": 438.34,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -53,59 +53,6 @@
    },
    "base_risk_usd": 9.79,
    "tp1_ts": 1797857470
-  },
-  {
-   "id": 89,
-   "coin": "XRP",
-   "direction": "short",
-   "entry": 0.764399,
-   "sl": 0.764399,
-   "sl_initial": 0.771929855666147,
-   "tp1": 0.7531027165007796,
-   "tp2": 0.7493372886677061,
-   "tp": 0.7493372886677061,
-   "qty": 1145.8136709092691,
-   "qty_open": 572.9068354546346,
-   "risk_usd": 9.86,
-   "notional": 875.86,
-   "entry_ts": 1797841876,
-   "checked": 1797862866,
-   "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP +0,04 (13 zpráv za 24 h); trend: cena 0,7644 $ pod 50h průměrem 0,7792 $; RSI 14: 34",
-   "quality": 90,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.47,
-   "unrealized": 11.68,
-   "last_price": 0.7537,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
-   "fees": 0.653658,
-   "slippage": 0.261464,
-   "funding": 0.0,
-   "funding_ts": 1797841876,
-   "trailing": false,
-   "atr": 0.005020570444097974,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.2 ATR"
-    }
-   },
-   "base_risk_usd": 9.86,
-   "tp1_ts": 1797859260
   }
  ],
  "closed": [
@@ -5167,6 +5114,65 @@
    "gross_pnl": 30.18,
    "pnl": 28.27,
    "r": 1.46
+  },
+  {
+   "id": 89,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.764399,
+   "sl": 0.764399,
+   "sl_initial": 0.771929855666147,
+   "tp1": 0.7531027165007796,
+   "tp2": 0.7493372886677061,
+   "tp": 0.7493372886677061,
+   "qty": 1145.8136709092691,
+   "qty_open": 0.0,
+   "risk_usd": 9.86,
+   "notional": 875.86,
+   "entry_ts": 1797841876,
+   "checked": 1797862866,
+   "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP +0,04 (13 zpráv za 24 h); trend: cena 0,7644 $ pod 50h průměrem 0,7792 $; RSI 14: 34",
+   "quality": 90,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.47,
+   "unrealized": 0.0,
+   "last_price": 0.7537,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
+   "fees": 0.868308,
+   "slippage": 0.347324,
+   "funding": 0.0,
+   "funding_ts": 1797841876,
+   "trailing": false,
+   "atr": 0.005020570444097974,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.2 ATR"
+    }
+   },
+   "base_risk_usd": 9.86,
+   "tp1_ts": 1797859260,
+   "exit": 0.7493372886677061,
+   "exit_ts": 1797863460,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 15.1,
+   "pnl": 13.88,
+   "r": 1.41
   }
  ],
  "equity": [
@@ -7005,6 +7011,10 @@
   [
    1797859267,
    2023.16
+  ],
+  [
+   1797863486,
+   2027.17
   ]
  ],
  "next_id": 90,
