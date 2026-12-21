@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 2732.31,
    "entry_ts": 1797822098,
-   "checked": 1797876095,
+   "checked": 1797876668,
    "reason": "„DogeCoin 14 Days price prediction Guide After ETF Freeze & Musk Tweet News - openPR.com“; sentiment DOGE −0,32 (25 zpráv za 24 h); trend: cena 0,0486 $ pod 50h průměrem 0,0492 $; RSI 14: 50",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": "326",
    "tp1_hit": true,
    "partial_pnl": 26.07,
-   "unrealized": 46.53,
-   "last_price": 0.04778,
+   "unrealized": 46.25,
+   "last_price": 0.04779,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -22408,14 +22408,14 @@
   ],
   [
    1797875466,
-   734.61
+   734.33
   ]
  ],
  "next_id": 323,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797876095,
-  734.61
+  1797876668,
+  734.33
  ]
 }
