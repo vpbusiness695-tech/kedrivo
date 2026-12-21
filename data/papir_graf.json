@@ -1,111 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 83,
-   "coin": "BNB",
-   "direction": "short",
-   "entry": 447.44,
-   "sl": 450.98212549435704,
-   "sl_initial": 450.98212549435704,
-   "tp1": 442.1268117584645,
-   "tp2": 440.355749011286,
-   "tp": 440.355749011286,
-   "qty": 9.543083137159323,
-   "qty_open": 9.543083137159323,
-   "risk_usd": 39.8,
-   "notional": 4269.96,
-   "entry_ts": 1797806471,
-   "checked": 1797810069,
-   "reason": "„Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com“; sentiment BNB −0,03 (6 zpráv za 24 h); trend: cena 447,44 $ pod 50h průměrem 451,30 $; RSI 14: 37",
-   "quality": 91,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -30.66,
-   "last_price": 450.34,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com",
-   "fees": 2.134979,
-   "slippage": 0.853991,
-   "funding": 0.0,
-   "funding_ts": 1797806471,
-   "trailing": false,
-   "atr": 2.3614169962380105,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.4 ATR"
-    }
-   },
-   "base_risk_usd": 39.8
-  },
-  {
-   "id": 84,
-   "coin": "SOL",
-   "direction": "short",
-   "entry": 58.77,
-   "sl": 59.46457696144925,
-   "sl_initial": 59.46457696144925,
-   "tp1": 57.72813455782614,
-   "tp2": 57.380846077101516,
-   "tp": 57.380846077101516,
-   "qty": 25.602915280768975,
-   "qty_open": 25.602915280768975,
-   "risk_usd": 19.9,
-   "notional": 1504.68,
-   "entry_ts": 1797806471,
-   "checked": 1797810069,
-   "reason": "„How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/“; sentiment SOL +0,00 (12 zpráv za 24 h); trend: cena 58,77 $ pod 50h průměrem 59,87 $; RSI 14: 32",
-   "quality": 87,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -15.39,
-   "last_price": 59.33,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
-   "fees": 0.752342,
-   "slippage": 0.300937,
-   "funding": 0.0,
-   "funding_ts": 1797806471,
-   "trailing": false,
-   "atr": 0.4630513076328279,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.4 ATR"
-    }
-   },
-   "base_risk_usd": 19.9
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -4872,6 +4767,122 @@
    "gross_pnl": 61.72,
    "pnl": 57.72,
    "r": 1.47
+  },
+  {
+   "id": 83,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 447.44,
+   "sl": 450.98212549435704,
+   "sl_initial": 450.98212549435704,
+   "tp1": 442.1268117584645,
+   "tp2": 440.355749011286,
+   "tp": 440.355749011286,
+   "qty": 9.543083137159323,
+   "qty_open": 0.0,
+   "risk_usd": 39.8,
+   "notional": 4269.96,
+   "entry_ts": 1797806471,
+   "checked": 1797810069,
+   "reason": "„Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com“; sentiment BNB −0,03 (6 zpráv za 24 h); trend: cena 447,44 $ pod 50h průměrem 451,30 $; RSI 14: 37",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 450.34,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com",
+   "fees": 4.286859,
+   "slippage": 1.714743,
+   "funding": 0.0,
+   "funding_ts": 1797806471,
+   "trailing": false,
+   "atr": 2.3614169962380105,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.4 ATR"
+    }
+   },
+   "base_risk_usd": 39.8,
+   "exit": 450.98212549435704,
+   "exit_ts": 1797810600,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.8,
+   "pnl": -39.8,
+   "r": -1.0
+  },
+  {
+   "id": 84,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 58.77,
+   "sl": 59.46457696144925,
+   "sl_initial": 59.46457696144925,
+   "tp1": 57.72813455782614,
+   "tp2": 57.380846077101516,
+   "tp": 57.380846077101516,
+   "qty": 25.602915280768975,
+   "qty_open": 0.0,
+   "risk_usd": 19.9,
+   "notional": 1504.68,
+   "entry_ts": 1797806471,
+   "checked": 1797810069,
+   "reason": "„How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/“; sentiment SOL +0,00 (12 zpráv za 24 h); trend: cena 58,77 $ pod 50h průměrem 59,87 $; RSI 14: 32",
+   "quality": 87,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 59.33,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
+   "fees": 1.513575,
+   "slippage": 0.60543,
+   "funding": 0.0,
+   "funding_ts": 1797806471,
+   "trailing": false,
+   "atr": 0.4630513076328279,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.4 ATR"
+    }
+   },
+   "base_risk_usd": 19.9,
+   "exit": 59.46457696144925,
+   "exit_ts": 1797810720,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.78,
+   "pnl": -19.9,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -6657,14 +6668,14 @@
   ],
   [
    1797808866,
-   1944.17
+   1930.52
   ]
  ],
  "next_id": 85,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797810069,
-  1944.17
+  1797811306,
+  1930.52
  ]
 }
