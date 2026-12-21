@@ -16,15 +16,15 @@
    "risk_usd": 9.79,
    "notional": 968.02,
    "entry_ts": 1797821460,
-   "checked": 1797862263,
+   "checked": 1797862866,
    "reason": "„Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com“; sentiment BNB −0,08 (4 zpráv za 24 h); trend: cena 445,16 $ pod 50h průměrem 450,39 $; RSI 14: 36",
    "quality": 96,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.32,
-   "unrealized": 12.86,
-   "last_price": 438.26,
+   "unrealized": 10.97,
+   "last_price": 440.0,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 9.86,
    "notional": 875.86,
    "entry_ts": 1797841876,
-   "checked": 1797862263,
+   "checked": 1797862866,
    "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP +0,04 (13 zpráv za 24 h); trend: cena 0,7644 $ pod 50h průměrem 0,7792 $; RSI 14: 34",
    "quality": 90,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 6.47,
-   "unrealized": 12.66,
-   "last_price": 0.752,
+   "unrealized": 11.68,
+   "last_price": 0.7537,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7004,14 +7004,14 @@
   ],
   [
    1797859267,
-   2026.03
+   2023.16
   ]
  ],
  "next_id": 90,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797862263,
-  2026.03
+  1797862866,
+  2023.16
  ]
 }
