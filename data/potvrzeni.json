@@ -139,6 +139,14 @@
    "until": 1797841886,
    "status": null,
    "trades": []
+  },
+  "SOL-short": {
+   "coin": "SOL",
+   "direction": "short",
+   "since": 1797840670,
+   "until": 1797847870,
+   "status": null,
+   "trades": []
   }
  }
 }
