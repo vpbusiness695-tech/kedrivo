@@ -5,16 +5,20 @@
    "direction": "short",
    "since": 1797838281,
    "until": 1797845481,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797843600,
+   "confirm_price": 1490.24
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
    "since": 1797834060,
    "until": 1797841260,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
@@ -61,16 +65,20 @@
    "direction": "short",
    "since": 1797832888,
    "until": 1797840088,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
    "since": 1797835857,
    "until": 1797843057,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
@@ -137,16 +145,20 @@
    "direction": "short",
    "since": 1797834686,
    "until": 1797841886,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
    "direction": "short",
    "since": 1797840670,
    "until": 1797847870,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797843600,
+   "confirm_price": 57.89
   }
  }
 }
