@@ -1,42 +1,5 @@
 {
  "articles": {
-  "fb1661ce41ff29a0": {
-   "title": "How Much Ethereum or Solana Would You Need to Have $50,000 at Their Highs? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSk5nVHlJazJfSWx1amxYeXFVelNPSmJuYnp5RFRia2tfaXdIQXYxaURRRUtROVFmd01xOEVKdUhRRU5FS3N5YTJ5NExRSE95Wm5ZRVktTmVnWnZ0N2hkQkFCekREVl9xOE1VM0E5S0lzMWpFWUdqbFhCUUpMQzZreTlUVFlGMGkwb1A1SmFydjZBRWNUcUg4QVhJVVIxRnUtNXJ5SXFPb1BBc1lDZWdvbFhtQUtMdTRsblhLbkNCaXR6aXJERS0yZWJR?oc=5",
-   "summary": "How Much Ethereum or Solana Would You Need to Have $50,000 at Their Highs? 24/7 Wall St.",
-   "published": 1797652140,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797652271,
-   "id": "fb1661ce41ff29a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6c37e09e0ddc5bf": {
-   "title": "Ross finance expert on Fed move to raise interest rates for 2nd time in 3 months in bid to curb inflation - University of Michigan's Ross School of Business",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOalowSTlrTGlKeDNpSEVJc1pPa1dWNVlyT0JwMFZTaW5yWkNBdTVYYmNoT1VUY09OSXBWeHpUV2p6c0pfblRTTU5rOHNzOHhlc2ZMM3ZSQnA2UEpkb0RIQ2NvWkJuSFNXSDFSa3M1S0xYeFRHd0dnOXN3V1kxYjZON3NTNkdEeDhXSGJfSFJwSmxhVWhFSERVcDAtOXBNa09JYlNXN3p2enJuT3ZGY0tIT0NnZ3hVc0NTSVdmZF9XSQ?oc=5",
-   "summary": "Ross finance expert on Fed move to raise interest rates for 2nd time in 3 months in bid to curb inflation University of Michigan's Ross School of Business",
-   "published": 1797651941,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797652271,
-   "id": "b6c37e09e0ddc5bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0a963c449e3d6b2e": {
    "title": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeWszdWM5QVM3TE85NFhxY3BLOWF0Z2VCb201eHduYjNqWjdRNkFnUDBISWZVeEZ6NlQyc2ZCYWt3Rl9mODQ5Ymdqc0tpbWtQTWxvVm1KMWcza2NkdHphaVdESFRvSENaamxlQS16a3JUX1EtaVZKT1VQUHJkNU9xTzBlQjU4MGVWWVhfOXdwcXlLYk1tY1ZFblRtakh0ekZTczZMekluQmxxWWg3ZlpLdTdMN1Zudld5SkI2d1owdTdTZEFYSEI1RFFPMnFSNFYyUVd0aEUtVHFMeTk3Z3JEV0M2cDVPV1pDWGRpdXBnREFsY1NHYjR0WQ?oc=5",
@@ -91,29 +54,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "1377b6edfce19d27": {
-   "title": "Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xME9OemllUnAyYjNYRHNEaW1nTTRRRHNfMlNfVzNUXzNBQ3drSzQzcHcyODU4RXczUW9ZNnVfRUUxS3Z4Rk5MWVRmZkxOcGV0Zy1ncw?oc=5",
-   "summary": "Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge bloomingbit",
-   "published": 1797651966,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797653466,
-   "id": "1377b6edfce19d27",
-   "score": 0.716,
-   "words": [
-    "jumps",
-    "liquidations",
-    "surge"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -1537,27 +1477,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "44ff3c22e97579b4": {
-   "title": "AguilaTrades Liquidated Eight Times in 24 Hours, With 591 Bitcoin Worth $26.46 Million - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZWNJNHJSS1lQc2ZUWWhzelNZdVhjVmI5S2xYLU5teG9jejN4YWtNdnJnT2puTTFqaXhyVjFacTVNYUFkU2lJZ1hJMElRYXIwaUR0QUZzOEczWFhfQkwyUjhHUHdxYVZfT1JocFJpYzJxNmFSX0YwNDR1cngzeDdtOUJNYXY0YmVlNUpHd0xXVU9ldXAyQklXNHFuZTVoZWNlMEt3dGstRlgxMndaS0xZWktiSFE3SnBqcUsxWS1aOFR0ZTJiZFBqcnRSajUyWDFEbDU4XzhsaXJDRG04aHdzdA?oc=5",
-   "summary": "AguilaTrades Liquidated Eight Times in 24 Hours, With 591 Bitcoin Worth $26.46 Million TradingView",
-   "published": 1797651900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797663696,
-   "id": "44ff3c22e97579b4",
-   "score": -0.782,
-   "words": [
-    "liquidated"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6f503c027090a0fd": {
    "title": "Crypto ETFs lose $842.6M as Bitcoin outflows resume - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzN1dTQU1tVFpvTXdiRndlbDd3cWM1MmRWNkY3RkZXUlR0RTJwTnI0Q19JblBxUUNPSVQ1WW9nOWJ5N29RdUlBT25TNEZxczdWWmRndTF2amF3Z2RrZmVadVBGTjdIclBUeHNjbVdIT2NGeXJMMjVMVEJpTVNhd28?oc=5",
@@ -2652,25 +2571,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "a9ab8946020c9e63": {
-   "title": "1 SQUIRREL to SOL - SpaceX Squirrel to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16Mld4LTRvdExMaXBHaldjbDBaMkhFSnU3NHczUjZuOHFwQjAzUWZpak1KT2lvbTFQd0prWWFNdnVJV0xnN2o1LXhxQ3ZvNDJJNXNvWDczM0xxLXUzUDY0OThBcFFqSl9SUUk4LXY4MFFDcy1Jdmc?oc=5",
-   "summary": "1 SQUIRREL to SOL - SpaceX Squirrel to Solana Live Exchange Rate Bleap",
-   "published": 1797651740,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797668462,
-   "id": "a9ab8946020c9e63",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "b27b152336d0c1c2": {
    "title": "EU cuts off Kyrgyzstan’s crypto sector and bans KuCoin in 22nd Russia sanctions package - Cryptonews",
@@ -7161,23 +7061,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1dce2eede0b64278": {
-   "title": "US finalizes rule allowing crypto investments in retirement plans - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc3llNWl1NExRSE8tcXp3NDV1SUEwb0t1ZUptYk9CZTRHTlg0LVJEWWhEdGhEY3NIWWhST19wUVZqSlVZNDZ1bWpFUjNPOEtDSm1VNlNVWGlZMWNKSGV0Yk05NGdJbFFPZWZLQ09EeEpuLXM0RVczNm9ZTlM2MmF2aXQzdkZfOXhnT0VJb3p2eUcyTkg2NGRqOA?oc=5",
-   "summary": "US finalizes rule allowing crypto investments in retirement plans Crypto Briefing",
-   "published": 1797651703,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797682271,
-   "id": "1dce2eede0b64278",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cb83008a55617fdb": {
    "title": "Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom? - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RWlpGSGstQ0xrVzlZZHQyaWo1UkItSl9EZEtmMnVoWlktZ3VYYVdZN1BqREJSOE9NM1N2a0ZVaHhTRHNZa01yU3hCLUFTWDViNk5LMGh3Wjc4T1ZPcUlrQm9Tek9ucUlPQ0ZWbU13UFIyRjRzeHlFOTA4UEQ?oc=5",
@@ -9229,25 +9112,6 @@
    "kind": "krypto",
    "first_seen": 1797690683,
    "id": "56234a23c76de104",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "6ad8eaec6d07fdc6": {
-   "title": "1 HORSEPOWER to BNB - One-Horsepower Boardroom to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zaXBocTc2dkJnUXByYS04YmRsSm5WRF85QTRLbFFnSnpUYmhqQzR2cEFfbm5wQnk3MHdualZZNlBWZm4wTlVPaFZQVTFmeVBsU3duV3BtZHJlMVl4TEwxQ3ZoSQ?oc=5",
-   "summary": "1 HORSEPOWER to BNB - One-Horsepower Boardroom to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797651723,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797690683,
-   "id": "6ad8eaec6d07fdc6",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -23137,7 +23001,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f40126ab507d19cc": {
    "title": "21Shares Bitcoin ETF (TBIT) - Yahoo! Finance Canada",
@@ -25947,7 +25811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3f4ab79e91f00c25": {
    "title": "XRP price at Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -33206,7 +33070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6c85b77c56c2b45b": {
    "title": "1 CRTS to XRP - Cratos BEP20 to Ripple Live Exchange Rate - Bleap",
@@ -40030,7 +39894,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "22a16c623d06513e": {
    "title": "[XRP/USDT] XRP/USDT Drops 1.53% in One Minute on Binance - bloomingbit",
@@ -46162,7 +46026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "eae8b73fa458393d": {
    "title": "1 POOP to XRP - Poopcoin to Ripple Live Exchange Rate - Bleap",
@@ -47662,7 +47526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c04551d931424fb7": {
    "title": "1 CSM to ETH - CashmereLabs to Ethereum Live Exchange Rate - Bleap",
@@ -48536,7 +48400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "82d498cb94238c9e": {
    "title": "1 PIPE to XRP - Pipe Network to Ripple Live Exchange Rate - Bleap",
@@ -48706,7 +48570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3387c2eda342b669": {
    "title": "Whale Transfers $10.77 Million in Crypto Assets and Sells Them - www.tokenpost.com",
@@ -49532,7 +49396,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "dcc45f41dcf555ea": {
    "title": "50 SOL to SKY - Solana to Sky Live Exchange Rate - Bleap",
@@ -49551,7 +49415,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c75d643719c4f5d1": {
    "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
@@ -49819,7 +49683,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3c8c54b652cdc5d3": {
    "title": "1 ETH to WAWA - Ethereum to 蛙 蛙 Live Exchange Rate - Bleap",
@@ -49857,7 +49721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "64f33388723109a0": {
    "title": "1 SOL to VRA - Solana to Verasity Live Exchange Rate - Bleap",
@@ -49914,7 +49778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "610902a4ed7da47b": {
    "title": "1 MUBARAKAH to XRP - Mubarakah to Ripple Live Exchange Rate - Bleap",
@@ -50063,6 +49927,196 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "94ac90d690f3bc86": {
+   "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
+   "link": "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
+   "summary": "The Wall Street Journal reported that safety head Saachi Jain now reports directly to Mark Chen. Chen said he wanted to be closer to the safety work.",
+   "published": 1797824861,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797825058,
+   "id": "94ac90d690f3bc86",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7b753574c771ccd": {
+   "title": "1 QRL to ETH - Quantum-Resistant Launchpad to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nNDFSZ1ZOZXRIYlJKeXJjQzE5Y3FsRUNCbkY1cnEzRlRoRXFSTWhUYW4xLUktOEtnd3N2T0E4N0RxNFBvUHc2MnAtVm4yQWNYRnhRV082VVlzS0V3SHRlMXV4S2ZGRzNhQW5TaHQ2NnZVejB3YTcyTTFR?oc=5",
+   "summary": "1 QRL to ETH - Quantum-Resistant Launchpad to Ethereum Live Exchange Rate Bleap",
+   "published": 1797821016,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797825058,
+   "id": "d7b753574c771ccd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0732a1e284eda87b": {
+   "title": "Espresso Targets Q1 2027 Ethereum Launch for PQAI Accounts - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXZrbEdwRnZfaVdWb092QWR5SWprRWI3TjFEWGRWNWEyLTNyYkt5M0loR3pIM1J0UUVYNTRDVnlMWFJVTG1nWUV3WERUbWVKa216a2ZJMVYwWGVROWtmd3YzSGFJNTJDdldtTzFuTk5XVk4yX3JPN0VBOEd6Q2pVODViMGx0WDg3YlRZa0ZpU0FvcTdheVJHN2dnQlNMQzc2Wi1ucHAtZVlnRXRjWThfU2Mxa1VoRTVvN3VpaQ?oc=5",
+   "summary": "Espresso Targets Q1 2027 Ethereum Launch for PQAI Accounts WEEX",
+   "published": 1797824749,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797825058,
+   "id": "0732a1e284eda87b",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34a531515e8e7c71": {
+   "title": "1 THOR to ETH - Thor to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3OGZjWDNrRmMyYUxjT1NGUFpNVEhsYXBqRmFCeDhQVjhabk9mVW1hTTBZQWdvYXVZbUIyc2JCZFkyejdScHdmMWF4X0dCdDZrNUNfSWRZbHkxa05rX2hZT0ctY3RJT2ZjTnk5TFdUeFY?oc=5",
+   "summary": "1 THOR to ETH - Thor to Ethereum Live Exchange Rate Bleap",
+   "published": 1797805836,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797825058,
+   "id": "34a531515e8e7c71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "172643c884097fb4": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1kwUlBmeGpkdkdfMjlBVVV4SVRRd1lERGZ5ZUJOVS1wYmdST0hHd1FFNFExcHZHMmhpbmpIcnA4T2RNTUdqclFuaE1pczg3VklOZjBCdDFzUGZqUEhBazA1NURvWXRidFVHMDlrZ1hEbkNpN2JRTGV5VTVMYzhicExMNjZqRmR4RHFwVHBOYjdiUEl0RXMwdjNfRWFyNklySWFLMg?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1797821335,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797825058,
+   "id": "172643c884097fb4",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5a2db85656cafdb9": {
+   "title": "1 FLYWHEEL to SOL - Flywheel to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hWGdUVnhCOE5ReWUtN1RWS09MZWF2bVRxNGJLZlktbzcxZzQ0Wm1XXy1lSHl0WGFVanBZazJ2T29aV0I4QlV0UFAwcFl6dnN2UFBSRVN6ZHlITHBvcndSd2lnT0ZON2RIXzV6OA?oc=5",
+   "summary": "1 FLYWHEEL to SOL - Flywheel to Solana Live Exchange Rate Bleap",
+   "published": 1797821018,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797825058,
+   "id": "5a2db85656cafdb9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "914d1709b469e6c8": {
+   "title": "1 APEPE to XRP - apepeofficial to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YjlJNVNvNDFCZmJ3cUFhd3RIZG1URG9DSzdzUmFFUm44Xy1QZFNSN1VrcVdFUlNiRTJmUnhmamhQakVWWldaTzhSeVhGODNhdXpvUVFkeDVlZnZHUl9mbnFJMk9GXzQ?oc=5",
+   "summary": "1 APEPE to XRP - apepeofficial to Ripple Live Exchange Rate Bleap",
+   "published": 1797821016,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797825058,
+   "id": "914d1709b469e6c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e53221121e3a9341": {
+   "title": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVBxVW5GUEdFQnBkTnZldjVHVjRrZUVKRmJZOU1EOF85ZE1kZW81T2xna3ducTRObXdiMm5zLWJiU3pPNkFPckJuY1M1NjdXOXJZZTBsV2JBT0ttTkF3OXNjZklPVDNVaDFibUJscFcxQlROWjFBLTRRM1M5dWl3NnZRb3V1UHdTVjgzNE41T2ZFUjc2SzVmNzJ3NA?oc=5",
+   "summary": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday Yahoo Finance",
+   "published": 1797823860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797825058,
+   "id": "e53221121e3a9341",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c49670a23fb0e575": {
+   "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZU04MWNRNVdnWTN6OWhhNEx4TnhHWHdVeTkxOHVMRXpxWEhpQUpGQThBRmlXTHZtYjBZWjBfQWxzRE00MlFjbFc2OWJWS3NQQ1NSSDN0Q21NOFlkWmRHbFNKMUNVVEdRdHN6Yl8zSE05WnFEd1F1dnVFdHhHTE1ZbUdxRVRiX2hyLTVLdnhjQ0prUdIBlwFBVV95cUxPbV94THB6ZzlodmM4a05Xel9qZUVqZklaOUphNUtCMkNmNGJDc0Y0R09uOXIzSWRzQ0JwSHpDMmtyYXhqdXFnOWhWa1RSd1MxaGFaTlN4SUF6UXZvVEJLMU1vZ2s2cFFKMGwxb3QtTmN2c1MzQU1nRlpQT19yQnJIN0hHcmw4TExEay1Qa214a09UZnVQOGdR?oc=5",
+   "summary": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it CNBC",
+   "published": 1797777001,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797825058,
+   "id": "c49670a23fb0e575",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1123bf3f301868ad": {
+   "title": "US Consumer Sentiment Improves, However MBSB Expects Fed Raising Rates In Early CY27 - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ0ljLXd6WTFuMGVFSXZucnBRM1JibnNZVFoxWnZLMVFlZGVCanNSWl9UMWVYdHdIVGdneXNud2o5cHBSYkw1R1B2VGtwYnlkbDlhY2ZmVHpUdjNHaGdQamk2M3VkZWQ0a3Z1dTVxME9EdFBXbUdzU2tJWjVsQkpkZEgzWUxtdU9xOWxkVWpqeDZYZ1dEdm9iNkoxZWxJczhVV19XT3RZMGdiUUhjbm5feWgwMEs4d3otSHV5SE45Vmc0Q2FmS0tB?oc=5",
+   "summary": "US Consumer Sentiment Improves, However MBSB Expects Fed Raising Rates In Early CY27 BusinessToday Malaysia",
+   "published": 1797824517,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797825058,
+   "id": "1123bf3f301868ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

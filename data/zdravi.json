@@ -1,15 +1,10 @@
 {
- "last_run": 1797824473,
- "last_ok": 1797824473,
+ "last_run": 1797825058,
+ "last_ok": 1797825058,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1797642667,
-   "ok",
-   ""
-  ],
   [
    1797643269,
    "ok",
@@ -1504,14 +1499,19 @@
    1797824473,
    "ok",
    ""
+  ],
+  [
+   1797825058,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
  "warnings": [
-  "ADA historie: CoinGecko /coins/cardano/market_chart: 429 Too Many Requests – použita uložená data"
+  "AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1797824473,
-  "ADA historie: CoinGecko /coins/cardano/market_chart: 429 Too Many Requests – použita uložená data"
+  1797825058,
+  "AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
