@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1797849083,
    "until": 1797856283,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-short": {
    "coin": "BTC",
@@ -69,8 +71,8 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1797847308,
-   "until": 1797854508,
+   "since": 1797858110,
+   "until": 1797865310,
    "status": null,
    "trades": []
   },
