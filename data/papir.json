@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 100,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 45619,
-   "sl": 46078.15813720923,
-   "sl_initial": 46078.15813720923,
-   "tp1": 44930.26279418615,
-   "tp2": 44700.68372558153,
-   "tp": 44700.68372558153,
-   "qty": 0.08207760804570671,
-   "qty_open": 0.08207760804570671,
-   "risk_usd": 42.96,
-   "notional": 3744.3,
-   "entry_ts": 1797822098,
-   "checked": 1797838281,
-   "reason": "„Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? “; sentiment BTC −0,22 (80 zpráv za 24 h); trend: cena 45 619 $ pod 50h průměrem 46 495 $; RSI 14: 35",
-   "quality": 84,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -33.89,
-   "last_price": 46000.0,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
-   "fees": 1.872149,
-   "slippage": 0.74886,
-   "funding": 0.0,
-   "funding_ts": 1797822098,
-   "trailing": false,
-   "atr": 306.1054248061549,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 42.96
-  },
-  {
    "id": 103,
    "coin": "DOGE",
    "direction": "short",
@@ -72,15 +16,15 @@
    "risk_usd": 21.16,
    "notional": 1507.06,
    "entry_ts": 1797834686,
-   "checked": 1797838281,
+   "checked": 1797838866,
    "reason": "„Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant“; sentiment DOGE −0,29 (21 zpráv za 24 h); trend: cena 0,0485 $ pod 50h průměrem 0,0492 $; RSI 14: 47",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.42,
-   "last_price": 0.04861,
+   "unrealized": -2.18,
+   "last_price": 0.04857,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +72,15 @@
    "risk_usd": 10.58,
    "notional": 862.56,
    "entry_ts": 1797834686,
-   "checked": 1797838281,
+   "checked": 1797838866,
    "reason": "„Bitget UEX Daily | Ethereum spot ETF ends 11 consecutive weeks of net outflows, US Senate “; sentiment ETH −0,07 (28 zpráv za 24 h); trend: cena 1 519 $ pod 50h průměrem 1 537 $; RSI 14: 46",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.2,
-   "last_price": 1520.08,
+   "unrealized": -3.53,
+   "last_price": 1524.19,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -6375,6 +6319,68 @@
    "gross_pnl": -9.38,
    "pnl": -10.74,
    "r": -1.0
+  },
+  {
+   "id": 100,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 45619,
+   "sl": 46078.15813720923,
+   "sl_initial": 46078.15813720923,
+   "tp1": 44930.26279418615,
+   "tp2": 44700.68372558153,
+   "tp": 44700.68372558153,
+   "qty": 0.08207760804570671,
+   "qty_open": 0.0,
+   "risk_usd": 42.96,
+   "notional": 3744.3,
+   "entry_ts": 1797822098,
+   "checked": 1797838281,
+   "reason": "„Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? “; sentiment BTC −0,22 (80 zpráv za 24 h); trend: cena 45 619 $ pod 50h průměrem 46 495 $; RSI 14: 35",
+   "quality": 84,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 46000.0,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
+   "fees": 3.763142,
+   "slippage": 1.505257,
+   "funding": 0.0,
+   "funding_ts": 1797822098,
+   "trailing": false,
+   "atr": 306.1054248061549,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 42.96,
+   "exit": 46078.15813720923,
+   "exit_ts": 1797838680,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -37.69,
+   "pnl": -42.96,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8212,14 +8218,14 @@
   ],
   [
    1797835857,
-   2077.02
+   2066.86
   ]
  ],
  "next_id": 105,
- "streak_reset": 1797735068,
- "pause_until": 1797821468,
+ "streak_reset": 1797838680,
+ "pause_until": 1797925080,
  "equity_last": [
-  1797838281,
-  2077.02
+  1797838866,
+  2066.86
  ]
 }
