@@ -16,15 +16,15 @@
    "risk_usd": 19.31,
    "notional": 1462.25,
    "entry_ts": 1797811873,
-   "checked": 1797820697,
+   "checked": 1797821460,
    "reason": "„Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune“; sentiment SOL +0,01 (10 zpráv za 24 h); trend: cena 59,40 $ pod 50h průměrem 59,81 $; RSI 14: 45",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.81,
-   "last_price": 58.96,
+   "unrealized": 12.27,
+   "last_price": 58.86,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -54,59 +54,6 @@
    "base_risk_usd": 19.31
   },
   {
-   "id": 86,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1533.43,
-   "sl": 1533.43,
-   "sl_initial": 1549.1775140147736,
-   "tp1": 1509.8087289778398,
-   "tp2": 1501.9349719704533,
-   "tp": 1501.9349719704533,
-   "qty": 1.078181189641193,
-   "qty_open": 0.5390905948205965,
-   "risk_usd": 19.31,
-   "notional": 1653.32,
-   "entry_ts": 1797812476,
-   "checked": 1797820697,
-   "reason": "„Tornado Cash Net Outflows Hit $118 Million After Warning - The Defiant“; sentiment ETH −0,07 (23 zpráv za 24 h); trend: cena 1 533 $ pod 50h průměrem 1 547 $; RSI 14: 44",
-   "quality": 86,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 12.73,
-   "unrealized": 24.26,
-   "last_price": 1508.84,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Tornado Cash Net Outflows Hit $118 Million After Warning - The Defiant",
-   "fees": 1.23362,
-   "slippage": 0.493448,
-   "funding": 0.0,
-   "funding_ts": 1797812476,
-   "trailing": false,
-   "atr": 10.49834267651564,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.2 ATR"
-    }
-   },
-   "base_risk_usd": 19.31,
-   "tp1_ts": 1797818880
-  },
-  {
    "id": 87,
    "coin": "LTC",
    "direction": "short",
@@ -121,15 +68,15 @@
    "risk_usd": 9.65,
    "notional": 692.25,
    "entry_ts": 1797812476,
-   "checked": 1797820697,
+   "checked": 1797821460,
    "reason": "sentiment; sentiment LTC −0,07 (0 zpráv za 24 h); trend: cena 43,12 $ pod 50h průměrem 43,30 $; RSI 14: 42",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.96,
-   "last_price": 43.03,
+   "unrealized": 3.53,
+   "last_price": 42.87,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -157,6 +104,58 @@
     }
    },
    "base_risk_usd": 9.65
+  },
+  {
+   "id": 88,
+   "coin": "BNB",
+   "direction": "short",
+   "entry": 445.16,
+   "sl": 449.03600707787547,
+   "sl_initial": 449.03600707787547,
+   "tp1": 439.3459893831868,
+   "tp2": 437.4079858442491,
+   "tp": 437.4079858442491,
+   "qty": 2.1745493468982082,
+   "qty_open": 2.1745493468982082,
+   "risk_usd": 9.79,
+   "notional": 968.02,
+   "entry_ts": 1797821460,
+   "checked": 1797821460,
+   "reason": "„Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com“; sentiment BNB −0,08 (4 zpráv za 24 h); trend: cena 445,16 $ pod 50h průměrem 450,39 $; RSI 14: 36",
+   "quality": 96,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.68,
+   "last_price": 445.16,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com",
+   "fees": 0.484011,
+   "slippage": 0.193604,
+   "funding": 0.0,
+   "funding_ts": 1797821460,
+   "trailing": false,
+   "atr": 2.584004718583645,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    }
+   },
+   "base_risk_usd": 9.79
   }
  ],
  "closed": [
@@ -5041,6 +5040,65 @@
    "gross_pnl": -17.78,
    "pnl": -19.9,
    "r": -1.0
+  },
+  {
+   "id": 86,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1533.43,
+   "sl": 1533.43,
+   "sl_initial": 1549.1775140147736,
+   "tp1": 1509.8087289778398,
+   "tp2": 1501.9349719704533,
+   "tp": 1501.9349719704533,
+   "qty": 1.078181189641193,
+   "qty_open": 0.0,
+   "risk_usd": 19.31,
+   "notional": 1653.32,
+   "entry_ts": 1797812476,
+   "checked": 1797820697,
+   "reason": "„Tornado Cash Net Outflows Hit $118 Million After Warning - The Defiant“; sentiment ETH −0,07 (23 zpráv za 24 h); trend: cena 1 533 $ pod 50h průměrem 1 547 $; RSI 14: 44",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 12.73,
+   "unrealized": 0.0,
+   "last_price": 1508.84,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Tornado Cash Net Outflows Hit $118 Million After Warning - The Defiant",
+   "fees": 1.63846,
+   "slippage": 0.655384,
+   "funding": 0.0,
+   "funding_ts": 1797812476,
+   "trailing": false,
+   "atr": 10.49834267651564,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.2 ATR"
+    }
+   },
+   "base_risk_usd": 19.31,
+   "tp1_ts": 1797818880,
+   "exit": 1501.9349719704533,
+   "exit_ts": 1797821460,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 29.71,
+   "pnl": 27.42,
+   "r": 1.42
   }
  ],
  "equity": [
@@ -6838,14 +6896,14 @@
   ],
   [
    1797820275,
-   1965.55
+   1973.06
   ]
  ],
- "next_id": 88,
+ "next_id": 89,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797820697,
-  1965.55
+  1797821460,
+  1973.06
  ]
 }
