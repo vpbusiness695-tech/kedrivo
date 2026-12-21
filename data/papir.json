@@ -16,15 +16,15 @@
    "risk_usd": 42.96,
    "notional": 3744.3,
    "entry_ts": 1797822098,
-   "checked": 1797830473,
+   "checked": 1797831090,
    "reason": "„Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? “; sentiment BTC −0,22 (80 zpráv za 24 h); trend: cena 45 619 $ pod 50h průměrem 46 495 $; RSI 14: 35",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.72,
-   "last_price": 45553.9,
+   "unrealized": -0.78,
+   "last_price": 45596.6,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 21.48,
    "notional": 1495.48,
    "entry_ts": 1797822098,
-   "checked": 1797830473,
+   "checked": 1797831090,
    "reason": "„Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens - bloomingbit“; sentiment DOGE −0,34 (14 zpráv za 24 h); trend: cena 0,0481 $ pod 50h průměrem 0,0494 $; RSI 14: 35",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.93,
-   "last_price": 0.04812,
+   "unrealized": -5.11,
+   "last_price": 0.04819,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,7 +128,7 @@
    "risk_usd": 10.74,
    "notional": 967.14,
    "entry_ts": 1797822098,
-   "checked": 1797830473,
+   "checked": 1797831090,
    "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP −0,18 (14 zpráv za 24 h); trend: cena 0,7657 $ pod 50h průměrem 0,7820 $; RSI 14: 32",
    "quality": 79,
    "trend_ok": true,
@@ -8080,14 +8080,14 @@
   ],
   [
    1797828075,
-   2144.55
+   2138.87
   ]
  ],
  "next_id": 103,
  "streak_reset": 1797735068,
  "pause_until": 1797821468,
  "equity_last": [
-  1797830473,
-  2144.55
+  1797831090,
+  2138.87
  ]
 }
