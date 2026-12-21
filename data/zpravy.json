@@ -21,27 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "093215243ec23da2": {
-   "title": "ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMjNtYUZtR3BycUVkTFFleXVwNzVCVDFXcXczcllkZ1E0WnBKUW9ZSFFOMjAzcFpQeEMwZWVrbmRMVTRpMS0yQTNRcjNvV3JXZXdVVEJwbzM2dUFDUlVOTTMya2RjQ2dwTGRoM1N4bzR1VjJ0UDM2R0R3RVN1eDZ5UGNUY1lCTFVTcGZCbkxHeXAwbWJtcEhtYWhSeUFxRUdzUDFKcVVvVUxjWmIwMGJ4YTE1OVFvNmNBVU85endCQVh5bEhfb0lleWVfTkpUMjRxVmJBODloSV9mTFp1TEV5LXFpalZ2aXZ0Y2t3R01FYw?oc=5",
-   "summary": "ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 The Globe and Mail",
-   "published": 1797706155,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797707452,
-   "id": "093215243ec23da2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7951e83f3afba9a0": {
    "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzBQMjJla1g4ZktRc1k0S2t1SEF6ZVl3eEFCaVV0dnZnZXJLdUhxNFJOdldtcEdocGpjWmQzdUlQNzFwY255S1dicnV2RDhORl9sbmNULVpEd0tFVE9XS1U0YW9DRTk3TnR3Qm80MHJDMHpncGV1TVlTdVZnVzRqUVZFSU8zRHM2Z3ZLVFFjdllLb1d4bXB4TDAyRzBqM0RR?oc=5",
@@ -101,27 +80,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 45
-  },
-  "9d01876684bd96df": {
-   "title": "Ondo Perps adopts Chainlink as oracle for 16 U.... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0tVMEdsem9IZWpiTXdiejlHQl9YVmktUUgtb2xkSmllcmxCdmVjZWkycmVuc3gxMlhlcnVUQzVfcnhSTTdmMHRDMXp2cXNVM2U4d0ZfVzUzNnZWaGd1aWRKbF9zMURLNnhPU3RBWjZjOVk0c2JHRjI2TmNldWpTMnAwRlE5QjhxRDhMV1B0S0NlUQ?oc=5",
-   "summary": "Ondo Perps adopts Chainlink as oracle for 16 U.... Pluang",
-   "published": 1797705870,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797707452,
-   "id": "9d01876684bd96df",
-   "score": 0.635,
-   "words": [
-    "adopts"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5564f35a9ad94c47": {
    "title": "Bill Ackman warns Fed policy could trigger US recession, urges 3% inflation target - Crypto Briefing",
@@ -373,23 +331,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "505becbcf7b5e397": {
-   "title": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQck5YZDhRRlp1N2s1dW9zWkI0LTFTQnVQWkNKS1Y3RExKcVZCUUIxeUNhVHh0RmZva1dOeHdBeW1CNXRfcFVBb0NCQ1VOVU8zdUg3VllIdkFlTk1nX3BobVZPSDFCdWlUMlhTQTdtTkdJUmFyc2lXczYyLUE4V0lwM1hnaExLVFkxYktqMG5yeUVFdUtKbDNVT0EzQ00tamNiNzU1ZXhKeEtrWkxTZXlkdW9sMllaLU9wMjNEd0xEOUlVdFZzNWFtbkZkNllUVVg0NHc?oc=5",
-   "summary": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip The Globe and Mail",
-   "published": 1797706134,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797709276,
-   "id": "505becbcf7b5e397",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5991c12615a4f05b": {
    "title": "Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUtkT09iYVl4M2xlYlhjSy1lMk9ZZ3hYekg0XzNKSkZaMHV4czhuc2R1TXlETE04U1ZCTEhBYVpSTkQydk4wVVhVdVk4UUxkZWRMXzlHNGZFLXZyenJwQ1dfdWZxU2g5OEQ4THA5cl93Zldra1hUTGQyVFZGSVlwSDUzRmk4QWcyVTRwMl96LXJlYUJjV3JtWmlGd0dVVXEtWTVRLXFn?oc=5",
@@ -502,23 +443,6 @@
    "kind": "trhy",
    "first_seen": 1797711066,
    "id": "b8ea83dad59b6f32",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f6e190024e7ecf7b": {
-   "title": "Nvidia Targets: BofA $180, Wells $200, MS $260; Median $200 - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUy1PNEJJR0FoQ3hjRDZqV2NrTXN3dlFRN25mRjhJVlhiSmQzdlBicDVVSF92NjFHUDJtdlhuMWlPZTNiaW1wNW5kVkN0Z1ppUldpR0pqZHY2S2t1SzBOUUstcmk5WnQtRXIxTGRIMF92UEgwTUkwd292UHZIUnp0cUQ0LXZVZw?oc=5",
-   "summary": "Nvidia Targets: BofA $180, Wells $200, MS $260; Median $200 FourWeekMBA",
-   "published": 1797705823,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797711066,
-   "id": "f6e190024e7ecf7b",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -9692,23 +9616,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb772a6d4c2a6afb": {
-   "title": "New Findings in Gala Games Attack: Bridge Reopened 9 Minutes Later, 31 Withdrawals Recorded - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVFY0d3RGb1ZoUGtwR1ctSVpjZnpqZTdTNFV3czlzV3UtNS04bDZ6U05ka1lHb3JTaVpqWTBEZWpQUU5VNUItZkpFWlhob0RTY0ZSaTV1X1M5bG91czRXN3pCVXlzdUVuLXZmVXZuUTIzSmxKbkJUaDlPM0ZFbW40REVXdnNteWFIVEEzWVNyWVV1Yk1UbEsxZ21kaTRQcUJtWWQ1b29nal9YdHZDaVZJVVNKODJWTkR1MDhscHIwLTF1aG5OT2FV?oc=5",
-   "summary": "New Findings in Gala Games Attack: Bridge Reopened 9 Minutes Later, 31 Withdrawals Recorded Koin Bülteni",
-   "published": 1797705711,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797759085,
-   "id": "cb772a6d4c2a6afb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -20601,7 +20508,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a583d2b0525dace2": {
    "title": "Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows - Crypto Briefing",
@@ -20620,7 +20527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f1bdfafff6d01030": {
    "title": "Nvidia Shares Halve, Anthropic Posts Huge Losses: Will the US AI Bubble Really Burst? - BigGo Finance",
@@ -23851,7 +23758,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5a3485397e82934e": {
    "title": "Will the ECB Raise Interest Rates Again in 2027? - Morningstar",
@@ -29839,7 +29746,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6f1ead8313e5019e": {
    "title": "1 SOL to BASECAT - Solana to Basecat Live Exchange Rate - Bleap",
@@ -32001,7 +31908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8c3399b6235a648e": {
    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate - Cryptonews.net",
@@ -47859,7 +47766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d910a47a2d0b7a2e": {
    "title": "Bitcoin Could Crash 43% if Satoshi Sells 1.2% of His Holdings, Order Book Analysis Shows - Coinpedia",
@@ -55112,7 +55019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "025a5d0cacddf0a9": {
    "title": "Bitcoin is on the verge of its first-ever back-to-back annual losses - Yahoo Finance",
@@ -55560,7 +55467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7ff19b2c3622007b": {
    "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades - CryptoRank",
@@ -55887,7 +55794,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9e45e48e306c4b22": {
    "title": "CFOs Plan 4.4% Price Increases in 2027, Clouding the Outlook for Rate Relief - Globest",
@@ -57794,7 +57701,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2ed90b86439da53c": {
    "title": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become. - The Globe and Mail",
@@ -57811,7 +57718,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3c077395ffe3d0c9": {
    "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
@@ -58289,7 +58196,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e57558a5c8fc0879": {
    "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - The Motley Fool",
@@ -58678,6 +58585,170 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "c63eb579e67f9e48": {
+   "title": "Congress Passes War and Death Contracts Bill for Registered Markets",
+   "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
+   "summary": "The bill heads to the president after a House voice vote. It would put restrictions in federal law and add an explicit test for contracts that hinge on a person’s death.",
+   "published": 1797879017,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797879069,
+   "id": "c63eb579e67f9e48",
+   "score": -0.537,
+   "words": [
+    "war"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86a5e44b0beaae24": {
+   "title": "$Bitcoin (BTC.CC)$ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPRG9iV1ljN3RFc3F6VVhHMWwzVTFoZzJfaWtTLS0tOHo4TExvUE9IRGtETUxQZVg2T3gxT0pHcUVNaERMRkJrU1NjS3cyNUZIRFpPcWNqek1FUFJGeF8xUVlLaDFIdXJLM2hKS0lHR2RXWS1vZmxNZWozSXZWeHpqOENEYm51SkFkeTBrOWw3QzJPeHkxX3FCcW1tUEJRX3F0bE5GM2dNZUJaV0lWdGtDOFBDRDFTckhlaE5ucTB5cnU5Uk5mdC1ZQW91TFlOMHBzNVlVSHhrSktDNV9XTUhNRVd5YnMtbWdfOUlzY240bmJJQ0w3TUVzMEZ5TDBRQ3Ixa2hoUjlENEZ2SzZEYldvdm0zR2d5ekFNY0xiWXhqQWtFRTE0SHhfT3NaOHRzOTMxeldnNV84NkVOT1JUY3JJekFpdnRMZm9HcVdTa2lMWWx1VndJMEliM2Vn?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ Moomoo",
+   "published": 1797870784,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797879069,
+   "id": "86a5e44b0beaae24",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "9c41033521bc13d6": {
+   "title": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXFVWGkxMWlVYW41WkVnMWxTbkV5RW5UZ2hXdHhodTh1d3NabVUtWklpNVNPanFaYjBHbVgzcEwycjQ0Nk10a3hESkVhNERMbGJTcmxTLVIwSFE4ZXBBekp6clI1U3J4SjJyaTJaeGExY3A2RFdja3oxT3NSLWFzbGtFamwxaFVGRUU4bmNpdUJVQ015Umo0ZExfVWs?oc=5",
+   "summary": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks Bitcoin News",
+   "published": 1797878157,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797879069,
+   "id": "9c41033521bc13d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bdb330413f8acc71": {
+   "title": "Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSGYybHhReDByamFLc1psdnZfS3NZd1dhSVFUUUFqaTFaRV9LeWN6MS1iZFlCbmV6VG9RMUR1dlhjVTcwTXVYclpzLS10ZTBPcG1jR2hzaV9WZ1dDQVMwN0pjcDVKYWxHY2RPOGR0RDJRd3J1eTRUam9OZTliWVJfVXgzT2d3anNUekViMHBzUlRjdkdhbnl6c1dMbThuVENMcjZKakZfdjBibmR2YjhMV3pDeGVMZHhiWUN1VDBpeVRMRWRwNzV6QnF1OXhIWEVpcWQwYlY3djVnODRYbmtTczR0UzBsa1NZb1I2WjEwN0VxR0NwUE04cUxYYUh1cEM1ZGZYbGJoSEszZ1JQamt1UFlOaXJ1NlNqRUxXZElNQm1HeGNrOHMxbw?oc=5",
+   "summary": "Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? The Globe and Mail",
+   "published": 1797796910,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797879069,
+   "id": "bdb330413f8acc71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b7a76e633d947ebe": {
+   "title": "Lowest temperature in Atlanta on Dec 21, 2026? - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGMtMFIwbzUtVEloUWtSM1ZhUWFkc19pX1pmSUduYzN3VFhuTDBXcGF3X1N3cjNnMVE1bHJYQTgtUGNzQ3JWck1MNm1OYjNsQVdfMFc1Ym5fOXhidTh3TmFUYVNyT3RGUTYyUXRJc2RlZXhTRi14ZmMzTDdGTHQzU3hDSFNuNlFoMmZ1UENVbHozUkdkb1dPZzVtdGE5cjFFRWdYUTU0OA?oc=5",
+   "summary": "Lowest temperature in Atlanta on Dec 21, 2026? Coinbase",
+   "published": 1797849953,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797879069,
+   "id": "b7a76e633d947ebe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4afdc574b7334dc": {
+   "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTA1TS1tajFtUmxFYW9XSVJDdFhnNEhtZWU3MGgzeGVBUXQ1azlrTkQ0Q2drWmJ1cGl3WGhMSGR0QUYzbm4wWVVvYzFELTZLQ0hQLU4zd1BFM3J4R1VOWWtjRzk2cTNlZmVobEU5V0pVemplUUhVQThRTUphWGxfTEtGMlg3Z0NEN3FGeTVPT05ON0pFRnJV?oc=5",
+   "summary": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? Yahoo Finance",
+   "published": 1797876779,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797879069,
+   "id": "c4afdc574b7334dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "73947230ebd32d1c": {
+   "title": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOSkJ6TFVqSWI5d1Z4TXRldmFnZUo4aWJyV29ibmU0SklNTUhQVGlESjF6ZmRlbmhlM05BaHQzeDc5VUs4ZmFaenhXRHlvVFFBSkhVMTNtWmhPVXFpOEdQT1VIcjUtTmJ5bm1PTG5vX0VjUTQtajdBNGNEX1hJVFRyVXVVOXJua1YyZ01vcnlnSFd6TjVHaTdnQXNkWjFKaThmWVVRa3JiRnc1TzA1YzBHS0IzQl9nU2F0YTNtV2dQNGJOZ0hhV1RBY0lZNDBabDNPMTZBYlVZNHU1VEtCOS1GNk1zN3Bwc1V1UjBuYmJHd3FPSF9YSW9UUWtsZ0RvOTB2dV9sOTI2VURBdF9CZUtYX2hnYndxX29XUHVTZWg0RDQ4VW5sZEFtaE9zVXN3a2VLSXc?oc=5",
+   "summary": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become. The Globe and Mail",
+   "published": 1797872571,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797879069,
+   "id": "73947230ebd32d1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "124448624b3eef9f": {
+   "title": "Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUk8yYi1XMk52dnJBV1lIS0dUaWtadm0zZXRrbEc4TVhBdWd6Yk5IMUN3MDhTR2lUX1pWbjBpZzBsWDRKWGJOVWdoLWg3NDd3UmNVelU3djYxSGk3TkhJVGVKLVJxQlMwUUthckZGS2R1QU9YVm5jQk9FOURFM01TS3ZSOWVGbnlObGJkcW1GaGhaZ2ZWeDFFQXVXaFBpaUk?oc=5",
+   "summary": "Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care Benzinga",
+   "published": 1797878464,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797879069,
+   "id": "124448624b3eef9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e01d44831424a80": {
+   "title": "January Fed rate hike is not a guarantee, says OnePoint BFG's Peter Boockvar - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWIwVjM3Q090amkybVBJdHVyN3hKcGNVVkFMdmUxd2JRS3NxczBWTHU0dnNPQndFSk5qMzJIQkxwaHpMbmliVS1sbHRYZWFVMkFZelJsbzRPT2VmOHlCNUFqSlF1LTlXZUFhdUJfbGM0UG4wX3NSUmVqMHhqXzF3SjJxTHJtd2x6MnNzNV9PUmNvekR1bkxGeHRqdGxGSWIxbDgtZVM3X2M5aTc5T2V3V3dFV0hsbEN3?oc=5",
+   "summary": "January Fed rate hike is not a guarantee, says OnePoint BFG's Peter Boockvar CNBC",
+   "published": 1797878584,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797879069,
+   "id": "0e01d44831424a80",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
