@@ -16,15 +16,15 @@
    "risk_usd": 40.56,
    "notional": 3706.85,
    "entry_ts": 1797875466,
-   "checked": 1797889655,
+   "checked": 1797890494,
    "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP −0,05 (19 zpráv za 24 h); trend: cena 0,7501 $ pod 50h průměrem 0,7695 $; RSI 14: 33",
    "quality": 90,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.87,
-   "last_price": 0.7502,
+   "unrealized": -15.23,
+   "last_price": 0.7527,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 20.28,
    "notional": 1797.86,
    "entry_ts": 1797877268,
-   "checked": 1797889655,
+   "checked": 1797890494,
    "reason": "„Saros Exploit Drains USDC From Solana Pools as Losses Climb Fast - CoinGabbar“; sentiment SOL −0,10 (23 zpráv za 24 h); trend: cena 57,33 $ pod 50h průměrem 58,73 $; RSI 14: 32",
    "quality": 88,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.59,
-   "last_price": 57.5,
+   "unrealized": -13.18,
+   "last_price": 57.71,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7148,14 +7148,14 @@
   ],
   [
    1797887340,
-   2018.39
+   1999.44
   ]
  ],
  "next_id": 92,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797889655,
-  2018.39
+  1797890494,
+  1999.44
  ]
 }
