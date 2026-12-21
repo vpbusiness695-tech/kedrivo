@@ -1,43 +1,5 @@
 {
  "articles": {
-  "95ec047e3bf2159d": {
-   "title": "Dogecoin Price Coils Inside Descending Channel Ahead of Breakout - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HTXRkUnhpUU5fYW1rUXVHOWFpcFF5N3VuaHNDZG5tczdNZHhqOGVRQzlmSHNQRmh0Nzh6WkRIaGM5eWo5THNiNzhlOGtfVEY2VEVEUXN0UDM5eWM?oc=5",
-   "summary": "Dogecoin Price Coils Inside Descending Channel Ahead of Breakout Cryptonews.net",
-   "published": 1797698584,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797699058,
-   "id": "95ec047e3bf2159d",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "017de1c1f12dfcd9": {
-   "title": "Taiwan US Chip Blacklist: Export Controls and Investigations - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MRWpmbklBTGpTWGRhd1dZU0pEMHpOSksta1BCeDRkZGoybzgxZVhSbFdPeFhUQ3R5b2tvN2ZFc0tOc3dlUENRN0NWX2dSSnFOMm9nMmYzWl8zN1hfeWtoT2VwWUFnMTBwaEJPa2VzSnI?oc=5",
-   "summary": "Taiwan US Chip Blacklist: Export Controls and Investigations The Cryptonomist",
-   "published": 1797698807,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797699058,
-   "id": "017de1c1f12dfcd9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "47819d560d0b77b9": {
    "title": "Dogecoin needs an hourly close above $0.04990 to confirm a breakout - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43NnBOWGh3OHdOTTB0N2tOQXJfN3pobXN0YUR5OGJRYnF2ckFYckx3MFJ4dExJXy1XYmVqOVduamx0TmQ2RWxvWUJRNEtpeHJGQ1dvZlFVcXMyZU0?oc=5",
@@ -97,25 +59,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "110da7bede4a8c02": {
-   "title": "Is Bitcoin Held on Cash App Affected After Its Owner Admitted Money-Laundering Failures? Here's What Bitcoin Users Should Know - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUlRpN0YxR0MxYlhGLTR3RnI0SHZka1dhNWFDb2xRcnlnZ01Eejd0X2VCejdmajFDNVlRdHEwVG5KNG1uV1VaYTFvRlJCa3NjejZWNmNyY29xY09PN0t6TlpFY0lPOFdLNzJZTk1OUFVXV0otU2RHRHpwdTRxaG0zQlBQV0ZSR3FPdWQxZFdWR09mdzhVTE9kSVpnRTBXMjZJNkM0bkFBcVBvWlVtSU41c2lVTGdUekt5UEhNQkc2Rjh2YnRZNGQyVXZfYWc2SXgzTmIxMDByZ3k0ZGdMXzJDRXNrUVlrRTNkTWJnWTBSTjhuQ3BYRHhmaTg1ejdIb3JmbGNnTmRFNk9mVzZ2cXptTg?oc=5",
-   "summary": "Is Bitcoin Held on Cash App Affected After Its Owner Admitted Money-Laundering Failures? Here's What Bitcoin Users Should Know 24/7 Wall St.",
-   "published": 1797698940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797700271,
-   "id": "110da7bede4a8c02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "248b9c3d015d6558": {
    "title": "Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now? - MoneyWise.com",
@@ -620,25 +563,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4c87bab30d3e8404": {
-   "title": "1 FIGHT to ETH - FIGHT to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5Wl82ZXlLYlNjT3VaZWFoTllkcmRPOUx0eUVqSHdfT0JEWjBFUXBUYUZxV3h1bnJnOFN1UmZ1WEFFc0htekZpNFpRdzhmZV9yTno1OFkwQmh1Vjdac25QNzRRMUowNkE1bm9EZHFZZ3FIQQ?oc=5",
-   "summary": "1 FIGHT to ETH - FIGHT to Ethereum Live Exchange Rate Bleap",
-   "published": 1797698875,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797703866,
-   "id": "4c87bab30d3e8404",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "d6e10a0cecfa735f": {
    "title": "ETH price range on Dec 19, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -11567,25 +11491,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "f05b0d4b0418a06d": {
-   "title": "Why Evernorth needed 20 million more XRP just to stand still - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKVm9oOURBZDNod2M0SktuVk9pdzJ0b2ZoOVEtZnlONGZPRW55VExLd1ZEMnYzYXptQm45VEExUDVhRDB2Q2s0SVZSaHlqV2RSVDBqRGxka0pXZw?oc=5",
-   "summary": "Why Evernorth needed 20 million more XRP just to stand still Cryptonews.net",
-   "published": 1797698621,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797757859,
-   "id": "f05b0d4b0418a06d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "862eb5ed4364b433": {
    "title": "1 BRIDGE to BNB - Bridge to Binance Coin Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUU1NSm5YUnhSV0lwN1BRWjJVYnhnTWhxb2hCTzJzMEhNbkJIZjJVSzV2WlI4aTFKY1dGbWp4ZzdvcXJ1SXNpb0luRGhaY05pYmNwZ0lERFhER3lqZXJPa0dxYS15bDBNanExSWpiYW9mcm4wbzhkMlppR2w?oc=5",
@@ -11988,25 +11893,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "4eae804578e7c01d": {
-   "title": "1 JPMB to BNB - JPMorgan Chase (bStocks Tokenized Stock) to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zbk1tMkFHcmJ3dXFMc3V2MHpGbGFNdFV0Q3BxWEdtVm9mOENNNHhIaXpHVlBxTWxaSm5IMmtrYTN2U0FLdnlFUkxNYWVYR0U2S2hGTzVwMXZMYVk?oc=5",
-   "summary": "1 JPMB to BNB - JPMorgan Chase (bStocks Tokenized Stock) to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797698639,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797758319,
-   "id": "4eae804578e7c01d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "e18788d3fd86a9d3": {
    "title": "Bybit USDT delisting: USDC swap and January 8 deadline - CryptoTicker.io",
@@ -16078,28 +15964,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 9
-  },
-  "2bfbd79618ba57d6": {
-   "title": "Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQnRDczRLS0FuMWJKMDM3LVZTaDVBOEdHc09FUE5sc0szUVNxcVRaQ2NHOVU1elFtMG01eTZOM1FnaXlIZDE4ZFpnQ1NMaUZ2YW1sbEFpYk1DQ2c?oc=5",
-   "summary": "Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% Cryptonews.net",
-   "published": 1797698584,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797768673,
-   "id": "2bfbd79618ba57d6",
-   "score": 0.938,
-   "words": [
-    "rises",
-    "surge"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8a21a91ec43b5ec3": {
    "title": "Cardano price: Leios RC 2026w51 adds experimental node features - AD HOC NEWS",
@@ -28389,7 +28253,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "33121438809ce83c": {
    "title": "Austin Peay vs Missouri - Coinbase",
@@ -28963,7 +28827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f01bb3e8b2def513": {
    "title": "Gala Games Hacker Printed $179M of GALA, Sold It for $13,400 - Cryptonews.net",
@@ -41419,7 +41283,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "75258043bdc6300f": {
    "title": "Litecoin (LTC) Price Prediction: $41.93 holds above support as resistance sits at $43.60 and $45.28 - blockchain.news",
@@ -52425,7 +52289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "81b40a71c941e0f1": {
    "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging - DailyCoin",
@@ -57071,7 +56935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d8da223530e122df": {
    "title": "XRP price at Dec 21, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -57976,7 +57840,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8e5ffdcf420b8a2a": {
    "title": "1 XRP to XMASTREE - Ripple to Magic Christmas Tree Live Exchange Rate - Bleap",
@@ -58353,6 +58217,250 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "d35b0f011e18ab0f": {
+   "title": "SpaceX and Musk’s Stock Gifts Reach Trump Accounts",
+   "link": "https://thedefiant.io/frontier/markets/spacex-and-musk-s-stock-gifts-reach-trump-accounts",
+   "summary": "Musk says children whose families claim accounts in future months will get two shares each, not two shares every month.",
+   "published": 1797871638,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "d35b0f011e18ab0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "563aab28b659903b": {
+   "title": "Does Ripple’s $3 Billion Stablecoin Really Drive XRP Demand?",
+   "link": "https://bitcoinist.com/xrp-demand-ripple-rlusd-payments/",
+   "summary": "A supplier can receive $1 million in RLUSD without either side buying fresh XRP. The case for XRP gets stronger when the supplier wants another currency.",
+   "published": 1797871230,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "563aab28b659903b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "168d827fe5bf7208": {
+   "title": "Why is bitcoin plunging? Experts explain - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTU5Ym1sSXNmNm5xM1Z4VnZqRXhKcm9Ga3I1WC1OQ2hDM3pSSG1ZRDJSbnNGZmpZaVdkVURWaWhSUUVLU1JjRG44RGNMYXcxelNjcDVUcDJEUGRmbkgzcnc5RWtFWi0tR0U5SlJsWUV5MkxoczhkenFfYzNnLVhWX1RDUWFUYVHSAYwBQVVfeXFMUEdxMVlwT2RnR21uUDJhUmJXUkd0MU5UTGNTcFV2N3F0MzlMblhWV2F1TFBzbmFqS2l5UmVvWExQdXZYNEF4Z3hzaEtBdUo2OUd3MjRlR1BYVE05d0FQMm11dzNFdG5zdmU2Z3F4V01fbDRQaTVRcTJPQ1FoZy05SGpzWnY1NUJ1dGs3NnI?oc=5",
+   "summary": "Why is bitcoin plunging? Experts explain ABC News - Breaking News, Latest News and Videos",
+   "published": 1797833089,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "168d827fe5bf7208",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07eb6a1882881d33": {
+   "title": "AI-fueled encryption threats dominate bitcoin’s 2027 outlook. Here’s what pros see ahead for the top crypto. - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzZYd0lpeURhRTRIV3RUNFZ6LTQtdXZCZXpqYVl1eFlVSEtJY0pEdlQteThYMDVjX0xNQk42UUEwcWU2VGRXV3dtVFlJMzQ4alY0bTF1SjJVaWV3bkpfajhHemxYTXAwR25melRTazF2QldObXlDVU1FNmN4R1VvWWM3UlAtTXAwc1JFUjZPZjVFZ2ZXRVVYVVliZkN2VHZ3YmQ2eA?oc=5",
+   "summary": "AI-fueled encryption threats dominate bitcoin’s 2027 outlook. Here’s what pros see ahead for the top crypto. Business Insider",
+   "published": 1797871440,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "07eb6a1882881d33",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5077f03910aef23b": {
+   "title": "Bitcoin Dips to $45,000 as Satoshi Nakamoto Uncertainty Lingers - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTE1jaVM5OE5YSjYxek02QU1CUXEwazlaeHJROERvOThvVFRyRFlVTVFXeXNBUFR2bGlnR3V6b2hMU05sUEZFbEdubFg5MnlaRU9KUmVpMnJrR2IxTUR1T0JaZ2JWb01vTVFLNjRFaWx6a2hXd1dsWFpUanR0YUxZdEJfdzZhYW5CdHFQQkN5ZDlpOXN1TlJaYnhyYXpJVW1FaEl5VzRDT3E1a2JFQTFqRWJtaEJTbFFFeUt5SnRvZnM?oc=5",
+   "summary": "Bitcoin Dips to $45,000 as Satoshi Nakamoto Uncertainty Lingers Benzinga",
+   "published": 1797871511,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "5077f03910aef23b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b55a779337d2c322": {
+   "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.8 Billion - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPbkRJajBFZnk3dzhLUENXZHVUWWRQUUZRTDBfNUozbTBGMm9hSXVJSm9KX1o4S3BXNWQyZXp5VXE0WFFTSVR4b1ZURWpWTFBrZjVfaUNSa2R3Zk8yV3NKTzNvRFhEc21zU1RiNE5Gbm0wVmtlbC0xcHM4b2lJTURveGNZXzFSVEtqN3QzY0RMeXB4bFhrY1BKcW9OajBhOHBsbF9BdTM5NDlXb1Zqc0duNzNWeUIxTHkyeTgtZ1FiMkxCRklVRzNReU5XYnZLZUtOYWtQWWtOV3BJR1hGcnNmaW11dUlIZ3lpbl81MGc3RnNVZWxaM0RRaGhuNk9Fd0VkN0lYSEdCcHV1Y1VUakExeGU5WkVNSG1LeEJYQVBXa1pDdEhYN3hYZWNRYWxab01OUzQ5cUh6VXdBb2dkQ0ZvOVpB?oc=5",
+   "summary": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.8 Billion PR Newswire",
+   "published": 1797859800,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "b55a779337d2c322",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "626c58456ee866c3": {
+   "title": "Bitmine Crosses 5% of ETH Supply as Price Gains Outpace Its Weekly Buying - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZjNOaVVwV2FHeE5lSnlTZUNDZ25reXMzajF3WTNCY0xDZGl1M29lVjRTSE5sQnI0X3ZlZjR6TUFsamxIOFQxMGh1OGs0bnl6YmZNcGpjcXdaYUxRWnJpaGphcUFJRldDbGl3OEpxTFZUNnNQVldTbll5TkVfNGpVellNdzBrQXZUaFhGSjdnM3ItTVRYTHAzT2sxalV0dXhVV09B?oc=5",
+   "summary": "Bitmine Crosses 5% of ETH Supply as Price Gains Outpace Its Weekly Buying unchainedcrypto.com",
+   "published": 1797871500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "626c58456ee866c3",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd1f43fb95e0dec1": {
+   "title": "XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aOVBDMkVqekx3X0VuNHRXUnctWWpOY285SjMzWGYwOUtvZTZGcXBaSzlJbHBrODl2ZHNyeGc2ZHZjMmpxd3M2bWV5c0RIQmp3d0NyMmZsUkRHZC1qUmxBbHNmZGtVWXJwMkVnY1NHaXBwLTdDX0hv?oc=5",
+   "summary": "XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak? AOL.com",
+   "published": 1797868776,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "fd1f43fb95e0dec1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "aeaafa0441fa4067": {
+   "title": "Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFp0dzF6b2o5VWwwS1dvcXoyalZqbkt4YWZWZHBSNnVGTXdlS0VRaG5LdEpweVpVdWFaRHBqS2ZVSUJycE8xNXJ2S0MtRFJWT2ozeDZOa1MtcnBiNm5zVlB0NEZPQkx2SE8xdEl6dWh3RktjZnlIVXJ2NkxRaVpMTEFLdkY1WFo0Z1FfeGdZY2taNkRjelE?oc=5",
+   "summary": "Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop CryptoPotato",
+   "published": 1797871200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "aeaafa0441fa4067",
+   "score": -0.782,
+   "words": [
+    "drop",
+    "weak"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8bb454fbf56db992": {
+   "title": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZTc2NXcyWTlSOWVDNVNaeGxTenJWZ3RzY1VkV21hVFdVX3I5VzZtWkRGTkJGTUFZZFpULU95cE5oMlNqQV9pcEdFUDQ1cjBXR3AzX1F6T3RTQVU?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) Bybit",
+   "published": 1797811200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "8bb454fbf56db992",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "119e8df1361b85da": {
+   "title": "Highest temperature in Seattle on Dec 21, 2026? - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGlzbWlBYm1IRkY0Q19HcWZPVEt5MGdEWUI0NHJ2SmZ3Z0laeFVSWlRkeWxiN0tmNHVrS0JMaHdOOTlHWWw1QWxmUGJVcHllUTVDNFFoV2ZyQ3lyYk5NX0lRVHJxZHpvd3h1YmQxMGRycVNISi1XeFc0cUxPMHFXUGU1QVNtQkp5dllDOHhoM2VsaENYUFEtWGlCVXhudFBoS2xzaEJGVDFjdw?oc=5",
+   "summary": "Highest temperature in Seattle on Dec 21, 2026? Coinbase",
+   "published": 1797842909,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797871863,
+   "id": "119e8df1361b85da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "42ade71645556bd1": {
+   "title": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNakh4RWFXd0tDLVNhMjRpSEpfSVRyRHJpR0hsdmFuUHZlemFITWNMREVrN0ZpdC0xQUtzSk14Um1FRnZxN1gyZHhEUVdITGpGYzhVZ1BkZkxDOTd3dTc4N0ZIU3czNVluSks1dVdURHhfMHIzVnNkOTdFTXRUZHpQcTM4RzZMNmZqdzdILXNRcUh0Y0ZEdGE1MldhVE9ZUmlYWXA2ZWV1UGVsRklZOHFFcU5XSmdKa281TkRMMEpTUWloU25NNHk0anBlNnF6ZzQwS2JRMnpNNl9vb2lrQUt1enltWlVQS25RX1piUzQxWUNnZDVycmluQUpKN0Fkdw?oc=5",
+   "summary": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become. The Motley Fool",
+   "published": 1797871201,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797871863,
+   "id": "42ade71645556bd1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e45e48e306c4b22": {
+   "title": "CFOs Plan 4.4% Price Increases in 2027, Clouding the Outlook for Rate Relief - Globest",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYVAxdUNhdjBBenVQVzdDOWppd0l1VkQ2bDkwMVB3VE9Vb2l0UC10TTZUeU9IdDRvRjZpc2FMdkczOGxsVmFvS2JEOFI5OE5HQ0pIa3hfcGp4V1ZrUEFpSXBfbDFmLTFQajFRZlpmNHVsSldlSkFDalp4Sk9FVHoweGZLOXVybkZENlBGVU5Fdko4WkJXYnBqYVowSUV0Q2RGeWI5cVlSZmk?oc=5",
+   "summary": "CFOs Plan 4.4% Price Increases in 2027, Clouding the Outlook for Rate Relief Globest",
+   "published": 1797850425,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797871863,
+   "id": "9e45e48e306c4b22",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
