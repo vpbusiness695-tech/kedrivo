@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1797859888,
    "until": 1797867088,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797861600,
+   "confirm_price": 1491.82
   },
   "BTC-short": {
    "coin": "BTC",
@@ -149,8 +151,10 @@
    "direction": "short",
    "since": 1797852059,
    "until": 1797859259,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
