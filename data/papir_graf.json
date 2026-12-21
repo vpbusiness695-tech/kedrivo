@@ -1,6 +1,59 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 85,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 59.4,
+   "sl": 60.1005721168923,
+   "sl_initial": 60.1005721168923,
+   "tp1": 58.349141824661544,
+   "tp2": 57.99885576621539,
+   "tp": 57.99885576621539,
+   "qty": 24.616992718649648,
+   "qty_open": 24.616992718649648,
+   "risk_usd": 19.31,
+   "notional": 1462.25,
+   "entry_ts": 1797811873,
+   "checked": 1797811873,
+   "reason": "„Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune“; sentiment SOL +0,01 (10 zpráv za 24 h); trend: cena 59,40 $ pod 50h průměrem 59,81 $; RSI 14: 45",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.02,
+   "last_price": 59.4,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune",
+   "fees": 0.731125,
+   "slippage": 0.29245,
+   "funding": 0.0,
+   "funding_ts": 1797811873,
+   "trailing": false,
+   "atr": 0.46704807792820124,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.7 ATR"
+    }
+   },
+   "base_risk_usd": 19.31
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -6668,14 +6721,14 @@
   ],
   [
    1797808866,
-   1930.52
+   1929.5
   ]
  ],
- "next_id": 85,
+ "next_id": 86,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797811306,
-  1930.52
+  1797811873,
+  1929.5
  ]
 }
