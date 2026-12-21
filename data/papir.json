@@ -1,6 +1,175 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 100,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 45619,
+   "sl": 46078.15813720923,
+   "sl_initial": 46078.15813720923,
+   "tp1": 44930.26279418615,
+   "tp2": 44700.68372558153,
+   "tp": 44700.68372558153,
+   "qty": 0.08207760804570671,
+   "qty_open": 0.08207760804570671,
+   "risk_usd": 42.96,
+   "notional": 3744.3,
+   "entry_ts": 1797822098,
+   "checked": 1797822098,
+   "reason": "„Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? “; sentiment BTC −0,22 (80 zpráv za 24 h); trend: cena 45 619 $ pod 50h průměrem 46 495 $; RSI 14: 35",
+   "quality": 84,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.62,
+   "last_price": 45619,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
+   "fees": 1.872149,
+   "slippage": 0.74886,
+   "funding": 0.0,
+   "funding_ts": 1797822098,
+   "trailing": false,
+   "atr": 306.1054248061549,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 42.96
+  },
+  {
+   "id": 101,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04805938,
+   "sl": 0.04868186929684071,
+   "sl_initial": 0.04868186929684071,
+   "tp1": 0.04712564605473893,
+   "tp2": 0.046814401406318575,
+   "tp": 0.046814401406318575,
+   "qty": 31117.423541999287,
+   "qty_open": 31117.423541999287,
+   "risk_usd": 21.48,
+   "notional": 1495.48,
+   "entry_ts": 1797822098,
+   "checked": 1797822098,
+   "reason": "„Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens - bloomingbit“; sentiment DOGE −0,34 (14 zpráv za 24 h); trend: cena 0,0481 $ pod 50h průměrem 0,0494 $; RSI 14: 35",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.05,
+   "last_price": 0.04805938,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens - bloomingbit",
+   "fees": 0.747742,
+   "slippage": 0.299097,
+   "funding": 0.0,
+   "funding_ts": 1797822098,
+   "trailing": false,
+   "atr": 0.0004149928645604744,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.1 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 21.48
+  },
+  {
+   "id": 102,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.765668,
+   "sl": 0.7730925161581721,
+   "sl_initial": 0.7730925161581721,
+   "tp1": 0.7545312257627419,
+   "tp2": 0.7508189676836559,
+   "tp": 0.7508189676836559,
+   "qty": 1263.1373756972603,
+   "qty_open": 1263.1373756972603,
+   "risk_usd": 10.74,
+   "notional": 967.14,
+   "entry_ts": 1797822098,
+   "checked": 1797822098,
+   "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP −0,18 (14 zpráv za 24 h); trend: cena 0,7657 $ pod 50h průměrem 0,7820 $; RSI 14: 32",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.68,
+   "last_price": 0.765668,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
+   "fees": 0.483572,
+   "slippage": 0.193429,
+   "funding": 0.0,
+   "funding_ts": 1797822098,
+   "trailing": false,
+   "atr": 0.004949677438781374,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.74
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -7903,14 +8072,14 @@
   ],
   [
    1797820275,
-   2147.75
+   2143.4
   ]
  ],
- "next_id": 100,
+ "next_id": 103,
  "streak_reset": 1797735068,
  "pause_until": 1797821468,
  "equity_last": [
-  1797821460,
-  2147.75
+  1797822098,
+  2143.4
  ]
 }

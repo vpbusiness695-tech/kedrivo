@@ -15,8 +15,15 @@
    "direction": "short",
    "since": 1797811306,
    "until": 1797818506,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [
+    [
+     "papir",
+     100
+    ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
@@ -71,8 +78,15 @@
    "direction": "short",
    "since": 1797813054,
    "until": 1797820254,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [
+    [
+     "papir",
+     101
+    ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
@@ -130,7 +144,12 @@
    "since": 1797817280,
    "until": 1797824480,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     102
+    ]
+   ]
   }
  }
 }

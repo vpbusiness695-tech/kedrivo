@@ -279,6 +279,30 @@
    "direction": "short",
    "ts": 1797725316,
    "trade_id": 99
+  },
+  {
+   "key": "bitcoin price outlook is the worst over after a 65 crash or could crypto fall further",
+   "title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1797822098,
+   "trade_id": 100
+  },
+  {
+   "key": "dogecoin bridge hack steals 4 9 million mints massive unbacked tokens",
+   "title": "Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens - bloomingbit",
+   "coin": "DOGE",
+   "direction": "short",
+   "ts": 1797822098,
+   "trade_id": 101
+  },
+  {
+   "key": "what happens to your bitcoin and xrp holdings if an exchange goes bankrupt",
+   "title": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
+   "coin": "XRP",
+   "direction": "short",
+   "ts": 1797822098,
+   "trade_id": 102
   }
  ],
  "moje": []
