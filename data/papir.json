@@ -1,64 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 103,
-   "coin": "DOGE",
-   "direction": "short",
-   "entry": 0.04853371,
-   "sl": 0.04853371,
-   "sl_initial": 0.04914662176539599,
-   "tp1": 0.047614342351906015,
-   "tp2": 0.04730788646920802,
-   "tp": 0.04730788646920802,
-   "qty": 31051.919413725416,
-   "qty_open": 15525.959706862708,
-   "risk_usd": 21.16,
-   "notional": 1507.06,
-   "entry_ts": 1797834686,
-   "checked": 1797884469,
-   "reason": "„Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant“; sentiment DOGE −0,29 (21 zpráv za 24 h); trend: cena 0,0485 $ pod 50h průměrem 0,0492 $; RSI 14: 47",
-   "quality": 82,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 14.27,
-   "unrealized": 29.85,
-   "last_price": 0.04744,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant",
-   "fees": 1.123161,
-   "slippage": 0.449265,
-   "funding": -0.17228,
-   "funding_ts": 1797868800,
-   "trailing": false,
-   "atr": 0.00040860784359732797,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.7 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 21.16,
-   "tp1_ts": 1797862380
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -6389,6 +6331,69 @@
    "gross_pnl": 16.38,
    "pnl": 15.22,
    "r": 1.44
+  },
+  {
+   "id": 103,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04853371,
+   "sl": 0.04853371,
+   "sl_initial": 0.04914662176539599,
+   "tp1": 0.047614342351906015,
+   "tp2": 0.04730788646920802,
+   "tp": 0.04730788646920802,
+   "qty": 31051.919413725416,
+   "qty_open": 0.0,
+   "risk_usd": 21.16,
+   "notional": 1507.06,
+   "entry_ts": 1797834686,
+   "checked": 1797884469,
+   "reason": "„Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant“; sentiment DOGE −0,29 (21 zpráv za 24 h); trend: cena 0,0485 $ pod 50h průměrem 0,0492 $; RSI 14: 47",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 14.27,
+   "unrealized": 0.0,
+   "last_price": 0.04744,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant",
+   "fees": 1.490411,
+   "slippage": 0.596165,
+   "funding": -0.17228,
+   "funding_ts": 1797868800,
+   "trailing": false,
+   "atr": 0.00040860784359732797,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.7 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 21.16,
+   "tp1_ts": 1797862380,
+   "exit": 0.04730788646920802,
+   "exit_ts": 1797884880,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 33.3,
+   "pnl": 31.39,
+   "r": 1.48
   }
  ],
  "equity": [
@@ -8274,14 +8279,14 @@
   ],
   [
    1797883306,
-   2117.64
+   2119.18
   ]
  ],
  "next_id": 105,
  "streak_reset": 1797838680,
  "pause_until": 1797925080,
  "equity_last": [
-  1797884469,
-  2117.64
+  1797885087,
+  2119.18
  ]
 }
