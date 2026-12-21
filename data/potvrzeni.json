@@ -6,7 +6,12 @@
    "since": 1797827461,
    "until": 1797834661,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     104
+    ]
+   ]
   },
   "BTC-short": {
    "coin": "BTC",
@@ -70,7 +75,12 @@
    "since": 1797824473,
    "until": 1797831673,
    "status": false,
-   "trades": [],
+   "trades": [
+    [
+     "papir",
+     103
+    ]
+   ],
    "confirm_ts": null,
    "confirm_price": null
   },
@@ -129,6 +139,14 @@
    "direction": "short",
    "since": 1797828664,
    "until": 1797835864,
+   "status": null,
+   "trades": []
+  },
+  "ADA-short": {
+   "coin": "ADA",
+   "direction": "short",
+   "since": 1797834686,
+   "until": 1797841886,
    "status": null,
    "trades": []
   }
