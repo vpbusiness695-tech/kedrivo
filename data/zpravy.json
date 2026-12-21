@@ -19,61 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "61f83a8ac5cbceef": {
-   "title": "What's behind Dogecoin's latest 9.3% price surge? - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTll2NDBQblduY3I3UThRWHQ4Z2F3QVJsVHNSUXNtV2JjMDI4V2NSRExkXzJNaWhYdjItUjlwUTdUMmpMLTY2NFJTN25BQnhhcG1JVGNMUkpBd0tSdTZJLWJIY1RfUl9PVXVUU2lEbDJzUlVlbWF6ZWhQcGZBVUw3eVJsOVoyNDBkbmdJdVBvUk56VUxkUER1WTd6YnRfSGl1UkNhaGNqZFY?oc=5",
-   "summary": "What's behind Dogecoin's latest 9.3% price surge? Traders Union",
-   "published": 1797672388,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797673265,
-   "id": "61f83a8ac5cbceef",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "db146eb0dbe8d269": {
-   "title": "My 3 Favorite AI Semiconductor Stocks for 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEhOVmx6ZkdwMHhyNHFFTU1hZXJyZ3NNWEFpYjhvSzFwbXY5LUlfQW50SVVrazZSN3RWMjVFMnBrcFJJME16bWNXZms2OXc5eE5oTGpTUTk3ajd2bEdnOXVkZWU5Z3lzbFAwNy1GMVNSWDNRcTZ0N0xFcUhvR1l6OENMdlQ5WVRFWXlyNG5iTmJfR0I3SUlRMV9ETGlHYnM?oc=5",
-   "summary": "My 3 Favorite AI Semiconductor Stocks for 2027 Yahoo Finance",
-   "published": 1797672362,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797673265,
-   "id": "db146eb0dbe8d269",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c5fde5d0023ea41c": {
-   "title": "My 3 Favorite AI Semiconductor Stocks for 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZTdLRlRhNmUwRFpmUEh5ZjROTHVFdFFsb0NMMVB4ZkhEclBGTDFGWHZ6cVAxektRRHRLV0dhNjdGbVJBQmFKSGctWGxaQ3h1Ni1aN2xLbzZkMDZuUHNyOGxjaGNuUG9tdmN4VHhHRVhtUDgtVkxRQkZjYjlwX0k?oc=5",
-   "summary": "My 3 Favorite AI Semiconductor Stocks for 2027 Nasdaq",
-   "published": 1797672360,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797673860,
-   "id": "c5fde5d0023ea41c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "5d5274aa549c93aa": {
    "title": "'Massive Breakthrough'—Shock Leak Reveals A ‘Devastating’ Attack About To Hit Crypto As ‘Extreme Fear’ Fuels Bitcoin Price Panic - Forbes",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcjJzSFBvNGZKb012NHkzRGhNY2xlUXB5aGo4SHR3R05BNnJIZGVRMWlfcmJFZjljeUV4bTRXWk9nMm9GeUpIVGFyYTdpeXRERGs5UjJYMWs4c0hhOU5zbHRtNkVEYUYwdkVyZkt2R3FFU3U5VU9JXzRFbWlDd2dZOHk1dXVUdjdFMHh6c1lhYnZ6YjlTUThJMHBDV0NpUXNUSDByMEFULXMwMXdkenVNcTBxVkRaYkYtX0RiMXVSc1E0WUxoMEhVX0pmcC05a2M?oc=5",
@@ -227,28 +172,6 @@
    "score": 0.358,
    "words": [
     "institutional"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1adda3bc7fab3b8": {
-   "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNM2poTmVUVkh6RDZvQmFaUkpuNXVKOHdWb2Y0TVRxNFhTbXpuX1FVd2l6YmdmS3EyZTVmdklfbkJpcEFGVWprYnpKV01La0Q2UDVHZU9pNjZ4aUkxTUtoM3Z1cThPU0JoOTJNNVhpTm1JVDl2WHRTX0hEQnVVNmFUQ1VzdVp6Mk1RMS1KMWZOQXdhOHNNdW16QTh5YVhfR1JRTHlQYkd1ZkFSdm5hdzZnb1VBZmFWRk9OaE1kOFFOVFBJd3Y4bGk4eEFUbUcxVFNUTi1Xd2ptazMxbkdyVm9GVkhUUk1fN2xfU1h5QU4yOU5ZVFBCc2tzS2Rrd1BiT09yc2FHcDMyUXNHcjJEcDkza3JsZFVVM0VLblNFQW1JcDR6RG9qQWRWMGtpMNIBsAJBVV95cUxQdDQtdG9sMXU5U3djVm5HX1NHRDRQTzFrbm0tZVlfcWpuUkFhTUNmUkE4M3ZIUElkb3kwMUhnQ3pWaHdpcGNlN0lNR0VjdG1SdlR5YXNGUjJTdG12djdvOWRwMzdsSnRTUmptR0gxU3BzS0duVGN3cVBBVHJwUjVTTl9OMkN3WXFweS1fMVE0LWtyb191M0VzNW54QXYyeXlaV3d2MFpSYlprcGJYQzVtdUx6Mk5zbGZoZkJXQmczemJ3TTUyaV96Y192NE9leGM3V1ZUeGhvaWh3ZjAtdzMwLXRLcnRSQTlwN1U4eUVzUzhtME9MRXZVbmdlZFE0STliczNPLWR0OFM0TlY0ZnJtRDR0YkdCUy1nbVhJMlNtRS1ZdWh6RDVxU2lrQWJJNmhV?oc=5",
-   "summary": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li The Economic Times",
-   "published": 1797672209,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797675668,
-   "id": "a1adda3bc7fab3b8",
-   "score": 0.834,
-   "words": [
-    "gains",
-    "recovery"
    ],
    "coins": [
     "BTC"
@@ -416,23 +339,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb3ba34a684e9ea2": {
-   "title": "EU threatens legal action against Poland and Romania over MiCA - logos-pres",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMFlRQTZpNWR4WEZiMVVTd3pqRTFmbTkzcXVXaUVKeUQ3eFpQQmRaRGowSFFVaUgzYzhwWk5mYXYwYkctVXIwOEZ0ZkhOT3NzQWdsWlQ2aDJYeW01SmpKekVjMlZFYXRON3FoQVhmRHU2NThsOG9FZ3ZBUEx0RkREcl9vUXNNSjRNNFpYcWdOUnlPQ2FlM0IzRDVfWTFsX0pKR01vMFZBZ09MbGF0WkhxNWQxV29MNFRZZ0s2LWVpMGtiR29nbXJoajlpTFZHUQ?oc=5",
-   "summary": "EU threatens legal action against Poland and Romania over MiCA logos-pres",
-   "published": 1797672385,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797676280,
-   "id": "cb3ba34a684e9ea2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2206,23 +2112,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "8df838e2056fd094": {
-   "title": "US Treasury Bonds: prices, changes, trading volume & daily charts - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yek1XSXRUOXZiZzBmM0JzQUJEdVZ5R2pOMWFyR3ZGSGdyY2RLNG9IOU5IQnl2VWVCbkRBaXpoM2pDMXRXNjlEUW15UkYwSE94dkNEdC1n?oc=5",
-   "summary": "US Treasury Bonds: prices, changes, trading volume & daily charts - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1797672161,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797686459,
-   "id": "8df838e2056fd094",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3cdf78042b9f275e": {
    "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
@@ -11538,28 +11427,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5a8fb90da401395c": {
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QWVPSXNvQ2NYbks3RGdxN2dBbDJTT0NJME5PYmR5eldxMmw1b0F1V21WM1psdmhWYkxyVTBXWnJXS1kyY3loVUlVbWtzdjVFN0xmYWdydk9jUmNQeDU1a1g0SWJMS0N6eE14UWtRVktyUQ?oc=5",
-   "summary": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns LiveChennai",
-   "published": 1797672120,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797726065,
-   "id": "5a8fb90da401395c",
-   "score": -0.751,
-   "words": [
-    "higher",
-    "rate hike",
-    "reserve",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "3daf8039f5ae30e4": {
    "title": "FAA Chief Pushes for AI to Direct High-Altitude Flights: NYT",
    "link": "https://thedefiant.io/frontier/ai/faa-chief-pushes-for-ai-to-direct-high-altitude-flights-nyt",
@@ -12263,27 +12130,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2db18facfb950d4d": {
-   "title": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFYUhZTHktSWtYOVBBLV9Ld3dXWDdybW0zWFlZUV9oR1lCNEpsR3EwcGo0SGZfT1IxRHNRVmJaRUZJcGFJOUZ0Q1F3T0JSQUhFWmdCQ0JWT2g1d0IxUERLUXg3bTRZLVROU0dOT2tYemdua2hjWVd6N3V3?oc=5",
-   "summary": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert LiveChennai",
-   "published": 1797672291,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797728354,
-   "id": "2db18facfb950d4d",
-   "score": 0.422,
-   "words": [
-    "fall",
-    "reserve",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c8638a4d25a400ac": {
    "title": "Bitcoin Exchange Outflows Hit a One-Year Extreme as Just 10 Transactions Account for Nearly 60% o... - CryptoQuant",
@@ -20790,7 +20636,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0bf7722fa4779730": {
    "title": "1 PINO to ETH - Pino to Ethereum Live Exchange Rate - Bleap",
@@ -21282,7 +21128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ff5a8cf8b88903fb": {
    "title": "HOW-TO: Reading Market Structure and Liquidity on Bitcoin for BINANCE:BTCUSDT.P by Alhemitel - TradingView",
@@ -21337,7 +21183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b664ca8b04e9b719": {
    "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Motley Fool",
@@ -21395,7 +21241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "680e6e6a4bbbbf1c": {
    "title": "1 STAR to ETH - Star Dog⁠ to Ethereum Live Exchange Rate - Bleap",
@@ -21656,7 +21502,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "48a243c185d64501": {
    "title": "Bitcoin Miners Secure 9.7 GW of Energy Capacity in Texas - ForkLog",
@@ -21764,7 +21610,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b9577000083d6f85": {
    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report - TradingView",
@@ -28416,7 +28262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1e2a5ee55cc9d2a3": {
    "title": "1 AGENTS to SOL - Email Agents to Solana Live Exchange Rate - Bleap",
@@ -28473,7 +28319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1ec76b02ecf247e7": {
    "title": "Senate Approves Four SEC and CFTC Nominees for Crypto Oversight - www.tokenpost.com",
@@ -42255,7 +42101,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "94ac90d690f3bc86": {
    "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
@@ -50860,7 +50706,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a89772bfc19e077": {
    "title": "AI rebound rekindles Federal Reserve rate hike bets - Deutsche Bank - www.tmgm.com",
@@ -50881,7 +50727,127 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
+  },
+  "ffd11fd866181061": {
+   "title": "U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum, Solana See Inflows - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWktZdGh4WjdmY0RkdDJlUjZzdHVxdHZ1RUdhSEV5X29hNk83LXpIVWVkdVB5VnN6ZHBrM3J6eWF3bmtrWHowMXlXWmFpVGJia2x3cw?oc=5",
+   "summary": "U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum, Solana See Inflows bloomingbit",
+   "published": 1797844801,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797845480,
+   "id": "ffd11fd866181061",
+   "score": 0.0,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "104619ed4cfc5027": {
+   "title": "Vitalik ETH Store of Value: Tom Lee Interprets His Stance - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVW9aWThka2R0bURzMmdfeFl1TnFsand3ZDNyLXhBYklvaEp4VkpiTEtpcXRncDF0azdYWDFmWktfY0xXV2wxVGRkSE9hNTJIaXNJX0RIUUdRd2xFbWZaMlMwd0dhRzdXYkwzYTRxNDBaMU9NekJHcGE4SFB5dGx4d0NrcHllZw?oc=5",
+   "summary": "Vitalik ETH Store of Value: Tom Lee Interprets His Stance CoinGabbar",
+   "published": 1797843240,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797845480,
+   "id": "104619ed4cfc5027",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b997f52252237f76": {
+   "title": "AVAX: a -3.68% Day and a +1.73% Week Point Different Ways in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAybTdzX01mbVhYSGNEV1BBTDVoYUtkd19keXJlZzhCM200d3pieWpjMTBHVWVqM2pfT3lxbVYyS1pQTVFYMkgtNTFIanhWU29PWjJOYWlSNDlIaVhCcGZqZk5wQ3RidUd1Q0Fna0J5cVY?oc=5",
+   "summary": "AVAX: a -3.68% Day and a +1.73% Week Point Different Ways in CMC Data CoinMarketCap",
+   "published": 1797843780,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797845480,
+   "id": "b997f52252237f76",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c568bdc0e1eea8ac": {
+   "title": "HBAR Staking Climbs, Traders Eye $0.21 Price Rebound - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NzFSSE1mWG00cTBieGg0TURKT1BGdzhQNHA4bEkxM3Voc0Q1Q01oODVRMmpKWG50TldqaGJ6QjB5VXVhUTlOZHRuUF9Yem1ldjMtWmR0dUx1RGRtMXpaMWJMb2N5T2pLVzlkWHdTS19rNkg2Wk5mT1hvZGpOQQ?oc=5",
+   "summary": "HBAR Staking Climbs, Traders Eye $0.21 Price Rebound DailyCoin",
+   "published": 1797844920,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797845480,
+   "id": "c568bdc0e1eea8ac",
+   "score": 0.905,
+   "words": [
+    "climbs",
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e53b0b873857a6ed": {
+   "title": "Coinbase CEO Admits Most Crypto Tokens Were 'Noise and Speculation' - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbXVXYkJsWXNTenBLckpfcEx6YWVVVXhFWkRrcmdfUUFyUkpWRm13ejIzSThZZU1fcHozeWpaeHU2ZmUyRUt4RTkxeDFVeG9Md0xhMDBrd0xId0QwMjBmWGk3SWNxeFVTeVEzS1NEUEFoSEFFNktlTFBnZGQtSnUwZEV0TjZXT3hRVUItbTF1UFRnbjN4aFRLeW5JbXdfRXNuZDdQU3lYdlByREJjaExBdnRLcVJVSUQwV1lwRndDZUM?oc=5",
+   "summary": "Coinbase CEO Admits Most Crypto Tokens Were 'Noise and Speculation' TradingView",
+   "published": 1797839820,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797845480,
+   "id": "e53b0b873857a6ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64d397274d81762e": {
+   "title": "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUd0bHdXNXB2cHNKLTdyZDVxdm5aUUJjb0g4LTJIUkF6ZEkyOFowb250N19Fb2RLbVhSMHBLcXhyWU9JZ1pYbFRoelVxZFQxRkZ4UkRTNDJsNU5hRXVncGstdGxGSU84b0pTaU41dFpFd1puVEo3TURBZmNmNmZkX1BCTl9LQjEwSV9jOFFhRFV2aURGc0doOE45ZkN0YS1ERER3dUxWUDRWZw?oc=5",
+   "summary": "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank FXStreet",
+   "published": 1797844021,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797845480,
+   "id": "64d397274d81762e",
+   "score": -0.0,
+   "words": [
+    "rate hike",
+    "rebound",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
