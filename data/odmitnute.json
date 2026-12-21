@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 2732.31,
    "entry_ts": 1797822098,
-   "checked": 1797856869,
+   "checked": 1797857470,
    "reason": "„DogeCoin 14 Days price prediction Guide After ETF Freeze & Musk Tweet News - openPR.com“; sentiment DOGE −0,32 (25 zpráv za 24 h); trend: cena 0,0486 $ pod 50h průměrem 0,0492 $; RSI 14: 50",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": "326",
    "tp1_hit": true,
    "partial_pnl": 26.07,
-   "unrealized": 46.2,
-   "last_price": 0.04779,
+   "unrealized": 48.17,
+   "last_price": 0.04772,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 38.6,
    "notional": 3393.06,
    "entry_ts": 1797822098,
-   "checked": 1797856869,
+   "checked": 1797857470,
    "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP +0,03 (16 zpráv za 24 h); trend: cena 0,7684 $ pod 50h průměrem 0,7802 $; RSI 14: 38",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "327",
    "tp1_hit": true,
    "partial_pnl": 25.37,
-   "unrealized": 47.2,
-   "last_price": 0.7567,
+   "unrealized": 48.97,
+   "last_price": 0.7559,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -22382,14 +22382,14 @@
   ],
   [
    1797855070,
-   726.87
+   730.61
   ]
  ],
  "next_id": 323,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797856869,
-  726.87
+  1797857470,
+  730.61
  ]
 }
