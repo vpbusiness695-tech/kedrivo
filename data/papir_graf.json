@@ -1,6 +1,59 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 90,
+   "coin": "XRP",
+   "direction": "short",
+   "entry": 0.750144,
+   "sl": 0.757296186486735,
+   "sl_initial": 0.757296186486735,
+   "tp1": 0.7394157202698975,
+   "tp2": 0.73583962702653,
+   "tp": 0.73583962702653,
+   "qty": 4941.519433540063,
+   "qty_open": 4941.519433540063,
+   "risk_usd": 40.56,
+   "notional": 3706.85,
+   "entry_ts": 1797875466,
+   "checked": 1797875466,
+   "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP −0,05 (19 zpráv za 24 h); trend: cena 0,7501 $ pod 50h průměrem 0,7695 $; RSI 14: 33",
+   "quality": 90,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.59,
+   "last_price": 0.750144,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
+   "fees": 1.853426,
+   "slippage": 0.74137,
+   "funding": 0.0,
+   "funding_ts": 1797875466,
+   "trailing": false,
+   "atr": 0.0047681243244899986,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    }
+   },
+   "base_risk_usd": 40.56
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -7028,9 +7081,13 @@
   [
    1797871863,
    2027.85
+  ],
+  [
+   1797875466,
+   2025.26
   ]
  ],
- "next_id": 90,
+ "next_id": 91,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
