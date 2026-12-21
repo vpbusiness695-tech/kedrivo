@@ -129,13 +129,15 @@
    "direction": "short",
    "since": 1797817280,
    "until": 1797824480,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      102
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
