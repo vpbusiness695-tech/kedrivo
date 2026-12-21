@@ -16,15 +16,15 @@
    "risk_usd": 21.16,
    "notional": 1507.06,
    "entry_ts": 1797834686,
-   "checked": 1797840670,
+   "checked": 1797841260,
    "reason": "„Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant“; sentiment DOGE −0,29 (21 zpráv za 24 h); trend: cena 0,0485 $ pod 50h průměrem 0,0492 $; RSI 14: 47",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.55,
-   "last_price": 0.04839,
+   "unrealized": 12.87,
+   "last_price": 0.04809,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.58,
    "notional": 862.56,
    "entry_ts": 1797834686,
-   "checked": 1797840670,
+   "checked": 1797841260,
    "reason": "„Bitget UEX Daily | Ethereum spot ETF ends 11 consecutive weeks of net outflows, US Senate “; sentiment ETH −0,07 (28 zpráv za 24 h); trend: cena 1 519 $ pod 50h průměrem 1 537 $; RSI 14: 46",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.62,
-   "last_price": 1515.17,
+   "unrealized": 6.27,
+   "last_price": 1506.99,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -8222,14 +8222,14 @@
   ],
   [
    1797839459,
-   2077.74
+   2091.71
   ]
  ],
  "next_id": 105,
  "streak_reset": 1797838680,
  "pause_until": 1797925080,
  "equity_last": [
-  1797840670,
-  2077.74
+  1797841260,
+  2091.71
  ]
 }
