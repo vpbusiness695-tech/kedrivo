@@ -16,15 +16,15 @@
    "risk_usd": 40.56,
    "notional": 3706.85,
    "entry_ts": 1797875466,
-   "checked": 1797876668,
+   "checked": 1797877268,
    "reason": "„What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St“; sentiment XRP −0,05 (19 zpráv za 24 h); trend: cena 0,7501 $ pod 50h průměrem 0,7695 $; RSI 14: 33",
    "quality": 90,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -6.82,
-   "last_price": 0.751,
+   "unrealized": -10.28,
+   "last_price": 0.7517,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 40.56
+  },
+  {
+   "id": 91,
+   "coin": "SOL",
+   "direction": "short",
+   "entry": 57.33,
+   "sl": 57.895979134165856,
+   "sl_initial": 57.895979134165856,
+   "tp1": 56.481031298751205,
+   "tp2": 56.198041731668276,
+   "tp": 56.198041731668276,
+   "qty": 31.35992833479742,
+   "qty_open": 31.35992833479742,
+   "risk_usd": 20.28,
+   "notional": 1797.86,
+   "entry_ts": 1797877268,
+   "checked": 1797877268,
+   "reason": "„Saros Exploit Drains USDC From Solana Pools as Losses Climb Fast - CoinGabbar“; sentiment SOL −0,10 (23 zpráv za 24 h); trend: cena 57,33 $ pod 50h průměrem 58,73 $; RSI 14: 32",
+   "quality": 88,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.26,
+   "last_price": 57.33,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Saros Exploit Drains USDC From Solana Pools as Losses Climb Fast - CoinGabbar",
+   "fees": 0.898932,
+   "slippage": 0.359573,
+   "funding": 0.0,
+   "funding_ts": 1797877268,
+   "trailing": false,
+   "atr": 0.3773194227772403,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.2 ATR"
+    }
+   },
+   "base_risk_usd": 20.28
   }
  ],
  "closed": [
@@ -7084,14 +7136,14 @@
   ],
   [
    1797875466,
-   2021.03
+   2016.31
   ]
  ],
- "next_id": 91,
+ "next_id": 92,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797876668,
-  2021.03
+  1797877268,
+  2016.31
  ]
 }
