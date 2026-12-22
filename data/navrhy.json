@@ -1,5 +1,5 @@
 {
- "next_id": 336,
+ "next_id": 337,
  "items": {
   "144": {
    "coin": "BTC",
@@ -21957,6 +21957,114 @@
    "auto": false,
    "messages": [],
    "checked_ts": 1797929459
+  },
+  "336": {
+   "coin": "LINK",
+   "direction": "short",
+   "quality": 67,
+   "components": {
+    "shoda zpráv a trendu": 20.6,
+    "síla sentimentu": 20.7,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 5.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 21, shoda zpráv a trendu 21",
+   "entry": 7.63,
+   "sl": 7.712090000191894,
+   "tp1": 7.506864999712158,
+   "tp2": 7.46581999961621,
+   "tp": 7.46581999961621,
+   "sl_dist": 0.08209000019189491,
+   "qty": 103.96214378657207,
+   "notional": 793.2311570915449,
+   "risk_usd": 9.65075,
+   "profit_tp1": 7.2380625,
+   "profit_full": 16.8888125,
+   "rr": 2.0,
+   "size_factor": 0.5,
+   "reasons": [
+    "sentiment LINK −0,35 (8 zpráv za 24 h)",
+    "trend: cena 7,630 $ pod 50h průměrem 7,674 $ (−0,57 %)",
+    "RSI 14: 51",
+    "ATR 14 h: 0,0547 $ (0,72 %)",
+    "riziko trhu: 🟡 Střední (41/100)"
+   ],
+   "reason_short": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,630 $ pod 50h průměrem 7,674 $; RSI 14: 51",
+   "news": [
+    {
+     "title": "Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HZDZISEJEV25rYlRrc1IwQ25YOWx2OHpxRjVTTHZlbUp3bXBCeTZwSTR4LWM0ZjlTWUVFd2N3azFUUWRwckNCVi1DVlhWRHFFUTZaSGJIQllNTk9iTHNDNVNEWDBVX0tyTGRKNDlMWWw1WUVLUFE?oc=5",
+     "source": "Google News: chainlink",
+     "score": -0.905,
+     "count": 1
+    },
+    {
+     "title": "Chainlink (LINK) Price Prediction: $7.50 tests support after a 4.57% daily drop, with $8.00 still the first upside gate - Blockchain News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0p1aExEZjUyckRLZDc3dFY5bXdqeVFrWi1HNk9xU2tfc296aGg3c1VDUjhHNzFSOXZTVV9tSlhBYnU0WXU4c0YzeFdUOWxRbElyMG9Sa2Z6dWlvS3RudjZocy0zaEY1UnFVTzJsNlZYX09NZHBxLXg0cEU4dnM1M2sxd1RyRzJHZzQtYlhWYWZBOGM?oc=5",
+     "source": "Google News: chainlink",
+     "score": -0.537,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 7,712 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,674 $.",
+   "ts": 1797930676,
+   "valid_until": 1797937876,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 7.6735505999999996,
+   "rsi": 50.6530993380856,
+   "signal_type": "zpravy",
+   "atr": 0.054726666794596604,
+   "base_risk_usd": 19.3015,
+   "normal_risk_usd": 38.603,
+   "market_factor": 0.5,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 18,
+    "winrate": 38.9,
+    "winrate_low": 22.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 18/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.25,
+    "notes": [],
+    "risk_after_pct": 0.5,
+    "risk_limit_pct": 4.0,
+    "notional_after": 793.23
+   },
+   "id": "336",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1797930676
   }
  }
 }

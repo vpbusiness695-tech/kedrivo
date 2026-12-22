@@ -16,7 +16,7 @@
    "risk_usd": 10.49,
    "notional": 874.41,
    "entry_ts": 1797928286,
-   "checked": 1797930100,
+   "checked": 1797930676,
    "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,570 $ pod 50h průměrem 7,685 $; RSI 14: 40",
    "quality": 81,
    "trend_ok": true,
@@ -8511,7 +8511,7 @@
  "streak_reset": 1797838680,
  "pause_until": 1797925080,
  "equity_last": [
-  1797930100,
+  1797930676,
   2046.78
  ]
 }
