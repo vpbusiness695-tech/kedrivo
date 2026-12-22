@@ -1,43 +1,5 @@
 {
  "articles": {
-  "aa3eaa68b3999cdd": {
-   "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
-   "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
-   "summary": "A 5,000-token pool simulation gave wrapped XRP on Base a 5.24 RLUSD edge over the XRP Ledger before network and access costs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797787097,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797787270,
-   "id": "aa3eaa68b3999cdd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4191f715f5c78393": {
-   "title": "Bitcoin price before the Christmas options expiry - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IZ21ZckNMTXhtenJ5aGlybHZtY2RWZ1REV0VjNzI1SzZWQmRvU1p5SlYzbV9mRG1NSjlDeVE3SWJJTU8zaTJVUkVtWGRTSHJkM25TTWF1OEx0TU12Z0JaX3RVNDJDMGU2RWhHSDllQ1ZuRHJubXQxRVpDQ08?oc=5",
-   "summary": "Bitcoin price before the Christmas options expiry CryptoTicker.io",
-   "published": 1797786902,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797787270,
-   "id": "4191f715f5c78393",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c587a831e736d32e": {
    "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger? - CryptoSlate",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2RXcEprejhxTEhZY3piTDhxZzAweUtpSFZOVXc0WjRweGpVdngxVU94dFlaNmVla3RWSEExTzJteWtaT3IyNTdNaS1yelZabzZ6OTdQaXJrUjdxNkMxM2I1dXRYNkRNRFdic1c1RmpWZTFZRlpFTmFYN3pPdU15YzdXVkxpZkZxMVg1OWtlZVlUeXJUbFE?oc=5",
@@ -70,42 +32,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f4161bea5bc68bba": {
-   "title": "Doge Bridge Attacker Sells About 100 Billion Minted Tokens - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZQ0hkZWUxMlpNdXFDTFNLaWFWOXJ6MXFuMTZ2YXBycWtWSkRzY3g5QldvTUthZGxwRXBRZm4wZWJ0eWM1MXhjYzVzSnN6QTlZdDRzLXhMeWRhY3M?oc=5",
-   "summary": "Doge Bridge Attacker Sells About 100 Billion Minted Tokens www.tokenpost.com",
-   "published": 1797786867,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797787887,
-   "id": "f4161bea5bc68bba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6a2b550be36c47a": {
-   "title": "Trump Wants “the Lowest Interest Rate in the World” and Lisa Cook Gone. That’s Good News for Realty Income - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY1Z4eEpUNmpiN3JpWGRPWFI4Y0xlQjBNNHctcXRIeXl1RUozM2dKVlVpTXJudDNfR3FPMzNfSkFOajZZalNqVThLVHRGU2NKamlEdU1pREhWVkpxR2UwbW44SDQzaEpkUmRnWExWRElCUFhUYUQ4dVFUVXAyRjhBV3Z3YUNFRDlUR01hcllKNHc1SzJRV1RpbW5kNjhTUUcwbU5KSlh5bzhHelhXaUlONHNGR3ZpR24tT2NSMjJtVUdkdjgtUG9Z?oc=5",
-   "summary": "Trump Wants “the Lowest Interest Rate in the World” and Lisa Cook Gone. That’s Good News for Realty Income TIKR.com",
-   "published": 1797786900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797787887,
-   "id": "c6a2b550be36c47a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -164,26 +90,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5aaa369695e7263d": {
-   "title": "Litecoin Has Rallied 28% in Two Weeks. How Does It Compare With XRP and Stellar? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVm5hVXhMY19FdG45YVc3ZTgyaFEzU1R6VUszdG44bW5OWnhHVUJsM21lZ2xnbGNzNHJBeGVGaER6ZVloQVp4QklXbjdwTlBnVFg0ZXJhX0E5anV5M09UajVrbXNsNWY2cEpmWEEyN3FZVGVDOHpoNFBlbXNaVV85YUJQai1CZGF2WVVDbUNSV1BPdlNhQWo5cnpFNGVSa09qUURQcjlIUHVBWktQWmFHRi1lT1ZNNlpTXzZtWmNxWE5xd0NERWxNVzhUNWQ2d0IyaGo0RHc1WFpfcnJhX3NXdVJ2V1hrUnBhNTZEc1kyYmJtTWFf?oc=5",
-   "summary": "Litecoin Has Rallied 28% in Two Weeks. How Does It Compare With XRP and Stellar? The Globe and Mail",
-   "published": 1797786681,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797788467,
-   "id": "5aaa369695e7263d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -17397,23 +17303,6 @@
    "kind": "trhy",
    "first_seen": 1797846062,
    "id": "3c139663e222bb31",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4c1b210ee18b959b": {
-   "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - Floridian Press",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMlI5VlZnNzdwbjlLSFRpVjk3ZVBCOXdfeHk1TnhiRkxXN3FHb0doZzM2dVBNVjVJenV3bUEzck9ORlM4dHZiQnN6LUgzZEg2UTJrQWZFWHNsR0JaMHFMLVNnVTZ3cEhMaFowcHR4bjR6bVNHeWRqZ3VleS1PV3NTaHhzU1JpUEVXTWJzTEI4aFVzX3JMaW4zaXdBUjhFN2RzamJ1LTdyallnbEVnVE85MkozWEJJcjl1T1R3NFp3?oc=5",
-   "summary": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy Floridian Press",
-   "published": 1797787142,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797846062,
-   "id": "4c1b210ee18b959b",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -34700,7 +34589,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8e8beb1495cf65a2": {
    "title": "Quantum risk puts early bitcoin miners' addresses in focus - Yahoo Finance",
@@ -35435,7 +35324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a17ad7d598332515": {
    "title": "Bitcoin Lags U.S. Stocks for More Than a Year, Extending Underperformance Beyond 2022 Bear Market - bloomingbit",
@@ -43891,7 +43780,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a6292139d592f391": {
    "title": "1 APEPE to BNB - apepeofficial to Binance Coin Live Exchange Rate - Bleap",
@@ -50864,7 +50753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2683cec9604655ea": {
    "title": "1 ETH to CATMAS - Ethereum to CatMas Live Exchange Rate - Bleap",
@@ -50883,7 +50772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5035d03c851d3b89": {
    "title": "Upbit Singapore Launches Upbit Futures Paper Trading Service for Crypto Perpetuals - bloomingbit",
@@ -52127,7 +52016,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "95bb94c5c753bb2c": {
    "title": "1 PUMPY to SOL - Pumpy the Rhino to Solana Live Exchange Rate - Bleap",
@@ -52439,7 +52328,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bc3e4bee3d750389": {
    "title": "StageFive, Solana Foundation Team Up on Web3 Telecom Services, Pursue Stablecoin Payments - bloomingbit",
@@ -55075,7 +54964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6d2d516811c76acd": {
    "title": "1 GOOSE to SOL - The Goose to Solana Live Exchange Rate - Bleap",
@@ -55094,7 +54983,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "78ff6e62833c6cac": {
    "title": "1 BEACH to CHF - Solana Beach to Swiss Franc Live Exchange Rate - Bleap",
@@ -55389,7 +55278,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d7d87542c38857a3": {
    "title": "1 ETH to ARCUS - Ethereum to Arcus Coin Live Exchange Rate - Bleap",
@@ -57142,7 +57031,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b501f750ad6be8ae": {
    "title": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate - Bleap",
@@ -57531,7 +57420,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99307bd580e97957": {
    "title": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP - The Fintech Times",
@@ -57673,7 +57562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "decd7dd5ea528795": {
    "title": "BitGo Wins $100 Million Damages Award in Lawsuit Against Galaxy Digital - bloomingbit",
@@ -60278,7 +60167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4529913378cbed6c": {
    "title": "XRPUSD|XRP|Price:0.741|Chg%:-0.007 - TradingKey",
@@ -61108,7 +60997,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "9b31c7522dc51cdf": {
    "title": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - San Antonio Express-News",
@@ -61127,7 +61016,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "84a74a95aab04ef2": {
    "title": "Metis Reopens Ethereum Bridge With Reserve Gap Unfilled",
@@ -61322,7 +61211,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "2aa6e9cfd9ecfba1": {
    "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Yahoo Finance",
@@ -62373,7 +62262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "28933ca0d125f730": {
    "title": "1 LIF3 to SOL - LIF3 to Solana Live Exchange Rate - Bleap",
@@ -62392,7 +62281,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "31cef4e274c93691": {
    "title": "Convert 10 KWD (Kuwaiti Dinar) to ADA (Cardano) - Bybit",
@@ -62574,7 +62463,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4f47ea4cc03ec66d": {
    "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
@@ -62901,7 +62790,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ec40df5ab0be2b7b": {
    "title": "Anthropic Doesn't Sell Chips. Why Is the Stock Falling With Nvidia, Broadcom? - Benzinga",
@@ -63087,7 +62976,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "f9c35c8e747f98bd": {
    "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now - The Globe and Mail",
@@ -63412,7 +63301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0a73a66690459438": {
    "title": "DigiFT and Formation Plan fJX Trading and Collateral on Solana - Securities.io",
@@ -64317,7 +64206,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "81b8c87b6a2cf106": {
    "title": "Nvidia stock price crash: Reasons why Jensen Huang-led company's shares are down ahead of Christmas-New Ye - The Economic Times",
@@ -65187,7 +65076,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "bb91c896c15a3455": {
    "title": "Gold extends losses as dollar firms ahead of US inflation data - Kitco",
@@ -65398,6 +65287,161 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "be5814b051be3d7d": {
+   "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
+   "link": "https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates",
+   "summary": "The two delegates had 553.6 million ADA in voting power in the last snapshot before they retired. Affected holders need a new governance choice to withdraw staking rewards.",
+   "published": 1797959799,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797960071,
+   "id": "be5814b051be3d7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4c50aff9ea34032": {
+   "title": "XRP, Bitcoin, ETH & Solana: 8 Leveraged Crypto ETFs Delayed Until Jan 2027 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdUtSXzB6SndWYVVuRTltOHRSUTNYdjN3dks4SHpvZVU3Tzg4VkpBVUUyZTlIdGx1TTc5RGY1M3Z0Q05oN29qa1k1T09HWlFLdXA5cGZIb3AwRldrZEMtUTVjaHVkbFAzRVZUV0JMODdQSHdOenBCSDVLUG4wY0xSc09namV3dG04c1JtVTEzMjhSM0d6TDJBck90Y1dzQUtWVU9HbHVta1V1aGVpb1JHRXFB?oc=5",
+   "summary": "XRP, Bitcoin, ETH & Solana: 8 Leveraged Crypto ETFs Delayed Until Jan 2027 CryptoRank",
+   "published": 1797954341,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797960071,
+   "id": "b4c50aff9ea34032",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "01710b7b7fccb6a9": {
+   "title": "1 ETHCH to SOL - Ethch.fun to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHQTNEdEY4clVVXzladU1WTFhTdnIyU3Brc20xTHE0Wkl0RWxzVi1iRF9qSE93aGpabU9PYkJSaHg3R1Q1ZE5lUS1TOHZTLXprY1lfcWJOdmdJNkVoWUNLbGh3?oc=5",
+   "summary": "1 ETHCH to SOL - Ethch.fun to Solana Live Exchange Rate Bleap",
+   "published": 1797933954,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797960071,
+   "id": "01710b7b7fccb6a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "701c61276776daa9": {
+   "title": "XRP News Today: Can Dubai’s New Rules Give Ripple an Edge Over Tether? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHlvWFVQdF9QdkdHcWtQYkV2ZTcwUkFaVnVUNFZvSFFtQUJDNmlUZWJxSTg5NkhaQjdIUnBhU2owREVWZnVJYUZBWm9KMGR3TXAwaDcwZ0Y0MU8tdHNuZnBKWnFIQnVFdWp1eWtaQkNROHlBUUpRTUxVMERlVUJlUloyR1h3bmgzXzFGdUFBaUotQjJoUV9KMVBsZ1RjV1JSeVdN?oc=5",
+   "summary": "XRP News Today: Can Dubai’s New Rules Give Ripple an Edge Over Tether? CryptoRank",
+   "published": 1797955262,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797960071,
+   "id": "701c61276776daa9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0ae6f63f7d86948": {
+   "title": "Convert 1 EUR (EUR) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWWEprQy15X1Z2elRKQzZUaVpTSUwyNDVzVEwtOEJHeHRKR1RWZ2QtX0txQzcxZ2QybWJxdHhYcVY4NEJVOUJRdkt1TlBta2J4YllKQ1FaUHJ5dw?oc=5",
+   "summary": "Convert 1 EUR (EUR) to LTC (Litecoin) Bybit",
+   "published": 1797897600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797960071,
+   "id": "f0ae6f63f7d86948",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "98bc794365eedbb0": {
+   "title": "Toronto vs Detroit: 2nd Period Spread - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01M3pISTdGaHJ4M1Jsc1BYMUo0WHd5eGJzN0ktNXNYeDczUVA5c3lvVVc5T2xPUTNLOXc5VXBGQXBkOFcwRnk5NjgwckdCZTdsT1U0LTQ1bUthRmwyYmNzU0pOdU9LRzB5YmU4UEVOX1RvVWtnQlV3Nl93?oc=5",
+   "summary": "Toronto vs Detroit: 2nd Period Spread Coinbase",
+   "published": 1797895237,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797960071,
+   "id": "98bc794365eedbb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ed49467e4eaca54": {
+   "title": "Average Bitcoin ETF Investor Down 40%, but Funds Still Hold 1.15 Million BTC - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2lWbGx4UjRLdGJJeWRCcWFEZmZGcldJcmZRa2NmVUdDbXplaFpRSUVHUnFyTk1LVWRGTU9RSWRXaDBiNzc1S19Sb3NVaE9NV0NKemRkRWlOb3ZuSnlaOFozTXh6WHZSakI2eVg5cWMyNVhHbWptWDdBalRIUDE1ZHM1aU1CMzgyMXVXY2duUzhaSXlwbmlKemlSNXZHX1JWSV9HS1Qtd1hFd1VlSy1OcXVnNA?oc=5",
+   "summary": "Average Bitcoin ETF Investor Down 40%, but Funds Still Hold 1.15 Million BTC Koin Bülteni",
+   "published": 1797942398,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797960071,
+   "id": "5ed49467e4eaca54",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0df9bc942213f0e": {
+   "title": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - The Herald Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOU1daMHYyYUNSakZYcXJyOFZVQ3Vwc0xjZmFoM2dJUEg0anYwMTBzY3JWYk8yVml6dXJlczFFcGlFRE04c0xwWGdhM2dmeWZqbl91SG40bFlBU01zR2w0RXlhb2xURm01cXFjUzN3VmIzMEFBS25sdFc0UXoyLUhTTEEtVG1jNDZNUjhrU0pvNzE4c280Y2FOZms4amxxQWptTzloRkpZZ3RwU2VYVk5MN3pKOE8xbDJWTFBxbjdsRk5peTVIZUlUZjRISFFTZzJGUGo1RWJGNWFnUmxCc2daTlVNcXZnaGFURlV2S3JTdGZBZzl1eUZEcmZWZGg?oc=5",
+   "summary": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak The Herald Journal",
+   "published": 1797952214,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797960071,
+   "id": "f0df9bc942213f0e",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 9
   }
  }
 }
