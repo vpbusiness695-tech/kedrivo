@@ -1,44 +1,5 @@
 {
  "articles": {
-  "2f739de544e427ef": {
-   "title": "XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGVVcDd4cjNPNUNidERjVzlzeHV6MWFfaTJQQkVvaUxQZ0d1cXE5OExNNDlkM3ZmeUhDZ2gtaXp5dFlnWHgyM3NFNTNSc2NoNmIxejhRY3pFU0tEeFBETVo5b3F1SDd2SWxBZ3BZNW5NWVNmajYwX3JKaElodk5JbmFXeTJRS1RkOHFUNTdPLUZnVVB2X0FtTmVmSnBnMVd2aDJkYTI3LXZ1Y0NFTkpFSFZ6R1hYR2VzeTBvNl9kdTBsa3o0Q1c1ajJKM2hobWlM?oc=5",
-   "summary": "XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? 24/7 Wall St.",
-   "published": 1797784500,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797784651,
-   "id": "2f739de544e427ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "034243d5a27cb3a5": {
-   "title": "Litecoin Has Rallied 28% in Two Weeks. How Does It Compare With XRP and Stellar? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNXRIdDYwVkJMeGUxSS1MQnJQdGtQXzZpZzdWWHVXeXZ0a3pTcllUWTZaenRKTTByZHhLcGhDRjJiRVAzcU5VUlBGalR6WDcxSDFPdkstZmd4ZVBIV0lTSDRoR2pvZXItMnV4bWEtRFRYQnJqVklieTZrMmZRaGtVMFFCOWtCWVQ4Y2VHRFhRTkFMSl9QUHE4bGpVanVuQmI3b3kzX09aV1ZPTDE3NmlFUUJtM3VsOFFqYWtPUkNIN1FMel9PMUtDT1pKMnc3X1ZUVnc?oc=5",
-   "summary": "Litecoin Has Rallied 28% in Two Weeks. How Does It Compare With XRP and Stellar? 24/7 Wall St.",
-   "published": 1797784800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797785469,
-   "id": "034243d5a27cb3a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "18c9af22465710f4": {
    "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
    "link": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
@@ -113,23 +74,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 53
-  },
-  "05a07246596505ec": {
-   "title": "Critical $148,500 Governance Vote for 1inch Network (1INCH) Ends Today - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSekxGcEtZbTNWZ3FwVkxzS0FpcWx0ZDczOHNMUk04ZWZha1BTMmJUX2JiSkZTR3FJbFh4Snlfa1hmR3BORUc3WVZqSEdYSlV6eFFYQ09DeEJndkNRdmxCb1RYeXdIQWpXNFkxaEJUdlV0SmNlYlE?oc=5",
-   "summary": "Critical $148,500 Governance Vote for 1inch Network (1INCH) Ends Today Kriptofoni",
-   "published": 1797784800,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797786681,
-   "id": "05a07246596505ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4a5597471ae8a5d3": {
    "title": "Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists - Bitcoin News",
@@ -1370,25 +1314,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "ba57f3ef80bd8bc0": {
-   "title": "1 TESLA ERA to SOL - The Next Apple to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvbUZrcWpHd01DNGhIMFdDamdoODZPOXhJVkNLZFZCcFlYcE9oclhqVXNHTnEzb0gwWGgzNm4wN19RSV9fNmFBWEExZXVYUmhGYXV3cUJvUU4tblRYQUhVY0VB?oc=5",
-   "summary": "1 TESLA ERA to SOL - The Next Apple to Solana Live Exchange Rate Bleap",
-   "published": 1797784702,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797795581,
-   "id": "ba57f3ef80bd8bc0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "2d5a64c824b33d29": {
    "title": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? - The Globe and Mail",
@@ -3668,25 +3593,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "22be202016197b1b": {
-   "title": "iShares Ethereum Trust ETF (ETHA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkNkZmJVOVBlcXNWYndDbnc1WXdVVVQ5WkZFSzVsUFRRM1NaOWM4Z0M3dlFKNEhxUlh4VUJmZ0tnbEV0WTVsY1FJVFJZX3plejJHMjJEVWNnUUNXT1dpMGI4ck1vaHRWbkw3YkxyY0dtOERVN2E1ZHlVSzMtYV9LVjE5cUg2SFdOajNudmZ1UFpZQQ?oc=5",
-   "summary": "iShares Ethereum Trust ETF (ETHA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1797784299,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797807698,
-   "id": "22be202016197b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "d4bca892461deb02": {
    "title": "1 ETH to USAR - Ethereum to USAR Live Exchange Rate - Bleap",
@@ -11392,25 +11298,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "cd7eb5eaae56bbe8": {
-   "title": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRnBvNUoteERvNVFOMzhVdU1USEw1TkQ0cTlTbm5PX3hPS2cwQXA0bWpJM2pvVUdfaF9ibVJBSjR6QkszYlhtSjU1YXNzdExURG1oOTBaLU9jMlp2c0l4ZkZYZWRHdjNWSExXdE9aN0JGeV9RT1ZZdHJXWXgwRHhyUENSS3lCa2RxbmZndE5ZYUNfeFd6S0ROSGxpLXFhd0JldjhVYmFOa2NOY1IwdG43dmt3Q005OUQtX3NfeGpzNlZfRVhDdmIzcmhQaDd1T1ZPenVkUXhR?oc=5",
-   "summary": "Dogecoin (DOGE) Five-Year Price Prediction: Can It Reach $10 by 2030? TradingKey",
-   "published": 1797784337,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797831090,
-   "id": "cd7eb5eaae56bbe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a43afc41d6ecb860": {
    "title": "Justin Sun WLFI Lawsuit: Why Is the Legal Fight Taking a New Turn? - CoinGabbar",
@@ -35389,7 +35276,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3c077395ffe3d0c9": {
    "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
@@ -35867,7 +35754,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e57558a5c8fc0879": {
    "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - The Motley Fool",
@@ -36383,7 +36270,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "124448624b3eef9f": {
    "title": "Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care - Benzinga",
@@ -44368,7 +44255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0d96e4bb7648f763": {
    "title": "1 ELON to BNB - Nietzschean Elon to Binance Coin Live Exchange Rate - Bleap",
@@ -47677,7 +47564,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1282cc943647e338": {
    "title": "1 BSC to BNB - Binance Sheep Coin to Binance Coin Live Exchange Rate - Bleap",
@@ -48875,7 +48762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "314706e36135af6b": {
    "title": "1 FOBO to BNB - fobodotfun to Binance Coin Live Exchange Rate - Bleap",
@@ -50721,7 +50608,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8f1e8488f6b04a4a": {
    "title": "Vietnam’s Sovico Group explores asset tokenization on Solana as SOL price slips 3.6% - Crypto News",
@@ -50997,7 +50884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "11442ecd51981810": {
    "title": "1 EMBERVANE to XRP - Embervane to Ripple Live Exchange Rate - Bleap",
@@ -52865,7 +52752,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8feb9db33aeba221": {
    "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - The Motley Fool",
@@ -53633,7 +53520,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b98fc62708ca7ec2": {
    "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - Nasdaq",
@@ -53921,7 +53808,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "080615b0dfa8f417": {
    "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - Yahoo Finance",
@@ -55682,7 +55569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7142acde03dc4d03": {
    "title": "1 ETH to SOLLC - Ethereum to Solana Lean Classic Live Exchange Rate - Bleap",
@@ -55778,7 +55665,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "764d9ada49a9d58d": {
    "title": "Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet",
@@ -55818,7 +55705,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7fbd67f6966096c9": {
    "title": "1 USQR to XRP - USQR to Ripple Live Exchange Rate - Bleap",
@@ -56367,7 +56254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d7aa5c21f523d087": {
    "title": "1 LCS to BNB - LocalCoinSwap to Binance Coin Live Exchange Rate - Bleap",
@@ -59161,7 +59048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "47a25ab7778ee26d": {
    "title": "Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally — But There's a Catch - Cryptonews.net",
@@ -62019,7 +61906,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fe1426653ffaa7ec": {
    "title": "Bitcoin ETF Holders Need a 67% Rally to Erase a 40% Loss",
@@ -63311,7 +63198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a77fed33657193de": {
    "title": "Ethereum holds $12.6 billion in DeFi stablecoins, about 44% of the total, per Token Terminal - Crypto Briefing",
@@ -64670,6 +64557,192 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "80688e0a6e88ee84": {
+   "title": "Coinbase, BNY, Kraken Join Ethereum Post-Quantum Alliance - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjllWlRmQVFSMWJwMDRVNG9LNUM0VWctMDhBTFQtRTRfMklMOG9tRUhUQUNCNzZmUTFQeEJ4SGxNQkNWWWpIaV9Mc1FTSDJQaExLWEZrTmVZemdiSTU4VkhmSDdDdS1aMDRoMVNYUF9aN1p4ckRZc3pXdEVCc3dyRlpvYVhHM1NwM3kwSUdmbmNVT1NtWHI0NGtNRzItX1NtYU9JNFdCZ3J2dmdRNm00VUZpNGQ?oc=5",
+   "summary": "Coinbase, BNY, Kraken Join Ethereum Post-Quantum Alliance CoinMarketCap",
+   "published": 1797957000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797957667,
+   "id": "80688e0a6e88ee84",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "deec2c2d3606aea4": {
+   "title": "Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1McjdVdlN4VFd0Q2FaZVVkVTdaMmJUTC1zLUUwaDRDUU9IRERKLXo1NlJvQ0hPUjF1OVZDb3lTRjVoLVRfTnJQX3JHUEJCdkQtYUhQYmR3aFFRakZITWxIcVdSNTJuWXpFRVRGMWlfZ0lnZC1UNS1PcDVZWQ?oc=5",
+   "summary": "Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027? CryptoRank",
+   "published": 1797954341,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797957667,
+   "id": "deec2c2d3606aea4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "36c6875b647c6324": {
+   "title": "Solana Foundation, Sovico Group to Examine Tokenizing Vietnamese Assets - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdUpZOGkxeTV6am91QnJEWE96eVJxbG9xZDQzdXJVX1ZYb3FyYThqR0cxUUs5YTZiNnZadTFDMUlHUGdBWVM2eHdGdVpwdzBFMWxhUWE4UmdFODI0ZjN2MVloZFgzU3YzN3U3cFYxdWtPRG1NeUE?oc=5",
+   "summary": "Solana Foundation, Sovico Group to Examine Tokenizing Vietnamese Assets BigGo Finance",
+   "published": 1797957300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797957667,
+   "id": "36c6875b647c6324",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c14e9779264295c": {
+   "title": "Tom Lee ends Bitmine's ETH buying spree after $11B loss | CoinDesk Videos - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNlVkgwV2hyWS1xeUpQV0pqVTVIV0hjSFhjYUx4YWtNLTBjSEdXNUM3T1JOZTQtZkhJZEV5SV9yelhrRUFrTWt1OWRaWnVKc1gzbm9PQUw5WWt5MEFSazg5c3VoZVVIVlQ4N2VTUFJMeEU5ZU5pT1EyblFnUHk3aHIxcFdrd29ib3pUUQ?oc=5",
+   "summary": "Tom Lee ends Bitmine's ETH buying spree after $11B loss | CoinDesk Videos CoinDesk",
+   "published": 1797954998,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797957667,
+   "id": "3c14e9779264295c",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3da58680501f6f91": {
+   "title": "Frogboy Memes Price, FROGBOY Price, Live Charts, and Marketcap - Coinbase Portugal - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wREJPTjdNejFsZV9wNTl2Qlh4NHNSYl9tRkU4QzFIM1ZPaTFFVHVESHZuV1BpcVR4S0tUOHpRYmJpSUVHcmNmZzBVLVNCNklrOXVETWJMMHdKRkxjTHg2a0RobGh2NUdPZy1EQWRYajh1dHZB?oc=5",
+   "summary": "Frogboy Memes Price, FROGBOY Price, Live Charts, and Marketcap - Coinbase Portugal Coinbase",
+   "published": 1797955598,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797957667,
+   "id": "3da58680501f6f91",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8e29adec5b0f38b": {
+   "title": "1 20267 to XRP - 20267 to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KVUttR1NZWElZX0s2NjVobDl5NlBpM2tpdnJBaFgwbVVUaXc3SWdGMzZ6a3VYenJsZG9CblJRUUVWckpZSjZkOEl4ZmJIbFM0VHhrdlZGem56R3h6?oc=5",
+   "summary": "1 20267 to XRP - 20267 to Ripple Live Exchange Rate Bleap",
+   "published": 1797933565,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797957667,
+   "id": "a8e29adec5b0f38b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "be34f9628f0d31d0": {
+   "title": "1 KIN3TIQ to XRP - Kin3tiq to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRmF0UHpuR0xCdkJUZ0N4WHAzSkFCWVVWTzVXRjc1ZzVRcEFjUG1hUUlkeU5EbkFrRzBYb2poVk5FR2h2ekZTaXhYR0Z4NWJIYUkxcEJtMDdPc2VHOS1N?oc=5",
+   "summary": "1 KIN3TIQ to XRP - Kin3tiq to Ripple Live Exchange Rate Bleap",
+   "published": 1797933954,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797957667,
+   "id": "be34f9628f0d31d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2d3c45f38353369a": {
+   "title": "Blockchain Privacy Emerges as Crypto’s Biggest Next-Cycle Narrative - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNThXQmM5dGZyQTg2UjR4WGFGQkxYTlZJdll2M1pRbmozT2I2NjM2QzZYTC13b0xfTlJEeHpGOUlTTnZUS3UweGxwRFUtNDVELTRvZXFkOE1UX18xWW1yQXNmVnNMOG5KejlzTU5hVm5PU3FsX2N0eGxhbFJid1MyU0otRFJtWWI5YnZzbzB2elJueWFfUFRmMlRjc3FVUmfSAZ8BQVVfeXFMTTU4V0JjOXRmckE4NlI0eFhhRkJMWE5WSXZZdjNaUW5qM09iNjYzNkM2WEwtd29MX05SRHh6RjlJU052VEt1MHhscERVLTQ1RC00b2VxZDhNVF9fMVltckFzZlZzTDhuSno5c01OYVZuT1NxbF9jdHhsYWxSYndTMlNKLURSbVliOWJ2c28wdnpSbnlhX1BUZjJUY3NxVVJn?oc=5",
+   "summary": "Blockchain Privacy Emerges as Crypto’s Biggest Next-Cycle Narrative Coinpedia",
+   "published": 1797957091,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797957667,
+   "id": "2d3c45f38353369a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6dc241d11b61c000": {
+   "title": "CFTC Sues California in Fight Over Kalshi’s Sports Event Contracts - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaWlYZE1GZXpnVjRRazVjQnpETkJscEMxUjdkLWtEZC1YNDN0V29kNEFxTldRU2l4UkJXVWdjdmwwQzYzQmh6cmpZSzU2R0NMcnRuSDNiaGJjVC1ZeUVoR28yLXprV1NGbGFYNDZ3Q3BGbEpoNDhyNUY5bjNSekc1NjVnUHlBbmJhS09VaGxWV2ZXTHVhaXFpMUV3ZmlRVXlzbkdHUURHcw?oc=5",
+   "summary": "CFTC Sues California in Fight Over Kalshi’s Sports Event Contracts The Crypto Times",
+   "published": 1797956931,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797957667,
+   "id": "6dc241d11b61c000",
+   "score": -0.809,
+   "words": [
+    "sues"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f083662d82c6c6e3": {
+   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZXNZREVnQzEzNXZqWEM3TUhqaTR6bDdJR0t3UHJSejdSOFlGaExJbllMQnltMmctTFFQbVZtVy03WFBCdUFtYmtkUzVxQVlHZC1uVE5qVERqeldPb1ZGcFRQX3pRMVgwMWZBUkp0ZW9DWW9oX0hkWWxXLTRGd2daZE5WSGU5Rk15dEVtbU1PQ3BqTGtiS29Mc21ZYk01QzFBTHV0MjZfOGNuSVJBMTE0Y1BtaVJfd2xBRURUWWl6SWVpTzNFT0U1TVcteGVUTnVFbVhVa1piTkN0OWZUY0NBQWF5NVl6RlVRanc?oc=5",
+   "summary": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan The Globe and Mail",
+   "published": 1797935819,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797957667,
+   "id": "f083662d82c6c6e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
