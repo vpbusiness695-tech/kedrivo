@@ -57,28 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "459a58b403cc7fd7": {
-   "title": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMHllRTBDNWJVSFlSLUNjTTcyMDNqYm9fSE1CTjE4S0YzT1IxbEMxT0hOQ3E1aUJLSld5VXlwN3VRYXNkZzRvWk9Ed25tTXl2ZkZyUjRKYzRaZjdRc2JjZHdGR2NsV0szb2lkaHIzNVIwLWZuNlhtaXJSSjludkxkMDNEaDg3bGlmMklZOFRTWmVOZ0pEcm8yVWN2Ri1abUdtZ0N4by1CMm54X0NuTGN3cFI2X18tYXFIcEVvZ3JvZVNiQkRENnd5N3VVTDhSOTF4cGdKODlaYnRjSTFTaFN4SEszMEwydUUxQ1lQSUVuZmtzQ2VPclVCSDEweEE?oc=5",
-   "summary": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets TradingView",
-   "published": 1797736800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797738679,
-   "id": "459a58b403cc7fd7",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0acfce9052e01cd3": {
    "title": "Hyperliquid Restricts Access for Wallets That Traded With KuCoin After EU Sanctions - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ubnhTVW5DdHE3QWMwcFZaMmlETmNwRWM3R1l1bGExOTdXcGdIOWJ1Q3I4amJvcHhLcVBHWHowbGMtYTlIUEZ2ZVlhVC1oRXNhQVJDLQ?oc=5",
@@ -95,28 +73,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2d16d4041fe31511": {
-   "title": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2FnZWxxdzVVTVZHanJkM2c5LUZibzVuQU5pZ05rZTl6LVdhYzc2b1RqVHZBQ0RwQmIzU0VQV29NRXNfX3VKdVhxZGRMZzJxZ1FFVXFVbkd5VUF6QmM0UHI4MGtfVHotS2syRDJrbi1rMHJOZTZxS0R3R3RfUUYxNnBtSFI5MFBUZ0hSMGlMRkJNakJFWHNOSWRkeEN1STA?oc=5",
-   "summary": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets Yahoo Finance",
-   "published": 1797736800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797739294,
-   "id": "2d16d4041fe31511",
-   "score": -0.075,
-   "words": [
-    "losses",
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 2
   },
@@ -157,23 +113,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "3a1483edf6c7baff": {
-   "title": "BoJ Rate Increased to 1.50% | 19 Dec 2026 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN0hkTndKYk0tTzZiSXV2a1dYbmU0R2FSc2hnT0xRSlZkNnlEeFlaRTBYMW5TdXBTNGlpUDVLajVQc2U4NUh2Vm01cUhPaTB3WTJoWEhPZGU4dVFuREtnaWtaWl9DNlotUEs0TU1SZDFiY0NpbllEbXpQeTdOSHpxVA?oc=5",
-   "summary": "BoJ Rate Increased to 1.50% | 19 Dec 2026 www.tmgm.com",
-   "published": 1797736532,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797740458,
-   "id": "3a1483edf6c7baff",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "939612b4777fd9bc": {
    "title": "Hyperliquid Restricts Access for Crypto Wallets That Interacted With KuCoin - Kriptofoni",
@@ -3419,26 +3358,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6253f5831025ff74": {
-   "title": "1 TBB to BNB - The Bitcoin Bull to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nQ25uTFRINkxpQXhJMUp3bEhndTZYTDUtbkl4ck9kTlBqWVE5STFkNVNPT0tON01pTE04NVZTYnJtRHpKUlZBZk1GWXV0b3RBclZTRkNxbkhFUQ?oc=5",
-   "summary": "1 TBB to BNB - The Bitcoin Bull to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797736288,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797759665,
-   "id": "6253f5831025ff74",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "15d873058339fcd0": {
    "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends - Yahoo Finance",
@@ -7726,25 +7645,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9a9c6cb94cd49bbc": {
-   "title": "1 SQUATTERCO to BNB - squattercoin to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNHJpaUZjb3FGMjhvcXhlUG5OOWpTZ1Q0NVlqTTdVZVBrWUJEQlRBUTZfTHNJWGF0YzBsbUplYjNEeGJ6SzFFb1p2SmhIZlRhZWF6b0RtQnNPUG1HdDRhTnBGSQ?oc=5",
-   "summary": "1 SQUATTERCO to BNB - squattercoin to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797736639,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797775290,
-   "id": "9a9c6cb94cd49bbc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "7b1d48122731a07a": {
    "title": "How the fight against financial crime is helping criminals",
@@ -17221,25 +17121,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a76c9de71626aa43": {
-   "title": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tMGxhZERNdU9Lb0JnVDdMVndyYWZrdFhFRkd2Q1E2LUk2cjhoUUEtWDloeHc1bE02dTNkazkzNkxsd2hseDZoZERSSXhGNU55bU9iaE13?oc=5",
-   "summary": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep Cryptonews.net",
-   "published": 1797736770,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797810069,
-   "id": "a76c9de71626aa43",
-   "score": -0.905,
-   "words": [
-    "bans"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "61aaca111c959ea4": {
    "title": "CARF : Canada's new crypto law comes into force on January 1, 2027 - Forex Quebec",
@@ -33993,7 +33874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "dd2ac4c14fb54757": {
    "title": "1 XRP to CALLOOOR - Ripple to The Callooor Live Exchange Rate - Bleap",
@@ -34341,7 +34222,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bba86fc9304a689f": {
    "title": "1 CAESAR to ETH - Doge2 to Ethereum Live Exchange Rate - Bleap",
@@ -35119,7 +35000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7dbdd9126c62c16a": {
    "title": "1 ARENA to XRP - Arena to Ripple Live Exchange Rate - Bleap",
@@ -44274,7 +44155,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "247ab06b67b9a6a9": {
    "title": "There's More to Nvidia Than Just Its Numbers, and That's the Real Problem - The Globe and Mail",
@@ -44632,7 +44513,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "84e529e4f845ca27": {
    "title": "The U.S. Senate has approved restrictions on the export of AI chips. What does this mean for Nvidia's stock? - Oninvest",
@@ -51937,7 +51818,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "174d0eaf1dbcbab6": {
    "title": "Nvidia Stock Edges Lower as House Votes on China Chip Curbs - TradingView",
@@ -53065,7 +52946,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "910324561997f824": {
    "title": "1 BNB to CR7 - Binance Coin to The final SIUUU Live Exchange Rate - Bleap",
@@ -54850,7 +54731,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "ab9ff82cc0d1fe41": {
    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100 - Yahoo Finance",
@@ -55851,7 +55732,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "9e6a218aade951ff": {
    "title": "1 SOLA to XRP - Sola OS to Ripple Live Exchange Rate - Bleap",
@@ -55890,7 +55771,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "94d321b48f048751": {
    "title": "1 Franklin US Equity Bitcoin DRIP Index ETF (Ondo Tokenized ETF) converts to 0.052748 Binance Coin - Bleap",
@@ -55929,7 +55810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "5bdc612827edcdb2": {
    "title": "Elon reveals he has Asperger's as Dogecoin tanks & Aidy skips all SNL sketches - www.the-sun.com",
@@ -56902,7 +56783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "f6ad496aeac260a1": {
    "title": "1 XRP to PQC - Ripple to Post-Quantum Cat Live Exchange Rate - Bleap",
@@ -56959,7 +56840,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "b4b09bd1dbcb3bfc": {
    "title": "Litecoin Prepares MWEB Exit Switch to Guard Against Quantum Threats - The Crypto Times",
@@ -57565,7 +57446,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 3
   },
   "6a6d9709ba8a1d58": {
    "title": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO - Complex",
@@ -57857,7 +57738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "acf146a7121b6f17": {
    "title": "Dogecoin price on Dec 21, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -57876,7 +57757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "5c49704d4c7fd3a0": {
    "title": "Cardano Committee Blocks Mesh Funding Despite DRep Support - CoinMarketCap",
@@ -58200,7 +58081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cab306e033ca355a": {
    "title": "1 BEARS to SOL - The Fated Bears to Solana Live Exchange Rate - Bleap",
@@ -58692,7 +58573,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "f1c3045b9816678d": {
    "title": "1 ELF to BNB - The Elf on the shelf to Binance Coin Live Exchange Rate - Bleap",
@@ -58766,7 +58647,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b30409ddc66f8b43": {
    "title": "Sell Polygon (POL, formerly MATIC) for Cash - Bitcoin.com",
@@ -58982,7 +58863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ffbff61f7fda2d43": {
    "title": "1 FASTERMP to BNB - GTA6 MultiPlayer FrameWork to Binance Coin Live Exchange Rate - Bleap",
@@ -59148,7 +59029,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4c69449a291b30c7": {
    "title": "Financial Health: Fed Rate Hike & Staying Grounded - WENY News",
@@ -59280,7 +59161,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ec31fa4a27268731": {
    "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
@@ -59371,7 +59252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "08422a106db15c3d": {
    "title": "[2026 Year in Review] CrypTito: Representing the Philippines Globally While Rules Tightened at Home - BitPinas",
@@ -59403,6 +59284,190 @@
    "words": [
     "falls",
     "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "44dafc699c99de8e": {
+   "title": "Stage Five signs MOU with Solana Foundation to bridge telecom and blockchain - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IVjNkeGEwOXB5RVNRbUZIYm80aFc3VUpfR1NfYlNUTmp0WVlLMjFsVXFaT293VlZFbkw5SldsMmY5S0pMRTBQMEYydi03cVRvR0k4OVNycw?oc=5",
+   "summary": "Stage Five signs MOU with Solana Foundation to bridge telecom and blockchain 헤럴드경제",
+   "published": 1797902447,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797909659,
+   "id": "44dafc699c99de8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08a7834908db0768": {
+   "title": "XRP price at Dec 21, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLU1FZFlYdG5mSVpEN0Z5cEY4U3hFcEpidXAtVjVfeFprTUc2eHBYdjh4RUsxNHNRaFJ6ZFF1NHhLLVpQSnNSZVlYTmZZQlZCbEgweXZzNVpzeGhucHg0ZWdacmlpREJzdTNGODBTYzVuSXozZ0hmX0UtazFYbWtINy1vZGVQNUVzZjFqZVlmaFp6VGNNV3EtSU11MWl3eWotX05mclFwU3c2NzFqYUxB?oc=5",
+   "summary": "XRP price at Dec 21, 2026 at 11pm EST Crypto Prediction Market Robinhood",
+   "published": 1797909237,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797909659,
+   "id": "08a7834908db0768",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 10
+  },
+  "e41f101f7685a60f": {
+   "title": "1 BTCEATER to BNB - THE•BITCOIN•EATER to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SHZKMGM2d2QtUWF3NVJtWXhhd2owR0NTZUhnSlQxWW1BbkF0S2Y4RVlIbGFEQ2RNaEo5MG5ueE9uZ2ZreVRqQ2N1eUN5Z1hqWEp1WGJsck5PdnhCX0ExcA?oc=5",
+   "summary": "1 BTCEATER to BNB - THE•BITCOIN•EATER to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797844172,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797909659,
+   "id": "e41f101f7685a60f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "d76fbd1425e7345d": {
+   "title": "1 SOLC to BNB - Solana Classic to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04Wmc3cHVxSmN4QXUxWndmUDgzclFsRTExaUowTS1JWHY4cDJld3dvOHR3YkFXRzFtVnJpRFFEOHozd05FcHpkTUxTcXl4OGlrbGswdDU1WmV1NGpNbS1lc3JOLWtKTHgyVF9YU21IZw?oc=5",
+   "summary": "1 SOLC to BNB - Solana Classic to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797844170,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797909659,
+   "id": "d76fbd1425e7345d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "aa58e0b3b2670070": {
+   "title": "UTSA vs Air Force: 4th Quarter Spread - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JX1RxRkdUanFUV1hyMGNvY0ExY0Z4cVRJUmN2Q0VVcF9vMFNhdWR4ZS0yRWZJSVk2WWo5Q2ljT1lVR3R2VnUzMmtDdDQ5T2Jnc2ZTR3c5M1BReGZHeXpscHhBOXo1UERLX0VOdXdqbUJaR20yTnBndmMtN01uQQ?oc=5",
+   "summary": "UTSA vs Air Force: 4th Quarter Spread Coinbase",
+   "published": 1797895308,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797909659,
+   "id": "aa58e0b3b2670070",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aad1cd091c3f573b": {
+   "title": "Elizabeth Warren Backs AI Guardrails, Says ‘We Need To Rein In AI’ — Could It Spell More Regulatory Heat For Crypto? - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORGo0OUUwVmhhMUp4SjNDM1JmOG5kbkVwRUpyQS1vZmxJYkJVd0twUEFtd1FEZjNZMmlHb3JxMFpjb21mNUV3a19fLWhWVUVuWGp4bFFqZ0NiN29UemhJSUxaYkd0Y0pvdTNDU1pPVXBuaF90SmNkM0dhRkJGUllOcnhsdjZwTkZkOFFkQnlzelZna1lZWktjTGlRUUlaOTkxbThmUlZrZU9LTm5OTFhadzVOalN4SzVlZzZWV0ExcFpoTU1JZkxwM3h0TQ?oc=5",
+   "summary": "Elizabeth Warren Backs AI Guardrails, Says ‘We Need To Rein In AI’ — Could It Spell More Regulatory Heat For Crypto? Stocktwits",
+   "published": 1797908811,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797909659,
+   "id": "aad1cd091c3f573b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9c34552ed003b93": {
+   "title": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR3gxTm0wREF5RVp4Z3BFaUZFR2hGYXd3Qkg1aXBvWjYtWlJmM1owRXNDelh1MW9aTUZQZkVnMk0zZXhQOGRSOEw4QktVWXh0T21JZ0szbDU5Nnh5dlVHOGlnVUUtZnZEcjBjUEtaUUxhT0pTQVVFVEtKQnk1QUFRTzU1Z3VOZnd3NWVqVDF1U3A?oc=5",
+   "summary": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech Yahoo Finance",
+   "published": 1797862587,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797909659,
+   "id": "a9c34552ed003b93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9a527265fe901c51": {
+   "title": "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRkV6ZWhjejBGREk4MDM1SFlhM0YwWWVEVUFJUUtnUnZxZEJtRXNHdWhxT0I1TTVuMmlRU3hSdHhTR1NRWVNLMFA5ZFlybnpHc1F3WkVMTThzSG5vM2hSWm4tWVNNUGd0cEMzRld2aFF1UnE2Y1AzQ0c4QXMxUDdaMmItTERmclp5ZHRIQjR5LXg4S3hwNllBZTlfZGM1Tndmb3RZMUY3VldiXzJLUjFuSXgyVFJ4V01yVlcycGlxbDd2dW9RcGdCdHRXTjFwRFREOTlJV2JHTHl3MWNORXhxYlJJTTZRUFpzVzRGZ0ljR0NTdGxOMmI2a0lRY1FKaHJlRzFKMlBMYS1lSjjSAZACQVVfeXFMTnUyN3hzLTVNMkZxYjVDMTNmV1pmZDRlNnlJSnE1eENTdkN3UUw2V2hHTWNhOXQ5Z3FDeWs4MlBteEQxZUNJc2tXaEREaWI1N1lsb283RG1ELWowNXNkSlJjRi1RTGJPc3hJdHRLMG1GcnYtLUtVcmV6bUlWcmRUSXhibnN6Z0RNVEs4NjlSLUc1bWJ0UjJaR2ttbkN2c19xN1lsNk9jNDBXYTJxQ0d4VFVfMUZHa1VmNlJhZW1NUUJobkhDZlVfVGg1NGtUMUxlYk9UOEtlb2xWbVJ1Z01lS0tURGRuMzZRVHRWX3ZJbk9fSmRRYm14SENydk9JVGY0bmc4YmcySXBlbXhCN3p5bTI?oc=5",
+   "summary": "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained Livemint",
+   "published": 1797907477,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797909659,
+   "id": "9a527265fe901c51",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a67d12580ad86759": {
+   "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "summary": "Gold hits near three-week low; US inflation data in focus Reuters",
+   "published": 1797905635,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797909659,
+   "id": "a67d12580ad86759",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0eb8677249fea6d9": {
+   "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTGdsaEw0aVNnR2JvVGxLdXN2WHVfamtTWUMyZ2VveThONGU0T3lqM3JiR3N5TlBjdkRQT3lfR2p1cDZ0VEdHQjI2ejFrd1A5Q2hYSXlCUzU5ekdsbnBaX2pBaFRJSFhXVGZSckotNkhYVFBRM0ZFX2Y2WGxHYWVKZU8xOXppNzBVOUlPcl9ndjJYRlc0VDd3bUNLdVI4R0VxQnRPRHM2MkNEV3luQXRtRXB5OHBHOVRHdnlYRjV1aThPSGptT1ZwNmNsc05KNFhnWG1R?oc=5",
+   "summary": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate Forex.com",
+   "published": 1797895269,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797909659,
+   "id": "0eb8677249fea6d9",
+   "score": -0.809,
+   "words": [
+    "recession"
    ],
    "coins": [],
    "macro": true,
