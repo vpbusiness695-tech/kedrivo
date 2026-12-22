@@ -13,12 +13,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1797888692,
-   "until": 1797895892,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797921674,
+   "until": 1797928874,
+   "status": null,
+   "trades": []
   },
   "ADA-long": {
    "coin": "ADA",
