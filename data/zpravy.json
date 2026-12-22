@@ -1,41 +1,5 @@
 {
  "articles": {
-  "2912d1354e66ea82": {
-   "title": "Tepper’s Appaloosa Added Nvidia 31% in Q3; Stake Now $282M - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWF8taUhhNEtKa0JMOHU1RXZRWTRoX0pfTkt4OFFuXzZCUml4WlRBYXhGaVBILU5UQVJXWmtzZWl4NnZyaFBMZmgtMU9RbDl0VzhramxQVksybTU5aEM0Rk9pUlloOE5XbVhEbFhFZk9wY1pTMzJzeDNBbHYwWGZ1YW03RF9wRnFDZWc?oc=5",
-   "summary": "Tepper’s Appaloosa Added Nvidia 31% in Q3; Stake Now $282M FourWeekMBA",
-   "published": 1797771233,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797771696,
-   "id": "2912d1354e66ea82",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03e2d0a149790fa2": {
-   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-   "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-   "summary": "Contrarian analysts continue to believe the market’s trend is down",
-   "published": 1797771600,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797772257,
-   "id": "03e2d0a149790fa2",
-   "score": -0.075,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4abe1e46158b501a": {
    "title": "Metaplanet fell 371,104 voting rights short of quorum. Which votes still count?",
    "link": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
@@ -672,27 +636,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c397a4d315cf2e24": {
-   "title": "Bitcoin after the ECB: how to read liquidations, ETFs and rates - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVhCWGRaZ2xYYm1uNXdYZmFjNDY0d1h2TjlEWGo4OGQ3YjFSUWlNVDVtZXlRdDluMEM1SUVXenU1aTRWN1lRdE15TjhxQUJ6NTh2dGo5UC1qdUdmZU5aUDV1Q25Xbkl0QVNHUjZPRC1hVF9BZG1hTkhObVg0UHI4TllyQmlHV3At?oc=5",
-   "summary": "Bitcoin after the ECB: how to read liquidations, ETFs and rates Observatorio Blockchain",
-   "published": 1797771601,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797777090,
-   "id": "c397a4d315cf2e24",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "c91ec42d8dc770e5": {
@@ -1422,27 +1365,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "56c00a2751207a4b": {
-   "title": "Michael Saylor’s Bitcoin Tracker Post May Signal Strategy BTC Purchase - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjY2b0c4amZESHNoS1NXblFZNnN3RWdRSHl0Q1BuQS1mcFRoZ0RDemhmWU1HakhOWU14UDcxMTNidE05WkpuYnNteXo1bW1KdUZZY1Rxb3hFbEU1UFY1WWxpSVRRQ0I0b2hyWHlhdnRVeDdyQlpGLUVaRmhDRVkyUlFiWkNleVBsdWkySFZOd2tyaUxjbzdGVGRSaEo0bHB5dVdCTFpycF9Zb0JjeXFQRXdqWlg0bDBqR1dEdWpqX1I2SE1BbnR0STl0SW1Fdw?oc=5",
-   "summary": "Michael Saylor’s Bitcoin Tracker Post May Signal Strategy BTC Purchase TradingView",
-   "published": 1797771533,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797780067,
-   "id": "56c00a2751207a4b",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9d3f219a24348dc7": {
    "title": "Peter Schiff Says Bitcoin Below $15,500 Would Break Historical Bear-Market Pattern - TradingView",
@@ -4478,23 +4400,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "87c0d4128a7235a1": {
-   "title": "USDS tops Korean interest index with 9.59% trading share - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yVDJFZzNnS2VFYlJwVmZWWXl6TzNqWWhicDNPVExQMEdvU0hERjFiNXk2NFd1VFNBMVNxb3dLUTZHQVJGc3k1eUNJNGtCQnBJbUFiZzIzU0Yzdw?oc=5",
-   "summary": "USDS tops Korean interest index with 9.59% trading share www.tokenpost.com",
-   "published": 1797771632,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797796269,
-   "id": "87c0d4128a7235a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "fc3cfb149cce7cec": {
    "title": "noshi (@noshilabs) on X - Howl.link",
@@ -31147,7 +31052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "31302af612b89375": {
    "title": "Strive During Period From Dec 12 Through Dec 18, Purchased 40 Bitcoin At Average Price Of About $45,541 Per Bitcoin, Inclusive Of Fees & Expenses - TradingView",
@@ -31488,7 +31393,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "2f0950af1142bb00": {
    "title": "What Is Going on With AMD Stock on Monday? - Benzinga",
@@ -31776,7 +31681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2ec2dd5667204626": {
    "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move? - Decrypt",
@@ -31829,7 +31734,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ecbedfad776ddc11": {
    "title": "Nvidia Increases Share Repurchases By $150 Billion - Baystreet.ca",
@@ -32212,7 +32117,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "08d786ede00f6aa6": {
    "title": "Gold Price Forecast: US PCE Inflation and Fed Rates - www.equiti.com",
@@ -34652,7 +34557,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "72392fdb4af74848": {
    "title": "Why are NVDA shares rising today? Nvidia stock rebounds 23% in six days, adds $700 billion in market value - The Economic Times",
@@ -34914,7 +34819,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c1615fb639b07934": {
    "title": "US Dollar: Fed rate bets leave room for weakness in 2027 - Rabobank - FXStreet",
@@ -35172,7 +35077,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c1c05c505e20ab1a": {
    "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
@@ -40837,7 +40742,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "291f6a3e9c972a04": {
    "title": "1 URG to XRP - United Gold Reserve to Ripple Live Exchange Rate - Bleap",
@@ -52990,7 +52895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7223583bcfb3d3d5": {
    "title": "[Breaking] BSP, SEC Launch Joint VASP-CASP Framework to Tighten Crypto Oversight - BitPinas",
@@ -53442,7 +53347,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e036b125bf8e7b84": {
    "title": "News by CNBC TV18 on TradingView, 2026-12-22 — cnbctv:fc3828295094b:0 - TradingView",
@@ -56555,7 +56460,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c38c48c5600b7533": {
    "title": "Convert 0.01 DOGE (Dogecoin) to IDR (Indonesian Rupiah) - Bybit",
@@ -57941,7 +57846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "da0eb38b41ad029e": {
    "title": "Highest temperature in San Francisco on Dec 22, 2026? - Coinbase",
@@ -62217,6 +62122,195 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "3be31953ab9a2ec6": {
+   "title": "Milvus Pulls Compromised Python SDK Release From PyPI",
+   "link": "https://thedefiant.io/frontier/ai/milvus-pulls-compromised-python-sdk-release-from-pypi",
+   "summary": "Snyk says a bug stopped the credential stealer in pymilvus 3.0.6 from sending data. It advises developers to pin to 3.0.5.",
+   "published": 1797944004,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797944493,
+   "id": "3be31953ab9a2ec6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bfad99a6dcc8673": {
+   "title": "Bitcoin heads for worst quarter since 2022 on quantum security fears - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0SDNUdkdFVG9Ccno3dEZySFhJNWNPS0hvTVZOYS1iNWZnTnVxQzdXOEI3MzlwZmwxa25nQXUtN3pGbi1mRVZxQmRVZUZyYkQ5R1Nsa0Z0Qy1vNTBWSkF1T0JiOXhKNDNTUUk5OXA5aw?oc=5",
+   "summary": "Bitcoin heads for worst quarter since 2022 on quantum security fears Quartz",
+   "published": 1797944032,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797944493,
+   "id": "7bfad99a6dcc8673",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "780a6c9183668cef": {
+   "title": "Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYThseTVrSWpBVll5aThyM1cweUtCUnl3SXNQMzUwMVBoWjZzT0c1aHdWYnQydWNXb3hHcHN2aEx6ZkJQOVlYV0FKdmRDbzYzT0s1UVgwSE5NdUFhbVJpeklNNnZBUWpOV3BZY2lzbDJSRkhYdU9za00xTGg5MDBOay1TMnMyNFduWUdyVk1kWl9oNFV3bnRMU3JPVDVBVm8xd1JzdVBEVlpXV0x6SkpFMTU5R2NETjVrUk1GTmp4QWxVXzg?oc=5",
+   "summary": "Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed Benzinga",
+   "published": 1797943941,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797944493,
+   "id": "780a6c9183668cef",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "800bda987a5a87be": {
+   "title": "We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On. - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5",
+   "summary": "We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On. Barron's",
+   "published": 1797939394,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797944493,
+   "id": "800bda987a5a87be",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94f889e59a55eab6": {
+   "title": "Nvidia, Anthropic, Stock Market | December 22 Barron's Daily - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORW1VZGcydzdNYTlqdzJoSFNtU25EQVNidG1sZTFqanRfT29ib2dZUjU0SEw3SlpyNHd1UEs5VDNJTDItUzBkREctRmR3alpydzJ2YmxBWURCeG5YUFlyMUNnd1YzZE1sekxpWGlqUkFhWk5HT0NWSng2SHRHb3NNMA?oc=5",
+   "summary": "Nvidia, Anthropic, Stock Market | December 22 Barron's Daily Barron's",
+   "published": 1797943680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797944493,
+   "id": "94f889e59a55eab6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab728801b0fc46f0": {
+   "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUFYWWVOMEpkODJZaDY2VUR2TnFlVS03ZFNvWEtsS2ZyWENMT3RmZlZ6QkU4TVpkRE50a3ZaYW9tMGhubm9GdGU5X0J5bkl4eHFFWmN1LVh1dGNkV19VbzZ6MEJrNlFheWNLX1E3endmd2tmTVpnSEZ6Vm13a3lDZXRUUXRxNXpXR0NST3JwMUM5ZHczNkZud0FBMXJQMHV0ZVMxWFA1cjQyb1k0WkJJN3VCMDNXUQ?oc=5",
+   "summary": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6. The Motley Fool",
+   "published": 1797943501,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797944493,
+   "id": "ab728801b0fc46f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "159ecf32216d5235": {
+   "title": "'I Let You Down,' Jensen Huang Just Told Nvidia Employees. The Same Day, Investors Got a Warning From Washington. The First 5 Times Chip Export Rules Tightened, the Stock Was Higher a Year Later - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPRE9tX1lmM3dDSEtjdF8zcXFRZmhkR1dxSGZoZzdoYXI0eWNPS2pDTWNEM2gzaXFlMUZOaXMxWjlDOEd4RklPTGZxRnBqX0pWblFuQTVWTGkyZy16RTRtY2FEcF8yY0h0bFNoV2hQSkV2aFpBWnliM3lnSzFTV3ZsTTJkb0l4anFIbVNLZGhHbkJrNGZpNkpCaUFQVlp5emZvTlJIOHBucGMxbFFRUWpacEN5TjY0Mm1NaVVqbnlWa0MtaGc0ZkFDT3FRUXdqN0h3LUxLZm5FWklZT3ZNV0lBMUlKbWNBOXZwTHljZXRfeVV3NFNaUFlrT3VheU14b0E5U1VLZTVKVU5LaFl4ZXk4VG1paXBSdnlveW9rOFo3OW5zX3A0ZWZtRDh0bktuMjY3aDlRQ0tHLWNkVndOMExOeDdXd0ZET2FEMzlPb1N4MWU?oc=5",
+   "summary": "'I Let You Down,' Jensen Huang Just Told Nvidia Employees. The Same Day, Investors Got a Warning From Washington. The First 5 Times Chip Export Rules Tightened, the Stock Was Higher a Year Later 24/7 Wall St.",
+   "published": 1797943920,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797944493,
+   "id": "159ecf32216d5235",
+   "score": -0.422,
+   "words": [
+    "down",
+    "higher",
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9def1d9017d73dcd": {
+   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "summary": "Federal Reserve raises interest rates, citing persistent inflation Mahomet Daily",
+   "published": 1797937361,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797944493,
+   "id": "9def1d9017d73dcd",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb233f44c9c932db": {
+   "title": "Gold Slips On Hawkish Fed Rate Outlook Ahead Of US Inflation Data - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWZyeXVCdlE4T0N1cjdxQ1VCamFGR1NiLUxmcnc4Q2JsQ29OY242Tm9sV2UybHJIdXJOT0xNTXEyVGdRaW9fUVpsTHNHZWw4ZGwxbGJsSjdlMlNJajAySDBkbktzTk1BNDRtaWRUZTg3cjVsdjJlTVBuTmZvYVBJbDg3eXNmWEdHZjB6SHZOWnY5U1dUNUExUDY2bw?oc=5",
+   "summary": "Gold Slips On Hawkish Fed Rate Outlook Ahead Of US Inflation Data Mena FN",
+   "published": 1797919491,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797944493,
+   "id": "bb233f44c9c932db",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fbaa0d17c0eddc09": {
+   "title": "Japanese Yen struggles for traction amid hawkish Fed outlook - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFh6bl9jSDFublR4YklqMnI2bkJtS3lyWmRGRUdUeTIxUGtmX3ZKRHNPMHpvd2hoQmZaM04xNV81ZGFUUndaUDU0SHppQ2NiUzdSdlMyRkxnYXBHeGJsVnhSVnZTSFpJZllFdHVXcU5TekJ0LU4zbWNrWHgzOUpGZ0hFTXd0NkpxeXlMMmJLOEhPMGtDaERXVGNkZXBOY1JfSkxSTHdR?oc=5",
+   "summary": "Japanese Yen struggles for traction amid hawkish Fed outlook FXStreet",
+   "published": 1797944160,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797944493,
+   "id": "fbaa0d17c0eddc09",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
