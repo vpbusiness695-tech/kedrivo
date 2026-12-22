@@ -1,26 +1,5 @@
 {
  "articles": {
-  "2d5a64c824b33d29": {
-   "title": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWdRcWpJTUxuVnY4UG1EbVo4TTY5T3RvSHNwbXpRYWgxNmJveXg1ZnNsM1BaNDVWb2oxQUt2bjNFQzVTZUgtY3FOcVdxNl9sb0w1NFB1Z0RySEFWN0paM09VNXRfNTV4b3BNVkxlYlFKNHNWdElpMWV1RE85MG45OG9LRzdmVHNhV3FySVRmS3VDc01ISFQ2Nmw0OXI4N21vTzNkWmRCM3Zmd0prVTBwaTQtcDdKYmpTcUlDY3BpQnRWbFUxaFB5OVprVDNUSU5aN1lPcGxCTkRQMExBU3gw?oc=5",
-   "summary": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? The Globe and Mail",
-   "published": 1797795056,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797795581,
-   "id": "2d5a64c824b33d29",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c117890a8b6208f1": {
    "title": "Backpack and Ondo drove nearly all 30-day holder growth in BVI tokenized stocks, Token Terminal says - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uZGtyaXpsQWFmN215U0drUXFTXzQ2Y0MyUnhfaGEyRkM5VDB5LXdEbGVqeXdCU0NpbUk4emFrWDBzdE1JRkg0RUNyYTllVGdkQlBWVmE2blB0MXgyVFdTZ2NIcFRhRU54bzd6WXlLZXczSmlyX0dBbWpB?oc=5",
@@ -1685,25 +1664,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "240915035f98c49d": {
-   "title": "Fake DOGE Floods Market - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcm1KWWNNMDVwai1TTGFKZnoteVFsbVpMN2JRTEloUmtlSmtBdUw4ZzZpa2Y0VDBMVXlwRzNJelVmX0hrWTlxcWU1VVNhTDB2OE5CVkUtd3FJZHNJQTZ1TGR0UGJPdHZrQ0VWYkF2TjM4QTd3UU5MZXYxUEZ0UVdndUcxM1ZKWDJO?oc=5",
-   "summary": "Fake DOGE Floods Market TradingView",
-   "published": 1797794592,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797805880,
-   "id": "240915035f98c49d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "2a50167aafa77371": {
    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMwSEptMkNZWWJKaEl6SzVfX3RGLUNwbFhDSXl5MkREdUZKTHN2QWhOZk5wVmxidmdZdkdmdkJlbm5GY1FidFI1TkRrV2R0VW95TTd2VlBSdnJEWk5SVnJqR0d4bkc4N1A3RVJoTXNId3lBZUNiazZNMTZ5VVBjOXJTMGJRMkc5VUdPQ2tjanZWQ3kwcHpCVHZVd3czYVpOM05nNklUeklFSkFJVzhrSkRsdjNhaTQ?oc=5",
@@ -3358,25 +3318,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "43449c2417121e8b": {
-   "title": "SBI Ripple Asia completed an XRP Ledger token i... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMnYxelRiYmdXcWY0cTRLWElFb29waHBCUXgxbGpqMWlNWWxSZ0xxckR3WGQycXZSREo5N1lRdTlnTUU3YmxVYXFhVlozazZQUUJCMzUzUmFhUDgzQ3RBT1RXWjZadURPbjFIWXdQZWFNQU9FZTBEV0FIU1oxYlRfRE9DWFVRakhR?oc=5",
-   "summary": "SBI Ripple Asia completed an XRP Ledger token i... Pluang",
-   "published": 1797794666,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797812476,
-   "id": "43449c2417121e8b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fa174afd6869b97e": {
    "title": "Top Weekly Crypto News: XRP Heads to Italy’s Main Stock Exchange, Trezor Data Leak Exposes 114,133 Customers, Zcash Activates Post-Quantum Upgrade - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMFFCVDBMWmlvQWZfbUFFZHhVemtfQ1pyRURXdWs2YTlXVGEwSjlCV29nTV9tWHhEWUlWVkdKeHZNRkJqTVJWbW41djVGRFR0Uk1aXzhxaWR5M0Nub3lUVXpnNVVYclpadUpIVnAxcXNVUFdyV1g0c1BJcmxvNjRFSzVCT0x2M0NMT0dkZE1DZW1VVFdMc2ZkVy02VmJ2cGtja2o5YVFjLVZpYXlJNFhZUnNlTlJYTmtYb09jeDNWTkM0YVI3LVV6alQ3V0FWdXd1QXZDYzhIZkI4Uy1OR2JGSkhCT0xUVnRweEZYN256Mk5PUm9JbjIzUnY0YktRUUtMMG5nRWplWnBNWkxRZWZpbnFJajY4clpWbVNlclBFWTNUV0FWblFpRg?oc=5",
@@ -4583,25 +4524,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "4b801d21e67f0217": {
-   "title": "1 ETH to OPUS - Ethereum to Opus Genesis Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11QUd2UEVpREc5X0tQWWcxQkdhQXl2NHh6bTlnMXMtWXJCc2JFUThCVzM1X2VWc3kzZWIwSlZ5ZTZSUXFaR2NaRUJuWmZPakZZOHRoZ3haVG1fQ1U?oc=5",
-   "summary": "1 ETH to OPUS - Ethereum to Opus Genesis Live Exchange Rate Bleap",
-   "published": 1797795017,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797816068,
-   "id": "4b801d21e67f0217",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "bc6d54a2388b058d": {
    "title": "[Today’s Key Economic and Crypto Events] China’s December Loan Prime Rate, Spark Buyback Token Burn, Chainflip Vault Balance Settlement - bloomingbit",
@@ -35342,7 +35264,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f55ac9a396d378a8": {
    "title": "The Fed Now Pays Banks 4.15% on Their Reserves - Is Your Savings Rate Anywhere Close? - FinanceBuzz",
@@ -42937,7 +42859,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4c69449a291b30c7": {
    "title": "Financial Health: Fed Rate Hike & Staying Grounded - WENY News",
@@ -63924,7 +63846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b9e5edea11fd8c6b": {
    "title": "KBW Downgrades Coinbase (COIN) On Cryptographic Concerns - Bitcoin Magazine",
@@ -64945,7 +64867,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f46b9e33f67888d1": {
    "title": "Can XRP Reclaim $1? It’ll Hinge On Point-Of-Control - DailyCoin",
@@ -65716,7 +65638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3af7cf6de0ea068b": {
    "title": "1 XRP to DANIEL - Ripple to Daniel Live Exchange Rate - Bleap",
@@ -65850,7 +65772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "86092d3b3e17a129": {
    "title": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold - Crypto News",
@@ -66258,6 +66180,178 @@
    "id": "54cf57237aac4814",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "282a7e39bbd9daa5": {
+   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equinity acquisition, saddling it with more than $1.8 billion in additional debt.",
+   "published": 1797967344,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797967889,
+   "id": "282a7e39bbd9daa5",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb8f61a28e2c11f1": {
+   "title": "Telos Says AI Audit Missed Key Flaw Before 23.2M TLOS Theft",
+   "link": "https://thedefiant.io/news/hacks/telos-says-ai-audit-missed-key-flaw-before-23-2m-tlos-theft",
+   "summary": "The October review used an OpenAI Daybreak model, Telos says. Its new audit rules require checking whether flaws can put funds at risk in combination.",
+   "published": 1797967300,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797967889,
+   "id": "eb8f61a28e2c11f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf3781217b2f61c1": {
+   "title": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOczlXQ2VWMm5WLUxWSjN4M2I0M0tQWTk5dGJJbTF3UGdFY1lES2p5X2pmUEo1RE5MeWk5eVY5c2xtWlZWa254ZWowVWdXX0VrTUNDMXZ6a3V6UXZGTmNKbzJtWE1va2tNVkNuUE9SbzA5TW1lS1FXZlNkTmd0cm5QbkoyMUZGVDhzdEFfWkx4cGcxdUlJYkpZcTRYaVc5QQ?oc=5",
+   "summary": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years? Yahoo Finance",
+   "published": 1797959234,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797967889,
+   "id": "cf3781217b2f61c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "668ca9bcdd2d9feb": {
+   "title": "Bitcoin could fall to $US10,000, Bloomberg strategist says - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYTdSSXFoSVB5d2Y5M3RUTVB2aGlHdUZjb3JtWFBzT29RdGVxbVE4YnhtUWlKang5Rk9ZbVlUYlBkYnExN3p5ZlpYQVhuX1ZDLTIyX2dMdkNqOXk4d2gteHJIcVNDOXNHMC1VYzNxelQxRWdfV19GZUQ2OVdwbnJaY0xB?oc=5",
+   "summary": "Bitcoin could fall to $US10,000, Bloomberg strategist says Ticker News",
+   "published": 1797967576,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797967889,
+   "id": "668ca9bcdd2d9feb",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8363dd8521dbc605": {
+   "title": "JUST INu: Bitcoin dominance dropped to 54.36%, the lowest weekly close in over 2 years. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPT01uZDYtSVpqN0hOcURfQm9qRXBCYndhNk5WbkZFbUs2Rk1CcEQ5TVQzcXg2YmZTWm5CZ3l2VFBhVFVpckFLMnNfdUxFZGd6cXl0NUZLOElvQl9FWURCUUF6YjJMNkNpaGFoajVzRWNsVW1xR08tWTB5Q193TEh6SlNodVNJaDFSaG1WS0xRXzl0SzkwMm9uM1pXZzBGZ2otaVlrZTJROHhzS2tzSDJOX1I1dGRQekVGYnJjOFFoQ0h1bWFnVmV2STNnamp5NkFnYzczdzVqVlp3TUh0ZHY3Y3ZPUW5zSUFLcTNtS2VqX1ZXOXBxX1BuZFBqNS14Q0hEa3pQakNuTHN6Y1lhNGpGQUFNalRNaUVETFBCRmdFWnBWLWptNFJOWFZzV3d3Zm5UU084U3NndXR5X09kWHJTVk5MM1U1aGxVTV9qbS1Yam9HSXZfTThwSVZrNGZ6c2lTQ3BYUGtCbmZHV1JpeEx1T1dRcXM2M25YanVFTFRla2ItLWk5UE1qTWJPU25hN1k?oc=5",
+   "summary": "JUST INu: Bitcoin dominance dropped to 54.36%, the lowest weekly close in over 2 years. Moomoo",
+   "published": 1797957152,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797967889,
+   "id": "8363dd8521dbc605",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de8e4e1c4c985e46": {
+   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3hXNjQ2UG01Nkp0UkZBWDdPekxrcHhFaVl6R0RMZ2pJV0tnbDBWVHpYQ0RNMGZnVVExUlZpVlN6WEFKVmpNamRyN0laWDRaRW1LQ0M5V1J5Q3U3STM4UmRXQkdDdGNpeDlsMWtoOTBaamN2OXgteEQ5b3BFYlVHNzdqV2dQTFZrQmJkenJ4R1lWcVV3cXMySGc5V0lJOEQ2NmE0SEpnanpMdUVPajBtZTFoSl9ad2ExMVdKZnhuLXlCWXd4OGZGQ3ZoLW9nSGNGTFV1QjQwc3RtZlZMRXU4MkNKbzgzbXNaUXFDbWJQYw?oc=5",
+   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? The Globe and Mail",
+   "published": 1797964052,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797967889,
+   "id": "de8e4e1c4c985e46",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "30ffa5e0b84427ac": {
+   "title": "Kraken Parent to Offer Private Company Tokens: Will Investors Become Shareholders? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXy1ObEU5OWstZFFYUHIxSFkxcGRNVlB1NDV4REh4NW9SWUdfbFdoU2VMSkJhWHhvV1ItRzI5aE1XT3pwTlBPMUpvTlNZSEJ5MWtZTEFfcTlVMXhDaXZIRTNRUWxsM29DdnRXTVpJbE9BRXJfbkFuWmo0dElKQzJESjhVYS1yYmhROGR1cE1GZDlsMkpjNl9jMXVCc3dnRW84ZkpqcHJrVWFHa3FmaHZTNjBKUmMydkRQMVQ4?oc=5",
+   "summary": "Kraken Parent to Offer Private Company Tokens: Will Investors Become Shareholders? Koin Bülteni",
+   "published": 1797951207,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797967889,
+   "id": "30ffa5e0b84427ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1b89e0d71bf390c": {
+   "title": "Fed raises rates again under Warsh after cuts, war and inflation - qz.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbU9HTThZZjVZZkxMMlYxek4xXzI5bk5oVndIWkdoTENyWmhXVHVPcFRfNFBjREhzQnlWNkRtZldFNmNFS1RGbmhrWEF3UmN5eUhVakcwWjZsSU5zUmVkUzlNRFB4X0NSdkZITHhiZHBieU1UN3NvVXIwWmYzWXRoa3gza0F0QWVRSWo3Rg?oc=5",
+   "summary": "Fed raises rates again under Warsh after cuts, war and inflation qz.com",
+   "published": 1797967600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797967889,
+   "id": "e1b89e0d71bf390c",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6a55f09b9137535": {
+   "title": "Gold, Silver Prices Drop on High Yields and Fed Rate Expectations - News and Statistics - IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkxNQS03dTY2WjVCdjMyVl82R1B4Uk4yY3B3ejJSRTdQd25zNUFQeXRrb3pKQXZvTndhZGRIQk1YVFNlTHRSaDZYQ2ZRV1plOHFDV2Y0enVtZi15SEVuRU12S1VHeDkxbWpGbmdDWENNZW13bGdacFJYYjFLMHEza0xNRnVGRUpBMXlRdXYwYVlCekZXdTJn?oc=5",
+   "summary": "Gold, Silver Prices Drop on High Yields and Fed Rate Expectations - News and Statistics IndexBox",
+   "published": 1797958435,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797967889,
+   "id": "f6a55f09b9137535",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
