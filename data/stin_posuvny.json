@@ -16,15 +16,15 @@
    "risk_usd": 42.38,
    "notional": 3416.96,
    "entry_ts": 1797925267,
-   "checked": 1797925635,
+   "checked": 1797926492,
    "reason": "„Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized S“; sentiment DOGE −0,36 (19 zpráv za 24 h); trend: cena 0,0471 $ pod 50h průměrem 0,0478 $; RSI 14: 38",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.48,
-   "last_price": 0.04708,
+   "unrealized": -0.79,
+   "last_price": 0.04703,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized Sales, BTC Realized Losses Hit 15-year High - Analytics Insight",
    "fees": 1.708479,
    "slippage": 0.683392,
-   "funding": 0.0,
-   "funding_ts": 1797925267,
+   "funding": -0.06155,
+   "funding_ts": 1797926400,
    "trailing": true,
    "atr": 0.00034492331840999197,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 21.19,
    "notional": 1849.01,
    "entry_ts": 1797925267,
-   "checked": 1797925635,
+   "checked": 1797926492,
    "reason": "„KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance“; sentiment BTC −0,13 (121 zpráv za 24 h); trend: cena 44 904 $ pod 50h průměrem 45 119 $; RSI 14: 45",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.38,
-   "last_price": 44906.1,
+   "unrealized": -0.58,
+   "last_price": 44887.7,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -94,8 +94,8 @@
    "news_title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance",
    "fees": 0.924506,
    "slippage": 0.369802,
-   "funding": 0.0,
-   "funding_ts": 1797925267,
+   "funding": -0.044682,
+   "funding_ts": 1797926400,
    "trailing": true,
    "atr": 300.97975753740127,
    "shadow_rules": {
@@ -13779,14 +13779,14 @@
   ],
   [
    1797923472,
-   2024.78
+   2029.27
   ]
  ],
  "next_id": 193,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797925635,
-  2024.78
+  1797926492,
+  2029.27
  ]
 }
