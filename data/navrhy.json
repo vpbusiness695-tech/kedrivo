@@ -21725,14 +21725,18 @@
     "notional_after": 913.22
    },
    "id": "333",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     5601
    ],
    "checked_ts": 1797929459,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>65</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, riziko trhu 10\n\nVstup: <b>5,650 $</b>\nStop-loss: <b>5,699 $</b> (1,5 × ATR)\nCíl 1: <b>5,576 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,551 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 18/50 obchodů)</b>\nPozice: 336,83216 AVAX ≈ 1 903,10 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYXladURxY2ZoZzFHejdVbVJFWUctTERtc2dMUDNnUkVWMWJud0N3UHJhX2pycGlfMGVCR0NrVjBPajVsQVhPUUlBUVJWVFhGRjBteDU2RG01LUprc1pmTERFVnc4NUVsS0xZTER2eDJQN0pnNm05SnhxT1pvdFJwSXRfSjhtdjNyN1FkMWhVVnBTZGE2anRSekhjcW40VEt3bVZReW5tNlVfekxOejlWVUlQVFNrWS04WXR1ZlNqelZtN29wUWZYT0kzd2xGa201Q1lWQ1AtZw?oc=5\">Crypto Markets Slide Broadly on Monday Evening as Cardano and Avalanche Lead Losses - Business Upturn</a> (Google News: dogecoin, −0,48)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,650 $ pod 50h průměrem 5,762 $ (−1,94 %)\n• RSI 14: 33\n• ATR 14 h: 0,0329 $ (0,58 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,699 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,762 $.\n⏳ Platí do 11:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 68×, úspěšnost 43 %, průměr +0,01R\n🥈 Druhý nejlepší: LTC short se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797928715
+   "updated_ts": 1797928715,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797931259,
+   "tracked": true,
+   "trade_id": 326
   },
   "334": {
    "coin": "LINK",
@@ -21953,10 +21957,14 @@
     "notional_after": 745.03
    },
    "id": "335",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797929459
+   "checked_ts": 1797929459,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797931259,
+   "tracked": true,
+   "trade_id": 327
   },
   "336": {
    "coin": "LINK",
@@ -22061,10 +22069,14 @@
     "notional_after": 793.23
    },
    "id": "336",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1797930676
+   "checked_ts": 1797930676,
+   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
+   "closed_ts": 1797931259,
+   "tracked": true,
+   "trade_id": 328
   }
  }
 }

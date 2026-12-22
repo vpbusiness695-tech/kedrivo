@@ -1,63 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 107,
-   "coin": "LINK",
-   "direction": "short",
-   "entry": 7.57,
-   "sl": 7.650161708968016,
-   "sl_initial": 7.650161708968016,
-   "tp1": 7.449757436547978,
-   "tp2": 7.4096765820639705,
-   "tp": 7.4096765820639705,
-   "qty": 115.51015836230053,
-   "qty_open": 115.51015836230053,
-   "risk_usd": 10.49,
-   "notional": 874.41,
-   "entry_ts": 1797928286,
-   "checked": 1797930676,
-   "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,570 $ pod 50h průměrem 7,685 $; RSI 14: 40",
-   "quality": 81,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.93,
-   "last_price": 7.642,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance",
-   "fees": 0.437206,
-   "slippage": 0.174882,
-   "funding": 0.0,
-   "funding_ts": 1797928286,
-   "trailing": false,
-   "atr": 0.05344113931200992,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -1.8 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 10.49
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -6575,6 +6518,68 @@
    "gross_pnl": -37.57,
    "pnl": -42.32,
    "r": -1.0
+  },
+  {
+   "id": 107,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.57,
+   "sl": 7.650161708968016,
+   "sl_initial": 7.650161708968016,
+   "tp1": 7.449757436547978,
+   "tp2": 7.4096765820639705,
+   "tp": 7.4096765820639705,
+   "qty": 115.51015836230053,
+   "qty_open": 0.0,
+   "risk_usd": 10.49,
+   "notional": 874.41,
+   "entry_ts": 1797928286,
+   "checked": 1797930676,
+   "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,570 $ pod 50h průměrem 7,685 $; RSI 14: 40",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 7.642,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance",
+   "fees": 0.879042,
+   "slippage": 0.351616,
+   "funding": 0.0,
+   "funding_ts": 1797928286,
+   "trailing": false,
+   "atr": 0.05344113931200992,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.49,
+   "exit": 7.650161708968016,
+   "exit_ts": 1797930960,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.26,
+   "pnl": -10.49,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8504,14 +8509,14 @@
   ],
   [
    1797927666,
-   2046.78
+   2045.22
   ]
  ],
  "next_id": 108,
- "streak_reset": 1797838680,
- "pause_until": 1797925080,
+ "streak_reset": 1797930960,
+ "pause_until": 1798017360,
  "equity_last": [
-  1797930676,
-  2046.78
+  1797931259,
+  2045.22
  ]
 }
