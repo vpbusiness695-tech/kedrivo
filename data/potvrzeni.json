@@ -15,13 +15,15 @@
    "direction": "short",
    "since": 1797921674,
    "until": 1797928874,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      106
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
