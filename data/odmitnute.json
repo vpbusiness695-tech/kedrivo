@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1559.31,
    "entry_ts": 1797928286,
-   "checked": 1797954069,
+   "checked": 1797954674,
    "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,600 $ pod 50h průměrem 7,685 $; RSI 14: 45",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": "334",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.04,
-   "last_price": 7.575,
+   "unrealized": 1.58,
+   "last_price": 7.587,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 793.23,
    "entry_ts": 1797930676,
-   "checked": 1797954069,
+   "checked": 1797954674,
    "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,630 $ pod 50h průměrem 7,674 $; RSI 14: 51",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "336",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.16,
-   "last_price": 7.575,
+   "unrealized": 3.92,
+   "last_price": 7.587,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -22863,14 +22863,14 @@
   ],
   [
    1797951085,
-   700.44
+   696.74
   ]
  ],
  "next_id": 329,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797954069,
-  700.44
+  1797954674,
+  696.74
  ]
 }
