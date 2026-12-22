@@ -1,41 +1,5 @@
 {
  "articles": {
-  "c508ce5e6d031564": {
-   "title": "Senate approves new SEC and CFTC commissioners for crypto regulation - NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZzRlOXBibWMzZVhiaFlKTGg2UUdsQmwxNGNsSmo3TkJ3bjJydFJPZ2NGN3UxS3UwbEFOVUxvU2dqWVY3S1ZSSmVvTl80T1VXcGdMOXJGYWJxSDUwcTc0VDlfR0E1NWR4MlE3RlBST2NGVzdrX2g5VDNFWnhIMVQwQzUtSmxmWW9tLVE1UGUwbWlST2dydzktbmJLcFY4djRqYlJiZTNWM3o5TU5lOVhjdXdHaDYwSlU?oc=5",
-   "summary": "Senate approves new SEC and CFTC commissioners for crypto regulation NewsBytes",
-   "published": 1797809625,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797810069,
-   "id": "c508ce5e6d031564",
-   "score": 0.716,
-   "words": [
-    "approves"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "4dd037f42a001aa2": {
-   "title": "Today's USD exchange rate (December 21): The US dollar maintains its upward momentum ahead of the new year. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYnRFS3luUzZmTWdOUS1jeDVYZHRzQ01VTGJlLTRtRk4yQXhEampuVW85a3FKWV96Ni0zM19ySmdqZDQzdVpGcnVMRzJralpiR0E4UlFENU5rWW8tRXR0V0JNT3JaWkhsUEFzeXBWOFVGV0tWMWM5X0tId3NtMEdzVkxWMGdSLWxmRFdwYUN3NXpydmRw?oc=5",
-   "summary": "Today's USD exchange rate (December 21): The US dollar maintains its upward momentum ahead of the new year. Vietnam.vn",
-   "published": 1797809807,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797810069,
-   "id": "4dd037f42a001aa2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0f7ffc06743724c9": {
    "title": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTGN4bmI3Mkl0R3JoTm9QN19KNHc4dU5PWGRtT19fQm1ZQmlBdDFPVjYxTDJUYUc5V0VWSy1LdmZNM0xJOGhxa1pFRzNNRFdJWm5vYnFfeUZCWTQ?oc=5",
@@ -835,25 +799,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c78379966d76c297": {
-   "title": "1 JESSE to ETH - jesse to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6cW1sS21BLTFweWhLaVpaY1NxX0ctN2YxVEhLQTVHaU5RYV9XQ2NoNUJfRjJkdzVOc2x5aXMzOENpZ3VJZi1SUElPRW12NVVLUl95TjdxT3RJbGQz?oc=5",
-   "summary": "1 JESSE to ETH - jesse to Ethereum Live Exchange Rate Bleap",
-   "published": 1797809815,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797816655,
-   "id": "c78379966d76c297",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "158c0af2b81b6388": {
    "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History. - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1I0MmNqa0lZeEpLN1F2aHQ1aWw3dnBIQW05YXpqdmMxTmh5UkREc1hvc0hxWjR1cEhmdjk4RXZjUU9aWlJHdy01RlZEVWZGbmpBUzJ0Z1JpT0dFSnlRUmFPOGdlcTlaTk0zTDVuc0lGcG1MOUdXUWlwSEswWi1pOURMUXVwR3BpTmVfaFl5ZVRqVzFFUlFnenBnWFY4N2FfZ0R3?oc=5",
@@ -930,23 +875,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "6425470d2729f45f": {
-   "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPN1RKXzk4M2NuZ0JMY3REWks5RXVfT1ZnWVR4cWl6cXhjRFVzbmVKMGJaUUFXd3B0clkyb0R6b1k3VUFNS0NuTnpKR0YxR1JnUW1rQW9INnBvNjhXT05qd2dobG9adkVpamd6RjlsbFBicWQ1d2pqNTB4cXBvT2I1cGM4ZzZKT2MzeVJUWXUxM0ExMmJqeWpxN0FGcUZxWEtnUEJDaFZGSDNpUFZ6UlBNUnZTQlUtdjlHMC02SW5wOGxraG9pUnpESWR3Zmd1VHdWeUlremNBN0liR3ZmTWw0dFpjWk9CZzFRSWFLYVN0U3pTcnVUcy1IR3NBTW1yVEhNR0RhTHFqQTRpQUkyXzdRTjM1UHdIb3lnWUFWYm1mcFI2WjctdXczWHFTZkFsZw?oc=5",
-   "summary": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 The Globe and Mail",
-   "published": 1797809849,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797817280,
-   "id": "6425470d2729f45f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ec7259f085447cc2": {
    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -5459,25 +5387,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "649875c5e0fc0216": {
-   "title": "1 SNOWBALL to XRP - Snowball to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1odEhKN0lWeUhsZ0Q5THhHc2hBTFVWdjJQVWxwVVFMWUxqaTU3QUhGUC01UmtSWjRBQ3RLZWcxek1uYlVxLU84N1JNNzdFa04xbWk4VDJlbDVtMWtmX000RE50S3dOUkNlUzc5QmpCV1lOVEk?oc=5",
-   "summary": "1 SNOWBALL to XRP - Snowball to Ripple Live Exchange Rate Bleap",
-   "published": 1797809936,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797834060,
-   "id": "649875c5e0fc0216",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
   },
   "2b766c2536026f2b": {
    "title": "Dogecoin Bridge Exploit: Counterfeit DOGE Tokens Trigger Cross-Chain Security Concerns - Kalkine Media",
@@ -17015,25 +16924,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f11881eb4a7b6a5b": {
-   "title": "1 ELON to XRP - Eloncoin to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aVW9XNy01cTllXzVUcTZhU3FSUWU2TVBCZ2VqdTdGOURjTDhXU1FVXzRidEtKdF9OLUNveFZTVEc0b01ZX2xqdTNtZV9hWVB3R2tvUEExZHZQLU5QMjNqQUozRnRnc19iVjRsOTRB?oc=5",
-   "summary": "1 ELON to XRP - Eloncoin to Ripple Live Exchange Rate Bleap",
-   "published": 1797809931,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797856280,
-   "id": "f11881eb4a7b6a5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
   },
   "8a56ab00f486b787": {
    "title": "Cryptocurrencies Price Prediction: Cardano, PI & Crypto – European Wrap 21 December - FXStreet",
@@ -33966,23 +33856,6 @@
    "coins": [
     "LTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "699d8e4f1c201fab": {
-   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN21Gb1pldFhHcDFQdi1nZTlraml5dEZBSzlpQzl5RlNPOThfV0pZWllycDVRalpiLTIzTkJlcjhmRVNDTFpfbmdVU3JtMnh4V0VZQ25rM3lDclF2Z0w5dUJ6Y2puRENiMU9uZHl0dU9vVTZZRC00dVlpVlM4eXE0Q1d4S3N5M01YMVRpM3F1X0d2MUh5SHZlTGJ3SWJwdl9JZ2YycTNQUG1mZFE?oc=5",
-   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? www.stonex.com",
-   "published": 1797809595,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797895884,
-   "id": "699d8e4f1c201fab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -65683,6 +65556,87 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "97547f7388269db9": {
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+   "summary": "Bitcoin rallies after Anthropic research appears to temper quantum jitters CNBC",
+   "published": 1797981478,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797982866,
+   "id": "97547f7388269db9",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8217360341f7111e": {
+   "title": "Turkey's Paribu Suspends Deposits, Withdrawals After Hot Wallet Security Incident - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KRnUzOXNyNzhVWlVoUWdvUXM1bm1HOXRPdXlYUDY4a3o0WjJDOXNtM2dZeFdSbFYwcDBYWE1UT3lnYmhTMy1SMVVxN3QzZU5GekdMcA?oc=5",
+   "summary": "Turkey's Paribu Suspends Deposits, Withdrawals After Hot Wallet Security Incident bloomingbit",
+   "published": 1797982075,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797982866,
+   "id": "8217360341f7111e",
+   "score": -0.809,
+   "words": [
+    "suspends"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "863363ed9c4b71b5": {
+   "title": "Bitcoin Price Holds $45K as Spot ETFs Record $217M in Outflows - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa3JDOWo5a0pjV0xZckxUYmNManhPVUFZemQ1SjhSd0VYR0x0SzRGMnhjQXBqS3lDeUpVVk1xczdmRHpMYkRZZng2NS1kSWN4cWgtZHYtZTRjN19zdmdVTXZJalJGNUEzWTVqR0RrQjY1SGZ2REdnUzIwbnVVNGxfTGpieUVfZTcxV0dWaGtKVGJlODdmbEZIZ2RzWGpvUG4wenVwdVl2Mkw?oc=5",
+   "summary": "Bitcoin Price Holds $45K as Spot ETFs Record $217M in Outflows The Market Periodical",
+   "published": 1797944402,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797982866,
+   "id": "863363ed9c4b71b5",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00b5de4701c2e71b": {
+   "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnBKRHpDNnNScmdtSGFpd1JfUnd4dWdEYkxIRG5ZVmlYVEhFRm5ScjRJLUZIcFVFQWNWT1U2T0Fxa0pCT2pRdTh6RmRnZlpOWGVXOGtUbm5Od0p6NERIVVNWUXZPNUNkWUNwRS04ZUprclRRUUZhdmtsekNCNVN2ZUFxRVZoZ0RtNmFxNUU2MG8wU3d3VzVjN3ItazN6Vy1CQ0wzS3l3ZG5MX3BLZ0E?oc=5",
+   "summary": "Nvidia is trading at a steep discount. I'm not passing up this opportunity CNBC",
+   "published": 1797962777,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797982866,
+   "id": "00b5de4701c2e71b",
+   "score": -0.156,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
