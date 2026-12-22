@@ -1,60 +1,5 @@
 {
  "articles": {
-  "2397d92c9b6b34ba": {
-   "title": "Late Ondo founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-   "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
-   "published": 1797803301,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797803464,
-   "id": "2397d92c9b6b34ba",
-   "score": 0.462,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0e1651810a4fc1cb": {
-   "title": "How AML Rules Put Crypto Holders at Risk Explained - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnQ3hMTXMzajhRek9pZVc5NEFNVFlyU1NlUUhDMWctZFlqM3BRZ2tsQU5OSy1mTkpnaWFF?oc=5",
-   "summary": "How AML Rules Put Crypto Holders at Risk Explained Howl.link",
-   "published": 1797803065,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797803464,
-   "id": "0e1651810a4fc1cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c1b270819500861": {
-   "title": "Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2tlUkYwdU11d2dNNUxJM2lGc09wSnBxSlJEaTI0MF9meG45Q1lqNjRFWWdXdGRlNTZ4aXZFcmJJeHBvWmxqcENhZEVscVBjaGJuNjk5RGhpX2hMSzdlaGhhbG5WckVXYUR6MTQxdkFqc3hUei12SlFZLUhlbFBpaUFlUzV2Z0t0cmpQdWZtaGhtdWhMcGV4OFpDOUVKTEFOWTQwSHVyOGJUTjNvRWtIRjFYeTZQSVJ6alljMUdRQmNxZHZNSWV1c3FfNlh3dXJvQVhKcHhn?oc=5",
-   "summary": "Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet Benzinga",
-   "published": 1797803405,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797804088,
-   "id": "2c1b270819500861",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "905205136e4110b4": {
    "title": "What Could XRP, Ethereum and Solana Be Worth if Bitcoin Doubles in 2027? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDhxWnFMT0FOaklnWjlMOV9TWFBhbUc3aEMxVEtKZG9sVTRDdXRQTmhyYnpZanRUU3N6bjd3TW03WHlIWkJEX0k2V3FZSkpKZEh5TzJSRk9sMjVFTmg2cnlCRWVfVWQtcEhFUFpfZFpCS1VVd0k2Z0FXd0M5SEpmYUhHS0plSWZ5YXZLV1FoNkVtSVVkU19NZnVxTS12aldod2p4czBBaVVOMFN2TW8yenJDQ0JkSGhnMGZKTjZSMjUtR0dNWjU0TA?oc=5",
@@ -71,28 +16,6 @@
     "ETH",
     "SOL",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c21644908eaf1db": {
-   "title": "Saylor Says Bitcoin Quantum-Resistant Upgrade Shouldn’t Be Forced, Warns Hasty Shift Poses Bigger Risk - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OTF9rUzA2X21fRVphNk1WQkZKWFdGNXpQRUJyZmoyLTlqUG9jN09HR1lkMEhicy0ybEpJNE1hTkJKeU5fUG94VXdUSzdmblFYWDFuQg?oc=5",
-   "summary": "Saylor Says Bitcoin Quantum-Resistant Upgrade Shouldn’t Be Forced, Warns Hasty Shift Poses Bigger Risk bloomingbit",
-   "published": 1797803031,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797804659,
-   "id": "0c21644908eaf1db",
-   "score": 0.075,
-   "words": [
-    "upgrade",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -929,29 +852,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "7b77678192a16996": {
-   "title": "Bitcoin ETF Outflows: Six Sessions Drained $1.15 Billion Before Friday’s $12.6 Million Inflow - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QR0YxNXhNUkxlcFUzd00zdHhJZ3RoZW91THdhby1PQW0tT3FMR1NSYUNKUU9KVDBMX3dmT25sSXBqOGl3T2x3VlFrZk5OZEZrRVZmMFhzaXM?oc=5",
-   "summary": "Bitcoin ETF Outflows: Six Sessions Drained $1.15 Billion Before Friday’s $12.6 Million Inflow Cryptonews.net",
-   "published": 1797803340,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797809500,
-   "id": "7b77678192a16996",
-   "score": -0.947,
-   "words": [
-    "drained",
-    "inflow",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "e3781c88ffd1313f": {
@@ -9845,25 +9745,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "87e7e2280235a65e": {
-   "title": "1 BNB to TWO - Binance Coin to TwoStrangers Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWmNyeTZaUEhzaVg1Q3lwQzNsbk9INGhsSmRsMDUzU0dxMTdmLTVOczYtczg1cHZGZ3VZQk1GSl93bXRvNll0aDhGQUcya3N6Z1dnOEVZMlZYUHJjR3lxakFKeGMxcFVmeHRzbw?oc=5",
-   "summary": "1 BNB to TWO - Binance Coin to TwoStrangers Live Exchange Rate Bleap",
-   "published": 1797803068,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797838866,
-   "id": "87e7e2280235a65e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "b746b78e477570f7": {
    "title": "1 PROVE to BNB - Succinct to Binance Coin Live Exchange Rate - Bleap",
@@ -39793,7 +39674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "77bf6ec4bd26b0dd": {
    "title": "1 ETHCH to BNB - ETHCH to Binance Coin Live Exchange Rate - Bleap",
@@ -46206,7 +46087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2d33b66502bfba45": {
    "title": "1 BNB to INUTILITY - Binance Coin to Inutility Live Exchange Rate - Bleap",
@@ -51494,7 +51375,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "141af2705c9a4356": {
    "title": "1 BEACH to XRP - Solana Beach to Ripple Live Exchange Rate - Bleap",
@@ -52682,7 +52563,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aa8c5d1efb82f637": {
    "title": "1 DOOMSDAY to BNB - Marvel Avengers: Doomsday to Binance Coin Live Exchange Rate - Bleap",
@@ -62848,7 +62729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d65614f14d905d2f": {
    "title": "1 ANIMA to XRP - ANIMA to Ripple Live Exchange Rate - Bleap",
@@ -63094,7 +62975,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "09c46ef74d050dd0": {
    "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
@@ -64677,7 +64558,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c347caf08461b5c2": {
    "title": "Gemini expands prediction market business as crypto trading slows",
@@ -66500,6 +66381,116 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "796e542ae4851d17": {
+   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+   "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+   "summary": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magaz",
+   "published": 1797975900,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797976273,
+   "id": "796e542ae4851d17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ac5a45052346c77b": {
+   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSaHhMY1pTR0dLclF4N1BVQ2E4NmJmeWlYOWdsd3BUQ1VuX3RvSDVoUFdnX0NoM1R0cjF4MklLRFBsaG9nYmxPVml5d0ZFb2lQVk82R0Q2bVI4Y0Q1aXlFZ3ZLbF93MjJ0NmxEN1RzX1pUMV85VEE?oc=5",
+   "summary": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Bitcoin Magazine",
+   "published": 1797976038,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797976273,
+   "id": "ac5a45052346c77b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "18d97a670b6d0542": {
+   "title": "The Solana ecosystem has been preparing for nearly two years. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnhTdzFsMWtwemtUQUNUVUtRckx2bS1MMkVOak5VVEVVc2RaWlNZWkM1MkFCODE0V0k1SWZMLWNaMXQtSVNfV2dveERQeTEzbTdUMnVmTzAzVW83bkNhNDlPN1lRVXJ0U2l2Z0JsVWN4WmZEMUlkXzFxN2Y5OV9SbVlFT0lDSk1PTVVuTWYtT0tLbGN4RFlRYlV5VmFCN3VmYk00MmRPdFN1VnM3cmNHbER0bE0?oc=5",
+   "summary": "The Solana ecosystem has been preparing for nearly two years. Moomoo",
+   "published": 1797963161,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797976273,
+   "id": "18d97a670b6d0542",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "692400fc17bf9f51": {
+   "title": "1 PEPEC to XRP - Pepe Classic to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrV2haaGdSMVhNRFJVOTdoR3RGQTRfZjM0ZGFvRkVrb1d2Nk1OdEVWMlFfQU9icFVmOUx5aFIxRWhRSmpDMUd0V00zTHppOEVfbUZPVjhraTE0OUtOdGhqNnRmdkdTZnQ4M29NLVJ3?oc=5",
+   "summary": "1 PEPEC to XRP - Pepe Classic to Ripple Live Exchange Rate Bleap",
+   "published": 1797939302,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797976273,
+   "id": "692400fc17bf9f51",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4b14ef15105fca26": {
+   "title": "Looputo Security Alert: DeFi Protocol Sets Loan Limit to Zero - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakY0ZXFoVW52RWpvbnBSNk1MMUpfallkaEFIQS1sQTJzVFd4M2NYMFdIYzNzWEc4RlVIdjgwemUwSUx0d1JqUzVSUlFhcEF0U2lrTE02Q3o2Sk9GajlxMlJCbDU2Z1ZLQ1Vvc25LSmhacjVLaGJmSHZ0aXhvZnBSclB0T3c?oc=5",
+   "summary": "Looputo Security Alert: DeFi Protocol Sets Loan Limit to Zero CoinGabbar",
+   "published": 1797975750,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797976273,
+   "id": "4b14ef15105fca26",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6aad122491ea6cc": {
+   "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaDZkMlBwbl9vbk12T05hM3FLYVZ3akZtck9xeURKd05xMDlwZHA5SjJ1eFBUMll4NmtJZWtOZGFYbWNnVmU4VEw2eGhYZXM4YmtYRTNDd3JzNlpmS3RJVWpydUYwRkJpcHZPSkJ3c0ZLYVRQWU56cVRMMTlaWEkyV1BhWGo5R1o1Q3hvRTAyZ0NncWQxWXpha0tuWmd5Z2NmY1U2ZHNrV3FhUllMOUJmQXRlUWY5bUhuMUxYRG5id1lPaDJjY2lBZnBybFo4a2twT1hqN2VVam5RZ2otM1E1a0ttMnZoUzlpdUlUQVFiWUZKa1k?oc=5",
+   "summary": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh Toronto Star",
+   "published": 1797965260,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797976273,
+   "id": "f6aad122491ea6cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
