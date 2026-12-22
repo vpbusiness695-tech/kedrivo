@@ -1,22 +1,5 @@
 {
  "articles": {
-  "28160835738892f3": {
-   "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE1tNWFRZHJFelBCS3Mwb1hQNjNoZTJtejZHSG54SlFjSlJnZjVWekcxZXJpSmduNjl5QkFvSDBKcWpNMnNPOFczUEV1eGk5ZjJRdUNPZFhjelhEZXBQUHNoZEJqSG9uVGpXdUstUXNRZWg1OXh4TFZiR2hNcVFIdFc2WkljUGFLNlE?oc=5",
-   "summary": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. Nasdaq",
-   "published": 1797762000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797762681,
-   "id": "28160835738892f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "10ecae22ba314abd": {
    "title": "1 ETH to ASSEMBLY - Ethereum to Assembly Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TSWIyYkZaWUNQZDl2NWliRnlVdXFLUFc1MDNVMFFEN2F5cFpvUFZaSnhDOWtEaWRrYk1KWjVGSGpYekhEVi04X080VGtCMTFtellnZThCRl96TURrazBVdA?oc=5",
@@ -207,28 +190,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "b1de875ac157f615": {
-   "title": "Dogecoin Jumps 10% as Short Squeeze Wipes Out $430 Million in Bearish Bets - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WdVJROEdKYUtrU3piNUM1Z1cxRmdGN3F1NmVQTDVTRVh2WEYzSjRQVk5OWXVzVWRtTllIa2w5UUJSbVYyQjdCREVvZXRhSy1KVFNjakVubl9KcTdteDQ5YVNSWG9RSktqRV9IQzJYZXZXdnBFMnc?oc=5",
-   "summary": "Dogecoin Jumps 10% as Short Squeeze Wipes Out $430 Million in Bearish Bets BigGo Finance",
-   "published": 1797762300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797763260,
-   "id": "b1de875ac157f615",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "jumps"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b92bbf1fe2e1e426": {
    "title": "DeepSeek AI Predicts a Monster Bull Run for Cardano ADA to $1.85: Could This Happen? - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcDMxdFJFTGd2Wi01VG0wMG9kY0NmSzluZ1NZNUhqamxBUXp6Smplc3hCalA5LVlSYlZET1lYRlZaVzc2eWZta3pWSkI3SlVYeGpJT1gxRTRhZkVkQzVTemIxVzZOQUZWcHA4N2R6a29JRndFcC1iSEFDS0NUcEFtcA?oc=5",
@@ -245,40 +206,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4185764aa5846a64": {
-   "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming. - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc3RFTmhvaVNNVmdSRk9xTXVFVzBXN3lkQVZXY2k1a0VIYngyaThxRzNRdHlqb3lYNF9SX3BZZGkxd3ZqT0o1UXNZdmlQcGktZDR4YXJGSG9mMGFQc3BuVGJYR1Ffek9kQ3hDMENNdk5WUUt0cUFaZktrUHhZTVB4VDVpTVk?oc=5",
-   "summary": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming. AOL.com",
-   "published": 1797762301,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797763260,
-   "id": "4185764aa5846a64",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3ecdec15a6d153c8": {
-   "title": "Warsh Raises Fed Rates Despite Trumps Demand for Cuts - bsinews.id",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jaUt1ZzltSklyMTMtRjFPNnRSLWxuUTUtMGV0VWJvdzVHUFREYXgtSGZsN2hKbklST2RXekdjWDNYUy00MTBVOUw4Zy1QODZmX0dBUUxTYnZfall2LUp6ZUt3?oc=5",
-   "summary": "Warsh Raises Fed Rates Despite Trumps Demand for Cuts bsinews.id",
-   "published": 1797762362,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797763260,
-   "id": "3ecdec15a6d153c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -432,23 +359,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3937091b05bd4122": {
-   "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWS1ValV6c2RyYldkRzhwOVgzZ3ZJLTRRYzNXUnFQMzhPRlBFc3g2SW5iTXhaLU8yWXJ1Tnh2M1RmdGl5S3A2TFRqc1hUd1RFYVBMYzRyMVg0NFJ3eW5EOXlBMVYzY1ZQZ1A4bk0tc2d3SGZUSnBULUFiSFMwRzhobHZEa19PWHRWVXBLUUlRdTRMUzRXRzZraV9JcjJvamx0bW9SdFQwQ2R2SjU0Wk5PVHdKblRDWFZtMFViVi0wWEtlUjEtdFlaeWdac1V1bmhrZFZPZXptN3Y?oc=5",
-   "summary": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. The Globe and Mail",
-   "published": 1797762396,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797765071,
-   "id": "3937091b05bd4122",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "406b92a2edcd5fb4": {
    "title": "Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEMlplN2wwbmsxbEh3UkpIMDRhOFJEaDNXRXRmWnZwQXlULVpFTjBZRjc4NEtTOF9yRHdtNjRna3k2aDVMU2g1eHhVUk5BbWlWTjlwekdnS3BVdGp5NFUwaWE0d1F4NjJrRlc5c01MeTNaNFl5ODJJX090RUg?oc=5",
@@ -490,23 +400,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "f79e7e1508013691": {
-   "title": "Critical Day for Sei (SEI): Quantum Security Vote Concludes Today - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VMkU0ejdhZ2I3eW1SVmMzclpIVmU4cWNQcXRIemJ5SkNsbkIwQzdsYURwbVJaamp3SXJ0R1J4RXlENHF5TVFHRzdpSXFCSV81SWJaelUwRzJ4TFlrU2hrbnh3RDQwNW1OQlp1RFdqSmI5Zw?oc=5",
-   "summary": "Critical Day for Sei (SEI): Quantum Security Vote Concludes Today Kriptofoni",
-   "published": 1797762600,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797765071,
-   "id": "f79e7e1508013691",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1a323c3bea9ae642": {
    "title": "AMLA consults on unified EU guidelines for risk factors and suspicious activity - INSIGHT EU MONITORING",
@@ -755,25 +648,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f6524885476742e0": {
-   "title": "1 WHOSRIGHT to ETH - SOWHOSRIGHT to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtMGhJX2dsR2tPZnBVMzlZNzBZVDhXcVVUeUwwdVVtTFFwRklVd0VoWlNERFJJWU1VcksyREF6bE9URmc3UC1xVHBXRV9za3JidnNUbWhPN0k1TklESnJJWnhB?oc=5",
-   "summary": "1 WHOSRIGHT to ETH - SOWHOSRIGHT to Ethereum Live Exchange Rate Bleap",
-   "published": 1797762566,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797765673,
-   "id": "f6524885476742e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "d4db888b46c249b1": {
    "title": "1 BARKLM to ETH - Astra Dog Translator to Ethereum Live Exchange Rate - Bleap",
@@ -2069,23 +1943,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "42fee4483477384a": {
-   "title": "Warsh Prioritizes Price Stability Over Wall Street Interests - Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvV1lqNU95azhYOFl1LXlMNURoTUc3QmQwUVhqTVZySlIwN2NkZkd5aUFDbVp4OTRia25sYjBqeFU1N2VfNXJkZ3Q4dUNIMEF3QVpjZExsSnlQMkhHRGlURmV1OGllNVlreEZkaHBR?oc=5",
-   "summary": "Warsh Prioritizes Price Stability Over Wall Street Interests Demokratis.co.id",
-   "published": 1797761993,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797771696,
-   "id": "42fee4483477384a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "03e2d0a149790fa2": {
    "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
    "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
@@ -2912,25 +2769,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 10
-  },
-  "253adf32d922a916": {
-   "title": "1 TWO to ETH - TwoStrangers to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByeWVkZkhZOUZFdFZ1Xy1JMllwMGlRcmFyUW1WWm5HWlNsOW9HWmtvbjVkcWI3dDk4M3AxQW5FWktrcHRFSnpxdTh3NmY4b3lNOE5yS1A0cTlROS1EMWlPM3hfNlFYNVFVNUhGXzFncw?oc=5",
-   "summary": "1 TWO to ETH - TwoStrangers to Ethereum Live Exchange Rate Bleap",
-   "published": 1797762560,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797776474,
-   "id": "253adf32d922a916",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "db46d260c5f4516d": {
    "title": "XRP price at Dec 20, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -6695,23 +6533,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "43c64c7796b25a34": {
-   "title": "Telegram Mining Bot Tokens: 5 Popular Projects and Their Uses - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHdycDg5TkE5c3VScW9tRlNld0V4cmJTME90dGd2d1RKS2lOZTFkVktLb0YyNElJRjNsbXBjUHNWRnUtOXkyWFZhdWUxaldia1JlYjdxWlJOOWpzUmpFbVlaOVZwZ05Cd0pOY2lBSTc3bG10eS1aM2pjNUpHQWUwbg?oc=5",
-   "summary": "Telegram Mining Bot Tokens: 5 Popular Projects and Their Uses CoinGabbar",
-   "published": 1797762600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797793678,
-   "id": "43c64c7796b25a34",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -11393,25 +11214,6 @@
    "big": false,
    "cluster_size": 10
   },
-  "12e45415b97703e6": {
-   "title": "1 INFRABOTIC to XRP - INFRABOTICS to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xUkpILWIyelhudWRJZDVfXzNWVTVSUGlkalhTTkFSWm52bnVaUDY1bEhJSFZsUlZPbzc4V01URk5NR0htVzA1RG8yVVhSREZydW1JcXF6N1FHODNOTzFiMnlWdw?oc=5",
-   "summary": "1 INFRABOTIC to XRP - INFRABOTICS to Ripple Live Exchange Rate Bleap",
-   "published": 1797762569,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797811873,
-   "id": "12e45415b97703e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
-  },
   "504d22eb735a1b70": {
    "title": "Crypto Markets Slide Broadly on Sunday Evening as Dogecoin and Avalanche Lead Losses - Business Upturn",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1hfVVhJV3FOVzlYaW9DYTFuYUVINWZOMkFDLXBxV0Z1RUd0WkxhOUgyeVRVUGw5NmE4MEljWHhtOWlyU2N0VExwZjhXSmcwRHp2WlNqWllUdE1sTW8xUkRqTHFaNVZKUnYxWE11WE4taWlkSm8tN2U5OXdsMlZaMm85SUp3SXdmUThzalBWbTV0cFFNYmlqTW9qa3piQU5icVZUSUxzbFlHN08ydVg5Y2ctemlMd01MV1JtUzZHSGR0Q3c0a0owZ09ZbHVGMjRObWNB?oc=5",
@@ -12850,23 +12652,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "50c3a04710b0aa0f": {
-   "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlpIMmNFQ0hDVWpyR1k0QXVOREgzbHdkU0d3Ny1ITlBYNm01TG9uNFhVaFZQVjNQR2I5ckQtMDBjaHNJU3BCeEdid2RKekZzVzBEeDd4RnZWRUJnczczMU5zcHowUF9OMzdXV2Q1RW1wakN3SWREX19CV00tU0gzSlowUml4b3lfb25mYnNIM0N3TzVPdlY5dk10RFBJa3g3?oc=5",
-   "summary": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming. Yahoo Finance",
-   "published": 1797762301,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797815475,
-   "id": "50c3a04710b0aa0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "936aeaf9c8ddc765": {
    "title": "EUR/USD extends downward trend - The Business Times",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTd0a04tbnE1NzIzU2dxRmlsWXB6MHFRY2o4SF9zVUJSLVdiRmt4Zll1TE0wZG9QZG4wSzdEeUlKejdhWEwtcGNMN1hsc21TbkFMbk82cUJtamwtelFMRGdNQnNLU3cydndSbUw1MU9iS0t5NEhlYWkyeUdwOExMRmRZV3lPRXc?oc=5",
@@ -14050,25 +13835,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "98e5d30bb20111b3": {
-   "title": "数据：某巨鲸从币安提取约 1923 枚 ETH，价值 297 万美元 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zTnRQaU1RWE01X3VzcTFfYThHZGMtRTJ1aDVjQWZnZ2NXQkRUMnoxVXJpNGJlTGZYVm5VS2Nhd3ZTdjhCS3k2ZHZSQ3gyNkpld1Y4NlhhbFo?oc=5",
-   "summary": "数据：某巨鲸从币安提取约 1923 枚 ETH，价值 297 万美元 CryptoRank",
-   "published": 1797761989,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797818501,
-   "id": "98e5d30bb20111b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3a1d4edf79d789d5": {
    "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027. - Yahoo Finance",
@@ -16750,25 +16516,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "fa7a71a8a7ebd015": {
-   "title": "Ripple Engineer Says Elon Musk's Attention Could Be a Catalyst for XRP - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BLW94UUlaelpsSU1LZ0N4U01QekI0c0lDNlNlUnVvalFYMV9fUzM3YnljMG55T2VhWnpTWXNfTWNrOUtWN0dMUmtjT09kUzVfYlU3bHNoLUt1QkFUVjdpSWQ5Y1l0OGJpc21qV1huMUdsYWgyU1E?oc=5",
-   "summary": "Ripple Engineer Says Elon Musk's Attention Could Be a Catalyst for XRP BigGo Finance",
-   "published": 1797762488,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "fa7a71a8a7ebd015",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "759da00c2b6ec8a7": {
    "title": "Dogecoin price on Dec 21, 2026 at 12am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamJKOEUtYjd6MjUzUGoyQUJDck0yQnVUcUkzTmlWQWRNNXJFcTFjYnpuYnVDZThORjV3b2M5WlFpcnZNWFFERjBEZmVkeHFjVW1zT2lILTAya1BOc1kwNlpxMURPSzZSVXY4WXV5dFhwd3pFX212dEd3cU5aUnI2OXUzU1hsV0o1a2N3YkluaDY4MDdKNzRfQ09CLUkteFdENS0za0otYUVNdXp2MlV5YUprZ0pqZw?oc=5",
@@ -17107,23 +16854,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "847324c9d2dcc895": {
-   "title": "President Trump Picked Kevin Warsh to Cut Interest Rates.… - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYNGJ6bXozbE9oV1AxaGVmRjZOMkJxQ0tFb3Y3V2pTaVUyQ2lGVUdndUVIVkhuRGlrYXJGckNpRnlDMGZNWEdiUWV0WTFrcE54NkE?oc=5",
-   "summary": "President Trump Picked Kevin Warsh to Cut Interest Rates.… Longbridge",
-   "published": 1797762078,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797826869,
-   "id": "847324c9d2dcc895",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -18871,28 +18601,6 @@
    "score": 0.0,
    "words": [],
    "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce7c70c9fc148016": {
-   "title": "Robinhood Chain Hits $1.89 Billion in Daily DEX Volume Just Two Months After Launch, Surpassing Ethereum and Closing In on Solana - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tNmlwSGNNdjhUcGl4a1hnXzAtekQ5UzRLRzNUbU5xVFlSQjJ0b1dIWllTc1MxMEdqZ1pfbWdxUUx3ZzF5aG5tclZlVFhzdHBwTjlWczl5dnZ0NU1McHh0VXBTQThsbVo4YldYRkh5aFgwOTljUUE?oc=5",
-   "summary": "Robinhood Chain Hits $1.89 Billion in Daily DEX Volume Just Two Months After Launch, Surpassing Ethereum and Closing In on Solana BigGo Finance",
-   "published": 1797762586,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797831667,
-   "id": "ce7c70c9fc148016",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH",
     "SOL"
    ],
    "macro": false,
@@ -27584,7 +27292,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "156cf0f776d39c39": {
    "title": "Christmas Week Economic Events That Could Move Bitcoin and Stocks - Coinpedia",
@@ -28382,7 +28090,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "084d5bbeeaffc9b9": {
    "title": "1 ETH to SOLC - Ethereum to Solana Classic Live Exchange Rate - Bleap",
@@ -33120,7 +32828,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "bc57455ff857f7fd": {
    "title": "Bitcoin and Altcoins: Market Overview (December 21, 2026) - Koin Bülteni",
@@ -47035,7 +46743,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "56ec3f2da42e3d1a": {
    "title": "Top Stock Reports for NVIDIA, Walmart & Merck - Zacks Investment Research",
@@ -47884,7 +47592,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9a39a15813acc87e": {
    "title": "Jensen Huang Tells Nvidia ‘I Let You Down,’ But is Also “All In” - Yahoo Finance",
@@ -48186,7 +47894,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "225e5c3c0b48d3ae": {
    "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now - Yahoo Finance",
@@ -48203,7 +47911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b8cd7d1730c52010": {
    "title": "28 of 30 Chip Stocks Are Now Beating Nvidia - 24/7 Wall St.",
@@ -59367,7 +59075,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "476761c9cc2118a7": {
    "title": "Gold delivered returns of 2% or less in 7 of 8 US Fed rate-hike cycles: What does history reveal? Here's what to do now - Livemint",
@@ -60176,7 +59884,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c0cc4efc6914867b": {
    "title": "Gold prices drop below $3,600 amid strong dollar and Fed rate pressures - UkrMedia News",
@@ -60315,7 +60023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bc3e4bee3d750389": {
    "title": "StageFive, Solana Foundation Team Up on Web3 Telecom Services, Pursue Stablecoin Payments - bloomingbit",
@@ -60428,7 +60136,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8feb9db33aeba221": {
    "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - The Motley Fool",
@@ -60445,7 +60153,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d16b07f059663ae3": {
    "title": "How US Interest Rates Affect Emerging Markets And The Gulf - Forbes Middle East",
@@ -60654,7 +60362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5af159efd272934a": {
    "title": "Dogecoin price on Dec 22, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -60930,7 +60638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "ba96f4eb318313b9": {
    "title": "1 GOOSE to XRP - The Goose to Ripple Live Exchange Rate - Bleap",
@@ -60949,7 +60657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dd1371f6f537d577": {
    "title": "HyperScale Plans 1.5 Million USDC Purchase of 1,000 Crypto Miners - www.tokenpost.com",
@@ -61072,6 +60780,194 @@
    "kind": "makro",
    "first_seen": 1797934686,
    "id": "998511fa1d97e853",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9ae26d17c9ea6b4": {
+   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+   "published": 1797934455,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797935488,
+   "id": "a9ae26d17c9ea6b4",
+   "score": 0.462,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c1ad5a930e9fdb5": {
+   "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+   "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+   "summary": "In a year of surprises, Goldman Sachs economists got more right than wrong in predicting how the economy would evolve — with one notable miss.",
+   "published": 1797934680,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797935488,
+   "id": "6c1ad5a930e9fdb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f69f4efee4a9d865": {
+   "title": "Ethereum Rebounds 15% but Binance Holdings Surge 34%… Futures Open Interest Alone Climbs 20% - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14TXBOaXBiY0N6UHEtU3dNQkNGR0JBR1hMY1BqdUZkQmY4NVJ5U2d6TlNoN1IwWm5PRlNJYmFzem5PZ2NzZjdzRHpnbDJIeWJEVXRud0d0ZjcxTm85dTEyYTI5NGQwSFVIYVZtYlZtS1dieE1TMXc?oc=5",
+   "summary": "Ethereum Rebounds 15% but Binance Holdings Surge 34%… Futures Open Interest Alone Climbs 20% finance.biggo.com",
+   "published": 1797933300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797935488,
+   "id": "f69f4efee4a9d865",
+   "score": 0.991,
+   "words": [
+    "climbs",
+    "rebounds",
+    "surge"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b497e5280a56c34c": {
+   "title": "1 XRP to CROISSANT - Ripple to Croissant 2028 Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SzRKemtneG9ENHZLckRzUmlZT000WUFJdFVnOFYxQU9RMGRVZUtGLVBWdGdNVU9QSWNwZ19jRWV2Q1RrYWg1QzZQX3RCVjZzQnpCS19ROS1tdGFPM3lpVVdib3UyRjM4?oc=5",
+   "summary": "1 XRP to CROISSANT - Ripple to Croissant 2028 Live Exchange Rate Bleap",
+   "published": 1797930847,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797935488,
+   "id": "b497e5280a56c34c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1536811485da1c25": {
+   "title": "EVAA Protocol Hack Recovery: Will the Hacker Return the Stolen $1.21M? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3Zxdk0yNG9uaDE2MEl1akE1T0ZxSkJrTXZILTg3VFhnOUdRUU5qczk4MHNuOHBZTjBlbG1feG1lOC0zcW5VRHBmaVRoeXNfVGYtQml3TGw4S3J5LUxRN2JUbnRYbURhV0dBdWVuQ0pwc3gyUjI1M0hJb21jaVAtNmhobWoxUTdhcWc?oc=5",
+   "summary": "EVAA Protocol Hack Recovery: Will the Hacker Return the Stolen $1.21M? CoinGabbar",
+   "published": 1797934500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797935488,
+   "id": "1536811485da1c25",
+   "score": -0.994,
+   "words": [
+    "hack",
+    "recovery",
+    "stolen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3bb8bd48c8965024": {
+   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdm9SbDgxU0J4VmpKSHpvc205WU90UFppZUlDQkhKRVFidVVvb3NHM2JyajdSLTdpUE1tUjIwNHM2RFBBTzJFWXJROU1uSVBqWno4WDVuY2FWSHJaVThqZmE0V041TG1jVTRoSk5HdUN0dFVyWkJjbm9EUk5zcEVSckNOc3AtRWtHNDZKcFI3dy1BSUQwQ3VPMEZEVjY?oc=5",
+   "summary": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan Yahoo Finance",
+   "published": 1797934081,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797935488,
+   "id": "3bb8bd48c8965024",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b98fc62708ca7ec2": {
+   "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPalowZXdvVEE1NHIyLUdmdDdwM3d2NWtpMjhFMmowU01Mam5va3BWa3ByMDc3a2NVWXQ3Y3pIdTNXMFVsbmJ3OUhhUkNMNk1CVW1qd20wZ243aGRQaG8ycEpYZ1VSazZnZVRjS2tmdDBhQW5wNmJyQ2RwbGtLb29xWGw0R01yYlJ2ZE1OQWFyd0U3NXAxRkphd094dk1QTlludTVRcXhkLUd5WFk?oc=5",
+   "summary": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now Nasdaq",
+   "published": 1797934260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797935488,
+   "id": "b98fc62708ca7ec2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0b7e7db4c08ff46d": {
+   "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaUxzd0JzUjVFN0NVSjlJYl91VnBHbUxxVGF0SWxUSnBPYWJpNmJOWVR5b1RuQ1pCUkowY2xkM1l2cFktOUtCVDVYZHhjS1lDUUNYS0xraFpIVTFBNEZEX3hKbm5VVi1EaTM3OE03WTJ1aTM5V1EwYWFCRGt3MFNQbktHOC1rUGk4ajFuUW5KR3RXV0dzVnZBbU9PRW56VTRKb2kzVGNCRXpRS2JzeGRLM2ZBLUxsWWpFSkc5QlZ4c25XOVNvN1FwYTZXeTFIdVNObHRYa1Jn?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Here 1 Year From Now The Globe and Mail",
+   "published": 1797888929,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797935488,
+   "id": "0b7e7db4c08ff46d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "6c2fca97e7488f63": {
+   "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOS0l1QUUwZXpDOW9UalJuNmQ0TGF0Z2ZTMVV5YVFiYWgxRG0wcUdfcHZid2pybHczbFFGTlY2UVdpR2luSzk1RzNlZFV3NWloaV9OTjVvX1NscUFNeVFfeGZoMWh6ZU5RczhrSFBfZzdDYWNjRUNhT1lWVFhJRlpzSEJhV0Exek5UTUJaRnZZOVlyQmMwQWQ2MVNYOS1KeXExc2ZZbjFPZk5felVCZHNiSWNMNUdhQWw2SWVHR3FCR3REU1hSd3BQN1ZwTVEzNGpTWC1lVjFTS0VUYmxjdmYwb2VteHBzUU0tcjBsQXVHVVhPbTZiQXR6dzJiMThlclQ1WUlCaUIzUHF0ZVVOS0NHZ1V5QndBU1V2ZHFpNXd2QQ?oc=5",
+   "summary": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. The Globe and Mail",
+   "published": 1797932041,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797935488,
+   "id": "6c2fca97e7488f63",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "d8f9cdbc7859a9d5": {
+   "title": "Gold Price Today $3,596: Below $3,600 as 10-Year Tops 5% - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2pWaHhLVUNmUk03ZlcxUUo0b0hQZHVfTExqWkV1dmdwRUdFWktXaGxVT19IOGpSRHNVOGFnZVNoT3RIRVQxLW5wUldxaG0ySjYxR1VpWHZ1QUtTM0w1cWh4NnZnaEJINlQtYTVYbmVDSlVfQ3IzVDVzY2pIUi1OOERqV2xJVXduZVgzajQ4dk02em1BUWxOdXl0XzA3bTVXdVQtOWtyUWxZZEdDczUtZG56eGk1QWRtN203OVZta21xbms0aEprbg?oc=5",
+   "summary": "Gold Price Today $3,596: Below $3,600 as 10-Year Tops 5% FinanceFeeds",
+   "published": 1797921900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797935488,
+   "id": "d8f9cdbc7859a9d5",
    "score": 0.0,
    "words": [],
    "coins": [],
