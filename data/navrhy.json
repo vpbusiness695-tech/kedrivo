@@ -21406,7 +21406,7 @@
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 21.2,
-    "RSI": 9.7,
+    "RSI": 9.4,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -21427,12 +21427,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment DOGE −0,36 (19 zpráv za 24 h)",
-    "trend: cena 0,0471 $ pod 50h průměrem 0,0478 $ (−1,48 %)",
-    "RSI 14: 38",
+    "trend: cena 0,0470 $ pod 50h průměrem 0,0478 $ (−1,50 %)",
+    "RSI 14: 37",
     "ATR 14 h: 0,0003 $ (0,73 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized S“; sentiment DOGE −0,36 (19 zpráv za 24 h); trend: cena 0,0471 $ pod 50h průměrem 0,0478 $; RSI 14: 38",
+   "reason_short": "„Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized S“; sentiment DOGE −0,36 (19 zpráv za 24 h); trend: cena 0,0470 $ pod 50h průměrem 0,0478 $; RSI 14: 37",
    "news": [
     {
      "title": "Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized Sales, BTC Realized Losses Hit 15-year High - Analytics Insight",
@@ -21451,7 +21451,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0476 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0478 $.",
    "ts": 1797925267,
-   "valid_until": 1797932467,
+   "valid_until": 1797932835,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.0477586548,
@@ -21499,7 +21499,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3112.17
+    "notional_after": 3111.61
    },
    "id": "331",
    "status": "novy",
@@ -21507,22 +21507,22 @@
    "messages": [
     5593
    ],
-   "checked_ts": 1797925267,
+   "checked_ts": 1797925635,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 21\n\nVstup: <b>0,0471 $</b>\nStop-loss: <b>0,0476 $</b> (1,5 × ATR)\nCíl 1: <b>0,0463 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0460 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 37/50 obchodů)</b>\nPozice: 66 144,19293 DOGE ≈ 3 112,17 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNzFIUHBaTHRndk8xX3ZhSUVRVnItVkpRVXJzZno3ZWFsWlExTDBhZ2RjWHlsd1lMU0ZvYTItNlVKaXBUWERDNjBHQnNncy1Qb09zd0t5eTVQMUdidWUyc3YwR0xtSmx1emtNZzZBQkdEdlNPbnl2bUtYNUxCbXpNbktXOU9WbURfbkp1OGxZWHB3cTFKNFRvTlpyRzhORi1zaU54ZDIzd01qWEdoLXpYYU1VbjNmREVpNnpPZ3V2TWxCem5UNzRvNVRRU1RoQzY2YTF2OE84cFhzaUlsNTUxYkNOc3dDQW9iYXFiYWpKR0tUbG5TajN6M3VOSdIBiAJBVV95cUxNbXB4MlpUMExEUTBoUTZrWU5LekRNaGdJY01iVzlmZXhjWm9PVFFuMGJnaWN5RWxfVUdwVDhrdHd1MUdnZHEwbmxzQ1FPanN3ME1NSU1SYldOS3p2VklWZnRmak9rTkxTd0V5VzBBZnR2aXFDLUVDMm1qb0tVdEF0TUVpVUFvYWZoNjJ0dWZkT3ZmcW05OTJPbjkwWWRuemlLWk15NkQzZ0RNUDNDZGphRTZmbXpxZVVNc0tmRl9IUjJsQ3ZnOEJSeEt3ZkVJSWdPQ1JQaC1kek5vdzVCbERFQ29GSjU2YjlPWkk0OENhTkp3Sl9uZ0VRaWV5RDQ0OGQ3YkV5NGd6MHA?oc=5\">Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized Sales, BTC Realized Losses Hit </a> (Google News: dogecoin, −0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNdk9lMVkzZG4zdUlaQTB5cVZrdkt4RlBYNm0xV0VGd2hwWWJCdVFlYVQyV1RESlFsY2YwbzFxVnVRNU54NkgtdWFwSkl6OW1yLXQzY1ZNcmVrcGZXWVpwQnVfMGEwOG5NMG1JN1hDU2VvRS1mYVM0eHRiZGVhaXZxTkhRYjJIUGxZRlVndWFZWVd3NWt0MEE?oc=5\">Dogecoin Price Prediction: Can DOGE Clear $0.05 After Bridge Exploit? - Coin Edition</a> (Google News: dogecoin, −0,95)\n• sentiment DOGE −0,36 (19 zpráv za 24 h)\n• trend: cena 0,0471 $ pod 50h průměrem 0,0478 $ (−1,48 %)\n• RSI 14: 38\n• ATR 14 h: 0,0003 $ (0,73 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0476 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0478 $.\n⏳ Platí do 10:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (DOGE short): 7×, úspěšnost 43 %, průměr −0,07R\n🥈 Druhý nejlepší: LTC short se skóre 87\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "332": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 72,
+   "quality": 74,
    "components": {
-    "shoda zpráv a trendu": 19.5,
-    "síla sentimentu": 17.4,
+    "shoda zpráv a trendu": 21.3,
+    "síla sentimentu": 17.5,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 20, síla sentimentu 17",
+   "why": "shoda zpráv a trendu 21, síla sentimentu 18",
    "entry": 44904,
    "sl": 45355.4696363061,
    "tp1": 44226.795545540845,
@@ -21537,13 +21537,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,13 (121 zpráv za 24 h)",
-    "trend: cena 44 904 $ pod 50h průměrem 45 119 $ (−0,48 %)",
-    "RSI 14: 45",
+    "sentiment BTC −0,13 (119 zpráv za 24 h)",
+    "trend: cena 44 862 $ pod 50h průměrem 45 118 $ (−0,57 %)",
+    "RSI 14: 43",
     "ATR 14 h: 300,98 $ (0,67 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance“; sentiment BTC −0,13 (121 zpráv za 24 h); trend: cena 44 904 $ pod 50h průměrem 45 119 $; RSI 14: 45",
+   "reason_short": "„KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance“; sentiment BTC −0,13 (119 zpráv za 24 h); trend: cena 44 862 $ pod 50h průměrem 45 118 $; RSI 14: 43",
    "news": [
     {
      "title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance",
@@ -21562,7 +21562,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 45 355 $ nebo se hodinová svíčka uzavře nad 50h průměrem 45 119 $.",
    "ts": 1797925267,
-   "valid_until": 1797932467,
+   "valid_until": 1797932835,
    "paper": true,
    "trend_ok": true,
    "sma50": 45118.96599999999,
@@ -21610,13 +21610,16 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3368.16
+    "notional_after": 3365.4
    },
    "id": "332",
    "status": "novy",
    "auto": false,
-   "messages": [],
-   "checked_ts": 1797925267
+   "messages": [
+    5597
+   ],
+   "checked_ts": 1797925635,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 21, síla sentimentu 18\n\nVstup: <b>44 862 $</b>\nStop-loss: <b>45 313 $</b> (1,5 × ATR)\nCíl 1: <b>44 185 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>43 959 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 49/50 obchodů)</b>\nPozice: 0,07502 BTC ≈ 3 365,40 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQM01oTzQzRUI5ZU1XWWJRZEFZMkstZEFSelI0OFNLZmhhUDZTaVJvdlFUNjM1VVBNT0hvaTUyVkFHZ1RxZkpLc2xreU5Gd1ZiSV84YmRLX0dDVW9wdjFLa1B1NzhHblBhS2hvYTBiUGx4dDVyYmVKY3E0a1JfMU1CTWtUZ19ocGNZRzhCc2dFNXNZSllwbV9aY2dSb3I?oc=5\">KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance</a> (Google News: bitcoin, −0,97, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZkcEdJZ2RtNjdYRk1yZ3QzSmNmS1RpX3YxT2ViUTBZU0RYSFVJbDFYd2t0Y0RxNWdJNlNGQzJFeXlXTi00cEZfOU9MbTBJclBsTllyUmhjRFVVNU5VTEN5WlE5N3NXT29wX1cxR3pKbE1uRVREV0tLbm53YVZlT3YxMzNDRUM2QXJ5dlIxSVF0aUsyOWxZYzkzOXl2Ny1NTzFsdVlLOWZ3dENLUGdB?oc=5\">Bitcoin slides below $45,000 as ETF outflows continue - Investing.com</a> (Google News: bitcoin, −0,86, 3× zdroje)\n• sentiment BTC −0,13 (119 zpráv za 24 h)\n• trend: cena 44 862 $ pod 50h průměrem 45 118 $ (−0,57 %)\n• RSI 14: 43\n• ATR 14 h: 300,98 $ (0,67 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 45 313 $ nebo se hodinová svíčka uzavře nad 50h průměrem 45 118 $.\n⏳ Platí do 10:47 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 24×, úspěšnost 50 %, průměr +0,21R\n🥈 Druhý nejlepší: LTC short se skóre 88\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
