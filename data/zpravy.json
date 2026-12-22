@@ -1,27 +1,5 @@
 {
  "articles": {
-  "722b21cd11206fe6": {
-   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-   "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
-   "published": 1797790328,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797790749,
-   "id": "722b21cd11206fe6",
-   "score": 0.05,
-   "words": [
-    "upgrade",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b2ad63117467ea84": {
    "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
    "link": "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now",
@@ -36,48 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85d619fdbda889bd": {
-   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk' - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWmdQMkZkU0pnT3pNT1lIOElLTVR2eGVpLW5qVm5wZ18tZ0tkR0J5Y01nSlpJMGJNYkdwb1ZxenF4VHZ0SHNhZmM4UkNrYTF2THFWNG1fQWNrRDZIWGxJWGt1ZE5fNXZjLUNVdmxWMW9kOU5DS0tUTG1FT1FNblBXd3FmcXNTSWJBS1poRFhGTHNlaEx3UFo5VUR5S1hRSzlIZlpsOFVza0ZMbFNzR3pGMF9uUUN3SWMzaG53aDg4QXViYU1PUW1OblVvVngtNm4zZDhqSkVnYWstUURoZ3dsOFdKY3BZS1NJQnlFNXFXSQ?oc=5",
-   "summary": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk' The Block",
-   "published": 1797790320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797790749,
-   "id": "85d619fdbda889bd",
-   "score": 0.075,
-   "words": [
-    "upgrade",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2aa99e01a2198ef9": {
-   "title": "XRP December Odds Put a Return to $1 at 7% - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnFDQ3hZN3F2aFFoNzBkR0JnVDdBeEtIRUZEZkFqLVcxQ0pkRExudGFSOHRSM1BSYjlEZU1VV3N0Vzk1ZXg2akJPMzFJSk1QU3pWZjIyMkRmaWFlNzZ4cUdNZkdOR2tmNU1pLS14RWRlS1pqdVFwZlc5VVBDNU9yQ1ZuTnNjQUVPQ2pXMHZDZkV3YThaWFlpMDdFanV4bEFGeXJDbg?oc=5",
-   "summary": "XRP December Odds Put a Return to $1 at 7% Bitcoin Foundation",
-   "published": 1797790324,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797790749,
-   "id": "2aa99e01a2198ef9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -42798,7 +42734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "184b88044fbd0799": {
    "title": "Altcoins in 111-Asset Sample Show Deeper Losses Than Bitcoin - www.tokenpost.com",
@@ -44966,7 +44902,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "cfbf817d75efaa93": {
    "title": "Cardano price Today at 11:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -44985,7 +44921,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "164bfa36ae84f3ea": {
    "title": "Litecoin price Today at 11:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -45004,7 +44940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "35923a6e5409da21": {
    "title": "OJK issues financial integrity rules for crypto industry - IDNFinancials",
@@ -45360,7 +45296,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "c44a2d1f867ae53a": {
    "title": "US Dollar Index holds above 106 as bulls eye PCE, Fed outlook - FXStreet",
@@ -51062,7 +50998,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "0e2b24fd08ca39d8": {
    "title": "PrimeXBT Insights: Chainlink, Avalanche, NEAR and Hyperliquid – 4 Altcoins to Watch Heading Into 2027 - Cryptonews.net",
@@ -52435,7 +52371,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b6dc250e72cf6772": {
    "title": "BSR REIT: Interest Rate Risk Adds Uncertainty (NYSE:BSRT) - Seeking Alpha",
@@ -52892,7 +52828,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d614333c9ea10107": {
    "title": "Major Court Ruling: Who Controls Ondo Finance Founder’s $1.1B Fortune?",
@@ -53336,7 +53272,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ba7623e33eeedd1c": {
    "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. - MarketWatch",
@@ -58628,7 +58564,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0f03998583b30fd3": {
    "title": "Malicious AI Skills Topped the skills.sh Leaderboards",
@@ -62717,7 +62653,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b9d4a32dc85a4f79": {
    "title": "1 OFFICENOUN to XRP - Office Noun to Ripple Live Exchange Rate - Bleap",
@@ -64113,7 +64049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "296af71ed266f3bc": {
    "title": "White House AI task force opposes tight rules, cites 12 existing measures - Cryptopolitan",
@@ -64378,7 +64314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "9c6c561a5e2f3a39": {
    "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting - CoinDesk",
@@ -64571,7 +64507,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8f56f5ec1d5a368e": {
    "title": "BNY, Coinbase Join Bitmine Alliance to Ready Ethereum Validators for Quantum-Safe Keys - unchainedcrypto.com",
@@ -64628,7 +64564,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "38d8713e109b7126": {
    "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play - CryptoSlate",
@@ -64923,7 +64859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "30e8dabdd1f1f0a1": {
    "title": "Bloomberg Says Bitcoin Bears Gain Ground Even After 65% Drop From Record High - bloomingbit",
@@ -66220,6 +66156,133 @@
    "coins": [],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ebe29e68503eb5e": {
+   "title": "Crypto firms join forces to protect Ethereum against quantum computing threats - A News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYjhMMUZxX09Tam1DWFpva2tyWTM3ckM0RnNZMnhISVRWeGpFSnVhaVVaN0hZd1ZPTXdPZnRXRlpyT2hfWktHVzRpRVpmOWpibXdSVDhvUjZPUzJncGRvWDdRdDB5bnEyQlA5R180Y085enBnX1dDbUE4WkVlcVVfdDNsZGZSeld5RXJYZkZDemFsS3NNdll4ZkFFX3RUVUFHWGJDUHZhQmVYa0VkaE9jMDFRVW4yX1VpT0xj0gHAAUFVX3lxTE5kWWg4UU5ya3ZKSGxXd195eTBheVJQREtsRFFKSW1YNDZfN3FDVURfYV80Nkt0MFk1UHFzaHlUQTNXNGw3V3ltSThKQ29acTBJZG9XUmFRekJxcXNRcTNVOEx4TFlXUHFnSXdUSndHVFJzSVFUZlBEWGM0Rk8wSDJoS09iUUJIaldldEwzMnV5R3JvMGJTeDZnaldXZXBaVEo1VDVuNVM1MHVBQlRjYjhlcUxjWEdfXzVPRmhDemgzWg?oc=5",
+   "summary": "Crypto firms join forces to protect Ethereum against quantum computing threats A News",
+   "published": 1797963161,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797963489,
+   "id": "9ebe29e68503eb5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f9a7b60681148df8": {
+   "title": "Ethereum's Vitalik Buterin Pitches Private Account Abstraction to Unlink Wallets - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVSVFuaHVuZEFWajZaRkJtdks3SnFHOUk5eGg0N2JaT0pzR3JOWVlLTGdDTmU4R0lPVVJVU0hoVE0yR1RqbEk1R2duQ1pia2E5WjBnbm54Y05JQnBFSTZ3Y25zbGZKaHFPX0gtRndiMlNxV2NUbFE?oc=5",
+   "summary": "Ethereum's Vitalik Buterin Pitches Private Account Abstraction to Unlink Wallets BigGo Finance",
+   "published": 1797962700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797963489,
+   "id": "f9a7b60681148df8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f85745df86f7130": {
+   "title": "XRP price at Dec 22, 2026 at 2pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0xxaHdoZklIRDJlTXpJaTRrWnZ3SV92MktycG9KMzRBelJWZjJzMFRtTllnYXc3dzRHblJRUVc3WDgwUUtPS2lMbVVHZ0hOZW5FaG52N2Jad0xZY0tUN0x2RmVwdThja0U0dkdSZ3Y0VVZ1MzVxeU9HOC1FTjc2cllCS3JPZDhMbUMzZW1qay1sdkdPTDVaYTZSMWFGalNnUHI0bnZ2aUtDclNqWWc?oc=5",
+   "summary": "XRP price at Dec 22, 2026 at 2pm EST Prediction Market Robinhood",
+   "published": 1797962773,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797963489,
+   "id": "0f85745df86f7130",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "28f3f0517132de59": {
+   "title": "XRP Price Forecast — XRP-USD ($0.7423) $0.83 Upside Target on 97M Whale Buying and Jan. 1 Escrow Unlock - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbURhNldjYUMtbTgyQ0hJbWxocGRCbWJBTVNTTU1pX2lCR0V1ZVpRei1XMk9ldnlPNWo4eHRiZjdwYnhQVS0xZUlaRDVuZm40eVBNQ04zdzBoR2tEQ0Nsa2ZxWGhDNzg1b1I2SGVabzVFdm9LRFRCd2J6Ul8wRWR3azVfXzRoYmlfWjU2WFJkaF9RWUd5Y1Nmd09kUGpsSy1vWHBLUUo2NXFvdXgyRFM5MS1KOV9hWUQyU0lLSQ?oc=5",
+   "summary": "XRP Price Forecast — XRP-USD ($0.7423) $0.83 Upside Target on 97M Whale Buying and Jan. 1 Escrow Unlock TradingNEWS",
+   "published": 1797962964,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797963489,
+   "id": "28f3f0517132de59",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "344d7a38f195e541": {
+   "title": "Weekend Traditional Asset Futures Volume on Crypto Exchanges Rose 86% in November - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTJROU5RclItTDVoTEIxdWJFYXZZX2RhLUpKYUl4RVVmSFhfektEaEt3QkhxVWMzQklzSTRlR081RWUyaHE2am9IWnRiekllX0VubUI0Ymg5RFFXaUk5aExpbklmRk5WQ0htTnduVjNRUmxtai1oeEx2RWYzNFVYZ09BVnhFRVJDX0lJcy11d1lWakdUd2NxLVM1Q0F3Rnl1V3ZJSnRFM0F2b2RsYUU1RjcyVElMamxzT1ZB?oc=5",
+   "summary": "Weekend Traditional Asset Futures Volume on Crypto Exchanges Rose 86% in November Koin Bülteni",
+   "published": 1797956872,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797963489,
+   "id": "344d7a38f195e541",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ce2ae10767a56ef": {
+   "title": "Galaxy Digital Ordered to Pay BitGo $100 Million in Damages: Why Did the Court Find the Termination Unjustified? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazhNalc2ZE5meDZIUUhkVERCTjhCcE1rdnNjckQ0RExLaVM4LWM4aHM2TzNSaTNQRVNjY2NyM1hnaTFUZHZmUWRjV1JJa09UTUIyWEZkZDdHak9oTW5SYXZfdVZjbWJTYjBuR3gzWVFncG1ZaGQ3Yy1naVE0R2x0M2c3NGllM0lON3RvSnV4alJ0dDdxVEVIajVPd1V0WmNxNXIwaHFaS0R3M1huSUVQRnRubkxJVmdGcVk0dWRuMEZPczVfZU9GLV85UTNpdGM2NUlCeElxaFdqUnJMUUlEdERB?oc=5",
+   "summary": "Galaxy Digital Ordered to Pay BitGo $100 Million in Damages: Why Did the Court Find the Termination Unjustified? Koin Bülteni",
+   "published": 1797926248,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797963489,
+   "id": "5ce2ae10767a56ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fe6d1d8b1877b3b": {
+   "title": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjBpSjdXZERycHJrajFhWHFiSmFTZEhneW9ibEZUdlMyTkpXTThhQUVEa05CN1FZUDI2VHd1MHpLckN0MEJGQ0ZXcWthd1Q4R0dERW1TRnFVaXVsWTFRUmM1aDdaZTk5Nl9DVjNFQ0FDTEZPTFlFRnFFRGd2UjAtT2dKRVJ3RWdDWEpuSFF6RDdZTGF5RWhHdWpmRE1UWGM?oc=5",
+   "summary": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules Yahoo Finance",
+   "published": 1797961533,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797963489,
+   "id": "1fe6d1d8b1877b3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
