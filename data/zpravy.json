@@ -692,23 +692,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "90e9c40ec538d89f": {
-   "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe? - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2dwMHRzSW5NOE9HbzZOU1lSTjFDdnh4WmV5b3lpWUtSOUpmeGxiakpJbnBHb1FJLWY4aU1iT3doUFRWS0NQcW5JT21iaFJlNS05aU1NSXRsX2JaeUJRSkFtT2Q1TzR3LTFNSU9zZEc5QnlmWFFua2NZbHZZaDV5NjkwbDJoVVNlOFNBSXFqR05ZVGNIYUlZV0ZKMW5VVUJSVkxvLTJ5ZmduRGdZ?oc=5",
-   "summary": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe? TIKR.com",
-   "published": 1797776775,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797781873,
-   "id": "90e9c40ec538d89f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "56b6b37129dc2be6": {
    "title": "Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation - The Korea Daily",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SOWlwRUg2UWdubXZBejdOMTg4MUF5WWJ5ZGZQQWVnUUtVOGgtQmlZeUdCdlg5d0hWdU9HdHVOcV9mdHItdDJaa2gwUVlyazNFcHphVXN2MldsLXJBbnRlY3VFRQ?oc=5",
@@ -16388,28 +16371,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 10
-  },
-  "ee43ee14239c9406": {
-   "title": "Bitcoin Hits 6-Week Low After Binance Hack, Triggering $1.6B In Liquidations - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdVeVk3QUJIUGZaWGFiNkgtTUQ2M1pWcXlZdmJQZzM4Vi02ekE0VWtrTXZSZDViMkVnZFBUSDRtd1Jlc3RvQWpKRElTSzl3amt6d1pldExlTmRKY0JGMjN5aktkcElRWlY2cjh3b2g0RUotUHV6aTBiZ3BaQnRlSElYYVlBa2hJRVh1WE5WVkhXNTBDTWpTMnE2ZVI5dE43Q1FUcWd0ZHNZdHNZU2FlcVZwVGNpYkpmdFFUUlE1OXdxVnJxVE5GWlpB?oc=5",
-   "summary": "Bitcoin Hits 6-Week Low After Binance Hack, Triggering $1.6B In Liquidations Stocktwits",
-   "published": 1797776643,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797838281,
-   "id": "ee43ee14239c9406",
-   "score": -0.994,
-   "words": [
-    "hack",
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "8fc46acd09c32555": {
    "title": "DogeCoin 14 Days price prediction Guide After ETF Freeze & Musk Tweet News - openPR.com",
@@ -32518,7 +32479,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "75f671e1a04f0677": {
    "title": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips - The Globe and Mail",
@@ -32535,7 +32496,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9257c4863a366564": {
    "title": "Why are NVDA shares rising today? Nvidia stock rebounds 23% in six days, adds $700 billion in market value - The Economic Times",
@@ -32912,7 +32873,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d09c26f0b695a15d": {
    "title": "Is Nvidia Stock Heading Below $100? Here's My Honest Answer. - The Motley Fool",
@@ -33173,7 +33134,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "cdcff365f384d0c7": {
    "title": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History. - The Motley Fool",
@@ -33766,7 +33727,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "30e2538b76819586": {
    "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
@@ -33919,7 +33880,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d071726564861bac": {
    "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses - GuruFocus",
@@ -34142,7 +34103,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "77142a5fc7ef0934": {
    "title": "Lutnick Says Nvidia Could Face \"Huge Amounts of Money\" in Fines if Its Customer Vetting Failed. Now Senators Want Its Chairman and Top Lawyer to Testify - 24/7 Wall St.",
@@ -34446,7 +34407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a17cb3aaefc7fd5d": {
    "title": "Six catalysts contributing to Nvidia's latest stock rally - Yahoo Finance",
@@ -38822,7 +38783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "e98eaf5ebd3ab2dc": {
    "title": "1 BNB to NB - Binance Coin to Nietzschean Binancian Live Exchange Rate - Bleap",
@@ -39681,7 +39642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "28db6cee697adece": {
    "title": "Ethereum Plans to Suspend Validator Slashing Penalties Over Quantum Attack Risks - FinanceFeeds",
@@ -40555,7 +40516,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "68b2aaa4d84263c7": {
    "title": "Aave enables USAT borrowing on V3 and V4 markets on Ethereum - Crypto Briefing",
@@ -41007,7 +40968,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "c6d132cd9b03f265": {
    "title": "1 BNB to DEXTF - Binance Coin to Domani Protocol Live Exchange Rate - Bleap",
@@ -41727,7 +41688,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "ad7f6064318208cb": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -41746,7 +41707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "1f31641e98299c96": {
    "title": "1 $DIMETHY to XRP - DIMETHY to Ripple Live Exchange Rate - Bleap",
@@ -41971,7 +41932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "e9df32e2b3b2f223": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -41990,7 +41951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "8fd0a037b26d969b": {
    "title": "Solana Price Forecast — SOL-USD ($57.17) $63 Upside Target on Alpenglow, Quantum Roadmap and ETF Outflows - TradingNEWS",
@@ -42293,7 +42254,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "4ed2bba92ea8dcc2": {
    "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities - CryptoSlate",
@@ -47502,7 +47463,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a001588e2bc67d60": {
    "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum? - Cryptonews.net",
@@ -56229,7 +56190,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "063bfadab8232af3": {
    "title": "100 BTT to XRP - BitTorrent to Ripple Live Exchange Rate - Bleap",
@@ -56749,7 +56710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "358559cb9c3e2ab0": {
    "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet - Nasdaq",
@@ -57433,7 +57394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "52ce7de161cb118b": {
    "title": "Bitcoin Heads for 46.5% Fourth-Quarter Drop, Worst Since 2022 Crypto Winter - bloomingbit",
@@ -59579,7 +59540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9063d8643f9ffc6f": {
    "title": "1 POCHI to XRP - Pochi to Ripple Live Exchange Rate - Bleap",
@@ -59598,7 +59559,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "908f3f69f04faa25": {
    "title": "1 FOMO to XRP - Full of milk organ to Ripple Live Exchange Rate - Bleap",
@@ -60716,7 +60677,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fbaa0d17c0eddc09": {
    "title": "Japanese Yen struggles for traction amid hawkish Fed outlook - FXStreet",
@@ -61965,7 +61926,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "511069aa2541b77c": {
    "title": "1 BNB to BETKOIN - Binance Coin to BETKOIN KETS Live Exchange Rate - Bleap",
@@ -63090,6 +63051,101 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "0713e76ad474d0c7": {
+   "title": "1.56 Million Bitcoin Leave Public-Key-Exposed Wallets in a Month, Most on Record - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yZVZpX09GNkN5MVVkY2JrWlF5VVpxSHk4SGVRcUFhOWFDMlFQSlBwWXdFby1pRXo1LWpYal9zS0kteEtEMzJZbTVOTVh5Zk5wX1ZxYw?oc=5",
+   "summary": "1.56 Million Bitcoin Leave Public-Key-Exposed Wallets in a Month, Most on Record bloomingbit",
+   "published": 1797949078,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797949637,
+   "id": "0713e76ad474d0c7",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "acd8c6cd3b8af361": {
+   "title": "1 AI to XRP - alien inu to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MNzhncVFqU3psR3U2RldQQ2U0NDhGVTN5U0FCdzJwdGxKUGZwVGdVSC1ETGdvbEFIX0VvMjVud1k1QVAxVDRSQk0xN3F5aHlKTUdwdGNKbW9oTzVJdVRLRWZUbWgyZEVCSlM4RkF3?oc=5",
+   "summary": "1 AI to XRP - alien inu to Ripple Live Exchange Rate Bleap",
+   "published": 1797930685,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797949637,
+   "id": "acd8c6cd3b8af361",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "2c22b327eafe0a57": {
+   "title": "Cardano eUTXO Smart Contract Validation Explained - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tM20zdlJ2NTZfR1ItSVFkX3hUdGdsSVFTWk5YRnB6Q2FaUVhUcHAxR0V5dkdxZmJLRDBsNGluWl9pdWRPRTNZaFBxNHVnUGdhbS05RjlKeEhDNU5nM01hTWVJMmRPbG81ZUhOZy1oX1JSdXJ4SHFwRG1rSzU?oc=5",
+   "summary": "Cardano eUTXO Smart Contract Validation Explained Phemex",
+   "published": 1797949336,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797949637,
+   "id": "2c22b327eafe0a57",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f37b979575795a0": {
+   "title": "Vietnam Securities Regulator Holds Tokenization Training With CertiK and Tether - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52NTN1TGpUNHNHckQ4WDZmalhadHk3bVpNWEZEbVNDNDQzeGFsMWVPLUl6WGppbkY3TXFPQjZ6UXhjNzhWQlZ5d0FvWTVKaVl2YTJQLWpuSmhlTms?oc=5",
+   "summary": "Vietnam Securities Regulator Holds Tokenization Training With CertiK and Tether www.tokenpost.com",
+   "published": 1797948272,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797949637,
+   "id": "5f37b979575795a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72772ec740a53b17": {
+   "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXBCcmw0MU5lZWFRdl92VmFXUkE2eG5Gd2w5bUNaZUV6WkpreHRJeW9UYjlNUnc5N2Z1UmNkQl9laWRReTVaNXUtR2NsbHgtemFzQVh0YkJKMzVBcTd4eUg0cmc3cnVTSjU1TTVXbWZDd0pReEhFRHpwcHJNcldZZE91TWlEbjVDQlJyVkNVcVVoMVhjRDYzcTE0NlNOQ25aZkVuRlQ4RkQ?oc=5",
+   "summary": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? The Motley Fool",
+   "published": 1797949021,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797949637,
+   "id": "72772ec740a53b17",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
