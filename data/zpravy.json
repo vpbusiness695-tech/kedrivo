@@ -1,24 +1,5 @@
 {
  "articles": {
-  "e36c202bd0da119f": {
-   "title": "Proposed Hashstone Bitcoin soft fork would add an optional quantum-safe backup - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZNkdnNVBkbWtUUU9pUENKanBaVVAyVk84R3F4S3FRYl95T1hGalZ2VW0wR1JYR0d4NHIzRDZERG5UdFBLNVNLd2ZYUGNyTEdheDFldkFWZHljNkpNNDBCdEt4d3cweXRzOXhRYV91Tk1aNkJBdE0wRlpB?oc=5",
-   "summary": "Proposed Hashstone Bitcoin soft fork would add an optional quantum-safe backup Crypto Briefing",
-   "published": 1797732672,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797733259,
-   "id": "e36c202bd0da119f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0992fe9c0c05262b": {
    "title": "Chainlink oracles have enabled $37.36 trillion ... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlFiQjZnX2h4NEhITkd4YnlGb0w1VEN6ZTFHeVRkd1R4TXg3N1VnUWdLNUZhRWpyYXZKMHZ5ekFWMjRMb0tob0Y2VHJHdnRRa1F1eURJdUtBRXBENzZqcENiWGRvTHV3d1ZFNHp1bEdheXJfdFRJdTNybHdtU0tlbVl3ZU9ybjAxa01KRk9FaXJQVkhnWDhuRW45ZlpJb2JN?oc=5",
@@ -32,25 +13,6 @@
    "words": [],
    "coins": [
     "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "183ca4ab2f83806c": {
-   "title": "HOW-TO: Review automatic Bitcoin LONG and SHORT signals for MEXC:BTCUSDT.P by SmartSystems1981 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVU9XUFFrZ3I1TXVwRTljOFhNRXJReS1TMHZnTk8tbU1pTlYtVlR4YXVpMHNjeHVGZFRaaEU1NmJNQUpYLVlleThEZUZzTWVTQTJyVXRKUmpLWWxTc016YjZHR0RxUDVIZGRIR0dwVkJNY3dfOHNydmlVWU5pc0d0ODZVT2x0TFduVnRDaW1ZNmt6ZXd0ZG84MmIwNEVVUVUwdnpuT0s4eVdVVWtj?oc=5",
-   "summary": "HOW-TO: Review automatic Bitcoin LONG and SHORT signals for MEXC:BTCUSDT.P by SmartSystems1981 TradingView",
-   "published": 1797732811,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797733874,
-   "id": "183ca4ab2f83806c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -14474,27 +14436,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d27b267f0fd8f23b": {
-   "title": "Altcoins Lead a Short-Squeeze Rebound as Bitcoin Consolidates Near $47,000 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcWhST2JZMUtGdXZtNTZGd3h1NVVBcDJLa1MzemItYjV4Z1RmS1dQNVFBSDMtcmppNHpmalpWWUFXTHdZRENBRThxRUpRSVA1MnRKc3JtaEZKUFdZaEYtbFBaS1dqRkhieUppNWljVjhJT0JNUm9KOHNPZ2U1NFJKdXp4dGNMLVBLUzY1NGhDU3FrVGloR055UUpaLWFqWGM3VnBBRVg4ZXRwWDd1U3ZuWWFMRXNLQlR2em02cElYVFFRMzRiUl9NX25fY1NFeDM0MlE?oc=5",
-   "summary": "Altcoins Lead a Short-Squeeze Rebound as Bitcoin Consolidates Near $47,000 TradingView",
-   "published": 1797732720,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797799264,
-   "id": "d27b267f0fd8f23b",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b24112f4b6babbf9": {
    "title": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSk5iZlpKai1idE9zMXVNS3BFdXNsdGhNRmZwSzBEUFhlX3RKWWJiNzAtYWxvdGJzbzhnTzI4YUt6ZF9saUZIeFkxNUx0aVMwYXFsZF9FMmtENmNWTGNSazdEVl9hOVlIb1czT1c0SzJPNzhxYXh2cTcwQTR6TzBtVFVRb2EzQ3o1Szdfbi0xZ18wTHVIcTF5R05jbE1acVBuS29tT25Zd09mSVptMmlqNDZpTHduMmZzUjkxN0loUTNpTndrR240Q1NNcWQxX09IdmpJRXlXZ3BIV3RyaUtF?oc=5",
@@ -25477,7 +25418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "cf607bea3a575d39": {
    "title": "1 CSM to XRP - CashmereLabs to Ripple Live Exchange Rate - Bleap",
@@ -25496,7 +25437,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a1b5ed3fc5996f5b": {
    "title": "1 TESLA SI to BNB - Tesla Super Intelligence to Binance Coin Live Exchange Rate - Bleap",
@@ -26184,7 +26125,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "81c974bbc4cf910c": {
    "title": "1 XRP to GLYPH - Ripple to Glyph Live Exchange Rate - Bleap",
@@ -31144,7 +31085,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "833ed8c28b4a90f1": {
    "title": "1 BOB to XRP - Bob to Ripple Live Exchange Rate - Bleap",
@@ -31691,7 +31632,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "41f049692b690e63": {
    "title": "Gold, silver prices in India open flat as dollar strength limits gains - The Financial Express",
@@ -34219,7 +34160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "f1eff7ce335e20d4": {
    "title": "1 BNB to 2HEARTS - Binance Coin to Two Hearts Live Exchange Rate - Bleap",
@@ -34257,7 +34198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0c58194d8308d38b": {
    "title": "1 AI to BNB - alien inu to Binance Coin Live Exchange Rate - Bleap",
@@ -34295,7 +34236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c226f3194a47eed2": {
    "title": "1 BETKOIN to BNB - BETKOIN KETS to Binance Coin Live Exchange Rate - Bleap",
@@ -34333,7 +34274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e2d14524988e47cc": {
    "title": "1 FCR to BNB - FCR to Binance Coin Live Exchange Rate - Bleap",
@@ -35062,7 +35003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "dd2ac4c14fb54757": {
    "title": "1 XRP to CALLOOOR - Ripple to The Callooor Live Exchange Rate - Bleap",
@@ -36188,7 +36129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "7dbdd9126c62c16a": {
    "title": "1 ARENA to XRP - Arena to Ripple Live Exchange Rate - Bleap",
@@ -36207,7 +36148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "19d13a8e0654b383": {
    "title": "1 ELON to XRP - Nietzschean Elon to Ripple Live Exchange Rate - Bleap",
@@ -36796,7 +36737,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "08342d1a692b9b73": {
    "title": "1 KID OWNER to ETH - Little Shareholder to Ethereum Live Exchange Rate - Bleap",
@@ -37958,7 +37899,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f712c8bec1190bbd": {
    "title": "Tesla Super Intelligence (TESLA SI) - $0.00003546 - Bleap",
@@ -38015,7 +37956,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "7f5c9a4c0d0bf11e": {
    "title": "0.5 USFF to BNB - USFF to Binance Coin Live Exchange Rate - Bleap",
@@ -41293,7 +41234,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "37c58741b48c47fb": {
    "title": "XRP Drops 2.5%: What Is Going On? - Benzinga",
@@ -44377,7 +44318,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "2d14601592a8a322": {
    "title": "Cardano Returns to December Range After Weekend Rebound Fades - www.tokenpost.com",
@@ -48318,7 +48259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5e8e1794b096447d": {
    "title": "1 SATINU to BNB - Satoshi Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -49091,7 +49032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "13a9fb881beb7344": {
    "title": "1 CROISSANT to XRP - Croissant 2028 to Ripple Live Exchange Rate - Bleap",
@@ -51943,7 +51884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "d4fa3c29fef999ac": {
    "title": "Dogecoin price on Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -54115,7 +54056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "8b0f10d707f49f22": {
    "title": "1 YIPPEE to BNB - Autism Mascot to Binance Coin Live Exchange Rate - Bleap",
@@ -54134,7 +54075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "910324561997f824": {
    "title": "1 BNB to CR7 - Binance Coin to The final SIUUU Live Exchange Rate - Bleap",
@@ -54153,7 +54094,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "29824b605403750d": {
    "title": "1 AGENTWO to BNB - AgenTWO to Binance Coin Live Exchange Rate - Bleap",
@@ -54520,7 +54461,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d1ada65340225905": {
    "title": "Cardano price Today at 8:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -55086,7 +55027,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "b6b26fa770af46fd": {
    "title": "Ethereum Feb 27 (ETHG27.CME) futures chain - Yahoo Finance UK",
@@ -55306,7 +55247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "35b36b855b84071d": {
    "title": "1 HIGHER to XRP - HIGHER to Ripple Live Exchange Rate - Bleap",
@@ -55327,7 +55268,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "8f5607cb58077fde": {
    "title": "1 AKAME to XRP - Akame to Ripple Live Exchange Rate - Bleap",
@@ -55384,7 +55325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "284e53b2f58f43eb": {
    "title": "Convert 0.1 BNB (Binance Coin) to IDR (Indonesian Rupiah) - Bybit",
@@ -58009,7 +57950,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "685e50d38d2758be": {
    "title": "Dogecoin price on Dec 21, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -59138,7 +59079,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "859e202fa18898b6": {
    "title": "Two crypto bridge attacks cost nearly $10 million in two days - CryptoSlate",
@@ -59780,7 +59721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "5f40233c6ce02dde": {
    "title": "1 REINAI to BNB - Rein In AI to Binance Coin Live Exchange Rate - Bleap",
@@ -59939,6 +59880,97 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6e2d48ad9de1361": {
+   "title": "XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVR5R0NtMVBxbG5fQWdKd2tIUWxXRzFYcmpXSzhwdUM0YllET3lhV0ZUMEE3c1hlVnh5bm1sdndsM1BtbUQ2OHFrdy1zcFRRbnVmRUF0VnJWMGh4OE5BRU8xT0Zpc3ZKanpTR240Zk9zSy1WS1ZxMGdUdU5DVFlUX0ZkTXBtVW5DQi0tZmhZcVJ2RXM2T2pLV0c4dldhMDhvNjFERlFYRXJtTnBzM1JR?oc=5",
+   "summary": "XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? CryptoRank",
+   "published": 1797900407,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797905995,
+   "id": "b6e2d48ad9de1361",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "77bf6ec4bd26b0dd": {
+   "title": "1 ETHCH to BNB - ETHCH to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MeVBsdmJxR0FvbksxdC1uTGFsaVVqbzYxMU1KWHRUcXRTellBX2ljU3hFOEdDbHBmNFJDbDdDSk8yVnVRQWNMQW96cWpneWF1azNHX1FVTWFvSFpQ?oc=5",
+   "summary": "1 ETHCH to BNB - ETHCH to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797844170,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797905995,
+   "id": "77bf6ec4bd26b0dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "92b4ca77ecd26d65": {
+   "title": "Cardano’s treasury is valued at about $181 mill... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWFVzOGdjck9KS19sYWx2R2U5N2pqdzFMUUFXaG9FRVBJb0xaS0V5S29scEkwaHRPaVNLcDR3LXZGaUVNeHRpZnhFNkxNNVpESHlFdDBOdGw4NXd0aDlPSFdDUzFQbENNSGhxZWJVdjNFN1ZaMEF1Y1ZZaHVUMG8?oc=5",
+   "summary": "Cardano’s treasury is valued at about $181 mill... Pluang",
+   "published": 1797890996,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797905995,
+   "id": "92b4ca77ecd26d65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3474f5dcd5a2bb47": {
+   "title": "Montreal vs Columbus: 1st Period Spread - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTM1R4aVBON19ZOEFVX2NpeTdJdWpzQzNtR1ZtNW5pcjA0cUhWWHdIVVFETzBaVkFrRW83X3FpSV8wNUpWTWFQRlFlcEluS0tWQ3RLTnI5Tm5WLWdvTURybFVOaWJOUVZGODVKVTlPODlBWC1SQmpjem9R?oc=5",
+   "summary": "Montreal vs Columbus: 1st Period Spread Coinbase",
+   "published": 1797897006,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797905995,
+   "id": "3474f5dcd5a2bb47",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6eccf147282cf00": {
+   "title": "Detroit vs Oklahoma City: 1st Quarter Winner - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwZEluU1lpRjJjN0tIaGtZYXI1YmRueWx0RFB0OGRabTEyaEJoZmNQcFFYei1Vb01rZnhELXJEdmpBd1VXaHdUTUZPSlNBYUxzdWxpelp3Zlh5clBENFVLbGxGSjJkRWRKU3QzWERlbXBMZw?oc=5",
+   "summary": "Detroit vs Oklahoma City: 1st Quarter Winner Coinbase",
+   "published": 1797894666,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797905995,
+   "id": "f6eccf147282cf00",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
