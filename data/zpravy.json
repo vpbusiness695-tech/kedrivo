@@ -1,24 +1,5 @@
 {
  "articles": {
-  "a393f0182fb830c1": {
-   "title": "Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUtCMkxBQjJvOUE4UktGYWF0cnpIN3Rqc01YVm44TVBXSEEzdlVUVE5FZzhqaE9wbF9xZ2hVbXNQNFdCYmdkS3BJZ0R6T3U0R2ZwYkxDOU0tLUpONWtyZkNlRnhrSUFjVXRNeHRpZEYyVnBTRnhyNDhiX1p5ZnZQQkI0REFKUnFqNk5aRGJjODUwZXhkN0dRSmk0Wl9QcTN4QThJcVRycnI3Zw?oc=5",
-   "summary": "Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning Bitcoin News",
-   "published": 1797781156,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797781275,
-   "id": "a393f0182fb830c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "69b3487061611e96": {
    "title": "Jake Paul Says He Sold Bitcoin at $82,000, Citing Hacking Fears - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0I1enJvOXIwc3ZhNjRDU2J4aldJcTVtejl6OWVXbnAtZXpmQXBmcklFdFIxYmdSRFRhazdpVXJQUWhsMXZHX1ZFaTIza1RaUXdPZEU2Y2ZyTGdGSTVCNFVLUlB5Q0lId0xJR1hjeUp5Z0dVdFNaOTJmV2tZZWE2QTZrNzJEWTFCd2Vka0VBOVI5NGl1N0hJazdqQmNJR3p4eDhlczE5WXQ?oc=5",
@@ -37,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "00a624639e98b72c": {
-   "title": "Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHV0SUp0Y3c0Z1JpV1I5X2VPNHE5bUphUDJUS2JEc01kb1R1SjRMbmlrWkJnNzRYZzdoa1hDcXdfcC1Pek9VaFpOMUlzVXY1UTBRSktqT3NoN01vVFZHRE9PX0RUbFhaZ0hGcnNqb2o3NXV1TlZnY0VHNXF4RFF1dG5uU2hFX3BFcHdhdDg3QnhuRXp0NG5jczljcjJYcTNxdTJNV3FNVmdDRHJfSG00N3VFQV9pM3JGOWd6YzBOaHBhd1JwTzVMTU9n?oc=5",
-   "summary": "Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? 24/7 Wall St.",
-   "published": 1797781260,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797781873,
-   "id": "00a624639e98b72c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "56b6b37129dc2be6": {
    "title": "Global Monetary Tightening — Central Banks Accelerate Rate Hikes Amid Persistent Inflation - The Korea Daily",
@@ -1039,25 +1003,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8898de71270449f9": {
-   "title": "1 SOL to WXTM - Solana to WrappedXTM Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NTnFYRktVLTRpdEJqdFA4ek1CT3JlR0xNaWVRZkd6S2YxTFVrLVRscXYwcW1pcl9sbEF0ZUhyRjNkcVYtUy1GUXI4TXRaZzYzVzF0aUstWFliZFE?oc=5",
-   "summary": "1 SOL to WXTM - Solana to WrappedXTM Live Exchange Rate Bleap",
-   "published": 1797780725,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797790271,
-   "id": "8898de71270449f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "2e8819316eb94d8b": {
    "title": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House - PrimeXBT",
@@ -4084,25 +4029,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "a9a35e00d5527841": {
-   "title": "50 SKY to SOL - Sky to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpemMtaUZYTFhJR0JSbXc4b0s0Tl9XSGZTWTZobE5xaThQVGtiek4wX1pCckhLSTdxRWtwNjFqZk5JTG9XSllXU2t4aWotRnFUWkN3MTNnajZBeGRua3R5TmxCZXJlcWs?oc=5",
-   "summary": "50 SKY to SOL - Sky to Solana Live Exchange Rate Bleap",
-   "published": 1797780861,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797805880,
-   "id": "a9a35e00d5527841",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "240915035f98c49d": {
    "title": "Fake DOGE Floods Market - TradingView",
@@ -32528,7 +32454,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "c46d8233e135660c": {
    "title": "Futures up as Nvidia and Alphabet fuel rally, OpenAI stops training of experimental model - Yahoo Finance",
@@ -46654,7 +46580,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a2d5564cfdc84f9d": {
    "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
@@ -52724,7 +52650,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b2e36cc4e911c19d": {
    "title": "Nvidia’s Jensen Huang Backs Open Model Cybersecurity As OpenAI Builds Its Own AI Stack — ‘Should Be Defended By Swarms Of Free Models’ - TradingView",
@@ -59633,7 +59559,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "aff906423274518d": {
    "title": "Key facts: Litecoin's cLTC launches on Canton; Burkett proposes MWEB exit-only plan - TradingView",
@@ -62394,7 +62320,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9b31c7522dc51cdf": {
    "title": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - San Antonio Express-News",
@@ -62413,7 +62339,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "84a74a95aab04ef2": {
    "title": "Metis Reopens Ethereum Bridge With Reserve Gap Unfilled",
@@ -62608,7 +62534,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2aa6e9cfd9ecfba1": {
    "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Yahoo Finance",
@@ -62862,7 +62788,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a9bfbd2206ec2366": {
    "title": "Ecuador lawmakers back private stablecoins as critics warn of gaps in reserve rules - Cryptopolitan",
@@ -62955,7 +62881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0b4fecf9b87b37bd": {
    "title": "Texas Senator Seeks Fast Repeal of Data Center Tax Break",
@@ -63599,6 +63525,268 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1b6fd0256e3a730d": {
+   "title": "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzVRNnJualZ2c0N5NG9MNm1xRmxtLWNWWFhFVEVZcW9TOGdveHpUWjhweUMwYXkxaHpoM3FXejlmU2dMTHdnLUtjZnNkUlpfUG1yRzlxQkhnVTU3cDNQc2Y2R28xZm5yTXRVSm5GTFF3TWR2SWFGcUV1d3FvZjJ6UngxU013TWwwWWlqSldDZ0VydVQzRml6VW93TVZObE5oNHltWjZXZnd3T2FIbDhRUg?oc=5",
+   "summary": "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak Bloomberg.com",
+   "published": 1797953060,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797954069,
+   "id": "1b6fd0256e3a730d",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95a8e711ed3e4743": {
+   "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EakxkNXB5SXFFNTdKM1hfMTVkX251UFJwWnZ5Z0lNb2plLV91Q1JBQjFReU4tczRwc3BUTXBqeXRaVUgyWjI1VzFIUEhmMWdNZ1RFdjNsMUZHTEtXak8zOGVSUnJnNDY2VlcyX1k1Q3RONmxXazB4RA?oc=5",
+   "summary": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger Bitcoin Magazine",
+   "published": 1797952500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797954069,
+   "id": "95a8e711ed3e4743",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "723d3106e5867cf4": {
+   "title": "1 BUNK to SOL - Bunkercoin to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91ZnExcEdlVEFVOENSZGtQbHBlWXJBcU1zNkkySm5PWmhVVC02QjNjUkJQVXJKbm1EVXp4SWZVcUF2bVQzMFBscmJBNFF2MlRnY1EyNElaSk1Ga2M?oc=5",
+   "summary": "1 BUNK to SOL - Bunkercoin to Solana Live Exchange Rate Bleap",
+   "published": 1797950415,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797954069,
+   "id": "723d3106e5867cf4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "28933ca0d125f730": {
+   "title": "1 LIF3 to SOL - LIF3 to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10SE1qMXdJTEZrY2E0OTBfcGNYNzlpX2xwTUsxNjUtZ0ZCMzRoTUMzZ0sxbHlKM1I4NmtUZlRSeHJ3QVJCODFkMnBLOGpFUW9JRmZsczVobEZSTVByVDh6WlpzRjZwSmxlZkxEWHRfbXVrS0E?oc=5",
+   "summary": "1 LIF3 to SOL - LIF3 to Solana Live Exchange Rate Bleap",
+   "published": 1797950417,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797954069,
+   "id": "28933ca0d125f730",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "31cef4e274c93691": {
+   "title": "Convert 10 KWD (Kuwaiti Dinar) to ADA (Cardano) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBydmNld25KdVhWam5ReDdBc3FISElaRHR5UXVpNGt4QmlQM1ZaekJvX1dGMnEwQm9kX0pZN2wyR2hqNVhjbHRsZFVpQ2ptNVRZcjZNNWl4Sk1LaWs?oc=5",
+   "summary": "Convert 10 KWD (Kuwaiti Dinar) to ADA (Cardano) Bybit",
+   "published": 1797897600,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797954069,
+   "id": "31cef4e274c93691",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "504eeb2d23747ced": {
+   "title": "Chainlink Trades Above $8 Twice but Closes Below the Level - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kMmVVYzdfaFpwN3Z3YkJ1dzlNSHAzeG5zSFp4NXFDUzFZSWlCZlN1Y0s3Smt2SkRlRE1yTHJ3RUpsaTNYUmFEbUM3UUQ3bWRtX1VDX21USGFxUQ?oc=5",
+   "summary": "Chainlink Trades Above $8 Twice but Closes Below the Level TOKENPOST",
+   "published": 1797884463,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797954069,
+   "id": "504eeb2d23747ced",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f93f4bade4b8c67d": {
+   "title": "Is Chainlink a Good Investment? 6 Factors Beyond the Price - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdF8ySFctT0RWZHpIRmcwZDZ2cS15ZmZid2Z6d1Mtc21qMUtja2FQUVZFemR0bGNTX0xNODB4dVcxcnRoWExreFVyM1hSMHMzaDNCeFl4LUlKRl9EVUJzbER2MmJpZllOMGhYVnZha2lvcHROZS1YLTFRRzJ4ZzFVNVNDaWNMM3JF?oc=5",
+   "summary": "Is Chainlink a Good Investment? 6 Factors Beyond the Price CoinGabbar",
+   "published": 1797941760,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797954069,
+   "id": "f93f4bade4b8c67d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c79a32d49ec4451e": {
+   "title": "REGULATION | Hong Kong Orders Crypto Brokers to Strengthen Security or Suspend Withdrawals After Hacks - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmxTN0hxZWhjTGtrWDRIcndTQ0xhRkoyc1picTB3QXc3djVBZXYwQ1poUVZyRk9URHh0V2ZDTklJNjZPUUdGcy1nTWh6WWNVWnF6NXk4TjdwVTIzeW82TEN6cHRvcnVPT2ZrcWk3RFYtOGJUYU1pX1AwUTVncnMxcnV2UGNNOVVOZWtoag?oc=5",
+   "summary": "REGULATION | Hong Kong Orders Crypto Brokers to Strengthen Security or Suspend Withdrawals After Hacks BitKE",
+   "published": 1797937246,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797954069,
+   "id": "c79a32d49ec4451e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46a544940b488e9a": {
+   "title": "Crypto news: Canton jumps 12%. What is driving the CC price? - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45TUxUVzlLUHVoSlhEY0k4cW9Jb2lZUmlWN19ZY0RKUGdzYnR0X1AyYXBZN29RT2ozSVhTdWhxZTFRTmNJT0lodEVGWk9iclB3MHVCMDZqYm93MTkxN3gwR0NibHpiRnZUZkRkNTJn?oc=5",
+   "summary": "Crypto news: Canton jumps 12%. What is driving the CC price? CryptoTicker.io",
+   "published": 1797932185,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797954069,
+   "id": "46a544940b488e9a",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ff7c9042c9db9fa": {
+   "title": "Why Nvidia Stock Dropped on Tuesday - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUZBa0ZYanBYMjRMYW9QVWNuVVhlZHg2dWtyMEJYQlVuemR2NmhHbUpaN3pMc3NCcklodGJjUG5OYm5zbko2SUt1YkcxM0ZfWmx2ZEM2bHF4X1d5OXdkWDRxOEMwdXBiTzVyOFZ0ZUY5SElSY3drQ1BzMEN4amI0VG4zcHU?oc=5",
+   "summary": "Why Nvidia Stock Dropped on Tuesday The Motley Fool",
+   "published": 1797953254,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797954069,
+   "id": "3ff7c9042c9db9fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85cd3d8ec047b0c2": {
+   "title": "Nvidia Is Falling Today. Is the Stock a Buy for 2027? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUW5mOGhvcDVsRVlZT0lsaTVSVWdleW5tOF9kd05NZ1pBNlctRXpxWUlCQlFZdFBoY1BwVTYzTFZLNUZWc05hR3YzZXJVZ0l2eDhyMnR5M0tfUndkeUJPX1AwZEg1V2lGY3pmaDJFbG14TEM0VV81Vk5RanlNcmxPdWk1RHlOMXFPdlpScTFsNUZPaXNKQ01HNDNn?oc=5",
+   "summary": "Nvidia Is Falling Today. Is the Stock a Buy for 2027? The Motley Fool",
+   "published": 1797953402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797954069,
+   "id": "85cd3d8ec047b0c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3a682eba39ac126": {
+   "title": "Jensen Huang's Nvidia comeback tour comes with a trust problem and a massive business shift - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONWt6VmYydmZQX1lJaGU3VmcwRmhQSjRfQnQ5RnQ1cVhtcHdZclp3RnFNd1pvZjBXVlUtalh4Z3NNVnlPSF9IUEJmT3Y2TUx2SzhGREVhSkZ5VENNT3lWV2U0bV9vN2hyNGw5RzV6QndIZDNzRHNidjZ6LTd3RUhQXzhVeTVURXFHLTVjSXFBZWRDRGlXelAwNlotSUZ5U3laN21QeHhGVS01ZzF6YUVDWkZoNW9jbUFyYTQxLXNuSFQ0QUpnc1R1aWo2Q1JEZDNKaUJGbDFwSWU0OFZaSkNFbg?oc=5",
+   "summary": "Jensen Huang's Nvidia comeback tour comes with a trust problem and a massive business shift Yahoo Finance",
+   "published": 1797946686,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797954069,
+   "id": "d3a682eba39ac126",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d07225bfccc1356f": {
+   "title": "3 Signs Nvidia's Sell-Off Is Overdone, and 1 Sign It Isn't - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAzTmRwVWNHdGZxdGxzalA1bUVpWC1ucy15VkUzeEx2NE1ER0RoM2RLdnQxOUlrNlg5ZHBWWl9VcGk1eFBtdXlLRHNwVDg0LXlkblhqMWlOMVBpbVc3Y0VUS0hKZWx2Qm1PUFpydTE3QmgyLWRxMmNtX2lFQzVzRXc3Z2FhVG9jVkxGYmV3TkFGd0k?oc=5",
+   "summary": "3 Signs Nvidia's Sell-Off Is Overdone, and 1 Sign It Isn't Yahoo Finance",
+   "published": 1797930902,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797954069,
+   "id": "d07225bfccc1356f",
+   "score": -0.809,
+   "words": [
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "01b597b11dd7cfe0": {
+   "title": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak - Durango Herald",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc1FzV1FLUExmdkExUHFva0VHWUdVU2RkajR5MTZIQXZwVm9Eeld6YWtKWU1BdG54SFhycU41MTRFQzhjSzZIUWZDOFpicXI2bFB0a0xkS0ExRlBPZHkzTHlCUV9wM21wN3I1X2tQSHFqT3NFSnUtSU5Tdy1sQzZZNHhIZWRBRUYtX1dqWG03bGpLbVZhVGdZZnBUa3lOWHRZZUZHcTlVSGh1RGlXTVVURHdYSE1pVmRVUlVwbkpGWXctYWJCS2JfZ21kcnFSTmx3T1FUXw?oc=5",
+   "summary": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak Durango Herald",
+   "published": 1797950043,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797954069,
+   "id": "01b597b11dd7cfe0",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
