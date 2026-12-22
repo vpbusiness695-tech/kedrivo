@@ -1,15 +1,10 @@
 {
- "last_run": 1797955877,
- "last_ok": 1797955877,
+ "last_run": 1797956487,
+ "last_ok": 1797956487,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1797774666,
-   "ok",
-   ""
-  ],
   [
    1797775290,
    "ok",
@@ -1504,15 +1499,22 @@
    1797955877,
    "ok",
    ""
+  ],
+  [
+   1797956487,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
  "warnings": [
+  "ADA historie: CoinGecko /coins/cardano/market_chart: 429 Too Many Requests – použita uložená data",
   "AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data",
+  "LINK historie: CoinGecko /coins/chainlink/market_chart: 429 Too Many Requests – použita uložená data",
   "LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1797955877,
-  "AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data; LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
+  1797956487,
+  "ADA historie: CoinGecko /coins/cardano/market_chart: 429 Too Many Requests – použita uložená data; AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data; LINK historie: CoinGecko /coins/chainlink/market_chart: 429 Too Many Requests – použita uložená data; LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
