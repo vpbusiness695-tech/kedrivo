@@ -1,26 +1,5 @@
 {
  "articles": {
-  "212c1f8bebed42ea": {
-   "title": "Spot Bitcoin ETFs see $902.3M weekly outflow, led by BlackRock’s IBIT - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5STk5yYXZPUkktUU5aYWY3TEFualM3UXowN3k3Q2l2WEFxRFg5eGxFMlczYXVpcU1saVFKcGM1VS0yQnFKMDJkQVBGT1JobDNuV1BjZ3FTOUtyQV80THhBWEVWbk1wVGFFQXJybGFkalVESnlTNEdTSENHUGc?oc=5",
-   "summary": "Spot Bitcoin ETFs see $902.3M weekly outflow, led by BlackRock’s IBIT Crypto Briefing",
-   "published": 1797741723,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797742261,
-   "id": "212c1f8bebed42ea",
-   "score": -0.635,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7975a17de63e5329": {
    "title": "XRP price at Dec 20, 2026 at 1am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOandYbm4tMklYeE5PRVVsU0dLM19oSkpyekVlT1c4RmFhWkRZN2VPak1lZEF0aGdtclpYRDJPSDJGcy1HV3l1TXRRbTJyV2NDZ1ZzSmNwRVhEOTVhLVNaQk1ZUXAtRndhUmN1dHNrNXFabEJlUzc1QjQ2MFVpcVAtQlliWkFlT3d6Q1p2UlBjS20ycnVvRzRTU1F0LTY0SzJKZ19uRi04NFBDZmlzdVE?oc=5",
@@ -394,26 +373,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "db500dc87b466b83": {
-   "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1UzNVdGVXRaQVdNbmNqNUlTYWduM2hUend4bG8xbHBZMWVIZ0FscEtub19QNHc1TUp0Yk02WkRBbVVWb0dld0VPSXVGdHFmVVlXRDhzOGJoMm1LN1NJXzBJbjlGVTh1UzFaaGk1VWdIOGlNUWpvZG1QQzZfQ0w3OC1lbjNITVJ2Mi05aFBzYW8tc202RTNiLXZoa3c1amdyVm5Pa1YtNA?oc=5",
-   "summary": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out www.stonex.com",
-   "published": 1797741921,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797747067,
-   "id": "db500dc87b466b83",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -24353,7 +24312,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0e20abeb78ea60e7": {
    "title": "China holds loan prime rates at 3% and 3.5% for a 19th straight month - MLQ.ai",
@@ -26879,7 +26838,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7b5e6c5e035cc9cc": {
    "title": "XAUUSD: Gold Hovers Below $3,700 as Christmas-Week Inflation Test Looms - TradingView",
@@ -27190,7 +27149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9dcf73272b2202fa": {
    "title": "Inflation cools, but Fed’s rate hikes on track - cfo.economictimes.indiatimes.com",
@@ -29063,7 +29022,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "940c93a274129739": {
    "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
@@ -59770,7 +59729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d34de6c16b814614": {
    "title": "Binance Plans Five COIN-M Quarterly Futures After Dec. 25 Settlement - www.tokenpost.com",
@@ -59881,6 +59840,67 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d1f5042e6de0bae9": {
+   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+   "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+   "published": 1797914700,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1797915065,
+   "id": "d1f5042e6de0bae9",
+   "score": 0.05,
+   "words": [
+    "upgrade",
+    "warns"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f706e551163e6ba": {
+   "title": "Notional to Shut Down, With App Access Ending March 1",
+   "link": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
+   "summary": "NOTE stakers will still be able to redeem directly through Etherscan after the app closes. Users with leftover V1 balances can already claim them that way.",
+   "published": 1797914624,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797915065,
+   "id": "6f706e551163e6ba",
+   "score": -0.149,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea187d3b0d64c90c": {
+   "title": "1 BNB to AKAME - Binance Coin to Akame Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0T2h2Z0dBYWw4aFZQSFpiUU9kT1FVZmRSUFJDVnZadHJGLWlJUnJLZ1pVSXVlX2FweWpkQk1KX2tSbkZPN0hkZkpBNjVsdDc2VFVIWG55RjV4d2NKaTVheGh6ZEQ?oc=5",
+   "summary": "1 BNB to AKAME - Binance Coin to Akame Live Exchange Rate Bleap",
+   "published": 1797911044,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797915065,
+   "id": "ea187d3b0d64c90c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 3
   }
