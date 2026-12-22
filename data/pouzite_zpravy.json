@@ -231,6 +231,22 @@
    "direction": "short",
    "ts": 1797834686,
    "trade_id": 104
+  },
+  {
+   "key": "crypto news today metis bridge faces shortfall dogecoin exploit generates unauthorized sales btc realized losses hit 15 year high",
+   "title": "Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized Sales, BTC Realized Losses Hit 15-year High - Analytics Insight",
+   "coin": "DOGE",
+   "direction": "short",
+   "ts": 1797925267,
+   "trade_id": 105
+  },
+  {
+   "key": "kucoin s bitcoin holdings fall 14 since eu ban as kcs drops 11 on monday",
+   "title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1797925267,
+   "trade_id": 106
   }
  ],
  "moje": []
