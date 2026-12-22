@@ -1,160 +1,5 @@
 {
  "articles": {
-  "b2ad63117467ea84": {
-   "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
-   "link": "https://thedefiant.io/converge/people/court-backs-allman-as-ondo-ceo-de-bode-stays-for-now",
-   "summary": "A Delaware court upheld the appointment of the late founder’s mother, but a September order leaves Ian De Bode in charge of day-to-day operations.",
-   "published": 1797790735,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797790749,
-   "id": "b2ad63117467ea84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46a30c954b922a78": {
-   "title": "When can France’s tax rules block a Bitcoin withdrawal?",
-   "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
-   "summary": "A Jan. 1 deadline applies to existing customers’ declarations, while two reminders and a 60-day period determine when a covered provider must block transactions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797790702,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797791478,
-   "id": "46a30c954b922a78",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8d1896958d160f05": {
-   "title": "When can France’s tax rules block a Bitcoin withdrawal? - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2RWa1JseTBqLVROV1FXUk1oNW9vQVBDYzZMakRSY05yTEE0ci1MZ1NfdFc3cHAtZnVPSjBDOGpqM01RWllvNkg3NmpJZlVGN0pHeDA0YmhiaEEwdUZ0THY5c21vcExFUzJmUXJfSXExWnNwQlVyNWJBZm9zN3RFVHBvd21fcGxsODgtUFN3?oc=5",
-   "summary": "When can France’s tax rules block a Bitcoin withdrawal? CryptoSlate",
-   "published": 1797790702,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797791478,
-   "id": "8d1896958d160f05",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8a6a5317e65c4103": {
-   "title": "Bitcoin climbs 8.6% from December 16 low while open interest slips - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yeW95dkxpNXd5emk3ejE4T2JDOXc3MFRTZktpdkZrZHF3MW5mcktQbnQzQUMwV0UxdF8tUnlmeXNfSGJKeWZCYThMZmxYX0dGaXNxaVlhRGI?oc=5",
-   "summary": "Bitcoin climbs 8.6% from December 16 low while open interest slips Cryptonews.net",
-   "published": 1797791115,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797791478,
-   "id": "8a6a5317e65c4103",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f6266fb44ed460a": {
-   "title": "Ledger Taproot bug reportedly risks private keys with reused Bitcoin addresses - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmIxcEVsMW50S2NPSVdVdXJtNGxhdTF1Z1JKd0VrN0pqaFJzTWhRczdvOXVUNDgzS0FTbGl3clRtWDROSlAyQmQ5ZS1aSjA1ZE5nQUFmd1NHQm9mcW82ZEcySzNMX2VOa3d0OV9WM1pndVdDYUhwSzdxLUpINUdjR2xRSWhDY2k4NHdVUkFvMjd5aW14MEUtdkJJM1ZuR1FCbEY3T2lCSFI0dw?oc=5",
-   "summary": "Ledger Taproot bug reportedly risks private keys with reused Bitcoin addresses Crypto Briefing",
-   "published": 1797791245,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797791478,
-   "id": "0f6266fb44ed460a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "308a014b1fa14387": {
-   "title": "Ethereum stablecoin market cap grows by $1 billion in 30 days, Token Terminal says - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRXY4Y1JhMmdTem1oUF91UGowQmc2QVhuNjVPQzl6Wk42a3g4Yno1M0Q4QzVQR203SUczdVVrUG8zaFRkUXM5VGp4QzhyNENwYU5nRHY1YXJvZVB5RlJ0Tkk3MWxDdUhFcmFHd0hlbl9sQnAtRjVkY1FqRGgwdm8?oc=5",
-   "summary": "Ethereum stablecoin market cap grows by $1 billion in 30 days, Token Terminal says Crypto Briefing",
-   "published": 1797791093,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797791478,
-   "id": "308a014b1fa14387",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c46adf361b0734c4": {
-   "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZVA3cFA2cFVqMWlobUNqbElpeUFGRmRWN1BLLWRNWmlkS3E3Q09LeW9pd0NtM2R6WHFMSElCaktWemcwbGlBZ1p6TkNFVXJCZ29NMmdzdHlsS21iemtQSUxyVU5GS2x6QXJmZklGVF9HMlhYNGFKS3pZZ1V4NHRRUHVHYVF0MTNOdnRiSFdJVi0xN1BJNktwZXY1ekdZcGc5ZWV6aktma285LTBfbzVsdVN5MWRJdW5hLV9YY3JPYmZpSzVHbERiX1p0ODBxZzRpcG1UWEZlZVdNMTZsQUlabkxuY01ScjdweFE?oc=5",
-   "summary": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? 24/7 Wall St.",
-   "published": 1797790980,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797791478,
-   "id": "c46adf361b0734c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "69fa87bcabd5dee1": {
-   "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
-   "summary": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points Yahoo Finance",
-   "published": 1797791160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797792078,
-   "id": "69fa87bcabd5dee1",
-   "score": 0.537,
-   "words": [
-    "beats"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0167cac7733d0cee": {
    "title": "Twenty One Capital outlines plan to evolve from Bitcoin holder into operating company - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNTFiYkxCLTEyWENHTkl6dDI4dWpHMmNEX29QM3dQTUx3T19Zb0xJNTBTa1didzhuYW1tOHMxS29rREZpeVdhTnBQYUdFNEttMzFHbS1GanFCV2tWZDdXVTU1RTdCNWs4b3hweVpBdnl4bTJIRTVOWXExVUUyQTRuZnQ5MkdaSllW?oc=5",
@@ -169,23 +14,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c4e6b05c1161a1f": {
-   "title": "France’s Crypto Tax Rule Requires Two Reminders Before Transaction Blocks - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42OUF1V2YyUFNBZzFZbnpQYU0xZXZOdXprWTRrRjB1YjFzYXBzblQxRlR6bzJ2WGw3eTVhRUNtbVZvTHdYOTZ6RWJyRWE5cTlUZDNISmZ6NlMxNms?oc=5",
-   "summary": "France’s Crypto Tax Rule Requires Two Reminders Before Transaction Blocks www.tokenpost.com",
-   "published": 1797790893,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797792078,
-   "id": "9c4e6b05c1161a1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -292,26 +120,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "fe05e366781ad485": {
-   "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1VyYk1mVV9DT2c3aHM3d1l3RDBab2MxYnBNNFNYNEJjb2hiLVFJOUlVX2lkcFNHeklFOEZPcmpQOHFYLW9uZHMza0ZCS0l4U24xRGluaWF0RmdRRmpFRWg1eEl6Vmg0UzFSRlpnUkh1X0NYbmdYbC1EZUtUQ2hlUGRjeFhvMTNiYU16b3llXzFlSWY2Q0pXYm9kRjF3U3FMckI5d2d3?oc=5",
-   "summary": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? Yahoo Finance",
-   "published": 1797790995,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797792660,
-   "id": "fe05e366781ad485",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "dd32d3b9ec7408f5": {
    "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkVna3NnRzVuY3YwV3VSWmxFUGp6NmRwZUFrR3llY1o2QVI2WEVxZkJOQXhza0luZFotdV8wQmUxRnNKYkZuSVVaODJiaFA3Z0NZODJvUmJRSFBtY0hpTmlzNDdYcnFEbDBsLS1PS19hbUIzb3hneDdUdk8ydEJIQnBPWkdGbWFSS0tZLWZVYWFzT21TbnlzbkpCRXNYdC1jN29HTG1IMjJ0WFFH?oc=5",
@@ -375,25 +183,6 @@
    "kind": "krypto",
    "first_seen": 1797793678,
    "id": "093007218c03b62c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5797d5a42993cfc6": {
-   "title": "Davos 2027 crypto macro outlook for Bitcoin and Gold - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWExJWmM0ZnY3RlFoQmVFX3lkaXhXUHNsZHJWZDdDSkkxak5NczFlN1ZIajJIMzdvLXJoTklzUEs1Z1BEbHNnYmtaVl90QVFNZkhwdjQxTTNYRFZDUXdMdTJRYWJEck1PMThRR1gwMnlKeDF5dm1sU19XT0x4ZW12Y3doM20tMTFZMFRxWmItVkh2T2x2QkxBUGlUb3JSdjQ3?oc=5",
-   "summary": "Davos 2027 crypto macro outlook for Bitcoin and Gold FXStreet",
-   "published": 1797790985,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797793678,
-   "id": "5797d5a42993cfc6",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -591,25 +380,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "df405e49a9c0c206": {
-   "title": "1 YOKAI to ETH - The Asian Bull to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oeVpwdXY4LVFpT0ZBbXIwSE9TVTg4MEJsMTV2WVhlSXdxSWpYNkxLcTNqajlaSlJlMjdoNEthMEJ3cGlRWElRTFU2bXF5amU2QWVBN2NTeHFaZHlTNGhjLUQwSHlMbXFIY0c5QUt3MEY?oc=5",
-   "summary": "1 YOKAI to ETH - The Asian Bull to Ethereum Live Exchange Rate Bleap",
-   "published": 1797791339,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797795581,
-   "id": "df405e49a9c0c206",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "2d5a64c824b33d29": {
    "title": "How Much Could a $50,000 XRP Purchase Actually Cost in Slippage? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWdRcWpJTUxuVnY4UG1EbVo4TTY5T3RvSHNwbXpRYWgxNmJveXg1ZnNsM1BaNDVWb2oxQUt2bjNFQzVTZUgtY3FOcVdxNl9sb0w1NFB1Z0RySEFWN0paM09VNXRfNTV4b3BNVkxlYlFKNHNWdElpMWV1RE85MG45OG9LRzdmVHNhV3FySVRmS3VDc01ISFQ2Nmw0OXI4N21vTzNkWmRCM3Zmd0prVTBwaTQtcDdKYmpTcUlDY3BpQnRWbFUxaFB5OVprVDNUSU5aN1lPcGxCTkRQMExBU3gw?oc=5",
@@ -630,26 +400,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5ea924cf2b7c1165": {
-   "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOdExmRVV4ZjA1UG4zLTJFaG5yV2xLYms2X2YycFpOLVlyNGtDSUlLdzBxRFV2S0pSNEVIMVZpeG5ra0VUbG52eTVrVG1QNm9MdGxhc1Rac3A4Nk0zYUl3NHdTUFRQT1RlRFpvS2pScDRIMkZfakl4WnZsX2ZGck5nTVEybl8tVGpDaUFaaWNVSEsxd084alhJc1gzVnI3WEJjTzU4aWsyc3E4Ni10dmNPSEFVbjAtR3pIOTZNR21nYUJZZExvV3RWRTNIcWxDYVVmcWlTaGppdlQ1bXR6SzlxTkM3NGFXdWpoOUxSb3VrQ05tNG5UZU1sNjZDVGJXYmphSHhTTTV6RllTMGxTbHZXdU1mRDloQmhS?oc=5",
-   "summary": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? 24/7 Wall St.",
-   "published": 1797790980,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797795581,
-   "id": "5ea924cf2b7c1165",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "8607f95947831155": {
    "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 - Nasdaq",
@@ -684,23 +434,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "739e7f4d36964996": {
-   "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDhaUzNBRGlubnpTU29EZ1JKMWFIUlJWNHZkcEZHQVBLUExkZ1hpU2xaS2J5SUJERll6Xzk1M1FCSGVHR0JPUjFmZlJDRTFQSDdmYjJTSG50ZnV4dGdYWkJLYS1iSm5hMVlPVW1NZm4wbl9CQkt3TFBhelpaWnZjak1KMkxpTDRiZFJqTWVRbHJhaXB1RDByclNtRkYtTEJ4eEJB?oc=5",
-   "summary": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips Yahoo Finance",
-   "published": 1797791048,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797795581,
-   "id": "739e7f4d36964996",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -833,30 +566,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9842ba55deb4a162": {
-   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZlM4QWh4SWxTSWh1VWlVSWhmZ2w4R01WeTBHUVBOSnpkN2pzRU1VM2JPeUNibVk4Y29nWXJEMlJ4dVBmZk9xbWZZVDU5THJYVkw5aWZ4RVBiMnBKdlNxdGZLeUdJYmZBTkFFRmNrYkdiNk9HMkFlbkhuS3B3WlljRXAtbDVFUmQwc1ppT0szWm9kYjVFNE91VE0xS2ZHQlRRZ25xVXV2VnZpTW9wbTVuYlExdzNhbkFrT1Rj?oc=5",
-   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
-   "published": 1797791292,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797797460,
-   "id": "9842ba55deb4a162",
-   "score": -0.947,
-   "words": [
-    "crash",
-    "plunge",
-    "surges"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 6
   },
   "1611cf5b3e3c0900": {
    "title": "ETH price range on Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -4334,25 +4043,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "3c17be668621a37b": {
-   "title": "Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmeV9aVF9HNzJZVUdjT2NWckswTDJGTHVjVGRuMnRSUlNFUjlMVm1hcW4xbm4ycGFTOXpmNEs5LXp1c1MyaUNTRzJzdkwxSlBhZjhXUg?oc=5",
-   "summary": "Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor Cryptonews.net",
-   "published": 1797791053,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797813054,
-   "id": "3c17be668621a37b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f01bb3e8b2def513": {
    "title": "Gala Games Hacker Printed $179M of GALA, Sold It for $13,400 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kUlVYOTc2MnJyeDd5QWFlb195UlhDOFhxV2RtWU5pcVB3MHMtX2ZYYmozTGdQTFhHa0czUzdxSGpPYURCLWZUUXJPVGotVXdhQVNhOUNjc21HUQ?oc=5",
@@ -5519,25 +5209,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "f0a03ac2e21fe691": {
-   "title": "1 BNB to ELIZAOS - Binance Coin to elizaOS Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WTnE0aWZ4c1ZzZG03ZV9zeV9yeGpUTlhOb1FiNWRnWmg3Rl9qTEF0UVJFRXBOYWZGaUZrNlZQaWJ5Ym9aOHZvRzlwS0pVd0RHZ3hPWktabkNWMHg0UndB?oc=5",
-   "summary": "1 BNB to ELIZAOS - Binance Coin to elizaOS Live Exchange Rate Bleap",
-   "published": 1797791266,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797816068,
-   "id": "f0a03ac2e21fe691",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "77a21b05d27b19f7": {
    "title": "Cardano price Today at 9:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -7019,28 +6690,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d02707157c3abad8": {
-   "title": "Bitcoin clings to $44,000 as altcoin rebound fizzles; ETF outflows hit $8.2 billion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUUVhYm13YXRRWUdsdnJkaUUxekhQemhwYTFTemdoY2tqRUFUaW9rN0stcGZkMG5FT25yVFV3MGRNaUpKUUlYeUVpZ1N0R0VuVWpKd215cDR3UnVTU1ctWGQtU2pPc3NCZ0RNSG95U2NBeUtOQ3c?oc=5",
-   "summary": "Bitcoin clings to $44,000 as altcoin rebound fizzles; ETF outflows hit $8.2 billion BigGo Finance",
-   "published": 1797791361,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797821460,
-   "id": "d02707157c3abad8",
-   "score": -0.149,
-   "words": [
-    "outflows",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -25782,25 +25431,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "9c3e2f50def3a7b8": {
-   "title": "Two Proposals for Bitcoin’s Quantum Protection: How Do Hashstone and Waystone Differ? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOFZlazJIaUFFS1hkTC1UaG9yNDVDa0otS0ozUlNmeFpGLW96RXNTa2FIa01ncVBHWmJPY214MEJjLXdXRENWRjJlSVFhdG5NLUpjQlVtQ2laTWVUakFTU3gzWnhnR2xPTGNucVlGM1FLdG5WMG84d1N4cHozSHR6WFhucjd3anZzYTE0MlFWV1BGc0xaNkFrVXkzc1h1SVh4NTFLX3Z4ek4wSU9TaThxeDJIZVFoQVJud2pkVVZR?oc=5",
-   "summary": "Two Proposals for Bitcoin’s Quantum Protection: How Do Hashstone and Waystone Differ? Koin Bülteni",
-   "published": 1797790789,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797859267,
-   "id": "9c3e2f50def3a7b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dc169c2aca25fa1a": {
    "title": "Bitget Secures Austrian MiCA Approval Ahead of European Expansion - Crypto Economy",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZTTNqV1dCbUxQa2huVVVXQnhwTzloeExzV3JxVXUtaEJKd0hFbG9qY1Z5UDNoZEktQ3FPbzNuN2d2dTE5a2lzaWdKNE1jTGltWkFIT3VKLVJackR6b21RZlpSWS1mNDV1T2hrVW1BUExraU0?oc=5",
@@ -37061,7 +36691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "68b2aaa4d84263c7": {
    "title": "Aave enables USAT borrowing on V3 and V4 markets on Ethereum - Crypto Briefing",
@@ -37513,7 +37143,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "c6d132cd9b03f265": {
    "title": "1 BNB to DEXTF - Binance Coin to Domani Protocol Live Exchange Rate - Bleap",
@@ -37735,7 +37365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f47a4c5936840aa4": {
    "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
@@ -38233,7 +37863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "ad7f6064318208cb": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -38252,7 +37882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "1f31641e98299c96": {
    "title": "1 $DIMETHY to XRP - DIMETHY to Ripple Live Exchange Rate - Bleap",
@@ -38477,7 +38107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "e9df32e2b3b2f223": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -38496,7 +38126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "8fd0a037b26d969b": {
    "title": "Solana Price Forecast — SOL-USD ($57.17) $63 Upside Target on Alpenglow, Quantum Roadmap and ETF Outflows - TradingNEWS",
@@ -38799,7 +38429,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "4ed2bba92ea8dcc2": {
    "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities - CryptoSlate",
@@ -42325,7 +41955,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "22acd350512c0766": {
    "title": "Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - TradingView",
@@ -42982,7 +42612,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4c85e0452a7c6f4a": {
    "title": "AAVE holders back paced borrow caps on Ethereum Core - Cryptopolitan",
@@ -64619,7 +64249,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b4c50aff9ea34032": {
    "title": "XRP, Bitcoin, ETH & Solana: 8 Leveraged Crypto ETFs Delayed Until Jan 2027 - CryptoRank",
@@ -65124,7 +64754,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8457384bbe89a56b": {
    "title": "Mesh’s 600,000 ADA treasury request expired aft... - Pluang",
@@ -65162,7 +64792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c3adc217ec232e15": {
    "title": "Cardano price: Node 11.3.0 adds Dijkstra and Leios capabilities - AD HOC NEWS",
@@ -65274,7 +64904,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8a6a144658f11c8c": {
    "title": "Two Weeks After The Fed’s Hike, Private Student Loan Rates Still Start At 1.99% - The College Investor",
@@ -66121,7 +65751,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c95d554caefa1274": {
    "title": "Best high-yield savings interest rates today, Tuesday, December 22, 2026: Earn up to 4.6% APY with multiple offers - Yahoo Finance",
@@ -66285,6 +65915,144 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "85b81e002e062205": {
+   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
+   "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+   "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
+   "published": 1797963660,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797964289,
+   "id": "85b81e002e062205",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e4238ebbfa93544": {
+   "title": "What Is Pilly Crypto? Which PILLY Token Is Real? - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVdCUHpoc2hZZ2NhYTlYZHVJMjZhM1Z2a0VRYmI3NEM0MUJoOFAzcFpFTlBrSVFoUDF4eGRuUDVZRmRfZjZBU2xBQUR5X0d1TGRjWG1lbjFUOFZFWWdZemxHTmVHYjFsb19aMGxlLWVTY2RZelF5WUpRMlNhZWpvVm96UUpfV3h1Rm1MYmRYcV9PWjdrTVJqcTE1aEZSUkptaGllWEduTQ?oc=5",
+   "summary": "What Is Pilly Crypto? Which PILLY Token Is Real? WEEX",
+   "published": 1797956095,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797964289,
+   "id": "9e4238ebbfa93544",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6a48fbf67a3b447": {
+   "title": "Crypto bull market could return faster than expected in 2027 says Bitwise CIO - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tSmNCSHgzaGF5LXpXOGtuT0x1dlJWLUU0NlZvQmtqdHA4YzIzZE00Wk4zYmxoZXRZSUM4RHQweTR3YWJsMnBuYTdtSVI3di0tMjVaR3Fhd05jSlJzTy05RW9CN2otRjlmaVRr?oc=5",
+   "summary": "Crypto bull market could return faster than expected in 2027 says Bitwise CIO Crypto Briefing",
+   "published": 1797962700,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797964289,
+   "id": "f6a48fbf67a3b447",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cedb53d51cefb3c": {
+   "title": "EMURGO and Yoroi retire as Cardano voting delegates that held 553.6 million ADA - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbjU1MVZNNDlRbnZjbkliUmF4bXZXV3hOMGJWQzRRaExUaHRQbEI1VlRsb2RVaDJwc3JIUURiQl9fMXR0Y0RaTnFMZ3RacnY5MmFEblY4ZVJkZHpBb2c0Tmp3WGZQV2w1c1M3ZTZQaW5TdkxrTmgzZmV3dGtwaWE3b1RROTdlQ1lIY3lNUTliZGp1VkFsZTRueU4xQURNMFpIYVNQQUlOMF9pZw?oc=5",
+   "summary": "EMURGO and Yoroi retire as Cardano voting delegates that held 553.6 million ADA PrimeXBT",
+   "published": 1797962539,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797964289,
+   "id": "5cedb53d51cefb3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7b0bf4efff24a198": {
+   "title": "SEC to Scrap Two 20-Year-Old Stock Trading Rules: What Will Change for Blockchain Platforms? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjVnTTdJTDV6WTc1azNmOW5YVkxPLUY5SlhRRW1YelcwNno2cWhRZnNneWoyTlNtY24tWmdsTEEyb01OdFFQQVplc0owTTNfcVFSZWgycUZYMGx2VzVnRWduNmU3WG9ZUHVNNnJKV291a2ZfUmEyaXVhWGpwMWlBQTYybEdNSXdoa1d1S0NGRkhXWTVfNmpCRlduUnhDYmFMZkJNVmVPZE1OODZrUnlnbk1zQTNoUnlBdGZERFMxY0g3bnA3OEx1Yw?oc=5",
+   "summary": "SEC to Scrap Two 20-Year-Old Stock Trading Rules: What Will Change for Blockchain Platforms? Koin Bülteni",
+   "published": 1797885988,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797964289,
+   "id": "7b0bf4efff24a198",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dbd5b2e2da40e8f": {
+   "title": "SEC Rule 611 Repeal Could Spur Competition With Crypto Markets - BlockTelegraph",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEpxV1VYaHBhVzBDdGpvNHJRRkRpaVJSc2s3MlFHcV8zbDB0N2JmVndBb2daZkd0NGgyVzg0UnY2bEUzU0EzNklHSndYN2t3RGxCaGlrODdkSDZQRnlia0NlbkFrZkZMUlpOYVNVRlVITTJQTE50WEtWaWUtRk9RYjFkV2l3RkZOVlJV?oc=5",
+   "summary": "SEC Rule 611 Repeal Could Spur Competition With Crypto Markets BlockTelegraph",
+   "published": 1797963579,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797964289,
+   "id": "7dbd5b2e2da40e8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9b9959739182301e": {
+   "title": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGs2OG1YbzU4ZldtM1kyeTJNclkybnFqblFQei0xQVdDajVFV2RkSmY0cnpwWDYxWGdtcnhUcG44UmRBVjdKcXc0VS1MMWFBeDZ3NU4yZG9KQkpNUVZ0RDlpdnYweWJXdzE2bTFSZkpnVEEwcWJ1UE9WSDl5SFEtMXhSaXpvOTdVcTJzbktsX0tiTFdqd1E?oc=5",
+   "summary": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target Yahoo Finance",
+   "published": 1797958612,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797964289,
+   "id": "9b9959739182301e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b72c1d3795e3ef1": {
+   "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFQ2OER0WDJDVzZNOHpqd016TDRlVFZXZDZTOG04ZDhkVTdZSE5FS2V4aVE4RjF2N0tmTDUtUUl6MFFlb3RjOEtsQXFsUDlIWExrd3JTc3FRMjUtVXhUcDBNTjF3QXZiWFFKNW10VFd3N0ZJWGM2Q2dVbk9BVjM1d2tDalpMVUM0UEIwV1UxWV9lbm5La25sNk85RUR1V2JwN184QlJsX0loT2ZHaF83bUIwTl91bFVOZ3ExTXJDWjFYQTJDTDdhUjAwQ2lZd3lxQ0VfV0l1b0tlNU9fVGg4SWlsWDgtc2FiZERYY1pnUUVvRFNnOFNlUFdn?oc=5",
+   "summary": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. The Globe and Mail",
+   "published": 1797961231,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797964289,
+   "id": "3b72c1d3795e3ef1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
