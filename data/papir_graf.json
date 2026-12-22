@@ -16,15 +16,15 @@
    "risk_usd": 39.34,
    "notional": 3397.99,
    "entry_ts": 1797892860,
-   "checked": 1797904266,
+   "checked": 1797904889,
    "reason": "„Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union“; sentiment ADA +0,07 (14 zpráv za 24 h); trend: cena 0,1260 $ pod 50h průměrem 0,1285 $; RSI 14: 44",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.91,
-   "last_price": 0.1259,
+   "unrealized": 7.18,
+   "last_price": 0.1256,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 19.67,
    "notional": 1675.72,
    "entry_ts": 1797892860,
-   "checked": 1797904266,
+   "checked": 1797904889,
    "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Coinpaper“; sentiment LTC +0,03 (6 zpráv za 24 h); trend: cena 41,66 $ pod 50h průměrem 42,24 $; RSI 14: 46",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.46,
-   "last_price": 41.92,
+   "unrealized": -9.05,
+   "last_price": 41.86,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7280,14 +7280,14 @@
   ],
   [
    1797903089,
-   1954.65
+   1965.15
   ]
  ],
  "next_id": 94,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797904266,
-  1954.65
+  1797904889,
+  1965.15
  ]
 }
