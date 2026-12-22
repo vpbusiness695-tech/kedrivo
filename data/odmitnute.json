@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1559.31,
    "entry_ts": 1797928286,
-   "checked": 1797960071,
+   "checked": 1797960695,
    "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,600 $ pod 50h průměrem 7,685 $; RSI 14: 45",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": "334",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 11.99,
-   "last_price": 7.537,
+   "unrealized": 18.97,
+   "last_price": 7.503,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -64,25 +64,25 @@
    "coin": "LINK",
    "direction": "short",
    "entry": 7.63,
-   "sl": 7.712090000191894,
+   "sl": 7.63,
    "sl_initial": 7.712090000191894,
    "tp1": 7.506864999712158,
    "tp2": 7.46581999961621,
    "tp": 7.46581999961621,
    "qty": 103.96214378657207,
-   "qty_open": 103.96214378657207,
+   "qty_open": 51.981071893286035,
    "risk_usd": 9.65,
    "notional": 793.23,
    "entry_ts": 1797930676,
-   "checked": 1797960071,
+   "checked": 1797960695,
    "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,630 $ pod 50h průměrem 7,674 $; RSI 14: 51",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "336",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 9.19,
-   "last_price": 7.537,
+   "tp1_hit": true,
+   "partial_pnl": 6.4,
+   "unrealized": 12.25,
+   "last_price": 7.503,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: chainlink",
    "news_title": "Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance",
-   "fees": 0.396616,
-   "slippage": 0.158646,
+   "fees": 0.591723,
+   "slippage": 0.236689,
    "funding": -0.078866,
    "funding_ts": 1797955200,
    "trailing": false,
@@ -115,7 +115,8 @@
    },
    "base_risk_usd": 19.3,
    "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1797960360
   }
  ],
  "closed": [
@@ -22871,14 +22872,14 @@
   ],
   [
    1797958917,
-   712.42
+   722.46
   ]
  ],
  "next_id": 329,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797960071,
-  712.42
+  1797960695,
+  722.46
  ]
 }
