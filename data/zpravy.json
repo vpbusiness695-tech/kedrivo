@@ -1,24 +1,5 @@
 {
  "articles": {
-  "093007218c03b62c": {
-   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
-   "published": 1797793200,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797793678,
-   "id": "093007218c03b62c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0ed17bb14f766872": {
    "title": "The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDNmSHhYMDVHX0lWdFhYYW9SdE9HX2xlMFAxc1daZHFnY2s0c0hub3BBOWg3M21qNl9xb2lqcmtVMXZvX21YNkh5WnM1YVNnS1dESk5McEVuTVhTcTZEdnlxeW9IR2owcWgzc2NJZzRuUlFVVTN0SDR2NVNka3E4R0VZd1RqU21DdV9SU0h4dXdvRHF3czREOWRZZWE?oc=5",
@@ -28,25 +9,6 @@
    "kind": "krypto",
    "first_seen": 1797793678,
    "id": "0ed17bb14f766872",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30be25796fec92a0": {
-   "title": "France’s DAC8 rules can block Bitcoin trades and withdrawals when tax details are missing - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRDFCOG1FUUdlSFFaXzJNUHltb1VuMzRwSHhOcE10ZTItSXVIME1oLWxhbkNuUFkwcm9LVVFWLWl1WF9wUkZCSklqdkJEZnFqTDl3OVFPM2hYenBxVmM0LWNXbnBOc1NpUE45UjJMTzBDTnFfNHJqdlhhMUpqcE1sZUh6ZUNOUlRveUZSc0pGUVBBWWl6Z3h2S1pKSnVHMlhkd0NuM2RITll3OEU?oc=5",
-   "summary": "France’s DAC8 rules can block Bitcoin trades and withdrawals when tax details are missing PrimeXBT",
-   "published": 1797793299,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797793678,
-   "id": "30be25796fec92a0",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -75,42 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 50
-  },
-  "a5d12310b7d637dc": {
-   "title": "XRP vs. Stocks: SEC Filing Reveals How a $26.7 Billion Asset Manager Treats Crypto - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0FFWFZyOWxQZFU4Slk2bWM3dnA2aDFqcjRPTUJBeFpNQ1cxRndUREFvbll6dDZhZThkZmVRODZXVVpJVFlCeHFOOXpnVy1UNlpSQU1CSzZCeldKdnI2Qk1xWEU1aWw3dk9mZnlvaE0wQXNYRkhsbVl6Tms3Qm43dVdOSXU4dlRkdTJva2p5aTgyXzRkX2ZWdHdpb3ZmZE9MdWlSVVlMQm5FUjQ?oc=5",
-   "summary": "XRP vs. Stocks: SEC Filing Reveals How a $26.7 Billion Asset Manager Treats Crypto Coinpaper",
-   "published": 1797793279,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797793678,
-   "id": "a5d12310b7d637dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea9638f8ac806c53": {
-   "title": "Nvidia and Sheba Medical Center to build AI health research centre in Sderot - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUp5RS1rQjJaRzJrU3BCTEhndjlVRmFMdlNVMDFkUlBYT0t6VU1NZm1UUTY3UUdlZ2t1LXAwMXRsM1ZQbHh5dzV6YjBUVmQ0ZTlsaGs1NGJHazB4R0p0Y1VJTjZzSlJOdDhLODgxZmt3blVINU9LVkdZM2JsM1IycUFobVpTTlVVSWE5YnVfQXk1dlpNelhrcEthRkJtV21YNWROR0Rn?oc=5",
-   "summary": "Nvidia and Sheba Medical Center to build AI health research centre in Sderot PrimeXBT",
-   "published": 1797793297,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797793678,
-   "id": "ea9638f8ac806c53",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "35880644404a2125": {
    "title": "OpenAI researchers scored 51% on the Codex decisions they rated most important",
@@ -36859,7 +36785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c6d132cd9b03f265": {
    "title": "1 BNB to DEXTF - Binance Coin to Domani Protocol Live Exchange Rate - Bleap",
@@ -37579,7 +37505,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ad7f6064318208cb": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -37598,7 +37524,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "1f31641e98299c96": {
    "title": "1 $DIMETHY to XRP - DIMETHY to Ripple Live Exchange Rate - Bleap",
@@ -37823,7 +37749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "e9df32e2b3b2f223": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -37842,7 +37768,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "8fd0a037b26d969b": {
    "title": "Solana Price Forecast — SOL-USD ($57.17) $63 Upside Target on Alpenglow, Quantum Roadmap and ETF Outflows - TradingNEWS",
@@ -38145,7 +38071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "4ed2bba92ea8dcc2": {
    "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities - CryptoSlate",
@@ -59018,7 +58944,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "72772ec740a53b17": {
    "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - The Motley Fool",
@@ -65322,7 +65248,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f46b9e33f67888d1": {
    "title": "Can XRP Reclaim $1? It’ll Hinge On Point-Of-Control - DailyCoin",
@@ -66093,7 +66019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3af7cf6de0ea068b": {
    "title": "1 XRP to DANIEL - Ripple to Daniel Live Exchange Rate - Bleap",
@@ -66184,6 +66110,214 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12d049b4f2a24ae7": {
+   "title": "Vitalik Buterin Proposes Private Account Abstraction for Ethereum - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDdCSEdqTUZxbndjeGNCdm9kS01MbDVNSEcxb2kwNzdQcmpNVWt1aGZncUdqY1hyUTVVRnhlbmhCV3pDUWJFWUlibVFzWnlwZDVNNzJHZmdKV0NFQUdqVUowMDVJRk8wQk1HRXJLNlhZcTQ4N3NpSlBoZmNzQ1lhdDJCZGdzS2Nraks1QjM3YmdCX2pSLUJLRURn?oc=5",
+   "summary": "Vitalik Buterin Proposes Private Account Abstraction for Ethereum CoinMarketCap",
+   "published": 1797960600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797966104,
+   "id": "12d049b4f2a24ae7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9025bbac1d47803c": {
+   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd1R5bTRVc2hOQUxMZTJsUmVRTWRHeUlCRWg4T3pZTjRER0JJTnY4ejM0VFRFaU92T3l0V2lQcnZKV2c4djg0cm1vbFpETkVXN0VTaEluVDBBeGhwY3BJZHpzcFdjbThXcGhLRXFidFFURFV6SEVreFpLci1Sb2RhN3RwWVQ0X2tOTXNKRTVVNE4xWW44NTkyNTNmeDhqQWVKZDY4MXJNN0xUT05jZEkwejI4amtLb1QtVHdRQndLSnRiRWgwM1UyMnpQbGp4S0txci1abFdreDNmXzc0bzlaTGpqZGdaN1JGRWlXb2g1NA?oc=5",
+   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? The Globe and Mail",
+   "published": 1797963931,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797966104,
+   "id": "9025bbac1d47803c",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "86092d3b3e17a129": {
+   "title": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaHc0bWpSdm9ZUzNITDMwTENCNnl5Qm91NzRnSVd4dXRqcHVHakV3NXQtU1N1TjlWS1JUQlk0eVd5WWNBay0wekpZNVVvT1JaYlJra01qOENSRW0wR3c5ejVzUDJCWDZReWs5RTA1VnpCNGJz?oc=5",
+   "summary": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold Crypto News",
+   "published": 1797965586,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797966104,
+   "id": "86092d3b3e17a129",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75a52c2419ff58a3": {
+   "title": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wbm5UTjROM1ZSN2NmbjRlUUZwRndaWHJGd0U2UHFvVHI4R0RqeU5qbVMxbG1VZjE4VUNodjVyQ0dDZXRSNTI3QUozOHZsVEdqenFIME51Y2RDM2pmZkE?oc=5",
+   "summary": "Convert 0.1 LINK (Chainlink) to PLN (Poland Złoty) Bybit",
+   "published": 1797897600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797966104,
+   "id": "75a52c2419ff58a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30ee95f0f3055c66": {
+   "title": "Vietnam Partners With CertiK and Tether for RWA Tokenization Training - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEtRWEM4QjBWOV9LRWxNX2ZDUmZQREoxXy13Q3AtbnVOaGxfNklvMUdrRFdKRTV5aDhKUi1RdE5aY3E1Z3pQa19fSTU1akZwVkJxWC10MnZERG9oWEFtQ0ZUdzlVMHdLcVRVeDJJZzlhNmt3bGlyN3JQVVpmc0V3V195dkdKT1E2NW1PSVdyNm40WkhPV3FKTFBhRnJTdw?oc=5",
+   "summary": "Vietnam Partners With CertiK and Tether for RWA Tokenization Training Crypto Economy",
+   "published": 1797965329,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797966104,
+   "id": "30ee95f0f3055c66",
+   "score": 0.422,
+   "words": [
+    "partners"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bdb2f7da9291c885": {
+   "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjJJUGtWYm9la1ljY3dkc2w1YnhIQWplSEgxRktqU2dKdkFhQ1AwTFc2bFZta3NsTmhXNTRVRFNobVVZWTA5d1hwTkd2X1hNczRsMmdEdWNKa0RXdmJfT0ZFNzFhOUllckxXbFZva2hVWEFBc1dMS1JJMERhdWI1ajM3MHZNUWVNYWlxeC12dEozclg1MWNJN2tDSG1nZw?oc=5",
+   "summary": "Jensen Huang ends Nvidia holiday email with 3 blunt words Yahoo Finance",
+   "published": 1797962820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797966104,
+   "id": "bdb2f7da9291c885",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35794ffd4f8a989c": {
+   "title": "Why did Nvidia stock crash today after S&P downgrade? Will Trump's decision on the US China chip export bi - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQRUV1VVJCYUo1UjhreTJwY2FEM3FpWWZqVHFSMEFMUEdId0xqNmdUYW1UODVSUFhoemo2NkVIaW5waHJMY2VvSG5EWkVNY29JbHhySWFSZUc0OWIyT2FoTHhlTUx5MkY2b0luU2J4YXNhaURDbjhkYmdsaWFtUDhXQnpMYUt3RTFRY1BDVURLRVNzLVFZQi1FV1BCSWhxMXVLRHhjM2Y3VEU5NkEyVktwbk9aNTgtQ1RDLVVDU3hxWHhIMVVQQURpYzVveXJ5dFZuN2taN3FwazZTU3lsUVRxbm0tZFRjaEZ0eTJFZVpfRTBjc1MxWU5IM2Nid3hRVUEtNEVpVVVDb2dvbi1zdTgyWWg1WUZaSW9xdm90SEszLVJDdmZGeTZyTGEwNm3SAbICQVVfeXFMTmZnN3pmS1NmWTVaWVJNUmtlNnFUb1RJeVgycDZLR1hWVlhPTnhDR0N5THd5b1F1Si13MzBTVDZ3Y1YzLVRpaEFsWkhLS3BQQldHcWluei1yalN0R0V1bFVadXBPNXVZSXdmY3pfc3FuRGkxMWk2dG1OOWdtVVFBNFdkamZoTnBRdDlaUU9pNnlkNmN0bXBiQXkyQ0p5OWxyN2pyaUhjWWJ3UzdPSmpyNGhpU1d5VUFOZXAyQXV3S0k5dmo5TW54ZVVubFdKNTVOUmRSOURLT3o1SS11Q05DSzVVVWhoZlZoY1BOeE9lMzBXQl9kODFrWHZVaVBtTEJBYnBuU3BWbzlQYjRQczEyRm43RHU0bzFhb1NCRllXMUhHLWVqVDhPYXV5bnk1Q0ZxR0tB?oc=5",
+   "summary": "Why did Nvidia stock crash today after S&P downgrade? Will Trump's decision on the US China chip export bi The Economic Times",
+   "published": 1797964081,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797966104,
+   "id": "35794ffd4f8a989c",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b3d4fe270de0ad83": {
+   "title": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
+   "summary": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations Nasdaq",
+   "published": 1797964800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797966104,
+   "id": "b3d4fe270de0ad83",
+   "score": -0.537,
+   "words": [
+    "rate hike",
+    "slides",
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d5fb82aef29c2a26": {
+   "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTBaSV96bHdoSkZoX2FoaDNySDhBUjhSVk9OTy03TGsyZnBsdms5Um9kcGlnaThLendkTGlRdHFwRFZFSGxKUXpULTgtVzdIWS1kU1RyTmtaemlKMlNocUtieTcxd0FTSWhnMnhwOTh0V2U1TnEteWp5UEU5RzVUb1JpcEpfZw?oc=5",
+   "summary": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh Yahoo! Finance Canada",
+   "published": 1797964578,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797966104,
+   "id": "d5fb82aef29c2a26",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09c46ef74d050dd0": {
+   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
+   "summary": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE FXEmpire",
+   "published": 1797965311,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797966104,
+   "id": "09c46ef74d050dd0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8bffa75a12cd9b41": {
+   "title": "Why did consumer confidence drop in December? Job worries, falling stocks and more Fed rate hikes - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDE3Zk9uVk9fUUt6VXdnQ09oMWZ0WDk3TGFfMDlCQ282SWxrOEowVG80NmNqdEdnSXRKZWtCOFZja2J6bXlYMnlBOFlVcEd1cjVNSlZTOTdGX1o2bndPM1ZMR1lBNXpMeFdkM3RrQzhEOFg3cDdwaFdwd293U3lUZ293MXp5ZzU0czJaM0JXMEcwZThiUEJmXzdWR2NmWGhRcndOSFRWbG5jcnlrd29odEpkYVNOYUE1dnp2SEc2aw?oc=5",
+   "summary": "Why did consumer confidence drop in December? Job worries, falling stocks and more Fed rate hikes Nacionale",
+   "published": 1797965140,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797966104,
+   "id": "8bffa75a12cd9b41",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
