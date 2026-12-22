@@ -141,12 +141,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1797939661,
-   "until": 1797946861,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797963067,
+   "until": 1797970267,
+   "status": null,
+   "trades": []
   },
   "SOL-short": {
    "coin": "SOL",
