@@ -1,79 +1,5 @@
 {
  "articles": {
-  "bef204a84b43769b": {
-   "title": "Solana Opens Public Testnet for Post-Quantum Signing",
-   "link": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing",
-   "summary": "Developers can try mixed signatures and 8 KB transactions on Edgenet. Native post-quantum signing on mainnet is still a February 2027 target.",
-   "published": 1797727185,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797727276,
-   "id": "bef204a84b43769b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1f15ed72ed1bddae": {
-   "title": "Raiffeisen Tests USDC for Corporate Cross-Border Payments",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/raiffeisen-tests-usdc-for-corporate-cross-border-payments",
-   "summary": "In a live pilot with Infobip, the bank sent US dollar-denominated payments from Austria to Canada and Poland, where recipients were paid in local currency.",
-   "published": 1797726730,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797727276,
-   "id": "1f15ed72ed1bddae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7016c39ff33108f3": {
-   "title": "1 XPL to ETH - Plasma to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hQWViZ1FTMjh3WU5KM0k4NWdHTTlYUC1oWEtUYzBwUUNieHduZ0xCMjcycHBIY3kwQjlJcWZ1VUxKamlXbTh0QzlqQURQTExURU9XN21WcmoyZw?oc=5",
-   "summary": "1 XPL to ETH - Plasma to Ethereum Live Exchange Rate Bleap",
-   "published": 1797726915,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797727276,
-   "id": "7016c39ff33108f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "0321f56b5c1ffa57": {
-   "title": "Solana Opens Public Testnet for Post-Quantum Signing - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanVaS2VvajItMGd3YXJ3eVlRc0ViNXRVWThady1FYmhOMllONk10WGxCY1Y3b1lieHRaQTZyYUlYM3pnS0xqSmtVS2xXVlhxdmVVU2ltMi03RlBXYnllUF8xLWhIYk93NVo1RnFDczZDS0E4ZHFLNWdlcDRIQkZzNWNpQkZNNjhKb0Rhc21aNEh3TWtINEE?oc=5",
-   "summary": "Solana Opens Public Testnet for Post-Quantum Signing The Defiant",
-   "published": 1797727197,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797727276,
-   "id": "0321f56b5c1ffa57",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5bff23f9c203bcbd": {
    "title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice",
    "link": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
@@ -115,25 +41,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "a353d956cbe31c73": {
-   "title": "Velo Halts Bridge With Partner After Unauthorized Transfers",
-   "link": "https://thedefiant.io/news/hacks/velo-halts-bridge-with-partner-after-unauthorized-transfers",
-   "summary": "Velo Labs says 829.2 million VELO moved from a partner’s Stellar account. It’s checking whether reserves cover tokens already bridged to other chains.",
-   "published": 1797727278,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797727858,
-   "id": "a353d956cbe31c73",
-   "score": -0.604,
-   "words": [
-    "halts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bcbea0663fe1623b": {
    "title": "1 ETH to FEELESS - Ethereum to Feeless Coin Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hVTV2My1XVWZwamcxUVpBaWdfRVV1NjVpNVhQN2FnQm5YcUpMUGdQSWdoMVlCVmNzTmZ5N3dnU3RnRkdSSkdrNW0xNkxWcV9ZcGRrQmd0UFFMd0VPRU1EUE5SdzJtQQ?oc=5",
@@ -152,25 +59,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "88b5b7f318e231ef": {
-   "title": "Crypto Fear & Greed Index at 13, Remains in Extreme Fear - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UbEl0VE8wOFJMY3R6eksyWm1yUXM4YmFZay05WldCV29mRFVyRkRiNWozcndaWUd1aHdHX1h2T0c4ZDFFcEJyNlRURVZESFIxMlVObQ?oc=5",
-   "summary": "Crypto Fear & Greed Index at 13, Remains in Extreme Fear bloomingbit",
-   "published": 1797727248,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797727858,
-   "id": "88b5b7f318e231ef",
-   "score": -0.834,
-   "words": [
-    "fear"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "55897f859c156477": {
    "title": "Trump’s Push to Oust Federal Reserve Governor Tests Judicial Limits on Independence - Azat TV",
@@ -995,23 +883,6 @@
    "words": [
     "down"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2012d44f8902410f": {
-   "title": "Nvidia Board Tells Congress Bringing Back Jensen Huang Was Unavoidable As Booker Presses For More Answers - International Business Times Australia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFpySFpXWEZqQjF5SkNzNmVGV0tCUXNuallIM0lpMm1ibm1jNkE2N1BPZ2oyOE5xRzJQdTJXUm94dkEtck9LUDZMRlM4RWdIbU0taTlUY01XSVF3dHdEMXFFWHlzeFctT2U4NUktNVgzM09yY0tSTmFxNHR4bllsaQ?oc=5",
-   "summary": "Nvidia Board Tells Congress Bringing Back Jensen Huang Was Unavoidable As Booker Presses For More Answers International Business Times Australia",
-   "published": 1797727007,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797734468,
-   "id": "2012d44f8902410f",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -3579,25 +3450,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4948d347eda2484f": {
-   "title": "1 SOL to ANOMALY01 - Solana to ANOMALY01 Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1OS1QWkV4czVad0JMLTVlWlZreW5RX0JuRExvbEhQcS1JWkZ6QVJkWkRwSms3Q2R3NlVQY2RkS1h0MS1RRkp0ZmRlbk5BQ2xqODJqUHI3cVJCNUM1OUNReWF3?oc=5",
-   "summary": "1 SOL to ANOMALY01 - Solana to ANOMALY01 Live Exchange Rate Bleap",
-   "published": 1797726854,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797753068,
-   "id": "4948d347eda2484f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "7c74eb3890a72eb9": {
    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -5411,25 +5263,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "96c232620655d14a": {
-   "title": "100 USD1 to XRP - USD1 to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtMFAyWW1zd3NxSWMzQUxWRnZhQ1Q0Wi1Xd1EzWlBpTWlhejNTeVktdHpNOGhWTjQ5cEZEMjFRckZiUW1TYlJHUGFwa3dfLUdvU3hFdmE3U2NNM3RnLVZQU1VIVXlKMW5qYVE?oc=5",
-   "summary": "100 USD1 to XRP - USD1 to Ripple Live Exchange Rate Bleap",
-   "published": 1797726807,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797758319,
-   "id": "96c232620655d14a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "ebe630a54fb0384a": {
    "title": "1 WAVE to BNB - Tetsuo Wave to Binance Coin Live Exchange Rate - Bleap",
@@ -9861,25 +9694,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "6c85b77c56c2b45b": {
-   "title": "1 CRTS to XRP - Cratos BEP20 to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qRXhTc3hPQXJNeXhJQ2xnSnhVc1A4U0hpcXljVzNBZ0tWaHlpTnpDYU5PbE5Nc0daWThCZWpLUHl6T29WWHBHUmd4V1dkYnlkcmxGeWNlSjJGQnc?oc=5",
-   "summary": "1 CRTS to XRP - Cratos BEP20 to Ripple Live Exchange Rate Bleap",
-   "published": 1797727078,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797771069,
-   "id": "6c85b77c56c2b45b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "52c6aa8a7f8bfd69": {
    "title": "1 BNB to PINCER1 - Binance Coin to Pincer1 Live Exchange Rate - Bleap",
@@ -23115,7 +22929,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "0990ba209fd500ef": {
    "title": "Ringgit Opens Weaker Against US Dollar As Fed Rate Fears Persist - BusinessToday Malaysia",
@@ -23562,7 +23376,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "d7eec0e479ed7121": {
    "title": "Huge news for Bitcoin, Ethereum, Solana, XRP, Canton, and Cardano. Charles Hoskinson set to announce a big Midnight [Share Link: $NIGHT] update in January to make all crypto networks safer & easier to use. I'm surprised more people aren't talking about t - Moomoo",
@@ -24184,7 +23998,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "24e237307395eb3c": {
    "title": "Hong Kong Stocks Open Higher as Investors Weigh Fed Rate Outlook - www.marketscreener.com",
@@ -24482,7 +24296,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "c0fe4135194f7495": {
    "title": "Trump Wants The Fed To Cut Rates By 3 Percentage Points – And Says It Could Save America $20T - TradingView",
@@ -27245,7 +27059,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "a23c77be31f99072": {
    "title": "Gold muted as markets await inflation data for Fed rate clues - marketscreener.com",
@@ -27262,7 +27076,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6f355221d55d89dc": {
    "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide - investingLive",
@@ -27659,7 +27473,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "96156d0c5ab3ac41": {
    "title": "Gold surrenders modest gains as Fed rate hike bets outweigh softer USD and cap upside - FXStreet",
@@ -54530,7 +54344,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d342ce9117c552c1": {
    "title": "Can Trump’s Meme Coin Recover as More TRUMP Tokens Enter Circulation? - 24/7 Wall St.",
@@ -59608,7 +59422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "da69547938a18a10": {
    "title": "5 Cryptocurrencies That Could Outperform Bitcoin in 2027 - 24/7 Wall St.",
@@ -59667,7 +59481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "699326f5317942c5": {
    "title": "‘The Real Risk Lies in Rushing,’ Says Michael Saylor on Bitcoin’s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Target by More Than Half - Yahoo Finance",
@@ -60559,7 +60373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5e3ac665ad0797e7": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -60815,6 +60629,128 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "40805418a925b2f6": {
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+   "published": 1797899154,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797900088,
+   "id": "40805418a925b2f6",
+   "score": -0.848,
+   "words": [
+    "breach",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd0ccfe15cb50d25": {
+   "title": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTltVXBzOXJqQlBDZE05RF9CcXRoUDJLc2Zta196SzZfQ0NsX3B0YmN2RG44ZkhGcU1BdGRNVjA5akdxczdtR0ZTVGZMSnBoMDdRZHBuUlBMMGwya21NTUVMOUN0MGpZOWl0Y2lXa0lGbVJwRDB4WFdmWnVSNGtsTWxrekliTDBqS3Q1XzNNcVMxWEk2a0d0Q1JSMm5Lb2ZDdGZB?oc=5",
+   "summary": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning Bitcoin Magazine",
+   "published": 1797896784,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797900088,
+   "id": "dd0ccfe15cb50d25",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c39ac909d4ab0fa6": {
+   "title": "Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNVF4bm81Wl9GYkhMU2F4NHNLZ2hfVU9UYUUyQ1pqZDZ2V1Z6Z3NHaHVaV1Zra0k3T2dGWmJEN2VHeF9MbVB5NVZvSHpuR2ZYTFJXWGJYc1NXaV9oYnU5MkxCOEdGdVpJLXItN1ZMMkxNV0Jya3pLbFpBdXhXWmV6V2kweEtsOXhwS3hYRVFHTkhjN2FvVEJWVG5udDBydzdPLUd2SlluQQ?oc=5",
+   "summary": "Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 Yahoo Finance",
+   "published": 1797880207,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797900088,
+   "id": "c39ac909d4ab0fa6",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8c8ae6140aee6b72": {
+   "title": "XRP Slumps Below $1 as ETF Outflows Mount, but Network Activity Keeps Climbing - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0xQd3hlVmxWYlVRbS1abXhlN0hzbjdpWFlVT1RHQXRfUl94Wmh2UXl0dGlnbHVSZEJsNFN5LU4waFZuNVhfREkyc2lQRDljdUY3R005cGtYMFk3RkdxZjVxX2ZZZTBiTW5TWG5rcm1FV3BxRGdzVTJ6SGd5SmVnUlRMZDgzUQ?oc=5",
+   "summary": "XRP Slumps Below $1 as ETF Outflows Mount, but Network Activity Keeps Climbing CryptoRank",
+   "published": 1797896404,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797900088,
+   "id": "8c8ae6140aee6b72",
+   "score": -0.96,
+   "words": [
+    "outflows",
+    "slumps"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fbea7a9300277fd7": {
+   "title": "A +2.85% Weekly Return Contrasts With AVAX's -3.98% Day in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeFEwcGFQMlFBN2pvR1kyYklhcmRwNEdrbHFhZEhrS1dNRUVKQlk5VzFoM0lwTnNKUFNUQTdLRFBfaHFQSTdyVzU0Uy1NV01fdEh6WTFBUllWSllmeVlHdkRGNVplMENCUnNFMUhtWHk?oc=5",
+   "summary": "A +2.85% Weekly Return Contrasts With AVAX's -3.98% Day in CMC Data CoinMarketCap",
+   "published": 1797899580,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797900088,
+   "id": "fbea7a9300277fd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4131e6a13bc9f84": {
+   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGZfVzJUTFpaRkE5OHdBbXNUd29Hbzl2Yko0NWd4dWVaOVA0eHdHQ3daUWx2dG9Wc1NEVzlXMVNZWUM4TjMxMENOeXFXUFEwekdmMjI5UDVkOUMxX1hrQmJ4OXhmYjdEcmJDQ2JIckNuWE9MUEx1azN2aVN3Q0M0WC15QTg2UVQ5bHFNa0dwNHJ0ajJuSXUyZE43b2JEN0E3Y2Z0RUEtMnNPMHY5UVJMQXdtZFNSNS1k?oc=5",
+   "summary": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. The Motley Fool",
+   "published": 1797899400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797900088,
+   "id": "e4131e6a13bc9f84",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
