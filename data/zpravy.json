@@ -1,24 +1,5 @@
 {
  "articles": {
-  "21f7918ed86904ca": {
-   "title": "Fed Rate Hike Keeps Mortgages Over 7%, Leaving Houston Sellers Outnumbering Buyers - EIN News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb291cFl5M1M4UXJ4N3E4b1h3aEJrTERkZUVIbjh4cVdHZTR2T0dpTV81NUQ2T1JJcERrMVh4VV9GVDFmbWlYdlh0VTNBMTVKQ0lrbXlPdjZTS1F1M0dDZGllWnlQalR3bjhlV25IRG16N1VFNmktdW8xcXRnRGJQVFE0Zzk2MzFCNGFYcjhxVnJpck9kMFJwM2xGUExDOGQyTm5iNy1SWElzMWxaN29Pc0ppWkl3aG0yVDN4eTZ5TQ?oc=5",
-   "summary": "Fed Rate Hike Keeps Mortgages Over 7%, Leaving Houston Sellers Outnumbering Buyers EIN News",
-   "published": 1797777840,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797778237,
-   "id": "21f7918ed86904ca",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "547c0ca2531de8c2": {
    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
@@ -35,25 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2fb618192735b0e0": {
-   "title": "Senate Passes Bill to Tighten AI Chip Exports to China",
-   "link": "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
-   "summary": "The package pairs tighter chip licensing with measures to detect diverted shipments. It still needs House approval.",
-   "published": 1797778236,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797778890,
-   "id": "2fb618192735b0e0",
-   "score": 0.245,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4d7fcf1d30e5e315": {
    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms - The Block",
@@ -202,63 +164,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "795289581d5adc26": {
-   "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now) - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPejBhVjBfZnNxRVNLTm00cDI3UENwZTQxZWFFTk9QSDl4dWM1aXNuS0Z1b0U1Vl90U1NtMEgyZDFGMV9Xc1BlRUJaQ0lBa2xfZkRhbmtEUjdheWdBTHVvaVV3QmpNV0pYeERVaFhibEtjUTBkc3lISlBDY0lUeGs0Y1pLdjAwbUlkZXZUdi1vZTJpLXRpR0s3OHU5Vng0Tmg4OUk2RS1lZDFHbWdmU1plZ2R3ekZNeWhWTFdv?oc=5",
-   "summary": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now) Nasdaq",
-   "published": 1797778260,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797779371,
-   "id": "795289581d5adc26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "86d3e6688988b362": {
-   "title": "Fed Rate Hike Keeps Mortgages Over 7%, Leaving Houston Sellers Outnumbering Buyers - EIN Presswire",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYm03UEMwd1ZiM3pzRXZQV0h1SEJOTE55allNZkVkN0FyX01fMnppcG5BelNENEdtMlc4MTZROVFPUV91d1VYQ281ZXB4c2c1VzdYSnJ0WG1xS3JncUtKT2lFeXQ4bTJHS0lhUlpFX1dOLUZVNmMyRDkwcmlmM0lsMm5MdVVUT3Zid2hORE9XV29BalB6S2RjOVZZSlNJWWZhUHY2LWtmVnVkLXFsbUJ3UTJaeVliQWEzX0N5YU9OOWdHX2lYVFE?oc=5",
-   "summary": "Fed Rate Hike Keeps Mortgages Over 7%, Leaving Houston Sellers Outnumbering Buyers EIN Presswire",
-   "published": 1797777840,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797779371,
-   "id": "86d3e6688988b362",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "6837b64927ac5970": {
-   "title": "Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sUjdESGtQMmZ1ZW85d2NaUktJUExTSy1RbG1NMDZmMTItdWF1TXZQcXMxY0pQY09NNV9hbm5oTUZyc0dJOUVfRnRGZWR2cUpYZmJyNGp4c19sdw?oc=5",
-   "summary": "Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET www.tokenpost.com",
-   "published": 1797778263,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797780067,
-   "id": "6837b64927ac5970",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -3410,25 +3315,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "485732384c8f6991": {
-   "title": "Fake DOGE Floods Market - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbXB4b1hOaTdPeEdVa2xVVS1lR29yUndLaDdsak1CZTRxT0dIRWVhdFhQM05aUVRBR2NzbldIemlRQ2VhVUxfWHdNbXNHTTlIMl9TSklIQWdIUQ?oc=5",
-   "summary": "Fake DOGE Floods Market Cryptonews.net",
-   "published": 1797778200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797799878,
-   "id": "485732384c8f6991",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "012da855aa7910ba": {
    "title": "Gold Price Forecast: XAU Bulls Look to PCE and GDP for Relief and Softer Fed Rate Policy - FXLeaders",
@@ -8453,23 +8339,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "fcd6a8c1b9359c6c": {
-   "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now) - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGRLNjBTOEp5X1VxbTBWcW41cE1XNVJNLXJLaThrV29BeER2UnVwR0VuZDRSUzgzVUVkQXVvX21lQ0k1WHN0R3NLN3F0T3YxNFF5WWo1SjROa05jeUdhR2VRYXdfdzFKcFQwRDhNUi1aVExJTEFCV0VoNzlkcWR6RDk4VFIyZG9xV284UmRjUFdFQ29tMWZDdVJGZVlNUQ?oc=5",
-   "summary": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now) Yahoo Finance",
-   "published": 1797778262,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797817280,
-   "id": "fcd6a8c1b9359c6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "6425470d2729f45f": {
    "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 - The Globe and Mail",
@@ -33435,7 +33304,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "30e2538b76819586": {
    "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
@@ -33588,7 +33457,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "d071726564861bac": {
    "title": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses - GuruFocus",
@@ -34115,7 +33984,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "a17cb3aaefc7fd5d": {
    "title": "Six catalysts contributing to Nvidia's latest stock rally - Yahoo Finance",
@@ -62971,7 +62840,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ce7eff8b1f1ca7fa": {
    "title": "Blockstream rolls out Bitcoin Lightning swaps for businesses - Crypto News",
@@ -63266,6 +63135,234 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "77b5b945903bb231": {
+   "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
+   "link": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
+   "summary": "The estimate assumes full redemption on Andromeda and includes three unpaid claims whose tokens have already been burned. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797950438,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "77b5b945903bb231",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5ee046d1d890d0b9": {
+   "title": "You could have over $400 in unused perks hiding in your subscriptions",
+   "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+   "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
+   "published": 1797950700,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797951085,
+   "id": "5ee046d1d890d0b9",
+   "score": -0.291,
+   "words": [
+    "charges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34a9947e383e4d45": {
+   "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSlhqclJPOU5BSjk0X0U3c2U1U09PdGVsR3p1QjdNUjEtdndUYTg0LXB2Mmk1VTdpeldtN3FBMFhBVklDV2hWa0FWNzFQalRmdjBrN3BNT08wbHhLMmNxZzVabDlnZDZiVUFkcHZZZ1VnVVQxaTVGVjVXNWttNEJsVWVmNnlaV213WkUzUGtwVVFNcmVnTEdJa213?oc=5",
+   "summary": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next Yahoo Finance",
+   "published": 1797950065,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "34a9947e383e4d45",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1cbb0e7dfa6cb72e": {
+   "title": "Bitcoin Price Prediction: Historical Patterns Suggest Near-Term Bottom at $40K for BTC - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWk5UZFVmdElERF9ZMVhwZTZaQlRhVVh6ZjgtVGpXV0ZIbVMxZ0tKalVmdTBoc0w0Mm90WW02WGJnSXJyejZudXJIeTU0b1YwU0lNQ2R4Y192bE1KdnE1TDMwZ2ZWRjh5eHhiblVvRVNVaTFvRnVJOEdMbTBETGlCel85RFl3X2N1eG9TYlVBcXduNHZqaHVvTU1OV3Q2X3AzM1EwOXJ0X1ZORnlpTkN6emtyMWJlRWNycHRjcFI2ajYxYzRyXzhWRkJQeFVkVjRT?oc=5",
+   "summary": "Bitcoin Price Prediction: Historical Patterns Suggest Near-Term Bottom at $40K for BTC FXEmpire",
+   "published": 1797950471,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "1cbb0e7dfa6cb72e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a507af0ccde6c0a": {
+   "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWURLRXZKT2pyQ0V0QUpPUlFnOG1LWkFFV3RRX0FDcWtBQllMTS1TV3k5RDBzRndpWHVwQXVyTGFsTXFkQUJEcUNGYkJUM3d0WmhMVW90bUhFTFhRNUdDQXJVbFN2ZTNJTjhDaEJua1FNVWxybHZ4Q0JDSG1MdS0tWjkzLVR4aUZleXBsVERLaUhKVXlvRFBxMkZUbDdENFB5d1Y2VzlkSzEyeUZY?oc=5",
+   "summary": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains CryptoSlate",
+   "published": 1797950438,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "1a507af0ccde6c0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ab9acff3e55d9b3": {
+   "title": "Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XWVExdnBlQ3p3alV1a1lTZVhFVlhMcWhiQkpHd1c0WC1pekwyazZtd2tpelhJT1p5b2pwM2V5RGZ5QnhscWxNTlk0RlhCZ3FiYUxCQkNlcURCQm43cVhXMnE3ZTB4UV9qczhuMFYtaHlOTS0tNzRsUA?oc=5",
+   "summary": "Matthew Sigel says the first Solana treasury company has capitulated Crypto Briefing",
+   "published": 1797950457,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "4ab9acff3e55d9b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2320ca770375eb6a": {
+   "title": "Ripple's XRP Escrow: What Happens to 30.8 Billion Locked XRP in 2027? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa05ZZzlOeTkyVkRTR2ktNjhROHhDaDY0bHZlVTFNTW02azYzZlpUU01rVFJ0NExJcEZINlZ0OERGWkZBWHpVdmU2MWZxUlB4X24tQWpBQWRxTUtRS1RDcURVUld2MndvaUl6MFB4WEM3a0FSVTYySE9WOWplZDRPWGEtX2RvVjN0czFYc3dzVTBya01HREs1UUhTTQ?oc=5",
+   "summary": "Ripple's XRP Escrow: What Happens to 30.8 Billion Locked XRP in 2027? Coinpaper",
+   "published": 1797950770,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "2320ca770375eb6a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c32c1c860999b143": {
+   "title": "Dogecoin Bridge Exploit: Attacker Mints 2 Septillion Fake DOGE, Steals $4.9 Million - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDlpSUtSVi0wd2o2YUpVOHFZM09vSVpkcTF2aTB0ZUh1RnNmSFNLUGZHRHdXNTVYZVBDeFRQQUY4SE1JQTdnSGEzc0JlVFBOY1NzYWpaYXhkeHRUM1hULWUxWDdDckdsWTdaQk5IaklJV2E5MC0ycXpqZC1lR2gzVmx6aE4wTlppcHk1RXJKdVZJMmdIN3lvVTlPbXhEMWhGX3NUREZkM1NUYjhrWjZsdTlCTTJ0dUFMWUE?oc=5",
+   "summary": "Dogecoin Bridge Exploit: Attacker Mints 2 Septillion Fake DOGE, Steals $4.9 Million CryptoRank",
+   "published": 1797923413,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "c32c1c860999b143",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "dc4ba32003d44898": {
+   "title": "Linedata adds self-service portal to Ekip360 lending platform - The Fintech Times",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnRJeDZZcTk0MV9DV3djMGh3NkF5OEZySm41b2RZMWtNWll2OXdDM1VRYnBqUS13M2txVmRSNmpfVGhpWUpJNlQwSEhrOE5UbE9feTFWRUJWdERiYV9nMVd3eG54MzRIMDJHeGt5NEZ4YWctNnl1QmNmOFlQSFRWV2VfNklxbjNvVFk3YklyS2lxemxwTEhjUHBR?oc=5",
+   "summary": "Linedata adds self-service portal to Ekip360 lending platform The Fintech Times",
+   "published": 1797950822,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797951085,
+   "id": "dc4ba32003d44898",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "054c7b8f910c6d57": {
+   "title": "Why Nvidia stock is down 5% on Tuesday? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXNkxFZnVsTHlHNjkySWdPbEJVRkVfOEUzZ3BHcGhuUEY2Q3NhRTl4STRpdkhGM1ZpVnFzWG9PcWx6NHZFdm9Qcm9EVHBtemNsaUdTdl8tNkZnZ2dRTDVyVlBqejhLb3FXNjlmVkhaTVFUZy0yTC1fNGJib3ZiZw?oc=5",
+   "summary": "Why Nvidia stock is down 5% on Tuesday? Invezz",
+   "published": 1797950663,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797951085,
+   "id": "054c7b8f910c6d57",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a1e5dcac8fa7638": {
+   "title": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak - Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBETnNCVW4xLWdMWERKUFRuajR0Nkw0NGllTXBldFJiMzFhMzJWWXB1RVhrcDgzLXdrb1htbF9rNFk0S2ttRVBkNlhhTGVYMzZ3d1Y5ZWFOMlRka0lUVmhmbnlGaHZkVmE4Y0UyYjdTOEs?oc=5",
+   "summary": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak Sun Sentinel",
+   "published": 1797949880,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797951085,
+   "id": "2a1e5dcac8fa7638",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9b31c7522dc51cdf": {
+   "title": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - San Antonio Express-News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTlJqRTNTVl8tTDR6Z3VyZ3NBM2ZabkdVVTFjV0ZUQzRFMkF0em1qWDhaSlZuMVRSd0MwV0FFRUMtTm1yV2paVmx5WDRaVEN0MVhoTUE2ZHQ3NGx5S3E2aGhSUU5uTjVnXzQ0Ny1uX3ZIUjZYS2xyWWFJQ2ZhZzJzSWVtRVBrbFZ3TVY3b1FrUk5oaXRjbng2X250d3ZzUk81eDdiRXJ2aFIxNUE?oc=5",
+   "summary": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak San Antonio Express-News",
+   "published": 1797950752,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797951085,
+   "id": "9b31c7522dc51cdf",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
