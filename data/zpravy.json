@@ -305,25 +305,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9def1d9017d73dcd": {
-   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "summary": "Federal Reserve raises interest rates, citing persistent inflation Mahomet Daily",
-   "published": 1797769904,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797774075,
-   "id": "9def1d9017d73dcd",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6e2b38231b9e8ffa": {
    "title": "Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1FnVnJlaWFhbTNHY3o2TUpmVGh6TE5VZk5MSU9RdFRMaXJ5ZHBQeWtVcFNmX0VWTFdoOF9UTHloOHRhd3pBclYtNkFXcmdJOUNiMmJIc1YtMlhvdGo4bk9Dcm5NYi1qbmx2TF90aVhPLU1UNjY4WVE2M1NtcUFUYW9yYUFTeThtelZTU2M2ZVk5RWhjMkJiY3NB?oc=5",
@@ -30649,7 +30630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c0c5b9f2139c1247": {
    "title": "Ethereum Devs Lock In Post-Quantum Account Changes for Hegotá, Set Aside 20 Proposals - unchainedcrypto.com",
@@ -31645,7 +31626,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2f0950af1142bb00": {
    "title": "What Is Going on With AMD Stock on Monday? - Benzinga",
@@ -31986,7 +31967,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ecbedfad776ddc11": {
    "title": "Nvidia Increases Share Repurchases By $150 Billion - Baystreet.ca",
@@ -34809,7 +34790,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "72392fdb4af74848": {
    "title": "Why are NVDA shares rising today? Nvidia stock rebounds 23% in six days, adds $700 billion in market value - The Economic Times",
@@ -35329,7 +35310,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c1c05c505e20ab1a": {
    "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
@@ -37933,7 +37914,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8e6c42dc135feead": {
    "title": "'The Knives Are Going to Be Sharper,' Says Dan Ives of NVIDIA's Washington Fight. The Stock Is Up 11% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
@@ -38062,7 +38043,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "13277d7e17a6951c": {
    "title": "Ethereum Price Prediction: Can ETH Recover From Its Nearly 70% Crash? - Coinpaper",
@@ -38328,7 +38309,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "534c2ea73f58c448": {
    "title": "Nvidia stock was once the tech world's darling. Now it might do something it has never done. - Mashable SEA",
@@ -40523,7 +40504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bdb330413f8acc71": {
    "title": "Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? - The Globe and Mail",
@@ -51926,7 +51907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "afd2c5eec84bb571": {
    "title": "1 RUNES to BNB - RUNEWORLD to Binance Coin Live Exchange Rate - Bleap",
@@ -52123,7 +52104,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d4adc15ee6eb629a": {
    "title": "Caught Out By NVIDIA's Fall? Here's What Bears Saw - Yahoo Finance",
@@ -52663,7 +52644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4585c1cc1006e1e6": {
    "title": "Dogecoin Price Prediction: Can DOGE Clear $0.05 After Bridge Exploit? - Coin Edition",
@@ -55246,7 +55227,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "31acd94fab68b10b": {
    "title": "January's dispute season and the first-party fraud it reveals - The Fintech Times",
@@ -56786,7 +56767,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a25e3736237f4bde": {
    "title": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills? - AOL.com",
@@ -57597,7 +57578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dd1371f6f537d577": {
    "title": "HyperScale Plans 1.5 Million USDC Purchase of 1,000 Crypto Miners - www.tokenpost.com",
@@ -58517,7 +58498,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "169e6b4d5ea0dfa2": {
    "title": "1 ETH to URG - Ethereum to United Gold Reserve Live Exchange Rate - Bleap",
@@ -58612,7 +58593,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6545320ba8e8dfeb": {
    "title": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI - Yahoo Finance",
@@ -59989,7 +59970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "764d9ada49a9d58d": {
    "title": "Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet",
@@ -61028,7 +61009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5fd7ba69ce6192d4": {
    "title": "Key facts: Aave USAT borrowing went live on Ethereum; V4 active loans nearly doubled in Q4 - TradingView",
@@ -61444,7 +61425,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "521b81f839c7e617": {
    "title": "Cardano price: Constitutional Committee Rejects Mesh Treasury Request - AD HOC NEWS",
@@ -61686,6 +61667,499 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
+  },
+  "e293439dbd7736e3": {
+   "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+   "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+   "published": 1797942110,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "e293439dbd7736e3",
+   "score": 0.482,
+   "words": [
+    "approved",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f277fdbfe3728d29": {
+   "title": "Apple Patches iPhone Flaw Suspected in Targeted Attack",
+   "link": "https://thedefiant.io/frontier/security/apple-patches-iphone-flaw-suspected-in-targeted-attack",
+   "summary": "Apple credited researchers at OpenAI and Citizen Lab. One said OpenAI’s GPT-6.2-Cyber helped investigate the flaw.",
+   "published": 1797942761,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "f277fdbfe3728d29",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f9762c1900922a8": {
+   "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+   "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+   "summary": "Fundstrat’s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic’s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.",
+   "published": 1797943020,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797943283,
+   "id": "1f9762c1900922a8",
+   "score": 0.245,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b463c5df737cd86e": {
+   "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+   "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+   "summary": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
+   "published": 1797942660,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797943283,
+   "id": "b463c5df737cd86e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebb61a9d215d5be1": {
+   "title": "Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMV83YlFrcWZHdjk0aG05Z2FLTzBST3Y3eWFiTE5QUE83YW9xUGw3TWgyckplSmtNR25YTDJnWnkyYjE5bG9BbGxLcFlzRkVXYmNKYUs4TDNLazhFNWtmbW9kbUVndTBIbHFPZjRaa05qZ1QyOHpNb1RvUXJDSHRJclk1Q1VkODBVNGlzYTBuX0ZVeFpEMXM2bTlTQUtsUDBadlBibVRSOVJzN3puZGhnUVlvQ29oY1NENEtsSEhiZw?oc=5",
+   "summary": "Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC? TradingView",
+   "published": 1797941335,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "ebb61a9d215d5be1",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5a87063aa1b3a5c": {
+   "title": "Crypto ETFs Record $193.5 Million in Outflows as Bitcoin Funds Resume Withdrawals - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlhUdjcxRG5Xb3k0MUF4Wkx4RGs5X1lERDh0em52dndPWGI0R1Y0RkFqT0g2NVV1cWRrSy0wblVEM3J0ekFjR1ZSOWE5RktKYjl6WXd3TmkwQjlkMmN1cXBneWo1MktELTFQbW5JNmVYc3dYNU1Rd05VNlV5X0t1Y216S01KWU8tNU0wM2FueEZGc1R3MS1YclZMSm5ZV3pVbXI1ZEFVb2NDUQ?oc=5",
+   "summary": "Crypto ETFs Record $193.5 Million in Outflows as Bitcoin Funds Resume Withdrawals FinanceFeeds",
+   "published": 1797941300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "c5a87063aa1b3a5c",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bbeea417c39a9fd": {
+   "title": "5% Of Ethereum Supply Has Bitmine Immersion Technologies (BMNR) Looking Cheap Or Risky - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmxGZFFFbmRNNnUxOU1WME5IeU1sOUM2TUNaVk5OQ2xfTzk4Z3c3TWNBZUFjLVpMclFCZDZxSTJMMVJpZ09vVXNnQkpXeVQ0V09zYTJmOHlZWjVpd2dPTklrbDhJVUtFeVBMZ2ZBQ1JLRDVtOWR5ZmVVQkFvZFNJXzhTc1BNdmo3ejBwSnVERnAtMjhZVGN1aEVldFRkTTNaU1E?oc=5",
+   "summary": "5% Of Ethereum Supply Has Bitmine Immersion Technologies (BMNR) Looking Cheap Or Risky Yahoo Finance",
+   "published": 1797941452,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "9bbeea417c39a9fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a5e9106e6184cab": {
+   "title": "Beyond Ethereum: How TRON Became the Powerhouse of USDT Payments - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXZWZWdtb2l6YVNmTkdoN3I4QTVCVEx3bHpMSE5GUGRTYVRCeHoxcFV5YzZEcDEtZi01dFl1ZnlzQVRHVlNIanZIV0tjcUR5OFVBTHkxVXRmODBucUpvdTYzUHAtN0Vkc0E4VVMzTFh0dkZncjFUWlpSY0VxY04xbk9EbVlpYjJwVFRJRmpQQ3lnMXJqV2sxVmtocWFERmo0OWU5bWl3?oc=5",
+   "summary": "Beyond Ethereum: How TRON Became the Powerhouse of USDT Payments Yahoo Finance",
+   "published": 1797940938,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "7a5e9106e6184cab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4d4b9fad2e342461": {
+   "title": "Why is ETH falling despite spot ETF inflows? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd2wyeHRrUmM3RUFHQkxqRWtfOEZsRmVHT0ZZV0VjTzh0UlFPb21Ba2VvRHZHQ0tWSlRlTE1PbW85X09xa0JIRHNqRGhtdkg2ZEdCbUlHenZSeEtkWnF3TmpOUlJ0cmlyN3ZTSmpaQUt1RlNzcWhOUVF6NUg1aFpSRlRNNmhib3FMbHNfdTF0VDhNYjNlRXBrSXdLeGJhbENNUUd3YXUwNjZHWU1ORlh4UGtLd3Btd3Z1LURXVkpTWmNOSzIzQjN6WVdzSkh6WkxfbEppTjJxdHhpVjA?oc=5",
+   "summary": "Why is ETH falling despite spot ETF inflows? FXStreet",
+   "published": 1797942424,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "4d4b9fad2e342461",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "32c584d9b04043e5": {
+   "title": "Russia’s Lower House Passes Bill Imposing Up to 5 Years in Prison for Illegal Crypto Mining - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50bVdjbWF4X0NhbkY5WHhpbVl2MXYya2NGRWUwQnRRY3NlNDdOamNCVHdPZ1cySzFhTFdiYXpoc1N0cnZtRnRVXzdpcU5fZUkxcHc0OA?oc=5",
+   "summary": "Russia’s Lower House Passes Bill Imposing Up to 5 Years in Prison for Illegal Crypto Mining bloomingbit",
+   "published": 1797942622,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "32c584d9b04043e5",
+   "score": 0.0,
+   "words": [
+    "lower",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c3c22f801041eede": {
+   "title": "XRP price falls below $0.75 despite whale accumulation and Ripple’s Dubai regulatory boost - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWGFvaDRsaFBrUHZRWkdVSEN2azZMeS11ZmlPRkl0NDNJOVMtdXdhMXdwWlUzSjNSWC1SdkZya1JqT0VPVmt1RTRhb2pBV0VUWi1zbEhUM1FQSG5LREtyZV8xMlBhVzFpM1pEaWw2aTRfdW8xWEprQjFfRHIza1U?oc=5",
+   "summary": "XRP price falls below $0.75 despite whale accumulation and Ripple’s Dubai regulatory boost Crypto News",
+   "published": 1797942511,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "c3c22f801041eede",
+   "score": 0.0,
+   "words": [
+    "accumulation",
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae1138716b527ce2": {
+   "title": "1 PN to XRP - PixelNoise⁠ to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YU1JTMHR3Q2Z5NHlhcjBBOEpINWhGa2hJVmhfQi1LQnFuMkJxY1VRYXBPdUVrdHZNdW1oZXNXdHR6ZWR1Z1l1WWtoVjVhSUdwSjhmVGtWYjU?oc=5",
+   "summary": "1 PN to XRP - PixelNoise⁠ to Ripple Live Exchange Rate Bleap",
+   "published": 1797930515,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "ae1138716b527ce2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "aa8c5d1efb82f637": {
+   "title": "1 DOOMSDAY to BNB - Marvel Avengers: Doomsday to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaUWVqOVpWOTZkcTE0OTNSWXBsQ1N2SGhodGs4WnMzc1VvQmJ5UmFkVUg5T3NUNTZHWU5QOC15dGlxSzNreTk4SlpwdUQ2RVI1RVJMZFNMUTN3R21hNGswOGRGQVc4UTFrelFCU2JnVjlBQVBHV1E?oc=5",
+   "summary": "1 DOOMSDAY to BNB - Marvel Avengers: Doomsday to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797921288,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "aa8c5d1efb82f637",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "23833c845869f4d5": {
+   "title": "Cryptocurrency drops below $50,000 as Ethereum price hits new record high - www.the-sun.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQclVPUVE3MXFlT0xCRksxU2h0S2hodmI5Y0VObmZWQ0xBZjlpbDBOSjM2OUo2cHF2VnpJTWhQTXRZemhwUkNCVFJxc1lYZWl4YUlwdjdld3hYSExSMHZWLWtaaVF2bGRYR0l2NlFtdVZjUmlZenZhNzM4dmhONzRTLWl3S19CVlpIeGc1TlZWdm9BMkJ3cUExNDFKS2tUM004WmZzaS1LMkVhc1piYTdYSjFGMnIzYlB0dVZqS2lkRWE3T2hQVmp5RTVub3hBUUZjaWc?oc=5",
+   "summary": "Cryptocurrency drops below $50,000 as Ethereum price hits new record high www.the-sun.com",
+   "published": 1797931695,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "23833c845869f4d5",
+   "score": 0.635,
+   "words": [
+    "drops",
+    "record high"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d9d191cedaa5e20d": {
+   "title": "Bitcoin Price Drop Could Signal Trouble for Stocks, McGlone Says - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUHNRdU40bmJFRmVKLWpCSlJ4elN1Ums0Sk1aYUNXVGJVNloweldXT1YyZUFyeVNzZHd1T2Q1eGF2Qmx0dUVPQTJWb0I0Q1Q0bzZCYmhIazQ5emk4R0JDUUc5N00wMFFBbHhsWHNWelZlSmpydk1xMmtEbkVFRkFyWjU1WjFpZDhVeGdoNw?oc=5",
+   "summary": "Bitcoin Price Drop Could Signal Trouble for Stocks, McGlone Says CoinGabbar",
+   "published": 1797942420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "d9d191cedaa5e20d",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "472ca6047f34e478": {
+   "title": "AIVON Network Ambassador Program: Who Can Apply and Earn Rewards? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1FRWszdWZIWTE0NnV0REJ3V3EzNUdCR3E5UVh2S3lpTl9vZGpDazlWXzlINGwxZVpQTFJhMDFpd3JCT3d6YjRjWWlnQk5mNVBjbVlySUJUWEdnMXlqMzhRRUk1UTBjZWdLYy12VzdId0gxSWFXdnQtZmpSTTZ0bG5RNjdvUkt5R3BIMQ?oc=5",
+   "summary": "AIVON Network Ambassador Program: Who Can Apply and Earn Rewards? CoinGabbar",
+   "published": 1797942900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "472ca6047f34e478",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "58de05c4aec0b2a4": {
+   "title": "TURBO Price Prediction: Why Futures Selling Is Threatening Recovery - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pZDJBUmZIWEhqU25mNFJQRF9MY1l5NFowZ1FoeTQ4eC1SZ2hfV1dJOEFCQTd2LXdDdDM5MWhwNWh4eTY0eFdhQ0xsMmpjbnQ4dF9IcXliMkp1dXA0TElqTXZ3?oc=5",
+   "summary": "TURBO Price Prediction: Why Futures Selling Is Threatening Recovery CoinGabbar",
+   "published": 1797942660,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "58de05c4aec0b2a4",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "963eeabded14f00a": {
+   "title": "Stacks Post-Quantum Vault: Testnet Live With Two-Key Security - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidC05Z1dHMGpjOGNUeUVCT0lMeHVVVnZtZGI5ZmY4cnhnRnZsTFpxMkhpdTV0QWd6Ym1zYXZmem5UbWpuZlUwbHo0LVNWOWdDUFg0aDZRdm9pSlhKdnlYN3gyOWNPUQ?oc=5",
+   "summary": "Stacks Post-Quantum Vault: Testnet Live With Two-Key Security CoinGabbar",
+   "published": 1797942720,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "963eeabded14f00a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b04ed7618dc86fbe": {
+   "title": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11QngtQmRYdEFETGQtVXhldXZkZzFERUJLTFBwMmNBZmM0VG1wWHBkNzBEWTRJdGpaWnNDa2ZldzdmUHhnZFg2TndFbEg1UklvMXBveHVod2NTZWptVmc?oc=5",
+   "summary": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) Bybit",
+   "published": 1797897600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "b04ed7618dc86fbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99307bd580e97957": {
+   "title": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP - The Fintech Times",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMWNQUk9KOHR2UG56X3dFTVBYbmZqR3Y4aU5od2VDMDRNcXFUdHBxTm9zcnBUMnJTdERQZEItOVltanNXYWtLX1c4OU1MQXB5MDBuNlRraFhfQTdxTTdlUHNyLWNuTHpJUklTTURWSGxJZW84aGhodVE5YmhLUlRvcnFQcTItaDNhek5tYWk4SEtBelF6clc2bDN0dkIzZw?oc=5",
+   "summary": "OKTO Payments brings Pix reconciliation into MarketUP's retail ERP The Fintech Times",
+   "published": 1797942722,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "99307bd580e97957",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fefd48649bdf2ce7": {
+   "title": "Serdis and Inventi partner on direct payment access for EMIs - The Fintech Times",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVNuMUJwbFotWkRMcWZOZlhHUmtHZVZJSlQwRVBBbl9DbUJ0TXhEeVFhQl9GSEdoZjFjMFFsVTZhanl0cXlwVklxRWlyVGd4SExPcDFRX3gxSjdXOEtqbTVQQXBWTldzNjFFRnVlS3lURnNwZnZLNTNYLWhxX0RqaVI1YXUzN3pySG5MQ0trR0ltRXg1?oc=5",
+   "summary": "Serdis and Inventi partner on direct payment access for EMIs The Fintech Times",
+   "published": 1797942722,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797943283,
+   "id": "fefd48649bdf2ce7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ba87070cd07d694": {
+   "title": "Nvidia, Broadcom, AMD, Anthropic, and More Stocks That Explain Today’s Market - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
+   "summary": "Nvidia, Broadcom, AMD, Anthropic, and More Stocks That Explain Today’s Market Barron's",
+   "published": 1797942900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797943283,
+   "id": "6ba87070cd07d694",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "674d49efbdfd4566": {
+   "title": "Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWXhpUmItQXJjeGFJWkVhQnBESF9WTlk3RzQ5THhHS1ZDTVU1QnB4VXRKWDByY0lodDNvTGJxZHVUVFllejhqZ1EyTHh0S0RTYngwOVhTbFRsTEN2UlBYSDNMbzZNTXV1a2l4TFhNUFhYc2Q2Y2NLaGt6R3o2ZTZ1bXNmaE5idVFSeksxTU84ODRDTWIzRlNRZl8wRVFkQkZxcVRDS0Fva3J4LTY2MUR5QWtQalpRN2VnNXVhNm1hZ3FyUUdTQld3T3lCX3VXUQ?oc=5",
+   "summary": "Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says Yahoo Finance Singapore",
+   "published": 1797872108,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797943283,
+   "id": "674d49efbdfd4566",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cb272caf4f7c8399": {
+   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcHk5WkdRMlg3R19oLW5HNUdCM3lEVExMY2xyV0FZTlBzVEdmSEozUlhMRmpieFQ1d3pXT3FUWWdRWlZXZnA5MnFQSTVjamtyTHRzYzYyNXJ2VnhvU2VMQlVnMXZqbXJJZ2NYZGh2MnU0ZGczdHg4Zi0xejRTVlctQkphY29YMEZWTmV0OU5mbzNSMGlSZzR1b0JxVjlyVkxNbGtOY2U5dFpWcEozajc5MEpJeUx1OVVLY3BNQkpDQ0xSYVpDRDhaUE1Qdnh6SUphNm1nVGVTODZYaHY5czZZZHlSMjMzMXdCUTlZ?oc=5",
+   "summary": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. MarketWatch",
+   "published": 1797937020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797943283,
+   "id": "cb272caf4f7c8399",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9c48db626ce34652": {
+   "title": "Nvidia Peer Looks To Ring In New Year With A Breakout. These Clues In Focus. - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT3dRTHBmRnYwTk5vSVNlel9zc1pFYTlQZVJZenRHWnVybjRwQUdITk5yU2VhbmZwUjM0RXNENzgxZGRWeXEzTjFsaldFUWQ0WWptMi01Q1lDUkJQcXBITVpNbjFudWZZaE5UWWlId0xZMFlscG1HMUpmY2J3WVZYMEo2TEl2UWFiWkM4T2RXb1h6dVpzVC1pbjc4V2Y1Vll0NVB6LU1CQTV4MDRyaEU0d0ZTY1ktMGZYNnNfb1hYNUJzbGw2ODRfYVNKcVFhcVJCb0IxZVhB?oc=5",
+   "summary": "Nvidia Peer Looks To Ring In New Year With A Breakout. These Clues In Focus. Investor's Business Daily",
+   "published": 1797942120,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797943283,
+   "id": "9c48db626ce34652",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a2351ec4e763973": {
+   "title": "Kevin Warsh May Kill the Fed’s Dot Plot. It Was Badly Wrong in 6 of 14 Years - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWMyZGdDVjhmWXI2bmI4U2x1LXNpSFVKYmZvU2c0RWo1TmVSeDkteFFNb1JHdGQzdmFpZGQxRF8zOGtEdFV5V2d2SjlLS01FanZhWmI0VUExS3FJVzZzOFFEcGRHS2NuZ3cwbmY5UHBWVmdkSTl1M2VaSkY0SDVTREhYSURQcm5XbVRsYmJnV0JPMk5VQzMzN0FVS2hfRklFZnM2bFNPY3ZMYkpoa2ZQek9jNmpON3hLNXc?oc=5",
+   "summary": "Kevin Warsh May Kill the Fed’s Dot Plot. It Was Badly Wrong in 6 of 14 Years 24/7 Wall St.",
+   "published": 1797940920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797943283,
+   "id": "5a2351ec4e763973",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
