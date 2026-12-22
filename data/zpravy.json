@@ -1,41 +1,5 @@
 {
  "articles": {
-  "38129c5935466a3e": {
-   "title": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOXVhdXFIaDBsZnhHV24xeEt1RTlaTThpVExnM0lYOERodW9TUnNGbV84eU9HZ2pZSjFva0FIVXdMdHhIVlRNZENFNFpiWk5kSUZScWZlSDB5eG5iQUQ5TWRwZlliYW1uOVVVcmlXU2ozR2RDaE1JbERrMW9Xc0c0TGkxc3gwLUVFSEdZVC1STWxkWWU2UFgwMndJaE1tRWtyNzJBQjF5eWVJcHAzakd1NVV2UnVoZ2hILXFGdi1DNVJUTGNyT3l3dWw4ajhmT3NXeGYzT2FqWVBjTVFWejhUYTNRSFdOTFBjTnc?oc=5",
-   "summary": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? The Globe and Mail",
-   "published": 1797760327,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797760897,
-   "id": "38129c5935466a3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "b664ca8b04e9b719": {
-   "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5",
-   "summary": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. The Motley Fool",
-   "published": 1797760802,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797761455,
-   "id": "b664ca8b04e9b719",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "00dc3527b3e4c5d8": {
    "title": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGhOTkhWcGNSQ0JYSC04eHZNQXM2cDdlTjZBQm1GVnBmaWNZY2RvOEFkeFQ1VVpsZXBmc3NsUVJrQUhuTnpIcjR3d25Ub1B3WnlhY0pEWkZ6bTdJZnhrdWZoYVpYazhqVDRHeDZGbEk0c2lzRHViZGtjREctUW5BTjh6ZThGT2ZLZ21NU3l1YnNWeUdhZVlaTEJR?oc=5",
@@ -270,25 +234,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec6b71582852b720": {
-   "title": "Ethereum's Hegótá Fork Finalized: Wallets Can Retire Old Keys in Q1 2027, Migrate to Post-Quantum Without Moving Assets - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DQzI0RUE3OVdiMzNvbnBzd0tPc0J0alhtaEtlYjc4ejVsTE95dXVCcUhxQ2M4cUN6WEc2Z1ZVRWJYMTVwa0hrT0x6SVllWFlfZ0JuX1c0ckJ0YTlnOWZpYmRlYmZtTV9wLVVNZEVyZmk0UXZxYWc?oc=5",
-   "summary": "Ethereum's Hegótá Fork Finalized: Wallets Can Retire Old Keys in Q1 2027, Migrate to Post-Quantum Without Moving Assets BigGo Finance",
-   "published": 1797760500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797762681,
-   "id": "ec6b71582852b720",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -615,25 +560,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "021023fa8c581088": {
-   "title": "Ethereum Wallets May Gain Quantum Safety Without Moving Funds In 2027 - Mena FN",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUJWUXFNbU1XWXBuSWU5NE9icEFkeFNqTDBjZGRvZFREaVRXajN0U3ZUeTZzeUtGWjNuand3YjRwb2x3ZGExT3BlYUpOdTB3Y2IxMWhJRDc4bk45a2pyQjBVWS1vb1VuTjNyYzJ2T1phenlIWUZSNlNGQldRaW81a1NEQmZ4TVUzU0ZBbVJtZWJOTENIM2VwTzR3NG5GZzZo?oc=5",
-   "summary": "Ethereum Wallets May Gain Quantum Safety Without Moving Funds In 2027 Mena FN",
-   "published": 1797760811,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797763867,
-   "id": "021023fa8c581088",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -1149,25 +1075,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 10
-  },
-  "0277b367fa62bd36": {
-   "title": "MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026 - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9URU96cHlfV1JkNXpzWFZKTlI1elROcU4tTEdEOC1adzhiMFNsei1ITUJJV29EbGkwT3ZKbklnb1RCMklLZ0hYcU9ucnBWS0QwdXE4Qk9OcDI0YWNmMlcxNDc2SkRwdUJ2OFpENHlGYVdNbVZEWlE?oc=5",
-   "summary": "MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026 BitKE",
-   "published": 1797760850,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797765673,
-   "id": "0277b367fa62bd36",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "83b72439d1490fde": {
    "title": "1 FCR to SOL - Filipino Crypto Reserve to Solana Live Exchange Rate - Bleap",
@@ -4039,26 +3946,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "76d38c82b5e4819b": {
-   "title": "Gold Prices Fall Nearly 2% After US Fed Rate Hike: What It Means for Gold Buyers in India - LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sM3NNM0pobHAzM0dlRF91bWc2Y0E5c0FveGZfRmdMejljMGRJT0dPNHlpdjNqOTV4T1FxMjFqazlxWUIycTlzeGk2NVB6SWljRVE5ZHJkSl9nelVfMG1CSTR0WnNBc2pucV9hN1RYQWo4Y25VMWhwcWlJbw?oc=5",
-   "summary": "Gold Prices Fall Nearly 2% After US Fed Rate Hike: What It Means for Gold Buyers in India LiveChennai",
-   "published": 1797760439,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797778890,
-   "id": "76d38c82b5e4819b",
-   "score": -0.929,
-   "words": [
-    "fall",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "5c23c34e31918b8d": {
    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
@@ -4694,25 +4581,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9ad63d783b54a098": {
-   "title": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX1c3UjFIcU5LelFWQVVhSEtJVEpPR0VpNzdxV3FfMWtNX09WdlBOaFU4Rk01WUc3QXNIWVpFNDBmZWJNQ181bnFwQ1FhZTlxLS01MTZlNVdOYXdGQ3B1MnhhcGtvZ1Fab25wbVRwc1U5MkVoa0FIZnB2U1BoME45OHIwdGpNemhOa2x1Zm5ucTBrcEZQcHJqWGZVcGNoZkd5Ym8wTExTZVpJNUEzcnZvVlhxY3V3WXFZQk55V3R6emZXZUlObklRa1NJanBKcVpZNFE1Y0Y4VVZ1ZjJvZUlmc0htWGlFdVpW?oc=5",
-   "summary": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? The Globe and Mail",
-   "published": 1797760401,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797781275,
-   "id": "9ad63d783b54a098",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "1e2a5ee55cc9d2a3": {
    "title": "1 AGENTS to SOL - Email Agents to Solana Live Exchange Rate - Bleap",
@@ -12728,25 +12596,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "735bc182d0273f50": {
-   "title": "1 MARIN to BNB - MarinCoin to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrS1ltazAwOFRyNVBNcWFMYVc1S3J5MzVCdkJTZDRpa3lRZ3hJTUQ4emtkVHBIeEpZdnBIQXZyc1lJcUtlWkJDMnNCU1NLSHN3T1dOTnZ2c08zT0Vs?oc=5",
-   "summary": "1 MARIN to BNB - MarinCoin to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797760288,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797814269,
-   "id": "735bc182d0273f50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "cc8c37606fd684e0": {
    "title": "An attacker allegedly exploited doge.gay’s brid... - Pluang",
@@ -29498,7 +29347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "0e2cbce6211fea23": {
    "title": "VANRY Seasonality - CoinGlass",
@@ -30716,7 +30565,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7e7faa4376e25d8c": {
    "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - TradingView",
@@ -32793,7 +32642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "0cc9598b110de432": {
    "title": "Ripple Forecast: Selling pressure drives further XRP losses - www.tmgm.com",
@@ -33610,7 +33459,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "bc57455ff857f7fd": {
    "title": "Bitcoin and Altcoins: Market Overview (December 21, 2026) - Koin Bülteni",
@@ -34339,7 +34188,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f9e0cd2f69663cd3": {
    "title": "Hong Kong Tightens Rules on Crypto Broker Withdrawals",
@@ -34609,7 +34458,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "22374866c47a775b": {
    "title": "1 ELFONT to XRP - Elfont to Ripple Live Exchange Rate - Bleap",
@@ -36040,7 +35889,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "e6be942a0b97c854": {
    "title": "1 BNB to SF16 - Binance Coin to Starship Flight Live Exchange Rate - Bleap",
@@ -38505,7 +38354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "e7a20a4a6373cffb": {
    "title": "Dogecoin Bridge Exploit: Attacker Mints 2 Septillion Fake DOGE, Steals $4.9 Million - Coinpedia",
@@ -44836,7 +44685,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "291f6a3e9c972a04": {
    "title": "1 URG to XRP - United Gold Reserve to Ripple Live Exchange Rate - Bleap",
@@ -46391,7 +46240,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "36b106cb23fcb63b": {
    "title": "Ripple XRP Price Slides 5% As Crypto Market Burns Value - MarketForces Africa",
@@ -56989,7 +56838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "7223583bcfb3d3d5": {
    "title": "[Breaking] BSP, SEC Launch Joint VASP-CASP Framework to Tighten Crypto Oversight - BitPinas",
@@ -59050,7 +58899,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "11442ecd51981810": {
    "title": "1 EMBERVANE to XRP - Embervane to Ripple Live Exchange Rate - Bleap",
@@ -59230,7 +59079,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2683cec9604655ea": {
    "title": "1 ETH to CATMAS - Ethereum to CatMas Live Exchange Rate - Bleap",
@@ -59249,7 +59098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5035d03c851d3b89": {
    "title": "Upbit Singapore Launches Upbit Futures Paper Trading Service for Crypto Perpetuals - bloomingbit",
@@ -60123,7 +59972,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a2fd0e6e37c4904f": {
    "title": "A Dogecoin bridge attack minted two septillion ... - Pluang",
@@ -60217,7 +60066,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ad66d65c50f8717d": {
    "title": "\"A Ridiculous Half-Trillion\": Burry Bet Against Palantir and \"Safe\" Stocks - Oninvest",
@@ -60554,7 +60403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "c38c48c5600b7533": {
    "title": "Convert 0.01 DOGE (Dogecoin) to IDR (Indonesian Rupiah) - Bybit",
@@ -60647,7 +60496,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d2bc42cb0e507c84": {
    "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - Yahoo Finance",
@@ -60723,6 +60572,253 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "561664eaff03b8f3": {
+   "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+   "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
+   "summary": "Bitcoin ETFs have given back 13% of their first two years’ inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797933059,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797933698,
+   "id": "561664eaff03b8f3",
+   "score": -0.751,
+   "words": [
+    "crash",
+    "inflows",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "95742c363f3f55c8": {
+   "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
+   "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+   "summary": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City’s prestigious Upper East Side.",
+   "published": 1797933480,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797933698,
+   "id": "95742c363f3f55c8",
+   "score": 0.691,
+   "words": [
+    "listing",
+    "purchase"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a5eb8cb0075a914": {
+   "title": "Binance Ethereum Open Interest Jumps 20% While CVD Remains Near December Lows - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUEVVSjc5Z3RpcENYZTFXQ3d3TXdKemNmNHlVWU14VmlRQ1htTzBjMFdtN1dFQTYtSDdPb1ZMdkZZOG5nRXVHdUZuNmNwOUlQdElkU2ZBVWswaFJ6LVhqQm9RdVdXYTVvc0ZqTHZndS1oWkx4RlViQTlBRVU4d01tSHpwaVlqVi02ajEzSmZla2hkZzNmajJ5U1NkSV84YjZ1V2NjNDF1blRDYnk0MXdMdWhjLTdEMDNvS3JKMWczM2d4dFN1X3RhRUtxMHFiQmVFUEdacnBVdWhZaEhT?oc=5",
+   "summary": "Binance Ethereum Open Interest Jumps 20% While CVD Remains Near December Lows CryptoQuant",
+   "published": 1797926428,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797933698,
+   "id": "7a5eb8cb0075a914",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f06122bff40571f7": {
+   "title": "1 GOOSE to ETH - The Goose to Ethereum Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DaVIwdVE0R241bUpxM0tUSWVSdmtvV3JKTU5Bb3Z1LUdjOXRJQWFBSUZqSG82VUx2ZS16b1p6R2U1ZHJWcW1ub0tHU19ickszaU9fVHJMNndrTXpnenVsaTJB?oc=5",
+   "summary": "1 GOOSE to ETH - The Goose to Ethereum Live Exchange Rate Bleap",
+   "published": 1797930397,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797933698,
+   "id": "f06122bff40571f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "bc3e4bee3d750389": {
+   "title": "StageFive, Solana Foundation Team Up on Web3 Telecom Services, Pursue Stablecoin Payments - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTWpVWmZUN0puMTJOU09CRXdWWTJyRGZSZ3ZfR01Zc1NUM0h4U2J0X1J6bWhBVVUxb0xsaS1ZMU9FQWlUMzJtM2p5YmRyYmhVSVNYYQ?oc=5",
+   "summary": "StageFive, Solana Foundation Team Up on Web3 Telecom Services, Pursue Stablecoin Payments bloomingbit",
+   "published": 1797932907,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797933698,
+   "id": "bc3e4bee3d750389",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b643f5bad229942": {
+   "title": "Pumpfun App Referral Code 2027 \"NEW2027\" – Important Features and Tips for First-Time Users - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWxhM3pGY2pERjRRbHhBU2RybEQxSlYwMlBlbHZEQ2ViRUxUTHpyQkxtLVZRV0RyQU1jZjFFT1hWYUxLWlJTYzQ4b0UwSUdERVhKZHZxZTNNeUllQi1sSmZ6dHptLXlxSnZ2bm1UaDBpRWowZzFpN1dGbFUtWmtSODNBTXR2VnJGUzNHYXVEUGIyVFFfSnVWNk1YOGJLY0VXNkowYQ?oc=5",
+   "summary": "Pumpfun App Referral Code 2027 \"NEW2027\" – Important Features and Tips for First-Time Users Steady",
+   "published": 1797927131,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797933698,
+   "id": "7b643f5bad229942",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4c13be0c732c3bcc": {
+   "title": "Pumpfun App Referral Code 2027 \"Cashback100\" – Registration Steps and Essential Platform Information - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGdweGczZlhVZnVBV09MMzNMNzlQRXF5cjBGcEVTRHFIMGRQaklrYnQxRVZBNjd5QmxZVkYxMVF1dXI1UHRWZFFvRjJpR09LUUVRdGhpVmZiVFhRMXE5T3k5eWZhSlp1ZnA3LUZWWnVtaXB4VWtyRmhCM1daaVRfQXgwREJaaVltMWhCN0hKaWdFbnpmcWtLOGpTU3BXN05QX1ZXZQ?oc=5",
+   "summary": "Pumpfun App Referral Code 2027 \"Cashback100\" – Registration Steps and Essential Platform Information Steady",
+   "published": 1797927131,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797933698,
+   "id": "4c13be0c732c3bcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3c42d3f0ce3e02a": {
+   "title": "Avalanche Rebound Approaches $5.73 Hourly Level as Daily Trend Stays Bearish - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVFVpSnRhaThFeHZJR3hjbkFDTkQxeXZvY1pYTGt3X0s1N1I4NG9zR0F1dVhlcmc0cXIwUkdoRENPU0tIakZyR0VTMnFiTTR1ZjAydmxodVdLQQ?oc=5",
+   "summary": "Avalanche Rebound Approaches $5.73 Hourly Level as Daily Trend Stays Bearish www.tokenpost.com",
+   "published": 1797931532,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797933698,
+   "id": "e3c42d3f0ce3e02a",
+   "score": -0.149,
+   "words": [
+    "bearish",
+    "rebound"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "573b4586b7831bc0": {
+   "title": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbUQ4UU51cU1MNnI0enprLTZHMGFIbjhLS2hxbmtkYnV0RVNZckF0SjYwSXdKSFNMQW8zYXMtcDRmbWU4c2tDVjJUU3JJUDFVTkY0MEc1Ql9WbkpUWnV2LVd4RXc1VmNodTMzbnpkb0tHNVhfc2cweWpicFZFdzlPbTVCb0wwNnRDQUp4UQ?oc=5",
+   "summary": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills? Nasdaq",
+   "published": 1797932340,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797933698,
+   "id": "573b4586b7831bc0",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5cc548cde7da2278": {
+   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUdKSnpfeEVnMjV2Z1BiYjhZZDlGc1VkTzE1dXFnclZZclMyRWN2X3RyVjl3SnFMMm5HNGNSYS1xb0JudXNFSHZqR29UMlliNlNSREUwXzMtakllaWNOQjJQZlBoeUt4bGtaNDNURktBaWVZdjFTOXdaUFZ4OVRudTVXS3FvSzZlN1Fua0gtLUFWRmtEa1E?oc=5",
+   "summary": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan The Motley Fool",
+   "published": 1797932881,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797933698,
+   "id": "5cc548cde7da2278",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8feb9db33aeba221": {
+   "title": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSmRXZkQ4X3RpRmhEcV9fZVZvcFpHbHI0Y0Mzc2R4WXB2QnNfTGJ1R0VYTng2RjlscTJvU0pCSm1mLU1kZ3NlRERIOFdCUEM2MGhMNE9wWmJzRHYzSFMyRjNjYzRHWlZNNW4zUl9WLTl4UE1hbkxWYW5HRWZya3lBbGxQRlVYc0pOcHUyNE1yLU1KM1doaFFVenNlX0dXdExIOGctZFpYM2RfUmNadDJFRldRNFpEWk80YUdkQUtueHc0ZlJXbWYxdk8xSmQzUQ?oc=5",
+   "summary": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now The Motley Fool",
+   "published": 1797933062,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797933698,
+   "id": "8feb9db33aeba221",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d16b07f059663ae3": {
+   "title": "How US Interest Rates Affect Emerging Markets And The Gulf - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGxXY1pCYVEwV19mVHlkcTcyd2ZkSGI5UVVLZGN2T3poaUFyUTEzckNnVGRjODE2b1hTOEhaNnlLUG92YV9CUmV6bWxLRVlGc2wyT2tzUmQtcS05NHQtbnpLd2ZkZFRnaWhJbU5nNDQ5ci1fUDlnRzc0eEdyVVhZX2VaSzNKeXdINmZqVm5reEtYNmIyOVc5MmE2ZjhlZE1sTHlIQUkzZlpDempz?oc=5",
+   "summary": "How US Interest Rates Affect Emerging Markets And The Gulf Forbes Middle East",
+   "published": 1797933188,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797933698,
+   "id": "d16b07f059663ae3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e4f6a8014bcc23f": {
+   "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZTNFaWE4Y3kzcU9VcTVueGVicW5seFI0aTN0YnZnekRwWkxGSkdYNlFxUTZkTWNlVjBkaktMUzRrQ2V0MFM2YlNGWDVuU0plQnJ3a2h4aHdpdmZwa0h3OWpXZ3kyZS15M1Z6QXNHNm5ISGs3aHd3SFM3blIyT3BhelgwZ0RDeF93Q2FRNkdWbkxyeF9IWGs0czI0WGFWLUlOMS1yRFlDYjU1Z2JmU3FQVmFwb2I3Qks1bnhEaDA3RTIzRzJrYnRMWGlNV01wcVpQOGpCenZBTHdqRS1jc1Z2b253YVEyZkRQc1gtamUySV9kam5RckRPSE51VTAtWWZRalRpZm9aYTY4WU1SZ2Q2dA?oc=5",
+   "summary": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications The Lufkin Daily News",
+   "published": 1797852810,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797933698,
+   "id": "2e4f6a8014bcc23f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
