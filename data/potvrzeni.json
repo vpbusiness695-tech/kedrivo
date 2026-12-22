@@ -53,12 +53,10 @@
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
-   "since": 1797971477,
-   "until": 1797978677,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1797973200,
-   "confirm_price": 7.815
+   "since": 1797982290,
+   "until": 1797989490,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -103,12 +101,10 @@
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1797728354,
-   "until": 1797735554,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797982290,
+   "until": 1797989490,
+   "status": null,
+   "trades": []
   },
   "DOGE-long": {
    "coin": "DOGE",

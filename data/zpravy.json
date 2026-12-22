@@ -1,43 +1,5 @@
 {
  "articles": {
-  "e3781c88ffd1313f": {
-   "title": "USDT’s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBka1BKc0JncTNpN2EyVVBTWEdBM19JMkVabkh5OWlxR2lndUlQWmlaQUZ4YS1rbnpWUmZIRnlJd255OGcybUlQTlhsM0c1bEFCWmlCUld3VVdoUQ?oc=5",
-   "summary": "USDT’s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness? Cryptonews.net",
-   "published": 1797808833,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797809500,
-   "id": "e3781c88ffd1313f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "096997b1d03f8e91": {
-   "title": "USD.AI Shifts Over $1 Billion in Assets to Chainlink CCIP, Ends LayerZero Tie - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BcGpUUldrNXpXdFpJT2xTMWFpcHhpVXlFUEFwUkxKR0dmRUhSaTlzeGs5dDVINmkzeWoyRnh6ck9OWk5uTm93OWIya3FneGFBQUFzZ0p0X2ZHeDl3enpYTi1LWHF4TjZhWU4yQWR6YjNKN3c3Smc?oc=5",
-   "summary": "USD.AI Shifts Over $1 Billion in Assets to Chainlink CCIP, Ends LayerZero Tie BigGo Finance",
-   "published": 1797809100,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797809500,
-   "id": "096997b1d03f8e91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c508ce5e6d031564": {
    "title": "Senate approves new SEC and CFTC commissioners for crypto regulation - NewsBytes",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZzRlOXBibWMzZVhiaFlKTGg2UUdsQmwxNGNsSmo3TkJ3bjJydFJPZ2NGN3UxS3UwbEFOVUxvU2dqWVY3S1ZSSmVvTl80T1VXcGdMOXJGYWJxSDUwcTc0VDlfR0E1NWR4MlE3RlBST2NGVzdrX2g5VDNFWnhIMVQwQzUtSmxmWW9tLVE1UGUwbWlST2dydzktbmJLcFY4djRqYlJiZTNWM3o5TU5lOVhjdXdHaDYwSlU?oc=5",
@@ -55,26 +17,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "5f53e121a35d3ed4": {
-   "title": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0pWS3B0LXNNa0lxZTdzLUpicmNYNHV6VWkwZXlpNFkzR3Y2SWcwRGhWcm1jZkZWN2RRRElmYmxobnVqSjlnY1J6bnMxc1FiX3pzdVRBNjJ3NzNWN0pxTnZPUk15NHRHaDdrbUMxcS1BMkVTLWFiSnEwazI1UGlxRHdIcUFCa3VvMmlJWEplU3BCMEdnS2FqR0hIdEc1a0d4OW1ET1hhNkVCWTVKd2xST1UyaFZoSVJFUXZPTU5scjgzU3YwRDh1RjdEbEI?oc=5",
-   "summary": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms FXStreet",
-   "published": 1797808888,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797810069,
-   "id": "5f53e121a35d3ed4",
-   "score": -0.588,
-   "words": [
-    "hawkish",
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "4dd037f42a001aa2": {
@@ -321,23 +263,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "8315f64409b5729e": {
-   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXhBenFTOTJZTFFKTk1VV05ib0ZacjJQTmlreGI4LXpiX0FRRXM2Wk5wS2t1TS1lTUNSbDZtbEpoSzFqeGpVcmg2QTJJMmdmVlR1b2JuLWN6UXBOOEx4TXpyNzRfUnM1RTYxVzZmOTczdjlPLW9yanV1VmRNZkpQYmVsWXg2NzdLRkdBQ0UwNVdvb2liazVfRHJhQkhTeXlPSHA3Mk5KSTJ4dw?oc=5",
-   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? Forex.com",
-   "published": 1797809194,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797813054,
-   "id": "8315f64409b5729e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3eb228e501d7270c": {
    "title": "Gold Price Forecast: XAU/USD Bulls Look to PCE and GDP for Relief and Softer Fed Rate Policy - FXLeaders",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX0ZpQUlZSHhVRXVIVzJNUHVVM0tnd3BUaDZCTkpSYUZWSVJOLUJVZFhBRjFTUVdrX1BsbEJYV3VWU1dtb0tFclRWVV9ZcHVTaVdDbTQwNkQzRW9nam9uazhibXBqUjdpNGNlcnFqX25veC1PM2ViWEM4NGRQNG1tTjNOcEJybGdMNm45NWRVZzdWWWVRWEhNSGJIdWpCZl9lcTZsUDltYmhfeHQ0bGJac3c3UmpjZVhTZjBxTDFSWUNjY3k4Q3N1dG1ac2xwMnM?oc=5",
@@ -374,43 +299,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "1bc6b6a6e1c3f752": {
-   "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORmV3aGhEdXdQTWg4eGxjZGN4SVFBUE4yTWF4b0wwcTQ0Ry04NWRxUUo2ZFhQaFlhSXRRbExUb2tZSWNySjhqZlgxVzNyNUh6Q0g0S3dXbmNob3BITDc1enBPMnk0NElMSjBPQWF3YWNHdGh3aG0ycGQtRkJhalhLdzFLU01WWDh2eDZ6N1dOVlBWWkl1a1U2UDhxYVUzQTg1Q0cwaWJpVUI4ajNQVEExZDkzM05Wek1sMkd2MFZZNDRUX2NFS1htaFVIeXBTVGhKUndPa3dHWW5JbE5SQnhsMVVFc09BcEo4SmR5dE1HbkNUbmk3Vl82UFlQeWdSMWxYc0psNUVFZnpjeDMtT1FfVE9JalZFckNLZGhQNXRNRmx4UDhkS3cyZTh6MA?oc=5",
-   "summary": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 The Globe and Mail",
-   "published": 1797809436,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797813664,
-   "id": "1bc6b6a6e1c3f752",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d32574bca8d7cbb2": {
-   "title": "US Stock Futures Edge Higher After Wall Street Gains - BeritaJejaring.co.id",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CT1lTYm5ITUpCYzNETFBJNUgyRFZ2cXZoTHlTbjIyclM0czVPN1VlYzlyWHlNZU16R3pnZzVoLW5UdWxUNy1KYU1FamRWRmJObGxMT0tPVEZkTzQzLXBWS2hPOGlEa1J2eTRHb1JhcTJIdl9u?oc=5",
-   "summary": "US Stock Futures Edge Higher After Wall Street Gains BeritaJejaring.co.id",
-   "published": 1797809280,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797813664,
-   "id": "d32574bca8d7cbb2",
-   "score": 0.678,
-   "words": [
-    "gains",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "cc8c37606fd684e0": {
@@ -565,25 +453,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "a67e683ef662679e": {
-   "title": "1 ETH to ASTRA - Ethereum to ASTRA Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tNHdfNzI4VFlpUE8wZ0pEMXMtS2xRZDlzQmptcHVrNzA1aHRTaFVvMW8yem1zZGtCaUpycFh6SFlBR0Jlcmc4N200dTZOeGlUeUNaUllQdHF6OVRfX3VQMkI5RDNnQnY0eUtSWVFrZw?oc=5",
-   "summary": "1 ETH to ASTRA - Ethereum to ASTRA Live Exchange Rate Bleap",
-   "published": 1797809154,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797815475,
-   "id": "a67e683ef662679e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "15abf1c755fd6af0": {
    "title": "ETH price range on Dec 20, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -1098,25 +967,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1fdebf2829c2dc11": {
-   "title": "1 NOVA to ETH - nova popstar to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPYURVMjNBblZZUlBsVjZiaF8tWmRJMXMwb0MwamRKU3lEOEFMd3RTVjBTcm13NlRtUGpsUENsenVhX09tUVJkNGtFRlNfZnBoOTFtcEV1Qk55Q2JXaVY1VmEybnhxR0VkTXFKTkZn?oc=5",
-   "summary": "1 NOVA to ETH - nova popstar to Ethereum Live Exchange Rate Bleap",
-   "published": 1797809109,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797817862,
-   "id": "1fdebf2829c2dc11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "f13004e700ee3dc6": {
    "title": "Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rd0JaellfVTNOQk9IWnJFT0Roa1pMVEhZRF9HYVFxeXJKbFhlSXBld3ZXZnhBREktZTVPVEFCYzZRY0U1bU42Y2E3RW05NDdYam0ydw?oc=5",
@@ -1427,25 +1277,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "ce1e7900d4424631": {
-   "title": "0.5 APEPE to ETH - Ape and Pepe to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LQWZ3SHdaZV9FR0sxVGRMeG1aVENrNTVqanRpUlNuMzZ2Q1huc3h4NnNhQ1pGZTBpWlZscFZ6OTF4cm5tQWZYWU5ib3JUQzlvUlNrWHJDYTBmemFfUW5TT2xQZUlHWGJSS01n?oc=5",
-   "summary": "0.5 APEPE to ETH - Ape and Pepe to Ethereum Live Exchange Rate Bleap",
-   "published": 1797808940,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797819071,
-   "id": "ce1e7900d4424631",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "b0c1c25333d58641": {
    "title": "XRP price at Dec 20, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -3812,28 +3643,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8864b6252ef201bb": {
-   "title": "1 XRP to SOAR - Ripple to Strategic Oil American Reserve Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TFlBZlZ0RlJJeDF5N3p3ZmxqQWhfNnJhZUNteTNuYjlmdWN0MmNzUV8tTUo4enZkaE56VHhJUFBNUTJVeVdrUThXX19wdjU1VVl6WExxUlhNdXJHdkxzcy0zMWU2QmZHVF9EZG1KR3d4MHJxZENFTGJiVVVOZw?oc=5",
-   "summary": "1 XRP to SOAR - Ripple to Strategic Oil American Reserve Live Exchange Rate Bleap",
-   "published": 1797809297,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797828075,
-   "id": "8864b6252ef201bb",
-   "score": 0.929,
-   "words": [
-    "reserve",
-    "soar"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "616000caa27c7ecb": {
    "title": "1 MIMIC to XRP - Mimic to Ripple Live Exchange Rate - Bleap",
@@ -7584,23 +7393,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "249b3e9d084262e6": {
-   "title": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3lUUUtCQ1IyajFURVdxeEFVYzFsQXlLd3Z6TWZKQ1lRRmgwa29PT29Qc0tRdllESUFhQlMyaGphenN2SXhkdVJrcDVNSkpqbkZmVVRRVWVGckNibzRnVXA1MHdiSVN6TnltbEtyRGxHd0NVbnJrcUxFMlJXeFpDTTUwOA?oc=5",
-   "summary": "The Nasdaq Is in Correction Territory. Here Are 2 Top Growth Stocks to Buy Hand Over Fist Before They Skyrocket in 2027 AOL.com",
-   "published": 1797809342,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797838866,
-   "id": "249b3e9d084262e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "046bed9d1d4b7630": {
    "title": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
@@ -36515,7 +36307,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b30409ddc66f8b43": {
    "title": "Sell Polygon (POL, formerly MATIC) for Cash - Bitcoin.com",
@@ -48222,7 +48014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c78df27c0f67ce4": {
    "title": "Jensen Huang Told Congress That Nvidia May Rent Chips to Some Customers Instead of Selling Them. Here's the Risk for Shareholders. - The Motley Fool",
@@ -57749,7 +57541,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "45dc4359e1162070": {
    "title": "OpenRouter Lets AI Agents Buy Credits With Stablecoins",
@@ -61679,7 +61471,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4c14888ef4300127": {
    "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
@@ -65460,7 +65252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d6ae6db842f44c77": {
    "title": "Bitcoin tops $48,000 after AI quantum notes, but the threat has not been fixed - investingLive",
@@ -65692,7 +65484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c5b6ca99f0a51e5e": {
    "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
@@ -65792,6 +65584,104 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 2
+  },
+  "bc0df588d32af7b2": {
+   "title": "Paribu Halts Withdrawals After Hot Wallet Incident",
+   "link": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident",
+   "summary": "The Turkish exchange also paused lira and crypto deposits but kept trading open. Founder Yasin Oral said customer funds were safe.",
+   "published": 1797981624,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797982290,
+   "id": "bc0df588d32af7b2",
+   "score": -0.604,
+   "words": [
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "27d164d1457fd6f1": {
+   "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdFVKbUI0VkgxVk9CX3IzYUh6UFpaMDBZVjIwZlR1M2FCZThadmpaUjk0TTIxQWFuSWhOb3pMem5vS0UzV0FUSWR1WWdJekNTMmFzQUZRaEJPbjlSQXZUZTM5YzJNOExqWTZ2WDdyNnY0QUNGc1JqOGNFa3NpVDMyZUViaWdja2VzdjQwVHhyT0xRY180VGVfZ0xfTzBTUm5kYzNOdkg1Y1BZS0hhdVdSMm5tSENVNF9rQzZSeDFKNmRRXzFsQ1VOaHl0ZkpwejZudDlmTE9VS0pia1pSWHZhZlBtclRrZzZKTHRQQk9NTXNrYy1kN3Q2aElwWXVvR1UzYWxrWTBSN05EWU0?oc=5",
+   "summary": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research The Motley Fool",
+   "published": 1797979769,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797982290,
+   "id": "27d164d1457fd6f1",
+   "score": 0.96,
+   "words": [
+    "climbs",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "76aece86fccd2260": {
+   "title": "ApeChain Launches App for Switch to Chainlink CCIP - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zWGhUN2drUjhYRklPVlpQR2ExSFdxdkRKVnZpSmozLTY2aFlUNGJuSFhoWTZab2RiUlJFS1A1VmdRTmljOFphN0p3UndZRlkwV2ZZZWJKSk1qUQ?oc=5",
+   "summary": "ApeChain Launches App for Switch to Chainlink CCIP Cryptonews.net",
+   "published": 1797975212,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797982290,
+   "id": "76aece86fccd2260",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c7d43fa2bb0166b5": {
+   "title": "Zcash Rises 25%: Can Privacy Survive the Quantum Era? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRTlDaFF5UkpUWGZYWjRrM2tJX0tDLWRHVXVFVUE4ZjF6Q3EzcVZkUFBvb0tFei10MG9oX1FVaFNmNDdDZnNzT3V6dFp5MFZKSXdPQTRsT0NYcWVleFAzZDZpMnFaWlJIOGZpd2hSN1NGbzVaVkoxRXI5U0dOR0hfNldFc1Jvc0IyWXdadWJRWUhWelk?oc=5",
+   "summary": "Zcash Rises 25%: Can Privacy Survive the Quantum Era? Koin Bülteni",
+   "published": 1797976877,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797982290,
+   "id": "c7d43fa2bb0166b5",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ae4e7255991624a": {
+   "title": "2 Threats Facing Nvidia Stock Beyond Chip Controls -- Barrons.com - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQm44eG4yZmJPUkltal9ZUkJkR2xUYUFnMWhBdDJSRUN6NlpBYmNMZlpjb3JpOWhzLWZ3U3NaNzFTVVltMXEwU01mSnM1SFZrVTNZekFKczJNYmlCMzZtUUR3R1owV01jVVUwSDQzUUluR3QyWEdmZU1FSGUzY2htU0JWVlNOWXVybkdDYTllcUlYblFsZXR1eFRsQ1lGazZtSjB4eUdYVTc?oc=5",
+   "summary": "2 Threats Facing Nvidia Stock Beyond Chip Controls -- Barrons.com Moomoo",
+   "published": 1797939246,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797982290,
+   "id": "6ae4e7255991624a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
   }
  }
