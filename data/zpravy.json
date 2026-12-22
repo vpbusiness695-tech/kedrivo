@@ -1,46 +1,5 @@
 {
  "articles": {
-  "7915cd0be26701a0": {
-   "title": "Bullish's $4.2B Equiniti Deal Gets SEC Tokenization Relief - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wQU5DRWg5dWQwYkp6SHo5NUo4Y19qWnpOcUstU2JXZF9KNzhwWWZiLVhfQ0k5SUZ4SnB5dzQtbkJIOHMyZkVuZ19xVTF0b2FXVTFDLXNWbXhuUHFvV3Z2eFNjWjIxVl81ZnNDSmlrMWthcFR4WnF3NQ?oc=5",
-   "summary": "Bullish's $4.2B Equiniti Deal Gets SEC Tokenization Relief Altcoin Buzz",
-   "published": 1797798339,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797798677,
-   "id": "7915cd0be26701a0",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "fe7c59e3b9c18ebe": {
-   "title": "Bitcoin Price Rebounds 7%: Can Coinbase and Strategy Stocks Recover Ahead of Christmas? - Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84U0UwX1pKUmUxWnBsWDZ3d3JtSjNfRWduekJxU1dheldjTWQtRV9rUDNOblhmdDItWFhTS3pFUzRaVVctQVhvamZGdjlLZ1ZtcS03VGpjVjJSZ19HRjdrTi14Q0Zpam1sdWNBS25kSkthUFBuQ3NidjlubWdvUjQ?oc=5",
-   "summary": "Bitcoin Price Rebounds 7%: Can Coinbase and Strategy Stocks Recover Ahead of Christmas? Stocks Down Under",
-   "published": 1797798587,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797799264,
-   "id": "fe7c59e3b9c18ebe",
-   "score": 0.482,
-   "words": [
-    "down",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eff18fa7b2bff839": {
    "title": "Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRVBoX2xFYWFkUjFlbkRiMzh4dEtXRmRtVGJpLTA5cWZIRVFYakdySXpyWDR2WW1lbEFJ?oc=5",
@@ -299,25 +258,6 @@
    "big": false,
    "cluster_size": 46
   },
-  "1a3c6228277e7f15": {
-   "title": "1 BNB to THOR - Binance Coin to Thor Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10TGdOLVUxWjlqYTM1SzAtU1MxVnNJQnpIOFBPN1BoenRPR0kxbFJ0aldFTGVENUowTTNBTWEtdTlxU2NZNmVCRkJwUDBrMHFZOFBHVzU5WUdPeGVFLV82cDN5bmd1MHMxRTFDUGdzZnY?oc=5",
-   "summary": "1 BNB to THOR - Binance Coin to Thor Live Exchange Rate Bleap",
-   "published": 1797798658,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797801607,
-   "id": "1a3c6228277e7f15",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "3435e32ff269df32": {
    "title": "1 USQR to BNB - USQR to Binance Coin Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tM1NBOHJxNGVUSlROclRZYzZSSW1jWVZtVUpSb1E5enlPOG53bWk1WldZVl9hTGs5c00teF9UQmVEbXE2ZzYwQkJxdHdDTkRuU0h6SGNZSVVYdlRGQUJnTFJ5UXpEZ19XYzRqd2ZJTng?oc=5",
@@ -531,25 +471,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c97ead148ac6fb6b": {
-   "title": "1 ETH to PRECIOUS - Ethereum to The Lord of the Chips Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tM0lyQTlYSUk1ODdwME9UeWU0RnNkNmlrTHE4S0FEZUhFSVgtRFB6SFZ1ZGZQRDU5SU5MeXQyT0RNTFd3aXkydWJEcVBKdVA1VzhoQkRMVUFaVlNNWFlCZmRxdEsyaEJCSERTR1N0aEtxdw?oc=5",
-   "summary": "1 ETH to PRECIOUS - Ethereum to The Lord of the Chips Live Exchange Rate Bleap",
-   "published": 1797798341,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797802860,
-   "id": "c97ead148ac6fb6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "2a3275734db1f2ad": {
    "title": "1 BNB to MEOWCIA - Binance Coin to Meowchiavelli Live Exchange Rate - Bleap",
@@ -953,25 +874,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 14
-  },
-  "fe843dc5fa04e740": {
-   "title": "1 BNB to NCAA - Binance Coin to NCAA Legends Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKZlBnOXFrazQ4QUlycHJkdDJ3WDBXd1liWkhKdHhidlJrWkJXbFBrYTFTcE5fOHdILUdsMGRhbWlISnRKVDJrQ3hlek14ajZwdFRBdjhTbnNQbFU?oc=5",
-   "summary": "1 BNB to NCAA - Binance Coin to NCAA Legends Live Exchange Rate Bleap",
-   "published": 1797798657,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797804659,
-   "id": "fe843dc5fa04e740",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "d1035b4baae99bbf": {
    "title": "1 BNB to TAYA - Binance Coin to taya popstar Live Exchange Rate - Bleap",
@@ -1853,27 +1755,6 @@
    "score": -0.537,
    "words": [
     "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "baf1216fc5a80a34": {
-   "title": "Bitcoin miners’ daily revenue falls to $20M, lowest since early 2023 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKaWU2RHNFOGsxWl9nWnZJWXlrWHEwN1BJVThHdVMzbnVJMlpUckpSSmNZRXgwSEVUZWUtTlVFQV94dHhjMEVVZlFXUVItdF9uU1ZDYzJkYw?oc=5",
-   "summary": "Bitcoin miners’ daily revenue falls to $20M, lowest since early 2023 Cryptonews.net",
-   "published": 1797798554,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797808866,
-   "id": "baf1216fc5a80a34",
-   "score": -0.537,
-   "words": [
-    "falls"
    ],
    "coins": [
     "BTC"
@@ -16180,25 +16061,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "bb3615f4c58115a7": {
-   "title": "1 CATILITY to BNB - Catility to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uTjU0UVIwTHFhQ3RVX2x3NG1rdXg4eXRITTJFVGJsUzVvMHE1T3V6dm52Vk1XeDVOdTNObHZvSUVNLUlZVlc2aTlYRUhKaGd4RFFEZVFHWC02UlBJQlBlRA?oc=5",
-   "summary": "1 CATILITY to BNB - Catility to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797798661,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797848468,
-   "id": "bb3615f4c58115a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "bff32c6ded9a8bdb": {
    "title": "Aptos Post-Quantum Signatures Upgrade AIP-137 Wins Approval - CoinGabbar",
@@ -41730,7 +41592,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "cf40736b69850721": {
    "title": "Binance Posted €2.8 Billion in Pretax Profit Last Year, About Double Coinbase’s - bloomingbit",
@@ -45195,7 +45057,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8e7dafed3cd6d7fe": {
    "title": "Notional Finance Shutdown: Will Users Still Get Their Funds? - CoinGabbar",
@@ -46209,7 +46071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "78a34555b9b8895a": {
    "title": "1 ABBVX to XRP - AbbVie xStock to Ripple Live Exchange Rate - Bleap",
@@ -46326,7 +46188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "fa0bbb7494db5579": {
    "title": "XRP Whales Go Quiet on Binance, but Does It Mean Less Selling? - CryptoRank",
@@ -46563,7 +46425,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "80eebc86783af5a6": {
    "title": "1 XRP to OFC - Ripple to OFC Live Exchange Rate - Bleap",
@@ -46582,7 +46444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9cc487de96455d10": {
    "title": "Cardano (ADA) Price Prediction: $0.12 tests support as Coinpedia flags a $0.25 year-end upside case - blockchain.news",
@@ -47288,7 +47150,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d4537ddefb66c3e9": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -47307,7 +47169,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e1f7df7af4c17fb0": {
    "title": "1 BNB to ELF - Binance Coin to The Elf on the shelf Live Exchange Rate - Bleap",
@@ -50774,7 +50636,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3b2cf18367a2f724": {
    "title": "1 GOOSE to BNB - The Goose to Binance Coin Live Exchange Rate - Bleap",
@@ -57991,7 +57853,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a507af0ccde6c0a": {
    "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains - CryptoSlate",
@@ -59862,7 +59724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4f6a4e1d223b5dd0": {
    "title": "Nvidia and Other Chip Stocks Down After Congress Passes Export Control Bill - Forbes",
@@ -63087,7 +62949,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8a6a144658f11c8c": {
    "title": "Two Weeks After The Fed’s Hike, Private Student Loan Rates Still Start At 1.99% - The College Investor",
@@ -63934,7 +63796,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c95d554caefa1274": {
    "title": "Best high-yield savings interest rates today, Tuesday, December 22, 2026: Earn up to 4.6% APY with multiple offers - Yahoo Finance",
@@ -64235,7 +64097,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c3e45ec41bf906a7": {
    "title": "Glassnode: Bitcoin Settles Into $41K-$51K Holiday Range - Bitbo",
@@ -64825,7 +64687,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "09c46ef74d050dd0": {
    "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
@@ -66272,6 +66134,140 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d8696f3326a15790": {
+   "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+   "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+   "summary": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank. This post Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins first appeared on Bitcoin",
+   "published": 1797971043,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797971477,
+   "id": "d8696f3326a15790",
+   "score": 0.978,
+   "words": [
+    "approval",
+    "wins"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "adce759a6afc6bb7": {
+   "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
+   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+   "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+   "published": 1797970740,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797971477,
+   "id": "adce759a6afc6bb7",
+   "score": 0.245,
+   "words": [
+    "approve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8e0214837489ee63": {
+   "title": "Bitcoin Price Prediction: Historical Patterns Suggest Near-Term Bottom at $40K for BTC - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFc2TXdHenJjdE5BUHJGMTd0bEtRZzJ6TmFIbjJ3Sk00Tk9JYy1lMTQ4ZktPYVJpUHBwZUdJeXJwZEgwSUNnN09wcnhJbTNOOHJsUXU2YzBrZ2tiWkl2UDh5ZW1NU1FVdkd1ZkFlcnBTZTBQTnVCczFnMWE4c1UzMXI2Z1dLT1NkN1NZc18yV09scElLTFJTYw?oc=5",
+   "summary": "Bitcoin Price Prediction: Historical Patterns Suggest Near-Term Bottom at $40K for BTC Yahoo! Finance Canada",
+   "published": 1797950471,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797971477,
+   "id": "8e0214837489ee63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9218662713a376c5": {
+   "title": "Can bitcoin upgrade its security before AI cracks the code? - The Christian Science Monitor",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFFlelYzU3czSmpsMDV2OWpQRG1iWlJoVjNKRU5TTEpSS2VaUHV3VEdwWm5LNjNzUUc4V1FnbmZDWmM3VDU2LUdDWkZ3c0FSWXY4MFMzNXVndS1YcVBfYm5BWngxaktROHI5MjZOWV9tSUc5VmpjcDNZR25iR3ZSMW9NRDlWdi1VX09HZEtMZXNmZmE4TGx4dnplT3E?oc=5",
+   "summary": "Can bitcoin upgrade its security before AI cracks the code? The Christian Science Monitor",
+   "published": 1797915600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797971477,
+   "id": "9218662713a376c5",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b5e1aa0077bb35e": {
+   "title": "1 KID OWNER to BNB - Little Shareholder to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DMXJ1d3J1NjNMZFdvSGttMGJtcUpxZHFjOTMweE1ERWVSMXNfWjBaQ1ZSdVF6Qk54cHdBRnlBcmxqZGdTTEhYOHRGdTJlN3BDMzBfd1NVVlVvX09GMnVtQjh5ZExBTE05dzVnZG9VeG8yLXJtRnNJYWp4cw?oc=5",
+   "summary": "1 KID OWNER to BNB - Little Shareholder to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797968369,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797971477,
+   "id": "5b5e1aa0077bb35e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "99d61d9cb9002263": {
+   "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUXltVVdJVDR5aV9xX2VnRG1VRlJ0cDBveEo4OG9zMFU2RlZWcmRzcnZ3M1JMQTd2M1p4STUzMmxPNk55TnRidW1EM0h5cTUwaE1iUWg0dnN0Y3JzTlhoN0ZlMHdUMU15TzBmclRwbWdyc0Z1bi1tbEFHQk5XY0JuY19Hb2dGQ1dTcGRnRV9xZ3hQaFJuX3F5UEd5MG9XdFE5cFp0RkUyTzNLQThhc3RrblJiX2pacHRsZ2VVdDFtZ2EwNDNHRlNaTUVHeEUxNjhtY0V6NXRQZmprdTlCRVcwSzd2SWtHQUlfWWtBOVhrREsyNmpqejBfbW5UNEtEdHRYQlJfSw?oc=5",
+   "summary": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. The Globe and Mail",
+   "published": 1797961339,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797971477,
+   "id": "99d61d9cb9002263",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1703d21d3710ab7c": {
+   "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - Castanet",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZjJDN3o4TndYVC1FZE5sZXd3MWl0SHBOX3F1RGdTUVVkWUhVaWJSNUdrMTlENFFxellSRFdzRkJTRmpMbVFDS1ozaENqZmE5dG04U3I4QVhPVlg1eWpSTXBLbG04aGNlNTRvcV91bFFaaWdvZ05FdS1hOTJlXzdBNnlwR2trMHN6WERtQm5TendWLVgxWXY3NjVpVnU1NDR1dGZEWHRSdGVlUzhYWV9zcTdDa1VLVlZxOURLZjQyaVA4UQ?oc=5",
+   "summary": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh Castanet",
+   "published": 1797967510,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797971477,
+   "id": "1703d21d3710ab7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 2
