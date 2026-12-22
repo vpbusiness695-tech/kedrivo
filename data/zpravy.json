@@ -1,27 +1,5 @@
 {
  "articles": {
-  "eff18fa7b2bff839": {
-   "title": "Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRVBoX2xFYWFkUjFlbkRiMzh4dEtXRmRtVGJpLTA5cWZIRVFYakdySXpyWDR2WW1lbEFJ?oc=5",
-   "summary": "Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline Howl.link",
-   "published": 1797799102,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797799264,
-   "id": "eff18fa7b2bff839",
-   "score": -0.891,
-   "words": [
-    "bearish",
-    "decline"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "80929befd45d4b6c": {
    "title": "Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrdUZfQTJ4eFQweF81OGp3MHhOLW1TLTM1X0NvdUwyMnRPUTlpV0pqQUlFY2tUZGhELURsV0NTSmhkRFJOVUh3MkhXV2JwdVVhT1U2WGRTcDg?oc=5",
@@ -258,25 +236,6 @@
    "big": false,
    "cluster_size": 46
   },
-  "3435e32ff269df32": {
-   "title": "1 USQR to BNB - USQR to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tM1NBOHJxNGVUSlROclRZYzZSSW1jWVZtVUpSb1E5enlPOG53bWk1WldZVl9hTGs5c00teF9UQmVEbXE2ZzYwQkJxdHdDTkRuU0h6SGNZSVVYdlRGQUJnTFJ5UXpEZ19XYzRqd2ZJTng?oc=5",
-   "summary": "1 USQR to BNB - USQR to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797799134,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797801607,
-   "id": "3435e32ff269df32",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 14
-  },
   "7a4a5f4966844f0f": {
    "title": "Dogecoin price on Dec 21, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVNrT2RGUkpBOFdGd3JGeFc1YWhnVHF5bVR6X2M5Y1FKOUprakVUQ1ROa0pMdmZleDBWZ0g0emZ4ZEFfRHlpMzhlQktSQ29zeHNCVm8xOGdndjNfLWZ4bVMtcDdtUlo3bWZBSDl4QlVYNXowRGtpLXRWMy1IZTBGemJxSXhHVXNyYVZCQW9vNnhMemZSMWtCQjhNeGl6aFU2WW53VC02QThXT3NVWFctdnlwclk?oc=5",
@@ -471,25 +430,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2a3275734db1f2ad": {
-   "title": "1 BNB to MEOWCIA - Binance Coin to Meowchiavelli Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RR0dzZDQzUkNhZkcwblZOYk5SazhnNkdacTAyMnJWMzQ0TjRhT1VQUnFqWmduNlZLclNvYTJ4ZVBCNmIxTjAzNFRnampmWDhPWF9qN3VwUVp5VzF2TzFB?oc=5",
-   "summary": "1 BNB to MEOWCIA - Binance Coin to Meowchiavelli Live Exchange Rate Bleap",
-   "published": 1797798932,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797802860,
-   "id": "2a3275734db1f2ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 14
   },
   "a03f2364db4e60ef": {
    "title": "1,000 USFF to BNB - USFF to Binance Coin Live Exchange Rate - Bleap",
@@ -17163,25 +17103,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "86e98accbc6c8ee9": {
-   "title": "'It's Literally Unwinnable': Cardano (ADA) Founder Responds to Critics Amid 60x Testnet Speedup - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PVURSNjJ3VEp1RlBZb3NQNVl0c0lzVXEtRnB6emFIbUFuVTdGRE1kVW5NUTR1bWhrcUV1Q2tkZElnblpTSFJpaWEzeDJxODJYdTlZcnVZeGJIQQ?oc=5",
-   "summary": "'It's Literally Unwinnable': Cardano (ADA) Founder Responds to Critics Amid 60x Testnet Speedup Cryptonews.net",
-   "published": 1797799154,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797849519,
-   "id": "86e98accbc6c8ee9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b7c5a24b918c2f48": {
    "title": "SEC staff says deposits in some DeFi lending pools are not securities deals - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS2JWbVlrWmFaLVZNQzhrSHMydUJnYXJBbU1aMzRqaXFjMnhBMnRTSklNUXJaUXZRNHRTSHREeDdWTF9NZmV5UWNEaHFqNXF1Q3NMczBEYTdqTXh2VVNxRmkxRFVXSVZMNE5JQVRsVm40cTNuY0NVbUhiTks5UENuaUFjeHdMYWZGMG55LW05cUxDWDgxMkZTS2ZnTFRCSDI4VnNKbVV1V3J3QVUtMUpsVEhrQURmY2d4cUJhcHIwOFBSQ3ktdXZBUDFvcWQ2bnZaUUE?oc=5",
@@ -24687,25 +24608,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "0d1c914db2f99d89": {
-   "title": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52blZZRmRBOU1RMExQZ01sVURrZUVkSjdmdlNOMW5mb0kzdXcxbWRuVHFwVVB1QUdVMzA4Z0MtRXp3YWJBQ0Nrc0FhbUI3RUVIWGs4Sjl2SER3UQ?oc=5",
-   "summary": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs Cryptonews.net",
-   "published": 1797799154,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797862263,
-   "id": "0d1c914db2f99d89",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ea56c3def05bf26c": {
    "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging - DailyCoin",
@@ -36417,7 +36319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6625588df3c303bf": {
    "title": "Anchorage Digital Tests Quantum-Resistant Bitcoin Transactions, Eyes 2027 Rollout - Bitcoin News",
@@ -36652,7 +36554,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d9f54efee7308c5f": {
    "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
@@ -62495,7 +62397,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "45dc4359e1162070": {
    "title": "OpenRouter Lets AI Agents Buy Credits With Stablecoins",
@@ -62706,7 +62608,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66ffd54dc91028ef": {
    "title": "State of the Blockchain 2026 - CoinDesk",
@@ -64063,7 +63965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9b9959739182301e": {
    "title": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target - Yahoo Finance",
@@ -65893,7 +65795,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "00312c43c51dd4bb": {
    "title": "Is Nvidia Stock A Buy Right Now? - Yahoo Finance",
@@ -66043,7 +65945,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3c1dd7a2210cc179": {
    "title": "3 Cryptocurrencies That Could Rally 10x Without Reaching Their All-Time Highs - 24/7 Wall St.",
@@ -66271,6 +66173,234 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "c347caf08461b5c2": {
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+   "published": 1797971360,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "c347caf08461b5c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7511f5540eea66f0": {
+   "title": "FT Vest Bitcoin Strategy Floor15 ETF - July (BFJL) ETF Price and Holdings - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObVVQWGluU1dyOTNpOERTbXRGR1lhWUE4ZWh1Q2N6T0pFcnRMM1p1aWJsOEVvbERhQ3lUeG5Ra3JKVHFUdFZCakhoVVQxNXlmSnhYUURSdG1yQ2JwVW1VNHRkQjZHR0VTbXFBb1Noa2ZTR05iOF9DRmZtOHdVRkozMjlKMnZjRkNqY3FVVEViSmZ5YU0yRlUtUlNnd2dFbE1F?oc=5",
+   "summary": "FT Vest Bitcoin Strategy Floor15 ETF - July (BFJL) ETF Price and Holdings Business Insider",
+   "published": 1797956401,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "7511f5540eea66f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0fd60f894e2b8266": {
+   "title": "Bitcoin Volatility and Corporate Treasury Risk: What Balance Sheets Must Prove - AlphaStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclpZVmNhVDEzUjY1R1dPSS1GNEd1QnhQbW52cmZkdjFteTAwd1VHVk9HTHQ5RV9hTmN6ei1IbGhYbFJ6aHYxTGwtU0hzRG5FaE95MjVoeFVPQ09KZkhnakFLcnNCSzBxNGhvRWZwUXgySUVIQTNYU1VhUmZFeVlRdF9wZ0xoMFdCLXdWRFNoQ1ptbzdTU2xIcHlacFVtd0hzRWZWYWFtcWlQeXZVZ2pIYtIBtgFBVV95cUxQclFNVGFfNlpOaTA3Z0g5NG96WGM4U3dPRmdMcDdwR1JzWmlaMG9KNXVuQVIyaTNHTmduUzFldGFRXzJnandvR25Nd2h2SFgwdUNfVGRjczRhQnZObExIeXFsNkE5VjdtenR6aXRCNGppempMNzBvWmVyN2tyZjlsbURLMmw2Yk9UdEZneGJEMWdKWkx3MC1kbGJYeXRMRDlscFhqV1VsNE5ZWGU0MmtnTE1iN3llZw?oc=5",
+   "summary": "Bitcoin Volatility and Corporate Treasury Risk: What Balance Sheets Must Prove AlphaStreet",
+   "published": 1797971724,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "0fd60f894e2b8266",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6cc875a7b223a8aa": {
+   "title": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORURyQ3dEVjJDbkhWNDBkbnZxX2stV09RTW1uVHdtQWJPSWFid2RPc3AwWjFwaVVsbHJvcDdzSjRROUpWaWVNWHZLUXpXRHp3ZENuTjhrYS1rRzBSb0hNeVhJZ1FKOXVJWEtGbHdzbzVOVTZURXVUX0N2dFdnN3l5OUdQUnV1UVM3TmpxMmtyNk5hT0JnbE1QWnVRVGNSRWNranJwZHlKQ3lHM2pp?oc=5",
+   "summary": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance Bitcoin News",
+   "published": 1797970667,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "6cc875a7b223a8aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd17739c0c4692c1": {
+   "title": "1 DAMIEN to SOL - Damien to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kRXVXT0RVUVAyYzFsbkdXSmk4WFAzaTlBWFVIZ0hvT3BBc2F6Z2ZTQi02MF9XUnNyb28xeldldTNZRDA0dU5ld0lFbVVTLWhFRTBzMzVYWnVfUFcxWTk3aGNPYlVfUFE?oc=5",
+   "summary": "1 DAMIEN to SOL - Damien to Solana Live Exchange Rate Bleap",
+   "published": 1797968368,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "dd17739c0c4692c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9ea1f33e86cddb6b": {
+   "title": "SOL Strategies shares drop nearly 10% after selling $4 million in SOL to repay debt - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3a2Y1Q3R3YW9SY3FtSF9BVjRVeUJQNk16SkUweWUzZWZtTGVjckJJOXRheGc0am1kTUNFWFlPWl9BWHU3bmJ4LVczTFFEVFNnVTFuLWFUanpwNEViX2VmaHVwU2F6ek9uMkIwcw?oc=5",
+   "summary": "SOL Strategies shares drop nearly 10% after selling $4 million in SOL to repay debt Crypto Briefing",
+   "published": 1797965961,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "9ea1f33e86cddb6b",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14a36d202dec9685": {
+   "title": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BNXk3d1d6cTFvMnpQekE4Vmh2YS16bTNkX1k5YnVleHpKNDExNmZtR19ROTJrWXFubVFtbFN2b2R1QjN1bXhxaGZnTU5OM0h3R3d2M3FR?oc=5",
+   "summary": "XRP XRP (XRP-USD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1797887473,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "14a36d202dec9685",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cd4ce78a33e5b987": {
+   "title": "ApeChain Launches App for Switch to Chainlink CCIP - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa0NBT0FJSFRXV3lPV2Izb3pERVdxWVZ1UWdzeFowZUk3cUZuZmNCMjNBN2U4Y2VhcFFFZmxudDVSd3Y4clZDX3RLSmYzdXhyd01xX0pxczMzSXNHTWs3Q2lNSkFfTWViWmNaWmdTckFRbzZjaUtxSlQtYkpzMk9DcmpQOFlyNEcwWUNNUWVxNTBIQnJmS3g4?oc=5",
+   "summary": "ApeChain Launches App for Switch to Chainlink CCIP The Defiant",
+   "published": 1797900292,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797972069,
+   "id": "cd4ce78a33e5b987",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4c14888ef4300127": {
+   "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+   "summary": "Nvidia stock extends losses as S&P cuts chip giant's credit rating Yahoo Finance",
+   "published": 1797961890,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797972069,
+   "id": "4c14888ef4300127",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e3038ccab53d9bb5": {
+   "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
+   "summary": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? The Motley Fool",
+   "published": 1797971402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797972069,
+   "id": "e3038ccab53d9bb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fc6594b992d4fa48": {
+   "title": "Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDhTOUFYNHlnS3NrR01YNlN1dTlPZjB1WlZjekhuYnFncDhBcFVfTnZuRGRLSUFwbUZuQ0l4TVJEQlNvMElveXhqMlkyNGFualJ4MTZNTE1Jdm5PRmxobVd3T2lRVTVzVkp4UnJEbWlXQ3lSc2xTQ0FFN3A0SDJNYTJmNk1sdnVXTzhoMFE0SV82YjRjV2Fr?oc=5",
+   "summary": "Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast Yahoo Finance",
+   "published": 1797970632,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797972069,
+   "id": "fc6594b992d4fa48",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cf31f2decdc4ce2": {
+   "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
+   "summary": "US dollar forecast: Fed set to deliver a dovish rate hike? Forex.com",
+   "published": 1797964542,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797972069,
+   "id": "6cf31f2decdc4ce2",
+   "score": -0.291,
+   "words": [
+    "dovish",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
