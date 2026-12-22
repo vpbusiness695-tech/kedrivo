@@ -1,43 +1,5 @@
 {
  "articles": {
-  "9e4f4666890313ad": {
-   "title": "AI cut the cost of converting a batch of images from $6.23 to 34 cents",
-   "link": "https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/",
-   "summary": "TinkerBench shows how a specialist can lower the cost of converting images and why the savings depend on quality and volume. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797751816,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797751896,
-   "id": "9e4f4666890313ad",
-   "score": -0.075,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "397a7b233b1880d0": {
-   "title": "Ripple’s former CTO says making XRP freezeable ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQei1HTDJYRW9VZnJFZHh5T1haSW8wc3ZWMWpHZDhNTUVCMFBvRTVrZEdaU05UWHlLVWdSclZSWHJ6QmlZRUtHNk1aQy1ncE9IY2lBaVNhYU9qdjNFRURibnlOU2pObi1abTlueTlOU3VPNnhGQ2l0YUxGM1ZOZ1NHaWFmNmlYSklBVjR2YmhzNDA4M013cTFncE5scmhJU3d3?oc=5",
-   "summary": "Ripple’s former CTO says making XRP freezeable ... Pluang",
-   "published": 1797751839,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797751896,
-   "id": "397a7b233b1880d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7c74eb3890a72eb9": {
    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -113,29 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "032a65d353b6288f": {
-   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDVyeGlWZVpyOURwZ1RhTlViT2hzQ3NWTFBCVlcwcGY5REkwcDU4Mnk5ZDVwYndyWUQyVDJucWRtQnVzczNWSi1rUWNpSGpuUTRnMHNlZklUd2VNb1g0QUd2clFhUEdmNUN6cmJQVlFSRTZZNjY1M1Z4UkdxaDBMTTVxNlgzYVdnUTQyendIdU5aTEtfSGtlMzM5MlBia00xcmZrSQ?oc=5",
-   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
-   "published": 1797751463,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797754275,
-   "id": "032a65d353b6288f",
-   "score": 0.291,
-   "words": [
-    "crash",
-    "recovers",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "3f4ab79e91f00c25": {
    "title": "XRP price at Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -590,23 +529,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 9
-  },
-  "6935721302746339": {
-   "title": "CryptoQuant：比特币链上公钥暴露供应量占比降至新低 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SdTBFLThYZ0E4WHNEU0MxamxMTHJ2dktXeFlLUEkyVEV2cUpWWmRfM2FneVZhN1FtNExfOG9ld0VibFRqcGVsb0J2a3ozeXRiNjB4OFlLNVM?oc=5",
-   "summary": "CryptoQuant：比特币链上公钥暴露供应量占比降至新低 CryptoRank",
-   "published": 1797751859,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797756061,
-   "id": "6935721302746339",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c75dcddd090a480c": {
    "title": "House of Doge missed payments on a $5.5 million... - Pluang",
@@ -1433,25 +1355,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "e038bf65dbe2ace0": {
-   "title": "Bitcoin to Hit $200,000 by End of 2027, Prominent Futurist Predicts - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVl9CRGRJMEtoNW9YNUNQM1F5elkwQS0tbnlRTHhPZHVLVVR5WVpwUEhNcDU4OFBLTHZnazhQRERUNmI4eEVvdUk5UXRDcHJxZWUyN0RfSWlzTmVVVGs4RzdtNWhaMmhlSHo0VUN0T1otVVdzRFI4a28wREo5eXdNVHFtbEQxSFNJRk01YzlqTmZiMHY5MTdmQ0ZTa3dNRVJwSFBFQjZMTjEtQTE3OW1UeWJQQ0lJV0xhNE1JdWt5NDI?oc=5",
-   "summary": "Bitcoin to Hit $200,000 by End of 2027, Prominent Futurist Predicts TradingView",
-   "published": 1797751740,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797759665,
-   "id": "e038bf65dbe2ace0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "81c9d39396275703": {
    "title": "Selling Bitcoin on Coinbase in 2027? Here’s what the new tax rules mean - Crypto News",
@@ -31846,7 +31749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "b28560fa9bebddd0": {
    "title": "Why is Solana struggling to break $60, and could it sink to $50? - Invezz",
@@ -32471,7 +32374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "d2ca754d2c20c4ea": {
    "title": "1 CATILITY to SOL - Catility to Solana Live Exchange Rate - Bleap",
@@ -35129,7 +35032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d95381a91ac48329": {
    "title": "1 STILLLEGAL to SOL - Still Legal to Solana Live Exchange Rate - Bleap",
@@ -35742,7 +35645,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "f07ce415c918d9d1": {
    "title": "Solana-Based Saros AMM Attacked, About $68,400 in USDC Stolen From Three Liquidity Pools - TradingView",
@@ -39929,7 +39832,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "fafa5d597bd417c0": {
    "title": "Project Harmonia Publishes First Independent Risk Assessments of 12 Tokenised Funds on Solana - Business Wire",
@@ -40184,7 +40087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "5beb41b342809b13": {
    "title": "Bitmine hits 5% ETH supply milestone - Cryptonews.net",
@@ -51992,7 +51895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "e71dbeffc2aad247": {
    "title": "1 XRP to ASSTRA - Ripple to GPT Astra 6.3 Live Exchange Rate - Bleap",
@@ -52973,7 +52876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "258b54900e3403ef": {
    "title": "1 PATIENCE to SOL - Patience Pays to Solana Live Exchange Rate - Bleap",
@@ -53818,7 +53721,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "e2598845ddecc27b": {
    "title": "Dogecoin price on Dec 21, 2026 at 8am EST Crypto Prediction Market - Robinhood",
@@ -53951,7 +53854,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "696d7070e1ca0031": {
    "title": "1 ANTHROPIC to BNB - Anthropic | Official Team to Binance Coin Live Exchange Rate - Bleap",
@@ -54697,7 +54600,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "a642629949e063c4": {
    "title": "1 CATMAN to XRP - CATMAN to Ripple Live Exchange Rate - Bleap",
@@ -57398,7 +57301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "594d57c3781af108": {
    "title": "1 STARSHIP 16 to XRP - Elon Musk Starship 16 to Ripple Live Exchange Rate - Bleap",
@@ -57491,7 +57394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b03ba670b518d284": {
    "title": "Dogecoin price on Tue at 12:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -58371,7 +58274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2896d335f0b523be": {
    "title": "Cardano price prediction Guide: 14 Days Outlook After Veridian & Mesh - openPR.com",
@@ -58485,7 +58388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6a32211b924701a1": {
    "title": "Doge.gay Bridge Attacker Mints 2 Septillion Fake DOGE for $4.9M - Altcoin Buzz",
@@ -58890,7 +58793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "da8ff407b5e1ae98": {
    "title": "XRP Gained 35,162% in 2017: Could Crypto Ever See Another Rally Like It? - CryptoRank",
@@ -60411,7 +60314,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7c6fbc1ead0ceedc": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -60661,7 +60564,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 3
   },
   "5e928688e0080f55": {
    "title": "Solana (SOL) Just Minted Over 500,000 New Tokens in One Week - Cryptonews.net",
@@ -60904,6 +60807,164 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "0ad93b88bd20757c": {
+   "title": "Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GanduR1AtaURUeVdPSTlabWp1VVhUM1c1QUdSSUJ5VUhKSFY3WTJ5cExLMzBMQzd0bkVnUzFFbk1FU09fUDkyT0JxdjdpTnhuRjh4NlBnZFEyN0tTUUVtN0NnXzU3LXhTWEJqUGViaVB4c2R2S0JVTGFsWQ?oc=5",
+   "summary": "Bitcoin Falls Below $45,000 as the ETF Exodus Continues www.trendingtopics.eu",
+   "published": 1797924133,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "0ad93b88bd20757c",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "504fee7e58d063fe": {
+   "title": "Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcS1SaExibFdqNTZqbDl2VlJBcFVha0pXaHpNb2Fma0xySjZ3a3RtNWtoUms2WGw5UE5Nd1VYOTNqcEV5VG52ckhUNm9tTjhDRGUwSW1SWVl0MTlyMlU3RGFCaXBxZ1VrN2FDVTZYTWU4WkYyUnNzT0ZsZmo1V0FqcUNRWE1LdHNUOUU4WHdmUTNwdw?oc=5",
+   "summary": "Altcoin Check: XRP, ADA, SOL Pressure Key Supports TradingPedia",
+   "published": 1797924243,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "504fee7e58d063fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc9176e006f704b3": {
+   "title": "XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSl84d2pRODBZeUczWDZZWnl1UGdDemRRUDlWOXgzMzM3VDZCMmpSZUxQb0J1ejBRLTN1RHhUemZBUjI1SVo0R3NwcW9XWWo1aXhSNk1IejJadmNUNERia1REbzlnM0E3UmN6OFhvLVNSNzlPUllrU3JQblVoVWUtMjNzUEtTM29CaHRxMFdzT2JKbll1cElHdkVoR2hIbDV1NFZxUnpfNWlhREY3RHFFczF0dmVXZTRZM19pX1Z2VF95WlR3Xzd6ZnNDcTYzS3hNd1RQVkktdlZJY0RQb2VFQTh6UGY?oc=5",
+   "summary": "XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? FXStreet",
+   "published": 1797922354,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "bc9176e006f704b3",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "103f4a4e83199322": {
+   "title": "XRP price at Dec 22, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHZhb2lkaG1weEZSV2xobXU2OVhDSWZGc3N2RDU3M3hjUGp4cjJVYlUzUXVrQXYzeWFYOFEwTWtZRTR0aEpRcjFEaElua2VLTXFIVlZ0YlBxaHRxSzNwelRNd3ZXNUZBelpNaWJxalk5V2JvczdiblpVcDNNSXMzRUZISDBJT0dJYzd5b09vUDMwTUZxdU9EUF9CRXVObFc0SDNTZ1pTZ2U3NDZNOVE?oc=5",
+   "summary": "XRP price at Dec 22, 2026 at 3am EST Crypto Prediction Market Robinhood",
+   "published": 1797923247,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "103f4a4e83199322",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "d532dd7b584e1f69": {
+   "title": "1 STAMP to XRP - STAMP to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSSEo5alMtbVI1UDZpVWZ2UGRwNWdKOG1IZ0FaOXBhTF94b1ZIVnFBRGlDMktLTmZRTjJhRzhONWNUaDJJOGJHZ2M5NXZVX1NIaFlOTEZrTlJGUjZqZmlKN0thX2E?oc=5",
+   "summary": "1 STAMP to XRP - STAMP to Ripple Live Exchange Rate Bleap",
+   "published": 1797921844,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "d532dd7b584e1f69",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "78a34555b9b8895a": {
+   "title": "1 ABBVX to XRP - AbbVie xStock to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3cER6blVNUHdxb3JMT3lJb1owMDFkNDRRX3U3SFk2Tk05dXZsQjRlTEtndi00UWJtSUFlazRUYWlLN1E0SmtLSDFoQkdoZVZHcllTLVRWUVQxejFy?oc=5",
+   "summary": "1 ABBVX to XRP - AbbVie xStock to Ripple Live Exchange Rate Bleap",
+   "published": 1797876345,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "78a34555b9b8895a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e7e60708ea770831": {
+   "title": "1 MINIMAXB to XRP - Minimax (bStocks Tokenized Stock) to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PWXhOVXJDU2Z6ckRZTFhjV3lQcHRNWGVfNUlCSURLWElRTjhmcUZRVk52ZFY3dDVUQVhrSk9xYzYzOFMtbWRnazZLcFFNakpucnJwVEx3S2tiTTJhcDdkdg?oc=5",
+   "summary": "1 MINIMAXB to XRP - Minimax (bStocks Tokenized Stock) to Ripple Live Exchange Rate Bleap",
+   "published": 1797870335,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "e7e60708ea770831",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "56b3df9bf4d3c9f8": {
+   "title": "1 P27 to XRP - PROJECT 2027 to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvaVR2dHdhb19jOWotbmZvZ3BaQmFya1M4dFdGSjZiQTJRa1JsM1dBOERnR0UwR0t0ZEkzMzY4azR1azk5ajlVeWUtbHMwQTFHUHNBY2kydWtoSkJmYUpvN2g3eFlwM08tWWZn?oc=5",
+   "summary": "1 P27 to XRP - PROJECT 2027 to Ripple Live Exchange Rate Bleap",
+   "published": 1797859653,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797924679,
+   "id": "56b3df9bf4d3c9f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
