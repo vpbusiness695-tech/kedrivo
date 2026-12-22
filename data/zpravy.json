@@ -1,43 +1,5 @@
 {
  "articles": {
-  "f6158228d094a7e6": {
-   "title": "How Much Dogecoin or Shiba Inu Do You Need for $100,000 at Their All-Time Highs? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWF9NakJpallweGE0VE1wSE54M09QbmdIOW05b3F2TGpwTkliWmxjV3RHYUxYcUoxdDVIMFFvVklzXy1iOVVXQUxtcUpjQkJLU09JOC1EdnlPWk5ZQVU3WGcwN19pZDQ0VDhmc2ZGMGVEejBXVjliMUFCaC1XN1RJYkVnRlQtODV2ZndScXB2LWZ2YVg3UzN5X2Q5ZEZpR2lIR21VY0tMU3hlRmhEUXotaEdFNjNuVjI1THhRSHpKS3B2Y0xpcnFsdU5MNEFvYll5M1E?oc=5",
-   "summary": "How Much Dogecoin or Shiba Inu Do You Need for $100,000 at Their All-Time Highs? 24/7 Wall St.",
-   "published": 1797789360,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797789689,
-   "id": "f6158228d094a7e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f60a1fd0cd9b0f09": {
-   "title": "Texas lost half of its $10 million Bitcoin investment - Hill Country News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWdhVXBvaVF6UjU2WFNtNDE1WktiRUt3Y2tKb0NkX3JtVWxhdHBzQndfZF9hSm5iNkEwcE5WX2xBeFJhUnJDc21ELXdJU3d0Yi0tTDQ1UkNFWTBDbHpmZ21ZVE9KRjg2RHZ0SHlMZzRjc21sV3B6VG5TV3VscEtWQm9IZFJPemJXbVJMZy1peVl3MS12UmFnX0MyS1JfcHM?oc=5",
-   "summary": "Texas lost half of its $10 million Bitcoin investment Hill Country News",
-   "published": 1797789600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797790271,
-   "id": "f60a1fd0cd9b0f09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "117a635d1ef4147a": {
    "title": "Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXBIQ21vcHZaRUlneWZlZUVNQzdlRkJZVzlvd3I1RlR5eFppTWluV1VwWkJEVFhRZFRKOXR4bl9Kd2lBRFhXMVpVZUlEYUpSS1paSzNUXzFwMi16RndQZHotVUxHV2oxems1d2gxRXFjYTJZVFA0Q1Q5aV92UGhhUVNJRGZJQXQyUmFtRG9mNV9Gb3lsODE4TnBTQQ?oc=5",
@@ -58,44 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ea90fe67f331e919": {
-   "title": "CleanSpark Liquidates $372M in Bitcoin (BTC) to Accelerate 585 MW Texas Data Center Expansion - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2ZNSnBQUjI2STlCb1BCTXJfTF9YRHljTl9LZG9tMjJGUEJYb0lwRWU0aHg4Mm4tM2I5eEhWbEhMdmJLREdSeWR5VDVUb1VpSm5QOVpiXy0zR1RjS2NFYVdsdlZyeUVEX0J2M0VKaHhNeEpwNGRvUGhQb3BQX1BwdHZtN2NwNEJKc1l5OHVBUjBTTndEWVdDeVduaVprQ1NreVZ0V3BaQzkyMGg2ME8tSEZDc0k3bmdhaE1qU1hXU1RDSE94STRuOXN2Q3ppTjRubGtEUVZ3?oc=5",
-   "summary": "CleanSpark Liquidates $372M in Bitcoin (BTC) to Accelerate 585 MW Texas Data Center Expansion Crowdfund Insider",
-   "published": 1797789620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797790271,
-   "id": "ea90fe67f331e919",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "730d833825abc312": {
-   "title": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjJibmZDekpnc2lpLVBTcXhiMTl2VnBPcGxtSGFiSl9aN0pOYkt4aW0yd1BKdExTdWZsdE5jUENHbzNMQWNrRTZDbXNDaWQ4VVhuS3pPUmVjT0FPSUNkQnZJZk1tNlhNbTN1UUFtWlFIc0F6bXpqNElYeUdHRmljeVBVS3B0aGZBa2pTZkJPRE9ZYkRKc2NvZmRsN09OMEdMQkUtckMybWY2WXhwMUE?oc=5",
-   "summary": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses unchainedcrypto.com",
-   "published": 1797789600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797790271,
-   "id": "730d833825abc312",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2e8819316eb94d8b": {
    "title": "Senate Passes Chip Export Control Bills Amid Nvidia Scandal, Sending Them to the House - PrimeXBT",
@@ -151,28 +75,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "65751dbd804050af": {
-   "title": "Bitcoin's $126K to $40K Collapse: The Forces Behind the Crash ? for KUCOIN:BTCUSDT by Amit-Rajan - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONzdWM0g4WUg2Skl5U1U3TXcxVkVrU1dSNWR6Ylc2a2xxd2dpQ1V6OE45NFowdDg3czZPUzRrY09naVp6NGVKM3o4OXhGRkxiX0ZvUlJyOFhQSnY0OWlPZGdVTnN1azU4TGx3djdPMmdHZy1UeGt6b0czLTJZRjhxZXFTOVVKWHdZc3Fva2Z2WTBWVUtHbWxZcV9WN0NqZzdPdE1pR3dzb0tNYk1zclBn?oc=5",
-   "summary": "Bitcoin's $126K to $40K Collapse: The Forces Behind the Crash ? for KUCOIN:BTCUSDT by Amit-Rajan TradingView",
-   "published": 1797789391,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797790749,
-   "id": "65751dbd804050af",
-   "score": -0.997,
-   "words": [
-    "collapse",
-    "crash"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "85d619fdbda889bd": {
@@ -944,25 +846,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f1bdfafff6d01030": {
-   "title": "Nvidia Shares Halve, Anthropic Posts Huge Losses: Will the US AI Bubble Really Burst? - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xdlUtTFNyRHJETWxaQXRRQXdZYWJWdkctdV83U2RjOWEya3J2cUJhdkNQZVI2RWpDcV9xeEFfaDFhMTVEWEUyU1QtQ3ZlTnh1SWExT1ZkMWFrN2dHWXZJUE5ERVUxa0hSS1cwODNVcm5hcDh1Y2c?oc=5",
-   "summary": "Nvidia Shares Halve, Anthropic Posts Huge Losses: Will the US AI Bubble Really Burst? BigGo Finance",
-   "published": 1797789296,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797795581,
-   "id": "f1bdfafff6d01030",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2768,25 +2651,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "978e556bd90d4abc": {
-   "title": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUtyeFRKN1YzUnRYVzRlTVVwZWxBdmNIVWsxUEQ5WTkyZmhTd3B6UGMxcFRPMTV0bUN5b283OUR0aWZqYnptdzVvUXhYQm5sZWZtVGdEcno4QjVrRGNMQlZBZ3g1U1NyMzdmNnpJRFk2LWxlbDY1d09pdkxLd2lia0NrUXU?oc=5",
-   "summary": "How a Ledger Bug Let Attackers Derive Bitcoin Private Keys From Reused Addresses Yahoo Finance",
-   "published": 1797789600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797805880,
-   "id": "978e556bd90d4abc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6db1c9398aa90675": {
    "title": "1 ETH to 2026 - Ethereum to Semiquincentennial Trump Dollar Live Exchange Rate - Bleap",
@@ -5982,23 +5846,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6f62681203a4badf": {
-   "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQOXgyRGxPRmo0ZkNSb1J3RnBmTkVMdU5rWkpDaW0xekxvc0hQVTZxbGRHYWQzUF94UHpaTGdoLXdzRDJlMldaUE9SX1pWZERMVHZtQ0k5LTBXMjNFOFFyUHJvaHplWmYwbkl3X2J4Y0RrdjR3eWNMX1Fkb0docjllNUtLd0tsOXpXaGVKSDdRenFTeHdjRUx3RERMaXQ0bllXY1ZENlgta3VjUjFHREh4VUFEUlBBb05hemdGUlFUUG1SUThuQUxESW9CODh5eS1aeGhCRktIYktWai1FT244eWhUbjdDQzZFYmo5LWRWYmdWM0ZHZUZnZkU4allQSkJoTElBTUhNN1hyT2Rwb2tCd1JxZw?oc=5",
-   "summary": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? The Globe and Mail",
-   "published": 1797789118,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797816655,
-   "id": "6f62681203a4badf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7ef84b5e9844d73e": {
    "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - Barchart.com",
@@ -9647,25 +9494,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "d16dc8c3e3876234": {
-   "title": "1 EVA to BNB - EVA by Virtuals to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nenprYkNVRlNueFdoV0dtMXJDN2NZaVJ3U0lDdldJYm9PWU9iR1JHXzN6ZUQ2R1hFbGV5djh4OU93SksyZXdOczJKUGhmeWVqZW53S1R0ZnBRUQ?oc=5",
-   "summary": "1 EVA to BNB - EVA by Virtuals to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797789216,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797828075,
-   "id": "d16dc8c3e3876234",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "c1cef0dc241cb51e": {
    "title": "US Stocks: Investors eye key inflation data as Santa Claus rally hopes return - The Economic Times",
@@ -36293,7 +36121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4718b098506672bb": {
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -38851,7 +38679,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4528abf61ac16333": {
    "title": "XRP Gained 35,162% in 2017: Could Crypto Ever See Another Rally Like It? - Coinpaper",
@@ -39372,7 +39200,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e45053e46da37f48": {
    "title": "XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? - Coinpaper",
@@ -52705,7 +52533,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b6dc250e72cf6772": {
    "title": "BSR REIT: Interest Rate Risk Adds Uncertainty (NYSE:BSRT) - Seeking Alpha",
@@ -53162,7 +52990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d614333c9ea10107": {
    "title": "Major Court Ruling: Who Controls Ondo Finance Founder’s $1.1B Fortune?",
@@ -53606,7 +53434,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ba7623e33eeedd1c": {
    "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. - MarketWatch",
@@ -58898,7 +58726,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0f03998583b30fd3": {
    "title": "Malicious AI Skills Topped the skills.sh Leaderboards",
@@ -59389,7 +59217,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9e076368294473c0": {
    "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear - CNBC",
@@ -65970,6 +65798,191 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "9f5e277a2fd0da1e": {
+   "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
+   "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
+   "summary": "Bybit has restricted transfers to and from KuCoin on its global platform, extending the impact of European Union sanctions to customers outside the bloc. Binance, OKX, Hyperliquid and SwissBorg have also introduced restrictions involving KuCoin since the EU included its global operator in the latest sanctions package against Russia. The rules vary by platform. According… Read the full story on Cry",
+   "published": 1797962414,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797962496,
+   "id": "9f5e277a2fd0da1e",
+   "score": -0.38,
+   "words": [
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38ded3d6b7fcbee6": {
+   "title": "Onchain finance tops US$330 billion, Ethereum leads stablecoins: BlackRock study - Structured Retail Products",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcGk1ZVNMY2RUWm9Rb2ZLRk80LTVpb2xQZlZlQm1UN25sNkhKc21wYzJKb0VucVlGc09tODJ0VVRQbzZYSTAxaHJ2QWl6X2x5WXZUa1lrV2tETFBvYUZPemRRekZtLWtwaW5ReU4zUEZ2UUJLYnQtN1RSa01qMmpsYkJ6U2I1ZVF3b3A2VERDU19hbHFDVEYxWGtNMFlaNWdBSjJ2Szdrb3BlYXRVSXFhLWhoNHp2MkZfN25PbDJBMGUyVjNnLWVRMmU2OGI5UQ?oc=5",
+   "summary": "Onchain finance tops US$330 billion, Ethereum leads stablecoins: BlackRock study Structured Retail Products",
+   "published": 1797954106,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797962496,
+   "id": "38ded3d6b7fcbee6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4a684b8fb7bd428": {
+   "title": "What Is Cheese Tiger Crypto? Ethereum vs. Solana CHEESE Tokens Explained - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnVLU2p2ZktyRWlRZFVaNGU5TkV3ZXRTTnNhaWtJRGl6dGg1XzlUOHR3TDRlcWYyR3N1TnRjd1YyYUozS0FxTXZ3OXdoNi14WENCQ1NpTWV6WjF1aVVJRi0xaEZYSk1pTlJnVzlLOW9OR2h5S1ZYV0d5VXcxWGFYSzFNbjRIY2tDNUFBdEhJZTVuRVBZam9pQXJwX0NvNW5wcjNNUDZqczVCQXhKVWR6S0V5Q1ppYkVZN3dFOXlUaTJlVFJuQWJR?oc=5",
+   "summary": "What Is Cheese Tiger Crypto? Ethereum vs. Solana CHEESE Tokens Explained WEEX",
+   "published": 1797957011,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797962496,
+   "id": "c4a684b8fb7bd428",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e945152e3ff540ff": {
+   "title": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXFVR2dmc3RXU1RLOUxjOVZ4REkyRF8wRC1aNkRSeWxDVzdZMDFVajBkZW1Mc2tWOS1yZVhDNl93NHV0bzVUdnlvZEx4V20zYkN1YVgzS25GYy1WaS1wcXFxckJwRWNHLTBTUGw5UTgtWVRFZzV5eTZMSm9DcTRPazR6cUZoSml4em5uXzF3MWo1V3lfTF9Z?oc=5",
+   "summary": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly CryptoRank",
+   "published": 1797955261,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797962496,
+   "id": "e945152e3ff540ff",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "77bf57505e37bb96": {
+   "title": "Bitcoin and Altcoins: Market Overview (December 22, 2026) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1hqUHVwaVg4OUJObG9JbkdlVXpNNkJhQndEZnVKbUhwV2xNN3JPd200Q1FzTjB1NjEzWHIwVzJwMXlKSTg1R0Z1UE0tenVNOEZYdlZEQ09DSkh1RWoxNV9FOWlyYXROd1BSbHF1MFpZRUhEQWZfNGx2SHl4dWJ5U2RubDZXN1g1SGtzaEFNcXlKV2I5dzc0?oc=5",
+   "summary": "Bitcoin and Altcoins: Market Overview (December 22, 2026) Koin Bülteni",
+   "published": 1797920100,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797962496,
+   "id": "77bf57505e37bb96",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "642ba479d2446d98": {
+   "title": "This Altcoin’s Binance Margin Trading Ends Today - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWtvVERPSlo4SmhlWkRPOTZvQzBmRzQ2ZFFuS1F0WTJvZk00c0Z0SmtEck02dnlfTHJGcWtlRGpPbG1VNDBBbHdmb01abGdSR0ZRQkxKdXgxaHdaaTBkZGs4SVBER1NtTzFMM0U4bDdsNUpNcUROZlF3OXpFWFBUdm94OVl6MVRRVzZONUxnMA?oc=5",
+   "summary": "This Altcoin’s Binance Margin Trading Ends Today Koin Bülteni",
+   "published": 1797925348,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797962496,
+   "id": "642ba479d2446d98",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ded5f7632f39926": {
+   "title": "Genesis’s Largest Creditor Sold 29,850 ETH in a Week: How Much Is Left? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYWNBWk1iWW5BSkVRcHB0ampuOUJpaEpQdmJHUU93eDZ3QjlqRGVMOG9FaVhKcEdDSzM4OHg3aGxIemVwbnFPWWo2M3Y1cDJzWWI4Y0ZfUXJDdUpwUmZRRWxnWHcxMm5NSk1hRGNMTkJaVHQ0c01wbUN0dTFSVS1HWFVTeHhTUDNKd0hoUnhBam9zNnJDNU9MeXJXX3dvUFlhaUZFOXA1Q21xZw?oc=5",
+   "summary": "Genesis’s Largest Creditor Sold 29,850 ETH in a Week: How Much Is Left? Koin Bülteni",
+   "published": 1797927148,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797962496,
+   "id": "1ded5f7632f39926",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3dbce3773eee3cbe": {
+   "title": "Jensen Huang says his ouster felt like getting 'hit by a bus' — and Nvidia now has an emergency succession plan - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEFteUV5Nl85SUc1SUJnOE55bVNXY3FTeng2alVBLXFJaGNIZjVPUktNQTc5djBuak56WUNWZk1YOG9FdmVZZ2I4LXFTVDVhN1ZWZ1p1UGZVUlJQcnlDeTN3NE9XMnNoVmlMbjgzNVpTSHktQzRtTjU5d3o5YlpfWW5US1BjR3VGTUhrV1kzYm8wclBNNVZmVEt2dHA?oc=5",
+   "summary": "Jensen Huang says his ouster felt like getting 'hit by a bus' — and Nvidia now has an emergency succession plan Business Insider",
+   "published": 1797961080,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797962496,
+   "id": "3dbce3773eee3cbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "925d6f2341ce0347": {
+   "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHdyelNqQXVxNzZRZDRLSURsOTJBcEJCMXVHcGZEb1RRVC1EamQ4VGhBdHNWNEM5QWJMQjNnS1U1ZmdpUDNpbGNxYUwwSEFhcTFIMkhXOTlONkZULXR5dXJSN1lNbWUya05FUVZOT1BOVmtBVjQ1VzJhdHJIVzdZa2JDX01URzEtRkZnWmszNkoyT2xS?oc=5",
+   "summary": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) Yahoo Finance",
+   "published": 1797957121,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797962496,
+   "id": "925d6f2341ce0347",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "82a7137a51d14b4d": {
+   "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHpJM1U0bjVlZ1FLY3dEcDZTTnpaSE1uUTRJSmVkbjdSVUFaTWtPZ1RjOW5CVXJGcld6VWVrUW1Ld2ZrT0xvdDR3QVc5U2x4a0VpR3pEM19PNnJicXlVZjMxcHRWMm1tNnVYODJoeC1HQ2xOVkxkNnRTRFVBYVNOOGswWGFnWkZWRmpBbXhjVE5fVUFVWFJN?oc=5",
+   "summary": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns Yahoo Finance",
+   "published": 1797961553,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797962496,
+   "id": "82a7137a51d14b4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
