@@ -6,7 +6,7 @@
  },
  "70–79": {
   "phase": "A",
-  "neg_streak": 33,
+  "neg_streak": 34,
   "forced_a": true
  },
  "80+": {
@@ -26,7 +26,7 @@
  },
  "graf 80+": {
   "phase": "A",
-  "neg_streak": 140,
+  "neg_streak": 141,
   "forced_a": true
  }
 }

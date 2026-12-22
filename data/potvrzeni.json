@@ -38,12 +38,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1797723096,
-   "until": 1797730296,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797948123,
+   "until": 1797955323,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
@@ -80,8 +78,10 @@
    "direction": "short",
    "since": 1797940891,
    "until": 1797948091,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797948000,
+   "confirm_price": 0.04717
   },
   "BNB-long": {
    "coin": "BNB",
@@ -138,16 +138,20 @@
    "direction": "short",
    "since": 1797940044,
    "until": 1797947244,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
    "since": 1797939661,
    "until": 1797946861,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-short": {
    "coin": "SOL",
@@ -164,8 +168,10 @@
    "direction": "short",
    "since": 1797939661,
    "until": 1797946861,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
