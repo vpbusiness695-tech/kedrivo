@@ -78,12 +78,10 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1797927666,
-   "until": 1797934866,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797940891,
+   "until": 1797948091,
+   "status": null,
+   "trades": []
   },
   "BNB-long": {
    "coin": "BNB",
