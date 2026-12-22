@@ -1,77 +1,5 @@
 {
  "articles": {
-  "641dc8ef6f071ba9": {
-   "title": "SEC Scraps Rule 611: Will US Stock Trading Become More Expensive? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGs5dVlERWJhcTI0ODNGZlZJNDQwS1B4MENDRkZvWS1SbTRTc0pTQVNyYmhCODAtMzg5ZkY4d0NvTGNsUWlKQVlERlRqLTktR003NkYxSnJEN3c5ZmNhTXM2Uk1taVIxMnRCdlN6cUNCbVhRb3ZKYWtYRlc5Qi1acTRaWWZQTVdrdHRQcUlSVldnUUU3Wl9YUDh0X2Y0Qzdqbl8w?oc=5",
-   "summary": "SEC Scraps Rule 611: Will US Stock Trading Become More Expensive? CryptoRank",
-   "published": 1797735511,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797735694,
-   "id": "641dc8ef6f071ba9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "771e9397b9c1c595": {
-   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZUZ3TlM3NDNkcDVKd2ZNSmI3V195Zm1lbDkxUTEtNzlzRHoyRDZJUDA0aVQtb0V3QmE4TWk3NVh3aktNQldpR25Ra3Y2YkZob3MzbDFSbWNjUk8taUlReTNVQkJPOFFZNEZwamU1R244Wk10QW04MGk0YXRRb0M1VEJHcmFPUTdfQ2JReHhicEJyb3QzZEc1UW8yS2kyNmZYTWs1VEZ1QVA0WXdjUmlVeXN1RFAyWTFSbG5iUWNvc3B5bXlheExwTWtwcDczWURJekJEU3ZtRQ?oc=5",
-   "summary": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? The Globe and Mail",
-   "published": 1797735116,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797735694,
-   "id": "771e9397b9c1c595",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "d98a42b3539c7894": {
-   "title": "Ethereum Price Prediction: Could ETH Fall Below $1,000 in 2027? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcWdkYnc3Wm1tT2xROEZ0UTZfR1dTYURVck9kSk52OHZGYUh2NjZFSTFyY2VqLWVNNUtSbTJWSmREcE1VRFlrQlFFaEh3TjZ3eHRMeHk0V1cyMnNZRzhSOElIcDdqaTNva0EwdTlPZm80UVNaRFd5dVRJS3ltYjZEYVhZT2ZQcjViTllzMDVleHZ1WmdrZklVNnpwZHhnQ0k?oc=5",
-   "summary": "Ethereum Price Prediction: Could ETH Fall Below $1,000 in 2027? CryptoRank",
-   "published": 1797735509,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797736269,
-   "id": "d98a42b3539c7894",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "649cfe0e025a50fa": {
-   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaWxxa2RMRDhRTWJkbHFYMHAyLUo4UmZvbUFBWWU0bUM4bGRrem9UXzRhNGdBS3lFNXA5cWIwbndQZDgxRGVZaG5ZWUFPWU16amNiNTQzUWpBd20wWTV4UEJvMFJGRG5DblR5aVFnQ0l0STVJRGJuUkVyYUEtY2pZclRKc0ZkQ3pOa3E5dEhZRVU5SkRUTS13TklNOWo3Y2Q0X2JPb2pEUXBDWDc4aFFtUG1Ya05VeFZ5cEphUkRjNDlYT1ZTNXRxbXFaMGR0NnVxbDc4dQ?oc=5",
-   "summary": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? The Globe and Mail",
-   "published": 1797735229,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797736269,
-   "id": "649cfe0e025a50fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "f9b8af8c563d270d": {
    "title": "Bitcoin’s Biggest Withdrawals Explode As Investors Lock In Their Worst Losses In 15 Years, Data Shows - Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWVhUc3I0UXhvTFJHZlQwR2NWVW5WNXdIOC14N05lVVV0SXQ2dXJuUkpOQ0I4UkJkQUdhMkY0VHhUcjB2RGw3dTM0ZzNGQlk3V01hTVhja3ZLc1dDVjRRZWZ6QUdZRVN0ZkJjSHpLV2NxWkg5cGZwbVhRUW1KYVQ3U3Qzc2VxVjc0NTJxUzF4WGd4LU9FMEw1UFVuTEZPUXZXMW1rWWlQLXdqQ3ZvZUtBVHV4OEVXWEluQzdUWHpuYlVZNTk4emg4?oc=5",
@@ -111,23 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6a0e2e25709eeef6": {
-   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaVFUQ3lDR2g3Skl5ejgxRlJCTTFxNHFQaU56czhfenZQazhvWUZiRnc1OUtYenFTbkJybGhrRjJaZDJROEMzaEczenh6bmU2M0U4UDBVXzJ4ajZ4Rm1QWV9fcEV3N0xRLVJHRV8wN0M1c05wX0JCOXJfU3RzQ29zbTBUSlNmUjhZbFptZ1htNDhFQW1vdUZpd2xsVGUzQ3NTNUtUN21jUHJOblRndktCQzJ6ME45cWEzY2RFSTAtczFRSnR4MjUxODlmUFU?oc=5",
-   "summary": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? The Globe and Mail",
-   "published": 1797735116,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797737493,
-   "id": "6a0e2e25709eeef6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "069f8bd8f0b7e5cd": {
    "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027? - Livemint",
@@ -186,23 +97,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "f6edc9763d64ef62": {
-   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3NieEwtRFRZUHRZR1JjRVpmSFJpZmlyT3hLazBkbG5FV1BPSjlqTmFFcTBIQWszb1dHaEdWNGVkbW9WR3U2VGl2ZFZ1ZEc3Z1YxZkg0WU01OGtFSVdCNngtbmJQczhxQV9jSEtCV3BCM25HaW1IUklPc1NrU1J4b194QXRYVUotdjE1Tm1xckJtVDVDME1BR1czUjl2X0J6bW4xWGdXWXVENFF5NWRYRmxuQl84NnpyQXU4dmxXSWlBSk1OSjVkRVdiUWZwbmZMVU9zSg?oc=5",
-   "summary": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027? The Globe and Mail",
-   "published": 1797735105,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797738679,
-   "id": "f6edc9763d64ef62",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "2d16d4041fe31511": {
    "title": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - Yahoo Finance",
@@ -394,23 +288,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "a4d97131760cbcb6": {
-   "title": "Cantor’s 13F Shows Its Nvidia Shares Fell 45% in Q3 2026 - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejdNMnlETGtZa09oM19sRFU2bHZCZThRQ1o4bDBtX0t5eEFrZElNS21WTVlGcm4xN1FDTG1uZlRIOUJwTVBXczZTQnhVWlVoUXVQMzJNTms4LWptODlKaHIxYkpOMnU3NklXdnhVSDlRRTh4SV9jdmNwd1lPSFN3eFhKeUtJc1phbEE?oc=5",
-   "summary": "Cantor’s 13F Shows Its Nvidia Shares Fell 45% in Q3 2026 FourWeekMBA",
-   "published": 1797735220,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797742261,
-   "id": "a4d97131760cbcb6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4e2839a709d3a1a5": {
    "title": "XRP price at Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -1809,27 +1686,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ef18f95d149ff854": {
-   "title": "Bitcoin Eyes $50K as Bullish Pattern Emerges: Here’s What Traders Need to Watch - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWmxiZFF2UVVGS2UwMEphZS1UMF91WmUycUJ5OGx3U3hhWGNkTEwwNWhsSWFqOTRhdzgxLUtPaFdnMS1tWXE0VnpTQkppZ1lPVHg5dHBicHQwa3BrYlN3b2E2VnM1UEZJdlc4SGstckcyNmF4Y2VnQkI3T0NqWHVzaU5LTzJNNVhxMUNoU21ycTByNjJ5VkQ4TXhUREJadEVnMENoTGY1cGlXaGdJY2VERVk2dDQ?oc=5",
-   "summary": "Bitcoin Eyes $50K as Bullish Pattern Emerges: Here’s What Traders Need to Watch CryptoRank",
-   "published": 1797735511,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797753634,
-   "id": "ef18f95d149ff854",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b851f1ec6f3a0e07": {
    "title": "Citi weighs Bitcoin’s four-year cycle: Historical pattern or predictive tool? - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbktwVU9EUWNDeEc2dUUxWnBWam1xZEVsallNd2hLWTMwLWtPRGc2cVdjdnpyNE55aTk1cDlpN3FKWVR2dUFUUEo1LXQ1VjljQXFkb3Y5OTg3ZjBLaGt4Q2ZGUE5OS1g2azFUMTVmb0g4UG9RX0dMU0dtUXQxbHJ4S2hzdWpGMHhqRzdNQnpIalVTeDI0NWhuek9oQ0tkRFNmSHJObmdMSzc3aU0zSzQ2ZkFHUXdUeUZiX0p4anNxdkFMYnZXckZEOXozQ0Q?oc=5",
@@ -2438,26 +2294,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e3c3fca6c52aea3c": {
-   "title": "Pension-usdt.eth Opened Short Positions in Bitcoin and XYZ100 Yesterday, With a Position Value Exceeding $34 Million. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0FJZ1h4YlpKaHFyajFHSmVzUERhazQyM0RZOHNtVWhCNGdHcFJIMDAxTkVlTUtXZTBvd0lmd1hodkJOQkgyY2ZwNUg2UFMyekh3TW9TalMybUF0cjJrLUM4dlh5LWZ5NlBMUjVLbjlJNThrdU9taTV1RGVTVkFlRXlKZWxYZ2F5R0lMSXdLTUdYeXdONTRnRUVNYzZWSUR4OVlFNFdzV29mY0J3NmlpdXF3OWc0UQ?oc=5",
-   "summary": "Pension-usdt.eth Opened Short Positions in Bitcoin and XYZ100 Yesterday, With a Position Value Exceeding $34 Million. Moomoo",
-   "published": 1797735484,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797756061,
-   "id": "e3c3fca6c52aea3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -3220,27 +3056,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "8d56370ace7e797c": {
-   "title": "Bitcoin Price Prediction: Could BTC Fall to $30,000 Before Recovering in 2027? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGFtN25BRXlYbWdEOWpNWEhnUC1MWUM3aGZ6R3hPVUZFcFlCWnp0WFVWdFBXZmw1WU0zZDg3aEFxcEJQVVFwMXJLckgzUmJ5Q21YZUN4OUl0T05tS29KZXF6SFByV1lubDU4X2pOOUlKT0RNeWRONnk5aGZyUnh5dWN1ZTA4NzA3dF9MVnc5RVYxcXZleHJTbVdLSUh1QkNaRnU1UGJBcnB4UVpWUGxndFlPUQ?oc=5",
-   "summary": "Bitcoin Price Prediction: Could BTC Fall to $30,000 Before Recovering in 2027? CryptoRank",
-   "published": 1797735513,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797758319,
-   "id": "8d56370ace7e797c",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "20deaa5f3790b3ce": {
    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027 - TradingView",
@@ -7970,25 +7785,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2667beba909f0ebf": {
-   "title": "Uniswap Whale Held Through Profits, Sells 648,485 UNI at a $950K Loss - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaEZIRlRuc3BuS3JraDhLTU5aNmt1OUhoTjZGM0FsaFFuZkpZLTdJTGtMXzVOTVRSSXBCak55RnpFaTNlT3NwYVgwaEZqZ1l1UHY3MzhlVmJMM2l2RmdqM2VmaVc4c0JHRmNabmNSQ3RDWWIyUkhFeGNubzNJMU5qcWpqd1ZVRjFPV1ltbzljY0lEMVFIQk5DS0hkZm5VT1VuNmZ2M1NUQzU?oc=5",
-   "summary": "Uniswap Whale Held Through Profits, Sells 648,485 UNI at a $950K Loss Koin Bülteni",
-   "published": 1797735370,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797774666,
-   "id": "2667beba909f0ebf",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -59594,6 +59390,59 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec31fa4a27268731": {
+   "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
+   "link": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+   "summary": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full cost per task is unknown.",
+   "published": 1797908034,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797908497,
+   "id": "ec31fa4a27268731",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00145f4d3cb003ed": {
+   "title": "Ethereum ETH - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
+   "summary": "Ethereum ETH Blockworks",
+   "published": 1797901077,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797908497,
+   "id": "00145f4d3cb003ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64960752b7738b31": {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "published": 1797907712,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1797908497,
+   "id": "64960752b7738b31",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

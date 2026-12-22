@@ -16,15 +16,15 @@
    "risk_usd": 39.34,
    "notional": 3397.99,
    "entry_ts": 1797892860,
-   "checked": 1797907887,
+   "checked": 1797908497,
    "reason": "„Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union“; sentiment ADA +0,07 (14 zpráv za 24 h); trend: cena 0,1260 $ pod 50h průměrem 0,1285 $; RSI 14: 44",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.7,
-   "last_price": 0.1263,
+   "unrealized": -6.31,
+   "last_price": 0.1261,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7290,14 +7290,14 @@
   ],
   [
    1797907273,
-   1935.82
+   1941.21
   ]
  ],
  "next_id": 94,
  "streak_reset": 1797906240,
  "pause_until": 1797992640,
  "equity_last": [
-  1797907887,
-  1935.82
+  1797908497,
+  1941.21
  ]
 }
