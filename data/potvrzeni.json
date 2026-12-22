@@ -59,8 +59,8 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1797901300,
-   "until": 1797908500,
+   "since": 1797912108,
+   "until": 1797919308,
    "status": null,
    "trades": []
   },
@@ -69,8 +69,10 @@
    "direction": "short",
    "since": 1797903089,
    "until": 1797910289,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
@@ -87,8 +89,10 @@
    "direction": "long",
    "since": 1797907273,
    "until": 1797914473,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1797912000,
+   "confirm_price": 45860.7
   },
   "SOL-long": {
    "coin": "SOL",
