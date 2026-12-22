@@ -16,15 +16,15 @@
    "risk_usd": 42.38,
    "notional": 3416.96,
    "entry_ts": 1797925267,
-   "checked": 1797927666,
+   "checked": 1797928286,
    "reason": "„Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized S“; sentiment DOGE −0,36 (19 zpráv za 24 h); trend: cena 0,0471 $ pod 50h průměrem 0,0478 $; RSI 14: 38",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.42,
-   "last_price": 0.04708,
+   "unrealized": -27.66,
+   "last_price": 0.0474,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -59,29 +59,29 @@
    "orig": "papir:105"
   },
   {
-   "id": 192,
-   "coin": "BTC",
+   "id": 193,
+   "coin": "LINK",
    "direction": "short",
-   "entry": 44904,
-   "sl": 45355.4696363061,
-   "sl_initial": 45355.4696363061,
-   "tp1": 44226.795545540845,
-   "tp2": 44001.0607273878,
-   "tp": 44001.0607273878,
-   "qty": 0.041177009441293703,
-   "qty_open": 0.041177009441293703,
-   "risk_usd": 21.19,
-   "notional": 1849.01,
-   "entry_ts": 1797925267,
-   "checked": 1797927666,
-   "reason": "„KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance“; sentiment BTC −0,13 (121 zpráv za 24 h); trend: cena 44 904 $ pod 50h průměrem 45 119 $; RSI 14: 45",
-   "quality": 72,
+   "entry": 7.57,
+   "sl": 7.650161708968016,
+   "sl_initial": 7.650161708968016,
+   "tp1": 7.449757436547978,
+   "tp2": 7.4096765820639705,
+   "tp": 7.4096765820639705,
+   "qty": 115.51015836230053,
+   "qty_open": 115.51015836230053,
+   "risk_usd": 10.49,
+   "notional": 874.41,
+   "entry_ts": 1797928286,
+   "checked": 1797928286,
+   "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,570 $ pod 50h průměrem 7,685 $; RSI 14: 40",
+   "quality": 81,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.24,
-   "last_price": 45001.0,
+   "unrealized": -0.61,
+   "last_price": 7.57,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -90,30 +90,30 @@
    "max_hold_h": 24,
    "quality_factor": 1.0,
    "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance",
-   "fees": 0.924506,
-   "slippage": 0.369802,
-   "funding": -0.044682,
-   "funding_ts": 1797926400,
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance",
+   "fees": 0.437206,
+   "slippage": 0.174882,
+   "funding": 0.0,
+   "funding_ts": 1797928286,
    "trailing": true,
-   "atr": 300.97975753740127,
+   "atr": 0.05344113931200992,
    "shadow_rules": {
     "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
     },
     "A3": {
      "ok": true,
-     "why": "na BTC se nevztahuje"
+     "why": "BTC za 4 h -1.8 ATR"
     },
     "A4": {
      "ok": null,
      "why": "čeká na potvrzení reakce trhu (do 2 h)"
     }
    },
-   "base_risk_usd": 21.19,
-   "orig": "papir:106"
+   "base_risk_usd": 10.49,
+   "orig": "papir:107"
   }
  ],
  "closed": [
@@ -11886,6 +11886,69 @@
    "gross_pnl": 44.63,
    "pnl": 39.54,
    "r": 1.01
+  },
+  {
+   "id": 192,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 44904,
+   "sl": 45355.4696363061,
+   "sl_initial": 45355.4696363061,
+   "tp1": 44226.795545540845,
+   "tp2": 44001.0607273878,
+   "tp": 44001.0607273878,
+   "qty": 0.041177009441293703,
+   "qty_open": 0.0,
+   "risk_usd": 21.19,
+   "notional": 1849.01,
+   "entry_ts": 1797925267,
+   "checked": 1797927666,
+   "reason": "„KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance“; sentiment BTC −0,13 (121 zpráv za 24 h); trend: cena 44 904 $ pod 50h průměrem 45 119 $; RSI 14: 45",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 45001.0,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance",
+   "fees": 1.858307,
+   "slippage": 0.743323,
+   "funding": -0.044682,
+   "funding_ts": 1797926400,
+   "trailing": true,
+   "atr": 300.97975753740127,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 21.19,
+   "orig": "papir:106",
+   "exit": 45355.4696363061,
+   "exit_ts": 1797928260,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.59,
+   "pnl": -21.15,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -13783,14 +13846,14 @@
   ],
   [
    1797927666,
-   2020.98
+   1981.22
   ]
  ],
- "next_id": 193,
+ "next_id": 194,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797927068,
-  2034.57
+  1797928286,
+  1981.22
  ]
 }

@@ -1,6 +1,123 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 323,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04705124,
+   "sl": 0.047568624977614986,
+   "sl_initial": 0.047568624977614986,
+   "tp1": 0.04627516253357752,
+   "tp2": 0.046016470044770025,
+   "tp": 0.046016470044770025,
+   "qty": 66144.19292775159,
+   "qty_open": 66144.19292775159,
+   "risk_usd": 38.6,
+   "notional": 3112.17,
+   "entry_ts": 1797925267,
+   "checked": 1797925267,
+   "reason": "„Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized S“; sentiment DOGE −0,36 (18 zpráv za 24 h); trend: cena 0,0471 $ pod 50h průměrem 0,0477 $; RSI 14: 38",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": "331",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.18,
+   "last_price": 0.04705124,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized Sales, BTC Realized Losses Hit 15-year High - Analytics Insight",
+   "fees": 1.556083,
+   "slippage": 0.622433,
+   "funding": 0.0,
+   "funding_ts": 1797925267,
+   "trailing": false,
+   "atr": 0.00034492331840999197,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.8 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "pásmo skóre 70–79 je ztrátové"
+  },
+  {
+   "id": 324,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 44904,
+   "sl": 45355.4696363061,
+   "sl_initial": 45355.4696363061,
+   "tp1": 44226.795545540845,
+   "tp2": 44001.0607273878,
+   "tp": 44001.0607273878,
+   "qty": 0.0375040368317524,
+   "qty_open": 0.0375040368317524,
+   "risk_usd": 19.3,
+   "notional": 1684.08,
+   "entry_ts": 1797925267,
+   "checked": 1797925267,
+   "reason": "„KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance“; sentiment BTC −0,03 (122 zpráv za 24 h); trend: cena 44 993 $ pod 50h průměrem 45 102 $; RSI 14: 47",
+   "quality": 62,
+   "trend_ok": true,
+   "suggestion_id": "332",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.18,
+   "last_price": 44904,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance",
+   "fees": 0.842041,
+   "slippage": 0.336816,
+   "funding": 0.0,
+   "funding_ts": 1797925267,
+   "trailing": false,
+   "atr": 300.97975753740127,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je nad 50h průměrem, skóre kvality 39 < 60"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -22468,11 +22585,11 @@
    745.43
   ]
  ],
- "next_id": 323,
+ "next_id": 325,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797927068,
+  1797928286,
   745.43
  ]
 }
