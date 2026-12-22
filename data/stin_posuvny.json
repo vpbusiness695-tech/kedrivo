@@ -6,7 +6,7 @@
    "coin": "ADA",
    "direction": "short",
    "entry": 0.125968,
-   "sl": 0.12498114856933885,
+   "sl": 0.12458114856933886,
    "sl_initial": 0.12724914856933886,
    "tp1": 0.12404627714599172,
    "tp2": 0.12340570286132228,
@@ -16,15 +16,15 @@
    "risk_usd": 39.34,
    "notional": 3397.99,
    "entry_ts": 1797892860,
-   "checked": 1797917480,
+   "checked": 1797918024,
    "reason": "„Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union“; sentiment ADA +0,07 (14 zpráv za 24 h); trend: cena 0,1260 $ pod 50h průměrem 0,1285 $; RSI 14: 44",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 25.92,
-   "unrealized": 47.2,
-   "last_price": 0.1241,
+   "unrealized": 43.15,
+   "last_price": 0.1244,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -54,7 +54,7 @@
    "base_risk_usd": 39.34,
    "orig": "papir_graf:92",
    "tp1_ts": 1797917340,
-   "trail_best": 0.1237
+   "trail_best": 0.1233
   }
  ],
  "closed": [
@@ -13651,14 +13651,14 @@
   ],
   [
    1797915693,
-   2038.3
+   2034.25
   ]
  ],
  "next_id": 191,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797917480,
-  2038.3
+  1797918024,
+  2034.25
  ]
 }

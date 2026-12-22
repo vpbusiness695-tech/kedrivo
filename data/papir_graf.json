@@ -1,60 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 92,
-   "coin": "ADA",
-   "direction": "short",
-   "entry": 0.125968,
-   "sl": 0.125968,
-   "sl_initial": 0.12724914856933886,
-   "tp1": 0.12404627714599172,
-   "tp2": 0.12340570286132228,
-   "tp": 0.12340570286132228,
-   "qty": 26975.030536345384,
-   "qty_open": 13487.515268172692,
-   "risk_usd": 39.34,
-   "notional": 3397.99,
-   "entry_ts": 1797892860,
-   "checked": 1797917480,
-   "reason": "„Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union“; sentiment ADA +0,07 (14 zpráv za 24 h); trend: cena 0,1260 $ pod 50h průměrem 0,1285 $; RSI 14: 44",
-   "quality": 100,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 25.92,
-   "unrealized": 47.2,
-   "last_price": 0.1241,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union",
-   "fees": 2.535533,
-   "slippage": 1.014213,
-   "funding": 0.36903,
-   "funding_ts": 1797897600,
-   "trailing": false,
-   "atr": 0.0008540990462259023,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h +1.1 ATR – neshortovat altcoin"
-    }
-   },
-   "base_risk_usd": 39.34,
-   "tp1_ts": 1797917340
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -5406,6 +5352,65 @@
    "gross_pnl": -17.31,
    "pnl": -19.5,
    "r": -0.99
+  },
+  {
+   "id": 92,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.125968,
+   "sl": 0.125968,
+   "sl_initial": 0.12724914856933886,
+   "tp1": 0.12404627714599172,
+   "tp2": 0.12340570286132228,
+   "tp": 0.12340570286132228,
+   "qty": 26975.030536345384,
+   "qty_open": 0.0,
+   "risk_usd": 39.34,
+   "notional": 3397.99,
+   "entry_ts": 1797892860,
+   "checked": 1797917480,
+   "reason": "„Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union“; sentiment ADA +0,07 (14 zpráv za 24 h); trend: cena 0,1260 $ pod 50h průměrem 0,1285 $; RSI 14: 44",
+   "quality": 100,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 25.92,
+   "unrealized": 0.0,
+   "last_price": 0.1241,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union",
+   "fees": 3.367751,
+   "slippage": 1.3471,
+   "funding": 0.36903,
+   "funding_ts": 1797897600,
+   "trailing": false,
+   "atr": 0.0008540990462259023,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.1 ATR – neshortovat altcoin"
+    }
+   },
+   "base_risk_usd": 39.34,
+   "tp1_ts": 1797917340,
+   "exit": 0.12340570286132228,
+   "exit_ts": 1797917760,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 60.48,
+   "pnl": 55.4,
+   "r": 1.41
   }
  ],
  "equity": [
@@ -7299,14 +7304,14 @@
   ],
   [
    1797915693,
-   1994.72
+   2002.92
   ]
  ],
  "next_id": 94,
  "streak_reset": 1797906240,
  "pause_until": 1797992640,
  "equity_last": [
-  1797917480,
-  1994.72
+  1797918024,
+  2002.92
  ]
 }
