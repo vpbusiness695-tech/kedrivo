@@ -1,43 +1,5 @@
 {
  "articles": {
-  "effa00be0d356732": {
-   "title": "Franklin Templeton’s BENJI can move on Christmas Day. Can investors cash out?",
-   "link": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
-   "summary": "tZERO’s deal would expand access for eligible partner clients, while cash redemptions follow fund hours and intermediary cutoffs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797797926,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797798064,
-   "id": "effa00be0d356732",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ad1b0dcfd21da96d": {
-   "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFJiTE1odXVCLVdRbHR3UHlKRy1hekFJeVROaE5GczNtRC1fTGVpZGRqUTJPNkhrOTdrSEVtR1RvV0pqTUV2OW13ZEthaDBsQlducE1LRmpUaTFESkl2dWtnOUNuLTVyWW1OMDlhenNyMDM1clVheEIxSkZrWnMxeXlNMkVHUklRS0tOcllQZUoyN1Vmc2tQemJPZGlNWjR3Wk1ZZnA0MlRPTHFXbFZsSFl0d28?oc=5",
-   "summary": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist Eurasia Business News",
-   "published": 1797797493,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797798064,
-   "id": "ad1b0dcfd21da96d",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "7915cd0be26701a0": {
    "title": "Bullish's $4.2B Equiniti Deal Gets SEC Tokenization Relief - Altcoin Buzz",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wQU5DRWg5dWQwYkp6SHo5NUo4Y19qWnpOcUstU2JXZF9KNzhwWWZiLVhfQ0k5SUZ4SnB5dzQtbkJIOHMyZkVuZ19xVTF0b2FXVTFDLXNWbXhuUHFvV3Z2eFNjWjIxVl81ZnNDSmlrMWthcFR4WnF3NQ?oc=5",
@@ -7562,23 +7524,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "ac3bd78260d996eb": {
-   "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSlFtOHZoT3JhYWg0VFFtc3k4aTNpcWlvdTNfWjBocGVWdjNGUjFkX3dIVmxtN0hkdDdsVUtnUmt1MnZXYS1XX2tzSHNOMzd2U1gzb0M2OXN5cDBoR1lJSW82d0hVcUtFN2VFdUFwT2dZTW44bEc3b2VUbDZKLU1rMVRfZTdWSmxHYy15SGgxMGJIYTJ6UC1MSEZnTDNYUUtvX0wzV0ExVnJsMWl3Y20xbUdxalJHUE9Lc0tRZEc4UVhEVkJsMW0ybjRHbF9LaVRJZXhGOTBCV0lVMEdaRm9EYjhULWdBUTRlLUN6Rkl4ekh1cEhzcHRHUTNKbWI?oc=5",
-   "summary": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations The Globe and Mail",
-   "published": 1797797521,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797828664,
-   "id": "ac3bd78260d996eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4353982593dbac97": {
    "title": "Gold muted as markets await inflation data for Fed rate clues - Zawya",
@@ -35810,7 +35755,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c1a69f86da9b43d5": {
    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
@@ -40602,7 +40547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "184b88044fbd0799": {
    "title": "Altcoins in 111-Asset Sample Show Deeper Losses Than Bitcoin - www.tokenpost.com",
@@ -42770,7 +42715,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "cfbf817d75efaa93": {
    "title": "Cardano price Today at 11:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -42789,7 +42734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "164bfa36ae84f3ea": {
    "title": "Litecoin price Today at 11:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -42808,7 +42753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "35923a6e5409da21": {
    "title": "OJK issues financial integrity rules for crypto industry - IDNFinancials",
@@ -43164,7 +43109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c44a2d1f867ae53a": {
    "title": "US Dollar Index holds above 106 as bulls eye PCE, Fed outlook - FXStreet",
@@ -43997,7 +43942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5fe6dd0926662be2": {
    "title": "1 SOL to GROKTORA - Solana to Groktora Live Exchange Rate - Bleap",
@@ -48866,7 +48811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0e2b24fd08ca39d8": {
    "title": "PrimeXBT Insights: Chainlink, Avalanche, NEAR and Hyperliquid – 4 Altcoins to Watch Heading Into 2027 - Cryptonews.net",
@@ -53237,7 +53182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "05474d8af09666b3": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Slide Amid 'Extreme Fear' Sentiment, but Top Analyst Believes the 'Worst May Be Over' - Cryptonews.net",
@@ -61917,7 +61862,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "296af71ed266f3bc": {
    "title": "White House AI task force opposes tight rules, cites 12 existing measures - Cryptopolitan",
@@ -61972,7 +61917,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "16463ec6883e8111": {
    "title": "Gold extends losses as dollar firms ahead of U.S. inflation data - CNBC",
@@ -62182,7 +62127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "9c6c561a5e2f3a39": {
    "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting - CoinDesk",
@@ -62804,7 +62749,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "47d76ec82bb83395": {
    "title": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years? - 24/7 Wall St.",
@@ -65125,7 +65070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cc6117ec21acc807": {
    "title": "EMURGO and Yoroi deregistered their Cardano rep... - Pluang",
@@ -66123,6 +66068,213 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "1032f477fa0ad4dd": {
+   "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
+   "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
+   "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797970222,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "1032f477fa0ad4dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6bce322bf289e97": {
+   "title": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmFqZGJsNVQwMlhfU0NPYkJoM1Q1WHNYTXNRSXB1RFFla1REd09TUTJVY2pOQ3ZETU9qSW9Ubk93Z01IdzZFN1MxWmV5TTV1LWItX05sYXNVMHA1Q2xmemQtVzl0bEJSQVUzMjRtcVFqbUJBT0pudkNYWTZveFRXX3VIV0xYc1dMNWowVVVTRnJYdHVSYnd0ak5hUFNhbk8ybjhzcnpTZEFOcjlBQjZzQVBUS0ZfbHR1ODRYaHhLV1lXdw?oc=5",
+   "summary": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? 24/7 Wall St.",
+   "published": 1797970140,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "e6bce322bf289e97",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "431aa93518df21f3": {
+   "title": "Strategy Reports $629.5 Million Stock Sales, Bitcoin Purchases - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeHFhU3hVSnRRSkFyeTV3NVYwWk52NnJEOWdwRGk3bDZxMktXNnA2bk53WFBFcjVnMkEzMEwtX2VVN2MyMkpkTGEyendPczdXVmFGWDZjeVFNeUFWX25GWUtSak9abk14RFFpeDV4bWFHSFA0eUpUQ1NwZGxOY054OVlGVmJpQnpIaDN5cmRYbDJvcGZ4U21iZVV6dzF0RTNMMXN4ZERRZDdrdWhpU3ZNTnRXZGhod0ZMb290ZjM2Q1VONXdPNEloY2U5NF82VXJzWEtPRnVjbElKd1FucmRPeg?oc=5",
+   "summary": "Strategy Reports $629.5 Million Stock Sales, Bitcoin Purchases The Globe and Mail",
+   "published": 1797970174,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "431aa93518df21f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "320d425d68187fa2": {
+   "title": "IMAGINE BUILDING AN ENTIRE COMPANY AROUND BUYING BITCOIN JUST TO SELL THE BOTTOM. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVBqUjVHdmIzUFBpZURaQXhmcnhqOGU2bFVvTEpHNE5zTUk4ODBjOGhnNUdzNUgyc0NLN2JQX3JZQVNBakhzdWwyY3M1elZfUHNteWJEQ1hpU3lkQnBCUkM4dUNUMFZoaGN3VnlVTTI3ejUzN1ItcGQwNEEwQVh5ZXNybmRNTk5SQU9qUlRfcEpOTXBzYVU5Sm5nN0pkOWFlMW9UMnhESUozZ0hxV0hMNmF6VTdYOTlZMGc?oc=5",
+   "summary": "IMAGINE BUILDING AN ENTIRE COMPANY AROUND BUYING BITCOIN JUST TO SELL THE BOTTOM. Moomoo",
+   "published": 1797942452,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "320d425d68187fa2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a321f87883ac35b3": {
+   "title": "Tom Lee’s BitMine Owns 5% of Ethereum. What if It Stops Buying and Creditors Keep Selling? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0l5YzdzNVJVUVBTWHBlM2sxQkxYS1JkQTF2T3pBNGF4RWU4ZFBVU2Nyb1ZxUi1yb2drYU5teTgtYWFDSEJyTHYxZ0hTczJoQjRuOGhOd0pqRzZYLWdRODBob1VTcE9XTkJMUTZ3MXRsTW40bjBjY0dJOG4wcDN6d3RURU1iaWZMOTNjalRLWFNreXpWV0tBc29fMzRyZTJGeU5Ic1B6UVV5T0lXSE41eVNyTWU5Q29TcHEwYk5ES1RNMVFfVWVwV0xBZEVJemFxUGtNLXpKekV3MFRmSW1LWFNhQUJyVFNBckJxREZyanZHMGI1b0dZX2VWVnp3ZFE5?oc=5",
+   "summary": "Tom Lee’s BitMine Owns 5% of Ethereum. What if It Stops Buying and Creditors Keep Selling? The Globe and Mail",
+   "published": 1797966076,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "a321f87883ac35b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "928e5f47e2f252c1": {
+   "title": "1 SOLSTICE to SOL - Happy Winter Solstice to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JMFo4NFdCLXJ2bUx6SVFnRlpQU0dtRnJfYUVEb2d3NWpKTnlnczl0VkZSVGoyVjN2NGc1VGhuWkVIX1NsY1l3eFNYeG51Vnd1NHA1TU1mSmlkQ0ROTVJMaU5hXzlvQy0zNXpVQUQwU0dZZw?oc=5",
+   "summary": "1 SOLSTICE to SOL - Happy Winter Solstice to Solana Live Exchange Rate Bleap",
+   "published": 1797968367,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "928e5f47e2f252c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c1dd7a2210cc179": {
+   "title": "3 Cryptocurrencies That Could Rally 10x Without Reaching Their All-Time Highs - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaXhDR2VTVlljN3hINEhsMXQ3bS1ycHE4c05kdlh6Yl9TMEZtUDFLSXh1NHUxU3RtOVc4LTdUVkNOVldYNUV2TmN0YTZzbW91TUFEX01GYmxqQ25GWGtUWkhWMTZRdjEzOGpNcjRySjZEODFONHV2VjlkeGhSSkxLTVlvZ091QXkzWFJ0RjZfc1JLQy1aOEM1QlZpWWw4TTVOMWNSbnY4MXlRSjFWVEVoTDk0c3VhekxxeDRjMnc2NVVXaGh1cy1GYlkycnRGMFhtZV9tbUZqd1daZ0dwNEV1Ukc4SDNUa0dncVczTUh1Z0VqdTFURjB3MVU2VGJpMEJr?oc=5",
+   "summary": "3 Cryptocurrencies That Could Rally 10x Without Reaching Their All-Time Highs 24/7 Wall St.",
+   "published": 1797966420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "3c1dd7a2210cc179",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6386ce650d8dbe42": {
+   "title": "Cardano price Today at 2:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSZnFrS1QtOGtfNkxoVTd3VUJicktyVVJKWkdSd2h1Rk83YlRqWkV6S0stTjBDMGJMTnFMbloyQTFiQnJtalZfSFhyaU4wSTZKclp5Tm1IQ2RMdVN5QUo3Sk5SdUR5UzdRcnlfOTZBekZNek80?oc=5",
+   "summary": "Cardano price Today at 2:45 pm ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1797968195,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "6386ce650d8dbe42",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "709ebe3a92a385a3": {
+   "title": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCZkR3Si1yd29HOGVqWE50MHh6OWdHUjBWajl3MjF1Z1p6NmhtNUN5Tk5HQUJ6dnZCSWlYS2hZbm5VdXpJZjFrWUxHbHl5UmpvM0dDcVZ4RmNuNzIxckNXVmdIRlhxQnNtUmt2MEFzNWJ4NXNO?oc=5",
+   "summary": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach? CryptoRank",
+   "published": 1797886190,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797970867,
+   "id": "709ebe3a92a385a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e2a24a142898b67": {
+   "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1c1OXdldVhCaE9CRDdZblprMXRZd0JDdTJ4QVp1bjN1RmNUdHNsWGNsQU5jeHdYcUIxQ3hVT09Ic3BXX0x4Wm9VNkc0SF96SGVaTXNHdlBxNjItNUpycXhnVXI0WGsxSUhDYmNTbHg1aUtkOURVaEhUdnZOTk41OS1zbTFUSXJiMTNqVWFudnNnMW1ISGw3M0Y1ODViMVExanNfZDdhMEdZOVE3VWtGYWJ6eHROLVdWd3c?oc=5",
+   "summary": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? Nasdaq",
+   "published": 1797958860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797970867,
+   "id": "0e2a24a142898b67",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9e68a3a24efac2ea": {
+   "title": "Nvidia: Forget About The P/E (NASDAQ:NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyNWNnb3F3T25GWHZfcjFjTjEzd1B5Uk9MMnNYZGRIcngwWWNkWjhnd2djTzluR3Y1UDlwZTNLTzFYSEE5TEVkb0t1RG12djBqQXdZb2NJdGZrbEpVd1YxWFlqMGNROEFsVUFsa2ZsWEhicFJkOVE?oc=5",
+   "summary": "Nvidia: Forget About The P/E (NASDAQ:NVDA) Seeking Alpha",
+   "published": 1797969739,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797970867,
+   "id": "9e68a3a24efac2ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
