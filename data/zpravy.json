@@ -1,27 +1,5 @@
 {
  "articles": {
-  "905205136e4110b4": {
-   "title": "What Could XRP, Ethereum and Solana Be Worth if Bitcoin Doubles in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDhxWnFMT0FOaklnWjlMOV9TWFBhbUc3aEMxVEtKZG9sVTRDdXRQTmhyYnpZanRUU3N6bjd3TW03WHlIWkJEX0k2V3FZSkpKZEh5TzJSRk9sMjVFTmg2cnlCRWVfVWQtcEhFUFpfZFpCS1VVd0k2Z0FXd0M5SEpmYUhHS0plSWZ5YXZLV1FoNkVtSVVkU19NZnVxTS12aldod2p4czBBaVVOMFN2TW8yenJDQ0JkSGhnMGZKTjZSMjUtR0dNWjU0TA?oc=5",
-   "summary": "What Could XRP, Ethereum and Solana Be Worth if Bitcoin Doubles in 2027? 24/7 Wall St.",
-   "published": 1797803940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797804659,
-   "id": "905205136e4110b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3579c320f2eb9d12": {
    "title": "XRP price at Dec 20, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEowZzlURm9TQlFRZ1VrbU9zbXhSTGdRcEdqc2toUEZ3SUlrWHE2dldWc0E5cEppb20xNTBXUkg5OHJucUlTa192enZGUlRkNlhwbkQ2TF9YSVgyWC1yX3hnaW1rVElLU0paSFduQXYyM3Q4ZXNXZzY2b3FGcy1zVkxsZEZSdTlKNUpuSGRxTUpkdEpPanFHTm5ieGt0ZU4za3pXbkZvaERLX2hfZ2c?oc=5",
@@ -128,27 +106,6 @@
    "kind": "krypto",
    "first_seen": 1797805265,
    "id": "905b1eaf440b9d6a",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "94cbfb9f304990fd": {
-   "title": "Dogecoin Bridge Exploit Mints 2 Septillion Wrapped Tokens Across Chains - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZZFIxcDdhMTVHWm9lZkVheDFwdGM5S0hPNmp4QlJUUnBhQ0NSUFE2dWFwMTNoNVpPX0IyTTRDem0temNkWVlLODdyNU9XMV8tSmxja2hrVGFrT2c?oc=5",
-   "summary": "Dogecoin Bridge Exploit Mints 2 Septillion Wrapped Tokens Across Chains www.tokenpost.com",
-   "published": 1797804064,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797805265,
-   "id": "94cbfb9f304990fd",
    "score": -0.954,
    "words": [
     "exploit"
@@ -503,25 +460,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "da23046e711fcadd": {
-   "title": "Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin? - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3NwSmNwLU9jR2RzenRWUXlVZ3JMaTVYSV9fT1NadGFlQUhWSjZGYk0zSGUxRHpXNWNLZmFmWXQxRW01TTY4dkhoOERwcmpkc2Q5TmpxZkMwMXBuRkQ1dF80dWttQWoyQ0ZxcGp0UE14U2twNy0wTFFHU3hSa1JtZFNKQUY1QlJrblE0Z3FjaGxZSmNTWVpZa19RNHVMdWdmZDFIdUFZYw?oc=5",
-   "summary": "Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin? unchainedcrypto.com",
-   "published": 1797804000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797808266,
-   "id": "da23046e711fcadd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a299eb440f23ab19": {
    "title": "USDT's (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness? - AMBCrypto",
@@ -1949,25 +1887,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "b6ebc26bcf9a614d": {
-   "title": "Turkmenistan bans hidden crypto mining as digital laws expand - Arzuw.news",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzljVk5uQUpxS0NUSUl4b3JvbTlTd0E1d00yYmVtNUZ3Zm5MSzhTUkg5WmEyWGlxSFJjalNpZU9LTGJ3Z1AzelBvdkFLd1BEamVMbUVmcXFKWTZoSVM3cG54cDcxRkNzWUc5SDhmcW5PX3NVa3dva0p1RFVxQS1GdmcwRTcxWGF5TXdB?oc=5",
-   "summary": "Turkmenistan bans hidden crypto mining as digital laws expand Arzuw.news",
-   "published": 1797803616,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797814897,
-   "id": "b6ebc26bcf9a614d",
-   "score": -0.905,
-   "words": [
-    "bans"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "27328c73cbe6c395": {
    "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY09nT2JwU3B5QU1iU0FyOVlJdExzUkNMM1hUZ09ibnNsZGtNbkpDbnFodTRZaVNWWXQ3VjUtSkFHNnVBZUpObE9EMmtnYkFpLWZwbl82LS0tYm1ZTlcxWHJ3N2pOQkRRcmlXeXBBZUhkM0RIMVJXSWVfWERyMW9fZFR3NVJDeXZTS2xaTnotZWFrQVhaUG5pcjk3NmNSMFR2WF9hVnpsdGhBeWZuOWhaOFVtYVZXOVFsMWdfaFVreGZYUQ?oc=5",
@@ -2058,25 +1977,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0016a256e392f701": {
-   "title": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZG5qWFA0Q1Q2Z05BRV9JMlpkVVhKSFdDMGp6UXAwWjNWRld0OHZJV29CdGJXc2Z2eUhqTUtvY242NmxwaEplaEc4SE5FeDJ1Q1BBbmxZa3A0SzZuQ3BtY0ZzRGpDal9OeEs2bks2RUdQMFozZVhZVWFuS0VYZ1VmYm1fanBzN0hfU1RvOURBSVloXzRuanJWMkxB?oc=5",
-   "summary": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach Bitcoin News",
-   "published": 1797804000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797815475,
-   "id": "0016a256e392f701",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4f944ace79c45bdf": {
    "title": "Hashstone Challenges Waystone on Bitcoin Wallet Choice - Cryptonews.net",
@@ -5342,25 +5242,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 39
-  },
-  "5e7bb4cb09e522d3": {
-   "title": "Dogecoin Bridge Attacker Mints 2 Septillion Tokens in Seconds - Blockonomi",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeDNKQjNCX21yQkFvazd0R3ZfaWNodXBIMGZMOEVyeHBwY3FOWVB6SG8xQUlRTmU5SUlnaHMxVlhudWZ4bGN6eVp0dUNSamtmVGM2d3A1bkxnZkotd0tZR3JiTElRSlM4WTA5SXBhWmpzcm0wbEU3QVFoTjZfcUdWVXpyZG1LYXdZc1Y0Z1V3?oc=5",
-   "summary": "Dogecoin Bridge Attacker Mints 2 Septillion Tokens in Seconds Blockonomi",
-   "published": 1797803894,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "5e7bb4cb09e522d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "71c7c6c1079f9934": {
    "title": "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’ - Benzinga",
@@ -12913,25 +12794,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 9
-  },
-  "8769cedecfe24818": {
-   "title": "1 WWMI to SOL - WE WILL MAKE IT to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GR284WV9WUU1zTU1kODE3cGF0eXRHU0k5UjFMWXl0VG91MmdETzd2ZERaRVBDajRmMXd0X1VjSGhhai15RE9oOXIyZ0lJMzZEVTZ4dk1vclFfT2M?oc=5",
-   "summary": "1 WWMI to SOL - WE WILL MAKE IT to Solana Live Exchange Rate Bleap",
-   "published": 1797804055,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797846476,
-   "id": "8769cedecfe24818",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "50067fac9a52ea36": {
    "title": "1 WANWAN to XRP - Wanwan to Ripple Live Exchange Rate - Bleap",
@@ -37892,7 +37754,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "5e3ac665ad0797e7": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -38190,7 +38052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "c39ac909d4ab0fa6": {
    "title": "Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - Yahoo Finance",
@@ -39278,7 +39140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "806030ac468d9327": {
    "title": "Louisiana vs Jacksonville St.: 1st Quarter Winner - Coinbase",
@@ -45219,7 +45081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e1a4ca027a507bcf": {
    "title": "Chainlink (LINK) Price Prediction: $7.50 tests support after a 4.57% daily drop, with $8.00 still the first upside gate - Blockchain News",
@@ -47505,7 +47367,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e1be38dd6e4f1b44": {
    "title": "Fed Remaining United On Fighting Inflation But Schism Grows Over Interest Rates - News Radio 1200 WOAI",
@@ -49505,7 +49367,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b7ed6e47a6646ef8": {
    "title": "Remittix Launch Status: Has RTX Reached Its Launch Stage? - CoinGabbar",
@@ -52939,7 +52801,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "15ee4ee32cef4184": {
    "title": "Two Cross-Chain Bridge Attacks Cause $10M in Losses - KuCoin",
@@ -66067,7 +65929,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "80508ef8c7f9299b": {
    "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
@@ -66491,6 +66353,311 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "406f5890528386de": {
+   "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
+   "link": "https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5",
+   "summary": "The rally showed up on Kraken, Binance and Solana’s Orca. Zcash was still near $774 on Kraken at 4:50 p.m. ET.",
+   "published": 1797976600,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "406f5890528386de",
+   "score": 0.868,
+   "words": [
+    "gains",
+    "jumps",
+    "rally",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbd08d2e0100b6a2": {
+   "title": "Bitcoin Rises After Anthropic Posts Quantum Research on GitHub - Emergent",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGotR2MtdUZHYmRoX0p0LXJhZk1UZFpjSFZkY195bmZhTlZZZ0h4aWUwUTcyUWJaVEw3czJMLW1SMWIzNWtJVHRzQ1lzZC1LNTZ0U1hLYzV3YVZvQU9HRmJUV01jSmtCVm1VOXhkWG1DZkpTNUdodTZWTVZiNExVaTB5Uzg3RFQ1bHU3VA?oc=5",
+   "summary": "Bitcoin Rises After Anthropic Posts Quantum Research on GitHub Emergent",
+   "published": 1797975183,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "fbd08d2e0100b6a2",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f73b39dc66d0f745": {
+   "title": "Bitcoin Jumps 5.7% After Anthropic Posts Quantum Wallet Research - Bitbo",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnWDVyMU5JSDdpektCTTExcmxmVHBmblY2NTk5akRfaGdFYks5UGlYTVVWNDlsQWtkZGRZNkdDZTMwSlQwR0lfeHBPbEw0WlRZcU1ib0tsWU1FM2xyZzdqcHZOcnBYd2tY?oc=5",
+   "summary": "Bitcoin Jumps 5.7% After Anthropic Posts Quantum Wallet Research Bitbo",
+   "published": 1797974700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "f73b39dc66d0f745",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7810c26bf55748b": {
+   "title": "Anthropic Posts Claude's Research on Quantum-Proofing Bitcoin and Zcash - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3dfU08xMTF2UF9aSVNlczNTU3pobGJhWlA0X3h5VmpucjlKbXdEMXdVSTZuQmQzdEh3ajRkSERoTEx2bmdiMDBLeDRSY0VYYS1JTjh2OFdXUS13MjNwM3pqdHJVM25pOXlqZllWazVOd2pMQXUtMU5RNXYtSXJ6NHFGYk9SR3VGczd3amltd2huUmx4M3FRVFpfdlNBZw?oc=5",
+   "summary": "Anthropic Posts Claude's Research on Quantum-Proofing Bitcoin and Zcash Yahoo Tech",
+   "published": 1797974370,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "a7810c26bf55748b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "443ae53eba044ad4": {
+   "title": "Bitcoin rises 6% to $47,580 - KELO-AM",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43c0FhWFRpcndQaEVGd2g0YmJtMWpfSG5idzZ1cDktdTRHeFZzY2UxS3hXQ1Z3TkRhd0pOdXJWMkNxbWdqWjFXb0wxN2N4UEZ4bXNiem1tUUZIUThGdk9ISF9scw?oc=5",
+   "summary": "Bitcoin rises 6% to $47,580 KELO-AM",
+   "published": 1797976242,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "443ae53eba044ad4",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "03fec6c8e1247317": {
+   "title": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNENPdmtyS1JpZUswTG0yeVBZMWNkdWhzQ29qdzVib3hhcTY1eW11Y1BpLVljcUhlTFI1SUotN3hmVGtYSVYzOVl2RGs4RnRoSjRCZHQ4UzNUMXlEUzNrbkFHZWRLMjJvdTNpMEFaTDFpT2VYaV9pN3NoQ1E5ZGxTWHBXUlJwU09fUERxRHpxR1czakVBV1ZFLWVJYjJNd2JRVjRyYw?oc=5",
+   "summary": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge Seeking Alpha",
+   "published": 1797976345,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "03fec6c8e1247317",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a36598e34e974ef7": {
+   "title": "Bitcoin Tops $48,000 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNSkJvbnBrcEprVHRwSjFvZ0RWN2Q5bXRMV2xURlJSbWlRV3ljanhHXy12S05MMHRUQ1pIS3JhWEpUdEVSdHF4N1Qxd25vZnJCdS02ag?oc=5",
+   "summary": "Bitcoin Tops $48,000 bloomingbit",
+   "published": 1797976375,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "a36598e34e974ef7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "413689ed5f7a0b4d": {
+   "title": "Ripple's David Schwartz Revives the $589 XRP Meme - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ05VaUVMbHkxNG81S19FRFRFbmRmRWJXSnR4a1Jadk56Tm9rSEZ2S0EyZzlqcXIxb0dVNm9qWHJ3STQ4SjJSbjdGZ2xkN05JWTBlVFNKckJQNzZBOVBnZnZRS3cxUjZJQnZmSkx1eXF0aEE0clRRcERQTEFfTGQ2OV9B?oc=5",
+   "summary": "Ripple's David Schwartz Revives the $589 XRP Meme Coinpaper",
+   "published": 1797976249,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "413689ed5f7a0b4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07cefab454452b60": {
+   "title": "TDOG: SEC Form 424I filed by 21Shares Dogecoin ETF - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjE3WDMweEZEb0swbXl3QlZlZ3FYNU9sa3NKMmlMbEZHU1VwRkhOWHFFeTA1WlhBMGRoSUpkSTRGTnhhTzNjOXh2dXFCN1cwZzVUd095ZXJzQzdNZk04ZGdEVnd5MEdESW5sMDYzMGdUYmVoaENDWmQtZk50TWRzSXpDbm5KNUp1ZnVfS2NmRHY?oc=5",
+   "summary": "TDOG: SEC Form 424I filed by 21Shares Dogecoin ETF Quantisnow",
+   "published": 1797976873,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "07cefab454452b60",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ee0fc3259a295af": {
+   "title": "DOGE: a +11.49% Week Contrasts With a -9.08% Month in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03d2tPeE9QbXNqai14ZVB2akRhY3BQSHMxbHoxZDAxemlLUHJSdUpFdk4xTi1QUnFqcE92ZHNwWDhkZFBnOGgzaGFRLTliaWxKRV96OU8zakd3ZktWOVVjQW5HYUI5c0lqanM4VlJLZ1E?oc=5",
+   "summary": "DOGE: a +11.49% Week Contrasts With a -9.08% Month in CMC Data CoinMarketCap",
+   "published": 1797973380,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "5ee0fc3259a295af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d3e5278b4292c69": {
+   "title": "Bitcoin Fear Coincided With Recovery in a Sideways Market: What Happened During the Sharp Sell-Off? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON0dXazU1YkM5cWhnbGlFY1FQaTFNcHNESTBrcDdDeHFxTGNsSnZxUTNsYTNoaTY4R190elVld3VWaHNxbzZPM1A2eDR5N19BbmVDaThPYUpPSDgwNVpreDVDRkZMNDRMdzhNcHVmSVdVOUVfTVZ0SENqLWF0dHR5bzVkbmNxOTZUNXhGRElSY0puRExzQi1qeVpSOWZBajBxUUExYXhGZUFwdUFKVHU0a3lfS2VXcDVpaUZlMXdGelVwSWFJZ2trcE9kSF9rTHdtdGc?oc=5",
+   "summary": "Bitcoin Fear Coincided With Recovery in a Sideways Market: What Happened During the Sharp Sell-Off? Koin Bülteni",
+   "published": 1797970485,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797976901,
+   "id": "2d3e5278b4292c69",
+   "score": -0.809,
+   "words": [
+    "fear",
+    "recovery",
+    "sell-off"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e52897ac1c48c1b": {
+   "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5",
+   "summary": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade Yahoo Finance",
+   "published": 1797974825,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797976901,
+   "id": "2e52897ac1c48c1b",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1cea1d7a91d338da": {
+   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+   "summary": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due Investor's Business Daily",
+   "published": 1797975780,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797976901,
+   "id": "1cea1d7a91d338da",
+   "score": -0.938,
+   "words": [
+    "falls",
+    "tumble"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97e29acbe18ed860": {
+   "title": "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmVlWGdrSzVKQnROZ0hLZjBfdlRuVkxxQS1fUmxlR2loaE1VamdBcUtrUF80dng5c01LMDhpWHA1SGg0WEVkRVd3VTlPbWREWmwteHRzNTJveWFCdnA4TUd5WVMxZUdPTFdMWXdFNFk3ZkQ3R2FRZ3FmYw?oc=5",
+   "summary": "Nvidia (NASDAQ:NVDA) Stock Falls Over 4% as S&P Cuts Credit Rating Amid Chip Export Concerns Stocks Down Under",
+   "published": 1797975560,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797976901,
+   "id": "97e29acbe18ed860",
+   "score": -0.678,
+   "words": [
+    "down",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95493c4b8c420ef4": {
+   "title": "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXBpZGs5OGNGdEVzVE1YajMtQzdrSWp1eExkQmJMd2QzVWIybUZISVp5aGdwbnZieGZ2UTVHcEFHQ0pPYjRmZ1ZPcXRVU0pkTnBLMzVOeGEzaHBFMGt4WVlGYzR3NjVHS01Zdmwtbk9aZWZIbjBfMG5vMVllOWdqT2V6aXo5X0cxWDVIMk5qLXc?oc=5",
+   "summary": "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’ Yahoo Finance",
+   "published": 1797971405,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797976901,
+   "id": "95493c4b8c420ef4",
+   "score": 0.874,
+   "words": [
+    "cuts rates"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
