@@ -1,64 +1,5 @@
 {
  "articles": {
-  "ca04c7890e8ab29d": {
-   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-   "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-   "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
-   "published": 1797801190,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797801607,
-   "id": "ca04c7890e8ab29d",
-   "score": -0.555,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "2d7b2ab51855bb11": {
-   "title": "Blockaid Flags DexFi Vault Exploit Across Three Chains",
-   "link": "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
-   "summary": "A Base transaction confirms liquidity was withdrawn to an address flagged by Blockaid, which estimated about $1.2 million or more had been taken across the three networks.",
-   "published": 1797801410,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797801607,
-   "id": "2d7b2ab51855bb11",
-   "score": -0.848,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "1452f5f48f69ce01": {
-   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOUFFc01iS3ljMWkwS2swVGk4aWFFRnRQNmdTLVVOd3NIX3ZmLVNvdkt5djJkNUxuSGM2QmpweEVSbTdBM2tNTFM4Y014d3ZKMkEwUVdUQ193LTRhWjRjTVJxOG9MMVBNN0xZR1k5dUJwcXdFM053WHJvc2lJREdzWmlUbzZPWWxTV0xiNHlFSmpVb3JwZTRnMVhUa1Y4MWdVSDhxVVZQTjJySXd2bGlCYXluX211elVjRTItUk00a3JUSXJpLVFQOU1kazhiRHZm?oc=5",
-   "summary": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million The Block",
-   "published": 1797801180,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797801607,
-   "id": "1452f5f48f69ce01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "4c7e09e62e52b859": {
    "title": "Ethereum’s recovery faces $1,551.44 resistance as hourly momentum fades - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNTmdCZkJzUGEwdjZyeG5LNElWX1dtbTdubUNGVEtxaTFUZFZwdEREYjk1VHdSUDVfWVFsZkRPSWp3MXJlWkZYN0FBRHdDc21xM1Q3SmJab3NwZw?oc=5",
@@ -757,23 +698,6 @@
    "words": [
     "rebound"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb6cf780aa9992a9": {
-   "title": "Beyond Nvidia: Bank of America Picks 2 Edge Computing Stocks to Buy for 2027 - TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMF9ndUhNSVBHVHVrckFSOF9KYnhvTGw1Skp3VXZ6U1ZUQjRWNnNGVUpsMmlDZ0tSeVVIMmRxUTcyOTZvQ0tGc0hVOFltX0R5TkxkaUJnTWdmYjJFQl80bDRCY3ZsRV9ISWFhcG8teHRSS1NhYUdWdW50bFBfaG90ZFNTaWgyQmh6cEVaRnVaeHdabzhCWDA5SWVRZDBQNEM2Z3FUU21WemxGMEJDUXFhT3dtVQ?oc=5",
-   "summary": "Beyond Nvidia: Bank of America Picks 2 Edge Computing Stocks to Buy for 2027 TipRanks",
-   "published": 1797801529,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797807698,
-   "id": "cb6cf780aa9992a9",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -11271,25 +11195,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "df7355696152e3dd": {
-   "title": "1 USRXS to BNB - USRXS to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QZXNPTWlTSEkxRXRERkdHLWtYTjdqa0JCanVRdXBGZ0NmTDJreGRPMndicC00ejJaRERNdGtldlhBOWhWb2ZWZVhGVjZvcVdGNGFyQTFsNTNvZDNC?oc=5",
-   "summary": "1 USRXS to BNB - USRXS to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797801602,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797841260,
-   "id": "df7355696152e3dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "64ad533d880e8e04": {
    "title": "1 ABF to BNB - ABF to Binance Coin Live Exchange Rate - Bleap",
@@ -23215,23 +23120,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e24e0e65d1be0b2f": {
-   "title": "Melrose Takeover: £8.8bn Bid, Apollo and CVC Circle Before the 6 January 2027 Deadline - Admirals",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFRBQkprdWcxdnpuZkYyUDlqV01nUmF6WFNXalJzdTlYUjBKcWJIYjBWc0pPQVpzbkZKR2lNS3F5V0RxdEt3VU5xTC1Md290dTlkLV9GcmduVlBUU1FUNHJzQnppVFJxbGZGV3ZZQ2RGak1fNGxveWthaXJIckxTekZLNWRITTRLdHF3LW1RTUZvNEJFNnc?oc=5",
-   "summary": "Melrose Takeover: £8.8bn Bid, Apollo and CVC Circle Before the 6 January 2027 Deadline Admirals",
-   "published": 1797801379,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797861070,
-   "id": "e24e0e65d1be0b2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "38b3fdbfb42ea800": {
    "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - The Globe and Mail",
@@ -35736,7 +35624,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9a39a15813acc87e": {
    "title": "Jensen Huang Tells Nvidia ‘I Let You Down,’ But is Also “All In” - Yahoo Finance",
@@ -36038,7 +35926,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "225e5c3c0b48d3ae": {
    "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now - Yahoo Finance",
@@ -36055,7 +35943,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b8cd7d1730c52010": {
    "title": "28 of 30 Chip Stocks Are Now Beating Nvidia - 24/7 Wall St.",
@@ -40442,7 +40330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "cf40736b69850721": {
    "title": "Binance Posted €2.8 Billion in Pretax Profit Last Year, About Double Coinbase’s - bloomingbit",
@@ -45887,7 +45775,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3de747a40ac2f161": {
    "title": "US Dollar: Fed rate hikes and debt ceiling shape 2027 outlook - BNY - FXStreet",
@@ -46019,7 +45907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e1f7df7af4c17fb0": {
    "title": "1 BNB to ELF - Binance Coin to The Elf on the shelf Live Exchange Rate - Bleap",
@@ -49082,7 +48970,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6c2fca97e7488f63": {
    "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Globe and Mail",
@@ -58832,7 +58720,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5119060349465cfe": {
    "title": "Why is Nvidia stock down today? Chipmakers fall as Congress sends an AI chip export bill to Trump - Nacionale",
@@ -63042,7 +62930,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "490b53b644cc5ce8": {
    "title": "Dow Protocol Volo Sui Vault Settles $2.96M With Zero Defaults - CoinGabbar",
@@ -66085,6 +65973,198 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "7e72587728bb797c": {
+   "title": "Anthropic Shares Slide 11% From Record Close in Two Sessions",
+   "link": "https://thedefiant.io/frontier/markets/anthropic-shares-slide-11-from-record-close-in-two-sessions",
+   "summary": "The Claude developer’s selloff since Friday’s record close cut an estimated $220 billion from its market value, based on Nasdaq closing prices and its IPO share count adjusted to exclude shares held by a subsidiary.",
+   "published": 1797974207,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797974464,
+   "id": "7e72587728bb797c",
+   "score": 0.075,
+   "words": [
+    "record",
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfa398193f02fdf8": {
+   "title": "1 MENTAL to XRP - invest in your mental health to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TZTlCWWtPV3hsbTRaZUpwdTBNWWhvSFlhQlBvNGhVQ2Y0THNjcjF5U1F2VU9Na3VyVV8zZWtsenFJNTZiR3lJcURzYnV3cWE1VUI0SjFucVRZZ0JXNlE?oc=5",
+   "summary": "1 MENTAL to XRP - invest in your mental health to Ripple Live Exchange Rate Bleap",
+   "published": 1797971300,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797974464,
+   "id": "dfa398193f02fdf8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "04779978bdc4f077": {
+   "title": "1 INUTILITY to XRP - Inutility to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BU0ZIc3ZSTjFwcUtUOExxbzF1eU1vZTRjaFdNUXFSYjM1UGlsdmpRNnBHdUUyODFWRnRjb1p4Y2d2Y05xZHVhZEpoWHdaN2xrSW1jV3FRaHJwM25hdE52NGlTZVdnakRHZUd5OGJoNA?oc=5",
+   "summary": "1 INUTILITY to XRP - Inutility to Ripple Live Exchange Rate Bleap",
+   "published": 1797968369,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797974464,
+   "id": "04779978bdc4f077",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f73f882bf436bd06": {
+   "title": "1 CATEMAS to BNB - CATEMAS to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBaWFNblRGXy03TFBqVUtYdXc5QXVuUDdiVnIwbzAwU2RVa3k2Z25xZW80WHZXZ2p1Y1pTZmtEQ0VfbVkwRWhKbG5WNnRtWHpmdkU3S0VTZ3BnSDBDWWwwYVlUaEtXa1YzdUJpV1VkZjF2d3Qw?oc=5",
+   "summary": "1 CATEMAS to BNB - CATEMAS to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797971300,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797974464,
+   "id": "f73f882bf436bd06",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ce9d488b57d196f4": {
+   "title": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLMjl2anBNYzUtTEtVZmk0c1Q3VW5VZ05WdV9Md2JxZGxzVWFqdVdQOVIzeGFFMTFOY0xZYmhta1RxUEVxdGl6VDlPWHNYZDd2MmlEM1pvdTZIZw?oc=5",
+   "summary": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance www.tokenpost.com",
+   "published": 1797972118,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797974464,
+   "id": "ce9d488b57d196f4",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "219b2fbdab337cd3": {
+   "title": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNElzaTh4RnVFNmxUaXpuUVdOa25mdnh0bThIeURCdVBWTTNGNFpTQml2NVlNQTBRNlZPT0RVNTJyTU1iUkVWdDRlbGF2Tk1jU1IwUGl2LUZrNjY2NmVmZkx6M1B2ekstSDgwRHJOQ1pMWWJ2YUhFLWF5SU5PNGtTTGQ2RWVpX01YeUJEQkwtckI3VGxyTmFibjQzdlY4TlBlRGo0cjdlZ1k2YWFsdDJfSW1ZUEgtUQ?oc=5",
+   "summary": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run CryptoRank",
+   "published": 1797969993,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797974464,
+   "id": "219b2fbdab337cd3",
+   "score": 0.782,
+   "words": [
+    "record",
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad152b5636c6292c": {
+   "title": "Litecoin Ranks 24th Among Crypto Assets by Market Capitalization - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CM216LWp4a3B4OERyU3YyM0YzT0Q2RllZZ3hhdFlHZFZvaEdibEdzZDhYNVJHMkUyZ1NuUnE0TjgwemROa3E2SHFMZEEzMFB4V2VoNmR1ZHRFQQ?oc=5",
+   "summary": "Litecoin Ranks 24th Among Crypto Assets by Market Capitalization www.tokenpost.com",
+   "published": 1797972765,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797974464,
+   "id": "ad152b5636c6292c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43439c5948b6cf80": {
+   "title": "Nvidia Stock In 2027—What Investors Should Watch - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE5XRkFKUVFfekNMTFIzSDQ0azNrbjZUZ0tYX2RXbkZaU1RkSG9tS2VlR2Z1eFBnTmVlY2wzSGdnQkVpbVVpbldQRWJhckV0YnctVndiREg1aU1fQjJrcjhacnA4WEMtX0ItbEZJRlowSzFwRkFpUkJQN1NiZUctVnJfMWtrbFFScDFaTnZSS2JWS294bnc?oc=5",
+   "summary": "Nvidia Stock In 2027—What Investors Should Watch Forbes",
+   "published": 1797974168,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797974464,
+   "id": "43439c5948b6cf80",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "776955f16236a4fb": {
+   "title": "Nvidia Stock Price Forecast — NVDA ($134.19) $156.67 Upside Target on $130B Q4 Guide and Chip Export Bill - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV180TXBiaE9iaUluUEpTeF9oWDlCRTFRTE5Rd3NjVG8xMU8yZWEzcURhSmJSekdzTzFhZzBxNGRqMjM1czFiTTZxQzZIY2U2MVl5cG5NZXdnbE1pampHZkM5WGxlSVFZUzdQd2xhNzJDZGNfWl85X1MxazEwWXNxRXFodFlQRUktQTR0VXU0eTZjZm43eG5EUTNjT2tNUGhqN254bGNKWVhNSHBGWHdobDR2bEJpemVsZkhEME9R?oc=5",
+   "summary": "Nvidia Stock Price Forecast — NVDA ($134.19) $156.67 Upside Target on $130B Q4 Guide and Chip Export Bill TradingNEWS",
+   "published": 1797974171,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797974464,
+   "id": "776955f16236a4fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "672e5d41298ed8d1": {
+   "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+   "summary": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely Barron's",
+   "published": 1797973800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797974464,
+   "id": "672e5d41298ed8d1",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
