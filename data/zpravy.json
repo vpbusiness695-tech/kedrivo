@@ -1,24 +1,5 @@
 {
  "articles": {
-  "0acfce9052e01cd3": {
-   "title": "Hyperliquid Restricts Access for Wallets That Traded With KuCoin After EU Sanctions - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ubnhTVW5DdHE3QWMwcFZaMmlETmNwRWM3R1l1bGExOTdXcGdIOWJ1Q3I4amJvcHhLcVBHWHowbGMtYTlIUEZ2ZVlhVC1oRXNhQVJDLQ?oc=5",
-   "summary": "Hyperliquid Restricts Access for Wallets That Traded With KuCoin After EU Sanctions bloomingbit",
-   "published": 1797738173,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797738679,
-   "id": "0acfce9052e01cd3",
-   "score": -0.537,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "890c225c1fc4bbf7": {
    "title": "Dogecoin price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemtWbk1Hcnp2ZEt4SFc3ZUlPZGhCMzNEQ2VaTXBFRWVMemJ5YnJyVFdOZWJ4blNVemJHWHlMOE5OUDh3UmZJWXhXSkpmMnh0MlRGUThhR25VMGtDR0dtZVlOblozaDNmaXl4VjNyNm9xa3ljQ05ldzVmS0FzS1dNNUpKSlQ2NzF6clRtQW9BX3pQNXN0d2wyN2lia2tRUzhqemNXRVRqR1U2SUdTNGRZa2daOGxMdw?oc=5",
@@ -5235,25 +5216,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 10
-  },
-  "70e70d29f97050c0": {
-   "title": "Solana SOL (SOL-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KLVhubXk2SG40ZW5XNWlSY2gtenFkd1NUejMyMUhSS0NRR1JqR0ZNbHM5c0NGMFUtSFBXZFA4MHJIX0NwUjhwZHFGemZvdEVEOHhteW9n?oc=5",
-   "summary": "Solana SOL (SOL-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
-   "published": 1797738471,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797765673,
-   "id": "70e70d29f97050c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0277b367fa62bd36": {
    "title": "MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026 - BitKE",
@@ -27037,7 +26999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "02c7e40ca0644953": {
    "title": "Dogecoin price on Dec 21, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -27389,7 +27351,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "3628d1d75d3d7529": {
    "title": "Why Ethereum's latest recovery could turn into another painful sell-off - Invezz",
@@ -28276,7 +28238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "21b445061a8f5eb8": {
    "title": "The Smarter Web Company launches daily Bitcoin buying program - Yahoo Finance UK",
@@ -28434,7 +28396,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "df70f0ead8049a77": {
    "title": "Ethereum Holds Up Better Than Bitcoin... “Expectations for Response to Quantum Threat Diverge” [Crypto Briefing] - 파이낸셜뉴스",
@@ -30430,7 +30392,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "ba53922b988496d5": {
    "title": "1 ETH to QOGE - Ethereum to Quantum Doge Live Exchange Rate - Bleap",
@@ -30469,7 +30431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "c7239ec90a23b8d5": {
    "title": "XRP price at Dec 21, 2026 at 5am EST Prediction Market - Robinhood",
@@ -31576,7 +31538,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f2e598b968ff0c4b": {
    "title": "1 RETAIL to XRP - Retail to Ripple Live Exchange Rate - Bleap",
@@ -33583,7 +33545,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "2565fe8c2df0aad7": {
    "title": "1 SANTARALLY to ETH - Santa Claus Rally to Ethereum Live Exchange Rate - Bleap",
@@ -33895,7 +33857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8e1d8dd7d1b5461b": {
    "title": "1 ETH to QBITCOIN - Ethereum to Quantum Proof BTC Live Exchange Rate - Bleap",
@@ -34087,7 +34049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "1dc375a235993504": {
    "title": "1 BEACH to BTC - Solana Beach to Bitcoin Live Exchange Rate - Bleap",
@@ -34789,7 +34751,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "fe2dc6f94dbdda78": {
    "title": "1 XRP to YIPPEE - Ripple to Autism Mascot Live Exchange Rate - Bleap",
@@ -36767,7 +36729,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "04e12cdd669f966b": {
    "title": "Philip R. Lane: The December 2026 monetary policy decision",
@@ -38858,7 +38820,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4c3d873e72d19aed": {
    "title": "1 MONCHY to SOL - Monchy to Solana Live Exchange Rate - Bleap",
@@ -40353,7 +40315,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b15de2dc98cec66e": {
    "title": "1 COLLECT to XRP - Collect on Fanable to Ripple Live Exchange Rate - Bleap",
@@ -42519,7 +42481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b47a0e4be101db9f": {
    "title": "Gold News: Gold Slips Despite Softer Dollar as Fed Rate Hike Bets Hold Firm - FXEmpire",
@@ -43783,7 +43745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fdcad37b1b29265c": {
    "title": "Solana memecoins in GTA VI before Rockstar even announces a PC version? - Crypto News",
@@ -47730,7 +47692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "cd943569b973f920": {
    "title": "Dogecoin price on Dec 21, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -48560,7 +48522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8d9c275cd4d66471": {
    "title": "Lite Strategy Inc. FY2026 10-K Report Highlights Litecoin Treasury Shift and Nononcologic Pipeline Expansion - Kalkine Media",
@@ -50353,7 +50315,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c0f8cab2b55453dd": {
    "title": "XRP price at Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
@@ -52158,7 +52120,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "d1fac101b230ec05": {
    "title": "Convert 0.1 BNB (Binance Coin) to MXN (Mexican Peso) - Bybit",
@@ -54234,7 +54196,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "21fd52af8f57a6a8": {
    "title": "1 BEACH to TRX - Solana Beach to Tron Live Exchange Rate - Bleap",
@@ -55253,7 +55215,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d961647fbb3efb54": {
    "title": "1 WEC to SOL - World Energy Crisis to Solana Live Exchange Rate - Bleap",
@@ -55329,7 +55291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c6c4618a4d3562d9": {
    "title": "1 NB to BNB - Nietzschean Binancian to Binance Coin Live Exchange Rate - Bleap",
@@ -55559,7 +55521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6d0f8e2a26c724f1": {
    "title": "1 BTCEATER to XRP - THE•BITCOIN•EATER to Ripple Live Exchange Rate - Bleap",
@@ -55736,7 +55698,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fd4d673cb389e5b0": {
    "title": "‘The Knives Are Going to Be Sharper,’ Says Dan Ives of NVIDIA’s Washington Fight. The Stock Is Up 11% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance",
@@ -56553,7 +56515,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "c7264bae0ed4106b": {
    "title": "1 VAR to SOL - Variational to Solana Live Exchange Rate - Bleap",
@@ -56863,7 +56825,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "591e8e46a87ecd09": {
    "title": "[Today’s Key Economic and Crypto Events] US ADP Weekly Employment Change Report Due - bloomingbit",
@@ -59419,6 +59381,150 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b58cbffbfc51e02": {
+   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+   "published": 1797910581,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797911478,
+   "id": "2b58cbffbfc51e02",
+   "score": -0.221,
+   "words": [
+    "rejected",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a2d5564cfdc84f9d": {
+   "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
+   "link": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+   "summary": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data.",
+   "published": 1797911318,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797911478,
+   "id": "a2d5564cfdc84f9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab340aa61df8dcab": {
+   "title": "Project Harmonia rates 12 Solana tokenised funds - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVpPNmNSUEt1NzBXaHNvNlRLUThMbVNFanZTRm9PRGp3RmZhcER6akRxQ0JuWDBlQVZwb0JqU25wRFhpRWVYTTZ0UWFmenpvc3Z6TFRBTUJOZlk5V3U4STRiaTlrUXFPdE1MUTM1eUR4X3d2SVRzVERmdFZ5bGFfbWtDdXNIUXFm?oc=5",
+   "summary": "Project Harmonia rates 12 Solana tokenised funds grafa.com",
+   "published": 1797898131,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797911478,
+   "id": "ab340aa61df8dcab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a41fd57c0e3c4cec": {
+   "title": "HINC on Injective: Neuberger’s $616B Fund Brings Bonds Onchain - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXYzUTQ2amxjQlkxUEpfYzBNdnpySEJlTE5mV01HYUZtczktTmlHb0FfcXFDWmRCSXY3M2VkWDhxQ2c0NG1oTjRXRnZPbUtTWU5yVUZaZk1VdFktb2lHcEk0dkJNQjM0NW84ZDVTbnlpcGZvVnhqMS1HUlU3OEpnN0h0VVRnQ0xZa0tPVA?oc=5",
+   "summary": "HINC on Injective: Neuberger’s $616B Fund Brings Bonds Onchain CoinGabbar",
+   "published": 1797910200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797911478,
+   "id": "a41fd57c0e3c4cec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2f911e695e084c1": {
+   "title": "Crypto News Dec 22: Is the Calm Market Hiding a Bigger Shift? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmRvYm8zd0hrZ3lxUEk2QlZRcDlvcTMwR1lPUFN0SkJ6UjJmV2xUNG9WY2tlRXlxZ3pQczFid1g0S3AtNGRXRFkxbGZoZ2gzY0ZKQzlUWTlRYkFDUUlnUU1EbmY1cXlDMW5leW1keU5FRjJfT0h4dERjcmUwQjFpSTVxNVBlbGxpTUxCcVYzMVlZQWM?oc=5",
+   "summary": "Crypto News Dec 22: Is the Calm Market Hiding a Bigger Shift? CoinGabbar",
+   "published": 1797910800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797911478,
+   "id": "d2f911e695e084c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6283d79256cd710c": {
+   "title": "St. Louis vs Tampa Bay: 1st Period Total - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBc3JXbFJNOUYxTlZxOUFuVG5kMkxPUzNUcVdlZEhNdVppVU1wZDg0eEZBWjktbjZBbDduU3huWV9ocXVvb3FlTmU4Y2E3MUR5Rmx2MlZBMVFpb1dmWG1TZ0hkdGtSLWVEeGFKNnJlNzRMWkkyd3RV?oc=5",
+   "summary": "St. Louis vs Tampa Bay: 1st Period Total Coinbase",
+   "published": 1797898116,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797911478,
+   "id": "6283d79256cd710c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff6a0a11724707b1": {
+   "title": "NVDA Stock Alert: How to Play Nvidia as New York AG Launches an Investigation - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNm01Mzd0bGpqYUxCREExaXpLd09BU256VUlDUkx2cTVSdEpwNlpQdUlwYUdzdFFpa0JLVkhWeDkya19Wa3BwSU5OWG1Cam9HcGxqZHQwY0Q1eW5EMW5FRGx0aGZRdHc4UHRwOVZSbFBwSW52S3RXaUVGbXZ5LUNpY0lxQXVOSDdpeXZSM1U4cDJvaUF6WmRtY1hUc0JqRzRiNmVFamZ5S3E2NUpxNmVPNkl4Qnp6SkxLa2tyeQ?oc=5",
+   "summary": "NVDA Stock Alert: How to Play Nvidia as New York AG Launches an Investigation Barchart.com",
+   "published": 1797871085,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797911478,
+   "id": "ff6a0a11724707b1",
+   "score": -0.358,
+   "words": [
+    "investigation",
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bd1fec30d93ccb42": {
+   "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2dJZ3k3RFEyRU1RQl9kc2Rpa1ZUTGFLdWtCeWlqUGpqNkN0Sm1xeFhDV0JKN0xrdVVzcmpBMHRJY3hmS29CVzRYMXRDSUVxT25LbDhnSG1XT1V5cVNIZWh3b0lBbENBWW5qR2kzYXNvTFI0ZmR3M3pDaWQzbjdiblQ1RGFtWjl1YnVZVXdlYnZzclZISlhVZGlHbzB5eTRiWUE4d1Y5Ul9JalFh?oc=5",
+   "summary": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen Forex.com",
+   "published": 1797865196,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797911478,
+   "id": "bd1fec30d93ccb42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
