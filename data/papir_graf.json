@@ -16,15 +16,15 @@
    "risk_usd": 39.34,
    "notional": 3397.99,
    "entry_ts": 1797892860,
-   "checked": 1797897062,
+   "checked": 1797897708,
    "reason": "„Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union“; sentiment ADA +0,07 (14 zpráv za 24 h); trend: cena 0,1260 $ pod 50h průměrem 0,1285 $; RSI 14: 44",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.33,
-   "last_price": 0.1263,
+   "unrealized": -3.61,
+   "last_price": 0.126,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Cardano slides amid persistent bearish pressure and weak upside momentum - Traders Union",
    "fees": 1.698995,
    "slippage": 0.679598,
-   "funding": 0.0,
-   "funding_ts": 1797892860,
+   "funding": 0.36903,
+   "funding_ts": 1797897600,
    "trailing": false,
    "atr": 0.0008540990462259023,
    "shadow_rules": {
@@ -68,15 +68,15 @@
    "risk_usd": 19.67,
    "notional": 1675.72,
    "entry_ts": 1797892860,
-   "checked": 1797897062,
+   "checked": 1797897708,
    "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Coinpaper“; sentiment LTC +0,03 (6 zpráv za 24 h); trend: cena 41,66 $ pod 50h průměrem 42,24 $; RSI 14: 46",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.18,
-   "last_price": 41.71,
+   "unrealized": -2.61,
+   "last_price": 41.7,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -89,8 +89,8 @@
    "news_title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Coinpaper",
    "fees": 0.837858,
    "slippage": 0.335143,
-   "funding": 0.0,
-   "funding_ts": 1797892860,
+   "funding": -0.167733,
+   "funding_ts": 1797897600,
    "trailing": false,
    "atr": 0.2869304042464668,
    "shadow_rules": {
@@ -7272,14 +7272,14 @@
   ],
   [
    1797894688,
-   1952.51
+   1960.8
   ]
  ],
  "next_id": 94,
  "streak_reset": 1797701220,
  "pause_until": 1797787620,
  "equity_last": [
-  1797897062,
-  1952.51
+  1797897708,
+  1960.8
  ]
 }
