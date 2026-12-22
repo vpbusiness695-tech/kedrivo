@@ -1,64 +1,5 @@
 {
  "articles": {
-  "6ae1ad24384d56f6": {
-   "title": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVG1MUzlIV0loYmtUbkZzcy05TFB6ckhTejhTQ29ZdzNUVjBjY2p1RGtXejBmTmhZMEFUTTY5REl5dHl3TGZaM0M0TVV6MXdxOER6T2RwVWVoUGtMTTZDWnJCR2x1Q1FVRE1oelVWWXNpUW1OSHl4Z19INXBFS19XOHp1TEJBaHlPWnBjQzRVcjF3NE1mc3RkU3lPRG5La1FXRW0tZVJlUWtlOU5Eb1BUenVOc2tQazJkVGNIcFRyOVR5b2JOeUVSbllZMW1MZWEtUXRFWUtuSQ?oc=5",
-   "summary": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic Forbes",
-   "published": 1797770714,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797771069,
-   "id": "6ae1ad24384d56f6",
-   "score": -0.997,
-   "words": [
-    "collapse",
-    "panic",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "3c42a40ca09596e4": {
-   "title": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSzRjVDFSWUlTRnkyTVBiVnZFdjRzaHowTHFKM0JGMGtvQ25wTVVkQmI4WEY1OGtaQWszZ2tiSnM5T3RXSE1jbUFGd3ViNk9GMG5pRXc3S2laTnZfMTJwWTFzekZ3Q1g3WjRfQXhEbFg0bmJuNW5IYlNyZHAxVThaUnRRU2FuR0l2TFFqQW44UVBOdUgwWjVScjBkMFR4MzlZY2tURlQzS0xCRzRRck1IbHBzdFE5YWowRnE3ZVRnaXhHbzFHMzVnTVJRRG1HRksxVUxiWi1kdUJqdWJ5WTFvcUFHRC11VmY3UDVFV3VB?oc=5",
-   "summary": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy WEEX",
-   "published": 1797770534,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797771069,
-   "id": "3c42a40ca09596e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6d81928ca3c20a1c": {
-   "title": "Texas Rewrites Grid Fees, Hits Big Bitcoin Miners and AI Data Centers - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWm9wM1NYRG44SjJZRWliczJXa3BPY3VBcWVJZURhS0dDN3dzMG1rWXRvR3QtS2d5eVBvNFFENTdjMHFEWlB5Y3phQWZmeUlDREo3bWhuWmh2SUdvNS1IX0ZnTS1lVkdkU2wyWjZGWXlNclZXd3FueUgxUjY0bUQ1M2RuU1I4aGNvQzJZZUwzMXVaQQ?oc=5",
-   "summary": "Texas Rewrites Grid Fees, Hits Big Bitcoin Miners and AI Data Centers Briefs Finance",
-   "published": 1797770700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797771696,
-   "id": "6d81928ca3c20a1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2912d1354e66ea82": {
    "title": "Tepper’s Appaloosa Added Nvidia 31% in Q3; Stake Now $282M - FourWeekMBA",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWF8taUhhNEtKa0JMOHU1RXZRWTRoX0pfTkt4OFFuXzZCUml4WlRBYXhGaVBILU5UQVJXWmtzZWl4NnZyaFBMZmgtMU9RbDl0VzhramxQVksybTU5aEM0Rk9pUlloOE5XbVhEbFhFZk9wY1pTMzJzeDNBbHYwWGZ1YW03RF9wRnFDZWc?oc=5",
@@ -1564,25 +1505,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "a797877a99534c02": {
-   "title": "1 HUG to XRP - Cuddle-1 to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YazVEV3lMcDI1NktZYnJ6VERha2VZejhKNWd3cWhwY252VWloSEt2NVpRU3NxSWR5TTVmSkRCQXYyZGQ0dVBrbU9ueEEtU05hU3Z2bXQ0YTMxMy1weUpXNg?oc=5",
-   "summary": "1 HUG to XRP - Cuddle-1 to Ripple Live Exchange Rate Bleap",
-   "published": 1797770742,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797780067,
-   "id": "a797877a99534c02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "6837b64927ac5970": {
    "title": "Binance Coin Drops 2.01% in an Hour to $448 at 9:50 a.m. ET - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sUjdESGtQMmZ1ZW85d2NaUktJUExTSy1RbG1NMDZmMTItdWF1TXZQcXMxY0pQY09NNV9hbm5oTUZyc0dJOUVfRnRGZWR2cUpYZmJyNGp4c19sdw?oc=5",
@@ -2213,25 +2135,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4d80b2995711e467": {
-   "title": "Warning for Nvidia: “40 Out of 41 Data Center Projects Got Canceled,” Says Trump’s Former AI Czar David Sacks - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNm9OSTM1MzI1bFdiUDJ4T3AyM2FIV3NPb21UUE5BTXdFdUNERV9WcXB2SXJyek51VGtkUFo5elVNYkE3cV9VZVE1NURuRkEtZHdQYlhKbzk0MGhWQUFMZzh1cUlzYUlTT0JWUVUyQ1lGVFhXOEZEbU15M0tDeXdtdVFKaWhUN3p3RklhR1VTLWNIT1htYWZzVkpmdlB3R2xSMVJ5S2ZQZ21yMUJOUEliUzdGazZ3WUxLT2NCZU5iUVpfRjhoaHctLUpR?oc=5",
-   "summary": "Warning for Nvidia: “40 Out of 41 Data Center Projects Got Canceled,” Says Trump’s Former AI Czar David Sacks TIKR.com",
-   "published": 1797770725,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797784284,
-   "id": "4d80b2995711e467",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "ffc11d1f4cb1ba74": {
    "title": "Justin Sun: \"trypoly\" on Polymarket (0x176F...d0a132, Ethereum) - Arkham",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQzF1eExxbW9XeC1KRWhrS3VuOEpUVktrN0pBWUhOOHk3cXp5cDlXaGs1UFRNNDVPQmJqdHJTM0syY3dvd2ItcnRNNVVGbHlycXRQTXFGUXV2OE5DS3h6UzZyZ1JSUzExbzgtYnlvaUlKMzZUdF82SEVOQnFHN0MxeHNn?oc=5",
@@ -2815,28 +2718,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "f6eee2242547aad4": {
-   "title": "Crypto in and out: Ether leads outflows at $16.42 million as bitcoin draws $22.51 million - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wNHNzQTAtdW1BMi1yUC12VVFyS2ZtN1g0alR0dVpJT0lXVUNyZXhDZnFiSXZ2dHVVNDhielBPRlNncmg5dGE3VTd1eTlKR1BtckVCazNCbnhBQQ?oc=5",
-   "summary": "Crypto in and out: Ether leads outflows at $16.42 million as bitcoin draws $22.51 million www.tokenpost.com",
-   "published": 1797770577,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797787887,
-   "id": "f6eee2242547aad4",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c6a2b550be36c47a": {
    "title": "Trump Wants “the Lowest Interest Rate in the World” and Lisa Cook Gone. That’s Good News for Realty Income - TIKR.com",
@@ -19555,25 +19436,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "1259afb63284d760": {
-   "title": "1 XRP to MUSEBOOK - Ripple to musebook Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZ3Q5UUdlc25fekZJS1h4OXdESGFJSjdSemNlWWxwS1RBQXh5eDBMSHhDM3E0LWFpbUxXV1d1LUY5VzlMaTdIa2pLQUwydXlhc2liSldxNjNFNUNsSlNWZw?oc=5",
-   "summary": "1 XRP to MUSEBOOK - Ripple to musebook Live Exchange Rate Bleap",
-   "published": 1797770912,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797841260,
-   "id": "1259afb63284d760",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "c6f4306323159637": {
    "title": "1 BNB to CHOPSTICKS - Binance Coin to chopsticks Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ycUxmbDNCWmoyX3p4RkVHVlZ1SnNuWEZlZmwwVWdYenEyeGdEZVJ1MGFZeUgtZ3loeWUxYm1HaGY0MlNNSkpwVnhRcDFfU3VBOXN1dFM3TGFJM2NlNWlPWF9Kaw?oc=5",
@@ -32179,7 +32041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e6be942a0b97c854": {
    "title": "1 BNB to SF16 - Binance Coin to Starship Flight Live Exchange Rate - Bleap",
@@ -32623,7 +32485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "fafa5d597bd417c0": {
    "title": "Project Harmonia Publishes First Independent Risk Assessments of 12 Tokenised Funds on Solana - Business Wire",
@@ -32878,7 +32740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "5beb41b342809b13": {
    "title": "Bitmine hits 5% ETH supply milestone - Cryptonews.net",
@@ -32952,7 +32814,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b47a0e4be101db9f": {
    "title": "Gold News: Gold Slips Despite Softer Dollar as Fed Rate Hike Bets Hold Firm - FXEmpire",
@@ -33504,7 +33366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "be0844104a206031": {
    "title": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips - The Motley Fool",
@@ -40975,7 +40837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "291f6a3e9c972a04": {
    "title": "1 URG to XRP - United Gold Reserve to Ripple Live Exchange Rate - Bleap",
@@ -44589,7 +44451,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ac1a0afc900451a6": {
    "title": "Bitcoin Heading Toward Second Annual Loss - Briefs Finance",
@@ -45686,7 +45548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d961647fbb3efb54": {
    "title": "1 WEC to SOL - World Energy Crisis to Solana Live Exchange Rate - Bleap",
@@ -49219,7 +49081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cf40736b69850721": {
    "title": "Binance Posted €2.8 Billion in Pretax Profit Last Year, About Double Coinbase’s - bloomingbit",
@@ -53128,7 +52990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "7223583bcfb3d3d5": {
    "title": "[Breaking] BSP, SEC Launch Joint VASP-CASP Framework to Tighten Crypto Oversight - BitPinas",
@@ -53540,7 +53402,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8b11d69fe9f2bd9e": {
    "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern By Investing.com - Investing.com South Africa",
@@ -54796,7 +54658,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e1f7df7af4c17fb0": {
    "title": "1 BNB to ELF - Binance Coin to The Elf on the shelf Live Exchange Rate - Bleap",
@@ -56693,7 +56555,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c38c48c5600b7533": {
    "title": "Convert 0.01 DOGE (Dogecoin) to IDR (Indonesian Rupiah) - Bybit",
@@ -57979,7 +57841,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0baec9a13711ccd1": {
    "title": "1 OFFICENOUN to SOL - Office Noun to Solana Live Exchange Rate - Bleap",
@@ -58079,7 +57941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "da0eb38b41ad029e": {
    "title": "Highest temperature in San Francisco on Dec 22, 2026? - Coinbase",
@@ -62160,6 +62022,201 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e85c5bb3dc8ee1ab": {
+   "title": "1 AREYOUGAY to SOL - areyougay to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTVVUZ0R0QmItbkNxT2Z4WWRuSDFHNU5valhIWE5paGxMVjZ3Q3gyeVFxemQxUnQ2UGdRZEQydVpkU201eFIwcHJ2NTU5TGJpYVI5c0NvVnJ6V2k1bElfRl9aaF9acGt5TVFHWmF1WFhpZw?oc=5",
+   "summary": "1 AREYOUGAY to SOL - areyougay to Solana Live Exchange Rate Bleap",
+   "published": 1797939393,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "e85c5bb3dc8ee1ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "decd7dd5ea528795": {
+   "title": "BitGo Wins $100 Million Damages Award in Lawsuit Against Galaxy Digital - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRZGN4ZU0tYmVOc3ZFNmJvcWpqTDlfT0x6Z2xHbGVwNi1iM0lGY1RmQkU2OVhqOVpudTNLa2VSZ1gzSFlhTDdsRGJ0dzB4eGU5V0Rzeg?oc=5",
+   "summary": "BitGo Wins $100 Million Damages Award in Lawsuit Against Galaxy Digital bloomingbit",
+   "published": 1797942020,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "decd7dd5ea528795",
+   "score": -0.358,
+   "words": [
+    "lawsuit",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7c6b6f5cdc0d5a5b": {
+   "title": "Bitcoin Rebounds Above $45,000 as US AI Chip Export Curbs on China Shake Asian Stocks - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04M0pQQS02NG5yalV1S21YQ3EzUFl4c1ZPNEt3U1FQNy1qM3ZnUFU1RmZkdDZDNVlVUjQ4dG5EVlBiajI2WFBiYXRpSlM3YWJ5UklxaA?oc=5",
+   "summary": "Bitcoin Rebounds Above $45,000 as US AI Chip Export Curbs on China Shake Asian Stocks bloomingbit",
+   "published": 1797938022,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "7c6b6f5cdc0d5a5b",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1d7f0f91e45f4a2": {
+   "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZHo5SkE0c2o3TFpTSHY5YVJ4QlhBcEdfaFVhRFZwZThjUjYxNVMwR2Q5Ujh4Q0xJamlkbTdOYk5mR28tZURrSUJQb2lZVVZYR2ZyY0VB?oc=5",
+   "summary": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1797884846,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "f1d7f0f91e45f4a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "88978b47fd1ba0ee": {
+   "title": "6 years ago today, the SEC sued Ripple over its $1.3 billion XRP offering. Today, spot $Ripple (XRP.CC)$ ETFs are trading on the New York Stock Exchange. Crazy how times have changed! 🚀 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNMXMzNlVvYU43dXJOakNhazVjeVExbGZOaDBJNVU4bnFuSlNGcVp0c0FDdjl4ZllOZUhZRl90TWdxNmQ4S29ic2F2YWRmbVpvWUlwSjRCbTlaWTFkNXAxTUdBNklTMEFXRkwxbzZGb2EwMW5HYnZSeTY5VVNoRG1yN0d0d0M4X2U0Z2tCSV9WZFJFR3BmaTNsWVFXcTF6QUFSNEFydURzRnlnTzlRb1BEZlRhUUhNT0JrclZCUnRfUVVtUHZ6bVR5VTVGcUJOME11TXMxdXJDdzMySU5TYVJIU2VuU1cwMTdMclJucXFHU1FXTEdIUkRsOEpkQy1LREQ2cnNHT05OQlRJeWdRcmJkaXpQYVdlSGI2M1REYXF2RzdIM2FvZWJnZUx1b0xvbzA2TTF5bGYyY3ZYcWFxN3g5UmNvTm9HLWhTcmVRV2c5RkxvcjZFRENKOEV5dDFMYkg4YjFUVC12dTRqSWNRUVJhMVZB?oc=5",
+   "summary": "6 years ago today, the SEC sued Ripple over its $1.3 billion XRP offering. Today, spot $Ripple (XRP.CC)$ ETFs are trading on the New York Stock Exchange. Crazy how times have changed! 🚀 Moomoo",
+   "published": 1797916023,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "88978b47fd1ba0ee",
+   "score": -0.809,
+   "words": [
+    "sued"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c002d98f07d42e54": {
+   "title": "Prediction: What Is a Realistic Dogecoin Price in 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc3loRTFSRGhxYzVLbXAydXcydFMzUzl6VnVQb3FTc3pQVGlHcEdoVGtRRFlSY21GVkxCOUY4ODE0TkgwcUlQclVycWdrNmNIeUhBY0JrMExjUXA2REtNTDRoUkdTY3ZVcF9FSkppdGxNb1ljTUxMTnA0dzJRRndCU2MzMTVCNEZ1MXoxcEM2cktQOHBNc3IwdlRjVUNnSDRsRXk4Ty1rNHpxU1BYREVzSzJB?oc=5",
+   "summary": "Prediction: What Is a Realistic Dogecoin Price in 2030? 24/7 Wall St.",
+   "published": 1797943620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "c002d98f07d42e54",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "15ee4ee32cef4184": {
+   "title": "Two Cross-Chain Bridge Attacks Cause $10M in Losses - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPREhkbzhraXVtN0FmQUpkbXdCay1PWHdKT1RxYWJoMVFDNDQ1NkoyWEtRT2RSVlVidVVWc1pBWnVuazhZZW5GLTFoOTZGLWV2bXZzZFc1STh1STdybXhrQmQ4OFdLMHI0RHZSaDZDN2FUMVpNakhSTEwtWVdRbVIwZ1JuMTEwOUhTU0FqNA?oc=5",
+   "summary": "Two Cross-Chain Bridge Attacks Cause $10M in Losses KuCoin",
+   "published": 1797922188,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "15ee4ee32cef4184",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b2d3f7416627972": {
+   "title": "Hoskinson Links Cardano’s Security to ADA’s Price Recovery, Says Midnight Could Become a Billion-Dollar Catalyst for the Ecosystem - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV1N0cURZYVEtZFRLTm1TTGJYUFlPazNnZGI2dUkxNldXUnZWWlk2MTlnTjV1d0xKY3NDUUJDWXdlQkVEX3lhTmQxTE5VS0lGcHhncjZBWHMwbXlGNUw0QXdXTTJNXzU3bnFZazZwbkQ2RnBSamVOaVlFWkR1Tlh4OGxneHRfY0txMjI0?oc=5",
+   "summary": "Hoskinson Links Cardano’s Security to ADA’s Price Recovery, Says Midnight Could Become a Billion-Dollar Catalyst for the Ecosystem CryptoRank",
+   "published": 1797941129,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797943871,
+   "id": "6b2d3f7416627972",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6bb43c4d8117af59": {
+   "title": "Galaxy Wrongly Ended BitGo Merger Deal and Owes $100 Million, Delaware Court Rules - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzJZdThZTDF5WUNDMHRWNTZRbk5YQXVHWDQ3aGRfTExpV3Fwcmg1WTFKZmZjNndNZl9adlVFMGJFOFFiT2k4ZDhvZ1JzY0xNMEJmRTJMZmZFNGJpV1VRSnZpUlNlVzQ1RXJfd0xkTVlnRGZYY2tGX2hWcWNlLVZ2aUE5WXhFVkxMckFMSXgtMWRtNzNtdHBXUkptSzFaMXJhT0x4cXZJZkNfQy1mU1E?oc=5",
+   "summary": "Galaxy Wrongly Ended BitGo Merger Deal and Owes $100 Million, Delaware Court Rules unchainedcrypto.com",
+   "published": 1797932700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797943871,
+   "id": "6bb43c4d8117af59",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43ca26f99019a72d": {
+   "title": "LETTER: The Fed and higher interest rates - Las Vegas Review-Journal",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkdjeUpIU3lTcmNIRWV3bmFqV18wSEJtMDNPNWpidDJySGtFZzVEUHR5RzRaX3Y4cEJudENWd2R1RWZNZHJsSUNKeEExUzN3QXJleGM4Z2ZuX01OYVgwc2tHTUpyX3FoTEtaSGwtN2Q0OWRpMHRycWZtalNQS2xiRUo0OEo1eS1lUlN2WjN4WUllQXZfdVNPWERuVQ?oc=5",
+   "summary": "LETTER: The Fed and higher interest rates Las Vegas Review-Journal",
+   "published": 1797915600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797943871,
+   "id": "43ca26f99019a72d",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
