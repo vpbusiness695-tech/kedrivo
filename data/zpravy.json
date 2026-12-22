@@ -1,75 +1,5 @@
 {
  "articles": {
-  "96d04e7ee6183e07": {
-   "title": "House of Doge defaults on its loan as the Dogecoin price fights for $0.05 - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSjFmUTdNc3Vwa1A5X2FGQzVjZnRCd2s3MTM3WGVxay1ocG1GNXY2dFhyVFEzNkVfaEhTN19TdmV1em9vMEpNeEl5azB0b1ZlbVJwd1o0MWo4aGZMb3BBTUQ4WW41RF83TDdEQzJsRFRBbGQ2SlItWWtBUFBfVFVBbjFR?oc=5",
-   "summary": "House of Doge defaults on its loan as the Dogecoin price fights for $0.05 CryptoTicker.io",
-   "published": 1797754516,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797754876,
-   "id": "96d04e7ee6183e07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7e98b2d86b16f53": {
-   "title": "Highest temperature in Atlanta on Dec 20, 2026? - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHZ2aUE1ZEFnclVRTnVwZnhIWEdZYWJCZGVrN005bDh1bmwxd25DZ2swbUtNV3ptVFBxLTQ1TGIzSTVmaUdyRGl6UHowQVowNF95eTEyaWZYWllwZTgxUVBxaXVfZ3Nqa21tNUI4ejBqTmRtZUlxZXRodms4Y0xYS1VON1p2eFJxMjdVS0JKUTJPZW9uc2dQYWZobHFVZDl2NmVDQWxPUmlCZw?oc=5",
-   "summary": "Highest temperature in Atlanta on Dec 20, 2026? Coinbase",
-   "published": 1797754782,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797754876,
-   "id": "b7e98b2d86b16f53",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cb90990392c4a5ba": {
-   "title": "Texas Miners Face 15-Year Grid Fee Floor Under New Rule - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MU0lzVTVuQWdJZ0N4Sm1tZ2NuanRyOUw4dllOUFJyNkM0YUNZRmo5ZHZTdi1ianI5Yy1JVWdxMkdRRFI4NXh4UmFYVGROMEJpa0hmN05vNjNfUEVoZXRyVWhhWnlmeDg3VGxRWUZXMA?oc=5",
-   "summary": "Texas Miners Face 15-Year Grid Fee Floor Under New Rule Altcoin Buzz",
-   "published": 1797754693,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797754876,
-   "id": "cb90990392c4a5ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0682ada189d49819": {
-   "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1F1T2ktZUktVFpKZElxQ1VGWjRzZWt6UExhdEtlUGdZNTNMOVFsRUNzZTJCVW9VbTZ5cFhCWXFQWHJwN01DMVlwVjRaa0d2eUtTOGhBeTNhWG1ZVkFIc1B1RzdJZDU1eWlzczRFWXFhdlZzMzlYVXVtVUp1dFA2NzVuOG84YkpvZkd1dU5WcGVoaGRRTG9EcjJyckVhRnNVTlBqSG1CQmJVbklocnhBaFVzVDliYkVmd3J1WDh0dlg1R1RySUU5TVNLSWVZbHc?oc=5",
-   "summary": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ Stocktwits",
-   "published": 1797754560,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797754876,
-   "id": "0682ada189d49819",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "aab798d5155b02ea": {
    "title": "House of Doge’s lender demands $5.82 million af... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS25BUlZGMFlXWk1rdXdJaU5lWTJhWmtMNXFWSDRPdXhZQ1V4Q2V0YTJmblJmOG82WW1RUUQzYk5TeHpZRjR0UGUtcHF2U3BRSUZMVlNaQmpGQ1dsVjBpT2dsdEJqeDh1Snp5MjdpMUVSMW9GUDRHWkdLQjU0VkdyM3pUMWNGLU9a?oc=5",
@@ -88,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ecd87a080a47727f": {
-   "title": "Crypto.com breaks with Kalshi, urges Supreme Court to hear sports prediction market case - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tX2drbWVaT3ViVlJpVjNGX2c2WFVtRVZ2VzNOdXI0U01tWFZnZERWRnQxOFJ1ZWNnNzl4ZXlUcW5sUnRybFpHUzNHMS1xOWxrdDh6by1uejFEbXdJVVAxRE1sX0NsVE8wUEp2N3NSOTBFcmxYektOT1FvUQ?oc=5",
-   "summary": "Crypto.com breaks with Kalshi, urges Supreme Court to hear sports prediction market case Crypto News",
-   "published": 1797754552,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797755480,
-   "id": "ecd87a080a47727f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "795b3d225634222f": {
    "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
@@ -278,23 +191,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e89121ec31a64501": {
-   "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
-   "summary": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ Yahoo Finance",
-   "published": 1797754563,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797756673,
-   "id": "e89121ec31a64501",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e8960117ff0e82d8": {
    "title": "Nvidia Rallies, Micron Stumbles... Too Soon to Cheer or Be Disappointed [Jaewon Choi’s Market Watch] - 매일경제",
@@ -5554,25 +5450,6 @@
    "kind": "krypto",
    "first_seen": 1797779371,
    "id": "40f3f9976385a5e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "9ae0750a4fefc624": {
-   "title": "1 APE to BNB - ApeCoin to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kQm9ZT2R6ZmpTTHMycmdsZzBGVzlwcVA5ZkJmVkNSNWtxV2Q1YW5Qc2Z3Z3lSeHQtdnBnNGhsNENyVnR6S05EYWRNZXpOb2FnamtMa2MyWXdoUQ?oc=5",
-   "summary": "1 APE to BNB - ApeCoin to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797754595,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797779371,
-   "id": "9ae0750a4fefc624",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -26932,7 +26809,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "3cd615ce19a99867": {
    "title": "Armada Acquisition Corp. II Investor Update: Evernorth Puts XRP Treasury to Work - TradingView",
@@ -28632,7 +28509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0a33035a8a034f26": {
    "title": "1 BNB to CR7 - Binance Coin to The final SIUUU Live Exchange Rate - Bleap",
@@ -29651,7 +29528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "77bd3a3b48122a78": {
    "title": "1 ETH to FROGBOY - Ethereum to Frogboy Live Exchange Rate - Bleap",
@@ -29689,7 +29566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "494c035f80f3add2": {
    "title": "1 ANIMA to ETH - ANIMA to Ethereum Live Exchange Rate - Bleap",
@@ -31133,7 +31010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "21ad748c710ced39": {
    "title": "XRP price at Dec 21, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -31171,7 +31048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "41e5c7a58173be99": {
    "title": "1 BNB to STARSHIP - Binance Coin to Musk SpaceX Starship 16 Live Exchange Rate - Bleap",
@@ -31190,7 +31067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "47e57ccac64a35f4": {
    "title": "1 STAMP to BNB - STAMP to Binance Coin Live Exchange Rate - Bleap",
@@ -43428,7 +43305,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "cd943569b973f920": {
    "title": "Dogecoin price on Dec 21, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -48876,7 +48753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a2cd14e6bbc2c3d3": {
    "title": "OJK Threatens Crypto Firms With $1.36 Million Fines Over Financial Manipulation - Jakarta Globe",
@@ -52059,7 +51936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "57ee6dcda00fd6c6": {
    "title": "Dogecoin price on Dec 21, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -53863,7 +53740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "92a022d5a0c031cc": {
    "title": "Elon reveals he has Asperger's as Dogecoin tanks & Aidy skips all SNL sketches - www.the-sun.com",
@@ -54098,7 +53975,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5f40233c6ce02dde": {
    "title": "1 REINAI to BNB - Rein In AI to Binance Coin Live Exchange Rate - Bleap",
@@ -54484,7 +54361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cf40736b69850721": {
    "title": "Binance Posted €2.8 Billion in Pretax Profit Last Year, About Double Coinbase’s - bloomingbit",
@@ -59947,6 +59824,176 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "87e62312e6822ac0": {
+   "title": "SAP Enters Exclusive Talks to Buy AI Startup Pigment",
+   "link": "https://thedefiant.io/frontier/ai/sap-enters-exclusive-talks-to-buy-ai-startup-pigment",
+   "summary": "SAP plans to link Pigment’s forecasting tools to its Joule AI assistant. CNBC reported a $3 billion price, citing an unnamed source.",
+   "published": 1797927431,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "87e62312e6822ac0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b832e9138eaa9ac": {
+   "title": "OpenRouter Uses Decoy Credentials to Catch Prompt Leaks",
+   "link": "https://thedefiant.io/frontier/ai/openrouter-uses-decoy-credentials-to-catch-prompt-leaks",
+   "summary": "The AI router says its tests cover 1,436 endpoints across 88 providers and that it will remove providers caught keeping and later using prompts.",
+   "published": 1797927137,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "0b832e9138eaa9ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c2da08131115f82": {
+   "title": "Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier",
+   "link": "https://bitcoinist.com/bitcoin-exchange-inflows-christmas/",
+   "summary": "Bitcoin miners confirmed 26,226 more transactions than usual last Christmas. Two sets of exchange records help explain why deposits went the other way.",
+   "published": 1797927352,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "6c2da08131115f82",
+   "score": 0.537,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38f992ca04a6a6f6": {
+   "title": "Bitcoin slips under $45,000, ether down 4.6% before PCE - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9waF9Zb193TmNVVUFUS0wxeVIwWVpkY25mV29MRUtNX0JfaUVlblJtanlNVmlFeWl4WnEwSUZ6WWdCTGxQNVo1eDA0dm1naElpQi0yT0Q3S3hDVjFKWmFpVkZGV0s1UEt6cFJjcUJBS18xdw?oc=5",
+   "summary": "Bitcoin slips under $45,000, ether down 4.6% before PCE Cryptonews",
+   "published": 1797927041,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "38f992ca04a6a6f6",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92d0fab43d021053": {
+   "title": "1 XRP to KID OWNER - Ripple to Little Shareholder Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tTHkxaUFSbXZYckppR3ZqS3RmYmtuM2Q0NE0zZ3pqRno1Mld5MU1WZ1hxX0tKSmNqOGVqUmxxQVAtakY4dDVPWWRJcTRLa24tcE1wN1BZVUlJdXRQT294cGpHdExTSmk2TDNnOXE4QTdMTHFPeVJjTE5mUQ?oc=5",
+   "summary": "1 XRP to KID OWNER - Ripple to Little Shareholder Live Exchange Rate Bleap",
+   "published": 1797927563,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "92d0fab43d021053",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "d4537ddefb66c3e9": {
+   "title": "XRP XRP (XRP-EUR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CdW9VVmw2ZHJlRW9ob1NRYTI5T1QzeDdGYXh0STdEclpjbXJDR3pvcXhIaHdsUFhKSHpFS1prV3l4bmlvQUQwbFVzakhOaUkxbFJIaW9R?oc=5",
+   "summary": "XRP XRP (XRP-EUR) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1797912987,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "d4537ddefb66c3e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e1f7df7af4c17fb0": {
+   "title": "1 BNB to ELF - Binance Coin to The Elf on the shelf Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9saElwNkZoNFduXzg5cml2NTBZdkVCaVlyQ3VXUXpxMnVTN1dQT01fQWktY2cwc2ZnNS1GSmo1UzNUWEp1Z0V0c2R2UmZoaE85Q05rYlRmZUZfeUpFOTBiZTdKQmdhYnFUOHRZQ3N4d0lFQlczd1E?oc=5",
+   "summary": "1 BNB to ELF - Binance Coin to The Elf on the shelf Live Exchange Rate Bleap",
+   "published": 1797917503,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "e1f7df7af4c17fb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "506edc5f76f1a78a": {
+   "title": "Eclipse Mainnet Shutdown: What Users Must Do Before March 2027 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmx1RTZoam9CVXQtSkJKblNtdjBhd1o3M05GWTdCeXhTWks2WTh2MG9JckRrNTJoQTBvakN1TXB4RXBQVE5LYlUxdnBaWEZFSDFpaGpxZFdrZldUaVBPSVVzclA2RC1nZmEwdDhYbHVQU2I1QVN1Y1BiTG40MzF5b2pn?oc=5",
+   "summary": "Eclipse Mainnet Shutdown: What Users Must Do Before March 2027 CoinGabbar",
+   "published": 1797927000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "506edc5f76f1a78a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa00dda948b27eea": {
+   "title": "LINK Moves -4.25% Against Its Weekly Direction in the Latest Snapshot - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40ZEF4Z0QyaUMzLVZ6bTZXX3ViWDA1M3hkLWVZT2hVbVVpa0ZESnB6S3Q4VE9VcU5mZlJKdzVwNlVlQ3Vqcll4dEdUMFNBQXRIOXVYWWJFQl9CX0tpWTl2c3d6dWpHczFmZmg3QW9GcV8?oc=5",
+   "summary": "LINK Moves -4.25% Against Its Weekly Direction in the Latest Snapshot CoinMarketCap",
+   "published": 1797922980,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797927666,
+   "id": "fa00dda948b27eea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
