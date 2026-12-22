@@ -6569,8 +6569,8 @@
      "why": "BTC za 4 h -1.8 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.49,
@@ -8524,7 +8524,7 @@
  "streak_reset": 1797930960,
  "pause_until": 1798017360,
  "equity_last": [
-  1797936670,
+  1797937306,
   2045.22
  ]
 }
