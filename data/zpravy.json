@@ -1,104 +1,5 @@
 {
  "articles": {
-  "b24ee5fcf2cb22b9": {
-   "title": "What Galaxy’s 1,211 BTC Estimate Says About Ledger",
-   "link": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger",
-   "summary": "Galaxy’s screen did not identify which wallets signed. Ledger says affected Taproot users should update their Bitcoin app before moving funds.",
-   "published": 1797808635,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797808866,
-   "id": "b24ee5fcf2cb22b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aeea30dbfdec4606": {
-   "title": "Bitcoin Futures Leverage Stays Elevated Despite Price Drop as $12 Billion in Options Expire on Christmas - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wMEkyeWVvX2tOblY3cG0tSkRmZUp3WkJ3VnBMUzNBUzRvX2VWelJGelo0MEpRVy03TWkydmVyNlhkdXhJSjJNaW16a1h6a0ExYzlTMw?oc=5",
-   "summary": "Bitcoin Futures Leverage Stays Elevated Despite Price Drop as $12 Billion in Options Expire on Christmas bloomingbit",
-   "published": 1797808268,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797808866,
-   "id": "aeea30dbfdec4606",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "38051371e24ffe19": {
-   "title": "USD.AI selected Chainlink CCIP for over $1 bill... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZk5fZmFiaWU4ODdEcUlmRWs5c296d216cEpGVUxTcUxqMlRJOHhPRU1OVEhvQlh5VHlWOTl4ckVmTWtoY1JHcDBQczMwaGU4RDdGQkJRYjlseUlUcUFHb0RFV3lqaFVoLWJ1OExpb1BYVFI0NDVNd0UwbEczMUw4TldxeWlIeW4xbFZtTk9DTQ?oc=5",
-   "summary": "USD.AI selected Chainlink CCIP for over $1 bill... Pluang",
-   "published": 1797808446,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797808866,
-   "id": "38051371e24ffe19",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f8197fcf31533ac": {
-   "title": "Arizona Revives Bill to Allow Up to 10% of Public Funds to Be Invested in Bitcoin - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yUENPWlp1V0Zmdnk0MXdxMzF1YTJTeHhnOFdUTFBFOTFJcjZBUF9tMl80VlcyTlJscVlZdWxxTFRJMDhuUWlwT0tPS3hTVTZVT1ZwSA?oc=5",
-   "summary": "Arizona Revives Bill to Allow Up to 10% of Public Funds to Be Invested in Bitcoin bloomingbit",
-   "published": 1797808729,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797808866,
-   "id": "1f8197fcf31533ac",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b02fa6b5d2963d9f": {
-   "title": "Hegotá goes quantum: Ethereum price eases to $1,540 - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qbng4b1VNTG96aUVUX2VqUnZodlBBZHpQYnNzQVBKeDEyeXh6amRGekpoMWFmYmRRMmdtRFFaR0xCQk5WejAxOXVWMTRhZlBvcTBJd0tOb204SlFpZm9QQ1pfTmZKZEJBTGtrQ0pOXzZlNWdZeTdPRUdB?oc=5",
-   "summary": "Hegotá goes quantum: Ethereum price eases to $1,540 CryptoTicker.io",
-   "published": 1797808484,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797808866,
-   "id": "b02fa6b5d2963d9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e3781c88ffd1313f": {
    "title": "USDT’s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBka1BKc0JncTNpN2EyVVBTWEdBM19JMkVabkh5OWlxR2lndUlQWmlaQUZ4YS1rbnpWUmZIRnlJd255OGcybUlQTlhsM0c1bEFCWmlCUld3VVdoUQ?oc=5",
@@ -1914,25 +1815,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "82d498cb94238c9e": {
-   "title": "1 PIPE to XRP - Pipe Network to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0WGFxMHhyTXFUbzQ4THhLdHdjX2J0R1liQVhqcTY5bWgxQWV1OFA3NElTeHQxN2tKejNUazh1UENWdjIyNm9iczFJLXNMWmhVSXhRb1NzdTQxSXc?oc=5",
-   "summary": "1 PIPE to XRP - Pipe Network to Ripple Live Exchange Rate Bleap",
-   "published": 1797808496,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797820275,
-   "id": "82d498cb94238c9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "6c8a710dde5176bc": {
    "title": "1 BOB to XRP - fat belly bob to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VWlN6WUEtdHhCUVdBQXpmZzRLNVlPQV9ta21RRE1MSW9fLTJEZTJqQngySmRJa0lGLVdCanpwSnFrV2o1OVdjNnVGMERIdlFidFg3dzEweG45N3FDenYwbGEyZGdUY3c?oc=5",
@@ -2887,25 +2769,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "64f33388723109a0": {
-   "title": "1 SOL to VRA - Solana to Verasity Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vQnhzMERpZXo2VHNxcmRNdUpMZ0lKMGp4cDRkbVlnMlpfRy1keTNmaGJiQ3AwM05aYktsWUtGWUc3aXB4aGVHYXJMMU9PWHNSa2lBYnRkVWV4UQ?oc=5",
-   "summary": "1 SOL to VRA - Solana to Verasity Live Exchange Rate Bleap",
-   "published": 1797808267,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797824473,
-   "id": "64f33388723109a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "4f8db15bffeea997": {
    "title": "XRP Ledger XRP - Blockworks",
@@ -18751,25 +18614,6 @@
    "kind": "krypto",
    "first_seen": 1797858667,
    "id": "aff70a3e75ce9385",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "b15de2dc98cec66e": {
-   "title": "1 COLLECT to XRP - Collect on Fanable to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tMnN5V0pudkdTNGROSWNtT2lvd0w2anpkdkZndEJpRFQtMVVqU2NVcnFKd3F2T2Q3NWJreXVWRE9CTG5hd1Z4NjRzRmcwTXpsYTJLcDRLSEVLMlV2UHBB?oc=5",
-   "summary": "1 COLLECT to XRP - Collect on Fanable to Ripple Live Exchange Rate Bleap",
-   "published": 1797808553,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797858667,
-   "id": "b15de2dc98cec66e",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -60771,7 +60615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d62d88d16680b6c4": {
    "title": "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView",
@@ -62447,7 +62291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e0c4cde0637860ef": {
    "title": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? - The Globe and Mail",
@@ -62937,7 +62781,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f296b70628f53f31": {
    "title": "Bitcoin's rough ride this year - CNBC",
@@ -63208,7 +63052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cc684f2017c2bb1f": {
    "title": "Why Is Bitcoin Up Today? BTC Tops $47,000 as Anthropic Posts Quantum Notes - Around Prague",
@@ -64871,7 +64715,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c85215117b89ed91": {
    "title": "Bitcoin rises 6% to $47,580 - The Lufkin Daily News",
@@ -65049,7 +64893,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d7d14924edaa4af6": {
    "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - BNN Bloomberg",
@@ -65808,6 +65652,147 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "83c60fbffaf06718": {
+   "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+   "link": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+   "summary": "▶ Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1797975928,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797981583,
+   "id": "83c60fbffaf06718",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "87bcadc2eb8ee082": {
+   "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDJnN09lbzQybjJiT0poZ1BtR0F1c3gwc25pX0xEVUh1dW9VU0IwdVVLTHQxbDdvSTZZTURXaFdDQnVBQ0ZkREpKLXBncE9qZG5rZFFfTTBvWnZ4RkJDTWNFMjIwbmxvWjljVFlYd3d5RjV4ejNWbEpZWTdvZDAtREpLemhoVGk4aThlMzRXMzdPMmtCejVzZVpjRnhCc3V0TU9uV1hibTdEM2VTWThPOTdlbWFpRnpvd2RMLW1rOA?oc=5",
+   "summary": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research Nasdaq",
+   "published": 1797980940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797981583,
+   "id": "87bcadc2eb8ee082",
+   "score": 0.96,
+   "words": [
+    "climbs",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5b6ca99f0a51e5e": {
+   "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQk4yU0huUnJ4RlFjSWVJdDhuclpwZ0pEVzRrcWRFRWg0UGZIbmpMU3YtZGFwalhvMi1jSGpUS0pNX0VQM25OQkRrVWVxSzhMQnJRTjEtSDgtb3pseE9XX3FDYTVaN0h3eGEteDhqYkdKNVk3VmtOT1NBQU1hODZ3c2xBNDJOQ1pLcHpRR3lZQ2F5QW8?oc=5",
+   "summary": "Bitcoin Update: Is BTC Stalling Near $45,000? Forex.com",
+   "published": 1797979926,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797981583,
+   "id": "c5b6ca99f0a51e5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "72d925f9336a8c07": {
+   "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEJqQ1B6ekFDcjZaeDFma2N3b1dVajNLQmtDUWw3OUg0TVN1eUFleGhuX1E2aU1mNExRbnpKUFQxcTB4ektqNmE2ZUlWVVMtLVFyaTU5dnBYcWJ5WkdmcnhXNEJwLVlJbkx1UmQxUDJlR2xpQ2Vpejl1Qi0xdi12cjdGcUhxVVllbEppNWpJSjk3MGtsdkRtQzJPMFF1aGlycEtGV1RtWXpTb2hQZ2xFQjI5RzF3WGM?oc=5",
+   "summary": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? Forex.com",
+   "published": 1797979926,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797981583,
+   "id": "72d925f9336a8c07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "850daa905d9462f1": {
+   "title": "Why Is Bitcoin Going Up? Bitcoin Jumps 7% - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVU9DTWx5WDBuYmg2YmZ4Nnh1ZU9HWHA0UUdzTWljT1hXX1h2YWpQMmp6RDhhSTd6czdnekRQcDRTdGRPYVI0ZkM4YUJaLTBEMmw2ZlFrRnczcEVlTjVZNTdsY3V3ZndCZFk0TWc2MVRMcHF4TzNBRmdiWVNYQ29zaDlpM0kwanBVeThnLTFzcG1HeE9laGJORUMzTWNZeVQtQWljSlVpUldrSjBEeXVVc2FR?oc=5",
+   "summary": "Why Is Bitcoin Going Up? Bitcoin Jumps 7% Bitcoin Foundation",
+   "published": 1797981492,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797981583,
+   "id": "850daa905d9462f1",
+   "score": 0.751,
+   "words": [
+    "jumps",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6cc5b8d8654665ca": {
+   "title": "Dogecoin Open Interest Climbs 12.71% in Five-Market Snapshot - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sU01tM0oxOVJLWVJOUmhHSkstMnZzcEI4U19qYjkyeF9lT1hXZS1uSE1STDJOMDhEVnF1X0R0NnhZX3FIcWczMkpVS0ZuLUhZRXRuS0ZUaTJkQQ?oc=5",
+   "summary": "Dogecoin Open Interest Climbs 12.71% in Five-Market Snapshot TOKENPOST",
+   "published": 1797980822,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797981583,
+   "id": "6cc5b8d8654665ca",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "504aaca8008695ec": {
+   "title": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets (GLD:NYSEARCA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlM4NVF4My1QeVVyODZheTA0bi16bTgxZ3pYRnlWVnJ0ZEt6Qk5LbzlPbUk5bUZaWmZQNm9vVGlYTlZwek1GSW5PWERjbnVBMmxJS2JzWnotTE9BblBsSW5KUjRNcDNBSUtRM2VHckhab3RfMVRtWmViUTRGRFduX2tWeERvY1lIQVI5NWV2eldPWnpzTG4tUjRiTEpWS3NPMU14Um01NXNiVjQxRVE?oc=5",
+   "summary": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets (GLD:NYSEARCA) Seeking Alpha",
+   "published": 1797978603,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797981583,
+   "id": "504aaca8008695ec",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
