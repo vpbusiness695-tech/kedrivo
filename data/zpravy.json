@@ -1,122 +1,5 @@
 {
  "articles": {
-  "64c2797dc8ed6ab1": {
-   "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
-   "link": "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
-   "summary": "The flagged address kept about 75,679 USDT after repaying a flash loan. Most of the vault’s stablecoin outflow ended up in a PancakeSwap pool.",
-   "published": 1797792254,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797792660,
-   "id": "64c2797dc8ed6ab1",
-   "score": -0.519,
-   "words": [
-    "loses",
-    "outflow",
-    "up"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "acfddb762b57995f": {
-   "title": "Crypto Taxes in 2027: What Bitcoin, XRP and Ethereum Holders Need to Know - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmRKN0hMZjZCN0NrZ1ZPSjlEMXZQMWVZdUhGZmMzYmFwZmIxMDZzNHVvZ2tLOUc0dzdTV1pobHNNOFlHVjdMMEtHeHpYbk9zcnYzb01GLXdSWUE1LTlETjFmNzhCU08tLXJlLW91WHp5WmpybGNic250X1Jpa2o3UkF4b25OWm8zVzRFOWNZMkpheWZ2QjJrMzlzOFg5RjRE?oc=5",
-   "summary": "Crypto Taxes in 2027: What Bitcoin, XRP and Ethereum Holders Need to Know Coinpaper",
-   "published": 1797792128,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797792660,
-   "id": "acfddb762b57995f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a3fdd2ba7af6059": {
-   "title": "BNB Chain added 4.9 million stablecoin holders in 30 days, Token Terminal data shows - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWHZxcnZuY3dhLUlabDRVdkd2NFd0R1VfQjNfOUl2dWxXS0J1bklORVk5WG5DeEd5ck9CTXVONWgxUE5pVU83VEhiNXBHZUV6TnNMcGZIWFYzRWt3bkxwMWNnSjFFZnJ5dHhZeUdHNERaLU1VUlE?oc=5",
-   "summary": "BNB Chain added 4.9 million stablecoin holders in 30 days, Token Terminal data shows Crypto Briefing",
-   "published": 1797792398,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797792660,
-   "id": "2a3fdd2ba7af6059",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "dd32d3b9ec7408f5": {
-   "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkVna3NnRzVuY3YwV3VSWmxFUGp6NmRwZUFrR3llY1o2QVI2WEVxZkJOQXhza0luZFotdV8wQmUxRnNKYkZuSVVaODJiaFA3Z0NZODJvUmJRSFBtY0hpTmlzNDdYcnFEbDBsLS1PS19hbUIzb3hneDdUdk8ydEJIQnBPWkdGbWFSS0tZLWZVYWFzT21TbnlzbkpCRXNYdC1jN29HTG1IMjJ0WFFH?oc=5",
-   "summary": "3 Things That Will Determine What Happens to Nvidia Stock in 2027 The Motley Fool",
-   "published": 1797792301,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797792660,
-   "id": "dd32d3b9ec7408f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "51df7d220ba56c9b": {
-   "title": "Nvidia to help develop research centre with Israel’s Sheba medical center By Reuters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFRHM1VoRjhhV3ZtZGJBQVBwQ3NkckJ3MzJ5Z2Zua2VPblFzel8xYmNBLTFwVUVyLVBWN0tuR3hZMnI0aHNQMmIyMFkxQVM1UTEyQklCMTZ3elQxZi1ybVR5S3hwZmh0RUpmcHkwTS1WZlVJWmo1Qjl6SndmQ0lvWHBBZTdwLTJyY1YwNEpJekZRSzRwX3UxUGNhMFdIazE1dlBvQW5hamZzcEVVVnY0UWVJYUZOYzZwMFpfenpyeWhrdTZ1d0p6UQ?oc=5",
-   "summary": "Nvidia to help develop research centre with Israel’s Sheba medical center By Reuters Investing.com",
-   "published": 1797792296,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797792660,
-   "id": "51df7d220ba56c9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f8d85985439a1f1": {
-   "title": "Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNekFmQ1VSR0tGWGhzVElXdHpkd0FHM19wRkRGeGtva2RlWWFKVVpjMFV2bXBnNXdYQ1lBUkp5dXdWUC1qMFNjbElBSURMT1pPQ0dTVWIzQkFzQ01rcjhVOWVOMmV4ZEZtNDVOT05CYU0zQkxfV253YWxKclUydjlNZjNLS2FJSmE4dXVOcnpxc2Z1Vi02SUpHZ2xmYktkblR4RTliNkJTZGRvSXlCT3JQMEMyUzhtZXNzWm56R0V6YzdzdjFCOW1XNC01Ny1EWXBObXRSeldSYnZhUjVkdlg2N3hGR1ZsdVRKUTRPLXZ1V21RM0VvWXpqS1NqUDB6LXFLV3NQTFhYNA?oc=5",
-   "summary": "Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending? 24/7 Wall St.",
-   "published": 1797792600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797793294,
-   "id": "1f8d85985439a1f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "093007218c03b62c": {
    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -12082,23 +11965,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bbe9934470e241ba": {
-   "title": "Nvidia vs. Super Micro Computer: Which beaten-down artificial intelligence (AI) stock is the better buy? - MSN",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOLVhHc3ZqMHJDUHhpS1JETnMyQ1pZeTYwSGNXSnUtX2lDbmdDNEVTUjFlYlVBdURTcldVZENITXdBU3ZNZWc4RUV1SFlzbDZnckdyM0hHLWpwMmlUOGtpZmFNSjJXWFBmR3V5RS1nODVTVHQ0WmphZmFDUHVHbkZWeHJfbnBkM3NpaGplV2VMOGltSUlUMEp5ODROcDhkV1dGYlBjXzNuY3hxSlJkWU9xb3NIYWhJSnNUXy1ISHhFX2J0S0p0Tml0bVNWRFZRY2EzYkI4RWE5QWtTY1hXSjJFeE84c0wtakFYRmlQc2JqNmhsWDktdjJRLTBLdTVPM3dTcTFJRXRyVzc?oc=5",
-   "summary": "Nvidia vs. Super Micro Computer: Which beaten-down artificial intelligence (AI) stock is the better buy? MSN",
-   "published": 1797792089,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797837062,
-   "id": "bbe9934470e241ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "608ae2fa4d835905": {
    "title": "Gold holds steady as markets await inflation data for Fed rate clues - The Business Times",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVc1VTFPQ0pqczU1bGVpWHFjcnE2cUMtTVFySDlnclN3ZjhBbGxqQXlvN204UTVqd3BVd3BXYlhTQUtrQ0VfVklLOEgyWkY2bEZPcHFDSmFJRmRiTE9iVUh0Z0E3LVg2THZXM0lXZFg2QTYwODIxdEVycmRDbWEzeDNOR0xoUkZMVENTdjRrWUM4R1ozMk1oU3FzU0dYYlNvdFh0bTNTWjFQOUtXb1dFNV91R0gtWEszYmlva3U1OFNER3BEVnlvS3VyUQ?oc=5",
@@ -13762,25 +13628,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "0599a07dd2a156ba": {
-   "title": "Trump says Fed should deliver big interest rate cut - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGlweGpCVDc0TGp1b0xsXzF3bktZWHB4cUZvekZJQnowU0VrSUlFalQ1Wk10MGttTHNSS3c0aGR6Y2x1WXNuSXNXWkdyaFk3R2NOemRtZm9SbWR1RENSNW1Mc1Q0WmdPdlpxODkxUzhVQ3c3UTVhSlV2ZFVnZU84WVVMa0tkNEdSTFJRUWloYnhiZnpMOUVn?oc=5",
-   "summary": "Trump says Fed should deliver big interest rate cut Yeni Safak English",
-   "published": 1797792434,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797840670,
-   "id": "0599a07dd2a156ba",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "234b95c526636666": {
@@ -48974,7 +48821,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d4537ddefb66c3e9": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -49405,7 +49252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "010fb81bbb703c35": {
    "title": "1 BNB to GOATIE - Binance Coin to Goatie Live Exchange Rate - Bleap",
@@ -49623,7 +49470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2d33b66502bfba45": {
    "title": "1 BNB to INUTILITY - Binance Coin to Inutility Live Exchange Rate - Bleap",
@@ -52460,7 +52307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3b2cf18367a2f724": {
    "title": "1 GOOSE to BNB - The Goose to Binance Coin Live Exchange Rate - Bleap",
@@ -54091,7 +53938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d7d87542c38857a3": {
    "title": "1 ETH to ARCUS - Ethereum to Arcus Coin Live Exchange Rate - Bleap",
@@ -54167,7 +54014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "764d9ada49a9d58d": {
    "title": "Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet",
@@ -55844,7 +55691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b501f750ad6be8ae": {
    "title": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate - Bleap",
@@ -62298,7 +62145,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "02994116c2b36b0c": {
    "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat). - The Motley Fool",
@@ -62949,7 +62796,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "87ed277359a43fc8": {
    "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat). - Yahoo Finance",
@@ -65475,7 +65322,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f46b9e33f67888d1": {
    "title": "Can XRP Reclaim $1? It’ll Hinge On Point-Of-Control - DailyCoin",
@@ -65530,7 +65377,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b514ba0afaf307e4": {
    "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - The Motley Fool",
@@ -66139,6 +65986,201 @@
    "score": 0.358,
    "words": [
     "strong"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6349bc7e4fac66b1": {
+   "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
+   "link": "https://bitcoinist.com/xrp-price-prediction-072-080/",
+   "summary": "Only 10 of 576 five-minute XRP candles closed above $0.80 over the weekend. Buyers now have to defend last week’s low near $0.72.",
+   "published": 1797965157,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "6349bc7e4fac66b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3664590c206d3c0c": {
+   "title": "Holiday Thin Trading Could Amplify Bitcoin Swings - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajNsZ0FxNHlsbUZUS240WHpkQ3V6T2IyeVNxa292UlRwdlA1d295dmZtOGhueDRkaHdsVnIwZnZrRU5YbEtXa3Vqc2xWa1BxbHFzWkZmYlhXYU1zbGR1Tkp2VmpLcFhQMGxEMmtMTG90cTNOZThkbnVQTGRwY1Z3UlluUzhtcU9fVGdoLWJYUDNDdw?oc=5",
+   "summary": "Holiday Thin Trading Could Amplify Bitcoin Swings Briefs Finance",
+   "published": 1797964620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "3664590c206d3c0c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "caa54532379a7174": {
+   "title": "Bitmine Forms Post-Quantum Institutional Alliance for Ethereum - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0dpSDVpcUhEdUVtcHl6M0lVbGZxSmE3TkVpY19PcDJRVVhtNFByTGdDY3lURjJ0TGRiZTVtNnVLekoxcjNrU2Q4NmxqY1hTMW9UaTI2VW5TamRuYnBnVjRVbW9fWDZydm1ndThjOUR6a1BjakQ5UHRNOGVsb1pIZ2Q0YnBVc0FVNmJRM3hJanZ6THJPZHJoZ1podnhCWDBseHRnNUZqbzdxci1HZUxFc3NoYjc3QQ?oc=5",
+   "summary": "Bitmine Forms Post-Quantum Institutional Alliance for Ethereum marketscreener.com",
+   "published": 1797964697,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "caa54532379a7174",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ea5496e6bccebe0": {
+   "title": "SOL Strategies shares drop 10% after $4M SOL token sale, equity program end - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1czTjJUZWg1eUR0cW9USDl4RV9QeXhvcDF0bE9VVVhMelRjOVZNcEhvc0JiOUsyYjFYbUVCbUZzTVNsemlielJTdVEtNExFUXhaZ254TDVjR0IxOGpiMi1Ja2xaS0RDT3ktdE1YemhRUFZYemRuWnhvQS1fZzhvcnhpT2lrOGJPaDc0MGZMQTRJZFlYOWpFV0FGU19vWWlmbGc?oc=5",
+   "summary": "SOL Strategies shares drop 10% after $4M SOL token sale, equity program end Crypto Briefing",
+   "published": 1797964997,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "2ea5496e6bccebe0",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f603af0e0d8596a8": {
+   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTmVFcjFCZ09ZNFhkWnllTFVBOWtKVEstOGxFZkZwOVBLOTA4SU9mc0RlSmRwcVVPR2oweHpBMVY3ejhDM2NHY0E2dl90al8zVXdWVVYtRi15enY4eUE0MTlYY2dfTXJtRkJFZUwtNGllR1V0bjJQZWstRFRma09qZ1hLR0tfYnd0bWcwVGlyQnQ2TlBJUWlyaVVxYTZSYTlsbjNrUWZhbHV1bFZBaS1oOVJNUWViV2hPNXJTRThmSWowTXAwWFVaUEtzOTd6UWxpdUFNNVNDSVFTRGdLRm50dmd5SVhIZ29xUEx2U3dR?oc=5",
+   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? The Globe and Mail",
+   "published": 1797964289,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "f603af0e0d8596a8",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3af7cf6de0ea068b": {
+   "title": "1 XRP to DANIEL - Ripple to Daniel Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5NnQ4Z1Y3RlVVdmxfRkZPUmNxNjNUY21lbkgwX1NFbDlmZ2g0UmZTVzhkSm55N1N3SVNNN3RZaU5jTUhUQ0U2X3FzSWJDNUZvNTFfNDZCeHdDNkpFXzhVejh6dXFmUTA?oc=5",
+   "summary": "1 XRP to DANIEL - Ripple to Daniel Live Exchange Rate Bleap",
+   "published": 1797956079,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "3af7cf6de0ea068b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "d65614f14d905d2f": {
+   "title": "1 ANIMA to XRP - ANIMA to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91THNJYzJONXhGb05TalZvUXBXcDN0NWF1RUpYNzhCajNGN2hWUm00aS0zOThreGxTMURHUS03OWpuLWU1UVJDSEZoTTlKNnJHdDZjQW1ZckxFaFNPOUF2bHc0ZEU?oc=5",
+   "summary": "1 ANIMA to XRP - ANIMA to Ripple Live Exchange Rate Bleap",
+   "published": 1797934197,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "d65614f14d905d2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a4e8c5b5eb83d0d5": {
+   "title": "ApeChain opens Chainlink CCIP migration as apeETH route pauses - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OS1RWOWd6T2Y2NGplTmZfWHYtWWpZRUg3bW5obXdiZ1p5bm9GZVZrWmtoMTRwY2d1M29VbUxldUlJOUZBc2xPSUl3ZEtVamFZMi1XeEhTWW9lajREMVBYempjM2tEM2xKUEE?oc=5",
+   "summary": "ApeChain opens Chainlink CCIP migration as apeETH route pauses Crypto News",
+   "published": 1797964439,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797965460,
+   "id": "a4e8c5b5eb83d0d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af9c62c1c674c190": {
+   "title": "Nvidia Stock Just Did Something It’s Done Only Twice Since April 2025. Here’s What History Says Is Coming Next. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTjFMNTQzbkxCRU44VWwtRDJ6bDd1LWJzbHpYTHY1SHhLekhVNjZna0xld2VabG1pRTFhNkVnZnBZNm1mNlJMeE9fSTdXbDlTTFFWTTdNSlZhVlh4dkxjTHI2czNDVi1UWmlzTF80YXNxc1QtOTlDV0o3UGVndC1BWG1YUzN4WlBub0k3T2JQRmNranU1cW8yOUtNRzFRTWQta3k4Sm5ONGJuUk5tVHdwX0J6cGptZFZnaWZudzFPcnhIZFJUUDNjUEJpUERHVGowZU1lYjQ1YTE4MVNpcVRCYlVRM2dHdlhtZmxQbWVCZWhvQ1hfNk16TEZaNGpWOWJ0X3h0YXJaVnZpbVhwWUM5QlI3X2pMSUg5LXAyeDFR?oc=5",
+   "summary": "Nvidia Stock Just Did Something It’s Done Only Twice Since April 2025. Here’s What History Says Is Coming Next. The Globe and Mail",
+   "published": 1797956252,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797965460,
+   "id": "af9c62c1c674c190",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c8b67335b67c4c27": {
+   "title": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
+   "summary": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower WSJ",
+   "published": 1797962820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797965460,
+   "id": "c8b67335b67c4c27",
+   "score": -0.221,
+   "words": [
+    "lower"
    ],
    "coins": [],
    "macro": false,
