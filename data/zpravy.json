@@ -1,22 +1,5 @@
 {
  "articles": {
-  "e23abbd9a4a41771": {
-   "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5",
-   "summary": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week The Times of India",
-   "published": 1797769380,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797770469,
-   "id": "e23abbd9a4a41771",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6ae1ad24384d56f6": {
    "title": "'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbes",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVG1MUzlIV0loYmtUbkZzcy05TFB6ckhTejhTQ29ZdzNUVjBjY2p1RGtXejBmTmhZMEFUTTY5REl5dHl3TGZaM0M0TVV6MXdxOER6T2RwVWVoUGtMTTZDWnJCR2x1Q1FVRE1oelVWWXNpUW1OSHl4Z19INXBFS19XOHp1TEJBaHlPWnBjQzRVcjF3NE1mc3RkU3lPRG5La1FXRW0tZVJlUWtlOU5Eb1BUenVOc2tQazJkVGNIcFRyOVR5b2JOeUVSbllZMW1MZWEtUXRFWUtuSQ?oc=5",
@@ -46106,7 +46089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0bfd7f2bbdb2d548": {
    "title": "A breach at a Dogecoin cross-chain bridge led t... - Pluang",
@@ -48653,7 +48636,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "806030ac468d9327": {
    "title": "Louisiana vs Jacksonville St.: 1st Quarter Winner - Coinbase",
@@ -51924,7 +51907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "58b269d55505633c": {
    "title": "1 BNB to DISNEY - Binance Coin to Disney Christmas 2026 Live Exchange Rate - Bleap",
@@ -52661,7 +52644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4d7f3ab241e4f27c": {
    "title": "1 DOOMSDAY to BNB - Avengers Doomsday to Binance Coin Live Exchange Rate - Bleap",
@@ -52830,7 +52813,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "32778b8f9e9756a1": {
    "title": "1 BRIT to BNB - Britcoin to Binance Coin Live Exchange Rate - Bleap",
@@ -54851,7 +54834,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "506edc5f76f1a78a": {
    "title": "Eclipse Mainnet Shutdown: What Users Must Do Before March 2027 - CoinGabbar",
@@ -58880,7 +58863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b7ed6e47a6646ef8": {
    "title": "Remittix Launch Status: Has RTX Reached Its Launch Stage? - CoinGabbar",
@@ -59238,7 +59221,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ab47ee20e0798644": {
    "title": "1 QBITCOIN to SOL - Quantum Proof BTC to Solana Live Exchange Rate - Bleap",
@@ -59635,7 +59618,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "78ff6e62833c6cac": {
    "title": "1 BEACH to CHF - Solana Beach to Swiss Franc Live Exchange Rate - Bleap",
@@ -59930,7 +59913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d7d87542c38857a3": {
    "title": "1 ETH to ARCUS - Ethereum to Arcus Coin Live Exchange Rate - Bleap",
@@ -60180,7 +60163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6865b9ba879dfb45": {
    "title": "1 LAMPORT to BNB - Lamport Robotics to Binance Coin Live Exchange Rate - Bleap",
@@ -61589,6 +61572,120 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "043a2bf5f6f78168": {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": 1797919200,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797942547,
+   "id": "043a2bf5f6f78168",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ba6eefe710def37": {
+   "title": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObU1HdFFEdGRWTVM0RzUtU3NvanI0V3BwekMwb0FpVko3RVljT2hqSzlNTkxXanc4NUtIVUxwMzRBdFJkODd1MjNkckh1a2FKRHBQcEhQTEdqZExBRDg1UDJteFFoUkE4Z0ozR0RzdW95eEtMUlhSNlliWV9kQTVJb01BUmlNRk5JVzhDNURXSzgxaWxDUmNDMWlBRzV5RFkyRElJdWlmbU9jbkV1bzBSMDhqZTNlLUZCeHRTaUp3c1RGN1NOWTh2MXFVbw?oc=5",
+   "summary": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? 24/7 Wall St.",
+   "published": 1797942180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797942547,
+   "id": "0ba6eefe710def37",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83d276ec409724c3": {
+   "title": "BIT Celebrates Bitcoin’s Enduring Legacy with Christmas Short Film “The Gift of Satoshi” - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZjdMOF9hZVE5M05rVllHYkNlY3poaEE3am9KOEh3cFVEWlM2VF9JdnFyUkhIYzRTaGlQZW9nd2FfTlhobGcyRl9PY1BjaWFSQ09IaE1xYV9fWWMxQmc5djZhLXJNMjQ1dV92ZnlERnRXakYtT1JibGtYTzZYT2JPUGdyUUxlSGM0RjhGWWxBYl96T2wwMERMWWRUSWhoYldPZU4tSVVaYXI2MFlXMnUySmFvSWxGdHduOHRCSXBJR0p3X01jMzV5REhhNlFvTnV3cEV0c2tJTmVHRjZDRE1DaFdwbjJzZE9GdElNelJUXzVTbEhaWGVBeTln?oc=5",
+   "summary": "BIT Celebrates Bitcoin’s Enduring Legacy with Christmas Short Film “The Gift of Satoshi” Business Insider",
+   "published": 1797918180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797942547,
+   "id": "83d276ec409724c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17e98d607ad1e268": {
+   "title": "VanEck, $244 billion asset manager, unveils tokenized money market fund on Ethereum - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnNNdk9DYk9UaDN2Y3RiNS1OdVhOTDM5Y1B1R3ZLVkpUV2lvdWVKenllalhQVGNGS25kZlhsdnhlVVJCN2ZCN2tDOHV2eFc5ZlN3QjNQWDRnak5hamVmSlg3N0hVWURWa3ZIMXFZUUZUZk1CUXAxTGtObGw4NFVVRVprZTNrTHYzZE9PdzB6VFFMRDVBQjlOTy04MXprTExaeGtaVjFhT0FVUHRtN0xrWWEwY3hSQW9GWjhXQjdsaW5ScDdV?oc=5",
+   "summary": "VanEck, $244 billion asset manager, unveils tokenized money market fund on Ethereum CoinDesk",
+   "published": 1797942201,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797942547,
+   "id": "17e98d607ad1e268",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "366f66069a163907": {
+   "title": "1 SOLLC to EUR - Solana Lean Classic to Euro Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrb0RzOXByaXRGM3hfeDdULW5MU080YURnQzlFNW1INkNGcWRtbUhtOGN0WUtXZFNXZlEwNFRrdU15Z3F1NVgwMHlJZE5LTzFYZ0ZiaEM4dFcyNGFvclE?oc=5",
+   "summary": "1 SOLLC to EUR - Solana Lean Classic to Euro Live Exchange Rate Bleap",
+   "published": 1797934977,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797942547,
+   "id": "366f66069a163907",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b501f750ad6be8ae": {
+   "title": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMHZiSm9iUXdtaTNzVXJkVUVfVVBEc294enVkNkhXLXJLMldFOFZlN0R5ZW55TnZKQm1kQTl3b1FIc2ZtRzdpLUxGZGtxWEZtMmlHc2lqNlhvSDVCc29FUm1nYWJzWUVsbVBkbERnTQ?oc=5",
+   "summary": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate Bleap",
+   "published": 1797918525,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1797942547,
+   "id": "b501f750ad6be8ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
