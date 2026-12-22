@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1559.31,
    "entry_ts": 1797928286,
-   "checked": 1797952272,
+   "checked": 1797952871,
    "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,600 $ pod 50h průměrem 7,685 $; RSI 14: 45",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": "334",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.06,
-   "last_price": 7.57,
+   "unrealized": 13.07,
+   "last_price": 7.531,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -60,65 +60,6 @@
    "reject_reason": "pásmo skóre 70–79 je ztrátové"
   },
   {
-   "id": 326,
-   "coin": "AVAX",
-   "direction": "short",
-   "entry": 5.7,
-   "sl": 5.7,
-   "sl_initial": 5.752128506222009,
-   "tp1": 5.621807240666987,
-   "tp2": 5.595742987555983,
-   "tp": 5.595742987555983,
-   "qty": 160.45806988998584,
-   "qty_open": 80.22903494499292,
-   "risk_usd": 9.65,
-   "notional": 914.61,
-   "entry_ts": 1797926492,
-   "checked": 1797952272,
-   "reason": "„Crypto Markets Slide Broadly on Monday Evening as Cardano and Avalanche Lead Losses - Busi“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,690 $ pod 50h průměrem 5,750 $; RSI 14: 46",
-   "quality": 66,
-   "trend_ok": true,
-   "suggestion_id": "333",
-   "tp1_hit": true,
-   "partial_pnl": 6.27,
-   "unrealized": 12.45,
-   "last_price": 5.611,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Crypto Markets Slide Broadly on Monday Evening as Cardano and Avalanche Lead Losses - Business Upturn",
-   "fees": 0.682821,
-   "slippage": 0.273128,
-   "funding": 0.0,
-   "funding_ts": 1797926492,
-   "trailing": false,
-   "atr": 0.03475233748133903,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -3.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
-   "tp1_ts": 1797947220
-  },
-  {
    "id": 328,
    "coin": "LINK",
    "direction": "short",
@@ -133,15 +74,15 @@
    "risk_usd": 9.65,
    "notional": 793.23,
    "entry_ts": 1797930676,
-   "checked": 1797952272,
+   "checked": 1797952871,
    "reason": "„Chainlink Slides 4.6% to $7.50 as $8 Resistance Rejects a Second Time - BigGo Finance“; sentiment LINK −0,35 (8 zpráv za 24 h); trend: cena 7,630 $ pod 50h průměrem 7,674 $; RSI 14: 51",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "336",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.68,
-   "last_price": 7.57,
+   "unrealized": 9.74,
+   "last_price": 7.531,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -20912,6 +20853,71 @@
    "gross_pnl": -8.6,
    "pnl": -9.65,
    "r": -1.0
+  },
+  {
+   "id": 326,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.7,
+   "sl": 5.7,
+   "sl_initial": 5.752128506222009,
+   "tp1": 5.621807240666987,
+   "tp2": 5.595742987555983,
+   "tp": 5.595742987555983,
+   "qty": 160.45806988998584,
+   "qty_open": 0.0,
+   "risk_usd": 9.65,
+   "notional": 914.61,
+   "entry_ts": 1797926492,
+   "checked": 1797952272,
+   "reason": "„Crypto Markets Slide Broadly on Monday Evening as Cardano and Avalanche Lead Losses - Busi“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,690 $ pod 50h průměrem 5,750 $; RSI 14: 46",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": "333",
+   "tp1_hit": true,
+   "partial_pnl": 6.27,
+   "unrealized": 0.0,
+   "last_price": 5.611,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Crypto Markets Slide Broadly on Monday Evening as Cardano and Avalanche Lead Losses - Business Upturn",
+   "fees": 0.907292,
+   "slippage": 0.362916,
+   "funding": 0.0,
+   "funding_ts": 1797926492,
+   "trailing": false,
+   "atr": 0.03475233748133903,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -3.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1797947220,
+   "exit": 5.595742987555983,
+   "exit_ts": 1797952740,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 14.63,
+   "pnl": 13.36,
+   "r": 1.38
   }
  ],
  "equity": [
@@ -22857,14 +22863,14 @@
   ],
   [
    1797951085,
-   701.07
+   714.05
   ]
  ],
  "next_id": 329,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797952272,
-  701.07
+  1797952871,
+  714.05
  ]
 }
