@@ -17,25 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "857b33045004a797": {
-   "title": "Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYOFVRUWpZM0N0X1JHTnVLM2VpTzNwSG9OMHYyOXVINU1neFl0OVZTWUFqdS1GbzNqbGlXZ3hxcGFEVHkweE8wM3BZSU5BdFdqSDdMZ3hVLUY4REdUcDY0UDBZYUtIblM1Mlk5X2xzaw?oc=5",
-   "summary": "Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor Crypto Briefing",
-   "published": 1797785142,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797786106,
-   "id": "857b33045004a797",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e3779fa020024742": {
    "title": "Could Cardano Reach $1 Again Before Dogecoin Reaches $1 for the First Time? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZlZQOGVpY0pKRTN2Z2V5dnhvbmtMMU0xeENZZWozN21UOFhlb1ZOM3pudXM4OFhicFltLTgxTU01RUZwbm8tWGF2RDF0SUhyY1Q3MGxSZmN0ekQ2ZzBiWWxRZWp6SE0wbWxMOTBnUEhmOGNpSktfcS10R2JlRVF6RWo2d2RmbWRxbHlCZEpXYkloem8wd2k2X3BkUjdZenZuUWg2b3l5T1ZIVUhoSDJwd0hOZnNtWGUwWjVNY05tSmxnMHhEYWFkU05lQQ?oc=5",
@@ -741,23 +722,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "37c3bdaa5e5b371c": {
-   "title": "Vanguard challenges Fed’s approach to fighting inflation - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUtrOXJlRzhTY1FHR3VBMVBkWFk1SmtiWjA3ZUhCZWdCRjlFU2NxQ3FfdDEwams4eFliTmdaUFJfckpGUXhiMkF4VGVUeFhFV2hBcTB2eENMQllBaEZLZW02Z0hFb01acFRDYg?oc=5",
-   "summary": "Vanguard challenges Fed’s approach to fighting inflation TheStreet",
-   "published": 1797785220,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797791478,
-   "id": "37c3bdaa5e5b371c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -43509,7 +43473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "65738604eb6413db": {
    "title": "Western Michigan vs Texas St.: 1st Half Spread - Coinbase",
@@ -43731,7 +43695,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "184b88044fbd0799": {
    "title": "Altcoins in 111-Asset Sample Show Deeper Losses Than Bitcoin - www.tokenpost.com",
@@ -43941,7 +43905,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "22f7c1919cde9923": {
    "title": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows - Nation Thailand",
@@ -44431,7 +44395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "50e958b148b2356a": {
    "title": "Cardano Foundation CEO Expects a Major Institution to Scale Back a Tokenization Project in 2027 - www.tokenpost.com",
@@ -45899,7 +45863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "cfbf817d75efaa93": {
    "title": "Cardano price Today at 11:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -45918,7 +45882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "164bfa36ae84f3ea": {
    "title": "Litecoin price Today at 11:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -45937,7 +45901,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "35923a6e5409da21": {
    "title": "OJK issues financial integrity rules for crypto industry - IDNFinancials",
@@ -46293,7 +46257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c44a2d1f867ae53a": {
    "title": "US Dollar Index holds above 106 as bulls eye PCE, Fed outlook - FXStreet",
@@ -51995,7 +51959,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0e2b24fd08ca39d8": {
    "title": "PrimeXBT Insights: Chainlink, Avalanche, NEAR and Hyperliquid – 4 Altcoins to Watch Heading Into 2027 - Cryptonews.net",
@@ -54233,7 +54197,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4134750ebeb299ee": {
    "title": "1 C2 to XRP - 赵新鹏 to Ripple Live Exchange Rate - Bleap",
@@ -55665,7 +55629,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "764d9ada49a9d58d": {
    "title": "Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet",
@@ -55705,7 +55669,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7fbd67f6966096c9": {
    "title": "1 USQR to XRP - USQR to Ripple Live Exchange Rate - Bleap",
@@ -56254,7 +56218,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d7aa5c21f523d087": {
    "title": "1 LCS to BNB - LocalCoinSwap to Binance Coin Live Exchange Rate - Bleap",
@@ -58085,7 +58049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "780a6c9183668cef": {
    "title": "Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed - Benzinga",
@@ -60156,7 +60120,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5eac4bb63f50f39b": {
    "title": "Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos - Cryptonews.net",
@@ -60709,7 +60673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4a45cee290284774": {
    "title": "Payward Names Virgo and Abra for First xPO Token Sales",
@@ -60765,7 +60729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8e58292bb6628215": {
    "title": "Are Bitcoin’s Biggest Gains Already Behind It? - Yahoo Finance",
@@ -62082,7 +62046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "788a318919178623": {
    "title": "Ripple holds 30.8 billion XRP in escrow, with 1... - Pluang",
@@ -62573,7 +62537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "28933ca0d125f730": {
    "title": "1 LIF3 to SOL - LIF3 to Solana Live Exchange Rate - Bleap",
@@ -62592,7 +62556,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "31cef4e274c93691": {
    "title": "Convert 10 KWD (Kuwaiti Dinar) to ADA (Cardano) - Bybit",
@@ -62931,7 +62895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7c7c999dc47bfd50": {
    "title": "1 SOLP to XRP - Solana Prime to Ripple Live Exchange Rate - Bleap",
@@ -62951,7 +62915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f98e8e71d383a6ba": {
    "title": "1 CHEESE to SOL - 치즈호랑이 to Solana Live Exchange Rate - Bleap",
@@ -62970,7 +62934,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fd48c10a9591f572": {
    "title": "1 XMASTREE to SOL - Christmas Tree to Solana Live Exchange Rate - Bleap",
@@ -63612,7 +63576,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0a73a66690459438": {
    "title": "DigiFT and Formation Plan fJX Trading and Collateral on Solana - Securities.io",
@@ -64310,7 +64274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4d816d5b718eb85d": {
    "title": "Swedish Prosecutors Open Rainbet Probe as Customer Deposits Top $3.5 Billion - bloomingbit",
@@ -64670,7 +64634,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "be34f9628f0d31d0": {
    "title": "1 KIN3TIQ to XRP - Kin3tiq to Ripple Live Exchange Rate - Bleap",
@@ -64743,6 +64707,401 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "06dd0745c65b0765": {
+   "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+   "summary": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
+   "published": 1797957600,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1797958280,
+   "id": "06dd0745c65b0765",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bdd9e61e7222410e": {
+   "title": "Bybit Pay Introduces Crypto Bill Payments in Selected LATAM Markets",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets-5100645",
+   "summary": "",
+   "published": 1797956913,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1797958280,
+   "id": "bdd9e61e7222410e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70107ad6471d0414": {
+   "title": "Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmkyTjJKLXE5LWZLTktwX3I2LVI3Ymc4SmJDU1EwNXhaS1ZETDh3NF9LVWZsQ3NfdGZnaFU1VkZTZTVBdU1yOUk0NDgyOUVsbEJ4bUc0YmZSSHlDVU5uNTZiWU1iZnRYaXNVX0daWDFOQlVRTjhGUUt2MXN2VGdHTFkwSU9qV3Ffdk9lajkyR1l5UkwwM0NNXzdB?oc=5",
+   "summary": "Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein Yahoo Finance",
+   "published": 1797953463,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "70107ad6471d0414",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6c70d7214f6995f": {
+   "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pSnNEd21mU1NFc0MtZGhYYktqN1dvWjNVTzhOYzZJSXNFQkJMZ0QyMmJaT1p1X2ljQlQ1Q3pBdjA0Q2tHcnRKdW9zNHdLYkMtNXA1LW1HQm9jVVFwY0dqUFZzOE53UWNSbnBIUk4zamVUMTFDSGV1a3BrTzFpdkk?oc=5",
+   "summary": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 CryptoRank",
+   "published": 1797953783,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "c6c70d7214f6995f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f59ca18d177c2d26": {
+   "title": "Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1FdDYzQnFGeUlFRlBYSG9TY3k5aGljQVRyUjZtNXNpV0NrVGxoZk0yeWNpRi1tNDBTMGtZczBqWENTeDJDQUx3NHpRMmljOVBlUk82VE1HRFplR3A5SWI3RFJJMExsMWVJV0NkbHlIVWY2VDY4dUFQVFNRRXB2T1M4WDJlTHdSSS1ub01QaVE?oc=5",
+   "summary": "Lark Davis sees $100K Bitcoin as CoinShares blames liquidity for slump CryptoRank",
+   "published": 1797953784,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "f59ca18d177c2d26",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9af924cef4c95616": {
+   "title": "Canton (CC) Skyrockets by Double Digits, Bitcoin (BTC) Defends $45K: Market Watch - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQm5uV19DT2tCUmtkOUVyVmFLbGRxZ0VnNERocmFIMVRJNkg4QVpzckE0azRaRUkxc0FWYUhmX3BBLU5kUFV3ZzFlOGx0VTI2c21UbXJsTDhNY241SUJjaUJITUMzM2Q1RWo2cnJqOEFGZnJibDRnS2tEX3ZLWlpVeUVqOUI5RVlYby1iYmUzXzFBbDItUk9oTmV6OVg5UjZTQTUtd3FhQi01ZHVLeDFPalZR?oc=5",
+   "summary": "Canton (CC) Skyrockets by Double Digits, Bitcoin (BTC) Defends $45K: Market Watch CryptoRank",
+   "published": 1797953783,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "9af924cef4c95616",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e971164499f0586f": {
+   "title": "Craig Wright will teach you business, Bitcoin courses for $27K - Protos | Informed crypto news",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcERwM0RmWXB6R2JUZ2kzdUNmVzVySEt6T3p1T3RSTzlfemZmVFhxVkZrSVVOaUtSS1FVUFE2WUN6RXhEVmljd3hVbmFnbWJPaGhESVB1VnExb1htYlp2ejZZN09jQ3R1TkpBMnhyX3c5NmdKbDNRNmRZaHZpQV8xSFE0X2hRMTA?oc=5",
+   "summary": "Craig Wright will teach you business, Bitcoin courses for $27K Protos | Informed crypto news",
+   "published": 1797954839,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "e971164499f0586f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "553247f0abc42967": {
+   "title": "The Right Time to Retire Your Ethereum Key? - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlJkQ2hvT3o3QnNERXNlV3RPUkZ4T3h2cW9XcUw4dDFPdERTWnlNbnZTZFFzd1J1VnpHeVplTmRXMG5NTGNHRnFBTWpvUmMwS3BVODFjUzVCUDY3Nk5nU0ZEb2ViZi1WN1libHV5S2RFVC1OS2k5d2RDTzJPOWFZa2dxdXJOSjhXc3EzcG93?oc=5",
+   "summary": "The Right Time to Retire Your Ethereum Key? Yahoo Tech",
+   "published": 1797957052,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "553247f0abc42967",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba6f28d6b3d7e442": {
+   "title": "Bitmine Launches 'Quantum-Resistant Ethereum' Alliance With Coinbase, BNY, Kraken - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpY0tLUk5QWjRmSFhaWWxOdW9kZlRVY0FVamNqYnFDMDlaU01ZSHFKSGh0SVl4clJZQk9vQVY5X3c3YXNfOTdQamNTV21MVjZFcGlpcFZnVnp0d29xNGVGYnJCdTJQbXpMY25pVzZvRzFubTNrSEE?oc=5",
+   "summary": "Bitmine Launches 'Quantum-Resistant Ethereum' Alliance With Coinbase, BNY, Kraken BigGo Finance",
+   "published": 1797949500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "ba6f28d6b3d7e442",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "692ec7fec42041a5": {
+   "title": "Vitalik Buterin proposes Ethereum design for quantum-safe wallets that stay unlinked - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNG92ZEQ1b1JUamFrRmlUeWI4VWEyWFp6YnFhalNxSFZ1emx1NmR0NDBiWThDdi12VTZHWjNESTNEUThJREFTb3lzMFhfTkluTnZJRC1BZk9wdw?oc=5",
+   "summary": "Vitalik Buterin proposes Ethereum design for quantum-safe wallets that stay unlinked Cryptonews.net",
+   "published": 1797949980,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "692ec7fec42041a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ed721b1a670c1d9": {
+   "title": "Bitmine forms post-quantum Ethereum alliance with major firms By Investing.com - Investing.com Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYnF3MDExRTRyR3lXY25ndnBPOXZLY01pRVZUZGZnZFRZeWg2M0pjR1JKbzZ5MmsybUxQcWhzY3lFSVZIR3BiRlpkTnF6d0U4dENhZ3NSZEdwZFhYaHVhYldCRFpPMVIyOFZUUEFiSk1QZ19oZkhRM1pNU2RsR3REay00eWc2Uk5rSUhNampTQXJzaVpRcE9wd0IzV2FPWlRfb0MyVDU0TV93dThTVkVJVU9sX3V6TDNkdVQ2RHZn?oc=5",
+   "summary": "Bitmine forms post-quantum Ethereum alliance with major firms By Investing.com Investing.com Nigeria",
+   "published": 1797948708,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "1ed721b1a670c1d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fb0beec4b969f0f1": {
+   "title": "Solana to Bring Blockchain Services to Mobile Plans in South Korea - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1V4ak15b3d5MFdzRDhmdHJ5MXpOM0xBUEVqa1Z1NGY4Z21NclV0VENEMWp3bGhocHp6UFBidGtEN2tXR0w5NEtjXzhMRHZMMmNJZEQ3cXVzUWV6YXFKWVBidFpfalMzajBZdGV2UkxQdmsyTDFUUHZYM0djRlJ5cWdCaFNuQ1djTUsxM0JyRjFoRE9rX2pOcHd6SjhrM2owaGxRdzVNNnAwbkhyaHNTU0RSUTlwVXREVmxVMHNKblMwZw?oc=5",
+   "summary": "Solana to Bring Blockchain Services to Mobile Plans in South Korea TradingView",
+   "published": 1797952994,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "fb0beec4b969f0f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e0d21aab32f58a9": {
+   "title": "1 PILLY to SOL - Pilly to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiRV9Yal9SZEpHWE1YZ2JWQm9oMUVveDdOQjE2akFQellkTVY5eWZaRVY4dTYtSnB0UVBsQnl0OFNvcEg4aklWQ0RLb1dOWGZ4dXRxakhGbVp6SkI1U040amxuZG92RFh6VG12c190QQ?oc=5",
+   "summary": "1 PILLY to SOL - Pilly to Solana Live Exchange Rate Bleap",
+   "published": 1797950417,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "7e0d21aab32f58a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "19b78e1cb5bbad20": {
+   "title": "1 PATIENCE to XRP - Patience Pays to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xRUdNTUt2VjBOTDNmYnBuaHM0cDZUdTVaVzc4bnR1bk9hT3YtYXozM1c5Q0J4aXJQOFpud25OQU9SQlIxejUwMUNrTjEtallCM3JjRUdoaGRSU0VRRjEwYjRTSDlXLWc?oc=5",
+   "summary": "1 PATIENCE to XRP - Patience Pays to Ripple Live Exchange Rate Bleap",
+   "published": 1797934196,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "19b78e1cb5bbad20",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ce9b12a1df84e457": {
+   "title": "Could Pepe Become as Valuable as Dogecoin? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmRrVGpLa3Q1cTg0LUpxaVhITUM2MkxlUUhxVnA1V3dJejBIaDFnYnBBLUdvQ041R284WWVjZzZ2a2tvc0VGcjZKUzJ2cGM0SlNvSHpqamZ0UE94ZU43cFlvMzhYTTVxbzJSdkJxVHF6OVRVTFNMZXg2elJjTHhPSF9WXzBUcE11YkZxWWhFODFhd25TRXpPYVVZVE1GQmYySUE?oc=5",
+   "summary": "Could Pepe Become as Valuable as Dogecoin? 24/7 Wall St.",
+   "published": 1797957540,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "ce9b12a1df84e457",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0212d1fb7a26fd33": {
+   "title": "Litecoin price on 22 Dec at 8:30 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42cWNlWjJnZ2Jnd1ozSnFSMDRKMnNHNDRKbG1Vc0d0WGZYY3Q0TTR0YU5oNDFUUDhncW5wSDlSUlVJLW1nWEJtcHZlcVVYeXRwSkttbklMYm1Pcm5DUDZDSnpWczJHOXhCdmpVQk1MSnVUTkpoaEE?oc=5",
+   "summary": "Litecoin price on 22 Dec at 8:30 am ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1797946200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797958280,
+   "id": "0212d1fb7a26fd33",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "296af71ed266f3bc": {
+   "title": "White House AI task force opposes tight rules, cites 12 existing measures - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFJudHRoOG9nVE8ybTFDcjFQZGRPOElPV2t0X1pGSmljZGFsc2psbEVJUjIzdXJsWnVJMGVFSEpRSXkwaFNpcnphX1FMcFU3UWxTaHpPMlVfczhPamc5M3hKd25sZmhBV3hFV29BZU16QUQyWFBtYlBsMDdFdlVYaw?oc=5",
+   "summary": "White House AI task force opposes tight rules, cites 12 existing measures Cryptopolitan",
+   "published": 1797955854,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797958280,
+   "id": "296af71ed266f3bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd34ba58c8e1e4f9": {
+   "title": "WhatsApp faces India antitrust scrutiny over AI agent ban days after UK order - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55bTVEbS1TbjQzRWNZT3FHeFl0Ni15TTIwUXBNaGFxcXNLUTR4X0RqS1NNanRyQzRmeXN4V1ppNWRzV3ByVVZqY0J0MWd0NUMxZkYyaDBuTlAwZXdrc0w2SmNXbVpkbnJsWEdTd0pTcUNUcENjRTZUXzBQaFVlZw?oc=5",
+   "summary": "WhatsApp faces India antitrust scrutiny over AI agent ban days after UK order Cryptopolitan",
+   "published": 1797943400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797958280,
+   "id": "bd34ba58c8e1e4f9",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3cee856f4ca0e02c": {
+   "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODh1RFFyamlFbWxYOG5BcmJRa04ySjhQRDJjQVc1dXBtLVNkUkZ2QUlNSnZITlAyajc2bUhTT2ZmUUxWMXRldUk4R0ZhVDZhcURvOXpXdEZlbVpKX2l6M0k3RkhZb09qalZwLUJnMFl2UHdzbGI2cFpEbmJaMlUyblJQemYtUDhFVHR6VlBaT3BlanVZb25tbDdxTFdoVmcxcFNZaUJNd284QjItck5fNFF1eFFGcm5xVE5qYl9TcjJiOGdIMXB4RVpQVXBBOWRZOFVVc2ZDeTg?oc=5",
+   "summary": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? The Motley Fool",
+   "published": 1797957695,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797958280,
+   "id": "3cee856f4ca0e02c",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16463ec6883e8111": {
+   "title": "Gold extends losses as dollar firms ahead of U.S. inflation data - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzhsVDlzZzIza2pta21GR0xUNnVVSktaX2g1YVBRbFZCM1Y2N0N1YXU3cDFwYWFhWGNCVWROa2RPbjJiR0wxMHVLRXR3ampWYWFhNVlVbXBTUkRGb1RUNWw2bDRvYmNGV2V4ZWIzSDJKTVZwU3lwUTZPZFJQZ0JZbDR30gGHAUFVX3lxTE5FTlV6cVNDWm95MkFPSld0ZXZiMHpILXlqX09waEdtZVgxa1A4S3VuUk5hNmduaWlHVS15M1lmalptNUFlM2g1WTJnRldMaVAyTXdpU18yY2s3MlFmN2ZYZWRLZkZnYXo3d2FqOG9LLWk2Wjd0LUtETGVEcjNtY19SSWdRdm5sQQ?oc=5",
+   "summary": "Gold extends losses as dollar firms ahead of U.S. inflation data CNBC",
+   "published": 1797907440,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797958280,
+   "id": "16463ec6883e8111",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc57e0e35133fd69": {
+   "title": "Interest Rate Forecast 2027: 22 of 32 Central Banks Raised Rates - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWg0V1d5SkJHRGx4M2hmTDVkbVNZT2JCSlRWNXFJNlRxSHRLUmN6bEFoZWE0NnQtS0lGVWllQ1NrVjFYQkRSd1ZkMkcyRlRJaXI4WWtaSjdrMXp4LUFwVzYwaDR2aHpUUXl2cDNTSkZNdDFVVlA1MmNzQUJZZk5oYWdtd1o3ZWdiU2JtdDJJRTBQNng1Tmc?oc=5",
+   "summary": "Interest Rate Forecast 2027: 22 of 32 Central Banks Raised Rates Coinpaper",
+   "published": 1797956444,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797958280,
+   "id": "dc57e0e35133fd69",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
