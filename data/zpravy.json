@@ -1,63 +1,5 @@
 {
  "articles": {
-  "97222b51d81d80e1": {
-   "title": "Bitcoin Quantum Upgrade: Deaton Warns of Developer Rift - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFh2amJUVkNDZUJVUzJkWUh4QTRsVFlZb0R0bmw3WlR5UktpVHlEUUd3U3RjelY0M1hQZkgtbHZRUnM3LVVwdlBLMlFjeHJCNTYzTVN2eWs5SE9XeDRaS1lOWHNyd1otaVlHTWxZSzJZM1dSX1ZTdEFLYW4yUXBQdTNfTlliS0lSRGh3SFluRWhQa2hzN01fSGNVNWJTVzY3Z3JXVzQ5bzdrNEFJWTJUTm1hRQ?oc=5",
-   "summary": "Bitcoin Quantum Upgrade: Deaton Warns of Developer Rift Bitcoin Foundation",
-   "published": 1797774415,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797774666,
-   "id": "97222b51d81d80e1",
-   "score": 0.075,
-   "words": [
-    "upgrade",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03f9598b7142d203": {
-   "title": "XRP Ledger vs. Nasdaq: Who Will Power the Future of Tokenized Stocks? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUEtUQmV6Nmw4aUJUMnlHa1JGUGJlTWtjTmVhbjJpSGFHQ0U0ZXRFcmNmal9CbTJyY0dRekkzV2duZko5YWxyY3BjTng4dGtYaXFSS285Uzk3a2trTHM5VEg2S0xQeTRYWVNJLVpVRFhnVVpyMi1OTU9iTDgwdHQ1aVd0NzZKclR4ODhqbU4zLU9fSWFvOGJwNlhR?oc=5",
-   "summary": "XRP Ledger vs. Nasdaq: Who Will Power the Future of Tokenized Stocks? Coinpaper",
-   "published": 1797774418,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797774666,
-   "id": "03f9598b7142d203",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb2f04665c9b7d49": {
-   "title": "Nvidia Wiped Out $2.8 Trillion in Value. Here Are the 3 Things That Must Happen for the Stock to Bounce Back. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNlN5VV8zMVRETTBIbF95NTBHYWR5aDlSSUQxQjhqTjhfX1Jta2NUR1dXU1U2Z0RPb0haTnBNRlhmd3J6c1FWLVlpOUp0bnNzaUpMU0dDLTF2QTVlRS1kcG1hLU91OS1UanRpNGlRT0VVUExMMzBER0V1d1dLTFh6c3I1QWtTTzNCRnExNnMweFRhVzBJSzlNb1BKTHRnQlNOejYzdnljeXdVR3ZhNkVJMXBfeUlqY0RMNHB5THBvNlZISl9QRm1wVFgwS1V0aTJ6aUZPdXRkX0taVExpWnRfSkxmMA?oc=5",
-   "summary": "Nvidia Wiped Out $2.8 Trillion in Value. Here Are the 3 Things That Must Happen for the Stock to Bounce Back. The Motley Fool",
-   "published": 1797774301,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797774666,
-   "id": "eb2f04665c9b7d49",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "1fcec399f2bfcd2d": {
    "title": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
    "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
@@ -92,29 +34,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "f9ed55364f922294": {
-   "title": "Bitcoin Lost 31% in 3 Days. Then Came the Bank Collapse Warning",
-   "link": "https://bitcoinist.com/bitcoin-bank-collapse-warning/",
-   "summary": "Bitcoin had already hit $40,788 when Geoffrey Hinton warned that AI could bring down banks. A $5,000 theft shows where a US bank account still has an edge.",
-   "published": 1797774350,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797775862,
-   "id": "f9ed55364f922294",
-   "score": -0.901,
-   "words": [
-    "collapse",
-    "down",
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "34200a5f8a25c4e8": {
@@ -732,44 +651,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4a9b882f981f1ad0": {
-   "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUkNqeEtUN3hVbXJhZDRFMXVqRVpQSk94TWotNk9WcnNVUmJmWndPX3lNS0ZEUEw0ZVRFVHkzS3pNZkFWWXIwYV9ieEdKQWhING01Szg5el8tUk9OVC1SZktUX2JCcHA1MDNUV1RDbWhxczI4R05TNFhzUWFsek1KU0xEU2M3el9JanVwR2lZdThBSm1EREhlelZZUTFfeUZrdFhtVTQ5X0VsQURmSWkzZTJrY1BQS1ljUlVCNVA3OA?oc=5",
-   "summary": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch CryptoRank",
-   "published": 1797774145,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797779371,
-   "id": "4a9b882f981f1ad0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "384bce283a03de2e": {
-   "title": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORjdJanhsYzA3Q2s3RHJUeHRfVGs2TTg4eXhRYnAyU2NfT0kxX3BNYmFnWmRrcmJsRmxSWDBKWmhTV3hoVHhocldKMDdvR0RiMVZmU3pGaVdoZnlWNG1CTENrMzRKRkpqc3dHeXdaTlhRdjg3Z1J0dTdvR1pBVXB0RXlsNzRyc0hCc285OE1sbkVsbUpEN2tTVHJ0LXFndE1uN3hnR2s1Z2FhNUs5TFMzR25YMTRHWkJ6TzJXQWxPQ2ZBb25rcjZlSDhXa0ZMWHNoVGV3OA?oc=5",
-   "summary": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs TradingView",
-   "published": 1797774615,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797779371,
-   "id": "384bce283a03de2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3518604217dece3d": {
    "title": "XRP price at Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHNveWNtM3hDcEQ3RWJqTzRzRUx3N0dQT2IxRnZtdjlzQ2Vpa01Pb3BtYThUdHlwMjhwUFRHbXU2Mkg1aDVfd2pCZ255aTRMdjVhRThZNld1NzNDOElGMndQa3hDOUVlUHl1SWNlN05WSWxVckF6SDJRcEgzVUlxd3FIMk5vRDhGWjVDMkk4aTdoWlRubEZDRG85RExDSFkxMmJvWEc1X2I4WXdzci1B?oc=5",
@@ -1248,25 +1129,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4a4f889680c6e801": {
-   "title": "Convert 100 BLEND to ETH — Blend to Ethereum Converter - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OZXlMSTdpYzBtMnlrdUVZZDZoM2REYmhVbERqbGp6d00zZDMzT1B1M20tZktkaUQzTFNFTTJvMm50Z01qWVpPOXZLdkVYNnFjanZ3aFR2SHFfZlR3cFNHN2VDNXJEem11Y0E?oc=5",
-   "summary": "Convert 100 BLEND to ETH — Blend to Ethereum Converter CoinCodex",
-   "published": 1797774555,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797782484,
-   "id": "4a4f889680c6e801",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "1a97f3ae6b885824": {
    "title": "Warning for Nvidia: “40 Out of 41 Data Center Projects Got Canceled,” Says Trump’s Former AI Czar David Sacks - TIKR.com",
@@ -3338,25 +3200,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6be0e3ab045722ce": {
-   "title": "Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says. - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOelJDQkQ1ZmpiQkxkcjIzS21sR3FHOFhoMTVRV19JU1poNnhneFBDT3V4ajJNcF9yRGN1NmlYUTRjRVk0Y2llUUtBS2V6OGhpNnQ2NGJBSko3QVJXd1ZxTWpsTVU5YXB5ZGpZdEdVWmE0UzB5RjFkWVR3aXRFbFpQSzV5ajk?oc=5",
-   "summary": "Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says. AOL.com",
-   "published": 1797774541,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797793678,
-   "id": "6be0e3ab045722ce",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "35880644404a2125": {
    "title": "OpenAI researchers scored 51% on the Codex decisions they rated most important",
@@ -5467,25 +5310,6 @@
     "ETH",
     "SOL",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b30cb7afcfa14f8": {
-   "title": "Green Bitcoin USD (GBTC30500-USD) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03RklrbjhlYUY3Rk9SUy1COWFxV2NsNGtpd0w0ZTk1MXZpRi1zMElUNlk3YzEtWnZ4aFQwWjFmLVV1d3B1a0JMMF9JQWV5bUJUS1Faekd1LUVrNDhmZzJ5Wk40eThzX2doZHpmbXdn?oc=5",
-   "summary": "Green Bitcoin USD (GBTC30500-USD) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1797774228,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797804659,
-   "id": "9b30cb7afcfa14f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -9624,23 +9448,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "d8d2c644bde1b49a": {
-   "title": "Jim Cramer Says Nvidia And Micron Are ‘Bears Disguised As Bulls’ — But Sees Elon Musk’s SpaceX As A 10-Year Bet - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZkNha1VQNzBxbzZTZmRPUGd6c2N5MVU1cXMtc09abUVCYXBEclRlTXRtbmZfenlpRXNjS3RVWlQ2UUlCdVJadnBia1h3c0M5WnZzSm14QzhSVmt3M2hFLS1CZFI2M1lrTC1MSDVwcXFNbjBOSVI4N2ZDRjZvUkp6OEl1dFlrYTJwZUk5SXk1RE1MQ25tSWFWRU9vLVN2c0Itd29Ec0p1WDRsUDBPNm9wY2szeEgxek5oM1lwM3N5bnVHSUNMOHRxNjl4LWR5eENfeVdn?oc=5",
-   "summary": "Jim Cramer Says Nvidia And Micron Are ‘Bears Disguised As Bulls’ — But Sees Elon Musk’s SpaceX As A 10-Year Bet Stocktwits",
-   "published": 1797774541,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797817862,
-   "id": "d8d2c644bde1b49a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "894cdb29eb1ac437": {
@@ -14105,25 +13912,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0217a78425bbe2a9": {
-   "title": "Dogecoin price on 20 Dec at 8:45 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jdUQ2OUxqMDVGdC12S01CaEtGbXlUamNxd1J0RGI1RzUwUlhlMHFONTVKTVdHeTR1NlpmY0NpX3h1V2tRWk4zd2lSdzRhb3E2YUgwYkRRbXJZR2d5R3gzZmhyLVVVT0F5U2hxYi1Bb2V4Y2prV2c?oc=5",
-   "summary": "Dogecoin price on 20 Dec at 8:45 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1797774300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797830473,
-   "id": "0217a78425bbe2a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "2178d496473734f7": {
    "title": "Injective Submits Policy Letter to SEC, Urges Broader Exemptions for Tokenized Stocks - bloomingbit",
@@ -52975,7 +52763,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b5a8b6c5d41b756b": {
    "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them? - Yahoo Finance",
@@ -53663,7 +53451,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c17f09807d09a5f9": {
    "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take. - Yahoo Finance",
@@ -54554,7 +54342,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "78fdb2becef23e9b": {
    "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer - Yahoo Finance",
@@ -61672,7 +61460,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b0ac21845bfc3b18": {
    "title": "Best Crypto Casinos 2027 – Top Bitcoin Casinos for Fast Payouts & Exclusive Bonuses - The Hype Magazine",
@@ -62247,7 +62035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4330a3719955812b": {
    "title": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? - The Globe and Mail",
@@ -62900,6 +62688,307 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "0f03998583b30fd3": {
+   "title": "Malicious AI Skills Topped the skills.sh Leaderboards",
+   "link": "https://thedefiant.io/frontier/ai/malicious-ai-skills-topped-the-skills-sh-leaderboards",
+   "summary": "JFrog linked about 10,000 skills to a campaign targeting browser passwords, session cookies and crypto wallet data on Windows. Vercel has removed one group of listings.",
+   "published": 1797947363,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "0f03998583b30fd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ef8a2366a6a1480": {
+   "title": "Bitmine Unveils Post-Quantum Alliance for Ethereum",
+   "link": "https://thedefiant.io/news/infrastructure/bitmine-unveils-post-quantum-alliance-for-ethereum",
+   "summary": "The group aims to help custodians prepare for quantum-resistant validator keys, but Bitmine gave no migration deadline or funding figure.",
+   "published": 1797947282,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "8ef8a2366a6a1480",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e744fc4b6a7d8057": {
+   "title": "GPT-Powered Bitrue AI Bot Celebrates GPT-Ada Launch with Special Rewards for Crypto Traders",
+   "link": "https://www.investing.com/news/cryptocurrency-news/gptpowered-bitrue-ai-bot-celebrates-gptada-launch-with-special-rewards-for-crypto-traders-5100254",
+   "summary": "",
+   "published": 1797945973,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1797947472,
+   "id": "e744fc4b6a7d8057",
+   "score": 0.245,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f1742eb27b022dd": {
+   "title": "\"The Economist\" Just Proclaimed the Death of Bitcoin. Once Again, Reports of Bitcoin's Death Have Been Greatly Exaggerated. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1oyUXJmeWJRcEJtZUhWQjdQcnVqY1JMTlhPRGdlcjhSUURWQzU2N1V5NEYzWU5yc3Z5amdTalprSnZQWDBGeW5XcldwZTNObDBSX0EweEpCMXpnc1ZrYUJXX2Q5N3RJZUw4cUhlOGtrOWtiTnNXX2dHeHZDekxyVFJyejYzYVZjbExZNkZZazk5OFlJN2JwMGYxeVBuVmQ0OTJ5Vmxybw?oc=5",
+   "summary": "\"The Economist\" Just Proclaimed the Death of Bitcoin. Once Again, Reports of Bitcoin's Death Have Been Greatly Exaggerated. Yahoo Finance",
+   "published": 1797945602,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "7f1742eb27b022dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6f8beecd3e052292": {
+   "title": "Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZIX2lhV2NNa1FGQWtvazhLOW5BRGp4bmRuSHVhQnRGSUd1SEF4b2FtTXc4azVjcFhXZWJMRHU1TUk1X1lHRC1iMko2SUk4MWRRXzhWc1BPTDFPMWJJQTBGU1c3NV80MEZ3M3ZGeDVBNzBIVVFrQ1QySGszU2tKMmhrX2t2dXZJY3k4azBKeExueV9oVS1kWmIxUU0yT3dmTHc?oc=5",
+   "summary": "Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views Yahoo Finance",
+   "published": 1797946803,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "6f8beecd3e052292",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b6b48f6bdc2172d2": {
+   "title": "Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XeU5oQ2k1M3FpZDVXSjJTcnRVZFFxbmFNTlRzVEp2akk3ckJ5NVhiTXJtOHhsbm1vZjVnbk5mbWdTTHNMSERoc3JaRGRhcERqRVpYRFhvcUowWXpFRmtjNVcxaE5FTGVhaUlmeUFZVl9CWVU?oc=5",
+   "summary": "Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views BeInCrypto",
+   "published": 1797940986,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "b6b48f6bdc2172d2",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "06b58ffde8d11527": {
+   "title": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027 - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGQxQWxNdnZxOVlSck1MZmZKUGdTZ3RKWUtBRjc0RGUwd19fZS12WGVvemJQLThtN05UOVN5VkdXSDlsS1Uxc0dHWmZGU3otM3VkOXNzamptZTI1TmlQcTNGejlUd3dXUGlFSmFSSFJLdEpuVFRFS0tkVDl6OWR4MTc5LTQtUC11a296OVRyZVdXazFGb1BlaXNBSHpGdTBZcFYyeDZ0SWNuS3c?oc=5",
+   "summary": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027 Bitcoin News",
+   "published": 1797947260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "06b58ffde8d11527",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b38e283404ecb512": {
+   "title": "Bitmine Unveils Post-Quantum Alliance for Ethereum - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTC13TUd0alFDalZQQk8xclFSYmxoM0I2UlZUSl9ZQ29qdV92SWNKdWlCZWhkdnNzNmZxVzlpd3hLMUVXYmpjbVlXdVF4bGh6OWFWR1EySExyUzFyRkR6cmp6Njk0WlZlZnh3Y2ZPc0xhV1hXR1BSdm82ZU5ObVQ0VlR6YjQ5SDkyTXVoc0UxZVRuSjVRS0dF?oc=5",
+   "summary": "Bitmine Unveils Post-Quantum Alliance for Ethereum The Defiant",
+   "published": 1797947422,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "b38e283404ecb512",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "47ac482822487068": {
+   "title": "Bitmine Immersion Technologies (BMNR) Forms Alliance for Ethereum’s Post-Quantum Upgrade - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMkp6dUxVNUtMTVZ4V2tkU3V3U2JyNHNSRkRocHRwZkFVck5ndURNZDY5N0M1RlF6a1BhWjNHZU9NZXJ4dTlJWUVuNnhvNlI5T195MFZ5WVFBcmNZZlE3WEtQOUdlb3BUdzBUUVVzOEo4ekFYYk1YaEstcHMwT2w4ZEVRVnRWX3dOVWZNTTJWTzBFMHFsSl8xbEZPVmUzOVcyQ2tYbFg3RklQT0JPSUthd3hRSG03dmtia1hpWnVxSG9FS1IyME5KR05aeFZmbDllVmJSWlNTN1NEUEZaRnlOal93?oc=5",
+   "summary": "Bitmine Immersion Technologies (BMNR) Forms Alliance for Ethereum’s Post-Quantum Upgrade TradingView",
+   "published": 1797946200,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797947472,
+   "id": "47ac482822487068",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba65fec7f65aebe6": {
+   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX0FaRThadlVTMGh5b2R4SkNnNHFsNmoweVRLX09OU1VvbDFVQ2RpTl9kTE1nMHBsUzJOcEgyME5tYnpJSF9BX0tkZ0VyUVE5VmlWbG5CcW5ERkhTUGE2Z2pyeUluUUNrT05XVVFOQXdXS3BuREJHemgtZHkxLVhjT2hDQ19ONHFTM2FFNVNfQ0pJcloteGw2Qw?oc=5",
+   "summary": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? Yahoo Finance",
+   "published": 1797925680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797947472,
+   "id": "ba65fec7f65aebe6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "cefaf562c2e9b10e": {
+   "title": "Billionaire David Tepper Is Invoking 1929 to Warn About AI Spending. Should You Sell Nvidia and Micron Stock? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeHQxc2puYkFzYUtzWmRfQkxLZnJ4ZTlzWjVhYnBhNHlfQ18yeVQ4WUV0ejBlT1ljdG11WWZaNzlIeGxsd0dEcUpOOXZidmdzOVM1NUo3c2RvQXR5azVvSVlLLXRmRzU5OGRVU0NTdXF6czRZYVJ2cS1jd3k3NWJGbXlkV1ZfbWNIdko3RWE4UDJwV0gyRDZWVUQxR05DdDFoTHl3emZ5bU5sTG9TQkl5TWtZcDRzNlFJU0RpOUNxRHBieDZXMWNyc0NSX0dLZERXT0dSWUZQM2VzX01heXcyV1ozR20?oc=5",
+   "summary": "Billionaire David Tepper Is Invoking 1929 to Warn About AI Spending. Should You Sell Nvidia and Micron Stock? The Motley Fool",
+   "published": 1797946777,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797947472,
+   "id": "cefaf562c2e9b10e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03935a0bde5221dc": {
+   "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcC14OURTQlM1c1A2THB0djFJdC13X2ZfSUE2cVlkSGNibUQ1Uk40TXJ5SElnWlY0cHZmZGNxWnBoNVZuUUM2RFkwTmhIRzZYdi1Obk9RaTdILXZyUC1iN3g4eW1hdjZITTkzSnBQUWZHZWxybkc5TXMtM2diMEY5MWF6cVJoTFlScHBENEdEd0ZhQ0w3OTR1RXFIWDhOY2l5dENGOC1peGNoMU1xUUpjaXVPRGdZVlduNW9MN0pYUks0clg5N284LTVCUTBVTWlmdVRmZ1VoRnE0UjFzaXJB?oc=5",
+   "summary": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day Yahoo Finance",
+   "published": 1797946869,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797947472,
+   "id": "03935a0bde5221dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8f5280b4977adcc": {
+   "title": "Nvidia, ASML ADRs drop premarket; Gilead Sciences jumps - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVc1S3I2U04wZjVCY3FLNzlJVi1nWE5TMnBOM1NxOXM4Y0Rfb01rSDFEeThlZEtlZkVqenJuLVBWTzVFUXdWcVdYZGZBZFdHdTNfcjdSaUdSWGRDS2w4dktEejRaZDlnaXN0T2hZNjdTb3Q1Xzk2X2EwaklxZ1FienYwMXlwc19PQUVSZUpNQk5kVUJyUXJ6eWdkbm4?oc=5",
+   "summary": "Nvidia, ASML ADRs drop premarket; Gilead Sciences jumps Yahoo Finance",
+   "published": 1797946647,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797947472,
+   "id": "d8f5280b4977adcc",
+   "score": 0.149,
+   "words": [
+    "drop",
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd529d76bde5b729": {
+   "title": "Money Supply Rises Again - SchiffGold.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yMjVkTDA4MXZjdTdaLUdtNzBteE44SVh4ZjZvMzg3ZFR0UW5lWkgxZUI2Zi13U0RHaW01RkhvcVJpV3lTbnpCeGFDM0xrWGpZNHZod1JXTnBpc3RvR0t3RUVnMlBheFhjLXZhM0hlZEFkV0JGZ1VHeElR?oc=5",
+   "summary": "Money Supply Rises Again SchiffGold.com",
+   "published": 1797947078,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797947472,
+   "id": "bd529d76bde5b729",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "314adf4c0aa1688a": {
+   "title": "High inflation shifts balance in global markets toward bonds - US Muslims",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUdoT2M0X05CV0hmQlYzaTdqVVFPYkxvMmNYRVk2TTM4NWRrTkVQLWU4N2lSR0VuanpBMExpQm5ldV9VeEluazNabVZ2VVgtZGp0dW9QMzd1QktSNThLMWozWngtNTBPT1FGaDRSNjV6TVdaUWpqSGNNN3BiNTEtS1hJVkdGR2tjdThxS3pqbW40TDRlQzN6azRsYUtQWmfSAa8BQVVfeXFMT2dja1dPVWdqcnUwR0ZoYk0tTXFEWjk2NnZNdW02djdRNE1FUk50NEU3SS1qajZjcDJtVHJMT3NqTi02T1B2eVViZmdpQmN3Q09ja2lmTERBdFhzOUNUYnRQZ240WkcySWF3d29OVGpaekJUdDd2SVlCRDM4WkRPem1ITURMQ00waDYwWDVoQ3FFdWQ2aWpnclpCYW43cVNOTDhsNWFyWVpOYmQ1dG9oQQ?oc=5",
+   "summary": "High inflation shifts balance in global markets toward bonds US Muslims",
+   "published": 1797937635,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797947472,
+   "id": "314adf4c0aa1688a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33307a4bec48c1b5": {
+   "title": "Gold slips below $3,600 as rising Oil prices, elevated US yields weigh - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORThkRklxSW5RZ3FrTDZFZnNXZkNPajRBdFU4VU1vbXRMTWsyMV92am9SVmNULTVSUFFBUWY2MmRNdEpVRlNOYVhPcjBWbFVoNjgtNnU5MzNmbWNDeEFtcHpsZmprd1U1YlRvOE5Zb2c4Uk1zVFFqbi01QXRxQUs4UXJKYjlHMThNN0NYb3VVS2MxRHhCbFA3YWlCOXNzODduaG1xVVNRQ2ppV1BnNHFzSw?oc=5",
+   "summary": "Gold slips below $3,600 as rising Oil prices, elevated US yields weigh FXStreet",
+   "published": 1797937922,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797947472,
+   "id": "33307a4bec48c1b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
