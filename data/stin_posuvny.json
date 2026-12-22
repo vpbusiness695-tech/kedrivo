@@ -16,15 +16,15 @@
    "risk_usd": 42.38,
    "notional": 3416.96,
    "entry_ts": 1797925267,
-   "checked": 1797926492,
+   "checked": 1797927068,
    "reason": "„Crypto News Today: Metis Bridge Faces Shortfall, Dogecoin Exploit Generates Unauthorized S“; sentiment DOGE −0,36 (19 zpráv za 24 h); trend: cena 0,0471 $ pod 50h průměrem 0,0478 $; RSI 14: 38",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.79,
-   "last_price": 0.04703,
+   "unrealized": 4.3,
+   "last_price": 0.04696,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 21.19,
    "notional": 1849.01,
    "entry_ts": 1797925267,
-   "checked": 1797926492,
+   "checked": 1797927068,
    "reason": "„KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday - Yahoo Finance“; sentiment BTC −0,13 (121 zpráv za 24 h); trend: cena 44 904 $ pod 50h průměrem 45 119 $; RSI 14: 45",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.58,
-   "last_price": 44887.7,
+   "unrealized": -0.37,
+   "last_price": 44882.6,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -13779,14 +13779,14 @@
   ],
   [
    1797923472,
-   2029.27
+   2034.57
   ]
  ],
  "next_id": 193,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797926492,
-  2029.27
+  1797927068,
+  2034.57
  ]
 }

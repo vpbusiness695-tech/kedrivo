@@ -1,64 +1,5 @@
 {
  "articles": {
-  "1fd59f12bb22ff11": {
-   "title": "Citi questions whether Bitcoin’s four-year halving cycle can predict its next move - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3BTNS1QZ2J2OUc2ZnAtYVg5T2hfaER2N3JfVFc4X2ZwbnR5bldDYkd2NUdOQ3pWVVBkcjA0bmVlMHd6Z0dpUWplSjlBa2I2YzBpZS1qbTVzbUljT1VfQnVRRFlrSVV2ZDdBOGN3M2s5eld4enltUUV2RWVGUGpSV0JKRlhkeDU2dkpTcVZOVFhEZy1nQldtUUJJVlgzbjZmRm5IYjY1cWJUTWs?oc=5",
-   "summary": "Citi questions whether Bitcoin’s four-year halving cycle can predict its next move PrimeXBT",
-   "published": 1797753710,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797754275,
-   "id": "1fd59f12bb22ff11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f4ab79e91f00c25": {
-   "title": "XRP price at Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEEya0JDeVdqblpFaUhoSV83aVFtck5HZVBxYTBRdWNsQ3hsMUtEN18xaEZFVGFwNjAwQUV0WjF0YTNldHhYVG45cjdRb1VpbWlXLWlWZU1jbUFfTFFqMEdkVFJCWlBXZy0tYi1oWlpHdzZjSkZxQ0dEYUx4eTBnZElVeDNLWnU1UkRFS014ZnBmQVd2Zzg3enIwMnJRUkRQSXV4QzhTMFNaSUFVbWc?oc=5",
-   "summary": "XRP price at Dec 20, 2026 at 4am EST Crypto Prediction Market Robinhood",
-   "published": 1797753830,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797754275,
-   "id": "3f4ab79e91f00c25",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 35
-  },
-  "e948fb7f78aa24a3": {
-   "title": "Avalanche traded at $6.02, down 2.30% over 24 h... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkR6WHh3Z2JHZmIwdHpLLWVNbDVKU1c3QVJVc28yNm5qMnFEZHJySXBaZ3c1WlJrRWlIRkwxWXpBMjZWNjgxamVrTHN6N0cyWkw2bGQ0S0NlZjg4bURwSHZaM21ja3plaHlxa2I3VmVVdDFIMGNIV1MzZGU2TXJTR0ZkeXMzU3VrY0lGa21Fbko?oc=5",
-   "summary": "Avalanche traded at $6.02, down 2.30% over 24 h... Pluang",
-   "published": 1797754253,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797754275,
-   "id": "e948fb7f78aa24a3",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "96d04e7ee6183e07": {
    "title": "House of Doge defaults on its loan as the Dogecoin price fights for $0.05 - CryptoTicker.io",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSjFmUTdNc3Vwa1A5X2FGQzVjZnRCd2s3MTM3WGVxay1ocG1GNXY2dFhyVFEzNkVfaEhTN19TdmV1em9vMEpNeEl5azB0b1ZlbVJwd1o0MWo4aGZMb3BBTUQ4WW41RF83TDdEQzJsRFRBbGQ2SlItWWtBUFBfVFVBbjFR?oc=5",
@@ -109,23 +50,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "056f1762c406cc92": {
-   "title": "Retail investors ditch leveraged US chip ETFs for Nvidia - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SaTNjNTNsbDUwNW9pNHlqZzJnTkFKcWVacDYxcjB4Nm9lNnpEZGM5dzY4blRzRGxNWDdmcTVWdXNGZ3drNkhaNVZjX1NEWGhiYWw2d2xfVQ?oc=5",
-   "summary": "Retail investors ditch leveraged US chip ETFs for Nvidia The Korea Herald",
-   "published": 1797753697,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797754876,
-   "id": "056f1762c406cc92",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -180,63 +104,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "8c8c9b46773d588b": {
-   "title": "Monaco Bill Does Not Require Banks to Recommend XRP - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VM0ttbUsxZ1RnZUM0cV9BRFV2d2tOenFWUkxZdDg5akNXN3JuR3BNZ0gwbFNwbVF3VzJxUHhrWkdtZTk5VVVRT3J4R1BDWDlHUjcxR2gwV29MOFE?oc=5",
-   "summary": "Monaco Bill Does Not Require Banks to Recommend XRP www.tokenpost.com",
-   "published": 1797753736,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797755480,
-   "id": "8c8c9b46773d588b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed3aea208d4ce056": {
-   "title": "Prediction: the Nvidia share price could soon soar by 93%! - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3RvSG14MFo1ZS1JREthZWFEcDhEei1YOGNxV1dQMjkza1h2azlLTFBBaTRHT2s1MW5WS3o0UkRMQXpDcHlIMFBrX3lnTHlSajk5ZmVvaDE0UHRwVldRNy1HVV8yXy1FRXlyZ2FpVS1EeGdfMnF6UzJCeW5OWDc3SV8zWUY1ZGI3WFVMZw?oc=5",
-   "summary": "Prediction: the Nvidia share price could soon soar by 93%! Yahoo Finance UK",
-   "published": 1797754200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797755480,
-   "id": "ed3aea208d4ce056",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "556c963af0835e95": {
-   "title": "Weekly Outlook | The PCE, along with GDP, will test Fed rate hike expectations, and Anthropic will be added to the Nasdaq-100; Hong Kong and U.S. stocks are heading into a short Christmas week, with the vote on chip export controls drawing attention - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2VBT21PZFU3WVNHbm1yTXI0NUxSUWQ5T3ZXSENVRFdKc0x6YkF5UVRyRlVLa3FIaVBmNlROaTFkZXRhOHR5ZmlhV0VjcExpTWZqYUdRSk53dmx4OExHMlVDMU9zZE1hbC1RLWFNR2JPemktSk1DZHFNU0NkUF82VTFSblZ0SG9SQy05YmRtNXNkMHYtQlU0UU5R?oc=5",
-   "summary": "Weekly Outlook | The PCE, along with GDP, will test Fed rate hike expectations, and Anthropic will be added to the Nasdaq-100; Hong Kong and U.S. stocks are heading into a short Christmas week, with the vote on chip export controls drawing attention 富途牛牛",
-   "published": 1797753720,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797755480,
-   "id": "556c963af0835e95",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "795b3d225634222f": {
@@ -594,25 +461,6 @@
    "big": false,
    "cluster_size": 36
   },
-  "09c25f91cf93f8f0": {
-   "title": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORGhEWjJVLTl6UlUzenlhdFE3ZGoxSS12NXloNUdaSklYWFU2LW9oNTcwZHdXRXJpeF80SE1IWi1nZTl5M1RmcVREZ0Fqa1dXTTZzUWtaM3Jzb0hVdmNPNmppUTBkOTVvRkp6eUdB?oc=5",
-   "summary": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019 CryptoRank",
-   "published": 1797753838,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797757859,
-   "id": "09c25f91cf93f8f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "42182028c673e3cb": {
    "title": "Don't Buy Dogecoin Without Understanding Its 5-Billion-Coins-a-Year Problem - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3Y0dXpQeEs4QjhKZlV1QjFLaGExaHZvdVk3aTNRck55a0FXRjlOUXVTOU1OLTBqeWNxQm9zd2RaQTlfc0g5WHQ1dGd1NFlTWU53RU5xUzlnZ2U5UUthelpPNDlOdXdZWko3M0U4amN5Wm52MHp0M2FPYnZVXzBSbEF4Qm4yZWZ2MEJ3M1E3RzY0eENRcEJUTXpRbzZ4ajVFSzhIZnlzU0Y1blJuUGF0amk5VVVIdlg3M2c?oc=5",
@@ -687,25 +535,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "33cbbc158033748b": {
-   "title": "ETH price range on Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmdiMFZYMUFZTC1FNjNleWpjbjY4SjdXRTBjWDNvZmRBb1ZpN1BSdENuT0tlRTNtQmxwaU5VR3VkSVBzbFpkejQwQ0p4SFBxX0NQelJfMkkyZkR0SFdRelFEMlU2d0lCMzRJcEwtR215bkZCQjhqUzlRbTN1dWo5NlQwTklfQnl1WmpvSk1INjdXQldRZjh5QURDa00yVmV0VFVuNjgzTzU2bkwzcnd1SFk4aHMtUQ?oc=5",
-   "summary": "ETH price range on Dec 20, 2026 at 4am EST Crypto Prediction Market Robinhood",
-   "published": 1797753831,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797758319,
-   "id": "33cbbc158033748b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 35
   },
   "e18788d3fd86a9d3": {
    "title": "Bybit USDT delisting: USDC swap and January 8 deadline - CryptoTicker.io",
@@ -877,67 +706,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "53501ecb46452597": {
-   "title": "Binance Bitcoin Futures Signal a Continued Decline in Market Momentum - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVJGMG9oczREYzNXZk81VEdCaVN1YnV5WXhBOVVjTFhFbkVfOVIxNEtoWXJTWE9PNHNBQTY2cGxXYlZSSWwwLUtUb0d6Z0dDUDd3X2otNUVVVFJRNDdxX2ZMUWF4emFweDFMQWZ4amtMeFZHVGN1d25za0hMeUJubnRPTG1GNGNZZzRHZGRGcDI2Q0ZJUmJtWGdvRGk5YVNzdFVCbW5xa3U3MjJqMDl0dkN4em13SUNSRV9iT1VxbXcwUjViV1Z2X081bzJKY0JKWkw4?oc=5",
-   "summary": "Binance Bitcoin Futures Signal a Continued Decline in Market Momentum CryptoQuant",
-   "published": 1797754136,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797760263,
-   "id": "53501ecb46452597",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cac8379f540b4176": {
-   "title": "Is Strategy Holding Bitcoin Back? Critics Attack MSTR’s 2022 Comeback Pitch - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHEyVllxa09fQzVTdWZzdmEwdzZmU1NqSnFUMDhJaXliWHFRejI3MmhtaGctMFo4MUhESk1iWmtSRk5ZdFZtZ3R5Y1EwT2s0OEw5RkdQb241NHhCUDM3MGYtVHVRcHVSQ05hX1lOM09uWHpQTzVVcDRBeHhTVmhlMFF0X2JwdUJNXzVJOUUzeVUwMHRJTXBZRkY2UjNDX3dfQkZSMzVDTjZ5bEppdV9UVg?oc=5",
-   "summary": "Is Strategy Holding Bitcoin Back? Critics Attack MSTR’s 2022 Comeback Pitch CryptoRank",
-   "published": 1797753839,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797760263,
-   "id": "cac8379f540b4176",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b0848c8c9d646360": {
-   "title": "Bithumb’s XRP Reserves Drop by 190 Million in Just 59 Days - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSQndULWR4bWtMSTd1a1h4eS04Y1hOSXJBZ3duZVFCUEJmclY4TGJSa21hcmdDOTFXMjBUMUZKRl9SZ2xtbDZxTFg2b04yLUJKd3ptV2FJcWdBY1pmN3dkb2M2V1d2QTlRdjhiTlR5bDQwblpTN0V1by1B?oc=5",
-   "summary": "Bithumb’s XRP Reserves Drop by 190 Million in Just 59 Days CryptoRank",
-   "published": 1797753835,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797760263,
-   "id": "b0848c8c9d646360",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d61b95ddac145d8c": {
    "title": "Why Is Cardano (ADA) Up 8.04% Today? CFTC Commodity Push and Short Liquidations Fuel Rally, Dec. 18, 2026 - Howl.link",
@@ -3425,23 +3193,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "96cf40f368498f24": {
-   "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDlPMC1FSXp0al91el9ITjN5cHgzR2FxWklsWDNoZlVWN3RVeW1vaERzbE5LSTJERWVlVll6TTRjWHJldXpzZjBibWRWQW9BZllaU2wwLVZYNDNzaTJBSWx5UVJmcmM4YWdBTlJaWXY5Q1h0Uml6dFVjN09oTGg3cHB2Mk5LOFREWDR2eVl1WFdsclpONWZpRFpZbUphZjA?oc=5",
-   "summary": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t Yahoo Finance",
-   "published": 1797753720,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797769265,
-   "id": "96cf40f368498f24",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "885c436a5cf4eca8": {
    "title": "Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzFuS25vaVkwLWlyNmh2eFlheGozRHdDQzdlX0otMEJBMUw1Z0M1UmtNWnZEd0NFdk1WMnRfUU5ITFY0N2hObEczRUlxTHhPemNCMDh1LWs4VFc4S2lxU0FJcEpJa1lxdW02azBfT2VpRVpSaUlCZ2pFUmhseGpQX3JoQmFLYXphc2dRZnBPVzRVYlFrZTVidi1YV1BSYjA?oc=5",
@@ -4329,25 +4080,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9599397b7b1f190c": {
-   "title": "Prediction: the Nvidia share price could soon soar by 93%! - The Twelfth Magpie",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcktnQUZONGdRMmx4NU5YS1JfNGwtMWxBUHJrWXNsYUtudjdPcVJrNEdnSFdVZHdzRXhOem8zaHNyTGRHQmhFdmlSbTY0bWRuU1MxZWJPZjF1QkJiSzBURFVLLWdaSVNTTU1vbG9xa1NKMnVzUjdaejlTUlpBTUphZVE1M3FMbEx5MVVZWC1QTmIwWFNtTGJoVm4xLTdCdw?oc=5",
-   "summary": "Prediction: the Nvidia share price could soon soar by 93%! The Twelfth Magpie",
-   "published": 1797754200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797773480,
-   "id": "9599397b7b1f190c",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "bfa98bc08b470901": {
    "title": "Nvidia Stock Forecast Points to 80 Percent Gain by 2031 - cwibc.co.id",
@@ -6618,27 +6350,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 41
-  },
-  "5e5487aece1e1356": {
-   "title": "Dogecoin Price Coils Inside Descending Channel Ahead of Breakout - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmJsWF9mUkp1U01TcUVMTGVQT1N4cVh6bGt2MHR1ZTB0TWRva01iTENmNy1BLWQwZE5icmVsZXNLaTJMaUFKVHZJV0hWWDN0UkVQVzI1bGVGVF9jTjdKUlBJZDYzaDJETWJvb2R0Qjg0X19pTFBVTHZrTXdQaUZrbURzbmNHZFQ1WnNYbmdoV2o4bndTcl8zUmZSaGE0Y3gxeUg0Xw?oc=5",
-   "summary": "Dogecoin Price Coils Inside Descending Channel Ahead of Breakout CryptoRank",
-   "published": 1797753838,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797783076,
-   "id": "5e5487aece1e1356",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e38915e85a7d4d83": {
    "title": "Michael Burry bets on Nvidia days after Cathie Wood sells $48M - AOL.com",
@@ -26475,7 +26186,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "5f4809a33ced7da6": {
    "title": "Cardano News Today: One Missed Step Could Lock Your Rewards - CoinGabbar",
@@ -26603,7 +26314,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aedf587739fde312": {
    "title": "Own An S&P 500 Fund? You Own Nvidia’s Fall - Trefis",
@@ -27821,7 +27532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ddd934e366fe7b6c": {
    "title": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years - Yahoo Finance",
@@ -28536,7 +28247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "d4f61805f3b7d17d": {
    "title": "1 QLM to ETH - QR Language Model to Ethereum Live Exchange Rate - Bleap",
@@ -28653,7 +28364,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "48afc54b09a18ec4": {
    "title": "1 ELF to XRP - The Elf on the shelf to Ripple Live Exchange Rate - Bleap",
@@ -29472,7 +29183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9d05eba0d73ec886": {
    "title": "Bitcoin Closes Week Just $14 Above 2026 Low Before Slipping Below It - PrimeXBT",
@@ -29786,7 +29497,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3c4fb985cb6e82d5": {
    "title": "Ethereum ICO Whale Splits $150M in ETH Into 20 Wallets After 6 Years - Bitcoin News",
@@ -30301,7 +30012,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1cc7af573450417c": {
    "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take. - Longbridge",
@@ -30318,7 +30029,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fd5ea3bc92660273": {
    "title": "The Zacks Analyst Blog Highlights NVIDIA and Micron Technology - Yahoo Finance Singapore",
@@ -31441,7 +31152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "4528fa67740c03f7": {
    "title": "1 KID OWNER to BNB - Little Shareholder to Binance Coin Live Exchange Rate - Bleap",
@@ -31595,7 +31306,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "91a968545d66705d": {
    "title": "Dogecoin Bridge Exploit: Unbacked DOGE Minted and Sold - The Cryptonomist",
@@ -34030,7 +33741,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "15cc6f0dab177ba8": {
    "title": "XRP to $10,000? Flare CEO Explains $1.5T Scenario as Traders Doubt Even $2 - CCN.com",
@@ -34526,7 +34237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "26e51ac27a7ec34c": {
    "title": "InterLink Quantum Security: What the CertiK Tracker Reveals - CoinGabbar",
@@ -35669,7 +35380,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a05acaed96bc1c9e": {
    "title": "Bank of Japan raises interest rates to 31-year high as weak yen fuels inflation - https://internationalfinance.com/",
@@ -36279,7 +35990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "10931156a98680b2": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -36378,7 +36089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "4fbeb54c70f305fa": {
    "title": "Dogecoin Bridge Exploit Yields Nearly $5M in Crypto - Crypto Economy",
@@ -37828,7 +37539,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "0d1c914db2f99d89": {
    "title": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - Cryptonews.net",
@@ -38725,7 +38436,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fd997a661bb0afff": {
    "title": "Coinbase says 92% of its Bitcoin holdings are now quantum resistant - Crypto News",
@@ -40175,7 +39886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "bc4b8c7f7a1f8fb6": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -41721,7 +41432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "6a7cfbdb5a58b797": {
    "title": "Four New SEC and CFTC Commissioners Were Confirmed. What Could Change for Crypto? - 24/7 Wall St.",
@@ -42091,7 +41802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "6168818c90a16215": {
    "title": "News by Matriks on TradingView, 2026-12-21 - TradingView",
@@ -42753,7 +42464,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "94ff50818e5bec31": {
    "title": "AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia? - Yahoo Finance",
@@ -43658,7 +43369,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "8b6d030912e46f4c": {
    "title": "RLUSD Tops $3 Billion, but the XRP Ledger’s Share of Supply Falls - PrimeXBT",
@@ -43736,7 +43447,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "607adaea6fb4dbb2": {
    "title": "Dropee Question of the Day 22 December 2026: Quiz Answer - CoinGabbar",
@@ -45282,7 +44993,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "47a04640f1f73137": {
    "title": "Dogecoin price on Dec 21, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -45301,7 +45012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "db789ca9026c7eb2": {
    "title": "Elon reveals he has Asperger's as Dogecoin tanks & Aidy skips all SNL sketches - www.the-sun.com",
@@ -46359,7 +46070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "fb4ed6ee65f05d7e": {
    "title": "Ripple's RLUSD Meets Dubai's New Stablecoin Reserve Rules While Tether's Gold and Bitcoin Complicate Its Position - PrimeXBT",
@@ -46569,7 +46280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "c81d45f254d82c36": {
    "title": "Could 100,000 Dogecoin or 20,000 XRP Still Turn Into Life-Changing Money? - Yahoo Finance",
@@ -47344,7 +47055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dbdb26b8ea8e2d7f": {
    "title": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Speculate Which Is More Likely to Post a Santa Rally - CryptoPotato",
@@ -47502,7 +47213,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "5fabef3e99aa2f84": {
    "title": "1 XRP to GAS - Ripple to GAS Live Exchange Rate - Bleap",
@@ -48938,7 +48649,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "91437ff55ac048c6": {
    "title": "Dogecoin Price Forecast Amid $5 Million Hacking Incident on DOGE Bridge - Cryptonews.net",
@@ -49235,7 +48946,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5a0c4a70f871ddfd": {
    "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop - Forbes",
@@ -50526,7 +50237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "ab9ff82cc0d1fe41": {
    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100 - Yahoo Finance",
@@ -50947,7 +50658,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "e2bd72626784dc04": {
    "title": "BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan",
@@ -51527,7 +51238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "9e6a218aade951ff": {
    "title": "1 SOLA to XRP - Sola OS to Ripple Live Exchange Rate - Bleap",
@@ -51605,7 +51316,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "5bdc612827edcdb2": {
    "title": "Elon reveals he has Asperger's as Dogecoin tanks & Aidy skips all SNL sketches - www.the-sun.com",
@@ -52085,7 +51796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "e17132340c51b4e7": {
    "title": "Convert 0.01 USD (United States Dollar) to LTC (Litecoin) - Bybit",
@@ -52290,7 +52001,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1f8668da27af9207": {
    "title": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security? - 24/7 Wall St.",
@@ -52367,7 +52078,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "20bbac2c28ef1201": {
    "title": "Blockchain Payments and Digital Transactions: What Salinas Valley Businesses Should Know - Victorville Daily Press",
@@ -52578,7 +52289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "f6ad496aeac260a1": {
    "title": "1 XRP to PQC - Ripple to Post-Quantum Cat Live Exchange Rate - Bleap",
@@ -52635,7 +52346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "b4b09bd1dbcb3bfc": {
    "title": "Litecoin Prepares MWEB Exit Switch to Guard Against Quantum Threats - The Crypto Times",
@@ -53145,7 +52856,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e4131e6a13bc9f84": {
    "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. - The Motley Fool",
@@ -53533,7 +53244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "acf146a7121b6f17": {
    "title": "Dogecoin price on Dec 21, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -53552,7 +53263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "5c49704d4c7fd3a0": {
    "title": "Cardano Committee Blocks Mesh Funding Despite DRep Support - CoinMarketCap",
@@ -54368,7 +54079,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "f1c3045b9816678d": {
    "title": "1 ELF to BNB - The Elf on the shelf to Binance Coin Live Exchange Rate - Bleap",
@@ -54716,7 +54427,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2191a0057eb7b2b8": {
    "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
@@ -55047,7 +54758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "08422a106db15c3d": {
    "title": "[2026 Year in Review] CrypTito: Representing the Philippines Globally While Rules Tightened at Home - BitPinas",
@@ -55122,7 +54833,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 37
+   "cluster_size": 34
   },
   "e41f101f7685a60f": {
    "title": "1 BTCEATER to BNB - THE•BITCOIN•EATER to Binance Coin Live Exchange Rate - Bleap",
@@ -55739,7 +55450,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b03ba670b518d284": {
    "title": "Dogecoin price on Tue at 12:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -56619,7 +56330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2896d335f0b523be": {
    "title": "Cardano price prediction Guide: 14 Days Outlook After Veridian & Mesh - openPR.com",
@@ -56733,7 +56444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6a32211b924701a1": {
    "title": "Doge.gay Bridge Attacker Mints 2 Septillion Fake DOGE for $4.9M - Altcoin Buzz",
@@ -57138,7 +56849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "da8ff407b5e1ae98": {
    "title": "XRP Gained 35,162% in 2017: Could Crypto Ever See Another Rally Like It? - CryptoRank",
@@ -58659,7 +58370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7c6fbc1ead0ceedc": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -59233,7 +58944,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d532dd7b584e1f69": {
    "title": "1 STAMP to XRP - STAMP to Ripple Live Exchange Rate - Bleap",
@@ -59496,7 +59207,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b5a8b6c5d41b756b": {
    "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them? - Yahoo Finance",
@@ -59887,6 +59598,348 @@
    "kind": "makro",
    "first_seen": 1797926492,
    "id": "0fe94f9eafe463c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bc637536139de0b": {
+   "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+   "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+   "published": 1797926140,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "2bc637536139de0b",
+   "score": 0.462,
+   "words": [
+    "victory"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d5367b1c474fa25": {
+   "title": "Bitcoin ETFs shed $216.6 million as Ethereum funds log a third day of inflows - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmZleE9rTmdZcFpCcjZYZDRyb2J0OThBVGpwSVhCTDFDMnpMZnhzTngwbUhHXzFRdFByZEhJZnBHSDF4YjAweE5jWWdSeFhuUjl5bld6Qy12V2RPQUdWOFE5cmlIVjh6S0VKVkVDNk1QT1NKTmdEandtTzh4Z3U1WUVGVkZCajVZdTlTcHRzQWk3dlQxWXFlWDZQd3l0QTNRODh1OWt3?oc=5",
+   "summary": "Bitcoin ETFs shed $216.6 million as Ethereum funds log a third day of inflows PrimeXBT",
+   "published": 1797926550,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "5d5367b1c474fa25",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7876d3de04f2a3b8": {
+   "title": "All 12 Solana Tokenized Funds Rated BBB+ or Higher; BlackRock, Wellington and VanEck Win AAA - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PckVTd2dyUEZsbV9ZNmZ5Tng4cFlLVTVUQzZtZVF1MG9ObjFGZVpfQ2RSbFRvQzNHUkZ2ZXFOcWFFZkNXTTFTLXRMTXlBMzZwWFBpOA?oc=5",
+   "summary": "All 12 Solana Tokenized Funds Rated BBB+ or Higher; BlackRock, Wellington and VanEck Win AAA bloomingbit",
+   "published": 1797923058,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "7876d3de04f2a3b8",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cc1e9e156a163d1d": {
+   "title": "Japan's Remixpoint Buys Additional 10.73 Bitcoin for About $495,000 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Bb2N2aXg1VzhOb29VY3Zhem0tc1FLaDhFeHJkSEJmcm9OaXVmcHd3ZEJLcUJKdmNJSmxhN0RrUmJ2WjZxNTJxRlRQSTh2SGltSzVXVg?oc=5",
+   "summary": "Japan's Remixpoint Buys Additional 10.73 Bitcoin for About $495,000 bloomingbit",
+   "published": 1797925738,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "cc1e9e156a163d1d",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d84f08c0abb2620": {
+   "title": "A +3.51% Weekly Return Contrasts With SOL's -4.26% Day in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FVWFKb2hZeVV1bW5YZ1d1Y0xRVWhmc3dGZ3ZPbXRyQjU0UTR2ZDliUHF0cVc5N2lCUFVTeXlJLW1RckxINGVnNEJYVTBPa0FIeWRpc01ja2tzQ29kc3JjSWdGTVV2MGlYTDNwdnQ2VEQ?oc=5",
+   "summary": "A +3.51% Weekly Return Contrasts With SOL's -4.26% Day in CMC Data CoinMarketCap",
+   "published": 1797922980,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "9d84f08c0abb2620",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "473477e3661b5cd0": {
+   "title": "Coinbase Applies One-Time Keys to All Bitcoin Cold Wallets, Targets Completion Before January 2027 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11VHVZQVRXNzNlUXdyTGtXalVDQ0l0ckJLcjByODFRQnp0QW9Ia2p2M3duXy1XcGpMODZtY0ZFWk5Yc1lKTjZIc2EzZ182Qnk3ZjBqVQ?oc=5",
+   "summary": "Coinbase Applies One-Time Keys to All Bitcoin Cold Wallets, Targets Completion Before January 2027 bloomingbit",
+   "published": 1797926024,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "473477e3661b5cd0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8921e9008d22e29": {
+   "title": "XRP price at Dec 22, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLTU5UnBmV003ZjhyRnczY2ZOWmFzWFVBWFFIcHFzaGc3RDMxRDhjTUxZaGhsSkl2anE2STM4clFwR1NmQ0l5UGZ0clZubHhfWWROdnFNMV9EbFNOa3FBQUQ0cWFDRDFERWpHU0dNSWNzZXNwdmpPQ184ODJLbjF1MURfRlYyRzVEdzJWLUJ0bEJpUVF5UTJZTVA3NWgzZmdpckdfbDhfWm1zWF8wdXc?oc=5",
+   "summary": "XRP price at Dec 22, 2026 at 4am EST Crypto Prediction Market Robinhood",
+   "published": 1797926737,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "a8921e9008d22e29",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "9918fe4722508074": {
+   "title": "XRP and XLM Slip Further on Mixed Derivatives Signals - TradingPedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjJEM242Njc1LTZwd1ZwcDVKdkJLRldHZTA0WXEwOUI0NHd0c1Z1aW8tbVMtRjZvNU11NTJXNVhfYU9ZUHhnMzNUaHNrTHZrV2trZ1NtY0Q0bUNPSEVlTnJxa193ZlRXRlRzMGpXOWc4d1c1eUZ2TkdrU29WTEtYWnBDQVpEYUxfcEhPVGNiRll5dDZoX2hZMlVn?oc=5",
+   "summary": "XRP and XLM Slip Further on Mixed Derivatives Signals TradingPedia",
+   "published": 1797926747,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "9918fe4722508074",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "009f459ea2607ece": {
+   "title": "XRP Posts a -4.06% Move With Turnover at 0.82x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VY2RiU2dCS19KZ1lvaEpqd0p3S09faDk5WWgyRHRoSkRPU29RR0pWZUFhNnNSSklJUEVLOHY0SjdiYm9YNnhLd1lpRHFCdEJnckhHTFpSWDdOZ09rQkhjNVpiWlhOYUpVOVJsbzdMbS0?oc=5",
+   "summary": "XRP Posts a -4.06% Move With Turnover at 0.82x Median in CMC Data CoinMarketCap",
+   "published": 1797922980,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "009f459ea2607ece",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "237017bb9205c590": {
+   "title": "XRP's Quiet Consolidation Could Precede 300–400% Surge Against Bitcoin, Analyst Says - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wSGJpNk5Zc01GczFyWnF5WENNTGtJX3JoZURlaGl2ckZ0aHI0UWs5dUNUZ2tIbGJKNGpHSVFDRmxoLS1NX2x2QkRjQUpXQlJ0TGYtYWw2WW43OUdVWGc0bl9uSEhVM3hGR09WcHZTMjlnNmlsR2c?oc=5",
+   "summary": "XRP's Quiet Consolidation Could Precede 300–400% Surge Against Bitcoin, Analyst Says BigGo Finance",
+   "published": 1797926160,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "237017bb9205c590",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8e089082dcc518c": {
+   "title": "Cardano committee blocks Mesh funding backed by 2.92B ADA - icobench.com",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFbVF6TGxSWjRDQkczSmowclBmaTRwblpZRHN4Z3dpRTNBNS13enFaQlJBR2tFZF9pMjFLRGJ5cWw2LWN0d3k2SC1zdHNxNGxHbHVNN3hkbm9IVjAwTTdCSEZSWmVTenpkVW4ydldHN181YTV2TDNPQUVZOWdhQQ?oc=5",
+   "summary": "Cardano committee blocks Mesh funding backed by 2.92B ADA icobench.com",
+   "published": 1797926787,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "d8e089082dcc518c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1a4ca027a507bcf": {
+   "title": "Chainlink (LINK) Price Prediction: $7.50 tests support after a 4.57% daily drop, with $8.00 still the first upside gate - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0p1aExEZjUyckRLZDc3dFY5bXdqeVFrWi1HNk9xU2tfc296aGg3c1VDUjhHNzFSOXZTVV9tSlhBYnU0WXU4c0YzeFdUOWxRbElyMG9Sa2Z6dWlvS3RudjZocy0zaEY1UnFVTzJsNlZYX09NZHBxLXg0cEU4dnM1M2sxd1RyRzJHZzQtYlhWYWZBOGM?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $7.50 tests support after a 4.57% daily drop, with $8.00 still the first upside gate Blockchain News",
+   "published": 1797925620,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "e1a4ca027a507bcf",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfcf8a993daba688": {
+   "title": "Mastercard and PingPong extend Card-to-Account payments globally - The Fintech Times",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEVCRXRSV0ZWMW50Y1pLUDlZQ1J5ZndmRXpsWGZaUDdTbW00UUI5dmNZaWtlOHZ5eDBNWWhmdHhpVUhyX2dOTXJfcHBWOVlZT29ZZDQ3eXBhdjlvM2w4RkZvRXZzY1IyUmIxY0gtbjNmMU1OR1dVUUtuWUNsMElYbzg4b3ExZlJUZ2dvRnExQWhBVG5ZVWxWV3JUbUpSMmc?oc=5",
+   "summary": "Mastercard and PingPong extend Card-to-Account payments globally The Fintech Times",
+   "published": 1797926522,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797927068,
+   "id": "bfcf8a993daba688",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "304468a69a962d23": {
+   "title": "House passes DEATH BETS Act; sports contracts left out - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOdm1HRkxHb2M5NFBhTUxPajVFX0NNUUNoNXl4STBZbnNNcVRPSno3WnRBbUpHbVpTMHY0T25vYUxkQTNhcV8tOXREdjVaYlFPT1I3MWFueHA5MDZCUlM0MEE1Y25NOTc5NUZ4TmVMaHV3SGVkTW5Z?oc=5",
+   "summary": "House passes DEATH BETS Act; sports contracts left out Cryptonews",
+   "published": 1797926813,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797927068,
+   "id": "304468a69a962d23",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "030e3c3f7fe1bec1": {
+   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXJraXlrRE5idHFWTkgyM3pjYURDUUN6RzNpMjA0OWlqS2FfVXRyemx2YkZaOGxNblJIaFhOTkNLVGhhVHE0NEZWSmdhaW1nc3B3eEI5dzdLYlhTSnJYLWt3MUNUWlhDRTVGMnFTM2VYc2pKOW1DbjVvQlNDYTA4aFh0NE5iNjRMUDhMRTh6dTZyUE0?oc=5",
+   "summary": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? Nasdaq",
+   "published": 1797925680,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797927068,
+   "id": "030e3c3f7fe1bec1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c17f09807d09a5f9": {
+   "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTUhQSTA0V012dU1wUXdteFpnd1pScUFYLWNXVlVZdFRZcTdXWmhZT3ZJMUJDbG1BRmRUc3ZManFCcjVaQXR1b1dReUF3d19waVlvRG5Wem53UXdkbmwyZFRfLVV5QVhCNkJ3Y3JldHptcUJaMDhGaVRVaTJqYVA4QnRHV0s2N05vcmw0bDRxbFpSMVBtWFRuMnln?oc=5",
+   "summary": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take. Yahoo Finance",
+   "published": 1797844921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797927068,
+   "id": "c17f09807d09a5f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "97fd8a2bdab674f6": {
+   "title": "Top stock reports for NVIDIA, Walmart and Merck - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNTFwdkV2dE9ja2FuYXY2TGIzRjVKSnE2b2JXZDZwMGVETURxRzdYc2U5QkVjbUhuSEJ2bUxRUUZhY1RLUDlnWlRLMGJzSGVlRG94dERGUGdxS1otNktoMlJPZVNJSGVoX2F0cDZ5YTVZTFJ6c1FjV0RYZ1JtWnNwdU5GZ09NbG9oWWlUUXlXNGhKbUE?oc=5",
+   "summary": "Top stock reports for NVIDIA, Walmart and Merck FXStreet",
+   "published": 1797924176,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797927068,
+   "id": "97fd8a2bdab674f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3de747a40ac2f161": {
+   "title": "US Dollar: Fed rate hikes and debt ceiling shape 2027 outlook - BNY - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0tGRmZUM3hqbVU4bWFlLWdUUHVqZ21MQVZtdHF1YUZnZzQ3cUxLaktnSkRVVlNCYmdaeWtlVG5Id1V0YmNVYjBPeDY0b2RDSExmd1piek1hV3dDQ28teWQwQ3pybmNxR0VOZkFqTTAyQUp3VTJNNGJHMk4tU2FBNERRZ1BkZUVhSVFEbEZicTVDR2ZQMFZTM1hncGZXdnFfQlJoSWF4MWZkTjQ?oc=5",
+   "summary": "US Dollar: Fed rate hikes and debt ceiling shape 2027 outlook - BNY FXStreet",
+   "published": 1797926313,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797927068,
+   "id": "3de747a40ac2f161",
    "score": 0.0,
    "words": [],
    "coins": [],
