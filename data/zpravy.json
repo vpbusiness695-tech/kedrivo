@@ -1,98 +1,5 @@
 {
  "articles": {
-  "6c16c0140b9d054b": {
-   "title": "SpaceX’s Starship Deploys 24 Starlink V3 Satellites",
-   "link": "https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites",
-   "summary": "Flight 16 was Starship’s third delivery of next-generation Starlink satellites, each designed for about 10 times the downlink capacity of its predecessor.",
-   "published": 1797892845,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797892860,
-   "id": "6c16c0140b9d054b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe8455f3db1c9f8d": {
-   "title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYVEzbTg2TTJhdXZHc1RJTTczS1R6Z0lGZEZYMVZ3c0ZNN1ZEZldrV3BfQndwNnY0WHRMUWdtdXFDbkw0LUxuQ1Z0S3RaMVFwdlJhYWxVXzNmN19RWWlXclM0OGpwLTNqVUNjT04xdF9GeE5xcE82WEZ4S21LaDR3bFZyc1d5V0Nna0FQSzgtZm9NaW01WGVIOXd3TGJtUQ?oc=5",
-   "summary": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network Coinpaper",
-   "published": 1797892669,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797892860,
-   "id": "fe8455f3db1c9f8d",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4da73d75e7b798bd": {
-   "title": "Crypto News: Hong Kong SFC Orders Firms to Secure Withdrawals or End the Service - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlh0c0xJUzZWUnhjV1FIYkdVVmtiUThwdFJtSzZYZ0NSZG42UXY3UzM2QmFqX055VXVDY09uWFVMN3JYTXVFeFFuczRJanQ4RmZ5NmpzSHJaQkUyYTVCUDJKWnRURVo4aFlhOVVXRjlhVVVJbXZGdU0zZ3F0NkZBc0w3aE9GWEgzRnQzVzVoQXNqc0ZwemdMODFsT2xrdHdjSVh3SkdaRnlaY0pEWTgxQlN4U0xSbHFYTHo1X0VLTkM?oc=5",
-   "summary": "Crypto News: Hong Kong SFC Orders Firms to Secure Withdrawals or End the Service The Market Periodical",
-   "published": 1797892562,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797892860,
-   "id": "4da73d75e7b798bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3372c026ba949762": {
-   "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
-   "link": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/",
-   "summary": "December network data put the annualized fee near 271 SOL and the commission-only break-even point near 108,000 SOL staked at a 5% rate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797892855,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797893467,
-   "id": "3372c026ba949762",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "0afeb1a62e8fbf03": {
-   "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXg3TmRVUDJoRW00MXdubEQyanBxaWtqY2hQV1VzUlFBRkVELVBEcVV1WDR4Sk8zd1NjVFh3UE1xZTJUWTlzT29SMDI5OHpjYmdPRWkzYi1VUm9yTS1hN3ZlVUhpWG1NakZsbUl4WWx6N0NXWTl6elBaa1pKZGFwU194YWpBRUZvcWtmMERWSkM3NzlfaU95cGN3OUhPd3ZI?oc=5",
-   "summary": "Solana validators need 108,000 SOL in stake just to cover their voting fees CryptoSlate",
-   "published": 1797892855,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797893467,
-   "id": "0afeb1a62e8fbf03",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "e29c1c55f2bee8bd": {
    "title": "Prediction: XRP Is Down 59% in 2026. What Could It Be Worth in 2027? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjRmVE1keEhRZ2J0NWZHRUtwZXg2NnFvT1ZyNi1aa0Y4TFZCNXFmd0d0WkwtS3ZfS3BJd3l3RXpnZHRTcDlwYW9YeFQ1MURQSHF6UTRKeUFnWjMzSEpIcThtWHpzVlI3d2hKV0VHNmpjRTlaZnRZM3E1eW8xWlZYalJOSDRSbnZnUmVOYUt6VU1MTHdXRUI3Q0gtMVVnNDBDN091S3c5ZmxDOHlLbkRYNS1DQlk0VHF6Z0RGZll4d0U?oc=5",
@@ -253,23 +160,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fe061eea0d962456": {
-   "title": "MARVEL ENTERTAINMENT Price, MCU Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmoybFN1bWdXaGIxU1p1OTRudlBmYzAzLUlBX0J6dWQtQmM4MllieFVJamQ4YTlpaTdhWk1tZ2tPdHh3LXpFdGFFOU9jT1MzamdmSzZzdzBlNm0weGtSNVN0YjBEay1RbTBTSlF4a0tYNmRZWlEtU09oenMxM2RpbTBjc0tIWFpwZ2pyS1NfTWE3ZW9VM0x0akpTazhvVnl5R09RUjdHb3ViWUhs?oc=5",
-   "summary": "MARVEL ENTERTAINMENT Price, MCU Price, Live Charts, and Marketcap Coinbase",
-   "published": 1797892502,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797894688,
-   "id": "fe061eea0d962456",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "df3dbe884020efd8": {
    "title": "XRP price at Dec 21, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1UtZ1hZZTNWVkQzNnJ0dXNQSDFvRGJoTVdqOW1NTlR5bGg1b2lJal9qTkxzRUNmUF9reUpvQVc3dF9tbGxJZkMyMnJlbm9VQ2h3OTdmQktpYU14NjhCS0FFa3hTY3VrdFVLQVZzYU9FTll2RFFRV0tuMXdoRFI2T0U1YV8zaG9EYUVJazNZUllIU3FkYS1aVzYwa25RWGdCYjh3LXI3bV9VUzBUOUE?oc=5",
@@ -343,23 +233,6 @@
     "gains",
     "rebounds"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e99a4d872230bf26": {
-   "title": "Gold forecast to average $4,500 by late 2027 as ING bets on a Fed turn - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnV1bG9aZkxVbmlYVGtQLVRHeFVHT2lZeGVyc0NrU0JpcmN4djBmcmZ0LTJERC0yZU1HUVYxeFNFcnRIQld6ZXFBX2VKV0hlVkoxV2ZTTlIwdDNRY0hWM3k3VWhhc2NxN0NmcU52a05WTGxWM1hZbklOb25tcnpzMTVrQUdiNEROdUcyUGpGZDRvbGxOLWMxZWJQQmd0UFNyZk93QjhsREtCYlI0?oc=5",
-   "summary": "Gold forecast to average $4,500 by late 2027 as ING bets on a Fed turn investingLive",
-   "published": 1797892391,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797894688,
-   "id": "e99a4d872230bf26",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -29627,7 +29500,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "850daa905d9462f1": {
    "title": "Why Is Bitcoin Going Up? Bitcoin Jumps 7% - Bitcoin Foundation",
@@ -29976,7 +29849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "75c2874b6106923c": {
    "title": "Dogecoin led five crypto perpetual-futures mark... - Pluang",
@@ -30431,7 +30304,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "aad00ef95b23453a": {
    "title": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave - Yahoo Finance",
@@ -33281,7 +33154,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5a38283357fcb371": {
    "title": "Cafe Casino Review 2026 – Is It Legit? Pros, Cons, & More - New Game Network",
@@ -49857,7 +49730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d825530d8a636dcd": {
    "title": "FTX/Alameda Research再次向Wintermute转移25万枚SOL，约合1484万美元 - CryptoRank",
@@ -49913,7 +49786,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6b88d26b2bc516d2": {
    "title": "Bitcoin, ETH, SOL, XRP 2027 Outlook: Why Bitwise Sees a Recovery - TradingView",
@@ -57116,7 +56989,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e6881260489730b8": {
    "title": "‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside - Yahoo Finance",
@@ -57442,7 +57315,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "339c6c3180474d3b": {
    "title": "NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact? - Yahoo Finance",
@@ -57569,7 +57442,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3fc702d55b5ad700": {
    "title": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided. - Barron's",
@@ -57954,7 +57827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7ef5cf2f2fe17b97": {
    "title": "Dogecoin bridge: $5 million loss after issuing fake DOGE - CoinSpot.io",
@@ -60398,7 +60271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c694cf03b4736a7d": {
    "title": "1 WENX to BNB - Wendy's xStock to Binance Coin Live Exchange Rate - Bleap",
@@ -60417,7 +60290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bc105531b8fc614c": {
    "title": "1 BOTBOOK to BNB - botbook to Binance Coin Live Exchange Rate - Bleap",
@@ -60626,6 +60499,175 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd5020b0b6f172f0": {
+   "title": "Bitcoin Rallied Over 40% Twice During the 2022 Bear Market for CRYPTO:BTCUSD by Have_Your_Signal - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONUU1bExhUG1YRnRqcGk4bjBNN0pBcmtuTUJZQWY5ZVBJNUJiOUgtbG1ZZGZpZks3NkNvenlRejNWUlZBNVVMVlo0V3N0R0ZHQnlnRGR3YXRONFN0aktYeVBLSEgweWpwd3poM0tXbmR4ZEt4R1h0TVhHdElmMFhzMU9yamxFQ2ZBYVRhSXJKTXUwMnlKT0VhQTVjcWNOdzhRSVdETHg5Nk9uMkNM?oc=5",
+   "summary": "Bitcoin Rallied Over 40% Twice During the 2022 Bear Market for CRYPTO:BTCUSD by Have_Your_Signal TradingView",
+   "published": 1798063851,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798065678,
+   "id": "fd5020b0b6f172f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a168c5cb67f96d8f": {
+   "title": "1 UP to SOL - UPONLY to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wWGwyUDZ4RHlza3ZWMnJCT29sREJZVHJRcHpSekxuMzJSZFBiM29ZZV9IeVBYREhnTGdvQ0I4RTZhb0NDamx4dTdsSzBHTFUwM01RWEpnVjJBS2E2SWtMbWZn?oc=5",
+   "summary": "1 UP to SOL - UPONLY to Solana Live Exchange Rate Bleap",
+   "published": 1798060838,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798065678,
+   "id": "a168c5cb67f96d8f",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "94072b593b5b5b88": {
+   "title": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MOHNYZHZwM0ZqeWZoX1cweG1qQVYyMUdsdjB4VnhUY1NnbVQ4N3JVbXh5NldlUGlWYzliQi1jZUE4akJCRzNOaHZFRUliWFlRZTh4OXJzVndLQQ?oc=5",
+   "summary": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February Cryptonews.net",
+   "published": 1798000723,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798065678,
+   "id": "94072b593b5b5b88",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0ba3a1b983aa28f9": {
+   "title": "1 BUILDER to BNB - Builder Trump to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WRW1pMWpNUFNSMHZXQ3pHR0FILVhyb0dmMEdYYjdqbnFnNml4NFFPd08yQnBFcUQyRFhGZmFhZGl3TVYwYldWdnF4MnpfbTRETmVsWVJISlVoWVVjQWM5MldYOE1LeW8?oc=5",
+   "summary": "1 BUILDER to BNB - Builder Trump to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798060867,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798065678,
+   "id": "0ba3a1b983aa28f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "de47c562f4be5289": {
+   "title": "Dogecoin vs. Shiba Inu: Which Has the More Realistic Path to Recovery? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRzBUMDNDTzBBSEtZYjlDNmhXcElKS3JjbkZQSWE2ZHFzVHZyVmJBcnlBZzJPQXpET3ZId1BqRm55T0xGUHV4ZEFXUTZzYkV1d2U2dXF5N19fSWFaY3d3TzFVNzdJVU92bTBwVVZtQXNpYVR2bS1HMGNYVkJ2czNadFAwVGlIZkQxZWxYajlTMFFMSFhZNGVKOEEtc2NTSVVVMW1JcjN0Mkg2VVZyaWZDSU5nWmZSQ2RoNy1kOENWZkQwemV0?oc=5",
+   "summary": "Dogecoin vs. Shiba Inu: Which Has the More Realistic Path to Recovery? 24/7 Wall St.",
+   "published": 1798064340,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798065678,
+   "id": "de47c562f4be5289",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbee222394149ee3": {
+   "title": "Dogecoin Price Outlook as DOGE Forms Inverse Head and Shoulders – Is $0.055 Next? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZSDlfTmZnbHkyUzZycHpmdUdEcHdNSGRyazdtWVRteEpzYmRrcFp5cFltT3d3QkxGcHBtbGZHQklIdXZKRzJiTFExMHdYV0xSUzZJLWFDSXNNTWc?oc=5",
+   "summary": "Dogecoin Price Outlook as DOGE Forms Inverse Head and Shoulders – Is $0.055 Next? Cryptonews.net",
+   "published": 1798065288,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798065678,
+   "id": "cbee222394149ee3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f7fe59277831d09b": {
+   "title": "Nvidia Stock Forecast: Why Wall Street Is Divided on NVDA in 2027 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0F4WTQxUWNKUnhaUDFwOWtqbUpMRHN0N3NwR3BrR0dQNGxWWHhQc2R4c3ZmdXQxQWJJbWN1bGFBQUE1aFlXZXpqTHBZWkFSQnJvNk1EMkZ5Y216VWYzR1RLSVl2cEdfQllmZkVPc0lWaGY1U0pyaVpuM2JqMDBCM1g0WDZvQjFzVlNjSEl5R2ZNTV9lQzJYV1R5UFJWU2JPa2JDYg?oc=5",
+   "summary": "Nvidia Stock Forecast: Why Wall Street Is Divided on NVDA in 2027 CryptoRank",
+   "published": 1798064989,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798065678,
+   "id": "f7fe59277831d09b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4ba296a86b448f22": {
+   "title": "Better AI Stock: Nvidia vs. Anthropic - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2czVHFVenZKV1NESHlpZ1hyQ3ZYWlMzM1BXaFlHajdfRkVmc3p5ZFh6cnRDcmZtNnF5UG93emxlcEp5ejVqUEtVYVRXNXdSRE1EUld0OV9LYXJQcjlNU1UtRG5fdnhaQU1VUlUtWUNES3RCTHlPVUNQLW84UlpPMDF2VjZqaWkzZjRFa2xuS3lKZUIzT1ZwMER5N2VocjZiMlJRZXhLdUNQeVVkbkVlVWNPX0RvNnhxOGktRA?oc=5",
+   "summary": "Better AI Stock: Nvidia vs. Anthropic The Globe and Mail",
+   "published": 1798055611,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798065678,
+   "id": "4ba296a86b448f22",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7f580d7c4f33aac1": {
+   "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODRNZk0xRmpuTERpM0lHeHN3My1MeG1YX0xJeW1KVTVQMEdjOEIxZDZKdjJfMGJxenduXzdvQjJDSy1nS2ZqZ0JXMHNnNFl1N0xfcFlzS0twZGNhMXJ1LUlQdnlMM1c3LXMzRzMyTG9aNlBteG9reENaMVk5SmRfSTlHT29UWno0VkxTVGlXX0VQMFp4QllNRkpjODE?oc=5",
+   "summary": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer Yahoo Finance",
+   "published": 1798063786,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798065678,
+   "id": "7f580d7c4f33aac1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
