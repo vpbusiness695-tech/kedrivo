@@ -1,65 +1,5 @@
 {
  "articles": {
-  "57ee3cf59af8862b": {
-   "title": "Morfi announces $2.5M raise backed by Solana Labs as platform goes live - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ia2ZSTmhhaWE2dG9OMVRqSWtkS2NMNDFRc2ozbXVQd3prU0FMSTJ0WW5NNFN3MlBEWHpnUWVLRUROeUxLa1lvWE00SzhKQjQ0N2pxbGtmQWY?oc=5",
-   "summary": "Morfi announces $2.5M raise backed by Solana Labs as platform goes live Cryptonews.net",
-   "published": 1797894002,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797894102,
-   "id": "57ee3cf59af8862b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6dd56292008258f4": {
-   "title": "Crypto Markets Slide Broadly on Monday Evening as Cardano and Avalanche Lead Losses - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYXladURxY2ZoZzFHejdVbVJFWUctTERtc2dMUDNnUkVWMWJud0N3UHJhX2pycGlfMGVCR0NrVjBPajVsQVhPUUlBUVJWVFhGRjBteDU2RG01LUprc1pmTERFVnc4NUVsS0xZTER2eDJQN0pnNm05SnhxT1pvdFJwSXRfSjhtdjNyN1FkMWhVVnBTZGE2anRSekhjcW40VEt3bVZReW5tNlVfekxOejlWVUlQVFNrWS04WXR1ZlNqelZtN29wUWZYT0kzd2xGa201Q1lWQ1AtZw?oc=5",
-   "summary": "Crypto Markets Slide Broadly on Monday Evening as Cardano and Avalanche Lead Losses Business Upturn",
-   "published": 1797893700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797894102,
-   "id": "6dd56292008258f4",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "ADA",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e15e8efd588a4699": {
-   "title": "Litecoin fell 4.22% as reserve-backed cLTC laun... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUZxZExkdlp5YkVHZzNCRWEtcEdFTFBDSkFQUjAzUDRuM2NkRWFxdzRKT2dfdGwxQVJodGNPcFZ0eTRxZmFORVJMYXB1TW1kcFRKLVNEejIxcFJLT2xZN2JsaHNLc0xuaW5ueldRVUdjZGVoSWtaVXQtanBBb3daSWN3YkZoSkVZMWJvUFNKYVo?oc=5",
-   "summary": "Litecoin fell 4.22% as reserve-backed cLTC laun... Pluang",
-   "published": 1797893637,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797894102,
-   "id": "e15e8efd588a4699",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "21e5b3948bc43361": {
    "title": "Aptos Enables Quantum-Resistant Signing on Mainnet",
    "link": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
@@ -198,26 +138,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e60151c132b84b94": {
-   "title": "Yen Rebounds in New York to Upper 161 Range; Position-Adjustment Buying Dominates, Fed Rate-Hike Bets Cap Gains - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HNEwwQ294OWRxQmdBdjV3WjRQZEctYjBBTy0yN1FWWWkxdFlaUjgzVHNDa29VV2FwZDdqMkQ2VDE2b0xRM3VGVE9qdThvdnlKNUNyNzJpRDhWMUhpdGwyTjRGZm0zRzVieExSVU1LZlh6V2RPbVE?oc=5",
-   "summary": "Yen Rebounds in New York to Upper 161 Range; Position-Adjustment Buying Dominates, Fed Rate-Hike Bets Cap Gains BigGo Finance",
-   "published": 1797893700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797894688,
-   "id": "e60151c132b84b94",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9ed36aadde3b0efe": {
    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -350,25 +270,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "30fb379af26efd9a": {
-   "title": "Michael Burry Switches to Nvidia Calls as NVDA Stock Rebounds Nearly 20% - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR2lvTmhkNzhpY1FQUmpuTGRpTi1YWlNkWVBaYUZhVlRQUzY4T1VidkZBRlVkMmFpclFwRGFsbmUtbENxRVF4aHFURlZRUmxXU2lIdTNiQm9DZUJRWXNTNlc2cVlQTmxrc0xoWi1odFc2NDAzRzByRWF1UXoyNVF1cXhid3FmUm9FMHZILWVNWDJzSGFuTTBReUhEYTdlMU9D?oc=5",
-   "summary": "Michael Burry Switches to Nvidia Calls as NVDA Stock Rebounds Nearly 20% Coinpaper",
-   "published": 1797893871,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797895884,
-   "id": "30fb379af26efd9a",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "d87da7ddc84639aa": {
    "title": "Strategy Triples Weekly Bitcoin Buys to 1,500 BTC After $629.5M Stock Sale - Briefs Finance",
@@ -1963,25 +1864,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ba5ce6fc54d22a67": {
-   "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M0haeHNSSVVpWmhTOFlSNFFWeGpLZ2F3WXZzd0RucmdiLWpKUnFCWkd2U2FhUE12eEZINlh6Q05vZUxDck5qQnJkbWUzeXpWbENJTURR?oc=5",
-   "summary": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1797893627,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797907273,
-   "id": "ba5ce6fc54d22a67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -9445,25 +9327,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e983c46eacf606a3": {
-   "title": "Why is Solana struggling to break $60, and could it sink to $50? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yd0tLSUR1T2ZpaVF3V0NxSnRiZ1JzU0hGUjlfTmJzOGRzcXI4SHJfdXJqNHR5UElScXFvXy14N1lRMmR2S19SdlAzQVJ6NDlsYXpYLW1FTjhPXzA?oc=5",
-   "summary": "Why is Solana struggling to break $60, and could it sink to $50? Cryptonews.net",
-   "published": 1797894002,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797934686,
-   "id": "e983c46eacf606a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -29809,7 +29672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "75c2874b6106923c": {
    "title": "Dogecoin led five crypto perpetual-futures mark... - Pluang",
@@ -30264,7 +30127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "aad00ef95b23453a": {
    "title": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave - Yahoo Finance",
@@ -31394,7 +31257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "25a1ef361122cf87": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Benzinga",
@@ -33301,7 +33164,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "0c1afa529a63b194": {
    "title": "Dogecoin vs Shiba Inu | Blockworks Intel - Blockworks",
@@ -33431,7 +33294,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "f0dcbf1421862e5a": {
    "title": "1 BNB to AUTON - Binance Coin to Auton Live Exchange Rate - Bleap",
@@ -34517,7 +34380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "4da5aafb6b1cb2a5": {
    "title": "Emurgo and Yoroi Exit Cardano Governance Representative Roles - TradingView",
@@ -36367,7 +36230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6f91af7ad163f30b": {
    "title": "Bybit Expands Flexible Crypto Deposit Products, With Tether Yield Up to 10.22% - bloomingbit",
@@ -43188,7 +43051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "8dcf77be2e7e3aa5": {
    "title": "1 XRP to RYOSHI - Ripple to RYOSHI Live Exchange Rate - Bleap",
@@ -44888,7 +44751,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "69cc853ce75fb76d": {
    "title": "1 SOLP to USDT - Solana Prime to Tether Live Exchange Rate - Bleap",
@@ -44907,7 +44770,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c50932835b3220a0": {
    "title": "Aster Proposes Tokenomics Overhaul, Pledges 100% of Fee Revenue to Buybacks - bloomingbit",
@@ -46952,7 +46815,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "478916bc75a5f003": {
    "title": "Who Among the Top 4 Digital Assets Rebounded Hardest After Claude's Research Notes: Zcash (CRYPTO:ZEC), Strategy (NASDAQ:MSTR), Ether (CRYPTO:ETH) or Solana (CRYPTO:SOL)? - Kalkine",
@@ -49828,7 +49691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4d5a04e34fc10c6c": {
    "title": "1 BNB to FCR - Binance Coin to FCR Live Exchange Rate - Bleap",
@@ -50862,7 +50725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "6b8aeb8b51abd858": {
    "title": "1 BNB to CLINT - Binance Coin to RIP Clint Eastwood Live Exchange Rate - Bleap",
@@ -51899,7 +51762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0c89dcef618c59d4": {
    "title": "1 BNB to SUKI - Binance Coin to Sukicoin Live Exchange Rate - Bleap",
@@ -60441,7 +60304,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7e785c19c504afc": {
    "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
@@ -60649,7 +60512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5936d5b29ecbff55": {
    "title": "Bitcoin is set to record its first-ever two consecutive annual declines! Is the traditional \"four-year cycle\" facing a validity test? Can it return to a bull market in 2027? - Moomoo",
@@ -60884,6 +60747,180 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f73db3b9c14eacf": {
+   "title": "Missouri Declares Cyber Emergency to Protect State Systems",
+   "link": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
+   "summary": "Missouri says it blocked an attempt to access its unemployment portal. Kansas and Maryland issued separate emergency orders after disruptions to their benefits systems.",
+   "published": 1798066888,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798066898,
+   "id": "2f73db3b9c14eacf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2af7b88fc00e7f85": {
+   "title": "Did Tesla Really Sell 75% of Its Bitcoin? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQVFuVzRFZ0JwNkJRRXJ1aWR6bGswbTcyU1p2VVBiRFF3LWstMC1qcWREb0ZTZ3hWNU9Yd3NRNlFxVUI0bGxnbGtZQ2d3TWowa3NZUE56eW9VU3RzeHdjSTZxenVEWGxQSUl3Y2dQMmFUVk9iejNTd2k2dW9hZVpTUEF1cXlMZlFSTXcxQ3d1VTdzeDg?oc=5",
+   "summary": "Did Tesla Really Sell 75% of Its Bitcoin? Yahoo Finance",
+   "published": 1798065543,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798066898,
+   "id": "2af7b88fc00e7f85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a6b54581633cdf84": {
+   "title": "1 WNFT to SOL - wNFT to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yaGdfazZGOHJtUHhMcW0tX2haRnJLbndvNktVQmhEenY0VkxuaXdvclhwQkM4TnB3OF9EYU1uakVwLUJJYVJTUHdxWWpFLXoxeWNHZENsM0NUQzZsaXhzTTVB?oc=5",
+   "summary": "1 WNFT to SOL - wNFT to Solana Live Exchange Rate Bleap",
+   "published": 1798060837,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798066898,
+   "id": "a6b54581633cdf84",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4e3b06515bcc2bde": {
+   "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GRGg4TjJYX19vam1la04tZG0tbzA4c2RVOUlGT3diQWwwWDRJQkVIbDlQUVFITkVyVEdJZWxfbm5helI2MVREbWZPZDYzaTJPSDR5d2xuZDZ2bG8?oc=5",
+   "summary": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally Cryptonews.net",
+   "published": 1798000723,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798066898,
+   "id": "4e3b06515bcc2bde",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fa6e7093c38c8131": {
+   "title": "XRP Ledger passes Avalanche and Arbitrum to rank fifth by total RWAs - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkhBRUxKeXVseTA5T1VXSW1IRmRleWdSS1ZQT0RzSDJzbHByekt3X2ZUNVpUMmNDWXd0ZFkwSUpIUUlxeno0SXZjWlV2OW1VdGFhSm5mb3oydDh5bUpHMFVMZ2RpbVl4VVJMZFFKYVk1NTdJLU9TcTV1djFfUTB3a1BMcU45dDVHY3RVRHBJbDdYMlVHbGVPQVFGRQ?oc=5",
+   "summary": "XRP Ledger passes Avalanche and Arbitrum to rank fifth by total RWAs PrimeXBT",
+   "published": 1798038154,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798066898,
+   "id": "fa6e7093c38c8131",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a98b272729e42850": {
+   "title": "1 ROBO to BNB - Robo Pad to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCVlEwRjc5N0VGSVQ5dnNVMmZmY080eXlVZlpJSWhmZFFqTFIybTdhMWxWVzBUQTNuaEJTT0dvY3NocEhYRklLVVRYYjR4THEwTGdJaS1la2dNWDEtZ3J3cnpoLUxiV3c?oc=5",
+   "summary": "1 ROBO to BNB - Robo Pad to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798061200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798066898,
+   "id": "a98b272729e42850",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "30b96084b5bcd85c": {
+   "title": "Crypto Markets Slide on Christmas Eve Eve as Bitcoin Dips Below $47,000 - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkNHOUFseTNxNmRtdno1c3g4YzAwTUhZcVJUOWFVYW12TmFrSWZYakVEV3VadWtGWTNvX05JQVpSVHVnb0NkaEIzaFp0TUdwY1B1OGFpSnFBcl9vaUNrdV9LcXh4REZxcVJlT1FqSEtpVzNYR082WkY0TXJneDNmLWZGMzZXQWRjUEJXR2lDb2puNXdURGF4VGM4bldjMHowcXFYUjlRUkZhTlQyenMyZ2hKUG5iYktjNHpHQVNuZVg?oc=5",
+   "summary": "Crypto Markets Slide on Christmas Eve Eve as Bitcoin Dips Below $47,000 Business Upturn",
+   "published": 1798066500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798066898,
+   "id": "30b96084b5bcd85c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fed2bd34c95add29": {
+   "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGVvVWJOa0I4dG5vU2s4WUxjQ09KYjVYM1YyeDAxbTBZZlo1UU5hb2xTbFFjeU12SXVQejZUSUJtc3lWNGNKVUxDeGVrUjBqbGU2d1g4NV96dzVKdnhmUjduUk1SN2thdVBmS1FHdnA5SmRYODVENjB3ZG1qcW9pdkxad2k4R1JGZ2JGVDlDOTBBRk95YzM1dDV0TVFUQWQzc3JXTkNKaFA1YUo5R1Z0THJNLUduRkpXZEM1Mw?oc=5",
+   "summary": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks Nasdaq",
+   "published": 1798064940,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798066898,
+   "id": "fed2bd34c95add29",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1bbbebf16580ad0b": {
+   "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
+   "summary": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order The Motley Fool",
+   "published": 1798066347,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798066898,
+   "id": "1bbbebf16580ad0b",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }

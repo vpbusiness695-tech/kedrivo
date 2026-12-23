@@ -1,8 +1,8 @@
 {
  "sources": {
   "Google News: solana": {
-   "n": 10,
-   "avg_r": -0.759,
+   "n": 11,
+   "avg_r": -0.781,
    "target": 1.0,
    "weight": 1.0
   },
@@ -13,10 +13,10 @@
    "weight": 1.0
   },
   "Google News: bitcoin": {
-   "n": 27,
-   "avg_r": -0.121,
-   "target": 0.939,
-   "weight": 0.939
+   "n": 28,
+   "avg_r": -0.153,
+   "target": 0.924,
+   "weight": 0.924
   },
   "Google News: avalanche": {
    "n": 3,
@@ -61,8 +61,8 @@
    "weight": 1.0
   },
   "Google News: ethereum": {
-   "n": 13,
-   "avg_r": 0.655,
+   "n": 14,
+   "avg_r": 0.537,
    "target": 1.0,
    "weight": 1.0
   },
@@ -79,5 +79,5 @@
    "weight": 1.0
   }
  },
- "day": "2026-12-23"
+ "day": "2026-12-24"
 }
