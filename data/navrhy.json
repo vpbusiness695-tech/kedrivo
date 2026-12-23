@@ -21399,16 +21399,16 @@
   "337": {
    "coin": "XRP",
    "direction": "long",
-   "quality": 78,
+   "quality": 72,
    "components": {
-    "shoda zpráv a trendu": 25.0,
+    "shoda zpráv a trendu": 22.8,
     "síla sentimentu": 18.4,
-    "RSI": 10.0,
+    "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 25, síla sentimentu 18",
+   "why": "shoda zpráv a trendu 23, síla sentimentu 18",
    "entry": 0.768116,
    "sl": 0.7585967329761251,
    "tp1": 0.7823949005358125,
@@ -21424,12 +21424,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment XRP +0,32 (21 zpráv za 24 h)",
-    "trend: cena 0,7673 $ nad 50h průměrem 0,7602 $ (+0,94 %)",
-    "RSI 14: 51",
+    "trend: cena 0,7662 $ nad 50h průměrem 0,7601 $ (+0,80 %)",
+    "RSI 14: 50",
     "ATR 14 h: 0,0063 $ (0,83 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment XRP +0,32 (21 zpráv za 24 h); trend: cena 0,7673 $ nad 50h průměrem 0,7602 $; RSI 14: 51",
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment XRP +0,32 (21 zpráv za 24 h); trend: cena 0,7662 $ nad 50h průměrem 0,7601 $; RSI 14: 50",
    "news": [
     {
      "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
@@ -21448,7 +21448,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7586 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7599 $.",
    "ts": 1798017673,
-   "valid_until": 1798037491,
+   "valid_until": 1798037940,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.75987238,
@@ -21467,7 +21467,7 @@
     "winrate": 40.0,
     "winrate_low": 29.4,
     "kelly": -0.2944,
-    "why": "pásmo vráceno do fáze A (ztrátové 171× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 172× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -21496,7 +21496,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2797.87
+    "notional_after": 2794.28
    },
    "id": "337",
    "status": "novy",
@@ -21504,7 +21504,7 @@
    "messages": [
     5850
    ],
-   "checked_ts": 1798030291,
+   "checked_ts": 1798030740,
    "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 28\n\nVstup: <b>0,7720 $</b>\nStop-loss: <b>0,7620 $</b> (1,5 × ATR)\nCíl 1: <b>0,7869 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7919 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 39/50 obchodů)</b>\nPozice: 3 488,61422 XRP ≈ 2 693,04 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About t</a> (Google News: ethereum, +0,78, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWNYS2ZLOERHUnJWemx3RFNvbmJNU3pvUWQyNHlqX2hzRVA0LXlWMGQxdUNJN2lueHBOMV9JTXd4MjF5RW1wRWVlaXY0MjhrUC05Z3M1ZWFWMzc5MXJBU0lfOFB3aTUydWpDcUpOZ1o5VExkU19GanZxSG0tYmtodGJCcEVNS1g0QlVZSFY5Qkl1M19IV3hKZXpFOWtjNjZFSUJWd1JkV0hOYmI2NGltYkI5eHpGVHRyWmM0b3M5b3YxYlpGcmV3Z3NEbGQ?oc=5\">XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - 24/7 Wall St.</a> (Google News: chainlink, +0,64, 4× zdroje)\n• sentiment XRP +0,49 (17 zpráv za 24 h)\n• trend: cena 0,7720 $ nad 50h průměrem 0,7571 $ (+1,96 %)\n• RSI 14: 59\n• ATR 14 h: 0,0067 $ (0,86 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7620 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7571 $.\n⏳ Platí do 12:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 5×, úspěšnost 60 %, průměr +0,38R\n🥈 Druhý nejlepší: BTC long se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798029090
   },
@@ -21514,13 +21514,13 @@
    "quality": 94,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 28.5,
+    "síla sentimentu": 28.6,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 29",
    "entry": 47280,
    "sl": 46681.297786781564,
    "tp1": 48178.053319827646,
@@ -21536,12 +21536,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BTC +0,32 (127 zpráv za 24 h)",
-    "trend: cena 47 303 $ nad 50h průměrem 46 634 $ (+1,43 %)",
-    "RSI 14: 57",
+    "trend: cena 47 233 $ nad 50h průměrem 46 633 $ (+1,29 %)",
+    "RSI 14: 55",
     "ATR 14 h: 387,86 $ (0,82 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,32 (127 zpráv za 24 h); trend: cena 47 303 $ nad 50h průměrem 46 634 $; RSI 14: 57",
+   "reason_short": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,32 (127 zpráv za 24 h); trend: cena 47 233 $ nad 50h průměrem 46 633 $; RSI 14: 55",
    "news": [
     {
      "title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
@@ -21560,7 +21560,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 46 681 $ nebo se hodinová svíčka uzavře pod 50h průměrem 46 395 $.",
    "ts": 1798017673,
-   "valid_until": 1798037491,
+   "valid_until": 1798037940,
    "paper": true,
    "trend_ok": true,
    "sma50": 46395.038,
@@ -21608,7 +21608,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2819.68
+    "notional_after": 2815.93
    },
    "id": "338",
    "status": "novy",
@@ -21616,7 +21616,7 @@
    "messages": [
     5854
    ],
-   "checked_ts": 1798030291,
+   "checked_ts": 1798030740,
    "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 28\n\nVstup: <b>47 123 $</b>\nStop-loss: <b>46 513 $</b> (1,5 × ATR)\nCíl 1: <b>48 038 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 343 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 39/50 obchodů)</b>\nPozice: 0,05716 BTC ≈ 2 693,39 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1RSQkg4T2pqMTlUMWpsUnF4NVV6WkJ1OEE5YkpFbjUtb3NxYkhtM2FGSzRfVG1qaDBtRXgwTkpTbGJ5LVZvcXlwTWJUNDJNdmxMNU5IYTVubzNRUkRRYU84WEtwMFlMRURxdG9VM216M0RmTVJsY2NtRXdKc3lRT0pOaXVOZjlwc3VFN3lKVkc4UFN5NmZtYmpqLUhoamM?oc=5\">ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short </a> (Google News: bitcoin, +0,87)\n📰 <a href=\"https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon\">Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon</a> (Bitcoin Magazine, +0,95, 2× zdroje)\n• sentiment BTC +0,30 (125 zpráv za 24 h)\n• trend: cena 47 123 $ nad 50h průměrem 46 392 $ (+1,58 %)\n• RSI 14: 53\n• ATR 14 h: 406,56 $ (0,86 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 46 513 $ nebo se hodinová svíčka uzavře pod 50h průměrem 46 392 $.\n⏳ Platí do 12:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 36×, úspěšnost 44 %, průměr −0,09R\n🥈 Druhý nejlepší: XRP long se skóre 93\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "339": {
@@ -21958,16 +21958,16 @@
   "342": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 90,
+   "quality": 89,
    "components": {
-    "shoda zpráv a trendu": 20.3,
+    "shoda zpráv a trendu": 19.4,
     "síla sentimentu": 35.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 35, shoda zpráv a trendu 20",
+   "why": "síla sentimentu 35, shoda zpráv a trendu 19",
    "entry": 452.46,
    "sl": 447.7262613224383,
    "tp1": 459.56060801634254,
@@ -21983,12 +21983,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,61 (5 zpráv za 24 h)",
-    "trend: cena 451,84 $ nad 50h průměrem 449,34 $ (+0,56 %)",
-    "RSI 14: 55",
+    "trend: cena 451,63 $ nad 50h průměrem 449,33 $ (+0,51 %)",
+    "RSI 14: 54",
     "ATR 14 h: 3,248 $ (0,72 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„What's behind Binance Coin's latest price surge? - Traders Union“; sentiment BNB +0,61 (5 zpráv za 24 h); trend: cena 451,84 $ nad 50h průměrem 449,34 $; RSI 14: 55",
+   "reason_short": "„What's behind Binance Coin's latest price surge? - Traders Union“; sentiment BNB +0,61 (5 zpráv za 24 h); trend: cena 451,63 $ nad 50h průměrem 449,33 $; RSI 14: 54",
    "news": [
     {
      "title": "What's behind Binance Coin's latest price surge? - Traders Union",
@@ -22007,7 +22007,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 447,73 $ nebo se hodinová svíčka uzavře pod 50h průměrem 449,22 $.",
    "ts": 1798021268,
-   "valid_until": 1798037491,
+   "valid_until": 1798037940,
    "paper": true,
    "trend_ok": true,
    "sma50": 449.22294,
@@ -22055,7 +22055,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3170.83
+    "notional_after": 3169.52
    },
    "id": "342",
    "status": "novy",
@@ -22063,7 +22063,7 @@
    "messages": [
     5867
    ],
-   "checked_ts": 1798030291,
+   "checked_ts": 1798030740,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>66</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 18, síla sentimentu 14\n\nVstup: <b>450,53 $</b>\nStop-loss: <b>445,71 $</b> (1,5 × ATR)\nCíl 1: <b>457,76 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>460,17 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 18/50 obchodů)</b>\nPozice: 3,54263 BNB ≈ 1 596,06 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYzQxVDVfZXBLTUhnTU1HenZPV1ZpWUpfV2JtSVBnbWo1cDBTNXVad1ZKVXF1Wjhvb1ozUWdlYUQ5TXN2X19RLTZoLVNsZTlPMl9VS0IyVDB4TjR6V2ExMDFrWFNGclFrTC1tUmVUX1AtY2dGVEJKVGZqMjBwQS13WnVMcjRvSlNnZGtPck5kVnpyeGhSdUI2LV9YbjI1eGNvcng0ZFpuT1MtOVBFUFRmaWlIUFZxdmYyWEFicUNYU0MtRHV6em54N1hkMm00WXlIc0pHRGFMRDZYbzh0c2VEdjZR0gHvAUFVX3lxTFBydHl3X3djclpEbV8tSmlVYTZXUFJocG1vMWsybGxOb0hnbHp5MmF1S3MzSzAyU2NXcXZ0UWp0WlZXV0d0VG84OGkzZE9xalc4M1l6MmlBZHAyMDJpYW1VdnliXzhNN1dwUjhtcWdaQmtuWXgtLV9QTEV0N043eWhKVS00a1JaX1F3eTFqNW9qWEJibDdMczdBLWJBeG5McE5HVmFCRFBualg3NFhxb1F4ekZMbktHUGRnYU9Jb214amdFMHJqZkQ2SUxSdUFRU19kVVhlZUlYR24wSm5qbGxYd2hzSmtHY3pJMHA3dldZ?oc=5\">Binance Coin Slips Below US$457 After Three Tests and a Breakout: What’s Next for BNB? - Analytics Insight</a> (Google News: BNB, +0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLMjl2anBNYzUtTEtVZmk0c1Q3VW5VZ05WdV9Md2JxZGxzVWFqdVdQOVIzeGFFMTFOY0xZYmhta1RxUEVxdGl6VDlPWHNYZDd2MmlEM1pvdTZIZw?oc=5\">Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com</a> (Google News: BNB, +0,48)\n• sentiment BNB +0,65 (2 zpráv za 24 h)\n• trend: cena 450,53 $ nad 50h průměrem 448,72 $ (+0,40 %)\n• RSI 14: 50\n• ATR 14 h: 3,214 $ (0,71 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 445,71 $ nebo se hodinová svíčka uzavře pod 50h průměrem 448,72 $.\n⏳ Platí do 13:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 36×, úspěšnost 44 %, průměr −0,09R\n🥈 Druhý nejlepší: XRP long se skóre 95\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798029090
   },
@@ -22285,13 +22285,17 @@
     "notional_after": 2457.4
    },
    "id": "344",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     5885
    ],
    "checked_ts": 1798030291,
-   "text": "🎯 <b>Nový návrh: SOL LONG 📈</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 20, síla sentimentu 15\n\nVstup: <b>59,00 $</b>\nStop-loss: <b>58,17 $</b> (1,5 × ATR)\nCíl 1: <b>60,24 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>60,66 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 50/50 obchodů)</b>\nPozice: 42,44098 SOL ≈ 2 504,02 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWdlQ3lOQkVYS0NHNXE2dnZQZDlDSVhFbmJJX0NHMzlOUW1nQk5vWk5JNzR4cjM4RHpGOG84QjB2Z1A3VVdqUk5KaUN1Y250OTRnUnAwRVdyUjE3Vk8wNVZCdzdZSDJ3NnFPSXlqRnpyZFBBYm1hc29sYy1xU05jdVREbEswMHZj?oc=5\">Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant</a> (Google News: solana, +0,87, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRW9RbXhiNTV1RGlsd0h3cHRvVTBQMHNkemRDVnZvLWNDZlh0bmhBelQ5cmltdHlBM1ROcDVja1FkWVFOcDRhUW9rYS1LNDItR3M5TUFpejZEOTZiZXdUUDdpR2NzdU5iTmc5d1A3OGZ0SjAtVHUtbmt3YWo5M0JDVGxEV3ROcGIxaDhrNmFRaTBZQTVtQ1F4ZExyWTFESXpsRVE?oc=5\">Solana rallies amid mixed momentum signals and resistance at $59.49 - Traders Union</a> (Google News: solana, +0,78)\n• sentiment SOL +0,26 (16 zpráv za 24 h)\n• trend: cena 59,00 $ nad 50h průměrem 58,59 $ (+0,69 %)\n• RSI 14: 53\n• ATR 14 h: 0,5517 $ (0,94 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 58,17 $ nebo se hodinová svíčka uzavře pod 50h průměrem 58,59 $.\n⏳ Platí do 15:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 36×, úspěšnost 44 %, průměr −0,09R\n🥈 Druhý nejlepší: BTC long se skóre 93\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: SOL LONG 📈</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 20, síla sentimentu 15\n\nVstup: <b>59,00 $</b>\nStop-loss: <b>58,17 $</b> (1,5 × ATR)\nCíl 1: <b>60,24 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>60,66 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 50/50 obchodů)</b>\nPozice: 42,44098 SOL ≈ 2 504,02 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWdlQ3lOQkVYS0NHNXE2dnZQZDlDSVhFbmJJX0NHMzlOUW1nQk5vWk5JNzR4cjM4RHpGOG84QjB2Z1A3VVdqUk5KaUN1Y250OTRnUnAwRVdyUjE3Vk8wNVZCdzdZSDJ3NnFPSXlqRnpyZFBBYm1hc29sYy1xU05jdVREbEswMHZj?oc=5\">Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant</a> (Google News: solana, +0,87, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQRW9RbXhiNTV1RGlsd0h3cHRvVTBQMHNkemRDVnZvLWNDZlh0bmhBelQ5cmltdHlBM1ROcDVja1FkWVFOcDRhUW9rYS1LNDItR3M5TUFpejZEOTZiZXdUUDdpR2NzdU5iTmc5d1A3OGZ0SjAtVHUtbmt3YWo5M0JDVGxEV3ROcGIxaDhrNmFRaTBZQTVtQ1F4ZExyWTFESXpsRVE?oc=5\">Solana rallies amid mixed momentum signals and resistance at $59.49 - Traders Union</a> (Google News: solana, +0,78)\n• sentiment SOL +0,26 (16 zpráv za 24 h)\n• trend: cena 59,00 $ nad 50h průměrem 58,59 $ (+0,69 %)\n• RSI 14: 53\n• ATR 14 h: 0,5517 $ (0,94 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 58,17 $ nebo se hodinová svíčka uzavře pod 50h průměrem 58,59 $.\n⏳ Platí do 15:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 36×, úspěšnost 44 %, průměr −0,09R\n🥈 Druhý nejlepší: BTC long se skóre 93\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "zprávy nepodporují long (sentiment +0,16), skóre kvality 50 < 60",
+   "closed_ts": 1798030740,
+   "tracked": true,
+   "trade_id": 334
   },
   "345": {
    "coin": "LINK",
