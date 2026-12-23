@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 329,
+   "coin": "BNB",
+   "direction": "long",
+   "entry": 451.55,
+   "sl": 446.5528423363456,
+   "sl_initial": 446.5528423363456,
+   "tp1": 459.04573649548166,
+   "tp2": 461.5443153273089,
+   "tp": 461.5443153273089,
+   "qty": 3.4308717450612565,
+   "qty_open": 3.4308717450612565,
+   "risk_usd": 19.3,
+   "notional": 1549.21,
+   "entry_ts": 1798017673,
+   "checked": 1798017673,
+   "reason": "„Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com“; sentiment BNB +0,48 (1 zpráv za 24 h); trend: cena 450,68 $ nad 50h průměrem 448,38 $; RSI 14: 51",
+   "quality": 60,
+   "trend_ok": true,
+   "suggestion_id": "341",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.08,
+   "last_price": 451.55,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com",
+   "fees": 0.774605,
+   "slippage": 0.309842,
+   "funding": 0.0,
+   "funding_ts": 1798017673,
+   "trailing": false,
+   "atr": 3.3314384424362804,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "skóre kleslo na 53"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -22940,9 +22999,13 @@
   [
    1798015271,
    677.46
+  ],
+  [
+   1798018874,
+   677.46
   ]
  ],
- "next_id": 329,
+ "next_id": 330,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [

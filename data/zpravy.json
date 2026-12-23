@@ -1,58 +1,5 @@
 {
  "articles": {
-  "229e00a6707ac369": {
-   "title": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5",
-   "summary": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell? The Motley Fool",
-   "published": 1797845581,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797846062,
-   "id": "229e00a6707ac369",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "b9521be3b3b720d4": {
-   "title": "Nvidia stock: could renting AI chips deliver better economics than selling them? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmpRcUZsZ0J5cFVUZW9QYkotX01fM2NtbFhxeERMNUI0TFpUSUFVRDdTcE8zZDJBOGliTFktVkdQaTgza21Yc2lURFNmSVlYSXljRk4taGs0aGN1Y3ZzY21mZFJNOXlRZnlfbzBGZGVfcnJhaUxndi10WmJ6dk9TeDlKZnlVRUYtSWVVVkVJUENGNGpkNGM4STBFQkdPYS1QeWtxWHBUemhfUkFqc2JuNllfTFhQaXBs?oc=5",
-   "summary": "Nvidia stock: could renting AI chips deliver better economics than selling them? Invezz",
-   "published": 1797845771,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797846062,
-   "id": "b9521be3b3b720d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c6f67548e34a2a7": {
-   "title": "Bitget Clears Austrian Hurdle, Sets Sights on Europe-Wide Crypto Expansion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzTjdRYWtrN29qc2JFdW5DN0x1NDNwUkZ3QVZhN1YxY2JhSHdjYjNiTWRNcmthMjFRWWp3dVl5Vm9TT0NkSVRLa0dZZGdydmtydjlUR2hxRTNJcC1Fa0VoQTEtSGQ3cm5TQTl5OUZkcDQ1X0hVYWc?oc=5",
-   "summary": "Bitget Clears Austrian Hurdle, Sets Sights on Europe-Wide Crypto Expansion BigGo Finance",
-   "published": 1797845700,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797846476,
-   "id": "0c6f67548e34a2a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c73751ea3e53895e": {
    "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
    "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
@@ -322,23 +269,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2e5fb5e7cf29e795": {
-   "title": "Nvidia turned £100 into more than £5k! What are the stock market lessons? - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyN21kRXE0eWRJU19QUlVkWFJNYVNqQkcyNUg2Y1hYbFlPQUNnenhXLUFoTGE0dUVQUHl3anY3NzNnWGV5cUtvTUluUm9qUDF3N3ZtUEhlUTBJbzZFYVJWNlRLYnFQdkR2YXFvSVc2NHh5dmlZTUpuZkVaN3k4U0E?oc=5",
-   "summary": "Nvidia turned £100 into more than £5k! What are the stock market lessons? Yahoo Finance UK",
-   "published": 1797845606,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797847862,
-   "id": "2e5fb5e7cf29e795",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1378,25 +1308,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "345a0bcc92b0679a": {
-   "title": "Bitget wins Austrian MiCA license, paving the way for European expansion - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fd00wRHhvaEFuSlhDaHhhS2kxTXA3d2RmZ2lyWkhsSkVDbEdMT05lOC1wTnpTTmxhTGdrRUhnTThPYWR0ckJGVllXcDRrMG9pMzlMWl91VWVUYmdzTk95bk1DRWtCbXA0bWp6c1htSERNcDRYYXc?oc=5",
-   "summary": "Bitget wins Austrian MiCA license, paving the way for European expansion Crypto News",
-   "published": 1797846057,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797849083,
-   "id": "345a0bcc92b0679a",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "14bdc09a5b1a3dc9": {
    "title": "Gala Games Warns Against Trading GALA on Solana",
    "link": "https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana",
@@ -1725,25 +1636,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46d61a29d7cbb7d9": {
-   "title": "Trump’s Nvidia Impeachment Warning and Cabinet Meltdown Revealed - Yahoo News New Zealand",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTlrZWRUY2VLRko3WFNPWjR3cXcwZW9VbW1VVWN1U0RVN2l1MklwTDUwLUlscFB1ZEthNTJObFJjdzlVT0VMWEFQSmpNenBXWFMyVWFmZGx6dVFtSk1BMEUwRXpQbGlfUzRZdlExY2pEQk8yQlE3cW0tWkxaTW1wMFlrUWNYaWpt?oc=5",
-   "summary": "Trump’s Nvidia Impeachment Warning and Cabinet Meltdown Revealed Yahoo News New Zealand",
-   "published": 1797845824,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797849519,
-   "id": "46d61a29d7cbb7d9",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -5364,25 +5256,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "0c7f096be2cf741c": {
-   "title": "Crypto's roller-coaster ride: After the 2026 crash, what lies ahead in 2027? - Emirates 24|7",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTmNCdVMxMVU0TmxKazcyNlE1bjE5WjBsZGMteGd3bkNOSDlzLVNERmQyZlJJcW9OdlRiU2xSOGdoWnpOUk5XcHpscUtwZ2pnNXBZMC1laE5sUjJvQ0FQN3NTelB1dHN2THlZWDN3aHFqNGF2bHlpMTJTOEFiY2d4bThvTlFzMUdEVHpXRE91VFYtMlh0bTZCOEEtcVpPYUxQXzFhWnRqM2t1MFdldUVndi1wRGPSAc8BQVVfeXFMTjJodmVMMFN5TVlIRG1YcFNKRVdPdFBoMjZXYjlDTjhtWXVFdUZ1RUtWems5VDdHa0NDZDVwcmtUZE9KYWNZVTVKWUxIcmRFYktDWmxSTk5EalhVNFdaSjlxa2Z0SVRyLVdyNThST3Rrb01NYmVjZmxYWjRHUnJfWDMxTHRtZ01RRWl1cWs5bHh3NkJScTlhUzFyU1k5MDM2OVFvdEdqZHNfajAwVms4QXlmN3dFTFY0amRKWHJBSDdFV3g1aXhZXzM0bFV3dWtz?oc=5",
-   "summary": "Crypto's roller-coaster ride: After the 2026 crash, what lies ahead in 2027? Emirates 24|7",
-   "published": 1797845520,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797856869,
-   "id": "0c7f096be2cf741c",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "08541bed762ec45b": {
@@ -10880,23 +10753,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4c58bde92fbfc9db": {
-   "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVRRR1BuMkZETXh5Zk83Qk14VzFHdmFzT001QWNhTHRsUVJ1cV9Ia2ZER1Q4WG9QQTNvX2g5RnZNZGFfcnkzTk95MWtQNGE1dTBmaVFaLTNYVVpMTFV4dnpxejZuS3dBeXd6a21sclkyMW9UR2ZnaGRDeU1SYm1zdV82Qk1wYUMxYlJ1clh0RzBfbmxrQlVqSGdHVWVWcHM0NXpqRQ?oc=5",
-   "summary": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 Morningstar",
-   "published": 1797846041,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797868286,
-   "id": "4c58bde92fbfc9db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "1893490d79566ca1": {
    "title": "The Fed's January Hike Is Priced. Its Cost Is Not - Investorideas.com",
@@ -24319,27 +24175,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "5d1e3cb6fdce55d7": {
-   "title": "Dogecoin Bridge Exploit Sees Hacker Mint Two Septillion Fake DOGE, Pocket US$2.9 Million - Crypto News Australia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYm42NVZIMVVEd2I4blRYR0x6WTFyY3B3MEc4bElReHVBYlRyVk45eWlfS3g4eTcwam9EdG1iQW9CVTdEOXBIbVFNdG9sd3FrdERhM0V0ci0xdWh0VjhaZkpzWWpFV0JZLTlsdVlOTFZzc0lOd1pzbVFjazhIVXVFcUU0TXByZl9sbjFFSEd4V1lCOS1JTkRjQWh3eVN4Nm83bVJVY0JLaTZyRjc0aThiOGJ5UHlNNGZPY1lMNXA1UFNubkE?oc=5",
-   "summary": "Dogecoin Bridge Exploit Sees Hacker Mint Two Septillion Fake DOGE, Pocket US$2.9 Million Crypto News Australia",
-   "published": 1797845807,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797914473,
-   "id": "5d1e3cb6fdce55d7",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "e5b82b8deb554949": {
@@ -39726,7 +39561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a9bfbd2206ec2366": {
    "title": "Ecuador lawmakers back private stablecoins as critics warn of gaps in reserve rules - Cryptopolitan",
@@ -49779,7 +49614,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "1f697f2459105d46": {
    "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
@@ -50875,7 +50710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2b1d6ff4442285ae": {
    "title": "Nvidia Stock Just Did Something It’s Done Only Twice Since April 2025. Here’s What History Says Is Coming Next. - The Globe and Mail",
@@ -61085,6 +60920,198 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbbeaf8e15f02a3b": {
+   "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+   "link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+   "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
+   "published": 1798018320,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798018874,
+   "id": "dbbeaf8e15f02a3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bcb9bf36fc0642f": {
+   "title": "Key facts: Strategy buys 1,500 Bitcoin; Bitcoin yield falls; Peter Schiff warns of bankruptcy - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkNGUUk3R21XY2xGZEFyMW9veUl6YmhpTTUyYzYwRnZITTVLRGE0QlVnOHNhTTVHQTdpRW05YURKNXRyRXZyYy1qOUM2YU9hZDRIbXIyUjNNRm04elJ6cGEwTVd5WVVKZkxCalZKQ0pQWmg2a1p3MnZ1RGpDWlZEV2lPZmVzWmpmVHRYbURwZ0czanVTZmVqWVNKandqUkZxY3ZZQmNHQk5OMk9LcV9aTHpBWWdiNkYzbWg2US03UnFrYWpiQVZVc0dabm5Sd2M3d2w1VXMzRXEtVTRQRUZkZHM0dnFXaXM?oc=5",
+   "summary": "Key facts: Strategy buys 1,500 Bitcoin; Bitcoin yield falls; Peter Schiff warns of bankruptcy TradingView",
+   "published": 1798012800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798018874,
+   "id": "3bcb9bf36fc0642f",
+   "score": -0.986,
+   "words": [
+    "bankruptcy",
+    "buys",
+    "falls",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "1db6e9c39f53b200": {
+   "title": "Morgan Stanley: Bitcoin Lags Ethereum, Solana on Quantum - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWNTb2x6WVdoTlk5dTN3RzFkazZhRGEtS01BdXlqbGZRT1Bka0FTZmpqSXlyUXNCZGpYcXdGVVJwdlAxd0dxdTM4aThBOGdZSXhNZDNVa3VXVC1mVGhkdC0tWnhKLVh1Z3NoZFJVQklUQVZ3VlcxdzdEaGJvTktwWDYwTERha2FzX24xS0NyVVRKUQ?oc=5",
+   "summary": "Morgan Stanley: Bitcoin Lags Ethereum, Solana on Quantum CoinMarketCap",
+   "published": 1798012800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798018874,
+   "id": "1db6e9c39f53b200",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "029f20a9dea51ea1": {
+   "title": "Upbit Lifts Trading Caution Designation for Sky Protocol (SKY) and USDS - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TWHd5SU5TTVFPemdIUjBMSE9wemdXd2o5cU1Yc1N3YW00OEN5VlYxU2hlTjZRdGlHOUcwMUd5a1lpckdtcnpiaU9reVhuOURRZ2drbg?oc=5",
+   "summary": "Upbit Lifts Trading Caution Designation for Sky Protocol (SKY) and USDS bloomingbit",
+   "published": 1798018234,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798018874,
+   "id": "029f20a9dea51ea1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbf64c0c2337982e": {
+   "title": "Solana rose 3.7% to $59.02 as US spot ETFs reco... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPODZlVkxEVE12MFV2U2R2Q2Vld0RBOU92ZGJ2aFB2d21WbE11U3RPSnBxNnJWMFhYa2N4aTBGR2sxb0g5SHQ3cEpzUmdFanNLRF9sQXZKRGROZUxhQmVrUkZDSm1nZWdRRTVhanBXZ1R5dnZLLXc3T3ZMdVltQkRMSU9iRWcwbWdwalg1Qw?oc=5",
+   "summary": "Solana rose 3.7% to $59.02 as US spot ETFs reco... Pluang",
+   "published": 1798017957,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798018874,
+   "id": "cbf64c0c2337982e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20bd584cf176a7b2": {
+   "title": "Avalanche (AVAX) Price Prediction: AVAX holds $5.71 as ETF registration turns effective, but volume and momentum remain soft - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVg5OEJxQ2QwYXV6ZnJUbUxUR2lJS2J4UE5GUS1XWVRsMDBlaGxmQWxkY3VPNDZJVE94V1BkcjVuenA4ZXJjNldHa3AweE1KaXY3Wng3aHY1a01RTFdNZGducFZHcHN6cXNQS2doUWo4ZkV6dldHWF9kdG91NjdTMnBLdU1fUV9aZEVjWU9DcjhTRDdqNk84WXdR?oc=5",
+   "summary": "Avalanche (AVAX) Price Prediction: AVAX holds $5.71 as ETF registration turns effective, but volume and momentum remain soft blockchain.news",
+   "published": 1798010880,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798018874,
+   "id": "20bd584cf176a7b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30cb7e29ff0789d3": {
+   "title": "Millionaires Load Up On Majors As XRP Rebounds - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVZGtjdmtSXzIzWllHYVFPaVFfTkhlQlE5VmYwRnYxTFN4REJJbHV5RDJjb2t0NThqNXhkZVoyV1JweGZnNklTRzZ5R0dXaW9tUy1oSGl1bndnOUlNZjJwbkNLNjEwdkJyaURVOEF2U3BxRExTakRteA?oc=5",
+   "summary": "Millionaires Load Up On Majors As XRP Rebounds DailyCoin",
+   "published": 1798018380,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798018874,
+   "id": "30cb7e29ff0789d3",
+   "score": 0.751,
+   "words": [
+    "rebounds",
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71bb89b1b25bfb88": {
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5",
+   "summary": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker CNBC",
+   "published": 1798005601,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798018874,
+   "id": "71bb89b1b25bfb88",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0d144276a83deae": {
+   "title": "Asian Shares Mixed Ahead Of US Inflation Test - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzdGd5Sm9qUHV1Vnlma0hPeVRYOUVtbDBiaGRnRGdTMWVpVkZvaWxEUXJQdnIzVUpaM29vekV0OUpJLWNjLTcxX281NTQwcGNrSmVfV1MzdF9HSVJEenBLZThpLXdGSDBsbGI5NmQ4TXNBSjAzLVB3ME1VSTdSLUk?oc=5",
+   "summary": "Asian Shares Mixed Ahead Of US Inflation Test Nasdaq",
+   "published": 1798015440,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798018874,
+   "id": "e0d144276a83deae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "583056648d48f6e1": {
+   "title": "Precious metals retreat as Fed tightening outlook pressures prices - AzerNews",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlanlGRHZKNFlZdDA2Yk5vSVg5SmozT3A4ZHRiR3pFMU1vM2dCd0EyNFVUckdDY3FGUUV6QTZXSmVEWE1UZVVzaUgzYWx1RlFRSUlIZ3M5NA?oc=5",
+   "summary": "Precious metals retreat as Fed tightening outlook pressures prices AzerNews",
+   "published": 1798017120,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798018874,
+   "id": "583056648d48f6e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
