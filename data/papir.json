@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 109,
-   "coin": "BTC",
-   "direction": "long",
-   "entry": 47280,
-   "sl": 46681.297786781564,
-   "sl_initial": 46681.297786781564,
-   "tp1": 48178.053319827646,
-   "tp2": 48477.404426436864,
-   "tp": 48477.404426436864,
-   "qty": 0.030779481929471525,
-   "qty_open": 0.030779481929471525,
-   "risk_usd": 20.45,
-   "notional": 1455.25,
-   "entry_ts": 1798017673,
-   "checked": 1798035662,
-   "reason": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,30 (126 zpráv za 24 h); trend: cena 47 280 $ nad 50h průměrem 46 395 $; RSI 14: 56",
-   "quality": 92,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -14.56,
-   "last_price": 46840.1,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
-   "fees": 0.727627,
-   "slippage": 0.291051,
-   "funding": 0.0,
-   "funding_ts": 1798017673,
-   "trailing": false,
-   "atr": 399.13480881228855,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 20.45
-  },
-  {
    "id": 110,
    "coin": "SOL",
    "direction": "long",
@@ -72,15 +16,15 @@
    "risk_usd": 10.23,
    "notional": 634.82,
    "entry_ts": 1798017673,
-   "checked": 1798035662,
+   "checked": 1798036284,
    "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,40 (13 zpráv za 24 h); trend: cena 59,00 $ nad 50h průměrem 58,40 $; RSI 14: 53",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.56,
-   "last_price": 58.71,
+   "unrealized": -5.61,
+   "last_price": 58.52,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +72,15 @@
    "risk_usd": 16.98,
    "notional": 1191.99,
    "entry_ts": 1798025492,
-   "checked": 1798035662,
+   "checked": 1798036284,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.54,
-   "last_price": 7.629,
+   "unrealized": 12.06,
+   "last_price": 7.587,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -6811,6 +6755,68 @@
    "gross_pnl": -36.94,
    "pnl": -40.91,
    "r": -1.0
+  },
+  {
+   "id": 109,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 47280,
+   "sl": 46681.297786781564,
+   "sl_initial": 46681.297786781564,
+   "tp1": 48178.053319827646,
+   "tp2": 48477.404426436864,
+   "tp": 48477.404426436864,
+   "qty": 0.030779481929471525,
+   "qty_open": 0.0,
+   "risk_usd": 20.45,
+   "notional": 1455.25,
+   "entry_ts": 1798017673,
+   "checked": 1798035662,
+   "reason": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,30 (126 zpráv za 24 h); trend: cena 47 280 $ nad 50h průměrem 46 395 $; RSI 14: 56",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 46840.1,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
+   "fees": 1.44604,
+   "slippage": 0.578416,
+   "funding": 0.0,
+   "funding_ts": 1798017673,
+   "trailing": false,
+   "atr": 399.13480881228855,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 20.45,
+   "exit": 46681.297786781564,
+   "exit_ts": 1798036260,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.43,
+   "pnl": -20.45,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8848,14 +8854,14 @@
   ],
   [
    1798035076,
-   1991.73
+   1990.31
   ]
  ],
  "next_id": 112,
  "streak_reset": 1797930960,
  "pause_until": 1798017360,
  "equity_last": [
-  1798035662,
-  1991.73
+  1798036284,
+  1990.31
  ]
 }
