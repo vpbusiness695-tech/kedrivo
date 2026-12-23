@@ -16,15 +16,15 @@
    "risk_usd": 40.9,
    "notional": 2853.59,
    "entry_ts": 1798017673,
-   "checked": 1798023071,
+   "checked": 1798023693,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment XRP +0,49 (17 zpráv za 24 h); trend: cena 0,7720 $ nad 50h průměrem 0,7571 $; RSI 14: 59",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -14.75,
-   "last_price": 0.7685,
+   "unrealized": -20.67,
+   "last_price": 0.7669,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 20.45,
    "notional": 1455.25,
    "entry_ts": 1798017673,
-   "checked": 1798023071,
+   "checked": 1798023693,
    "reason": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,30 (126 zpráv za 24 h); trend: cena 47 280 $ nad 50h průměrem 46 395 $; RSI 14: 56",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.41,
-   "last_price": 47267.2,
+   "unrealized": -3.03,
+   "last_price": 47214.5,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 10.23,
    "notional": 634.82,
    "entry_ts": 1798017673,
-   "checked": 1798023071,
+   "checked": 1798023693,
    "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,40 (13 zpráv za 24 h); trend: cena 59,00 $ nad 50h průměrem 58,40 $; RSI 14: 53",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.2,
-   "last_price": 58.93,
+   "unrealized": -1.52,
+   "last_price": 58.9,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -163,8 +163,8 @@
      "why": "BTC za 4 h +0.2 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.23
@@ -8774,14 +8774,14 @@
   ],
   [
    1798023071,
-   2027.86
+   2020.0
   ]
  ],
  "next_id": 111,
  "streak_reset": 1797930960,
  "pause_until": 1798017360,
  "equity_last": [
-  1798022399,
-  2034.95
+  1798023693,
+  2020.0
  ]
 }
