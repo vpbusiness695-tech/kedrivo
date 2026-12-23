@@ -1,82 +1,5 @@
 {
  "articles": {
-  "d03fdc5c998cec2f": {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "published": 1797877920,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797878464,
-   "id": "d03fdc5c998cec2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f09c830da8fe098a": {
-   "title": "Solana Plans a Quantum-Safe Upgrade for February. How Far Behind Is Ethereum? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXBfMFN0TWJ6RUFLUkhtZWVSSVVlWHUtLWh5YTh6VVJkZFFCSVdMUHdCcDN1RUwtM2JXUFZ6aG0tTzBCZEVWZHIwNlNqU0FDOEZOSVN5UXJuUEMtM0RDbWpOVmxvRmkwTFBzN0xhNTFnN3g2dy0tc1FOVHY1YWx3bkg1Y1ppc09tZHoyZlI0U2VJLU13QU1MMVdPQTlRYy1lYVlTdHJRNnFWMlU0ZW8xOU85bXFpb3lWWml3SExSNVJaV1ZBeEJFLWhlSzE1MnM?oc=5",
-   "summary": "Solana Plans a Quantum-Safe Upgrade for February. How Far Behind Is Ethereum? 24/7 Wall St.",
-   "published": 1797877920,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797878464,
-   "id": "f09c830da8fe098a",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "59f51a44de59983f": {
-   "title": "Litecoin rose nearly 25% from Dec. 6 to Dec. 20, but remained below its Nov. 30 closing price. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS1NHSURkWFlEZVR2VWJjeVBLRXlpV21xZTZSYjRIQnpxM2toLVBzOUMzclE5emxIZzNzYnBsbF9qOXI3NDdodnlPUlRtTVNnS3NoT01HeTVLSUdJYThLSU5FZmhWa2NtQU04dVRTT2pZTWd5THFieXB3UWtRbDlRMlAxY1lKUTJB?oc=5",
-   "summary": "Litecoin rose nearly 25% from Dec. 6 to Dec. 20, but remained below its Nov. 30 closing price. Pluang",
-   "published": 1797878009,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797878464,
-   "id": "59f51a44de59983f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "32ef964c74ec17ca": {
-   "title": "Pompliano Warns AI Industry Is 'Speed Running' Crypto's Regulatory Capture Playbook - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LdlBQeGFZdk15cGp4aU5pVU9QMk5jLUs2Qll6TWtVd3JjX0NmczY5Ri1pWXViLXN5ZHctRFlieHY5bmFYQ3hONS0yS290M0JSTTYyMUIyTXlOV1BPMmtPVjZibENQRU9vRGZ6ZF9GcjJJLWVhN0E?oc=5",
-   "summary": "Pompliano Warns AI Industry Is 'Speed Running' Crypto's Regulatory Capture Playbook BigGo Finance",
-   "published": 1797878100,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797878464,
-   "id": "32ef964c74ec17ca",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c63eb579e67f9e48": {
    "title": "Congress Passes War and Death Contracts Bill for Registered Markets",
    "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
@@ -90,42 +13,6 @@
    "words": [
     "war"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c41033521bc13d6": {
-   "title": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXFVWGkxMWlVYW41WkVnMWxTbkV5RW5UZ2hXdHhodTh1d3NabVUtWklpNVNPanFaYjBHbVgzcEwycjQ0Nk10a3hESkVhNERMbGJTcmxTLVIwSFE4ZXBBekp6clI1U3J4SjJyaTJaeGExY3A2RFdja3oxT3NSLWFzbGtFamwxaFVGRUU4bmNpdUJVQ015Umo0ZExfVWs?oc=5",
-   "summary": "Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks Bitcoin News",
-   "published": 1797878157,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797879069,
-   "id": "9c41033521bc13d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "124448624b3eef9f": {
-   "title": "Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUk8yYi1XMk52dnJBV1lIS0dUaWtadm0zZXRrbEc4TVhBdWd6Yk5IMUN3MDhTR2lUX1pWbjBpZzBsWDRKWGJOVWdoLWg3NDd3UmNVelU3djYxSGk3TkhJVGVKLVJxQlMwUUthckZGS2R1QU9YVm5jQk9FOURFM01TS3ZSOWVGbnlObGJkcW1GaGhaZ2ZWeDFFQXVXaFBpaUk?oc=5",
-   "summary": "Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care Benzinga",
-   "published": 1797878464,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797879069,
-   "id": "124448624b3eef9f",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -789,23 +676,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f55ac9a396d378a8": {
-   "title": "The Fed Now Pays Banks 4.15% on Their Reserves - Is Your Savings Rate Anywhere Close? - FinanceBuzz",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tSHRsaGtlU1hFWnNZSUtYMzQ4dHd4SlgySVRlU1g3XzlHWXAwakh0NFJaa3ZTR2E4RzV3ZHlTVU5ESnoybnljeklFMG9lcWhNMUtHekNTOGVpVnFWS2JKUzh0ODZlbmdRMGNkZg?oc=5",
-   "summary": "The Fed Now Pays Banks 4.15% on Their Reserves - Is Your Savings Rate Anywhere Close? FinanceBuzz",
-   "published": 1797878100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797882581,
-   "id": "f55ac9a396d378a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -2788,27 +2658,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "68c2f88ffaed1dfe": {
-   "title": "Ripple's RLUSD Gains Edge Over Tether With New Dubai Rules - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHVia2poS3BlbENndmQwT3RwX21PajN6Tzg4cmp4emwzaWtPVXJlWHNvZ25UY1hiTVpfWFZDeEpKQ1hCek9nZGttWlUyOWFmN05tWVkydGJYZ1FUSUlMOEhBOUZmNktneDRzNEMtMUZEZ1ZnU3BaVkNDTXYzM2UzR0ZnbWV6a2NsRXQwRzdHWl9ieHBDOTZ6VExyRUFUdjVILU9BZHFvRVdrV1Z5SlJVc3JHeUpuMzA?oc=5",
-   "summary": "Ripple's RLUSD Gains Edge Over Tether With New Dubai Rules TradingView",
-   "published": 1797878038,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797889655,
-   "id": "68c2f88ffaed1dfe",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "28e3f43f9ff9cce9": {
    "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10MkppMlZpX1pCNTc5Q3RsaF9nangzZWxlMXFoamZKejRxSmdYX0hiU285d1o3NmpwdU14a2ZubUhCNTQ4eXpacENLaEtuUk91SURaelJrdGhqM0loRTlxcHZPT3Z0elhaY242TE9zOTNKRHJvak5KRkR4SVdEZw?oc=5",
@@ -4686,26 +4535,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "34665f695b7dca9a": {
-   "title": "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPay1jYk51TUZZOVBxZUJNQURMa1J0OHhWTk00ZDdyd1dVWE9rMmY3MV9rV1VRdUwxNnFWQjBWT1JJblNLTG91cGVyQmMzREJxNk12X0ktS0VkSEg5ZWNGNDRGZm1GSGpDcDJoZUpuanBESHdZTlBnbGM1S2Q0RHZFQU9WTk5tc1FWeDR3S2YxWGk2aUdyU3AxUmQ4cEs?oc=5",
-   "summary": "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook Nasdaq",
-   "published": 1797878400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797898870,
-   "id": "34665f695b7dca9a",
-   "score": -0.966,
-   "words": [
-    "hawkish",
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "a9b06271ed9cc022": {
@@ -29930,7 +29759,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c347caf08461b5c2": {
    "title": "Gemini expands prediction market business as crypto trading slows",
@@ -31862,7 +31691,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "406f5890528386de": {
    "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
@@ -32849,7 +32678,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "2b56d52384ce8893": {
    "title": "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh’s Fed Cuts Rates 3 Points. We Ran The Math - Yahoo Finance",
@@ -33316,7 +33145,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fb4662f351c780a7": {
    "title": "Zcash rallies 15% as Anthropic research puts quantum-resistant crypto in focus",
@@ -38792,7 +38621,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "61de75f913666981": {
    "title": "1 WIFC to XRP - dogwifhat classic to Ripple Live Exchange Rate - Bleap",
@@ -39639,7 +39468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f1559f7a8eab2045": {
    "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold? - Livemint",
@@ -58989,7 +58818,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a236f8f4b28415c": {
    "title": "IGBH: Hedged Corporate Bonds For A Hiking Fed (Rating Upgrade) - Seeking Alpha",
@@ -59692,7 +59521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2550ab824c294083": {
    "title": "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
@@ -59830,7 +59659,148 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 3
+  },
+  "ecc8c4fc2835f253": {
+   "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
+   "link": "https://bitcoinist.com/tron-trx-price-usdt-network-fees/",
+   "summary": "TRON had 1.91 billion fewer USDT on December 23 than it did a week earlier. Its users still paid almost exactly the same amount to use the network. TRX even managed to climb back above 28 cents.",
+   "published": 1798050993,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798051269,
+   "id": "ecc8c4fc2835f253",
+   "score": -0.38,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "435dc7de227f9b26": {
+   "title": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORXQ2RGt1dVBJNmEzQ3ctdEpVcXdULWV3VGdZb0xfY2VhSWQ0cTZwcFAzTWktX2lpZEFNNHBFbGVhSFI1WE53VGZOcFFBTzFVSWZJeEtFbzZZcGRWb0hFOG5xODVMaUxhRXVVbkl5WEJ5aXAxaUQ0TXRUUmIxMFZQMGRpRXpwTWxETVlVRHdPLVB4UHVRcFdZVFc2ZUZRTVlXbE1JWTVHczFVLU9pY3NWSlhvbDZvOUxqeTZjbDNhOV9wYzV1LWwwUUJYdmpqZw?oc=5",
+   "summary": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 TradingView",
+   "published": 1798050044,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798051269,
+   "id": "435dc7de227f9b26",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 2
+  },
+  "9771255c1e678608": {
+   "title": "Bitcoin Rallies 5% Despite Hotter-Than-Expected U.S. Inflation; Odds of January Rate Hike Climb to 85% - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZMU9RZkk3emFUWDVBU19yTHhXcHUxYm56a1R1Z1BnZjhHVEdpbjdPVHdKN2VFdzkyN3RIdWd3SHRzUU1xUWY0TFBQRlY2M1A3Ukl5Mw?oc=5",
+   "summary": "Bitcoin Rallies 5% Despite Hotter-Than-Expected U.S. Inflation; Odds of January Rate Hike Climb to 85% bloomingbit",
+   "published": 1798050026,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798051269,
+   "id": "9771255c1e678608",
+   "score": -0.809,
+   "words": [
+    "hotter-than-expected",
+    "rallies",
+    "rate hike"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6153a10a33f624a1": {
+   "title": "Bank of America Patent and BlackRock Study Put XRP Ledger Back in Institutional Spotlight - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FVE9Lczg1ZnBOQi12dlh6WWYyd3FXMmxLUzMxakI2aHlySlhLZHh2dEVCYVNfdTgxN2pHTEdtaTY5Y2pDOEVDcFIwRW9BQS1peDFvN0NTT2JObGMzaGxwX0dGeU15dFo3QkRIUWdFRHNXSDNuZlE?oc=5",
+   "summary": "Bank of America Patent and BlackRock Study Put XRP Ledger Back in Institutional Spotlight BigGo Finance",
+   "published": 1798041900,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798051269,
+   "id": "6153a10a33f624a1",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0eea802eceed358": {
+   "title": "XRP Wallets Top Record 8.44 Million Even as Token Sheds 60% of Its Value - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HOXNBYXo5SlE2Mk9XQXBxOFRSbUZRdW12UlFSMDZIUzlBemoxV0dKWm5MWFFFd2NmS0drOGlkSEM1WWttc1dUMEdsLU1VbnprcXdwMFB4RnVsRUd5TnRsVkJuVERqQlhmSF82ZG9ZWXhRUkZxbXc?oc=5",
+   "summary": "XRP Wallets Top Record 8.44 Million Even as Token Sheds 60% of Its Value BigGo Finance",
+   "published": 1798041300,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798051269,
+   "id": "e0eea802eceed358",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6300a8f4570226d9": {
+   "title": "Fed’s preferred inflation gauge rises more than expected, bolstering rate-hike bets - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zTU1TMmJZN0l6MXdQR1R5ZzhMMzg3NmRocGQyRWk4YTlLYWJlRmpqZEE5OENBRUFxZktHT1oyV19odmphNEM0ME5fUmp4eGthTk9CR2JQblFJUWM0aC1QM2tpd1pQSzIteWVib1Y0SQ?oc=5",
+   "summary": "Fed’s preferred inflation gauge rises more than expected, bolstering rate-hike bets International Business Times",
+   "published": 1798050994,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798051269,
+   "id": "6300a8f4570226d9",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13a8416d18fbf6c3": {
+   "title": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1dVV1FnNkxKamk0YkpYRDJ5UWFuVjBqLTBXckgtSllNMHliVElueEZfQmtsU0xrd19Rd3RGT1BNSmlUUFZfYjZVUFdZSjZveUl5b3ZDaHg0cmpmVFF5eWFIMGlySkVFY1l6alhqVXhSVi16RnpvV1lSR0tvX1JaUGRn?oc=5",
+   "summary": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market AOL.com",
+   "published": 1798049101,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798051269,
+   "id": "13a8416d18fbf6c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
