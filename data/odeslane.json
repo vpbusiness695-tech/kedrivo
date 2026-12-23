@@ -8,8 +8,6 @@
  "navrh-AVAX-long": 1797092464,
  "navrh-ADA-short": 1797834686,
  "navrh-DOGE-long": 1797682637,
- "zpravy-7a049adc1d1f6e12": 1796203870,
- "zprava-7a049adc1d1f6e12": 1796203870,
  "zpravy-874da4f18c09f3af": 1796204454,
  "zprava-874da4f18c09f3af": 1796204454,
  "zprava-dc098d12d4835ebb": 1796204454,
@@ -2047,7 +2045,7 @@
  "zprava-3c5766ed3ed5e1f2": 1796844676,
  "zpravy-08b8cbd18d6adbf9": 1796845260,
  "zprava-08b8cbd18d6adbf9": 1796845260,
- "navrh-BTC-long": 1797695396,
+ "navrh-BTC-long": 1798018290,
  "zpravy-a994d3440237a5b2": 1796846484,
  "zprava-a994d3440237a5b2": 1796846484,
  "zpravy-1a244b96fda0112d": 1796847060,
@@ -4899,5 +4897,7 @@
  "zprava-1a89ef29a28733af": 1798015870,
  "zpravy-944e495d8833fc4b": 1798017673,
  "zprava-944e495d8833fc4b": 1798017673,
- "zprava-ae79b8a4a562a736": 1798017673
+ "zprava-ae79b8a4a562a736": 1798017673,
+ "zpravy-c49d341d7f722ab5": 1798018290,
+ "zprava-c49d341d7f722ab5": 1798018290
 }
