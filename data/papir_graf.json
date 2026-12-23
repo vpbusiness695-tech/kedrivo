@@ -16,15 +16,15 @@
    "risk_usd": 20.03,
    "notional": 1017.35,
    "entry_ts": 1797993082,
-   "checked": 1797999076,
+   "checked": 1797999605,
    "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net“; sentiment LTC +0,04 (2 zpráv za 24 h); trend: cena 41,36 $ pod 50h průměrem 41,91 $; RSI 14: 39",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.66,
-   "last_price": 41.48,
+   "unrealized": -3.91,
+   "last_price": 41.49,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7441,14 +7441,14 @@
   ],
   [
    1797999076,
-   1999.26
+   1999.01
   ]
  ],
  "next_id": 95,
  "streak_reset": 1797906240,
  "pause_until": 1797992640,
  "equity_last": [
-  1797998497,
-  1999.26
+  1797999605,
+  1999.01
  ]
 }
