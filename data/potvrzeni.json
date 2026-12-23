@@ -43,12 +43,10 @@
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1797954674,
-   "until": 1797961874,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1797997268,
+   "until": 1798004468,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
