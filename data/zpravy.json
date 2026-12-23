@@ -1,46 +1,5 @@
 {
  "articles": {
-  "92301d93e32f5391": {
-   "title": "Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHloNTdaLXZmSWpTWnZOckxrbThZYWgxNERRbFBJTWtZamRIeTNYbG0zbm1kOTNWY0pfY0E4MmFUd25TREZ0ZS1LYkJITUhIYUV4YUJGVklZVUc5bkN2T0ZHa2k5aXFHZVVwaG1JUGNad0t0SG1VMk8zUFM2Vmo2SW5UQzlHa0t6VUtpYzVJYl8xU3JucFNiQllR?oc=5",
-   "summary": "Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds Traders Union",
-   "published": 1797877300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797877882,
-   "id": "92301d93e32f5391",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a5b65d0fc3b5620": {
-   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-   "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-   "published": 1797877601,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797878464,
-   "id": "0a5b65d0fc3b5620",
-   "score": -0.482,
-   "words": [
-    "decline",
-    "losses"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d03fdc5c998cec2f": {
    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
@@ -589,23 +548,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e124e39cb01f746b": {
-   "title": "Coinbase CEO Brian Armstrong says most crypto tokens are noise - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2WU1nVVRtRHZ1ZTV0YmduYjZfNUdaYmpxZzN4ZGUyc3h6dG53SkxMelZEQmpGcUFFazloc25GQTA1NnlmT19hTWJ2SVZ6dXVCcE5MajJGakpYbFpjZWZtOUlYaXJBZjBiblR1OHNibEVSMEdvX2p5Vm53cS0?oc=5",
-   "summary": "Coinbase CEO Brian Armstrong says most crypto tokens are noise Quartz",
-   "published": 1797877582,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797882067,
-   "id": "e124e39cb01f746b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "6a041a96622739d6": {
    "title": "Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance",
@@ -3263,25 +3205,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "999adeaacb568cf8": {
-   "title": "Bitcoin Price Explained: A Guide for Abilene Readers - Abilene Reporter-News",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHo1TkoyT2NDSHBEekx0ZGx1WVA5SFVNRTd4UnVkRU1DenFnMVc3QUNuLUUxNDI3VXlkV3J2MXhzUGNmd05yU3REMG1wLUY1bjNPYTk0UVZzOEdSX0N5ZXlHWXJFblc3Wmg3cEVSTC1BUnZhcGxmXzNQUWx5eWpwMkFSblZqZ2JRenpwRFhaWEt2eFFzeV9KNlAwS1NZOC1uVi14UENOcDN4bFhXOUlfR2NiLVhiR1pmbk9wUWtFVk5HazQ4ZU1zQkVUckJ5VE04bnR6Mw?oc=5",
-   "summary": "Bitcoin Price Explained: A Guide for Abilene Readers Abilene Reporter-News",
-   "published": 1797877380,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797891693,
-   "id": "999adeaacb568cf8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd0d003d89aaf8d7": {
    "title": "Coinbase CTO Responds To Bitcoin AI & Quantum Threats | Rob Witoff - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanFLekJ4dGpoWHRDTUpJSEM2UlgzUDB0MW42U2UxUkUxYVR2N1VmX1EyVmVSSkRWTlhOS2x5UHhLTmhpc0pheXQtWll3cFpvWWlYY2F0M2tmMEI4N1puQ3o2dXRrbkNkQ2VkSlE5Uy1GUkZDR05TaFB3SUktVmRTLWNvT0FQSHJwWU9yNk16SWxoX0I3bUZ1RmZFaWpWdw?oc=5",
@@ -4129,25 +4052,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1de6e45927330c93": {
-   "title": "Understanding Bitcoin Flux: How to Better Read Market Data - Times Herald",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM3lHdVRFR2lXMlk0dm96RkQwMnhUODJTUGotdXNoNkFmS3B0Sk5JWnZ0WnB2M1JIMTFNR3J0SU1TTjk5RnlwVW5sUkMwYkpxVWhRN3lJYld4V0VRUWVJakRsX0hxaW5mVkZHblQtdWd0V0VBaS1BZ3VUTXRSU2piZmJuUjZTY1pqVWlNOFFQTE40WGJHSXhkcGdfWWZNRFZ0UFhmY1dCcnN1QW9XYjRuOTF4eXM3WmN2XzhJMDdmZTA3MHlaOUx4SEhXQWJ4RFRzcjFJRDhlUmQ4WkdiWS1r?oc=5",
-   "summary": "Understanding Bitcoin Flux: How to Better Read Market Data Times Herald",
-   "published": 1797877860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797895272,
-   "id": "1de6e45927330c93",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "258b6430c4b03c01": {
    "title": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning - Bitcoin Magazine",
@@ -48721,7 +48625,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fbf1236e4e7f67ed": {
    "title": "Current price of Bitcoin for Dec. 23, 2026 - Fortune",
@@ -59085,7 +58989,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0a236f8f4b28415c": {
    "title": "IGBH: Hedged Corporate Bonds For A Hiking Fed (Rating Upgrade) - Seeking Alpha",
@@ -59524,7 +59428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "e018faa4960a6e9a": {
    "title": "Chainlink LINK (LINK-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -59747,6 +59651,186 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "82970a3e822af668": {
+   "title": "Bitcoin’s rally has a buyer problem - Curzio Research",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcjFza1lGblQ1MFJyQlZ4YmM3MHlVcGRoaWY5aG1WTmVuRlNZTFZxbFJPeDlLZWp1b0c3VUVzM1BFWmxrLU9oRUlTTkk2eTl6WUVKZnQyYkNid0M2NE5sM2ZHQVRGTEJ1LXI3WjI5aUJNVkRVMkE?oc=5",
+   "summary": "Bitcoin’s rally has a buyer problem Curzio Research",
+   "published": 1798050314,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798050711,
+   "id": "82970a3e822af668",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c00a709a4f0e7116": {
+   "title": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWtZaXhrRDlQalZWN194SkpkdlVoWENZaDBUUU5tZkJudjRTc1BqUkFkUFpnRHA3ampZZ1RFa1JSRGVvOUZmZ0NENUNTTHZxdjl4SUZZbEpRckh5bGZWRmo4UUNuVWdRS0tjaXVYLWlpN3I4OUw0YnNSclVTd0ZvZEM1Y0ZNcDIwWk1sYU8wMC03a1ROMmZ3c1hYdWI4RkdKenJWLXo3Zw?oc=5",
+   "summary": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 Seeking Alpha",
+   "published": 1798050044,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798050711,
+   "id": "c00a709a4f0e7116",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2550ab824c294083": {
+   "title": "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WZERBN0tyODA5SnUyV3NfMEJZMGFLWGJuUVMzSlNQZmF1cjFyRkc2RC1VaEtMbDRyVS0tQkNvZ0FmYUs2bXRrbzk5cnVVM1psWGJjcUVIbnBzZW5xQlo1Z0JjM0pveThOWXdsS3ZaUjFKSWUyMFRGR3hn?oc=5",
+   "summary": "Bitcoin gains 6.5% in a week as $50,000 rally fades Crypto News",
+   "published": 1798049766,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798050711,
+   "id": "2550ab824c294083",
+   "score": 0.929,
+   "words": [
+    "gains",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f8151eeb96661d1": {
+   "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaGRkU2piaTRoLXVCTWJObHFTcXV1WUQzWTM0bk9HNjJxRmlxNlc2VHNJQzVCMHUxeVllN0JGSEZTR3dCNUJWeFNXajkzLVFtLUpac3RzY1pPT1NOY2xHSDVUdEtqZWp0dk5veEhqWmdmUkVJMXVZNHdEVThmb3NpUmViclM4R3owYVNzbGRCcDhSTXc4T2FtYw?oc=5",
+   "summary": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default The Defiant",
+   "published": 1797987853,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798050711,
+   "id": "9f8151eeb96661d1",
+   "score": -0.918,
+   "words": [
+    "default",
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "82f40b02f57a5b67": {
+   "title": "Ripple Releases New Roadmap To Make XRP Ledger Quantum-Resistant By 2027 - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkdEZXZXTVR5d3ZlQU45MnpIcXBrRE1MN1N4N1ExdWFERS16blJER2hGdDVGYXZTNzFUbFRjU1hXTkV5RkpSWXNpRWNPOWt1UDh1R2lSNDFKbi0tX2NFei1OR1ZfdWoxVUgwTktHTFJEZEFPdTlYRUtNR191eHRlaVhMYS1lT3k4VDJzZHJrSlJoQmtLVVBPOUJR?oc=5",
+   "summary": "Ripple Releases New Roadmap To Make XRP Ledger Quantum-Resistant By 2027 CoinGape",
+   "published": 1798049668,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798050711,
+   "id": "82f40b02f57a5b67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "495ce0645d6205d1": {
+   "title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fajA3dnpHVFVfX1EyNXNJbk5xMmdRWi1URmJWaGU2SkJ3cXZhREw0bVVZRENoWUxFRzE2STJ1cEFjMk5ZQjQ2Z0MxUmY4Ty1MSm15R0Y5anM5MWR2Z0N3SW5YVWtOS2ZEUFhCRG9KdG5QODhELUhlUEtB?oc=5",
+   "summary": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume Kriptofoni",
+   "published": 1798048440,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798050711,
+   "id": "495ce0645d6205d1",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5883a31ba23435e1": {
+   "title": "Why Nvidia shares are rebounding on Wednesday? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQei0wUHhUX1I1ZHI5MWdTZTZZWWJyODFrTFdDY3dxZ0lVX0F6eXE2RC1SMHVYQmRNd09CVFdKeV9GUldmMUxOWHdkM3l4NzljSGJGNFNvQTNKdEx0RHRVWWdyRnYzb1p3a1VCYWZ0MUF6WEtibmdkN0o2VDRyRVJCSmpZelVmMjZQ?oc=5",
+   "summary": "Why Nvidia shares are rebounding on Wednesday? Invezz",
+   "published": 1798049392,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798050711,
+   "id": "5883a31ba23435e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da8bea71d8dd922e": {
+   "title": "Fed’s inflation gauge rises to three-year high, odds of rate hike grow - CFO Dive",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRklEVXFsVTY3YTlNMUltYjhNcEQyXzdsVXpiUnRrQWw0MWVrTkdiZFd0SERpWmkzbGt3cTlrZGN2MmoyelZHOHE4bjVfNjVOOXNaU0hWWFNLQTJyVkowX3RDN3EtN3NJQlV2OWFSUHJUdXNRbWVjRE5uM25uNU1SaEtzTG5CQVNQRmR4UW9pdzVrNnhOUUJfeWZSOFVfaWtVZXFaMTY5UzZidWN2dzFacDhqd0tYNzBHUVE?oc=5",
+   "summary": "Fed’s inflation gauge rises to three-year high, odds of rate hike grow CFO Dive",
+   "published": 1798050068,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798050711,
+   "id": "da8bea71d8dd922e",
+   "score": -0.588,
+   "words": [
+    "rate hike",
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3bd6693ad7603fd7": {
+   "title": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNa2ZDdkZycXYzR0duenlISEVUSzR3Z0FwMnVIdXZEbzR6Z0dDOVJTeDNKcDNKNE5Rdy1lNDN1Y2ZqRzhsdncxa0xDY0wtTGtLSlo5RTNXMUVfMldNZFlqNnUtRnZLVkdjNEtDdnV1OEt1SXVuRDctTHFWeVFtNG04T210b2RsazhubjNKUXZtVksyQjAyX3RYdWdmRUdDTmt1cTg1NVdZd2UzWVpRQTNfWklnUjBvMHc5MDdmLTk1UEhvQXpDNFpEckJsOFlXNXl2NDJUelRWb2QxRUhDYzRPUV9naUcxcTM4X3RYaHJMbXM0X3lMdVVRc3p5OEg3RFoxWFloLThId3B6WDI0STZRQlNZYlUxdzQ?oc=5",
+   "summary": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market The Globe and Mail",
+   "published": 1798049450,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798050711,
+   "id": "3bd6693ad7603fd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
