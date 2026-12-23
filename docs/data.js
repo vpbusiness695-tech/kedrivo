@@ -1,19 +1,19 @@
 window.KEDRIVO = {
-"generated":1798039265,
-"generated_text":"23. 12. 2026 16:21",
+"generated":1798039890,
+"generated_text":"23. 12. 2026 16:31",
 "url":"https://vpbusiness695-tech.github.io/kedrivo/",
 "risk":{
-"score":36,
-"level":"yellow",
-"emoji":"🟡",
-"label":"Střední",
-"popis":"zvýšená volatilita nebo smíšené zprávy – poloviční pozice",
+"score":34,
+"level":"green",
+"emoji":"🟢",
+"label":"Nízké",
+"popis":"klidný trh, neutrální až pozitivní zprávy",
 "components":[
 {
 "nazev":"Volatilita za poslední hodiny (14 h)",
 "body":0.0,
 "max":20,
-"hodnota":"0,62× běžné úrovně (ATR BTC 0,94 %, ETH 0,89 %)",
+"hodnota":"0,62× běžné úrovně (ATR BTC 0,94 %, ETH 0,90 %)",
 "popis":"Průměrný hodinový pohyb BTC/ETH za 14 h dělený průměrem za 30 dní; 1× = normál, 2,5× a víc = bouře."
 },
 {
@@ -27,14 +27,14 @@ window.KEDRIVO = {
 "nazev":"Sentiment zpráv",
 "body":0.0,
 "max":20,
-"hodnota":"+0,04 z 314 událostí (kladné 32 %, záporné 27 %)",
+"hodnota":"+0,04 z 315 událostí (kladné 32 %, záporné 27 %)",
 "popis":"Negativní nálada zvyšuje riziko; smíšené zprávy (aspoň 35 % silně kladných i záporných) přidají 5 bodů."
 },
 {
 "nazev":"Náhlý pohyb ceny (1 h)",
-"body":6.8,
+"body":4.9,
 "max":15,
-"hodnota":"1,35 % (DOGE)",
+"hodnota":"0,97 % (DOGE)",
 "popis":"Největší hodinová změna ze všech sledovaných mincí; nad 3 % u BTC/ETH = vysoké riziko."
 },
 {
@@ -53,9 +53,9 @@ window.KEDRIVO = {
 },
 {
 "nazev":"Likvidace a funding (OKX)",
-"body":1.3,
+"body":1.2,
 "max":10,
-"hodnota":"likvidace 1 h 9,3 mil. $, 24 h 103,6 mil. $; funding max +0,010 %",
+"hodnota":"likvidace 1 h 8,4 mil. $, 24 h 103,6 mil. $; funding max +0,010 %",
 "popis":"Likvidace za hodinu nad 50,0 mil. $ = maximum; extrémní funding (|x| ≥ 0,05 %) přidá 3 body."
 }
 ],
@@ -135,18 +135,18 @@ window.KEDRIVO = {
 },
 "stats":{
 "papir":{
-"equity":1989.9,
+"equity":1986.0200000000002,
 "realized":-26.36000000000001,
-"unrealized":16.26,
-"pnl_hour":4.2000000000000455,
-"pnl_day":-55.319999999999936,
-"pnl_total":-10.099999999999909,
+"unrealized":12.38,
+"pnl_hour":-3.8799999999998818,
+"pnl_day":-59.19999999999982,
+"pnl_total":-13.97999999999979,
 "trades":110,
 "wins":45,
 "losses":65,
 "winrate":40.909090909090914,
 "max_dd":8.75756447899866,
-"cur_dd":8.564575493155777,
+"cur_dd":8.742860556267766,
 "avg_r":-0.07863636363636364,
 "avg_win":21.861777777777778,
 "avg_loss":-15.540615384615384,
@@ -171,72 +171,72 @@ window.KEDRIVO = {
 "open":0
 },
 "odmitnute":{
-"equity":437.3199999999998,
+"equity":419.80999999999983,
 "realized":-1612.0600000000002,
-"unrealized":49.379999999999995,
-"pnl_hour":18.909999999999798,
-"pnl_day":-240.1400000000002,
-"pnl_total":-1562.6800000000003,
+"unrealized":31.87,
+"pnl_hour":-17.51000000000016,
+"pnl_day":-257.6500000000002,
+"pnl_total":-1580.19,
 "trades":336,
 "wins":121,
 "losses":215,
 "winrate":36.01190476190476,
 "max_dd":84.82460454529857,
-"cur_dd":83.32704265840111,
+"cur_dd":83.99461670727013,
 "avg_r":-0.18169642857142856,
 "avg_win":25.005454545454544,
 "avg_loss":-21.57079069767442,
 "open":3
 },
 "papir_graf":{
-"equity":1919.5700000000002,
+"equity":1911.96,
 "realized":-86.57,
-"unrealized":6.14,
-"pnl_hour":5.080000000000155,
-"pnl_day":-83.34999999999991,
-"pnl_total":-80.42999999999984,
+"unrealized":-1.47,
+"pnl_hour":-7.6099999999999,
+"pnl_day":-90.96000000000004,
+"pnl_total":-88.03999999999996,
 "trades":97,
 "wins":40,
 "losses":57,
 "winrate":41.23711340206185,
-"max_dd":23.01112715193971,
-"cur_dd":22.806841167647207,
+"max_dd":23.112868006321605,
+"cur_dd":23.112868006321605,
 "avg_r":-0.03237113402061856,
 "avg_win":27.391000000000002,
 "avg_loss":-20.740526315789474,
 "open":1
 },
 "papir_denni":{
-"equity":2070.03,
+"equity":2066.71,
 "realized":46.22,
-"unrealized":23.81,
-"pnl_hour":2.1100000000001273,
-"pnl_day":28.210000000000264,
-"pnl_total":70.0300000000002,
+"unrealized":20.490000000000002,
+"pnl_hour":-3.3200000000001637,
+"pnl_day":24.8900000000001,
+"pnl_total":66.71000000000004,
 "trades":3,
 "wins":3,
 "losses":0,
 "winrate":100.0,
 "max_dd":2.7120684132361417,
-"cur_dd":0.3235825207656097,
+"cur_dd":0.48344769471529864,
 "avg_r":0.6666666666666666,
 "avg_win":15.406666666666666,
 "avg_loss":null,
 "open":3
 },
 "stin_posuvny":{
-"equity":1818.01,
+"equity":1806.52,
 "realized":-204.39000000000001,
-"unrealized":22.400000000000002,
-"pnl_hour":9.279999999999973,
-"pnl_day":-138.67000000000007,
-"pnl_total":-181.99,
+"unrealized":10.91,
+"pnl_hour":-11.490000000000009,
+"pnl_day":-150.16000000000008,
+"pnl_total":-193.48000000000002,
 "trades":200,
 "wins":82,
 "losses":118,
 "winrate":41.0,
-"max_dd":29.250032270556346,
-"cur_dd":28.887037406464287,
+"max_dd":29.33647824573345,
+"cur_dd":29.33647824573345,
 "avg_r":-0.05605,
 "avg_win":23.16768292682927,
 "avg_loss":-17.831694915254236,
@@ -248,16 +248,16 @@ window.KEDRIVO = {
 "sym":"BTC",
 "name":"Bitcoin",
 "paper":true,
-"price":46237,
-"change1h":-1.305060578376216,
-"change24h":2.0474301474707834,
-"sma50":46785.85400000001,
-"rsi":32.073566025193216,
+"price":46294,
+"change1h":-0.8674685379375546,
+"change24h":2.0425409887026706,
+"sma50":46786.994000000006,
+"rsi":32.945695728924676,
 "atr_h":434.94873154124514,
-"atr_h_pct":0.9406941011338217,
-"atr_d_pct":5.3785709568731255,
+"atr_h_pct":0.9395358611078004,
+"atr_d_pct":5.371948531838741,
 "stale":false,
-"sentiment":0.247,
+"sentiment":0.261,
 "news_n":117,
 "top":{
 "title":"Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
@@ -276,33 +276,33 @@ window.KEDRIVO = {
 "macro":false,
 "big":true
 },
-"status":"short by prošel, ale je blokován",
-"quality":60,
+"status":"bez návrhu – nejlepší long skóre 53: cena je pod 50h průměrem, skóre kvality 53 < 60",
+"quality":53,
 "suggestion":null,
 "sizing":{
 "sl_dist":652.4230973118677,
-"sl_pct":1.4110411517007324,
-"risk_usd":9.65075,
-"qty":0.013465570284115063,
-"notional":622.6075732266281,
-"quality_factor":0.5
+"sl_pct":1.4093037916617006,
+"risk_usd":38.603,
+"qty":0.053856284565656144,
+"notional":2493.2228376824855,
+"quality_factor":1.0
 }
 },
 {
 "sym":"ETH",
 "name":"Ethereum",
 "paper":true,
-"price":1491.45,
-"change1h":-1.0587696777917155,
-"change24h":1.8800439441908763,
-"sma50":1511.0982000000001,
-"rsi":32.23726205686725,
-"atr_h":13.271049217848086,
-"atr_h_pct":0.8898085231049035,
-"atr_d_pct":5.530350579870225,
+"price":1490.27,
+"change1h":-0.703610668763277,
+"change24h":1.5557783761145934,
+"sma50":1511.0746,
+"rsi":31.672915271305783,
+"atr_h":13.355334932133804,
+"atr_h_pct":0.8961688104929848,
+"atr_d_pct":5.5347295270974035,
 "stale":false,
-"sentiment":0.273,
-"news_n":45,
+"sentiment":0.296,
+"news_n":46,
 "top":{
 "title":"Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
 "link":"https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
@@ -323,15 +323,15 @@ window.KEDRIVO = {
 "macro":false,
 "big":false
 },
-"status":"bez návrhu – nejlepší long skóre 39: cena je pod 50h průměrem, skóre kvality 39 < 60",
-"quality":39,
+"status":"bez návrhu – nejlepší long skóre 45: cena je pod 50h průměrem, skóre kvality 45 < 60",
+"quality":45,
 "suggestion":null,
 "sizing":{
-"sl_dist":19.906573826772128,
-"sl_pct":1.3347127846573554,
-"risk_usd":19.3015,
-"qty":0.8781124815783705,
-"notional":1309.6608606500608,
+"sl_dist":20.033002398200708,
+"sl_pct":1.3442532157394773,
+"risk_usd":38.603,
+"qty":1.746318753512011,
+"notional":2602.4864487963446,
 "quality_factor":1.0
 }
 },
@@ -339,17 +339,17 @@ window.KEDRIVO = {
 "sym":"SOL",
 "name":"Solana",
 "paper":true,
-"price":58.03,
-"change1h":-1.116633978185333,
-"change24h":1.5420699679998344,
-"sma50":58.752691999999996,
-"rsi":34.77004246007215,
+"price":58.21,
+"change1h":-0.6792576452742893,
+"change24h":1.6125851820302048,
+"sma50":58.782636000000004,
+"rsi":37.000617582057444,
 "atr_h":0.604285273881258,
-"atr_h_pct":1.0413325415841082,
-"atr_d_pct":5.8729668139647275,
+"atr_h_pct":1.0381124787515168,
+"atr_d_pct":5.85480611947042,
 "stale":false,
-"sentiment":0.224,
-"news_n":20,
+"sentiment":0.277,
+"news_n":21,
 "top":{
 "title":"Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
 "link":"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWdlQ3lOQkVYS0NHNXE2dnZQZDlDSVhFbmJJX0NHMzlOUW1nQk5vWk5JNzR4cjM4RHpGOG84QjB2Z1A3VVdqUk5KaUN1Y250OTRnUnAwRVdyUjE3Vk8wNVZCdzdZSDJ3NnFPSXlqRnpyZFBBYm1hc29sYy1xU05jdVREbEswMHZj?oc=5",
@@ -368,15 +368,15 @@ window.KEDRIVO = {
 "macro":false,
 "big":false
 },
-"status":"bez návrhu – nejlepší long skóre 36: zprávy nepodporují long (sentiment +0,22), cena je pod 50h průměrem, skóre kvality 36 < 60",
-"quality":36,
+"status":"bez návrhu – nejlepší long skóre 44: cena je pod 50h průměrem, skóre kvality 44 < 60",
+"quality":44,
 "suggestion":null,
 "sizing":{
 "sl_dist":0.9064279108218869,
-"sl_pct":1.5619988123761621,
-"risk_usd":19.3015,
-"qty":19.555022828294682,
-"notional":1134.7779747259403,
+"sl_pct":1.557168718127275,
+"risk_usd":38.603,
+"qty":39.100063019929756,
+"notional":2276.014668390111,
 "quality_factor":1.0
 }
 },
@@ -384,17 +384,17 @@ window.KEDRIVO = {
 "sym":"XRP",
 "name":"XRP",
 "paper":true,
-"price":0.7548,
-"change1h":-0.49331480656311655,
-"change24h":2.213047146211013,
-"sma50":0.7619862399999999,
-"rsi":36.568787645378045,
+"price":0.75751,
+"change1h":-0.10431213990222954,
+"change24h":2.459479824134276,
+"sma50":0.76240306,
+"rsi":39.5893767254385,
 "atr_h":0.006727223615310771,
-"atr_h_pct":0.891259090528719,
-"atr_d_pct":5.288070090691568,
+"atr_h_pct":0.8880706017492536,
+"atr_d_pct":5.269151964269773,
 "stale":false,
-"sentiment":0.29,
-"news_n":20,
+"sentiment":0.213,
+"news_n":21,
 "top":{
 "title":"Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
 "link":"https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
@@ -415,15 +415,15 @@ window.KEDRIVO = {
 "macro":false,
 "big":false
 },
-"status":"bez návrhu – nejlepší long skóre 40: cena je pod 50h průměrem, skóre kvality 40 < 60",
+"status":"bez návrhu – nejlepší long skóre 40: zprávy nepodporují long (sentiment +0,21), cena je pod 50h průměrem, skóre kvality 40 < 60",
 "quality":40,
 "suggestion":null,
 "sizing":{
 "sl_dist":0.010090835422966156,
-"sl_pct":1.3368886357930785,
-"risk_usd":19.3015,
-"qty":1732.5536682203065,
-"notional":1307.7315087726874,
+"sl_pct":1.3321059026238804,
+"risk_usd":38.603,
+"qty":3463.9276630702984,
+"notional":2623.959844052382,
 "quality_factor":1.0
 }
 },
@@ -431,14 +431,14 @@ window.KEDRIVO = {
 "sym":"BNB",
 "name":"BNB",
 "paper":true,
-"price":445.9,
-"change1h":-0.6266825937349618,
-"change24h":0.9176703729334147,
-"sma50":449.94932,
-"rsi":36.76418063984202,
+"price":446.35,
+"change1h":-0.39609483960948433,
+"change24h":0.9917342767013252,
+"sma50":449.95832,
+"rsi":38.341977511699355,
 "atr_h":3.3815537676579175,
-"atr_h_pct":0.7583659492392728,
-"atr_d_pct":4.517503793293871,
+"atr_h_pct":0.7576013817985701,
+"atr_d_pct":4.512949347887839,
 "stale":false,
 "sentiment":0.613,
 "news_n":5,
@@ -458,30 +458,30 @@ window.KEDRIVO = {
 "macro":false,
 "big":false
 },
-"status":"bez návrhu – nejlepší long skóre 58: cena je pod 50h průměrem, skóre kvality 58 < 60",
-"quality":58,
+"status":"bez návrhu – nejlepší long skóre 63: cena je pod 50h průměrem",
+"quality":63,
 "suggestion":null,
 "sizing":{
 "sl_dist":5.072330651486876,
-"sl_pct":1.1375489238589092,
+"sl_pct":1.136402072697855,
 "risk_usd":19.3015,
-"qty":3.3903678758779296,
-"notional":1511.7650358539688,
-"quality_factor":1.0
+"qty":3.3899927344042777,
+"notional":1513.1232570013494,
+"quality_factor":0.5
 }
 },
 {
 "sym":"DOGE",
 "name":"Dogecoin",
 "paper":true,
-"price":0.04830674,
-"change1h":-1.351399368982098,
-"change24h":2.2173746029661143,
-"sma50":0.049230352799999995,
-"rsi":30.042221809684634,
+"price":0.048351,
+"change1h":-0.9702056541054049,
+"change24h":2.0625316984113042,
+"sma50":0.049231238,
+"rsi":30.548748538183844,
 "atr_h":0.000525122312092912,
-"atr_h_pct":1.087058062897459,
-"atr_d_pct":5.909956957207812,
+"atr_h_pct":1.0860629813094083,
+"atr_d_pct":5.904547044384375,
 "stale":false,
 "sentiment":-0.023,
 "news_n":21,
@@ -505,30 +505,30 @@ window.KEDRIVO = {
 "macro":false,
 "big":false
 },
-"status":"bez návrhu – nejlepší short skóre 69: skóre kvality 69 < 70 (návrh jen z grafu)",
-"quality":69,
+"status":"short by prošel, ale je blokován",
+"quality":76,
 "suggestion":null,
 "sizing":{
 "sl_dist":0.0007876834681393679,
-"sl_pct":1.6305870943461884,
-"risk_usd":9.65075,
-"qty":11290.576037526802,
-"notional":545.4109210950375,
-"quality_factor":0.5
+"sl_pct":1.6290944719641123,
+"risk_usd":38.603,
+"qty":45159.03044852081,
+"notional":2183.4842812164297,
+"quality_factor":1.0
 }
 },
 {
 "sym":"ADA",
 "name":"Cardano",
 "paper":true,
-"price":0.12437,
-"change1h":-0.6962520560195418,
-"change24h":0.9182229424590145,
-"sma50":0.12618636,
-"rsi":34.362440261947114,
-"atr_h":0.0012845135082370344,
-"atr_h_pct":1.0328162002388313,
-"atr_d_pct":5.420379927964014,
+"price":0.124824,
+"change1h":-0.30191211003018914,
+"change24h":1.217950265439249,
+"sma50":0.12622888,
+"rsi":36.68846689529919,
+"atr_h":0.00134488992357876,
+"atr_h_pct":1.0774289588370507,
+"atr_d_pct":5.415428994293897,
 "stale":false,
 "sentiment":0.267,
 "news_n":7,
@@ -548,15 +548,15 @@ window.KEDRIVO = {
 "macro":false,
 "big":false
 },
-"status":"bez návrhu – nejlepší long skóre 38: cena je pod 50h průměrem, skóre kvality 38 < 60",
-"quality":38,
+"status":"bez návrhu – nejlepší long skóre 43: cena je pod 50h průměrem, skóre kvality 43 < 60",
+"quality":43,
 "suggestion":null,
 "sizing":{
-"sl_dist":0.0019267702623555517,
-"sl_pct":1.549224300358247,
-"risk_usd":19.3015,
-"qty":9193.206313563496,
-"notional":1143.359069217892,
+"sl_dist":0.00201733488536814,
+"sl_pct":1.6161434382555757,
+"risk_usd":38.603,
+"qty":17621.49848529116,
+"notional":2199.5859269279836,
 "quality_factor":1.0
 }
 },
@@ -564,16 +564,16 @@ window.KEDRIVO = {
 "sym":"AVAX",
 "name":"Avalanche",
 "paper":true,
-"price":5.6,
-"change1h":-0.34736062866579376,
-"change24h":0.4373425576660033,
-"sma50":5.6843236,
-"rsi":33.8616491336293,
+"price":5.62,
+"change1h":0.18789687420892598,
+"change24h":0.4129534595914825,
+"sma50":5.6852386,
+"rsi":36.66768739211213,
 "atr_h":0.052580316042788955,
-"atr_h_pct":0.9389342150498028,
-"atr_d_pct":5.020477941292527,
+"atr_h_pct":0.9355928121492696,
+"atr_d_pct":5.00261147175056,
 "stale":false,
-"sentiment":0.018,
+"sentiment":0.019,
 "news_n":0,
 "top":{
 "title":"Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027",
@@ -596,14 +596,14 @@ window.KEDRIVO = {
 "big":false
 },
 "status":"short by prošel, ale je blokován",
-"quality":76,
+"quality":82,
 "suggestion":null,
 "sizing":{
 "sl_dist":0.07887047406418343,
-"sl_pct":1.4084013225747043,
-"risk_usd":19.3015,
-"qty":222.73891909070474,
-"notional":1247.3379469079464,
+"sl_pct":1.4033892182239045,
+"risk_usd":38.603,
+"qty":445.3339421305674,
+"notional":2502.7767547737885,
 "quality_factor":1.0
 }
 },
@@ -611,14 +611,14 @@ window.KEDRIVO = {
 "sym":"LINK",
 "name":"Chainlink",
 "paper":true,
-"price":7.55,
-"change1h":-0.9446339543426885,
-"change24h":0.27459689014096017,
-"sma50":7.678819,
-"rsi":34.79031958379579,
+"price":7.58,
+"change1h":-0.12056686190152766,
+"change24h":0.5224043142304174,
+"sma50":7.6793640000000005,
+"rsi":37.39651609089754,
 "atr_h":0.07503011607276715,
-"atr_h_pct":0.9937763718247304,
-"atr_d_pct":5.300452922616254,
+"atr_h_pct":0.9898432199573503,
+"atr_d_pct":5.279474876748378,
 "stale":false,
 "sentiment":-0.218,
 "news_n":7,
@@ -641,14 +641,14 @@ window.KEDRIVO = {
 "big":false
 },
 "status":"short by prošel, ale je blokován",
-"quality":79,
+"quality":85,
 "suggestion":null,
 "sizing":{
 "sl_dist":0.11254517410915071,
-"sl_pct":1.4906645577370956,
-"risk_usd":19.3015,
-"qty":156.87634861365362,
-"notional":1184.416432033085,
+"sl_pct":1.4847648299360252,
+"risk_usd":38.603,
+"qty":313.6456303976449,
+"notional":2377.4338784141482,
 "quality_factor":1.0
 }
 },
@@ -656,16 +656,16 @@ window.KEDRIVO = {
 "sym":"LTC",
 "name":"Litecoin",
 "paper":true,
-"price":41.29,
-"change1h":-0.3542744613483695,
-"change24h":-1.116621861491472,
-"sma50":41.900266,
-"rsi":39.14806125839701,
+"price":41.44,
+"change1h":-0.07210048734143104,
+"change24h":-1.2017757321463607,
+"sma50":41.903266,
+"rsi":41.94103054197998,
 "atr_h":0.39856344807494143,
-"atr_h_pct":0.9652783920439367,
-"atr_d_pct":5.175413723047715,
+"atr_h_pct":0.9617843824202255,
+"atr_d_pct":5.156680323953672,
 "stale":false,
-"sentiment":0.018,
+"sentiment":0.019,
 "news_n":0,
 "top":{
 "title":"Litecoin (LTC) Price Prediction: $41.76 holds above $40.67 support as futures flow stays cautious - Blockchain News",
@@ -688,10 +688,10 @@ window.KEDRIVO = {
 "suggestion":null,
 "sizing":{
 "sl_dist":0.5978451721124122,
-"sl_pct":1.447917588065905,
-"risk_usd":19.3015,
-"qty":29.45747453486113,
-"notional":1216.299123544416,
+"sl_pct":1.4426765736303384,
+"risk_usd":38.603,
+"qty":58.896073064736825,
+"notional":2440.653267802694,
 "quality_factor":1.0
 }
 }
@@ -701,31 +701,31 @@ window.KEDRIVO = {
 ],
 "candidates":[
 {
-"coin":"LTC",
+"coin":"LINK",
 "direction":"short",
-"quality":83,
+"quality":85,
 "components":{
-"shoda zpráv a trendu":30.6,
-"síla sentimentu":0.0,
-"RSI":20.0,
-"zisk : riziko":10.0,
-"riziko trhu":7.5,
-"volatilita":15.0
+"shoda zpráv a trendu":27.7,
+"síla sentimentu":22.7,
+"RSI":9.3,
+"zisk : riziko":5.0,
+"riziko trhu":10.0,
+"volatilita":10.0
 },
 "failed":[],
 "valid":true
 },
 {
-"coin":"LINK",
+"coin":"LTC",
 "direction":"short",
-"quality":79,
+"quality":83,
 "components":{
-"shoda zpráv a trendu":30.0,
-"síla sentimentu":22.7,
-"RSI":6.5,
-"zisk : riziko":5.0,
-"riziko trhu":5.0,
-"volatilita":10.0
+"shoda zpráv a trendu":23.2,
+"síla sentimentu":0.0,
+"RSI":20.0,
+"zisk : riziko":10.0,
+"riziko trhu":15.0,
+"volatilita":15.0
 },
 "failed":[],
 "valid":true
@@ -733,13 +733,13 @@ window.KEDRIVO = {
 {
 "coin":"AVAX",
 "direction":"short",
-"quality":76,
+"quality":82,
 "components":{
-"shoda zpráv a trendu":32.1,
+"shoda zpráv a trendu":24.8,
 "síla sentimentu":0.0,
-"RSI":10.9,
+"RSI":17.1,
 "zisk : riziko":10.0,
-"riziko trhu":7.5,
+"riziko trhu":15.0,
 "volatilita":15.0
 },
 "failed":[],
@@ -748,31 +748,14 @@ window.KEDRIVO = {
 {
 "coin":"DOGE",
 "direction":"short",
-"quality":69,
+"quality":76,
 "components":{
-"shoda zpráv a trendu":35.2,
+"shoda zpráv a trendu":33.5,
 "síla sentimentu":0.0,
-"RSI":2.5,
+"RSI":3.6,
 "zisk : riziko":10.0,
-"riziko trhu":7.5,
+"riziko trhu":15.0,
 "volatilita":14.1
-},
-"failed":[
-"skóre kvality 69 < 70 (návrh jen z grafu)"
-],
-"valid":false
-},
-{
-"coin":"BTC",
-"direction":"short",
-"quality":60,
-"components":{
-"shoda zpráv a trendu":26.8,
-"síla sentimentu":10.0,
-"RSI":3.5,
-"zisk : riziko":5.0,
-"riziko trhu":5.0,
-"volatilita":10.0
 },
 "failed":[],
 "valid":true
@@ -780,36 +763,143 @@ window.KEDRIVO = {
 {
 "coin":"BNB",
 "direction":"long",
-"quality":58,
+"quality":63,
 "components":{
 "shoda zpráv a trendu":0.0,
 "síla sentimentu":35.0,
 "RSI":3.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "failed":[
-"cena je pod 50h průměrem",
-"skóre kvality 58 < 60"
+"cena je pod 50h průměrem"
 ],
 "valid":false
 },
 {
 "coin":"BTC",
 "direction":"long",
-"quality":47,
+"quality":53,
 "components":{
 "shoda zpráv a trendu":0.0,
-"síla sentimentu":24.4,
+"síla sentimentu":25.2,
 "RSI":3.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "failed":[
 "cena je pod 50h průměrem",
-"skóre kvality 47 < 60"
+"skóre kvality 53 < 60"
+],
+"valid":false
+},
+{
+"coin":"AVAX",
+"direction":"long",
+"quality":46,
+"components":{
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":0.0,
+"RSI":6.0,
+"zisk : riziko":10.0,
+"riziko trhu":15.0,
+"volatilita":15.0
+},
+"failed":[
+"cena je pod 50h průměrem",
+"skóre kvality 46 < 70 (návrh jen z grafu)"
+],
+"valid":false
+},
+{
+"coin":"LTC",
+"direction":"long",
+"quality":46,
+"components":{
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":0.0,
+"RSI":6.0,
+"zisk : riziko":10.0,
+"riziko trhu":15.0,
+"volatilita":15.0
+},
+"failed":[
+"cena je pod 50h průměrem",
+"skóre kvality 46 < 70 (návrh jen z grafu)"
+],
+"valid":false
+},
+{
+"coin":"ETH",
+"direction":"long",
+"quality":45,
+"components":{
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":17.3,
+"RSI":3.0,
+"zisk : riziko":5.0,
+"riziko trhu":10.0,
+"volatilita":10.0
+},
+"failed":[
+"cena je pod 50h průměrem",
+"skóre kvality 45 < 60"
+],
+"valid":false
+},
+{
+"coin":"DOGE",
+"direction":"long",
+"quality":45,
+"components":{
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":0.0,
+"RSI":6.0,
+"zisk : riziko":10.0,
+"riziko trhu":15.0,
+"volatilita":14.1
+},
+"failed":[
+"cena je pod 50h průměrem",
+"skóre kvality 45 < 70 (návrh jen z grafu)"
+],
+"valid":false
+},
+{
+"coin":"SOL",
+"direction":"long",
+"quality":44,
+"components":{
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":16.2,
+"RSI":3.0,
+"zisk : riziko":5.0,
+"riziko trhu":10.0,
+"volatilita":9.7
+},
+"failed":[
+"cena je pod 50h průměrem",
+"skóre kvality 44 < 60"
+],
+"valid":false
+},
+{
+"coin":"ADA",
+"direction":"long",
+"quality":43,
+"components":{
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":15.6,
+"RSI":3.0,
+"zisk : riziko":5.0,
+"riziko trhu":10.0,
+"volatilita":9.5
+},
+"failed":[
+"cena je pod 50h průměrem",
+"skóre kvality 43 < 60"
 ],
 "valid":false
 },
@@ -819,243 +909,153 @@ window.KEDRIVO = {
 "quality":40,
 "components":{
 "shoda zpráv a trendu":0.0,
-"síla sentimentu":16.9,
+"síla sentimentu":12.4,
 "RSI":3.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "failed":[
+"zprávy nepodporují long (sentiment +0,21)",
 "cena je pod 50h průměrem",
 "skóre kvality 40 < 60"
 ],
 "valid":false
 },
 {
-"coin":"ETH",
-"direction":"long",
+"coin":"BTC",
+"direction":"short",
 "quality":39,
 "components":{
 "shoda zpráv a trendu":0.0,
-"síla sentimentu":15.9,
-"RSI":3.0,
+"síla sentimentu":10.0,
+"RSI":4.4,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "failed":[
-"cena je pod 50h průměrem",
+"zprávy nepodporují short (sentiment +0,26)",
 "skóre kvality 39 < 60"
-],
-"valid":false
-},
-{
-"coin":"DOGE",
-"direction":"long",
-"quality":38,
-"components":{
-"shoda zpráv a trendu":0.0,
-"síla sentimentu":0.0,
-"RSI":6.0,
-"zisk : riziko":10.0,
-"riziko trhu":7.5,
-"volatilita":14.1
-},
-"failed":[
-"cena je pod 50h průměrem",
-"skóre kvality 38 < 70 (návrh jen z grafu)"
-],
-"valid":false
-},
-{
-"coin":"ADA",
-"direction":"long",
-"quality":38,
-"components":{
-"shoda zpráv a trendu":0.0,
-"síla sentimentu":15.6,
-"RSI":3.0,
-"zisk : riziko":5.0,
-"riziko trhu":5.0,
-"volatilita":9.8
-},
-"failed":[
-"cena je pod 50h průměrem",
-"skóre kvality 38 < 60"
-],
-"valid":false
-},
-{
-"coin":"AVAX",
-"direction":"long",
-"quality":38,
-"components":{
-"shoda zpráv a trendu":0.0,
-"síla sentimentu":0.0,
-"RSI":6.0,
-"zisk : riziko":10.0,
-"riziko trhu":7.5,
-"volatilita":15.0
-},
-"failed":[
-"cena je pod 50h průměrem",
-"skóre kvality 38 < 70 (návrh jen z grafu)"
-],
-"valid":false
-},
-{
-"coin":"LTC",
-"direction":"long",
-"quality":38,
-"components":{
-"shoda zpráv a trendu":0.0,
-"síla sentimentu":0.0,
-"RSI":6.0,
-"zisk : riziko":10.0,
-"riziko trhu":7.5,
-"volatilita":15.0
-},
-"failed":[
-"cena je pod 50h průměrem",
-"skóre kvality 38 < 70 (návrh jen z grafu)"
-],
-"valid":false
-},
-{
-"coin":"SOL",
-"direction":"long",
-"quality":36,
-"components":{
-"shoda zpráv a trendu":0.0,
-"síla sentimentu":13.1,
-"RSI":3.0,
-"zisk : riziko":5.0,
-"riziko trhu":5.0,
-"volatilita":9.7
-},
-"failed":[
-"zprávy nepodporují long (sentiment +0,22)",
-"cena je pod 50h průměrem",
-"skóre kvality 36 < 60"
-],
-"valid":false
-},
-{
-"coin":"BNB",
-"direction":"short",
-"quality":29,
-"components":{
-"shoda zpráv a trendu":0.0,
-"síla sentimentu":0.0,
-"RSI":8.6,
-"zisk : riziko":5.0,
-"riziko trhu":5.0,
-"volatilita":10.0
-},
-"failed":[
-"zprávy nepodporují short (sentiment +0,61)",
-"skóre kvality 29 < 60"
 ],
 "valid":false
 },
 {
 "coin":"XRP",
 "direction":"short",
-"quality":28,
+"quality":35,
 "components":{
 "shoda zpráv a trendu":0.0,
 "síla sentimentu":0.0,
-"RSI":8.4,
+"RSI":10.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "failed":[
-"zprávy nepodporují short (sentiment +0,29)",
-"skóre kvality 28 < 60"
+"zprávy nepodporují short (sentiment +0,21)",
+"skóre kvality 35 < 60"
+],
+"valid":false
+},
+{
+"coin":"BNB",
+"direction":"short",
+"quality":35,
+"components":{
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":0.0,
+"RSI":10.0,
+"zisk : riziko":5.0,
+"riziko trhu":10.0,
+"volatilita":10.0
+},
+"failed":[
+"zprávy nepodporují short (sentiment +0,61)",
+"skóre kvality 35 < 60"
 ],
 "valid":false
 },
 {
 "coin":"SOL",
 "direction":"short",
-"quality":26,
+"quality":34,
 "components":{
 "shoda zpráv a trendu":0.0,
 "síla sentimentu":0.0,
-"RSI":6.4,
+"RSI":8.9,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":9.7
 },
 "failed":[
-"zprávy nepodporují short (sentiment +0,22)",
-"skóre kvality 26 < 60"
+"zprávy nepodporují short (sentiment +0,28)",
+"skóre kvality 34 < 60"
 ],
 "valid":false
 },
 {
 "coin":"ADA",
 "direction":"short",
-"quality":26,
+"quality":33,
 "components":{
 "shoda zpráv a trendu":0.0,
 "síla sentimentu":0.0,
-"RSI":6.0,
+"RSI":8.6,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
-"volatilita":9.8
+"riziko trhu":10.0,
+"volatilita":9.5
 },
 "failed":[
 "zprávy nepodporují short (sentiment +0,27)",
-"skóre kvality 26 < 60"
+"skóre kvality 33 < 60"
 ],
 "valid":false
 },
 {
 "coin":"ETH",
 "direction":"short",
-"quality":24,
+"quality":28,
 "components":{
 "shoda zpráv a trendu":0.0,
 "síla sentimentu":0.0,
-"RSI":3.7,
+"RSI":3.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "failed":[
-"zprávy nepodporují short (sentiment +0,27)",
-"skóre kvality 24 < 60"
+"zprávy nepodporují short (sentiment +0,30)",
+"skóre kvality 28 < 60"
 ],
 "valid":false
 },
 {
 "coin":"LINK",
 "direction":"long",
-"quality":23,
+"quality":28,
 "components":{
 "shoda zpráv a trendu":0.0,
 "síla sentimentu":0.0,
 "RSI":3.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "failed":[
 "zprávy nepodporují long (sentiment −0,22)",
 "cena je pod 50h průměrem",
-"skóre kvality 23 < 60"
+"skóre kvality 28 < 60"
 ],
 "valid":false
 }
 ],
 "suggestions_active":[],
 "sentiment":{
-"overall":0.037,
-"n":314,
-"pos_share":0.322,
-"neg_share":0.274
+"overall":0.038,
+"n":315,
+"pos_share":0.324,
+"neg_share":0.27
 },
 "extra":{
 "fng":{
@@ -1100,13 +1100,13 @@ window.KEDRIVO = {
 "fetched":1798038675
 },
 "liq":{
-"h1_usd":9276661.49159222,
-"h24_usd":103598727.46937,
-"h24_long":31541575.469369996,
-"h24_short":72057154,
+"h1_usd":8350045.62104,
+"h24_usd":103604258.82104,
+"h24_long":31543429.44413,
+"h24_short":72060831.37691,
 "partial":false,
-"last2h":11163327.469369996,
-"now":1798039265,
+"last2h":11168858.82104,
+"now":1798039890,
 "since":1797868800,
 "hours":[
 [
@@ -1299,7 +1299,7 @@ window.KEDRIVO = {
 ],
 [
 1798038000,
-5794159
+5799691
 ]
 ],
 "funding":{
@@ -1344,7 +1344,7 @@ window.KEDRIVO = {
 "risk_usd":16.98,
 "notional":1191.99,
 "entry_ts":1798025492,
-"unrealized":16.26,
+"unrealized":12.38,
 "tp1_hit":false,
 "reason":"„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
 "quality":63,
@@ -4104,7 +4104,7 @@ window.KEDRIVO = {
 "risk_usd":19.3,
 "notional":1355.07,
 "entry_ts":1798025492,
-"unrealized":18.49,
+"unrealized":14.07,
 "tp1_hit":false,
 "reason":"„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
 "quality":63,
@@ -4127,7 +4127,7 @@ window.KEDRIVO = {
 "risk_usd":19.3,
 "notional":1395.36,
 "entry_ts":1798027872,
-"unrealized":19.03,
+"unrealized":14.49,
 "tp1_hit":false,
 "reason":"„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,675 $; RSI 14: 45",
 "quality":63,
@@ -4150,7 +4150,7 @@ window.KEDRIVO = {
 "risk_usd":38.6,
 "notional":2600.02,
 "entry_ts":1798034491,
-"unrealized":11.86,
+"unrealized":3.31,
 "tp1_hit":false,
 "reason":"„Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -“; sentiment LINK −0,53 (6 zpráv za 24 h); trend: cena 7,590 $ pod 50h průměrem 7,679 $; RSI 14: 37",
 "quality":95,
@@ -6979,7 +6979,7 @@ window.KEDRIVO = {
 "risk_usd":32.49,
 "notional":2103.58,
 "entry_ts":1798034491,
-"unrealized":6.14,
+"unrealized":-1.47,
 "tp1_hit":false,
 "reason":"sentiment; sentiment LTC +0,05 (0 zpráv za 24 h); trend: cena 41,47 $ pod 50h průměrem 41,94 $; RSI 14: 41",
 "quality":84,
@@ -9528,7 +9528,7 @@ window.KEDRIVO = {
 "risk_usd":40.92,
 "notional":408.53,
 "entry_ts":1797552101,
-"unrealized":21.43,
+"unrealized":19.35,
 "tp1_hit":false,
 "reason":"sentiment; sentiment AVAX +0,00 (0 zpráv za 24 h); trend: cena 5,920 $ pod 50h průměrem 6,958 $; RSI 14: 44",
 "quality":97,
@@ -9549,7 +9549,7 @@ window.KEDRIVO = {
 "risk_usd":20.46,
 "notional":195.54,
 "entry_ts":1797552101,
-"unrealized":3.71,
+"unrealized":2.79,
 "tp1_hit":false,
 "reason":"sentiment; sentiment ADA +0,00 (0 zpráv za 24 h); trend: cena 0,1271 $ pod 50h průměrem 0,1527 $; RSI 14: 41",
 "quality":96,
@@ -9570,7 +9570,7 @@ window.KEDRIVO = {
 "risk_usd":10.23,
 "notional":94.94,
 "entry_ts":1797552101,
-"unrealized":-1.33,
+"unrealized":-1.65,
 "tp1_hit":false,
 "reason":"sentiment; sentiment LINK +0,00 (0 zpráv za 24 h); trend: cena 7,460 $ pod 50h průměrem 9,087 $; RSI 14: 41",
 "quality":96,
@@ -9675,7 +9675,7 @@ window.KEDRIVO = {
 "risk_usd":16.98,
 "notional":1191.99,
 "entry_ts":1798025492,
-"unrealized":16.26,
+"unrealized":12.38,
 "tp1_hit":false,
 "reason":"„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
 "quality":63,
@@ -9696,7 +9696,7 @@ window.KEDRIVO = {
 "risk_usd":32.49,
 "notional":2103.58,
 "entry_ts":1798034491,
-"unrealized":6.14,
+"unrealized":-1.47,
 "tp1_hit":false,
 "reason":"sentiment; sentiment LTC +0,05 (0 zpráv za 24 h); trend: cena 41,47 $ pod 50h průměrem 41,94 $; RSI 14: 41",
 "quality":84,
@@ -14348,15 +14348,10 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
-1989.9
+1986.02
 ]
 ],
 "risk_history":[
-[
-1796864480,
-49,
-"yellow"
-],
 [
 1796868090,
 45,
@@ -16031,9 +16026,76 @@ window.KEDRIVO = {
 1798036875,
 36,
 "yellow"
+],
+[
+1798039890,
+34,
+"green"
 ]
 ],
 "news":[
+{
+"title":"Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evaluates Ethereum and Solana! - Cryptonews.net",
+"link":"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Lam5uQnctRm82WXI4T25ZNWozOEZidTN0SS1NQUZIM0pwMHNZbkZtT1dXRDB6VUl1TDFDUEI4ZVI3VjlXTmhyczFKOFlDU2J4eWxYNGF4Q1g?oc=5",
+"source":"Google News: solana",
+"published":1798039459,
+"score":0.716,
+"coins":[
+"BTC",
+"ETH",
+"SOL"
+],
+"count":1,
+"sources":[
+"Google News: solana"
+],
+"macro":false,
+"big":false
+},
+{
+"title":"Cielo to Shut Down Multichain Wallet Tracking and Trading",
+"link":"https://thedefiant.io/news/infrastructure/cielo-to-shut-down-multichain-wallet-tracking-and-trading",
+"source":"The Defiant",
+"published":1798039447,
+"score":-0.221,
+"coins":[],
+"count":1,
+"sources":[
+"The Defiant"
+],
+"macro":false,
+"big":false
+},
+{
+"title":"XRP Adds 1 Million Funded Addresses Despite a Nearly 60% Price Decline - Coinpaper",
+"link":"https://news.google.com/rss/articles/CBMingFBVV95cUxPYVloZFR2bjFCTm9kcVRubENnNjZPNXU2YzNuOGxrRUR0Y0dsS3Y2WHdnUVdycXd1dGZ6Y1pCb25jSF9hbXE5Yno3NU9EREJMbGNVd2JHM0dZZ1A4LThfcGdOQjhVMnRZbWUxUkNhd0VRdDdFZXNlSXh4Q0MwMmFWSjc1Yk9fUzBSdFlXU2drRUdvbnB4cE00SWczNXNIUQ?oc=5",
+"source":"Google News: XRP",
+"published":1798039351,
+"score":-0.482,
+"coins":[
+"XRP"
+],
+"count":1,
+"sources":[
+"Google News: XRP"
+],
+"macro":false,
+"big":false
+},
+{
+"title":"G20 Crypto Roadmap: FSB Flags Stablecoin Oversight Gaps - FinanceFeeds",
+"link":"https://news.google.com/rss/articles/CBMif0FVX3lxTE5ieVAxdFRscUVncEppdVN3QktiT2RIcnRUUXRUTTNXeF8xVk9yVEIzaUVPSnd2dFl6c0o5Z0FYRlZGX0M3V0hnTnh2SExJak1WaTU1MVl6YzNhRzI3ck9DNmE2M3VwTzFIS0w1SUExal8xRUxyNEVGN3dEek1EZWc?oc=5",
+"source":"Google News: crypto regulation",
+"published":1798039156,
+"score":0.0,
+"coins":[],
+"count":1,
+"sources":[
+"Google News: crypto regulation"
+],
+"macro":false,
+"big":false
+},
 {
 "title":"Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
 "link":"https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
@@ -16044,6 +16106,38 @@ window.KEDRIVO = {
 "count":1,
 "sources":[
 "MarketWatch"
+],
+"macro":false,
+"big":false
+},
+{
+"title":"Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire",
+"link":"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaE9nSDZRSG4xcHQzcnZ5bnhrRTgzakpMeENBSU40ZUNQMjhsaUNBeHpsb0xUSGR4bmgxY25VOVJWOHRmakIwTHFjd3JIUVBjU0pmOGNUZE42MkEzTTlxMnNoZkhNQ09JNjNKQmNDaTdkWXR0aWN6bDN0Wm9FUFhvdmRRMHNibFRrMHh5bWRQdjNmVlgwdXBmQWFBUDhHOUJlMUN6OGdjc1hfV3pMTlJITk4zc3Z0dzdZWG9DeFJZY2U?oc=5",
+"source":"Google News: ethereum",
+"published":1798039060,
+"score":0.0,
+"coins":[
+"ETH"
+],
+"count":1,
+"sources":[
+"Google News: ethereum"
+],
+"macro":true,
+"big":false
+},
+{
+"title":"Why is XRP wobbling despite growing funding rate? - FXStreet",
+"link":"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWWpyb0VfaEh6cWdDTnJ3Uk5MS2kxakl3aDhEVlNXTDdSQWRvWlNUVElWUUZzQlV0MzdWdTRDbTF3THJLSjRWUnR6UGhqNzB0ZExVMS1OZHdpUlFaTE9md3JZeDVFTXk4Y2tnVm9fSjY5RnpsbjRsX2Uzc3J2bEFfYlB1VUcwTVFTUUpld1FyMi1aS2ZvT3E3emVxVUpCUV9ZUEV6MW5PV1p1d2VjZTdpZTB0NFlvWWxaY1hKZWI3ZmV0RVRMOF8wTkdtVlQydEdoN2lZNGxR?oc=5",
+"source":"Google News: XRP",
+"published":1798039060,
+"score":0.0,
+"coins":[
+"XRP"
+],
+"count":1,
+"sources":[
+"Google News: XRP"
 ],
 "macro":false,
 "big":false
@@ -16081,6 +16175,22 @@ window.KEDRIVO = {
 "big":true
 },
 {
+"title":"Bitcoin 2027 outlook: 5 forces that could shape the year",
+"link":"https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
+"source":"Investing.com krypto",
+"published":1798038834,
+"score":0.0,
+"coins":[
+"BTC"
+],
+"count":1,
+"sources":[
+"Investing.com krypto"
+],
+"macro":false,
+"big":false
+},
+{
 "title":"PCE inflation, the Fed's preferred gauge, rose 3.8% in November - qz.com",
 "link":"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ENDhqU3hEb3RZSTVFZWRpUlRIN01CTW5DenpldTdYR3hPcUp4TzlqVlV3aHBxTXhPWDhUeVZKMTNzOEpCdUxLcm9QbjlTMmxIM2l6bk44SmxrMlFaQVE?oc=5",
 "source":"Google News: Fed rate",
@@ -16092,6 +16202,22 @@ window.KEDRIVO = {
 "Google News: Fed rate"
 ],
 "macro":true,
+"big":false
+},
+{
+"title":"Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia - Yahoo Finance",
+"link":"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRi1qZ2xOQVVkekFwU1JIUU1IWUZfQ0ZudlBkS3JHRUZpZmtPeUE5aTcySEhYZW5ZVXRna285RUlBTzZTTG1MTk1HWFk0NGVNRi1hOVNHQXNWaGtGWmtVUUdYcFJXVTAzQm9NVmt5UzZaVXBrM0hIVXJyZDNZdUpMZS1SVi1OU21lM1R6Uk5sbjc1RHBhNnZrWG9iWWFUcGRNWmNockpsdFRzT2VDdl9tSVJRcnA2TjhRS2JN?oc=5",
+"source":"Google News: bitcoin",
+"published":1798038453,
+"score":0.0,
+"coins":[
+"BTC"
+],
+"count":1,
+"sources":[
+"Google News: bitcoin"
+],
+"macro":false,
 "big":false
 },
 {
@@ -16136,6 +16262,22 @@ window.KEDRIVO = {
 "count":1,
 "sources":[
 "Google News: solana"
+],
+"macro":false,
+"big":false
+},
+{
+"title":"Ethereum Foundation releases EthBench to test AI models on protocol changes - PrimeXBT",
+"link":"https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVJ4Sl82MzNNeVVhS1hVanZ0TUFYX1Y3NmhQUC0tT3ZEV1RseDBYcWRiR3VhZkJQMWlqZ1FmWFZJN08yZVdSdHcya3lyQ3gzSjJYT19UdFNaaHpXdGVHa3pNd1lBTWxiZk1PQ0pJS1BRdGdIWHNpV1htVGdydjgzTlRDVVpUVmwwX1V0RGxOdGo3eFRxSTJROGtINjdxUEJEaDIxRw?oc=5",
+"source":"Google News: ethereum",
+"published":1798038153,
+"score":0.0,
+"coins":[
+"ETH"
+],
+"count":1,
+"sources":[
+"Google News: ethereum"
 ],
 "macro":false,
 "big":false
@@ -16631,6 +16773,22 @@ window.KEDRIVO = {
 "big":false
 },
 {
+"title":"1 XRP to ZOLC - Ripple to Zolana classic Live Exchange Rate - Bleap",
+"link":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wMERMRTdWM1dsU0FQS2lQQjNsSkJrc0RwWF9CQ0VBYTVpaVY1X0czRFIxbERpTGpOVmFQT0xsdm5GdWVCQzJxY3VqckV5T2JtWVRSUXNud0RkQ1U?oc=5",
+"source":"Google News: XRP",
+"published":1798036117,
+"score":0.0,
+"coins":[
+"XRP"
+],
+"count":3,
+"sources":[
+"Google News: XRP"
+],
+"macro":false,
+"big":false
+},
+{
 "title":"January Fed hike odds inch up after hot inflation data - TradingView",
 "link":"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWFsNzlzR2IwZmV4azBFSEdSeXhzaWxMN2RLOTRNM201LUY3Z2JoUzlIcFFLMXNZNlpXU1FSMEZPdFhjZTBWUmJvSWF5OUJNbGFxUE9OM2t5WmJYQkZlb3dDOFhtQnJ1ay1ZT1hHMlpWTElsQXFCMTQxSWNwWU5SWjhwWkplTmM2NmJZUFBtaW9nVmVYY0daZVVObXFSeHZXUG9jY2Zvc05kRDJjc2l0SzhYMU9ESE5F?oc=5",
 "source":"Google News: Fed rate",
@@ -16731,6 +16889,22 @@ window.KEDRIVO = {
 "count":1,
 "sources":[
 "Google News: bitcoin"
+],
+"macro":false,
+"big":false
+},
+{
+"title":"1 XRP to GOLDPHANT - Ripple to Golden Retriephant Live Exchange Rate - Bleap",
+"link":"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kYjR6azZJeGRCQjBRenhnTUxITnFHN1BnckhIbVduUjhLZEZONzhqeEFxeGlEc19tcE9NWmQza1JkbmNzXzM1NVk4WWl2WGxETlVqRk1FTUpwcEx2MEVzd0Vn?oc=5",
+"source":"Google News: XRP",
+"published":1798035830,
+"score":0.0,
+"coins":[
+"XRP"
+],
+"count":3,
+"sources":[
+"Google News: XRP"
 ],
 "macro":false,
 "big":false
@@ -19641,176 +19815,6 @@ window.KEDRIVO = {
 ],
 "macro":false,
 "big":false
-},
-{
-"title":"SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-"link":"https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-"source":"MarketWatch",
-"published":1798023480,
-"score":0.0,
-"coins":[],
-"count":1,
-"sources":[
-"MarketWatch"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"Who actually voted to fund the next version of Ethereum Name Service? - Crypto News",
-"link":"https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1ozdGlCYjg5UFJidFJYVENPM19zU19vdk1RVmRPNUNUQkZzTENvUnBManRDcldvOWZRLUFfWmZ2ZFpHeWp0UGFfUndHUDVzNzBNdVVlY3F3aTdVVC1HWllzT3lYZDFsdDdlOWVsRG5vemZ2VDdMMHVYaFE5MlljQTVaTkdfcXJUZUlUb0VQaTVYaXc?oc=5",
-"source":"Google News: ethereum",
-"published":1798023355,
-"score":0.0,
-"coins":[
-"ETH"
-],
-"count":1,
-"sources":[
-"Google News: ethereum"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"XRP Ledger Set for Key Fixes on Final Day of 2026: What’s Coming? - TradingView",
-"link":"https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVMzdDhnNFRCRElsb2R0M18zdjFPTTNTM3Jjc0t4N2hFU01jb04ySHJveEdsTHNYWjJMN0lHQTdHNjFiRW9MakVBYVdOSDA2cGRUdXE5ZGEwa3NGd3RxZzRkQ3NwMVRGNG1KclJLUjVoYVFBOVViNzFEMWxfczhNMUlZSnBDYXBJVmstWHdENFZtS1BYdjZRTmd3d0dQa25rY3pQUk1tTWkyVTlNbjJKN2JyLU9XTXltMDk1Qlln?oc=5",
-"source":"Google News: XRP",
-"published":1798023346,
-"score":0.0,
-"coins":[
-"XRP"
-],
-"count":1,
-"sources":[
-"Google News: XRP"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"Where will Bitcoin end 2026? - FXStreet",
-"link":"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb3g3dG1iRGlsejdRTUJKN0NfZFJsY2JtejBjTGRGanczRF9tRk4tU2ppMmVSUHpOdGw2WU43dExCTzBDVEF4clpNUEhYQWtTNVc5SWFCbHE5eXpLOHR3Y3JOcDdURkpzemFzRDYwbXUyc1VjMVVGeTVHaWdXUXFTZHJjZTU0SkFPdm9COWxFRmN4Qzh1SF9OSXF6eUxWbWlOLV9XWUh5SVNOcGNQaEJybUFrbXd0UmJKRWZrZW04M21kWHBHeUhCM01LODBsXzdENjRwX2g3b3ZlSk1fbXBTc2M4N0Z0cjBRNU53?oc=5",
-"source":"Google News: bitcoin",
-"published":1798023338,
-"score":0.0,
-"coins":[
-"BTC"
-],
-"count":1,
-"sources":[
-"Google News: bitcoin"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"ADX Lists Its First Bitcoin and Ethereum ETFs Through Grayscale Cross-Listings - Arageek",
-"link":"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVpjYXVxQXNjalNLVy1ra0l0a2M5ME9ZcE50aDRTWWdZUVNsVWhXcjZHWndzYnNsWW5neDhRZUdja0VyaHktRzV6M19NRlEtTDlkV0oyZXJHNTU4RWdPTE4wY25Vd0FwVk9HV25IUGFCbVIySnFEN3E4UnZGUUpqSVVMd1ZRWFBFdVVPNzRUUDlLT2ZBSXE1a2FnLWNlR0MtN0pacEFwRmo?oc=5",
-"source":"Google News: ethereum",
-"published":1798023273,
-"score":0.422,
-"coins":[
-"BTC",
-"ETH"
-],
-"count":1,
-"sources":[
-"Google News: ethereum"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-"link":"https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-"source":"MarketWatch",
-"published":1798023180,
-"score":-0.74,
-"coins":[],
-"count":1,
-"sources":[
-"MarketWatch"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"WEEX new listing: Solana Classic (SOLC) now available for spot trading - WEEX",
-"link":"https://news.google.com/rss/articles/CBMia0FVX3lxTFBRSFJRdFNfTmhNeFdlMnd3SUgwT2oyUVVnN0g4TXk3NlpNVEpIZ2NGaGFSeEMwd3NFbTYyZnJ6SXJJRE5nZElXMUtEalBOV1dMQ2xDSUdjRWpDenM0RklYX294bkEwMWVpQUk4?oc=5",
-"source":"Google News: solana",
-"published":1798023140,
-"score":0.537,
-"coins":[
-"SOL"
-],
-"count":1,
-"sources":[
-"Google News: solana"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"Democrats Pick Leaders for Four Key Crypto Oversight Committees - www.tokenpost.com",
-"link":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FMUktclpPQUFJOGxuMWRyYnF2WEZxSzhGSnpnbENJMjV6bHRYUXR1bnNFWUstNUdqTmNaNlpfQ3ZiYW1ZR3hmMzcwd2VCMl9Pam83a1pEZkE2Vzg?oc=5",
-"source":"Google News: crypto regulation",
-"published":1798023089,
-"score":0.0,
-"coins":[],
-"count":1,
-"sources":[
-"Google News: crypto regulation"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"The Ethereum NFT is still in your wallet. Where did the artwork go? - Crypto News",
-"link":"https://news.google.com/rss/articles/CBMijwFBVV95cUxQOE9uZ1c2YnBQblJBLWdXYm5Xd3VwWmoxTGZqdUYxdkhBT2tzTmk0ZFdIZ284UGgxRHJTRW9jT2ZaTGluYUVHV1ZBa0NMaTRoQVF4bnVUTldKVkJod0pwQ3ZOaHY0QnJIamRlUm41U25ydnBoemlROHpZcUsyQk5rc0NOZ21DWkpJSUtGdHlfMA?oc=5",
-"source":"Google News: ethereum",
-"published":1798022903,
-"score":0.0,
-"coins":[
-"ETH"
-],
-"count":1,
-"sources":[
-"Google News: ethereum"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"Cardano founder admits he misunderstood XRP for years, reveals its potential - Finbold",
-"link":"https://news.google.com/rss/articles/CBMinAFBVV95cUxNNm9QaWdnbi15dkY5SENFcm9TbW5VQXlWTzRqLTJsRzlhcEpRODd0Slh4bVJ0bzBoUldKMV95dWRGTUNOU1AzeDU5NE5fcUNmMlpQNjFndW12U1lnb1hlX09YZURSLUVIY21pTjFwdHNENFNSTXVfdGZ2Y3lFdXE5VHk2ejlMUnBrWkRmWkExZmd4dEE2ZHhfblVXcXo?oc=5",
-"source":"Google News: cardano",
-"published":1798022842,
-"score":0.0,
-"coins":[
-"ADA",
-"XRP"
-],
-"count":1,
-"sources":[
-"Google News: cardano"
-],
-"macro":false,
-"big":false
-},
-{
-"title":"Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - The Motley Fool",
-"link":"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWtxWHljYmVZdm1NZmFZRlJ4WElBOHd4VWhLTi1qYWRuLWtUX0ZtSGwxREVYZkJxdGtKUHo0bjg2ay1wVUJ4Z0JBa1AzVHZucV9ycnhOYUpKb216UjloV3NFMVF1NlJTNzV6V2NPWHhqR3pBN3o3Wm1pWk0ycl8xa0NlRVdPOXZsbnRpXy1tNHRLbi00di03ZHZJQWQ0d0NfNWlsYjkxekw0RjZXMXlfVXJVbmNlYVk?oc=5",
-"source":"Google News: Nvidia",
-"published":1798022702,
-"score":-0.221,
-"coins":[],
-"count":5,
-"sources":[
-"Google News: Nvidia"
-],
-"macro":false,
-"big":false
 }
 ],
 "trending":null,
@@ -19847,7 +19851,7 @@ window.KEDRIVO = {
 "kind":"krypto",
 "ok":true,
 "items":10,
-"new":1
+"new":0
 },
 {
 "name":"CryptoSlate",
@@ -19861,7 +19865,7 @@ window.KEDRIVO = {
 "kind":"krypto",
 "ok":true,
 "items":60,
-"new":0
+"new":1
 },
 {
 "name":"Bitcoinist",
@@ -19882,7 +19886,7 @@ window.KEDRIVO = {
 "kind":"trhy",
 "ok":true,
 "items":10,
-"new":1
+"new":0
 },
 {
 "name":"MarketWatch Pulse",
@@ -19896,7 +19900,7 @@ window.KEDRIVO = {
 "kind":"trhy",
 "ok":true,
 "items":10,
-"new":0
+"new":1
 },
 {
 "name":"Federal Reserve",
@@ -19929,28 +19933,30 @@ window.KEDRIVO = {
 {
 "name":"Google News: ethereum",
 "kind":"krypto",
-"ok":false,
-"error":"429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ethereum+when:1d&hl=en-US&gl=US&ceid=U"
+"ok":true,
+"items":60,
+"new":3
 },
 {
 "name":"Google News: solana",
 "kind":"krypto",
 "ok":true,
 "items":60,
-"new":3
+"new":1
 },
 {
 "name":"Google News: XRP",
 "kind":"krypto",
 "ok":true,
 "items":60,
-"new":2
+"new":8
 },
 {
 "name":"Google News: BNB",
 "kind":"krypto",
-"ok":false,
-"error":"429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=BNB+binance+coin+when:1d&hl=en-US&gl=U"
+"ok":true,
+"items":43,
+"new":6
 },
 {
 "name":"Google News: dogecoin",
@@ -19962,14 +19968,14 @@ window.KEDRIVO = {
 "name":"Google News: cardano",
 "kind":"krypto",
 "ok":true,
-"items":50,
+"items":49,
 "new":0
 },
 {
 "name":"Google News: avalanche",
 "kind":"krypto",
 "ok":true,
-"items":13,
+"items":14,
 "new":0
 },
 {
@@ -19982,16 +19988,15 @@ window.KEDRIVO = {
 {
 "name":"Google News: litecoin",
 "kind":"krypto",
-"ok":true,
-"items":38,
-"new":0
+"ok":false,
+"error":"429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=litecoin+when:1d&hl=en-US&gl=US&ceid=U"
 },
 {
 "name":"Google News: crypto regulation",
 "kind":"regulace",
 "ok":true,
 "items":60,
-"new":7
+"new":1
 },
 {
 "name":"Google News: Nvidia",
@@ -20002,9 +20007,8 @@ window.KEDRIVO = {
 {
 "name":"Google News: Fed rate",
 "kind":"makro",
-"ok":true,
-"items":60,
-"new":4
+"ok":false,
+"error":"429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Fed+rate+when:1d&hl=en-US&gl=US&ceid=U"
 },
 {
 "name":"CoinGecko trending",
@@ -22609,7 +22613,7 @@ window.KEDRIVO = {
 "risk_usd":16.98,
 "notional":1191.99,
 "entry_ts":1798025492,
-"unrealized":16.26,
+"unrealized":12.38,
 "tp1_hit":false,
 "reason":"„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
 "quality":63,
@@ -23065,14 +23069,6 @@ window.KEDRIVO = {
 },
 "live":{
 "BTC":[
-[
-1797945676,
-45182.0
-],
-[
-1797946286,
-45207.0
-],
 [
 1797946868,
 45157.0
@@ -23692,17 +23688,13 @@ window.KEDRIVO = {
 [
 1798039265,
 46237.0
+],
+[
+1798039890,
+46294.0
 ]
 ],
 "ETH":[
-[
-1797945676,
-1463.99
-],
-[
-1797946286,
-1467.84
-],
 [
 1797946868,
 1466.53
@@ -24322,17 +24314,13 @@ window.KEDRIVO = {
 [
 1798039265,
 1491.45
+],
+[
+1798039890,
+1490.27
 ]
 ],
 "SOL":[
-[
-1797945676,
-57.09
-],
-[
-1797946286,
-57.17
-],
 [
 1797946868,
 57.14
@@ -24952,17 +24940,13 @@ window.KEDRIVO = {
 [
 1798039265,
 58.03
+],
+[
+1798039890,
+58.21
 ]
 ],
 "XRP":[
-[
-1797945676,
-0.740607
-],
-[
-1797946286,
-0.74084
-],
 [
 1797946868,
 0.739677
@@ -25582,17 +25566,13 @@ window.KEDRIVO = {
 [
 1798039265,
 0.7548
+],
+[
+1798039890,
+0.75751
 ]
 ],
 "BNB":[
-[
-1797945676,
-441.9
-],
-[
-1797946286,
-442.25
-],
 [
 1797946868,
 441.58
@@ -26212,17 +26192,13 @@ window.KEDRIVO = {
 [
 1798039265,
 445.9
+],
+[
+1798039890,
+446.35
 ]
 ],
 "DOGE":[
-[
-1797945676,
-0.0472457
-],
-[
-1797946286,
-0.0472491
-],
 [
 1797946868,
 0.0471614
@@ -26842,17 +26818,13 @@ window.KEDRIVO = {
 [
 1798039265,
 0.0483067
+],
+[
+1798039890,
+0.048351
 ]
 ],
 "ADA":[
-[
-1797945676,
-0.123494
-],
-[
-1797946286,
-0.123697
-],
 [
 1797946868,
 0.123617
@@ -27472,17 +27444,13 @@ window.KEDRIVO = {
 [
 1798039265,
 0.12437
+],
+[
+1798039890,
+0.124824
 ]
 ],
 "AVAX":[
-[
-1797945676,
-5.63
-],
-[
-1797946286,
-5.63
-],
 [
 1797946868,
 5.63
@@ -28102,17 +28070,13 @@ window.KEDRIVO = {
 [
 1798039265,
 5.6
+],
+[
+1798039890,
+5.62
 ]
 ],
 "LINK":[
-[
-1797945676,
-7.58
-],
-[
-1797946286,
-7.59
-],
 [
 1797946868,
 7.58
@@ -28732,17 +28696,13 @@ window.KEDRIVO = {
 [
 1798039265,
 7.55
+],
+[
+1798039890,
+7.58
 ]
 ],
 "LTC":[
-[
-1797945676,
-41.88
-],
-[
-1797946286,
-41.98
-],
 [
 1797946868,
 41.97
@@ -29362,6 +29322,10 @@ window.KEDRIVO = {
 [
 1798039265,
 41.29
+],
+[
+1798039890,
+41.44
 ]
 ]
 },
@@ -29510,11 +29474,11 @@ window.KEDRIVO = {
 }
 },
 "start":2000.0,
-"equity":1989.9,
+"equity":1986.02,
 "realized":-26.36,
-"unrealized":16.26,
-"pnl_total":-10.1,
-"pnl_pct":-0.5,
+"unrealized":12.38,
+"pnl_total":-13.98,
+"pnl_pct":-0.7,
 "n":110,
 "reliable":true,
 "reliable_n":30,
@@ -31752,11 +31716,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
-1989.9
+1986.02
 ],
 [
-1798039265,
-1989.9
+1798039890,
+1986.02
 ]
 ],
 "drawdown":[
@@ -33798,11 +33762,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
--8.565
+-8.743
 ],
 [
-1798039265,
--8.565
+1798039890,
+-8.743
 ]
 ]
 },
@@ -36118,7 +36082,7 @@ window.KEDRIVO = {
 1930.15
 ],
 [
-1798039265,
+1798039890,
 1930.15
 ]
 ],
@@ -38156,7 +38120,7 @@ window.KEDRIVO = {
 -3.492
 ],
 [
-1798039265,
+1798039890,
 -3.492
 ]
 ]
@@ -38292,11 +38256,11 @@ window.KEDRIVO = {
 }
 },
 "start":2000.0,
-"equity":437.32,
+"equity":419.81,
 "realized":-1612.06,
-"unrealized":49.38,
-"pnl_total":-1562.68,
-"pnl_pct":-78.13,
+"unrealized":31.87,
+"pnl_total":-1580.19,
+"pnl_pct":-79.01,
 "n":336,
 "reliable":true,
 "reliable_n":30,
@@ -41403,11 +41367,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
-437.32
+419.81
 ],
 [
-1798039265,
-437.32
+1798039890,
+419.81
 ]
 ],
 "drawdown":[
@@ -43441,11 +43405,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
--83.327
+-83.995
 ],
 [
-1798039265,
--83.327
+1798039890,
+-83.995
 ]
 ]
 },
@@ -43566,11 +43530,11 @@ window.KEDRIVO = {
 }
 },
 "start":2000.0,
-"equity":1919.57,
+"equity":1911.96,
 "realized":-86.57,
-"unrealized":6.14,
-"pnl_total":-80.43,
-"pnl_pct":-4.02,
+"unrealized":-1.47,
+"pnl_total":-88.04,
+"pnl_pct":-4.4,
 "n":97,
 "reliable":true,
 "reliable_n":30,
@@ -43583,8 +43547,8 @@ window.KEDRIVO = {
 "avg_r":-0.03,
 "sum_r":-3.14,
 "profit_factor":0.93,
-"max_dd_usd":572.22,
-"max_dd_pct":23.01,
+"max_dd_usd":574.75,
+"max_dd_pct":23.11,
 "streak_win":9,
 "streak_loss":12,
 "avg_hold_h":4.7,
@@ -45784,11 +45748,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
-1919.57
+1911.96
 ],
 [
-1798039265,
-1919.57
+1798039890,
+1911.96
 ]
 ],
 "drawdown":[
@@ -47806,11 +47770,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
--22.807
+-23.113
 ],
 [
-1798039265,
--22.807
+1798039890,
+-23.113
 ]
 ]
 },
@@ -47924,11 +47888,11 @@ window.KEDRIVO = {
 }
 },
 "start":2000.0,
-"equity":2070.03,
+"equity":2066.71,
 "realized":46.22,
-"unrealized":23.81,
-"pnl_total":70.03,
-"pnl_pct":3.5,
+"unrealized":20.49,
+"pnl_total":66.71,
+"pnl_pct":3.34,
 "n":3,
 "reliable":false,
 "reliable_n":30,
@@ -49629,11 +49593,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
-2070.03
+2066.71
 ],
 [
-1798039265,
-2070.03
+1798039890,
+2066.71
 ]
 ],
 "drawdown":[
@@ -51187,11 +51151,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
--0.324
+-0.483
 ],
 [
-1798039265,
--0.324
+1798039890,
+-0.483
 ]
 ]
 },
@@ -51305,11 +51269,11 @@ window.KEDRIVO = {
 }
 },
 "start":2000.0,
-"equity":1818.01,
+"equity":1806.52,
 "realized":-204.39,
-"unrealized":22.4,
-"pnl_total":-181.99,
-"pnl_pct":-9.1,
+"unrealized":10.91,
+"pnl_total":-193.48,
+"pnl_pct":-9.67,
 "n":200,
 "reliable":true,
 "reliable_n":30,
@@ -51322,8 +51286,8 @@ window.KEDRIVO = {
 "avg_r":-0.06,
 "sum_r":-11.21,
 "profit_factor":0.9,
-"max_dd_usd":747.78,
-"max_dd_pct":29.25,
+"max_dd_usd":749.99,
+"max_dd_pct":29.34,
 "streak_win":11,
 "streak_loss":15,
 "avg_hold_h":4.9,
@@ -53515,11 +53479,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
-1818.01
+1806.52
 ],
 [
-1798039265,
-1818.01
+1798039890,
+1806.52
 ]
 ],
 "drawdown":[
@@ -55529,11 +55493,11 @@ window.KEDRIVO = {
 ],
 [
 1798039265,
--28.887
+-29.336
 ],
 [
-1798039265,
--28.887
+1798039890,
+-29.336
 ]
 ]
 }
@@ -55571,7 +55535,7 @@ window.KEDRIVO = {
 "avg_win_r":1.199,
 "avg_loss_r":0.9993333333333333,
 "kelly":-0.2944,
-"why":"pásmo vráceno do fáze A (ztrátové 186× po sobě)"
+"why":"pásmo vráceno do fáze A (ztrátové 187× po sobě)"
 },
 "80+":{
 "key":"80+",
@@ -55639,16 +55603,16 @@ window.KEDRIVO = {
 "avg_win_r":1.318,
 "avg_loss_r":1.0006896551724138,
 "kelly":-0.1333,
-"why":"pásmo vráceno do fáze A (ztrátové 293× po sobě)"
+"why":"pásmo vráceno do fáze A (ztrátové 294× po sobě)"
 }
 },
 "sizing_guard":"pauza po sérii ztrát",
 "health":{
-"runs":144,
-"ok":144,
+"runs":143,
+"ok":143,
 "errors":0,
-"on_time":144,
-"on_time_of":144,
+"on_time":143,
+"on_time_of":143,
 "on_time_pct":100,
 "max_gap_min":14,
 "expected":144,
@@ -55663,33 +55627,15 @@ window.KEDRIVO = {
 "active":[],
 "watch":[
 {
-"coin":"LTC",
-"direction":"short",
-"quality":83,
-"components":{
-"shoda zpráv a trendu":30.6,
-"síla sentimentu":0.0,
-"RSI":20.0,
-"zisk : riziko":10.0,
-"riziko trhu":7.5,
-"volatilita":15.0
-},
-"missing":[
-"papír: pauza po 3 ztrátách v řadě"
-],
-"signal_type":"graf",
-"min_quality":70
-},
-{
 "coin":"LINK",
 "direction":"short",
-"quality":79,
+"quality":85,
 "components":{
-"shoda zpráv a trendu":30.0,
+"shoda zpráv a trendu":27.7,
 "síla sentimentu":22.7,
-"RSI":6.5,
+"RSI":9.3,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "missing":[
@@ -55699,15 +55645,33 @@ window.KEDRIVO = {
 "min_quality":60
 },
 {
+"coin":"LTC",
+"direction":"short",
+"quality":83,
+"components":{
+"shoda zpráv a trendu":23.2,
+"síla sentimentu":0.0,
+"RSI":20.0,
+"zisk : riziko":10.0,
+"riziko trhu":15.0,
+"volatilita":15.0
+},
+"missing":[
+"papír: pauza po 3 ztrátách v řadě"
+],
+"signal_type":"graf",
+"min_quality":70
+},
+{
 "coin":"AVAX",
 "direction":"short",
-"quality":76,
+"quality":82,
 "components":{
-"shoda zpráv a trendu":32.1,
+"shoda zpráv a trendu":24.8,
 "síla sentimentu":0.0,
-"RSI":10.9,
+"RSI":17.1,
 "zisk : riziko":10.0,
-"riziko trhu":7.5,
+"riziko trhu":15.0,
 "volatilita":15.0
 },
 "missing":[
@@ -55719,55 +55683,55 @@ window.KEDRIVO = {
 {
 "coin":"DOGE",
 "direction":"short",
-"quality":69,
+"quality":76,
 "components":{
-"shoda zpráv a trendu":35.2,
+"shoda zpráv a trendu":33.5,
 "síla sentimentu":0.0,
-"RSI":2.5,
+"RSI":3.6,
 "zisk : riziko":10.0,
-"riziko trhu":7.5,
+"riziko trhu":15.0,
 "volatilita":14.1
 },
 "missing":[
-"skóre kvality 69 < 70 (návrh jen z grafu)",
 "papír: pauza po 3 ztrátách v řadě"
 ],
 "signal_type":"graf",
 "min_quality":70
 },
 {
-"coin":"BTC",
-"direction":"short",
-"quality":60,
+"coin":"BNB",
+"direction":"long",
+"quality":63,
 "components":{
-"shoda zpráv a trendu":26.8,
-"síla sentimentu":10.0,
-"RSI":3.5,
+"shoda zpráv a trendu":0.0,
+"síla sentimentu":35.0,
+"RSI":3.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "missing":[
+"cena je pod 50h průměrem",
 "papír: pauza po 3 ztrátách v řadě"
 ],
 "signal_type":"zpravy",
 "min_quality":60
 },
 {
-"coin":"BNB",
+"coin":"BTC",
 "direction":"long",
-"quality":58,
+"quality":53,
 "components":{
 "shoda zpráv a trendu":0.0,
-"síla sentimentu":35.0,
+"síla sentimentu":25.2,
 "RSI":3.0,
 "zisk : riziko":5.0,
-"riziko trhu":5.0,
+"riziko trhu":10.0,
 "volatilita":10.0
 },
 "missing":[
 "cena je pod 50h průměrem",
-"skóre kvality 58 < 60",
+"skóre kvality 53 < 60",
 "papír: pauza po 3 ztrátách v řadě"
 ],
 "signal_type":"zpravy",
@@ -55848,7 +55812,7 @@ window.KEDRIVO = {
 "rsi":37.80517296322631,
 "outcome":{
 "book":"odmitnute",
-"pnl":11.86,
+"pnl":3.31,
 "r":null,
 "closed":false,
 "exit_reason":null,
@@ -56408,7 +56372,7 @@ window.KEDRIVO = {
 "rsi":45.438993129499245,
 "outcome":{
 "book":"odmitnute",
-"pnl":19.03,
+"pnl":14.49,
 "r":null,
 "closed":false,
 "exit_reason":null,
@@ -56568,7 +56532,7 @@ window.KEDRIVO = {
 "rsi":45.548783072411936,
 "outcome":{
 "book":"odmitnute",
-"pnl":18.49,
+"pnl":14.07,
 "r":null,
 "closed":false,
 "exit_reason":null,
@@ -56610,7 +56574,7 @@ window.KEDRIVO = {
 "signal_type":"zpravy",
 "outcome":{
 "book":"odmitnute",
-"pnl":11.86,
+"pnl":3.31,
 "r":null,
 "closed":false,
 "exit_reason":null,
@@ -56650,7 +56614,7 @@ window.KEDRIVO = {
 "signal_type":"zpravy",
 "outcome":{
 "book":"odmitnute",
-"pnl":19.03,
+"pnl":14.49,
 "r":null,
 "closed":false,
 "exit_reason":null,
@@ -56690,7 +56654,7 @@ window.KEDRIVO = {
 "signal_type":"zpravy",
 "outcome":{
 "book":"odmitnute",
-"pnl":18.49,
+"pnl":14.07,
 "r":null,
 "closed":false,
 "exit_reason":null,
@@ -58536,11 +58500,11 @@ window.KEDRIVO = {
 "papir":{
 "since":1796038689,
 "btc_start":59597.5,
-"btc_now":46237,
-"hold_pnl":-448.36,
-"hold_pct":-22.42,
-"account_pnl":-10.1,
-"diff_pct":21.91,
+"btc_now":46294,
+"hold_pnl":-446.44,
+"hold_pct":-22.32,
+"account_pnl":-13.98,
+"diff_pct":21.62,
 "curve":[
 [
 1796038689,
@@ -60583,19 +60547,19 @@ window.KEDRIVO = {
 1556.7
 ],
 [
-1798039265,
-1551.64
+1798039890,
+1553.56
 ]
 ]
 },
 "moje":{
 "since":1796041672,
 "btc_start":59316.5,
-"btc_now":46237,
-"hold_pnl":-441.01,
-"hold_pct":-22.05,
+"btc_now":46294,
+"hold_pnl":-439.09,
+"hold_pct":-21.95,
 "account_pnl":-69.85,
-"diff_pct":18.56,
+"diff_pct":18.46,
 "curve":[
 [
 1796041672,
@@ -62630,19 +62594,19 @@ window.KEDRIVO = {
 1564.07
 ],
 [
-1798039265,
-1558.99
+1798039890,
+1560.91
 ]
 ]
 },
 "papir_graf":{
 "since":1796060450,
 "btc_start":59219.4,
-"btc_now":46237,
-"hold_pnl":-438.45,
-"hold_pct":-21.92,
-"account_pnl":-80.43,
-"diff_pct":17.9,
+"btc_now":46294,
+"hold_pnl":-436.53,
+"hold_pct":-21.83,
+"account_pnl":-88.04,
+"diff_pct":17.42,
 "curve":[
 [
 1796060450,
@@ -64661,19 +64625,19 @@ window.KEDRIVO = {
 1566.64
 ],
 [
-1798039265,
-1561.55
+1798039890,
+1563.47
 ]
 ]
 },
 "papir_denni":{
 "since":1796515283,
 "btc_start":43042.4,
-"btc_now":46237,
-"hold_pnl":148.44,
-"hold_pct":7.42,
-"account_pnl":70.03,
-"diff_pct":-3.92,
+"btc_now":46294,
+"hold_pnl":151.09,
+"hold_pct":7.55,
+"account_pnl":66.71,
+"diff_pct":-4.22,
 "curve":[
 [
 1796515283,
@@ -66228,8 +66192,8 @@ window.KEDRIVO = {
 2155.44
 ],
 [
-1798039265,
-2148.44
+1798039890,
+2151.09
 ]
 ]
 }
