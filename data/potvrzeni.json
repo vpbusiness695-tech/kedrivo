@@ -83,8 +83,10 @@
    "direction": "long",
    "since": 1797994274,
    "until": 1798001474,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -99,8 +101,10 @@
    "direction": "long",
    "since": 1797993688,
    "until": 1798000888,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-long": {
    "coin": "DOGE",
@@ -155,8 +159,10 @@
    "direction": "long",
    "since": 1797994274,
    "until": 1798001474,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
