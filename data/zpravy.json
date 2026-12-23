@@ -1,63 +1,5 @@
 {
  "articles": {
-  "dab75be888bba3f6": {
-   "title": "Anthropic Launches Opus 5.6 With AI Research Limits",
-   "link": "https://thedefiant.io/frontier/ai/anthropic-launches-opus-5-6-with-ai-research-limits",
-   "summary": "The new Claude topped Artificial Analysis’s index at max effort. One setting lower, it matched Fable 5.2’s score at about a tenth of the cost per benchmark task.",
-   "published": 1797883291,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797883306,
-   "id": "dab75be888bba3f6",
-   "score": 0.173,
-   "words": [
-    "launches",
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a6e25db2c9fbdf5": {
-   "title": "Aave Votes on Borrowing Speed Limits for Ethereum Core",
-   "link": "https://thedefiant.io/news/defi/aave-votes-on-borrowing-speed-limits-for-ethereum-core",
-   "summary": "Automated top-ups could occur at most once every 30 minutes per asset. Deposit limits would stay unchanged.",
-   "published": 1797883063,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797883306,
-   "id": "0a6e25db2c9fbdf5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "12a0e716928a4ec0": {
-   "title": "Aave Votes on Borrowing Speed Limits for Ethereum Core - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLS1iRmlFM1NfZDQ3QVhmdEJHWkZ5b2ZfclRIODVBcmc5Tk85bjB0WldrU1ZBQ3RpdVBvNi1GajA0VXo5aGN2bmYtcDRVSnV0UG9VSGpBQUdGZnBBX0haa0l1WmtGa1Q3ZW1OcFpLN0t2eDJrXzRRMENQSnpScWtYek1xa2F6ZlpxS2dTb1BrOA?oc=5",
-   "summary": "Aave Votes on Borrowing Speed Limits for Ethereum Core The Defiant",
-   "published": 1797883210,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797883306,
-   "id": "12a0e716928a4ec0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "17316657e398f845": {
    "title": "Coinbase Vendor Breach Exposes ID Numbers and Links to Customer Selfies",
    "link": "https://bitcoinist.com/coinbase-vendor-breach-id-numbers-selfies/",
@@ -74,25 +16,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1d3fe73ab871bc8": {
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-   "published": 1797883200,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797883870,
-   "id": "c1d3fe73ab871bc8",
-   "score": 0.291,
-   "words": [
-    "purchase"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -206,27 +129,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0203647df7837b4a": {
-   "title": "What Would It Take for Bitcoin, Ethereum, and XRP to End 2026 in the Green? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTWptdGZTNkY4d1hvd1VUY1FGckNGMG45UkZpRDFRNnpoNE1KNFBSTTJYME1PcmVqcXhtN1ZpSmZsQ0lxQnV4bUFjbThCTFNpblVtUXVid0J1ejhSakxVSjZOTEM5bndLcnk4UVp6Q2F6T0Z6ZVdPenZIaUV1Z2NZUUNGQm1ab2xmQ2JUcWNhVThzQkwwRE9GSVJTR1hCT2l6VzFoZnFvak5TLW8ydW5YelR3VnUzeWpYaWU0cENOZzNvUWhpemo1U3ctX0w1ZmJpbE41OUEtdG9ZN3RIQmJjWkZLbVp4NWlBc0hZRlNn?oc=5",
-   "summary": "What Would It Take for Bitcoin, Ethereum, and XRP to End 2026 in the Green? The Globe and Mail",
-   "published": 1797883262,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797884469,
-   "id": "0203647df7837b4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -866,27 +768,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "7ac201f191af46df": {
-   "title": "Ethereum (ETH) Flashes Bullish Signal Unseen Since September: Are Bears Finally Retreating? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0JRMEF5dW5lRVBIbWdUeVZaUDRpTHF1Q04wamFnUzJkRXdfR19YeGxOUGRZWXhnRWxxVzVUZmpORGwtbGFGNllqVFpIMndBeVhNWndWVUVObHpFdERyenFJcGoyNFhoYUtvYjZFWGxWOWpyUGd3emc3aE9objJZZlFHcmtsNUhJQ3FUWGMzLUVHZ19BbW4zYWpvLTVveEdrb01GWkVmSXhYaDJXN3IzeUlMNlNOVHQwZlZqOW9KZ2x3Rnc?oc=5",
-   "summary": "Ethereum (ETH) Flashes Bullish Signal Unseen Since September: Are Bears Finally Retreating? CryptoRank",
-   "published": 1797882913,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797887340,
-   "id": "7ac201f191af46df",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ebd750cb06ee274c": {
    "title": "The XRP Ledger Keeps Getting Upgraded. Why Isn’t XRP’s Price Following? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMW83OEFNUnpoRmgtU1EtSXpqN3NES3A5SEt1MWNsRUN3M2Vha19BWHBMa19KR3A0WUpOaWxuOW1xWjMwTVlUTkVJd2JHS1d0WFNGUnF2STkxeTFFRzlBNmVjQ1hsYlY3ZXg0bVQ5bHJ6N0s3azUxaUxjRm5nd3h6RlBfN3YzSDlpU0Y5V1VUMTNNTjQ4UFpvdjZDOU9IN1FmMWt5MldYX0NYT1JiYnN1ekZweWUtOXh2VW1PYkJrc0ZNWkdy?oc=5",
@@ -977,23 +858,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e3e53df8661d79de": {
-   "title": "Amazon Instead of Nvidia: Tech Optimist Dan Ives Updates His Top Stock Picks for 2027 - Oninvest",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmhSMEI4aXNrdFF3MDE5UDBFWXc5aEdnRkN3VnhscEFNTjNTazNhcmxtdEM1Q2FHcUw1dXZPUFl2MVlsS1JRcEFpVmp4Zy1mVXZyWWtGUk9Ick9UV1JRWHpSLWszdzZNdkJVd29reFE1bWlmMWpscm9xMm8tTGUtNUotek1RdUNYUDJrejlJNTZVTVVyaGt5bzA5NjdLQS1qX1hRblVHSzZ0LWYyWkZLMFI3VGU2WGc?oc=5",
-   "summary": "Amazon Instead of Nvidia: Tech Optimist Dan Ives Updates His Top Stock Picks for 2027 Oninvest",
-   "published": 1797883195,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797887340,
-   "id": "e3e53df8661d79de",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "69af4b65fd7ebc6a": {
    "title": "Dollar Pauses Rally as Fed Rate Hike Odds for January Stand Near 83% - PrimeXBT",
@@ -1323,23 +1187,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "b5613691af47b5a3": {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "published": 1797883200,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797889267,
-   "id": "b5613691af47b5a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "464724e5c9d9e1e8": {
    "title": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
@@ -2368,25 +2215,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "996f4c694a9aea3d": {
-   "title": "1 EUR to BEACH - Euro to Solana Beach Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCblN1cUJ3UzVmVmZTaTdxWkhibEpXSFBsUGNCNHJxQWtDUDU5OUlOVXVWdmhYVHp6aGh1S1RnSTVmbENhQlRncTdmSUdjclpPV2d0SVVrcTdYVEM2b014VjRRX0FIT1k?oc=5",
-   "summary": "1 EUR to BEACH - Euro to Solana Beach Live Exchange Rate Bleap",
-   "published": 1797882725,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797894102,
-   "id": "996f4c694a9aea3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "8489293acb9acd14": {
    "title": "XRP Options Traders Price In 90% Bigger Move than Usual - TradingView",
@@ -4545,23 +4373,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20d8766f1d19ba98": {
-   "title": "Optimism vote to return 44.2M OP to Binance trails quorum with 2 days left - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCWG9obzRiLUhfVVgtLXhwWW9kaDM1NmJvU1RoejJYZ1FjbEc5YmlYNDZneXdkUFBZS3NSRXBjSmdSQndTUE5NdmVYUS0xbjdBckJLWV9nS091NlZBai1wOUFKYkx1dS02QmpGbGlSUFFHeWZ5OU1xSHJxSlI?oc=5",
-   "summary": "Optimism vote to return 44.2M OP to Binance trails quorum with 2 days left Cryptopolitan",
-   "published": 1797883209,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797905472,
-   "id": "20d8766f1d19ba98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -15184,26 +14995,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "256d026e37ae4667": {
-   "title": "NEAR Protocol Records a Surge in Activity as DEX Trading Volume Rises by 218% - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORUZmbnVXOVJKbTQ1bTBHdjh1SjI0cG5wbTJRTFdjX29VSkxyU2xxWGdzR25aVEd6R2lHOGZjUXN3TjZBMVpuR3l2MWN1Mm1uVEhid2lEUUU1VWU1UEhVVDVkaC1rbjVfWXJQTHU0ZWJFVTU2OTZxdFF4bW00eUtnRVJCRHFGdnJa?oc=5",
-   "summary": "NEAR Protocol Records a Surge in Activity as DEX Trading Volume Rises by 218% Kriptofoni",
-   "published": 1797882900,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797939661,
-   "id": "256d026e37ae4667",
-   "score": 0.938,
-   "words": [
-    "rises",
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -32738,7 +32529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "72d925f9336a8c07": {
    "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
@@ -34691,7 +34482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "25a1ef361122cf87": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Benzinga",
@@ -36399,7 +36190,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "99f684abf116ac7d": {
    "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - CryptoRank",
@@ -43682,7 +43473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "caf51fd063ba8d9d": {
    "title": "1 BNB to TRUMP XMAS - Binance Coin to Trump Xmas Duo Live Exchange Rate - Bleap",
@@ -46588,7 +46379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ef87c5b5f24c7f48": {
    "title": "Dogecoin price on 22 Dec at 5:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -58993,7 +58784,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ae03df147c665777": {
    "title": "Financial Stocks Rise As Rate Hike Expectations Grow - Finimize",
@@ -59463,7 +59254,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "65ec3e859a815d78": {
    "title": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market - Yahoo Finance",
@@ -59606,7 +59397,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4718b098506672bb": {
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -59913,7 +59704,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "84752174ec95be24": {
    "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ - Bitcoin Magazine",
@@ -60069,6 +59860,228 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "770b46a5417ecfae": {
+   "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
+   "link": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
+   "summary": "Deribit’s $0.80 put was quoted 15 USDC higher per contract for another week of downside protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798056056,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798056110,
+   "id": "770b46a5417ecfae",
+   "score": 0.075,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "307009db6e4bb231": {
+   "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+   "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+   "summary": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+   "published": 1798055460,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798056110,
+   "id": "307009db6e4bb231",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bc824753fe5c6e3": {
+   "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3VqeXE4WnhjVjA5cXFhVUpjaWhrdTA0b21oa2JkclNqZG5GekNacTlzOVJPVnVwMlZNMEZwUFBvaklEMlpwRVJqV1NhcVY1Zk9TSWQ1Q3NPSmFBbE00YVpZY1cxZ0lEZGIxWkpMVGpPbEtRMlhRVTZuemJGVk91Y1pwUklRazJVb1Nn?oc=5",
+   "summary": "Aave Activates Dynamic Borrow Caps on Ethereum Core The Defiant",
+   "published": 1798055972,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798056110,
+   "id": "2bc824753fe5c6e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "87a4f45a5293ad06": {
+   "title": "Can Ethereum’s oversold bounce clear the hourly EMA50 at $1,507.52? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wSHkyaHBpaVlFaXFfS2RhdlZ3d1VyVXRBWm50Zkw5TkNCTEhVMzNLSDZhbldkN2E1RUN3MjRSaEpMNUFCSEp1RlFBVGpuOHI3cUFkNHJtams1Zw?oc=5",
+   "summary": "Can Ethereum’s oversold bounce clear the hourly EMA50 at $1,507.52? Cryptonews.net",
+   "published": 1798055546,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798056110,
+   "id": "87a4f45a5293ad06",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b1cc2c809209cdbb": {
+   "title": "Solana remains below all three daily averages as RSI improves to 45.5 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xTUM5X0QzbnNVaU8ySEIwWklqeHJKSk5RXzlKTkJmSDdDUXdLXzYzdmU3ZWlQbHVRQlZBRWtOa09BUFRjbUVya0lRcHl1VDl3aDN1WGE5R09keFE?oc=5",
+   "summary": "Solana remains below all three daily averages as RSI improves to 45.5 Cryptonews.net",
+   "published": 1798055546,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798056110,
+   "id": "b1cc2c809209cdbb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5fb24c81193e791c": {
+   "title": "XRP Ledger Foundation Targets Q1 2027 Vote on Post-Quantum Signatures - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzQ2bXF0MFRTaVNhVmZBWXU1RHdRaW5iWlhVaWRybzVrekFSMDlMUno5U2RfLXdkZjZPUnJQQXRjZTlQSXZiWXdTellURkxGMTNwLWg5SGIyeFpRc1F2Vm1JOXJnQ2R5LTBUb3NudEEySXRscFdjMGJMV24ycXNLeEtKQzJQM05BU0t5THhMX2o0UkJpRk5RN3pyd3k?oc=5",
+   "summary": "XRP Ledger Foundation Targets Q1 2027 Vote on Post-Quantum Signatures PrimeXBT",
+   "published": 1798055482,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798056110,
+   "id": "5fb24c81193e791c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f07936c205f0e149": {
+   "title": "'We Got GPT to Run on Ada': Cardano (ADA) Founder’s ‘GPT-Ada’ Joke Backfires With Crypto Holders - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QV0thcjFPY0pqOElHbEpnTEpqN1NObDQxSGwyck51WGVQVF8wajJ4NUlMajB1UFA2M09WN2UyMXJUVHd4ckhBSkVCTTRRZG9BdFA0MUpHUjYwUQ?oc=5",
+   "summary": "'We Got GPT to Run on Ada': Cardano (ADA) Founder’s ‘GPT-Ada’ Joke Backfires With Crypto Holders Cryptonews.net",
+   "published": 1798056029,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798056110,
+   "id": "f07936c205f0e149",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c5f4df56e419c9e7": {
+   "title": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act (USDT-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVpKSkNPdzhqaWgwRV9qV1ZBd0xOTWlzdFhrRms2blRoUjZmQzNxZWM4clRtaHlXZy1Ucmo5dHZSMC1vTlpMc01xUnZMbUMwRVpYdGlkX0lwbXRBbWJUeGlMVWVUMTg4U0ZiWEJJTUFPbzhKekdTbEFEaGNRdUxjOF8xd3FzZXZxYndoMFVfdktycDYwdldXM2JXX0ZsWmdJc2VIcjM3Mi0wMTU3QTRLQTMyRlZzQQ?oc=5",
+   "summary": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act (USDT-USD) Seeking Alpha",
+   "published": 1798055385,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798056110,
+   "id": "c5f4df56e419c9e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34093c444521c343": {
+   "title": "Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+   "summary": "Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact Reuters",
+   "published": 1798047287,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798056110,
+   "id": "34093c444521c343",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bac7b1c4f11fd2b4": {
+   "title": "Better AI Stock: Nvidia vs. Anthropic - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckdERnhZVGlJTGw3eHlGalp6ZUdHTS1TRzZWa1ZudHpkQmxCZHQ2dFpLWmw3bEFHZVBqNHlmb0I5LUtuTnhjYkhOdXEyTkZmY1V3MWFfcXY5aEtScElRazV6QlNyS1J2VGZsalViN1NkNXl5NWRieXhyZlg3QkZlSERzV2RKRzJzUTk1TXlGZURrWm9Na2pCYnhJTVljRVFodGdoU3pmampwZkVaZGxpV1E5eGVxVDdDUnlNTjd3?oc=5",
+   "summary": "Better AI Stock: Nvidia vs. Anthropic The Globe and Mail",
+   "published": 1798055612,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798056110,
+   "id": "bac7b1c4f11fd2b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e6881260489730b8": {
+   "title": "‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjJhWTFkYUE1dFJjTzlQb2tIc0xFNFFZN29nc09XZWkxcUQzTEhJb3FodVRPWXBndXEwQUVUR21uZDhiLW9CVU9jZDVhU2ZHREs0M0VzUm5jaUtGZ3liSFV2TWFXV0hwWFlHck9uMEwwMUw4eDd1Zms2NjRIYTFQUGhadUFBU2d1eTBoaEtqYUlQSUlTYmFsTGk2LVdyZw?oc=5",
+   "summary": "‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside Yahoo Finance",
+   "published": 1798052087,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798056110,
+   "id": "e6881260489730b8",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9a85f5d78d5048ea": {
+   "title": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFJ1VUxGWXNCTEI2MnVYemVCVmNYa2ZQMWcxNk10VlRXb2dydnlmNXZIa1hxaWgzamphNHNDSUtBOWs2SVRFWUxhU2N2a3lZTTJ6Qlh1aE1NT2FOaTZ4RldRQ25ya2Vlc1hseVB2THBHemJUUXh3eTNfWDl4T09rTlFNVVctRmx1ZXRhSFJoQllPUEJDeGFNM2F5NWhfNUZwT3c?oc=5",
+   "summary": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show Yahoo Finance",
+   "published": 1798051123,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798056110,
+   "id": "9a85f5d78d5048ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
