@@ -16,15 +16,15 @@
    "risk_usd": 40.06,
    "notional": 2225.01,
    "entry_ts": 1798011100,
-   "checked": 1798017070,
+   "checked": 1798017673,
    "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 26.03,
-   "last_price": 0.128,
+   "unrealized": 20.75,
+   "last_price": 0.1277,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -53,6 +53,177 @@
    },
    "base_risk_usd": 40.06,
    "orig": "papir_graf:95"
+  },
+  {
+   "id": 196,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.771951,
+   "sl": 0.7619593119464183,
+   "sl_initial": 0.7619593119464183,
+   "tp1": 0.7869385320803727,
+   "tp2": 0.7919343761071636,
+   "tp": 0.7919343761071636,
+   "qty": 3696.5953856026476,
+   "qty_open": 3696.5953856026476,
+   "risk_usd": 40.9,
+   "notional": 2853.59,
+   "entry_ts": 1798017673,
+   "checked": 1798017673,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment XRP +0,49 (17 zpráv za 24 h); trend: cena 0,7720 $ nad 50h průměrem 0,7571 $; RSI 14: 59",
+   "quality": 93,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.0,
+   "last_price": 0.771951,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+   "fees": 1.426795,
+   "slippage": 0.570718,
+   "funding": 0.0,
+   "funding_ts": 1798017673,
+   "trailing": true,
+   "atr": 0.006661125369054487,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 40.9,
+   "orig": "papir:108"
+  },
+  {
+   "id": 197,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 47280,
+   "sl": 46681.297786781564,
+   "sl_initial": 46681.297786781564,
+   "tp1": 48178.053319827646,
+   "tp2": 48477.404426436864,
+   "tp": 48477.404426436864,
+   "qty": 0.030779481929471525,
+   "qty_open": 0.030779481929471525,
+   "risk_usd": 20.45,
+   "notional": 1455.25,
+   "entry_ts": 1798017673,
+   "checked": 1798017673,
+   "reason": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,30 (126 zpráv za 24 h); trend: cena 47 280 $ nad 50h průměrem 46 395 $; RSI 14: 56",
+   "quality": 92,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.02,
+   "last_price": 47280,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
+   "fees": 0.727627,
+   "slippage": 0.291051,
+   "funding": 0.0,
+   "funding_ts": 1798017673,
+   "trailing": true,
+   "atr": 399.13480881228855,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.45,
+   "orig": "papir:109"
+  },
+  {
+   "id": 198,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 59.0,
+   "sl": 58.131582809482936,
+   "sl_initial": 58.131582809482936,
+   "tp1": 60.3026257857756,
+   "tp2": 60.73683438103413,
+   "tp": 60.73683438103413,
+   "qty": 10.759680083428139,
+   "qty_open": 10.759680083428139,
+   "risk_usd": 10.23,
+   "notional": 634.82,
+   "entry_ts": 1798017673,
+   "checked": 1798017673,
+   "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,40 (13 zpráv za 24 h); trend: cena 59,00 $ nad 50h průměrem 58,40 $; RSI 14: 53",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.44,
+   "last_price": 59.0,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
+   "fees": 0.317411,
+   "slippage": 0.126964,
+   "funding": 0.0,
+   "funding_ts": 1798017673,
+   "trailing": true,
+   "atr": 0.5789447936780424,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.23,
+   "orig": "papir:110"
   }
  ],
  "closed": [
@@ -14058,14 +14229,14 @@
   ],
   [
    1798015271,
-   1962.79
+   1954.05
   ]
  ],
- "next_id": 196,
+ "next_id": 199,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798017070,
-  1962.79
+  1798017673,
+  1954.05
  ]
 }

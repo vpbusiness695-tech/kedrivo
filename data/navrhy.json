@@ -1,5 +1,5 @@
 {
- "next_id": 337,
+ "next_id": 342,
  "items": {
   "150": {
    "coin": "AVAX",
@@ -21395,6 +21395,542 @@
    "closed_ts": 1797931259,
    "tracked": true,
    "trade_id": 328
+  },
+  "337": {
+   "coin": "XRP",
+   "direction": "long",
+   "quality": 93,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 28.4,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
+   "entry": 0.771951,
+   "sl": 0.7619593119464183,
+   "tp1": 0.7869385320803727,
+   "tp2": 0.7919343761071636,
+   "tp": 0.7919343761071636,
+   "sl_dist": 0.009991688053581731,
+   "qty": 3488.6142241523894,
+   "notional": 2693.0392389486615,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment XRP +0,49 (17 zpráv za 24 h)",
+    "trend: cena 0,7720 $ nad 50h průměrem 0,7571 $ (+1,96 %)",
+    "RSI 14: 59",
+    "ATR 14 h: 0,0067 $ (0,86 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
+   ],
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment XRP +0,49 (17 zpráv za 24 h); trend: cena 0,7720 $ nad 50h průměrem 0,7571 $; RSI 14: 59",
+   "news": [
+    {
+     "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.782,
+     "count": 3
+    },
+    {
+     "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWNYS2ZLOERHUnJWemx3RFNvbmJNU3pvUWQyNHlqX2hzRVA0LXlWMGQxdUNJN2lueHBOMV9JTXd4MjF5RW1wRWVlaXY0MjhrUC05Z3M1ZWFWMzc5MXJBU0lfOFB3aTUydWpDcUpOZ1o5VExkU19GanZxSG0tYmtodGJCcEVNS1g0QlVZSFY5Qkl1M19IV3hKZXpFOWtjNjZFSUJWd1JkV0hOYmI2NGltYkI5eHpGVHRyWmM0b3M5b3YxYlpGcmV3Z3NEbGQ?oc=5",
+     "source": "Google News: chainlink",
+     "score": 0.635,
+     "count": 4
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7620 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7571 $.",
+   "ts": 1798017673,
+   "valid_until": 1798024873,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.7570755800000001,
+   "rsi": 59.001551821036685,
+   "signal_type": "zpravy",
+   "atr": 0.006661125369054487,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 39,
+    "winrate": 46.2,
+    "winrate_low": 33.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 39/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2693.04
+   },
+   "id": "337",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    5850
+   ],
+   "checked_ts": 1798017673,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>93</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 28\n\nVstup: <b>0,7720 $</b>\nStop-loss: <b>0,7620 $</b> (1,5 × ATR)\nCíl 1: <b>0,7869 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7919 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 39/50 obchodů)</b>\nPozice: 3 488,61422 XRP ≈ 2 693,04 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About t</a> (Google News: ethereum, +0,78, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWNYS2ZLOERHUnJWemx3RFNvbmJNU3pvUWQyNHlqX2hzRVA0LXlWMGQxdUNJN2lueHBOMV9JTXd4MjF5RW1wRWVlaXY0MjhrUC05Z3M1ZWFWMzc5MXJBU0lfOFB3aTUydWpDcUpOZ1o5VExkU19GanZxSG0tYmtodGJCcEVNS1g0QlVZSFY5Qkl1M19IV3hKZXpFOWtjNjZFSUJWd1JkV0hOYmI2NGltYkI5eHpGVHRyWmM0b3M5b3YxYlpGcmV3Z3NEbGQ?oc=5\">XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - 24/7 Wall St.</a> (Google News: chainlink, +0,64, 4× zdroje)\n• sentiment XRP +0,49 (17 zpráv za 24 h)\n• trend: cena 0,7720 $ nad 50h průměrem 0,7571 $ (+1,96 %)\n• RSI 14: 59\n• ATR 14 h: 0,0067 $ (0,86 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7620 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7571 $.\n⏳ Platí do 12:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 5×, úspěšnost 60 %, průměr +0,38R\n🥈 Druhý nejlepší: BTC long se skóre 92\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "338": {
+   "coin": "BTC",
+   "direction": "long",
+   "quality": 92,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 27.5,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 28",
+   "entry": 47280,
+   "sl": 46681.297786781564,
+   "tp1": 48178.053319827646,
+   "tp2": 48477.404426436864,
+   "tp": 48477.404426436864,
+   "sl_dist": 598.7022132184328,
+   "qty": 0.05809547828220872,
+   "notional": 2746.754213182828,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BTC +0,30 (126 zpráv za 24 h)",
+    "trend: cena 47 280 $ nad 50h průměrem 46 395 $ (+1,91 %)",
+    "RSI 14: 56",
+    "ATR 14 h: 399,13 $ (0,84 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
+   ],
+   "reason_short": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,30 (126 zpráv za 24 h); trend: cena 47 280 $ nad 50h průměrem 46 395 $; RSI 14: 56",
+   "news": [
+    {
+     "title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1RSQkg4T2pqMTlUMWpsUnF4NVV6WkJ1OEE5YkpFbjUtb3NxYkhtM2FGSzRfVG1qaDBtRXgwTkpTbGJ5LVZvcXlwTWJUNDJNdmxMNU5IYTVubzNRUkRRYU84WEtwMFlMRURxdG9VM216M0RmTVJsY2NtRXdKc3lRT0pOaXVOZjlwc3VFN3lKVkc4UFN5NmZtYmpqLUhoamM?oc=5",
+     "source": "Google News: bitcoin",
+     "score": 0.874,
+     "count": 1
+    },
+    {
+     "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+     "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+     "source": "Bitcoin Magazine",
+     "score": 0.946,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 46 681 $ nebo se hodinová svíčka uzavře pod 50h průměrem 46 395 $.",
+   "ts": 1798017673,
+   "valid_until": 1798024873,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 46395.038,
+   "rsi": 56.15821227855012,
+   "signal_type": "zpravy",
+   "atr": 399.13480881228855,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 39,
+    "winrate": 46.2,
+    "winrate_low": 33.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 39/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2746.75
+   },
+   "id": "338",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798017673
+  },
+  "339": {
+   "coin": "SOL",
+   "direction": "long",
+   "quality": 82,
+   "components": {
+    "shoda zpráv a trendu": 23.8,
+    "síla sentimentu": 23.3,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 24, síla sentimentu 23",
+   "entry": 59.0,
+   "sl": 58.131582809482936,
+   "tp1": 60.3026257857756,
+   "tp2": 60.73683438103413,
+   "tp": 60.73683438103413,
+   "sl_dist": 0.8684171905170637,
+   "qty": 40.61723729091016,
+   "notional": 2396.4170001636994,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment SOL +0,40 (13 zpráv za 24 h)",
+    "trend: cena 59,00 $ nad 50h průměrem 58,40 $ (+1,02 %)",
+    "RSI 14: 53",
+    "ATR 14 h: 0,5789 $ (0,98 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
+   ],
+   "reason_short": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,40 (13 zpráv za 24 h); trend: cena 59,00 $ nad 50h průměrem 58,40 $; RSI 14: 53",
+   "news": [
+    {
+     "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWdlQ3lOQkVYS0NHNXE2dnZQZDlDSVhFbmJJX0NHMzlOUW1nQk5vWk5JNzR4cjM4RHpGOG84QjB2Z1A3VVdqUk5KaUN1Y250OTRnUnAwRVdyUjE3Vk8wNVZCdzdZSDJ3NnFPSXlqRnpyZFBBYm1hc29sYy1xU05jdVREbEswMHZj?oc=5",
+     "source": "Google News: solana",
+     "score": 0.872,
+     "count": 3
+    },
+    {
+     "title": "Solana rallies amid mixed momentum signals and resistance at $59.49 - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRW9RbXhiNTV1RGlsd0h3cHRvVTBQMHNkemRDVnZvLWNDZlh0bmhBelQ5cmltdHlBM1ROcDVja1FkWVFOcDRhUW9rYS1LNDItR3M5TUFpejZEOTZiZXdUUDdpR2NzdU5iTmc5d1A3OGZ0SjAtVHUtbmt3YWo5M0JDVGxEV3ROcGIxaDhrNmFRaTBZQTVtQ1F4ZExyWTFESXpsRVE?oc=5",
+     "source": "Google News: solana",
+     "score": 0.782,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 58,13 $ nebo se hodinová svíčka uzavře pod 50h průměrem 58,40 $.",
+   "ts": 1798017673,
+   "valid_until": 1798024873,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 58.401787999999996,
+   "rsi": 52.97408139755006,
+   "signal_type": "zpravy",
+   "atr": 0.5789447936780424,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 39,
+    "winrate": 46.2,
+    "winrate_low": 33.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 39/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: solana",
+   "news_title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2396.42
+   },
+   "id": "339",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798017673
+  },
+  "340": {
+   "coin": "DOGE",
+   "direction": "long",
+   "quality": 80,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 15.8,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 9.6
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 16",
+   "entry": 0.04977558,
+   "sl": 0.048987284135523765,
+   "tp1": 0.05095802379671436,
+   "tp2": 0.05135217172895248,
+   "tp": 0.05135217172895248,
+   "sl_dist": 0.000788295864476238,
+   "qty": 45021.75790576798,
+   "notional": 2240.9841123791866,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment DOGE +0,27 (17 zpráv za 24 h)",
+    "trend: cena 0,0498 $ nad 50h průměrem 0,0488 $ (+1,99 %)",
+    "RSI 14: 56",
+    "ATR 14 h: 0,0005 $ (1,06 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
+   ],
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment DOGE +0,27 (17 zpráv za 24 h); trend: cena 0,0498 $ nad 50h průměrem 0,0488 $; RSI 14: 56",
+   "news": [
+    {
+     "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.782,
+     "count": 3
+    },
+    {
+     "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXVpOHQwT1VkU3BzaWFMOVE5VFNQUkVTcjFjamY2VEdsYU9Xa2RPMDZtT2s2bTdZVEJta3N0dm4xbERxR3dIaDFCbHBHWkJBZlM3Qjd2RkR3Qk1jMWpMR3Y5QklwSUF5S1p0X2dpcjNaLTN4eWt1QjBQOTRiaGl2T3dTSHN4QjR2b2NMUFZGcWs2X0hHSFV4Tw?oc=5",
+     "source": "Google News: dogecoin",
+     "score": 0.96,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,0490 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,0488 $.",
+   "ts": 1798017673,
+   "valid_until": 1798024873,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.048802139599999995,
+   "rsi": 56.19234320089324,
+   "signal_type": "zpravy",
+   "atr": 0.0005255305763174921,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 39,
+    "winrate": 46.2,
+    "winrate_low": 33.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 39/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2240.98
+   },
+   "id": "340",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798017673
+  },
+  "341": {
+   "coin": "BNB",
+   "direction": "long",
+   "quality": 63,
+   "components": {
+    "shoda zpráv a trendu": 22.6,
+    "síla sentimentu": 5.6,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 23, RSI 10",
+   "entry": 451.55,
+   "sl": 446.5528423363456,
+   "tp1": 459.04573649548166,
+   "tp2": 461.5443153273089,
+   "tp": 461.5443153273089,
+   "sl_dist": 4.997157663654421,
+   "qty": 3.4308717450612565,
+   "notional": 1549.2101364824105,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BNB +0,48 (1 zpráv za 24 h)",
+    "trend: cena 451,55 $ nad 50h průměrem 448,40 $ (+0,70 %)",
+    "RSI 14: 53",
+    "ATR 14 h: 3,331 $ (0,74 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
+   ],
+   "reason_short": "„Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com“; sentiment BNB +0,48 (1 zpráv za 24 h); trend: cena 451,55 $ nad 50h průměrem 448,40 $; RSI 14: 53",
+   "news": [
+    {
+     "title": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLMjl2anBNYzUtTEtVZmk0c1Q3VW5VZ05WdV9Md2JxZGxzVWFqdVdQOVIzeGFFMTFOY0xZYmhta1RxUEVxdGl6VDlPWHNYZDd2MmlEM1pvdTZIZw?oc=5",
+     "source": "Google News: BNB",
+     "score": 0.482,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 446,55 $ nebo se hodinová svíčka uzavře pod 50h průměrem 448,40 $.",
+   "ts": 1798017673,
+   "valid_until": 1798024873,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 448.40236,
+   "rsi": 52.716902961416345,
+   "signal_type": "zpravy",
+   "atr": 3.3314384424362804,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 18,
+    "winrate": 38.9,
+    "winrate_low": 22.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 18/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: BNB",
+   "news_title": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1549.21
+   },
+   "id": "341",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798017673
   }
  }
 }

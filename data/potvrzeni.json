@@ -91,12 +91,15 @@
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
-   "since": 1798006869,
-   "until": 1798014069,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798017673,
+   "until": 1798024873,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     109
+    ]
+   ]
   },
   "SOL-long": {
    "coin": "SOL",
@@ -104,17 +107,20 @@
    "since": 1798015870,
    "until": 1798023070,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     110
+    ]
+   ]
   },
   "DOGE-long": {
    "coin": "DOGE",
    "direction": "long",
-   "since": 1798006273,
-   "until": 1798013473,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798017673,
+   "until": 1798024873,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
@@ -160,7 +166,12 @@
    "since": 1798016493,
    "until": 1798023693,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     108
+    ]
+   ]
   }
  }
 }

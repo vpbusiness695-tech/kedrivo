@@ -239,6 +239,30 @@
    "direction": "short",
    "ts": 1797928286,
    "trade_id": 107
+  },
+  {
+   "key": "bitcoin ethereum xrp dogecoin rally as analyst projects brand new bull market in 2027 scaramucci says btc about to squeeze people",
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+   "coin": "XRP",
+   "direction": "long",
+   "ts": 1798017673,
+   "trade_id": 108
+  },
+  {
+   "key": "etf alert chinaamc bitcoin etf 03042 gains over 5 amid rising interest in quantum security research bitcoin short squeeze drives rebound",
+   "title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
+   "coin": "BTC",
+   "direction": "long",
+   "ts": 1798017673,
+   "trade_id": 109
+  },
+  {
+   "key": "zcash jumps 29 in two hours as bitcoin gains 5",
+   "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
+   "coin": "SOL",
+   "direction": "long",
+   "ts": 1798017673,
+   "trade_id": 110
   }
  ],
  "moje": []
