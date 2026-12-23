@@ -1,44 +1,5 @@
 {
  "articles": {
-  "470e42ba636643f2": {
-   "title": "Microsoft Moves Up Post-Quantum Security Target to 2027",
-   "link": "https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027",
-   "summary": "The target covers critical products and services. Microsoft says it will share more details about the rollout in late January 2027.",
-   "published": 1797828210,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797828664,
-   "id": "470e42ba636643f2",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "96156d0c5ab3ac41": {
-   "title": "Gold surrenders modest gains as Fed rate hike bets outweigh softer USD and cap upside - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkV0c2xGMFR5YlFiWGdSN0R6WWcyNzI0cnVnaFVNeEhNZEZOUklrRlFaRm1MbGdNYU1QT0pqWlFLTjVhNEVZQlFhd1FaN1FhYVd6XzlRdTl6Q1ZnSDVPNDBBS3dfUFp6bWpaQTlOdmlHSzFBMmVIVVdNalRlanFUQmVrZnpNZGRydnZhamZWdXAwWHJBX0JOSEoyOTlFSUZIc2FIeVVQUEtKMV9TRkpvMVQ0b2Z6d283dV94N3ZvWFhGQlkzWmJN?oc=5",
-   "summary": "Gold surrenders modest gains as Fed rate hike bets outweigh softer USD and cap upside FXStreet",
-   "published": 1797828267,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797828664,
-   "id": "96156d0c5ab3ac41",
-   "score": -0.537,
-   "words": [
-    "gains",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 4
-  },
   "527c203bbd46ea81": {
    "title": "BOB Plans March 20 Chain Halt, Setting tBTC Deadline",
    "link": "https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline",
@@ -9794,25 +9755,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "3a91d39f6c55fbe8": {
-   "title": "Inflation cools, but Fed’s rate hikes on track - cfo.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmNnQjFEQXlpdlBOdTBXbFdaUzF6NzdFcnNnYUFHbDRUMThab3FPZVF6M3ZmWkxjUVQxQWZjYVlMU0c2LTNvXzY5NEYzUzFiQWNmeXhUdFlkaTBiRGZxZDMzUWhlMEZzcUJWN21BcW5rQ3l4bjc4S2ZfR2x0eThFX2RESHFDd0dKVC1CMTVXMEFEUXdSQVFsYUI2UGoyRXBxS2RUZmFfUVdmRGo50gGyAUFVX3lxTE1ETFBTOW5SRTF5ekRCYVNDWVRST1c1NTNiTDdrSlpmZVlPcVBIT3BrWnR4ZHBZdktjX2FtemlWbll5cjZ1WkszVmFIbUZxRDM3d0FKS0hSVEE0OEMtY3NVZHFJbF9ndmxmdHdvX2ZSVElQYnFpcDV4SXZXN21UbzA3aHZULW1LY3BnR1I3VUZVUVhwcDdyZmUwMEMxWndWMGpUQkt4QmhzT1NSM211dF94V3c?oc=5",
-   "summary": "Inflation cools, but Fed’s rate hikes on track cfo.economictimes.indiatimes.com",
-   "published": 1797828346,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797852457,
-   "id": "3a91d39f6c55fbe8",
-   "score": 0.751,
-   "words": [
-    "inflation cools"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a51baa14f4e67b98": {
    "title": "Coldcard Bitcoin Theft: 73% of Stolen $84M in BTC Remains Untouched Five Months Later - Yahoo Finance",
@@ -33576,7 +33518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "afd2c5eec84bb571": {
    "title": "1 RUNES to BNB - RUNEWORLD to Binance Coin Live Exchange Rate - Bleap",
@@ -33773,7 +33715,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "d4adc15ee6eb629a": {
    "title": "Caught Out By NVIDIA's Fall? Here's What Bears Saw - Yahoo Finance",
@@ -34463,7 +34405,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "32778b8f9e9756a1": {
    "title": "1 BRIT to BNB - Britcoin to Binance Coin Live Exchange Rate - Bleap",
@@ -35005,7 +34947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "4556ccd7e9839814": {
    "title": "1 SOL to USQR - Solana to USQR Live Exchange Rate - Bleap",
@@ -36484,7 +36426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "506edc5f76f1a78a": {
    "title": "Eclipse Mainnet Shutdown: What Users Must Do Before March 2027 - CoinGabbar",
@@ -36639,7 +36581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b5f8ec5867fbc2c7": {
    "title": "1 CSM to BNB - CashmereLabs to Binance Coin Live Exchange Rate - Bleap",
@@ -37114,7 +37056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a042822b19eb5994": {
    "title": "Dogecoin Tests Fragile Support Amid Weak Technicals - TradingPedia",
@@ -39192,7 +39134,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9990937f42c5666a": {
    "title": "Phantom App Referral Code 2027 \"Get100\" – How to Swap Tokens and… - Steady",
@@ -41813,7 +41755,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "6865b9ba879dfb45": {
    "title": "1 LAMPORT to BNB - Lamport Robotics to Binance Coin Live Exchange Rate - Bleap",
@@ -43335,7 +43277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "e293439dbd7736e3": {
    "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
@@ -55339,7 +55281,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3c1dd7a2210cc179": {
    "title": "3 Cryptocurrencies That Could Rally 10x Without Reaching Their All-Time Highs - 24/7 Wall St.",
@@ -55660,7 +55602,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9ea1f33e86cddb6b": {
    "title": "SOL Strategies shares drop nearly 10% after selling $4 million in SOL to repay debt - Crypto Briefing",
@@ -57217,7 +57159,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d8de086e3581d11b": {
    "title": "1 TESLA SI to XRP - Tesla Super Intelligence to Ripple Live Exchange Rate - Bleap",
@@ -57927,7 +57869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b3d600198696f8d4": {
    "title": "XRP price at Dec 22, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -58392,7 +58334,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "c382729d2a357fb9": {
    "title": "1 C2 to BNB - 赵短鹏 to Binance Coin Live Exchange Rate - Bleap",
@@ -60292,7 +60234,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8315f64409b5729e": {
    "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
@@ -62058,7 +62000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9c88267a036613f4": {
    "title": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit",
@@ -62343,7 +62285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cf459cb1fc72caeb": {
    "title": "Claude’s Crypto Notes Send Bitcoin Past $48,000 - www.trendingtopics.eu",
@@ -62521,7 +62463,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5d4dc05945afa3f8": {
    "title": "Bitcoin Treasury Corporation Renews Normal Course Issuer Bid - Yahoo Finance",
@@ -62785,7 +62727,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f4d439c3cf472786": {
    "title": "Blockchain Analysis Traces $366 Million From Trump Family Crypto Firm to Their Wallets - news.lavx.hu",
@@ -63517,6 +63459,197 @@
    "kind": "krypto",
    "first_seen": 1798000876,
    "id": "21470f93511cf274",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3e76dd8c52bd562": {
+   "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+   "link": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
+   "summary": "Hong Kong’s SFC asks firms to consider a cooling-off period of at least 24 hours and lists an additional address check as another option. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798000845,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "a3e76dd8c52bd562",
+   "score": 0.149,
+   "words": [
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1ce200fb80851ee": {
+   "title": "Bitcoin’s 6.6% Rally Can’t End a 48 Day Losing Streak for Short Term Holders",
+   "link": "https://bitcoinist.com/bitcoin-short-term-holders-loss-streak/",
+   "summary": "On December 16, the loss on recently moved Bitcoin was $128 per $1,000. By Tuesday it was $4.70. Why can’t that tell buyers their break-even price?",
+   "published": 1798001112,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "f1ce200fb80851ee",
+   "score": 0.501,
+   "words": [
+    "loss",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7964c4613956cf26": {
+   "title": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFRPa2ZNSllfNUwyLUNCWFdGYTk3SWlZZGZzeDBtRjdhcFhVUVF2WnU3cTFLUTVsQm5qSnIxVl9OcFNaZGxIZ0RSRzNmbzFGSnc0RHlvWWRKVmV0d2ItcUdrVG1wRmgxeVFwaGZCc2d6SWc3QzlWbmlmVVBSRDlzTzdZX3cxdmdZWVg3bGRoaElHSUhNV2FPMkxRNjljTXlEVE1wN3BubkU4dXJFcTRqM2YzeFdpVzdGbGU1bnB0cVN5ejF1OVoxbjBWSm5VdDdIV3lzVThMd245Zw?oc=5",
+   "summary": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to Benzinga",
+   "published": 1798001087,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "7964c4613956cf26",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aae7b4ddd357717f": {
+   "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHU0QXl0bkNvN3JNRmhhbjFrRTVyX055eGVtbkpDWEN4M25NX0FzaXhGUmowYzQwU0kwYURiSWEybUJtYmxjZllKLVhOd1g5bXJIWUhUcVR4WXlUeDg2VlNDSWhGS0hweXlKZm1fb0tqWlF3X0JsVWhWZzdkXzVXWl8zXzdGSl82NXpURlI4QWhNak5yUHZvSXBfdDdRY2ExOHNrSGZPZU5Fakk?oc=5",
+   "summary": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. Yahoo Finance",
+   "published": 1797994200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "aae7b4ddd357717f",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5807d3717abd5944": {
+   "title": "1 SOL to GROKHELIX - Solana to GROKHELIX Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WV0tkbnRBbUt2VlYxV0tuSFZCR0J4VXZMSjVVbVhkUEhnVFhHYzhZd21Vc0RFazI2UTg0V2ZSRGltcnAzaWZJSk4yZVU0ekZxaS1Ob3NESFY0dEEyM292bGVxWE4zdXYtZDNCbmRCMA?oc=5",
+   "summary": "1 SOL to GROKHELIX - Solana to GROKHELIX Live Exchange Rate Bleap",
+   "published": 1797999193,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "5807d3717abd5944",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "0c1afa529a63b194": {
+   "title": "Dogecoin vs Shiba Inu | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xOHUtUjhPUXZ0Y3B4WVFETC1KajNZc1NKc05zWThCZHM4UzJqOFlsY3hJbkxxeWZzVGx2VGZ5OFhobW9VVlRWRXh4NVZmaWwyT1JYRldSellCUUVVY3dqeDVPZTFxd1E?oc=5",
+   "summary": "Dogecoin vs Shiba Inu | Blockworks Intel Blockworks",
+   "published": 1797986942,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "0c1afa529a63b194",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0586a09d440798d": {
+   "title": "XRP News Today: $2.5T Invoice Giant Eyes XRPL as XRPI ETF Split Nears - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0RsbExmTkFsOElFb1lRcDFxbXNpWGF4M1M2bXZBMVdPLTZKRGJCakxkWGlMcUk4bHE5WVFmcEJRMGl6WXFRME9WT2E2RmtPVzh1Ty15cWpTbVVNUEZhdHRhVHBVbnlkWjExTWgweTBHR0lRa0tfcGpIVnA4eFFSb0dUOUVHOEU?oc=5",
+   "summary": "XRP News Today: $2.5T Invoice Giant Eyes XRPL as XRPI ETF Split Nears CoinGabbar",
+   "published": 1797999300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "d0586a09d440798d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1df18d0d5e16a83": {
+   "title": "ApeChain Ditches LayerZero for Chainlink. Which Tokens Need to Move? - NewsBTC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAybnl5a0VMOE4xc1N4cFZnOUF5d0VRTUEtbndDdXpObFFkRWtTN01jbXk0bkNadHZpWExzQ20wdmFXc2NtX0pJMVB1RXM2UzF2RFRGWGtqUnRaVTdBdGdlU1RDby1BYVUzUGVTcWJqTUdSMzJyY1HSAXtBVV95cUxPc29uMzZNMlhOUlRrdVo3M015RnN0Z3pRZU9helZwdnFmNzMwY0RZSF9idmJZUnBCbHRwMnduRFRHS3c5ZG1oNDNVRk91dER0VFA4MW5HOTY4dEZHbTI4VlExb2xrVmpXM0ZaSlhNUlJ3NDItTnlWRWFPR2M?oc=5",
+   "summary": "ApeChain Ditches LayerZero for Chainlink. Which Tokens Need to Move? NewsBTC",
+   "published": 1797999880,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "f1df18d0d5e16a83",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b414699f82c87d4": {
+   "title": "Aptos Enables Quantum-Resistant Signatures: No Address Change Required - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2dIZG5BVVdGRzZFWVZpUFJYSGw4ZzNwZXZWMEUwNTFraDYzMFF5UjJVZ1d2V2dZZXFmUlRYTzcyZGFhU2RNazUwbk9BNlcxdEdfc2VHRlFzTnN5ZnZZak5BY3FpNFRaejVYMWVOaDNBY1RQbUpiUUNWR01Ra1A0LWprc1ZZcHhKcDZLVnZUMWZCY3ExcV9BZWRvZ0Z4TTJUcTI1TC1oZTBJaVoz?oc=5",
+   "summary": "Aptos Enables Quantum-Resistant Signatures: No Address Change Required Koin Bülteni",
+   "published": 1797952642,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798001468,
+   "id": "1b414699f82c87d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1ac948473bb2caa": {
+   "title": "Trump's Nvidia Trades Amid CEO Turmoil - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVklOUXFDUDVORDhRWXJjTktrVU9UUTV1OWxPUzBIX3hOX3cyeFRfS1RocXJyUnEtM0l5SkVUanp2QjYzWG40VWl6bUxybHpYWW92S0cyczR1RE9JUlpWUTgtQl8xdjFhbVZhWm1wV3RmOGhTRHdwS0RzbmtmQ0M0SldFbEVxakVHRnRkcDhDRDFwUQ?oc=5",
+   "summary": "Trump's Nvidia Trades Amid CEO Turmoil Briefs Finance",
+   "published": 1798000620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798001468,
+   "id": "d1ac948473bb2caa",
    "score": 0.0,
    "words": [],
    "coins": [],
