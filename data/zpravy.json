@@ -1,46 +1,5 @@
 {
  "articles": {
-  "5befd177397339cf": {
-   "title": "Could 100,000 Dogecoin or 20,000 XRP Still Turn Into Life-Changing Money? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR21MY0pNZ21uU0htN0R6TnN4WTFrRG0tQk9LZ2RmQWoxYXlvY2NGTzBra1d4c1JFdVNfSEltem5GdFpvYUNQUUUxNk1kSm0ybnVrcXl6TW1jWlM4YzVKNEpJZHRQTll6ejFzeU9mbWs5Yi1QQ2V0cGZFX0xfZkVFNWZXTUZCelhfTDk3SFNLZEhDMzhzLXVnUTFQUHFwLU5jV0w4QjdnQ2pwSHlQbVlVQ2MtNmVmaVdURy1UbXQwa3RuY2ZRdzAzNg?oc=5",
-   "summary": "Could 100,000 Dogecoin or 20,000 XRP Still Turn Into Life-Changing Money? 24/7 Wall St.",
-   "published": 1797879360,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797879691,
-   "id": "5befd177397339cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0937d29aa7057893": {
-   "title": "Top 10 Best-Performing Crypto Assets of 2026",
-   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-   "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-   "published": 1797879663,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797880067,
-   "id": "0937d29aa7057893",
-   "score": 0.197,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ba910b524d0d93e2": {
    "title": "Google Launches Antigravity App for iOS and Android",
    "link": "https://thedefiant.io/frontier/ai/google-launches-antigravity-app-for-ios-and-android",
@@ -58,27 +17,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78740b1e0b710ccb": {
-   "title": "Bitcoin Power Law Model Signals up to $450,000 by Late 2028, Analyst Says - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS2RIdThoLWc0UHpJWXlGbzZfZmZoSVJEZFcxZkNDLUhONGVZS3JieWtMa3BUWnVVVDFmdE9WX0lBSXdxby0yQXJoS1dWM2ZGUnBmMWRSZzlsQ0RGVFJlczJEUXo1TVh4Vzc0ZEJKS0E4YXVLVTl4ZS03SWZfU3FuU0p5amJUUTdnZzBDZ3dDQkd0X216WDRuX3ZZcHFNeW5aUWRDTW1VR2pfT1NpQmtHRzBvNjl3NUtzOGE3cVFMd0dlZTl3WkJmMFE3RGQ?oc=5",
-   "summary": "Bitcoin Power Law Model Signals up to $450,000 by Late 2028, Analyst Says Benzinga",
-   "published": 1797879609,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797880067,
-   "id": "78740b1e0b710ccb",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -211,26 +149,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "c81d45f254d82c36": {
-   "title": "Could 100,000 Dogecoin or 20,000 XRP Still Turn Into Life-Changing Money? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUg3LXhIRkFtYUVaNUtDME5URVJQeU5ZejF1TjFuOWE0R3RHU3d5NHd1OHFHcTg5cFVwNXluZDhXeWZ0Ylg5bUxvX01ReE12QnpTM2FmOEMzMm8wYTgxa0tUcjVMVlZ6aXo4dGlVaXk5WmtrRkZFci1PVFIwcWxKWE1SOHZNelFKWGx3ZXEzY25NMmRJ?oc=5",
-   "summary": "Could 100,000 Dogecoin or 20,000 XRP Still Turn Into Life-Changing Money? Yahoo Finance",
-   "published": 1797879398,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797880867,
-   "id": "c81d45f254d82c36",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fea0f003db818083": {
    "title": "Most-Active S&P 500 Stocks: NVIDIA Leads Dec. 21, 2026 Session - ChartMill",
@@ -761,25 +679,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d2e795dc8c07193e": {
-   "title": "Strategy Returns to Bitcoin Buying, but Its Bigger Move Is Elsewhere - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBua2JMTHRyTGs1ajZiT2FDeTIyZkxsLU5vbVg5ZHVqS1h0UVI3UDlaQXN5NjNuZzREanpTRDRnQVJpUWhVdUJrTDJiRC12UEZ5UzA5d3Z2bVVkUXAwVnByWVZaLVI2Ujl4TE1aM2FxeVNsdkN4SHJReWFkRQ?oc=5",
-   "summary": "Strategy Returns to Bitcoin Buying, but Its Bigger Move Is Elsewhere DailyCoin",
-   "published": 1797879600,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797883306,
-   "id": "d2e795dc8c07193e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "17316657e398f845": {
    "title": "Coinbase Vendor Breach Exposes ID Numbers and Links to Customer Selfies",
    "link": "https://bitcoinist.com/coinbase-vendor-breach-id-numbers-selfies/",
@@ -1147,25 +1046,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2819f9c68458d055": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQdzdRMWJRN291ZU9LM0kxY1VMTi1sSjNnTGd6ZGs5UXRmSndnRUFZOThaUFU5SlQ5TXhzd2NkZGFfdldyTzZjMThtZmU1QmFnem9LUklGaDJ6UGYtYzZEQ2VQUzY3TDFHUFYxMWpwY21HeldLeG9qRkVzUXRZOVp4MGRRYmpvN2ZBb2N3T2hXdU1rYW1QLXR6S195RjFkTERQTWR2aHlKTlBZRmloeFo4NjJHSGllX1FKdFhURnY2WDN4QngtS2pHWHNsQ2trZnBVaUVIcnVuLXRiZjZkal9yb0dRY1FBdXRoLVlyWUVMM2g1Mk1uTkZBVTlVOWZpTERHQnhKOVNSTGVNZVJISVJaN2QweGtSRm9sdmNhMDVxRWc0enV4UGJfdHd6NTVSQQ?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1797879131,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797885087,
-   "id": "2819f9c68458d055",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "68b2aaa4d84263c7": {
    "title": "Aave enables USAT borrowing on V3 and V4 markets on Ethereum - Crypto Briefing",
@@ -7208,25 +7088,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "c3b4d9debc29f6c8": {
-   "title": "EU sanctions Russian crypto firms in its package 22 - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tem94LUZSWUxQNkJtbVBTZUN4Wk5XMU85RGpzdXhEUTlhNW9pSEtHU3FYeVgzWTBqNm14UFl1Zy1ZalRGbm5oVTR1TGFQdHFBZmpjV1VvcVYtMVp3bkVXVEwyT19WVTJsWXpMM2JwZEtBd2dFQmhTYllLWnE?oc=5",
-   "summary": "EU sanctions Russian crypto firms in its package 22 Bit2Me News",
-   "published": 1797879622,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797915693,
-   "id": "c3b4d9debc29f6c8",
-   "score": -0.537,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "34cf83124e07601c": {
    "title": "Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup - Yahoo Finance",
@@ -46885,7 +46746,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "39f3e7e90693f36c": {
    "title": "ADA Trade Plan: Fib Retest With Sell Pressure. 21.12.26 for BINGX:ADAUSDT.P by CryptoLancelotTradeIdeas - TradingView",
@@ -58094,7 +57955,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "619ccb9926e8c1ac": {
    "title": "Leaving Nvidia? What To Decide About Your Company Stock - Trefis",
@@ -60033,6 +59894,118 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a4176815c6ceb04": {
+   "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRE5ja092eFZQQzZFSWlwUGliWTNzQmNOLVR1T2dpa0ZPM3BKRjkxdUFRR0NQX3VuZGZ2ZVMxZ2ZQdHNhVS00eW1JYXRiNjNMeFhMTFc3cGtKUGxfZ1VZNWRkU21uVDBJM1UxNlIyejhUR3diTjllZl9YMmQ5NVNyNFZDbDjSAYoBQVVfeXFMTlJ1UFhWR29PdnZYTGJKVEpSeGdfRTFQczlMQ1ZzUkpKZHd5aGJoZFRyUHh4aU1OY1dPOGpfeHU0clVDRmdSQUFtWmM1Z2N0eGVCYUQ3Qk5HX21heUVJOVpzdzZSZHByNVdiczJVSFFzZHBaM20wekRGWkROYnpvUDI3S2hkUldCaHVR?oc=5",
+   "summary": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack U.Today",
+   "published": 1798030288,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798052500,
+   "id": "9a4176815c6ceb04",
+   "score": -0.981,
+   "words": [
+    "hack",
+    "warning"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "fac0bd08c70c6c9a": {
+   "title": "What's Going On With NVIDIA Stock Wednesday? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXJSTDZJY3NRTzd5azRzU0ZEZzlkeDZ0OEtOU3Nuc2otbHkxT1lya1htdlpOTkZ3cFhDWW1FS19SZVNjUDFLQ3NlbzB3V3VjRVRuWnNpaUhrMldWeWZQS0NuWmtzd1lOZFh1bXhrZ0VZWHJ4QmlrVFM4S3lrdUl5Z183T0tWT3o2UDhYTF9xVWY3SHBlOFM4d0FMd19ERTUyY0Z4RA?oc=5",
+   "summary": "What's Going On With NVIDIA Stock Wednesday? TradingView",
+   "published": 1798046704,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798052500,
+   "id": "fac0bd08c70c6c9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fa690f43d86be787": {
+   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1NFbDdjbDZTeGduaXAzVjJXYnl2WnloUHFacnpfaGZqMUJJY19mMGhvckZPVHVYcWotX04xeWgyOE5wN3BpYnIzaHp3ZHRqVXRKZjdBeU05eThlN0lScW91MTc4NG1jSzZncUVrSm9QLXRtTTZuODV1aG1nRE9xU1R3eW5STjJzTWM5UGxZNHNhZVVqNnYyNWt4NGxlUnY1RTVqbNIBqgFBVV95cUxQMTkwaEhBNmtOMk9VenV3Ymw0djhnRWdwLWFjdUptT0Z2Y2czLXA4TmlsTVZOV3pqNGtObVRDQUJFOEVJNWpVV3MzOFpENTZNSUUwNXBacVlXdGRSODhvZEtQaS1TVTllMnp1Y1p6TlVhaVFlM3FuT1U2RzdvT1ZrbGpvMVR2X29Rb0loQXdZMVRNQy1Fakowd0FvWFpRblVSSXJWOWNZci1WQQ?oc=5",
+   "summary": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ CNBC",
+   "published": 1798051801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798052500,
+   "id": "fa690f43d86be787",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cf4703ba755e0b9": {
+   "title": "'I Remain Long-Term Bearish on the Company's Earnings,' Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOd1dHSklLNzIyWHk0bERHVkJDeUM5UkdzWEdUN1ExLWNYeUdNQmp0dHNqT1FwcTAwU2R1Q2FHLVQxNUFCZ1U4d0dZWU96ajFNeU02c3NHazlnN3Ftd2hlYVdOQ1F5Y0w4TkZ6WDJzNEV4cW5aNWFVWWVFUmpadFNJOGpWdTNjVHJIYXlqSC0zZHF4LU9XV2t0Umphai1mcU51VjBncnJORko2dG5oWXc3M2lBYWpVeTE3TWpuTlMyNUJqQlJNYko3TkNyV2RGMG1EXzFYSi12MmtTSnBwcGpRTjQwVXNKSHAxN3V5LXdZTEpVaHZyZVpwNnpn?oc=5",
+   "summary": "'I Remain Long-Term Bearish on the Company's Earnings,' Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside 24/7 Wall St.",
+   "published": 1798052040,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798052500,
+   "id": "9cf4703ba755e0b9",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae03df147c665777": {
+   "title": "Financial Stocks Rise As Rate Hike Expectations Grow - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnlGY2d6SGR4anZXY2FMQWdBSXlBRFh5UHhiM2REdWxDOWFBMkEzN3ZYZjczbzlsR183dUltNEhrcm1DNUhLak5XV2Q5MUJnUHpoMjd3ZDJGWFd3a1pIa2dJQi1vMFhqb3RpWS0tbWlLakdIRnhxNmdVbFpiYzlUNHlSU2dPSjZ2?oc=5",
+   "summary": "Financial Stocks Rise As Rate Hike Expectations Grow Finimize",
+   "published": 1798052238,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798052500,
+   "id": "ae03df147c665777",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f30804890854b401": {
+   "title": "Today's Mortgage Rates: December 23, 2026 - MONEY",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
+   "summary": "Today's Mortgage Rates: December 23, 2026 MONEY",
+   "published": 1798029000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798052500,
+   "id": "f30804890854b401",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

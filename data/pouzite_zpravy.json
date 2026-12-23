@@ -1,22 +1,6 @@
 {
  "papir": [
   {
-   "key": "bitcoin could crash to 10 000 before 1m analyst warns",
-   "title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns - Benzinga",
-   "coin": "BTC",
-   "direction": "short",
-   "ts": 1797447691,
-   "trade_id": 82
-  },
-  {
-   "key": "binance bnb spot volume sinks to 226 billion lowest since july",
-   "title": "Binance (BNB) Spot Volume Sinks to $226 Billion, Lowest Since July - Cryptonews.net",
-   "coin": "BNB",
-   "direction": "short",
-   "ts": 1797447691,
-   "trade_id": 83
-  },
-  {
    "key": "coinbase sinks 5 as bitcoin slides cramer says bears think bitcoin can be hacked",
    "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think “Bitcoin Can Be Hacked” - Yahoo Finance",
    "coin": "BTC",
