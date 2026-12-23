@@ -1,77 +1,5 @@
 {
  "articles": {
-  "e2c4b6134e7d8047": {
-   "title": "SEC Staff Give Equiniti’s Digital Share Bridge Relief",
-   "link": "https://thedefiant.io/converge/regulation/sec-staff-give-equiniti-s-digital-share-bridge-relief",
-   "summary": "Bullish and Equiniti expect the bridge to open in early 2027. Near-real-time transfers would depend on where investors hold their traditional shares.",
-   "published": 1797827304,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797827461,
-   "id": "e2c4b6134e7d8047",
-   "score": 0.291,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c3399b6235a648e": {
-   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jRnh1VlROd09BZi1aempMT3ZIek1tcTZPYVZ2Wk9SYUo3TF9Hc3ExR2VZZDlWTlBYNlRIRi1UWDk1bUVNMFAyLV95UzBPYXdRRnZXcWdKczE?oc=5",
-   "summary": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate Cryptonews.net",
-   "published": 1797827242,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797827461,
-   "id": "8c3399b6235a648e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b48725c6b822088e": {
-   "title": "Gold muted as markets await inflation data for Fed rate clues - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXBCaVdLSzktX2NVMExWaFczZ3hZSV9wOFJrLTJEWDNKV091VEZ4N0ZVMEtKZkZVeWkxXzd6TlRwV0xibk40QXZ2dFpSYWNmZkNWemdhUHJIRWNVS1VXNm85ek5hQjFiUTdWOVdZa0RtSDVTT3R0bFN5blBOcUp2NXh3ZV82b1dhdG9LczZqN01yVGNzWmVHWXdhWEtXUDRIY2lDWHd3STlfbG5nMlYzY2t6Skttb2JDZ3RITkc1cFpxRWpuVUlJNElzNA?oc=5",
-   "summary": "Gold muted as markets await inflation data for Fed rate clues TradingView",
-   "published": 1797826920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797827461,
-   "id": "b48725c6b822088e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
-  },
-  "a23c77be31f99072": {
-   "title": "Gold muted as markets await inflation data for Fed rate clues - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlRYRU84TlN3QkFOOTg1NzNGUEw2NHZ6QS0xRllHVzlWVFlwalo1Um9qZmVhZk5yR05HaF9BZjF0b3lNd2NqeGpuLVYtT1BOY0pwOUt3aUMyWHVYM0puVmFkUEhNRkw1Rk14WlJROHJXMmlnZFBFeWRNbE1XMXdWR3NsZ0FNZG9FeXdFcHJNUmVJbmI5cS1uZWVHRHVUVUptYkxtYXpFRmFROEl6RlpUZ2JwNGI?oc=5",
-   "summary": "Gold muted as markets await inflation data for Fed rate clues marketscreener.com",
-   "published": 1797826992,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797827461,
-   "id": "a23c77be31f99072",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
-  },
   "260798f27f0f4ba0": {
    "title": "Initia Remains Halted After $3.5 Million USDC Theft",
    "link": "https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft",
@@ -121,44 +49,6 @@
    "id": "6f9f7ea7051ad244",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1cef0dc241cb51e": {
-   "title": "US Stocks: Investors eye key inflation data as Santa Claus rally hopes return - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRTN1RWZ0eXdQZUlnaTA5YVhKVjk2UnU4enViVXYzdUhhWm4yYUh1WXFhNTNTenpmVFBiY1BrTHNZb25MM25wVXFEQVd4V2VCQ1dIZlZteWE3cGJ1S2gzanRFQjlvd2ZUNVRNUGsyWTJrVGkxcnlrWmdPdzQ3Q1pJelRTMVJtVjl0QVhheHhsQWlBU1ZvRXNhQjAzbXB4S2NYcnVJNlBUckRvaTNHaml2LVdydFFfcE1zMGx4dTc1STc0MlFSZ2NxTUU4eTRDRDVmdURfRDgwUU1lQncxQkxudmY3UmlUcXNkdllaMk1IbWYydURiZDI4YXR30gH_AUFVX3lxTE1WTFdYeDNrN0hVNGJpMHhqTkt1Z25ocTJoYXpSYlNiOEhKOWxhcTdPM1NFbng1YjlwZnZXYmZ6T3E1MjBJNzRvV3BUc2ZlTmpyeU9NZjI5OHRqcnNVQm9YVHBlbEJFZXlxYWgyWG5WOVRDSUlhNWk4UkIzSURzS2JFbnU2dUY0Uk5qZ01JVXVpZWNvLXZ0aW5tNTRRMDNNNnZuVWNlR01qdWI0T3Fmc0tJQlhma3gzcVBIZlUtcnpMQ05VajZDdFU5NDBpQldTVlc1SUVfUWJYYi1kODJoN0tTLUFCMjVWRlZOR2NsYllVLV9YdzZLMTdFcGJMU3pRYw?oc=5",
-   "summary": "US Stocks: Investors eye key inflation data as Santa Claus rally hopes return The Economic Times",
-   "published": 1797826908,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797828075,
-   "id": "c1cef0dc241cb51e",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b103303025e2b5ff": {
-   "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3JZTzBram1Mc0tWdzBCQXBvZHVweHFZQzJDeF9qSHdnWDdYdnl1ZUdxX3E1Rk5lUEtRRjdoTEx2SmV5d2xMaG5kS3hQay14MF9CVkp2TUVLVWVScV80b0daM01oUUNNSURWY1F2aGlqU3NObmFYUzdCTUFBNWtPN2VvVXQ3dzBVLVJseGxsRm4tcU90OHRMcDMyT01TXzVlTUJHZ0dJU2d2UnNMZExGazBSS2FPUdIBwwFBVV95cUxONXFiel85ZXBSOWxFbVBQc3QzX3pRTWlWamo3R2hQeFhXWkM5TTN5MkNoa1JRb2loZ0VPcml4cWJrbnA1NjhuVWtSTmw3b19vR0dPVGdXQkRDVEVCdzJXWmhWcDlheXJidGFjZUF3SVF4eTBpUjFrMDR6X1UyaDhrckJCOWxSZXprWVJQOEdnQkxhWlZHQ3NfWTcwT0syVmVYb2R3OHMwdmtqVWU0ZTkxSnRtT3VhZTBjeE1LWk5KWnlHalk?oc=5",
-   "summary": "Rupee rises 14 paise to 92.24 against US dollar in early trade The New Indian Express",
-   "published": 1797827238,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797828075,
-   "id": "b103303025e2b5ff",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -322,26 +212,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e73101cf09f6f7dc": {
-   "title": "Stablecoin Market Cap Recovers $1.45 Billion From December Low as Outflows Ease - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hNlN6WGlCWW5QX09LMHF6eklLaERTaTkwOG9uTG54RHlTMHZZX0ZkN2ZOaGlEcVIzRzQzRGV3ZXpyN2N1SG5jLWVLRm9PcUhkamRiRQ?oc=5",
-   "summary": "Stablecoin Market Cap Recovers $1.45 Billion From December Low as Outflows Ease bloomingbit",
-   "published": 1797827153,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797829294,
-   "id": "e73101cf09f6f7dc",
-   "score": -0.149,
-   "words": [
-    "outflows",
-    "recovers"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a93ac3bd430bea01": {
    "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
@@ -3545,25 +3415,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5c0540239d655409": {
-   "title": "Elizabeth Warren's AI Data Center Tax Could Raise $441B Over a Decade - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3owY2RHUURETWZKZ3VxMjRxdUtmbjVtLXAtTWRvYWp0SlRyMk5jV3ZVcUNQVVZ0MGM2NXcxNnVSTkpsQ3pVNFpNa2lTNF9IMllSSjZsNnhPMVFWVkM2Z1FfLWRiaHhOdFM3bG5tWG9udnQ3RTRJeC03dng5ejdIYk54Rndsc0hQbDZtUXpfZlg3Y1l2azVMNUVXWG5ENGg5Y0E?oc=5",
-   "summary": "Elizabeth Warren's AI Data Center Tax Could Raise $441B Over a Decade Bitcoin News",
-   "published": 1797827400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797840670,
-   "id": "5c0540239d655409",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -13477,25 +13328,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "aff70a3e75ce9385": {
-   "title": "1 S&P500 to XRP - Sock & Pussy 500 to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVUlMWUROQkRocFNrRDNlbE14eHY1Z05qd1Q0ZG5zVnhiQTVVWTBUeWRQM3dweTd4MjUzQnE5VzBUZkhKeUo4bkZfT1kwak8yb0JFUXl0UVJabVdzT0V1WWdkTGZYUXh0c0Y3RDlB?oc=5",
-   "summary": "1 S&P500 to XRP - Sock & Pussy 500 to Ripple Live Exchange Rate Bleap",
-   "published": 1797826919,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797858667,
-   "id": "aff70a3e75ce9385",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "f62bf16f7ced0f90": {
    "title": "Dogecoin price on Dec 21, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -32908,7 +32740,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "305a7cfbdf0ef2d7": {
    "title": "Gold Falls As Further Fed Rate Hike Prospects Cloud Outlook Ahead Of US PCE Data By Kedia Advisory - Investing.com India",
@@ -41434,7 +41266,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41547,7 +41379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "17ee1e42ede3384a": {
    "title": "Bitcoin Treasury Strategy Backfires? South Korea’s Bitmax Plans $26M BTC Exit - Yahoo Finance",
@@ -47153,7 +46985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ce7eff8b1f1ca7fa": {
    "title": "Blockstream rolls out Bitcoin Lightning swaps for businesses - Crypto News",
@@ -47504,7 +47336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1cbb0e7dfa6cb72e": {
    "title": "Bitcoin Price Prediction: Historical Patterns Suggest Near-Term Bottom at $40K for BTC - FXEmpire",
@@ -56204,7 +56036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "62ef3c543d2e3038": {
    "title": "Ethereum 3.0: Vitalik Buterin’s Plan to Rebuild ETH in 2027 - Bitcoin Foundation",
@@ -59214,7 +59046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f58b094664e9c227": {
    "title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net",
@@ -59997,7 +59829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "16bceab1d205a41b": {
    "title": "Convert 1 AVAX (Avalanche) to ILS (Israeli New Shekel) - Bybit",
@@ -63669,6 +63501,180 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4899127868eca264": {
+   "title": "On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXFfYmlxNEVHd0Nqd2EwWUZKd2REaHdnbFNONEdrYkVid010OG1vSVJvQ3BBSjczaDFqanVxejBGbVlZc3JpUHcyMndrNzNwdG8weTFoME9jbWJxdk5saThuSjhmZFlRVFZYUGJpQzNqb1Q2ZmtqY3FES1djRmxBN0hncw?oc=5",
+   "summary": "On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry Yahoo Finance Australia",
+   "published": 1797997200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "4899127868eca264",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3706b9a8bb77d0e7": {
+   "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPM0ZTYTlZR2hjcXIzNTExWjMwck5ueXV1My00RmtiamVOYVNwS1JCMmd6WlpxVEQtT3JyWkc2WXNZX1lLYVV3NEdCUEI5WmxJMmhtQS1lc2Z5V0lrelQwUjRtWVREcDFJXzVubGs2ZkIyaldUSEhQQVhmV3lKb2l2UEZqckMwVUo3am9JYkh2SjJ2WlFkU05aejZpSGxoNkM1b0tDcU5KUWotNi0wcUFGN2l0dmJZU1RwR21rVG1mSmJjNDM5Zm4wYXB2QmU3Zkh0WnFMVmpuNTBXMUJYaXI2YUp2bXRJeXB0RWZuR2ZZaDhlY3ZCN09sSTRvQy00QjRfM0N6SENId0VZdVV6QTNTOA?oc=5",
+   "summary": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next The Globe and Mail",
+   "published": 1797972827,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "3706b9a8bb77d0e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7ccc45bbca918b93": {
+   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQbEFDX1J1blU2VXlBdF9rdDhpTDRjUGYzMUN3b0NIelU2bE5NMDF1cklGU0ZtT3poREZOZnJwNkx6UnkxRkNyN1VldlVUcVNBZWsyemhPNzdhZ2FqNXJHcVpmSjR4ZG1DRGtnMkJiX1FvZ1ZZZ1Q3eTkxWm0tMG0zQkpMSjVSVXVYOFM3M09lNkFraVpTazY0cUV4OEJfV0syQ3pVUG1DeXUteVRlMlhFLWpXX1Y3amI1YVdMT2ktRmdQcHdySFRYdFF1aTNLa0c5eHFmMk9fSFQyTTA1NWMxZ2hEU2k3ZHhzU2NsOV9wbVZUaUVvNlZFQkItZWlZd19FSUpUWDRqMGo4QVJvcHFrNEs5V2l5bXluWVJQdUcweUpCTndRRVV5Vw?oc=5",
+   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
+   "published": 1797995110,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "7ccc45bbca918b93",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d4e1dcc48026929": {
+   "title": "Anthropic publishes Claude’s notes on Bitcoin’s security - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN1Jid25nWkZ3ZVd0YS1KSmtBN01GOG41Yk5tcDdBUU9lM2ZnUGhnbmZLTGszQzJ0X2Nlb0ZmeDZJbUY5aURHVm9VdVJYbEJjc3NOQzM2UWk3bHpudl9jZ0hLbUFFZm5kVlpNcVFkbll2eVBfYjJtVXo3TW1jdmlCS2RvdVloVXk2TVFWTU5QSHRhNWlvOG5QbmJrblBfeDRQS1NybEFxa3M?oc=5",
+   "summary": "Anthropic publishes Claude’s notes on Bitcoin’s security Yahoo Finance",
+   "published": 1797982590,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "6d4e1dcc48026929",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f234a80761cde719": {
+   "title": "3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9saDNMS01VcEh2bE1vcV9vekVtZ2V0ejN4aktCN0hyZE5QLW1xYUlUdWxPVWVHVTJKc3BuOHZsQjQtV3JweWY5QWNvUVNPQi1NMlJTbjNSc09qbjJaR0VPQ2pKaDMzcU5NZ0E?oc=5",
+   "summary": "3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End BeInCrypto",
+   "published": 1797983703,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "f234a80761cde719",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c75d643719c4f5d1": {
+   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSUNGLWlKSHgtd1BtcHdNcl92ZnhGRUlFLUc5b2c0dll5V015Z0NFUUxpVURfa2FHTHpueUZpbnY4NTVtRjNCZXMzRy1Ja08y?oc=5",
+   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
+   "published": 1797989566,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "c75d643719c4f5d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "99f684abf116ac7d": {
+   "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0xxenNlRkhoV09IXzU4YTVUeGV2WUFuejY3Y0NTRXJPRDZuUl9kWG9XX2c1RTlsNUtEazN3bmk5TjAtcWw1YlpxRW9zLVJTNENiekdVNFZEQTN0dm1rVW4yN2hlYTNuRmNDM1F4VE1YeEdLNlRsMjJaSkQzTG9sSE1NLWV5SlR6bmN6X3dXbzRhdFVHd0F6TFhmS1dOQm5RMWJEejJB?oc=5",
+   "summary": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds CryptoRank",
+   "published": 1798000126,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "99f684abf116ac7d",
+   "score": 0.96,
+   "words": [
+    "rebounds",
+    "surges"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5a38283357fcb371": {
+   "title": "Cafe Casino Review 2026 – Is It Legit? Pros, Cons, & More - New Game Network",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90dW93LXV6T3ozYVVkZ2FjWDFqQ0h3TWRGbDNLenBMM0o1aGlsMUozQnhiQkI4eWs3akZucHRScE1ILVRYV295dGE5XzVPTnpPazJ4Zm44OVVMSTZZUFlqWXM5WW1WT1RaRTRn?oc=5",
+   "summary": "Cafe Casino Review 2026 – Is It Legit? Pros, Cons, & More New Game Network",
+   "published": 1797948808,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798000286,
+   "id": "5a38283357fcb371",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d8de97fbdce40da": {
+   "title": "Report: CFTC Chair Orders Staff to Draft Rules for Crypto Perpetual Futures - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdVdTRHdlTGJLZVFJNFdkc3VqN2p3TDVOYU96aXJMbngzeURRU1pYdWt1aGVhNTlHTmgzY0Roemtya0ZfMVM0WE9yNUg1LXVJNkNvU3NNWkM1OWRtdW5hcDc0TVNIYVo5X1llemgta1RKb3dkNU9GeVlHZVBQRUROUzZuUm5McUo2SW1oc2tuYnZmeUc2RUdFcV9rVmRTeFBKLUc3dmVmekMzUHg5ZVdKUEwxX0tVcUhkbzd4MTNRV2R6RVAyWmZfVlMxNGdqVTZNM1E?oc=5",
+   "summary": "Report: CFTC Chair Orders Staff to Draft Rules for Crypto Perpetual Futures WEEX",
+   "published": 1797999571,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798000286,
+   "id": "8d8de97fbdce40da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
