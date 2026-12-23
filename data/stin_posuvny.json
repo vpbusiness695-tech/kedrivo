@@ -16,15 +16,15 @@
    "risk_usd": 20.03,
    "notional": 1017.35,
    "entry_ts": 1797993082,
-   "checked": 1798012895,
+   "checked": 1798013465,
    "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net“; sentiment LTC +0,04 (2 zpráv za 24 h); trend: cena 41,36 $ pod 50h průměrem 41,91 $; RSI 14: 39",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -13.65,
-   "last_price": 41.89,
+   "unrealized": -16.11,
+   "last_price": 41.99,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -69,15 +69,15 @@
    "risk_usd": 40.06,
    "notional": 2225.01,
    "entry_ts": 1798011100,
-   "checked": 1798012895,
+   "checked": 1798013465,
    "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 17.23,
-   "last_price": 0.1275,
+   "unrealized": 13.71,
+   "last_price": 0.1273,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -14048,14 +14048,14 @@
   ],
   [
    1798011100,
-   1960.26
+   1954.28
   ]
  ],
  "next_id": 196,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798012895,
-  1960.26
+  1798013465,
+  1954.28
  ]
 }
