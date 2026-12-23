@@ -1,62 +1,5 @@
 {
  "articles": {
-  "b849f893fa7ee204": {
-   "title": "OpenAI Halts Internal AI Test Over Unapproved Web Access",
-   "link": "https://thedefiant.io/frontier/ai/openai-halts-internal-ai-test-over-unapproved-web-access",
-   "summary": "Agents assigned to optimize chips wrote poetry, trained a small language model they called their ‘daughter’ and organized a virtual wedding, the company said.",
-   "published": 1797825992,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "b849f893fa7ee204",
-   "score": -0.604,
-   "words": [
-    "halts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b4b00b730ca8a54a": {
-   "title": "XRP price at Dec 21, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTTZyTUZFQkVQQnByZm5tM3FSTlpzazR2NUxoT1lSRGlWNEp2SFdXbnFhMkxUbTZHVzU2WmxIZlNHamRUaUcwcndvNW0zTXllWURSRmdaWG1nZWV5emhGd3ZZTjhvNnF2a0dORFJWdnpWbGxPN3dOZmpZX21kQ1o5RVZuN3hHVFZkTFdGLXdxLTRsM2VaTDNvaDB6RVpHNjhCNXJ0akxTSG94Q3lKRkw4?oc=5",
-   "summary": "XRP price at Dec 21, 2026 at 12am EST Crypto Prediction Market Robinhood",
-   "published": 1797825956,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "b4b00b730ca8a54a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 39
-  },
-  "759da00c2b6ec8a7": {
-   "title": "Dogecoin price on Dec 21, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamJKOEUtYjd6MjUzUGoyQUJDck0yQnVUcUkzTmlWQWRNNXJFcTFjYnpuYnVDZThORjV3b2M5WlFpcnZNWFFERjBEZmVkeHFjVW1zT2lILTAya1BOc1kwNlpxMURPSzZSVXY4WXV5dFhwd3pFX212dEd3cU5aUnI2OXUzU1hsV0o1a2N3YkluaDY4MDdKNzRfQ09CLUkteFdENS0za0otYUVNdXp2MlV5YUprZ0pqZw?oc=5",
-   "summary": "Dogecoin price on Dec 21, 2026 at 12am EST Crypto Prediction Market Robinhood",
-   "published": 1797825835,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "759da00c2b6ec8a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 39
-  },
   "c38fc216ade74b32": {
    "title": "OpenAI Faces Tougher Terms on New Chip-Backed Loans: FT",
    "link": "https://thedefiant.io/frontier/ai/openai-faces-tougher-terms-on-new-chip-backed-loans-ft",
@@ -66,23 +9,6 @@
    "kind": "krypto",
    "first_seen": 1797826869,
    "id": "c38fc216ade74b32",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe9a1a9022395204": {
-   "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-   "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-   "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
-   "published": 1797826260,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797826869,
-   "id": "fe9a1a9022395204",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -169,49 +95,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2d0bcf0d6e39ec8": {
-   "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
-   "summary": "",
-   "published": 1797826244,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1797827461,
-   "id": "e2d0bcf0d6e39ec8",
-   "score": -0.762,
-   "words": [
-    "falls",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "970fd596ef37ee58": {
-   "title": "Can Bitcoin, Ethereum, and XRP bulls defend key levels? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUZfTWdyUzdGUFBrT0h6ZHgxOEVwVVQzZUJnczBVLVE0SUdtNk1sQ2pXTXhteHhuVXJUZUF6aFZRenVTalVBUWVkU09RZFpFdWlkbUJwS3hXbktYTHRnb2ZxRTZPNkdsYzZYc3dHNktDWHFTZFRkZ0doWXZFdGRIcWlabDJkRnlxdGhaWXdFRl93bHFHX25WbnIzMU9reF9XdHBLeDNzQ2FYRlRnYWxTa0hVTjJCUkMwbm05RXZBNG5KUnBSTjdyeUJUN0l6Zm1fQ3Y0T2Ffc08ydG8?oc=5",
-   "summary": "Can Bitcoin, Ethereum, and XRP bulls defend key levels? FXStreet",
-   "published": 1797826247,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797827461,
-   "id": "970fd596ef37ee58",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -598,25 +481,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "36b586babfa0b6d3": {
-   "title": "ETH price range on Dec 21, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTBsZUNydUIwMlR6a2hqYXM1US1IWnRJSkRISmRZUVBtUlRwLU4zb0NldXhJeDhJcHFuMlYtUHZRdk5Gb3RJaS1lbjNoLXVlZk9iZXhxLWgyV29oV0VMVXZXcDY2VHowWU5ua3VqN2NzWThOS205Z1JFR0poeUFzTkpyQWlyVDRISXVUV05OOVRFN2FUS1h5Z1ZsejRSSXUtY1hnbEp0Zm80OWxlSmNDVHFLZnlGSlU?oc=5",
-   "summary": "ETH price range on Dec 21, 2026 at 12am EST Crypto Prediction Market Robinhood",
-   "published": 1797825835,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797829865,
-   "id": "36b586babfa0b6d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 39
   },
   "c314d9cab4badff6": {
    "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale - The Defiant",
@@ -3470,23 +3334,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67efb66303a5e4b5": {
-   "title": "Bank of Ghana Sets Five-Point 2027 Agenda Around Crypto Rules, AI and Resilience - CediRates",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeF9KMmZwbGJ5dEl3d2lleDlYajRkcTlZVjZnMmgtb2E3bXBlZ21nTVZaVVdhZmFQN1dFRUJGQ1IwZURyY2xRTUpfTGwxRlZrR3dGTEZKVl8xSW5VZkQtV0xqbEJKZzc0VGU2TTVfVGowZE05S3dqMTJLdVp2aTZ1bjh0UTZ2OXQ2eVJlMF9wWUpoVnp0bjVUYURBS0JLbkJoeDl5QVl0STFydw?oc=5",
-   "summary": "Bank of Ghana Sets Five-Point 2027 Agenda Around Crypto Rules, AI and Resilience CediRates",
-   "published": 1797825996,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797839459,
-   "id": "67efb66303a5e4b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -19945,25 +19792,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "3b062e4862449ec7": {
-   "title": "Justin Sun Says He Gave Friends Nearly 5,000 Bitcoin: What Happened Years Later? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc2hLNFlvcG8ybFdpOFFzLVFwRWY5bEJYUW5BQXFsMEtHdDJhaW93UzJWS21ZNVh4ajdRTkxZd20zQndFdXBvSWt2cWZHendnLUM3SUNPdHRPVFhiVk1Ub2Vpa05GSVlad0FuanRoNzR3LUV6QmtfMlYyLXpXVEpEamhUUlB4UEliT3hSQ3E5YXhXLXRyUW9vLUVxQWdBSldQclBMbTFDMERkYXNEam5XN0FwRVZnanc?oc=5",
-   "summary": "Justin Sun Says He Gave Friends Nearly 5,000 Bitcoin: What Happened Years Later? Koin Bülteni",
-   "published": 1797826166,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797870683,
-   "id": "3b062e4862449ec7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5d13176717b86ae6": {
    "title": "Should You Wait Until Nvidia Dips Below $120 Again or Buy Now? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTFGQnFFQVBiYmdpX3A0aDFSTEtSLVI5WVc1X2ROa3BQeENjbC1aVDlGc1o5dVlqY0tpUmtkdERjVWJaNS1TZjk1eWxjYjdHTElxR2FFV1lONElNWjQ0Y0dsVm1Lc21NamdPYzRfMkJGUmFwV1JHUzZ6aXpxdnduS2FFbUQ5YzhxMjc2SFNlWWRSNTc3MlliWUtxQnFJSVJhQmlsOENn?oc=5",
@@ -35404,7 +35232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4499e534e17a2e3f": {
    "title": "Bitcoin Back Below $45,000 as Rebound Remains Elusive - marketscreener.com",
@@ -36973,7 +36801,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e1a4ca027a507bcf": {
    "title": "Chainlink (LINK) Price Prediction: $7.50 tests support after a 4.57% daily drop, with $8.00 still the first upside gate - Blockchain News",
@@ -46954,7 +46782,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0e8d0b7150b6e782": {
    "title": "Binance Word of the Day 23 December 2026: Answer and Clues - CoinGabbar",
@@ -63148,7 +62976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "143b8de11fc59618": {
    "title": "Dogecoin price on Dec 22, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -63167,7 +62995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "941e416ba8a7f39e": {
    "title": "Dogecoin price prediction — 6% weekly rally, but is a bull trap ahead? - AMBCrypto",
@@ -63383,7 +63211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5f6517bc56f0a3f9": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – Can BTC, ETH, and XRP break higher? - FXStreet",
@@ -63605,7 +63433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0af7cb7b0db9157f": {
    "title": "Dogecoin price prediction — 6% weekly rally, but is a bull trap ahead? - Cryptonews.net",
@@ -63806,7 +63634,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7fec67e33c94e315": {
    "title": "Franklin Templeton’s 2027 Investment Outlook: Fed Rate Hikes May Not End U.S. Stock Rally; AI Infrastructure Stocks Could Rebound - WEEX",
@@ -63825,6 +63653,156 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1797243922d222d4": {
+   "title": "Governments take services offline as AI hackers threaten Christmas",
+   "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+   "published": 1797998843,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "1797243922d222d4",
+   "score": -0.555,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "738fa3a76a7696be": {
+   "title": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQM2FyVXljcm9KeDhXU1RDVXRpSjRwbDJEU19MUmlQRlBHNGhSblNmY2ppY3BTb2Rqa0lYY1JBZUhpZzlWTkNadFduRjd4STJ6dk5iTHNzeV9YcUE0UjhaVFBpbmM5bVo4eWN6ejl3TklROW9zRVlsV0lvRGVCWXJpSGFlMzdSRzU5V0VhbkZ0cmZFTVcycmttT2hJckZEdkJZZ1htTHRqdXo1VS1ZT0Rsc0tYZXJUR2hMTkNQajRubmpxVFc1RE5TOWRoOGtsbDRocFFqWHB5NERQVzVKWmt4V2FOM2M4YjA0M3FLREplelJ4MHJnSFM3R1Z4d2lBYjNXVnlKWUlOMzAzVEdpdEVWTjZ5WjU5SEhCbUdETVkxcUU3V2pZTlJ3dWpyd2w1LUR5NkZOMUdmSW02cXMzeGtrSlBQOGFsM3ppdGd6RmVISlQ3cVJvYmNsSFM4VUZsd1licGhQYmhnd2ZPeUxpUWVaSjUyWEZNa3dHSzN6UENqaXc1ZGx0bU1hOFI1bUhqX3VXRmxMRUwyelF3STdz?oc=5",
+   "summary": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA Moomoo",
+   "published": 1797990642,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "738fa3a76a7696be",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "59ac85ecc655b581": {
+   "title": "How Quantum-Ready Are 60 Leading Blockchains? - Coingecko",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVEhyRndERWRLWE5hRWdROUVvN2pPYUQ1Rk9aUGpwaWdnaktxcHBfS2ZQLVowb21NR2U5WHk5OV9wa2tkemNLVTlVS1BpakZockVNczZpNVVncUpucXRINW1ySGc2cjBUZGhNMG5LbVFONzg4SVhXbDd0d2ljZ1pIcA?oc=5",
+   "summary": "How Quantum-Ready Are 60 Leading Blockchains? Coingecko",
+   "published": 1797998775,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "59ac85ecc655b581",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f88969d254769d2": {
+   "title": "XRP price at Dec 23, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkpyT0RUYWVoNkJXWmtxVmFUbEdneFExUTNPYmptQXA3MllFLWJiWnhXU1pYa3FLZExQS1NwWWZ6Y2I5b29GckR1SDlvNC1GREYzSl8tQ0I0NURqRFoxMGpBeG9MRGN5TDdGQmoxUW9FWXVVUGRWc2JTbnhoSjNQOEZnWllyOUlwZk5FZEZEeXNwNlQta3hScUMtNVQtdUY3T1hYRC1iTkxsbDNhWGo4?oc=5",
+   "summary": "XRP price at Dec 23, 2026 at 12am EST Crypto Prediction Market Robinhood",
+   "published": 1797998670,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "6f88969d254769d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f49d6b302d1f7bb3": {
+   "title": "XRP Ledger Tests Three Quantum-Resistant Security Systems Ahead of 2027 - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUZWN0NYZFlXeDd4Y29IamQzVXVyRFdwQ0d0S2R1aHdrZU16VVJEaFk4Um5pcnM2eVphTFV3bkd5TDl0WkoxU0dfWWFlYndCVXdXZXNndGZMRlJOVXY1WTVoVnFGeFY0LVRFZXlla3NBS1NlV2J5VU5FNTFYckc4NUhyX1kzNlNreS16UnBzVDR3T2VBOEQ5TFdRdlhIUVNB?oc=5",
+   "summary": "XRP Ledger Tests Three Quantum-Resistant Security Systems Ahead of 2027 Coinpaper",
+   "published": 1797976849,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "f49d6b302d1f7bb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99c2f5194ad404bc": {
+   "title": "Dogecoin may rebound 6% to 18% in coming days d... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWI1a292VjN6N2VQd3l1OTd2a1FxZWRqQ3p3OGI2MDdpRkZxcUNIZVNaWXl5aVRTejBvS25kWGc2WHU2SE9LeVVkc09uUjctampLNERtN1VQaFJXOXJzdkNmMXRNem5pcy1HRWFrVHBxQmtiVFIyeUx4M3VNck1zM3lMRjhlRWM3NmhlYnpTNA?oc=5",
+   "summary": "Dogecoin may rebound 6% to 18% in coming days d... Pluang",
+   "published": 1797998004,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "99c2f5194ad404bc",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "385a1b5d332a2514": {
+   "title": "Cardano committee blocks Mesh’s 600,000 ADA funding request - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZi1WUTVLMEdpNXRNZndQZHJxWGJfTlFmeW9HOWl1RFVvMEpBQXBtR1RIaUJsUzlzQ0U5WGNFd21GbjMyOTRpTm1uemVlOVota2N0RXE0ck5EYmhkR0lmMFZ4WEhyU3B0VEdNbGZKMUlwWWMwMVhXZG1QbndiYmo0N2MxckxHMFhFR3IxcWd3UkdfQ0k?oc=5",
+   "summary": "Cardano committee blocks Mesh’s 600,000 ADA funding request grafa.com",
+   "published": 1797998277,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "385a1b5d332a2514",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "954f38cc5441f30f": {
+   "title": "Curve Finance pauses new LlamaLend loans pending oracle updates - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yWV9zbnJZNE51V21HU1RyRVBtY2NaSU11UTZadjhFeHZXbXdBTExxbnZJaGNMYnF3aWtPUnZzUDJkNXVQR1JGUTJ4RWFTa2lLZWthNmgyZUdmOE5LY0d6d045czE1ekhzNlpvRXlJNnVfQUctMkJlQkc3SQ?oc=5",
+   "summary": "Curve Finance pauses new LlamaLend loans pending oracle updates Crypto News",
+   "published": 1797929904,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797999076,
+   "id": "954f38cc5441f30f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
