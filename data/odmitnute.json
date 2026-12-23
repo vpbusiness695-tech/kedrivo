@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1549.21,
    "entry_ts": 1798017673,
-   "checked": 1798021883,
+   "checked": 1798022399,
    "reason": "„Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com“; sentiment BNB +0,48 (1 zpráv za 24 h); trend: cena 450,68 $ nad 50h průměrem 448,38 $; RSI 14: 51",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "341",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.73,
-   "last_price": 450.78,
+   "unrealized": -5.58,
+   "last_price": 450.24,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 2396.42,
    "entry_ts": 1798017673,
-   "checked": 1798017673,
+   "checked": 1798022399,
    "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,26 (13 zpráv za 24 h); trend: cena 59,08 $ nad 50h průměrem 58,48 $; RSI 14: 54",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "339",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.68,
-   "last_price": 59.0,
+   "unrealized": 1.98,
+   "last_price": 59.09,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -23060,14 +23060,14 @@
   ],
   [
    1798018874,
-   673.73
+   673.86
   ]
  ],
  "next_id": 331,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798021883,
-  673.73
+  1798022399,
+  673.86
  ]
 }
