@@ -111,12 +111,10 @@
   "DOGE-long": {
    "coin": "DOGE",
    "direction": "long",
-   "since": 1797995469,
-   "until": 1798002669,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798006273,
+   "until": 1798013473,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
