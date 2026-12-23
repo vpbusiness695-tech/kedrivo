@@ -1,139 +1,5 @@
 {
  "articles": {
-  "fc610a2389823cb7": {
-   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-   "published": 1797881126,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797881486,
-   "id": "fc610a2389823cb7",
-   "score": 0.075,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "4da85ede5b535599": {
-   "title": "micro1 Agrees to Buy AI Coding Platform OpenHands",
-   "link": "https://thedefiant.io/frontier/ai/micro1-agrees-to-buy-ai-coding-platform-openhands",
-   "summary": "The AI training-data company values the deal at more than $100 million, including retention packages, and plans to offer credits to developers who share data.",
-   "published": 1797881003,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797881486,
-   "id": "4da85ede5b535599",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62fbdcc903f27028": {
-   "title": "Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmRmTFhGWFNaeEJKWDFJOTFrNVlPMnFQcTg1ZUt4MzQxcG5EUXJOX0YwX1JRb0tVSFA1M3BFNHpjU1pfWW84Vk5YUXlLdFo0WnBCcnRTRm4wQ2lfU0JpVTV3UFBJYS1YYWtfNDlITFptZHNrODhJcW9hRWZJek1xRW1sWXN3WU1EdnE1eDF0eHYyN0p6UkJmSGtqQXhTcEp5OVVkdnNHbE5hSmF0QjZ2TDdmQVBINVFzcE1rUERXMTQwYllmWGFDWVAwYlNmR1U?oc=5",
-   "summary": "Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 FXEmpire",
-   "published": 1797881016,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797881486,
-   "id": "62fbdcc903f27028",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4718b098506672bb": {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "published": 1797881400,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797882067,
-   "id": "4718b098506672bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a041a96622739d6": {
-   "title": "Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0xVUnFYcUgtSnZGRmx0V1dFNlBZcWpZUnBxZm82ZmdqbnJqNTd1UnRQeDNRbzJ6eGtOZ0JCTElyZHpBQlJCV3lYNE5JSlJFM1pWSDZoWVpuZTd2cU9mVnFYRkhwY3VyN2dieTdTbFJIWmt4X2w5M1lYRjMzTjhxaUpTcGtDY0ttVTdFQUVDUFo5UQ?oc=5",
-   "summary": "Bitcoin Falls Below $46K After $900M ETF Outflows Briefs Finance",
-   "published": 1797881400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797882067,
-   "id": "6a041a96622739d6",
-   "score": -0.905,
-   "words": [
-    "falls",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "8c41b26038df204d": {
-   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3FjQjFpUjk2eFB4Y1I3OG41MGhGc29jcHE5dzNSNjVFSy11MDJ2MkxVTFh2dW41X21xaHNwV2dvRFlpVk55UWtvb3I3MXFwdlVPMUVaSFVoZXBtV0RTX195YzJFMTB2cWZCbFI4Z2N2bWNCRFZPUHd3dy14NW9uNThnSU5hSHA0M3NmcHVIMWNoanAwdWVYQTRIS1Q1VGgxTWZ6U1h1aWVXbVV3WUxnU3BSTVoyYjd6bUhrRkkzMEFWV0ExcG9lcWJkbw?oc=5",
-   "summary": "BlackRock, VanEck funds rank highest in Solana token risk assessment TradingView",
-   "published": 1797881126,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797882067,
-   "id": "8c41b26038df204d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "c5760d59ed3fab1b": {
-   "title": "Hong Kong tells crypto brokers to fix withdrawals as hackers hit traditional brokerages - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPam9tX1d3aVBHU2xUT2V5UVp2bXF5NW1nZlRQdFRqSDh0ZDAxVS1kbThWbVFGSWVnVm1zOTlzOUNqSnRjbEFIYU5uMGV6cnJzOEFISndKLTVBd0NaVm5LMDRNU3ZHYV84U1A4X0NNaHlMU2lLYzZ1NnI0dVlRRHRTUA?oc=5",
-   "summary": "Hong Kong tells crypto brokers to fix withdrawals as hackers hit traditional brokerages Cryptopolitan",
-   "published": 1797881438,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797882067,
-   "id": "c5760d59ed3fab1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "32c33502d79c1a54": {
    "title": "28 of 30 Chip Stocks Are Now Beating Nvidia - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcjRZWXNTbXJOVnpOS3hRMXJ0SFBOQnhSczk5VkVrc2s3Tm9vM2Y3Wm9TYlV4cGhVc2F2TUlNbTVuUHRxUTg4YmIwRHZKUkdkTUtwcmQ1S29zM1lMWVJTclFxSmxuT0tualE1YlBIRHd2azlSbnhlTmVZY3JPaTAza1RYQXQ2RllZSmVkZ2J6Smo?oc=5",
@@ -150,25 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "827bb56a898a93ad": {
-   "title": "The S&P 500 fell nearly 12% from its October record, then rebounded - qz.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5",
-   "summary": "The S&P 500 fell nearly 12% from its October record, then rebounded qz.com",
-   "published": 1797881027,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797882067,
-   "id": "827bb56a898a93ad",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "acd511cfc7643534": {
    "title": "What Would It Take for Bitcoin, Ethereum, and XRP to End 2026 in the Green? - 24/7 Wall St.",
@@ -594,42 +441,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5eb964c086d43531": {
-   "title": "Cathie Wood Dumps Nearly $50 Million Worth of Nvidia Stock - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV04yakdsMmpTLWpFVnhQNWZ4RXpZdlc0c0RYS1c4ZlFsZHlYRG83RkREU21hX25oVVJLam9HWTREWkZsWVlURUY4M2dqNFkwWEFoNGR0M2RmUXY2ejhrSi1ra1V2eG5VSVVWTENsWGpZXzJhblNsMXZSeXA1OUhqbnlJSHRrdHNzWGl3NHQ2ZDVaTTZCQVBjMGhVX212Z3BEVEpTY0F0X2NKNzVndndwM1A0WnU5QVdr?oc=5",
-   "summary": "Cathie Wood Dumps Nearly $50 Million Worth of Nvidia Stock TradingView",
-   "published": 1797881216,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797883870,
-   "id": "5eb964c086d43531",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "174d0eaf1dbcbab6": {
-   "title": "Nvidia Stock Edges Lower as House Votes on China Chip Curbs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3VKUnE5Z2Zzd2Q1QXB2MkYyZG9lazE2d1B3VGFwNVI5Zk52MG5ZNl9kNUYzQXlvYnF2TzdDYkVlaUhqbmhDMTBsTTZSS3F5NDJZRERaeU5OUi1leUxoc01fN0ttVkFwYnRFZUd6NTJydEJsOUpyRTQxRm05Z2gzTXc5ejlkeXdIQXZaQWhVeHA3N0c0SnRWeFdOMjh3d0QwZGpXVlY2UXk4ZWdueWdJWGJTUlp4bWdaOEpN?oc=5",
-   "summary": "Nvidia Stock Edges Lower as House Votes on China Chip Curbs TradingView",
-   "published": 1797881127,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797883870,
-   "id": "174d0eaf1dbcbab6",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "6a453ec2c6d74a77": {
    "title": "The Great Cap Rate Puzzle - Shopping Center Business",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sVkxsRFBCQl9hVUdPWDVxRnNxVjNaUlJUcVg5MTgtLVhOc1ppMVp0aWlNazNsSW1yVnV2dWV2cXZMc3lsY19TNVBMQWpKaUxUemdwbkVKbGFZUkFIM2V0ejNnanJuNnlWUHBwYlFn?oc=5",
@@ -688,25 +499,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "fb88c654af8455da": {
-   "title": "Morgan Creek’s Mark Yusko Accelerates Bitcoin Buying, Says AI Bubble May Deflate Further - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BLTBJWEJqS3A1MkU0ZWhvcXJfLUxMSldWSmNZS014SzJ0NENnaVg4NnZaX3pqLVR5aDdob1gxcUpOS0dpaUp5U0hkTFhuMzlsOHRkZg?oc=5",
-   "summary": "Morgan Creek’s Mark Yusko Accelerates Bitcoin Buying, Says AI Bubble May Deflate Further bloomingbit",
-   "published": 1797880905,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797884469,
-   "id": "fb88c654af8455da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "1fcbc9200badcc90": {
@@ -9044,25 +8836,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c53e8e6175f7a575": {
-   "title": "BlackRock, VanEck and Wellington Funds Earn Top AAA Solana Risk Ratings - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVFfeC1obXNsSnptWHpvYnd2ZHNHVkVkZEtYdlM3SXNlSWktMEdtcmVldjQtS1Z6MkFndFhBY0Z2YjRqVmRQQnU1ZFpKcnI4Tzd5TW5lYklrU2JFbWtqbEhvdC1pcHhOU1NEdFJ3Rm40U0ZaSmwxZm5DbUVCN3dKdjdaZDl5aXdJNTVUZzFrVV9LTzBEX3dFUV9HSDF2cnp6bUtOcG16dEhtbC1IaFNUM2E1X1ZXakpxRC1fU2hLVFh1SWpUWm9aTGlHSVg3Zw?oc=5",
-   "summary": "BlackRock, VanEck and Wellington Funds Earn Top AAA Solana Risk Ratings TradingView",
-   "published": 1797881212,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797924067,
-   "id": "c53e8e6175f7a575",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "eae26c0aa3357a9a": {
    "title": "Solana Lending Protocol Zodial to Wind Down by Dec. 31 - TradingView",
@@ -32090,7 +31863,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2b56d52384ce8893": {
    "title": "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh’s Fed Cuts Rates 3 Points. We Ran The Math - Yahoo Finance",
@@ -32557,7 +32330,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fb4662f351c780a7": {
    "title": "Zcash rallies 15% as Anthropic research puts quantum-resistant crypto in focus",
@@ -59766,7 +59539,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8e7a4dc7db061df5": {
    "title": "Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga",
@@ -60101,6 +59874,132 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "2530888ac5319e20": {
+   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+   "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
+   "published": 1798054262,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798054300,
+   "id": "2530888ac5319e20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "264c966ed250c224": {
+   "title": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data",
+   "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+   "summary": "Bitcoin fell toward $46,000 on Dec. 23 despite underlying US inflation largely matching expectations, exposing lingering concerns about further monetary tightening. The cryptocurrency traded at $47,311 when the Bureau of Economic Analysis released its November inflation report. As of press time, Bitcoin traded at $46,922.10, while Ethereum whipsawed below $1,500. Clometrix estimates that Bitcoin t",
+   "published": 1798054201,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798054300,
+   "id": "264c966ed250c224",
+   "score": -0.635,
+   "words": [
+    "selloff"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "495d59d3a4584e43": {
+   "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
+   "link": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
+   "summary": "The five dollar markets are already in limit-only mode. Coinbase says customers will still be able to withdraw the tokens after trading stops Jan. 22.",
+   "published": 1798054188,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798054300,
+   "id": "495d59d3a4584e43",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e109b2f6c5ca5dbb": {
+   "title": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch. - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnJnaHU0NXF3U0hzdzg3aDF0TEV5Sk9KTXBuY1AwVTVEcXd1WU56eHdYbWtKNU9zdkRZTWVZWFNOTEstTVVUR3BzdldQdXhkOElubEdOczFZMXdUMkdQT0NyOUpBalBqMGJjYnFQTmo2NkRBOWhHd3h5SllvQWoyUTdR?oc=5",
+   "summary": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch. AOL.com",
+   "published": 1798053602,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798054300,
+   "id": "e109b2f6c5ca5dbb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "54fc3e5469460f38": {
+   "title": "Olympiacos vs AEK Athens: Total Goals - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94SXFpb0hocWtPTE96N1BERXhDWEEtdXFkZTY1bmR0ZmFaQU00S0lsMy1xd183Q1ZRN3o2ZmZZMU1lR2YwWjhkdlZKWDNyeHNtQ3dZZzg2cVBKUnBBMTZJQ0JOQUZ5UUVoN3doV1g4U3RhbVh0ZkJhQkpjUmU?oc=5",
+   "summary": "Olympiacos vs AEK Athens: Total Goals Coinbase",
+   "published": 1798054192,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798054300,
+   "id": "54fc3e5469460f38",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "523354cac2a53e9b": {
+   "title": "Treasury Sets State Equivalence Rules and 12-Month Safe Harbor for Sub-$10B Stablecoin Issuers - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcE9VWFp1d1lHUUFJbUN4MGEtR0FVTHh0cjZ6eXhIWWhINy13TGJYblI0cV9PS1pZS25qMHpPOGZMcExjNHlOc3FfbFk3eUtfU3VvZjI5SnYzdjExbzd3cS1xSVBRQklGQ1BQTnZUNHloVUNkTml1dks5Q1VmT1Y3VEtKOGwweUR3VmRBTXBRNDVDNXI5UnNueUp5Mzl0SjhjMENTR1F2YjlUTkZLODZQbTlUa00?oc=5",
+   "summary": "Treasury Sets State Equivalence Rules and 12-Month Safe Harbor for Sub-$10B Stablecoin Issuers MLQ.ai",
+   "published": 1798053838,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798054300,
+   "id": "523354cac2a53e9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a642cd1a3b601ed": {
+   "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
+   "summary": "Better AI Stock: Nvidia vs. Anthropic The Motley Fool",
+   "published": 1798053902,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798054300,
+   "id": "1a642cd1a3b601ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
