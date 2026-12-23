@@ -1,41 +1,5 @@
 {
  "articles": {
-  "e73bfe8acc0aacf9": {
-   "title": "Kakao Pay and Coinbase Explore a Won Stablecoin",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
-   "summary": "The South Korean payments firm will study how to make a won-linked token usable abroad, drawing on Coinbase’s experience with stablecoin payments.",
-   "published": 1797823736,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797823786,
-   "id": "e73bfe8acc0aacf9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea6e3400adfd0caa": {
-   "title": "Gold Rebounds As Investors Await US Inflation Data For Fed Rate Cues - BW Businessworld",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0J3Q0dzUEsza2dxRmRCall4VnZOUmUyNkhqUktYR2JqUXpCVEYyUGFFS2FYSjdrZVN5M3hNUGE4ajlySlN1XzZjVW42SHVsNXpRTHNmQzA1azNROWo5WnFCSTB2OVQtUnRsTmRMSG5OckF3Y0ttREl1V0ZPUFc2a3pvajBhMGtOTkU4ZVR1bXpyLXVQVDZSMzJqN1VWRDAyNUFPaXRkOURJTHc2eDREaUhR?oc=5",
-   "summary": "Gold Rebounds As Investors Await US Inflation Data For Fed Rate Cues BW Businessworld",
-   "published": 1797823429,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797823786,
-   "id": "ea6e3400adfd0caa",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3d69042a63de944b": {
    "title": "South Korea Approves $7.6B for Texas AI Power Plant",
    "link": "https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant",
@@ -154,42 +118,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9c1e881ed12610fb": {
-   "title": "TAC Bridge Exploit: $4.97M Suspected Drain Puts 4.3B Tokens at Risk - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2hZTVdrR1hxUlNtWFZqNEVBU1N4SFZMcEp1R3dFbkxaOVZkb3hidmp3d2xSVmpNWDEycl82YktUYkFDenNDMmFaakZIMV9JMjAxbzVoOEw2d1VyNGJ1aDhlcVYzdWN6QTN0ZTdnTWEzRHM0akU1UDUwYkcwR3FzZUp2QnJzcU9LVEZlNHhGTQ?oc=5",
-   "summary": "TAC Bridge Exploit: $4.97M Suspected Drain Puts 4.3B Tokens at Risk CoinGabbar",
-   "published": 1797823800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797824473,
-   "id": "9c1e881ed12610fb",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "37fbef11b26b3e6a": {
-   "title": "Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy - People Matters - HR News",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOEpFOGZHeEFqR2hsMkl4SVFrV0EwcXRFYUVPaEJ1Ry1jQ21Xclc2ZTc3eVRWWmxxSFA2dW1ZbnBIRjZSMXBUOFpqdWF2Z0pBWUVyOXJ4WlJHaDJ1ZjFTa1B2TUc3MHBrRm5uMmpHdGtIcFhFano4ckxYdmxWUVpvck5leWVFVlNqNTFqMUNZNHQ3ZGU3aV9Nd3JYb3RNMHF0bXFyUWIybjEtWnVWYWxkcl9Ic0F6YU1mSFZnUW1HekpIaVRQNkhHTjlFN2VhRHpGY0xtcQ?oc=5",
-   "summary": "Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy People Matters - HR News",
-   "published": 1797823344,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797824473,
-   "id": "37fbef11b26b3e6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "94ac90d690f3bc86": {
    "title": "OpenAI Puts Safety Teams Back Under Its Research Chief",
    "link": "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
@@ -225,23 +153,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e53221121e3a9341": {
-   "title": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVBxVW5GUEdFQnBkTnZldjVHVjRrZUVKRmJZOU1EOF85ZE1kZW81T2xna3ducTRObXdiMm5zLWJiU3pPNkFPckJuY1M1NjdXOXJZZTBsV2JBT0ttTkF3OXNjZklPVDNVaDFibUJscFcxQlROWjFBLTRRM1M5dWl3NnZRb3V1UHdTVjgzNE41T2ZFUjc2SzVmNzJ3NA?oc=5",
-   "summary": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday Yahoo Finance",
-   "published": 1797823860,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797825058,
-   "id": "e53221121e3a9341",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -335,27 +246,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "f9217fdf5024e494": {
-   "title": "Solana spot ETFs drew $460,300 in net inflows d... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRV92T043N2RudVJZVGczVWxKZDJIcEsyUGtialllRGtqOE44Nm1fY3JXY0VrODhaQ2N4dmFRNUdrR1hweDZxU0Jzd1hONTB5a1dqVEhKZ2llamNzRWZHdHJETUxVQmdtQ2VTeWZWMWF1MWFVZ0dBLWJZeHpUeXlkUE1HanprazQwbkkxU0FVWkgwLW1MbjRMVnVsS2NSekZIY2dv?oc=5",
-   "summary": "Solana spot ETFs drew $460,300 in net inflows d... Pluang",
-   "published": 1797823696,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "f9217fdf5024e494",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e3173b4dfaa00f39": {
    "title": "South Korea to Deploy Crypto Tracking Team to Recover Criminal Proceeds Hidden Overseas - bloomingbit",
@@ -644,28 +534,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5dab4ff4858f2b53": {
-   "title": "Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT05OUGZSeFg0bEVIYVNyU2w4X09OaTdaVy1QQU5xUzJ5ci1tMDVCUlhTQmhyZUQtdG96OVphdHY4Sk9WRkFOaVRHZzl5T25mdlBNaDI1ekowSmt0NnlNY0NBVFFaVGwwdm9Cc0ZBM0xYMmtEMWxHeDlhWWpQOEtGbXhqaGVublZDekMzSHJuZ0p5aDQwZmRDNlNHYw?oc=5",
-   "summary": "Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit Yahoo Finance",
-   "published": 1797823440,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797827461,
-   "id": "5dab4ff4858f2b53",
-   "score": 0.751,
-   "words": [
-    "buys",
-    "record"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b48725c6b822088e": {
    "title": "Gold muted as markets await inflation data for Fed rate clues - TradingView",
@@ -3434,25 +3302,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "4b65424459671d9f": {
-   "title": "Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone” - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MQ09PS0hpOVg5TGxhalo3TGRBTHJQWGxtenBDaWR1bW8taEJOV3g3NFJUWlZWZHpfYVc4cFg3VXh0MHhYRkpPV2NXT3hDM2FQR2RhSDNkb0poM2lpZkFtSGh4UG5aNHVHR253TlRn?oc=5",
-   "summary": "Hedge Fund Manager Mark Yusko Calls Bitcoin “Screaming Buy Zone” BeInCrypto",
-   "published": 1797823471,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797837668,
-   "id": "4b65424459671d9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e7c52e1423dfabda": {
    "title": "Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaV9Ub1pNWmZ1WlJod1A5ZV9IYlpseHdsOXlGRkN1WHI5ZUZET05aZjBqdGtsMEx2MG9EVVJhbEFwWWYzcXM1N2EtY2RPYmRPckRac29ySWUzQTVvdUZVcV9zQThjb3hraXlBZWFTaGgyZDZ0Yy01aE9ZS1lwNDBEblp1LV81QTZGRHVsQjdOMXV1dGRlQTJHQ3N5Zw?oc=5",
@@ -3935,25 +3784,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "08c8c4275575e5e0": {
-   "title": "1 XRP to MTV - Ripple to MultiVAC Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sSWZTQUVIcjRTNklBU2U0VC1fRFJZYnpJa0NPUEdPWHdWc1k1Z0dwZk4zVTVuY2hYdkFIbFUxOWs4cElpeVhrQk04T2JRRFpaOVg4WmF1a2ZWZw?oc=5",
-   "summary": "1 XRP to MTV - Ripple to MultiVAC Live Exchange Rate Bleap",
-   "published": 1797823813,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797838866,
-   "id": "08c8c4275575e5e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "1cf350ac8853e532": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as weak momentum and fading liquidity keep pressure on Dogecoin - Blockchain News",
@@ -16497,27 +16327,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1ee17f1f0ce5ad3e": {
-   "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50cDJnWE5Kd09RRHJQOTlQbFRjMHZCZTJrcTNyRlp0cjhFWnI0MGN5Z3pVSU42UFFiajhsa3QybDJZMTZ1dUhtUGJDV01BVkRCeVJZM25iZ0I5bnExajNROWtRODFUb3dzZy1GcjJsRnAwaHdlVXc?oc=5",
-   "summary": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree BeInCrypto",
-   "published": 1797823471,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797863486,
-   "id": "1ee17f1f0ce5ad3e",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -37451,7 +37260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ab16fe8a03cd220e": {
    "title": "Cardano Price Forecast: ADA slides further as sellers strengthen their grip - www.tmgm.com",
@@ -60200,7 +60009,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "17adc1da3c22131f": {
    "title": "Tech stocks fall and help break Wall Street’s 4-day winning streak - Orlando Sentinel",
@@ -60667,7 +60476,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "76a1533ddfbebc10": {
    "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies",
@@ -64098,6 +63907,130 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "de58d60ffb2b7a63": {
+   "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise - Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGVnYzlYMkJmX1dyczNuTWNLSkk5cnBCYnRtRkdhVWw3VElsekdEaFoxN1hwSDhjVk5PS0hMR2pTcXI4Q1R3SGRBemdNbmZQaGZramZybk5ySkxES0V2eUJ5N3lwNHRkTWJQRS1IcExjSDFXejF1SmlBZUtRUkRxc0RqWHVSLTBiTTF6NjFIZTVmZzlyakgwVV9KYi12N29iQ0JoeTF5MkNaR1NNMXQ3V2xseEFIbWs?oc=5",
+   "summary": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise Gizmodo",
+   "published": 1797995835,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797996688,
+   "id": "de58d60ffb2b7a63",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bf4d24132709595": {
+   "title": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0plLWJNSGtDSnJrY1RSQnE4UnJUZ3lRWFRxanZBcEpURzA1UlRjRUFZb2FueDh4N1BZN1ZfYkF4cTFzZDVDZzEzbDNzOGZUWW9Sa3piUlhPd0txeTlvREk0S2E4TVlFSy0wMHJ3ZjdiN2hsWFJwNGNONkdCX2trb0t6SUlqcEU2M1RneGVFcWg3VFVDNnBwOFYtWDlsUVhKQy1HVThIWS1vTjlOdWFIb3pwZ211M21xR0E?oc=5",
+   "summary": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA Moomoo",
+   "published": 1797990642,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797996688,
+   "id": "3bf4d24132709595",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f6517bc56f0a3f9": {
+   "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – Can BTC, ETH, and XRP break higher? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeUJkaHBpekJsSlJrbjR3LWtHWkxuNHNpRTE2YTlIVGxfMjBENV9hZkZ6TUI4OVpwMGNRVU84ZHl6dUY5U3RMbDZvUUx4anVpakpNMTV0ZUxpazR3ZFVBendEUHBQdDVNNzVmd2RwX0tMWG9VUGxGeTJqLVRKdzExb2JYelBXX0RhcU9wOWYwM2taUEpQVmhYUjZkVm12WXp3RHhrSlFBSWFTVy1aYjYycjY0Z2w2UDZObDV0RlBrdkI3VWE0OHFxT0lEc1dVb3lNMEFyLXVMWGtBQVZUV1k0YVRRYlJLQWtodzVZT3dR?oc=5",
+   "summary": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – Can BTC, ETH, and XRP break higher? FXStreet",
+   "published": 1797996229,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797996688,
+   "id": "5f6517bc56f0a3f9",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "769d0b52427099cf": {
+   "title": "Plume Introduces New USDT Integration on Solana - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ua01pNzRPc0NmcVdSb3BxM1R2UzRJY1p6d0pyb29PZ1BPd3RyUGYyMXFTdTQ1dVZlR3ZjSEgxcVZyTXEtcTZIYlBxeWdUczVoeUdUeGo4czMzTDZiM2xNbVpYQlVUa0ZJSjNkbDhQdllKUQ?oc=5",
+   "summary": "Plume Introduces New USDT Integration on Solana Kriptofoni",
+   "published": 1797992158,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797996688,
+   "id": "769d0b52427099cf",
+   "score": 0.422,
+   "words": [
+    "integration"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4546866b9b2bb1b3": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk extending their downtrend - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2hxNi1tX2E4dWxncm00QXE2MU1sY0x0a3ktZHNIRmZvTUg1LVpoaUJXNVdyQzNQeVdzRUNzdHpQRXkwai1aOFZyX2JoUTIybjhlTy1sREQ1T01ReTB3WWRvYlZVMVlZdXpJWEJiM0xoQkhjM2pieW5NUU5sYXBRVDVEbw?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk extending their downtrend Mitrade",
+   "published": 1797910435,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797996688,
+   "id": "4546866b9b2bb1b3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4aa5c4109b673f64": {
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTM4S1NFR3FQSzVKVmgwamUxanJjS291c0Fscy1PTlU2ZlRFVUFmMVFsdXg3QnltaXJfcG1VWHVzeWc5WW1ZY0pqaFJEcTR0MW5pQ0pxVDNlMzZpc3Y4QjNGNnR2UUphdkpIeEVIOWtZZy11aVVyVGg5TzRZV2RVSi16NHRoXzhUdENtUW03N1EwaVp3?oc=5",
+   "summary": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules Yahoo Finance",
+   "published": 1797979202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797996688,
+   "id": "4aa5c4109b673f64",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
