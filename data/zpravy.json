@@ -1,66 +1,5 @@
 {
  "articles": {
-  "8386ac9978819a1e": {
-   "title": "Solana Has Lost $60 Three Times. Can SOL Hold It by Year End?",
-   "link": "https://bitcoinist.com/solana-price-prediction-60-december/",
-   "summary": "SOL gave up $60 again on Sunday. Priced in Bitcoin, it barely moved. That leaves two very different ways for Solana to get back above $60.",
-   "published": 1797876789,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797877268,
-   "id": "8386ac9978819a1e",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0d9b850fac5602a8": {
-   "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
-   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
-   "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
-   "published": 1797876960,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797877268,
-   "id": "0d9b850fac5602a8",
-   "score": -0.38,
-   "words": [
-    "drops",
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "422c3ef0c353b604": {
-   "title": "Ethereum developers back quantum-resistant signature upgrades for Hegotá - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ncG1oSXdDejJmSENGRFVyTVJjZ0ZieDZhRzRGNU5CU2UtTDc3R0NrcEg4SkNvd0FDd3pSZDZwaGZVY3FPVVJNUndSUEU5TUdsRS0tck8ta1gydw?oc=5",
-   "summary": "Ethereum developers back quantum-resistant signature upgrades for Hegotá Cryptonews.net",
-   "published": 1797877007,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797877268,
-   "id": "422c3ef0c353b604",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "92301d93e32f5391": {
    "title": "Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHloNTdaLXZmSWpTWnZOckxrbThZYWgxNERRbFBJTWtZamRIeTNYbG0zbm1kOTNWY0pfY0E4MmFUd25TREZ0ZS1LYkJITUhIYUV4YUJGVklZVUc5bkN2T0ZHa2k5aXFHZVVwaG1JUGNad0t0SG1VMk8zUFM2Vmo2SW5UQzlHa0t6VUtpYzVJYl8xU3JucFNiQllR?oc=5",
@@ -135,25 +74,6 @@
    "coins": [
     "ETH",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1adaa7451f13be14": {
-   "title": "BitMine (BMNR) Now Holds 5% of Ethereum Supply, 6.1M ETH - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUE5ZUR0N0NjZnFTOGFqdmpmUG9DMkEtakwtSDZWb0QySklLYmxfcTRydXhRVWVHa0JtU3pxVVViUmFqT09JcTRkY2JXWnRMOGE3WHVtZFJFVnl5ZE5fQWszLUY2Vk9JZ3IwVTUtNEp4Q0hwUlA0cVNrekJsRjV5NFBaWEVPTXNEWUdFeWdRRQ?oc=5",
-   "summary": "BitMine (BMNR) Now Holds 5% of Ethereum Supply, 6.1M ETH CoinMarketCap",
-   "published": 1797877086,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797878464,
-   "id": "1adaa7451f13be14",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -235,23 +155,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c4afdc574b7334dc": {
-   "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTA1TS1tajFtUmxFYW9XSVJDdFhnNEhtZWU3MGgzeGVBUXQ1azlrTkQ0Q2drWmJ1cGl3WGhMSGR0QUYzbm4wWVVvYzFELTZLQ0hQLU4zd1BFM3J4R1VOWWtjRzk2cTNlZmVobEU5V0pVemplUUhVQThRTUphWGxfTEtGMlg3Z0NEN3FGeTVPT05ON0pFRnJV?oc=5",
-   "summary": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? Yahoo Finance",
-   "published": 1797876779,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797879069,
-   "id": "c4afdc574b7334dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "124448624b3eef9f": {
    "title": "Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care - Benzinga",
@@ -837,25 +740,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ccadbb3fd5fb1ce6": {
-   "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQVXM0S09JdEhwY2VZZTdwVGRRbzhoUFFPZXZOclFnSFo0N3g0MXZIbm1abXE1cUYwZWEtVjBudWN5MFBlZ2N2TVJjbGxJOHd3ZEdSdEctS2xIRlA5Ni15Zl9Ld0NhZllCSzh0Z0djZTByRVBqS1oyUGJNbFhDcU42cGRCQl9lYjJ4Tmkwa1N3MnVITE5tS3BoSjhqdjhQSDY0QXZoaDJRTzlTNFl1c1F6RHBYTUR2M1lMak13Q1ZJR0MzRDFnMTFEVHQ1U2pyMTdqY1ZhdWU5MlBnSndYVV9fUUVHODd3VlhnVTdIY3FYSFdnS3VTU1Znd2JxMkN2SnVfYkVLNzU0aFVDUkJWbzktakFNbEZiN3dhRUpNLW4xb2l3blRPVzF0MVIyWU9mRlhiN3NWQkR2a2pDaHpFX2c?oc=5",
-   "summary": "Ethereum (ETH) Price Today | Quotes & News Moomoo",
-   "published": 1797877173,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797882581,
-   "id": "ccadbb3fd5fb1ce6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "28db6cee697adece": {
    "title": "Ethereum Plans to Suspend Validator Slashing Penalties Over Quantum Attack Risks - FinanceFeeds",
@@ -1452,23 +1336,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9d1b25928ecf058c": {
-   "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUC1zcU5qc0RDSXVHdXVfbTVBZVdqR0RDbXhtQjQyV0hTT1V1bU5PRklUSFl4VTlfVXFxVDVPNWpZdVNqSVB3dWFrTmNUTUxVeU45bTJwOVhsTjBqamJiQ0hpMWVyTWFDRHRFTWVpSElpOER4M0NuOC0yMmxBVWh3UDUzc081a1JCVHhXaEVGbmxsWnRZbk9IU0ZQSWhRRWNlMlgzRWhwSndnMzI4elRsNlhmMFk0MkJCYmprUTluSmxmYmw3QVVkR2YtY19yc2pwZldTZ2JVdzM0M2dFZy1MV09n?oc=5",
-   "summary": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027? The Globe and Mail",
-   "published": 1797876955,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797884469,
-   "id": "9d1b25928ecf058c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "b2ec9573283bad3c": {
    "title": "Decentralized AI takes aim at Big Tech’s computing advantage with DeepSeek experiment",
@@ -5285,25 +5152,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "f0d662f03da77618": {
-   "title": "Dogecoin price on 21 Dec at 1:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAweU1nTEc0aFQ3bTM3MVpfS3JoS3E1TzI0SWt4U0dSU0JzaC1KZXM1cEVPbVhUUFRQRHhuNWJ2cDIyQXF3b244MHQ1U2NsTlc0dG5Yb1l0SHp6SXgyeDF0cnFkVUVCZTUtbHhVRW1jb0p3dDZvblE?oc=5",
-   "summary": "Dogecoin price on 21 Dec at 1:15 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1797876900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797901300,
-   "id": "f0d662f03da77618",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
-  },
   "65738604eb6413db": {
    "title": "Western Michigan vs Texas St.: 1st Half Spread - Coinbase",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85R1ZFZlpoR1dSVk9tRlBleWRMMjdNZk83N3U4eFN1ZnhEMU50NVhfSTlPdnY0VW5DNVBnSGxDY0EzNjF4Y3Vvb2hqUlJKZjlQWDhkM3g4NVdIcnFKRERNMWJVbWxKMzdHN1U1WmtCR2pmblJ4RGlxYWNWMkRsZw?oc=5",
@@ -5663,25 +5511,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0b44f54ee9940ec2": {
-   "title": "Litecoin price on 21 Dec at 1:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wdjZfLVVoTVIzU01BdHA3eVB2SDBqUnlERnJyczZJT244UTNlUmJXUVVnRVc0SDZTODZsUlNpOFlPeFNzRGUwOC1HTVd3Ry12eE1uampPTnNGdHJSaHRqMHduMnJ0TnFsRWowT2U3QVNJVS1DWXc?oc=5",
-   "summary": "Litecoin price on 21 Dec at 1:15 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1797876900,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797902469,
-   "id": "0b44f54ee9940ec2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
   },
   "22f7c1919cde9923": {
    "title": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows - Nation Thailand",
@@ -43806,7 +43635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "029f20a9dea51ea1": {
    "title": "Upbit Lifts Trading Caution Designation for Sky Protocol (SKY) and USDS - bloomingbit",
@@ -54012,7 +53841,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b3624fcc33de9925": {
    "title": "Strategy Stock Jumps 6% After Hours as Bitcoin Rally Boosts 855K BTC Treasury - The Market Periodical",
@@ -57928,7 +57757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "39d3c61c73f8ffae": {
    "title": "Convert 10000 HUF (Hungarian Forint) to LTC (Litecoin) - Bybit",
@@ -59315,7 +59144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3a4d808dd31e8324": {
    "title": "Anthropic flags flaws in Bitcoin's quantum upgrade - Yahoo Finance UK",
@@ -59761,6 +59590,158 @@
    "id": "1076c95492c39d2b",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed4f795fdb433fcf": {
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+   "published": 1798049308,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798050066,
+   "id": "ed4f795fdb433fcf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fa2687e806689534": {
+   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "summary": "Anthropic’s fiery rally puts a $2 trillion market cap back into view.",
+   "published": 1798049760,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798050066,
+   "id": "fa2687e806689534",
+   "score": 0.848,
+   "words": [
+    "gains",
+    "jumps",
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d2a8d404bd4b45d": {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SMlZEalFuN2dmTmJLM1FRMm9waWpTcEJ0c0pmMUluVnByWVoyRGZGSkQ1SE53VnNpRkdVZm94azdyR1E1bC1JTDl4ekczMEdqMWdfd01sZWdmZ0REdEQzRWhOdUFLNWNBRVRzWlBZZGIxaWgzMG90Yk5LaUJSUdIBgwFBVV95cUxQVlpzSmdOb2NwcmZGYk45UTRjUms5aDlUd3FVZmZZOFhMdmF5d2VINEJDVC0xc2dlQmVEdXllUDhYNGlya0EzYlc2ckpNRFhYc1hNTDFCX1hWZVoyZ1JLcEx5YjhsRUxiSFlCVXNGd3FYTUxQam93d2QtU25PZGFXMEpNTQ?oc=5",
+   "summary": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand CNBC",
+   "published": 1798048093,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798050066,
+   "id": "4d2a8d404bd4b45d",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "11b8df21196986e5": {
+   "title": "Morgan Stanley: a Bitcoin lemaradt az Ethereum és a Solana mögött a kvantumtechnológia terén - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkhiMEYyYXZublE2eV82VjloWjFIRU1YTjJhY1dwVWhKUlJCQjJkMDhjWkR4Rkg5b1F5RU1vdmhkdW5lTlZzZkpGSFVibFVEZnpOcVhRNVhHQkgxQ1VHS3lITzJSLWt3LXBwSGZ3OUtxaGt5U0c0SUtxbmhaRHRkT0NTbEJkOFJmOHpXeE8xX01OeVk0RUE?oc=5",
+   "summary": "Morgan Stanley: a Bitcoin lemaradt az Ethereum és a Solana mögött a kvantumtechnológia terén CoinMarketCap",
+   "published": 1798012800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798050066,
+   "id": "11b8df21196986e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e44ed6e01fe824eb": {
+   "title": "Litecoin Price Prediction: Does LTC Have a Path Back to $200? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm5BYTdjSG1pbVoyWUVnbm1IOWtTOFlTZThDbHJEalpHbllxV3pMblhaNmZKV3V2WndIWmdZd1BCSzBCTDJnQkpHUFZOMDVzLWFxWmNQVlB2TUwycjRGR1UzNWh0NThYQ2pHbXFhZXNQZF9PRm5Rd19fa3NaNjBHUWZ2RkxHMHhRZVVlNHRTMUloajZTV09DT3ZjWUZXanc2?oc=5",
+   "summary": "Litecoin Price Prediction: Does LTC Have a Path Back to $200? Yahoo Finance",
+   "published": 1798045207,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798050066,
+   "id": "e44ed6e01fe824eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c1c01ec74aaeec02": {
+   "title": "DCLA's Sarat Sethi on holding Nvidia stock: They are still in the sweet spot - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkY2emxsS3k5YnZ1T2ZIbDdVUzlyTTQ2SFdaYVk2SElrakJzSF81SXdFTzBFNGJqTGRDUHZTa2dVR003dG9RZVg1RWMzUkRIc0lFcFdveHRzckNnT2YwNWJFMkhYcjB0S1pWR05DOWZpOFNVckN3LXliS1hhNmlDZEQtanpRSXU3UFNYWE9BeWRoTTZmRmZBdzhJMUgwUUZxaVN2ZGgwUy05NXA0bEtBUTJJazFaQ0ho?oc=5",
+   "summary": "DCLA's Sarat Sethi on holding Nvidia stock: They are still in the sweet spot CNBC",
+   "published": 1798049702,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798050066,
+   "id": "c1c01ec74aaeec02",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b3b9b934c2d56a8": {
+   "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates ‘Compelling Opportunity’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEVqRXpOQ2NSeklfaGJTQ2xWVVdId2pxQjhzYVRieDBLWFRScTZqQ2RRc3llWlRRazgzRlQtRmRhMF9hN3RHU2FLNnBPQnhHbkd1WEFIMzZSLXR2UDB6OEpMd1FmUHFGaW45c3NIM3ZZT09xU0RkYlNETjAyRjNUT3RDUzAxcndyT1lIaVpQNXhTbkVCdUhXXw?oc=5",
+   "summary": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates ‘Compelling Opportunity’ Yahoo Finance",
+   "published": 1798048337,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798050066,
+   "id": "8b3b9b934c2d56a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02a2f5227e93d15d": {
+   "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0xodWFjSFdIY0g4cFQwZ21scmlqS0t1endCSm1nNE4yRUh1UXUwS3F2X2k0ZzVRU3gtVDFWZ3RkYW52Sm5mSkNQZ2h3WjVDd2UycDVzdTZXQ2hvTmlUcGNsWEk3ZzJSQ1p1WlFLRVppWEVQVDNmbmJ3TDhYTDFpWHFTeGFqM2VidjFWbWFTMDh2WFY2eWdPdkNPblNaX05CaEV6RjZjbU1ZQTdRLVNiejhKal9EMGhibnlXanh5Z09FUXdpMVdkTDJLZk9JRkRkTF9RUno5cUpzMG1XcFhfRUZ4THFHNEk?oc=5",
+   "summary": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year 24/7 Wall St.",
+   "published": 1798048200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798050066,
+   "id": "02a2f5227e93d15d",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
