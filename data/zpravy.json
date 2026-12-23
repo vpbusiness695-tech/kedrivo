@@ -1,60 +1,5 @@
 {
  "articles": {
-  "260798f27f0f4ba0": {
-   "title": "Initia Remains Halted After $3.5 Million USDC Theft",
-   "link": "https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft",
-   "summary": "The Echelon rollup also shows no new blocks, and the team behind Yominet says it won’t restart. Initia’s Dec. 16 notice gave no commitment to cover the latest losses.",
-   "published": 1797827905,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797828075,
-   "id": "260798f27f0f4ba0",
-   "score": -0.173,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8ff3cf35943b117": {
-   "title": "Aptos Approves Quantum-Resistant Signing for Accounts",
-   "link": "https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts",
-   "summary": "Once the proposal is executed on mainnet, users can change the key that authorizes transactions without moving funds or getting a new address.",
-   "published": 1797827828,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797828075,
-   "id": "c8ff3cf35943b117",
-   "score": 0.537,
-   "words": [
-    "approves"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f9f7ea7051ad244": {
-   "title": "Panoptic and EVAA Keep Markets Paused After Exploits",
-   "link": "https://thedefiant.io/news/hacks/panoptic-and-evaa-keep-markets-paused-after-exploits",
-   "summary": "Panoptic’s V2 trading interface is still disabled, and EVAA says users cannot borrow or withdraw from any of its four lending pools.",
-   "published": 1797827766,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797828075,
-   "id": "6f9f7ea7051ad244",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "470e42ba636643f2": {
    "title": "Microsoft Moves Up Post-Quantum Security Target to 2027",
    "link": "https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027",
@@ -73,65 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "878f18ef4146c8cb": {
-   "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkVrNUZXYnJLYndOQV9yWEFkNjZDUHhlZlRGNk5oeDEtR0F5S0RJZ1hjalpiVWFUODB3S3YteXY1UndyeVFjOXFYYm1ieC0wZEZKZ3BrVFhYWVk4cUVvbHluTWJ0YW9nT2FrOUNla0M1WWVTQmUxTWRhQV84SEo5MndCV3BCLWowb0JBNVUtQzBKdU1ZYlE?oc=5",
-   "summary": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh Yahoo Finance",
-   "published": 1797828000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797828664,
-   "id": "878f18ef4146c8cb",
-   "score": -0.905,
-   "words": [
-    "falls",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "5fbcf441e0431e50": {
-   "title": "NVIDIA share price: AI stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYmlLT2pVVVMwU3k3a0JJbHpSTGczcWtRLWJNWmEyWjhjdVBzbDRUN1hjTTd0S3A2WEZ4Nm5rSDZJWF9XdndsdkpKMnlsNURzWU5FSldFRF9uclNYdEppMk5iZC1tMFRCM3YwODVDUDZFbTNpa05nVzBLWWpRVEV3bHBoRFZlZEVZYUMwVkktR04zR0pEQXJsSlhydXBGRnlTamVJaFBINUUyTUloYnlLczZWdmNrWVFiOF85ak02RUMySUc0aS1TVlRRQWFmQ2g2YmZ6SEItamRYektLSjVQbTVTUnhOMkRrenhibW9EcHdBcldPSHVlQlFfdk4tY25DMk0wNzBhVFJmX1lU0gGSAkFVX3lxTFBsY1hJVFp0QUpQRXJLQmpnVDVSM25oYXZBMHc0YmVacFVTQ1JYMDhxLXpsUGU1QXo4R1A5NU1KMnRsOWpHaXQ4TnZNWFZpN3pzZFBLOWMzbWtiUnZjV3NzemstUnkyd0lHT19jS1hZaU45WkhJLTBJSlAwZHpMTGF4cF9nYVdadnZJMS0tWVNKcVp3SnV2SEI1eW9IZmJTOEpNX2dQWUlDZU5vZW5iLUZId1ZodXc2SzBLYVJacm5ZWEJXMUJlbGRZcEk2cVpMQlVHaGFVNXlCOU1LTHlBeGd3UWxSNXR6UGh6VXdEckZMcTA0alFMY29ScVBOQndvODBtNVluczI3VncwcGZlUFl5eVE?oc=5",
-   "summary": "NVIDIA share price: AI stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue? Livemint",
-   "published": 1797828006,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797828664,
-   "id": "5fbcf441e0431e50",
-   "score": 0.947,
-   "words": [
-    "jumps",
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4353982593dbac97": {
-   "title": "Gold muted as markets await inflation data for Fed rate clues - Zawya",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVkVRWXRsQzZCMUg2d1pBb0Z3WktaZGZtZDFXQUFjcXQ2dWg2RkNWbWwtLUNyVnAwVlJIMmR1UE56cmcxeGJ5SlY5em9HVF96YXJ1X3pXaFNfYUNhd3JYMFVvU19jYm9xRkg3aUJYaUc3VzJGNW51bzdrM2F2ZlBEU2d3c3VwY3hMd1ZPVUlCWWhFYmFQaFVla0ZjbkthWVdLMVRITURR?oc=5",
-   "summary": "Gold muted as markets await inflation data for Fed rate clues Zawya",
-   "published": 1797827796,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797828664,
-   "id": "4353982593dbac97",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "96156d0c5ab3ac41": {
    "title": "Gold surrenders modest gains as Fed rate hike bets outweigh softer USD and cap upside - FXStreet",
@@ -1430,26 +1316,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c65a5e6a1c08fdd0": {
-   "title": "NVIDIA share price: AI stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYmlLT2pVVVMwU3k3a0JJbHpSTGczcWtRLWJNWmEyWjhjdVBzbDRUN1hjTTd0S3A2WEZ4Nm5rSDZJWF9XdndsdkpKMnlsNURzWU5FSldFRF9uclNYdEppMk5iZC1tMFRCM3YwODVDUDZFbTNpa05nVzBLWWpRVEV3bHBoRFZlZEVZYUMwVkktR04zR0pEQXJsSlhydXBGRnlTamVJaFBINUUyTUloYnlLczZWdmNrWVFiOF85ak02RUMySUc0aS1TVlRRQWFmQ2g2YmZ6SEItamRYektLSjVQbTVTUnhOMkRrenhibW9EcHdBcldPSHVlQlFfdk4tY25DMk0wNzBhVFJmX1lU?oc=5",
-   "summary": "NVIDIA share price: AI stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue? Livemint",
-   "published": 1797828006,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797834060,
-   "id": "c65a5e6a1c08fdd0",
-   "score": 0.947,
-   "words": [
-    "jumps",
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4a9cfdcadf7960dd": {
    "title": "JPY Weekly - 21 December 2026 - MUFG Research",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16T1FvR0tWUE1BYTV3SFlCT1ZjRlBoRUEyWlEtZUJ6MHo4RFZFUDJ3N0YybTRSU3hFV3hWSUw2a1NLT2o2Z19IR1RWZEtCU253bHNBQXg5WnpXX2o5M0liNGVtX1MxeWlhaWF3dA?oc=5",
@@ -2243,25 +2109,6 @@
    "big": false,
    "cluster_size": 40
   },
-  "2aced074a22a0cbd": {
-   "title": "1 PIKACHU to XRP - PIKACHU to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81WHFIRmlRZUFKYWprYVJ3NkFfRl91T3hZWFhWbXBvMVlaRUE5ZXJRaUtHWXZicE5rRGNzVGxJNm5yZnUwWXd3M0RYSDYydmZwZWx2NUJWcW8zME1lS0VmbVNhWlF3T0pfa1IwT3FGVW9yUTVh?oc=5",
-   "summary": "1 PIKACHU to XRP - PIKACHU to Ripple Live Exchange Rate Bleap",
-   "published": 1797827873,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797837062,
-   "id": "2aced074a22a0cbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "02c7e40ca0644953": {
    "title": "Dogecoin price on Dec 21, 2026 at 3am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEhPanREbzZ2ZmpLeUU3TmFwZWRLaEF3R3V3UnFnaDJzd01qVnNWOHh4emxMNmxFR2hXSlQyNmlwTzFHemZtak5VWkExZm90OThPa2lGWTJlZHRuM1BtQ0pHNy12SEk0WXJCYnU3ck5KSlEwSUF5ZWlBUVpnWm1QZHU1ODI2Q3VVNWt2LWQ5TDVkZ3B2QVZRc0NfUlhLZWFzUlFZaFJGbC1FVlF2dWppWVA4NWQ?oc=5",
@@ -2314,23 +2161,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "608ae2fa4d835905": {
-   "title": "Gold holds steady as markets await inflation data for Fed rate clues - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVc1VTFPQ0pqczU1bGVpWHFjcnE2cUMtTVFySDlnclN3ZjhBbGxqQXlvN204UTVqd3BVd3BXYlhTQUtrQ0VfVklLOEgyWkY2bEZPcHFDSmFJRmRiTE9iVUh0Z0E3LVg2THZXM0lXZFg2QTYwODIxdEVycmRDbWEzeDNOR0xoUkZMVENTdjRrWUM4R1ozMk1oU3FzU0dYYlNvdFh0bTNTWjFQOUtXb1dFNV91R0gtWEszYmlva3U1OFNER3BEVnlvS3VyUQ?oc=5",
-   "summary": "Gold holds steady as markets await inflation data for Fed rate clues The Business Times",
-   "published": 1797828000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797837062,
-   "id": "608ae2fa4d835905",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "3f727a7f85da3032": {
    "title": "Japanese Yen eyes multi-month low vs USD amid Fed-BoJ rate gap, looming intervention risk - FXStreet",
@@ -2522,25 +2352,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f39ca15de779140b": {
-   "title": "1 ETH to BROK - Ethereum to Brok Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVUM3OHJaMko3ZDcybFp5Y1AzX1dCb2ZhbnJCbDl6WkRXbmNfUjZlRUhfaWN3NkxlbEtaYy1waFNMMTNITWRIY3U3OFE1U05fOXZrUGR6Z0ttbS14S1JTQXAzeGhHZ3QxU2NNSU83T18?oc=5",
-   "summary": "1 ETH to BROK - Ethereum to Brok Live Exchange Rate Bleap",
-   "published": 1797827933,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797837668,
-   "id": "f39ca15de779140b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "3628d1d75d3d7529": {
    "title": "Why Ethereum's latest recovery could turn into another painful sell-off - Invezz",
@@ -14454,23 +14265,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "ecbedfad776ddc11": {
-   "title": "Nvidia Increases Share Repurchases By $150 Billion - Baystreet.ca",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnUk1FSmVLWFRnMXdiU1lvVi1qQktLc01PWXpnVjV2bW1FYTNuODFlX29saVQzX0p6dWpoY1RMZ1NIdDlHelNabTJzOGVVSnJYcUYzbGE3ZExXY3oyRmtua2VBWjRLTnotUm93QVhvSGJKZlNXZFVsWdIBeEFVX3lxTFBnUk1FSmVLWFRnMXdiU1lvVi1qQktLc01PWXpnVjV2bW1FYTNuODFlX29saVQzX0p6dWpoY1RMZ1NIdDlHelNabTJzOGVVSnJYcUYzbGE3ZExXY3oyRmtua2VBWjRLTnotUm93QVhvSGJKZlNXZFVsWQ?oc=5",
-   "summary": "Nvidia Increases Share Repurchases By $150 Billion Baystreet.ca",
-   "published": 1797827822,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797861070,
-   "id": "ecbedfad776ddc11",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "cea46e6eb06122a8": {
    "title": "Aptos community approves post-quantum signatures with 100% support",
@@ -41379,7 +41173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "17ee1e42ede3384a": {
    "title": "Bitcoin Treasury Strategy Backfires? South Korea’s Bitmax Plans $26M BTC Exit - Yahoo Finance",
@@ -59280,7 +59074,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f6820b3e79fc5087": {
    "title": "Dogecoin price on Dec 22, 2026 at 11am EST Crypto Prediction Market - Robinhood",
@@ -59829,7 +59623,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "16bceab1d205a41b": {
    "title": "Convert 1 AVAX (Avalanche) to ILS (Israeli New Shekel) - Bybit",
@@ -63620,7 +63414,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "99f684abf116ac7d": {
    "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - CryptoRank",
@@ -63675,6 +63469,59 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c415c0bcf98b700e": {
+   "title": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGZhOGlJM05TSWs4WlJrbk5mSGJ3bWFxQmVrUlJBaHFfay1kUEo1WnJiS19qOHN4SHRyZW5KLUJMdjhVMDNsNm42ZFk1bkl3OVlKOFJMTUFza2N5TjNqT0tESlc0NlhkVnZIX0pTY3JQYktmQmhuaWdid0stTmd6YjlOTGJFdXdVOWIzc28yTlJjUC1mQjRONlNSZjdERV9oWWJpWFV3OTU4ZWFyN0E?oc=5",
+   "summary": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February CryptoRank",
+   "published": 1797998028,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798000876,
+   "id": "c415c0bcf98b700e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "359dd80bac587fb9": {
+   "title": "Altus Added to Canton Network’s Official Node-as-a-Service Provider List - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBES29Vc2hIaGxiOUJWQ1N1YWs2QWx5cDM2NXNiRmVkUTE4ZnlhcW5hQnFpdnJFN1lKazJ5VGViY093c0xHVmc5X0l1cUI1bk8zN1JsYg?oc=5",
+   "summary": "Altus Added to Canton Network’s Official Node-as-a-Service Provider List bloomingbit",
+   "published": 1798000419,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798000876,
+   "id": "359dd80bac587fb9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21470f93511cf274": {
+   "title": "Dropee Question of the Day 23 December 2026: Quiz Answer - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWi05OEQwNXJqbHA2R19BZ0VrQXRNcHBGREpobXBTYlluTzZQMzBxdzVTdk5uSVl5cmxvX0lvXzRaV0RmZnRoVk9Ca3JtazcySEUwcHFOcWNzSGxpb0o5NlBEenBQbEdnY3hXWW1pRjIxTjFhVzFINW5QSEF3Z3lsX2hXN2hYTjA?oc=5",
+   "summary": "Dropee Question of the Day 23 December 2026: Quiz Answer CoinGabbar",
+   "published": 1797998543,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798000876,
+   "id": "21470f93511cf274",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
