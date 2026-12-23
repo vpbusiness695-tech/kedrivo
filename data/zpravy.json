@@ -1,27 +1,5 @@
 {
  "articles": {
-  "3628d1d75d3d7529": {
-   "title": "Why Ethereum's latest recovery could turn into another painful sell-off - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG5xRm5OT2dsTHIxX29qczJqNnNQTks5dmhCUnFxLUsxWHM5WmJ4d3h6NVlRcEp3X002WGhvcnVocWdzaUhwMHhXdENLR19fWHBjbzlRY0s0c0NNWUlyM1dBeUFlV0VoSkY2dVdsZEd4WmM4cDlZUHRZRUc0a2wxS3lMSXBpNEp2aDFUcW1xOTJJQlNLVzJ2bk81ZmZVRUN5OEZ3anlpemtjbUFyVGxiT0ZR?oc=5",
-   "summary": "Why Ethereum's latest recovery could turn into another painful sell-off Invezz",
-   "published": 1797837261,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797837668,
-   "id": "3628d1d75d3d7529",
-   "score": -0.482,
-   "words": [
-    "recovery",
-    "sell-off"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5f86110f4c0352ce": {
    "title": "Adam Back Says Satoshi Nakamoto May Eventually Move His $50 Billion Bitcoin Holdings - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRWZaWkp6MHNfQTd4Wm1OaWhYVDRndkhaQWRob05zbEczMzNta2Nmc0lLZFpxRFJrVEQ1aGxkeDBQSjBleTBuSmtjOVRQVGJQVHByZlBkY1RVTmdJclQ2SXQ0cGczRUVaZ0ZWc0FUV2NRQUw1Rm5jRWJuRjBXYkhDUWlWdDBCVXc3TS1QeGt5SlVHUkM3WF9XX3lOUEJxcE1DSTBkX1g3Ti16ZUgwSUE?oc=5",
@@ -61,27 +39,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "8fc46acd09c32555": {
-   "title": "DogeCoin 14 Days price prediction Guide After ETF Freeze & Musk Tweet News - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXJLeHZXNWVRRGNnSm5tNldRQW5yRGJUaDdsLUZoVVZKT1VwS0lyUWFURVhrZlgxWUpXMXRNU0ppMGRwTTA1NG1neFBDVzJjWG5ROWdjeENvRl9MOXQyN2lLV3ZrMHhuMl93RjI0MEVtRGktanoxWXk0cVdYOWVXOWZkS1B2ekFjb1lPTGh2bE1VLW1LcG40bVZSVm5iUQ?oc=5",
-   "summary": "DogeCoin 14 Days price prediction Guide After ETF Freeze & Musk Tweet News openPR.com",
-   "published": 1797837104,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797838281,
-   "id": "8fc46acd09c32555",
-   "score": -0.716,
-   "words": [
-    "freeze"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "2167750835cc30fe": {
@@ -6103,26 +6060,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "7defcfb3775f279a": {
-   "title": "Nvidia Stock Plunges 7% After SEC Filing Delay Exposes Internal Control Failures: What Went Wrong? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbVY2Z2xISGRMMjhzS3VyVjR6bXhLdllYZXNxU3Ntam9fS1ZsMFlXQWhEdUFnbkp0dmU0d2FTVkh0Y3VpNnFGSUdScWNkekNvWTJqdDFGeUhYc0hsOW1DaE5VcE5tdWU4VDJZZXJJQWZ1QXprU3FWd3FKTGtzc2dMMmJlSzN3WV9UVVhKVTRaRnhZM2J3V1ppa0szdHNaWmw1eGhZb0ljSnJZeW9JMkE1Y25lUnEzZnpEVC0zT0tsa1hDS1JscEotaXhlR002eGkxVUY1NXNSNzBuX3FFVDRqYXdNR3pWLUxKUUE?oc=5",
-   "summary": "Nvidia Stock Plunges 7% After SEC Filing Delay Exposes Internal Control Failures: What Went Wrong? TradingView",
-   "published": 1797837316,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797852059,
-   "id": "7defcfb3775f279a",
-   "score": -0.947,
-   "words": [
-    "delay",
-    "plunges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "3b1733b63523b9df": {
@@ -37853,7 +37790,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d7d87542c38857a3": {
    "title": "1 ETH to ARCUS - Ethereum to Arcus Coin Live Exchange Rate - Bleap",
@@ -39606,7 +39543,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b501f750ad6be8ae": {
    "title": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate - Bleap",
@@ -40137,7 +40074,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "decd7dd5ea528795": {
    "title": "BitGo Wins $100 Million Damages Award in Lawsuit Against Galaxy Digital - bloomingbit",
@@ -61626,7 +61563,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "00f69fec5ebed6e5": {
    "title": "FTX moves $14.8m in Solana to Wintermute as December transfers top $30m - Crypto News",
@@ -62228,7 +62165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99fdc766d5ef6794": {
    "title": "A third-party Dogecoin bridge lost nearly $4.9 ... - Pluang",
@@ -62339,6 +62276,125 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f2aa075297da761": {
+   "title": "Ethereum developers pick pq-orbit to headline the Izar upgrade - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjdlZ3lPcUtFQlUwbkxFZzdKN2J4a2daQV82cElTRFhxRUxQN1RsMGpyV29tbmZMZnRGbDFoR0RuUVNJSUwyVEZuSGVHM0pZd0V0LWN5SWdobEJzSV9SYmdVelcwTjI4OEdvdnB3SHhqSTNSdHVxc2JzVTQybnV5eXZVN3RvVFhabnVzOEVqaHRfVGc?oc=5",
+   "summary": "Ethereum developers pick pq-orbit to headline the Izar upgrade PrimeXBT",
+   "published": 1798009348,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798010466,
+   "id": "0f2aa075297da761",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f248a1127ff7e0b4": {
+   "title": "Dogecoin says hacked third-party bridge was not an official link to Ethereum - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVhHejVuY3JJbktrbGx4dHVfTXVNcDlCWnFiNXBTU1J0S201RnRMYU5VcEw4cEU4ZW5Tb2lrdDVPVmNxZzRpcWNsYnVRakdlU09LR2NBeVhVZUtjYUZra3FidjA3enZnaXhxamZlczhRUlJ5c2dwMXY2enRQQ1VyTXJ6UlNhc1F3amRLZU93YUNkZlZmNl94b0tNdkdxZFJQbUpZZk9R?oc=5",
+   "summary": "Dogecoin says hacked third-party bridge was not an official link to Ethereum PrimeXBT",
+   "published": 1798009347,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798010466,
+   "id": "f248a1127ff7e0b4",
+   "score": -0.954,
+   "words": [
+    "hacked"
+   ],
+   "coins": [
+    "ETH",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bdaa7aa9c5193ee4": {
+   "title": "1 SOLLC to CHF - Solana Lean Classic to Swiss Franc Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sem9FVUI5YXA3MURTWHdpaDZIc1kwSVROdi1sd2loY0JpYmFDNDhXSVdCeHJSc3pVTGRsZmI1ZkRFamZIemsydHdubjFhUXhjRmhzVHZzYnVDb3Ixc0JqWk1NYVI4c0U?oc=5",
+   "summary": "1 SOLLC to CHF - Solana Lean Classic to Swiss Franc Live Exchange Rate Bleap",
+   "published": 1798006499,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798010466,
+   "id": "bdaa7aa9c5193ee4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7894c65f94405c96": {
+   "title": "How Much XRP Do You Need to Make $100K Profit? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Vd0pOa3F2MUJORE9yMDYycjVyM0hxUy1BV3JwdFBwS2VCMmc1Q290VmJKS1Y1eUJmSXVLQ0N2OWFVejIwVTlVRGs1ZkVtb2h0Snk5V0FENHNWcjYwWGtIa3lzdFZXU2k0b0NDYjhYY2I1eFdDSW0xSm81cGXSAYIBQVVfeXFMT0RBM1hVNUdOdjM3QXpDSWJwekZCbHkxRVNrbU9TWXNwYlllYWMta2VHRkVWTWs1MTBTX3dmclFmVjVyQW42OFh2TXVROE92ZXpVUmoyVjgwSDNhZEwxUF85YWlZUERoSjFlWU1TVzZueE1qVzNOc3JDN2hQWVhIMlE4Zw?oc=5",
+   "summary": "How Much XRP Do You Need to Make $100K Profit? Coinpedia",
+   "published": 1798009585,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798010466,
+   "id": "7894c65f94405c96",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db249a52ac89651c": {
+   "title": "DOGE Shows Opposite Weekly and Monthly Returns at $0.049 in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMTnlmVW5kU3liQ3FrNUgzLTctU0FQdmd5MTBCQWxkb1Z0RXlObGFFOGFxbkRZcEZGRXg2bTdOMkNGM1VtWTRrOGJGZGdTSFd4VkpLZTdOdS1uU2o5TkpoYmRBWW9CYTlDVXVtV2RZcFM?oc=5",
+   "summary": "DOGE Shows Opposite Weekly and Monthly Returns at $0.049 in CMC Data CoinMarketCap",
+   "published": 1798007580,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798010466,
+   "id": "db249a52ac89651c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0bb87d1960070ac": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance flows improve but leverage is still being unwound - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVlwZ084eng1SEZoZ3phWE4xdmxLLUZOM2tBMERITXJDTmxpbkRldW5vdjVSck9CNDF0MnVETTh0UThpSTh0MEV6dHpVdUQ3OUktU1dVc0V2bHVZUXEzLUlRT2wtRW9XS0V6Y09VLVVYeFA1TmRDWDdXYmZ5cnhiY01xc05RU0tmeXlvbmhNcEdBRVh0NXNSYUN3?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance flows improve but leverage is still being unwound blockchain.news",
+   "published": 1798009800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798010466,
+   "id": "f0bb87d1960070ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
