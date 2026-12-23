@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1549.21,
    "entry_ts": 1798017673,
-   "checked": 1798020111,
+   "checked": 1798020666,
    "reason": "„Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com“; sentiment BNB +0,48 (1 zpráv za 24 h); trend: cena 450,68 $ nad 50h průměrem 448,38 $; RSI 14: 51",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "341",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.45,
-   "last_price": 450.57,
+   "unrealized": 0.15,
+   "last_price": 451.91,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -23002,14 +23002,14 @@
   ],
   [
    1798018874,
-   673.01
+   677.61
   ]
  ],
  "next_id": 330,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798020111,
-  673.01
+  1798020666,
+  677.61
  ]
 }
