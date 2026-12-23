@@ -1,25 +1,5 @@
 {
  "articles": {
-  "1630b0db23db33a3": {
-   "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
-   "link": "https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote",
-   "summary": "Kokusai Electric fell about 6% even as the Nikkei rose. The bill still needs House approval and would push allies to align controls on certain chipmaking tools.",
-   "published": 1797820310,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797820697,
-   "id": "1630b0db23db33a3",
-   "score": -0.05,
-   "words": [
-    "approval",
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "19db55dd3a58d8e2": {
    "title": "Nvidia Revenue Nearly Doubles but Stock Falls 28% — a 27-Year First - NAI500",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemE3ZXRtZXdVbnktdmRDeXNkeENhdnlhUmlKQmVpc0NNX2Iwd3pSVDliOExuM2pLVVF1Q0JwUkhSX2h2cl9QT2oxcmVHeVV5S1VjanJOaXl6cVJfSjhIR3BqblZjQ255U1dQSTdoT3VRY2R1R2hmdHlKTnBrbE1uRTEyZWdwTjktUDVlQ2J3Zk1fZG9jNEVOTFZ6MDVLQQ?oc=5",
@@ -48,23 +28,6 @@
    "kind": "trhy",
    "first_seen": 1797821460,
    "id": "19133be441f9309b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f208f488c9259772": {
-   "title": "US debt ceiling nears limit in February 2027, raising turmoil fears - IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSEhVNzNDWTVUSXM4d0Y0cjhpLVM1RlZkSXBKMzZwQjlPSFRyU1g4UEkxSk42Q01JU0VFQ3lfZi11SzAwQTI5OVJ0cmpXdmI5N3ZuQVFFaW0zLVlHaG1DNllzckNibjFob2c1b0VHMDJOMkZPbGdmbVpTQlJnZGVUZ2VZd0djYVY3T0lJQlpPaDQxOUUtOUFoMWw4bzl1TVRNVWhXMllPQ2V3X0E?oc=5",
-   "summary": "US debt ceiling nears limit in February 2027, raising turmoil fears IDNFinancials",
-   "published": 1797820800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797821460,
-   "id": "f208f488c9259772",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -127,25 +90,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e526e888bace8250": {
-   "title": "1 CALLMAS to ETH - Callmas to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwUWJrN3ZPRXdPWlhJUW9peGZJbEppNXdmWTk1NlFuQWxZU2luM0dtODk3Vm51cUpjMk9YemtZTFNETmxZTGQ5MFZ5VUwtSTBYRS16TnoweGVQMWFEZnA4cmlaMWRRTy1fZHc?oc=5",
-   "summary": "1 CALLMAS to ETH - Callmas to Ethereum Live Exchange Rate Bleap",
-   "published": 1797820565,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797822668,
-   "id": "e526e888bace8250",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
   },
   "24dcda7ffc79bc3f": {
    "title": "XRP price at Dec 20, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -1173,25 +1117,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "245273f3d017f6c3": {
-   "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVzhqOEllV1RpaWJHTE11MjVOMVlldi1WQVhTb3lsQkZ5Rm5SdWMwaklDeDV1Z0tCY0lkUnFEWkNraWhwM1gzWnB3RHc1NG5raC1lYVUzLTZUaVVoVzZobGNYY3g1UVhCYXM4V2NGQVI5U3A1REEzSVhGU2d0WnQ1ajh0MkNGY1VFMTEzUDlKQnZ2ZVc1SERuS0M5SUVtdXNPbWk1MXVRUldkQURnR1ktWVV1ZzluYmV6aVkyM3dYZDB3R3prTWlONEIzQTRRRlV4R3FGQWlzeHN4VUtQbFRKUEZ0Y1pFMlJpMUZjUw?oc=5",
-   "summary": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? The Globe and Mail",
-   "published": 1797820753,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797826869,
-   "id": "245273f3d017f6c3",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "1d3a7a9ccfb5b773": {
    "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - Forex.com",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFNKTjZPdWRTRko5M0Z6b2Z6RVVBaklHbko4UzJ1U3BLWUpqZ2s5NENiQ0NsRU8zd2lmWGZqNG9SUGwzUkRTc2tMZVA0cDl2SHBPQ19mUndWWkVzaXpyMFB3aHB2dllkbHVDbml3THM1R2Z0U2RCeFBWSVVucllNaWNEbWNrNHo0YUVYalpPSmZWTWFFNnlENVJEVjhTdHRBTnQyd2F5RWtuclZfNTFWMmxhc1lCVDNoY0tRaUtNRUlMYnA0QUE5TE9tOGxBRnM?oc=5",
@@ -1329,27 +1254,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "030ee6c4642a2c6c": {
-   "title": "Bitget UEX Daily | Ethereum spot ETF ends 11 consecutive weeks of net outflows, US Senate passes chip export control bi… - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aak9Sb1FFUnktUXNPZjRJTkItNlhFdFNJU3B5bDVDV2JuckRhRWpNSXQ2MVlxRE9jMEl0U3FIVkUwWGJuNmRiMHJFRjZBU2dmZml6eVZTNE1BYnZJakptVDlDanRkcWJRd3V5WVROV0Exc3pEQndvQy1IQWJ3cUE?oc=5",
-   "summary": "Bitget UEX Daily | Ethereum spot ETF ends 11 consecutive weeks of net outflows, US Senate passes chip export control bi… 深潮TechFlow",
-   "published": 1797820508,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797827461,
-   "id": "030ee6c4642a2c6c",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "b48725c6b822088e": {
@@ -2330,25 +2234,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "85c0d52cbb189736": {
-   "title": "Grayscale Ethereum Mini Trust ETF (ETH) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU09MVXpwM3VFd2g0cG1LOXIxQVdVQXBfY2ZUbU9FUnVsSlhEUGRWWktYTUJfUmdoTGJSWXpaLVo0MnFhS1lGWXFsVVlsQUpzTkVsWmpYRzJta0hqb2ppbnI5Wk5OUndodnV5WFNMSktPZ0NBRVdYRXhvVFk0NWRlYjZsbGF1ZDFaZXRXVnZKVFM?oc=5",
-   "summary": "Grayscale Ethereum Mini Trust ETF (ETH) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1797820369,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797831090,
-   "id": "85c0d52cbb189736",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "97fddb6ad6de2f1c": {
    "title": "1 ETH to 61435 - Ethereum to Middle Management Live Exchange Rate - Bleap",
@@ -3409,28 +3294,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c8f7d15eea9d9fa1": {
-   "title": "Crypto Prices on Dec. 21: BTC Drops 1.41%, ONDO Plunges 16.48% - IT타임스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HeGM3Unl1cV91R3V1YVlhcVUyX25waG1oeDhvbHZnMjcwbURuSkprak9obkVjVk1NZEM2THNObnZ2OE0yUjh5WXM3dmt1WHJBcmFVR1ZxZ2V4RV8zeHFXUmNWOXNlejZX?oc=5",
-   "summary": "Crypto Prices on Dec. 21: BTC Drops 1.41%, ONDO Plunges 16.48% IT타임스",
-   "published": 1797820725,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797834686,
-   "id": "c8f7d15eea9d9fa1",
-   "score": -0.96,
-   "words": [
-    "drops",
-    "plunges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "46469ea3dbafd9ce": {
    "title": "Chainlink Price Faces $7.89 Test - The Cryptonomist",
@@ -4932,25 +4795,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "16c42cb889fe3d85": {
-   "title": "Grayscale Ethereum Mini Trust ETF (ETH) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVnVMOHZZQ0lTOTJ5MldyT2I4bU9qbnRKYjhLT3BWVEVBV2FtcFNOcXk1VGNNbmU5ZUxVdTN4MDlRX3M1VzYySjN5SXUtNXBqN3gtLVZYTmwwQjEyQkNjRTdJcmZiM0x6YThROV9lekFEMWVkTW96Xy1rQTQxY0VQamU0cHRNcHVoWHhzd2dlRlg?oc=5",
-   "summary": "Grayscale Ethereum Mini Trust ETF (ETH) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "published": 1797820501,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797839459,
-   "id": "16c42cb889fe3d85",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "26bf7efc0b9ae723": {
    "title": "Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak - FinanceFeeds",
@@ -37914,7 +37758,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0ad93b88bd20757c": {
    "title": "Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu",
@@ -38718,7 +38562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cc1e9e156a163d1d": {
    "title": "Japan's Remixpoint Buys Additional 10.73 Bitcoin for About $495,000 - bloomingbit",
@@ -43708,7 +43552,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -64572,7 +64416,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3bb786c9b5d130ae": {
    "title": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows - Asia News Network",
@@ -64666,6 +64510,155 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "81f165f8b927cf03": {
+   "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+   "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+   "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1797993051,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797993688,
+   "id": "81f165f8b927cf03",
+   "score": 0.462,
+   "words": [
+    "approved",
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a835864284a2fc52": {
+   "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX2NZUk9zLTl3YUxFSGVPdEJYRkVVU1luYXZYZ2xtSkVwcHBFLUY4UGNPR3RYdFJ6WjZySy1HR2lRcnJreHl0cEFjblc0eXNYSkRlazNsQXBsRDFTVGtCRWNOT1ZsWmxwZnVMdU1kVnVwOEpNbDFndmtCa0dJZkdNOENSVmpVRTVYcG5sdC12QmlOck1wOEEtRjBJeGRfSko3dVl4VnF1UnUwSkR3cVRBN2xfVjY3dEo3MFRLOUVyWmpUcXB6TE5xdWdqLUxRaW9YZElYRkVjdzF6TEhXSHhvUk9FUQ?oc=5",
+   "summary": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. The Motley Fool",
+   "published": 1797993000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797993688,
+   "id": "a835864284a2fc52",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c88267a036613f4": {
+   "title": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YYkI5bUkybUFqbk1uR2loMElPTHIyOG1VODFrQzhGSHBOSFNQZzNzQ3puR3d4WThydVpsclNZX2tpQUJXUUoyU0FjT1JHb1VsN3dSMg?oc=5",
+   "summary": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA bloomingbit",
+   "published": 1797992707,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797993688,
+   "id": "9c88267a036613f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "30578899f222472c": {
+   "title": "US Lawmakers Urge Banks to Switch to Quantum-Safe Security Immediately - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3kxQWNBYlNJeDVfWC11N3Y5a05sWjdYZUN0aXN0Y3g4czF0TjdXOER3bjJYendkbDRMRTB6bW1NZkQ5SlprZjhwQTg2ODVlX3l4VFpHUkNnS29yTDBxUjNyRGJEVUpiS09XZlBWUkY0c29UenlsSjVjTk1LdTlySmptZjV6d2F4aS1tek1TNDdXbFRCWm5aWnZ4UkZyMGtNV2hSV2QtYjJPWGd3eDFGMnE4Q0pfMkNw?oc=5",
+   "summary": "US Lawmakers Urge Banks to Switch to Quantum-Safe Security Immediately Bitcoin News",
+   "published": 1797982200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797993688,
+   "id": "30578899f222472c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "761bae9c4ddbc16d": {
+   "title": "3 US AI Infrastructure Stocks Outside Nvidia That Could Gain Attention Now - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTm1xTEg5bmw0LUVjclVzTzFxWHllWnV6SGJNTkNOTzlCcUJOd1RXMklBdEwxdG5XQjlzU1dzUVMwV3J4Um14b3JHWFljd2lnUWdfQ3FCS2pTMGZGXzZUbjhiS3VqYk9LZFFSOGo3U1h2U0ZTc1l6UFdIRV9teGYxSEJPU1ZTY1Y0ZHJ3eFZFdlFxWjFRUjNZYQ?oc=5",
+   "summary": "3 US AI Infrastructure Stocks Outside Nvidia That Could Gain Attention Now Yahoo Finance",
+   "published": 1797988260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797993688,
+   "id": "761bae9c4ddbc16d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c715b1912ebd460c": {
+   "title": "New York Fed president John Williams expects more rate hikes in 2027 as inflation stays high - Bushwick Daily",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFAwekgwTUFrenZkbVRCcGtNYW43TE1MakFfSUtVVmdpNXhGSHlVOGNQTWppVm9uQ3kyRzJiTERaTHM4YzZrOTBFUGV6NDFuZ19OeV9XS2xxdmNSZ2NLY2RFWklZSDMyOU02YnY3SFdfOGF6dHppcnVXaS02U2I2MUh2ZlVEeHJMdHlQVUJHVUpuUVVwbmhUbFlpQWtJUGhOMktEYnRDaVNNQ3QybjhrSGxIZDlkeGNQSU5PNWFKZE1Ydw?oc=5",
+   "summary": "New York Fed president John Williams expects more rate hikes in 2027 as inflation stays high Bushwick Daily",
+   "published": 1797993351,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797993688,
+   "id": "c715b1912ebd460c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f92aeec7a29508e8": {
+   "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns - Investing.com South Africa",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa0twWVhvLWxwX3dRbTdKSmZTcGNfWkxhX3ZNTmcyZHJMQkJ3RmhCZWF4UnM0SVcyOW9zcmIxSHNFeDhCTExvTHFzbVF2bG1PejdPeEF4bnRLT2lZaUR3X2ZDaVZlcDA3TzJkLXpOMlJGVThtQVRZdlVUZXJEY0lDRDhTQjNueDZEcmhxZTNZUlFzcnRjRS10MDJXeUVjYXZiS1lWeW5JejZ4OE4zR2JmU2MzUEVfLVRjUGRzaE9vb1l5anMwTTkzVWcxT0VDNXhM?oc=5",
+   "summary": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns Investing.com South Africa",
+   "published": 1797992775,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797993688,
+   "id": "f92aeec7a29508e8",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "36c725c14fd3090f": {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:10e2aa4dc094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16Q0JtUl9Ydy1XMmdsTnVOQUw3cVdxYXViVGFvbFFtbnA2ZXNJWUJ3MzNiM29jZWR4MkdvbFFVcnFIc253WUF4dll1U1ROWmhIdTZkU1EwSnQ1ZFY3NTFqOV9GY1BJN2s?oc=5",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:10e2aa4dc094b:0 TradingView",
+   "published": 1797991920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797993688,
+   "id": "36c725c14fd3090f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
