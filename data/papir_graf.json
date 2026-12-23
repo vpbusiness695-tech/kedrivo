@@ -16,15 +16,15 @@
    "risk_usd": 40.06,
    "notional": 2225.01,
    "entry_ts": 1798011100,
-   "checked": 1798028471,
+   "checked": 1798029090,
    "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.91,
-   "last_price": 0.1268,
+   "unrealized": 11.95,
+   "last_price": 0.1272,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 19.83,
    "notional": 1433.06,
    "entry_ts": 1798018290,
-   "checked": 1798028471,
+   "checked": 1798029090,
    "reason": "sentiment; sentiment AVAX +0,06 (0 zpráv za 24 h); trend: cena 5,710 $ nad 50h průměrem 5,686 $; RSI 14: 51",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.0,
-   "last_price": 5.71,
+   "unrealized": 1.0,
+   "last_price": 5.718,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -104,6 +104,58 @@
     }
    },
    "base_risk_usd": 19.83
+  },
+  {
+   "id": 97,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.04951371,
+   "sl": 0.04878157132876557,
+   "sl_initial": 0.04878157132876557,
+   "tp1": 0.05061191800685165,
+   "tp2": 0.05097798734246886,
+   "tp": 0.05097798734246886,
+   "qty": 12379.121465826152,
+   "qty_open": 12379.121465826152,
+   "risk_usd": 9.92,
+   "notional": 612.94,
+   "entry_ts": 1798029090,
+   "checked": 1798029090,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment DOGE +0,09 (22 zpráv za 24 h); trend: cena 0,0495 $ nad 50h průměrem 0,0490 $; RSI 14: 51",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.43,
+   "last_price": 0.04951371,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+   "fees": 0.306468,
+   "slippage": 0.122587,
+   "funding": 0.0,
+   "funding_ts": 1798029090,
+   "trailing": false,
+   "atr": 0.0004880924474896202,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.2 ATR"
+    }
+   },
+   "base_risk_usd": 9.92
   }
  ],
  "closed": [
@@ -7579,14 +7631,14 @@
   ],
   [
    1798027309,
-   1986.91
+   1995.52
   ]
  ],
- "next_id": 97,
+ "next_id": 98,
  "streak_reset": 1797906240,
  "pause_until": 1797992640,
  "equity_last": [
-  1798028471,
-  1986.91
+  1798029090,
+  1995.52
  ]
 }
