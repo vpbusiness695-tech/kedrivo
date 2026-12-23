@@ -1,65 +1,5 @@
 {
  "articles": {
-  "f1fb2940a4bf0e7d": {
-   "title": "Shares rise in Asia, inflation and Nvidia remain a risk - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkdWN0NmMDJ2blU3Qy1iTG1nYkJYeV9kWGw3YjBReGZhQzZRaWVSc19VSjF6cktvZEg1ZlRsYk1hVE9Oc1o5eGpZTm8yNGdYb1pwT3BvcHVsNEpjcWVqRG4zX0lNcG1rYUJiYlY2Y1lzSXRNQlBFNXNfckVoN1M2bFM5UDJFaGI5WUJrekF1TVh2Ri0wWnFQamxQcWVUN2h3a21nUHczNHM?oc=5",
-   "summary": "Shares rise in Asia, inflation and Nvidia remain a risk Yahoo Finance",
-   "published": 1797814260,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797814897,
-   "id": "f1fb2940a4bf0e7d",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "1f05689999d84a94": {
-   "title": "Gold rises above $3,650 on softer US Dollar, traders await key US inflation dara - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0hBZW9ELWJPbWw1aUhuQjNhWkY3WmlZVHZBOGtsbmhJdGcyUjFjcGw4WFlkdUNTcndwdl9JaXE5MEdCNG8tdUQ0Rl95bDBnNk40UElURk1XQ1V0dVN0UHV2a2dfNHlIbGYwWGp5WnU4YXFhYWowUjdpbERQZ2x2bTJkaWFUZEYyeng3ZEhjMU9veWZaUTlyZ3FSOWFGek1OMEJrV2VuSzhMWllRUHN0ZWpHVUJSOTdWb2lLbzVR?oc=5",
-   "summary": "Gold rises above $3,650 on softer US Dollar, traders await key US inflation dara FXStreet",
-   "published": 1797814477,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797814897,
-   "id": "1f05689999d84a94",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0dbdabe7b05cbc88": {
-   "title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcW5ST1RjdzVUVEJ2MXR6UnBfclpwS2hsYXZmZmhGazl3UFhBd3JINHpjbEdHWWg3aS1saTVrcUJtNkNUR3NhWWV3Y2ZpN1VEb2lvVTNsbFFWaGdsa2E5R0I5UDJ6NUJSLUc5RUhVUl8yVlBLYVlTdDJ4X2ZralN1UFRPVnVjRnFfN3Jxc1VGY0x0LXdNTDNwTEIyMGNPVTBHWXNQTWNNSVAxSVVTZnl4eUMzUXlsRjdZdC0xS0NGeE5hMVVidUpsdFZDY2NsSE96dUxVWGxuYWFON0pxQnZDbDFvZDY3NW5m?oc=5",
-   "summary": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? The Economic Times",
-   "published": 1797814800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797815475,
-   "id": "0dbdabe7b05cbc88",
-   "score": -0.97,
-   "words": [
-    "crash",
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "4d2a477737ae868b": {
    "title": "XRP price at Dec 20, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01CUGQyMnZLSmJkWjVGaGljSjJNcjU3aHZQZEl5WUxTeGlORFl1WlZoRHRoZmNUNnhhTGJOU013WnZLYTRibGJoRFBPQUxNVTJWaFNrNzV3NVJpYl9QWTJjSXZoN1RiYnN1X2RYMjFjRkh3OEEyREt0Tm5aNHl1bEhQR3FtOWFnX3pJTHN6RmppcHhwVWo4em53TWY4SjlvN0dxZFZuYzRmbC1POEE?oc=5",
@@ -117,82 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6d3ff2fb64db03f4": {
-   "title": "Shares rise in Asia, inflation and Nvidia remain a risk - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-   "summary": "Shares rise in Asia, inflation and Nvidia remain a risk Reuters",
-   "published": 1797814287,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797815475,
-   "id": "6d3ff2fb64db03f4",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "a06daa2f8b057d27": {
-   "title": "Nvidia stock on track for a 2026 loss despite nearly doubling revenue - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWmgxQ2tubTE3NFFDTXNuV0tYVU9xa3RzbWFnYVREOEJwWnRCR2pBcU9UMDJNa2JicDV3LTdJYjBEWXI3OWMwRFduY193S25zWUdaSDhheUpMUGpTd093bUIxZlFKek5GX3BhZHkwc2ZsTEwtaHpvd212amo?oc=5",
-   "summary": "Nvidia stock on track for a 2026 loss despite nearly doubling revenue Crypto Briefing",
-   "published": 1797814522,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797815475,
-   "id": "a06daa2f8b057d27",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1be1878b3ff203bb": {
-   "title": "Shares rise in Asia, inflation and Nvidia remain a risk - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTjZqVjJzMTM0c0k1OEpLV0NVVllkbXFwVlJBWmVFWjhHTHdMbWNSSXN4dEJBX0NhTmVlNldVcEcyaHdxd1J3a3FZV2F3VTFUNlh1R3hENXZMTWFHaUM2NkIwY2lFY1AwdmlrSEFtbDVPSTJ3Mm1rLTVUUm9ENmVXY0ZtM1NXWFd6UGFpUjV6Q21hLU1WUUZ5TVNzQzh0UjB1Vk1RT2lRVlNraU1RcTJ1akhla0ItVFJ0Q0FVRkRJb0JSVUdUTVAxSlA2MTEyTGMwakJBWkdkSlFrSVduTjNTRVFXSnhCdG1rS2c?oc=5",
-   "summary": "Shares rise in Asia, inflation and Nvidia remain a risk The Lufkin Daily News",
-   "published": 1797814267,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797815475,
-   "id": "1be1878b3ff203bb",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "15e860fb05b0679b": {
-   "title": "Shares rise in Asia, inflation and Nvidia remain a risk - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd0Y3aHpUTDZmT0J3bkJ0cFI3T0E5RjlrLUFpamc3TFUzR21DdUFqZy04bk01MU1DajlMSXV2WWpyYXlGOGR1bGtFY1R6N1dqN3BTcUR3X210cU5NSm9tOEtXRFRSZmJhREllempaTzBsQjFRRU5WM0F3VEVSXzh1S3N5M29xNEVMb3AxcW9TUmRTVmQxQWxHai1CdC13MzVuV2x5R0tVcWVRNWdTUU83M1d2TVFtZ0J3V1VXNU15NF_SAcABQVVfeXFMTXdGN2h6VEw2Zk9Cd25CdHBSN09BOUY5ay1BaWpnN0xVM0dtQ3VBamctOG5NNTFNQ2o5TEl1dllqcmF5RjhkdWxrRWNUejdXajdwU3FEd19tdHFOTUpvbThLV0RUUmZiYURJZXpqWk8wbEIxUUVOVjNBd1RFUl84dUtzeTNvcTRFTG9wMXFvU1JkU1ZkMUFsR2otQnQtdzM1bldseUdLVXFlUTVnU1FPNzNXdk1RbWdCd1dVVzVNeTRf?oc=5",
-   "summary": "Shares rise in Asia, inflation and Nvidia remain a risk Moneycontrol.com",
-   "published": 1797814614,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797815475,
-   "id": "15e860fb05b0679b",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "0ce5919e8b2fc309": {
    "title": "$3,650 breached as gold climbs on weaker US Dollar; traders await key US inflation data - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTmVwYVNqU0tmejMzeG1EcEY2NlpBa0JOdVNUNjY3bmdYdHlpNzRsMUx4UlBZOFNKMEpydEF0bHQwbC1UTFc4eVZ4b2Nwa2h0Vm5rQ3lWaExNRjBPOURuWkRiODhQcWlNMVFBSkJNSzVWa3k4Y2d3eXdWSGFIVk9kNmg3cGJOdEZXdWJ0aVhnRnFQaUxwaFdrZFNmd3JncXVmUGxDdS1sOHJMTWhfdVlibmhYQjAyRnlDZ3M1RnQ2TE54WWsxVjNyRmNreUJWWTNXZjBPaVkzSDd1RTMxbkE?oc=5",
@@ -225,25 +89,6 @@
    "words": [
     "surge"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9960b22f53abf04e": {
-   "title": "Is your wallet one of the 35.4% Bitcoin keys exposed to quantum risks? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUpkd0l0WUF6M3FnRXVxZW1Xb3JodG9yYUtIeWNuS0E0em9rekVHeUdlckU5NndTTC1TS0lwZWdnOVFlT2xSakNyMWxMeV9Md0ctZXZTSDZjZEQ4aWlFZUh0eTNTVUF5WGJLWjk3STB4TzM0Y3VEWXhXMFpTYWN0UUdfWkZrWXZKemlKX0xHTnI4ejhPa0E?oc=5",
-   "summary": "Is your wallet one of the 35.4% Bitcoin keys exposed to quantum risks? AMBCrypto",
-   "published": 1797814828,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797816068,
-   "id": "9960b22f53abf04e",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -308,25 +153,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "37788c719a56731a": {
-   "title": "Asian Stocks Rise as Inflation and Nvidia Risks Persist in Focus - Global Banking & Finance Review",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdU91R2Rnck5IRWp3UjdOdDQ3Umk0X05ZZElTblNscHo2SXpCaDZYMkI5WWIxRTZXODJoVzRlelNpR2pMc09Dd1ZQR2VQNjJGSGpWdG53ZTZTNllvM3RSVjR4WWlLcUpKMGRpcmNaWU93aEp2SlFtTzdZUHJhYnVWZGxQQ1hmclpCX1JKc1pfOA?oc=5",
-   "summary": "Asian Stocks Rise as Inflation and Nvidia Risks Persist in Focus Global Banking & Finance Review",
-   "published": 1797814562,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797816068,
-   "id": "37788c719a56731a",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "96d8578609d910b1": {
    "title": "Gold rises as markets await US inflation data for Fed rate clues - NST Online",
@@ -435,28 +261,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "162ceb650a2326b4": {
-   "title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcW5ST1RjdzVUVEJ2MXR6UnBfclpwS2hsYXZmZmhGazl3UFhBd3JINHpjbEdHWWg3aS1saTVrcUJtNkNUR3NhWWV3Y2ZpN1VEb2lvVTNsbFFWaGdsa2E5R0I5UDJ6NUJSLUc5RUhVUl8yVlBLYVlTdDJ4X2ZralN1UFRPVnVjRnFfN3Jxc1VGY0x0LXdNTDNwTEIyMGNPVTBHWXNQTWNNSVAxSVVTZnl4eUMzUXlsRjdZdC0xS0NGeE5hMVVidUpsdFZDY2NsSE96dUxVWGxuYWFON0pxQnZDbDFvZDY3NW5m0gHuAUFVX3lxTFBSYWszUHZmbFNzMUNwdzY3SG9VVVc4WFNqOEMtYTN3RUw2dHp1MG92d25waXlQdFB2OWNpMGNEQmhTaXpPLW1DcXkxMEYwZ2Z0RHd2b3d2enROZmNiVm0wOXNfdE93WG9VUkZkUGRrZWMzWWttU053amlqaGV4VG9oLWVJNG5wQlA2cFNfRTE5dDI5N3hZNzl6OWJnQlpFaF9USjE0emlWU21KUkdNVjREODJyazh2SWJiM0NCdURBanppaDNWQ2hQLVFmVjB4WHNHVHpZLXlYa1lXOTJOdWFsdHp5M29FemF4V09pV2c?oc=5",
-   "summary": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? The Economic Times",
-   "published": 1797814800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797817280,
-   "id": "162ceb650a2326b4",
-   "score": -0.97,
-   "words": [
-    "crash",
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "ec7259f085447cc2": {
    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -871,44 +675,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "318ed29f3a264c4c": {
-   "title": "RBA Interest Rate Forecast: Inflation Could Delay Cuts as Growth Slows - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnIxV3J2VF84TE5HQXN4NTlXS0kwbjlYY3ptTzlta3pyV1haM3FreG1xWVk5MlZrdXAxSVpuQ0hSaEN3X1hvUnZYNUFKc2hLcFg3NFE5eHpoc2pDUlJ1NTVmVWJ5eENNLVpWYktXQnVNZUZkOTBiem91d3c1azFXV3o1VXUxVnZyTFhwRWMwcjhic0JRamxXMDlacHXSAaABQVVfeXFMTVAyVHhYemM3cDducGxwRVRFMThkM2N0ZC03cHI0Y21rZVRfRGhkR1gxMl84M3RKaHJ4R3lpQ3NMalUyVmx1Yjl0cDFRa2tGR3hkdl92TmdVMjdkb3YyZ0MwYVlvZnhEM0prNHltUmRza0pJVmFfaFJKOG1EaDBwMXBQQXdQbUFGVXlfTkhGQThzRV95N0VqOTB5c3JXZEtvQQ?oc=5",
-   "summary": "RBA Interest Rate Forecast: Inflation Could Delay Cuts as Growth Slows Forex Factory",
-   "published": 1797814500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797819071,
-   "id": "318ed29f3a264c4c",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a25b02e751ee526b": {
-   "title": "Shares rise in Asia, inflation and Nvidia remain a risk - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdU9ER05PYjJ3MmtoQXdaYVY3b0ZRZTVUUVVqc2U1ZDJBY09fNzBKRDgzUWN1SVlibWR4bTNCcEtiT1M5ZFpuZ202N1JHVHR5RVQ5MmVXaVhCNXhjLU8wdlJJeHZ6dWU3Uk93QkUzYjNfM0E4b003cE84TWNwVjJFOWVOSEY1U2tSVV9KRjhOdDdMTVJteW9yRncwT2FCUU9ZVGdiXzd4TUxlNjFrci1YZmM5bUx6dVJlNkow0gHAAUFVX3lxTE13RjdoelRMNmZPQnduQnRwUjdPQTlGOWstQWlqZzdMVTNHbUN1QWpnLThuTTUxTUNqOUxJdXZZanJheUY4ZHVsa0VjVHo3V2o3cFNxRHdfbXRxTk1Kb204S1dEVFJmYmFESWV6alpPMGxCMVFFTlYzQXdURVJfOHVLc3kzb3E0RUxvcDFxb1NSZFNWZDFBbEdqLUJ0LXczNW5XbHlHS1VxZVE1Z1NRTzczV3ZNUW1nQndXVVc1TXk0Xw?oc=5",
-   "summary": "Shares rise in Asia, inflation and Nvidia remain a risk Moneycontrol.com",
-   "published": 1797814614,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797819071,
-   "id": "a25b02e751ee526b",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "ad15d0d8c29478f0": {
    "title": "31-year high: BoJ raises rates as Japanese Yen weakens - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMjBqalhFWGlDajJNcHRFSGZqZzhGV3Y5dVZVdVhoOUVXWk9mVVdxT2dFdEUwNFZmeWRHVEYzT3lPbVlfM0pGZFBtUnllMExDZjBTeTlaRDFMV3FXMFd4QXc3ekVLRThaNWU0X3Y1RllGVHNvUEdWZ2lOUXJ2RTdGT0czYXZCU191TjRscHhFM21tVUtRWEJ6RkdqVXhydTVKRUlNNkRZZm5oaEpHbmJFX21hdF85aDFMWEU3Wk1sYw?oc=5",
@@ -977,23 +743,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bddb34c1861a215e": {
-   "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0NzaE9yNUE3WndENkpVTUpkX3lfdnVWSHJVQmZGMWVwOGcxR3JIbHpkSml6MjVvd2ctSDZUcGFmVS1GWXdqSmJ0aFUwaUdFc0w0NGxlV0tRS3BSUzBwUmU1eFBvQ3k2b0ZYM21abHFtNFpQeTJlZXZxem9KUU1TaGk4N2JqQS12TTE4LUJadDVZLTJLQTVxVVJGZU1fa2d6QnFReVRqOXdXcGdHdHpGZzFiOS1rRDNrMkp5Y1A4ckFLOUk?oc=5",
-   "summary": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations WSJ",
-   "published": 1797814920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797819660,
-   "id": "bddb34c1861a215e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -65264,6 +65013,45 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "01164735b5d8337a": {
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+   "published": 1797987318,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1797987727,
+   "id": "01164735b5d8337a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be950c9420ec1c9a": {
+   "title": "Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface",
+   "link": "https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface",
+   "summary": "ZEC climbed from about $590 to $833 on Tuesday before paring its gains. The Claude-credited research explored ways to protect private payments but did not change the network.",
+   "published": 1797987304,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797987727,
+   "id": "be950c9420ec1c9a",
+   "score": 0.604,
+   "words": [
+    "gains",
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
