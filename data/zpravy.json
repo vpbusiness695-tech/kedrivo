@@ -17,63 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "134a166960e6d41d": {
-   "title": "Why Lyn Alden Sees Bitcoin Beating 5% Treasuries - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGFqdHZFa1ZXb3pxLUwyY1NtN0JPeE5MUHFPaHZTdVNwNXJxQWttRVdQOG1IcWF4NENtUHoxdEJETWhFMVZVeDFUMFBBbFdGQmJLaDlvaTdMMXM4YUJiUlVMalVwc0c0R1V0WThFaktQWjJlaVc3WEJ2d2hEa2x4c3NWeFI4cVJoVUc4VVZlWUtmdTdsOG91S0xGYmU0anMtR1VnQVBjckJQeHZlTVE?oc=5",
-   "summary": "Why Lyn Alden Sees Bitcoin Beating 5% Treasuries Benzinga",
-   "published": 1797892209,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797892860,
-   "id": "134a166960e6d41d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a73c3de2fc8e1176": {
-   "title": "Bitcoin options imply the largest seven-day move relative to history, Coinbase Markets says - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kU3RCVDg2WlM0SVo4akc5ODFORDZuemJjVXR0akRINlZnd09DQzI2blVfcktYeGNiM1RpeFAySnNCQmlzdXlyVDRURGF4VWI4RlZsNVpUV0o?oc=5",
-   "summary": "Bitcoin options imply the largest seven-day move relative to history, Coinbase Markets says Cryptonews.net",
-   "published": 1797892027,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797892860,
-   "id": "a73c3de2fc8e1176",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2bd72626784dc04": {
-   "title": "BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZWlSeko1LW5IbzRicUNldDZFeFc4Z1otQmlfWFNwY19Sdkt0YXdOU0tab2RKaGZ6QjAxQ1F5RzVUMUZEV3NVVU5xX3Jna1k1XzNWTFU1MW9iMjFXbVpDNklyaHQ4MDlETkVWd1F3SzV3dndVTm5PcFpsWnZYZ0NjaQ?oc=5",
-   "summary": "BlackRock and VanEck funds secure AAA in Solana risk test Cryptopolitan",
-   "published": 1797891681,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797892860,
-   "id": "e2bd72626784dc04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fe8455f3db1c9f8d": {
    "title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYVEzbTg2TTJhdXZHc1RJTTczS1R6Z0lGZEZYMVZ3c0ZNN1ZEZldrV3BfQndwNnY0WHRMUWdtdXFDbkw0LUxuQ1Z0S3RaMVFwdlJhYWxVXzNmN19RWWlXclM0OGpwLTNqVUNjT04xdF9GeE5xcE82WEZ4S21LaDR3bFZyc1d5V0Nna0FQSzgtZm9NaW01WGVIOXd3TGJtUQ?oc=5",
@@ -171,26 +114,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9f93358b910ec240": {
-   "title": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVW1OR0FybkJFOWFFcmNKdUZvYWh2ZndOVkNoY0xEQjczaENIT29Ga3JwSXUwYldKSEprWEZpajJCOXJpSXBlckdUcThyNUhqTHZmVWV3RURKbkg4WmdOZFRXcHp4RFNxc2dqN2lkSE9GbVUtQ0dlcHowMFRrZ3FRRUZaSm1NM2lBNEdsQmRlUEtjWnN2Y1dQalpqTjR6Z3lxT0F6Q0d2OXc1bGVIWlVuZlRWbFdDRnZMNUlUcUJObVNFYUhoUzNqZ3pSSW5TaThXY3Jv?oc=5",
-   "summary": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high TradingView",
-   "published": 1797892236,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797893467,
-   "id": "9f93358b910ec240",
-   "score": -0.075,
-   "words": [
-    "drops",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "57ee3cf59af8862b": {
    "title": "Morfi announces $2.5M raise backed by Solana Labs as platform goes live - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ia2ZSTmhhaWE2dG9OMVRqSWtkS2NMNDFRc2ozbXVQd3prU0FMSTJ0WW5NNFN3MlBEWHpnUWVLRUROeUxLa1lvWE00SzhKQjQ0N2pxbGtmQWY?oc=5",
@@ -248,23 +171,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6afc87064c3a9861": {
-   "title": "Fed keeps elevated capital surcharge on biggest banks through 2027 - CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNW9Ta3BISElscHRaVlFyNEQ3cjRNcUplU2pjdEZ1bF9YSS1EbXFmdUFieWlzck1RU0R1dDY2VTVDZ1gyelFONXA5Nk9NMy1HdXBNNXB0UWcxTEVPcGp6Nm5hazZYWElDTGpjTjMzYXR4TjhOZnNUSjNETlZmQV9hcUFuXzcxRWhrOVZOSllBMktlNm1RN096UGpGai1ydw?oc=5",
-   "summary": "Fed keeps elevated capital surcharge on biggest banks through 2027 CEO Economy",
-   "published": 1797892142,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797894102,
-   "id": "6afc87064c3a9861",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -420,45 +326,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "28de929c9268847f": {
-   "title": "US Justice Department Shuts Down 48 Websites Tied to Alleged Crypto Ponzi Scheme, Stepping Up International Fraud Crackdown - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtcWw2d3lKY1BydlY4Z2JtSmRtMlhmeTlVSThuR3BRbF9JRmlTTlhkT2xmYmJwN0k5LTVMU2NyYXBxQnNBTTdvaE5ydERXbnlic1BDMg?oc=5",
-   "summary": "US Justice Department Shuts Down 48 Websites Tied to Alleged Crypto Ponzi Scheme, Stepping Up International Fraud Crackdown bloomingbit",
-   "published": 1797891897,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797894688,
-   "id": "28de929c9268847f",
-   "score": -0.993,
-   "words": [
-    "crackdown",
-    "down",
-    "fraud",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a07c1fd668392fbb": {
-   "title": "Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmNNZkdLdXFfUl9KY040Yk5COUxSdXhsLXZhUXk4T1RETVhDbHNDM1FjcDNrdnQ5NUNvRnRlR1dSUklpdXBzaF9Id19SNmFwbmUydWRHWGJqUzZ5VzFDMTJ4R0FWaHRldnBzdFdGRTBwSmpqUWVfWWVUeUlfN1J0eFZFOVpmNmR0aVljZzduenNmN2NQZktqc1FzaFpDQ3FfSlF4YWxNZVNxdnVQa3NjZXMzeXBza3M?oc=5",
-   "summary": "Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says investingLive",
-   "published": 1797891721,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797894688,
-   "id": "a07c1fd668392fbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1905,25 +1772,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "846b4a8b535969ec": {
-   "title": "Kakaopay Taps Coinbase for Won Stablecoin as Korea Races to Set Rules - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXA4MlA5TUdDY0NSSTRwRWRZY1Q4Zzk0NXo5ZzlBbzJsNzh5TmZvdWpQTUFiSTBlQVUzdUF4cUpUQW9BXzk4dWdfMjZyMGstQl9VQUk3OUMtUnBpTG01YTdYUThJdG11bWF0WV9mWVMwTWpDXzREYWJnZ2wwNTVkZ01uWk9Udw?oc=5",
-   "summary": "Kakaopay Taps Coinbase for Won Stablecoin as Korea Races to Set Rules Bitcoin News",
-   "published": 1797892200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797904266,
-   "id": "846b4a8b535969ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -34425,7 +34273,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "61de75f913666981": {
    "title": "1 WIFC to XRP - dogwifhat classic to Ripple Live Exchange Rate - Bleap",
@@ -35816,7 +35664,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "755f9b7021ca0dc8": {
    "title": "Bitcoin Rallied 6.6%, but Short-Term Holders Are Still Below Break-Even - CryptoQuant",
@@ -53953,7 +53801,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "9ae1617be1b7eed1": {
    "title": "Zelenskiy Signs Ukraine Crypto Bill, Exempts Simple Bitcoin Holdings From Tax Reporting - bloomingbit",
@@ -60663,6 +60511,124 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "7b789a600c112ab3": {
+   "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+   "link": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+   "summary": "Fewer commitments outweighed a higher clearing price as data-center demand pushed up PJM’s reliability requirement for 2029–30. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798065003,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798065092,
+   "id": "7b789a600c112ab3",
+   "score": 0.149,
+   "words": [
+    "higher",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a033df478f8e79c2": {
+   "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/sui-group-gets-nasdaq-warning-over-1-minimum-bid",
+   "summary": "The SUI treasury company says its shares remain listed and it has until June 21, 2027, to regain compliance. A separate move to Delaware converted shares one for one.",
+   "published": 1798064941,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798065092,
+   "id": "a033df478f8e79c2",
+   "score": -0.291,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f133bf302d35ff09": {
+   "title": "Ripple's 18-Month CBDC Pilot in Georgia: What the Central Bank Learned - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmJabVRtVHBMTXJSRUgzY2VvVXlhTG1hRjkyRUNqazNMeFJPdlpQRjF5OWIzZFlYenZKRExnX2F5WVBuUXVqNHYyM3ZuaVp0NFpET2ItVVE0YlljN2ZhVFliWmpJcGFJUUl4ZEhzZXZPZzhTYVFjeW8ySWZYNnJkZ0p2WXpWcnFXQUNGd2JQWEhVOGZraC1DVGlNYXE1dw?oc=5",
+   "summary": "Ripple's 18-Month CBDC Pilot in Georgia: What the Central Bank Learned Coinpaper",
+   "published": 1798064571,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798065092,
+   "id": "f133bf302d35ff09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c31eb820eee671b7": {
+   "title": "Chainlink introduced products for institutional... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXEtRUQ0b3RXNHNicEppbS1DT0t2MGlucXhUU2RSMHhrMFRNRnJ5N1VzUnNjNGhDT2tSOXc1QmhmSDlDOTJfTjkyYndpVGZmMXZ3VnRwRjhEUy1XZkdzLWx3a3RreC1OZkt6eDQ4STAzd3dHWHNOdi1RbWxwM0s3eHh4aVJXTWdKSGJjZUxB?oc=5",
+   "summary": "Chainlink introduced products for institutional... Pluang",
+   "published": 1798064813,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798065092,
+   "id": "c31eb820eee671b7",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "177a0fd167f47629": {
+   "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa1luaGM2RXRZaHptS1pPbmluTVlRb2xBd2JRNVBtSElPR3Nia29Jc1JSNEZsQURyN3NKeEdsMXBDWk1uZEs2RDNDTFJHMlVqWWJtQWRnY2lyM0E3OFlhX2hjVWE5djZyUkRWdE1qOUdXdERPejBtb0Nlb0c2Q2t0RHVWNUhZQ0tNd3hzXzcyM3hBUlBrUjhCTVFLM0trLWZIWWprVWV4cXhUTVdpLUMtVGlQVlZrU243b3I1OFB1MGV5b1dxSzJkUGNYTE5JQ2xOcGl5SU9PVzRxLTA1a3JKSFNZVzA0MzlTbTFheDJyVQ?oc=5",
+   "summary": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks The Motley Fool",
+   "published": 1798063740,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798065092,
+   "id": "177a0fd167f47629",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7e785c19c504afc": {
+   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+   "summary": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks Bloomberg.com",
+   "published": 1798060102,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798065092,
+   "id": "f7e785c19c504afc",
+   "score": -0.358,
+   "words": [
+    "drop",
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
