@@ -1,61 +1,5 @@
 {
  "articles": {
-  "1f8668da27af9207": {
-   "title": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEU0bXpLVjBRZXA3bk1wa29NajdvNUp3UUR4TzlSbWh4OFJXUVhyamZRclRkT3RObW5jX3dIV2E2ZHc2bkZiNUdZeWxobjZpbmYyUk11RW44eFlhMk9KSm1oeFVJTjNoZ0FnREJ3eE8xZkFzZ3pWT1B3SzMyaEtrR1piM1E0VHFxV3VnU3N4cDk5WFlxbGI2N19yYmlEa0JLXzIyWFlGZDZzZGh3TXBEbHMtM01WYktza3RYTFo2WHVMMFgxYUpfWFZPdzcwUQ?oc=5",
-   "summary": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security? 24/7 Wall St.",
-   "published": 1797896520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797897062,
-   "id": "1f8668da27af9207",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f2829beaea323a21": {
-   "title": "Michael Burry Switches to Nvidia Calls as NVDA Stock Rebounds Nearly 20% - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3hJZXhaV09TS0QxM2Z2MUN5aGJaOWxYdTI0TWRBd09oUnVPdmVnNkhyYi1QcWdUUXJ0emVjNVMwMUl5VU9SYUc0UEsyMHFDV2NlNkxEYXdfQldNRG5DeGFwYlB2V0xfUFhXNEFOWWZDUWdjVlI4QjlZajZ3NGR1ZFk3cm5SRVVEenVKOFF1M0ZvaVhkeVVXR05kd2V3VlhWbFFzRTZ2MVEyMnRaX3c?oc=5",
-   "summary": "Michael Burry Switches to Nvidia Calls as NVDA Stock Rebounds Nearly 20% CryptoRank",
-   "published": 1797896691,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797897062,
-   "id": "f2829beaea323a21",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "27e97b13d7a80173": {
-   "title": "How $200 million in tokenized subprime auto loans came to back AA-rated bonds",
-   "link": "https://cryptoslate.com/how-200-million-in-tokenized-subprime-auto-loans-came-to-back-aa-rated-bonds/",
-   "summary": "Agora used Figure’s on-chain lending market for short-term funding, while the auto trust issued notes backed by about $200 million of loans. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797897014,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797897708,
-   "id": "27e97b13d7a80173",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "75e5a062b7dd8fff": {
    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
    "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -74,25 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "3e83df3fc9705013": {
-   "title": "Ethereum proposes temporary pause on validator slashing - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2VFdUZtbl9hSE85a2dpOGRhXzMtY3pmOXJtb1dlUUQyb01iNGVyOEJVQThWV083Y3R1SzduZ3JnUFU4YUZZeTg3TlJ5Q05lNmgydGRIOHhvRV96ZG9nUngybFFCSTMxT3pzR3RZemJxQ1Zwa3pEOVNlY3dYMUxsajVkMGZwYW9KdzlJeWhn?oc=5",
-   "summary": "Ethereum proposes temporary pause on validator slashing grafa.com",
-   "published": 1797896904,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797898260,
-   "id": "3e83df3fc9705013",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8675bbbd031dc209": {
    "title": "XRP price at Dec 21, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -150,27 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "d3d13976fe8e6a79": {
-   "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-   "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
-   "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1797896784,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797898870,
-   "id": "d3d13976fe8e6a79",
-   "score": -0.537,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b53f0250c022515d": {
    "title": "Project Harmonia rates 12 Solana tokenised funds - grafa.com",
@@ -247,23 +151,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "579efb91a3832f9c": {
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - News-Herald",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DQnlBOUk4MHgxQUpXVGlWWmNKa1NyQWZPUlNRR2t1VXJmNnlGbU1jdVlZNWdwSWdvalJmTXRXSGFTLUltRDRVNk1qcXdMTGF4MmtadjBVTWtuMWNILTR4MjNUaktWLUxPaWtHcHRmMGc2MEE4UkE?oc=5",
-   "summary": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy News-Herald",
-   "published": 1797896788,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797899485,
-   "id": "579efb91a3832f9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "40805418a925b2f6": {
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -285,27 +172,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "dd0ccfe15cb50d25": {
-   "title": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTltVXBzOXJqQlBDZE05RF9CcXRoUDJLc2Zta196SzZfQ0NsX3B0YmN2RG44ZkhGcU1BdGRNVjA5akdxczdtR0ZTVGZMSnBoMDdRZHBuUlBMMGwya21NTUVMOUN0MGpZOWl0Y2lXa0lGbVJwRDB4WFdmWnVSNGtsTWxrekliTDBqS3Q1XzNNcVMxWEk2a0d0Q1JSMm5Lb2ZDdGZB?oc=5",
-   "summary": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning Bitcoin Magazine",
-   "published": 1797896784,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797900088,
-   "id": "dd0ccfe15cb50d25",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fbea7a9300277fd7": {
    "title": "A +2.85% Weekly Return Contrasts With AVAX's -3.98% Day in CMC Data - CoinMarketCap",
@@ -416,23 +282,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e92c0442b54133c4": {
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - The Mendocino Beacon",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VTDVhb25FWmJUUUEwWnpZYk5ibWJnNFlONGh1amxIMUs0bXZJWGJBQ3Fqcm5WVjBmTXd5Q0UtcDRHSmVOQjFFSWJaZGVwOFlWSHh1bzRGSHV3ZmI5YTRoRjEzNld5dHlpOEtFcUptTk5zQUVJYjRKREhEMA?oc=5",
-   "summary": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy The Mendocino Beacon",
-   "published": 1797896743,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797900666,
-   "id": "e92c0442b54133c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "97b5567ddba79bd9": {
    "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
@@ -678,23 +527,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "81e1b6bf2e602044": {
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - Pottsville Republican Herald",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtelFRUHlxMDNYa09KYlVOTm5wY3haTXktNlVCd2lpbXZBUXlzbjNzTVdOWUhSbmMxRVNNNTA4MEhiV2M4dnFuMFNRb0Q1clJoRlFHZUZERzNLNV9vanpBa3lVSEZ3Z182ZTUtRXZFRFZIS2ZpSlpETVpZOVg?oc=5",
-   "summary": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy Pottsville Republican Herald",
-   "published": 1797896826,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797901870,
-   "id": "81e1b6bf2e602044",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "bc4606f2f978e8a6": {
    "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh - WSJ",
@@ -1074,23 +906,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "806030ac468d9327": {
-   "title": "Louisiana vs Jacksonville St.: 1st Quarter Winner - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TMnZiR2tNODhvdHY5bEJtV0RIR0tLd3pPM19CNm11RlFpRjRqZXltcFRwUUJITXBvOXNBZVlrT05waU40X0ZJTkFMWU96Y1gyZzc2Q3drN09lSW9CWlVBZ1lhbEIzZ0Y2Ukg5U0dEQkhUZFlZZkE?oc=5",
-   "summary": "Louisiana vs Jacksonville St.: 1st Quarter Winner Coinbase",
-   "published": 1797896906,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797904266,
-   "id": "806030ac468d9327",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "79f9298c21b014cd": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Slide Amid 'Extreme Fear' Sentiment, but Top Analyst Believes the 'Worst - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2UtMmFaRGl5M3pXazJOZk1JbzFIR3VUcjVBLU1DdDZqRjF0UkRmNkg4TVp6X1ZGenh2SGc2cXFVUUR1NktJcE1IMWxLMmZPVlItTmVVdDJ3Y0M2bWZLZGRHVVJfbzRKZ0xNYlQ2XzhzY000QWRZaTE0SHZaWmotaktYNUJHaVdRMU93VkpUOWgxZ2lnNXdaUDRmQ2h0M2k2LUxCS0o2a2hiLVhQ?oc=5",
@@ -1317,23 +1132,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3474f5dcd5a2bb47": {
-   "title": "Montreal vs Columbus: 1st Period Spread - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTM1R4aVBON19ZOEFVX2NpeTdJdWpzQzNtR1ZtNW5pcjA0cUhWWHdIVVFETzBaVkFrRW83X3FpSV8wNUpWTWFQRlFlcEluS0tWQ3RLTnI5Tm5WLWdvTURybFVOaWJOUVZGODVKVTlPODlBWC1SQmpjem9R?oc=5",
-   "summary": "Montreal vs Columbus: 1st Period Spread Coinbase",
-   "published": 1797897006,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797905995,
-   "id": "3474f5dcd5a2bb47",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1836,25 +1634,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "fb8c0c0c0e802e40": {
-   "title": "Ethereum proposes temporary pause on validator slashing - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNUlKeGoydGNTVkVheUFaRUEwcEt4N05SMTV5alo2R1Q1VE5fVlNoaUJuWTFZM0Fsc3BOYlNLOGtHODh4cWRvREk4TmlUeU5qWkJoVkd4RlBNWTVFRkZlZl9PcUc3MEZIMDZWa2Q0VktrSXdkM0tkZF84WS1FNFg3M2RPbmYtVk1QeF9RTExqWE5vdw?oc=5",
-   "summary": "Ethereum proposes temporary pause on validator slashing grafa.com",
-   "published": 1797896904,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797910866,
-   "id": "fb8c0c0c0e802e40",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "77b2d511e96fffd3": {
    "title": "Can Ripple, Cardano, and Solana break below their December lows? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTlZSeW83MTZ6NmZ0RC1xdWZOVk1OMDlTSXRnc1JtNHFGUzkyNnJXZ21nNEhHTk4yY0RiX2FOVm4zcUF0RnBkU3JFWkl1UkZFeFhtdFFXWlJmLXhWR3RjcHczMWpMMXFnTlVxcjFwTnF3eVdjRWhwT1dxbjF4Z3R5X3ZlWFlodnZXM1hzcjVxbGdFbGFnMlFkZ1k4dWp3SG12VkdQcU9jcGZuZXpmcnlBRzhycUU1ZXhUVWNxSy0ta0J4M1hYUVhCN3RQNTNENVpRcktpc1VWcUU2dndw?oc=5",
@@ -2225,40 +2004,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "074e127b057b0984": {
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - Orlando Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIWlZyQWJZZU1qT0xyclhKY0NPVHdSWDNvaHlzX0U4LThEVHotVkhzdlhoaXdYajZxRzlDZ2tUUHlJMFlKTlNZeXozanBKOU90OHljbVVOd0NURzJMaTE4cUNNV3VMYmFqb2tlUVJKMHJHLTFfLUg5enpWcw?oc=5",
-   "summary": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy Orlando Sentinel",
-   "published": 1797896783,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797913273,
-   "id": "074e127b057b0984",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "82dbfbb987382ca9": {
-   "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4dHV0NkhkWFh0aVBOQVV2TG5PVjRKVE5PRW9WOTZHR2xXMG5ZcHVWR3pWWnBRSHdxcHh5cVVsdEFmaFpVcUtwYXpKNnhLemlLQTdKbzMyY3RZRHNRUUdxR2E2LWd5alRra29Vc0pXdDNZNzNYQ1dF?oc=5",
-   "summary": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy Boston Herald",
-   "published": 1797896883,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797913273,
-   "id": "82dbfbb987382ca9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "f143a7fdf3e7ba73": {
    "title": "Gold holds near three-week low as traders eye US PCE for Fed rate cues - FXStreet",
@@ -4358,25 +4103,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "32778b8f9e9756a1": {
-   "title": "1 BRIT to BNB - Britcoin to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xYkVRRnEzbDFqa1hnVldtRHFlNElvaWxLcTZmT2ZNc1pFdzlSbktudHRNNWNXTnF1WHlBX0pXRlVJZVMtcl9YRlhNemxnc3Bmc00ya3R4cE92ZVk?oc=5",
-   "summary": "1 BRIT to BNB - Britcoin to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797896846,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797922903,
-   "id": "32778b8f9e9756a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "b9f7f051ca552124": {
    "title": "Crypto ETF News: Bitcoin Funds Shed $216M as Ether ETFs Gain on Dec 21 - CoinGabbar",
@@ -24917,27 +24643,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "04034993e8672f99": {
-   "title": "Solana speeds up quantum-safety timeline to February 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXJBV1ZBN1JRVlZiZkVkMk1MR1hYRlFaSWk4bGIxQXJ0d2hxX2RPZW5tUndoaU5pX29DYk0zMjhTNGxQVEhtb2xucmk0cE8wbWF5U0lDcW8xaU9ESzJONU1uUDZiZXdwcVFSQ291a1FncjFVQnBKUVE0Z2lzUm9jZk9GN2FJSjhPLUhjaUZwMUUxU1Q4dUh3TVNhejdaRkJ0UFBDWA?oc=5",
-   "summary": "Solana speeds up quantum-safety timeline to February 2027 Yahoo Finance",
-   "published": 1797896541,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797972471,
-   "id": "04034993e8672f99",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dee09ff0eed908eb": {
    "title": "1 530A to XRP - hold & retire to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xcERmMlplaWlzX3dGaEREYjM0WjE0Q3BoQTVDMDZZMzZ2NS1OV0w3NUx3dkdkeXl0OW5CdHNFeXIxU05HVUVSbGxTNEtHOWFvc0FWc0FuTENGQWZuQzd1QThsSmtJVlZQV2c?oc=5",
@@ -32397,7 +32102,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "99f684abf116ac7d": {
    "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - CryptoRank",
@@ -32716,7 +32421,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1b4c615f9c69c857": {
    "title": "1 XRP to SOLCASH - Ripple to Solana Cash Live Exchange Rate - Bleap",
@@ -32755,7 +32460,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c048bc99c267e234": {
    "title": "1 BNB to K.D NIKE - Binance Coin to Kevin Durant Nike Split Live Exchange Rate - Bleap",
@@ -33469,7 +33174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1f126f9afc573672": {
    "title": "Zcash Price Prediction: ZEC Jumps 18% as Anthropic Note Sparks Rally - CoinGabbar",
@@ -35273,7 +34978,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b18a8f235b045731": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
@@ -37127,7 +36832,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "01f6e9418d5c4fa0": {
    "title": "1 ETH to XMAS RAVE - Ethereum to Trump's Party Live Exchange Rate - Bleap",
@@ -37146,7 +36851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0af5f2160a77066c": {
    "title": "1 FOOD to ETH - Foodcoin to Ethereum Live Exchange Rate - Bleap",
@@ -39680,7 +39385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "caf51fd063ba8d9d": {
    "title": "1 BNB to TRUMP XMAS - Binance Coin to Trump Xmas Duo Live Exchange Rate - Bleap",
@@ -44512,7 +44217,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "03824ef7d5e9c82a": {
    "title": "1 USFF to SOL - United States Federal Fund to Solana Live Exchange Rate - Bleap",
@@ -44839,7 +44544,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9b98b86a0d2450b6": {
    "title": "Bitrue Research Institute Releases Report Examining XRP's Eight-Year Year-End Losing Streak - TradingView",
@@ -45066,7 +44771,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ab204bacbdd36580": {
    "title": "1 FOOD to ETH - can't afford food to Ethereum Live Exchange Rate - Bleap",
@@ -45181,7 +44886,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "427ad3378c8d7a54": {
    "title": "1 MARIAHCARE to XRP - Mariah & Carey to Ripple Live Exchange Rate - Bleap",
@@ -60035,7 +59740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "43c94b53e99390f2": {
    "title": "1 OIAIAIIAI to XRP - OIAIAIIAI to Ripple Live Exchange Rate - Bleap",
@@ -60765,7 +60470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "78495ad2658315d2": {
    "title": "1 WENX to SOL - Wendy's xStock to Solana Live Exchange Rate - Bleap",
@@ -61058,7 +60763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "75b66019dcd60224": {
    "title": "1 XRP to TRUMP XMAS - Ripple to Trump Xmas Duo Live Exchange Rate - Bleap",
@@ -61169,6 +60874,181 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1018c72ec94d41c9": {
+   "title": "Tesla Delivers Its First Cybercab to a Private Buyer",
+   "link": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
+   "summary": "Tesla says the car drove itself to the Austin buyer. Owners need an active subscription to use it, and federal regulators are still reviewing how Tesla certified the vehicle.",
+   "published": 1798069769,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "1018c72ec94d41c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab83b20881e3868c": {
+   "title": "Prediction: What Would Have to Happen for Ethereum to Reach $10,000? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3hpYlU5SDVORy1rZzJEQ2ZhdUFwOXNVcEtLU1JpZEo5T0VoOHB3azd1NWRkT2VoUEhtVEx3a3UwdjBXY29aSzVuQWx2OFBhS1A0cjlMYnVoLXFsNGFlMDNMQjVMLVZUMDByU2RVZW91MG5RSkFuX2NhcHctRGxtZDV4bzRKd1hCSE1LTktUWW1iUkI0ODRpMkI3UEczc1Jma0FyaGl3cm1XQUI4RjRPZEVUaldLUGtIZEdXZ2o4a18?oc=5",
+   "summary": "Prediction: What Would Have to Happen for Ethereum to Reach $10,000? 24/7 Wall St.",
+   "published": 1798069620,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "ab83b20881e3868c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2936aefac7a9eedb": {
+   "title": "Ethereum Foundation launches AI benchmark for protocol coding - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmV2djZXTWpsS24yRXVVa3pwQlIwT1BhSnJ2cFpiTldGcGt5MzFLOU1XUmVkRlF3dkkwWWtJcDRxQnZESlVQNHVoNGZDa01IZEhkc3MwUldQajlIbUJPRms5dllMRTJaR0VUbGl1S0djdlAzUjJGSXNtY3NDUkl2QlhmXzhuWjhGY214WXRpRW5NbDhLV2c?oc=5",
+   "summary": "Ethereum Foundation launches AI benchmark for protocol coding grafa.com",
+   "published": 1798068929,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "2936aefac7a9eedb",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8b9bf0557dcd500": {
+   "title": "Could XRP Become Quantum-Resistant Before Bitcoin and Ethereum? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWR5Q1h3OWtlTXJkNG1VTTJ3VzBNMHFUZGhsOFBDaXZlMXZHdGFoYkhiUHI3bGdnaU5pdU5sVHpPN3dfaUt1VEViT1BwMXcydk5MNGlzcGhOYk02NzE5akRKUFM0Wks0UGJiNUNzSnZycUo4RlBFWmJCbF95eFF0U3RyUnhmcTQwT2dHb1kwa0hiOGh6?oc=5",
+   "summary": "Could XRP Become Quantum-Resistant Before Bitcoin and Ethereum? Coinpaper",
+   "published": 1798069264,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "b8b9bf0557dcd500",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad197bf0cfae83ef": {
+   "title": "1 P27 to SOL - PROJECT 2027 to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ieHpNX3NZU3RMcHFNOFFXRHpzeWM0LVFxX3hmaXQtdDlDdHJ5ZWZaaDJyN0JVdDRWRGI3WGhCTW81RlFqa0dyZjY5aXlPYnFaQzVJMzNGUzh4RE1hWlRBLVFmSmhsT2FIRV8wSmZKQQ?oc=5",
+   "summary": "1 P27 to SOL - PROJECT 2027 to Solana Live Exchange Rate Bleap",
+   "published": 1798028321,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "ad197bf0cfae83ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "860958249d90bf42": {
+   "title": "Does Donald Trump Actually Support XRP? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGZCNDNVbThFZHA5enZra3pMRWtCVndDNFVjUGE2V3lMZ3N1SjNZUGhtMk1FM1d0eVNrbHZ5Wk9JOHBzYzFFRk94ZXFUQnFNWGQ4TEJpT2k2T0FNbGV1aHZFbC16cFB5S2dEODdSbDdfVU12ZUMwZkwtVTM1MUt0azJVRnpmYzJOZ25xTGVvb0lOUTFWUThGMDZkTDdILUFG?oc=5",
+   "summary": "Does Donald Trump Actually Support XRP? Yahoo Finance",
+   "published": 1798068210,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "860958249d90bf42",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "19a4c43e8c26bb9a": {
+   "title": "1 L2E to XRP - Layer 2 Ethereum to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWEZmSW11QmkzWHl3S0tTLWJIeXlMX0FWMDVzM1NCMFdDVVUzaDdEWlRLMXp1ZnJMeUJ6Z2VYVUFWSjloRXkyb3A5eEhDb19UNHdCYS1VbWVBUQ?oc=5",
+   "summary": "1 L2E to XRP - Layer 2 Ethereum to Ripple Live Exchange Rate Bleap",
+   "published": 1798038410,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "19a4c43e8c26bb9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a6b7fe18daccae13": {
+   "title": "Shiba Inu Rises 1.9% Over 24 Hours as Bitcoin Gains 3.7% - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rR1ZEWG5oWG9TNS16WUxrUkpXbFdSLXhUWnZZWXphdFFWSWVSREQyMGFvMmVKM3FCd1lHa1prX3g1UjFuVGpwSkpKRE5YZDNTYnJXd0l2NE9wZw?oc=5",
+   "summary": "Shiba Inu Rises 1.9% Over 24 Hours as Bitcoin Gains 3.7% TOKENPOST",
+   "published": 1798068000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798069884,
+   "id": "a6b7fe18daccae13",
+   "score": 0.809,
+   "words": [
+    "gains",
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "330b7e6ec5d997c7": {
+   "title": "The Block’s 2026 crypto interviews put regulation and market risk in focus - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDRuV3dCQ28yTHE1V0dkODZ4MUw0Q1A0WlVJSkMwdzE5WGtvekJtY2hOa3Q3cDVsUzhDU3VJM0VUdk1FWmJzcDBRTDBpMFVxc1p4R29OTkxCWHdXLVYzM3NvWUhFMkRNUHRpVzF3TU9nT2JhSkRqRXpsSXlpbWFKTVdJN09lRWtBdFAxV25ZNzFjN21GRGdBNEg4Y3VEMjRaTWV2UmF1YTNMTk5jUHc?oc=5",
+   "summary": "The Block’s 2026 crypto interviews put regulation and market risk in focus Traders Union",
+   "published": 1798069177,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798069884,
+   "id": "330b7e6ec5d997c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
