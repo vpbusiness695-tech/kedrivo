@@ -16,15 +16,15 @@
    "risk_usd": 40.06,
    "notional": 2225.01,
    "entry_ts": 1798011100,
-   "checked": 1798023693,
+   "checked": 1798024273,
    "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.91,
-   "last_price": 0.1268,
+   "unrealized": 8.43,
+   "last_price": 0.127,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 19.83,
    "notional": 1433.06,
    "entry_ts": 1798018290,
-   "checked": 1798023693,
+   "checked": 1798024273,
    "reason": "sentiment; sentiment AVAX +0,06 (0 zpráv za 24 h); trend: cena 5,710 $ nad 50h průměrem 5,686 $; RSI 14: 51",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -10.54,
-   "last_price": 5.672,
+   "unrealized": -8.53,
+   "last_price": 5.68,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7575,14 +7575,14 @@
   ],
   [
    1798023071,
-   1977.37
+   1982.9
   ]
  ],
  "next_id": 97,
  "streak_reset": 1797906240,
  "pause_until": 1797992640,
  "equity_last": [
-  1798023693,
-  1977.37
+  1798024273,
+  1982.9
  ]
 }
