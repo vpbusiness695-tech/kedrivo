@@ -1,24 +1,5 @@
 {
  "articles": {
-  "fa1985b42a8464a2": {
-   "title": "Michael Saylor opposes forced Bitcoin quantum migration, cites Satoshi’s $50 billion holdings - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaThYQ0ZkRFZSSmV2R0FCb1k0MEpRaEJybzM3ODkwN2I2cWRJWW5XcHNwOW56RWtwZjB3NGZXc29obkpFMENITGdyTGlSaXZIYjl4WVBlaWhKVzRXdUVBQmtEM2dUUFE0TUNRd1JWUVd4Zjd4TnpKRkdqZkFjaXZrOQ?oc=5",
-   "summary": "Michael Saylor opposes forced Bitcoin quantum migration, cites Satoshi’s $50 billion holdings Crypto News",
-   "published": 1797842434,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797843069,
-   "id": "fa1985b42a8464a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "027b742ea6f8f484": {
    "title": "Bitcoin Price Dodges Its Worst Weekly Close of 2026 by Just $14 - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTZWSHZkQTFPNlh2aUhxdzVobktvN0pNSHNjbmRmTGg4c2t1VVoyWTNCS05DT0lEYmg5NzZLWmwtQlVPNzlpN3VEWGFPLS1pX25ncHRYNGpoV1d1eEQ4VW94d2tNY01FUjlTUWZNZUFlNDcxd2JIVFdBRGUtQTc5OWp3?oc=5",
@@ -32,44 +13,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "93c874270eb1fef0": {
-   "title": "Remittix Launch: Did the December 20 AMA Confirm an RTX Launch Date? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaHhzTEhwNllyM3NZWG1hUFBkbHc3OHotQTA5LUJpQ0ptaDVqRGtxZF8tUFNEc0lFYXptZjJ0UEp5OW0wWVpNYVhCelk2SUE3T180OFN1dVFGeEM1MF9xRG1mREVKdncxcHRpNEZXRTlncFlobHRmWGFBUXRLQ2JhY1o5bw?oc=5",
-   "summary": "Remittix Launch: Did the December 20 AMA Confirm an RTX Launch Date? CoinGabbar",
-   "published": 1797842400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797843069,
-   "id": "93c874270eb1fef0",
-   "score": 0.635,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a109d2a011222fb": {
-   "title": "Litecoin Trades at $41.91 as Price Sits Below $43.60 Resistance - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05emswREhYYnJIcVV6X1FNbWtMNjVwOXF4R3pIbzQ3VVE2RTNnYm02Q0dzQno4bkRxOWRsWGtQUzVLcHNBcGtORmFMbGZzel9Udm9tQmxyU00xQQ?oc=5",
-   "summary": "Litecoin Trades at $41.91 as Price Sits Below $43.60 Resistance www.tokenpost.com",
-   "published": 1797842158,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797843069,
-   "id": "9a109d2a011222fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -92,44 +35,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "f4309d03aaa05585": {
-   "title": "Shiba Inu (SHIB) Price Prediction: $0.00000320 support, weak momentum and a fresh Shibarium payment catalyst - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZndDN3F0THBoWS1rdm9BQ0loN3lsZkttYW5kajR6a1g5dnIxc1BrWkYwUWNkMklqc0Q2amJwTnZJdkJuZUNiTENWWC1aQ2lOVUtxajZGZlZjMEZHNjhmbFNBQUktNGFBa1RVMHhMSVBRUjV1YW9QZlczSXBBWXZVek83NXhmLVNVNFdtNW5tWnpBT0Z2dWdsdFlRYU5QQQ?oc=5",
-   "summary": "Shiba Inu (SHIB) Price Prediction: $0.00000320 support, weak momentum and a fresh Shibarium payment catalyst Blockchain News",
-   "published": 1797841980,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797843069,
-   "id": "f4309d03aaa05585",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0393d297c894cabd": {
-   "title": "CySEC Raises Broker Fees and Allows Six-Month Delays for Changes - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IYjNmQ1lkRUhaNzcweENpakdib3ZKVHpsMVFSLS0zN2hTaU5KX0dOWk9zVHYwVF9HMjA1X1dYWTNocGdOeEZfNGhYYlFNTWMwSGJMMFVqMmRfUXc?oc=5",
-   "summary": "CySEC Raises Broker Fees and Allows Six-Month Delays for Changes www.tokenpost.com",
-   "published": 1797842280,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797843069,
-   "id": "0393d297c894cabd",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "93f311d2977d4791": {
    "title": "Bitcoin On Track For Worst December Since 2013 – Jay Woods Still Expects Crypto To Rebound In 2027 Despite Regulatory Scrutiny - TradingView",
@@ -168,25 +73,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "41f049692b690e63": {
-   "title": "Gold, silver prices in India open flat as dollar strength limits gains - The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU0oyYi1VelJ5NFlOd3o1NVlRWHNUTERlSUhHZzd4elIwUmdqZnZZTTRkRlJ5bnpPYm1KLTdUWkJobjUyTU94SVRrcnJwcFlGSUdITzFnV0IyNG9rSld5UHYtcXFhQ2VoZHFobEE5a2tEZnlZM25BSGFENTNvWU1IYjJNVGhFT0FvdTA2R0FGLXBtSU8wdUR6eHVwbkVMdWFxLWE5b0V2a1pkOXFlSjdWSVdOS0poTTBBVXNib1RrWnNnakh0SmhZWm9tM2NnZTJZa3prTS1VM1Vub0FidW5LbmZR0gHoAUFVX3lxTE1FMFNMODhxMk1RWFc4UjNmMHBIRUNCaEdHNVpvM3hwOHJwcERWMmJmOERIUlBuaUhRNkM1RFozbk40VFg0eEY4N1dELXdrdVpkZTF3eUlkOHNaSHJiWVYzUjdwWUt4MnFBTTdUVHluRW8wX1VIOENMdUlKU1MtT3hqandrMmJjWEpTOXgyRjFrckFyV0w2clBFT3Rma1hiRFhxMXlfdWhuQzhBVHg0SW8tZ3J1YzZOOU1aNWY0NHU1Ti1XVWdFY3JIeTNPTVEwSzU4cXpwT2tqRDVQYTRQTGlYYXM1clM0aXM?oc=5",
-   "summary": "Gold, silver prices in India open flat as dollar strength limits gains The Financial Express",
-   "published": 1797842209,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797843696,
-   "id": "41f049692b690e63",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d8dacab0e1bba24e": {
    "title": "Bitget secures MiCA license in Austria, eyes European expansion",
@@ -377,40 +263,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "4b32a350e56e1dd7": {
-   "title": "Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
-   "summary": "Bond Traders Look Beyond Holidays And Expect Testing January Bloomberg.com",
-   "published": 1797842383,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797844269,
-   "id": "4b32a350e56e1dd7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "494b77c592c39c08": {
-   "title": "Midnight Innovations: What Crypto Changes Are Coming in January 2027? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZExfejBieEMzXzR2S2QzQXVCRDBFQzN4NW40eWx5NjNteVhMd2xnQkV4MG4xYS1oOUlYcHNiVmRjNUNlU3BCTVdBakNMOW1mcjBRdS03amlMazR5Rk5vN3FrSUJGNmstZTBmSTB4bm1PN0FlYUljUnRRN2E2VVU0S2xUOE0?oc=5",
-   "summary": "Midnight Innovations: What Crypto Changes Are Coming in January 2027? CoinGabbar",
-   "published": 1797842400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797844865,
-   "id": "494b77c592c39c08",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ac98c2a0db7fe131": {
    "title": "Bitget secures MiCA license in Austria, opening path to EU expansion - Crypto Briefing",
@@ -1106,25 +958,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9c0cecfed483b6c3": {
-   "title": "3 US Economic Events That Could Move Bitcoin Before Christmas - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IRGtqRWtfNGhkSl9JN3FlamFidDRLZ1BfSGljbEs3a0lieDZjajU5c2VsYkJJNG9Md2RrenA1Z1ctXy1pdGQtajJLQWN1eF9jUU9peUN3cWF1YkVHVzFNa2poZGFFa2FyQ2lOS0UtTzR4WGM?oc=5",
-   "summary": "3 US Economic Events That Could Move Bitcoin Before Christmas BeInCrypto",
-   "published": 1797841968,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797847862,
-   "id": "9c0cecfed483b6c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "2c508e19de58c222": {
    "title": "Why is Solana struggling to break $60, and could it sink to $50? - Invezz",
@@ -3082,23 +2915,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b7c5a24b918c2f48": {
-   "title": "SEC staff says deposits in some DeFi lending pools are not securities deals - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS2JWbVlrWmFaLVZNQzhrSHMydUJnYXJBbU1aMzRqaXFjMnhBMnRTSklNUXJaUXZRNHRTSHREeDdWTF9NZmV5UWNEaHFqNXF1Q3NMczBEYTdqTXh2VVNxRmkxRFVXSVZMNE5JQVRsVm40cTNuY0NVbUhiTks5UENuaUFjeHdMYWZGMG55LW05cUxDWDgxMkZTS2ZnTFRCSDI4VnNKbVV1V3J3QVUtMUpsVEhrQURmY2d4cUJhcHIwOFBSQ3ktdXZBUDFvcWQ2bnZaUUE?oc=5",
-   "summary": "SEC staff says deposits in some DeFi lending pools are not securities deals TradingView",
-   "published": 1797841930,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797849519,
-   "id": "b7c5a24b918c2f48",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8ac114bd786e4099": {
    "title": "Hong Kong Regulator Issues Circular to Prevent Unauthorized Crypto Withdrawals - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tUnlMaHZvZE9VUDBsNXZheUgydENsaS1qZXROVXRQOVpVYzduaUwxaFc5dzlCTi04TVRfX29XZlBVNWlmQnozdmJ0UlpsMXY4OU5XSnQwdl9ING8?oc=5",
@@ -3793,23 +3609,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "fd424bd747c239ef": {
-   "title": "Dollar Stays Firm on Fed Rate-Hike Prospects -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnaHdKYXVnNGxYdXVXb3V1bW1KTGtxM1ZveXRGbnI3STBIRGFUZDgxQUdiczZ5NE85RnNSSzdrcGhkdVJuYVNaWG5aUmU1UUhGUDE2UjhYdFRENnlFNUswR0I0T3NlSHdFMTRIVXdJZkV6SmZLRUlpS2cydDFYZw?oc=5",
-   "summary": "Dollar Stays Firm on Fed Rate-Hike Prospects -- Market Talk Moomoo",
-   "published": 1797842448,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797850256,
-   "id": "fd424bd747c239ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "cc0f584188473d2f": {
    "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data - Crypto Briefing",
@@ -4509,25 +4308,6 @@
    "score": -0.716,
    "words": [
     "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0932361ea30e713": {
-   "title": "Intesa Sanpaolo, Gros-Pietro: \"Inflation will fall, we expect further interest rate hikes.\" - Agenzia Nova",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOG0yQnBSMmx2X3pQRkVzRTV4LXlOdWFidGN6UE04SHdkX21ISWdhVXZmaU5fUzNYN01QYjFnZHZrNU5rRUhjREcxS3ZZaElZeVpBQ3R2Y2kyR0cyOXh3NWdyUWlSd2UtT2JSa1FKNmQySklnM0FEeE12WGhULUJCNTRKRElsanFzUmg3U19BTE1KaFA2cEx3eVlDYTNTUDNLd3k4R0Z2ZVZkWHh5TEpIdU5HQmhjNFN1WG9wZm1Fbw?oc=5",
-   "summary": "Intesa Sanpaolo, Gros-Pietro: \"Inflation will fall, we expect further interest rate hikes.\" Agenzia Nova",
-   "published": 1797842021,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797851468,
-   "id": "c0932361ea30e713",
-   "score": -0.422,
-   "words": [
-    "fall"
    ],
    "coins": [],
    "macro": true,
@@ -35716,7 +35496,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "580b422f683f94a5": {
    "title": "1 XMASTREE to XRP - Magic Christmas Tree to Ripple Live Exchange Rate - Bleap",
@@ -48273,7 +48053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "490b53b644cc5ce8": {
    "title": "Dow Protocol Volo Sui Vault Settles $2.96M With Zero Defaults - CoinGabbar",
@@ -52101,7 +51881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5afe46cac4fd31b5": {
    "title": "Dogecoin price on Dec 23, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
@@ -53177,7 +52957,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c382729d2a357fb9": {
    "title": "1 C2 to BNB - 赵短鹏 to Binance Coin Live Exchange Rate - Bleap",
@@ -53196,7 +52976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "89d0c47977f9769a": {
    "title": "Convert 100 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -55113,7 +54893,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e93e2a784acf5a2c": {
    "title": "Litecoin price Today at 11:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -61018,7 +60798,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6c575011e6234046": {
    "title": "1 ETH to SOLT - Ethereum to SolTorrent Live Exchange Rate - Bleap",
@@ -62417,6 +62197,64 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "7741d5aed9acf498": {
+   "title": "Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’ - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1Frblh2djhMOTh0ZW9LSG1yMlhVV1VaMHRNYkhQUTNJUUdoNUhmRl9fUE96OTBmRUlnMjRiOFhZQW1wZm1Rbk5VWVFQaHJJRXpKZWd2eVZKTWNHZ1NraFRORU9xNTZCOFpyNldLZHBPQjQ2REVuSS1ueFlCM1dwUFBOXzRCU2c1cWc0S0RsdTBaNkdBZnkzZzl4RWpNcnRKRk4ySWlvaG1LQjZ6ZkxLNzRUdjI5SFozSS14Q1YwNUlUQ1RHZ1h1OUxFRG9fTVhoSWtzaDdiX1pPT3RQdGdEcVhZR1dYV0xtTEhXMGJEMV9pRVRrT3ZKQXN3?oc=5",
+   "summary": "Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’ TradingView",
+   "published": 1798010400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798015271,
+   "id": "7741d5aed9acf498",
+   "score": -0.588,
+   "words": [
+    "bearish",
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b6177fcc539ddad4": {
+   "title": "1 PEPEMAS to BNB - Pepe's Christmas to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhTVUtNWdXZllfM04zdmFqZjdibGl6cUJQY0NWbVl5VEtoSUtsMDFzbGNBeFpLcXZRc3RlbG1uQ2gxN3BOTHFIeDBhM1YzdmZoQzFmelJXWmFRX1RFaWtVNmR3bG9aeUlKYU5Mblh4MTVjak9o?oc=5",
+   "summary": "1 PEPEMAS to BNB - Pepe's Christmas to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798012656,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798015271,
+   "id": "b6177fcc539ddad4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4665dc13617438b0": {
+   "title": "Bendhia vs Biolay | Prediction Markets - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWVQSFVveUpHX1hIUXBVWmZjTGZ2b1cwTG1JNXlRWGpUTWZ3Q1UtVlRkUWRPdWFKeko4LUNZMDJYdnlrY1J2eDFpN0RuMGZabF9DUUw4TzlfRUw5d3Y0eFV5ajZfeEtyMTRzbUNEVXNjdk5xakxBUlM3T3lEYnhkSmdsbVppYXU3ci1UMW9lci1SQkRlVzZxd1N6YUFRelhEOVJWWW9ZSUprZlBOMElaWDRmTWNMZWltZ0E?oc=5",
+   "summary": "Bendhia vs Biolay | Prediction Markets Coinbase",
+   "published": 1797963060,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798015271,
+   "id": "4665dc13617438b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
