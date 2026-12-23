@@ -1,83 +1,5 @@
 {
  "articles": {
-  "d406b5e32212d040": {
-   "title": "Bitcoin Could Surge to $200,000 by 2027: Financial System Faces Shock - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0JaSnNTSVJmU2IzRU5CUUtHaFBoNG5SOTBfVFFpc2JJWFBEM0k1Skt5TlF3bURRangtVV9XV0FYRnFHcFRUc1hidXlSU0JseU5nSWFzRXAtdEhSbGlQcnFIaEloZG1lS056Y0JhM0RiNVZNUUZwZ01RU2J0VUlNVXVSLVBXOUNydnIzb05ENzNPdGd4eFNEV2czZG9YaWFIUENUVkZQUQ?oc=5",
-   "summary": "Bitcoin Could Surge to $200,000 by 2027: Financial System Faces Shock Moomoo",
-   "published": 1797815823,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797816068,
-   "id": "d406b5e32212d040",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f065279b10d079fe": {
-   "title": "Adam Back Says Satoshi Nakamoto Is Likely Alive, May Move Bitcoin - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBySTZTbUlXUFZjU1FyUXpocXNOMHktQkRvby1FNDFBWlJKWUZwVTV5WlVKbEwyM1NQMmt6b2ljUVBUemVLQzRnc253a3F0VTBFZ3ZEUQ?oc=5",
-   "summary": "Adam Back Says Satoshi Nakamoto Is Likely Alive, May Move Bitcoin bloomingbit",
-   "published": 1797815591,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797816068,
-   "id": "f065279b10d079fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "77a21b05d27b19f7": {
-   "title": "Cardano price Today at 9:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OYldyX3NKdU9hNXlLVUgwSVhUbUxsQmR0NkdHYzZid1lOMERQU0szaXo0ZTV0STV1YUlPRzFLT2FKMHpGVjNQZ1Myd29UajdZMF9ZTy12WjdMY25la3VtTzE1QWJFakVlekE3cEZUTllBYklu?oc=5",
-   "summary": "Cardano price Today at 9:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1797815520,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797816068,
-   "id": "77a21b05d27b19f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "d1626af5c5f2c5ea": {
-   "title": "Litecoin price on 21 Dec at 12:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95Nm04dEthdy1pblZCbktneTdYMHQ0ZkRkbUg3Ymo2MmsyY3RkOGI2Nnh6MkRLV0ZmbFhYOHR1MVR0VnZOU093TTV5YlNMUnN2cnNMbm45bGNFR0lJUmZoX0FrSVVsWnktNXhiTXpUMzdIQWNIeVlF?oc=5",
-   "summary": "Litecoin price on 21 Dec at 12:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1797815520,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797816068,
-   "id": "d1626af5c5f2c5ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "f58d823ec26110a8": {
    "title": "Inflation cools, but Fed’s rate hikes on track - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWHN4ZFVmQl9Jamw5bVlVYm02M3czemxheVBESnRLcHNwTTE2NlhhZTJSR1pTb3Q4V3YxMWVOcnRQWjRQaHFOMFdsZUE5NmN3TzlZQmtSSEszcWJaVzJBQUd6TDZVZkJ2bnFLMHptbkFqenYzRnFyRUFuT2hvaVVUN1pYcTNDejlPemFTUkNwcG13WGc5SE44ZkVCcHJtSUNnR2JqcjBFaGRYSzlwNFBZSkUwOWhvaTdick92dVln0gHDAUFVX3lxTE5QbzNMSzAybmdiOTdsY3lzejM0LTJKSVlJaExzaEpOM3J2VFZXUTUtQUFrM0lWOVBPNGNWWVlSTDk4TXYxZDhaa1FSazdXT3ZPZFpCZVVNQVowRmhzNWpOdmQ4SU1nR0E4U1VYYkxhanNyeUVjSmU1N2k1X0lMVktGb0pxU2RHTFlQWXF1emRsUngyTnpNMW9VZlFCaTdIRHlVRmtUcm14RmRMOVJPWVd0TUR1TW45ZXdnckwwRkhqYmNPRQ?oc=5",
@@ -347,25 +269,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "04173f63bc290815": {
-   "title": "1 ETH to PNUT - Ethereum to PNUT Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YTHVvN0Y1c1JudXdrZTNpMWxma0R6eERlSlVtM0UzRDZhYVZPd3ZwS0lYSmdzTks1LThXT3kyNUJRcGZWRVAyaE12VmtmLXpma096d0R2OU4wcUppb0ZXaEdwYVNhbHNsdXB5Yk9iVzc?oc=5",
-   "summary": "1 ETH to PNUT - Ethereum to PNUT Live Exchange Rate Bleap",
-   "published": 1797815700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797819071,
-   "id": "04173f63bc290815",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "b0c1c25333d58641": {
    "title": "XRP price at Dec 20, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGVGWHA0RVpUZXUwb3VHNjMwakRFaktLWGk1YmxjQU5TVElMdFFTdWtwYmd4ODBkakhfN2RKMDhMd0gwZmNrWkI3VEN4N2tKUXVWN3FkTTc0eTBGT2ExQnN2M08yRzdNVlpTWjFxZjNfandGSDBRc3Nfa28xcWMtbDFsVjZuY19KUnlvMU9NYi1zVjdTUjBrbnc5cS1mMnE2ejgtOHg0RURyTjBxdGRB?oc=5",
@@ -619,25 +522,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6c8a710dde5176bc": {
-   "title": "1 BOB to XRP - fat belly bob to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VWlN6WUEtdHhCUVdBQXpmZzRLNVlPQV9ta21RRE1MSW9fLTJEZTJqQngySmRJa0lGLVdCanpwSnFrV2o1OVdjNnVGMERIdlFidFg3dzEweG45N3FDenYwbGEyZGdUY3c?oc=5",
-   "summary": "1 BOB to XRP - fat belly bob to Ripple Live Exchange Rate Bleap",
-   "published": 1797815538,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797820275,
-   "id": "6c8a710dde5176bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "1630b0db23db33a3": {
    "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
@@ -1053,23 +937,6 @@
    "kind": "regulace",
    "first_seen": 1797823263,
    "id": "d06a4ef5b3d0bc36",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a9f1e38107e7731c": {
-   "title": "Curaçao crypto casinos face December compliance deadline - insidebitcoins.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQazhvTWdjTXFRQi1wSnVoUk5qYXVmUTFobFdHRHptdElXd0tzNS0tUkluOThOY1EyQUVlbm50aG4yYVU0OE9jNU1UOFdIeU5oVkExcWNXNkZIUEhOdlJnaDQ1cUZZVVJmdGprc0lBNFNNQmVfeDhrR0hFT3BfTEd5bWN4R2xhUkZlX0w3bDlEeENsM1JSMkE3NncteEpDdXlDbWs0cnlwODZ1dnJWYnlZckJ1RQ?oc=5",
-   "summary": "Curaçao crypto casinos face December compliance deadline insidebitcoins.com",
-   "published": 1797815760,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797823263,
-   "id": "a9f1e38107e7731c",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -6009,25 +5876,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "e21e37a8f49cbd6d": {
-   "title": "1 PORTAL to XRP - Portal to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92dmhBNm5oVHluVFBXVDg4LWlCallFVl9FdU1rVEE1cFA0MWFsU1d1TFNOb21nb0JXMU1ZdEg4bDNPVmdkNFRwdk1mdEhwWEd6TFlCQmpvR1A4cGVPekE?oc=5",
-   "summary": "1 PORTAL to XRP - Portal to Ripple Live Exchange Rate Bleap",
-   "published": 1797816058,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797838866,
-   "id": "e21e37a8f49cbd6d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "1cf350ac8853e532": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as weak momentum and fading liquidity keep pressure on Dogecoin - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzNnV2pfcExRb0lFY0FKeXJkSDNJUDgwWE9KdEJwLXM1WmE3ZDBnYzQ3NUhYVnJ5MUpaY2tlNlF4andxYXBaY21lbUcySzl4cWxaWU5ueGdKUmJfWF85MVV6a3l2cDg2b1hEelBscFg1dl9fcWVnMGxjUXJQVlpNQ2xTcWZ3ZzEwZXVFZmczbkxSSklz?oc=5",
@@ -8162,25 +8010,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "6773415bb8b5ce8d": {
-   "title": "Vender Polygon (POL, antes MATIC) a cambio de dinero en efectivo - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PemcxTTlVUXBYbGVVRHFDMmxmdGVTY1BkZGZHM2F2c1JnZzFudmZiOWdMYnFOQ25GX2pueW1FRC13c2phT01mWkhmWlE?oc=5",
-   "summary": "Vender Polygon (POL, antes MATIC) a cambio de dinero en efectivo Bitcoin.com",
-   "published": 1797815756,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797844865,
-   "id": "6773415bb8b5ce8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "494b77c592c39c08": {
    "title": "Midnight Innovations: What Crypto Changes Are Coming in January 2027? - CoinGabbar",
@@ -29363,25 +29192,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 9
-  },
-  "d1ada65340225905": {
-   "title": "Cardano price Today at 8:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlSng3QXVSUVozTmhNT0c1alRQbDVlWER6cTYtUjRoUk4wZTBUM1QzSGFLTE5vZDZYLVc3VDJYb3VvdndkLUlYQWRMUjczaHRuRXFoRFNXNVNENHEyd3BOUjBCSHBjNTYtM3A4dVdrR29xR1lU?oc=5",
-   "summary": "Cardano price Today at 8:15 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1797815519,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797888070,
-   "id": "d1ada65340225905",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "8f0dd857ef9c0bab": {
    "title": "LINK Moves -4.30% Against Its Weekly Direction in the Latest Snapshot - CoinMarketCap",
@@ -64866,6 +64676,106 @@
    "kind": "makro",
    "first_seen": 1797988272,
    "id": "c689120a99a0b00b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa97a1c9dc8b881e": {
+   "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+   "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+   "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farside Investors, Ethereum ETFs attracted $26.6 million on Dec. 21, marking a third consecutive session of net inflows and bringing total subscriptions over the period to approximately $119 million. In contrast, Bitcoin… Read ",
+   "published": 1797988205,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1797988878,
+   "id": "aa97a1c9dc8b881e",
+   "score": 0.149,
+   "words": [
+    "inflow",
+    "inflows",
+    "loses"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7cc2f4a176740061": {
+   "title": "Shorts Were Squeezed in Both Bitcoin and Ethereum. On Binance, Only Bitcoin Added Exposure. - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLS1TTHR0ZzNuM2liT1dFeWYyTU94N1c3SjNnMGtuY09BWHozVlI0czQtaU5IVGZrLVRWVE1DZ1dWOUF4NmJNWnZwZnYzX091aWE4SWx4UlNBUGY2MHJNelZUVG9iRjJyU2taaWlQdmZNRU5SSDE4QTY4NVZ3MEpobmMzNFFjV0JudHFlYS11eVh5QmtmdW9MdUhwTE03NDRteVFQNC1fd0hwVmZSSTZpczZLNTlMaTBDci1tM0NER3NKNEExQnJyLU80eTJFVmZFOVBWbVp3MTFCUTltaHFYS0tR?oc=5",
+   "summary": "Shorts Were Squeezed in Both Bitcoin and Ethereum. On Binance, Only Bitcoin Added Exposure. CryptoQuant",
+   "published": 1797983970,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797988878,
+   "id": "7cc2f4a176740061",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7e9661f1eebd5fee": {
+   "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0ppbXhNRl9vbGtkbTE2b1ByVmExNUpIQlhfMHRPSlVqaFNZNXhvNnRkbGlmSDVyNTdOaXVSdzFkNkc2NFJOYzJLUmNPczNUaVdMMjE5RkplR2REUHpMRWtRMUo2MFU0VVFtSndVYjY5Z0FSVHo2QjFvSURja25Na3RpMVFzVXEtX3R0dUZDRVVWOGFuSnZiaC13UFFTZHlfc3VKVW85TjdpVkdXaEZLUjdn?oc=5",
+   "summary": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million CryptoSlate",
+   "published": 1797988200,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797988878,
+   "id": "7e9661f1eebd5fee",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "ff125ce748f5c354": {
+   "title": "Intersect used two program budgets to cover Car... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGh2WThaV2p3LV9IeE00c2JRd2xtR25vR3daQktwaW5odGNFTkhjSVN0dVlLMFJXVm9fZGtPTnNtREI1Y2E5QjdFQzFvdnp5NUFCX2xBZ0dGYkE3NF9OZ2lyLUNOVmNHekRxTTZScnd3bFdKdmktLVVMUUhVelRZcDZ2a3BRMWd5UFNhUA?oc=5",
+   "summary": "Intersect used two program budgets to cover Car... Pluang",
+   "published": 1797982832,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1797988878,
+   "id": "ff125ce748f5c354",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35a75c0088c76afa": {
+   "title": "Euro struggles amid energy shock, diverging Fed-ECB rate expectations - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZVbkN5RURLWFpuVE95WE1LajMxMmpqUzgwZ1RwZ1RfMV95aDlKR2ZETkhIcTlIWjlUYmZfWjJidmZPbFM1dXFNSUpyZG9ZSkFZMDRHOHVEdTRTSFFGZXhYVkFkajRtMnVyNDM2QXkza3pOakEweTBYeV9WNlgxaWxHb054eDdaUlhpSUx2RUJEODVDMmZLV1ZBMHBYV05GM1d4NlhHZkRUalB0UFlkYw?oc=5",
+   "summary": "Euro struggles amid energy shock, diverging Fed-ECB rate expectations FXStreet",
+   "published": 1797988109,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797988878,
+   "id": "35a75c0088c76afa",
    "score": 0.0,
    "words": [],
    "coins": [],
