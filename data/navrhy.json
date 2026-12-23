@@ -1,5 +1,5 @@
 {
- "next_id": 348,
+ "next_id": 349,
  "items": {
   "150": {
    "coin": "AVAX",
@@ -22424,16 +22424,16 @@
   "346": {
    "coin": "LINK",
    "direction": "short",
-   "quality": 95,
+   "quality": 89,
    "components": {
-    "shoda zpráv a trendu": 25.5,
+    "shoda zpráv a trendu": 19.1,
     "síla sentimentu": 35.0,
-    "RSI": 9.8,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 35, shoda zpráv a trendu 26",
+   "why": "síla sentimentu 35, shoda zpráv a trendu 19",
    "entry": 7.6,
    "sl": 7.702127012826234,
    "tp1": 7.446809480760647,
@@ -22449,12 +22449,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LINK −0,53 (6 zpráv za 24 h)",
-    "trend: cena 7,600 $ pod 50h průměrem 7,679 $ (−1,03 %)",
-    "RSI 14: 38",
-    "ATR 14 h: 0,0681 $ (0,90 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
+    "trend: cena 7,630 $ pod 50h průměrem 7,680 $ (−0,65 %)",
+    "RSI 14: 41",
+    "ATR 14 h: 0,0728 $ (0,95 %)",
+    "riziko trhu: 🟢 Nízké (28/100)"
    ],
-   "reason_short": "„Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -“; sentiment LINK −0,53 (6 zpráv za 24 h); trend: cena 7,600 $ pod 50h průměrem 7,679 $; RSI 14: 38",
+   "reason_short": "„Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -“; sentiment LINK −0,53 (6 zpráv za 24 h); trend: cena 7,630 $ pod 50h průměrem 7,680 $; RSI 14: 41",
    "news": [
     {
      "title": "Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - Coinpedia",
@@ -22473,7 +22473,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 7,702 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,679 $.",
    "ts": 1798034491,
-   "valid_until": 1798041691,
+   "valid_until": 1798042276,
    "paper": true,
    "trend_ok": true,
    "sma50": 7.6791918,
@@ -22521,7 +22521,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2600.02
+    "notional_after": 2455.18
    },
    "id": "346",
    "status": "novy",
@@ -22529,7 +22529,7 @@
    "messages": [
     5909
    ],
-   "checked_ts": 1798034491,
+   "checked_ts": 1798035076,
    "text": "🎯 <b>Nový návrh: LINK SHORT 📉</b> · skóre <b>95</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 26\n\nVstup: <b>7,600 $</b>\nStop-loss: <b>7,702 $</b> (1,5 × ATR)\nCíl 1: <b>7,447 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,396 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 40/50 obchodů)</b>\nPozice: 342,10841 LINK ≈ 2 600,02 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3VORXZwUHdRV1FZQjVfODlLOUlDbkxfaGhVUThscXBMaE14MVRFWWIxMTB5ZFJGYjFZN0lOTTZHOFV0Ni1mU01iYmNrNm9aeGVKaktfOEJqMTlqcG1zbzY0UkdLM1RhdWg5ZDVta3ZMSU5xa3RDNTRhZE9RYlBLZi1Sd2VhNmdjdFp2aFZpbjFGLUs0bGNESTM5OVJZemlPWklXbnVFbzAxX1gxWFJhS3VTbklxQVp1Z1BIS9IBwgFBVV95cUxOYTlLb0gtN1dUUHVjRnN3UW41QjRYZWxRQ1NsRU1xcnk2d1ZfWk1lRUE5ZGwwRXFmSWxrUjRUaE9QQW5FMGZuOE9CWEtFMkJGQkxTTmxzR2R4UmV3TzVLVEZfZ0szTGx0elVPS0hia29PdXhaVlI2UHlVRC1RbHc5MjJJbTNCWVg5LXlfREl4UHlib003Z0FiMUJ4MDNnY2NWS3FMVXdFTjYzdHV1MFlmWkxaY0V2X1JLWnpEUTBiUFhIUQ?oc=5\">Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - Coinpedia</a> (Google News: chainlink, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNZklvSUpvY0ptQTZ1WG8zdklrek1qVkhtbU5NV1pRYmNrRWdLNDdXRGpVdFZiRVlUaVhKcmJQLXlFcVNsWkpIazJSSjlqdXNzUlByR2NvNTBxNlZ6SU16bG0wUmpIV1N5bWZBYVZkeWVTREFwYXRkM3JuNExzNjBuWXNSVVd6VWwzeTRNckgtOEt0YVVYME5yTHp3bWRPbWhFTTVzcHFB?oc=5\">Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist</a> (Google News: chainlink, −0,72)\n• sentiment LINK −0,53 (6 zpráv za 24 h)\n• trend: cena 7,600 $ pod 50h průměrem 7,679 $ (−1,03 %)\n• RSI 14: 38\n• ATR 14 h: 0,0681 $ (0,90 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 7,702 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,679 $.\n⏳ Platí do 17:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 71×, úspěšnost 41 %, průměr −0,03R\n🥈 Druhý nejlepší: LTC short se skóre 84\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "347": {
@@ -22537,14 +22537,14 @@
    "direction": "long",
    "quality": 77,
    "components": {
-    "shoda zpráv a trendu": 15.9,
-    "síla sentimentu": 30.1,
+    "shoda zpráv a trendu": 17.3,
+    "síla sentimentu": 28.6,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 30, shoda zpráv a trendu 16",
+   "why": "síla sentimentu 29, shoda zpráv a trendu 17",
    "entry": 46873,
    "sl": 46296.51371948579,
    "tp1": 47737.72942077131,
@@ -22559,13 +22559,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC +0,34 (118 zpráv za 24 h)",
-    "trend: cena 46 873 $ nad 50h průměrem 46 704 $ (+0,36 %)",
-    "RSI 14: 45",
-    "ATR 14 h: 384,32 $ (0,82 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
+    "sentiment BTC +0,32 (116 zpráv za 24 h)",
+    "trend: cena 46 953 $ nad 50h průměrem 46 740 $ (+0,45 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 390,04 $ (0,83 %)",
+    "riziko trhu: 🟢 Nízké (28/100)"
    ],
-   "reason_short": "„Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts - Decrypt“; sentiment BTC +0,34 (118 zpráv za 24 h); trend: cena 46 873 $ nad 50h průměrem 46 704 $; RSI 14: 45",
+   "reason_short": "„Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts - Decrypt“; sentiment BTC +0,32 (116 zpráv za 24 h); trend: cena 46 953 $ nad 50h průměrem 46 740 $; RSI 14: 47",
    "news": [
     {
      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts - Decrypt",
@@ -22584,7 +22584,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 46 297 $ nebo se hodinová svíčka uzavře pod 50h průměrem 46 704 $.",
    "ts": 1798034491,
-   "valid_until": 1798041691,
+   "valid_until": 1798042276,
    "paper": true,
    "trend_ok": true,
    "sma50": 46703.612,
@@ -22603,7 +22603,7 @@
     "winrate": 40.0,
     "winrate_low": 29.4,
     "kelly": -0.2944,
-    "why": "pásmo vráceno do fáze A (ztrátové 178× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 179× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -22632,13 +22632,124 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2819.74
+    "notional_after": 2786.86
    },
    "id": "347",
    "status": "novy",
    "auto": false,
+   "messages": [
+    5913
+   ],
+   "checked_ts": 1798035076,
+   "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>77</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 29, shoda zpráv a trendu 17\n\nVstup: <b>46 953 $</b>\nStop-loss: <b>46 368 $</b> (1,5 × ATR)\nCíl 1: <b>47 831 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 123 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 50/50 obchodů)</b>\nPozice: 0,05935 BTC ≈ 2 786,86 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOMlQyOXpLMDNRWHZQODNoWnV5R0thcmtfUUpKWm5MWnVSSTVUMm40OFdDYjg3ZEN5YmNNZzctRzFTUE1UdU85SWJhVU05LTVKMkE0VlVuN1ROSWJWbHhEWGh2R1EtZFVpYUU1anZ5TUw4OWdkc1VQMUVubzlwRTk3S2YtQU05X0pfX3FrMTktTW1QaER3WEVQVXoxNjB6dFJwaENUbFdB?oc=5\">Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts - Decrypt</a> (Google News: bitcoin, +0,75, 2× zdroje)\n📰 <a href=\"https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon\">Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon</a> (Bitcoin Magazine, +0,95, 2× zdroje)\n• sentiment BTC +0,32 (116 zpráv za 24 h)\n• trend: cena 46 953 $ nad 50h průměrem 46 740 $ (+0,45 %)\n• RSI 14: 47\n• ATR 14 h: 390,04 $ (0,83 %)\n• riziko trhu: 🟢 Nízké (28/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 46 368 $ nebo se hodinová svíčka uzavře pod 50h průměrem 46 740 $.\n⏳ Platí do 17:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 37×, úspěšnost 43 %, průměr −0,12R\n🥈 Druhý nejlepší: LINK short se skóre 89\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "348": {
+   "coin": "ETH",
+   "direction": "long",
+   "quality": 60,
+   "components": {
+    "shoda zpráv a trendu": 12.7,
+    "síla sentimentu": 16.8,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 17, shoda zpráv a trendu 13",
+   "entry": 1511.71,
+   "sl": 1493.3076194286334,
+   "tp1": 1539.3135708570499,
+   "tp2": 1548.514761142733,
+   "tp": 1548.514761142733,
+   "sl_dist": 18.40238057136655,
+   "qty": 0.9412660101879811,
+   "notional": 1422.921240261273,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ETH +0,29 (48 zpráv za 24 h)",
+    "trend: cena 1 512 $ nad 50h průměrem 1 509 $ (+0,16 %)",
+    "RSI 14: 44",
+    "ATR 14 h: 12,27 $ (0,81 %)",
+    "riziko trhu: 🟢 Nízké (28/100)"
+   ],
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment ETH +0,29 (48 zpráv za 24 h); trend: cena 1 512 $ nad 50h průměrem 1 509 $; RSI 14: 44",
+   "news": [
+    {
+     "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOU5MOEVBTTBKdkNxbkdOa3VtRXBxb2VzZDV6N0IxZmlibTltYnJVdU55N3VKR0pmNmxOaWFRSkk2U1c0V1JvYjhrNG9lUmpLdXJyYk9KR3RWZXQtTjhXWnQ3anVXUktMOVVoYXRoNnpITXF0WThzazdXR0xjSGlod1JuZ2t6ZVN6bWNVZmVjYWdJTEI2dFJRb1VzcGktM1lEbnlsTFVsaWs1aGNPZExqNVRYWjIzMmZqQ25pZDVCV21EWDdFLVNIOGQ1UzVOY05tVWJaUVdDb2VPSGpfcENCSFJoV0FCWkJSZDFqdTE0R0cxQklTM1BxNFdqTGZ5LWN5UHd6WjFzNU1qS0FrUHQzYXlIRXpJZlE?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.782,
+     "count": 3
+    },
+    {
+     "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies - The Defiant",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmpkUTh3WktYSTU4Q2FDQXZHeFVBLWh2TUMtQmxSZ01rTVd5b2pHUFFGYzNzRG5mY1drcnpKaC14cERxUU03YmpzaEQ4U2hNX0JVOEJiYVQ5MHZTVU1RYzItT0E5OFZ5WlZwRGlJcnpXOVhsT2RlZ1VDUlRLeVZKWnpsVXRjWmE5NzZ4VG5HQ2tqWnNIN1E?oc=5",
+     "source": "Google News: bitcoin",
+     "score": 0.559,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 493 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 509 $.",
+   "ts": 1798035076,
+   "valid_until": 1798042276,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1509.2454,
+   "rsi": 44.218272465210134,
+   "signal_type": "zpravy",
+   "atr": 12.268253714244366,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 18,
+    "winrate": 38.9,
+    "winrate_low": 22.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 18/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: ethereum",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.5 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1422.92
+   },
+   "id": "348",
+   "status": "novy",
+   "auto": false,
    "messages": [],
-   "checked_ts": 1798034491
+   "checked_ts": 1798035076
   }
  }
 }
