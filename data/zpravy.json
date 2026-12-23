@@ -1,26 +1,5 @@
 {
  "articles": {
-  "e29c1c55f2bee8bd": {
-   "title": "Prediction: XRP Is Down 59% in 2026. What Could It Be Worth in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjRmVE1keEhRZ2J0NWZHRUtwZXg2NnFvT1ZyNi1aa0Y4TFZCNXFmd0d0WkwtS3ZfS3BJd3l3RXpnZHRTcDlwYW9YeFQ1MURQSHF6UTRKeUFnWjMzSEpIcThtWHpzVlI3d2hKV0VHNmpjRTlaZnRZM3E1eW8xWlZYalJOSDRSbnZnUmVOYUt6VU1MTHdXRUI3Q0gtMVVnNDBDN091S3c5ZmxDOHlLbkRYNS1DQlk0VHF6Z0RGZll4d0U?oc=5",
-   "summary": "Prediction: XRP Is Down 59% in 2026. What Could It Be Worth in 2027? 24/7 Wall St.",
-   "published": 1797893160,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797893467,
-   "id": "e29c1c55f2bee8bd",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "57ee3cf59af8862b": {
    "title": "Morfi announces $2.5M raise backed by Solana Labs as platform goes live - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ia2ZSTmhhaWE2dG9OMVRqSWtkS2NMNDFRc2ozbXVQd3prU0FMSTJ0WW5NNFN3MlBEWHpnUWVLRUROeUxLa1lvWE00SzhKQjQ0N2pxbGtmQWY?oc=5",
@@ -9135,25 +9114,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "075cac0d18014017": {
-   "title": "United States dollar - Ethereum Classic (USD - ETC) price chart - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4WFFnWDFER0liVVV3c2I4Tkp5bXhLN1V3QXpOei1wRi00RXN0RmpjeGZQWDY3U1pUVmhtTUpOaXVWTXowUW1pRXJFVlo5eGZ3UUt2ajRLNTZnM0ZINnFGNUo1Skc?oc=5",
-   "summary": "United States dollar - Ethereum Classic (USD - ETC) price chart Business Insider",
-   "published": 1797893019,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797934270,
-   "id": "075cac0d18014017",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "66b0df453ce58927": {
    "title": "XRP price at Dec 22, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -29462,7 +29422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c5b6ca99f0a51e5e": {
    "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
@@ -32014,7 +31974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0dd3fb8ade2e08e8": {
    "title": "CFTC Moves to Set Federal Standards for Crypto Perpetual Contracts Using Existing Authority, Without Waiting for Congress - BigGo Finance",
@@ -33154,7 +33114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a38283357fcb371": {
    "title": "Cafe Casino Review 2026 – Is It Legit? Pros, Cons, & More - New Game Network",
@@ -45005,7 +44965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "712fbd8309888a64": {
    "title": "XRP price at Dec 23, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -45916,7 +45876,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "427ad3378c8d7a54": {
    "title": "1 MARIAHCARE to XRP - Mariah & Carey to Ripple Live Exchange Rate - Bleap",
@@ -47051,7 +47011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7a7480024972e612": {
    "title": "Ripple vs. Tether: Dubai's New Stablecoin Requirements Take Effect on January 1 - CryptoRank",
@@ -48710,7 +48670,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f4031a4c42016af5": {
    "title": "BTC 15 min · $46,524.46 target | Prediction Markets - Coinbase",
@@ -50137,7 +50097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3fac89807b53d0b5": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BTC ‘About to Squeeze People’ - NewsBreak: Local News & Alerts",
@@ -54741,7 +54701,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bc184ff49c45c75a": {
    "title": "1 MOOVEON to XRP - He Can't Moo On to Ripple Live Exchange Rate - Bleap",
@@ -55938,7 +55898,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "f0795cd62e2e97ba": {
    "title": "Cardano Hits Historic Governance Milestone Ahead of 2027 Upgrade - Crypto Economy",
@@ -56497,7 +56457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "696d7070e1ca0031": {
    "title": "1 ANTHROPIC to BNB - Anthropic | Official Team to Binance Coin Live Exchange Rate - Bleap",
@@ -57768,7 +57728,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "742664ae300908a6": {
    "title": "Convert 1 BNB (Binance Coin) to PKR (Pakistani Rupee) - Bybit",
@@ -59270,7 +59230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d25af8c2cfb52479": {
    "title": "Bitcoin Near $47K as Inflation Boosts Fed Odds - Briefs Finance",
@@ -59750,7 +59710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "708ffba8753a2d55": {
    "title": "Bitcoin Faces First Back-To-Back Annual Losses: What’s Different This Time? - TradingView",
@@ -60271,7 +60231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c694cf03b4736a7d": {
    "title": "1 WENX to BNB - Wendy's xStock to Binance Coin Live Exchange Rate - Bleap",
@@ -60290,7 +60250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bc105531b8fc614c": {
    "title": "1 BOTBOOK to BNB - botbook to Binance Coin Live Exchange Rate - Bleap",
@@ -60579,7 +60539,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "de47c562f4be5289": {
    "title": "Dogecoin vs. Shiba Inu: Which Has the More Realistic Path to Recovery? - 24/7 Wall St.",
@@ -60669,6 +60629,261 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03da955a7cf9ab20": {
+   "title": "Did Tesla Really Sell 75% of Its Bitcoin? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUFZRF9YVWFJQUYzVzI5R25DUWpiemoyQ0NJazBCQU1jaGEybUhDRVRPTHBDbmFzQTYyS0FvUjBoSl92RGV4UWVkRHpIdTNuU1pzeDF2dUpUclYtdFh6VGtpQWZ5bW5OWVVidXRodGktRHBLWmREYUY4UXhzbWxPSHZOclVDb0xUOTczWll5aDEzY1dYNW5XOHdza2JyNUE?oc=5",
+   "summary": "Did Tesla Really Sell 75% of Its Bitcoin? 24/7 Wall St.",
+   "published": 1798065540,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "03da955a7cf9ab20",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5936d5b29ecbff55": {
+   "title": "Bitcoin is set to record its first-ever two consecutive annual declines! Is the traditional \"four-year cycle\" facing a validity test? Can it return to a bull market in 2027? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVEzQWlnTnpNYjB4ZXFqUnJiekRjNTBNN09VeWdmd0ZPRi1tWFFJdDF3N1E5YS1KUGY2OU10M3dEU09FTmd1ZHBXT09wV2dHSURRcng3Z3llN1NzdlJENUZnX1FYX0FvMjVuc3BVMlhuTWZIQ0plLXVTYm9ZWW5QSWxwblh4eWVGTXhrX1laaFNDc0VXQ0FEckxzVFJJWVpm?oc=5",
+   "summary": "Bitcoin is set to record its first-ever two consecutive annual declines! Is the traditional \"four-year cycle\" facing a validity test? Can it return to a bull market in 2027? Moomoo",
+   "published": 1798063200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "5936d5b29ecbff55",
+   "score": -0.075,
+   "words": [
+    "declines",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4680c3a80fe64cbf": {
+   "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOalI3cTFIUlBISFhzRnZYdWVmQUxwLThUOE9FQ2dpd0ZxWWZpcUVkcFBpX0FyZkp1MVNDSEg2NFZBdzd2M3h5ak5tdXlvZy16M0had0M2Y0tHanl4R2lJRW1lTmxPU1Y2QklzdFhkX1IyN1lFUmQxQnRuYXRUUDNDOXBxMkMzenpzQlJEQk40RmxjbmptUjhORXBOemNjaENJcG4xZ2tvbnJacWlYS2dXNlVOOUJyb1NIOVFqYVZiSXRzOWh2QndwbnhmSlZxTXpYVnpuSUxmOG10cjM4ZVpjNGNpSmQwV1ktbGhmX1NRVQ?oc=5",
+   "summary": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? The Globe and Mail",
+   "published": 1798062882,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "4680c3a80fe64cbf",
+   "score": -0.537,
+   "words": [
+    "fear"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "78fc67df21224e0d": {
+   "title": "Bitcoin's 2027 Bull Test: Will Cycle Hold? - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2RaUHYxVUlhT19aLTIzSXhqNnp1RThrWlNlQnZHVnB0ZmF1cGVTazBnRzN6YXZRN0ZNT0JPSnEzT2NGWHNIRUVwLXk4V1JiQXVqTUhlYjFaM19jckV0NXhmODlyZXFiVVlrRDVBZDg1Y0lqc1VxbXI1Y3dnWV9VWEFDYTZfelYw?oc=5",
+   "summary": "Bitcoin's 2027 Bull Test: Will Cycle Hold? Briefs Finance",
+   "published": 1798065960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "78fc67df21224e0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcc06f21c6340787": {
+   "title": "1 BUILDER to XRP - Builder Trump to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Hb1hVeUZwRUV2RWhEejIxb2NKMkxxc1NVejRtenZ5eWlybU5jOTVzRkFDQTZxSDZ1Ym9LaGFSNHRGNDh5ZnI5eE54R203cGZzYWpHRVpkSXlIcTdMME0zZS01V3c1RkE?oc=5",
+   "summary": "1 BUILDER to XRP - Builder Trump to Ripple Live Exchange Rate Bleap",
+   "published": 1798061200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "dcc06f21c6340787",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "43c94b53e99390f2": {
+   "title": "1 OIAIAIIAI to XRP - OIAIAIIAI to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RcFVOVjl5X1VaUWVqNjd4RzNwRHlYSXpRREpONXZBd25OVm9VWjV4QVBWOFZLbktSak5SbUlSd1hZaWY3QXI5THhjajBlZFhkdmw0R05aRTgtRVloNW10NFVB?oc=5",
+   "summary": "1 OIAIAIIAI to XRP - OIAIAIIAI to Ripple Live Exchange Rate Bleap",
+   "published": 1798036350,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "43c94b53e99390f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "6bba6c88068972cd": {
+   "title": "1 XRP to JEWPITER - Ripple to JEWPITER Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HOVo4LXAwU2lIR1NULW51czZ5VTRzRDhzb24tY1BVVG1iUFVSanVWbUxQRFR3UWNLYTZsNm9GRnlWOGdkbzdib2tqZW5zLVctZGhsSlRjLW9pS1NHNDhJNg?oc=5",
+   "summary": "1 XRP to JEWPITER - Ripple to JEWPITER Live Exchange Rate Bleap",
+   "published": 1798035755,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "6bba6c88068972cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e55f439f4ce43685": {
+   "title": "1 TRUMP XMAS to BNB - Trump Xmas Duo to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vLUdjdGhoRy1MX3JuaEtyejY2dVNSa0o3OHA5UTgwelFMM2FMdDg3ZHRxMnZJVXNWYTFjblZtMWNnb093Y1ZVZ3dySUh6WHB5WGY2VDVOR0NjWkI3d19WOUhlTzdFbkFObXZ1U3VNeGdkY3pydjlF?oc=5",
+   "summary": "1 TRUMP XMAS to BNB - Trump Xmas Duo to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798060837,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "e55f439f4ce43685",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5bd25e44246f6c58": {
+   "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SY1BMNmxrb0VKRy1aVms5Znh5d1JNV29fWVNSWERPQV9xbFB2XzZiRXJVb0lKUlBHU29FWU8zUEJSMlhOTThOZElvRW8wWksxVWo5OXpLaXRQdnM?oc=5",
+   "summary": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds Cryptonews.net",
+   "published": 1798000723,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "5bd25e44246f6c58",
+   "score": 0.96,
+   "words": [
+    "rebounds",
+    "surges"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "77d1915458bf9401": {
+   "title": "Convert 50 CLP (Chilean Peso) to ADA (Cardano) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTXRRd1lyTFg2dEF4NjZ4TnlCU2Fpa2VUTmpwNWVvRFBpOGl4QzZEVS1lWlVyMHdJRFJDd3lOaEVhLVV5OEFlR3A1VkstOVVkOGVTVVFqTXJfcEk?oc=5",
+   "summary": "Convert 50 CLP (Chilean Peso) to ADA (Cardano) Bybit",
+   "published": 1797984000,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "77d1915458bf9401",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "327eb0408d374a37": {
+   "title": "Crypto Flows to Sanctioned Entities Fell 32%; Excluding A7A5, Trend Reversed - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0JCQktEYnhhU3gxQmVkSXl2U19xc2tjVDFjUjNQNS03RU41bTM3ZlZnbTJLVlFpN3AtVHY4dnFDVHdZRmY3ZGFuUEttUk41SGVQSWtWUTJtbTFaRGN6Yl9EWEx4LXhaSmNSWXZOa3lid2cxbTBZeElHb1ZCeFFscW52TTZvcUNwX19URFJSVXRzVUo4TVpVdFV3WnkyZXAxQ19WMGlBS1JBMzNiRG1HWm5n?oc=5",
+   "summary": "Crypto Flows to Sanctioned Entities Fell 32%; Excluding A7A5, Trend Reversed Koin Bülteni",
+   "published": 1798060970,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "327eb0408d374a37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2699a385c00341d5": {
+   "title": "Chainlink Launches CCIP 2.0 and Other Innovations - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16d3owUTVYNHY4NFNLMjFkMHhPVllBbFJhUmZoUk9TaWJsLVFmQjJTU25JWVRCb2RQNUp0ZE92QTVUY0o4QVY2dHhqdFN1bmxTTGhPMmxQSmxxUQ?oc=5",
+   "summary": "Chainlink Launches CCIP 2.0 and Other Innovations Cryptonews.net",
+   "published": 1798065647,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798066261,
+   "id": "2699a385c00341d5",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ed189c809435a46": {
+   "title": "Stripe’s Bridge trust bank opened with a scaled-back launch, OCC letter shows - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3M5MHZIa0NZaE80VjhzamZLOUJwUW5pRmgyQzFUZHVhTjJVRTZxNmxYVGZxc3JZd05qMl8zYnhkNGw1TGJrMEdCdk1Fck04UGdiQzlLNzFabTVEeE9VOGFyQWFsejgyVi1mU25OR3RlLXZWTi12MWVVb2t2bGNXM3VIeVBNQkpYTnI0?oc=5",
+   "summary": "Stripe’s Bridge trust bank opened with a scaled-back launch, OCC letter shows Cryptonews",
+   "published": 1798066048,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798066261,
+   "id": "8ed189c809435a46",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
