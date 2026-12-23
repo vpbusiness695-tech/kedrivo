@@ -1,24 +1,5 @@
 {
  "articles": {
-  "894cdb29eb1ac437": {
-   "title": "Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGpPbHRoaGtSZmw2YVFZeTIzMEUyVjRyVGdpbnVQMkFZemxoNmlPLVJXYnhBalBrNHpXUjJxc0ZBQXVtRmRkSEFIVDFhako5V2IxVlpPY0xaYmROTWRXNVl6cTg5aWl6OUltUktib0t6Q2NqQ1JQOVMycGw2MTl4dUpBU2JJd1VFSEl4WHZLLVNQS0czTW8yQWk0MjhpZ2pRRXFWYQ?oc=5",
-   "summary": "Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It? Coinpaper",
-   "published": 1797817278,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797817862,
-   "id": "894cdb29eb1ac437",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "00aabdc5e96816d6": {
    "title": "Bitcoin's Biggest Bull Almost SOLD Half | Anthony Scaramucci - Howl.link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96cW5QaEt6ZVdYaEFJbmJYN3hkTTJtSzhKTUNyZER0b29iWXlQQzVZRDdkclptNUx5b0Qw?oc=5",
@@ -261,25 +242,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 9
-  },
-  "24e237307395eb3c": {
-   "title": "Hong Kong Stocks Open Higher as Investors Weigh Fed Rate Outlook - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWM5Zlkwc0dQOHlOZ1JqRV9fX3JDTmhjRnplTnNPbnBuME5DajAzYXJncnM0bnQ0UTljZjVpakRTemZLYmNIYjd6S09PMWFrSHFhdncwejE5VWpRMnFLWktLM2EzYmNZejVkUFZKZ3JENXpDYXVCeXBRMmhWa0I5NWx4dVdBX2ZUd09aTnhWREc2Mjc3MVJtd294V2FrdWFMY0xFLTBvdGdmQmc0LUhRWVB6VmZyX240?oc=5",
-   "summary": "Hong Kong Stocks Open Higher as Investors Weigh Fed Rate Outlook www.marketscreener.com",
-   "published": 1797817576,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797819071,
-   "id": "24e237307395eb3c",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ad15d0d8c29478f0": {
    "title": "31-year high: BoJ raises rates as Japanese Yen weakens - www.tmgm.com",
@@ -1489,25 +1451,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "97467bc1f89f393e": {
-   "title": "1 BARIC to ETH - Za Barič to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tMU1oLTU5RHE5Ui1rdlhaZ0FZLU1YTmJxclRwa0MxUkJDWWlDYjJnbjlEWGhYUDNZbm5VWXduM2NIR3dpN3doV0RacDhGRUlwSWtaZk5EWmo2cXli?oc=5",
-   "summary": "1 BARIC to ETH - Za Barič to Ethereum Live Exchange Rate Bleap",
-   "published": 1797817642,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "97467bc1f89f393e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -6616,25 +6559,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cd2013db1556190b": {
-   "title": "1 FEVO to BNB - Flappy bird evolution to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOREVwSFBwMFdGN2Q0eC1SQ2RXWVZNWTVCZ2RJVDA5Y2FxQjZhWkJSU3FlcWNjWEZNWm5seVlDX0VxdDc2YmkwN0YzVjBvRTcxb0U1Y252ODJpQWM?oc=5",
-   "summary": "1 FEVO to BNB - Flappy bird evolution to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797817411,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797841876,
-   "id": "cd2013db1556190b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "e571f50962a9a59c": {
    "title": "Dogecoin Bridge Exploit: How Did Fake DOGE Reach the Market? - CoinGabbar",
@@ -13340,25 +13264,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7c20f6ddd4737e9d": {
-   "title": "Ethereum ICO Investor Moves 100,000 ETH After More Than Six Years - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkt6a1BCcTJFLW9uaGFiZU0yelBwUUk0Rm1sRDQ3cExXaVA4aFJjWjJrX3F2amxhNVBrOUhKR3FjV2pYMFhWTzVTRzkyUmd4MDdlWVRPdF8zVl81OVEwR2loOEhnMWFuSHRjWGo3UDVmZnpmVkNCSGM4X19fTDVmdXdDZ293NGpJcWJJV1pmLWhQVUxCQzh4bFJtR2dpYkNzd0YwTXJ3?oc=5",
-   "summary": "Ethereum ICO Investor Moves 100,000 ETH After More Than Six Years Koin Bülteni",
-   "published": 1797817309,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797853259,
-   "id": "7c20f6ddd4737e9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c45c0a1f52335251": {
    "title": "Bitget EU Secures MiCAR Authorization from Austrian FMA for European Expansion - FF News",
@@ -62801,7 +62706,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4f0b14cc65792769": {
    "title": "Dogecoin price on Dec 22, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -63737,7 +63642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c2f91545051dc1fb": {
    "title": "Payward names Abra and Virgo for first xPO offerings - grafa.com",
@@ -64504,7 +64409,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "415b22f7cb07dd58": {
    "title": "Bitcoin Falls Back But Holds Ground Above Key Level -- Market Talk - Moomoo",
@@ -64971,6 +64876,205 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "c66b349dbc0560f6": {
+   "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5",
+   "summary": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears Yahoo Finance",
+   "published": 1797989880,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "c66b349dbc0560f6",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e712248ba545b39d": {
+   "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHVSaVJyeFlmejlPLVExU04zRjRuX2g2WHdLMEljQUlXZXhZcTljWV82elRMd3hGMzUwT2xLUDQwWWxOXzZzcklBbUJlXzRkamZsQkpDa3N4dy1JanVsRnF0VUJqOXJ4M1dyeDQ2SDVTUTB4cjlVMFR2a3JaUVVuZGpZMG1qWFh6aElhM0ZqblJkamVzbXkzczdMREZCNDlHWDlUSms2VDdIVUpKek02QzVmUUt0OU5CYXlGbktYenltRWlvNzRN?oc=5",
+   "summary": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears Investing.com",
+   "published": 1797988415,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "e712248ba545b39d",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "64240fde495fb0f9": {
+   "title": "Ethereum whale moves 100,000 ETH worth $154.6 million to 20 new addresses - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQzJxbnVfWTU5M3VlUWFtVy1FSmVia2ZBal9PbnJQeDk5V0tZM2FxR2lpZHZ3Uk5qQk1mNWM2Q25vNEhDS3o2WG9qdkhfaTNUUFpvcUJlMDQxZw?oc=5",
+   "summary": "Ethereum whale moves 100,000 ETH worth $154.6 million to 20 new addresses Cryptonews.net",
+   "published": 1797990539,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "64240fde495fb0f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "049451e57ea180e1": {
+   "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWFzajFNdlVITFZiYXlmT0JZRDgxWUsxcUNSU0ZfY2Z3ZUdPV09pZ0R2RjRTTEVQZXZqeHYwMldJRUREWXVKc2JBLXVOdW1ia190b19zdDA0U3UyNFJ1Um1oQ0tzc2VfQ2tVWUF3WHhyUzJjUnV0b1poYkVRNmlGc09kUG9Rb3U2YjAzeHFxZlVBR2Vhb2IwMWxaODdtZTktaDMydnF5UlhEVS1DZUdMRw?oc=5",
+   "summary": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally CryptoRank",
+   "published": 1797983991,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "049451e57ea180e1",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "833ad10875b63c35": {
+   "title": "Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEtIclpNODlOZVBpMnF5bmRkWmUzWlZzYkFUYkZWQ2x4S3hiYldSOWFHRkdxV3lMOUVjaDMtSE45WGp2T196Z21UMW8ySEJ2YjlRdjRvZElaV212ZUp2WlJoMFVxR1Z3LUs0QUx5N21Ua3F1OGwwcmJnMW5RME40SllGSktzOXUtQ3hNX2lkMFBaZUpXMERB?oc=5",
+   "summary": "Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds Bitcoin News",
+   "published": 1797978600,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "833ad10875b63c35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68d76f20d6f034c1": {
+   "title": "Tokenized Stocks Explained: Binance, SEC and Solana - MEXC",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaXlNQVR3OGxrNVFpTEl1WE4wc09NRi1zZjZIaG9PT0dUVWdnLW5EMWh1SW82aXpPRDVnd2hhcXNfM2k0dlhvUzZDYzZ0YUJoZVAzOTZQcElfQmJ3X3ZjRUpBTTgzN2V4Vkt0Wk5mNnhJUndYSFNSdVJxaVVBTXBmcw?oc=5",
+   "summary": "Tokenized Stocks Explained: Binance, SEC and Solana MEXC",
+   "published": 1797951067,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "68d76f20d6f034c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "db9269524a650cb8": {
+   "title": "Coinbase Accelerates Quantum Defense Plans for Bitcoin, Ethereum and Solana - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVV0Q1h6RUVIUzNHOEQyS1c5OG84STQwSm9tRTRLU1EybzZBTkczdUJKX2E0bzdqNG5YcjFuVndDQmNmUXdSQXJpWHlGNVdKVlhjTUtaUExsN1hfS3FjQl9KZ1QyZWczWW5jWGd3SlJZdWFJMG5kZGtpY2JqdXRQRXNOWUhuNC1mUWd3aVpOZG5lc00w0gGaAUFVX3lxTE10UzV6ZnZwTG9DOFFZNzFHd0N3OGt5UTNCeG0zLVdvc2drdWpUX3l1Q0R4cjZhR2J2MlZ6Q2N0ZzExekhvVERYOTBYVGg0Um01aGdJMndrcVdIUVJNdi1tbmpkdTFoeXR6Z3NlZDk1MDR4TDg1UGgwNHRta192XzUwS1J5YWV1TVVxdTlDbkw3VXZWdWF0UUVWNnc?oc=5",
+   "summary": "Coinbase Accelerates Quantum Defense Plans for Bitcoin, Ethereum and Solana U.Today",
+   "published": 1797974026,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "db9269524a650cb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "86c256c88cd2292c": {
+   "title": "Eleven Solana tokenized funds received independ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmV3allZNHhQWWMwV1A4d2cyUW5UdTItU1Q4WjVyR0llbnI0VEhFeFNXcHJGZG5Pc0hWaXl5N2JySHVyd3N6WVJQdUJpNmR3TlBzNDBCZzNheHhzNlZHb09MOUpxM0NwUWsxcTFTbVBpd3VhZC00VnUyZHVfRVltUVFjVUxINzlScTNIVWRrVF94MGxz?oc=5",
+   "summary": "Eleven Solana tokenized funds received independ... Pluang",
+   "published": 1797990305,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "86c256c88cd2292c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6ab701aa030f4c5": {
+   "title": "Adam Back: Could Bitcoin Attributed to Satoshi Move in 2027? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa09rUHd0T3VpeWVqRUFTVDkzTWRhbVowdWdBb2NzX2NsWVU1bGNIcURvWjZwU2dvS0ZBMF9pQlNkOElaeGtrSGlqSER4VEZMcFppRUp4OU9vYk51UW04aHcwUU5kSHBPb29ha0ZzY2tQTzRhWHIySzRNVDl3QjVhbDM5TS16Q3h3eGpNeXAwbjZZaG1iMUpqM0NWUmRZQQ?oc=5",
+   "summary": "Adam Back: Could Bitcoin Attributed to Satoshi Move in 2027? Koin Bülteni",
+   "published": 1797985026,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797990674,
+   "id": "e6ab701aa030f4c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27c209b6c21d35a4": {
+   "title": "Crypto License Poland: What Businesses Need to Know About the New Regulatory Landscape - HR News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPamJlTXRMOV9ocl9CWnZTRnpaWjNUOUxGMkVucmlUYllGN3RNMDB6R1NDbXJXVnd1czA0cmhWMDMxSVF2SlFQY0FoWGRpYWJRTGI5cWRwZ2tvYTY3Y0FESkZFdjVZX2pObXNMNm9vV3JlODFWU2FvbkZlcW5JMmoybFFITFNaVGhHeXp3bUM5Vzl1U2Zzb1RkQVVJR2RrMFJkSU1BbzZDUE9ENnM?oc=5",
+   "summary": "Crypto License Poland: What Businesses Need to Know About the New Regulatory Landscape HR News",
+   "published": 1797935029,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797990674,
+   "id": "27c209b6c21d35a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
