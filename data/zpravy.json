@@ -1,43 +1,5 @@
 {
  "articles": {
-  "699ef7d037f0f5bd": {
-   "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
-   "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
-   "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
-   "published": 1797874320,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797874860,
-   "id": "699ef7d037f0f5bd",
-   "score": 0.149,
-   "words": [
-    "partners"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "afbf59e09283145d": {
-   "title": "Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXRoTEh0ZU9CYmtEWnpBaXpNemlPRVRLNmJkM2ttUW81TF9GSDE0Y2NBdXZEelE4VE9PSkU5UGdiX0V2eHpWSWVsdDhHSkI4WUxNN1B2c1M4dWxGWmdfOHJZVi1QdEpicWJLSzVzb2UtMXR3a2UwUnNIb3drWVBFUUZTX2g0RzctUWpraXNuWGNKem1sTWVnb0VpRl8wNkpxNjVMZS11R2VFUWdabl9CLThoS1hpSlpsdTAxRUJoVnc1SkNY?oc=5",
-   "summary": "Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says Benzinga",
-   "published": 1797874558,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797874860,
-   "id": "afbf59e09283145d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "16e2c0323462d68a": {
    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
    "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -139,25 +101,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "29fadbe608d68cf2": {
-   "title": "GALA on Solana carries attacker-minted tokens, Gala Games says - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11MHEtc3VwSlJORHhBVDZVYWlJaGNjSjlLeGpSNTJOTzYxWVpmc0gxRWNKa2pxMVNZOEtIczM1YkZ4R3Z5ckFxQ2NZa1p5Wmw5Q2ZYTmhrQ0FBS2dwOFRiTHJ4OTZYR3ctTGVhSWhmZHRXUGc?oc=5",
-   "summary": "GALA on Solana carries attacker-minted tokens, Gala Games says Cryptopolitan",
-   "published": 1797874535,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797875466,
-   "id": "29fadbe608d68cf2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e4e312ad3763eb40": {
    "title": "Cardano price: EMURGO and Yoroi scheduled to leave governance on December 21 - AD HOC NEWS",
@@ -381,25 +324,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78915678c9cc82a3": {
-   "title": "Ethereum Price Forecast — ETH-USD ($1,490) $1,707 Upside Target on BitMine 5% Stake and Hegotá Quantum Plan - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd01hcjMtRVdOR21MQnc0cVFLdmNoVTl2S1ZkUGh3SERzejJFMXRZSUxxUFN1VWk0aFRFWDlvSHpSSE1Pa2J0bEpGdklFTHB0X0plWjBBQ2o3TnRlaktaTTJpWHBJN0c1YXNmeXRTZDZuWU5qRzhKbmNvTVlna09hUE9ZcUNBcDlxeklRajQ4ajdQT1V4Mjg5T1M3U0k5RVFGdmd6ZHVGd2JCTlVaXzZIU0ptOXNocXZGaUtfSDBSVQ?oc=5",
-   "summary": "Ethereum Price Forecast — ETH-USD ($1,490) $1,707 Upside Target on BitMine 5% Stake and Hegotá Quantum Plan TradingNEWS",
-   "published": 1797874824,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797876668,
-   "id": "78915678c9cc82a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -695,26 +619,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4c0d55cb6c132d27": {
-   "title": "Cryptocurrencies price prediction: XRP, Ethereum & Cryptos – American Wrap 21 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTY2RVItakdQbXdqZ0ppN3VVV00tblJQaFdNQkFnMTg0WWVBRnh6ajN0eklzTk4wUXp2OFBiUThFam9uMHNBaUt5Y1c5RDVFTXpBdjNhSkRMcW8zTWR2MnFSdzgtTG5aUHRiVmhXX0JCTmdZVDJfb09rUzFNeHpaeXZKVWN4UFh4aTM3a3NTVXhVak9tRmhYemZGZW4yb0M3VXdfS1NESVNiOG1LNXJsQUo2bm91dzVYUEdyWlh1YmFCSGJvbTYzN0xBajZYU3k0bE1HWkRXOA?oc=5",
-   "summary": "Cryptocurrencies price prediction: XRP, Ethereum & Cryptos – American Wrap 21 December FXStreet",
-   "published": 1797874765,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797877882,
-   "id": "4c0d55cb6c132d27",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "541f546979b4eac0": {
    "title": "Litecoin Price Jumps 25% in Two Weeks. Can LTC Hit $50 by Year End? - NewsBTC",
@@ -31161,7 +31065,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "1703d21d3710ab7c": {
    "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - Castanet",
@@ -48469,7 +48373,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aeda999e30154642": {
    "title": "Nvidia vs. Micron: What Is the AI Stock You Want to Own in 2027 (and Beyond)? - The Motley Fool",
@@ -51255,7 +51159,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a3b3d0c7884e2af1": {
    "title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22 - The Globe and Mail",
@@ -51274,7 +51178,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0439237630c1e326": {
    "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - TradingView",
@@ -52284,7 +52188,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "423916cbd520cec4": {
    "title": "Bitcoin ETFs are on track for their first year of net outflows - Yahoo Finance",
@@ -52644,7 +52548,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d426d589d0e6f33f": {
    "title": "US Core PCE Inflation Holds at 3.4% in November as Fed Rate-Hike Bets Persist - BigGo Finance",
@@ -54712,7 +54616,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6c98cb71e4909359": {
    "title": "Japanese Yen's 162 ceiling has turned back the US Dollar twice in a week - FXStreet",
@@ -55953,7 +55857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cb67595cdbd4f179": {
    "title": "Blockhouse, Falcon Partner on Bitcoin-Denominated Managed Accounts - https://www.connectmoney.com/",
@@ -57160,7 +57064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "36e3793b6513cbba": {
    "title": "Bitcoin’s biggest 2027 options bets sit at $70,000 and $40,000, Maartunn says - Cryptonews.net",
@@ -57383,7 +57287,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "48e981cdd5a7c424": {
    "title": "New-Home Sales Plunge to 4-Year Low as Rates Freeze Out Buyers - Realtor.com",
@@ -58637,7 +58541,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f471e9bb225c1fe4": {
    "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm - FXEmpire",
@@ -58696,7 +58600,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99b6789096046daf": {
    "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories - CryptoSlate",
@@ -59372,7 +59276,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "52c2994112619d2b": {
    "title": "Bitcoin’s Attention Vacuum",
@@ -59671,6 +59575,248 @@
    "score": 0.221,
    "words": [
     "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe7681a0835dc1ac": {
+   "title": "Brickken Says BKN Sale Breached Token-Holding Terms",
+   "link": "https://thedefiant.io/news/cefi/brickken-says-bkn-sale-breached-token-holding-terms",
+   "summary": "Ethereum records show 2.31 million BKN moved from a wallet labeled as BitMart’s. The receiving wallet then swapped the tokens for about 71,000 USDT.",
+   "published": 1798047593,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798047672,
+   "id": "fe7681a0835dc1ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26e1249889ffaf92": {
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+   "published": 1798047360,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798047672,
+   "id": "26e1249889ffaf92",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f8ba2e4cc61eeab": {
+   "title": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYVE2X0J3dHA4TzN6S2VGUmxpSzZDNkR1Sy1peDNpa3JGSWxidHkyN3BRaTZ1dFZJSV9NM0ZYQjFXWFR6eE1SYnBkdG9xN3hsWThMdVpqTVQ2OXNrOFhXX1NUeEp0LW9YOUdQQXNxNkpPdVM5SVFTWHhmeEYzeWU0SDBBQlJiNE5FVDZ1Y3dYQU9oV2QteHQzNV9wTENBdFVsOTNScWwzTVVnYV9IYTJKdTZFR0w3OG9XWGtnYXVrVmVKa1laS3RkSGt2dXIwc2RGNlNyRnMzQXhNWllHeGJ6U2Yyb2dGU0MtQWU4ZnF3?oc=5",
+   "summary": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. The Globe and Mail",
+   "published": 1798042786,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798047672,
+   "id": "7f8ba2e4cc61eeab",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "12f6fa9613e2f76d": {
+   "title": "ProShares Bitcoin ETF declares monthly distribution of $0.0313 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDFqSllKOGJrazA3VVNTMkt3UHFnZGtrb0poVkxFMHRuZUg2dEZlakVtT29vMkF6T1NpTUhGZGNlWG9OdGZ1bXM4MTFab2RKS1U5TjA4ZFNWY2FUT0J5TGx6RWRSeVVqdGNRWmh4U3ZnektlRThXQkk1Zi1NdlFDei1ZRkdoS2lOMVNEVXJJaWV0T2ZMRll6OE0xdjRMZkdOSTh2U25Bc2tUY0JaTmtlMjRwS2RTaHhYLTRGeGVOQkZCdw?oc=5",
+   "summary": "ProShares Bitcoin ETF declares monthly distribution of $0.0313 TradingView",
+   "published": 1798045610,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798047672,
+   "id": "12f6fa9613e2f76d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "217a02f93c6a4d2f": {
+   "title": "Over 500 Million XRP, 5 Directors: Ripple-Backed Evernorth Fixes Board Error in New SEC Filing - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUVFCTGhueWg0di1BdlNCNlBGQXFLeEN5R0pXQVBVRVdWTlJiU05ITklBSTBXajd1S1dVbEFmMDFlaWxSUG9mcWdJVTRjQ3hmSjVDX2RYYVFqWi1Fd1JlQlQ0TF9QbzNZMjlJd08zb0I5MTdaTkRYRnEtbnBYRzA5UWFmR0w5eUVUa1l6OTBMcXlNaF9ZUnM5eUhCSmRLaWE5ODNKNmU1aGdJU1JOWkNUZUNHNzFyc3NvR2x2VkVLVzF6di10amhfM1BoWGRZQS1VX1drczlKeTFpcEY5cDNtZk8yYzM?oc=5",
+   "summary": "Over 500 Million XRP, 5 Directors: Ripple-Backed Evernorth Fixes Board Error in New SEC Filing TradingView",
+   "published": 1798040590,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798047672,
+   "id": "217a02f93c6a4d2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66b05326ac9d045c": {
+   "title": "Cardano Founder Calls XRP Ledger and Midnight the 'Canton Killer' - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkt2WVZyb2gtcF9uSTJSNnNtSnVoV2JfNFVETEw4dXdJZmt0cVcyUUtzQ2g3OExwRHA3LWRIZlV2SE5aMlhYSTAybjZTNC1fd1g4MWZxXzVSZ1lTNGQya2ZfWFFqS181cUZxTWFzdmVmbEZSQm5COTNzdDhYM2FjRUpsM3RqajJJbVFHZEp6SVE4Rnp4TExmTTFOOEg0WG5LY1Fr?oc=5",
+   "summary": "Cardano Founder Calls XRP Ledger and Midnight the 'Canton Killer' CryptoRank",
+   "published": 1798041440,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798047672,
+   "id": "66b05326ac9d045c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "82459f5ce0e5ccab": {
+   "title": "Hayes Adds Fourth Altcoin With $850K Already in Profit - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2tvRGU4OWRONHZMRTVzWHh1TTlBQ0JaZWNXdFAwLXVxdUExUmp6Q3gwWnZUb2tPVlJDTk1UY2pUR0xhZjU0MFE1azRUUl9yYW80M3RCYjJ1VmhsbHk0UGJtaXlIRGRfUFduZ0M2U294cUlpd19xckFGakh4QXRSZ2J3?oc=5",
+   "summary": "Hayes Adds Fourth Altcoin With $850K Already in Profit DailyCoin",
+   "published": 1798046940,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798047672,
+   "id": "82459f5ce0e5ccab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08802bfab08c2262": {
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa0R5YXFJbmZ6WUcxcFlVRTBYVkU1VHJybFJfbmhOMG1PM0RXXzNZYWp3bmdpM19qTmNLOGl1LV9aN0xrM09XNXFXY2d0UnhkQ2oyWjdWUEpmcThESUVVY2ZiY2RNZmRfT3BJMUliOTRGd1NuZ3NWbW16SW5zbllIeEJlOGN0Z0tLZVlsOHl6THpPNk5KZFFwNXZOSmtkeWVXNnc0RkFGQVp2REhTdW9kYTVTZjVvVlI2OW54eFZhSVZScFVa?oc=5",
+   "summary": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout TradingView",
+   "published": 1798046091,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798047672,
+   "id": "08802bfab08c2262",
+   "score": 0.537,
+   "words": [
+    "easing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e7d5fe0cd3787408": {
+   "title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeU9aRDVkZEhWbUZEYmdKNmJ3OGVYbGFZcEdwMENjN0E1TFE1b3UtcXNOTHROTlhOZFZUZnFWQVF2UzdpYkFyZXNRRUt5cEhfQkhaem1ZSExPVUZvWnNXb3Utc0J0eUlOSHBDbG1mcnNLX3hUZUx3a1Eza1Q0ZEJrTmxYcEFPdTR3QnJ0bEZZZHFqZGR1Y3B0SG03NjFISW1PbEVHN0I0NFpKSURYc0ZseWhBazdndlBBd25abGJBZVFDUDhsSE9yNkxIS29nN2VqcDQtS1ZQOWx0Qnp5Tk1ybnVGbjR2RUhKY2ZlUnE2Q1dKdzVLb3Bj?oc=5",
+   "summary": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22 24/7 Wall St.",
+   "published": 1798027620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798047672,
+   "id": "e7d5fe0cd3787408",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "703395dd1ca7a5aa": {
+   "title": "Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact (NASDAQ:NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSEl0YlNWNndJdTh1X1VFTUN4MWs3UmR1bEY1a09nZVJUSk5VanpLcjNPdEZUcW1qM2Nac25USUZxdm9scmVzUFFYYzMyNi1Cek00eGlyRGZNN25TQjYySHJXX1NlSzAxZ3dQWkZnNElLZnZlbWdzbjNSVVNfb3JaYnJ2MzVwTVp0bl9qeDMwbGNHWUl6VDNWV203TWpaMWF3MWE3bllURnlSVlZoQ0Q0ZA?oc=5",
+   "summary": "Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact (NASDAQ:NVDA) Seeking Alpha",
+   "published": 1798046179,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798047672,
+   "id": "703395dd1ca7a5aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ba65c2c4d24a81d": {
+   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3BOWjVRdkdWa2RReHFIQklVcnNINzlKY1c4S3Y0ZzFZeF85S2NmRUZSazZtcG9rY3FiMldVT2kweWt4UV93aGdYS3gybEN1T3VyajlZUTNhM3pNMzVWVjdvdjBSSE1ueGUtWENVNXZtQ056cE1UelFKcng5c2tyek5jb0pXR2F3NjFRNXVkbjREVzEtN01XbTNEdnVCMGtLVGo1ckpQYnphRUlpYkd6NTRZc2ZtcTdxQlVRQ1hhdmhKZ1BlaGhfclJoZWpWbXM?oc=5",
+   "summary": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target PBS",
+   "published": 1798040308,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798047672,
+   "id": "3ba65c2c4d24a81d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "8e0685f175917801": {
+   "title": "Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGRCYjcwZGFfZEFZNVUtaEN2Yk9mM09oWm55dWJSQS1KQWQ4VG4wbk5ZX3htT1JHVm4yRUJxNnRlWEFaV19DWWRMZC10SGpYMEF4TXNxdXlTaVlLSmhuSFk1UGdrLTVhenUwankxQjNoVEprUENHRE5rSWMxaFFfWkljck51amQ4ak5pckRjWmNOc1V4M1l1NUxn?oc=5",
+   "summary": "Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027 Yahoo Finance",
+   "published": 1798046340,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798047672,
+   "id": "8e0685f175917801",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "792fe67d1615733f": {
+   "title": "IGBH: Hedged Corporate Bonds For A Hiking Fed (Rating Upgrade) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGdnaUp0Z1d0U1Y2ZFFEMzFDZkdDT2lqVXdnU3Q4RlJ2bXlQdE81TE1Dd1o4bWpVX0N1ZFNHMHkyMWY1Z2NoM1NGdDBUU0t6bUVITVpNbnE0YkY0NzRHazNZSDdFejNna1ZkM2lQWDIzRmp6NXA0eEZqMVNsUEZuS1FXYjlqaER3MlVwRWhvckRVSVFCd2E0cGhWcDk0UkQ2dnVqN01kYU5fSzJ1enNZTTZBemRBM2ZYYjFrQWFyZzE5OVo1TE9hUkhyek5ReURy?oc=5",
+   "summary": "IGBH: Hedged Corporate Bonds For A Hiking Fed (Rating Upgrade) Seeking Alpha",
+   "published": 1798046825,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798047672,
+   "id": "792fe67d1615733f",
+   "score": 0.537,
+   "words": [
+    "upgrade"
    ],
    "coins": [],
    "macro": true,
