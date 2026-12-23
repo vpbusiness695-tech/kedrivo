@@ -1,22 +1,5 @@
 {
  "articles": {
-  "5baf4e161750231e": {
-   "title": "Nvidia GB300 Leads Kimi K3.1 Pro Power Efficiency Test",
-   "link": "https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test",
-   "summary": "SambaNova’s SN50 led on decode efficiency in one configuration, but its mixed-chip system trailed Nvidia’s on total throughput per megawatt.",
-   "published": 1797886420,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797886901,
-   "id": "5baf4e161750231e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d531088ef6edefd4": {
    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -1069,27 +1052,6 @@
    "id": "bd0d003d89aaf8d7",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e645349c9e9ba46d": {
-   "title": "Bitcoin Realized Losses Reach Highest Level Since 2011 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS21PdlYwUkwyQkN4RXg5eWFFaXNzbXp0THQ1aEptNzh5UnUwTW9fTENiMjRMMGZBVW9fMnZYdlJENlNsSG5feGdYN2tnODAyeXYzQ20wTEFzRS15QVJrLTB4MVIxd0dGWDB2STNoYUdnZEhGVk1hSllRci1hRUlHbENCcTJNT2d2NGfSAY8BQVVfeXFMTS1MZGgyalVTY243Vm9uVFRzb1BibmI4LXhHV3F3Q1ZXa0hCUWt1ZTlhSWpuaHh0d0ZseFRUUEVYcm1yR015MWh6YlpLTWhQYjVjZmJQTUltYVVCMWhDWUdxNDNzUW5aVThDZFhvZ3Q1N0t2ZURJd19xbGYxLXBkdU9MRnY5ZkxPcVd2RFZfUWc?oc=5",
-   "summary": "Bitcoin Realized Losses Reach Highest Level Since 2011 Coinpedia",
-   "published": 1797886635,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797891693,
-   "id": "e645349c9e9ba46d",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
    "coins": [
     "BTC"
    ],
@@ -2211,25 +2173,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "07f4eeca8bf32fea": {
-   "title": "Jensen Huang Tells Nvidia Employees He Let Them Down In Year-End Note - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTdPODljQmJ6S2ctSjFQSmtqZVNRdWpvbGhSX0RnVWZ4bU5tQURCTzFWdWtNN054TXVJWVRqWDE2NVZUdkRJTjcyUEdJOHBDVmdHZU5HQzBCTkdoaG4tVlMxa0tZaWRmMGczamFoRjJ6TVRTcGhURWUtUTJCVTB2OGs5eEdzZHVuYkI0bnF5REctSDY0cFpfNnFlUC1ZQXdUaExMQmRJM0NReDlqNVU3aVk2RVJFNmwxZmpQdFpxbw?oc=5",
-   "summary": "Jensen Huang Tells Nvidia Employees He Let Them Down In Year-End Note Forbes",
-   "published": 1797886437,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797898260,
-   "id": "07f4eeca8bf32fea",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c913c5a5d4ddbd40": {
    "title": "NVDU: Why NVIDIA Shares Can Rally Back To The Jensen Top At $170 - Seeking Alpha",
@@ -14051,26 +13994,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "18c3c9cc7a152afa": {
-   "title": "Monad (MON) Faces Notable Liquidity Decline as Stablecoin Supply Falls by $162 Million - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXYtdUhUVDZBZFdlUTF1Q0dQc0RkUTQ3a3RCRXZmNndtWDRpRGtRMks2V3lHWlFpZEtMVmF5RTA0N3M2QXRCaTN3NVZHeUxnTWNyVVlJN1JLMXFvVndtVUhuQVhGUm1vUFdIMmdGaXdhNDVJRG8yLWNGaXNGZkpWTnJjaEg?oc=5",
-   "summary": "Monad (MON) Faces Notable Liquidity Decline as Stablecoin Supply Falls by $162 Million Kriptofoni",
-   "published": 1797886500,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797939661,
-   "id": "18c3c9cc7a152afa",
-   "score": -0.809,
-   "words": [
-    "decline",
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -29147,7 +29070,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "796e542ae4851d17": {
    "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
@@ -30208,7 +30131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "eba02bf916892dd6": {
    "title": "US Fed Interest Rate predictions: Traders, global brokerages, Federal Reserve experts make outlook project - The Economic Times",
@@ -30423,7 +30346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3b520e068583fec9": {
    "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders - The Defiant",
@@ -32357,7 +32280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d7e46958cadd86fe": {
    "title": "Bitcoin rises 6% to $47,580 - 95.7 KELO-FM",
@@ -39431,7 +39354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4665dc13617438b0": {
    "title": "Bendhia vs Biolay | Prediction Markets - Coinbase",
@@ -40131,7 +40054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ed272e1a3f3e9935": {
    "title": "1 GENESIS to BNB - GENESIS to Binance Coin Live Exchange Rate - Bleap",
@@ -40150,7 +40073,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e68107b2d5ae8eb2": {
    "title": "1 TAC to BNB - Trump Accounts Coin to Binance Coin Live Exchange Rate - Bleap",
@@ -45326,7 +45249,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "843fac16a47e36b6": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45567,7 +45490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "474d25dcae88a45a": {
    "title": "1 LOOM to BNB - Loom Protocol to Binance Coin Live Exchange Rate - Bleap",
@@ -45901,7 +45824,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7410d8101ed23d24": {
    "title": "Prediction: What Is a Realistic Dogecoin Price in 2030? - The Globe and Mail",
@@ -46248,7 +46171,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ef4ad25898683e38": {
    "title": "Crypto Markets Slide Broadly on Wednesday Morning as Dogecoin Leads Losses - Business Upturn",
@@ -46578,7 +46501,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "7791039800fcf3ac": {
    "title": "1 BNB to ZOGE - Binance Coin to ZOGE Live Exchange Rate - Bleap",
@@ -48052,7 +47975,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "58a5eb54d0ede682": {
    "title": "1 BNB to TENEO - Binance Coin to Teneo Protocol Live Exchange Rate - Bleap",
@@ -48667,7 +48590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5bc9e34cf1b0027e": {
    "title": "EMURGO and Yoroi DRep Have Officially Completed Deregistration; Delegators Must Reselect a Governance Representative to Withdraw Staking Rewards. - Moomoo",
@@ -49876,7 +49799,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "54cde68d21b9c55d": {
    "title": "Cardano Founder Charles Hoskinson Reveals Three Altcoins He Likes for Their Work Against the Quantum Threat! - Cryptonews.net",
@@ -51889,7 +51812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2de4eb20ad18e7c4": {
    "title": "1 BNB to ZSDOGE - Binance Coin to Anonymous Santa Doge Live Exchange Rate - Bleap",
@@ -51947,7 +51870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3d5111d8fd0e2caf": {
    "title": "1 XPAY to BNB - xpayllc to Binance Coin Live Exchange Rate - Bleap",
@@ -53133,7 +53056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d877099607024617": {
    "title": "1 GPT-ADA to BNB - OpenAI Voyager to Binance Coin Live Exchange Rate - Bleap",
@@ -54113,7 +54036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "412bf9edb5c43a81": {
    "title": "U.S. Core Inflation Hits 3-Year High: Did November Data Beat Expectations? - Koin Bülteni",
@@ -54961,7 +54884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c7cd266c1f1f29d9": {
    "title": "1 GRAB to BNB - Grablab to Binance Coin Live Exchange Rate - Bleap",
@@ -54999,7 +54922,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "54e88ccb32dd639a": {
    "title": "Crypto Markets Slide Broadly on Wednesday Morning as Dogecoin Leads Losses - Business Upturn",
@@ -55768,7 +55691,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b2cb4d57bb170428": {
    "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan - Yahoo Finance",
@@ -57823,7 +57746,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b9dfd656710fc7db": {
    "title": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
@@ -58457,7 +58380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "280f97560183ad2f": {
    "title": "Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evaluates Ethereum and Solana! - Cryptonews.net",
@@ -60269,6 +60192,155 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "581c144a2d8b4ba8": {
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOcnBfZkw5dzhFRFg5UlZGblFnOTd1YldaNUxnSnpUcGtGVHc4Y1pRRWoyb2pGT1F5NnQ3QUFHcUhqOTNycjE0OHN3YURIbEh4ZkthT2hpaEgtUQ?oc=5",
+   "summary": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition Cryptonews.net",
+   "published": 1798056303,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798059457,
+   "id": "581c144a2d8b4ba8",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "837334401089569e": {
+   "title": "1 DEEPSEEK to BNB - DeepSeek to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1haVJMYTlnc3V6YlZ6a1o2ZkNRRHNERUktbzkxbTFUT2Z1T2NVYmpHdmJ0RFNrTU03S0xpVzV3aGVPNkJqUjM0X05jNDJpZ01sdkpnaTVoTlg3b0FEMnhBdEk4YWJmUGQwU1lwUDVyalNnckVGanc?oc=5",
+   "summary": "1 DEEPSEEK to BNB - DeepSeek to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798027904,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798059457,
+   "id": "837334401089569e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "e4653ebc2a52b14f": {
+   "title": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQm0telc2aEJabDEzZU5TZ0tIZGc0U0I2bEZrNXo4QnBTTmVIb0RST0kyZ3VWZ1B4U2hHM0diRG83ZEcwcHNPRzF4NmhQLTJiblFjWVc5N09DX29wcVYzdjN0QnZVSUpCTTRZQUFuV3FsUXdDd1E3Tm95UXV2ZFE2bXZCOTQ2RWt5ZkRF?oc=5",
+   "summary": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight CryptoRank",
+   "published": 1798056226,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798059457,
+   "id": "e4653ebc2a52b14f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9010e9f8f5cd752c": {
+   "title": "Convert 0.001 LINK (Chainlink) to EUR (EUR) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tTnVpUHlwanZXRDBjQVJ6ZkQ1QkpCZTU2SFdJak9IYXExeXZYQVdNUjAyaVpsNnA1Z1ZSXzRtWGt0TllNdXdNcXkxQUphdjFpdE5lVUxxZWV6Z3k4TTdLbw?oc=5",
+   "summary": "Convert 0.001 LINK (Chainlink) to EUR (EUR) Bybit",
+   "published": 1797984000,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798059457,
+   "id": "9010e9f8f5cd752c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "71198cdc18fab1eb": {
+   "title": "U.S. Crypto Bill Stalls in Senate: Who Can Stop SEC and CFTC Rules? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQk5RM0wyNTgtZVFYV1p2SlA0TElwZWEwV3QtSHhEem1EUGFudEFPcjNzTzNwaTUxbG91OHFwQlp4eGYxOENIb3pmc01qa1A1WjN5aFlvdmtSajhKTElGNFdKa3lMOTRxNER5OFZhZ1dPNC1hS0JOS1N5WHN4VG1OSGJvM0JFMmFnb0djNGdPem43S0EtQVd2bnozSWNrZ0dDeER4eGtR?oc=5",
+   "summary": "U.S. Crypto Bill Stalls in Senate: Who Can Stop SEC and CFTC Rules? Koin Bülteni",
+   "published": 1798055012,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798059457,
+   "id": "71198cdc18fab1eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a487b3a454765a4": {
+   "title": "Leaving Nvidia? What To Decide About Your Company Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVZ3RTV4OUo0blJwbU1PYjlnU3dTWnZTQlVFOWtxdW5wR0RPWFplYkJ3VGl1bG5pLXcwai02MTZiLVBrVHcwdG9OSU5KZmN5WEIzS0hoTVpMbjZDeWd4a1ZvaFNnSUN4QjgzeWI5bUlhRlRrSG1XVEFRMUlQMldMbGF2dFJfZ1h2SEhFbEpZQ2JJaTRCSkVfSW03UDhlUS0yWVE?oc=5",
+   "summary": "Leaving Nvidia? What To Decide About Your Company Stock Yahoo Finance",
+   "published": 1798057803,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798059457,
+   "id": "0a487b3a454765a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6fc2353dc1d17f0d": {
+   "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January - Kalshi News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zOWs2RWJEQk5na3h5TzhDdU83WXc5OFN3djFxUUljdlJPTWNvSldCUFpka3NRZ3lpd1FMcDIxdUxBblJXYnV1Y3ZRNktBUVFXMGhGLVdjVTFGZ3FFN3hXd3RHUDhTYWFKcFg1ZjV3?oc=5",
+   "summary": "Interest rate odds: traders see 88% chance of Fed rate hike in January Kalshi News",
+   "published": 1798059023,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798059457,
+   "id": "6fc2353dc1d17f0d",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "dddf6561e2be08cb": {
+   "title": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed. - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmFicEhsODdJOTUtM2NPZGFCYklxZzJuajd2cjZwbjRkV3NxeHZUbjJ0aXdIWEVTTGZVbDNFZUVHODEwZVRTMmZWZ3ZibE82RDJmNGFBcVgydHJmUXV5THBpeHZobWMzVDlNcTczQUZwSFVfMHk2WmhQa3JnempraWwzRG5wTl8zdElaaWpZSQ?oc=5",
+   "summary": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed. Yahoo Finance Singapore",
+   "published": 1798040332,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798059457,
+   "id": "dddf6561e2be08cb",
+   "score": -0.751,
+   "words": [
+    "higher",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
