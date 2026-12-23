@@ -16,15 +16,15 @@
    "risk_usd": 16.98,
    "notional": 1191.99,
    "entry_ts": 1798025492,
-   "checked": 1798042868,
+   "checked": 1798043483,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.48,
-   "last_price": 7.643,
+   "unrealized": 2.55,
+   "last_price": 7.649,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,59 +57,6 @@
    },
    "base_risk_usd": 33.96,
    "orig": "papir:111"
-  },
-  {
-   "id": 202,
-   "coin": "LTC",
-   "direction": "short",
-   "entry": 41.47,
-   "sl": 42.05212704236809,
-   "sl_initial": 42.05212704236809,
-   "tp1": 40.596809436447856,
-   "tp2": 40.30574591526381,
-   "tp": 40.30574591526381,
-   "qty": 50.72537961798783,
-   "qty_open": 50.72537961798783,
-   "risk_usd": 32.49,
-   "notional": 2103.58,
-   "entry_ts": 1798034491,
-   "checked": 1798042868,
-   "reason": "sentiment; sentiment LTC +0,05 (0 zpráv za 24 h); trend: cena 41,47 $ pod 50h průměrem 41,94 $; RSI 14: 41",
-   "quality": 84,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -29.67,
-   "last_price": 42.03,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": null,
-   "news_title": null,
-   "fees": 1.051791,
-   "slippage": 0.420716,
-   "funding": -0.211525,
-   "funding_ts": 1798041600,
-   "trailing": true,
-   "atr": 0.3880846949120619,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.7 ATR"
-    }
-   },
-   "base_risk_usd": 32.49,
-   "orig": "papir_graf:98"
   }
  ],
  "closed": [
@@ -12496,6 +12443,65 @@
    "gross_pnl": -9.34,
    "pnl": -10.22,
    "r": -1.0
+  },
+  {
+   "id": 202,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 41.47,
+   "sl": 42.05212704236809,
+   "sl_initial": 42.05212704236809,
+   "tp1": 40.596809436447856,
+   "tp2": 40.30574591526381,
+   "tp": 40.30574591526381,
+   "qty": 50.72537961798783,
+   "qty_open": 0.0,
+   "risk_usd": 32.49,
+   "notional": 2103.58,
+   "entry_ts": 1798034491,
+   "checked": 1798042868,
+   "reason": "sentiment; sentiment LTC +0,05 (0 zpráv za 24 h); trend: cena 41,47 $ pod 50h průměrem 41,94 $; RSI 14: 41",
+   "quality": 84,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 42.03,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 2.118346,
+   "slippage": 0.847338,
+   "funding": -0.211525,
+   "funding_ts": 1798041600,
+   "trailing": true,
+   "atr": 0.3880846949120619,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.7 ATR"
+    }
+   },
+   "base_risk_usd": 32.49,
+   "orig": "papir_graf:98",
+   "exit": 42.05212704236809,
+   "exit_ts": 1798043340,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -29.53,
+   "pnl": -32.28,
+   "r": -0.99
   }
  ],
  "equity": [
@@ -14509,14 +14515,14 @@
   ],
   [
    1798042868,
-   1769.42
+   1765.88
   ]
  ],
  "next_id": 203,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798042273,
-  1781.7
+  1798043483,
+  1765.88
  ]
 }
