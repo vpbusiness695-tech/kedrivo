@@ -1,144 +1,5 @@
 {
  "articles": {
-  "f34568961872ec1a": {
-   "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
-   "link": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/",
-   "summary": "Binance’s new USDC gold perpetual can shrink a shared margin cushion even when the Bitcoin contract’s mark price holds flat. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797856813,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797856869,
-   "id": "f34568961872ec1a",
-   "score": -0.716,
-   "words": [
-    "liquidation",
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "179f443540303354": {
-   "title": "JPMorgan Halts Tech Work to Counter AI Hacks: WSJ",
-   "link": "https://thedefiant.io/frontier/ai/jpmorgan-halts-tech-work-to-counter-ai-hacks-wsj",
-   "summary": "The Journal also reported that CEO Jamie Dimon told some executives this fall to prepare for cuts to nonessential travel.",
-   "published": 1797856482,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797856869,
-   "id": "179f443540303354",
-   "score": -0.691,
-   "words": [
-    "fall",
-    "halts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "699d5bca98226b06": {
-   "title": "IMF Rejects Bitcoin as Money, Likens Crypto Payments to Barter - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjNGbWNQZE9ZMC1aNjdhN0xXRi0xNzg3TTZwankxcS1GejQzWW8yZlFoai1DTjVpbm10RG80Yld6VDJZU3BnMG01TFM1VHFDT0hkd2l1LXh2bzIxeGN6QVZLNkpndVpHNnRNZjBPVjMzNGFrdU5lbTMyZWdDMVFNeUR5RGwwT0ppb3dhZGs1QUUwQ25LaXluUG9PclJoWHpj?oc=5",
-   "summary": "IMF Rejects Bitcoin as Money, Likens Crypto Payments to Barter Bitcoin News",
-   "published": 1797856662,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797856869,
-   "id": "699d5bca98226b06",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "70fbd1f8af9e0bce": {
-   "title": "Dormant Ethereum Wallet Moves $152M After Six Years - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNm42cXFsNy1aZmRyYk9UdmF0SFdrU1p4aU9ZWS1SX2JraFZVaTNmRm5JcktOTlN6bFVsOFhYb3I0T3htS09DVlFxd0F0cEJiN0diZGlLYTlSTUpnM3Z6dkNuYmpoZmlnQWNoQ3pudmw1TVNPZEY3WVdjMlItOFZpMmlCN2w1ZlpyWFZKaGNVLW9aVkxFM29SX08wRVdVTXZodDc5STVSdE1WVEpGaUVhXzl2UU5JVFE?oc=5",
-   "summary": "Dormant Ethereum Wallet Moves $152M After Six Years Bitcoin Foundation",
-   "published": 1797856627,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797856869,
-   "id": "70fbd1f8af9e0bce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "08541bed762ec45b": {
-   "title": "Kakao Pay, Coinbase to Develop Won Stablecoin for Global Payments - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSWEI3LUZSUnFSMDY4VEozWnJ0QndnOGhmNUtobzIwaW5yWTJFdUhZQ3dmVGl5V2N1Z0Itc3FsQ2hLOUpoSW50UzQ4azM2R3RyeWU5Xw?oc=5",
-   "summary": "Kakao Pay, Coinbase to Develop Won Stablecoin for Global Payments bloomingbit",
-   "published": 1797856317,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797856869,
-   "id": "08541bed762ec45b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "037fc032d68b6d99": {
-   "title": "Trump says he still wants to fire Fed's Lisa Cook, citing interest rates - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tVmF3SWdsWExnZ3hrSlVtZjVBWUNwMThSSVM0eXE0eXN6X3RDRFluXzNGMERxVlBGN2R0aTdzd2JycUgwVnNOeTVqeE1wcTZPTzQ2dVhNcjFCdlNjREVjTVF0LXFsOXFJZkgxMzBR?oc=5",
-   "summary": "Trump says he still wants to fire Fed's Lisa Cook, citing interest rates Quartz",
-   "published": 1797856341,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797856869,
-   "id": "037fc032d68b6d99",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "59cae07f16299906": {
-   "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbklvbm9aMlFJTkxtSzVqNHJWbHFoMWNkREhJclhLS0k2Slh4WE84R3RSR01uUThYYWpRbGFVc21nVjRpdFRqenRCZ3l1X1NGUGVaYS1tRndlX2ZGQUJiUVh3SHBQcTkzbmxBY3BHc19USlZENFVoWWJkTEpxYTZkTzRzZU0taklQVXRINC11OA?oc=5",
-   "summary": "How a gold loss can push Bitcoin futures closer to liquidation on Binance CryptoSlate",
-   "published": 1797856813,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797857470,
-   "id": "59cae07f16299906",
-   "score": -0.874,
-   "words": [
-    "liquidation",
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "c0374c19647bf1fc": {
    "title": "A reported Doge.gay bridge exploit and Bitcoin'... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUdlMVNKaWlMWGJZMVZiNXQ0bkJpdVZvZW4tZHZyS1ZPTGN6YmkzYTJNcXR2a2NCWjlvemJxejVISExiX3I1ZFdtMGNuTHZNM0lPQWQzWWoxUXRiMVZCNWE4ZjJ6SmtXRTl4aW4zSG1CR2dPZnV6NTJFUzVMVmJUd1N1RWtLRTA?oc=5",
@@ -195,23 +56,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c10edd724c5526f0": {
-   "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMTNGckhjVzhPWHJ2VDFIb05VYnZhYUxGT3BhZkdfZnZHUXI0bDhadlNyaC03WHFJVUdoUHZkei1xWGVtQVVWaDR5cEFGa1BnZ2ZsaGNNMjdDdnNMUUZjUzVsblozUERKVDRvQ2puU3ZVdkthREJ4Yk50UXhiMEk3dTlZYnhCOFNrQkdkaEpkc2FUemM2ejR6V0tyRHhFSHRPN3lycWktN19nM0JsaWw0Ql9iMkNOLUkyQzM0cEg0X0Qwb0k1SzVhT0pSc3k2ekhvbExNdjZ2emt2WEVhWnB0VGE0ZlQzUFVKNHpyelg5QVlUMDlqVWtIRFVxN3IxZTZHaG0wT3o5c21lZw?oc=5",
-   "summary": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 The Motley Fool",
-   "published": 1797856862,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797857470,
-   "id": "c10edd724c5526f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "37d5d46ca4e84ba2": {
    "title": "Tesla and Nvidia: shares jump up to 12.6% in Big Tech rally - Opening Bell Daily",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHdOQ0RJMjE4bDZncnNxN2xrQjVqQkJ4ZDY2SjIxMEIxSHF1UWZFN24zUkVDa2ZRTDZnT2tyeTYyRVo2RWpEb0Y2b1J4YllmM1VZb214U0hWU2xqWm4yLUVib3RMRkNYT1RWY1Z4V2lLT0twUzRkVDUwUGVyblNXNg?oc=5",
@@ -229,25 +73,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eccd30c61a1fd550": {
-   "title": "Gold prices decline amid expectations of further Fed rate hikes - AzerNews",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WcVRkY1JSYUgtVDNIMms4UkRILVdlWEU5aXItZFBoczFjOTRKTlI0VTkwdXVmQ0VhR1REaWpiZUQwQ0dURUdfOVUwZ2kwVXZTUDNpcnY0MA?oc=5",
-   "summary": "Gold prices decline amid expectations of further Fed rate hikes AzerNews",
-   "published": 1797856380,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797857470,
-   "id": "eccd30c61a1fd550",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -1243,23 +1068,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3ff8e8d948ca531a": {
-   "title": "China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVnF3ZWMyMmtGT2JZam82TmlpUEliOHNKZlVTLUJxcE5fTERUZ3B6STBKODZpajRUa2l5NmVDeHNGVnFBVU9ycmtUNXMxenZwOWNIY2VmSko2VFJ6ekZBQWc5cjdMcGZHT0Ffd0pXRl9VRWxkbWJZaG5GQU9Nc3c5WnN3UE9uNFJlMlBYUUxiNncxd2ZEUWc?oc=5",
-   "summary": "China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine Yahoo Finance",
-   "published": 1797856590,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797860460,
-   "id": "3ff8e8d948ca531a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "da99eef486bd53a6": {
    "title": "Jefferies Has a Surprising Message for Nvidia Stock Investors - GuruFocus",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEwzSzRwMDdTTmQyVHRqOVllX19UNjB3UmlqcmZqdmViaEZfNHRkVlZEWVRCUjlTczVJTVdVR3E4Zm1pcU54S0NLbkJqNHNQOXMxNmFCSm1jR3JoRWNUbHR3bjl0WUIzLXlUZ09XWllla2xyNl9HbGRPLWV5NDFwSVBISW9BOVlhUlNTckZpX2VmR0RCSFBkZ2xYQXlwNm91R0E?oc=5",
@@ -1439,25 +1247,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "2395c6d2c1cccb51": {
-   "title": "Current price of Bitcoin for Dec. 21, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wWDNybnk5SlJxVHUySWhfNTNfQWUzTGZOc3lvT1B0SXJMQzhVd29RcXk0X2owWU81R3JhTTRvMTZiZzBPdDh2OTN3Z0ZaYzBHNWdsaDlUSTU2M196bHZfSnE1SEVmTDA?oc=5",
-   "summary": "Current price of Bitcoin for Dec. 21, 2026 Fortune",
-   "published": 1797856411,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797861070,
-   "id": "2395c6d2c1cccb51",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3b5f51d2c905db3f": {
    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase - Yahoo Finance",
@@ -8792,23 +8581,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8540e4f364a04a6b": {
-   "title": "LCH completes tokenised collateral pilots with J.P. Morgan and Euroclear - The Fintech Times",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXlqb3RhVDZ4LXNFTHVKTHFsOGVHMmVuQ3NWblREUFFndkdUN21TaDRIVEx3eWhTYlplU2xYWC1jdEtTR0FLX20zMm54RVVRMnhPbzV3ZXNXUUkyN2xZOUQtMDRUOXVhVVl1MVF3Vl9jdVRYTEQzTXhXWG95RWlVU3dxaGcxVlJqMDJHenRvY09sd0N2dU0wcG93RzlzZnlIM0hWOHNkQ0RlTXpYNHgyZUtZdmthZw?oc=5",
-   "summary": "LCH completes tokenised collateral pilots with J.P. Morgan and Euroclear The Fintech Times",
-   "published": 1797856484,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797878464,
-   "id": "8540e4f364a04a6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "32ef964c74ec17ca": {
    "title": "Pompliano Warns AI Industry Is 'Speed Running' Crypto's Regulatory Capture Playbook - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LdlBQeGFZdk15cGp4aU5pVU9QMk5jLUs2Qll6TWtVd3JjX0NmczY5Ri1pWXViLXN5ZHctRFlieHY5bmFYQ3hONS0yS290M0JSTTYyMUIyTXlOV1BPMmtPVjZibENQRU9vRGZ6ZF9GcjJJLWVhN0E?oc=5",
@@ -12836,25 +12608,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "a9c6d5d1d33baf76": {
-   "title": "Bank of Maharashtra Cyberattack: Should India Turn to Bitcoin? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYXJKNmxlRzBjTEVLTEZDeEgwTkdxUDRmbm0yQmQ0NGtaMnFULUdkYnZMcDl2cGlXS2RjOS11WElLTXE1aDUtQVdrOXl5Q2xick9EMUxMZlRwN0Zpa1JHWWNveGloMmZWN2tDMTU1TmJ6NnBoQi1yOG40N1ZqTkpuR1JvMHEyUUdZcHY0?oc=5",
-   "summary": "Bank of Maharashtra Cyberattack: Should India Turn to Bitcoin? CoinGabbar",
-   "published": 1797856380,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797891693,
-   "id": "a9c6d5d1d33baf76",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "654066e0640cc08b": {
@@ -53387,7 +53140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ed272e1a3f3e9935": {
    "title": "1 GENESIS to BNB - GENESIS to Binance Coin Live Exchange Rate - Bleap",
@@ -53406,7 +53159,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e68107b2d5ae8eb2": {
    "title": "1 TAC to BNB - Trump Accounts Coin to Binance Coin Live Exchange Rate - Bleap",
@@ -55731,7 +55484,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0bc2e33d123a6149": {
    "title": "Volatility Shares Plans 1-for-10 Reverse Split for XRP ETF - TOKENPOST",
@@ -55786,7 +55539,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "96944411e2ffbaf8": {
    "title": "Gold holds ground ahead of US inflation data - ET BrandEquity",
@@ -57239,7 +56992,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "467f4eb7de950d9d": {
    "title": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports - Yahoo Finance",
@@ -57925,7 +57678,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d5a97c2e1eb3fa67": {
    "title": "Consumer confidence tumbles 10 points in December as inflation and rate fears bite - InvestmentNews",
@@ -58582,7 +58335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "843fac16a47e36b6": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -58714,6 +58467,167 @@
    "words": [
     "hawkish",
     "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12b38cd2e7a7ae40": {
+   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+   "published": 1798029044,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798029674,
+   "id": "12b38cd2e7a7ae40",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86e1ac2fef4d386d": {
+   "title": "XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWNzYXVGbmI1a3hGVlVvN2YxN21PMFNMZ05LZ183aFJscnpfQ0l0WV9nd295cUlRZ3V2bUpWaFc3ckxKYXdzanNINl9La01JenlZbmNrbmNQYlZONHppZEpHUUdON0ViN0pDQ3I1VHNZOHhvSmF0b2gzWTMzZklaZ0U5NHlES0NHbTRIOExmcUQ1aUxkMzZOa1Qwa2RyV1dxdmhuRU00OXFCOU1ZX1E?oc=5",
+   "summary": "XRP price news: What next as Ripple-linked token falls 19% in a month CoinDesk",
+   "published": 1798027741,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798029674,
+   "id": "86e1ac2fef4d386d",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f2296e28056dd40": {
+   "title": "Bitcoin, ETH, SOL, XRP 2027 Outlook: Why Bitwise Sees a Recovery - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS2xYUDlNR3BzdUk3U2xLdW9MWUkybmRSRGsxRE5xc3l0S1ZiTTBTOWlDdHlJTmw3YlBGQkxkQ0gxRVpIQ0Z4VDZneUUzYjQ1Z3R6ckhRbXpCTHE5ZkliRDZnbVpwMTU3MlJxVEkwOF9rcHNqN1dWT19wOWF6a0lVR3JGNXZEUllDcW5GZF82QzlQOTQ3LWt0b0IzOWJLM1FlTVJqUFhfdENpZFRqLVhjVkszdzB2VHlaNlIwRU0wdw?oc=5",
+   "summary": "Bitcoin, ETH, SOL, XRP 2027 Outlook: Why Bitwise Sees a Recovery Benzinga",
+   "published": 1798029375,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798029674,
+   "id": "7f2296e28056dd40",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c001f3c338d2e87": {
+   "title": "SBI Equity Strategy Token Moves to Solana - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3c1JwSlpHQkdwTzIxdi1xZU5fRkJyMXc1UjRFenFoaXBqT280RU52eXdENjAxOXhwa1ktbUVYOC0wNVBXRUwwcXV3QXJiWXg4TWhEeA?oc=5",
+   "summary": "SBI Equity Strategy Token Moves to Solana Cryptonews.net",
+   "published": 1798029547,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798029674,
+   "id": "1c001f3c338d2e87",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a71391dafb02d414": {
+   "title": "1 MIMIC to BNB - Mimic to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kSERCaUY1ejgyNFNWVDQ2by0zRE4tQU9CdE9TNERaLTZyNzRhZF8wQXZVY01TcXZKWkVzcVdaLWxfaElpV1ZzZlRhb1p4NHczNWFBQ05jcVFNamxSZk4zTjg3Z1poOTctbzYwSTZ4ckpzQQ?oc=5",
+   "summary": "1 MIMIC to BNB - Mimic to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798026169,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798029674,
+   "id": "a71391dafb02d414",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "474d25dcae88a45a": {
+   "title": "1 LOOM to BNB - Loom Protocol to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ObDI0WFRXYUpnUEpZNVhzTGlRcFJWM2tXVWtGWG4wNUdNQWV1Y0REeng0MlJ2ZkZOenJRTmdibVpQX1pLaGpKNkJfOHRWSGxscHpkakxsWmxUZlc0SEwwNThvTmdneVE?oc=5",
+   "summary": "1 LOOM to BNB - Loom Protocol to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798026330,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798029674,
+   "id": "474d25dcae88a45a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bfedde9892fea91": {
+   "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDVlQVNNdDVVR3ZxYV83c0xRZm9VbF9CSWFpWGlIOFZsN0lQQ0Z3LXRSUjJGcXk0Z1FjUlV5RG5IOTY5em1UUkQ3dUZwbGQ3aWFEX0lMQS1ucV9JSmg2OFloY2FKaUhNM3BDbkN6WXdPSzBfenFyTDFDanVySEM4STFWNVNwX2dpQllxS2FHbDBlWnl3TEt2WlRveTJzYlBNZXB3bXFPNS05Z3pSZ2tJQjJXd1hsWE9CV1BJTnVFZTI0M04xUkJNckZoUlJFMEREMEpMc0RoZGpta0N1emNJV1kxRG1zcEhHcGJBR1BLRG03QQ?oc=5",
+   "summary": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. The Globe and Mail",
+   "published": 1798023905,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798029674,
+   "id": "4bfedde9892fea91",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1d3a7a9ccfb5b773": {
+   "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFNKTjZPdWRTRko5M0Z6b2Z6RVVBaklHbko4UzJ1U3BLWUpqZ2s5NENiQ0NsRU8zd2lmWGZqNG9SUGwzUkRTc2tMZVA0cDl2SHBPQ19mUndWWkVzaXpyMFB3aHB2dllkbHVDbml3THM1R2Z0U2RCeFBWSVVucllNaWNEbWNrNHo0YUVYalpPSmZWTWFFNnlENVJEVjhTdHRBTnQyd2F5RWtuclZfNTFWMmxhc1lCVDNoY0tRaUtNRUlMYnA0QUE5TE9tOGxBRnM?oc=5",
+   "summary": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate Forex.com",
+   "published": 1798024341,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798029674,
+   "id": "1d3a7a9ccfb5b773",
+   "score": -0.809,
+   "words": [
+    "recession"
    ],
    "coins": [],
    "macro": true,
