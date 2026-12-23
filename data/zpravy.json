@@ -1,116 +1,5 @@
 {
  "articles": {
-  "0b15044c3368bf09": {
-   "title": "OpenAI Details Tighter Controls for GPT-6.2 Cyber",
-   "link": "https://thedefiant.io/frontier/ai/openai-details-tighter-controls-for-gpt-6-2-cyber",
-   "summary": "The model outscored its predecessor in OpenAI’s cybersecurity tests. Access through OpenAI’s API and Codex is limited to a vetted subset of Daybreak Red members.",
-   "published": 1797885832,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797886258,
-   "id": "0b15044c3368bf09",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aec1b73171563d70": {
-   "title": "OpenAI Rolls Out GPT-6.2 Cyber to Select Security Teams",
-   "link": "https://thedefiant.io/frontier/ai/openai-rolls-out-gpt-6-2-cyber-to-select-security-teams",
-   "summary": "OpenAI says the model patched a router without the original source code and verified the fix on the device itself.",
-   "published": 1797885809,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797886258,
-   "id": "aec1b73171563d70",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ad73936f6cbdd86e": {
-   "title": "Anthropic Launches Claude 5.6 With Wider Research Blocks",
-   "link": "https://thedefiant.io/frontier/ai/anthropic-launches-claude-5-6-with-wider-research-blocks",
-   "summary": "Opus 5.6 led Anthropic’s released models in its tests of offensive cyber capability. New filters can send legitimate research requests to older models.",
-   "published": 1797885766,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797886258,
-   "id": "ad73936f6cbdd86e",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9e4820b203c7b4c": {
-   "title": "Mistral Upgrades Voxtral Speech Models at the Same Price",
-   "link": "https://thedefiant.io/frontier/ai/mistral-upgrades-voxtral-speech-models-at-the-same-price",
-   "summary": "Two Voxtral 3.1 models beat ElevenLabs’ Scribe v3 on a 21-language transcription test. Mistral offers the upgrade through EU- and US-hosted APIs.",
-   "published": 1797885690,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797886258,
-   "id": "f9e4820b203c7b4c",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c796c503700fd9f2": {
-   "title": "LINK repeatedly failed to close above $8 over t... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSEtnWXJrNXl2a2JBZ2IxbjF4VXYzbTNSRUdHY1lNSmVqNEF1djZWS1RNTGpEOEhUNmRkZXdiS2hRZ0NmMF9OVnNGUkNqQ2tZd256VHo0d0JaaHRzX0FCdGQ4Qlp0SnVIVzJiMk94allPdENoZ1EzbDcweDI2blBhaE84Q3g?oc=5",
-   "summary": "LINK repeatedly failed to close above $8 over t... Pluang",
-   "published": 1797885786,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797886258,
-   "id": "c796c503700fd9f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab4e29e55b662202": {
-   "title": "Chainlink rose nearly 13% through Dec. 20, but its value against Bitcoin fell over the weekend. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0Q4RTJiTEV2WEk1TGFscW9lcXJkNzBodEs3djhxbTNpZ01FeTU2bm5QaDNEeVpzaDAtcUp0QTh1S25KQjJhSjRsSENsSGRWaG9BZ2o0Vkg2a0ltSFJNVkp6Rm1CdEJDNjhkZm9GOGdJTDNmTllCT3p3WWk0YkVISEdKMGxqZnJJNXNIR3pyc1JYV0JJZkFRODJuTQ?oc=5",
-   "summary": "Chainlink rose nearly 13% through Dec. 20, but its value against Bitcoin fell over the weekend. Pluang",
-   "published": 1797885789,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797886258,
-   "id": "ab4e29e55b662202",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5baf4e161750231e": {
    "title": "Nvidia GB300 Leads Kimi K3.1 Pro Power Efficiency Test",
    "link": "https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test",
@@ -144,27 +33,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb29fe3ebb95b90c": {
-   "title": "Solana speeds up quantum-safety timeline to February 2027 - www.thestreet.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTHV2QmxCLWVkaU5QZldCQVp4WmpuUm51aFpKTTRSVEwyYlQ4VFZUZzAyTjBEVEpQVTEzeENWelNfdDl0dUI2WjNHMFlLenA2Mlp6OFljSmxxSk12MGk0X1B6ekNUazlycWkwMzRaMm91NjhBVVpNUUlwMDN1cjBZejNnR0pLTVJoMUVyNndURWF4SFRxNmxHNnd2NlF3Tm5tTllv?oc=5",
-   "summary": "Solana speeds up quantum-safety timeline to February 2027 www.thestreet.com",
-   "published": 1797885741,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797886901,
-   "id": "eb29fe3ebb95b90c",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -552,23 +420,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd107f906ba260e3": {
-   "title": "2 AI Stocks Canadians May Prefer Over Nvidia - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JVkVxVHYwS0FacjJxdHEzVURDZVM0VXo3dXVWSGhjMk1sVUUyX1dnN3RvZ3dsYUJCUGc3UmgxRmQyUEZIVVpPb19wMEhxZWt0M0FtZ0ZyN1FDbjVUNUpja0RNZVdHMkhYT2oyNkpraWFkOGZqb3R6YUV5LTZYMjg?oc=5",
-   "summary": "2 AI Stocks Canadians May Prefer Over Nvidia Yahoo! Finance Canada",
-   "published": 1797885900,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797888692,
-   "id": "bd107f906ba260e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1572,25 +1423,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8489293acb9acd14": {
-   "title": "XRP Options Traders Price In 90% Bigger Move than Usual - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFFHMFN0RGlTUG1QeGdEZDR6VGRsNHF4MldVaktWN3hCQnRnREQtbThpa05uankxZVAzMk5MaXJnU2xrQ19TVHhqVEEyeVlKQlBJZWJhc0xTYWx6bnNQZ3VHVFVCU05fajNmUXNvTmYxQkk2WU8ycEFVVnZlRjBuU2pndmJyRExscEd0YWczbDlISWszWXFHVHpIWjVaRHBxWEdlX3pQajNlVW53WGM2QnV3?oc=5",
-   "summary": "XRP Options Traders Price In 90% Bigger Move than Usual TradingView",
-   "published": 1797885869,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797894102,
-   "id": "8489293acb9acd14",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -8265,25 +8097,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d619ac651fb35dcd": {
-   "title": "Ripple CEO Brad Garlinghouse Scores 98% on AI Test as XRP's Role in Payments Scrutinized - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBweXhPWUxteFhUU1RCbE4tQllyV0lvS3hYMUM2bVM1c2c3UGs3dElrQjdTS0dINktsWnF1NUJHWTdZZE5jcXI3Z3ZfSm5wTDk5eTlfUlFneVQ4T3k5bnFOdEktN2QyOEFRSVJ2cGIwM0FGbkUxV0E?oc=5",
-   "summary": "Ripple CEO Brad Garlinghouse Scores 98% on AI Test as XRP's Role in Payments Scrutinized BigGo Finance",
-   "published": 1797885854,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797926492,
-   "id": "d619ac651fb35dcd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -25309,23 +25122,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7b0bf4efff24a198": {
-   "title": "SEC to Scrap Two 20-Year-Old Stock Trading Rules: What Will Change for Blockchain Platforms? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjVnTTdJTDV6WTc1azNmOW5YVkxPLUY5SlhRRW1YelcwNno2cWhRZnNneWoyTlNtY24tWmdsTEEyb01OdFFQQVplc0owTTNfcVFSZWgycUZYMGx2VzVnRWduNmU3WG9ZUHVNNnJKV291a2ZfUmEyaXVhWGpwMWlBQTYybEdNSXdoa1d1S0NGRkhXWTVfNmpCRlduUnhDYmFMZkJNVmVPZE1OODZrUnlnbk1zQTNoUnlBdGZERFMxY0g3bnA3OEx1Yw?oc=5",
-   "summary": "SEC to Scrap Two 20-Year-Old Stock Trading Rules: What Will Change for Blockchain Platforms? Koin Bülteni",
-   "published": 1797885988,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797964289,
-   "id": "7b0bf4efff24a198",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7dbd5b2e2da40e8f": {
    "title": "SEC Rule 611 Repeal Could Spur Competition With Crypto Markets - BlockTelegraph",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaEpxV1VYaHBhVzBDdGpvNHJRRkRpaVJSc2s3MlFHcV8zbDB0N2JmVndBb2daZkd0NGgyVzg0UnY2bEUzU0EzNklHSndYN2t3RGxCaGlrODdkSDZQRnlia0NlbkFrZkZMUlpOYVNVRlVITTJQTE50WEtWaWUtRk9RYjFkV2l3RkZOVlJV?oc=5",
@@ -27361,25 +27157,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "709ebe3a92a385a3": {
-   "title": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCZkR3Si1yd29HOGVqWE50MHh6OWdHUjBWajl3MjF1Z1p6NmhtNUN5Tk5HQUJ6dnZCSWlYS2hZbm5VdXpJZjFrWUxHbHl5UmpvM0dDcVZ4RmNuNzIxckNXVmdIRlhxQnNtUmt2MEFzNWJ4NXNO?oc=5",
-   "summary": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach? CryptoRank",
-   "published": 1797886190,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797970867,
-   "id": "709ebe3a92a385a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0e2a24a142898b67": {
    "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1c1OXdldVhCaE9CRDdZblprMXRZd0JDdTJ4QVp1bjN1RmNUdHNsWGNsQU5jeHdYcUIxQ3hVT09Ic3BXX0x4Wm9VNkc0SF96SGVaTXNHdlBxNjItNUpycXhnVXI0WGsxSUhDYmNTbHg1aUtkOURVaEhUdnZOTk41OS1zbTFUSXJiMTNqVWFudnNnMW1ISGw3M0Y1ODViMVExanNfZDdhMEdZOVE3VWtGYWJ6eHROLVdWd3c?oc=5",
@@ -28496,7 +28273,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e14ebbaa8a961b61": {
    "title": "Will the Fed raise rates in 2027? Its own forecast shows two more hikes, and most big banks agree - Nacionale",
@@ -28805,7 +28582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f296b70628f53f31": {
    "title": "Bitcoin's rough ride this year - CNBC",
@@ -29370,7 +29147,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "796e542ae4851d17": {
    "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
@@ -30739,7 +30516,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c85215117b89ed91": {
    "title": "Bitcoin rises 6% to $47,580 - The Lufkin Daily News",
@@ -31754,7 +31531,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "850daa905d9462f1": {
    "title": "Why Is Bitcoin Going Up? Bitcoin Jumps 7% - Bitcoin Foundation",
@@ -32103,7 +31880,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "75c2874b6106923c": {
    "title": "Dogecoin led five crypto perpetual-futures mark... - Pluang",
@@ -32558,7 +32335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "aad00ef95b23453a": {
    "title": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave - Yahoo Finance",
@@ -33597,7 +33374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "86c256c88cd2292c": {
    "title": "Eleven Solana tokenized funds received independ... - Pluang",
@@ -35356,7 +35133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f234a80761cde719": {
    "title": "3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - BeInCrypto",
@@ -44189,7 +43966,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "9bd1a1d5bf413bb1": {
    "title": "Nvidia, Anthropic, KB Home, ExxonMobil and More Stocks Than Explain Today’s Market - Barron's",
@@ -44873,7 +44650,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "631f1ecfb7b0ff3e": {
    "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - The Globe and Mail",
@@ -45178,7 +44955,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "c42098fefd3d5bca": {
    "title": "Binance and BNB Chain Sign Digital Asset Pact With KGI Financial Holding - TOKENPOST",
@@ -46543,7 +46320,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "d56bf246ae616917": {
    "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
@@ -47437,7 +47214,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "50e316d6a2c6a723": {
    "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
@@ -51010,7 +50787,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "271b23f531d663ed": {
    "title": "Forget Nvidia. These 3 Stocks Offer a Different Way to Cash In on the AI Boom in 2027. - Yahoo Finance",
@@ -51274,7 +51051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a76bef1bc078bed": {
    "title": "China Moves to Expand Bitcoin Mining Ban to Equipment Production, Sales and Repairs - bloomingbit",
@@ -52249,7 +52026,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "2eeeaef2fd9b1dc6": {
    "title": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock? - Nasdaq",
@@ -53999,7 +53776,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "6f9059703db13032": {
    "title": "Nvidia CEO sends clear message to stock investors on comeback - TheStreet",
@@ -54990,7 +54767,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "eb0ea2ac806ae264": {
    "title": "Fed's Favored Inflation Measure Shows Prices Climbed 3.8% Last Month, Above Central Bank's Target - U.S. News & World Report",
@@ -55389,7 +55166,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "5c3e4bc48a34fd9c": {
    "title": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027 - Investor's Business Daily",
@@ -59181,7 +58958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f07936c205f0e149": {
    "title": "'We Got GPT to Run on Ada': Cardano (ADA) Founder’s ‘GPT-Ada’ Joke Backfires With Crypto Holders - Cryptonews.net",
@@ -60240,6 +60017,259 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "fbb0f6a8b4bd659c": {
+   "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
+   "link": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
+   "summary": "",
+   "published": 1798058475,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798059068,
+   "id": "fbb0f6a8b4bd659c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52a93dd290b3554d": {
+   "title": "Bitcoin Faces First Back-To-Back Annual Losses: What’s Different This Time? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY1Q3WlpVSlZYTERqakdmVm5BSjdpNHMyUVU4MzZZWnZQd1R1Ul9Vd0lPWUFjVTVDTWhWUDQtb1M5aUZCZHVuOGoybVM4cndtdjN1X2UzRVRaZFQ4ejJnbVB1UlVuUEtDSURub3hadWpsLTJmTjNndWwyemw4YllhQm9hM0JheVVMUExiUHVZRGR0T0pRR3FGc28wYkdIX0xtcE5HLWlsWUUxeWVUNGpkSy1KVG05bXJtSFp6TE1JcUQ4X0x5ek0tenRUYnZzbTA?oc=5",
+   "summary": "Bitcoin Faces First Back-To-Back Annual Losses: What’s Different This Time? Benzinga",
+   "published": 1798057806,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798059068,
+   "id": "52a93dd290b3554d",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce9cc59e6ecbec6a": {
+   "title": "Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVU5bFF0djhDNTVLVUNhZGxqbGV3Mk45bjk3WVB0MnFQUUNPNVJyZnQ5OVNMTkVqRnRoeU5Tc09qdHhxSDdyQjZOYS1ZNEJJaUlPUjRESVVHSVVEUWFzRkdoOW9sZHpCNE44Vm1mejdKZWtfQnpyeDRWSkhUdFQ2cDdFRmVxSVIwbkQtQUFQd0tBY2s2TW5uNVhOTW4?oc=5",
+   "summary": "Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security Yahoo Finance",
+   "published": 1798056365,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798059068,
+   "id": "ce9cc59e6ecbec6a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49fbcaf50a7ef745": {
+   "title": "XRP Ledger targets Q1 2027 for post-quantum vote proposal - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Id2NWNFhhYzRTVHlmVGk4RGdxMVZab1lRclIzNkpCQXVrVEtvLVBQUVNxTDh5bS1McVNES1lwdlNHaXpPUXhqVWl1U2x2V2N1QjVVdng5TDRWNjZVeFNUYVFJLWpPcG1F?oc=5",
+   "summary": "XRP Ledger targets Q1 2027 for post-quantum vote proposal Crypto News",
+   "published": 1798058823,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798059068,
+   "id": "49fbcaf50a7ef745",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f32bc01edef048fc": {
+   "title": "Why Is South Korea Tightening Crypto Rules Now? A 2028 Global Review Is Coming - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xVlh5Wkp3Yy04ZEd6VVdsWlgzR21RT2szUzJoUWE5NlhfSEVvRUwxb1Z5cU8xc0ljX0NOVFNoaWZVMVNtWkNTdHBiTmdGWk1HMzZLT01qTk1ENGVtRFZ5ZjcyTHpPWnhZUzdhQUlpNEllMENvNXc?oc=5",
+   "summary": "Why Is South Korea Tightening Crypto Rules Now? A 2028 Global Review Is Coming BeInCrypto",
+   "published": 1798044624,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798059068,
+   "id": "f32bc01edef048fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3d256582ab4aee69": {
+   "title": "Bitcoin Slumps 50% This Year as War, Regulatory Uncertainty and Quantum-Computing Threats Deliver Triple Blow - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uTkFjTTJkU0FhX1ZpNHpFdXBnd3VlZmxqODd4RUxFSkVjNmZ3eWw1QU5ZU1ZuWm9PVWc2bENGR2Fidk1wLU5sT2FQV2lULV9FRzJwQw?oc=5",
+   "summary": "Bitcoin Slumps 50% This Year as War, Regulatory Uncertainty and Quantum-Computing Threats Deliver Triple Blow bloomingbit",
+   "published": 1798057655,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798059068,
+   "id": "3d256582ab4aee69",
+   "score": -0.96,
+   "words": [
+    "slumps",
+    "war"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6364bbacd5f2382d": {
+   "title": "US Treasury reportedly issues final rule on state stablecoin regimes - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaM0JUZ3VlNkRnQkNkZldIeVBiVVZOTURDTFJKbV81QjVGZG1ETGphNk5QRVIzeFR6SWNGcUt3T0NadGNUV0F4U3kwTnpjem5JcGZONGdySE1UQjlMQ0lZbmh2TGxscEFicE4xdjhVNVJ1V2xWeWVQaEdHYTM?oc=5",
+   "summary": "US Treasury reportedly issues final rule on state stablecoin regimes Crypto Briefing",
+   "published": 1798051231,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798059068,
+   "id": "6364bbacd5f2382d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a9fb542e45de059c": {
+   "title": "South Korea plans new AML rules for digital payment tokens in 2027 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xTGZQQk9Wd293OWc3SXhxM3RIblp4UUt4UjFRc19kYUZvMGg1ZVdTZjgzamZmRjNRWmcxMUFvN0xOMkxaRzlldFcxX0MyS3kwOENWcUxwcGpTazZRbGJERV9pcVhjZlBRZTlnWVlnSklqZ3FMbm9GZy1B?oc=5",
+   "summary": "South Korea plans new AML rules for digital payment tokens in 2027 Crypto News",
+   "published": 1798014253,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798059068,
+   "id": "a9fb542e45de059c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe0935d80ced49fc": {
+   "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclVERkoxV2VMSGlhX2JLcWtUT2pzUnpIdndyRW1Yc2pfbGpiZnVnVExfTlI1SUNLT0pBdTNadG9XMEpmcEs0UlY1aUxOWEh5ai1XYTloemI0dU9nYUt2UDNOMWc2dWNtclRXUXh2R082bVRwRUNoclB5bUVnM3VESC1vZU5kVUEweWRlZjFVMjhOZw?oc=5",
+   "summary": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value Yahoo Finance",
+   "published": 1798056227,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798059068,
+   "id": "fe0935d80ced49fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6cd5d50db49b86a": {
+   "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5",
+   "summary": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? The Motley Fool",
+   "published": 1798058641,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798059068,
+   "id": "d6cd5d50db49b86a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf9bbfaeab91be96": {
+   "title": "S&P Warns Nvidia Could Face Another Painful Downgrade - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmtTSDAtMzFiWW1CNVQ0RGlVWk1IRDl6NHNpVDl2UmtjdndkVGk1RXJ5dUdiZU8ycGRNa21FRl9rbmVSTGxuLWpKWVdwUVNSMTRWUjNwVjhGOVd2VWNqeFRPOWxydVIxVi1wV21OaktnM05GS2RBdlQya1YwXy1XOExMOFgwRDFxNnRXb2JXa1A0UU5J?oc=5",
+   "summary": "S&P Warns Nvidia Could Face Another Painful Downgrade Yahoo Finance",
+   "published": 1798056781,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798059068,
+   "id": "bf9bbfaeab91be96",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18b430fd5a379ef2": {
+   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaVMwMlg1aDQwRnBnb0NOSGlMY3hPOVZEWmtWblJOY2dYd0JrNXRXcUZfMXR4ai10aE51Uzl1QnIyWWo1dHl0alVBRFc4N1ZiWU10UTJIRGUzd2Y5VHNUdVBzbWFFZ0xKLVUyZm8zV1dXWWo1UXAzS2FPbHhUbUZuby1UcHFHV2tfeW1TQ2EwRGN6ZFZvYlEzOFg1TGtmbTc2SjY1cEJnSUZOc1dqdnZ5c0g1VlR2M1I3Z1BFdHhKWVVWVlVWLUpRaUc1T1BuMVFqMXFSMHQtSk9RaFNlYTltZkYxbkF2SVFRcmM0WmNRWmdNSWNFRVU2M05WazEtMUdlMlc5Q1dZcVpFWGM?oc=5",
+   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 The Globe and Mail",
+   "published": 1798045006,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798059068,
+   "id": "18b430fd5a379ef2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 9
+  },
+  "a7b00d4fa5e17807": {
+   "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+   "summary": "US Stock Futures Steady as Traders Await Key PCE Inflation Print Bloomberg.com",
+   "published": 1798049068,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798059068,
+   "id": "a7b00d4fa5e17807",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e8a2909587101c0a": {
+   "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMFhHNVJVNWJ5WGJCaURuYTdHTzg2R3V0VjNzZ2h4NmllOUFiVjk1ZE5qazQwejRTNGR6U3FZUUJLRHBpd1JSQ1h4dkRQR01rZUo1M2xaREdDNDlXZ0FrM3ZUQi01UmxkNWNjcGo3TmZWUTV5T3hCWTZNa3V1X3pXT3Nfb2laTmNRY2c5LUNDYzVpVURpbThVUTdjMVgxcWplOF9ZcHBBZkNOZ1ZiUWpVMXlTa2lqQzRneVQ3RE9iMy1sSTFfUldULXlabDIzUQ?oc=5",
+   "summary": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. Barchart.com",
+   "published": 1798058289,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798059068,
+   "id": "e8a2909587101c0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
