@@ -1,45 +1,5 @@
 {
  "articles": {
-  "acd511cfc7643534": {
-   "title": "What Would It Take for Bitcoin, Ethereum, and XRP to End 2026 in the Green? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPODV3Q1JHQ1NlNGpLaWJLVHJkS05RQ1RLYTF2YU5mX0Y4UGhzdVJZaWZPTjZab3QwaEp0Z3hmcG1Vb053Zk9WU1BGdWNPY3FMdkhGV3E3Znl6LS1wNGJEXzVHUkdtYW9tLVBMSzgzQUd3MzhPaVlCWlJCWHRMRFlXVTZMbHhLRVVMa0pEa2tyaTVZLXJSZDNmRXlEWkVOWU1VS2dGbDJWLTlWY3JWMWJVbDJZT1VkMm9QZGdES0J3S21oMUtDVnBxOGZURUZEMVJJTmxfaTVVZDVvbVNZSFMxUlFxTUFHcEszdXQ3SmlYbEVoclcxb1dQTENR?oc=5",
-   "summary": "What Would It Take for Bitcoin, Ethereum, and XRP to End 2026 in the Green? 24/7 Wall St.",
-   "published": 1797882360,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797882581,
-   "id": "acd511cfc7643534",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "28db6cee697adece": {
-   "title": "Ethereum Plans to Suspend Validator Slashing Penalties Over Quantum Attack Risks - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjVKUGJNNUI0aGNWZVI2cUkwQmtQY2xwYWJlQ2ItanlJMWxDLTMwMFdyVnBuWGZxVGhJWlJvWHpCbVhTZjVRTFdfMklmWUJqdlpPM3hoc1NfYW84b2pzRktENkdpODlCSVVwUk83Q2hzcnJaS1V5bGtuYVJsaml3akNsYzR3TW5zLVFzLU91c3BsOHBTZEliejBIdGRKXzRjdExfTDFEd0ZLdw?oc=5",
-   "summary": "Ethereum Plans to Suspend Validator Slashing Penalties Over Quantum Attack Risks FinanceFeeds",
-   "published": 1797882110,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797882581,
-   "id": "28db6cee697adece",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dab75be888bba3f6": {
    "title": "Anthropic Launches Opus 5.6 With AI Research Limits",
    "link": "https://thedefiant.io/frontier/ai/anthropic-launches-opus-5-6-with-ai-research-limits",
@@ -79,27 +39,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3342f4ffc03cee4f": {
-   "title": "What Would It Take for Bitcoin, Ethereum, and XRP to End 2026 in the Green? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZE9QX3JJR1JnTWtWdlR2aXJRc2tPcnhQclpMTUxMZUJwYUczVGxrdzRvaXJfRjNvUGVyX1FMR0EzY3VJUS1TZURDejNpN3o1QlFKRWFQVDIxcDRyclNxTnpua3FqbFotV1hUMzdLTGFCblNNT3hQd05VN010ejBlRFQyMGM4a1BzMmdnX1JiQXdBM3o2X3R0UU5WYUxHZ0VfRjJwdEg4LWhvUXRnQjhISW91RGNxYzljZFNsUWpjRmZMMUpGYmx0bWpzaw?oc=5",
-   "summary": "What Would It Take for Bitcoin, Ethereum, and XRP to End 2026 in the Green? 24/7 Wall St.",
-   "published": 1797882360,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797883306,
-   "id": "3342f4ffc03cee4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "12a0e716928a4ec0": {
    "title": "Aave Votes on Borrowing Speed Limits for Ethereum Core - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLS1iRmlFM1NfZDQ3QVhmdEJHWkZ5b2ZfclRIODVBcmc5Tk85bjB0WldrU1ZBQ3RpdVBvNi1GajA0VXo5aGN2bmYtcDRVSnV0UG9VSGpBQUdGZnBBX0haa0l1WmtGa1Q3ZW1OcFpLN0t2eDJrXzRRMENQSnpScWtYek1xa2F6ZlpxS2dTb1BrOA?oc=5",
@@ -113,46 +52,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ca7e085f52781b2e": {
-   "title": "BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FNi1kTnVlMTR6SWZIRjdLdHBlRDVEdEhsOVJXTzZvd3RHSHNENzdHRWV2c1c0MEhqdkdXSFpyVE5HMFUzVFZZVy1iaWE4Ukhod09sag?oc=5",
-   "summary": "BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating bloomingbit",
-   "published": 1797882330,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797883306,
-   "id": "ca7e085f52781b2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "dbdb26b8ea8e2d7f": {
-   "title": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Speculate Which Is More Likely to Post a Santa Rally - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHRxUHVoLWVWWDhvNmpzd3ZzblVaQzdFd2dBbkRMRjhIektwYVY0Q3BqOVd0bE9DVHhvNU96TkpjNFVQdTgzS0ZMUW1JYlJzUTduYUlUak5FWHgwNnd3MERUVkNQUXNReGl3dzUtYWl4UlZlT1JpOVdqejRXQ094TGVfNDBqa2tLY2szVkROOTFBZ0ItWEN5MWFuUXVNSWxlaXRvU0E2VF9XbjhreDdwbTd0Zw?oc=5",
-   "summary": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Speculate Which Is More Likely to Post a Santa Rally CryptoPotato",
-   "published": 1797882240,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797883306,
-   "id": "dbdb26b8ea8e2d7f",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -194,27 +93,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "209f27675d30438b": {
-   "title": "Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUUZ5UzRSeWRNcF9IVDlBR1NkTXlSUTZTS29wdkVRazdYaG1oMVNVYVRONTFrajAxZnk3V2tZMW40TmVUWl9HejNyWjMzZXRtd0VhOVYzQTE4MWJOUl9OazBZUi1ZeHpCLWl2U0ppSEgzZF9ZSmViQXpjejE0bkVqNXkwZUVueXdkaDU3MFFuLWc2WmdMY0huUUhFWGdpWWV1ZC1idjdPejlmQjI1Nl9oRVdWb3FhVlNyOUtIVWZpMk5DXzZOTFVsQThTZ1dBZFFQUEp6OTdqdw?oc=5",
-   "summary": "Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs investingLive",
-   "published": 1797882425,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797883870,
-   "id": "209f27675d30438b",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1289,25 +1167,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "de8d7c0d80b395cd": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPeUVuWkxOWk1tcFNVWGRMZEMwLUhuZE9qbjE0UU0tekZPMjBDZFVLOV9DZWpiTG1jNXBpVHRLMkU0UzdBQjlhRFM0dnlSQ0lnZldQeGtZeUZnemRBWlpaT0Foem9IOW94RUdIVEFkV2pWUEd5THpfVFVCQy1NMGRmbk14b0JTRktxTElhYTFjWUJTZXJ1YTRuV2lfeE1GdzNlVnBtOWd6N2VhUWNJTHh3RlF3Y3NlUTVJOV81VVNoOGFlV3JJNzNlR0VJbExkRGFfUkpUalAtOTJjRjVDVjAxaWttLVNNN1lfME9EdXJrU2ZjajMxNmxvd2s1bmwzY2wwZm5FWUF4QUY2aGthYU1nVUhVRXMtN3I1YzUxUE9UbGxEYnE5dHlVNg?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1797882370,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797888692,
-   "id": "de8d7c0d80b395cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e9df32e2b3b2f223": {
    "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
@@ -28076,7 +27935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6278b9b2b7dc07e9": {
    "title": "What Is Instar (INSTAR)? The AI Crypto Project Building a Robot Body - WEEX",
@@ -43690,7 +43549,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "080147349b7ea6fe": {
    "title": "Dogecoin holds range as resistance caps advance: weekly analysis - Traders Union",
@@ -45909,7 +45768,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "39f3e7e90693f36c": {
    "title": "ADA Trade Plan: Fib Retest With Sell Pressure. 21.12.26 for BINGX:ADAUSDT.P by CryptoLancelotTradeIdeas - TradingView",
@@ -52507,7 +52366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b3624fcc33de9925": {
    "title": "Strategy Stock Jumps 6% After Hours as Bitcoin Rally Boosts 855K BTC Treasury - The Market Periodical",
@@ -55250,7 +55109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c75417c23860382c": {
    "title": "Aave App Adds US Direct Deposit With Virtual Accounts",
@@ -58277,7 +58136,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fa2687e806689534": {
    "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
@@ -59081,7 +58940,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fac0bd08c70c6c9a": {
    "title": "What's Going On With NVIDIA Stock Wednesday? - TradingView",
@@ -60035,6 +59894,182 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "3cfc670149505f70": {
+   "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
+   "link": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
+   "summary": "The first automated cuts lowered borrowing limits for USDC, USDT and wrapped ether. Borrowers who exhaust the room under a cap may have to wait for it to refill.",
+   "published": 1798055415,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798055466,
+   "id": "3cfc670149505f70",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84752174ec95be24": {
+   "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BeU53LWxMOVN1Q1NJbUpaeXY5eDNYZlJGMklQRG1iQlJZbk9nSE5CQ0JRRjJMYm9NTzQyTG5RcnRkUmxEbUJMWnZzUTVtRXRQOTRSdGltRjdITUNyUTJOZHA4bnlEU3JUOHVZdXhQTnk0Z3FIaXpTMlZqc18walk?oc=5",
+   "summary": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ Bitcoin Magazine",
+   "published": 1798044192,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798055466,
+   "id": "84752174ec95be24",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ad6bfb7bd61aa3ca": {
+   "title": "Convert 1000 JPY (Japanese Yen) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WX2h2VG9kbjZkdWRvelFfaTdfQ0c1UnphRkNzdGVGSjcyT1RKX2FVNmREbUYyQjU2MDZ5X1dfUldqRXg2Q3F2eTNVTllPcFJoU3ZIS0FhS2pKY1B4b2c?oc=5",
+   "summary": "Convert 1000 JPY (Japanese Yen) to BNB (Binance Coin) Bybit",
+   "published": 1797984000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798055466,
+   "id": "ad6bfb7bd61aa3ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "59e43f033b46bda2": {
+   "title": "Can Dogecoin’s hourly rebound clear the $0.04940 pivot? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyMThjS3daQzJUZkN1WV9QUXliWlVTTDRtZ1doclo4T2cxVVdtSnFxYWhySWljQmkwb0phVWNydGNfNWltZU5Oc01SRU1wMW9qYU9kVl9FTUZKU2s?oc=5",
+   "summary": "Can Dogecoin’s hourly rebound clear the $0.04940 pivot? Cryptonews.net",
+   "published": 1798055185,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798055466,
+   "id": "59e43f033b46bda2",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "306d76543e97a8cf": {
+   "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00ZUVwOU5KbjJRY3k4NUN5WlhOQ2JTSnpsaDVnYUVlamxkeVlGUF9ySThGZ1R5VjZOU3dQTF93V21acjUwcEZhb0taMXppU0R4N3Y1eWs5TkF4QQ?oc=5",
+   "summary": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack Cryptonews.net",
+   "published": 1798055185,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798055466,
+   "id": "306d76543e97a8cf",
+   "score": -0.981,
+   "words": [
+    "hack",
+    "warning"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "1c39edf65d7620bf": {
+   "title": "Cardano trades at $0.1263 as bearish trend outweighs recovery - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWEdLVVg0VHk3elkwV0pHZjJnOHAyTm9qQzF1SU5aWXlMVU1fdEtlSEhzMmp4dXZQbDJlLWdKelloMlBNZ3lQLVFKY1JUZjBrSGFOTjNDc25VVjA?oc=5",
+   "summary": "Cardano trades at $0.1263 as bearish trend outweighs recovery Cryptonews.net",
+   "published": 1798055050,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798055466,
+   "id": "1c39edf65d7620bf",
+   "score": -0.291,
+   "words": [
+    "bearish",
+    "recovery"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f7c6924fbf91ae2": {
+   "title": "Circle commits $300M to Variational as Omni derivatives platform moves to Arc - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OQWxzSV8zX1lVTDhuRlZPQjk4Q3NaOTZ0LWFlT0VTdVZGYU90aXRJRjd0OEVhVmhZanRnWGFYUkJtUmtOd1ZacENMcE9TeWl4SE9WTjNma2NQVFVaV09fN3Uwby1VOGM3MWNyQlZ1NXRSTTc4RUN3?oc=5",
+   "summary": "Circle commits $300M to Variational as Omni derivatives platform moves to Arc Cryptonews",
+   "published": 1798013797,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798055466,
+   "id": "4f7c6924fbf91ae2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5f83c86ac1539ca": {
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmtrM1preW0wbDEyb0pEMEtCZTlKMFA1eWxrdE5jX3pjODF4SFRwaEFhZUx5TkxQN3lkYWhYMzhKY1Ita0huS0pBNjlWeXRpd0t2SDFFN3p1NGJiTFJuc05CanJFNjhxN09zN0VMN3ZMSDRCWFBZNjhWUVFHYnFRV3Q2WWUwakgxeElINUZnSS1VT0I0MWtZSzVFczN5RWN2TWJPWnNlZDI2NWRLVVZsaHE2RFBNSnVwbUZFVnJnVXBfS2xTSzU4SDRhU3JkQQ?oc=5",
+   "summary": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits TradingView",
+   "published": 1798049308,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798055466,
+   "id": "d5f83c86ac1539ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d80214e5b3e44f37": {
+   "title": "US, UK and EU issued a record 73 crypto-linked sanctions in 2026, TRM Labs says - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zS0FvNlJpUnczWG9Sa2d3VXhwVms3dlU5aVRCa2wtb1RnM1JpRHJxWC15NXJNdG9MSXVOdDdacjJnS0d3aGZJSHotdnA1ay1kOWFpU0l4aVBfWnpYNmFpTDdvZkJaZm8xX19hcHBJZ0k0MFFJZklF?oc=5",
+   "summary": "US, UK and EU issued a record 73 crypto-linked sanctions in 2026, TRM Labs says Crypto Briefing",
+   "published": 1798055036,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798055466,
+   "id": "d80214e5b3e44f37",
+   "score": -0.149,
+   "words": [
+    "record",
+    "sanctions"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
