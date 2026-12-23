@@ -1,83 +1,5 @@
 {
  "articles": {
-  "148c745918bfac32": {
-   "title": "SynFutures Exploit Sends About 610,000 USDC to One Wallet",
-   "link": "https://thedefiant.io/news/hacks/synfutures-exploit-sends-about-610-000-usdc-to-one-wallet",
-   "summary": "Blockaid traced the attack on Base to a bitcoin perpetual futures market. It was unclear whether trading had been paused or the attack contained.",
-   "published": 1797873486,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797873670,
-   "id": "148c745918bfac32",
-   "score": -0.848,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "64bcae12398d3fc3": {
-   "title": "Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlN4TkNQb3JPUnZKUXZlN3l5YjNrWVFMZkp5SjQwRE9pZUVXbnEtQTM4QlZGSDJjWmtYVHhuZy01ZnliZVNqWHRXemt1OHlrQ051Tl84V0x5SWtzLUxUbFpKaUlzVzgwdnpDNW9GTEYweGQ4azdiY05oWGFSNE9TYnQzNDNJZTM4YnllTldmcDVxV2dnbVdCUnhfQ09iZS1Zdm1rVjFkMDVUZEZUT2p0c09rN1FZNzBE?oc=5",
-   "summary": "Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks Bitcoin News",
-   "published": 1797873533,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797873670,
-   "id": "64bcae12398d3fc3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "518174542cc5c54e": {
-   "title": "Solana Classic Exchanges - Buy, Sell & Trade SOLC - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JaWxjZWQ0ZjllOUpDUUxrcXJDbkpyTUVSREdfSUppZHpRWlJ5RXdUYWpVU0NSbVA1YUtSVTFkMTJnMGo0ZTRRc3cyTGpmVnBOcmR5eE5uaGw0R01mRHRTcHdNbU5OUnM?oc=5",
-   "summary": "Solana Classic Exchanges - Buy, Sell & Trade SOLC CoinCodex",
-   "published": 1797873484,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797873670,
-   "id": "518174542cc5c54e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c5c3004d22d9179": {
-   "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
-   "published": 1797873660,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797874289,
-   "id": "9c5c3004d22d9179",
-   "score": 0.291,
-   "words": [
-    "lists"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "699ef7d037f0f5bd": {
    "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
    "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
@@ -115,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e10378807241f0f3": {
-   "title": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcGd0bGxTQmwzWUVWemFJN1lZckw2Ty1tZU5uT0Q1NnIzVm9jb3VWS0dsdy1tY2FlQVo1dUJoQ0tFalhycDlEQ08xc2RCOWZNd25wQWxPcHB3Q1RXdENqVmJQQmxlOGJrUzlJSkR2TmcyQWxtQ3pITmluSFYwOTRTdHJsVGEzdng3Z3pIbXFpTkhmLUdNemt30gGcAUFVX3lxTE42ZnhLSlFUZ1h5WGZHRHVBdXlSekZ5UkVKZEg4RGFyQ0dZWU01SkJNbDBCdkczd2djMmFGVndSLW9DYnpKaUJpVDg0WlVhVm1LUGtFbDBvdERrcHY5UzYzOXpuSDhkRjM4TDg4OGVUNURTbzdmQjk3eGx4RkVhX2d6V1RLdk5TX05mbEdwRE9VdURPX3J2cnNMX09EaQ?oc=5",
-   "summary": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub U.Today",
-   "published": 1797873975,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797874860,
-   "id": "e10378807241f0f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "16e2c0323462d68a": {
    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
@@ -237,46 +140,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "fd328397cfd502db": {
-   "title": "‘The Real Risk Lies in Rushing,’ Says Michael Saylor on Bitcoin’s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Target by More Than Half - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWlhnMWhqQUl6YjloSHE5LXBNWjl3LXJySl9kaE90Zm9seXh2MFFMRkR0MXM2SUxYbWtyZ3p3aXFCWlR4SGpfQTNidnVzb2FodDVZTmVvWURYamN0MHhpM3hYc1ZnUG1fb3h1eU9zbUoybEpJLTFra2ZPbi1Yb2h5dV8tWHVZSVZwYUhFR3UzNTg0RmFSeHpKUjBPNFlyeHFmajZPclZCcldkaWYwVVhYRG1mc0hJS2cya2g4amR3Si1FVVZNb0FFWWJpcXBHM21LbmxlTnVxSUVtZHc2NUtSZGpkdDlPempWX3d5aHVSaWJNOHU0WTZ0eE9zSFZ4U242eXpZRU1nWHJoNW92Qk4wQjBGVUNvV1QxeUZRa2IyeUNOTWFqOEU4R25zeExkTTRBbkRSQlRoQnVubWY5dDUtNmZQU1lqaHAweHBRMTZubG5YTG9SUlJUSng5VQ?oc=5",
-   "summary": "‘The Real Risk Lies in Rushing,’ Says Michael Saylor on Bitcoin’s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Target by More Than Half The Globe and Mail",
-   "published": 1797873948,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797875466,
-   "id": "fd328397cfd502db",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8e8beb1495cf65a2": {
-   "title": "Quantum risk puts early bitcoin miners' addresses in focus - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkxQUF9ZRGlSdlJHejVGNVpnQ1JITW5VVkdoYzBFdV90R21IMWFLOTR4SXhhbUJIVFRZOVNJOXRfekFmLVVQb2ZDbHpMbUZFcTBMemM4RWcxclQtTmhzVkt4REhoV3otcjdlQmRhR0lHeGVXVzlfNDYxeGdLYnJTTTZSVEg?oc=5",
-   "summary": "Quantum risk puts early bitcoin miners' addresses in focus Yahoo Finance",
-   "published": 1797874200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797875466,
-   "id": "8e8beb1495cf65a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "29fadbe608d68cf2": {
    "title": "GALA on Solana carries attacker-minted tokens, Gala Games says - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11MHEtc3VwSlJORHhBVDZVYWlJaGNjSjlLeGpSNTJOTzYxWVpmc0gxRWNKa2pxMVNZOEtIczM1YkZ4R3Z5ckFxQ2NZa1p5Wmw5Q2ZYTmhrQ0FBS2dwOFRiTHJ4OTZYR3ctTGVhSWhmZHRXUGc?oc=5",
@@ -315,42 +178,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b6ac89c277bac71f": {
-   "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6% - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkVScGxGZGtnR0RBcFRIUk9TRTRPNWFBSkxtdThIbWNKNkNYSk9fNUJHb2szekNXUW1TWWlTTGRxcm85cUVWblc0N1U2ckM5SVN1WlRjVFpmcHNYWDVqRVcwQkp1Nm5NR2JmR1ExYzY3NXpVRG1hRWpiZUtON0x1ZjJ3SzktV09ndGxoYmIwQkliYjljaC13X00yckJFbzVONElqR1k0ZXRleHpiNExkTW1RdE9EQl9qMmNr?oc=5",
-   "summary": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6% 24/7 Wall St.",
-   "published": 1797874200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797875466,
-   "id": "b6ac89c277bac71f",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ffc60a43c80cb9a7": {
-   "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUWRfbnZtOEZCNUdWMDhnbE5LcGJGZk9xVG0xTEtncFduNE5ET3FOX1dFWXc0S1F0Q3cyYktBTXlWRzJXQWgwZzZ0Y1RsTW5VWm52Qk1TUS1LVFNVMG1lbmwwbHpLSE4yVTZfZXRLcXZuVlk1LXgzY2U4RTYxd1pPVWVPMVVtbi1JRFMtWmpBcmUxV0xTOEdWUmFqNjJ1MHdaemR4LWpibC1qN0Jfd3puY1Ixc0pPb0pKRnp5ckJjeVZNYkV1aUN2TWJWRGZWcy1YZ1hMa1VNUHY5M0oxR2NVUWhxMkhoNG1t?oc=5",
-   "summary": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? The Globe and Mail",
-   "published": 1797874079,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797875466,
-   "id": "ffc60a43c80cb9a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "1c7b67e7cc429345": {
    "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5",
@@ -367,23 +194,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "aa2b9a1d9e80ad17": {
-   "title": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4NXBPV0V6VFMwOE5hUklTMzRIbUJTZl81dU9FdE51RVhWVWc5NzBmZ0dEemN5YldJVVNtQnJ1Yk1LSVBONUtOT09VbnB2U3NvSFpzdFJ2R0wtOEJQM1B5Q01iRDYxWUVwVmwxQTIzVGc2XzA5bVZLYkx3?oc=5",
-   "summary": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. AOL.com",
-   "published": 1797874022,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797875466,
-   "id": "aa2b9a1d9e80ad17",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "25042932180cfaa1": {
    "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
@@ -517,40 +327,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "3c077395ffe3d0c9": {
-   "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcDJKMGJRM1dLZ2xlMGdrdndEVm1OTldXcXJHSEc1QzBDX1FVSVZDaWpLR1VuWGhLNDlpak5aT1lORFVidmRidm9IelY2bngwLXMwWlc2ZkdjemtQUG9sbjhfT3pFaUZtQUZaTW9mbXBrSXYyLVZ6TE5XbEs0OFJzb1ZBWWJMZnR6UFBrOWs4T19pT25NQUdlZlE4dUlydjFac3dZQ203bDJ3N1NQdFFLUXBUVENBSU0xVEs3ejZWX1c1a1psSFBCbDRHbmduRTBnMzkxNzJXUGh2N2xlMnh5dFktNEdvMmpZUFE?oc=5",
-   "summary": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? The Globe and Mail",
-   "published": 1797874069,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797876095,
-   "id": "3c077395ffe3d0c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "309681bff8102d19": {
-   "title": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUzBsQTJzenQtYUNnN1Babk5uS3VtX1oxWlZweFNWYkpySEJMc2V6NzZLcXpsQ0toNUJFRGFBbW5rSEU5QkdPcGl6WVJoZHY4OW9HLVQySDA1WHhWdmdGS0ZudXNiTWRaMVVWUE9hcWs5UFVnSWFhWUdJN1NNTDVsS1NFUWNYbC1sWjVhV1FoZDE0dTZMY29DR1ZlaGJnM1JfWGxZTnI3ME1JS1k0aHBKVTRneDEzS3hLZjV0Y1RaU2VhckNoVjBMVDE5OEhRaTlMWVRmQUpBQlhmZUNaWDg5aA?oc=5",
-   "summary": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. The Globe and Mail",
-   "published": 1797874194,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797876095,
-   "id": "309681bff8102d19",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "70b404fa519d686e": {
    "title": "JCB Tests Stablecoin Payments at Tokyo’s Matsuya Ginza",
@@ -1098,23 +874,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ec40a94df89f807f": {
-   "title": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZmRYUHBpbVA1Zl9BMHVOSHFsUlRGd0FLeXItZG55YzB0ZzM0eGVXaHZTWHlkR3phU1lMS3hFU1RQLWp6UlIzc1MybmNFOXR3X3kyZlJaNGs0M3FFR1BkWVpHTDJSQXJ3VElvQUZOYVk3dXVVVXNmTWZBLUtRV3luaEJpZHNfbm1HYzZsTWN6MGZWYkJJTkpkU2daNnY2M2J4SjlvRHZSc0N2a1piNWxiaTJiNzQ3blpmbnNpVUlZQjRERkZ4anhvU2ZKS0VLWXZOWG1FbEJ2bV95ODExQUE?oc=5",
-   "summary": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. The Globe and Mail",
-   "published": 1797874047,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797878464,
-   "id": "ec40a94df89f807f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "c63eb579e67f9e48": {
    "title": "Congress Passes War and Death Contracts Bill for Registered Markets",
    "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
@@ -1367,25 +1126,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "df29e3340b973c9f": {
-   "title": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUnB1TjM5Qm5vTmJydWF5LUFKSTZNZHpzZmJ3T2E4UEtLWFRWQzM1LW1qT2VsU2ZpeVVFclFBVW84VnRtUU91SzZoX0hjaXoyWEg3WVl6NzhLZ200X0FOc0x2R1FqbFl6NUtNVk1VLWpUcXNBWEd3aFJGNWRhWGdjTWpMLVlScFFaZ3BhT3BjZEJrWENwSDdpNno3LVZzbVNPbk52N0k2Z0VCY3JvWjlSb0ZSME9kbThaeDBWRmZiamF6WHo3Z2Vmd3I4RXl3RUM4?oc=5",
-   "summary": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub TradingView",
-   "published": 1797873675,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797880067,
-   "id": "df29e3340b973c9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "676c42a65623edd8": {
    "title": "Equiniti’s stock tokenization plan could cut share transfers from days to hours",
    "link": "https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/",
@@ -1552,23 +1292,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "87995a33ef8b9b33": {
-   "title": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSkhJRy1VbUxXQTlkbGlNaHczTzByNm5RQ2RaLU15NmRRU2ZJRHFIM0ZKVHE1TUgyTnNmcHBaSlFsVVlZdmJ5QnkzVnJySEVSRUl5WGxNZUtLTm83dW0yU2NKaWEwNnlHYXhqOWFKRFhxdWJYU2JMX1lHT2h1SXZPUDhha1h3MjFhbG5wbDdMSE5PNk9XbTI0ZXVVa2pCMDdRQUNfU05TNE1CYXFjZFF4VHdjSGpnTy10SEJlb2c4TVJpX2FPcFNORU1ZZ29rSVlkS2s0T2hsaC05eHpuUGtuUg?oc=5",
-   "summary": "The Fed Is Raising Rates. 3 Stocks That Could Benefit in 2027. The Globe and Mail",
-   "published": 1797874079,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797880867,
-   "id": "87995a33ef8b9b33",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "fc610a2389823cb7": {
    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1720,27 +1443,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "3bc73a9cc1326071": {
-   "title": "‘The Real Risk Lies in Rushing,’ Says Michael Saylor on Bitcoin’s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Target by More Than Half - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQM1RES1ZNXzVuRGFMSHV6QWtFaFFuUndGSWNvTEFmZkZtbTNKVDB5cVhCUEQyeWhkU2NRQ0pocm9mRi04Qm95WXpwN2M1R1QxOTBDQnFZaWxzZVJhWF9CSncyYVZQWURENUZldEhiMzRSTFo4aE53dWdFSm1JUE9QMGJnSkxPbExoWHN4UVlKcnVtdG5WcGZpSUJMdHZPQ013SmxUTHlvcHFTTG9vcFNaUWpDbkZFRVAzRFZnTUdXN3pMTlYzOFpqZ0dpQmxTRWlGU1B3WkVyTmhrYldLZFhnbkZEMEpsTTZNczJjbTFvajBCeXFYTlJ6N3JhMzJmaXZ6VzZTZDJOVl9aTzlhajQwT0dXeEoyUEgxQnBvb05xb2Jtb3FOUTBaQnBhTlhRVWxqWlZnamdCbzRkTVVLRDBJbHlUbjRQSUpyQTl5bElkMWlnX2JlcnRwVVFfUQ?oc=5",
-   "summary": "‘The Real Risk Lies in Rushing,’ Says Michael Saylor on Bitcoin’s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Target by More Than Half The Globe and Mail",
-   "published": 1797873640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797882067,
-   "id": "3bc73a9cc1326071",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8c41b26038df204d": {
    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment - TradingView",
@@ -1910,27 +1612,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7048b03e7a2f0c35": {
-   "title": "Dogecoin Price: Bridge Loses 5 Million Dollars, 2 Septillion Fake DOGE – is the real Dogecoin in danger? - AktienCheck.de",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVR4LXFJWFpGZTdrajFyTWdrcmh5QVFQenV5c2V4dTRVLXo4bG9ORHJfUElJSWFnMzVveENYYk5hVnZPRUdxVHBLTUljMWg5bnhMMHRBSFpWY1BuMnZJSUQ2WHJ4WnhIT0JLWlFVRDNVTEdYTmZTWDFtWU9jUDZVM1pVV2JZWW9uN2o5dF80blZPblZIU3c?oc=5",
-   "summary": "Dogecoin Price: Bridge Loses 5 Million Dollars, 2 Septillion Fake DOGE – is the real Dogecoin in danger? AktienCheck.de",
-   "published": 1797873559,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797882581,
-   "id": "7048b03e7a2f0c35",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "58d5628f97e072fd": {
    "title": "Winthrop vs East Carolina - Coinbase",
@@ -2390,23 +2071,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "06a7f9dd357c9cba": {
-   "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0cyNXZfQVo2bzgzVkdjb1dFdGV3bDFiTWI5WDBqbzgtcUhWLXZ2cjk1Z2ViVTNrUEhlTVJ0NHNyRVdjLW5EWEEwY1FIX0dZMUlCWkJTOTl0YnBtWHIzeFZIdlBzRWpoLWtsb0xZNjJBOUttWGJieC1NR1Zlc0NTVXpBLThvTjhWb3pEdm9NZmhOdUt4enBqN3Mwa2FBenNENDJDMXR6Mjh2NEJhS201MVdhWFlPeC1OQWxzekllTTE1X3dKcDM4Vmt2LU1PQnM2Tkxzc2RmbFIzdkE3NmRraXBrSmktQ2M?oc=5",
-   "summary": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? The Globe and Mail",
-   "published": 1797874209,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797883870,
-   "id": "06a7f9dd357c9cba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "6a453ec2c6d74a77": {
    "title": "The Great Cap Rate Puzzle - Shopping Center Business",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sVkxsRFBCQl9hVUdPWDVxRnNxVjNaUlJUcVg5MTgtLVhOc1ppMVp0aWlNazNsSW1yVnV2dWV2cXZMc3lsY19TNVBMQWpKaUxUemdwbkVKbGFZUkFIM2V0ejNnanJuNnlWUHBwYlFn?oc=5",
@@ -2697,25 +2361,6 @@
    "kind": "krypto",
    "first_seen": 1797885690,
    "id": "e8e1912d0f051213",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ae628e241033d79e": {
-   "title": "Quantum risk puts early bitcoin miners' addresses in focus - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGxOUnZyaThTdnFOVTI1SU41ejVnNGFta2I4UDRVM3RlNmY4MEFVd2xlb2pGMVNPakl0bTBUekZfUGF4NWNIaS0weDI3S2x3WTJjN1dNaGhDYlkwc1hIT3NNTDlTdlRpTlc1T2lvN24xc2RoTVlYY2VuQnJMRDF1MmVTQTFCdnc4?oc=5",
-   "summary": "Quantum risk puts early bitcoin miners' addresses in focus Yahoo Finance UK",
-   "published": 1797874200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797885690,
-   "id": "ae628e241033d79e",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -3104,23 +2749,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f47a4c5936840aa4": {
-   "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNEN2bkhDZVBZWUduNkJ4MEZRWVBKMW5IMkVUZ2tUUkdHNDZVdHZmVGUtelB6TVlleVZaU2NyNld5bVVkYTJVRGo4MVFPQXV6OURKQWtsZTFqRXhhelExazBBdmx1Z2R0dVFCbnB5a2RGdVRXWDBUUXBsOWIxNzZ0TVZySDV0TzdNT3VEQzZqQ1FYQ2g3eFo0S1hJZ0JwUHR4RXhpSV9kTXFRUE1NWnN3QWtNWVV5WkxSYWRveTl1V05TdkFfSHRYY3lBMXpPTW9lMm14ZS1TUFRKdjBsVy1SdFZsZkhKdWhF?oc=5",
-   "summary": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? The Globe and Mail",
-   "published": 1797874040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797886258,
-   "id": "f47a4c5936840aa4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "5baf4e161750231e": {
    "title": "Nvidia GB300 Leads Kimi K3.1 Pro Power Efficiency Test",
    "link": "https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test",
@@ -3227,25 +2855,6 @@
    "id": "c1a69f86da9b43d5",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5c5229ae90a52583": {
-   "title": "This Bear Put Spread On Saylor's Strategy Can Profit From Further Losses - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEZHR3lVSHFLSEVaLTRpT0VIZk1UbG95eHg4QWZ0Rl9Kc3l2Y0VWUnpHd2x5cEQycThHUzFWaTlXQnQtTmFHWm44VVpJMkZPbU1lNW41OUtTaTN0cWFfaG9CZE0tSVdCQ1NTSDFaYWpib0NXazZOWDJCZUljMGQtNTNDRUpDOEpmdGlSQUZIdU5wRDB2cG9tNEpiYU5mcURIMVJrY3NYY1pGaHYzWFRLNlpmcHZrdw?oc=5",
-   "summary": "This Bear Put Spread On Saylor's Strategy Can Profit From Further Losses Investor's Business Daily",
-   "published": 1797874080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797887340,
-   "id": "5c5229ae90a52583",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -4297,25 +3906,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e71dbeffc2aad247": {
-   "title": "1 XRP to ASSTRA - Ripple to GPT Astra 6.3 Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKRTc2SzdNcG83bkxGUElsUDhjbWZfWUtPSXZLRWl4N1BfcmJlcm5hZEN2ZlBkUjdETUtUZ1EtLWtJVGhsSHBMeUJiOEtBNUVHd0JtQ2pMREl3TFdmbWc?oc=5",
-   "summary": "1 XRP to ASSTRA - Ripple to GPT Astra 6.3 Live Exchange Rate Bleap",
-   "published": 1797874098,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797890494,
-   "id": "e71dbeffc2aad247",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "3011767b36f3786c": {
    "title": "1 BNB to M87 - Binance Coin to MESSIER Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNnk4WGFvaExaTDZTOW9IY1pMSkpDZngzV0tWQnFLYm11cjdvVDByLVJJYVY3enRKZXFmNWJ1YVpSdDVpbUlXM2xmQWIzYkEwelNSNmtfMDZtQQ?oc=5",
@@ -4779,25 +4369,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "9f2a1a6a2497d0f8": {
-   "title": "BNB Price Struggles to Break $457. Can It Reach $500 Before the End of 2026? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OaTQtSDJRR09FR2hKZ0RsbHhFWWd3Mlc5NWRYeXNIckgtWkJzLW93LTkwSDByYnBsSUF2Y0lOMndOZ1A0WGpxQUd4QW9CSG40Nm4wQzNsdFd0SGtjT0RiVnB2dTA2Nm1tRW85aHBWY1BPM0NY?oc=5",
-   "summary": "BNB Price Struggles to Break $457. Can It Reach $500 Before the End of 2026? CryptoRank",
-   "published": 1797874260,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797892278,
-   "id": "9f2a1a6a2497d0f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6c16c0140b9d054b": {
    "title": "SpaceX’s Starship Deploys 24 Starlink V3 Satellites",
@@ -29366,7 +28937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7b0bf4efff24a198": {
    "title": "SEC to Scrap Two 20-Year-Old Stock Trading Rules: What Will Change for Blockchain Platforms? - Koin Bülteni",
@@ -30193,7 +29764,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8e88c662666001e1": {
    "title": "Solana Mobile grows Seeker ecosystem to 1,900+ apps and adds Ledger as hardware partner - Crypto Briefing",
@@ -31662,7 +31233,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6cc875a7b223a8aa": {
    "title": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News",
@@ -35452,7 +35023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bb62a8afd3f9a46c": {
    "title": "CFTC says it is building clear US rules for crypto, perpetual futures and prediction markets - Cryptonews.net",
@@ -35937,7 +35508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c7d43fa2bb0166b5": {
    "title": "Zcash Rises 25%: Can Privacy Survive the Quantum Era? - Koin Bülteni",
@@ -38940,7 +38511,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "305e7602ccc4d826": {
    "title": "Altcoin spot ETFs: HYPE and NEAR draw inflows as others see no flows - www.tokenpost.com",
@@ -42015,7 +41586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a3832c3a7ede1c7a": {
    "title": "Crypto Regulations: Russia Approves Criminal Penalties for Illegal Mining - The Market Periodical",
@@ -43810,7 +43381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c0b0774f7b3dc29b": {
    "title": "1 XRP to POLARBEARS - Ripple to The Fated Polar Bears Live Exchange Rate - Bleap",
@@ -44318,7 +43889,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "2ebbe39eb224238f": {
    "title": "1 XRP to QTC - Ripple to QuantumCoin Live Exchange Rate - Bleap",
@@ -44794,7 +44365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "15bf4e7f13a142bf": {
    "title": "Dogecoin holds below $0.05 as weekly spot inflows top $13 million - PrimeXBT",
@@ -45742,7 +45313,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "9284ba52e37d12a5": {
    "title": "XRP and DOGE holders are quietly turning to UE Crypto for fixed daily returns - Crypto News",
@@ -46812,7 +46383,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "96944411e2ffbaf8": {
    "title": "Gold holds ground ahead of US inflation data - ET BrandEquity",
@@ -48951,7 +48522,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d5a97c2e1eb3fa67": {
    "title": "Consumer confidence tumbles 10 points in December as inflation and rate fears bite - InvestmentNews",
@@ -49570,7 +49141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5fc81c068da3d040": {
    "title": "1 SANTAMUS to BNB - Santa Optimus to Binance Coin Live Exchange Rate - Bleap",
@@ -49887,7 +49458,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1d3a7a9ccfb5b773": {
    "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - Forex.com",
@@ -50435,7 +50006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6614ec1cffcd8a33": {
    "title": "1 RAYC to SOL - Raydium Classic to Solana Live Exchange Rate - Bleap",
@@ -50841,7 +50412,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0ecf2753752a19d6": {
    "title": "1 BNB to PURRLO - Binance Coin to Don Purrlo Live Exchange Rate - Bleap",
@@ -51079,7 +50650,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4b98120ea9ec4572": {
    "title": "Gold Rose Up To 21% After Fed Stopped Hiking In 3 Of The Last 4 Cycles. Will 2027 Repeat? - NDTV Profit",
@@ -52182,7 +51753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "029832b796ba7f1c": {
    "title": "Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - TradingView",
@@ -52576,7 +52147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d6d25f7a65619cbb": {
    "title": "1 TWO to BNB - TwoStrangers to Binance Coin Live Exchange Rate - Bleap",
@@ -53232,7 +52803,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5abf733cce2cbe63": {
    "title": "Anthropic shifts Bitcoin's quantum debate toward solutions - FXStreet",
@@ -55730,7 +55301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 8
   },
   "8a47d8e7263db7c3": {
    "title": "1 XRP to CHIRPTO - Ripple to CHIRPTOCURRENCY Live Exchange Rate - Bleap",
@@ -55829,7 +55400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0cbd35ffff106dd7": {
    "title": "1 LONELEGEND to BNB - The Lone Legend to Binance Coin Live Exchange Rate - Bleap",
@@ -56053,7 +55624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "d825530d8a636dcd": {
    "title": "FTX/Alameda Research再次向Wintermute转移25万枚SOL，约合1484万美元 - CryptoRank",
@@ -56109,7 +55680,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "6b88d26b2bc516d2": {
    "title": "Bitcoin, ETH, SOL, XRP 2027 Outlook: Why Bitwise Sees a Recovery - TradingView",
@@ -57206,7 +56777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "61255cc855aa6e41": {
    "title": "1 OFC to XRP - OFC to Ripple Live Exchange Rate - Bleap",
@@ -58319,7 +57890,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3a2b27e6438d71ef": {
    "title": "1 BNB to ZPAD - Binance Coin to zpad Live Exchange Rate - Bleap",
@@ -58338,7 +57909,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e285b2b039b0762f": {
    "title": "Dropee Question of the Day 24 December 2026: Quiz Answer - CoinGabbar",
@@ -58694,7 +58265,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "badb540c9ec1056e": {
    "title": "1 FOOD to XRP - can't afford food to Ripple Live Exchange Rate - Bleap",
@@ -59032,7 +58603,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9b7d6ea25b28bf50": {
    "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030 - The Globe and Mail",
@@ -59376,7 +58947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1e082d00b966b737": {
    "title": "Could Bitcoin’s Proposed Quantum Protection Fail in Wallets? Would Users Know? - Koin Bülteni",
@@ -59782,6 +59353,329 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "8982b31c5f2efe2a": {
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+   "published": 1798046091,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "8982b31c5f2efe2a",
+   "score": 0.38,
+   "words": [
+    "easing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52c2994112619d2b": {
+   "title": "Bitcoin’s Attention Vacuum",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+   "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused on a single product. Combos, the prediction market equivalent of sports betting parlays, have emerge",
+   "published": 1798046820,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "52c2994112619d2b",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7f1e811f539de67": {
+   "title": "Morgan Stanley Says Quantum Risk Doesn’t Break Bitcoin - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qQ0J2aWJZbmI5b0pnV0ZlZUNCWlhxQWZta0R2ZkoxbVpscDY0S1FfQnBjeEd2OHUwZ3lwYkJfdjUtelhSWmN5Rk1mUWFiT2hjcFJ1VjA1dlFYV2RUSDNtNl93eFVTNGN6QXBfcnA3eVAtZDd1LURsOVI3TQ?oc=5",
+   "summary": "Morgan Stanley Says Quantum Risk Doesn’t Break Bitcoin Bitcoin Magazine",
+   "published": 1798046310,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "b7f1e811f539de67",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a3fe518a5acef45d": {
+   "title": "China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpwWHl1TWtWUUZiV1JWT1ZENlk4dHV1bTZwSUgycjdsVXl5SC1penpDUkVCTlZHWEdzLWU4aFB6SlBUTFlNUUtyTFNud0dNeTJnM09hcUp3UXp1THZNTzlFREV4ajJNMzBwTjNZOEtzeThVY2VQMnhCMWJvbTZ5SmJSVU5LUVRXZ0xmVXVOSmF1SlA0cGpZMVlzTV9ZdWs?oc=5",
+   "summary": "China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain Yahoo Finance",
+   "published": 1798044624,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "a3fe518a5acef45d",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "85f609dec0331199": {
+   "title": "Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGZLX2dqeTlCNHpLdjM3em9MQ0VUc3lTSmsxdnA4RmdJa1ZuTGpXVFJON1NieGRrNUQxdndrTVQ4dUxRekhWdXdBT1pmOXk2U2M0ME9NMHpUQ3Ixakt6OTE3S2tRWVFvZGtfX2Z3b2ZrMFpRRWpzSldpN1NVdFFNWmcyVldIVERPNjJ6VXZsdXBRVTdLX1h3SFFfUHBpNTF4U3JUdFZsX1g?oc=5",
+   "summary": "Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% Bitcoin News",
+   "published": 1798046878,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "85f609dec0331199",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b9b5e490da2c123": {
+   "title": "Bitcoin Price Forecast — BTC-USD ($46,684) $51,100 Upside Target on Quantum Relief and $77M ETF Outflow - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0Y3NHRpSmhNZEhNRm9fZEItUzNvbHhtR1JQYWx3Qk1vLWdfU29XZVlNTWtfRURINTRJdVZTajRFSzREQThlSklCTEN6eEF6X0ZKeGg3aS1HajJFMGp0d3lKSGpUanZmSE1IUl9DdDh1eTVnUEZOd0syT0xmbWZQZkp2REVHVFBHZV9JQUdnWTZVbGFfTnA0Q1RQdFRoMzJqbDZDcmNObHN1N0Zo?oc=5",
+   "summary": "Bitcoin Price Forecast — BTC-USD ($46,684) $51,100 Upside Target on Quantum Relief and $77M ETF Outflow TradingNEWS",
+   "published": 1798045897,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "4b9b5e490da2c123",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9d69ce0dea17c833": {
+   "title": "1 BOTBOOK to XRP - botbook to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83QUttekFKSk9YcXFnZTQyYmdTXzFMSUwtaWtseXhhc1ZFRy00ejZDWUxmUllFbktxOWNSSWZDcmNEeGN2ZnZLdEJOa1ZSQ2Q3NnJ2Q2xaY2czeDMzZnFv?oc=5",
+   "summary": "1 BOTBOOK to XRP - botbook to Ripple Live Exchange Rate Bleap",
+   "published": 1798035754,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "9d69ce0dea17c833",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "82788a2649dc18b5": {
+   "title": "Ripple accelerates XRP Ledger quantum resistance roadmap to 2027 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTbkhBdUFtWmcwaUFjT2NOLTRUNzlJZFZlbHJoaWRRT0YzRFVoWG14clpmVW43cDNxeDJLLUpjUUs4al9YcmpnVEQxdWZHTUFaRWZMVVIzNnd6SWp1ZlMzeWtRNDlrWUZaQm1mdTdEVExzZDEyU3c?oc=5",
+   "summary": "Ripple accelerates XRP Ledger quantum resistance roadmap to 2027 Crypto Briefing",
+   "published": 1798046202,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "82788a2649dc18b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72e3092916eb2fde": {
+   "title": "Ripple, XRPL Foundation Seek Full Shift to Quantum-Resistant Security by 2027 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10RFIyOTJFaGt4UWpEa1ljdlFrdDA0SzZTTlQycHVDMnlSaXBONGMydUVuamF4Tk1NMXR3NV9Kb0NIbW01ZlJfcXRTTTdsa1ZqeXlIcA?oc=5",
+   "summary": "Ripple, XRPL Foundation Seek Full Shift to Quantum-Resistant Security by 2027 bloomingbit",
+   "published": 1798046391,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "72e3092916eb2fde",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a4d6b31fd612bed": {
+   "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates - index.vn",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0VQN0ZLSjVGeFJKMER3TXZOb1dtMVV2cnlKWGZONktEUnk5VWJORmNtXzEzcTJnN3M2b3ZWZGsxMzVpbzFGWGp5VmVtRlZFSng5YkhTS1hIZF82RVdvOUJEWFBaTENTc1Etd0hlTEdmWWhsZmZuTkV1Q2pwTTVnVWd3?oc=5",
+   "summary": "EMURGO and Yoroi Retire as Cardano Voting Delegates index.vn",
+   "published": 1797966605,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798047090,
+   "id": "6a4d6b31fd612bed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "22e58b8f47e01a4f": {
+   "title": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0N6cGh1ZmxZOTFrZU9RdDB6bWRjcVNDOFg5WWM1V2hwRHhBamN3M2VPbk8wZGcxd3A5ZU13Z2VGWVRPdmRJRUdYQmVJckxJRHlZTXRkMGgwR255VWRCcjg2SUgzb2M5b1AtOU1ONzhjZWluMU9razBmYXc3c1EzekY0bTBEOThnLXVHdWljSTIxOFlSMy1wQWFPbkc2cGFoWTRFS0pNN3AxNXhfdlFjQTFB?oc=5",
+   "summary": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk Yahoo Finance",
+   "published": 1798045238,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798047090,
+   "id": "22e58b8f47e01a4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9ae1617be1b7eed1": {
+   "title": "Zelenskiy Signs Ukraine Crypto Bill, Exempts Simple Bitcoin Holdings From Tax Reporting - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tR1NwVzVxV1otWWkyRUM2d0lLbXJCRW9QbG9UT0t2TGxuNE9vUm52anBMUzNWY2tLUlhCUHhmNENMMTh0MGl6VzFVdEdGTDZvOTlXXw?oc=5",
+   "summary": "Zelenskiy Signs Ukraine Crypto Bill, Exempts Simple Bitcoin Holdings From Tax Reporting bloomingbit",
+   "published": 1798046649,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798047090,
+   "id": "9ae1617be1b7eed1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8795239d366fa5b7": {
+   "title": "What's Going On With NVIDIA Stock Wednesday? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHRRZzNvY1puQTEtSHAzUjVqQ0VfYWdJWTZHcmMyd0N6eC1McWpOVDQ0MzAyOElNNk9PbUxOaU5VSHotOFJrc1NQcjdGd25abDlFeXJEWC1Uc3VqOWNWakwxVldubi1UaVVKRmZ6MEVndU5nMnZBaE9rYlQxTXJSQndjeldDNUpBZlluTUkxaFpoY0laZWllMzZxU1EyQQ?oc=5",
+   "summary": "What's Going On With NVIDIA Stock Wednesday? Benzinga",
+   "published": 1798046704,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798047090,
+   "id": "8795239d366fa5b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "619ccb9926e8c1ac": {
+   "title": "Leaving Nvidia? What To Decide About Your Company Stock - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVXJOeXhaVmFUbFJjSXh2aEdJTDlkNmRmejRPcWFuSHFmVDRZQVBHV0FoS0pFLUFXZ0M4M1RYVzhwellTSnN6RlhFSjJGUVBGVXhkUXc3empEUzk0akZlLUU5a2hiUHhXZkkyMllTbzR0OTZkeFpCb2ktNU1ZYmYtR3UwWS1pX0RnNnRSVG1tSElIYWlkREQtOERyYnY2UzdjNk9DRktySVE0MTVjZlF5Q2NScFdyZw?oc=5",
+   "summary": "Leaving Nvidia? What To Decide About Your Company Stock Trefis",
+   "published": 1798045246,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798047090,
+   "id": "619ccb9926e8c1ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2cb4d57bb170428": {
+   "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1EzVjNIUUhFR0VXZ1ZYc2JkdnpGckE3NGl6SGRmNWNtVkpSRTZtZ00zZWhrbU9CZjlpdHctQlh0cEZaLW1mS203VzVndUFtbG9fdUhHQXA0X1l3SkRUMWtnQkVnWWdkSEJfQnRNMWZFN1NURm9yLV8yanJoVkNGdXRlZVFIZ0JYYzU1RUNXUHdwcVNROXRmU2R4S19CeWduZTd0bFo4dnhDeUJudmNIOTVzWE1SX0Fpdzg2UWpiZ192eExfQThNNkpHYmliUVM2RlROT1IxTTlMTDdmSFlSZ1VpQQ?oc=5",
+   "summary": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan Yahoo Finance",
+   "published": 1798046477,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798047090,
+   "id": "b2cb4d57bb170428",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28ab9a9a664a6953": {
+   "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeUh5RUMwbWpQeWN4ZV96aHZwcmtDVmxtU0dybWhGMlpZc3VyQWFJTHplUkoxS3ZvM1lZRWkzamE1dk1GMjRIMTVwR3JuT1ZNX0RkQ0tkbTN5Rm53NXZOZXdESE05R2hWZU82amtrRlV3OFVzNHBwWlNqcGFlaWVpd051TUlmenV2VnFOU0VmMDJuR29q?oc=5",
+   "summary": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. Yahoo Finance",
+   "published": 1798023902,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798047090,
+   "id": "28ab9a9a664a6953",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "63827d8f8e55758a": {
+   "title": "El-Erian: The Fed could get stuck cleaning up more of Washington's mess in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON1pQZWJkVE9UTFdNVnpncmdNTVZlaUJwSC1UZFY2ZXpWdVFHc1dMVDViSE1NNU16X0x5eEN5RGtXbmREcXhPcl9GaTBEN0MyYkUtcE9zVlpYRzZOOU9raTdQVE1QdUgzM2t0Qm9rU0NEUHhQUkU2VG9sX21ENnNHbzJ5NWRQMzFxQlEwbzNIVjkySVZkMWJONzJMRjVhUFlOdnlaYWU4WmYycmEtXzU1TmViNUYxY2FZX2l2eDN5anlUSVZwY01LZXp2OXhndWs?oc=5",
+   "summary": "El-Erian: The Fed could get stuck cleaning up more of Washington's mess in 2027 Yahoo Finance",
+   "published": 1798032555,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798047090,
+   "id": "63827d8f8e55758a",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
