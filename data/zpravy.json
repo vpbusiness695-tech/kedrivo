@@ -1,24 +1,5 @@
 {
  "articles": {
-  "1f6e35529c776001": {
-   "title": "Michael Saylor says Bitcoin need not rush quantum-resistant upgrades - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDRFVHFiLS1ZcF9LWXRkbm9ZbTFza1ZLbF83N2Y2cnZXeUllSko3MENmZVJ0cnk1ckFkYmxsc01WRGtCV3dNUUNWTWM5OWNQS3RLNURod05KMFVpM2pEaHN2ejFXTWpndVk0czhNYklmVW5XRGtQTmM1bGdRbFEtRw?oc=5",
-   "summary": "Michael Saylor says Bitcoin need not rush quantum-resistant upgrades Crypto Briefing",
-   "published": 1797819768,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797820275,
-   "id": "1f6e35529c776001",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1630b0db23db33a3": {
    "title": "Kokusai Electric, Tokyo Electron Fall After US Chip Bill Vote",
    "link": "https://thedefiant.io/frontier/technology/kokusai-electric-tokyo-electron-fall-after-us-chip-bill-vote",
@@ -36,59 +17,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b2f68aaf786bbfea": {
-   "title": "Eileen Gu’s milestone, animal shelter’s dogged survival: 5 weekend reads - South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTJoOFJ0RjVpZEZJMnNLVmt1Y0MzTTF2b0lWMmNmTjZTWjUxMGVGYnBXREYyYkozRVR2eG5LclZFMWFjQnU3eHc3ZWZjWldWSERMUEdZc0RHaE11cVE2bHh2anpLcmw1NUpINFhvX2JCSC1tcnk1UHJMamUwUkVQRFA0cjE2QUxYV0JleGZjS3VrVWt2RnYwMk55WkJaQUI2U1lOaFB3S2J5b3hSTzNkWVhTM29wbXhzaXlCb0pFYUpzV21wVVBuN0FHclBRLVVT0gHQAUFVX3lxTE4tbzdVRHdTNnlxMk4xVzQ1WWlyaThDenFmak8xeFNOT1Q3dGJSRDBObWxJeXBWZzRXMXpBVDZQYTZZMThxSFpYMlJDWlU5MlpNdFpIV01fR2RPWWVHZFEzVDBiSXZWUXVQamlwRURfSlpPNW1oRkU1ampJZVF4akJUd2pUcWZsSVNPRzRfc1RVcVh4eUdSUXRtb1pIcWJ6dm1VWV9IVmQ4dnFTTUR2WC1aams5M2pFdzBMUHNRbVRMaE1wbHRpc3pBM3NrV0NqYzE?oc=5",
-   "summary": "Eileen Gu’s milestone, animal shelter’s dogged survival: 5 weekend reads South China Morning Post",
-   "published": 1797820204,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797820697,
-   "id": "b2f68aaf786bbfea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a70bce389b26157": {
-   "title": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGc3k1MlBxYk1QcWZUTHU1eXlleVlvTzRnQlFJOE1hNjcycFRrTTBCQXVTQzVzQWN1SE9CRlhqRUhGV2ZZS0lPdFoyemFicWZQTFh0YTNLZ0U?oc=5",
-   "summary": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach Cryptonews.net",
-   "published": 1797820258,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797820697,
-   "id": "9a70bce389b26157",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3387c2eda342b669": {
-   "title": "Whale Transfers $10.77 Million in Crypto Assets and Sells Them - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82WFV2SEk2XzZWcVdJZXhZdnI2ZzdsTDBYWFZBYTRkNk9OZWltb2poZmFyOWtKa1pySlNLSjNTRHFYN0RfUEVrZzFYRmIzVXY2UWNrU2dHTVhQUQ?oc=5",
-   "summary": "Whale Transfers $10.77 Million in Crypto Assets and Sells Them www.tokenpost.com",
-   "published": 1797820020,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797820697,
-   "id": "3387c2eda342b669",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -120,23 +48,6 @@
    "kind": "trhy",
    "first_seen": 1797821460,
    "id": "19133be441f9309b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d04e0739082e49d8": {
-   "title": "Market mover: Why Nvidia’s troubles shake Wall Street, US - DT Next",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOemkySnNheGQxUjZMd0d4SVhLSTM0b3dGOGdSdnJGRWlFSncycjZ3R2xKUFhFdlBfUmdIbkhYQTJIc2EtTDg2aldzMzd2TGgtdU1WamNMS1BOS002YmNXOFJ2aFhxV19CVnF5NlpnR2JJZW9mWENuTmxhdFY1R190WmRvSElFODDSAZQBQVVfeXFMTUp3ZVEtOWNZc0tYa2NVUmJYVXhraE1PSzJOMWQwSjcyek42ZW1qa3FCVnVSb2l2VlNoM0JOQ1pXcmxiWjkyYUtFLTRZRnhKbnFna3dybkdnaDQzTVZhNDhseTlabmhocU9PRGZRZExpTVRNem1CVUtXc1k2SkZLN3ctUkc1VjB3OFhRd0Z3S240WUhERg?oc=5",
-   "summary": "Market mover: Why Nvidia’s troubles shake Wall Street, US DT Next",
-   "published": 1797819824,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797821460,
-   "id": "d04e0739082e49d8",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -423,23 +334,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "73f68f169ff351fc": {
-   "title": "Anthony Pompliano: AI industry is speed-running crypto regulatory capture playbook - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcVlsZTF3ZjZDeEE3eTVOVnc0Umk2cHphV2h0cGJpdlRYQVUxOEkzM29Hazk1X3QzcXRyRGRSdlRUMFhYWC1NVElnTklVX2hLNmtJNnlBanF3X01BeXB3T1J1aGVxUG9rMGVYcnZrY1RDdHNQZmNhNW0tT3hVck9ibGlBaXVmWVNSX2xJeGlmdw?oc=5",
-   "summary": "Anthony Pompliano: AI industry is speed-running crypto regulatory capture playbook Traders Union",
-   "published": 1797820252,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797823786,
-   "id": "73f68f169ff351fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "6a7994b1b6333eaf": {
    "title": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18) - Gotrade",
@@ -2703,25 +2597,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c2144320a3890375": {
-   "title": "Circle CEO Says Crypto Will Be Global Finance's Best Defense - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXNiVnlUbE9jeHV5LWxDTVJrQU55aTZBN0EweDZOWDhOS2pQdXZvY3JfYWFZLU42b09FNTZmZjlWY0t3Um5pMjJ5WElnMkxPS2tBQTlmOUtneHBTZzc5Z205dVJ3aV9McWhaUWVJbWJWVmhQMURYYUdHMEZUa2p4RzJxT0ZXRGZJQXdlSmZhU3NhbkVzdlVaVGdB?oc=5",
-   "summary": "Circle CEO Says Crypto Will Be Global Finance's Best Defense Bitcoin News",
-   "published": 1797820200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797831667,
-   "id": "c2144320a3890375",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7e62497de79f4c25": {
    "title": "Nvidia aims for sleeper hit of the holidays - www.marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWxYdmhhTTRkczhsQVItR0JZMmpFNVpnWUhsV0lrMFVGbUtFa0FVM29UMnk4M0t2YlBjdUx4V0JDb0hxeFV4S1NyVFg4bW1FcFZ0dURLdWpZN1VMZXV4ZE9JRHJ4dmhqOGljQ05FVk9PUy13NDFSU2hBN05lZ1pfVklPcks2bThrdFpIa2VNN2NsWTV5cW1pbHZxdGo?oc=5",
@@ -3820,25 +3695,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "47a8430a5b63cc97": {
-   "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFRhNEQtd2NZU3RmcVJzU1BHQXBTeHp3cHBfUDR1MHctMVVBcW1reVczRnJtb2VEX2lURkxZWElNXzlJUWo0TGlwdTB6VGE1SlQ1R1hHdWZwLUNGQUgwQ3pwZ1B0X1UxTE9xcEE2Sm9lcXkxVXJQbk9YNERYVXJaVW1adzZsSUxvZVFfeno1Q3dUUQ?oc=5",
-   "summary": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? Nasdaq",
-   "published": 1797820260,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797835259,
-   "id": "47a8430a5b63cc97",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "98aab184be8f63ed": {
    "title": "Nigeria’s Eurobond yields rise 30 basis points after Fed’s December rate hike - Nairametrics",
@@ -6071,23 +5927,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "d764712d322addbc": {
-   "title": "US Treasury Traders Brace for January Inflation and Jobs Data as 10-Year Yield Tests 5% Threshold - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tMjg3MWptV0lRdlUwU1U3cll6cHJRSVlvOC1QWEdUZTdYaFhORlRuRW8yckZtakhUOG5JZ0pzUWloMDZOOGVEV2toNktLZUtjczJSdkp1UzR6Z1JOQUNxZ2kySXpnUEJ6a291OWZsd0ZQcDZVUXc?oc=5",
-   "summary": "US Treasury Traders Brace for January Inflation and Jobs Data as 10-Year Yield Tests 5% Threshold BigGo Finance",
-   "published": 1797819900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797841876,
-   "id": "d764712d322addbc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "691e5a53c6ed009b": {
    "title": "Ethereum OG moves $152 million in ETH after six years of dormancy - The Block",
@@ -64750,6 +64589,80 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc2e90f3e8e996db": {
+   "title": "Trump Warns Chip Export Bill Could Hurt US Chipmakers",
+   "link": "https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers",
+   "summary": "The House passed the bill 331–0. Asked whether he would sign it, Trump told reporters, “We’ll see,” The Wall Street Journal reported.",
+   "published": 1797992935,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797993082,
+   "id": "cc2e90f3e8e996db",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ca4b71393c8bdfe": {
+   "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
+   "link": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
+   "summary": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands.",
+   "published": 1797992868,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797993082,
+   "id": "8ca4b71393c8bdfe",
+   "score": 0.245,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a21d6984b309d27f": {
+   "title": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGg5Tm1tMGZtbUZZV3BmVmFfRDc5M3RUZWI0SncwUDBDSlR3R3VIVkJPYmFlZFZyWTVIU2lURGU3d3R1X3NqMjFoVV9aNHdpYkVzVjFKcUhsU0VZcnYxR29BcTExSG5rUTFFdzd0eVhRLTZEb0JuelRMNmJidnJHVXoxYW4?oc=5",
+   "summary": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 LiteFinance",
+   "published": 1797989912,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797993082,
+   "id": "a21d6984b309d27f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3dc59dfd83c3238c": {
+   "title": "PCE inflation forecast at 3.4% as Fed weighs more hikes - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTHQ4S29hbEkxSEMzUVhWb0dmR3paNUdWbmhtdjR6VWJQXzk0VE01YTZvTVFGbjNucFp4YXBfeFl4aER5NFRkbnNYSGNES0xVWURUY3JoZ0RVVWE5cTZTTzN3LXFXUzIxNXg0Q0hNQl9CYVNxZDVXcnQ1UVVvY1pqYlNYTWIzVmthM1dVQ25Gd3NWU1U5N3N1eUEyNGpvcS1IM0ROZl80YTFyS2M3aFZUNg?oc=5",
+   "summary": "PCE inflation forecast at 3.4% as Fed weighs more hikes JournalArta",
+   "published": 1797991560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797993082,
+   "id": "3dc59dfd83c3238c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

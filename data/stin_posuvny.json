@@ -1,6 +1,60 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 194,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 41.36,
+   "sl": 42.11584391564154,
+   "sl_initial": 42.11584391564154,
+   "tp1": 40.22623412653768,
+   "tp2": 39.848312168716916,
+   "tp": 39.848312168716916,
+   "qty": 24.597526201779637,
+   "qty_open": 24.597526201779637,
+   "risk_usd": 20.03,
+   "notional": 1017.35,
+   "entry_ts": 1797993082,
+   "checked": 1797993082,
+   "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net“; sentiment LTC +0,04 (2 zpráv za 24 h); trend: cena 41,36 $ pod 50h průměrem 41,91 $; RSI 14: 39",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.71,
+   "last_price": 41.36,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net",
+   "fees": 0.508677,
+   "slippage": 0.203471,
+   "funding": 0.0,
+   "funding_ts": 1797993082,
+   "trailing": true,
+   "atr": 0.5038959437610288,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.3 ATR"
+    }
+   },
+   "base_risk_usd": 20.03,
+   "orig": "papir_graf:94"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -13921,14 +13975,14 @@
   ],
   [
    1797991868,
-   1956.68
+   1955.97
   ]
  ],
- "next_id": 194,
+ "next_id": 195,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1797992488,
-  1956.68
+  1797993082,
+  1955.97
  ]
 }
