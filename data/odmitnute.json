@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1549.21,
    "entry_ts": 1798017673,
-   "checked": 1798025492,
+   "checked": 1798026075,
    "reason": "„Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com“; sentiment BNB +0,48 (1 zpráv za 24 h); trend: cena 450,68 $ nad 50h průměrem 448,38 $; RSI 14: 51",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "341",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.6,
-   "last_price": 449.65,
+   "unrealized": -4.17,
+   "last_price": 450.65,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 2396.42,
    "entry_ts": 1798017673,
-   "checked": 1798025492,
+   "checked": 1798026075,
    "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,26 (13 zpráv za 24 h); trend: cena 59,08 $ nad 50h průměrem 58,48 $; RSI 14: 54",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "339",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.99,
-   "last_price": 58.82,
+   "unrealized": 1.57,
+   "last_price": 59.08,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -116,6 +116,64 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují long (sentiment +0,24), skóre kvality 56 < 60"
+  },
+  {
+   "id": 331,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.67,
+   "sl": 7.7684441686610075,
+   "sl_initial": 7.7684441686610075,
+   "tp1": 7.522333747008489,
+   "tp2": 7.473111662677984,
+   "tp": 7.473111662677984,
+   "qty": 176.67102306326018,
+   "qty_open": 176.67102306326018,
+   "risk_usd": 19.3,
+   "notional": 1355.07,
+   "entry_ts": 1798025492,
+   "checked": 1798025492,
+   "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": "343",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.95,
+   "last_price": 7.67,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist",
+   "fees": 0.677533,
+   "slippage": 0.271013,
+   "funding": 0.0,
+   "funding_ts": 1798025492,
+   "trailing": false,
+   "atr": 0.06562944577400522,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je nad 50h průměrem, skóre kvality 52 < 60"
   }
  ],
  "closed": [
@@ -23064,14 +23122,14 @@
   ],
   [
    1798023071,
-   660.87
+   674.86
   ]
  ],
- "next_id": 331,
+ "next_id": 332,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798025492,
-  660.87
+  1798026075,
+  674.86
  ]
 }
