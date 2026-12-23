@@ -16,15 +16,15 @@
    "risk_usd": 32.49,
    "notional": 2103.58,
    "entry_ts": 1798034491,
-   "checked": 1798041693,
+   "checked": 1798042273,
    "reason": "sentiment; sentiment LTC +0,05 (0 zpráv za 24 h); trend: cena 41,47 $ pod 50h průměrem 41,94 $; RSI 14: 41",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -12.93,
-   "last_price": 41.7,
+   "unrealized": -20.03,
+   "last_price": 41.84,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7713,14 +7713,14 @@
   ],
   [
    1798039265,
-   1900.5
+   1893.4
   ]
  ],
  "next_id": 99,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798041693,
-  1900.5
+  1798042273,
+  1893.4
  ]
 }
