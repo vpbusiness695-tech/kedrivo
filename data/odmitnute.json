@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1355.07,
    "entry_ts": 1798025492,
-   "checked": 1798047672,
+   "checked": 1798048289,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": "343",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.6,
-   "last_price": 7.662,
+   "unrealized": -4.88,
+   "last_price": 7.693,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1395.36,
    "entry_ts": 1798027872,
-   "checked": 1798047672,
+   "checked": 1798048289,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,675 $; RSI 14: 45",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": "345",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.62,
-   "last_price": 7.662,
+   "unrealized": -5.02,
+   "last_price": 7.693,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -116,64 +116,6 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "cena je nad 50h průměrem, skóre kvality 52 < 60"
-  },
-  {
-   "id": 340,
-   "coin": "LINK",
-   "direction": "short",
-   "entry": 7.6,
-   "sl": 7.702127012826234,
-   "sl_initial": 7.702127012826234,
-   "tp1": 7.446809480760647,
-   "tp2": 7.39574597434753,
-   "tp": 7.39574597434753,
-   "qty": 342.1084063184911,
-   "qty_open": 342.1084063184911,
-   "risk_usd": 38.6,
-   "notional": 2600.02,
-   "entry_ts": 1798034491,
-   "checked": 1798047672,
-   "reason": "„Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -“; sentiment LINK −0,53 (6 zpráv za 24 h); trend: cena 7,590 $ pod 50h průměrem 7,679 $; RSI 14: 37",
-   "quality": 95,
-   "trend_ok": true,
-   "suggestion_id": "346",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -22.77,
-   "last_price": 7.662,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - Coinpedia",
-   "fees": 1.300012,
-   "slippage": 0.520005,
-   "funding": -0.2612,
-   "funding_ts": 1798041600,
-   "trailing": false,
-   "atr": 0.06808467521748991,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.7 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
   }
  ],
  "closed": [
@@ -21681,6 +21623,70 @@
    "gross_pnl": -34.68,
    "pnl": -38.6,
    "r": -1.0
+  },
+  {
+   "id": 340,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.6,
+   "sl": 7.702127012826234,
+   "sl_initial": 7.702127012826234,
+   "tp1": 7.446809480760647,
+   "tp2": 7.39574597434753,
+   "tp": 7.39574597434753,
+   "qty": 342.1084063184911,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 2600.02,
+   "entry_ts": 1798034491,
+   "checked": 1798047672,
+   "reason": "„Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? -“; sentiment LINK −0,53 (6 zpráv za 24 h); trend: cena 7,590 $ pod 50h průměrem 7,679 $; RSI 14: 37",
+   "quality": 95,
+   "trend_ok": true,
+   "suggestion_id": "346",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 7.662,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - Coinpedia",
+   "fees": 2.617493,
+   "slippage": 1.046997,
+   "funding": -0.2612,
+   "funding_ts": 1798041600,
+   "trailing": false,
+   "atr": 0.06808467521748991,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.7 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 7.702127012826234,
+   "exit_ts": 1798048200,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -34.94,
+   "pnl": -38.34,
+   "r": -0.99
   }
  ],
  "equity": [
@@ -23722,14 +23728,14 @@
   ],
   [
    1798047090,
-   366.39
+   339.7
   ]
  ],
  "next_id": 341,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798047672,
-  366.39
+  1798048289,
+  339.7
  ]
 }
