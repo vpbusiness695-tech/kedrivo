@@ -1,68 +1,5 @@
 {
  "articles": {
-  "046bed9d1d4b7630": {
-   "title": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
-   "link": "https://bitcoinist.com/bitcoin-back-to-back-annual-losses/",
-   "summary": "Twice the December low would still leave Bitcoin almost $5,781 short of last year’s close. The claim of a record bear market is harder to prove.",
-   "published": 1797838908,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797839459,
-   "id": "046bed9d1d4b7630",
-   "score": 0.149,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26bf7efc0b9ae723": {
-   "title": "Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTC1qRm15c055XzY2b3JQcm54dzlxdmxTVGlGM2RCejhGdDB1bjViZzVoNUpCNlpSNFR4RGdENzNiOFc2STQyM2tpQ2lLNkg0UDBwdEMyVDBDejdQNi1oaHpVLUhYM0xMeXRPV3hBUGdTemo4aThaeG52Y2lOVE50MzRJLTFNYi11bW5CSl9ldWVtQTZTVUVlN1g4M0dJM2p4WERZVno2Umx5Y3Fh?oc=5",
-   "summary": "Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak FinanceFeeds",
-   "published": 1797839180,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797839459,
-   "id": "26bf7efc0b9ae723",
-   "score": -0.635,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21b445061a8f5eb8": {
-   "title": "The Smarter Web Company launches daily Bitcoin buying program - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRjMyMHQwUDNlNFJCNFpTdWRvZVlvSjBHb011eHN0MzJVN2dSWGhtb3JRcFhCTUNzMzlmdWlCNjMtQncydGY1bzFLSi01RENXcWh2ZV9SbWhnMGVZWWVhSk00R3FYb3lrVnJWb2tKS3FreUNqVGg2d0RoOXBZV092cl9EX2VIdkRkMXl3cmRjd0k?oc=5",
-   "summary": "The Smarter Web Company launches daily Bitcoin buying program Yahoo Finance UK",
-   "published": 1797839160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797840670,
-   "id": "21b445061a8f5eb8",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "bb01fcfa3ea92eab": {
    "title": "Key facts: CleanSpark raises about $372 million from Bitcoin sales; gets 585 MW designation - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONWQ3b3VWenlnU291VDlxcE1jakNheTc0QVItSDR3SHlCbW8wTzZhM3BreUw3czJzRmNLZmZySUR6LXZTR1JBdHQzb29UOHBUc2lvUTJldTYyMGlTM3ZPMDU0ZUpRS3hXTHdZZDA4SDJEOEFXMDNOZElZS3JBWDJLUTh4ZFAxVVNtVVdoTFRyeVBaMHZ2b0hNcllWN2FOaWdrTHhaOU95YV9uVmN2RUJOQndmelBzWnJmX2RTaXo5QlV0b2RRcXVQRUZzM0c1QVp0YmZpNGVITlZLVkxobk5HVGlYQ2k?oc=5",
@@ -124,28 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8fabf8287cfa7679": {
-   "title": "Solana developer proposes Ed25519 ban and quantum-resistant asset recovery - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DYkpKdElIVjVLQ1RuMzFqNEpGQ1gwakwweEg2UXpkRlBvcXM4MS01UXgtc0stSDNYQWswc1JReDZOVHl6MWUwZktId2VfdXVJSktkTGN3N0dFVzN3ckdvb1BrQTFzTzVpc3E0eG1scXVJQ0ZEZUFNUmtHUWQ?oc=5",
-   "summary": "Solana developer proposes Ed25519 ban and quantum-resistant asset recovery Crypto News",
-   "published": 1797839280,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797840670,
-   "id": "8fabf8287cfa7679",
-   "score": -0.716,
-   "words": [
-    "ban",
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "310b4e5346878d39": {
    "title": "Binance Futures’ SOXL Tops SOL in 24-Hour Volume, Ranks Third - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvS0Z2SEZfNVpPZUlYMmhfWUdXZS1zbVZhRUg3MGstN1VkT2tuLXBjcDVuMWhWeWZjVUlHU1llNE5OMnZUakZnY3lrNWtRcnBJSS02ag?oc=5",
@@ -203,61 +118,6 @@
    "big": false,
    "cluster_size": 37
   },
-  "e6fe1ca23c93055d": {
-   "title": "Ethereum News: ICO Whale Wakes After 6 Years, What Is Next? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORUd2RVlWYmdScVJLbHRha0hPdjU4MGJuaXl1bDA3MWFNWFpxMkw1QzVSTENheTRhaEhaWXZwT3lKQ1prRE5sZEVSY1YtTGVHel9COWFwTTc4THRHVFRlSkplS010SE9RQm4xN2NkRlhGdlQ3anhoOWd2N1hncEY3N0g1bFBBeXNVOTY1WlhZMA?oc=5",
-   "summary": "Ethereum News: ICO Whale Wakes After 6 Years, What Is Next? CoinGabbar",
-   "published": 1797839100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797840670,
-   "id": "e6fe1ca23c93055d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "59e07be15c6aef01": {
-   "title": "Chainlink (LINK) Price Prediction: $7.86 holds above support as traders test $8.06 resistance - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ3lQSDdfX1F1TXl5d1pEZ2l5QXB3OWlYZ09wakh1TlItZV9tSUNrMzhnNnE3a2trMGk5UkFHT0JmNnV0SUVKMDRveFd0djJtVjBhQzFjck1Zd2hIMW9ud1ZMU2ZhWWdGYnZFYlJ3T3BUNlJWRDFvTHVCdUpJSXctSmhvWFA5Z1NyLVZlMXM4RmVxQ3RNMFREZnp3?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: $7.86 holds above support as traders test $8.06 resistance blockchain.news",
-   "published": 1797839160,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797840670,
-   "id": "59e07be15c6aef01",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9f4106da2ebe7f0b": {
-   "title": "Sui Price Prediction: $0.58 holds near the 20-day average as post-quantum and ETF headlines keep Sui in focus - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNanFJQnBMTzVMYU5PdjVZMnpyLUFNSGRLUGRoOGo1VlNiUC1IR0ZEN3VGcm92ODdNTDVIa2dyYW40UjdvZUgxdFYxZlFLSjBNRWRRSFJ1a2g1Y3R3WDlJM3NqdThOQWd0Skw3M3A1c0Y0Z01ZdGo4OTlpZ19CNjFkWnUxQm9XcmRMUF8tOQ?oc=5",
-   "summary": "Sui Price Prediction: $0.58 holds near the 20-day average as post-quantum and ETF headlines keep Sui in focus blockchain.news",
-   "published": 1797839460,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797840670,
-   "id": "9f4106da2ebe7f0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ce7be6f2cec6b59c": {
    "title": "Own Nvidia? Watch The Investigations, Not China - Trefis",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVBJQjZuRTBRQ0xtWmllZTlCc1dzOWxCRmZPZFNlSG5FWUxsMkNTSTVMamhKOEJPLTZtVm80QWpJZW9FM3VYemdvWkszVUtUZ1FoaVFPemdZM2NJcV94eHF5RWxFY2I2TnFqa2JvSVlMMFczM0szQ1daLWctdXNVeTlGejJ6VDR3YUMwbW5jcHR4Z0tQU0lpYkxod0R1UzJhZHF0VEtaMWRvQQ?oc=5",
@@ -274,27 +134,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "234b95c526636666": {
-   "title": "The Smarter Web Company launches daily Bitcoin buying program - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYmFSYXo4SVJXNjhsNkkzc3ZybkZQVVFiVzZfOGMzQTJQbkdrMkFHNGVqWGNqVzVFeWlya01leWVTTWxQcERzMmlIRlBqLXJCUzd6STM2YzIwNF83aG5pSFJvV0owYmRFNlV6SGhOQzN4ZHBfZzhBMDVoZkRVa2k1dFprT3NFX0pDa3Jqa3lrbC1NQXh4dnJJN0FSVThHWHJiRmtIcVN0aFRfOVJ4V1JfUzdFbV9scklPNHgxeGFROS1Oa25FYy1hUU12ODE?oc=5",
-   "summary": "The Smarter Web Company launches daily Bitcoin buying program Proactive financial news",
-   "published": 1797839160,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797841260,
-   "id": "234b95c526636666",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9fc382578fe632fc": {
    "title": "Capital B expands Bitcoin holdings to 3,571 BTC as unrealized losses hit €161 million - Crypto News",
@@ -6669,27 +6508,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a5df769691860a0a": {
-   "title": "Solana Developer Publishes SIMD-0782 Draft on Q-Day Switching and Two-Phase Recovery Verification - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbjE5TWN3ZzBaMkc2YkVPX0xraVB6dkJMRDl0a2JrT3ptc0ZVNXJqWEcyV3B5LXFfSkNIdS1HdXNDVjY0RUg1aHQxVFdBVmIzYXRfdW5OVGM4cThITjEtRmw2cld3T1FGOThkYlZ5WFRKY0Z4d29yNDFqVXp1WHZRNlNXWUhWc09qNWt3WUg4TkRVdlFpdVRxZUFZaldkSmFfMnlHdWowNWZXLUFUbW9OZGZBWVlNbWhBNlk0ZnhSbWl6NHEyb2k2SkU0ZC16YlVOMFB0anIxbU9lYVQ0MkE5ZExXSTRzbi1tLTZJWTlac0ctQQ?oc=5",
-   "summary": "Solana Developer Publishes SIMD-0782 Draft on Q-Day Switching and Two-Phase Recovery Verification TradingView",
-   "published": 1797839460,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797853875,
-   "id": "a5df769691860a0a",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -32435,7 +32253,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d4537ddefb66c3e9": {
    "title": "XRP XRP (XRP-EUR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -32866,7 +32684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "010fb81bbb703c35": {
    "title": "1 BNB to GOATIE - Binance Coin to Goatie Live Exchange Rate - Bleap",
@@ -35921,7 +35739,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3b2cf18367a2f724": {
    "title": "1 GOOSE to BNB - The Goose to Binance Coin Live Exchange Rate - Bleap",
@@ -45812,7 +45630,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "9f019f84949b6657": {
    "title": "Anthropic Lets Claude Save and Reuse Website Logins",
@@ -45980,7 +45798,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0308bd403b9fea44": {
    "title": "Dogecoin Price Prediction: Can DOGE Clear $0.05 After Bridge Exploit? - Cryptonews.net",
@@ -51521,7 +51339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "99d61d9cb9002263": {
    "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. - The Globe and Mail",
@@ -62260,7 +62078,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "47c206147ed169ff": {
    "title": "1 BNB to P27 - Binance Coin to PROJECT 2027 Live Exchange Rate - Bleap",
@@ -62621,6 +62439,121 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "0adcd452967e8064": {
+   "title": "1 ETH to SUPERSONIC - Ethereum to SuperSONIC Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aWE5qMjdNY2dqcVVQWF9scjN6QXZLY3lzdzFFdE5ObTRBSWdMWFBFeDIyRU1maVJYU3E1Qmd5LWxxSm1ELThyNUUwTDRFTTlzbVFRcm1uWDhxZ2haQ2dzZnJyckRiNUpDZEt5VEFNd1BRdw?oc=5",
+   "summary": "1 ETH to SUPERSONIC - Ethereum to SuperSONIC Live Exchange Rate Bleap",
+   "published": 1798007963,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798012272,
+   "id": "0adcd452967e8064",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10aeffaa9c1eb9a5": {
+   "title": "Anza claims Solana’s Quantumglow unaffected by Anthropic post-quantum research - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcVVnZ1l5ejRhdzYzN2d1NHVmYUZiSVBXSHF5Sjkzd3hiVl9fdnNmMFZLemRIc05zb21vSzdyVkY2TUJaaFp4MTlrTWl4WEtCUnBhOVdKQ3VRQnFFam9rRF9JU2Zac2YzdGdyR09kMnB5WTBfRDQ1ZGRSY0psRFpNQzEta1c?oc=5",
+   "summary": "Anza claims Solana’s Quantumglow unaffected by Anthropic post-quantum research Crypto Briefing",
+   "published": 1798007342,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798012272,
+   "id": "10aeffaa9c1eb9a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6704c6df2918cee3": {
+   "title": "1 SOL to ADA - Solana to GPT-ADA Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fOEFKdmJSck1ka2kwVHFlWDdxQy1xb19XSGRjMWFUYTZDTGtaaFJuYXpvSmlPenEyUGJmSjl0VzNucTQtczgwTXBNWk1iTVFUdWpjM2tNVEdPbGR0QzY3R3BBRXQ?oc=5",
+   "summary": "1 SOL to ADA - Solana to GPT-ADA Live Exchange Rate Bleap",
+   "published": 1798007944,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798012272,
+   "id": "6704c6df2918cee3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6f91af7ad163f30b": {
+   "title": "Bybit Expands Flexible Crypto Deposit Products, With Tether Yield Up to 10.22% - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OODhJTlIwWHZGWXZUYlZNNUpjR0VEWnFjRGFZZVRzeF9MdTZHMnZSalVacEFGTFJ3NmcxanBxaXBhdUxsX0FjZFJwTnhCS1ZzMDZ3OQ?oc=5",
+   "summary": "Bybit Expands Flexible Crypto Deposit Products, With Tether Yield Up to 10.22% bloomingbit",
+   "published": 1798011868,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798012272,
+   "id": "6f91af7ad163f30b",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bda226649c00c79": {
+   "title": "1 XRP to EMBERVANE - Ripple to Embervane Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSdFZMajlweVJIdnRybFBoNFR1b205ZFJ6TlF5anhwUk8wRmtMSjJoVTBzOXJJY25Zd2xJQ0NURDR6d2Q5QzF6WWFiN215akM1SDg2RVpUZ1o0VHByU0h2dnBB?oc=5",
+   "summary": "1 XRP to EMBERVANE - Ripple to Embervane Live Exchange Rate Bleap",
+   "published": 1798007791,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798012272,
+   "id": "3bda226649c00c79",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "5ac043866e32084a": {
+   "title": "Litecoin (LTC) Price Prediction: $41.76 holds above $40.67 support as futures flow stays cautious - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlRyY1NYbTJoeVBsQ1VPVFV3SkxicHFDRzN4aDRnelFYQllUNWpSTGpxOHhlY1l6U0NmeUFlVUx3eVJTYzFHNzlFb2ozQUZTOTdkOWx2MTJXOUd4alIzR0RBTDhyaWtwMnprOXVPY0ljNmhudjBOVWdoWXJBN0FwS0ZBZERuX1MzanhodkV2RW9WT3ZqWGc?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $41.76 holds above $40.67 support as futures flow stays cautious Blockchain News",
+   "published": 1798011180,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798012272,
+   "id": "5ac043866e32084a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
