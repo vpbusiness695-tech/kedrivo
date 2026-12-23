@@ -1,96 +1,5 @@
 {
  "articles": {
-  "b9e68d24cae94b50": {
-   "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-   "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-   "published": 1797860136,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797860460,
-   "id": "b9e68d24cae94b50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "81b40a71c941e0f1": {
-   "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTcGhVTXNLWlJ1UXFUM2tuUjFWTlFvcF9RTWZKTnVJOGpwNmJhbzRnSXdLZEJYQTBhS0x5ZDdaX3laUWY2YXFWYmU1bmVmN0FNaTZzaktEMV9KaV80Y1ZKY0ZYdE1mYlFGRllQM1pqU2ROLWxtaVREZW5hWlg?oc=5",
-   "summary": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging DailyCoin",
-   "published": 1797860059,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797860460,
-   "id": "81b40a71c941e0f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8cb50f91a7308712": {
-   "title": "Federal Reserve: Rate hikes expected in January and March - TD Securities - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2VwbHhWT2NSSnIydjZhRGRhUjlreWlWQ0RPLWx6dGpQbjdPZnZYVXhTUDkzbHlUZVFtU3llbmVtMFhEUF9qc1Y0cDdkbVpCLWcyMjRhU2lxN1pYdGdLeEZzc01MWk5VUTE0T3EzbHJRNFF0TUZJeXQ2YnZkWTBsRlRIZmU1SGxrLXlSdXpZWmNFS0pjZFB4LVVlTGZqMTB2X01jNGNVcVVNS1RkM0kzMmhORQ?oc=5",
-   "summary": "Federal Reserve: Rate hikes expected in January and March - TD Securities FXStreet",
-   "published": 1797859952,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797860460,
-   "id": "8cb50f91a7308712",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1bb6321de559be02": {
-   "title": "The Fed Tightens And Eases At The Same Time (SPY) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDR0VWRMMDd4MURlNW1DMUkwR3FaYUFUMFZ1dGNseEREcEpyd3ZmVktnZ09lSHBlazB4VWN1OTExN2tLYlotWWdpZlNJbWEyNFRVdldseDg3U3B3R01WcDRuUk5fZWZtb2lOSmdqRjVWWlRIdFk4OUlkbTdXSkNRTzd3dTJSMGlTa2FQVQ?oc=5",
-   "summary": "The Fed Tightens And Eases At The Same Time (SPY) Seeking Alpha",
-   "published": 1797859920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797860460,
-   "id": "1bb6321de559be02",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "857f8fc366d2f0a7": {
-   "title": "Justin Sun and World Liberty ask judge to dismiss federal WLFI lawsuit",
-   "link": "https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access/",
-   "summary": "A joint request to dismiss the federal case leaves open who can restore voting rights or lift a transfer restriction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797860450,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797861070,
-   "id": "857f8fc366d2f0a7",
-   "score": -0.635,
-   "words": [
-    "lawsuit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "85b64df15973cd2f": {
    "title": "FPT Signs Deal to Buy Pasqal Quantum Computer for Vietnam",
    "link": "https://thedefiant.io/frontier/technology/fpt-signs-deal-to-buy-pasqal-quantum-computer-for-vietnam",
@@ -129,23 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a4937a6b43f81d70": {
-   "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging",
-   "link": "https://www.investing.com/news/cryptocurrency-news/ricchezza-coin-ricz-announces-global-trading-debut-on-biconomy-with-privacy-and-encrypted-wallet-messaging-5098316",
-   "summary": "",
-   "published": 1797860460,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1797861070,
-   "id": "a4937a6b43f81d70",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "7fcc070231b6056a": {
    "title": "Bitcoin's 4-Year Cycle Is Intact — With a $5B Catch - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWl6WUlldUZMM3EzRFhIdU0wNEhBWGdrdzQ1QWdqT2JtWmxSWDUzV0VXcVNvanYwZ2EtX2t4MzdoTEktaGVSZG91WVNhWnkyYzFfa0Q3a3Y1MmpJZzJzN1I2VUNFeUdLbGZSVWozaGRycXBRZ0RzRUQxMzRkQ1pMak1sNHFSLXdTWXluRXhObFhGTmNvdDE3a2JUZE9Ea0xVX3YzOGp6TzVDclVodXc?oc=5",
@@ -155,25 +47,6 @@
    "kind": "krypto",
    "first_seen": 1797861070,
    "id": "7fcc070231b6056a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2ec2dd5667204626": {
-   "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move? - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1djbGVHRUlUcWU2a2F4dm5FVlNSUnptVW1Fb2NMZEFBaDhBSkF6UzFhZldtSW1UZy02eWtITlE1bmZoX2JPcDFFQlVDcEZwZXpGeE9uUGlqTjV2Q01DeG5Cd2Q3bFAzNTdMNURPX01nR0ZjZ1FodU9Uem9vcHp1bHA4YTV3QQ?oc=5",
-   "summary": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move? Decrypt",
-   "published": 1797860136,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797861070,
-   "id": "2ec2dd5667204626",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -412,23 +285,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "ea56c3def05bf26c": {
-   "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVN2RVN1Z0l3RFhUNTl1NkJNRzVwbjBpMzFTazV2dS13TkZCV2xTNzJNc0xyeXFMaGNLNTczdTc3dkZkSTJsX1FkdkJyc3IySlZzQm9VaklwRU9Gd05FczNmNV9fNDFnc0NHQ2JUMksxN05KMVZXcmFZV3ExaXliYVpZbEt6TUl4WHFLZlRQOGM?oc=5",
-   "summary": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging DailyCoin",
-   "published": 1797860059,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797862263,
-   "id": "ea56c3def05bf26c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "b0aa4b8382f39916": {
    "title": "LTC slides almost 5% as oversold signals emerge near $41.28 support - Traders Union",
@@ -2455,25 +2311,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "d63b153c290b3579": {
-   "title": "💥BREAKING: BITMINE REACHES 5% OF ETHEREUM SUPPLY TARGET Here we go 🚀 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOVEo3ZkVBYjVNMndBeDBfcUp3WkNyMXhWUXMySld2N0pRdEhzMDdSb2VVcVNtSW9pM1I1TTMtWkdYTFpBdnVPTDdKalFHck9ISVZlY05aTXp3WDBVUURobFpvaG8tRFNJWktqbUtlbVBUX2RRNHZfZFFiZ0JQbnVSNGNzenpRNWZZMUlBY3dnRHk3aXFEb29hS3N4X3l4S2FzOEVIWjBwT1FlVXd6Q0thNmNMUmp6UVA1clVib1dtSm5HUHRUTnkxd3IzbU9GRmVTWlk4cUg5UFV3NFpqS004Q05uZnJ3UG9SeFhEcGVHVjFqSThNU0hYVjZWTW9Jc2pmdWxBSk1QMDZhSTE5VjNqT3ZxZldTbjBEcF82cTh1WWkzQXNkMklOSXlfNURNSzlFc29vTDhkSXV1UmJlaEdfSlRKX3dpMUUxTFMwUW5lMTRONzNEcG9GQmhHWTkyaF95bmpKTHlydDB6MkJNaWNpSWFuM0dyWHR5TjZXcTd4NjlFUDQzMDBpVmhDamNOQjN4RnFMd0tB?oc=5",
-   "summary": "💥BREAKING: BITMINE REACHES 5% OF ETHEREUM SUPPLY TARGET Here we go 🚀 Moomoo",
-   "published": 1797860452,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797867085,
-   "id": "d63b153c290b3579",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1993fae6cd9344ef": {
    "title": "BitMine Accumulates 5% of Ethereum Supply - ForkLog",
@@ -6410,25 +6247,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a17ad7d598332515": {
-   "title": "Bitcoin Lags U.S. Stocks for More Than a Year, Extending Underperformance Beyond 2022 Bear Market - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWc2N3U0pQZ1VVeXUtVEhGUE9VWE1MT0xDa3pjQjZOdVBidHhjb0RCMEhtb1JodWtIb2JwS0lfZ0FVS3U5cG1MaktsRkFLdFJzUFFkLQ?oc=5",
-   "summary": "Bitcoin Lags U.S. Stocks for More Than a Year, Extending Underperformance Beyond 2022 Bear Market bloomingbit",
-   "published": 1797860404,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797877268,
-   "id": "a17ad7d598332515",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -12537,25 +12355,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a63ea80619eb4768": {
-   "title": "1 BEACH to SOL - Solana Beach to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTTBZM09GSk5PR1NWUnBSQUN4STkzbFFSQmxObGhyLVI1VXpOMW1MdmFuRHd5eTdOYXpkeVNGVnAxTjlxZVhSQncwZHY1LVRscEI5Z2VYSUdRTWpfN0xBRjRXXzFxdw?oc=5",
-   "summary": "1 BEACH to SOL - Solana Beach to Solana Live Exchange Rate Bleap",
-   "published": 1797859980,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797899485,
-   "id": "a63ea80619eb4768",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 10
-  },
   "6bbaf0f9d7b81ce1": {
    "title": "Chainlink Price: LINK Reserve Grows to 7.37 Million Tokens, Price at $7.70 – is the Weekly Gain Enough for a Turnaround? - AktienCheck.de",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb21sM2YxNXBmZ2JCVmNiOEVFLUREQ2ZlNzJPbTVQc2VlWXhxSllMRGN6TzZCeVpOUk9aSnRzczI0dnVaS2x6V29Hak91V3lZeWo0T3o2dDV5Qkg3b3hWNjRUOHBrdFdoVmY2Rlp0SGZRbS0welhXd0VDZUl1R1lVdjBTdDJmTnBaZm42TWdvS0FIbTl4bUhRbg?oc=5",
@@ -15215,25 +15014,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "5744b6927c9d0f13": {
-   "title": "Strategy Triples Bitcoin Purchases, Holds 855,000 BTC With Value Nearly $26 Billion Below Cost - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2owNkVZNHN1VlZwSUdLYUhUcEtWWXhBbHUyeWI3QlZXVjBmaGNZczVtWmFpNGZaZDExQzFuZFJWREVYU1pTMllsZjk0WjVrQkNQWEc5aHVKTEp4MGFzbVpWVHczN201dWlYRlBfbmVrQTJYZG5sWWZUMTV2WHBnOExsLU1SMENNZmZvcE4zRkJPQWhPX050Q3V1YXRqQklfcjBMa1cxY25fVE1GbTV3NVg3dlpDUkpxSU1PSHlNTks5NXJMcnFrTm9R?oc=5",
-   "summary": "Strategy Triples Bitcoin Purchases, Holds 855,000 BTC With Value Nearly $26 Billion Below Cost Koin Bülteni",
-   "published": 1797860310,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797913886,
-   "id": "5744b6927c9d0f13",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3393d9ae4af0d105": {
    "title": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock - Yahoo Finance",
@@ -28982,7 +28762,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fadc03c38fa0512a": {
    "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6. - Nasdaq",
@@ -47131,7 +46911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "61de75f913666981": {
    "title": "1 WIFC to XRP - dogwifhat classic to Ripple Live Exchange Rate - Bleap",
@@ -50866,7 +50646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0af5f2160a77066c": {
    "title": "1 FOOD to ETH - Foodcoin to Ethereum Live Exchange Rate - Bleap",
@@ -52912,7 +52692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "13b73c23f65cad66": {
    "title": "Pumpfun App Referral Code 2027 \"CUT100\" – Connect Your Crypto Wallet and Manage Platform Access - Steady",
@@ -53743,7 +53523,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "88bdaacc18c01d5d": {
    "title": "1 BTC to XRP - Big Titty Christmas to Ripple Live Exchange Rate - Bleap",
@@ -55802,7 +55582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8b34bdeb8a24bceb": {
    "title": "BlackRock and other Solana funds receive AAA ratings, establishing institutional standards. - Moomoo",
@@ -57484,7 +57264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c16987f4590f4084": {
    "title": "Morgan Stanley strategist says quantum risk doesn’t invalidate Bitcoin - Crypto Briefing",
@@ -58194,7 +57974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e3bc2e645649f1a1": {
    "title": "10 Years In Crypto And I Had Never Seen Anything Like This On Bitcoin (BTC-USD) - Seeking Alpha",
@@ -58232,7 +58012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "03824ef7d5e9c82a": {
    "title": "1 USFF to SOL - United States Federal Fund to Solana Live Exchange Rate - Bleap",
@@ -58397,6 +58177,255 @@
    "words": [
     "falls"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f0726af620e9423": {
+   "title": "USDT Supply Drops $2.55 Billion in 7 Days. Where Did It Go?",
+   "link": "https://bitcoinist.com/tether-usdt-supply-redemption-cost/",
+   "summary": "Buy 100,000 USDT at Tuesday’s closing price and the bill comes to $99,873. Take those tokens directly to the issuer for dollars and an approved customer would get back $99,000 after the standard redemption fee.",
+   "published": 1798032922,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "8f0726af620e9423",
+   "score": -0.1,
+   "words": [
+    "approved",
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c133b880698ae516": {
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
+   "published": 1798032960,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798033275,
+   "id": "c133b880698ae516",
+   "score": -0.025,
+   "words": [
+    "reserve",
+    "sticky inflation",
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ee17f1f0ce5ad3e": {
+   "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50cDJnWE5Kd09RRHJQOTlQbFRjMHZCZTJrcTNyRlp0cjhFWnI0MGN5Z3pVSU42UFFiajhsa3QybDJZMTZ1dUhtUGJDV01BVkRCeVJZM25iZ0I5bnExajNROWtRODFUb3dzZy1GcjJsRnAwaHdlVXc?oc=5",
+   "summary": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree BeInCrypto",
+   "published": 1798017788,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "1ee17f1f0ce5ad3e",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c27eb014812085a": {
+   "title": "1 ETH to NIETZSCHE - Ethereum to Friedrich Nietzsche Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPRDBkY3MyLWotcTBhcXltWnQ4TVp4c1I3emdRWlhTd0JSVU1uWUFiVHhxcUlGYVA3a0ZkczB3UkZGOG93SXN5UjNBaXBHOUQ3X1lJT1dBSGZ5N0xHdXlBNmc0MlY5VGVPMmZrOW1EeUlSVEdVT01uVkxLU0E?oc=5",
+   "summary": "1 ETH to NIETZSCHE - Ethereum to Friedrich Nietzsche Live Exchange Rate Bleap",
+   "published": 1798029968,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "4c27eb014812085a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "87e7542a04e0a9bc": {
+   "title": "Solana to Host the First xPO Token Issuance on January 12 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWW4zcENGV2lHdWNYOW84LWp0Sng3Zk5obWhXeXY2N19abU5lTlVwaFhKcGlGZ1lpZkNERUdhcW4yZlhuazVoT204TDBhWUZBdVZJSVljTVJjaFozZERISkRzRWJKRUhCUTNxeFNxNEVMTWRDdWc5V2F2ZmxmcUVrWXlya2hWZUlBOUd4VjdjZjFHNS1wR3N6eWFIaDRKNWpCM0ZZa2JSaUhwbEZNRDF1QzJ2NFZGUQ?oc=5",
+   "summary": "Solana to Host the First xPO Token Issuance on January 12 TradingView",
+   "published": 1798031445,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "87e7542a04e0a9bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b44d50f50b5d4140": {
+   "title": "BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0Z5M0lkTUU5eFM4QkN2R0dzblIzNWZUSktJUlpyMC1zODJBUHNIcHZkS3JOaXd1RWpwOU5ZUmhZUllxQ3ZfMXh5ZXhrQ294YnJ1YUo4QjYxUEdKOEJacWwtTEJEOVk3VGpoMng3QndFcjBEVk1kT2lDUjkxZy1jOE4xNXhjajBQNTFjbV80SXNITFp1T1hJX244b2tVbExINUc4?oc=5",
+   "summary": "BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA FinanceFeeds",
+   "published": 1798032781,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "b44d50f50b5d4140",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4decfd4529835b7": {
+   "title": "$10,000 XRP, $1M Bitcoin? We Asked AI to Fact-Check Crypto’s Biggest 2026 Calls - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR1Z1Z1hMRTJiN3d1SjVfOV9jMnBYMldkaFMzQVhlTlFrMVdvSV9zc05xUi1wcHBVQ1hDRkg2ZEdfZU9rYUhCREZKRmlzRERHTjlBR0ZLcTBfRkwtRl9QX0hyQnNoUWpsRy1YM1ppc3JOdWozM0xLRlY2MHZKNFZRczdpcllxMFYwdS1uNjRtWGZmV2s?oc=5",
+   "summary": "$10,000 XRP, $1M Bitcoin? We Asked AI to Fact-Check Crypto’s Biggest 2026 Calls CCN.com",
+   "published": 1798032434,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "b4decfd4529835b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "098dfd9ea44034bb": {
+   "title": "1 XRP to TRUMP XMAS - Ripple to Trump Xmas Duo Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aNEdsV1dUa2FPMDdGakYyTUlxd2VJbDFQY0NsMUNrQXZXZTVhd0hEZHUzdGVoUkF2SEMtaTRzRURpcXN1dThDMGhUWkJUSGlRS1hiUmdRVDlGTDFyNWVpSmwyWQ?oc=5",
+   "summary": "1 XRP to TRUMP XMAS - Ripple to Trump Xmas Duo Live Exchange Rate Bleap",
+   "published": 1798028529,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "098dfd9ea44034bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "9b98b86a0d2450b6": {
+   "title": "Bitrue Research Institute Releases Report Examining XRP's Eight-Year Year-End Losing Streak - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcEFwWnFKa19CbEpBWVktX25jcXVaQmwzcWNVcHhPMVhvaWdDdkk2SmE3OGtlZHNLNDNsWHRsd2l2T0hRbmkxQ0s0YkZhVEZuS2VmUUpUNnFycWNyTVQ4OUhGVHU3RFdiS2dpdDFCS01vLWxFZDRrTFpwSVNmN2RGb0JiN1FmdjFmTnU1RHQtcXE0Vlh4TExsdERXTkk5RGQ5X1plR3UtMG5fa2JVcEI5MDRLTURpdUtmODEzWlVaS1FqcW5CSFcycldMcWVQU0xaZEdVS2VzOGQ3Rlc3dE82UmxoQnNRdw?oc=5",
+   "summary": "Bitrue Research Institute Releases Report Examining XRP's Eight-Year Year-End Losing Streak TradingView",
+   "published": 1798030818,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "9b98b86a0d2450b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "40e1bbae97b0a6cb": {
+   "title": "XRP Price Prediction: Can XRP Rally to $1.30 by February 2027? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGVjbUJxZHFKX0twQllGZDJJTEY0bnk0RXlmYTBrTVFPS0MweUZrc1Y0b1A0Rnp1Ujd0aVZPbl9aMkVjNmdwVFRpY1Vvbm81UDdteFBNbEVqVDZMU1EzMnpYWWZGaWxTWUd4ZWtMaTJseF9CNkZwUmF2VmZFOUc0VXRSX1U0WWdodFdxRjJGRGjSAZYBQVVfeXFMT2xlNlBzaEN3b3l1cklXS24zc25LT3F0bmNLM0JTQUVXOHRXTzdQbGxHV1p2SFZkVEQtLXNXZm13b3UxcXpJNFA0MjhwTGpBaUZPbmstaE0wN2I5Qmtid3JaZWgxWFlfVm51c3l5Z1hzV2NRN1F1SUJNSkhjd2FHeUpBRmVBQW4tWk03ZDFNTnFGaUd3RlVB?oc=5",
+   "summary": "XRP Price Prediction: Can XRP Rally to $1.30 by February 2027? Coinpedia",
+   "published": 1798021753,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798033275,
+   "id": "40e1bbae97b0a6cb",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7a6db97ff0a9896": {
+   "title": "BSP, SEC establish joint framework for crypto regulation - Newsbytes.PH",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEZsWlNoc2QzUWQtWmI5OXBFQkNvTGNVcGtzVlZNUmdxR3lDbFFvc1c5Z0pDRHVkV1F5M3lrVzkzdkltRkRiUEdDeVoxakJ6d2RlM05jTklPX1BBQzc1VmNLUEVESkxKbUNnZm1ablVDOHloQXFyRE9iUHE4RVRBTGNIVDlXV2FxSVFnTWJSaFJEdw?oc=5",
+   "summary": "BSP, SEC establish joint framework for crypto regulation Newsbytes.PH",
+   "published": 1798032566,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798033275,
+   "id": "a7a6db97ff0a9896",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2678c15c6a23625c": {
+   "title": "S&P Just Cut Nvidia’s Credit Rating, and It’s Not About the Money - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLW42SWdvVTdMQkpfcXBxZ2VUamtaT1dTaGJ4emlaLXh0c3hfeEtwRV9IQTVDOTYzc25naWY0YWVXdy1LWVp0aEVRYUZsc3o3S2VhckNMWUh0X1ZaLWx3VXZkVHVOSm92clE1QTRJdS12RDFaekQ2RFhhdFN3a0JGU2QwT2RET2stUEJBWXBaU1ZDeENxbjlIV2VtMVo5VmRxc1RhY1k5WmQ?oc=5",
+   "summary": "S&P Just Cut Nvidia’s Credit Rating, and It’s Not About the Money 24/7 Wall St.",
+   "published": 1798031580,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798033275,
+   "id": "2678c15c6a23625c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e59ad4a428df6b55": {
+   "title": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUNSLWxxemwxYXM0SWdaVkJGWW5ybFQ5N2pPMjR0c1U2VTRXeWI1RUJ0ZlM2eHEtczgyb21mTjNsNnRuYjRBZjhHSVhmU3hYOUI3ZGVYeWlzd255b2NYUTcyb0NBRTVCOXZQaVNxc0R2SGFBX0hhN1ltSkFBeEdjT25ibmVGVnM1YzRlQl9iRmJocDB0eXdjZUd0Uk5UemtPeHhUR2VYd0dyQQ?oc=5",
+   "summary": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom? The Motley Fool",
+   "published": 1798032602,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798033275,
+   "id": "e59ad4a428df6b55",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
