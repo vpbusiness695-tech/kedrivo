@@ -1,85 +1,5 @@
 {
  "articles": {
-  "d9f54efee7308c5f": {
-   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-   "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-   "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
-   "published": 1797889599,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797889655,
-   "id": "d9f54efee7308c5f",
-   "score": -0.588,
-   "words": [
-    "down",
-    "scam"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c7e385663776401a": {
-   "title": "Schiff vs. Held: Bitcoin Is Running Out of Road - SchiffGold.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUR1ejYzSmtwankxTVJZYkZWeks5dDhkS0ZHLTVwWHcwS1BsT0M5cGJiSVkyQUxfdWkxY3VfOGZXeEtWc1ZnUnB2VVp1Z1JoaXZycE42OXA2cTRWaUpocGQtdWhiakxyR0tYMkNaQjJTOEJybUR4dkVqd2FnYjdBX0RmWWNhM0d4OE5z?oc=5",
-   "summary": "Schiff vs. Held: Bitcoin Is Running Out of Road SchiffGold.com",
-   "published": 1797889397,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797889655,
-   "id": "c7e385663776401a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "70b3e0b8bc5c9fd5": {
-   "title": "XRP ETF Price Forecast — XRP ($8.34), XRPR, XRPI $9.71 Upside Target on Record $36M December Outflows - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeDhLbmN3Y0QtOUp3dTV3cXZNWFo1MmxKWTI5NzNkVUR1cXRIdjlQRzZOMlhwdUVwdlVzdENNV3pscEJ5S2k3TURpS3NTVWMtUzNrNWNpcDRGd3BnMTJFXzlocVJNRUZaYjZaMkZ3LVFkMTRWcHZ6UllqX180VDAtRmtwdFZzbnpyamFsMzhkMGc1QV9LWWRXQXRqOXJ4WHkzSUk4TFFzV2NqMHV6Z0R4VU9xSUZBeThXVmsxN1hlZw?oc=5",
-   "summary": "XRP ETF Price Forecast — XRP ($8.34), XRPR, XRPI $9.71 Upside Target on Record $36M December Outflows TradingNEWS",
-   "published": 1797889266,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797889655,
-   "id": "70b3e0b8bc5c9fd5",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "e45053e46da37f48": {
-   "title": "XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc3ExNHpzelhoVzI5Y1ZrUXIxa0ltUWVkM3NJczBLS3c1V1U1cVhoVFluTzIzb1ppNHlOUTNkWWZyNVoyT2lBbl94eTRlU0FBcktaWXkyWllKRHJES1lXeHNOaTlNRXlLM01qODdNVUFpSFUxSDVYTEp0ckNuZjZpWkZIeVZaeFBxOXk3bi0ydmljWEI1aWZYRmFDM09yRkxwZlE?oc=5",
-   "summary": "XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? Coinpaper",
-   "published": 1797889373,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797889655,
-   "id": "e45053e46da37f48",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "223bdf45c49c532c": {
    "title": "OpenAI, Anthropic Float Paid Early AI Access: Axios",
    "link": "https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios",
@@ -120,27 +40,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ac1a0afc900451a6": {
-   "title": "Bitcoin Heading Toward Second Annual Loss - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGR0MGwyZENPTkx2bTJiRDZkLWdqbENkWWlWaW94S2JHb2h1ODNDR0I4ZzdZY1p5QkE0U0xSM0lUWmM5ei1IY3F4QlRFLW95eDhVeldXeC1yR3ZYQTNqUmNaU0xxQkNKNGpvV083RlJHZjJ2cWJnUUJWb0RCR0x6VVhCMWctc0Y5TklYbjZkdGs?oc=5",
-   "summary": "Bitcoin Heading Toward Second Annual Loss Briefs Finance",
-   "published": 1797889500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797890494,
-   "id": "ac1a0afc900451a6",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8ff5cbb7ebaf18d": {
    "title": "0xNyk Drafts Solana (SOL) SIMD-0782 to Reject 100% of Ed25519 Signatures - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YWFBSd1NfdnhxYlduSEhqWDNtVWdsaS1ibnZ2djI0dUdaaEJ5dGlNSjRsY2tQMnpwSlFSN24xNkRiTFdmYXhNWGVtdl9TMUhhY3cwUHlVOWcwQQ?oc=5",
@@ -159,25 +58,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a8987f1544a80c63": {
-   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme - The Block",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbG5KSEs3ZEFYTmxCRDhUd3p4bnZ2bDlLcmRhZGkyUGRHRlhjZ3JmT25rd194bDN6REtMRDFTODVBMkJwSGZmZDVUWkt2MTh4clFucHhaY1Zybks4MlI5dEU4QU8tSC1ESmo4R3ZfaUxoNzNCLTVzcEVfbEd6V1FkUktpTmlrdXNzNEdrNDlYSTR1SkduXzBmakl4T05taHUwRFd6YV9YcEpuRnM4LVZ0TkZaRDcwTmQ5SEwzYjFCLWt0M0x4bWpJ?oc=5",
-   "summary": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme The Block",
-   "published": 1797889560,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797890494,
-   "id": "a8987f1544a80c63",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4a50c3c6f5c2ebb9": {
    "title": "SEC Repeals 20-Year-Old Stock Trading Rules, Lifting Hopes for Tokenized Securities Market - bloomingbit",
@@ -314,25 +194,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "ab9ff82cc0d1fe41": {
-   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
-   "summary": "Anthropic stock sinks 4% on its first day in the Nasdaq-100 Yahoo Finance",
-   "published": 1797889438,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797891065,
-   "id": "ab9ff82cc0d1fe41",
-   "score": -0.716,
-   "words": [
-    "sinks"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "25f75e1c20632404": {
    "title": "Meta Rolls Out Muse Network to Let AI Agents Team Up",
@@ -4899,25 +4760,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "50818c598e67eed5": {
-   "title": "Buy Tether Ethereum Chain in Singapore | How to Buy USDT20 with Credit & Debit Card - Changelly",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02MkczM2VoMVJ2THk1ajdEWXhmb09YTXpKbkZfV04yQUhoWTlUMlpOMm52SjFjdzBBenI0cVZ3QWFuZGl5SklMNEEzTQ?oc=5",
-   "summary": "Buy Tether Ethereum Chain in Singapore | How to Buy USDT20 with Credit & Debit Card Changelly",
-   "published": 1797889864,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797919865,
-   "id": "50818c598e67eed5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -22558,25 +22400,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "65658b2987c5d987": {
-   "title": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyWUU5MnRlQlVCa25hMTJkZnZBSTNSV0JJSW5HdTAtTXhmUVBDNGE4cGNQR0RyM2l4OWwxMmNxZmRNWGRqRHZVc0JMNlBPeGtIN3d0V1EyZzVVUQ?oc=5",
-   "summary": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub Cryptonews.net",
-   "published": 1797889570,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797960695,
-   "id": "65658b2987c5d987",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1bac7a1f42d99a45": {
    "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHBXOWtMR0RkUDBrUnJyZVBoR3Q5Wk91eHNPVW1aWEJJRi0xX3RWbEhoX0l0cXBxbVFnT1NlSDFFdFNYUUJaR19DeDUyWnlOX3c0aTBLQmZjZk9ENGprVjNYbUVmZ2tySXpwejFTdG12YmlVcXBReGxOeUhxejlTRGlEend1OVRWWUljc3dmMUE5Ml9qaFlDbGRNblY?oc=5",
@@ -29351,7 +29174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c88a65ab8d696574": {
    "title": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028 - Bitcoin News",
@@ -44910,7 +44733,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "60b659653dc9b166": {
    "title": "How well can AI build Ethereum? New benchmark puts 17 models to the test - Crypto News",
@@ -47462,7 +47285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "935a2d2bfcb5674c": {
    "title": "1 SPCX SHARES to BNB - ElonMusk&SPCX Kids Shares to Binance Coin Live Exchange Rate - Bleap",
@@ -49409,7 +49232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "317a41c8cf4c5133": {
    "title": "Bitcoin 2027 Forecast: Why Dragonfly's Haseeb Qureshi Sees $80,000 BTC - TradingView",
@@ -49954,7 +49777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b3624fcc33de9925": {
    "title": "Strategy Stock Jumps 6% After Hours as Bitcoin Rally Boosts 855K BTC Treasury - The Market Periodical",
@@ -50456,7 +50279,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "79965ea5834f7d0e": {
    "title": "G20 Crypto Roadmap: FSB Flags Stablecoin Oversight Gaps - FinanceFeeds",
@@ -55724,7 +55547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fa2687e806689534": {
    "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
@@ -57638,7 +57461,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d80214e5b3e44f37": {
    "title": "US, UK and EU issued a record 73 crypto-linked sanctions in 2026, TRM Labs says - Crypto Briefing",
@@ -60374,6 +60197,197 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "711e4da133cf670d": {
+   "title": "Bitcoin $42,000 Dip Odds Fall to 15% on Polymarket After Quantum-Fear Rebound - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rcFd4VzJMS1ZhSU5wSTY1UkZxc2ZJWFE2UnhKWnlGMFBRTHBwXy1xNlJwQTY0bThPV2VOUWdOclhWV1lhenhPVVFsWTIweExqWUVpOVdKWmJ0aGhta0xmSnhJWHhnWlNPRE8xZldYLTdWdkFuZ0p0ZVJoYTdCZw?oc=5",
+   "summary": "Bitcoin $42,000 Dip Odds Fall to 15% on Polymarket After Quantum-Fear Rebound shattered.io",
+   "published": 1798042407,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "711e4da133cf670d",
+   "score": 0.291,
+   "words": [
+    "fall",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9071129135bf17e7": {
+   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOSU5ITTJqYjI5aUNib0hhdTZoMEY3WFQtZHd3UWlPWmNheWdDZDhOLTMxbGdUemRiZkpxT3FKN0RLQ3ZxeGI1T0F0SWV5UEgzU182OTJINWNwTXBiUzRUc19ob0NCZ3lLTk9EY3dwWVk4RlhOdzBWODllTmx2N0pwOVk5WktEQXh4RjdyVU1oWF9oWUZRQ3hDNGlOUXdISUl5VnpIRjY5M2NKZmhiS1hyZGJhUE1RNmd3QlRTRTZKQVhJcFZNc0tZQlZOWE1jVW93OTYtTEZ4ZVkzUzF1Z2F0b3J1di1jOGtVYWpiZDN4SzdMOTBpbHUwOTdncHVfaVdjTG9lVmNXUDAyZUtjbUctT2RRcGVDUEc3Smp4LU9OQ2ducENPSWltUVk3ZHN6ZGs?oc=5",
+   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
+   "published": 1798057534,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "9071129135bf17e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "884dce96768c140f": {
+   "title": "DBS Moves 1,900 Ethereum (ETH) to OKX in $2.89M Transfer - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lU0ljdkhpQkNKRzNsOGp1OE5GaEctYUtYNGRRanZLckxqVTdhWjNZU3M4RnJ2bVFneEpocm9OZ29SaDFKdVg1UXRQazN1dExXUXN6UUgxdl9GQQ?oc=5",
+   "summary": "DBS Moves 1,900 Ethereum (ETH) to OKX in $2.89M Transfer Cryptonews.net",
+   "published": 1798062523,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "884dce96768c140f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6218a9e83c5b58a9": {
+   "title": "Ripple's David Schwartz Revives the $589 XRP Meme - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUFZzME9CMVc1dkNpVGIxTFNnWWpYb192M1VDUWZPTS1XZHc5MWNBVmlTUXBWUE56eDBsb2FuNmc2Z0hONm1QR1oyQ2VQN1VfT1NHSmRRMVhJVWg5SG1uSTBlcExBSFFrS2U5UzNBZDlKTEZqdld4OGZfTlBLUFVGVjBNdjRoWk54cDktZWVJSQ?oc=5",
+   "summary": "Ripple's David Schwartz Revives the $589 XRP Meme CryptoRank",
+   "published": 1798006741,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "6218a9e83c5b58a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bf278f20f0fe3af": {
+   "title": "1 ZECC to BNB - Zcash Classic to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lTDlnSlhCcEtuM2duWGo1cnN1d3NEdktTUGRONVFKbGNRYzhueWpucV8tVzdSaDdwS3VpWmt5UWVKSEFWa3BhTDBDSUlVZGZxMndadWlESFAzS3c?oc=5",
+   "summary": "1 ZECC to BNB - Zcash Classic to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798036743,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "4bf278f20f0fe3af",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6b6d0f3cc839253a": {
+   "title": "Convert 0.001 LTC (Litecoin) to TWD (New Taiwan Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KN25jU0FsTEJNQkt2Y3Q0TDJ0YWtNdldwaWdYblE5aUp0RWUzbkZWSkJxZ2pvMzdTTU92aXJWdWtBeHdTUkFWRkJBYk9ZaG1sa0VucjZrVFlyY3FQUHY4?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to TWD (New Taiwan Dollar) Bybit",
+   "published": 1797984000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "6b6d0f3cc839253a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "984057bf6277592b": {
+   "title": "Convert 1 LTC (Litecoin) to MDL (Moldovan Leu) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02WjNNX25BRnBhSTdjejJsYnhqTGtoSjI2c0VTQ1BYSEFFNVNfSlN5blNXZng0WkViLVcwOENGblZFdWpvTXZJcW1TN2xHSnAydk9QaFQ5cVBtUQ?oc=5",
+   "summary": "Convert 1 LTC (Litecoin) to MDL (Moldovan Leu) Bybit",
+   "published": 1797984000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "984057bf6277592b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5a46a3fea5671da6": {
+   "title": "Convert 0.001 LTC (Litecoin) to KES (Kenyan Shilling) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWTWRPTzdvdkltemdkUjg4WUJobDQzam01Q0s0UXFfRUFGVmZSVmVwV3hMaEludkRhem9femxFbFVmNFo4bnZnNU15aVhfU0xxM1hHaWlGYzhISkcteVo4?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to KES (Kenyan Shilling) Bybit",
+   "published": 1797984000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798062670,
+   "id": "5a46a3fea5671da6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f7a34e951b0ed89": {
+   "title": "Ukraine Sets Crypto Tax Rules As Zelenskyy Signs Market Law - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXdtRlA2ZkV4VDQwU1lnSVJxVmxJa0paTEcya3hwczVUbzltaUVpNWhmdmRGZ0ZieHFHdHptTXFiOHgyNzQ0eTdHTUNmaGwxT2o5R1B1aW1mNVlmR1pHdEo5dDhiMFAxQVBfQXU4TlE0TXE4WFlwLVZTc2xmbHpTOTh6T0hyTXNnNmI1WWNUQ29kYm8?oc=5",
+   "summary": "Ukraine Sets Crypto Tax Rules As Zelenskyy Signs Market Law Mena FN",
+   "published": 1798018212,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798062670,
+   "id": "3f7a34e951b0ed89",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1cf271e034ae20e9": {
+   "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5",
+   "summary": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead Investor's Business Daily",
+   "published": 1798062420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798062670,
+   "id": "1cf271e034ae20e9",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
