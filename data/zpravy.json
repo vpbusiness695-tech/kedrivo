@@ -1,24 +1,5 @@
 {
  "articles": {
-  "cbc1747b920e1c54": {
-   "title": "Michael Saylor: Why Has No One Cracked Satoshi Nakamoto's $50 Billion Bitcoin in Nearly 18 Years? - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajR1M25TTVNXMlh4VDZkR2g4TjBqUTRPMEJkdF9vYWVGNUVIamt2ZFVWNHpLQ2NfN21BejYzeTJsZV9ZQm5oYjM0WGxad3lHaVA3OEVvd0VFckRjX3BxWEl1ZnEyN0lCNjdLbnlTRjNFc1ZlcTdEZzFaRXZJdEtfdFNRU1llMW0wbmVsRmstMGJydjZ5TXQtYjVKRlRkNXQycUNEc2RSVjdxdEQwTEtmNV9aWnZ1dw?oc=5",
-   "summary": "Michael Saylor: Why Has No One Cracked Satoshi Nakamoto's $50 Billion Bitcoin in Nearly 18 Years? 深潮TechFlow",
-   "published": 1797819422,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797819660,
-   "id": "cbc1747b920e1c54",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1f6e35529c776001": {
    "title": "Michael Saylor says Bitcoin need not rush quantum-resistant upgrades - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDRFVHFiLS1ZcF9LWXRkbm9ZbTFza1ZLbF83N2Y2cnZXeUllSko3MENmZVJ0cnk1ckFkYmxsc01WRGtCV3dNUUNWTWM5OWNQS3RLNURod05KMFVpM2pEaHN2ejFXTWpndVk0czhNYklmVW5XRGtQTmM1bGdRbFEtRw?oc=5",
@@ -110,44 +91,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0c96a21d1927dfbb": {
-   "title": "Senate Approves Matthew Rowland and Nathan Anonick as CFTC Nominees - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZUlVyaWllbW9MaXNuMDIyNk5XMkEyRE1kX0JLZnN2Q3RnMUppU205N2NhbGZ6blBjVGk1Q0lnY0l3by05R2lRSks2WjhQRXBETkc4dGpoOHlpanM?oc=5",
-   "summary": "Senate Approves Matthew Rowland and Nathan Anonick as CFTC Nominees www.tokenpost.com",
-   "published": 1797819540,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797820697,
-   "id": "0c96a21d1927dfbb",
-   "score": 0.716,
-   "words": [
-    "approves"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6585771fcb76dcf": {
-   "title": "Gold rises on softer dollar ahead of key US inflation data - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-   "summary": "Gold rises on softer dollar ahead of key US inflation data Reuters",
-   "published": 1797819551,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797820697,
-   "id": "c6585771fcb76dcf",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "19db55dd3a58d8e2": {
    "title": "Nvidia Revenue Nearly Doubles but Stock Falls 28% — a 27-Year First - NAI500",
@@ -2402,23 +2345,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1c591921d8e6809a": {
-   "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEpCQnV2RVVyV3RrYWFNY2RLVFdMYlJJSkVMRVlvYWhDd29BLVFrUkJRY0ZzMEp0cXNTa2pjQ1FDLUswajRyMjBQbXFZX3ZLMnRhaTdNdWk3eDNGT0tKMVB0b29lalY2R0ZjXzQtSmlWR0ZNenBBV3pBOHVCVHN6WmhnYkdYNXMxVkdBa3pNb2o?oc=5",
-   "summary": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week Yahoo Finance",
-   "published": 1797819600,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797830473,
-   "id": "1c591921d8e6809a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "51fb374dda74a85f": {
    "title": "Shares climb in Asia, traders wary on Nvidia, inflation - marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazJlNkE0Mnd4OGFqclVubEJtc21vcTVYMW96VS04TWJMalEzMDRNUU9ZTHF2d0ctdGRDWEEyODlpNGdSeXZxTlVIckthRkhtZldBME5ta0txSXRrb2lfZW9UYmJoSng3S3o5bFRSNEsxbUxLaW92emVfMEZLYVotZkRqZFdvSGVmZzJ5ZURjR25xbXJaemhSaTZLdmFhcjN2QnlXb0VRb1Vpdw?oc=5",
@@ -2507,25 +2433,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6adae1c287fa1eb4": {
-   "title": "With a hawkish Fed on interest rates, Wall Street faces the risk of another difficult year. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVhVYU5BLWhDSTN2WTcyTHJYY2RsV1pUSXpVY2N3bUNQbjIxdWxZRkFFemZqU3JPVEVRbnBNelhaS1JyY2pUOGY4U1pMTWtDQVAtVFZOaVZlT2hjOHhBWUo3bXg3X2ZlRFQtMXVTOVRsMlI0eURjbnR2QjM2RWs1T3NfV3lIUTF4RXU5V3EzRlhWYTkzVHhQcldrWlBhQQ?oc=5",
-   "summary": "With a hawkish Fed on interest rates, Wall Street faces the risk of another difficult year. Vietnam.vn",
-   "published": 1797819167,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797830473,
-   "id": "6adae1c287fa1eb4",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -5247,25 +5154,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "2de6c9f82bc75982": {
-   "title": "United States Power Reserve (USPR) - $0.008001 - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwTmRfZ1lDMndXaXVQTzN5Q2FLbnRRbEFpZUtaSUIyVXNTWEIxa0ZTb05JRGgzZ0NZamJIY3ViRjVOdjBabUR2RkQ1T29feE5NWXU1UUJNeW90UHNNMFAyQmxqVG5IaE1zajVsa1VwbEpiUUE?oc=5",
-   "summary": "United States Power Reserve (USPR) - $0.008001 Bleap",
-   "published": 1797819180,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797839459,
-   "id": "2de6c9f82bc75982",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "ce9c5844d212e161": {
    "title": "1 BNB to WOOF - Binance Coin to WOOF Live Exchange Rate - Bleap",
@@ -64770,6 +64658,100 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "b9ef74bc53c6ff05": {
+   "title": "SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVFDNmFWblA4YklqZkxvazRMOHZDYlpKd0l5UmdocWE4QS14T1pWR2NPVXkzNHBibmNteGtaZ2llaHRLTklSMWlkWDdzUUp5ZHRlWnUtM1JISXFxVEFBYzFuZF9iZk9uclZ0WnNEZDJFU2IyLWVEY0tVNXN3R19wYkRJTDZMaktTMEdQbmlmS3Z6VVhhME1DWU1CSTFwSWlmOUZtRQ?oc=5",
+   "summary": "SOL Strategies sells $4M in SOL as debt exceeds treasury holdings CryptoRank",
+   "published": 1797984002,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797992488,
+   "id": "b9ef74bc53c6ff05",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a6ef4fc325ab264": {
+   "title": "Large Wallet Swaps Bitcoin and USDC for 3,228 Ether - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ORGJSM1Zabl9xeTEtREI5MV9WN3gwUzBZWC04MkVZNnA2ZUduXzc1Q3hmZF9zZ3dMQUVyNWNnTlJIbTlJZWFDU2p2MHhGeVdmRnRmOGZuR2ZlQQ?oc=5",
+   "summary": "Large Wallet Swaps Bitcoin and USDC for 3,228 Ether TOKENPOST",
+   "published": 1797991140,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1797992488,
+   "id": "9a6ef4fc325ab264",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4eb9154010e294d": {
+   "title": "Wyoming vs Tulane: 2nd Half Winner - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zRnZ0OGxmcFRfRU5JV19QN1V2QWlrVjFWdXUxT2xRbUs2UW9oT3FJTDN4ajROdWs1TGZDTmEzMFl6OXd3N2dSWWpuT2wza24wYUpFM0t6QUVuckRUcjlzSGtKRnA4Rmh3aHowUmo2RzE0Wk1rYVE?oc=5",
+   "summary": "Wyoming vs Tulane: 2nd Half Winner Coinbase",
+   "published": 1797982846,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1797992488,
+   "id": "e4eb9154010e294d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee92563691e27295": {
+   "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUJPZ0lUZ2NnMmVLT1VKWndtUllvM0EwbmEyR0d1VEpkZ1RDcUZEOE1XUGlwakltQVN4TzNxNmY0WW11ek5QeTF6OHhXVzZiYmlLTllhdzBvengtVmlxdURLX05WTDNNd2VSckdVNzlXWGdPeTBCSzExN2NDUWhuek5Kal9kZmVvUEFZbndLLXdZSkZiT1oxR2dLYTdBVkdVZ3NZdnVMUjl1ZEk3YkVrZXFHR3d2SGlGQVB5RWlTSEZYNE1LM0hGaTJSWHFaaGJXbVE?oc=5",
+   "summary": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns Investing.com",
+   "published": 1797992295,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797992488,
+   "id": "ee92563691e27295",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bb786c9b5d130ae": {
+   "title": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows - Asia News Network",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGdJNFg0eTBPWnFOWnM3OGMzU0hrbElteElzRk5XZVdJSUtTXzVFUllZSll4TGhTNVhzQWhsTS1ndENpckJQTTluVmZGUmxHTDB4LWpxTDV3cC05UU5RVFQxMUJqU0F6RkZZM0hCS0RmWlhHcDZoaHVWYjFlODJjSzYxdjZDZU11NUlUNm9yMDh3Rlo2bHVvRVVYZjJ3RW5BOFFYSldNcDM2eDBPbWluMWhraWNITnNrUmhuLVZGZWZ6TDlaS2JONzA1b1Q5a1lHdHhJ?oc=5",
+   "summary": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows Asia News Network",
+   "published": 1797992185,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797992488,
+   "id": "3bb786c9b5d130ae",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
