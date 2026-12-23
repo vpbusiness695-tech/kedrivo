@@ -2,58 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 95,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.126445,
-   "sl": 0.12434407328687515,
-   "sl_initial": 0.12434407328687515,
-   "tp1": 0.1295963900696873,
-   "tp2": 0.1306468534262497,
-   "tp": 0.1306468534262497,
-   "qty": 17596.64765909295,
-   "qty_open": 17596.64765909295,
-   "risk_usd": 40.06,
-   "notional": 2225.01,
-   "entry_ts": 1798011100,
-   "checked": 1798036284,
-   "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -26.76,
-   "last_price": 0.125,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRank",
-   "fees": 1.112504,
-   "slippage": 0.445002,
-   "funding": -0.22545,
-   "funding_ts": 1798012800,
-   "trailing": false,
-   "atr": 0.0014006178087499022,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.0 ATR"
-    }
-   },
-   "base_risk_usd": 40.06
-  },
-  {
    "id": 98,
    "coin": "LTC",
    "direction": "short",
@@ -68,15 +16,15 @@
    "risk_usd": 32.49,
    "notional": 2103.58,
    "entry_ts": 1798034491,
-   "checked": 1798036284,
+   "checked": 1798036875,
    "reason": "sentiment; sentiment LTC +0,05 (0 zpráv za 24 h); trend: cena 41,47 $ pod 50h průměrem 41,94 $; RSI 14: 41",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.56,
-   "last_price": 41.43,
+   "unrealized": 0.05,
+   "last_price": 41.44,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -5690,6 +5638,64 @@
    "gross_pnl": -9.06,
    "pnl": -9.91,
    "r": -1.0
+  },
+  {
+   "id": 95,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.126445,
+   "sl": 0.12434407328687515,
+   "sl_initial": 0.12434407328687515,
+   "tp1": 0.1295963900696873,
+   "tp2": 0.1306468534262497,
+   "tp": 0.1306468534262497,
+   "qty": 17596.64765909295,
+   "qty_open": 0.0,
+   "risk_usd": 40.06,
+   "notional": 2225.01,
+   "entry_ts": 1798011100,
+   "checked": 1798036284,
+   "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.125,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRank",
+   "fees": 2.206523,
+   "slippage": 0.88261,
+   "funding": -0.22545,
+   "funding_ts": 1798012800,
+   "trailing": false,
+   "atr": 0.0014006178087499022,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    }
+   },
+   "base_risk_usd": 40.06,
+   "exit": 0.12434407328687515,
+   "exit_ts": 1798036560,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -36.97,
+   "pnl": -39.83,
+   "r": -0.99
   }
  ],
  "equity": [
@@ -7703,14 +7709,14 @@
   ],
   [
    1798035076,
-   1927.06
+   1913.48
   ]
  ],
  "next_id": 99,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798036284,
-  1927.06
+  1798036875,
+  1913.48
  ]
 }

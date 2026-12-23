@@ -145,17 +145,10 @@
   "LINK-short": {
    "coin": "LINK",
    "direction": "short",
-   "since": 1798025492,
-   "until": 1798032692,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     111
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798036875,
+   "until": 1798044075,
+   "status": null,
+   "trades": []
   },
   "XRP-long": {
    "coin": "XRP",

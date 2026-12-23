@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 110,
-   "coin": "SOL",
-   "direction": "long",
-   "entry": 59.0,
-   "sl": 58.131582809482936,
-   "sl_initial": 58.131582809482936,
-   "tp1": 60.3026257857756,
-   "tp2": 60.73683438103413,
-   "tp": 60.73683438103413,
-   "qty": 10.759680083428139,
-   "qty_open": 10.759680083428139,
-   "risk_usd": 10.23,
-   "notional": 634.82,
-   "entry_ts": 1798017673,
-   "checked": 1798036284,
-   "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,40 (13 zpráv za 24 h); trend: cena 59,00 $ nad 50h průměrem 58,40 $; RSI 14: 53",
-   "quality": 82,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -5.61,
-   "last_price": 58.52,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
-   "fees": 0.317411,
-   "slippage": 0.126964,
-   "funding": 0.0,
-   "funding_ts": 1798017673,
-   "trailing": false,
-   "atr": 0.5789447936780424,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.2 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 10.23
-  },
-  {
    "id": 111,
    "coin": "LINK",
    "direction": "short",
@@ -72,15 +16,15 @@
    "risk_usd": 16.98,
    "notional": 1191.99,
    "entry_ts": 1798025492,
-   "checked": 1798036284,
+   "checked": 1798036875,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 12.06,
-   "last_price": 7.587,
+   "unrealized": 13.77,
+   "last_price": 7.576,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -6817,6 +6761,68 @@
    "gross_pnl": -18.43,
    "pnl": -20.45,
    "r": -1.0
+  },
+  {
+   "id": 110,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 59.0,
+   "sl": 58.131582809482936,
+   "sl_initial": 58.131582809482936,
+   "tp1": 60.3026257857756,
+   "tp2": 60.73683438103413,
+   "tp": 60.73683438103413,
+   "qty": 10.759680083428139,
+   "qty_open": 0.0,
+   "risk_usd": 10.23,
+   "notional": 634.82,
+   "entry_ts": 1798017673,
+   "checked": 1798036284,
+   "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,40 (13 zpráv za 24 h); trend: cena 59,00 $ nad 50h průměrem 58,40 $; RSI 14: 53",
+   "quality": 82,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 58.52,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
+   "fees": 0.63015,
+   "slippage": 0.252059,
+   "funding": 0.0,
+   "funding_ts": 1798017673,
+   "trailing": false,
+   "atr": 0.5789447936780424,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 10.23,
+   "exit": 58.131582809482936,
+   "exit_ts": 1798036560,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -9.34,
+   "pnl": -10.22,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8854,14 +8860,14 @@
   ],
   [
    1798035076,
-   1990.31
+   1987.41
   ]
  ],
  "next_id": 112,
- "streak_reset": 1797930960,
- "pause_until": 1798017360,
+ "streak_reset": 1798036560,
+ "pause_until": 1798122960,
  "equity_last": [
-  1798036284,
-  1990.31
+  1798036875,
+  1987.41
  ]
 }
